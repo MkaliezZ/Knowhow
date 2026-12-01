@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jenny 学习库</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span>Jenny</span> 学习库</div>
+    <nav aria-label="学习库导航">
+      <button data-view="library" aria-current="page">知识图谱</button>
+      <button data-view="practice">诊断练习</button>
+      <button data-view="history">学习档案</button>
+    </nav>
+  </header>
+  <main>
+    <p id="notice" role="status" hidden></p>
+    <section id="library">
+      <div class="heading">
+        <h1>找一个想学的知识点</h1>
+        <p id="metrics"></p>
+      </div>
+      <form id="filters" class="filters" aria-label="知识点筛选">
+        <label class="search">搜索 <input name="q" placeholder="例如 浮力、比例尺、牛顿"></label>
+        <label>学科 <select name="subject"><option value="">所有学科</option></select></label>
+        <label>学段 <select name="band"><option value="">所有学段</option><option>小学</option><option>初中</option><option>高中</option></select></label>
+        <label>年级 <select name="grade"><option value="">所有年级</option></select></label>
+        <label>单元 <input name="unit" list="unit-options" placeholder="全部"></label><datalist id="unit-options"></datalist>
+        <label>教材版本 <input name="edition" list="edition-options" placeholder="全部"></label><datalist id="edition-options"></datalist>
+        <label>册次 <input name="volume" list="volume-options" placeholder="全部"></label><datalist id="volume-options"></datalist>
+        <button>查找</button>
+      </form>
+      <div class="layout">
+        <aside class="panel catalog">
+          <h2>课程目录</h2>
+          <div id="topics"></div>
+          <button id="more" type="button" hidden>加载更多</button>
+        </aside>
+        <section class="panel detail" aria-label="知识点详情">
+          <div id="detail"><p>在目录中选择一个知识点。</p></div>
+          <section id="graph-area" hidden>
+            <div class="graph-title">
+              <h2>学前与学后</h2>
+              <div class="graph-controls">
+                <label>先修层数 <select id="depth"><option>1</option><option selected>2</option><option>3</option><option value="all">全部</option></select></label>
+                <button type="button" id="zoom-out" aria-label="缩小图谱">−</button>
+                <button type="button" id="zoom-in" aria-label="放大图谱">+</button>
+                <button type="button" id="fit">适配</button>
+              </div>
+            </div>
+            <p class="graph-key"><span></span> 必要先修 <span></span> 有帮助的先修 <span></span> 跨学科</p>
+            <div id="graph"></div>
+            <div id="graph-cross-subject"></div>
+          </section>
+        </section>
+      </div>
+    </section>
+    <section id="practice" hidden>
+      <div class="heading"><h1>诊断练习</h1></div>
+      <div class="panel" id="quiz"></div>
+    </section>
+    <section id="history" hidden>
+      <div class="heading"><h1>学习档案</h1></div>
+      <div class="panel" id="profile"></div>
+    </section>
+  </main>
+</body>
+</html>

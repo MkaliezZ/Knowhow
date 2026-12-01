@@ -1,0 +1,505 @@
+use crate::catalog::{AnswerKey, Catalog, Figure, Link, Question, normalize_answer};
+use anyhow::{Context, Result, ensure};
+use serde::{Deserialize, Serialize};
+use std::collections::{BTreeMap, BTreeSet, VecDeque};
+use std::hash::{DefaultHasher, Hash, Hasher};
+
+#[derive(Debug, Eq, PartialEq, Clone, Copy, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Mastery {
+    Unseen,
+    Inconclusive,
+    NeedsPractice,
+    Demonstrated,
+}
+
+#[derive(Default, Deserialize, Serialize)]
+struct Evidence {
+    correct: usize,
+    wrong: usize,
+    transfer: bool,
+}
+
+impl Evidence {
+    fn mastery(&self) -> Mastery {
+        if self.correct >= 2 && self.transfer && self.wrong == 0 {
+            Mastery::Demonstrated
+        } else if self.wrong >= 2 && self.correct == 0 {
+            Mastery::NeedsPractice
+        } else {
+            Mastery::Inconclusive
+        }
+    }
+}
+
+#[derive(Deserialize, Serialize)]
+pub struct Session {
+    focus: Vec<String>,
+    remaining: VecDeque<String>,
+    evidence: BTreeMap<String, Evidence>,
+    answers: BTreeMap<String, Correction>,
+    budget: usize,
+    #[serde(default)]
+    question_seed: Option<u64>,
+    #[serde(default)]
+    presented_question: Option<String>,
+}
+
+#[derive(Clone, Deserialize, Serialize)]
+pub struct Correction {
+    pub question: String,
+    pub correct: bool,
+    pub feedback: String,
+}
+
+#[derive(Deserialize)]
+pub struct Submission {
+    pub question: String,
+    pub answer: String,
+    #[serde(default)]
+    pub hint_used: bool,
+}
+
+#[derive(Serialize)]
+pub struct VisibleQuestion<'a> {
+    pub id: &'a str,
+    pub topic: &'a str,
+    pub prompt: &'a str,
+    pub hint: &'a str,
+    pub options: Option<&'a [String]>,
+    pub unit: Option<&'a str>,
+    pub figure: Option<&'a Figure>,
+}
+
+impl<'a> From<&'a Question> for VisibleQuestion<'a> {
+    fn from(q: &'a Question) -> Self {
+        let (options, unit) = match &q.key {
+            AnswerKey::Choice { options, .. } => (Some(options.as_slice()), None),
+            AnswerKey::Number { unit, .. } => (None, Some(unit.as_str())),
+        };
+        Self {
+            id: &q.id,
+            topic: &q.topic,
+            prompt: &q.prompt,
+            hint: &q.hint,
+            options,
+            unit,
+            figure: q.figure.as_ref(),
+        }
+    }
+}
+
+#[derive(Serialize)]
+pub struct Report {
+    pub focus: Vec<String>,
+    pub topics: BTreeMap<String, Mastery>,
+    pub roots: Vec<String>,
+    pub learning_path: Vec<String>,
+    pub path_links: Vec<Link>,
+    pub answered: usize,
+    pub budget: usize,
+}
+
+impl Session {
+    pub fn start(
+        graph: &Catalog,
+        focus: Vec<String>,
+        budget: usize,
+        question_seed: Option<u64>,
+    ) -> Result<Self> {
+        ensure!(
+            !focus.is_empty() && focus.iter().all(|id| graph.topics.contains_key(id)),
+            "请选择有效的诊断范围"
+        );
+        ensure!((2..=100).contains(&budget), "题量应在 2 到 100 之间");
+
+        // Sample different units before spending a class-wide budget on the same unit.
+        let mut units: BTreeMap<_, VecDeque<_>> = BTreeMap::new();
+        for id in &focus {
+            let node = &graph.topics[id];
+            units
+                .entry((&node.subject, &node.unit))
+                .or_default()
+                .push_back(id.clone());
+        }
+        let mut remaining = VecDeque::new();
+        let mut active: Vec<_> = units.into_values().collect();
+        while !active.is_empty() {
+            for unit in &mut active {
+                if let Some(id) = unit.pop_front() {
+                    remaining.push_back(id);
+                }
+            }
+            active.retain(|unit| !unit.is_empty());
+        }
+        let mut session = Self {
+            focus,
+            remaining,
+            evidence: BTreeMap::new(),
+            answers: BTreeMap::new(),
+            budget,
+            question_seed,
+            presented_question: None,
+        };
+        session.present_next(graph);
+        Ok(session)
+    }
+
+    fn question_id<'a>(&self, graph: &'a Catalog, topic: &str) -> Option<&'a str> {
+        let prefer_transfer = self.evidence.contains_key(topic);
+        graph
+            .questions_for(topic)
+            .iter()
+            .filter(|id| !self.answers.contains_key(*id) && !graph.questions[*id].preview)
+            .min_by_key(|id| {
+                let rank = self.question_seed.map_or(0, |seed| {
+                    let mut hasher = DefaultHasher::new();
+                    (seed, id).hash(&mut hasher);
+                    hasher.finish()
+                });
+                (graph.questions[*id].transfer != prefer_transfer, rank)
+            })
+            .map(String::as_str)
+    }
+
+    pub fn next<'a>(&self, graph: &'a Catalog) -> Option<&'a Question> {
+        if self.answers.len() >= self.budget {
+            return None;
+        }
+        if let Some(question) = self
+            .presented_question
+            .as_ref()
+            .and_then(|id| graph.questions.get(id))
+        {
+            return Some(question);
+        }
+        self.remaining.iter().find_map(|topic| {
+            self.question_id(graph, topic)
+                .map(|id| &graph.questions[id])
+        })
+    }
+
+    fn present_next(&mut self, graph: &Catalog) {
+        self.presented_question = None;
+        self.presented_question = self.next(graph).map(|question| question.id.clone());
+    }
+
+    pub fn answer(&mut self, graph: &Catalog, submission: &Submission) -> Result<Correction> {
+        if let Some(result) = self.answers.get(&submission.question) {
+            return Ok(result.clone());
+        }
+        let question = self.next(graph).context("当前测评已结束")?;
+        ensure!(question.id == submission.question, "请提交当前展示的题目");
+        let correct = grade(question, &submission.answer)?;
+        let result = Correction {
+            question: question.id.clone(),
+            correct,
+            feedback: question.feedback.clone(),
+        };
+        self.answers.insert(question.id.clone(), result.clone());
+        let topic = &question.topic;
+        let evidence = self.evidence.entry(topic.clone()).or_default();
+        if !correct {
+            evidence.wrong += 1;
+        } else if !submission.hint_used {
+            evidence.correct += 1;
+            evidence.transfer |= question.transfer;
+        }
+        // Probe twice at most before investigating required predecessors. A hint-assisted
+        // answer receives feedback but cannot establish independent mastery.
+        let attempts = graph
+            .questions_for(topic)
+            .iter()
+            .filter(|id| self.answers.contains_key(*id))
+            .count();
+        if attempts >= 2 || self.question_id(graph, topic).is_none() {
+            self.remaining.retain(|queued| queued != topic);
+            if self.mastery(topic) != Mastery::Demonstrated {
+                for id in graph.required(topic) {
+                    if !self.evidence.contains_key(id) && self.question_id(graph, id).is_some() {
+                        self.remaining.retain(|queued| queued != id);
+                        self.remaining.push_front(id.to_owned());
+                    }
+                }
+            }
+        }
+        self.present_next(graph);
+        Ok(result)
+    }
+
+    fn mastery(&self, id: &str) -> Mastery {
+        self.evidence
+            .get(id)
+            .map_or(Mastery::Unseen, Evidence::mastery)
+    }
+
+    pub fn report(&self, graph: &Catalog) -> Report {
+        let mut candidates: BTreeSet<_> = self
+            .focus
+            .iter()
+            .chain(self.evidence.keys())
+            .cloned()
+            .collect();
+        let mut stack: Vec<_> = self
+            .evidence
+            .keys()
+            .filter(|id| self.mastery(id) != Mastery::Demonstrated)
+            .cloned()
+            .collect();
+        let mut expanded = BTreeSet::new();
+        while let Some(id) = stack.pop() {
+            if !expanded.insert(id.clone()) {
+                continue;
+            }
+            for before in graph.required(&id) {
+                candidates.insert(before.to_owned());
+                if self.mastery(before) != Mastery::Demonstrated {
+                    stack.push(before.to_owned());
+                }
+            }
+        }
+        let roots = graph
+            .order
+            .iter()
+            .filter(|id| {
+                self.mastery(id) == Mastery::NeedsPractice
+                    && graph
+                        .required(id)
+                        .all(|p| self.mastery(p) == Mastery::Demonstrated)
+            })
+            .cloned()
+            .collect();
+        let learning_path: Vec<_> = graph
+            .order
+            .iter()
+            .filter(|id| {
+                candidates.contains(*id)
+                    && (self.mastery(id) == Mastery::NeedsPractice
+                        || self.mastery(id) == Mastery::Inconclusive
+                        || (self.mastery(id) == Mastery::Unseen && expanded.contains(*id)))
+            })
+            .cloned()
+            .collect();
+        let path_ids: BTreeSet<_> = learning_path.iter().map(String::as_str).collect();
+        let path_links = learning_path
+            .iter()
+            .flat_map(|id| graph.prerequisites(id))
+            .filter(|edge| path_ids.contains(edge.prerequisite.as_str()))
+            .cloned()
+            .collect();
+        Report {
+            focus: self.focus.clone(),
+            topics: candidates
+                .into_iter()
+                .map(|id| {
+                    let status = self.mastery(&id);
+                    (id, status)
+                })
+                .collect(),
+            roots,
+            learning_path,
+            path_links,
+            answered: self.answers.len(),
+            budget: self.budget,
+        }
+    }
+}
+
+fn grade(question: &Question, answer: &str) -> Result<bool> {
+    ensure!(
+        !answer.trim().is_empty() && answer.chars().count() <= 150,
+        "请输入有效的答案"
+    );
+    match &question.key {
+        AnswerKey::Choice { options, correct } => {
+            let answer = normalize_answer(answer);
+            let index = options
+                .iter()
+                .position(|p| normalize_answer(p) == answer)
+                .context("请选择一个有效选项")?;
+            Ok(index == *correct)
+        }
+        AnswerKey::Number {
+            value, tolerance, ..
+        } => {
+            let number: f64 = normalize_answer(answer.trim())
+                .parse()
+                .context("请填写数字")?;
+            ensure!(number.is_finite(), "请填写有限数值");
+            Ok((number - value).abs() <= *tolerance)
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn submit(session: &mut Session, graph: &Catalog, answer: &str, hint_used: bool) -> Correction {
+        session
+            .answer(
+                graph,
+                &Submission {
+                    question: session.next(graph).unwrap().id.clone(),
+                    answer: answer.into(),
+                    hint_used,
+                },
+            )
+            .unwrap()
+    }
+
+    #[test]
+    fn buoyancy_backtracks_to_a_confirmed_missing_prerequisite() {
+        let graph = Catalog::embedded().unwrap();
+        let mut session =
+            Session::start(&graph, vec!["physics.buoyancy".into()], 12, None).unwrap();
+        for (answer, expected) in [
+            ("保持不变", false),
+            ("和装货前一样大", false),
+            ("２．７", true),
+            ("白球", true),
+            ("18", false),
+            ("与原来相同", false),
+        ] {
+            assert_eq!(
+                submit(&mut session, &graph, answer, false).correct,
+                expected
+            );
+        }
+        assert!(session.next(&graph).is_none());
+        let report = session.report(&graph);
+        assert_eq!(report.roots, ["physics.displaced-volume"]);
+        assert_eq!(
+            report.learning_path,
+            ["physics.displaced-volume", "physics.buoyancy"]
+        );
+        assert_eq!(report.path_links.len(), 1);
+        assert_eq!(
+            report.path_links[0].prerequisite,
+            "physics.displaced-volume"
+        );
+        assert_eq!(report.path_links[0].unlocks, "physics.buoyancy");
+        assert_eq!(
+            report.topics["physics.mass-per-volume"],
+            Mastery::Demonstrated
+        );
+    }
+
+    #[test]
+    fn short_budget_keeps_unseen_prerequisites_uncertain() {
+        let graph = Catalog::embedded().unwrap();
+        let mut session = Session::start(&graph, vec!["physics.buoyancy".into()], 2, None).unwrap();
+        submit(&mut session, &graph, "保持不变", false);
+        submit(&mut session, &graph, "和装货前一样大", false);
+        let report = session.report(&graph);
+        assert!(report.roots.is_empty());
+        assert_eq!(report.topics["physics.displaced-volume"], Mastery::Unseen);
+        assert_eq!(report.topics["physics.buoyancy"], Mastery::NeedsPractice);
+    }
+
+    #[test]
+    fn science_diagnosis_checks_required_math_prerequisite() {
+        let graph = Catalog::embedded().unwrap();
+        let science = "science.growth-bar-claim-control";
+        let math = "math.bar-chart-axis-scale";
+        let mut session = Session::start(&graph, vec![science.into()], 4, None).unwrap();
+        for topic in [science, science, math, math] {
+            let question = session.next(&graph).unwrap();
+            assert_eq!(question.topic, topic);
+            let incorrect = match &question.key {
+                AnswerKey::Choice { options, correct } => {
+                    options[(correct + 1) % options.len()].clone()
+                }
+                AnswerKey::Number {
+                    value, tolerance, ..
+                } => (value + tolerance + 1.0).to_string(),
+            };
+            assert!(!submit(&mut session, &graph, &incorrect, false).correct);
+        }
+        let report = session.report(&graph);
+        assert_eq!(report.roots, [math]);
+        assert_eq!(report.learning_path, [math, science]);
+        assert_eq!(report.path_links.len(), 1);
+        assert_eq!(report.path_links[0].prerequisite, math);
+        assert_eq!(report.path_links[0].unlocks, science);
+    }
+
+    #[test]
+    fn tests_a_transfer_item_next_when_multiple_basics_and_an_example_exist() {
+        let graph = Catalog::embedded().unwrap();
+        let id = "physics.pattern-liquid-depth";
+        let mut session = Session::start(&graph, vec![id.into()], 2, None).unwrap();
+        for transfer in [false, true] {
+            let q = session.next(&graph).unwrap();
+            assert_eq!(q.transfer, transfer);
+            assert!(!q.preview);
+            let input = match &q.key {
+                AnswerKey::Choice { options, correct } => options[*correct].clone(),
+                AnswerKey::Number { value, .. } => value.to_string(),
+            };
+            assert!(submit(&mut session, &graph, &input, false).correct);
+        }
+        assert_eq!(session.report(&graph).topics[id], Mastery::Demonstrated);
+    }
+
+    #[test]
+    fn sessions_sample_alternatives_and_keep_the_presented_question_on_resume() {
+        let graph = Catalog::embedded().unwrap();
+        let id = "math.exponential-change-factor";
+        let mut sampled = BTreeSet::new();
+        for seed in 1..=32 {
+            let mut session = Session::start(&graph, vec![id.into()], 2, Some(seed)).unwrap();
+            for transfer in [false, true] {
+                let q = session.next(&graph).unwrap();
+                assert_eq!(q.transfer, transfer);
+                sampled.insert(q.id.as_str());
+
+                let mut snapshot = serde_json::to_value(&session).unwrap();
+                // A changed ranking must not replace a question already shown to the learner.
+                snapshot["question_seed"] = (seed + 1).into();
+                session = serde_json::from_value::<Session>(snapshot).unwrap();
+                assert_eq!(session.next(&graph).unwrap().id, q.id);
+                let input = match &q.key {
+                    AnswerKey::Choice { options, correct } => options[*correct].clone(),
+                    AnswerKey::Number { value, .. } => value.to_string(),
+                };
+                assert!(submit(&mut session, &graph, &input, false).correct);
+            }
+        }
+        assert_eq!(sampled.len(), 4);
+
+        let legacy = Session::start(&graph, vec![id.into()], 2, None).unwrap();
+        let mut snapshot = serde_json::to_value(&legacy).unwrap();
+        let fields = snapshot.as_object_mut().unwrap();
+        fields.remove("question_seed");
+        fields.remove("presented_question");
+        let resumed: Session = serde_json::from_value(snapshot).unwrap();
+        assert_eq!(
+            resumed.next(&graph).unwrap().id,
+            legacy.next(&graph).unwrap().id
+        );
+    }
+
+    #[test]
+    fn assisted_success_and_duplicate_retries_do_not_count_as_mastery() {
+        let graph = Catalog::embedded().unwrap();
+        let mut session =
+            Session::start(&graph, vec!["math.radius-diameter".into()], 8, None).unwrap();
+        let first = submit(&mut session, &graph, "15", true);
+        let retry = session
+            .answer(
+                &graph,
+                &Submission {
+                    question: first.question,
+                    answer: "17".into(),
+                    hint_used: false,
+                },
+            )
+            .unwrap();
+        assert!(retry.correct);
+        submit(&mut session, &graph, "比 18 厘米大", false);
+        let report = session.report(&graph);
+        assert_eq!(report.answered, 2);
+        assert_eq!(report.topics["math.radius-diameter"], Mastery::Inconclusive);
+    }
+}

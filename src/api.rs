@@ -1,0 +1,413 @@
+use crate::catalog::{AnswerKey, Catalog, Filter};
+use crate::diagnosis::{Session, Submission, VisibleQuestion};
+use anyhow::Result;
+use axum::extract::{Path, Query, State};
+use axum::http::{StatusCode, Uri};
+use axum::response::{Html, IntoResponse, Response};
+use axum::routing::{get, post};
+use axum::{Json, Router};
+use rusqlite::{Connection, OptionalExtension};
+use serde::{Deserialize, Serialize};
+use serde_json::{Value, json};
+use std::path;
+use std::sync::{Arc, Mutex};
+use uuid::Uuid;
+
+struct Shared {
+    graph: Catalog,
+    db: Mutex<Connection>,
+    share_qr: Value,
+}
+
+type App = Arc<Shared>;
+type Api<T = Json<Value>> = std::result::Result<T, ApiError>;
+
+struct ApiError(StatusCode, String);
+
+impl ApiError {
+    fn missing() -> Self {
+        Self(StatusCode::NOT_FOUND, "没有找到该记录".into())
+    }
+    fn invalid(message: impl Into<String>) -> Self {
+        Self(StatusCode::BAD_REQUEST, message.into())
+    }
+    fn unavailable(error: impl std::fmt::Display) -> Self {
+        eprintln!("学习库数据库错误 {error}");
+        Self(StatusCode::INTERNAL_SERVER_ERROR, "学习记录暂不可用".into())
+    }
+}
+
+impl IntoResponse for ApiError {
+    fn into_response(self) -> Response {
+        (self.0, Json(json!({"error": self.1}))).into_response()
+    }
+}
+
+pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
+    let db = Connection::open(path)?;
+    db.execute_batch(
+        "PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON;
+        CREATE TABLE IF NOT EXISTS learner (
+            id TEXT PRIMARY KEY,
+            nickname TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS diagnosis (
+            id TEXT PRIMARY KEY,
+            learner_id TEXT NOT NULL REFERENCES learner(id),
+            body TEXT NOT NULL,
+            updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+        );
+        CREATE INDEX IF NOT EXISTS diagnosis_by_learner ON diagnosis(learner_id, updated_at);",
+    )?;
+    let share_target = std::env::var("JENNY_KNOWLEDGE_SHARE_URL")
+        .unwrap_or_else(|_| "https://github.com/MkaliezZ/Knowhow".into());
+    let share_qr = share_qr(&share_target)?;
+    Ok(Router::new()
+        .route(
+            "/",
+            get(|| async { Html(include_str!("../ui/index.html")) }),
+        )
+        .route(
+            "/style.css",
+            get(|| async {
+                (
+                    [("Content-Type", "text/css; charset=utf-8")],
+                    include_str!("../ui/style.css"),
+                )
+            }),
+        )
+        .route(
+            "/app.js",
+            get(|| async {
+                (
+                    [("Content-Type", "text/javascript; charset=utf-8")],
+                    include_str!("../ui/app.js"),
+                )
+            }),
+        )
+        .route("/api/coverage", get(coverage))
+        .route("/api/facets", get(facets))
+        .route(
+            "/api/share-qr",
+            get(|State(app): State<App>| async move { Json(app.share_qr.clone()) }),
+        )
+        .route("/api/topics", get(topics))
+        .route("/api/topics/{id}", get(detail))
+        .route("/api/topics/{id}/graph", get(neighborhood))
+        .route("/api/learners", post(create_learner))
+        .route("/api/learners/{id}", get(learner))
+        .route("/api/learners/{learner}/diagnoses", post(start))
+        .route("/api/learners/{learner}/diagnoses/{id}", get(resume))
+        .route(
+            "/api/learners/{learner}/diagnoses/{id}/answer",
+            post(answer),
+        )
+        .with_state(Arc::new(Shared {
+            graph,
+            db: Mutex::new(db),
+            share_qr,
+        })))
+}
+
+fn share_qr(url: &str) -> Result<Value> {
+    let uri = url.parse::<Uri>()?;
+    anyhow::ensure!(
+        uri.scheme_str() == Some("https")
+            && uri.host().is_some()
+            && url.len() <= 180
+            && !url.contains('#'),
+        "JENNY_KNOWLEDGE_SHARE_URL must be a public HTTPS URL of at most 180 bytes"
+    );
+    let code = qrcode::QrCode::with_error_correction_level(url.as_bytes(), qrcode::EcLevel::M)?;
+    let dark: Vec<_> = code
+        .to_colors()
+        .into_iter()
+        .map(|color| color == qrcode::Color::Dark)
+        .collect();
+    Ok(json!({"width": code.width(), "dark": dark, "url": url}))
+}
+
+async fn coverage(State(app): State<App>) -> Json<crate::catalog::Coverage> {
+    Json(app.graph.coverage())
+}
+
+async fn facets(State(app): State<App>, Query(filter): Query<Filter>) -> Json<Value> {
+    let matches = app.graph.search(&Filter {
+        subject: filter.subject.clone(),
+        ..Filter::default()
+    });
+    let units: std::collections::BTreeSet<_> = matches
+        .iter()
+        .flat_map(|topic| filter.units_for(topic))
+        .collect();
+    let placements = matches.iter().flat_map(|topic| {
+        topic
+            .editions
+            .iter()
+            .filter(|edition| filter.matches_edition_level(topic, edition))
+    });
+    let editions: std::collections::BTreeSet<_> =
+        placements.clone().map(|edition| &edition.name).collect();
+    let volumes: std::collections::BTreeSet<_> = placements
+        .filter(|edition| {
+            filter
+                .edition
+                .as_ref()
+                .is_none_or(|name| name == &edition.name)
+        })
+        .map(|edition| &edition.volume)
+        .collect();
+    Json(json!({"unit": units, "edition": editions, "volume": volumes}))
+}
+
+#[derive(Deserialize)]
+struct Pagination {
+    offset: Option<usize>,
+    limit: Option<usize>,
+}
+
+async fn topics(
+    State(app): State<App>,
+    Query(filter): Query<Filter>,
+    Query(page): Query<Pagination>,
+) -> Json<Value> {
+    let matches = app.graph.search(&filter);
+    let offset = page.offset.unwrap_or(0);
+    let limit = page.limit.unwrap_or(60).clamp(1, 200);
+    let total = matches.len();
+    let items: Vec<_> = matches.into_iter().skip(offset).take(limit).collect();
+    Json(json!({"total": total, "items": items}))
+}
+
+async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
+    let topic = app.graph.topics.get(&id).ok_or_else(ApiError::missing)?;
+    let samples: Vec<_> = app
+        .graph
+        .questions_for(&id)
+        .iter()
+        .map(|q| &app.graph.questions[q])
+        .filter(|q| q.preview)
+        .take(2)
+        .map(|q| {
+            let solution = match &q.key {
+                AnswerKey::Choice { options, correct } => options[*correct].clone(),
+                AnswerKey::Number { value, unit, .. } => format!("{value}{unit}"),
+            };
+            json!({"prompt": q.prompt, "solution": solution, "feedback": q.feedback, "figure": q.figure})
+        })
+        .collect();
+    Ok(Json(
+        json!({"topic": topic, "source": app.graph.sources[&topic.source], "sample_questions": samples}),
+    ))
+}
+
+#[derive(Deserialize)]
+struct Depth {
+    before: Option<String>,
+    after: Option<String>,
+}
+
+async fn neighborhood(
+    State(app): State<App>,
+    Path(id): Path<String>,
+    Query(depth): Query<Depth>,
+) -> Api {
+    if !app.graph.topics.contains_key(&id) {
+        return Err(ApiError::missing());
+    }
+    let (nodes, links) = app.graph.neighborhood(
+        &id,
+        parse_depth(depth.before.as_deref(), 2)?,
+        parse_depth(depth.after.as_deref(), 1)?,
+    );
+    Ok(Json(json!({"nodes": nodes, "links": links})))
+}
+
+fn parse_depth(value: Option<&str>, default: usize) -> Api<usize> {
+    match value {
+        None => Ok(default),
+        Some("all") => Ok(usize::MAX),
+        Some(depth) => depth
+            .parse()
+            .map_err(|_| ApiError::invalid("图谱层数需要填非负整数或 all")),
+    }
+}
+
+#[derive(Deserialize)]
+struct NewLearner {
+    nickname: String,
+}
+
+async fn create_learner(State(app): State<App>, Json(input): Json<NewLearner>) -> Api {
+    let nickname = input.nickname.trim();
+    if nickname.is_empty()
+        || nickname.chars().count() > 24
+        || nickname.chars().any(char::is_control)
+    {
+        return Err(ApiError::invalid("请输入 1 到 24 个字符的昵称"));
+    }
+    let id = Uuid::new_v4().to_string();
+    app.db
+        .lock()
+        .map_err(ApiError::unavailable)?
+        .execute(
+            "INSERT INTO learner (id, nickname) VALUES (?1, ?2)",
+            (&id, nickname),
+        )
+        .map_err(ApiError::unavailable)?;
+    Ok(Json(json!({"id": id, "nickname": nickname})))
+}
+
+#[derive(Serialize)]
+struct SavedDiagnosis {
+    id: String,
+    updated_at: String,
+    first_topic: String,
+    answered: usize,
+    complete: bool,
+}
+
+async fn learner(State(app): State<App>, Path(id): Path<Uuid>) -> Api {
+    let id = id.to_string();
+    let db = app.db.lock().map_err(ApiError::unavailable)?;
+    let nickname: String = db
+        .query_row("SELECT nickname FROM learner WHERE id = ?1", [&id], |row| {
+            row.get(0)
+        })
+        .optional()
+        .map_err(ApiError::unavailable)?
+        .ok_or_else(ApiError::missing)?;
+    let mut statement = db.prepare("SELECT id, body, updated_at FROM diagnosis WHERE learner_id = ?1 ORDER BY updated_at DESC, rowid DESC LIMIT 100")
+        .map_err(ApiError::unavailable)?;
+    let rows = statement
+        .query_map([&id], |row| {
+            Ok((
+                row.get::<_, String>(0)?,
+                row.get::<_, String>(1)?,
+                row.get::<_, String>(2)?,
+            ))
+        })
+        .map_err(ApiError::unavailable)?;
+    let mut diagnoses = Vec::new();
+    for row in rows {
+        let (id, body, updated_at) = row.map_err(ApiError::unavailable)?;
+        let session: Session = serde_json::from_str(&body).map_err(ApiError::unavailable)?;
+        let report = session.report(&app.graph);
+        let first_topic = report
+            .focus
+            .first()
+            .and_then(|id| app.graph.topics.get(id))
+            .map_or("学习测评", |node| node.title.as_str())
+            .to_owned();
+        diagnoses.push(SavedDiagnosis {
+            id,
+            updated_at,
+            first_topic,
+            answered: report.answered,
+            complete: session.next(&app.graph).is_none(),
+        });
+    }
+    Ok(Json(
+        json!({"id": id, "nickname": nickname, "diagnoses": diagnoses}),
+    ))
+}
+
+#[derive(Deserialize)]
+struct Start {
+    topic: Option<String>,
+    scope: Option<Filter>,
+    budget: Option<usize>,
+}
+
+async fn start(State(app): State<App>, Path(learner): Path<Uuid>, Json(input): Json<Start>) -> Api {
+    let focus = match (input.topic, input.scope) {
+        (Some(topic), None) => vec![topic],
+        (None, Some(scope)) => app
+            .graph
+            .search(&scope)
+            .into_iter()
+            .map(|node| node.id.clone())
+            .collect(),
+        _ => return Err(ApiError::invalid("请选择单个知识点或一个筛选范围")),
+    };
+    let id = Uuid::new_v4();
+    let session = Session::start(
+        &app.graph,
+        focus,
+        input.budget.unwrap_or(16),
+        Some(id.as_u128() as u64),
+    )
+    .map_err(|e| ApiError::invalid(e.to_string()))?;
+    let body = serde_json::to_string(&session).map_err(ApiError::unavailable)?;
+    let id = id.to_string();
+    let db = app.db.lock().map_err(ApiError::unavailable)?;
+    let count = db
+        .execute(
+            "INSERT INTO diagnosis (id, learner_id, body)
+        SELECT ?1, id, ?3 FROM learner WHERE id = ?2",
+            (&id, learner.to_string(), body),
+        )
+        .map_err(ApiError::unavailable)?;
+    if count == 0 {
+        return Err(ApiError::missing());
+    }
+    Ok(Json(view(&app.graph, &id, &session)))
+}
+
+fn load(db: &Connection, learner: &str, id: &str) -> Api<Session> {
+    let body: String = db
+        .query_row(
+            "SELECT body FROM diagnosis WHERE learner_id = ?1 AND id = ?2",
+            (learner, id),
+            |row| row.get(0),
+        )
+        .optional()
+        .map_err(ApiError::unavailable)?
+        .ok_or_else(ApiError::missing)?;
+    serde_json::from_str(&body).map_err(ApiError::unavailable)
+}
+
+async fn resume(State(app): State<App>, Path((learner, id)): Path<(Uuid, Uuid)>) -> Api {
+    let db = app.db.lock().map_err(ApiError::unavailable)?;
+    let id = id.to_string();
+    let session = load(&db, &learner.to_string(), &id)?;
+    Ok(Json(view(&app.graph, &id, &session)))
+}
+
+async fn answer(
+    State(app): State<App>,
+    Path((learner, id)): Path<(Uuid, Uuid)>,
+    Json(submission): Json<Submission>,
+) -> Api {
+    let mut db = app.db.lock().map_err(ApiError::unavailable)?;
+    let learner = learner.to_string();
+    let id = id.to_string();
+    let transaction = db
+        .transaction_with_behavior(rusqlite::TransactionBehavior::Immediate)
+        .map_err(ApiError::unavailable)?;
+    let mut session = load(&transaction, &learner, &id)?;
+    let correction = session
+        .answer(&app.graph, &submission)
+        .map_err(|e| ApiError::invalid(e.to_string()))?;
+    let body = serde_json::to_string(&session).map_err(ApiError::unavailable)?;
+    transaction.execute("UPDATE diagnosis SET body = ?3, updated_at = CURRENT_TIMESTAMP WHERE learner_id = ?1 AND id = ?2",
+        (&learner, &id, body)).map_err(ApiError::unavailable)?;
+    transaction.commit().map_err(ApiError::unavailable)?;
+    Ok(Json(
+        json!({"correction": correction, "session": view(&app.graph, &id, &session)}),
+    ))
+}
+
+fn view(graph: &Catalog, id: &str, session: &Session) -> Value {
+    let report = session.report(graph);
+    let next = session.next(graph).map(VisibleQuestion::from);
+    let mut names = std::collections::BTreeMap::new();
+    let mut subjects = std::collections::BTreeMap::new();
+    for id in report.topics.keys() {
+        if let Some(topic) = graph.topics.get(id) {
+            names.insert(id, &topic.title);
+            subjects.insert(id, &topic.subject);
+        }
+    }
+    json!({"id": id, "next": next, "report": report, "names": names, "subjects": subjects})
+}

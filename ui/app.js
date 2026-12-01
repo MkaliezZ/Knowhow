@@ -1,0 +1,577 @@
+const byId = (id) => document.getElementById(id);
+const filters = byId('filters');
+const topics = byId('topics');
+const graph = byId('graph');
+const profileKey = 'jenny-knowledge-learner';
+const knownProfilesKey = 'jenny-knowledge-profiles';
+const statusNames = {
+  demonstrated: '已展示掌握', inconclusive: '证据不足', needs_practice: '需要补练', unseen: '未测',
+};
+const states = ['demonstrated', 'inconclusive', 'needs_practice', 'unseen'];
+let learner = localStorage.getItem(profileKey);
+const knownProfiles = new Map(JSON.parse(localStorage.getItem(knownProfilesKey) || '[]'));
+let session = null;
+let selected = '';
+let selectedTopic = null;
+let pageOffset = 0;
+let searchSerial = 0;
+let facetSerial = 0;
+let detailSerial = 0;
+let graphSerial = 0;
+let zoom = 1;
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function button(label, action, className) {
+  const control = element('button', label, className);
+  control.type = 'button';
+  control.addEventListener('click', () => run(async () => {
+    control.disabled = true;
+    try { await action(); } finally { control.disabled = false; }
+  }));
+  return control;
+}
+
+async function api(path, data) {
+  const options = data === undefined ? {} : {
+    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data),
+  };
+  const response = await fetch(path, options);
+  const body = await response.json();
+  if (!response.ok) throw new Error(body.error || '请求失败');
+  return body;
+}
+
+async function run(action) {
+  const notice = byId('notice');
+  notice.hidden = true;
+  try { await action(); } catch (error) {
+    notice.textContent = error.message;
+    notice.hidden = false;
+  }
+}
+
+function switchView(name) {
+  for (const section of ['library', 'practice', 'history']) byId(section).hidden = section !== name;
+  for (const control of document.querySelectorAll('[data-view]')) {
+    if (control.dataset.view === name) control.setAttribute('aria-current', 'page');
+    else control.removeAttribute('aria-current');
+  }
+}
+
+function filterValues() {
+  return Object.fromEntries([...new FormData(filters)].filter(([, val]) => val.trim()).map(([key, val]) => [key, val.trim()]));
+}
+
+async function loadFacets() {
+  const request = ++facetSerial;
+  const values = filterValues();
+  const params = new URLSearchParams();
+  for (const key of ['subject', 'band', 'grade', 'edition', 'volume']) if (values[key]) params.set(key, values[key]);
+  const facets = await api('/api/facets?' + params);
+  if (request !== facetSerial) return;
+  for (const key of ['unit', 'edition', 'volume']) byId(key + '-options').replaceChildren(...facets[key].map(value => {
+    const option = element('option'); option.value = value; return option;
+  }));
+}
+
+async function search(append = false) {
+  const request = ++searchSerial;
+  if (!append) pageOffset = 0;
+  const params = new URLSearchParams({ ...filterValues(), offset: pageOffset, limit: 60 });
+  const result = await api('/api/topics?' + params);
+  if (request !== searchSerial) return;
+  if (!append) topics.replaceChildren();
+  const groups = new Map();
+  for (const topic of result.items) {
+    const grade = params.get('grade') || topic.grade;
+    const unit = params.get('unit') || topic.unit;
+    const group = `${topic.subject} / ${grade} 年级 / ${unit}`;
+    if (!groups.has(group)) {
+      const section = document.createElement('details');
+      section.open = true;
+      section.append(element('summary', group));
+      groups.set(group, section);
+      topics.append(section);
+    }
+    const control = button(topic.title, () => select(topic.id), 'topic-button');
+    control.dataset.topic = topic.id;
+    control.setAttribute('aria-pressed', String(topic.id === selected));
+    groups.get(group).append(control);
+  }
+  pageOffset += result.items.length;
+  byId('more').hidden = pageOffset >= result.total;
+  if (!result.total) topics.append(element('p', '当前库中没有匹配的知识点。'));
+}
+
+async function select(id, updateHash = true) {
+  const request = ++detailSerial;
+  const result = await api('/api/topics/' + encodeURIComponent(id));
+  if (request !== detailSerial) return;
+  const { topic, source, sample_questions: samples } = result;
+  selected = id;
+  selectedTopic = topic;
+  switchView('library');
+  if (updateHash) history.replaceState(null, '', '#topic=' + encodeURIComponent(id));
+  for (const control of topics.querySelectorAll('button')) control.setAttribute('aria-pressed', String(control.dataset.topic === id));
+  const detail = byId('detail');
+  detail.replaceChildren(element('p', `${topic.subject} · ${topic.band} · 建议 ${topic.grade} 年级 · ${topic.unit}`, 'meta'),
+    element('h2', topic.title, 'lesson-title'), element('p', topic.goal), element('p', topic.explanation));
+  if (topic.mentor) detail.append(element('p', `语音课堂人物 ${topic.mentor}`, 'meta'));
+  const citation = element('p', undefined, 'source');
+  const url = element('a', source.label);
+  url.href = source.url;
+  url.referrerPolicy = 'no-referrer';
+  citation.append(url, ` · ${topic.section}`);
+  detail.append(citation);
+  for (const edition of topic.editions) {
+    const label = `${edition.name} · ${edition.volume} · ${edition.location}`;
+    const location = element('p', edition.reference ? undefined : label, 'source');
+    if (edition.reference) {
+      const link = element('a', edition.reader ? label + ' · 平台阅读' : label);
+      link.href = edition.reader || edition.reference;
+      link.referrerPolicy = 'no-referrer';
+      location.append(link);
+      if (edition.reader) {
+        const copy = button('复制原页地址', async () => {
+          try {
+            await navigator.clipboard.writeText(edition.reference);
+            copy.textContent = '原页地址已复制';
+          } catch {
+            const address = element('input');
+            address.readOnly = true;
+            address.value = edition.reference;
+            address.setAttribute('aria-label', '原页地址');
+            copy.replaceWith(address);
+            address.focus();
+            address.select();
+          }
+        }, 'source-copy');
+        copy.setAttribute('aria-live', 'polite');
+        location.append(' ', copy);
+      }
+    }
+    detail.append(location);
+  }
+  if (samples.length) {
+    const example = document.createElement('details');
+    example.append(element('summary', '看看例题'));
+    for (const item of samples) {
+      const answer = document.createElement('details');
+      answer.append(element('summary', '查看答案'), element('p', item.solution), element('p', item.feedback));
+      example.append(element('p', item.prompt));
+      if (item.figure) example.append(drawFigure(item.figure));
+      example.append(answer);
+    }
+    detail.append(example);
+  }
+  detail.append(button('测一下这个知识点', () => showStart({ topic: id }), 'primary'));
+  byId('graph-area').hidden = false;
+  await loadGraph();
+}
+
+async function loadGraph() {
+  if (!selected) return;
+  const request = ++graphSerial;
+  const result = await api(`/api/topics/${encodeURIComponent(selected)}/graph?before=${byId('depth').value}&after=1`);
+  if (request !== graphSerial) return;
+  const columns = new Map([[selected, 0]]);
+  const incoming = new Map();
+  for (const link of result.links) {
+    if (!incoming.has(link.unlocks)) incoming.set(link.unlocks, []);
+    incoming.get(link.unlocks).push(link);
+  }
+  for (const node of [...result.nodes].reverse()) {
+    const depth = columns.get(node.id);
+    if (depth === undefined || depth > 0) continue;
+    for (const link of incoming.get(node.id) || []) {
+      columns.set(link.prerequisite, Math.min(columns.get(link.prerequisite) ?? 0, depth - 1));
+    }
+  }
+  for (const link of result.links.filter(item => item.prerequisite === selected)) {
+    if (!columns.has(link.unlocks)) columns.set(link.unlocks, 1);
+  }
+  drawDiagram(graph, result.nodes, result.links, columns, selected);
+  const connections = crossSubjectConnections(result.nodes, result.links);
+  byId('graph-cross-subject').replaceChildren(...(connections ? [connections] : []));
+  setZoom(zoom);
+}
+
+function crossSubjectConnections(nodes, links) {
+  const points = new Map(nodes.map(node => [node.id, node]));
+  const entries = element('ul');
+  for (const link of links) {
+    const before = points.get(link.prerequisite);
+    const after = points.get(link.unlocks);
+    if (!before?.subject || !after?.subject || before.subject === after.subject) continue;
+    const item = element('li');
+    const relation = link.strength === 'required' ? '必要先修' : '有帮助的先修';
+    const beforeButton = button(`${before.subject} · ${before.title}`, () => select(before.id));
+    const afterButton = button(`${after.subject} · ${after.title}`, () => select(after.id));
+    item.append(beforeButton, ` → ${relation} → `, afterButton, element('p', link.reason));
+    entries.append(item);
+  }
+  if (!entries.childElementCount) return null;
+  const details = element('details', undefined, 'cross-subject-links');
+  details.open = true;
+  details.append(element('summary', '跨学科关联'), entries);
+  return details;
+}
+
+function drawDiagram(container, nodes, links, columns, current, roots = new Set()) {
+  const diagram = element('div', undefined, 'diagram');
+  const canvas = document.createElement('canvas');
+  canvas.setAttribute('aria-hidden', 'true');
+  diagram.append(canvas);
+  const boxes = new Map();
+  const subjects = new Map(nodes.map(node => [node.id, node.subject]));
+  const depths = [...new Set(columns.values())].sort((a, b) => a - b);
+  for (const depth of depths) {
+    const layer = element('div', undefined, 'layer');
+    for (const node of nodes.filter(item => columns.get(item.id) === depth)) {
+      const control = button(node.title, () => select(node.id));
+      if (node.subject) control.prepend(element('small', node.subject, 'diagram-subject'));
+      if (node.id === current) control.setAttribute('aria-current', 'true');
+      if (roots.has(node.id)) {
+        control.classList.add('root-gap');
+        control.setAttribute('aria-label', `${node.subject ? node.subject + '，' : ''}${node.title}，已定位的先修缺口`);
+      }
+      boxes.set(node.id, control);
+      layer.append(control);
+    }
+    diagram.append(layer);
+  }
+  container.replaceChildren(diagram);
+  container.dataset.width = diagram.scrollWidth;
+  canvas.width = diagram.scrollWidth;
+  canvas.height = diagram.scrollHeight;
+  const ctx = canvas.getContext('2d');
+  ctx.lineWidth = 1.5;
+  for (const link of links) {
+    const start = boxes.get(link.prerequisite);
+    const end = boxes.get(link.unlocks);
+    if (!start || !end) continue;
+    const x = start.offsetLeft + start.offsetWidth;
+    const y = start.offsetTop + start.offsetHeight / 2;
+    const endX = end.offsetLeft;
+    const endY = end.offsetTop + end.offsetHeight / 2;
+    ctx.strokeStyle = subjects.get(link.prerequisite) === subjects.get(link.unlocks) ? '#57858e' : '#8b5728';
+    ctx.setLineDash(link.strength === 'helpful' ? [5, 5] : []);
+    ctx.beginPath();
+    ctx.moveTo(x, y);
+    ctx.bezierCurveTo((x + endX) / 2, y, (x + endX) / 2, endY, endX, endY);
+    ctx.stroke();
+  }
+}
+
+function setZoom(value) {
+  zoom = Math.min(1.6, Math.max(0.55, value));
+  if (graph.firstElementChild) graph.firstElementChild.style.zoom = zoom;
+}
+
+let drag = null;
+graph.addEventListener('pointerdown', (event) => {
+  if (event.target.closest('button') || event.pointerType !== 'mouse') return;
+  drag = { x: event.clientX, y: event.clientY, left: graph.scrollLeft, top: graph.scrollTop };
+  graph.setPointerCapture(event.pointerId);
+});
+graph.addEventListener('pointermove', (event) => {
+  if (!drag) return;
+  graph.scrollLeft = drag.left + drag.x - event.clientX;
+  graph.scrollTop = drag.top + drag.y - event.clientY;
+});
+for (const name of ['pointerup', 'pointercancel', 'lostpointercapture']) graph.addEventListener(name, () => { drag = null; });
+
+function diagnosePath(id) {
+  const base = `/api/learners/${encodeURIComponent(learner)}/diagnoses`;
+  return id ? `${base}/${encodeURIComponent(id)}` : base;
+}
+
+function remember(profile) {
+  learner = profile.id;
+  localStorage.setItem(profileKey, learner);
+  knownProfiles.set(profile.id, profile.nickname);
+  localStorage.setItem(knownProfilesKey, JSON.stringify([...knownProfiles]));
+}
+
+function showStart(config = {}) {
+  switchView('practice');
+  const quiz = byId('quiz');
+  const actions = element('div', undefined, 'actions');
+  const budget = element('input');
+  budget.type = 'number'; budget.min = 2; budget.max = 100; budget.value = 16;
+  const budgetLabel = element('label', '最多答几题');
+  budgetLabel.append(budget);
+  actions.append(budgetLabel);
+  let nickname;
+  if (!learner) {
+    nickname = element('input');
+    nickname.value = '本机学习者'; nickname.maxLength = 24;
+    const label = element('label', '学习档案昵称');
+    label.append(nickname);
+    actions.append(label);
+  }
+  const scope = filterValues();
+  actions.append(button('开始诊断', async () => {
+    if (!budget.reportValidity()) return;
+    if (!learner) {
+      remember(await api('/api/learners', { nickname: nickname.value }));
+    }
+    session = await api(diagnosePath(), { ...(config.topic ? config : { scope: {
+      ...scope, ...(scope.grade ? { grade: Number(scope.grade) } : {}),
+    } }), budget: Number(budget.value) });
+    renderQuiz();
+  }, 'primary'));
+  quiz.replaceChildren(element('h2', config.topic ? selectedTopic?.title : '按目录筛选的范围测评'),
+    element('p', config.topic ? '先做当前知识点的题。答题结果可能引导你检查先修知识。' :
+      (Object.values(scope).join(' · ') || '当前库的全部学科'), 'meta'), actions);
+}
+
+function drawFigure(figure) {
+  const group = element('figure', undefined, 'question-figure');
+  const canvas = element('canvas');
+  canvas.width = figure.width;
+  canvas.height = figure.height;
+  canvas.setAttribute('aria-hidden', 'true');
+  const pen = canvas.getContext('2d');
+  pen.strokeStyle = '#004e61';
+  pen.fillStyle = '#19252b';
+  pen.lineWidth = 2;
+  pen.font = '15px sans-serif';
+  for (const mark of figure.marks) {
+    if (mark.type === 'line') {
+      pen.beginPath(); pen.moveTo(...mark.from); pen.lineTo(...mark.to); pen.stroke();
+    } else if (mark.type === 'rectangle') {
+      pen.strokeRect(...mark.from, mark.to[0] - mark.from[0], mark.to[1] - mark.from[1]);
+    } else if (mark.type === 'dot') {
+      pen.beginPath(); pen.arc(...mark.at, 4, 0, Math.PI * 2); pen.fill();
+    } else if (mark.type === 'label') {
+      pen.fillText(mark.text, ...mark.at);
+    }
+  }
+  group.append(canvas, element('figcaption', figure.caption));
+  return group;
+}
+
+function renderQuiz(correction) {
+  const quiz = byId('quiz');
+  quiz.replaceChildren();
+  if (correction) {
+    quiz.append(element('p', `${correction.correct ? '答对了。' : '这题需要再练。'}${correction.feedback}`, 'feedback'));
+    quiz.append(button(session.next ? '下一题' : '查看诊断报告', () => renderQuiz(), 'primary'));
+    return;
+  }
+  if (!session.next) { showReport(quiz); return; }
+  const item = session.next;
+  quiz.append(element('p', `已作答 ${session.report.answered} 题 / 上限 ${session.report.budget} 题`, 'meta'),
+    element('h2', session.names[item.topic] || item.topic), element('p', item.prompt, 'question'));
+  if (item.figure) quiz.append(drawFigure(item.figure));
+  const form = element('form');
+  const field = element('div');
+  if (item.options) {
+    for (const option of item.options) {
+      const input = element('input');
+      input.type = 'radio'; input.name = 'answer'; input.value = option; input.required = true;
+      const label = element('label', undefined, 'option');
+      label.append(input, document.createTextNode(option));
+      field.append(label);
+    }
+  } else {
+    const input = element('input');
+    input.inputMode = 'decimal'; input.name = 'answer'; input.required = true;
+    const label = element('label', item.unit ? `答案（${item.unit}）` : '填写数值');
+    label.append(input);
+    field.append(label);
+  }
+  let hintUsed = false;
+  const hint = document.createElement('details');
+  hint.append(element('summary', '需要一个提示'), element('p', item.hint));
+  hint.addEventListener('toggle', () => { hintUsed ||= hint.open; });
+  const submit = element('button', '提交答案', 'primary');
+  form.append(field, hint, submit);
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    run(async () => {
+      submit.disabled = true;
+      try {
+        const result = await api(diagnosePath(session.id) + '/answer', {
+          question: item.id, answer: new FormData(form).get('answer'), hint_used: hintUsed || hint.open,
+        });
+        session = result.session;
+        renderQuiz(result.correction);
+      } finally { submit.disabled = false; }
+    });
+  });
+  quiz.append(form);
+}
+
+function download(blob, name) {
+  const url = URL.createObjectURL(blob);
+  const link = element('a'); link.href = url; link.download = name;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function reportCounts(report) {
+  const values = Object.values(report.topics);
+  return Object.fromEntries(states.map(state => [state, values.filter(value => state === value).length]));
+}
+
+async function downloadImage(report, names) {
+  const qr = await api('/api/share-qr');
+  const canvas = element('canvas'); canvas.width = 1080; canvas.height = 1530;
+  const ctx = canvas.getContext('2d');
+  ctx.fillStyle = '#e0f0f2'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = '#19252b'; ctx.font = 'bold 70px sans-serif'; ctx.fillText('Jenny 学习报告', 72, 145);
+  ctx.font = '40px sans-serif';
+  const scope = report.focus.length === 1 ? (names[report.focus[0]] || '单点测评') : `${report.focus.length} 个知识点`;
+  ctx.fillText(scope, 72, 213, 930);
+  ctx.fillText(`已作答 ${report.answered} 题 · ${new Date().toLocaleDateString('zh-CN')}`, 72, 270);
+  const counts = reportCounts(report);
+  states.forEach((state, index) => ctx.fillText(`${statusNames[state]}  ${counts[state]}`, 75, 340 + index * 76));
+  ctx.fillText('建议学习顺序', 75, 735);
+  report.learning_path.slice(0, 5).forEach((id, index) => ctx.fillText(names[id] || id, 85, 810 + index * 72, 920));
+  const module = Math.floor(236 / (qr.width + 8));
+  const x = 72;
+  const y = 1240;
+  const size = (qr.width + 8) * module;
+  ctx.fillStyle = '#fff'; ctx.fillRect(x, y, size, size);
+  ctx.fillStyle = '#000';
+  qr.dark.forEach((dark, index) => {
+    if (dark) ctx.fillRect(x + (index % qr.width + 4) * module, y + (Math.floor(index / qr.width) + 4) * module, module, module);
+  });
+  ctx.fillStyle = '#19252b'; ctx.fillText('扫码了解 Jenny', x + size + 24, y + size / 2, 680);
+  canvas.toBlob((blob) => { if (blob) download(blob, 'jenny-学习报告.png'); });
+}
+
+function drawLearningPath(quiz, report, names, subjects) {
+  const depths = new Map();
+  const incoming = new Map();
+  for (const link of report.path_links) {
+    if (!incoming.has(link.unlocks)) incoming.set(link.unlocks, []);
+    incoming.get(link.unlocks).push(link);
+  }
+  for (const id of report.learning_path) {
+    const parents = incoming.get(id) || [];
+    depths.set(id, parents.reduce((depth, edge) => Math.max(depth, (depths.get(edge.prerequisite) ?? 0) + 1), 0));
+  }
+  const preview = element('div', undefined, 'learning-path-graph');
+  preview.setAttribute('aria-label', '先修学习路径图');
+  quiz.append(preview);
+  const nodes = report.learning_path.map(id => ({ id, title: names[id] || id, subject: subjects[id] }));
+  drawDiagram(preview, nodes, report.path_links, depths, null, new Set(report.roots));
+  const connections = crossSubjectConnections(nodes, report.path_links);
+  if (connections) quiz.append(connections);
+}
+
+function showReport(quiz) {
+  const { report, names, subjects = {} } = session;
+  quiz.append(element('h2', '诊断报告'), element('p', `已作答 ${report.answered} 题`, 'meta'));
+  const results = element('div', undefined, 'results');
+  const counts = reportCounts(report);
+  for (const state of states) {
+    const section = element('section');
+    section.append(element('h3', `${statusNames[state]} ${counts[state]}`));
+    const list = element('ul');
+    for (const [id, status] of Object.entries(report.topics)) if (state === status) list.append(element('li', names[id] || id));
+    section.append(list);
+    results.append(section);
+  }
+  quiz.append(results, element('h3', '已定位的先修缺口'), element('p', report.roots.map(id => names[id] || id).join('、') || '当前作答未能确认具体先修缺口。'));
+  quiz.append(element('h3', '建议学习顺序'));
+  if (report.learning_path.length) drawLearningPath(quiz, report, names, subjects);
+  const path = element('ol', undefined, 'text-path');
+  for (const id of report.learning_path) {
+    const item = element('li'); item.append(button(names[id] || id, () => select(id))); path.append(item);
+  }
+  if (report.learning_path.length) {
+    const textPath = document.createElement('details');
+    textPath.append(element('summary', '文字版路径'), path);
+    quiz.append(textPath);
+  }
+  if (!report.learning_path.length) quiz.append(element('p', '当前没有补学建议。'));
+  const actions = element('div', undefined, 'actions');
+  actions.append(button('导出 JSON', () => download(new Blob([JSON.stringify({ report, names, subjects }, null, 2)], { type: 'application/json' }), 'jenny-学习报告.json')),
+    button('打印', () => window.print()), button('保存分享图', () => downloadImage(report, names)));
+  quiz.append(actions);
+}
+
+async function showHistory() {
+  switchView('history');
+  const profile = byId('profile');
+  profile.replaceChildren();
+  if (learner) {
+    const record = await api('/api/learners/' + encodeURIComponent(learner));
+    remember(record);
+    const label = element('label', '选择学习者');
+    const selectProfile = element('select');
+    for (const [id, name] of knownProfiles) {
+      const option = element('option', name);
+      option.value = id;
+      option.selected = id === record.id;
+      selectProfile.append(option);
+    }
+    selectProfile.addEventListener('change', () => run(async () => {
+      learner = selectProfile.value;
+      await showHistory();
+    }));
+    label.append(selectProfile);
+    profile.append(label);
+    for (const entry of record.diagnoses) {
+      const row = element('div', undefined, 'record');
+      row.append(element('p', `${entry.first_topic} · 已答 ${entry.answered} 题 · ${entry.updated_at} UTC`),
+        button(entry.complete ? '查看报告' : '继续作答', async () => {
+          session = await api(diagnosePath(entry.id));
+          switchView('practice'); renderQuiz();
+        }));
+      profile.append(row);
+    }
+  } else {
+    profile.append(element('p', '创建学习档案后，可以保存和继续诊断。'));
+  }
+  const newProfile = document.createElement('details');
+  const name = element('input'); name.maxLength = 24; name.required = true;
+  const label = element('label', '昵称'); label.append(name);
+  const actions = element('div', undefined, 'actions');
+  actions.append(label, button('创建档案', async () => {
+    if (!name.reportValidity()) return;
+    remember(await api('/api/learners', { nickname: name.value }));
+    await showHistory();
+  }, 'primary'));
+  newProfile.append(element('summary', '添加学习者'), actions);
+  profile.append(newProfile);
+}
+
+filters.addEventListener('submit', (event) => { event.preventDefault(); run(() => search()); });
+for (const key of ['subject', 'band', 'grade', 'edition', 'volume']) filters.elements[key].addEventListener('change', () => run(loadFacets));
+byId('more').addEventListener('click', () => run(() => search(true)));
+byId('depth').addEventListener('change', () => run(loadGraph));
+byId('zoom-out').addEventListener('click', () => setZoom(zoom - 0.15));
+byId('zoom-in').addEventListener('click', () => setZoom(zoom + 0.15));
+byId('fit').addEventListener('click', () => setZoom(graph.clientWidth / Number(graph.dataset.width)));
+document.querySelector('[data-view=library]').addEventListener('click', () => switchView('library'));
+document.querySelector('[data-view=practice]').addEventListener('click', () => showStart());
+document.querySelector('[data-view=history]').addEventListener('click', () => run(showHistory));
+
+async function openLinkedTopic() {
+  const target = new URLSearchParams(location.hash.slice(1)).get('topic');
+  if (target) await select(target, false);
+}
+window.addEventListener('hashchange', () => run(openLinkedTopic));
+
+run(async () => {
+  const stats = await api('/api/coverage');
+  byId('metrics').textContent = `${Object.keys(stats.subjects).length} 门学科 · ${stats.topics} 个知识点 · ${stats.diagnostic_questions} 道诊断题 · ${stats.cross_subject_links} 条跨学科关联`;
+  for (const subject of Object.keys(stats.subjects)) filters.elements.subject.append(element('option', subject));
+  for (let grade = 1; grade <= 12; grade++) {
+    const option = element('option', `${grade} 年级`); option.value = String(grade);
+    filters.elements.grade.append(option);
+  }
+  await Promise.all([search(), loadFacets()]);
+  await openLinkedTopic();
+});

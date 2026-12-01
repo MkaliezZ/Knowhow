@@ -1,0 +1,66 @@
+{
+  "type": "FeatureCollection",
+  "name": "knowhow_gis_zones",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "A1",
+      "properties": {
+        "zone_id": "A1",
+        "zone_name": "甲区",
+        "population": 1200,
+        "area_km2": 2.0,
+        "park_ha": 6.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[1.00, 1.01], [1.01, 1.01], [1.01, 1.02], [1.00, 1.02], [1.00, 1.01]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "B2",
+      "properties": {
+        "zone_id": "B2",
+        "zone_name": "乙区",
+        "population": 900,
+        "area_km2": 1.0,
+        "park_ha": 2.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[1.01, 1.01], [1.02, 1.01], [1.02, 1.02], [1.01, 1.02], [1.01, 1.01]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "C3",
+      "properties": {
+        "zone_id": "C3",
+        "zone_name": "丙区",
+        "population": 1500,
+        "area_km2": 3.0,
+        "park_ha": 8.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[1.00, 1.00], [1.01, 1.00], [1.01, 1.01], [1.00, 1.01], [1.00, 1.00]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D4",
+      "properties": {
+        "zone_id": "D4",
+        "zone_name": "丁区",
+        "population": null,
+        "area_km2": 1.5,
+        "park_ha": 0.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[1.01, 1.00], [1.02, 1.00], [1.02, 1.01], [1.01, 1.01], [1.01, 1.00]]]
+      }
+    }
+  ]
+}

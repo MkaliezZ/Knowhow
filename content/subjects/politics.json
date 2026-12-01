@@ -1,0 +1,591 @@
+{
+  "sources": {},
+  "topics": [
+    {
+      "id": "politics.public-goods-nonexclusion",
+      "title": "从共享和排除难度识别公共物品特征",
+      "subject": "思想政治",
+      "grade": 10,
+      "band": "高中",
+      "unit": "市场与公共服务",
+      "section": "经济与社会 · 市场与政府",
+      "goal": "说明为何某些公共服务很难只由付费用户享受。",
+      "explanation": "公共物品的典型特点包括难以排除未付费者、多人使用通常不会明显减少其他人的使用机会。这是分析供给机制的一种模型。",
+      "source": "moe-senior-2020",
+      "aliases": []
+    },
+    {
+      "id": "politics.externality-cost-incidence",
+      "title": "区分交易者收益与外部影响",
+      "subject": "思想政治",
+      "grade": 10,
+      "band": "高中",
+      "unit": "市场与公共服务",
+      "section": "经济与社会 · 市场与政府",
+      "goal": "识别行动给未参与同意第三方带来的额外成本或收益。",
+      "explanation": "一项行为可能影响未参加交易的人。当影响没有充分计入交易者的得失时，可以用外部性概念分析。",
+      "source": "moe-senior-2020",
+      "aliases": []
+    },
+    {
+      "id": "politics.price-signal-vs-cost",
+      "title": "区分价格变化与变动原因的证据",
+      "subject": "思想政治",
+      "grade": 10,
+      "band": "高中",
+      "unit": "价格和资源配置",
+      "section": "经济与社会 · 市场机制",
+      "goal": "从供需和成本信息判断可支持哪些价格解释。",
+      "explanation": "价格高低能反映许多因素。仅观察价格变化，通常不能唯一确定供给、需求或成本究竟哪项发生变化。",
+      "source": "moe-senior-2020",
+      "aliases": []
+    },
+    {
+      "id": "politics.comparative-advantage-time",
+      "title": "用机会成本解释比较优势",
+      "subject": "思想政治",
+      "grade": 11,
+      "band": "高中",
+      "unit": "经济合作",
+      "section": "当代国际政治与经济 · 经济全球化",
+      "goal": "在两种产出之间比较每单位产出的放弃量。",
+      "explanation": "比较优势取决于谁为生产某项产出放弃较少的其他产出。产量绝对更高，并不保证对每件产品的机会成本都更小。",
+      "source": "moe-senior-2020",
+      "aliases": []
+    },
+    {
+      "id": "politics.premise-necessary-condition",
+      "title": "区分必要条件与充分条件",
+      "subject": "思想政治",
+      "grade": 11,
+      "band": "高中",
+      "unit": "推理与条件",
+      "section": "逻辑与思维 · 判断与推理",
+      "goal": "根据只有、只要等表达判断推理能走哪个方向。",
+      "explanation": "「只有 A，才 B」表示 B 成立要求 A。具备 A 也许还需要其他条件才能推出 B。",
+      "source": "moe-senior-2020",
+      "aliases": []
+    },
+    {
+      "id": "politics.counterexample-generalization",
+      "title": "用反例检验全称判断",
+      "subject": "思想政治",
+      "grade": 11,
+      "band": "高中",
+      "unit": "推理与证据",
+      "section": "逻辑与思维 · 科学思维",
+      "goal": "为所有、总是等断言寻找属于范围但不满足结论的例子。",
+      "explanation": "全称判断断言某个范围内每个对象都具有某性质。找到一个确在该范围却没有该性质的对象，就可以驳倒断言。",
+      "source": "moe-senior-2020",
+      "aliases": []
+    },
+    {
+      "id": "politics.facts-value-judgment",
+      "title": "在公共议题中区分事实与价值判断",
+      "subject": "思想政治",
+      "grade": 11,
+      "band": "高中",
+      "unit": "社会认识",
+      "section": "哲学与文化 · 价值判断与价值选择",
+      "goal": "辨认描述是什么的句子，和主张应当怎样的句子。",
+      "explanation": "事实判断可用资料核查。价值判断需要说明依据的价值考虑，例如公平、效率或公共利益。",
+      "source": "moe-senior-2020",
+      "aliases": []
+    },
+    {
+      "id": "politics.public-deliberation-feedback-cycle",
+      "title": "用反馈比较公共服务方案效果",
+      "subject": "思想政治",
+      "grade": 10,
+      "band": "高中",
+      "unit": "公共政策参与",
+      "section": "政治与法治 · 公共参与",
+      "goal": "提出可观察指标来检验一次公共服务调整。",
+      "explanation": "公共服务试行可以设定目标和观察指标。结合使用者反馈、付出的成本和实际效果，才能有依据地调整。",
+      "source": "moe-senior-2020",
+      "aliases": []
+    },
+    {
+      "id": "politics.inflation-price-basket",
+      "title": "用一篮子商品判断总体物价变化",
+      "subject": "思想政治",
+      "grade": 10,
+      "band": "高中",
+      "unit": "价格与购买力",
+      "section": "经济与社会 · 经济生活",
+      "goal": "区分一种商品涨价与总体物价水平上升。",
+      "explanation": "总体物价变化需要观察一组具有代表性的商品和服务。单个价格既可能随总体变化，也可能由自身条件造成。",
+      "source": "moe-senior-2020",
+      "aliases": []
+    },
+    {
+      "id": "politics.redistribution-targeting",
+      "title": "区分初次分配收入和再分配安排",
+      "subject": "思想政治",
+      "grade": 10,
+      "band": "高中",
+      "unit": "分配与公共服务",
+      "section": "经济与社会 · 收入分配与社会保障",
+      "goal": "从收入来源及转移渠道判断经济措施作用在哪个环节。",
+      "explanation": "在教学模型中，劳动者在生产和交换活动中获取工资等收入，属于初次分配。税收和某些公共转移支付可用于再分配。",
+      "source": "moe-senior-2020",
+      "aliases": []
+    },
+    {
+      "id": "politics.process-transparency-oversight",
+      "title": "通过公开标准和记录解释监督如何发生",
+      "subject": "思想政治",
+      "grade": 10,
+      "band": "高中",
+      "unit": "公共权力",
+      "section": "政治与法治 · 法治实践",
+      "goal": "说明可核对程序怎样帮助发现决定与规则不一致。",
+      "explanation": "有公开的规则、处理记录和适当反馈渠道，参与者能比较同类事项是否一致处理，并讨论具体差异。",
+      "source": "moe-senior-2020",
+      "aliases": []
+    },
+    {
+      "id": "politics.deductive-validity-truth",
+      "title": "区分推理形式有效与前提真实",
+      "subject": "思想政治",
+      "grade": 11,
+      "band": "高中",
+      "unit": "推理与条件",
+      "section": "逻辑与思维 · 演绎推理",
+      "goal": "分别检验从前提出结论的关系和给定前提事实。",
+      "explanation": "演绎有效要求前提全真时结论不可能为假。前提有没有现实证据，需要另行核查。",
+      "source": "moe-senior-2020",
+      "aliases": []
+    },
+    {
+      "id": "politics.hypothesis-alternative-evidence",
+      "title": "用新证据比较相互竞争的解释",
+      "subject": "思想政治",
+      "grade": 11,
+      "band": "高中",
+      "unit": "认识与证据",
+      "section": "哲学与文化 · 实践与认识",
+      "goal": "指出什么样的观察结果能区分两种解释。",
+      "explanation": "如果两种解释都能说明已知信息，应继续找能产生不同预期的现象，再比较新证据更支持哪一种。",
+      "source": "moe-senior-2020",
+      "aliases": []
+    }
+  ],
+  "links": [
+    {
+      "prerequisite": "politics.opportunity-cost",
+      "unlocks": "politics.comparative-advantage-time",
+      "strength": "required",
+      "reason": "先理解放弃的其他产出才能比较相对成本。"
+    },
+    {
+      "prerequisite": "politics.market-price-direction",
+      "unlocks": "politics.price-signal-vs-cost",
+      "strength": "helpful",
+      "reason": "供给和需求变化都可能体现在观察到的价格中。"
+    },
+    {
+      "prerequisite": "civics.public-deliberation",
+      "unlocks": "politics.public-deliberation-feedback-cycle",
+      "strength": "helpful",
+      "reason": "提出公共方案后，还需要收集试行证据。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "politics.public-goods-nonexclusion.q1",
+      "topic": "politics.public-goods-nonexclusion",
+      "prompt": "在不拥挤的开放街区，一个人享受路灯照明，会显著减少旁人的照明吗？",
+      "hint": "想想光照是否会被按人分完。",
+      "feedback": "公用照明可同时被多人利用，具有共享性。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "一定会减少等量照明",
+        "一般不会"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "politics.public-goods-nonexclusion.q2",
+      "topic": "politics.public-goods-nonexclusion",
+      "prompt": "一项应急预警通过公共广播覆盖社区。此情境哪个现象更符合难以排除使用者？",
+      "hint": "是否能轻易阻止未付费者接收？",
+      "feedback": "公共广播覆盖范围内通常不能逐人排除。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只有实名购票人每次都可以独听",
+        "附近未单独付费的人也能听见",
+        "预警一响其他人就永久听不见"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "politics.externality-cost-incidence.q1",
+      "topic": "politics.externality-cost-incidence",
+      "prompt": "工地夜间噪音影响没有参与交易的邻居休息。这是什么例子？",
+      "hint": "谁受到了影响却没参加交易？",
+      "feedback": "附近居民承受了交易产生的外部成本。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "交易之外的成本",
+        "工人的工资报酬",
+        "买方和卖方已分摊所有收益"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "politics.externality-cost-incidence.q2",
+      "topic": "politics.externality-cost-incidence",
+      "prompt": "商店装了便民雨棚，免费惠及路过避雨者。若这些人的收益不体现在租价中，可怎样描述？",
+      "hint": "路过者不是双方合同当事人。",
+      "feedback": "行为给交易之外的人带来收益。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "可能存在外部收益",
+        "一律是政府税收",
+        "一定不能有社会影响"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "politics.price-signal-vs-cost.q1",
+      "topic": "politics.price-signal-vs-cost",
+      "prompt": "一种水果价格明显上涨。只知道价格这一项，能断定供给一定减少吗？",
+      "hint": "需求是否也可能变化？",
+      "feedback": "价格上涨还可能与需求增加等因素有关。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "能",
+        "不能"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "politics.price-signal-vs-cost.q2",
+      "topic": "politics.price-signal-vs-cost",
+      "prompt": "若发现相同时间采购记录显示进货价上升，而顾客购买需求没有明显变化，哪一类解释更有依据？",
+      "hint": "找数据直接指向哪种变化。",
+      "feedback": "进货价上升支持成本解释，仍可考虑其他因素。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "顾客数量一定翻倍",
+        "价格一定由天气单独决定",
+        "成本因素参与了零售价变化"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "politics.comparative-advantage-time.q1",
+      "topic": "politics.comparative-advantage-time",
+      "prompt": "甲做一张海报放弃 2 张照片，乙放弃 5 张照片。谁在做海报上机会成本低？",
+      "hint": "比较做一张海报就要放弃多少张照片。",
+      "feedback": "甲放弃 2 张，小于乙的 5 张。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "乙",
+        "甲",
+        "一样低"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "politics.comparative-advantage-time.q2",
+      "topic": "politics.comparative-advantage-time",
+      "prompt": "甲做图和剪片都比乙快。是否能只凭这条信息判定甲对两种任务都有比较优势？",
+      "hint": "还需要比较两种产出之间的放弃比例。",
+      "feedback": "比较优势看相对成本，绝对生产速度不足以确定。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "不能",
+        "能"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "politics.premise-necessary-condition.q1",
+      "topic": "politics.premise-necessary-condition",
+      "prompt": "规则是「只有已预约才可进入展馆」。某人进入了展馆，按规则能推出什么？",
+      "hint": "「才可」规定的是进入的必要条件。",
+      "feedback": "遵守该规则时，进入意味着已预约。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "他一定第一个到馆",
+        "他肯定买了纪念品",
+        "他已预约"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "politics.premise-necessary-condition.q2",
+      "topic": "politics.premise-necessary-condition",
+      "prompt": "仍按上题规则，一个人已经预约。仅凭这条能断定他已经进入了吗？",
+      "hint": "预约保证了实际发生吗？",
+      "feedback": "预约是须具备的条件，现场入场可能还要满足别的条件。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "不能",
+        "能"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "politics.counterexample-generalization.q1",
+      "topic": "politics.counterexample-generalization",
+      "prompt": "断言「所有能浮在水面的物体都是木头」。哪个例子构成反例？",
+      "hint": "反例必须同时浮在水面且不是木头。",
+      "feedback": "空塑料瓶符合讨论范围，但材质不是木头。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "沉在水底的石头",
+        "漂浮的木片",
+        "漂浮的空塑料瓶"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "politics.counterexample-generalization.q2",
+      "topic": "politics.counterexample-generalization",
+      "prompt": "有人用十个支持性事例断言「这条规则永远成立」。怎样检验最有力？",
+      "hint": "只需一个真正反例就能检验断言。",
+      "feedback": "反例能揭示全称结论超出了证据支持的范围。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "把十个例子抄两遍",
+        "寻找满足前提却不符合结论的实际案例",
+        "只调查提出者的喜好"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "politics.facts-value-judgment.q1",
+      "topic": "politics.facts-value-judgment",
+      "prompt": "哪句更接近可以核实的事实陈述？",
+      "hint": "看哪句能由营业记录核查。",
+      "feedback": "第一句描述了时间和事件，第二句提出应当如何安排。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "图书馆上周周三闭馆两小时。",
+        "图书馆应当优先延长晚间开放。"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "politics.facts-value-judgment.q2",
+      "topic": "politics.facts-value-judgment",
+      "prompt": "两人同意一项措施会花 100 元，但分别强调效率或公平，因此意见不同。这说明什么？",
+      "hint": "分开看到的事实和采用的判断标准。",
+      "feedback": "成本事实相同，人们可以给不同价值因素不同权重。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "同一事实可以被不同的价值标准评价",
+        "两人必须有一方没有看到数字",
+        "价值意见可由金额自动决定"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "politics.public-deliberation-feedback-cycle.q1",
+      "topic": "politics.public-deliberation-feedback-cycle",
+      "prompt": "图书馆试行晚间开放。要了解是否满足晚到读者，较有关的指标是哪个？",
+      "hint": "指标应能反映试行目标。",
+      "feedback": "新增时段的使用与反馈能反映服务是否被需要。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "新增时段的到访人次与读者反馈",
+        "图书馆建筑的竣工年月",
+        "值班桌的颜色"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "politics.public-deliberation-feedback-cycle.q2",
+      "topic": "politics.public-deliberation-feedback-cycle",
+      "prompt": "一次改造后整体使用人数上升，但轮椅用户反映入口更难用。应怎样评估？",
+      "hint": "总体指标可能掩盖不同人群的变化。",
+      "feedback": "分群考察可以看见公共设施变化对不同使用者的影响。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "同时看总体变化和特定群体的可达性",
+        "只凭总体人数宣布所有人均受益",
+        "只看宣传标语是否提到无障碍"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "politics.counterexample-generalization.example-intro",
+      "topic": "politics.counterexample-generalization",
+      "prompt": "断言「所有能按时交稿的人都要提前一天完成」。同日完成且按时交稿的同学能说明什么？",
+      "hint": "",
+      "feedback": "同学属于按时交稿的人，却不具备提前一天完成的条件。",
+      "preview": true,
+      "type": "choice",
+      "options": [
+        "可以构成反例",
+        "与断言无关",
+        "证明所有人都提前一天"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "politics.inflation-price-basket.q1",
+      "topic": "politics.inflation-price-basket",
+      "prompt": "一本书涨价 10%，能仅凭这一项目断定总体物价也涨 10% 吗？",
+      "hint": "总体应代表很多常用商品和服务。",
+      "feedback": "一本书的变化不能代表整体。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "不能",
+        "能"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "politics.inflation-price-basket.q2",
+      "topic": "politics.inflation-price-basket",
+      "prompt": "若收入不变而一篮子常用物品普遍更贵，通常会出现什么？",
+      "hint": "收入能覆盖的实际商品数量是否变化？",
+      "feedback": "总体价格更高，同样收入的购买力下降。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "同样收入能买的这组物品减少",
+        "购买力必然提高",
+        "每种商品价格相同"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "politics.redistribution-targeting.q1",
+      "topic": "politics.redistribution-targeting",
+      "prompt": "员工按约定领取劳动报酬，此处主要是哪类收入形成？",
+      "hint": "报酬来自生产经营还是财政转移？",
+      "feedback": "劳动报酬是初次分配的常见形式。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "财政补助再分配",
+        "劳动参与下的初次分配",
+        "二者必定没有区别"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "politics.redistribution-targeting.q2",
+      "topic": "politics.redistribution-targeting",
+      "prompt": "某地用财政预算向符合条件家庭发救助金，主要通过哪类渠道？",
+      "hint": "资金由公共财政转给特定对象。",
+      "feedback": "这是再分配机制的一个例子。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "企业按工时发工资",
+        "家庭内部交换",
+        "公共转移支付"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "politics.process-transparency-oversight.q1",
+      "topic": "politics.process-transparency-oversight",
+      "prompt": "评价一项申请流程是否公平，哪种资料更有用？",
+      "hint": "需要比较预设规则和实际处理。",
+      "feedback": "记录可说明是否按已知规则执行。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "评审人员的喜好传言",
+        "报纸版面的颜色",
+        "公布的评审标准以及可核查的处理记录"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "politics.process-transparency-oversight.q2",
+      "topic": "politics.process-transparency-oversight",
+      "prompt": "发觉不同申请得到不同结果，能否只凭不同判断程序一定失当？",
+      "hint": "两项申请条件是否真正相同？",
+      "feedback": "若条件不同，合理规则也可导向不同结果。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "能，不同结果必然等于同案不同判",
+        "不能，还要比较申请情况和适用条件"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "politics.deductive-validity-truth.q1",
+      "topic": "politics.deductive-validity-truth",
+      "prompt": "「所有 A 都是 B，甲是 A，因此甲是 B。」主要说明什么？",
+      "hint": "先把形式关系和前提核查分开。",
+      "feedback": "前提全真时结论由形式保证。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "在前提为真时结论必须成立",
+        "无需核查现实中甲是否真是 A"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "politics.deductive-validity-truth.q2",
+      "topic": "politics.deductive-validity-truth",
+      "prompt": "若观察发现「甲是 A」这一前提实际不成立，能否据此证明所用推理形式无效？",
+      "hint": "哪一部分出错，是形式还是前提？",
+      "feedback": "前提失实不会自动使有效形式变成无效。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "不能",
+        "能"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "politics.hypothesis-alternative-evidence.q1",
+      "topic": "politics.hypothesis-alternative-evidence",
+      "prompt": "猜公交迟到因为下雨或修路。哪类记录有助于区分？",
+      "hint": "要比较解释涉及的条件。",
+      "feedback": "天气和施工记录可连到到站时间形成比较。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "车辆座位颜色的一张照片",
+        "同线路不同天气、维修条件的到站记录",
+        "车站名字的字数"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "politics.hypothesis-alternative-evidence.q2",
+      "topic": "politics.hypothesis-alternative-evidence",
+      "prompt": "两种解释对下一次观察都作相同预测。仅记下这个结果能否区分两者？",
+      "hint": "相同预期无法互相排除。",
+      "feedback": "还需要寻找两种解释给出不同结果的情境。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "能",
+        "不能"
+      ],
+      "correct": 1
+    }
+  ]
+}

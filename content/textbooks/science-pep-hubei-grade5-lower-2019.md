@@ -1,0 +1,70 @@
+# 人教／鄂教版《科学》五年级下册逐课核验
+
+依据[国家中小学智慧教育平台电子教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc)的封面、版权页、目录与正文。封面标注国家教材委员会专家委员会 **2019 年审核通过**；封底 ISBN **978-7-107-35116-7**。人民教育出版社、湖北教育出版社。该册为平台现行审核版（2017 年版课标）。
+
+核对范围为印刷第 **2–62 页**（PDF 共 66 页；平台阅读器页数比印刷页多 3，例如印刷第 2 页对应阅读器第 5 页）。目录的五个单元已核对；本文件逐课登记第一至五单元（印刷第 2–62 页），全册 16 课已登记。
+
+**读表：**「主活动」指已找到对应主要环节的基础与迁移题；「部分」指已有子目标或通用方法证据，还缺专用题。`知识点ID.题号后缀` 为完整题号；目录筛选按课定位科学知识点，诊断仍按知识点抽题。实作列写应留存的作品、读数或观察记录，待学生实际完成后核验。
+
+## 第一单元 昼夜与四季
+
+[单元首页（第 2 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=5) · [单元回顾（第 10 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=13)。用第 1–3 课的昼夜交替、日出先后和四季形成题复习；提交地球仪模拟记录、昼夜半球图、日出先后比较和四季影长记录。
+
+| 课名与印刷页 | 已核对的诊断内容 | 知识点与题号后缀 | 实作留证 | 待补证据 |
+| --- | --- | --- | --- | --- |
+| [第1课 白天与黑夜](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=6)（3–4） | **主活动**：列举昼夜交替中有规律的变化（第 3 页）；对昼夜交替的成因提出猜想（第 4 页）；用地球仪和灯模拟地球与太阳，检验是太阳绕地球还是地球自转（第 4 页）；查阅资料，认识地球自转一周约 24 小时、朝向太阳一侧为白天、背对太阳一侧为黑夜（第 4 页）。 | `science.day-night-earth-spin`：`q1`、`q2`、`followup-01`、`followup-02` | 记录一天中气温、影长、月亮位置等变化；用地球仪和灯做昼夜交替模拟并画亮暗半球；查资料说明地球自转方向和周期；用模型解释同一时刻不同地点为何昼夜不同。 | 模拟实验须现场核验；地球仪转动方向、灯的位置和观察点要标清，不能把“太阳绕地球转”的视觉现象当作真实运动。 |
+| [第2课 谁先看到日出](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=8)（5–6） | **主活动**：从北京和乌鲁木齐日出时间不同提出问题（第 5 页）；在地球仪上找出两地并判断东西位置（第 5 页）；用手电筒和地球仪模拟地球自转，研究哪里先被照亮（第 6 页）；认识地球绕地轴自西向东自转，东边比西边先迎来日出（第 6 页）；了解地轴是假想轴（第 6 页）。 | `science.apparent-sky-motion-earth-rotation`：`q1`、`q2`、`q3`、`q4` | 在地球仪上标北京和乌鲁木齐，判断东西方向；用灯和地球仪模拟自转，记录哪座城市先进入亮区；画出自转方向与日出先后的关系；查两地实际日出时间对比。 | 模拟实验须现场核验；自转方向要从北极上空和地球仪标记两方面核对，不能把“东边先看到日出”误解为太阳绕地球转。 |
+| [第3课 四季的形成](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=10)（7–10） | **主活动**：从四季气温和影长变化提出太阳照射角度问题（第 7 页）；查阅地球公转、地轴倾斜和指向不变（第 8 页）；用地球仪绕灯公转，比较 A、B、C、D 四个位置影子长度和照射角度（第 8 页）；归纳四季由地球公转和地轴倾斜造成（第 8 页）；了解二十四节气（第 9 页）。 | `science.solar-noon-season-same-rod`：`q1`、`q2`、`q3`、`q4`<br>`science.orbit-rotation-cycle-distinct`：`q1`、`q2`、`q3`、`q4`<br>`science.earth-axis-orbit-almost-parallel`：`q1`、`q2`、`q3`、`q4`<br>`science.read-daylight-hours-from-log`：`q1`、`q2`、`q3`、`q4`<br>`science.solar-beam-angle-area-energy`：`q1`、`q2`、`q3`、`q4`<br>`science.solar-terms-and-seasonal-cycle`：`z-pep-5b-season-01`、`z-pep-5b-season-02`、`z-pep-5b-season-04` | 记录不同季节正午影长；用地球仪和灯模拟公转，标出四个位置并比较影长；画地轴倾斜和太阳照射角度示意图；整理二十四节气顺序和一条农事谚语。 | 公转模拟须现场核验；地轴倾斜方向和空间指向要保持不变，四个位置要标清，不能把四季成因只归于地球离太阳远近。 |
+
+## 第二单元 能量的转化
+
+[单元首页（第 11 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=14) · [单元回顾（第 28 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=31)。用第 4–7 课的电灯、电磁铁、电动机和能量转化题复习；提交电灯能量转化记录、电磁铁实验、简易电动机制作和能量转化玩具。
+
+| 课名与印刷页 | 已核对的诊断内容 | 知识点与题号后缀 | 实作留证 | 待补证据 |
+| --- | --- | --- | --- | --- |
+| [第4课 电灯的能量转化](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=15)（12–14） | **主活动**：观察白炽灯、荧光灯和 LED 灯，比较相同点和不同点（第 12 页）；用手电筒代替电灯感受和测量附近温度变化，认识电能转化为热能和光能（第 13 页）；了解油灯、蜡烛、煤气灯到爱迪生白炽灯、现代电灯的发明过程（第 13 页）；了解紫外线灭蚊灯、红外线理疗灯、植物育苗灯等不同用途电灯的能量转化（第 14 页）。 | `science.energy-chain-device-outputs`：`q1`、`q2`、`q3`、`q4`<br>`science.electric-lamp-energy-conversion`：`z-pep-5b-lamp-01`、`z-pep-5b-lamp-02`、`z-pep-5b-lamp-03`、`z-pep-5b-lamp-04` | 观察并画三种电灯；用手电筒做温度变化测量并记录；整理照明器具发展时间线，写每种器具的能量转化；调查一种特殊用途电灯并说明能量转化。 | 通电和测温实验须现场核验；使用手电筒代替市电电灯，避免触摸发热灯泡，温度计读数要平视。 |
+| [第5课 电磁铁的能量转化](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=18)（15–19） | **主活动**：拆看音箱，发现线圈和喇叭（第 15 页）；用漆包线、铁钉、电池制作电磁铁，磨漆、同向绕线、连接开关（第 16 页）；研究电磁铁通电有磁性、两端极性与电池方向和绕线方式有关、磁力与电池节数和匝数有关（第 17 页）；分析音箱、电磁起重机、电话、磁悬浮列车中的能量转化（第 18 页）；制作简易电铃（第 19 页）。 | `science.energy-chain-device-outputs`：`q1`、`q2`、`q3`、`q4`<br>`science.electromagnet-magnetization-and-strength`：`z-pep-5b-emag-01`、`z-pep-5b-emag-02`、`z-pep-5b-emag-03`、`z-pep-5b-emag-04` | 制作电磁铁并检验吸引铁制品；改变电池方向和绕线方向，记录磁极；改变电池节数和线圈匝数，比较吸引回形针数量；分析一种电磁铁装置的能量转化。 | 电磁铁实验须现场核验；控制通电时间防止过热，电池和导线不能短路，铁钉和细小零件要注意安全。 |
+| [第6课 小电动机转起来](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=23)（20–22） | **主活动**：拆开电动机，观察磁铁、线圈等结构（第 20 页）；用线圈、磁铁、曲别针、电池制作简易电动机（第 21 页）；研究有磁铁和无磁铁、磁铁与线圈距离对转动的影响（第 21 页）；分析电动机工作时电能转化为机械运动（第 21 页）；调查家用电器中的电动机（第 22 页）。 | `science.motor-output-motion-energy`：`q1`、`q2`、`q3`、`q4`<br>`science.motor-structure-and-speed`：`z-pep-5b-motor-01`、`z-pep-5b-motor-02`、`z-pep-5b-motor-03`、`z-pep-5b-motor-04` | 画电动机结构；制作简易电动机并记录是否转动；改变磁铁有无和距离，比较转速；调查 3 种装有电动机的电器并说明能量转化。 | 电动机和电池实验须现场核验；避免导线短路和长时间通电发热，使用工具要注意安全。 |
+| [第7课 能量转化和能量传递](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=26)（23–27） | **主活动**：调查击鼓、篝火、萤火虫等能量转化（第 23 页）；分析打电话、太阳能电灯发光中能量是否只能单向转化（第 24 页）；通过拍手、扭铁丝、摩擦尺子吸纸屑感受能量转化和传递（第 24 页）；制作弹力小车并分析运动中的能量转化（第 25 页）；用绳系重物观察能量传递（第 25 页）；归纳不同形式能量可相互转化、可从一物体传给另一物体（第 25 页）；制作能量转化玩具（第 26–27 页）。 | `science.energy-chain-device-outputs`：`q1`、`q2`、`q3`、`q4`<br>`science.spring-stored-motion-release-record`：`q1`、`q2`、`q3`、`q4`<br>`science.energy-transfer-and-conversion-examples`：`z-pep-5b-energy-01`、`z-pep-5b-energy-02`、`z-pep-5b-energy-03`、`z-pep-5b-energy-04` | 列出 5 种生活中的能量转化并画能量链；做拍手、扭铁丝、摩擦起电等感受实验；制作弹力小车并记录能量转化；用重物摆观察能量传递。 | 摩擦、弹力和重物实验须现场核验；注意扭铁丝和重物摆的安全，不能用高温或带电部件做感受实验。 |
+
+## 第三单元 健康生活
+
+[单元首页（第 29 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=32) · [单元回顾（第 40 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=43)。用第 8–10 课的感知反应、脑功能和健康习惯题复习；提交刺激反应记录、脑功能活动记录、身高曲线和作息表。
+
+| 课名与印刷页 | 已核对的诊断内容 | 知识点与题号后缀 | 实作留证 | 待补证据 |
+| --- | --- | --- | --- | --- |
+| [第8课 人的感知与反应](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=33)（30–32） | **主活动**：列举看相声、闻香味、碰冰冷物体、看杨梅等刺激下的反应（第 30 页）；体验光、声、冷热刺激，找出眼、耳、皮肤等感觉器官和相应反应（第 31 页）；讨论感觉器官的保护（第 31 页）；了解视觉暂留和电影、动画原理（第 32 页）。 | `science.paired-food-sensory-clue-combine`：`q1`、`q2`、`q3`、`q4`<br>`science.sensory-brain-response-sequence`：`q1`、`q2`、`q3`、`q4`、`z-2025-01`<br>`science.sensory-organs-stimulus-response`：`z-pep-5b-sense-01`、`z-pep-5b-sense-02`、`z-pep-5b-sense-03`、`z-pep-5b-sense-04` | 做光、声、冷热刺激体验并记录感觉器官和反应；画刺激—感觉器官—反应流程；调查一种感觉器官的保护方法；做视觉暂留小玩具。 | 冷热和触觉体验须现场核验；水温不能过高，噪声不能过大，尊重有听觉或视觉障碍者的体验。 |
+| [第9课 脑的功能](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=36)（33–35） | **主活动**：认识大脑、小脑、脑干的位置和形态（第 33 页）；用反应尺、快速记数体会大脑功能，用走平衡木、金鸡独立体会小脑功能（第 34 页）；了解大脑负责思维记忆和感觉反应、小脑维持平衡协调运动、脑干维持心跳呼吸（第 35 页）；讨论保护脑的方法（第 35 页）。 | `science.sensory-brain-response-sequence`：`q1`、`q2`、`q3`、`q4`、`z-2025-01`<br>`science.brain-parts-and-functions`：`z-pep-5b-brain-01`、`z-pep-5b-brain-02`、`z-pep-5b-brain-03`、`z-pep-5b-brain-04`、`z-pep-5b-brain-05` | 画人脑三部分并标功能；做反应尺和快速记数游戏并记录；做平衡活动并记录；列出保护脑的 3 条做法。 | 平衡和反应游戏须现场核验；活动场地要安全，避免推搡和跌倒，反应尺不能挥向他人面部。 |
+| [第10课 保护我们的身体](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=39)（36–39） | **主活动**：收集身高数据并画折线图，发现生长规律（第 36 页）；测量身高体重，计算体重指数并与标准比较（第 36–37 页）；了解婴儿期、幼儿期、少年期、青春期、成年期、老年期和青春期变化（第 37 页）；记录一周生活，养成健康生活习惯（第 38 页）；了解近视眼形成和用眼卫生（第 39 页）。 | `science.daily-habits-traceable-record`：`q1`、`q2`、`q3`、`q4`<br>`science.growth-bmi-and-healthy-habits`：`z-pep-5b-grow-01`、`z-pep-5b-grow-02`、`z-pep-5b-grow-03`、`z-pep-5b-grow-04`、`z-pep-5b-grow-05` | 画自己的身高变化折线图；测身高体重并计算体重指数；记录一周睡眠、饮食、运动和学习；制订作息时间表；调查用眼卫生和近视预防。 | 身高体重测量须现场核验并注意隐私；BMI 只作筛查参考，不能替代医学判断，数据不要公开比较。 |
+
+## 第四单元 简单机械
+
+[单元首页（第 41 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=44) · [单元回顾（第 55 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=58)。用第 11–14 课的杠杆、滑轮、轮轴和斜面题复习；提交杠杆尺平衡记录、滑轮测力记录、轮轴比较和斜面坡度实验。
+
+| 课名与印刷页 | 已核对的诊断内容 | 知识点与题号后缀 | 实作留证 | 待补证据 |
+| --- | --- | --- | --- | --- |
+| [第11课 杠杆](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=45)（42–44） | **主活动**：用撬棒撬涂料桶盖，认识杠杆是能绕固定支点转动的硬杆（第 42 页）；用杠杆尺研究支点、动力点、阻力点和平衡规律（第 43 页）；研究重物到支点距离对省力的影响（第 43 页）；调查指甲刀、剪刀、起子、钳子、镊子、杆秤、扁担等生活中的杠杆（第 44 页）。 | `science.lever-support-effort-load-locate`：`q1`、`q2`、`q3`、`q4`<br>`science.lever-types-and-balance`：`z-pep-5b-lever-01`、`z-pep-5b-lever-02`、`z-pep-5b-lever-03`、`z-pep-5b-lever-04` | 用杠杆尺挂不同数量钩码使杠杆平衡，记录两侧位置和数量；改变重物到支点距离，比较用力；画撬棒、剪刀、镊子的支点、动力点和阻力点；调查一种杠杆工具并判断省力或费力。 | 杠杆尺和撬棒实验须现场核验；钩码、撬棒和剪刀使用要注意安全，平衡实验要轻放轻取。 |
+| [第12课 滑轮](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=48)（45–48） | **主活动**：观察旗杆顶部和起重机上的滑轮，认识滑轮是周边有槽的轮子（第 45–46 页）；区分定滑轮和动滑轮（第 46 页）；组装定滑轮、动滑轮和滑轮组，用测力计比较用力方向和大小（第 46–47 页）；解释旗杆和起重机为什么分别使用定滑轮和滑轮组（第 47 页）；制作升旗装置模型（第 48 页）。 | `science.fixed-pulley-force-direction`：`q1`、`q2`、`q3`、`q4`<br>`science.moving-pulley-supported-strands`：`q1`、`q2`、`q3`、`q4`<br>`science.pulley-systems-and-force`：`z-pep-5b-pulley-01`、`z-pep-5b-pulley-02`、`z-pep-5b-pulley-03`、`z-pep-5b-pulley-04` | 组装定滑轮和动滑轮，记录测力计读数和用力方向；比较直接提起、定滑轮、动滑轮和滑轮组；画滑轮组绕线图；制作升旗装置模型。 | 滑轮和测力计实验须现场核验；支架要稳固，绳结要牢，避免钩码坠落，测力计使用前要校零。 |
+| [第13课 轮轴](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=52)（49–51） | **主活动**：观察螺丝刀、水龙头、方向盘，认识轮轴由大轮和同心细轴组成（第 49 页）；用拧瓶子游戏体会轮轴作用（第 50 页）；用测力计比较直接提起、以轮带轴和以轴带轮的用力（第 50 页）；调查生活中的轮轴并分析用力情况（第 51 页）。 | `science.axle-radius-effort-application`：`q1`、`q2`、`q3`、`q4`<br>`science.wheel-axle-torque`：`z-pep-5b-axle-01`、`z-pep-5b-axle-02`、`z-pep-5b-axle-03`、`z-pep-5b-axle-04` | 观察并画螺丝刀、水龙头、方向盘的轮和轴；做拧瓶子游戏；用轮轴装置比较以轮带轴和以轴带轮的测力计读数；调查 3 种轮轴工具。 | 轮轴和测力计实验须现场核验；瓶子、螺丝刀等工具使用要注意安全，测力计要匀速拉动并平视读数。 |
+| [第14课 斜面](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=55)（52–54） | **主活动**：比较竖直提起和沿斜面拉动重物的测力计读数，认识斜面是简单机械（第 52 页）；改变斜面坡度，研究拉力变化（第 53 页）；观察螺钉螺纹与斜面的相似之处，用三角形纸缠绕铅笔模拟（第 53 页）；分析螺丝刀拧螺钉用到的简单机械（第 53 页）；调查生活中的斜面（第 54 页）。 | `science.ramp-effort-distance-tradeoff`：`q1`、`q2`、`q3`、`q4`<br>`science.inclined-plane-tradeoff`：`z-pep-5b-ramp-01`、`z-pep-5b-ramp-02`、`z-pep-5b-ramp-03`、`z-pep-5b-ramp-04` | 用测力计测竖直提起和沿斜面拉动的力；改变坡度重复测量并记录；用三角形纸和铅笔模拟螺纹；调查坡道、螺钉、楼梯等斜面应用。 | 测力计和斜面实验须现场核验；重物要固定牢，匀速拉动并平视读数，使用螺钉和螺丝刀时注意安全。 |
+
+## 第五单元 制作省力装置
+
+[单元首页（第 56 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=59) · [单元回顾（第 62 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=65)。用第 15–16 课的设计制作、测试改进和工程报告题复习；提交设计图、模型、测力记录、改进前后对比和工程设计报告。
+
+| 课名与印刷页 | 已核对的诊断内容 | 知识点与题号后缀 | 实作留证 | 待补证据 |
+| --- | --- | --- | --- | --- |
+| [第15课 设计与制作](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=60)（57–59） | **主活动**：面对“设计能提升重物的省力装置”任务，调查起重机、脚手架斜面、施工升降机等机械（第 57 页）；设计装置并画设计图（第 58 页）；选择材料和工具制作模型（第 58 页）；交流设计图和模型，指出优点和需改进处（第 58 页）；了解詹天佑和“人”字形铁路（第 59 页）。 | `science.sketch-location-assembly-annotation`：`q1`、`q2`、`q3`、`q4`<br>`science.paper-parts-layout-motion-clearance`：`q1`、`q2`、`q3`、`q4`、`z-stage-goal-01`<br>`science.engineering-design-process-and-drawing`：`z-pep-5b-design-01`、`z-pep-5b-design-02`、`z-pep-5b-design-03`、`z-pep-5b-design-04` | 写清任务要求和限制；调查 2–3 种提升机械并记录特点；画带部件位置、连接和尺寸的设计图；列材料清单并制作模型；与同伴交流设计优缺点。 | 设计和制作须现场核验；使用剪刀、美工刀和重物要注意安全，模型要能稳定放置并便于测试。 |
+| [第16课 测试与改进](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc&page=63)（60–62） | **主活动**：确定测力计放在哪里，测量每个装置提升重物的用力（第 60 页）；测量不用装置直接提起重物的力（第 61 页）；比较测试结果，分析装置是否省力和需要改进处（第 61 页）；改进设计和模型，如加滑轮、降低支架使绳索与斜面平行（第 61 页）；完成工程设计报告（第 61 页）；归纳工程任务八个主要环节（第 62 页）。 | `science.prototype-before-after-same-test`：`q1`、`q2`、`q3`、`q4`<br>`science.device-testing-and-engineering-report`：`z-pep-5b-test-01`、`z-pep-5b-test-02`、`z-pep-5b-test-03`、`z-pep-5b-test-04` | 用测力计测直接提起和用装置提升的力；记录读数并比较；针对一条不足改进后同条件复测；填写工程设计报告；用流程图整理工程环节。 | 测力和改进须现场核验；测力计要校零、匀速拉动并平视读数，重物不能过重，改进后要保持相同测试条件。 |
+
+## 实作核验记录
+
+| 课次、日期及资料来源 | 学生实际做了什么 | 原图、读数或作品 | 同伴或教师核对 | 仍待查证 |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
+## 本册缺项
+
+- 第一至五单元已登记 16 课、35 个知识点、143 道题：其中新编 57 道，复用 86 道；十六课均有基础与迁移题。
+- 全册 16 课已逐课登记；其余册次和课堂实作也待补。
+- 课堂实作、单元回顾的学生独立表现和长期观察，须另据实作记录核验。
