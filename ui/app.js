@@ -80,6 +80,26 @@ async function loadFacets() {
   }));
 }
 
+function displayedGrade(topic, params) {
+  const grade = params.get('grade');
+  if (grade) return `${grade} 年级`;
+  const edition = params.get('edition');
+  const volume = params.get('volume');
+  if (!edition && !volume) return `${topic.grade} 年级`;
+  const band = params.get('band');
+  const unit = params.get('unit');
+  const grades = new Set();
+  for (const placement of topic.editions) {
+    if ((edition && edition !== placement.name) || (volume && volume !== placement.volume)) continue;
+    if (unit && unit !== (placement.unit || topic.unit) && unit !== placement.chapter) continue;
+    const year = placement.grade ?? topic.grade;
+    const schoolBand = placement.band ?? (year <= 6 ? '小学' : year <= 9 ? '初中' : '高中');
+    if (!band || band === schoolBand) grades.add(year);
+  }
+  if (grades.size > 1) return '适用多个年级';
+  return `${grades.values().next().value ?? topic.grade} 年级`;
+}
+
 async function search(append = false) {
   const request = ++searchSerial;
   if (!append) pageOffset = 0;
@@ -89,9 +109,9 @@ async function search(append = false) {
   if (!append) topics.replaceChildren();
   const groups = new Map();
   for (const topic of result.items) {
-    const grade = params.get('grade') || topic.grade;
+    const grade = displayedGrade(topic, params);
     const unit = params.get('unit') || topic.unit;
-    const group = `${topic.subject} / ${grade} 年级 / ${unit}`;
+    const group = `${topic.subject} / ${grade} / ${unit}`;
     if (!groups.has(group)) {
       const section = document.createElement('details');
       section.open = true;
@@ -130,7 +150,7 @@ async function select(id, updateHash = true) {
   citation.append(url, ` · ${topic.section}`);
   detail.append(citation);
   for (const edition of topic.editions) {
-    const label = `${edition.name} · ${edition.volume} · ${edition.location}`;
+    const label = [edition.name, edition.band, edition.volume, edition.location].filter(Boolean).join(' · ');
     const location = element('p', edition.reference ? undefined : label, 'source');
     if (edition.reference) {
       const link = element('a', edition.reader ? label + ' · 平台阅读' : label);

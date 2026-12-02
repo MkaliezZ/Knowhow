@@ -53,6 +53,8 @@ pub struct Edition {
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub grade: Option<u8>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub band: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
     pub unit: Option<String>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub chapter: Option<String>,
@@ -214,22 +216,24 @@ fn band_for_grade(grade: u8) -> &'static str {
 }
 
 impl Filter {
-    fn matches_level(&self, grade: u8) -> bool {
+    fn matches_level(&self, grade: u8, band: &str) -> bool {
         self.grade.is_none_or(|value| value == grade)
-            && self
-                .band
-                .as_deref()
-                .is_none_or(|value| value == band_for_grade(grade))
+            && self.band.as_deref().is_none_or(|value| value == band)
     }
 
     pub fn matches_edition_level(&self, topic: &Topic, edition: &Edition) -> bool {
-        self.matches_level(edition.grade.unwrap_or(topic.grade))
+        let grade = edition.grade.unwrap_or(topic.grade);
+        let band = edition
+            .band
+            .as_deref()
+            .unwrap_or_else(|| band_for_grade(grade));
+        self.matches_level(grade, band)
     }
 
     pub fn units_for<'a>(&'a self, topic: &'a Topic) -> impl Iterator<Item = &'a str> + 'a {
         let by_textbook = self.edition.is_some() || self.volume.is_some();
-        let canonical =
-            (!by_textbook && self.matches_level(topic.grade)).then_some(topic.unit.as_str());
+        let canonical = (!by_textbook && self.matches_level(topic.grade, &topic.band))
+            .then_some(topic.unit.as_str());
         let placements = topic.editions.iter().filter(move |edition| {
             by_textbook
                 && self.matches_edition_level(topic, edition)
@@ -449,6 +453,10 @@ impl Catalog {
                         && !edition.volume.trim().is_empty()
                         && !edition.location.trim().is_empty()
                         && edition.grade.is_none_or(|grade| (1..=12).contains(&grade))
+                        && edition.band.as_deref().is_none_or(|band| {
+                            let grade = edition.grade.unwrap_or(topic.grade);
+                            band == band_for_grade(grade) || (grade == 6 && band == "初中")
+                        })
                         && edition
                             .unit
                             .as_ref()
@@ -919,6 +927,42 @@ mod tests {
         filter.volume = None;
         filter.grade = Some(5);
         assert_eq!(graph.search(&filter).len(), 1);
+    }
+
+    #[test]
+    fn five_four_sixth_grade_uses_the_junior_band_and_book_chapter() {
+        let graph = Catalog::embedded().unwrap();
+        let mut filter = Filter {
+            subject: Some("体育与健康".into()),
+            band: Some("初中".into()),
+            grade: Some(6),
+            edition: Some("沪教版体育与健康（五四学制）".into()),
+            volume: Some("六年级全一册".into()),
+            unit: Some("第3课 远离不良行为".into()),
+            ..Filter::default()
+        };
+        let ids: BTreeSet<_> = graph
+            .search(&filter)
+            .into_iter()
+            .map(|t| t.id.as_str())
+            .collect();
+        assert_eq!(
+            ids,
+            BTreeSet::from([
+                "pe.avoid-smoke-and-ask-an-adult-for-a-smoke-free-space",
+                "pe.respond-to-alcohol-or-unknown-substance-pressure",
+            ])
+        );
+
+        filter.band = Some("小学".into());
+        assert!(graph.search(&filter).is_empty());
+
+        filter.unit = None;
+        filter.edition = None;
+        filter.volume = None;
+        assert!(!graph.search(&filter).is_empty());
+        filter.band = Some("初中".into());
+        assert!(graph.search(&filter).is_empty());
     }
 
     #[test]
