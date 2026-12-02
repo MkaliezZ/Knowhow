@@ -259,6 +259,14 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                         requirement.grade.is_none_or(|grade| grade == topic.grade),
                         "艺术条款 {section} 的题目 {id} 需要同年级的题证"
                     );
+                    if requirement.stage == Some(4) {
+                        let discipline = section.split(" · ").nth(1);
+                        let topic_discipline = topic.unit.split_once(" · ").map(|(name, _)| name);
+                        ensure!(
+                            discipline.is_some() && discipline == topic_discipline,
+                            "艺术条款 {section} 的题目 {id} 需要同一艺术分项的题证"
+                        );
+                    }
                 }
                 if pe_course_goal {
                     let stage = match (topic.band.as_str(), topic.grade) {
@@ -477,6 +485,8 @@ mod tests {
             (2, "第二学段", "美术", [18, 13, 5, 14]),
             (3, "第三学段", "音乐", [7, 66, 5, 7]),
             (3, "第三学段", "美术", [21, 35, 5, 11]),
+            (4, "第四学段", "音乐", [7, 30, 5, 6]),
+            (4, "第四学段", "美术", [23, 22, 5, 13]),
         ] {
             let prefix = format!("{stage_name} · {discipline} · ");
             for (category, count) in ["内容要求", "学业要求", "学段目标", "学业质量"]
@@ -525,6 +535,21 @@ mod tests {
         split_rows[grade_six]["questions"] = split_rows[grade_seven]["questions"].clone();
         let error = check_subject(&graph, "艺术", &split.to_string()).unwrap_err();
         assert!(error.to_string().contains("需要同年级"));
+
+        let music = rows
+            .iter()
+            .position(|row| row.section.starts_with("第四学段 · 音乐 · "))
+            .unwrap();
+        let visual = rows
+            .iter()
+            .position(|row| row.section.starts_with("第四学段 · 美术 · "))
+            .unwrap();
+        let mut option: serde_json::Value = serde_json::from_str(input).unwrap();
+        let option_rows = &mut option["moe-arts-2025"];
+        option_rows[music]["topics"] = option_rows[visual]["topics"].clone();
+        option_rows[music]["questions"] = option_rows[visual]["questions"].clone();
+        let error = check_subject(&graph, "艺术", &option.to_string()).unwrap_err();
+        assert!(error.to_string().contains("需要同一艺术分项"));
     }
 
     const PE_SPORT_DIMENSIONS: [&str; 6] = [
