@@ -56,11 +56,12 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             );
             let in_answer = match &question.key {
                 AnswerKey::Choice { options, correct } => contains_form(&options[*correct], form),
+                AnswerKey::Text { accepted, .. } => accepted.iter().all(|v| contains_form(v, form)),
                 AnswerKey::Number { .. } => false,
             };
             ensure!(
                 valid_form(form) && (contains_form(&question.prompt, form) || in_answer),
-                "英语词形 {form} 须能在诊断题题干或正确选项中核对 {}",
+                "英语词形 {form} 须能在诊断题题干或正确答案中核对 {}",
                 question.id
             );
             questions.insert(question.id.as_str());

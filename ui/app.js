@@ -422,8 +422,16 @@ function renderQuiz(correction, answeredAudio) {
     }
   } else {
     const input = element('input');
-    input.inputMode = 'decimal'; input.name = 'answer'; input.required = true;
-    const label = element('label', item.unit ? `答案（${item.unit}）` : '填写数值');
+    const isText = item.type === 'text';
+    input.inputMode = isText ? 'text' : 'decimal';
+    input.name = 'answer'; input.required = true;
+    if (isText) {
+      input.spellcheck = false;
+      input.autocapitalize = 'off';
+      input.autocomplete = 'off';
+      input.maxLength = 150;
+    }
+    const label = element('label', isText ? '填写简短答案' : (item.unit ? `答案（${item.unit}）` : '填写数值'));
     label.append(input);
     field.append(label);
   }

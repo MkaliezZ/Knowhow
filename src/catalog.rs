@@ -5,6 +5,7 @@ use unicode_normalization::UnicodeNormalization;
 
 pub const TARGET_TOPICS: usize = 4232;
 pub const BENCHMARK_QUESTIONS: usize = 17092;
+pub const MAX_TYPED_ANSWER_CHARS: usize = 150;
 pub const BENCHMARK_SUBJECTS: [&str; 11] = [
     "数学",
     "语文",
@@ -107,6 +108,11 @@ pub enum AnswerKey {
         options: Vec<String>,
         correct: usize,
     },
+    Text {
+        accepted: Vec<String>,
+        #[serde(default)]
+        case_sensitive: bool,
+    },
     Number {
         value: f64,
         tolerance: f64,
@@ -156,6 +162,24 @@ impl Question {
                         && !names.contains("")
                         && *correct < options.len(),
                     "invalid choice key {id}"
+                );
+            }
+            AnswerKey::Text {
+                accepted,
+                case_sensitive,
+            } => {
+                let forms: BTreeSet<_> = accepted
+                    .iter()
+                    .map(|v| normalize_short_text(v, *case_sensitive))
+                    .collect();
+                ensure!(
+                    !forms.is_empty()
+                        && !forms.contains("")
+                        && forms.len() == accepted.len()
+                        && accepted
+                            .iter()
+                            .all(|form| form.chars().count() <= MAX_TYPED_ANSWER_CHARS),
+                    "invalid short text key {id}"
                 );
             }
             AnswerKey::Number {
@@ -321,6 +345,19 @@ pub fn normalize(text: &str) -> String {
         .flat_map(char::to_lowercase)
         .filter(|c| c.is_alphanumeric())
         .collect()
+}
+
+pub fn normalize_short_text(text: &str, case_sensitive: bool) -> String {
+    let normalized = text
+        .split_whitespace()
+        .collect::<Vec<_>>()
+        .join(" ")
+        .replace('’', "'");
+    if case_sensitive {
+        normalized
+    } else {
+        normalized.to_ascii_lowercase()
+    }
 }
 
 pub fn normalize_answer(text: &str) -> String {
@@ -875,6 +912,90 @@ mod tests {
     }
 
     #[test]
+    fn published_prerequisites_follow_the_suggested_grade_order() {
+        let graph = Catalog::embedded().unwrap();
+        for link in &graph.links {
+            let earlier = &graph.topics[&link.prerequisite];
+            let later = &graph.topics[&link.unlocks];
+            assert!(
+                earlier.grade <= later.grade,
+                "{} (grade {}) -> {} (grade {})",
+                earlier.id,
+                earlier.grade,
+                later.id,
+                later.grade
+            );
+        }
+    }
+
+    #[test]
+    fn primary_arts_editions_keep_grade_specific_activities_and_diagnostics() {
+        let graph = Catalog::embedded().unwrap();
+        let books = [
+            ("一年级上册", 1, 15, 17),
+            ("一年级下册", 1, 14, 17),
+            ("二年级上册", 2, 16, 17),
+            ("二年级下册", 2, 16, 16),
+            ("三年级上册", 3, 11, 32),
+            ("三年级下册", 3, 12, 18),
+            ("四年级上册", 4, 11, 17),
+            ("五年级上册", 5, 11, 18),
+            ("六年级上册", 6, 11, 16),
+        ];
+        for (book, grade, art_lessons, music_activities) in books {
+            for (edition, volume, minimum) in [
+                ("人教版小学艺术·美术", book.to_owned(), art_lessons),
+                (
+                    "人教版小学艺术·音乐（简谱）",
+                    format!("{book}（简谱）"),
+                    music_activities,
+                ),
+            ] {
+                let mut filter = Filter {
+                    subject: Some("艺术".into()),
+                    grade: Some(grade),
+                    edition: Some(edition.into()),
+                    volume: Some(volume.clone()),
+                    ..Filter::default()
+                };
+                let mut activities = BTreeSet::new();
+                for topic in graph.search(&filter) {
+                    assert_eq!(topic.band, "小学", "{edition} {book} {}", topic.id);
+                    for transfer in [false, true] {
+                        assert!(
+                            graph.questions_for(&topic.id).iter().any(|id| {
+                                let question = &graph.questions[id];
+                                !question.preview && question.transfer == transfer
+                            }),
+                            "{}",
+                            topic.id
+                        );
+                    }
+                    for placement in topic
+                        .editions
+                        .iter()
+                        .filter(|e| e.name == edition && e.volume == volume)
+                    {
+                        assert_eq!(placement.grade, Some(grade));
+                        assert!(placement.reference.is_some() && placement.reader.is_some());
+                        activities.insert((
+                            placement.unit.as_ref().unwrap(),
+                            placement.chapter.as_ref().unwrap(),
+                        ));
+                    }
+                }
+                assert!(
+                    activities.len() >= minimum,
+                    "{edition} {book}: {}",
+                    activities.len()
+                );
+                filter.grade = Some(grade + 1);
+                assert!(graph.search(&filter).is_empty(), "{edition} {book}");
+            }
+        }
+    }
+
+    #[test]
     fn shanghai_senior_arts_has_diagnostics_for_every_numbered_lesson() {
         let graph = Catalog::embedded().unwrap();
         let edition = "沪教版高中艺术";
@@ -924,7 +1045,11 @@ mod tests {
                 ..Filter::default()
             };
             let mut diagnosed = BTreeSet::new();
-            for topic in graph.search(&filter) {
+            for topic in graph
+                .search(&filter)
+                .into_iter()
+                .filter(|topic| topic.grade >= 10)
+            {
                 let questions = graph.questions_for(&topic.id);
                 if [false, true].into_iter().all(|transfer| {
                     questions.iter().any(|id| {
@@ -943,6 +1068,179 @@ mod tests {
             }
             for chapter in chapters.split('、') {
                 assert!(diagnosed.contains(chapter), "{volume} {chapter}");
+            }
+        }
+    }
+
+    #[test]
+    fn guangdong_arts_lessons_have_diagnostics_at_the_printed_pages() {
+        check_art_lesson_pages(
+            "粤教版高中艺术",
+            9,
+            '、',
+            &[
+                (
+                    "必修1 艺术与生活",
+                    "远古的呼唤@2、物象的创造@8、肢体的言说@15、流动的旋律@20、小提琴协奏曲——《梁山伯与祝英台》@26、节庆歌舞@32、吉祥年画@37、梦幻皮影@41、炫彩庙会@46、管弦乐——《春节序曲》@51、生活艺术@56、校园发现@62、花的艺术@66、艺术设计@72、心灵手巧@79、交响音画——《图画展览会》@84、艺术策划@94、艺术展演@98",
+                ),
+                (
+                    "必修2 艺术与文化（上册）",
+                    "艺术与文明进步@2、艺术与文化变革@7、艺术的多种形态@11、艺术传承与发展@15、艺术观察与体验@22、艺术材质与媒介@27、艺术构思与创意@32、艺术创作与表现@36、冼星海的黄河情@42、施光南的时代颂@46、达·芬奇的探索@50、邓肯的现代舞蹈@54、戴爱莲与民族舞@60、梅兰芳京腔京韵@64、吴冠中的江南梦@69、帕瓦罗蒂与歌剧@73、当代生活与艺术@80、艺术伴随我成长@84",
+                ),
+                (
+                    "必修2 艺术与文化（下册）",
+                    "汉唐舞韵@2、青瓷之境@6、印象之风@11、心灵意象@15、线条韵味@22、色彩魅力@27、符号象征@31、节奏意趣@35、匠心构建@42、民族服饰@46、民歌音韵@51、山水情怀@56、博物天地@62、走进剧院@66、梦幻影视@70、数字艺术@74、艺术校园@80、艺术世界@85",
+                ),
+                (
+                    "必修3 艺术与科学",
+                    "智慧之光@2、人与自然@8、对称均衡@16、排列有序@21、组合变幻@25、击节叹赏@30、浑然天成@35、混音混色@40、数字摄影@46、数字音乐@52、数字绘画@57、数字影视@63、3D打印@67、数字舞蹈@72、三维影像@78、交互艺术@83、增强现实@91、虚拟现实@96",
+                ),
+                (
+                    "选择性必修1 美术创意实践",
+                    "素描与速写@2、色彩画@7、版画@12、中国画@19、书法与篆刻@28、书画展示@34、浅浮雕@40、高浮雕@47、圆雕@52、校园雕塑@58、民居和宫廷建筑@66、体育场馆@72、文化场馆@78、校园建筑@84、超市里的美术应用@90、身边的广告@95、商品包装的工艺@101、中国传统工艺@107",
+                ),
+                (
+                    "选择性必修2 音乐情境表演",
+                    "大地飞歌@2、放声歌唱@8、异彩纷呈@15、唱游天下@22、合唱魅力@28、金声玉振@38、鼓乐齐鸣@43、荡气回肠@51、丝弦之乐@57、电声非凡@62、百年昆曲@68、国剧盛典@73、地方戏曲@79、曲苑杂坛@84、情境咏叹@90、音心对映@95、剧院魅影@101、乐和其声@106",
+                ),
+                (
+                    "选择性必修3 舞蹈创编与表演",
+                    "手之言语@2、足之印迹@19、意蕴之美@34、高雅之韵@44、随心起舞@56、多元绽放@65、校园交响@76、梦想舞台@83",
+                ),
+                (
+                    "选择性必修4 戏剧创编与表演",
+                    "戏剧的起源与发展@3、戏剧的综合艺术形式@7、想象力与感受力@13、观察力与表现力@17、交流练习与人物性格化@22、吐字归音和台词情感@27、形体的练习@31、即兴小品的素材与构思@37、来源于生活的素材@40、小品创作技巧@43、课本剧的改编@46、戏曲的起源与发展@51、戏曲的艺术特征@55、戏曲的文学剧本@59、戏曲的行当角色@68、戏曲的化妆脸谱@75、戏曲的唱念做打@81、戏曲的流派传承@88",
+                ),
+                (
+                    "选择性必修5 影视与数字媒体艺术实践",
+                    "电影艺术的诞生@2、光与影的跃动@9、镜头里有大世界@16、影视景别的运用@24、影视中的蒙太奇@29、影视声音的应用@36、影视剧本编创@42、导演以画说戏@50、角色造型设计@57、表演艺术魅力@64、数字摄影摄像@70、影视场景创设@77、数字动画编创@83、定格动画制作@89、微电影的剪辑@96、数字声音制作@104、后期特效技术@112、影视包装发布@122",
+                ),
+            ],
+        );
+    }
+
+    #[test]
+    fn pep_arts_required_lessons_have_diagnostics_at_the_printed_pages() {
+        check_art_lesson_pages(
+            "人教版高中艺术",
+            7,
+            '|',
+            &[
+                (
+                    "必修1 艺术与生活",
+                    "远古岩画@2|缤纷彩陶@8|华夏礼仪@14|寄情乐舞@20|美化环境@28|诗意栖居@34|设计用品@40|音声传情@46|春夏秋冬@54|梅兰竹菊@60|月下情怀@66|天地生灵@72|辞旧迎新过大年@80|玉珠飞花泼水节@86|草原盛会那达慕@92|欢庆光明火把节@98",
+                ),
+                (
+                    "必修2 艺术与文化（上册）",
+                    "书法之线@2|旋律之线@8|舞动之线@14|情韵之线@20|时间的节奏@28|空间的动感@34|身体的律动@40|语言的韵律@46|结构平衡@54|对比统一@60|具象抽象@66|意象之美@72|民族风格@80|时代风格@86|流派风格@92|个人风格@98",
+                ),
+                (
+                    "必修2 艺术与文化（下册）",
+                    "大唐气象@2|文艺复兴@8|中西汇流@14|推陈出新@20|大美敦煌@28|丝路风情@34|海丝古城@40|海岛之韵@46|梨园芳踪@54|音韵悠扬@60|妙舞翩跹@66|话意传情@72|影像时空@80|动漫空间@86|博物之旅@92|网上艺术活动@98",
+                ),
+                (
+                    "必修3 艺术与科学",
+                    "艺术中的科学密码@2|艺术中的科学幻想@8|艺术中的科技之光@14|艺术活动的心理科学@20|橡皮泥几何@28|分形的魅力@34|逻辑怪圈@40|美丽化学@46|艺术家与科学家@56|科学丰富艺术创意@62|艺术活动促进科学创造@68|艺术、科学与生命@74|新的艺术创作方式@80|新的艺术表演方式@85|虚拟技术与艺术@91|人工智能与艺术@97",
+                ),
+            ],
+        );
+    }
+
+    #[test]
+    fn pep_arts_elective_lessons_have_diagnostics_at_the_printed_pages() {
+        check_art_lesson_pages(
+            "人教版高中艺术",
+            7,
+            '|',
+            &[
+                (
+                    "选择性必修1 美术创意实践",
+                    "道法自然的中国山水画@2|情趣盎然的中国花鸟画@7|生动写实的素描肖像画@12|瑰丽纷呈的色彩静物画@17|纸上生花的立体造型@24|质朴纯真的民间泥塑@29|铜筋铁骨的金属雕塑@34|巧夺天工的玉雕工艺@39|空间透视的建筑绘画@46|诗情画意的中国园林@51|多元创新的现代建筑@56|三维立体的建筑模型@61|校园活动招贴画@68|校园文创产品设计@73|校园艺术与科学@78|校园艺术文化展@83",
+                ),
+                (
+                    "选择性必修2 音乐情境表演",
+                    "大地回响@2|钟鼓之乐@7|丝竹和鸣@12|时代心声@17|诗乐同辉@24|琴歌相偕@29|音画交响@34|曲苑逐新@39|昆兰雅韵@46|京腔国粹@51|灵秀越声@56|梨园新春@61|魅力歌剧@68|羽衣翩跹@73|踏歌起舞@78|银幕流声@83",
+                ),
+                (
+                    "选择性必修3 舞蹈创编与表演",
+                    "训练之章@2|身韵之美@10|表演之绚@15|大地欢动@22|农牧风姿@28|滨海灵韵@33|草原气魄@38|绿洲情致@43|足尖上的艺术@50|直指心灵的艺术@59|典雅内敛的东亚舞蹈@74|古老神秘的南亚舞蹈@79|缤纷多姿的欧洲舞蹈@85|热情如火的拉美舞蹈@90",
+                ),
+                (
+                    "选择性必修4 戏剧创编与表演",
+                    "戏剧源起@2|创作规律@7|表演素质@12|创作方法@17|表演特性@24|戏剧台词@29|戏剧形体@34|表演空间@39|选择生活中的素材@46|创编中的仔细推敲@51|课本剧的改编妙想@56|排演中的精雕细琢@61|剧本的诞生过程@68|经典剧本的研读@73|戏剧片段的排演@78|舞台的综合魅力@83",
+                ),
+                (
+                    "选择性必修5 影视与数字媒体艺术实践",
+                    "电影艺术的起源@2|影视创新的足迹@7|如何制造戏剧冲突@14|如何塑造人物形象@19|如何设计故事情节@24|如何拓展创意思维@29|影视艺术的筑梦者@36|镜头语言的大千世界@41|如何进行影视美术设计@46|场面调度的运筹帷幄@51|蒙太奇的神奇魅力@56|声音的丰富律动@61|时间线上的神奇剪刀@68|光影特效的魔术师@73|影视作品的创意“宣发”@78|影评写作的理智与情感@83",
+                ),
+            ],
+        );
+    }
+
+    fn check_art_lesson_pages(
+        edition: &str,
+        offset: usize,
+        delimiter: char,
+        volumes: &[(&str, &str)],
+    ) {
+        let graph = Catalog::embedded().unwrap();
+        for &(volume, contents) in volumes {
+            let expected: BTreeSet<_> = contents
+                .split(delimiter)
+                .map(|entry| {
+                    let (chapter, page) = entry.split_once('@').unwrap();
+                    (chapter, page.parse::<usize>().unwrap())
+                })
+                .collect();
+            let filter = Filter {
+                subject: Some("艺术".into()),
+                grade: Some(11),
+                edition: Some(edition.into()),
+                volume: Some(volume.into()),
+                ..Filter::default()
+            };
+            let mut located = BTreeMap::<_, u8>::new();
+            for topic in graph.search(&filter) {
+                let questions = graph.questions_for(&topic.id);
+                for transfer in [false, true] {
+                    assert!(
+                        questions.iter().any(|id| {
+                            let q = &graph.questions[id];
+                            !q.preview && q.transfer == transfer
+                        }),
+                        "缺题 {} {volume} {transfer}",
+                        topic.id
+                    );
+                }
+                for place in topic
+                    .editions
+                    .iter()
+                    .filter(|p| p.name == edition && p.volume == volume)
+                {
+                    let chapter = place.chapter.as_deref().unwrap();
+                    let (_, pdf_page) = place
+                        .reference
+                        .as_deref()
+                        .unwrap()
+                        .rsplit_once("#page=")
+                        .unwrap();
+                    let page = pdf_page
+                        .parse::<usize>()
+                        .unwrap()
+                        .checked_sub(offset)
+                        .unwrap();
+                    assert!(place.location.ends_with(&format!("印刷第 {page} 页起")));
+                    let grade = located.entry((chapter, page)).or_default();
+                    *grade = (*grade).max(topic.grade);
+                }
+            }
+            assert_eq!(
+                located.keys().copied().collect::<BTreeSet<_>>(),
+                expected,
+                "{volume}"
+            );
+            for ((chapter, _), grade) in located {
+                assert!(grade >= 10, "{volume} {chapter} 最高题组年级为 {grade}");
             }
         }
     }

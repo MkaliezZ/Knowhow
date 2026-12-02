@@ -1,0 +1,154 @@
+# 英语课标和教材的逐项核对
+
+2025 年修订版义务教育与普通高中英语课标已逐项登记 872 个原书单位，其中 755 项有在线基础题与迁移题（86.58%），其余 117 项留课堂或课程安排记录。剔除 14 项面向开设地区的预备级参考活动后，有直接题证的比例为 755/858（88.00%）。学生的独立朗读、写作、跨文化交流和持续表现按清单取证。[义教修订原书](https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf) · [高中修订原书](https://www.scmlzx.cn/upload/uploadfile/2025/1110/%EF%BC%884%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%8B%B1%E8%AF%AD%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf) · [原页、题证范围与课堂观察](english-inventory.json) · [直接关联题号](english.json)
+
+## 已核登记范围
+
+“基础与迁移”指两类直接题均有，“单型”指只有一种直接题。最后一列统计另有观察要求的总项数，其中一部分同时有在线题证。
+
+| 学段与原书范围 | 原书单位 | 基础与迁移 | 单型 | 仅现场或记录 | 另有观察要求 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 义教总目标4项、表1–4学段目标36格（印刷5–11页） | 40 | 40 | 0 | 0 | 40 |
+| 义教表5–7主题（印刷14–17页） | 72 | 72 | 0 | 0 | 25 |
+| 义教表8–20课程内容（印刷18–34页） | 280 | 255 | 0 | 25 | 91 |
+| 义教表21预备级参考活动（印刷35页） | 14 | 0 | 0 | 14 | 14 |
+| 义教表22–24学业质量（印刷43–46页） | 44 | 22 | 0 | 22 | 44 |
+| 义教附录2语音项目（印刷85–86页） | 12 | 12 | 0 | 0 | 12 |
+| **义教小计** | **462** | **401** | **0** | **61** | **226** |
+| 高中正文目标4项、附录1核心素养水平12格（印刷5–6、68–72页） | 16 | 0 | 0 | 16 | 16 |
+| 高中表2主题（印刷12–13页） | 36 | 36 | 0 | 0 | 0 |
+| 高中表3–12课程内容与学业质量（印刷14–46页） | 255 | 215 | 0 | 40 | 41 |
+| 高中附录3语法（印刷133–137页） | 103 | 103 | 0 | 0 | 0 |
+| **高中小计** | **410** | **354** | **0** | **56** | **57** |
+
+义教一级适用于3–4年级，二级5–6年级，三级7–9年级。表1–4各有3个表现栏目及3个级别，每表9格；表5–7分别有20、23、29个子主题。表22–24各有12、15、17项学业质量描述。1–2年级的表21供当地开设预备级时参考，按听做3、说唱7、玩演2、视听2逐项记录。视听第2项查每周课内视听是否达到20分钟。听做3项另有6段基础与迁移课堂录音及一张图卡。[预备级听做活动](../practice/english-preparatory.md)
+
+义教表8–20的255项在线要求和高中表3–12的215项在线要求均有基础题与迁移题。义教表17–19的75项按七、八、九年级分别核对，在线题和课堂准备题都与原表年级相符。九年级从口语语境猜词、义教三级和高中提高类的对比重音均可播放原创新录音。短文本答案用于补写简短回复、清楚提问、组织复述或为评价补充依据。完整独立写作、口头交流和对比重音表达仍通过本人表现评价。表8–16和表20中原有的25项年级错配已订正。义教表8–20的全部280项都登记适用年级，`check` 逐条检查在线题和课堂准备题的主年级。表20二级的按意群阅读新增默读作答和理解记录。小学邀请卡短答要求实际写对句首、星期的大小写和句号。[直接关联题号](english.json) · [课堂取证清单](english-inventory.json)
+
+高中适用10–12年级。表1说明课程结构，主题登记在表2，三个范畴的36个子主题跨课程类别使用。附录1分别列四项素养的三级表现，实际水平依学习表现判断。附录3的103个语法末级项按原书符号登记为必修复习66项、必修14项、选择性必修19项、选修（提高类）4项。各项均有基础与迁移题；独立写作与口头运用仍需学生在具体任务中表现。[高中修订原书](https://www.scmlzx.cn/upload/uploadfile/2025/1110/%EF%BC%884%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%8B%B1%E8%AF%AD%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf)
+
+义教附录 2 印刷第 85–86 页的 12 个编号语音项目已逐项登记。每项均有可播放的基础题与迁移题，课堂另核学生的独立朗读与交流。五段三年级听写材料覆盖 A–Z，辅音连缀用词首含两个或三个辅音的常见词作辨音练习。音标按课标放在七至九年级学习。[附录2原页](https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=88) · [课堂活动](../practice/english-pronunciation.md) · [录音来源](../audio/AUDIO-SOURCES.md#义务教育英语语音附录)
+
+## 教材原页与学生表现
+
+人教版初中英语八年级上册核了八项单元项目、八项阅读活动、八页语法与一项对比重音练习。第八单元补充用 if 区分经常适用的规则与一次未来行动。八年级下册的全部八个单元各核到一页语法、一项阅读和一个项目，共24处。原页定位可从教材版本、册次及单元检索。[八上逐页记录](../textbooks/english-junior-pep-grade8-upper.md) · [八下逐页记录](../textbooks/english-junior-pep-grade8-lower.md)
+
+上一次在小学、初中和高中六册补了15处知识点与活动的定位，涉及14个不同原页。小学三上和五上的5处详见逐册记录。初中六处、高中四处如下，表内的较低年级知识点在较高年级可以复现，保留了首次学习时的年级。[人教版小学英语逐册核对](../textbooks/english-primary-pep.md)
+
+| 册次 · 单元 | 原书活动 | 印刷页 | 对照的学习任务 |
+| --- | --- | ---: | --- |
+| 七年级上册 · Starter Unit 1 Hello! | Section B · Complete the conversations and role-play | [第5页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/14.jpg) | 七年级复习。按读出的人名逐个辨认字母，再与同伴用自己的名字替换。此页支持拼写顺序，三年级的独立练习保留原年级。 |
+| 七年级上册 · Vocabulary A–Z | Vocabulary A–Z · K–O | [第116页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/125.jpg) | 词表把 look at 和 next to 分别作为完整词条并标注课文页码，查词时须保留搭配中的第二个词。 |
+| 九年级上册 · Unit 4 Our Memory | Section B · Read a memory diary and complete the table | [第39页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/48.jpg) | 九年级进阶应用。学生读同一项演讲记忆挑战所用的方法和效果，再为自己的任务设计试用计划。六年级知识点从较短材料起步。 |
+| 九年级上册 · Unit 4 Our Memory | Section B · Reading · How to improve your memory | [第36页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/45.jpg) | 九年级复现。课文指导用图表、脑中画面及回听录音帮助记忆，诊断题要求不同提示指向同一意义。 |
+| 九年级上册 · Unit 2 Inspiring People | Section B · Read about a seed scientist | [第16页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/25.jpg) | 人物报道先给出钟扬采种、研究与指导学生的经历，再引出他对学生与未来的寄语；读者据此解释寄语所指。 |
+| 九年级上册 · Unit 4 Our Memory | Project · Debate: Do we need to memorize things? | [第40页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/49.jpg) | 表格列出两种看法，学生区分各方理由并找例子与数据支持，然后才作口头辩论。此处题证针对论点与依据，口头表现另收。 |
+| 选择性必修第四册 · Unit 4 Sharing | Learning About Language · Review useful structures | [第41页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/48.jpg) | 第一项要求在材料中完整标出动词和介词短语并辨别作用，同时保留介词宾语的修饰部分。 |
+| 选择性必修第四册 · Unit 4 Sharing | Learning About Language · Review useful structures | [第41页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/48.jpg) | 在同一组句子中比较名词、副词和形容词短语，按中心与句内功能分类。 |
+| 选择性必修第四册 · Unit 3 Sea Exploration | Learning About Language · Review useful structures | [第29页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/36.jpg) | 给词重组成句并区分不定式作宾语和宾补。邀请或鼓励他人参与的例子须分清说话者和受请去行动的人。 |
+| 选择性必修第一册 · Unit 3 Fascinating Parks | Learning About Language · Build up your vocabulary | [第28页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/35.jpg) | 同组词在公园语境里分别用作名词和动词，另要求按合成、派生来分析公园宣传材料中的词。 |
+
+三年级两册已有各单元、复习和附录的目录与代表性原页；四年级上下、五年级上下和六年级上册已有各单元C项目与综合复习。六年级下册核得新版目录和起始页，正文活动仍待核对。初高中其他活动、其他出版社和不同教材版本的对应关系仍有缺项，不能由少数已核页推及整册。[小学逐册记录](../textbooks/english-primary-pep.md)
+
+五段新录音检验三年级学生能否听懂并回应问候、赞扬，以及五年级学生能否从通知中听出活动时间与安排变化。另有两段初中录音检验学生能否听辨并纠正姓名拼写。九年级阅读另有两篇完整的多段英文材料，检验能否区分观察与推断、提出能验证说法的问题。课堂另存学生本人跟读、即时互动、独立初稿和修改稿，记录有无提示及下次能否迁移。英语词项索引有4,390项；个人实际词汇量、持续阅读量和视听时长仍须有日期的作品与记录。[录音台词和来源](../audio/AUDIO-SOURCES.md) · [九年级实作](../practice/english-junior-grade9.md) · [词项索引](english-vocabulary.json)
+
+## 知识点直接关联
+
+全库 534 个英语知识点中，531 个至少有一道题直接登记在已核的 2025 版英语课标条款上，占 99.44%。小学 223/225、初中 166/167、高中 142/142。上表 872 个单位直接关联 479 个知识点，其余直接登记来自词汇等附录。找第一个不同字母确定词的字母序、四年级按意群停顿、用第二条件句设想与现实有距离的结果，分别作为字典检索准备、朗读准备和九年级英语拓展。[直接登记](english.json) · [清单及准备题](english-inventory.json)
+
+## 高中主题题的事实出处
+
+- 艺术材料涉及莫奈的《鲁昂大教堂》系列、林璎设计的越战纪念碑以及默片配乐的使用方式。[美国国家美术馆藏品](https://www.nga.gov/artworks/46654-rouen-cathedral-west-facade-sunlight) · [美国国家公园管理局](https://home.nps.gov/places/000/vietnam-veterans-memorial.htm) · [美国国会图书馆默片配乐馆藏](https://www.loc.gov/collections/silent-film-scores-and-arrangements/articles-and-essays/photoplay-albums-for-silent-film-scores/)
+- 社会参与材料用联合国儿童基金会和世界粮食计划署的工作说明核对机构职能。题内的社区来函和项目情境由项目编写。[紧急情况下的教育](https://www.unicef.org/education/emergencies) · [世界粮食计划署的工作](https://www.wfp.org/our-work)
+- 国别地理、沿海生态和科学史材料分别核对新西兰自然区位、日本濑户内海、瓦登海栖息地、板块运动和探月历史。[新西兰百科](https://teara.govt.nz/en/natural-environment/page-1) · [日本政府](https://www.japan.go.jp/tomodachi/2018/spring2018/the_seto_inland_sea.html) · [联合国教科文组织瓦登海资料](https://whc.unesco.org/en/list/1314) · [美国地质调查局](https://pubs.usgs.gov/gip/dynamic/developing.html) · [NASA探月史](https://science.nasa.gov/solar-system/moon/history-of-lunar-exploration/)
+
+## 上一批逐表和教材记录
+
+以下保留表8–20、表3–12各表的细分结果，以及上一批实际核过的高中学生用书原页。
+
+### 义教表8–20
+
+| 原表 | 条目 | 基础与迁移均有题 | 仅一种题型 | 单列课堂取证 | 尚待核对 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 表 8 语篇类型 | 22 | 22 | 0 | 0 | 0 |
+| 表 9 语音 | 15 | 12 | 1 | 2 | 0 |
+| 表 10 词汇 | 13 | 9 | 0 | 4 | 0 |
+| 表 11 语法 | 10 | 10 | 0 | 0 | 0 |
+| 表 12 语篇知识 | 11 | 11 | 0 | 0 | 0 |
+| 表 13 语用 | 9 | 9 | 0 | 0 | 0 |
+| 表 14 文化 | 23 | 23 | 0 | 0 | 0 |
+| 表 15 一级语言技能 | 21 | 14 | 0 | 7 | 0 |
+| 表 16 二级语言技能 | 22 | 16 | 1 | 5 | 0 |
+| 表 17 七年级语言技能 | 23 | 17 | 3 | 3 | 0 |
+| 表 18 八年级语言技能 | 22 | 16 | 4 | 2 | 0 |
+| 表 19 九年级语言技能 | 30 | 22 | 6 | 2 | 0 |
+| 表 20 学习策略 | 59 | 59 | 0 | 0 | 0 |
+| **合计** | **280** | **240** | **15** | **25** | **0** |
+
+### 高中表3–12
+
+| 原表 | 条目 | 基础与迁移均有题 | 仅一种题型 | 单列课堂取证 | 尚待核对 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 表 3 语篇类型 | 21 | 21 | 0 | 0 | 0 |
+| 表 4 语音 | 8 | 3 | 1 | 4 | 0 |
+| 表 5 词汇 | 13 | 10 | 0 | 3 | 0 |
+| 表 6 语法 | 22 | 22 | 0 | 0 | 0 |
+| 表 7 语篇知识 | 21 | 21 | 0 | 0 | 0 |
+| 表 8 语用 | 9 | 9 | 0 | 0 | 0 |
+| 表 9 文化 | 28 | 27 | 0 | 1 | 0 |
+| 表 10 语言技能 | 72 | 70 | 0 | 2 | 0 |
+| 表 11 学习策略 | 52 | 22 | 0 | 30 | 0 |
+| 表 12 学业质量 | 9 | 9 | 0 | 0 | 0 |
+| **合计** | **255** | **214** | **1** | **40** | **0** |
+
+### 上一批高中学生用书原页
+
+| 知识点 | 册与栏目 | 页码及任务 |
+| --- | --- | --- |
+| 在同一英语语篇中先判文体与主张，再定位并回段核实或修正 | [选择性必修第四册 · Unit 3 Sea Exploration · Reading and Thinking · Learn about sea exploration](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f0829b2-fc05-479b-a51e-47f871598eba&catalogType=tchMaterial&subCatalog=dzjc) | [Unit 3 Sea Exploration · Reading and Thinking · Learn about sea exploration，印刷第26页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/33.jpg)。第26页第2题看标题并略读以判定文体，第27页第3、4题回到各段概括大意、扫读专名，第5题回顾文本、将事实与意见分栏。两道诊断题在同一文段中初判、定位，再回读校验结论。 |
+| 在同一英语语篇中先判文体与主张，再定位并回段核实或修正 | [必修第一册 · Unit 4 Natural Disasters · Reading and Thinking · The Night the Earth Didn’t Sleep](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e62f140-1990-411e-8831-59a69bb53c1d&catalogType=tchMaterial&subCatalog=dzjc) | [Unit 4 Natural Disasters · Reading and Thinking · The Night the Earth Didn’t Sleep，印刷第51页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/58.jpg)。第51页先逐段提炼主旨，再扫读定位四个词并回到上下文解释词义。本页具体支持在同一文本先把握大意、再定位和回读解释。 |
+| 按主题中的实际关系组织英语词汇并选词表达 | [选择性必修第一册 · Unit 2 Looking into the Future · Learning About Language · Build up your vocabulary](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec1adf40-7bf0-48a4-9902-89162f59277d&catalogType=tchMaterial&subCatalog=dzjc) | [Unit 2 Looking into the Future · Learning About Language · Build up your vocabulary，印刷第16页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/23.jpg)。第4题按住宅、交通、健康、安全、工作补写未来生活词汇思维图。对应题目按语义作用分组并解释其与主题之间的关系。 |
+| 按主题中的实际关系组织英语词汇并选词表达 | [选择性必修第二册 · Workbook · Unit 3 Food and Culture · Using Words and Expressions](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc) | [Workbook · Unit 3 Food and Culture · Using Words and Expressions，印刷第75页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/82.jpg)。按功能给食物归类，补充自己的类别并用词库设计菜单，再说配料的风味与特点。直接检验从主题分组到新表达的迁移。 |
+| 借英语搭配记录区分动作、程度与常用语块 | [选择性必修第三册 · Unit 2 Healthy Lifestyle · Learning About Language · Build up your vocabulary](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=671e59b0-608f-49c6-8f23-e076decf27e2&catalogType=tchMaterial&subCatalog=dzjc) | [Unit 2 Healthy Lifestyle · Learning About Language · Build up your vocabulary，印刷第16页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/23.jpg)。第2题从前文提取动词与 habit 的搭配，再用这些搭配造句。对应凭例证确定哪种组合能准确描述行为。 |
+| 借英语搭配记录区分动作、程度与常用语块 | [选择性必修第一册 · Unit 2 Looking into the Future · Learning About Language · Build up your vocabulary](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec1adf40-7bf0-48a4-9902-89162f59277d&catalogType=tchMaterial&subCatalog=dzjc) | [Unit 2 Looking into the Future · Learning About Language · Build up your vocabulary，印刷第16页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/23.jpg)。第1题以动词库和名词库组出成立的词组，后续在句中选用词汇。对应题目对动作、承受对象和具体含义的匹配。 |
+| 用词根词缀和搭配检验英语词族关系图 | [选择性必修第二册 · Unit 1 Science and Scientists · Learning About Language · Build up your vocabulary](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc) | [Unit 1 Science and Scientists · Learning About Language · Build up your vocabulary，印刷第4页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/11.jpg)。第1题在课文找指定前缀、后缀的词，拓展同类并解释意思；第2题组合词组再在句中使用。对应题目要求既核词形、词义，也用搭配检验。 |
+| 根据英语比赛记录比较不同运动中的体育精神 | [必修第一册 · Unit 3 Sports and Fitness · Listening and Talking · Voice your opinion on sportsmanship](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e62f140-1990-411e-8831-59a69bb53c1d&catalogType=tchMaterial&subCatalog=dzjc) | [Unit 3 Sports and Fitness · Listening and Talking · Voice your opinion on sportsmanship，印刷第41页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/48.jpg)。比较三位同学对赢比赛、帮助对手、维护荣誉的意见，再讨论足球运动员假摔等场景。题组同样根据可观察的行为判断公平及尊重。 |
+| 根据英语比赛记录比较不同运动中的体育精神 | [必修第一册 · Unit 3 Sports and Fitness · Reading and Thinking · Choose your favourite athlete](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e62f140-1990-411e-8831-59a69bb53c1d&catalogType=tchMaterial&subCatalog=dzjc) | [Unit 3 Sports and Fitness · Reading and Thinking · Choose your favourite athlete，印刷第39页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/46.jpg)。比较郎平、迈克尔·乔丹怎样成为榜样，用文本事例解释理由并讨论从运动员身上能学到什么。对应两种运动项目中的具体行动与共同价值。 |
+| 用话题知识解释英语文段并按新证据修正预期 | [必修第一册 · Unit 3 Sports and Fitness · Reading and Thinking · Choose your favourite athlete](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e62f140-1990-411e-8831-59a69bb53c1d&catalogType=tchMaterial&subCatalog=dzjc) | [Unit 3 Sports and Fitness · Reading and Thinking · Choose your favourite athlete，印刷第38页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/45.jpg)。第38页读前联系已有经验作预测，第39页第2题将文本明说、可从文中推断和个人经验三者分开。直接对应以背景知识生成猜想并用文中证据校准。 |
+| 按英语问题选择词典、语料与专业资料并交叉核对 | [必修第二册 · Unit 3 The Internet · Project · Compare English learning websites/apps](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=144425f4-87a0-4a3a-82b7-ea7be112856c&catalogType=tchMaterial&subCatalog=dzjc) | [Unit 3 The Internet · Project · Compare English learning websites/apps，印刷第35页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/42.jpg)。对照两种英语学习网站或应用，检查面向对象、用途、更新、信息出处和是否解决学习需要。题组同样按目标和资料覆盖范围选择资源。 |
+| 按英语问题选择词典、语料与专业资料并交叉核对 | [必修第一册 · Unit 5 Languages Around the World · Project · Create your own word bank](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e62f140-1990-411e-8831-59a69bb53c1d&catalogType=tchMaterial&subCatalog=dzjc) | [Unit 5 Languages Around the World · Project · Create your own word bank，印刷第69页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/76.jpg)。教材以 demand 的英英词典词条示范，标出发音、词性、释义、用例、语法信息，再让学生设计词库。这直接支持按任务从词典中选读音标或用法栏。 |
+| 从英文工作记录中的检验和返工理解工匠精神 | [选择性必修第三册 · Unit 2 A life's work · Developing ideas · Masters of time](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3833818d-30c5-4e08-a9b3-2da808a9e6d3&catalogType=tchMaterial&subCatalog=dzjc) | [Unit 2 A life's work · Developing ideas · Masters of time，印刷第29页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/36.jpg)。第26—28页讲王津根据不同钟表分别修复，经数月调整再上弦，观察乐声和机械动作。第29页要求将工匠精神的具体表现同工作实例配对。题组同样凭返工、复验等过程证据判断质量责任。 |
+
+本次尚缺可核正文的高中点包括用英语对照公共预算资料中的提议、审议和用途、阅读英语外交年表时区分承认、关系升格与后续协议。
+
+### 上一批文化材料的事实出处
+
+人物简介、年表与跨文化比较题由项目编写，可从下列机构资料核对其中的事实。[屠呦呦自述](https://www.nobelprize.org/prizes/medicine/2015/tu/biographical/) · [屠呦呦诺贝尔演讲](https://www.nobelprize.org/uploads/2018/06/tu-lecture.pdf) · [塔布曼传记](https://www.nps.gov/hatu/learn/historyculture/htubman.htm) · [道格拉斯演讲](https://www.nps.gov/frdo/learn/historyculture/thoughts-for-all-time.htm) · [孔子与教育](https://www.epiville.ccnmtl.columbia.edu/ps/china/confucius_teacher.pdf) · [端午习俗](https://ich.unesco.org/en/RL/dragon-boat-festival-00225) · [和食习俗](https://ich.unesco.org/en/RL/washoku-traditional-dietary-cultures-of-the-japanese-notably-for-the-new-year-00869) · [悉尼歌剧院](https://whc.unesco.org/en/list/166) · [奥运会女子项目](https://www.olympics.com/ioc/news/a-long-road-to-gender-equality) · [贡贝研究年表](https://janegoodall.org/jgi-timeline/) · [全运会资料](https://www.sport.gov.cn/n10503/c29195270/content.html) · [新加坡语言条款](https://sso.agc.gov.sg/Act/RSIA1965?ProvIds=pr7-) · [新加坡地理资料](https://www.mea.gov.in/Portal/CountryQuickLink/719_Factsheet.pdf) · [新加坡公共住房史](https://www.hdb.gov.sg/about-us/our-story/our-history)
+
+## 上一批验收记录
+
+相对于本地基线 `ce01c26`，新增 47 个英语知识点、217 道诊断题和 45 条关系。54 项 Rust 测试及课标、题量、图谱检查通过。真实 HTTP 服务的 946 次请求均符合预期，覆盖小学 7 册和高中 7 册的 181 处教材定位、全部新增点的基础错答反馈和迁移作答、45 条关系的两个方向（含 8 条跨学科关系）、26 段英语录音和旧版 SQLite 学习会话续答。
+
+## 主题与语法批次验收记录
+
+相对本地基线 `9860239`，本批新增14个英语知识点、147道诊断题和16条先修关系，其中5条跨学科。56项 Rust 测试通过，代码格式、Clippy、课标引用和基础题与迁移题覆盖检查均通过。真实 HTTP 服务共处理928次验收请求，覆盖全部147道新增题的作答与反馈、14段录音、15处教材定位和16条新关系的双向查询。旧版 SQLite 会话在当前服务中可重取之前的错题反馈并继续作答。
+
+## 表达诊断与八上教材验收记录
+
+相对本地基线 `f2831dc`，新增 2 个英语知识点、27 道诊断题和 5 条关系，其中 1 条跨学科。18 道短文本题使用原有作答接口，允许规定的等价写法。预设选项无论长短都可以作答并取得反馈。58 项 Rust 测试通过，格式、Clippy、课标引用和题量门槛检查通过。
+
+真实 HTTP 验收的 846 个响应均符合预期。全部 27 道新增题均实际提交了正确和错误答案，另验证 4 段录音及分段请求、25 处教材定位、5 条关系的双向查询和 2 个旧版 SQLite 会话续答。Chromium 从学习档案打开待答短文本题，正确提交后显示解析。
+
+## 义教年级与八下教材验收记录
+
+相对本地基线 `3903cdf`，新增6个知识点、39道诊断题、4段原创录音及10条关系，其中2条跨学科。另订正两道五年级英语复习题，保留原题的会话版本。59项 Rust 测试、格式、Clippy、课标引用、题量及双题型覆盖检查均通过。
+
+真实 HTTP 验收的551个响应符合预期。39道新增题和两道订正题分别实际提交正确和错误答案。检查包括区分星期名大小写、六个新知识点的年级筛选、八下24处定位、4段录音及分段请求、10条关系的双向查询，并在新版服务中提交了两道已由旧版服务显示的原题。
+
+## 语音附录验收记录
+
+相对本地基线 `255a7ea`，新增 3 个知识点、31 道诊断题、30 段原创合成录音和 8 条先修关系，其中 1 条跨学科。课标检查确认附录 2 的 12 项都有带录音的基础题与迁移题。60 项 Rust 测试、格式、Clippy 和题量门槛检查通过。
+
+真实 HTTP 验收的 473 个响应符合预期。逐题提交新增题的正确和错误答案，检查录音读取及字节范围、六处三上教材定位、八条先修关系的双向查询和原有 SQLite 会话的错题反馈与续答。
+
+艺术、地标、节日与赛事练习根据馆藏及赛事记录独立编写，题内同伴对话和预算活动为自编材料。[故宫博物院《五牛图》藏品](https://www.dpm.org.cn/collection/paint/234599.html) · [悉尼歌剧院](https://whc.unesco.org/en/list/166) · [联合国教科文组织端午节记录](https://ich.unesco.org/en/RL/dragon-boat-festival-00225) · [Nauryz 等新年习俗](https://ich.unesco.org/en/RL/nowruz-02097) · [国际奥委会女子马拉松资料](https://www.olympics.com/ioc/news/a-long-road-to-gender-equality) · [国家体育总局全运会资料](https://www.sport.gov.cn/n14471/n14490/n14527/c29251661/content.html)

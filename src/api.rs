@@ -1,9 +1,9 @@
 use crate::catalog::{AnswerKey, Catalog, Filter};
 use crate::diagnosis::{Session, Submission, VisibleQuestion};
-use anyhow::Result;
+use anyhow::{Context, Result, ensure};
 use axum::extract::{Path, Query, State};
 use axum::http::{HeaderMap, StatusCode, Uri, header};
-use axum::response::{Html, IntoResponse, Response};
+use axum::response::{Html, IntoResponse, Redirect, Response};
 use axum::routing::{get, post};
 use axum::{Json, Router};
 use rusqlite::{Connection, OptionalExtension};
@@ -17,6 +17,7 @@ struct Shared {
     graph: Catalog,
     db: Mutex<Connection>,
     share_qr: Value,
+    source_url: String,
 }
 
 type App = Arc<Shared>;
@@ -44,6 +45,15 @@ impl IntoResponse for ApiError {
 }
 
 pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
+    let source_url =
+        std::env::var("KNOWHOW_SOURCE_URL").unwrap_or_else(|_| env!("CARGO_PKG_REPOSITORY").into());
+    let source = source_url
+        .parse::<Uri>()
+        .context("KNOWHOW_SOURCE_URL must be an HTTP or HTTPS URL")?;
+    ensure!(
+        matches!(source.scheme_str(), Some("http" | "https")) && source.host().is_some(),
+        "KNOWHOW_SOURCE_URL must be an HTTP or HTTPS URL"
+    );
     let db = Connection::open(path)?;
     db.execute_batch(
         "PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON;
@@ -68,6 +78,10 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             get(|| async { Html(include_str!("../ui/index.html")) }),
         )
         .route(
+            "/source",
+            get(|State(app): State<App>| async move { Redirect::temporary(&app.source_url) }),
+        )
+        .route(
             "/style.css",
             get(|| async {
                 (
@@ -82,6 +96,24 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                 (
                     [("Content-Type", "text/javascript; charset=utf-8")],
                     include_str!("../ui/app.js"),
+                )
+            }),
+        )
+        .route(
+            "/api/practice/english-preparatory",
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "application/json; charset=utf-8")],
+                    include_str!("../content/practice/english-preparatory.json"),
+                )
+            }),
+        )
+        .route(
+            "/practice/english-prep-listen-story-cards.svg",
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "image/svg+xml")],
+                    include_str!("../content/practice/english-prep-listen-story-cards.svg"),
                 )
             }),
         )
@@ -107,6 +139,7 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             graph,
             db: Mutex::new(db),
             share_qr,
+            source_url,
         })))
 }
 
@@ -226,6 +259,7 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
             let solution = match &q.key {
                 AnswerKey::Choice { options, correct } => options[*correct].clone(),
                 AnswerKey::Number { value, unit, .. } => format!("{value}{unit}"),
+                AnswerKey::Text { accepted, .. } => accepted.join(" / "),
             };
             let mut sample = json!({"prompt": q.prompt, "solution": solution, "feedback": q.feedback, "figure": q.figure});
             if let Some(name) = &q.audio {

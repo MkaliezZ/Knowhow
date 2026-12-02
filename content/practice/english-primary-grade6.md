@@ -55,3 +55,9 @@ Mia took the card to the teacher and checked what the rails showed. Then she wro
 题库中的节庆、名胜、航天、艺术和赛事例子使用以下资料核对；课堂记录、对话与故事在 Knowhow 中独立编写。[黄山](https://whc.unesco.org/en/list/547/) · [大峡谷国家公园](https://whc.unesco.org/en/list/75/) · [神舟五号](https://www.cmse.gov.cn/fxrw/szwh/) · [神舟九号乘组](https://www.cmse.gov.cn/fxrw/tgyhyszjh/dtyw_621/201206/t20120615_23086.html) · [中秋习俗](https://dfz.cq.gov.cn/zqlswh/msmf_417820/202311/t20231102_12511819.html) · [伊索寓言](https://www.loc.gov/static/collections/childrens-book-selections/articles-and-essays/aesop/012.html) · [《五牛图》](https://www.dpm.org.cn/collection/paint/234599.html) · [《星夜》](https://www.moma.org/collection/works/79802) · [东京奥运会男子跳高](https://worldathletics.org/news/preview/tokyo-olympic-games-men-high-jump-report)
 
 [2025 年修订版义务教育英语课标](https://fxzx.qpedu.cn/jhzx/kcjs/kcbz/511602.htm) · [人教社六年级上册配套页](https://www.pep.com.cn/zslth/yyptzy/xypep/6s/) · [新版六年级下册教材目录页影像所在页面](https://www.yeyulingfeng.com/a/1496274.html)
+
+## 按意群理解通知和复述短篇
+
+先让学生默读一份含两个时间和两项活动的自编通知，在文中圈出时间、物品及活动地点。请学生合上通知后用同伴能照做的一句话表达每项安排。下次使用把地点放在物品之后的新通知，观察学生是否把修饰物品的地点和行动的目的地弄混。
+
+复述前可听一遍两名同学分一张纸做海报和标牌的故事。让学生分别记下两人的需要、他们做成了什么、使事情改变的动作。教师收取两段本人作业，一次是熟悉篇章的连贯朗读，一次是在少量关键词帮助下的复述。[自编短故事录音](../audio/english-upper-retell-from-a-card.wav)

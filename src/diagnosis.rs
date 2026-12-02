@@ -1,4 +1,7 @@
-use crate::catalog::{AnswerKey, Catalog, Figure, Link, Question, normalize_answer};
+use crate::catalog::{
+    AnswerKey, Catalog, Figure, Link, MAX_TYPED_ANSWER_CHARS, Question, normalize_answer,
+    normalize_short_text,
+};
 use anyhow::{Context, Result, ensure};
 use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet, VecDeque};
@@ -69,6 +72,8 @@ pub struct VisibleQuestion<'a> {
     pub topic: &'a str,
     pub prompt: &'a str,
     pub hint: &'a str,
+    #[serde(rename = "type")]
+    pub kind: &'static str,
     pub options: Option<&'a [String]>,
     pub unit: Option<&'a str>,
     pub figure: Option<&'a Figure>,
@@ -78,15 +83,17 @@ pub struct VisibleQuestion<'a> {
 
 impl<'a> From<&'a Question> for VisibleQuestion<'a> {
     fn from(q: &'a Question) -> Self {
-        let (options, unit) = match &q.key {
-            AnswerKey::Choice { options, .. } => (Some(options.as_slice()), None),
-            AnswerKey::Number { unit, .. } => (None, Some(unit.as_str())),
+        let (kind, options, unit) = match &q.key {
+            AnswerKey::Choice { options, .. } => ("choice", Some(options.as_slice()), None),
+            AnswerKey::Number { unit, .. } => ("number", None, Some(unit.as_str())),
+            AnswerKey::Text { .. } => ("text", None, None),
         };
         Self {
             id: &q.id,
             topic: &q.topic,
             prompt: &q.prompt,
             hint: &q.hint,
+            kind,
             options,
             unit,
             figure: q.figure.as_ref(),
@@ -320,8 +327,10 @@ impl Session {
 }
 
 fn grade(question: &Question, answer: &str) -> Result<bool> {
+    let is_choice = matches!(&question.key, AnswerKey::Choice { .. });
     ensure!(
-        !answer.trim().is_empty() && answer.chars().count() <= 150,
+        !answer.trim().is_empty()
+            && (is_choice || answer.chars().count() <= MAX_TYPED_ANSWER_CHARS),
         "请输入有效的答案"
     );
     match &question.key {
@@ -332,6 +341,15 @@ fn grade(question: &Question, answer: &str) -> Result<bool> {
                 .position(|p| normalize_answer(p) == answer)
                 .context("请选择一个有效选项")?;
             Ok(index == *correct)
+        }
+        AnswerKey::Text {
+            accepted,
+            case_sensitive,
+        } => {
+            let candidate = normalize_short_text(answer, *case_sensitive);
+            Ok(accepted
+                .iter()
+                .any(|form| normalize_short_text(form, *case_sensitive) == candidate))
         }
         AnswerKey::Number {
             value, tolerance, ..
@@ -348,6 +366,52 @@ fn grade(question: &Question, answer: &str) -> Result<bool> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn short_text_accepts_spelling_variants_without_exposing_the_answer_key() {
+        let graph = Catalog::embedded().unwrap();
+        let question =
+            &graph.questions["english.polite-invitation-decline.send-a-polite-written-decline"];
+        let shown = serde_json::to_value(VisibleQuestion::from(question)).unwrap();
+        assert_eq!(shown["type"], "text");
+        assert!(shown["options"].is_null());
+        assert!(shown["unit"].is_null());
+        assert!(shown.get("accepted").is_none());
+        assert!(shown.get("feedback").is_none());
+        assert!(grade(question, "  CAN’T\tmake   it  ").unwrap());
+        assert!(grade(question, "cannot make it").unwrap());
+        assert!(!grade(question, "cant make it").unwrap());
+        assert!(!grade(question, "cannot makeit").unwrap());
+        assert!(!grade(question, "can make it").unwrap());
+        assert!(grade(question, "").is_err());
+        assert!(grade(question, &"z".repeat(MAX_TYPED_ANSWER_CHARS + 1)).is_err());
+    }
+
+    #[test]
+    fn writing_a_date_can_require_correct_capitalization() {
+        let graph = Catalog::embedded().unwrap();
+        let question = &graph.questions["english.write-a-greeting-card-fit-occasion-and-reader.write-the-capitals-in-a-card-date"];
+        assert!(grade(question, " See you on Friday. ").unwrap());
+        assert!(!grade(question, "See you on friday.").unwrap());
+        assert!(!grade(question, "see you on Friday.").unwrap());
+        assert!(!grade(question, "See you on Friday").unwrap());
+    }
+
+    #[test]
+    fn long_printed_choice_can_be_submitted_for_feedback() {
+        let graph = Catalog::embedded().unwrap();
+        let mut question = graph.questions
+            ["english.if-routine-versus-single-future-action.separate-a-standing-rule-and-a-friday-plan"]
+            .clone();
+        let correct = "A long matching answer. ".repeat(10);
+        let distractor = "A long incorrect answer. ".repeat(10);
+        question.key = AnswerKey::Choice {
+            options: vec![correct.clone(), distractor.clone()],
+            correct: 0,
+        };
+        assert!(grade(&question, &correct).unwrap());
+        assert!(!grade(&question, &distractor).unwrap());
+    }
 
     #[test]
     fn old_pending_choices_keep_their_original_answer_and_feedback() {
@@ -454,6 +518,7 @@ mod tests {
                 AnswerKey::Choice { options, correct } => {
                     options[(correct + 1) % options.len()].clone()
                 }
+                AnswerKey::Text { .. } => "无关答案".into(),
                 AnswerKey::Number {
                     value, tolerance, ..
                 } => (value + tolerance + 1.0).to_string(),
@@ -480,6 +545,7 @@ mod tests {
             let input = match &q.key {
                 AnswerKey::Choice { options, correct } => options[*correct].clone(),
                 AnswerKey::Number { value, .. } => value.to_string(),
+                AnswerKey::Text { accepted, .. } => accepted[0].clone(),
             };
             assert!(submit(&mut session, &graph, &input, false).correct);
         }
@@ -506,6 +572,7 @@ mod tests {
                 let input = match &q.key {
                     AnswerKey::Choice { options, correct } => options[*correct].clone(),
                     AnswerKey::Number { value, .. } => value.to_string(),
+                    AnswerKey::Text { accepted, .. } => accepted[0].clone(),
                 };
                 assert!(submit(&mut session, &graph, &input, false).correct);
             }

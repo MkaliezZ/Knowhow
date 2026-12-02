@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 8,323 个知识点和 32,144 道诊断题。14,038 条关系中有 2,451 条跨学科。6,251 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各课程的覆盖范围、尚缺的教材以及需要现场观察的实作分列在[课程覆盖进度](content/standards/STATUS.md)。
+当前收录 16 个学科的 8,584 个知识点和 32,986 道诊断题。14,337 条关系中有 2,533 条跨学科。6,561 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围见[课程覆盖进度](content/standards/STATUS.md)。
+
+义教英语语音附录的 12 项均有可播放的基础题与迁移题，涵盖 26 个字母名、拼读、重音、连读、弱读、语调和节奏。教师可用课堂录音或现场表现核验学生的独立朗读。[英语课标对照](content/standards/english.md) · [语音课堂活动](content/practice/english-pronunciation.md)
 
 ## 本地运行
 
@@ -14,7 +16,7 @@ cargo run --release --locked -- coverage --enforce
 cargo run --release --locked -- serve knowhow.sqlite 8799
 ```
 
-打开 `http://127.0.0.1:8799/` 使用学习界面。`GET /api/coverage` 给出当前覆盖统计，`GET /api/topics` 支持按学科、年级、教材和单元检索。诊断会话保存在启动命令指定的本地数据库中。
+打开 `http://127.0.0.1:8799/` 使用学习界面。`GET /api/coverage` 给出当前覆盖统计，`GET /api/topics` 支持按学科、年级、教材和单元检索。诊断会话保存在启动命令指定的本地数据库中。答题接口的 `next.type` 标明选择题、数值题或短文本题（`choice`、`number`、`text`）。短文本继续用同一个接口提交 `answer` 字符串，按题中要求输入词、短语或短句。专门检测大写的题保留大小写判分。`GET /api/practice/english-preparatory` 提供一至二年级可选听做活动的录音、打印图卡和教师观察判据。[教师活动指南](content/practice/english-preparatory.md)
 
 ## 继续开发
 
@@ -28,4 +30,6 @@ cargo clippy --release --locked --all-targets -- -D warnings
 
 ## 许可
 
-项目原创代码和教学内容采用 MIT 许可证。外链课标和教材的权利归各自权利人。[许可全文](LICENSE) · [资料来源说明](NOTICE.md)
+原创服务、界面和随程序发布的原创资源采用 **AGPL-3.0-only**。原创题库、文本与录音可独立按 **CC BY-SA 4.0** 使用。此前已公开的 MIT 版本继续适用其原许可。外链课标和教材的权利归各自权利人。[AGPL 许可](LICENSE) · [题库许可](content/LICENSE) · [历史 MIT 许可](LICENSE-MIT) · [资料来源与署名](NOTICE.md)
+
+学习页面底部的“获取此服务的源代码”链接经 `GET /source` 打开源码仓库。通过网络提供修改版服务时，将环境变量 `KNOWHOW_SOURCE_URL` 设为与所运行版本对应的完整源码地址，例如公开仓库的固定提交链接。[AGPL 第 13 节](https://www.gnu.org/licenses/agpl-3.0.html#section13)

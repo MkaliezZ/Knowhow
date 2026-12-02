@@ -4,6 +4,208 @@ use serde::Deserialize;
 use std::collections::{BTreeMap, BTreeSet};
 
 #[derive(Deserialize)]
+struct EnglishInventory {
+    reference: String,
+    items: Vec<EnglishItem>,
+}
+
+#[derive(Clone, Copy, Debug, Default, Deserialize, Eq, Ord, PartialEq, PartialOrd)]
+#[serde(rename_all = "snake_case")]
+pub enum EnglishScope {
+    #[default]
+    Content,
+    Themes,
+    Grammar,
+    Pronunciation,
+    Objectives,
+    Quality,
+    Preparatory,
+}
+
+#[derive(Deserialize)]
+struct EnglishItem {
+    #[serde(default)]
+    scope: EnglishScope,
+    grade_range: Option<[u8; 2]>,
+    course: Option<String>,
+    printed_pages: Option<Vec<u16>>,
+    section: String,
+    printed_page: u16,
+    observation: Option<String>,
+    #[serde(default)]
+    preparatory_questions: Vec<String>,
+}
+
+#[derive(Default)]
+pub struct EnglishEvidence {
+    pub with_questions: usize,
+    pub both_kinds: usize,
+    pub observation_only: usize,
+    pub pending: usize,
+}
+
+fn compulsory_english_grades(section: &str) -> Option<[u8; 2]> {
+    let mut words = section.split_whitespace();
+    match (words.next()?, words.next()?) {
+        ("一级" | "一级+", _) => Some([3, 4]),
+        ("二级" | "二级+", _) => Some([5, 6]),
+        ("三级", "七年级") => Some([7, 7]),
+        ("三级", "八年级") => Some([8, 8]),
+        ("三级", "九年级") => Some([9, 9]),
+        ("三级" | "三级+", _) => Some([7, 9]),
+        _ => None,
+    }
+}
+
+pub fn english_tables(
+    graph: &Catalog,
+) -> Result<BTreeMap<(String, EnglishScope), EnglishEvidence>> {
+    let inventory: BTreeMap<String, EnglishInventory> =
+        serde_json::from_str(include_str!("../content/standards/english-inventory.json"))?;
+    let register: BTreeMap<String, Vec<Requirement>> =
+        serde_json::from_str(include_str!("../content/standards/english.json"))?;
+    ensure!(
+        inventory.keys().eq(register.keys()),
+        "英语原表版本与登记不符"
+    );
+    let mut results = BTreeMap::new();
+    for (source, table) in inventory {
+        let rows: BTreeMap<_, _> = register[&source].iter().map(|r| (&r.section, r)).collect();
+        let mut seen = BTreeSet::new();
+        for item in table.items {
+            let row = rows.get(&item.section);
+            let result = results
+                .entry((source.clone(), item.scope))
+                .or_insert_with(EnglishEvidence::default);
+            let is_senior = source == "en-senior-2025";
+            let allowed = if is_senior { 10..=12 } else { 1..=9 };
+            let [first, last] = item
+                .grade_range
+                .unwrap_or([*allowed.start(), *allowed.end()]);
+            let pages = item
+                .printed_pages
+                .as_deref()
+                .unwrap_or(std::slice::from_ref(&item.printed_page));
+            if !is_senior && item.scope == EnglishScope::Content {
+                ensure!(
+                    item.grade_range.is_some()
+                        && compulsory_english_grades(&item.section) == item.grade_range,
+                    "英语条款 {} 的年级须和义教原表级别一致",
+                    item.section
+                );
+            }
+            ensure!(
+                first <= last
+                    && allowed.contains(&first)
+                    && allowed.contains(&last)
+                    && (item.scope == EnglishScope::Content || item.grade_range.is_some())
+                    && pages.first() == Some(&item.printed_page)
+                    && pages.windows(2).all(|w| w[0] < w[1]),
+                "英语原页或适用年级不符 {source} {}",
+                item.section
+            );
+            ensure!(
+                item.printed_page > 0
+                    && seen.insert(item.section.clone())
+                    && item
+                        .observation
+                        .as_ref()
+                        .is_none_or(|s| !s.trim().is_empty()),
+                "无效的英语原表项目 {source} {}",
+                item.section
+            );
+            if item.scope == EnglishScope::Grammar {
+                ensure!(
+                    matches!(
+                        item.course.as_deref(),
+                        Some("必修复习" | "必修" | "选择性必修" | "选修（提高类）")
+                    ),
+                    "英语语法项目 {} 缺课程层级",
+                    item.section
+                );
+            }
+            if item.scope == EnglishScope::Objectives {
+                ensure!(
+                    item.observation.is_some(),
+                    "英语目标 {} 缺现场取证",
+                    item.section
+                );
+            }
+            if item.scope == EnglishScope::Pronunciation {
+                ensure!(
+                    !is_senior
+                        && first >= 3
+                        && (85..=86).contains(&item.printed_page)
+                        && item.observation.is_some()
+                        && row.is_some(),
+                    "英语语音项目 {} 缺有效原页、年级、直接题证或朗读观察",
+                    item.section
+                );
+            }
+            for id in &item.preparatory_questions {
+                let question = graph
+                    .questions
+                    .get(id)
+                    .with_context(|| format!("英语实践准备题不存在 {id}"))?;
+                ensure!(
+                    item.observation.is_some()
+                        && !question.preview
+                        && graph.topics[&question.topic].subject == "英语"
+                        && (first..=last).contains(&graph.topics[&question.topic].grade),
+                    "英语条款 {} 的实践准备题不符",
+                    item.section
+                );
+            }
+            if let Some(row) = row {
+                let page = u32::from(item.printed_page) + 3;
+                let url = format!("{}#page={page}", table.reference);
+                ensure!(
+                    row.printed_pages.as_deref() == Some(pages)
+                        && row.reference.as_ref() == Some(&url),
+                    "英语条款 {} 的原页不符",
+                    item.section
+                );
+                let mut kinds = BTreeSet::new();
+                let mut listening_kinds = BTreeSet::new();
+                for id in &row.questions {
+                    let question = graph
+                        .questions
+                        .get(id)
+                        .with_context(|| format!("缺少英语题目 {id}"))?;
+                    let topic = &graph.topics[&question.topic];
+                    ensure!(
+                        !question.preview
+                            && topic.subject == "英语"
+                            && (first..=last).contains(&topic.grade),
+                        "英语条款 {} 的题证或学段不符",
+                        item.section
+                    );
+                    kinds.insert(question.transfer);
+                    if question.audio.is_some() {
+                        listening_kinds.insert(question.transfer);
+                    }
+                }
+                ensure!(!kinds.is_empty(), "英语条款 {} 缺题", item.section);
+                if item.scope == EnglishScope::Pronunciation {
+                    ensure!(
+                        listening_kinds.len() == 2,
+                        "英语语音项目 {} 缺带录音的基础题或迁移题",
+                        item.section
+                    );
+                }
+                result.with_questions += 1;
+                result.both_kinds += usize::from(kinds.len() == 2);
+            } else if item.observation.is_some() {
+                result.observation_only += 1;
+            } else {
+                result.pending += 1;
+            }
+        }
+    }
+    Ok(results)
+}
+
+#[derive(Deserialize)]
 struct Requirement {
     section: String,
     outcome: String,
@@ -469,6 +671,202 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn english_evidence_uses_the_number_of_items_in_the_printed_tables() {
+        let inventory: BTreeMap<String, EnglishInventory> =
+            serde_json::from_str(include_str!("../content/standards/english-inventory.json"))
+                .unwrap();
+        let counts = english_tables(&Catalog::embedded().unwrap()).unwrap();
+        for (source, first, expected) in [
+            (
+                "en-comp-2025",
+                8,
+                &[22, 15, 13, 10, 11, 9, 23, 21, 22, 23, 22, 30, 59][..],
+            ),
+            (
+                "en-senior-2025",
+                3,
+                &[21, 8, 13, 22, 21, 9, 28, 72, 52, 9][..],
+            ),
+        ] {
+            let mut by_table = BTreeMap::new();
+            for item in inventory[source]
+                .items
+                .iter()
+                .filter(|r| r.scope == EnglishScope::Content)
+            {
+                let (_, number) = item.section.split_once('表').unwrap();
+                let (number, _) = number.split_once(' ').unwrap();
+                let table = number.parse::<usize>().unwrap();
+                *by_table.entry(table).or_insert(0) += 1;
+                if source == "en-comp-2025" && (17..=19).contains(&table) {
+                    let grade = u8::try_from(table - 10).unwrap();
+                    assert_eq!(item.grade_range, Some([grade, grade]), "{}", item.section);
+                }
+            }
+            for (offset, count) in expected.iter().enumerate() {
+                assert_eq!(
+                    by_table[&(first + offset)],
+                    *count,
+                    "{source} 表{}",
+                    first + offset
+                );
+            }
+            let evidence = &counts[&(source.to_string(), EnglishScope::Content)];
+            assert_eq!(evidence.pending, 0, "{source} 原表尚有项目未核对");
+            assert_eq!(
+                evidence.with_questions, evidence.both_kinds,
+                "{source} 线上题证须同时含基础题和迁移题"
+            );
+            assert_eq!(
+                evidence.with_questions + evidence.observation_only + evidence.pending,
+                expected.iter().sum::<usize>()
+            );
+        }
+    }
+
+    #[test]
+    fn english_themes_objectives_quality_and_grammar_match_the_printed_inventory() {
+        use EnglishScope::*;
+        let graph = Catalog::embedded().unwrap();
+        let counts = english_tables(&graph).unwrap();
+        for (source, scope, expected) in [
+            ("en-comp-2025", Themes, 72),
+            ("en-comp-2025", Objectives, 40),
+            ("en-comp-2025", Quality, 44),
+            ("en-comp-2025", Preparatory, 14),
+            ("en-senior-2025", Themes, 36),
+            ("en-senior-2025", Grammar, 103),
+            ("en-senior-2025", Objectives, 16),
+        ] {
+            let row = &counts[&(source.to_string(), scope)];
+            assert_eq!(row.pending, 0, "{source} {scope:?}");
+            assert_eq!(row.with_questions + row.observation_only, expected);
+            if matches!(scope, Themes | Grammar) {
+                assert_eq!(row.both_kinds, expected, "{source} {scope:?}");
+            }
+        }
+
+        let inventory: BTreeMap<String, EnglishInventory> =
+            serde_json::from_str(include_str!("../content/standards/english-inventory.json"))
+                .unwrap();
+        let mut groups = BTreeMap::new();
+        for row in &inventory["en-senior-2025"].items {
+            if row.scope == Grammar {
+                *groups.entry(row.course.as_deref().unwrap()).or_insert(0) += 1;
+            }
+        }
+        assert_eq!(
+            groups,
+            BTreeMap::from([
+                ("必修复习", 66),
+                ("必修", 14),
+                ("选择性必修", 19),
+                ("选修（提高类）", 4)
+            ])
+        );
+    }
+
+    #[test]
+    fn english_pronunciation_inventory_has_each_printed_item_and_all_letter_names() {
+        use crate::catalog::AnswerKey;
+
+        let graph = Catalog::embedded().unwrap();
+        let counts = english_tables(&graph).unwrap();
+        let source = "en-comp-2025";
+        let expected = [
+            (85, "一、1 26个字母的读音"),
+            (85, "一、2 字母在单词中的基本读音"),
+            (85, "一、3 常见元音字母组合"),
+            (85, "一、4 常见辅音字母组合"),
+            (85, "一、5 常见辅音连缀"),
+            (85, "一、6 失去爆破"),
+            (85, "二、1 单词重音"),
+            (85, "二、2 句子重读"),
+            (85, "三、1 连读"),
+            (86, "三、2 弱读"),
+            (86, "四、1 语调（升调、降调）"),
+            (86, "四、2 节奏"),
+        ];
+        let inventory: BTreeMap<String, EnglishInventory> =
+            serde_json::from_str(include_str!("../content/standards/english-inventory.json"))
+                .unwrap();
+        let items: BTreeSet<_> = inventory[source]
+            .items
+            .iter()
+            .filter(|item| item.scope == EnglishScope::Pronunciation)
+            .map(|item| item.section.clone())
+            .collect();
+        assert_eq!(
+            items,
+            expected
+                .iter()
+                .map(|(page, name)| format!("附录 2 第 {page} 页 · {name}"))
+                .collect()
+        );
+        let evidence = &counts[&(source.into(), EnglishScope::Pronunciation)];
+        assert_eq!(evidence.both_kinds, expected.len());
+        assert_eq!(evidence.pending, 0);
+        assert_eq!(evidence.observation_only, 0);
+
+        let topic = "english.match-spoken-letter-names-to-written-symbols";
+        let mut heard = Vec::new();
+        let mut clips = BTreeSet::new();
+        for id in graph.questions_for(topic) {
+            let question = &graph.questions[id];
+            if question.transfer {
+                continue;
+            }
+            let AnswerKey::Text { accepted, .. } = &question.key else {
+                panic!("letter-name practice requires a recorded sequence");
+            };
+            heard.extend(accepted[0].chars().filter(char::is_ascii_uppercase));
+            assert!(clips.insert(question.audio.as_deref().unwrap()));
+        }
+        heard.sort_unstable();
+        assert_eq!(heard, ('A'..='Z').collect::<Vec<_>>());
+    }
+
+    #[test]
+    fn preparatory_listening_tasks_have_playable_audio_and_observation_criteria() {
+        let kit: serde_json::Value =
+            serde_json::from_str(include_str!("../content/practice/english-preparatory.json"))
+                .unwrap();
+        assert_eq!(kit["grade_range"], serde_json::json!([1, 2]));
+        assert_eq!(kit["optional"], true);
+        let mut kinds = BTreeMap::new();
+        let mut files = BTreeSet::new();
+        for activity in kit["activities"].as_array().unwrap() {
+            for key in [
+                "materials",
+                "instruction",
+                "expected",
+                "criterion",
+                "transcript",
+            ] {
+                assert!(!activity[key].as_str().unwrap().trim().is_empty());
+            }
+            let name = activity["audio"]
+                .as_str()
+                .unwrap()
+                .strip_prefix("/audio/")
+                .unwrap();
+            assert!(files.insert(name));
+            assert!(crate::audio::wav(name).unwrap().starts_with(b"RIFF"));
+            kinds
+                .entry(activity["section"].as_str().unwrap())
+                .or_insert_with(BTreeSet::new)
+                .insert(activity["kind"].as_str().unwrap());
+        }
+        for section in [
+            "预备级 表21 听做 1",
+            "预备级 表21 听做 2",
+            "预备级 表21 听做 3",
+        ] {
+            assert_eq!(kinds[section], BTreeSet::from(["基础", "迁移"]));
+        }
+    }
 
     #[test]
     fn arts_revised_stages_preserve_page_and_same_stage_evidence() {

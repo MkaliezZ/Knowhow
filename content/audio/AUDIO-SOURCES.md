@@ -1,6 +1,8 @@
-# English reservation listening clips
+# 听辨录音来源
 
-`english-reservation-01.wav` and `english-reservation-02.wav` are original synthetic recordings of scripts written for Knowhow. The scripts and recordings are distributed under Knowhow’s MIT license.
+## English reservation listening clips
+
+`english-reservation-01.wav` and `english-reservation-02.wav` are original synthetic recordings of scripts written for Knowhow. See the [project license and attribution](../../NOTICE.md) for these scripts and recordings.
 
 Both clips were rendered locally with Piper 1.8.0 using Bryce Beattie’s US English **LJSpeech (medium)** voice. Beattie released this voice model into the public domain. Keith Ito’s public-domain LJ Speech dataset supplied its training recordings. The distributed files contain newly synthesized speech. [Voice author and license](https://brycebeattie.com/files/tts/) · [LJ Speech dataset](https://keithito.com/LJ-Speech-Dataset/) · [Piper model card](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
 
@@ -33,3 +35,123 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 `arts-g11-shared-melody.wav` 也采用上述 PCM 格式。两遍保持相同的低声部与共同句点，第二遍只在高声部的空隙加入短经过音。音型由 Knowhow 独立编写与合成，随题按项目许可证分发。
 
 `arts-g11-local-note-timing.wav` 采用同一 PCM 格式。两遍维持相同敲击间隔、音高和总时长，第二遍的第三个高音延后 165 毫秒，其他音的时间相同。音型由 Knowhow 独立编写与合成，随题按项目许可证分发。
+
+`arts-g11-string-attack-and-sustain.wav` 为 Knowhow 独立合成的弦声音色对照，16,000 Hz 单声道 16 位 PCM。两段音均长 1.6 秒，基频约 293.66 Hz，谐波配比和峰值相同，中间留白 0.5 秒。第一段起音快，随后衰减。第二段持续增强至收音。素材用于比较奏法所对应的声音包络。
+
+高中的两个节奏版本比较听例采用同样的 PCM 格式，均由 Knowhow 独立合成。低声部给出等间隔拍点，高声部用相同起音数呈现四拍内不同的疏密次序。
+
+- `arts-g11-compare-phrase-density.wav` 的两段拍速相同，高音分别在句首或句末加密。
+- `arts-g11-recognize-rescaled-rhythm.wav` 先给出示范，再比较两个候选版本。甲同时改变音高和整段速度，乙与示范同速但加密位置不同。
+
+## 英语课标听辨题
+
+以下录音使用项目原创台词，以本页所列 Piper 和公有领域 LJSpeech 声线离线合成。学生端通过音频作答，台词供教师核对。词重音、意群停顿与校园广播按各题实际播放内容评分。独立朗读和口头交流另需课堂录音或当场观察。
+
+| 文件 | 录音材料 |
+| --- | --- |
+| english-implied-intent-01.wav | Thank you for asking me to lead the practice on Friday evening. My last bus leaves before it starts. Is there a Saturday group? |
+| english-implied-intent-02.wav | I have put the new map on the wall, but the corner keeps falling down. I see you have some tape. Could I have a little? |
+| english-junior-instructions-01.wav | Welcome to the art club. Before you go in, show your green card. You may bring a pencil, but we have some here. |
+| english-junior-instructions-02.wav | For today only, leave your bag by the door. Then give your name to Kim. A notebook is useful, but you can join without one. |
+| english-listen-map-01.wav | Start at the star. Follow the path to the right. Stop at the second box. |
+| english-listen-map-02.wav | Start at the dot. Go down one square, then right one square. Put your bag there. |
+| english-oral-story-chain-01.wav | The school garden was locked, so Ana could not water the beans. She saw the caretaker carrying the garden key towards the gate. Ana picked up the watering can again. |
+| english-oral-story-chain-02.wav | Ben was taking a class photo when the camera battery died. Jo found a charger, but the room had no power. Then a classmate held up her charged phone. Everyone was still standing in place. |
+| english-phrase-groups-01.wav | After lunch, we draw. |
+| english-phrase-groups-02.wav | Near the school gate, the two friends waited. |
+| english-primary-actions-01.wav | Touch your ear. Then point to the floor. |
+| english-primary-actions-02.wav | Put your hands on your knees. Now lift one hand and wave. |
+| english-school-notice-01.wav | This is a message for the art club. Our drawing session begins at four today. Meet in the library. The art room is closed. |
+| english-school-notice-02.wav | For the school book swap, bring a book with your name inside. The swap begins on Thursday, in the hall. You can collect a book after lunch. |
+| english-senior-clarification-01.wav | Last entry is at four. The galleries close at five. A visitor asks, does last entry mean I have to leave at four? |
+| english-senior-definition-01.wav | For this survey, a visit means one entry through the gallery door. Someone who leaves for lunch and comes back makes a second visit. |
+| english-senior-definition-02.wav | In this library study, a return means a book placed in the box. Three books brought back together give three returns. Scanning a book twice adds no extra return. |
+| english-senior-talk-01.wav | My proposal is to keep the reading room open after five. For instance, twelve students arrived just after closing last Friday. You might say one Friday proves very little. I agree. So I propose a trial for four Fridays before we decide. |
+| english-spoken-pause-01.wav | Oh, no. More paper, please. |
+| english-spoken-pause-02.wav | Let's help, May. |
+| english-student-bulletin-01.wav | A short update on the after-school bus. It will still leave at four. Road work means it will leave from the east gate today, instead of the sports hall. |
+| english-student-bulletin-02.wav | Here is an update for the science fair. The talks will stay in the hall. The plant display has moved to the library. It opens at half past two, after the first talk. |
+| english-weather-change-01.wav | We planned to draw outside. It is raining now. Let us draw in the hall. |
+| english-weather-change-02.wav | It was windy this morning. The wind has stopped. Take your kite home. We can play ball outside instead. |
+| english-word-beats-01.wav | Rabbit. Rabbit. |
+| english-word-beats-02.wav | Today. Today. |
+
+## 预备级活动与学业质量听辨
+
+本组采用项目原创台词和同一公有领域 LJSpeech 英语声线，以 Piper 离线合成。预备级录音在两步指令或故事的动作之间留出操作时间。教师可在[活动指南](../practice/english-preparatory.md)查看道具和观察方法。
+
+| 录音 | 教师台词 |
+| --- | --- |
+| [english-junior-spelling-club-card.wav](english-junior-spelling-club-card.wav) | Clerk: I'll check both names for your club card. First name: J-A-Y. Family name: M-O-S-S. Have I got those right? / Student: The first name is right. My family name starts with R, as in red. Please keep the other letters. / Clerk: So the only change is the first letter of your family name? / Student: Exactly. Thank you. |
+| [english-junior-spelling-name-tag.wav](english-junior-spelling-name-tag.wav) | Clerk: Let me check the spelling for your name tag. B-E-L-L. Is that right? / Student: Please change the first letter to D, as in dog. / Clerk: Let me read it back. D-E-L-L. / Student: Yes, that's right. |
+| [english-prep-listen-book.wav](english-prep-listen-book.wav) | Open your book. Close your book. |
+| [english-prep-listen-cat-ball.wav](english-prep-listen-cat-ball.wav) | Cat has a ball. It rolls away. Cat looks in the box. No ball! Cat looks under the chair. There it is! |
+| [english-prep-listen-circle-blue.wav](english-prep-listen-circle-blue.wav) | Draw a circle. Colour it blue. |
+| [english-prep-listen-cup-spoon.wav](english-prep-listen-cup-spoon.wav) | Point to the cup. Put the spoon in the cup. |
+| [english-prep-listen-duck-scarf.wav](english-prep-listen-duck-scarf.wav) | Duck is cold. Bear has a hat and a scarf. Bear gives the scarf to Duck. Now Duck is warm. |
+| [english-prep-listen-stand-clap.wav](english-prep-listen-stand-clap.wav) | Stand up. Clap once. |
+| [english-quality-primary-greeting.wav](english-quality-primary-greeting.wav) | Good morning, Mia. It is nice to see you! |
+| [english-quality-primary-new-partner.wav](english-quality-primary-new-partner.wav) | Bye, Ben! Oh, hello! You must be my new partner. I'm Eva. |
+| [english-quality-primary-praise.wav](english-quality-primary-praise.wav) | Your picture is lovely, Mia! I really like the little blue bird. |
+| [english-quality-upper-club-time.wav](english-quality-upper-club-time.wav) | Here is a message for the drawing club. Today we will meet in the art room at two o’clock. Please bring a pencil. |
+| [english-quality-upper-visitor-update.wav](english-quality-upper-visitor-update.wav) | A quick change for our story afternoon. Mrs Green will still tell the story at three. Meet her in the library today, not in the music room. |
+| [english-two-artists-requests.wav](english-two-artists-requests.wav) | Bo says, I draw slowly, but I like my picture. I want to try the next one on my own. Lin says, I can't start mine. Can you help me choose a colour? |
+
+## 英语重音对照和语境猜词
+
+四段录音采用 Knowhow 原创英文脚本和本页所列公有领域 LJSpeech 声线，以 Piper 离线合成，为单声道、22,050 Hz、16 位 PCM WAV。两段重音题各以同一句合成读法为底，通过 Praat 调整对应词的音高、时值并微调响度，保留其余词的语音内容。课堂上可用两种不同的误听内容引出学生本人朗读。
+
+| 文件 | 录音内容 |
+| --- | --- |
+| [english-focus-person-or-object.wav](english-focus-person-or-object.wav) | Nina packed the lemons. 第一遍强调 Nina，第二遍强调 lemons。 |
+| [english-focus-colour-or-day.wav](english-focus-colour-or-day.wav) | Maya sent the blue folder on Monday. 第一遍强调 blue，第二遍强调 Monday。 |
+| [english-context-infer-unlit.wav](english-context-infer-unlit.wav) | We took the short path to practice. It was unlit. There were no lights between the gate and the hall. We could only see the steps when a guard turned on a lamp. |
+| [english-context-infer-muffled.wav](english-context-infer-muffled.wav) | The announcement was muffled. I could hear a voice but I could not make out the words. I asked the hall monitor to repeat the room number by the doorway. It was Room Twelve, not Room Two. |
+
+## 五至六年级意群、范读和复述
+
+四段为 Knowhow 原创英文脚本，继续采用本页所列公有领域 LJSpeech 声线，以 Piper 合成单声道 22,050 Hz、16 位 PCM WAV。练习分别需要学生听出完整词组、对照两种停顿、辨认问答用途和记录两个人物的需要。
+
+| 文件 | 录音内容 |
+| --- | --- |
+| [english-upper-model-meaning-group.wav](english-upper-model-meaning-group.wav) | After lunch, we meet by the library. 时点后有一处停顿。 |
+| [english-upper-model-question-reply.wav](english-upper-model-question-reply.wav) | Are the cards ready? Yes. They are on the desk under the blue sign. |
+| [english-upper-model-split-location.wav](english-upper-model-split-location.wav) | Please put the box by the desk. 第一遍在 by 后留出明显停顿，第二遍在同一短语中连贯读出地点。 |
+| [english-upper-retell-from-a-card.wav](english-upper-retell-from-a-card.wav) | Jo took a big sheet for the poster. Ana needed a piece so she could make a sign. Jo shared half of the sheet. Both of them finished their work. |
+
+## 义务教育英语语音附录
+
+30 段录音采用 Knowhow 独立编写的台词和本页所列的公有领域 LJSpeech 声线，以 Piper 1.8.0 离线生成，为单声道、22,050 Hz、16 位 PCM WAV。两组语调用同一句的底稿在 Praat 调整句尾音高，以便对照升降。节奏题用刻意拉长连接词的版本与自然范读对照。素材供听辨，学生的实际发音在课堂上记录。[语音课堂活动](../practice/english-pronunciation.md)
+
+| 录音 | 内容与播放顺序 |
+| --- | --- |
+| [english-phon-letters-abcde.wav](english-phon-letters-abcde.wav) | D / B / E / A / C |
+| [english-phon-letters-fghij.wav](english-phon-letters-fghij.wav) | J / G / I / F / H |
+| [english-phon-letters-klmno.wav](english-phon-letters-klmno.wav) | M / O / K / N / L |
+| [english-phon-letters-pqrst.wav](english-phon-letters-pqrst.wav) | T / R / P / S / Q |
+| [english-phon-letters-uvwxyz.wav](english-phon-letters-uvwxyz.wav) | V / Y / U / Z / X / W |
+| [english-phon-letters-replace-middle.wav](english-phon-letters-replace-middle.wav) | First label. M, C, J. Second label. M, V, J. |
+| [english-phon-letters-replace-last.wav](english-phon-letters-replace-last.wav) | First label. P, G, E. Second label. P, G, D. |
+| [english-phon-initial-m.wav](english-phon-initial-m.wav) | map / mouse / cup / tap |
+| [english-phon-initial-p.wav](english-phon-initial-p.wav) | pen / phone / peach / bend |
+| [english-phon-vowels-ee.wav](english-phon-vowels-ee.wav) | seed / green / goat / house |
+| [english-phon-vowels-oa.wav](english-phon-vowels-oa.wav) | boat / road / loud / blue |
+| [english-phon-vowels-ou.wav](english-phon-vowels-ou.wav) | out / shout / group |
+| [english-phon-consonants-sh.wav](english-phon-consonants-sh.wav) | shop / sheep / chat / chop |
+| [english-phon-consonants-ch.wav](english-phon-consonants-ch.wav) | cheese / chain / ship / shape |
+| [english-phon-consonants-th.wav](english-phon-consonants-th.wav) | thin / thank / them / chin |
+| [english-phon-clusters-l.wav](english-phon-clusters-l.wav) | glide / blue / clap / flap |
+| [english-phon-clusters-mixed.wav](english-phon-clusters-mixed.wav) | slice / plot / brick / crab |
+| [english-phon-clusters-s.wav](english-phon-clusters-s.wav) | smile / skip / spill / step |
+| [english-phon-clusters-three.wav](english-phon-clusters-three.wav) | spray / strap / scrap |
+| [english-phon-clusters-pr-qu.wav](english-phon-clusters-pr-qu.wav) | print / quick |
+| [english-phon-stop-picture.wav](english-phon-stop-picture.wav) | 第一遍 picture。第二遍在 k 与后面的辅音间故意多读一个听得见的元音。 |
+| [english-phon-stop-blackboard.wav](english-phon-stop-blackboard.wav) | 第一遍 black 后故意插入元音。第二遍连读 blackboard。 |
+| [english-phon-link-turn-on.wav](english-phon-link-turn-on.wav) | Turn on the light. 第一遍把 turn 和 on 隔开。第二遍连续读。 |
+| [english-phon-link-pick-it-up.wav](english-phon-link-pick-it-up.wav) | Pick it up. 第一遍连续读。第二遍在 pick 和 it 之间加入明显停顿。 |
+| [english-phon-weak-to.wav](english-phon-weak-to.wav) | I want to read. 第一遍在 to 上用较完整的元音，第二遍用短而轻的元音。 |
+| [english-phon-weak-and.wav](english-phon-weak-and.wav) | Tea and toast. 第一遍轻读 and。第二遍强调 and 并保留完整读音。 |
+| [english-phon-intonation-at-nine.wav](english-phon-intonation-at-nine.wav) | At nine. 第一遍句尾升调，用作核实。第二遍句尾降调，可作确认。 |
+| [english-phon-intonation-room-three.wav](english-phon-intonation-room-three.wav) | Room three. 第一遍句尾降调，可确认地点。第二遍句尾升调，可向同伴核实。 |
+| [english-phon-rhythm-map-gate.wav](english-phon-rhythm-map-gate.wav) | Bring a map to the gate. 第一遍故意把连接成分拉得饱满，第二遍重拍在 bring、map、gate，短连接自然带过。 |
+| [english-phon-rhythm-bag-shelf.wav](english-phon-rhythm-bag-shelf.wav) | Leave the bag on the shelf. 第一遍重拍在 leave、bag、shelf，第二遍故意拖长语流中的连接部分。 |

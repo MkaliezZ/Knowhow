@@ -1,0 +1,32 @@
+# 人教版初中英语八年级下册教材定位
+
+国家中小学智慧教育平台标明本册根据2022年版课标修订。逐页核对八个单元的语法页、代表性阅读任务和单元项目，每处关联的知识点都有基础题和迁移题。第2单元的事故复述活动复用七年级已学的叙事方法。[国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentType=assets_document&subCatalog=dzjc&contentId=467816b8-e76c-43fc-afc7-91638f97dba8)
+
+| 单元 | 栏目 | 印刷页 | 对应的学习任务 |
+| --- | --- | ---: | --- |
+| Unit 1 Time to Relax | Grammar Focus · Infinitives | [第5页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/14.jpg) | 用不定式说明做一件事的目的，区分动作由主语做还是请求另一人做。 |
+| Unit 1 Time to Relax | Section B 1c–1e · Hobbies That Are Good for You | [第7页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/16.jpg) | 从两个人的兴趣活动、开始时间和喜欢的原因说清实际体验，再讨论自己想尝试的项目。 |
+| Unit 1 Time to Relax | Project · Do a survey on popular free-time activities | [第10页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/19.jpg) | 调查休闲活动，把选择和理由记入表格，按清楚的比较口径报告各活动的选择人数。 |
+| Unit 2 Stay Healthy | Grammar Focus · Advice with should and could | [第15页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/24.jpg) | 辨认英语建议的用语，在给定情境中区分明确提醒和可考虑的选择。 |
+| Unit 2 Stay Healthy | Section B 1c–1d · A Cooking Accident | [第17页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/26.jpg) | 重排故事事件并补写关键经过，区分按时间先后发生的事和造成变化的原因。七年级知识在八年级复习。 |
+| Unit 2 Stay Healthy | Project · Make a health brochure | [第20页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/29.jpg) | 为小册子收集发生场景及实际感觉等信息，用英语准确描述症状和经过。 |
+| Unit 3 Growing Up | Grammar Focus · Although, until and so that | [第25页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/34.jpg) | 补写语境给出的让步、时间及目的关系，判断连词会怎样改变表达。 |
+| Unit 3 Growing Up | Section B 1c–1f · You Can’t Win Them All | [第27页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/36.jpg) | 用双方的发言核对同学赛后观念怎样变化，比较谈话前后的情绪和行为。 |
+| Unit 3 Growing Up | Project · Share and solve problems | [第30页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/39.jpg) | 用匿名的问题卡讨论所需帮助，提出与条件相符、供同伴选择的建议。 |
+| Unit 4 The Wonders of Nature | Grammar Focus · Comparing things and actions | [第35页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/44.jpg) | 从自然景观问答中分辨比较的是事物特征还是看、走等动作的程度。 |
+| Unit 4 The Wonders of Nature | Section B 1b · Reaching New Heights | [第36页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/45.jpg) | 扫读珠穆朗玛峰资料，分别核对岩阶高度及相对海平面的高度，保留各自的参照和单位。 |
+| Unit 4 The Wonders of Nature | Project · Design a poster about a natural wonder | [第40页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/49.jpg) | 按地点、大小、动植物和已核实的特点制作海报，用对应的资料支持导览表达。 |
+| Unit 5 Nature's Temper | Grammar Focus · Past continuous | [第45页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/54.jpg) | 用过去进行时交代灾害发生时正在做的事，区分背景活动和突然出现的事件。 |
+| Unit 5 Nature's Temper | Section B 1c–1d · How One Girl Saved Many Lives | [第47页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/56.jpg) | 用海浪的观察、主角想起的知识与接收警报者的行动补出时间线。 |
+| Unit 5 Nature's Temper | Project · Make a chain story | [第50页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/59.jpg) | 按正在发生的家庭活动续写并修改灾害故事，检查叙述时点和背景动作。 |
+| Unit 6 Crossing Cultures | Grammar Focus · Adverbial clauses in cultural advice | [第55页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/64.jpg) | 从特定场合的礼仪语句读出条件、例外与行动先后。 |
+| Unit 6 Crossing Cultures | Section B 1c–1e · Nancy’s email about party manners | [第57页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/66.jpg) | 归纳邮件所说的到场时间、礼物和交谈话题，再用相同栏目讨论自己的体验。 |
+| Unit 6 Crossing Cultures | Project · Compare two countries’ customs | [第60页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/69.jpg) | 按同一项习惯记录两个样例的异同，向另一组说明查到的资料和适用范围。 |
+| Unit 7 A Good Read | Grammar Focus · Present perfect in reading reports | [第65页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/74.jpg) | 用 ever、never、already、yet 和 just 区分是否有经历、是否已完成或刚完成的阅读进度。 |
+| Unit 7 A Good Read | Section B 1c–1e · The Secret Garden | [第67页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/76.jpg) | 用情节中的多项动作和变化解释人物表现，检查自己的解读有没有文本支持。 |
+| Unit 7 A Good Read | Project · Make a reading log | [第70页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/79.jpg) | 分开填写书名、主要情节和个人看法，用例子支持推荐给读者的理由。 |
+| Unit 8 Making a Difference | Grammar Focus · Present perfect with for and since | [第75页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/84.jpg) | 从志愿经历区别持续时间和起始时点，以相应时间短语说清仍持续的活动。 |
+| Unit 8 Making a Difference | Section B 1c–1d · Blue Sky Rescue volunteer’s speech | [第77页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/86.jpg) | 把演讲中的经历、学到的事情和邀请听众行动分别对应到段落。 |
+| Unit 8 Making a Difference | Project · Start a volunteer group | [第80页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/89.jpg) | 从志愿者招募海报读出服务对象、工作时间及所需技能，再向同伴说明为什么愿意参加。 |
+
+课堂项目根据学生实际完成的讨论、写作和合作过程取证。其余课内活动、附录与配套听力仍需逐项核对。

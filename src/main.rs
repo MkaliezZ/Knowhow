@@ -21,6 +21,31 @@ async fn main() -> Result<()> {
             println!("目录、来源、题目答案和先修关系校验通过");
             println!("课标对照中的 {requirements} 项要求均有可用诊断题");
             println!("{} 个英语词项有明确的诊断题定位", vocabulary.entries);
+            for ((source, scope), counts) in standards::english_tables(&graph)? {
+                let school = if source == "en-comp-2025" {
+                    "义教英语"
+                } else {
+                    "高中英语"
+                };
+                let label = match scope {
+                    standards::EnglishScope::Content if source == "en-comp-2025" => "表8–20",
+                    standards::EnglishScope::Content => "表3–12",
+                    standards::EnglishScope::Themes => "主题表",
+                    standards::EnglishScope::Grammar => "附录3语法项目",
+                    standards::EnglishScope::Pronunciation => "附录2语音项目",
+                    standards::EnglishScope::Objectives => "目标与素养",
+                    standards::EnglishScope::Quality => "学业质量",
+                    standards::EnglishScope::Preparatory => "预备级参考活动",
+                };
+                let total = counts.with_questions + counts.observation_only + counts.pending;
+                println!(
+                    "{school}{label}共 {total} 项，{} 项有诊断题（其中 {} 项兼有基础与迁移题），{} 项单列过程取证，{} 项待核",
+                    counts.with_questions,
+                    counts.both_kinds,
+                    counts.observation_only,
+                    counts.pending
+                );
+            }
         }
         [cmd] if cmd == "vocabulary" => {
             println!(

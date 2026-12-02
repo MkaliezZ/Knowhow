@@ -3669,5 +3669,39 @@
       ],
       "correct": 0
     }
+  ],
+  "english.organize-learned-english-phrases-in-a-labelled-chart.review-pattern-01": [
+    {
+      "id": "english.organize-learned-english-phrases-in-a-labelled-chart.review-pattern-01",
+      "topic": "english.organize-learned-english-phrases-in-a-labelled-chart",
+      "type": "choice",
+      "prompt": "复习日志有十二个例句。四个把 yesterday 与现在完成时放在一起，其余八个时间搭配无误。下次复习卡怎样兼顾主要规律和自己的难处？",
+      "options": [
+        "按十二个句子出现的日期抄一遍，修改时只改最后一行",
+        "列“已结束时间”“截至现在”两栏，给易混栏各放一例和一个自测句",
+        "只记本次四道题的答案顺序，下次照着相同顺序核对"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "怎样从重复的错处看出值得优先整理的一条规律？",
+      "feedback": "两栏归纳时间意义的差别，再用新句检验容易混的一边，能把复习对准难点。"
+    }
+  ],
+  "english.organize-learned-english-phrases-in-a-labelled-chart.review-pattern-02": [
+    {
+      "id": "english.organize-learned-english-phrases-in-a-labelled-chart.review-pattern-02",
+      "topic": "english.organize-learned-english-phrases-in-a-labelled-chart",
+      "type": "choice",
+      "prompt": "全组整理从句。记录显示大家会接 because 表原因，却常把 why 引导的间接问句写成疑问语序。哪张小结最有助于下次复习？",
+      "options": [
+        "把说明原因和转述问题分栏，给 why 栏写对比例，再造一条新的间接问句",
+        "把 because 和 why 归作字母词表，各抄五次，再比较抄写时间",
+        "按组员姓名粘贴全部练习，只把正确句旁的勾画得更大"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "既要保留已会的规律，也要把反复出错的结构显出来。",
+      "feedback": "按两类用法归纳，并给易错语序安排正误对照和新例，才会把难点显出来。"
+    }
   ]
 }
