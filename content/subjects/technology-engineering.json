@@ -449,6 +449,756 @@
       "explanation": "比较前先规定服务量、服务期及应计费用，再分别列出固定成本、变动成本和有时间条件的维护。用边界值检验在什么情况下应切换方案。",
       "source": "senior-technology-engineering-2025-commentary",
       "aliases": []
+    },
+    {
+      "id": "tech.classify-an-engineering-project-by-delivery-and-context",
+      "title": "按交付对象和条件解释工程类型及历史影响",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程设计基础",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "在交通、能源或环境项目中区分建成对象、支撑技术和使用环境，基于史料解释影响。",
+      "explanation": "同一种测量、施工或制造方法可以服务于不同工程。判断工程类型应看最终交付的主要系统。比较历史案例，需分清使用需求、技术可用性、制度和维护条件。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "unit": "工程设计概述",
+          "chapter": "科学、技术与工程",
+          "location": "印刷第 2 页",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/9.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.record-signoff-responsibility-before-engineering-handoff",
+      "title": "给工程团队明确接口、签核与异常责任",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程设计基础",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能从工程方案中分派设计、测试、复核和交付职责，说明发现未通过项如何处理。",
+      "explanation": "接口应写清由谁提供什么，接受者按哪项标准复核。发现关键偏差时保留原记录，交给有责任的角色处理并安排复验。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "unit": "工程设计概述",
+          "chapter": "设计工程师",
+          "location": "印刷第 11 页",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/18.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.translate-a-user-need-into-a-measurable-engineering-characteristic",
+      "title": "把使用者需求转换成可验收的工程特性",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程设计基础",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "从观察和参考设计提取参数与制约条件，把主观抱怨转成可测条目。",
+      "explanation": "需求描述使用者的任务，工程特性描述可测参数。可以分解同类装置，查明哪项参数实质影响任务，再同时记录相邻约束和验收测试。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "unit": "工程设计的一般过程",
+          "chapter": "工程设计的活动",
+          "location": "印刷第 21 页",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/28.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.improve-assembly-and-manufacture-with-explicit-acceptance-criteria",
+      "title": "针对制造和装配约束改写工程任务书",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程设计基础",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能在保持性能门槛的条件下，比较制造、装配和可维修的设计取舍。",
+      "explanation": "面向制造关注常用工艺与公差，面向装配关注装配顺序、方向和零件数量，面向环境还需评估材料和更换。验收条目应有指标、测试条件和结果。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "unit": "工程设计的一般过程",
+          "chapter": "可制造性工程设计",
+          "location": "印刷第 40 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/47.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.verify-that-a-local-simulation-matches-the-load-and-boundary",
+      "title": "用边界与实测值判定局部工程模型能否用于预测",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程设计基础",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "核对仿真的支撑、载荷、参数与实物，解释偏差并选择独立工况验证。",
+      "explanation": "模型应为一个明确的工程问题服务。用已知工况校准时记录参数和误差，再用没有参与校准的工况复核。条件变化可能需要修正模型或限制它的用途。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "unit": "工程设计建模",
+          "chapter": "计算机建模与仿真",
+          "location": "印刷第 63 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/70.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.apply-decision-tree-branches-after-hard-risk-gates",
+      "title": "用决策树比较不确定结果并核查硬门槛",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程设计基础",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "根据分支概率和代价计算可比较的平均结果，能发现安全或交付硬约束。",
+      "explanation": "给行动和可能的结果分别立分支，令同一节点下互斥完整的结果概率加总为一。期望代价可比较多次实施的均值。若某后果不可接受，应先排除相应方案或控制失败后果。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "unit": "工程决策与管理",
+          "chapter": "决策与评价",
+          "location": "印刷第 76 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/83.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.use-stage-quality-evidence-to-prevent-repeat-rework",
+      "title": "用过程检查定位返工并核算项目交付影响",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程设计基础",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能从各工序记录定位缺陷出现位置、复查纠正措施及对进度和成本的影响。",
+      "explanation": "过程质量要有阶段验收和复测。发现异常后，用分批记录逐步查明在哪一环节出现，通过独立复验检验改进，并更新工期与消耗。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "unit": "工程决策与管理",
+          "chapter": "全面质量管理",
+          "location": "印刷第 88 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/95.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.evaluate-when-electronic-control-is-an-improvement",
+      "title": "按场景评估电子控制带来的服务改善和新依赖",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "电子控制技术",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "依据操作时间、误报和维护记录比较人工与电子控制。",
+      "explanation": "电子控制可提高重复动作的一致性，也引入传感、供电和维修条件。比较方案时应保留同一任务及不同人群的结果。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修1 电子控制技术",
+          "grade": 11,
+          "unit": "电子控制概述",
+          "chapter": "电子控制技术改变现代生活",
+          "location": "印刷第 10 页",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/17.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=983a74e8-e3a3-476c-8924-22d772d9ddf8&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.use-circuit-symbols-and-unpowered-checks-before-powering-a-kit",
+      "title": "按原理图核对低压教具的接点与通电前检查",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "电子控制技术",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能由原理图追踪连接关系，选择能安全核对电阻、通断和方向的测量。",
+      "explanation": "原理图表示电气节点，器件在实物上的位置可以不同。先由教师确认供电和连接范围，断电后检查通断或电阻，避免并联路径让元件读数失真。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修1 电子控制技术",
+          "grade": 11,
+          "unit": "电子控制概述",
+          "chapter": "电路与电路符号",
+          "location": "印刷第 20 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/27.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=983a74e8-e3a3-476c-8924-22d772d9ddf8&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.track-sampling-quantization-and-output-in-a-signal-chain",
+      "title": "追踪连续量怎样采样、量化和形成数字输出",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "电子控制技术",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "区分时间采样与分辨率，能按阈值或量化规则解释被丢失的差异。",
+      "explanation": "模拟信号可连续变化。数字系统在选定时刻读值并以有限等级记录。采样间隔影响短时变化是否被观察，等级间隔影响接近数值能否区分。数字转模拟后仍受编码和转换范围限制。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修1 电子控制技术",
+          "grade": 11,
+          "unit": "模拟电路与数字电路",
+          "chapter": "模拟信号和数字信号之间的转换",
+          "location": "印刷第 29 页",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/36.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=983a74e8-e3a3-476c-8924-22d772d9ddf8&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.distinguish-diode-polarity-and-linear-amplifier-behavior",
+      "title": "由信号与极性识别整流和三极管放大的工作状态",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "电子控制技术",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能从理想二极管模型和给定输出变化判断导通方向、放大反相及饱和。",
+      "explanation": "简化模型中二极管在正向条件下允许电流，在反向时阻断。常见共发射极电压放大可反相。输出顶到底限后，继续增大输入可能出现削顶而不能保持波形比例。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修1 电子控制技术",
+          "grade": 11,
+          "unit": "模拟电路与数字电路",
+          "chapter": "常用晶体管的基本原理和应用",
+          "location": "印刷第 32 页",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/39.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=983a74e8-e3a3-476c-8924-22d772d9ddf8&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.operate-a-transistor-switch-from-logic-levels-and-current-limits",
+      "title": "按驱动输入和限流条件核对三极管开关",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "电子控制技术",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能根据教具给出的实际器件条件，判断逻辑电平能否使负载开关可靠动作。",
+      "explanation": "三极管作开关通常工作在截止或充分导通两类状态。信号端和负载端的电流能力不同。接线前应核对教具规格、允许电压电流和可接受电平，用低压已验收器材验证。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修1 电子控制技术",
+          "grade": 11,
+          "unit": "模拟电路与数字电路",
+          "chapter": "晶体三极管的开关特性及其应用",
+          "location": "印刷第 38 页",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/45.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=983a74e8-e3a3-476c-8924-22d772d9ddf8&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.compare-a-composite-logic-output-with-a-truth-table-and-waveform",
+      "title": "用真值表和时间片复核组合逻辑输出",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "电子控制技术",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "从门的顺序、输入状态和具体时段预测输出，解释仿真与真值表的差异。",
+      "explanation": "先核对表达式，再按输入的时间段逐项求值。与非是对与结果取反，或非是对或结果取反。题设的零延迟仿真可以逐段查状态，实物传播延迟应另测。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修1 电子控制技术",
+          "grade": 11,
+          "unit": "模拟电路与数字电路",
+          "chapter": "基本门电路",
+          "location": "印刷第 42 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/49.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=983a74e8-e3a3-476c-8924-22d772d9ddf8&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.verify-a-sensor-with-known-inputs-and-repeat-observations",
+      "title": "用已知输入与重复测量核对传感器是否可用",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "电子控制技术",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能用标定点和独立测量区分传感范围、接线与环境影响。",
+      "explanation": "传感器把物理量转换成信号。先按资料确定输出类型和允许范围，再施加已知、可重复的输入，对照独立测量。仅看到数值变化无法证明读数准确。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修1 电子控制技术",
+          "grade": 11,
+          "unit": "传感器与继电器",
+          "chapter": "常见传感器的应用",
+          "location": "印刷第 57 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/64.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=983a74e8-e3a3-476c-8924-22d772d9ddf8&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.distinguish-coil-and-contact-circuits-in-a-low-voltage-relay-model",
+      "title": "分别核对低压继电器的线圈和触点状态",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "电子控制技术",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "从规格表和接点标记区分线圈回路、常开和常闭触点，避免误诊。",
+      "explanation": "继电器线圈产生磁作用使触点换位。线圈与触点分别有允许的参数。常开与常闭以线圈未励磁为基准，触点连续性可在规定的低压或断电测试条件下核验。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修1 电子控制技术",
+          "grade": 11,
+          "unit": "传感器与继电器",
+          "chapter": "电磁继电器的结构与工作原理",
+          "location": "印刷第 65 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/72.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=983a74e8-e3a3-476c-8924-22d772d9ddf8&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.isolate-the-first-electronic-control-stage-with-a-fixed-reference",
+      "title": "用同一输入查出信号链第一个异常环节",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "电子控制技术",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能画出输入、处理和驱动的方框图，并根据同步测量初步定位偏差。",
+      "explanation": "电子控制环节依次接收、判断并驱动执行。以已知输入逐段对照约定的输入输出，不从最终现象直接猜测元件。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修1 电子控制技术",
+          "grade": 11,
+          "unit": "电子控制系统",
+          "chapter": "认识电子控制系统",
+          "location": "印刷第 74 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/81.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=983a74e8-e3a3-476c-8924-22d772d9ddf8&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.modify-a-teaching-controller-only-after-a-sensor-failure-test",
+      "title": "为低压电子控制样机验证异常输入下的处置",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "电子控制技术",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能将功能电路组合成开环或闭环，并检验失去反馈后的安全状态。",
+      "explanation": "功能达标后还应检查错误输入。失去可信反馈时可进入设定的安全状态、通知维护者或转人工，恢复后按复位条件退出。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修1 电子控制技术",
+          "grade": 11,
+          "unit": "电子控制系统",
+          "chapter": "闭环电子控制系统设计",
+          "location": "印刷第 87 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/94.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=983a74e8-e3a3-476c-8924-22d772d9ddf8&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.judge-where-automation-still-needs-a-human-decision",
+      "title": "依据机器人用途、环境和实际风险设置人机分工",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "机器人设计与制作",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "用典型应用和历史情境评价机器活动范围，说明文学设想和实际工程约定各有何用途。",
+      "explanation": "机器人技术把感知、控制与执行结合起来。虚构的机器人行为规则可引出伦理讨论，设备实际使用仍须由人规定操作范围、接管条件和现场责任。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修2 机器人设计与制作",
+          "grade": 11,
+          "unit": "机器人结构与传动机械",
+          "chapter": "机器人三定律",
+          "location": "印刷第 2 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf362a15-46a3-47c4-8392-69f1059bc193.t/zh-CN/1772437731938/transcode/image/9.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cf362a15-46a3-47c4-8392-69f1059bc193&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.count-independent-motions-before-choosing-a-robot-mechanism",
+      "title": "按独立运动数选择机器人机构并标出部件分工",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "机器人设计与制作",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "结合运动任务说明自由度，区分感知、控制、驱动与结构件。",
+      "explanation": "自由度是描述机构姿态所需独立变化的量。在某一机构上，两处联动位置可能由同一个独立变量决定。传感器读取状态，控制器形成指令，执行机构使部件运动。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修2 机器人设计与制作",
+          "grade": 11,
+          "unit": "机器人结构与传动机械",
+          "chapter": "机器人的自由度",
+          "location": "印刷第 21 页",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf362a15-46a3-47c4-8392-69f1059bc193.t/zh-CN/1772437731938/transcode/image/28.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cf362a15-46a3-47c4-8392-69f1059bc193&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.predict-motion-from-linkage-function-and-gear-ratio",
+      "title": "用装配图判断连杆运动与简单齿轮传动",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "机器人设计与制作",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能由输入、输出的连接解释运动转换，核算外啮合齿轮转速和转向。",
+      "explanation": "外啮合的两齿轮转向相反，忽略滑动时转速与齿数成反比。连杆可把连续旋转转成往复或摆动。装配应核对主动轴、从动轴与固定板位置。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修2 机器人设计与制作",
+          "grade": 11,
+          "unit": "机器人结构与传动机械",
+          "chapter": "机械传动机构",
+          "location": "印刷第 25 页",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf362a15-46a3-47c4-8392-69f1059bc193.t/zh-CN/1772437731938/transcode/image/32.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cf362a15-46a3-47c4-8392-69f1059bc193&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.compare-robot-sensing-modalities-by-target-and-environment",
+      "title": "按目标、测距范围和环境选择机器人感知方式",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "机器人设计与制作",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能比较反光、测距和触碰信息的区别，识别常见无效测量。",
+      "explanation": "不同传感器能观察到的对象和距离不同。地面反射受底色影响，触碰开关要在接触后改变，测距可能因斜面、近距离死区或目标材质改变。先确定感知任务再选传感器。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修2 机器人设计与制作",
+          "grade": 11,
+          "unit": "机器人感知与传感器",
+          "chapter": "传感器的原理和种类",
+          "location": "印刷第 38 页",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf362a15-46a3-47c4-8392-69f1059bc193.t/zh-CN/1772437731938/transcode/image/45.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cf362a15-46a3-47c4-8392-69f1059bc193&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.adjust-and-retest-a-robot-sensor-under-changing-floor-conditions",
+      "title": "按真实地面信号调整循迹传感器并复测",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "机器人设计与制作",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能选安装距离和来光条件，以实测灰度分布调阈值，并用独立场地验证。",
+      "explanation": "循迹用地面反射差异建立位置线索。保持高度先记录两类采样范围。更换地面或照明，需确认区分能力仍足够，再观察运行中的漏判。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修2 机器人设计与制作",
+          "grade": 11,
+          "unit": "机器人感知与传感器",
+          "chapter": "循迹机器人小车制作——传感器的应用",
+          "location": "印刷第 49 页",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf362a15-46a3-47c4-8392-69f1059bc193.t/zh-CN/1772437731938/transcode/image/56.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cf362a15-46a3-47c4-8392-69f1059bc193&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.select-a-controller-by-input-output-and-response-budget",
+      "title": "按输入输出类型、反应时间和调试需要选择控制器",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "机器人设计与制作",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "结合小型机器人任务识别控制硬件、固件和计算的分工。",
+      "explanation": "选择控制器时要提交接口数量、输入输出类型、循环响应要求和存储条件。轻量任务可由控制器稳定执行；计算较重时可由另一设备估计结果，让控制器负责实时停机和运行。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修2 机器人设计与制作",
+          "grade": 11,
+          "unit": "机器人控制器",
+          "chapter": "控制器基本原理",
+          "location": "印刷第 54 页",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf362a15-46a3-47c4-8392-69f1059bc193.t/zh-CN/1772437731938/transcode/image/61.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cf362a15-46a3-47c4-8392-69f1059bc193&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.check-controller-interfaces-before-connecting-an-actuator",
+      "title": "区分控制器接口、传感信号和执行器功率路径",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "机器人设计与制作",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能检查模型的最小系统、信号基准及负载独立供电条件。",
+      "explanation": "控制器的输入端需要兼容传感信号量程和参考。输出端通常给驱动模块送控制信号，执行器的功率由规格相符的电路提供。实际连接只用教师核准的低压教具。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修2 机器人设计与制作",
+          "grade": 11,
+          "unit": "机器人控制器",
+          "chapter": "循迹机器人小车制作——电机驱动",
+          "location": "印刷第 69 页",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf362a15-46a3-47c4-8392-69f1059bc193.t/zh-CN/1772437731938/transcode/image/76.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cf362a15-46a3-47c4-8392-69f1059bc193&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.replan-on-a-teaching-grid-while-checking-motion-tracking-separately",
+      "title": "先验证计划路线合法，再核对实际行驶偏差",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "机器人设计与制作",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "区分路径规划与运动控制，能在有阻断时重新规划并保留跟踪证据。",
+      "explanation": "规划决定能够从起点到终点的目标路径，运动控制让装置沿路径实际行驶。路径上出现新的不可用格，需要更新规则；若仍存在路线而机器跑偏，应检查控制器和反馈。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修2 机器人设计与制作",
+          "grade": 11,
+          "unit": "机器人控制策略",
+          "chapter": "路径规划和运动控制的设计方法",
+          "location": "印刷第 78 页",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf362a15-46a3-47c4-8392-69f1059bc193.t/zh-CN/1772437731938/transcode/image/85.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cf362a15-46a3-47c4-8392-69f1059bc193&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.verify-robot-program-behavior-in-simulation-and-on-the-downloaded-version",
+      "title": "用版本与同一输入对照模拟、下载和实物运行",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "机器人设计与制作",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "能依据可重放输入验证控制程序，通过版本识别排查下载或配置偏差。",
+      "explanation": "模拟调试、下载确认和台架运行是三种证据。应对正常、边界与中断输入保留期望动作、版本和参数，先确认实际运行版本，再找第一处行为偏差。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修2 机器人设计与制作",
+          "grade": 11,
+          "unit": "机器人控制器",
+          "chapter": "控制器编程",
+          "location": "印刷第 60 页",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf362a15-46a3-47c4-8392-69f1059bc193.t/zh-CN/1772437731938/transcode/image/67.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cf362a15-46a3-47c4-8392-69f1059bc193&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.rank-engineering-specifications-with-a-simple-requirements-matrix",
+      "title": "用需求矩阵比较哪些工程参数值得优先验证",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程设计基础",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "把使用者目标及其权重与候选技术特性关联，让可复算的排序支持原型测试。",
+      "explanation": "需求矩阵的行记用户需求，列记工程特性，关系以约定的分值表示。分值用于决定优先验证的参数。材料或安全硬约束仍需单独验收。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "unit": "工程设计的一般过程",
+          "chapter": "工程设计的活动",
+          "location": "印刷第 21 页",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/28.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.check-the-consistency-of-pairwise-priorities-before-scoring",
+      "title": "核查两两比较的优先级能否自洽",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程设计基础",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "将工程评价指标分层、用两两比较表达相对重要性，并解释严重不一致的判断。",
+      "explanation": "层次分析的两两比较可用比例数字表达。完全一致时，A相对B与B相对C的比值相乘会给出A相对C的比值。实际判断有偏差，严重冲突时应复核口径和使用情境。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "unit": "工程决策与管理",
+          "chapter": "决策与评价",
+          "location": "印刷第 79 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/86.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.read-actual-progress-against-dependencies-and-slack-in-a-gantt-chart",
+      "title": "用甘特图和可用余量核查进度偏差",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程设计基础",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "区分计划条、实际完成时间和交付里程碑，用依赖关系判断延期是否外溢。",
+      "explanation": "甘特图为任务画出在日历上的区间。若任务实际结束比计划晚，应结合后继活动开始时间和可用余量判断总进度，而不是把所有延期都直接相加。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "unit": "工程决策与管理",
+          "chapter": "时间进度管理",
+          "location": "印刷第 82 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/89.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
+    },
+    {
+      "id": "tech.read-fictional-robot-rules-as-an-ordered-ethics-scenario",
+      "title": "按科幻文本的先后关系讨论机器行为规则",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "机器人设计与制作",
+      "section": "选择性必修 · 技术与工程系列",
+      "goal": "辨认科幻情境中保护人、服从人类指令、自身保护之间的顺序，联系工程责任。",
+      "explanation": "阿西莫夫在科幻作品中把避免危害人放在服从指令和保护机器之前，其次才是服从，最后为自身保护。课堂可以用这个顺序讨论冲突，实际设备还需要经检验的规则、操作人员和应急条件。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修2 机器人设计与制作",
+          "grade": 11,
+          "unit": "机器人结构与传动机械",
+          "chapter": "机器人三定律",
+          "location": "印刷第 2 页",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf362a15-46a3-47c4-8392-69f1059bc193.t/zh-CN/1772437731938/transcode/image/9.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cf362a15-46a3-47c4-8392-69f1059bc193&catalogType=tchMaterial&subCatalog=tchMaterial"
+        }
+      ]
     }
   ],
   "links": [
@@ -649,6 +1399,258 @@
       "unlocks": "tech.estimate-a-cost-break-even-over-a-shared-service-period",
       "strength": "helpful",
       "reason": "先学会在相同用量下比较固定费与单价，再将估算扩展到合同或维护期间。"
+    },
+    {
+      "prerequisite": "tech.trace-a-technology-shift-through-work-and-resources",
+      "unlocks": "tech.classify-an-engineering-project-by-delivery-and-context",
+      "strength": "helpful",
+      "reason": "从既有技术的使用记录出发，可进一步比较工程如何改变区域服务。"
+    },
+    {
+      "prerequisite": "tech.keep-a-design-trace-from-observed-need-to-instructions",
+      "unlocks": "tech.record-signoff-responsibility-before-engineering-handoff",
+      "strength": "helpful",
+      "reason": "可追溯版本记录便于明确团队成员核对的是同一件交付物。"
+    },
+    {
+      "prerequisite": "tech.revise-the-problem-after-observing-different-users",
+      "unlocks": "tech.translate-a-user-need-into-a-measurable-engineering-characteristic",
+      "strength": "helpful",
+      "reason": "用户的真实任务是选择工程指标的依据。"
+    },
+    {
+      "prerequisite": "tech.adapt-a-benchmark-only-after-checking-service-conditions",
+      "unlocks": "tech.translate-a-user-need-into-a-measurable-engineering-characteristic",
+      "strength": "helpful",
+      "reason": "在借鉴其他方案之前先核对参考材料的使用条件。"
+    },
+    {
+      "prerequisite": "tech.choose-a-fabrication-process-from-part-function",
+      "unlocks": "tech.improve-assembly-and-manufacture-with-explicit-acceptance-criteria",
+      "strength": "helpful",
+      "reason": "首件的尺寸、公差与接口检验是面向制造的直接依据。"
+    },
+    {
+      "prerequisite": "tech.match-material-and-joint-to-service-and-repair",
+      "unlocks": "tech.improve-assembly-and-manufacture-with-explicit-acceptance-criteria",
+      "strength": "helpful",
+      "reason": "可拆连接是否便于维护，与装配和环境取舍密切相关。"
+    },
+    {
+      "prerequisite": "tech.build-a-structure-prototype-to-verify-one-load-case",
+      "unlocks": "tech.verify-that-a-local-simulation-matches-the-load-and-boundary",
+      "strength": "helpful",
+      "reason": "物理样件的支撑与加载记录可以帮助复核计算模型的边界。"
+    },
+    {
+      "prerequisite": "physics.choose-a-particle-model-by-comparing-object-size-and-the-quantity-to-be-predicted",
+      "unlocks": "tech.verify-that-a-local-simulation-matches-the-load-and-boundary",
+      "strength": "helpful",
+      "reason": "选择模型时先明确想预测的量和允许误差。"
+    },
+    {
+      "prerequisite": "tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities",
+      "unlocks": "tech.apply-decision-tree-branches-after-hard-risk-gates",
+      "strength": "helpful",
+      "reason": "评分表与决策树都要先说明选择依据，决策树另表达结果发生的条件。"
+    },
+    {
+      "prerequisite": "math.weighted-average-frequency",
+      "unlocks": "tech.apply-decision-tree-branches-after-hard-risk-gates",
+      "strength": "helpful",
+      "reason": "以概率作权重加总分支代价是加权平均的一种应用。"
+    },
+    {
+      "prerequisite": "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence",
+      "unlocks": "tech.use-stage-quality-evidence-to-prevent-repeat-rework",
+      "strength": "helpful",
+      "reason": "保留等待和返工数据，才能区分真正消除问题与把检验推迟。"
+    },
+    {
+      "prerequisite": "tech.separate-critical-dependencies-from-staff-scheduling",
+      "unlocks": "tech.use-stage-quality-evidence-to-prevent-repeat-rework",
+      "strength": "helpful",
+      "reason": "确定返工是不是延误交付，需查它是否落在关键活动上。"
+    },
+    {
+      "prerequisite": "tech.classify-control-by-who-decides-and-what-is-observed",
+      "unlocks": "tech.evaluate-when-electronic-control-is-an-improvement",
+      "strength": "helpful",
+      "reason": "区分自动还是人工执行，有助于明确哪些结果应归因给控制方案。"
+    },
+    {
+      "prerequisite": "physics.predict-lamp-states-from-a-common-switch-and-branch-switches",
+      "unlocks": "tech.use-circuit-symbols-and-unpowered-checks-before-powering-a-kit",
+      "strength": "helpful",
+      "reason": "已能从串并联图辨认公共段和支路，可用于核对接线。"
+    },
+    {
+      "prerequisite": "it.senior-check-a-classroom-hardware-assembly-against-its-safety-limits",
+      "unlocks": "tech.use-circuit-symbols-and-unpowered-checks-before-powering-a-kit",
+      "strength": "helpful",
+      "reason": "核对器材规格和供电限制是检查接点之前的操作条件。"
+    },
+    {
+      "prerequisite": "it.turn-measurement-into-switch-by-threshold",
+      "unlocks": "tech.track-sampling-quantization-and-output-in-a-signal-chain",
+      "strength": "helpful",
+      "reason": "按阈值从连续读数得到两种状态，是数字表示的最简单例子。"
+    },
+    {
+      "prerequisite": "physics.sum-series-voltage-drops-along-a-specified-path",
+      "unlocks": "tech.distinguish-diode-polarity-and-linear-amplifier-behavior",
+      "strength": "helpful",
+      "reason": "辨认参考方向与各段电压后，才能判断结的极性或比较输出方向。"
+    },
+    {
+      "prerequisite": "physics.bound-a-safe-current-by-comparing-candidate-simple-circuit-resistances",
+      "unlocks": "tech.operate-a-transistor-switch-from-logic-levels-and-current-limits",
+      "strength": "helpful",
+      "reason": "可从允许电流倒推限流条件，避免把输出口当负载供电端。"
+    },
+    {
+      "prerequisite": "tech.distinguish-diode-polarity-and-linear-amplifier-behavior",
+      "unlocks": "tech.operate-a-transistor-switch-from-logic-levels-and-current-limits",
+      "strength": "helpful",
+      "reason": "放大和开关使用不同工作区间，应按用途解释观察到的输出。"
+    },
+    {
+      "prerequisite": "it.combine-switch-conditions-and-or-not",
+      "unlocks": "tech.compare-a-composite-logic-output-with-a-truth-table-and-waveform",
+      "strength": "helpful",
+      "reason": "能核对基本条件组合，才便于在多级门中逐项求值。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "tech.verify-a-sensor-with-known-inputs-and-repeat-observations",
+      "strength": "helpful",
+      "reason": "能区分读数波动和操作问题，才知道标定为何要保留重复记录。"
+    },
+    {
+      "prerequisite": "tech.use-circuit-symbols-and-unpowered-checks-before-powering-a-kit",
+      "unlocks": "tech.distinguish-coil-and-contact-circuits-in-a-low-voltage-relay-model",
+      "strength": "helpful",
+      "reason": "断电通断检查可帮助辨认触点与原理图的连接。"
+    },
+    {
+      "prerequisite": "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop",
+      "unlocks": "tech.isolate-the-first-electronic-control-stage-with-a-fixed-reference",
+      "strength": "helpful",
+      "reason": "已有控制回路框图知识，便于标明每个检测点在信号链的位置。"
+    },
+    {
+      "prerequisite": "tech.verify-a-sensor-with-known-inputs-and-repeat-observations",
+      "unlocks": "tech.isolate-the-first-electronic-control-stage-with-a-fixed-reference",
+      "strength": "helpful",
+      "reason": "用已知输入核对传感输出后，其他环节的诊断才有同一基准。"
+    },
+    {
+      "prerequisite": "tech.isolate-the-first-electronic-control-stage-with-a-fixed-reference",
+      "unlocks": "tech.modify-a-teaching-controller-only-after-a-sensor-failure-test",
+      "strength": "helpful",
+      "reason": "已能定位反馈链异常，便于检查系统能否对异常进入正确的状态。"
+    },
+    {
+      "prerequisite": "tech.evaluate-a-controller-with-a-setpoint-and-repeatable-disturbance",
+      "unlocks": "tech.modify-a-teaching-controller-only-after-a-sensor-failure-test",
+      "strength": "helpful",
+      "reason": "在可重复扰动下记录状态变化，再针对断线或无效输入检验。"
+    },
+    {
+      "prerequisite": "tech.evaluate-when-electronic-control-is-an-improvement",
+      "unlocks": "tech.judge-where-automation-still-needs-a-human-decision",
+      "strength": "helpful",
+      "reason": "评价自动控制的实际影响时，要识别谁承担新的操作与维护职责。"
+    },
+    {
+      "prerequisite": "tech.trace-load-through-a-structure-and-its-supports",
+      "unlocks": "tech.count-independent-motions-before-choosing-a-robot-mechanism",
+      "strength": "helpful",
+      "reason": "先识别连接与构件，再判断它们在哪些方向或角度能够独立运动。"
+    },
+    {
+      "prerequisite": "physics.lever-perpendicular-arm",
+      "unlocks": "tech.predict-motion-from-linkage-function-and-gear-ratio",
+      "strength": "helpful",
+      "reason": "分析传动的转动轴和作用位置，便于读懂连杆如何传递运动。"
+    },
+    {
+      "prerequisite": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "unlocks": "tech.predict-motion-from-linkage-function-and-gear-ratio",
+      "strength": "helpful",
+      "reason": "能先读装配图的轴与部件位置，再核对主动件和从动件。"
+    },
+    {
+      "prerequisite": "tech.verify-a-sensor-with-known-inputs-and-repeat-observations",
+      "unlocks": "tech.compare-robot-sensing-modalities-by-target-and-environment",
+      "strength": "helpful",
+      "reason": "能以已知对象校准读数后，再判断各类传感器适合哪些目标。"
+    },
+    {
+      "prerequisite": "tech.compare-robot-sensing-modalities-by-target-and-environment",
+      "unlocks": "tech.adjust-and-retest-a-robot-sensor-under-changing-floor-conditions",
+      "strength": "helpful",
+      "reason": "理解地面反射观测的局限后，再按试验数据选择位置和阈值。"
+    },
+    {
+      "prerequisite": "tech.isolate-the-first-electronic-control-stage-with-a-fixed-reference",
+      "unlocks": "tech.select-a-controller-by-input-output-and-response-budget",
+      "strength": "helpful",
+      "reason": "有了输入、处理及驱动分工的概念，才能核对控制器负责哪些步骤。"
+    },
+    {
+      "prerequisite": "tech.operate-a-transistor-switch-from-logic-levels-and-current-limits",
+      "unlocks": "tech.check-controller-interfaces-before-connecting-an-actuator",
+      "strength": "helpful",
+      "reason": "驱动输入与负载条件的区别也适用于机器人最小控制电路。"
+    },
+    {
+      "prerequisite": "tech.select-a-controller-by-input-output-and-response-budget",
+      "unlocks": "tech.check-controller-interfaces-before-connecting-an-actuator",
+      "strength": "helpful",
+      "reason": "只有接口类型和数量落实后，才能核对实际接点和信号范围。"
+    },
+    {
+      "prerequisite": "tech.read-a-process-by-prerequisites-and-resource-sharing",
+      "unlocks": "tech.replan-on-a-teaching-grid-while-checking-motion-tracking-separately",
+      "strength": "helpful",
+      "reason": "起点和可通过连接可表示成次序与约束，也可用来复核路线是否合法。"
+    },
+    {
+      "prerequisite": "it.senior-locate-a-prototype-mismatch-by-replaying-stage-records",
+      "unlocks": "tech.verify-robot-program-behavior-in-simulation-and-on-the-downloaded-version",
+      "strength": "helpful",
+      "reason": "同一输入和各环节记录有助于区分程序问题与实际装置接入问题。"
+    },
+    {
+      "prerequisite": "tech.replan-on-a-teaching-grid-while-checking-motion-tracking-separately",
+      "unlocks": "tech.verify-robot-program-behavior-in-simulation-and-on-the-downloaded-version",
+      "strength": "helpful",
+      "reason": "将路径与运动分开取证后，可分别复查规划输出和控制效果。"
+    },
+    {
+      "prerequisite": "tech.translate-a-user-need-into-a-measurable-engineering-characteristic",
+      "unlocks": "tech.rank-engineering-specifications-with-a-simple-requirements-matrix",
+      "strength": "helpful",
+      "reason": "有了可测的工程特性，才能把用户需求逐项与对应参数核对。"
+    },
+    {
+      "prerequisite": "tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities",
+      "unlocks": "tech.check-the-consistency-of-pairwise-priorities-before-scoring",
+      "strength": "helpful",
+      "reason": "先理解权重怎样影响排序，再核查用于产生权重的主观比较。"
+    },
+    {
+      "prerequisite": "tech.separate-critical-dependencies-from-staff-scheduling",
+      "unlocks": "tech.read-actual-progress-against-dependencies-and-slack-in-a-gantt-chart",
+      "strength": "helpful",
+      "reason": "关键路径上的余量和资源限制决定实际延误是否推迟总工期。"
+    },
+    {
+      "prerequisite": "tech.judge-where-automation-still-needs-a-human-decision",
+      "unlocks": "tech.read-fictional-robot-rules-as-an-ordered-ethics-scenario",
+      "strength": "helpful",
+      "reason": "理解现实职责划分后，可比较文学规则为什么需要具体工程取证。"
     }
   ],
   "questions": [
@@ -1521,6 +2523,1085 @@
       "transfer": true,
       "hint": "哪一方案在超过工具容量后会触发新增费用？",
       "feedback": "自制用两次工具40＋40元，另10盒20元，共100元；委托的单价和十盒数量均未变。"
+    },
+    {
+      "id": "tech.classify-an-engineering-project-by-delivery-and-context.q1",
+      "topic": "tech.classify-an-engineering-project-by-delivery-and-context",
+      "prompt": "旧城区把几处独立排水沟连接成分流系统。若要写项目类别与主要交付，哪一项最合适？",
+      "type": "choice",
+      "options": [
+        "材料发明，因为工地用到砖块",
+        "城市排水工程，因为交付的是收集、分流和排出的整体系统",
+        "道路运输工程，因为有人用推车运砖"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "按完工后的主要服务来分类。",
+      "feedback": "不同材料能用于多类工程，交付的核心功能是区域排水。"
+    },
+    {
+      "id": "tech.classify-an-engineering-project-by-delivery-and-context.q2",
+      "topic": "tech.classify-an-engineering-project-by-delivery-and-context",
+      "prompt": "两地用相似的建桥方法，一地通车后仍长期限行。要比较工程带来的交通变化，哪组材料最合适？",
+      "type": "choice",
+      "options": [
+        "只比较两座桥的完工合影",
+        "只看主梁材料是哪一年发明的",
+        "比较开通前后可通行时段、路线使用和维护限制，并写清两地差异"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "技术可行与长期使用效果各需要什么证据？",
+      "feedback": "共同的建造方法不能推出相同服务。使用、限行与维护记录能支撑并限定影响判断。"
+    },
+    {
+      "id": "tech.record-signoff-responsibility-before-engineering-handoff.q1",
+      "topic": "tech.record-signoff-responsibility-before-engineering-handoff",
+      "prompt": "一个小组画结构图，另一个组制作，第三组负责验收。为了避免制作组采用过时尺寸，在交接表上写什么最有用？",
+      "type": "choice",
+      "options": [
+        "各组的人数和展示顺序",
+        "图样的最新版本、变更点、签收人与验收条件",
+        "各组自己偏好的字体"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "可交接的信息应能定位具体版本和责任。",
+      "feedback": "把资料版本和验收约定写清，便于发现和纠正偏差。"
+    },
+    {
+      "id": "tech.record-signoff-responsibility-before-engineering-handoff.q2",
+      "topic": "tech.record-signoff-responsibility-before-engineering-handoff",
+      "prompt": "展架的关键受力件试验未达预先约定，展示日期临近。负责记录的学生应该怎么做？",
+      "type": "choice",
+      "options": [
+        "把该次测量置为作废并保留合格结论",
+        "让下游小组自行猜测是否有风险",
+        "保存失败记录，将问题交设计、测试与验收负责人，复测通过后再交付"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "考虑进度、质量和责任发生冲突时的流程。",
+      "feedback": "工程责任包含保留异常证据、报告和安排复验，不能把尚未达标的样件当合格成果交付。"
+    },
+    {
+      "id": "tech.translate-a-user-need-into-a-measurable-engineering-characteristic.q1",
+      "topic": "tech.translate-a-user-need-into-a-measurable-engineering-characteristic",
+      "prompt": "使用者说标牌“换起来太慢”。观察显示必须找专用工具并松开四个固定点。哪项最适合作为可验收特性？",
+      "type": "choice",
+      "options": [
+        "更专业的外观",
+        "同一规格的熟练使用者在不借专用工具时，按指定流程更换所需的时间",
+        "材料名称含有“便捷”"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "从实际更换动作出发，选能重测的指标。",
+      "feedback": "将任务、工具约束和计时方法写清便可复核。"
+    },
+    {
+      "id": "tech.translate-a-user-need-into-a-measurable-engineering-characteristic.q2",
+      "topic": "tech.translate-a-user-need-into-a-measurable-engineering-characteristic",
+      "prompt": "参考样品单手就能开盖。拆解完发现卡扣与把手形状都不同。怎样支持“把手是主要因素”的判断？",
+      "type": "choice",
+      "options": [
+        "在兼容的同一盖体和卡扣上只改把手，比较多名使用者相同任务的成功率与时间",
+        "拍两张成品照片，请人给外形打分",
+        "把两处结构同时换掉，依据变化归因给把手"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "如果两处一起变化，证据能定位到哪一处？",
+      "feedback": "隔离改动并使用同样的任务和样本，才能检验把手对表现的贡献。"
+    },
+    {
+      "id": "tech.improve-assembly-and-manufacture-with-explicit-acceptance-criteria.q1",
+      "topic": "tech.improve-assembly-and-manufacture-with-explicit-acceptance-criteria",
+      "prompt": "两个挡片形状近似，装反后不能固定。怎样降低装反率并使试验能复核？",
+      "type": "choice",
+      "options": [
+        "在装配面加不对称定位结构，记录未经提示的装反次数并再核对原承载要求",
+        "缩小图纸字号",
+        "增加相同颜色的固定零件"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "把防错功能、测试方法和原有性能都写进任务书。",
+      "feedback": "不对称定位可限制错误方向，盲测和原承载复查能核对改善和副作用。"
+    },
+    {
+      "id": "tech.improve-assembly-and-manufacture-with-explicit-acceptance-criteria.q2",
+      "topic": "tech.improve-assembly-and-manufacture-with-explicit-acceptance-criteria",
+      "prompt": "定制小零件改为常规设备可加工的一体件，省了装配却不能单独换易磨部位。如何决策？",
+      "type": "choice",
+      "options": [
+        "只比较零件个数",
+        "只比较采购发票",
+        "先核对强度门槛，再用相同服务期比较装配时间、消耗件更换量和成本"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "制造与维修两方面的结果可能向相反方向变化。",
+      "feedback": "以同一服务期限比较，并保留功能门槛，才有足够信息说明是否采用一体件。"
+    },
+    {
+      "id": "tech.verify-that-a-local-simulation-matches-the-load-and-boundary.q1",
+      "topic": "tech.verify-that-a-local-simulation-matches-the-load-and-boundary",
+      "prompt": "模型把支杆两端固定，实物的一端是能转动的连接，弯曲量对不上。应该先改哪个条件？",
+      "type": "choice",
+      "options": [
+        "把模型的边界改为允许该连接按实物方式转动，再用原测试核对",
+        "把误差从报告里隐藏",
+        "只更改模型图上的颜色"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "计算所用的约束是否等同于实物？",
+      "feedback": "同一载荷在不同支撑条件下表现会不同，应先修正实际边界的描述。"
+    },
+    {
+      "id": "tech.verify-that-a-local-simulation-matches-the-load-and-boundary.q2",
+      "topic": "tech.verify-that-a-local-simulation-matches-the-load-and-boundary",
+      "prompt": "学生用100克载荷的数据校准屏幕支架模型。要判断它能否预测偏心载荷下的形变，应怎样做？",
+      "type": "choice",
+      "options": [
+        "继续拿100克的数据校准，拟合好就结束",
+        "换用独立的偏心载荷实测，明确载荷位置并比较预计与实际形变",
+        "只把模型的网格改漂亮"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "校准和检验是否使用了独立的任务？",
+      "feedback": "未参与校准的新工况可以检验预测能力。偏心位置影响载荷路径，也要记录。"
+    },
+    {
+      "id": "tech.apply-decision-tree-branches-after-hard-risk-gates.q1",
+      "topic": "tech.apply-decision-tree-branches-after-hard-risk-gates",
+      "prompt": "甲流程半数情况花2小时、半数花4小时。乙确定花3小时。若只比较平均时长，怎样判断？",
+      "type": "choice",
+      "options": [
+        "甲平均2小时，较短",
+        "两者平均都是3小时",
+        "乙平均4小时，较长"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "逐分支把时长乘以其概率。",
+      "feedback": "甲平均为2×0.5＋4×0.5＝3小时，与乙相同。"
+    },
+    {
+      "id": "tech.apply-decision-tree-branches-after-hard-risk-gates.q2",
+      "topic": "tech.apply-decision-tree-branches-after-hard-risk-gates",
+      "prompt": "若所有任务均须4小时内交付。甲通常2小时，五次中约一次会到5小时。乙稳定3.5小时。怎样做？",
+      "type": "choice",
+      "options": [
+        "选甲，因为平均用时相对短",
+        "把甲的5小时时间从记录删掉",
+        "当前选在所给条件下可按期的乙，若再比较甲需先解决超时分支"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "应先查允许的最迟交付时间，再比较平均。",
+      "feedback": "平均值会隐藏甲的逾期分支。硬门槛要求先处理逾期风险。"
+    },
+    {
+      "id": "tech.use-stage-quality-evidence-to-prevent-repeat-rework.q1",
+      "topic": "tech.use-stage-quality-evidence-to-prevent-repeat-rework",
+      "prompt": "最终装配时发现一批孔位偏移。哪种已有记录最有助于区分下料、夹持和模板问题？",
+      "type": "choice",
+      "options": [
+        "成品包装照片",
+        "逐批的机位、模板版本及定位后、钻孔后的尺寸记录",
+        "只写所有门店总销售量"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "在缺陷出现前后，各有哪些可比较的读数？",
+      "feedback": "能定位工序和批次的记录，便于查明第一次偏离设计的位置。"
+    },
+    {
+      "id": "tech.use-stage-quality-evidence-to-prevent-repeat-rework.q2",
+      "topic": "tech.use-stage-quality-evidence-to-prevent-repeat-rework",
+      "prompt": "改进甲工序后次品率下降，但检查占用了原供后续总装计划使用的工位。应如何更新项目管理表？",
+      "type": "choice",
+      "options": [
+        "分别记录质量改善、工位占用和交付时间，并比较重新排程与削减返工的效果",
+        "只保留次品率，交期仍按旧日历",
+        "把新增检查记为与其他任何工序都能并行"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "工位冲突会怎样改变原依赖安排？",
+      "feedback": "质量提升与资源占用同时影响项目。需结合关键步骤和实际排程复核总体收益。"
+    },
+    {
+      "id": "tech.evaluate-when-electronic-control-is-an-improvement.q1",
+      "topic": "tech.evaluate-when-electronic-control-is-an-improvement",
+      "prompt": "教室用自动计时装置管理展示灯。哪项证据最能判断它有无节省值日生操作？",
+      "type": "choice",
+      "options": [
+        "设备盒更重",
+        "相同开放时段的人工操作次数和未按时关灯次数",
+        "电线颜色变多"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "找值日行为与实际使用效果。",
+      "feedback": "操作次数和按时关闭的结果直接检验它能否替代原流程。"
+    },
+    {
+      "id": "tech.evaluate-when-electronic-control-is-an-improvement.q2",
+      "topic": "tech.evaluate-when-electronic-control-is-an-improvement",
+      "prompt": "自动提示后排队平均缩短，但无法看清显示屏的人需要另找工作人员。如何判断是否全面改善？",
+      "type": "choice",
+      "options": [
+        "只保留平均等待数字",
+        "把无法使用的人从统计样本移除",
+        "按使用方式记录完成率和等待，比较补加声音提示或人工协助后的变化"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "平均值可能隐藏哪部分使用者的需求？",
+      "feedback": "分类记录能识别新增障碍，比较替代方式确定改善是否可及。"
+    },
+    {
+      "id": "tech.use-circuit-symbols-and-unpowered-checks-before-powering-a-kit.q1",
+      "topic": "tech.use-circuit-symbols-and-unpowered-checks-before-powering-a-kit",
+      "prompt": "低压教具清单要求通电前确认按钮是否能断开支路。哪种检查合适？",
+      "type": "choice",
+      "options": [
+        "保持电源断开，用通断档比较按钮按下与松开时的指定端子",
+        "先接通电源再用电阻档测",
+        "只比较导线颜色"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "通断档使用时电路应处于什么状态？",
+      "feedback": "通断档由仪表自身供给测试电流，应断电并检验指明的端子。"
+    },
+    {
+      "id": "tech.use-circuit-symbols-and-unpowered-checks-before-powering-a-kit.q2",
+      "topic": "tech.use-circuit-symbols-and-unpowered-checks-before-powering-a-kit",
+      "prompt": "要测板上一只标称100欧的电阻，断电后读数约50欧，原理图显示靠同两端还有一只100欧。下一步？",
+      "type": "choice",
+      "options": [
+        "立即判定目标件坏了",
+        "去掉一表笔改测电流",
+        "先识别并联路径，经教师确认将待测件与并联路径隔离后复测"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "表笔之间是仅一个部件，还是连成了两个并联支路？",
+      "feedback": "两个100欧并联读约50欧。隔离待测件后可单独核对标称值。"
+    },
+    {
+      "id": "tech.track-sampling-quantization-and-output-in-a-signal-chain.q1",
+      "topic": "tech.track-sampling-quantization-and-output-in-a-signal-chain",
+      "prompt": "把每秒测得的亮度按规则记码，低于30为0，达到30为1。连续三次测到29、30、32，输出依次是什么？",
+      "type": "choice",
+      "options": [
+        "0、0、1",
+        "1、0、0",
+        "0、1、1"
+      ],
+      "correct": 2,
+      "transfer": false,
+      "hint": "等于门槛按给定规则属于哪类？",
+      "feedback": "规则包含等于30，因此第二、三次都编码为1。"
+    },
+    {
+      "id": "tech.track-sampling-quantization-and-output-in-a-signal-chain.q2",
+      "topic": "tech.track-sampling-quantization-and-output-in-a-signal-chain",
+      "prompt": "记录器每秒一次。两次记录间有一阵持续不到0.2秒的变化完全漏掉。哪项首先对应这个问题？",
+      "type": "choice",
+      "options": [
+        "把每次读数显示更多小数位",
+        "缩短采样间隔，再使用已知短时变化检验捕获率",
+        "把编码0与1互换"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "问题发生在时间轴还是数值分辨率？",
+      "feedback": "失去的是两次读数之间的事件。更密的时间采样和验证有助于捕获短变化。"
+    },
+    {
+      "id": "tech.distinguish-diode-polarity-and-linear-amplifier-behavior.q1",
+      "topic": "tech.distinguish-diode-polarity-and-linear-amplifier-behavior",
+      "prompt": "虚拟电路模型约定理想二极管正向导通。从正极到负极追踪电流路径时，图上该管的阳极在正极一侧、阴极在负极一侧。会怎样？",
+      "type": "choice",
+      "options": [
+        "该支路被正向导通",
+        "正反偏压一律断开",
+        "改为反向才能导通"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "对照阳极和阴极的位置。",
+      "feedback": "在给定的理想模型和正向条件下，支路导通。"
+    },
+    {
+      "id": "tech.distinguish-diode-polarity-and-linear-amplifier-behavior.q2",
+      "topic": "tech.distinguish-diode-polarity-and-linear-amplifier-behavior",
+      "prompt": "共发射极放大器小信号输出随输入升高而降低。输入幅度加大后，输出每次到同一下限便变平。最合理的解释是什么？",
+      "type": "choice",
+      "options": [
+        "输出仍保持完全同比例并且同相",
+        "仍可看到反相趋势，但已经超出原线性范围并出现削顶",
+        "只因为测表显示的小数位多"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "比较输出形状在小输入与大输入时是否相似。",
+      "feedback": "当输出遇到电源和工作点决定的范围限制，会出现削顶，不能以小信号比例外推。"
+    },
+    {
+      "id": "tech.operate-a-transistor-switch-from-logic-levels-and-current-limits.q1",
+      "topic": "tech.operate-a-transistor-switch-from-logic-levels-and-current-limits",
+      "prompt": "课堂仿真中，图示控制脚高时开关闭合、低时断开。把控制脚保持在低，负载支路会怎样？",
+      "type": "choice",
+      "options": [
+        "一直导通",
+        "断开",
+        "每秒自动反转"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "使用给定的高、低控制规则。",
+      "feedback": "低时是断开状态，不能因为另有电源就认为支路形成回路。"
+    },
+    {
+      "id": "tech.operate-a-transistor-switch-from-logic-levels-and-current-limits.q2",
+      "topic": "tech.operate-a-transistor-switch-from-logic-levels-and-current-limits",
+      "prompt": "一个数字输出可提供的控制电流上限是2毫安。两个已知输入门槛的驱动模块分别需要1毫安和5毫安。其余电压范围均兼容。哪种选择有依据？",
+      "type": "choice",
+      "options": [
+        "选5毫安模块，由输出端硬拉足够电流",
+        "不必核查输出上限，两个必然等效",
+        "选需要1毫安的模块，再用规定负载组合验证两种状态"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "比较的是输出能力与驱动输入要求。",
+      "feedback": "需要1毫安的输入在2毫安能力范围内。实际装配还要核对负载一侧的规格。"
+    },
+    {
+      "id": "tech.compare-a-composite-logic-output-with-a-truth-table-and-waveform.q1",
+      "topic": "tech.compare-a-composite-logic-output-with-a-truth-table-and-waveform",
+      "prompt": "某门的真值定义为 Y＝非(A 与 B)。当 A、B 同为1时，Y 为多少？",
+      "type": "choice",
+      "options": [
+        "0",
+        "1",
+        "由上一拍状态决定"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "先做括号内的与，再取反。",
+      "feedback": "与的结果为1，取反得到0。纯组合不依赖上一拍。"
+    },
+    {
+      "id": "tech.compare-a-composite-logic-output-with-a-truth-table-and-waveform.q2",
+      "topic": "tech.compare-a-composite-logic-output-with-a-truth-table-and-waveform",
+      "prompt": "零延迟模型，三个时间段的(A,B)依次为(0,0)、(0,1)、(1,1)。输出取非(A 或 B)。三个时间段应观察到什么？",
+      "type": "choice",
+      "options": [
+        "0、1、1",
+        "1、1、0",
+        "1、0、0"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "或门只在两输入都为0时给0，再取反。",
+      "feedback": "第一段两输入都为0，取反后为1，其余段至少有一个1，取反后为0。",
+      "figure": {
+        "width": 375,
+        "height": 158,
+        "caption": "分三段观察输入电平。A 为 0、0、1，B 为 0、1、1。",
+        "marks": [
+          {
+            "type": "line",
+            "from": [
+              100,
+              49
+            ],
+            "to": [
+              100,
+              150
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              132,
+              37
+            ],
+            "text": "1"
+          },
+          {
+            "type": "line",
+            "from": [
+              180,
+              49
+            ],
+            "to": [
+              180,
+              150
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              212,
+              37
+            ],
+            "text": "2"
+          },
+          {
+            "type": "line",
+            "from": [
+              260,
+              49
+            ],
+            "to": [
+              260,
+              150
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              292,
+              37
+            ],
+            "text": "3"
+          },
+          {
+            "type": "line",
+            "from": [
+              340,
+              49
+            ],
+            "to": [
+              340,
+              150
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              65,
+              75
+            ],
+            "text": "A"
+          },
+          {
+            "type": "line",
+            "from": [
+              100,
+              75
+            ],
+            "to": [
+              180,
+              75
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              180,
+              75
+            ],
+            "to": [
+              260,
+              75
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              260,
+              62
+            ],
+            "to": [
+              340,
+              62
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              260,
+              75
+            ],
+            "to": [
+              260,
+              62
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              65,
+              120
+            ],
+            "text": "B"
+          },
+          {
+            "type": "line",
+            "from": [
+              100,
+              120
+            ],
+            "to": [
+              180,
+              120
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              180,
+              107
+            ],
+            "to": [
+              260,
+              107
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              180,
+              120
+            ],
+            "to": [
+              180,
+              107
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              260,
+              107
+            ],
+            "to": [
+              340,
+              107
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tech.verify-a-sensor-with-known-inputs-and-repeat-observations.q1",
+      "topic": "tech.verify-a-sensor-with-known-inputs-and-repeat-observations",
+      "prompt": "一只教学温度探头在25℃标准条件时显示高值。判断是否有固定偏差，下一步如何做？",
+      "type": "choice",
+      "options": [
+        "只摇一摇传感器",
+        "用两个已知温度点，控制达到稳定后重复记录显示值与参照值",
+        "把标定值选成显示值"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "要判断的是偏差如何随真实温度改变。",
+      "feedback": "两个已知点与重复记录，能区分偶发读数、固定偏差与响应比例变化。"
+    },
+    {
+      "id": "tech.verify-a-sensor-with-known-inputs-and-repeat-observations.q2",
+      "topic": "tech.verify-a-sensor-with-known-inputs-and-repeat-observations",
+      "prompt": "两只光传感器同时放到台面，一只被标牌遮住，读数偏小。怎样区分器件偏差和安装遮挡？",
+      "type": "choice",
+      "options": [
+        "交换位置并再测，另在相同光照下对照标准测点",
+        "将较小值直接乘二",
+        "只比较传感器品牌"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "偏差如果跟位置走，会说明什么？",
+      "feedback": "交换位置可分辨遮挡和器件差异。同光条件下的对照用于判断传感器是否还需校准。"
+    },
+    {
+      "id": "tech.distinguish-coil-and-contact-circuits-in-a-low-voltage-relay-model.q1",
+      "topic": "tech.distinguish-coil-and-contact-circuits-in-a-low-voltage-relay-model",
+      "prompt": "给定一个课堂继电器的常开触点。线圈未励磁时，测该触点两端应显示什么？",
+      "type": "choice",
+      "options": [
+        "不导通",
+        "无论状态都导通",
+        "线路电流等于触点额定电流"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "“常开”的基准是线圈未励磁。",
+      "feedback": "未励磁时常开触点断开。额定值是允许条件，不能用来推断当前电流。"
+    },
+    {
+      "id": "tech.distinguish-coil-and-contact-circuits-in-a-low-voltage-relay-model.q2",
+      "topic": "tech.distinguish-coil-and-contact-circuits-in-a-low-voltage-relay-model",
+      "prompt": "低压指示灯错接在常闭，导致线圈断电时仍亮，教师要求断电时熄灭且励磁时点亮。依据何种记录才能确认改动？",
+      "type": "choice",
+      "options": [
+        "只比较继电器牌号",
+        "在规定的低压试验条件下，核对线圈两状态与常开触点的通断及灯态",
+        "把线圈供电不断升高直到灯灭"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "要对照哪两个状态和哪一独立支路？",
+      "feedback": "检查线圈状态与触点导通的对应关系，就能验证负载接到预期的接点。"
+    },
+    {
+      "id": "tech.isolate-the-first-electronic-control-stage-with-a-fixed-reference.q1",
+      "topic": "tech.isolate-the-first-electronic-control-stage-with-a-fixed-reference",
+      "prompt": "提示器的测试记录显示传感读数对、处理环节的命令对，但指示灯不亮。首先检查什么？",
+      "type": "choice",
+      "options": [
+        "传感器外壳工艺",
+        "驱动、灯及它们连接的低压电源一侧",
+        "把传感器改成别的量"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "找最后一次已确认正常的输出。",
+      "feedback": "正确命令已到驱动之前，下一步应检查驱动及其负载支路。"
+    },
+    {
+      "id": "tech.isolate-the-first-electronic-control-stage-with-a-fixed-reference.q2",
+      "topic": "tech.isolate-the-first-electronic-control-stage-with-a-fixed-reference",
+      "prompt": "三段记录来自不同日期。传感器看似正常，控制判断却被认为错误。更可靠的复查办法是什么？",
+      "type": "choice",
+      "options": [
+        "使用同一个可重复的输入，同时留存传感输出、控制决定和驱动状态，逐段找第一个异常",
+        "把三天记录当作同一次流程",
+        "只取最终失败次数最多的一天"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "各段是否对应同一次事件？",
+      "feedback": "以同一输入和时间标记连起各段，才可把偏差定位到具体环节。"
+    },
+    {
+      "id": "tech.modify-a-teaching-controller-only-after-a-sensor-failure-test.q1",
+      "topic": "tech.modify-a-teaching-controller-only-after-a-sensor-failure-test",
+      "prompt": "教具约定传感数据缺失时停止搅拌并亮故障灯。模拟器产生“无读数”。哪项结果符合约定？",
+      "type": "choice",
+      "options": [
+        "停止并显示故障，等待确认",
+        "把缺失记为零，按原规则提高动作强度",
+        "自动清除告警且维持原指令"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "对照缺失读数的专门规则。",
+      "feedback": "缺失不能当作正常观测。明确的停机和告警可被试验验证。"
+    },
+    {
+      "id": "tech.modify-a-teaching-controller-only-after-a-sensor-failure-test.q2",
+      "topic": "tech.modify-a-teaching-controller-only-after-a-sensor-failure-test",
+      "prompt": "仅在正常反馈下记录过调节准确。要比较两版装置在断线后的处置，哪种测试更有效？",
+      "type": "choice",
+      "options": [
+        "在同一初始状态用模拟器中断反馈，比较是否停机报警及恢复条件",
+        "给新版更短断线时间，与旧版持久断线比较",
+        "重复正常运行并据此判断断线处置"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "保持扰动和起始状态相同，才有可比较结果。",
+      "feedback": "异常反馈与正常扰动不同，须验证设备是否进入规定状态以及如何恢复。"
+    },
+    {
+      "id": "tech.judge-where-automation-still-needs-a-human-decision.q1",
+      "topic": "tech.judge-where-automation-still-needs-a-human-decision",
+      "prompt": "展板介绍机器人发展，从固定动作装置到可按反馈改变运动的小车。哪组材料能说明这项变化？",
+      "type": "choice",
+      "options": [
+        "新旧设备外壳不同的照片",
+        "早期的预先顺序与后期相同任务下的传感器、控制调整和运行记录",
+        "标有“机器人”的零售页面"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "识别技术在同一任务下新增了什么能力。",
+      "feedback": "动作规则和实际响应记录能说明是否根据环境改变动作。"
+    },
+    {
+      "id": "tech.judge-where-automation-still-needs-a-human-decision.q2",
+      "topic": "tech.judge-where-automation-still-needs-a-human-decision",
+      "prompt": "模型小车在展示区运送轻件，拟在有低龄学生活动的通道运行。哪项前提最要紧？",
+      "type": "choice",
+      "options": [
+        "把机器人的文学规则贴在外壳，便视为完成风险检查",
+        "增大速度以便更快走完",
+        "划定测试区域、检查实际停机与人工接管，并由教师核定现场安排"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "把可在现场检查的安全要求写下来。",
+      "feedback": "实际安全取决于可验证的限定范围、停机和接管条件，文学讨论可用于发现责任问题。"
+    },
+    {
+      "id": "tech.count-independent-motions-before-choosing-a-robot-mechanism.q1",
+      "topic": "tech.count-independent-motions-before-choosing-a-robot-mechanism",
+      "prompt": "展示机械臂只有底座转角和伸缩长度可以独立调节，两者保持在规定范围，机械臂末端随之改变位置。这个简化机构有多少个独立运动量？",
+      "type": "choice",
+      "options": [
+        "1",
+        "3",
+        "2"
+      ],
+      "correct": 2,
+      "transfer": false,
+      "hint": "数可独立调的动作，不按零件数量计。",
+      "feedback": "底座角度和伸缩长度各可独立取值，所以为两个。"
+    },
+    {
+      "id": "tech.count-independent-motions-before-choosing-a-robot-mechanism.q2",
+      "topic": "tech.count-independent-motions-before-choosing-a-robot-mechanism",
+      "prompt": "更换机械臂的一段连杆后，两处夹爪始终对称开合，程序只能改变一个开合量。怎样描述夹爪机构？",
+      "type": "choice",
+      "options": [
+        "两边各算一个独立量，因为有两片",
+        "在给定联动关系下夹爪开合只有一个独立量，另须核对开合信号和驱动接口",
+        "夹爪没有可动量，因为左右同时动"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "如果已知道一边的位置，另一边是否能任意选？",
+      "feedback": "对称联动把两边位置联在一起，仅需一个变量说明开合。"
+    },
+    {
+      "id": "tech.predict-motion-from-linkage-function-and-gear-ratio.q1",
+      "topic": "tech.predict-motion-from-linkage-function-and-gear-ratio",
+      "prompt": "课堂模型的主动外齿轮12齿，转速60转每分，从动外齿轮36齿。它们直接啮合。从动轮怎样转？",
+      "type": "choice",
+      "options": [
+        "20转每分，与主动轮反向",
+        "180转每分，与主动轮反向",
+        "20转每分，与主动轮同向"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "两轮每分钟通过啮合点的齿数相同。",
+      "feedback": "60×12÷36＝20转每分。两外齿轮直接啮合时转向相反。"
+    },
+    {
+      "id": "tech.predict-motion-from-linkage-function-and-gear-ratio.q2",
+      "topic": "tech.predict-motion-from-linkage-function-and-gear-ratio",
+      "prompt": "任务是让展签支臂在两个角度往复摆动，手头只有一台连续转动的低速教学电机。哪种图样最有助于选型？",
+      "type": "choice",
+      "options": [
+        "只给电机外观图，依据尺寸猜测末端摆幅",
+        "画出电机轴、曲柄和连杆的铰点，标明一周内输出端的两个极限角度",
+        "用齿轮齿数直接写成输出摆幅，不标明连杆"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "要判断能不能把一整周转动转换成有界摆动。",
+      "feedback": "曲柄连杆图中的固定轴、铰接和极限位置决定能否按要求往复。"
+    },
+    {
+      "id": "tech.compare-robot-sensing-modalities-by-target-and-environment.q1",
+      "topic": "tech.compare-robot-sensing-modalities-by-target-and-environment",
+      "prompt": "教学小车需要在碰到展板前减速。单用碰触开关，能否提前给出距离？",
+      "type": "choice",
+      "options": [
+        "能，因为按下前一定有独立距离数值",
+        "不能，它主要在达到接触条件后提供状态",
+        "能，只要把开关按在线路图左侧"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "触碰开关是什么时候改变状态的？",
+      "feedback": "接触之前它不提供距离。提前减速需要能提前观察目标的手段。"
+    },
+    {
+      "id": "tech.compare-robot-sensing-modalities-by-target-and-environment.q2",
+      "topic": "tech.compare-robot-sensing-modalities-by-target-and-environment",
+      "prompt": "同一测距传感器对平直挡板稳定，转角的斜板常无读数。最可靠的处理是什么？",
+      "type": "choice",
+      "options": [
+        "把无读数写成无遮挡",
+        "只减小字体以显示更多小数",
+        "把无读数标成未知，在代表性角度重测，按任务考虑另设观测点或降低运动范围"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "“没有检测到”有时来自测量条件。",
+      "feedback": "同一种感知方式在不同表面和角度表现会变，未知结果不能直接当安全通行。"
+    },
+    {
+      "id": "tech.adjust-and-retest-a-robot-sensor-under-changing-floor-conditions.q1",
+      "topic": "tech.adjust-and-retest-a-robot-sensor-under-changing-floor-conditions",
+      "prompt": "教具在同一安装高度测到浅地面112至125，深线28至39。规则约定低于阈值为深线。哪个阈值能分开给定两组？",
+      "type": "choice",
+      "options": [
+        "80",
+        "20",
+        "150"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "阈值要放在两组读数之间。",
+      "feedback": "39低于80，112高于80，给出的深线与浅地面不会被混在一起。"
+    },
+    {
+      "id": "tech.adjust-and-retest-a-robot-sensor-under-changing-floor-conditions.q2",
+      "topic": "tech.adjust-and-retest-a-robot-sensor-under-changing-floor-conditions",
+      "prompt": "更换地面后，深线的记录为50至82，浅地面为75至110。继续用单阈值怎样？",
+      "type": "choice",
+      "options": [
+        "只要阈值75，所有读数都能分对",
+        "无论阈值多少，当前两组在75至82重叠。应改善测量条件或信息，再用新样本复核",
+        "总可以靠增加显示小数位完全分开"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "把区间画在同一数轴上，找是否有清晰间隔。",
+      "feedback": "两组重叠说明当前单输入可能相同。需要调整安装或光照、增加独立信号，再验收新方案。"
+    },
+    {
+      "id": "tech.select-a-controller-by-input-output-and-response-budget.q1",
+      "topic": "tech.select-a-controller-by-input-output-and-response-budget",
+      "prompt": "小车需读两个模拟量和一个数字开关。若不用外置转换，哪项规格至少符合输入要求？",
+      "type": "choice",
+      "options": [
+        "只有一个模拟输入和三个数字输出",
+        "有两个模拟输入和一个数字输入",
+        "有三个数字输出，没有输入"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "分别数模拟输入和数字输入。",
+      "feedback": "控制器须能读到各输入类型，输出引脚不能代替输入。"
+    },
+    {
+      "id": "tech.select-a-controller-by-input-output-and-response-budget.q2",
+      "topic": "tech.select-a-controller-by-input-output-and-response-budget",
+      "prompt": "语音分析偶尔要2秒，但台架要求探测到边缘后在0.1秒内停。哪种分工更适合验收？",
+      "type": "choice",
+      "options": [
+        "把停止检查排在语音分析结束之后",
+        "取消每次的停止检查，只比较平均响应时间",
+        "用独立的实时检查先触发停车，语音处理走另一任务，再实际测最慢的停止响应"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "考虑不应被慢任务挡住的那项过程。",
+      "feedback": "停车时限需要按最慢情况核对。独立于语音流程的停机检查能减少被其阻塞的可能。"
+    },
+    {
+      "id": "tech.check-controller-interfaces-before-connecting-an-actuator.q1",
+      "topic": "tech.check-controller-interfaces-before-connecting-an-actuator",
+      "prompt": "小车控制板的一个输出只能给逻辑信号，低压电机工作需要比输出脚更大的电流。应选择哪条路径？",
+      "type": "choice",
+      "options": [
+        "将电机直接接到逻辑输出脚",
+        "将控制信号接到核准驱动模块的输入，由规定电源经驱动给电机供能",
+        "让模拟传感输入给电机供能"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "区分发出动作命令和供给执行器能量。",
+      "feedback": "控制信号和功率路径用途不同。审核过的驱动和供电参数须与负载相符。"
+    },
+    {
+      "id": "tech.check-controller-interfaces-before-connecting-an-actuator.q2",
+      "topic": "tech.check-controller-interfaces-before-connecting-an-actuator",
+      "prompt": "仿真显示模拟输入接受0至3伏，候选传感器输出最高5伏。硬件接入前应怎样做？",
+      "type": "choice",
+      "options": [
+        "先接通，超量程数据事后删掉",
+        "把显示上限改成5伏即可",
+        "改选兼容传感器或使用经审核的信号调理，先在模型或台架验证有效输入范围"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "显示的设定值能否改变端口允许的电气范围？",
+      "feedback": "端口额定条件须在连接前核对。选择匹配条件能避免损坏并减少无效读数。"
+    },
+    {
+      "id": "tech.replan-on-a-teaching-grid-while-checking-motion-tracking-separately.q1",
+      "topic": "tech.replan-on-a-teaching-grid-while-checking-motion-tracking-separately",
+      "prompt": "给小车规划路线 A→B→D 或 A→C→D。模型记录 B→D 临时封闭，其他连线开放。哪条仍合法？",
+      "type": "choice",
+      "options": [
+        "A→C→D",
+        "A→B→D",
+        "两条均合法，只需降低速度"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "封闭的是哪条连接？",
+      "feedback": "A→C→D没有经过封闭的 B→D。速度改变不能使封闭连线合规。"
+    },
+    {
+      "id": "tech.replan-on-a-teaching-grid-while-checking-motion-tracking-separately.q2",
+      "topic": "tech.replan-on-a-teaching-grid-while-checking-motion-tracking-separately",
+      "prompt": "场地图与计划路线独立核查都可通行。实测小车在每次右转时都偏向左侧。第一项诊断是什么？",
+      "type": "choice",
+      "options": [
+        "删去场地图所有右转",
+        "比较右转命令、轮速与姿态反馈的同步记录，检查跟踪环节",
+        "将行驶时间加到路线规划的总长度"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "已知合法路线不变，错误发生在执行的哪类动作？",
+      "feedback": "稳定出现的单侧转向偏差先查命令或执行反馈，再依据结果决定需不需要改规划。"
+    },
+    {
+      "id": "tech.verify-robot-program-behavior-in-simulation-and-on-the-downloaded-version.q1",
+      "topic": "tech.verify-robot-program-behavior-in-simulation-and-on-the-downloaded-version",
+      "prompt": "模拟器运行新代码合格，实际小车仍出现旧动作。最先查什么？",
+      "type": "choice",
+      "options": [
+        "确认下载目标、启动时报告的程序版本和参数是否与通过模拟的一致",
+        "重写全部路线",
+        "缩短日志保存时间"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "实际运行的是计划运行的代码吗？",
+      "feedback": "版本与配置检查能先排除部署到了错误设备或仍在运行旧版的情形。"
+    },
+    {
+      "id": "tech.verify-robot-program-behavior-in-simulation-and-on-the-downloaded-version.q2",
+      "topic": "tech.verify-robot-program-behavior-in-simulation-and-on-the-downloaded-version",
+      "prompt": "同一版本在常规路线运行正常，途中标志移除后偶尔不停车。怎样验证修订？",
+      "type": "choice",
+      "options": [
+        "只重复不移除标志的原路线",
+        "在隔离台架重复标准化的标志丢失输入，记录何时停止和何时允许恢复，并与模拟对照",
+        "不记录程序版本以免干扰测试"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "异常触发必须在事前定义，并能重做。",
+      "feedback": "同一输入下对照模拟和台架的状态记录，可验证失败处理及复位行为。"
+    },
+    {
+      "id": "tech.rank-engineering-specifications-with-a-simple-requirements-matrix.q1",
+      "topic": "tech.rank-engineering-specifications-with-a-simple-requirements-matrix",
+      "prompt": "便携需求权重3、便于维修权重1。参数甲与两项的关系分分别为2、0，参数乙为0、3。按关系分乘需求权重再求和，优先核对哪项？",
+      "type": "choice",
+      "options": [
+        "甲得6，高于乙的3",
+        "乙得3，高于甲的2",
+        "两项都得4"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "每列两项需求的权重分别是多少？",
+      "feedback": "参数甲得到3×2＋1×0＝6，乙为3×0＋1×3＝3。"
+    },
+    {
+      "id": "tech.rank-engineering-specifications-with-a-simple-requirements-matrix.q2",
+      "topic": "tech.rank-engineering-specifications-with-a-simple-requirements-matrix",
+      "prompt": "原本优先验证单手解锁时间。无障碍用户补充说能否识别锁定状态同样重要。团队应怎样用需求矩阵反映新证据？",
+      "type": "choice",
+      "options": [
+        "直接换掉所有测量指标",
+        "保留已证实的关联，新增状态辨识需求及可测指标，再解释排序是否变化",
+        "在旧指标分数上任意加5"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "新观察对应一项新的需求还是某个既有参数的实测值？",
+      "feedback": "明确新增目标及其关系，以公开规则重新排序，才可回查新设计如何改变。"
+    },
+    {
+      "id": "tech.check-the-consistency-of-pairwise-priorities-before-scoring.q1",
+      "topic": "tech.check-the-consistency-of-pairwise-priorities-before-scoring",
+      "prompt": "若希望三项比较完全一致，团队填了“耐用相对易清洗为2”，又填“易清洗相对外观为3”。耐用相对外观应填多少？",
+      "type": "choice",
+      "options": [
+        "6",
+        "5",
+        "1.5"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "两次相对重要性的倍率要相乘。",
+      "feedback": "耐用相对外观是2×3＝6。真实专家判断可有差异，但这里要求完全一致。"
+    },
+    {
+      "id": "tech.check-the-consistency-of-pairwise-priorities-before-scoring.q2",
+      "topic": "tech.check-the-consistency-of-pairwise-priorities-before-scoring",
+      "prompt": "老师记录下“维护比安装约重要3倍”“安装比外观约重要2倍”“外观比维护重要4倍”。正式确定权重前应先做什么？",
+      "type": "choice",
+      "options": [
+        "把三个比值相加后平均",
+        "请同一组人对照是否在同一使用情境比较，再复核明显循环的判断",
+        "只选数字最大的那条，其余删除"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "按照前两条，维护和外观哪项应更重要？",
+      "feedback": "前两条推得维护更重要，第三条方向反转且差异很大。应核对需求定义和判断理由，再重算权重。"
+    },
+    {
+      "id": "tech.read-actual-progress-against-dependencies-and-slack-in-a-gantt-chart.q1",
+      "topic": "tech.read-actual-progress-against-dependencies-and-slack-in-a-gantt-chart",
+      "prompt": "任务甲原定第0至3小时，乙第5至7小时，乙须等甲完。甲实际在第4小时结束，乙仍按原时间可开始。甲的延误怎样反映？",
+      "type": "choice",
+      "options": [
+        "乙必须改到第6小时开始",
+        "甲延误1小时，但尚未用完乙开始前的等待余量",
+        "总项目必然推迟1小时"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "比较甲实际结束和乙计划开始。",
+      "feedback": "第4小时早于第5小时，甲的这次延误用掉一部分余量，乙可以按原计划。"
+    },
+    {
+      "id": "tech.read-actual-progress-against-dependencies-and-slack-in-a-gantt-chart.q2",
+      "topic": "tech.read-actual-progress-against-dependencies-and-slack-in-a-gantt-chart",
+      "prompt": "月底前的展架安装依赖测试确认。实际测试越过计划安装起点，下一步怎么更新进度？",
+      "type": "choice",
+      "options": [
+        "更新安装最早开始和后续里程碑，并核对工位能否腾出新时段",
+        "只修改测试任务颜色，日期和人员全部沿用",
+        "把测试从安装依赖中删掉"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "日历变更时先后约束是否仍成立？",
+      "feedback": "先把实际结束和依赖约束反映到新日历，再核对资源冲突对交付的影响。"
+    },
+    {
+      "id": "tech.read-fictional-robot-rules-as-an-ordered-ethics-scenario.q1",
+      "topic": "tech.read-fictional-robot-rules-as-an-ordered-ethics-scenario",
+      "prompt": "在设定的科幻情境中，指令要求机器人把小车驶向有人站立的区域，而且题设已确定会伤人。只按阿西莫夫作品的规则，应如何判断？",
+      "type": "choice",
+      "options": [
+        "先于服从的是避免伤人，因此不能执行该指令",
+        "先执行，机器损坏后再停止",
+        "以机器自身外壳是否损坏为唯一条件"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "小说把哪一种责任排在服从之上？",
+      "feedback": "在给定情境中保护人高于服从指令。"
+    },
+    {
+      "id": "tech.read-fictional-robot-rules-as-an-ordered-ethics-scenario.q2",
+      "topic": "tech.read-fictional-robot-rules-as-an-ordered-ethics-scenario",
+      "prompt": "另一道科幻题中，指令要求小车走较费电的安全路线。已明确无人员风险、指令有效，冲突只有服从和保留机器电量。小说规则优先怎样考虑？",
+      "type": "choice",
+      "options": [
+        "优先保持电量，无条件忽略指令",
+        "这个前提下服从优先于机器自身保护；实际装置仍需遵照经过验证的电气限值",
+        "文学规则能代替电源、轨迹和停机验收"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "根据题设先处理是否存在首要保护目标冲突。",
+      "feedback": "无人员风险时，文本将服从放在保护设备之前。现实设备的技术边界需要独立规定和验证。"
     }
   ]
 }

@@ -356,6 +356,69 @@ mod tests {
     use super::*;
 
     #[test]
+    fn engineering_keeps_all_three_selective_modules_and_original_pages() {
+        let mapping: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(include_str!(
+            "../content/standards/technology-engineering.json"
+        ))
+        .unwrap();
+        let rows = &mapping["moe-senior-general-technology-2020"];
+        let actual: BTreeMap<_, _> = rows
+            .iter()
+            .filter(|row| row.section.starts_with("技术与工程系列 · "))
+            .map(|row| (row.section.clone(), row.printed_pages.clone().unwrap()))
+            .collect();
+        let mut expected = BTreeMap::new();
+        for (module, pages, final_page) in [
+            (
+                "工程设计基础",
+                &[&[27][..], &[27], &[27, 28], &[28], &[28], &[28], &[28]][..],
+                30,
+            ),
+            (
+                "电子控制技术",
+                &[
+                    &[30][..],
+                    &[31],
+                    &[31],
+                    &[31],
+                    &[31],
+                    &[31],
+                    &[31],
+                    &[31],
+                    &[31],
+                    &[31],
+                ][..],
+                33,
+            ),
+            (
+                "机器人设计与制作",
+                &[
+                    &[34][..],
+                    &[34],
+                    &[34],
+                    &[34],
+                    &[34],
+                    &[34],
+                    &[34],
+                    &[34],
+                    &[34, 35],
+                ][..],
+                36,
+            ),
+        ] {
+            for (index, pages) in pages.iter().enumerate() {
+                let section = format!("技术与工程系列 · {module} · 内容要求（{}）", index + 1);
+                expected.insert(section, pages.to_vec());
+            }
+            expected.insert(
+                format!("技术与工程系列 · {module} · 学业要求"),
+                vec![final_page],
+            );
+        }
+        assert_eq!(actual, expected);
+    }
+
+    #[test]
     fn history_checks_sources_stage_and_the_two_question_modes() {
         let mut graph = Catalog::embedded().unwrap();
         let source = "moe-junior-history-2025";
