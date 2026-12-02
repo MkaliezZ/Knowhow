@@ -212,3 +212,52 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | [english-pep6-upper-earth-moon-sun-fact-card-transfer.wav](english-pep6-upper-earth-moon-sun-fact-card-transfer.wav) | Turn the ball on its own, please. That's the first motion to show. / Now move the ball around the lamp. Keep the lamp in the middle. The ball can still turn as it travels. |
 | [english-pep6-upper-energy-talk-outline-listen-basic.wav](english-pep6-upper-energy-talk-outline-listen-basic.wav) | First, let's ask why the fans are left on when the hall is empty. / Then I can show what the group recorded on Tuesday. / We can end with a small change to try. |
 | [english-pep6-upper-energy-talk-outline-listen-transfer.wav](english-pep6-upper-energy-talk-outline-listen-transfer.wav) | Our table is about one hall, not all the rooms. / What could we ask people to try? / Ask the last group to turn the fans off when the hall is empty, and to write down the time for one week. |
+
+## 人教版 PEP 五年级下册诊断录音
+
+42 段录音使用 Knowhow 独立编写的英语台词。以 Piper 1.8.0 和本页所列公有领域 LJSpeech 声线离线生成，为单声道、22,050 Hz、16 位 PCM WAV。对话用停顿分开轮次，词音对照在示例间留出听辨时间。学生根据录音作答，教师可核查下表台词。[五年级下册教材定位](../textbooks/english-primary-pep-grade5-lower.md)
+
+| 录音文件 | 各轮台词 |
+| --- | --- |
+| [english-pep5-lower-rules-required-basic.wav](english-pep5-lower-rules-required-basic.wav) | Welcome to the small animal show. You must stay behind the yellow line. Please don't open the gate or give food to the animals. |
+| [english-pep5-lower-rules-required-transfer.wav](english-pep5-lower-rules-required-transfer.wav) | Today you can take pictures of the posters in the hall. / What about the dancers in the practice room? / Please do not photograph people in that room. |
+| [english-pep5-lower-rules-turn-basic.wav](english-pep5-lower-rules-turn-basic.wav) | The line is long. Can we walk to the front? / Please wait in line and keep your voices low. You can go in when it is your turn. |
+| [english-pep5-lower-rules-turn-transfer.wav](english-pep5-lower-rules-turn-transfer.wav) | Until noon you wait at the red door. At noon, the line will move to the blue door. Please still wait for your turn before you go in. |
+| [english-pep5-lower-ey-sound-basic.wav](english-pep5-lower-ey-sound-basic.wav) | Donkey. Valley. / Grey. Obey. |
+| [english-pep5-lower-ey-sound-transfer.wav](english-pep5-lower-ey-sound-transfer.wav) | Money. Grey. / Honey. They. |
+| [english-pep5-lower-community-route-basic.wav](english-pep5-lower-community-route-basic.wav) | Go east along King Street. Pass the library, then turn north at Pine Lane. Your stop is across the lane from the park. |
+| [english-pep5-lower-community-route-transfer.wav](english-pep5-lower-community-route-transfer.wav) | The path behind the park is closed today. / Which gate should I use? / Go north on Pine Lane. Use the park gate on your right just after you pass the library junction. |
+| [english-pep5-lower-community-job-action-basic.wav](english-pep5-lower-community-job-action-basic.wav) | What does Mira do? / She works as a nurse. / Is she working at the clinic today? / No. She is helping at the community book sale today. |
+| [english-pep5-lower-community-job-action-transfer.wav](english-pep5-lower-community-job-action-transfer.wav) | Rui repairs bikes for work. Today is the community open day. This afternoon he is showing visitors the way from the hall to the garden. |
+| [english-pep5-lower-community-facilities-basic.wav](english-pep5-lower-community-facilities-basic.wav) | Our new community has one reading room beside the hall. / Do we have space for games, too? / Yes. There are two courts behind the hall. |
+| [english-pep5-lower-community-facilities-transfer.wav](english-pep5-lower-community-facilities-transfer.wav) | Keep the garden and the two small shops on the map. / What about a pool? / Maybe next year. It isn't in today's plan. |
+| [english-pep5-lower-oi-oy-shared-basic.wav](english-pep5-lower-oi-oy-shared-basic.wav) | Coin. Toy. / Coin. Toy. |
+| [english-pep5-lower-oi-oy-shared-transfer.wav](english-pep5-lower-oi-oy-shared-transfer.wav) | Join. Joy. / Join. Joy. |
+| [english-pep5-lower-season-reason-basic.wav](english-pep5-lower-season-reason-basic.wav) | I like autumn best, said Mina. I can walk in the park when the weather is cool. / I like winter, said Lei. I enjoy the shows inside our town hall. |
+| [english-pep5-lower-season-reason-transfer.wav](english-pep5-lower-season-reason-transfer.wav) | Bo, does the rain change your weekend game on the grass? / Yes. We can play inside the hall instead. / My show is already indoors, said Nina. I can still go. |
+| [english-pep5-lower-calendar-event-month-basic.wav](english-pep5-lower-calendar-event-month-basic.wav) | This year our sports day is in October. Reading week is in November. It starts on the sixth. |
+| [english-pep5-lower-calendar-event-month-transfer.wav](english-pep5-lower-calendar-event-month-transfer.wav) | The class show was on the sixth of May. / Has it changed? / Yes. It will be on the eighth of May. We will still start at ten. |
+| [english-pep5-lower-ou-ow-sound-basic.wav](english-pep5-lower-ou-ow-sound-basic.wav) | Cloud. Down. / Snow. Slow. |
+| [english-pep5-lower-ou-ow-sound-transfer.wav](english-pep5-lower-ou-ow-sound-transfer.wav) | Cloud. Show. / Crowd. Grow. |
+| [english-pep5-lower-hometown-place-detail-basic.wav](english-pep5-lower-hometown-place-detail-basic.wav) | I live in Maple Town. It is known for an old covered bridge. My cousin lives in Lake Town. |
+| [english-pep5-lower-hometown-place-detail-transfer.wav](english-pep5-lower-hometown-place-detail-transfer.wav) | Pine End is a town near the hills. It is famous for its old stone gate. Visitors can join a short walk that starts from the gate. |
+| [english-pep5-lower-compare-places-criterion-basic.wav](english-pep5-lower-compare-places-criterion-basic.wav) | River Town is known for sweet rolls and a walk by the river. / Hill Town has rice cakes and a tower on the hill. |
+| [english-pep5-lower-compare-places-criterion-transfer.wav](english-pep5-lower-compare-places-criterion-transfer.wav) | At Leaf Bay, visitors can walk on a short path beside the sea. It also has a coat shop. / In Orange Town, visitors can walk through an orchard. There's a nice cake shop, too. |
+| [english-pep5-lower-silent-letters-heard-basic.wav](english-pep5-lower-silent-letters-heard-basic.wav) | Knit. / Write. / Lamb. |
+| [english-pep5-lower-silent-letters-heard-transfer.wav](english-pep5-lower-silent-letters-heard-transfer.wav) | Please knock on the door. Lee has a band around his wrist. He gives me a thumbs up. / Knock. Wrist. Thumb. |
+| [english-pep5-lower-leg-mode-basic.wav](english-pep5-lower-leg-mode-basic.wav) | How do you get to school, Lin? / I walk from home to the bus stop. Then I take the bus to school. |
+| [english-pep5-lower-leg-mode-transfer.wav](english-pep5-lower-leg-mode-transfer.wav) | I usually go to the station by bike and then take the train. / Today the bike is at the shop. I am going to the station on foot. I'll take the same train. |
+| [english-pep5-lower-weekend-route-goal-basic.wav](english-pep5-lower-weekend-route-goal-basic.wav) | Are you walking to the park on Saturday, Zoe? / No. I'm going to the art room in West Town. I'll take the train. |
+| [english-pep5-lower-weekend-route-goal-transfer.wav](english-pep5-lower-weekend-route-goal-transfer.wav) | How shall we go to the book fair? We could take a taxi. / Let's go by bus. It's cheaper and still gets us there before ten. / All right. We'll take the bus. |
+| [english-pep5-lower-travel-survey-listen-basic.wav](english-pep5-lower-travel-survey-listen-basic.wav) | Seven students are going to the park this weekend. Four will walk there. The other three will go by bus. |
+| [english-pep5-lower-travel-survey-listen-transfer.wav](english-pep5-lower-travel-survey-listen-transfer.wav) | Six pupils are going to the pool. Two of them plan to take the bus. / Five are visiting the library. Three of that group will take the bus. |
+| [english-pep5-lower-lr-blends-basic.wav](english-pep5-lower-lr-blends-basic.wav) | Blue. Clean. / Blue. Clean. |
+| [english-pep5-lower-lr-blends-transfer.wav](english-pep5-lower-lr-blends-transfer.wav) | Flow. Draw. / Flow. Draw. |
+| [english-pep5-lower-s-and-three-blends-basic.wav](english-pep5-lower-s-and-three-blends-basic.wav) | Skip. / Spin. / Stop. |
+| [english-pep5-lower-s-and-three-blends-transfer.wav](english-pep5-lower-s-and-three-blends-transfer.wav) | We will meet by the street with tall trees. / Street. |
+| [english-pep5-lower-summer-plan-when-basic.wav](english-pep5-lower-summer-plan-when-basic.wav) | I'm going to the lake in July, said Ella. / Have you chosen a place to stay? / Not yet. We need to find one. |
+| [english-pep5-lower-summer-plan-when-transfer.wav](english-pep5-lower-summer-plan-when-transfer.wav) | Our plan said we would leave on the eighteenth of July for Hill Town. / We still want to go there. Change our date to the twentieth, please. |
+| [english-pep5-lower-trip-order-listen-basic.wav](english-pep5-lower-trip-order-listen-basic.wav) | Let's choose which train to take. / We need to check when the museum opens before we buy the tickets. Then we can choose a train. |
+| [english-pep5-lower-trip-order-listen-transfer.wav](english-pep5-lower-trip-order-listen-transfer.wav) | We have to meet the guide at ten. / The craft room is closed in the morning. Could we go after lunch? / Yes. Let's put it after lunch and keep the morning guide. |
+| [english-pep5-lower-travel-source-listen-basic.wav](english-pep5-lower-travel-source-listen-basic.wav) | We want to walk around Stone Town on Saturday. We know how to get there. / What do we still need to find out? / We need to see whether it will rain on Saturday. |
+| [english-pep5-lower-travel-source-listen-transfer.wav](english-pep5-lower-travel-source-listen-transfer.wav) | Last year's leaflet says the museum opens at nine. / Today's museum notice says Sunday visits start at eleven. We are going this Sunday. / Let's use the Sunday hours from today's notice. |

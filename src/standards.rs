@@ -1111,46 +1111,57 @@ mod tests {
         assert_eq!((evidence.observation_only, evidence.pending), (8, 0));
     }
 
-    #[test]
-    fn grade_six_english_book_activities_can_start_a_diagnosis_from_their_printed_location() {
+    fn assert_pep_activity(
+        graph: &Catalog,
+        grade: u8,
+        volume: &str,
+        chapter: &str,
+        reference: &str,
+        listening: bool,
+    ) {
         use crate::catalog::Filter;
 
-        let graph = Catalog::embedded().unwrap();
         let edition = "人教版 PEP（三年级起点·新教材）";
+        let found = graph.search(&Filter {
+            subject: Some("英语".into()),
+            grade: Some(grade),
+            edition: Some(edition.into()),
+            volume: Some(volume.into()),
+            unit: Some(chapter.into()),
+            ..Filter::default()
+        });
+        assert!(
+            found.iter().any(|topic| {
+                topic.editions.iter().any(|placement| {
+                    placement.name == edition
+                        && placement.volume == volume
+                        && placement.grade == Some(grade)
+                        && placement.chapter.as_deref() == Some(chapter)
+                        && placement.reference.as_deref() == Some(reference)
+                }) && graph
+                    .questions_for(&topic.id)
+                    .iter()
+                    .map(|id| &graph.questions[id])
+                    .filter(|q| !q.preview && (!listening || q.audio.is_some()))
+                    .map(|q| q.transfer)
+                    .collect::<BTreeSet<_>>()
+                    == BTreeSet::from([false, true])
+            }),
+            "人教版 {volume} {chapter} 缺对应定位或两种题型"
+        );
+    }
+
+    #[test]
+    fn grade_six_english_book_activities_can_start_a_diagnosis_from_their_printed_location() {
+        let graph = Catalog::embedded().unwrap();
         let volume = "六年级上册";
         let asset = "9e2878bf-964d-47fb-85ba-937cf61159a5";
         let pages = format!(
             "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{asset}.t/zh-CN/1787124863155/transcode/image"
         );
         let verify = |chapter: &str, page: usize, listening: bool| {
-            let found = graph.search(&Filter {
-                subject: Some("英语".into()),
-                grade: Some(6),
-                edition: Some(edition.into()),
-                volume: Some(volume.into()),
-                unit: Some(chapter.into()),
-                ..Filter::default()
-            });
             let reference = format!("{pages}/{}.jpg", page + 5);
-            assert!(
-                found.iter().any(|topic| {
-                    topic.editions.iter().any(|placement| {
-                        placement.name == edition
-                            && placement.volume == volume
-                            && placement.grade == Some(6)
-                            && placement.chapter.as_deref() == Some(chapter)
-                            && placement.reference.as_deref() == Some(reference.as_str())
-                    }) && graph
-                        .questions_for(&topic.id)
-                        .iter()
-                        .map(|id| &graph.questions[id])
-                        .filter(|q| !q.preview && (!listening || q.audio.is_some()))
-                        .map(|q| q.transfer)
-                        .collect::<BTreeSet<_>>()
-                        == BTreeSet::from([false, true])
-                }),
-                "人教版六上 {chapter} 第 {page} 页缺对应定位或两种题型"
-            );
+            assert_pep_activity(&graph, 6, volume, chapter, &reference, listening);
         };
         let projects = [
             "Make a holiday scrapbook",
@@ -1190,6 +1201,68 @@ mod tests {
             ("附录 4 · Useful expressions（第 90 页）", 90, false),
             ("附录 4 · Useful expressions（第 91 页）", 91, false),
             ("附录 5 · Irregular verbs", 92, false),
+        ] {
+            verify(chapter, page, listening);
+        }
+        for (unit, page) in (1..).zip([81, 81, 82, 82, 83, 83]) {
+            verify(
+                &format!("附录 2 · Unit {unit} · Words in each unit"),
+                page,
+                false,
+            );
+        }
+    }
+
+    #[test]
+    fn grade_five_english_activities_match_the_new_second_volume_and_listening_sections() {
+        let graph = Catalog::embedded().unwrap();
+        let pages = "https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf";
+        let verify = |chapter: &str, page: usize, listening: bool| {
+            let reference = format!("{pages}#page={}", page + 6);
+            assert_pep_activity(&graph, 5, "五年级下册", chapter, &reference, listening);
+        };
+        let projects = [
+            "Make rules for public places",
+            "Design a community",
+            "Make a calendar",
+            "Make a hometown brochure",
+            "Do a weekend activities survey",
+            "Make a travel plan for the summer holidays",
+        ];
+        for (index, project) in projects.iter().enumerate() {
+            let unit = index + 1;
+            let start = 2 + index * 12;
+            for (label, offset, listening) in [
+                ("开篇 · Look and think", 1, false),
+                ("A · Let's talk", 2, true),
+                ("A · Let's learn", 3, false),
+                ("A · Let's spell", 4, true),
+                ("B · Let's talk", 5, true),
+                ("B · Let's learn", 6, false),
+                ("B · Read and write", 7, false),
+                ("C · Project · 准备与材料", 8, true),
+                ("C · Reading time", 10, false),
+            ] {
+                verify(&format!("Unit {unit} · {label}"), start + offset, listening);
+            }
+            verify(&format!("C · Project · {project}"), start + 9, false);
+        }
+        for (chapter, page, listening) in [
+            ("总复习 · 角色对话与访游安排", 74, false),
+            ("总复习 · 听交通与社区位置", 74, true),
+            ("总复习 · 查资料时的电脑规则", 75, false),
+            ("总复习 · 中外地点比较", 75, false),
+            ("总复习 · 节气与节日英文书信", 76, false),
+            ("总复习 · 听问路与规则", 76, true),
+            ("总复习 · Roll and say", 77, false),
+            ("Revision · Plan a tour of your hometown", 77, false),
+            ("附录 3 · Vocabulary", 85, false),
+            ("附录 4 · Useful expressions（第 89 页）", 89, false),
+            ("附录 4 · Useful expressions（第 90 页）", 90, false),
+            ("附录 5 · 相邻辅音的衔接", 91, true),
+            ("附录 5 · 单词与短句的重读", 91, true),
+            ("附录 5 · 韵文节奏", 92, true),
+            ("附录 5 · 短篇朗读", 92, true),
         ] {
             verify(chapter, page, listening);
         }

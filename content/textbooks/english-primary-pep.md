@@ -1,6 +1,6 @@
 # 人教版小学英语（三年级起点）学生用书核对
 
-三年级两册按单元、复习和附录核页。四年级上下、五年级上下按各单元 C 项目及综合复习核页。六年级上册已核对各单元正文、总复习及附录。每个可在线练习的定位关联一个已有基础题和迁移题的学习目标。题号在不同课中重复使用时按一个题号统计。[六年级上册逐页对照](english-primary-pep-grade6-upper.md)
+三年级两册按单元、复习和附录核页。四年级两册和五年级上册按各单元 C 项目及综合复习核页。五年级下册和六年级上册已逐页核对各单元正文、总复习及附录。每个可在线练习的定位关联一个已有基础题和迁移题的学习目标。题号在不同课中重复使用时按一个题号统计。[五年级下册逐页对照](english-primary-pep-grade5-lower.md) · [六年级上册逐页对照](english-primary-pep-grade6-upper.md)
 
 三年级学生用书与出版社配套音频采用了部分不同的单元名称。原有音频检索名称继续可用。下表使用学生用书当册目录与印刷页。[三上音频目录](https://www.pep.com.cn/zslth/yyptzy/xypep/3s/) · [三下音频目录](https://www.pep.com.cn/zslth/yyptzy/xypep/3x/)
 
@@ -251,19 +251,9 @@
 
 ### 五年级下册
 
-出版社配套资源与学生用书的单元目录一致。所引整册影印本比印刷页多六页，平台另一同名书目仍显示旧版。 [学生用书](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf) · [目录页](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=6)
+新版学生用书的目录与人民教育出版社配套资源相符，所引影印本的 PDF 页序比印刷页码多 6。国家平台另有同名旧版。使用下列版本链接可核对公共规则、社区、季节、家乡、出行方式和旅行计划六个编号单元。
 
-上一批核对 7 个活动或栏目，关联 7 个不同知识点。各编号单元的 C 项目和卷末复习均已抽取能够书面诊断的环节。课堂成品、演说表现、其他栏目及附录须分别核验。
-
-| 单元 | 栏目 | 印刷页 | 诊断题检验的任务 |
-| --- | --- | ---: | --- |
-| Unit 1 Following the rules | C · Project · Make rules for public places | [第 11 页](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=17) | 将公众场所的具体问题变成能让访客照做的英语规则。 |
-| Unit 2 Our community | C · Project · Design a community | [第 23 页](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=29) | 向同伴介绍社区图上的设施，分清单个设施和同类多个设施。 |
-| Unit 3 Life in different seasons | C · Project · Make a calendar | [第 35 页](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=41) | 为月份、节日日期和已决定参加的活动选择合适的时间表达。 |
-| Unit 4 My hometown | C · Project · Make a hometown brochure | [第 47 页](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=53) | 册页按地点、体验等信息组织，所选细节与介绍的地方相符。 |
-| Unit 5 Travelling around | C · Project · Do a weekend activities survey | [第 59 页](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=65) | 根据调查结果准确报告去哪儿、以何种方式出行的人数。 |
-| Unit 6 Making a travel plan | C · Project · Make a travel plan for the summer holidays | [第 71 页](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=77) | 把目的地、交通和住宿安排写成可执行的未来计划。 |
-| Revision Travelling in China | Revision · Plan a tour of your hometown | [第 77 页](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=83) | 合并目的地、时节、交通和活动信息，安排家乡游览。 |
+现有 81 处可检索栏目，覆盖六个单元、总复习及附录查阅与语音活动。六个拼读页均配有基础题、迁移题和原创录音，附录 1 的跟唱与完整项目作品留课堂记录。[五年级下册逐页对照](english-primary-pep-grade5-lower.md)
 
 ### 六年级上册
 
