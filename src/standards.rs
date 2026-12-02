@@ -423,9 +423,10 @@ mod tests {
         let source = "moe-senior-pe-health-2025";
         let rows: BTreeMap<_, _> = mapping[source]
             .iter()
+            .filter(|row| row.section.starts_with("必修必学") || row.section.starts_with("附录 2"))
             .map(|row| (row.section.as_str(), row))
             .collect();
-        assert_eq!(check_subject(&graph, "体育与健康", input).unwrap(), 29);
+        assert_eq!(rows.len(), 29);
 
         let fitness_pages = [14, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15];
         let health_pages = [16, 16, 17, 17, 17, 17, 17, 17, 17];
@@ -472,6 +473,108 @@ mod tests {
         altered[source][0]["questions"][0] = "pe.adjust-posture-to-the-task.q1".into();
         let error = check_subject(&graph, "体育与健康", &altered.to_string()).unwrap_err();
         assert!(error.to_string().contains("需要高中题证"));
+    }
+
+    #[test]
+    fn senior_physical_education_keeps_three_selective_sports_and_original_pages() {
+        let input = include_str!("../content/standards/physical-education-senior.json");
+        let graph = Catalog::embedded().unwrap();
+        let mapping: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(input).unwrap();
+        let source = "moe-senior-pe-health-2025";
+        let rows: BTreeMap<_, _> = mapping[source]
+            .iter()
+            .map(|row| (row.section.as_str(), row))
+            .collect();
+        assert_eq!(
+            check_subject(&graph, "体育与健康", input).unwrap(),
+            mapping[source].len()
+        );
+        let content_pages: [[&[&[u16]]; 3]; 3] = [
+            [
+                &[&[19][..]; 9],
+                &[
+                    &[21],
+                    &[21],
+                    &[21],
+                    &[22],
+                    &[22],
+                    &[22],
+                    &[22],
+                    &[22],
+                    &[22],
+                ],
+                &[
+                    &[23, 24],
+                    &[24],
+                    &[24],
+                    &[24],
+                    &[24],
+                    &[24],
+                    &[24],
+                    &[24],
+                    &[24],
+                ],
+            ],
+            [
+                &[&[26][..]; 7],
+                &[&[28][..]; 7],
+                &[&[29], &[29], &[29], &[29], &[30], &[30]],
+            ],
+            [
+                &[&[31], &[31], &[32], &[32], &[32], &[32]],
+                &[&[33], &[34], &[34], &[34], &[34], &[34]],
+                &[&[35], &[35], &[35], &[36], &[36], &[36], &[36]],
+            ],
+        ];
+        let learning_pages = [[21, 23, 26], [28, 29, 31], [33, 35, 37]];
+        let quality_pages: [[&[u16]; 6]; 3] = [
+            [&[84], &[84], &[84, 85], &[85], &[85], &[85, 86]],
+            [&[86], &[86], &[87], &[87], &[87, 88], &[88]],
+            [&[88], &[89], &[89], &[89], &[90], &[90]],
+        ];
+        for (project, unit) in ["足球", "跳远", "健身健美操"].into_iter().enumerate() {
+            for (index, pages) in content_pages[project].into_iter().enumerate() {
+                let module = index + 1;
+                let prefix = format!("必修选学 · {unit} · 模块{module} · ");
+                let topic_section = format!("必修选学 · 模块{module}");
+                assert_eq!(
+                    rows.keys().filter(|key| key.starts_with(&prefix)).count(),
+                    pages.len() + 1
+                );
+                for (item, page) in pages.iter().enumerate() {
+                    let label = format!("{prefix}{module}.{}", item + 1);
+                    let row = rows[label.as_str()];
+                    assert_eq!(row.printed_pages.as_deref(), Some(*page));
+                    assert!(row.topics.as_ref().unwrap().iter().all(|id| {
+                        let topic = &graph.topics[id];
+                        topic.unit == unit && topic.section == topic_section && topic.band == "高中"
+                    }));
+                }
+                let label = format!("{prefix}学业要求");
+                assert_eq!(
+                    rows[label.as_str()].printed_pages.as_deref(),
+                    Some(std::slice::from_ref(&learning_pages[project][index]))
+                );
+            }
+            for (i, pages) in quality_pages[project].into_iter().enumerate() {
+                let label = format!("附录 3 · {unit} · 学业质量 {}-{}", i / 2 + 1, i % 2 + 1);
+                let row = rows[label.as_str()];
+                assert_eq!(row.printed_pages.as_deref(), Some(pages));
+                assert!(row.stage.is_none());
+                assert!(
+                    row.topics
+                        .as_ref()
+                        .unwrap()
+                        .iter()
+                        .any(|id| graph.topics[id].unit == unit)
+                );
+            }
+        }
+        for row in rows.values() {
+            let page = row.printed_pages.as_ref().unwrap()[0];
+            let expected = format!("{}#page={}", graph.sources[source].url, page + 3);
+            assert_eq!(row.reference.as_deref(), Some(expected.as_str()));
+        }
     }
 
     #[test]
