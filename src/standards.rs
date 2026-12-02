@@ -451,27 +451,32 @@ mod tests {
     use super::*;
 
     #[test]
-    fn arts_first_stage_preserves_page_and_same_stage_evidence() {
+    fn arts_revised_stages_preserve_page_and_same_stage_evidence() {
         let input = include_str!("../content/standards/arts.json");
         let graph = Catalog::embedded().unwrap();
         let mapping: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(input).unwrap();
         let rows = &mapping["moe-arts-2025"];
-        let first_stage: Vec<_> = rows.iter().filter(|row| row.stage == Some(1)).collect();
-        assert_eq!(first_stage.len(), 76);
-        for (discipline, counts) in [("音乐", [4, 18, 5, 6]), ("美术", [15, 15, 5, 8])] {
+        for (stage, stage_name, discipline, counts) in [
+            (1, "第一学段", "音乐", [4, 18, 5, 6]),
+            (1, "第一学段", "美术", [15, 15, 5, 8]),
+            (2, "第二学段", "音乐", [6, 30, 5, 7]),
+            (2, "第二学段", "美术", [18, 13, 5, 14]),
+        ] {
+            let prefix = format!("{stage_name} · {discipline} · ");
             for (category, count) in ["内容要求", "学业要求", "学段目标", "学业质量"]
                 .into_iter()
                 .zip(counts)
             {
-                let prefix = format!("第一学段 · {discipline} · ");
                 assert_eq!(
-                    first_stage
-                        .iter()
-                        .filter(|row| row.section.starts_with(&prefix)
-                            && row.section.contains(category))
+                    rows.iter()
+                        .filter(|row| {
+                            row.stage == Some(stage)
+                                && row.section.starts_with(&prefix)
+                                && row.section.contains(category)
+                        })
                         .count(),
                     count,
-                    "{discipline} {category}"
+                    "{stage_name} {discipline} {category}"
                 );
             }
         }
