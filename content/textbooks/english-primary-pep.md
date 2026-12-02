@@ -1,6 +1,6 @@
 # 人教版小学英语（三年级起点）学生用书核对
 
-三年级两册按单元、复习和附录核页。四年级上下、五年级上下和六年级上册按各单元 C 项目及综合复习核页。每个定位关联一个已有基础题和迁移题的学习目标。题号在不同课中重复使用时按一个题号统计。
+三年级两册按单元、复习和附录核页。四年级上下、五年级上下按各单元 C 项目及综合复习核页。六年级上册已核对各单元正文、总复习及附录。每个可在线练习的定位关联一个已有基础题和迁移题的学习目标。题号在不同课中重复使用时按一个题号统计。[六年级上册逐页对照](english-primary-pep-grade6-upper.md)
 
 三年级学生用书与出版社配套音频采用了部分不同的单元名称。原有音频检索名称继续可用。下表使用学生用书当册目录与印刷页。[三上音频目录](https://www.pep.com.cn/zslth/yyptzy/xypep/3s/) · [三下音频目录](https://www.pep.com.cn/zslth/yyptzy/xypep/3x/)
 
@@ -32,7 +32,7 @@
 
 ## 六年级下册目录核验
 
-人民教育出版社说明，三年级起点全套共八册，六下有四个教学单元和一个总复习单元。核到的新版学生用书封面与目录图给出下列单元和起始印刷页。人教社文章介绍了红旗渠、通信与飞行史等阅读题材，文中展示的具体课例取自三年级上册。六下逐课活动名、任务与正文页仍待取得后核对。另一次核到的完整电子版从 How tall are you? 开始，目录的总复习为 Mike’s happy days，属于旧版。新版目前仍只有封面和目录可核。[人民教育出版社教材说明](https://www.pep.com.cn/xw/zt/hd/12/xjcjs/xx/202409/t20240920_1995564.html) · [新版封面原图](https://img.bim99.cn/img/10333/2026-11-30/10333_17960089004372.webp) · [新版目录原图](https://img.bim99.cn/img/10333/2026-11-30/10333_17960089362797.webp)
+人民教育出版社说明，三年级起点全套共八册，六下有四个教学单元和一个总复习单元。新版公开书影可核封面、单元和附录的起始印刷页。人教社文章介绍了红旗渠、通信与飞行史等阅读题材，六下的逐课活动与题证仍待正文核对。人教社新版配套音频列表目前到六上，另有可访问的旧版六下音频，其总复习按 Mike 的系列活动编排。[人民教育出版社教材说明](https://www.pep.com.cn/xw/zt/hd/12/xjcjs/xx/202409/t20240920_1995564.html) · [新版封面](https://img.bim99.cn/img/10333/2026-11-30/10333_17960089004372.webp) · [新版目录](https://img.bim99.cn/img/10333/2026-11-30/10333_17960089362797.webp) · [新版音频目录](https://www.pep.com.cn/zslth/yyptzy/xypep/6s/) · [旧版六下音频](https://www.pep.com.cn/zslth/yyptypzj/xypep/6x/)
 
 | 新版目录 | 起始印刷页 |
 | --- | ---: |
@@ -41,6 +41,12 @@
 | Unit 3 Then and now | 26 |
 | Unit 4 Great inventions | 38 |
 | Revision Graduation week | 50 |
+| Appendix 1 Songs | 60 |
+| Appendix 2 Words in each unit | 61 |
+| Appendix 3 Vocabulary | 64 |
+| Appendix 4 Useful expressions | 67 |
+| Appendix 5 Short plays | 69 |
+| Appendix 6 Pronunciation | 76 |
 
 ## 上一批逐页核验记录
 
@@ -261,16 +267,4 @@
 
 ### 六年级上册
 
-按国家平台正编图像的版本时间戳核对，同册正文图号比印刷页多五页。 [学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9e2878bf-964d-47fb-85ba-937cf61159a5&catalogType=tchMaterial&subCatalog=dzjc) · [目录页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/5.jpg)
-
-上一批核对 7 个活动或栏目，关联 7 个不同知识点。各编号单元的 C 项目和卷末复习均已抽取能够书面诊断的环节。课堂成品、演说表现、其他栏目及附录须分别核验。
-
-| 单元 | 栏目 | 印刷页 | 诊断题检验的任务 |
-| --- | --- | ---: | --- |
-| Unit 1 Amazing places | C · Project · Make a holiday scrapbook | [第 11 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/16.jpg) | 整理假期记录，按实际发生顺序写旅行经历。 |
-| Unit 2 Getting together | C · Project · Present photos from school events | [第 23 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/28.jpg) | 为学校活动照片配英语说明，核对具体人物、当日动作和时间。 |
-| Unit 3 Healthy life | C · Project · Make a healthy lifestyle guide | [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/40.jpg) | 把生活建议写成读者能实施并核对的做法。 |
-| Unit 4 Managing money well | C · Project · Make a spending plan | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/52.jpg) | 在消费计划中区分需要和想要，再按手头的金额作取舍。 |
-| Unit 5 Exploring space | C · Project · Share facts about Earth, the Sun and the Moon | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/64.jpg) | 向听众用英语讲解模型中绕行的对象与方向。 |
-| Unit 6 Energy, nature and us | C · Project · Give a presentation about green energy | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/76.jpg) | 围绕能源问题安排开场、主体和结尾，使听众知道能做什么。 |
-| Revision Learning in museums | Revision · Read and give an ending to the play | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/81.jpg) | 读月宫短剧时按人物和旁白辨认谁接续讲话，再试写结尾。 |
+目前可按单元或栏目筛选 72 处，涵盖六个编号单元、总复习和附录查阅活动。附录 5 的 47 个词头已与课标题证核对。教材的跟唱、项目作品和表演由教师依课堂记录评价。[六年级上册逐页对照](english-primary-pep-grade6-upper.md)

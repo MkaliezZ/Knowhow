@@ -1112,6 +1112,97 @@ mod tests {
     }
 
     #[test]
+    fn grade_six_english_book_activities_can_start_a_diagnosis_from_their_printed_location() {
+        use crate::catalog::Filter;
+
+        let graph = Catalog::embedded().unwrap();
+        let edition = "人教版 PEP（三年级起点·新教材）";
+        let volume = "六年级上册";
+        let asset = "9e2878bf-964d-47fb-85ba-937cf61159a5";
+        let pages = format!(
+            "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{asset}.t/zh-CN/1787124863155/transcode/image"
+        );
+        let verify = |chapter: &str, page: usize, listening: bool| {
+            let found = graph.search(&Filter {
+                subject: Some("英语".into()),
+                grade: Some(6),
+                edition: Some(edition.into()),
+                volume: Some(volume.into()),
+                unit: Some(chapter.into()),
+                ..Filter::default()
+            });
+            let reference = format!("{pages}/{}.jpg", page + 5);
+            assert!(
+                found.iter().any(|topic| {
+                    topic.editions.iter().any(|placement| {
+                        placement.name == edition
+                            && placement.volume == volume
+                            && placement.grade == Some(6)
+                            && placement.chapter.as_deref() == Some(chapter)
+                            && placement.reference.as_deref() == Some(reference.as_str())
+                    }) && graph
+                        .questions_for(&topic.id)
+                        .iter()
+                        .map(|id| &graph.questions[id])
+                        .filter(|q| !q.preview && (!listening || q.audio.is_some()))
+                        .map(|q| q.transfer)
+                        .collect::<BTreeSet<_>>()
+                        == BTreeSet::from([false, true])
+                }),
+                "人教版六上 {chapter} 第 {page} 页缺对应定位或两种题型"
+            );
+        };
+        let projects = [
+            "Make a holiday scrapbook",
+            "Present photos from school events",
+            "Make a healthy lifestyle guide",
+            "Make a spending plan",
+            "Share facts about Earth, the Sun and the Moon",
+            "Give a presentation about green energy",
+        ];
+        for (index, project) in projects.iter().enumerate() {
+            let unit = index + 1;
+            let start = 2 + index * 12;
+            for (label, offset, listening) in [
+                ("开篇 · Look and think", 1, false),
+                ("A · Let's talk", 2, true),
+                ("A · Let's learn", 3, false),
+                ("B · Let's talk", 4, true),
+                ("B · Let's learn", 5, false),
+                ("B · Read and write", 6, false),
+                ("C · Project · 准备与材料", 8, true),
+                ("C · Reading time", 10, false),
+            ] {
+                verify(&format!("Unit {unit} · {label}"), start + offset, listening);
+            }
+            verify(&format!("C · Project · {project}"), start + 9, false);
+        }
+        for (chapter, page, listening) in [
+            ("总复习 · 博物馆参观安排", 74, false),
+            ("总复习 · 看图说展区", 75, false),
+            ("总复习 · 记者访问", 75, false),
+            ("Revision · Read and give an ending to the play", 76, false),
+            ("总复习 · 听展厅片段并复述", 76, true),
+            ("总复习 · 阅读并记笔记", 77, false),
+            ("总复习 · 写给未来自己的信", 77, false),
+            ("附录 3 · Vocabulary", 85, false),
+            ("附录 4 · Useful expressions（第 89 页）", 89, false),
+            ("附录 4 · Useful expressions（第 90 页）", 90, false),
+            ("附录 4 · Useful expressions（第 91 页）", 91, false),
+            ("附录 5 · Irregular verbs", 92, false),
+        ] {
+            verify(chapter, page, listening);
+        }
+        for (unit, page) in (1..).zip([81, 81, 82, 82, 83, 83]) {
+            verify(
+                &format!("附录 2 · Unit {unit} · Words in each unit"),
+                page,
+                false,
+            );
+        }
+    }
+
+    #[test]
     fn preparatory_listening_tasks_have_playable_audio_and_observation_criteria() {
         let kit: serde_json::Value =
             serde_json::from_str(include_str!("../content/practice/english-preparatory.json"))

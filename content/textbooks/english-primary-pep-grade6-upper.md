@@ -1,0 +1,140 @@
+# 人教版 PEP 小学英语六年级上册逐页对照
+
+核对国家中小学智慧教育平台的新版学生用书。六个编号单元从印刷第 2 页到第 73 页，含 A、B、C、项目与拓展阅读。总复习见第 74–77 页，附录见第 78–92 页。链接图号比本册印刷页多五页。
+
+正文和总复习共登记 61 处，附录 2–5 另登记 11 处。72 处定位连接 35 个不同知识点及其 158 道可用诊断题，跨页、单元及附录重复引用的题目按一次统计。32 段原创录音用于听辨与复述准备。跟唱、真实表演和完成的项目作品留课堂记录。
+
+在学习页选择英语、六年级、人教版 PEP（三年级起点·新教材）和六年级上册，再从单元栏选择单元或栏目。相同的 A、B、C 栏目按单元区分。教材原页单独查阅，题目和录音为项目独立编写。
+
+[平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9e2878bf-964d-47fb-85ba-937cf61159a5&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/5.jpg) · [人教社配套音频](https://www.pep.com.cn/zslth/yyptzy/xypep/6s/) · [原创录音来源](../audio/AUDIO-SOURCES.md#人教版-pep-六年级上册诊断录音)
+
+## Unit 1 Amazing places
+
+| 栏目 | 印刷页 | 诊断或准备任务 |
+| --- | --- | --- |
+| 开篇 · Look and think | [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/8.jpg) | 用地名和有辨识度的特点介绍一个自己熟悉的著名地点。 |
+| A · Let's talk | [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/9.jpg) | 从听说活动区分通常的周末和上个周末，追问去过的地方及所做的事。 |
+| A · Let's learn | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/10.jpg) | 将地标名称与外形、国家、记录中的长度或高度配对。 |
+| B · Let's talk | [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/11.jpg) | 先记去处，再记参观、品尝或看到的事，说明印象来自哪个细节。 |
+| B · Let's learn | [第 7 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/12.jpg) | 从图卡顺序复述一次旅行，并用具体事情说明一次感受。 |
+| B · Read and write | [第 8 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/13.jpg)—[第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/14.jpg) | 读不同署名的旅行评论，从个人经历、感受及建议解释自己的选择。 |
+| C · Project · 准备与材料 | [第 10 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/15.jpg) | 听假期剪贴簿的谈话，将人物和所到地点或活动分开记录。 |
+| C · Project · Make a holiday scrapbook | [第 11 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/16.jpg) | 按游览日程安排照片和文字，用完整时间线向同伴分享。 |
+| C · Reading time | [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/17.jpg)—[第 13 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/18.jpg) | 比较学生、教师等不同作者的旅行小文，找个人所见并交代判断出处。 |
+
+## Unit 2 Getting together
+
+| 栏目 | 印刷页 | 诊断或准备任务 |
+| --- | --- | --- |
+| 开篇 · Look and think | [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/20.jpg) | 用图表记录节日或活动让人看到、听到、做了什么及有什么感受。 |
+| A · Let's talk | [第 16 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/21.jpg) | 用 Did 提问并作短答，再说明一次已经过完的节日活动。 |
+| A · Let's learn | [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/22.jpg) | 用某项清扫、张贴或团聚活动识别相应节日，说出线索。 |
+| B · Let's talk | [第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/23.jpg) | 分开参加者、志愿者和观看者，记录各自喜欢什么。 |
+| B · Let's learn | [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/24.jpg) | 用读、跑、唱等过去式说明不同活动中已经做的事。 |
+| B · Read and write | [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/25.jpg)—[第 21 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/26.jpg) | 对照活动通知、日记与事实或观点练习，按活动前中后归纳。 |
+| C · Project · 准备与材料 | [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/27.jpg) | 比较去年活动和今年打算，给照片确定实际人物、行为及时间。 |
+| C · Project · Present photos from school events | [第 23 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/28.jpg) | 准备照片介绍，给每张照片加能让同伴核对的英文说明。 |
+| C · Reading time | [第 24 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/29.jpg)—[第 25 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/30.jpg) | 在年兽短剧中分清旁白、人物与接话，依据故事解释情节。 |
+
+## Unit 3 Healthy life
+
+| 栏目 | 印刷页 | 诊断或准备任务 |
+| --- | --- | --- |
+| 开篇 · Look and think | [第 27 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/32.jpg) | 从开篇图与表选一项健康生活行动，写出可观察记录。 |
+| A · Let's talk | [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/33.jpg) | 听电话说的感受、旁人建议和确认后的安排，按人物转述。 |
+| A · Let's learn | [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/34.jpg) | 把第一人称描述换成第三人称转述，区分在家、在校等不同对话场合。 |
+| B · Let's talk | [第 30 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/35.jpg) | 听班会准备和建议，记下围绕健康生活的主题及同伴说法。 |
+| B · Let's learn | [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/36.jpg) | 用行动频率和时间制定可回查的生活安排。 |
+| B · Read and write | [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/37.jpg)—[第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/38.jpg) | 对照短文和回信找困难、建议、实际改变及后来反馈。 |
+| C · Project · 准备与材料 | [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/39.jpg) | 听取角色说的感受并分类，仅按材料转述其需要和建议。 |
+| C · Project · Make a healthy lifestyle guide | [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/40.jpg) | 将饮食、活动、情绪与同伴支持放进能实际使用的生活指南。 |
+| C · Reading time | [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/41.jpg)—[第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/42.jpg) | 从拟人叙事中的具体行动及结果归纳讲述者的用意。 |
+
+## Unit 4 Managing money well
+
+| 栏目 | 印刷页 | 诊断或准备任务 |
+| --- | --- | --- |
+| 开篇 · Look and think | [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/44.jpg) | 从开篇讨论提出一种存钱办法，区分当下需要和以后目标。 |
+| A · Let's talk | [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/45.jpg) | 听期初金额、收到的钱和可能花用的金额，记下现在余额。 |
+| A · Let's learn | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/46.jpg) | 区分 buy goods 与 pay for services，为实际交易选合适的动词。 |
+| B · Let's talk | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/47.jpg) | 听清确定先付的项目与暂缓购买的物品，保留已约金额。 |
+| B · Let's learn | [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/48.jpg) | 把留存、等折扣等建议放到合适的计划条件，检查能否实施。 |
+| B · Read and write | [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/49.jpg)—[第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/50.jpg) | 读同学的零用钱报道，分开来款来源和花用、分享、储存三个用途。 |
+| C · Project · 准备与材料 | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/51.jpg) | 比较消费表里的输入金额、拟支付项目和剩下的钱。 |
+| C · Project · Make a spending plan | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/52.jpg) | 做一份总额可核对的消费计划，交代先满足需要及保留金额。 |
+| C · Reading time | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/53.jpg)—[第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/54.jpg) | 从交换、实物货币、现金和电子支付的图文中说明支付方式及条件。 |
+
+## Unit 5 Exploring space
+
+| 栏目 | 印刷页 | 诊断或准备任务 |
+| --- | --- | --- |
+| 开篇 · Look and think | [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/56.jpg) | 从图与自主分享中用有对象的句子说明地球、月亮或太阳的一项知识。 |
+| A · Let's talk | [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/57.jpg) | 按观察位置比较在地球表面和从太空看见的不同景物。 |
+| A · Let's learn | [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/58.jpg) | 读地球与月亮各自绕哪个对象运行，再说模型表达的运动。 |
+| B · Let's talk | [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/59.jpg) | 从科普问答读出已观察的火星条件，区分物质证据和待核推测。 |
+| B · Let's learn | [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/60.jpg) | 从太空研究介绍判断望远镜、航天器与空间站分别做什么。 |
+| B · Read and write | [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/61.jpg)—[第 57 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/62.jpg) | 按时间和目的梳理航天员日常安排，用短讯复述一项工作。 |
+| C · Project · 准备与材料 | [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/63.jpg) | 听记研究问题并按太阳、地球和月亮分栏填事实卡。 |
+| C · Project · Share facts about Earth, the Sun and the Moon | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/64.jpg) | 用模型演示自转或绕行，并用英语交代哪个对象在动。 |
+| C · Reading time | [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/65.jpg)—[第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/66.jpg) | 读太阳系图册里有范围的比较，保留比较对象和资料条件。 |
+
+## Unit 6 Energy, nature and us
+
+| 栏目 | 印刷页 | 诊断或准备任务 |
+| --- | --- | --- |
+| 开篇 · Look and think | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/68.jpg) | 从开篇图列出用能的事，区分能源来源和使用对象。 |
+| A · Let's talk | [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/69.jpg) | 把能源对话中的已知、要查和新查到信息分别归栏。 |
+| A · Let's learn | [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/70.jpg) | 将风力、太阳能、水力与相应条件及实际用电对象配对。 |
+| B · Let's talk | [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/71.jpg) | 听取节能建议，按家中和学校的给定条件写可对照记录。 |
+| B · Let's learn | [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/72.jpg) | 把较少用、再次用和进入回收处理与具体英语做法匹配。 |
+| B · Read and write | [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/73.jpg)—[第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/74.jpg) | 给节水、节电和再用的段落定题，再给编辑写一条清楚的建议。 |
+| C · Project · 准备与材料 | [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/75.jpg) | 听完关键词后查找材料，先把能源使用、节约办法填进展示提纲。 |
+| C · Project · Give a presentation about green energy | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/76.jpg) | 按问题、主体信息和结尾排能源展示，让读者知道有什么可做。 |
+| C · Reading time | [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/77.jpg)—[第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/78.jpg) | 联系太阳能故事，解释可观察现象、工作条件和结尾的用途。 |
+
+## Revision Learning in museums
+
+| 栏目 | 印刷页 | 诊断或准备任务 |
+| --- | --- | --- |
+| 总复习 · 博物馆参观安排 | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/79.jpg) | 说明想学习的问题、计划访问线上或现场的博物馆及尚需的条件。 |
+| 总复习 · 看图说展区 | [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/80.jpg) | 结合馆内情境图说所见的对象及自己选择哪一个展区的理由。 |
+| 总复习 · 记者访问 | [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/80.jpg) | 用短问句向参观者了解所看展品和活动，再根据说话者归属转述。 |
+| Revision · Read and give an ending to the play | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/81.jpg) | 阅读月宫短剧，分先出场者、台词与动作，再为各角色选可衔接的结尾。 |
+| 总复习 · 听展厅片段并复述 | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/81.jpg) | 听展厅内容，从原话找可核事实并用自己的话复述其中一段。 |
+| 总复习 · 阅读并记笔记 | [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/82.jpg) | 在读博物馆说明时按主题抓词，画出类别关系，留一个正文未答的问题。 |
+| 总复习 · 写给未来自己的信 | [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/82.jpg) | 给未来的自己写信，保留当前兴趣、想学习的问题及可回查计划。 |
+
+## Appendices 附录
+
+| 栏目 | 印刷页 | 诊断或准备任务 |
+| --- | --- | --- |
+| 附录 2 · Unit 1 · Words in each unit | [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/86.jpg) | 从地名、景点名与活动词的所在页回到旅行材料核对用法。 |
+| 附录 2 · Unit 2 · Words in each unit | [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/86.jpg)—[第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/87.jpg) | 按节日、赛事与动作词回查它们的活动情境。 |
+| 附录 2 · Unit 3 · Words in each unit | [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/87.jpg) | 按健康单元词表回查感受、行动和建议所在的句子。 |
+| 附录 2 · Unit 4 · Words in each unit | [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/87.jpg)—[第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/88.jpg) | 按教科书页码查花费、付款和存钱词在怎样的消费情境使用。 |
+| 附录 2 · Unit 5 · Words in each unit | [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/88.jpg) | 按教科书页码查航天工具词所说的观察对象和功能。 |
+| 附录 2 · Unit 6 · Words in each unit | [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/88.jpg)—[第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/89.jpg) | 从单元词表回读能源词与减少、再次用及回收的例子。 |
+| 附录 3 · Vocabulary | [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/90.jpg)—[第 88 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/93.jpg) | 用字母顺序查到词后返回标页，按原句选择适合该情境的意思。 |
+| 附录 4 · Useful expressions（第 89 页） | [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/94.jpg) | 选适合个人经历和节日交流的过去时问句，并用合适的人称回应。 |
+| 附录 4 · Useful expressions（第 90 页） | [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/95.jpg) | 在阅读太空与航天资料时选择询问某种条件是否存在的表达。 |
+| 附录 4 · Useful expressions（第 91 页） | [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/96.jpg) | 按给定读者的节能问题选择明确建议并补一句说明。 |
+| 附录 5 · Irregular verbs | [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/97.jpg) | 从词表查原形与过去式，核对不同主语、读音和 did 后的形式。 |
+
+附录 1 的 6 首单元歌曲位于第 78–80 页。使用人教社配套音频，听辨和跟唱后请学生用一个新例复述歌曲主题。教师记录能否听出关键语块、是否需要范读和换语境后的使用情况。
+
+附录 5 的 47 个词头及过去式已逐条核对到课标不规则动词题证。六上代表练习检验一般过去时与 did 后的原形，也核对 be 对主语的过去式、read 的同形异音和 learn 的两种标准过去式。附录 2–4 以上表所列代表词语和句架作为查阅练习。
+
+[附录 1 歌曲原页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/83.jpg) · [附录 5 原页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/97.jpg) · [课标词项索引](../standards/english-vocabulary.json)
+
+## 课堂观察
+
+| 课堂作品 | 观察什么 |
+| --- | --- |
+| 旅行剪贴簿和活动照片 | 让同伴只看两张照片说明人物、时间和先后，作者再用一句话解释自己印象最深的细节。 |
+| 健康生活指南和回信 | 用虚构校园情境让学生先听出感受，再写与处境相符的建议。第二次活动记录是否准确跟进同伴的答复。 |
+| 零用钱计划 | 给每组一样的模拟金额及不同的活动需要，互查已付、应留和拟买三栏。后来有一项需要改变时，请各自修订。 |
+| 太空事实卡和模型 | 用球与固定的中心示意两种运动，听众指出哪个对象在转、哪个是绕行中心，再辨认一条意见需要哪种证据。 |
+| 节能展示 | 选定学校的一处实际场景，给出有限的观察记录。伙伴听完说出建议在哪种条件下能用，再回查提纲。 |
+| 给未来自己的英语信 | 留下当前读过的材料和一个具体的目标。隔一段时间回信时，拿老师可查的一份笔记或作品核对。 |
+
+火星例题根据可以观察到的线索判断材料支持什么，问题中仍未有结论的内容留作待查。地月与太阳的运动按模型所表示的对象描述。[NASA 火星资料](https://science.nasa.gov/mars/facts/) · [NASA 月球资料](https://science.nasa.gov/moon/facts/)
