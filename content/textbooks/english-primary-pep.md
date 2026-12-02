@@ -6,13 +6,14 @@
 
 ## 本轮新增的教材原页
 
-三年级上册补了听前确定目标的活动，五年级上册补了用已学表达完成新任务、按用途整理词语和用表情辅助口头表达。共5处原页，对应4个现有知识点。题目可检验听前计划、分类或表达选择，学生的现场动作和独立作品须另留样本。
+三年级上册补了听前确定目标的活动，五年级上册补了用已学表达完成新任务、按用途整理词语、用表情辅助口头表达和听辨家务习惯。共 6 处原页，对应 5 个知识点。学生的现场动作和独立作品须另留样本。
 
 | 册次 · 单元 | 原书活动 | 印刷页 | 对照的学习任务 |
 | --- | --- | ---: | --- |
 | 三年级上册 · Unit 1 Making friends | C · Project · Make a mind map of making friends | [第10页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dd6173ba-579a-356e-900c-cb53e152229c.t/zh-CN/1787124944504/transcode/image/15.jpg) | 先读想知道的问题，再听并圈出 John 在学校交朋友的方法；题目检验能否事先确定要听哪种信息。 |
 | 五年级上册 · Unit 1 Different friends | B · Read and write | [第9页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/14.jpg) | 梳理才艺表演者与擅长项目后，学生利用已经会的表达增加一位表演者，并为新情境写介绍。 |
 | 五年级上册 · Unit 2 My feelings | C · Project · Make a feelings book | [第23页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/28.jpg) | 制作情绪手册前，将英文表达按诱因、表现、想做的事、可采取的行动分栏，选用时要区别意愿与应对办法。 |
+| 五年级上册 · Unit 3 Work and play | B · Let's talk | [第31页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/36.jpg) | 先听出周末活动及经常做这件事的人，再从对话中核对家务如何安排。在线题从这个听辨目标延伸到眼下的动作和新约定。 |
 | 五年级上册 · Unit 3 Work and play | C · Project · Make a chart about work-play balance | [第34页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/39.jpg) | 先从一周记录提取活动，再按在校课程与周末安排归类，进而用自己的情况填写相应栏目。 |
 | 五年级上册 · Unit 2 My feelings | Unit opening · Draw, show and act | [第15页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/20.jpg) | 同伴要边说出情感边演出对应表情，让英语词和可见动作传递一致意思。题目另取手工说明作迁移。 |
 

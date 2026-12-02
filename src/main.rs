@@ -35,6 +35,7 @@ async fn main() -> Result<()> {
                     standards::EnglishScope::Grammar => "附录3语法项目",
                     standards::EnglishScope::Pronunciation => "附录2语音项目",
                     standards::EnglishScope::CoreFeatures => "附录1核心素养学段特征",
+                    standards::EnglishScope::TeachingCases => "附录5教学案例",
                     standards::EnglishScope::Objectives => "目标与素养",
                     standards::EnglishScope::Quality => "学业质量",
                     standards::EnglishScope::Preparatory => "预备级参考活动",

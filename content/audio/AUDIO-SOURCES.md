@@ -155,3 +155,21 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | [english-phon-intonation-room-three.wav](english-phon-intonation-room-three.wav) | Room three. 第一遍句尾降调，可确认地点。第二遍句尾升调，可向同伴核实。 |
 | [english-phon-rhythm-map-gate.wav](english-phon-rhythm-map-gate.wav) | Bring a map to the gate. 第一遍故意把连接成分拉得饱满，第二遍重拍在 bring、map、gate，短连接自然带过。 |
 | [english-phon-rhythm-bag-shelf.wav](english-phon-rhythm-bag-shelf.wav) | Leave the bag on the shelf. 第一遍重拍在 leave、bag、shelf，第二遍故意拖长语流中的连接部分。 |
+
+## 义教英语教学案例听力
+
+11 段录音采用 Knowhow 原创台词，使用本页所列公有领域 LJSpeech 声线，以 Piper 1.8.0 离线生成。文件为单声道、22,050 Hz、16 位 PCM WAV。每段对话由同一合成声线朗读，换人时留停顿。题目通过对话内容区分人物、时间、行动和转述责任。[教学案例及课堂活动](../practice/english-teaching-cases.md)
+
+| 录音 | 依播放顺序排列的各轮台词 |
+| --- | --- |
+| [english-case-family-album-count.wav](english-case-family-album-count.wav) | How many people are in your picture, Tia? / There are four. My father is here. My two cousins sit by the tree, and I am next to them. |
+| [english-case-family-job-role.wav](english-case-family-job-role.wav) | Is this your aunt? / Yes. She's a bus driver. In this photo she's holding my violin. She helps me carry it after my lesson. |
+| [english-case-chores-week-plan.wav](english-case-chores-week-plan.wav) | Do you want to draw with us after class, Kim? / Not today. I need to put the cups away at home. Can we draw on Friday? / Friday works for me. See you then. |
+| [english-case-chores-new-invitation.wav](english-case-chores-new-invitation.wav) | Let's play a board game after lunch, Mei. / I'm going to feed the rabbit first. Shall we meet at two? / Two is fine. I have to leave at three. / Then let's play from two to half past two. |
+| [english-case-chores-phone-routine.wav](english-case-chores-phone-routine.wav) | Hello, this is Ana. Are you free now, Jo? / I usually wash the cups after dinner, but right now I'm putting books on the shelf. Could you call at four? / Sure, I'll call then. |
+| [english-case-chores-phone-cousin.wav](english-case-chores-phone-cousin.wav) | Hello, Leo. Do you usually set the table? / Yes, but today my cousin is doing it. I'm hanging up the towels now. Let's talk again when I'm done. |
+| [english-case-river-first-report.wav](english-case-river-first-report.wav) | When and where did you see foam? / At four in the afternoon, just downstream from the footbridge. / Did you see where it came from? / No. A person near the bridge said it came from a drain, but I didn't see that. |
+| [english-case-river-follow-up.wav](english-case-river-follow-up.wav) | Did you see the same thing today? / At five, I looked at the water from the path upstream from the footbridge. It looked clear. I did not visit the downstream bank. / So we only know what it looked like at that place today. We still haven't got the lab report. |
+| [english-case-picnic-call-first.wav](english-case-picnic-call-first.wav) | Hi, this is Ava. We leave at nine on Saturday. Let's meet by the school gate. / What should Dana's group bring? / Please remind them to bring plates. My group already has cups and apples. |
+| [english-case-picnic-change-call.wav](english-case-picnic-change-call.wav) | A quick change to the picnic plan. We'll meet at the library entrance instead of the school gate. / Is it still nine on Saturday? / Yes. Please tell Dana's group to bring plates as planned. Ava's group already has the cups. |
+| [english-case-picnic-transfer-activity.wav](english-case-picnic-transfer-activity.wav) | Could you pass a message to Ezra about the art display? It's at four on Thursday in Room Six. / I have the time and room. Who should bring the stands? / Ezra's group should bring two stands. We've got the markers already. |
