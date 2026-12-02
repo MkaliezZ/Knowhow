@@ -92,7 +92,13 @@ pub fn check(graph: &Catalog) -> Result<usize> {
         "劳动",
         include_str!("../content/standards/labor.json"),
     )?;
-    Ok(labor
+    let physical_education = check_subject(
+        graph,
+        "体育与健康",
+        include_str!("../content/standards/physical-education.json"),
+    )?;
+    Ok(physical_education
+        + labor
         + engineering
         + politics
         + civics
@@ -119,6 +125,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
         let current_source = match subject {
             "道德与法治" => source == "moe-civics-2025",
             "思想政治" => source == "moe-senior-politics-2025",
+            "体育与健康" => source == "moe-pe-health-2025",
             "劳动" => matches!(
                 source.as_str(),
                 "moe-labor-2025" | "moe-senior-labor-plan-2025"
@@ -137,7 +144,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
             ensure!(sections.insert(section), "课标 {source} 条款重复 {section}");
             if matches!(
                 subject,
-                "历史" | "生物" | "道德与法治" | "思想政治" | "技术与工程" | "劳动"
+                "历史" | "生物" | "道德与法治" | "思想政治" | "技术与工程" | "劳动" | "体育与健康"
             ) {
                 ensure!(
                     requirement
@@ -153,7 +160,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
             );
             if matches!(
                 subject,
-                "生物" | "道德与法治" | "思想政治" | "技术与工程" | "劳动"
+                "生物" | "道德与法治" | "思想政治" | "技术与工程" | "劳动" | "体育与健康"
             ) {
                 let anchored = requirement
                     .reference
@@ -182,7 +189,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 has_basic |= !question.transfer;
                 has_transfer |= question.transfer;
                 let topic = &graph.topics[&question.topic];
-                if source == "moe-civics-2025"
+                if matches!(source.as_str(), "moe-civics-2025" | "moe-pe-health-2025")
                     || source == "moe-labor-2025" && !section.starts_with("课程总目标")
                 {
                     let matched = matches!(
@@ -266,6 +273,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 ) | ("物理", "moe-physics-2025" | "moe-senior-physics-2025")
                     | ("技术与工程", "moe-senior-general-technology-2020")
                     | ("劳动", "moe-labor-2025" | "moe-senior-labor-plan-2025")
+                    | ("体育与健康", "moe-pe-health-2025")
                     | ("科学", "moe-science-2025")
                     | ("思想政治", "moe-senior-politics-2025")
                     | ("道德与法治", "moe-civics-2025")
@@ -364,6 +372,48 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn physical_education_core_and_cross_subject_examples_match_current_pages() {
+        let input = include_str!("../content/standards/physical-education.json");
+        let graph = Catalog::embedded().unwrap();
+        let mapping: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(input).unwrap();
+        let rows = &mapping["moe-pe-health-2025"];
+        assert_eq!(check_subject(&graph, "体育与健康", input).unwrap(), 143);
+        for (index, (name, counts)) in ["水平一", "水平二", "水平三", "水平四"]
+            .into_iter()
+            .zip([[13, 6, 7, 5], [18, 6, 6, 6], [19, 6, 7, 5], [19, 6, 8, 6]])
+            .enumerate()
+        {
+            let same_level: Vec<_> = rows
+                .iter()
+                .filter(|row| row.stage == Some(index as u8 + 1))
+                .collect();
+            assert!(same_level.iter().all(|row| row.section.starts_with(name)));
+            for (kind, expected) in ["内容要求", "学业要求", "学业质量", "跨学科主题学习"]
+                .into_iter()
+                .zip(counts)
+            {
+                assert_eq!(
+                    same_level
+                        .iter()
+                        .filter(|row| row.section.contains(kind))
+                        .count(),
+                    expected,
+                );
+            }
+        }
+        for row in rows {
+            let first_page = row.printed_pages.as_ref().unwrap()[0];
+            let source_url = &graph.sources["moe-pe-health-2025"].url;
+            let reference = format!("{source_url}#page={}", first_page + 3);
+            assert_eq!(row.reference.as_deref(), Some(reference.as_str()));
+        }
+        let mut altered: serde_json::Value = serde_json::from_str(input).unwrap();
+        altered["moe-pe-health-2025"][0]["stage"] = 2.into();
+        let error = check_subject(&graph, "体育与健康", &altered.to_string()).unwrap_err();
+        assert!(error.to_string().contains("同学段"));
+    }
 
     #[test]
     fn labor_checks_stage_page_and_question_evidence() {
