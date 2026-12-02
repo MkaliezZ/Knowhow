@@ -2,6 +2,8 @@
 
 国家中小学智慧教育平台标明本册根据2022年版课标修订。逐页核对八个单元的语法页、代表性阅读任务和单元项目，每处关联的知识点都有基础题和迁移题。第2单元的事故复述活动复用七年级已学的叙事方法。[国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentType=assets_document&subCatalog=dzjc&contentId=467816b8-e76c-43fc-afc7-91638f97dba8)
 
+第 45 页的 4a 和 4c 辨认过去进行时并搭配 was、were，第 65 页的 4a 和 4b 辨认完成时助动词与分词并练习相关问答。这两页也可按新增的助动词知识点检索，分别练习 be 和 have 作助动词的用法。[第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/54.jpg) · [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/74.jpg)
+
 | 单元 | 栏目 | 印刷页 | 对应的学习任务 |
 | --- | --- | ---: | --- |
 | Unit 1 Time to Relax | Grammar Focus · Infinitives | [第5页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/14.jpg) | 用不定式说明做一件事的目的，区分动作由主语做还是请求另一人做。 |

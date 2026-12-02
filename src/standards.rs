@@ -17,6 +17,7 @@ pub enum EnglishScope {
     Themes,
     Grammar,
     Pronunciation,
+    CoreFeatures,
     Objectives,
     Quality,
     Preparatory,
@@ -28,6 +29,8 @@ struct EnglishItem {
     scope: EnglishScope,
     grade_range: Option<[u8; 2]>,
     course: Option<String>,
+    #[serde(default)]
+    comprehension_only: bool,
     printed_pages: Option<Vec<u16>>,
     section: String,
     printed_page: u16,
@@ -115,19 +118,46 @@ pub fn english_tables(
                 item.section
             );
             if item.scope == EnglishScope::Grammar {
-                ensure!(
-                    matches!(
-                        item.course.as_deref(),
-                        Some("必修复习" | "必修" | "选择性必修" | "选修（提高类）")
-                    ),
-                    "英语语法项目 {} 缺课程层级",
-                    item.section
-                );
+                if is_senior {
+                    ensure!(
+                        matches!(
+                            item.course.as_deref(),
+                            Some("必修复习" | "必修" | "选择性必修" | "选修（提高类）")
+                        ),
+                        "英语语法项目 {} 缺课程层级",
+                        item.section
+                    );
+                } else {
+                    ensure!(
+                        (138..=142).contains(&item.printed_page) && first >= 3 && row.is_some(),
+                        "义教英语语法项目 {} 缺有效原页、年级或直接题证",
+                        item.section
+                    );
+                    ensure!(
+                        (!item.section.ends_with("（仅理解）") || item.comprehension_only)
+                            && (!item.comprehension_only || item.grade_range == Some([7, 9])),
+                        "义教英语语法项目 {} 的理解要求或学段不符",
+                        item.section
+                    );
+                }
             }
             if item.scope == EnglishScope::Objectives {
                 ensure!(
                     item.observation.is_some(),
                     "英语目标 {} 缺现场取证",
+                    item.section
+                );
+            }
+            if item.scope == EnglishScope::CoreFeatures {
+                let overall = item.section.starts_with("附录 1 · 综合特征 · ");
+                ensure!(
+                    !is_senior
+                        && pages.iter().all(|page| (80..=84).contains(page))
+                        && matches!(item.grade_range, Some([3, 4] | [5, 6] | [7, 9]))
+                        && item.observation.is_some()
+                        && row.is_none() == overall
+                        && (!overall || !item.preparatory_questions.is_empty()),
+                    "义教英语核心素养 {} 缺有效原页、适用年级或课堂取证",
                     item.section
                 );
             }
@@ -186,6 +216,18 @@ pub fn english_tables(
                     }
                 }
                 ensure!(!kinds.is_empty(), "英语条款 {} 缺题", item.section);
+                if !is_senior
+                    && matches!(
+                        item.scope,
+                        EnglishScope::Grammar | EnglishScope::CoreFeatures
+                    )
+                {
+                    ensure!(
+                        kinds.len() == 2,
+                        "义教英语条款 {} 缺基础题或迁移题",
+                        item.section
+                    );
+                }
                 if item.scope == EnglishScope::Pronunciation {
                     ensure!(
                         listening_kinds.len() == 2,
@@ -826,6 +868,92 @@ mod tests {
         }
         heard.sort_unstable();
         assert_eq!(heard, ('A'..='Z').collect::<Vec<_>>());
+    }
+
+    #[test]
+    fn compulsory_english_grammar_keeps_all_printed_units_and_comprehension_limits() {
+        let graph = Catalog::embedded().unwrap();
+        let counts = english_tables(&graph).unwrap();
+        let inventory: BTreeMap<String, EnglishInventory> =
+            serde_json::from_str(include_str!("../content/standards/english-inventory.json"))
+                .unwrap();
+        let source = "en-comp-2025";
+        let mut per_page = BTreeMap::new();
+        let mut comprehension = BTreeSet::new();
+        for item in inventory[source]
+            .items
+            .iter()
+            .filter(|item| item.scope == EnglishScope::Grammar)
+        {
+            *per_page.entry(item.printed_page).or_insert(0) += 1;
+            if item.comprehension_only {
+                comprehension.insert(item.section.split_once(" · ").unwrap().1);
+                assert_eq!(item.grade_range, Some([7, 9]));
+            }
+        }
+        assert_eq!(
+            per_page,
+            BTreeMap::from([(138, 11), (139, 15), (140, 13), (141, 17), (142, 2)])
+        );
+        assert_eq!(
+            comprehension,
+            BTreeSet::from([
+                "一（十）感叹词（仅理解）",
+                "二（四）缩写和简写（仅理解）",
+                "三（五）2 动词 -ing 形式（仅理解）",
+                "三（五）3 动词 -ed 形式（仅理解）",
+                "三（七）3 限定性关系从句",
+                "三（八）主谓一致（仅理解）",
+            ])
+        );
+        let evidence = &counts[&(source.into(), EnglishScope::Grammar)];
+        assert_eq!((evidence.with_questions, evidence.both_kinds), (58, 58));
+        assert_eq!((evidence.observation_only, evidence.pending), (0, 0));
+    }
+
+    #[test]
+    fn compulsory_english_core_features_keep_each_band_and_original_table_page() {
+        let graph = Catalog::embedded().unwrap();
+        let source = "en-comp-2025";
+        let counts = english_tables(&graph).unwrap();
+        let inventory: BTreeMap<String, EnglishInventory> =
+            serde_json::from_str(include_str!("../content/standards/english-inventory.json"))
+                .unwrap();
+        let items: BTreeMap<_, _> = inventory[source]
+            .items
+            .iter()
+            .filter(|item| item.scope == EnglishScope::CoreFeatures)
+            .map(|item| (&item.section, item))
+            .collect();
+        let bands = [
+            ("3–4 年级", [3, 4]),
+            ("5–6 年级", [5, 6]),
+            ("7–9 年级", [7, 9]),
+        ];
+        for (table, pages) in [
+            ("综合特征", [80, 80, 81]),
+            ("表 25 语言能力", [81, 82, 82]),
+            ("表 26 文化意识", [82, 82, 83]),
+            ("表 27 思维品质", [83, 83, 83]),
+            ("表 28 学习能力", [84, 84, 84]),
+        ] {
+            for ((label, grades), page) in bands.iter().zip(pages) {
+                let section = format!("附录 1 · {table} · {label}");
+                let item = items[&section];
+                assert_eq!(item.grade_range, Some(*grades));
+                assert_eq!(item.printed_page, page);
+                assert!(item.observation.is_some());
+            }
+        }
+        assert_eq!(items.len(), 15);
+        let split_section = "附录 1 · 综合特征 · 5–6 年级".to_owned();
+        assert_eq!(
+            items[&split_section].printed_pages.as_deref(),
+            Some(&[80, 81][..])
+        );
+        let evidence = &counts[&(source.into(), EnglishScope::CoreFeatures)];
+        assert_eq!((evidence.with_questions, evidence.both_kinds), (12, 12));
+        assert_eq!((evidence.observation_only, evidence.pending), (3, 0));
     }
 
     #[test]
