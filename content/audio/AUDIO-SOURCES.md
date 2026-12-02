@@ -31,3 +31,5 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 `arts-g11-ensemble-balance.wav` 两遍使用同一段合成旋律。第二遍减弱旋律进入附近的持续声部。`arts-g11-audio-seam.wav` 比较同一合成音型在硬剪接和短交叉淡化下的效果，后段的高音标记保持同一时点。两段均为 Knowhow 用合成振荡音独立制作的 16,000 Hz 单声道 16 位 PCM WAV，随题按项目许可证分发。
 
 `arts-g11-shared-melody.wav` 也采用上述 PCM 格式。两遍保持相同的低声部与共同句点，第二遍只在高声部的空隙加入短经过音。音型由 Knowhow 独立编写与合成，随题按项目许可证分发。
+
+`arts-g11-local-note-timing.wav` 采用同一 PCM 格式。两遍维持相同敲击间隔、音高和总时长，第二遍的第三个高音延后 165 毫秒，其他音的时间相同。音型由 Knowhow 独立编写与合成，随题按项目许可证分发。
