@@ -875,6 +875,59 @@ mod tests {
     }
 
     #[test]
+    fn shanghai_required_senior_arts_has_diagnostics_for_every_lesson() {
+        let graph = Catalog::embedded().unwrap();
+        let edition = "沪教版高中艺术";
+        for (volume, chapters) in [
+            (
+                "必修1 艺术与生活",
+                "艺术起源、艺术语言、艺术形式、文艺复兴、延安文艺、当代颂歌、四季抒情、民族节庆、国际庆典、设计之光、匠心独运、艺术改造",
+            ),
+            (
+                "必修2 艺术与文化（上册）",
+                "笔墨线条、婉转流动、曲径通幽、龙飞凤舞、吉祥如意、天地人和、多彩律动、时空纵横、随心而动、情感共鸣、生活镜像、理想情操",
+            ),
+            (
+                "必修2 艺术与文化（下册）",
+                "丝路风采、文化形象、文博之旅、山水灵韵、山吟泽唱、仁山智水、技以载艺、艺本情性、传承创新、纪实还原、现实之光、技术未来",
+            ),
+            (
+                "必修3 艺术与科学",
+                "艺术家的科学兴趣、科学家的艺术情怀、传统工艺的科学与艺术、绘画的媒材与表达、中国动画电影与科技进步、艺术创作与数字化时代、艺术形式的科学比例、视觉艺术的认知心理、艺术中的数理化、混沌与秩序之美、建筑科学之道法自然、科幻艺术之人文思考",
+            ),
+        ] {
+            let filter = Filter {
+                subject: Some("艺术".into()),
+                band: Some("高中".into()),
+                edition: Some(edition.into()),
+                volume: Some(volume.into()),
+                ..Filter::default()
+            };
+            let mut diagnosed = BTreeSet::new();
+            for topic in graph.search(&filter) {
+                let questions = graph.questions_for(&topic.id);
+                if [false, true].into_iter().all(|transfer| {
+                    questions.iter().any(|id| {
+                        let question = &graph.questions[id];
+                        !question.preview && question.transfer == transfer
+                    })
+                }) {
+                    diagnosed.extend(topic.editions.iter().filter_map(|placement| {
+                        if placement.name == edition && placement.volume == volume {
+                            placement.chapter.as_deref()
+                        } else {
+                            None
+                        }
+                    }));
+                }
+            }
+            for chapter in chapters.split('、') {
+                assert!(diagnosed.contains(chapter), "{volume} {chapter}");
+            }
+        }
+    }
+
+    #[test]
     fn grade_and_edition_filters_are_independent() {
         let graph = Catalog::embedded().unwrap();
         let found = graph.search(&Filter {
