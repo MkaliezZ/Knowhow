@@ -1,0 +1,51 @@
+# 物理课标与题证
+
+[逐条题号](physics.json) · [现场实验记录](../practice/physics-experiments.md)
+
+## 初中五个主题
+
+初中115项均回指教育部《义务教育物理课程标准日常修订版（2022年版2025年修订）》的印刷原页。PDF共67页，印刷第1页对应文件第4页。五个主题含18个二级主题、89条编号内容要求。 [修订版原书](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf) · [教育信息机构发布页](https://shjyxxzx.tianyuyun.com/index.php?r=space/org/content/view&sid=83b0fc096649400b87cdf4a44ae65da4&id=4417458&cid=552112)
+
+声、电、力、热等实验同时登记诊断题与课堂记录。教师查看真实操作时，以当次装置、原始读数、控制条件及改进理由为据。
+
+| 主题 | 二级主题 | 编号范围 | 修订版印刷原页 |
+| --- | --- | --- | --- |
+| 物质 | 物质的形态和变化 | 1.1.1–1.1.4 | [印刷第9页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=12) |
+| 物质 | 物质的属性 | 1.2.1–1.2.4 | [印刷第10页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=13) |
+| 物质 | 物质的结构和物质世界的尺度 | 1.3.1–1.3.4 | [印刷第10–11页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=13) |
+| 运动和相互作用 | 多种多样的运动形式 | 2.1.1–2.1.3 | [印刷第14页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=17) |
+| 运动和相互作用 | 机械运动和力 | 2.2.1–2.2.9 | [印刷第15–16页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=18) |
+| 运动和相互作用 | 声和光 | 2.3.1–2.3.6 | [印刷第16–17页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=19) |
+| 运动和相互作用 | 电和磁 | 2.4.1–2.4.6 | [印刷第18页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=21) |
+| 能量 | 能量、能量的转化和转移 | 3.1.1–3.1.3 | [印刷第22页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=25) |
+| 能量 | 机械能 | 3.2.1–3.2.4 | [印刷第22–23页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=25) |
+| 能量 | 内能 | 3.3.1–3.3.3 | [印刷第23页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=26) |
+| 能量 | 电磁能 | 3.4.1–3.4.7 | [印刷第24页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=27) |
+| 能量 | 能量守恒 | 3.5.1–3.5.3 | [印刷第24–25页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=27) |
+| 能量 | 能源与可持续发展 | 3.6.1–3.6.3 | [印刷第25页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=28) |
+| 实验探究 | 测量类学生必做实验 | 4.1.1–4.1.9 | [印刷第28–29页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=31) |
+| 实验探究 | 探究类学生必做实验 | 4.2.1–4.2.12 | [印刷第29–30页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=32) |
+| 跨学科实践 | 物理学与日常生活 | 5.1.1–5.1.3 | [印刷第34页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=37) |
+| 跨学科实践 | 物理学与工程实践 | 5.2.1–5.2.3 | [印刷第35页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=38) |
+| 跨学科实践 | 物理学与社会发展 | 5.3.1–5.3.3 | [印刷第35–36页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=38) |
+
+原书在同一页分列4.2.10感应电流、4.2.11串并联电路电流与电压、4.2.12电流与电压和电阻的关系。 [印刷第30页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=33)
+
+## 高中九个课程模块
+
+高中采用《普通高中物理课程标准日常修订版（2017年版2025年修订）》。印刷页与PDF文件页相差三页。学生用书按实际正文定位，物理、信息技术等跨学科用书以及国外拓展资料均保留原名。 [学校公开印行本](https://www.scmlzx.net/uploadfile/2025/1110/（8）普通高中物理课程标准日常修订版（2017年版2025年修订）.pdf) · [分节阅读](https://www.enjoyphysics.cn/Article3616)
+
+| 课程 | 内容要求 | 课标印刷页 |
+| --- | ---: | --- |
+| 必修1–3 | 42 | 10–20 |
+| 选择性必修1–3 | 45 | 23–33 |
+| 普通选修1–3 | 51 | 35–41 |
+| 学生必做实验 | 必修12项、选择性必修9项 | 41–42 |
+
+普通选修部分采用实际能核对的对应正文，材料来源可见知识点的教材条目。例如中国古代宇宙图景对应高中语文学生用书的科学论著，北斗覆盖范围变迁对应粤教版物理必修第一册，黑洞及宇宙膨胀还提供有章、节、页的天文学拓展读物。
+
+## 学业要求和学业质量
+
+初中另登记 18 项可用具体题目核对的学业要求，高中另登记 12 项模块学业要求及质量水平描述。各条列出对应知识点和可独立作答的题号。实际装置、原始记录、研究报告等交教师按操作与作品核验。
+
+初中五个主题各有4项学业要求。18项配有诊断题，实验探究第4项和跨学科实践第4项分别用实验态度、实际参与及作品记录评价。课程目标的内涵与要求见[印刷第4–6页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=7)，学业质量四段见[印刷第39–40页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=42)。

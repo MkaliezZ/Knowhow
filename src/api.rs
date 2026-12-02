@@ -2,7 +2,7 @@ use crate::catalog::{AnswerKey, Catalog, Filter};
 use crate::diagnosis::{Session, Submission, VisibleQuestion};
 use anyhow::Result;
 use axum::extract::{Path, Query, State};
-use axum::http::{StatusCode, Uri};
+use axum::http::{HeaderMap, StatusCode, Uri, header};
 use axum::response::{Html, IntoResponse, Response};
 use axum::routing::{get, post};
 use axum::{Json, Router};
@@ -85,6 +85,7 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                 )
             }),
         )
+        .route("/audio/{name}", get(question_audio))
         .route("/api/coverage", get(coverage))
         .route("/api/facets", get(facets))
         .route(
@@ -107,6 +108,39 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             db: Mutex::new(db),
             share_qr,
         })))
+}
+
+async fn question_audio(Path(name): Path<String>, headers: HeaderMap) -> Api<Response> {
+    let bytes = crate::audio::wav(&name).ok_or_else(ApiError::missing)?;
+    let common = [
+        (header::CONTENT_TYPE, "audio/wav"),
+        (header::ACCEPT_RANGES, "bytes"),
+    ];
+    let single_range = headers
+        .get(header::RANGE)
+        .and_then(|value| value.to_str().ok())
+        .and_then(|value| value.strip_prefix("bytes="))
+        .filter(|value| !value.contains(','));
+    let Some(spec) = single_range else {
+        return Ok((common, bytes).into_response());
+    };
+    match crate::audio::byte_range(spec, bytes.len()) {
+        Some(range) => {
+            let content_range = format!("bytes {}-{}/{}", range.start, range.end - 1, bytes.len());
+            Ok((
+                StatusCode::PARTIAL_CONTENT,
+                common,
+                [(header::CONTENT_RANGE, content_range)],
+                &bytes[range],
+            )
+                .into_response())
+        }
+        None => Ok((
+            StatusCode::RANGE_NOT_SATISFIABLE,
+            [(header::CONTENT_RANGE, format!("bytes */{}", bytes.len()))],
+        )
+            .into_response()),
+    }
 }
 
 fn share_qr(url: &str) -> Result<Value> {
@@ -193,7 +227,11 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
                 AnswerKey::Choice { options, correct } => options[*correct].clone(),
                 AnswerKey::Number { value, unit, .. } => format!("{value}{unit}"),
             };
-            json!({"prompt": q.prompt, "solution": solution, "feedback": q.feedback, "figure": q.figure})
+            let mut sample = json!({"prompt": q.prompt, "solution": solution, "feedback": q.feedback, "figure": q.figure});
+            if let Some(name) = &q.audio {
+                sample["audio"] = json!(name);
+            }
+            sample
         })
         .collect();
     Ok(Json(

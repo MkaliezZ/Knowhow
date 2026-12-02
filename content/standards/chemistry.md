@@ -1,0 +1,61 @@
+# 化学课程标准、教材和诊断题
+
+九年级与普通高中现有 410 个知识点、1,617 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md)
+
+## 九年级
+
+义务教育修订版原书有83个PDF文件页，文件页比印刷页大3。五个主题的内容和学业要求、课程目标、整门学业质量、学生必做实验及可选跨学科实践分别登记。实验在若干主题再次出现时保留交叉位置，同一项只登记一次。 [修订版原书](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506aa3f5dc/1766131370_2595_20436.pdf) · [学校课程目录](https://fxzx.qpedu.cn/jhzx/kcjs/kcbz/511628.htm)
+
+| 登记内容 | 项数 |
+| --- | ---: |
+| 内容要求 | 27 |
+| 内容要求·基本实验技能 | 9 |
+| 学生必做实验 | 8 |
+| 可选跨学科实践 | 10 |
+| 五主题学业要求 | 25 |
+| 课程目标 | 4 |
+| 学业质量描述 | 4 |
+
+两册人教版九年级用书分别按册内页码核对。上册印刷页加7、下册加5得到对应PDF文件页。
+
+- 九年级上册。[国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
+- 九年级下册。[国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=tchMaterial)
+
+## 普通高中
+
+高中修订版原书108个PDF文件页，文件页比印刷页大3。已逐项核对 220 个条目，其中 219 项有书面题证。发展中的化学科学系列第4项学业要求关注学生的兴趣和志向，记入自主选题与后续学习观察。 [修订版原书](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf) · [学校发布页](https://www.scmlzx.net/news/202511/497838942620618752.html)
+
+| 课标部分 | 条目数 |
+| --- | ---: |
+| 学科核心素养内涵 | 5 |
+| 课程目标要求 | 5 |
+| 必修 | 64 |
+| 选择性必修1 化学反应原理 | 33 |
+| 选择性必修2 物质结构与性质 | 26 |
+| 选择性必修3 有机化学基础 | 29 |
+| 选修系列1 实验化学 | 9 |
+| 选修系列2 化学与社会 | 6 |
+| 选修系列3 发展中的化学科学 | 7 |
+| 学业质量水平 | 16 |
+| 附录核心素养水平 | 20 |
+
+18项学生必做实验已包含在所属课程的条目数内。高中选修的三个系列列出内容建议。学校组织的具体活动、学生选题和报告可按各自实际项目留存。
+
+## 教材版次与拓展材料
+
+现行人教版五册学生用书分别使用实际正文及国家平台书目。选择性必修2的印刷页加3可定位PDF，其余四册加5。
+
+- 普通高中教科书·化学必修 第一册。[国家平台书目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5cd19072-e40d-4a73-8580-7b7ada5d4005&catalogType=tchMaterial&subCatalog=tchMaterial)
+- 普通高中教科书·化学必修 第二册。[国家平台书目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07f7d663-a867-4eb6-ad39-03b55dbd4a65&catalogType=tchMaterial&subCatalog=tchMaterial)
+- 普通高中教科书·化学选择性必修1 化学反应原理。[国家平台书目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3502fe81-b23e-4f68-aa3d-7921e7932ec9&catalogType=tchMaterial&subCatalog=tchMaterial)
+- 普通高中教科书·化学选择性必修2 物质结构与性质。[国家平台书目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b82cefe7-d631-4bde-baf9-352ca033cba4&catalogType=tchMaterial&subCatalog=tchMaterial)
+- 普通高中教科书·化学选择性必修3 有机化学基础。[国家平台书目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c561d8ee-7c06-4cb1-9a4d-e34036f02d53&catalogType=tchMaterial&subCatalog=tchMaterial)
+
+普通选修还设置了旧课标教材的相关书页，包括《化学与生活》《化学与技术》和《实验化学》。材料按真实书名、版次和页码列出。涉及原始研究或工业计量的专题另列论文、大学开放教材及机构资料，学生可从题目对应知识点打开原文。
+
+| 年级 | 知识点 | 诊断题 | 可追溯到本版课标的题 | 专题练习 |
+| ---: | ---: | ---: | ---: | ---: |
+| 9 | 115 | 445 | 439 | 6 |
+| 10 | 104 | 410 | 408 | 2 |
+| 11 | 102 | 406 | 389 | 17 |
+| 12 | 89 | 356 | 351 | 5 |

@@ -104,8 +104,48 @@ pub struct Question {
     pub preview: bool,
     #[serde(default)]
     pub figure: Option<Figure>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub audio: Option<String>,
     #[serde(flatten)]
     pub key: AnswerKey,
+}
+
+impl Question {
+    fn validate_content(&self) -> Result<()> {
+        let id = &self.id;
+        ensure!(
+            self.figure.as_ref().is_none_or(Figure::valid),
+            "invalid figure for {id}"
+        );
+        if let Some(name) = &self.audio {
+            ensure!(
+                crate::audio::wav(name).is_some(),
+                "unknown audio {name} for {id}"
+            );
+        }
+        ensure!(!self.feedback.trim().is_empty(), "missing rationale {id}");
+        match &self.key {
+            AnswerKey::Choice { options, correct } => {
+                let names: BTreeSet<_> = options.iter().map(|v| normalize_answer(v)).collect();
+                ensure!(
+                    options.len() >= 2
+                        && names.len() == options.len()
+                        && !names.contains("")
+                        && *correct < options.len(),
+                    "invalid choice key {id}"
+                );
+            }
+            AnswerKey::Number {
+                value, tolerance, ..
+            } => {
+                ensure!(
+                    value.is_finite() && tolerance.is_finite() && *tolerance >= 0.0,
+                    "invalid numeric key {id}"
+                );
+            }
+        }
+        Ok(())
+    }
 }
 
 #[derive(Clone, Deserialize, Serialize)]
@@ -213,6 +253,8 @@ pub struct Catalog {
     pub sources: BTreeMap<String, Source>,
     pub topics: BTreeMap<String, Topic>,
     pub questions: BTreeMap<String, Question>,
+    // Previous published versions, oldest first. Their index is persisted in pending sessions.
+    question_history: BTreeMap<String, Vec<Question>>,
     pub links: Vec<Link>,
     pub order: Vec<String>,
     incoming: BTreeMap<String, Vec<usize>>,
@@ -310,7 +352,26 @@ impl Catalog {
             content.links.extend(shard.links);
             content.questions.extend(shard.questions);
         }
-        Self::build(content)
+        let mut graph = Self::build(content)?;
+        let history: BTreeMap<String, Vec<Question>> =
+            serde_json::from_str(include_str!("../content/question-history.json"))
+                .context("historical question revisions")?;
+        for (id, revisions) in &history {
+            let active = graph
+                .questions
+                .get(id)
+                .with_context(|| format!("unknown historical question {id}"))?;
+            ensure!(!revisions.is_empty(), "empty history for {id}");
+            for q in revisions {
+                ensure!(
+                    q.id == *id && q.topic == active.topic && !q.prompt.trim().is_empty(),
+                    "invalid archived question {id}"
+                );
+                q.validate_content()?;
+            }
+        }
+        graph.question_history = history;
+        Ok(graph)
     }
 
     pub fn build(content: Content) -> Result<Self> {
@@ -319,6 +380,7 @@ impl Catalog {
             links: content.links,
             topics: BTreeMap::new(),
             questions: BTreeMap::new(),
+            question_history: BTreeMap::new(),
             order: Vec::new(),
             incoming: BTreeMap::new(),
             outgoing: BTreeMap::new(),
@@ -434,34 +496,7 @@ impl Catalog {
                 templates.insert((question.topic.clone(), pattern)),
                 "question only changes numeric values {id}"
             );
-            ensure!(
-                question.figure.as_ref().is_none_or(Figure::valid),
-                "invalid figure for {id}"
-            );
-            ensure!(
-                !question.feedback.trim().is_empty(),
-                "missing rationale {id}"
-            );
-            match &question.key {
-                AnswerKey::Choice { options, correct } => {
-                    let names: BTreeSet<_> = options.iter().map(|v| normalize_answer(v)).collect();
-                    ensure!(
-                        options.len() >= 2
-                            && names.len() == options.len()
-                            && !names.contains("")
-                            && *correct < options.len(),
-                        "invalid choice key {id}"
-                    );
-                }
-                AnswerKey::Number {
-                    value, tolerance, ..
-                } => {
-                    ensure!(
-                        value.is_finite() && tolerance.is_finite() && *tolerance >= 0.0,
-                        "invalid numeric key {id}"
-                    );
-                }
-            }
+            question.validate_content()?;
             graph
                 .by_topic
                 .entry(question.topic.clone())
@@ -562,6 +597,19 @@ impl Catalog {
         self.prerequisites(id)
             .filter(|link| link.strength == Strength::Required)
             .map(|link| link.prerequisite.as_str())
+    }
+
+    pub fn current_revision(&self, id: &str) -> usize {
+        self.question_history.get(id).map_or(0, Vec::len)
+    }
+
+    pub fn question_at_revision(&self, id: &str, revision: usize) -> Option<&Question> {
+        let archived = self.question_history.get(id).map_or(&[][..], Vec::as_slice);
+        if revision == archived.len() {
+            self.questions.get(id)
+        } else {
+            archived.get(revision)
+        }
     }
 
     pub fn questions_for(&self, id: &str) -> &[String] {

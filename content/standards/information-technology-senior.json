@@ -2,30 +2,39 @@
   "moe-senior-information-technology-2025": [
     {
       "section": "必修模块 1 数据与计算 · 内容要求 1.1 · 印刷第12页",
-      "outcome": "依给定字段说明解码记录，从汇总数据中发现可检验的联系，再判断其能否支持其他地点或群体的实际决策。",
+      "outcome": "依给定字段说明解码记录，从汇总数据中发现可检验的联系，再判断其能否支持其他地点或群体的实际决策。按采样率、量化位数和声道数核算原始音频数据量。",
       "topics": [
         "it.senior-decode-binary-fields-with-a-shared-format",
-        "it.senior-validate-a-pattern-before-using-it-as-knowledge"
+        "it.senior-validate-a-pattern-before-using-it-as-knowledge",
+        "it.senior-size-uncompressed-audio-from-sample-frames-and-bit-depth"
       ],
       "questions": [
         "it.senior-decode-binary-fields-with-a-shared-format.q1",
         "it.senior-decode-binary-fields-with-a-shared-format.q2",
         "it.senior-validate-a-pattern-before-using-it-as-knowledge.q1",
-        "it.senior-validate-a-pattern-before-using-it-as-knowledge.q2"
+        "it.senior-validate-a-pattern-before-using-it-as-knowledge.q2",
+        "it.senior-size-uncompressed-audio-from-sample-frames-and-bit-depth.q1",
+        "it.senior-size-uncompressed-audio-from-sample-frames-and-bit-depth.q2"
       ]
     },
     {
       "section": "必修模块 1 数据与计算 · 内容要求 1.2 · 印刷第12页",
-      "outcome": "为调查问题约定采样范围和统计口径，追溯图表中的分母与缺测，依据报告暴露的问题改进下一轮实施方案。",
+      "outcome": "为调查问题约定采样范围和统计口径，追溯图表中的分母与缺测，依据报告暴露的问题改进下一轮实施方案。按分析目标选择图中的字段与记录。按事务计算共同出现的比例并筛去不可能频繁的组合。",
       "topics": [
         "it.senior-audit-the-denominator-and-coverage-of-a-data-report",
-        "it.senior-validate-a-pattern-before-using-it-as-knowledge"
+        "it.senior-validate-a-pattern-before-using-it-as-knowledge",
+        "it.senior-bind-data-fields-and-records-to-visual-marks",
+        "it.senior-count-transaction-support-and-prune-infrequent-extensions"
       ],
       "questions": [
         "it.senior-audit-the-denominator-and-coverage-of-a-data-report.q1",
         "it.senior-audit-the-denominator-and-coverage-of-a-data-report.q2",
         "it.senior-validate-a-pattern-before-using-it-as-knowledge.q1",
-        "it.senior-validate-a-pattern-before-using-it-as-knowledge.q2"
+        "it.senior-validate-a-pattern-before-using-it-as-knowledge.q2",
+        "it.senior-bind-data-fields-and-records-to-visual-marks.q1",
+        "it.senior-bind-data-fields-and-records-to-visual-marks.q2",
+        "it.senior-count-transaction-support-and-prune-infrequent-extensions.q1",
+        "it.senior-count-transaction-support-and-prune-infrequent-extensions.q2"
       ]
     },
     {
@@ -52,16 +61,22 @@
     },
     {
       "section": "必修模块 1 数据与计算 · 内容要求 1.5 · 印刷第12页",
-      "outcome": "从规则预先推导验证样例，检查程序或生成工具辅助设计的算法，并依据工作量与例外情况说明适用条件及误用风险。",
+      "outcome": "从规则预先推导验证样例，检查程序或生成工具辅助设计的算法，并依据工作量与例外情况说明适用条件及误用风险。沿循环核对有效记录的筛选、累计量和计数。在辗转相除中保留旧除数并识别停止时的公因数。",
       "topics": [
         "it.senior-validate-an-algorithm-against-independent-expected-results",
-        "it.senior-translate-and-check-a-bounded-algorithm"
+        "it.senior-translate-and-check-a-bounded-algorithm",
+        "it.senior-implement-a-filtered-accumulator-from-a-data-rule",
+        "it.senior-carry-divisor-and-remainder-through-euclidean-steps"
       ],
       "questions": [
         "it.senior-validate-an-algorithm-against-independent-expected-results.q1",
         "it.senior-validate-an-algorithm-against-independent-expected-results.q2",
         "it.senior-translate-and-check-a-bounded-algorithm.q1",
-        "it.senior-translate-and-check-a-bounded-algorithm.q2"
+        "it.senior-translate-and-check-a-bounded-algorithm.q2",
+        "it.senior-implement-a-filtered-accumulator-from-a-data-rule.q1",
+        "it.senior-implement-a-filtered-accumulator-from-a-data-rule.q2",
+        "it.senior-carry-divisor-and-remainder-through-euclidean-steps.q1",
+        "it.senior-carry-divisor-and-remainder-through-euclidean-steps.q2"
       ]
     },
     {
@@ -135,16 +150,19 @@
     },
     {
       "section": "必修模块 2 信息系统与社会 · 内容要求 2.5 · 印刷第15页",
-      "outcome": "搭建能完成整体任务的小型系统，比对运行前后完整业务结果，说明原型带来的好处及在异常或断网时的限制。",
+      "outcome": "搭建能完成整体任务的小型系统，比对运行前后完整业务结果，说明原型带来的好处及在异常或断网时的限制。沿不同入口检验公共服务能否办到同一结果。",
       "topics": [
         "it.senior-accept-a-small-information-system-against-real-task-criteria",
-        "it.senior-derive-system-output-from-validated-business-events"
+        "it.senior-derive-system-output-from-validated-business-events",
+        "it.senior-test-public-service-access-across-entry-channels"
       ],
       "questions": [
         "it.senior-accept-a-small-information-system-against-real-task-criteria.q1",
         "it.senior-accept-a-small-information-system-against-real-task-criteria.q2",
         "it.senior-derive-system-output-from-validated-business-events.q1",
-        "it.senior-derive-system-output-from-validated-business-events.q2"
+        "it.senior-derive-system-output-from-validated-business-events.q2",
+        "it.senior-test-public-service-access-across-entry-channels.q1",
+        "it.senior-test-public-service-access-across-entry-channels.q2"
       ]
     },
     {
@@ -174,13 +192,16 @@
     },
     {
       "section": "必修模块 2 信息系统与社会 · 内容要求 2.8 · 印刷第15页",
-      "outcome": "识别系统中不当访问、误改或丢失的具体影响，选择与风险相符的保护方式，并用获准的样例核验防护和恢复结果。",
+      "outcome": "识别系统中不当访问、误改或丢失的具体影响，选择与风险相符的保护方式，并用获准的样例核验防护和恢复结果。从文件验签结果判断签发来源和文件完整性。",
       "topics": [
-        "it.senior-match-system-protections-to-specific-loss-scenarios"
+        "it.senior-match-system-protections-to-specific-loss-scenarios",
+        "it.senior-interpret-what-a-verified-file-signature-establishes"
       ],
       "questions": [
         "it.senior-match-system-protections-to-specific-loss-scenarios.q1",
-        "it.senior-match-system-protections-to-specific-loss-scenarios.q2"
+        "it.senior-match-system-protections-to-specific-loss-scenarios.q2",
+        "it.senior-interpret-what-a-verified-file-signature-establishes.q1",
+        "it.senior-interpret-what-a-verified-file-signature-establishes.q2"
       ]
     },
     {
@@ -221,27 +242,33 @@
     },
     {
       "section": "选择性必修模块 1 数据与数据结构 · 内容要求 1.4 · 印刷第18页",
-      "outcome": "围绕同一项查找、访问或插入任务比较数组与链表，结合是否已知位置及是否有空位，说明存储选择的实际代价。",
+      "outcome": "围绕同一项查找、访问或插入任务比较数组与链表，结合是否已知位置及是否有空位，说明存储选择的实际代价。重接单链表时保留原后继并检查删除目标。",
       "topics": [
-        "it.senior-compare-array-and-linked-list-access-and-insertion-costs"
+        "it.senior-compare-array-and-linked-list-access-and-insertion-costs",
+        "it.senior-preserve-the-successor-when-relinking-a-singly-linked-list"
       ],
       "questions": [
         "it.senior-compare-array-and-linked-list-access-and-insertion-costs.q1",
-        "it.senior-compare-array-and-linked-list-access-and-insertion-costs.q2"
+        "it.senior-compare-array-and-linked-list-access-and-insertion-costs.q2",
+        "it.senior-preserve-the-successor-when-relinking-a-singly-linked-list.q1",
+        "it.senior-preserve-the-successor-when-relinking-a-singly-linked-list.q2"
       ]
     },
     {
       "section": "选择性必修模块 1 数据与数据结构 · 内容要求 1.5 · 印刷第18页",
-      "outcome": "根据数据是有序文本、待办事务还是最近操作，选择字符串、队列或栈，并用操作次序和边界样例核实结果。",
+      "outcome": "根据数据是有序文本、待办事务还是最近操作，选择字符串、队列或栈，并用操作次序和边界样例核实结果。在保留一格的循环队列中回绕、判空和判满。",
       "topics": [
         "it.senior-match-and-edit-substrings-at-character-boundaries",
-        "it.senior-trace-queue-and-stack-orders-in-one-workflow"
+        "it.senior-trace-queue-and-stack-orders-in-one-workflow",
+        "it.senior-wrap-a-ring-queue-and-distinguish-its-full-and-empty-states"
       ],
       "questions": [
         "it.senior-match-and-edit-substrings-at-character-boundaries.q1",
         "it.senior-match-and-edit-substrings-at-character-boundaries.q2",
         "it.senior-trace-queue-and-stack-orders-in-one-workflow.q1",
-        "it.senior-trace-queue-and-stack-orders-in-one-workflow.q2"
+        "it.senior-trace-queue-and-stack-orders-in-one-workflow.q2",
+        "it.senior-wrap-a-ring-queue-and-distinguish-its-full-and-empty-states.q1",
+        "it.senior-wrap-a-ring-queue-and-distinguish-its-full-and-empty-states.q2"
       ]
     },
     {
@@ -257,27 +284,33 @@
     },
     {
       "section": "选择性必修模块 1 数据与数据结构 · 内容要求 1.7 · 印刷第18页",
-      "outcome": "实现有序段归并与有序数据查找，追踪排序中的迭代和查找中的迭代或递归，说明更换底层结构怎样改变定位和更新代价。",
+      "outcome": "实现有序段归并与有序数据查找，追踪排序中的迭代和查找中的迭代或递归，说明更换底层结构怎样改变定位和更新代价。跟踪插入排序的有序前缀及重复键顺序。",
       "topics": [
         "it.senior-trace-a-stable-merge-of-two-ordered-runs",
-        "it.senior-shrink-an-ordered-search-interval-in-recursion-or-iteration"
+        "it.senior-shrink-an-ordered-search-interval-in-recursion-or-iteration",
+        "it.senior-implement-insertion-sort-with-a-sorted-prefix"
       ],
       "questions": [
         "it.senior-trace-a-stable-merge-of-two-ordered-runs.q1",
         "it.senior-trace-a-stable-merge-of-two-ordered-runs.q2",
         "it.senior-shrink-an-ordered-search-interval-in-recursion-or-iteration.q1",
-        "it.senior-shrink-an-ordered-search-interval-in-recursion-or-iteration.q2"
+        "it.senior-shrink-an-ordered-search-interval-in-recursion-or-iteration.q2",
+        "it.senior-implement-insertion-sort-with-a-sorted-prefix.q1",
+        "it.senior-implement-insertion-sort-with-a-sorted-prefix.q2"
       ]
     },
     {
       "section": "选择性必修模块 2 网络基础 · 内容要求 2.1 · 印刷第20页",
-      "outcome": "按时间整理网络演进中的实例，比较结构与类型，并用一种通信或移动服务说明网络改变了怎样的社会活动。",
+      "outcome": "按时间整理网络演进中的实例，比较结构与类型，并用一种通信或移动服务说明网络改变了怎样的社会活动。按地理范围判定网络类型。",
       "topics": [
-        "it.senior-relate-network-evolution-to-which-systems-can-communicate"
+        "it.senior-relate-network-evolution-to-which-systems-can-communicate",
+        "it.senior-classify-network-scope-independently-of-access-or-medium"
       ],
       "questions": [
         "it.senior-relate-network-evolution-to-which-systems-can-communicate.q1",
-        "it.senior-relate-network-evolution-to-which-systems-can-communicate.q2"
+        "it.senior-relate-network-evolution-to-which-systems-can-communicate.q2",
+        "it.senior-classify-network-scope-independently-of-access-or-medium.q1",
+        "it.senior-classify-network-scope-independently-of-access-or-medium.q2"
       ]
     },
     {
@@ -296,24 +329,33 @@
     },
     {
       "section": "选择性必修模块 2 网络基础 · 内容要求 2.3 · 印刷第20页",
-      "outcome": "跟踪一份数据从终端送往另一网络的过程，指认网卡、交换机、路由器及 TCP/IP 协议分别承担的工作。",
+      "outcome": "跟踪一份数据从终端送往另一网络的过程，指认网卡、交换机、路由器及 TCP/IP 协议分别承担的工作。用已知端口记录解释本地帧的交付方向。依据编号核对分组是否收齐并按序还原。",
       "topics": [
-        "it.senior-distinguish-local-frame-delivery-from-routed-ip-delivery"
+        "it.senior-distinguish-local-frame-delivery-from-routed-ip-delivery",
+        "it.senior-trace-a-known-local-destination-through-a-switch-port-table",
+        "it.senior-reassemble-numbered-payloads-with-gaps-and-duplicates"
       ],
       "questions": [
         "it.senior-distinguish-local-frame-delivery-from-routed-ip-delivery.q1",
-        "it.senior-distinguish-local-frame-delivery-from-routed-ip-delivery.q2"
+        "it.senior-distinguish-local-frame-delivery-from-routed-ip-delivery.q2",
+        "it.senior-trace-a-known-local-destination-through-a-switch-port-table.q1",
+        "it.senior-trace-a-known-local-destination-through-a-switch-port-table.q2",
+        "it.senior-reassemble-numbered-payloads-with-gaps-and-duplicates.q1",
+        "it.senior-reassemble-numbered-payloads-with-gaps-and-duplicates.q2"
       ]
     },
     {
       "section": "选择性必修模块 2 网络基础 · 内容要求 2.4 · 印刷第20页",
-      "outcome": "说明网络操作系统管理的资源，在自己的设备或获授权的课堂设备上查看连接状态与配置，用观察结果判断常见故障所在环节。",
+      "outcome": "说明网络操作系统管理的资源，在自己的设备或获授权的课堂设备上查看连接状态与配置，用观察结果判断常见故障所在环节。将终端地址、掩码和网关与地址规划逐项对照。",
       "topics": [
-        "it.senior-separate-host-configuration-from-shared-service-state"
+        "it.senior-separate-host-configuration-from-shared-service-state",
+        "it.senior-check-a-classroom-host-address-mask-and-gateway-against-its-plan"
       ],
       "questions": [
         "it.senior-separate-host-configuration-from-shared-service-state.q1",
-        "it.senior-separate-host-configuration-from-shared-service-state.q2"
+        "it.senior-separate-host-configuration-from-shared-service-state.q2",
+        "it.senior-check-a-classroom-host-address-mask-and-gateway-against-its-plan.q1",
+        "it.senior-check-a-classroom-host-address-mask-and-gateway-against-its-plan.q2"
       ]
     },
     {
@@ -329,13 +371,19 @@
     },
     {
       "section": "选择性必修模块 2 网络基础 · 内容要求 2.6 · 印刷第20页",
-      "outcome": "对照通信加密、网络层保护、终端加密与防火墙的保护范围，在授权教具上配置防护并检查个人信息的可见范围。",
+      "outcome": "对照通信加密、网络层保护、终端加密与防火墙的保护范围，在授权教具上配置防护并检查个人信息的可见范围。通过允许与限制两种对照核验规则，分别追踪设备和导出副本的加密范围。",
       "topics": [
-        "it.senior-match-network-security-controls-to-scope-and-data-state"
+        "it.senior-match-network-security-controls-to-scope-and-data-state",
+        "it.senior-verify-a-classroom-firewall-rule-against-an-allowed-service",
+        "it.senior-separate-at-rest-device-encryption-from-a-shared-file-copy"
       ],
       "questions": [
         "it.senior-match-network-security-controls-to-scope-and-data-state.q1",
-        "it.senior-match-network-security-controls-to-scope-and-data-state.q2"
+        "it.senior-match-network-security-controls-to-scope-and-data-state.q2",
+        "it.senior-verify-a-classroom-firewall-rule-against-an-allowed-service.q1",
+        "it.senior-verify-a-classroom-firewall-rule-against-an-allowed-service.q2",
+        "it.senior-separate-at-rest-device-encryption-from-a-shared-file-copy.q1",
+        "it.senior-separate-at-rest-device-encryption-from-a-shared-file-copy.q2"
       ]
     },
     {
@@ -384,71 +432,89 @@
     },
     {
       "section": "选择性必修模块 3 数据管理与分析 · 内容要求 3.3 · 印刷第23页",
-      "outcome": "从多个获准来源收集和分类样本，辨认噪声及可能成因，并解释表格、带标记记录和自由文本为何需要不同的管理办法。",
+      "outcome": "从多个获准来源收集和分类样本，辨认噪声及可能成因，并解释表格、带标记记录和自由文本为何需要不同的管理办法。根据事件或定时快照的记录方式判断数据能回答的问题。",
       "topics": [
         "it.senior-choose-parsers-for-structured-semistructured-and-freeform-data",
-        "it.senior-retain-source-evidence-when-investigating-noisy-data"
+        "it.senior-retain-source-evidence-when-investigating-noisy-data",
+        "it.senior-match-event-capture-and-periodic-sampling-to-data-needs"
       ],
       "questions": [
         "it.senior-choose-parsers-for-structured-semistructured-and-freeform-data.q1",
         "it.senior-choose-parsers-for-structured-semistructured-and-freeform-data.q2",
         "it.senior-retain-source-evidence-when-investigating-noisy-data.q1",
-        "it.senior-retain-source-evidence-when-investigating-noisy-data.q2"
+        "it.senior-retain-source-evidence-when-investigating-noisy-data.q2",
+        "it.senior-match-event-capture-and-periodic-sampling-to-data-needs.q1",
+        "it.senior-match-event-capture-and-periodic-sampling-to-data-needs.q2"
       ]
     },
     {
       "section": "选择性必修模块 3 数据管理与分析 · 内容要求 3.4 · 印刷第23页",
-      "outcome": "把一项简单业务中的对象和联系转换为表、字段和关键标识，检查关联后能否表达原来的关系。",
+      "outcome": "把一项简单业务中的对象和联系转换为表、字段和关键标识，检查关联后能否表达原来的关系。用修改属性和删除最后一条事件检验实体资料能否独立保存。",
       "topics": [
-        "it.senior-design-keys-for-a-many-to-many-relationship"
+        "it.senior-design-keys-for-a-many-to-many-relationship",
+        "it.senior-separate-independent-facts-to-prevent-update-and-deletion-anomalies"
       ],
       "questions": [
         "it.senior-design-keys-for-a-many-to-many-relationship.q1",
-        "it.senior-design-keys-for-a-many-to-many-relationship.q2"
+        "it.senior-design-keys-for-a-many-to-many-relationship.q2",
+        "it.senior-separate-independent-facts-to-prevent-update-and-deletion-anomalies.q1",
+        "it.senior-separate-independent-facts-to-prevent-update-and-deletion-anomalies.q2"
       ]
     },
     {
       "section": "选择性必修模块 3 数据管理与分析 · 内容要求 3.5 · 印刷第23页",
-      "outcome": "用数据库管理系统建立关系表，运行简短的 SQL 完成筛选、选列、排序或统计，并以原数据核对结果。",
+      "outcome": "用数据库管理系统建立关系表，运行简短的 SQL 完成筛选、选列、排序或统计，并以原数据核对结果。用重复主键与无效外键分别验证表的完整性约束。",
       "topics": [
-        "it.senior-verify-relational-queries-by-row-filter-and-group"
+        "it.senior-verify-relational-queries-by-row-filter-and-group",
+        "it.senior-check-created-relational-tables-by-enforced-key-constraints"
       ],
       "questions": [
         "it.senior-verify-relational-queries-by-row-filter-and-group.q1",
-        "it.senior-verify-relational-queries-by-row-filter-and-group.q2"
+        "it.senior-verify-relational-queries-by-row-filter-and-group.q2",
+        "it.senior-check-created-relational-tables-by-enforced-key-constraints.q1",
+        "it.senior-check-created-relational-tables-by-enforced-key-constraints.q2"
       ]
     },
     {
       "section": "选择性必修模块 3 数据管理与分析 · 内容要求 3.6 · 印刷第23页",
-      "outcome": "根据允许丢失的数据时段与恢复需要，选择实时或定时、全量或按变化保存的备份方式，用样例恢复结果核对方案。",
+      "outcome": "根据允许丢失的数据时段与恢复需要，选择实时或定时、全量或按变化保存的备份方式，用样例恢复结果核对方案。按实际时点和恢复耗时核算可承受的数据损失与停机时间。",
       "topics": [
-        "it.senior-choose-backup-chains-for-a-stated-recovery-point"
+        "it.senior-choose-backup-chains-for-a-stated-recovery-point",
+        "it.senior-check-backup-frequency-against-loss-and-recovery-limits"
       ],
       "questions": [
         "it.senior-choose-backup-chains-for-a-stated-recovery-point.q1",
-        "it.senior-choose-backup-chains-for-a-stated-recovery-point.q2"
+        "it.senior-choose-backup-chains-for-a-stated-recovery-point.q2",
+        "it.senior-check-backup-frequency-against-loss-and-recovery-limits.q1",
+        "it.senior-check-backup-frequency-against-loss-and-recovery-limits.q2"
       ]
     },
     {
       "section": "选择性必修模块 3 数据管理与分析 · 内容要求 3.7 · 印刷第23页",
-      "outcome": "针对待解决的问题选择分类、回归或聚类等方法，使用工具分析并呈现结果，说明从图表可以得出哪些结论。",
+      "outcome": "针对待解决的问题选择分类、回归或聚类等方法，使用工具分析并呈现结果，说明从图表可以得出哪些结论。核对汇总图保留的差异，并用原始数据复查。",
       "topics": [
-        "it.senior-match-analysis-targets-to-methods-and-validation"
+        "it.senior-match-analysis-targets-to-methods-and-validation",
+        "it.senior-check-what-a-visual-summary-preserves-about-an-analysis"
       ],
       "questions": [
         "it.senior-match-analysis-targets-to-methods-and-validation.q1",
-        "it.senior-match-analysis-targets-to-methods-and-validation.q2"
+        "it.senior-match-analysis-targets-to-methods-and-validation.q2",
+        "it.senior-check-what-a-visual-summary-preserves-about-an-analysis.q1",
+        "it.senior-check-what-a-visual-summary-preserves-about-an-analysis.q2"
       ]
     },
     {
       "section": "选择性必修模块 3 数据管理与分析 · 内容要求 3.8 · 印刷第23页",
-      "outcome": "用可追溯的新工具资料说明分析技术怎样帮助发现模式，在实际决策情境分别比较分层结果和按相同构成汇总的结果，再确定线索是否值得推广。",
+      "outcome": "用可追溯的新工具资料说明分析技术怎样帮助发现模式，在实际决策情境分别比较分层结果和按相同构成汇总的结果，再确定线索是否值得推广。按相似度和实际可用评分计算未体验项目的推荐顺序。",
       "topics": [
-        "it.senior-validate-a-discovered-association-before-using-it-for-decisions"
+        "it.senior-validate-a-discovered-association-before-using-it-for-decisions",
+        "it.senior-rank-unseen-items-by-weighted-neighbour-ratings"
       ],
       "questions": [
         "it.senior-validate-a-discovered-association-before-using-it-for-decisions.q1",
-        "it.senior-validate-a-discovered-association-before-using-it-for-decisions.q2"
+        "it.senior-validate-a-discovered-association-before-using-it-for-decisions.q2",
+        "it.senior-rank-unseen-items-by-weighted-neighbour-ratings.q1",
+        "it.senior-rank-unseen-items-by-weighted-neighbour-ratings.q2"
       ]
     },
     {
@@ -497,13 +563,16 @@
     },
     {
       "section": "选择性必修模块 4 人工智能初步 · 内容要求 4.5 · 印刷第26页",
-      "outcome": "借助开源框架搭建一个简单的智能应用模块，为任务选运行环境、调整参数和交互方式，再检查输出能否使用。",
+      "outcome": "借助开源框架搭建一个简单的智能应用模块，为任务选运行环境、调整参数和交互方式，再检查输出能否使用。用固定样图核对训练预处理与应用端的类别解码。",
       "topics": [
-        "it.senior-verify-an-open-framework-module-from-input-to-human-handoff"
+        "it.senior-verify-an-open-framework-module-from-input-to-human-handoff",
+        "it.senior-keep-image-preprocessing-and-label-order-consistent-at-inference"
       ],
       "questions": [
         "it.senior-verify-an-open-framework-module-from-input-to-human-handoff.q1",
-        "it.senior-verify-an-open-framework-module-from-input-to-human-handoff.q2"
+        "it.senior-verify-an-open-framework-module-from-input-to-human-handoff.q2",
+        "it.senior-keep-image-preprocessing-and-label-order-consistent-at-inference.q1",
+        "it.senior-keep-image-preprocessing-and-label-order-consistent-at-inference.q2"
       ]
     },
     {
@@ -552,13 +621,16 @@
     },
     {
       "section": "选择性必修模块 5 三维设计与创意 · 内容要求 5.3 · 印刷第27页",
-      "outcome": "拆解样例的关键造型操作，在复建的基础上完成可辨识的独立改动，并用模型的不同视图验证效果。",
+      "outcome": "拆解样例的关键造型操作，在复建的基础上完成可辨识的独立改动，并用模型的不同视图验证效果。从两种视图确定拉伸截面或旋转轴并检验孔位。",
       "topics": [
-        "it.senior-rebuild-a-3d-feature-from-constructive-operations"
+        "it.senior-rebuild-a-3d-feature-from-constructive-operations",
+        "it.senior-choose-extrusion-or-revolution-from-the-required-solid"
       ],
       "questions": [
         "it.senior-rebuild-a-3d-feature-from-constructive-operations.q1",
-        "it.senior-rebuild-a-3d-feature-from-constructive-operations.q2"
+        "it.senior-rebuild-a-3d-feature-from-constructive-operations.q2",
+        "it.senior-choose-extrusion-or-revolution-from-the-required-solid.q1",
+        "it.senior-choose-extrusion-or-revolution-from-the-required-solid.q2"
       ]
     },
     {
@@ -588,13 +660,19 @@
     },
     {
       "section": "选择性必修模块 5 三维设计与创意 · 内容要求 5.6 · 印刷第28页",
-      "outcome": "按受众要观察、交流或再编辑的任务选择发布物，验证打开后的模型、材质和可操作内容符合自己的表达意图。",
+      "outcome": "按受众要观察、交流或再编辑的任务选择发布物，验证打开后的模型、材质和可操作内容符合自己的表达意图。按目标设备核对工作范围、模型和切片层数。通过分解步骤展示配合面，并还原核对装配位置。",
       "topics": [
-        "it.senior-choose-a-3d-publication-form-for-the-recipients-task"
+        "it.senior-choose-a-3d-publication-form-for-the-recipients-task",
+        "it.senior-distinguish-mesh-geometry-from-a-printer-slice-plan",
+        "it.senior-use-an-exploded-view-to-explain-assembly-without-changing-part-geometry"
       ],
       "questions": [
         "it.senior-choose-a-3d-publication-form-for-the-recipients-task.q1",
-        "it.senior-choose-a-3d-publication-form-for-the-recipients-task.q2"
+        "it.senior-choose-a-3d-publication-form-for-the-recipients-task.q2",
+        "it.senior-distinguish-mesh-geometry-from-a-printer-slice-plan.q1",
+        "it.senior-distinguish-mesh-geometry-from-a-printer-slice-plan.q2",
+        "it.senior-use-an-exploded-view-to-explain-assembly-without-changing-part-geometry.q1",
+        "it.senior-use-an-exploded-view-to-explain-assembly-without-changing-part-geometry.q2"
       ]
     },
     {
@@ -665,13 +743,16 @@
     },
     {
       "section": "选择性必修模块 6 开源硬件项目设计 · 内容要求 6.6 · 印刷第30页",
-      "outcome": "利用设计工具或程序实现各功能模块，使同一模块在普通输入、边界值及先前状态不同的情形下均符合方案。",
+      "outcome": "利用设计工具或程序实现各功能模块，使同一模块在普通输入、边界值及先前状态不同的情形下均符合方案。将启动设置与循环中的采样、状态更新分开验证。",
       "topics": [
-        "it.senior-implement-a-stateful-output-module-with-separate-thresholds"
+        "it.senior-implement-a-stateful-output-module-with-separate-thresholds",
+        "it.senior-separate-device-startup-from-repeated-sampling"
       ],
       "questions": [
         "it.senior-implement-a-stateful-output-module-with-separate-thresholds.q1",
-        "it.senior-implement-a-stateful-output-module-with-separate-thresholds.q2"
+        "it.senior-implement-a-stateful-output-module-with-separate-thresholds.q2",
+        "it.senior-separate-device-startup-from-repeated-sampling.q1",
+        "it.senior-separate-device-startup-from-repeated-sampling.q2"
       ]
     },
     {
@@ -748,12 +829,13 @@
     },
     {
       "section": "选修模块 1 算法初步 · 内容要求 1.5 · 印刷第33页",
-      "outcome": "根据问题结构在贪心、分治、动态规划或回溯中选择办法，用程序解决并用样例说明该办法如何作出选择或合并结果。",
+      "outcome": "根据问题结构在贪心、分治、动态规划或回溯中选择办法，用程序解决并用样例说明该办法如何作出选择或合并结果。核验快速排序的一趟划分和递归区间。",
       "topics": [
         "it.senior-check-a-greedy-choice-against-an-optimum",
         "it.senior-combine-divide-and-conquer-subproblems",
         "it.senior-form-dp-states-and-reuse-subresults",
-        "it.senior-restore-backtracking-state-after-a-branch"
+        "it.senior-restore-backtracking-state-after-a-branch",
+        "it.senior-partition-around-a-pivot-and-exclude-it-from-quicksort-recursion"
       ],
       "questions": [
         "it.senior-check-a-greedy-choice-against-an-optimum.q1",
@@ -763,7 +845,9 @@
         "it.senior-form-dp-states-and-reuse-subresults.q1",
         "it.senior-form-dp-states-and-reuse-subresults.q2",
         "it.senior-restore-backtracking-state-after-a-branch.q1",
-        "it.senior-restore-backtracking-state-after-a-branch.q2"
+        "it.senior-restore-backtracking-state-after-a-branch.q2",
+        "it.senior-partition-around-a-pivot-and-exclude-it-from-quicksort-recursion.q1",
+        "it.senior-partition-around-a-pivot-and-exclude-it-from-quicksort-recursion.q2"
       ]
     },
     {
@@ -829,13 +913,16 @@
     },
     {
       "section": "选修模块 2 移动应用设计 · 内容要求 2.4 · 印刷第35页",
-      "outcome": "解释常见移动传感器所测的量与取样方式，在原型中把传感输入和另一种输入接到同一任务并检验行为。",
+      "outcome": "解释常见移动传感器所测的量与取样方式，在原型中把传感输入和另一种输入接到同一任务并检验行为。按定位有效标记和经纬字段生成地图点。",
       "topics": [
-        "it.senior-normalize-sensor-and-manual-input-for-one-mobile-action"
+        "it.senior-normalize-sensor-and-manual-input-for-one-mobile-action",
+        "it.senior-admit-a-valid-mobile-location-fix-before-mapping-its-axes"
       ],
       "questions": [
         "it.senior-normalize-sensor-and-manual-input-for-one-mobile-action.q1",
-        "it.senior-normalize-sensor-and-manual-input-for-one-mobile-action.q2"
+        "it.senior-normalize-sensor-and-manual-input-for-one-mobile-action.q2",
+        "it.senior-admit-a-valid-mobile-location-fix-before-mapping-its-axes.q1",
+        "it.senior-admit-a-valid-mobile-location-fix-before-mapping-its-axes.q2"
       ]
     },
     {
@@ -851,24 +938,33 @@
     },
     {
       "section": "选修模块 2 移动应用设计 · 内容要求 2.6 · 印刷第35页",
-      "outcome": "调用适当的本地存储接口写入并读取样例，以应用重启后的核对证明记录能按预定方式保存与取回。",
+      "outcome": "调用适当的本地存储接口写入并读取样例，以应用重启后的核对证明记录能按预定方式保存与取回。删除本地清单项目后保持配对并在重开时复核。",
       "topics": [
-        "it.senior-round-trip-mobile-records-through-a-local-storage-api"
+        "it.senior-round-trip-mobile-records-through-a-local-storage-api",
+        "it.senior-edit-and-restore-paired-collections-in-mobile-storage"
       ],
       "questions": [
         "it.senior-round-trip-mobile-records-through-a-local-storage-api.q1",
-        "it.senior-round-trip-mobile-records-through-a-local-storage-api.q2"
+        "it.senior-round-trip-mobile-records-through-a-local-storage-api.q2",
+        "it.senior-edit-and-restore-paired-collections-in-mobile-storage.q1",
+        "it.senior-edit-and-restore-paired-collections-in-mobile-storage.q2"
       ]
     },
     {
       "section": "选修模块 2 移动应用设计 · 内容要求 2.7 · 印刷第35页",
-      "outcome": "分析移动端一次发送和接收的完整记录，在受控测试服务中实现数据往返，用标识、回执与远端状态核对结果。",
+      "outcome": "分析移动端一次发送和接收的完整记录，在受控测试服务中实现数据往返，用标识、回执与远端状态核对结果。按对象和字段路径读取移动服务返回的数据；按查询对象与请求次序处理迟到的移动端读回结果。",
       "topics": [
-        "it.senior-distinguish-a-mobile-request-from-a-confirmed-network-save"
+        "it.senior-distinguish-a-mobile-request-from-a-confirmed-network-save",
+        "it.senior-read-the-requested-field-from-a-mobile-service-response",
+        "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection"
       ],
       "questions": [
         "it.senior-distinguish-a-mobile-request-from-a-confirmed-network-save.q1",
-        "it.senior-distinguish-a-mobile-request-from-a-confirmed-network-save.q2"
+        "it.senior-distinguish-a-mobile-request-from-a-confirmed-network-save.q2",
+        "it.senior-read-the-requested-field-from-a-mobile-service-response.q1",
+        "it.senior-read-the-requested-field-from-a-mobile-service-response.q2",
+        "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.q1",
+        "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.q2"
       ]
     },
     {

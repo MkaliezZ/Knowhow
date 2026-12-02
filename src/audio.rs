@@ -1,0 +1,62 @@
+macro_rules! bundled_wavs {
+    ($name:expr, $($file:literal),+ $(,)?) => {
+        match $name {
+            $($file => Some(include_bytes!(concat!("../content/audio/", $file)).as_slice()),)+
+            _ => None,
+        }
+    };
+}
+
+pub fn wav(name: &str) -> Option<&'static [u8]> {
+    bundled_wavs!(
+        name,
+        "english-reservation-01.wav",
+        "english-reservation-02.wav",
+        "chinese-instruction-01.wav",
+        "chinese-instruction-02.wav",
+        "chinese-instruction-03.wav",
+        "chinese-instruction-04.wav",
+        "chinese-story-01.wav",
+        "chinese-story-02.wav",
+        "chinese-story-03.wav",
+        "chinese-story-04.wav",
+    )
+}
+
+pub fn byte_range(spec: &str, len: usize) -> Option<std::ops::Range<usize>> {
+    let (first, last) = spec.split_once('-')?;
+    let number = |s: &str| {
+        if !s.bytes().all(|b| b.is_ascii_digit()) {
+            return None;
+        }
+        s.parse::<usize>().ok()
+    };
+    let (start, end) = if first.is_empty() {
+        (len.saturating_sub(number(last)?), len)
+    } else {
+        let end = if last.is_empty() {
+            len
+        } else {
+            number(last)?.saturating_add(1).min(len)
+        };
+        (number(first)?, end)
+    };
+    (start < end).then_some(start..end)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::byte_range;
+
+    #[test]
+    fn audio_byte_ranges_cover_probes_seeks_and_unsatisfiable_requests() {
+        assert_eq!(byte_range("0-1", 80), Some(0..2));
+        assert_eq!(byte_range("75-", 80), Some(75..80));
+        assert_eq!(byte_range("75-120", 80), Some(75..80));
+        assert_eq!(byte_range("-5", 80), Some(75..80));
+        assert_eq!(byte_range("-100", 80), Some(0..80));
+        for spec in ["80-", "9-2", "-0", "-", "+2-5"] {
+            assert_eq!(byte_range(spec, 80), None);
+        }
+    }
+}

@@ -1,0 +1,11 @@
+# English reservation listening clips
+
+`english-reservation-01.wav` and `english-reservation-02.wav` are original synthetic recordings of scripts written for Knowhow. The scripts and recordings are distributed under Knowhow’s MIT license.
+
+Both clips were rendered locally with Piper 1.8.0 using Bryce Beattie’s US English **LJSpeech (medium)** voice. Beattie released this voice model into the public domain. Keith Ito’s public-domain LJ Speech dataset supplied its training recordings. The distributed files contain newly synthesized speech. [Voice author and license](https://brycebeattie.com/files/tts/) · [LJ Speech dataset](https://keithito.com/LJ-Speech-Dataset/) · [Piper model card](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering engine and model are local production tools. [Piper](https://github.com/OHF-Voice/piper1-gpl) · [GNU FAQ on program output](https://www.gnu.org/licenses/gpl-faq.html#GPLOutput)
+
+## 普通话听指令与听故事
+
+八段脚本取自 Knowhow 原创诊断题，在本地用 Kokoro v1.0 的普通话音色 zf_xiaoxiao 合成。录音为单声道、24,000 Hz、16 位 PCM WAV。题目保留原编号，原文随作答反馈显示。模型和音色属于制作工具。 [Kokoro 模型卡](https://huggingface.co/hexgrad/Kokoro-82M) · [音色说明](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)

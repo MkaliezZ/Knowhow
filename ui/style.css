@@ -109,6 +109,7 @@ summary { cursor: pointer; padding: 9px 0; font-weight: 650; }
 .diagram canvas { position: absolute; top: 0; left: 0; pointer-events: none; }
 #quiz, #profile { max-width: 920px; }
 .question { font-size: 1.15rem; margin: 14px 0; }
+#quiz audio, #detail audio { max-width: 100%; }
 .question-figure { margin: 14px 0; }
 .question-figure canvas { display: block; max-width: 100%; height: auto; background: #f3f8f7; border: 1px solid var(--border); border-radius: 8px; }
 .question-figure figcaption { color: var(--quiet); margin-top: 6px; font-size: .88rem; }

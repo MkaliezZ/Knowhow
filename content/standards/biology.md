@@ -1,0 +1,82 @@
+# 初高中生物学
+
+544个知识点配有2,172道诊断题。其中初中242个点、964道题，高中302个点、1,208道题。按年级、教材、册次、单元或课次可筛出相应题目。
+
+## 课标与诊断题
+
+初中181项包括9个大概念、25个重要概念、88条编号内容、11个可选实践项目、39项主题学业要求、5项目标和4种学业质量情境。569道不同的题目直接对照这些要求。 [义务教育生物学课程标准修订本](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/69450681f4040/1766131329_9994_29441.pdf)
+
+高中210项包括145个带原书编号的内容条目、23项模块学业要求、5项目标、3级学业质量、12项核心素养水平描述，以及22个地方和学校可选模块。482道不同的题目直接对照这些要求。 [普通高中生物学课程标准修订本](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf)
+
+每项均登记同学段的基础题、迁移题、原书印刷页与 PDF 页码。高中五个必修与选择性必修模块共有161个编号内容。另有16个编号内容及1项模块学业要求保留在下表，供教学安排和现场考核查阅。 [逐项题号](biology.json) · [课堂观察](../practice/biology-inquiry.md)
+
+| 模块 | 留作专业实践或另行考核的原编号 | 印刷页 |
+| --- | --- | --- |
+| 选择性必修3 生物技术与工程 | 3.1 | [第28页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=31) |
+| 选择性必修3 生物技术与工程 | 3.1.1 | [第28页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=31) |
+| 选择性必修3 生物技术与工程 | 3.1.2 | [第28页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=31) |
+| 选择性必修3 生物技术与工程 | 3.1.3 | [第28页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=31) |
+| 选择性必修3 生物技术与工程 | 3.1.4 | [第28页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=31) |
+| 选择性必修3 生物技术与工程 | 3.1.5 | [第28页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=31) |
+| 选择性必修3 生物技术与工程 | 4.2.1 | [第29页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=32) |
+| 选择性必修3 生物技术与工程 | 4.2.3 | [第29页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=32) |
+| 选择性必修3 生物技术与工程 | 4.2.4 | [第29页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=32) |
+| 选择性必修3 生物技术与工程 | 4.3 | [第29页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=32) |
+| 选择性必修3 生物技术与工程 | 4.3.2 | [第29页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=32) |
+| 选择性必修3 生物技术与工程 | 5.1.2 | [第29页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=32) |
+| 选择性必修3 生物技术与工程 | 5.1.3 | [第29页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=32) |
+| 选择性必修3 生物技术与工程 | 5.2 | [第29页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=32) |
+| 选择性必修3 生物技术与工程 | 5.2.1 | [第29页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=32) |
+| 选择性必修3 生物技术与工程 | 5.2.2 | [第30页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=33) |
+| 选择性必修3 生物技术与工程 | 学业要求2 | [第31页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=34) |
+
+## 教材和专题资料
+
+初中人教版按七上、七下、八上、八下登记，另列核实到正文的其他版别。高中按必修两册、选择性必修三册检索。教材原页给出印刷页码；需借助案例完成判断的题目另列机构资料或配套读本。
+
+| 高中和初中人教版学生用书 | 国家平台书目 |
+| --- | --- |
+| （根据2022年版课程标准修订）义务教育教科书·生物学七年级上册 | [国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc) |
+| （根据2022年版课程标准修订）义务教育教科书·生物学七年级下册 | [国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=75de4cf4-9cd3-4e70-8844-cb40ad7c318e&catalogType=tchMaterial&subCatalog=dzjc) |
+| （根据2022年版课程标准修订）义务教育教科书·生物学八年级上册 | [国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5a29010d-b2f0-4bf0-9e05-e311168cd929&catalogType=tchMaterial&subCatalog=dzjc) |
+| （根据2022年版课程标准修订）义务教育教科书·生物学八年级下册 | [国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84&catalogType=tchMaterial&subCatalog=dzjc) |
+| 普通高中教科书·生物学必修1 分子与细胞 | [国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9d522562-b529-446c-9b5b-084812beee6e&catalogType=tchMaterial&subCatalog=dzjc) |
+| 普通高中教科书·生物学必修2 遗传与进化 | [国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89f0368-11c8-4a21-a767-a9102c9ce872&catalogType=tchMaterial&subCatalog=dzjc) |
+| 普通高中教科书·生物学选择性必修1 稳态与调节 | [国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec6ab12c-0b06-43a5-bf62-ee90b619f607&catalogType=tchMaterial&subCatalog=dzjc) |
+| 普通高中教科书·生物学选择性必修2 生物与环境 | [国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc) |
+| 普通高中教科书·生物学选择性必修3 生物技术与工程 | [国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d12ff6b6-b6cd-444a-9749-4642aa350482&catalogType=tchMaterial&subCatalog=dzjc) |
+
+## 高中选修模块
+
+现实生活应用7个模块、职业规划前瞻8个、学业发展基础7个。每个模块各有一道基础题和一道迁移题，配一项可收集的学生作品。新设的选修知识点在题库中登记为十二年级，学校可按自己的开课学期组织教学。
+
+| 模块 | 学生需要作出的判断 | 教材或案例 |
+| --- | --- | --- |
+| 健康生活 | 两类日记的天数与记录时段 | [教材第78页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=87) · [国家健康与营养调查2017—2018年睡眠问卷](https://wwwn.cdc.gov/Nchs/Nhanes/Search/variablelist.aspx?Component=Questionnaire&Cycle=2017-2018) |
+| 急救措施 | 复述确认与各节点到达的时间 | [教材第53页](https://jks-ai.bdfz.net/pdf/5a29010d-b2f0-4bf0-9e05-e311168cd929#page=58) · [关于进一步推进学校应急救护工作的通知](https://www.moe.gov.cn/srcsite/A17/moe_943/moe_946/202105/t20210527_533884.html) |
+| 传染病与防控 | 目标人群、登记时间和计数口径 | [教材第48页](https://jks-ai.bdfz.net/pdf/5a29010d-b2f0-4bf0-9e05-e311168cd929#page=53) · [免疫覆盖率的行政统计方法](https://www.who.int/teams/immunization-vaccines-and-biologicals/immunization-analysis-and-insights/global-monitoring/immunization-coverage/administrative-method) |
+| 社会热点中的生物学问题 | 特定品种、性状与评价指标 | [教材第84页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=93) · [面向消费者的作物和食品读物](https://www.fda.gov/food/agricultural-biotechnology/gmo-crops-animal-food-and-beyond) |
+| 动物福利 | 设施投入与动物自身的行为 | [教材第97页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=106) · [动物福利导论](https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_aw_introduction.htm) |
+| 外来生物入侵与防控 | 样方面积、选择方式和调查努力 | [教材第94页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=103) |
+| 地方特色动植物研究 | 材料来源、园地与两地的排序 | [教材第74页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=83) |
+| 生物制药 | 组别、结局指标与共同随访点 | [教材第56页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=65) · [临床研究如何开展](https://www.nhlbi.nih.gov/research/clinical-trials/how-studies-work) |
+| 海洋生物学 | 食物来源及各条摄食路径 | [教材第51页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=60) · [水生食物网教学资料](https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs) |
+| 食品安全与检疫 | 原料、混批、分装和成品的对应 | [教材第89页](https://jks-ai.bdfz.net/pdf/75de4cf4-9cd3-4e70-8844-cb40ad7c318e#page=94) · [食品可追溯性与召回](https://www.fao.org/food-safety/food-control-systems/traceability---recalls/en) |
+| 职业病与防控 | 职工停留地点与实际工作时长 | [教材第8页](https://jks-ai.bdfz.net/pdf/5a29010d-b2f0-4bf0-9e05-e311168cd929#page=13) · [工作场所噪声暴露](https://www.cdc.gov/niosh/noise/prevent/understand.html) |
+| 园艺与景观生态学 | 连通通道两端与观测努力 | [教材第88页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=97) · [生态网络与廊道连通性保护指南](https://iucn.org/resources/publication/guidelines-conserving-connectivity-through-ecological-networks-and-corridors) |
+| 环境友好与经济作物 | 系统边界、外部输入与内部流转 | [教材第103页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=112) |
+| 生物资源开发与利用 | 存量、收获量与单位努力产量 | [教材第16页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=25) |
+| 本地受胁物种保护 | 保护目标、观察范围与持续更新 | [教材第94页](https://jks-ai.bdfz.net/pdf/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84#page=99) |
+| 细胞与分子生物学 | 基因存在、表达及细胞功能 | [教材第119页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=128) |
+| 生物信息学与人类基因组 | 资料授权与不同字段合并后的范围 | [教材第86页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=95) · [基因组学中的隐私](https://www.genome.gov/about-genomics/policy-issues/Privacy) |
+| 神经系统与疾病 | 任务目标、感觉输入与可观测表现 | [教材第38页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=47) |
+| 干细胞与应用 | 材料身份、持续时间与后代去向 | [教材第121页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=130) |
+| 植物组织培养 | 材料编号、器官形成与后续生长 | [教材第121页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=130) |
+| 生态安全 | 相对起点的偏离和恢复所需时间 | [教材第76页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=85) |
+| 校园动植物分类 | 观察记录、个体与物种名录 | [教材第130页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=139) · [物种出现记录说明](https://ipt.gbif.org/manual/en/ipt/latest/occurrence-data) |
+
+## 学科关系
+
+945条关系与生物知识点相连，其中668条在生物学科内，277条跨学科。建议年级不会让学生先学高年级内容再回到低年级。必要先修关系无环，所有生物知识点均有关联。
+
+例如，学生可以先在数学课学会按调查目标选择分母，再用两所学校的汇总表解释接种登记比例；也可以先阅读一份带日期的历史材料，再核查生物学史报道中证据形成的时间。

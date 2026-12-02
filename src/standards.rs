@@ -8,12 +8,30 @@ struct Requirement {
     section: String,
     outcome: String,
     questions: Vec<String>,
+    reference: Option<String>,
+    printed_pages: Option<Vec<u16>>,
+    stage: Option<u8>,
     topics: Option<BTreeSet<String>>,
     evidence_sources: Option<BTreeSet<String>>,
     evidence_subjects: Option<BTreeSet<String>>,
 }
 
 pub fn check(graph: &Catalog) -> Result<usize> {
+    let civics = check_subject(
+        graph,
+        "道德与法治",
+        include_str!("../content/standards/civics.json"),
+    )?;
+    let politics = check_subject(
+        graph,
+        "思想政治",
+        include_str!("../content/standards/politics.json"),
+    )?;
+    let biology = check_subject(
+        graph,
+        "生物",
+        include_str!("../content/standards/biology.json"),
+    )?;
     let history = check_subject(
         graph,
         "历史",
@@ -39,6 +57,16 @@ pub fn check(graph: &Catalog) -> Result<usize> {
         "科学",
         include_str!("../content/standards/science.json"),
     )?;
+    let physics = check_subject(
+        graph,
+        "物理",
+        include_str!("../content/standards/physics.json"),
+    )?;
+    let chemistry = check_subject(
+        graph,
+        "化学",
+        include_str!("../content/standards/chemistry.json"),
+    )?;
     let math = check_subject(
         graph,
         "数学",
@@ -54,11 +82,16 @@ pub fn check(graph: &Catalog) -> Result<usize> {
         "信息科技",
         include_str!("../content/standards/information-technology-senior.json"),
     )?;
-    Ok(history
+    Ok(politics
+        + civics
+        + biology
+        + history
         + geography
         + english
         + chinese
         + science
+        + physics
+        + chemistry
         + math
         + information_technology
         + senior_information_technology)
@@ -71,6 +104,18 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
     let mut count = 0;
     for (source, requirements) in standards {
         ensure!(graph.sources.contains_key(&source), "未知课标来源 {source}");
+        if subject == "道德与法治" {
+            ensure!(
+                source == "moe-civics-2025",
+                "未知的{subject}修订课标来源 {source}"
+            );
+        }
+        if subject == "思想政治" {
+            ensure!(
+                source == "moe-senior-politics-2025",
+                "未知的{subject}修订课标来源 {source}"
+            );
+        }
         ensure!(!requirements.is_empty(), "课标 {source} 没有已登记的要求");
         let mut sections = BTreeSet::new();
         for requirement in &requirements {
@@ -80,10 +125,31 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 "课标 {source} 缺少条款或学习要求"
             );
             ensure!(sections.insert(section), "课标 {source} 条款重复 {section}");
+            if matches!(subject, "历史" | "生物" | "道德与法治" | "思想政治") {
+                ensure!(
+                    requirement
+                        .reference
+                        .as_deref()
+                        .is_some_and(|url| url.starts_with("https://")),
+                    "{subject}条款 {section} 缺少课标来源链接"
+                );
+            }
             ensure!(
                 !requirement.questions.is_empty(),
                 "课标条款 {section} 缺少诊断题"
             );
+            if matches!(subject, "生物" | "道德与法治" | "思想政治") {
+                let anchored = requirement
+                    .reference
+                    .as_deref()
+                    .and_then(|url| url.rsplit_once("#page="))
+                    .is_some_and(|(_, leaf)| leaf.parse::<u16>().is_ok_and(|page| page > 0));
+                let pages = requirement.printed_pages.as_deref().unwrap_or_default();
+                ensure!(
+                    anchored && !pages.is_empty() && pages.iter().all(|p| *p > 0),
+                    "{subject}条款 {section} 缺少原书印刷页或 PDF 页码"
+                );
+            }
             let mut seen = BTreeSet::new();
             let mut evidence_topics = BTreeSet::new();
             let mut evidence_sources = BTreeSet::new();
@@ -100,10 +166,72 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 has_basic |= !question.transfer;
                 has_transfer |= question.transfer;
                 let topic = &graph.topics[&question.topic];
-                if source == "moe-senior-information-technology-2025" {
+                if source == "moe-civics-2025" {
+                    let matched = matches!(
+                        (requirement.stage, topic.band.as_str(), topic.grade),
+                        (Some(1), "小学", 1..=2)
+                            | (Some(2), "小学", 3..=4)
+                            | (Some(3), "小学", 5..=6)
+                            | (Some(4), "初中", 7..=9)
+                    );
+                    ensure!(
+                        matched,
+                        "道德与法治条款 {section} 的题目 {id} 需要同学段的题证"
+                    );
+                }
+                if source == "moe-science-2025" {
+                    let matches_stage = matches!(
+                        (
+                            section.split('·').next().unwrap_or("").trim(),
+                            topic.band.as_str(),
+                            topic.grade
+                        ),
+                        ("第一学段", "小学", 1..=2)
+                            | ("第二学段", "小学", 3..=4)
+                            | ("第三学段", "小学", 5..=6)
+                            | ("第四学段", "初中", 7..=9)
+                    );
+                    ensure!(
+                        topic.subject == "科学" && matches_stage,
+                        "科学条款 {section} 的题目 {id} 需要同学段的科学题证"
+                    );
+                }
+                if matches!(
+                    source.as_str(),
+                    "moe-senior-information-technology-2025"
+                        | "moe-senior-physics-2025"
+                        | "moe-senior-chemistry-2025"
+                        | "moe-senior-math-2025"
+                        | "moe-senior-geography-2025"
+                        | "moe-senior-history-2025"
+                        | "moe-senior-biology-2025"
+                        | "moe-senior-politics-2025"
+                ) {
                     ensure!(
                         topic.band == "高中" && (10..=12).contains(&topic.grade),
-                        "高中信息科技条款 {section} 的题目 {id} 需要高中题证"
+                        "高中{subject}条款 {section} 的题目 {id} 需要高中题证"
+                    );
+                }
+                if matches!(
+                    source.as_str(),
+                    "moe-physics-2025"
+                        | "moe-chemistry-2025"
+                        | "moe-junior-geography-2025"
+                        | "moe-junior-history-2025"
+                        | "moe-biology-2025"
+                ) {
+                    ensure!(
+                        topic.band == "初中" && (7..=9).contains(&topic.grade),
+                        "初中{subject}条款 {section} 的题目 {id} 需要初中{subject}题证"
+                    );
+                }
+                if subject == "数学" && source == "moe-math-2025" {
+                    ensure!(
+                        matches!(
+                            (topic.band.as_str(), topic.grade),
+                            ("小学", 1..=6) | ("初中", 7..=9)
+                        ),
+                        "义教数学条款 {section} 的题目 {id} 需要义教学段题证"
                     );
                 }
                 evidence_topics.insert(topic.id.as_str());
@@ -112,7 +240,23 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
             }
             if matches!(
                 (subject, source.as_str()),
-                ("数学", "moe-math-2022")
+                (
+                    "数学",
+                    "moe-math-2022" | "moe-math-2025" | "moe-senior-math-2025"
+                ) | ("物理", "moe-physics-2025" | "moe-senior-physics-2025")
+                    | ("科学", "moe-science-2025")
+                    | ("思想政治", "moe-senior-politics-2025")
+                    | ("道德与法治", "moe-civics-2025")
+                    | ("生物", "moe-biology-2025" | "moe-senior-biology-2025")
+                    | (
+                        "历史",
+                        "moe-junior-history-2025" | "moe-senior-history-2025"
+                    )
+                    | ("化学", "moe-chemistry-2025" | "moe-senior-chemistry-2025")
+                    | (
+                        "地理",
+                        "moe-junior-geography-2025" | "moe-senior-geography-2025"
+                    )
                     | (
                         "信息科技",
                         "moe-information-technology-2025"
@@ -127,9 +271,42 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                     requirement.topics.is_some(),
                     "课标条款 {section} 缺少知识点清单"
                 );
+                let permitted_sources = if subject == "科学" && !section.starts_with("第四学段")
+                {
+                    // Primary questions can originate in student books and named classroom resources.
+                    // The source declaration below must still match every cited question exactly.
+                    true
+                } else if source == "moe-civics-2025" {
+                    evidence_sources
+                        .iter()
+                        .all(|s| matches!(*s, "moe-civics-2022" | "moe-civics-2025"))
+                } else if source == "moe-senior-politics-2025" {
+                    evidence_sources.iter().all(|s| {
+                        matches!(
+                            *s,
+                            "moe-senior-standards" | "moe-senior-2020" | "moe-senior-politics-2025"
+                        )
+                    })
+                } else if subject == "数学" && source == "moe-math-2025" {
+                    evidence_sources
+                        .iter()
+                        .all(|s| matches!(*s, "moe-math-2022" | "moe-math-2025" | "primary-math"))
+                } else if subject == "历史" && source == "moe-junior-history-2025" {
+                    evidence_sources
+                        .iter()
+                        .all(|s| matches!(*s, "moe-junior-history-2025" | "junior-history"))
+                } else if subject == "数学" && source == "moe-senior-math-2025" {
+                    evidence_sources.iter().all(|s| {
+                        matches!(
+                            *s,
+                            "moe-senior-math-2025" | "moe-senior-standards" | "math-iupac-ph-2025"
+                        )
+                    })
+                } else {
+                    evidence_sources == BTreeSet::from([source.as_str()])
+                };
                 ensure!(
-                    evidence_subjects == BTreeSet::from([subject])
-                        && evidence_sources == BTreeSet::from([source.as_str()]),
+                    evidence_subjects == BTreeSet::from([subject]) && permitted_sources,
                     "课标条款 {section} 需要本版{subject}课标的诊断题"
                 );
             }
@@ -165,6 +342,166 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn history_checks_sources_stage_and_the_two_question_modes() {
+        let mut graph = Catalog::embedded().unwrap();
+        let source = "moe-junior-history-2025";
+        let id = "history.early-human-sites-map";
+        let mut mapping = serde_json::json!({source: [{
+            "section": "中国古代史", "outcome": "用遗址年代与地点比较先后。",
+            "topics": [id], "questions": ["history.early-human-sites-map.q1", "history.early-human-sites-map.q4"],
+            "reference": graph.sources[source].url
+        }]});
+        assert!(check_subject(&graph, "历史", &mapping.to_string()).is_ok());
+        graph.topics.get_mut(id).unwrap().grade = 10;
+        assert!(check_subject(&graph, "历史", &mapping.to_string()).is_err());
+        graph.topics.get_mut(id).unwrap().grade = 7;
+        let reference = mapping[source][0]
+            .as_object_mut()
+            .unwrap()
+            .remove("reference")
+            .unwrap();
+        assert!(check_subject(&graph, "历史", &mapping.to_string()).is_err());
+        mapping[source][0]["reference"] = reference;
+        mapping[source][0]["questions"] = serde_json::json!(["history.early-human-sites-map.q1"]);
+        assert!(check_subject(&graph, "历史", &mapping.to_string()).is_err());
+    }
+
+    #[test]
+    fn geography_checks_the_stage_and_transfer_evidence() {
+        let mut graph = Catalog::embedded().unwrap();
+        let topic = "geography.map-scale";
+        let pool: Vec<_> = graph
+            .questions
+            .values()
+            .filter(|q| q.topic == topic && !q.preview)
+            .collect();
+        let basic = pool.iter().find(|q| !q.transfer).unwrap().id.clone();
+        let transfer = pool.iter().find(|q| q.transfer).unwrap().id.clone();
+        let source = "moe-junior-geography-2025";
+        let mut mapping = serde_json::json!({source: [{
+            "section": "地图的阅读", "outcome": "在地图上确定距离。", "topics": [topic],
+            "questions": [basic, transfer]
+        }]});
+        assert!(check_subject(&graph, "地理", &mapping.to_string()).is_ok());
+        graph.topics.get_mut(topic).unwrap().grade = 10;
+        assert!(check_subject(&graph, "地理", &mapping.to_string()).is_err());
+        graph.topics.get_mut(topic).unwrap().grade = 7;
+        mapping[source][0]["questions"] = serde_json::json!([basic]);
+        assert!(check_subject(&graph, "地理", &mapping.to_string()).is_err());
+    }
+
+    #[test]
+    fn chemistry_lists_each_required_experiment_and_separates_elective_projects() {
+        let rows: BTreeMap<String, Vec<Requirement>> =
+            serde_json::from_str(include_str!("../content/standards/chemistry.json")).unwrap();
+        let junior = &rows["moe-chemistry-2025"];
+        for (prefix, count) in [
+            ("科学探究与化学实验 · 1.5 第", 8),
+            ("化学与社会·跨学科实践 · 5.5 第", 10),
+        ] {
+            for number in 1..=count {
+                let heading = format!("{prefix}{number}项 ");
+                assert_eq!(
+                    junior
+                        .iter()
+                        .filter(|r| r.section.starts_with(&heading))
+                        .count(),
+                    1,
+                    "{heading}"
+                );
+            }
+        }
+        let senior = &rows["moe-senior-chemistry-2025"];
+        for (prefix, count) in [
+            ("必修 ·", 9),
+            ("选择性必修1", 5),
+            ("选择性必修2", 1),
+            ("选择性必修3", 3),
+        ] {
+            assert_eq!(
+                senior
+                    .iter()
+                    .filter(
+                        |r| r.section.starts_with(prefix) && r.section.contains("学生必做实验 ·")
+                    )
+                    .count(),
+                count,
+                "{prefix}"
+            );
+        }
+        assert!(!senior.iter().any(|r| {
+            r.section
+                .starts_with("选修系列3 发展中的化学科学 · 系列学业要求4")
+        }));
+    }
+
+    #[test]
+    fn physics_retains_the_numbered_content_of_each_module() {
+        let mapping: BTreeMap<String, Vec<Requirement>> =
+            serde_json::from_str(include_str!("../content/standards/physics.json")).unwrap();
+        let junior = &mapping["moe-physics-2025"];
+        let senior = &mapping["moe-senior-physics-2025"];
+        let modules: &[(&str, &[&[usize]])] = &[
+            (
+                "初中",
+                &[
+                    &[4, 4, 4],
+                    &[3, 9, 6, 6],
+                    &[3, 4, 3, 7, 3, 3],
+                    &[9, 12],
+                    &[3, 3, 3],
+                ],
+            ),
+            ("必修", &[&[4, 4], &[4, 5, 3], &[6, 6, 6, 4]]),
+            ("选择性必修", &[&[3, 6, 4], &[3, 6, 4, 3], &[6, 3, 5, 2]]),
+            ("普通选修", &[&[6, 5, 5], &[5, 4, 4, 5], &[5, 5, 5, 2]]),
+        ];
+        for &(course, modules) in modules {
+            for (module, counts) in modules.iter().enumerate() {
+                let prefix = format!("{course}{} · ", module + 1);
+                let rows = if course == "初中" { junior } else { senior };
+                for (unit, count) in counts.iter().enumerate() {
+                    for item in 1..=*count {
+                        let code = format!("{}.{}.{item}", module + 1, unit + 1);
+                        let matches = rows.iter().filter(|row| {
+                            (course == "初中" || row.section.starts_with(&prefix))
+                                && row.section.split_whitespace().any(|word| word == code)
+                        });
+                        assert_eq!(matches.count(), 1, "{course} {code}");
+                    }
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn physics_requires_the_evidence_to_match_the_stage_and_include_transfer() {
+        let mut graph = Catalog::embedded().unwrap();
+        let source = "moe-physics-2025";
+        let topic = "physics.sound-vibration";
+        let mut mapping = serde_json::json!({
+            source: [{
+                "section": "声音的产生", "outcome": "从振动现象识别声源。",
+                "topics": [topic], "questions": ["physics.sound-vibration.q1"]
+            }]
+        });
+        assert!(check_subject(&graph, "物理", &mapping.to_string()).is_err());
+        let transfer = graph
+            .questions
+            .values()
+            .find(|q| q.topic == topic && q.transfer && !q.preview)
+            .unwrap();
+        mapping[source][0]["questions"] =
+            serde_json::json!(["physics.sound-vibration.q1", transfer.id]);
+        assert_eq!(
+            check_subject(&graph, "物理", &mapping.to_string()).unwrap(),
+            1
+        );
+        graph.topics.get_mut(topic).unwrap().grade = 12;
+        assert!(check_subject(&graph, "物理", &mapping.to_string()).is_err());
+    }
 
     #[test]
     fn second_stage_math_retains_the_numbered_requirements_and_named_activities() {
@@ -383,7 +720,34 @@ mod tests {
     }
 
     #[test]
-    fn reused_evidence_requires_an_exact_subject_declaration() {
+    fn revised_math_checks_the_stage_and_declared_sources_of_reused_questions() {
+        let mut graph = Catalog::embedded().unwrap();
+        let source = "moe-math-2025";
+        let topic = "math.place-value";
+        let mut mapping = serde_json::json!({
+            source: [{
+                "section": "第一学段 · 数与运算", "outcome": "解释十进位值。",
+                "topics": [topic], "questions": ["math.place-value.q1", "math.place-value.q2"],
+                "evidence_sources": ["moe-math-2022"]
+            }]
+        });
+        assert_eq!(
+            check_subject(&graph, "数学", &mapping.to_string()).unwrap(),
+            1
+        );
+        mapping[source][0]["evidence_sources"] = serde_json::json!(["moe-math-2025"]);
+        assert!(check_subject(&graph, "数学", &mapping.to_string()).is_err());
+        mapping[source][0]["evidence_sources"] = serde_json::json!(["moe-math-2022"]);
+        graph.topics.get_mut(topic).unwrap().grade = 10;
+        assert!(check_subject(&graph, "数学", &mapping.to_string()).is_err());
+        let topic = graph.topics.get_mut(topic).unwrap();
+        topic.grade = 1;
+        topic.subject = "科学".into();
+        assert!(check_subject(&graph, "数学", &mapping.to_string()).is_err());
+    }
+
+    #[test]
+    fn science_keeps_cross_subject_support_out_of_direct_evidence() {
         let graph = Catalog::embedded().unwrap();
         let mut mapping = serde_json::json!({
             "moe-science-2025": [{
@@ -398,9 +762,123 @@ mod tests {
         row["evidence_subjects"] = serde_json::json!(["物理", "科学"]);
         assert!(check_subject(&graph, "科学", &mapping.to_string()).is_err());
         mapping["moe-science-2025"][0]["evidence_subjects"] = serde_json::json!(["物理"]);
+        assert!(check_subject(&graph, "科学", &mapping.to_string()).is_err());
+    }
+
+    #[test]
+    fn science_checks_the_school_stage_and_both_question_modes() {
+        let graph = Catalog::embedded().unwrap();
+        let source = "moe-science-2025";
+        let topic = &graph.topics["science.air-clear-trace-movement"];
+        let questions: Vec<_> = graph
+            .questions
+            .values()
+            .filter(|q| q.topic == topic.id && !q.preview)
+            .collect();
+        let basic = &questions.iter().find(|q| !q.transfer).unwrap().id;
+        let application = &questions.iter().find(|q| q.transfer).unwrap().id;
+        let mut mapping = serde_json::json!({source: [{
+            "section": "第一学段 · 空气", "outcome": "从飘带移动辨认空气流动。",
+            "topics": [topic.id], "evidence_sources": [topic.source], "questions": [basic, application]
+        }]});
+        assert!(check_subject(&graph, "科学", &mapping.to_string()).is_ok());
+        mapping[source][0]["section"] = serde_json::json!("第二学段 · 空气");
+        assert!(check_subject(&graph, "科学", &mapping.to_string()).is_err());
+        mapping[source][0]["section"] = serde_json::json!("第一学段 · 空气");
+        mapping[source][0]["questions"] = serde_json::json!([basic]);
+        assert!(check_subject(&graph, "科学", &mapping.to_string()).is_err());
+    }
+
+    #[test]
+    fn biology_requires_same_stage_evidence_in_both_modes_and_a_source_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let topic = "biology.food-chain";
+        let source = "moe-biology-2025";
+        let questions: Vec<_> = graph
+            .questions
+            .values()
+            .filter(|q| q.topic == topic && !q.preview)
+            .collect();
+        let basic = questions.iter().find(|q| !q.transfer).unwrap().id.clone();
+        let applied = questions.iter().find(|q| q.transfer).unwrap().id.clone();
+        let mut mapping = serde_json::json!({source: [{
+            "section":"生态系统 · 食物链",
+            "outcome":"依摄食证据判断食物链各环节。",
+            "topics":[topic],
+            "questions":[basic,applied],
+            "printed_pages":[15],
+            "reference":format!("{}#page=18",graph.sources[source].url)
+        }]});
         assert_eq!(
-            check_subject(&graph, "科学", &mapping.to_string()).unwrap(),
+            check_subject(&graph, "生物", &mapping.to_string()).unwrap(),
             1
         );
+        mapping[source][0]["reference"] = serde_json::Value::Null;
+        assert!(check_subject(&graph, "生物", &mapping.to_string()).is_err());
+        mapping[source][0]["reference"] = serde_json::json!(graph.sources[source].url);
+        assert!(check_subject(&graph, "生物", &mapping.to_string()).is_err());
+        mapping[source][0]["reference"] =
+            serde_json::json!(format!("{}#page=18", graph.sources[source].url));
+        mapping[source][0]["questions"] = serde_json::json!([basic]);
+        assert!(check_subject(&graph, "生物", &mapping.to_string()).is_err());
+        mapping[source][0]["questions"] = serde_json::json!([basic, applied]);
+        graph.topics.get_mut(topic).unwrap().grade = 10;
+        assert!(check_subject(&graph, "生物", &mapping.to_string()).is_err());
+    }
+
+    #[test]
+    fn civics_checks_current_source_and_grade_evidence() {
+        let mut graph = Catalog::embedded().unwrap();
+        let source = "moe-civics-2025";
+        let topic = "civics.private-info";
+        let questions: Vec<_> = graph
+            .questions
+            .values()
+            .filter(|q| q.topic == topic && !q.preview)
+            .collect();
+        let basic = questions.iter().find(|q| !q.transfer).unwrap().id.clone();
+        let transfer = questions.iter().find(|q| q.transfer).unwrap().id.clone();
+        let mut row = serde_json::json!({source:[{
+            "section":"取证范围", "outcome":"区分事实与材料所支持的结论。", "topics":[topic],
+            "questions":[basic,transfer], "reference":"https://example.org/standard.pdf#page=5", "printed_pages":[2],
+            "stage":3,"evidence_sources":[graph.topics[topic].source]
+        }]});
+        assert_eq!(
+            check_subject(&graph, "道德与法治", &row.to_string()).unwrap(),
+            1
+        );
+        row[source][0]["questions"] = serde_json::json!([basic]);
+        assert!(check_subject(&graph, "道德与法治", &row.to_string()).is_err());
+        row[source][0]["questions"] = serde_json::json!([basic, transfer]);
+        graph.topics.get_mut(topic).unwrap().grade = 7;
+        assert!(check_subject(&graph, "道德与法治", &row.to_string()).is_err());
+    }
+
+    #[test]
+    fn politics_checks_current_source_and_grade_evidence() {
+        let mut graph = Catalog::embedded().unwrap();
+        let source = "moe-senior-politics-2025";
+        let topic = "politics.deductive-validity-truth";
+        let questions: Vec<_> = graph
+            .questions
+            .values()
+            .filter(|q| q.topic == topic && !q.preview)
+            .collect();
+        let basic = questions.iter().find(|q| !q.transfer).unwrap().id.clone();
+        let transfer = questions.iter().find(|q| q.transfer).unwrap().id.clone();
+        let mut row = serde_json::json!({source:[{
+            "section":"取证范围", "outcome":"区分事实与材料所支持的结论。", "topics":[topic],
+            "questions":[basic,transfer], "reference":"https://example.org/standard.pdf#page=5", "printed_pages":[2],
+            "stage":3,"evidence_sources":[graph.topics[topic].source]
+        }]});
+        assert_eq!(
+            check_subject(&graph, "思想政治", &row.to_string()).unwrap(),
+            1
+        );
+        row[source][0]["questions"] = serde_json::json!([basic]);
+        assert!(check_subject(&graph, "思想政治", &row.to_string()).is_err());
+        row[source][0]["questions"] = serde_json::json!([basic, transfer]);
+        graph.topics.get_mut(topic).unwrap().grade = 8;
+        assert!(check_subject(&graph, "思想政治", &row.to_string()).is_err());
     }
 }

@@ -166,6 +166,7 @@ async function select(id, updateHash = true) {
       answer.append(element('summary', '查看答案'), element('p', item.solution), element('p', item.feedback));
       example.append(element('p', item.prompt));
       if (item.figure) example.append(drawFigure(item.figure));
+      if (item.audio) example.append(audioPlayer(item.audio));
       example.append(answer);
     }
     detail.append(example);
@@ -332,6 +333,19 @@ function showStart(config = {}) {
       (Object.values(scope).join(' · ') || '当前库的全部学科'), 'meta'), actions);
 }
 
+function audioPlayer(name) {
+  const player = element('audio');
+  player.controls = true;
+  player.preload = 'metadata';
+  player.setAttribute('aria-label', '播放题目录音');
+  player.src = '/audio/' + encodeURIComponent(name);
+  const link = element('a', '打开题目录音');
+  link.href = player.src;
+  player.append(link);
+  player.addEventListener('error', () => player.replaceWith(link));
+  return player;
+}
+
 function drawFigure(figure) {
   const group = element('figure', undefined, 'question-figure');
   const canvas = element('canvas');
@@ -358,11 +372,12 @@ function drawFigure(figure) {
   return group;
 }
 
-function renderQuiz(correction) {
+function renderQuiz(correction, answeredAudio) {
   const quiz = byId('quiz');
   quiz.replaceChildren();
   if (correction) {
     quiz.append(element('p', `${correction.correct ? '答对了。' : '这题需要再练。'}${correction.feedback}`, 'feedback'));
+    if (answeredAudio) quiz.append(audioPlayer(answeredAudio));
     quiz.append(button(session.next ? '下一题' : '查看诊断报告', () => renderQuiz(), 'primary'));
     return;
   }
@@ -371,6 +386,7 @@ function renderQuiz(correction) {
   quiz.append(element('p', `已作答 ${session.report.answered} 题 / 上限 ${session.report.budget} 题`, 'meta'),
     element('h2', session.names[item.topic] || item.topic), element('p', item.prompt, 'question'));
   if (item.figure) quiz.append(drawFigure(item.figure));
+  if (item.audio) quiz.append(audioPlayer(item.audio));
   const form = element('form');
   const field = element('div');
   if (item.options) {
@@ -403,7 +419,7 @@ function renderQuiz(correction) {
           question: item.id, answer: new FormData(form).get('answer'), hint_used: hintUsed || hint.open,
         });
         session = result.session;
-        renderQuiz(result.correction);
+        renderQuiz(result.correction, item.audio);
       } finally { submit.disabled = false; }
     });
   });

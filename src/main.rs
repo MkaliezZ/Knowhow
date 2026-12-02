@@ -1,4 +1,5 @@
 mod api;
+mod audio;
 mod catalog;
 mod diagnosis;
 mod standards;

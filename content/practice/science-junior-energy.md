@@ -1,6 +1,6 @@
 # 初中综合科学：能量账和能源统计
 
-对应科学课标 2025 年修订版印刷第 47–48 页。配合[课标和题目对照](../standards/science.json)，用于观察学生能否测量、处理可比数据、解释误差并迁移到新情境。
+对应科学课标 2025 年修订版印刷第 44–45 页。配合[课标和题目对照](../standards/science.json)，用于观察学生能否测量、处理可比数据、解释误差并迁移到新情境。
 
 ## 机械装置的输入、输出和储能
 
@@ -19,3 +19,15 @@
 - [国际能源署《全球能源回顾 2025》](https://www.iea.org/reports/global-energy-review-2025/key-findings)：分别找 2024 年全球能源需求增幅与全球发电构成，注明为什么发电构成不能与中国一次能源消费构成直接相减。
 
 给学校做一项用能改善建议。对照原先与候选方案能否提供同样的照明、室温或教学服务，再查电量、用时、供给时段及环境影响。明确哪些数字来自公开统计，哪些来自本校观察，哪些仍需要测量。给同伴看表时，另一组应能从每项结论找回对应资料的年份、区域、指标和分母。
+
+[课标印刷第44页](https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119307794.webp) · [课标印刷第45页](https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119317341.webp)
+
+## 科学诊断题
+
+按题号可在[初中科学课标对照](../standards/science.json)查到所属知识点和条款。
+
+| 判断任务 | 基础题 | 迁移题 |
+| --- | --- | --- |
+| 区别功率和效率 | `science.distinguish-useful-power-from-efficiency-on-a-common-task.q1` | `science.distinguish-useful-power-from-efficiency-on-a-common-task.q2` |
+| 核对用电量 | `science.check-energy-meter-difference-against-device-runtime.q1` | `science.check-energy-meter-difference-against-device-runtime.q2` |
+| 比较同口径能源统计 | `science.read-energy-status-with-comparable-denominators.z-s4-energy-01` | `science.read-energy-status-with-comparable-denominators.z-s4-energy-02` |

@@ -29,3 +29,14 @@
 | 第34课　争当安全小卫士<br>[指南第143页起](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/144.jpg) · [课件首页（共12张）](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cdd84a8b-0cc3-47e2-85f1-1f19e5a9de06.t/zh-CN/1795599682079/transcode/image/1.jpg) · [活动第7张](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cdd84a8b-0cc3-47e2-85f1-1f19e5a9de06.t/zh-CN/1795599682079/transcode/image/7.jpg) | 小组以虚构资料制作一份人工智能安全提示，写明工具参与了哪些步骤，找出模型不能证实的现实陈述或涉及隐私的信息，分工核对并修订，再谈一项未来应用的条件。 | `it.disclose-generated-content-and-verify-before-sharing` |
 
 学生是否独立完成了采集、标注、训练、检验和负责地发布作品，应查看其个人记录和原始作品。四课的知识点用于诊断可判断的子技能，学习习惯、责任表现和模型在新场景中的效果仍需要实作证据。
+
+## 一二年级教学指南
+
+国家平台的《信息交流与分享》和《信息隐私与安全》可用于低年级随班活动。已为 17 个原有知识点增加 19 处正文定位。按教材筛选时使用该册真实年级。
+
+| 国家平台教学指南 | 收录活动 | 印刷页示例 |
+| --- | --- | --- |
+| 一年级全一册 · 信息交流与分享 | 活动12 信息分享有范围 | [查看活动原页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/618f56d6-ffaa-6c1a-b061-6fabbb4e79d5.t/zh-CN/1757898561379/transcode/image/61.jpg) |
+| 一年级全一册 · 信息交流与分享 | 活动13 有趣图片表心情 | [查看活动原页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/618f56d6-ffaa-6c1a-b061-6fabbb4e79d5.t/zh-CN/1757898561379/transcode/image/64.jpg) |
+| 二年级全一册 · 信息隐私与安全 | 活动12 真假信息须分辨 | [查看活动原页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18fee49b-d982-111b-5bce-2fb7be717696.t/zh-CN/1757898561847/transcode/image/51.jpg) |
+| 二年级全一册 · 信息隐私与安全 | 活动13 隐私信息保护好 | [查看活动原页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18fee49b-d982-111b-5bce-2fb7be717696.t/zh-CN/1757898561847/transcode/image/56.jpg) |

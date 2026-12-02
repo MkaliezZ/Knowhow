@@ -1421,14 +1421,15 @@
     },
     {
       "section": "第三学段 · 身边的算法 · 内容要求（1） · 印刷第28页",
-      "outcome": "在熟悉的任务中设计别人可执行的步骤，并用自己的文字或流程图表达起点、条件与终点。",
+      "outcome": "在熟悉的任务中设计别人可执行的步骤，并用自己的文字或流程图表达起点、条件与终点。看每根柱子最上面的盘，检查下一步能否移动。",
       "topics": [
         "it.algorithm-make-each-step-executable",
         "it.flowchart-read-decision-exits",
         "it.place-the-smallest-remaining-item-in-selection-sort",
         "it.reassemble-ordered-ranges-after-bucket-sorting",
         "it.test-a-one-stroke-route-by-connectedness-and-odd-ends",
-        "it.extend-a-shortest-route-through-reachable-predecessors"
+        "it.extend-a-shortest-route-through-reachable-predecessors",
+        "it.replay-top-disc-moves-and-check-the-next-destination"
       ],
       "questions": [
         "it.algorithm-make-each-step-executable.q1",
@@ -1442,12 +1443,14 @@
         "it.test-a-one-stroke-route-by-connectedness-and-odd-ends.q1",
         "it.test-a-one-stroke-route-by-connectedness-and-odd-ends.q2",
         "it.extend-a-shortest-route-through-reachable-predecessors.q1",
-        "it.extend-a-shortest-route-through-reachable-predecessors.q2"
+        "it.extend-a-shortest-route-through-reachable-predecessors.q2",
+        "it.replay-top-disc-moves-and-check-the-next-destination.q1",
+        "it.replay-top-disc-moves-and-check-the-next-destination.q2"
       ]
     },
     {
       "section": "第三学段 · 身边的算法 · 内容要求（2） · 印刷第28页",
-      "outcome": "追踪一个生活任务中的先后动作、条件选择和重复操作，解释运行路线及其结果。",
+      "outcome": "追踪一个生活任务中的先后动作、条件选择和重复操作，解释运行路线及其结果。按指定方向做循环移位，再逆向还原。",
       "topics": [
         "it.trace-order-of-updates",
         "it.trace-branch-and-loop-exit",
@@ -1455,7 +1458,8 @@
         "it.place-the-smallest-remaining-item-in-selection-sort",
         "it.trace-a-neighbor-swap-pass-in-bubble-sort",
         "it.advance-a-two-term-recurrence-without-losing-the-old-pair",
-        "it.compute-grid-updates-from-one-saved-generation"
+        "it.compute-grid-updates-from-one-saved-generation",
+        "it.reverse-a-wraparound-shift-on-the-designated-symbols"
       ],
       "questions": [
         "it.trace-order-of-updates.q1",
@@ -1471,7 +1475,9 @@
         "it.advance-a-two-term-recurrence-without-losing-the-old-pair.q1",
         "it.advance-a-two-term-recurrence-without-losing-the-old-pair.q2",
         "it.compute-grid-updates-from-one-saved-generation.q1",
-        "it.compute-grid-updates-from-one-saved-generation.q2"
+        "it.compute-grid-updates-from-one-saved-generation.q2",
+        "it.reverse-a-wraparound-shift-on-the-designated-symbols.q1",
+        "it.reverse-a-wraparound-shift-on-the-designated-symbols.q2"
       ]
     },
     {

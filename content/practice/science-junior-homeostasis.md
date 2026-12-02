@@ -1,6 +1,6 @@
 # 初中综合科学：生物体的稳态与调节实作
 
-对应 2025 年修订版科学课标印刷第 61 页。实验记录须注明学生实际操作、观察到的证据以及实验未能支持的结论。
+对应 2025 年修订版科学课标印刷第 58 页。实验记录须注明学生实际操作、观察到的证据以及实验未能支持的结论。
 
 **连起水、矿质与能量的路径。** 用根毛图、有色水在茎和叶脉中的既有照片、营养对照以及叶面失水记录，画根吸收、导管运输和蒸腾三段路线。在图上区分矿质随水运输的部分与叶面向外散失的水蒸气。再用同一标记习惯比较光合作用和有氧呼吸：用一类线型表示水、二氧化碳、氧与有机物，另一类线型记录光能输入、有机物储能与呼吸释放能量。每组用一种种植或贮藏记录核对图中的因果箭头及其适用条件。
 
@@ -14,4 +14,16 @@
 | --- | --- | --- | --- | --- |
 | | | | | |
 
-[第 61 页课标索引](https://www.kebiao.org/standards/SC-S4-LS-02) · [学习库条款与诊断题对照](../standards/science.json)
+[学习库条款与诊断题对照](../standards/science.json)
+
+[课标印刷第58页](https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119573639.webp)
+
+## 科学诊断题
+
+按题号可在[初中科学课标对照](../standards/science.json)查到所属知识点和条款。
+
+| 判断任务 | 基础题 | 迁移题 |
+| --- | --- | --- |
+| 区分光合原料与光能 | `science.junior-photosynthesis-matter-and-light.v1-01` | `science.junior-photosynthesis-matter-and-light.v1-02` |
+| 解释酶的对照记录 | `science.junior-digestion-and-absorption.v1-01` | `science.junior-digestion-and-absorption.v1-02` |
+| 从人体反应解释体温调节 | `science.coordinate-body-systems-for-temperature-regulation.z-s4-life02-01` | `science.coordinate-body-systems-for-temperature-regulation.z-s4-life02-02` |

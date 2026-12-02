@@ -1,6 +1,6 @@
 # 初中综合科学：运动、相互作用与光电观察
 
-对应科学课标 2025 年修订版印刷第 39–41 页。纸上诊断检查能否解释现象和核对图；操作表现用下列记录，由学生交出数据、图和说明。教师按课堂实验条件选择器材。
+对应科学课标 2025 年修订版印刷第 36–38 页。纸上诊断检查能否解释现象和核对图；操作表现用下列记录，由学生交出数据、图和说明。教师按课堂实验条件选择器材。
 
 ## 从读数到联系：运动、力和声音
 
@@ -24,3 +24,15 @@
 | | | | | |
 
 [科学课标及题目对照](../standards/science.json)
+
+[课标印刷第36页](https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119132056.webp) · [课标印刷第37页](https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119147098.webp) · [课标印刷第38页](https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119151954.webp)
+
+## 科学诊断题
+
+按题号可在[初中科学课标对照](../standards/science.json)查到所属知识点和条款。
+
+| 判断任务 | 基础题 | 迁移题 |
+| --- | --- | --- |
+| 由行程和时间比较快慢 | `science.compare-trip-speed-after-unit-conversion.q1` | `science.compare-trip-speed-after-unit-conversion.q2` |
+| 核对电流与电压的对照 | `science.test-ohms-law-with-paired-voltage-current-data.q1` | `science.test-ohms-law-with-paired-voltage-current-data.q2` |
+| 由物距解释透镜成像 | `science.locate-lens-images-and-correct-focus-on-a-fixed-screen.q1` | `science.locate-lens-images-and-correct-focus-on-a-fixed-screen.q2` |

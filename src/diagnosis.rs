@@ -43,6 +43,9 @@ pub struct Session {
     question_seed: Option<u64>,
     #[serde(default)]
     presented_question: Option<String>,
+    // Sessions saved before revisions were tracked displayed revision zero.
+    #[serde(default)]
+    presented_revision: usize,
 }
 
 #[derive(Clone, Deserialize, Serialize)]
@@ -69,6 +72,8 @@ pub struct VisibleQuestion<'a> {
     pub options: Option<&'a [String]>,
     pub unit: Option<&'a str>,
     pub figure: Option<&'a Figure>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub audio: Option<&'a str>,
 }
 
 impl<'a> From<&'a Question> for VisibleQuestion<'a> {
@@ -85,6 +90,7 @@ impl<'a> From<&'a Question> for VisibleQuestion<'a> {
             options,
             unit,
             figure: q.figure.as_ref(),
+            audio: q.audio.as_deref(),
         }
     }
 }
@@ -140,6 +146,7 @@ impl Session {
             budget,
             question_seed,
             presented_question: None,
+            presented_revision: 0,
         };
         session.present_next(graph);
         Ok(session)
@@ -166,22 +173,29 @@ impl Session {
         if self.answers.len() >= self.budget {
             return None;
         }
-        if let Some(question) = self
-            .presented_question
-            .as_ref()
-            .and_then(|id| graph.questions.get(id))
-        {
-            return Some(question);
+        if let Some(id) = self.presented_question.as_deref() {
+            if graph.questions.contains_key(id) {
+                return graph.question_at_revision(id, self.presented_revision);
+            }
+            return graph.questions.get(self.next_id(graph)?);
         }
-        self.remaining.iter().find_map(|topic| {
-            self.question_id(graph, topic)
-                .map(|id| &graph.questions[id])
-        })
+        graph.question_at_revision(self.next_id(graph)?, 0)
+    }
+
+    fn next_id<'a>(&self, graph: &'a Catalog) -> Option<&'a str> {
+        self.remaining
+            .iter()
+            .find_map(|topic| self.question_id(graph, topic))
     }
 
     fn present_next(&mut self, graph: &Catalog) {
-        self.presented_question = None;
-        self.presented_question = self.next(graph).map(|question| question.id.clone());
+        let id = if self.answers.len() < self.budget {
+            self.next_id(graph)
+        } else {
+            None
+        };
+        self.presented_revision = id.map_or(0, |id| graph.current_revision(id));
+        self.presented_question = id.map(str::to_owned);
     }
 
     pub fn answer(&mut self, graph: &Catalog, submission: &Submission) -> Result<Correction> {
@@ -334,6 +348,36 @@ fn grade(question: &Question, answer: &str) -> Result<bool> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn old_pending_choices_keep_their_original_answer_and_feedback() {
+        let graph = Catalog::embedded().unwrap();
+        let id = "chinese.compare-personification-metaphor.q1";
+        let topic = graph.questions[id].topic.clone();
+        let mut fresh = Session::start(&graph, vec![topic], 2, None).unwrap();
+        assert_eq!(fresh.next(&graph).unwrap().id, id);
+        let mut saved = serde_json::to_value(&fresh).unwrap();
+        saved.as_object_mut().unwrap().remove("presented_revision");
+        let mut pending: Session = serde_json::from_value(saved).unwrap();
+
+        let old_choice = Submission {
+            question: id.into(),
+            answer: "比喻".into(),
+            hint_used: false,
+        };
+        assert_eq!(
+            pending.next(&graph).unwrap().prompt,
+            "「月亮像一艘小船」主要使用哪种写法？"
+        );
+        let result = pending.answer(&graph, &old_choice).unwrap();
+        assert!(result.correct);
+        assert_eq!(result.feedback, "把弯月比作小船，借相似形状描写它。");
+        assert!(fresh.answer(&graph, &old_choice).is_err());
+        assert_eq!(
+            fresh.next(&graph).unwrap().prompt,
+            graph.questions[id].prompt
+        );
+    }
 
     fn submit(session: &mut Session, graph: &Catalog, answer: &str, hint_used: bool) -> Correction {
         session
