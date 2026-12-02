@@ -476,7 +476,7 @@ mod tests {
     }
 
     #[test]
-    fn senior_physical_education_keeps_three_selective_sports_and_original_pages() {
+    fn senior_physical_education_keeps_all_six_selective_sports_and_original_pages() {
         let input = include_str!("../content/standards/physical-education-senior.json");
         let graph = Catalog::embedded().unwrap();
         let mapping: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(input).unwrap();
@@ -489,7 +489,7 @@ mod tests {
             check_subject(&graph, "体育与健康", input).unwrap(),
             mapping[source].len()
         );
-        let content_pages: [[&[&[u16]]; 3]; 3] = [
+        let content_pages: [[&[&[u16]]; 3]; 6] = [
             [
                 &[&[19][..]; 9],
                 &[
@@ -525,14 +525,42 @@ mod tests {
                 &[&[33], &[34], &[34], &[34], &[34], &[34]],
                 &[&[35], &[35], &[35], &[36], &[36], &[36], &[36]],
             ],
+            [
+                &[&[37], &[37, 38], &[38], &[38], &[38], &[38], &[38]],
+                &[&[39], &[39], &[40], &[40], &[40], &[40], &[40]],
+                &[&[41][..]; 8],
+            ],
+            [
+                &[&[43][..]; 7],
+                &[&[44, 45], &[45], &[45], &[45], &[45], &[45], &[45], &[45]],
+                &[&[46], &[46], &[46], &[46], &[46], &[46], &[46], &[46, 47]],
+            ],
+            [
+                &[&[48][..]; 7],
+                &[&[50][..]; 8],
+                &[&[51], &[51, 52], &[52], &[52], &[52], &[52], &[52]],
+            ],
         ];
-        let learning_pages = [[21, 23, 26], [28, 29, 31], [33, 35, 37]];
-        let quality_pages: [[&[u16]; 6]; 3] = [
+        let learning_pages: [[&[u16]; 3]; 6] = [
+            [&[21], &[23], &[26]],
+            [&[28], &[29], &[31]],
+            [&[33], &[35], &[37]],
+            [&[39], &[41], &[42, 43]],
+            [&[44], &[46], &[47]],
+            [&[49], &[51], &[53]],
+        ];
+        let quality_pages: [[&[u16]; 6]; 6] = [
             [&[84], &[84], &[84, 85], &[85], &[85], &[85, 86]],
             [&[86], &[86], &[87], &[87], &[87, 88], &[88]],
             [&[88], &[89], &[89], &[89], &[90], &[90]],
+            [&[91], &[91], &[91], &[91, 92], &[92], &[92, 93]],
+            [&[93], &[93], &[94], &[94], &[94, 95], &[95]],
+            [&[95], &[96], &[96], &[96], &[97], &[97]],
         ];
-        for (project, unit) in ["足球", "跳远", "健身健美操"].into_iter().enumerate() {
+        for (project, unit) in ["足球", "跳远", "健身健美操", "蛙泳", "防身术", "花样跳绳"]
+            .into_iter()
+            .enumerate()
+        {
             for (index, pages) in content_pages[project].into_iter().enumerate() {
                 let module = index + 1;
                 let prefix = format!("必修选学 · {unit} · 模块{module} · ");
@@ -553,7 +581,7 @@ mod tests {
                 let label = format!("{prefix}学业要求");
                 assert_eq!(
                     rows[label.as_str()].printed_pages.as_deref(),
-                    Some(std::slice::from_ref(&learning_pages[project][index]))
+                    Some(learning_pages[project][index])
                 );
             }
             for (i, pages) in quality_pages[project].into_iter().enumerate() {
@@ -574,6 +602,67 @@ mod tests {
             let page = row.printed_pages.as_ref().unwrap()[0];
             let expected = format!("{}#page={}", graph.sources[source].url, page + 3);
             assert_eq!(row.reference.as_deref(), Some(expected.as_str()));
+        }
+    }
+
+    #[test]
+    fn senior_physical_education_checks_course_goals_quality_and_core_competencies() {
+        let input = include_str!("../content/standards/physical-education-senior.json");
+        let mapping: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(input).unwrap();
+        let rows: BTreeMap<_, _> = mapping["moe-senior-pe-health-2025"]
+            .iter()
+            .map(|row| (row.section.as_str(), row))
+            .collect();
+        let dimensions = ["运动能力", "健康行为", "体育品德"];
+        let profiles = [
+            ([4, 4, 4], [77, 77, 78]),
+            ([4, 4, 4], [78; 3]),
+            ([3, 4, 4], [79; 3]),
+        ];
+        for ((dimension, goal_page), (totals, pages)) in
+            dimensions.into_iter().zip([6, 7, 7]).zip(profiles)
+        {
+            let label = format!("课程目标 · {dimension}");
+            assert_eq!(
+                rows[label.as_str()].printed_pages.as_deref(),
+                Some(&[goal_page][..])
+            );
+            for (level, (count, page)) in (1..=3).zip(totals.into_iter().zip(pages)) {
+                let prefix = format!("附录 1 · {dimension} · 水平{level}（");
+                assert_eq!(
+                    rows.keys()
+                        .filter(|label| label.starts_with(&prefix))
+                        .count(),
+                    count
+                );
+                for item in 1..=count {
+                    let label = format!("{prefix}{item}）");
+                    let row = rows[label.as_str()];
+                    assert_eq!(row.printed_pages.as_deref(), Some(&[page][..]));
+                    assert!(row.stage.is_none());
+                }
+            }
+        }
+
+        let sports = ["足球", "跳远", "健身健美操", "蛙泳", "防身术", "花样跳绳"];
+        let graph = Catalog::embedded().unwrap();
+        let quality_pages: [&[u16]; 6] = [&[54, 55], &[55], &[55], &[55, 56], &[56], &[56]];
+        for (index, pages) in quality_pages.into_iter().enumerate() {
+            let branch = index % 2 + 1;
+            let label = format!("课程总体学业质量 · {}-{branch}", index / 2 + 1);
+            let row = rows[label.as_str()];
+            assert_eq!(row.printed_pages.as_deref(), Some(pages));
+            assert!(row.stage.is_none());
+            let units: BTreeSet<_> = row
+                .topics
+                .as_ref()
+                .unwrap()
+                .iter()
+                .map(|id| graph.topics[id].unit.as_str())
+                .collect();
+            assert!(sports.into_iter().all(|unit| units.contains(unit)));
+            assert!(units.contains("综合评价"));
+            assert!(units.contains("健康教育"));
         }
     }
 
