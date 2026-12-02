@@ -323,6 +323,7 @@ impl Catalog {
                 "技术与工程",
                 include_str!("../content/subjects/technology-engineering.json"),
             ),
+            ("劳动", include_str!("../content/subjects/labor.json")),
             ("语文", include_str!("../content/subjects/chinese.json")),
             ("英语", include_str!("../content/subjects/english.json")),
             ("物理", include_str!("../content/subjects/physics.json")),

@@ -87,7 +87,13 @@ pub fn check(graph: &Catalog) -> Result<usize> {
         "技术与工程",
         include_str!("../content/standards/technology-engineering.json"),
     )?;
-    Ok(engineering
+    let labor = check_subject(
+        graph,
+        "劳动",
+        include_str!("../content/standards/labor.json"),
+    )?;
+    Ok(labor
+        + engineering
         + politics
         + civics
         + biology
@@ -110,18 +116,16 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
     let mut count = 0;
     for (source, requirements) in standards {
         ensure!(graph.sources.contains_key(&source), "未知课标来源 {source}");
-        if subject == "道德与法治" {
-            ensure!(
-                source == "moe-civics-2025",
-                "未知的{subject}修订课标来源 {source}"
-            );
-        }
-        if subject == "思想政治" {
-            ensure!(
-                source == "moe-senior-politics-2025",
-                "未知的{subject}修订课标来源 {source}"
-            );
-        }
+        let current_source = match subject {
+            "道德与法治" => source == "moe-civics-2025",
+            "思想政治" => source == "moe-senior-politics-2025",
+            "劳动" => matches!(
+                source.as_str(),
+                "moe-labor-2025" | "moe-senior-labor-plan-2025"
+            ),
+            _ => true,
+        };
+        ensure!(current_source, "未知的{subject}修订课标来源 {source}");
         ensure!(!requirements.is_empty(), "课标 {source} 没有已登记的要求");
         let mut sections = BTreeSet::new();
         for requirement in &requirements {
@@ -133,7 +137,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
             ensure!(sections.insert(section), "课标 {source} 条款重复 {section}");
             if matches!(
                 subject,
-                "历史" | "生物" | "道德与法治" | "思想政治" | "技术与工程"
+                "历史" | "生物" | "道德与法治" | "思想政治" | "技术与工程" | "劳动"
             ) {
                 ensure!(
                     requirement
@@ -147,8 +151,10 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 !requirement.questions.is_empty(),
                 "课标条款 {section} 缺少诊断题"
             );
-            if matches!(subject, "生物" | "道德与法治" | "思想政治" | "技术与工程")
-            {
+            if matches!(
+                subject,
+                "生物" | "道德与法治" | "思想政治" | "技术与工程" | "劳动"
+            ) {
                 let anchored = requirement
                     .reference
                     .as_deref()
@@ -176,7 +182,9 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 has_basic |= !question.transfer;
                 has_transfer |= question.transfer;
                 let topic = &graph.topics[&question.topic];
-                if source == "moe-civics-2025" {
+                if source == "moe-civics-2025"
+                    || source == "moe-labor-2025" && !section.starts_with("课程总目标")
+                {
                     let matched = matches!(
                         (requirement.stage, topic.band.as_str(), topic.grade),
                         (Some(1), "小学", 1..=2)
@@ -186,7 +194,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                     );
                     ensure!(
                         matched,
-                        "道德与法治条款 {section} 的题目 {id} 需要同学段的题证"
+                        "{subject}条款 {section} 的题目 {id} 需要同学段的题证"
                     );
                 }
                 if source == "moe-science-2025" {
@@ -216,6 +224,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                         | "moe-senior-history-2025"
                         | "moe-senior-biology-2025"
                         | "moe-senior-politics-2025"
+                        | "moe-senior-labor-plan-2025"
                         | "moe-senior-general-technology-2020"
                 ) {
                     ensure!(
@@ -256,6 +265,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                     "moe-math-2022" | "moe-math-2025" | "moe-senior-math-2025"
                 ) | ("物理", "moe-physics-2025" | "moe-senior-physics-2025")
                     | ("技术与工程", "moe-senior-general-technology-2020")
+                    | ("劳动", "moe-labor-2025" | "moe-senior-labor-plan-2025")
                     | ("科学", "moe-science-2025")
                     | ("思想政治", "moe-senior-politics-2025")
                     | ("道德与法治", "moe-civics-2025")
@@ -354,6 +364,97 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn labor_checks_stage_page_and_question_evidence() {
+        let input = include_str!("../content/standards/labor.json");
+        let graph = Catalog::embedded().unwrap();
+        let mapping: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(input).unwrap();
+        let rows = &mapping["moe-labor-2025"];
+        assert_eq!(check_subject(&graph, "劳动", input).unwrap(), 84);
+        let stage_names = ["第一学段", "第二学段", "第三学段", "第四学段"];
+        let task_pages: [&[&[u16]]; 4] = [
+            &[&[13], &[13], &[14], &[14], &[15]],
+            &[&[16], &[16], &[17], &[17], &[18], &[18, 19], &[19], &[20]],
+            &[
+                &[21],
+                &[21],
+                &[22],
+                &[22],
+                &[23],
+                &[23, 24],
+                &[24],
+                &[25],
+                &[26],
+            ],
+            &[
+                &[27],
+                &[27],
+                &[28],
+                &[29],
+                &[29],
+                &[30],
+                &[31],
+                &[32],
+                &[32, 33],
+            ],
+        ];
+        for (index, ((stage, pages), goals)) in stage_names
+            .iter()
+            .zip(task_pages)
+            .zip([5, 6, 7, 7])
+            .enumerate()
+        {
+            let same_stage: Vec<_> = rows
+                .iter()
+                .filter(|row| row.stage == Some(index as u8 + 1))
+                .collect();
+            assert!(same_stage.iter().all(|row| row.section.starts_with(stage)));
+            assert_eq!(
+                same_stage
+                    .iter()
+                    .filter(|row| row.section.contains("学段目标"))
+                    .count(),
+                goals,
+            );
+            assert_eq!(
+                same_stage
+                    .iter()
+                    .filter(|row| row.section.contains("表 1"))
+                    .count(),
+                4,
+            );
+            let tasks: Vec<_> = same_stage
+                .iter()
+                .filter(|row| row.section.contains("内容要求"))
+                .map(|row| row.printed_pages.as_deref().unwrap())
+                .collect();
+            assert_eq!(tasks, pages);
+        }
+        assert_eq!(rows.iter().filter(|row| row.stage.is_none()).count(), 4);
+        let senior = &mapping["moe-senior-labor-plan-2025"];
+        let senior_pages: Vec<_> = senior
+            .iter()
+            .map(|row| row.printed_pages.as_deref().unwrap())
+            .collect();
+        assert_eq!(
+            senior_pages,
+            [&[2][..], &[3], &[6], &[5, 6], &[6], &[11], &[11, 12], &[12]]
+        );
+        for (source, requirements) in &mapping {
+            for row in requirements {
+                let first_page = row.printed_pages.as_ref().unwrap()[0];
+                let source_url = &graph.sources[source].url;
+                let expected_reference = format!("{source_url}#page={}", first_page + 3);
+                assert_eq!(row.reference.as_deref(), Some(expected_reference.as_str()));
+            }
+        }
+
+        let mut altered: serde_json::Value = serde_json::from_str(input).unwrap();
+        altered["moe-labor-2025"][0]["stage"] = 2.into();
+        let error = check_subject(&graph, "劳动", &altered.to_string()).unwrap_err();
+        assert!(error.to_string().contains("同学段"));
+    }
 
     #[test]
     fn engineering_keeps_all_three_selective_modules_and_original_pages() {
