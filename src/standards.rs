@@ -417,13 +417,15 @@ mod tests {
                                 | "田径类运动"
                                 | "体操类运动"
                                 | "水上或冰雪类运动"
+                                | "中华传统体育类运动"
+                                | "新兴体育类运动"
                                 | "表 1 水平目标"
                         )
                     )
             })
             .collect();
         assert_eq!(core.len(), 143);
-        assert_eq!(check_subject(&graph, "体育与健康", input).unwrap(), 592);
+        assert_eq!(check_subject(&graph, "体育与健康", input).unwrap(), 795);
         for (index, (name, counts)) in ["水平一", "水平二", "水平三", "水平四"]
             .into_iter()
             .zip([[13, 6, 7, 5], [18, 6, 6, 6], [19, 6, 7, 5], [19, 6, 8, 6]])
@@ -662,6 +664,96 @@ mod tests {
         });
         let error = check_subject(&graph, "体育与健康", &altered.to_string()).unwrap_err();
         assert!(error.to_string().contains("水平一至四各有基础题和迁移题"));
+    }
+
+    #[test]
+    fn physical_education_checks_traditional_and_emerging_sport_pages_per_column() {
+        let input = include_str!("../content/standards/physical-education.json");
+        let mapping: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(input).unwrap();
+        let rows: BTreeMap<_, _> = mapping["moe-pe-health-2025"]
+            .iter()
+            .map(|row| (row.section.as_str(), row))
+            .collect();
+        let graph = Catalog::embedded().unwrap();
+        let content_pages: [[&[u16]; 6]; 6] = [
+            [&[74], &[75], &[76], &[76], &[76], &[77]],
+            [&[79], &[80], &[80], &[80], &[81], &[81]],
+            [&[83], &[84], &[84], &[85], &[85], &[85]],
+            [&[88, 89], &[89], &[89], &[90], &[90], &[91]],
+            [&[93], &[93, 94], &[94], &[94], &[95], &[95]],
+            [&[97], &[98], &[98], &[98], &[99], &[99]],
+        ];
+        let learning_pages: [[&[u16]; 3]; 6] = [
+            [&[77]; 3],
+            [&[82]; 3],
+            [&[86]; 3],
+            [&[91]; 3],
+            [&[96]; 3],
+            [&[99, 100], &[100], &[100]],
+        ];
+        let quality_pages: [&[u16]; 6] = [
+            &[116; 6],
+            &[116, 116, 117, 117, 117, 117, 117],
+            &[117; 7],
+            &[118; 7],
+            &[118; 7],
+            &[119; 7],
+        ];
+        for (index, (family, projects, level)) in [
+            ("中华传统体育类运动", ["中国式摔跤", "长拳", "舞龙"]),
+            ("新兴体育类运动", ["轮滑", "定向运动", "花样跳绳"]),
+        ]
+        .into_iter()
+        .flat_map(|(family, projects)| {
+            ["水平二", "水平三", "水平四"]
+                .into_iter()
+                .map(move |level| (family, projects, level))
+        })
+        .enumerate()
+        {
+            let prefix = format!("{level} · {family} · ");
+            assert_eq!(
+                rows.keys().filter(|key| key.starts_with(&prefix)).count(),
+                27 + quality_pages[index].len()
+            );
+            for (n, (dimension, default)) in PE_SPORT_DIMENSIONS
+                .into_iter()
+                .zip(content_pages[index])
+                .enumerate()
+            {
+                let common = format!("{prefix}内容要求 · 总体要求 · {dimension}");
+                let pages = if (index, n) == (2, 5) {
+                    &[85, 86]
+                } else {
+                    default
+                };
+                assert_eq!(rows[common.as_str()].printed_pages.as_deref(), Some(pages));
+                for project in projects {
+                    let section = format!("{prefix}内容要求 · {project} · {dimension}");
+                    let row = rows[section.as_str()];
+                    let pages: &[u16] = match (index, n, project) {
+                        (0, 0, _) => &[74, 75],
+                        (2, 0, "中国式摔跤" | "舞龙") => &[83, 84],
+                        _ => default,
+                    };
+                    assert_eq!(row.printed_pages.as_deref(), Some(pages));
+                    assert!(row.topics.as_ref().unwrap().iter().any(|id| {
+                        graph.topics[id].unit == project && graph.topics[id].section == level
+                    }));
+                }
+            }
+            for (n, pages) in learning_pages[index].into_iter().enumerate() {
+                let label = format!("{prefix}学业要求（{}）", n + 1);
+                assert_eq!(rows[label.as_str()].printed_pages.as_deref(), Some(pages));
+            }
+            for (n, page) in quality_pages[index].iter().enumerate() {
+                let label = format!("{prefix}学业质量（{}）", n + 1);
+                assert_eq!(
+                    rows[label.as_str()].printed_pages.as_deref(),
+                    Some(std::slice::from_ref(page))
+                );
+            }
+        }
     }
 
     #[test]
