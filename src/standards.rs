@@ -179,6 +179,9 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
             let mut evidence_subjects = BTreeSet::new();
             let mut has_basic = false;
             let mut has_transfer = false;
+            let pe_course_goal =
+                source == "moe-pe-health-2025" && section.starts_with("课程总目标 · ");
+            let mut pe_goal_modes = BTreeSet::new();
             for id in &requirement.questions {
                 ensure!(seen.insert(id), "课标条款 {section} 重复引用题目 {id}");
                 let question = graph
@@ -189,7 +192,16 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 has_basic |= !question.transfer;
                 has_transfer |= question.transfer;
                 let topic = &graph.topics[&question.topic];
-                if matches!(source.as_str(), "moe-civics-2025" | "moe-pe-health-2025")
+                if pe_course_goal {
+                    let stage = match (topic.band.as_str(), topic.grade) {
+                        ("小学", 1..=2) => 1,
+                        ("小学", 3..=4) => 2,
+                        ("小学", 5..=6) => 3,
+                        ("初中", 7..=9) => 4,
+                        _ => anyhow::bail!("课标总目标 {section} 的题目 {id} 需要义教题证"),
+                    };
+                    pe_goal_modes.insert((stage, question.transfer));
+                } else if matches!(source.as_str(), "moe-civics-2025" | "moe-pe-health-2025")
                     || source == "moe-labor-2025" && !section.starts_with("课程总目标")
                 {
                     let matched = matches!(
@@ -264,6 +276,12 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 evidence_topics.insert(topic.id.as_str());
                 evidence_sources.insert(topic.source.as_str());
                 evidence_subjects.insert(topic.subject.as_str());
+            }
+            if pe_course_goal {
+                ensure!(
+                    requirement.stage.is_none() && pe_goal_modes.len() == 8,
+                    "课标总目标 {section} 需要水平一至四各有基础题和迁移题"
+                );
             }
             if matches!(
                 (subject, source.as_str()),
@@ -391,14 +409,21 @@ mod tests {
         let core: Vec<_> = rows
             .iter()
             .filter(|row| {
-                !matches!(
-                    row.section.split(" · ").nth(1),
-                    Some("球类运动" | "田径类运动" | "体操类运动" | "水上或冰雪类运动")
-                )
+                !row.section.starts_with("课程总目标 · ")
+                    && !matches!(
+                        row.section.split(" · ").nth(1),
+                        Some(
+                            "球类运动"
+                                | "田径类运动"
+                                | "体操类运动"
+                                | "水上或冰雪类运动"
+                                | "表 1 水平目标"
+                        )
+                    )
             })
             .collect();
         assert_eq!(core.len(), 143);
-        assert_eq!(check_subject(&graph, "体育与健康", input).unwrap(), 550);
+        assert_eq!(check_subject(&graph, "体育与健康", input).unwrap(), 592);
         for (index, (name, counts)) in ["水平一", "水平二", "水平三", "水平四"]
             .into_iter()
             .zip([[13, 6, 7, 5], [18, 6, 6, 6], [19, 6, 7, 5], [19, 6, 8, 6]])
@@ -580,6 +605,63 @@ mod tests {
                 );
             }
         }
+    }
+
+    #[test]
+    fn physical_education_course_goals_keep_evidence_from_all_four_levels() {
+        let input = include_str!("../content/standards/physical-education.json");
+        let mapping: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(input).unwrap();
+        let rows = &mapping["moe-pe-health-2025"];
+        let graph = Catalog::embedded().unwrap();
+        let dimensions = ["运动能力", "健康行为", "体育品德"];
+        for (dimension, pages) in dimensions.into_iter().zip([&[6][..], &[6, 7], &[7]]) {
+            let section = format!("课程总目标 · {dimension}");
+            let goal = rows.iter().find(|row| row.section == section).unwrap();
+            assert!(goal.stage.is_none());
+            assert_eq!(goal.printed_pages.as_deref(), Some(pages));
+        }
+        for (index, level) in ["水平一", "水平二", "水平三", "水平四"]
+            .into_iter()
+            .enumerate()
+        {
+            let prefix = format!("{level} · 表 1 水平目标 · ");
+            for (dimension, count) in
+                dimensions
+                    .into_iter()
+                    .zip([if index == 0 { 2 } else { 3 }, 4, 3])
+            {
+                let heading = format!("{prefix}{dimension}（");
+                let actual: Vec<_> = rows
+                    .iter()
+                    .filter(|row| row.section.starts_with(&heading))
+                    .collect();
+                assert_eq!(actual.len(), count);
+                for (item, row) in actual.into_iter().enumerate() {
+                    assert_eq!(row.section, format!("{heading}{}）", item + 1));
+                    assert_eq!(row.stage, Some(index as u8 + 1));
+                    let pages: &[u16] = match (dimension, item) {
+                        ("运动能力", 0) => &[7],
+                        ("运动能力", 1) => &[7, 8],
+                        ("体育品德", _) => &[9],
+                        _ => &[8],
+                    };
+                    assert_eq!(row.printed_pages.as_deref(), Some(pages));
+                }
+            }
+        }
+        let mut altered: serde_json::Value = serde_json::from_str(input).unwrap();
+        let goal = altered["moe-pe-health-2025"]
+            .as_array_mut()
+            .unwrap()
+            .iter_mut()
+            .find(|row| row["section"] == "课程总目标 · 运动能力")
+            .unwrap();
+        goal["questions"].as_array_mut().unwrap().retain(|id| {
+            let question = &graph.questions[id.as_str().unwrap()];
+            graph.topics[&question.topic].grade > 2
+        });
+        let error = check_subject(&graph, "体育与健康", &altered.to_string()).unwrap_err();
+        assert!(error.to_string().contains("水平一至四各有基础题和迁移题"));
     }
 
     #[test]
