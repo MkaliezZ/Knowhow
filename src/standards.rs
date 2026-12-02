@@ -82,7 +82,13 @@ pub fn check(graph: &Catalog) -> Result<usize> {
         "信息科技",
         include_str!("../content/standards/information-technology-senior.json"),
     )?;
-    Ok(politics
+    let engineering = check_subject(
+        graph,
+        "技术与工程",
+        include_str!("../content/standards/technology-engineering.json"),
+    )?;
+    Ok(engineering
+        + politics
         + civics
         + biology
         + history
@@ -125,7 +131,10 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 "课标 {source} 缺少条款或学习要求"
             );
             ensure!(sections.insert(section), "课标 {source} 条款重复 {section}");
-            if matches!(subject, "历史" | "生物" | "道德与法治" | "思想政治") {
+            if matches!(
+                subject,
+                "历史" | "生物" | "道德与法治" | "思想政治" | "技术与工程"
+            ) {
                 ensure!(
                     requirement
                         .reference
@@ -138,7 +147,8 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 !requirement.questions.is_empty(),
                 "课标条款 {section} 缺少诊断题"
             );
-            if matches!(subject, "生物" | "道德与法治" | "思想政治") {
+            if matches!(subject, "生物" | "道德与法治" | "思想政治" | "技术与工程")
+            {
                 let anchored = requirement
                     .reference
                     .as_deref()
@@ -206,6 +216,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                         | "moe-senior-history-2025"
                         | "moe-senior-biology-2025"
                         | "moe-senior-politics-2025"
+                        | "moe-senior-general-technology-2020"
                 ) {
                     ensure!(
                         topic.band == "高中" && (10..=12).contains(&topic.grade),
@@ -244,6 +255,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                     "数学",
                     "moe-math-2022" | "moe-math-2025" | "moe-senior-math-2025"
                 ) | ("物理", "moe-physics-2025" | "moe-senior-physics-2025")
+                    | ("技术与工程", "moe-senior-general-technology-2020")
                     | ("科学", "moe-science-2025")
                     | ("思想政治", "moe-senior-politics-2025")
                     | ("道德与法治", "moe-civics-2025")

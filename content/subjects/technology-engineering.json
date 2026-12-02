@@ -1,0 +1,1526 @@
+{
+  "sources": {
+    "moe-senior-general-technology-2020": {
+      "label": "普通高中通用技术课程标准（2017年版2020年修订）",
+      "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf"
+    },
+    "senior-technology-engineering-2025-commentary": {
+      "label": "普通高中技术与工程课程标准（2017年版2025年修订）· 修订组署名解读",
+      "url": "https://www.sohu.com/a/967535545_443696"
+    }
+  },
+  "topics": [
+    {
+      "id": "tech.test-a-technical-claim-against-its-purpose",
+      "title": "从具体用途和操作证据识别技术的作用",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 1",
+      "section": "必修基础",
+      "goal": "区分一项设计要解决的问题、依赖的条件和可观察的效果。",
+      "explanation": "技术把材料、技能或程序组织成一种达成特定目的的方法。应通过可比的使用记录判断它在什么条件下降低了什么困难。外观更复杂或价格更高并不能直接证明有效。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.trace-a-technology-shift-through-work-and-resources",
+      "title": "追踪技术变化给使用者和资源带来的不同影响",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 1",
+      "section": "必修基础",
+      "goal": "用工序、服务对象和资源记录说明传统做法的作用，辨别后续改动的收益和代价。",
+      "explanation": "同一种工艺改进可能让一种劳动更轻松，也可能改变维修、原料或环境条件。历史材料需对应时间和地点，评价效益应说明对谁有什么影响。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.keep-a-design-trace-from-observed-need-to-instructions",
+      "title": "把需求、方案、试验和说明书连成可追溯记录",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 1",
+      "section": "必修基础",
+      "goal": "能判断从问题到样机再到改版的证据断点，并留下可供别人复用的版本说明。",
+      "explanation": "把使用困难翻译成验收条件，记录解决方案、样机版本和试验条件。改版时同时更新受影响的图样和说明，并注明未验收的性能。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs",
+      "title": "先排除不满足硬约束的方案，再权衡其他指标",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 1",
+      "section": "必修基础",
+      "goal": "以明确的量纲和门槛筛出可行方案，再根据需求和可复验数据比较取舍。",
+      "explanation": "硬约束直接决定方案有无资格。排序指标可有多项，用一致的量纲、样本和评分规则比较；应让读者知道某项改动后排名是否可能改变。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.match-material-and-joint-to-service-and-repair",
+      "title": "按使用条件选择材料和可维护连接",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 1",
+      "section": "必修基础",
+      "goal": "依据受潮、反复拆装、载荷或加工条件，选择合适材料并指定相应连接方式。",
+      "explanation": "材料选择需要明确使用环境。连接方式要承受实际作用，还要满足维护需求。要求频繁拆装时，应核对连接是否可重复恢复、拆装后承载是否变化。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.choose-a-fabrication-process-from-part-function",
+      "title": "根据零件功能、公差和重复次数选择打样方法",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 1",
+      "section": "必修基础",
+      "goal": "比较手工、数字加工和装配原型的适用条件，能验收尺寸与接口。",
+      "explanation": "加工方式要与材料、曲面或孔位精度、重复数量和设备条件相符。首件先核对关键尺寸与配合位置，再依据试装决定是否重复生产；实际操作依据教室规则和教师指导。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "title": "按加工、装配和沟通对象选择图样并核对投影",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 1",
+      "section": "必修基础",
+      "goal": "能用俯视、正视、侧视与标注确定特征，也能选择能回答具体问题的图样。",
+      "explanation": "不同视图共享物体的对应尺寸。正视通常表示宽和高，俯视表示宽和深，侧视表示深和高。加工图给出尺寸，装配图给出部件关系，线路图给出电气连接。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.record-a-controlled-technical-trial-with-a-limit",
+      "title": "用条件、结果和适用边界写技术试验记录",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 1",
+      "section": "必修基础",
+      "goal": "从公用的比较条件中识别变量，并记录样件、操作、结果、异常和适用范围。",
+      "explanation": "技术试验用于核查具体性能。若要判断改变某一处的效果，应把其他关键条件保持相同，记录原始读数和异常，再用与测量证据相符的范围解释结论。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.evaluate-a-product-and-trace-permission-for-reuse",
+      "title": "区分作品性能证据、创新贡献与已有材料授权",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 1",
+      "section": "必修基础",
+      "goal": "以可回查的作品过程、成果和材料来源讨论功能性、可靠性、文化适切和原创贡献。",
+      "explanation": "评价应注明测试办法和条件，并把团队的改动与已有资料来源区分开。采用外来图样、部件设计或说明时，先记录版本和使用许可，公开前核对发布条件。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.trace-load-through-a-structure-and-its-supports",
+      "title": "沿零件和支撑追踪结构的载荷路径",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 2",
+      "section": "必修基础",
+      "goal": "辨认框架、壳体和实体构件，解释载荷如何由接触点传给支撑。",
+      "explanation": "结构的作用既取决于材料也取决于形状和连接。外力从受力部位经连接与构件传向支撑。比较不同结构时，需要保留相同的使用条件和支撑布置。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "必修 技术与设计2",
+          "location": "印刷第 9 页",
+          "grade": 10,
+          "unit": "结构及其设计",
+          "chapter": "1.3 结构与力",
+          "reference": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=16",
+          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tech.separate-tipping-from-material-or-joint-failure",
+      "title": "用失效现象区分失稳、变形与断裂",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 2",
+      "section": "必修基础",
+      "goal": "能以支撑边界、重心投影、载荷条件和失效观察选择可比的试验。",
+      "explanation": "底脚离地后翻倒与构件裂开是不同的失效形式。比较底座稳定性需核对支撑范围和装载位置；比较强度应让支撑、加载方式和其他关键条件一致。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "必修 技术与设计2",
+          "location": "印刷第 13 页",
+          "grade": 10,
+          "unit": "结构及其设计",
+          "chapter": "2.1 结构与稳定性和 2.2 结构与强度",
+          "reference": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=20",
+          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tech.build-a-structure-prototype-to-verify-one-load-case",
+      "title": "按真实受力方向设计可检验的结构样机",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 2",
+      "section": "必修基础",
+      "goal": "能把样机的连接、支撑和验收载荷画在图上，判断缩比试验能支持什么。",
+      "explanation": "缩比件通常适合比较结构变化的趋势。正式承载需要检查实物材料、连接、尺寸和载荷方向。试验异常应记录检测位置和现象，再修改设计或试验边界。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "必修 技术与设计2",
+          "location": "印刷第 19 页",
+          "grade": 10,
+          "unit": "结构及其设计",
+          "chapter": "3.2 结构设计的一般步骤",
+          "reference": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=26",
+          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tech.read-a-process-by-prerequisites-and-resource-sharing",
+      "title": "按先后约束辨认可并行环节并表达流程",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 2",
+      "section": "必修基础",
+      "goal": "区分工序、逻辑先后、等待和同一设备引起的资源冲突。",
+      "explanation": "只有当前置结果已可使用且所需人员与设备可用时，步骤才能开始。流程图可标明分支、并行和汇合条件，避免仅因书写顺序把独立工序全排成串行。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence",
+      "title": "用排队和返工数据判断流程改进是否有效",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 2",
+      "section": "必修基础",
+      "goal": "能从记录中判断主要等待环节，改流程后以同等工作量验证结果。",
+      "explanation": "结束总时长包含操作、等待和返工。减少某一步的单次用时未必缩短全程。流程优化前后应按相同工作量记录交付时间及质量结果。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.set-a-system-boundary-and-track-shared-resources",
+      "title": "画出系统边界并追踪共享资源与接口",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 2",
+      "section": "必修基础",
+      "goal": "根据所要解释的现象划边界，识别子系统、接口及其相互依赖。",
+      "explanation": "系统边界决定哪些资源记在内部。总服务受多个环节影响。两个局部单元共享一项资源时，单独测试可能无法说明同时运行的效果。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.optimize-a-system-with-shared-bottlenecks-and-thresholds",
+      "title": "用瓶颈、需求阈值和代价确定系统优化对象",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 2",
+      "section": "必修基础",
+      "goal": "结合需求与资源约束判断在哪个子系统加资源才有效，核查整体优化代价。",
+      "explanation": "串联系统的稳定处理量受最慢环节约束。投入应针对实际阻碍。如果先改一个局部，须复查瓶颈是否转移以及是否达到服务目标。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.classify-control-by-who-decides-and-what-is-observed",
+      "title": "根据决定与执行的责任区分手动、自动和智能控制",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 2",
+      "section": "必修基础",
+      "goal": "能按每次决策由谁作出、执行依据和是否使用推断判断控制方式。",
+      "explanation": "人工直接决定并执行时是手动控制。固定规则可以自动执行。称作智能控制时应说明用于识别或预测的依据和人在何处接管。自动执行也可能只是定时。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": []
+    },
+    {
+      "id": "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop",
+      "title": "在方框图上定位测量、执行和干扰",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 2",
+      "section": "必修基础",
+      "goal": "能根据是否测量被控结果判定开环或闭环，并说明测量点如何影响控稳。",
+      "explanation": "闭环需要把被控结果返回用于后续决定。使用传感器本身无法判定闭环，还要检查传感器读到的是否是要维持的结果。外部扰动可改变结果，从而触发反馈修正。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "必修 技术与设计2",
+          "location": "印刷第 99 页",
+          "grade": 10,
+          "unit": "控制及其设计",
+          "chapter": "2.2 控制系统的基本组成与工作过程",
+          "reference": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=106",
+          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tech.evaluate-a-controller-with-a-setpoint-and-repeatable-disturbance",
+      "title": "用目标范围和重复扰动验收简易控制装置",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与设计 2",
+      "section": "必修基础",
+      "goal": "区分被控量与操纵量，能根据设定值、试运行和对照记录判断控制效果。",
+      "explanation": "被控量是要维持的结果，操纵量是装置可改变的输入。用同一扰动比较恢复时间、越界大小与工作条件。装置健康、传感器可信与控制效果是不同的验收项。",
+      "source": "moe-senior-general-technology-2020",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "必修 技术与设计2",
+          "location": "印刷第 104 页",
+          "grade": 10,
+          "unit": "控制及其设计",
+          "chapter": "3.1 控制系统设计的一般过程",
+          "reference": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=111",
+          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tech.separate-scientific-evidence-technical-method-and-engineering-delivery",
+      "title": "区分科学证据、技术方法与工程交付",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与工程设计 1",
+      "section": "2025 年修订内容依据",
+      "goal": "结合一个项目说明事实解释、可重复的方法和在约束下交付系统分别解决了什么。",
+      "explanation": "科学证据说明一种现象和条件的关系。技术方法解决可实施的操作问题。工程需要确定目标与约束、组织多个部分并交付能通过验收的成果。三者在同一项目中可相互支持。",
+      "source": "senior-technology-engineering-2025-commentary",
+      "aliases": [
+        "通用技术",
+        "科学技术工程"
+      ]
+    },
+    {
+      "id": "tech.revise-the-problem-after-observing-different-users",
+      "title": "观察不同使用者后修订工程问题",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与工程设计 1",
+      "section": "2025 年修订内容依据",
+      "goal": "把早期方案偏好和用户任务分开，利用观察、模型和复测迭代问题定义。",
+      "explanation": "设计思维从实际使用者的任务出发。问题陈述应包含障碍、使用条件和可检查的结果。用低成本模型观察效果，再修订问题或方案；有分歧时保留证据和受影响者。",
+      "source": "senior-technology-engineering-2025-commentary",
+      "aliases": []
+    },
+    {
+      "id": "tech.trace-a-key-technical-breakthrough-to-verified-engineering-performance",
+      "title": "用证据解释关键技术怎样改善重点工程表现",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 10,
+      "unit": "技术与工程设计 1",
+      "section": "2025 年修订内容依据",
+      "goal": "区分工程总体目标、支撑它的关键技术及独立的验收证据。",
+      "explanation": "工程成果可由指标、现场条件、对照基准和持续运行共同说明。技术突破改变某个关键瓶颈。判断它的贡献需说明所比较的版本与条件，并把未证实的作用留为待检。",
+      "source": "senior-technology-engineering-2025-commentary",
+      "aliases": []
+    },
+    {
+      "id": "tech.choose-a-controller-against-reliability-power-and-maintenance-bounds",
+      "title": "按可靠性、功耗和维修条件选电子控制方案",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "电子控制技术与工程",
+      "section": "2025 年修订内容依据",
+      "goal": "从功能原型过渡到可部署的电子控制小系统，用可靠性指标和代价作选择。",
+      "explanation": "功能达标后还要核查重启恢复、失效处理、供电、安装尺寸与维修。功耗可按不同工作状态及其持续时间估算。选型时应说明每项必要门槛以及试验记录的代表范围。",
+      "source": "senior-technology-engineering-2025-commentary",
+      "aliases": []
+    },
+    {
+      "id": "tech.separate-critical-dependencies-from-staff-scheduling",
+      "title": "根据依赖关系找关键路径，再核查人员或设备限制",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程建模与实施方法",
+      "section": "2025 年修订内容依据",
+      "goal": "用项目步骤的时间、汇合和资源复用约束核算最早完工时间和变更影响。",
+      "explanation": "无资源冲突时，项目最早完工由最长依赖链决定。缩短非关键任务可能不改变交付时间。两项独立任务若必须共用同一台设备，则还需要安排互斥顺序。",
+      "source": "senior-technology-engineering-2025-commentary",
+      "aliases": []
+    },
+    {
+      "id": "tech.use-calibrated-root-zone-data-to-verify-an-irrigation-improvement",
+      "title": "用有代表性的根区测量核查灌溉改进",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 12,
+      "unit": "现代农业技术与工程",
+      "section": "2025 年修订内容依据",
+      "goal": "用样点校准、对照与服务结果解释智慧灌溉是否节水并满足需求。",
+      "explanation": "传感采样要代表根区和地块差异。对比应记录天气、作物阶段和灌溉量，核对传感读数与独立观测，再用相似地块的用水及灌溉达标情况评估改动。",
+      "source": "senior-technology-engineering-2025-commentary",
+      "aliases": []
+    },
+    {
+      "id": "tech.compare-equivalent-service-over-a-product-lifecycle",
+      "title": "按共同服务目标核查产品全生命周期的影响",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程建模与实施方法",
+      "section": "2025 年修订内容依据",
+      "goal": "从制备、使用、维修与退出环节追踪资源和维护影响，选取适合的比较口径。",
+      "explanation": "只比较购置或单次使用容易漏掉更换和废弃。先明确比较的服务单位和期限。改动可能将负担移到其他环节，应用可追溯记录逐项核查。",
+      "source": "senior-technology-engineering-2025-commentary",
+      "aliases": []
+    },
+    {
+      "id": "tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities",
+      "title": "用统一方向评分并检查决策矩阵对权重的敏感性",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程建模与实施方法",
+      "section": "2025 年修订内容依据",
+      "goal": "先确保各待比方案可行，按一致评分方向和透明权重比较，检验优先级变化是否改排名。",
+      "explanation": "把不同量纲转换为明示规则下可比的分数。分数越高统一代表越合适。在可行方案间求加权和，并用不同合理权重复算，确定排序是否稳健。",
+      "source": "senior-technology-engineering-2025-commentary",
+      "aliases": []
+    },
+    {
+      "id": "tech.adapt-a-benchmark-only-after-checking-service-conditions",
+      "title": "用相同口径选择标杆并核查可迁移条件",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程建模与实施方法",
+      "section": "2025 年修订内容依据",
+      "goal": "确定某项工程性能的参照样例，区分可学习的方法和不可直接复用的指标。",
+      "explanation": "标杆分析找可解释的参照和绩效差距。先比任务、计量方法和负荷，再解释为什么参照做法可能适用。找不到可比条件时，应另做匹配试验。",
+      "source": "senior-technology-engineering-2025-commentary",
+      "aliases": []
+    },
+    {
+      "id": "tech.estimate-a-cost-break-even-over-a-shared-service-period",
+      "title": "按统一服务期比较固定费、重复费和改造用量",
+      "subject": "技术与工程",
+      "band": "高中",
+      "grade": 11,
+      "unit": "工程建模与实施方法",
+      "section": "2025 年修订内容依据",
+      "goal": "在估算工程项目成本时区分一次性投入与每批费用，能复核阈值和估算假设。",
+      "explanation": "比较前先规定服务量、服务期及应计费用，再分别列出固定成本、变动成本和有时间条件的维护。用边界值检验在什么情况下应切换方案。",
+      "source": "senior-technology-engineering-2025-commentary",
+      "aliases": []
+    }
+  ],
+  "links": [
+    {
+      "prerequisite": "tech.test-a-technical-claim-against-its-purpose",
+      "unlocks": "tech.trace-a-technology-shift-through-work-and-resources",
+      "strength": "helpful",
+      "reason": "先界定使用目的，才能判断新工艺改善的是哪一环节。"
+    },
+    {
+      "prerequisite": "tech.test-a-technical-claim-against-its-purpose",
+      "unlocks": "tech.keep-a-design-trace-from-observed-need-to-instructions",
+      "strength": "helpful",
+      "reason": "能把设计目的转成可观察的行为，才能写出可检验的验收要求。"
+    },
+    {
+      "prerequisite": "science.compare-designs-two-criteria",
+      "unlocks": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs",
+      "strength": "helpful",
+      "reason": "先学会在共同限制下比较方案，再区分高分与达标是两个判断。"
+    },
+    {
+      "prerequisite": "tech.keep-a-design-trace-from-observed-need-to-instructions",
+      "unlocks": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs",
+      "strength": "helpful",
+      "reason": "把硬约束登记为验收条件，便于核对筛选依据。"
+    },
+    {
+      "prerequisite": "chemistry.link-polymer-structure-and-origin-to-relevant-material-tests",
+      "unlocks": "tech.match-material-and-joint-to-service-and-repair",
+      "strength": "helpful",
+      "reason": "结合材料的性能试验选择有直接证据的适用环境。"
+    },
+    {
+      "prerequisite": "tech.match-material-and-joint-to-service-and-repair",
+      "unlocks": "tech.choose-a-fabrication-process-from-part-function",
+      "strength": "helpful",
+      "reason": "材料和接合要求约束可采用的加工及检验方法。"
+    },
+    {
+      "prerequisite": "math.map-drawing-select-scale-to-fit-paper",
+      "unlocks": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "strength": "helpful",
+      "reason": "会在图上换算长宽后，更容易区分图形大小与标注的实物尺寸。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "tech.record-a-controlled-technical-trial-with-a-limit",
+      "strength": "helpful",
+      "reason": "分辨仪器精度、波动与操作错误有助于留下能复核的原始记录。"
+    },
+    {
+      "prerequisite": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs",
+      "unlocks": "tech.record-a-controlled-technical-trial-with-a-limit",
+      "strength": "helpful",
+      "reason": "从选型门槛写出试验要观察的指标。"
+    },
+    {
+      "prerequisite": "tech.record-a-controlled-technical-trial-with-a-limit",
+      "unlocks": "tech.evaluate-a-product-and-trace-permission-for-reuse",
+      "strength": "helpful",
+      "reason": "依据重复试验写可靠性，而不是直接从作品外观推断。"
+    },
+    {
+      "prerequisite": "physics.two-force-balance-object",
+      "unlocks": "tech.trace-load-through-a-structure-and-its-supports",
+      "strength": "helpful",
+      "reason": "先确定要分析的物体及其受力，再把作用沿各构件串联起来。"
+    },
+    {
+      "prerequisite": "physics.test-center-of-gravity-with-two-suspensions",
+      "unlocks": "tech.separate-tipping-from-material-or-joint-failure",
+      "strength": "helpful",
+      "reason": "重心的测量与投影能帮助分析静态倾覆的方向。"
+    },
+    {
+      "prerequisite": "tech.trace-load-through-a-structure-and-its-supports",
+      "unlocks": "tech.separate-tipping-from-material-or-joint-failure",
+      "strength": "helpful",
+      "reason": "载荷路径有助于找出试验中最先失效的部件。"
+    },
+    {
+      "prerequisite": "tech.separate-tipping-from-material-or-joint-failure",
+      "unlocks": "tech.build-a-structure-prototype-to-verify-one-load-case",
+      "strength": "helpful",
+      "reason": "先认识常见失效，再给样机订立可观察的验收判据。"
+    },
+    {
+      "prerequisite": "science.diagram-flowchart-decision",
+      "unlocks": "tech.read-a-process-by-prerequisites-and-resource-sharing",
+      "strength": "helpful",
+      "reason": "用流程图正确记录分支，再加入独立环节的并行和汇合。"
+    },
+    {
+      "prerequisite": "tech.read-a-process-by-prerequisites-and-resource-sharing",
+      "unlocks": "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence",
+      "strength": "helpful",
+      "reason": "有了先后与资源信息，才能定位等待为何发生。"
+    },
+    {
+      "prerequisite": "tech.set-a-system-boundary-and-track-shared-resources",
+      "unlocks": "tech.optimize-a-system-with-shared-bottlenecks-and-thresholds",
+      "strength": "helpful",
+      "reason": "先找出真正共享的资源以及服务接口，再判断整体瓶颈。"
+    },
+    {
+      "prerequisite": "tech.set-a-system-boundary-and-track-shared-resources",
+      "unlocks": "tech.classify-control-by-who-decides-and-what-is-observed",
+      "strength": "helpful",
+      "reason": "明确谁和什么装置在系统内，才能为决定与执行分别标明责任。"
+    },
+    {
+      "prerequisite": "it.senior-validate-a-feedback-loop-after-replacing-a-control-module",
+      "unlocks": "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop",
+      "strength": "helpful",
+      "reason": "用已验证的反馈回路辨别过程输入与对结果的反馈。"
+    },
+    {
+      "prerequisite": "tech.classify-control-by-who-decides-and-what-is-observed",
+      "unlocks": "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop",
+      "strength": "helpful",
+      "reason": "区分自动与智能之后，再按是否返回被控结果判断开环和闭环。"
+    },
+    {
+      "prerequisite": "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop",
+      "unlocks": "tech.evaluate-a-controller-with-a-setpoint-and-repeatable-disturbance",
+      "strength": "helpful",
+      "reason": "能识别回路每一环节后，才可区分调参、异常测量与真实环境变化。"
+    },
+    {
+      "prerequisite": "tech.trace-a-technology-shift-through-work-and-resources",
+      "unlocks": "tech.separate-scientific-evidence-technical-method-and-engineering-delivery",
+      "strength": "helpful",
+      "reason": "能够按用途和限制分析技术变迁，有助于进一步定位技术在工程中的职责。"
+    },
+    {
+      "prerequisite": "tech.keep-a-design-trace-from-observed-need-to-instructions",
+      "unlocks": "tech.revise-the-problem-after-observing-different-users",
+      "strength": "helpful",
+      "reason": "把用户观察写进可追溯记录，能区分改问题定义与改已经选择的部件。"
+    },
+    {
+      "prerequisite": "tech.record-a-controlled-technical-trial-with-a-limit",
+      "unlocks": "tech.trace-a-key-technical-breakthrough-to-verified-engineering-performance",
+      "strength": "helpful",
+      "reason": "先看试验的比较基准和有效范围，再判断某个环节的改进是否支持成果叙述。"
+    },
+    {
+      "prerequisite": "tech.evaluate-a-controller-with-a-setpoint-and-repeatable-disturbance",
+      "unlocks": "tech.choose-a-controller-against-reliability-power-and-maintenance-bounds",
+      "strength": "helpful",
+      "reason": "控制回路的功能验收是下一步比较可靠性和运行代价的前提。"
+    },
+    {
+      "prerequisite": "tech.read-a-process-by-prerequisites-and-resource-sharing",
+      "unlocks": "tech.separate-critical-dependencies-from-staff-scheduling",
+      "strength": "helpful",
+      "reason": "工程排程前要明确工序先后和共用资源。"
+    },
+    {
+      "prerequisite": "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop",
+      "unlocks": "tech.use-calibrated-root-zone-data-to-verify-an-irrigation-improvement",
+      "strength": "helpful",
+      "reason": "先确认测点能代表要维持的量，再把反馈思路迁移到多个地块。"
+    },
+    {
+      "prerequisite": "tech.match-material-and-joint-to-service-and-repair",
+      "unlocks": "tech.compare-equivalent-service-over-a-product-lifecycle",
+      "strength": "helpful",
+      "reason": "连接方式会改变维修、更换和回收选项，应计入长期比较。"
+    },
+    {
+      "prerequisite": "chemistry.compare-material-options-with-a-shared-service-unit-and-disposal-conditions",
+      "unlocks": "tech.compare-equivalent-service-over-a-product-lifecycle",
+      "strength": "helpful",
+      "reason": "用共同服务量比较材料有助于把维修频率和处置条件一起纳入。"
+    },
+    {
+      "prerequisite": "math.weighted-average-frequency",
+      "unlocks": "tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities",
+      "strength": "helpful",
+      "reason": "掌握权重参与合成分数的方法，可以解释某个指标怎样主导排序。"
+    },
+    {
+      "prerequisite": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs",
+      "unlocks": "tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities",
+      "strength": "helpful",
+      "reason": "先筛掉越过门槛的方案，再计算其余方案的加权分。"
+    },
+    {
+      "prerequisite": "tech.record-a-controlled-technical-trial-with-a-limit",
+      "unlocks": "tech.adapt-a-benchmark-only-after-checking-service-conditions",
+      "strength": "helpful",
+      "reason": "与外部标杆比较时同样需要控制关键条件并说明适用边界。"
+    },
+    {
+      "prerequisite": "math.compare-two-part-cost-plans-with-fixed-charge",
+      "unlocks": "tech.estimate-a-cost-break-even-over-a-shared-service-period",
+      "strength": "helpful",
+      "reason": "先学会在相同用量下比较固定费与单价，再将估算扩展到合同或维护期间。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tech.test-a-technical-claim-against-its-purpose.q1",
+      "topic": "tech.test-a-technical-claim-against-its-purpose",
+      "prompt": "学生说新做的文件夹有利于用一只手取出记录。哪条信息直接支持这个用途？",
+      "type": "choice",
+      "options": [
+        "封面用了三种颜色",
+        "同一批学生单手取出同样五张记录，用时更短且掉落次数减少",
+        "设计图包含四页"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "找与实际使用动作相对应的结果。",
+      "feedback": "用相同资料和相近的操作条件测得的时间、掉落次数，可以核对单手取用的目的。"
+    },
+    {
+      "id": "tech.test-a-technical-claim-against-its-purpose.q2",
+      "topic": "tech.test-a-technical-claim-against-its-purpose",
+      "prompt": "两款食堂推车都能通过宽走廊。一组想判断哪款便于在狭窄的转角转弯，怎样比较？",
+      "type": "choice",
+      "options": [
+        "记录两款的品牌和价格",
+        "请一个人评价哪个外观更像专业设备",
+        "在同一宽度和转角、相同载荷下比较通过次数和碰擦情况"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "理清任务改变后需要控制哪些条件。",
+      "feedback": "两车能通过宽走廊的结果无法说明狭窄转角的表现。固定路线和载荷后，转弯结果才可比。"
+    },
+    {
+      "id": "tech.trace-a-technology-shift-through-work-and-resources.q1",
+      "topic": "tech.trace-a-technology-shift-through-work-and-resources",
+      "prompt": "地方展馆有两份同规模作坊记录。换用脚踏装置后，工匠空出双手扶持材料，日处理件数上升。哪项说明有记录支持？",
+      "type": "choice",
+      "options": [
+        "装置改变了手脚分工，并在这两份记录中提高了日处理量",
+        "后来所有地方立即换掉了原工具",
+        "原工艺完全失去用途"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "把证据所及范围写到结论里。",
+      "feedback": "已记录的手脚分工和产量可以比较，跨地区普及和替代还需另查。"
+    },
+    {
+      "id": "tech.trace-a-technology-shift-through-work-and-resources.q2",
+      "topic": "tech.trace-a-technology-shift-through-work-and-resources",
+      "prompt": "村落改用循环用水设备，每批用水减少，但更换部件需去县镇购买。哪项最完整？",
+      "type": "choice",
+      "options": [
+        "节水足以证明整项改动在所有村落都合适",
+        "只比较每台设备的买价",
+        "同时记录每批节省的水和维修等待，向不同使用者核实实际影响"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "找到受益和新增依赖各自的证据。",
+      "feedback": "单位服务量的资源消耗和维护条件都影响选择，记录也要明确谁能够获得备件。"
+    },
+    {
+      "id": "tech.keep-a-design-trace-from-observed-need-to-instructions.q1",
+      "topic": "tech.keep-a-design-trace-from-observed-need-to-instructions",
+      "prompt": "展架原来在拥挤通道占地过宽。小组准备制作第二版。哪项应先定下来？",
+      "type": "choice",
+      "options": [
+        "第二版文件的封面颜色",
+        "作品介绍视频使用的背景乐",
+        "通道实际容许的最大占地，以及在该范围内要展示的物品数"
+      ],
+      "correct": 2,
+      "transfer": false,
+      "hint": "将困难改写成同时可以核验的限制和目标。",
+      "feedback": "最大占地和展示数量可作为后续画图、做样机及复测的依据。"
+    },
+    {
+      "id": "tech.keep-a-design-trace-from-observed-need-to-instructions.q2",
+      "topic": "tech.keep-a-design-trace-from-observed-need-to-instructions",
+      "prompt": "修正展架侧槽后，试装已能容纳更厚的标签，但说明书仍画着旧槽。怎样交付第二版？",
+      "type": "choice",
+      "options": [
+        "让说明书保留旧图，口头告诉老师",
+        "保存所改尺寸和试装结果，更新图样与操作说明，标明适配的标签范围",
+        "只把版本号改成三"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "别人需要哪些资料才知道何处改了、怎样使用？",
+      "feedback": "将需求、尺寸、试验和使用范围连在一起，接收者才可依据同一版本复核。"
+    },
+    {
+      "id": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs.q1",
+      "topic": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs",
+      "prompt": "活动架须宽度不超过60厘米，团队再比较重量。甲宽62厘米重1千克，乙宽59厘米重2千克，丙宽60厘米重2.5千克。应推荐哪款？",
+      "type": "choice",
+      "options": [
+        "甲，因为最轻",
+        "乙，因为达标方案中最轻",
+        "丙，因为宽度正好60"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "先按宽度筛选，再比较重量。",
+      "feedback": "等于60厘米也可行。乙和丙达标，其中乙较轻。"
+    },
+    {
+      "id": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs.q2",
+      "topic": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs",
+      "prompt": "同一支架要用于室内展示，下一批可能转到潮湿入口。哪种比较能说明改用地点后是否要重新选型？",
+      "type": "choice",
+      "options": [
+        "按新地点的必要防潮门槛先复测，再公布可行方案在重量、维修上的取舍",
+        "沿用原得分排名，室内室外尺寸一样",
+        "只比较两次采购总价，不记使用条件"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "想清新场地有无新增的失效条件。",
+      "feedback": "地点改变可使原先可行的方案无法使用。先核查硬约束，再用同一口径比较其他指标。"
+    },
+    {
+      "id": "tech.match-material-and-joint-to-service-and-repair.q1",
+      "topic": "tech.match-material-and-joint-to-service-and-repair",
+      "prompt": "展架的标牌每周更换，底架保留三年，标牌须完整拆出。选择哪种连接更合理？",
+      "type": "choice",
+      "options": [
+        "把标牌全部埋入凝固后无法拆开的填料",
+        "用与标牌规格匹配的可拆卡扣，核对重复拆装后是否松动",
+        "用最昂贵的材料把标牌和架焊成整体"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "考虑更换是不是正常使用的一部分。",
+      "feedback": "可拆连接让底架与可更换标牌分离，反复拆装仍须检查连接可靠性。"
+    },
+    {
+      "id": "tech.match-material-and-joint-to-service-and-repair.q2",
+      "topic": "tech.match-material-and-joint-to-service-and-repair",
+      "prompt": "旧方案用密实硬纸板作长期户外告示框。更换了表面防潮材料后，观察到雨后接缝周边仍软化。下一轮优先比较什么？",
+      "type": "choice",
+      "options": [
+        "保持外框尺寸，比较密封接缝与原接缝在同样淋水条件下的变化，并检查能否更换标牌",
+        "换一种颜色，同一天拍远景",
+        "把户外记录改成室内，沿用原结论"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "雨水是从主表面还是接缝影响样件？",
+      "feedback": "接缝可能决定实际耐潮效果。控制材料和其他条件比较接缝，并回查维护要求。"
+    },
+    {
+      "id": "tech.choose-a-fabrication-process-from-part-function.q1",
+      "topic": "tech.choose-a-fabrication-process-from-part-function",
+      "prompt": "团队只想先验证手推模型能否放入教室架的指定格位，最终承载尚未测试。此时优先做哪种样件？",
+      "type": "choice",
+      "options": [
+        "先做与外廓和使用接口一致的轻质样件，用它检查格位",
+        "先订购20个最终金属件再核对尺寸",
+        "完成表面着色即可证明装入"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "现在需要验证的是外廓还是最大承载？",
+      "feedback": "外廓和接口样件可用于核查尺寸适配，承载需要能代表最终材料与连接的样件另测。"
+    },
+    {
+      "id": "tech.choose-a-fabrication-process-from-part-function.q2",
+      "topic": "tech.choose-a-fabrication-process-from-part-function",
+      "prompt": "社团计划做12个功能相同的小定位片，首件已经制成。应何时复制其余11件？",
+      "type": "choice",
+      "options": [
+        "只要零件颜色一致即可批量制作",
+        "首件尺寸、孔位和装配方向经量测与实装后，确认过程可以重复",
+        "先复制全部，再把不合适的一批归为装饰件"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "找出进入批量前必须检查的可复验条件。",
+      "feedback": "配合和承载有关的尺寸是首件验收重点，实装可发现尺寸表未体现的干涉。"
+    },
+    {
+      "id": "tech.choose-and-read-a-view-for-the-information-to-be-built.q1",
+      "topic": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "prompt": "收纳盒需要报出从前到后的深度和左右总宽，图上按常用前、上、右三个方向投影。哪一种视图能同时给出这两项？",
+      "type": "choice",
+      "options": [
+        "正视图",
+        "右视图",
+        "俯视图"
+      ],
+      "correct": 2,
+      "transfer": false,
+      "hint": "俯视图相当于从盒子的上方看。",
+      "feedback": "俯视图保留左右宽度和前后深度。正视和右视都包含高度。"
+    },
+    {
+      "id": "tech.choose-and-read-a-view-for-the-information-to-be-built.q2",
+      "topic": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "prompt": "组装员把左右形状相似的两片撑板装反。材料尺寸已正确，设备还用低压指示灯显示状态。交付时如何减少同样错误？",
+      "type": "choice",
+      "options": [
+        "只给一张照片，使读者自行猜测零件方向",
+        "补装配图注明左右编号与配合面，线路核对另给低压电路连接图",
+        "在电路图里写零件长度，其余图都省略"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "装配方向和电路连接各需要哪种信息？",
+      "feedback": "装配图回答实体部件相对位置，线路图回答元件的电气连接。分开表达能减少歧义。"
+    },
+    {
+      "id": "tech.record-a-controlled-technical-trial-with-a-limit.q1",
+      "topic": "tech.record-a-controlled-technical-trial-with-a-limit",
+      "prompt": "要比较同一遮光板的两种安装角度，记录桌面照度。以下哪组记录最能说明角度的作用？",
+      "type": "choice",
+      "options": [
+        "甲角度在白天测，乙角度晚上测",
+        "在同一灯具、距离和背景光下换角度，多次测同一组位置",
+        "每组只记录自己觉得最舒服的一次"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "试验要让照度变化能追溯到哪一项改动？",
+      "feedback": "同时更换光源或测点会混入额外因素。保留相同条件下的重复读数才便于比较。"
+    },
+    {
+      "id": "tech.record-a-controlled-technical-trial-with-a-limit.q2",
+      "topic": "tech.record-a-controlled-technical-trial-with-a-limit",
+      "prompt": "样件在干燥室内三次都合格。团队要在报告写“雨天也适用”。下一步怎么做？",
+      "type": "choice",
+      "options": [
+        "保持当前结论范围，补充已约定的模拟湿况、验收办法和实测记录",
+        "把记录里的“室内”换成“室外”",
+        "删掉不确定项，只写最终推荐"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "现有三次重复代表了哪些条件？",
+      "feedback": "三次室内测量只支持已测试环境。换到湿况应按可复现的办法重新取证。"
+    },
+    {
+      "id": "tech.evaluate-a-product-and-trace-permission-for-reuse.q1",
+      "topic": "tech.evaluate-a-product-and-trace-permission-for-reuse",
+      "prompt": "班级评选一个公共图书架。哪份材料同时支持评价其可靠性和原创改动？",
+      "type": "choice",
+      "options": [
+        "只有展览当天的合影",
+        "只有设计者自评的最高分",
+        "多个时段的使用记录、原设计出处，以及标注自主新增细节的版本对比"
+      ],
+      "correct": 2,
+      "transfer": false,
+      "hint": "把表现证据和贡献证据分别找出来。",
+      "feedback": "运行记录支持可靠性判断，带出处的版本差异可核对自主改动。"
+    },
+    {
+      "id": "tech.evaluate-a-product-and-trace-permission-for-reuse.q2",
+      "topic": "tech.evaluate-a-product-and-trace-permission-for-reuse",
+      "prompt": "海报展上展示班级的新装置，其中装饰图样来源的公开许可尚未确认。如何改交付？",
+      "type": "choice",
+      "options": [
+        "先展出整份高清源文件，事后再查",
+        "保留设计评价和来源记录，发布团队自制或已获准的图样版本",
+        "删去图样来源的名字即可公开"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "公开材料应让接收者能看懂贡献和许可。",
+      "feedback": "保留记录便于追溯，发布版本应使用自己有权公布的材料，评价仍可引用经过确认的测试数据。"
+    },
+    {
+      "id": "tech.trace-load-through-a-structure-and-its-supports.q1",
+      "topic": "tech.trace-load-through-a-structure-and-its-supports",
+      "prompt": "小展桌的面板上放了一个展品，桌面由四条桌腿支持。哪条是展品附加载荷的主要传递路径？",
+      "type": "choice",
+      "options": [
+        "桌面→桌腿→地面",
+        "桌面→空中→标签",
+        "展品→地面→顶板"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "沿实体接触和连接向下跟踪。",
+      "feedback": "面板承接展品，载荷经桌腿传给地面。"
+    },
+    {
+      "id": "tech.trace-load-through-a-structure-and-its-supports.q2",
+      "topic": "tech.trace-load-through-a-structure-and-its-supports",
+      "prompt": "可折叠展架移走斜撑后，在相同侧推下由矩形歪成平行四边形。哪种改动最直接解决这个变形来源？",
+      "type": "choice",
+      "options": [
+        "增加无作用的贴纸",
+        "把展架上端说明牌减小但不改连接",
+        "把斜撑恢复并检查两端能传力，使受力平面得到三角支撑"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "找出侧向载荷此前经由哪个构件传递。",
+      "feedback": "斜撑恢复侧向传力和几何约束。在同等侧推下可以比较修复效果。"
+    },
+    {
+      "id": "tech.separate-tipping-from-material-or-joint-failure.q1",
+      "topic": "tech.separate-tipping-from-material-or-joint-failure",
+      "prompt": "展示架加相同重物后整体绕底边倒下，杆件和连接均未损坏。记录上应写主要发生了什么？",
+      "type": "choice",
+      "options": [
+        "材料熔化",
+        "倾覆失稳",
+        "连接处断裂"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "找有没有局部零件发生破坏。",
+      "feedback": "结构失去整体平衡而倒下，现象对应稳定性问题。"
+    },
+    {
+      "id": "tech.separate-tipping-from-material-or-joint-failure.q2",
+      "topic": "tech.separate-tipping-from-material-or-joint-failure",
+      "prompt": "两种底座尺寸不同，试验要判断沿前方的支撑范围是否提高抗倾覆能力。怎样设计比较？",
+      "type": "choice",
+      "options": [
+        "控制架高、载荷位置、地面和施力点，只改前方支撑范围，记脚刚离地时的力",
+        "一种装满、另一种空载，记谁先倒",
+        "一种推上边缘、另一种推底部，直接比较用力大小"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "比较的独立变量是什么，施力位置为何要固定？",
+      "feedback": "相同施力点和载荷条件能把结果归于支撑范围的变化。脚刚离地是可复查的失稳判据。"
+    },
+    {
+      "id": "tech.build-a-structure-prototype-to-verify-one-load-case.q1",
+      "topic": "tech.build-a-structure-prototype-to-verify-one-load-case",
+      "prompt": "要为教室设计墙边书架模型。设计图中哪项最关系到同伴能否重做承载试验？",
+      "type": "choice",
+      "options": [
+        "展板装饰颜色",
+        "书架创意的命名名单",
+        "标出支撑、连接、重物放置范围和观察变形的位置"
+      ],
+      "correct": 2,
+      "transfer": false,
+      "hint": "同伴需要知道怎样施加载荷和哪里读数。",
+      "feedback": "这些信息能明确力的传递与加载条件，便于重现实验。"
+    },
+    {
+      "id": "tech.build-a-structure-prototype-to-verify-one-load-case.q2",
+      "topic": "tech.build-a-structure-prototype-to-verify-one-load-case",
+      "prompt": "纸模型显示某种支撑减小变形。实物将使用不同的型材和连接，下一步如何评价？",
+      "type": "choice",
+      "options": [
+        "记录模型比较结果，在标明实际材料和接合方式的样件上重新核对载荷与位移",
+        "把模型读数直接乘长度比例便得出承重",
+        "把纸模型挂高一些就算实物测试"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "哪些尺寸之外的条件发生了变化？",
+      "feedback": "模型能支持设计方向，改变材料或连接后应以实物或有代表性的功能样件复验。"
+    },
+    {
+      "id": "tech.read-a-process-by-prerequisites-and-resource-sharing.q1",
+      "topic": "tech.read-a-process-by-prerequisites-and-resource-sharing",
+      "prompt": "展板组要准备照片和支架，再进行总装。两组人员、工具互相独立。哪个流程表达正确？",
+      "type": "choice",
+      "options": [
+        "先准备照片，必须结束后才做支架",
+        "照片与支架可同时准备，两者完成后总装",
+        "支架完成前就能完成包括支架在内的总装"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "找出总装依赖的两项产出。",
+      "feedback": "照片和支架相互不等待，但总装需等两条支路都完成。"
+    },
+    {
+      "id": "tech.read-a-process-by-prerequisites-and-resource-sharing.q2",
+      "topic": "tech.read-a-process-by-prerequisites-and-resource-sharing",
+      "prompt": "两条独立准备支路原来可并行。本周都需要唯一的压印机分别印10分钟，而且不能同时印。怎么改流程？",
+      "type": "choice",
+      "options": [
+        "压印步骤仍放在同一时段，等待数据改成零",
+        "把两条支路全部改成串行，因为存在一台共用机",
+        "只为使用压印机的步骤排互斥时段，其他独立步骤仍可并行"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "区分共同机器的时间约束和步骤自身的先后关系。",
+      "feedback": "需要串行的是争用同一机器的步骤，其他能并行的环节仍可并行。"
+    },
+    {
+      "id": "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence.q1",
+      "topic": "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence",
+      "prompt": "领资料要查登记表1分钟、在窗口等6分钟、领取1分钟。哪个数据最值得先观察以判断如何减少全程用时？",
+      "type": "choice",
+      "options": [
+        "窗口是否在同一时段接到很多人，以及无人办理时段",
+        "每本资料的封面颜色",
+        "登记台距门口的墙纸尺寸"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "比较每段时长，找占用最大的等待。",
+      "feedback": "六分钟排队是目前最大的时间项。记录人流和服务能力有助于判断怎样调度。"
+    },
+    {
+      "id": "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence.q2",
+      "topic": "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence",
+      "prompt": "移动检查环节后，交付时间从20分钟变成17分钟，返工从每十件1件变成每十件3件。如何判断变更的效果？",
+      "type": "choice",
+      "options": [
+        "只要17小于20就已经最优",
+        "用同一批量比较交付总时长、返工成本和交付质量，再决定是否采用",
+        "为新流程把返工环节从记录中去掉"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "时间缩短的同时发生了什么？",
+      "feedback": "时间与质量都受流程改变影响。统一记录返工可判断是否只是把工作推迟到交付后。"
+    },
+    {
+      "id": "tech.set-a-system-boundary-and-track-shared-resources.q1",
+      "topic": "tech.set-a-system-boundary-and-track-shared-resources",
+      "prompt": "要解释两个社团为什么同时预约后无法都使用同一活动室。系统边界至少纳入什么？",
+      "type": "choice",
+      "options": [
+        "两个预约入口、共用活动室和确认规则",
+        "只纳入一个入口",
+        "只纳入负责打印海报的人"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "找连接请求和结果的共享资源。",
+      "feedback": "两个入口的请求都依赖共用空间及其规则，需要一起分析。"
+    },
+    {
+      "id": "tech.set-a-system-boundary-and-track-shared-resources.q2",
+      "topic": "tech.set-a-system-boundary-and-track-shared-resources",
+      "prompt": "两个校园回收点分别测试一天都很顺畅。一同开放时，两点的分拣完成时间都延长。下一步先核对哪个接口？",
+      "type": "choice",
+      "options": [
+        "各自标识牌颜色",
+        "两点是否共用同一条运输任务或同一位分拣人员，以及其排队记录",
+        "两个点的宣传海报是否使用同样字体"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "同时运行才发生的现象可能来自哪种跨点依赖？",
+      "feedback": "共享车辆或分拣人员会让两个子系统相互影响。排队记录能检验这种解释。"
+    },
+    {
+      "id": "tech.optimize-a-system-with-shared-bottlenecks-and-thresholds.q1",
+      "topic": "tech.optimize-a-system-with-shared-bottlenecks-and-thresholds",
+      "prompt": "活动报名须经过核对和制卡，二者每小时分别最多处理30和20份，需求每小时25份。只把核对速度提到40份会怎样？",
+      "type": "choice",
+      "options": [
+        "整体产量稳定达到40份",
+        "整体稳定处理量仍受制卡的每小时20份限制",
+        "制卡自动升到25份"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "因每份都须通过两步，找最小能力。",
+      "feedback": "制卡能力未变，仍为处理量上界。"
+    },
+    {
+      "id": "tech.optimize-a-system-with-shared-bottlenecks-and-thresholds.q2",
+      "topic": "tech.optimize-a-system-with-shared-bottlenecks-and-thresholds",
+      "prompt": "制卡提高到30份，核对也是30份，装袋只能24份。现场要求每小时至少28份。新增两处同价设备分别能让核对或装袋提升10份。应先买哪一个？",
+      "type": "choice",
+      "options": [
+        "追加装袋，装袋34份后整体达到30份",
+        "追加核对，因为核对先做",
+        "两个都不买，三工序相加本来就过28份"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "不能把串联环节各自的处理量相加。",
+      "feedback": "先消除装袋限制。整体能力取30、30、34中的最小值30，满足需求。"
+    },
+    {
+      "id": "tech.classify-control-by-who-decides-and-what-is-observed.q1",
+      "topic": "tech.classify-control-by-who-decides-and-what-is-observed",
+      "prompt": "显示屏每天到17点由计时器自动关闭，无感知输入。哪项描述准确？",
+      "type": "choice",
+      "options": [
+        "系统是按固定时间执行的自动控制",
+        "只有老师直按按钮才算这次实际动作",
+        "定时意味着系统识别了房间里的人"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "看触发动作的依据。",
+      "feedback": "固定时间规则可以自动控制，但动作本身不表明具备环境识别。"
+    },
+    {
+      "id": "tech.classify-control-by-who-decides-and-what-is-observed.q2",
+      "topic": "tech.classify-control-by-who-decides-and-what-is-observed",
+      "prompt": "旧装置按定时开灯，新装置读取教室占用来自适应推断下节课是否需要提前开灯，同时允许老师覆盖决定。要证明两者差异，应该先看什么？",
+      "type": "choice",
+      "options": [
+        "外壳上是否贴着智能标签",
+        "核对相同时间但占用情况不同的记录、装置决策与人工覆盖条件",
+        "查看哪个装置的时钟更精确"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "比较条件不变或改变时决定是否随依据改变。",
+      "feedback": "行为和输入记录能说明系统是否用到了占用信息，人工覆盖则说明决策限制与责任。"
+    },
+    {
+      "id": "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop.q1",
+      "topic": "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop",
+      "prompt": "教室窗帘要维持讲桌照度。甲只在室外光照超过阈值时按预设角度关窗帘，乙测讲桌照度再调整窗帘。针对讲桌照度哪种具备反馈？",
+      "type": "choice",
+      "options": [
+        "两种都具备，因为都有传感器",
+        "只有乙，因为乙测量要维持的结果并用它调整",
+        "只有甲，因为室外照度先变化"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "读回的量是不是系统要维持的量？",
+      "feedback": "甲测到的是一个影响因素。乙把讲桌真实照度反馈到调整过程。"
+    },
+    {
+      "id": "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop.q2",
+      "topic": "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop",
+      "prompt": "讲桌照度闭环装置的传感器被书挡住，读数低而实际桌面较亮。哪种修正最能恢复可信反馈？",
+      "type": "choice",
+      "options": [
+        "把阈值设成读数的十倍",
+        "把传感器装到能代表讲桌光照的位置，并用可比测量验证挡书前后差异",
+        "停用测量，同时宣称仍是根据实时照度控制"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "关注测到的是桌面典型位置还是局部遮挡。",
+      "feedback": "反馈信号需代表被控量。换到代表性位置后应再用独立读数检验。"
+    },
+    {
+      "id": "tech.evaluate-a-controller-with-a-setpoint-and-repeatable-disturbance.q1",
+      "topic": "tech.evaluate-a-controller-with-a-setpoint-and-repeatable-disturbance",
+      "prompt": "低压台架用小风扇保持盒内温度。给定目标温度区间，控制器可改变风扇转速。哪项配对正确？",
+      "type": "choice",
+      "options": [
+        "被控量是风扇转速，操纵量是室外温度",
+        "被控量是盒内温度，操纵量是风扇转速",
+        "两者都是设定值"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "看系统要维持什么、能主动改变什么。",
+      "feedback": "温度是期望维持的结果，风扇转速是装置施加的输入。"
+    },
+    {
+      "id": "tech.evaluate-a-controller-with-a-setpoint-and-repeatable-disturbance.q2",
+      "topic": "tech.evaluate-a-controller-with-a-setpoint-and-repeatable-disturbance",
+      "prompt": "两版控制器在恒定环境都合格，要测试开启盒盖后的恢复表现。应如何验收？",
+      "type": "choice",
+      "options": [
+        "以同一初温和相同掀盖时长重复试验，记录首次回到范围及保持情况",
+        "旧版长时打开，新版短时打开，比谁先恢复",
+        "只记录操作员是否听到风扇声"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "比较两版时扰动强度和持续时间须相同。",
+      "feedback": "温度何时回归并保持才是判断恢复效果的数据，风扇声只反映某个元件的运行。"
+    },
+    {
+      "id": "tech.separate-scientific-evidence-technical-method-and-engineering-delivery.q1",
+      "topic": "tech.separate-scientific-evidence-technical-method-and-engineering-delivery",
+      "prompt": "校园计划减少窗边座位的眩光。有三份记录：甲测得光线入射方向与反光位置的关系，乙找到可重复调整遮光板角度的方法，丙在预算和通行约束下配置整个教室并完成验收。哪项最直接属于工程交付？",
+      "type": "choice",
+      "options": [
+        "甲的现象记录",
+        "丙的整体实施与验收",
+        "乙的局部调整方法"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "找哪份证据同时涉及整体实现、限制和接收结果。",
+      "feedback": "丙把技术方法放进实际使用系统，并对预算、通行和性能负责。"
+    },
+    {
+      "id": "tech.separate-scientific-evidence-technical-method-and-engineering-delivery.q2",
+      "topic": "tech.separate-scientific-evidence-technical-method-and-engineering-delivery",
+      "prompt": "一种集水部件在实验室对单个样件有效，现拟用于三栋条件各异的教学楼。哪项工作最能体现从技术方法走向工程？",
+      "type": "choice",
+      "options": [
+        "仅换一个项目名称",
+        "重复报道原样件的最好结果",
+        "按三栋楼确定面积、维护和溢流条件，统筹安装及验收，并保留不同边界下的运行数据"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "新场景的整体配置需要考虑哪些原试验之外的条件？",
+      "feedback": "工程应用要在当地实际限制下组合部件、安排维护并验证建成的整体。"
+    },
+    {
+      "id": "tech.revise-the-problem-after-observing-different-users.q1",
+      "topic": "tech.revise-the-problem-after-observing-different-users",
+      "prompt": "队伍提出“再添一块更大的标牌”。一周观察见新生主要在分岔处找不到下一个方向，原标牌字体本来就看得清。如何重写问题？",
+      "type": "choice",
+      "options": [
+        "购买规格最大的一块牌子",
+        "把问题写成“让初到者在分岔处找到下一个方向，并核对独立到达的比例”",
+        "统计原标牌有几种颜色即可"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "把想做的物件暂放一旁，说明访客做哪一步遇阻。",
+      "feedback": "问题陈述连接具体场景、需要解决的行动和验收指标，并留出多种办法。"
+    },
+    {
+      "id": "tech.revise-the-problem-after-observing-different-users.q2",
+      "topic": "tech.revise-the-problem-after-observing-different-users",
+      "prompt": "简易模型让从校门来的人都能找到借用点，值日生从另一栋楼来仍容易走错。下一轮怎样设计？",
+      "type": "choice",
+      "options": [
+        "只用首次表现最好的入场方向继续测试",
+        "依据两条路径的误判点改信息布置，请两类使用者分别复测并汇报",
+        "直接按所有人平均表现宣布方案完成"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "有哪一类使用者的任务还没有被满足？",
+      "feedback": "分路径保留数据能看见平均数掩盖的困难，并能检查下一版是否真正解决。"
+    },
+    {
+      "id": "tech.trace-a-key-technical-breakthrough-to-verified-engineering-performance.q1",
+      "topic": "tech.trace-a-key-technical-breakthrough-to-verified-engineering-performance",
+      "prompt": "展厅介绍我国某桥梁工程，重点分析更换伸缩部件后检修等待减少。一份材料是通车仪式报道，一份是同等交通条件下检修工时和可用性的对比记录。哪份直接支持该改善？",
+      "type": "choice",
+      "options": [
+        "检修工时和可用性对比记录",
+        "通车仪式报道",
+        "仅列部件生产地的照片"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "要证实的是建成事件，还是检修改善？",
+      "feedback": "对比记录针对所声称的性能，报道可补背景，不能替代工时数据。"
+    },
+    {
+      "id": "tech.trace-a-key-technical-breakthrough-to-verified-engineering-performance.q2",
+      "topic": "tech.trace-a-key-technical-breakthrough-to-verified-engineering-performance",
+      "prompt": "新一代工程检测设备在实验场把定位误差降低一半。拟写“大量实际场地均达到同样水平”。下一步要补什么？",
+      "type": "choice",
+      "options": [
+        "找一张更清晰的仪器照片",
+        "在有代表性的真实环境按相同误差定义复验，并注明工况和仍未覆盖的情形",
+        "只引用实验场误差最低的一次"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "实验场的误差能否代表不同场地的使用条件？",
+      "feedback": "工程落地要核对不同工况中的结果，报告时应归属事实、范围与证据。"
+    },
+    {
+      "id": "tech.choose-a-controller-against-reliability-power-and-maintenance-bounds.q1",
+      "topic": "tech.choose-a-controller-against-reliability-power-and-maintenance-bounds",
+      "prompt": "课堂提示器要求空载电流不超过30毫安，断电恢复后能重新执行。甲20毫安且十次均能恢复，乙25毫安但十次均需手动重启，丙45毫安且十次能恢复。哪项符合两个给定门槛？",
+      "type": "choice",
+      "options": [
+        "丙",
+        "乙",
+        "甲"
+      ],
+      "correct": 2,
+      "transfer": false,
+      "hint": "两项门槛须同时满足。",
+      "feedback": "甲同时满足空载电流上限和观察到的重启要求。更长期的可靠性还需增加样本。"
+    },
+    {
+      "id": "tech.choose-a-controller-against-reliability-power-and-maintenance-bounds.q2",
+      "topic": "tech.choose-a-controller-against-reliability-power-and-maintenance-bounds",
+      "prompt": "相同供电、同样的监测任务下，两模块工作电流分别为80和55毫安，空闲电流分别为4和20毫安。监测每小时工作6分钟，其余空闲。哪项判断有依据？",
+      "type": "choice",
+      "options": [
+        "甲平均约11.6毫安，乙约23.5毫安，甲的平均用电更低",
+        "乙工作电流较低，所以平均电流必定更低",
+        "两者平均均为各自工作电流的一半"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "分别将工作与空闲电流按时间比例加权。",
+      "feedback": "工作占10％。甲为80×0.1＋4×0.9＝11.6，乙为55×0.1＋20×0.9＝23.5。"
+    },
+    {
+      "id": "tech.separate-critical-dependencies-from-staff-scheduling.q1",
+      "topic": "tech.separate-critical-dependencies-from-staff-scheduling",
+      "prompt": "组装要等制件4小时和写测试卡6小时，二者可同时开始。两项都完成后，总装2小时。最早多久交付？",
+      "type": "choice",
+      "options": [
+        "12小时",
+        "8小时",
+        "6小时"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "等待两条支路何时全部完成，再加总装时间。",
+      "feedback": "最长支路6小时，总装2小时，最短工期8小时。"
+    },
+    {
+      "id": "tech.separate-critical-dependencies-from-staff-scheduling.q2",
+      "topic": "tech.separate-critical-dependencies-from-staff-scheduling",
+      "prompt": "若制件虽需4小时，却和写测试卡的前2小时都需占用同一工作台，而测试卡余下4小时可在别处完成，怎样排得最早？",
+      "type": "choice",
+      "options": [
+        "先制件再写测试卡，12小时完成总装",
+        "先让测试卡占用2小时，之后制件4小时和写卡余下4小时并行，再总装2小时",
+        "同时开始两项，假设工作台可以重复计时"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "先安排占用较短的一方，可把另一方占用时段与其余步骤重叠。",
+      "feedback": "测试卡占台在0–2小时，制件在2–6小时，同时完成写卡在2–6小时，最后总装至第8小时。先完成4小时制件再开始整段6小时写卡会到第12小时。"
+    },
+    {
+      "id": "tech.use-calibrated-root-zone-data-to-verify-an-irrigation-improvement.q1",
+      "topic": "tech.use-calibrated-root-zone-data-to-verify-an-irrigation-improvement",
+      "prompt": "菜园的湿度探头埋在滴头旁，离滴头较远的一半地块常干。哪项处理能改进控制依据？",
+      "type": "choice",
+      "options": [
+        "把滴头旁读数直接当作所有区域的平均",
+        "检查根区不同位置并校准探头，把代表性点位纳入决定",
+        "延长对同一点上传频率即可"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "变化来自读数的频率还是测点的空间位置？",
+      "feedback": "增加同一位置的频次不会改善空间代表性，应按灌溉分布和根区布点。"
+    },
+    {
+      "id": "tech.use-calibrated-root-zone-data-to-verify-an-irrigation-improvement.q2",
+      "topic": "tech.use-calibrated-root-zone-data-to-verify-an-irrigation-improvement",
+      "prompt": "新区用传感控制后比旧区少浇水。新区当周下雨更多。如何更有把握地判断新方案省水？",
+      "type": "choice",
+      "options": [
+        "再找天气和地块相近的比较，记录入水、湿度范围和作物阶段，并核查是否缺水",
+        "把新区数据除以二就当作无雨用水",
+        "只写减水百分数就可判定控制有效"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "雨量和水分达标结果都影响解释。",
+      "feedback": "可比的环境及结果可减小天气影响，避免把缺水或自然降雨造成的少浇误作节水。"
+    },
+    {
+      "id": "tech.compare-equivalent-service-over-a-product-lifecycle.q1",
+      "topic": "tech.compare-equivalent-service-over-a-product-lifecycle",
+      "prompt": "两种雨具挂袋每天容量相同。甲要每学期全部换掉，乙的内袋可换而框架能用三年。学校比较三年废弃量，起点相同，应统计什么？",
+      "type": "choice",
+      "options": [
+        "只称两种产品首次到货的重量",
+        "分别记录三年内更换的整件和部件、实际使用量以及回收去向",
+        "只数第一次不再订购的物件"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "把一次购买与持续使用的记录区分开。",
+      "feedback": "服务期一致后，才能完整比较重复更换和回收去向带来的差异。"
+    },
+    {
+      "id": "tech.compare-equivalent-service-over-a-product-lifecycle.q2",
+      "topic": "tech.compare-equivalent-service-over-a-product-lifecycle",
+      "prompt": "某设计减少了外壳重量，却增加了维修次数。要讨论两版对资源的影响，哪个指标有解释力？",
+      "type": "choice",
+      "options": [
+        "保持同样服务次数，比较初始材料、每次维修消耗及最终需处置的材料",
+        "只看第一件产品称出的重量",
+        "根据厂名给新方案更高的环保评分"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "找出新设计降低了哪个环节、又增加了哪个环节的消耗。",
+      "feedback": "比较服务总量一致时的全程材料账可避免把更频繁维修漏出结论。"
+    },
+    {
+      "id": "tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities.q1",
+      "topic": "tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities",
+      "prompt": "甲乙均满足硬约束。甲的易用性8、可维修性4，乙分别6、8，分数越高越好。两项权重相同，哪项结果正确？",
+      "type": "choice",
+      "options": [
+        "甲平均6、乙平均7，乙领先",
+        "两者相同，因都达标",
+        "甲领先，因为易用得分最高"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "把两项按相同权重合成，不要只看单项最高值。",
+      "feedback": "甲平均为6，乙平均为7。这里比较的是达标后的相对优劣。"
+    },
+    {
+      "id": "tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities.q2",
+      "topic": "tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities",
+      "prompt": "沿用甲得分8、4和乙得分6、8。新任务把易用性权重改为0.8，可维修性改为0.2。合计后怎样选？",
+      "type": "choice",
+      "options": [
+        "继续选乙，说明排名稳定",
+        "甲为7.2、乙为6.4，排名翻转，应说明选择依赖权重",
+        "两种权重都能直接证明甲永远较好"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "用同样的分数，只重算权重。",
+      "feedback": "甲是8×0.8＋4×0.2＝7.2，乙为6×0.8＋8×0.2＝6.4。翻转说明应把优先级说清楚。"
+    },
+    {
+      "id": "tech.adapt-a-benchmark-only-after-checking-service-conditions.q1",
+      "topic": "tech.adapt-a-benchmark-only-after-checking-service-conditions",
+      "prompt": "团队比较两个物料领取柜。甲只统计物资齐全时的单人用时，乙还计入缺料重试。要用乙做标杆，第一步应做什么？",
+      "type": "choice",
+      "options": [
+        "用公开的最小用时直接排名",
+        "确定相同的任务和计时起止，分别记录齐全和缺料情况下的用时",
+        "只选装修较新的柜子"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "两个数字是不是回答了同一个问题？",
+      "feedback": "明确缺料重试和计时是否纳入，才能形成合理的服务时间差距。"
+    },
+    {
+      "id": "tech.adapt-a-benchmark-only-after-checking-service-conditions.q2",
+      "topic": "tech.adapt-a-benchmark-only-after-checking-service-conditions",
+      "prompt": "另一个校园的站点高峰等待短，但窗口数是本校三倍。预算只允许维持现有窗口，怎样借鉴？",
+      "type": "choice",
+      "options": [
+        "选取窗口条件相近的记录，再试用对方的流程组织方式，核对本校高峰等待",
+        "把对方最短等待写成本校验收目标而不解释条件",
+        "将所有改进归因于站点颜色"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "分清可以学习的流程与无法直接复制的资源。",
+      "feedback": "流程做法应在本校约束下验证。对方的指标可能同时受窗口数和做法影响。"
+    },
+    {
+      "id": "tech.estimate-a-cost-break-even-over-a-shared-service-period.q1",
+      "topic": "tech.estimate-a-cost-break-even-over-a-shared-service-period",
+      "prompt": "做教学材料盒。租工具一次花40元，另每盒2元。委托加工每盒6元且无固定费。两方式成本在多少盒相等？",
+      "type": "choice",
+      "options": [
+        "20盒",
+        "6盒",
+        "10盒"
+      ],
+      "correct": 2,
+      "transfer": false,
+      "hint": "列出两种方案的总成本，让它们相等。",
+      "feedback": "40＋2n＝6n，得到 n＝10。估算的前提是用量以相同规格的盒为单位。"
+    },
+    {
+      "id": "tech.estimate-a-cost-break-even-over-a-shared-service-period.q2",
+      "topic": "tech.estimate-a-cost-break-even-over-a-shared-service-period",
+      "prompt": "如果自制工具只够用六盒，第七盒起必须再租一次，仍预计做十盒。怎样调整报价比较？",
+      "type": "choice",
+      "options": [
+        "只计一次40元，和原估算相同",
+        "增加第二次40元，自制预计100元，委托仍60元",
+        "两种方案均按第二次租赁加40元"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "哪一方案在超过工具容量后会触发新增费用？",
+      "feedback": "自制用两次工具40＋40元，另10盒20元，共100元；委托的单价和十盒数量均未变。"
+    }
+  ]
+}
