@@ -9,3 +9,7 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 ## 普通话听指令与听故事
 
 八段脚本取自 Knowhow 原创诊断题，在本地用 Kokoro v1.0 的普通话音色 zf_xiaoxiao 合成。录音为单声道、24,000 Hz、16 位 PCM WAV。题目保留原编号，原文随作答反馈显示。模型和音色属于制作工具。 [Kokoro 模型卡](https://huggingface.co/hexgrad/Kokoro-82M) · [音色说明](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)
+
+## 艺术一至二年级听辨
+
+十段 `arts-g12-*.wav` 是 Knowhow 合成的短音型，采用 16,000 Hz 单声道 16 位 PCM WAV。强弱比较改变振幅，高低比较改变基频，快慢比较改变发音间隔，音色比较改变谐波配比。二拍与三拍用等间隔的合成音呈现不同重拍位置。录音与原创题目随 Knowhow 按项目许可证分发。

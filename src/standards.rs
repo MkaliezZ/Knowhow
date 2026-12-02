@@ -92,6 +92,11 @@ pub fn check(graph: &Catalog) -> Result<usize> {
         "劳动",
         include_str!("../content/standards/labor.json"),
     )?;
+    let arts = check_subject(
+        graph,
+        "艺术",
+        include_str!("../content/standards/arts.json"),
+    )?;
     let physical_education = check_subject(
         graph,
         "体育与健康",
@@ -105,6 +110,7 @@ pub fn check(graph: &Catalog) -> Result<usize> {
     Ok(senior_physical_education
         + physical_education
         + labor
+        + arts
         + engineering
         + politics
         + civics
@@ -141,6 +147,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 source.as_str(),
                 "moe-labor-2025" | "moe-senior-labor-plan-2025"
             ),
+            "艺术" => source == "moe-arts-2025",
             _ => true,
         };
         ensure!(current_source, "未知的{subject}修订课标来源 {source}");
@@ -155,7 +162,14 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
             ensure!(sections.insert(section), "课标 {source} 条款重复 {section}");
             if matches!(
                 subject,
-                "历史" | "生物" | "道德与法治" | "思想政治" | "技术与工程" | "劳动" | "体育与健康"
+                "历史"
+                    | "生物"
+                    | "道德与法治"
+                    | "思想政治"
+                    | "技术与工程"
+                    | "劳动"
+                    | "体育与健康"
+                    | "艺术"
             ) {
                 ensure!(
                     requirement
@@ -171,7 +185,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
             );
             if matches!(
                 subject,
-                "生物" | "道德与法治" | "思想政治" | "技术与工程" | "劳动" | "体育与健康"
+                "生物" | "道德与法治" | "思想政治" | "技术与工程" | "劳动" | "体育与健康" | "艺术"
             ) {
                 let anchored = requirement
                     .reference
@@ -182,6 +196,23 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 ensure!(
                     anchored && !pages.is_empty() && pages.iter().all(|p| *p > 0),
                     "{subject}条款 {section} 缺少原书印刷页或 PDF 页码"
+                );
+            }
+            if source == "moe-arts-2025" {
+                let page = requirement
+                    .printed_pages
+                    .as_ref()
+                    .and_then(|pages| pages.first());
+                let reference = page.map(|page| {
+                    format!(
+                        "{}#page={}",
+                        graph.sources[&source].url,
+                        u32::from(*page) + 3
+                    )
+                });
+                ensure!(
+                    reference.is_some() && requirement.reference == reference,
+                    "艺术条款 {section} 的链接与修订版印刷首页不符"
                 );
             }
             let mut seen = BTreeSet::new();
@@ -203,6 +234,18 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 has_basic |= !question.transfer;
                 has_transfer |= question.transfer;
                 let topic = &graph.topics[&question.topic];
+                if source == "moe-arts-2025" {
+                    ensure!(
+                        matches!(
+                            (requirement.stage, topic.grade),
+                            (Some(1), 1..=2)
+                                | (Some(2), 3..=5)
+                                | (Some(3), 6..=7)
+                                | (Some(4), 8..=9)
+                        ),
+                        "艺术条款 {section} 的题目 {id} 需要同学段的题证"
+                    );
+                }
                 if pe_course_goal {
                     let stage = match (topic.band.as_str(), topic.grade) {
                         ("小学", 1..=2) => 1,
@@ -303,6 +346,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 ) | ("物理", "moe-physics-2025" | "moe-senior-physics-2025")
                     | ("技术与工程", "moe-senior-general-technology-2020")
                     | ("劳动", "moe-labor-2025" | "moe-senior-labor-plan-2025")
+                    | ("艺术", "moe-arts-2025")
                     | (
                         "体育与健康",
                         "moe-pe-health-2025" | "moe-senior-pe-health-2025"
@@ -405,6 +449,45 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn arts_first_stage_preserves_page_and_same_stage_evidence() {
+        let input = include_str!("../content/standards/arts.json");
+        let graph = Catalog::embedded().unwrap();
+        let mapping: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(input).unwrap();
+        let rows = &mapping["moe-arts-2025"];
+        let first_stage: Vec<_> = rows.iter().filter(|row| row.stage == Some(1)).collect();
+        assert_eq!(first_stage.len(), 76);
+        for (discipline, counts) in [("音乐", [4, 18, 5, 6]), ("美术", [15, 15, 5, 8])] {
+            for (category, count) in ["内容要求", "学业要求", "学段目标", "学业质量"]
+                .into_iter()
+                .zip(counts)
+            {
+                let prefix = format!("第一学段 · {discipline} · ");
+                assert_eq!(
+                    first_stage
+                        .iter()
+                        .filter(|row| row.section.starts_with(&prefix)
+                            && row.section.contains(category))
+                        .count(),
+                    count,
+                    "{discipline} {category}"
+                );
+            }
+        }
+        assert_eq!(check_subject(&graph, "艺术", input).unwrap(), rows.len());
+
+        let mut changed: serde_json::Value = serde_json::from_str(input).unwrap();
+        changed["moe-arts-2025"][0]["stage"] = 2.into();
+        let error = check_subject(&graph, "艺术", &changed.to_string()).unwrap_err();
+        assert!(error.to_string().contains("需要同学段"));
+
+        changed["moe-arts-2025"][0]["stage"] = 1.into();
+        changed["moe-arts-2025"][0]["reference"] =
+            serde_json::Value::String(format!("{}#page=16", graph.sources["moe-arts-2025"].url));
+        let error = check_subject(&graph, "艺术", &changed.to_string()).unwrap_err();
+        assert!(error.to_string().contains("印刷首页不符"));
+    }
 
     const PE_SPORT_DIMENSIONS: [&str; 6] = [
         "基础知识与基本技能",
