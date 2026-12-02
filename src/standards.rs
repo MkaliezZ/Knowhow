@@ -667,6 +667,60 @@ mod tests {
     }
 
     #[test]
+    fn senior_physical_education_keeps_all_twenty_teaching_and_assessment_cases() {
+        let input = include_str!("../content/standards/physical-education-senior.json");
+        let graph = Catalog::embedded().unwrap();
+        let mapping: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(input).unwrap();
+        let source = "moe-senior-pe-health-2025";
+        let cases: BTreeMap<_, _> = mapping[source]
+            .iter()
+            .filter(|row| row.section.starts_with("附录 4 · "))
+            .map(|row| (row.section.as_str(), row))
+            .collect();
+        let pages: [&[u16]; 20] = [
+            &[98],
+            &[98, 99],
+            &[99],
+            &[99, 100],
+            &[100, 101],
+            &[101],
+            &[101, 102],
+            &[102, 103],
+            &[103],
+            &[103, 104],
+            &[104, 105],
+            &[105],
+            &[106],
+            &[106],
+            &[107, 108],
+            &[108, 109, 110],
+            &[110, 111],
+            &[112],
+            &[113, 114],
+            &[114, 115],
+        ];
+        assert_eq!(cases.len(), pages.len());
+        for (case, pages) in (1..).zip(pages) {
+            let kind = if case <= 11 {
+                "教学案例"
+            } else {
+                "评价案例"
+            };
+            let label = format!("附录 4 · {kind} · 案例{case}");
+            let row = cases[label.as_str()];
+            assert_eq!(row.printed_pages.as_deref(), Some(pages));
+            let reference = format!("{}#page={}", graph.sources[source].url, pages[0] + 3);
+            assert_eq!(row.reference.as_deref(), Some(reference.as_str()));
+            assert!(row.stage.is_none());
+            for id in row.topics.as_ref().unwrap() {
+                let topic = &graph.topics[id];
+                assert_eq!(topic.source, source);
+                assert_eq!(topic.band, "高中");
+            }
+        }
+    }
+
+    #[test]
     fn physical_education_core_and_cross_subject_examples_match_current_pages() {
         let input = include_str!("../content/standards/physical-education.json");
         let graph = Catalog::embedded().unwrap();
