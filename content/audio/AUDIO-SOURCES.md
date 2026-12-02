@@ -25,3 +25,7 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 ## 艺术八至九年级听辨
 
 两段 `arts-g89-theme-*.wav` 使用 16,000 Hz 单声道 16 位 PCM WAV。第一段的末句将原主题整体升高并保持节奏与相邻音程。第二段在中句改变主题结尾，随后转入下行的对比句。各音型独立创作和合成，随原创题按项目许可证分发。
+
+## 高中艺术选择性必修听辨
+
+`arts-g11-ensemble-balance.wav` 两遍使用同一段合成旋律。第二遍减弱旋律进入附近的持续声部。`arts-g11-audio-seam.wav` 比较同一合成音型在硬剪接和短交叉淡化下的效果，后段的高音标记保持同一时点。两段均为 Knowhow 用合成振荡音独立制作的 16,000 Hz 单声道 16 位 PCM WAV，随题按项目许可证分发。

@@ -36,6 +36,8 @@ pub fn wav(name: &str) -> Option<&'static [u8]> {
         "arts-g67-entry-02.wav",
         "arts-g89-theme-01.wav",
         "arts-g89-theme-02.wav",
+        "arts-g11-ensemble-balance.wav",
+        "arts-g11-audio-seam.wav",
         "english-reservation-01.wav",
         "english-reservation-02.wav",
         "chinese-instruction-01.wav",
