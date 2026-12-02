@@ -373,6 +373,15 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 mod tests {
     use super::*;
 
+    const PE_SPORT_DIMENSIONS: [&str; 6] = [
+        "基础知识与基本技能",
+        "技战术运用",
+        "体能",
+        "展示或比赛",
+        "规则与裁判方法",
+        "观赏与评价",
+    ];
+
     #[test]
     fn physical_education_core_and_cross_subject_examples_match_current_pages() {
         let input = include_str!("../content/standards/physical-education.json");
@@ -384,12 +393,12 @@ mod tests {
             .filter(|row| {
                 !matches!(
                     row.section.split(" · ").nth(1),
-                    Some("球类运动" | "田径类运动")
+                    Some("球类运动" | "田径类运动" | "体操类运动" | "水上或冰雪类运动")
                 )
             })
             .collect();
         assert_eq!(core.len(), 143);
-        assert_eq!(check_subject(&graph, "体育与健康", input).unwrap(), 346);
+        assert_eq!(check_subject(&graph, "体育与健康", input).unwrap(), 550);
         for (index, (name, counts)) in ["水平一", "水平二", "水平三", "水平四"]
             .into_iter()
             .zip([[13, 6, 7, 5], [18, 6, 6, 6], [19, 6, 7, 5], [19, 6, 8, 6]])
@@ -435,14 +444,6 @@ mod tests {
             .map(|row| (row.section.as_str(), row))
             .collect();
         let graph = Catalog::embedded().unwrap();
-        let dimensions = [
-            "基础知识与基本技能",
-            "技战术运用",
-            "体能",
-            "展示或比赛",
-            "规则与裁判方法",
-            "观赏与评价",
-        ];
         for (family, projects, original_pages, quality_counts) in [
             (
                 "球类运动",
@@ -469,7 +470,8 @@ mod tests {
                 let prefix = format!("{level} · {family} · ");
                 let relevant: Vec<_> = rows.keys().filter(|key| key.starts_with(&prefix)).collect();
                 assert_eq!(relevant.len(), 24 + 3 + quality_counts[index]);
-                for (dimension, page) in dimensions.into_iter().zip(original_pages[index]) {
+                for (dimension, page) in PE_SPORT_DIMENSIONS.into_iter().zip(original_pages[index])
+                {
                     let common = format!("{prefix}内容要求 · 总体要求 · {dimension}");
                     assert_eq!(
                         rows[common.as_str()].printed_pages.as_deref(),
@@ -488,6 +490,94 @@ mod tests {
                         );
                     }
                 }
+            }
+        }
+    }
+
+    #[test]
+    fn physical_education_keeps_gymnastics_and_water_or_snow_original_columns() {
+        let mapping: BTreeMap<String, Vec<Requirement>> =
+            serde_json::from_str(include_str!("../content/standards/physical-education.json"))
+                .unwrap();
+        let rows: BTreeMap<_, _> = mapping["moe-pe-health-2025"]
+            .iter()
+            .map(|row| (row.section.as_str(), row))
+            .collect();
+        let graph = Catalog::embedded().unwrap();
+        let content_pages: [[&[u16]; 6]; 6] = [
+            [&[52], &[52], &[53], &[53], &[53], &[54]],
+            [&[55, 56], &[56], &[56], &[57], &[57], &[57]],
+            [&[59], &[60], &[60], &[60], &[60], &[61]],
+            [&[63], &[64], &[64], &[64], &[65], &[65]],
+            [&[67], &[67], &[68], &[68], &[68], &[68, 69]],
+            [&[70], &[71], &[71], &[71], &[71], &[71, 72]],
+        ];
+        let learning_pages: [[&[u16]; 3]; 6] = [
+            [&[54], &[54], &[54]],
+            [&[58], &[58], &[58]],
+            [&[61], &[61], &[61, 62]],
+            [&[65], &[65, 66], &[66]],
+            [&[69], &[69], &[69]],
+            [&[72], &[72], &[72]],
+        ];
+        let quality_pages = [
+            [113; 7],
+            [113; 7],
+            [114; 7],
+            [114, 114, 114, 114, 114, 115, 115],
+            [115; 7],
+            [115, 115, 115, 115, 115, 116, 116],
+        ];
+        for (index, (level, family, projects)) in [
+            ("水平二", "体操类运动", ["技巧运动", "低单杠运动", "韵律操"]),
+            ("水平三", "体操类运动", ["技巧运动", "低单杠运动", "韵律操"]),
+            ("水平四", "体操类运动", ["技巧运动", "低单杠运动", "健美操"]),
+            (
+                "水平二",
+                "水上或冰雪类运动",
+                ["速度滑冰", "高山滑雪", "蛙泳"],
+            ),
+            (
+                "水平三",
+                "水上或冰雪类运动",
+                ["速度滑冰", "高山滑雪", "蛙泳"],
+            ),
+            (
+                "水平四",
+                "水上或冰雪类运动",
+                ["速度滑冰", "高山滑雪", "蛙泳"],
+            ),
+        ]
+        .into_iter()
+        .enumerate()
+        {
+            let prefix = format!("{level} · {family} · ");
+            assert_eq!(
+                rows.keys().filter(|key| key.starts_with(&prefix)).count(),
+                34
+            );
+            for (dimension, pages) in PE_SPORT_DIMENSIONS.into_iter().zip(content_pages[index]) {
+                let section = format!("{prefix}内容要求 · 总体要求 · {dimension}");
+                assert_eq!(rows[section.as_str()].printed_pages.as_deref(), Some(pages));
+                for project in projects {
+                    let section = format!("{prefix}内容要求 · {project} · {dimension}");
+                    let row = rows[section.as_str()];
+                    assert_eq!(row.printed_pages.as_deref(), Some(pages));
+                    assert!(row.topics.as_ref().unwrap().iter().any(|id| {
+                        graph.topics[id].unit == project && graph.topics[id].section == level
+                    }));
+                }
+            }
+            for (item, pages) in learning_pages[index].into_iter().enumerate() {
+                let section = format!("{prefix}学业要求（{}）", item + 1);
+                assert_eq!(rows[section.as_str()].printed_pages.as_deref(), Some(pages));
+            }
+            for (item, page) in quality_pages[index].into_iter().enumerate() {
+                let section = format!("{prefix}学业质量（{}）", item + 1);
+                assert_eq!(
+                    rows[section.as_str()].printed_pages.as_deref(),
+                    Some(&[page][..])
+                );
             }
         }
     }
