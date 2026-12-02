@@ -92,9 +92,12 @@ function displayedGrade(topic, params) {
   for (const placement of topic.editions) {
     if ((edition && edition !== placement.name) || (volume && volume !== placement.volume)) continue;
     if (unit && unit !== (placement.unit || topic.unit) && unit !== placement.chapter) continue;
-    const year = placement.grade ?? topic.grade;
-    const schoolBand = placement.band ?? (year <= 6 ? '小学' : year <= 9 ? '初中' : '高中');
-    if (!band || band === schoolBand) grades.add(year);
+    const grade = placement.grade ?? topic.grade;
+    const [first, last] = placement.grade_range ?? [grade, grade];
+    for (let year = first; year <= last; year++) {
+      const schoolBand = placement.band ?? (year <= 6 ? '小学' : year <= 9 ? '初中' : '高中');
+      if (!band || band === schoolBand) grades.add(year);
+    }
   }
   if (grades.size > 1) return '适用多个年级';
   return `${grades.values().next().value ?? topic.grade} 年级`;

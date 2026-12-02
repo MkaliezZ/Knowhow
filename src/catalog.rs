@@ -53,6 +53,8 @@ pub struct Edition {
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub grade: Option<u8>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub grade_range: Option<[u8; 2]>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
     pub band: Option<String>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub unit: Option<String>,
@@ -62,6 +64,25 @@ pub struct Edition {
     pub reference: Option<String>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub reader: Option<String>,
+}
+
+impl Edition {
+    fn grades(&self, topic_grade: u8) -> std::ops::RangeInclusive<u8> {
+        let grade = self.grade.unwrap_or(topic_grade);
+        let [first, last] = self.grade_range.unwrap_or([grade, grade]);
+        first..=last
+    }
+
+    fn valid_grade_placement(&self, topic_grade: u8) -> bool {
+        let mut grades = self.grades(topic_grade);
+        !(grades.is_empty() || self.grade.is_some() && self.grade_range.is_some())
+            && grades.all(|grade| {
+                (1..=12).contains(&grade)
+                    && self.band.as_deref().is_none_or(|band| {
+                        band == band_for_grade(grade) || (grade == 6 && band == "初中")
+                    })
+            })
+    }
 }
 
 #[derive(Clone, Copy, Deserialize, Serialize, Eq, PartialEq)]
@@ -222,12 +243,13 @@ impl Filter {
     }
 
     pub fn matches_edition_level(&self, topic: &Topic, edition: &Edition) -> bool {
-        let grade = edition.grade.unwrap_or(topic.grade);
-        let band = edition
-            .band
-            .as_deref()
-            .unwrap_or_else(|| band_for_grade(grade));
-        self.matches_level(grade, band)
+        edition.grades(topic.grade).any(|grade| {
+            let band = edition
+                .band
+                .as_deref()
+                .unwrap_or_else(|| band_for_grade(grade));
+            self.matches_level(grade, band)
+        })
     }
 
     pub fn units_for<'a>(&'a self, topic: &'a Topic) -> impl Iterator<Item = &'a str> + 'a {
@@ -452,11 +474,7 @@ impl Catalog {
                     .all(|edition| !edition.name.trim().is_empty()
                         && !edition.volume.trim().is_empty()
                         && !edition.location.trim().is_empty()
-                        && edition.grade.is_none_or(|grade| (1..=12).contains(&grade))
-                        && edition.band.as_deref().is_none_or(|band| {
-                            let grade = edition.grade.unwrap_or(topic.grade);
-                            band == band_for_grade(grade) || (grade == 6 && band == "初中")
-                        })
+                        && edition.valid_grade_placement(topic.grade)
                         && edition
                             .unit
                             .as_ref()
@@ -962,6 +980,29 @@ mod tests {
         filter.volume = None;
         assert!(!graph.search(&filter).is_empty());
         filter.band = Some("初中".into());
+        assert!(graph.search(&filter).is_empty());
+    }
+
+    #[test]
+    fn teacher_book_grade_range_matches_every_listed_grade_and_band() {
+        let graph = Catalog::embedded().unwrap();
+        let mut filter = Filter {
+            subject: Some("体育与健康".into()),
+            band: Some("初中".into()),
+            edition: Some("沪教版体育与健康教师用书（五四学制）".into()),
+            volume: Some("羽毛球·网球全一册".into()),
+            unit: Some("六至八年级 · 羽毛球大单元".into()),
+            ..Filter::default()
+        };
+        for grade in 5..=9 {
+            filter.grade = Some(grade);
+            let matches = graph.search(&filter);
+            assert_eq!(matches.len(), if (6..=8).contains(&grade) { 2 } else { 0 });
+            assert!(matches.iter().all(|topic| topic.unit == "羽毛球"));
+        }
+
+        filter.grade = Some(6);
+        filter.band = Some("小学".into());
         assert!(graph.search(&filter).is_empty());
     }
 
