@@ -328,6 +328,10 @@ impl Catalog {
                 "体育与健康",
                 include_str!("../content/subjects/physical-education.json"),
             ),
+            (
+                "体育与健康",
+                include_str!("../content/subjects/physical-education-senior.json"),
+            ),
             ("语文", include_str!("../content/subjects/chinese.json")),
             ("英语", include_str!("../content/subjects/english.json")),
             ("物理", include_str!("../content/subjects/physics.json")),

@@ -97,7 +97,13 @@ pub fn check(graph: &Catalog) -> Result<usize> {
         "体育与健康",
         include_str!("../content/standards/physical-education.json"),
     )?;
-    Ok(physical_education
+    let senior_physical_education = check_subject(
+        graph,
+        "体育与健康",
+        include_str!("../content/standards/physical-education-senior.json"),
+    )?;
+    Ok(senior_physical_education
+        + physical_education
         + labor
         + engineering
         + politics
@@ -125,7 +131,12 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
         let current_source = match subject {
             "道德与法治" => source == "moe-civics-2025",
             "思想政治" => source == "moe-senior-politics-2025",
-            "体育与健康" => source == "moe-pe-health-2025",
+            "体育与健康" => {
+                matches!(
+                    source.as_str(),
+                    "moe-pe-health-2025" | "moe-senior-pe-health-2025"
+                )
+            }
             "劳动" => matches!(
                 source.as_str(),
                 "moe-labor-2025" | "moe-senior-labor-plan-2025"
@@ -245,6 +256,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                         | "moe-senior-politics-2025"
                         | "moe-senior-labor-plan-2025"
                         | "moe-senior-general-technology-2020"
+                        | "moe-senior-pe-health-2025"
                 ) {
                     ensure!(
                         topic.band == "高中" && (10..=12).contains(&topic.grade),
@@ -291,7 +303,10 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 ) | ("物理", "moe-physics-2025" | "moe-senior-physics-2025")
                     | ("技术与工程", "moe-senior-general-technology-2020")
                     | ("劳动", "moe-labor-2025" | "moe-senior-labor-plan-2025")
-                    | ("体育与健康", "moe-pe-health-2025")
+                    | (
+                        "体育与健康",
+                        "moe-pe-health-2025" | "moe-senior-pe-health-2025"
+                    )
                     | ("科学", "moe-science-2025")
                     | ("思想政治", "moe-senior-politics-2025")
                     | ("道德与法治", "moe-civics-2025")
@@ -399,6 +414,65 @@ mod tests {
         "规则与裁判方法",
         "观赏与评价",
     ];
+
+    #[test]
+    fn senior_physical_education_keeps_mandatory_numbering_and_quality_pages() {
+        let input = include_str!("../content/standards/physical-education-senior.json");
+        let graph = Catalog::embedded().unwrap();
+        let mapping: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(input).unwrap();
+        let source = "moe-senior-pe-health-2025";
+        let rows: BTreeMap<_, _> = mapping[source]
+            .iter()
+            .map(|row| (row.section.as_str(), row))
+            .collect();
+        assert_eq!(check_subject(&graph, "体育与健康", input).unwrap(), 29);
+
+        let fitness_pages = [14, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15];
+        let health_pages = [16, 16, 17, 17, 17, 17, 17, 17, 17];
+        for (branch, unit, pages) in [
+            (1, "体能", fitness_pages.as_slice()),
+            (2, "健康教育", health_pages.as_slice()),
+        ] {
+            for (item, page) in pages.iter().enumerate() {
+                let label = format!("必修必学 · {unit} · {branch}.{}", item + 1);
+                let row = rows[label.as_str()];
+                assert_eq!(
+                    row.printed_pages.as_deref(),
+                    Some(std::slice::from_ref(page))
+                );
+                assert!(
+                    row.topics
+                        .as_ref()
+                        .unwrap()
+                        .iter()
+                        .all(|id| graph.topics[id].unit == unit)
+                );
+            }
+        }
+        let fitness_quality: [&[u16]; 6] = [&[80], &[80], &[80], &[80, 81], &[81], &[81]];
+        for (index, pages) in fitness_quality.into_iter().enumerate() {
+            let label = format!(
+                "附录 2 · 体能 · 学业质量 {}-{}",
+                index / 2 + 1,
+                index % 2 + 1
+            );
+            assert_eq!(rows[label.as_str()].printed_pages.as_deref(), Some(pages));
+        }
+        for (index, pages) in [&[82][..], &[82], &[82, 83]].into_iter().enumerate() {
+            let label = format!("附录 2 · 健康教育 · 学业质量 {}", index + 1);
+            assert_eq!(rows[label.as_str()].printed_pages.as_deref(), Some(pages));
+        }
+        for row in rows.values() {
+            let page = row.printed_pages.as_ref().unwrap()[0];
+            let expected = format!("{}#page={}", graph.sources[source].url, page + 3);
+            assert_eq!(row.reference.as_deref(), Some(expected.as_str()));
+            assert!(row.stage.is_none());
+        }
+        let mut altered: serde_json::Value = serde_json::from_str(input).unwrap();
+        altered[source][0]["questions"][0] = "pe.adjust-posture-to-the-task.q1".into();
+        let error = check_subject(&graph, "体育与健康", &altered.to_string()).unwrap_err();
+        assert!(error.to_string().contains("需要高中题证"));
+    }
 
     #[test]
     fn physical_education_core_and_cross_subject_examples_match_current_pages() {
