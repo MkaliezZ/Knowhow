@@ -176,17 +176,23 @@ pub fn english_tables(
                 );
             }
             if item.scope == EnglishScope::TeachingCases {
-                ensure!(
-                    !is_senior
-                        && item.section.starts_with("附录 5 · 案例")
+                let valid_location = if is_senior {
+                    item.section.starts_with("附录 4 · 案例")
+                        && pages.iter().all(|page| (138..=174).contains(page))
+                        && matches!(item.grade_range, Some([10, 10] | [11, 11]))
+                } else {
+                    item.section.starts_with("附录 5 · 案例")
                         && pages.iter().all(|page| (143..=194).contains(page))
                         && matches!(
                             item.grade_range,
                             Some([3, 4] | [5, 6] | [7, 9] | [8, 8] | [9, 9])
                         )
+                };
+                ensure!(
+                    valid_location
                         && item.observation.is_some()
                         && (!item.recorded_diagnostic || row.is_some()),
-                    "义教英语教学案例 {} 缺有效原页、年级或课堂取证",
+                    "英语教学案例 {} 缺有效原页、年级或课堂取证",
                     item.section
                 );
             }
@@ -209,7 +215,7 @@ pub fn english_tables(
             if item.scope == EnglishScope::TeachingCases && row.is_none() {
                 ensure!(
                     preparatory_kinds.len() == 2,
-                    "义教英语教学案例 {} 缺课堂准备题",
+                    "英语教学案例 {} 缺课堂准备题",
                     item.section
                 );
             }
@@ -243,17 +249,16 @@ pub fn english_tables(
                     }
                 }
                 ensure!(!kinds.is_empty(), "英语条款 {} 缺题", item.section);
-                if !is_senior
-                    && matches!(
-                        item.scope,
-                        EnglishScope::Grammar
-                            | EnglishScope::CoreFeatures
-                            | EnglishScope::TeachingCases
-                    )
+                if item.scope == EnglishScope::TeachingCases
+                    || (!is_senior
+                        && matches!(
+                            item.scope,
+                            EnglishScope::Grammar | EnglishScope::CoreFeatures
+                        ))
                 {
                     ensure!(
                         kinds.len() == 2,
-                        "义教英语条款 {} 缺基础题或迁移题",
+                        "英语条款 {} 缺基础题或迁移题",
                         item.section
                     );
                 }
@@ -1043,6 +1048,67 @@ mod tests {
         let evidence = &counts[&(source.into(), EnglishScope::TeachingCases)];
         assert_eq!((evidence.with_questions, evidence.both_kinds), (25, 25));
         assert_eq!((evidence.observation_only, evidence.pending), (5, 0));
+    }
+
+    #[test]
+    fn senior_english_teaching_cases_keep_the_original_activities_and_grade_evidence() {
+        let graph = Catalog::embedded().unwrap();
+        let counts = english_tables(&graph).unwrap();
+        let source = "en-senior-2025";
+        let inventory: BTreeMap<String, EnglishInventory> =
+            serde_json::from_str(include_str!("../content/standards/english-inventory.json"))
+                .unwrap();
+        let cases: BTreeMap<_, _> = inventory[source]
+            .items
+            .iter()
+            .filter(|item| item.scope == EnglishScope::TeachingCases)
+            .map(|item| {
+                let (number, activity) = item
+                    .section
+                    .strip_prefix("附录 4 · 案例")
+                    .unwrap()
+                    .split_once(" · ")
+                    .unwrap();
+                let (number, activity) = (
+                    number.parse::<usize>().unwrap(),
+                    activity
+                        .split_once(' ')
+                        .unwrap()
+                        .0
+                        .parse::<usize>()
+                        .unwrap(),
+                );
+                ((number, activity), item)
+            })
+            .collect();
+        assert_eq!(cases.len(), 35);
+        let expected = [
+            (10, 138..=142, 3, &[][..]),
+            (11, 142..=148, 5, &[3, 5][..]),
+            (11, 148..=153, 7, &[5][..]),
+            (11, 153..=163, 11, &[8, 10, 11][..]),
+            (11, 163..=174, 9, &[6, 9][..]),
+        ];
+        for (case, (grade, pages, activities, classroom)) in (1..).zip(expected) {
+            for activity in 1..=activities {
+                let item = cases[&(case, activity)];
+                assert_eq!(item.grade_range, Some([grade, grade]));
+                assert!(
+                    item.printed_pages
+                        .as_deref()
+                        .unwrap()
+                        .iter()
+                        .all(|p| pages.contains(p))
+                );
+                assert_eq!(
+                    !item.preparatory_questions.is_empty(),
+                    classroom.contains(&activity)
+                );
+            }
+        }
+        let evidence = &counts[&(source.into(), EnglishScope::TeachingCases)];
+        assert_eq!((evidence.with_questions, evidence.both_kinds), (27, 27));
+        assert_eq!((evidence.observation_only, evidence.pending), (8, 0));
     }
 
     #[test]
