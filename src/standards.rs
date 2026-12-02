@@ -379,13 +379,23 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         let mapping: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(input).unwrap();
         let rows = &mapping["moe-pe-health-2025"];
-        assert_eq!(check_subject(&graph, "体育与健康", input).unwrap(), 143);
+        let core: Vec<_> = rows
+            .iter()
+            .filter(|row| {
+                !matches!(
+                    row.section.split(" · ").nth(1),
+                    Some("球类运动" | "田径类运动")
+                )
+            })
+            .collect();
+        assert_eq!(core.len(), 143);
+        assert_eq!(check_subject(&graph, "体育与健康", input).unwrap(), 346);
         for (index, (name, counts)) in ["水平一", "水平二", "水平三", "水平四"]
             .into_iter()
             .zip([[13, 6, 7, 5], [18, 6, 6, 6], [19, 6, 7, 5], [19, 6, 8, 6]])
             .enumerate()
         {
-            let same_level: Vec<_> = rows
+            let same_level: Vec<_> = core
                 .iter()
                 .filter(|row| row.stage == Some(index as u8 + 1))
                 .collect();
@@ -413,6 +423,73 @@ mod tests {
         altered["moe-pe-health-2025"][0]["stage"] = 2.into();
         let error = check_subject(&graph, "体育与健康", &altered.to_string()).unwrap_err();
         assert!(error.to_string().contains("同学段"));
+    }
+
+    #[test]
+    fn physical_education_keeps_ball_and_track_columns_and_original_pages() {
+        let mapping: BTreeMap<String, Vec<Requirement>> =
+            serde_json::from_str(include_str!("../content/standards/physical-education.json"))
+                .unwrap();
+        let rows: BTreeMap<_, _> = mapping["moe-pe-health-2025"]
+            .iter()
+            .map(|row| (row.section.as_str(), row))
+            .collect();
+        let graph = Catalog::embedded().unwrap();
+        let dimensions = [
+            "基础知识与基本技能",
+            "技战术运用",
+            "体能",
+            "展示或比赛",
+            "规则与裁判方法",
+            "观赏与评价",
+        ];
+        for (family, projects, original_pages, quality_counts) in [
+            (
+                "球类运动",
+                ["足球", "篮球", "乒乓球"],
+                [
+                    [27, 28, 28, 28, 29, 29],
+                    [31, 32, 32, 32, 33, 33],
+                    [35, 36, 36, 36, 37, 37],
+                ],
+                [7, 7, 6],
+            ),
+            (
+                "田径类运动",
+                ["100 米跑", "跳远", "掷实心球"],
+                [
+                    [40, 40, 41, 41, 41, 42],
+                    [43, 44, 44, 44, 45, 45],
+                    [47, 48, 48, 48, 49, 49],
+                ],
+                [7, 7, 7],
+            ),
+        ] {
+            for (index, level) in ["水平二", "水平三", "水平四"].into_iter().enumerate() {
+                let prefix = format!("{level} · {family} · ");
+                let relevant: Vec<_> = rows.keys().filter(|key| key.starts_with(&prefix)).collect();
+                assert_eq!(relevant.len(), 24 + 3 + quality_counts[index]);
+                for (dimension, page) in dimensions.into_iter().zip(original_pages[index]) {
+                    let common = format!("{prefix}内容要求 · 总体要求 · {dimension}");
+                    assert_eq!(
+                        rows[common.as_str()].printed_pages.as_deref(),
+                        Some(&[page][..])
+                    );
+                    for project in projects {
+                        let section = format!("{prefix}内容要求 · {project} · {dimension}");
+                        let row = rows[section.as_str()];
+                        assert_eq!(row.printed_pages.as_deref(), Some(&[page][..]));
+                        assert!(
+                            row.topics
+                                .as_ref()
+                                .unwrap()
+                                .iter()
+                                .any(|id| graph.topics[id].unit == project)
+                        );
+                    }
+                }
+            }
+        }
     }
 
     #[test]
