@@ -11,6 +11,7 @@ struct Requirement {
     reference: Option<String>,
     printed_pages: Option<Vec<u16>>,
     stage: Option<u8>,
+    grade: Option<u8>,
     topics: Option<BTreeSet<String>>,
     evidence_sources: Option<BTreeSet<String>>,
     evidence_subjects: Option<BTreeSet<String>>,
@@ -214,6 +215,15 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                     reference.is_some() && requirement.reference == reference,
                     "艺术条款 {section} 的链接与修订版印刷首页不符"
                 );
+                let grade = match section.split(" · ").nth(3) {
+                    Some("六年级") => Some(6),
+                    Some("七年级") => Some(7),
+                    _ => None,
+                };
+                ensure!(
+                    requirement.grade == grade,
+                    "艺术条款 {section} 的分年级标记不符"
+                );
             }
             let mut seen = BTreeSet::new();
             let mut evidence_topics = BTreeSet::new();
@@ -244,6 +254,10 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                                 | (Some(4), 8..=9)
                         ),
                         "艺术条款 {section} 的题目 {id} 需要同学段的题证"
+                    );
+                    ensure!(
+                        requirement.grade.is_none_or(|grade| grade == topic.grade),
+                        "艺术条款 {section} 的题目 {id} 需要同年级的题证"
                     );
                 }
                 if pe_course_goal {
@@ -461,6 +475,8 @@ mod tests {
             (1, "第一学段", "美术", [15, 15, 5, 8]),
             (2, "第二学段", "音乐", [6, 30, 5, 7]),
             (2, "第二学段", "美术", [18, 13, 5, 14]),
+            (3, "第三学段", "音乐", [7, 66, 5, 7]),
+            (3, "第三学段", "美术", [21, 35, 5, 11]),
         ] {
             let prefix = format!("{stage_name} · {discipline} · ");
             for (category, count) in ["内容要求", "学业要求", "学段目标", "学业质量"]
@@ -492,6 +508,23 @@ mod tests {
             serde_json::Value::String(format!("{}#page=16", graph.sources["moe-arts-2025"].url));
         let error = check_subject(&graph, "艺术", &changed.to_string()).unwrap_err();
         assert!(error.to_string().contains("印刷首页不符"));
+
+        let grade_six = rows.iter().position(|row| row.grade == Some(6)).unwrap();
+        let grade_seven = rows.iter().position(|row| row.grade == Some(7)).unwrap();
+        assert_eq!(rows.iter().filter(|row| row.grade == Some(6)).count(), 50);
+        assert_eq!(rows.iter().filter(|row| row.grade == Some(7)).count(), 51);
+
+        let mut split: serde_json::Value = serde_json::from_str(input).unwrap();
+        split["moe-arts-2025"][grade_six]["grade"] = 7.into();
+        let error = check_subject(&graph, "艺术", &split.to_string()).unwrap_err();
+        assert!(error.to_string().contains("分年级标记不符"));
+
+        let split_rows = &mut split["moe-arts-2025"];
+        split_rows[grade_six]["grade"] = 6.into();
+        split_rows[grade_six]["topics"] = split_rows[grade_seven]["topics"].clone();
+        split_rows[grade_six]["questions"] = split_rows[grade_seven]["questions"].clone();
+        let error = check_subject(&graph, "艺术", &split.to_string()).unwrap_err();
+        assert!(error.to_string().contains("需要同年级"));
     }
 
     const PE_SPORT_DIMENSIONS: [&str; 6] = [

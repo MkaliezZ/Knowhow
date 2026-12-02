@@ -30,10 +30,26 @@
 
 四位美术家的作品信息已用收藏机构核对。教师可从藏品页选用获准的图片用于观察；题库的描述、示意图与题目独立编写。[张择端《清明上河图》](https://www.dpm.org.cn/collection/paint/228226.html) · [米友仁《潇湘奇观图》](https://www.dpm.org.cn/collection/paint/228260.html) · [达·芬奇《蒙娜丽莎》](https://collections.louvre.fr/en/ark:/53355/cl010062370) · [梵高《星月夜》](https://www.moma.org/collection/works/79802) · [京剧非遗资料](https://ich.unesco.org/en/RL/peking-opera-00418)
 
-第三、第四学段的音乐和美术、舞蹈、戏剧和影视选项以及普通高中模块待继续逐项覆盖。学生用书册次和原页定位待补。
+## 第三学段
+
+六至七年级覆盖六项音乐任务和五项美术任务。内容要求、学段目标和学业质量按学段对照。按原书分别登记 50 项六年级学业要求和 51 项七年级学业要求，每条使用本年级的基础题和迁移题。[音乐原页](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190908007.pdf#page=27) · [美术原页](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190908007.pdf#page=62) · [学业质量](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190908007.pdf#page=105)
+
+| 分科 | 印刷页 | 内容要求 | 六年级学业要求 | 七年级学业要求 | 学段目标 | 学业质量 | 合计 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 音乐 | 内容和学业要求 23–25、29–30、33–34、36–37、40–41、44–45，目标 10，学业质量 102–103 | 7 | 33 | 33 | 5 | 7 | 85 |
+| 美术 | 内容和学业要求 59–64，目标 10–11，学业质量 105–106 | 21 | 17 | 18 | 5 | 11 | 72 |
+| 合计 | | 28 | 50 | 51 | 10 | 18 | 157 |
+
+新增六年级 31 个、七年级 33 个知识点，共 128 道题。6 道听辨题使用独立合成的音频练习切分律动、声部进入和动机变化，3 道读图题涉及附点节奏、画面构图或成角透视。新增 78 条先修关系，其中 14 条跨学科，覆盖数学的比例尺和数据表达、语文的人物分析、劳动的材料与分工、信息科技的来源核查与安全发布，以及体育与健康的动作表达。[录音来源](../audio/AUDIO-SOURCES.md) · [六至七年级课堂取证](../practice/arts-stage3.md)
+
+课堂作品可以从收藏机构观察文徵明与葛饰北斋的用线、构图和材料，再结合三种跨文化工艺实例讨论形式与用途。[故宫博物院《枯木疏篁图》](https://www.dpm.org.cn/collection/paint/231422.html) · [大都会艺术博物馆《神奈川冲浪里》](https://www.metmuseum.org/art/collection/search/45434) · [联合国教科文组织印尼蜡染](https://ich.unesco.org/en/RL/batik-of-indonesia-a-living-tradition-00170) · [日本和纸](https://ich.unesco.org/en/RL/washi-craftsmanship-of-traditional-japanese-hand-made-paper-02291) · [特拉韦拉陶器](https://ich.unesco.org/en/RL/artisanal-talavera-of-puebla-and-tlaxcala-mexico-and-ceramics-of-talavera-de-la-reina-and-el-puente-del-arzobispo-spain-making-process-01462)
+
+第四学段艺术选项、普通高中艺术模块、学生用书对照待补。
 
 ## 验收记录
 
 47 项 Rust 测试通过，格式、Clippy、`check` 和 `coverage --enforce` 通过。实际 HTTP 服务返回 459 次成功响应，覆盖 17 组年级和任务筛选、42 个知识点、84 道题各一次正确及错误作答、48 条关联的两端查询、十段音频完整与分段读取，以及上一版 SQLite 会话续答。本批关联逐条复核学习用途和建议年级。全库关系通过端点、重复边、建议年级及循环检查。
 
 第二学段加入后，47 项 Rust 测试、格式、Clippy、`check` 与 `coverage --enforce` 通过。实际 HTTP 服务返回 617 次成功响应，验证 29 组年级与任务筛选、54 个知识点、108 道题各一次正确和错误作答、74 条关系的两端查询、8 段音频完整与分段读取，以及上一版艺术会话续答。全库 13,636 条关系通过端点、重复边、建议年级和循环检查。新增关系逐条核对了教学用途。
+
+第三学段加入后，同一组 Rust 检查通过。两版服务共返回 673 次成功 HTTP 响应，验证 22 组年级与任务筛选、64 个知识点、128 道题各一次正确和错误作答、78 条关系的两端查询、6 段音频完整与分段读取、3 道读图题，以及上一版 SQLite 会话续答。全库 13,714 条关系通过结构检查，本批跨学科关系逐条核对了教学用途。
