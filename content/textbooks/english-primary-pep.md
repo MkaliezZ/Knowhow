@@ -1,6 +1,6 @@
 # 人教版小学英语（三年级起点）学生用书核对
 
-三年级两册按单元、复习和附录核页。四年级两册和五年级上册按各单元 C 项目及综合复习核页。五年级下册和六年级上册已逐页核对各单元正文、总复习及附录。每个可在线练习的定位关联一个已有基础题和迁移题的学习目标。题号在不同课中重复使用时按一个题号统计。[五年级下册逐页对照](english-primary-pep-grade5-lower.md) · [六年级上册逐页对照](english-primary-pep-grade6-upper.md)
+三年级两册按单元、复习和附录核页。四年级两册按各单元 C 项目及综合复习核页。五年级两册和六年级上册已逐页核对各单元正文、总复习及附录。每个可在线练习的定位关联一个已有基础题和迁移题的学习目标。题号在不同课中重复使用时按一个题号统计。[五年级上册逐页对照](english-primary-pep-grade5-upper.md) · [五年级下册逐页对照](english-primary-pep-grade5-lower.md) · [六年级上册逐页对照](english-primary-pep-grade6-upper.md)
 
 三年级学生用书与出版社配套音频采用了部分不同的单元名称。原有音频检索名称继续可用。下表使用学生用书当册目录与印刷页。[三上音频目录](https://www.pep.com.cn/zslth/yyptzy/xypep/3s/) · [三下音频目录](https://www.pep.com.cn/zslth/yyptzy/xypep/3x/)
 
@@ -235,19 +235,7 @@
 
 ### 五年级上册
 
-按国家平台正编图像的版本时间戳核对，同册正文图号比印刷页多五页。 [学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9f1cda77-2dc7-442b-82f1-97243f7ec39d&catalogType=tchMaterial&subCatalog=dzjc) · [目录页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/5.jpg)
-
-上一批核对 7 个活动或栏目，关联 7 个不同知识点。各编号单元的 C 项目和卷末复习均已抽取能够书面诊断的环节。课堂成品、演说表现、其他栏目及附录须分别核验。
-
-| 单元 | 栏目 | 印刷页 | 诊断题检验的任务 |
-| --- | --- | ---: | --- |
-| Unit 1 Different friends | C · Project · Make an album of your friends | [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/16.jpg) | 相册栏位分别填写兴趣、能力和外形，按所述特征选词。 |
-| Unit 2 My feelings | C · Project · Make a feelings book | [第 23 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/28.jpg) | 把真实的情绪线索同引起感受的事情配对。 |
-| Unit 3 Work and play | C · Project · Make a chart about work-play balance | [第 35 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/40.jpg) | 比较一周的学习与休闲安排，保留必要任务并留出可行的休息时间。 |
-| Unit 4 Healthy habits | C · Project · Make a healthy habits checklist | [第 47 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/52.jpg) | 用连续一周的勾选记录支持频率描述。 |
-| Unit 5 Food we eat | C · Project · Make a presentation about how a plant grows | [第 59 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/64.jpg) | 按生长图和记录组织先后顺序，用英语说明发生的变化。 |
-| Unit 6 Nature and us | C · Project · Write a welcome letter for a nature park | [第 71 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/76.jpg) | 给来访者的信中解释公园规则所保护的对象。 |
-| Revision New Year’s party | Revision · Read aloud and act it out | [第 74 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/79.jpg) | 围绕聚会邀请和准备工作读出安排，再确认能否参加。 |
+已核对新版学生用书的六个编号单元、总复习和附录。83 处可按栏目检索，涵盖同伴才艺与分工、感受与建议、课表和习惯、食物与植物、天气与游览。六个拼读页可试听和作答，附录歌曲及完整作品留课堂记录。[五年级上册逐页对照](english-primary-pep-grade5-upper.md)
 
 ### 五年级下册
 

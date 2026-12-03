@@ -261,3 +261,54 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | [english-pep5-lower-trip-order-listen-transfer.wav](english-pep5-lower-trip-order-listen-transfer.wav) | We have to meet the guide at ten. / The craft room is closed in the morning. Could we go after lunch? / Yes. Let's put it after lunch and keep the morning guide. |
 | [english-pep5-lower-travel-source-listen-basic.wav](english-pep5-lower-travel-source-listen-basic.wav) | We want to walk around Stone Town on Saturday. We know how to get there. / What do we still need to find out? / We need to see whether it will rain on Saturday. |
 | [english-pep5-lower-travel-source-listen-transfer.wav](english-pep5-lower-travel-source-listen-transfer.wav) | Last year's leaflet says the museum opens at nine. / Today's museum notice says Sunday visits start at eleven. We are going this Sunday. / Let's use the Sunday hours from today's notice. |
+
+## 人教版 PEP 五年级上册诊断录音
+
+44 段录音使用 Knowhow 独立编写的英语台词。以 Piper 1.8.0 和本页所列公有领域 LJSpeech 声线离线生成，为单声道、22,050 Hz、16 位 PCM WAV。对话用停顿区分轮次，拼读题在词之间留出听辨时间。[五年级上册教材定位](../textbooks/english-primary-pep-grade5-upper.md)
+
+| 录音文件 | 各轮台词 |
+| --- | --- |
+| [english-pep5-upper-classmate-intro-basic.wav](english-pep5-upper-classmate-intro-basic.wav) | Our new classmate is Leo. He wears round glasses and he can take good photos. / Could someone show Leo how to use our school map? He would like help with that. |
+| [english-pep5-upper-classmate-intro-transfer.wav](english-pep5-upper-classmate-intro-transfer.wav) | Nora writes short plays for fun. Her friend has seen two of them. / We don't know if she wants to read one aloud at the club. Ben, please ask her. |
+| [english-pep5-upper-festival-roles-basic.wav](english-pep5-upper-festival-roles-basic.wav) | I can make signs, but I can't lead the dance, said Ivy. / I can lead the dance, said Sam. Can you make the sign for our group? |
+| [english-pep5-upper-festival-roles-transfer.wav](english-pep5-upper-festival-roles-transfer.wav) | Ada can finish the poster before lunch. / The poster needs to go up at two. Ada will be at a piano lesson then. Who can hang it? |
+| [english-pep5-upper-ai-ay-basic.wav](english-pep5-upper-ai-ay-basic.wav) | Rain. / Stay. |
+| [english-pep5-upper-ai-ay-transfer.wav](english-pep5-upper-ai-ay-transfer.wav) | Brain, branch. / Spray, spring. |
+| [english-pep5-upper-different-plans-basic.wav](english-pep5-upper-different-plans-basic.wav) | Ming: Could we draw the sign first? I have the paper here. / Eva: The music room closes soon. Shall we practise the song first? / Ming: Yes, let's do that. We can draw after practice. |
+| [english-pep5-upper-different-plans-transfer.wav](english-pep5-upper-different-plans-transfer.wav) | Jo: I can meet on Thursday after school. I have the photos ready. / Leena: The art room is busy then. What about Friday before school by the library? / Jo: That works. I'll bring the photos. |
+| [english-pep5-upper-school-project-feeling-basic.wav](english-pep5-upper-school-project-feeling-basic.wav) | I wrote the beginning. There are still three parts to finish, and we need them tomorrow. I'm worried. |
+| [english-pep5-upper-school-project-feeling-transfer.wav](english-pep5-upper-school-project-feeling-transfer.wav) | We had different ideas about the display. I want to tell someone what happened first. / Can you listen for a minute, please? I can think about what to do afterwards. |
+| [english-pep5-upper-feelings-book-basic.wav](english-pep5-upper-feelings-book-basic.wav) | Ira was worried about reading the opening. Her partner offered to practise it with her after class. Ira felt calmer. |
+| [english-pep5-upper-feelings-book-transfer.wav](english-pep5-upper-feelings-book-transfer.wav) | Tia was excited to show her paper bridge. It fell off the desk and she looked upset. / Ali helped her put it back together. When it stood again, Tia smiled. |
+| [english-pep5-upper-ee-ea-basic.wav](english-pep5-upper-ee-ea-basic.wav) | Green. / Team. |
+| [english-pep5-upper-ee-ea-transfer.wav](english-pep5-upper-ee-ea-transfer.wav) | Week. / Clean. / Bread. |
+| [english-pep5-upper-weekly-schedule-basic.wav](english-pep5-upper-weekly-schedule-basic.wav) | On Wednesday we have music before lunch. Our art club meets after school that day. / Basketball club meets after school on Thursday. |
+| [english-pep5-upper-weekly-schedule-transfer.wav](english-pep5-upper-weekly-schedule-transfer.wav) | Ava has piano at four on Thursday. Her robot club used to meet on Thursday too. / The robot club now meets at three on Friday. Please keep the piano time as it is. |
+| [english-pep5-upper-weekend-regular-basic.wav](english-pep5-upper-weekend-regular-basic.wav) | I often put our books away on Saturday. This Saturday I'm going to the library afterwards. |
+| [english-pep5-upper-weekend-regular-transfer.wav](english-pep5-upper-weekend-regular-transfer.wav) | Nia: I usually help with breakfast on Sundays. / Lee: Can you set the table for lunch this Sunday? We will be back late. / Nia: Yes. I'll help at lunch this week. |
+| [english-pep5-upper-ie-igh-basic.wav](english-pep5-upper-ie-igh-basic.wav) | Pie. / Night. |
+| [english-pep5-upper-ie-igh-transfer.wav](english-pep5-upper-ie-igh-transfer.wav) | Tie. / Bright. / Sigh. |
+| [english-pep5-upper-habit-advice-basic.wav](english-pep5-upper-habit-advice-basic.wav) | During the reading break, please put your phone away. / After the break we will use the phones for a class photo. |
+| [english-pep5-upper-habit-advice-transfer.wav](english-pep5-upper-habit-advice-transfer.wav) | If the yard stays closed, you can use the indoor hall. / Before you leave the classroom, please tell your teacher where you are going. |
+| [english-pep5-upper-habit-checklist-basic.wav](english-pep5-upper-habit-checklist-basic.wav) | Elin: I left my water bottle at home twice this week. / Gus: I brought my water bottle. I forgot my library book yesterday. |
+| [english-pep5-upper-habit-checklist-transfer.wav](english-pep5-upper-habit-checklist-transfer.wav) | For our afternoon reading group, we take a short break at three. / A class may still be using the reading room. If it is, please take the break in the hall. |
+| [english-pep5-upper-oa-ow-basic.wav](english-pep5-upper-oa-ow-basic.wav) | Coat. / Grow. |
+| [english-pep5-upper-oa-ow-transfer.wav](english-pep5-upper-oa-ow-transfer.wav) | Road. / Show. / Crowd. |
+| [english-pep5-upper-food-order-basic.wav](english-pep5-upper-food-order-basic.wav) | What would you like for lunch? / I'd like noodles, please. / Would you like tea? / Water, please. No tea, thank you. |
+| [english-pep5-upper-food-order-transfer.wav](english-pep5-upper-food-order-transfer.wav) | Mei: One plate of dumplings and orange juice, please. / Pia: I'll have rice and water. / Pia: Could I have dumplings instead of rice? I'll still have water. / Server: Two plates of dumplings, then. Orange juice for Mei and water for Pia. |
+| [english-pep5-upper-farm-lunch-basic.wav](english-pep5-upper-farm-lunch-basic.wav) | Kim: Could I have a vegetable sandwich, please? / Omar: I'll have a bowl of soup. |
+| [english-pep5-upper-farm-lunch-transfer.wav](english-pep5-upper-farm-lunch-transfer.wav) | Two salads and two cups of water, please. / Can we change one salad to soup? Please keep the other salad and both cups of water. |
+| [english-pep5-upper-food-origin-basic.wav](english-pep5-upper-food-origin-basic.wav) | We sell these apples at the town market. A farm outside North Hill grows them. / The school kitchen uses some of them for fruit salad. |
+| [english-pep5-upper-food-origin-transfer.wav](english-pep5-upper-food-origin-transfer.wav) | River Farm grew these pears and sent some to the school. / The school cooks used the pears in a fruit dish for the fair. There was a stall at the market too. |
+| [english-pep5-upper-oo-vowels-basic.wav](english-pep5-upper-oo-vowels-basic.wav) | Book. / Foot. / Food. / Moon. |
+| [english-pep5-upper-oo-vowels-transfer.wav](english-pep5-upper-oo-vowels-transfer.wav) | Book. / Moon. / Wood. / Spoon. |
+| [english-pep5-upper-park-features-basic.wav](english-pep5-upper-park-features-basic.wav) | There is one pond near the east gate. There are two gardens near the west gate. |
+| [english-pep5-upper-park-features-transfer.wav](english-pep5-upper-park-features-transfer.wav) | The old map shows a bridge near the south gate. The bridge is by the north gate. / The two ponds on the map are correct. Please leave them both on the new map. |
+| [english-pep5-upper-park-project-basic.wav](english-pep5-upper-park-project-basic.wav) | Fir Park has a grove of pine trees. There is a short path into the grove. / Lake Park has a small lake and a wide grass area. |
+| [english-pep5-upper-park-project-transfer.wav](english-pep5-upper-park-project-transfer.wav) | The lake is still open for visitors today. / The bridge walk is off today, while staff check the bridge. |
+| [english-pep5-upper-forecast-update-basic.wav](english-pep5-upper-forecast-update-basic.wav) | It will rain at West Park this afternoon. Please move the outdoor reading there into its hall. / The morning talk at North Hall is unchanged. |
+| [english-pep5-upper-forecast-update-transfer.wav](english-pep5-upper-forecast-update-transfer.wav) | The first message said fog was likely all day. / The latest update says the fog should clear before lunch. The ten o'clock walk group will use the indoor room. / The two o'clock tour is still planned. |
+| [english-pep5-upper-al-au-aw-basic.wav](english-pep5-upper-al-au-aw-basic.wav) | Tall. / Pause. / Draw. |
+| [english-pep5-upper-al-au-aw-transfer.wav](english-pep5-upper-al-au-aw-transfer.wav) | Tall. / Lawn. / Tail. |
+| [english-pep5-upper-mixed-vowels-basic.wav](english-pep5-upper-mixed-vowels-basic.wav) | Brain. / Food. |
+| [english-pep5-upper-mixed-vowels-transfer.wav](english-pep5-upper-mixed-vowels-transfer.wav) | Tie. / Bright. / Show. |

@@ -1276,6 +1276,75 @@ mod tests {
     }
 
     #[test]
+    fn grade_five_english_first_volume_matches_original_pages_and_listening_activities() {
+        let graph = Catalog::embedded().unwrap();
+        let pages = "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image";
+        let verify = |chapter: &str, page: usize, listening: bool| {
+            let reference = format!("{pages}/{}.jpg", page + 5);
+            assert_pep_activity(&graph, 5, "五年级上册", chapter, &reference, listening);
+        };
+        let projects = [
+            "Make an album of your friends",
+            "Make a feelings book",
+            "Make a chart about work-play balance",
+            "Make a healthy habits checklist",
+            "Make a presentation about how a plant grows",
+            "Write a welcome letter for a nature park",
+        ];
+        for (index, project) in projects.iter().enumerate() {
+            let unit = index + 1;
+            let start = 2 + 12 * index;
+            for (chapter, offset, listening) in [
+                ("开篇活动", 1, false),
+                ("A · Let's talk", 2, true),
+                ("A · Let's learn", 3, false),
+                ("A · Let's spell", 4, true),
+                ("B · Let's talk", 5, true),
+                ("B · Let's learn", 6, unit == 4),
+                ("B · Read and write", 7, false),
+                ("C · Project · 准备与材料", 8, true),
+                ("C · Reading time", 10, false),
+            ] {
+                verify(
+                    &format!("Unit {unit} · {chapter}"),
+                    start + offset,
+                    listening,
+                );
+            }
+            verify(&format!("C · Project · {project}"), start + 9, false);
+        }
+        for (chapter, page, listening) in [
+            ("Unit 5 · C · Project · 植物生长步骤", 58, false),
+            ("总复习 · 角色分工与表演", 74, false),
+            ("总复习 · 听聚会筹备时间表", 74, true),
+            ("总复习 · 故事人物及感受", 75, false),
+            ("总复习 · 植物部位及食物", 75, false),
+            ("总复习 · 天气与户外行动", 75, false),
+            ("总复习 · 读聚会筹备来信", 76, false),
+            ("总复习 · 为同伴写建议便条", 76, false),
+            ("总复习 · 听辨拼读宾果", 77, true),
+            ("总复习 · 制作聚会海报", 77, false),
+            ("附录 3 · Vocabulary", 83, false),
+        ] {
+            verify(chapter, page, listening);
+        }
+        for (unit, (word_page, expression_page)) in
+            (1..).zip([(80, 87), (80, 87), (81, 87), (81, 88), (82, 88), (82, 88)])
+        {
+            verify(
+                &format!("附录 2 · Unit {unit} · Words in each unit"),
+                word_page,
+                false,
+            );
+            verify(
+                &format!("附录 4 · Unit {unit} · Useful expressions"),
+                expression_page,
+                false,
+            );
+        }
+    }
+
+    #[test]
     fn preparatory_listening_tasks_have_playable_audio_and_observation_criteria() {
         let kit: serde_json::Value =
             serde_json::from_str(include_str!("../content/practice/english-preparatory.json"))
