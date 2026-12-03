@@ -190,8 +190,17 @@
 | Appendices · Pronunciation guide · 相邻塞音的查表练习 | 模仿相邻塞音之间的自然衔接（听力） | [第 150 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/155.jpg) | — |
 | Appendices · Pronunciation guide · 单辅音 /k/ 与 /w/ | 连贯读出词首相邻的两个或三个辅音（听力） | [第 151 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/156.jpg) | — |
 
-附录已登记辅音连缀、词重音、口语库、语言注释、语法手册、词汇、专名与语音查阅。书后词汇、专名及动词三态仍待逐项建立练习。教材原图、课文、项目插画和原书录音由各自权利人持有，题面及录音脚本为 Knowhow 原创。 [配音脚本与来源](../audio/AUDIO-SOURCES.md#外研版初中英语八年级下册诊断录音)
+附录已登记辅音连缀、词重音、口语库、语言注释、语法手册、词汇、专名与语音查阅。书后词汇与专名可逐项练习。不规则动词三态仍待逐项建立练习。教材原图、课文、项目插画和原书录音由各自权利人持有，题面及录音脚本为 Knowhow 原创。 [配音脚本与来源](../audio/AUDIO-SOURCES.md#外研版初中英语八年级下册诊断录音)
 
 学生可从二十四节气记录解释本地实践的实际条件，也可以先看吐鲁番坎儿井的输水剖面，再用英语说明地下渠道的作用与来水约束。 [联合国教科文组织二十四节气决定](https://ich.unesco.org/en/Decisions/11.COM/10.b.6) · [吐鲁番坎儿井资料](https://whc.unesco.org/en/tentativelists/5347/)
 
 印刷第 75 页的国家平台原图仍待核对。同册第 104 页有该单元的可能性表达口语提示，题组由该页定位。
+
+
+### 书后词汇与专名逐项练习
+
+印刷第 138–141 页的 211 个单元词项、第 142–143 页的 46 个不同专名及文化用词均有一道基础题和一道迁移题。全部题面、选项和反馈为原创。第 144–148 页 A–Z 原页复用了 211 组单元词项练习，合计 468 处可单独筛选的入口、514 道去重题。 [各词对应的正式原页](english-junior-fltrp-grade8-lower-vocabulary.json)
+
+筛选本册的「附录词汇」或「附录专名」后可选「词项 · 词目」，也可在「附录 A–Z」选「字母表 · 词目」。白雪公主在人物条目和作品目录有两个原页，题组分别要求确认指称与填写作品名。二十四节气在填写时按教材核对数字和词形。 [专名原页第 142 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/147.jpg) · [专名原页第 143 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/148.jpg)
+
+天体分类、节气名称和地形题在教材用语的基础上核对了说明资料。 [NASA 冥王星](https://science.nasa.gov/dwarf-planets/pluto/) · [联合国教科文组织节气资料](https://ich.unesco.org/en/RL/the-twenty-four-solar-terms-knowledge-in-china-of-time-and-practices-developed-through-observation-of-the-suns-annual-motion-00647) · [生态环境部青藏高原资料](https://english.mee.gov.cn/Resources/publications/Whitep/202012/t20201210_812354.shtml) · [西藏自治区文化和旅游厅珠峰第二台阶资料](https://wlt.xizang.gov.cn/xwzx_69/wlyw/dsdt/202105/t20210520_202852.html)
