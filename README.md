@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 8,688 个知识点和 34,139 道诊断题。14,578 条关系中有 2,642 条跨学科。6,625 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围见[课程覆盖进度](content/standards/STATUS.md)。
+当前收录 16 个学科的 8,692 个知识点和 34,347 道诊断题。14,593 条关系中有 2,653 条跨学科。6,625 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围见[课程覆盖进度](content/standards/STATUS.md)。
 
 义教英语的 58 项语法项目和 12 项语音项目均有基础题与迁移题，语音题可播放录音。核心素养的 12 个分项配有在线题和课堂活动，三个年段的综合表现通过合作任务、口头交流和作品取证。[英语课标对照](content/standards/english.md) · [核心素养课堂活动](content/practice/english-core-features.md) · [语音课堂活动](content/practice/english-pronunciation.md)
 
@@ -19,6 +19,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 人教版 PEP 英语六年级上册的六个教学单元、总复习与附录查阅活动可按 72 处教材栏目检索。旅行、节日、健康、零用钱、航天和节能活动配有原创听力，附录 5 的 47 个不规则动词已核对题证。[六年级上册教材定位](content/textbooks/english-primary-pep-grade6-upper.md)
 
 人教版初中英语七年级上、下册分别有 113 和 107 处可独立测评的栏目，覆盖听说、语音、语法、读写、项目和附录。两册合计关联 343 道去重诊断题，七下不规则动词表的 100 个词有对应题证。[七年级上册逐页对照](content/textbooks/english-junior-pep-grade7-upper.md) · [七年级下册逐页对照](content/textbooks/english-junior-pep-grade7-lower.md)
+
+译林版初中英语七年级上下册有 234 处可筛选栏目，覆盖 16 个单元、4 个项目、配套练习与附录。两册关联 312 道唯一诊断题，含 208 道新编题与 78 段原创配音。七下附录 101 个不规则动词均有题证。[译林版七年级逐页对照](content/textbooks/english-junior-yilin-grade7.md)
 
 人教版初中英语八年级上、下册有 135 和 125 处可独立测评的栏目，两册合计关联 366 道去重诊断题。八上登记了语音页，八下每个单元的两组听说均可单独练习。不规则动词按教材附录的实际词形练习。 [八年级上册逐页对照](content/textbooks/english-junior-pep-grade8-upper.md) · [八年级下册逐页对照](content/textbooks/english-junior-pep-grade8-lower.md)
 

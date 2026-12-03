@@ -928,3 +928,88 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | english-pep-selective-work-stress-transfer.wav | We need the application form by noon. The reference can arrive on Friday as planned. |
 | english-pep-selective-career-references-basic.wav | The careers leaflet says a short interview is required. My friend says her interview was online. ／ I have not yet asked whether mine will be online too. |
 | english-pep-selective-career-references-transfer.wav | The tutor told us the workshop was likely to move. The programme page still lists room twelve on Friday. ／ I would like to take the course if the day stays the same. |
+
+## 译林版初中英语七年级诊断录音
+
+以下 78 段为 Knowhow 独立撰写的听辨脚本。使用 Piper 1.8.0 和英语 LJSpeech medium 合成，输出单声道、22,050 Hz、16 位 PCM。全角斜线标出额外停顿。[音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 音频 | 台词 |
+| --- | --- |
+| english-yilin7-animals-audio-basic.wav | A cat's whiskers help it sense nearby objects in low light. Its ears help it locate small sounds. |
+| english-yilin7-animals-audio-transfer.wav | Some bats make calls when they fly. The returning sound helps them find where nearby objects are. |
+| english-yilin7-camp-audio-basic.wav | If you see a nest, stay behind the bird screen. Take notes there. Do not walk up to the tree. |
+| english-yilin7-camp-audio-transfer.wav | If you find a young bird on the ground, step back. Tell a member of staff where you saw it. Please do not touch it or give it food. |
+| english-yilin7-clothes-audio-basic.wav | The white shirt is thin and lets air through. The green jacket can keep off light rain. |
+| english-yilin7-clothes-audio-transfer.wav | Both scarves look blue. The one for cold days is made of wool. On warmer days, visitors can try the lighter cotton scarf. |
+| english-yilin7-club-audio-basic.wav | The instrument club was on Tuesday at four. This week it moves to Thursday. The time is still four. |
+| english-yilin7-club-audio-transfer.wav | Photography starts at half past three on Monday. Badminton starts at three on Wednesday. The art room opens at half past four on Wednesday. |
+| english-yilin7-clusters-basic.wav | Plate. Plate. Plate. |
+| english-yilin7-clusters-transfer.wav | Seat. Sweet. Street. |
+| english-yilin7-diary-audio-basic.wav | A tree had fallen across the old path, so we took the path by the stream instead. |
+| english-yilin7-diary-audio-transfer.wav | After the talk we first walked to the old railway station. We tried the local food later, after lunch. |
+| english-yilin7-diphthongs-basic.wav | Pie. Sigh. Sow the seeds. Say. |
+| english-yilin7-diphthongs-transfer.wav | High, weigh. ／ Day, shy, toe. |
+| english-yilin7-ed-ending-basic.wav | Helped. Called. Wanted. |
+| english-yilin7-ed-ending-transfer.wav | Group one: washed, laughed. ／ Group two: moved, played. |
+| english-yilin7-fable-audio-basic.wav | One bird found a place under the roof. She called the second bird over, and they both stayed dry. |
+| english-yilin7-fable-audio-transfer.wav | Two mice shared a small cake. Each went home with some. ／ Two mice fought over a biscuit beside a ditch. It fell in before either could eat. |
+| english-yilin7-fantasy-audio-basic.wav | In the story, the wooden door can open once after the bell rings. A child waits near the door and starts counting the sounds. |
+| english-yilin7-fantasy-audio-transfer.wav | The little boat can point the way home. ／ Its arrow only lights up when someone stands on the boat. A strong wind can put the light out. |
+| english-yilin7-fest-audio-basic.wav | Before our spring dinner, my aunt and I bake bread together. ／ In our home, we make dumplings together for the Spring Festival. |
+| english-yilin7-fest-audio-transfer.wav | At our family meal, Grandpa tells a story about his childhood. ／ At our festival meal, each person reads a short story from a small book. |
+| english-yilin7-folk-audio-basic.wav | This kite has a bamboo frame covered with paper. Silk thread holds the pieces together. |
+| english-yilin7-folk-audio-transfer.wav | The thick card is for a greeting. The window design uses thin paper, so some light can go through it. |
+| english-yilin7-food-choice-audio-basic.wav | I like snacks that are soft and not very sweet. ／ I prefer sweet and crisp snacks. |
+| english-yilin7-food-choice-audio-transfer.wav | I was going to take some fruit, but I feel cold now. Could I have something warm and smooth? |
+| english-yilin7-fricatives-basic.wav | Group one: thank, thin. ／ Group two: then, those. ／ Group three: sink, sail. |
+| english-yilin7-fricatives-transfer.wav | Sack, shack, sock. |
+| english-yilin7-groups-basic.wav | When the moon rises, ／ the door opens. |
+| english-yilin7-groups-transfer.wav | If the lamp is on, ／ use the small door. ／ If it is off, ／ wait outside. |
+| english-yilin7-habit-audio-basic.wav | On school days, I ride my bike when it is dry. If it rains, I take the bus. I usually walk on Saturday. |
+| english-yilin7-habit-audio-transfer.wav | May here. I went for a walk after dinner last night. ／ Ben speaking. I usually go with May, but last night I stayed upstairs to finish my homework. |
+| english-yilin7-help-audio-basic.wav | I have the tools I need, but I cannot carry the table upstairs by myself. |
+| english-yilin7-help-audio-transfer.wav | I will bring the snacks. ／ We have the plates as well. We just need someone to set out the chairs before ten. |
+| english-yilin7-home-audio-basic.wav | Our home is on a hill. We share a kitchen with my aunt. ／ Our flat is beside a small canal, and we have a small kitchen of our own. |
+| english-yilin7-home-audio-transfer.wav | The bakery faces the main road. Walk past it. Our flat has an entrance behind the bakery, next to the courtyard. |
+| english-yilin7-intonation-basic.wav | The hill bus may run on Friday, but I am not sure. ／ On Friday? |
+| english-yilin7-intonation-transfer.wav | What time do we leave? ／ We leave at six. |
+| english-yilin7-lamp-audio-basic.wav | Today's lantern-making activity will take place in the hall inside the library. There is nothing on the outside steps in this weather. |
+| english-yilin7-lamp-audio-transfer.wav | The garden story talk has moved indoors. The lake walk is cancelled. The lantern display stays on the covered walkway. |
+| english-yilin7-land-audio-basic.wav | The forest edge walk begins at nine and stays on dry paths. The stream valley trail at two may be slippery after the rain. |
+| english-yilin7-land-audio-transfer.wav | On the east shore our morning guide will show a map of the lake edge. On the west shore we will listen for night sounds without a map. |
+| english-yilin7-letter-groups-basic.wav | Hood. Pool. Moon. |
+| english-yilin7-letter-groups-transfer.wav | Food. ／ Group one: stood, took. ／ Group two: spoon, broom. |
+| english-yilin7-library-audio-basic.wav | The reading room needs to stay quiet. Today, Grade Seven can discuss its project quietly in the meeting room. |
+| english-yilin7-library-audio-transfer.wav | The printer upstairs is being fixed today. Please use the printer next to the main desk on the first floor. |
+| english-yilin7-linking-basic.wav | Pick it up and put your pen back. |
+| english-yilin7-linking-transfer.wav | Move it near the door. |
+| english-yilin7-long-vowels-basic.wav | Group one: cave, wave. ／ Group two: hope, rope. |
+| english-yilin7-long-vowels-transfer.wav | Dive, drive. ／ Bride, bread, broad. |
+| english-yilin7-meet-audio-basic.wav | I am Ivy. I like running, and I want to learn to draw. ／ I am Eli. I can draw maps, and I want to join the running club. |
+| english-yilin7-meet-audio-transfer.wav | Niko can edit short videos and wants to learn to record sound. Faye can record sound and wants to learn to edit videos. |
+| english-yilin7-money-audio-basic.wav | We received six yuan today. The other ten yuan is due tomorrow. |
+| english-yilin7-money-audio-transfer.wav | I have twenty yuan now. I promised to pay back twelve yuan on Friday. I may get five more yuan at the weekend. |
+| english-yilin7-neighbour-audio-basic.wav | My neighbour lives in Room Four, on the eleventh floor. |
+| english-yilin7-neighbour-audio-transfer.wav | Please go to the annex, not the main building. We are in Room Three on the thirteenth floor. |
+| english-yilin7-rhyme-basic.wav | Sleep. House. Deep. Head. |
+| english-yilin7-rhyme-transfer.wav | My small dog waits beside the gate. ／ Late. Last. Gone. |
+| english-yilin7-river-audio-basic.wav | Our observation point is on the east bank of the river. We are not near its source or the sea here. |
+| english-yilin7-river-audio-transfer.wav | The smaller river runs from west to east. It joins the main river just south of the village. |
+| english-yilin7-sentence-stress-basic.wav | I thought Jin was bringing the red kite at noon. ／ The blue kite, please. Jin is bringing the blue one at noon. |
+| english-yilin7-sentence-stress-transfer.wav | Is the paper horse going on table three? ／ Table two. The paper horse goes on table two. |
+| english-yilin7-shop-audio-basic.wav | You can try the small grey raincoat or the larger blue one. ／ I will take the larger blue raincoat, please. |
+| english-yilin7-shop-audio-transfer.wav | I thought you wanted a scarf today. ／ Not now. I will take the waterproof shoes for the muddy path. |
+| english-yilin7-short-vowels-basic.wav | Lip, tip. |
+| english-yilin7-short-vowels-transfer.wav | Group one: hop, hot. ／ Group two: hut, hum. |
+| english-yilin7-stops-basic.wav | Bay, pay, bake. |
+| english-yilin7-stops-transfer.wav | Map, man, mat. |
+| english-yilin7-syllables-basic.wav | Garden. Garden. |
+| english-yilin7-syllables-transfer.wav | Small. Neighbourhood. Brown. |
+| english-yilin7-tour-audio-basic.wav | The main courtyard covers one thousand three hundred and five square metres. |
+| english-yilin7-tour-audio-transfer.wav | The tower is eighteen metres tall. The yard around it covers one thousand and eighty square metres. |
+| english-yilin7-trip-audio-basic.wav | We still leave at eight. Meet inside the school gate this time. Do not wait at the bus stop. |
+| english-yilin7-trip-audio-transfer.wav | The park is too wet. Group A will draw a map before lunch. After lunch, the group will interview a gardener at the glasshouse. |
+| english-yilin7-w-v-basic.wav | West. Vest. Wet. |
+| english-yilin7-w-v-transfer.wav | Wet vest. ／ White vest. ／ Warm jacket. |
+| english-yilin7-word-stress-basic.wav | Cinema. Cinema. |
+| english-yilin7-word-stress-transfer.wav | Family. Engineer. Animal. |
