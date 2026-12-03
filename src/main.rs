@@ -115,11 +115,15 @@ async fn main() -> Result<()> {
                     appendix.alphabetical_references
                 );
             }
-            let past = &vocabulary.fltrp_54_upper_grade_7_verbs;
-            println!(
-                "外研版五四学制英语七年级上册附录：不规则动词 {}/{} 项有基础与迁移题",
-                past.with_pair, past.expected
-            );
+            for (volume, verbs) in [
+                ("七年级上册", &vocabulary.fltrp_54_upper_grade_7_verbs),
+                ("七年级下册", &vocabulary.fltrp_54_lower_grade_7_verbs),
+            ] {
+                println!(
+                    "外研版五四学制英语{volume}附录：不规则动词 {}/{} 项有基础与迁移题",
+                    verbs.with_pair, verbs.expected
+                );
+            }
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"

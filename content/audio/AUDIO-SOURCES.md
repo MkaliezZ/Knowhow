@@ -1387,3 +1387,32 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-fltrp54-g7-upper-schwa-transfer.wav` | I saw a panda. I went to the park. |
 | `english-fltrp54-g7-upper-storylisten-basic.wav` | A gust took the paper lantern from Nia's hand. It fell below the steps. Nia ran down to fetch it. |
 | `english-fltrp54-g7-upper-storylisten-transfer.wav` | Omar lost his key on the way home. Then he noticed a flash near the flower bed. A crow picked it up, but it was only a bottle cap. |
+
+## 外研版五四学制七年级英语下册诊断音频
+
+这 22 段练习由 Knowhow 独立编写，使用 Piper 1.8.0 与 LJSpeech medium 合成。录音均为单声道 22,050 Hz、16 位 PCM。词音对照按实际合成的音素核对。 两段 used to／use to 采用音素控制示范自然连读。 [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 音频 | 原创台词 |
+| --- | --- |
+| `english-fltrp54-g7-lower-ch-basic.wav` | Chair. Chorus. Machine. |
+| `english-fltrp54-g7-lower-ch-transfer.wav` | Choose. Chef. School. |
+| `english-fltrp54-g7-lower-letter-i-basic.wav` | Kit. Kite. Bit. |
+| `english-fltrp54-g7-lower-letter-i-transfer.wav` | Lift. Time. Sit. |
+| `english-fltrp54-g7-lower-listen-note-basic.wav` | Sam noticed two new pupils looking for the library. She drew them a simple map. She doesn't know whether other pupils saw it. |
+| `english-fltrp54-g7-lower-listen-note-transfer.wav` | We put out new English shelf cards every week. Two readers later told us it was easier to find a book. We didn't ask everyone. |
+| `english-fltrp54-g7-lower-restaurant-audio-basic.wav` | Our trial breakfast menu is available on Saturday only. I think the apple porridge sounds nicer, but I haven't tasted it. |
+| `english-fltrp54-g7-lower-restaurant-audio-transfer.wav` | We have now installed two seats with step-free access. We may need more, but we will count how often these two are used first. |
+| `english-fltrp54-g7-lower-review-listen-basic.wav` | Jia timed two routes from the bus stop. Omar brought a map. The group will compare the results on Friday. |
+| `english-fltrp54-g7-lower-review-listen-transfer.wav` | Mei used to walk to school. She began taking the bus to arrive on time after rehearsals moved earlier. |
+| `english-fltrp54-g7-lower-safety-interview-basic.wav` | Tell me when it started, Robin. My ankle started to hurt after practice this afternoon. I haven't had it checked yet. |
+| `english-fltrp54-g7-lower-safety-interview-transfer.wav` | Dara said she felt dizzy during the game. The coach asked everyone to pause. Later he said he had spoken to the event first aider. We do not know the cause yet. |
+| `english-fltrp54-g7-lower-school-call-basic.wav` | Hello, this is Lin. Could we meet our new classmate on Tuesday morning? I have a lesson then. Let’s make it just after lunch on Tuesday, at the library door. All right. |
+| `english-fltrp54-g7-lower-school-call-transfer.wav` | Lee, the tour has moved from Wednesday to Thursday, still at four. You don’t need to find a map. Amy has one and will bring it. Can you tell the new student? |
+| `english-fltrp54-g7-lower-sh-basic.wav` | Ship. Sip. Chip. |
+| `english-fltrp54-g7-lower-sh-transfer.wav` | Wash. Watch. Dish. |
+| `english-fltrp54-g7-lower-transport-opinion-basic.wav` | The trial bus travelled two kilometres on Saturday. In my view, a smaller bus would be better for quiet streets. |
+| `english-fltrp54-g7-lower-transport-opinion-transfer.wav` | There have been two cycle trials this month. I think we should mark the narrow lanes before the next one. We haven't done that yet. |
+| `english-fltrp54-g7-lower-u-vowels-basic.wav` | Pull. Pool. |
+| `english-fltrp54-g7-lower-u-vowels-transfer.wav` | Put. Cut. Foot. |
+| `english-fltrp54-g7-lower-used-to-sound-basic.wav` | I used to read by the window. Now I read in the study. |
+| `english-fltrp54-g7-lower-used-to-sound-transfer.wav` | Did you use to ride a bike to school? |

@@ -172,6 +172,7 @@ pub struct Audit {
     pub fltrp_54_lower_grade_6: FltrpIndexedLexicon,
     pub fltrp_54_upper_grade_7: FltrpIndexedLexicon,
     pub fltrp_54_upper_grade_7_verbs: AppendixLevel,
+    pub fltrp_54_lower_grade_7_verbs: AppendixLevel,
     pub fltrp_54_grade_9: FltrpIndexedLexicon,
     words: usize,
     phrases: usize,
@@ -283,6 +284,12 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &FLTRP_54_UPPER_GRADE_7,
         )?,
         fltrp_54_upper_grade_7_verbs: audit_fltrp_54_upper_grade_7_verbs(graph, &terms)?,
+        fltrp_54_lower_grade_7_verbs: audit_verb_inventory(
+            graph,
+            &terms,
+            &FLTRP_54_LOWER_GRADE_7_VERBS,
+            include_str!("../content/textbooks/english-junior-fltrp-54-grade7-lower-verbs.json"),
+        )?,
         fltrp_54_grade_9: audit_fltrp_indexed_lexicon(graph, &terms, &FLTRP_54_GRADE_9)?,
         words,
         phrases: terms.len() - words,
@@ -903,16 +910,17 @@ impl IndexedAppendixBook {
     }
 
     fn matches_reference(&self, page: u16, reference: &str) -> bool {
-        let asset_path = format!(
-            "-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{}/transcode/image/{}.jpg",
-            self.asset,
-            page + self.page_offset
-        );
-        let url = reference.strip_suffix("?original=1").unwrap_or(reference);
-        ["https://r1", "https://r2", "https://r3"]
-            .iter()
-            .any(|&host| url.strip_prefix(host) == Some(asset_path.as_str()))
+        matches_textbook_image(self.asset, page + self.page_offset, reference)
     }
+}
+
+fn matches_textbook_image(asset: &str, image: u16, reference: &str) -> bool {
+    let asset_path =
+        format!("-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{asset}/transcode/image/{image}.jpg");
+    let url = reference.strip_suffix("?original=1").unwrap_or(reference);
+    ["https://r1", "https://r2", "https://r3"]
+        .iter()
+        .any(|&host| url.strip_prefix(host) == Some(asset_path.as_str()))
 }
 
 fn audit_fltrp_indexed_appendix(
@@ -1073,22 +1081,76 @@ fn audit_fltrp_indexed_lexicon(
     })
 }
 
+struct VerbAppendixBook {
+    label: &'static str,
+    edition: &'static str,
+    grade: u8,
+    volume: &'static str,
+    asset: &'static str,
+    page_offset: u16,
+    printed_entries: &'static [(u16, usize)],
+}
+
+const FLTRP_54_LOWER_GRADE_7_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "外研版五四学制七下",
+    edition: FLTRP_FIVE_FOUR_EDITION,
+    grade: 7,
+    volume: "七年级下册",
+    asset: "ac3cbaee-9cf9-4e47-838d-dd9b15683577.t/zh-CN/1789012286847",
+    page_offset: 6,
+    printed_entries: &[
+        (126, 17),
+        (127, 18),
+        (128, 18),
+        (129, 18),
+        (130, 17),
+        (131, 17),
+    ],
+};
+
 fn audit_fltrp_indexed_verbs(
     graph: &Catalog,
     terms: &BTreeMap<String, Vec<Evidence>>,
     book: &IndexedAppendixBook,
     verbs_json: &str,
 ) -> Result<AppendixLevel> {
+    audit_verb_inventory(
+        graph,
+        terms,
+        &VerbAppendixBook {
+            label: book.label,
+            edition: book.edition,
+            grade: book.grade,
+            volume: book.volume,
+            asset: book.asset,
+            page_offset: book.page_offset,
+            printed_entries: &[(152, 23), (153, 24), (154, 24), (155, 24), (156, 11)],
+        },
+        verbs_json,
+    )
+}
+
+fn audit_verb_inventory(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+    book: &VerbAppendixBook,
+    verbs_json: &str,
+) -> Result<AppendixLevel> {
     let label = book.label;
+    let expected: usize = book.printed_entries.iter().map(|(_, count)| count).sum();
     let inventory: FltrpVerbInventory = serde_json::from_str(verbs_json)
         .with_context(|| format!("读取{label}不规则动词原页索引"))?;
     ensure!(
-        inventory.verbs.len() == 106 && inventory.pages.keys().copied().eq(152..=156),
-        "{label}须登记第 152–156 页与 106 个不规则动词（be 合并两行）"
+        inventory.verbs.len() == expected
+            && inventory
+                .pages
+                .keys()
+                .eq(book.printed_entries.iter().map(|(page, _)| page)),
+        "{label}附录不规则动词的原页范围或总数不符（be 合并两行）"
     );
     for (&page, reference) in &inventory.pages {
         ensure!(
-            book.matches_reference(page, reference),
+            matches_textbook_image(book.asset, page + book.page_offset, reference),
             "{label}不规则动词第 {page} 页原图定位无效"
         );
     }
@@ -1158,7 +1220,9 @@ fn audit_fltrp_indexed_verbs(
     ensure!(
         seen.len() == inventory.verbs.len()
             && by_printed_page
-                == BTreeMap::from([(152, 23), (153, 24), (154, 24), (155, 24), (156, 11)]),
+                .iter()
+                .map(|(&page, &count)| (page, count))
+                .eq(book.printed_entries.iter().copied()),
         "{label}附录仍有不规则动词缺少逐项筛选和词形题证"
     );
     Ok(AppendixLevel {
@@ -1758,6 +1822,45 @@ mod tests {
         assert!(
             audit_fltrp_indexed_lexicon(&graph, &report.terms, book)
                 .is_err_and(|err| err.to_string().contains("年级、课标、分组或原页不符 frame"))
+        );
+    }
+
+    #[test]
+    fn five_four_grade_seven_lower_requires_the_two_printed_bear_participles() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let book = &super::FLTRP_54_LOWER_GRADE_7_VERBS;
+        assert_eq!(report.fltrp_54_lower_grade_7_verbs.with_pair, 105);
+        assert_eq!(
+            report.fltrp_54_lower_grade_7_verbs.by_printed_page[&126],
+            17
+        );
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("动词 · bear")
+            })
+            .unwrap();
+        scope.diagnostic_questions = vec![
+            "english.irregular-verb-forms-in-three-positions.fltrp8-lower-verb-bear-basic".into(),
+            "english.irregular-verb-forms-in-three-positions.z-appendix3-bear".into(),
+        ];
+        let error = super::audit_verb_inventory(
+            &graph,
+            &report.terms,
+            book,
+            include_str!("../content/textbooks/english-junior-fltrp-54-grade7-lower-verbs.json"),
+        )
+        .err()
+        .expect("the borrowed pair does not assess born");
+        assert!(
+            error
+                .to_string()
+                .contains("动词 bear 的正确答案缺少词形 born")
         );
     }
 
