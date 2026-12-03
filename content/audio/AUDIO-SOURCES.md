@@ -504,3 +504,104 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | [english-pep3-lower-u-e-transfer.wav](english-pep3-lower-u-e-transfer.wav) | Cut. / Cute. |
 | [english-pep3-lower-y-in-two-positions-basic.wav](english-pep3-lower-y-in-two-positions-basic.wav) | Yes. / My. |
 | [english-pep3-lower-y-in-two-positions-transfer.wav](english-pep3-lower-y-in-two-positions-transfer.wav) | Yellow. / Fly. |
+
+## 人教版初中英语七年级上下册诊断录音
+
+92 段由 Knowhow 编写并以 Piper 1.8.0 与本页所列 LJSpeech 声线离线合成。各读词和话轮之间有停顿。两条语流同化示范和 read 过去式在合成时给定目标音，按文中记号核对。文件为单声道、22,050 Hz、16 位 PCM WAV。
+
+[七年级上册逐页对照](../textbooks/english-junior-pep-grade7-upper.md) · [七年级下册逐页对照](../textbooks/english-junior-pep-grade7-lower.md)
+
+| 文件 | 台词或词例 |
+| --- | --- |
+| `english-pep7-lower-check-unchanged-spelling-and-changed-read-vowel-basic.wav` | Yesterday, I read（/red/） the note. |
+| `english-pep7-lower-check-unchanged-spelling-and-changed-read-vowel-transfer.wav` | Did you read the sign? ／ Yes, I read（/red/） it at noon. |
+| `english-pep7-lower-hear-a-decision-and-consequence-in-a-story-basic.wav` | Everyone thought the key was on the hook. ／ The traveller pointed to the empty hook. Only then did the group start looking for the key. |
+| `english-pep7-lower-hear-a-decision-and-consequence-in-a-story-transfer.wav` | Mira checked the labels before planting and found the two seed bags were mixed up. ／ Ren checked the date before hanging the play poster and found the hall was booked for a different day. |
+| `english-pep7-lower-hear-a-phone-invitation-and-confirm-basic.wav` | Hi, Maya. Are you free to meet at the park this afternoon? ／ Sorry, I'm practising for the school show today. How about tomorrow? |
+| `english-pep7-lower-hear-a-phone-invitation-and-confirm-transfer.wav` | Shall we meet by the pond at two fifteen? ／ The path to the pond is closed. Could we meet at the east gate at two thirty? ／ Yes, two thirty at the east gate. |
+| `english-pep7-lower-hear-animal-features-and-supported-jobs-basic.wav` | These seals have a layer of fat under the skin. It helps keep them warm in cold water. ／ You can see their sharp teeth in the next picture. |
+| `english-pep7-lower-hear-animal-features-and-supported-jobs-transfer.wav` | A duck's webbed feet help it paddle through water. ／ A camel's broad feet spread its weight over a larger area on soft sand. |
+| `english-pep7-lower-hear-exercise-frequency-in-the-same-week-basic.wav` | I swim on Tuesdays and Fridays. I often take a long walk on Saturday. |
+| `english-pep7-lower-hear-exercise-frequency-in-the-same-week-transfer.wav` | I'm Pat. I cycled four times in the last two weeks. ／ I'm Ren. I cycled three times this week. |
+| `english-pep7-lower-hear-the-amount-and-unit-of-a-food-order-basic.wav` | Would you like a pot of carrot soup? ／ Two bowls please. We don't need a whole pot. |
+| `english-pep7-lower-hear-the-amount-and-unit-of-a-food-order-transfer.wav` | You have one bowl of rice and two cups of tea on this ticket. ／ Could you make that two bowls of rice? The tea stays the same. |
+| `english-pep7-lower-hear-the-current-weather-and-the-next-warning-basic.wav` | It's sunny here on the coast now. ／ There may be showers in the hills later this morning. |
+| `english-pep7-lower-hear-the-current-weather-and-the-next-warning-transfer.wav` | The earlier report warned of possible strong winds this afternoon. ／ At nine, observers in the valley reported fog. The wind forecast hasn't changed. |
+| `english-pep7-lower-hear-what-a-trip-speaker-saw-firsthand-basic.wav` | I saw a small pump working at the plant. ／ Our guide said an old pipe broke last month. I wasn't there for that. |
+| `english-pep7-lower-hear-what-a-trip-speaker-saw-firsthand-transfer.wav` | I'm Sal. I was in the room when the lights went out. ／ I'm Jo. I arrived a minute later and heard about it from Sal. |
+| `english-pep7-lower-hear-which-actions-a-rule-requires-basic.wav` | Before you enter, you must sign in at the entrance. ／ You may bring your own badminton racket. |
+| `english-pep7-lower-hear-which-actions-a-rule-requires-transfer.wav` | If your group uses the projector, turn it off before you go. ／ You must not turn off the safety alarm. ／ Your group used the projector today. |
+| `english-pep7-lower-recognise-past-negative-contractions-basic.wav` | We found the path and reached the lake. ／ But we didn't see the bridge. |
+| `english-pep7-lower-recognise-past-negative-contractions-transfer.wav` | Mina wasn't at the workshop, but she did read the guide. |
+| `english-pep7-lower-sound-a-ai-ay-al-aw-basic.wav` | Track. ／ Truck. ／ Tray. |
+| `english-pep7-lower-sound-a-ai-ay-al-aw-transfer.wav` | Pay. ／ Paw. ／ Play. |
+| `english-pep7-lower-sound-a-aw-and-al-spellings-basic.wav` | Call. ／ Clay. ／ Draw. |
+| `english-pep7-lower-sound-a-aw-and-al-spellings-transfer.wav` | Walk. ／ Wake. ／ Chalk. |
+| `english-pep7-lower-sound-c-ck-g-and-x-basic.wav` | Call. ／ Cell. ／ Gel. |
+| `english-pep7-lower-sound-c-ck-g-and-x-transfer.wav` | Fix. ／ Gem. |
+| `english-pep7-lower-sound-ch-ph-sh-th-and-wh-basic.wav` | Shore. ／ Photo. ／ Chair. |
+| `english-pep7-lower-sound-ch-ph-sh-th-and-wh-transfer.wav` | Thorn. ／ Those. ／ Wheel. |
+| `english-pep7-lower-sound-e-ea-ee-and-context-basic.wav` | Bread. ／ Bead. ／ Seed. |
+| `english-pep7-lower-sound-e-ea-ee-and-context-transfer.wav` | Meat. ／ Sweat. ／ Seat. |
+| `english-pep7-lower-sound-ear-in-near-and-bear-basic.wav` | Hare. ／ Hear. |
+| `english-pep7-lower-sound-ear-in-near-and-bear-transfer.wav` | Wear. ／ Fear. ／ Share. |
+| `english-pep7-lower-sound-i-ie-y-in-different-positions-basic.wav` | Fry. ／ Free. ／ Fee. |
+| `english-pep7-lower-sound-i-ie-y-in-different-positions-transfer.wav` | Field. ／ Shield. ／ Style. |
+| `english-pep7-lower-sound-o-and-vowel-pair-variations-basic.wav` | Hoop. ／ Shook. ／ Scoop. |
+| `english-pep7-lower-sound-o-and-vowel-pair-variations-transfer.wav` | Grow. ／ Growl. |
+| `english-pep7-lower-sound-oa-and-ou-vowel-groups-basic.wav` | Coat. ／ Out. ／ Road. |
+| `english-pep7-lower-sound-oa-and-ou-vowel-groups-transfer.wav` | Shout. ／ Touch. ／ Cloud. |
+| `english-pep7-lower-sound-r-vowels-across-spellings-basic.wav` | First. ／ Far. ／ Turn. |
+| `english-pep7-lower-sound-r-vowels-across-spellings-transfer.wav` | Term. ／ Third. ／ Fur. |
+| `english-pep7-lower-sound-u-with-and-without-a-glide-basic.wav` | Cool. ／ Cube. ／ Cup. |
+| `english-pep7-lower-sound-u-with-and-without-a-glide-transfer.wav` | Mud. ／ Moon. ／ Music. |
+| `english-pep7-lower-use-phonetic-cues-to-recover-you-basic.wav` | Would you（合读） like to hear the story? |
+| `english-pep7-lower-use-phonetic-cues-to-recover-you-transfer.wav` | Don’t you（合读） want to try again? |
+| `english-pep7-upper-exchange-class-and-origin-basic.wav` | Are you in Class Two, Jay? ／ No, I'm in Class Three. ／ Where are you from? ／ I'm from Bristol. |
+| `english-pep7-upper-exchange-class-and-origin-transfer.wav` | I'm Lina from York. I'm in Seven B. ／ Hi, Lina. I'm Sam. I'm from Leeds and I'm in Seven A. |
+| `english-pep7-upper-hear-a-birthday-date-and-its-event-basic.wav` | My birthday is on June twelfth. ／ We can have the party on June twentieth. |
+| `english-pep7-upper-hear-a-birthday-date-and-its-event-transfer.wav` | We pencilled in March third for the party. ／ My birthday is on March thirteenth, but the hall is booked then. ／ The party is now confirmed for March thirtieth. |
+| `english-pep7-upper-hear-a-routine-with-fixed-or-optional-times-basic.wav` | I eat breakfast at seven thirty. A quarter to eight is when I leave for school. |
+| `english-pep7-upper-hear-a-routine-with-fixed-or-optional-times-transfer.wav` | I'm Noor. We start practice at four thirty here. ／ I'm Ed. We start at four thirty here too, but my clock is one hour ahead of yours. |
+| `english-pep7-upper-hear-club-signups-and-needed-skills-basic.wav` | Would you like to join the photo club? ／ Yes. Do I need my own camera? ／ No. You need one printed photo for the first meeting. We lend cameras. |
+| `english-pep7-upper-hear-club-signups-and-needed-skills-transfer.wav` | For the music club, please play a short piece on Wednesday. ／ For the photo club, put your name on the list by Wednesday. Then show us one photo at the Thursday meeting. |
+| `english-pep7-upper-hear-positive-and-negative-short-forms-basic.wav` | We're on the list for the choir. ／ So am I. |
+| `english-pep7-upper-hear-positive-and-negative-short-forms-transfer.wav` | Nell isn't here, but they're here already. |
+| `english-pep7-upper-hear-two-qualified-subject-opinions-basic.wav` | I'm Nora. Art is hard for me, but I enjoy drawing at home. ／ I'm Ben. Art is my favourite because I can work with clay. |
+| `english-pep7-upper-hear-two-qualified-subject-opinions-transfer.wav` | Eva here. Science reading takes me a long time, but I like the experiments. ／ I'm Hugo. I like reading about science. I only wish we had more time for the experiments. |
+| `english-pep7-upper-identify-the-relative-in-an-introduction-basic.wav` | This is my aunt, Carla. ／ This is her son Owen. ／ We've been in the same class since September. |
+| `english-pep7-upper-identify-the-relative-in-an-introduction-transfer.wav` | I'm Ivy. My mother Lila is by the window. ／ Her sister Jo is by the door. ／ Jo is Nina's mother. |
+| `english-pep7-upper-sound-diphthong-start-and-glide-basic.wav` | Late. ／ Light. ／ Loot. |
+| `english-pep7-upper-sound-diphthong-start-and-glide-transfer.wav` | Gown. ／ Grown. ／ Crown. |
+| `english-pep7-upper-sound-foot-and-goose-basic.wav` | Pull. ／ Pool. ／ Cool. |
+| `english-pep7-upper-sound-foot-and-goose-transfer.wav` | Soot. ／ Suit. ／ Foot. |
+| `english-pep7-upper-sound-hushing-affricates-and-two-th-sounds-basic.wav` | Sell. ／ Cheer. ／ Shell. |
+| `english-pep7-upper-sound-hushing-affricates-and-two-th-sounds-transfer.wav` | Jet. ／ Chess. ／ Thick. |
+| `english-pep7-upper-sound-i-e-and-a-basic.wav` | Pill. ／ Pen. ／ Peel. |
+| `english-pep7-upper-sound-i-e-and-a-transfer.wav` | Ten. ／ Tan. ／ Pen. |
+| `english-pep7-upper-sound-lot-and-thought-basic.wav` | Cot. ／ Caught. |
+| `english-pep7-upper-sound-lot-and-thought-transfer.wav` | Talk. ／ Tock. |
+| `english-pep7-upper-sound-nasals-and-liquid-consonants-basic.wav` | Ram. ／ Ran. ／ Rang. |
+| `english-pep7-upper-sound-nasals-and-liquid-consonants-transfer.wav` | Lake. ／ Rake. |
+| `english-pep7-upper-sound-place-and-voicing-p-b-t-d-k-g-f-v-basic.wav` | Pale. ／ Bale. ／ Tale. |
+| `english-pep7-upper-sound-place-and-voicing-p-b-t-d-k-g-f-v-transfer.wav` | Safe. ／ Save. ／ Sag. |
+| `english-pep7-upper-sound-schwa-and-stressed-vowels-basic.wav` | Ago. ／ Under. |
+| `english-pep7-upper-sound-schwa-and-stressed-vowels-transfer.wav` | About. ／ Above. ／ Around. |
+| `english-pep7-upper-sound-strut-and-palm-basic.wav` | Dunk. ／ Dawn. ／ Ding. |
+| `english-pep7-upper-sound-strut-and-palm-transfer.wav` | Calm. ／ Come. |
+| `english-pep7-upper-sound-voiced-fricatives-and-unvoiced-partners-basic.wav` | Breath. ／ Breathe. |
+| `english-pep7-upper-sound-voiced-fricatives-and-unvoiced-partners-transfer.wav` | Fisher. ／ Vision. ／ Mission. |
+| `english-pep7-upper-starter-count-animals-in-two-places-basic.wav` | There are four ducks in the pond. You can see two more by the gate. |
+| `english-pep7-upper-starter-count-animals-in-two-places-transfer.wav` | The north pen has four goats. There were seven in the south pen before lunch. ／ Two moved out. There are five in the south pen now. |
+| `english-pep7-upper-starter-find-things-before-packing-basic.wav` | Is the blue notebook in my bag? ／ No, it's under the desk. The red pencil is in the pencil case. |
+| `english-pep7-upper-starter-find-things-before-packing-transfer.wav` | The clips were under the chair. I've put them in the green box. ／ The ruler is still on the shelf. |
+| `english-pep7-upper-starter-hear-which-object-has-which-colour-basic.wav` | My bag is red. ／ Can you see a green bottle beside it? That's mine too. |
+| `english-pep7-upper-starter-hear-which-object-has-which-colour-transfer.wav` | For the student by the window, take a yellow notebook. ／ Wait, use a white notebook and a yellow folder for that student. |
+| `english-pep7-upper-starter-letter-name-vowels-in-words-basic.wav` | Time. ／ Tim. ／ Team. |
+| `english-pep7-upper-starter-letter-name-vowels-in-words-transfer.wav` | Tap. ／ Tip. ／ Tape. |
+| `english-pep7-upper-starter-letter-names-and-vowel-groups-basic.wav` | Jay. ／ Gee. ／ Kay. |
+| `english-pep7-upper-starter-letter-names-and-vowel-groups-transfer.wav` | Aitch. ／ Kay. ／ Ee. |
+| `english-pep7-upper-starter-short-vowels-basic.wav` | Fin. ／ Fan. ／ Fun. |
+| `english-pep7-upper-starter-short-vowels-transfer.wav` | Pan. ／ Fan. ／ Run. |
+| `english-pep7-upper-starter-tell-at-which-turn-to-greet-basic.wav` | Good morning, Leo! ／ Good morning, Ada! |
+| `english-pep7-upper-starter-tell-at-which-turn-to-greet-transfer.wav` | Good afternoon, Max. I'm Dani, from the next class. ／ I have to catch the bus now. See you on Monday. |
