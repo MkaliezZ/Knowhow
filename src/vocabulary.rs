@@ -485,6 +485,21 @@ mod tests {
             (112, 24),
             (113, 19),
             (114, 25),
+            (115, 23),
+            (116, 22),
+            (117, 17),
+            (118, 13),
+            (119, 8),
+            (120, 16),
+            (121, 17),
+            (122, 20),
+            (123, 16),
+            (124, 11),
+            (125, 12),
+            (126, 17),
+            (127, 18),
+            (128, 10),
+            (129, 10),
         ] {
             assert_eq!(
                 appendix.selective_required.by_printed_page.get(&page),
@@ -492,6 +507,10 @@ mod tests {
                 "选择性必修印刷第 {page} 页"
             );
         }
+        assert_eq!(
+            appendix.selective_required.with_pair,
+            appendix.selective_required.expected
+        );
         let scope = graph
             .topics
             .values_mut()
