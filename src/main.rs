@@ -127,6 +127,11 @@ async fn main() -> Result<()> {
                     verbs.with_pair, verbs.expected
                 );
             }
+            let shanghai = &vocabulary.shanghai_54_lower_grade_8_reference;
+            println!(
+                "沪教版五四学制英语八下附录：专名、术语和数词 {}/{} 项有基础与迁移题",
+                shanghai.with_pair, shanghai.expected
+            );
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"
