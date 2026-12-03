@@ -173,8 +173,8 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         let vocabulary = audit(&graph).unwrap();
         let mut covered = BTreeSet::new();
-        let mut primary_terms = BTreeSet::new();
         let mut primary_pages = BTreeMap::<u16, usize>::new();
+        let mut junior_pages = BTreeMap::<u16, usize>::new();
         for topic in graph.topics.values() {
             for scope in topic.editions.iter().filter(|scope| {
                 scope.name == "义务教育英语课程标准（2025年修订）"
@@ -184,6 +184,7 @@ mod tests {
                     )
             }) {
                 let term = scope.chapter.as_ref().unwrap();
+                assert!(covered.insert(term), "附录 3 词目重复 {term}");
                 let mut kinds = BTreeSet::new();
                 for id in &scope.diagnostic_questions {
                     assert!(vocabulary.terms[term].iter().any(|entry| {
@@ -192,17 +193,19 @@ mod tests {
                     kinds.insert(graph.questions[id].transfer);
                 }
                 assert_eq!(kinds, BTreeSet::from([false, true]), "{term}");
-                covered.insert(term);
+                let (_, page) = scope
+                    .reference
+                    .as_deref()
+                    .unwrap()
+                    .rsplit_once("#page=")
+                    .unwrap();
+                let printed_page = page.parse::<u16>().unwrap() - 3;
                 if scope.volume == "附录3 · 二级词汇" {
-                    assert!(primary_terms.insert(term), "二级词汇条目重复 {term}");
-                    let (_, page) = scope
-                        .reference
-                        .as_deref()
-                        .unwrap()
-                        .rsplit_once("#page=")
-                        .unwrap();
-                    let printed_page = page.parse::<u16>().unwrap() - 3;
+                    assert_eq!(scope.grade_range, Some([5, 6]), "{term}");
                     *primary_pages.entry(printed_page).or_default() += 1;
+                } else {
+                    assert_eq!(scope.grade_range, Some([7, 9]), "{term}");
+                    *junior_pages.entry(printed_page).or_default() += 1;
                 }
             }
         }
@@ -220,8 +223,22 @@ mod tests {
         ] {
             assert_eq!(primary_pages[&page], expected, "印刷第 {page} 页");
         }
-        assert_eq!(primary_terms.len(), 505);
-        assert!(covered.len() >= 550);
+        for (page, expected) in [
+            (98, 5),
+            (99, 44),
+            (100, 38),
+            (101, 32),
+            (102, 33),
+            (103, 40),
+            (104, 45),
+            (105, 43),
+            (106, 36),
+            (107, 40),
+            (108, 39),
+        ] {
+            assert_eq!(junior_pages.get(&page), Some(&expected), "印刷第 {page} 页");
+        }
+        assert_eq!(primary_pages.values().sum::<usize>(), 505);
         assert!(vocabulary.assessed_terms >= vocabulary.paired_terms);
         assert!(vocabulary.paired_terms >= covered.len());
     }
