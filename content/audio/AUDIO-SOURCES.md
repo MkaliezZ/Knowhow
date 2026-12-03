@@ -1445,3 +1445,24 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-fltrp54-g8-upper-review-listen-transfer.wav` | I've lived near the square for ten years, but I never joined the local celebration before. This year my sister explained that it thanks the people who look after the old garden. So I decided to go. |
 | `english-fltrp54-g8-upper-u-basic.wav` | Sun. Push. Unit. |
 | `english-fltrp54-g8-upper-u-transfer.wav` | Use. Luck. Full. |
+
+## 沪教版五四学制英语八年级下册诊断音频
+
+以下 14 段录音为 Knowhow 独立编写的脚本，使用 Piper 1.9.0 和 LJSpeech medium 音色离线合成，输出单声道、22,050 Hz、16 位 PCM WAV。 [音色来源](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 完整录音脚本 |
+| --- | --- |
+| `english-shanghai54-g8-lower-art-views-basic.wav` | Ira's comment: I chose the prints. The repeated lines looked slightly different each time. Tess's comment: I stayed for the dance. Small changes in the dancers' steps caught my eye. |
+| `english-shanghai54-g8-lower-art-views-transfer.wav` | Nora's comment: The lights helped me see the tiny marks on the models. I still had trouble reading the notice by the door. Omar's comment: I missed the opening because my bus was late. |
+| `english-shanghai54-g8-lower-shop-hear-basic.wav` | You're asking about the window seats for tonight's talk. Regular tickets are twelve yuan each. If you show a student card, your ticket is eight yuan. |
+| `english-shanghai54-g8-lower-shop-hear-transfer.wav` | The clerk said, your folder is in today's sale. The canvas bag isn't part of it, so that still costs the marked price. |
+| `english-shanghai54-g8-lower-hazard-hear-basic.wav` | The museum photo shows the old station after a flood in nineteen eighty. This afternoon's notice is different. The east path is closed today. The next notice will be at three o'clock. |
+| `english-shanghai54-g8-lower-hazard-hear-transfer.wav` | At one p.m., the local notice closed the north door. Another check is due at two. The south hall can still be reached from the courtyard; it remains open. |
+| `english-shanghai54-g8-lower-friend-support-basic.wav` | I don't mind speaking if someone can steady my board. It's big, and when it slips, I forget the first line. |
+| `english-shanghai54-g8-lower-friend-support-transfer.wav` | I had a disagreement at lunch. I don't want to discuss it in the group. I just need to settle down before deciding whether to talk. |
+| `english-shanghai54-g8-lower-invent-hear-basic.wav` | Our posters got wet when water splashed onto the display. We added a clear cover. The posters stayed dry when we tested it this morning. |
+| `english-shanghai54-g8-lower-invent-hear-transfer.wav` | The old handle felt too thin when I carried the box. I tried a wider handle along a flat path. The box was easier to carry there. I haven't tried the new handle on the stairs. |
+| `english-shanghai54-g8-lower-fashion-hear-basic.wav` | Look at the coat in this case. It has two deep pockets. A family member remembers tools in those pockets. The display doesn't say who designed the coat. |
+| `english-shanghai54-g8-lower-fashion-hear-transfer.wav` | The nineteen sixties photo shows the grounds staff wearing tall boots. It was taken outside after heavy rain. Our records do not say what the pupils wore that day. |
+| `english-shanghai54-g8-lower-sound-same-basic.wav` | We left the new paint by the door. |
+| `english-shanghai54-g8-lower-sound-same-transfer.wav` | Their coats are there, near the blue sign. |

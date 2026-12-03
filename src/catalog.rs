@@ -1279,6 +1279,54 @@ mod tests {
     }
 
     #[test]
+    fn shanghai_grade_eight_lessons_use_the_five_four_volume_and_original_images() {
+        let graph = Catalog::embedded().unwrap();
+        let filter = Filter {
+            subject: Some("英语".into()),
+            grade: Some(8),
+            band: Some("初中".into()),
+            edition: Some("沪教版初中英语（五四学制·新教材）".into()),
+            volume: Some("八年级下册".into()),
+            ..Filter::default()
+        };
+        let mut located = BTreeSet::new();
+        for topic in graph.search(&filter) {
+            for placement in topic
+                .editions
+                .iter()
+                .filter(|p| filter.matches_edition(topic, p))
+            {
+                let (page, _) = placement.location.split_once(" 页 · ").unwrap();
+                let printed = page
+                    .strip_prefix("印刷第 ")
+                    .unwrap()
+                    .parse::<u16>()
+                    .unwrap();
+                let image = format!(
+                    "/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/{}.jpg",
+                    printed + 7
+                );
+                assert!(placement.reference.as_deref().unwrap().ends_with(&image));
+                let [basic, transfer] = placement.diagnostic_questions.as_slice() else {
+                    panic!("expected two questions at {}", placement.location);
+                };
+                assert_eq!(graph.questions[basic].topic, topic.id);
+                assert_eq!(graph.questions[transfer].topic, topic.id);
+                assert!(!graph.questions[basic].transfer && graph.questions[transfer].transfer);
+                assert!(located.insert(placement.chapter.as_deref().unwrap()));
+            }
+        }
+        for chapter in [
+            "Unit 1 Art and artists · A · Listening · 记录街访观点和理由",
+            "Unit 3 Money · Project · 为义卖成本、找零和预留作安排",
+            "Unit 5 Natural disasters · D · Writing · 按简报来源写影响地点和更新时间",
+            "附录 · Grammar file · wh 从句的语序",
+        ] {
+            assert!(located.contains(chapter), "missing entry {chapter}");
+        }
+    }
+
+    #[test]
     fn grade_and_edition_filters_are_independent() {
         let graph = Catalog::embedded().unwrap();
         let found = graph.search(&Filter {

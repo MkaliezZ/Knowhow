@@ -1,0 +1,155 @@
+# 沪教版五四学制英语八年级下册逐页对照
+
+上海教育出版社出版，束定芳主编，葛现茹分册主编。国家平台书目注明按 2022 年版课标修订，2026 年 3 月 2 日上架。诊断题登记在义务教育英语 2025 年修订课标下。教材图号为印刷页码加 7。题干、场景和配音脚本均为 Knowhow 独立编写。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a5e66ba2-d435-9e52-1dc4-0034467293d2&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/a5e66ba2-d435-9e52-1dc4-0034467293d2.json) · [版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/3.jpg) · [目录首页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/5.jpg)
+
+筛选「英语」「初中」「八年级」「沪教版初中英语（五四学制·新教材）」「八年级下册」再选具体栏目。六个单元的主要栏目、文化角、文学角和部分附录共登记 95 个可练习位置，关联 39 个知识点及 92 道唯一诊断题。每个位置有基础题和迁移题。本批有 88 道新题，新增 14 段录音。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语八年级下册诊断音频)
+
+## Unit 1 Art and artists
+
+| 教材栏目 | 在线任务 | 印刷页 |
+| --- | --- | --- |
+| Getting started · 用同一作者的话语说明艺术看法 | 从英语艺术访谈分清谁持什么看法及其依据 | [第 3 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/10.jpg) |
+| A · Viewing · 对照网页里的艺术观点与署名 | 从英语艺术访谈分清谁持什么看法及其依据 | [第 4 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/11.jpg) |
+| A · Listening · 记录街访观点和理由 | 从英语艺术访谈分清谁持什么看法及其依据 | [第 5 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/12.jpg) |
+| A · Pronunciation · 听辨选择问句与列举的语调 | 听辨英语列举和选择问句的接续与结束 | [第 5 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/12.jpg) |
+| B · Speaking · 为同伴选择一门能参加的艺术课 | 从英语招募公告辨认加入条件和可选准备 | [第 6 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/13.jpg) |
+| B · Pair and share · 从艺术课网页核对时间和材料 | 从英语招募公告辨认加入条件和可选准备 | [第 7 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/14.jpg) |
+| C · Reading · 从故事行动读出画家重视什么 | 用两个以上叙事线索核对隐含意思 | [第 8 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/15.jpg) |
+| C · Detailed reading · 用两处线索支持人物判断 | 用两个以上叙事线索核对隐含意思 | [第 10 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/17.jpg) |
+| C · Grammar in use · 从程度表达辨认实际结果 | 在文化礼仪说明中辨认程度结果、立即先后与例外 | [第 12 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/19.jpg) |
+| C · Practise · 将条件、起因和结果用于短叙事 | 在文化礼仪说明中辨认程度结果、立即先后与例外 | [第 13 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/20.jpg) |
+| D · Writing · 分开作品信息、画面细节和联想 | 分开英语艺术介绍里的可见特征、读法和作者信息 | [第 14 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/21.jpg) |
+| Discovery · 从媒介细节说明一种艺术形式 | 分开英语艺术介绍里的可见特征、读法和作者信息 | [第 16 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/23.jpg) |
+| Project · 用可验证的细节介绍校园艺术作品 | 用观点、证据和下一步组织英语主题演讲 | [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/24.jpg) |
+
+## Unit 2 Great inventions and discoveries
+
+| 教材栏目 | 在线任务 | 印刷页 |
+| --- | --- | --- |
+| Getting started · 区分发明、发现和日期线索 | 在英语科技时间线上区分发明、发现及后续应用 | [第 18 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/25.jpg) |
+| A · Viewing and listening · 阅读古代发明电子书的技术与用途 | 在英语科技时间线上区分发明、发现及后续应用 | [第 20 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/27.jpg) |
+| A · Word study · 用词根和名词后缀核对词义 | 把词尾线索和句子功能合用来推测词义 | [第 21 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/28.jpg) |
+| B · Speaking · 听样机说明并据条件讨论用途 | 用英语说明一项发明的使用需要、改动和测试结果 | [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/29.jpg) |
+| C · Reading · 区分意外观察与后续检验 | 用英语区分自然发现中的直接观察与待证实解释 | [第 24 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/31.jpg) |
+| C · Detailed reading · 把发现过程的转折同证据配对 | 用英语区分自然发现中的直接观察与待证实解释 | [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/33.jpg) |
+| C · Grammar in use · 按名词或形容词选择感叹句 | 按名词短语或程度表达选择 what 和 how 感叹句 | [第 28 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/35.jpg) |
+| C · Pair and share · 用感叹句介绍一处产品特点 | 按名词短语或程度表达选择 what 和 how 感叹句 | [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/36.jpg) |
+| D · Writing · 以需求和测试说明发明为何有用 | 用英语说明一项发明的使用需要、改动和测试结果 | [第 30 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/37.jpg) |
+| Discovery · 按时间区分草图、制造和后续使用 | 在英语科技时间线上区分发明、发现及后续应用 | [第 32 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/39.jpg) |
+| Project · 设计含需求、改动和测试的发明展板 | 用英语说明一项发明的使用需要、改动和测试结果 | [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/40.jpg) |
+
+## Unit 3 Money
+
+| 教材栏目 | 在线任务 | 印刷页 |
+| --- | --- | --- |
+| Getting started · 记录购物场景的价格与支付 | 读英语购物广告和结账说明时核对优惠范围 | [第 35 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/42.jpg) |
+| A · Viewing · 读海报核对商品、折扣和有效条件 | 读英语购物广告和结账说明时核对优惠范围 | [第 36 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/43.jpg) |
+| A · Listening · 确认优惠商品与结账限制 | 读英语购物广告和结账说明时核对优惠范围 | [第 37 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/44.jpg) |
+| B · Speaking · 用英文说明零用钱支出和取舍 | 从两份英语收支记录比较理财取舍及影响 | [第 38 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/45.jpg) |
+| B · Pronunciation · 通过意群听清条件与行动 | 按意群读英语口头安排并把条件和行动配对 | [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/46.jpg) |
+| C · Reading · 区分顾客免费与供应成本 | 从英语交易说明辨认成本及实际承担者 | [第 40 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/47.jpg) |
+| C · Detailed reading · 从交易流程找实际付款人 | 从英语交易说明辨认成本及实际承担者 | [第 42 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/49.jpg) |
+| C · Grammar in use · 用 so that 表达实际安排的目的 | 用 so that、so 或 such…that 区分目的与观察结果 | [第 44 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/51.jpg) |
+| D · Writing · 记录储蓄调查的组别、人数和基数 | 英语小调查比较时说明人数基数与范围 | [第 46 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/53.jpg) |
+| D · Revising · 审核调查结论适用范围 | 英语小调查比较时说明人数基数与范围 | [第 47 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/54.jpg) |
+| Discovery · 比较交换、使用与付款关系 | 从英语交易说明辨认成本及实际承担者 | [第 48 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/55.jpg) |
+| Project · 为义卖成本、找零和预留作安排 | 从两份英语收支记录比较理财取舍及影响 | [第 49 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/56.jpg) |
+
+## Unit 4 Fashion
+
+| 教材栏目 | 在线任务 | 印刷页 |
+| --- | --- | --- |
+| Getting started · 按活动要求提出可选的装束 | 用 should 和 could 区分直接建议与可选办法 | [第 51 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/58.jpg) |
+| A · Viewing · 按年代和使用场合比较鞋式 | 用证据比较英语材料中的服饰变化解释 | [第 52 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/59.jpg) |
+| A · Listening · 用听记核对服饰展签 | 用证据比较英语材料中的服饰变化解释 | [第 53 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/60.jpg) |
+| A · Word study · 按语境用形容词后缀理解服饰词 | 把词尾线索和句子功能合用来推测词义 | [第 53 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/60.jpg) |
+| B · Speaking · 解释衣服选择并保留场合要求 | 用 should 和 could 区分直接建议与可选办法 | [第 54 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/61.jpg) |
+| C · Reading · 识别推动风格变化的不同因素 | 用证据比较英语材料中的服饰变化解释 | [第 56 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/63.jpg) |
+| C · Detailed reading · 收集多个因素的原文证据 | 用证据比较英语材料中的服饰变化解释 | [第 58 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/65.jpg) |
+| C · Grammar in use · 用陈述从句转述他人看法 | 转述英文陈述时保留说话人和时间参照 | [第 60 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/67.jpg) |
+| D · Writing · 按来信中的喜好和规则给建议 | 用 should 和 could 区分直接建议与可选办法 | [第 62 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/69.jpg) |
+| Discovery · 用记录比较古代服饰的用途 | 用证据比较英语材料中的服饰变化解释 | [第 64 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/71.jpg) |
+| Project · 确认班服设计条件、分工和日期 | 用英语确认团队分工及其生效条件 | [第 65 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/72.jpg) |
+
+## Unit 5 Natural disasters
+
+| 教材栏目 | 在线任务 | 印刷页 |
+| --- | --- | --- |
+| Getting started · 核对模拟事件判断的来源与范围 | 为校园播报筛选事件主旨、影响范围和下一次更新时间 | [第 67 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/74.jpg) |
+| A · Viewing and listening · 将历史展签和现时公告分开 | 听英语灾害信息时核对历史展签与当前范围 | [第 68 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/75.jpg) |
+| A · News reports · 从简报核对时间、地点与影响 | 听英语灾害信息时核对历史展签与当前范围 | [第 69 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/76.jpg) |
+| A · Word study · 从缩略形式还原场地与信息 | 根据语法和资料栏位还原英文简写 | [第 69 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/76.jpg) |
+| B · Speaking · 按读者位置核对模拟行动卡 | 在英语安全提示页上把条件与可执行动作配对 | [第 70 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/77.jpg) |
+| B · Pronunciation · 听辨列举接续和收尾 | 听辨英语列举和选择问句的接续与结束 | [第 71 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/78.jpg) |
+| C · Reading · 从叙事找发现、报告和行动 | 从多句共同信息选择英文主旨 | [第 72 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/79.jpg) |
+| C · Detailed reading · 按事件顺序核对处置 | 从多句共同信息选择英文主旨 | [第 74 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/81.jpg) |
+| C · Grammar in use · 分开过去的陈述与待确认事项 | 转述英文陈述时保留说话人和时间参照 | [第 76 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/83.jpg) |
+| C · Interview · 用 if 或 whether 保留未确认的内容 | 用 that 与 if 或 whether 说明陈述内容或待确认问题 | [第 77 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/84.jpg) |
+| D · Writing · 按简报来源写影响地点和更新时间 | 为校园播报筛选事件主旨、影响范围和下一次更新时间 | [第 78 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/85.jpg) |
+| Discovery · 结合特定地点解释备灾材料 | 在英语安全提示页上把条件与可执行动作配对 | [第 80 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/87.jpg) |
+| Project · 给不同地点的读者编写行动传单 | 在英语安全提示页上把条件与可执行动作配对 | [第 81 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/88.jpg) |
+
+## Unit 6 Friendship
+
+| 教材栏目 | 在线任务 | 印刷页 |
+| --- | --- | --- |
+| Getting started · 用故事行动说明友谊观点 | 用两个以上叙事线索核对隐含意思 | [第 83 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/90.jpg) |
+| A · Viewing · 从电影海报核对开端和情节范围 | 在英语读书报告中区分故事起点、阅读依据与推荐 | [第 84 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/91.jpg) |
+| A · Listening · 听同伴的具体感受与请求 | 听出同伴的具体顾虑并用英语提供可选择的帮助 | [第 85 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/92.jpg) |
+| A · Pronunciation · 根据句意听写同音词 | 根据英语句意与词的位置写对同音词 | [第 85 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/92.jpg) |
+| B · Speaking · 模拟热线提供保留选择的支持 | 听出同伴的具体顾虑并用英语提供可选择的帮助 | [第 86 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/93.jpg) |
+| B · Role-play · 联系问题、顾虑和可行帮助 | 听出同伴的具体顾虑并用英语提供可选择的帮助 | [第 87 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/94.jpg) |
+| C · Reading · 根据两处动作或台词理解友谊 | 用两个以上叙事线索核对隐含意思 | [第 88 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/95.jpg) |
+| C · Detailed reading · 核对双方的言语和动作 | 用两个以上叙事线索核对隐含意思 | [第 90 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/97.jpg) |
+| C · Grammar in use · 特殊疑问从句采用陈述语序 | 把英语特殊问句嵌入宾语从句并保持陈述语序 | [第 92 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/99.jpg) |
+| D · Writing · 用双方行动解释关系如何变化 | 写英语和解故事时交代双方行动和解决过程 | [第 94 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/101.jpg) |
+| Discovery · 用重复和对照证据解读友谊短诗 | 从短英语诗歌的重复和用词说明一种有据的理解 | [第 96 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/103.jpg) |
+| Project · 把尊重选择的协商办法写入友谊手册 | 听出同伴的具体顾虑并用英语提供可选择的帮助 | [第 97 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/104.jpg) |
+
+## 文化角
+
+| 教材栏目 | 在线任务 | 印刷页 |
+| --- | --- | --- |
+| Exploring China · 按可见特征和说明介绍工艺品 | 分开英语艺术介绍里的可见特征、读法和作者信息 | [第 98 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/105.jpg) |
+| Bridging cultures · 比较两件工艺品的共同维度 | 比较当地英语礼仪材料时保留场合并用问题核实 | [第 100 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/107.jpg) |
+| Exploring the world · 区分大洲、国家和园区 | 用层级与别名核对英文地图索引 | [第 101 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/108.jpg) |
+| Bridging cultures · 让地理介绍保留地点范围 | 用层级与别名核对英文地图索引 | [第 102 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/109.jpg) |
+| Bridging cultures · 按当地场合核对习俗 | 比较当地英语礼仪材料时保留场合并用问题核实 | [第 103 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/110.jpg) |
+
+## 文学角
+
+| 教材栏目 | 在线任务 | 印刷页 |
+| --- | --- | --- |
+| A chapter to start with · 分开故事开端与推荐理由 | 在英语读书报告中区分故事起点、阅读依据与推荐 | [第 104 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/111.jpg) |
+| Monitor my reading · 从上下文修复指代和地点理解 | 从英语学习反馈辨认错因并选择针对性策略 | [第 105 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/112.jpg) |
+| A scene to act out · 区分角色和观众知道的消息 | 按英语戏剧的场景分清观众和各角色知道什么 | [第 106 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/113.jpg) |
+| A poem to savour · 用对照和重复支持解释 | 从短英语诗歌的重复和用词说明一种有据的理解 | [第 108 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/115.jpg) |
+
+## 附录
+
+| 教材栏目 | 在线任务 | 印刷页 |
+| --- | --- | --- |
+| Pronunciation file · 问句和列举语调 | 听辨英语列举和选择问句的接续与结束 | [第 114 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/121.jpg) |
+| Pronunciation file · 停顿与口语意群 | 按意群读英语口头安排并把条件和行动配对 | [第 115 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/122.jpg) |
+| Word study support · 识别名词和形容词后缀 | 把词尾线索和句子功能合用来推测词义 | [第 117 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/124.jpg) |
+| Word study support · 还原常用缩略写法 | 根据语法和资料栏位还原英文简写 | [第 119 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/126.jpg) |
+| My learning notes · 说明偏好并给出场合选择 | 用 should 和 could 区分直接建议与可选办法 | [第 120 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/127.jpg) |
+| My learning notes · 提供对方可以接受的帮助 | 听出同伴的具体顾虑并用英语提供可选择的帮助 | [第 121 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/128.jpg) |
+| Grammar file · so 或 such 引出的结果 | 在文化礼仪说明中辨认程度结果、立即先后与例外 | [第 122 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/129.jpg) |
+| Grammar file · what 与 how 感叹句 | 按名词短语或程度表达选择 what 和 how 感叹句 | [第 123 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/130.jpg) |
+| Grammar file · so that 与目的表达 | 用 so that、so 或 such…that 区分目的与观察结果 | [第 124 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/131.jpg) |
+| Grammar file · 陈述内容与从句时间 | 转述英文陈述时保留说话人和时间参照 | [第 125 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/132.jpg) |
+| Grammar file · 过去语境中的陈述从句 | 转述英文陈述时保留说话人和时间参照 | [第 126 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/133.jpg) |
+| Grammar file · if 或 whether 引出是非问题 | 用 that 与 if 或 whether 说明陈述内容或待确认问题 | [第 127 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/134.jpg) |
+| Grammar file · wh 从句的语序 | 把英语特殊问句嵌入宾语从句并保持陈述语序 | [第 128 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/135.jpg) |
+| Numbers · 小数、正负号和度量单位 | 从英语景观资料区分海拔、高出基面与测量单位 | [第 140 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/147.jpg) |
+
+## 课堂取证
+
+- 艺术课展评可请学生把可指出的位置、自己产生的联想和同伴的观察分别记录，再写一段展签。
+- 发明展板可请学生留下所解决的问题、修改和实测记录，标出尚未检验的场景。
+- 义卖与零用钱讨论可请学生解释价签、找零和预留，把计算过程与英文介绍一起保存。
+- 模拟灾害信息交流可为不同教室或街区的小组提供不同版本通知，请学生用最新的适用记录更新自己的行动卡。
+- 友谊主题可在自愿的虚拟情境中练习确认同伴意愿、提出可行帮助、记录是否达成新约定。
+
+第 129–138 页的单元词表、A–Z 与专名，第 139–142 页数词的其他小项，以及第 143–145 页不规则动词仍需逐项诊断。
