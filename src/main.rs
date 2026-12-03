@@ -73,14 +73,12 @@ async fn main() -> Result<()> {
             );
             let lower = &vocabulary.fltrp_lower_grade_7;
             println!(
-                "外研版英语七下附录：词汇 {}/{} 项，A–Z 原页 {} 项，已核本版不规则动词 {}/{} 项，第 154 页上一版参照 {}/{} 项",
+                "外研版英语七下附录：词汇和专名 {}/{} 项，A–Z 原页 {} 项，不规则动词 {}/{} 项有基础与迁移题",
                 lower.words.with_pair,
                 lower.words.expected,
                 lower.alphabetical_references,
                 lower.verified_verbs.with_pair,
-                lower.verified_verbs.expected,
-                lower.previous_edition_verbs.with_pair,
-                lower.previous_edition_verbs.expected
+                lower.verified_verbs.expected
             );
             let upper_grade_8 = &vocabulary.fltrp_upper_grade_8;
             let upper_grade_8_verbs = &vocabulary.fltrp_upper_grade_8_verbs;

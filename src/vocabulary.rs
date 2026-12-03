@@ -83,7 +83,6 @@ struct FltrpWord {
 #[derive(Deserialize)]
 struct FltrpLowerInventory {
     pages: BTreeMap<u16, String>,
-    previous_edition_page_154: String,
     words: BTreeMap<String, FltrpIndexedWord>,
     verbs: BTreeMap<String, FltrpLowerVerb>,
 }
@@ -374,45 +373,60 @@ fn audit_fltrp_lower_grade_7(
                 .pages
                 .keys()
                 .copied()
-                .eq((132..=147).chain([152, 153, 155, 156])),
+                .eq((132..=148).chain(152..=156)),
         "外研版七下须登记 339 个词项、106 个动词和已核原页"
     );
     for (&page, reference) in &inventory.pages {
         let suffix = format!("/transcode/image/{}.jpg?original=1", page + 5);
-        ensure!(
+        let official =
             ["r1", "r2", "r3"].iter().any(|host| reference.starts_with(&format!(
                 "https://{host}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/"
-            ))) && reference.ends_with(&suffix),
-            "外研版七下第 {page} 页的原图定位无效"
-        );
+            ))) && reference.ends_with(&suffix);
+        let matches = match page {
+            148 => reference == "https://www.ai2book.com/diandu/book/45689?p=110777",
+            154 => reference == "https://www.ai2book.com/diandu/book/45689?p=110783",
+            _ => official,
+        };
+        ensure!(matches, "外研版七下第 {page} 页的原图定位无效");
     }
-    ensure!(
-        inventory.previous_edition_page_154 == "https://www.yeyulingfeng.com/wendang/91244571.html",
-        "外研版七下第 154 页须标注已核的上一版参照"
-    );
     let mut printed_words = BTreeMap::<u16, usize>::new();
-    let mut alphabetical_references = 0;
+    let mut printed_alphabetical = BTreeMap::<u16, usize>::new();
     for (term, row) in &inventory.words {
         ensure!(
             !row.pages.is_empty()
                 && row.pages.iter().all(|p| (132..=140).contains(p))
                 && row.pages.is_sorted_by(|a, b| a < b)
-                && row
-                    .alphabetical_page
-                    .is_none_or(|p| { row.pages[0] <= 138 && (141..=147).contains(&p) }),
+                && if row.pages[0] <= 138 {
+                    row.alphabetical_page
+                        .is_some_and(|p| (141..=148).contains(&p))
+                } else {
+                    row.alphabetical_page.is_none()
+                },
             "外研版七下词项 {term} 的词表或 A–Z 页登记无效"
         );
         for &page in &row.pages {
             *printed_words.entry(page).or_default() += 1;
         }
-        alphabetical_references += usize::from(row.alphabetical_page.is_some());
+        if let Some(page) = row.alphabetical_page {
+            *printed_alphabetical.entry(page).or_default() += 1;
+        }
     }
     ensure!(
         printed_words
             .values()
             .copied()
             .eq([42, 41, 36, 45, 44, 45, 37, 26, 26])
-            && alphabetical_references == 258,
+            && printed_alphabetical
+                == BTreeMap::from([
+                    (141, 34),
+                    (142, 36),
+                    (143, 38),
+                    (144, 34),
+                    (145, 36),
+                    (146, 37),
+                    (147, 43),
+                    (148, 29),
+                ]),
         "外研版七下单元词表、专名或已核 A–Z 词项的逐页数量有误"
     );
     let level = |expected| AppendixLevel {
@@ -422,23 +436,27 @@ fn audit_fltrp_lower_grade_7(
     };
     let mut report = FltrpLowerAppendix {
         words: level(339),
-        verified_verbs: level(82),
-        previous_edition_verbs: level(24),
-        alphabetical_references,
+        verified_verbs: level(106),
+        previous_edition_verbs: level(0),
+        alphabetical_references: 0,
     };
     let mut seen = BTreeSet::new();
+    let mut words = BTreeMap::new();
+    let mut alphabetical = BTreeMap::new();
     for topic in graph.topics.values() {
         for scope in &topic.editions {
             if scope.name != FLTRP_JUNIOR_EDITION || scope.volume != "七年级下册" {
                 continue;
             }
             let unit = scope.unit.as_deref();
+            ensure!(
+                unit != Some(FLTRP_LOWER_GRADE_7_PREVIOUS),
+                "外研版七下第 154 页题证须引用已核的页图"
+            );
             let (prefix, level) = match unit {
-                Some(FLTRP_LEXICON) => ("词项 · ", &mut report.words),
-                Some(FLTRP_IRREGULAR_VERBS) => ("动词 · ", &mut report.verified_verbs),
-                Some(FLTRP_LOWER_GRADE_7_PREVIOUS) => {
-                    ("动词 · ", &mut report.previous_edition_verbs)
-                }
+                Some(FLTRP_LEXICON) => ("词项 · ", Some(&mut report.words)),
+                Some(FLTRP_ALPHABETICAL) => ("字母表 · ", None),
+                Some(FLTRP_IRREGULAR_VERBS) => ("动词 · ", Some(&mut report.verified_verbs)),
                 _ => continue,
             };
             let term = scope
@@ -447,13 +465,7 @@ fn audit_fltrp_lower_grade_7(
                 .and_then(|chapter| chapter.strip_prefix(prefix))
                 .context("外研版七下附录缺少词项或动词名称")?;
             ensure!(seen.insert((prefix, term)), "外研版七下附录重复登记 {term}");
-            let (page, reference) = if prefix == "词项 · " {
-                let row = inventory
-                    .words
-                    .get(term)
-                    .with_context(|| format!("外研版七下附录词项未登记原页 {term}"))?;
-                (row.pages[0], inventory.pages.get(&row.pages[0]))
-            } else {
+            let page = if unit == Some(FLTRP_IRREGULAR_VERBS) {
                 let row = inventory
                     .verbs
                     .get(term)
@@ -464,29 +476,39 @@ fn audit_fltrp_lower_grade_7(
                         && row.past.iter().all(|form| valid_form(form)),
                     "外研版七下动词 {term} 的过去式或印刷页无效"
                 );
-                let previous = row.page == 154;
-                ensure!(
-                    previous == (unit == Some(FLTRP_LOWER_GRADE_7_PREVIOUS)),
-                    "外研版七下动词 {term} 的原页核验状态不符"
-                );
-                let reference = if previous {
-                    Some(&inventory.previous_edition_page_154)
+                row.page
+            } else {
+                let row = inventory
+                    .words
+                    .get(term)
+                    .with_context(|| format!("外研版七下附录词项未登记原页 {term}"))?;
+                let pair = (topic.id.as_str(), scope.diagnostic_questions.as_slice());
+                if unit == Some(FLTRP_ALPHABETICAL) {
+                    alphabetical.insert(term, pair);
+                    row.alphabetical_page
+                        .with_context(|| format!("外研版七下词项缺少 A–Z 原页 {term}"))?
                 } else {
-                    inventory.pages.get(&row.page)
-                };
-                (row.page, reference)
+                    words.insert(term, pair);
+                    row.pages[0]
+                }
             };
             ensure!(
                 scope.grade == Some(7)
+                    && scope.band.as_deref().is_none_or(|band| band == "初中")
                     && topic.source == "en-comp-2025"
-                    && reference.is_some()
-                    && scope.reference.as_ref() == reference,
+                    && scope.reference.as_ref() == inventory.pages.get(&page),
                 "外研版七下附录 {term} 的年级、课标或出处不符"
             );
             audit_scope_pair(graph, terms, &term.to_lowercase(), topic, scope)?;
-            level.with_pair += 1;
-            *level.by_printed_page.entry(page).or_default() += 1;
-            if let Some(row) = inventory.verbs.get(term).filter(|_| prefix == "动词 · ") {
+            if let Some(level) = level {
+                level.with_pair += 1;
+                *level.by_printed_page.entry(page).or_default() += 1;
+            }
+            if let Some(row) = inventory
+                .verbs
+                .get(term)
+                .filter(|_| unit == Some(FLTRP_IRREGULAR_VERBS))
+            {
                 for id in &scope.diagnostic_questions {
                     let question = &graph.questions[id];
                     // The listening transfer for `read` tests the vowel in each tense.
@@ -516,11 +538,21 @@ fn audit_fltrp_lower_grade_7(
             }
         }
     }
+    for (term, row) in &inventory.words {
+        if row.alphabetical_page.is_some() {
+            ensure!(
+                alphabetical
+                    .get(term.as_str())
+                    .is_some_and(|pair| words.get(term.as_str()) == Some(pair)),
+                "外研版七下缺少相同题组的 A–Z 定位 {term}"
+            );
+        }
+    }
+    report.alphabetical_references = alphabetical.len();
     ensure!(
         report.words.with_pair == report.words.expected
             && report.verified_verbs.by_printed_page
-                == BTreeMap::from([(152, 24), (153, 24), (155, 24), (156, 10)])
-            && report.previous_edition_verbs.by_printed_page == BTreeMap::from([(154, 24)]),
+                == BTreeMap::from([(152, 24), (153, 24), (154, 24), (155, 24), (156, 10)]),
         "外研版七下附录仍有词项或动词缺少按项筛选的基础与迁移题"
     );
     Ok(report)
@@ -1618,13 +1650,15 @@ mod tests {
     }
 
     #[test]
-    fn fltrp_lower_verbs_track_the_unverified_page_separately() {
+    fn fltrp_lower_verbs_require_the_verified_copy_of_page_154() {
         let mut graph = Catalog::embedded().unwrap();
         let report = audit(&graph).unwrap();
         let lower = &report.fltrp_lower_grade_7;
         assert_eq!(lower.words.with_pair, 339);
-        assert_eq!(lower.verified_verbs.with_pair, 82);
-        assert_eq!(lower.previous_edition_verbs.by_printed_page[&154], 24);
+        assert_eq!(lower.verified_verbs.with_pair, 106);
+        assert_eq!(lower.verified_verbs.by_printed_page[&154], 24);
+        assert_eq!(lower.previous_edition_verbs.with_pair, 0);
+        assert_eq!(lower.alphabetical_references, 287);
         let scope = graph
             .topics
             .values_mut()
@@ -1635,10 +1669,32 @@ mod tests {
                     && scope.chapter.as_deref() == Some("动词 · read")
             })
             .unwrap();
-        scope.unit = Some(super::FLTRP_IRREGULAR_VERBS.to_owned());
+        scope.reference = Some("https://www.yeyulingfeng.com/wendang/91244571.html".into());
         assert!(
             audit_fltrp_lower_grade_7(&graph, &report.terms)
-                .is_err_and(|err| err.to_string().contains("read 的原页核验状态不符"))
+                .is_err_and(|err| err.to_string().contains("read 的年级、课标或出处不符"))
+        );
+    }
+
+    #[test]
+    fn fltrp_lower_grade_seven_requires_an_alphabetical_entry_for_the_last_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == super::FLTRP_JUNIOR_EDITION
+                    && scope.volume == "七年级下册"
+                    && scope.chapter.as_deref() == Some("字母表 · waterfall")
+            })
+            .unwrap();
+        scope.unit = None;
+        assert!(
+            audit_fltrp_lower_grade_7(&graph, &report.terms).is_err_and(|err| err
+                .to_string()
+                .contains("缺少相同题组的 A–Z 定位 waterfall"))
         );
     }
 

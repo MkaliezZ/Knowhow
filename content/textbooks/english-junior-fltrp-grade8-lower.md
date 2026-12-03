@@ -2,7 +2,7 @@
 
 本册为国家中小学智慧教育平台的外研版六三学制八年级下册，教材标记根据 2022 年版课程标准修订。题证按现行义务教育英语课程标准登记。平台图号为印刷页加五。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e97b46fe-ed57-9d08-5533-60ff4bb437ae&catalogType=tchMaterial&subCatalog=tchMaterial) · [教材封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/1.jpg) · [范围与顺序上](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/5.jpg) · [范围与顺序下](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/6.jpg)
 
-筛选英语、八年级、外研版初中英语（新教材）、八年级下册，可按六个单元、附录或指定栏目练习。新增 151 处定位，关联 36 个知识点与 80 道原创诊断题，其中 26 道带录音。朗读、访谈、课内写作、汇报和公益计划等过程性目标可按末列取证。
+筛选英语、八年级、外研版初中英语（新教材）、八年级下册，可按六个单元、附录或指定栏目练习。正文和附录活动可按 152 处定位检索，其中首批新编 80 道题、26 道带录音。全册关联 47 个知识点和 808 道唯一诊断题。朗读、访谈、课内写作、汇报和公益计划等过程性目标可按末列取证。
 
 ## Unit 1 Career talks
 
@@ -109,7 +109,8 @@
 | Unit 5 · Developing ideas · 听力主旨 | 听英语自然导览时分开测量记录与讲者的意见（听力） | [第 73 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/78.jpg) | — |
 | Unit 5 · Developing ideas · Pronunciation | 听英语主要重音并核对同形词用法和复合词边界（听力） | [第 73 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/78.jpg) | 辨音后用另一组词和同伴核对读法。 |
 | Unit 5 · Developing ideas · 听力细节 | 听英语自然导览时分开测量记录与讲者的意见（听力） | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/79.jpg) | — |
-| Unit 5 · Developing ideas · 情境交流 | 用英语为自然现象提出可检验的解释并保留不确定性 | 第 75 页待核，附录 [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/109.jpg) | 更换一项场景条件，再用英语说明自己依据的信息。 |
+| Unit 5 · Developing ideas · 情境交流 | 用英语为自然现象提出可检验的解释并保留不确定性 | [第 75 页公开页图](https://www.ai2book.com/diandu/book/45833?p=121874) | 更换一项场景条件，再用英语说明自己依据的信息。 |
+| Unit 5 · Learning to learn · 按证据标明可能性 | 用情态词保留不确定性，并找出可比较的条件 | [第 75 页公开页图](https://www.ai2book.com/diandu/book/45833?p=121874) | 将英语推测写成一句可检验的假设，检查验证方法有没有混入第二个变量。 |
 | Unit 5 · Developing ideas · Reading for writing | 从英语小传选出转折经历与可证实的贡献 | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/81.jpg) | — |
 | Unit 5 · Developing ideas · 写作线索 | 从英语小传选出转折经历与可证实的贡献 | [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/82.jpg) | — |
 | Unit 5 · Developing ideas · 核对写作材料 | 从英语小传选出转折经历与可证实的贡献 | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/83.jpg) | — |
@@ -194,7 +195,7 @@
 
 学生可从二十四节气记录解释本地实践的实际条件，也可以先看吐鲁番坎儿井的输水剖面，再用英语说明地下渠道的作用与来水约束。 [联合国教科文组织二十四节气决定](https://ich.unesco.org/en/Decisions/11.COM/10.b.6) · [吐鲁番坎儿井资料](https://whc.unesco.org/en/tentativelists/5347/)
 
-印刷第 75 页的国家平台原图仍待核对。同册第 104 页有该单元的可能性表达口语提示，题组由该页定位。
+印刷第 75 页的情境交流和学习策略均有独立题组。国家平台第 75 页的图像地址返回 403，采用点读宝的公开页图，并比对了国家平台封面与第 74、76 页的内容、版式和页码。 [第 75 页公开页图](https://www.ai2book.com/diandu/book/45833?p=121874)
 
 
 ### 书后词汇与专名逐项练习

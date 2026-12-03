@@ -2,7 +2,7 @@
 
 孙有中主编，外语教学与研究出版社出版。国家中小学智慧教育平台于 2026 年 3 月上架六三学制修订本，平台标记为根据 2022 年版课程标准修订。章节能力在本库按现行义教英语课标登记。正文六个单元从印刷第 2 页开始，附录从第 98 页开始。国家平台图号为印刷页加五。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=80a9d47b-a6c9-36c5-cd53-ba5ac343f971&catalogType=tchMaterial&subCatalog=tchMaterial) · [范围和顺序前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/5.jpg) · [后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/6.jpg?original=1)
 
-本册有 136 处正文与附录活动栏目，关联 35 个知识点、82 道唯一诊断题。新增 15 个知识点、52 道原创题和 24 段配音。书后另有 445 处逐项练习，关联 72 个已有知识点、870 道唯一诊断题，其中 477 道为新编题。
+本册有 140 处正文与附录活动栏目，书后另有 445 处词项和动词练习及 287 处 A–Z 入口。全册关联 98 个知识点和 957 道唯一诊断题。首批配音共 24 段。
 
 筛选英语、七年级、外研版初中英语（新教材）、七年级下册，即可选择单元或表内栏目。每栏都能练基础与迁移。成篇写作、真实对话和项目作品保留学生自己的过程记录。
 
@@ -66,6 +66,7 @@
 | Unit 3 · Developing ideas · 材料筛选与组织 | 比较食物的不同做法时分清观察和起源依据 | — | [46](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/51.jpg?original=1) |
 | Unit 3 · Developing ideas · 短文准备 | 比较食物的不同做法时分清观察和起源依据 | 独立完成一稿，听取同伴反馈后，改正一处证据、时序或表达，保存修改前后两稿。 | [47](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/52.jpg?original=1) |
 | Unit 3 · Presenting ideas · 食物分享日 | 比较食物的不同做法时分清观察和起源依据 | 由小组说明一种食物的两种做法。核对来源、食品卫生、过敏原告知及参加者同意。 | [48](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/53.jpg?original=1) |
+| Unit 3 · Reflection · 自评 | 核对口感描述和两类投票的证据 | 修改一处试讲稿，让同伴用改稿再说一次，核对意思是否更清楚。 | [49](https://www.ai2book.com/diandu/book/45689?p=110372) |
 
 ## Unit 4 The art of having fun
 
@@ -153,6 +154,8 @@
 | Appendices · Language notes · Unit 6 | 把英语固定搭配和习语作为一个完整词条理解 | — | [116](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/121.jpg?original=1) |
 | Appendices · Guide to the language use · Unit 1 · 一般过去时 | 区分规则与不规则动词过去式 | — | [119](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/124.jpg?original=1) |
 | Appendices · Guide to the language use · Unit 1 · did 问答 | 在英语过去时问答中按 did 的位置选动词形式 | — | [119](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/124.jpg?original=1) |
+| Appendices · Guide to the language use · Unit 1 · 规则过去式拼写 | 按词尾规则写过去式并校对草稿 | — | [121](https://www.ai2book.com/diandu/book/45689?p=110739) |
+| Appendices · Guide to the language use · Unit 1 · did 与 didn’t 后的原形 | 在过去时问句与否定句的助动词后选原形 | — | [121](https://www.ai2book.com/diandu/book/45689?p=110739) |
 | Appendices · Guide to the language use · Unit 2 · 不定代词 | 在假期叙述中用不定代词交代人、物和范围 | — | [123](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/128.jpg?original=1) |
 | Appendices · Guide to the language use · Unit 2 · both 和 neither | 按 both、either 或不定代词核对英语主谓一致 | — | [123](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/128.jpg?original=1) |
 | Appendices · Guide to the language use · Unit 3 · 系动词和形容词 | 用动词需要的成分辨认英语简单句的主干 | — | [124](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/129.jpg?original=1) |
@@ -174,15 +177,16 @@
 | Appendices · Pronunciation guide · 辅音 | 辨听 /ʃ/、/ʒ/、/tʃ/ 与 /dʒ/ 的区别 | — | [151](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/156.jpg?original=1) |
 | Appendices · Irregular verbs · 第 152 页查阅与应用 | 区分规则与不规则动词过去式 | — | [152](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/157.jpg?original=1) |
 | Appendices · Irregular verbs · 第 153 页查阅与应用 | 区分规则与不规则动词过去式 | — | [153](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/158.jpg?original=1) |
+| Appendices · Irregular verbs · 第 154 页查阅与应用 | 根据句子的动作和时间选过去式 | — | [154](https://www.ai2book.com/diandu/book/45689?p=110783) |
 | Appendices · Irregular verbs · 第 155 页查阅与应用 | 区分规则与不规则动词过去式 | — | [155](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/160.jpg?original=1) |
 | Appendices · Irregular verbs · 第 156 页查阅与应用 | 区分规则与不规则动词过去式 | — | [156](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/161.jpg?original=1) |
 
 ## 附录逐项练习
 
-第 132–138 页按单元登记 287 个不同词项，重复出现的 wave、dream 和 record 各保留两个来源页。第 139–140 页另有 52 个人名、地名、作品和文化用词。第 141–147 页的 A–Z 索引提供 258 个交叉页码，余下词项仍可按单元原页检索。选择「附录词汇」查看该组知识点，用「词项 · the Yellow River」或「词项 · Huangdi Neijing」只练对应词项。专名填空练习完整名称和大小写。
+第 132–138 页按单元登记 287 个不同词项，重复出现的 wave、dream 和 record 各保留两个来源页。第 139–140 页另有 52 个人名、地名、作品和文化用词。第 141–148 页的 A–Z 索引覆盖全部 287 个单元词项，A–Z 与单元词表共用同一题组。可用「字母表 · waterfall」直接查到第 148 页对应词项。选择「附录词汇」查看该组知识点，用「词项 · the Yellow River」或「词项 · Huangdi Neijing」只练对应词项。专名填空练习完整名称和大小写。
 
-第 152、153、155、156 页的 82 个不规则动词逐项核对了过去式。选择「附录不规则动词」或「动词 · become」可按表作答。第 154 页的 24 个动词暂用 2025 年公开预览，单列在「不规则动词 · 第154页参照」。题目支持教材列出的过去式拼写变体。情态表达根据过去能力、义务或引语转述的具体语境练习。read 的题组复用既有的两段听辨录音，检查它在过去式中拼写相同、读音变化的特点。 [原页及词项索引](english-junior-fltrp-grade7-lower-vocabulary.json) · [第 154 页上一版参照](https://www.yeyulingfeng.com/wendang/91244571.html)
+第 152–156 页的 106 个不规则动词均可按词作答，过去式逐项核对。选择「附录不规则动词」或「动词 · become」开始练习。第 154 页可练 laid 与 lay 的不同用法、learn 的并列拼法及过去义务 had to。read 的题组包含两段听辨录音，检查它在过去式中拼写相同、读音变化的特点。 [原页及词项索引](english-junior-fltrp-grade7-lower-vocabulary.json) · [第 154 页公开页图](https://www.ai2book.com/diandu/book/45689?p=110783)
 
 ## 原页核对范围
 
-第二单元体育视频项目以第 33 页可验证的展示活动定位。第五单元语法用第 72 页的应用活动和第 127–129 页附录核对。第三单元 Food Day 已核对第 48 页，第 49 页独立自评待补。本版第 121 页语法附录、第 148 页 A–Z 索引及第 154 页不规则动词表仍待原图复核。 [录音脚本和来源](../audio/AUDIO-SOURCES.md#外研版初中英语七年级下册诊断录音)
+第二单元体育视频项目以第 33 页的展示活动定位。第五单元语法用第 72 页的应用活动和第 127–129 页附录核对。国家平台第 49、121、148、154 页的图像地址返回 403，使用点读宝的公开页图补齐。比对了两处的封面，以及印刷第 48、50、120、122、147、149、152、153、155 页的内容、版式和页码。 [第 49 页](https://www.ai2book.com/diandu/book/45689?p=110372) · [第 121 页](https://www.ai2book.com/diandu/book/45689?p=110739) · [第 148 页](https://www.ai2book.com/diandu/book/45689?p=110777) · [第 154 页](https://www.ai2book.com/diandu/book/45689?p=110783) [录音脚本和来源](../audio/AUDIO-SOURCES.md#外研版初中英语七年级下册诊断录音)
