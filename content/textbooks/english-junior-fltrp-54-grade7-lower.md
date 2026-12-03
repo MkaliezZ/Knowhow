@@ -3,7 +3,7 @@
 本册由程晓堂主编，教育科学出版社与外语教学与研究出版社联合出版。所用国家平台记录于 2026 年 9 月 10 日上架。教材图号为印刷页码加六。五个单元为第 2–81 页，复习为第 82–87 页。
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=90a6f7fb-4a70-4fb1-ac4b-5528ad4c5607&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/90a6f7fb-4a70-4fb1-ac4b-5528ad4c5607.json) · [范围与顺序上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac3cbaee-9cf9-4e47-838d-dd9b15683577.t/zh-CN/1789012286847/transcode/image/6.jpg) · [范围与顺序下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac3cbaee-9cf9-4e47-838d-dd9b15683577.t/zh-CN/1789012286847/transcode/image/7.jpg)
 
-筛选「初中」「七年级」「外研版初中英语（五四学制·新教材）」「七年级下册」，可选 137 处课程栏目和 105 个不规则动词入口。全册当前关联 51 个知识点、320 道唯一诊断题和 25 段音频。 [合成音频与脚本](../audio/AUDIO-SOURCES.md#外研版五四学制七年级英语下册诊断音频)
+筛选「初中」「七年级」「外研版初中英语（五四学制·新教材）」「七年级下册」，可选 137 处课程栏目、105 个不规则动词入口及 527 个词汇附录入口。全册关联 92 个知识点、883 道唯一诊断题和 25 段音频。 [合成音频与脚本](../audio/AUDIO-SOURCES.md#外研版五四学制七年级英语下册诊断音频)
 
 ## Unit 1 Back to school
 
@@ -181,7 +181,9 @@
 
 第 126–131 页的 106 行合为 105 个动词入口，am/is 和 are 两行共用 be 题组。教材列出原形、过去式与过去分词。born 和 borne 按出生、承重语境区分，hide 的过去分词以常见的 hidden 为主，并登记本册附列的 hid。 [不规则动词原页索引](english-junior-fltrp-54-grade7-lower-verbs.json)
 
-第 110–116 页单元词表、第 117–118 页专名与第 119–125 页 A–Z 已登记代表性栏目，逐项诊断仍待补齐。
+第 110–116 页登记 245 个单元词项，第 117–118 页登记 34 个专名及术语，第 119–125 页的 A–Z 共有 249 个印刷行和 248 个练习入口。三个仅见于 A–Z 的词项是 frozen、population 和 practise。第 119 页两行 allow 分别指向正文第 30 和 76 页，同一个练习入口保留两处对应。单元词表和 A–Z 的同名词项共用题组。附录关联 563 道唯一诊断题，其中 310 道独立新编、253 道复用。 [词项原页索引](english-junior-fltrp-54-grade7-lower-vocabulary.json)
+
+可以练习从原因从句理解 since、从食谱识别 season 的动词义，以及在双语展签区分人名、地名、探月任务和科技装置。词题涉及的离岸流、热射病和探月资料可回查相关机构说明。 [美国国家海洋和大气管理局的离岸流说明](https://oceanservice.noaa.gov/education/tutorial_currents/03coastal3.html) · [美国疾控中心的热相关疾病资料](https://www.cdc.gov/niosh/heat-stress/about/illnesses.html) · [NASA 探月任务索引](https://science.nasa.gov/moon/missions/) · [国家航天局嫦娥五号记录](https://www.cnsa.gov.cn/english/n6465719/c6810898/content.html) · [FAST 观测基地](https://www.nao.cas.cn/fast/jdjs/jbqk/)
 
 ## 课堂取证
 
