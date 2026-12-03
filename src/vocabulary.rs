@@ -146,7 +146,7 @@ fn contains_form(text: &str, form: &str) -> bool {
 #[cfg(test)]
 mod tests {
     use super::{Catalog, audit, contains_form, valid_form};
-    use std::collections::BTreeSet;
+    use std::collections::{BTreeMap, BTreeSet};
 
     #[test]
     fn vocabulary_evidence_matches_complete_words_and_phrases() {
@@ -173,6 +173,7 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         let vocabulary = audit(&graph).unwrap();
         let mut covered = BTreeSet::new();
+        let mut primary_pages = BTreeMap::<u16, BTreeSet<&str>>::new();
         for topic in graph.topics.values() {
             for scope in topic.editions.iter().filter(|scope| {
                 scope.name == "义务教育英语课程标准（2025年修订）"
@@ -191,7 +192,20 @@ mod tests {
                 }
                 assert_eq!(kinds, BTreeSet::from([false, true]), "{term}");
                 covered.insert(term);
+                if scope.volume == "附录3 · 二级词汇" {
+                    let (_, page) = scope
+                        .reference
+                        .as_deref()
+                        .unwrap()
+                        .rsplit_once("#page=")
+                        .unwrap();
+                    let printed_page = page.parse::<u16>().unwrap() - 3;
+                    primary_pages.entry(printed_page).or_default().insert(term);
+                }
             }
+        }
+        for (page, expected) in [(88, 53), (89, 53), (90, 51), (91, 52), (92, 46)] {
+            assert_eq!(primary_pages[&page].len(), expected, "印刷第 {page} 页");
         }
         assert!(covered.len() >= 69);
         assert!(vocabulary.assessed_terms >= vocabulary.paired_terms);
