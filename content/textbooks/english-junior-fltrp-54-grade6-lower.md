@@ -2,7 +2,7 @@
 
 本册由程晓堂主编，教育科学出版社与外语教学与研究出版社 2025 年 1 月出版，2026 年 1 月重印，ISBN 978-7-5191-4269-8。五个教学单元在印刷第 2–81 页，总复习在第 82–87 页。主来源的图号为印刷页加六。第 50、63、77 页的重印本单页暂不可读，教材栏目按平台同名早期文件的同印刷页定位，并用重印本范围与顺序核对栏目。 [重印本平台入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=99cfbf74-fae2-cbd7-a2fb-5939f99646d5&catalogType=tchMaterial&subCatalog=tchMaterial) · [书目页与 ISBN](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/2.jpg) · [范围与顺序上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/6.jpg) · [范围与顺序下](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/7.jpg) · [早期平台文件](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=befa8908-a56e-4e2e-9fc7-7e69e6f50ea3&catalogType=tchMaterial&subCatalog=tchMaterial)
 
-选择「初中」「六年级」「外研版初中英语（五四学制·新教材）」「六年级下册」及对应栏目，可筛选 107 处入口。各入口都提供基础题与迁移题，关联 41 个知识点、110 道原创诊断题与 26 段原创配音。教材范围另含资源页、课文注释、单元词表、专名、A–Z 词表和语音附录。本次为附录提供代表性的查阅与语音入口，单元词表、专名和 A–Z 还待逐项核对。 [录音来源及脚本](../audio/AUDIO-SOURCES.md#外研版五四学制六年级英语下册诊断音频)
+选择「初中」「六年级」「外研版初中英语（五四学制·新教材）」「六年级下册」及对应栏目，可筛选 107 处入口。各入口都提供基础题与迁移题，关联 41 个知识点、110 道原创诊断题与 26 段原创配音。教材范围另含资源页、课文注释、单元词表、专名、A–Z 词表和语音附录。书后逐项词汇另有 746 个入口，合计关联 795 道唯一诊断题。 [录音来源及脚本](../audio/AUDIO-SOURCES.md#外研版五四学制六年级英语下册诊断音频)
 
 ## Unit 1 What’s your style?
 
@@ -152,3 +152,15 @@
 - 学生从动物资料中选取一个个体的动作和观察时间，做一张英文事实卡。请同伴辨认哪句话需要更多观察。
 - 口述访谈由学生本人提出一个开放问题和一个承接前一句的追问。保存谈话日期与获准使用的范围，注明需要查证的记忆细节。
 - 假期邮件包含已经约好的会合事项、想做的活动及不同天气下的选择。请同伴据邮件复述会合地点、时间和备用计划。
+
+## 附录词项逐项练习
+
+选择「初中」「六年级」「外研版初中英语（五四学制·新教材）」和「六年级下册」后，可以按附录词汇、附录专名或附录 A–Z 进入相应词项。每个词项有一道基础题和一道迁移题，A–Z 与单元词表共用题组。
+
+| 附录 | 印刷页 | 可筛入口 | 示例 |
+| --- | --- | ---: | --- |
+| 单元词表 | 104–113 | 345 | `词项 · quarter` 用钟点语境识别一刻钟 |
+| 专名 | 114–116 | 56 | `词项 · Swiss Alps` 区分山地区域和国家 |
+| A–Z | 117–127 | 345 | `字母表 · trainer` 核对商店场景中的运动鞋 |
+
+本批使用 424 道新编题与 371 道已有题，合计 795 道唯一诊断题。本册在正文介绍常见动词过去式用法，书后第 104–127 页收录词表、专名和索引，第 128–132 页为语音指南。词表的原页与定位覆盖 2026 年重印本。 [附录逐项原页索引](english-junior-fltrp-54-grade6-lower-vocabulary.json)

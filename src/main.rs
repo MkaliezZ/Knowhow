@@ -100,13 +100,17 @@ async fn main() -> Result<()> {
                     appendix.verbs.expected,
                 );
             }
-            let five_four = &vocabulary.fltrp_54_grade_9;
-            println!(
-                "外研版五四学制英语九年级全一册附录：词汇和专名 {}/{} 项，A–Z 原页 {} 项",
-                five_four.words.with_pair,
-                five_four.words.expected,
-                five_four.alphabetical_references
-            );
+            for (volume, appendix) in [
+                ("六年级下册", &vocabulary.fltrp_54_lower_grade_6),
+                ("九年级全一册", &vocabulary.fltrp_54_grade_9),
+            ] {
+                println!(
+                    "外研版五四学制英语{volume}附录：词汇和专名 {}/{} 项，A–Z 原页 {} 项",
+                    appendix.words.with_pair,
+                    appendix.words.expected,
+                    appendix.alphabetical_references
+                );
+            }
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"

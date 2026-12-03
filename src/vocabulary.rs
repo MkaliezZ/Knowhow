@@ -12,6 +12,7 @@ pub(crate) const SENIOR_SELECTIVE_VOCABULARY: &str = "附录2 · 选择性必修
 pub(crate) const SENIOR_COUNTRY_NAMES: &str = "附录2 · 国家名称参考";
 const COMPULSORY_EDITION: &str = "义务教育英语课程标准（2025年修订）";
 const FLTRP_JUNIOR_EDITION: &str = "外研版初中英语（新教材）";
+const FLTRP_FIVE_FOUR_EDITION: &str = "外研版初中英语（五四学制·新教材）";
 const FLTRP_LEXICON: &str = "附录词汇";
 const FLTRP_PROPER_NOUNS: &str = "附录专名";
 const FLTRP_ALPHABETICAL: &str = "附录 A–Z";
@@ -161,6 +162,7 @@ pub struct Audit {
     pub fltrp_upper_grade_8: AppendixLevel,
     pub fltrp_lower_grade_8: FltrpIndexedAppendix,
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
+    pub fltrp_54_lower_grade_6: FltrpIndexedLexicon,
     pub fltrp_54_grade_9: FltrpIndexedLexicon,
     words: usize,
     phrases: usize,
@@ -249,6 +251,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &FLTRP_UPPER_GRADE_9,
             FLTRP_UPPER_GRADE_9_VERBS,
+        )?,
+        fltrp_54_lower_grade_6: audit_fltrp_indexed_lexicon(
+            graph,
+            &terms,
+            &FLTRP_54_LOWER_GRADE_6,
         )?,
         fltrp_54_grade_9: audit_fltrp_indexed_lexicon(graph, &terms, &FLTRP_54_GRADE_9)?,
         words,
@@ -661,9 +668,29 @@ const FLTRP_UPPER_GRADE_9: IndexedAppendixBook = IndexedAppendixBook {
     ),
 };
 
+const FLTRP_54_LOWER_GRADE_6: IndexedAppendixBook = IndexedAppendixBook {
+    label: "外研版五四学制六下",
+    edition: FLTRP_FIVE_FOUR_EDITION,
+    grade: 6,
+    volume: "六年级下册",
+    asset: "99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626",
+    page_offset: 6,
+    word_pages: 104..=113,
+    proper_pages: 114..=116,
+    alphabetical_pages: 117..=127,
+    word_count: 401,
+    printed_entries: &[
+        32, 31, 35, 39, 40, 36, 33, 38, 35, 26, 29, 24, 3, 29, 37, 31, 32, 31, 26, 29, 33, 34, 37,
+        26,
+    ],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-fltrp-54-grade6-lower-vocabulary.json"
+    ),
+};
+
 const FLTRP_54_GRADE_9: IndexedAppendixBook = IndexedAppendixBook {
     label: "外研版五四学制九年级全一册",
-    edition: "外研版初中英语（五四学制·新教材）",
+    edition: FLTRP_FIVE_FOUR_EDITION,
     grade: 9,
     volume: "九年级全一册",
     asset: "ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669",
@@ -808,6 +835,10 @@ fn audit_fltrp_indexed_lexicon(
             };
             ensure!(
                 scope.grade == Some(book.grade)
+                    && scope
+                        .band
+                        .as_deref()
+                        .map_or(book.grade >= 7, |band| band == "初中")
                     && scope.reference.as_ref() == inventory.pages.get(&page)
                     && topic.source == "en-comp-2025"
                     && (unit == Some(FLTRP_PROPER_NOUNS)) == book.proper_pages.contains(&page),
@@ -1420,6 +1451,32 @@ mod tests {
         assert!(
             audit_fltrp_indexed_lexicon(&graph, &report.terms, &FLTRP_UPPER_GRADE_9)
                 .is_err_and(|err| err.to_string().contains("专项题型不符"))
+        );
+    }
+
+    #[test]
+    fn five_four_grade_six_appendix_requires_junior_school_placement() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let appendix = &report.fltrp_54_lower_grade_6;
+        assert_eq!(appendix.words.with_pair, 401);
+        assert_eq!(appendix.alphabetical_references, 345);
+        let book = &super::FLTRP_54_LOWER_GRADE_6;
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("词项 · quarter")
+            })
+            .unwrap();
+        scope.band = Some("小学".into());
+        assert!(
+            audit_fltrp_indexed_lexicon(&graph, &report.terms, book).is_err_and(|err| err
+                .to_string()
+                .contains("年级、课标、分组或原页不符 quarter"))
         );
     }
 
