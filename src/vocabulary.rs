@@ -555,7 +555,18 @@ mod tests {
         let vocabulary = audit(&graph).unwrap();
         let appendix = &vocabulary.senior_appendix_2;
         assert_eq!(appendix.review.expected, 1600);
-        for (page, count) in [(73, 9), (74, 28), (75, 28), (76, 21), (77, 28)] {
+        for (page, count) in [
+            (73, 9),
+            (74, 28),
+            (75, 28),
+            (76, 21),
+            (77, 28),
+            (78, 35),
+            (79, 32),
+            (80, 30),
+            (81, 27),
+            (82, 31),
+        ] {
             assert_eq!(
                 appendix.review.by_printed_page.get(&page),
                 Some(&count),
