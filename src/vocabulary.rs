@@ -463,6 +463,13 @@ mod tests {
             (90, 21),
             (91, 20),
             (92, 17),
+            (93, 16),
+            (94, 16),
+            (95, 21),
+            (96, 18),
+            (97, 11),
+            (98, 10),
+            (99, 24),
         ] {
             assert_eq!(
                 appendix.selective_required.by_printed_page.get(&page),
