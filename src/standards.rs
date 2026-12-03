@@ -1345,6 +1345,119 @@ mod tests {
     }
 
     #[test]
+    fn grade_four_english_book_activities_keep_their_pages_and_audio_evidence() {
+        let graph = Catalog::embedded().unwrap();
+        let upper_projects = [
+            "Make a poster of a happy family",
+            "Make a book about your friend",
+            "Make a dream community model",
+            "Make a poster of your school helpers",
+            "Make a bad weather reminder",
+            "Make a travel card",
+        ];
+        let lower_projects = [
+            "Make signs for class rules",
+            "Make family rules",
+            "Make a weekend schedule",
+            "Choose clothes for a singing contest",
+            "Make a “farm-to-table” flow chart",
+            "Design a Family Farm Day ad",
+        ];
+        for (volume, asset, version, projects) in [
+            (
+                "四年级上册",
+                "be6e00c8-0068-8453-927f-646f6f753a5a",
+                "1787124972912",
+                upper_projects,
+            ),
+            (
+                "四年级下册",
+                "18b54350-f833-4b5c-a1b9-ebbf02cf4545",
+                "1772441798178",
+                lower_projects,
+            ),
+        ] {
+            let upper = volume == "四年级上册";
+            let pages = format!(
+                "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{asset}.t/zh-CN/{version}/transcode/image"
+            );
+            let verify = |chapter: &str, page: usize, audio: bool| {
+                assert_pep_activity(
+                    &graph,
+                    4,
+                    volume,
+                    chapter,
+                    &format!("{pages}/{}.jpg", page + 5),
+                    audio,
+                );
+            };
+            for (index, project) in projects.iter().enumerate() {
+                let unit = index + 1;
+                let start = 2 + index * 12;
+                for (label, offset, audio) in [
+                    ("开篇 · Look and think", 1, false),
+                    ("A · Let's talk", 2, true),
+                    ("A · Let's learn", 3, !upper && unit == 3),
+                    ("A · Let's spell", 4, true),
+                    ("B · Let's talk", 5, true),
+                    ("B · Let's learn", 6, upper && (unit == 1 || unit == 3)),
+                    ("B · Read and write", 7, false),
+                    ("C · Project · 准备与材料", 8, true),
+                    ("C · Reading time", 10, false),
+                ] {
+                    verify(&format!("Unit {unit} · {label}"), start + offset, audio);
+                }
+                verify(&format!("C · Project · {project}"), start + 9, false);
+            }
+            for (unit, (words, expressions)) in
+                (1..).zip([(80, 86), (80, 86), (81, 86), (81, 87), (82, 87), (82, 87)])
+            {
+                verify(
+                    &format!("附录 2 · Unit {unit} · Words in each unit"),
+                    words,
+                    false,
+                );
+                verify(
+                    &format!("附录 4 · Unit {unit} · Useful expressions"),
+                    expressions,
+                    false,
+                );
+            }
+            verify("附录 3 · Vocabulary", 83, false);
+            let extra: &[(&str, usize, bool)] = if upper {
+                &[
+                    ("总复习 · 社区帮忙角色对话", 74, false),
+                    ("总复习 · 听服务行动计划", 74, true),
+                    ("总复习 · 天气和衣物", 75, false),
+                    ("总复习 · 职业与眼下行动", 75, false),
+                    ("Revision · Read, write and talk", 76, false),
+                    ("总复习 · 听读辅音组合歌谣", 77, true),
+                    ("总复习 · 志愿服务计划", 77, false),
+                ]
+            } else {
+                &[
+                    ("总复习 · 周末出行角色对话", 74, false),
+                    ("总复习 · 听出行选择", 74, true),
+                    ("Revision · Look, ask and answer", 75, false),
+                    ("总复习 · 价格与购物角色对话", 75, false),
+                    ("总复习 · 读活动表并找时间", 76, false),
+                    ("总复习 · 下雨后的活动变化", 76, false),
+                    ("总复习 · 听读元音组合歌谣", 77, true),
+                    ("总复习 · 制定周末计划", 77, false),
+                    ("附录 5 · 单词重音", 88, true),
+                    ("附录 5 · 句子重读", 88, true),
+                    ("附录 5 · 连读", 88, true),
+                    ("附录 5 · 意群与停顿", 89, true),
+                    ("附录 5 · 语调", 89, true),
+                ]
+            };
+            for &(chapter, page, audio) in extra {
+                verify(chapter, page, audio);
+            }
+        }
+    }
+
+    #[test]
     fn preparatory_listening_tasks_have_playable_audio_and_observation_criteria() {
         let kit: serde_json::Value =
             serde_json::from_str(include_str!("../content/practice/english-preparatory.json"))

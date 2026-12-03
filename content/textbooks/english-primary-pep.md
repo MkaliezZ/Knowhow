@@ -1,6 +1,6 @@
 # 人教版小学英语（三年级起点）学生用书核对
 
-三年级两册按单元、复习和附录核页。四年级两册按各单元 C 项目及综合复习核页。五年级两册和六年级上册已逐页核对各单元正文、总复习及附录。每个可在线练习的定位关联一个已有基础题和迁移题的学习目标。题号在不同课中重复使用时按一个题号统计。[五年级上册逐页对照](english-primary-pep-grade5-upper.md) · [五年级下册逐页对照](english-primary-pep-grade5-lower.md) · [六年级上册逐页对照](english-primary-pep-grade6-upper.md)
+三年级两册按单元、复习和附录核页。四年级两册、五年级两册和六年级上册已逐页核对各单元正文、总复习及附录。每个可在线练习的定位关联一个已有基础题和迁移题的学习目标。题号在不同课中重复使用时按一个题号统计。[四年级上册逐页对照](english-primary-pep-grade4-upper.md) · [四年级下册逐页对照](english-primary-pep-grade4-lower.md) · [五年级上册逐页对照](english-primary-pep-grade5-upper.md) · [五年级下册逐页对照](english-primary-pep-grade5-lower.md) · [六年级上册逐页对照](english-primary-pep-grade6-upper.md)
 
 三年级学生用书与出版社配套音频采用了部分不同的单元名称。原有音频检索名称继续可用。下表使用学生用书当册目录与印刷页。[三上音频目录](https://www.pep.com.cn/zslth/yyptzy/xypep/3s/) · [三下音频目录](https://www.pep.com.cn/zslth/yyptzy/xypep/3x/)
 
@@ -203,35 +203,11 @@
 
 ### 四年级上册
 
-按国家平台正编图像的版本时间戳核对，同册正文图号比印刷页多五页。 [学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=be6e00c8-0068-8453-927f-646f6f753a5a&catalogType=tchMaterial&subCatalog=dzjc) · [目录页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/5.jpg)
-
-上一批核对 7 个活动或栏目，关联 6 个不同知识点。各编号单元的 C 项目和卷末复习均已抽取能够书面诊断的环节。课堂成品、演说表现、其他栏目及附录须分别核验。
-
-| 单元 | 栏目 | 印刷页 | 诊断题检验的任务 |
-| --- | --- | ---: | --- |
-| Unit 1 Helping at home | C · Project · Make a poster of a happy family | [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/16.jpg) | 从家庭合照说明中找出成员及其共同做的事情。 |
-| Unit 2 My friends | C · Project · Make a book about your friend | [第 23 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/28.jpg) | 介绍同伴时让姓名与后续 he、she 的所指连贯。 |
-| Unit 3 Places we live in | C · Project · Make a dream community model | [第 35 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/40.jpg) | 为模型写解说时根据设施数量选用 there is 或 there are。 |
-| Unit 4 Helping in the community | C · Project · Make a poster of your school helpers | [第 47 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/52.jpg) | 将学校工作人员、工作和服务对象正确配对。 |
-| Unit 5 The weather and us | C · Project · Make a bad weather reminder | [第 59 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/64.jpg) | 按照天气线索用英语说明需要改变的户外活动。 |
-| Unit 6 Changing for the seasons | C · Project · Make a travel card | [第 71 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/76.jpg) | 卡片根据目的地、季节和天气安排穿着。 |
-| Revision Let’s help! | Revision · Read, write and talk | [第 76 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/81.jpg) | 读同一家人的工作与志愿服务，辨别是谁做了什么。 |
+新版学生用书六个单元、总复习和附录共 80 处可检索栏目。涉及家务、朋友、社区服务、实况与预报、季节衣物。六个拼读页配两类听辨题。[四年级上册逐页对照](english-primary-pep-grade4-upper.md)
 
 ### 四年级下册
 
-按国家平台正编图像的版本时间戳核对，同册正文图号比印刷页多五页。 [学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=18b54350-f833-4b5c-a1b9-ebbf02cf4545&catalogType=tchMaterial&subCatalog=dzjc) · [目录页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/5.jpg)
-
-上一批核对 7 个活动或栏目，关联 7 个不同知识点。各编号单元的 C 项目和卷末复习均已抽取能够书面诊断的环节。课堂成品、演说表现、其他栏目及附录须分别核验。
-
-| 单元 | 栏目 | 印刷页 | 诊断题检验的任务 |
-| --- | --- | ---: | --- |
-| Unit 1 Class rules | C · Project · Make signs for class rules | [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/16.jpg) | 把要做与禁止做的行为分别写在相应的告示上。 |
-| Unit 2 Family rules | C · Project · Make family rules | [第 23 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/28.jpg) | 把全家同意的规则写清楚，确认它对各成员可行。 |
-| Unit 3 Time for school | C · Project · Make a weekend schedule | [第 35 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/40.jpg) | 把周末安排写在对应时刻，不把开始时刻读成持续时间。 |
-| Unit 4 Going shopping | C · Project · Choose clothes for a singing contest | [第 47 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/52.jpg) | 用英文报告不同学生组的服装选择，核对人数与所选套装。 |
-| Unit 5 Farms and us | C · Project · Make a “farm-to-table” flow chart | [第 59 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/64.jpg) | 写清食物从农场进入餐桌的环节，按来源、流转和供应排列。 |
-| Unit 6 From farm to table | C · Project · Design a Family Farm Day ad | [第 71 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/76.jpg) | 从活动广告里读出举办时段、参与者和可做的农活。 |
-| Revision A great weekend plan | Revision · Look, ask and answer | [第 75 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/80.jpg) | 对照农场和徒步两块标牌，辨别规则适用于哪一处。 |
+新版学生用书六个单元、总复习和附录共 86 处可检索栏目。涉及课堂与家庭规则、日程、购物、农场和餐桌。附录 5 的单词重音、句子重读、连读、意群停顿和语调可分别练习。[四年级下册逐页对照](english-primary-pep-grade4-lower.md)
 
 ### 五年级上册
 

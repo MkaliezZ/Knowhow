@@ -312,3 +312,89 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | [english-pep5-upper-al-au-aw-transfer.wav](english-pep5-upper-al-au-aw-transfer.wav) | Tall. / Lawn. / Tail. |
 | [english-pep5-upper-mixed-vowels-basic.wav](english-pep5-upper-mixed-vowels-basic.wav) | Brain. / Food. |
 | [english-pep5-upper-mixed-vowels-transfer.wav](english-pep5-upper-mixed-vowels-transfer.wav) | Tie. / Bright. / Show. |
+
+## 人教版 PEP 四年级上下册诊断录音
+
+72 段录音使用 Knowhow 独立编写的英语台词。采用本页所列公有领域 LJSpeech 声线和 Piper 1.8.0 离线生成，为单声道、22,050 Hz、16 位 PCM WAV。不同话轮和词例之间留停顿。两个语调听辨题按实际录音的句尾走向核对。学生用录音作答，教师可查阅台词。
+
+### 四年级上册录音
+
+| 文件 | 各轮台词 |
+| --- | --- |
+| [english-pep4-upper-ch-sh-listening-basic.wav](english-pep4-upper-ch-sh-listening-basic.wav) | Chop. / Shop. |
+| [english-pep4-upper-ch-sh-listening-transfer.wav](english-pep4-upper-ch-sh-listening-transfer.wav) | Wash. / Watch. |
+| [english-pep4-upper-ck-listening-basic.wav](english-pep4-upper-ck-listening-basic.wav) | Back. / Lock. |
+| [english-pep4-upper-ck-listening-transfer.wav](english-pep4-upper-ck-listening-transfer.wav) | Snack. / Stick. |
+| [english-pep4-upper-clothes-owners-basic.wav](english-pep4-upper-clothes-owners-basic.wav) | This blue scarf is mine. My name is Nia. / Fay: The green scarf is mine. |
+| [english-pep4-upper-clothes-owners-transfer.wav](english-pep4-upper-clothes-owners-transfer.wav) | Leo left his yellow hat here. This red coat is mine. Please keep the coat in my bag. |
+| [english-pep4-upper-community-place-count-basic.wav](english-pep4-upper-community-place-count-basic.wav) | There is one park on our street. There are two shops beside it. |
+| [english-pep4-upper-community-place-count-transfer.wav](english-pep4-upper-community-place-count-transfer.wav) | Our community model has one library and one playground. / We are adding another playground. Please keep the same library. |
+| [english-pep4-upper-community-place-purpose-basic.wav](english-pep4-upper-community-place-purpose-basic.wav) | You can borrow books in the reading room from two to four. / The sports hall opens at four. The cafe serves drinks. |
+| [english-pep4-upper-community-place-purpose-transfer.wav](english-pep4-upper-community-place-purpose-transfer.wav) | The reading group meets at half past four. / The activity room is closed today. Meet in the library at the same time. |
+| [english-pep4-upper-family-jobs-basic.wav](english-pep4-upper-family-jobs-basic.wav) | Ava: My brother drives a bus. My sister is a student. / Ben: My brother teaches music at our school. |
+| [english-pep4-upper-family-jobs-transfer.wav](english-pep4-upper-family-jobs-transfer.wav) | Mia: My dad is a cook. My aunt repairs bikes at the market. / My brother helps her put up the sign on Sundays. |
+| [english-pep4-upper-forecast-or-observation-basic.wav](english-pep4-upper-forecast-or-observation-basic.wav) | It is sunny in East Park now. The forecast says it may rain there tomorrow. |
+| [english-pep4-upper-forecast-or-observation-transfer.wav](english-pep4-upper-forecast-or-observation-transfer.wav) | West Park is dry now. It may rain there tomorrow. / It is raining in North Park now. |
+| [english-pep4-upper-helper-now-or-usually-basic.wav](english-pep4-upper-helper-now-or-usually-basic.wav) | Sara usually cleans the school yard. Look at her now. She is putting chairs in a row for our play. |
+| [english-pep4-upper-helper-now-or-usually-transfer.wav](english-pep4-upper-helper-now-or-usually-transfer.wav) | Bo usually puts books away. Right now, in the photo, he is helping two visitors find their seats. |
+| [english-pep4-upper-ph-listening-basic.wav](english-pep4-upper-ph-listening-basic.wav) | Phone. / Elephant. / Fan. |
+| [english-pep4-upper-ph-listening-transfer.wav](english-pep4-upper-ph-listening-transfer.wav) | Photo. / Dolphin. |
+| [english-pep4-upper-revision-help-plan-basic.wav](english-pep4-upper-revision-help-plan-basic.wav) | Ivy: I am free at three and I can read to the children. / Ali: I need to take the boxes to the centre at three. |
+| [english-pep4-upper-revision-help-plan-transfer.wav](english-pep4-upper-revision-help-plan-transfer.wav) | Sol will read the stories at the park now, as the children are meeting there. / Mae, please still bring the posters to the school. |
+| [english-pep4-upper-season-reasons-basic.wav](english-pep4-upper-season-reasons-basic.wav) | Bo: I like autumn because I can fly my kite on cool days. / Una: I like summer because I enjoy picking berries. |
+| [english-pep4-upper-season-reasons-transfer.wav](english-pep4-upper-season-reasons-transfer.wav) | Aya: I like spring. I can look at the small flowers in our garden. / Min: I like winter because we practise our dances indoors. |
+| [english-pep4-upper-shared-friend-activity-basic.wav](english-pep4-upper-shared-friend-activity-basic.wav) | Lea: I like flying kites and sketching birds. / Ed: I like flying kites too. I also like feeding fish. |
+| [english-pep4-upper-shared-friend-activity-transfer.wav](english-pep4-upper-shared-friend-activity-transfer.wav) | Jo: I like making model boats. I also like drawing maps. / Isa: I like making boats too. I don't like drawing maps. |
+| [english-pep4-upper-specific-help-basic.wav](english-pep4-upper-specific-help-basic.wav) | I am bringing these books to the shelf. I have too many in my arms. |
+| [english-pep4-upper-specific-help-transfer.wav](english-pep4-upper-specific-help-transfer.wav) | I am folding the tablecloth. We still need to put the clean cups on the tray. / Could you help with that? |
+| [english-pep4-upper-th-voice-basic.wav](english-pep4-upper-th-voice-basic.wav) | Thin. / Then. |
+| [english-pep4-upper-th-voice-transfer.wav](english-pep4-upper-th-voice-transfer.wav) | Thick. / Them. / Thumb. |
+| [english-pep4-upper-weather-change-choice-basic.wav](english-pep4-upper-weather-change-choice-basic.wav) | We planned to play in the open field. It is raining now, so we will use the school hall. |
+| [english-pep4-upper-weather-change-choice-transfer.wav](english-pep4-upper-weather-change-choice-transfer.wav) | Rain has started near the outdoor painting tables. Today we will paint in the covered room. / Tomorrow we will still have story time in the library. |
+| [english-pep4-upper-wh-pronunciation-basic.wav](english-pep4-upper-wh-pronunciation-basic.wav) | When? / Who? |
+| [english-pep4-upper-wh-pronunciation-transfer.wav](english-pep4-upper-wh-pronunciation-transfer.wav) | Who? / White. / Whole. |
+| [english-pep4-upper-who-is-the-friend-basic.wav](english-pep4-upper-who-is-the-friend-basic.wav) | This is my new friend Nia. She wears square glasses. |
+| [english-pep4-upper-who-is-the-friend-transfer.wav](english-pep4-upper-who-is-the-friend-transfer.wav) | I thought Sam was in the team photo. Is that him with the ball? / Sam was away that day. That is Jo. He is holding the ball. |
+
+### 四年级下册录音
+
+| 文件 | 各轮台词 |
+| --- | --- |
+| [english-pep4-lower-air-listening-basic.wav](english-pep4-lower-air-listening-basic.wav) | Chair. / Fair. |
+| [english-pep4-lower-air-listening-transfer.wav](english-pep4-lower-air-listening-transfer.wav) | Hair. / Stair. / Star. |
+| [english-pep4-lower-ar-or-listening-basic.wav](english-pep4-lower-ar-or-listening-basic.wav) | Park. / Fork. |
+| [english-pep4-lower-ar-or-listening-transfer.wav](english-pep4-lower-ar-or-listening-transfer.wav) | Car. / Corn. / Dark. / Short. / Work. |
+| [english-pep4-lower-buying-two-items-basic.wav](english-pep4-lower-buying-two-items-basic.wav) | How much are the small hats? I want two. / They are eight yuan each. |
+| [english-pep4-lower-buying-two-items-transfer.wav](english-pep4-lower-buying-two-items-transfer.wav) | Three notebooks, please. How much is one? / Five yuan each. / I will take two notebooks today, please. |
+| [english-pep4-lower-clothes-choice-count-basic.wav](english-pep4-lower-clothes-choice-count-basic.wav) | Four pupils in the Green Group choose white shirts. Six in the Orange Group choose white shirts. |
+| [english-pep4-lower-clothes-choice-count-transfer.wav](english-pep4-lower-clothes-choice-count-transfer.wav) | Four in the Blue Group and three in the Red Group choose black shoes. / One more pupil in the Blue Group has chosen black shoes. The Red Group is unchanged. |
+| [english-pep4-lower-clothes-in-stock-basic.wav](english-pep4-lower-clothes-in-stock-basic.wav) | We have the blue hat in medium. The small hat we have is green. |
+| [english-pep4-lower-clothes-in-stock-transfer.wav](english-pep4-lower-clothes-in-stock-transfer.wav) | I need a blue shirt in medium. / We have small blue shirts and medium red shirts. The medium blue shirts come tomorrow. |
+| [english-pep4-lower-ear-listening-basic.wav](english-pep4-lower-ear-listening-basic.wav) | Near. / Pear. |
+| [english-pep4-lower-ear-listening-transfer.wav](english-pep4-lower-ear-listening-transfer.wav) | Near. / Pear. / Hear. / Wear. |
+| [english-pep4-lower-er-weak-syllable-basic.wav](english-pep4-lower-er-weak-syllable-basic.wav) | Teacher. / Winter. |
+| [english-pep4-lower-er-weak-syllable-transfer.wav](english-pep4-lower-er-weak-syllable-transfer.wav) | Farmer. / Dinner. |
+| [english-pep4-lower-family-step-order-basic.wav](english-pep4-lower-family-step-order-basic.wav) | Please wash your hands before you take your plate. |
+| [english-pep4-lower-family-step-order-transfer.wav](english-pep4-lower-family-step-order-transfer.wav) | When you get home, put your bag on the shelf before you feed the cat. / You may read after you have fed the cat. |
+| [english-pep4-lower-farm-animal-products-basic.wav](english-pep4-lower-farm-animal-products-basic.wav) | Our cows give us milk. Our hens lay eggs. There is a horse near the gate too. |
+| [english-pep4-lower-farm-animal-products-transfer.wav](english-pep4-lower-farm-animal-products-transfer.wav) | We keep hens and grow carrots on East Farm. / West Farm grows apples and sells its cows’ milk. |
+| [english-pep4-lower-farm-feature-match-basic.wav](english-pep4-lower-farm-feature-match-basic.wav) | The small green peas are in this bowl. The red tomatoes are on the tray. |
+| [english-pep4-lower-farm-feature-match-transfer.wav](english-pep4-lower-farm-feature-match-transfer.wav) | Both baskets have tomatoes. The west basket has small yellow ones. / The east basket has large red ones. |
+| [english-pep4-lower-ir-ur-listening-basic.wav](english-pep4-lower-ir-ur-listening-basic.wav) | Bird. / Turn. |
+| [english-pep4-lower-ir-ur-listening-transfer.wav](english-pep4-lower-ir-ur-listening-transfer.wav) | Bird. / Shirt. / Burn. / Short. |
+| [english-pep4-lower-phrase-end-melody-basic.wav](english-pep4-lower-phrase-end-melody-basic.wav) | At noon. / At noon? |
+| [english-pep4-lower-phrase-end-melody-transfer.wav](english-pep4-lower-phrase-end-melody-transfer.wav) | Is it mine? / The bag is blue. |
+| [english-pep4-lower-revision-clothes-for-plan-basic.wav](english-pep4-lower-revision-clothes-for-plan-basic.wav) | We are going for a short walk. Rain is possible, so please bring a raincoat. |
+| [english-pep4-lower-revision-clothes-for-plan-transfer.wav](english-pep4-lower-revision-clothes-for-plan-transfer.wav) | We used to meet in the field. It is raining, so we will meet in the covered hall. / Leave the outdoor hats at school today. |
+| [english-pep4-lower-rule-action-or-ban-basic.wav](english-pep4-lower-rule-action-or-ban-basic.wav) | Please keep the table clear and wait for your turn. Do not use the paint until the teacher asks. |
+| [english-pep4-lower-rule-action-or-ban-transfer.wav](english-pep4-lower-rule-action-or-ban-transfer.wav) | Bring a pencil to the new room. You can use the tablet after the reading task, but not during it. |
+| [english-pep4-lower-rules-by-room-basic.wav](english-pep4-lower-rules-by-room-basic.wav) | Keep the reading room quiet all day. You may practise singing in the music room after lunch. |
+| [english-pep4-lower-rules-by-room-transfer.wav](english-pep4-lower-rules-by-room-transfer.wav) | Grandpa is resting in the living room. Keep it quiet until four. / You can use the kitchen table for your blocks now. |
+| [english-pep4-lower-table-item-request-basic.wav](english-pep4-lower-table-item-request-basic.wav) | Would you like a fork? / No, thank you. Could I have a spoon, please? |
+| [english-pep4-lower-table-item-request-transfer.wav](english-pep4-lower-table-item-request-transfer.wav) | Could you pass me one bowl and one spoon, please? / Please pass me a bowl as well. I do not need a spoon. |
+| [english-pep4-lower-three-syllable-stress-basic.wav](english-pep4-lower-three-syllable-stress-basic.wav) | Beautiful. / Tomato. |
+| [english-pep4-lower-three-syllable-stress-transfer.wav](english-pep4-lower-three-syllable-stress-transfer.wav) | Animal. / Computer. |
+| [english-pep4-lower-time-for-or-time-to-basic.wav](english-pep4-lower-time-for-or-time-to-basic.wav) | Good morning, Jo. It is time to get up. |
+| [english-pep4-lower-time-for-or-time-to-transfer.wav](english-pep4-lower-time-for-or-time-to-transfer.wav) | We have lunch now. After lunch we need to pack our bags. |
+| [english-pep4-lower-time-point-and-length-basic.wav](english-pep4-lower-time-point-and-length-basic.wav) | Drawing starts at nine o’clock. It lasts for thirty minutes. |
+| [english-pep4-lower-time-point-and-length-transfer.wav](english-pep4-lower-time-point-and-length-transfer.wav) | Piano used to start at ten on Saturday. It will start at half past ten this week. / The lesson will still take thirty minutes. |
