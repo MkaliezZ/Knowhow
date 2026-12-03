@@ -39,6 +39,10 @@ async fn main() -> Result<()> {
             );
             let senior = &vocabulary.senior_appendix_2;
             println!(
+                "高中英语附录 2 义教词汇复习：{}/{} 项有高中基础与迁移题",
+                senior.review.with_pair, senior.review.expected
+            );
+            println!(
                 "高中英语附录 2 按词可练的基础与迁移题组：必修 {}/{}，选择性必修 {}/{}",
                 senior.required.with_pair,
                 senior.required.expected,

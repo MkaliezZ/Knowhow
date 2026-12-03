@@ -1,6 +1,7 @@
 use crate::catalog::Catalog;
 use crate::vocabulary::{
-    SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY,
+    SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
+    SENIOR_SELECTIVE_VOCABULARY,
 };
 use anyhow::{Context, Result, ensure};
 use serde::Deserialize;
@@ -418,6 +419,7 @@ fn check_senior_vocabulary_pages(graph: &Catalog, requirements: &[Requirement]) 
         .filter(|scope| scope.name == SENIOR_EDITION)
     {
         let (category, pages) = match scope.volume.as_str() {
+            SENIOR_REVIEW_VOCABULARY => ("义教词汇复习", 73..=129),
             SENIOR_REQUIRED_VOCABULARY => ("必修词汇", 73..=129),
             SENIOR_SELECTIVE_VOCABULARY => ("选择性必修词汇", 73..=129),
             SENIOR_COUNTRY_NAMES => ("国家名称参考", 130..=132),
@@ -441,7 +443,8 @@ fn check_senior_vocabulary_pages(graph: &Catalog, requirements: &[Requirement]) 
         questions.extend(scope.diagnostic_questions.iter().map(String::as_str));
     }
     for row in requirements.iter().filter(|row| {
-        row.section.starts_with("附录 2 必修词汇")
+        row.section.starts_with("附录 2 义教词汇复习")
+            || row.section.starts_with("附录 2 必修词汇")
             || row.section.starts_with("附录 2 选择性必修词汇")
             || row.section.starts_with("附录 2 国家名称参考")
     }) {

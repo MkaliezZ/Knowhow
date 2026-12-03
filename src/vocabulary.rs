@@ -5,9 +5,11 @@ use std::collections::{BTreeMap, BTreeSet};
 use unicode_normalization::UnicodeNormalization;
 
 pub(crate) const SENIOR_EDITION: &str = "普通高中英语课程标准（2017年版2025年修订）";
+pub(crate) const SENIOR_REVIEW_VOCABULARY: &str = "附录2 · 义教词汇复习";
 pub(crate) const SENIOR_REQUIRED_VOCABULARY: &str = "附录2 · 必修词汇";
 pub(crate) const SENIOR_SELECTIVE_VOCABULARY: &str = "附录2 · 选择性必修词汇";
 pub(crate) const SENIOR_COUNTRY_NAMES: &str = "附录2 · 国家名称参考";
+const COMPULSORY_EDITION: &str = "义务教育英语课程标准（2025年修订）";
 
 #[derive(Deserialize)]
 struct Reference {
@@ -43,6 +45,8 @@ pub struct Appendix {
 #[derive(Deserialize)]
 struct SeniorInventory {
     pdf: String,
+    review: BTreeMap<String, u16>,
+    review_printed_forms: BTreeMap<String, String>,
     required: BTreeMap<String, u16>,
     selective_required: BTreeMap<String, u16>,
     country_names: BTreeMap<String, CountryName>,
@@ -58,6 +62,7 @@ struct CountryName {
 
 #[derive(Serialize)]
 pub struct SeniorAppendix {
+    pub review: AppendixLevel,
     pub required: AppendixLevel,
     pub selective_required: AppendixLevel,
     pub country_names: AppendixLevel,
@@ -159,24 +164,61 @@ fn audit_senior_appendix(
     ))
     .context("读取高中英语附录 2 原页索引")?;
     ensure!(
-        inventory.required.len() == 502 && inventory.selective_required.len() == 997,
+        inventory.review.len() == 1600
+            && inventory.required.len() == 502
+            && inventory.selective_required.len() == 997,
         "高中英语附录 2 词项数须与表内标记一致"
     );
     ensure!(
         inventory
-            .required
+            .review
             .keys()
-            .all(|term| !inventory.selective_required.contains_key(term)),
+            .all(|term| !inventory.required.contains_key(term)
+                && !inventory.selective_required.contains_key(term))
+            && inventory
+                .required
+                .keys()
+                .all(|term| !inventory.selective_required.contains_key(term)),
         "高中英语附录 2 同一词目重复列入不同课程"
     );
     ensure!(
         inventory
-            .required
+            .review
             .iter()
+            .chain(&inventory.required)
             .chain(&inventory.selective_required)
             .all(|(term, page)| valid_form(term) && (73..=129).contains(page)),
         "高中英语附录 2 词形或印刷页码无效"
     );
+    let compulsory: BTreeSet<_> = graph
+        .topics
+        .values()
+        .flat_map(|topic| &topic.editions)
+        .filter(|scope| {
+            scope.name == COMPULSORY_EDITION
+                && matches!(
+                    scope.volume.as_str(),
+                    "附录3 · 二级词汇" | "附录3 · 三级词汇"
+                )
+        })
+        .filter_map(|scope| scope.chapter.as_deref())
+        .collect();
+    ensure!(
+        inventory.review.keys().map(String::as_str).eq(compulsory),
+        "高中英语附录 2 无星复习词须对应义教附录 3 的全部主词目"
+    );
+    ensure!(
+        inventory.review_printed_forms.len() == 7
+            && inventory.review_printed_forms.iter().all(|(term, form)| {
+                inventory.review.contains_key(term) && term != form && valid_form(form)
+            }),
+        "高中英语附录 2 无星复习词的原书词形对照无效"
+    );
+    let mut review = AppendixLevel {
+        expected: inventory.review.len(),
+        with_pair: 0,
+        by_printed_page: BTreeMap::new(),
+    };
     let mut required = AppendixLevel {
         expected: inventory.required.len(),
         with_pair: 0,
@@ -226,6 +268,7 @@ fn audit_senior_appendix(
                 continue;
             }
             let (expected, coverage) = match scope.volume.as_str() {
+                SENIOR_REVIEW_VOCABULARY => (&inventory.review, &mut review),
                 SENIOR_REQUIRED_VOCABULARY => (&inventory.required, &mut required),
                 SENIOR_SELECTIVE_VOCABULARY => {
                     (&inventory.selective_required, &mut selective_required)
@@ -247,6 +290,7 @@ fn audit_senior_appendix(
         }
     }
     Ok(SeniorAppendix {
+        review,
         required,
         selective_required,
         country_names,
@@ -358,7 +402,7 @@ fn audit_appendix(graph: &Catalog, terms: &BTreeMap<String, Vec<Evidence>>) -> R
     let mut seen = BTreeSet::new();
     for topic in graph.topics.values() {
         for scope in &topic.editions {
-            if scope.name != "义务教育英语课程标准（2025年修订）" {
+            if scope.name != COMPULSORY_EDITION {
                 continue;
             }
             let (level, grades, band, pages) = match scope.volume.as_str() {
@@ -510,6 +554,14 @@ mod tests {
         let mut graph = Catalog::embedded().unwrap();
         let vocabulary = audit(&graph).unwrap();
         let appendix = &vocabulary.senior_appendix_2;
+        assert_eq!(appendix.review.expected, 1600);
+        for (page, count) in [(73, 9), (74, 28), (75, 28), (76, 21), (77, 28)] {
+            assert_eq!(
+                appendix.review.by_printed_page.get(&page),
+                Some(&count),
+                "义教复习印刷第 {page} 页"
+            );
+        }
         for (page, count) in [
             (73, 1),
             (74, 10),
