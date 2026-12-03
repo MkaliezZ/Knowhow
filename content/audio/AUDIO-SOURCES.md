@@ -1323,3 +1323,40 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-fltrp54-g6-lower-event-transfer.wav` | The room is free at five. We need half an hour and we must finish before six. |
 | `english-fltrp54-g6-lower-review-listen-basic.wav` | In the morning we went to the river and took photos of birds. After lunch we played a ball game near the station. |
 | `english-fltrp54-g6-lower-review-listen-transfer.wav` | We planned to visit the beach that morning, but it was very windy. We stayed at the guesthouse and went to the market after lunch. |
+
+## 外研版五四学制六年级英语上册诊断音频
+
+以下 30 段录音由 Knowhow 独立编写，使用 Piper 1.8.0 和 LJSpeech medium 合成。输出为单声道、22,050 Hz、16 位 PCM。字母 A–Z 听辨复用已有配音。 [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 音频 | 原创台词 |
+| --- | --- |
+| `english-fltrp54-g6-upper-school-talk-basic.wav` | Is this the music block? I have a music lesson, but I can't find the room. The music room is next to the library. |
+| `english-fltrp54-g6-upper-school-talk-transfer.wav` | Please give the form to Ms Lee at the school office before lunch. Room four is closed all morning. |
+| `english-fltrp54-g6-upper-first-chat-basic.wav` | Hello, I'm Joseph. Please call me Jo. Jo? Yes, that's right. |
+| `english-fltrp54-g6-upper-first-chat-transfer.wav` | Hello, I'm Cai. Please call me Kai. |
+| `english-fltrp54-g6-upper-twins-basic.wav` | The twins both have dark hair. I wear green glasses, but my brother doesn't wear glasses. |
+| `english-fltrp54-g6-upper-twins-transfer.wav` | Ivy uses glasses for reading. Noor never wears glasses when she reads. |
+| `english-fltrp54-g6-upper-h-sound-basic.wav` | Hand. And. Eight. |
+| `english-fltrp54-g6-upper-h-sound-transfer.wav` | Home. Hour. Hill. Ill. |
+| `english-fltrp54-g6-upper-family-story-basic.wav` | I couldn't find my paintbrush. My brothers helped me check the art box, and we found it there. |
+| `english-fltrp54-g6-upper-family-story-transfer.wav` | Mia looked under the shelf. Her aunt held the light for her, and Mia found the missing pencil. |
+| `english-fltrp54-g6-upper-routine-listen-basic.wav` | On Wednesdays I go to the drawing club. I go running on Tuesdays. I only play tennis at weekends. |
+| `english-fltrp54-g6-upper-routine-listen-transfer.wav` | I'm busy until half past four on Thursday. After that, you can come and ask me about the survey. |
+| `english-fltrp54-g6-upper-s-sound-basic.wav` | Cups. Pens. Boxes. |
+| `english-fltrp54-g6-upper-s-sound-transfer.wav` | Looks. Stops. Plays. Reads. Washes. Teaches. |
+| `english-fltrp54-g6-upper-interview-basic.wav` | How do you travel to school every day? I usually cycle there with my brother. |
+| `english-fltrp54-g6-upper-interview-transfer.wav` | I cycle to school, and my brother usually leaves at the same time as me. |
+| `english-fltrp54-g6-upper-book-radio-basic.wav` | The book club meets on Tuesday this month. We start at four ten in the library. |
+| `english-fltrp54-g6-upper-book-radio-transfer.wav` | There is a change for the book club today. Room six is busy. Please use the library. We still start at four o'clock. |
+| `english-fltrp54-g6-upper-ee-i-basic.wav` | Peel. Pill. Pole. |
+| `english-fltrp54-g6-upper-ee-i-transfer.wav` | First, please sit here. The lost umbrella is under the seat. |
+| `english-fltrp54-g6-upper-help-basic.wav` | I need to take this box to the art room, but I can't carry it and hold the door at the same time. |
+| `english-fltrp54-g6-upper-help-transfer.wav` | I can see the hall, but I can't read the number of the door from here. I think our class has to use door three. |
+| `english-fltrp54-g6-upper-food-quiz-basic.wav` | The blue packet lists oats and raisins. The green packet lists rice and salt, and it does not list oats. |
+| `english-fltrp54-g6-upper-food-quiz-transfer.wav` | The milk drink contains milk and cocoa. The lemon drink lists water and lemon. The label says it contains no milk. |
+| `english-fltrp54-g6-upper-stress-basic.wav` | Lemon. |
+| `english-fltrp54-g6-upper-stress-transfer.wav` | Melon. Today. |
+| `english-fltrp54-g6-upper-order-basic.wav` | Can I have a large mango juice? Sorry, we haven't got mango today. Then a small apple juice, please. |
+| `english-fltrp54-g6-upper-order-transfer.wav` | I'd like two sandwiches and a grape juice. Sorry, all the grape juice is gone. I'll still have the two sandwiches, and one bottle of water, please. |
+| `english-fltrp54-g6-upper-review-schedule-basic.wav` | I can come at four or five on Friday. Wei can't come at four. Let's meet on Friday at five, then. |
+| `english-fltrp54-g6-upper-review-schedule-transfer.wav` | The art group usually meets on Wednesday. This week it will meet on Thursday in room seven instead. |

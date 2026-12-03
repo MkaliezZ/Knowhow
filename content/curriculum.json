@@ -638,6 +638,36 @@
           "location": "印刷第32页。人物周末时间表用第三人称单数描述经常做的事，题目把同一结构用到每周弹琴和骑车上学。",
           "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/37.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9f1cda77-2dc7-442b-82f1-97243f7ec39d&catalogType=tchMaterial&subCatalog=tchMaterial"
+        },
+        {
+          "name": "外研版初中英语（五四学制·新教材）",
+          "volume": "六年级上册",
+          "location": "印刷第 34 页 · Language in action 1 · 一般现在时肯定与否定",
+          "grade": 6,
+          "band": "初中",
+          "unit": "Unit 3 That’s life!",
+          "chapter": "Unit 3 That’s life! · Language in action 1 · 一般现在时肯定与否定",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/58bb2298-740a-d9b2-20b1-439bf7afc7c8.t/zh-CN/1756475801535/transcode/image/39.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=58bb2298-740a-d9b2-20b1-439bf7afc7c8&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.present-habits.fltrp54-g6-upper-simple-basic",
+            "english.present-habits.fltrp54-g6-upper-simple-transfer"
+          ]
+        },
+        {
+          "name": "外研版初中英语（五四学制·新教材）",
+          "volume": "六年级上册",
+          "location": "印刷第 44 页 · Wrap up · 回顾活动搭配与一般现在时",
+          "grade": 6,
+          "band": "初中",
+          "unit": "Unit 3 That’s life!",
+          "chapter": "Unit 3 That’s life! · Wrap up · 回顾活动搭配与一般现在时",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/58bb2298-740a-d9b2-20b1-439bf7afc7c8.t/zh-CN/1756475801535/transcode/image/49.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=58bb2298-740a-d9b2-20b1-439bf7afc7c8&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.present-habits.fltrp54-g6-upper-simple-basic",
+            "english.present-habits.fltrp54-g6-upper-simple-transfer"
+          ]
         }
       ]
     },
@@ -4418,6 +4448,33 @@
       "correct": 0,
       "hint": "原来的诗先写看见了什么，后来写想起了什么。",
       "feedback": "先写眼前的景，再写它勾起的念头，能让读者读到景物，也感受到心情。"
+    },
+    {
+      "id": "english.present-habits.fltrp54-g6-upper-simple-basic",
+      "topic": "english.present-habits",
+      "prompt": "Mira 星期二常在图书角读书。补 Mira ___ in the reading corner on Tuesdays. 用 read 的正确形式。",
+      "transfer": false,
+      "type": "text",
+      "accepted": [
+        "reads"
+      ],
+      "hint": "先找与问题直接有关的一项线索，再回材料或整句核对。",
+      "feedback": "表示习惯可用一般现在时。第三人称单数在肯定句用对应形式，否定句用 doesn’t 加动词原形。"
+    },
+    {
+      "id": "english.present-habits.fltrp54-g6-upper-simple-transfer",
+      "topic": "english.present-habits",
+      "prompt": "记录三人每天都练琴，其中 Ravi 周三不练。哪句读得准？",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Ravi doesn’t practise on Wednesdays.",
+        "Ravi don’t practise on Wednesdays.",
+        "Ravi isn’t practise on Wednesdays."
+      ],
+      "correct": 0,
+      "hint": "先找与问题直接有关的一项线索，再回材料或整句核对。",
+      "feedback": "表示习惯可用一般现在时。第三人称单数在肯定句用对应形式，否定句用 doesn’t 加动词原形。"
     }
   ]
 }
