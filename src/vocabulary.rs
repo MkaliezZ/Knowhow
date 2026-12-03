@@ -173,7 +173,8 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         let vocabulary = audit(&graph).unwrap();
         let mut covered = BTreeSet::new();
-        let mut primary_pages = BTreeMap::<u16, BTreeSet<&str>>::new();
+        let mut primary_terms = BTreeSet::new();
+        let mut primary_pages = BTreeMap::<u16, usize>::new();
         for topic in graph.topics.values() {
             for scope in topic.editions.iter().filter(|scope| {
                 scope.name == "义务教育英语课程标准（2025年修订）"
@@ -193,6 +194,7 @@ mod tests {
                 assert_eq!(kinds, BTreeSet::from([false, true]), "{term}");
                 covered.insert(term);
                 if scope.volume == "附录3 · 二级词汇" {
+                    assert!(primary_terms.insert(term), "二级词汇条目重复 {term}");
                     let (_, page) = scope
                         .reference
                         .as_deref()
@@ -200,14 +202,26 @@ mod tests {
                         .rsplit_once("#page=")
                         .unwrap();
                     let printed_page = page.parse::<u16>().unwrap() - 3;
-                    primary_pages.entry(printed_page).or_default().insert(term);
+                    *primary_pages.entry(printed_page).or_default() += 1;
                 }
             }
         }
-        for (page, expected) in [(88, 53), (89, 53), (90, 51), (91, 52), (92, 46)] {
-            assert_eq!(primary_pages[&page].len(), expected, "印刷第 {page} 页");
+        for (page, expected) in [
+            (88, 53),
+            (89, 53),
+            (90, 51),
+            (91, 52),
+            (92, 46),
+            (93, 51),
+            (94, 48),
+            (95, 54),
+            (96, 50),
+            (97, 47),
+        ] {
+            assert_eq!(primary_pages[&page], expected, "印刷第 {page} 页");
         }
-        assert!(covered.len() >= 69);
+        assert_eq!(primary_terms.len(), 505);
+        assert!(covered.len() >= 550);
         assert!(vocabulary.assessed_terms >= vocabulary.paired_terms);
         assert!(vocabulary.paired_terms >= covered.len());
     }
