@@ -573,6 +573,12 @@ mod tests {
             (87, 12),
             (88, 23),
             (89, 29),
+            (90, 26),
+            (91, 23),
+            (92, 23),
+            (93, 29),
+            (94, 33),
+            (95, 22),
         ] {
             assert_eq!(
                 appendix.review.by_printed_page.get(&page),
