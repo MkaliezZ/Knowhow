@@ -1132,3 +1132,34 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | english-fltrp7-hear-vowels-in-pool-pull-and-pup-transfer.wav | Put your token on the word with the same vowel as push. The words are boot, wood and luck. |
 | english-fltrp7-prepare-and-hear-an-animal-worker-sequence-basic.wav | At the bell the dog searches the field. When it finds a hidden glove, it barks once. Then a trainer comes over and picks up the glove. |
 | english-fltrp7-prepare-and-hear-an-animal-worker-sequence-transfer.wav | The guide dog team has a route and two volunteers. We don't know if the north gate will be open tomorrow. Can someone check with the visitor centre? |
+
+## 外研版初中英语七年级下册诊断录音
+
+脚本由 Knowhow 独立编写。听力用 Piper 1.8.0 和 LJSpeech medium 美式音色合成，音标对照用 Cori medium 英式音色。第二单元的 near、pure 采用教材对照音标，用发音合成参数明确区分。Cori 训练数据包括 Cori Samuel 的 LibriVox 录音及 NVIDIA Hi-Fi TTS 数据集（CC BY 4.0，E. Bakhturina、V. Lavrukhin、B. Ginsburg、Y. Zhang）。录音格式为单声道、22,050 Hz、16 位 PCM。 [LJSpeech 音色说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD) · [Cori 音色及数据集](https://huggingface.co/rhasspy/piper-voices/blob/cf910fb/en/en_GB/cori/medium/MODEL_CARD) · [数据集与署名](https://www.openslr.org/109/)
+
+| 音频 | 原创脚本 |
+| --- | --- |
+| english-fltrp7-lower-hear-a-correction-and-update-a-meal-plan-basic.wav | We planned to bring cakes and one box of apples. I don't think two cakes are needed. Let's bring one cake and keep the box of apples on the list. |
+| english-fltrp7-lower-hear-a-correction-and-update-a-meal-plan-transfer.wav | The note says all drinks come with added sugar. That's not right. The orange drink does, but the water is plain. Keep the same price line for both. |
+| english-fltrp7-lower-hear-a-hobby-to-work-path-and-check-a-detail-basic.wav | I started by drawing signs for my family. Then I joined an evening design group and learnt to make clear labels. Last month the community centre asked me to make a poster. |
+| english-fltrp7-lower-hear-a-hobby-to-work-path-and-check-a-detail-transfer.wav | I'm a trainee cook. I started from baking bread at home. Every week I practise one new recipe at the centre, but I haven't told you when I go there. |
+| english-fltrp7-lower-hear-a-nature-description-and-interrupt-for-clarification-basic.wav | The North Pond is deeper. At noon the South Pond is warmer because it is in direct sun. That doesn't mean it is deeper. |
+| english-fltrp7-lower-hear-a-nature-description-and-interrupt-for-clarification-transfer.wav | Today this waterfall looks higher than the small one in the forest. The two photos were taken on different days, and I'm not sure where the cameras stood. |
+| english-fltrp7-lower-hear-a-reasoned-way-to-respond-to-a-setback-basic.wav | We were upset when the playground show was cancelled. The notice says strong wind made the outdoor stands unsafe. The reading room is free, so we can show our work there. |
+| english-fltrp7-lower-hear-a-reasoned-way-to-respond-to-a-setback-transfer.wav | I thought nobody saw my club poster. Then I checked the form. Some pupils wanted to join but couldn't come on Tuesday. I'll ask if Thursday is better before I print a new poster. |
+| english-fltrp7-lower-hear-a-sports-goal-and-a-supportive-reply-basic.wav | I can swim one length on my own, but I can't keep my breathing regular. I'll practise breathing with the coach before I try a second length. |
+| english-fltrp7-lower-hear-a-sports-goal-and-a-supportive-reply-transfer.wav | I want to play in the small match, but I still get confused when I have to pass quickly. Could we practise short passes together before the match? |
+| english-fltrp7-lower-hear-a-vlog-detail-and-distinguish-it-from-a-plan-basic.wav | I took the morning bus to the old bridge and walked across it. I haven't been to the hilltop yet. I may go there tomorrow if the path reopens. |
+| english-fltrp7-lower-hear-a-vlog-detail-and-distinguish-it-from-a-plan-transfer.wav | The town museum opened as planned. To my surprise, it also has a map of the island. I still don't know whether the Sunday ferry will run, so I'll check the timetable. |
+| english-fltrp7-lower-hear-goat-and-mouth-diphthongs-basic.wav | Coat. Cloud. Town. |
+| english-fltrp7-lower-hear-goat-and-mouth-diphthongs-transfer.wav | Follow the brown sign to the quiet room. |
+| english-fltrp7-lower-hear-k-g-and-f-v-in-short-words-basic.wav | Bring your coat to the yard. |
+| english-fltrp7-lower-hear-k-g-and-f-v-in-short-words-transfer.wav | Bring a leaf for the display, but leave the branch outdoors. |
+| english-fltrp7-lower-hear-near-square-and-cure-vowels-basic.wav | Near. Chair. Pure. |
+| english-fltrp7-lower-hear-near-square-and-cure-vowels-transfer.wav | Take the spare card from the top shelf. |
+| english-fltrp7-lower-hear-p-b-and-t-d-in-short-words-basic.wav | Take the blue cup. |
+| english-fltrp7-lower-hear-p-b-and-t-d-in-short-words-transfer.wav | Tie the label to the bag. Keep its original colour. |
+| english-fltrp7-lower-hear-s-z-and-th-contrasts-basic.wav | Sick. Thick. This. |
+| english-fltrp7-lower-hear-s-z-and-th-contrasts-transfer.wav | The park closes at six. |
+| english-fltrp7-lower-hear-sh-zh-and-ch-j-contrasts-basic.wav | Mission. Vision. Kitchen. |
+| english-fltrp7-lower-hear-sh-zh-and-ch-j-contrasts-transfer.wav | Choose the jar next to the two chairs. |
