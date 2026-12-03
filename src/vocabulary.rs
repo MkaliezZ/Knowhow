@@ -438,7 +438,19 @@ mod tests {
             );
         }
         assert_eq!(appendix.required.with_pair, appendix.required.expected);
-        for (page, count) in [(73, 9), (74, 18), (75, 21), (76, 26), (77, 14), (78, 13)] {
+        for (page, count) in [
+            (73, 9),
+            (74, 18),
+            (75, 21),
+            (76, 26),
+            (77, 14),
+            (78, 13),
+            (79, 18),
+            (80, 15),
+            (81, 24),
+            (82, 17),
+            (83, 21),
+        ] {
             assert_eq!(
                 appendix.selective_required.by_printed_page.get(&page),
                 Some(&count),
