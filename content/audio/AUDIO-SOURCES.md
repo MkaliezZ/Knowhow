@@ -1101,3 +1101,34 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | english-yilin9-upper-role-audio-transfer.wav | Two judges noticed that one result appeared twice. The head judge told both teams to wait while she checks the original score sheet before deciding whether to repeat the event. |
 | english-yilin9-upper-teen-audio-basic.wav | I have practice and three assignments on the same evening. ／ Would you show your actual timetable to your tutor? Start by checking which tasks are really due tomorrow. |
 | english-yilin9-upper-teen-audio-transfer.wav | Please write down what happened today. ／ Would it help to move our meeting? ／ Maybe. I'll check with the teacher before we tell the rest of the group. |
+
+## 外研版初中英语七年级上册诊断录音
+
+听力材料由 Knowhow 独立编写，通过 Piper 1.8.0 合成。六个单元的情境听力使用 LJSpeech medium，元音对照使用 Piper 的 Cori medium 英式音色。Cori 音色基于 Cori Samuel 的 LibriVox 录音和 NVIDIA Hi-Fi TTS 数据集（CC BY 4.0），作者为 E. Bakhturina、V. Lavrukhin、B. Ginsburg、Y. Zhang。输出均为单声道、22,050 Hz、16 位 PCM。 [LJSpeech 音色](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD) · [Cori 音色说明](https://huggingface.co/rhasspy/piper-voices/blob/cf910fb/en/en_GB/cori/medium/MODEL_CARD) · [数据集与署名](https://www.openslr.org/109/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+| 音频 | 原创台词 |
+| --- | --- |
+| english-fltrp7-hear-a-school-problem-and-a-matching-plan-basic.wav | My timetable is on the wall at home, so I forget which books to bring. Tonight I will put a copy inside my school bag. |
+| english-fltrp7-hear-a-school-problem-and-a-matching-plan-transfer.wav | I wanted to ask about homework at lunch, but my teacher is away then. I'll write down my question and ask after the last lesson. |
+| english-fltrp7-hear-amount-and-permission-in-a-plant-task-basic.wav | Could we take five pots for our group? You may take three pots. The other two belong to the next class. |
+| english-fltrp7-hear-amount-and-permission-in-a-plant-task-transfer.wav | There are twelve open flowers, but only four pots have a green label. May we move them to the window? Yes, but move only the four labelled pots. |
+| english-fltrp7-hear-cause-and-effect-in-a-hobby-story-basic.wav | Mia moved to another table because the lamp above her seat was broken. At the new table she could see the marks on her clay bowl. |
+| english-fltrp7-hear-cause-and-effect-in-a-hobby-story-transfer.wav | Our outdoor practice had to stop when it started to rain. The library lent us its meeting room, so we could finish the new song indoors. |
+| english-fltrp7-hear-diphthong-slides-in-short-words-basic.wav | We marked the soil, the tray and the light. |
+| english-fltrp7-hear-diphthong-slides-in-short-words-transfer.wav | Please bring a tray for the seed pots. |
+| english-fltrp7-hear-examples-and-a-softened-family-request-basic.wav | We can all make evenings quieter. For example, could you close the kitchen door when I'm on my music call? |
+| english-fltrp7-hear-examples-and-a-softened-family-request-transfer.wav | I have a class at five, so I may miss the start of dinner. Would it be all right to start a little later this Thursday? |
+| english-fltrp7-hear-fact-and-opinion-in-a-festival-plan-basic.wav | The fair opens at ten. I think the paper stars are the prettiest part. Shall we reuse them next year? |
+| english-fltrp7-hear-fact-and-opinion-in-a-festival-plan-transfer.wav | Last year we bought forty paper cups. I think using our own cups would be better. What do you think? |
+| english-fltrp7-hear-long-short-and-unstressed-high-front-vowels-basic.wav | Put it in the green bin. |
+| english-fltrp7-hear-long-short-and-unstressed-high-front-vowels-transfer.wav | The new label says Tilly. |
+| english-fltrp7-hear-start-back-and-bed-vowels-basic.wav | Pack lunch. Check in. Park here. |
+| english-fltrp7-hear-start-back-and-bed-vowels-transfer.wav | Take the red card, please. |
+| english-fltrp7-hear-stressed-nurse-and-unstressed-schwa-basic.wav | Bird. About. Turn. |
+| english-fltrp7-hear-stressed-nurse-and-unstressed-schwa-transfer.wav | The nurse moved closer to the injured bird's box. Listen again: nurse, closer, box. |
+| english-fltrp7-hear-the-thought-and-lot-vowels-basic.wav | Ball. Box. Pot. |
+| english-fltrp7-hear-the-thought-and-lot-vowels-transfer.wav | The clock is broken. Please bring a spare one before the show. |
+| english-fltrp7-hear-vowels-in-pool-pull-and-pup-basic.wav | Can you bring me a cup? |
+| english-fltrp7-hear-vowels-in-pool-pull-and-pup-transfer.wav | Put your token on the word with the same vowel as push. The words are boot, wood and luck. |
+| english-fltrp7-prepare-and-hear-an-animal-worker-sequence-basic.wav | At the bell the dog searches the field. When it finds a hidden glove, it barks once. Then a trainer comes over and picks up the glove. |
+| english-fltrp7-prepare-and-hear-an-animal-worker-sequence-transfer.wav | The guide dog team has a route and two volunteers. We don't know if the north gate will be open tomorrow. Can someone check with the visitor centre? |
