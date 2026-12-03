@@ -1290,3 +1290,36 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-fltrp54-g9-trip-transfer.wav` | The new bus should get in at four. Please call the host when you arrive at the station, before walking to the house. |
 | `english-fltrp54-g9-virtual-basic.wav` | The virtual tour shows a model with two gates. I think it's the most beautiful part of the town. |
 | `english-fltrp54-g9-virtual-transfer.wav` | The viewing bridge is twelve metres long. In my opinion, it is much more exciting than the visitor centre. |
+
+## 外研版五四学制六年级英语下册诊断音频
+
+以下 26 段录音取自 Knowhow 原创脚本，使用 Piper 1.8.0 和 LJSpeech medium 合成，格式为单声道、22,050 Hz、16 位 PCM。两段 can 用词音控制呈现问句的弱读、肯定短答的重读。 [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 音频 | 原创台词 |
+| --- | --- |
+| `english-fltrp54-g6-lower-fashion-interview-basic.wav` | I usually wear trainers. Today I'm in boots because it rained. |
+| `english-fltrp54-g6-lower-fashion-interview-transfer.wav` | We're trying on hats now. Tomorrow we'll take photos outside. |
+| `english-fltrp54-g6-lower-th-basic.wav` | Thick. This. Tick. |
+| `english-fltrp54-g6-lower-th-transfer.wav` | Those. Thought. Them. Theme. |
+| `english-fltrp54-g6-lower-sport-listen-basic.wav` | She had never finished a race before. Last Saturday she finished her first race without stopping. |
+| `english-fltrp54-g6-lower-sport-listen-transfer.wav` | He made four of six passes in the first trial and five of six in the second. |
+| `english-fltrp54-g6-lower-e-a-basic.wav` | Bed. Bad. Bat. |
+| `english-fltrp54-g6-lower-e-a-transfer.wav` | Put a red mat beside the door. |
+| `english-fltrp54-g6-lower-animal-listen-basic.wav` | On Monday the keeper whistled, and this parrot moved to the blue perch. This was the first observation. |
+| `english-fltrp54-g6-lower-animal-listen-transfer.wav` | We rang the new bell five times. This bird moved in two of the five trials. |
+| `english-fltrp54-g6-lower-ed-basic.wav` | Visited. Walked. Opened. |
+| `english-fltrp54-g6-lower-ed-transfer.wav` | Helped. Asked. Moved. Cleaned. Needed. Landed. |
+| `english-fltrp54-g6-lower-past-day-listen-basic.wav` | We visited the sports hall in the morning. In the afternoon we went to the lake. |
+| `english-fltrp54-g6-lower-past-day-listen-transfer.wav` | The club left in the morning. They arrived at the station at four. |
+| `english-fltrp54-g6-lower-discovery-basic.wav` | I opened the little box and found a ticket with a date on it. |
+| `english-fltrp54-g6-lower-discovery-transfer.wav` | I remember finding an old photograph in that hall. I can't remember exactly which day it was. |
+| `english-fltrp54-g6-lower-can-basic.wav` | Can you bring a map? Yes, I can. |
+| `english-fltrp54-g6-lower-can-transfer.wav` | Can you bring the map? Yes, I can. I can bring it after class. |
+| `english-fltrp54-g6-lower-holiday-listen-basic.wav` | We have booked the morning train for Saturday. |
+| `english-fltrp54-g6-lower-holiday-listen-transfer.wav` | The museum show is full in the afternoon. We've decided to take the afternoon river walk instead. |
+| `english-fltrp54-g6-lower-contraction-basic.wav` | We're ready to go. We are leaving at ten. |
+| `english-fltrp54-g6-lower-contraction-transfer.wav` | They're going to meet us at the gate. |
+| `english-fltrp54-g6-lower-event-basic.wav` | I'm free Thursday and Friday at four. Sam can't come on Thursday. He's free at four on Friday. |
+| `english-fltrp54-g6-lower-event-transfer.wav` | The room is free at five. We need half an hour and we must finish before six. |
+| `english-fltrp54-g6-lower-review-listen-basic.wav` | In the morning we went to the river and took photos of birds. After lunch we played a ball game near the station. |
+| `english-fltrp54-g6-lower-review-listen-transfer.wav` | We planned to visit the beach that morning, but it was very windy. We stayed at the guesthouse and went to the market after lunch. |
