@@ -416,3 +416,11 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 实际发出 2,603 次 HTTP 请求，验证全部 445 处可筛选并完成两类作答、477 道新题的错题反馈、7 组过去式拼写变体、2 段既有听力的完整与区间读取及 3 条关系的双向查询。3 个升级前的 SQLite 会话和 3 个新版会话均在重启后续答成功。
 
 新版人教 PEP 六下和人教九下仍待核正式原页。外研版七下第 49、121、148、154 页待核本版原图。第二单元视频项目用印刷第 33 页定位，第五单元比较语法用印刷第 72 页与语法附录交叉核对。 [外研版七下逐页对照](../textbooks/english-junior-fltrp-grade7-lower.md) · [国家平台教材目录版本清单](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json)
+
+## 外研版初中英语八年级上册验收记录
+
+已按国家平台 2026 年度六三学制教材核对正文第 2–97 页和附录定位。六个单元各登记 17 处栏目，附录另登记 53 处。合计关联 34 个知识点，其中 12 个为本批新增。76 道原创诊断题包含 24 道可播放的语音和情境听力题。18 项现行义教英语课标要求补入题证。全库英语 700 个知识点中，697 个可通过题号直接追溯到现行课标登记项。 [外研版八上逐页对照](../textbooks/english-junior-fltrp-grade8-upper.md)
+
+1,188 次真实 HTTP 请求验证了全部 155 处定位的筛选、基础与迁移作答、76 道新题的错题反馈、24 段音频及区间读取、10 条新增关系的双向查询。3 个旧 SQLite 会话和 3 个新版会话均在重启后续答成功。新增关系含 5 条跨学科边，连接科学原型测试、道德与法治的隐私与救助、地理预警与路线判断。
+
+本册附录仍需完成第 132–148 页的逐词索引和第 152–156 页的不规则动词三态逐项诊断。外研版八下已核对国家平台书目及两页原书目录。正文六个单元依次为 Career talks、Growing pains and gains、What makes a great team?、Helping out、Looking into nature、Living with nature，仍待逐页登记题证。 [外研版八下国家平台书目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e97b46fe-ed57-9d08-5533-60ff4bb437ae&catalogType=tchMaterial&subCatalog=tchMaterial) · [原书目录上](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/5.jpg) · [原书目录下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/6.jpg)

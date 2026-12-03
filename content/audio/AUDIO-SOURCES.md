@@ -1163,3 +1163,34 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | english-fltrp7-lower-hear-s-z-and-th-contrasts-transfer.wav | The park closes at six. |
 | english-fltrp7-lower-hear-sh-zh-and-ch-j-contrasts-basic.wav | Mission. Vision. Kitchen. |
 | english-fltrp7-lower-hear-sh-zh-and-ch-j-contrasts-transfer.wav | Choose the jar next to the two chairs. |
+
+## 外研版初中英语八年级上册诊断录音
+
+Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium 美式音色合成。输出为单声道、22,050 Hz、16 位 PCM WAV。 [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 录音原文 |
+| --- | --- |
+| `english-fltrp8-upper-book-basic.wav` | Today on the library show we have The Bridge at Dawn, an adventure novel. Leon is the main character. His aunt shows him a map, but Leon must decide how to get the lost bicycle home. |
+| `english-fltrp8-upper-book-transfer.wav` | In my view Nora shows real courage. I don't mean that she is never afraid. At the station, she admitted that she'd sent the team to the wrong gate. Then the others could help her find a better route. |
+| `english-fltrp8-upper-support-basic.wav` | Noah, could you read the guide to the class? Well... I know it, but the room gets so loud. I'm worried they won't hear me clearly. |
+| `english-fltrp8-upper-support-transfer.wav` | You look a little worried about the rehearsal. Yes... Here I can't hear myself when everyone is singing. It's easier in a quieter place. I just don't want to go there on my own. |
+| `english-fltrp8-upper-invento-basic.wav` | Have you ever put a cup down on a wet counter and watched it slide? Today I'll show what made the first pad slippery, and how a new design helped it stay in place. |
+| `english-fltrp8-upper-invento-transfer.wav` | Our first cart rolled down the ramp when we let go. We kept the same ramp for the next test and added a friction pad. This time, the cart stopped before the chalk line. |
+| `english-fltrp8-upper-attitude-basic.wav` | I used to think my tablet was useful all day. Then I found myself checking every new message while reading. Now I turn the screen off for half an hour to get through my book. |
+| `english-fltrp8-upper-attitude-transfer.wav` | At first, I thought we ought to put the tablets away all afternoon. After the map activity I changed my mind. I'll support using them for maps, if everyone turns reminders off when the group reads. |
+| `english-fltrp8-upper-rulesound-basic.wav` | Welcome to Today's Question. The path behind the theatre is normally closed. What about an emergency? Should an authorised helper ever use it? Our guests are a theatre manager and the person who writes the safety plan. |
+| `english-fltrp8-upper-rulesound-transfer.wav` | The regular rule should stay, says Rani. A visitor in a hurry still has to take the usual route. In an emergency, staff named in the safety plan can take the planned alternative route. |
+| `english-fltrp8-upper-hazard-basic.wav` | Welcome to the river centre. The first display is a river-level graph with times marked on it. Nearby, photographs show where the water reached. The last room explains how the town shared information with families. |
+| `english-fltrp8-upper-hazard-transfer.wav` | This chart comes from the big storm three years ago. It tells you what happened then. For which routes are available now, please check today's official notice at the information desk. |
+| `english-fltrp8-upper-phon1-basic.wav` | Team. Teen. Ting. |
+| `english-fltrp8-upper-phon1-transfer.wav` | Team. Tin. Ring. |
+| `english-fltrp8-upper-phon2-basic.wav` | Old. Hold. Owed. |
+| `english-fltrp8-upper-phon2-transfer.wav` | The door marked hall is closed. |
+| `english-fltrp8-upper-phon3-basic.wav` | Load. Road. |
+| `english-fltrp8-upper-phon3-transfer.wav` | Lift the lid, then read the label. |
+| `english-fltrp8-upper-phon4-basic.wav` | Wet. Yet. |
+| `english-fltrp8-upper-phon4-transfer.wav` | Put the yellow tag on the west door. |
+| `english-fltrp8-upper-phon5-basic.wav` | Black. Plant. Clean. |
+| `english-fltrp8-upper-phon5-transfer.wav` | Check the flag, the glass, and the slide. |
+| `english-fltrp8-upper-phon6-basic.wav` | Brush. Fresh. |
+| `english-fltrp8-upper-phon6-transfer.wav` | Bring the card to the front desk. |
