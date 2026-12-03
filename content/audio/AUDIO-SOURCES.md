@@ -1194,3 +1194,36 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-fltrp8-upper-phon5-transfer.wav` | Check the flag, the glass, and the slide. |
 | `english-fltrp8-upper-phon6-basic.wav` | Brush. Fresh. |
 | `english-fltrp8-upper-phon6-transfer.wav` | Bring the card to the front desk. |
+
+## 外研版初中英语八年级下册诊断录音
+
+以下录音为 Knowhow 独立编写的脚本，使用 Piper 1.8.0 与 LJSpeech medium 音色生成。文件为单声道 22,050 Hz、16 位 PCM WAV。 [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 录音原文 |
+| --- | --- |
+| `english-fltrp8-lower-preview-basic.wav` | Who keeps the library van on time? Next week we'll meet the people who study maps and coordinate its stops. We'll hear what they do before the van sets off and what happens when a route changes. |
+| `english-fltrp8-lower-preview-transfer.wav` | Who looks after the night buses while most people sleep? On Thursday you'll hear from two mechanics. They explain the checks they finish before the first morning bus leaves the yard. |
+| `english-fltrp8-lower-interview-basic.wav` | I take care of the information signs around the market. When a sign breaks, I have to check whether the labels are still easy to read. This week there were five signs on my list. |
+| `english-fltrp8-lower-interview-transfer.wav` | Most readers ordered a book on their phones and picked it up near home. That system went well for many of them. We still have some readers who cannot come to the collection point, especially when a book is too bulky for them to carry. |
+| `english-fltrp8-lower-phon1-basic.wav` | Skip. Smile. |
+| `english-fltrp8-lower-phon1-transfer.wav` | Spell the word, then stand near the board. |
+| `english-fltrp8-lower-peer-basic.wav` | Vik said, I already promised to go to art club today. The group wants me to edit until closing time. I want to say I can't, but I'm worried they won't think I'm part of the team anymore. |
+| `english-fltrp8-lower-peer-transfer.wav` | I have to leave at five, even though my friends want me to stay late and do the labels. I could come in tomorrow morning to work on the files instead. What should I say to them? |
+| `english-fltrp8-lower-phon2-basic.wav` | Street. Spring. Screen. |
+| `english-fltrp8-lower-phon2-transfer.wav` | Go straight to the table. Spread the paper. Reuse the scrap. |
+| `english-fltrp8-lower-camp-notes-basic.wav` | Our camping team found one lamp missing. We have checked the packing list, but the spare supplies haven't arrived at the tent. The team leader will ask the guide if the spare lamp has arrived at the office. |
+| `english-fltrp8-lower-camp-notes-transfer.wav` | The guide says there are two rain covers available for our group. If we need more, we should ask the office before we borrow any covers from the nearby group. |
+| `english-fltrp8-lower-phon3-basic.wav` | Quite. Kite. Kit. |
+| `english-fltrp8-lower-phon3-transfer.wav` | It's a quiet crossing about a quarter of a mile from here. |
+| `english-fltrp8-lower-animal-news-basic.wav` | The animal centre needs help at its welcome desk this Saturday. Volunteers can sort adoption forms by type. Staff members will care for the animals and confirm adoptions. |
+| `english-fltrp8-lower-animal-news-transfer.wav` | Can I help at the centre this weekend? Please send us the times you are free. When we confirm a time, you can help at the welcome table. Staff will take care of the animal rooms. |
+| `english-fltrp8-lower-phon4-basic.wav` | Red bag. |
+| `english-fltrp8-lower-phon4-transfer.wav` | Please bring me a black coat. |
+| `english-fltrp8-lower-nature-listen-basic.wav` | At half past ten, our thermometer showed eighteen degrees in the surface water. I think this is my favourite place in the whole valley. |
+| `english-fltrp8-lower-nature-listen-transfer.wav` | That morning our notebook shows that the west pool was warmer than the east pool. Our guide thinks the west pool is the most interesting in the area. |
+| `english-fltrp8-lower-phon5-basic.wav` | Here is a record of our visit. We record the sound of the wind here every morning. |
+| `english-fltrp8-lower-phon5-transfer.wav` | You need a permit to enter this room. They permit visitors from nine o’clock. |
+| `english-fltrp8-lower-power-question-basic.wav` | Why does the same panel sometimes give less power? Watch what happens when a cloud moves over the sun. The meter goes down. It rises when the sunlight returns. |
+| `english-fltrp8-lower-power-question-transfer.wav` | What has the team tested with this small solar panel? In bright sunlight, it ran a small light. Next time, the team wants to test whether the light could stay on after sunset with another device. |
+| `english-fltrp8-lower-phon6-basic.wav` | Greenhouse. Countryside. |
+| `english-fltrp8-lower-phon6-transfer.wav` | The seedlings grow in a greenhouse. The keeper lives in the green house next to it. |
