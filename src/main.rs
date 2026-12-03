@@ -24,6 +24,19 @@ async fn main() -> Result<()> {
                 "{} 个英语词项有诊断题定位，{} 项有专项题，其中 {} 项在同一知识点下兼有基础与迁移题",
                 vocabulary.entries, vocabulary.assessed_terms, vocabulary.paired_terms
             );
+            let appendix = &vocabulary.appendix_3;
+            println!(
+                "义教英语附录 3 按词可练的基础与迁移题组：二级 {}/{}，三级新增 {}/{}",
+                appendix.primary.with_pair,
+                appendix.primary.expected,
+                appendix.junior_new.with_pair,
+                appendix.junior_new.expected
+            );
+            ensure!(
+                appendix.primary.with_pair == appendix.primary.expected
+                    && appendix.junior_new.with_pair == appendix.junior_new.expected,
+                "义教英语附录 3 的主词目仍缺可按词作答的基础题和迁移题"
+            );
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"

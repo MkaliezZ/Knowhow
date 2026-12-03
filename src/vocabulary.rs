@@ -23,10 +23,24 @@ struct Evidence {
 }
 
 #[derive(Serialize)]
+pub struct AppendixLevel {
+    pub expected: usize,
+    pub with_pair: usize,
+    by_printed_page: BTreeMap<u16, usize>,
+}
+
+#[derive(Serialize)]
+pub struct Appendix {
+    pub primary: AppendixLevel,
+    pub junior_new: AppendixLevel,
+}
+
+#[derive(Serialize)]
 pub struct Audit {
     pub entries: usize,
     pub assessed_terms: usize,
     pub paired_terms: usize,
+    pub appendix_3: Appendix,
     words: usize,
     phrases: usize,
     diagnostic_questions: usize,
@@ -98,10 +112,78 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
         entries: terms.len(),
         assessed_terms,
         paired_terms,
+        appendix_3: audit_appendix(graph, &terms)?,
         words,
         phrases: terms.len() - words,
         diagnostic_questions: questions.len(),
         terms,
+    })
+}
+
+fn audit_appendix(graph: &Catalog, terms: &BTreeMap<String, Vec<Evidence>>) -> Result<Appendix> {
+    let mut primary = AppendixLevel {
+        expected: 505,
+        with_pair: 0,
+        by_printed_page: BTreeMap::new(),
+    };
+    let mut junior_new = AppendixLevel {
+        expected: 1095,
+        with_pair: 0,
+        by_printed_page: BTreeMap::new(),
+    };
+    let mut seen = BTreeSet::new();
+    for topic in graph.topics.values() {
+        for scope in &topic.editions {
+            if scope.name != "义务教育英语课程标准（2025年修订）" {
+                continue;
+            }
+            let (level, grades, band, pages) = match scope.volume.as_str() {
+                "附录3 · 二级词汇" => (&mut primary, [5, 6], "小学", 88..=97),
+                "附录3 · 三级词汇" => (&mut junior_new, [7, 9], "初中", 98..=128),
+                _ => continue,
+            };
+            let term = scope
+                .chapter
+                .as_deref()
+                .context("附录 3 词汇定位缺少词目")?;
+            ensure!(seen.insert(term), "附录 3 词目重复 {term}");
+            ensure!(
+                scope.grade_range == Some(grades) && topic.band == band,
+                "附录 3 词目年级不符 {term}"
+            );
+            let printed_page = scope
+                .reference
+                .as_deref()
+                .and_then(|reference| reference.rsplit_once("#page="))
+                .and_then(|(_, page)| page.parse::<u16>().ok())
+                .and_then(|pdf_page| pdf_page.checked_sub(3))
+                .filter(|page| pages.contains(page))
+                .with_context(|| format!("附录 3 词目页码不符 {term}"))?;
+            let evidence = terms
+                .get(term)
+                .with_context(|| format!("附录 3 词目缺少索引 {term}"))?;
+            let mut roles = BTreeSet::new();
+            for id in &scope.diagnostic_questions {
+                ensure!(
+                    evidence
+                        .iter()
+                        .any(|e| e.question == *id && e.topic == topic.id && e.assesses_term),
+                    "附录 3 词目 {term} 缺少同知识点的专项题证 {id}"
+                );
+                roles.insert(graph.questions[id].transfer);
+            }
+            ensure!(roles.len() == 2, "附录 3 词目 {term} 需要基础题和迁移题");
+            level.with_pair += 1;
+            *level.by_printed_page.entry(printed_page).or_default() += 1;
+        }
+    }
+    ensure!(
+        primary.with_pair <= primary.expected && junior_new.with_pair <= junior_new.expected,
+        "附录 3 词目数超过原书"
+    );
+    Ok(Appendix {
+        primary,
+        junior_new,
     })
 }
 
@@ -145,8 +227,7 @@ fn contains_form(text: &str, form: &str) -> bool {
 
 #[cfg(test)]
 mod tests {
-    use super::{Catalog, audit, contains_form, valid_form};
-    use std::collections::{BTreeMap, BTreeSet};
+    use super::{Catalog, audit, audit_appendix, contains_form, valid_form};
 
     #[test]
     fn vocabulary_evidence_matches_complete_words_and_phrases() {
@@ -169,46 +250,21 @@ mod tests {
     }
 
     #[test]
+    fn mentioning_a_word_does_not_count_as_its_own_assessment() {
+        let graph = Catalog::embedded().unwrap();
+        let mut terms = audit(&graph).unwrap().terms;
+        for entry in terms.get_mut("average").unwrap() {
+            entry.assesses_term = false;
+        }
+        assert!(audit_appendix(&graph, &terms).is_err_and(|e| e.to_string().contains("average")));
+    }
+
+    #[test]
     fn appendix_vocabulary_scopes_reference_their_assessment_pair() {
         let graph = Catalog::embedded().unwrap();
         let vocabulary = audit(&graph).unwrap();
-        let mut covered = BTreeSet::new();
-        let mut primary_pages = BTreeMap::<u16, usize>::new();
-        let mut junior_pages = BTreeMap::<u16, usize>::new();
-        for topic in graph.topics.values() {
-            for scope in topic.editions.iter().filter(|scope| {
-                scope.name == "义务教育英语课程标准（2025年修订）"
-                    && matches!(
-                        scope.volume.as_str(),
-                        "附录3 · 二级词汇" | "附录3 · 三级词汇"
-                    )
-            }) {
-                let term = scope.chapter.as_ref().unwrap();
-                assert!(covered.insert(term), "附录 3 词目重复 {term}");
-                let mut kinds = BTreeSet::new();
-                for id in &scope.diagnostic_questions {
-                    assert!(vocabulary.terms[term].iter().any(|entry| {
-                        entry.question == *id && entry.topic == topic.id && entry.assesses_term
-                    }));
-                    kinds.insert(graph.questions[id].transfer);
-                }
-                assert_eq!(kinds, BTreeSet::from([false, true]), "{term}");
-                let (_, page) = scope
-                    .reference
-                    .as_deref()
-                    .unwrap()
-                    .rsplit_once("#page=")
-                    .unwrap();
-                let printed_page = page.parse::<u16>().unwrap() - 3;
-                if scope.volume == "附录3 · 二级词汇" {
-                    assert_eq!(scope.grade_range, Some([5, 6]), "{term}");
-                    *primary_pages.entry(printed_page).or_default() += 1;
-                } else {
-                    assert_eq!(scope.grade_range, Some([7, 9]), "{term}");
-                    *junior_pages.entry(printed_page).or_default() += 1;
-                }
-            }
-        }
+        let primary = &vocabulary.appendix_3.primary;
+        let junior = &vocabulary.appendix_3.junior_new;
         for (page, expected) in [
             (88, 53),
             (89, 53),
@@ -221,7 +277,7 @@ mod tests {
             (96, 50),
             (97, 47),
         ] {
-            assert_eq!(primary_pages[&page], expected, "印刷第 {page} 页");
+            assert_eq!(primary.by_printed_page[&page], expected, "印刷第 {page} 页");
         }
         for (page, expected) in [
             (98, 5),
@@ -235,11 +291,36 @@ mod tests {
             (106, 36),
             (107, 40),
             (108, 39),
+            (109, 33),
+            (110, 32),
+            (111, 35),
+            (112, 39),
+            (113, 33),
+            (114, 39),
+            (115, 32),
+            (116, 33),
+            (117, 37),
+            (118, 53),
+            (119, 45),
+            (120, 40),
+            (121, 39),
+            (122, 40),
+            (123, 37),
+            (124, 32),
+            (125, 33),
+            (126, 33),
+            (127, 28),
+            (128, 7),
         ] {
-            assert_eq!(junior_pages.get(&page), Some(&expected), "印刷第 {page} 页");
+            assert_eq!(
+                junior.by_printed_page.get(&page),
+                Some(&expected),
+                "印刷第 {page} 页"
+            );
         }
-        assert_eq!(primary_pages.values().sum::<usize>(), 505);
+        assert_eq!(primary.with_pair, primary.expected);
+        assert_eq!(junior.with_pair, junior.expected);
         assert!(vocabulary.assessed_terms >= vocabulary.paired_terms);
-        assert!(vocabulary.paired_terms >= covered.len());
+        assert!(vocabulary.paired_terms >= primary.with_pair + junior.with_pair);
     }
 }

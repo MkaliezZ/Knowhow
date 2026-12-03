@@ -3703,5 +3703,22 @@
       "hint": "既要保留已会的规律，也要把反复出错的结构显出来。",
       "feedback": "按两类用法归纳，并给易错语序安排正误对照和新例，才会把难点显出来。"
     }
+  ],
+  "english.implied-story-meaning-check-two-independent-clues.junior-context-03": [
+    {
+      "id": "english.implied-story-meaning-check-two-independent-clues.junior-context-03",
+      "topic": "english.implied-story-meaning-check-two-independent-clues",
+      "prompt": "片段 “She offered to carry the board herself, but he had already drawn the plan himself.” 哪项能分清反身代词所强调的行动者？",
+      "hint": "把代词回指和动词分别对齐。",
+      "feedback": "herself 和 himself 强调各人物本人。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "She offered to carry it without help. He was the person who drew the plan.",
+        "He moved the board while she drew a plan for a third person.",
+        "The speaker drew both plans together with an unnamed person."
+      ],
+      "correct": 0
+    }
   ]
 }
