@@ -1270,3 +1270,23 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-fltrp9-upper-upcycle-compare-transfer.wav` | The old box has a weak base. If we get a stronger one, try it with a small stack before we choose it for all the books. |
 | `english-fltrp9-upper-phon6-basic.wav` | Did you say beside the table? Under the table. Put the bag under, not beside it. |
 | `english-fltrp9-upper-phon6-transfer.wav` | Leave the clean lids beside the box? In the box, please. Put the clean lids in the box. |
+
+
+## 外研版五四学制九年级英语全一册录音
+
+以下 12 段英文脚本由 Knowhow 独立编写。使用 Piper 1.8.0 与公有领域 LJSpeech medium 音色离线合成，输出单声道、22,050 Hz、16 位 PCM WAV。语调、重音、节奏及连读题复用已核对的录音。 [LJSpeech 音色说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 音频 | 台词 |
+| --- | --- |
+| `english-fltrp54-g9-invent-basic.wav` | Our test on a smooth desk was simple. The holder kept eight of ten cards in place. We haven't used it outdoors yet. |
+| `english-fltrp54-g9-invent-transfer.wav` | The second holder kept all ten cards in place on a dry shelf. We need a holder for an outdoor notice. We haven't used this one in the rain. |
+| `english-fltrp54-g9-objects-basic.wav` | Here are the clues for our mystery tool. It records a voice message, but it must be plugged into a socket. |
+| `english-fltrp54-g9-objects-transfer.wav` | This is a manual writing tool. First, turn the small wheel to roll in the paper. Then press the keys to put words on the page. |
+| `english-fltrp54-g9-stress-basic.wav` | I've got three tasks, and two are due this afternoon. One of those two will take only five minutes. I don't know where to begin. |
+| `english-fltrp54-g9-stress-transfer.wav` | My book review is due today. I also wanted to practise my talk. I have half an hour before my ride arrives. |
+| `english-fltrp54-g9-surfer-basic.wav` | Mae wanted to improve her balance. This week, she completed two balance drills without stepping down. She hasn't entered a race yet. |
+| `english-fltrp54-g9-surfer-transfer.wav` | One group practised for twenty minutes. The other group trained for forty minutes. We counted falls at the end of each session. |
+| `english-fltrp54-g9-trip-basic.wav` | We can take a coach straight to the lake, or go by train and change twice. This time we need to avoid changes with the heavy bags. |
+| `english-fltrp54-g9-trip-transfer.wav` | The new bus should get in at four. Please call the host when you arrive at the station, before walking to the house. |
+| `english-fltrp54-g9-virtual-basic.wav` | The virtual tour shows a model with two gates. I think it's the most beautiful part of the town. |
+| `english-fltrp54-g9-virtual-transfer.wav` | The viewing bridge is twelve metres long. In my opinion, it is much more exciting than the visitor centre. |
