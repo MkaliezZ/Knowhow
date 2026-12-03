@@ -160,6 +160,7 @@ pub struct Audit {
     pub fltrp_upper_grade_7: AppendixLevel,
     pub fltrp_lower_grade_7: FltrpLowerAppendix,
     pub fltrp_upper_grade_8: AppendixLevel,
+    pub fltrp_upper_grade_8_verbs: AppendixLevel,
     pub fltrp_lower_grade_8: FltrpIndexedAppendix,
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
     pub fltrp_54_upper_grade_6: FltrpIndexedLexicon,
@@ -241,6 +242,12 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
         fltrp_upper_grade_7: audit_fltrp_upper_grade_7(graph, &terms)?,
         fltrp_lower_grade_7: audit_fltrp_lower_grade_7(graph, &terms)?,
         fltrp_upper_grade_8: audit_fltrp_upper_grade_8(graph, &terms)?,
+        fltrp_upper_grade_8_verbs: audit_fltrp_indexed_verbs(
+            graph,
+            &terms,
+            &FLTRP_UPPER_GRADE_8,
+            FLTRP_UPPER_GRADE_8_VERBS,
+        )?,
         fltrp_lower_grade_8: audit_fltrp_indexed_appendix(
             graph,
             &terms,
@@ -523,37 +530,34 @@ fn audit_fltrp_upper_grade_8(
     graph: &Catalog,
     terms: &BTreeMap<String, Vec<Evidence>>,
 ) -> Result<AppendixLevel> {
-    let inventory: FltrpIndexedInventory = serde_json::from_str(include_str!(
-        "../content/textbooks/english-junior-fltrp-grade8-upper-vocabulary.json"
-    ))
-    .context("读取外研版八年级上册附录词汇原页索引")?;
+    let book = &FLTRP_UPPER_GRADE_8;
+    let inventory: FltrpIndexedInventory = serde_json::from_str(book.vocabulary_json)
+        .context("读取外研版八年级上册附录词汇原页索引")?;
     ensure!(
-        inventory.words.len() == 386 && inventory.pages.keys().copied().eq(132..=148),
+        inventory.words.len() == book.word_count
+            && inventory.pages.keys().copied().eq(book.vocabulary_pages()),
         "外研版八上须登记第 132–148 页与 386 个词项"
     );
     for (&page, reference) in &inventory.pages {
-        let image = format!("{}.jpg", page + 5);
-        let full_path = format!(
-            "-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/{image}"
-        );
-        let url = reference.strip_suffix("?original=1").unwrap_or(reference);
         ensure!(
-            ["https://r1", "https://r2", "https://r3"]
-                .iter()
-                .any(|&host| url.strip_prefix(host) == Some(full_path.as_str())),
+            book.matches_reference(page, reference),
             "外研版八上第 {page} 页的教材原图定位无效"
         );
     }
     let mut printed = BTreeMap::<u16, usize>::new();
     for (word, row) in &inventory.words {
         let page = *row.pages.first().context("外研版八上词项缺原页")?;
-        let proper = page >= 139;
-        let allowed = if proper { 139..=140 } else { 132..=138 };
+        let proper = book.proper_pages.contains(&page);
+        let allowed = if proper {
+            &book.proper_pages
+        } else {
+            &book.word_pages
+        };
         let alphabetical = if proper {
             row.alphabetical_page.is_none()
         } else {
             row.alphabetical_page
-                .is_some_and(|p| (141..=148).contains(&p))
+                .is_some_and(|p| book.alphabetical_pages.contains(&p))
         };
         ensure!(
             row.pages.iter().all(|p| allowed.contains(p))
@@ -566,10 +570,7 @@ fn audit_fltrp_upper_grade_8(
         }
     }
     ensure!(
-        printed
-            .values()
-            .copied()
-            .eq([50, 47, 49, 54, 55, 44, 44, 40, 11]),
+        printed.values().eq(book.printed_entries),
         "外研版八上词汇与专名的逐页题证数量不符"
     );
     let mut seen = BTreeSet::new();
@@ -577,8 +578,8 @@ fn audit_fltrp_upper_grade_8(
     for topic in graph.topics.values() {
         for scope in &topic.editions {
             let unit = scope.unit.as_deref();
-            if scope.name != FLTRP_JUNIOR_EDITION
-                || scope.volume != "八年级上册"
+            if scope.name != book.edition
+                || scope.volume != book.volume
                 || !matches!(unit, Some(FLTRP_LEXICON | FLTRP_PROPER_NOUNS))
             {
                 continue;
@@ -595,10 +596,10 @@ fn audit_fltrp_upper_grade_8(
             let page = row.pages[0];
             ensure!(seen.insert(word), "外研版八上附录词项重复 {word}");
             ensure!(
-                scope.grade == Some(8)
+                scope.grade == Some(book.grade)
                     && topic.source == "en-comp-2025"
                     && scope.reference.as_ref() == inventory.pages.get(&page)
-                    && (unit == Some(FLTRP_PROPER_NOUNS)) == (page >= 139),
+                    && (unit == Some(FLTRP_PROPER_NOUNS)) == book.proper_pages.contains(&page),
                 "外研版八上附录词项的年级、课标、分组或原页不符 {word}"
             );
             let lower = word.to_lowercase();
@@ -639,6 +640,23 @@ struct IndexedAppendixBook {
     printed_entries: &'static [usize],
     vocabulary_json: &'static str,
 }
+
+const FLTRP_UPPER_GRADE_8: IndexedAppendixBook = IndexedAppendixBook {
+    label: "外研版八上",
+    edition: FLTRP_JUNIOR_EDITION,
+    grade: 8,
+    volume: "八年级上册",
+    asset: "4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328",
+    page_offset: 5,
+    word_pages: 132..=138,
+    proper_pages: 139..=140,
+    alphabetical_pages: 141..=148,
+    word_count: 386,
+    printed_entries: &[50, 47, 49, 54, 55, 44, 44, 40, 11],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-fltrp-grade8-upper-vocabulary.json"
+    ),
+};
 
 const FLTRP_LOWER_GRADE_8: IndexedAppendixBook = IndexedAppendixBook {
     label: "外研版八下",
@@ -733,6 +751,8 @@ const FLTRP_54_GRADE_9: IndexedAppendixBook = IndexedAppendixBook {
     ),
 };
 
+const FLTRP_UPPER_GRADE_8_VERBS: &str =
+    include_str!("../content/textbooks/english-junior-fltrp-grade8-upper-verbs.json");
 const FLTRP_LOWER_GRADE_8_VERBS: &str =
     include_str!("../content/textbooks/english-junior-fltrp-grade8-lower-verbs.json");
 const FLTRP_UPPER_GRADE_9_VERBS: &str =
@@ -972,6 +992,7 @@ fn audit_fltrp_indexed_verbs(
             ensure!(
                 scope.grade == Some(book.grade)
                     && scope.reference.as_ref() == inventory.pages.get(&row.page)
+                    && scope.band.as_deref().unwrap_or(&topic.band) == "初中"
                     && topic.source == "en-comp-2025"
                     && scope.diagnostic_questions.len() == 2,
                 "{label}动词 {term} 的年级、课标、原页或两类题组不符"
@@ -1451,6 +1472,51 @@ mod tests {
                 FLTRP_LOWER_GRADE_8_VERBS
             )
             .is_err_and(|err| err.to_string().contains("正确答案缺少词形 had to"))
+        );
+    }
+
+    #[test]
+    fn grade_eight_upper_verb_pair_requires_the_upper_volume_source() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        assert_eq!(report.fltrp_upper_grade_8_verbs.with_pair, 106);
+        assert_eq!(report.fltrp_upper_grade_8_verbs.by_printed_page[&156], 11);
+        let book = &super::FLTRP_UPPER_GRADE_8;
+        let topic = graph
+            .topics
+            .get_mut("english.irregular-verb-forms-in-three-positions")
+            .unwrap();
+        let lower_reference = topic
+            .editions
+            .iter()
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == FLTRP_LOWER_GRADE_8.volume
+                    && scope.chapter.as_deref() == Some("动词 · write")
+            })
+            .unwrap()
+            .reference
+            .clone();
+        let upper_scope = topic
+            .editions
+            .iter_mut()
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("动词 · write")
+            })
+            .unwrap();
+        upper_scope.reference = lower_reference;
+        assert!(
+            audit_fltrp_indexed_verbs(
+                &graph,
+                &report.terms,
+                book,
+                super::FLTRP_UPPER_GRADE_8_VERBS
+            )
+            .is_err_and(|err| err
+                .to_string()
+                .contains("动词 write 的年级、课标、原页或两类题组不符"))
         );
     }
 

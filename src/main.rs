@@ -83,9 +83,13 @@ async fn main() -> Result<()> {
                 lower.previous_edition_verbs.expected
             );
             let upper_grade_8 = &vocabulary.fltrp_upper_grade_8;
+            let upper_grade_8_verbs = &vocabulary.fltrp_upper_grade_8_verbs;
             println!(
-                "外研版英语八上附录词汇和专名：{}/{} 项有基础与迁移题",
-                upper_grade_8.with_pair, upper_grade_8.expected
+                "外研版英语八上附录：词汇和专名 {}/{} 项，不规则动词 {}/{} 项有基础与迁移题",
+                upper_grade_8.with_pair,
+                upper_grade_8.expected,
+                upper_grade_8_verbs.with_pair,
+                upper_grade_8_verbs.expected
             );
             for (book, appendix) in [
                 ("八下", &vocabulary.fltrp_lower_grade_8),
