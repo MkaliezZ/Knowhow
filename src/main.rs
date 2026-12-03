@@ -37,6 +37,14 @@ async fn main() -> Result<()> {
                     && appendix.junior_new.with_pair == appendix.junior_new.expected,
                 "义教英语附录 3 的主词目仍缺可按词作答的基础题和迁移题"
             );
+            let senior = &vocabulary.senior_appendix_2;
+            println!(
+                "高中英语附录 2 按词可练的基础与迁移题组：必修 {}/{}，选择性必修 {}/{}",
+                senior.required.with_pair,
+                senior.required.expected,
+                senior.selective_required.with_pair,
+                senior.selective_required.expected
+            );
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"

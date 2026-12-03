@@ -1,4 +1,4 @@
-use crate::catalog::{AnswerKey, Catalog};
+use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use anyhow::{Context, Result, ensure};
 use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet};
@@ -35,12 +35,26 @@ pub struct Appendix {
     pub junior_new: AppendixLevel,
 }
 
+#[derive(Deserialize)]
+struct SeniorInventory {
+    pdf: String,
+    required: BTreeMap<String, u16>,
+    selective_required: BTreeMap<String, u16>,
+}
+
+#[derive(Serialize)]
+pub struct SeniorAppendix {
+    pub required: AppendixLevel,
+    pub selective_required: AppendixLevel,
+}
+
 #[derive(Serialize)]
 pub struct Audit {
     pub entries: usize,
     pub assessed_terms: usize,
     pub paired_terms: usize,
     pub appendix_3: Appendix,
+    pub senior_appendix_2: SeniorAppendix,
     words: usize,
     phrases: usize,
     diagnostic_questions: usize,
@@ -113,11 +127,118 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
         assessed_terms,
         paired_terms,
         appendix_3: audit_appendix(graph, &terms)?,
+        senior_appendix_2: audit_senior_appendix(graph, &terms)?,
         words,
         phrases: terms.len() - words,
         diagnostic_questions: questions.len(),
         terms,
     })
+}
+
+fn audit_senior_appendix(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+) -> Result<SeniorAppendix> {
+    let inventory: SeniorInventory = serde_json::from_str(include_str!(
+        "../content/standards/english-senior-vocabulary.json"
+    ))
+    .context("读取高中英语附录 2 原页索引")?;
+    ensure!(
+        inventory.required.len() == 502 && inventory.selective_required.len() == 997,
+        "高中英语附录 2 词项数须与表内标记一致"
+    );
+    ensure!(
+        inventory
+            .required
+            .keys()
+            .all(|term| !inventory.selective_required.contains_key(term)),
+        "高中英语附录 2 同一词目重复列入不同课程"
+    );
+    ensure!(
+        inventory
+            .required
+            .iter()
+            .chain(&inventory.selective_required)
+            .all(|(term, page)| valid_form(term) && (73..=129).contains(page)),
+        "高中英语附录 2 词形或印刷页码无效"
+    );
+    let mut required = AppendixLevel {
+        expected: inventory.required.len(),
+        with_pair: 0,
+        by_printed_page: BTreeMap::new(),
+    };
+    let mut selective_required = AppendixLevel {
+        expected: inventory.selective_required.len(),
+        with_pair: 0,
+        by_printed_page: BTreeMap::new(),
+    };
+    let mut seen = BTreeSet::new();
+    for topic in graph.topics.values() {
+        for scope in &topic.editions {
+            if scope.name != "普通高中英语课程标准（2017年版2025年修订）" {
+                continue;
+            }
+            let (expected, coverage) = match scope.volume.as_str() {
+                "附录2 · 必修词汇" => (&inventory.required, &mut required),
+                "附录2 · 选择性必修词汇" => {
+                    (&inventory.selective_required, &mut selective_required)
+                }
+                _ => continue,
+            };
+            let term = scope
+                .chapter
+                .as_deref()
+                .context("高中英语附录 2 定位缺少词目")?;
+            ensure!(seen.insert(term), "高中英语附录 2 词目重复 {term}");
+            let &page = expected
+                .get(term)
+                .with_context(|| format!("高中英语附录 2 课程类别不符 {term}"))?;
+            ensure!(
+                scope.grade_range == Some([10, 12]) && topic.band == "高中",
+                "高中英语附录 2 词目年级不符 {term}"
+            );
+            let reference = format!("{}#page={}", inventory.pdf, page + 3);
+            ensure!(
+                scope.reference.as_deref() == Some(&reference),
+                "高中英语附录 2 原页不符 {term}"
+            );
+            audit_scope_pair(graph, terms, term, topic, scope)?;
+            coverage.with_pair += 1;
+            *coverage.by_printed_page.entry(page).or_default() += 1;
+        }
+    }
+    Ok(SeniorAppendix {
+        required,
+        selective_required,
+    })
+}
+
+fn audit_scope_pair(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+    term: &str,
+    topic: &Topic,
+    scope: &Edition,
+) -> Result<()> {
+    let evidence = terms
+        .get(term)
+        .with_context(|| format!("课标词目缺少索引 {term}"))?;
+    let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
+        anyhow::bail!("课标词目 {term} 需要一道基础题和一道迁移题");
+    };
+    for (id, is_transfer) in [(basic, false), (transfer, true)] {
+        ensure!(
+            evidence
+                .iter()
+                .any(|e| e.question == *id && e.topic == topic.id && e.assesses_term),
+            "课标词目 {term} 缺少同知识点的专项题证 {id}"
+        );
+        ensure!(
+            graph.questions[id].transfer == is_transfer,
+            "课标词目 {term} 的专项题型不符 {id}"
+        );
+    }
+    Ok(())
 }
 
 fn audit_appendix(graph: &Catalog, terms: &BTreeMap<String, Vec<Evidence>>) -> Result<Appendix> {
@@ -159,20 +280,7 @@ fn audit_appendix(graph: &Catalog, terms: &BTreeMap<String, Vec<Evidence>>) -> R
                 .and_then(|pdf_page| pdf_page.checked_sub(3))
                 .filter(|page| pages.contains(page))
                 .with_context(|| format!("附录 3 词目页码不符 {term}"))?;
-            let evidence = terms
-                .get(term)
-                .with_context(|| format!("附录 3 词目缺少索引 {term}"))?;
-            let mut roles = BTreeSet::new();
-            for id in &scope.diagnostic_questions {
-                ensure!(
-                    evidence
-                        .iter()
-                        .any(|e| e.question == *id && e.topic == topic.id && e.assesses_term),
-                    "附录 3 词目 {term} 缺少同知识点的专项题证 {id}"
-                );
-                roles.insert(graph.questions[id].transfer);
-            }
-            ensure!(roles.len() == 2, "附录 3 词目 {term} 需要基础题和迁移题");
+            audit_scope_pair(graph, terms, term, topic, scope)?;
             level.with_pair += 1;
             *level.by_printed_page.entry(printed_page).or_default() += 1;
         }
@@ -227,7 +335,7 @@ fn contains_form(text: &str, form: &str) -> bool {
 
 #[cfg(test)]
 mod tests {
-    use super::{Catalog, audit, audit_appendix, contains_form, valid_form};
+    use super::{Catalog, audit, audit_appendix, audit_senior_appendix, contains_form, valid_form};
 
     #[test]
     fn vocabulary_evidence_matches_complete_words_and_phrases() {
@@ -257,6 +365,62 @@ mod tests {
             entry.assesses_term = false;
         }
         assert!(audit_appendix(&graph, &terms).is_err_and(|e| e.to_string().contains("average")));
+    }
+
+    #[test]
+    fn senior_word_scopes_match_the_printed_course_and_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let vocabulary = audit(&graph).unwrap();
+        let appendix = &vocabulary.senior_appendix_2;
+        for (page, count) in [
+            (73, 1),
+            (74, 10),
+            (75, 7),
+            (76, 9),
+            (77, 12),
+            (78, 8),
+            (79, 6),
+            (80, 9),
+            (81, 5),
+            (82, 8),
+        ] {
+            assert_eq!(
+                appendix.required.by_printed_page.get(&page),
+                Some(&count),
+                "印刷第 {page} 页"
+            );
+        }
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.volume == "附录2 · 必修词汇" && scope.chapter.as_deref() == Some("china")
+            })
+            .unwrap();
+        let original = scope.clone();
+        scope.reference = original
+            .reference
+            .as_ref()
+            .map(|url| url.replace("#page=85", "#page=84"));
+        assert!(
+            audit_senior_appendix(&graph, &vocabulary.terms)
+                .is_err_and(|e| { e.to_string().contains("原页不符 china") })
+        );
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.volume == "附录2 · 必修词汇" && scope.chapter.as_deref() == Some("china")
+            })
+            .unwrap();
+        scope.reference = original.reference;
+        scope.volume = "附录2 · 选择性必修词汇".to_owned();
+        assert!(
+            audit_senior_appendix(&graph, &vocabulary.terms)
+                .is_err_and(|e| { e.to_string().contains("课程类别不符 china") })
+        );
     }
 
     #[test]
