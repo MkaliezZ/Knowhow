@@ -42,6 +42,10 @@ async fn main() -> Result<()> {
                 "高中英语附录 2 义教词汇复习：{}/{} 项有高中基础与迁移题",
                 senior.review.with_pair, senior.review.expected
             );
+            ensure!(
+                senior.review.with_pair == senior.review.expected,
+                "高中英语附录 2 的义教复习词目仍缺可按词作答的基础题和迁移题"
+            );
             println!(
                 "高中英语附录 2 按词可练的基础与迁移题组：必修 {}/{}，选择性必修 {}/{}",
                 senior.required.with_pair,
