@@ -71,6 +71,17 @@ async fn main() -> Result<()> {
                 "外研版英语七上附录词汇：{}/{} 项有基础与迁移题",
                 fltrp.with_pair, fltrp.expected
             );
+            let lower = &vocabulary.fltrp_lower_grade_7;
+            println!(
+                "外研版英语七下附录：词汇 {}/{} 项，A–Z 原页 {} 项，已核本版不规则动词 {}/{} 项，第 154 页上一版参照 {}/{} 项",
+                lower.words.with_pair,
+                lower.words.expected,
+                lower.alphabetical_references,
+                lower.verified_verbs.with_pair,
+                lower.verified_verbs.expected,
+                lower.previous_edition_verbs.with_pair,
+                lower.previous_edition_verbs.expected
+            );
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"
