@@ -1066,3 +1066,38 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | english-yilin8-weather-audio-transfer.wav | There may be fog by the river on Sunday morning. The forecast does not confirm conditions at the other venues yet. |
 | english-yilin8-world-record-audio-basic.wav | The top of this mountain is fourteen hundred metres above sea level. It is only four hundred metres above the bottom of the valley. |
 | english-yilin8-world-record-audio-transfer.wav | The display gives the elevation of both peaks above sea level. It also says how high the second peak is above a nearby lake. |
+
+## 译林版初中英语九年级上册诊断音频
+
+以下 28 段为 Knowhow 原创听辨材料。语音由 Piper 1.8.0 和 LJSpeech medium 合成。音型由本项目以四个固定音高独立生成，70 与 126 BPM 两个版本仅改变节拍间隔，使用相同音高顺序。音频为单声道、22,050 Hz、16 位 PCM。表中斜线标出额外停顿。 [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 音频 | 台词与独立音型 |
+| --- | --- |
+| english-yilin9-upper-art-audio-basic.wav | The label says a local workshop made the frame in nineteen ninety-two. I think the waves in the picture look cold. I like the left side best. |
+| english-yilin9-upper-art-audio-transfer.wav | Two blue lines cross the lower part of the picture. One visitor suggested that the lines might show a river. The guide did not give a statement from the artist. |
+| english-yilin9-upper-brush-tools-audio-basic.wav | The inkstick makes ink when rubbed with water on the inkstone. The paper is where we write. |
+| english-yilin9-upper-brush-tools-audio-transfer.wav | The dark stick provides the ink. We dip the end of the brush in that ink before making a mark on the paper. |
+| english-yilin9-upper-concert-audio-basic.wav | The string performance starts at four. I said West Hall earlier. Sorry, it is in the East Hall. The time stays at four. |
+| english-yilin9-upper-concert-audio-transfer.wav | The choir will perform as planned. ／ A correction about the quiet seats. They are now by the entrance instead of in the back row. |
+| english-yilin9-upper-film-audio-basic.wav | Please sign up by Thursday. Sorry, I mean Friday. The sign-up desk closes at five then. |
+| english-yilin9-upper-film-audio-transfer.wav | The screening is at two on Tuesday in the gym. ／ Let me correct the room. The small cinema, please. The day and time have stayed the same. |
+| english-yilin9-upper-film-genre-audio-basic.wav | Our first film uses interviews and actual footage to explain a real neighbourhood. It is a documentary. The other is an animated story about an invented city. |
+| english-yilin9-upper-film-genre-audio-transfer.wav | The first is a comedy, with imaginary characters and a light story. The second uses wildlife footage to explain how animals move in winter. |
+| english-yilin9-upper-genre-audio-basic.wav | Item one is a diary: a student dated what happened each day. Item two has dialogue and instructions for actors on the stage. It is a short play. Item three is a wordlist. |
+| english-yilin9-upper-genre-audio-transfer.wav | This short story follows two friends who find a missing map. The reference list only gives publication dates. The report at the end gives school marks. |
+| english-yilin9-upper-instrument-audio-basic.wav | You pluck the strings of this instrument with your fingers. On the other instrument, you blow into a tube to make a sound. |
+| english-yilin9-upper-instrument-audio-transfer.wav | We strike this one gently with a small mallet. The next instrument is different. We press its keys to play a note. |
+| english-yilin9-upper-literature-audio-basic.wav | Jo needs the note in the old display cabinet. It is locked. Her friend has just found one small key in an envelope marked cabinet. |
+| english-yilin9-upper-literature-audio-transfer.wav | There are two cabinets now. The key in the envelope belongs to the old one. The cabinet beside the bookshelf arrived only last week. |
+| english-yilin9-upper-meaning-audio-basic.wav | I think a small useful action can matter over time. Each week our team checks the sign by the window so neighbours can find the library return box. |
+| english-yilin9-upper-meaning-audio-transfer.wav | I wasn't sure the new sign would help. Today several visitors followed it without asking. That's one useful check. Let's see what happens on other days. |
+| english-yilin9-upper-motif-audio-basic.wav | Version A. ／ 〈70 BPM 原创音型〉 ／ Version B. ／ 〈126 BPM 原创音型〉 |
+| english-yilin9-upper-motif-audio-transfer.wav | Version A. ／ 〈126 BPM 原创音型〉 ／ Version B. ／ 〈70 BPM 原创音型〉 |
+| english-yilin9-upper-person-audio-basic.wav | I enjoy making maps. I haven't led a visit yet. I could draw the route card. Would you lead the group this time? |
+| english-yilin9-upper-person-audio-transfer.wav | I can finish the route map by Wednesday. ／ I might answer visitors' questions, but I haven't checked whether I'm free on Thursday. |
+| english-yilin9-upper-plant-audio-basic.wav | The small animals find shelter beside the hedge. The branches give them cover when the open ground is windy. |
+| english-yilin9-upper-plant-audio-transfer.wav | The teacher called the plant hardy. It stayed alive in the cold corner where several other plants in the test did not survive. |
+| english-yilin9-upper-role-audio-basic.wav | The model fell because a support rod cracked. Her partner offered a stronger rod and the team signed up for a second test tomorrow. |
+| english-yilin9-upper-role-audio-transfer.wav | Two judges noticed that one result appeared twice. The head judge told both teams to wait while she checks the original score sheet before deciding whether to repeat the event. |
+| english-yilin9-upper-teen-audio-basic.wav | I have practice and three assignments on the same evening. ／ Would you show your actual timetable to your tutor? Start by checking which tasks are really due tomorrow. |
+| english-yilin9-upper-teen-audio-transfer.wav | Please write down what happened today. ／ Would it help to move our meeting? ／ Maybe. I'll check with the teacher before we tell the rest of the group. |

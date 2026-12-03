@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 8,698 个知识点和 34,563 道诊断题。14,611 条关系中有 2,664 条跨学科。6,625 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围见[课程覆盖进度](content/standards/STATUS.md)。
+当前收录 16 个学科的 8,701 个知识点和 34,737 道诊断题。14,625 条关系中有 2,674 条跨学科。6,625 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围见[课程覆盖进度](content/standards/STATUS.md)。
 
 义教英语的 58 项语法项目和 12 项语音项目均有基础题与迁移题，语音题可播放录音。核心素养的 12 个分项配有在线题和课堂活动，三个年段的综合表现通过合作任务、口头交流和作品取证。[英语课标对照](content/standards/english.md) · [核心素养课堂活动](content/practice/english-core-features.md) · [语音课堂活动](content/practice/english-pronunciation.md)
 
@@ -27,6 +27,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 译林版初中英语八年级上下册有 247 处可筛选栏目，覆盖 16 个单元、4 个项目、配套练习与附录。两册关联 320 道唯一题，含 216 道原创题和 46 段配音。两个附录的 101 个不规则动词已逐词匹配。[译林版八年级逐页对照](content/textbooks/english-junior-yilin-grade8.md)
 
 人教版英语九年级上册有 140 处基于正式原页的测评栏目，九年级下册有 76 处基于公开样本的预习栏目。两部选学戏剧都有原创听读及改编练习。下册的页码和活动需用正式版复核。 [九年级上册逐页对照](content/textbooks/english-junior-pep-grade9-upper.md) · [九年级下册公开样本预对照](content/textbooks/english-junior-pep-grade9-lower-sample.md)
+
+译林版初中英语九年级上册有 160 处可筛选栏目，关联 280 道唯一诊断题，涵盖 8 个单元、2 个项目和附录。24 个重点词项各有基础和迁移练习，附录 101 个不规则动词均可查题证。[译林九上逐页对照](content/textbooks/english-junior-yilin-grade9-upper.md)
 
 人教版高中英语必修三册已登记 276 处可独立测评的栏目，覆盖正文、练习册和附录。351 道关联诊断题含 132 道新编题，三册的 111 个不同不规则动词均有题证。[人教版高中英语必修三册逐页对照](content/textbooks/english-senior-pep-required.md)
 
