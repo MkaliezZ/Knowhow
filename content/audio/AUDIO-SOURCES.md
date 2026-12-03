@@ -1227,3 +1227,46 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-fltrp8-lower-power-question-transfer.wav` | What has the team tested with this small solar panel? In bright sunlight, it ran a small light. Next time, the team wants to test whether the light could stay on after sunset with another device. |
 | `english-fltrp8-lower-phon6-basic.wav` | Greenhouse. Countryside. |
 | `english-fltrp8-lower-phon6-transfer.wav` | The seedlings grow in a greenhouse. The keeper lives in the green house next to it. |
+
+## 外研版初中英语九年级上册诊断录音
+
+脚本为 Knowhow 独立编写。通过 Piper 1.8.0 和 LJSpeech medium 音色合成，输出为单声道 22,050 Hz、16 位 PCM WAV。语音训练的音标按题中要求设置连读、弱读和对比位置。 [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 录音原文 |
+| --- | --- |
+| `english-fltrp9-upper-news-invent-basic.wav` | Why did the entrance get wet whenever it rained? Students followed the trail of water to dripping umbrellas. Their test strip caught drops and sent them into a tray. |
+| `english-fltrp9-upper-news-invent-transfer.wav` | The hall has four boxes for different materials. Relying on colour alone caused mistakes in the evening. The team added raised shapes to the labels so people could feel which box they needed. |
+| `english-fltrp9-upper-trial-listen-basic.wav` | One umbrella worked in today's trial. We haven't yet tried three at the same time. Tomorrow we'll check that the tray stays in place with all three. |
+| `english-fltrp9-upper-trial-listen-transfer.wav` | Hi, this is the label team. Our new label worked at lunch. We still need to try it when the room is darker. Please keep the same boxes for the second test. |
+| `english-fltrp9-upper-phon1-basic.wav` | Mira fixed the gate at lunchtime. The next group tested it after school. |
+| `english-fltrp9-upper-phon1-transfer.wav` | Nora tested the signs at the hall. She left the notes by the door. |
+| `english-fltrp9-upper-money-call-basic.wav` | Last year we bought books for the school. This time we are planning a reading relay. Come and register for the relay at the front desk. |
+| `english-fltrp9-upper-money-call-transfer.wav` | Our book repair event goes ahead this weekend. Before we begin, we need a signed pledge from each team. Team leaders, please turn in your forms by Thursday. |
+| `english-fltrp9-upper-money-details-basic.wav` | You can include minutes you read outside school. There's no fee for taking part. Send us one report per group by Friday. |
+| `english-fltrp9-upper-money-details-transfer.wav` | The final count is for books you actually repaired. Please include anything you fixed at home. Don't list books that you only planned to repair. |
+| `english-fltrp9-upper-phon2-basic.wav` | Will the class visit on Thursday? The class visit is on Friday, not Thursday. |
+| `english-fltrp9-upper-phon2-transfer.wav` | I heard Tom saved ten yuan. Nina saved ten yuan, not Tom. |
+| `english-fltrp9-upper-moai-listen-basic.wav` | We're looking towards a platform with a row of stone statues. The island has more than one such site. How people moved each statue is still discussed. |
+| `english-fltrp9-upper-moai-listen-transfer.wav` | Here is the stone beside a drawing made during the survey. Both show two shallow grooves. They cannot tell us the exact date when someone moved it. |
+| `english-fltrp9-upper-moai-doubt-basic.wav` | A rope might have helped. Our small model did move with a rope, but that result alone cannot settle what happened on the island long ago. |
+| `english-fltrp9-upper-moai-doubt-transfer.wav` | Keep the model's result in the display. It did move on the short path. Please mention that we still need evidence from real paths and the original objects. |
+| `english-fltrp9-upper-phon3-basic.wav` | Please pick up the envelope on your way out. |
+| `english-fltrp9-upper-phon3-transfer.wav` | Keep it open while the next group enters. |
+| `english-fltrp9-upper-hero-attitude-basic.wav` | I admire the driver's care. She checked that everyone was clear of the bus before moving it. The age of the bus is not the point. |
+| `english-fltrp9-upper-hero-attitude-transfer.wav` | Her calm response impressed me. But I'd like to see the written records before I say exactly when each part happened. |
+| `english-fltrp9-upper-pilot-compare-basic.wav` | In the first report the bus stopped near a field. In the second it stopped at a station yard. All passengers left safely after each bus came to a stop. |
+| `english-fltrp9-upper-pilot-compare-transfer.wav` | At eight ten, the team reported a strange noise. At eight twenty-two the service stopped. Inspectors have not yet found the cause. |
+| `english-fltrp9-upper-phon4-basic.wav` | We can go on with the plan when you're ready. |
+| `english-fltrp9-upper-phon4-transfer.wav` | You'll see it on the noticeboard as soon as you come through the door. |
+| `english-fltrp9-upper-forest-reasons-basic.wav` | We compared covered and open ground after the same shower. The ground stayed moist longer under the trees in that check. We did not test the growth of every plant. |
+| `english-fltrp9-upper-forest-reasons-transfer.wav` | The second path stayed firmer after rain. Roots may have helped, but we don't yet know. Let's record another wet week before choosing one cause. |
+| `english-fltrp9-upper-forest-process-basic.wav` | We mark possible changes on a map. A field team visits those places to check what actually changed. The marks are a starting point for their work. |
+| `english-fltrp9-upper-forest-process-transfer.wav` | When someone uploads a new image, compare its date with the field notes. Only after that check do we update the report. |
+| `english-fltrp9-upper-phon5-basic.wav` | They used a map from the library. |
+| `english-fltrp9-upper-phon5-transfer.wav` | We need a box to keep the cards dry. |
+| `english-fltrp9-upper-upcycle-definition-basic.wav` | Upcycling means using something old for a new purpose. For example, you can cut old cardboard to make dividers for a drawer. |
+| `english-fltrp9-upper-upcycle-definition-transfer.wav` | On Friday we will turn old things into useful objects. Bring a stiff folder you no longer use. We can fold it to make a stand for a book. |
+| `english-fltrp9-upper-upcycle-compare-basic.wav` | We already have a paper box, and it's easier to cut. Let's start with that. We might still use the glass jar for a different project. |
+| `english-fltrp9-upper-upcycle-compare-transfer.wav` | The old box has a weak base. If we get a stronger one, try it with a small stack before we choose it for all the books. |
+| `english-fltrp9-upper-phon6-basic.wav` | Did you say beside the table? Under the table. Put the bag under, not beside it. |
+| `english-fltrp9-upper-phon6-transfer.wav` | Leave the clean lids beside the box? In the box, please. Put the clean lids in the box. |

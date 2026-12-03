@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 8,766 个知识点和 43,758 道诊断题。14,926 条关系中有 2,927 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 8,782 个知识点和 43,852 道诊断题。14,935 条关系中有 2,934 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教英语的 58 项语法项目和 12 项语音项目均有基础题与迁移题，语音题可播放录音。核心素养的 12 个分项配有在线题和课堂活动，三个年段的综合表现通过合作任务、口头交流和作品取证。[英语课标对照](content/standards/english.md) · [核心素养课堂活动](content/practice/english-core-features.md) · [语音课堂活动](content/practice/english-pronunciation.md)
 
@@ -31,6 +31,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 外研版初中英语八年级上册按国家平台 2026 年度六三学制教材登记 155 处栏目，含六个单元和书后附录，覆盖自我认识、人际关系、发明、数字生活、规则和灾害。新增 12 个知识点、76 道原创题和 24 段配音。附录 335 个单元词项和 51 个专名及文化用词均可单独作答，另有 432 道原创题。 [外研版八上逐页对照](content/textbooks/english-junior-fltrp-grade8-upper.md)
 
 外研版初中英语八年级下册新增 151 处教材定位，可按六个单元及附录练习。新增 15 个知识点、80 道原创诊断题、26 段配音和 7 条跨学科关系，涵盖职业访谈、团队协作、公益反馈、自然观察及地理资料的英文说明。书后 211 个单元词项和 46 个不同专名及文化用词已配 514 道原创诊断题。单元词项也可从 A–Z 原页检索。106 个不规则动词均有基础与迁移题，关联 212 道题，其中 107 道为本轮新编。第 75 页的可能性表达题组暂用同册第 104 页定位。 [外研版八下逐页对照](content/textbooks/english-junior-fltrp-grade8-lower.md) · [附录词汇原页索引](content/textbooks/english-junior-fltrp-grade8-lower-vocabulary.json) · [不规则动词原页索引](content/textbooks/english-junior-fltrp-grade8-lower-verbs.json)
+
+外研版初中英语九年级上册按国家平台正式原页登记 177 处栏目，覆盖六个单元和书后附录。98 道去重诊断题中有 94 道为新编，其中 36 道带配音。学生可以用英语解释非遗技法与展示的变化、核对考古发现与推断、按相同口径报告动物保护和材料再用。 [外研版九上逐页对照](content/textbooks/english-junior-fltrp-grade9-upper.md)
 
 人教版初中英语八年级上、下册有 135 和 125 处可独立测评的栏目，两册合计关联 366 道去重诊断题。八上登记了语音页，八下每个单元的两组听说均可单独练习。不规则动词按教材附录的实际词形练习。 [八年级上册逐页对照](content/textbooks/english-junior-pep-grade8-upper.md) · [八年级下册逐页对照](content/textbooks/english-junior-pep-grade8-lower.md)
 
