@@ -423,4 +423,10 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 
 1,188 次真实 HTTP 请求验证了全部 155 处定位的筛选、基础与迁移作答、76 道新题的错题反馈、24 段音频及区间读取、10 条新增关系的双向查询。3 个旧 SQLite 会话和 3 个新版会话均在重启后续答成功。新增关系含 5 条跨学科边，连接科学原型测试、道德与法治的隐私与救助、地理预警与路线判断。
 
-本册附录仍需完成第 132–148 页的逐词索引和第 152–156 页的不规则动词三态逐项诊断。外研版八下已核对国家平台书目及两页原书目录。正文六个单元依次为 Career talks、Growing pains and gains、What makes a great team?、Helping out、Looking into nature、Living with nature，仍待逐页登记题证。 [外研版八下国家平台书目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e97b46fe-ed57-9d08-5533-60ff4bb437ae&catalogType=tchMaterial&subCatalog=tchMaterial) · [原书目录上](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/5.jpg) · [原书目录下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/6.jpg)
+本册第 132–148 页的逐词索引与后续验收见下。外研版八下已核对国家平台书目及两页原书目录。正文六个单元依次为 Career talks、Growing pains and gains、What makes a great team?、Helping out、Looking into nature、Living with nature，仍待逐页登记题证。 [外研版八下国家平台书目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e97b46fe-ed57-9d08-5533-60ff4bb437ae&catalogType=tchMaterial&subCatalog=tchMaterial) · [原书目录上](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/5.jpg) · [原书目录下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/6.jpg)
+
+### 八上附录词汇与专名逐项验收
+
+第 132–140 页的 335 个单元词项和 51 个专名已接入逐项筛选，每项都有基础题和迁移题。335 个单元词项另有第 141–148 页的 A–Z 页定位。此次复用 77 个知识点，共关联 766 道唯一题，其中 432 道为原创，补入三个现行课标条款的题证。英语 700 个已入库知识点中，698 个可通过题号直接追溯到现行课标登记项。 [原页索引](../textbooks/english-junior-fltrp-grade8-upper-vocabulary.json)
+
+2,238 次真实 HTTP 请求通过，覆盖全部 386 项逐项筛选、基础与迁移作答、432 道新题的错题反馈、带数字的拼写及专名大小写、4 条关系的双向查询及 3 个旧 SQLite 会话和 3 个新会话续答。新增关系中 3 条跨学科。八上第 152–156 页的不规则动词三态仍待逐项登记。 [外研版八上逐页对照](../textbooks/english-junior-fltrp-grade8-upper.md)

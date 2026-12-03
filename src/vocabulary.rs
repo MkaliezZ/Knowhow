@@ -11,7 +11,8 @@ pub(crate) const SENIOR_SELECTIVE_VOCABULARY: &str = "附录2 · 选择性必修
 pub(crate) const SENIOR_COUNTRY_NAMES: &str = "附录2 · 国家名称参考";
 const COMPULSORY_EDITION: &str = "义务教育英语课程标准（2025年修订）";
 const FLTRP_JUNIOR_EDITION: &str = "外研版初中英语（新教材）";
-const FLTRP_GRADE_7_LEXICON: &str = "附录词汇";
+const FLTRP_LEXICON: &str = "附录词汇";
+const FLTRP_PROPER_NOUNS: &str = "附录专名";
 const FLTRP_LOWER_GRADE_7_VERBS: &str = "附录不规则动词";
 const FLTRP_LOWER_GRADE_7_PREVIOUS: &str = "不规则动词 · 第154页参照";
 
@@ -80,14 +81,21 @@ struct FltrpWord {
 struct FltrpLowerInventory {
     pages: BTreeMap<u16, String>,
     previous_edition_page_154: String,
-    words: BTreeMap<String, FltrpLowerWord>,
+    words: BTreeMap<String, FltrpIndexedWord>,
     verbs: BTreeMap<String, FltrpLowerVerb>,
 }
 
 #[derive(Deserialize)]
-struct FltrpLowerWord {
+struct FltrpIndexedInventory {
+    pages: BTreeMap<u16, String>,
+    words: BTreeMap<String, FltrpIndexedWord>,
+}
+
+#[derive(Deserialize)]
+struct FltrpIndexedWord {
     pages: Vec<u16>,
     alphabetical_page: Option<u16>,
+    term: Option<String>,
 }
 
 #[derive(Deserialize)]
@@ -121,6 +129,7 @@ pub struct Audit {
     pub senior_appendix_2: SeniorAppendix,
     pub fltrp_upper_grade_7: AppendixLevel,
     pub fltrp_lower_grade_7: FltrpLowerAppendix,
+    pub fltrp_upper_grade_8: AppendixLevel,
     words: usize,
     phrases: usize,
     diagnostic_questions: usize,
@@ -196,6 +205,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
         senior_appendix_2: audit_senior_appendix(graph, &terms)?,
         fltrp_upper_grade_7: audit_fltrp_upper_grade_7(graph, &terms)?,
         fltrp_lower_grade_7: audit_fltrp_lower_grade_7(graph, &terms)?,
+        fltrp_upper_grade_8: audit_fltrp_upper_grade_8(graph, &terms)?,
         words,
         phrases: terms.len() - words,
         diagnostic_questions: questions.len(),
@@ -247,7 +257,7 @@ fn audit_fltrp_upper_grade_7(
         for scope in &topic.editions {
             if scope.name != FLTRP_JUNIOR_EDITION
                 || scope.volume != "七年级上册"
-                || scope.unit.as_deref() != Some(FLTRP_GRADE_7_LEXICON)
+                || scope.unit.as_deref() != Some(FLTRP_LEXICON)
             {
                 continue;
             }
@@ -359,7 +369,7 @@ fn audit_fltrp_lower_grade_7(
             }
             let unit = scope.unit.as_deref();
             let (prefix, level) = match unit {
-                Some(FLTRP_GRADE_7_LEXICON) => ("词项 · ", &mut report.words),
+                Some(FLTRP_LEXICON) => ("词项 · ", &mut report.words),
                 Some(FLTRP_LOWER_GRADE_7_VERBS) => ("动词 · ", &mut report.verified_verbs),
                 Some(FLTRP_LOWER_GRADE_7_PREVIOUS) => {
                     ("动词 · ", &mut report.previous_edition_verbs)
@@ -449,6 +459,112 @@ fn audit_fltrp_lower_grade_7(
         "外研版七下附录仍有词项或动词缺少按项筛选的基础与迁移题"
     );
     Ok(report)
+}
+
+fn audit_fltrp_upper_grade_8(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+) -> Result<AppendixLevel> {
+    let inventory: FltrpIndexedInventory = serde_json::from_str(include_str!(
+        "../content/textbooks/english-junior-fltrp-grade8-upper-vocabulary.json"
+    ))
+    .context("读取外研版八年级上册附录词汇原页索引")?;
+    ensure!(
+        inventory.words.len() == 386 && inventory.pages.keys().copied().eq(132..=148),
+        "外研版八上须登记第 132–148 页与 386 个词项"
+    );
+    for (&page, reference) in &inventory.pages {
+        let image = format!("{}.jpg", page + 5);
+        let full_path = format!(
+            "-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/{image}"
+        );
+        let url = reference.strip_suffix("?original=1").unwrap_or(reference);
+        ensure!(
+            ["https://r1", "https://r2", "https://r3"]
+                .iter()
+                .any(|&host| url.strip_prefix(host) == Some(full_path.as_str())),
+            "外研版八上第 {page} 页的教材原图定位无效"
+        );
+    }
+    let mut printed = BTreeMap::<u16, usize>::new();
+    for (word, row) in &inventory.words {
+        let page = *row.pages.first().context("外研版八上词项缺原页")?;
+        let proper = page >= 139;
+        let allowed = if proper { 139..=140 } else { 132..=138 };
+        let alphabetical = if proper {
+            row.alphabetical_page.is_none()
+        } else {
+            row.alphabetical_page
+                .is_some_and(|p| (141..=148).contains(&p))
+        };
+        ensure!(
+            row.pages.iter().all(|p| allowed.contains(p))
+                && row.pages.is_sorted_by(|a, b| a < b)
+                && alphabetical,
+            "外研版八上词项 {word} 的词汇或 A–Z 原页无效"
+        );
+        for &page in &row.pages {
+            *printed.entry(page).or_default() += 1;
+        }
+    }
+    ensure!(
+        printed
+            .values()
+            .copied()
+            .eq([50, 47, 49, 54, 55, 44, 44, 40, 11]),
+        "外研版八上词汇与专名的逐页题证数量不符"
+    );
+    let mut seen = BTreeSet::new();
+    let mut by_printed_page = BTreeMap::new();
+    for topic in graph.topics.values() {
+        for scope in &topic.editions {
+            let unit = scope.unit.as_deref();
+            if scope.name != FLTRP_JUNIOR_EDITION
+                || scope.volume != "八年级上册"
+                || !matches!(unit, Some(FLTRP_LEXICON | FLTRP_PROPER_NOUNS))
+            {
+                continue;
+            }
+            let word = scope
+                .chapter
+                .as_deref()
+                .and_then(|chapter| chapter.strip_prefix("词项 · "))
+                .context("外研版八上附录缺少词项名称")?;
+            let row = inventory
+                .words
+                .get(word)
+                .with_context(|| format!("外研版八上附录原页未登记 {word}"))?;
+            let page = row.pages[0];
+            ensure!(seen.insert(word), "外研版八上附录词项重复 {word}");
+            ensure!(
+                scope.grade == Some(8)
+                    && topic.source == "en-comp-2025"
+                    && scope.reference.as_ref() == inventory.pages.get(&page)
+                    && (unit == Some(FLTRP_PROPER_NOUNS)) == (page >= 139),
+                "外研版八上附录词项的年级、课标、分组或原页不符 {word}"
+            );
+            let lower = word.to_lowercase();
+            audit_scope_pair(
+                graph,
+                terms,
+                row.term.as_deref().unwrap_or(&lower),
+                topic,
+                scope,
+            )?;
+            *by_printed_page.entry(page).or_default() += 1;
+        }
+    }
+    for word in inventory.words.keys() {
+        ensure!(
+            seen.contains(word.as_str()),
+            "外研版八上附录词项缺少基础与迁移题 {word}"
+        );
+    }
+    Ok(AppendixLevel {
+        expected: inventory.words.len(),
+        with_pair: seen.len(),
+        by_printed_page,
+    })
 }
 
 fn audit_senior_appendix(
@@ -749,7 +865,9 @@ fn valid_form(form: &str) -> bool {
     form.split(' ').all(|word| {
         word.chars().any(is_latin_letter)
             && word.chars().all(|letter| {
-                is_latin_letter(letter) || matches!(letter, '\'' | '’' | '-' | '.' | '/')
+                is_latin_letter(letter)
+                    || letter.is_ascii_digit()
+                    || matches!(letter, '\'' | '’' | '-' | '.' | '/')
             })
     })
 }
@@ -761,15 +879,18 @@ fn contains_form(text: &str, form: &str) -> bool {
             .map(|letter| if letter == '’' { '\'' } else { letter })
             .collect()
     }
-    fn tokens(text: &str) -> impl Iterator<Item = &str> {
-        text.split(|c: char| !is_latin_letter(c) && !matches!(c, '\'' | '-'))
-            .map(|token| token.trim_matches(['\'', '-']))
-            .filter(|token| token.chars().any(is_latin_letter))
+    fn tokens(text: &str, keep_digits: bool) -> impl Iterator<Item = &str> {
+        text.split(move |c: char| {
+            !(is_latin_letter(c) || matches!(c, '\'' | '-') || keep_digits && c.is_ascii_digit())
+        })
+        .map(|token| token.trim_matches(['\'', '-']))
+        .filter(|token| token.chars().any(is_latin_letter))
     }
     let form = normalized(form);
     let text = normalized(text);
-    let needle: Vec<_> = tokens(&form).collect();
-    let haystack: Vec<_> = tokens(&text).collect();
+    let keep_digits = form.chars().any(|letter| letter.is_ascii_digit());
+    let needle: Vec<_> = tokens(&form, keep_digits).collect();
+    let haystack: Vec<_> = tokens(&text, keep_digits).collect();
     !needle.is_empty()
         && haystack
             .windows(needle.len())
@@ -780,8 +901,41 @@ fn contains_form(text: &str, form: &str) -> bool {
 mod tests {
     use super::{
         Catalog, audit, audit_appendix, audit_fltrp_lower_grade_7, audit_fltrp_upper_grade_7,
-        audit_senior_appendix, contains_form, valid_form,
+        audit_fltrp_upper_grade_8, audit_senior_appendix, contains_form, valid_form,
     };
+
+    #[test]
+    fn grade_eight_appendix_requires_every_proper_name_at_its_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        assert_eq!(report.fltrp_upper_grade_8.with_pair, 386);
+        assert_eq!(report.fltrp_upper_grade_8.by_printed_page[&139], 40);
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == super::FLTRP_JUNIOR_EDITION
+                    && scope.volume == "八年级上册"
+                    && scope.chapter.as_deref() == Some("词项 · Mount Vesuvius")
+            })
+            .unwrap();
+        scope.diagnostic_questions.pop();
+        assert!(
+            audit_fltrp_upper_grade_8(&graph, &report.terms)
+                .is_err_and(|err| err.to_string().contains("mount vesuvius"))
+        );
+    }
+
+    #[test]
+    fn alphanumeric_vocabulary_preserves_digits_in_form_comparisons() {
+        assert!(valid_form("3-D"));
+        assert!(!valid_form("345"));
+        assert!(contains_form("Use a 3-D model.", "3-d"));
+        assert!(!contains_form("Use a 2-D illustration.", "3-D"));
+        assert!(!contains_form("Use a 13-D illustration.", "3-D"));
+        assert!(contains_form("A 2.4-kilometre walk.", "kilometre"));
+    }
 
     #[test]
     fn fltrp_lower_verbs_track_the_unverified_page_separately() {
@@ -819,7 +973,7 @@ mod tests {
             .values_mut()
             .find(|topic| {
                 topic.editions.iter().any(|scope| {
-                    scope.unit.as_deref() == Some(super::FLTRP_GRADE_7_LEXICON)
+                    scope.unit.as_deref() == Some(super::FLTRP_LEXICON)
                         && scope.chapter.as_deref() == Some("词项 · Dragon Boat Festival")
                 })
             })

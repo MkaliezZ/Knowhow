@@ -2,7 +2,7 @@
 
 国家中小学智慧教育平台在 2026 年 8 月 11 日上线这册六三学制教材，提供方为外语教学与研究出版社，封面标记根据 2022 年版课程标准修订。诊断题按现行义务教育英语课标登记。平台图号为印刷页码加五。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4631365b-5647-850e-5956-ca29c27a1d16&catalogType=tchMaterial&subCatalog=tchMaterial) · [教材封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/1.jpg) · [内容索引上](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/5.jpg) · [内容索引下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/6.jpg)
 
-筛选英语、八年级、外研版初中英语（新教材）、八年级上册，选择单元或栏目。155 处定位关联 34 个知识点、76 道独立编写的诊断题，其中 24 道可听音频。正文每单元 17 处栏目，附录 53 处。开放表达、真实交流和项目作品通过表中课堂任务取证。
+筛选英语、八年级、外研版初中英语（新教材）、八年级上册，选择单元或栏目。155 处定位关联 34 个知识点、76 道独立编写的诊断题，其中 24 道可听音频。正文每单元 17 处栏目，附录 53 处。开放表达、真实交流和项目作品通过表中课堂任务取证。书后附录另有 386 处可逐词练习的栏目。
 
 ## Unit 1 This is me
 
@@ -194,4 +194,10 @@
 | Appendices · Irregular verbs · 区分同形和变形 | 按句法位置选用不规则动词三态 | [第 155 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/160.jpg) | — |
 | Appendices · Irregular verbs · 用现在完成时复核分词 | 按句法位置选用不规则动词三态 | [第 156 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/161.jpg) | — |
 
-附录已登记语音、听力原稿、口语提示、注释、语法手册、词汇、专名和动词表的查阅栏目。第 132–148 页的单元词表和专名仍待逐词作答索引，第 152–156 页的动词表仍待逐动词登记全部词形。 [配音脚本与来源](../audio/AUDIO-SOURCES.md#外研版初中英语八年级上册诊断录音)
+## 逐项词汇与专名练习
+
+印刷第 132–138 页共登记 335 个不同的单元词项。其中重复出现的词项保留同册位置，第 141–148 页的 A–Z 索引可逐词核对。第 139–140 页的 51 项涵盖人名、地理和机构名称、作品、赛事及其他文化用词。每项均备基础题与迁移题，共关联 766 道去重诊断题，其中 432 道为新编。 [词项与原页索引](english-junior-fltrp-grade8-upper-vocabulary.json)
+
+选择「附录词汇」或「附录专名」筛选，也可直接打开「词项 · the silver screen」「词项 · 3-D」或「词项 · Mount Vesuvius」。例如，学生先用地理图分清庞贝的城址与维苏威火山，再按古城、火山和文献作者三个字段做英语资料卡。核对东京奥运会的人物资料时，可将苏炳添的 9.83 秒与男子百米半决赛相对应。 [庞贝考古公园](https://pompeiisites.org/en/pompeii-and-beyond-en/bound-for-disaster-pompeii-and-herculaneum-2/) · [世界田联半决赛成绩档案](https://worldathletics.org/download/competition?filename=AT-100-M-sf----.RS4.pdf&path=%5Cpdf%5C7132391%5C&updatedOn=08%2F01%2F2021+10%3A41%3A25&urlslug=Phase+Summary#page=1)
+
+第 152–156 页保留动词三态的原页定位与按页示例题组，各动词的过去式、过去分词和拼写变体仍待逐项登记。 [配音脚本与来源](../audio/AUDIO-SOURCES.md#外研版初中英语八年级上册诊断录音)
