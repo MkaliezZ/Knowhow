@@ -60,13 +60,13 @@
 | 选择性必修第四册 · Unit 3 Sea Exploration | Learning About Language · Review useful structures | [第29页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/36.jpg) | 给词重组成句并区分不定式作宾语和宾补。邀请或鼓励他人参与的例子须分清说话者和受请去行动的人。 |
 | 选择性必修第一册 · Unit 3 Fascinating Parks | Learning About Language · Build up your vocabulary | [第28页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/35.jpg) | 同组词在公园语境里分别用作名词和动词，另要求按合成、派生来分析公园宣传材料中的词。 |
 
-三年级两册已有各单元、复习和附录的目录与代表性原页，四年级上册和下册分别有 80 处和 86 处可检索栏目，覆盖各单元、总复习和附录。两册合计关联 50 个不同知识点与 332 道唯一诊断题。五年级上册有 83 处可检索栏目，关联 34 个知识点及 153 道唯一诊断题。五年级下册有 81 处可检索栏目，覆盖六个单元的正文与拼读、总复习和附录，关联 33 个知识点及 188 道唯一诊断题。六年级上册已核到六个单元的 A、B、C 栏目、总复习和附录，共 72 处可检索位置，链接 35 个知识点及 158 道唯一诊断题。六年级下册已核新版单元与附录的起始页，逐课活动仍待正文。初高中其他活动、其他出版社和教材版本的对应关系继续核对。[小学逐册记录](../textbooks/english-primary-pep.md) · [四年级上册](../textbooks/english-primary-pep-grade4-upper.md) · [四年级下册](../textbooks/english-primary-pep-grade4-lower.md) · [五年级上册逐页对照](../textbooks/english-primary-pep-grade5-upper.md) · [五年级下册逐页对照](../textbooks/english-primary-pep-grade5-lower.md) · [六年级上册逐页对照](../textbooks/english-primary-pep-grade6-upper.md)
+三年级上、下册有 102 和 86 处可检索栏目，覆盖单元正文、总复习和附录。两册合计关联 53 个知识点与 401 道去重诊断题。35 个字母与拼读栏目可按各自题号作答。四年级上册和下册分别有 80 处和 86 处可检索栏目，覆盖各单元、总复习和附录。两册合计关联 50 个不同知识点与 332 道唯一诊断题。五年级上册有 83 处可检索栏目，关联 34 个知识点及 153 道唯一诊断题。五年级下册有 81 处可检索栏目，覆盖六个单元的正文与拼读、总复习和附录，关联 33 个知识点及 188 道唯一诊断题。六年级上册已核到六个单元的 A、B、C 栏目、总复习和附录，共 72 处可检索位置，链接 35 个知识点及 158 道唯一诊断题。六年级下册已核新版单元与附录的起始页，逐课活动仍待正文。初高中其他活动、其他出版社和教材版本的对应关系继续核对。[小学逐册记录](../textbooks/english-primary-pep.md) · [三年级上册](../textbooks/english-primary-pep-grade3-upper.md) · [三年级下册](../textbooks/english-primary-pep-grade3-lower.md) · [四年级上册](../textbooks/english-primary-pep-grade4-upper.md) · [四年级下册](../textbooks/english-primary-pep-grade4-lower.md) · [五年级上册逐页对照](../textbooks/english-primary-pep-grade5-upper.md) · [五年级下册逐页对照](../textbooks/english-primary-pep-grade5-lower.md) · [六年级上册逐页对照](../textbooks/english-primary-pep-grade6-upper.md)
 
 五段新录音检验三年级学生能否听懂并回应问候、赞扬，以及五年级学生能否从通知中听出活动时间与安排变化。另有两段初中录音检验学生能否听辨并纠正姓名拼写。九年级阅读另有两篇完整的多段英文材料，检验能否区分观察与推断、提出能验证说法的问题。课堂另存学生本人跟读、即时互动、独立初稿和修改稿，记录有无提示及下次能否迁移。英语词项索引有4,390项；个人实际词汇量、持续阅读量和视听时长仍须有日期的作品与记录。[录音台词和来源](../audio/AUDIO-SOURCES.md) · [九年级实作](../practice/english-junior-grade9.md) · [词项索引](english-vocabulary.json)
 
 ## 知识点直接关联
 
-全库 614 个英语知识点中，609 个至少有一道题直接登记在已核的 2025 版英语课标条款或案例上，占 99.19%。小学 285/287、初中 173/174、高中 151/153。上表 1,010 个单位直接关联 604 个知识点，其余直接登记来自词汇等附录。按字母序查词、按意群停顿、用第二条件句设想与现实有距离的结果，分别作为字典检索准备、朗读准备和九年级英语拓展。高中角色采访和记忆比较分别作为实际交流和小研究的准备。[直接登记](english.json) · [清单及准备题](english-inventory.json)
+全库 617 个英语知识点中，612 个至少有一道题直接登记在已核的 2025 版英语课标条款或案例上，占 99.19%。小学 288/290、初中 173/174、高中 151/153。上表 1,010 个单位直接关联 608 个知识点，其余直接登记来自词汇等附录。按字母序查词、按意群停顿、用第二条件句设想与现实有距离的结果，分别作为字典检索准备、朗读准备和九年级英语拓展。高中角色采访和记忆比较分别作为实际交流和小研究的准备。[直接登记](english.json) · [清单及准备题](english-inventory.json)
 
 ## 高中主题题的事实出处
 
@@ -206,3 +206,9 @@
 相对公开基线 `a038c6b`，新增 152 处教材定位、8 个知识点、77 道独立编写的诊断题、72 段录音及 25 条关系。13 条关系跨学科。9 项现行义教英语课标要求已补入题证。格式检查、68 项 Rust 测试、Clippy、课标和题量门槛均通过。[四年级上册](../textbooks/english-primary-pep-grade4-upper.md) · [四年级下册](../textbooks/english-primary-pep-grade4-lower.md)
 
 1,945 次真实 HTTP 请求符合预期。核对 166 个栏目在两册中的筛选与基础、迁移作答，以及 77 道新题的正误反馈、72 段录音的完整和区间读取、25 条关系的双向查询和上一版本 SQLite 会话恢复。朗读、协作、作品和表演留学生实际表现。[试听台词](../audio/AUDIO-SOURCES.md#人教版-pep-四年级上下册诊断录音)
+
+## 人教版 PEP 三年级上下册验收记录
+
+相对公开基线 `b3ad6be`，登记 185 条新增的教材定位，新增 3 个知识点、104 道原创诊断题、92 段原创录音和 13 条关系，其中 10 条跨学科。11 项现行义教英语课标要求获补题证。格式检查、69 项 Rust 测试、Clippy、课标和题量门槛均通过。[三年级上册](../textbooks/english-primary-pep-grade3-upper.md) · [三年级下册](../textbooks/english-primary-pep-grade3-lower.md)
+
+2,155 次真实 HTTP 请求符合预期。两册 188 个栏目均核对筛选与两类作答，35 个栏目检查了指定题号。另核对全部新增题的正误反馈、92 段录音、13 条关系的双向查询，以及旧版 SQLite 会话升级续答与新课堂范围跨重启续答。[试听台词](../audio/AUDIO-SOURCES.md#人教版-pep-三年级上下册诊断录音)

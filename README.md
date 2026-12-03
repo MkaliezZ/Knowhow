@@ -2,13 +2,15 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 8,664 个知识点和 33,363 道诊断题。14,494 条关系中有 2,586 条跨学科。6,625 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围见[课程覆盖进度](content/standards/STATUS.md)。
+当前收录 16 个学科的 8,667 个知识点和 33,467 道诊断题。14,507 条关系中有 2,596 条跨学科。6,625 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围见[课程覆盖进度](content/standards/STATUS.md)。
 
 义教英语的 58 项语法项目和 12 项语音项目均有基础题与迁移题，语音题可播放录音。核心素养的 12 个分项配有在线题和课堂活动，三个年段的综合表现通过合作任务、口头交流和作品取证。[英语课标对照](content/standards/english.md) · [核心素养课堂活动](content/practice/english-core-features.md) · [语音课堂活动](content/practice/english-pronunciation.md)
 
 义教英语附录 5 的 8 个教学案例均有练习与课堂活动。30 个课时或活动目标中，25 个有基础题与迁移题，电话留言、家务和河流访谈可播放原创录音。家庭相册、花灯制作、改稿和班级合作留有观察方法。[教学案例与课堂记录](content/practice/english-teaching-cases.md)
 
 高中英语附录 4 的 5 个案例已登记 35 项。27 项有基础题与迁移题，采访、实验和独立成稿等 8 项有准备练习及课堂观察。学生可按年级或单元练习人物报道、问卷与记忆、科学调查和灾害报道。[高中教学案例与课堂记录](content/practice/english-senior-teaching-cases.md)
+
+人教版 PEP 英语三年级上、下册分别有 102 和 86 处教材定位。选择指定的字母或拼读栏目可练该组内容，同一知识点的其他课程题目可从知识点入口练习。三上的六组字母均可听写，三下可沿用熟词核对元音与词首、词尾。[三年级上册逐页对照](content/textbooks/english-primary-pep-grade3-upper.md) · [三年级下册逐页对照](content/textbooks/english-primary-pep-grade3-lower.md)
 
 人教版 PEP 英语四年级上、下册分别有 80 和 86 处教材定位。十二个拼读页和四下语音附录可按栏目练习，涉及家务分工、学校规则、课表、购物和从农场到餐桌的活动也有对应题证。[四年级上册逐页对照](content/textbooks/english-primary-pep-grade4-upper.md) · [四年级下册逐页对照](content/textbooks/english-primary-pep-grade4-lower.md)
 
@@ -30,7 +32,7 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 ## 继续开发
 
-知识点、诊断题和关系在 [content/subjects](content/subjects)，课标条款与题号的对应关系在 [content/standards](content/standards)。[教材定位](content/textbooks)保留版本和页码，[课堂活动](content/practice)说明应收集什么作品或操作证据。基础题、迁移题和学生实际完成的作品应分别核验。
+知识点、诊断题和关系在 [content/subjects](content/subjects)，课标条款与题号的对应关系在 [content/standards](content/standards)。[教材定位](content/textbooks)保留版本和页码，[课堂活动](content/practice)说明应收集什么作品或操作证据。基础题、迁移题和学生实际完成的作品应分别核验。教材位置的 `diagnostic_questions` 可为指定栏目登记题号，至少包含同一知识点的一道基础题和一道迁移题。
 
 ```sh
 cargo fmt --check

@@ -1,10 +1,10 @@
 # 人教版小学英语（三年级起点）学生用书核对
 
-三年级两册按单元、复习和附录核页。四年级两册、五年级两册和六年级上册已逐页核对各单元正文、总复习及附录。每个可在线练习的定位关联一个已有基础题和迁移题的学习目标。题号在不同课中重复使用时按一个题号统计。[四年级上册逐页对照](english-primary-pep-grade4-upper.md) · [四年级下册逐页对照](english-primary-pep-grade4-lower.md) · [五年级上册逐页对照](english-primary-pep-grade5-upper.md) · [五年级下册逐页对照](english-primary-pep-grade5-lower.md) · [六年级上册逐页对照](english-primary-pep-grade6-upper.md)
+三至五年级的上下册和六年级上册已逐页核对各单元正文、总复习及附录。每个可在线练习的定位关联一个已有基础题和迁移题的学习目标。题号在不同课中重复使用时按一个题号统计。[三年级上册逐页对照](english-primary-pep-grade3-upper.md) · [三年级下册逐页对照](english-primary-pep-grade3-lower.md) · [四年级上册逐页对照](english-primary-pep-grade4-upper.md) · [四年级下册逐页对照](english-primary-pep-grade4-lower.md) · [五年级上册逐页对照](english-primary-pep-grade5-upper.md) · [五年级下册逐页对照](english-primary-pep-grade5-lower.md) · [六年级上册逐页对照](english-primary-pep-grade6-upper.md)
 
 三年级学生用书与出版社配套音频采用了部分不同的单元名称。原有音频检索名称继续可用。下表使用学生用书当册目录与印刷页。[三上音频目录](https://www.pep.com.cn/zslth/yyptzy/xypep/3s/) · [三下音频目录](https://www.pep.com.cn/zslth/yyptzy/xypep/3x/)
 
-## 本轮新增的教材原页
+## 先前补充的教材原页
 
 三年级上册补了听前确定目标的活动，五年级上册补了用已学表达完成新任务、按用途整理词语、用表情辅助口头表达和听辨家务习惯。共 6 处原页，对应 5 个知识点。学生的现场动作和独立作品须另留样本。
 
@@ -48,9 +48,11 @@
 | Appendix 5 Short plays | 69 |
 | Appendix 6 Pronunciation | 76 |
 
-## 上一批逐页核验记录
+## 各册教材定位与代表性原页
 
 ### 三年级上册
+
+六个单元、总复习及附录共有 102 处可检索栏目。六组字母的听写、大小写、词首音和词尾音可按所选范围练习。[三上逐页对照](english-primary-pep-grade3-upper.md)
 
 吴欣主编、人民教育出版社和课程教材研究所编著。国家平台列为按2022年版课标修订，本条目属2026年度。数字版版权页未列版次、印次。本册同一批次平台图片序号为印刷页加5。 [学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dd6173ba-579a-356e-900c-cb53e152229c&catalogType=tchMaterial&subCatalog=tchMaterial) · [目录页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dd6173ba-579a-356e-900c-cb53e152229c.t/zh-CN/1787124944504/transcode/image/5.jpg)
 
@@ -126,6 +128,8 @@
 | Unit 3 Our animal friends | B · Let's learn | [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dd6173ba-579a-356e-900c-cb53e152229c.t/zh-CN/1787124944504/transcode/image/37.jpg) | 印刷第32页，根据正在介绍的单个动物名称选择 a 或 an。 |
 
 ### 三年级下册
+
+六个单元、总复习及附录共有 86 处可检索栏目，拼读页有对应的录音题。音节重读、语调和开口交谈配有课堂观察方法。[三下逐页对照](english-primary-pep-grade3-lower.md)
 
 吴欣主编、人民教育出版社和课程教材研究所编著。国家平台列为按2022年版课标修订，本条目属2025年度。数字版版权页未列版次、印次。本册同一批次平台图片序号为印刷页加5。 [学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9eb54ff2-1c7b-4441-abff-c44b714a2302&catalogType=tchMaterial&subCatalog=tchMaterial) · [目录页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/5.jpg)
 

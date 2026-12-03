@@ -398,3 +398,109 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | [english-pep4-lower-time-for-or-time-to-transfer.wav](english-pep4-lower-time-for-or-time-to-transfer.wav) | We have lunch now. After lunch we need to pack our bags. |
 | [english-pep4-lower-time-point-and-length-basic.wav](english-pep4-lower-time-point-and-length-basic.wav) | Drawing starts at nine o’clock. It lasts for thirty minutes. |
 | [english-pep4-lower-time-point-and-length-transfer.wav](english-pep4-lower-time-point-and-length-transfer.wav) | Piano used to start at ten on Saturday. It will start at half past ten this week. / The lesson will still take thirty minutes. |
+
+## 人教版 PEP 三年级上下册诊断录音
+
+92 段录音采用 Knowhow 独立编写的台词，以 Piper 1.8.0 和本页所列公有领域 LJSpeech 声线离线生成。文件为单声道、22,050 Hz、16 位 PCM WAV。不同话轮和单词例子之间留有停顿，字母名可以按表中转写发音作核对。
+
+### 三年级上册录音
+
+| 录音 | 各轮台词或字母名 |
+| --- | --- |
+| [english-pep3-upper-age-or-number-basic.wav](english-pep3-upper-age-or-number-basic.wav) | How old are you, Ben? / I am five. |
+| [english-pep3-upper-age-or-number-transfer.wav](english-pep3-upper-age-or-number-transfer.wav) | Lea is eight today. We have six cups on the table. |
+| [english-pep3-upper-colour-do-two-actions-basic.wav](english-pep3-upper-colour-do-two-actions-basic.wav) | Blue first. Red next. |
+| [english-pep3-upper-colour-do-two-actions-transfer.wav](english-pep3-upper-colour-do-two-actions-transfer.wav) | Blue, then green. |
+| [english-pep3-upper-colour-trial-record-basic.wav](english-pep3-upper-colour-trial-record-basic.wav) | We mixed yellow paint and blue paint. We got green paint in this test. |
+| [english-pep3-upper-colour-trial-record-transfer.wav](english-pep3-upper-colour-trial-record-transfer.wav) | First we used red and blue. We got purple. Next we used yellow and blue. We got green. |
+| [english-pep3-upper-fruit-preferences-basic.wav](english-pep3-upper-fruit-preferences-basic.wav) | Lia: Yes, I like oranges. / Omar: No, I do not. I like apples. |
+| [english-pep3-upper-fruit-preferences-transfer.wav](english-pep3-upper-fruit-preferences-transfer.wav) | I thought Lin liked apples. / Lin: No, pears are my favourite. / Ada: I like grapes. |
+| [english-pep3-upper-guest-and-host-basic.wav](english-pep3-upper-guest-and-host-basic.wav) | Would you like some water? |
+| [english-pep3-upper-guest-and-host-transfer.wav](english-pep3-upper-guest-and-host-transfer.wav) | Can I borrow your pencil, please? / Yes, you can. Here it is. |
+| [english-pep3-upper-letters-unit-1-basic.wav](english-pep3-upper-letters-unit-1-basic.wav) | A. / See. |
+| [english-pep3-upper-letters-unit-1-transfer.wav](english-pep3-upper-letters-unit-1-transfer.wav) | Bee. / See. / Dee. / A. |
+| [english-pep3-upper-letters-unit-2-basic.wav](english-pep3-upper-letters-unit-2-basic.wav) | Ee. / Gee. |
+| [english-pep3-upper-letters-unit-2-transfer.wav](english-pep3-upper-letters-unit-2-transfer.wav) | F. / Gee. / Aitch. / Ee. |
+| [english-pep3-upper-letters-unit-3-basic.wav](english-pep3-upper-letters-unit-3-basic.wav) | Eye. / Kay. |
+| [english-pep3-upper-letters-unit-3-transfer.wav](english-pep3-upper-letters-unit-3-transfer.wav) | Jay. / Kay. / Ell. / Eye. |
+| [english-pep3-upper-letters-unit-4-basic.wav](english-pep3-upper-letters-unit-4-basic.wav) | Em. / Oh. |
+| [english-pep3-upper-letters-unit-4-transfer.wav](english-pep3-upper-letters-unit-4-transfer.wav) | En. / Oh. / Pee. / Em. |
+| [english-pep3-upper-letters-unit-5-basic.wav](english-pep3-upper-letters-unit-5-basic.wav) | Cue. / Ess. |
+| [english-pep3-upper-letters-unit-5-transfer.wav](english-pep3-upper-letters-unit-5-transfer.wav) | Are. / Ess. / Tee. / You. / Cue. |
+| [english-pep3-upper-letters-unit-6-basic.wav](english-pep3-upper-letters-unit-6-basic.wav) | Vee. / Ex. |
+| [english-pep3-upper-letters-unit-6-transfer.wav](english-pep3-upper-letters-unit-6-transfer.wav) | Double you. / Ex. / Why. / Zee. / Vee. |
+| [english-pep3-upper-names-in-dialogue-basic.wav](english-pep3-upper-names-in-dialogue-basic.wav) | Hello. I am Aya. What is your name? / Hi, I am Bo. Nice to meet you. |
+| [english-pep3-upper-names-in-dialogue-transfer.wav](english-pep3-upper-names-in-dialogue-transfer.wav) | I am Leo. Is your name Mina? / Hello, Leo. My name is Nina. Nina. |
+| [english-pep3-upper-onsets-unit-1-basic.wav](english-pep3-upper-onsets-unit-1-basic.wav) | Apple. / Bag. |
+| [english-pep3-upper-onsets-unit-1-transfer.wav](english-pep3-upper-onsets-unit-1-transfer.wav) | Cat. / Duck. |
+| [english-pep3-upper-onsets-unit-2-basic.wav](english-pep3-upper-onsets-unit-2-basic.wav) | Egg. / Fish. |
+| [english-pep3-upper-onsets-unit-2-transfer.wav](english-pep3-upper-onsets-unit-2-transfer.wav) | Go. / Hat. |
+| [english-pep3-upper-onsets-unit-3-basic.wav](english-pep3-upper-onsets-unit-3-basic.wav) | Ink. / Jam. |
+| [english-pep3-upper-onsets-unit-3-transfer.wav](english-pep3-upper-onsets-unit-3-transfer.wav) | Kite. / Lamp. |
+| [english-pep3-upper-onsets-unit-4-basic.wav](english-pep3-upper-onsets-unit-4-basic.wav) | Map. / Nest. |
+| [english-pep3-upper-onsets-unit-4-transfer.wav](english-pep3-upper-onsets-unit-4-transfer.wav) | Ox. / Pen. |
+| [english-pep3-upper-onsets-unit-5-basic.wav](english-pep3-upper-onsets-unit-5-basic.wav) | Queen. / Red. |
+| [english-pep3-upper-onsets-unit-5-transfer.wav](english-pep3-upper-onsets-unit-5-transfer.wav) | Sun. / Up. |
+| [english-pep3-upper-onsets-unit-6-basic.wav](english-pep3-upper-onsets-unit-6-basic.wav) | Van. / Wet. |
+| [english-pep3-upper-onsets-unit-6-transfer.wav](english-pep3-upper-onsets-unit-6-transfer.wav) | Yes. / Zoo. |
+| [english-pep3-upper-pet-owned-or-liked-basic.wav](english-pep3-upper-pet-owned-or-liked-basic.wav) | I have a cat. I like rabbits too. |
+| [english-pep3-upper-pet-owned-or-liked-transfer.wav](english-pep3-upper-pet-owned-or-liked-transfer.wav) | Noah: I have a fish. I like dogs, but I do not have one. / Ava: Thank you. I will put fish in the Have column. |
+| [english-pep3-upper-plant-need-or-give-basic.wav](english-pep3-upper-plant-need-or-give-basic.wav) | Our apple tree needs water. It gives us apples. |
+| [english-pep3-upper-plant-need-or-give-transfer.wav](english-pep3-upper-plant-need-or-give-transfer.wav) | This plant needs light. Its flowers give food to some insects. |
+| [english-pep3-upper-prepare-a-listening-target-basic.wav](english-pep3-upper-prepare-a-listening-target-basic.wav) | Listen for what Jo does to help a friend on the first day. |
+| [english-pep3-upper-prepare-a-listening-target-transfer.wav](english-pep3-upper-prepare-a-listening-target-transfer.wav) | We already know where they meet. This time, listen for which new friend asks for a pencil. |
+| [english-pep3-upper-show-a-friend-action-basic.wav](english-pep3-upper-show-a-friend-action-basic.wav) | Nei: You can use my crayons too. / Tom: I can listen to your story. |
+| [english-pep3-upper-show-a-friend-action-transfer.wav](english-pep3-upper-show-a-friend-action-transfer.wav) | Mila brought a book for us to share. / Two pages fell out. Rui helped me pick them up. |
+| [english-pep3-upper-small-market-price-basic.wav](english-pep3-upper-small-market-price-basic.wav) | One pear is three yuan. One apple is two yuan. |
+| [english-pep3-upper-small-market-price-transfer.wav](english-pep3-upper-small-market-price-transfer.wav) | No, two oranges are six yuan. Two apples are four yuan. |
+| [english-pep3-upper-two-animal-clues-basic.wav](english-pep3-upper-two-animal-clues-basic.wav) | It has long ears and a short tail. |
+| [english-pep3-upper-two-animal-clues-transfer.wav](english-pep3-upper-two-animal-clues-transfer.wav) | It has two wings. Watch it fly. |
+| [english-pep3-upper-which-colour-which-thing-basic.wav](english-pep3-upper-which-colour-which-thing-basic.wav) | The bag is green. The ruler is red. |
+| [english-pep3-upper-which-colour-which-thing-transfer.wav](english-pep3-upper-which-colour-which-thing-transfer.wav) | The big box is still blue. The small box is yellow now. |
+| [english-pep3-upper-which-person-in-family-basic.wav](english-pep3-upper-which-person-in-family-basic.wav) | I am Chen. This is Lin, my sister. Yi is my cousin. |
+| [english-pep3-upper-which-person-in-family-transfer.wav](english-pep3-upper-which-person-in-family-transfer.wav) | Mia: Look. My brother and I are drawing at the table. / Noa: My cousin Kai and I are reading. |
+| [english-pep3-upper-x-z-word-endings-basic.wav](english-pep3-upper-x-z-word-endings-basic.wav) | Box. / Buzz. |
+| [english-pep3-upper-x-z-word-endings-transfer.wav](english-pep3-upper-x-z-word-endings-transfer.wav) | Fox. / Six. / Fizz. |
+
+### 三年级下册录音
+
+| 录音 | 各轮台词或字母名 |
+| --- | --- |
+| [english-pep3-lower-a-e-basic.wav](english-pep3-lower-a-e-basic.wav) | Tap. / Tape. |
+| [english-pep3-lower-a-e-transfer.wav](english-pep3-lower-a-e-transfer.wav) | Mat. / Mate. |
+| [english-pep3-lower-borrowing-the-right-tool-basic.wav](english-pep3-lower-borrowing-the-right-tool-basic.wav) | Can I borrow your ruler, please? I want to draw a straight line. |
+| [english-pep3-lower-borrowing-the-right-tool-transfer.wav](english-pep3-lower-borrowing-the-right-tool-transfer.wav) | May I borrow your eraser? Oh, here is mine. May I use your pencil instead? |
+| [english-pep3-lower-c-and-g-basic.wav](english-pep3-lower-c-and-g-basic.wav) | Cap. / Face. |
+| [english-pep3-lower-c-and-g-transfer.wav](english-pep3-lower-c-and-g-transfer.wav) | Goat. / Page. |
+| [english-pep3-lower-each-or-for-three-basic.wav](english-pep3-lower-each-or-for-three-basic.wav) | One bag is four yuan. Three bags are ten yuan. |
+| [english-pep3-lower-each-or-for-three-transfer.wav](english-pep3-lower-each-or-for-three-transfer.wav) | One folder is three yuan. You can get three folders for eight yuan. / I wanted one before, but I will take three for our group. |
+| [english-pep3-lower-feelings-and-shown-action-basic.wav](english-pep3-lower-feelings-and-shown-action-basic.wav) | I like playing with Lin. I made a card for her today, said Lina. |
+| [english-pep3-lower-feelings-and-shown-action-transfer.wav](english-pep3-lower-feelings-and-shown-action-transfer.wav) | My brother is away with Dad. I miss him. We usually draw pictures together. |
+| [english-pep3-lower-find-the-toy-after-a-change-basic.wav](english-pep3-lower-find-the-toy-after-a-change-basic.wav) | I looked under the shelf. Here it is, in the yellow box. |
+| [english-pep3-lower-find-the-toy-after-a-change-transfer.wav](english-pep3-lower-find-the-toy-after-a-change-transfer.wav) | The toy train was under the chair. / I tidied the floor and put it on the low shelf. |
+| [english-pep3-lower-hear-eleven-to-twenty-basic.wav](english-pep3-lower-hear-eleven-to-twenty-basic.wav) | We have fifteen pencils and thirteen cards. |
+| [english-pep3-lower-hear-eleven-to-twenty-transfer.wav](english-pep3-lower-hear-eleven-to-twenty-transfer.wav) | There are twelve boxes and sixteen cards. / Please correct the cards. There are eighteen cards and still twelve boxes. |
+| [english-pep3-lower-hear-the-tool-and-action-basic.wav](english-pep3-lower-hear-the-tool-and-action-basic.wav) | Use a ruler to draw a straight line. |
+| [english-pep3-lower-hear-the-tool-and-action-transfer.wav](english-pep3-lower-hear-the-tool-and-action-transfer.wav) | First put the pencils in the case. Then put the books on the shelf. |
+| [english-pep3-lower-i-e-basic.wav](english-pep3-lower-i-e-basic.wav) | Kit. / Kite. |
+| [english-pep3-lower-i-e-transfer.wav](english-pep3-lower-i-e-transfer.wav) | Pin. / Pine. |
+| [english-pep3-lower-l-first-and-last-basic.wav](english-pep3-lower-l-first-and-last-basic.wav) | Leaf. / Bell. |
+| [english-pep3-lower-l-first-and-last-transfer.wav](english-pep3-lower-l-first-and-last-transfer.wav) | Lake. / Hill. |
+| [english-pep3-lower-name-and-where-from-basic.wav](english-pep3-lower-name-and-where-from-basic.wav) | Rui: I am from China. / Ava: I am from Canada. |
+| [english-pep3-lower-name-and-where-from-transfer.wav](english-pep3-lower-name-and-where-from-transfer.wav) | Is Mila from the UK? / Mila: No. I am from Canada. My friend Ed is from the UK. |
+| [english-pep3-lower-o-e-basic.wav](english-pep3-lower-o-e-basic.wav) | Hop. / Hope. |
+| [english-pep3-lower-o-e-transfer.wav](english-pep3-lower-o-e-transfer.wav) | Rod. / Rode. |
+| [english-pep3-lower-open-e-basic.wav](english-pep3-lower-open-e-basic.wav) | He. / We. |
+| [english-pep3-lower-open-e-transfer.wav](english-pep3-lower-open-e-transfer.wav) | Me. / Red. / She. |
+| [english-pep3-lower-order-what-they-accept-basic.wav](english-pep3-lower-order-what-they-accept-basic.wav) | Would you like some bread and milk? / Bread and water, please. |
+| [english-pep3-lower-order-what-they-accept-transfer.wav](english-pep3-lower-order-what-they-accept-transfer.wav) | Jade wants rice and water. / Bo wants rice and milk. Oh, Bo would like noodles instead of rice. The milk stays. |
+| [english-pep3-lower-polite-reply-to-help-basic.wav](english-pep3-lower-polite-reply-to-help-basic.wav) | Thanks for picking up my picture book. |
+| [english-pep3-lower-polite-reply-to-help-transfer.wav](english-pep3-lower-polite-reply-to-help-transfer.wav) | I have these two boxes in my hands. I cannot hold the door. |
+| [english-pep3-lower-reuse-choice-basic.wav](english-pep3-lower-reuse-choice-basic.wav) | I will keep the toy boat. Give the clean bag to Eva. We can use the old box for pencils. |
+| [english-pep3-lower-reuse-choice-transfer.wav](english-pep3-lower-reuse-choice-transfer.wav) | The puzzles still go to the club. / Change the plan for the small box. Use it to hold buttons. |
+| [english-pep3-lower-senses-what-was-evidence-basic.wav](english-pep3-lower-senses-what-was-evidence-basic.wav) | I can hear a ringing sound. I can see something yellow. |
+| [english-pep3-lower-senses-what-was-evidence-transfer.wav](english-pep3-lower-senses-what-was-evidence-transfer.wav) | I could smell mint. When I touched the surface, it felt rough. |
+| [english-pep3-lower-u-e-basic.wav](english-pep3-lower-u-e-basic.wav) | Cub. / Cube. |
+| [english-pep3-lower-u-e-transfer.wav](english-pep3-lower-u-e-transfer.wav) | Cut. / Cute. |
+| [english-pep3-lower-y-in-two-positions-basic.wav](english-pep3-lower-y-in-two-positions-basic.wav) | Yes. / My. |
+| [english-pep3-lower-y-in-two-positions-transfer.wav](english-pep3-lower-y-in-two-positions-transfer.wav) | Yellow. / Fly. |

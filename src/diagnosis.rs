@@ -1,5 +1,5 @@
 use crate::catalog::{
-    AnswerKey, Catalog, Figure, Link, MAX_TYPED_ANSWER_CHARS, Question, normalize_answer,
+    AnswerKey, Catalog, Figure, Filter, Link, MAX_TYPED_ANSWER_CHARS, Question, normalize_answer,
     normalize_short_text,
 };
 use anyhow::{Context, Result, ensure};
@@ -44,6 +44,8 @@ pub struct Session {
     budget: usize,
     #[serde(default)]
     question_seed: Option<u64>,
+    #[serde(default, skip_serializing_if = "BTreeMap::is_empty")]
+    chapter_questions: BTreeMap<String, BTreeSet<String>>,
     #[serde(default)]
     presented_question: Option<String>,
     // Sessions saved before revisions were tracked displayed revision zero.
@@ -120,6 +122,48 @@ impl Session {
         budget: usize,
         question_seed: Option<u64>,
     ) -> Result<Self> {
+        Self::start_with_questions(graph, focus, budget, question_seed, BTreeMap::new())
+    }
+
+    pub(crate) fn start_in_scope(
+        graph: &Catalog,
+        scope: &Filter,
+        budget: usize,
+        question_seed: Option<u64>,
+    ) -> Result<Self> {
+        let topics = graph.search(scope);
+        let focus = topics.iter().map(|node| node.id.clone()).collect();
+        let mut chapter_questions = BTreeMap::new();
+        if let Some(chapter) = scope
+            .unit
+            .as_deref()
+            .filter(|_| scope.edition.is_some() || scope.volume.is_some())
+        {
+            for topic in topics {
+                let ids: BTreeSet<_> = topic
+                    .editions
+                    .iter()
+                    .filter(|edition| {
+                        edition.chapter.as_deref() == Some(chapter)
+                            && scope.matches_edition(topic, edition)
+                    })
+                    .flat_map(|edition| edition.diagnostic_questions.iter().cloned())
+                    .collect();
+                if !ids.is_empty() {
+                    chapter_questions.insert(topic.id.clone(), ids);
+                }
+            }
+        }
+        Self::start_with_questions(graph, focus, budget, question_seed, chapter_questions)
+    }
+
+    fn start_with_questions(
+        graph: &Catalog,
+        focus: Vec<String>,
+        budget: usize,
+        question_seed: Option<u64>,
+        chapter_questions: BTreeMap<String, BTreeSet<String>>,
+    ) -> Result<Self> {
         ensure!(
             !focus.is_empty() && focus.iter().all(|id| graph.topics.contains_key(id)),
             "请选择有效的诊断范围"
@@ -152,6 +196,7 @@ impl Session {
             answers: BTreeMap::new(),
             budget,
             question_seed,
+            chapter_questions,
             presented_question: None,
             presented_revision: 0,
         };
@@ -161,10 +206,12 @@ impl Session {
 
     fn question_id<'a>(&self, graph: &'a Catalog, topic: &str) -> Option<&'a str> {
         let prefer_transfer = self.evidence.contains_key(topic);
+        let chapter = self.chapter_questions.get(topic);
         graph
             .questions_for(topic)
             .iter()
             .filter(|id| !self.answers.contains_key(*id) && !graph.questions[*id].preview)
+            .filter(|id| chapter.is_none_or(|questions| questions.contains(*id)))
             .min_by_key(|id| {
                 let rank = self.question_seed.map_or(0, |seed| {
                     let mut hasher = DefaultHasher::new();
@@ -454,6 +501,58 @@ mod tests {
                 },
             )
             .unwrap()
+    }
+
+    #[test]
+    fn selected_letter_and_phonics_chapters_keep_their_own_questions_across_resume() {
+        let graph = Catalog::embedded().unwrap();
+        let shared_topic = "english.match-spoken-letter-names-to-written-symbols";
+        for (volume, chapter, topic, expected) in [
+            (
+                "三年级上册",
+                "Unit 1 · A · Letters and sounds · 字母名",
+                shared_topic,
+                "pep3-upper-letters-unit-1",
+            ),
+            (
+                "三年级上册",
+                "Unit 6 · A · Letters and sounds · 字母名",
+                shared_topic,
+                "pep3-upper-letters-unit-6",
+            ),
+            (
+                "三年级下册",
+                "Unit 3 · A · Let's spell",
+                "english.silent-e-vowel-pattern",
+                "pep3-lower-i-e",
+            ),
+        ] {
+            let scope = Filter {
+                subject: Some("英语".into()),
+                grade: Some(3),
+                edition: Some("人教版 PEP（三年级起点·新教材）".into()),
+                volume: Some(volume.into()),
+                unit: Some(chapter.into()),
+                ..Filter::default()
+            };
+            for seed in [1, 20, 79] {
+                let mut session = Session::start_in_scope(&graph, &scope, 2, Some(seed)).unwrap();
+                assert_eq!(session.focus, [topic]);
+                let basic = session.next(&graph).unwrap();
+                assert!(basic.id.ends_with(&format!("{expected}-basic")));
+                let AnswerKey::Choice { options, correct } = &basic.key else {
+                    panic!("试听题应提供选项");
+                };
+                assert!(submit(&mut session, &graph, &options[*correct], false).correct);
+                let saved = serde_json::to_string(&session).unwrap();
+                let resumed: Session = serde_json::from_str(&saved).unwrap();
+                let transfer = resumed.next(&graph).unwrap();
+                assert!(transfer.id.ends_with(&format!("{expected}-transfer")));
+                assert_eq!(resumed.chapter_questions, session.chapter_questions);
+            }
+        }
+        let topic_only = Session::start(&graph, vec![shared_topic.into()], 2, None).unwrap();
+        assert!(topic_only.chapter_questions.is_empty());
     }
 
     #[test]

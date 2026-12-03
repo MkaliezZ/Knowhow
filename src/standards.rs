@@ -894,11 +894,11 @@ mod tests {
             if question.transfer {
                 continue;
             }
-            let AnswerKey::Text { accepted, .. } = &question.key else {
-                panic!("letter-name practice requires a recorded sequence");
-            };
-            heard.extend(accepted[0].chars().filter(char::is_ascii_uppercase));
-            assert!(clips.insert(question.audio.as_deref().unwrap()));
+            let audio = question.audio.as_deref().expect("letter names need audio");
+            assert!(clips.insert(audio));
+            if let AnswerKey::Text { accepted, .. } = &question.key {
+                heard.extend(accepted[0].chars().filter(char::is_ascii_uppercase));
+            }
         }
         heard.sort_unstable();
         assert_eq!(heard, ('A'..='Z').collect::<Vec<_>>());

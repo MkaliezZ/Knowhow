@@ -10,7 +10,15 @@
         "english.offer-help-specific-action-needs.pep4-upper-specific-help-basic",
         "english.offer-help-specific-action-needs.pep4-upper-specific-help-transfer",
         "english.hear-an-english-table-request-and-pass-the-right-utensil.pep4-lower-table-item-request-basic",
-        "english.hear-an-english-table-request-and-pass-the-right-utensil.pep4-lower-table-item-request-transfer"
+        "english.hear-an-english-table-request-and-pass-the-right-utensil.pep4-lower-table-item-request-transfer",
+        "english.guest-host-offer-thank-boundary.pep3-upper-guest-and-host-basic",
+        "english.guest-host-offer-thank-boundary.pep3-upper-guest-and-host-transfer",
+        "english.thank-apology-response.pep3-lower-polite-reply-to-help-basic",
+        "english.thank-apology-response.pep3-lower-polite-reply-to-help-transfer",
+        "english.borrow-learning-item-and-respond.pep3-lower-borrowing-the-right-tool-basic",
+        "english.borrow-learning-item-and-respond.pep3-lower-borrowing-the-right-tool-transfer",
+        "english.food-offer-polite-choice.pep3-lower-order-what-they-accept-basic",
+        "english.food-offer-polite-choice.pep3-lower-order-what-they-accept-transfer"
       ],
       "printed_pages": [
         23
@@ -19,9 +27,11 @@
       "topics": [
         "english.borrow-learning-item-and-respond",
         "english.food-offer-polite-choice",
+        "english.guest-host-offer-thank-boundary",
         "english.hear-an-english-table-request-and-pass-the-right-utensil",
         "english.invite-partner-join-action",
-        "english.offer-help-specific-action-needs"
+        "english.offer-help-specific-action-needs",
+        "english.thank-apology-response"
       ]
     },
     {
@@ -58,7 +68,11 @@
         "english.class-rule-command-and-prohibition.pep4-lower-rule-action-or-ban-basic",
         "english.class-rule-command-and-prohibition.pep4-lower-rule-action-or-ban-transfer",
         "english.family-before-after-routine-sequence.pep4-lower-family-step-order-basic",
-        "english.family-before-after-routine-sequence.pep4-lower-family-step-order-transfer"
+        "english.family-before-after-routine-sequence.pep4-lower-family-step-order-transfer",
+        "english.follow-an-english-colour-cue-and-its-action.pep3-upper-colour-do-two-actions-basic",
+        "english.follow-an-english-colour-cue-and-its-action.pep3-upper-colour-do-two-actions-transfer",
+        "english.read-learning-tool-instruction.pep3-lower-hear-the-tool-and-action-basic",
+        "english.read-learning-tool-instruction.pep3-lower-hear-the-tool-and-action-transfer"
       ],
       "reference": "https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=28",
       "printed_pages": [
@@ -68,6 +82,7 @@
         "english.class-rule-command-and-prohibition",
         "english.family-before-after-routine-sequence",
         "english.follow-a-body-part-and-action-in-an-english-direction",
+        "english.follow-an-english-colour-cue-and-its-action",
         "english.follow-an-english-plan-to-keep-give-or-reuse-items",
         "english.plant-care-read-and-do-sequence",
         "english.read-learning-tool-instruction"
@@ -142,7 +157,35 @@
         "english.adjective-links-property-to-the-right-noun.pep4-lower-farm-feature-match-transfer",
         "english.clothing-layers-match-weather-and-action-lexicon.pep4-lower-revision-clothes-for-plan-basic",
         "english.clothing-layers-match-weather-and-action-lexicon.pep4-lower-revision-clothes-for-plan-transfer",
-        "english.time-for-noun-time-to-action.pep4-lower-pack-time-short-answer"
+        "english.time-for-noun-time-to-action.pep4-lower-pack-time-short-answer",
+        "english.tell-sharing-helping-and-listening-apart.pep3-upper-show-a-friend-action-basic",
+        "english.tell-sharing-helping-and-listening-apart.pep3-upper-show-a-friend-action-transfer",
+        "english.distinguish-having-a-pet-or-object-from-liking-it.pep3-upper-pet-owned-or-liked-basic",
+        "english.distinguish-having-a-pet-or-object-from-liking-it.pep3-upper-pet-owned-or-liked-transfer",
+        "english.animal-guess-use-two-clues.pep3-upper-two-animal-clues-basic",
+        "english.animal-guess-use-two-clues.pep3-upper-two-animal-clues-transfer",
+        "english.likes-preference-turn-and-record.pep3-upper-fruit-preferences-basic",
+        "english.likes-preference-turn-and-record.pep3-upper-fruit-preferences-transfer",
+        "english.distinguish-what-plants-need-and-give.pep3-upper-plant-need-or-give-basic",
+        "english.distinguish-what-plants-need-and-give.pep3-upper-plant-need-or-give-transfer",
+        "english.colour-noun-label-correct-object.pep3-upper-which-colour-which-thing-basic",
+        "english.colour-noun-label-correct-object.pep3-upper-which-colour-which-thing-transfer",
+        "english.age-question-versus-count-question.pep3-upper-age-or-number-basic",
+        "english.age-question-versus-count-question.pep3-upper-age-or-number-transfer",
+        "english.price-versus-count-read-shop-card.pep3-upper-small-market-price-basic",
+        "english.price-versus-count-read-shop-card.pep3-upper-small-market-price-transfer",
+        "english.origin-question-and-speaker.pep3-lower-name-and-where-from-basic",
+        "english.origin-question-and-speaker.pep3-lower-name-and-where-from-transfer",
+        "english.match-senses-to-evidence-in-a-simple-english-report.pep3-lower-senses-what-was-evidence-basic",
+        "english.match-senses-to-evidence-in-a-simple-english-report.pep3-lower-senses-what-was-evidence-transfer",
+        "english.toy-story-track-object-and-action.pep3-lower-find-the-toy-after-a-change-basic",
+        "english.toy-story-track-object-and-action.pep3-lower-find-the-toy-after-a-change-transfer",
+        "english.follow-an-english-plan-to-keep-give-or-reuse-items.pep3-lower-reuse-choice-basic",
+        "english.follow-an-english-plan-to-keep-give-or-reuse-items.pep3-lower-reuse-choice-transfer",
+        "english.read-and-check-counts-eleven-to-twenty.pep3-lower-hear-eleven-to-twenty-basic",
+        "english.read-and-check-counts-eleven-to-twenty.pep3-lower-hear-eleven-to-twenty-transfer",
+        "english.distinguish-an-english-group-price-from-the-price-for-one.pep3-lower-each-or-for-three-basic",
+        "english.distinguish-an-english-group-price-from-the-price-for-one.pep3-lower-each-or-for-three-transfer"
       ],
       "reference": "https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=28",
       "printed_pages": [
@@ -151,28 +194,37 @@
       "topics": [
         "english.adjective-links-property-to-the-right-noun",
         "english.age-question-versus-count-question",
+        "english.animal-guess-use-two-clues",
         "english.clock-time-with-schedule-use",
         "english.clothing-layers-match-weather-and-action-lexicon",
+        "english.colour-noun-label-correct-object",
+        "english.distinguish-an-english-group-price-from-the-price-for-one",
+        "english.distinguish-having-a-pet-or-object-from-liking-it",
         "english.distinguish-what-plants-need-and-give",
         "english.facility-choose-by-service-and-opening",
         "english.family-shared-actions-from-two-sentences",
         "english.farm-match-source-and-product",
+        "english.follow-an-english-plan-to-keep-give-or-reuse-items",
         "english.follow-food-route-from-source-to-table",
         "english.friend-profile-both-only-compare",
         "english.give-simple-preference-reason-with-because",
         "english.group-animals-by-a-stated-feature-word",
+        "english.likes-preference-turn-and-record",
         "english.match-senses-to-evidence-in-a-simple-english-report",
         "english.meal-portion-choose-enough-without-waste",
         "english.menu-meal-label-and-choice",
         "english.offer-read-what-to-buy-and-what-comes-free",
+        "english.origin-question-and-speaker",
         "english.possessive-before-noun",
         "english.postcard-reply-switch-addressee-signature-and-delivery-address",
         "english.price-versus-count-read-shop-card",
+        "english.read-and-check-counts-eleven-to-twenty",
         "english.read-input-and-result-in-an-english-colour-trial",
         "english.report-choices-with-the-right-group-and-count",
         "english.rule-applies-place-time-check",
         "english.shopping-find-size-colour-stock",
         "english.tell-a-habit-from-an-action-happening-now",
+        "english.tell-sharing-helping-and-listening-apart",
         "english.time-for-noun-time-to-action",
         "english.toy-exchange-choose-request-fit-condition",
         "english.toy-story-track-object-and-action",
@@ -203,7 +255,9 @@
       "questions": [
         "english.feelings-speaker-text-clue.q1",
         "english.feelings-speaker-text-clue.q3",
-        "english.feelings-speaker-text-clue.q4"
+        "english.feelings-speaker-text-clue.q4",
+        "english.feelings-speaker-text-clue.pep3-lower-feelings-and-shown-action-basic",
+        "english.feelings-speaker-text-clue.pep3-lower-feelings-and-shown-action-transfer"
       ],
       "printed_pages": [
         25
@@ -333,7 +387,31 @@
         "english.match-spoken-letter-names-to-written-symbols.listen-to-pqrst",
         "english.match-spoken-letter-names-to-written-symbols.listen-to-uvwxyz",
         "english.match-spoken-letter-names-to-written-symbols.correct-only-the-middle-in-a-label",
-        "english.match-spoken-letter-names-to-written-symbols.locate-one-changed-letter-near-the-end"
+        "english.match-spoken-letter-names-to-written-symbols.locate-one-changed-letter-near-the-end",
+        "english.match-spoken-letter-names-to-written-symbols.pep3-upper-letters-unit-1-basic",
+        "english.match-spoken-letter-names-to-written-symbols.pep3-upper-letters-unit-1-transfer",
+        "english.alphabet-match-upper-and-lower.pep3-upper-cases-unit-1-basic",
+        "english.alphabet-match-upper-and-lower.pep3-upper-cases-unit-1-transfer",
+        "english.match-spoken-letter-names-to-written-symbols.pep3-upper-letters-unit-2-basic",
+        "english.match-spoken-letter-names-to-written-symbols.pep3-upper-letters-unit-2-transfer",
+        "english.alphabet-match-upper-and-lower.pep3-upper-cases-unit-2-basic",
+        "english.alphabet-match-upper-and-lower.pep3-upper-cases-unit-2-transfer",
+        "english.match-spoken-letter-names-to-written-symbols.pep3-upper-letters-unit-3-basic",
+        "english.match-spoken-letter-names-to-written-symbols.pep3-upper-letters-unit-3-transfer",
+        "english.alphabet-match-upper-and-lower.pep3-upper-cases-unit-3-basic",
+        "english.alphabet-match-upper-and-lower.pep3-upper-cases-unit-3-transfer",
+        "english.match-spoken-letter-names-to-written-symbols.pep3-upper-letters-unit-4-basic",
+        "english.match-spoken-letter-names-to-written-symbols.pep3-upper-letters-unit-4-transfer",
+        "english.alphabet-match-upper-and-lower.pep3-upper-cases-unit-4-basic",
+        "english.alphabet-match-upper-and-lower.pep3-upper-cases-unit-4-transfer",
+        "english.match-spoken-letter-names-to-written-symbols.pep3-upper-letters-unit-5-basic",
+        "english.match-spoken-letter-names-to-written-symbols.pep3-upper-letters-unit-5-transfer",
+        "english.alphabet-match-upper-and-lower.pep3-upper-cases-unit-5-basic",
+        "english.alphabet-match-upper-and-lower.pep3-upper-cases-unit-5-transfer",
+        "english.match-spoken-letter-names-to-written-symbols.pep3-upper-letters-unit-6-basic",
+        "english.match-spoken-letter-names-to-written-symbols.pep3-upper-letters-unit-6-transfer",
+        "english.alphabet-match-upper-and-lower.pep3-upper-cases-unit-6-basic",
+        "english.alphabet-match-upper-and-lower.pep3-upper-cases-unit-6-transfer"
       ],
       "printed_pages": [
         19
@@ -352,7 +430,23 @@
         "english.first-sound-letter-not-letter-name.q3",
         "english.last-sound-final-consonant-match.q4",
         "english.first-sound-letter-not-letter-name.hear-one-shared-initial-sound",
-        "english.first-sound-letter-not-letter-name.use-a-heard-start-to-choose-a-word-card"
+        "english.first-sound-letter-not-letter-name.use-a-heard-start-to-choose-a-word-card",
+        "english.first-sound-letter-not-letter-name.pep3-upper-onsets-unit-1-basic",
+        "english.first-sound-letter-not-letter-name.pep3-upper-onsets-unit-1-transfer",
+        "english.first-sound-letter-not-letter-name.pep3-upper-onsets-unit-2-basic",
+        "english.first-sound-letter-not-letter-name.pep3-upper-onsets-unit-2-transfer",
+        "english.first-sound-letter-not-letter-name.pep3-upper-onsets-unit-3-basic",
+        "english.first-sound-letter-not-letter-name.pep3-upper-onsets-unit-3-transfer",
+        "english.first-sound-letter-not-letter-name.pep3-upper-onsets-unit-4-basic",
+        "english.first-sound-letter-not-letter-name.pep3-upper-onsets-unit-4-transfer",
+        "english.first-sound-letter-not-letter-name.pep3-upper-onsets-unit-5-basic",
+        "english.first-sound-letter-not-letter-name.pep3-upper-onsets-unit-5-transfer",
+        "english.first-sound-letter-not-letter-name.pep3-upper-onsets-unit-6-basic",
+        "english.first-sound-letter-not-letter-name.pep3-upper-onsets-unit-6-transfer",
+        "english.last-sound-final-consonant-match.pep3-upper-x-z-word-endings-basic",
+        "english.last-sound-final-consonant-match.pep3-upper-x-z-word-endings-transfer",
+        "english.last-sound-final-consonant-match.pep3-lower-l-first-and-last-basic",
+        "english.last-sound-final-consonant-match.pep3-lower-l-first-and-last-transfer"
       ],
       "printed_pages": [
         19
@@ -397,7 +491,21 @@
         "english.read-air-words-by-keeping-their-shared-vowel-and-final-sound.pep4-lower-air-listening-basic",
         "english.read-air-words-by-keeping-their-shared-vowel-and-final-sound.pep4-lower-air-listening-transfer",
         "english.sort-ear-words-by-near-and-bear-pronunciations.pep4-lower-ear-listening-basic",
-        "english.sort-ear-words-by-near-and-bear-pronunciations.pep4-lower-ear-listening-transfer"
+        "english.sort-ear-words-by-near-and-bear-pronunciations.pep4-lower-ear-listening-transfer",
+        "english.silent-e-vowel-pattern.pep3-lower-a-e-basic",
+        "english.silent-e-vowel-pattern.pep3-lower-a-e-transfer",
+        "english.silent-e-vowel-pattern.pep3-lower-i-e-basic",
+        "english.silent-e-vowel-pattern.pep3-lower-i-e-transfer",
+        "english.silent-e-vowel-pattern.pep3-lower-o-e-basic",
+        "english.silent-e-vowel-pattern.pep3-lower-o-e-transfer",
+        "english.silent-e-vowel-pattern.pep3-lower-u-e-basic",
+        "english.silent-e-vowel-pattern.pep3-lower-u-e-transfer",
+        "english.open-final-e-in-common-one-syllable-words.pep3-lower-open-e-basic",
+        "english.open-final-e-in-common-one-syllable-words.pep3-lower-open-e-transfer",
+        "english.compare-c-and-g-in-familiar-words-and-ce-ge-endings.pep3-lower-c-and-g-basic",
+        "english.compare-c-and-g-in-familiar-words-and-ce-ge-endings.pep3-lower-c-and-g-transfer",
+        "english.compare-y-as-a-consonant-and-a-vowel-in-common-words.pep3-lower-y-in-two-positions-basic",
+        "english.compare-y-as-a-consonant-and-a-vowel-in-common-words.pep3-lower-y-in-two-positions-transfer"
       ],
       "reference": "https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=22",
       "printed_pages": [
@@ -406,6 +514,7 @@
       "topics": [
         "english.ar-or-use-common-word-anchors",
         "english.compare-c-and-g-in-familiar-words-and-ce-ge-endings",
+        "english.compare-y-as-a-consonant-and-a-vowel-in-common-words",
         "english.contrast-the-start-of-when-and-who-in-familiar-words",
         "english.digraph-sh-ch-th",
         "english.hear-a-light-final-er-in-familiar-words",
@@ -989,7 +1098,9 @@
         "english.community-request-describe-item-and-place.q2",
         "english.community-request-describe-item-and-place.q4",
         "english.name-and-pronoun-follow-friend-dialogue.pep4-upper-who-is-the-friend-basic",
-        "english.name-and-pronoun-follow-friend-dialogue.pep4-upper-who-is-the-friend-transfer"
+        "english.name-and-pronoun-follow-friend-dialogue.pep4-upper-who-is-the-friend-transfer",
+        "english.name-introduction-turn-taking.pep3-upper-names-in-dialogue-basic",
+        "english.name-introduction-turn-taking.pep3-upper-names-in-dialogue-transfer"
       ],
       "reference": "https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=21",
       "printed_pages": [
@@ -999,6 +1110,7 @@
         "english.community-request-describe-item-and-place",
         "english.distinguish-dialogue-story-and-notice-purpose",
         "english.name-and-pronoun-follow-friend-dialogue",
+        "english.name-introduction-turn-taking",
         "english.offer-help-specific-action-needs"
       ]
     },
@@ -1035,7 +1147,9 @@
         "english.farm-match-source-and-product.pep4-lower-farm-animal-products-basic",
         "english.farm-match-source-and-product.pep4-lower-farm-animal-products-transfer",
         "english.match-an-english-farm-method-to-its-specific-purpose.pep4-lower-tools-and-farm-purpose-basic",
-        "english.match-an-english-farm-method-to-its-specific-purpose.pep4-lower-tools-and-farm-purpose-transfer"
+        "english.match-an-english-farm-method-to-its-specific-purpose.pep4-lower-tools-and-farm-purpose-transfer",
+        "english.family-member-reference.pep3-upper-which-person-in-family-basic",
+        "english.family-member-reference.pep3-upper-which-person-in-family-transfer"
       ],
       "reference": "https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=21",
       "printed_pages": [
@@ -1044,6 +1158,7 @@
       "topics": [
         "english.community-job-match-action-service",
         "english.facility-choose-by-service-and-opening",
+        "english.family-member-reference",
         "english.farm-match-source-and-product",
         "english.friend-profile-both-only-compare",
         "english.match-an-english-farm-method-to-its-specific-purpose",
@@ -1079,7 +1194,9 @@
         "english.shopping-check-order-to-receipt-lines.q4",
         "english.farm-observation-chart-keep-conditions.q1",
         "english.shopping-check-order-to-receipt-lines.pep4-lower-buying-two-items-basic",
-        "english.shopping-check-order-to-receipt-lines.pep4-lower-buying-two-items-transfer"
+        "english.shopping-check-order-to-receipt-lines.pep4-lower-buying-two-items-transfer",
+        "english.read-input-and-result-in-an-english-colour-trial.pep3-upper-colour-trial-record-basic",
+        "english.read-input-and-result-in-an-english-colour-trial.pep3-upper-colour-trial-record-transfer"
       ],
       "printed_pages": [
         18
@@ -1087,6 +1204,7 @@
       "reference": "https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=21",
       "topics": [
         "english.farm-observation-chart-keep-conditions",
+        "english.read-input-and-result-in-an-english-colour-trial",
         "english.shopping-check-order-to-receipt-lines"
       ]
     },
@@ -8010,7 +8128,9 @@
       "outcome": "听前找出本次任务要留意的信息，并在分心后把注意力带回目标。",
       "questions": [
         "english.set-a-listening-target-before-a-short-english-task.listen-01",
-        "english.set-a-listening-target-before-a-short-english-task.listen-02"
+        "english.set-a-listening-target-before-a-short-english-task.listen-02",
+        "english.set-a-listening-target-before-a-short-english-task.pep3-upper-prepare-a-listening-target-basic",
+        "english.set-a-listening-target-before-a-short-english-task.pep3-upper-prepare-a-listening-target-transfer"
       ],
       "reference": "https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=34",
       "printed_pages": [

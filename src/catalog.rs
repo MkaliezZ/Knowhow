@@ -65,6 +65,8 @@ pub struct Edition {
     pub reference: Option<String>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub reader: Option<String>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub diagnostic_questions: Vec<String>,
 }
 
 impl Edition {
@@ -276,22 +278,26 @@ impl Filter {
         })
     }
 
+    pub(crate) fn matches_edition(&self, topic: &Topic, edition: &Edition) -> bool {
+        self.matches_edition_level(topic, edition)
+            && self
+                .edition
+                .as_ref()
+                .is_none_or(|name| name == &edition.name)
+            && self
+                .volume
+                .as_ref()
+                .is_none_or(|name| name == &edition.volume)
+    }
+
     pub fn units_for<'a>(&'a self, topic: &'a Topic) -> impl Iterator<Item = &'a str> + 'a {
         let by_textbook = self.edition.is_some() || self.volume.is_some();
         let canonical = (!by_textbook && self.matches_level(topic.grade, &topic.band))
             .then_some(topic.unit.as_str());
-        let placements = topic.editions.iter().filter(move |edition| {
-            by_textbook
-                && self.matches_edition_level(topic, edition)
-                && self
-                    .edition
-                    .as_ref()
-                    .is_none_or(|name| name == &edition.name)
-                && self
-                    .volume
-                    .as_ref()
-                    .is_none_or(|volume| volume == &edition.volume)
-        });
+        let placements = topic
+            .editions
+            .iter()
+            .filter(move |edition| by_textbook && self.matches_edition(topic, edition));
         canonical.into_iter().chain(placements.flat_map(|edition| {
             let unit = edition.unit.as_deref().unwrap_or(&topic.unit);
             std::iter::once(unit).chain(edition.chapter.as_deref())
@@ -587,6 +593,33 @@ impl Catalog {
         }
         for questions in graph.by_topic.values_mut() {
             questions.sort_by_key(|id| (graph.questions[id].transfer, id.clone()));
+        }
+        for topic in graph.topics.values() {
+            for edition in &topic.editions {
+                let ids = &edition.diagnostic_questions;
+                if ids.is_empty() {
+                    continue;
+                }
+                let mut seen = BTreeSet::new();
+                let mut modes = BTreeSet::new();
+                for id in ids {
+                    let question = graph
+                        .questions
+                        .get(id)
+                        .with_context(|| format!("unknown textbook question {id}"))?;
+                    ensure!(
+                        question.topic == topic.id && !question.preview && seen.insert(id),
+                        "invalid textbook question {id} for {}",
+                        topic.id
+                    );
+                    modes.insert(question.transfer);
+                }
+                ensure!(
+                    edition.chapter.is_some() && modes == BTreeSet::from([false, true]),
+                    "textbook questions for {} need a chapter and both evidence types",
+                    topic.id
+                );
+            }
         }
         let mut pairs = BTreeSet::new();
         for (index, link) in graph.links.iter().enumerate() {

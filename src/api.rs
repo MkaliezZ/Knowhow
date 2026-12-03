@@ -392,23 +392,14 @@ struct Start {
 }
 
 async fn start(State(app): State<App>, Path(learner): Path<Uuid>, Json(input): Json<Start>) -> Api {
-    let focus = match (input.topic, input.scope) {
-        (Some(topic), None) => vec![topic],
-        (None, Some(scope)) => app
-            .graph
-            .search(&scope)
-            .into_iter()
-            .map(|node| node.id.clone())
-            .collect(),
-        _ => return Err(ApiError::invalid("请选择单个知识点或一个筛选范围")),
-    };
     let id = Uuid::new_v4();
-    let session = Session::start(
-        &app.graph,
-        focus,
-        input.budget.unwrap_or(16),
-        Some(id.as_u128() as u64),
-    )
+    let budget = input.budget.unwrap_or(16);
+    let seed = Some(id.as_u128() as u64);
+    let session = match (input.topic, input.scope) {
+        (Some(topic), None) => Session::start(&app.graph, vec![topic], budget, seed),
+        (None, Some(scope)) => Session::start_in_scope(&app.graph, &scope, budget, seed),
+        _ => return Err(ApiError::invalid("请选择单个知识点或一个筛选范围")),
+    }
     .map_err(|e| ApiError::invalid(e.to_string()))?;
     let body = serde_json::to_string(&session).map_err(ApiError::unavailable)?;
     let id = id.to_string();
