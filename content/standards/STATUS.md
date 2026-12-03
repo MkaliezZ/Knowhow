@@ -6,7 +6,7 @@
 | --- | --- |
 | 语文 | [课标对照](chinese.json)登记义教 54 项、高中 21 项。124 个知识点共有 392 道诊断题，含 8 道可播放的普通话听力题。[实作](../practice/chinese-stages.md)记录朗读、讨论、书写、整本书阅读和专题研究。 |
 | 数学 | [课标与教材](math.md)保留2022年义教238项，现行义教358项、高中361项。2,304个知识点、9,596道诊断题。[实作](../practice/math-projects.md)涵盖动手操作、测量、建模、调查和选修作品。 |
-| 英语 | 义教 667 项、高中 381 项有直接题号。642 个知识点、5,734 道唯一诊断题。已逐项核对的 1,010 项中，877 项有基础题与迁移题，133 项用课堂或课程实施记录。义教 8 个和高中 5 个教学案例共登记 65 项，52 项配两类题，13 项配准备题与课堂观察。义教的 58 项语法和 12 项语音均配两类题，15 项核心素养特征有课堂证据要求。义教表 8–20 的 280 项已登记适用年级，含初中逐年级的 75 项。人教版 PEP 三上、三下、四上、四下、五上、五下和六上分别有 102、86、80、86、83、81 和 72 处教材定位，涵盖单元、总复习和附录。新版六下已核目录，正文待核。人教版七上、七下分别有 113 和 107 处，合计关联 343 道去重诊断题。人教版八上、八下分别有 135 和 125 处栏目，合计关联 366 道去重诊断题。九上正式原页有 140 处，九下公开样本有 76 处，合计关联 320 道题。九下正式版待核。高中人教版必修第一至第三册分别有 103、84 和 89 处栏目，关联 351 道去重诊断题。人教版选择性必修四册分别有 92、89、86、89 处栏目，关联 373 道去重题。普通高中其他教材版本的逐课核对待继续。[人教版高中英语选择性必修四册逐页对照](../textbooks/english-senior-pep-selective.md) · [人教版高中英语必修三册逐页对照](../textbooks/english-senior-pep-required.md) · [逐表对照与缺口](english.md) · [义教教学案例](../practice/english-teaching-cases.md) · [高中教学案例](../practice/english-senior-teaching-cases.md) · [三年级上册](../textbooks/english-primary-pep-grade3-upper.md) · [三年级下册](../textbooks/english-primary-pep-grade3-lower.md) · [四年级上册](../textbooks/english-primary-pep-grade4-upper.md) · [四年级下册](../textbooks/english-primary-pep-grade4-lower.md) · [五年级上册](../textbooks/english-primary-pep-grade5-upper.md) · [五年级下册](../textbooks/english-primary-pep-grade5-lower.md) · [六年级上册](../textbooks/english-primary-pep-grade6-upper.md) · [人教版七上](../textbooks/english-junior-pep-grade7-upper.md) · [人教版七下](../textbooks/english-junior-pep-grade7-lower.md) · [人教版八上](../textbooks/english-junior-pep-grade8-upper.md) · [人教版八下](../textbooks/english-junior-pep-grade8-lower.md) · [九上逐页对照](../textbooks/english-junior-pep-grade9-upper.md) · [九下公开样本预对照](../textbooks/english-junior-pep-grade9-lower-sample.md) 译林版七年级上下册另有 234 处栏目、312 道唯一诊断题及逐页来源。 [译林版七年级逐页对照](../textbooks/english-junior-yilin-grade7.md) |
+| 英语 | 义教 667 项、高中 381 项有直接题号。648 个知识点、5,950 道唯一诊断题。已逐项核对的 1,010 项中，877 项有基础题与迁移题，133 项用课堂或课程实施记录。义教 8 个和高中 5 个教学案例共登记 65 项，52 项配两类题，13 项配准备题与课堂观察。义教的 58 项语法和 12 项语音均配两类题，15 项核心素养特征有课堂证据要求。义教表 8–20 的 280 项已登记适用年级，含初中逐年级的 75 项。人教版 PEP 三上、三下、四上、四下、五上、五下和六上分别有 102、86、80、86、83、81 和 72 处教材定位，涵盖单元、总复习和附录。新版六下已核目录，正文待核。人教版七上、七下分别有 113 和 107 处，合计关联 343 道去重诊断题。人教版八上、八下分别有 135 和 125 处栏目，合计关联 366 道去重诊断题。九上正式原页有 140 处，九下公开样本有 76 处，合计关联 320 道题。九下正式版待核。高中人教版必修第一至第三册分别有 103、84 和 89 处栏目，关联 351 道去重诊断题。人教版选择性必修四册分别有 92、89、86、89 处栏目，关联 373 道去重题。普通高中其他教材版本的逐课核对待继续。[人教版高中英语选择性必修四册逐页对照](../textbooks/english-senior-pep-selective.md) · [人教版高中英语必修三册逐页对照](../textbooks/english-senior-pep-required.md) · [逐表对照与缺口](english.md) · [义教教学案例](../practice/english-teaching-cases.md) · [高中教学案例](../practice/english-senior-teaching-cases.md) · [三年级上册](../textbooks/english-primary-pep-grade3-upper.md) · [三年级下册](../textbooks/english-primary-pep-grade3-lower.md) · [四年级上册](../textbooks/english-primary-pep-grade4-upper.md) · [四年级下册](../textbooks/english-primary-pep-grade4-lower.md) · [五年级上册](../textbooks/english-primary-pep-grade5-upper.md) · [五年级下册](../textbooks/english-primary-pep-grade5-lower.md) · [六年级上册](../textbooks/english-primary-pep-grade6-upper.md) · [人教版七上](../textbooks/english-junior-pep-grade7-upper.md) · [人教版七下](../textbooks/english-junior-pep-grade7-lower.md) · [人教版八上](../textbooks/english-junior-pep-grade8-upper.md) · [人教版八下](../textbooks/english-junior-pep-grade8-lower.md) · [九上逐页对照](../textbooks/english-junior-pep-grade9-upper.md) · [九下公开样本预对照](../textbooks/english-junior-pep-grade9-lower-sample.md) 译林版七年级上下册另有 234 处栏目、312 道唯一诊断题及逐页来源。 [译林版七年级逐页对照](../textbooks/english-junior-yilin-grade7.md) 译林版八年级上下册有 247 处栏目、320 道唯一诊断题及逐页来源。[译林版八年级逐页对照](../textbooks/english-junior-yilin-grade8.md) |
 | 历史 | [初高中历史](history.md)共1,061个知识点、4,238道诊断题。[初中183项、高中105项](history.json)均有同学段基础题与迁移题，另列[历史课堂活动](../practice/history-inquiry.md)。 |
 | 地理 | [地理课标与教材](geography.md)登记初中98项、高中171项，589个知识点、2,329道诊断题。[课堂与野外活动](../practice/geography-fieldwork.md)含校园坡地积水调查。 |
 | 科学 | [四学段课标、教材和诊断题](science.md)覆盖692个知识点、2,441道题。小学252项、初中264项均配同学段科学基础题和迁移题。附录4列出[小学78项](../practice/science-appendix4-primary.md)和[初中48项](../practice/science-appendix4-junior.md)课堂观察与作品要求。 |
@@ -69,7 +69,7 @@
 
 | 学科 | 已有知识点 | 诊断题 | 2025 年版课标或课程方案已登记项 | 缺版本定位的已有知识点 |
 | --- | ---: | ---: | ---: | ---: |
-| 英语 | 642 | 5,734 | 1,048 | 43 |
+| 英语 | 648 | 5,950 | 1,048 | 41 |
 | 语文 | 124 | 392 | 75 | 0 |
 | 数学 | 2,304 | 9,596 | 719 | 0 |
 | 物理 | 587 | 2,329 | 286 | 0 |
@@ -85,7 +85,7 @@
 | 艺术 | 549 | 1,101 | 548 | 130 |
 | 劳动 | 47 | 94 | 84 | 47 |
 | 技术与工程 | 59 | 118 | 0 | 24 |
-| **合计** | **8,692** | **34,347** | **6,337** | **409** |
+| **合计** | **8,698** | **34,563** | **6,337** | **407** |
 
 全部已有知识点均配有至少一道基础题和一道迁移题。课标、课程方案及示例的登记总数为 6,625 项，其中还含义教数学 2022 年版 238 项和高中通用技术 2020 年修订版 50 项。艺术的 548 项为义教对照，高中综合艺术的教材课次单列。高中音乐、高中美术、综合实践活动及五个可选外语语种的独立诊断尚待建库。
 
@@ -105,11 +105,13 @@
 
 数学保留历史教材与选修补充材料，例如小学的“约分保持分数大小不变”现有教材定位为人教版（2011课标）。现行课标条款和某一版教材的课次可分别核验。[数学对照](math.md)
 
-英语小学独立诊断覆盖三至六年级，一至二年级选学活动另有[可播放的听做材料](../practice/english-preparatory.md)。义教附录已逐项关联 27 个地理名称、32 项节日和文化用词、106 个不规则动词。全库词汇索引的 4,397 个词项均有题号。逐单元、逐活动的教材证据以及听说、写作等过程要求按册和课标另列。[英语对照与分表统计](english.md) · [词项索引](english-vocabulary.json)
+英语小学独立诊断覆盖三至六年级，一至二年级选学活动另有[可播放的听做材料](../practice/english-preparatory.md)。义教附录已逐项关联 27 个地理名称、32 项节日和文化用词、106 个不规则动词。全库词汇索引的 4,413 个词项均有题号。逐单元、逐活动的教材证据以及听说、写作等过程要求按册和课标另列。[英语对照与分表统计](english.md) · [词项索引](english-vocabulary.json)
 
 ## 全库关系的年级复核
 
-全库 14,593 条有向关系中有 2,653 条跨学科。已在完整图上检查端点、重复边、建议年级顺序和有向环。已按两端知识点和题目复核人教版选择性必修新增的 40 条辅助关系，其中 15 条跨学科。随后对复用低学段题组的高中艺术课次补充诊断，复核新增的 11 条关系，其中 4 条跨学科。小学人教艺术教材新增 57 条关系，其中 10 条跨学科，逐条核对了两端题目和建议年级。前一批英语新增 45 条关系，其中 8 条跨学科。例如学生先在历史中区分 1972 年《上海公报》和 1979 年正式建交，再阅读英语外交年表，辨别承认、关系升格和后续协议。此前也复核了英语学习策略、口语表达、语音和语法新增的 53 条关系。
+全库 14,611 条有向关系中有 2,664 条跨学科。已在完整图上检查端点、重复边、建议年级顺序和有向环。已按两端知识点和题目复核人教版选择性必修新增的 40 条辅助关系，其中 15 条跨学科。随后对复用低学段题组的高中艺术课次补充诊断，复核新增的 11 条关系，其中 4 条跨学科。小学人教艺术教材新增 57 条关系，其中 10 条跨学科，逐条核对了两端题目和建议年级。前一批英语新增 45 条关系，其中 8 条跨学科。例如学生先在历史中区分 1972 年《上海公报》和 1979 年正式建交，再阅读英语外交年表，辨别承认、关系升格和后续协议。此前也复核了英语学习策略、口语表达、语音和语法新增的 53 条关系。
+
+译林版英语八年级上下册新增 18 条关系，其中 11 条跨学科，另复用并验收 3 条跨学科关系。从两端核对题证、建议年级、出处和查询结果。日地月遮挡模型支持英语日食阅读，统计分母支持两校英语调查比较。[译林版八年级逐页对照](../textbooks/english-junior-yilin-grade8.md)
 
 译林版英语七年级两册新增 15 条辅助关系，其中 11 条跨学科。已用两端题证、建议年级、图结构和 HTTP 双向查询复核。例如劳动课的工艺选材用于听辨英文风筝讲解中的支架、覆面和绑线，自然日记观察用于英语徒步日记区分亲见和转述。[译林版七年级逐页对照](../textbooks/english-junior-yilin-grade7.md)
 

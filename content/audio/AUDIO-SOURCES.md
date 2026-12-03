@@ -1013,3 +1013,56 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | english-yilin7-w-v-transfer.wav | Wet vest. ／ White vest. ／ Warm jacket. |
 | english-yilin7-word-stress-basic.wav | Cinema. Cinema. |
 | english-yilin7-word-stress-transfer.wav | Family. Engineer. Animal. |
+
+## 译林版初中英语八年级诊断录音
+
+以下 46 段录音取自 Knowhow 原创脚本，使用 Piper 1.8.0 与 LJSpeech medium 音色合成。音频为单声道、22,050 Hz、16 位 PCM。全角斜线标注额外的停顿。两段 read 听辨专门核对了原形 /riːd/ 和过去式、过去分词 /red/ 的语音，脚本保留单词的正确拼写。 [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 音频 | 台词 |
+| --- | --- |
+| english-yilin8-alert-audio-basic.wav | The meeting in the east hall moves to the west hall. This change does not affect other school events. |
+| english-yilin8-alert-audio-transfer.wav | At one, the hall entrance and the east passage were closed. ／ Update at two: the hall entrance is open again, but the east passage stays closed. We will update you at three. |
+| english-yilin8-animal-audio-basic.wav | Watch the water bird. It uses its long bill to probe for food in shallow water. |
+| english-yilin8-animal-audio-transfer.wav | The birds look for food among the plants along the bank. We have not measured how many of them visit each day. |
+| english-yilin8-biography-audio-basic.wav | Five years ago, Ari tested radio messages with a school model club. Last year, Ari joined a simulated mission. |
+| english-yilin8-biography-audio-transfer.wav | Lee kept the timetable. Sol checked the audio. The team carried out these jobs in a training-room simulation. |
+| english-yilin8-change-audio-basic.wav | The notice puts the opening of the new ferry stop in twenty fifteen. Our guest says the first cycle path opened in twenty twenty. |
+| english-yilin8-change-audio-transfer.wav | The shopkeeper says she now sees more shops along her street. ／ The transport card gives June as the date the bus service began. It does not say what caused the other changes. |
+| english-yilin8-charity-audio-basic.wav | We have enough books for this Saturday. We still need one person at the entrance to explain how to borrow and return them. |
+| english-yilin8-charity-audio-transfer.wav | Our first group packed twenty kits. We have not asked the families for feedback. At nine we need one volunteer to check the labels. |
+| english-yilin8-diy-audio-basic.wav | First flatten the paper. Then mark the middle with a pencil. Add colour last. |
+| english-yilin8-diy-audio-transfer.wav | The mark spread on the wet sheet. Replace it with a dry sheet before you try the stamp again. |
+| english-yilin8-donation-audio-basic.wav | First label the boxes. Then use the list and take them to the hall for checking. |
+| english-yilin8-donation-audio-transfer.wav | We drafted the notice, but wait until the receiving group confirms the date. After that we'll send it to the school office. |
+| english-yilin8-ecosystem-audio-basic.wav | In this wetland, water plants make sheltered spaces. Small fish often move between their stems to hide. |
+| english-yilin8-ecosystem-audio-transfer.wav | We saw fish using spaces among plants at two places along the edge. The survey did not visit the middle of the wetland. |
+| english-yilin8-farewell-audio-basic.wav | The farewell party moves from Friday to Thursday. Band practice next Friday stays the same. |
+| english-yilin8-farewell-audio-transfer.wav | We're meeting in the hall at five. Mei will bring the snacks. ／ We've changed the room to the reading room. The time and Mei's jobs stay the same. |
+| english-yilin8-flood-audio-basic.wav | Buses are not stopping at the riverside stop today. They are still serving the west station. |
+| english-yilin8-flood-audio-transfer.wav | The west station is open this afternoon. We will confirm tomorrow morning when the riverside stop can reopen. |
+| english-yilin8-friends-audio-basic.wav | Shall we practise in this noisy room now? ／ I can't hear you well here. I would like to practise tomorrow if we can use the quiet room. |
+| english-yilin8-friends-audio-transfer.wav | I worry that I don't know the rules. ／ You can watch one round, and I'll explain what we do. ／ All right. I'll watch first. |
+| english-yilin8-green-audio-basic.wav | Two shops on East Street started testing a new return box. Other shops have not joined the trial. |
+| english-yilin8-green-audio-transfer.wav | The volunteers recorded the number of containers returned. They still need the earlier figures before they can report a change in plastic use. |
+| english-yilin8-learner-audio-basic.wav | I understand most of the advice in our class. When I read new sentences aloud, I often miss the final sound of a word. |
+| english-yilin8-learner-audio-transfer.wav | My partner followed the written map easily. But when I gave directions aloud, he couldn't tell where to turn. |
+| english-yilin8-manners-audio-basic.wav | We're having dinner on Saturday. I'm glad you can come. Ask me when you get here whether we are ready to start eating. |
+| english-yilin8-manners-audio-transfer.wav | In our home we leave our shoes at the door. ／ At my uncle's house, visitors can keep their shoes on. You can check with your host. |
+| english-yilin8-noise-audio-basic.wav | Our team kept noise records in one school hall. We measured before class and at lunchtime. We'll compare those two times. |
+| english-yilin8-noise-audio-transfer.wav | These readings come from one corridor. We need to measure there at a similar time again before reporting a change near the sign. |
+| english-yilin8-online-audio-basic.wav | The museum opened in two thousand and eight. The first online tour appeared in twenty twenty-four. |
+| english-yilin8-online-audio-transfer.wav | The online tour covers the permanent collection. For the special exhibition this week, check the museum's latest event page. |
+| english-yilin8-read-verb-audio-basic.wav | Could you read the note now? ／ I read the note yesterday. |
+| english-yilin8-read-verb-audio-transfer.wav | I read the first page last night. ／ I can read the second one today. ／ I've read the ending already. |
+| english-yilin8-readers-audio-basic.wav | Maps for Walkers has step-by-step drawings that show how to sketch a short route. A Door at Night is a story about two friends who find a hidden courtyard. |
+| english-yilin8-readers-audio-transfer.wav | This guide is thirty pages long. It explains how to identify trees. If you want a story with fewer than twenty pages, choose the other book. |
+| english-yilin8-school-audio-basic.wav | Welcome to our school. I'm your host teacher today. I'll take you to lunch and then show you the rooms for your activities. |
+| english-yilin8-school-audio-transfer.wav | Yun here. I usually get a hot meal at the school canteen. ／ Taylor speaking. I bring my own lunch and eat near the playground. |
+| english-yilin8-travel-audio-basic.wav | I can only travel in the morning and I need a route without stairs. ／ The garden tour is in the morning and has a level path. The tower tour is also in the morning but has stairs. The riverside tour leaves in the afternoon. |
+| english-yilin8-travel-audio-transfer.wav | We still plan to take the boat in the morning. If the service stops because of rain, we'll visit the indoor exhibition then instead. |
+| english-yilin8-volunteer-audio-basic.wav | I prepared eight route cards. Two visitors told me they were easier to follow than the old ones. |
+| english-yilin8-volunteer-audio-transfer.wav | Our group finished ten copies. We haven't interviewed the visitors who used the other group's materials yet. |
+| english-yilin8-weather-audio-basic.wav | The coast should stay dry on Friday. Hilltown may get rain late in the day. |
+| english-yilin8-weather-audio-transfer.wav | There may be fog by the river on Sunday morning. The forecast does not confirm conditions at the other venues yet. |
+| english-yilin8-world-record-audio-basic.wav | The top of this mountain is fourteen hundred metres above sea level. It is only four hundred metres above the bottom of the valley. |
+| english-yilin8-world-record-audio-transfer.wav | The display gives the elevation of both peaks above sea level. It also says how high the second peak is above a nearby lake. |
