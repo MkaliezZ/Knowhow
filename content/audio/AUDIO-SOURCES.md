@@ -857,3 +857,74 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | english-pep-senior-money-actions-transfer.wav | The clerk said that is no trouble and reached for the folder. When he read the customer’s name, he stopped and asked his colleague to take the case. ／ The customer heard the words but could not see the folder. |
 | english-pep-senior-performance-tone-basic.wav | You found the ticket? ／ Yes, just now. |
 | english-pep-senior-performance-tone-transfer.wav | You already paid? ／ I left the money at the desk. I have not seen a receipt yet. |
+
+## 人教版高中英语选择性必修四册诊断录音
+
+64 段录音使用 Knowhow 独立编写的台词和本页所列公有领域 LJSpeech 声线，以 Piper 1.8.0 离线合成。话轮之间留有停顿，文件为单声道、22,050 Hz、16 位 PCM WAV。[人教版高中英语选择性必修四册逐页对照](../textbooks/english-senior-pep-selective.md)
+
+| 录音文件 | 自编台词 |
+| --- | --- |
+| english-pep-selective-greatness-hear-basic.wav | The first plan reached only one street. Lian asked residents about the missed houses. Her partner mapped the second route. |
+| english-pep-selective-greatness-hear-transfer.wav | Our first summary said one volunteer found the problem and fixed it. The updated record says Mei noticed the missing dates, and Aman retrieved the dated files. ／ Both were needed before the report could be corrected. |
+| english-pep-selective-greatness-interview-basic.wav | I remember that the new reading room opened in September, but I joined the team in November. ／ The librarian kept the first visitor log. |
+| english-pep-selective-greatness-interview-transfer.wav | The architect described the display as ready. The volunteer told us the labels were completed but the public opening was still being scheduled. ／ One dated notice is missing from the folder. |
+| english-pep-selective-future-forecast-basic.wav | At present the lift works on a fixed schedule. The controller team predicts shorter waits if it receives updated floor requests every ten seconds. ／ The live test starts next week. |
+| english-pep-selective-future-forecast-transfer.wav | A test room kept the temperature stable with fewer adjustments. The team predicts lower use across the building if many rooms behave the same way. ／ They will compare meter readings for the whole building over a full week. |
+| english-pep-selective-park-directions-basic.wav | The west gate is next to the bus stop. Take the path straight to the bridge. Today the path beyond the bridge is closed, but the café on this side remains open. |
+| english-pep-selective-park-directions-transfer.wav | The museum path goes from the south gate to the square and east to the museum. At two the square path closes. ／ After two, visitors from the south gate should use the signed riverside path, which also reaches the museum. |
+| english-pep-selective-park-listening-update-basic.wav | Our route enters Pine Park at the northern entrance and leaves by the same gate. The path to the south exit is closed in wet weather. |
+| english-pep-selective-park-listening-update-transfer.wav | Please ignore the first map for Saturday. The path by the west lake takes forty minutes. This weekend the shorter path past the tower is open only after three. ／ Our next group starts at two. |
+| english-pep-selective-body-clarify-basic.wav | I thought the visitor was refusing the map because she shook her head. ／ She said she could not read that copy. She then took the large-print map. |
+| english-pep-selective-body-clarify-transfer.wav | Ali kept looking toward the door while I explained the form. I assumed he wanted to leave. ／ He told me his guide was still outside and he wanted the guide to hear the instructions too. |
+| english-pep-selective-spoken-groups-basic.wav | After you finish the first form, ／ wait by the window if the clerk is busy. |
+| english-pep-selective-spoken-groups-transfer.wav | You may ask about the opening time, ／ or if you already have the time, ／ ask the guide to repeat the meeting place. |
+| english-pep-selective-farm-discussion-basic.wav | Plot A produced nine tonnes from three hectares. Plot B produced eight tonnes from two hectares. Both were harvested in the same week. |
+| english-pep-selective-farm-discussion-transfer.wav | Farm A kept its current planting plan. Farm B changed the planting dates and also used a different field. ／ Their harvest reports use the same area unit but describe different growing seasons. |
+| english-pep-selective-science-visit-basic.wav | The guide changed the weight on the two model carts, but kept the slope the same. The display asks which cart arrives first. |
+| english-pep-selective-science-visit-transfer.wav | One group says its model turned because the surface changed. Another says it turned because its wheels were placed unevenly. ／ The guide proposes testing both sets of wheels on the same surface first. |
+| english-pep-selective-exchange-interview-basic.wav | I attend lessons in two languages. The programme says one language workshop is compulsory each week. Our group sometimes chooses an extra workshop. |
+| english-pep-selective-exchange-interview-transfer.wav | Our host group meets on Thursdays. I found that speaking in pairs helped on that course. ／ The exchange handbook has a weekly discussion, but different classes choose their own day and group size. |
+| english-pep-selective-dialogue-weak-forms-basic.wav | I sent it to the guide. |
+| english-pep-selective-dialogue-weak-forms-transfer.wav | We can meet at three, but we can’t enter the lab until half past three. |
+| english-pep-selective-dining-clarify-basic.wav | Today the dumplings have mushrooms and leeks. The vegetable buns on the printed menu are not available. ／ Then could we order two servings of the mushroom dumplings to share? |
+| english-pep-selective-dining-clarify-transfer.wav | The set menu includes tea. You can choose a small fruit plate instead of the cake, but it costs four yuan more. ／ We will keep the cake and ask for two cups of tea. |
+| english-pep-selective-journey-interview-basic.wav | Our train left Cedar Town at eight, local time. We reached Pine Bay at ten, Pine Bay time. Pine Bay is one hour ahead of Cedar Town. |
+| english-pep-selective-journey-interview-transfer.wav | Friday groups change trains at Hill Station. The Saturday group changes at Lake Station because the hill line is closed. ／ The departure time and the two time zones stay the same. |
+| english-pep-selective-shared-emergency-record-basic.wav | At ten twenty I saw a pupil sitting on the floor by the east stairs. I told the supervisor at ten twenty five. ／ I do not know what caused it. |
+| english-pep-selective-shared-emergency-record-transfer.wav | I am at the sports hall, west entrance. A staff member is already speaking to the response team. ／ Have they been told about the blocked north path? ／ I do not know. I will verify the access route with the desk now. |
+| english-pep-selective-reported-steps-basic.wav | Please report the location first. If the name has not been confirmed, say it is unknown. ／ The supervisor will fill in the follow-up box. |
+| english-pep-selective-reported-steps-transfer.wav | Yesterday the desk said we should keep the new entry clear at today’s practice. It also asked us to call back when that entry had been checked. |
+| english-pep-selective-art-signposts-basic.wav | First, look at the empty space around the boat. For instance, the empty lower corner makes the boat easier to pick out. Now I will turn to the colour of the sky. |
+| english-pep-selective-art-signposts-transfer.wav | I have been talking about how the image leads the eye. To illustrate my point, notice the dark pathway between the two brighter walls. ／ That is about the layout. For the next part I will discuss when the picture was painted. |
+| english-pep-selective-art-interview-basic.wav | The curator wanted visitors to notice the changes from sketch to finished work. The installation puts the sketch beside a later print so visitors can compare them. |
+| english-pep-selective-art-interview-transfer.wav | People stop at the large photograph first. The archivist says the date on its frame is the date of printing. ／ The original drawing has its own date on the smaller label. |
+| english-pep-selective-habit-conversation-basic.wav | I tried putting my phone away during one study period. I wrote more notes than on Monday, but the two texts were different. |
+| english-pep-selective-habit-conversation-transfer.wav | I can take a short break after lunch, but I do club work in the evening. ／ Try a ten-minute walk after lunch on Tuesday and Thursday. Note how you feel and keep the same starting time. |
+| english-pep-selective-air-interview-basic.wav | Our chart covers the east gate between seven and nine. The west gate record uses the whole school day. ／ We will compare the same two hours at both gates next week. |
+| english-pep-selective-air-interview-transfer.wav | The expert observed lower readings after the traffic diversion, but there was strong wind during the later measurement. ／ The next measurements will record traffic and wind together. |
+| english-pep-selective-expedition-listening-basic.wav | At first the group waited at the larger camp. A report said the footbridge was closed. They then reassigned two members to check the eastern path. |
+| english-pep-selective-expedition-listening-transfer.wav | The first account calls the new route a success because all the equipment reached camp. The second says the walkers arrived late and had to delay the survey. |
+| english-pep-selective-poetry-sound-basic.wav | Rain drifts past the station gate. ／ We wait for a train running late. |
+| english-pep-selective-poetry-sound-transfer.wav | Keep the note by the door. ／ Keep the cup on the floor. ／ Keep the light till the sea is clear. |
+| english-pep-selective-poetry-contest-basic.wav | Contest readers may choose any topic. Each person can submit one poem. The voice recording must be under sixty seconds. |
+| english-pep-selective-poetry-contest-transfer.wav | The organiser received Kai’s poem, but the reading file did not open. He may replace the audio before Friday. ／ The written entry does not need to be sent again. |
+| english-pep-selective-poetry-peer-feedback-basic.wav | I can picture the empty platform clearly. I am less sure who is waiting there. ／ I can add one clue about the speaker in the final line. |
+| english-pep-selective-poetry-peer-feedback-transfer.wav | Your final pause helped me notice the repeated word. I thought it meant that someone had returned. ／ I meant that the speaker was still waiting. Can you show where you heard a return? |
+| english-pep-selective-fiction-audio-basic.wav | In this fictional library a door records spoken names, but it cannot see who says them. ／ A visitor borrowed the name of a character who was already upstairs. |
+| english-pep-selective-fiction-audio-transfer.wav | The invented public notice shows a message only until the hall clock strikes five. It keeps no copy. ／ Rin arrives after five and asks a friend who was there earlier. |
+| english-pep-selective-robots-topic-basic.wav | So far we have discussed how the robot counts boxes. Before we change topics, can you say whether the count includes the empty ones? ／ It does. Now we can move to where the count is stored. |
+| english-pep-selective-robots-topic-transfer.wav | Can we return to the access question? We agreed to show the total on the board. ／ Yes, but the names stay in the team file. We can discuss how to update the public total next. |
+| english-pep-selective-place-evidence-basic.wav | The old station survives in the photograph taken in nineteen thirty. We also have visitor figures for the current museum. ／ The visitors’ log tells us how often the site is used now. |
+| english-pep-selective-place-evidence-transfer.wav | The guide proposes the lake because it is popular in summer. The science teacher suggests the old bridge because students can see three stages of restoration there. ／ The group’s brief asks for a place that shows dated changes. |
+| english-pep-selective-sea-recordings-basic.wav | The log starts at North Point on Monday. Surveying began at the second site on Tuesday. The chart uses the same name for an older landing place farther east. |
+| english-pep-selective-sea-recordings-transfer.wav | The speaker sorts sightings by what was actually observed. One boat recorded only surface activity. The second boat recorded sound at three stations after midnight. |
+| english-pep-selective-sea-media-claims-basic.wav | First, here is what our boat recorded at one site. We will then compare another quarter of the bay. ／ Comments about the whole coast are for a later report. |
+| english-pep-selective-sea-media-claims-transfer.wav | A recent shoreline report confirmed more litter on one beach after the fair. A reader claimed every beach was affected. The next survey will use matched sampling periods across three beaches. |
+| english-pep-selective-volunteers-match-basic.wav | The centre needs two ushers on Saturday mornings. New volunteers can learn the ticket system, but every usher must attend a briefing at eight. |
+| english-pep-selective-volunteers-match-transfer.wav | The neighbourhood asked for a print guide in two languages. We can produce fifty copies on Friday. The second language still needs a checker. ／ The community centre can provide a reviewer on Thursday. |
+| english-pep-selective-career-audio-basic.wav | The course includes work with local groups. An interview is required. Previous design work is welcome, and the first software module is for beginners. |
+| english-pep-selective-career-audio-transfer.wav | I have helped at a library for six months. This course values checking records and communication; its Monday placement is compulsory. ／ I am free on Mondays, but I have not used their recording system. |
+| english-pep-selective-work-stress-basic.wav | The briefing is on Wednesday, not Monday. The room stays the same. |
+| english-pep-selective-work-stress-transfer.wav | We need the application form by noon. The reference can arrive on Friday as planned. |
+| english-pep-selective-career-references-basic.wav | The careers leaflet says a short interview is required. My friend says her interview was online. ／ I have not yet asked whether mine will be online too. |
+| english-pep-selective-career-references-transfer.wav | The tutor told us the workshop was likely to move. The programme page still lists room twelve on Friday. ／ I would like to take the course if the day stays the same. |

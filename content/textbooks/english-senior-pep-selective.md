@@ -1,0 +1,611 @@
+# 人教版高中英语选择性必修四册逐页对照
+
+本表核对国家中小学智慧教育平台的人教版学生用书。每条保存印刷页码和原页链接，图片编号为印刷页加 7。诊断题按 2025 年修订版普通高中英语课标登记。
+
+四册合计 356 处，关联 77 个知识点、373 道去重诊断题。每处有基础题与迁移题。动词附录逐册核对 114、121、124、129 个原形，合计 129 个不同动词。所缺词形与变体用新的语境题补齐。
+
+学习页选择英语、人教版高中英语（2019年版）和册次。沿用已有年级定位，前三册在十一年级，第四册在十二年级。视频、口头表达、合作项目和独立成稿另按右栏留作品或观察记录。
+
+[2025 年修订版课标](https://dfl.aku.edu.cn/info/1565/10089.htm) · [英语课标对照](../standards/english.md) · [选择性必修课堂活动](../practice/english-senior-selective.md) · [原创听力台词](../audio/AUDIO-SOURCES.md#人教版高中英语选择性必修四册诊断录音)
+
+[选择性必修第一册](#选择性必修第一册) · [选择性必修第二册](#选择性必修第二册) · [选择性必修第三册](#选择性必修第三册) · [选择性必修第四册](#选择性必修第四册)
+
+## 选择性必修第一册
+
+92 处栏目，关联 29 个知识点和 185 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec1adf40-7bf0-48a4-9902-89162f59277d&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202101/t20210112_1964126.shtml)
+
+### Unit 1 People of Achievement
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 人物贡献 | 从个人行动、合作者和可验证结果界定一项贡献。 | — | [第 1 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/8.jpg) |
+| Reading and Thinking · 研究经历与人物 | 沿着研究问题、尝试、修订和结果梳理报道，并注明参与者。 | — | [第 2 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/9.jpg) |
+| Reading and Thinking · 方法和证据的先后 | 按报道经历核对早先线索和后来的检验，保留发现归属。 | — | [第 3 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/10.jpg) |
+| Learning About Language · 定义与词族 | 结合定义和课文语境识别词性、词形及搭配。 | — | [第 4 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/11.jpg) |
+| Learning About Language · 补充说明人、时、地 | 对已清楚的人、地点和时间添加非限制性从句。 | — | [第 5 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/12.jpg) |
+| Learning About Language · which 补充所指 | 检验补充的是前文名词还是整个事件。 | — | [第 5 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/12.jpg) |
+| Using Language · 听辨人物事例 | 从人物谈话摘记贡献、行为和团队分工。 | 换一份人物资料，让听众核对你的事例。 | [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/13.jpg) |
+| Using Language · 接话与追问 | 用适当停顿给对方思考时间，再追问能核对的事实。 | 轮流完成一次不照稿访谈，保留被追问的证据。 | [第 7 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/14.jpg) |
+| Using Language · 介绍敬佩的人 | 按时间线和事例说明人物特点，准确归属发现或改进。 | 先写个人短介绍，再从每处评价回查一项事实。 | [第 8 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/15.jpg) |
+| Assessing Your Progress · 词汇和非限制性从句 | 校对词汇及补充说明，使读者能定位所指。 | — | [第 10 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/17.jpg) |
+| Project · 传记读书报告 | 用可回查的生平细节支持人物评价，标来源。 | 用完整独立读书报告取证。 | [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/18.jpg) |
+| Video Time · 生平和事迹 | 把画面或字幕里的时间词与人物活动对齐。 | 以视频中的两处线索检验自己的时间线。 | [第 12 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/19.jpg) |
+
+### Unit 2 Looking into the Future
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 未来设想的条件 | 分开已经观察到的现象与带条件的预测。 | — | [第 13 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/20.jpg) |
+| Reading and Thinking · 智能家居 | 识别面向读者的说明目的，把预期好处联系到工作条件与待检验项目。 | — | [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/21.jpg) |
+| Learning About Language · 词语搭配 | 把有实际语义关系的动词和名词配对，回句核对。 | — | [第 16 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/23.jpg) |
+| Learning About Language · 将来进行时 | 用未来时点和活动区间判断某事届时是否正在进行。 | — | [第 17 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/24.jpg) |
+| Using Language · 未来变化预测 | 听预测与理由，保留假设的条件，标出可以检验的结果。 | — | [第 18 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/25.jpg) |
+| Using Language · 对照发言人观点 | 把发言人、场合、收益和不确定性各自对应。 | 对两种未来方案各提出一句有条件的预测。 | [第 19 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/26.jpg) |
+| Using Language · 新技术观点文 | 用可核的例子和限制说明支持或反对的理由。 | 成文后请同伴指出建议依赖的一个条件。 | [第 20 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/27.jpg) |
+| Assessing Your Progress · 预测用词与时态 | 比较将来时态提供的进程与时间参照。 | — | [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/29.jpg) |
+| Project · 来自未来的信 | 选清楚的未来参照点，交代届时进行的活动和仍存在的条件。 | 写一份未来来信，并给读者解释哪个地方是设想。 | [第 23 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/30.jpg) |
+| Video Time · 微型飞行设备 | 比较影片中已展示的现象与旁白描述的可能用途。 | 分别记录画面可见的结果和讲解提出的设想。 | [第 24 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/31.jpg) |
+
+### Unit 3 Fascinating Parks
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 公园和保护范围 | 在宣传、保护和游客需要之间核查实际访问条件。 | — | [第 25 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/32.jpg) |
+| Reading and Thinking · 国家公园 | 按小标题找自然地带、活动与限制，确认信息适用范围。 | — | [第 26 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/33.jpg) |
+| Learning About Language · 转类和构词 | 在公园材料中辨别同词作动词或名词时的意义，并看构词成分。 | — | [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/35.jpg) |
+| Learning About Language · -ing 作主语 | 把一项活动当成名词性主语，核对主谓一致和语义。 | — | [第 29 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/36.jpg) |
+| Using Language · 城市公园听辨 | 凭路线图和口头指引确认活动地点及通行限制。 | 口头介绍园区，观察同伴能否按指引指出终点。 | [第 30 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/37.jpg) |
+| Using Language · 实际问路与应答 | 据当前地图、开放窗口和出发点核对路线。 | 替换一个封闭路段后重新安排，并请对方复述。 | [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/38.jpg) |
+| Using Language · 介绍主题公园 | 按主题、区域与游览条件组织介绍，区分可直接比较的栏目。 | 为两类访客改写介绍并检查是否都能找到所需信息。 | [第 32 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/39.jpg) |
+| Assessing Your Progress · 公园用词与活动主语 | 用活动主语描述规则和体验，核对构式与语境。 | — | [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/41.jpg) |
+| Project · 设计主题公园 | 在一个新场地示意图中标通路、活动区和进场限制。 | 让另一组根据方案走两条可能不同的路线，说明理由。 | [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/42.jpg) |
+| Video Time · 公园生物记录 | 把观察点、记录时段和发现的依据区分开。 | 和旁白对照画面中的一项观测，标明未记录的范围。 | [第 36 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/43.jpg) |
+
+### Unit 4 Body Language
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 动作和话语 | 先列能直接观察到的动作，再讨论可能的解释。 | — | [第 37 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/44.jpg) |
+| Reading and Thinking · 身体语言 | 依据场合、关系与实际回应解释同一动作可能有不同含义。 | — | [第 38 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/45.jpg) |
+| Learning About Language · 词形和语境 | 按需要查词典，区分说明动作、特征和态度的同族词。 | — | [第 40 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/47.jpg) |
+| Learning About Language · -ing 作宾语 | 按主句动词实际意思选择 -ing 或不定式。 | — | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/48.jpg) |
+| Learning About Language · -ing 作表语 | 用 -ing 结构说明职责与活动性质，核对不是进行时。 | — | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/48.jpg) |
+| Using Language · 动作材料的听辨与澄清 | 借说话人后续说明核对原先对身体语言的判断。 | — | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/49.jpg) |
+| Pronunciation · 意群 | 听停顿后把条件、信息和要做的行动放回同一意群。 | 录下换一处停顿的示例，让同伴指出哪些词连在一起。 | [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/50.jpg) |
+| Using Language · 课堂观察描述 | 用能看见的信号描述课堂情境，再写需要询问的问题。 | 根据动作作初判，与角色陈述核对后提交修订。 | [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/51.jpg) |
+| Assessing Your Progress · 肢体语言和 -ing 形式 | 核对描述活动和职责时动词形式与语境的关系。 | — | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/53.jpg) |
+| Project · 身体语言说明单 | 用动作、交流地点和语言核实步骤解释可能的指代。 | 请同伴读说明单并尝试换场合检验它。 | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/54.jpg) |
+| Video Time · 无声片段的动作线索 | 对比画面、走位和后续行动怎样改变对角色意图的解释。 | 选一段影片线索，记录哪些信息能从动作直接看到。 | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/55.jpg) |
+
+### Unit 5 Working the Land
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 粮食与条件 | 用产量、利用面积和生长期相同的口径讨论粮食记录。 | — | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/56.jpg) |
+| Reading and Thinking · 农业科学家 | 把实际工作、方法变化与资料能证明的结果连成时间线。 | — | [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/57.jpg) |
+| Learning About Language · 农业和研究词汇 | 按句中功能辨认表达背景、改变和结果的词形。 | — | [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/59.jpg) |
+| Learning About Language · 主语从句 | 识别整句信息作主语、形式主语与所需主谓配合。 | — | [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/60.jpg) |
+| Using Language · 阅读图像与听粮食数据 | 听材料按相同单位整理产量、地块及限制。 | 只用记录支持的数字作口头汇报。 | [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/61.jpg) |
+| Using Language · 表达农业方案看法 | 在同一条件下列支持证据、取舍和待核问题。 | — | [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/62.jpg) |
+| Using Language · 农事议论文 | 比较作者观点和各方案实际限制，为论据选合适范围。 | 独立写英语短论，同时保留一条证据局限。 | [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/63.jpg) |
+| Assessing Your Progress · 主语从句和表述 | 用恰当从句交代待确定问题或已经取得的事实。 | — | [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/65.jpg) |
+| Project · 从田间到餐桌 | 按原料去向和转换条件组织流程海报。 | 让同伴据流程复述顺序并指出一个需补来源的步骤。 | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/66.jpg) |
+| Video Time · 可持续农业记录 | 区分影片展示的农事做法、现场结果和后续目标。 | — | [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/67.jpg) |
+
+### Workbook · Unit 1 People of Achievement
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 按研究活动和人物特点辨认词义与搭配。 | — | [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/68.jpg) |
+| Using Structures | 为已介绍的人或事添加不改变对象的细节。 | — | [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/69.jpg) |
+| Listening and Speaking · 观察者与贡献 | 听具体行动和发现过程，讨论贡献可怎样核实。 | — | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/70.jpg) |
+| Reading and Writing · 人物事例与短评 | 区分事件、他人评价和个人观点。 | 独立写一段有可定位事例的评价。 | [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/71.jpg) |
+| Expanding Your World · 观察与回想 | 分清自己所见、回想和可另外核对的细节。 | — | [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/73.jpg) |
+
+### Workbook · Unit 2 Looking into the Future
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 按实际用途区别设备、假设和动作搭配。 | — | [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/75.jpg) |
+| Using Structures | 用未来时点和条件选时态形式。 | — | [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/76.jpg) |
+| Listening and Speaking · 图片与技术预测 | 从照片提出可核实预测，听后保留原假设的范围。 | — | [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/77.jpg) |
+| Reading and Writing · 技术讨论 | 检查论说的读者、立场、收益与未验证的解释。 | — | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/78.jpg) |
+| Expanding Your World · 虚拟体验 | 分辨资料中的设想用途与已观察表现。 | — | [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/80.jpg) |
+
+### Workbook · Unit 3 Fascinating Parks
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 利用公园词例的句法位置和使用场合判断词形。 | — | [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/82.jpg) |
+| Using Structures | 检查 -ing 作主语时动词一致和表达意图。 | — | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/83.jpg) |
+| Listening and Speaking · 文化园区导览 | 从对话获知场地、时间及游览办法，并核对实际可达的点位。 | — | [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/84.jpg) |
+| Reading and Writing · 旅行电邮 | 用路线、体验和随后看到的细节说明旅行印象。 | 给不同读者重写同一段游记。 | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/85.jpg) |
+| Expanding Your World · 国际公园 | 用可定位的保护和参观信息解释公园的用途。 | — | [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/87.jpg) |
+
+### Workbook · Unit 4 Body Language
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 区分与动作、情绪和理解有关的同根词形。 | — | [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/89.jpg) |
+| Using Structures · -ing 作宾语 | 核对 -ing 形式的位置及实际含义。 | — | [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/90.jpg) |
+| Using Structures · -ing 作表语 | 辨认表示职责或常做活动的表语。 | — | [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/90.jpg) |
+| Listening and Speaking · 动作的访谈解释 | 先记录观察到的动作，再听核实后的解释。 | — | [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/91.jpg) |
+| Reading and Writing · 动物行为信号 | 从场合及后续行动对照对一种动作的不同解释。 | — | [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/92.jpg) |
+| Expanding Your World · 表演动作 | 按可见动作和镜头次序解释表演如何传达情境。 | — | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/94.jpg) |
+
+### Workbook · Unit 5 Working the Land
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 按农事行动、量度与环境条件整理词汇。 | — | [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/96.jpg) |
+| Using Structures | 用主语从句说明实际已知、仍待确定或要评价的内容。 | — | [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/97.jpg) |
+| Listening and Speaking · 农业创新 | 听清对比对象、数量和共同条件，核对产量解释。 | — | [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/98.jpg) |
+| Reading and Writing · 农村实践 | 对比行动能解决的需要、实际投入和已有证据。 | — | [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/99.jpg) |
+| Expanding Your World · 农业办法 | 按共同范围比较一种做法在本地可能适用的条件。 | — | [第 94 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/101.jpg) |
+
+### Appendices
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Notes · 人物及课文背景 | 从课文注释定位人物、年代和需要另查的事实。 | — | [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/103.jpg) |
+| Grammar · 非限制性关系从句 | 检查补充说明的人、地和时间，核对标点与所指。 | — | [第 103 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/110.jpg) |
+| Grammar · 将来进行时 | 以未来指定时点辨别届时正在发生的事。 | — | [第 103 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/110.jpg) |
+| Grammar · -ing 作主语 | 核对活动作主语时的表达功能和主谓一致。 | — | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/111.jpg) |
+| Grammar · -ing 作宾语与表语 | 按语境区别动词带的成分和说明身份或活动的成分。 | — | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/111.jpg) |
+| Grammar · 主语从句 | 检查形式主语与后置从句，以及从句内外的关系。 | — | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/112.jpg) |
+| Words and Expressions in Each Unit | 以单元词表核对词形、词性和实际用法的联系。 | — | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/113.jpg) |
+| Vocabulary · 总词表 | 结合释义、标音和词性标签选择符合语境的条目。 | — | [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/119.jpg) |
+| Irregular Verbs · 第 119 页词形 | 逐词查练印刷页中的原形、过去式和过去分词。 | — | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/126.jpg) |
+| Irregular Verbs · 第 119 页变体 | 核对并列变体的使用位置，参照同册已核词例。 | — | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/126.jpg) |
+| Irregular Verbs · 第 120 页词形 | 逐词查练印刷页中的原形、过去式和过去分词。 | — | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/127.jpg) |
+| Irregular Verbs · 第 120 页变体 | 核对并列变体的使用位置，参照同册已核词例。 | — | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/127.jpg) |
+| Irregular Verbs · read 的三列读音 | 对照原形、过去式和过去分词的实际读音。 | — | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/127.jpg) |
+
+动词附录共 114 个原形，其中第 119 页 66 项、第 120 页 48 项。
+
+## 选择性必修第二册
+
+89 处栏目，关联 33 个知识点和 211 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978066.shtml)
+
+### Unit 1 Science and Scientists
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 科学问题 | 先提出可区分的解释，再思考哪项记录可以检验。 | — | [第 1 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/8.jpg) |
+| Reading and Thinking · 科学调查 | 把地图记录与调查问题、解释和核查步骤对应。 | — | [第 2 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/9.jpg) |
+| Reading and Thinking · 证据支持的范围 | 区分初步处理与经多来源核实的结论。 | — | [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/10.jpg) |
+| Learning About Language · 词根词缀 | 用词缀、句中功能和释义检验同根词的关系。 | — | [第 4 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/11.jpg) |
+| Learning About Language · 表语从句 | 区别句子给出定义、解释或仍待回答的问题。 | — | [第 5 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/12.jpg) |
+| Using Language · 科学馆经历 | 听讲解记下展台的观察条件、实际结果和仍待验证的解释。 | 模拟展台讲解并用听者复述检查说明。 | [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/13.jpg) |
+| Using Language · 科学家与科学精神 | 比较人物的具体行动、困难和有证据的贡献。 | 写独立议论文，并给至少一个例证留出处。 | [第 8 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/15.jpg) |
+| Assessing Your Progress · 科学用词和表语 | 在报告语境中核对事实、解释和问项的词句。 | — | [第 10 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/17.jpg) |
+| Project · 换一种检验办法 | 提出能用不同结果区分两种解释的检验方案。 | 小组展示比较条件，请另一组复述如何区分解释。 | [第 11 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/18.jpg) |
+| Video Time · 探索的理由 | 从发言人所述例子核查理由，区分报道者表述。 | — | [第 12 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/19.jpg) |
+
+### Unit 2 Bridging Cultures
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 交流经历 | 把个人经历放到项目阶段和共同规则中理解。 | — | [第 13 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/20.jpg) |
+| Reading and Thinking · 交流项目与调整 | 从长句和段落提取陌生任务、适应办法和适用班级。 | — | [第 14 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/21.jpg) |
+| Learning About Language · 定义和派生 | 利用语境、词性和同词族表达准确完成定义。 | — | [第 16 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/23.jpg) |
+| Learning About Language · 主语从句 | 区分整句作主语、形式主语与正文重点。 | — | [第 17 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/24.jpg) |
+| Learning About Language · 名词性从句复习 | 根据从句作用确定它是补出一个内容还是限定所指。 | — | [第 17 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/24.jpg) |
+| Using Language · 交流学习访谈 | 抓住学习项目的规定、经验和跨文化误会的核实线索。 | 向同伴提出一条针对项目条件的追问。 | [第 18 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1756191755236/transcode/image/25.jpg) |
+| Pronunciation · 弱读和连贯听辨 | 在自然语速下找回较轻的小词，用上下文核实意思。 | 换一段对话练适当弱读，由听者复述。 | [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1756191755236/transcode/image/26.jpg) |
+| Using Language · 留学观点信 | 用例证和条件阐明判断，回应对方真正的顾虑。 | 为指定读者独立写一封论证信并修改一处理由。 | [第 20 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/27.jpg) |
+| Assessing Your Progress · 从句与连接 | 核查前后信息的指代和承接，让连接方式保持逻辑关系。 | — | [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/29.jpg) |
+| Project · 给交流生介绍学校 | 用明确日期、地点和适用对象介绍入校信息。 | 让两位假想来访者根据介绍问出各自所需信息。 | [第 23 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/30.jpg) |
+| Video Time · 在中国学习的经历 | 对比四位学生的实际经历并保留个人范围。 | — | [第 24 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/31.jpg) |
+
+### Unit 3 Food and Culture
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 饮食与文化 | 按菜品、场合和人群说明饮食现象的资料范围。 | — | [第 25 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/32.jpg) |
+| Reading and Thinking · 饮食与地域 | 借因果和地域线索辨认用料变化、饮食经历与起源说法。 | — | [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/33.jpg) |
+| Learning About Language · 菜品词义和搭配 | 按风味、食物类型与用途整理词汇并检查上下文。 | — | [第 28 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/35.jpg) |
+| Learning About Language · 过去完成时 | 按先发生的过去动作和后来时间点选择完成表达。 | — | [第 29 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/36.jpg) |
+| Learning About Language · 过去完成时被动 | 突出已处理的对象，交代处理先于哪个过去事件。 | — | [第 29 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/36.jpg) |
+| Using Language · 与朋友点菜 | 从菜单和对话核实实际供应、替换条件与最后所点。 | 交换一项供应条件，让同伴用英语重新确认。 | [第 30 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/37.jpg) |
+| Using Language · 饮食主题说明 | 按小标题提取主张、例子和比较条件。 | 根据虚构饮食记录写一段限于材料的说明。 | [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/39.jpg) |
+| Assessing Your Progress · 饮食词汇与时间线 | 核对有关准备、尝试和完成状态的用词与时态。 | — | [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1756191755236/transcode/image/41.jpg) |
+| Project · 餐厅策划 | 让菜品说明保留来源和配料，用适合读者的表述。 | 制作一个英中简菜单并让同伴核实一项配料。 | [第 35 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/42.jpg) |
+| Video Time · 迁居者的饮食 | 区分视频里个人偏好和材料能证明的菜品变化。 | — | [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/43.jpg) |
+
+### Unit 4 Journey Across a Vast Land
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 路线和时刻 | 区分所经站点、进入时区和用时。 | — | [第 37 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/44.jpg) |
+| Reading and Thinking · 加拿大铁路旅行 | 用行程图、时间和连接语确认地点与经历的顺序。 | — | [第 38 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/45.jpg) |
+| Learning About Language · 路程中的搭配 | 按客观情况选择表示旅程、景物和观察的搭配。 | — | [第 40 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/47.jpg) |
+| Learning About Language · 过去分词和 -ing | 用动作实施者及先后关系区别两类分词。 | — | [第 41 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/48.jpg) |
+| Using Language · 旅途见闻与交谈 | 按说话人实际经历核对地点、时间和改线后的安排。 | — | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/49.jpg) |
+| Using Language · 旅行邮件 | 把路线、最初印象和后来的信息按观察位置组织。 | 给读者写一封独立旅行邮件，保留所见与转述的区别。 | [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/51.jpg) |
+| Assessing Your Progress · 旅途词形 | 根据句法和表达目的选动词、分词或其它词形。 | — | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/53.jpg) |
+| Project · 设计长线旅行 | 根据地图、日程、时区和实际可达条件调整计划。 | 请另一组用路线卡核对两个换乘条件。 | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/54.jpg) |
+| Video Time · 魁北克见闻 | 比较旅行者初印象和之后看到的实际材料。 | — | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/55.jpg) |
+
+### Unit 5 First Aid
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 应急交接 | 辨认应交接的可观察信息、时间和地点。 | — | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/56.jpg) |
+| Reading and Thinking · 应急说明的结构 | 从小标题识别概述、观察与交接流程，找到所需字段。 | — | [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/57.jpg) |
+| Learning About Language · 描述所见的词语 | 根据定义、词性和所见事实选择英文用语。 | — | [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/59.jpg) |
+| Learning About Language · -ing 复习 | 判断 -ing 在结构和情境中承担的作用。 | — | [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/60.jpg) |
+| Using Language · 听应急通话 | 记录已观察内容、准确地点和仍需核实的信息。 | 用虚构情境练联络和复述，由教师按语言清晰度核对。 | [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/61.jpg) |
+| Using Language · 复述指令 | 听清编号、行动顺序及负责跟进的人。 | — | [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/62.jpg) |
+| Using Language · 应急叙述 | 写明事件、观察、报告与后续状态，保留不知道的原因。 | 用虚构情境独立写叙事，再按原记录互查。 | [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/63.jpg) |
+| Assessing Your Progress · -ing 与应急叙述 | 检查谁在做什么和已发生的先后。 | — | [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/65.jpg) |
+| Project 1 · 通俗说明与交接 | 用准确的位置和观察记录作英语模拟交接。 | 课堂由教师组织依照现行指导的实际训练，另核英语信息传递。 | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/66.jpg) |
+| Project 2 · 物品和清单 | 用标签、状态、检查时间和管理者写可维护的清单。 | 给清单加核对日期和专人字段，交另一组检查可读性。 | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/66.jpg) |
+| Video Time · 救援报道 | 区分影片展示的行动、材料支持的结果和旁白的评价。 | — | [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/67.jpg) |
+
+### Workbook · Unit 1 Science and Scientists
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 用词族关系和例句澄清科学说明中的术语。 | — | [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/68.jpg) |
+| Using Structures | 通过表语从句交代说明、定义或开放问题。 | — | [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/69.jpg) |
+| Listening and Speaking · 比较现象 | 听实验条件与观察，再向同伴指出尚可检验的解释。 | — | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/70.jpg) |
+| Reading and Writing · 人工智能的范围 | 把作者的论据、竞争解释与可观察结果分开。 | — | [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/71.jpg) |
+| Expanding Your World · 人物与作品 | 从叙述里的行动和修订记录评价人物贡献。 | — | [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/73.jpg) |
+
+### Workbook · Unit 2 Bridging Cultures
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 用词根词缀和实际句意决定名词或动词。 | — | [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/75.jpg) |
+| Using Structures | 核对名词性从句在句内担任的位置。 | — | [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/76.jpg) |
+| Listening and Speaking · 文化场馆见闻 | 沿不同发言人和地点核实个人体验及访客条件。 | — | [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/77.jpg) |
+| Reading and Writing · 来华学生经历 | 区分个人经历、资料中可比较的要求和后续计划。 | — | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/78.jpg) |
+| Expanding Your World · 工程人物经历 | 用具体学习、合作与实际工作说明人物贡献。 | — | [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/80.jpg) |
+
+### Workbook · Unit 3 Food and Culture
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 按食物用途、风味和做法解释词语分组。 | — | [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/82.jpg) |
+| Using Structures | 区分到访之前已处理的事项及后续行动。 | — | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/83.jpg) |
+| Listening and Speaking · 餐厅对话 | 查清参与人的点餐意向和餐厅实际提供的项目。 | — | [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/84.jpg) |
+| Reading and Writing · 便利食品的评价 | 按作者提供的比较判断好处、局限与时间范围。 | — | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/85.jpg) |
+| Expanding Your World · 产地与餐桌 | 沿来源、配方和参与方区分产地故事与已有证据。 | — | [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/87.jpg) |
+
+### Workbook · Unit 4 Journey Across a Vast Land
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 把行程词汇和观察者实际体验相配。 | — | [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/89.jpg) |
+| Using Structures | 根据动作执行者和同时发生关系校对分词。 | — | [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/90.jpg) |
+| Listening and Speaking · 访问旅人 | 按地点、时点和受访人经历作英语笔记。 | — | [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/91.jpg) |
+| Reading and Writing · 旅行人物记录 | 把人的经历、侧面资料和可查地点日期对照。 | — | [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/92.jpg) |
+| Expanding Your World · 历史旅行经历 | 从叙述里核对行动、天气或路线限制和实际结果。 | — | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/94.jpg) |
+
+### Workbook · Unit 5 First Aid
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 用定义和场景词核对报告事项的词性与对象。 | — | [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/96.jpg) |
+| Using Structures | 在连贯报告里检查 -ing 成分的用途。 | — | [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/97.jpg) |
+| Listening and Speaking · 听顺序和交接 | 从口头说明归纳关键先后和应当由谁跟进。 | — | [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/98.jpg) |
+| Reading and Writing · 家庭安全手册 | 扫读手册小标题、适用对象和每栏信息。 | — | [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/99.jpg) |
+| Expanding Your World · 救助组织记录 | 依文字中的时间、任务和来源辨别事实与评价。 | — | [第 94 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/101.jpg) |
+
+### Appendices
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Notes · 课文作者、人物和概念 | 按阅读目的查课文注释并核对人物、地点或定义的来源。 | — | [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/103.jpg) |
+| Grammar · 名词性从句 | 区别名词性从句补充的定义和仍待回答的问题。 | — | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/112.jpg) |
+| Grammar · 过去完成时 | 把同处过去的两个动作按参照点排列。 | — | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/112.jpg) |
+| Grammar · 过去完成时被动 | 用已处理对象作主语，交代它早于哪个过去参照。 | — | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/113.jpg) |
+| Grammar · 过去分词和 -ing | 按主语与从属动作的关系区别两类分词。 | — | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/113.jpg) |
+| Grammar · -ing 形式复习 | 借上下文判断 -ing 形式所处的位置及其含义。 | — | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/114.jpg) |
+| Words and Expressions in Each Unit | 在单元词表中按用途整理词语并回查语境。 | — | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/115.jpg) |
+| Vocabulary · 总词表 | 用音标、词性与释义核对想使用的词条。 | — | [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/122.jpg) |
+| Irregular Verbs · 第 122 页词形 | 逐词查练印刷页中的原形、过去式和过去分词。 | — | [第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/129.jpg) |
+| Irregular Verbs · 第 122 页变体 | 核对并列变体的使用位置，参照同册已核词例。 | — | [第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/129.jpg) |
+| Irregular Verbs · 第 123 页词形 | 逐词查练印刷页中的原形、过去式和过去分词。 | — | [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/130.jpg) |
+| Irregular Verbs · 第 123 页变体 | 核对并列变体的使用位置，参照同册已核词例。 | — | [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/130.jpg) |
+| Irregular Verbs · read 的三列读音 | 对照原形、过去式和过去分词的实际读音。 | — | [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/130.jpg) |
+
+动词附录共 121 个原形，其中第 122 页 66 项、第 123 页 55 项。
+
+## 选择性必修第三册
+
+86 处栏目，关联 28 个知识点和 204 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=671e59b0-608f-49c6-8f23-e076decf27e2&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978069.shtml)
+
+### Unit 1 Art
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 看作品和看说明 | 区分作品上可观察的特征与解说提出的背景或用途。 | — | [第 1 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/8.jpg) |
+| Reading and Thinking · 西方绘画风格 | 依小标题与时间找出画面、流派和观察者说明的变化。 | — | [第 2 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/9.jpg) |
+| Learning About Language · 艺术用词 | 按作品、媒介、展出或评价功能分组并回句核实。 | — | [第 4 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/11.jpg) |
+| Learning About Language · 不定式作表语 | 识别表示目标或计划的表语，区别已经发生的事。 | — | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/12.jpg) |
+| Using Language · 艺术讲解的结构线索 | 听发言中的起点、例子、回扣和下一议题，做分层笔记。 | — | [第 6 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/13.jpg) |
+| Using Language · 展览公告 | 把作品日期、展示范围、开放时间与入场条件放在对应栏。 | 写一版公告，请另一组按它规划实际来访安排。 | [第 8 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/15.jpg) |
+| Assessing Your Progress · 展览语境与构式 | 用不定式说明活动目标，并检查现有安排和目标的差别。 | — | [第 10 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/17.jpg) |
+| Project · 艺术家访谈 | 围绕作品与实际创作经历准备可核实的问题。 | 轮流扮访谈者和创作者，让听众复述证据。 | [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/18.jpg) |
+| Video Time · 画卷中的场景 | 区分画卷细节、讲解者解释和可用来核对的材料。 | 以画中一处和讲解一处分别支持自己的说明。 | [第 12 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/19.jpg) |
+
+### Unit 2 Healthy Lifestyle
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 习惯与可观察的变化 | 区分长期习惯、当日条件和个人感受。 | — | [第 13 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/20.jpg) |
+| Reading and Thinking · 习惯如何改变 | 用段落主旨区分已有经验、实际试行和泛化判断。 | — | [第 14 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/21.jpg) |
+| Learning About Language · 习惯搭配 | 辨认习惯的触发、行动、反馈与改变，并检查同词不同搭配。 | — | [第 16 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/23.jpg) |
+| Learning About Language · 不定式作主语 | 用不定式或形式主语表示何种行动在指定条件下可行。 | — | [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/24.jpg) |
+| Using Language · 给改变习惯的建议 | 辨认谈话里的记录、意见、现实条件和可尝试的下一步。 | 对两种时间限制各写一份建议，并说明应怎样回顾。 | [第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/25.jpg) |
+| Using Language · 给编辑的信 | 用个人问题、尝试、改变与仍需核实的证据写一封来信。 | 独立写信后检查主张所涵盖的人、次数和时间。 | [第 20 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/27.jpg) |
+| Assessing Your Progress · 习惯语境中的不定式 | 用不定式表明行动的主体、条件和实际困难。 | — | [第 22 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/29.jpg) |
+| Project · 生活习惯调查 | 用中性问题与有效分母组织调查和报告。 | 用模拟或匿名数据制表，保留原题和样本说明。 | [第 23 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/30.jpg) |
+| Video Time · 从说明里核对健康主张 | 分别记录视频所说的观察、条件和解释。 | 列出一项需要另查原研究的判断。 | [第 24 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/31.jpg) |
+
+### Unit 3 Environmental Protection
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 人与环境范围 | 比较环境资料前核对地点、指标和统计边界。 | — | [第 25 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/32.jpg) |
+| Reading and Thinking · 气候与图表证据 | 把图中趋势、实物记录和正文的解释配对，保留数据范围。 | — | [第 26 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/33.jpg) |
+| Learning About Language · 环境词和动作 | 根据动作、对象和报告含义选择适当词形。 | — | [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/35.jpg) |
+| Learning About Language · 直接和间接引语 | 转述时保留原说话人、时间、所指，以及建议或要求的力度。 | — | [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/36.jpg) |
+| Using Language · 寻找环境采访要点 | 根据采访还原数据的位置、时间窗和待验证解释。 | — | [第 30 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/37.jpg) |
+| Using Language · 信息整理与转述 | 把专家观察、解释、建议和证据各归在相应位置。 | — | [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/38.jpg) |
+| Using Language · 环境报告 | 用共同范围对齐措施、前后记录和仍待核实的因果解释。 | 写一份短报告，给结论注明统计边界和可回查的数据。 | [第 32 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/39.jpg) |
+| Assessing Your Progress · 环境语境中的转述 | 保留报道中的语气、时点和对象。 | — | [第 34 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/41.jpg) |
+| Project · 拟环境提案 | 用同口径资料比较可行行动，并列出验证后续结果的方法。 | 分角色评议，说明哪条数据会改变取舍。 | [第 35 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/42.jpg) |
+| Video Time · 绿色校园 | 把画面显示的做法与可据以比较的指标分别记录。 | — | [第 36 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/43.jpg) |
+
+### Unit 4 Adversity and Courage
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 困难、决定和结果 | 从同一事件中的多方行动判断可证的取舍。 | — | [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/44.jpg) |
+| Reading and Thinking · 远征日志 | 按叙事视角和日期区分当事人的行动、感受与限制。 | — | [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/45.jpg) |
+| Learning About Language · 人物与经历用词 | 根据语境区分评价、动机和可直接观察的行动。 | — | [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/47.jpg) |
+| Learning About Language · 现在完成进行时 | 按延续时段和行动描述辨认进行中的记录，区分完成件数。 | — | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/48.jpg) |
+| Using Language · 远征选择和因果 | 凭实际限制和后来调整，比较不同主体对成效的描述。 | 每组选一个方案，并说明对应的实地限制和理由。 | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/49.jpg) |
+| Using Language · 续写坚持与协作 | 对照两份经历判断哪些贡献或结果可用来支持评价。 | 写短评并留两条来自不同叙述人的事例。 | [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/51.jpg) |
+| Assessing Your Progress · 时态和远征记录 | 核对报道时态能否保留活动持续、反复和结果。 | — | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/53.jpg) |
+| Project · 报告坚持的人物 | 用带出处的具体行动与改变写可核实的人物评价。 | 实际展示接受追问，记录自己后来更正的一项。 | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/54.jpg) |
+| Video Time · 探险中的选择 | 在多种环境条件下理解行动的实际结果。 | — | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/55.jpg) |
+
+### Unit 5 Poems
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 趣味、声音和图景 | 以诗中具体意象解释可支持的读法。 | — | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/56.jpg) |
+| Reading and Thinking · 多种英语诗歌体式 | 比较诗行、重复、拟音和意象的安排，再在选定体式内修改。 | — | [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/57.jpg) |
+| Learning About Language · 韵脚和选词 | 从录音和词形核对押韵声音，说明重复起句的作用。 | — | [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/59.jpg) |
+| Learning About Language · 关系从句复习 | 用关系词连接说明，核对它在从句中的作用。 | — | [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/60.jpg) |
+| Learning About Language · 补充关系从句 | 检验关系词回指一个名词还是整件事。 | — | [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/60.jpg) |
+| Using Language · 诗歌比赛通报 | 听清投稿体式、数量、时限与仍缺材料。 | — | [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/61.jpg) |
+| Using Language · 鼓励与反馈 | 从对话核实听者赞赏的一处和说话者可以再改的一处。 | — | [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/62.jpg) |
+| Using Language · 写一首短诗 | 依据选定体式保留一处意象和说话视角，检查改稿。 | 独立写作并朗读，让同伴依据具体词行反馈。 | [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/63.jpg) |
+| Assessing Your Progress · 诗歌用词和说明 | 用可听韵脚和重复检验对作品的判断。 | — | [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/65.jpg) |
+| Project · 组织诗歌比赛 | 给不同体式的作品说明可检验提交条件和读者需要。 | 实际朗读和同伴评价以作品与录音留证。 | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/66.jpg) |
+| Video Time · 诗人的行迹 | 把生平地点和材料中的诗句及背景解释联系起来。 | — | [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/67.jpg) |
+
+### Workbook · Unit 1 Art
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 按媒介、作品特征和展览活动归类词汇。 | — | [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/68.jpg) |
+| Using Structures | 保留艺术项目实际目标，核对不定式作表语。 | — | [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/69.jpg) |
+| Listening and Speaking · 艺术的目的 | 听策展、作者或观众看法，用例子说明立场。 | — | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/70.jpg) |
+| Reading and Writing · 作品与创作经历 | 按有来源的作品和活动支持关于创作者的陈述。 | — | [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/71.jpg) |
+| Expanding Your World · 雕塑与观看 | 结合展出位置与作品实际特征讨论可证的解释。 | — | [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/73.jpg) |
+
+### Workbook · Unit 2 Healthy Lifestyle
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 核对小习惯、活动条件和反馈的惯用搭配。 | — | [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/75.jpg) |
+| Using Structures | 用不定式构式准确表达尝试行动与可行条件。 | — | [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/76.jpg) |
+| Listening and Speaking · 习惯实践 | 借听记核对建议与听者的实际条件。 | — | [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/77.jpg) |
+| Reading and Writing · 一段习惯改变经历 | 按先后和可观察变化撰写意见，控制推断范围。 | — | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/78.jpg) |
+| Expanding Your World · 行动及处境 | 从角色的话、做法和已知结果解读实际意图。 | — | [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/80.jpg) |
+
+### Workbook · Unit 3 Environmental Protection
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 区分同主题词中所指的过程、变化和限制。 | — | [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/82.jpg) |
+| Using Structures | 转述请求、建议和补充事实时保留原话力度。 | — | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/83.jpg) |
+| Listening and Speaking · 对照环境记录 | 听访谈或讲解后按可比条件整理信息。 | — | [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/84.jpg) |
+| Reading and Writing · 废物管理 | 用共同口径比较实际变化及政策效果可归因的范围。 | — | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/85.jpg) |
+| Expanding Your World · 能源比较 | 以共同单位及影响范围核对两种方案。 | — | [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/87.jpg) |
+
+### Workbook · Unit 4 Adversity and Courage
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 据事件和说话人态度选择词根加词缀的形式。 | — | [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/89.jpg) |
+| Using Structures | 用现在完成进行时交代目前仍持续的活动。 | — | [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/90.jpg) |
+| Listening and Speaking · 应对困难 | 对照材料中的实际行动和竞争解释。 | — | [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/91.jpg) |
+| Reading and Writing · 人物跨过困难 | 用具体选择和后来结果支持对人物的判断。 | — | [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/92.jpg) |
+| Expanding Your World · 人物在逆境中的视角 | 以能追溯到文本的行动解释角色态度。 | — | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/94.jpg) |
+
+### Workbook · Unit 5 Poems
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 从字形、语义、词性和诗中用法辨认词族成员。 | — | [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/96.jpg) |
+| Using Structures | 用关系词补充人物、时间和地点的细节。 | — | [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/97.jpg) |
+| Listening and Speaking · 朗读的节奏 | 对照不同段落的可听押韵和重复安排。 | 换一段诗让同伴标出韵脚与停顿。 | [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/98.jpg) |
+| Reading and Writing · 古典诗及其英语表达 | 比较体式、行数和意象，用原有景物约束改写。 | — | [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/99.jpg) |
+| Expanding Your World · 诗意和声音 | 用一处景物、声音或说话者行动比较两种有据读法。 | — | [第 94 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/101.jpg) |
+
+### Appendices
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Notes · 作品、事件与课文背景 | 按课文问题检查注释证据能解释哪个术语或事件。 | — | [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/103.jpg) |
+| Grammar · 不定式作表语 | 用不定式说明职责、活动目标或拟做的事。 | — | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/111.jpg) |
+| Grammar · 不定式作主语 | 检查行动者、形式主语和实际语义关系。 | — | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/111.jpg) |
+| Grammar · 直接与间接引语 | 对齐时间、所指和原引语的力度。 | — | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/111.jpg) |
+| Grammar · 现在完成进行时 | 区别持续行动、反复活动与目前已有结果。 | — | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/112.jpg) |
+| Grammar · 定语从句 | 判断先行词与关系词在从句中的作用。 | — | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/112.jpg) |
+| Words and Expressions in Each Unit | 为艺术、习惯或环境话题复核本单元所列词形。 | — | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/113.jpg) |
+| Vocabulary · 总词表 | 核对词序、读音和词义所适用的场合。 | — | [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/119.jpg) |
+| Irregular Verbs · 第 119 页词形 | 逐词查练印刷页中的原形、过去式和过去分词。 | — | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/126.jpg) |
+| Irregular Verbs · 第 119 页变体 | 核对并列变体的使用位置，参照同册已核词例。 | — | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/126.jpg) |
+| Irregular Verbs · 第 120 页词形 | 逐词查练印刷页中的原形、过去式和过去分词。 | — | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/127.jpg) |
+| Irregular Verbs · 第 120 页变体 | 核对并列变体的使用位置，参照同册已核词例。 | — | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/127.jpg) |
+| Irregular Verbs · read 的三列读音 | 对照原形、过去式和过去分词的实际读音。 | — | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/127.jpg) |
+
+动词附录共 124 个原形，其中第 119 页 66 项、第 120 页 58 项。
+
+## 选择性必修第四册
+
+89 处栏目，关联 36 个知识点和 223 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f0829b2-fc05-479b-a51e-47f871598eba&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978072.shtml)
+
+### Unit 1 Science Fiction
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 虚构设定与现实 | 从故事给出的内部规则判断角色能得到的信息。 | — | [第 1 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/8.jpg) |
+| Reading and Thinking · 人与机器的关系 | 比较故事中人物的不同预期、行动和设定所限的结果。 | — | [第 2 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/9.jpg) |
+| Learning About Language · 科幻词语和搭配 | 根据动作、物件和评价词在句中的语法功能选择词形。 | — | [第 4 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/11.jpg) |
+| Learning About Language · 被动语态复习 | 区别过去某时正在处理的对象和此前处理完的对象。 | — | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/12.jpg) |
+| Learning About Language · 被动状态和结果 | 用动作对象作主语，按语境说明当前进程或已有结果。 | — | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/12.jpg) |
+| Using Language · 机器人与人工智能讨论 | 听发言者的转换和澄清，将主张、依据和新问题分别归位。 | 模拟圆桌，至少核实一项经过更正的原始信息。 | [第 6 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/13.jpg) |
+| Using Language · 写科幻短篇 | 用简明的内部规则约束人物看到的事实和可发生的后果。 | 独立续写并让同伴按故事设定检查一个结果。 | [第 8 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/15.jpg) |
+| Assessing Your Progress · 科幻叙述与被动表达 | 检查描述变化中的状态还是发生后的结果。 | — | [第 10 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/17.jpg) |
+| Project · 用故事说明装置的功能 | 论证一种假想装置的用途，列出尚需验证的条件。 | 制作纸面概念图并说明一处能力边界。 | [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/18.jpg) |
+| Video Time · 证据和猜想 | 先列出观察到的现象，再比较能区分两种解释的证据。 | — | [第 12 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/19.jpg) |
+
+### Unit 2 Iconic Attractions
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 标志性特征 | 按特征、地点及资料出处判断一个代表性介绍。 | — | [第 13 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/20.jpg) |
+| Reading and Thinking · 澳大利亚特色 | 在旅行博客中给地名、文化特征和现行观察各留出处。 | — | [第 14 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/21.jpg) |
+| Learning About Language · 地标词语 | 据介绍对象与句中功能选择词形和类别。 | — | [第 16 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/23.jpg) |
+| Learning About Language · 过去分词复习 | 按修饰与从属关系核对局部动作、主体和状态。 | — | [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/24.jpg) |
+| Using Language · 讨论地方代表性 | 对比不同发言人的选择标准，并核对能支持的证据。 | — | [第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/25.jpg) |
+| Using Language · 描述标志性动物 | 区分能够观察的特征、生活范围和仍需来源支持的判断。 | 写一段给新读者的介绍，请同伴核对图片说明所指。 | [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/27.jpg) |
+| Assessing Your Progress · 分词和特征描述 | 校对分词作修饰或说明背景时与所指事物的关系。 | — | [第 22 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/29.jpg) |
+| Project · 介绍本地地标 | 用带出处的地理、历史和访问条件制作场馆介绍。 | 给不同来访者两版介绍，检查有无需要补充定义的词。 | [第 23 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/30.jpg) |
+| Video Time · 节庆与社群 | 按参与群体、地点和活动说明文化景观，并保留可核查范围。 | — | [第 24 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/31.jpg) |
+
+### Unit 3 Sea Exploration
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 航路和资料 | 用时间、航路与文书证据分开可确认的事实与解释。 | — | [第 25 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/32.jpg) |
+| Reading and Thinking · 海上探索 | 先识别文章体裁与主旨，再扫读定位历史地点和事件。 | — | [第 26 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/33.jpg) |
+| Reading and Thinking · 航路的时点与证据 | 给航路、年代及后来的解释各列出可复查材料。 | — | [第 27 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/34.jpg) |
+| Learning About Language · 海洋题材搭配 | 借定义、词族和原句核对海洋材料中的准确用词。 | — | [第 28 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/35.jpg) |
+| Learning About Language · 不定式作宾语和宾补 | 分清谁承诺做某事和谁被邀请采取行动。 | — | [第 29 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/36.jpg) |
+| Learning About Language · 不定式与先后 | 区别报告时点和由不定式表达的更早活动。 | — | [第 29 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/36.jpg) |
+| Using Language · 海洋观察 | 从海上素材按对象、观测方式、时间日期及站点归类信息。 | — | [第 30 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/37.jpg) |
+| Using Language · 海洋探索观点文 | 判断两篇材料能否由图表支持，并用共同口径回应理由。 | 独立写观点文，把每条数字放回图表的限定范围。 | [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/39.jpg) |
+| Assessing Your Progress · 航海语境的不定式 | 核对不定式和资料标注怎样保留更早行动、来源及目的。 | — | [第 34 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/41.jpg) |
+| Project · 海洋宣传海报 | 把已确认的观察、有范围的结论与下一项调查计划分开呈现。 | 展示海报，说明两条结论分别依靠哪份资料。 | [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/42.jpg) |
+| Video Time · 科考船与海洋观察 | 区分航行路线、观测方式与影片实际记录的现象。 | — | [第 36 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/43.jpg) |
+
+### Unit 4 Sharing
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 共享和当地需求 | 用实际受助需求、交付能力和反馈区分不同方案。 | — | [第 37 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/44.jpg) |
+| Reading and Thinking · 志愿服务博客 | 阅读人物及当地细节，联系服务选择与具体条件。 | — | [第 38 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/45.jpg) |
+| Learning About Language · 服务词语搭配 | 据服务动作、对象与资源解释搭配，保留句中含义。 | — | [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/47.jpg) |
+| Learning About Language · 短语中心和修饰 | 看中心词和修饰关系，核对几个典型短语的形式。 | — | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/48.jpg) |
+| Learning About Language · 动词与介词短语 | 标完整动词组及介词短语，包括宾语的必要修饰。 | — | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/48.jpg) |
+| Using Language · 学生志愿工作访谈 | 听服务岗位要求，区分已有技能、可培训技能和时间条件。 | — | [第 42 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/49.jpg) |
+| Pronunciation · 句子重音和对比 | 在谈话中用词语对比和重音辨认具体强调的项目。 | 同伴读两个不同更正，请听者说明信息差异。 | [第 43 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/50.jpg) |
+| Using Language · 合作服务演讲 | 按需要、实际合作分工、交付条件和受众组织演讲。 | 向另一组展示并用真实岗位要求复核一个建议。 | [第 44 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/51.jpg) |
+| Assessing Your Progress · 事实与新闻措辞 | 按记录、引语与所能确认的服务效果修订语言。 | — | [第 46 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/53.jpg) |
+| Project · 志愿服务海报 | 把地点、活动条件和实际需要写成能执行的岗位邀请。 | 用两位读者角色测试海报是否给出实际可行动的信息。 | [第 47 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/54.jpg) |
+| Video Time · 跨地区志愿实践 | 从影片核对行动者、服务对象与可查的适用范围。 | — | [第 48 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/55.jpg) |
+
+### Unit 5 Launching Your Career
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| 单元导入 · 职业兴趣与依据 | 把兴趣、岗位要求和可证的已有经验列开。 | — | [第 49 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/56.jpg) |
+| Reading and Thinking · 职业探索 | 阅读试题、图表和说明，区分自评线索与现实岗位要求。 | — | [第 50 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/57.jpg) |
+| Learning About Language · 岗位词汇 | 用合适词形描述实际行动、经历、条件与学习目标。 | — | [第 52 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/59.jpg) |
+| Learning About Language · 长句复习 | 划分主句、并列、限定从句与条件，保留适用对象。 | — | [第 53 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/60.jpg) |
+| Using Language · 选择专业 | 听清各方理由、必要条件和可以训练的技能，再复述。 | — | [第 54 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/61.jpg) |
+| Using Language · 核对观点来源 | 按听读来源区分受访者自己的选择、转述意见和已公开的要求。 | 为两条观点说明谁说、查到哪里、还需确认什么。 | [第 55 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/62.jpg) |
+| Using Language · 申请信与简历 | 把岗位要求和能核实的可迁移经历对齐，说明需要补学的内容。 | 写虚构申请信，保留岗位标注和修订稿。 | [第 56 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/63.jpg) |
+| Assessing Your Progress · 句群的范围 | 核对主从结构保留了什么条件和适用范围。 | — | [第 58 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/65.jpg) |
+| Project · 未来职业演讲 | 在可核资料上解释职业排序，指出需学习的能力。 | 实际短讲并回应关于经历和条件的两个追问。 | [第 59 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/66.jpg) |
+| Video Time · 从兴趣到工作 | 用可见实践、投入和来源解释人物的发展。 | — | [第 60 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/67.jpg) |
+
+### Workbook · Unit 1 Science Fiction
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 用语境区分设备、行动、人物评价等词的实际作用。 | — | [第 61 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/68.jpg) |
+| Using Structures | 用被动形式介绍过去时点的情况，核对动作与主体。 | — | [第 62 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/69.jpg) |
+| Reading, Listening and Acting · 故事世界 | 听读故事的内部规则，区分旁观者与角色获得的信息。 | 分角色读自编情境，检查后一场关键线索来得是否合理。 | [第 63 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/70.jpg) |
+| Reading and Writing · 发现新场景 | 按故事设定判断人物注意到的线索和预计发现。 | — | [第 64 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/71.jpg) |
+| Expanding Your World · 科幻与已知现象 | 分清虚构前提、科学背景和文中假设。 | — | [第 66 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/73.jpg) |
+
+### Workbook · Unit 2 Iconic Attractions
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 按特色、位置、活动和访问分类组织词汇。 | — | [第 68 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/75.jpg) |
+| Using Structures | 用过去分词和相关构式澄清对象、状态和背景。 | — | [第 69 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/76.jpg) |
+| Listening and Speaking · 景点说明 | 把观众需求和照片、口述中支持的目的地对齐。 | — | [第 70 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/77.jpg) |
+| Reading and Writing · 饮食和待客方式 | 按活动、菜肴及参与者经历限定文化说明。 | — | [第 71 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/78.jpg) |
+| Expanding Your World · 地域特色 | 选择带地点和观察范围的材料说明某个代表性特征。 | — | [第 73 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/80.jpg) |
+
+### Workbook · Unit 3 Sea Exploration
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 结合定义和航海活动情境核对词语。 | — | [第 75 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/82.jpg) |
+| Using Structures | 在对话中比较不定式的动作发生时间和实际作用。 | — | [第 76 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/83.jpg) |
+| Listening and Speaking · 海洋新闻事实范围 | 在简报中区分观察、范围和读者对事实的扩大。 | — | [第 77 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/84.jpg) |
+| Reading and Writing · 海洋塑料问题 | 查表说明污染数据覆盖的空间和时间，再比较方案。 | — | [第 78 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/85.jpg) |
+| Expanding Your World · 海洋诗歌 | 根据意象及声音比较诗中对大海的感受。 | — | [第 80 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/87.jpg) |
+
+### Workbook · Unit 4 Sharing
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 把服务时行动、接收方、物资和反馈各归入适合类别。 | — | [第 82 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/89.jpg) |
+| Using Structures | 用并列短语写清多个服务事项及共同或各自的修饰范围。 | — | [第 83 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/90.jpg) |
+| Listening and Speaking · 公益项目访谈 | 记录服务对象、可提供资源和项目仍需落实的条件。 | — | [第 84 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/91.jpg) |
+| Reading and Writing · 选择有实际用途的赠予 | 按资料比较不同接受者的实际需要而归纳选择条件。 | — | [第 85 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/92.jpg) |
+| Expanding Your World · 公益行动与见闻 | 对照叙述者记载的需求和行动范围。 | — | [第 87 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/94.jpg) |
+
+### Workbook · Unit 5 Launching Your Career
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Using Words and Expressions | 核对岗位说明和职业经历叙述里的词形。 | — | [第 89 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/96.jpg) |
+| Using Structures | 拆分通知长句中的参与对象、时间和先决条件。 | — | [第 90 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/97.jpg) |
+| Listening and Speaking · 职业咨询 | 提出切实问题核对已有经历、必需条件和可训练技能。 | — | [第 91 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/98.jpg) |
+| Reading and Writing · 练习、经验和结果 | 根据文章中的具体证据回应关于经验和表现的说法。 | — | [第 92 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/99.jpg) |
+| Expanding Your World · 职业选择的经历 | 从实际经历中找出可转移能力及仍需积累的经验。 | — | [第 94 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/101.jpg) |
+
+### Appendices
+
+| 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
+| --- | --- | --- | --- |
+| Notes · 术语、场景及资料补释 | 用补释查找文本中可核的术语、地点或事件信息。 | — | [第 96 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/103.jpg) |
+| Grammar · 被动语态 | 根据时间和角色核对动作对象在被动句中的位置。 | — | [第 102 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/109.jpg) |
+| Grammar · 过去分词 | 按构式判断分词指向的对象和同时成立的背景。 | — | [第 102 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/109.jpg) |
+| Grammar · 不定式 | 区分先于报道发生的事与用于说明目标的事。 | — | [第 103 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/110.jpg) |
+| Grammar · 短语 | 找出不同短语的完整范围并辨认句内作用。 | — | [第 104 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/111.jpg) |
+| Grammar · 长难句 | 划分主句、附加说明、并列条件和各自适用范围。 | — | [第 105 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/112.jpg) |
+| Words and Expressions in Each Unit | 按单元和中心词复核形态、释义与搭配。 | — | [第 106 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/113.jpg) |
+| Vocabulary · 总词表 | 在词表中按词性和释义校验目标词。 | — | [第 111 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/118.jpg) |
+| Irregular Verbs · 第 117 页词形 | 逐词查练印刷页中的原形、过去式和过去分词。 | — | [第 117 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/124.jpg) |
+| Irregular Verbs · 第 117 页变体 | 核对并列变体的使用位置，参照同册已核词例。 | — | [第 117 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/124.jpg) |
+| Irregular Verbs · 第 118 页变体 | 核对并列变体的使用位置，参照同册已核词例。 | — | [第 118 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/125.jpg) |
+| Irregular Verbs · 第 118 页词形 | 逐词查练印刷页中的原形、过去式和过去分词。 | — | [第 118 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/125.jpg) |
+| Irregular Verbs · read 的三列读音 | 对照原形、过去式和过去分词的实际读音。 | — | [第 118 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/125.jpg) |
+
+动词附录共 129 个原形，其中第 117 页 65 项、第 118 页 64 项。
