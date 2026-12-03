@@ -3,7 +3,7 @@
 本册采用教育科学出版社与外语教学与研究出版社联合出版的版本，程晓堂主编。国家平台于 2026 年 8 月 27 日上架。平台图号为印刷页加六。五个单元为印刷第 2–81 页，复习为第 82–87 页。
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1bdbefe3-2fdb-68fe-fc4f-88bd8522733c&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/1bdbefe3-2fdb-68fe-fc4f-88bd8522733c.json) · [范围与顺序上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1bdbefe3-2fdb-68fe-fc4f-88bd8522733c.t/zh-CN/1787795179803/transcode/image/6.jpg) · [范围与顺序下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1bdbefe3-2fdb-68fe-fc4f-88bd8522733c.t/zh-CN/1787795179803/transcode/image/7.jpg)
 
-筛选「初中」「八年级」「外研版初中英语（五四学制·新教材）」「八年级上册」，可选 137 处教材栏目和 106 个不规则动词入口。全册当前关联 52 个知识点、318 道唯一诊断题和 27 段录音。 [录音脚本](../audio/AUDIO-SOURCES.md#外研版五四学制八年级英语上册诊断音频)
+筛选「初中」「八年级」「外研版初中英语（五四学制·新教材）」「八年级上册」，可从 137 处教材栏目、106 个不规则动词入口和 444 个词汇附录入口开始作答。全册 687 个入口关联 94 个知识点、790 道唯一诊断题和 27 段录音。 [录音脚本](../audio/AUDIO-SOURCES.md#外研版五四学制八年级英语上册诊断音频)
 
 ## Unit 1 What is art?
 
@@ -181,7 +181,9 @@
 
 第 127–132 页的不规则动词表共 107 行。am/is 和 are 两行合用 be 题组，可逐项练习 106 个词。speed 保留 sped 和 speeded 两种写法。bear 这一栏列 borne，hide 这一栏列 hidden。 [不规则动词原页和词形](english-junior-fltrp-54-grade8-upper-verbs.json)
 
-单元词表（第 110–116 页）、专名（第 117–118 页）和 A–Z（第 119–126 页）已有代表性栏目，逐词诊断待补齐。
+第 110–116 页有 208 个单元词项，第 117–118 页有 28 个专名和术语。第 119–126 页 A–Z 覆盖同一批 208 个单元词项，可按原页检索，每个词在两处入口使用同一组基础题和迁移题。词汇附录关联 472 道唯一诊断题，其中新编 330 道、复用 142 道。 [词汇、专名和 A–Z 原页索引](english-junior-fltrp-54-grade8-upper-vocabulary.json)
+
+学生可从新句子读出 give it a shot 中 shot 的意思，在展签上区分文物名称与文字系统，或用地理资料给 Brazil、Amazon 和 Rio de Janeiro 填写国家、地区和城市栏。
 
 ## 课堂取证
 

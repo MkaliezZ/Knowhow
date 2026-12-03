@@ -174,6 +174,7 @@ pub struct Audit {
     pub fltrp_54_lower_grade_6: FltrpIndexedLexicon,
     pub fltrp_54_upper_grade_7: FltrpIndexedLexicon,
     pub fltrp_54_lower_grade_7: FltrpIndexedLexicon,
+    pub fltrp_54_upper_grade_8: FltrpIndexedLexicon,
     pub fltrp_54_upper_grade_7_verbs: AppendixLevel,
     pub fltrp_54_lower_grade_7_verbs: AppendixLevel,
     pub fltrp_54_upper_grade_8_verbs: AppendixLevel,
@@ -291,6 +292,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &FLTRP_54_LOWER_GRADE_7,
+        )?,
+        fltrp_54_upper_grade_8: audit_fltrp_indexed_lexicon(
+            graph,
+            &terms,
+            &FLTRP_54_UPPER_GRADE_8,
         )?,
         fltrp_54_upper_grade_7_verbs: audit_fltrp_54_upper_grade_7_verbs(graph, &terms)?,
         fltrp_54_lower_grade_7_verbs: audit_verb_inventory(
@@ -916,6 +922,26 @@ const FLTRP_54_LOWER_GRADE_7: IndexedAppendixBook = IndexedAppendixBook {
     ],
     vocabulary_json: include_str!(
         "../content/textbooks/english-junior-fltrp-54-grade7-lower-vocabulary.json"
+    ),
+};
+
+const FLTRP_54_UPPER_GRADE_8: IndexedAppendixBook = IndexedAppendixBook {
+    label: "外研版五四学制八上",
+    edition: FLTRP_FIVE_FOUR_EDITION,
+    grade: 8,
+    volume: "八年级上册",
+    asset: "1bdbefe3-2fdb-68fe-fc4f-88bd8522733c.t/zh-CN/1787795179803",
+    page_offset: 6,
+    word_pages: 110..=116,
+    proper_pages: 117..=118,
+    alphabetical_pages: 119..=126,
+    alphabetical_only: &[],
+    word_count: 236,
+    printed_entries: &[
+        27, 29, 33, 29, 31, 34, 25, 22, 6, 23, 30, 28, 25, 28, 31, 28, 15,
+    ],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-fltrp-54-grade8-upper-vocabulary.json"
     ),
 };
 
@@ -1969,6 +1995,36 @@ mod tests {
             error
                 .to_string()
                 .contains("动词 bear 的正确答案缺少词形 born")
+        );
+    }
+
+    #[test]
+    fn five_four_grade_eight_words_require_five_four_source_pages() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let book = &super::FLTRP_54_UPPER_GRADE_8;
+        let appendix = &report.fltrp_54_upper_grade_8;
+        assert_eq!(appendix.words.with_pair, 236);
+        assert_eq!(appendix.words.by_printed_page[&118], 6);
+        assert_eq!(appendix.alphabetical_references, 208);
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("词项 · Pirahã")
+            })
+            .unwrap();
+        scope.reference = scope
+            .reference
+            .as_deref()
+            .map(|reference| reference.replace(book.asset, super::FLTRP_UPPER_GRADE_8.asset));
+        assert!(
+            audit_fltrp_indexed_lexicon(&graph, &report.terms, book).is_err_and(|err| err
+                .to_string()
+                .contains("年级、课标、分组或原页不符 Pirahã"))
         );
     }
 
