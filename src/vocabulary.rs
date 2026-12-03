@@ -8,6 +8,8 @@ use unicode_normalization::UnicodeNormalization;
 struct Reference {
     question: String,
     form: Option<String>,
+    #[serde(default)]
+    assesses_term: bool,
 }
 
 #[derive(Serialize)]
@@ -16,11 +18,15 @@ struct Evidence {
     topic: String,
     grade: u8,
     form: String,
+    #[serde(skip_serializing_if = "std::ops::Not::not")]
+    assesses_term: bool,
 }
 
 #[derive(Serialize)]
 pub struct Audit {
     pub entries: usize,
+    pub assessed_terms: usize,
+    pub paired_terms: usize,
     words: usize,
     phrases: usize,
     diagnostic_questions: usize,
@@ -34,6 +40,8 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
     let mut terms = BTreeMap::new();
     let mut questions = BTreeSet::new();
     let mut words = 0;
+    let mut assessed_terms = 0;
+    let mut paired_terms = 0;
     for (term, references) in references {
         ensure!(
             valid_form(&term) && !references.is_empty(),
@@ -42,6 +50,8 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
         words += usize::from(!term.contains(' '));
         let mut seen = BTreeSet::new();
         let mut evidence = Vec::new();
+        let mut basic_topics = BTreeSet::new();
+        let mut transfer_topics = BTreeSet::new();
         for reference in references {
             let question = graph
                 .questions
@@ -65,17 +75,29 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
                 question.id
             );
             questions.insert(question.id.as_str());
+            if reference.assesses_term {
+                if question.transfer {
+                    transfer_topics.insert(topic.id.as_str());
+                } else {
+                    basic_topics.insert(topic.id.as_str());
+                }
+            }
             evidence.push(Evidence {
                 question: question.id.clone(),
                 topic: topic.id.clone(),
                 grade: topic.grade,
                 form: form.to_owned(),
+                assesses_term: reference.assesses_term,
             });
         }
+        assessed_terms += usize::from(!basic_topics.is_empty() || !transfer_topics.is_empty());
+        paired_terms += usize::from(!basic_topics.is_disjoint(&transfer_topics));
         terms.insert(term, evidence);
     }
     Ok(Audit {
         entries: terms.len(),
+        assessed_terms,
+        paired_terms,
         words,
         phrases: terms.len() - words,
         diagnostic_questions: questions.len(),
@@ -123,7 +145,8 @@ fn contains_form(text: &str, form: &str) -> bool {
 
 #[cfg(test)]
 mod tests {
-    use super::{contains_form, valid_form};
+    use super::{Catalog, audit, contains_form, valid_form};
+    use std::collections::BTreeSet;
 
     #[test]
     fn vocabulary_evidence_matches_complete_words_and_phrases() {
@@ -143,5 +166,35 @@ mod tests {
         assert!(contains_form("找出CAFE\u{0301}的访客。", "café"));
         assert!(!contains_form("The café opens at ten.", "caf"));
         assert!(!contains_form("The cafe opens at ten.", "café"));
+    }
+
+    #[test]
+    fn appendix_vocabulary_scopes_reference_their_assessment_pair() {
+        let graph = Catalog::embedded().unwrap();
+        let vocabulary = audit(&graph).unwrap();
+        let mut covered = BTreeSet::new();
+        for topic in graph.topics.values() {
+            for scope in topic.editions.iter().filter(|scope| {
+                scope.name == "义务教育英语课程标准（2025年修订）"
+                    && matches!(
+                        scope.volume.as_str(),
+                        "附录3 · 二级词汇" | "附录3 · 三级词汇"
+                    )
+            }) {
+                let term = scope.chapter.as_ref().unwrap();
+                let mut kinds = BTreeSet::new();
+                for id in &scope.diagnostic_questions {
+                    assert!(vocabulary.terms[term].iter().any(|entry| {
+                        entry.question == *id && entry.topic == topic.id && entry.assesses_term
+                    }));
+                    kinds.insert(graph.questions[id].transfer);
+                }
+                assert_eq!(kinds, BTreeSet::from([false, true]), "{term}");
+                covered.insert(term);
+            }
+        }
+        assert!(covered.len() >= 69);
+        assert!(vocabulary.assessed_terms >= vocabulary.paired_terms);
+        assert!(vocabulary.paired_terms >= covered.len());
     }
 }

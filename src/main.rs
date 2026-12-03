@@ -20,7 +20,10 @@ async fn main() -> Result<()> {
             let vocabulary = vocabulary::audit(&graph)?;
             println!("目录、来源、题目答案和先修关系校验通过");
             println!("课标对照中的 {requirements} 项要求均有可用诊断题");
-            println!("{} 个英语词项有明确的诊断题定位", vocabulary.entries);
+            println!(
+                "{} 个英语词项有诊断题定位，{} 项有专项题，其中 {} 项在同一知识点下兼有基础与迁移题",
+                vocabulary.entries, vocabulary.assessed_terms, vocabulary.paired_terms
+            );
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"
