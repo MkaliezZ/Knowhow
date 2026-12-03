@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 8,805 个知识点和 45,272 道诊断题。14,964 条关系中有 2,952 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 8,805 个知识点和 45,806 道诊断题。14,966 条关系中有 2,954 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教英语的 58 项语法项目和 12 项语音项目均有基础题与迁移题，语音题可播放录音。核心素养的 12 个分项配有在线题和课堂活动，三个年段的综合表现通过合作任务、口头交流和作品取证。[英语课标对照](content/standards/english.md) · [核心素养课堂活动](content/practice/english-core-features.md) · [语音课堂活动](content/practice/english-pronunciation.md)
 
@@ -34,7 +34,7 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 
 外研版初中英语九年级上册按国家平台正式原页登记 177 处教材栏目和 595 个逐项筛选入口，全册关联 803 道去重诊断题。236 个单元词项、17 个专名和 106 个不规则动词均可分别练习基础题与迁移题，单元词项还可从 A–Z 查到同一组题。学生可以在英语展览索引里分清展名与场馆，在保护报告里核对行动来源与物种风险等级。 [外研版九上逐页对照](content/textbooks/english-junior-fltrp-grade9-upper.md) · [词汇和专名索引](content/textbooks/english-junior-fltrp-grade9-upper-vocabulary.json) · [不规则动词索引](content/textbooks/english-junior-fltrp-grade9-upper-verbs.json)
 
-教科社与外研社合编的五四学制六年级英语上册登记 110 处教材栏目，覆盖五个单元、总复习和附录代表性栏目。学生可以听辨字母和词音、汇报班级调查，也可以用顾客是否能正确核价来评价英文菜单。全册关联 130 道唯一诊断题，其中 116 道为原创。 [五四学制六年级上册逐页对照](content/textbooks/english-junior-fltrp-54-grade6-upper.md)
+教科社与外研社合编的五四学制六年级英语上册有 110 处教材栏目和 794 个附录入口。364 个单元词项、66 个专名及文化用词均可做基础题和迁移题，单元词项也可从 A–Z 查到同一题组。全册关联 116 个知识点和 982 道唯一诊断题。 [五四学制六年级上册逐页对照](content/textbooks/english-junior-fltrp-54-grade6-upper.md)
 
 教科社与外研社合编的五四学制六年级英语下册登记 107 处教材栏目和 746 个附录入口。345 个单元词项和 56 个专名均可逐项做基础题与迁移题，单元词项还可按 A–Z 原页查同一题组。全册关联 105 个知识点、905 道唯一诊断题及 26 段配音。第 50、63、77 页使用平台早期文件。 [五四学制六年级下册逐页对照](content/textbooks/english-junior-fltrp-54-grade6-lower.md) · [附录逐项索引](content/textbooks/english-junior-fltrp-54-grade6-lower-vocabulary.json)
 

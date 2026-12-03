@@ -101,6 +101,7 @@ async fn main() -> Result<()> {
                 );
             }
             for (volume, appendix) in [
+                ("六年级上册", &vocabulary.fltrp_54_upper_grade_6),
                 ("六年级下册", &vocabulary.fltrp_54_lower_grade_6),
                 ("九年级全一册", &vocabulary.fltrp_54_grade_9),
             ] {

@@ -2,7 +2,7 @@
 
 本册由程晓堂主编，教育科学出版社与外语教学与研究出版社出版，ISBN 978-7-5191-4030-4。所用国家平台记录于 2026 年 9 月 28 日上架，图号为本册印刷页加五。五个单元和总复习为印刷第 2–83 页。 [国家平台本册入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=58bb2298-740a-d9b2-20b1-439bf7afc7c8&catalogType=tchMaterial&subCatalog=tchMaterial) · [图书信息与 ISBN](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/58bb2298-740a-d9b2-20b1-439bf7afc7c8.json) · [书名页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/58bb2298-740a-d9b2-20b1-439bf7afc7c8.t/zh-CN/1756475801535/transcode/image/2.jpg) · [范围与顺序上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/58bb2298-740a-d9b2-20b1-439bf7afc7c8.t/zh-CN/1756475801535/transcode/image/5.jpg) · [范围与顺序下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/58bb2298-740a-d9b2-20b1-439bf7afc7c8.t/zh-CN/1756475801535/transcode/image/6.jpg)
 
-选择「初中」「六年级」「外研版初中英语（五四学制·新教材）」「六年级上册」，可按 110 处栏目查题。关联 54 个知识点与 130 道唯一诊断题，每处均可练基础题与迁移题。116 道题为独立新编，14 道为复用。五个单元的听说与语音栏目覆盖字母、词首辅音、词尾、元音和重音练习，共可用 42 段录音。附录按代表性栏目登记，单元词表、专名与 A–Z 待逐条核对。 [配音与脚本](../audio/AUDIO-SOURCES.md#外研版五四学制六年级英语上册诊断音频)
+选择「初中」「六年级」「外研版初中英语（五四学制·新教材）」「六年级上册」，可按 110 处教材栏目和 794 个附录入口查题。全册关联 116 个知识点和 982 道唯一诊断题。110 处栏目关联 130 道唯一题，其中 116 道为独立新编，14 道为复用。五个单元的听说与语音栏目覆盖字母、词首辅音、词尾、元音和重音练习，共可用 42 段录音。 [配音与脚本](../audio/AUDIO-SOURCES.md#外研版五四学制六年级英语上册诊断音频)
 
 ## Unit 1 Welcome to junior high
 
@@ -148,6 +148,16 @@
 | Pronunciation guide · 核对已学起始辅音 | 从英语音标和范读区分易混辅音（可播放录音） | [第 119 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/58bb2298-740a-d9b2-20b1-439bf7afc7c8.t/zh-CN/1756475801535/transcode/image/124.jpg) |
 | Pronunciation guide · 核对两个近似元音 | 从英语音标和录音核对元音音质（可播放录音） | [第 121 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/58bb2298-740a-d9b2-20b1-439bf7afc7c8.t/zh-CN/1756475801535/transcode/image/126.jpg) |
 | Pronunciation guide · 复查词尾 -s | 听辨英语词尾 -s 的三个读音（可播放录音） | [第 123 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/58bb2298-740a-d9b2-20b1-439bf7afc7c8.t/zh-CN/1756475801535/transcode/image/128.jpg) |
+
+## 按词查附录
+
+| 附录 | 印刷页 | 入口数 | 查题示例 |
+| --- | --- | ---: | --- |
+| 单元词表 | 96–105 | 364 | `词项 · shower` 练习表示淋浴的用法 |
+| 专名 | 106–107 | 66 | `词项 · Ewenki` 核对族群名称的拼写 |
+| A–Z | 108–118 | 364 | `字母表 · found` 对应本册表示创立的义项 |
+
+430 个词项各有基础和迁移题，A–Z 与单元词表共用相应题组。附录共关联 852 道唯一题，其中 534 道独立新编、318 道复用。逐项索引给出本版教材的印刷页和国家平台原图地址。 [附录索引](english-junior-fltrp-54-grade6-upper-vocabulary.json)
 
 ## 课堂取证
 

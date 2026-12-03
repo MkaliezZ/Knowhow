@@ -162,6 +162,7 @@ pub struct Audit {
     pub fltrp_upper_grade_8: AppendixLevel,
     pub fltrp_lower_grade_8: FltrpIndexedAppendix,
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
+    pub fltrp_54_upper_grade_6: FltrpIndexedLexicon,
     pub fltrp_54_lower_grade_6: FltrpIndexedLexicon,
     pub fltrp_54_grade_9: FltrpIndexedLexicon,
     words: usize,
@@ -251,6 +252,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &FLTRP_UPPER_GRADE_9,
             FLTRP_UPPER_GRADE_9_VERBS,
+        )?,
+        fltrp_54_upper_grade_6: audit_fltrp_indexed_lexicon(
+            graph,
+            &terms,
+            &FLTRP_54_UPPER_GRADE_6,
         )?,
         fltrp_54_lower_grade_6: audit_fltrp_indexed_lexicon(
             graph,
@@ -665,6 +671,25 @@ const FLTRP_UPPER_GRADE_9: IndexedAppendixBook = IndexedAppendixBook {
     printed_entries: &[41, 37, 38, 43, 42, 36, 17, 36, 34, 37, 33, 37, 42, 17],
     vocabulary_json: include_str!(
         "../content/textbooks/english-junior-fltrp-grade9-upper-vocabulary.json"
+    ),
+};
+
+const FLTRP_54_UPPER_GRADE_6: IndexedAppendixBook = IndexedAppendixBook {
+    label: "外研版五四学制六上",
+    edition: FLTRP_FIVE_FOUR_EDITION,
+    grade: 6,
+    volume: "六年级上册",
+    asset: "58bb2298-740a-d9b2-20b1-439bf7afc7c8.t/zh-CN/1756475801535",
+    page_offset: 5,
+    word_pages: 96..=105,
+    proper_pages: 106..=107,
+    alphabetical_pages: 108..=118,
+    word_count: 430,
+    printed_entries: &[
+        31, 33, 37, 38, 37, 36, 39, 35, 39, 39, 36, 30, 31, 34, 33, 36, 30, 31, 33, 35, 37, 35, 29,
+    ],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-fltrp-54-grade6-upper-vocabulary.json"
     ),
 };
 
@@ -1477,6 +1502,30 @@ mod tests {
             audit_fltrp_indexed_lexicon(&graph, &report.terms, book).is_err_and(|err| err
                 .to_string()
                 .contains("年级、课标、分组或原页不符 quarter"))
+        );
+    }
+
+    #[test]
+    fn five_four_grade_six_upper_alphabetical_entry_requires_its_own_volume() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        assert_eq!(report.fltrp_54_upper_grade_6.words.with_pair, 430);
+        assert_eq!(report.fltrp_54_upper_grade_6.alphabetical_references, 364);
+        let book = &super::FLTRP_54_UPPER_GRADE_6;
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("字母表 · shower")
+            })
+            .unwrap();
+        scope.volume = super::FLTRP_54_LOWER_GRADE_6.volume.into();
+        assert!(
+            audit_fltrp_indexed_lexicon(&graph, &report.terms, book)
+                .is_err_and(|err| err.to_string().contains("缺少相同题组的 A–Z 定位 shower"))
         );
     }
 
