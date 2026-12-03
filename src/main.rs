@@ -132,6 +132,11 @@ async fn main() -> Result<()> {
                 "沪教版五四学制英语八下附录：专名、术语和数词 {}/{} 项有基础与迁移题",
                 shanghai.with_pair, shanghai.expected
             );
+            let shanghai_words = &vocabulary.shanghai_54_lower_grade_8_words;
+            println!(
+                "沪教版五四学制英语八下附录：词表与 A–Z {} 个词项，A–Z 原页 {} 项",
+                shanghai_words.words.with_pair, shanghai_words.alphabetical_references
+            );
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"
