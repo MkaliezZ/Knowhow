@@ -438,6 +438,13 @@ mod tests {
             );
         }
         assert_eq!(appendix.required.with_pair, appendix.required.expected);
+        for (page, count) in [(73, 9), (74, 18), (75, 21), (76, 26), (77, 14), (78, 13)] {
+            assert_eq!(
+                appendix.selective_required.by_printed_page.get(&page),
+                Some(&count),
+                "选择性必修印刷第 {page} 页"
+            );
+        }
         let scope = graph
             .topics
             .values_mut()
