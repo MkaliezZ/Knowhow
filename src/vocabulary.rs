@@ -107,6 +107,12 @@ struct FltrpLowerVerb {
 }
 
 #[derive(Deserialize)]
+struct FltrpPastInventory {
+    pages: BTreeMap<u16, String>,
+    verbs: BTreeMap<String, FltrpLowerVerb>,
+}
+
+#[derive(Deserialize)]
 struct FltrpVerbInventory {
     pages: BTreeMap<u16, String>,
     verbs: BTreeMap<String, FltrpVerbForms>,
@@ -164,6 +170,7 @@ pub struct Audit {
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
     pub fltrp_54_upper_grade_6: FltrpIndexedLexicon,
     pub fltrp_54_lower_grade_6: FltrpIndexedLexicon,
+    pub fltrp_54_upper_grade_7_verbs: AppendixLevel,
     pub fltrp_54_grade_9: FltrpIndexedLexicon,
     words: usize,
     phrases: usize,
@@ -269,6 +276,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &FLTRP_54_LOWER_GRADE_6,
         )?,
+        fltrp_54_upper_grade_7_verbs: audit_fltrp_54_upper_grade_7_verbs(graph, &terms)?,
         fltrp_54_grade_9: audit_fltrp_indexed_lexicon(graph, &terms, &FLTRP_54_GRADE_9)?,
         words,
         phrases: terms.len() - words,
@@ -471,10 +479,8 @@ fn audit_fltrp_lower_grade_7(
                     .get(term)
                     .with_context(|| format!("外研版七下附录动词未登记出处 {term}"))?;
                 ensure!(
-                    matches!(row.page, 152..=156)
-                        && !row.past.is_empty()
-                        && row.past.iter().all(|form| valid_form(form)),
-                    "外研版七下动词 {term} 的过去式或印刷页无效"
+                    matches!(row.page, 152..=156),
+                    "外研版七下动词 {term} 的印刷页无效"
                 );
                 row.page
             } else {
@@ -509,32 +515,7 @@ fn audit_fltrp_lower_grade_7(
                 .get(term)
                 .filter(|_| unit == Some(FLTRP_IRREGULAR_VERBS))
             {
-                for id in &scope.diagnostic_questions {
-                    let question = &graph.questions[id];
-                    // The listening transfer for `read` tests the vowel in each tense.
-                    if term == "read" && question.transfer && question.audio.is_some() {
-                        ensure!(
-                            contains_form(&question.prompt, term),
-                            "动词 read 缺少听辨题证"
-                        );
-                        continue;
-                    }
-                    let matches_forms = match &question.key {
-                        AnswerKey::Choice { options, correct } => row
-                            .past
-                            .iter()
-                            .all(|form| contains_form(&options[*correct], form)),
-                        AnswerKey::Text { accepted, .. } => row
-                            .past
-                            .iter()
-                            .all(|form| accepted.iter().any(|answer| contains_form(answer, form))),
-                        AnswerKey::Number { .. } => false,
-                    };
-                    ensure!(
-                        matches_forms,
-                        "外研版七下动词 {term} 缺少登记的过去式题证 {id}"
-                    );
-                }
+                audit_past_forms(graph, scope, term, &row.past)?;
             }
         }
     }
@@ -556,6 +537,107 @@ fn audit_fltrp_lower_grade_7(
         "外研版七下附录仍有词项或动词缺少按项筛选的基础与迁移题"
     );
     Ok(report)
+}
+
+fn audit_fltrp_54_upper_grade_7_verbs(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+) -> Result<AppendixLevel> {
+    let inventory: FltrpPastInventory = serde_json::from_str(include_str!(
+        "../content/textbooks/english-junior-fltrp-54-grade7-upper-verbs.json"
+    ))
+    .context("读取外研版五四学制七上不规则动词原页索引")?;
+    ensure!(
+        inventory.verbs.len() == 106 && inventory.pages.keys().copied().eq(130..=132),
+        "外研版五四学制七上须登记第 130–132 页与 106 个不规则动词词项"
+    );
+    for (&page, reference) in &inventory.pages {
+        let asset = format!(
+            "-ndr.ykt.cbern.com.cn/edu_product/esp/assets/112bfe3b-d653-47fe-857b-5894da347c0b.t/zh-CN/1755246035830/transcode/image/{}.jpg",
+            page + 5
+        );
+        ensure!(
+            ["https://r1", "https://r2", "https://r3"]
+                .iter()
+                .any(|&host| reference.strip_prefix(host) == Some(asset.as_str())),
+            "外研版五四学制七上第 {page} 页的原图定位无效"
+        );
+    }
+
+    let mut seen = BTreeSet::new();
+    let mut by_printed_page = BTreeMap::new();
+    for topic in graph.topics.values() {
+        for scope in &topic.editions {
+            if scope.name != FLTRP_FIVE_FOUR_EDITION
+                || scope.volume != "七年级上册"
+                || scope.unit.as_deref() != Some(FLTRP_IRREGULAR_VERBS)
+            {
+                continue;
+            }
+            let term = scope
+                .chapter
+                .as_deref()
+                .and_then(|chapter| chapter.strip_prefix("动词 · "))
+                .context("外研版五四学制七上附录缺少动词原形")?;
+            let row = inventory
+                .verbs
+                .get(term)
+                .with_context(|| format!("外研版五四学制七上动词 {term} 未登记原页"))?;
+            let reference = inventory.pages.get(&row.page);
+            ensure!(seen.insert(term), "外研版五四学制七上动词重复 {term}");
+            ensure!(
+                scope.grade == Some(7)
+                    && scope.band.as_deref() == Some("初中")
+                    && topic.source == "en-comp-2025"
+                    && reference.is_some()
+                    && scope.reference.as_ref() == reference,
+                "外研版五四学制七上动词 {term} 的年级、课标或原页不符"
+            );
+            audit_scope_pair(graph, terms, term, topic, scope)?;
+            audit_past_forms(graph, scope, term, &row.past)?;
+            *by_printed_page.entry(row.page).or_default() += 1;
+        }
+    }
+    ensure!(
+        seen.len() == inventory.verbs.len()
+            && by_printed_page == BTreeMap::from([(130, 34), (131, 38), (132, 34)]),
+        "外研版五四学制七上仍有不规则动词缺少逐项题证"
+    );
+    Ok(AppendixLevel {
+        expected: inventory.verbs.len(),
+        with_pair: seen.len(),
+        by_printed_page,
+    })
+}
+
+fn audit_past_forms(graph: &Catalog, scope: &Edition, term: &str, forms: &[String]) -> Result<()> {
+    ensure!(
+        !forms.is_empty() && forms.iter().all(|form| valid_form(form)),
+        "动词 {term} 的过去式无效"
+    );
+    for id in &scope.diagnostic_questions {
+        let question = &graph.questions[id];
+        // The listening transfer for `read` assesses vowel changes with identical spelling.
+        if term == "read" && question.transfer && question.audio.is_some() {
+            ensure!(
+                contains_form(&question.prompt, term),
+                "动词 read 缺少听辨题证"
+            );
+            continue;
+        }
+        let answers = match &question.key {
+            AnswerKey::Choice { options, correct } => &options[*correct..=*correct],
+            AnswerKey::Text { accepted, .. } => accepted.as_slice(),
+            AnswerKey::Number { .. } => &[],
+        };
+        ensure!(
+            forms
+                .iter()
+                .all(|form| answers.iter().any(|answer| contains_form(answer, form))),
+            "动词 {term} 缺少登记的过去式题证 {id}"
+        );
+    }
+    Ok(())
 }
 
 fn audit_fltrp_upper_grade_8(
@@ -1624,6 +1706,26 @@ mod tests {
         assert!(
             audit_fltrp_indexed_lexicon(&graph, &report.terms, book)
                 .is_err_and(|err| err.to_string().contains("缺少相同题组的 A–Z 定位 shower"))
+        );
+    }
+
+    #[test]
+    fn five_four_grade_seven_appendix_requires_the_printed_simple_past() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let appendix = &report.fltrp_54_upper_grade_7_verbs;
+        assert_eq!(appendix.with_pair, 106);
+        assert_eq!(appendix.by_printed_page[&132], 34);
+        let question = graph
+            .questions
+            .get_mut("english.past-regular-vs-irregular.fltrp54-g7-upper-show-basic")
+            .unwrap();
+        if let super::AnswerKey::Choice { options, correct } = &mut question.key {
+            options[*correct] = "shown".into();
+        }
+        assert!(
+            super::audit_fltrp_54_upper_grade_7_verbs(&graph, &report.terms)
+                .is_err_and(|err| err.to_string().contains("show 缺少登记的过去式题证"))
         );
     }
 

@@ -1360,3 +1360,30 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-fltrp54-g6-upper-order-transfer.wav` | I'd like two sandwiches and a grape juice. Sorry, all the grape juice is gone. I'll still have the two sandwiches, and one bottle of water, please. |
 | `english-fltrp54-g6-upper-review-schedule-basic.wav` | I can come at four or five on Friday. Wei can't come at four. Let's meet on Friday at five, then. |
 | `english-fltrp54-g6-upper-review-schedule-transfer.wav` | The art group usually meets on Wednesday. This week it will meet on Thursday in room seven instead. |
+
+## 外研版五四学制七年级英语上册诊断音频
+
+以下录音为 Knowhow 独立编写的练习，使用 Piper 1.8.0 与 LJSpeech medium 合成，格式为单声道、22,050 Hz、16 位 PCM。have to 的 /f/ 用音素参数控制。 [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 音频 | 原创台词 |
+| --- | --- |
+| `english-fltrp54-g7-upper-chores-basic.wav` | On Fridays I clear the table after dinner. My brother washes the dishes. |
+| `english-fltrp54-g7-upper-chores-transfer.wav` | Lin usually does the laundry on Sunday. I'm Pat. I'll do the laundry this weekend, and Lin will vacuum on Saturday. |
+| `english-fltrp54-g7-upper-contract-basic.wav` | I'll bring the tickets. |
+| `english-fltrp54-g7-upper-contract-transfer.wav` | She'll open the side door. We will wait in the hall. |
+| `english-fltrp54-g7-upper-diph-basic.wav` | Mine. Main. Kind. |
+| `english-fltrp54-g7-upper-diph-transfer.wav` | Our group missed the first cue because we arrived late. |
+| `english-fltrp54-g7-upper-have-basic.wav` | We have to leave soon. We have a spare key. |
+| `english-fltrp54-g7-upper-have-transfer.wav` | You have to take a coat. That's fine. I have got a coat in my bag. |
+| `english-fltrp54-g7-upper-interview-basic.wav` | I first visited the old tram stop. Later, at the town museum, I saw a tram ticket that someone bought a hundred years ago. |
+| `english-fltrp54-g7-upper-interview-transfer.wav` | At the bridge, we saw a date cut into the stone. In the visitor centre, we read a letter about the bridge, but the letter on display was only a copy. |
+| `english-fltrp54-g7-upper-jobs-basic.wav` | I repair bikes at a small workshop. The best part is seeing someone ride to work again after I fix a problem. |
+| `english-fltrp54-g7-upper-jobs-transfer.wav` | I am Joy. The market pays me to weigh vegetables on Saturdays. I am Max. I do not have a paid job right now. I sort donated books at the community centre. |
+| `english-fltrp54-g7-upper-pasttalk-basic.wav` | When I was nineteen, I cycled to the factory every day. |
+| `english-fltrp54-g7-upper-pasttalk-transfer.wav` | I walked to school in forty minutes as a child. These days my grandson takes the bus to the same school. |
+| `english-fltrp54-g7-upper-radio-basic.wav` | Next on Radio Cedar, we talk to two street musicians about where they practise. Listen on Thursday at seven thirty in the evening. |
+| `english-fltrp54-g7-upper-radio-transfer.wav` | A quick change to our listings. The puppet-making programme was due on Monday. It will be on Tuesday at six fifteen instead. We're still meeting the same puppet maker. |
+| `english-fltrp54-g7-upper-schwa-basic.wav` | Sofa. So far. |
+| `english-fltrp54-g7-upper-schwa-transfer.wav` | I saw a panda. I went to the park. |
+| `english-fltrp54-g7-upper-storylisten-basic.wav` | A gust took the paper lantern from Nia's hand. It fell below the steps. Nia ran down to fetch it. |
+| `english-fltrp54-g7-upper-storylisten-transfer.wav` | Omar lost his key on the way home. Then he noticed a flash near the flower bed. A crow picked it up, but it was only a bottle cap. |
