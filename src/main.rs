@@ -66,6 +66,11 @@ async fn main() -> Result<()> {
                 senior.country_names.with_pair == senior.country_names.expected,
                 "高中英语附录 2 国家名称参考仍缺逐项诊断题"
             );
+            let fltrp = &vocabulary.fltrp_upper_grade_7;
+            println!(
+                "外研版英语七上附录词汇：{}/{} 项有基础与迁移题",
+                fltrp.with_pair, fltrp.expected
+            );
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"

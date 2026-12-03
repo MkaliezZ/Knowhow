@@ -10,6 +10,8 @@ pub(crate) const SENIOR_REQUIRED_VOCABULARY: &str = "附录2 · 必修词汇";
 pub(crate) const SENIOR_SELECTIVE_VOCABULARY: &str = "附录2 · 选择性必修词汇";
 pub(crate) const SENIOR_COUNTRY_NAMES: &str = "附录2 · 国家名称参考";
 const COMPULSORY_EDITION: &str = "义务教育英语课程标准（2025年修订）";
+const FLTRP_JUNIOR_EDITION: &str = "外研版初中英语（新教材）";
+const FLTRP_UPPER_GRADE_7_LEXICON: &str = "附录词汇";
 
 #[derive(Deserialize)]
 struct Reference {
@@ -60,6 +62,18 @@ struct CountryName {
     adjective: String,
 }
 
+#[derive(Deserialize)]
+struct FltrpInventory {
+    pages: BTreeMap<u16, String>,
+    words: BTreeMap<String, FltrpWord>,
+}
+
+#[derive(Deserialize)]
+struct FltrpWord {
+    page: u16,
+    alphabetical_page: Option<u16>,
+}
+
 #[derive(Serialize)]
 pub struct SeniorAppendix {
     pub review: AppendixLevel,
@@ -75,6 +89,7 @@ pub struct Audit {
     pub paired_terms: usize,
     pub appendix_3: Appendix,
     pub senior_appendix_2: SeniorAppendix,
+    pub fltrp_upper_grade_7: AppendixLevel,
     words: usize,
     phrases: usize,
     diagnostic_questions: usize,
@@ -148,10 +163,92 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
         paired_terms,
         appendix_3: audit_appendix(graph, &terms)?,
         senior_appendix_2: audit_senior_appendix(graph, &terms)?,
+        fltrp_upper_grade_7: audit_fltrp_upper_grade_7(graph, &terms)?,
         words,
         phrases: terms.len() - words,
         diagnostic_questions: questions.len(),
         terms,
+    })
+}
+
+fn audit_fltrp_upper_grade_7(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+) -> Result<AppendixLevel> {
+    let inventory: FltrpInventory = serde_json::from_str(include_str!(
+        "../content/textbooks/english-junior-fltrp-grade7-upper-vocabulary.json"
+    ))
+    .context("读取外研版七年级上册附录词汇原页索引")?;
+    ensure!(
+        inventory.words.len() == 331 && inventory.pages.keys().copied().eq(153..=168),
+        "外研版七上须登记 331 个词项与第 153–168 页"
+    );
+    ensure!(
+        inventory.words.values().all(|row| match row.page {
+            153..=159 => row
+                .alphabetical_page
+                .is_some_and(|page| (161..=168).contains(&page)),
+            160 => row.alphabetical_page.is_none(),
+            _ => false,
+        }) && inventory
+            .words
+            .values()
+            .filter(|row| row.page == 160)
+            .count()
+            == 33,
+        "外研版七上第 160 页须有 33 个专名或文化条目，单元词汇须有 A–Z 原页"
+    );
+    for (&page, reference) in &inventory.pages {
+        let suffix = format!("/transcode/image/{}.jpg?original=1", page + 5);
+        ensure!(
+            reference.starts_with("https://r")
+                && reference.contains(
+                    "-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142"
+                )
+                && reference.ends_with(&suffix),
+            "外研版七上第 {page} 页的教材原图定位无效"
+        );
+    }
+    let mut seen = BTreeSet::new();
+    let mut by_printed_page = BTreeMap::new();
+    for topic in graph.topics.values() {
+        for scope in &topic.editions {
+            if scope.name != FLTRP_JUNIOR_EDITION
+                || scope.volume != "七年级上册"
+                || scope.unit.as_deref() != Some(FLTRP_UPPER_GRADE_7_LEXICON)
+            {
+                continue;
+            }
+            let term = scope
+                .chapter
+                .as_deref()
+                .and_then(|chapter| chapter.strip_prefix("词项 · "))
+                .context("外研版七上附录缺少词项名称")?;
+            let row = inventory
+                .words
+                .get(term)
+                .with_context(|| format!("外研版七上附录原页未登记 {term}"))?;
+            ensure!(seen.insert(term), "外研版七上附录词项重复 {term}");
+            ensure!(
+                scope.grade == Some(7)
+                    && topic.source == "en-comp-2025"
+                    && scope.reference.as_ref() == inventory.pages.get(&row.page),
+                "外研版七上附录词项的年级、课标或原页不符 {term}"
+            );
+            audit_scope_pair(graph, terms, &term.to_lowercase(), topic, scope)?;
+            *by_printed_page.entry(row.page).or_default() += 1;
+        }
+    }
+    for term in inventory.words.keys() {
+        ensure!(
+            seen.contains(term.as_str()),
+            "外研版七上附录词项缺少可按词作答的基础与迁移题 {term}"
+        );
+    }
+    Ok(AppendixLevel {
+        expected: inventory.words.len(),
+        with_pair: seen.len(),
+        by_printed_page,
     })
 }
 
@@ -482,7 +579,56 @@ fn contains_form(text: &str, form: &str) -> bool {
 
 #[cfg(test)]
 mod tests {
-    use super::{Catalog, audit, audit_appendix, audit_senior_appendix, contains_form, valid_form};
+    use super::{
+        Catalog, audit, audit_appendix, audit_fltrp_upper_grade_7, audit_senior_appendix,
+        contains_form, valid_form,
+    };
+
+    #[test]
+    fn fltrp_word_audit_requires_every_appendix_entry_at_its_printed_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        assert_eq!(report.fltrp_upper_grade_7.with_pair, 331);
+        assert_eq!(report.fltrp_upper_grade_7.by_printed_page[&160], 33);
+        let topic = graph
+            .topics
+            .values_mut()
+            .find(|topic| {
+                topic.editions.iter().any(|scope| {
+                    scope.unit.as_deref() == Some(super::FLTRP_UPPER_GRADE_7_LEXICON)
+                        && scope.chapter.as_deref() == Some("词项 · Dragon Boat Festival")
+                })
+            })
+            .unwrap();
+        let topic_id = topic.id.clone();
+        let index = topic
+            .editions
+            .iter()
+            .position(|scope| scope.chapter.as_deref() == Some("词项 · Dragon Boat Festival"))
+            .unwrap();
+        let scope = &mut topic.editions[index];
+        scope.reference = Some(
+            scope
+                .reference
+                .as_ref()
+                .unwrap()
+                .replace("165.jpg", "164.jpg"),
+        );
+        assert!(
+            audit_fltrp_upper_grade_7(&graph, &report.terms)
+                .is_err_and(|e| e.to_string().contains("原页不符 Dragon Boat Festival"))
+        );
+        graph
+            .topics
+            .get_mut(&topic_id)
+            .unwrap()
+            .editions
+            .remove(index);
+        assert!(
+            audit_fltrp_upper_grade_7(&graph, &report.terms)
+                .is_err_and(|e| e.to_string().contains("迁移题 Dragon Boat Festival"))
+        );
+    }
 
     #[test]
     fn senior_country_scopes_cover_the_reference_pages_and_the_adjective() {

@@ -191,4 +191,33 @@
 | Appendices · Vocabulary · 按拼写和语境查找 | 把英语固定搭配和习语作为一个完整词条理解 | — | [161](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/166.jpg) |
 | Appendices · Pronunciation guide · 音标查阅 | 从英语音标和录音核对元音音质 | — | [169](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/174.jpg?original=1) |
 
-附录生词表、专名表与 A–Z 词表用于核对检索技能，其条目未在本册逐词对照。原书听力稿供教师按原页核验，在线题采用独立脚本。 [录音台词与来源](../audio/AUDIO-SOURCES.md#外研版初中英语七年级上册诊断录音)
+原书听力稿供教师按原页核验，在线题采用独立脚本。 [录音台词与来源](../audio/AUDIO-SOURCES.md#外研版初中英语七年级上册诊断录音)
+
+## 附录词汇逐项练习
+
+印刷第 153–159 页有 298 项单元词汇和表达，第 160 页有 33 项人名、地名、课程名、机构、节庆和作品名称。第 161–168 页的 A–Z 索引与 298 项单元词汇逐项对照，按同一词项计数。
+
+选择英语、七年级、外研版初中英语（新教材）、七年级上册后，在单元栏选择带有“词项 · ”的具体词条，例如“词项 · break”或“词项 · Dragon Boat Festival”。每项可做一道基础题和一道迁移题。单元栏选择“附录词汇”可浏览关联知识点。
+
+331 个词项关联 81 个知识点和 655 道唯一诊断题。198 项复用已有同义项题组，133 项补写 266 道原创题。新题考查课本所列义项，例如在课程时刻表里辨认 break 表示休息，在植物示意图上核对 root 与 stem，以及用英文登记端午节的两个名称。姓名条目通过核对字母和纠正登记错误练习拼写。 [逐词原页索引](english-junior-fltrp-grade7-upper-vocabulary.json)
+
+| 印刷页 | 栏目 | 词项或索引数 |
+| --- | --- | ---: |
+| [153](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/158.jpg?original=1) | 单元词汇和表达 | 43 |
+| [154](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/159.jpg?original=1) | 单元词汇和表达 | 41 |
+| [155](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/160.jpg?original=1) | 单元词汇和表达 | 47 |
+| [156](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/161.jpg?original=1) | 单元词汇和表达 | 47 |
+| [157](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/162.jpg?original=1) | 单元词汇和表达 | 46 |
+| [158](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/163.jpg?original=1) | 单元词汇和表达 | 45 |
+| [159](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/164.jpg?original=1) | 单元词汇和表达 | 29 |
+| [160](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/165.jpg?original=1) | 专名和文化条目 | 33 |
+| [161](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/166.jpg?original=1) | A–Z 索引 | 37 |
+| [162](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/167.jpg?original=1) | A–Z 索引 | 37 |
+| [163](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/168.jpg?original=1) | A–Z 索引 | 41 |
+| [164](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/169.jpg?original=1) | A–Z 索引 | 38 |
+| [165](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/170.jpg?original=1) | A–Z 索引 | 38 |
+| [166](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/171.jpg?original=1) | A–Z 索引 | 38 |
+| [167](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/172.jpg?original=1) | A–Z 索引 | 43 |
+| [168](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/adb3ff3e-323b-5895-30b3-b4aab73ebffd.t/zh-CN/1786433713142/transcode/image/173.jpg?original=1) | A–Z 索引 | 26 |
+
+专名和自然说明题的事实与用词另查原始资料。 [端午节](https://ich.unesco.org/en/RL/dragon-boat-festival-00225) · [京剧](https://ich.unesco.org/en/RL/peking-opera-00418) · [加拿大不列颠哥伦比亚省大熊雨林地名](https://apps.gov.bc.ca/pub/bcgnws/names/66401.html) · [英国牛津大学渡渡鸟馆藏](https://oumnh.ox.ac.uk/the-oxford-dodo) · [美国国家公园管理局海狸观察](https://www.nps.gov/kaww/learn/nature/beavers.htm) · [牛津大学博德利图书馆的《爱丽丝漫游奇境》馆藏](https://www.bodleian.ox.ac.uk/node/4761806)
