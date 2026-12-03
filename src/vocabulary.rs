@@ -176,6 +176,7 @@ pub struct Audit {
     pub fltrp_54_lower_grade_7: FltrpIndexedLexicon,
     pub fltrp_54_upper_grade_7_verbs: AppendixLevel,
     pub fltrp_54_lower_grade_7_verbs: AppendixLevel,
+    pub fltrp_54_upper_grade_8_verbs: AppendixLevel,
     pub fltrp_54_grade_9: FltrpIndexedLexicon,
     words: usize,
     phrases: usize,
@@ -297,6 +298,12 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &FLTRP_54_LOWER_GRADE_7_VERBS,
             include_str!("../content/textbooks/english-junior-fltrp-54-grade7-lower-verbs.json"),
+        )?,
+        fltrp_54_upper_grade_8_verbs: audit_verb_inventory(
+            graph,
+            &terms,
+            &FLTRP_54_UPPER_GRADE_8_VERBS,
+            include_str!("../content/textbooks/english-junior-fltrp-54-grade8-upper-verbs.json"),
         )?,
         fltrp_54_grade_9: audit_fltrp_indexed_lexicon(graph, &terms, &FLTRP_54_GRADE_9)?,
         words,
@@ -1162,6 +1169,23 @@ const FLTRP_54_LOWER_GRADE_7_VERBS: VerbAppendixBook = VerbAppendixBook {
     ],
 };
 
+const FLTRP_54_UPPER_GRADE_8_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "外研版五四学制八上",
+    edition: FLTRP_FIVE_FOUR_EDITION,
+    grade: 8,
+    volume: "八年级上册",
+    asset: "1bdbefe3-2fdb-68fe-fc4f-88bd8522733c.t/zh-CN/1787795179803",
+    page_offset: 6,
+    printed_entries: &[
+        (127, 17),
+        (128, 18),
+        (129, 18),
+        (130, 18),
+        (131, 18),
+        (132, 17),
+    ],
+};
+
 fn audit_fltrp_indexed_verbs(
     graph: &Catalog,
     terms: &BTreeMap<String, Vec<Evidence>>,
@@ -1945,6 +1969,41 @@ mod tests {
             error
                 .to_string()
                 .contains("动词 bear 的正确答案缺少词形 born")
+        );
+    }
+
+    #[test]
+    fn five_four_grade_eight_upper_requires_its_own_speed_reference() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let book = &super::FLTRP_54_UPPER_GRADE_8_VERBS;
+        assert_eq!(report.fltrp_54_upper_grade_8_verbs.with_pair, 106);
+        let scopes = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions);
+        for scope in scopes.filter(|scope| {
+            scope.name == book.edition
+                && scope.volume == book.volume
+                && scope.chapter.as_deref() == Some("动词 · speed")
+        }) {
+            scope.reference = scope
+                .reference
+                .as_deref()
+                .map(|reference| reference.replace("/137.jpg", "/138.jpg"));
+        }
+        assert!(
+            super::audit_verb_inventory(
+                &graph,
+                &report.terms,
+                book,
+                include_str!(
+                    "../content/textbooks/english-junior-fltrp-54-grade8-upper-verbs.json"
+                )
+            )
+            .is_err_and(|err| err
+                .to_string()
+                .contains("动词 speed 的年级、课标、原页或两类题组不符"))
         );
     }
 

@@ -119,6 +119,7 @@ async fn main() -> Result<()> {
             for (volume, verbs) in [
                 ("七年级上册", &vocabulary.fltrp_54_upper_grade_7_verbs),
                 ("七年级下册", &vocabulary.fltrp_54_lower_grade_7_verbs),
+                ("八年级上册", &vocabulary.fltrp_54_upper_grade_8_verbs),
             ] {
                 println!(
                     "外研版五四学制英语{volume}附录：不规则动词 {}/{} 项有基础与迁移题",

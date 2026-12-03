@@ -1416,3 +1416,32 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-fltrp54-g7-lower-u-vowels-transfer.wav` | Put. Cut. Foot. |
 | `english-fltrp54-g7-lower-used-to-sound-basic.wav` | I used to read by the window. Now I read in the study. |
 | `english-fltrp54-g7-lower-used-to-sound-transfer.wav` | Did you use to ride a bike to school? |
+
+## 外研版五四学制八年级英语上册诊断音频
+
+以下台词由 Knowhow 独立编写，使用 Piper 1.8.0 与 LJSpeech medium 生成单声道 22,050 Hz、16 位 PCM。have 的强弱读用音素参数控制。列举及选择题用 Praat 调整几个关键词的音高，并对合成波形逐项复测升降方向。 [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 音频 | 原创台词 |
+| --- | --- |
+| `english-fltrp54-g8-upper-audition-basic.wav` | At first I thought my lines were too hard. Ms Lee asked me to slow down and try again. This time the words sounded clearer to me. I haven't heard who got a part yet. |
+| `english-fltrp54-g8-upper-audition-transfer.wav` | I planned to speak from the back, says Jo. Let's have you stand at the front so the audience can hear. Okay. Have we chosen a music cue yet? No, we need to check it tomorrow. |
+| `english-fltrp54-g8-upper-cluster-basic.wav` | Still. Spill. Street. |
+| `english-fltrp54-g8-upper-cluster-transfer.wav` | Step. Stripe. Space. |
+| `english-fltrp54-g8-upper-ea-basic.wav` | Head. Break. Seat. |
+| `english-fltrp54-g8-upper-ea-transfer.wav` | Clean. Steak. Heavy. |
+| `english-fltrp54-g8-upper-food-radio-basic.wav` | Our technician is in the studio. What did the trial show? We made six portions from one model, but we haven't tried a larger batch. |
+| `english-fltrp54-g8-upper-food-radio-transfer.wav` | I think we'll see more versions soon, says the host. Our engineer joins us now. So far we've tested one model and kept three samples. We haven't tried another model. |
+| `english-fltrp54-g8-upper-have-sound-basic.wav` | Have you arrived yet? Yes, I have. |
+| `english-fltrp54-g8-upper-have-sound-transfer.wav` | Have you read the note? Yes, we have. |
+| `english-fltrp54-g8-upper-health-interview-basic.wav` | I walked to school on Monday and Wednesday. I took the bus on the other days. I might try cycling next week. |
+| `english-fltrp54-g8-upper-health-interview-transfer.wav` | I joined the lunch walk twice last week. I keep missing the start time on days when our class finishes late. Next week I plan to write down when the walk starts. |
+| `english-fltrp54-g8-upper-intonation-basic.wav` | Tea or juice? |
+| `english-fltrp54-g8-upper-intonation-transfer.wav` | Card, glue, and tape. |
+| `english-fltrp54-g8-upper-polyglot-basic.wav` | Mina has been helping at the weekend market. She greets visitors in Italian there. She thought about trying it at a concert, but that event hasn't happened yet. |
+| `english-fltrp54-g8-upper-polyglot-transfer.wav` | Lee has made two short recordings of his new language at home. Next he hopes to give a live talk. He doesn't know the date yet. |
+| `english-fltrp54-g8-upper-predict-basic.wav` | We're planning the winter music afternoon. We know where it will be: the community centre. We haven't agreed on a date yet, and we'll tell you later whether booking is needed. |
+| `english-fltrp54-g8-upper-predict-transfer.wav` | The opening has moved from the old hall to the library. Please book for the workshop only. We don't know the ticket price yet. |
+| `english-fltrp54-g8-upper-review-listen-basic.wav` | Our little theatre opened again on Saturday after repairs. The town held a celebration to mark its reopening. I had used the theatre for years before it closed. |
+| `english-fltrp54-g8-upper-review-listen-transfer.wav` | I've lived near the square for ten years, but I never joined the local celebration before. This year my sister explained that it thanks the people who look after the old garden. So I decided to go. |
+| `english-fltrp54-g8-upper-u-basic.wav` | Sun. Push. Unit. |
+| `english-fltrp54-g8-upper-u-transfer.wav` | Use. Luck. Full. |
