@@ -684,3 +684,84 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | `english-pep8-upper-use-short-groups-to-keep-conditions-together-transfer.wav` | If it rains, ／ rehearse in Room Two. ／ If it stays dry, ／ wait by the gate after lunch. |
 | `english-pep8-upper-word-endings-with-a-quiet-syllable-basic.wav` | Cattle. ／ Cotton. ／ Cottage. |
 | `english-pep8-upper-word-endings-with-a-quiet-syllable-transfer.wav` | Little. ／ Listen. |
+
+## 人教版初中英语九年级诊断录音
+
+72 段录音采用 Knowhow 原创台词，以 Piper 1.8.0 和本页说明所列公有领域 LJSpeech 声线离线合成。话轮之间保留停顿，情景包括校园通报、模拟访问、短剧排练和听读短说明。文件为单声道、22,050 Hz、16 位 PCM WAV。
+
+[九上逐页对照](../textbooks/english-junior-pep-grade9-upper.md) · [九下公开样本预对照](../textbooks/english-junior-pep-grade9-lower-sample.md)
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-pep9-lower-hear-a-cue-and-time-the-next-actors-line-basic.wav` | Dana, wait for the sentence, the list is complete. ／ Here is the last name. The list is complete. |
+| `english-pep9-lower-hear-a-cue-and-time-the-next-actors-line-transfer.wav` | We took out the spoken cue. ／ Watch for the actor putting the card on the table. Then enter from the left. |
+| `english-pep9-lower-hear-a-festival-term-and-explain-its-context-basic.wav` | The invitation calls it a reunion meal. That means relatives come together for a meal. |
+| `english-pep9-lower-hear-a-festival-term-and-explain-its-context-transfer.wav` | Our local host plans to display lanterns outside on Saturday. ／ We have not heard what time it will open, so ask the host before you invite anyone. |
+| `english-pep9-lower-hear-a-graduation-memory-and-its-next-step-basic.wav` | During a club task my partner asked me to check the missing time before I shared a message. That taught me to ask for details. |
+| `english-pep9-lower-hear-a-graduation-memory-and-its-next-step-transfer.wav` | Our checklist helped me confirm dates before sending notices. ／ Next term I plan to use it again when our new club publishes something. |
+| `english-pep9-lower-hear-a-museum-report-and-find-the-strength-of-a-claim-basic.wav` | The record confirms a painted mark under the rim. ／ It might be a name, but some guides suggest another use. |
+| `english-pep9-lower-hear-a-museum-report-and-find-the-strength-of-a-claim-transfer.wav` | We earlier guessed it might be metal. Tests now confirm it is clay. ／ We are still working out who made it. |
+| `english-pep9-lower-hear-a-remembered-school-experience-and-retell-it-basic.wav` | I remember our display was in the hall. I helped write labels. ／ I also remember the hall. I worked on the opening note. |
+| `english-pep9-lower-hear-a-remembered-school-experience-and-retell-it-transfer.wav` | Our notes name the hall and the three groups that wrote labels, drew the layout, and checked the dates. ／ Write for pupils who have not seen the display. |
+| `english-pep9-lower-hear-an-art-gallery-arrangement-and-what-is-verified-basic.wav` | We will meet at the information desk on Sunday. ／ We can ask there which room has the print exhibition. |
+| `english-pep9-lower-hear-an-art-gallery-arrangement-and-what-is-verified-transfer.wav` | I can see a row of trees in the print. ／ I have not read the label yet, so I need to check who made it. |
+| `english-pep9-lower-hear-an-object-description-before-its-interpretation-basic.wav` | This piece has two small holes near the top. ／ Some people wonder whether it once held a cord. |
+| `english-pep9-lower-hear-an-object-description-before-its-interpretation-transfer.wav` | One label suggests the piece hung from a cord. A second label suggests the holes were decorative. ／ The collection records where similar pieces were found and how the holes were worn. |
+| `english-pep9-lower-hear-environmental-actions-and-distinguish-their-purpose-basic.wav` | We put up one shared sign, so each group did not need to print a new one. |
+| `english-pep9-lower-hear-environmental-actions-and-distinguish-their-purpose-transfer.wav` | We handed the same folders back out next week. ／ The damaged paper went to a service that processes it into new material. |
+| `english-pep9-lower-hear-local-constraints-before-adapting-waste-advice-basic.wav` | We have found three ideas, but there is room for only one collection tray. |
+| `english-pep9-lower-hear-local-constraints-before-adapting-waste-advice-transfer.wav` | The first group suggested a tray for used sheets. We already have one. ／ The second mentioned compost. Our building has no food-waste pickup. |
+| `english-pep9-lower-hear-two-festival-accounts-with-the-same-comparison-point-basic.wav` | This group has a lantern display on Friday evening in the yard. ／ The visitors’ group will show theirs on Sunday afternoon in a hall. |
+| `english-pep9-lower-hear-two-festival-accounts-with-the-same-comparison-point-transfer.wav` | In my family we share food with relatives in the evening. ／ At our neighbourhood event we share food with invited visitors. |
+| `english-pep9-lower-hear-two-readings-of-the-same-artwork-basic.wav` | The picture shows a path under a dark sky. ／ I find it quiet rather than frightening. |
+| `english-pep9-lower-hear-two-readings-of-the-same-artwork-transfer.wav` | I see an empty square and it feels peaceful to me. ／ I see the same square, but it feels lonely. The artist’s name is given on the label. |
+| `english-pep9-lower-hear-two-scene-clues-before-explaining-the-reveal-basic.wav` | Scene one. I will leave the delivery list next to the door. ／ Scene two. Sam says, this tag number matches the one on the delivery list. This box belongs in the other room. |
+| `english-pep9-lower-hear-two-scene-clues-before-explaining-the-reveal-transfer.wav` | Kim was away in scene one and did not see the board leave. ／ In scene two let Kim read the dated return slip before saying what happened. |
+| `english-pep9-upper-connect-an-admired-persons-words-to-their-actions-basic.wav` | Our lab volunteer said patience means checking one thing carefully. ／ When a label was unclear she returned to the same sample to check it. |
+| `english-pep9-upper-connect-an-admired-persons-words-to-their-actions-transfer.wav` | I admire the scientist who left dates on each notebook page. ／ When she said leave a record others can check, she was explaining how to trace the chart back to the notebook. |
+| `english-pep9-upper-hear-a-biography-turning-point-and-verifiable-work-basic.wav` | Lina first planned to print more records. ／ In an interview she learnt that volunteers struggled with the index. Then she designed a clearer one. |
+| `english-pep9-upper-hear-a-biography-turning-point-and-verifiable-work-transfer.wav` | Mia led the index revision. We can see the team changes in the dated drafts. ／ Keep the separate story about the national award out of this paragraph. |
+| `english-pep9-upper-hear-a-concert-rehearsal-correction-basic.wav` | Rehearse on Tuesday, wait, Thursday at six. ／ The pieces on the programme stay the same. |
+| `english-pep9-upper-hear-a-concert-rehearsal-correction-transfer.wav` | We first planned to meet in the large hall at four. ／ Actually, make it the small hall at five. Bring the same score on the first page. |
+| `english-pep9-upper-hear-a-learning-problem-and-a-matching-strategy-basic.wav` | I mix up fifteen and fifty when I hear a price. ／ Try listening to both on fresh sets of tickets. Check each answer after you choose. |
+| `english-pep9-upper-hear-a-learning-problem-and-a-matching-strategy-transfer.wav` | I know the words but miss how the second sentence connects to the first. ／ Mark the linking clue, then see if you can use that method in a new short passage. |
+| `english-pep9-upper-hear-a-mission-update-and-its-measurement-basic.wav` | In our training news report, the camera recorded a bright patch. ／ The team is still checking what the patch is made of. |
+| `english-pep9-upper-hear-a-mission-update-and-its-measurement-transfer.wav` | The goal is to record two views of the same area. ／ The first view is ready. The second is still planned for tomorrow. |
+| `english-pep9-upper-hear-a-music-profile-with-dated-evidence-basic.wav` | Arin first played only short pieces. After an open rehearsal, visitors asked how each instrument sounded. ／ She started introducing instruments during later performances. |
+| `english-pep9-upper-hear-a-music-profile-with-dated-evidence-transfer.wav` | The dated programme lists two pieces performed by Orin. ／ We do not have a record of what listeners did after the show. |
+| `english-pep9-upper-hear-a-reason-for-a-music-choice-basic.wav` | I’d choose quiet music as visitors arrive. ／ That way people can hear the opening announcement. |
+| `english-pep9-upper-hear-a-reason-for-a-music-choice-transfer.wav` | For the rehearsal I’d pick music with a steady beat. It helps us enter together. ／ During reading I prefer something instrumental and soft. |
+| `english-pep9-upper-hear-a-report-with-dated-reasons-and-effects-basic.wav` | A timetable went up in April. The station reopened in May. ／ The passenger count was published after its first month. |
+| `english-pep9-upper-hear-a-report-with-dated-reasons-and-effects-transfer.wav` | The July count rose at the east stop. ／ The west stop has not sent its data yet. |
+| `english-pep9-upper-hear-a-space-class-question-and-next-action-basic.wav` | We have put both pictures on the screen. ／ Were they taken before the schedule changed? ／ I will check the time printed on each file. |
+| `english-pep9-upper-hear-a-space-class-question-and-next-action-transfer.wav` | Two views have already been collected. ／ Please check the view labels and compare the time on each file before asking for another picture. |
+| `english-pep9-upper-hear-a-sports-day-agreement-with-a-qualification-basic.wav` | Let’s add a relay after the long jump. ／ I agree if we can finish before the next event starts. |
+| `english-pep9-upper-hear-a-sports-day-agreement-with-a-qualification-transfer.wav` | A second group would give more pupils a chance to run. ／ I could agree if we have enough judges. Let’s check that before we announce the schedule. |
+| `english-pep9-upper-hear-a-sports-report-and-apply-the-stated-ranking-rule-basic.wav` | The lower time ranks first. ／ Nira ran in twelve seconds and Ned ran in thirteen. |
+| `english-pep9-upper-hear-a-sports-report-and-apply-the-stated-ranking-rule-transfer.wav` | Jo and Mei both finished this run in thirteen seconds. ／ The published rule uses the shorter previous-round time in a tie. Jo ran fourteen there, and Mei ran fifteen. |
+| `english-pep9-upper-hear-a-sports-speech-and-classify-its-evidence-basic.wav` | The programme added a relay. Five groups finished. ／ Afterwards, one team helped return another team’s equipment. |
+| `english-pep9-upper-hear-a-sports-speech-and-classify-its-evidence-transfer.wav` | Team A won this match by one point. ／ Team B noticed a lost scorecard and returned it to the official. |
+| `english-pep9-upper-hear-an-example-of-a-memory-technique-basic.wav` | I often forget a long list of codes. ／ One way to practise is to arrange the codes in two shorter groups. |
+| `english-pep9-upper-hear-an-example-of-a-memory-technique-transfer.wav` | On this short test our group remembered more items after grouping them. ／ We have not tried this with new people or a harder list. |
+| `english-pep9-upper-hear-an-exhibit-invention-and-its-use-basic.wav` | Our label holder solves a small problem. A raised edge keeps the cards from sliding out of the slot. |
+| `english-pep9-upper-hear-an-exhibit-invention-and-its-use-transfer.wav` | Model A fits inside the school bag. The team reused the same holder all week. ／ Model B uses less card, but it will not fit in that bag. |
+| `english-pep9-upper-hear-an-indirect-suggestion-at-an-english-club-basic.wav` | I missed the second step. Could we go through that part a little more slowly? ／ Of course. I will start at the second step. |
+| `english-pep9-upper-hear-an-indirect-suggestion-at-an-english-club-transfer.wav` | Four might be difficult. The bus arrives after that. ／ Could we do half past four and ask whether Sal can make it? |
+| `english-pep9-upper-hear-ideas-in-a-short-space-explainer-basic.wav` | The team wants to compare how the room looks at two times. ／ The first recording shows a bright window. |
+| `english-pep9-upper-hear-ideas-in-a-short-space-explainer-transfer.wav` | Two instruments sent different readings, one before and one after the door was opened. ／ We need to compare those conditions before explaining the difference. |
+| `english-pep9-upper-hear-parallel-changes-and-test-a-cause-basic.wav` | We added shade over the benches near the entrance. ／ That same week the park put up a sign pointing from the bus stop. |
+| `english-pep9-upper-hear-parallel-changes-and-test-a-cause-transfer.wav` | Some visitors say the sign makes the gate easier to find. ／ Use the same route and compare the walkers who turned correctly, before and after the sign went up. |
+| `english-pep9-upper-hear-past-and-current-hometown-records-basic.wav` | Ten years ago, buses stopped near the school on weekends only. ／ The new timetable now has buses there on weekdays too. |
+| `english-pep9-upper-hear-past-and-current-hometown-records-transfer.wav` | The new ramp opened in March. An April count showed more visitors. ／ Train tickets were also reduced in March, so we are still checking what caused the increase. |
+| `english-pep9-upper-hear-where-two-recollections-agree-basic.wav` | Our class put up pictures at school. I think it was Thursday. ／ I remember the pictures too, but I thought it was Friday. |
+| `english-pep9-upper-hear-where-two-recollections-agree-transfer.wav` | I remember the display in Room Four. Jo remembers the same room but a different day. ／ Let’s look up the dated booking for Room Four. |
+| `english-pep9-upper-hear-which-action-inspired-each-speaker-basic.wav` | I admire Maya. She collected the questions visitors kept asking and made a short guide that our group could use. |
+| `english-pep9-upper-hear-which-action-inspired-each-speaker-transfer.wav` | Nuri turned our first route notes into a map people still use. ／ Chen trained new students to read the directions aloud. |
+| `english-pep9-upper-hear-which-source-can-answer-the-learning-question-basic.wav` | We already know how to spell the word. We need to choose its pronunciation in this sentence. ／ The dictionary has both audio and a sample sentence. |
+| `english-pep9-upper-hear-which-source-can-answer-the-learning-question-transfer.wav` | Our method was to ask a question before each paragraph. ／ We then tried a new passage and checked whether we had found its main point. |
+| `english-pep9-upper-infer-a-new-word-from-a-lecturers-local-explanation-basic.wav` | Please recheck the meeting time. Take the original note and check it once more. |
+| `english-pep9-upper-infer-a-new-word-from-a-lecturers-local-explanation-transfer.wav` | They did not simply report the meeting time. They misreported it as nine when it started at eight. ／ The original log shows the difference. |
+| `english-pep9-upper-listen-for-what-a-prototype-can-actually-do-basic.wav` | We tested the small stand with a paper card. ／ Next month we may try a bigger frame, but it has not been made yet. |
+| `english-pep9-upper-listen-for-what-a-prototype-can-actually-do-transfer.wav` | In a dry room, we inserted and removed the cards in both models. ／ A’s slot worked six times. B started bending on the fourth try. |
+| `english-pep9-upper-listen-to-a-process-and-its-supporting-example-basic.wav` | Start by sorting the used card by thickness. ／ Next, choose one piece that can stand up after it is folded. |
+| `english-pep9-upper-listen-to-a-process-and-its-supporting-example-transfer.wav` | Our test asked whether a folded edge could help a small board stand. ／ The first test was on a flat table. The board stood up after we folded the sides. |

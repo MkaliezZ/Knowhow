@@ -40,6 +40,8 @@ Mill Road had one small reading room in 2019. A second room opened in April 2025
 
 ## 阅读并改编两幕短剧
 
+九下公开样本的两部选学戏剧各有两个可独立测评的栏目。先做动作线索、接话信号或改编视角的练习，再由学生现场演示。让观众指出是哪句台词或哪个道具让角色改变判断。 [上册正式原页](../textbooks/english-junior-pep-grade9-upper.md) · [下册样本与戏剧栏目](../textbooks/english-junior-pep-grade9-lower-sample.md)
+
 下方是为本项目写的独立剧本练习，供两篇选学戏剧单元练习场景和视角。
 
 ### The borrowed lamp

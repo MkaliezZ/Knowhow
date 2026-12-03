@@ -1,0 +1,129 @@
+# 人教版初中英语九年级下册公开样本预对照
+
+依据现有公开转录样本整理五个教学单元和两部选学戏剧。表中链接定位到样本栏目，正式教材的页码、活动编排及附录内容仍待出版原书复核。原有九下单元入口也标明了样本来源。
+
+76 处可独立测评的栏目关联 26 个知识点和 88 道去重诊断题。每处有基础题和迁移题，其中 27 处的两类题均可播放录音。题目对应 2025 年版义教英语课标。
+
+在学习页选择英语、九年级、人教版初中英语（九下公开样本）与九年级下册，再选择下表中的栏目。口语交流、成篇写作和完整演出需要按学生实际作品与表现取证。
+
+[九下公开转录样本](https://www.easethework.com/book/RJG9Xbook.html) · [人教社教材及选学戏剧说明](https://www.pep.com.cn/xw/zt/hd/12/xjcjs/cz/202510/t20251024_2004130.html) · [Knowhow 录音脚本](../audio/AUDIO-SOURCES.md#人教版初中英语九年级诊断录音)
+
+## Unit 1 Let's Celebrate!
+
+| 栏目 | 学习任务 | 课堂取证 | 来源 |
+| --- | --- | --- | --- |
+| Unit 1 · 开篇 · 节日和活动时间 | 区分节日名称、一个地区的做法和给来宾的解释。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u1) |
+| Unit 1 · Section A 第一组听说 · 来访与节日安排 | 听访客需要确认的细节，理解节日活动说法。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u1-s1) |
+| Unit 1 · Section A 第二组听说 · 同一维度比较节日 | 分别从两份材料找场合、时间或参加者并比较。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u1-s6) |
+| Unit 1 · Section A 对话 · 解释本地节庆活动 | 按听者了解程度说明，必要时核对活动安排。 | 同伴换用自选材料合作问答，互相核实一项仍待确认的信息。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u1-s7) |
+| Unit 1 · Grammar Focus · 简单句、并列句、复合句 | 根据分句是否能独立成立识别句子的结构。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u1-s8) |
+| Unit 1 · Section B 阅读 · 比较各地新年活动 | 从各地活动的共同方面整理变化、不同做法和文章意义。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u1-s13) |
+| Unit 1 · Section B 阅读整理 · 保留比较范围 | 读段落汇总时间、活动和目的，分别保留每地来源。 | 让学生指出改写或复述所用的原材料位置，并比较另一种理解。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u1-s15) |
+| Unit 1 · Vocabulary in Use · 节日常用词和搭配 | 用有语境的固定搭配说出纪念、团聚和参加活动。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u1-s18) |
+| Unit 1 · Writing · 介绍实际节日活动 | 给陌生读者写活动特点、地方限制和还需确认的事项。 | 独立写作后，和同伴核对哪项信息来自材料、哪项需要再确认。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u1-s27) |
+| Unit 1 · Project · 作节日介绍展示 | 写邀请或海报，切换听者时检查应解释的一个词。 | 展示本人或小组完成的作品。用行动、资料和反思取证并核对协作分工。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u1-s27) |
+| Unit 1 · Reading Plus · 比较节令和文化说明 | 先看同一活动或节令在两个材料中的名称、日期和来源。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s21) |
+
+## Unit 2 A Look into the Past
+
+| 栏目 | 学习任务 | 课堂取证 | 来源 |
+| --- | --- | --- | --- |
+| Unit 2 · 开篇 · 藏品和历史 | 观察特征与出处，从材料找可核实的历史信息。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u2) |
+| Unit 2 · Section A 第一组听说 · 展品和历史线索 | 从音频辨认藏品、实物特征和信息来源。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u2-s1) |
+| Unit 2 · Section A 第二组听说 · 事实、推测与证据 | 听说明或会话的证据强度，保持两个可能解释。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u2-s2) |
+| Unit 2 · Section A 对话 · 博物馆导览问答 | 追问导览说法的根据，复述仍未确定的部分。 | 同伴换用自选材料合作问答，互相核实一项仍待确认的信息。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u2-s9) |
+| Unit 2 · Grammar Focus · 情态动词表达推测 | 根据是否有直接证据选语气强度和相符词形。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u2-s11) |
+| Unit 2 · Section B 阅读 · 资料与考古解释 | 用段落中给出的类型、日期和比较材料分别核对。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u2-s16) |
+| Unit 2 · Section B 阅读整理 · 提取历史记录的关键词 | 把遗存所见、资料说明和研究假设整理为可查的信息。 | 让学生指出改写或复述所用的原材料位置，并比较另一种理解。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u2-s19) |
+| Unit 2 · Vocabulary in Use · 词的含义与展品语境 | 区分计量、货币和交易搭配的实际含义。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u2-s20) |
+| Unit 2 · Writing · 写一份藏品介绍 | 交代所示物、实物与复制件的关系、资料来源和证据边界。 | 独立写作后，和同伴核对哪项信息来自材料、哪项需要再确认。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u2-s27) |
+| Unit 2 · Project · 让过去可展示 | 用有出处的记录做一段导览、展品卡或视频脚本。 | 展示本人或小组完成的作品。用行动、资料和反思取证并核对协作分工。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u2-s28) |
+| Unit 2 · Reading Plus · 从旧物读出可核证的一点 | 把所示、资料与需要继续验证的解释分开。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s21) |
+
+## Unit 3 A Taste of Art
+
+| 栏目 | 学习任务 | 课堂取证 | 来源 |
+| --- | --- | --- | --- |
+| Unit 3 · 开篇 · 作品与观察要点 | 给一件作品列出能观察到的表现形式和需查的出处。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u3) |
+| Unit 3 · Section A 第一组听说 · 商量参观与兴趣 | 从更新中查访客、地点、时间和所需核实的作品。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u3-s1) |
+| Unit 3 · Section A 第二组听说 · 比较作品和读法 | 先听可见特征，再保留不同发言者的解释。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u3-s4) |
+| Unit 3 · Section A 对话 · 比较展品与看法 | 从一件作品提出有依据的看法，追问作者和出处。 | 同伴换用自选材料合作问答，互相核实一项仍待确认的信息。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u3-s8) |
+| Unit 3 · Grammar Focus · 不定式的三种作用 | 分清不定式作宾语、目的状语和宾语补足语。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u3-s10) |
+| Unit 3 · Section B 阅读 · 作品与艺术家 | 从作品和文字引用区分人物行动、材料与解释。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u3-s12) |
+| Unit 3 · Section B 阅读整理 · 识别目的及实际证据 | 从段落线索判断作者的目的，保留可见和推断的区别。 | 让学生指出改写或复述所用的原材料位置，并比较另一种理解。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u3-s14) |
+| Unit 3 · Vocabulary in Use · 美术词汇 | 用画面和语境核对笔触、表现方式和词义。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u3-s15) |
+| Unit 3 · Writing · 为作品写有依据的图注 | 用位置、范围和可核对的特征帮助读者找到所指。 | 独立写作后，和同伴核对哪项信息来自材料、哪项需要再确认。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u3-s19) |
+| Unit 3 · Project · 举办小型艺术展 | 结合实际展品图、署名与来宾需要制作说明。 | 展示本人或小组完成的作品。用行动、资料和反思取证并核对协作分工。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u3-s20) |
+| Unit 3 · Reading Plus · 看艺术材料中的经历和作品 | 从可见特征、转折事件和已核署名理解作品介绍。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s22) |
+
+## Unit 4 Reduce, Reuse, Recycle
+
+| 栏目 | 学习任务 | 课堂取证 | 来源 |
+| --- | --- | --- | --- |
+| Unit 4 · 开篇 · 环保问题和行动 | 把废弃物现象、场所与可行的处理方式分开。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u4) |
+| Unit 4 · Section A 第一组听说 · 环境成因及做法 | 听出不同举措针对哪个问题及适用场合。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u4-s1) |
+| Unit 4 · Section A 第二组听说 · 按本地条件处理 | 听取分类规则和可行条件，与实际当地信息核对。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u4-s2) |
+| Unit 4 · Section A 对话 · 讨论处理办法 | 按当前设施和服务回应两种建议，给出一项可行做法。 | 同伴换用自选材料合作问答，互相核实一项仍待确认的信息。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u4-s3) |
+| Unit 4 · Grammar Focus · 状语从句和宾语从句 | 区分补充时间、原因、条件与表达所想或所问的内容。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u4-s4) |
+| Unit 4 · Section B 阅读 · 环境报道 | 根据文本明确列出的影响和实际处理追踪证据。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u4-s8) |
+| Unit 4 · Section B 阅读整理 · 因果及措施导图 | 按原因、影响、办法组织提纲，写明需要再核实的事实。 | 让学生指出改写或复述所用的原材料位置，并比较另一种理解。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u4-s11) |
+| Unit 4 · Vocabulary in Use · 处理物品的词组 | 按动作目的区别源头减量、重复用与送去回收。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u4-s12) |
+| Unit 4 · Writing · 写合理的环保请求 | 写一项在当前学校或家庭条件下能试行的请求和回查方法。 | 独立写作后，和同伴核对哪项信息来自材料、哪项需要再确认。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u4-s18) |
+| Unit 4 · Project · 制作三种环保行动的宣传页 | 选择实际测量指标、适用时段及能够核对结果的安排。 | 展示本人或小组完成的作品。用行动、资料和反思取证并核对协作分工。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u4-s20) |
+| Unit 4 · Reading Plus · 用两个来源读环保观点 | 分别记录用途、影响和适用条件，再提出本地可行的调整。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s23) |
+
+## Unit 5 Open to New Beginnings
+
+| 栏目 | 学习任务 | 课堂取证 | 来源 |
+| --- | --- | --- | --- |
+| Unit 5 · 开篇 · 初中经历与新阶段 | 从已有经历和实际收获选择一个将来可做的行动。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u4-s23) |
+| Unit 5 · Section A 第一组听说 · 回顾学校经历 | 听毕业前交流，区分过去活动和正在准备的事。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u4-s23) |
+| Unit 5 · Section A 第二组听说 · 对比今昔学习 | 整理各说话者的变化、原因和下一步信息。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u4-s26) |
+| Unit 5 · Section A 对话 · 分享选择与未来计划 | 核对不同人物的计划、条件和实际经历。 | 同伴换用自选材料合作问答，互相核实一项仍待确认的信息。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s1) |
+| Unit 5 · Grammar Focus · 各时态复习 | 用时间界限区分曾经行动、正在进行及持续到现在。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s3) |
+| Unit 5 · Section B 阅读 · 毕业演讲 | 查提出的祝愿、对听众的回应和基于经历的理由。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s10) |
+| Unit 5 · Section B 阅读整理 · 用材料说明表达意图 | 用具体句子支持对发言者观点的推断。 | 让学生指出改写或复述所用的原材料位置，并比较另一种理解。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s11) |
+| Unit 5 · Vocabulary in Use · 毕业与经历词族 | 选词性和句法都合适的角色、事件或动作。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s12) |
+| Unit 5 · Writing · 写有证据的毕业发言 | 连起一段实际经历、学到的能力和未来可做的事。 | 独立写作后，和同伴核对哪项信息来自材料、哪项需要再确认。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s17) |
+| Unit 5 · Project · 制作班级纪念册 | 用同学同意分享的素材和可核出处记录集体经历。 | 展示本人或小组完成的作品。用行动、资料和反思取证并核对协作分工。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s20) |
+| Unit 5 · Reading Plus · 读毕业相关英语诗歌 | 结合节奏、重复的词和诗句支持自己的理解。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s25) |
+
+## Drama 1 The Nine-Coloured Deer
+
+| 栏目 | 学习任务 | 课堂取证 | 来源 |
+| --- | --- | --- | --- |
+| Drama 1 · 动作线索与信息差 | 依据选学戏剧样本训练，把观众看到的行动和后出场者知道的信息区别开。 | 让未读前场的同伴只根据手中的台词演一次，观看者用一处动作或对白说明信息何时共享。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s29) |
+| Drama 1 · 按台词和道具做接话提示 | 从台词、舞台说明或动作识别下一位演员开始的时点。 | 前后演练两种接话方式。检查道具放置、灯光或台词的提示在实际演出中能否看见。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s29) |
+
+## Drama 2 The Necklace
+
+| 栏目 | 学习任务 | 课堂取证 | 来源 |
+| --- | --- | --- | --- |
+| Drama 2 · 按原有线索改编 | 保留原叙事中可以解释结局的线索，明示角色获得信息的过程。 | 把一段短叙事改演，观众分别指出早先的线索和后来结局之间可以解释的联系。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s29) |
+| Drama 2 · 转述结局并核对角色所知 | 听两个场景，抓住揭示结果的道具证据和角色持有的不同信息。 | 让两人角色互换，再保留同一线索重新演出。旁观同伴核对视角变化与故事因果。 | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s29) |
+
+## 听力原稿和附录
+
+| 栏目 | 学习任务 | 课堂取证 | 来源 |
+| --- | --- | --- | --- |
+| 听力原稿样本 · Unit 1 | 参考公开样本的单元听力原稿，使用独立编写的题证核对人物、条件和行动。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s30) |
+| 听力原稿样本 · Unit 2 | 参考公开样本的单元听力原稿，使用独立编写的题证核对人物、条件和行动。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s31) |
+| 听力原稿样本 · Unit 3 | 参考公开样本的单元听力原稿，使用独立编写的题证核对人物、条件和行动。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s33) |
+| 听力原稿样本 · Unit 4 | 参考公开样本的单元听力原稿，使用独立编写的题证核对人物、条件和行动。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s35) |
+| 听力原稿样本 · Unit 5 | 参考公开样本的单元听力原稿，使用独立编写的题证核对人物、条件和行动。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s37) |
+| 分单元样本词汇 · Unit 1 | 按分册样本词表核对搭配，复习词的直观义与实际语境。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s55) |
+| 分单元样本词汇 · Unit 2 | 按分册样本词表核对搭配，复习词的直观义与实际语境。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s56) |
+| 分单元样本词汇 · Unit 3 | 按分册样本词表核对搭配，复习词的直观义与实际语境。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s58) |
+| 分单元样本词汇 · Unit 4 | 按分册样本词表核对搭配，复习词的直观义与实际语境。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s60) |
+| 分单元样本词汇 · Unit 5 | 按分册样本词表核对搭配，复习词的直观义与实际语境。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s61) |
+| 附录样本 · 时态复习 | 根据截止时间和当前的关联读给定句子。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s38) |
+| 附录样本 · 表达推测的情态动词 | 从例句核对可能性与证据强度。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s40) |
+| 附录样本 · 冠词及已确认所指 | 结合读者和上下文判断是否需要指同一个对象。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s43) |
+| 附录样本 · 合成词与词缀 | 结合词内结构和句中用法核对词义。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s48) |
+| 附录样本 · 词类转换及简写 | 用上下文区分同形词义项和简写用途。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s52) |
+| 附录样本 · 按字母序及语境查词 | 依字母次序定位，再用上下文和音标查证。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s63) |
+| 附录样本 · 词形表练习 | 按原形与过去时或过去分词的位置核对动词。 | — | [样本栏目](https://www.easethework.com/book/RJG9Xbook.html#u5-s72) |
+
+The Nine-Coloured Deer 的改编练习检查动作线索和角色之间的信息差。The Necklace 的改编练习检查因果线索和结局如何在表演中呈现。网站题目与录音采用项目原创故事和台词。表演时核对观众能否跟着台词、动作和道具找到依据。
+
+[九年级实作短剧](../practice/english-junior-grade9.md#阅读并改编两幕短剧)
