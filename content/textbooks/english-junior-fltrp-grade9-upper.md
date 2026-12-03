@@ -2,7 +2,7 @@
 
 本册采用国家中小学智慧教育平台登记的外研社孙有中主编六三学制九年级上册。版权与编写说明标记根据 2022 年版课标修订，题证按现行义务教育英语课标登记。原书印刷页加六为平台图号。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c8772f1-c624-51e1-215d-f0a35f4b5820&catalogType=tchMaterial&subCatalog=tchMaterial) · [教材封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/1.jpg) · [范围与顺序上](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/6.jpg) · [范围与顺序下](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/7.jpg)
 
-选择英语、九年级、外研版初中英语（新教材）、九年级上册，可按单元或附录筛选。六个单元登记 116 处正文栏目，书后附录登记 61 处，关联 41 个知识点及 98 道去重诊断题。各栏目都有基础题和迁移题，含 36 道可播放录音的新题。课堂取证可采用最后一列的作品或观察记录。
+选择英语、九年级、外研版初中英语（新教材）、九年级上册，可按单元或附录筛选。六个单元登记 116 处正文栏目，另有 61 处书后附录栏目和 595 个词项、字母表与动词入口。全册共关联 92 个知识点和 803 道去重诊断题，包含 36 道可播放的原创听力题。各栏目和词项都配有基础题和迁移题。课堂取证可采用最后一列的作品或观察记录。
 
 ## Unit 1 Teenagers today
 
@@ -216,6 +216,17 @@
 | Appendices · Irregular verbs · 在条件与记录中查 be 的词形 | 按句法位置选用不规则动词三态 | [第 152 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/158.jpg) | — |
 | Appendices · Irregular verbs · 核对写作记录中的 write | 按句法位置选用不规则动词三态 | [第 156 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/162.jpg) | — |
 
-逐词的词汇、专名及不规则动词核对仍待继续。书后不规则动词先提供 `be`、`write` 例题。题面及配音均由 Knowhow 独立编写，教材内容通过原页链接核对。 [配音脚本和制作说明](../audio/AUDIO-SOURCES.md#外研版初中英语九年级上册诊断录音)
+### 词汇、专名及不规则动词
+
+| 教材栏目 | 印刷页 | 可逐项筛选 | 查找示例 |
+| --- | --- | ---: | --- |
+| 附录词汇 | 138–143 | 236 | `词项 · post` 同时练习发布内容和岗位两个词义 |
+| 附录专名 | 144 | 17 | `词项 · the North Pole` 练地理北极点及冠词 |
+| 附录 A–Z | 145–151 | 236 | `字母表 · post` 从 A–Z 原页进入同一题组 |
+| 附录不规则动词 | 152–156 | 106 | `动词 · get` 练习 `got`、`gotten` 等词形 |
+
+印刷第 138–143 页有 237 次单元词项出现，其中 `post` 在第 138 和 141 页分别作动词和名词。纸面位置都在索引中，题组覆盖两种用法。动词表有 107 行，`be` 的两行合为一个入口。106 个动词已按本册三栏原页核对，复用词形相符的八下题组，包括 `must → had to` 和允许的并列词形。595 个入口合计关联 709 道唯一题，其中 312 道为新编、397 道复用。题面与配音由 Knowhow 独立编写。 [词汇及专名原页索引](english-junior-fltrp-grade9-upper-vocabulary.json) · [不规则动词三栏原页索引](english-junior-fltrp-grade9-upper-verbs.json) · [配音脚本和制作说明](../audio/AUDIO-SOURCES.md#外研版初中英语九年级上册诊断录音)
+
+姓名、作品题名、展览、场馆及机构按对象分别登记。保护报告要把 WWF 项目行动和 IUCN 物种风险等级分别注明来源，风险等级有所下降时也保留评估范围。 [湖南省政府英文展览资料](https://enghunan.gov.cn/hneng/Tourism/WhatGoingon/202509/t20250920_33806911.html) · [国际自然保护联盟红色名录](https://iucn.org/resources/conservation-tool/iucn-red-list-threatened-species)
 
 要在课内扩展资料时，可以核对福建木偶戏传承实践、拉帕努伊石像的出处、袁隆平的研究背景，以及如何用多次观测解释保护成效。 [联合国教科文组织福建木偶戏资料](https://ich.unesco.org/en/BSP/strategy-for-training-coming-generations-of-fujian-puppetry-practitioners-00624) · [联合国教科文组织拉帕努伊国家公园](https://whc.unesco.org/en/list/715/) · [联合国粮农组织袁隆平资料](https://www.fao.org/director-general/news/details/fao-director-general-visits-china--reaffirming-the-importance-of-partnerships-on-science-and-innovation/en) · [国际自然保护联盟红色名录](https://iucn.org/resources/conservation-tool/iucn-red-list-threatened-species)

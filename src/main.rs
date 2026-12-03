@@ -87,15 +87,19 @@ async fn main() -> Result<()> {
                 "外研版英语八上附录词汇和专名：{}/{} 项有基础与迁移题",
                 upper_grade_8.with_pair, upper_grade_8.expected
             );
-            let lower_grade_8 = &vocabulary.fltrp_lower_grade_8;
-            println!(
-                "外研版英语八下附录：词汇和专名 {}/{} 项，A–Z 原页 {} 项，不规则动词 {}/{} 项",
-                lower_grade_8.words.with_pair,
-                lower_grade_8.words.expected,
-                lower_grade_8.alphabetical_references,
-                lower_grade_8.verbs.with_pair,
-                lower_grade_8.verbs.expected
-            );
+            for (book, appendix) in [
+                ("八下", &vocabulary.fltrp_lower_grade_8),
+                ("九上", &vocabulary.fltrp_upper_grade_9),
+            ] {
+                println!(
+                    "外研版英语{book}附录：词汇和专名 {}/{} 项，A–Z 原页 {} 项，不规则动词 {}/{} 项",
+                    appendix.words.with_pair,
+                    appendix.words.expected,
+                    appendix.alphabetical_references,
+                    appendix.verbs.with_pair,
+                    appendix.verbs.expected,
+                );
+            }
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"
