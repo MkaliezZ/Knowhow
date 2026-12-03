@@ -89,10 +89,12 @@ async fn main() -> Result<()> {
             );
             let lower_grade_8 = &vocabulary.fltrp_lower_grade_8;
             println!(
-                "外研版英语八下附录词汇和专名：{}/{} 项有基础与迁移题，A–Z 原页 {} 项",
+                "外研版英语八下附录：词汇和专名 {}/{} 项，A–Z 原页 {} 项，不规则动词 {}/{} 项",
                 lower_grade_8.words.with_pair,
                 lower_grade_8.words.expected,
-                lower_grade_8.alphabetical_references
+                lower_grade_8.alphabetical_references,
+                lower_grade_8.verbs.with_pair,
+                lower_grade_8.verbs.expected
             );
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
