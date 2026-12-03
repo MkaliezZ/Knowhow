@@ -477,6 +477,14 @@ mod tests {
             (104, 16),
             (105, 24),
             (106, 19),
+            (107, 10),
+            (108, 16),
+            (109, 12),
+            (110, 14),
+            (111, 13),
+            (112, 24),
+            (113, 19),
+            (114, 25),
         ] {
             assert_eq!(
                 appendix.selective_required.by_printed_page.get(&page),
