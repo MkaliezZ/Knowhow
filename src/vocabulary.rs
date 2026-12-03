@@ -7,6 +7,7 @@ use unicode_normalization::UnicodeNormalization;
 pub(crate) const SENIOR_EDITION: &str = "普通高中英语课程标准（2017年版2025年修订）";
 pub(crate) const SENIOR_REQUIRED_VOCABULARY: &str = "附录2 · 必修词汇";
 pub(crate) const SENIOR_SELECTIVE_VOCABULARY: &str = "附录2 · 选择性必修词汇";
+pub(crate) const SENIOR_COUNTRY_NAMES: &str = "附录2 · 国家名称参考";
 
 #[derive(Deserialize)]
 struct Reference {
@@ -44,12 +45,22 @@ struct SeniorInventory {
     pdf: String,
     required: BTreeMap<String, u16>,
     selective_required: BTreeMap<String, u16>,
+    country_names: BTreeMap<String, CountryName>,
+}
+
+#[derive(Deserialize)]
+struct CountryName {
+    printed_page: u16,
+    country: Vec<String>,
+    person: Vec<String>,
+    adjective: String,
 }
 
 #[derive(Serialize)]
 pub struct SeniorAppendix {
     pub required: AppendixLevel,
     pub selective_required: AppendixLevel,
+    pub country_names: AppendixLevel,
 }
 
 #[derive(Serialize)]
@@ -176,10 +187,42 @@ fn audit_senior_appendix(
         with_pair: 0,
         by_printed_page: BTreeMap::new(),
     };
+    ensure!(
+        inventory.country_names.len() == 56,
+        "高中英语附录 2 国家名称须与参考附表的 56 行一致"
+    );
+    let mut country_names = AppendixLevel {
+        expected: inventory.country_names.len(),
+        with_pair: 0,
+        by_printed_page: BTreeMap::new(),
+    };
     let mut seen = BTreeSet::new();
     for topic in graph.topics.values() {
         for scope in &topic.editions {
             if scope.name != SENIOR_EDITION {
+                continue;
+            }
+            if scope.volume == SENIOR_COUNTRY_NAMES {
+                let name = scope
+                    .chapter
+                    .as_deref()
+                    .context("高中英语附录 2 国家名称定位缺少国名")?;
+                ensure!(seen.insert(name), "高中英语附录 2 国家名称重复 {name}");
+                let row = inventory
+                    .country_names
+                    .get(name)
+                    .with_context(|| format!("高中英语附录 2 国家名称不在参考附表 {name}"))?;
+                ensure!(
+                    (130..=132).contains(&row.printed_page),
+                    "高中英语附录 2 国家名称原页无效 {name}"
+                );
+                check_senior_placement(topic, scope, name, &inventory.pdf, row.printed_page)?;
+                audit_country_pair(graph, terms, name, topic, scope, row)?;
+                country_names.with_pair += 1;
+                *country_names
+                    .by_printed_page
+                    .entry(row.printed_page)
+                    .or_default() += 1;
                 continue;
             }
             let (expected, coverage) = match scope.volume.as_str() {
@@ -197,15 +240,7 @@ fn audit_senior_appendix(
             let &page = expected
                 .get(term)
                 .with_context(|| format!("高中英语附录 2 课程类别不符 {term}"))?;
-            ensure!(
-                scope.grade_range == Some([10, 12]) && topic.band == "高中",
-                "高中英语附录 2 词目年级不符 {term}"
-            );
-            let reference = format!("{}#page={}", inventory.pdf, page + 3);
-            ensure!(
-                scope.reference.as_deref() == Some(&reference),
-                "高中英语附录 2 原页不符 {term}"
-            );
+            check_senior_placement(topic, scope, term, &inventory.pdf, page)?;
             audit_scope_pair(graph, terms, term, topic, scope)?;
             coverage.with_pair += 1;
             *coverage.by_printed_page.entry(page).or_default() += 1;
@@ -214,7 +249,71 @@ fn audit_senior_appendix(
     Ok(SeniorAppendix {
         required,
         selective_required,
+        country_names,
     })
+}
+
+fn check_senior_placement(
+    topic: &Topic,
+    scope: &Edition,
+    name: &str,
+    pdf: &str,
+    page: u16,
+) -> Result<()> {
+    ensure!(
+        scope.grade_range == Some([10, 12]) && topic.band == "高中",
+        "高中英语附录 2 词目年级不符 {name}"
+    );
+    let reference = format!("{pdf}#page={}", page + 3);
+    ensure!(
+        scope.reference.as_deref() == Some(&reference),
+        "高中英语附录 2 原页不符 {name}"
+    );
+    Ok(())
+}
+
+fn audit_country_pair(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+    name: &str,
+    topic: &Topic,
+    scope: &Edition,
+    row: &CountryName,
+) -> Result<()> {
+    let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
+        anyhow::bail!("国家名称 {name} 需要一道基础题和一道迁移题");
+    };
+    for (id, is_transfer) in [(basic, false), (transfer, true)] {
+        ensure!(
+            graph.questions.get(id).is_some_and(|question| {
+                question.topic == topic.id && !question.preview && question.transfer == is_transfer
+            }),
+            "国家名称 {name} 的专项题型或知识点不符 {id}"
+        );
+    }
+    ensure!(
+        !row.country.is_empty() && !row.person.is_empty(),
+        "国家名称 {name} 缺少国名或居民称谓"
+    );
+    let matches = |form: &str, id: &str| {
+        terms.get(form).is_some_and(|refs| {
+            refs.iter().any(|evidence| {
+                evidence.question == id && evidence.topic == topic.id && evidence.assesses_term
+            })
+        })
+    };
+    ensure!(
+        row.country
+            .iter()
+            .chain(&row.person)
+            .all(|form| matches(form, basic)),
+        "国家名称 {name} 缺少国名或居民称谓的基础题证"
+    );
+    ensure!(
+        matches(&row.adjective, transfer),
+        "国家名称 {name} 缺少相关形容词的迁移题证"
+    );
+    Ok(())
 }
 
 fn audit_scope_pair(
@@ -340,6 +439,41 @@ fn contains_form(text: &str, form: &str) -> bool {
 #[cfg(test)]
 mod tests {
     use super::{Catalog, audit, audit_appendix, audit_senior_appendix, contains_form, valid_form};
+
+    #[test]
+    fn senior_country_scopes_cover_the_reference_pages_and_the_adjective() {
+        let mut graph = Catalog::embedded().unwrap();
+        let audit_result = audit(&graph).unwrap();
+        let countries = &audit_result.senior_appendix_2.country_names;
+        assert_eq!(countries.expected, countries.with_pair);
+        assert_eq!(
+            countries.by_printed_page,
+            [(130, 21), (131, 23), (132, 12)].into()
+        );
+
+        let transfer = graph
+            .topics
+            .values()
+            .flat_map(|topic| &topic.editions)
+            .find(|scope| {
+                scope.volume == super::SENIOR_COUNTRY_NAMES
+                    && scope.chapter.as_deref() == Some("荷兰")
+            })
+            .unwrap()
+            .diagnostic_questions[1]
+            .clone();
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.volume == super::SENIOR_COUNTRY_NAMES
+                    && scope.chapter.as_deref() == Some("丹麦")
+            })
+            .unwrap();
+        scope.diagnostic_questions[1] = transfer;
+        assert!(audit(&graph).is_err_and(|e| e.to_string().contains("丹麦 缺少相关形容词")));
+    }
 
     #[test]
     fn vocabulary_evidence_matches_complete_words_and_phrases() {

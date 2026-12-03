@@ -50,6 +50,14 @@ async fn main() -> Result<()> {
                     && senior.selective_required.with_pair == senior.selective_required.expected,
                 "高中英语附录 2 的必修或选择性必修词目仍缺可按词作答的基础题和迁移题"
             );
+            println!(
+                "高中英语附录 2 国家名称参考：{}/{} 行有基础与迁移题",
+                senior.country_names.with_pair, senior.country_names.expected
+            );
+            ensure!(
+                senior.country_names.with_pair == senior.country_names.expected,
+                "高中英语附录 2 国家名称参考仍缺逐项诊断题"
+            );
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"

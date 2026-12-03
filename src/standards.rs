@@ -1,5 +1,7 @@
 use crate::catalog::Catalog;
-use crate::vocabulary::{SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY};
+use crate::vocabulary::{
+    SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY,
+};
 use anyhow::{Context, Result, ensure};
 use serde::Deserialize;
 use std::collections::{BTreeMap, BTreeSet};
@@ -415,9 +417,10 @@ fn check_senior_vocabulary_pages(graph: &Catalog, requirements: &[Requirement]) 
         .flat_map(|topic| &topic.editions)
         .filter(|scope| scope.name == SENIOR_EDITION)
     {
-        let category = match scope.volume.as_str() {
-            SENIOR_REQUIRED_VOCABULARY => "必修词汇",
-            SENIOR_SELECTIVE_VOCABULARY => "选择性必修词汇",
+        let (category, pages) = match scope.volume.as_str() {
+            SENIOR_REQUIRED_VOCABULARY => ("必修词汇", 73..=129),
+            SENIOR_SELECTIVE_VOCABULARY => ("选择性必修词汇", 73..=129),
+            SENIOR_COUNTRY_NAMES => ("国家名称参考", 130..=132),
             _ => continue,
         };
         let reference = scope
@@ -428,7 +431,7 @@ fn check_senior_vocabulary_pages(graph: &Catalog, requirements: &[Requirement]) 
             .rsplit_once("#page=")
             .and_then(|(_, page)| page.parse::<u16>().ok())
             .and_then(|page| page.checked_sub(3))
-            .filter(|page| (73..=129).contains(page))
+            .filter(|page| pages.contains(page))
             .with_context(|| format!("高中附录 2 无效词汇页链接 {reference}"))?;
         let section = format!("附录 2 {category} · 印刷第 {printed_page} 页");
         let (_, original, questions) = expected
@@ -440,6 +443,7 @@ fn check_senior_vocabulary_pages(graph: &Catalog, requirements: &[Requirement]) 
     for row in requirements.iter().filter(|row| {
         row.section.starts_with("附录 2 必修词汇")
             || row.section.starts_with("附录 2 选择性必修词汇")
+            || row.section.starts_with("附录 2 国家名称参考")
     }) {
         let (page, reference, questions) = expected
             .remove(&row.section)
