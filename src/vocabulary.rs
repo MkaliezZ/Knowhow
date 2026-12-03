@@ -416,6 +416,20 @@ mod tests {
             (113, 7),
             (114, 10),
             (115, 16),
+            (116, 2),
+            (117, 12),
+            (118, 10),
+            (119, 10),
+            (120, 10),
+            (121, 11),
+            (122, 10),
+            (123, 7),
+            (124, 7),
+            (125, 11),
+            (126, 13),
+            (127, 3),
+            (128, 5),
+            (129, 1),
         ] {
             assert_eq!(
                 appendix.required.by_printed_page.get(&page),
@@ -423,6 +437,7 @@ mod tests {
                 "印刷第 {page} 页"
             );
         }
+        assert_eq!(appendix.required.with_pair, appendix.required.expected);
         let scope = graph
             .topics
             .values_mut()
