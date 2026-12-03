@@ -1,4 +1,5 @@
 use crate::catalog::Catalog;
+use crate::vocabulary::{SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY};
 use anyhow::{Context, Result, ensure};
 use serde::Deserialize;
 use std::collections::{BTreeMap, BTreeSet};
@@ -406,6 +407,61 @@ pub fn check(graph: &Catalog) -> Result<usize> {
         + senior_information_technology)
 }
 
+fn check_senior_vocabulary_pages(graph: &Catalog, requirements: &[Requirement]) -> Result<()> {
+    let mut expected = BTreeMap::new();
+    for scope in graph
+        .topics
+        .values()
+        .flat_map(|topic| &topic.editions)
+        .filter(|scope| scope.name == SENIOR_EDITION)
+    {
+        let category = match scope.volume.as_str() {
+            SENIOR_REQUIRED_VOCABULARY => "必修词汇",
+            SENIOR_SELECTIVE_VOCABULARY => "选择性必修词汇",
+            _ => continue,
+        };
+        let reference = scope
+            .reference
+            .as_deref()
+            .context("高中附录 2 词汇入口缺少原页链接")?;
+        let printed_page = reference
+            .rsplit_once("#page=")
+            .and_then(|(_, page)| page.parse::<u16>().ok())
+            .and_then(|page| page.checked_sub(3))
+            .filter(|page| (73..=129).contains(page))
+            .with_context(|| format!("高中附录 2 无效词汇页链接 {reference}"))?;
+        let section = format!("附录 2 {category} · 印刷第 {printed_page} 页");
+        let (_, original, questions) = expected
+            .entry(section)
+            .or_insert_with(|| (printed_page, reference, BTreeSet::new()));
+        ensure!(*original == reference, "高中附录 2 同一词汇页链接不一致");
+        questions.extend(scope.diagnostic_questions.iter().map(String::as_str));
+    }
+    for row in requirements.iter().filter(|row| {
+        row.section.starts_with("附录 2 必修词汇")
+            || row.section.starts_with("附录 2 选择性必修词汇")
+    }) {
+        let (page, reference, questions) = expected
+            .remove(&row.section)
+            .with_context(|| format!("高中附录 2 登记缺少逐词入口 {}", row.section))?;
+        let registered_questions: BTreeSet<_> = row.questions.iter().map(String::as_str).collect();
+        ensure!(
+            row.printed_pages.as_deref() == Some(&[page])
+                && row.reference.as_deref() == Some(reference)
+                && row.topics.is_some()
+                && registered_questions == questions,
+            "高中附录 2 的原页与题证须与逐词入口一致 {}",
+            row.section
+        );
+    }
+    ensure!(
+        expected.is_empty(),
+        "高中附录 2 缺少逐页课标登记 {:?}",
+        expected.keys().collect::<Vec<_>>()
+    );
+    Ok(())
+}
+
 fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize> {
     let standards: BTreeMap<String, Vec<Requirement>> =
         serde_json::from_str(mapping).with_context(|| format!("读取{subject}课标对照"))?;
@@ -431,6 +487,9 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
         };
         ensure!(current_source, "未知的{subject}修订课标来源 {source}");
         ensure!(!requirements.is_empty(), "课标 {source} 没有已登记的要求");
+        if source == "en-senior-2025" {
+            check_senior_vocabulary_pages(graph, &requirements)?;
+        }
         let mut sections = BTreeSet::new();
         for requirement in &requirements {
             let section = requirement.section.trim();
@@ -747,6 +806,29 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn senior_vocabulary_register_requires_the_questions_for_each_word_on_the_page() {
+        let graph = Catalog::embedded().unwrap();
+        let mut register: BTreeMap<String, Vec<Requirement>> =
+            serde_json::from_str(include_str!("../content/standards/english.json")).unwrap();
+        let rows = register.get_mut("en-senior-2025").unwrap();
+        check_senior_vocabulary_pages(&graph, rows).unwrap();
+        let page = rows
+            .iter()
+            .position(|row| row.section == "附录 2 选择性必修词汇 · 印刷第 84 页")
+            .unwrap();
+        rows[page].questions.pop().unwrap();
+        assert!(
+            check_senior_vocabulary_pages(&graph, rows)
+                .is_err_and(|error| error.to_string().contains("题证须与逐词入口一致"))
+        );
+        rows.remove(page);
+        assert!(
+            check_senior_vocabulary_pages(&graph, rows)
+                .is_err_and(|error| error.to_string().contains("缺少逐页课标登记"))
+        );
+    }
 
     #[test]
     fn english_evidence_uses_the_number_of_items_in_the_printed_tables() {

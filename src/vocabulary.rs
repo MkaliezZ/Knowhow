@@ -4,6 +4,10 @@ use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet};
 use unicode_normalization::UnicodeNormalization;
 
+pub(crate) const SENIOR_EDITION: &str = "普通高中英语课程标准（2017年版2025年修订）";
+pub(crate) const SENIOR_REQUIRED_VOCABULARY: &str = "附录2 · 必修词汇";
+pub(crate) const SENIOR_SELECTIVE_VOCABULARY: &str = "附录2 · 选择性必修词汇";
+
 #[derive(Deserialize)]
 struct Reference {
     question: String,
@@ -175,12 +179,12 @@ fn audit_senior_appendix(
     let mut seen = BTreeSet::new();
     for topic in graph.topics.values() {
         for scope in &topic.editions {
-            if scope.name != "普通高中英语课程标准（2017年版2025年修订）" {
+            if scope.name != SENIOR_EDITION {
                 continue;
             }
             let (expected, coverage) = match scope.volume.as_str() {
-                "附录2 · 必修词汇" => (&inventory.required, &mut required),
-                "附录2 · 选择性必修词汇" => {
+                SENIOR_REQUIRED_VOCABULARY => (&inventory.required, &mut required),
+                SENIOR_SELECTIVE_VOCABULARY => {
                     (&inventory.selective_required, &mut selective_required)
                 }
                 _ => continue,
@@ -450,6 +454,10 @@ mod tests {
             (81, 24),
             (82, 17),
             (83, 21),
+            (84, 32),
+            (85, 21),
+            (86, 20),
+            (87, 27),
         ] {
             assert_eq!(
                 appendix.selective_required.by_printed_page.get(&page),
