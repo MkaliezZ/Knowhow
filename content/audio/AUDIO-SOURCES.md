@@ -605,3 +605,82 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | `english-pep7-upper-starter-short-vowels-transfer.wav` | Pan. ／ Fan. ／ Run. |
 | `english-pep7-upper-starter-tell-at-which-turn-to-greet-basic.wav` | Good morning, Leo! ／ Good morning, Ada! |
 | `english-pep7-upper-starter-tell-at-which-turn-to-greet-transfer.wav` | Good afternoon, Max. I'm Dani, from the next class. ／ I have to catch the bus now. See you on Monday. |
+
+## 人教版初中英语八年级上下册诊断录音
+
+70 段录音使用 Knowhow 原创台词和本页所列公有领域 LJSpeech 声线，以 Piper 1.8.0 离线合成。不同话轮和独立词例留出停顿。文件为单声道、22,050 Hz、16 位 PCM WAV。
+
+[八年级上册逐页对照](../textbooks/english-junior-pep-grade8-upper.md) · [八年级下册逐页对照](../textbooks/english-junior-pep-grade8-lower.md)
+
+| 录音文件 | 台词或词例 |
+| --- | --- |
+| `english-pep8-lower-hear-books-authors-and-reading-progress-basic.wav` | I'm reading The Blue Harbour by Zora Vale. ／ Sam has already finished The Empty Station by Ari Bell. |
+| `english-pep8-lower-hear-books-authors-and-reading-progress-transfer.wav` | The first book was The Blue Harbour. Readers have to follow clues about a missing boat. ／ Tracks in Winter tells a skiing story. Tess hasn't started The Empty Station yet. |
+| `english-pep8-lower-hear-depths-from-the-same-water-surface-basic.wav` | The robot was eighty metres below the water surface. ／ It was also eighteen metres away from the marked wall. |
+| `english-pep8-lower-hear-depths-from-the-same-water-surface-transfer.wav` | At site C, the sensor hung thirty metres above the floor shown in the diagram. ／ At site D the sensor was sixty-five metres below the surface. |
+| `english-pep8-lower-hear-height-measurements-and-their-reference-basic.wav` | The viewpoint is six hundred metres above sea level. ／ The path from the gate to the bridge is one kilometre. |
+| `english-pep8-lower-hear-height-measurements-and-their-reference-transfer.wav` | Lookout A is seven hundred and forty metres above sea level. ／ Lookout B rises three hundred metres above its car park. Its altitude is seven hundred and ten metres. |
+| `english-pep8-lower-hear-hobby-survey-counts-and-group-sizes-basic.wav` | Eight people answered our Friday survey. Six of those chose drawing. ／ For the Tuesday group, eight of twelve picked music. |
+| `english-pep8-lower-hear-hobby-survey-counts-and-group-sizes-transfer.wav` | On Monday we asked eighteen students. Nine chose gardening. ／ On Thursday, six of twelve in the other group picked gardening. |
+| `english-pep8-lower-hear-how-to-check-a-meal-custom-basic.wav` | Some families bring a small dish for a shared dinner. ／ But we haven't heard what this host prefers. Ask before you bring food, Isa. |
+| `english-pep8-lower-hear-how-to-check-a-meal-custom-transfer.wav` | The family gathering is on Friday, and six is fine. ／ At our club you walk straight in. A family gathering can be different, so check what to do when you arrive. |
+| `english-pep8-lower-hear-particular-hosts-and-visitor-customs-basic.wav` | At our partner school, visitors normally wait for a host to greet them. ／ Other schools may use a different routine. |
+| `english-pep8-lower-hear-particular-hosts-and-visitor-customs-transfer.wav` | I'm Jin. At my house, please ask before helping yourself. ／ I'm Sara. At my house the host serves everyone before we begin. |
+| `english-pep8-lower-hear-volunteer-experience-and-frequency-basic.wav` | How often could you volunteer, Lynn? ／ Once a week. Saturday mornings are usually free. |
+| `english-pep8-lower-hear-volunteer-experience-and-frequency-transfer.wav` | We need a volunteer to file visitor forms on Wednesday. ／ I'm Ravi. I am only free on Thursday. ／ I'm Kai. I kept records at school last year and I am free on Wednesday. |
+| `english-pep8-lower-hear-weather-interviews-and-restriction-update-basic.wav` | The east walkway is open after the storm. ／ The west walkway is still closed. |
+| `english-pep8-lower-hear-weather-interviews-and-restriction-update-transfer.wav` | I live beside the hall. I think it might open soon. ／ Office bulletin at one. The hall is still closed. We'll issue another update at two. |
+| `english-pep8-lower-hear-what-to-report-after-an-incident-basic.wav` | I saw the student trip at the gym door. ／ Kai told me something about a shoe, but I didn't see it. |
+| `english-pep8-lower-hear-what-to-report-after-an-incident-transfer.wav` | Theo told me his hand hurt near the gym door. ／ Update from the office: Theo arrived here at eleven ten. We haven't sent any other update. |
+| `english-pep8-lower-hear-when-a-concern-started-and-changed-basic.wav` | My throat started feeling sore after lunch yesterday. ／ It felt different before breakfast today. |
+| `english-pep8-lower-hear-when-a-concern-started-and-changed-transfer.wav` | I'm Lee. Yesterday I felt tired. ／ Today I felt dizzy before class. I haven't found out why, and the teacher asked me to tell the school office. |
+| `english-pep8-lower-hear-which-disruption-was-observed-basic.wav` | Training message. At eight, there might be changes near the river. ／ At nine, our new report confirms that the riverside gate is closed. |
+| `english-pep8-lower-hear-which-disruption-was-observed-transfer.wav` | I saw water on the path at eight fifty. I'm Jo, from the rowing club. ／ This is the office update at nine fifteen. The path is now closed. |
+| `english-pep8-lower-hear-which-volunteer-shift-fits-basic.wav` | On Saturday morning we need someone to welcome visitors and give directions. ／ In the afternoon the team will write announcements. |
+| `english-pep8-lower-hear-which-volunteer-shift-fits-transfer.wav` | We need someone at the information desk on Sunday afternoon or at the gate on Sunday morning. ／ I can give directions, but I have a class in the morning. I can come in the afternoon. |
+| `english-pep8-lower-hear-why-a-person-tries-a-hobby-basic.wav` | Luca, why did you start taking photos? ／ I started to record the changes in our garden. |
+| `english-pep8-lower-hear-why-a-person-tries-a-hobby-transfer.wav` | I only have a few minutes on the bus, and I don't have a camera. ／ Try quick sketches. I use just paper and a pencil when I travel. |
+| `english-pep8-lower-spot-apology-and-change-in-attitude-basic.wav` | Rio, I'm sorry I knocked over your frame. ／ Thanks, Tess. I was upset when I found it. |
+| `english-pep8-lower-spot-apology-and-change-in-attitude-transfer.wav` | Tess, I was angry when I saw that the frame had fallen. ／ I'm sorry. I'll ask before moving it next time. ／ I appreciate that. Let's fix it together. |
+| `english-pep8-lower-take-notes-from-two-book-reports-basic.wav` | The book is set near a station. The action starts when the class finds an old photograph. ／ I liked how the small clues fitted together. |
+| `english-pep8-lower-take-notes-from-two-book-reports-transfer.wav` | I'm Mich. The Hill takes a few chapters to introduce everyone. I'd recommend it to patient readers. ／ I'm Noa. Short Walk has quick scenes and uses a different setting in each chapter. |
+| `english-pep8-lower-track-why-the-student-is-upset-basic.wav` | I was worried I'd have to read aloud without enough practice. ／ After Mia said we can rehearse at lunch, I felt more confident. |
+| `english-pep8-lower-track-why-the-student-is-upset-transfer.wav` | I'm Dev. I wasn't sure where to meet, but the south gate makes sense. I'm happy with that now. ／ I'm Nila. The place is fine for me too. I still need to find out how much it costs. |
+| `english-pep8-upper-ay-eye-and-oy-in-new-words-basic.wav` | Coin. ／ Same. ／ Rhyme. |
+| `english-pep8-upper-ay-eye-and-oy-in-new-words-transfer.wav` | Smile. ／ Soil. |
+| `english-pep8-upper-back-vowels-for-home-words-basic.wav` | Suit. ／ Soot. ／ Seat. |
+| `english-pep8-upper-back-vowels-for-home-words-transfer.wav` | Cut. ／ Cart. |
+| `english-pep8-upper-diphthongs-with-contrast-in-two-spellings-basic.wav` | Snow. ／ Shout. ／ Spare. |
+| `english-pep8-upper-diphthongs-with-contrast-in-two-spellings-transfer.wav` | Toast. ／ Cheer. ／ Town. |
+| `english-pep8-upper-front-vowels-across-holiday-words-basic.wav` | Lid. ／ Leek. ／ Led. |
+| `english-pep8-upper-front-vowels-across-holiday-words-transfer.wav` | Pen. ／ Pin. ／ Pan. |
+| `english-pep8-upper-hear-a-planned-next-step-and-alternative-basic.wav` | I'm going to try the Saturday design workshop. ／ First, I need to complete the online form today. |
+| `english-pep8-upper-hear-a-planned-next-step-and-alternative-transfer.wav` | My plan is to practise presenting on Wednesday in the activity room. ／ The room may close early. I'll confirm the opening time first. If it's closed, I've got a library slot. |
+| `english-pep8-upper-hear-conditions-predictions-and-proposals-basic.wav` | We may have more electric buses in ten years. ／ For now, the council should test one route first. |
+| `english-pep8-upper-hear-conditions-predictions-and-proposals-transfer.wav` | Suppose we have more shade behind the hall next year. ／ Pupils might work outdoors more often. ／ I'm Mira. I'd try it with one class for a week before changing the timetable. |
+| `english-pep8-upper-hear-ng-and-tch-in-new-positions-basic.wav` | Win. ／ Wink. ／ Wing. |
+| `english-pep8-upper-hear-ng-and-tch-in-new-positions-transfer.wav` | Batch. ／ Badge. ／ Bar. |
+| `english-pep8-upper-hear-the-actual-chore-handoff-basic.wav` | Jo, could you feed the fish while I do the laundry? ／ Yes, I can do that. I'll do it before six. |
+| `english-pep8-upper-hear-the-actual-chore-handoff-transfer.wav` | Sam, I'll move the box out at six. Could you put clean towels in the guest room after that? ／ Sure, Ren. ／ I'll message you at seven, when both jobs are done. |
+| `english-pep8-upper-hear-the-comparison-criterion-basic.wav` | Nico and Emi both ran a hundred metres. ／ Nico ran faster, but Emi carried the heavier bag on the walk back. |
+| `english-pep8-upper-hear-the-comparison-criterion-transfer.wav` | Marta and Bo played the first piece at the same speed. ／ I need to correct my note about the second piece. Bo, not Marta, played it more quietly. |
+| `english-pep8-upper-hear-the-meeting-topic-change-basic.wav` | The library is booked for Monday. Now let's move on to collecting the feedback forms. ／ Could each group return one by Tuesday? |
+| `english-pep8-upper-hear-the-meeting-topic-change-transfer.wav` | That settles the date: next Friday. ／ Turning to equipment, some suggested using the portable screen. Please check whether the store still has it. |
+| `english-pep8-upper-hear-where-each-ingredient-goes-basic.wav` | Put the beans and dressing into the small bowl. Stir them together. ／ Then tip the mixture into the large bowl with the rice. |
+| `english-pep8-upper-hear-where-each-ingredient-goes-transfer.wav` | I said to add the lemon juice first. Let me correct that. ／ Fold in the chopped cucumber first, then add the lemon juice. ／ Keep the bowl chilled, as before. |
+| `english-pep8-upper-holiday-plan-and-what-changed-basic.wav` | How was the trip, Mira? ／ The coast path was closed, so I was disappointed at first. ／ A guide took us to the old harbour instead. I loved drawing there. |
+| `english-pep8-upper-holiday-plan-and-what-changed-transfer.wav` | I'm Yu. The sun came out at noon and our short boat ride was great. ／ I'm Tess. My hike was cancelled, but I found an indoor market. I really enjoyed it. |
+| `english-pep8-upper-listen-for-the-limits-of-an-animal-record-basic.wav` | Among the birds our class counted on Monday, the herons were the tallest. ／ We didn't count the birds outside the school grounds. |
+| `english-pep8-upper-listen-for-the-limits-of-an-animal-record-transfer.wav` | Among the trees we measured by the playground, the pine was the tallest. ／ The beech is the tallest tree in this year's whole-school record. Keep those two groups separate on the poster. |
+| `english-pep8-upper-listen-to-qu-wh-and-th-basic.wav` | Whiz. ／ Quiz. ／ His. |
+| `english-pep8-upper-listen-to-qu-wh-and-th-transfer.wav` | Thick. ／ Those. |
+| `english-pep8-upper-relate-an-emotional-voice-to-the-exchange-basic.wav` | Did the team list come out? ／ It did, and I'm on it! That's brilliant! |
+| `english-pep8-upper-relate-an-emotional-voice-to-the-exchange-transfer.wav` | I was worried we wouldn't have a microphone. ／ There is one in the music room. ／ Oh, that's a relief! But can you check the batteries before we start? |
+| `english-pep8-upper-relay-the-right-message-by-channel-basic.wav` | It's Lucia from the art group. ／ Please call me back to confirm the new meeting room and the start time. |
+| `english-pep8-upper-relay-the-right-message-by-channel-transfer.wav` | I left a message earlier about the hall and the projector. ／ New message: Room Three is confirmed, but the speaker hasn't said whether a projector is needed. |
+| `english-pep8-upper-stressed-and-reduced-er-sounds-basic.wav` | Burn. ／ Banana. ／ Earn. |
+| `english-pep8-upper-stressed-and-reduced-er-sounds-transfer.wav` | Early. ／ Around. |
+| `english-pep8-upper-use-short-groups-to-keep-conditions-together-basic.wav` | If you hear that the gate is closed, ／ go to the front office. ／ If it's still open, ／ meet on the sports field. |
+| `english-pep8-upper-use-short-groups-to-keep-conditions-together-transfer.wav` | If it rains, ／ rehearse in Room Two. ／ If it stays dry, ／ wait by the gate after lunch. |
+| `english-pep8-upper-word-endings-with-a-quiet-syllable-basic.wav` | Cattle. ／ Cotton. ／ Cottage. |
+| `english-pep8-upper-word-endings-with-a-quiet-syllable-transfer.wav` | Little. ／ Listen. |

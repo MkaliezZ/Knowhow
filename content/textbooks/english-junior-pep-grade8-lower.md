@@ -1,34 +1,185 @@
-# 人教版初中英语八年级下册教材定位
+# 人教版初中英语八年级下册逐页对照
 
-国家中小学智慧教育平台标明本册根据2022年版课标修订。逐页核对八个单元的语法页、代表性阅读任务和单元项目，每处关联的知识点都有基础题和迁移题。第2单元的事故复述活动复用七年级已学的叙事方法。[国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentType=assets_document&subCatalog=dzjc&contentId=467816b8-e76c-43fc-afc7-91638f97dba8)
+按国家中小学智慧教育平台上的人民教育出版社学生用书核对原页，题证与 2025 年修订版义教英语课标对应。八个单元的正文为印刷第 1–80 页。平台图片序号比当册印刷页码多 9。八个单元的 Section A 各有两组听说活动，与角色会话分开登记。延伸阅读为印刷第 81–94 页，听力原稿为第 95–104 页。
 
-第 45 页的 4a 和 4c 辨认过去进行时并搭配 was、were，第 65 页的 4a 和 4b 辨认完成时助动词与分词并练习相关问答。这两页也可按新增的助动词知识点检索，分别练习 be 和 have 作助动词的用法。[第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/54.jpg) · [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/74.jpg)
+本册 125 处栏目关联 39 个知识点、232 道去重诊断题。40 处在基础和迁移阶段均有可播放的录音，40 处附课堂观察方法。每处诊断栏目均有基础题与迁移题。
 
-| 单元 | 栏目 | 印刷页 | 对应的学习任务 |
-| --- | --- | ---: | --- |
-| Unit 1 Time to Relax | Grammar Focus · Infinitives | [第5页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/14.jpg) | 用不定式说明做一件事的目的，区分动作由主语做还是请求另一人做。 |
-| Unit 1 Time to Relax | Section B 1c–1e · Hobbies That Are Good for You | [第7页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/16.jpg) | 从两个人的兴趣活动、开始时间和喜欢的原因说清实际体验，再讨论自己想尝试的项目。 |
-| Unit 1 Time to Relax | Project · Do a survey on popular free-time activities | [第10页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/19.jpg) | 调查休闲活动，把选择和理由记入表格，按清楚的比较口径报告各活动的选择人数。 |
-| Unit 2 Stay Healthy | Grammar Focus · Advice with should and could | [第15页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/24.jpg) | 辨认英语建议的用语，在给定情境中区分明确提醒和可考虑的选择。 |
-| Unit 2 Stay Healthy | Section B 1c–1d · A Cooking Accident | [第17页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/26.jpg) | 重排故事事件并补写关键经过，区分按时间先后发生的事和造成变化的原因。七年级知识在八年级复习。 |
-| Unit 2 Stay Healthy | Project · Make a health brochure | [第20页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/29.jpg) | 为小册子收集发生场景及实际感觉等信息，用英语准确描述症状和经过。 |
-| Unit 3 Growing Up | Grammar Focus · Although, until and so that | [第25页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/34.jpg) | 补写语境给出的让步、时间及目的关系，判断连词会怎样改变表达。 |
-| Unit 3 Growing Up | Section B 1c–1f · You Can’t Win Them All | [第27页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/36.jpg) | 用双方的发言核对同学赛后观念怎样变化，比较谈话前后的情绪和行为。 |
-| Unit 3 Growing Up | Project · Share and solve problems | [第30页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/39.jpg) | 用匿名的问题卡讨论所需帮助，提出与条件相符、供同伴选择的建议。 |
-| Unit 4 The Wonders of Nature | Grammar Focus · Comparing things and actions | [第35页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/44.jpg) | 从自然景观问答中分辨比较的是事物特征还是看、走等动作的程度。 |
-| Unit 4 The Wonders of Nature | Section B 1b · Reaching New Heights | [第36页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/45.jpg) | 扫读珠穆朗玛峰资料，分别核对岩阶高度及相对海平面的高度，保留各自的参照和单位。 |
-| Unit 4 The Wonders of Nature | Project · Design a poster about a natural wonder | [第40页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/49.jpg) | 按地点、大小、动植物和已核实的特点制作海报，用对应的资料支持导览表达。 |
-| Unit 5 Nature's Temper | Grammar Focus · Past continuous | [第45页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/54.jpg) | 用过去进行时交代灾害发生时正在做的事，区分背景活动和突然出现的事件。 |
-| Unit 5 Nature's Temper | Section B 1c–1d · How One Girl Saved Many Lives | [第47页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/56.jpg) | 用海浪的观察、主角想起的知识与接收警报者的行动补出时间线。 |
-| Unit 5 Nature's Temper | Project · Make a chain story | [第50页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/59.jpg) | 按正在发生的家庭活动续写并修改灾害故事，检查叙述时点和背景动作。 |
-| Unit 6 Crossing Cultures | Grammar Focus · Adverbial clauses in cultural advice | [第55页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/64.jpg) | 从特定场合的礼仪语句读出条件、例外与行动先后。 |
-| Unit 6 Crossing Cultures | Section B 1c–1e · Nancy’s email about party manners | [第57页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/66.jpg) | 归纳邮件所说的到场时间、礼物和交谈话题，再用相同栏目讨论自己的体验。 |
-| Unit 6 Crossing Cultures | Project · Compare two countries’ customs | [第60页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/69.jpg) | 按同一项习惯记录两个样例的异同，向另一组说明查到的资料和适用范围。 |
-| Unit 7 A Good Read | Grammar Focus · Present perfect in reading reports | [第65页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/74.jpg) | 用 ever、never、already、yet 和 just 区分是否有经历、是否已完成或刚完成的阅读进度。 |
-| Unit 7 A Good Read | Section B 1c–1e · The Secret Garden | [第67页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/76.jpg) | 用情节中的多项动作和变化解释人物表现，检查自己的解读有没有文本支持。 |
-| Unit 7 A Good Read | Project · Make a reading log | [第70页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/79.jpg) | 分开填写书名、主要情节和个人看法，用例子支持推荐给读者的理由。 |
-| Unit 8 Making a Difference | Grammar Focus · Present perfect with for and since | [第75页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/84.jpg) | 从志愿经历区别持续时间和起始时点，以相应时间短语说清仍持续的活动。 |
-| Unit 8 Making a Difference | Section B 1c–1d · Blue Sky Rescue volunteer’s speech | [第77页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/86.jpg) | 把演讲中的经历、学到的事情和邀请听众行动分别对应到段落。 |
-| Unit 8 Making a Difference | Project · Start a volunteer group | [第80页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/89.jpg) | 从志愿者招募海报读出服务对象、工作时间及所需技能，再向同伴说明为什么愿意参加。 |
+在学习页选择英语、八年级、人教版初中英语（新教材）和八年级下册，再选择下表中的栏目。独立朗读、真实交流、成篇写作及项目作品由教师另外根据学生完成的任务取证。 Project 与带星号的 Reading Plus 属于选学内容。 [人教社新教材说明](https://www.pep.com.cn/xw/zt/hd/12/xjcjs/cz/202510/t20251024_2004130.html)
 
-课堂项目根据学生实际完成的讨论、写作和合作过程取证。其余课内活动、附录与配套听力仍需逐项核对。
+[国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=467816b8-e76c-43fc-afc7-91638f97dba8&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/zslth/yyptzy/czyy/8x/index.html) · [Knowhow 原创录音脚本](../audio/AUDIO-SOURCES.md#人教版初中英语八年级上下册诊断录音)
+
+## Unit 1 Time to Relax
+
+| 栏目 | 对应学习任务 | 课堂观察 | 教材原页 |
+| --- | --- | --- | --- |
+| Unit 1 · 单元开篇 · 选择课余活动 | 用案例分清活动、参与人和选择理由。 | — | [第 1 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/10.jpg) |
+| Unit 1 · Section A 第一组听说 · 课余活动调查 | 听三类访谈记录活动，与组内人数对应。 | — | [第 2 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/11.jpg) |
+| Unit 1 · Section A 第二组听说 · 访谈 · 为什么开始这项爱好 | 听同伴说明困难、目的和符合个人条件的建议。 | 教师另外核对回应是否连贯，听者是否据此复述双方的关键信息。 | [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/12.jpg) |
+| Unit 1 · Section A 对话与交流 · 对话 · 说自己尝试过的爱好 | 说清自己为何开始，并针对同伴的情况提出建议。 | 请两人用自己的材料交换角色，并依据对方答复做一次核实。 | [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/13.jpg) |
+| Unit 1 · Grammar Focus · 不定式作目的状语与宾语补足语 | 区分作事目的和希望他人完成的动作。 | — | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/14.jpg) |
+| Unit 1 · Section B 阅读 · 读青少年爱好介绍 | 从各自的介绍找爱好、开始时间和它带来的影响。 | — | [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/15.jpg) |
+| Unit 1 · Section B 阅读整理 · 读青少年爱好介绍 | 用题证检查材料中的依据，再按本页表格或导图整理。从各自的介绍找爱好、开始时间和它带来的影响。 | 填写原书的表、时间线或提纲，并指出支持判断的一处原文信息。 | [第 7 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/16.jpg) |
+| Unit 1 · Vocabulary in Use · 课余活动动词搭配 | 按具体爱好选择 go、play、do、practise 等搭配。 | — | [第 8 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/17.jpg) |
+| Unit 1 · Writing · 写爱好和体验 | 说明何时开始、常怎样做以及一项实际收获。 | 先独立写成一篇或一封完整作品，再请同伴用本页要求给出具体反馈并修改。 | [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/18.jpg) |
+| Unit 1 · Project 与 Reflecting · 调查课余活动 | 保留人数基数和范围，按自己的真实调查写比较结论。 | 依据原页完成可展示作品，留存资料来源、分工与一项能够复核的学习证据。 | [第 10 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/19.jpg) |
+| Unit 1 · Reading Plus · 用实际时间维持爱好 | 根据时间限制挑可做的短活动，说明根据。 | — | [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/90.jpg)–[第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/91.jpg) |
+
+## Unit 2 Stay Healthy
+
+| 栏目 | 对应学习任务 | 课堂观察 | 教材原页 |
+| --- | --- | --- | --- |
+| Unit 2 · 单元开篇 · 说清身体感受 | 在模拟对话按部位和起始时间说明情况。 | — | [第 11 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/20.jpg) |
+| Unit 2 · Section A 第一组听说 · 身体感受与初始报告 | 听模拟报告，按人、部位和开始时间整理。 | — | [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/21.jpg) |
+| Unit 2 · Section A 第二组听说 · 会话 · 模拟求助与交接 | 从第二组对话核对已经发生的事及后来确认的状态。 | 教师另外核对回应是否连贯，听者是否据此复述双方的关键信息。 | [第 13 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/22.jpg) |
+| Unit 2 · Section A 对话与交流 · 对话 · 补充身体感受信息 | 分角色在模拟对话描述情况，再复述对方确认的时间。 | 请两人用自己的材料交换角色，并依据对方答复做一次核实。 | [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/23.jpg) |
+| Unit 2 · Grammar Focus · should、could 和反身代词 | 区分较直接建议与可选择的办法。 | — | [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/24.jpg) |
+| Unit 2 · Grammar Focus 加练 · 反身代词 | 从主语和动作方向选择 himself、herself 等。 | — | [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/24.jpg) |
+| Unit 2 · Section B 阅读 · 厨房事故与时间排序 | 借时序词归纳来源材料说明的关键变化。 | — | [第 16 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/25.jpg) |
+| Unit 2 · Section B 阅读整理 · 厨房事故与时间排序 | 用题证检查材料中的依据，再按本页表格或导图整理。借时序词归纳来源材料说明的关键变化。 | 填写原书的表、时间线或提纲，并指出支持判断的一处原文信息。 | [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/26.jpg) |
+| Unit 2 · Vocabulary in Use · 描述感受的词形 | 用 -ache 和 -less 等结构校对词义。 | — | [第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/27.jpg) |
+| Unit 2 · Writing · 写模拟事故经过 | 用时间标记与信息来源交代亲眼见闻和后续行动。 | 先独立写成一篇或一封完整作品，再请同伴用本页要求给出具体反馈并修改。 | [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/28.jpg) |
+| Unit 2 · Project 与 Reflecting · 做英语健康信息册 | 用老师审定的资料，并区分材料来源与模拟见闻。 | 依据原页完成可展示作品，留存资料来源、分工与一项能够复核的学习证据。 | [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/29.jpg) |
+| Unit 2 · Reading Plus · 科普说明中的指代 | 回看上下文确认 it 或 this 指人、物或刚提过的动作。 | — | [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/91.jpg)–[第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/93.jpg) |
+
+## Unit 3 Growing Up
+
+| 栏目 | 对应学习任务 | 课堂观察 | 教材原页 |
+| --- | --- | --- | --- |
+| Unit 3 · 单元开篇 · 识别情绪及原因 | 留意说话人所处的情境，分清发生的事和感受。 | — | [第 21 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/30.jpg) |
+| Unit 3 · Section A 第一组听说 · 为什么感到困扰 | 结合当事人的话，记下感受及它出现的情境。 | — | [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/31.jpg) |
+| Unit 3 · Section A 第二组听说 · 会话 · 道歉与和解 | 听身份和前后态度，记录道歉、回应及下一步。 | 教师另外核对回应是否连贯，听者是否据此复述双方的关键信息。 | [第 23 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/32.jpg) |
+| Unit 3 · Section A 对话与交流 · 对话 · 比较期待和沟通态度 | 辨明双方顾虑，再用自己的话尝试接话。 | 请两人用自己的材料交换角色，并依据对方答复做一次核实。 | [第 24 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/33.jpg) |
+| Unit 3 · Grammar Focus · although、until、so that | 用连接词传达让步、时间界限或目的。 | — | [第 25 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/34.jpg) |
+| Unit 3 · Section B 阅读 · 球队经历和情绪转折 | 从对话和行动判断态度如何发生变化。 | — | [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/35.jpg) |
+| Unit 3 · Section B 阅读整理 · 球队经历和情绪转折 | 用题证检查材料中的依据，再按本页表格或导图整理。从对话和行动判断态度如何发生变化。 | 填写原书的表、时间线或提纲，并指出支持判断的一处原文信息。 | [第 27 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/36.jpg) |
+| Unit 3 · Vocabulary in Use · 情感词汇 | 结合前后变化给人物选择符合材料的情感词。 | — | [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/37.jpg) |
+| Unit 3 · Writing · 写一封感谢信 | 说清受过什么帮助，以及它带来的变化。 | 先独立写成一篇或一封完整作品，再请同伴用本页要求给出具体反馈并修改。 | [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/38.jpg) |
+| Unit 3 · Project 与 Reflecting · 交流成长烦恼和办法 | 用虚构或自愿分享的情境，写支持性的可选行动。 | 依据原页完成可展示作品，留存资料来源、分工与一项能够复核的学习证据。 | [第 30 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/39.jpg) |
+| Unit 3 · Reading Plus · 阅读情绪与笑声的说明 | 综合两处信息确定主要观点，并保留材料说明的条件。 | — | [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/93.jpg)–[第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/94.jpg) |
+
+## Unit 4 The Wonders of Nature
+
+| 栏目 | 对应学习任务 | 课堂观察 | 教材原页 |
+| --- | --- | --- | --- |
+| Unit 4 · 单元开篇 · 解读自然奇观 | 从地点资料中区分海拔、相对高度及水平距离。 | — | [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/40.jpg) |
+| Unit 4 · Section A 第一组听说 · 自然地点与测量基准 | 在景观解说中区分测量基准、数字与单位。 | — | [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/41.jpg) |
+| Unit 4 · Section A 第二组听说 · 图听结合 · 海洋深度 | 先读水深图例，再根据听见的数字和参照点核对位置。 | 教师另外核对回应是否连贯，听者是否据此复述双方的关键信息。 | [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/42.jpg) |
+| Unit 4 · Section A 对话与交流 · 对话 · 比较河流与自然景观 | 按同一基准比较地点、长短和高度。 | 请两人用自己的材料交换角色，并依据对方答复做一次核实。 | [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/43.jpg) |
+| Unit 4 · Grammar Focus · 复习比较级和最高级 | 用形容词或副词比较可测特征与动作。 | — | [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/44.jpg) |
+| Unit 4 · Grammar Focus 加练 · 明确最高级的比较组 | 核对多个地点如何在给定尺度上比较。 | — | [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/44.jpg) |
+| Unit 4 · Section B 阅读 · 高山探索说明 | 用快速查读定位数字、测量基准以及案例依据。 | — | [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/45.jpg) |
+| Unit 4 · Section B 阅读整理 · 高山探索说明 | 用题证检查材料中的依据，再按本页表格或导图整理。用快速查读定位数字、测量基准以及案例依据。 | 填写原书的表、时间线或提纲，并指出支持判断的一处原文信息。 | [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/46.jpg) |
+| Unit 4 · Vocabulary in Use · 地貌方向与反义词 | 用图所给的上下或东南西北轴核对词义。 | — | [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/47.jpg) |
+| Unit 4 · Writing · 写景观导览 | 从已给资料找对景观、位置、特点和可核证的数字。 | 先独立写成一篇或一封完整作品，再请同伴用本页要求给出具体反馈并修改。 | [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/48.jpg) |
+| Unit 4 · Project 与 Reflecting · 制作自然景观海报 | 让同伴按地图和来源核对景物介绍。 | 依据原页完成可展示作品，留存资料来源、分工与一项能够复核的学习证据。 | [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/49.jpg) |
+| Unit 4 · Reading Plus · 用导图读沙漠说明 | 从说明找到位置、大小和变化，注明单位或来源。 | — | [第 86 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/95.jpg)–[第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/96.jpg) |
+
+## Unit 5 Nature's Temper
+
+| 栏目 | 对应学习任务 | 课堂观察 | 教材原页 |
+| --- | --- | --- | --- |
+| Unit 5 · 单元开篇 · 认识恶劣天气 | 看日期、地点和来源，区分预警与观察到的情况。 | — | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/50.jpg) |
+| Unit 5 · Section A 第一组听说 · 恶劣天气见闻与通报 | 区分模拟通报、现场观察和发布状态。 | — | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/51.jpg) |
+| Unit 5 · Section A 第二组听说 · 采访与通报 · 风雨后的变化 | 听采访和播报，再比较消息来源、时间与确定程度。 | 教师另外核对回应是否连贯，听者是否据此复述双方的关键信息。 | [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/52.jpg) |
+| Unit 5 · Section A 对话与交流 · 对话 · 转述风雨前后变化 | 按时间整理个人所见与后续发布的消息。 | 请两人用自己的材料交换角色，并依据对方答复做一次核实。 | [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/53.jpg) |
+| Unit 5 · Grammar Focus · 过去进行时 | 用 was、were 加现在分词描述过去某时的背景。 | — | [第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/54.jpg) |
+| Unit 5 · Grammar Focus 加练 · 过去进行时的助动词 | 判断过去进行时里的 be 所起的作用。 | — | [第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/54.jpg) |
+| Unit 5 · Section B 阅读 · 见闻和有依据的时间线 | 借故事时间与通报信息核实作者怎样组织事件。 | — | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/55.jpg) |
+| Unit 5 · Section B 阅读整理 · 见闻和有依据的时间线 | 用题证检查材料中的依据，再按本页表格或导图整理。借故事时间与通报信息核实作者怎样组织事件。 | 填写原书的表、时间线或提纲，并指出支持判断的一处原文信息。 | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/56.jpg) |
+| Unit 5 · Vocabulary in Use · 天气与灾害中的合成词和搭配 | 在模拟记录区分类型、动作和受影响的地方。 | — | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/57.jpg) |
+| Unit 5 · Writing · 写恶劣天气中的经历 | 按时间和来源组织事情，并保留材料已有的不确定性。 | 先独立写成一篇或一封完整作品，再请同伴用本页要求给出具体反馈并修改。 | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/58.jpg) |
+| Unit 5 · Project 与 Reflecting · 接龙讲遇到的变化 | 保留过去背景及先后顺序，按条件和新消息接续。 | 依据原页完成可展示作品，留存资料来源、分工与一项能够复核的学习证据。 | [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/59.jpg) |
+| Unit 5 · Reading Plus · 读风暴观察者的工作 | 找观察资料的来源与时段，再转述记录中能证实的信息。 | — | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/96.jpg)–[第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/98.jpg) |
+
+## Unit 6 Crossing Cultures
+
+| 栏目 | 对应学习任务 | 课堂观察 | 教材原页 |
+| --- | --- | --- | --- |
+| Unit 6 · 单元开篇 · 交流不同场合的礼节 | 比较这次活动的做法，准备礼貌地确认未知事项。 | — | [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/60.jpg) |
+| Unit 6 · Section A 第一组听说 · 见面礼节和文化差异 | 从听力找当事人、场合和明确的做法。 | — | [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/61.jpg) |
+| Unit 6 · Section A 第二组听说 · 访谈 · 待客和用餐习惯 | 从模拟谈话找在本次来访仍要向接待者确认的细节。 | 教师另外核对回应是否连贯，听者是否据此复述双方的关键信息。 | [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/62.jpg) |
+| Unit 6 · Section A 对话与交流 · 对话 · 向同伴核实做客安排 | 用具体礼貌的追问核对一项当地做法。 | 请两人用自己的材料交换角色，并依据对方答复做一次核实。 | [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/63.jpg) |
+| Unit 6 · Grammar Focus · so … that、unless、as soon as | 在文化礼节材料里识别结果、例外和立即发生的动作。 | — | [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/64.jpg) |
+| Unit 6 · Section B 阅读 · 聚会礼节邮件 | 从问题、段落与建议例子找地方场合和礼貌的核实方式。 | — | [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/65.jpg) |
+| Unit 6 · Section B 阅读整理 · 聚会礼节邮件 | 用题证检查材料中的依据，再按本页表格或导图整理。从问题、段落与建议例子找地方场合和礼貌的核实方式。 | 填写原书的表、时间线或提纲，并指出支持判断的一处原文信息。 | [第 57 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/66.jpg) |
+| Unit 6 · Vocabulary in Use · 用前缀推断常用词义 | 查例词的否定形式，再用句意确认词形。 | — | [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/67.jpg) |
+| Unit 6 · Writing · 写礼貌交流的邮件 | 交代当地场合和自己的观察，向实际接待者核对细节。 | 先独立写成一篇或一封完整作品，再请同伴用本页要求给出具体反馈并修改。 | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/68.jpg) |
+| Unit 6 · Project 与 Reflecting · 比较两种地方做法 | 写清真实场合、来源和同一比较方面。 | 依据原页完成可展示作品，留存资料来源、分工与一项能够复核的学习证据。 | [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/69.jpg) |
+| Unit 6 · Reading Plus · 比较文化符号的含义 | 保留人群、选择原因和比较发生的场合。 | — | [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/98.jpg)–[第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/99.jpg) |
+
+## Unit 7 A Good Read
+
+| 栏目 | 对应学习任务 | 课堂观察 | 教材原页 |
+| --- | --- | --- | --- |
+| Unit 7 · 单元开篇 · 谈书和阅读经历 | 对齐书名、作者、阅读进度与推荐。 | — | [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/70.jpg) |
+| Unit 7 · Section A 第一组听说 · 作品与作者 | 从交流记录书名、作者和已读情况。 | — | [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/71.jpg) |
+| Unit 7 · Section A 第二组听说 · 两份口头读书报告 | 按书名和事实记要点，另记评价和适读对象。 | 教师另外核对回应是否连贯，听者是否据此复述双方的关键信息。 | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/72.jpg) |
+| Unit 7 · Section A 对话与交流 · 对话 · 交换近日读过的书 | 用问答确定已读情况、评价和后续推荐。 | 请两人用自己的材料交换角色，并依据对方答复做一次核实。 | [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/73.jpg) |
+| Unit 7 · Grammar Focus · 现在完成时及相关副词 | 在书目对话中分清经历、目前进度与最近发生的行动。 | — | [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/74.jpg) |
+| Unit 7 · Grammar Focus 加练 · 完成时的助动词 | 在过去分词前辨认 have、has。 | — | [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/74.jpg) |
+| Unit 7 · Section B 阅读 · 小说梗概和情节图 | 顺着情节图掌握变化，用至少两处文本支持判断。 | — | [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/75.jpg) |
+| Unit 7 · Section B 阅读整理 · 小说梗概和情节图 | 用题证检查材料中的依据，再按本页表格或导图整理。顺着情节图掌握变化，用至少两处文本支持判断。 | 填写原书的表、时间线或提纲，并指出支持判断的一处原文信息。 | [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/76.jpg) |
+| Unit 7 · Vocabulary in Use · 与作品相关的形容词后缀 | 根据词性和表达目标用词根与后缀核对词形。 | — | [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/77.jpg) |
+| Unit 7 · Vocabulary in Use 加练 · 同形词的词类 | 结合书评和说明辨认同形词在句中承担的功能。 | — | [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/77.jpg) |
+| Unit 7 · Writing · 写书评 | 区分作品基本信息、情节证据及适合哪些读者。 | 先独立写成一篇或一封完整作品，再请同伴用本页要求给出具体反馈并修改。 | [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/78.jpg) |
+| Unit 7 · Project 与 Reflecting · 制作阅读日志 | 记录不同书的要点与证据，并向同伴说明选择。 | 依据原页完成可展示作品，留存资料来源、分工与一项能够复核的学习证据。 | [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/79.jpg) |
+| Unit 7 · Reading Plus · 读剧本的动作与人物变化 | 用至少两处对白或舞台动作说明角色获得的认识。 | — | [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/100.jpg)–[第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/102.jpg) |
+
+## Unit 8 Making a Difference
+
+| 栏目 | 对应学习任务 | 课堂观察 | 教材原页 |
+| --- | --- | --- | --- |
+| Unit 8 · 单元开篇 · 了解志愿服务 | 按负责人说明和本人空闲时段选真实可做的岗位。 | — | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/80.jpg) |
+| Unit 8 · Section A 第一组听说 · 服务岗位与时间 | 听招募通报核对岗位需求、日期、时段。 | — | [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/81.jpg) |
+| Unit 8 · Section A 第二组听说 · 访谈 · 志愿服务经验与频率 | 比较能参与的活动、岗位条件和已确认时段。 | 教师另外核对回应是否连贯，听者是否据此复述双方的关键信息。 | [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/82.jpg) |
+| Unit 8 · Section A 对话与交流 · 对话 · 讨论可持续参加的志愿任务 | 询问做过的活动及从何时开始，核对可继续投入的时段。 | 请两人用自己的材料交换角色，并依据对方答复做一次核实。 | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/83.jpg) |
+| Unit 8 · Grammar Focus · 现在完成时与 since、for | 用起点或时长表达持续到现在的情况。 | — | [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/84.jpg) |
+| Unit 8 · Section B 阅读 · 志愿主题演讲 | 识别开头、行动例子、观点与接下来的提议。 | — | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/85.jpg) |
+| Unit 8 · Section B 阅读整理 · 志愿主题演讲 | 用题证检查材料中的依据，再按本页表格或导图整理。识别开头、行动例子、观点与接下来的提议。 | 填写原书的表、时间线或提纲，并指出支持判断的一处原文信息。 | [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/86.jpg) |
+| Unit 8 · Vocabulary in Use · 志愿服务词组 | 把职责任务和查找信息的动作用不同固定词组表达。 | — | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/87.jpg) |
+| Unit 8 · Writing · 写志愿申请邮件 | 根据反馈补足岗位、时段、经验和邮件主旨。 | 先独立写成一篇或一封完整作品，再请同伴用本页要求给出具体反馈并修改。 | [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/88.jpg) |
+| Unit 8 · Project 与 Reflecting · 策划一个志愿小组 | 登记真实可做的任务、时段和下一步核实。 | 依据原页完成可展示作品，留存资料来源、分工与一项能够复核的学习证据。 | [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/89.jpg) |
+| Unit 8 · Reading Plus · 志愿活动的做法与反馈 | 区分作者做的事与受助者反馈说明的影响。 | — | [第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/102.jpg)–[第 94 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/103.jpg) |
+
+## 听力原稿和附录
+
+| 栏目 | 对应学习任务 | 课堂观察 | 教材原页 |
+| --- | --- | --- | --- |
+| 听力原稿 · Unit 1 · 课余活动调查 | 按单元定位原书脚本，用原创录音练习听取具体信息。听三类访谈记录活动，与组内人数对应。 | — | [第 95 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/104.jpg)–[第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/105.jpg) |
+| 听力原稿 · Unit 2 · 身体感受与初始报告 | 按单元定位原书脚本，用原创录音练习听取具体信息。听模拟报告，按人、部位和开始时间整理。 | — | [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/105.jpg)–[第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/106.jpg) |
+| 听力原稿 · Unit 3 · 为什么感到困扰 | 按单元定位原书脚本，用原创录音练习听取具体信息。结合当事人的话，记下感受及它出现的情境。 | — | [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/106.jpg)–[第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/107.jpg) |
+| 听力原稿 · Unit 4 · 自然地点与测量基准 | 按单元定位原书脚本，用原创录音练习听取具体信息。在景观解说中区分测量基准、数字与单位。 | — | [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/107.jpg)–[第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/108.jpg) |
+| 听力原稿 · Unit 5 · 恶劣天气见闻与通报 | 按单元定位原书脚本，用原创录音练习听取具体信息。区分模拟通报、现场观察和发布状态。 | — | [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/108.jpg)–[第 100 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/109.jpg) |
+| 听力原稿 · Unit 6 · 见面礼节和文化差异 | 按单元定位原书脚本，用原创录音练习听取具体信息。从听力找当事人、场合和明确的做法。 | — | [第 100 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/109.jpg)–[第 101 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/110.jpg) |
+| 听力原稿 · Unit 7 · 作品与作者 | 按单元定位原书脚本，用原创录音练习听取具体信息。从交流记录书名、作者和已读情况。 | — | [第 102 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/111.jpg)–[第 103 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/112.jpg) |
+| 听力原稿 · Unit 8 · 服务岗位与时间 | 按单元定位原书脚本，用原创录音练习听取具体信息。听招募通报核对岗位需求、日期、时段。 | — | [第 103 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/112.jpg)–[第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/113.jpg) |
+| 语法附录 · 反身代词及建议 | 结合动作和施动者判断反身代词的所指。 | — | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/114.jpg)–[第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/115.jpg) |
+| 语法附录 · 过去进行时 | 辨认过去时点正在发生的动作背景，校对 was 或 were。 | — | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/115.jpg)–[第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/116.jpg) |
+| 语法附录 · 完成时的功能和时间 | 从进度和时段选恰当的完成时表达。 | — | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/116.jpg)–[第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/118.jpg) |
+| 语法附录 · 不定式与连接词 | 从句子看清目的、时间和条件各起什么作用。 | — | [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/118.jpg)–[第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/121.jpg) |
+| 分单元词汇 · Unit 1 · 课余活动动词搭配 | 按单元查对应词条或搭配，再回语境复核。按具体爱好选择 go、play、do、practise 等搭配。 | — | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/122.jpg)–[第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/123.jpg) |
+| 分单元词汇 · Unit 2 · 描述感受的词形 | 按单元查对应词条或搭配，再回语境复核。用 -ache 和 -less 等结构校对词义。 | — | [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/123.jpg)–[第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/124.jpg) |
+| 分单元词汇 · Unit 3 · 情感词汇 | 按单元查对应词条或搭配，再回语境复核。结合前后变化给人物选择符合材料的情感词。 | — | [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/124.jpg)–[第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/126.jpg) |
+| 分单元词汇 · Unit 4 · 地貌方向与反义词 | 按单元查对应词条或搭配，再回语境复核。用图所给的上下或东南西北轴核对词义。 | — | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/126.jpg)–[第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/127.jpg) |
+| 分单元词汇 · Unit 5 · 天气与灾害中的合成词和搭配 | 按单元查对应词条或搭配，再回语境复核。在模拟记录区分类型、动作和受影响的地方。 | — | [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/127.jpg)–[第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/129.jpg) |
+| 分单元词汇 · Unit 6 · 用前缀推断常用词义 | 按单元查对应词条或搭配，再回语境复核。查例词的否定形式，再用句意确认词形。 | — | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/129.jpg)–[第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/130.jpg) |
+| 分单元词汇 · Unit 7 · 与作品相关的形容词后缀 | 按单元查对应词条或搭配，再回语境复核。根据词性和表达目标用词根与后缀核对词形。 | — | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/130.jpg)–[第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/132.jpg) |
+| 分单元词汇 · Unit 8 · 志愿服务词组 | 按单元查对应词条或搭配，再回语境复核。把职责任务和查找信息的动作用不同固定词组表达。 | — | [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/132.jpg)–[第 124 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/133.jpg) |
+| 词汇附录 · 字母序定位 | 根据首处不同字母定位词条，再由词条标出的页码回原句。 | — | [第 125 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/134.jpg)–[第 135 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/144.jpg) |
+| 词汇附录 · 结合语境查搭配 | 查找整条固定搭配，核对例句中的动作与语义。 | — | [第 125 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/134.jpg)–[第 135 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/144.jpg) |
+| 词汇附录 · 小学常用词复用 | 从已经接触的词找适合当前句子的义项，不漏语境限制。 | — | [第 136 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/145.jpg) |
+| 不规则动词第 137 页 · 逐词核对 | 把词条的原形、过去式或过去分词对照到合适的句子位置。 | — | [第 137 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/146.jpg) |
+| 不规则动词 · 并列拼写 | 对照表中列明的并列形式，按句意和相应词形栏判断。 | — | [第 137 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/146.jpg)–[第 141 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/150.jpg) |
+| 不规则动词 · bear 的两个分词 | 通过句法及出生、承托两种意义区分 born 与 borne。 | — | [第 137 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/146.jpg) |
+| 不规则动词第 138 页 · 逐词核对 | 把词条的原形、过去式或过去分词对照到合适的句子位置。 | — | [第 138 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/147.jpg) |
+| 不规则动词第 139 页 · 逐词核对 | 把词条的原形、过去式或过去分词对照到合适的句子位置。 | — | [第 139 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/148.jpg) |
+| 不规则动词 · read 的发音和形态 | 通过原句辨认形式和读音，同一拼写根据句法可读作 /riːd/ 或 /red/。 | — | [第 139 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/148.jpg) |
+| 不规则动词第 140 页 · 逐词核对 | 把词条的原形、过去式或过去分词对照到合适的句子位置。 | — | [第 140 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/149.jpg) |
+| 不规则动词 · show 的三态 | 借过去时间与 have 的位置校对 showed 或 shown。 | — | [第 140 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/149.jpg) |
+| 不规则动词第 141 页 · 逐词核对 | 把词条的原形、过去式或过去分词对照到合适的句子位置。 | — | [第 141 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/150.jpg) |
+
+不规则动词表印刷第 137–141 页的 101 个原形均核对了过去式和过去分词题证，按页提供练习。bear 的 born、borne，以及 show 的 showed、shown 有单独的情境题。
+
+[不规则动词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/146.jpg)
+
+第 45 页同时练过去进行时与作为助动词的 be，第 65 页核现在完成时的 have 或 has 与过去分词。第二单元第 16–17 页的事故复述沿用七年级已学的时间线方法。第四单元的第二组听说附原创深度图，用同一水面基准核对报告数字。
