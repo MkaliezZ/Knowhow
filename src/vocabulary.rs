@@ -170,6 +170,7 @@ pub struct Audit {
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
     pub fltrp_54_upper_grade_6: FltrpIndexedLexicon,
     pub fltrp_54_lower_grade_6: FltrpIndexedLexicon,
+    pub fltrp_54_upper_grade_7: FltrpIndexedLexicon,
     pub fltrp_54_upper_grade_7_verbs: AppendixLevel,
     pub fltrp_54_grade_9: FltrpIndexedLexicon,
     words: usize,
@@ -275,6 +276,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &FLTRP_54_LOWER_GRADE_6,
+        )?,
+        fltrp_54_upper_grade_7: audit_fltrp_indexed_lexicon(
+            graph,
+            &terms,
+            &FLTRP_54_UPPER_GRADE_7,
         )?,
         fltrp_54_upper_grade_7_verbs: audit_fltrp_54_upper_grade_7_verbs(graph, &terms)?,
         fltrp_54_grade_9: audit_fltrp_indexed_lexicon(graph, &terms, &FLTRP_54_GRADE_9)?,
@@ -842,6 +848,25 @@ const FLTRP_54_LOWER_GRADE_6: IndexedAppendixBook = IndexedAppendixBook {
     ],
     vocabulary_json: include_str!(
         "../content/textbooks/english-junior-fltrp-54-grade6-lower-vocabulary.json"
+    ),
+};
+
+const FLTRP_54_UPPER_GRADE_7: IndexedAppendixBook = IndexedAppendixBook {
+    label: "外研版五四学制七上",
+    edition: FLTRP_FIVE_FOUR_EDITION,
+    grade: 7,
+    volume: "七年级上册",
+    asset: "112bfe3b-d653-47fe-857b-5894da347c0b.t/zh-CN/1755246035830",
+    page_offset: 5,
+    word_pages: 110..=117,
+    proper_pages: 118..=120,
+    alphabetical_pages: 121..=129,
+    word_count: 443,
+    printed_entries: &[
+        35, 41, 52, 51, 51, 52, 49, 44, 29, 26, 13, 41, 50, 44, 44, 41, 46, 51, 43, 15,
+    ],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-fltrp-54-grade7-upper-vocabulary.json"
     ),
 };
 
@@ -1706,6 +1731,33 @@ mod tests {
         assert!(
             audit_fltrp_indexed_lexicon(&graph, &report.terms, book)
                 .is_err_and(|err| err.to_string().contains("缺少相同题组的 A–Z 定位 shower"))
+        );
+    }
+
+    #[test]
+    fn five_four_grade_seven_alphabetical_entry_requires_its_own_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let book = &super::FLTRP_54_UPPER_GRADE_7;
+        assert_eq!(report.fltrp_54_upper_grade_7.words.with_pair, 443);
+        assert_eq!(report.fltrp_54_upper_grade_7.alphabetical_references, 375);
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("字母表 · frame")
+            })
+            .unwrap();
+        scope.reference = scope
+            .reference
+            .as_deref()
+            .map(|reference| reference.replace("/129.jpg", "/117.jpg"));
+        assert!(
+            audit_fltrp_indexed_lexicon(&graph, &report.terms, book)
+                .is_err_and(|err| err.to_string().contains("年级、课标、分组或原页不符 frame"))
         );
     }
 

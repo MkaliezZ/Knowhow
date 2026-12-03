@@ -2,7 +2,7 @@
 
 本册由程晓堂主编，教育科学出版社与外语教学与研究出版社联合出版。所用国家平台记录于 2026 年 1 月 5 日上架。平台图号为印刷页加五。五个单元为第 2–81 页，复习为第 82–87 页。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=033a4870-04a1-44ae-9046-653019cef3fb&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/033a4870-04a1-44ae-9046-653019cef3fb.json) · [范围与顺序上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/112bfe3b-d653-47fe-857b-5894da347c0b.t/zh-CN/1755246035830/transcode/image/5.jpg) · [范围与顺序下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/112bfe3b-d653-47fe-857b-5894da347c0b.t/zh-CN/1755246035830/transcode/image/6.jpg)
 
-筛选「初中」「七年级」「外研版初中英语（五四学制·新教材）」「七年级上册」，可选 116 处教材栏目和 106 个不规则动词入口。全册关联 55 个知识点和 322 道唯一诊断题，其中 72 道独立新编、250 道复用。 [配音与脚本](../audio/AUDIO-SOURCES.md#外研版五四学制七年级英语上册诊断音频)
+筛选「初中」「七年级」「外研版初中英语（五四学制·新教材）」「七年级上册」，可选 116 处教材栏目及 924 个逐项附录入口。全册关联 110 个知识点、1,194 道唯一诊断题和 24 段配音。 [配音与脚本](../audio/AUDIO-SOURCES.md#外研版五四学制七年级英语上册诊断音频)
 
 ## Unit 1 That’s entertainment!
 
@@ -155,6 +155,14 @@
 | Irregular verbs · 按时间提示和语法位置选词形 | 在英语过去时问答中按 did 的位置选动词形式 | [第 131 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/112bfe3b-d653-47fe-857b-5894da347c0b.t/zh-CN/1755246035830/transcode/image/136.jpg) |
 | Irregular verbs · 用故事事件复核过去式 | 区分规则与不规则动词过去式 | [第 132 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/112bfe3b-d653-47fe-857b-5894da347c0b.t/zh-CN/1755246035830/transcode/image/137.jpg) |
 
+## 单元词表、专名与 A–Z
+
+- 印刷第 110–117 页登记 375 个单元词项。单独筛选「词项 · store」可练储存这一动词义项，「词项 · awake」可练醒着这一形容词义项。
+- 印刷第 118–120 页登记 68 个专名。可在新资料卡中辨认记录的是历史文化、遗址、器物、人物还是作品。
+- 印刷第 121–129 页的 375 个 A–Z 位置可按「字母表 · 词项」筛选，直达同一组基础题和迁移题。词表与专名关联 883 道唯一题，其中 500 道独立新编、383 道复用。 [逐项原页索引](english-junior-fltrp-54-grade7-upper-vocabulary.json)
+
+第 118 页按教材印刷写法保留 Lewis Carrol 和 Henri Liddell 两个入口。学生活动采用资料中的 Lewis Carroll 和 Henry Liddell，后者是 Henry George Liddell 的简写。 [英国皇家收藏信托书目](https://www.rct.uk/collection/1082587/alices-adventures-in-wonderland-by-lewis-carroll-with-forty-two-illustrations-by-john-tenniel) · [牛津大学馆刊第 8 页](https://www.ox.ac.uk/sites/files/oxford/Blueprint_November2015.pdf#page=8)
+
 ## 不规则动词逐项练习
 
 印刷第 130–132 页仅列原形与过去式。按原表保留 am/is 和 are 两个入口，第 130、131、132 页分别为 34、38、34 项。learn、light 等可用题面所列的并列过去式。 [原页与词形索引](english-junior-fltrp-54-grade7-upper-verbs.json)
@@ -164,5 +172,3 @@
 - 请学生对照两份有不同时间的节目表修改一个约定，给同伴读出确认后的时间和仍需确认的事项。
 - 学生选一件公开展出的物件，写出记录来源、可以看到的特征及一项需要另找材料的用途说明。
 - 各组提出一项志愿服务，把预计人数、需要的工具与负责人的任务写进招募海报。实际参与、分工与交流由教师结合过程记录核对。
-
-第 110–118 页单元词表、第 119–120 页专名及第 121–129 页 A–Z 已登记原页范围和代表性栏目，逐词定位待继续补齐。
