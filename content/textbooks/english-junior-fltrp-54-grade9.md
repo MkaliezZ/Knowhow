@@ -2,7 +2,7 @@
 
 本册由程晓堂主编，教育科学出版社与外语教学与研究出版社 2026 年 7 月出版，ISBN 978-7-5191-5067-9。平台图号为本册印刷页加六。六个单元及两轮复习使用印刷第 2–109 页，后有资源页、课文注释、扩展阅读和附录词表。 [国家智慧教育平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed902c9b-1f3a-9106-f610-a2a16e2cd73f&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权与 ISBN](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/2.jpg) · [范围与顺序上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/6.jpg) · [范围与顺序下](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/7.jpg)
 
-选择「外研版初中英语（五四学制·新教材）」和「九年级全一册」后，135 处栏目可独立筛选。每处都有基础和迁移题，关联 44 个知识点、96 道唯一诊断题。教材范围以原页为准，题面和新配音由 Knowhow 独立编写。 [配音脚本和制作说明](../audio/AUDIO-SOURCES.md#外研版五四学制九年级英语全一册录音)
+选择「外研版初中英语（五四学制·新教材）」和「九年级全一册」后，可逐项筛选 135 处教材栏目和 463 个附录入口。全册关联 73 个知识点、612 道唯一诊断题，各入口均配有基础和迁移题。教材范围以原页为准，题面和新配音由 Knowhow 独立编写。 [配音脚本和制作说明](../audio/AUDIO-SOURCES.md#外研版五四学制九年级英语全一册录音)
 
 ## Unit 1 High flyers
 
@@ -188,4 +188,16 @@
 
 学生可绘制发明时间轴并在每个日期旁注明来源，用地图解释水利模型的水如何分流，把展品复原依据和补做部分写入展签，或向寄宿家庭发一封确认实际到达时间的邮件。小组可用新录音和同伴复述观察连读与停顿，用两次同一口径的训练记录核对改进。
 
-附录单元词表、专名及 A–Z 当前设有定位和示例，逐词题证待继续核对。附加疑问句沿用已有语法知识点，通过九年级本册入口练习。
+附加疑问句沿用已有语法知识点，通过九年级本册入口练习。
+
+## 单元词汇、专名和 A–Z 索引
+
+| 筛选栏目 | 印刷页 | 可单独筛选的入口 | 练习示例 |
+| --- | --- | ---: | --- |
+| 附录词汇 | 140–149 | 205 | `词项 · get on sb’s nerves` 按说话人变换所有格 |
+| 附录专名 | 150–152 | 53 | `词项 · San José` 检查地名的重音符与大小写 |
+| 附录 A–Z | 153–163 | 205 | `字母表 · rose` 从 A–Z 原页进入单元词表的同一题组 |
+
+463 个入口关联 516 道去重诊断题，其中 374 道为新编，142 道复用。每个单元词项都可从单元词表和 A–Z 原页找到同一组基础与迁移题。原页以 `rose` 表示玫瑰色，以 `worth` 表示值得做某事，题目依本册义项编写。印刷第 164 页为后记。 [单元词汇、专名和 A–Z 逐项索引](english-junior-fltrp-54-grade9-vocabulary.json)
+
+文化和地理题区分名称、地点范围、活动类别与来源。学生可分别核对佩特拉的世界遗产名录条目及旅游评选条目，比较红河哈尼梯田的教材名称与世界遗产登记名，也可按场馆、主题和相关族群整理英文参访资料。 [联合国教科文组织佩特拉条目](https://whc.unesco.org/en/list/326/) · [旅游评选方的佩特拉条目](https://world.new7wonders.com/wonders/petra-9-b-c-40-a-d-jordan/) · [红河哈尼梯田遗产条目](https://whc.unesco.org/en/list/1111/) · [梅加拉亚邦政府节庆资料](https://www.meghalaya.gov.in/nongkrem-dance)

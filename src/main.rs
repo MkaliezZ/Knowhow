@@ -93,13 +93,20 @@ async fn main() -> Result<()> {
             ] {
                 println!(
                     "外研版英语{book}附录：词汇和专名 {}/{} 项，A–Z 原页 {} 项，不规则动词 {}/{} 项",
-                    appendix.words.with_pair,
-                    appendix.words.expected,
-                    appendix.alphabetical_references,
+                    appendix.lexicon.words.with_pair,
+                    appendix.lexicon.words.expected,
+                    appendix.lexicon.alphabetical_references,
                     appendix.verbs.with_pair,
                     appendix.verbs.expected,
                 );
             }
+            let five_four = &vocabulary.fltrp_54_grade_9;
+            println!(
+                "外研版五四学制英语九年级全一册附录：词汇和专名 {}/{} 项，A–Z 原页 {} 项",
+                five_four.words.with_pair,
+                five_four.words.expected,
+                five_four.alphabetical_references
+            );
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"

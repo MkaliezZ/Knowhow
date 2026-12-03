@@ -129,9 +129,15 @@ pub struct FltrpLowerAppendix {
 }
 
 #[derive(Serialize)]
-pub struct FltrpIndexedAppendix {
+pub struct FltrpIndexedLexicon {
     pub words: AppendixLevel,
     pub alphabetical_references: usize,
+}
+
+#[derive(Serialize)]
+pub struct FltrpIndexedAppendix {
+    #[serde(flatten)]
+    pub lexicon: FltrpIndexedLexicon,
     pub verbs: AppendixLevel,
 }
 
@@ -155,6 +161,7 @@ pub struct Audit {
     pub fltrp_upper_grade_8: AppendixLevel,
     pub fltrp_lower_grade_8: FltrpIndexedAppendix,
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
+    pub fltrp_54_grade_9: FltrpIndexedLexicon,
     words: usize,
     phrases: usize,
     diagnostic_questions: usize,
@@ -231,8 +238,19 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
         fltrp_upper_grade_7: audit_fltrp_upper_grade_7(graph, &terms)?,
         fltrp_lower_grade_7: audit_fltrp_lower_grade_7(graph, &terms)?,
         fltrp_upper_grade_8: audit_fltrp_upper_grade_8(graph, &terms)?,
-        fltrp_lower_grade_8: audit_fltrp_indexed_appendix(graph, &terms, &FLTRP_LOWER_GRADE_8)?,
-        fltrp_upper_grade_9: audit_fltrp_indexed_appendix(graph, &terms, &FLTRP_UPPER_GRADE_9)?,
+        fltrp_lower_grade_8: audit_fltrp_indexed_appendix(
+            graph,
+            &terms,
+            &FLTRP_LOWER_GRADE_8,
+            FLTRP_LOWER_GRADE_8_VERBS,
+        )?,
+        fltrp_upper_grade_9: audit_fltrp_indexed_appendix(
+            graph,
+            &terms,
+            &FLTRP_UPPER_GRADE_9,
+            FLTRP_UPPER_GRADE_9_VERBS,
+        )?,
+        fltrp_54_grade_9: audit_fltrp_indexed_lexicon(graph, &terms, &FLTRP_54_GRADE_9)?,
         words,
         phrases: terms.len() - words,
         diagnostic_questions: questions.len(),
@@ -596,6 +614,7 @@ fn audit_fltrp_upper_grade_8(
 
 struct IndexedAppendixBook {
     label: &'static str,
+    edition: &'static str,
     grade: u8,
     volume: &'static str,
     asset: &'static str,
@@ -606,11 +625,11 @@ struct IndexedAppendixBook {
     word_count: usize,
     printed_entries: &'static [usize],
     vocabulary_json: &'static str,
-    verbs_json: &'static str,
 }
 
 const FLTRP_LOWER_GRADE_8: IndexedAppendixBook = IndexedAppendixBook {
     label: "外研版八下",
+    edition: FLTRP_JUNIOR_EDITION,
     grade: 8,
     volume: "八年级下册",
     asset: "e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439",
@@ -623,11 +642,11 @@ const FLTRP_LOWER_GRADE_8: IndexedAppendixBook = IndexedAppendixBook {
     vocabulary_json: include_str!(
         "../content/textbooks/english-junior-fltrp-grade8-lower-vocabulary.json"
     ),
-    verbs_json: include_str!("../content/textbooks/english-junior-fltrp-grade8-lower-verbs.json"),
 };
 
 const FLTRP_UPPER_GRADE_9: IndexedAppendixBook = IndexedAppendixBook {
     label: "外研版九上",
+    edition: FLTRP_JUNIOR_EDITION,
     grade: 9,
     volume: "九年级上册",
     asset: "2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476",
@@ -640,8 +659,32 @@ const FLTRP_UPPER_GRADE_9: IndexedAppendixBook = IndexedAppendixBook {
     vocabulary_json: include_str!(
         "../content/textbooks/english-junior-fltrp-grade9-upper-vocabulary.json"
     ),
-    verbs_json: include_str!("../content/textbooks/english-junior-fltrp-grade9-upper-verbs.json"),
 };
+
+const FLTRP_54_GRADE_9: IndexedAppendixBook = IndexedAppendixBook {
+    label: "外研版五四学制九年级全一册",
+    edition: "外研版初中英语（五四学制·新教材）",
+    grade: 9,
+    volume: "九年级全一册",
+    asset: "ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669",
+    page_offset: 6,
+    word_pages: 140..=149,
+    proper_pages: 150..=152,
+    alphabetical_pages: 153..=163,
+    word_count: 258,
+    printed_entries: &[
+        19, 20, 22, 24, 24, 23, 25, 22, 20, 6, 15, 21, 17, 15, 18, 19, 21, 18, 18, 17, 21, 21, 25,
+        12,
+    ],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-fltrp-54-grade9-vocabulary.json"
+    ),
+};
+
+const FLTRP_LOWER_GRADE_8_VERBS: &str =
+    include_str!("../content/textbooks/english-junior-fltrp-grade8-lower-verbs.json");
+const FLTRP_UPPER_GRADE_9_VERBS: &str =
+    include_str!("../content/textbooks/english-junior-fltrp-grade9-upper-verbs.json");
 
 impl IndexedAppendixBook {
     fn vocabulary_pages(&self) -> RangeInclusive<u16> {
@@ -665,7 +708,19 @@ fn audit_fltrp_indexed_appendix(
     graph: &Catalog,
     terms: &BTreeMap<String, Vec<Evidence>>,
     book: &IndexedAppendixBook,
+    verbs_json: &str,
 ) -> Result<FltrpIndexedAppendix> {
+    Ok(FltrpIndexedAppendix {
+        lexicon: audit_fltrp_indexed_lexicon(graph, terms, book)?,
+        verbs: audit_fltrp_indexed_verbs(graph, terms, book, verbs_json)?,
+    })
+}
+
+fn audit_fltrp_indexed_lexicon(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+    book: &IndexedAppendixBook,
+) -> Result<FltrpIndexedLexicon> {
     let label = book.label;
     let inventory: FltrpIndexedInventory = serde_json::from_str(book.vocabulary_json)
         .with_context(|| format!("读取{label}附录词汇原页索引"))?;
@@ -721,7 +776,7 @@ fn audit_fltrp_indexed_appendix(
     for topic in graph.topics.values() {
         for scope in &topic.editions {
             let unit = scope.unit.as_deref();
-            if scope.name != FLTRP_JUNIOR_EDITION
+            if scope.name != book.edition
                 || scope.volume != book.volume
                 || !matches!(
                     unit,
@@ -793,14 +848,13 @@ fn audit_fltrp_indexed_appendix(
             );
         }
     }
-    Ok(FltrpIndexedAppendix {
+    Ok(FltrpIndexedLexicon {
         words: AppendixLevel {
             expected: inventory.words.len(),
             with_pair: primary.len(),
             by_printed_page,
         },
         alphabetical_references: alphabetical.len(),
-        verbs: audit_fltrp_indexed_verbs(graph, terms, book)?,
     })
 }
 
@@ -808,9 +862,10 @@ fn audit_fltrp_indexed_verbs(
     graph: &Catalog,
     terms: &BTreeMap<String, Vec<Evidence>>,
     book: &IndexedAppendixBook,
+    verbs_json: &str,
 ) -> Result<AppendixLevel> {
     let label = book.label;
-    let inventory: FltrpVerbInventory = serde_json::from_str(book.verbs_json)
+    let inventory: FltrpVerbInventory = serde_json::from_str(verbs_json)
         .with_context(|| format!("读取{label}不规则动词原页索引"))?;
     ensure!(
         inventory.verbs.len() == 106 && inventory.pages.keys().copied().eq(152..=156),
@@ -842,7 +897,7 @@ fn audit_fltrp_indexed_verbs(
     let mut by_printed_page = BTreeMap::new();
     for topic in graph.topics.values() {
         for scope in &topic.editions {
-            if scope.name != FLTRP_JUNIOR_EDITION
+            if scope.name != book.edition
                 || scope.volume != book.volume
                 || scope.unit.as_deref() != Some(FLTRP_IRREGULAR_VERBS)
             {
@@ -1236,10 +1291,10 @@ fn contains_form(text: &str, form: &str) -> bool {
 #[cfg(test)]
 mod tests {
     use super::{
-        Catalog, FLTRP_LOWER_GRADE_8, FLTRP_UPPER_GRADE_9, audit, audit_appendix,
-        audit_fltrp_indexed_appendix, audit_fltrp_indexed_verbs, audit_fltrp_lower_grade_7,
-        audit_fltrp_upper_grade_7, audit_fltrp_upper_grade_8, audit_senior_appendix, contains_form,
-        valid_form,
+        Catalog, FLTRP_54_GRADE_9, FLTRP_LOWER_GRADE_8, FLTRP_LOWER_GRADE_8_VERBS,
+        FLTRP_UPPER_GRADE_9, audit, audit_appendix, audit_fltrp_indexed_lexicon,
+        audit_fltrp_indexed_verbs, audit_fltrp_lower_grade_7, audit_fltrp_upper_grade_7,
+        audit_fltrp_upper_grade_8, audit_senior_appendix, contains_form, valid_form,
     };
 
     #[test]
@@ -1293,8 +1348,11 @@ mod tests {
     fn grade_eight_lower_alphabetical_entry_requires_the_original_page() {
         let mut graph = Catalog::embedded().unwrap();
         let report = audit(&graph).unwrap();
-        assert_eq!(report.fltrp_lower_grade_8.words.with_pair, 257);
-        assert_eq!(report.fltrp_lower_grade_8.alphabetical_references, 211);
+        assert_eq!(report.fltrp_lower_grade_8.lexicon.words.with_pair, 257);
+        assert_eq!(
+            report.fltrp_lower_grade_8.lexicon.alphabetical_references,
+            211
+        );
         let scope = graph
             .topics
             .values_mut()
@@ -1309,7 +1367,7 @@ mod tests {
             .as_ref()
             .map(|url| url.replace("152.jpg", "153.jpg"));
         assert!(
-            audit_fltrp_indexed_appendix(&graph, &report.terms, &FLTRP_LOWER_GRADE_8)
+            audit_fltrp_indexed_lexicon(&graph, &report.terms, &FLTRP_LOWER_GRADE_8)
                 .is_err_and(|err| err.to_string().contains("原页不符 teamwork"))
         );
     }
@@ -1330,8 +1388,13 @@ mod tests {
             }
         }
         assert!(
-            audit_fltrp_indexed_verbs(&graph, &report.terms, &FLTRP_LOWER_GRADE_8)
-                .is_err_and(|err| err.to_string().contains("正确答案缺少词形 had to"))
+            audit_fltrp_indexed_verbs(
+                &graph,
+                &report.terms,
+                &FLTRP_LOWER_GRADE_8,
+                FLTRP_LOWER_GRADE_8_VERBS
+            )
+            .is_err_and(|err| err.to_string().contains("正确答案缺少词形 had to"))
         );
     }
 
@@ -1339,8 +1402,11 @@ mod tests {
     fn grade_nine_upper_alphabetical_entry_requires_basic_then_transfer() {
         let mut graph = Catalog::embedded().unwrap();
         let report = audit(&graph).unwrap();
-        assert_eq!(report.fltrp_upper_grade_9.words.with_pair, 253);
-        assert_eq!(report.fltrp_upper_grade_9.alphabetical_references, 236);
+        assert_eq!(report.fltrp_upper_grade_9.lexicon.words.with_pair, 253);
+        assert_eq!(
+            report.fltrp_upper_grade_9.lexicon.alphabetical_references,
+            236
+        );
         assert_eq!(report.fltrp_upper_grade_9.verbs.with_pair, 106);
         let scope = graph
             .topics
@@ -1352,8 +1418,30 @@ mod tests {
             .unwrap();
         scope.diagnostic_questions.swap(0, 1);
         assert!(
-            audit_fltrp_indexed_appendix(&graph, &report.terms, &FLTRP_UPPER_GRADE_9)
+            audit_fltrp_indexed_lexicon(&graph, &report.terms, &FLTRP_UPPER_GRADE_9)
                 .is_err_and(|err| err.to_string().contains("专项题型不符"))
+        );
+    }
+
+    #[test]
+    fn five_four_grade_nine_alphabetical_entry_requires_its_own_edition() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        assert_eq!(report.fltrp_54_grade_9.words.with_pair, 258);
+        assert_eq!(report.fltrp_54_grade_9.alphabetical_references, 205);
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == FLTRP_54_GRADE_9.edition
+                    && scope.chapter.as_deref() == Some("字母表 · rose")
+            })
+            .unwrap();
+        scope.name = super::FLTRP_JUNIOR_EDITION.into();
+        assert!(
+            audit_fltrp_indexed_lexicon(&graph, &report.terms, &FLTRP_54_GRADE_9)
+                .is_err_and(|err| err.to_string().contains("缺少相同题组的 A–Z 定位 rose"))
         );
     }
 
