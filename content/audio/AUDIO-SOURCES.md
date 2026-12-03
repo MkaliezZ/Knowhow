@@ -765,3 +765,95 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | `english-pep9-upper-listen-for-what-a-prototype-can-actually-do-transfer.wav` | In a dry room, we inserted and removed the cards in both models. ／ A’s slot worked six times. B started bending on the fourth try. |
 | `english-pep9-upper-listen-to-a-process-and-its-supporting-example-basic.wav` | Start by sorting the used card by thickness. ／ Next, choose one piece that can stand up after it is folded. |
 | `english-pep9-upper-listen-to-a-process-and-its-supporting-example-transfer.wav` | Our test asked whether a folded edge could help a small board stand. ／ The first test was on a flat table. The board stood up after we folded the sides. |
+
+## 人教版高中英语必修三册诊断录音
+
+85 段采用 Knowhow 独立编写的台词与本页所列公有领域 LJSpeech 声线，以 Piper 1.8.0 离线合成。不同话轮和独立词例留有间隔。文件为单声道、22,050 Hz、16 位 PCM WAV。[人教版高中英语必修三册逐页对照](../textbooks/english-senior-pep-required.md)
+
+| 录音文件 | 自编台词或词例 |
+| --- | --- |
+| english-pep-senior-register-school-basic.wav | Your library number is one four eight. Which address should we use for due date notices? ／ Please send them to my school email. My name is Nia Chen. |
+| english-pep-senior-register-school-transfer.wav | I've written K A R A next to member number three one zero. ／ Please change the second letter to E. The number is correct. Use the address on my school card. |
+| english-pep-senior-vowel-letters-basic.wav | late. |
+| english-pep-senior-vowel-letters-transfer.wav | The next team will ride through the gate. |
+| english-pep-senior-learning-routine-basic.wav | I highlight every line, but I still miss the dates. This week I will write only the date and the next action. |
+| english-pep-senior-learning-routine-transfer.wav | Rosa remembered both locations when she looked at her own notes. On a new message she missed the second location. ／ Try marking each change of place, and check how many locations you can recall from a new message tomorrow. |
+| english-pep-senior-club-matching-basic.wav | I can stay after school on Thursday. Does the debate club meet then? ／ Debate is on Tuesday. Our school garden team meets on Thursday. You can try it without joining. |
+| english-pep-senior-club-matching-transfer.wav | I already sent my form for the film club, but I am only free on Fridays now. ／ Friday sessions are full. I can put your name on the waiting list, or sign you up for the Saturday editing workshop. ／ Please keep me on the Friday list. I cannot come on Saturday. |
+| english-pep-senior-vowel-groups-basic.wav | shade. rain. day. |
+| english-pep-senior-vowel-groups-transfer.wav | The coat is hanging by the door. You can leave your bag underneath it. |
+| english-pep-senior-camp-options-basic.wav | At the coast camp you will cook and study the shore in pairs. All groups leave by seven. ／ The town camp starts after ten. You can still choose a group project there. |
+| english-pep-senior-camp-options-transfer.wav | The evening workshop is free and ends at half past eight, after the last school bus. ／ You may arrive by school bus. If you can arrange pickup, the evening session is possible. A shorter workshop starts at four. |
+| english-pep-senior-travel-prep-basic.wav | We are taking the early ferry on Friday. Book a place by Wednesday. Tickets for the afternoon ferry can be bought at the gate. |
+| english-pep-senior-travel-prep-transfer.wav | The museum offers a roof visit if it is dry. The roof tour is at eleven. Your ticket covers the main hall in all weather. ／ The forecast is wet. Where shall we meet if the roof closes? ／ Inside the main hall at eleven. |
+| english-pep-senior-travel-consonants-basic.wav | Those bags are by the bench. |
+| english-pep-senior-travel-consonants-transfer.wav | Please check the sheet before you choose a room. |
+| english-pep-senior-reservation-refine-basic.wav | Two window seats are available for the ten o’clock train. The nine thirty train has room only in the standing area. ／ Please hold two window seats at ten. ／ Confirmed. Pay before Friday noon. |
+| english-pep-senior-reservation-refine-transfer.wav | We've paid for a room from Friday to Sunday. Please add a quiet room option for Thursday. ／ I can put Thursday on request. Friday to Sunday is confirmed. There is no Thursday charge until we confirm it. |
+| english-pep-senior-sports-invite-basic.wav | Would you like to watch the school final at four? ／ I'd love to, but my last lesson ends at four thirty. Does the second match start later? ／ Yes. The second match begins at five. |
+| english-pep-senior-sports-invite-transfer.wav | The poster says four at the old gym. Is that where we meet? ／ That poster is out of date. We meet at the east gate at four and walk to the new gym together. ／ I'll text the others. |
+| english-pep-senior-disaster-bulletin-basic.wav | This is the seven o’clock update. Floodwater reached the lower lane. Police closed the underpass at six thirty. The station remains open. |
+| english-pep-senior-disaster-bulletin-transfer.wav | Our nine o’clock report said two footpaths were closed. This is the eleven o’clock update. ／ The riverside path reopened at ten forty. The low bridge remains closed. We have no new figures on property damage. |
+| english-pep-senior-ed-ending-basic.wav | looked. played. needed. |
+| english-pep-senior-ed-ending-transfer.wav | They locked the back door and cleared the steps before the hall opened. |
+| english-pep-senior-risk-checklist-basic.wav | Before the drill, the class checks the east corridor. When the bell sounds, the teacher leads everyone to the marked yard. |
+| english-pep-senior-risk-checklist-transfer.wav | The printed card still lists the west hall. Today the west hall is unavailable. For this drill, the school will use the gym. ／ Meet by the numbered sign in the gym. Check the new notice before next week’s drill. |
+| english-pep-senior-languages-and-places-basic.wav | The map shows the main language of the public signs in each district. It does not count every language spoken at home. |
+| english-pep-senior-languages-and-places-transfer.wav | Table A records the usual language of public service desks in three towns. Table B records languages requested by callers in one town. |
+| english-pep-senior-variety-clarification-basic.wav | The floor plan says take the lift. Is that what I know as the elevator? ／ Exactly. Go from level one to level four. |
+| english-pep-senior-variety-clarification-transfer.wav | The coach told us to bring extra pants for the outdoor session. ／ Do you mean long trousers, or something else listed on the kit sheet? ／ Long trousers, yes. The first group will spend time outside. |
+| english-pep-senior-sports-audio-basic.wav | I let Rosa take the serve again. The ball crossed the court before she was ready. ／ I think play should stop when something crosses the court. It is fair to both sides. |
+| english-pep-senior-sports-audio-transfer.wav | We could have played on, but our striker stopped when the visitor fell. ／ The match report says the referee later restarted play. It gives no details about the player's recovery. |
+| english-pep-senior-voice-contrast-basic.wav | seal. zeal. |
+| english-pep-senior-voice-contrast-transfer.wav | The tide reached the path. The sign was tied to the gate. |
+| english-pep-senior-heritage-listen-basic.wav | Before repairs, we make a rubbing. That means putting paper on the surface and taking an impression for our records. ／ The original tile then stays in the store room. |
+| english-pep-senior-heritage-listen-transfer.wav | We are putting digital copies of the panels online next month. By panels I mean the six carved sections above the door. ／ The photographs of the side walls belong to a separate collection. |
+| english-pep-senior-clusters-basic.wav | spill. |
+| english-pep-senior-clusters-transfer.wav | The screen froze before the clips played. |
+| english-pep-senior-heritage-tour-basic.wav | This object is the original roof tile. The one by the entrance is a copy you can touch. ／ Where can I read how old it is? ／ Look at the label beside the original. |
+| english-pep-senior-heritage-tour-transfer.wav | The inner court opens at two. Only the outer court has a level route. Our guide can give the same talk in the outer court at two fifteen if you book at the desk. |
+| english-pep-senior-wildlife-preview-transfer.wav | The map marks two wetland corners. On the chart you can see counts for the north corner from last week. ／ Today we're checking if the lamps change the count. We will visit both corners at the same time on three evenings. |
+| english-pep-senior-word-stress-basic.wav | important. |
+| english-pep-senior-word-stress-transfer.wav | They photograph the nesting boxes weekly. Mira labelled each photograph. |
+| english-pep-senior-bird-neighborhood-basic.wav | I am putting a field guide in my bag so I can check the names of the birds. I will use binoculars to watch from the path. |
+| english-pep-senior-bird-neighborhood-transfer.wav | Our notes describe birds near the quiet gate before the bell. We have no record after the bell. ／ Let us return to the same point at both times tomorrow and keep the observation periods equal. |
+| english-pep-senior-online-definitions-basic.wav | A review badge shows that a librarian checked a page. For example, you might see it beside a school reading list. ／ Pages without the badge may still be useful. |
+| english-pep-senior-online-definitions-transfer.wav | An offline copy is a page saved on your device. You can read that saved page when you are disconnected. ／ Comments and changes to the original still need an internet connection. |
+| english-pep-senior-media-focus-basic.wav | Only the club advisers can see the attendance list. Everyone can see the general notice. |
+| english-pep-senior-media-focus-transfer.wav | I thought we were posting the whole checklist. What are we sharing with the visitors? ／ Just the dates. Keep the contact details in the team folder. |
+| english-pep-senior-app-selection-basic.wav | I want to save words and practise them offline. The purple app has a flashcard mode, but that mode requires a connection. ／ The green app works offline after you download one word list. |
+| english-pep-senior-app-selection-transfer.wav | The website can read example sentences aloud. I need to compare the entry for record as a noun and as a verb. ／ It has audio for the title of the page, but the examples are written only. The library dictionary lists both pronunciations. |
+| english-pep-senior-idioms-listen-basic.wav | The group has never visited the archive. Our guide offered to break the ice by asking everyone about a favourite object. |
+| english-pep-senior-idioms-listen-transfer.wav | We missed the last entry slot. That was a blessing in disguise. While we waited, the archivist showed us the letters behind the exhibit. |
+| english-pep-senior-links-speech-basic.wav | Take it out. |
+| english-pep-senior-links-speech-transfer.wav | Turn off the lamp, and pick up the card. |
+| english-pep-senior-tour-reaction-basic.wav | I was looking forward to walking the wall, but rain shut it for the afternoon. ／ What a pity. At least the old gate museum is still open. |
+| english-pep-senior-tour-reaction-transfer.wav | I expected only a few photographs, but the curator opened a drawer of letters. ／ It took me by surprise. We can only see more letters with a group booking. |
+| english-pep-senior-music-preferences-basic.wav | Milo prefers the steady beat of the first recording. He says it helps him keep the same pace when he walks. ／ Rae likes the quieter sound of the second one when she is reading. |
+| english-pep-senior-music-preferences-transfer.wav | During rehearsals I used a short drum track with a steady beat, and I entered at the right time on two runs. ／ The teacher says the other singers still need to try it. |
+| english-pep-senior-stops-in-speech-basic.wav | Put the white board by the door. |
+| english-pep-senior-stops-in-speech-transfer.wav | Pass me the locked box, please. The open tray stays here. |
+| english-pep-senior-music-announcement-basic.wav | The music festival is confirmed for June sixth. We already have performers. Please sign up if you can show guests to their seats. |
+| english-pep-senior-music-announcement-transfer.wav | Setup helpers should arrive at three. The sound check is at four and involves performers only. ／ Guests can enter at five unless the sign at the gate says the hall is full. |
+| english-pep-senior-festival-roles-basic.wav | Welcome to the lantern walk. May I see your group card? ／ Here it is. Our guide told us to collect the map from you. |
+| english-pep-senior-festival-roles-transfer.wav | Thanks for inviting me to the evening meal. Is it all right if I arrive before the doors open to visitors? ／ Come as my guest at six, Mina. Staff will open the public display at seven. |
+| english-pep-senior-festival-accounts-basic.wav | I helped hang paper stars at our hall last year. My grandmother said she remembered doing the same when she moved here. |
+| english-pep-senior-festival-accounts-transfer.wav | At one riverside event the runners carry lights to welcome neighbours. At the park event families make lights to remember a local flood. ／ Those explanations came from the people running each event this year. |
+| english-pep-senior-kindness-dilemma-basic.wav | Mira promised to open our room before the meeting. She also found a visitor who could not read the room map. ／ She called the assistant to open the room and then walked with the visitor. |
+| english-pep-senior-kindness-dilemma-transfer.wav | Rui must return the library key at noon. A classmate also asked him to show a guest around at noon. ／ The librarian can accept the key at the desk five minutes early. A guide is free at twelve fifteen. |
+| english-pep-senior-kindness-broadcast-basic.wav | Someone carried my books when I broke my bag. At the next session I helped a new member put up a display, instead of paying the first person back directly. |
+| english-pep-senior-kindness-broadcast-transfer.wav | Our literature club lent Mei a folder. Mei later helped Kai find the right reading shelf. ／ The interview gives just those two examples. Another group wants to choose a useful action of its own. |
+| english-pep-senior-food-interview-basic.wav | Early menus from this town list the soup without beans. The recipe used by the market stall now has beans. ／ The menus do not tell us where the first version was made. |
+| english-pep-senior-food-interview-transfer.wav | One cook said her relatives added herbs after moving here. Another cook found a printed menu with herbs dated earlier. ／ They refer to different kitchens, so the family story and menu can both be useful. |
+| english-pep-senior-speech-pauses-basic.wav | After the first group leaves, ／ the visitors may enter the gallery. |
+| english-pep-senior-speech-pauses-transfer.wav | When you reach the courtyard, ／ call the guide, ／ and wait by the door if it is locked. |
+| english-pep-senior-local-culture-hear-basic.wav | Our weaving group meets near the station in winter. In summer the teachers demonstrate at the open square. ／ Most of what I know comes from visiting the square with a neighbour. |
+| english-pep-senior-local-culture-hear-transfer.wav | One market organiser said the songs help visitors tell where different dance groups start. Another participant said their family sings the same tune at home. ／ The two accounts are from this year. |
+| english-pep-senior-space-numbers-basic.wav | The training test has two stages. The first stage lasts fifty minutes. In the second stage each team completes fifteen checks. |
+| english-pep-senior-space-numbers-transfer.wav | The pilot recorded sixteen images on each pass. We completed sixty passes in all last week. ／ Today only two passes are confirmed. The proposed third pass depends on cloud cover. |
+| english-pep-senior-mission-home-basic.wav | In the simulator, the cups have lids. We fixed each cup to the tray before testing. ／ Two lids moved during the trial but no cup came off the tray. |
+| english-pep-senior-mission-home-transfer.wav | The teams will use two containers with the same capacity. One has a loose lid and one has a clip. ／ We will count spills during three identical turns, then decide whether the clip helps. |
+| english-pep-senior-money-actions-basic.wav | I found a wallet at the doorway. I did not see anyone drop it. ／ Please hand it to the desk. We can check the name and return it only once we know whose it is. |
+| english-pep-senior-money-actions-transfer.wav | The clerk said that is no trouble and reached for the folder. When he read the customer’s name, he stopped and asked his colleague to take the case. ／ The customer heard the words but could not see the folder. |
+| english-pep-senior-performance-tone-basic.wav | You found the ticket? ／ Yes, just now. |
+| english-pep-senior-performance-tone-transfer.wav | You already paid? ／ I left the money at the desk. I have not seen a receipt yet. |
