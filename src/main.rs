@@ -102,6 +102,11 @@ async fn main() -> Result<()> {
                     appendix.verbs.expected,
                 );
             }
+            let verbs = &vocabulary.pep_upper_grade_6_verbs;
+            println!(
+                "人教版 PEP 六上附录：第 92 页不规则动词 {}/{} 项有基础与迁移题",
+                verbs.with_pair, verbs.expected,
+            );
             let words = &vocabulary.pep_lower_grade_9_words;
             let verbs = &vocabulary.pep_lower_grade_9_verbs;
             println!(

@@ -353,6 +353,7 @@ pub struct Audit {
     pub fltrp_lower_grade_8: FltrpIndexedAppendix,
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
     pub pep_lower_grade_9_words: IndexedLexicon,
+    pub pep_upper_grade_6_verbs: AppendixLevel,
     pub pep_lower_grade_9_verbs: AppendixLevel,
     pub fltrp_54_upper_grade_6: IndexedLexicon,
     pub fltrp_54_lower_grade_6: IndexedLexicon,
@@ -474,6 +475,12 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             FLTRP_UPPER_GRADE_9_VERBS,
         )?,
         pep_lower_grade_9_words: audit_pep_lower_grade_9_words(graph, &terms)?,
+        pep_upper_grade_6_verbs: audit_past_inventory(
+            graph,
+            &terms,
+            &PEP_UPPER_GRADE_6_PAST_VERBS,
+            include_str!("../content/textbooks/english-primary-pep-grade6-upper-verbs.json"),
+        )?,
         pep_lower_grade_9_verbs: audit_verb_inventory(
             graph,
             &terms,
@@ -1046,7 +1053,7 @@ fn audit_past_inventory(
             ensure!(seen.insert(term), "{label}动词重复 {term}");
             ensure!(
                 scope.grade == Some(book.grade)
-                    && scope.band.as_deref() == Some("初中")
+                    && scope.band.as_deref() == Some(book.band)
                     && topic.source == "en-comp-2025"
                     && reference.is_some()
                     && scope.reference.as_ref() == reference,
@@ -1880,6 +1887,7 @@ struct VerbAppendixBook {
     label: &'static str,
     edition: &'static str,
     grade: u8,
+    band: &'static str,
     volume: &'static str,
     pages: VerbPageSource,
     printed_entries: &'static [(u16, usize)],
@@ -1901,10 +1909,24 @@ impl VerbPageSource {
     }
 }
 
+const PEP_UPPER_GRADE_6_PAST_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "人教版 PEP 六上",
+    edition: "人教版 PEP（三年级起点·新教材）",
+    grade: 6,
+    band: "小学",
+    volume: "六年级上册",
+    pages: VerbPageSource::EducationPlatform {
+        asset: "9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155",
+        offset: 5,
+    },
+    printed_entries: &[(92, 47)],
+};
+
 const PEP_LOWER_GRADE_9_VERBS: VerbAppendixBook = VerbAppendixBook {
     label: "人教版九下",
     edition: PEP_GRADE_9_EDITION,
     grade: 9,
+    band: "初中",
     volume: PEP_GRADE_9_LOWER,
     pages: VerbPageSource::PepGradeNineLowerScans,
     printed_entries: &[(99, 25), (100, 28), (101, 28), (102, 20)],
@@ -1914,6 +1936,7 @@ const FLTRP_54_UPPER_GRADE_7_PAST_VERBS: VerbAppendixBook = VerbAppendixBook {
     label: "外研版五四学制七上",
     edition: FLTRP_FIVE_FOUR_EDITION,
     grade: 7,
+    band: "初中",
     volume: "七年级上册",
     pages: VerbPageSource::EducationPlatform {
         asset: "112bfe3b-d653-47fe-857b-5894da347c0b.t/zh-CN/1755246035830",
@@ -1926,6 +1949,7 @@ const SHANGHAI_GRADE_6_LOWER_PAST_VERBS: VerbAppendixBook = VerbAppendixBook {
     label: "沪教版五四学制六下",
     edition: SHANGHAI_FIVE_FOUR_EDITION,
     grade: 6,
+    band: "初中",
     volume: "六年级下册",
     pages: VerbPageSource::EducationPlatform {
         asset: SHANGHAI_GRADE_6_LOWER_ASSET,
@@ -1938,6 +1962,7 @@ const FLTRP_54_LOWER_GRADE_7_VERBS: VerbAppendixBook = VerbAppendixBook {
     label: "外研版五四学制七下",
     edition: FLTRP_FIVE_FOUR_EDITION,
     grade: 7,
+    band: "初中",
     volume: "七年级下册",
     pages: VerbPageSource::EducationPlatform {
         asset: "ac3cbaee-9cf9-4e47-838d-dd9b15683577.t/zh-CN/1789012286847",
@@ -1957,6 +1982,7 @@ const FLTRP_54_UPPER_GRADE_8_VERBS: VerbAppendixBook = VerbAppendixBook {
     label: "外研版五四学制八上",
     edition: FLTRP_FIVE_FOUR_EDITION,
     grade: 8,
+    band: "初中",
     volume: "八年级上册",
     pages: VerbPageSource::EducationPlatform {
         asset: "1bdbefe3-2fdb-68fe-fc4f-88bd8522733c.t/zh-CN/1787795179803",
@@ -1976,6 +2002,7 @@ const SHANGHAI_GRADE_7_LOWER_VERBS: VerbAppendixBook = VerbAppendixBook {
     label: "沪教版五四学制七下",
     edition: SHANGHAI_FIVE_FOUR_EDITION,
     grade: 7,
+    band: "初中",
     volume: "七年级下册",
     pages: VerbPageSource::EducationPlatform {
         asset: SHANGHAI_GRADE_7_LOWER_ASSET,
@@ -1997,6 +2024,7 @@ fn audit_fltrp_indexed_verbs(
             label: book.label,
             edition: book.edition,
             grade: book.grade,
+            band: "初中",
             volume: book.volume,
             pages: VerbPageSource::EducationPlatform {
                 asset: book.asset,
@@ -2071,7 +2099,7 @@ fn audit_verb_inventory(
             ensure!(
                 scope.grade == Some(book.grade)
                     && scope.reference.as_ref() == inventory.pages.get(&row.page)
-                    && scope.band.as_deref().unwrap_or(&topic.band) == "初中"
+                    && scope.band.as_deref().unwrap_or(&topic.band) == book.band
                     && topic.source == "en-comp-2025"
                     && scope.diagnostic_questions.len() == 2,
                 "{label}动词 {term} 的年级、课标、原页或两类题组不符"
@@ -2671,6 +2699,36 @@ mod tests {
             .is_err_and(|err| err
                 .to_string()
                 .contains("动词 write 的年级、课标、原页或两类题组不符"))
+        );
+    }
+
+    #[test]
+    fn pep_six_upper_checks_the_book_page_and_both_past_forms() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        assert_eq!(report.pep_upper_grade_6_verbs.with_pair, 47);
+        assert_eq!(report.pep_upper_grade_6_verbs.by_printed_page[&92], 47);
+
+        let question = graph
+            .questions
+            .get_mut("english.use-a-past-form-or-did-to-talk-about-completed-events.past-learn-variants-transfer")
+            .unwrap();
+        let crate::catalog::AnswerKey::Text { accepted, .. } = &mut question.key else {
+            panic!("learn must accept both past forms in a typed answer");
+        };
+        accepted.retain(|form| form != "learnt");
+        let Err(error) = super::audit_past_inventory(
+            &graph,
+            &report.terms,
+            &super::PEP_UPPER_GRADE_6_PAST_VERBS,
+            include_str!("../content/textbooks/english-primary-pep-grade6-upper-verbs.json"),
+        ) else {
+            panic!("audit accepted one past form for learn");
+        };
+        assert!(
+            error
+                .to_string()
+                .contains("动词 learn 缺少登记的过去式题证")
         );
     }
 
