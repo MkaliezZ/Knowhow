@@ -874,6 +874,7 @@ struct ChineseRecitationItem {
 struct ChineseRecitationSelection {
     title: String,
     selection: Vec<String>,
+    exercise: Option<ChineseRecitationExercise>,
 }
 
 #[derive(Deserialize)]
@@ -950,6 +951,14 @@ fn check_senior_chinese_references(
                     .eq(expected_pages),
             "高中语文附录 1 的{unit}篇目或页码不符"
         );
+        ensure!(
+            unit != "选修文言文"
+                || group
+                    .items
+                    .last()
+                    .is_some_and(|item| item.title == "古代文论选段"),
+            "高中语文附录 1 的选修文言文缺少古代文论选段"
+        );
         check_chinese_reference_links(unit, &group.learning_contents, &learning)?;
         let mut seen = BTreeSet::new();
         for item in &group.items {
@@ -961,6 +970,7 @@ fn check_senior_chinese_references(
                 "高中语文附录 1 的篇目或原件链接无效 {}",
                 item.title
             );
+            let label = format!("附录 1 · {unit} · {}", item.title);
             if item.title == "古代文论选段" {
                 let expected = [
                     "毛诗序",
@@ -971,10 +981,12 @@ fn check_senior_chinese_references(
                     "人间词话",
                 ];
                 ensure!(
-                    item.selections
-                        .iter()
-                        .map(|entry| entry.title.as_str())
-                        .eq(expected)
+                    item.exercise.is_none()
+                        && item
+                            .selections
+                            .iter()
+                            .map(|entry| entry.title.as_str())
+                            .eq(expected)
                         && item
                             .selections
                             .iter()
@@ -982,32 +994,25 @@ fn check_senior_chinese_references(
                                 && entry.selection.iter().all(|part| !part.trim().is_empty())),
                     "高中语文附录 1 的古代文论选段有遗漏"
                 );
+                for entry in &item.selections {
+                    let label = format!("{label} · {}", entry.title);
+                    let exercise = entry
+                        .exercise
+                        .as_ref()
+                        .with_context(|| format!("{label} 缺少逐篇练习"))?;
+                    check_chinese_recitation_exercise(exercise, &label, sections)?;
+                }
             } else {
                 ensure!(
                     item.selections.is_empty(),
                     "篇目 {} 含未登记的分项",
                     item.title
                 );
-            }
-            ensure!(
-                unit != "必修文言文" || item.exercise.is_some(),
-                "高中语文附录 1 的必修篇目 {} 缺少逐篇练习",
-                item.title
-            );
-            if let Some(exercise) = &item.exercise {
-                let label = format!("附录 1 · {unit} · {}", item.title);
-                let row = sections
-                    .get(label.as_str())
-                    .with_context(|| format!("缺少 {label} 的题证"))?;
-                ensure!(
-                    exercise.section == label
-                        && exercise.work_text.starts_with("https://")
-                        && row.topics.as_ref().is_some_and(
-                            |topics| topics.len() == 1 && topics.contains(&exercise.topic)
-                        )
-                        && row.preparation_only,
-                    "{label} 的练习入口或实际背诵记录不符"
-                );
+                if let Some(exercise) = &item.exercise {
+                    check_chinese_recitation_exercise(exercise, &label, sections)?;
+                } else {
+                    ensure!(unit == "诗词曲", "{label} 缺少逐篇练习");
+                }
             }
         }
     }
@@ -1040,6 +1045,27 @@ fn check_senior_chinese_references(
         check_chinese_reference_links(category, &entry.learning_contents, &learning)?;
     }
     Ok(inventory)
+}
+
+fn check_chinese_recitation_exercise(
+    exercise: &ChineseRecitationExercise,
+    label: &str,
+    sections: &BTreeMap<&str, &Requirement>,
+) -> Result<()> {
+    let row = sections
+        .get(label)
+        .with_context(|| format!("缺少 {label} 的题证"))?;
+    ensure!(
+        exercise.section == label
+            && exercise.work_text.starts_with("https://")
+            && row
+                .topics
+                .as_ref()
+                .is_some_and(|topics| topics.len() == 1 && topics.contains(&exercise.topic))
+            && row.preparation_only,
+        "{label} 的练习入口或实际背诵记录不符"
+    );
+    Ok(())
 }
 
 fn check_senior_chinese_objectives(graph: &Catalog, requirements: &[Requirement]) -> Result<()> {
@@ -1094,16 +1120,23 @@ fn check_senior_chinese_objectives(graph: &Catalog, requirements: &[Requirement]
                 })
         });
     let recitation = references.recitation.iter().flat_map(|group| {
-        group.items.iter().filter_map(|item| {
-            item.exercise.as_ref().map(|exercise| {
-                (
-                    exercise.section.clone(),
-                    CHINESE_SENIOR_RECITATION,
-                    group.unit.as_str(),
-                    item.printed_page,
-                    item.printed_page,
+        group.items.iter().flat_map(|item| {
+            item.exercise
+                .iter()
+                .chain(
+                    item.selections
+                        .iter()
+                        .filter_map(|entry| entry.exercise.as_ref()),
                 )
-            })
+                .map(|exercise| {
+                    (
+                        exercise.section.clone(),
+                        CHINESE_SENIOR_RECITATION,
+                        group.unit.as_str(),
+                        item.printed_page,
+                        item.printed_page,
+                    )
+                })
         })
     });
     for (section, volume, unit, first, last) in
@@ -1738,6 +1771,17 @@ mod tests {
             .as_array_mut()
             .unwrap()
             .push(last);
+        let selection = &mut input["recitation"][2]["items"][11]["selections"][3];
+        let exercise = selection
+            .as_object_mut()
+            .unwrap()
+            .remove("exercise")
+            .unwrap();
+        assert!(
+            check_senior_chinese_references(&input.to_string(), &sections)
+                .is_err_and(|error| error.to_string().contains("与元九书 缺少逐篇练习"))
+        );
+        input["recitation"][2]["items"][11]["selections"][3]["exercise"] = exercise;
         input["recitation"][0]["items"][0]["exercise"]["topic"] =
             serde_json::json!("chinese.classical-reading-compare-gloss-and-context");
         assert!(
