@@ -21,6 +21,8 @@ const FLTRP_LOWER_GRADE_7_PREVIOUS: &str = "不规则动词 · 第154页参照";
 const SHANGHAI_FIVE_FOUR_EDITION: &str = "沪教版初中英语（五四学制·新教材）";
 const SHANGHAI_GRADE_8_LOWER_ASSET: &str =
     "a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975";
+const SHANGHAI_GRADE_9_UPPER_ASSET: &str =
+    "1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828";
 
 #[derive(Deserialize)]
 struct Reference {
@@ -60,6 +62,46 @@ struct ShanghaiReferenceAppendix {
     glossary: BTreeMap<String, u16>,
     numbers: BTreeMap<String, u16>,
 }
+
+struct ShanghaiReferenceBook {
+    volume: &'static str,
+    grade: u8,
+    asset: &'static str,
+    inventory: &'static str,
+    first_page: u16,
+    entries_by_page: [usize; 5],
+    proper_nouns: usize,
+    last_proper_body_page: u16,
+    last_glossary_body_page: u16,
+}
+
+const SHANGHAI_GRADE_8_LOWER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenceBook {
+    volume: "八年级下册",
+    grade: 8,
+    asset: SHANGHAI_GRADE_8_LOWER_ASSET,
+    inventory: include_str!(
+        "../content/textbooks/english-junior-shanghai-54-grade8-lower-reference.json"
+    ),
+    first_page: 138,
+    entries_by_page: [35, 5, 6, 3, 2],
+    proper_nouns: 17,
+    last_proper_body_page: 97,
+    last_glossary_body_page: 128,
+};
+
+const SHANGHAI_GRADE_9_UPPER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenceBook {
+    volume: "九年级上册",
+    grade: 9,
+    asset: SHANGHAI_GRADE_9_UPPER_ASSET,
+    inventory: include_str!(
+        "../content/textbooks/english-junior-shanghai-54-grade9-upper-reference.json"
+    ),
+    first_page: 142,
+    entries_by_page: [42, 5, 6, 3, 2],
+    proper_nouns: 35,
+    last_proper_body_page: 97,
+    last_glossary_body_page: 116,
+};
 
 #[derive(Deserialize)]
 struct PrintedName {
@@ -198,6 +240,7 @@ pub struct Audit {
     pub fltrp_54_grade_9: IndexedLexicon,
     pub shanghai_54_lower_grade_8_reference: AppendixLevel,
     pub shanghai_54_lower_grade_8_words: IndexedLexicon,
+    pub shanghai_54_upper_grade_9_reference: AppendixLevel,
     words: usize,
     phrases: usize,
     diagnostic_questions: usize,
@@ -311,11 +354,20 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             include_str!("../content/textbooks/english-junior-fltrp-54-grade8-upper-verbs.json"),
         )?,
         fltrp_54_grade_9: audit_indexed_lexicon(graph, &terms, &FLTRP_54_GRADE_9)?,
-        shanghai_54_lower_grade_8_reference: audit_shanghai_reference_appendix(graph, &terms)?,
+        shanghai_54_lower_grade_8_reference: audit_shanghai_reference_appendix(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_8_LOWER_REFERENCE,
+        )?,
         shanghai_54_lower_grade_8_words: audit_indexed_lexicon(
             graph,
             &terms,
             &SHANGHAI_GRADE_8_LOWER_WORDS,
+        )?,
+        shanghai_54_upper_grade_9_reference: audit_shanghai_reference_appendix(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_9_UPPER_REFERENCE,
         )?,
         words,
         phrases: terms.len() - words,
@@ -327,32 +379,42 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
 fn audit_shanghai_reference_appendix(
     graph: &Catalog,
     terms: &BTreeMap<String, Vec<Evidence>>,
+    book: &ShanghaiReferenceBook,
 ) -> Result<AppendixLevel> {
-    let inventory: ShanghaiReferenceAppendix = serde_json::from_str(include_str!(
-        "../content/textbooks/english-junior-shanghai-54-grade8-lower-reference.json"
-    ))
-    .context("读取沪教版五四学制八下的专名、术语与数词原页")?;
+    let volume = book.volume;
+    let first_page = book.first_page;
+    let pages = first_page..=first_page + 4;
+    let inventory: ShanghaiReferenceAppendix = serde_json::from_str(book.inventory)
+        .with_context(|| format!("读取沪教版五四学制{volume}的专名、术语与数词原页"))?;
     ensure!(
-        inventory.pages.keys().copied().eq(138..=142)
-            && inventory.pages.iter().all(|(&page, url)| {
-                matches_textbook_image(SHANGHAI_GRADE_8_LOWER_ASSET, page + 7, url)
-            })
-            && inventory.proper_nouns.len() == 17
-            && inventory.glossary.len() == 18
-            && inventory.numbers.len() == 16
+        inventory.pages.keys().copied().eq(pages.clone())
+            && inventory
+                .pages
+                .iter()
+                .all(|(&page, url)| matches_textbook_image(book.asset, page + 7, url))
+            && inventory.proper_nouns.len() == book.proper_nouns
+            && inventory.glossary.len() + book.proper_nouns == book.entries_by_page[0]
+            && inventory.numbers.len() == book.entries_by_page[1..].iter().sum::<usize>()
             && inventory
                 .proper_nouns
                 .values()
-                .all(|entry| (2..=97).contains(&entry.body_page))
-            && inventory.glossary.values().all(|p| (2..=128).contains(p)),
-        "沪教版五四学制八下专名、术语或数词原页登记不符"
+                .all(|entry| (2..=book.last_proper_body_page).contains(&entry.body_page))
+            && inventory
+                .glossary
+                .values()
+                .all(|p| (2..=book.last_glossary_body_page).contains(p))
+            && inventory
+                .numbers
+                .values()
+                .all(|p| (first_page + 1..=first_page + 4).contains(p)),
+        "沪教版五四学制{volume}专名、术语或数词原页登记不符"
     );
 
     let mut seen = BTreeSet::new();
     let mut by_printed_page = BTreeMap::new();
     for topic in graph.topics.values() {
         for scope in &topic.editions {
-            if scope.name != SHANGHAI_FIVE_FOUR_EDITION || scope.volume != "八年级下册" {
+            if scope.name != SHANGHAI_FIVE_FOUR_EDITION || scope.volume != volume {
                 continue;
             }
             let unit = scope.unit.as_deref().unwrap_or_default();
@@ -366,7 +428,7 @@ fn audit_shanghai_reference_appendix(
                 .chapter
                 .as_deref()
                 .and_then(|chapter| chapter.strip_prefix(prefix))
-                .context("沪教版五四学制八下缺少附录条目名称")?;
+                .with_context(|| format!("沪教版五四学制{volume}缺少附录条目名称"))?;
             let (page, term) = match unit {
                 "附录专名" => {
                     let entry = inventory
@@ -374,7 +436,7 @@ fn audit_shanghai_reference_appendix(
                         .get(label)
                         .context("专名未登记于原页")?;
                     (
-                        138,
+                        first_page,
                         Some(entry.term.clone().unwrap_or_else(|| label.to_lowercase())),
                     )
                 }
@@ -383,7 +445,7 @@ fn audit_shanghai_reference_appendix(
                         inventory.glossary.contains_key(label),
                         "术语未登记于原页 {label}"
                     );
-                    (138, Some(label.to_owned()))
+                    (first_page, Some(label.to_owned()))
                 }
                 _ => (
                     *inventory.numbers.get(label).context("数词未登记于原页")?,
@@ -392,34 +454,36 @@ fn audit_shanghai_reference_appendix(
             };
             ensure!(
                 seen.insert((unit, label))
-                    && scope.grade == Some(8)
+                    && scope.grade == Some(book.grade)
                     && scope.band.as_deref() == Some("初中")
                     && topic.source == "en-comp-2025"
                     && inventory.pages.contains_key(&page)
                     && scope.reference.as_ref() == inventory.pages.get(&page),
-                "沪教版五四学制八下条目重复或年级、课标、原页不符 {label}"
+                "沪教版五四学制{volume}条目重复或年级、课标、原页不符 {label}"
             );
             if let Some(term) = term {
                 audit_scope_pair(graph, terms, &term, topic, scope)?;
             } else {
                 let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
-                    anyhow::bail!("沪教版五四学制八下缺少数词的两类题 {label}");
+                    anyhow::bail!("沪教版五四学制{volume}缺少数词的两类题 {label}");
                 };
                 ensure!(
                     !graph.questions[basic].transfer && graph.questions[transfer].transfer,
-                    "沪教版五四学制八下数词的题型不符 {label}"
+                    "沪教版五四学制{volume}数词的题型不符 {label}"
                 );
             }
             *by_printed_page.entry(page).or_default() += 1;
         }
     }
-    let expected = [(138, 35), (139, 5), (140, 6), (141, 3), (142, 2)];
     ensure!(
-        by_printed_page.iter().map(|(&p, &n)| (p, n)).eq(expected),
-        "沪教版五四学制八下专名、术语和数词的逐页诊断数量不符"
+        by_printed_page
+            .iter()
+            .map(|(&p, &n)| (p, n))
+            .eq(pages.zip(book.entries_by_page)),
+        "沪教版五四学制{volume}专名、术语和数词的逐页诊断数量不符"
     );
     Ok(AppendixLevel {
-        expected: expected.iter().map(|(_, n)| n).sum(),
+        expected: book.entries_by_page.iter().sum(),
         with_pair: seen.len(),
         by_printed_page,
     })
@@ -2168,8 +2232,55 @@ mod tests {
             .as_deref()
             .map(|url| url.replace("149.jpg", "147.jpg"));
         assert!(
-            super::audit_shanghai_reference_appendix(&graph, &report.terms)
-                .is_err_and(|error| error.to_string().contains("年级、课标、原页不符"))
+            super::audit_shanghai_reference_appendix(
+                &graph,
+                &report.terms,
+                &super::SHANGHAI_GRADE_8_LOWER_REFERENCE,
+            )
+            .is_err_and(|error| error.to_string().contains("年级、课标、原页不符"))
+        );
+    }
+
+    #[test]
+    fn shanghai_grade_nine_reference_rejects_a_borrowed_term_pair() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let appendix = &report.shanghai_54_upper_grade_9_reference;
+        assert_eq!(appendix.with_pair, 58);
+        assert_eq!(appendix.by_printed_page[&142], 42);
+
+        let topic = graph
+            .topics
+            .get_mut("english.atlas-index-english-place-scope-and-aliases")
+            .unwrap();
+        let matches_entry = |scope: &super::Edition, chapter: &str| {
+            scope.name == super::SHANGHAI_FIVE_FOUR_EDITION
+                && scope.volume == "九年级上册"
+                && scope.chapter.as_deref() == Some(chapter)
+        };
+        let copenhagen = topic
+            .editions
+            .iter()
+            .find(|scope| matches_entry(scope, "词项 · Copenhagen"))
+            .unwrap()
+            .diagnostic_questions
+            .clone();
+        let dakar = topic
+            .editions
+            .iter_mut()
+            .find(|scope| matches_entry(scope, "词项 · Dakar"))
+            .unwrap();
+        dakar.diagnostic_questions = copenhagen;
+
+        assert!(
+            super::audit_shanghai_reference_appendix(
+                &graph,
+                &report.terms,
+                &super::SHANGHAI_GRADE_9_UPPER_REFERENCE,
+            )
+            .is_err_and(|error| error
+                .to_string()
+                .contains("课标词目 dakar 缺少同知识点的专项题证"))
         );
     }
 
