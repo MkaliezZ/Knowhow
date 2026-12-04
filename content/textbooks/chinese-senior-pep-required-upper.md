@@ -172,4 +172,4 @@
 
 ## 仍待逐册核对
 
-已另行完成高中必修下册及选择性必修上册。高中选择性必修中、下册及义教教材仍待逐册核对。[必修下册教材对照](chinese-senior-pep-required-lower.md) · [选择性必修上册教材对照](chinese-senior-pep-selective-upper.md)
+已另行完成高中必修下册及选择性必修上、中册。高中选择性必修下册及义教教材仍待逐册核对。[必修下册教材对照](chinese-senior-pep-required-lower.md) · [选择性必修上册教材对照](chinese-senior-pep-selective-upper.md) · [选择性必修中册教材对照](chinese-senior-pep-selective-middle.md)
