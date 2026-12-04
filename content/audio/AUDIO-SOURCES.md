@@ -1662,3 +1662,38 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g6-upper-sound-file-ur-transfer.wav` | hurt / burst / heart / hot |
 | `english-shanghai54-g6-upper-sound-file-ure-basic.wav` | capture / picture |
 | `english-shanghai54-g6-upper-sound-file-ure-transfer.wav` | culture / pure / mixture / cure |
+
+## 沪教版五四学制英语六年级下册诊断音频
+
+28 段听辨录音使用 Knowhow 独立编写的脚本，采用 Piper 1.9.0 与 Cori medium 英式音色（`en-gb-x-rp`），输出单声道 22,050 Hz、16 位 PCM WAV。Cori 音色使用 Cori Samuel 的 LibriVox 录音，来自 Bakhturina、Lavrukhin、Ginsburg 与 Zhang 的 NVIDIA Hi-Fi TTS 数据集（CC BY 4.0）。六组正文拼读范读与文学角押韵中的目标语音已核对合成音素。 [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/cf910fb/en/en_GB/cori/medium/MODEL_CARD) · [数据集及署名](https://www.openslr.org/109/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+| 音频 | 原创台词 |
+| --- | --- |
+| `english-shanghai54-g6-lower-u1-listen-poem-basic.wav` | Rae draws a river, curving through the town. Chen drums a rhythm, and we write it down. |
+| `english-shanghai54-g6-lower-u1-listen-poem-transfer.wav` | Mia folds the paper stars. Noor stirs paint of blue. Tom hangs the signs across the hall. There is space for all to do. |
+| `english-shanghai54-g6-lower-u1-sound-f-basic.wav` | Fan. Photo. Cough. |
+| `english-shanghai54-g6-lower-u1-sound-f-transfer.wav` | Graph. Though. Cliff. |
+| `english-shanghai54-g6-lower-u2-listen-rail-basic.wav` | Please stand behind the line while the train arrives. Passengers with bicycles must use the last carriage. |
+| `english-shanghai54-g6-lower-u2-listen-rail-transfer.wav` | The lift is closed today. Use the stairs beside the blue sign. At the platform, let people leave the train before you get on. |
+| `english-shanghai54-g6-lower-u2-sound-ng-basic.wav` | Sang. Tank. Hang. |
+| `english-shanghai54-g6-lower-u2-sound-ng-transfer.wav` | Ring. Rink. Wing. |
+| `english-shanghai54-g6-lower-u3-podcast-purpose-basic.wav` | Tonight, we hear what two families eat at their year-end meal. First, one family makes rice cakes. The other shares a bowl of long noodles. |
+| `english-shanghai54-g6-lower-u3-podcast-purpose-transfer.wav` | At Mina's house, guests have soup before sunset. At Jun's house, they share sweet rice cakes after dinner. I prefer the cakes, but the two meals follow different traditions. |
+| `english-shanghai54-g6-lower-u3-sound-w-y-basic.wav` | Wet. Yet. West. |
+| `english-shanghai54-g6-lower-u3-sound-w-y-transfer.wav` | Week. Yellow. Youth. |
+| `english-shanghai54-g6-lower-u4-sound-th-basic.wav` | Thin. Then. Thank. |
+| `english-shanghai54-g6-lower-u4-sound-th-transfer.wav` | Bath. Bathe. Both. |
+| `english-shanghai54-g6-lower-u4-listen-weather-basic.wav` | At seven this morning, it is minus two degrees Celsius on the west bank. It is six degrees by the station across the river. |
+| `english-shanghai54-g6-lower-u4-listen-weather-transfer.wav` | Fog may form near the lake late this afternoon. The hill is clear for now. Check the local update before your six o'clock practice. |
+| `english-shanghai54-g6-lower-u5-song-listening-basic.wav` | Take less paper. Use the jar to hold your pens. Send the cans to the recycling point. |
+| `english-shanghai54-g6-lower-u5-song-listening-transfer.wav` | Take fewer bags when you shop. Use the boxes again to hold your games. Sort the metal for recycling. Each of the three actions is different. |
+| `english-shanghai54-g6-lower-u5-sound-affricates-basic.wav` | Badge. Bench. Catch. |
+| `english-shanghai54-g6-lower-u5-sound-affricates-transfer.wav` | Page. Edge. Watch. Lunch. |
+| `english-shanghai54-g6-lower-u6-inventor-listen-basic.wav` | Alma Reed was born in eighteen eighty. She drew a plan for a new lamp in nineteen ten. The first public test took place in nineteen twelve. |
+| `english-shanghai54-g6-lower-u6-inventor-listen-transfer.wav` | In nineteen oh one, Jo Vale made the first sketch. In nineteen oh four, she abandoned the wheel design. In nineteen oh eight, her team tested a new model. |
+| `english-shanghai54-g6-lower-u6-years-and-dates-basic.wav` | The year was nineteen oh four, and the group included nineteen pupils. |
+| `english-shanghai54-g6-lower-u6-years-and-dates-transfer.wav` | The show opened on the twenty-first of May, two thousand and eight. It displayed twenty-eight drawings. |
+| `english-shanghai54-g6-lower-u6-sound-tr-dr-basic.wav` | Train. Drain. Tree. |
+| `english-shanghai54-g6-lower-u6-sound-tr-dr-transfer.wav` | Trap. Drum. Drop. |
+| `english-shanghai54-g6-lower-extra-poem-rhyme-basic.wav` | Light. Night. Net. |
+| `english-shanghai54-g6-lower-extra-poem-rhyme-transfer.wav` | Near. Clear. Care. Car. |

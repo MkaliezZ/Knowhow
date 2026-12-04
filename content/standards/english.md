@@ -740,6 +740,12 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 
 384 次真实 HTTP 请求验收了 33 个题组、132 次正误判分及相应反馈、66 段音频的完整和分段读取。7 条关系已双向查询，3 个旧版 SQLite 会话均可续答。
 
-## 沪教版五四学制英语六年级下册来源
+## 沪教版五四学制英语六年级下册
 
-已核对国家平台 2026 年 3 月 2 日上架的上海教育出版社六下原件。原件目录列有差异与个性、公共规则、跨文化节日、天气与生活、绿色社区和历史人物六个单元，分别始于印刷第 2、16、30、44、58、72 页。Notes 从第 97 页起，Sound file 从第 100 页起，Grammar file 从第 108 页起，单元词表、A–Z 词表和专名与术语从第 119、124、130 页起。诊断题待登记。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec3945f9-9e54-f3f1-471c-45d9675fa73b&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/ec3945f9-9e54-f3f1-471c-45d9675fa73b.json) · [六下目录起始页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/5.jpg) · [六下附录目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/7.jpg)
+按国家平台 2026 年 3 月 2 日上架的上海教育出版社原件核对印刷第 2–96 页。六个单元分别登记 13、13、12、13、12 和 13 个入口，文化角 6 个，文学角 5 个。共关联 67 个已有知识点、174 道独立编写的诊断题和 28 段录音。每个入口各有一道基础题与一道迁移题。 [教材原页与练习](../textbooks/english-junior-shanghai-54-grade6-lower.md)
+
+17 项义教英语课标要求新增 36 个题号，涉及听读与表达、语用及语法。新增 11 条跨学科关系。例如数学用可比的多时点记录检查温度变化，英语汇报再说明哪两次记录之间升高、哪两次之间下降。历史课核对人物展览的材料和范围，英语小传再区分人物的提议和已经完成的行动。另复核 10 条已有的学科内和跨学科关系。 [课标对照](english.json)
+
+717 次真实 HTTP 请求验收了 87 个入口、348 次正误判分与反馈、28 段音频的完整和分段读取。21 条关系均可双向查询，3 个上一版本的 SQLite 会话均可续答。
+
+第 97 页起的注释、书后语音、词汇整理、学习笔记、语法、单元词表、A–Z、专名和术语待逐项登记。 [国家平台原件](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec3945f9-9e54-f3f1-471c-45d9675fa73b&catalogType=tchMaterial&subCatalog=tchMaterial) · [附录目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/7.jpg) · [附录目录续页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/8.jpg)

@@ -1394,6 +1394,27 @@ mod tests {
     }
 
     #[test]
+    fn shanghai_grade_six_lower_lessons_use_the_five_four_volume_and_original_images() {
+        let locations = check_shanghai_lesson_images(
+            6,
+            7,
+            "六年级下册",
+            "ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928",
+            &[
+                "Unit 1 Everyone is different · A2–A3 · Listening · 从诗歌关键词记下人物及特点",
+                "Unit 2 Rules around us · D1–D5 · Writing · 把活动、集合信息和规则写进正式通知",
+                "Unit 3 Festivals across cultures · C1–C5 · Reading · 按共有维度比较两处节日记录",
+                "Unit 4 Weather and our lives · C · Grammar in use · 用 it 表示天气、时距和对行动的评价",
+                "Unit 5 Green neighbourhood · C · Grammar in use · 用 can、may、should 表达能力、可能和建议",
+                "Unit 6 Famous people in history · E · Project · 让邮票图像和短文对应同一人物贡献",
+                "文化角 · Bridging cultures II · 评议来访方案并说明限制和理由",
+                "文学角 · A scene to act out · 分清演员台词、舞台动作与接话提示",
+            ],
+        );
+        assert!(locations >= 87);
+    }
+
+    #[test]
     fn shanghai_grade_six_study_appendices_cover_each_printed_page() {
         let graph = Catalog::embedded().unwrap();
         let groups: [(&str, u16, &[usize]); 4] = [
@@ -1511,7 +1532,7 @@ mod tests {
         volume: &str,
         asset: &str,
         chapters: &[&str],
-    ) {
+    ) -> usize {
         let graph = Catalog::embedded().unwrap();
         let filter = Filter {
             subject: Some("英语".into()),
@@ -1548,6 +1569,7 @@ mod tests {
         for chapter in chapters {
             assert!(located.contains(chapter), "missing entry {chapter}");
         }
+        located.len()
     }
 
     #[test]
