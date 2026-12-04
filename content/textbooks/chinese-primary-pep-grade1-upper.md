@@ -2,9 +2,9 @@
 
 使用国家中小学智慧教育平台在架教材，封面为 2024 年审定本，人民教育出版社出版。印刷页加 5 对应书影编号。本表覆盖入学活动、八个单元和四张附表，印刷第 2–110 页。课标采用义务教育语文 2022 年版 2025 年修订。[国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1c73b348-e8b6-47d6-84b0-6dbacbe28268&catalogType=tchMaterial&subCatalog=dzjc) · [目录一](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/4.jpg) · [目录二](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/5.jpg) · [目录三](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/6.jpg) · [义教语文课标原页](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=10)
 
-本册 89 个选练入口含 4 项入学活动、8 篇识字课、14 课拼音、10 篇阅读课文、八个语文园地、快乐读书吧及四张附表。关联 54 个知识点、118 道去重诊断题，其中新增 32 个知识点和 76 道原创题。四张附表提供查表与自查入口，其中识字表有 280 字，写字表有 100 字。
+本册 89 个选练入口含 4 项入学活动、8 篇识字课、14 课拼音、10 篇阅读课文、八个语文园地、快乐读书吧及四张附表。关联 54 个知识点、118 道去重诊断题，其中新增 32 个知识点和 76 道原创题。四张附表另有 445 个逐项练习入口和 890 道独立编写的诊断题。
 
-线上题用于核对认读、理解及行动选择。读准发音、规范书写和实际交际需要参考课堂观察。识字与写字的逐字认写可按附表检查，本索引提供按课和栏目选练。[机器可读索引](chinese-primary-pep-grade1-upper.json)
+线上题用于核对认读、理解及行动选择。读准发音、规范书写和实际交际需要参考课堂观察。四张附表可以逐项选练。线上写字题检查填入的字，纸笔练习另按范字观察落笔、收笔和占格。[机器可读索引](chinese-primary-pep-grade1-upper.json)
 
 一年级下册已完成逐课核对。上下册共 182 个选练入口，可按册别区分相同栏目。[一年级下册教材对照](chinese-primary-pep-grade1-lower.md)
 
@@ -146,3 +146,5 @@
 | 写字表 | [108](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/113.jpg) | 按课次回查本册 100 个写字目标。 | 区分同一课的认读和写字任务，选定两字临写复看。 |
 | 笔画名称表 | [109](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/114.jpg) | 根据笔画名称和例字看走向、转折及收笔。 | 在字中标出至少两种笔画，与笔画名称表逐一核对。 |
 | 常用偏旁名称表 | [110](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/115.jpg) | 用例字确认偏旁名称、所在位置及相近字义。 | 从两个例字指出同一偏旁，再在新字里实际找一次。 |
+
+识字表印刷第 105 页有 75 个新认读字，第 106 页有 131 个新认读字和 1 个多音复习项，第 107 页有 74 个新认读字和 3 个多音复习项。多音复习分别练习「地 de」「着 zháo」「数 shǔ」「长 zhǎng」。写字表的 100 个练写字、32 种笔画与 29 个偏旁均可逐项选练。查笔画名称与次序时可对照例字和《通用规范汉字笔顺规范》。[识字表第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/111.jpg) · [识字表第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/112.jpg) · [教育部《通用规范汉字笔顺规范》](https://hudong.moe.gov.cn/jyb_xwfb/moe_2082/siju/yywzxxgls/ztzl_yywzgfbz/202103/t20210318_520473.html)

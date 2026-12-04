@@ -958,6 +958,10 @@ struct ChineseTextbook {
     recognition_practice: Vec<ChineseTextbookPractice>,
     #[serde(default)]
     writing_practice: Vec<ChineseTextbookPractice>,
+    #[serde(default)]
+    stroke_practice: Vec<ChineseTextbookPractice>,
+    #[serde(default)]
+    radical_practice: Vec<ChineseTextbookPractice>,
     writing_observation: Option<String>,
 }
 
@@ -1209,7 +1213,15 @@ const CHINESE_PRIMARY_GRADE1_UPPER: ChineseCompulsoryPepVolume = ChineseCompulso
     image_offset: 5,
     grade: 1,
     topic_grades: [1, 2],
-    practice_tables: &[],
+    practice_tables: &[
+        (
+            ChinesePrimaryPracticeKind::Recognition,
+            &[(105, 75, 0), (106, 132, 1), (107, 77, 3)],
+        ),
+        (ChinesePrimaryPracticeKind::Writing, &[(108, 100, 0)]),
+        (ChinesePrimaryPracticeKind::Stroke, &[(109, 32, 0)]),
+        (ChinesePrimaryPracticeKind::Radical, &[(110, 29, 0)]),
+    ],
     units: &[
         ("入学教育", (2, 7), 4, "入学活动", 4),
         ("第一单元 识字", (8, 19), 12, "识字课", 4),
@@ -1938,6 +1950,8 @@ enum ChinesePrimaryPracticeKind {
     Word,
     Recognition,
     Writing,
+    Stroke,
+    Radical,
 }
 
 impl ChinesePrimaryPracticeKind {
@@ -1946,6 +1960,8 @@ impl ChinesePrimaryPracticeKind {
             Self::Word => "词语表",
             Self::Recognition => "识字表",
             Self::Writing => "写字表",
+            Self::Stroke => "笔画名称表",
+            Self::Radical => "常用偏旁名称表",
         }
     }
 
@@ -1955,6 +1971,8 @@ impl ChinesePrimaryPracticeKind {
             Self::Recognition if review => "多音",
             Self::Recognition => "认读",
             Self::Writing => "写字",
+            Self::Stroke => "笔画",
+            Self::Radical => "偏旁",
         }
     }
 
@@ -1980,7 +1998,7 @@ fn check_chinese_pep_appendices(
     band: &str,
     placements: &mut ChinesePracticePlacements<'_>,
 ) -> Result<()> {
-    use ChinesePrimaryPracticeKind::{Recognition, Word, Writing};
+    use ChinesePrimaryPracticeKind::{Radical, Recognition, Stroke, Word, Writing};
 
     ensure!(
         book.writing_practice.is_empty()
@@ -1996,6 +2014,8 @@ fn check_chinese_pep_appendices(
         (Word, &book.word_practice),
         (Recognition, &book.recognition_practice),
         (Writing, &book.writing_practice),
+        (Stroke, &book.stroke_practice),
+        (Radical, &book.radical_practice),
     ] {
         let label = kind.table();
         let expected: BTreeMap<_, _> = volume
@@ -2029,7 +2049,7 @@ fn check_chinese_pep_appendices(
             };
             ensure!(
                 !term.trim().is_empty()
-                    && (kind == Word || term.chars().count() == 1)
+                    && (!matches!(kind, Recognition | Writing) || term.chars().count() == 1)
                     && (!row.review_reading || kind == Recognition)
                     && (kind == Recognition)
                         == row.pinyin.as_deref().is_some_and(|v| !v.trim().is_empty())
@@ -3091,6 +3111,28 @@ mod tests {
             )
             .is_err_and(|error| error.to_string().contains("词语表覆盖不全"))
         );
+    }
+
+    #[test]
+    fn primary_chinese_stroke_and_radical_tables_require_every_row() {
+        let graph = Catalog::embedded().unwrap();
+        let book: serde_json::Value =
+            serde_json::from_str(CHINESE_PRIMARY_PEP_GRADE1_UPPER).unwrap();
+        for (table, expected_error) in [
+            ("stroke_practice", "笔画名称表覆盖不全"),
+            ("radical_practice", "常用偏旁名称表覆盖不全"),
+        ] {
+            let mut incomplete = book.clone();
+            incomplete[table].as_array_mut().unwrap().pop().unwrap();
+            assert!(
+                check_chinese_compulsory_pep_textbook(
+                    &graph,
+                    &incomplete.to_string(),
+                    &CHINESE_PRIMARY_GRADE1_UPPER,
+                )
+                .is_err_and(|error| error.to_string().contains(expected_error))
+            );
+        }
     }
 
     #[test]
