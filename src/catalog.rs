@@ -374,7 +374,20 @@ pub fn normalize_answer(text: &str) -> String {
         .collect()
 }
 
+pub(crate) const RETIRED_WH_INFINITIVE_TOPIC: &str =
+    "english.question-word-plus-infinitive-marks-an-open-decision";
+pub(crate) const WH_INFINITIVE_TOPIC: &str =
+    "english.question-word-to-infinitive-fit-the-missing-decision";
+
 impl Catalog {
+    pub(crate) fn canonical_topic_id(id: &str) -> &str {
+        if id == RETIRED_WH_INFINITIVE_TOPIC {
+            WH_INFINITIVE_TOPIC
+        } else {
+            id
+        }
+    }
+
     pub fn embedded() -> Result<Self> {
         let mut content: Content = serde_json::from_str(include_str!("../content/curriculum.json"))
             .context("Jenny curriculum JSON")?;
@@ -1576,7 +1589,8 @@ mod tests {
 
     #[test]
     fn shanghai_grade_eight_upper_appendices_match_pages_and_recordings() {
-        check_shanghai_grade_eight_appendices(
+        check_shanghai_study_appendices(
+            8,
             "八年级上册",
             "dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393",
             &[
@@ -1592,7 +1606,8 @@ mod tests {
 
     #[test]
     fn shanghai_grade_eight_lower_appendices_match_pages_and_recordings() {
-        check_shanghai_grade_eight_appendices(
+        check_shanghai_study_appendices(
+            8,
             "八年级下册",
             "a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975",
             &[
@@ -1606,7 +1621,25 @@ mod tests {
         );
     }
 
-    fn check_shanghai_grade_eight_appendices(
+    #[test]
+    fn shanghai_grade_nine_upper_appendices_match_pages_and_recordings() {
+        check_shanghai_study_appendices(
+            9,
+            "九年级上册",
+            "1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828",
+            &[
+                ("附录注释", 109, &[4, 4, 3, 4, 4, 3, 4, 1]),
+                ("附录语音", 117, &[4, 4, 2, 2]),
+                ("附录词汇整理", 121, &[6, 2, 1, 1]),
+                ("附录学习笔记", 125, &[6]),
+                ("附录语法", 126, &[3, 3, 3, 4, 5, 2]),
+            ],
+            14,
+        );
+    }
+
+    fn check_shanghai_study_appendices(
+        grade: u8,
         volume: &str,
         asset: &str,
         groups: &[(&str, u16, &[usize])],
@@ -1633,7 +1666,7 @@ mod tests {
                     .unwrap();
                 let image = format!("/{asset}/transcode/image/{}.jpg", page + 7);
                 assert!(scope.reference.as_deref().unwrap().ends_with(&image));
-                assert_eq!(scope.grade, Some(8));
+                assert_eq!(scope.grade, Some(grade));
                 assert_eq!(scope.band.as_deref(), Some("初中"));
                 assert_eq!(topic.source, "en-comp-2025");
                 *counts

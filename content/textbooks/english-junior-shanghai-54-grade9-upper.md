@@ -2,7 +2,7 @@
 
 上海教育出版社出版。国家中小学智慧教育平台书目注明按 2022 年版课标修订，于 2026 年 8 月 27 日上架。诊断题对照义务教育英语 2025 年修订课标。教材图号为印刷页码加 7，题干和听力脚本为 Knowhow 独立编写。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1dcc5207-c993-09a4-09a8-079686747f38&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/1dcc5207-c993-09a4-09a8-079686747f38.json) · [出版页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/3.jpg) · [目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/5.jpg)
 
-筛选「英语」「初中」「九年级」「沪教版初中英语（五四学制·新教材）」「九年级上册」再选择栏目。六个单元、文化角、文学角及已核附录共登记 565 个练习入口，关联 89 个知识点、616 道唯一诊断题和 24 段录音。每处均有基础题与迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语九年级上册诊断音频)
+筛选「英语」「初中」「九年级」「沪教版初中英语（五四学制·新教材）」「九年级上册」再选择栏目。六个单元、文化角、文学角及已核附录共登记 640 个练习入口，关联 113 个知识点、766 道唯一诊断题和 38 段录音。每处均有基础题与迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语九年级上册诊断音频)
 
 ## Unit 1 Teenage life
 
@@ -141,10 +141,116 @@
 
 ## 附录
 
+### 第 109–131 页学习附录
+
+新增 27 条注释练习、12 组语音、10 组词汇整理、6 组交际和 20 组语法，每组均有基础题和迁移题。语音练习包括功能词强弱读、派生词重音、词界同化与词典中的读音变体。参与者可用朗读、复述与同伴反馈记录实际表达。
+
+#### 注释
+
+| 练习入口 | 关联知识点 | 印刷原页 |
+| --- | --- | --- |
+| U1 用数词加名词构成住所说明 | 按组成与句法位置区别合成词和词类转换 | [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/116.jpg) |
+| U1 用破折号后的事实核对人物遭遇 | 复述难忘经历时区分发生先后与有依据的原因 | [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/116.jpg) |
+| U1 用 where 从句补充地点内发生的行动 | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/116.jpg) |
+| U1 用后文证据解释人物成长的比喻 | 从情节线索确定明喻双方的共同点 | [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/116.jpg) · [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/117.jpg) |
+| U2 分开 due to 和 because of 后面的两项原因 | 按原因和结果所在位置选择连接手段 | [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/117.jpg) |
+| U2 还原 It is … that 结构中的强调成分 | 用 it is 或 was … that 突出已知事实中的焦点 | [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/117.jpg) |
+| U2 用 once 和 take up 读出开始做某事 | 辨认英语时间从句的起点、界限和触发 | [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/117.jpg) |
+| U2 从修复任务判断 racing against time 的含义 | 把英语固定搭配和习语作为一个完整词条理解 | [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/117.jpg) · [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/118.jpg) |
+| U3 用过去分词短语匹配当事人及请求 | 读懂非谓语 -ing 与 -ed 形式说明的动作和状态 | [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/118.jpg) |
+| U3 用 while 和 without a second thought 核对先后和反应 | 用 while 把同一场景里同时进行的两件事连成一句 | [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/118.jpg) |
+| U3 保留插入来源和 whatever 的适用范围 | 在第一人称英语经历中区分亲见事件与转述信息 | [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/118.jpg) · [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/119.jpg) |
+| U3 用 see … doing 识别眼前正在发生的事 | 在使役、许可与请求后选择带或不带 to 的不定式 | [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/119.jpg) |
+| U3 从 no wonder 和 can't wait 读出原因和期待 | 把英语固定搭配和习语作为一个完整词条理解 | [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/119.jpg) |
+| U4 用前一轮对话判断 I'm all ears 的意思 | 把英语固定搭配和习语作为一个完整词条理解 | [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/119.jpg) |
+| U4 从 roots 的引申义理解习俗的来源 | 用句中位置和搭配核对同形词的词性与义项 | [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/119.jpg) · [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/120.jpg) |
+| U4 用 even if 保留让步中的结果 | 在成长经历中用 although、until 和 so that 表明正确关系 | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/120.jpg) |
+| U4 将 that 表语从句与情态被动的要求对齐 | 用被动语态区分现行流程、试验结果和待执行任务 | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/120.jpg) |
+| U4 用 as long as 找出行动成立的条件 | 用真实条件句表达未来可能性 | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/120.jpg) |
+| U5 从后置过去分词辨认受动作影响的对象 | 读懂非谓语 -ing 与 -ed 形式说明的动作和状态 | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/120.jpg) · [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/121.jpg) |
+| U5 从 make it possible 找出条件改善带来的行动 | 辨认形式宾语 it 后真正受评价的动作 | [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/121.jpg) |
+| U5 用 stand up to 和 because 分开结构和解释 | 按原因和结果所在位置选择连接手段 | [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/121.jpg) |
+| U6 区分共同建议和面向对方的禁止 | 把英语规则改写成能解决问题的具体做法 | [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/121.jpg) |
+| U6 用 one 或 ones 还原前文的可数名词 | 用 one 或 ones 替代已明确的可数名词 | [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/122.jpg) |
+| U6 从副词加过去分词判断操作方式 | 读懂非谓语 -ing 与 -ed 形式说明的动作和状态 | [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/122.jpg) |
+| U6 从宾语推断 pick up 的学会义 | 用句中位置和搭配核对同形词的词性与义项 | [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/122.jpg) |
+| U6 从成长语境理解 blossom 的比喻义 | 用句中位置和搭配核对同形词的词性与义项 | [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/122.jpg) · [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/123.jpg) |
+| U6 按受众和内容解释 spread the word | 把英语固定搭配和习语作为一个完整词条理解 | [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/123.jpg) |
+
+#### 语音
+
+| 练习入口 | 关联知识点 | 印刷原页 |
+| --- | --- | --- |
+| 听 at 在短语内的轻读与句末的完整读音 | 听辨常见介词和情态动词在语流中的强读与弱读 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/124.jpg) |
+| 听到 to 的弱读或强读仍保留原词 | 听辨常见介词和情态动词在语流中的强读与弱读 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/124.jpg) |
+| 听辨 can 位于动词前或简短答句时的读法 | 听辨常见介词和情态动词在语流中的强读与弱读 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/124.jpg) |
+| 根据词内或词界保留不明显释放的塞音 | 模仿相邻塞音之间的自然衔接 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/124.jpg) |
+| 核对常见 -able、-ful、-ing、-ment 派生词的重读 | 借英语词典音标和重音标记核对陌生词的读法 | [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/125.jpg) |
+| 对照派生后缀前后出现的主重音 | 借英语词典音标和重音标记核对陌生词的读法 | [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/125.jpg) |
+| 比较 -eer、-tion 和 -ian 里的词典重音 | 借英语词典音标和重音标记核对陌生词的读法 | [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/125.jpg) |
+| 把词界同化音还原成原来的两个词 | 把英语连贯语流中的同化音还原为相邻词 | [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/125.jpg) |
+| 用同形词重音和句子角色核对名词与动词 | 听英语主要重音并核对同形词用法和复合词边界 | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/126.jpg) |
+| 用英美词典标注核对两类元音变体 | 借英语词典音标和重音标记核对陌生词的读法 | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/126.jpg) · [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/127.jpg) |
+| 用词典标注核对词尾和辅音前的 r | 借英语词典音标和重音标记核对陌生词的读法 | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/127.jpg) |
+| 用词典音标看 -tary 或 -tory 音节变体 | 借英语词典音标和重音标记核对陌生词的读法 | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/127.jpg) |
+
+#### 词汇整理
+
+| 练习入口 | 关联知识点 | 印刷原页 |
+| --- | --- | --- |
+| U1 用 -ive 和行为线索描述特点 | 把词尾线索和句子功能合用来推测词义 | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/128.jpg) |
+| U1 用 -al 核对说明所属方面的形容词 | 把词尾线索和句子功能合用来推测词义 | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/128.jpg) |
+| U2 用职位任务验证 -er 或 -or 职业词 | 把词尾线索和句子功能合用来推测词义 | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/128.jpg) |
+| U2 根据领域和角色辨认 -ist、-ant 人物词 | 把词尾线索和句子功能合用来推测词义 | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/128.jpg) |
+| U2 从 -ian 和场景推断人员身份 | 把词尾线索和句子功能合用来推测词义 | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/128.jpg) |
+| U2 按任务和场合选用合适的角色名称 | 把英语岗位要求与候选人的证据和时间配对 | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/128.jpg) |
+| U3 从对象区分 appreciate、honour 和 show 的具体用法 | 用句中位置和搭配核对同形词的词性与义项 | [第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/129.jpg) |
+| U4 从修饰对象及词性辨认 close、end 和 match | 用句中位置和搭配核对同形词的词性与义项 | [第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/129.jpg) · [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/130.jpg) |
+| U5 在住所词汇网中按空间与构件归类 | 用有类别和层次的图表整理学过的英语表达 | [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/130.jpg) |
+| U6 用同音词前后的语法和词义选拼写 | 根据英语句意与词的位置写对同音词 | [第 124 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/131.jpg) |
+
+#### 学习笔记
+
+| 练习入口 | 关联知识点 | 印刷原页 |
+| --- | --- | --- |
+| U1 提议时间并确认是否方便 | 用英文周表找出满足各方时段限制的安排 | [第 125 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/132.jpg) |
+| U2 区分规则、个人义务与可选择建议 | 区分 have to、mustn't 和 don't have to 表达的规则强度 | [第 125 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/132.jpg) |
+| U3 提出带理由且保留选择的建议 | 听出同伴压力的来源并选择保留个人决定的英语回应 | [第 125 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/132.jpg) |
+| U4 用词标明确认、推测或否定的证据状态 | 在英语未来讨论里区分设定、预测和建议 | [第 125 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/132.jpg) |
+| U5 表达可惜并保留具体原因 | 用日记里的事件解释感受为何变化 | [第 125 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/132.jpg) |
+| U6 区分认同与保留，回应某个具体观点 | 用英语确认团队分工及其生效条件 | [第 125 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/132.jpg) |
+
+#### 语法
+
+| 练习入口 | 关联知识点 | 印刷原页 |
+| --- | --- | --- |
+| U1 用 be 连接状态、身份或处境 | 用动词需要的成分辨认英语简单句的主干 | [第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/133.jpg) |
+| U1 区分 turn、get、grow 的变化和 stay、remain 的保持 | 用动词需要的成分辨认英语简单句的主干 | [第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/133.jpg) |
+| U1 区分感官系动词后的形容词与动作后的副词 | 用动词需要的成分辨认英语简单句的主干 | [第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/133.jpg) |
+| U2 用紧跟先行词的定语从句限定人或事物 | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/134.jpg) |
+| U2 按人或物选 who、which 或 that | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/134.jpg) |
+| U2 辨认关系词作主语或宾语，决定能否省略 | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/134.jpg) |
+| U3 根据所缺信息选疑问词并加 to | 用疑问词加不定式简洁表达待查信息 | [第 128 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/135.jpg) |
+| U3 构成 whether to，区别完整 if 或 why 从句 | 用疑问词加不定式简洁表达待查信息 | [第 128 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/135.jpg) |
+| U3 辨认疑问词加不定式的语法位置和标题用法 | 用疑问词加不定式简洁表达待查信息 | [第 128 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/135.jpg) · [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/136.jpg) |
+| U4 用 am、is、are 加过去分词报告常规流程 | 用被动语态区分现行流程、试验结果和待执行任务 | [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/136.jpg) |
+| U4 用现在时被动否定一种常规做法 | 用被动语态区分现行流程、试验结果和待执行任务 | [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/136.jpg) |
+| U4 用现在时被动问常规安排 | 用被动语态区分现行流程、试验结果和待执行任务 | [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/136.jpg) |
+| U5 用 was 或 were 报告已完成的单次操作 | 用被动结构把接受动作的对象放在句首 | [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/136.jpg) · [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/137.jpg) |
+| U5 用过去时被动询问处置或日期 | 用被动结构把接受动作的对象放在句首 | [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/137.jpg) |
+| U6 用 will be 加过去分词报告待执行安排 | 用一般将来时的被动语态说明尚待执行的安排 | [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/137.jpg) |
+| U6 用 won't be 说明哪些对象不在未来安排内 | 用一般将来时的被动语态说明尚待执行的安排 | [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/137.jpg) |
+| U6 用未来被动询问一项可能的安排 | 用一般将来时的被动语态说明尚待执行的安排 | [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/137.jpg) · [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/138.jpg) |
+| 按说明目的选择主语，让读者先看到受作用对象 | 用被动结构把接受动作的对象放在句首 | [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/137.jpg) · [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/138.jpg) |
+| 用 by 补充必须写清的行动者 | 用被动结构把接受动作的对象放在句首 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/138.jpg) |
+| 按动词是否带宾语判断能否转成被动 | 用被动结构把接受动作的对象放在句首 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/138.jpg) |
+
+### 已有附录入口
+
 | 教材栏目 | 在线任务 | 印刷页 |
 | --- | --- | --- |
 | Pronunciation file · 功能词的完整和轻读形式 | 听辨完成时助动词 have 的弱读和强读 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/124.jpg) |
-| Pronunciation file · 失去爆破的词界 | 模仿相邻塞音之间的自然衔接 | [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/125.jpg) |
+| Pronunciation file · 失去爆破的词界 | 模仿相邻塞音之间的自然衔接 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/124.jpg) |
 | Pronunciation file · 派生词主重音 | 借英语词典音标和重音标记核对陌生词的读法 | [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/125.jpg) |
 | Pronunciation file · 同形词重音和词性 | 听英语主要重音并核对同形词用法和复合词边界 | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/126.jpg) |
 | Pronunciation file · 从地区读音例词查音标 | 借英语词典音标和重音标记核对陌生词的读法 | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/127.jpg) |
@@ -194,4 +300,4 @@
 - 旅行和民俗任务比较不同来源，明确引语、地点和适用范围，再让小组向同伴介绍自己的核对方法。
 - 建筑和校园环保任务可用实际地图、数量和局部观察支持建议，在纸质方案中留下行动、实测与未测条件。
 
-第 147 页起的动词附录仍待逐项诊断。
+第 147 页起的不规则动词附录仍待逐项诊断。

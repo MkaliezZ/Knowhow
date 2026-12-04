@@ -1,6 +1,6 @@
 use crate::catalog::{
-    AnswerKey, Catalog, Figure, Filter, Link, MAX_TYPED_ANSWER_CHARS, Question, normalize_answer,
-    normalize_short_text,
+    AnswerKey, Catalog, Figure, Filter, Link, MAX_TYPED_ANSWER_CHARS, Question,
+    RETIRED_WH_INFINITIVE_TOPIC, WH_INFINITIVE_TOPIC, normalize_answer, normalize_short_text,
 };
 use anyhow::{Context, Result, ensure};
 use serde::{Deserialize, Serialize};
@@ -116,12 +116,54 @@ pub struct Report {
 }
 
 impl Session {
+    pub(crate) fn restore(body: &str) -> serde_json::Result<Self> {
+        let mut session: Self = serde_json::from_str(body)?;
+        if !body.contains(RETIRED_WH_INFINITIVE_TOPIC) {
+            return Ok(session);
+        }
+        // Preserve question IDs and the presented revision while merging old mastery records.
+        let mut seen = BTreeSet::new();
+        let keep_one = |id: &mut String, seen: &mut BTreeSet<String>| {
+            if id == RETIRED_WH_INFINITIVE_TOPIC {
+                WH_INFINITIVE_TOPIC.clone_into(id);
+            }
+            seen.insert(id.clone())
+        };
+        session.focus.retain_mut(|id| keep_one(id, &mut seen));
+        seen.clear();
+        session.remaining.retain_mut(|id| keep_one(id, &mut seen));
+        if let Some(evidence) = session.evidence.remove(RETIRED_WH_INFINITIVE_TOPIC) {
+            let target = session
+                .evidence
+                .entry(WH_INFINITIVE_TOPIC.to_owned())
+                .or_default();
+            target.correct += evidence.correct;
+            target.wrong += evidence.wrong;
+            target.transfer |= evidence.transfer;
+        }
+        if let Some(questions) = session
+            .chapter_questions
+            .remove(RETIRED_WH_INFINITIVE_TOPIC)
+        {
+            session
+                .chapter_questions
+                .entry(WH_INFINITIVE_TOPIC.to_owned())
+                .or_default()
+                .extend(questions);
+        }
+        Ok(session)
+    }
+
     pub fn start(
         graph: &Catalog,
         focus: Vec<String>,
         budget: usize,
         question_seed: Option<u64>,
     ) -> Result<Self> {
+        let focus = focus
+            .into_iter()
+            .map(|id| Catalog::canonical_topic_id(&id).to_owned())
+            .collect();
         Self::start_with_questions(graph, focus, budget, question_seed, BTreeMap::new())
     }
 
@@ -413,6 +455,35 @@ fn grade(question: &Question, answer: &str) -> Result<bool> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn restores_the_merged_infinitive_topic_without_losing_question_state() {
+        let old = RETIRED_WH_INFINITIVE_TOPIC;
+        let canonical = WH_INFINITIVE_TOPIC;
+        let body = serde_json::json!({
+            "focus": [old, canonical],
+            "remaining": [old, canonical],
+            "evidence": {
+                (old): { "correct": 1, "wrong": 0, "transfer": true },
+                (canonical): { "correct": 1, "wrong": 0, "transfer": false }
+            },
+            "answers": {},
+            "budget": 2,
+            "chapter_questions": { (old): ["question-basic", "question-transfer"] },
+            "presented_question": "question-transfer",
+            "presented_revision": 1
+        });
+        let session = Session::restore(&body.to_string()).unwrap();
+        assert_eq!(session.focus, [canonical]);
+        assert!(session.remaining.iter().eq([canonical]));
+        assert_eq!(session.mastery(canonical), Mastery::Demonstrated);
+        assert_eq!(session.chapter_questions[canonical].len(), 2);
+        assert_eq!(
+            session.presented_question.as_deref(),
+            Some("question-transfer")
+        );
+        assert_eq!(session.presented_revision, 1);
+    }
 
     #[test]
     fn short_text_accepts_spelling_variants_without_exposing_the_answer_key() {

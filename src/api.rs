@@ -247,10 +247,11 @@ async fn topics(
 }
 
 async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
-    let topic = app.graph.topics.get(&id).ok_or_else(ApiError::missing)?;
+    let id = Catalog::canonical_topic_id(&id);
+    let topic = app.graph.topics.get(id).ok_or_else(ApiError::missing)?;
     let samples: Vec<_> = app
         .graph
-        .questions_for(&id)
+        .questions_for(id)
         .iter()
         .map(|q| &app.graph.questions[q])
         .filter(|q| q.preview)
@@ -284,11 +285,12 @@ async fn neighborhood(
     Path(id): Path<String>,
     Query(depth): Query<Depth>,
 ) -> Api {
-    if !app.graph.topics.contains_key(&id) {
+    let id = Catalog::canonical_topic_id(&id);
+    if !app.graph.topics.contains_key(id) {
         return Err(ApiError::missing());
     }
     let (nodes, links) = app.graph.neighborhood(
-        &id,
+        id,
         parse_depth(depth.before.as_deref(), 2)?,
         parse_depth(depth.after.as_deref(), 1)?,
     );
@@ -363,7 +365,7 @@ async fn learner(State(app): State<App>, Path(id): Path<Uuid>) -> Api {
     let mut diagnoses = Vec::new();
     for row in rows {
         let (id, body, updated_at) = row.map_err(ApiError::unavailable)?;
-        let session: Session = serde_json::from_str(&body).map_err(ApiError::unavailable)?;
+        let session = Session::restore(&body).map_err(ApiError::unavailable)?;
         let report = session.report(&app.graph);
         let first_topic = report
             .focus
@@ -427,7 +429,7 @@ fn load(db: &Connection, learner: &str, id: &str) -> Api<Session> {
         .optional()
         .map_err(ApiError::unavailable)?
         .ok_or_else(ApiError::missing)?;
-    serde_json::from_str(&body).map_err(ApiError::unavailable)
+    Session::restore(&body).map_err(ApiError::unavailable)
 }
 
 async fn resume(State(app): State<App>, Path((learner, id)): Path<(Uuid, Uuid)>) -> Api {

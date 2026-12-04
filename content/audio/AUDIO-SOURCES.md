@@ -1503,6 +1503,27 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g9-upper-pollution-hear-basic.wav` | This week's school bulletin describes air quality near the east gate. Please come to the community meeting on Thursday to see the traffic observations and ask questions. |
 | `english-shanghai54-g9-upper-pollution-hear-transfer.wav` | Last year's city map is on the website. It gives background only. Your school team should note traffic noise at the west gate after three this afternoon and submit the record. |
 
+### 九年级上册语音附录
+
+14 段录音用 Knowhow 独立编写的脚本和 Piper 1.9.0、Cori medium 英式音色合成，输出为单声道、22,050 Hz、16 位 PCM WAV。强弱读、同化和同形词练习按设计显式指定了音素和重读位置，并核对录音的顺序。Cori 音色基于 Cori Samuel 的 LibriVox 录音及 Bakhturina、Lavrukhin、Ginsburg 和 Zhang 的 NVIDIA Hi-Fi TTS 数据集。 [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/cf910fb/en/en_GB/cori/medium/MODEL_CARD) · [数据集与署名](https://www.openslr.org/109/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+| 文件 | 配音文本 |
+| --- | --- |
+| `english-shanghai54-g9-upper-appendix-sound-s-at-basic.wav` | Meet me at nine. ／ Which desk are you at? |
+| `english-shanghai54-g9-upper-appendix-sound-s-at-transfer.wav` | What are you looking at? ／ Look at this mark. |
+| `english-shanghai54-g9-upper-appendix-sound-s-to-basic.wav` | I asked her to wait. ／ I didn't want to. |
+| `english-shanghai54-g9-upper-appendix-sound-s-to-transfer.wav` | We came to help. ／ They told us to. |
+| `english-shanghai54-g9-upper-appendix-sound-s-can-basic.wav` | You can close the case. ／ Yes, we can. |
+| `english-shanghai54-g9-upper-appendix-sound-s-can-transfer.wav` | I know we can. ／ We can check the case. |
+| `english-shanghai54-g9-upper-appendix-sound-s-fixed-basic.wav` | help ／ helpful |
+| `english-shanghai54-g9-upper-appendix-sound-s-fixed-transfer.wav` | draw ／ drawing ／ agree ／ agreement |
+| `english-shanghai54-g9-upper-appendix-sound-s-shifts-basic.wav` | employ ／ employee |
+| `english-shanghai54-g9-upper-appendix-sound-s-shifts-transfer.wav` | atom ／ atomic |
+| `english-shanghai54-g9-upper-appendix-sound-s-assimilation-basic.wav` | Did you see Kai? |
+| `english-shanghai54-g9-upper-appendix-sound-s-assimilation-transfer.wav` | Won't you wait a moment? |
+| `english-shanghai54-g9-upper-appendix-sound-s-pairs-basic.wav` | a record ／ record a message |
+| `english-shanghai54-g9-upper-appendix-sound-s-pairs-transfer.wav` | a present ／ present the results |
+
 ## 沪教版五四学制英语八年级上册诊断音频
 
 以下 12 段为 Knowhow 独立编写的新录音，用 Piper 1.9.0 与公有领域 LJSpeech medium 音色合成。输出为单声道、22,050 Hz、16 位 PCM WAV。语音训练复用现有的词重音、连读、不完全爆破和句重音范读。 [音色来源](https://brycebeattie.com/files/tts/)
