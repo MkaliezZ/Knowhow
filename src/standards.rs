@@ -1399,7 +1399,20 @@ const CHINESE_PRIMARY_GRADE4_LOWER_2019: ChineseCompulsoryPepVolume = ChineseCom
     image_offset: 5,
     grade: 4,
     topic_grades: [3, 4],
-    practice_tables: &[],
+    practice_tables: &[
+        (
+            ChinesePrimaryPracticeKind::Word,
+            &[(142, 83, 0), (143, 87, 0), (144, 43, 0)],
+        ),
+        (
+            ChinesePrimaryPracticeKind::Recognition,
+            &[(137, 83, 5), (138, 115, 11), (139, 71, 3)],
+        ),
+        (
+            ChinesePrimaryPracticeKind::Writing,
+            &[(140, 177, 0), (141, 73, 0)],
+        ),
+    ],
     units: &[
         ("第一单元", (1, 14), 13, "课文", 4),
         ("第二单元", (15, 34), 12, "课文", 4),

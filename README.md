@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 9,511 个知识点和 63,522 道诊断题。15,835 条关系中有 3,449 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 9,511 个知识点和 64,720 道诊断题。15,835 条关系中有 3,449 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教语文 2025 年修订课标按六三学制逐条核对了一至九年级的 73 条编号学段要求及 4 段文化内容实施说明。每条配基础题、迁移题和课堂观察方法。识字积累、书法临摹、整本书阅读等表现由课堂和学习档案记录。[语文学段实作](content/practice/chinese-stages.md#一至九年级课标逐条对照)
 
@@ -24,7 +24,7 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 
 统编小学语文四年级上册（2024 年审定）核对 2026 年 9 月在架版本印刷第 1–129 页。27 篇课文、8 次习作、4 次口语交际和神话整本书阅读等共 109 个入口，关联第二学段 32 项课标要求、66 个知识点和 200 道去重诊断题。[四年级上册逐项对照](content/textbooks/chinese-primary-pep-grade4-upper.md)
 
-统编小学语文四年级下册按国家平台在架的 2019 年审定教材核对印刷第 1–144 页，并按 2025 年修订课标登记。96 个入口覆盖 28 篇编号课文、七个语文园地、七次习作、四次口语交际、诗歌活动、科普整本书阅读及三张附表的查表实践。关联第二学段 36 项课标要求、38 个知识点和 192 道独立编写的诊断题。逐字逐词的附表练习待补。[四年级下册在架版对照](content/textbooks/chinese-primary-pep-grade4-lower-2019.md)
+统编小学语文四年级下册按国家平台在架的 2019 年审定教材核对印刷第 1–144 页，并按 2025 年修订课标登记。96 个入口覆盖 28 篇编号课文、七个语文园地、七次习作、四次口语交际、诗歌活动、科普整本书阅读及三张附表的查表实践。关联第二学段 36 项课标要求、38 个知识点和 192 道独立编写的诊断题。附表另有 732 个逐字逐词入口，覆盖 250 个新认读字、19 个多音复习项、250 个练写字和 213 个词语。1,464 道去重题中，1,198 道为独立编写，266 道复用已有题证。[四年级下册在架版对照](content/textbooks/chinese-primary-pep-grade4-lower-2019.md)
 
 统编小学语文五年级上册（2024 年审定）按 2026 年 11 月国家平台目录及印刷第 1–122 页书影核对。全册 98 个入口覆盖 25 篇课文、8 次习作、3 次口语交际、2 篇习作例文、整本书阅读和三张附表，关联第三学段 37 项课标要求、40 个知识点和 196 道独立编写的诊断题。附表的 200 个新认读字、9 个多音复习项、220 个练写字和 213 个词语均可逐项诊断，共 642 个专项入口。[五年级上册逐项对照](content/textbooks/chinese-primary-pep-grade5-upper.md)
 
@@ -154,7 +154,7 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 已核对的统编小学语文十册通过 `GET /api/practice/chinese-primary-pep-{册别}` 提供教材入口、原页和相应学段的课标关联。册别为 `grade1-upper`、`grade1-lower`、`grade2-upper`、`grade2-lower`、`grade3-upper`、`grade3-lower`、`grade4-upper`、`grade4-lower-2019`、`grade5-upper` 或 `grade6-upper`。按入口诊断时设置对应 `grade`，将返回的 `edition`、`volume` 和 `lessons[].section` 填入 `scope` 中对应的 `edition`、`volume` 和 `unit`。
 
-三年级上、下册、四年级上册和五年级上册的接口另返回 `recognition_practice`、`writing_practice` 和 `word_practice`。六年级上册的两张附表使用 `writing_practice` 和 `word_practice`。逐字逐词选练用该项的 `section` 填入 `scope.unit`，沿用对应的册次、教材版本与年级筛选。两题预算依次给出基础题和迁移题，写字迁移题的 `next.type` 为 `text`。教材接口的 `writing_observation` 提供手写观察方法。
+三年级上、下册、四年级上册及在架下册、五年级上册的接口另返回 `recognition_practice`、`writing_practice` 和 `word_practice`。六年级上册的两张附表使用 `writing_practice` 和 `word_practice`。逐字逐词选练用该项的 `section` 填入 `scope.unit`，沿用对应的册次、教材版本与年级筛选。两题预算依次给出基础题和迁移题，写字迁移题的 `next.type` 为 `text`。教材接口的 `writing_observation` 提供手写观察方法。
 
 统编初中语文七、八年级上、下册及九年级上册通过 `GET /api/practice/chinese-junior-pep-{册别}` 提供原页、第四学段课标关联和课堂观察项。册别为 `grade7-upper`、`grade7-lower`、`grade8-upper`、`grade8-lower` 或 `grade9-upper`。按入口诊断使用对应年级、学段初中，以及返回的 `edition`、`volume` 和 `lessons[].section`。
 
