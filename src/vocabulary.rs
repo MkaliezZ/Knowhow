@@ -1,4 +1,4 @@
-use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
+use crate::catalog::{AnswerKey, Catalog, Edition, PEP_FIVE_LOWER_PDF, Topic};
 use anyhow::{Context, Result, ensure};
 use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet};
@@ -1235,7 +1235,7 @@ const PEP_LOWER_GRADE_5_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     edition: PEP_PRIMARY_EDITION,
     grade: 5,
     volume: "五年级下册",
-    asset: "https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf",
+    asset: PEP_FIVE_LOWER_PDF,
     page_offset: 6,
     word_pages: 81..=84,
     proper_pages: None,

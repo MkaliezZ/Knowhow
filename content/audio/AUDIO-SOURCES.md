@@ -2081,3 +2081,18 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g7-lower-appendix-sound-silent-mn-transfer.wav` | autumnal、autumn |
 | `english-shanghai54-g7-lower-appendix-sound-silent-sc-basic.wav` | scar、scent |
 | `english-shanghai54-g7-lower-appendix-sound-silent-sc-transfer.wav` | scissors、scout |
+
+## 人教版 PEP 五年级下册附录诊断录音
+
+以下录音使用 Knowhow 独立编写的脚本，以 Piper 1.8.0 与本页所列公有领域 LJSpeech 声线离线合成。文件为单声道、22,050 Hz、16 位 PCM WAV。斜线标明额外停顿。歌曲题的录音是用于迁移练习的生活对话或叙述。 [五年级下册教材定位](../textbooks/english-primary-pep-grade5-lower.md) · [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 录音文件 | 台词 |
+| --- | --- |
+| [english-pep5-lower-appendix-song-rules-transfer.wav](english-pep5-lower-appendix-song-rules-transfer.wav) | Please put your bags under your chairs. Keep the aisle clear so everyone can get through safely. |
+| [english-pep5-lower-appendix-song-community-jobs-transfer.wav](english-pep5-lower-appendix-song-community-jobs-transfer.wav) | Mina works at the help desk. She helps people get back the things they lose. Sam fixes bikes at the south gate. |
+| [english-pep5-lower-appendix-song-four-seasons-transfer.wav](english-pep5-lower-appendix-song-four-seasons-transfer.wav) | On our spring visit, we looked at new flowers after a shower. On our autumn visit, the wind was cooler and we picked apples. |
+| [english-pep5-lower-appendix-song-famous-features-transfer.wav](english-pep5-lower-appendix-song-famous-features-transfer.wav) | Visitors come to Willow Town to see its old stone bridge. Brook Town is known for its gardens, and there are flowers near the river. |
+| [english-pep5-lower-appendix-song-school-and-holiday-travel-transfer.wav](english-pep5-lower-appendix-song-school-and-holiday-travel-transfer.wav) | Take the underground to Elm Street station. From there, walk past the shops to the playing field. |
+| [english-pep5-lower-appendix-song-proposals-and-agreement-transfer.wav](english-pep5-lower-appendix-song-proposals-and-agreement-transfer.wav) | Shall we take the boat in the morning? / No, let's not take the boat. What about meeting at the park gate at two? / Good idea. Let's all meet there at two. |
+| [english-pep5-lower-appendix-story-phrasing-basic.wav](english-pep5-lower-appendix-story-phrasing-basic.wav) | After breakfast, / Ivor waited by the bus stop with a letter for Sal. |
+| [english-pep5-lower-appendix-story-speaker-cues-basic.wav](english-pep5-lower-appendix-story-speaker-cues-basic.wav) | Lila called for Ben. / I'm here! / Ben was behind the tall display board. |

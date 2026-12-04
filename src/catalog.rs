@@ -6,6 +6,8 @@ use unicode_normalization::UnicodeNormalization;
 pub const TARGET_TOPICS: usize = 4232;
 pub const BENCHMARK_QUESTIONS: usize = 17092;
 pub const MAX_TYPED_ANSWER_CHARS: usize = 150;
+pub(crate) const PEP_FIVE_LOWER_PDF: &str =
+    "https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf";
 pub const BENCHMARK_SUBJECTS: [&str; 11] = [
     "数学",
     "语文",
@@ -386,6 +388,163 @@ impl Catalog {
         } else {
             id
         }
+    }
+
+    pub(crate) fn check_pep_five_lower_appendices(&self) -> Result<()> {
+        #[derive(Deserialize)]
+        struct Expression {
+            unit: u8,
+            pages: Vec<u8>,
+            rows: Vec<u8>,
+            chapter: String,
+        }
+
+        #[derive(Deserialize)]
+        struct Song {
+            unit: u8,
+            pages: Vec<u8>,
+            chapter: String,
+        }
+
+        #[derive(Deserialize)]
+        struct Pronunciation {
+            page: u8,
+            chapter: String,
+        }
+
+        #[derive(Deserialize)]
+        struct Index {
+            pages: BTreeMap<u8, String>,
+            expressions: Vec<Expression>,
+            songs: Vec<Song>,
+            pronunciation: Vec<Pronunciation>,
+        }
+
+        let index: Index = serde_json::from_str(include_str!(
+            "../content/textbooks/english-primary-pep-grade5-lower-appendices.json"
+        ))
+        .context("人教 PEP 五下附录索引")?;
+        ensure!(
+            index.pages.keys().copied().eq([78, 79, 80, 89, 90, 91, 92])
+                && index
+                    .pages
+                    .iter()
+                    .all(|(page, url)| *url == format!("{PEP_FIVE_LOWER_PDF}#page={}", page + 6)),
+            "人教 PEP 五下附录印刷页与 PDF 页码不符"
+        );
+
+        let mut entries = BTreeMap::new();
+        let mut rows = BTreeSet::new();
+        for item in &index.expressions {
+            let pages: BTreeSet<_> = item
+                .rows
+                .iter()
+                .map(|&row| {
+                    if item.unit <= 2 || (item.unit == 3 && row < 6) {
+                        89
+                    } else {
+                        90
+                    }
+                })
+                .collect();
+            ensure!(
+                !pages.is_empty()
+                    && item.rows.iter().all(|&row| rows.insert((item.unit, row)))
+                    && pages.into_iter().eq(item.pages.iter().copied()),
+                "人教 PEP 五下常用表达的条目或原页不符 {}",
+                item.chapter
+            );
+            ensure!(
+                entries
+                    .insert(item.chapter.as_str(), ("附录常用表达", item.pages[0]))
+                    .is_none(),
+                "人教 PEP 五下常用表达入口重复 {}",
+                item.chapter
+            );
+        }
+        ensure!(
+            index.expressions.len() == 21
+                && rows.iter().copied().eq((1..=6)
+                    .zip([7, 8, 6, 6, 8, 9])
+                    .flat_map(|(unit, len)| (1..=len).map(move |row| (unit, row)))),
+            "人教 PEP 五下常用表达未覆盖 44 个条目"
+        );
+        ensure!(
+            index.songs.len() == 6
+                && index
+                    .pronunciation
+                    .iter()
+                    .map(|item| item.page)
+                    .eq([91, 91, 91, 91, 92, 92, 92]),
+            "人教 PEP 五下歌曲或语音小节数不符"
+        );
+        for (i, (song, pages)) in index
+            .songs
+            .iter()
+            .zip([&[78][..], &[78], &[78, 79], &[79], &[79], &[79, 80]])
+            .enumerate()
+        {
+            ensure!(
+                usize::from(song.unit) == i + 1
+                    && song.pages == pages
+                    && entries
+                        .insert(song.chapter.as_str(), ("附录歌曲", pages[0]))
+                        .is_none(),
+                "人教 PEP 五下歌曲的单元、原页或入口不符 {}",
+                song.chapter
+            );
+        }
+        for item in &index.pronunciation {
+            ensure!(
+                entries
+                    .insert(item.chapter.as_str(), ("附录语音", item.page))
+                    .is_none(),
+                "人教 PEP 五下语音入口重复 {}",
+                item.chapter
+            );
+        }
+        for topic in self.topics.values() {
+            for scope in &topic.editions {
+                if scope.name != "人教版 PEP（三年级起点·新教材）"
+                    || scope.volume != "五年级下册"
+                    || !matches!(
+                        scope.unit.as_deref(),
+                        Some("附录常用表达" | "附录歌曲" | "附录语音")
+                    )
+                {
+                    continue;
+                }
+                let chapter = scope
+                    .chapter
+                    .as_deref()
+                    .context("人教 PEP 五下缺少附录栏目名称")?;
+                let (group, page) = entries
+                    .remove(chapter)
+                    .with_context(|| format!("人教 PEP 五下附录无此栏目或栏目重复 {chapter}"))?;
+                let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
+                    anyhow::bail!("人教 PEP 五下附录需要基础题与迁移题 {chapter}");
+                };
+                ensure!(
+                    scope.grade == Some(5)
+                        && scope.band.as_deref() == Some("小学")
+                        && scope.unit.as_deref() == Some(group)
+                        && scope.reference.as_ref() == index.pages.get(&page)
+                        && topic.source == "en-comp-2025"
+                        && self
+                            .questions
+                            .get(basic)
+                            .is_some_and(|q| q.topic == topic.id && !q.transfer)
+                        && self.questions.get(transfer).is_some_and(|q| {
+                            q.topic == topic.id
+                                && q.transfer
+                                && (group != "附录歌曲" || q.audio.is_some())
+                        }),
+                    "人教 PEP 五下附录年级、原页或题组不符 {chapter}"
+                );
+            }
+        }
+        ensure!(entries.is_empty(), "人教 PEP 五下附录缺少栏目 {entries:?}");
+        Ok(())
     }
 
     pub fn embedded() -> Result<Self> {
@@ -1404,6 +1563,30 @@ mod tests {
                 "附录 · Grammar file · 核对 SV、SVC 和 SVO",
             ],
         );
+    }
+
+    #[test]
+    fn pep_grade_five_lower_checks_the_start_of_a_cross_page_exchange() {
+        let mut graph = Catalog::embedded().unwrap();
+        graph.check_pep_five_lower_appendices().unwrap();
+        let topic = graph
+            .topics
+            .get_mut("english.read-an-english-calendar-with-solar-terms-and-festival-dates")
+            .unwrap();
+        let scope = topic
+            .editions
+            .iter_mut()
+            .find(|scope| {
+                scope.volume == "五年级下册"
+                    && scope.chapter.as_deref()
+                        == Some("常用表达 · Unit 3 · 问节气时间并核对当年日历")
+            })
+            .unwrap();
+        scope.reference = scope
+            .reference
+            .as_ref()
+            .map(|url| url.replace("#page=95", "#page=96"));
+        assert!(graph.check_pep_five_lower_appendices().is_err());
     }
 
     #[test]
