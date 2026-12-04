@@ -255,6 +255,7 @@ pub struct Audit {
     pub fltrp_54_upper_grade_8_verbs: AppendixLevel,
     pub fltrp_54_grade_9: IndexedLexicon,
     pub shanghai_54_upper_grade_8_reference: AppendixLevel,
+    pub shanghai_54_upper_grade_8_words: IndexedLexicon,
     pub shanghai_54_lower_grade_8_reference: AppendixLevel,
     pub shanghai_54_lower_grade_8_words: IndexedLexicon,
     pub shanghai_54_upper_grade_9_reference: AppendixLevel,
@@ -376,6 +377,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &SHANGHAI_GRADE_8_UPPER_REFERENCE,
+        )?,
+        shanghai_54_upper_grade_8_words: audit_indexed_lexicon(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_8_UPPER_WORDS,
         )?,
         shanghai_54_lower_grade_8_reference: audit_shanghai_reference_appendix(
             graph,
@@ -1160,6 +1166,24 @@ const FLTRP_54_GRADE_9: IndexedAppendixBook = IndexedAppendixBook {
     ],
     vocabulary_json: include_str!(
         "../content/textbooks/english-junior-fltrp-54-grade9-vocabulary.json"
+    ),
+};
+
+const SHANGHAI_GRADE_8_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "沪教版五四学制八上",
+    edition: SHANGHAI_FIVE_FOUR_EDITION,
+    grade: 8,
+    volume: "八年级上册",
+    asset: SHANGHAI_GRADE_8_UPPER_ASSET,
+    page_offset: 7,
+    word_pages: 134..=139,
+    proper_pages: None,
+    alphabetical_pages: 140..=145,
+    alphabetical_only: &[],
+    word_count: 260,
+    printed_entries: &[48, 51, 50, 47, 47, 17, 48, 46, 46, 46, 54, 20],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-shanghai-54-grade8-upper-vocabulary.json"
     ),
 };
 
@@ -2324,6 +2348,32 @@ mod tests {
             .is_err_and(|error| error
                 .to_string()
                 .contains("年级、课标、原页不符 linking of sounds"))
+        );
+    }
+
+    #[test]
+    fn shanghai_grade_eight_upper_alphabetical_entry_requires_basic_before_transfer() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let book = &super::SHANGHAI_GRADE_8_UPPER_WORDS;
+        let appendix = &report.shanghai_54_upper_grade_8_words;
+        assert_eq!(appendix.words.with_pair, 260);
+        assert_eq!(appendix.alphabetical_references, 260);
+
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("字母表 · belong to sb")
+            })
+            .unwrap();
+        scope.diagnostic_questions.swap(0, 1);
+        assert!(
+            audit_indexed_lexicon(&graph, &report.terms, book)
+                .is_err_and(|error| error.to_string().contains("belong to 的专项题型不符"))
         );
     }
 
