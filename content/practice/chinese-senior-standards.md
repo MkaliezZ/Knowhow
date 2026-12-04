@@ -61,4 +61,4 @@
 
 Jenny 可从 `GET /api/practice/chinese-senior-references` 取得普通条目的 `exercise.section`，或「古代文论选段」每项的 `selections[].exercise.section`，作为诊断范围的 `unit`。
 
-附录 1 已完成逐篇诊断。统编高中语文必修上册已逐项核对，119 个教材入口链接到相关学习内容及课堂观察记录。必修下册和选择性必修上、中、下册待逐册核对。[必修上册教材对照](../textbooks/chinese-senior-pep-required-upper.md)
+附录 1 已完成逐篇诊断。统编高中语文必修上、下册已逐项核对，共有 232 个教材入口，均链接到相关学习内容及课堂观察记录。选择性必修上、中、下册待逐册核对。[必修上册教材对照](../textbooks/chinese-senior-pep-required-upper.md) · [必修下册教材对照](../textbooks/chinese-senior-pep-required-lower.md)

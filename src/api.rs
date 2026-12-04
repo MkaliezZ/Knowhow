@@ -127,6 +127,15 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             }),
         )
         .route(
+            "/api/practice/chinese-senior-pep-required-lower",
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "application/json; charset=utf-8")],
+                    crate::standards::CHINESE_SENIOR_PEP_REQUIRED_LOWER,
+                )
+            }),
+        )
+        .route(
             "/practice/english-prep-listen-story-cards.svg",
             get(|| async {
                 (
