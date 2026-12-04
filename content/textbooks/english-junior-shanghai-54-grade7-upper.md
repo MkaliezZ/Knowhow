@@ -3,7 +3,7 @@
 上海教育出版社出版，国家中小学智慧教育平台于 2026 年 8 月 26 日上架本册。纸本按照 2022 年版课标修订，题证对照 2025 年修订版义教英语课标。
 教材图号为印刷页加 9。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9dafb61c-5293-2faf-f0a1-59e20b43eaed&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/3.jpg) · [目录起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/7.jpg)
 
-筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级上册」后可选择练习。已登记 201 个入口，关联 70 个知识点、362 道唯一诊断题及 36 段录音。每个入口都有一道基础题和一道迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级上册诊断音频)
+筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级上册」后可选择练习。已登记 711 个入口，关联 113 个知识点、872 道唯一诊断题及 36 段录音。每个入口都有一道基础题和一道迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级上册诊断音频)
 
 ## Starter
 
@@ -152,6 +152,20 @@
 | 语法表 · 比较级与最高级 | [第 137 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/146.jpg) |
 | 语法表 · as … as 的比较指标 | [第 140 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/149.jpg) |
 
+### 单元词表与 A–Z
+
+第 141–150 页有 255 个不同词项，各自从单元词表与 A–Z 进入同一组基础题和迁移题。英美拼写如 kilometre 和 kilometer 对应一个印刷词项，actor/actress 按同一条登记。复用题按本册义项核对，例如 coach 表示教练、bank 表示河岸。 [逐词原页索引](english-junior-shanghai-54-grade7-upper-vocabulary.json)
+
+| 单元词表原页 | 词项 | A–Z 原页 | 词项 |
+| --- | ---: | --- | ---: |
+| [第 141 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/150.jpg) | 57 | [第 146 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/155.jpg) | 53 |
+| [第 142 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/151.jpg) | 64 | [第 147 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/156.jpg) | 58 |
+| [第 143 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/152.jpg) | 63 | [第 148 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/157.jpg) | 53 |
+| [第 144 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/153.jpg) | 61 | [第 149 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/158.jpg) | 60 |
+| [第 145 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/154.jpg) | 10 | [第 150 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/159.jpg) | 31 |
+
+新增 116 组原创基础题与迁移题，复用 139 组已核题。
+
 ### 专名、术语、数词和日期参考
 
 第 151–156 页逐项登记。可在「附录专名」「附录术语」「附录数词」和「附录日历」下练习。支持浏览各个入口的原始页图，逐项诊断含基础和迁移两道题。 [原页索引](english-junior-shanghai-54-grade7-upper-reference.json)
@@ -173,4 +187,4 @@
 - 设备模型的介绍应按实际观察区分触发条件、可见或可听的提示，以及需要人完成的动作。
 - 影评、景观介绍和短片项目用场景、地图、实测和小组记录说明主张。
 
-印刷第 141–150 页的单元词表与 A–Z 及其他未登记的附录项目仍待逐项核验。
+其余未登记的附录项目仍待逐项核验。
