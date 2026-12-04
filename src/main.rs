@@ -103,6 +103,11 @@ async fn main() -> Result<()> {
                 );
             }
             let verbs = &vocabulary.pep_upper_grade_6_verbs;
+            let words = &vocabulary.pep_upper_grade_6_words;
+            println!(
+                "人教版 PEP 六上附录：词汇和专名 {}/{} 项，A–Z 原页 {} 项",
+                words.words.with_pair, words.words.expected, words.alphabetical_references,
+            );
             println!(
                 "人教版 PEP 六上附录：第 92 页不规则动词 {}/{} 项有基础与迁移题",
                 verbs.with_pair, verbs.expected,

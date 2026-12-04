@@ -11,6 +11,8 @@ pub(crate) const SENIOR_REQUIRED_VOCABULARY: &str = "附录2 · 必修词汇";
 pub(crate) const SENIOR_SELECTIVE_VOCABULARY: &str = "附录2 · 选择性必修词汇";
 pub(crate) const SENIOR_COUNTRY_NAMES: &str = "附录2 · 国家名称参考";
 const COMPULSORY_EDITION: &str = "义务教育英语课程标准（2025年修订）";
+const PEP_PRIMARY_EDITION: &str = "人教版 PEP（三年级起点·新教材）";
+const PEP_GRADE_6_UPPER_ASSET: &str = "9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155";
 const PEP_GRADE_9_EDITION: &str = "人教版初中英语（新教材）";
 const PEP_GRADE_9_LOWER: &str = "九年级下册";
 const PEP_GRADE_9_LOWER_READER: &str = "https://www.sohu.com/a/1090222739_122740674";
@@ -354,6 +356,7 @@ pub struct Audit {
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
+    pub pep_upper_grade_6_words: IndexedLexicon,
     pub pep_lower_grade_9_verbs: AppendixLevel,
     pub fltrp_54_upper_grade_6: IndexedLexicon,
     pub fltrp_54_lower_grade_6: IndexedLexicon,
@@ -481,6 +484,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &PEP_UPPER_GRADE_6_PAST_VERBS,
             include_str!("../content/textbooks/english-primary-pep-grade6-upper-verbs.json"),
         )?,
+        pep_upper_grade_6_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_6_WORDS)?,
         pep_lower_grade_9_verbs: audit_verb_inventory(
             graph,
             &terms,
@@ -1224,6 +1228,24 @@ struct IndexedAppendixBook {
     vocabulary_json: &'static str,
 }
 
+const PEP_UPPER_GRADE_6_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "人教版 PEP 六上",
+    edition: PEP_PRIMARY_EDITION,
+    grade: 6,
+    volume: "六年级上册",
+    asset: PEP_GRADE_6_UPPER_ASSET,
+    page_offset: 5,
+    word_pages: 81..=84,
+    proper_pages: None,
+    alphabetical_pages: 85..=88,
+    alphabetical_only: &[],
+    word_count: 143,
+    printed_entries: &[32, 47, 52, 13, 37, 34, 44, 28],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-primary-pep-grade6-upper-vocabulary.json"
+    ),
+};
+
 const FLTRP_UPPER_GRADE_8: IndexedAppendixBook = IndexedAppendixBook {
     label: "外研版八上",
     edition: FLTRP_JUNIOR_EDITION,
@@ -1784,6 +1806,11 @@ fn audit_indexed_lexicon(
     let mut primary = BTreeMap::new();
     let mut alphabetical = BTreeMap::new();
     let mut by_printed_page = BTreeMap::new();
+    let band = if book.edition == PEP_PRIMARY_EDITION {
+        "小学"
+    } else {
+        "初中"
+    };
     for topic in graph.topics.values() {
         for scope in &topic.editions {
             let unit = scope.unit.as_deref();
@@ -1825,7 +1852,7 @@ fn audit_indexed_lexicon(
                     && scope
                         .band
                         .as_deref()
-                        .map_or(book.grade >= 7, |band| band == "初中")
+                        .map_or(book.grade >= 7, |scope_band| scope_band == band)
                     && scope.reference.as_ref() == inventory.pages.get(&page)
                     && topic.source == "en-comp-2025"
                     && (unit == Some(FLTRP_PROPER_NOUNS)) == book.is_proper_page(page),
@@ -1911,12 +1938,12 @@ impl VerbPageSource {
 
 const PEP_UPPER_GRADE_6_PAST_VERBS: VerbAppendixBook = VerbAppendixBook {
     label: "人教版 PEP 六上",
-    edition: "人教版 PEP（三年级起点·新教材）",
+    edition: PEP_PRIMARY_EDITION,
     grade: 6,
     band: "小学",
     volume: "六年级上册",
     pages: VerbPageSource::EducationPlatform {
-        asset: "9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155",
+        asset: PEP_GRADE_6_UPPER_ASSET,
         offset: 5,
     },
     printed_entries: &[(92, 47)],
@@ -2700,6 +2727,43 @@ mod tests {
                 .to_string()
                 .contains("动词 write 的年级、课标、原页或两类题组不符"))
         );
+    }
+
+    #[test]
+    fn pep_six_upper_word_index_keeps_both_printed_uses_of_run() {
+        let graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        assert_eq!(report.pep_upper_grade_6_words.words.with_pair, 143);
+        assert_eq!(report.pep_upper_grade_6_words.alphabetical_references, 143);
+
+        let mut locations = BTreeMap::new();
+        for topic in graph.topics.values() {
+            for scope in &topic.editions {
+                if scope.name != super::PEP_PRIMARY_EDITION || scope.volume != "六年级上册" {
+                    continue;
+                }
+                let image = match scope.chapter.as_deref() {
+                    Some("词项 · run") => 87,
+                    Some("词项 · run · Unit 6") => 88,
+                    Some("字母表 · run") => 92,
+                    _ => continue,
+                };
+                assert!(
+                    scope
+                        .reference
+                        .as_deref()
+                        .unwrap()
+                        .ends_with(&format!("/{image}.jpg"))
+                );
+                assert!(
+                    locations
+                        .insert(image, &scope.diagnostic_questions)
+                        .is_none()
+                );
+            }
+        }
+        assert_eq!(locations.len(), 3);
+        assert!(locations.values().all(|pair| *pair == locations[&87]));
     }
 
     #[test]
