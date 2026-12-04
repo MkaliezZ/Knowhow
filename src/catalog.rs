@@ -1518,6 +1518,67 @@ mod tests {
     }
 
     #[test]
+    fn pep_grade_nine_lower_printed_pages_resolve_the_same_sample_questions() {
+        let graph = Catalog::embedded().unwrap();
+        let mut pages = BTreeSet::new();
+        let mut printed = 0;
+        let mut reused = 0;
+        for topic in graph.topics.values() {
+            for scope in topic.editions.iter().filter(|scope| {
+                scope.name == "人教版初中英语（新教材）"
+                    && scope.volume == "九年级下册"
+                    && !scope.diagnostic_questions.is_empty()
+            }) {
+                printed += 1;
+                assert_eq!(scope.grade, Some(9));
+                assert_eq!(scope.band.as_deref(), Some("初中"));
+                assert_eq!(
+                    scope.reader.as_deref(),
+                    Some("https://www.sohu.com/a/1090222739_122740674")
+                );
+                let page = scope
+                    .location
+                    .strip_prefix("印刷第 ")
+                    .unwrap()
+                    .split_once(" 页 · ")
+                    .unwrap()
+                    .0
+                    .parse::<u8>()
+                    .unwrap();
+                pages.insert(page);
+                let reference = scope.reference.as_deref().unwrap();
+                assert!(reference.contains(".itc.cn/q_70/images01/20261020/"));
+                assert!(reference.ends_with(".jpeg"));
+                let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
+                    panic!("expected a question pair for {}", scope.location);
+                };
+                assert_eq!(graph.questions[basic].topic, topic.id);
+                assert_eq!(graph.questions[transfer].topic, topic.id);
+                assert!(!graph.questions[basic].transfer);
+                assert!(graph.questions[transfer].transfer);
+                if let Some(previous) = topic.editions.iter().find(|other| {
+                    other.name == "人教版初中英语（九下公开样本）"
+                        && other.volume == scope.volume
+                        && other.chapter == scope.chapter
+                }) {
+                    reused += 1;
+                    assert_eq!(scope.diagnostic_questions, previous.diagnostic_questions);
+                    assert!(
+                        previous
+                            .reference
+                            .as_deref()
+                            .unwrap()
+                            .contains("easethework.com")
+                    );
+                }
+            }
+        }
+        assert!((1..=50).all(|page| pages.contains(&page)));
+        assert_eq!(printed, 119);
+        assert_eq!(reused, 106);
+    }
+
+    #[test]
     fn shanghai_grade_six_lower_lessons_use_the_five_four_volume_and_original_images() {
         let locations = check_shanghai_lesson_images(
             6,
