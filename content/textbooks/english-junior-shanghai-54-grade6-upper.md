@@ -4,7 +4,7 @@
 
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=060066ae-cd3b-d133-02c2-e34685671790&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/060066ae-cd3b-d133-02c2-e34685671790.json) · [出版信息](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/3.jpg) · [目录一](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/7.jpg) · [目录二](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/8.jpg) · [目录三](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/9.jpg) · [目录四](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/10.jpg)
 
-选择「英语」「初中」「六年级」「沪教版初中英语（五四学制·新教材）」「六年级上册」即可按栏目选练。全册已登记 830 个入口、161 个知识点、1,108 道唯一诊断题和 26 段原创录音。每个入口包含基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语六年级上册诊断音频)
+选择「英语」「初中」「六年级」「沪教版初中英语（五四学制·新教材）」「六年级上册」即可按栏目选练。全册已登记 863 个入口、166 个知识点、1,174 道唯一诊断题和 92 段原创录音。每个入口包含基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语六年级上册诊断音频)
 
 ## Starter
 
@@ -140,7 +140,7 @@
 
 第 107–110 页的 21 条编号注释、第 113–118 页的 16 个词汇整理及学习笔记栏目、第 119–133 页的 32 个语法项目，均可单独选练。69 个入口关联 138 道唯一题。128 道独立新编，其余 10 道沿用原入口。教材中的反意疑问句纳入六上复习，课标按现行高中英语附录 3 的对应条目登记。
 
-第 111–112 页 Sound file 的 33 个字母及字母组合分组仍待按组登记听辨题。 [印刷第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/120.jpg) · [印刷第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/121.jpg)
+[语音附录听辨](#sound-file-语音附录)另设 33 个独立入口。
 
 ### Notes
 
@@ -230,6 +230,46 @@
 | Unit 6 | 按主语构成 be going to 的肯否和问句 | [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/141.jpg)、[第 133 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/142.jpg) |
 | Unit 6 | 从语境区分安排、意图与预测 | [第 133 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/142.jpg) |
 | Unit 6 | 在书面记录中还原口语 gonna | [第 133 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/142.jpg) |
+
+## Sound file 语音附录
+
+选「附录语音」或直接选择一组字母。基础题听辨原表涉及的读音，迁移题换用其他词，比较目标元音。共有 5 组单字母和 28 组字母组合，覆盖两页 61 个读音示例行。采用英式范读；元音标记用常见宽式音标，个别词在其他口音中的读法可以不同。 [印刷第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/120.jpg) · [印刷第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/121.jpg)
+
+| 印刷页 | 可练字母 | 范读中的读音 |
+| ---: | --- | --- |
+| 111 | a | /eɪ/、/æ/、/ɑː/、/ə/、/ɒ/ |
+| 111 | e | /iː/、/e/、/ə/ |
+| 111 | i | /aɪ/、/ɪ/ |
+| 111 | o | /əʊ/、/ɒ/、/ə/ |
+| 111 | u | /juː/、/ʊ/、/ʌ/ |
+| 111 | ai | /eɪ/ |
+| 111 | air | /eə/ |
+| 111 | al | /ɔː/、/ə/、/ɑː/ |
+| 111 | ar | /ɑː/ |
+| 111 | are | /eə/ |
+| 111 | au | /ɔː/、/ɑː/ |
+| 111 | aw | /ɔː/ |
+| 111 | ay | /eɪ/ |
+| 111 | ea | /eɪ/、/e/、/iː/ |
+| 111 | ear | /ɪə/、/eə/、/ɜː/ |
+| 111 | ee | /iː/ |
+| 111 | ei | /eɪ/、/iː/、/aɪ/ |
+| 111 | er | /ɜː/、/ə/ |
+| 112 | ere | /ɪə/ |
+| 112 | ew | /juː/ |
+| 112 | ie | /aɪ/、/iː/、/aɪə/ |
+| 112 | ir | /ɜː/ |
+| 112 | ire | /aɪə/ |
+| 112 | oa | /əʊ/ |
+| 112 | oi | /ɔɪ/ |
+| 112 | or | /ɜː/、/ɔː/、/ə/ |
+| 112 | ore | /ɔː/ |
+| 112 | ou | /aʊ/、/uː/、/ʌ/ |
+| 112 | our | /aʊə/ |
+| 112 | ow | /əʊ/、/aʊ/ |
+| 112 | oy | /ɔɪ/ |
+| 112 | ur | /ɜː/ |
+| 112 | ure | /tʃə/ |
 
 ## 单元词表与 A–Z
 

@@ -1439,6 +1439,72 @@ mod tests {
         }
     }
 
+    #[test]
+    fn shanghai_grade_six_sound_file_registers_each_group_with_two_recordings() {
+        let graph = Catalog::embedded().unwrap();
+        let expected: [(&str, &[&str]); 2] = [
+            (
+                "120.jpg",
+                &[
+                    "a", "e", "i", "o", "u", "ai", "air", "al", "ar", "are", "au", "aw", "ay",
+                    "ea", "ear", "ee", "ei", "er",
+                ],
+            ),
+            (
+                "121.jpg",
+                &[
+                    "ere", "ew", "ie", "ir", "ire", "oa", "oi", "or", "ore", "ou", "our", "ow",
+                    "oy", "ur", "ure",
+                ],
+            ),
+        ];
+        let mut editions = BTreeMap::new();
+        for topic in graph.topics.values() {
+            for placement in &topic.editions {
+                if placement.name == "沪教版初中英语（五四学制·新教材）"
+                    && placement.volume == "六年级上册"
+                    && placement.unit.as_deref() == Some("附录语音")
+                {
+                    let chapter = placement.chapter.as_deref().unwrap();
+                    assert!(editions.insert(chapter, (topic, placement)).is_none());
+                }
+            }
+        }
+        assert_eq!(editions.len(), 33);
+
+        let mut recordings = BTreeSet::new();
+        for (image, groups) in expected {
+            for group in groups {
+                let label = if group.len() == 1 {
+                    "元音字母"
+                } else {
+                    "字母组合"
+                };
+                let chapter = format!("附录 · Sound file · {label} {group}");
+                let (topic, placement) = editions[chapter.as_str()];
+                let path = format!(
+                    "/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/{image}"
+                );
+                assert!(placement.reference.as_deref().unwrap().ends_with(&path));
+                assert_eq!(placement.grade, Some(6));
+                assert_eq!(placement.band.as_deref(), Some("初中"));
+                assert_eq!(topic.source, "en-comp-2025");
+
+                let [basic, transfer] = placement.diagnostic_questions.as_slice() else {
+                    panic!("expected two questions at {chapter}");
+                };
+                for (id, is_transfer) in [(basic, false), (transfer, true)] {
+                    let q = &graph.questions[id];
+                    assert_eq!(q.topic, topic.id);
+                    assert_eq!(q.transfer, is_transfer);
+                    let filename = q.audio.as_deref().unwrap();
+                    assert!(recordings.insert(filename));
+                    assert!(crate::audio::wav(filename).unwrap().starts_with(b"RIFF"));
+                }
+            }
+        }
+    }
+
     fn check_shanghai_lesson_images(
         grade: u8,
         page_offset: u16,

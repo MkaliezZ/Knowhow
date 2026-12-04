@@ -1589,3 +1589,76 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g6-upper-sound-r-transfer.wav` | Share. Barn. Bear. |
 | `english-shanghai54-g6-upper-sound-oa-ou-basic.wav` | Boat. Road. House. Soup. |
 | `english-shanghai54-g6-upper-sound-oa-ou-transfer.wav` | House. Loud. Soup. |
+
+### 沪教版五四学制六上 Sound file 听辨
+
+66 段词音录音为 Knowhow 独立选词和编排，采用 Piper 1.9.0 与 Cori medium 英式音色（`en-gb-x-rp`）。Cori 音色基于 Cori Samuel 的 LibriVox 录音及 NVIDIA Hi-Fi TTS 数据集（CC BY 4.0，E. Bakhturina、V. Lavrukhin、B. Ginsburg、Y. Zhang）。音频为单声道、22,050 Hz、16 位 PCM WAV。迁移题在参照词后加长停顿。oy 迁移录音调整词间相对响度，保留原有元音。 [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/cf910fb/en/en_GB/cori/medium/MODEL_CARD) · [数据集及署名](https://www.openslr.org/109/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+| 音频 | 录音词序 |
+| --- | --- |
+| `english-shanghai54-g6-upper-sound-file-a-basic.wav` | tape / bag / flask / away / want |
+| `english-shanghai54-g6-upper-sound-file-a-transfer.wav` | away / cap / ago / mask |
+| `english-shanghai54-g6-upper-sound-file-e-basic.wav` | we / peg / problem |
+| `english-shanghai54-g6-upper-sound-file-e-transfer.wav` | problem / she / red / garden |
+| `english-shanghai54-g6-upper-sound-file-i-basic.wav` | hide / hill |
+| `english-shanghai54-g6-upper-sound-file-i-transfer.wav` | kit / ship / shine / bite |
+| `english-shanghai54-g6-upper-sound-file-o-basic.wav` | rope / fox / today |
+| `english-shanghai54-g6-upper-sound-file-o-transfer.wav` | police / collect / bone / mop |
+| `english-shanghai54-g6-upper-sound-file-u-basic.wav` | music / put / bus |
+| `english-shanghai54-g6-upper-sound-file-u-transfer.wav` | pull / cube / duck / push |
+| `english-shanghai54-g6-upper-sound-file-ai-basic.wav` | paint / sail |
+| `english-shanghai54-g6-upper-sound-file-ai-transfer.wav` | trail / chain / pin / pen |
+| `english-shanghai54-g6-upper-sound-file-air-basic.wav` | pair / fair |
+| `english-shanghai54-g6-upper-sound-file-air-transfer.wav` | stair / repair / fear / star |
+| `english-shanghai54-g6-upper-sound-file-al-basic.wav` | chalk / oval / palm |
+| `english-shanghai54-g6-upper-sound-file-al-transfer.wav` | walk / sauce / calm / local |
+| `english-shanghai54-g6-upper-sound-file-ar-basic.wav` | park / farm |
+| `english-shanghai54-g6-upper-sound-file-ar-transfer.wav` | sharp / garden / carry / warm |
+| `english-shanghai54-g6-upper-sound-file-are-basic.wav` | bare / share |
+| `english-shanghai54-g6-upper-sound-file-are-transfer.wav` | spare / stare / steer / star |
+| `english-shanghai54-g6-upper-sound-file-au-basic.wav` | cause / laughter |
+| `english-shanghai54-g6-upper-sound-file-au-transfer.wav` | launch / cot / pause / aunt |
+| `english-shanghai54-g6-upper-sound-file-aw-basic.wav` | jaw / straw |
+| `english-shanghai54-g6-upper-sound-file-aw-transfer.wav` | law / laze / paw / low |
+| `english-shanghai54-g6-upper-sound-file-ay-basic.wav` | stay / clay |
+| `english-shanghai54-g6-upper-sound-file-ay-transfer.wav` | tray / try / spray / tree |
+| `english-shanghai54-g6-upper-sound-file-ea-basic.wav` | steak / thread / beam |
+| `english-shanghai54-g6-upper-sound-file-ea-transfer.wav` | clean / seal / head / great |
+| `english-shanghai54-g6-upper-sound-file-ear-basic.wav` | dear / pear / earth |
+| `english-shanghai54-g6-upper-sound-file-ear-transfer.wav` | fear / clear / wear / search |
+| `english-shanghai54-g6-upper-sound-file-ee-basic.wav` | green / sheep |
+| `english-shanghai54-g6-upper-sound-file-ee-transfer.wav` | feet / wet / week / fit |
+| `english-shanghai54-g6-upper-sound-file-ei-basic.wav` | vein / ceiling / sleight |
+| `english-shanghai54-g6-upper-sound-file-ei-transfer.wav` | freight / height / weigh / receive |
+| `english-shanghai54-g6-upper-sound-file-er-basic.wav` | fern / baker |
+| `english-shanghai54-g6-upper-sound-file-er-transfer.wav` | germ / verse / steer / river |
+| `english-shanghai54-g6-upper-sound-file-ere-basic.wav` | mere / severe |
+| `english-shanghai54-g6-upper-sound-file-ere-transfer.wav` | here / sincere / her / hair |
+| `english-shanghai54-g6-upper-sound-file-ew-basic.wav` | dew / renew |
+| `english-shanghai54-g6-upper-sound-file-ew-transfer.wav` | few / for / foe / nephew |
+| `english-shanghai54-g6-upper-sound-file-ie-basic.wav` | tie / chief / diet |
+| `english-shanghai54-g6-upper-sound-file-ie-transfer.wav` | lie / light / niece / client |
+| `english-shanghai54-g6-upper-sound-file-ir-basic.wav` | shirt / skirt |
+| `english-shanghai54-g6-upper-sound-file-ir-transfer.wav` | dirt / dart / dear / third |
+| `english-shanghai54-g6-upper-sound-file-ire-basic.wav` | wire / hire |
+| `english-shanghai54-g6-upper-sound-file-ire-transfer.wav` | fire / fir / tyre / fair |
+| `english-shanghai54-g6-upper-sound-file-oa-basic.wav` | goat / coast |
+| `english-shanghai54-g6-upper-sound-file-oa-transfer.wav` | toast / tooth / float / toss |
+| `english-shanghai54-g6-upper-sound-file-oi-basic.wav` | coin / boil |
+| `english-shanghai54-g6-upper-sound-file-oi-transfer.wav` | soil / seal / voice / sole |
+| `english-shanghai54-g6-upper-sound-file-or-basic.wav` | worm / fork / sailor |
+| `english-shanghai54-g6-upper-sound-file-or-transfer.wav` | storm / worse / sort / visitor |
+| `english-shanghai54-g6-upper-sound-file-ore-basic.wav` | store / shore |
+| `english-shanghai54-g6-upper-sound-file-ore-transfer.wav` | score / care / core / car |
+| `english-shanghai54-g6-upper-sound-file-ou-basic.wav` | cloud / youth / touch |
+| `english-shanghai54-g6-upper-sound-file-ou-transfer.wav` | proud / round / soup / young |
+| `english-shanghai54-g6-upper-sound-file-our-basic.wav` | flour / hour |
+| `english-shanghai54-g6-upper-sound-file-our-transfer.wav` | sour / power / pair / poor |
+| `english-shanghai54-g6-upper-sound-file-ow-basic.wav` | snow / town |
+| `english-shanghai54-g6-upper-sound-file-ow-transfer.wav` | grow / show / towel / crowd |
+| `english-shanghai54-g6-upper-sound-file-oy-basic.wav` | joy / boy |
+| `english-shanghai54-g6-upper-sound-file-oy-transfer.wav` | toy / tie / point / toe |
+| `english-shanghai54-g6-upper-sound-file-ur-basic.wav` | burn / curl |
+| `english-shanghai54-g6-upper-sound-file-ur-transfer.wav` | hurt / burst / heart / hot |
+| `english-shanghai54-g6-upper-sound-file-ure-basic.wav` | capture / picture |
+| `english-shanghai54-g6-upper-sound-file-ure-transfer.wav` | culture / pure / mixture / cure |
