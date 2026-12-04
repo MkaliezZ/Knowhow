@@ -5,9 +5,11 @@
 
 本册有 104 个选练入口，覆盖 21 篇精读课文、6 篇略读课文、6 首可逐首选练的古诗、7 次习作、4 次口语交际及传统节日专题等。题组关联第二学段 33 项要求、59 个知识点和 194 道去重题。新增 33 个知识点和 194 道独立编写的诊断题。
 
-第四单元的传统节日专题按筹备、资料整理和成果展示设练习。第七单元的习作让学生从资料表找事实，写完再检查准确性。实验记录、口语交流、整本书阅读和习作以课堂实作或学习档案取证。识字表 250 字、写字表 250 字、词语表 271 词，已有查表和自查题型，逐字逐词的题证待补。
+第四单元的传统节日专题按筹备、资料整理和成果展示设练习。第七单元的习作让学生从资料表找事实，写完再检查准确性。实验记录、口语交流、整本书阅读和习作以课堂实作或学习档案取证。三张附表的查表入口保留按课回查、自查用字与核对搭配的练习。
 
 新增 33 条辅助先修关系，其中 19 条跨学科。
+
+下册附表另有 795 个专项入口及 1,590 道去重诊断题。其中 1,586 道独立编写，「葫芦」的两道词语题和「坚」的两道练写题取自此前已核对的册次。
 
 ## 第一单元
 
@@ -157,3 +159,13 @@
 | 识字表 | [111–113](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/116.jpg) | 按课定位认读字及相应读音，认识表内复习字的标记。 | 遮住拼音认读一行，再结合颜色标记和原课文核对。 |
 | 写字表 | [114–115](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/119.jpg) | 按课回查要练写的字，依据样字比较结构和占格。 | 给自己选两个不同结构字，各写两遍并说明哪一处改过。 |
 | 词语表 | [116–118](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/121.jpg) | 先查词所在课，再在原句中核对词义和搭配。 | 抽两个词定位课和句子，再为其中一个词写新的例句。 |
+
+### 附表逐字逐词诊断
+
+| 表 | 印刷页与原页 | 逐项练习 |
+| --- | --- | --- |
+| 识字表 | [111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/116.jpg) · [112](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/117.jpg) · [113](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/118.jpg) | 250 个新认读字在常用词句中辨音，再到新语境选字。24 个蓝色多音复习项各用两个语境辨读，例如「一乘马车」的「乘」读 shèng，「乘车」的「乘」读 chéng。 |
+| 写字表 | [114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/119.jpg) · [115](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/120.jpg) | 250 个字各有一道按读音和语境选字的基础题，再用另一语境独立补字。纸笔练习对照原页范字检查笔画、笔顺、部件位置和占格。 |
+| 词语表 | [116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/121.jpg) · [117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/122.jpg) · [118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/123.jpg) | 271 个词均可做释义辨析和新语境选词。 |
+
+接口 `GET /api/practice/chinese-primary-pep-grade3-lower` 返回 `recognition_practice`、`writing_practice`、`word_practice` 和 `writing_observation`。诊断范围填写 `subject=语文`、`grade=3`、`band=小学`、`edition=统编语文（义教修订教材）`、`volume=三年级下册`，将条目的 `section` 传作 `scope.unit`，例如「多音 · 乘」「写字 · 桥」和「词语 · 温和」。
