@@ -147,6 +147,8 @@ pub struct Question {
     #[serde(default)]
     pub preview: bool,
     #[serde(default)]
+    pub textbook_only: bool,
+    #[serde(default)]
     pub figure: Option<Figure>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub audio: Option<String>,
@@ -157,6 +159,7 @@ pub struct Question {
 impl Question {
     fn validate_content(&self) -> Result<()> {
         let id = &self.id;
+        ensure!(!self.textbook_only || !self.preview, "invalid preview {id}");
         ensure!(
             self.figure.as_ref().is_none_or(Figure::valid),
             "invalid figure for {id}"

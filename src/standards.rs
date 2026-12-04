@@ -1,9 +1,9 @@
-use crate::catalog::{Catalog, Edition, Topic};
+use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
     SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
     SENIOR_SELECTIVE_VOCABULARY,
 };
-use anyhow::{Context, Result, ensure};
+use anyhow::{Context, Result, bail, ensure};
 use serde::Deserialize;
 use std::collections::{BTreeMap, BTreeSet};
 
@@ -952,6 +952,18 @@ struct ChineseTextbook {
     reader: String,
     source: String,
     lessons: Vec<ChineseTextbookLesson>,
+    #[serde(default)]
+    word_practice: Vec<ChineseTextbookWord>,
+}
+
+#[derive(Deserialize)]
+struct ChineseTextbookWord {
+    term: String,
+    section: String,
+    printed_page: u16,
+    reference: String,
+    topic: String,
+    questions: [String; 2],
 }
 
 #[derive(Deserialize)]
@@ -1146,6 +1158,7 @@ struct ChinesePrimaryPepVolume {
     revision: &'static str,
     grade: u8,
     topic_grades: [u8; 2],
+    word_table: &'static [(u16, usize)],
     // Unit name, printed extent, practice entrances, lesson kind and lesson count.
     units: &'static [(&'static str, PrintedPageSpan, usize, &'static str, usize)],
 }
@@ -1156,6 +1169,7 @@ const CHINESE_PRIMARY_GRADE1_UPPER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     revision: "1787022982266",
     grade: 1,
     topic_grades: [1, 2],
+    word_table: &[],
     units: &[
         ("入学教育", (2, 7), 4, "入学活动", 4),
         ("第一单元 识字", (8, 19), 12, "识字课", 4),
@@ -1176,6 +1190,7 @@ const CHINESE_PRIMARY_GRADE1_LOWER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     revision: "1772437264666",
     grade: 1,
     topic_grades: [1, 4],
+    word_table: &[],
     units: &[
         ("第一单元 识字", (2, 15), 13, "识字课", 4),
         ("第二单元 阅读", (16, 25), 10, "课文", 3),
@@ -1195,6 +1210,7 @@ const CHINESE_PRIMARY_GRADE2_UPPER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     revision: "1787022982823",
     grade: 2,
     topic_grades: [1, 5],
+    word_table: &[],
     units: &[
         ("第一单元 阅读", (1, 15), 12, "课文", 3),
         ("第二单元 识字", (16, 27), 8, "识字课", 4),
@@ -1214,6 +1230,7 @@ const CHINESE_PRIMARY_GRADE2_LOWER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     revision: "1772437265301",
     grade: 2,
     topic_grades: [1, 5],
+    word_table: &[],
     units: &[
         ("第一单元 阅读", (1, 14), 14, "课文", 4),
         ("第二单元 阅读", (15, 28), 13, "课文", 3),
@@ -1233,6 +1250,7 @@ const CHINESE_PRIMARY_GRADE3_UPPER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     revision: "1787022983413",
     grade: 3,
     topic_grades: [1, 5],
+    word_table: &[],
     units: &[
         ("第一单元", (1, 12), 12, "课文", 3),
         ("第二单元", (13, 26), 15, "课文", 4),
@@ -1252,6 +1270,7 @@ const CHINESE_PRIMARY_GRADE3_LOWER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     revision: "1772437266029",
     grade: 3,
     topic_grades: [1, 5],
+    word_table: &[],
     units: &[
         ("第一单元", (1, 14), 15, "课文", 4),
         ("第二单元", (15, 32), 16, "课文", 4),
@@ -1271,6 +1290,7 @@ const CHINESE_PRIMARY_GRADE4_UPPER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     revision: "1787022983961",
     grade: 4,
     topic_grades: [1, 5],
+    word_table: &[(127, 81), (128, 90), (129, 49)],
     units: &[
         ("第一单元", (1, 12), 15, "课文", 3),
         ("第二单元", (13, 32), 13, "课文", 4),
@@ -1460,12 +1480,82 @@ fn check_chinese_primary_pep_textbook(
         );
         registered += count;
     }
+    check_chinese_primary_words(graph, &book, volume, &mut placements)?;
     ensure!(
         registered == book.lessons.len() && placements.is_empty(),
         "小学语文{}存在未核验的练习入口",
         volume.title
     );
     Ok(registered)
+}
+
+fn check_chinese_primary_words(
+    graph: &Catalog,
+    book: &ChineseTextbook,
+    volume: &ChinesePrimaryPepVolume,
+    placements: &mut ChinesePracticePlacements<'_>,
+) -> Result<()> {
+    let expected: BTreeMap<_, _> = volume.word_table.iter().copied().collect();
+    let mut page_counts = BTreeMap::new();
+    let mut terms = BTreeSet::new();
+    let mut question_ids = BTreeSet::new();
+    for word in &book.word_practice {
+        let term = &word.term;
+        ensure!(
+            !term.trim().is_empty()
+                && terms.insert(term)
+                && word.section == format!("词语 · {term}")
+                && expected.contains_key(&word.printed_page)
+                && chinese_pep_image_matches(
+                    Some(&word.reference),
+                    volume.resource,
+                    volume.revision,
+                    word.printed_page + 5
+                ),
+            "词语表 {term} 的词项、印刷页或原页书影不符"
+        );
+        let scoped = placements
+            .remove(word.section.as_str())
+            .with_context(|| format!("词语表 {term} 缺独立练习入口"))?;
+        let [(topic, placement)] = scoped.as_slice() else {
+            bail!("词语表 {term} 有重复入口");
+        };
+        ensure!(
+            topic.id == word.topic
+                && topic.subject == "语文"
+                && topic.band == "小学"
+                && topic.grade <= volume.grade
+                && placement.grade_range == Some([volume.grade; 2])
+                && placement.grade.is_none()
+                && placement.band.as_deref() == Some("小学")
+                && placement.unit.as_deref() == Some("附表")
+                && placement.reference.as_deref() == Some(word.reference.as_str())
+                && placement.reader.as_deref() == Some(book.reader.as_str())
+                && placement.diagnostic_questions == word.questions,
+            "词语表 {term} 的教材入口或题组不符"
+        );
+        for (id, transfer) in word.questions.iter().zip([false, true]) {
+            ensure!(
+                question_ids.insert(id)
+                    && graph.questions.get(id).is_some_and(|question| {
+                        question.topic == word.topic
+                            && question.transfer == transfer
+                            && question.textbook_only
+                            && !question.preview
+                            && matches!(&question.key, AnswerKey::Choice { options, correct }
+                                if options.get(*correct) == Some(term))
+                    }),
+                "词语表 {term} 缺独立的基础题或迁移题 {id}"
+            );
+        }
+        *page_counts.entry(word.printed_page).or_default() += 1;
+    }
+    ensure!(
+        page_counts == expected,
+        "小学语文{}词语表覆盖不全",
+        volume.title
+    );
+    Ok(())
 }
 
 #[derive(Deserialize)]
@@ -2396,6 +2486,36 @@ mod tests {
                 &CHINESE_PRIMARY_GRADE3_UPPER
             )
             .is_err_and(|error| error.to_string().contains("学习内容关联不符"))
+        );
+    }
+
+    #[test]
+    fn primary_chinese_word_table_rejects_missing_rows_and_incorrect_page_images() {
+        let graph = Catalog::embedded().unwrap();
+        let mut book: serde_json::Value =
+            serde_json::from_str(CHINESE_PRIMARY_PEP_GRADE4_UPPER).unwrap();
+        let original = book["word_practice"][0].clone();
+        book["word_practice"][0]["printed_page"] = if original["printed_page"] == 127 {
+            128.into()
+        } else {
+            127.into()
+        };
+        assert!(
+            check_chinese_primary_pep_textbook(
+                &graph,
+                &book.to_string(),
+                &CHINESE_PRIMARY_GRADE4_UPPER,
+            )
+            .is_err_and(|error| error.to_string().contains("原页书影不符"))
+        );
+        book["word_practice"].as_array_mut().unwrap().remove(0);
+        assert!(
+            check_chinese_primary_pep_textbook(
+                &graph,
+                &book.to_string(),
+                &CHINESE_PRIMARY_GRADE4_UPPER,
+            )
+            .is_err_and(|error| error.to_string().contains("词语表覆盖不全"))
         );
     }
 

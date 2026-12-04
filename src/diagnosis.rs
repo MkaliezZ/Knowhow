@@ -253,7 +253,10 @@ impl Session {
             .questions_for(topic)
             .iter()
             .filter(|id| !self.answers.contains_key(*id) && !graph.questions[*id].preview)
-            .filter(|id| chapter.is_none_or(|questions| questions.contains(*id)))
+            .filter(|id| match chapter {
+                Some(questions) => questions.contains(*id),
+                None => !graph.questions[*id].textbook_only,
+            })
             .min_by_key(|id| {
                 let rank = self.question_seed.map_or(0, |seed| {
                     let mut hasher = DefaultHasher::new();
@@ -631,6 +634,37 @@ mod tests {
         }
         let topic_only = Session::start(&graph, vec![shared_topic.into()], 2, None).unwrap();
         assert!(topic_only.chapter_questions.is_empty());
+    }
+
+    #[test]
+    fn word_practice_requires_an_explicit_textbook_entry() {
+        let graph = Catalog::embedded().unwrap();
+        let topic = "chinese.use-a-word-table-to-return-to-a-story-and-check-meaning";
+        let mut general = Session::start(&graph, vec![topic.into()], 100, Some(3)).unwrap();
+        assert!(general.next(&graph).is_some());
+        while let Some(question) = general.next(&graph) {
+            assert!(!question.textbook_only);
+            let AnswerKey::Choice { options, correct } = &question.key else {
+                panic!("词语表题组应提供选项");
+            };
+            assert!(submit(&mut general, &graph, &options[*correct], false).correct);
+        }
+        let scope = Filter {
+            subject: Some("语文".into()),
+            grade: Some(4),
+            edition: Some("统编语文（义教修订教材）".into()),
+            volume: Some("四年级上册".into()),
+            unit: Some("词语 · 奇观".into()),
+            ..Filter::default()
+        };
+        let mut targeted = Session::start_in_scope(&graph, &scope, 2, Some(3)).unwrap();
+        for transfer in [false, true] {
+            let question = targeted.next(&graph).unwrap();
+            assert!(question.textbook_only);
+            assert_eq!(question.transfer, transfer);
+            assert!(submit(&mut targeted, &graph, "奇观", false).correct);
+        }
+        assert!(targeted.next(&graph).is_none());
     }
 
     #[test]

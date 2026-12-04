@@ -1,11 +1,11 @@
 # 统编小学语文四年级上册逐项对照
 
-使用国家中小学智慧教育平台在架的六三学制教材。人民教育出版社出版，封面为 2024 年审定。此处核对 2026 年 9 月上线 版本印刷第 1–129 页，书影编号为印刷页加 5。
+使用国家中小学智慧教育平台在架的六三学制教材。人民教育出版社出版，封面为 2024 年审定。此处核对 2026 年 9 月上线的版本印刷第 1–129 页，书影编号为印刷页加 5。
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5cd7e623-5c38-4602-871a-3fba8a551db2&catalogType=tchMaterial&subCatalog=dzjc) · [目录一](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/4.jpg) · [目录二](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/5.jpg) · [义教语文 2025 年修订课标第二学段](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=12)
 
 本册 109 个入口包括 21 篇精读课文、6 篇略读课文、6 首可逐首选练的古诗、8 次习作和 4 次口语交际等。关联第二学段 32 项要求、66 个知识点和 200 道去重题。新增 30 个知识点、176 道诊断题和 30 条辅助先修关系，含 11 条跨学科关系。
 
-第二单元把提问练习分为定位问题、变换角度和筛选有价值的问题。第三单元的观察日记、第五单元的记事习作、第六单元的遗产资料卡和讲解、第七单元的安慰对话另附课堂实作证据。三张附表核对了索引范围，分别列有 250 个认读字、250 个练写字和 220 个词语。本轮为每张表提供查表与自查题，逐字逐词诊断仍待补。
+第二单元把提问练习分为定位问题、变换角度和筛选有价值的问题。第三单元的观察日记、第五单元的记事习作、第六单元的遗产资料卡和讲解、第七单元的安慰对话另附课堂实作证据。三张附表核对了索引范围，分别列有 250 个认读字、250 个练写字和 220 个词语。三张表均可做查表与自查题。词语表的 220 个词另有逐词诊断，认读字和练写字的逐字题仍待补。
 
 ## 第一单元
 
@@ -160,3 +160,10 @@
 | 识字表 | [122–124](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/127.jpg) | 按课查认读目标和拼音，回到原课词组复核。 | 遮住本课拼音试读，再标出需要查证的一项多音或近音。 |
 | 写字表 | [125–126](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/130.jpg) | 任选一课核对要练写的字和课文样字。 | 对比两次抄写的结构和间距，圈出得以改正的一处。 |
 | 词语表 | [127–129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/132.jpg) | 查词所在课，用课文中的具体语境验证意思和搭配。 | 抽取两词各找到一处原句，改写其中一句并检查词义是否仍相合。 |
+
+
+## 词语表逐词诊断
+
+词语表三页分别核对 81、90、49 个词。每个词有一道词义辨析基础题和一道原创情境迁移题，共 440 道。题目复用已有的查词、词义核对知识点。逐词选练返回所选词的两题，通用知识点诊断继续使用原来范围内的题组。[127 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/132.jpg) · [128 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/133.jpg) · [129 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/134.jpg)
+
+在该册教材筛选中选具体词语入口。例如选「词语 · 奇观」可发起两题诊断。接口调用可先从 `GET /api/practice/chinese-primary-pep-grade4-upper` 读取 `word_practice`，再在诊断的 `scope` 中设置教材版本、册次、年级和该词项的 `section`。每项还提供印刷页和对应原页书影。
