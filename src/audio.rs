@@ -10,6 +10,18 @@ macro_rules! bundled_wavs {
 pub fn wav(name: &str) -> Option<&'static [u8]> {
     bundled_wavs!(
         name,
+        "english-shanghai54-g8-upper-water-audio-basic.wav",
+        "english-shanghai54-g8-upper-water-audio-transfer.wav",
+        "english-shanghai54-g8-upper-digital-audio-basic.wav",
+        "english-shanghai54-g8-upper-digital-audio-transfer.wav",
+        "english-shanghai54-g8-upper-curious-audio-basic.wav",
+        "english-shanghai54-g8-upper-curious-audio-transfer.wav",
+        "english-shanghai54-g8-upper-past-audio-basic.wav",
+        "english-shanghai54-g8-upper-past-audio-transfer.wav",
+        "english-shanghai54-g8-upper-team-audio-basic.wav",
+        "english-shanghai54-g8-upper-team-audio-transfer.wav",
+        "english-shanghai54-g8-upper-future-audio-basic.wav",
+        "english-shanghai54-g8-upper-future-audio-transfer.wav",
         "english-shanghai54-g9-upper-teen-hear-basic.wav",
         "english-shanghai54-g9-upper-teen-hear-transfer.wav",
         "english-shanghai54-g9-upper-teen-appoint-basic.wav",

@@ -1489,3 +1489,22 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g9-upper-build-hear-transfer.wav` | The current map marks a reading room. An old photo shows a shopfront in the same place. We haven't found a record of the date when the first shop opened. |
 | `english-shanghai54-g9-upper-pollution-hear-basic.wav` | This week's school bulletin describes air quality near the east gate. Please come to the community meeting on Thursday to see the traffic observations and ask questions. |
 | `english-shanghai54-g9-upper-pollution-hear-transfer.wav` | Last year's city map is on the website. It gives background only. Your school team should note traffic noise at the west gate after three this afternoon and submit the record. |
+
+## 沪教版五四学制英语八年级上册诊断音频
+
+以下 12 段为 Knowhow 独立编写的新录音，用 Piper 1.9.0 与公有领域 LJSpeech medium 音色合成。输出为单声道、22,050 Hz、16 位 PCM WAV。语音训练复用现有的词重音、连读、不完全爆破和句重音范读。 [音色来源](https://brycebeattie.com/files/tts/)
+
+| 文件 | 完整录音脚本 |
+| --- | --- |
+| `english-shanghai54-g8-upper-water-audio-basic.wav` | Our chart shows that twenty three per cent of the water we measured this week was used on the playing field. The chart only covers our school. |
+| `english-shanghai54-g8-upper-water-audio-transfer.wav` | The garden used forty per cent of one hundred litres on Monday. On Tuesday it used thirty per cent of two hundred litres. Those totals are for the school garden project only. |
+| `english-shanghai54-g8-upper-digital-audio-basic.wav` | The small recorder stores sound even when there is no internet. It can only send a copy after it connects to the school network. |
+| `english-shanghai54-g8-upper-digital-audio-transfer.wav` | The Blue model can store thirty minutes of audio offline. The Green model needs a connection to record, but can save a much longer session. Our interview will be twenty minutes outside with no connection. |
+| `english-shanghai54-g8-upper-curious-audio-basic.wav` | I think a question can help a group notice small changes. Yesterday one pupil asked why the corner was wet. The group looked again and found a drip under the shelf. |
+| `english-shanghai54-g8-upper-curious-audio-transfer.wav` | Two groups had the same set of objects. One group wrote questions first and listed more possible uses in this trial. We don't know whether that would happen in every class. |
+| `english-shanghai54-g8-upper-past-audio-basic.wav` | In our nineteen eighty photo, the road beside the river was narrow. The twenty twenty three view shows a bus lane in the same stretch. Houses beyond the bridge are outside both pictures. |
+| `english-shanghai54-g8-upper-past-audio-transfer.wav` | One visitor remembered shops on the west bank in the nineteen nineties. The archive photo shows the east bank in nineteen ninety five. We'll look for a dated view of the west bank next. |
+| `english-shanghai54-g8-upper-team-audio-basic.wav` | We tried the song once as a full group. The drums hid the opening words, so we'll practise the opening without them first. Then the drummer will join in quietly. |
+| `english-shanghai54-g8-upper-team-audio-transfer.wav` | Nadia will bring the spare music stand. Before we start, Ben needs to check whether it can hold the large score. If it is too narrow, we will use the table by the piano. |
+| `english-shanghai54-g8-upper-future-audio-basic.wav` | The interviewer asks if every home will have an interactive screen. The designer says, I doubt that. Some families may share one at a community centre instead. |
+| `english-shanghai54-g8-upper-future-audio-transfer.wav` | I'm interested in the new stage, but only a small group has tried it. If more visitors can use it comfortably, we might add another show. We haven't booked it yet. |

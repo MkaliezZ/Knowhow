@@ -1279,7 +1279,26 @@ mod tests {
     }
 
     #[test]
-    fn shanghai_grade_eight_lessons_use_the_five_four_volume_and_original_images() {
+    fn shanghai_grade_eight_upper_lessons_use_the_five_four_volume_and_original_images() {
+        check_shanghai_lesson_images(
+            8,
+            "八年级上册",
+            "dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393",
+            &[
+                "Unit 1 Water · A · Listening · 听记水量、单位与比较范围",
+                "Unit 2 Digital life · B · Speaking · 把故障记录转成可核对的客服请求",
+                "Unit 3 Curious minds · Project · 让探究故事小册子保留可核对来源",
+                "Unit 4 Then and now · A · Viewing · 对照同一地点不同时段的照片",
+                "Unit 5 Teamwork · A · Listening · 听记团队调整的理由和行动顺序",
+                "Unit 6 Life in the future · C · Grammar in use · 把未来行动和触发条件配对",
+                "Literature corner · A scene to act out · 区分角色听见的话与观众知道的线索",
+                "附录 · Grammar file · 不定式的目的和语法角色",
+            ],
+        );
+    }
+
+    #[test]
+    fn shanghai_grade_eight_lower_lessons_use_the_five_four_volume_and_original_images() {
         check_shanghai_lesson_images(
             8,
             "八年级下册",
