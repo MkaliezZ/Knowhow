@@ -134,6 +134,11 @@ async fn main() -> Result<()> {
                     &vocabulary.shanghai_54_upper_grade_7_reference,
                 ),
                 (
+                    "七下",
+                    "专名、术语和数词",
+                    &vocabulary.shanghai_54_lower_grade_7_reference,
+                ),
+                (
                     "八上",
                     "专名、术语和数词",
                     &vocabulary.shanghai_54_upper_grade_8_reference,

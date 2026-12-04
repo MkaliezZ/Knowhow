@@ -3,7 +3,7 @@
 上海教育出版社出版。国家中小学智慧教育平台于 2026 年 3 月 2 日上架本册。纸本根据 2022 年版课标修订，诊断题对照 2025 年修订版义教英语课标。
 教材图号为印刷页加 7。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f72a1e5-6754-7c81-9759-b7f310b16263&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/5f72a1e5-6754-7c81-9759-b7f310b16263.json) · [版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/3.jpg) · [目录起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/5.jpg)
 
-筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级下册」后可选择练习。已登记 115 个入口、56 个知识点、164 道唯一诊断题和 36 段录音。每个入口都有基础题和迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级下册诊断音频)
+筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级下册」后可选择练习。已登记 160 个入口，关联 63 个知识点、254 道唯一诊断题和 36 段录音。每个入口都有基础题和迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级下册诊断音频)
 
 ## Unit 1 Music
 
@@ -165,10 +165,23 @@
 | 语法表 · 转录基数词和单位 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/134.jpg) |
 | 语法表 · 用基数与序数核对树卡编号 | [第 128 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/135.jpg) |
 
+### 专名、术语和数词
+
+第 140–143 页逐项登记，学生可从「附录专名」「附录术语」和「附录数词」选题。第 140 页的专名和术语另附本册正文位置，可返回原来的故事、对话、播报或语法说明。 [参考附录原页索引](english-junior-shanghai-54-grade7-lower-reference.json)
+
+| 印刷原页 | 入口 | 练习内容 |
+| --- | ---: | --- |
+| [第 140 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/147.jpg) | 28 | 18 个专名及相关词形、10 个术语。辨认曲名与演奏版本、人物与发言人、地理范围以及直接引语和并列结构。 |
+| [第 141 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/148.jpg) | 5 | 基数词的数量、连字符、百位和千位，以及逐位读取小数温度。 |
+| [第 142 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/149.jpg) | 6 | 零下温度、长度单位、百分数的参照群体和记录状态、序数词及后缀。 |
+| [第 143 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/150.jpg) | 6 | 日期顺序和日号后缀、年份的读法、正午、整点与半点。 |
+
+本批新增 58 道原创诊断题，复用 32 道已核对的数词题。
+
 ## 课堂取证
 
 - 保留选用曲目的版本、试听长度和推荐理由，听取同伴能否根据说明找到对应曲目。
 - 收集对话双方先后复述的字段、确认的更正和修正版记录。
 - 树木和动物的观察记录保存地点、时段、实地可见范围及核对来源。
 
-第 129–143 页的词表、A–Z、专名、术语和数词参考，以及其余附录项目仍待逐项核对。
+印刷第 129–139 页的单元词表与 A–Z 及其他未登记附录仍待逐项核对。

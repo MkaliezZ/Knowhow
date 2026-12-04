@@ -21,6 +21,8 @@ const FLTRP_LOWER_GRADE_7_PREVIOUS: &str = "不规则动词 · 第154页参照";
 const SHANGHAI_FIVE_FOUR_EDITION: &str = "沪教版初中英语（五四学制·新教材）";
 const SHANGHAI_GRADE_7_UPPER_ASSET: &str =
     "9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323";
+const SHANGHAI_GRADE_7_LOWER_ASSET: &str =
+    "5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958";
 const SHANGHAI_GRADE_8_UPPER_ASSET: &str =
     "dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393";
 const SHANGHAI_GRADE_8_LOWER_ASSET: &str =
@@ -99,6 +101,23 @@ const SHANGHAI_GRADE_7_UPPER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenc
     proper_nouns: 44,
     last_proper_body_page: 114,
     last_glossary_body_page: 139,
+};
+
+const SHANGHAI_GRADE_7_LOWER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenceBook {
+    volume: "七年级下册",
+    grade: 7,
+    asset: SHANGHAI_GRADE_7_LOWER_ASSET,
+    page_offset: 7,
+    inventory: include_str!(
+        "../content/textbooks/english-junior-shanghai-54-grade7-lower-reference.json"
+    ),
+    first_page: 140,
+    glossary_page: 140,
+    calendar_page: None,
+    entries_by_page: &[28, 5, 6, 6],
+    proper_nouns: 18,
+    last_proper_body_page: 88,
+    last_glossary_body_page: 92,
 };
 
 const SHANGHAI_GRADE_8_UPPER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenceBook {
@@ -288,6 +307,7 @@ pub struct Audit {
     pub fltrp_54_upper_grade_8_verbs: AppendixLevel,
     pub fltrp_54_grade_9: IndexedLexicon,
     pub shanghai_54_upper_grade_7_reference: AppendixLevel,
+    pub shanghai_54_lower_grade_7_reference: AppendixLevel,
     pub shanghai_54_upper_grade_7_words: IndexedLexicon,
     pub shanghai_54_upper_grade_8_reference: AppendixLevel,
     pub shanghai_54_upper_grade_8_words: IndexedLexicon,
@@ -412,6 +432,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &SHANGHAI_GRADE_7_UPPER_REFERENCE,
+        )?,
+        shanghai_54_lower_grade_7_reference: audit_shanghai_reference_appendix(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_7_LOWER_REFERENCE,
         )?,
         shanghai_54_upper_grade_7_words: audit_indexed_lexicon(
             graph,
@@ -2432,6 +2457,39 @@ mod tests {
         assert!(
             super::audit_shanghai_reference_appendix(&graph, &report.terms, book)
                 .is_err_and(|error| error.to_string().contains("原页不符 past participle"))
+        );
+    }
+
+    #[test]
+    fn shanghai_grade_seven_lower_percentage_requires_its_original_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let book = &super::SHANGHAI_GRADE_7_LOWER_REFERENCE;
+        let appendix = &report.shanghai_54_lower_grade_7_reference;
+        assert_eq!(appendix.with_pair, 45);
+        assert_eq!(appendix.by_printed_page[&140], 28);
+        assert_eq!(appendix.by_printed_page[&142], 6);
+
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == super::SHANGHAI_FIVE_FOUR_EDITION
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("数词 · 百分数 · 100% 与未填记录的区别")
+            })
+            .unwrap();
+        scope.reference = scope
+            .reference
+            .as_deref()
+            .map(|url| url.replace("149.jpg", "150.jpg"));
+        assert!(
+            super::audit_shanghai_reference_appendix(&graph, &report.terms, book).is_err_and(
+                |error| error
+                    .to_string()
+                    .contains("原页不符 百分数 · 100% 与未填记录的区别")
+            )
         );
     }
 
