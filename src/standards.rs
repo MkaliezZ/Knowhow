@@ -759,25 +759,43 @@ const CHINESE_SENIOR_LEARNING: [(&str, &[PrintedPageSpan]); 2] = [
         &[(37, 37), (37, 37), (37, 38), (38, 38)],
     ),
 ];
-const CHINESE_SENIOR_TASKS: [(&str, u16, u16); 18] = [
-    ("整本书阅读与研讨", 13, 15),
-    ("当代文化参与", 15, 16),
-    ("跨媒介阅读与交流", 16, 17),
-    ("语言积累、梳理与探究", 18, 19),
-    ("文学阅读与写作", 19, 21),
-    ("思辨性阅读与表达", 21, 22),
-    ("实用性阅读与交流", 22, 23),
-    ("中华传统文化经典研习", 23, 24),
-    ("中国革命传统作品研习", 24, 26),
-    ("中国现当代作家作品研习", 26, 27),
-    ("外国作家作品研习", 27, 28),
-    ("科学与文化论著研习", 28, 29),
-    ("汉字汉语专题研讨", 29, 30),
-    ("中华传统文化专题研讨", 30, 31),
-    ("中国革命传统作品专题研讨", 31, 32),
-    ("中国现当代作家作品专题研讨", 32, 33),
-    ("跨文化专题研讨", 33, 34),
-    ("学术论著专题研讨", 34, 35),
+const CHINESE_SENIOR_TASKS: [(&str, &[PrintedPageSpan]); 18] = [
+    (
+        "整本书阅读与研讨",
+        &[(13, 13), (13, 14), (14, 14), (14, 14), (14, 14)],
+    ),
+    ("当代文化参与", &[(15, 15), (15, 15), (15, 16)]),
+    (
+        "跨媒介阅读与交流",
+        &[(17, 17), (17, 17), (17, 17), (17, 17)],
+    ),
+    (
+        "语言积累、梳理与探究",
+        &[(18, 18), (18, 18), (18, 18), (18, 18), (18, 18)],
+    ),
+    ("文学阅读与写作", &[(20, 20), (20, 20), (20, 20), (20, 20)]),
+    ("思辨性阅读与表达", &[(21, 21), (21, 21), (21, 21)]),
+    ("实用性阅读与交流", &[(22, 22), (22, 22), (22, 22)]),
+    (
+        "中华传统文化经典研习",
+        &[(23, 23), (23, 23), (23, 23), (23, 24), (24, 24)],
+    ),
+    ("中国革命传统作品研习", &[(25, 25), (25, 25), (25, 25)]),
+    (
+        "中国现当代作家作品研习",
+        &[(26, 26), (26, 26), (26, 26), (26, 26)],
+    ),
+    ("外国作家作品研习", &[(27, 27), (27, 27), (27, 27)]),
+    ("科学与文化论著研习", &[(28, 28), (28, 28)]),
+    ("汉字汉语专题研讨", &[(29, 29), (29, 29), (29, 29)]),
+    ("中华传统文化专题研讨", &[(30, 30), (30, 30), (30, 30)]),
+    ("中国革命传统作品专题研讨", &[(31, 31), (31, 31), (31, 31)]),
+    (
+        "中国现当代作家作品专题研讨",
+        &[(32, 32), (32, 32), (33, 33)],
+    ),
+    ("跨文化专题研讨", &[(33, 33), (33, 33), (33, 33)]),
+    ("学术论著专题研讨", &[(34, 34), (34, 34), (34, 34)]),
 ];
 
 fn check_senior_chinese_objectives(graph: &Catalog, requirements: &[Requirement]) -> Result<()> {
@@ -790,13 +808,20 @@ fn check_senior_chinese_objectives(graph: &Catalog, requirements: &[Requirement]
             row.section
         );
     }
-    for (index, (name, first, last)) in CHINESE_SENIOR_TASKS.into_iter().enumerate() {
-        let section = format!("任务群 {} · {name}（第 {first}–{last} 页）", index + 1);
-        let row = sections
-            .remove(section.as_str())
-            .with_context(|| format!("缺少高中语文 {section}"))?;
-        check_senior_chinese_reference(row, first, last)?;
-    }
+    let tasks = CHINESE_SENIOR_TASKS
+        .into_iter()
+        .enumerate()
+        .flat_map(|(group, (unit, spans))| {
+            spans.iter().enumerate().map(move |(item, &(first, last))| {
+                (
+                    format!("任务群 {} · {unit}第{}项", group + 1, item + 1),
+                    "学习任务群",
+                    unit,
+                    first,
+                    last,
+                )
+            })
+        });
     let quality = CHINESE_SENIOR_QUALITY
         .into_iter()
         .flat_map(|(volume, spans)| {
@@ -823,7 +848,7 @@ fn check_senior_chinese_objectives(graph: &Catalog, requirements: &[Requirement]
                     )
                 })
         });
-    for (section, volume, unit, first, last) in quality.chain(learning) {
+    for (section, volume, unit, first, last) in tasks.chain(quality).chain(learning) {
         let row = sections
             .remove(section.as_str())
             .with_context(|| format!("缺少高中语文 {section}"))?;
@@ -835,7 +860,7 @@ fn check_senior_chinese_objectives(graph: &Catalog, requirements: &[Requirement]
                     .observation
                     .as_deref()
                     .is_some_and(|text| !text.trim().is_empty()),
-            "高中语文 {section} 需按水平或课程登记并附观察记录"
+            "高中语文 {section} 需按任务、水平或课程登记并附观察记录"
         );
         let scoped = placements
             .remove(section.as_str())
@@ -1404,6 +1429,17 @@ mod tests {
             serde_json::from_str(include_str!("../content/standards/chinese.json")).unwrap();
         let requirements = register.get_mut("zh-senior-2025").unwrap();
         check_senior_chinese_objectives(&graph, requirements).unwrap();
+        let novel = requirements
+            .iter()
+            .position(|row| row.section == "任务群 1 · 整本书阅读与研讨第2项")
+            .unwrap();
+        assert!(requirements[novel].preparation_only);
+        let pages = requirements[novel].printed_pages.replace(vec![13]);
+        assert!(
+            check_senior_chinese_objectives(&graph, requirements)
+                .is_err_and(|error| error.to_string().contains("原件页码不符"))
+        );
+        requirements[novel].printed_pages = pages;
         let reasoning = requirements
             .iter()
             .position(|row| row.section == "学业质量水平一 · 思维发展与提升")
