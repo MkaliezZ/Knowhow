@@ -19,7 +19,7 @@
 
 ## 第一学段（1–2 年级）· 给新同学带路
 
-统编语文一年级上、下册的入学活动、识字、拼音、阅读、语文园地和附表已接入第一学段要求。可按课与栏目选练，并参照课堂观察项记录说话、书写和朗读。[一年级上册教材对照](../textbooks/chinese-primary-pep-grade1-upper.md) · [一年级下册教材对照](../textbooks/chinese-primary-pep-grade1-lower.md)
+统编语文一年级上、下册及二年级上册已接入第一学段要求。可按课与栏目选练，并参照课堂观察项记录说话、书写和朗读。二年级上册为部首查字、词表复查、写话和读故事补充了对应题组。[一年级上册教材对照](../textbooks/chinese-primary-pep-grade1-upper.md) · [一年级下册教材对照](../textbooks/chinese-primary-pep-grade1-lower.md) · [二年级上册教材对照](../textbooks/chinese-primary-pep-grade2-upper.md)
 
 准备三张校园用字卡（`借书`、`还书`、`门外等候`）、一张画了两扇门的图和一个田字格。老师只口头说一次：“把蓝色书签放到靠窗的门旁，再去还书。”同伴在图上指出位置，没听清哪扇门时问一个具体的问题。换成“把白色纸卡交给门外的小禾”，再次核对地点、人物和动作。
 

@@ -1129,11 +1129,14 @@ pub const CHINESE_PRIMARY_PEP_GRADE1_UPPER: &str =
     include_str!("../content/textbooks/chinese-primary-pep-grade1-upper.json");
 pub const CHINESE_PRIMARY_PEP_GRADE1_LOWER: &str =
     include_str!("../content/textbooks/chinese-primary-pep-grade1-lower.json");
+pub const CHINESE_PRIMARY_PEP_GRADE2_UPPER: &str =
+    include_str!("../content/textbooks/chinese-primary-pep-grade2-upper.json");
 
 struct ChinesePrimaryPepVolume {
     title: &'static str,
     resource: &'static str,
     revision: &'static str,
+    grade: u8,
     topic_grades: [u8; 2],
     // Unit name, printed extent, practice entrances, lesson kind and lesson count.
     units: &'static [(&'static str, PrintedPageSpan, usize, &'static str, usize)],
@@ -1143,6 +1146,7 @@ const CHINESE_PRIMARY_GRADE1_UPPER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     title: "一年级上册",
     resource: "1c73b348-e8b6-47d6-84b0-6dbacbe28268",
     revision: "1787022982266",
+    grade: 1,
     topic_grades: [1, 2],
     units: &[
         ("入学教育", (2, 7), 4, "入学活动", 4),
@@ -1162,6 +1166,7 @@ const CHINESE_PRIMARY_GRADE1_LOWER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     title: "一年级下册",
     resource: "b87e153f-a64c-451a-aa6c-6ed9ac7d6821",
     revision: "1772437264666",
+    grade: 1,
     topic_grades: [1, 4],
     units: &[
         ("第一单元 识字", (2, 15), 13, "识字课", 4),
@@ -1176,7 +1181,26 @@ const CHINESE_PRIMARY_GRADE1_LOWER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     ],
 };
 
-pub fn chinese_primary_pep_grade1_textbooks(graph: &Catalog) -> Result<[usize; 2]> {
+const CHINESE_PRIMARY_GRADE2_UPPER: ChinesePrimaryPepVolume = ChinesePrimaryPepVolume {
+    title: "二年级上册",
+    resource: "2ce8f153-7bff-4c97-b6db-9aac414fea19",
+    revision: "1787022982823",
+    grade: 2,
+    topic_grades: [1, 5],
+    units: &[
+        ("第一单元 阅读", (1, 15), 12, "课文", 3),
+        ("第二单元 识字", (16, 27), 8, "识字课", 4),
+        ("第三单元 阅读", (28, 38), 13, "课文", 3),
+        ("第四单元 阅读", (39, 53), 16, "课文", 4),
+        ("第五单元 阅读", (54, 66), 12, "课文", 3),
+        ("第六单元 阅读", (67, 80), 10, "课文", 4),
+        ("第七单元 阅读", (81, 94), 13, "课文", 3),
+        ("第八单元 阅读", (95, 107), 13, "课文", 3),
+        ("附表", (108, 118), 3, "附表", 3),
+    ],
+};
+
+pub fn chinese_primary_pep_textbooks(graph: &Catalog) -> Result<[usize; 3]> {
     Ok([
         check_chinese_primary_pep_textbook(
             graph,
@@ -1187,6 +1211,11 @@ pub fn chinese_primary_pep_grade1_textbooks(graph: &Catalog) -> Result<[usize; 2
             graph,
             CHINESE_PRIMARY_PEP_GRADE1_LOWER,
             &CHINESE_PRIMARY_GRADE1_LOWER,
+        )?,
+        check_chinese_primary_pep_textbook(
+            graph,
+            CHINESE_PRIMARY_PEP_GRADE2_UPPER,
+            &CHINESE_PRIMARY_GRADE2_UPPER,
         )?,
     ])
 }
@@ -1277,6 +1306,8 @@ fn check_chinese_primary_pep_textbook(
                                 | "日积月累"
                                 | "拓展活动"
                                 | "古诗"
+                                | "我爱阅读"
+                                | "写话"
                         ),
                 "小学语文教材 {label} 缺分类、学习目标或观察记录"
             );
@@ -1295,7 +1326,7 @@ fn check_chinese_primary_pep_textbook(
                 ChinesePracticeScope {
                     volume: &book.volume,
                     unit,
-                    grades: [1, 1],
+                    grades: [volume.grade, volume.grade],
                     topic_grades: volume.topic_grades,
                     band: "小学",
                     sources: &[&book.source, "moe-chinese-2022", "primary-chinese"],
@@ -2201,8 +2232,8 @@ mod tests {
     fn primary_chinese_textbook_rejects_bad_page_and_senior_learning_content() {
         let graph = Catalog::embedded().unwrap();
         assert_eq!(
-            chinese_primary_pep_grade1_textbooks(&graph).unwrap(),
-            [89, 93]
+            chinese_primary_pep_textbooks(&graph).unwrap(),
+            [89, 93, 100]
         );
         let mut book: serde_json::Value =
             serde_json::from_str(CHINESE_PRIMARY_PEP_GRADE1_UPPER).unwrap();
