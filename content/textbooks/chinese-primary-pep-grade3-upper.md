@@ -5,7 +5,7 @@
 
 本册有 97 个选练入口，包含 19 篇精读课文、7 篇略读课文、6 首逐首设入口的课内古诗、8 次习作、4 次口语交际、两篇习作例文、快乐读书吧及三张附表等。入口关联课标第二学段 33 项要求、52 个知识点和 152 道去重诊断题。其中新增 22 个知识点、144 道独立编写的基础题与迁移题。
 
-48 个入口的两道题用于准备，实际的默读、临写、口语交流、整本书阅读和习作质量结合课堂观察与作品判断。识字表、写字表和词语表各列 250 项，本轮配的是查表、回查课文和自查题组，逐字逐词题证待补。
+48 个入口的两道题用于准备，实际的默读、临写、口语交流、整本书阅读和习作质量结合课堂观察与作品判断。本册另有 777 个附表专项入口和 1,554 道独立编写的诊断题，与上述 97 个栏目入口分开统计。
 
 新增 22 条辅助先修关系，其中 11 条跨学科。例如先学数学中用地标复核顺序，再画童话中的行进图；先用科学记录同一地点的时间，再用颜色、触感和声音描写同一处秋景。
 
@@ -150,3 +150,13 @@
 | 识字表 | [109–111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/114.jpg) | 按各课回查本册 250 个识字目标，分辨多音字标记。 | 选择一课的字卡，再从课文找接着它读的词加以核对。 |
 | 写字表 | [112–113](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/117.jpg) | 按课回查本册 250 个写字目标，检查写法和占格。 | 选同课两个不同结构字照样临写，注明改过的笔画或部件位置。 |
 | 词语表 | [114–116](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/119.jpg) | 按课回查本册 250 个词语，并用原句验证它们在篇里的意思。 | 各挑两词找到原句，再写一句新句子核对自己是否会用。 |
+
+### 附表逐字逐词诊断
+
+| 表 | 印刷页与原页 | 逐项练习 |
+| --- | --- | --- |
+| 识字表 | [109](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/114.jpg) · [110](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/115.jpg) · [111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/116.jpg) | 250 个新认读字先在词语中辨音，再根据新语境和读音选字。27 个蓝色多音复习项分别用两个语境辨读，例如「手臂」里的「臂」读 bì，「胳臂」里的「臂」在本册读轻声 bei。 |
+| 写字表 | [112](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/117.jpg) · [113](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/118.jpg) | 250 个字各有一道选字题和一道独立补字题。纸笔练习对照原页范字，看笔顺、笔画、部件位置和占格。 |
+| 词语表 | [114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/119.jpg) · [115](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/120.jpg) · [116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/121.jpg) | 250 个词各有一道按释义选词题和一道新语境选词题。 |
+
+接口 `GET /api/practice/chinese-primary-pep-grade3-upper` 返回 `recognition_practice`、`writing_practice`、`word_practice` 和 `writing_observation`。选练时传入 `subject=语文`、`grade=3`、`band=小学`、`edition=统编语文（义教修订教材）`、`volume=三年级上册`，并将条目的 `section` 作为 `scope.unit`，例如「多音 · 臂」「写字 · 笛」和「词语 · 井然有序」。
