@@ -1172,6 +1172,8 @@ pub const CHINESE_JUNIOR_PEP_GRADE8_UPPER: &str =
     include_str!("../content/textbooks/chinese-junior-pep-grade8-upper.json");
 pub const CHINESE_JUNIOR_PEP_GRADE8_LOWER: &str =
     include_str!("../content/textbooks/chinese-junior-pep-grade8-lower.json");
+pub const CHINESE_JUNIOR_PEP_GRADE9_UPPER: &str =
+    include_str!("../content/textbooks/chinese-junior-pep-grade9-upper.json");
 
 struct ChineseCompulsoryPepVolume {
     title: &'static str,
@@ -1511,7 +1513,25 @@ const CHINESE_JUNIOR_GRADE8_LOWER: ChineseCompulsoryPepVolume = ChineseCompulsor
     ],
 };
 
-pub fn chinese_junior_pep_textbooks(graph: &Catalog) -> Result<[usize; 4]> {
+const CHINESE_JUNIOR_GRADE9_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    title: "九年级上册",
+    resource: "a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11",
+    revision: "1787023080892",
+    image_offset: 7,
+    grade: 9,
+    topic_grades: [7, 9],
+    practice_tables: &[],
+    units: &[
+        ("第一单元", (1, 20), 11, "课文", 6),
+        ("第二单元", (21, 48), 12, "课文", 4),
+        ("第三单元", (49, 66), 14, "课文", 4),
+        ("第四单元", (67, 110), 10, "课文", 4),
+        ("第五单元", (111, 134), 10, "课文", 4),
+        ("第六单元", (135, 160), 18, "课文", 5),
+    ],
+};
+
+pub fn chinese_junior_pep_textbooks(graph: &Catalog) -> Result<[usize; 5]> {
     Ok([
         check_chinese_compulsory_pep_textbook(
             graph,
@@ -1532,6 +1552,11 @@ pub fn chinese_junior_pep_textbooks(graph: &Catalog) -> Result<[usize; 4]> {
             graph,
             CHINESE_JUNIOR_PEP_GRADE8_LOWER,
             &CHINESE_JUNIOR_GRADE8_LOWER,
+        )?,
+        check_chinese_compulsory_pep_textbook(
+            graph,
+            CHINESE_JUNIOR_PEP_GRADE9_UPPER,
+            &CHINESE_JUNIOR_GRADE9_UPPER,
         )?,
     ])
 }
@@ -2824,7 +2849,7 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         assert_eq!(
             chinese_junior_pep_textbooks(&graph).unwrap(),
-            [108, 103, 100, 76]
+            [108, 103, 100, 76, 75]
         );
         let mut book: serde_json::Value =
             serde_json::from_str(CHINESE_JUNIOR_PEP_GRADE7_UPPER).unwrap();
