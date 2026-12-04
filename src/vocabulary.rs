@@ -1,5 +1,6 @@
 use crate::catalog::{
-    AnswerKey, Catalog, Edition, PEP_FIVE_LOWER_PDF, PEP_FIVE_UPPER_ASSET, Topic,
+    AnswerKey, Catalog, Edition, PEP_FIVE_LOWER_PDF, PEP_FIVE_UPPER_ASSET, PEP_FOUR_LOWER_ASSET,
+    Topic,
 };
 use anyhow::{Context, Result, ensure};
 use serde::{Deserialize, Serialize};
@@ -358,6 +359,7 @@ pub struct Audit {
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
+    pub pep_lower_grade_4_words: IndexedLexicon,
     pub pep_upper_grade_5_words: IndexedLexicon,
     pub pep_lower_grade_5_words: IndexedLexicon,
     pub pep_upper_grade_6_words: IndexedLexicon,
@@ -488,6 +490,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &PEP_UPPER_GRADE_6_PAST_VERBS,
             include_str!("../content/textbooks/english-primary-pep-grade6-upper-verbs.json"),
         )?,
+        pep_lower_grade_4_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_4_WORDS)?,
         pep_upper_grade_5_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_5_WORDS)?,
         pep_lower_grade_5_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_5_WORDS)?,
         pep_upper_grade_6_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_6_WORDS)?,
@@ -1229,10 +1232,59 @@ struct IndexedAppendixBook {
     proper_pages: Option<RangeInclusive<u16>>,
     alphabetical_pages: RangeInclusive<u16>,
     alphabetical_only: &'static [&'static str],
+    primary_only: &'static [&'static str],
     word_count: usize,
     printed_entries: &'static [usize],
     vocabulary_json: &'static str,
 }
+
+const PEP_LOWER_GRADE_4_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "人教版 PEP 四下",
+    edition: PEP_PRIMARY_EDITION,
+    grade: 4,
+    volume: "四年级下册",
+    asset: PEP_FOUR_LOWER_ASSET,
+    page_offset: 5,
+    word_pages: 80..=82,
+    proper_pages: None,
+    alphabetical_pages: 83..=85,
+    alphabetical_only: &[],
+    primary_only: &[
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten",
+        "eleven",
+        "twelve",
+        "thirteen",
+        "fourteen",
+        "fifteen",
+        "sixteen",
+        "seventeen",
+        "eighteen",
+        "nineteen",
+        "twenty",
+        "thirty",
+        "forty",
+        "fifty",
+        "sixty",
+        "seventy",
+        "eighty",
+        "ninety",
+        "hundred",
+    ],
+    word_count: 139,
+    printed_entries: &[41, 49, 49, 35, 36, 40],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-primary-pep-grade4-lower-vocabulary.json"
+    ),
+};
 
 const PEP_UPPER_GRADE_5_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     label: "人教版 PEP 五上",
@@ -1245,6 +1297,7 @@ const PEP_UPPER_GRADE_5_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: None,
     alphabetical_pages: 83..=86,
     alphabetical_only: &["everything"],
+    primary_only: &[],
     word_count: 120,
     printed_entries: &[35, 46, 38, 28, 39, 39, 14],
     vocabulary_json: include_str!(
@@ -1263,6 +1316,7 @@ const PEP_LOWER_GRADE_5_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: None,
     alphabetical_pages: 85..=88,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 141,
     printed_entries: &[43, 46, 46, 6, 35, 39, 42, 25],
     vocabulary_json: include_str!(
@@ -1281,6 +1335,7 @@ const PEP_UPPER_GRADE_6_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: None,
     alphabetical_pages: 85..=88,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 143,
     printed_entries: &[32, 47, 52, 13, 37, 34, 44, 28],
     vocabulary_json: include_str!(
@@ -1299,6 +1354,7 @@ const FLTRP_UPPER_GRADE_8: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: Some(139..=140),
     alphabetical_pages: 141..=148,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 386,
     printed_entries: &[50, 47, 49, 54, 55, 44, 44, 40, 11],
     vocabulary_json: include_str!(
@@ -1317,6 +1373,7 @@ const FLTRP_LOWER_GRADE_8: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: Some(142..=143),
     alphabetical_pages: 144..=148,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 257,
     printed_entries: &[47, 57, 56, 51, 29, 18, 53, 41, 43, 48, 26],
     vocabulary_json: include_str!(
@@ -1335,6 +1392,7 @@ const FLTRP_UPPER_GRADE_9: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: Some(144..=144),
     alphabetical_pages: 145..=151,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 253,
     printed_entries: &[41, 37, 38, 43, 42, 36, 17, 36, 34, 37, 33, 37, 42, 17],
     vocabulary_json: include_str!(
@@ -1353,6 +1411,7 @@ const FLTRP_54_UPPER_GRADE_6: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: Some(106..=107),
     alphabetical_pages: 108..=118,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 430,
     printed_entries: &[
         31, 33, 37, 38, 37, 36, 39, 35, 39, 39, 36, 30, 31, 34, 33, 36, 30, 31, 33, 35, 37, 35, 29,
@@ -1373,6 +1432,7 @@ const FLTRP_54_LOWER_GRADE_6: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: Some(114..=116),
     alphabetical_pages: 117..=127,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 401,
     printed_entries: &[
         32, 31, 35, 39, 40, 36, 33, 38, 35, 26, 29, 24, 3, 29, 37, 31, 32, 31, 26, 29, 33, 34, 37,
@@ -1394,6 +1454,7 @@ const FLTRP_54_UPPER_GRADE_7: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: Some(118..=120),
     alphabetical_pages: 121..=129,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 443,
     printed_entries: &[
         35, 41, 52, 51, 51, 52, 49, 44, 29, 26, 13, 41, 50, 44, 44, 41, 46, 51, 43, 15,
@@ -1414,6 +1475,7 @@ const FLTRP_54_LOWER_GRADE_7: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: Some(117..=118),
     alphabetical_pages: 119..=125,
     alphabetical_only: &["frozen", "population", "practise"],
+    primary_only: &[],
     word_count: 282,
     printed_entries: &[
         33, 38, 44, 37, 36, 40, 17, 25, 9, 37, 37, 35, 34, 42, 42, 22,
@@ -1434,6 +1496,7 @@ const FLTRP_54_UPPER_GRADE_8: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: Some(117..=118),
     alphabetical_pages: 119..=126,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 236,
     printed_entries: &[
         27, 29, 33, 29, 31, 34, 25, 22, 6, 23, 30, 28, 25, 28, 31, 28, 15,
@@ -1454,6 +1517,7 @@ const FLTRP_54_GRADE_9: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: Some(150..=152),
     alphabetical_pages: 153..=163,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 258,
     printed_entries: &[
         19, 20, 22, 24, 24, 23, 25, 22, 20, 6, 15, 21, 17, 15, 18, 19, 21, 18, 18, 17, 21, 21, 25,
@@ -1475,6 +1539,7 @@ const SHANGHAI_GRADE_6_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: None,
     alphabetical_pages: 140..=145,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 276,
     printed_entries: &[51, 55, 54, 50, 54, 13, 46, 49, 45, 54, 55, 27],
     vocabulary_json: include_str!(
@@ -1493,6 +1558,7 @@ const SHANGHAI_GRADE_6_LOWER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: None,
     alphabetical_pages: 124..=129,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 256,
     printed_entries: &[47, 54, 54, 51, 50, 46, 45, 47, 49, 55, 14],
     vocabulary_json: include_str!(
@@ -1511,6 +1577,7 @@ const SHANGHAI_GRADE_7_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: None,
     alphabetical_pages: 146..=150,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 255,
     printed_entries: &[57, 64, 63, 61, 10, 53, 58, 53, 60, 31],
     vocabulary_json: include_str!(
@@ -1529,6 +1596,7 @@ const SHANGHAI_GRADE_7_LOWER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: None,
     alphabetical_pages: 134..=139,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 278,
     printed_entries: &[51, 57, 58, 56, 56, 51, 56, 50, 47, 55, 19],
     vocabulary_json: include_str!(
@@ -1547,6 +1615,7 @@ const SHANGHAI_GRADE_8_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: None,
     alphabetical_pages: 140..=145,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 260,
     printed_entries: &[48, 51, 50, 47, 47, 17, 48, 46, 46, 46, 54, 20],
     vocabulary_json: include_str!(
@@ -1565,6 +1634,7 @@ const SHANGHAI_GRADE_8_LOWER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: None,
     alphabetical_pages: 133..=137,
     alphabetical_only: &["excite"],
+    primary_only: &[],
     word_count: 209,
     printed_entries: &[49, 51, 54, 54, 44, 52, 46, 49, 18],
     vocabulary_json: include_str!(
@@ -1583,6 +1653,7 @@ const SHANGHAI_GRADE_9_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     proper_pages: None,
     alphabetical_pages: 137..=141,
     alphabetical_only: &[],
+    primary_only: &[],
     word_count: 199,
     printed_entries: &[47, 46, 48, 54, 4, 47, 42, 48, 51, 11],
     vocabulary_json: include_str!(
@@ -1803,6 +1874,7 @@ fn audit_indexed_lexicon(
             && book
                 .alphabetical_only
                 .iter()
+                .chain(book.primary_only)
                 .all(|&word| inventory.words.contains_key(word))
             && inventory.pages.keys().copied().eq(book.vocabulary_pages()),
         "{label}附录的印刷页范围与词项总数不符"
@@ -1830,7 +1902,7 @@ fn audit_indexed_lexicon(
                     .alphabetical_text_pages
                     .iter()
                     .all(|&p| p > 0 && p < *book.word_pages.start())
-                && if proper.is_some() {
+                && if proper.is_some() || book.primary_only.contains(&word.as_str()) {
                     row.alphabetical_page.is_none() && row.alphabetical_text_pages.is_empty()
                 } else {
                     row.alphabetical_page
@@ -2773,6 +2845,34 @@ mod tests {
             .is_err_and(|err| err
                 .to_string()
                 .contains("动词 write 的年级、课标、原页或两类题组不符"))
+        );
+    }
+
+    #[test]
+    fn pep_four_lower_keeps_numerals_out_of_the_alphabetical_index() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let words = &report.pep_lower_grade_4_words;
+        assert_eq!(words.words.with_pair, 139);
+        assert_eq!(words.words.by_printed_page[&82], 49);
+        assert_eq!(words.alphabetical_references, 111);
+
+        let book = &super::PEP_LOWER_GRADE_4_WORDS;
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("词项 · forty")
+            })
+            .unwrap();
+        scope.unit = Some(super::FLTRP_ALPHABETICAL.into());
+        scope.chapter = Some("字母表 · forty".into());
+        assert!(
+            audit_indexed_lexicon(&graph, &report.terms, book)
+                .is_err_and(|err| err.to_string().contains("缺少 forty 的 A–Z 原页"))
         );
     }
 

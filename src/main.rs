@@ -103,6 +103,11 @@ async fn main() -> Result<()> {
                     appendix.verbs.expected,
                 );
             }
+            let words = &vocabulary.pep_lower_grade_4_words;
+            println!(
+                "人教版 PEP 四下附录：单元词项与数词 {}/{} 项，A–Z 原页 {} 项",
+                words.words.with_pair, words.words.expected, words.alphabetical_references,
+            );
             println!("人教版 PEP 四下附录：6 首歌曲、31 个常用表达条目及 5 项语音练习已核对");
             let words = &vocabulary.pep_upper_grade_5_words;
             println!(

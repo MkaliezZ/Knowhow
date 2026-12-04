@@ -6,6 +6,8 @@ use unicode_normalization::UnicodeNormalization;
 pub const TARGET_TOPICS: usize = 4232;
 pub const BENCHMARK_QUESTIONS: usize = 17092;
 pub const MAX_TYPED_ANSWER_CHARS: usize = 150;
+pub(crate) const PEP_FOUR_LOWER_ASSET: &str =
+    "18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178";
 pub(crate) const PEP_FIVE_UPPER_ASSET: &str =
     "9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455";
 pub(crate) const PEP_FIVE_LOWER_PDF: &str =
@@ -404,7 +406,7 @@ const PEP_FOUR_LOWER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook
     ),
     page_url: |page| {
         format!(
-            "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/{}.jpg",
+            "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{PEP_FOUR_LOWER_ASSET}/transcode/image/{}.jpg",
             page + 5
         )
     },
