@@ -326,7 +326,14 @@ impl Session {
             self.remaining.retain(|queued| queued != topic);
             if self.mastery(topic) != Mastery::Demonstrated {
                 for id in graph.required(topic) {
-                    if !self.evidence.contains_key(id) && self.question_id(graph, id).is_some() {
+                    // A chapter's curated questions share its budget. Out-of-scope prerequisites
+                    // remain available through the learning path in the report.
+                    let in_scope = self.chapter_questions.is_empty()
+                        || self.focus.iter().any(|selected| selected == id);
+                    if in_scope
+                        && !self.evidence.contains_key(id)
+                        && self.question_id(graph, id).is_some()
+                    {
                         self.remaining.retain(|queued| queued != id);
                         self.remaining.push_front(id.to_owned());
                     }
@@ -624,6 +631,53 @@ mod tests {
         }
         let topic_only = Session::start(&graph, vec![shared_topic.into()], 2, None).unwrap();
         assert!(topic_only.chapter_questions.is_empty());
+    }
+
+    #[test]
+    fn chapter_diagnosis_leaves_outside_prerequisites_in_the_learning_path() {
+        let graph = Catalog::embedded().unwrap();
+        let scope = Filter {
+            subject: Some("语文".into()),
+            grade: Some(7),
+            edition: Some("义务教育语文课程标准（2025年修订）".into()),
+            volume: Some("第四学段".into()),
+            unit: Some("第四学段 · 表达与交流第5项".into()),
+            ..Filter::default()
+        };
+        let mut session = Session::start_in_scope(&graph, &scope, 6, Some(1)).unwrap();
+        let questions: BTreeSet<_> = session
+            .chapter_questions
+            .values()
+            .flatten()
+            .cloned()
+            .collect();
+        let prerequisite = "chinese.dunhao-versus-comma-units";
+        assert!(
+            graph
+                .required("chinese.parallel-clause-punctuation-level")
+                .any(|id| id == prerequisite)
+        );
+        for _ in 0..questions.len() {
+            let question = session.next(&graph).unwrap();
+            assert!(questions.contains(&question.id));
+            let AnswerKey::Choice { options, correct } = &question.key else {
+                panic!("本条款的诊断题应提供选项");
+            };
+            assert!(
+                !submit(
+                    &mut session,
+                    &graph,
+                    &options[(correct + 1) % options.len()],
+                    false
+                )
+                .correct
+            );
+        }
+        assert!(session.next(&graph).is_none());
+        let report = session.report(&graph);
+        assert_eq!(report.answered, questions.len());
+        assert_eq!(report.topics[prerequisite], Mastery::Unseen);
+        assert!(report.learning_path.iter().any(|id| id == prerequisite));
     }
 
     #[test]
