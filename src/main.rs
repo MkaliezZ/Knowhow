@@ -128,6 +128,7 @@ async fn main() -> Result<()> {
                 );
             }
             for (volume, reference) in [
+                ("八上", &vocabulary.shanghai_54_upper_grade_8_reference),
                 ("八下", &vocabulary.shanghai_54_lower_grade_8_reference),
                 ("九上", &vocabulary.shanghai_54_upper_grade_9_reference),
             ] {

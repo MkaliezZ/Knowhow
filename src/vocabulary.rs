@@ -19,6 +19,8 @@ const FLTRP_ALPHABETICAL: &str = "附录 A–Z";
 const FLTRP_IRREGULAR_VERBS: &str = "附录不规则动词";
 const FLTRP_LOWER_GRADE_7_PREVIOUS: &str = "不规则动词 · 第154页参照";
 const SHANGHAI_FIVE_FOUR_EDITION: &str = "沪教版初中英语（五四学制·新教材）";
+const SHANGHAI_GRADE_8_UPPER_ASSET: &str =
+    "dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393";
 const SHANGHAI_GRADE_8_LOWER_ASSET: &str =
     "a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975";
 const SHANGHAI_GRADE_9_UPPER_ASSET: &str =
@@ -74,6 +76,20 @@ struct ShanghaiReferenceBook {
     last_proper_body_page: u16,
     last_glossary_body_page: u16,
 }
+
+const SHANGHAI_GRADE_8_UPPER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenceBook {
+    volume: "八年级上册",
+    grade: 8,
+    asset: SHANGHAI_GRADE_8_UPPER_ASSET,
+    inventory: include_str!(
+        "../content/textbooks/english-junior-shanghai-54-grade8-upper-reference.json"
+    ),
+    first_page: 146,
+    entries_by_page: [26, 5, 6, 3, 2],
+    proper_nouns: 13,
+    last_proper_body_page: 97,
+    last_glossary_body_page: 97,
+};
 
 const SHANGHAI_GRADE_8_LOWER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenceBook {
     volume: "八年级下册",
@@ -238,6 +254,7 @@ pub struct Audit {
     pub fltrp_54_lower_grade_7_verbs: AppendixLevel,
     pub fltrp_54_upper_grade_8_verbs: AppendixLevel,
     pub fltrp_54_grade_9: IndexedLexicon,
+    pub shanghai_54_upper_grade_8_reference: AppendixLevel,
     pub shanghai_54_lower_grade_8_reference: AppendixLevel,
     pub shanghai_54_lower_grade_8_words: IndexedLexicon,
     pub shanghai_54_upper_grade_9_reference: AppendixLevel,
@@ -355,6 +372,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             include_str!("../content/textbooks/english-junior-fltrp-54-grade8-upper-verbs.json"),
         )?,
         fltrp_54_grade_9: audit_indexed_lexicon(graph, &terms, &FLTRP_54_GRADE_9)?,
+        shanghai_54_upper_grade_8_reference: audit_shanghai_reference_appendix(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_8_UPPER_REFERENCE,
+        )?,
         shanghai_54_lower_grade_8_reference: audit_shanghai_reference_appendix(
             graph,
             &terms,
@@ -2262,6 +2284,46 @@ mod tests {
                 &super::SHANGHAI_GRADE_8_LOWER_REFERENCE,
             )
             .is_err_and(|error| error.to_string().contains("年级、课标、原页不符"))
+        );
+    }
+
+    #[test]
+    fn shanghai_grade_eight_upper_glossary_uses_its_own_printed_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let appendix = &report.shanghai_54_upper_grade_8_reference;
+        assert_eq!(appendix.with_pair, 42);
+        assert_eq!(appendix.by_printed_page[&146], 26);
+
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == super::SHANGHAI_FIVE_FOUR_EDITION
+                    && scope.volume == "八年级上册"
+                    && scope.chapter.as_deref() == Some("术语 · linking of sounds")
+            })
+            .unwrap();
+        assert!(
+            scope
+                .diagnostic_questions
+                .iter()
+                .all(|id| graph.questions[id].audio.is_some())
+        );
+        scope.reference = scope
+            .reference
+            .as_deref()
+            .map(|url| url.replace("153.jpg", "154.jpg"));
+        assert!(
+            super::audit_shanghai_reference_appendix(
+                &graph,
+                &report.terms,
+                &super::SHANGHAI_GRADE_8_UPPER_REFERENCE,
+            )
+            .is_err_and(|error| error
+                .to_string()
+                .contains("年级、课标、原页不符 linking of sounds"))
         );
     }
 

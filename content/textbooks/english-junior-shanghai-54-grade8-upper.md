@@ -2,7 +2,7 @@
 
 上海教育出版社出版。国家中小学智慧教育平台将本册列为根据 2022 年版课标修订，2026 年 8 月 27 日上架。诊断题对应义务教育英语 2025 年修订课标，题干、虚构材料与新增配音脚本由 Knowhow 独立编写。教材图号为印刷页加 7。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dbfcba4a-fe4e-1693-0c18-cabaccfe81cb&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.json) · [版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/3.jpg) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/5.jpg)
 
-筛选「英语」「初中」「八年级」「沪教版初中英语（五四学制·新教材）」「八年级上册」再选择栏目。已登记 86 个练习入口，关联 43 个知识点、134 道唯一诊断题和 20 段录音。每个入口都有基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语八年级上册诊断音频)
+筛选「英语」「初中」「八年级」「沪教版初中英语（五四学制·新教材）」「八年级上册」再选择栏目。已登记 128 个练习入口，关联 55 个知识点、218 道唯一诊断题和 24 段录音。每个入口都有基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语八年级上册诊断音频)
 
 ## Unit 1 Water
 
@@ -135,6 +135,18 @@
 | Grammar file · 原因状语从句 | 用 if 和 because 区分行动条件与已有原因 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/138.jpg) |
 | Grammar file · 行动的条件 | 用真实条件句表达未来可能性 | [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/139.jpg) |
 
+### 专名、术语与数词
+
+筛选「附录专名」「附录术语」或「附录数词」后可按具体条目练习。原页索引还记录了第 146 页各条目在正文中的定位。 [附录原页索引](english-junior-shanghai-54-grade8-upper-reference.json)
+
+| 印刷原页 | 入口 | 迁移练习 |
+| --- | ---: | --- |
+| [第 146 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/153.jpg) | 26 | 在英文索引中辨认人物、地名、国家及机构简称；根据词法、句法和范读说明术语。 |
+| [第 147 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/154.jpg) | 5 | 用计数单位恢复整十、百位和千位，逐位记录摄氏温度的小数部分。 |
+| [第 148 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/155.jpg) | 6 | 保留零下温度的符号和长度的单位，按所属群体比较百分数，记录分数和带分数。 |
+| [第 149 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/156.jpg) | 3 | 按序数词定位位置，核对两个日期是否一致，区分年份和计数。 |
+| [第 150 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/157.jpg) | 2 | 将早晚整点、半点和正午转换成可安排行程的时刻。 |
+
 ## 课堂取证
 
 - 节水项目留存一日记录、计量单位、共享用水的统计约定及修改倡议后的数据。
@@ -142,4 +154,4 @@
 - 社区比较注明取景点、日期与可复核来源，再观察学生如何说明照片范围和变化原因。
 - 团队与未来单元保存角色轮换、试行结果、现场汇报及下一步修订。
 
-本册登记六个单元的主要栏目、文化角、文学角和代表性语音、语法与词法材料。词表、专名、数词及附录其余栏目待逐项对照。
+第 134–145 页的单元词表及 A–Z、其余尚未登记的附录栏目仍待逐项对照。
