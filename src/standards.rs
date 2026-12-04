@@ -1168,6 +1168,8 @@ pub const CHINESE_PRIMARY_PEP_GRADE5_LOWER_2019: &str =
     include_str!("../content/textbooks/chinese-primary-pep-grade5-lower-2019.json");
 pub const CHINESE_PRIMARY_PEP_GRADE6_UPPER: &str =
     include_str!("../content/textbooks/chinese-primary-pep-grade6-upper.json");
+pub const CHINESE_PRIMARY_PEP_GRADE6_LOWER_2019: &str =
+    include_str!("../content/textbooks/chinese-primary-pep-grade6-lower-2019.json");
 pub const CHINESE_JUNIOR_PEP_GRADE7_UPPER: &str =
     include_str!("../content/textbooks/chinese-junior-pep-grade7-upper.json");
 pub const CHINESE_JUNIOR_PEP_GRADE7_LOWER: &str =
@@ -1529,6 +1531,27 @@ const CHINESE_PRIMARY_GRADE6_UPPER: ChineseCompulsoryPepVolume = ChineseCompulso
     ],
 };
 
+const CHINESE_PRIMARY_GRADE6_LOWER_2019: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: "统编语文（2019年审定教材）",
+    title: "六年级下册",
+    resource: "06422d77-21f1-45c3-b409-fa2947eee424",
+    revision: "1772437268359",
+    image_offset: 5,
+    grade: 6,
+    topic_grades: [3, 6],
+    practice_tables: &[],
+    units: &[
+        ("第一单元", (1, 18), 16, "课文", 4),
+        ("第二单元", (19, 42), 13, "课文", 3),
+        ("第三单元", (43, 56), 8, "课文", 2),
+        ("第四单元", (57, 78), 23, "课文", 4),
+        ("第五单元", (79, 96), 15, "课文", 4),
+        ("第六单元", (97, 110), 13, "综合性学习", 1),
+        ("古诗词诵读", (111, 120), 10, "古诗", 10),
+        ("附表", (121, 123), 2, "附表", 2),
+    ],
+};
+
 const CHINESE_JUNIOR_GRADE7_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
     edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "七年级上册",
@@ -1678,7 +1701,7 @@ pub fn chinese_junior_pep_textbooks(graph: &Catalog) -> Result<[usize; 6]> {
     ])
 }
 
-pub fn chinese_primary_pep_textbooks(graph: &Catalog) -> Result<[usize; 11]> {
+pub fn chinese_primary_pep_textbooks(graph: &Catalog) -> Result<[usize; 12]> {
     Ok([
         check_chinese_compulsory_pep_textbook(
             graph,
@@ -1734,6 +1757,11 @@ pub fn chinese_primary_pep_textbooks(graph: &Catalog) -> Result<[usize; 11]> {
             graph,
             CHINESE_PRIMARY_PEP_GRADE6_UPPER,
             &CHINESE_PRIMARY_GRADE6_UPPER,
+        )?,
+        check_chinese_compulsory_pep_textbook(
+            graph,
+            CHINESE_PRIMARY_PEP_GRADE6_LOWER_2019,
+            &CHINESE_PRIMARY_GRADE6_LOWER_2019,
         )?,
     ])
 }
@@ -2937,7 +2965,7 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         assert_eq!(
             chinese_primary_pep_textbooks(&graph).unwrap(),
-            [89, 93, 100, 102, 97, 104, 109, 96, 98, 96, 101]
+            [89, 93, 100, 102, 97, 104, 109, 96, 98, 96, 101, 100]
         );
         let mut book: serde_json::Value =
             serde_json::from_str(CHINESE_PRIMARY_PEP_GRADE1_UPPER).unwrap();
