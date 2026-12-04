@@ -171,6 +171,11 @@ async fn main() -> Result<()> {
                     lexicon.words.with_pair, lexicon.alphabetical_references
                 );
             }
+            let verbs = &vocabulary.shanghai_54_lower_grade_7_verbs;
+            println!(
+                "沪教版五四学制英语七下附录：不规则动词 {}/{} 项有基础与迁移题",
+                verbs.with_pair, verbs.expected
+            );
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"

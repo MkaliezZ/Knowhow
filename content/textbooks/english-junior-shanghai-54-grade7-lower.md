@@ -198,12 +198,22 @@
 
 词义按教材语境校准。音乐语境中的 rhythm 区分节奏和旋律。交流语境中的 text 表示发消息。自然单元分别处理覆盖率的分母、淡水和水的物态。
 
-全册已登记 716 个练习入口，关联 126 个知识点、810 道唯一诊断题和 36 段录音。
+全册已登记 822 个练习入口，关联 127 个知识点、1,019 道唯一诊断题和 37 段录音。
+
+## 不规则动词
+
+印刷第 144–146 页的 106 个词项均可从「附录不规则动词」选练基础题和迁移题。212 道唯一诊断题中有 9 道新编题和 203 道复用题。登记包含并列的词形，缺少过去分词的情态动词保留空栏。 [不规则动词原页索引](english-junior-shanghai-54-grade7-lower-verbs.json)
+
+| 印刷原页 | 词项 | 核对示例 |
+| --- | ---: | --- |
+| [第 144 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/151.jpg) | 42 | `be` 的不同人称形式，`bear` 的 `born / borne`，`get` 的 `got / gotten`。 |
+| [第 145 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/152.jpg) | 48 | `lay` 与 `lie` 的用法，`must` 在过去义务和转述规则中的用法，`read` 的两种读音，`speed` 的并列写法。 |
+| [第 146 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/153.jpg) | 16 | `take`、`wear`、`write` 的过去式与过去分词，以及转述安排时的 `will / would`。 |
+
+`read` 的基础题可以播放录音。两种读音分别与动词原形及过去结构对应，三栏拼写均为 `read`。
 
 ## 课堂取证
 
 - 保留选用曲目的版本、试听长度和推荐理由，听取同伴能否根据说明找到对应曲目。
 - 收集对话双方先后复述的字段、确认的更正和修正版记录。
 - 树木和动物的观察记录保存地点、时段、实地可见范围及核对来源。
-
-印刷第 144–146 页的不规则动词表已确认位置，仍待逐项核对和配题。 [第 144 页原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/151.jpg)

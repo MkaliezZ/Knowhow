@@ -310,6 +310,7 @@ pub struct Audit {
     pub shanghai_54_lower_grade_7_reference: AppendixLevel,
     pub shanghai_54_upper_grade_7_words: IndexedLexicon,
     pub shanghai_54_lower_grade_7_words: IndexedLexicon,
+    pub shanghai_54_lower_grade_7_verbs: AppendixLevel,
     pub shanghai_54_upper_grade_8_reference: AppendixLevel,
     pub shanghai_54_upper_grade_8_words: IndexedLexicon,
     pub shanghai_54_lower_grade_8_reference: AppendixLevel,
@@ -448,6 +449,12 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &SHANGHAI_GRADE_7_LOWER_WORDS,
+        )?,
+        shanghai_54_lower_grade_7_verbs: audit_verb_inventory(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_7_LOWER_VERBS,
+            include_str!("../content/textbooks/english-junior-shanghai-54-grade7-lower-verbs.json"),
         )?,
         shanghai_54_upper_grade_8_reference: audit_shanghai_reference_appendix(
             graph,
@@ -1615,6 +1622,16 @@ const FLTRP_54_UPPER_GRADE_8_VERBS: VerbAppendixBook = VerbAppendixBook {
     ],
 };
 
+const SHANGHAI_GRADE_7_LOWER_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "沪教版五四学制七下",
+    edition: SHANGHAI_FIVE_FOUR_EDITION,
+    grade: 7,
+    volume: "七年级下册",
+    asset: SHANGHAI_GRADE_7_LOWER_ASSET,
+    page_offset: 7,
+    printed_entries: &[(144, 42), (145, 48), (146, 16)],
+};
+
 fn audit_fltrp_indexed_verbs(
     graph: &Catalog,
     terms: &BTreeMap<String, Vec<Evidence>>,
@@ -2613,6 +2630,47 @@ mod tests {
         assert!(
             audit_indexed_lexicon(&graph, &report.terms, book)
                 .is_err_and(|error| error.to_string().contains("原页不符 freshwater"))
+        );
+    }
+
+    #[test]
+    fn shanghai_grade_seven_lower_verb_pair_requires_both_printed_variants() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let appendix = &report.shanghai_54_lower_grade_7_verbs;
+        assert_eq!(appendix.with_pair, 106);
+        assert_eq!(appendix.by_printed_page[&145], 48);
+
+        let book = &super::SHANGHAI_GRADE_7_LOWER_VERBS;
+        let transfer = graph
+            .topics
+            .values()
+            .flat_map(|topic| &topic.editions)
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("动词 · speed")
+            })
+            .unwrap()
+            .diagnostic_questions[1]
+            .clone();
+        let crate::catalog::AnswerKey::Choice { options, correct } =
+            &mut graph.questions.get_mut(&transfer).unwrap().key
+        else {
+            panic!("speed 的迁移题应能核对两种拼法");
+        };
+        options[*correct] = options[*correct].replace(" / speeded", "");
+
+        assert!(
+            super::audit_verb_inventory(
+                &graph,
+                &report.terms,
+                book,
+                include_str!(
+                    "../content/textbooks/english-junior-shanghai-54-grade7-lower-verbs.json"
+                ),
+            )
+            .is_err_and(|error| error.to_string().contains("缺少词形 speeded"))
         );
     }
 
