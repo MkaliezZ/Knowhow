@@ -356,6 +356,7 @@ pub struct Audit {
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
+    pub pep_upper_grade_5_words: IndexedLexicon,
     pub pep_lower_grade_5_words: IndexedLexicon,
     pub pep_upper_grade_6_words: IndexedLexicon,
     pub pep_lower_grade_9_verbs: AppendixLevel,
@@ -485,6 +486,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &PEP_UPPER_GRADE_6_PAST_VERBS,
             include_str!("../content/textbooks/english-primary-pep-grade6-upper-verbs.json"),
         )?,
+        pep_upper_grade_5_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_5_WORDS)?,
         pep_lower_grade_5_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_5_WORDS)?,
         pep_upper_grade_6_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_6_WORDS)?,
         pep_lower_grade_9_verbs: audit_verb_inventory(
@@ -1229,6 +1231,24 @@ struct IndexedAppendixBook {
     printed_entries: &'static [usize],
     vocabulary_json: &'static str,
 }
+
+const PEP_UPPER_GRADE_5_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "人教版 PEP 五上",
+    edition: PEP_PRIMARY_EDITION,
+    grade: 5,
+    volume: "五年级上册",
+    asset: "9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455",
+    page_offset: 5,
+    word_pages: 80..=82,
+    proper_pages: None,
+    alphabetical_pages: 83..=86,
+    alphabetical_only: &["everything"],
+    word_count: 120,
+    printed_entries: &[35, 46, 38, 28, 39, 39, 14],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-primary-pep-grade5-upper-vocabulary.json"
+    ),
+};
 
 const PEP_LOWER_GRADE_5_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     label: "人教版 PEP 五下",
@@ -2751,6 +2771,28 @@ mod tests {
             .is_err_and(|err| err
                 .to_string()
                 .contains("动词 write 的年级、课标、原页或两类题组不符"))
+        );
+    }
+
+    #[test]
+    fn pep_five_upper_word_index_checks_the_alphabetical_only_entry() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let words = &report.pep_upper_grade_5_words;
+        assert_eq!(words.words.with_pair, 120);
+        assert_eq!(words.words.by_printed_page[&83], 1);
+        assert_eq!(words.alphabetical_references, 120);
+
+        let topic = graph
+            .topics
+            .get_mut("english.use-illustrated-dictionary-find-context-sense")
+            .unwrap();
+        topic.editions.retain(|scope| {
+            scope.volume != "五年级上册" || scope.chapter.as_deref() != Some("字母表 · everything")
+        });
+        assert!(
+            audit_indexed_lexicon(&graph, &report.terms, &super::PEP_UPPER_GRADE_5_WORDS)
+                .is_err_and(|err| err.to_string().contains("词项缺少 A–Z 题组 everything"))
         );
     }
 
