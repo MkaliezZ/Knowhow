@@ -1521,6 +1521,7 @@ mod tests {
     fn pep_grade_nine_lower_printed_pages_resolve_the_same_sample_questions() {
         let graph = Catalog::embedded().unwrap();
         let mut pages = BTreeSet::new();
+        let mut drama_scenes = BTreeMap::new();
         let mut printed = 0;
         let mut reused = 0;
         for topic in graph.topics.values() {
@@ -1561,6 +1562,13 @@ mod tests {
                 assert_eq!(graph.questions[transfer].topic, topic.id);
                 assert!(!graph.questions[basic].transfer);
                 assert!(graph.questions[transfer].transfer);
+                if let Some((play, rest)) = scope.chapter.as_deref().unwrap().split_once(" · ")
+                    && play.starts_with("Drama ")
+                    && let Some((scene, _)) = rest.split_once(" · ")
+                    && scene.starts_with("Act ")
+                {
+                    assert!(drama_scenes.insert((play, scene), page).is_none());
+                }
                 if let Some(previous) = topic.editions.iter().find(|other| {
                     other.name == "人教版初中英语（九下公开样本）"
                         && other.volume == scope.volume
@@ -1579,7 +1587,25 @@ mod tests {
             }
         }
         assert!((1..=50).all(|page| pages.contains(&page)));
-        assert_eq!(printed, 119);
+        assert_eq!(
+            drama_scenes,
+            BTreeMap::from([
+                (("Drama 1", "Act 1"), 60),
+                (("Drama 1", "Act 2 Scene 1"), 61),
+                (("Drama 1", "Act 2 Scene 2"), 62),
+                (("Drama 1", "Act 2 Scene 3"), 62),
+                (("Drama 1", "Act 3"), 63),
+                (("Drama 2", "Act 1 Scene 1"), 66),
+                (("Drama 2", "Act 1 Scene 2"), 66),
+                (("Drama 2", "Act 1 Scene 3"), 68),
+                (("Drama 2", "Act 2 Scene 1"), 69),
+                (("Drama 2", "Act 2 Scene 2"), 70),
+                (("Drama 2", "Act 2 Scene 3"), 70),
+                (("Drama 2", "Act 3 Scene 1"), 71),
+                (("Drama 2", "Act 3 Scene 2"), 72),
+            ])
+        );
+        assert_eq!(printed, 132);
         assert_eq!(reused, 106);
     }
 

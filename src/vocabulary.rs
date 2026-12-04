@@ -1574,11 +1574,7 @@ fn audit_pep_lower_grade_9_words(
     ))
     .context("读取人教版九下附录词汇书影索引")?;
     ensure!(
-        inventory
-            .pages
-            .keys()
-            .copied()
-            .eq([88, 89, 90, 91, 94, 95, 96, 97, 98])
+        inventory.pages.keys().copied().eq(88..=98)
             && inventory
                 .pages
                 .values()
@@ -1664,6 +1660,8 @@ fn audit_pep_lower_grade_9_words(
             1 => 88..=89,
             2 => 89..=90,
             3 => 90..=91,
+            4 => 91..=92,
+            5 => 92..=93,
             _ => anyhow::bail!("人教版九下附录 {term} 的单元未登记"),
         };
         ensure!(
@@ -1687,11 +1685,12 @@ fn audit_pep_lower_grade_9_words(
         }
     }
     ensure!(
-        by_printed_page == BTreeMap::from([(88, 51), (89, 47), (90, 49), (91, 22)])
-            && unit_counts == BTreeMap::from([(1, 55), (2, 59), (3, 55)])
-            && proper_counts == BTreeMap::from([(1, 14), (2, 11), (3, 12)])
-            && alphabetical.len() == 131,
-        "人教版九下第一至第三单元的词项、专名或 A–Z 数量不符"
+        by_printed_page
+            == BTreeMap::from([(88, 51), (89, 47), (90, 49), (91, 47), (92, 50), (93, 4)])
+            && unit_counts == BTreeMap::from([(1, 55), (2, 59), (3, 55), (4, 34), (5, 45)])
+            && proper_counts == BTreeMap::from([(1, 14), (2, 11), (3, 12), (4, 0), (5, 3)])
+            && alphabetical.len() == 207,
+        "人教版九下全册的词项、专名或 A–Z 数量不符"
     );
     Ok(IndexedLexicon {
         words: AppendixLevel {
@@ -2679,12 +2678,9 @@ mod tests {
     fn pep_nine_lower_word_index_requires_its_printed_page_and_unit_pair() {
         let mut graph = Catalog::embedded().unwrap();
         let report = audit(&graph).unwrap();
-        assert_eq!(report.pep_lower_grade_9_words.words.with_pair, 169);
-        assert_eq!(
-            report.pep_lower_grade_9_words.words.by_printed_page[&90],
-            49
-        );
-        assert_eq!(report.pep_lower_grade_9_words.alphabetical_references, 131);
+        assert_eq!(report.pep_lower_grade_9_words.words.with_pair, 248);
+        assert_eq!(report.pep_lower_grade_9_words.words.by_printed_page[&93], 4);
+        assert_eq!(report.pep_lower_grade_9_words.alphabetical_references, 207);
         assert_eq!(report.pep_lower_grade_9_verbs.with_pair, 101);
         assert_eq!(report.pep_lower_grade_9_verbs.by_printed_page[&102], 20);
 

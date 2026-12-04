@@ -2,9 +2,9 @@
 
 封面标记 2024 年审定。按公开书影核对教材印刷页，含第 1–50 页五个单元正文、Reading Plus、两部选学戏剧及附录中的部分栏目。人民教育出版社的新版教材说明确认选学戏剧的设置。书影由公开页面提供，国家中小学智慧教育平台的同版条目仍待核实。原有公开转录样本仍可按原入口使用。 [审定封面](https://q8.itc.cn/q_70/images01/20261020/70b5ad431276494b9c093910915682af.jpeg) · [公开书影](https://www.sohu.com/a/1090222739_122740674) · [人教社教材说明](https://www.pep.com.cn/xw/zt/hd/12/xjcjs/cz/202510/t20251024_2004130.html) · [转录样本对照](english-junior-pep-grade9-lower-sample.md)
 
-在学习页选择「英语」「初中」「九年级」「人教版初中英语（新教材）」「九年级下册」，再选单元或栏目。520 个精确到印刷页的入口关联 69 个知识点和 710 道去重诊断题。每处都有基础题与迁移题，原有 106 处样本入口共用相同的题号。题干和录音为 Knowhow 独立编写。 [试听文本](../audio/AUDIO-SOURCES.md#人教版初中英语九年级诊断录音)
+在学习页选择「英语」「初中」「九年级」「人教版初中英语（新教材）」「九年级下册」，再选单元或栏目。688 个精确到印刷页的入口关联 74 个知识点和 894 道去重诊断题。每处都有基础题与迁移题，原有 106 处样本入口共用相同的题号。题干和录音为 Knowhow 独立编写。 [试听文本](../audio/AUDIO-SOURCES.md#人教版初中英语九年级诊断录音)
 
-表中附录保留原入口名称，页码对应公开书影。词汇栏目可练词义和检索策略。第一至第三单元的词汇与专名、全册不规则动词另有逐项入口。口语发言、完整写作与表演采用真实作品和课堂观察。
+表中附录保留原入口名称，页码对应公开书影。词汇栏目可练词义和检索策略。全册词汇、专名和不规则动词均有逐项入口，两部选学戏剧可按幕或场选练。口语发言、完整写作与表演采用真实作品和课堂观察。
 
 ## Unit 1 Let's Celebrate!
 
@@ -132,6 +132,11 @@
 | Drama 1 · 动作线索与信息差 | 依据选学戏剧样本训练，把观众看到的行动和后出场者知道的信息区别开。 | 让未读前场的同伴只根据手中的台词演一次，观看者用一处动作或对白说明信息何时共享。 | [第 60 页](https://q9.itc.cn/q_70/images01/20261020/e0ebc99a7f3b443d88bb4b2f4c99a0f3.jpeg) |
 | Drama 1 · 按台词和道具做接话提示 | 从台词、舞台说明或动作识别下一位演员开始的时点。 | 前后演练两种接话方式。检查道具放置、灯光或台词的提示在实际演出中能否看见。 | [第 61 页](https://q7.itc.cn/q_70/images01/20261020/20e02d06f0d24fbeaade4d18d8e4fdf0.jpeg) |
 | Drama 1 · 排练 · 用场间动作让观众确定角色所知 | 逐幕核对角色看到、听到和经人转告的线索。 | 请未看剧本的同学标记主角在各幕分别得到了哪些信息。 | [第 64 页](https://q2.itc.cn/q_70/images01/20261020/45e5843af4c941d49d6c88f7e3979a15.jpeg) |
+| Drama 1 · Act 1 · 救援动作与见证者 | 辨认救援、获救与目击三个角色。 | 让一位同学从台侧观察递物动作，复述站位怎样影响证词。 | [第 60 页](https://q9.itc.cn/q_70/images01/20261020/e0ebc99a7f3b443d88bb4b2f4c99a0f3.jpeg) |
+| Drama 1 · Act 2 Scene 1 · 分清王后的愿望和命令 | 梳理请求变成指令所需的行动。 | 先由一人提议，再安排能够发令的角色明确回应。 | [第 61 页](https://q7.itc.cn/q_70/images01/20261020/20e02d06f0d24fbeaade4d18d8e4fdf0.jpeg) |
+| Drama 1 · Act 2 Scene 2 · 告示改变角色下一步 | 按实际听到的消息和之后的选择判断。 | 排演一位角色先听到悬赏、再决定提供线索的过程。 | [第 62 页](https://q1.itc.cn/q_70/images01/20261020/fb05d6bd66c84bc29586ce9d0c68431a.jpeg) |
+| Drama 1 · Act 2 Scene 3 · 把角色借口与舞台所见分开 | 区分台上所见与人物给出的解释。 | 请观众分别记录可见变化和该角色给出的理由。 | [第 62 页](https://q1.itc.cn/q_70/images01/20261020/fb05d6bd66c84bc29586ce9d0c68431a.jpeg) |
+| Drama 1 · Act 3 · 警讯、揭示与行动改变 | 解释新证据怎样引发决策变化。 | 让旁观者按预警、证言和决定的顺序记录转折。 | [第 63 页](https://q2.itc.cn/q_70/images01/20261020/4b9f4430dc7f415bb9e6cd15aac5e299.jpeg) |
 
 ## Drama 2 The Necklace
 
@@ -141,6 +146,14 @@
 | Drama 2 · 改编 · 用道具和对白保留错误判断的来由 | 在改编中给观众保留可跟踪的误会来源和澄清顺序。 | 实际演出后请观众复述哪条线索让角色改变判断。 | [第 68 页](https://q2.itc.cn/q_70/images01/20261020/6ccf9a22042a4ff5af59763e756e35f3.jpeg) |
 | Drama 2 · 转述结局并核对角色所知 | 听两个场景，抓住揭示结果的道具证据和角色持有的不同信息。 | 让两人角色互换，再保留同一线索重新演出。旁观同伴核对视角变化与故事因果。 | [第 73 页](https://q4.itc.cn/q_70/images01/20261020/5dd21effb8364556a017b997263406cd.jpeg) |
 | Drama 2 · 用结局的迟到信息重读开场判断 | 比较事件发生时间与观众获知时间，再解释结局的作用。 | 排演后请没有看过剧本的同学说明误会何时澄清。 | [第 73 页](https://q4.itc.cn/q_70/images01/20261020/5dd21effb8364556a017b997263406cd.jpeg) |
+| Drama 2 · Act 1 Scene 1 · 用舞台细节呈现生活处境 | 用道具和注意方向理解生活处境与期待。 | 用同一演员的视线和物件对照提示她期待的生活。 | [第 66 页](https://q9.itc.cn/q_70/images01/20261020/8c5fa84b0a9544eaa097cca51cc29010.jpeg) |
+| Drama 2 · Act 1 Scene 2 · 从邀请到找借用办法 | 保留邀请、参加条件和解决顺序。 | 让听众按顺序复述收到邀请、发现缺件和提出借用。 | [第 66 页](https://q9.itc.cn/q_70/images01/20261020/8c5fa84b0a9544eaa097cca51cc29010.jpeg) |
+| Drama 2 · Act 1 Scene 3 · 借物约定与对价值的推测 | 区分得到许可、外观和有据的价值判断。 | 排两种借物方式，请观众说明何处看到同意、何处知道价值。 | [第 68 页](https://q2.itc.cn/q_70/images01/20261020/6ccf9a22042a4ff5af59763e756e35f3.jpeg) |
+| Drama 2 · Act 2 Scene 1 · 区分现场反应与人物自我判断 | 用可见行为说明受到关注，再判断能确认什么。 | 排演活动现场，让不知背景的听众说明角色为何受到关注。 | [第 69 页](https://q5.itc.cn/q_70/images01/20261020/b7bcaed014424d7a8e64892026317a74.jpeg) |
+| Drama 2 · Act 2 Scene 2 · 发现遗失与事发时点 | 记录最后确认物品在场和首次发现遗失的两刻。 | 做带两处时间线索的失物短剧，让同伴区分失物时点和察觉时点。 | [第 70 页](https://q9.itc.cn/q_70/images01/20261020/eb7bafb5293b48a780f44175da2632c1.jpeg) |
+| Drama 2 · Act 2 Scene 3 · 外观相似与替换决定 | 把替换方案与报价、借款连成因果。 | 准备外观相似的道具，用报价和借款提示交代后续结果。 | [第 70 页](https://q9.itc.cn/q_70/images01/20261020/eb7bafb5293b48a780f44175da2632c1.jpeg) |
+| Drama 2 · Act 3 Scene 1 · 用对照表现长期后果 | 从相似场景中辨认处境、时间和负担变化。 | 演两次相似的晚餐，用物件和时间提示让观众指出长期变化。 | [第 71 页](https://q2.itc.cn/q_70/images01/20261020/5f191a60869d42d5886df33a19fcb440.jpeg) |
+| Drama 2 · Act 3 Scene 2 · 把结尾的新信息回连前场 | 追踪借用者和物主各何时得到新信息。 | 请未看过剧本的同学复述两人分别在哪一刻改变判断。 | [第 72 页](https://q4.itc.cn/q_70/images01/20261020/2262408a41c44e72ae6b6df2326b1d5f.jpeg) |
 
 ## 听力原稿和附录
 
@@ -165,12 +178,14 @@
 | 附录样本 · 按字母序及语境查词 | 依字母次序定位，再用上下文和音标查证。 | — | [第 94 页](https://q5.itc.cn/q_70/images01/20261020/a3727686ad76423bbb5029aee3086af2.jpeg) |
 | 附录样本 · 词形表练习 | 按原形与过去时或过去分词的位置核对动词。 | — | [第 99 页](https://q9.itc.cn/q_70/images01/20261020/563ec79c51314ca589fa6805c89efc8c.jpeg) |
 
-## 第一至第三单元词汇与专名
+## 全册词汇与专名
 
 第 88–89 页的 41 个普通词汇与搭配、14 个专名和文化用词均可按「附录词汇 · Unit 1」或「附录专名 · Unit 1」选练。40 个普通词汇也可从「附录 A–Z」进入同一题组。*swirl* 见单元词表，A–Z 未单列。*Chinese lunar calendar* 按第 94 页及实际语境解释为中国农历。 [单元词表](https://q7.itc.cn/q_70/images01/20261020/d8a04cfa6c1044acbe038af6c54d4d69.jpeg) · [第 89 页](https://q6.itc.cn/q_70/images01/20261020/83484cfdb4814711a978405fcc8d937d.jpeg) · [第 94 页](https://q5.itc.cn/q_70/images01/20261020/a3727686ad76423bbb5029aee3086af2.jpeg) · [第 95 页](https://q1.itc.cn/q_70/images01/20261020/88af8a27e84146ecbe3f883db7df8b0a.jpeg) · [第 96 页](https://q6.itc.cn/q_70/images01/20261020/4af470d4918e4ef496dffb34d6a2d5e5.jpeg) · [第 97 页](https://q2.itc.cn/q_70/images01/20261020/93f4ac97fd43461baefd5b113aa78e1d.jpeg) · [第 98 页](https://q2.itc.cn/q_70/images01/20261020/55915db830b04f5282b879051075cba0.jpeg) · [词项题证索引](english-junior-pep-grade9-lower-vocabulary.json)
 
 
 第 89–91 页第二、第三单元分别登记 59 和 55 个词项。23 个专名、文化名称和技术用词可按「附录专名」选择，91 个普通词项也能从「附录 A–Z」练到同一组题。考古词汇练习可用英语说明 CT 图像和 DNA 检测各能支持什么判断。艺术词汇练习可从展签辨认作品材料、媒介和署名。 [第 89 页](https://q6.itc.cn/q_70/images01/20261020/83484cfdb4814711a978405fcc8d937d.jpeg) · [第 90 页](https://q5.itc.cn/q_70/images01/20261020/a77b23b90c3d4fc097eb8a14cdf352c1.jpeg) · [第 91 页](https://q1.itc.cn/q_70/images01/20261020/49f22474e68f4c498e5b713fc99e14c3.jpeg) · [埃及文物部门吉萨资料](https://egymonuments.gov.eg/archaeological-sites/giza-plateau/) · [FDA 的 CT 成像资料](https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct) · [卢浮宫《蒙娜丽莎》馆藏说明](https://musee.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana) · [大都会艺术博物馆明轩档案](https://www.metmuseum.org/art/collection/search/78870)
+
+第 91–93 页第四、第五单元分别登记 34 和 45 项。76 项也可从 A–Z 进入相同题组。练习包含废弃物去向、毕业演讲用词及德国学校名称的解释。*tyre* 与 *tire* 在这里登记为同一词项。*bear in mind* 和 *from the bottom of one’s heart* 按完整语境练习。阅读德国学校资料时分别保留学校名称、课程路径和地区。 [第 91 页](https://q1.itc.cn/q_70/images01/20261020/49f22474e68f4c498e5b713fc99e14c3.jpeg) · [第 92 页](https://q5.itc.cn/q_70/images01/20261020/fef82197abaa434698780a32a744dfcb.jpeg) · [第 93 页](https://q6.itc.cn/q_70/images01/20261020/dc2c6db3806a4ac99eaedadadd0146a9.jpeg) · [德国各州教育部长会议资料](https://www.kmk.org/en/bildungsministerkonferenz/bildungsthemen/educational-paths-and-qualifications.html)
 
 ## 不规则动词
 
@@ -178,6 +193,6 @@
 
 公开书影第 100 页将 *get* 的一个分词印为 *gat*，将 *hide* 的过去式印为 *Heard*。第 102 页在 *swim* 的分词栏重复列出 *swam*。题目按现行课标及通行语法判分，分别接受 *got/gotten*、*hid* 和 *swum*。 [义教英语课标对照](../standards/english.json) · [剑桥英语语法](https://dictionary.cambridge.org/grammar/british-grammar/irregular-verbs) · [加拿大语言门户](https://our-languages.canada.ca/en/hypergrammar-2/forming-and-using-verb-tenses)
 
-## 仍待核对
+## 表演取证
 
-第四、第五单元的分单元词汇、专名及对应 A–Z 入口待逐项登记。两部戏剧已有阅读和改编诊断，逐场测评仍待补齐。
+《九色鹿》的 5 个整幕或场次和《项链》的 8 个场次均有线上诊断。排演时可记录观众是否看见关键动作、是否能解释人物行动的变化，并用一次实际改演核对。
