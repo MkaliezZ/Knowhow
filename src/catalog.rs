@@ -1492,6 +1492,89 @@ mod tests {
     }
 
     #[test]
+    fn shanghai_grade_seven_lower_appendices_match_pages_and_recordings() {
+        let graph = Catalog::embedded().unwrap();
+        let groups: [(&str, u16, &[usize]); 5] = [
+            ("附录注释", 107, &[2, 5, 2]),
+            ("附录语音", 110, &[9, 13, 14]),
+            ("附录词汇整理", 113, &[3, 3, 4, 3, 1]),
+            ("附录学习笔记", 118, &[5, 3]),
+            ("附录语法", 120, &[2, 3, 4, 4, 2, 2, 3, 3, 1]),
+        ];
+        let mut counts = BTreeMap::new();
+        let mut recordings = BTreeSet::new();
+        let mut corrected_pair = false;
+        let asset = "5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958";
+        for topic in graph.topics.values() {
+            for scope in &topic.editions {
+                if scope.name != "沪教版初中英语（五四学制·新教材）" || scope.volume != "七年级下册"
+                {
+                    continue;
+                }
+                if scope.chapter.as_deref() == Some("附录 · 语音表 · 听辨 /θ/ 与 /ð/") {
+                    let image = format!("/{asset}/transcode/image/117.jpg");
+                    assert!(scope.reference.as_deref().unwrap().ends_with(&image));
+                    assert_eq!(scope.unit.as_deref(), Some("附录语音"));
+                    assert_eq!(scope.diagnostic_questions.len(), 2);
+                    for id in &scope.diagnostic_questions {
+                        assert!(id.contains(".shanghai54-g7-upper-appendix-sound-preview-th-"));
+                    }
+                    corrected_pair = true;
+                }
+                if !scope
+                    .diagnostic_questions
+                    .iter()
+                    .any(|id| id.contains(".shanghai54-g7-lower-appendix-"))
+                {
+                    continue;
+                }
+                let unit = scope.unit.as_deref().unwrap();
+                let (page, _) = scope.location.split_once(" 页 · ").unwrap();
+                let page = page
+                    .strip_prefix("印刷第 ")
+                    .unwrap()
+                    .parse::<u16>()
+                    .unwrap();
+                let image = format!("/{asset}/transcode/image/{}.jpg", page + 7);
+                assert!(scope.reference.as_deref().unwrap().ends_with(&image));
+                assert_eq!(scope.grade, Some(7));
+                assert_eq!(scope.band.as_deref(), Some("初中"));
+                assert_eq!(topic.source, "en-comp-2025");
+                *counts
+                    .entry(unit)
+                    .or_insert_with(BTreeMap::new)
+                    .entry(page)
+                    .or_insert(0) += 1;
+                let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
+                    panic!("expected two questions at {}", scope.location);
+                };
+                for (id, is_transfer) in [(basic, false), (transfer, true)] {
+                    let question = &graph.questions[id];
+                    assert_eq!(question.topic, topic.id);
+                    assert_eq!(question.transfer, is_transfer);
+                    if unit == "附录语音" {
+                        let filename = question.audio.as_deref().unwrap();
+                        assert!(recordings.insert(filename));
+                        assert!(crate::audio::wav(filename).unwrap().starts_with(b"RIFF"));
+                    }
+                }
+            }
+        }
+        assert_eq!(counts.len(), groups.len());
+        for (unit, first, pages) in groups {
+            assert!(
+                counts[unit]
+                    .iter()
+                    .map(|(&page, &count)| (page, count))
+                    .eq((first..).zip(pages.iter().copied())),
+                "{unit}"
+            );
+        }
+        assert!(corrected_pair);
+        assert_eq!(recordings.len(), 72);
+    }
+
+    #[test]
     fn shanghai_grade_seven_upper_appendices_match_printed_pages_and_recordings() {
         let graph = Catalog::embedded().unwrap();
         let groups: [(&str, u16, &[usize]); 5] = [

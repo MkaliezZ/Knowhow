@@ -3,7 +3,7 @@
 上海教育出版社出版。国家中小学智慧教育平台于 2026 年 3 月 2 日上架本册。纸本根据 2022 年版课标修订，诊断题对照 2025 年修订版义教英语课标。
 教材图号为印刷页加 7。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f72a1e5-6754-7c81-9759-b7f310b16263&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/5f72a1e5-6754-7c81-9759-b7f310b16263.json) · [版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/3.jpg) · [目录起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/5.jpg)
 
-筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级下册」后可选择练习。已登记 822 个入口，关联 127 个知识点、1,019 道唯一诊断题和 37 段录音。每个入口都有基础题和迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级下册诊断音频)
+筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级下册」后可选择练习。已登记 913 个入口，关联 137 个知识点、1,203 道去重诊断题和 111 段录音。每个入口都有基础题和迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级下册诊断音频)
 
 ## Unit 1 Music
 
@@ -148,7 +148,7 @@
 
 | 可练栏目 | 印刷原页 |
 | --- | --- |
-| 语音表 · 听辨 /θ/ 与 /ð/ | [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/118.jpg) |
+| 语音表 · 听辨 /θ/ 与 /ð/ | [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/117.jpg) |
 | 语音表 · 听辨常见 s 开头的辅音连缀 | [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/119.jpg) |
 | 构词支持 · 按成分读音乐场景中的合成词 | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/120.jpg) |
 | 词义支持 · 按搭配核近义词 | [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/121.jpg) |
@@ -164,6 +164,66 @@
 | 语法表 · 说明过去时点正在进行的活动 | [第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/133.jpg) |
 | 语法表 · 转录基数词和单位 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/134.jpg) |
 | 语法表 · 用基数与序数核对树卡编号 | [第 128 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/135.jpg) |
+
+### 注释、语音、词汇、交际和语法
+
+第 107–128 页新增 91 个入口，配 182 道原创诊断题。各项目可分别做基础题和迁移题。
+
+#### Notes
+
+| 印刷页 | 可练内容 |
+| --- | --- |
+| [107](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/114.jpg) | U2 听懂 Do you mind if 的许可和婉拒、U2 从 palm、upwards 与 sweep 读懂动作说明 |
+| [108](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/115.jpg) | U3 理解 rebuild confidence 的前缀和比喻义、U3 按上下文区别 lost 的迷路和困惑、U3 把 break out in a cold sweat 作为整体理解、U5 从后置说明确认前面的观察对象 |
+| [108](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/115.jpg)、[109](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/116.jpg) | U6 区分 count 的数量操作和重要性 |
+| [109](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/116.jpg) | U6 用动词 -ing 表示作为主语的一项活动、U6 用 stop、prevent 或 keep 表示阻止某事 |
+
+#### Pronunciation file
+
+| 印刷页 | 可练内容 |
+| --- | --- |
+| [110](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/117.jpg) | 重点辅音 /tʃ/、重点辅音 /ʃ/、重点辅音 /θ/、重点辅音 /m/、重点辅音 /ŋ/、重点辅音 /h/、重点辅音 /w/、重点辅音 /j/、重点辅音 /ð/ |
+| [111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/118.jpg) | 重点辅音 /ʒ/、重点辅音 /dʒ/、重点辅音 /n/、重点辅音 /r/、重点辅音 /l/、连缀 /bl/、连缀 /fl/、连缀 /gl/、连缀 /kl/、连缀 /pl/、连缀 /sl/、连缀 /spr/、连缀 /sk/ 在不同拼写和位置的读法 |
+| [112](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/119.jpg) | 连缀 /str/、连缀 /tr/、连缀 /ts/、连缀 /dr/、连缀 /dz/、不另发音的辅音拼写 d、不另发音的辅音拼写 h、不另发音的辅音拼写 l、不另发音的辅音拼写 s、不另发音的辅音拼写 t、不另发音的辅音拼写 gh、不另发音的辅音拼写 mb、不另发音的辅音拼写 mn、不另发音的辅音拼写 sc |
+
+14 个重点辅音、13 组连缀和 9 处不另发音的辅音拼写均有两道新听辨题。第 110 页音标总表的其他音标回查七上练习。已有的 /θ/ 与 /ð/ 入口保留名称，更新原页定位和一对对照录音。 [新配音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七下附录听辨) · [七上语音复习](english-junior-shanghai-54-grade7-upper.md#pronunciation-file)
+
+#### Word study support
+
+| 印刷页 | 可练内容 |
+| --- | --- |
+| [113](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/120.jpg) | U1 读懂数词加单数名词的复合形容词、U1 看组成成分判断复合形容词表达的特点 |
+| [113](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/120.jpg)、[114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/121.jpg) | U2 按正式程度和搭配选择近义词 |
+| [114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/121.jpg) | U2 用交流情境确定 follow、get、see 的含义 |
+| [114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/121.jpg)、[115](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/122.jpg) | U3 区分带宾语与不带宾语的动词短语、U3 把可分动词短语的代词宾语放在正确位置 |
+| [115](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/122.jpg) | U4 选择 make 和决定、错误、影响等词的搭配、U4 区分 tell the truth、tell a story 和 tell the difference、U4 从宾语区别结交朋友、产生噪声和挣钱、U4 用 tell the time 和 tell a joke 描述不同能力 |
+| [116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/123.jpg) | U5 根据句法识别 -ly 形容词和副词、U5 用 -ful、-less 和词根核对意义、U5 核对 -y 形容词的含义和变形 |
+| [117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/124.jpg) | U6 区分同一个词的两种写法和地区用词 |
+
+#### My learning notes support
+
+| 印刷页 | 可练内容 |
+| --- | --- |
+| [118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/125.jpg) | U1 表达具体感受、程度和引起感受的事、U2 就具体行为作出道歉、U2 按影响程度礼貌回应道歉、U3 得体回应求助并核对未说明的任务 |
+| [118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/125.jpg)、[119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/126.jpg) | U4 说明实际限制并在接受解释后确认安排 |
+| [119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/126.jpg) | U5 区分正在考虑的行动和已经定下的计划、U6 把求建议的问题限制到当前困难、U6 按对方条件提出有理由的建议 |
+
+#### Grammar file
+
+| 印刷页 | 可练内容 |
+| --- | --- |
+| [120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/127.jpg) | U1 让 both 和 and 连接并列的成分 |
+| [120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/127.jpg)、[121](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/128.jpg) | U1 两个主语用 both … and … 并列时选复数谓语 |
+| [121](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/128.jpg) | U1 用 not only … but also … 补充第二项特点或行动、U1 在本册并列主语句式中检查与谓语最接近的名词、U1 比较 or、neither … nor 与 as well as 的含义 |
+| [122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/129.jpg) | U1 用 be、seem 和 appear 引出主语状态、U1 区别感官词作系动词还是说明动作、U1 用 grow、get 和 turn 描述主语状态的变化、U2 按形式选择副词比较级和最高级 |
+| [123](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/130.jpg) | U2 用不规则副词对比做事方式和程度、U2 用 less、least 或 as … as 表达减少与相当、U2 用 more、most 及 less、least 说明动作程度 |
+| [123](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/130.jpg)、[124](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/131.jpg) | U3 按补充、转折和结果连接两个有主谓的分句 |
+| [124](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/131.jpg) | U3 区分合并两条记录和仅并列词组、U4 由一般问句列出互相可选的答案 |
+| [125](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/132.jpg) | U4 按 which 或 whose 列出两个以上备选、U5 用 was 或 were 加 -ing 写肯定和否定 |
+| [126](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/133.jpg) | U5 过去进行时的一般疑问句和短答、U5 用 what、who 或 how 核对当时的行动、U5 区分两个同时进行的活动和随后发生的事件 |
+| [127](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/134.jpg) | U6 从英语整数读法还原千位和百万位 |
+| [127](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/134.jpg)、[128](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/135.jpg) | U6 把小数点后的数字逐个读出、U6 分数用基数和序数，带分数保留整数 |
+| [128](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/135.jpg) | U6 用整点、半点和序数日期核对安排 |
 
 ### 专名、术语和数词
 
@@ -197,8 +257,6 @@
 | [第 139 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/146.jpg) | A–Z | 19 |
 
 词义按教材语境校准。音乐语境中的 rhythm 区分节奏和旋律。交流语境中的 text 表示发消息。自然单元分别处理覆盖率的分母、淡水和水的物态。
-
-全册已登记 822 个练习入口，关联 127 个知识点、1,019 道唯一诊断题和 37 段录音。
 
 ## 不规则动词
 

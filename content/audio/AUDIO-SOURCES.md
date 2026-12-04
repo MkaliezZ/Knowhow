@@ -1907,3 +1907,82 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g7-upper-appendix-sound-letters-6-transfer.wav` | X、W、V、U |
 | `english-shanghai54-g7-upper-appendix-sound-letters-7-basic.wav` | Z、Y |
 | `english-shanghai54-g7-upper-appendix-sound-letters-7-transfer.wav` | Y、Z（zee） |
+
+## 沪教版五四学制英语七下附录听辨
+
+72 段为 Knowhow 独立编写的听辨材料，用 Piper 1.9.0 与 Cori medium 英式音色（`en-gb-x-rp`）离线合成。Cori 音色使用 Cori Samuel 的 LibriVox 录音，来自 Bakhturina、Lavrukhin、Ginsburg 与 Zhang 的 NVIDIA Hi-Fi TTS 数据集（CC BY 4.0）。文件为单声道、22,050 Hz、16 位 PCM WAV。用明确的音素参数控制部分辅音的位置，长斜线标出参照词后的停顿。 [Cori 音色说明](https://huggingface.co/rhasspy/piper-voices/blob/cf910fb/en/en_GB/cori/medium/MODEL_CARD) · [数据集及署名](https://www.openslr.org/109/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+| 文件 | 独立编排的词例 |
+| --- | --- |
+| `english-shanghai54-g7-lower-appendix-sound-ch-basic.wav` | chip、ship、jib |
+| `english-shanghai54-g7-lower-appendix-sound-ch-transfer.wav` | peach ／ badge、batch、bash |
+| `english-shanghai54-g7-lower-appendix-sound-sh-basic.wav` | sip、chip、ship |
+| `english-shanghai54-g7-lower-appendix-sound-sh-transfer.wav` | cash ／ cat、rash、rat |
+| `english-shanghai54-g7-lower-appendix-sound-theta-basic.wav` | thin、sin、tin |
+| `english-shanghai54-g7-lower-appendix-sound-theta-transfer.wav` | moth ／ mat、mad、math |
+| `english-shanghai54-g7-lower-appendix-sound-m-basic.wav` | tap、map、nap |
+| `english-shanghai54-g7-lower-appendix-sound-m-transfer.wav` | drum ／ plum、plug、plus |
+| `english-shanghai54-g7-lower-appendix-sound-ng-basic.wav` | sip、sin、sing |
+| `english-shanghai54-g7-lower-appendix-sound-ng-transfer.wav` | long ／ gone、gong、got |
+| `english-shanghai54-g7-lower-appendix-sound-h-basic.wav` | wheel、peel、heel |
+| `english-shanghai54-g7-lower-appendix-sound-h-transfer.wav` | whom ／ whale、whole、wool |
+| `english-shanghai54-g7-lower-appendix-sound-w-basic.wav` | west、vest、test |
+| `english-shanghai54-g7-lower-appendix-sound-w-transfer.wav` | wheel ／ vat、hat、what |
+| `english-shanghai54-g7-lower-appendix-sound-y-basic.wav` | bell、yell、well |
+| `english-shanghai54-g7-lower-appendix-sound-y-transfer.wav` | yew ／ fuzz、goose、use |
+| `english-shanghai54-g7-lower-appendix-sound-eth-basic.wav` | tend、ten、then |
+| `english-shanghai54-g7-lower-appendix-sound-eth-transfer.wav` | smooth ／ soothe、tooth、roof |
+| `english-shanghai54-g7-lower-appendix-sound-zh-basic.wav` | vision、mission、petition |
+| `english-shanghai54-g7-lower-appendix-sound-zh-transfer.wav` | beige ／ roach、rouge、rose |
+| `english-shanghai54-g7-lower-appendix-sound-j-basic.wav` | choke、joke、shook |
+| `english-shanghai54-g7-lower-appendix-sound-j-transfer.wav` | edge ／ pace、paste、page |
+| `english-shanghai54-g7-lower-appendix-sound-n-basic.wav` | reed、need、mead |
+| `english-shanghai54-g7-lower-appendix-sound-n-transfer.wav` | knee ／ knot、got、lot |
+| `english-shanghai54-g7-lower-appendix-sound-r-basic.wav` | race、lace、base |
+| `english-shanghai54-g7-lower-appendix-sound-r-transfer.wav` | wring ／ lap、wrap、map |
+| `english-shanghai54-g7-lower-appendix-sound-l-basic.wav` | right、night、light |
+| `english-shanghai54-g7-lower-appendix-sound-l-transfer.wav` | bell ／ boot、book、pool |
+| `english-shanghai54-g7-lower-appendix-sound-bl-basic.wav` | bland、band、land |
+| `english-shanghai54-g7-lower-appendix-sound-bl-transfer.wav` | blue ／ flew、phew、blew |
+| `english-shanghai54-g7-lower-appendix-sound-fl-basic.wav` | lake、flake、brake |
+| `english-shanghai54-g7-lower-appendix-sound-fl-transfer.wav` | flute ／ flight、fright、white |
+| `english-shanghai54-g7-lower-appendix-sound-gl-basic.wav` | crew、glue、grew |
+| `english-shanghai54-g7-lower-appendix-sound-gl-transfer.wav` | globe ／ rove、grove、glove |
+| `english-shanghai54-g7-lower-appendix-sound-cl-basic.wav` | clue、crew、cue |
+| `english-shanghai54-g7-lower-appendix-sound-cl-transfer.wav` | clay ／ grief、cliff、leaf |
+| `english-shanghai54-g7-lower-appendix-sound-pl-basic.wav` | plane、pain、rain |
+| `english-shanghai54-g7-lower-appendix-sound-pl-transfer.wav` | plum ／ come、plate、prate |
+| `english-shanghai54-g7-lower-appendix-sound-sl-basic.wav` | seep、sheep、sleep |
+| `english-shanghai54-g7-lower-appendix-sound-sl-transfer.wav` | sled ／ shed、slice、cease |
+| `english-shanghai54-g7-lower-appendix-sound-spr-basic.wav` | spare、spray、stay |
+| `english-shanghai54-g7-lower-appendix-sound-spr-transfer.wav` | sprout ／ spit、split、sprint |
+| `english-shanghai54-g7-lower-appendix-sound-str-basic.wav` | stiff、strict、stick |
+| `english-shanghai54-g7-lower-appendix-sound-str-transfer.wav` | stripe ／ stride、stare、slide |
+| `english-shanghai54-g7-lower-appendix-sound-tr-basic.wav` | drain、train、rain |
+| `english-shanghai54-g7-lower-appendix-sound-tr-transfer.wav` | trust ／ duck、truck、drum |
+| `english-shanghai54-g7-lower-appendix-sound-ts-basic.wav` | cats、cabs、cans |
+| `english-shanghai54-g7-lower-appendix-sound-ts-transfer.wav` | hats ／ sacks、scars、seats |
+| `english-shanghai54-g7-lower-appendix-sound-dr-basic.wav` | thread、dread、bread |
+| `english-shanghai54-g7-lower-appendix-sound-dr-transfer.wav` | dress ／ top、drop、crop |
+| `english-shanghai54-g7-lower-appendix-sound-dz-basic.wav` | seeds、seats、scenes |
+| `english-shanghai54-g7-lower-appendix-sound-dz-transfer.wav` | beds ／ bells、bets、beads |
+| `english-shanghai54-g7-lower-appendix-sound-sk-basic.wav` | sketch、scoop、scheme |
+| `english-shanghai54-g7-lower-appendix-sound-sk-transfer.wav` | mask ／ disk、missed、mix |
+| `english-shanghai54-g7-lower-appendix-sound-silent-d-basic.wav` | Wednesday、handful |
+| `english-shanghai54-g7-lower-appendix-sound-silent-d-transfer.wav` | handsome、handbook |
+| `english-shanghai54-g7-lower-appendix-sound-silent-h-basic.wav` | house、hour |
+| `english-shanghai54-g7-lower-appendix-sound-silent-h-transfer.wav` | honour、honey |
+| `english-shanghai54-g7-lower-appendix-sound-silent-l-basic.wav` | film、calm |
+| `english-shanghai54-g7-lower-appendix-sound-silent-l-transfer.wav` | balm、helm |
+| `english-shanghai54-g7-lower-appendix-sound-silent-s-basic.wav` | island、insist |
+| `english-shanghai54-g7-lower-appendix-sound-silent-s-transfer.wav` | aisle、basic |
+| `english-shanghai54-g7-lower-appendix-sound-silent-t-basic.wav` | fasten、faster |
+| `english-shanghai54-g7-lower-appendix-sound-silent-t-transfer.wav` | soften、softer |
+| `english-shanghai54-g7-lower-appendix-sound-silent-gh-basic.wav` | sigh、rough |
+| `english-shanghai54-g7-lower-appendix-sound-silent-gh-transfer.wav` | high、enough |
+| `english-shanghai54-g7-lower-appendix-sound-silent-mb-basic.wav` | comb、combine |
+| `english-shanghai54-g7-lower-appendix-sound-silent-mb-transfer.wav` | climb、clamber |
+| `english-shanghai54-g7-lower-appendix-sound-silent-mn-basic.wav` | hymn、hymnal |
+| `english-shanghai54-g7-lower-appendix-sound-silent-mn-transfer.wav` | autumnal、autumn |
+| `english-shanghai54-g7-lower-appendix-sound-silent-sc-basic.wav` | scar、scent |
+| `english-shanghai54-g7-lower-appendix-sound-silent-sc-transfer.wav` | scissors、scout |
