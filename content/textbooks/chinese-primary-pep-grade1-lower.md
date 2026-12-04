@@ -4,7 +4,7 @@
 
 本册共 93 个选练入口，涵盖 8 课识字、20 课阅读、八个语文园地、快乐读书吧、两项拓展活动和三张附表。《池上》《小池》均有分篇题证。关联 54 个知识点和 124 道去重诊断题，其中新增 28 个知识点和 92 道原创题。较高年级也学习的形声字、同音字和通知写作沿用已有知识点，本册题组使用适合初学者的情境。
 
-朗读、书写、口语交际和实作均附观察项。附表中的 410 个识字目标和 200 个写字目标可按课查表、自查。索引提供按课和栏目选练。[机器可读索引](chinese-primary-pep-grade1-lower.json)
+朗读、书写、口语交际和实作均附观察项。三张附表另设 653 个逐项选练入口，共配 1,306 道独立编写的诊断题。每项各有一道基础题和一道迁移题。写字题在网上核对补入的字，田字格练习可按范字观察笔顺和占格。[机器可读索引](chinese-primary-pep-grade1-lower.json)
 
 ## 第一单元 识字
 
@@ -143,3 +143,5 @@
 | 识字表 | [114–116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/119.jpg) | 按课或园地回查本册识字表列出的 410 个字。 | 任选一课按表认字，将易错音、形分别记到复习卡。 |
 | 写字表 | [117–119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/122.jpg) | 按课或园地回查本册写字表列出的 200 个字。 | 选两种构形临写，分别按笔顺和占格两项回查。 |
 | 常用偏旁名称表 | [120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/125.jpg) | 按偏旁名称或例字回查本册练习过的常用偏旁。 | 给新字中的偏旁标名并说明为什么它可能提示义类。 |
+
+识字表印刷第 114–116 页依次核对出 114、158、138 个新认读字。第 115 页另有「只 zhǐ、乐 yuè、得 děi、了 liǎo」四项多音复习，第 116 页另有「空 kòng、背 bēi、呀 yā、结 jiē、哪 na」五项。写字表第 117–119 页分别有 66、78、56 个练写字，第 120 页有 34 个偏旁。[识字表第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/120.jpg) · [识字表第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/121.jpg) · [偏旁名称表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/125.jpg)
