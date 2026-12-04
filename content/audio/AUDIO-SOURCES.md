@@ -1529,3 +1529,30 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g7-upper-river-hear-transfer.wav` | The lookout is four hundred and eighty metres above sea level. The final part of the footpath climbs ninety metres from the last gate, so the two figures describe different things. |
 | `english-shanghai54-g7-upper-river-phon-basic.wav` | Fine. Vine. Fan. |
 | `english-shanghai54-g7-upper-river-phon-transfer.wav` | Seal the box. Zip the bag. |
+
+## 沪教版五四学制英语七年级下册诊断音频
+
+以下为 Knowhow 独立编写的练习脚本，通过 Piper 1.9.0 和 LJSpeech medium 音色合成，输出单声道、22,050 Hz、16 位 PCM WAV。音乐导入的两个音例以程序合成原创音列，部分语音题复用已核对的范读。 [音色模型](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 配音文本 |
+| --- | --- |
+| `english-shanghai54-g7-lower-music-hear-basic.wav` | The school programme begins with a tune called Morning Path. There are two recordings on the card. First you will hear the one played by a single pianist. The choir’s version comes after the news. |
+| `english-shanghai54-g7-lower-music-hear-transfer.wav` | Both recordings on our list are called Home Again. One has singers and guitar. The other is played on guitar alone. For the reading break, use the second recording, without the voices. |
+| `english-shanghai54-g7-lower-message-hear-basic.wav` | I thought the meeting was outside the east entrance. I said, So we meet by the east door? My partner corrected me. She meant the west door beside the bus stop. I repeated the place and she confirmed it. |
+| `english-shanghai54-g7-lower-message-hear-transfer.wav` | I had written that the demonstration finished at two. When I read the schedule back, Alex said that two was the start time. I repeated both times: start at two, finish at half past two. Alex said that was right. |
+| `english-shanghai54-g7-lower-help-hear-basic.wav` | A visitor was waiting by the old entrance. Mina told him that the door was closed for painting. She pointed to the reception desk through the open entrance. She did not change the opening hours or sell him a ticket. |
+| `english-shanghai54-g7-lower-help-hear-transfer.wav` | A pupil was unsure where to meet her parent after the class visit. I found the teacher at the information desk. The teacher said she would check the arrangement with the parent herself. |
+| `english-shanghai54-g7-lower-honesty-hear-basic.wav` | I found two different numbers for our group. I first wanted to replace them with the number I remembered. Instead, I asked the judge if we could compare our sheet with the original record. |
+| `english-shanghai54-g7-lower-honesty-hear-transfer.wav` | Ms Lin looked at the original sheet. She confirmed that only the blue team’s entry had been copied incorrectly. I still need to change that entry, then show her the corrected line for another check. |
+| `english-shanghai54-g7-lower-wild-hear-basic.wav` | My first view of this animal was from the path by the stream. It was standing between the stones beside the water. I could not see whether it crossed the path after I left. |
+| `english-shanghai54-g7-lower-wild-hear-transfer.wav` | At sunrise Lee noted tracks on the wet ground near the northern boundary. He thought an animal had passed during the night. He did not see the animal itself, and no one described it moving in a group. |
+| `english-shanghai54-g7-lower-tree-hear-basic.wav` | The park is much bigger than the area in this report. Our survey covered about twenty hectares near the entrance. It was only one part of the park. |
+| `english-shanghai54-g7-lower-tree-hear-transfer.wav` | We walked the same hundred metre section beside the trail on Tuesday and Thursday. On Tuesday we marked ten leaves. On Thursday we checked that same section again. The numbers are for that part of the trail only. |
+| `english-shanghai54-g7-lower-message-phon-ts-basic.wav` | Coats. Codes. |
+| `english-shanghai54-g7-lower-message-phon-ts-transfer.wav` | Count the old seats. Count the new seeds. |
+| `english-shanghai54-g7-lower-message-phon-tr-basic.wav` | Train station. Drain cover. |
+| `english-shanghai54-g7-lower-message-phon-tr-transfer.wav` | Draw a map. Trace the route. |
+| `english-shanghai54-g7-lower-honesty-phon-basic.wav` | Street. Spring. School. |
+| `english-shanghai54-g7-lower-honesty-phon-transfer.wav` | Sketch the sign. Strike out the extra word. |
+| `english-shanghai54-g7-lower-music-opening-basic.wav` | 两段使用相同音列的原创器乐音例，第二段相邻音的间隔较短。 |
+| `english-shanghai54-g7-lower-music-opening-transfer.wav` | 原创音例。第一段是有明显停顿的三个音，第二段各音连续进入。 |

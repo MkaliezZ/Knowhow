@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 8,856 个知识点和 49,031 道诊断题。15,049 条关系中有 3,016 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 8,858 个知识点和 49,179 道诊断题。15,058 条关系中有 3,022 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教英语的 58 项语法项目和 12 项语音项目均有基础题与迁移题，语音题可播放录音。核心素养的 12 个分项配有在线题和课堂活动，三个年段的综合表现通过合作任务、口头交流和作品取证。[英语课标对照](content/standards/english.md) · [核心素养课堂活动](content/practice/english-core-features.md) · [语音课堂活动](content/practice/english-pronunciation.md)
 
@@ -45,6 +45,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 教科外研版五四学制英语八年级上册登记 137 处教材栏目、106 个不规则动词及 444 个词汇附录入口。208 个单元词项和 28 个专名均可做基础题与迁移题，单元词项也能从 A–Z 原页选练。全册关联 94 个知识点、790 道唯一诊断题和 27 段录音。 [五四学制八年级上册逐页对照](content/textbooks/english-junior-fltrp-54-grade8-upper.md)
 
 沪教版五四学制英语七年级上册登记 Starter、六个单元、文化角、文学角和已核附录，共 711 个入口、113 个知识点、872 道唯一诊断题和 36 段录音。第 141–150 页的 255 个词项可从单元词表或 A–Z 选练。第 151–156 页的 104 个专名、术语、数词和日历条目也可逐项练习。 [沪教版七年级上册逐页对照](content/textbooks/english-junior-shanghai-54-grade7-upper.md) · [词汇原页索引](content/textbooks/english-junior-shanghai-54-grade7-upper-vocabulary.json) · [参考附录原页索引](content/textbooks/english-junior-shanghai-54-grade7-upper-reference.json)
+
+沪教版五四学制英语七年级下册登记六个单元的导入、听说读写、项目、文化角、文学角及部分附录，共 115 个入口、56 个知识点、164 道唯一诊断题和 36 段录音。学生可以听辨同一曲目的不同录音版本，用英语确认误会或更正记录，也能给野生动物和树木的观察结果注明地点与证据。 [沪教版七年级下册逐页对照](content/textbooks/english-junior-shanghai-54-grade7-lower.md)
 
 沪教版五四学制英语八年级上册登记六个单元、文化角、文学角和已核附录，共 648 个练习入口，关联 103 个知识点、738 道唯一诊断题和 24 段录音。第 134–145 页的 260 个词项可以从单元词表或 A–Z 找到同一组基础题与迁移题。第 146–150 页的专名、术语和数词均可按项练习。 [沪教版八年级上册逐页对照](content/textbooks/english-junior-shanghai-54-grade8-upper.md) · [词汇原页索引](content/textbooks/english-junior-shanghai-54-grade8-upper-vocabulary.json) · [专名、术语和数词原页索引](content/textbooks/english-junior-shanghai-54-grade8-upper-reference.json)
 

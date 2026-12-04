@@ -1299,6 +1299,27 @@ mod tests {
     }
 
     #[test]
+    fn shanghai_grade_seven_lower_lessons_use_the_five_four_volume_and_original_images() {
+        check_shanghai_lesson_images(
+            7,
+            7,
+            "七年级下册",
+            "5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958",
+            &[
+                "Unit 1 Music · Getting started · 从真实音例听辨快慢并说明感受",
+                "Unit 2 Language and communication · B · Speaking · 说明误会并礼貌地核对",
+                "Unit 3 A helping hand · D · Writing · 在感谢信里写清帮助和实际影响",
+                "Unit 4 Honesty · B · Speaking · 承认自己做错的事并协商补救",
+                "Unit 5 Wild animals · D · Writing · 以可观察问题支持一项保护请求",
+                "Unit 6 Trees · Project · 用树木观察卡记录器官及证据",
+                "Culture corner · 文化交流 · 按记录描述南美表演实例",
+                "Literature corner · 故事开篇 · 按日记时点整理行动顺序",
+                "附录 · 语法表 · 选择疑问句中的已给选项",
+            ],
+        );
+    }
+
+    #[test]
     fn shanghai_grade_eight_upper_lessons_use_the_five_four_volume_and_original_images() {
         check_shanghai_lesson_images(
             8,
