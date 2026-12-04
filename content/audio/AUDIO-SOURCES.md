@@ -785,6 +785,23 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | `english-pep9-upper-listen-to-a-process-and-its-supporting-example-basic.wav` | Start by sorting the used card by thickness. ／ Next, choose one piece that can stand up after it is folded. |
 | `english-pep9-upper-listen-to-a-process-and-its-supporting-example-transfer.wav` | Our test asked whether a folded edge could help a small board stand. ／ The first test was on a flat table. The board stood up after we folded the sides. |
 
+### 九下公开样本新增听力
+
+10 段为 Knowhow 独立编写，以 Piper 1.3.0 和 Cori medium 英式音色合成，单声道、22,050 Hz、16 位 PCM WAV。Cori 音色使用 Cori Samuel 的 LibriVox 录音，属于 Bakhturina、Lavrukhin、Ginsburg 和 Zhang 的 NVIDIA Hi-Fi TTS 数据集。 [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/cf910fb/en/en_GB/cori/medium/MODEL_CARD) · [数据集与署名](https://www.openslr.org/109/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-pep9-lower-source-u1-listen-basic.wav` | Have you seen our lantern walk before? ／ No, this is my first visit. ／ In my family, we write good wishes for our neighbours on the paper lanterns before they arrive. |
+| `english-pep9-lower-source-u1-listen-transfer.wav` | At this community workshop, we fold coloured paper and write greetings to friends and relatives who have moved away. ／ I have only made one of these. My cousin says their town does it differently. |
+| `english-pep9-lower-source-u2-listen-basic.wav` | The clay fragment has a single scratch. We measured it yesterday. ／ Some visitors think the piece came from a cooking pot, but we have no record that can confirm it. |
+| `english-pep9-lower-source-u2-listen-transfer.wav` | The hole in the piece is almost six millimetres across. The team has measured it twice. ／ It could be part of a decoration, or it could have held two pieces together. We still have to check both ideas. |
+| `english-pep9-lower-source-u3-listen-basic.wav` | Are we meeting at the bus stop? ／ Let's meet at the library door instead. We can walk to the gallery together. ／ All right. I'll be at the library door at three. |
+| `english-pep9-lower-source-u3-listen-transfer.wav` | The exhibition is upstairs. I can see the new paintings from the landing. ／ Can you tell me who made the one with orange lines? ／ I haven't checked the label yet. I'll find out when we arrive. |
+| `english-pep9-lower-source-u4-listen-basic.wav` | This afternoon, leave clean cardboard boxes in the paper bin beside the library. ／ The container by the playground is for something else, and the kitchen oil goes to the canteen staff. |
+| `english-pep9-lower-source-u4-listen-transfer.wav` | The bottle collection point is closed today. Please keep clean bottles in the classroom box until it opens again. ／ If the paper bin is open, we can still put our clean cardboard there. |
+| `english-pep9-lower-source-u5-listen-basic.wav` | I used to give up when an instruction was long. Then my desk partner showed me how to break an instruction into small steps. Now I know where to start. |
+| `english-pep9-lower-source-u5-listen-transfer.wav` | I did not want to speak in class at first. Then I tried writing down one question I could check. I ask questions in class more often now. |
+
 ## 人教版高中英语必修三册诊断录音
 
 85 段采用 Knowhow 独立编写的台词与本页所列公有领域 LJSpeech 声线，以 Piper 1.8.0 离线合成。不同话轮和独立词例留有间隔。文件为单声道、22,050 Hz、16 位 PCM WAV。[人教版高中英语必修三册逐页对照](../textbooks/english-senior-pep-required.md)

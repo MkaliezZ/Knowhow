@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 8,882 个知识点和 51,740 道诊断题。15,129 条关系中有 3,073 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 8,883 个知识点和 51,800 道诊断题。15,134 条关系中有 3,077 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教英语的 58 项语法项目和 12 项语音项目均有基础题与迁移题，语音题可播放录音。核心素养的 12 个分项配有在线题和课堂活动，三个年段的综合表现通过合作任务、口头交流和作品取证。[英语课标对照](content/standards/english.md) · [核心素养课堂活动](content/practice/english-core-features.md) · [语音课堂活动](content/practice/english-pronunciation.md)
 
@@ -63,6 +63,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 外研版五四学制九年级英语全一册按正式原页登记 135 处教材栏目和 463 个词项、专名与 A–Z 入口。205 个单元词项、53 个专名和文化术语都有基础和迁移题。学生可以从 A–Z 检索同一题组，也可以用英语核对正式遗产身份及旅游评选的来源。 [五四学制九年级英语逐页对照](content/textbooks/english-junior-fltrp-54-grade9.md) · [附录逐项索引](content/textbooks/english-junior-fltrp-54-grade9-vocabulary.json)
 
 人教版初中英语八年级上、下册有 135 和 125 处可独立测评的栏目，两册合计关联 366 道去重诊断题。八上登记了语音页，八下每个单元的两组听说均可单独练习。不规则动词按教材附录的实际词形练习。 [八年级上册逐页对照](content/textbooks/english-junior-pep-grade8-upper.md) · [八年级下册逐页对照](content/textbooks/english-junior-pep-grade8-lower.md)
+
+人教版初中英语九年级下册依据公开样本登记 106 个练习入口，关联 31 个知识点和 148 道去重诊断题。本轮新增 60 道原创题与 10 段英文听力，涵盖五个单元与两部选学戏剧。正式印刷页码及附录词项仍待核对。[九下公开样本对照](content/textbooks/english-junior-pep-grade9-lower-sample.md)
 
 译林版初中英语八年级上下册有 247 处可筛选栏目，覆盖 16 个单元、4 个项目、配套练习与附录。两册关联 320 道唯一题，含 216 道原创题和 46 段配音。两个附录的 101 个不规则动词已逐词匹配。[译林版八年级逐页对照](content/textbooks/english-junior-yilin-grade8.md)
 

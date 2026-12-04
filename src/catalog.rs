@@ -1466,6 +1466,58 @@ mod tests {
     }
 
     #[test]
+    fn pep_grade_nine_lower_keeps_public_sample_scopes_and_question_pairs() {
+        let graph = Catalog::embedded().unwrap();
+        let sample = "https://www.easethework.com/book/RJG9Xbook.html";
+        let mut scopes = BTreeMap::new();
+        let mut recordings = BTreeSet::new();
+        let mut new_pairs = 0;
+        for topic in graph.topics.values() {
+            for scope in &topic.editions {
+                if scope.name != "人教版初中英语（九下公开样本）" || scope.volume != "九年级下册"
+                {
+                    continue;
+                }
+                assert_eq!(scope.grade, Some(9));
+                assert_eq!(scope.band.as_deref(), Some("初中"));
+                assert_eq!(scope.reader.as_deref(), Some(sample));
+                let chapter = scope.chapter.as_deref().unwrap();
+                let reference = scope.reference.as_deref().unwrap();
+                let anchor = reference.strip_prefix(sample).unwrap();
+                assert!(anchor.starts_with("#u"));
+                assert!(scopes.insert(chapter, anchor).is_none());
+                let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
+                    panic!("expected two questions for {chapter}");
+                };
+                let independent = basic.contains(".pep9-lower-source-");
+                new_pairs += usize::from(independent);
+                for (id, transfer) in [(basic, false), (transfer, true)] {
+                    assert_eq!(id.contains(".pep9-lower-source-"), independent);
+                    let question = &graph.questions[id];
+                    assert_eq!(question.topic, topic.id);
+                    assert_eq!(question.transfer, transfer);
+                    if independent && let Some(filename) = question.audio.as_deref() {
+                        assert!(recordings.insert(filename));
+                        assert!(crate::audio::wav(filename).unwrap().starts_with(b"RIFF"));
+                    }
+                }
+            }
+        }
+        assert!(scopes.len() >= 106);
+        assert_eq!(scopes["Unit 3 · Writing · 为作品写有依据的图注"], "#u3-s20");
+        assert_eq!(
+            scopes["Unit 3 · Writing 3a–3c · 用时间线和资料卡写艺术家简介"],
+            "#u3-s19",
+        );
+        assert_eq!(
+            scopes["Drama 2 · 按原有线索改编"],
+            "#u5-s29:~:text=The%20Necklace",
+        );
+        assert_eq!(new_pairs, 30);
+        assert_eq!(recordings.len(), 10);
+    }
+
+    #[test]
     fn shanghai_grade_six_lower_lessons_use_the_five_four_volume_and_original_images() {
         let locations = check_shanghai_lesson_images(
             6,
