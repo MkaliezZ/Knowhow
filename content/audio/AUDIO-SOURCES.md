@@ -1509,6 +1509,31 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g8-upper-future-audio-basic.wav` | The interviewer asks if every home will have an interactive screen. The designer says, I doubt that. Some families may share one at a community centre instead. |
 | `english-shanghai54-g8-upper-future-audio-transfer.wav` | I'm interested in the new stage, but only a small group has tried it. If more visitors can use it comfortably, we might add another show. We haven't booked it yet. |
 
+### 八年级上册语音附录
+
+18 段新录音由 Knowhow 独立选词和编写脚本，以 Piper 1.9.0 和 Cori medium 英式音色合成。输出为单声道、22,050 Hz、16 位 PCM WAV。数词、词尾 r 连读及逐字母缩写用显式音素固定目标读法，两个词卡之间留有停顿。Cori 音色基于 Cori Samuel 的 LibriVox 录音及 Bakhturina、Lavrukhin、Ginsburg 和 Zhang 的 NVIDIA Hi-Fi TTS 数据集。 [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/cf910fb/en/en_GB/cori/medium/MODEL_CARD) · [数据集与署名](https://www.openslr.org/109/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+| 文件 | 配音文本 |
+| --- | --- |
+| `english-shanghai54-g8-upper-appendix-sound-one-basic.wav` | leaf ／ late |
+| `english-shanghai54-g8-upper-appendix-sound-one-transfer.wav` | about ／ bright |
+| `english-shanghai54-g8-upper-appendix-sound-two-basic.wav` | dinner ／ arrive |
+| `english-shanghai54-g8-upper-appendix-sound-two-transfer.wav` | begin ／ letter |
+| `english-shanghai54-g8-upper-appendix-sound-three-basic.wav` | holiday ／ tomorrow |
+| `english-shanghai54-g8-upper-appendix-sound-three-transfer.wav` | animal ／ computer |
+| `english-shanghai54-g8-upper-appendix-sound-numbers-basic.wav` | sixteen ／ sixty |
+| `english-shanghai54-g8-upper-appendix-sound-numbers-transfer.wav` | forty ／ fourteen |
+| `english-shanghai54-g8-upper-appendix-sound-ese-basic.wav` | Vietnamese ／ Portuguese |
+| `english-shanghai54-g8-upper-appendix-sound-ese-transfer.wav` | Japanese ／ Portuguese |
+| `english-shanghai54-g8-upper-appendix-sound-tion-basic.wav` | decision ／ solution |
+| `english-shanghai54-g8-upper-appendix-sound-tion-transfer.wav` | invitation ／ admission |
+| `english-shanghai54-g8-upper-appendix-sound-link-r-basic.wav` | far away ／ far north |
+| `english-shanghai54-g8-upper-appendix-sound-link-r-transfer.wav` | more pears ／ more apples |
+| `english-shanghai54-g8-upper-appendix-sound-abbrev-basic.wav` | USB ／ RAM |
+| `english-shanghai54-g8-upper-appendix-sound-abbrev-transfer.wav` | NASA ／ PDF |
+| `english-shanghai54-g8-upper-appendix-sound-contract-basic.wav` | We'll check the door at noon. |
+| `english-shanghai54-g8-upper-appendix-sound-contract-transfer.wav` | She'd already sent the forms. |
+
 ## 沪教版五四学制英语七年级上册诊断音频
 
 新增脚本由 Knowhow 独立编写，使用 Piper 1.9.0 和 LJSpeech medium 音色合成，格式为单声道、22,050 Hz、16 位 PCM WAV。部分语音栏目沿用已核对的范读。 [音色模型](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
