@@ -3,7 +3,7 @@
 上海教育出版社出版，国家中小学智慧教育平台于 2026 年 8 月 26 日上架本册。纸本按照 2022 年版课标修订，题证对照 2025 年修订版义教英语课标。
 教材图号为印刷页加 9。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9dafb61c-5293-2faf-f0a1-59e20b43eaed&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/3.jpg) · [目录起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/7.jpg)
 
-筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级上册」后可选择练习。本批登记 97 个入口、55 个知识点、154 道唯一诊断题及 36 段录音。每个入口都有一道基础题和一道迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级上册诊断音频)
+筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级上册」后可选择练习。已登记 201 个入口，关联 70 个知识点、362 道唯一诊断题及 36 段录音。每个入口都有一道基础题和一道迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级上册诊断音频)
 
 ## Starter
 
@@ -152,10 +152,25 @@
 | 语法表 · 比较级与最高级 | [第 137 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/146.jpg) |
 | 语法表 · as … as 的比较指标 | [第 140 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/149.jpg) |
 
+### 专名、术语、数词和日期参考
+
+第 151–156 页逐项登记。可在「附录专名」「附录术语」「附录数词」和「附录日历」下练习。支持浏览各个入口的原始页图，逐项诊断含基础和迁移两道题。 [原页索引](english-junior-shanghai-54-grade7-upper-reference.json)
+
+| 印刷原页 | 入口 | 练习内容 |
+| --- | ---: | --- |
+| [第 151 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/160.jpg) | 44 | 索引中的地理名称、人物、片名、语言和 Australia / Australian 两种用法。 |
+| [第 152 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/161.jpg) | 26 | 词法、句型、音节和段落结构等术语，按本册正文定位。 |
+| [第 153 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/162.jpg) | 5 | 基数词的分位、连字符、百千位与正温度的小数读法。 |
+| [第 154 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/163.jpg) | 6 | 负温度、长度、序数词、日期的语言顺序及年份。 |
+| [第 155 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/164.jpg) | 4 | 常见年份读法、书面日期后缀、整点、半点和正午。 |
+| [第 156 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/165.jpg) | 19 | 12 个月份和 7 个星期名。按英文通知核对月历位置和改期前后的日号。 |
+
+本批附录新增 184 道原创题，复用 24 道已核题。
+
 ## 课堂取证
 
 - 新活动计划记录练习目标、下一次行动和复查时间。英语学习办法可用新词或新例试验效果。
 - 设备模型的介绍应按实际观察区分触发条件、可见或可听的提示，以及需要人完成的动作。
 - 影评、景观介绍和短片项目用场景、地图、实测和小组记录说明主张。
 
-印刷第 141–156 页的词表、A–Z、专名、术语、数词和日期参考待逐项核对，其他附录项目也仍待核验。
+印刷第 141–150 页的单元词表与 A–Z 及其他未登记的附录项目仍待逐项核验。

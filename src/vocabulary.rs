@@ -19,6 +19,8 @@ const FLTRP_ALPHABETICAL: &str = "附录 A–Z";
 const FLTRP_IRREGULAR_VERBS: &str = "附录不规则动词";
 const FLTRP_LOWER_GRADE_7_PREVIOUS: &str = "不规则动词 · 第154页参照";
 const SHANGHAI_FIVE_FOUR_EDITION: &str = "沪教版初中英语（五四学制·新教材）";
+const SHANGHAI_GRADE_7_UPPER_ASSET: &str =
+    "9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323";
 const SHANGHAI_GRADE_8_UPPER_ASSET: &str =
     "dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393";
 const SHANGHAI_GRADE_8_LOWER_ASSET: &str =
@@ -63,29 +65,54 @@ struct ShanghaiReferenceAppendix {
     proper_nouns: BTreeMap<String, PrintedName>,
     glossary: BTreeMap<String, u16>,
     numbers: BTreeMap<String, u16>,
+    #[serde(default)]
+    calendar: BTreeMap<String, u16>,
 }
 
 struct ShanghaiReferenceBook {
     volume: &'static str,
     grade: u8,
     asset: &'static str,
+    page_offset: u16,
     inventory: &'static str,
     first_page: u16,
-    entries_by_page: [usize; 5],
+    glossary_page: u16,
+    calendar_page: Option<u16>,
+    entries_by_page: &'static [usize],
     proper_nouns: usize,
     last_proper_body_page: u16,
     last_glossary_body_page: u16,
 }
 
+const SHANGHAI_GRADE_7_UPPER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenceBook {
+    volume: "七年级上册",
+    grade: 7,
+    asset: SHANGHAI_GRADE_7_UPPER_ASSET,
+    page_offset: 9,
+    inventory: include_str!(
+        "../content/textbooks/english-junior-shanghai-54-grade7-upper-reference.json"
+    ),
+    first_page: 151,
+    glossary_page: 152,
+    calendar_page: Some(156),
+    entries_by_page: &[44, 26, 5, 6, 4, 19],
+    proper_nouns: 44,
+    last_proper_body_page: 114,
+    last_glossary_body_page: 139,
+};
+
 const SHANGHAI_GRADE_8_UPPER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenceBook {
     volume: "八年级上册",
     grade: 8,
     asset: SHANGHAI_GRADE_8_UPPER_ASSET,
+    page_offset: 7,
     inventory: include_str!(
         "../content/textbooks/english-junior-shanghai-54-grade8-upper-reference.json"
     ),
     first_page: 146,
-    entries_by_page: [26, 5, 6, 3, 2],
+    glossary_page: 146,
+    calendar_page: None,
+    entries_by_page: &[26, 5, 6, 3, 2],
     proper_nouns: 13,
     last_proper_body_page: 97,
     last_glossary_body_page: 97,
@@ -95,11 +122,14 @@ const SHANGHAI_GRADE_8_LOWER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenc
     volume: "八年级下册",
     grade: 8,
     asset: SHANGHAI_GRADE_8_LOWER_ASSET,
+    page_offset: 7,
     inventory: include_str!(
         "../content/textbooks/english-junior-shanghai-54-grade8-lower-reference.json"
     ),
     first_page: 138,
-    entries_by_page: [35, 5, 6, 3, 2],
+    glossary_page: 138,
+    calendar_page: None,
+    entries_by_page: &[35, 5, 6, 3, 2],
     proper_nouns: 17,
     last_proper_body_page: 97,
     last_glossary_body_page: 128,
@@ -109,11 +139,14 @@ const SHANGHAI_GRADE_9_UPPER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenc
     volume: "九年级上册",
     grade: 9,
     asset: SHANGHAI_GRADE_9_UPPER_ASSET,
+    page_offset: 7,
     inventory: include_str!(
         "../content/textbooks/english-junior-shanghai-54-grade9-upper-reference.json"
     ),
     first_page: 142,
-    entries_by_page: [42, 5, 6, 3, 2],
+    glossary_page: 142,
+    calendar_page: None,
+    entries_by_page: &[42, 5, 6, 3, 2],
     proper_nouns: 35,
     last_proper_body_page: 97,
     last_glossary_body_page: 116,
@@ -254,6 +287,7 @@ pub struct Audit {
     pub fltrp_54_lower_grade_7_verbs: AppendixLevel,
     pub fltrp_54_upper_grade_8_verbs: AppendixLevel,
     pub fltrp_54_grade_9: IndexedLexicon,
+    pub shanghai_54_upper_grade_7_reference: AppendixLevel,
     pub shanghai_54_upper_grade_8_reference: AppendixLevel,
     pub shanghai_54_upper_grade_8_words: IndexedLexicon,
     pub shanghai_54_lower_grade_8_reference: AppendixLevel,
@@ -373,6 +407,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             include_str!("../content/textbooks/english-junior-fltrp-54-grade8-upper-verbs.json"),
         )?,
         fltrp_54_grade_9: audit_indexed_lexicon(graph, &terms, &FLTRP_54_GRADE_9)?,
+        shanghai_54_upper_grade_7_reference: audit_shanghai_reference_appendix(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_7_UPPER_REFERENCE,
+        )?,
         shanghai_54_upper_grade_8_reference: audit_shanghai_reference_appendix(
             graph,
             &terms,
@@ -417,18 +456,36 @@ fn audit_shanghai_reference_appendix(
 ) -> Result<AppendixLevel> {
     let volume = book.volume;
     let first_page = book.first_page;
-    let pages = first_page..=first_page + 4;
+    let last_page = first_page + book.entries_by_page.len() as u16 - 1;
+    let pages = first_page..=last_page;
     let inventory: ShanghaiReferenceAppendix = serde_json::from_str(book.inventory)
-        .with_context(|| format!("读取沪教版五四学制{volume}的专名、术语与数词原页"))?;
+        .with_context(|| format!("读取沪教版五四学制{volume}的参考附录原页"))?;
+    let mut printed_counts = BTreeMap::from([(first_page, inventory.proper_nouns.len())]);
+    *printed_counts.entry(book.glossary_page).or_default() += inventory.glossary.len();
+    for &page in inventory
+        .numbers
+        .values()
+        .chain(inventory.calendar.values())
+    {
+        *printed_counts.entry(page).or_default() += 1;
+    }
+    let last_number_page = book
+        .calendar_page
+        .map_or(last_page, |calendar_page| calendar_page - 1);
     ensure!(
         inventory.pages.keys().copied().eq(pages.clone())
+            && printed_counts
+                .into_iter()
+                .eq(pages.clone().zip(book.entries_by_page.iter().copied()))
             && inventory
                 .pages
                 .iter()
-                .all(|(&page, url)| matches_textbook_image(book.asset, page + 7, url))
+                .all(|(&page, url)| matches_textbook_image(
+                    book.asset,
+                    page + book.page_offset,
+                    url
+                ))
             && inventory.proper_nouns.len() == book.proper_nouns
-            && inventory.glossary.len() + book.proper_nouns == book.entries_by_page[0]
-            && inventory.numbers.len() == book.entries_by_page[1..].iter().sum::<usize>()
             && inventory
                 .proper_nouns
                 .values()
@@ -440,8 +497,12 @@ fn audit_shanghai_reference_appendix(
             && inventory
                 .numbers
                 .values()
-                .all(|p| (first_page + 1..=first_page + 4).contains(p)),
-        "沪教版五四学制{volume}专名、术语或数词原页登记不符"
+                .all(|p| (book.glossary_page + 1..=last_number_page).contains(p))
+            && inventory
+                .calendar
+                .values()
+                .all(|&page| Some(page) == book.calendar_page),
+        "沪教版五四学制{volume}参考附录的原页登记不符"
     );
 
     let mut seen = BTreeSet::new();
@@ -456,6 +517,7 @@ fn audit_shanghai_reference_appendix(
                 "附录专名" => "词项 · ",
                 "附录术语" => "术语 · ",
                 "附录数词" => "数词 · ",
+                "附录日历" => "日历 · ",
                 _ => continue,
             };
             let label = scope
@@ -479,8 +541,15 @@ fn audit_shanghai_reference_appendix(
                         inventory.glossary.contains_key(label),
                         "术语未登记于原页 {label}"
                     );
-                    (first_page, Some(label.to_owned()))
+                    (book.glossary_page, Some(label.to_owned()))
                 }
+                "附录日历" => (
+                    *inventory
+                        .calendar
+                        .get(label)
+                        .context("日历词项未登记于原页")?,
+                    Some(label.to_owned()),
+                ),
                 _ => (
                     *inventory.numbers.get(label).context("数词未登记于原页")?,
                     None,
@@ -513,8 +582,8 @@ fn audit_shanghai_reference_appendix(
         by_printed_page
             .iter()
             .map(|(&p, &n)| (p, n))
-            .eq(pages.zip(book.entries_by_page)),
-        "沪教版五四学制{volume}专名、术语和数词的逐页诊断数量不符"
+            .eq(pages.zip(book.entries_by_page.iter().copied())),
+        "沪教版五四学制{volume}参考附录的逐页诊断数量不符"
     );
     Ok(AppendixLevel {
         expected: book.entries_by_page.iter().sum(),
@@ -2308,6 +2377,37 @@ mod tests {
                 &super::SHANGHAI_GRADE_8_LOWER_REFERENCE,
             )
             .is_err_and(|error| error.to_string().contains("年级、课标、原页不符"))
+        );
+    }
+
+    #[test]
+    fn shanghai_grade_seven_upper_glossary_uses_its_separate_printed_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let book = &super::SHANGHAI_GRADE_7_UPPER_REFERENCE;
+        let appendix = &report.shanghai_54_upper_grade_7_reference;
+        assert_eq!(appendix.with_pair, 104);
+        assert_eq!(appendix.by_printed_page[&151], 44);
+        assert_eq!(appendix.by_printed_page[&152], 26);
+        assert_eq!(appendix.by_printed_page[&156], 19);
+
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == super::SHANGHAI_FIVE_FOUR_EDITION
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("术语 · past participle")
+            })
+            .unwrap();
+        scope.reference = scope
+            .reference
+            .as_deref()
+            .map(|url| url.replace("161.jpg", "160.jpg"));
+        assert!(
+            super::audit_shanghai_reference_appendix(&graph, &report.terms, book)
+                .is_err_and(|error| error.to_string().contains("原页不符 past participle"))
         );
     }
 

@@ -127,13 +127,30 @@ async fn main() -> Result<()> {
                     verbs.with_pair, verbs.expected
                 );
             }
-            for (volume, reference) in [
-                ("八上", &vocabulary.shanghai_54_upper_grade_8_reference),
-                ("八下", &vocabulary.shanghai_54_lower_grade_8_reference),
-                ("九上", &vocabulary.shanghai_54_upper_grade_9_reference),
+            for (volume, label, reference) in [
+                (
+                    "七上",
+                    "专名、术语、数词与日历",
+                    &vocabulary.shanghai_54_upper_grade_7_reference,
+                ),
+                (
+                    "八上",
+                    "专名、术语和数词",
+                    &vocabulary.shanghai_54_upper_grade_8_reference,
+                ),
+                (
+                    "八下",
+                    "专名、术语和数词",
+                    &vocabulary.shanghai_54_lower_grade_8_reference,
+                ),
+                (
+                    "九上",
+                    "专名、术语和数词",
+                    &vocabulary.shanghai_54_upper_grade_9_reference,
+                ),
             ] {
                 println!(
-                    "沪教版五四学制英语{volume}附录：专名、术语和数词 {}/{} 项有基础与迁移题",
+                    "沪教版五四学制英语{volume}附录：{label} {}/{} 项有基础与迁移题",
                     reference.with_pair, reference.expected
                 );
             }
