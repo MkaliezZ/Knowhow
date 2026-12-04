@@ -1363,7 +1363,20 @@ const CHINESE_PRIMARY_GRADE5_UPPER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     revision: "1787022984543",
     grade: 5,
     topic_grades: [3, 6],
-    practice_tables: &[],
+    practice_tables: &[
+        (
+            ChinesePrimaryPracticeKind::Word,
+            &[(120, 80, 0), (121, 87, 0), (122, 46, 0)],
+        ),
+        (
+            ChinesePrimaryPracticeKind::Recognition,
+            &[(115, 73, 5), (116, 105, 1), (117, 31, 3)],
+        ),
+        (
+            ChinesePrimaryPracticeKind::Writing,
+            &[(118, 155, 0), (119, 65, 0)],
+        ),
+    ],
     units: &[
         ("第一单元", (1, 12), 12, "课文", 3),
         ("第二单元", (13, 32), 11, "课文", 4),

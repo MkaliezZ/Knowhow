@@ -5,7 +5,7 @@
 
 本册有 98 个栏目选练入口，覆盖 25 篇课文、逐首练习的 6 首课内古诗、8 次习作、3 次口语交际、2 篇习作例文、快乐读书吧及三张附表。关联第三学段 37 项课标要求、40 个知识点和 196 道独立编写的诊断题。
 
-56 个入口的题组用于准备，完成情况还通过朗读、讨论、阅读记录、习作、临写等课堂证据核对。识字表的 200 个新认读字、写字表的 220 个字及词语表的 213 个词已有查表练习，逐字逐词题证待补。
+56 个入口的题组用于准备，完成情况还通过朗读、讨论、阅读记录、习作、临写等课堂证据核对。三张附表另有 642 个专项入口和 1,284 道去重诊断题，其中 1,282 道独立编写，「煌」的两道认读题复用自四年级上册。
 
 新增 15 条辅助先修关系，其中 9 条跨学科。例如用科学的同条件快慢比较辅助阅读连续比较的说明文，用信息科技的任务依赖顺序写成同伴能重复操作的制作说明。
 
@@ -153,3 +153,13 @@
 | 识字表 | [115–117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/120.jpg) | 按课回查认读目标，用字形结构、注音及语境查证多音读法。 | 从同一页选新字和蓝色多音字各一例，先独立读，再用原文词语与附表对照。 |
 | 写字表 | [118–119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/123.jpg) | 按课核对本册写字目标，并通过范字复核结构、字距和行款。 | 从不同结构里挑两字独立写在一行，请同伴按字距和部件位置指出一处可改。 |
 | 词语表 | [120–122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/125.jpg) | 按课定位词项，结合原句判断搭配，再借新语境验证理解。 | 各抽一个短词和一个四字词，从原文找例句，再为其中一个词换情境写句。 |
+
+### 附表逐字逐词诊断
+
+| 表 | 印刷页与原页 | 逐项练习 |
+| --- | --- | --- |
+| 识字表 | [115](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/120.jpg) · [116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/121.jpg) · [117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/122.jpg) | 200 个新认读字在词语里辨音，再联系新语境选字。9 个蓝色多音复习项在不同语境中辨读，例如「衣冠」的「冠」读 guān，「冠军」的「冠」读 guàn。 |
+| 写字表 | [118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/123.jpg) · [119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/124.jpg) | 220 个练写字各配一道按音义选字题和一道语境补写题。纸笔练习对照原页范字检查笔顺、笔画、部件位置和占格。 |
+| 词语表 | [120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/125.jpg) · [121](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/126.jpg) · [122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/127.jpg) | 213 个词逐项配释义辨析和新语境选词练习。 |
+
+接口 `GET /api/practice/chinese-primary-pep-grade5-upper` 返回 `recognition_practice`、`writing_practice`、`word_practice` 和 `writing_observation`。把条目的 `section` 用作 `scope.unit`，例如「多音 · 冠」「写字 · 舅」和「词语 · 不卑不亢」，并沿用五年级上册的年级和教材筛选。
