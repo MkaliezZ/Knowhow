@@ -2,7 +2,7 @@
 
 核对国家中小学智慧教育平台的新版学生用书。第 2–73 页为六个编号单元，含 A、B、C 栏目及拓展阅读。总复习见第 74–77 页，附录见第 78–89 页。国家平台图号比本册印刷页码多 5。
 
-六个单元登记 60 处，总复习 8 处，附录 2–5 登记 18 处。86 处定位关联 33 个不同知识点和 208 道诊断题，题号按册去重。32 处听辨栏目均关联基础和迁移录音题。
+六个单元登记 60 处，总复习 8 处，附录 2–5 登记 18 处。86 处定位关联 33 个不同知识点和 208 道诊断题，题号在这批栏目中按册去重。32 处听辨栏目均关联基础和迁移录音题。附录 1、4、5 增设 29 个分项入口，合计 115 处逐页对照入口。
 
 在学习页选择英语、四年级、人教版 PEP（三年级起点·新教材）和四年级下册，然后从单元栏选一个栏目。课堂任务可留学生本人朗读、即时交谈、成品和修改稿。
 
@@ -133,6 +133,16 @@
 | 附录 5 · 连读 | [第 88 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/93.jpg) | 跟范读练习前词的尾辅音与后词元音相接，保留两词的识别。 |
 | 附录 5 · 意群与停顿 | [第 89 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/94.jpg) | 按照语意把一句分成若干小组，听范读核对在哪里停。 |
 | 附录 5 · 语调 | [第 89 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/94.jpg) | 对照范读和升降箭头听辨句尾走向，再试读一个新的问句和陈述句。 |
+
+### 附录 1、4、5 的分项练习
+
+| 附录 | 印刷页 | 分项入口 |
+| --- | --- | --- |
+| 歌曲 | [第 78 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/83.jpg) · [第 79 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/84.jpg) | 六个单元各一组。先按原页找信息，再听原创语段辨认同主题的行动与情境。 |
+| 常用表达 | [第 86 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/91.jpg) · [第 87 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/92.jpg) | 31 个英中对照条目组成 18 组。Unit 5 的农场动物问答从第 86 页起，回答在第 87 页。 |
+| 语音 | [第 88 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/93.jpg) · [第 89 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/94.jpg) | 单词重音、句子重读、连读、意群与停顿、语调各有两类题。 |
+
+29 个分项入口共配 58 道原创题及 13 段新录音。音频与问题可用于观察学生能否听出再试读不同的节奏、重音和意群。实际跟唱、独立朗读与即时交际另留课堂记录。[各组条目及原页](english-primary-pep-grade4-lower-appendices.json) · [原创听辨台词](../audio/AUDIO-SOURCES.md#人教版-pep-四年级下册附录诊断录音)
 
 ## 课堂取证
 

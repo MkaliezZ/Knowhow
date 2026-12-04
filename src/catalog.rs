@@ -383,19 +383,43 @@ pub(crate) const RETIRED_WH_INFINITIVE_TOPIC: &str =
 pub(crate) const WH_INFINITIVE_TOPIC: &str =
     "english.question-word-to-infinitive-fit-the-missing-decision";
 
-struct PepFiveAppendixBook {
+struct PepPrimaryAppendixBook {
     volume: &'static str,
+    grade: u8,
     index_json: &'static str,
     page_url: fn(u8) -> String,
     expression_page: u8,
+    expression_groups: usize,
     expression_counts: [u8; 6],
     rows_on_first_page: [u8; 6],
     song_pages: [&'static [u8]; 6],
     pronunciation_pages: &'static [u8],
 }
 
-const PEP_FIVE_UPPER_APPENDICES: PepFiveAppendixBook = PepFiveAppendixBook {
+const PEP_FOUR_LOWER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook {
+    volume: "四年级下册",
+    grade: 4,
+    index_json: include_str!(
+        "../content/textbooks/english-primary-pep-grade4-lower-appendices.json"
+    ),
+    page_url: |page| {
+        format!(
+            "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/{}.jpg",
+            page + 5
+        )
+    },
+    expression_page: 86,
+    expression_groups: 18,
+    expression_counts: [5, 4, 6, 6, 5, 5],
+    rows_on_first_page: [5, 4, 6, 6, 1, 0],
+    song_pages: [&[78], &[78], &[78], &[78, 79], &[79], &[79]],
+    pronunciation_pages: &[88, 88, 88, 89, 89],
+};
+
+const PEP_FIVE_UPPER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook {
     volume: "五年级上册",
+    grade: 5,
+    expression_groups: 21,
     index_json: include_str!(
         "../content/textbooks/english-primary-pep-grade5-upper-expressions-and-songs.json"
     ),
@@ -412,8 +436,10 @@ const PEP_FIVE_UPPER_APPENDICES: PepFiveAppendixBook = PepFiveAppendixBook {
     pronunciation_pages: &[],
 };
 
-const PEP_FIVE_LOWER_APPENDICES: PepFiveAppendixBook = PepFiveAppendixBook {
+const PEP_FIVE_LOWER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook {
     volume: "五年级下册",
+    grade: 5,
+    expression_groups: 21,
     index_json: include_str!(
         "../content/textbooks/english-primary-pep-grade5-lower-appendices.json"
     ),
@@ -434,15 +460,19 @@ impl Catalog {
         }
     }
 
-    pub(crate) fn check_pep_five_appendices(&self) -> Result<()> {
-        for book in [&PEP_FIVE_UPPER_APPENDICES, &PEP_FIVE_LOWER_APPENDICES] {
-            self.check_pep_five_appendix(book)
+    pub(crate) fn check_pep_primary_appendices(&self) -> Result<()> {
+        for book in [
+            &PEP_FOUR_LOWER_APPENDICES,
+            &PEP_FIVE_UPPER_APPENDICES,
+            &PEP_FIVE_LOWER_APPENDICES,
+        ] {
+            self.check_pep_primary_appendix(book)
                 .with_context(|| format!("人教版 PEP {}附录", book.volume))?;
         }
         Ok(())
     }
 
-    fn check_pep_five_appendix(&self, book: &PepFiveAppendixBook) -> Result<()> {
+    fn check_pep_primary_appendix(&self, book: &PepPrimaryAppendixBook) -> Result<()> {
         #[derive(Deserialize)]
         struct Expression {
             unit: u8,
@@ -521,7 +551,7 @@ impl Catalog {
             );
         }
         ensure!(
-            index.expressions.len() == 21
+            index.expressions.len() == book.expression_groups
                 && rows.iter().copied().eq((1..=6)
                     .zip(book.expression_counts)
                     .flat_map(|(unit, len)| (1..=len).map(move |row| (unit, row)))),
@@ -575,7 +605,7 @@ impl Catalog {
                     anyhow::bail!("附录需要基础题与迁移题 {chapter}");
                 };
                 ensure!(
-                    scope.grade == Some(5)
+                    scope.grade == Some(book.grade)
                         && scope.band.as_deref() == Some("小学")
                         && scope.unit.as_deref() == Some(group)
                         && scope.reference.as_ref() == index.pages.get(&page)
@@ -1616,9 +1646,37 @@ mod tests {
     }
 
     #[test]
+    fn pep_grade_four_lower_keeps_the_start_page_of_the_farm_exchange() {
+        let mut graph = Catalog::embedded().unwrap();
+        graph.check_pep_primary_appendices().unwrap();
+        let topic = graph
+            .topics
+            .get_mut("english.farm-match-source-and-product")
+            .unwrap();
+        let scope = topic
+            .editions
+            .iter_mut()
+            .find(|scope| {
+                scope.volume == "四年级下册"
+                    && scope.chapter.as_deref()
+                        == Some("常用表达 · Unit 5 · 询问农场动物并保留答案范围")
+            })
+            .unwrap();
+        scope.reference = scope
+            .reference
+            .as_ref()
+            .map(|url| url.replace("/91.jpg", "/92.jpg"));
+        assert!(
+            graph
+                .check_pep_primary_appendix(&super::PEP_FOUR_LOWER_APPENDICES)
+                .is_err_and(|err| err.to_string().contains("常用表达 · Unit 5"))
+        );
+    }
+
+    #[test]
     fn pep_grade_five_upper_requires_a_listening_task_for_each_song() {
         let mut graph = Catalog::embedded().unwrap();
-        graph.check_pep_five_appendices().unwrap();
+        graph.check_pep_primary_appendices().unwrap();
         let question = graph
             .questions
             .get_mut(
@@ -1628,7 +1686,7 @@ mod tests {
         question.audio = None;
         assert!(
             graph
-                .check_pep_five_appendix(&super::PEP_FIVE_UPPER_APPENDICES)
+                .check_pep_primary_appendix(&super::PEP_FIVE_UPPER_APPENDICES)
                 .is_err_and(|err| err.to_string().contains("歌曲 · Unit 2"))
         );
     }
@@ -1637,7 +1695,7 @@ mod tests {
     fn pep_grade_five_lower_checks_the_start_of_a_cross_page_exchange() {
         let mut graph = Catalog::embedded().unwrap();
         graph
-            .check_pep_five_appendix(&super::PEP_FIVE_LOWER_APPENDICES)
+            .check_pep_primary_appendix(&super::PEP_FIVE_LOWER_APPENDICES)
             .unwrap();
         let topic = graph
             .topics
@@ -1658,7 +1716,7 @@ mod tests {
             .map(|url| url.replace("#page=95", "#page=96"));
         assert!(
             graph
-                .check_pep_five_appendix(&super::PEP_FIVE_LOWER_APPENDICES)
+                .check_pep_primary_appendix(&super::PEP_FIVE_LOWER_APPENDICES)
                 .is_err()
         );
     }

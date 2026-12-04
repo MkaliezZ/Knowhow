@@ -2114,3 +2114,23 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | [english-pep5-upper-appendix-song-habit-record-and-advice-transfer.wav](english-pep5-upper-appendix-song-habit-record-and-advice-transfer.wav) | Over three evenings, Lou went to bed at her planned time every night. Yan forgot all three times. If you often forget, set one reminder for bedtime. |
 | [english-pep5-upper-appendix-song-food-and-drinks-transfer.wav](english-pep5-upper-appendix-song-food-and-drinks-transfer.wav) | Please put the sandwiches on the snack tray. For drinks, we only need warm water this time. |
 | [english-pep5-upper-appendix-song-landscape-and-location-transfer.wav](english-pep5-upper-appendix-song-landscape-and-location-transfer.wav) | There is a small pool by the wooden bridge. Below the hilltop, there is a place to stop and look at the valley. |
+
+## 人教版 PEP 四年级下册附录诊断录音
+
+台词由 Knowhow 独立编写，以 Piper 1.8.0 和本页所列公有领域 LJSpeech 音色合成，输出单声道、22,050 Hz、16 位 PCM WAV。歌曲入口使用同主题的新语段；语音题也复用先前已核对的重音、语调、意群与连读录音。斜线标出额外停顿。[各项原页](../textbooks/english-primary-pep-grade4-lower.md) · [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 录音文件 | 台词 |
+| --- | --- |
+| [english-pep4-lower-appendix-duty-and-help-transfer.wav](english-pep4-lower-appendix-duty-and-help-transfer.wav) | Jun is on duty today. He will wipe the tables. I am Mei. I can put the floor mats back. |
+| [english-pep4-lower-appendix-ask-for-repetition-transfer.wav](english-pep4-lower-appendix-ask-for-repetition-transfer.wav) | Put the cloth by the window. Then leave the brush on the shelf by the door. |
+| [english-pep4-lower-appendix-ask-for-clock-time-transfer.wav](english-pep4-lower-appendix-ask-for-clock-time-transfer.wav) | It's four o'clock now. We will tidy up at half past four. |
+| [english-pep4-lower-appendix-offer-help-and-confirm-purchase-transfer.wav](english-pep4-lower-appendix-offer-help-and-confirm-purchase-transfer.wav) | Can I help you? / Yes. I like the blue shirt, not the yellow one. I'll take the blue shirt. |
+| [english-pep4-lower-appendix-ask-what-animals-transfer.wav](english-pep4-lower-appendix-ask-what-animals-transfer.wav) | What animals do you have on the farm? / We have goats and ducks. |
+| [english-pep4-lower-appendix-pass-the-right-item-transfer.wav](english-pep4-lower-appendix-pass-the-right-item-transfer.wav) | Could you pass me the spoon, please? The bowl is already here. |
+| [english-pep4-lower-appendix-song-class-rules-transfer.wav](english-pep4-lower-appendix-song-class-rules-transfer.wav) | Put your cards on the desk first. Don't talk while another group is speaking. |
+| [english-pep4-lower-appendix-song-family-rules-transfer.wav](english-pep4-lower-appendix-song-family-rules-transfer.wav) | Before dinner, put the magazines away. After dinner, help your family with the plates. |
+| [english-pep4-lower-appendix-song-time-for-school-transfer.wav](english-pep4-lower-appendix-song-time-for-school-transfer.wav) | It's time to go to the reading room at eight. It's time for art at nine. |
+| [english-pep4-lower-appendix-song-ask-price-and-try-on-transfer.wav](english-pep4-lower-appendix-song-ask-price-and-try-on-transfer.wav) | How much is this scarf? / It's ten yuan. / Thank you. Can I try on that hat? |
+| [english-pep4-lower-appendix-song-farm-count-by-location-transfer.wav](english-pep4-lower-appendix-song-farm-count-by-location-transfer.wav) | We counted nine ducks by the pond and six ducks in the shed. Seven chickens were out in the yard. |
+| [english-pep4-lower-appendix-song-farm-work-and-purpose-transfer.wav](english-pep4-lower-appendix-song-farm-work-and-purpose-transfer.wav) | Pour water onto the soil around the roots. Put the ripe plums into the basket. Later, feed the goats. |
+| [english-pep4-lower-appendix-word-stress-basic.wav](english-pep4-lower-appendix-word-stress-basic.wav) | Market. / Today. |

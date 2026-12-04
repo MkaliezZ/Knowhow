@@ -18,7 +18,7 @@ async fn main() -> Result<()> {
         [cmd] if cmd == "check" => {
             let requirements = standards::check(&graph)?;
             let vocabulary = vocabulary::audit(&graph)?;
-            graph.check_pep_five_appendices()?;
+            graph.check_pep_primary_appendices()?;
             println!("目录、来源、题目答案和先修关系校验通过");
             println!("课标对照中的 {requirements} 项要求均有可用诊断题");
             println!(
@@ -103,6 +103,7 @@ async fn main() -> Result<()> {
                     appendix.verbs.expected,
                 );
             }
+            println!("人教版 PEP 四下附录：6 首歌曲、31 个常用表达条目及 5 项语音练习已核对");
             let words = &vocabulary.pep_upper_grade_5_words;
             println!(
                 "人教版 PEP 五上附录：词汇和专名 {}/{} 项，A–Z 原页 {} 项",

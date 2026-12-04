@@ -42,4 +42,4 @@
 
 第一单元第 8–13 页及第二至第四单元、总复习和附录的正文逐页对照仍待补齐。 [全册目录](english-primary-pep.md#六年级下册目录核验)
 
-2026 年 12 月 4 日复查国家平台当期教材索引的四部分，对应人教 PEP 六下的仍是旧版条目。当天发布的另一份电子课本封面印有 2013 年审定。新版目前可核到第 2–7 页。 [国家平台目录版本清单](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json) · [国家平台旧版条目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1417c7bc-52d9-4c4d-92fd-796a92a6d275&catalogType=tchMaterial&subCatalog=dzjc) · [2013 年审定封面](https://img.bim99.cn/img/10333/2026-12-04/10333_17963241498779.webp)
+2026 年 12 月 4 日复查国家平台当期教材索引的四部分，对应人教 PEP 六下的仍是旧版条目。当天发布的电子课本封面及另行核验的 80 页 PDF 都印有 2013 年审定。公开新版样本的正文止于第 7 页，印刷第 8–13 页仍缺可核对的新版原页。 [国家平台目录版本清单](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json) · [国家平台旧版条目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1417c7bc-52d9-4c4d-92fd-796a92a6d275&catalogType=tchMaterial&subCatalog=dzjc) · [2013 年审定封面](https://img.bim99.cn/img/10333/2026-12-04/10333_17963241498779.webp)

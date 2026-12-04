@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 8,888 个知识点和 52,936 道诊断题。15,172 条关系中有 3,108 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 8,888 个知识点和 52,994 道诊断题。15,175 条关系中有 3,110 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教英语的 58 项语法项目和 12 项语音项目均有基础题与迁移题，语音题可播放录音。核心素养的 12 个分项配有在线题和课堂活动，三个年段的综合表现通过合作任务、口头交流和作品取证。[英语课标对照](content/standards/english.md) · [核心素养课堂活动](content/practice/english-core-features.md) · [语音课堂活动](content/practice/english-pronunciation.md)
 
@@ -14,7 +14,7 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 
 人教版 PEP 英语三年级上、下册分别有 102 和 86 处教材定位。选择指定的字母或拼读栏目可练该组内容，同一知识点的其他课程题目可从知识点入口练习。三上的六组字母均可听写，三下可沿用熟词核对元音与词首、词尾。[三年级上册逐页对照](content/textbooks/english-primary-pep-grade3-upper.md) · [三年级下册逐页对照](content/textbooks/english-primary-pep-grade3-lower.md)
 
-人教版 PEP 英语四年级上、下册分别有 80 和 86 处教材定位。十二个拼读页和四下语音附录可按栏目练习，涉及家务分工、学校规则、课表、购物和从农场到餐桌的活动也有对应题证。[四年级上册逐页对照](content/textbooks/english-primary-pep-grade4-upper.md) · [四年级下册逐页对照](content/textbooks/english-primary-pep-grade4-lower.md)
+人教版 PEP 英语四年级上、下册分别有 80 和 115 处教材定位。十二个拼读页均可按栏目练习。四下六首歌曲、31 个常用表达条目和五项语音练习均有基础题和迁移题。[四年级上册逐页对照](content/textbooks/english-primary-pep-grade4-upper.md) · [四年级下册逐页对照](content/textbooks/english-primary-pep-grade4-lower.md)
 
 人教版 PEP 英语五年级上、下册分别有 349 和 397 处可练入口，涵盖各单元、总复习和附录。五上第 80–86 页的 120 个词项均可从 A–Z 选练，119 个也可从单元词表进入。五上六首歌曲及 38 个常用表达条目也已配基础题和迁移题。五下第 81–88 页的 141 个词汇和专名均可从单元词表或 A–Z 进入，练习词义与新情境用法。五下六首歌曲、44 个常用表达条目和 7 处语音练习都有两类题证。两册的十二个拼读页均有可播放的基础题和迁移题。[五年级上册逐页对照](content/textbooks/english-primary-pep-grade5-upper.md) · [五年级下册逐页对照](content/textbooks/english-primary-pep-grade5-lower.md)
 
