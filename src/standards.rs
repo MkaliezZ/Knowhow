@@ -847,6 +847,8 @@ pub const CHINESE_SENIOR_PEP_REQUIRED_UPPER: &str =
     include_str!("../content/textbooks/chinese-senior-pep-required-upper.json");
 pub const CHINESE_SENIOR_PEP_REQUIRED_LOWER: &str =
     include_str!("../content/textbooks/chinese-senior-pep-required-lower.json");
+pub const CHINESE_SENIOR_PEP_SELECTIVE_UPPER: &str =
+    include_str!("../content/textbooks/chinese-senior-pep-selective-upper.json");
 
 const CHINESE_SENIOR_PEP_EDITION: &str = "统编高中语文（2019年审定）";
 
@@ -854,15 +856,17 @@ struct ChineseSeniorPepVolume {
     title: &'static str,
     resource: &'static str,
     revision: &'static str,
+    page_offset: u16,
     // Unit, first and last printed page, scoped entries, and reading texts.
-    units: [(&'static str, u16, u16, usize, usize); 9],
+    units: &'static [(&'static str, u16, u16, usize, usize)],
 }
 
 const CHINESE_SENIOR_REQUIRED_UPPER: ChineseSeniorPepVolume = ChineseSeniorPepVolume {
     title: "必修上册",
     resource: "b8e9a3fe-dae7-49c0-86cb-d146f883fd8e",
     revision: "1787023162466",
-    units: [
+    page_offset: 7,
+    units: &[
         ("第一单元", 1, 30, 16, 7),
         ("第二单元", 31, 56, 15, 6),
         ("第三单元", 57, 70, 17, 8),
@@ -879,7 +883,8 @@ const CHINESE_SENIOR_REQUIRED_LOWER: ChineseSeniorPepVolume = ChineseSeniorPepVo
     title: "必修下册",
     resource: "9085151a-b698-4b28-8c00-2c4aaf0c91ad",
     revision: "1772437700766",
-    units: [
+    page_offset: 7,
+    units: &[
         ("第一单元", 1, 20, 15, 5),
         ("第二单元", 21, 44, 13, 3),
         ("第三单元", 45, 68, 13, 4),
@@ -889,6 +894,20 @@ const CHINESE_SENIOR_REQUIRED_LOWER: ChineseSeniorPepVolume = ChineseSeniorPepVo
         ("第七单元", 137, 142, 15, 0),
         ("第八单元", 143, 154, 14, 4),
         ("古诗词诵读", 155, 158, 4, 4),
+    ],
+};
+
+const CHINESE_SENIOR_SELECTIVE_UPPER: ChineseSeniorPepVolume = ChineseSeniorPepVolume {
+    title: "选择性必修上册",
+    resource: "3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3",
+    revision: "1787023162971",
+    page_offset: 5,
+    units: &[
+        ("第一单元", 1, 42, 16, 6),
+        ("第二单元", 43, 54, 17, 6),
+        ("第三单元", 55, 92, 16, 4),
+        ("第四单元", 93, 101, 19, 0),
+        ("古诗词诵读", 102, 106, 4, 4),
     ],
 };
 
@@ -910,7 +929,7 @@ struct ChineseSeniorLesson {
     row: Requirement,
 }
 
-pub fn chinese_senior_pep_required(graph: &Catalog) -> Result<[usize; 2]> {
+pub fn chinese_senior_pep_textbooks(graph: &Catalog) -> Result<[usize; 3]> {
     Ok([
         check_chinese_senior_pep_textbook(
             graph,
@@ -921,6 +940,11 @@ pub fn chinese_senior_pep_required(graph: &Catalog) -> Result<[usize; 2]> {
             graph,
             CHINESE_SENIOR_PEP_REQUIRED_LOWER,
             &CHINESE_SENIOR_REQUIRED_LOWER,
+        )?,
+        check_chinese_senior_pep_textbook(
+            graph,
+            CHINESE_SENIOR_PEP_SELECTIVE_UPPER,
+            &CHINESE_SENIOR_SELECTIVE_UPPER,
         )?,
     ])
 }
@@ -952,7 +976,7 @@ fn check_chinese_senior_pep_textbook(
         !entries.is_empty()
     });
     let mut registered = 0;
-    for (unit, first, last, expected, expected_texts) in volume.units {
+    for &(unit, first, last, expected, expected_texts) in volume.units {
         let mut pages_seen = BTreeSet::new();
         let mut count = 0;
         let mut texts = 0;
@@ -1049,7 +1073,7 @@ fn chinese_senior_pep_image_matches(
                 "/edu_product/esp/assets/{}.t/zh-CN/{}/transcode/image/{}.jpg",
                 volume.resource,
                 volume.revision,
-                printed_page + 7
+                printed_page + volume.page_offset
             )
 }
 
@@ -1929,18 +1953,33 @@ mod tests {
     use super::*;
 
     #[test]
-    fn senior_chinese_required_books_reject_missing_lessons_wrong_images_and_question_pairs() {
+    fn senior_chinese_books_reject_missing_lessons_wrong_images_and_question_pairs() {
         let graph = Catalog::embedded().unwrap();
-        assert_eq!(chinese_senior_pep_required(&graph).unwrap(), [119, 113]);
+        assert_eq!(
+            chinese_senior_pep_textbooks(&graph).unwrap(),
+            [119, 113, 72]
+        );
         let mut upper: serde_json::Value =
             serde_json::from_str(CHINESE_SENIOR_PEP_REQUIRED_UPPER).unwrap();
         let mut lower: serde_json::Value =
             serde_json::from_str(CHINESE_SENIOR_PEP_REQUIRED_LOWER).unwrap();
+        let mut selective_upper: serde_json::Value =
+            serde_json::from_str(CHINESE_SENIOR_PEP_SELECTIVE_UPPER).unwrap();
         let lower_first_page = lower["lessons"][0]["reference"].clone();
         let upper_first_page = upper["lessons"][0]["reference"].clone();
+        let selective_first_page = selective_upper["lessons"][0]["reference"].clone();
         for (data, spec, other_volume_image) in [
             (&mut upper, &CHINESE_SENIOR_REQUIRED_UPPER, lower_first_page),
-            (&mut lower, &CHINESE_SENIOR_REQUIRED_LOWER, upper_first_page),
+            (
+                &mut lower,
+                &CHINESE_SENIOR_REQUIRED_LOWER,
+                selective_first_page,
+            ),
+            (
+                &mut selective_upper,
+                &CHINESE_SENIOR_SELECTIVE_UPPER,
+                upper_first_page,
+            ),
         ] {
             let last = data["lessons"].as_array_mut().unwrap().pop().unwrap();
             assert!(
