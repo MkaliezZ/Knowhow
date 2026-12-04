@@ -1407,6 +1407,65 @@ mod tests {
     }
 
     #[test]
+    fn pep_grade_six_lower_connects_preview_pages_to_their_own_diagnostics() {
+        let graph = Catalog::embedded().unwrap();
+        let mut pages = BTreeMap::new();
+        let mut recordings = BTreeSet::new();
+        let mut project = false;
+        for topic in graph.topics.values() {
+            for scope in &topic.editions {
+                if scope.name != "人教版 PEP（三年级起点·新教材）"
+                    || scope.volume != "六年级下册"
+                    || scope.unit.as_deref() != Some("Unit 1 Happy together")
+                    || scope.diagnostic_questions.is_empty()
+                {
+                    continue;
+                }
+                assert_eq!(scope.grade, Some(6));
+                assert_eq!(scope.band.as_deref(), Some("小学"));
+                assert_eq!(topic.source, "en-comp-2025");
+                assert!(
+                    scope
+                        .chapter
+                        .as_deref()
+                        .unwrap()
+                        .starts_with("Unit 1 Happy together · ")
+                );
+                let reference = scope.reference.as_deref().unwrap();
+                if let Some((page, _)) = scope.location.split_once(" 页 · ") {
+                    let page = page.strip_prefix("印刷第 ").unwrap().parse::<u8>().unwrap();
+                    assert!((2..=7).contains(&page));
+                    assert!(reference.starts_with("https://img.bim99.cn/"));
+                    *pages.entry(page).or_insert(0) += 1;
+                } else {
+                    assert!(scope.location.ends_with("正式印刷页待核）"));
+                    assert!(reference.starts_with("https://www.pep.com.cn/"));
+                    assert!(!project);
+                    project = true;
+                }
+                let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
+                    panic!("expected two questions for {}", scope.location);
+                };
+                for (id, transfer) in [(basic, false), (transfer, true)] {
+                    let question = &graph.questions[id];
+                    assert_eq!(question.topic, topic.id);
+                    assert_eq!(question.transfer, transfer);
+                    if let Some(filename) = question.audio.as_deref() {
+                        assert!(recordings.insert(filename));
+                        assert!(crate::audio::wav(filename).unwrap().starts_with(b"RIFF"));
+                    }
+                }
+            }
+        }
+        assert_eq!(
+            pages,
+            BTreeMap::from([(2, 1), (3, 3), (4, 4), (5, 4), (6, 5), (7, 3)])
+        );
+        assert!(project);
+        assert_eq!(recordings.len(), 12);
+    }
+
+    #[test]
     fn shanghai_grade_six_lower_lessons_use_the_five_four_volume_and_original_images() {
         let locations = check_shanghai_lesson_images(
             6,

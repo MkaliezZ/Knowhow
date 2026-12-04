@@ -213,6 +213,25 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | [english-pep6-upper-energy-talk-outline-listen-basic.wav](english-pep6-upper-energy-talk-outline-listen-basic.wav) | First, let's ask why the fans are left on when the hall is empty. / Then I can show what the group recorded on Tuesday. / We can end with a small change to try. |
 | [english-pep6-upper-energy-talk-outline-listen-transfer.wav](english-pep6-upper-energy-talk-outline-listen-transfer.wav) | Our table is about one hall, not all the rooms. / What could we ask people to try? / Ask the last group to turn the fans off when the hall is empty, and to write down the time for one week. |
 
+## 人教版 PEP 六年级下册诊断录音
+
+12 段录音由 Knowhow 独立编写并用 Piper 1.9.0、Cori medium 英式音色合成，输出为单声道 22,050 Hz、16 位 PCM WAV。开篇录音供口语和学唱前的理解练习，正文录音供营地听辨、节目顺序、人物行动和观点核对。Cori 音色使用 Cori Samuel 的 LibriVox 录音，基于 Bakhturina、Lavrukhin、Ginsburg 与 Zhang 的 NVIDIA Hi-Fi TTS 数据集。 [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/cf910fb/en/en_GB/cori/medium/MODEL_CARD) · [数据集与署名](https://www.openslr.org/109/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+| 文件 | 配音文本 |
+| --- | --- |
+| `english-pep6-lower-happy-together-u1-greet-audio-basic.wav` | At our club I say hello when a visitor arrives. Then I point to a picture card. The card shows the game we can play together. |
+| `english-pep6-lower-happy-together-u1-greet-audio-transfer.wav` | We both know some English, so we try that first. If I miss a word, I ask my partner to say it again. |
+| `english-pep6-lower-happy-together-u1-camp-listen-basic.wav` | My name is Ola. I can speak English. I haven't made a paper boat before. Shall we make one together now? |
+| `english-pep6-lower-happy-together-u1-camp-listen-transfer.wav` | This is Mika. I can use English for our group task. Let's draw a map of the camp together after lunch. |
+| `english-pep6-lower-happy-together-u1-show-order-basic.wav` | We have two acts. Theo is first, with photos of the garden. May is second. She will sing a song in English. |
+| `english-pep6-lower-happy-together-u1-show-order-transfer.wav` | First comes Rosa. She can speak Spanish and English and will show us a picture. Then Arun will read a poem. |
+| `english-pep6-lower-happy-together-u1-show-profile-basic.wav` | Our first guest, Eva, will show a drawing. Our second guest is Lia. She speaks French and English. She will play some music. |
+| `english-pep6-lower-happy-together-u1-show-profile-transfer.wav` | Rosa is from Spain and will read a poem in Spanish. Aki is from Japan. He will do a magic trick and explain it in Japanese and English. |
+| `english-pep6-lower-happy-together-u1-hero-listen-basic.wav` | Ned says his role model works in the school library. She helps new pupils find books they can enjoy. His friend chooses a cleaner who keeps their street tidy. |
+| `english-pep6-lower-happy-together-u1-hero-listen-transfer.wav` | Uma admires her neighbour Asha. Asha fixed the light on a neighbour's bike. Rui chose Lee, who reads with children after school. |
+| `english-pep6-lower-happy-together-u1-action-audio-basic.wav` | Sam made a new map. People couldn't read his first map, so he tried larger letters. Then he asked two friends to test it. |
+| `english-pep6-lower-happy-together-u1-action-audio-transfer.wav` | Mo stayed after school yesterday. She showed two new team members how to use the sign-in sheet. They filled it in themselves. |
+
 ## 人教版 PEP 五年级下册诊断录音
 
 42 段录音使用 Knowhow 独立编写的英语台词。以 Piper 1.8.0 和本页所列公有领域 LJSpeech 声线离线生成，为单声道、22,050 Hz、16 位 PCM WAV。对话用停顿分开轮次，词音对照在示例间留出听辨时间。学生根据录音作答，教师可核查下表台词。[五年级下册教材定位](../textbooks/english-primary-pep-grade5-lower.md)

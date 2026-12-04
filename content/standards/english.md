@@ -190,7 +190,7 @@
 | 选择性必修第四册 · Unit 3 Sea Exploration | Learning About Language · Review useful structures | [第29页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/36.jpg) | 给词重组成句并区分不定式作宾语和宾补。邀请或鼓励他人参与的例子须分清说话者和受请去行动的人。 |
 | 选择性必修第一册 · Unit 3 Fascinating Parks | Learning About Language · Build up your vocabulary | [第28页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/35.jpg) | 同组词在公园语境里分别用作名词和动词，另要求按合成、派生来分析公园宣传材料中的词。 |
 
-三年级上、下册有 102 和 86 处可检索栏目，覆盖单元正文、总复习和附录。两册合计关联 53 个知识点与 401 道去重诊断题。35 个字母与拼读栏目可按各自题号作答。四年级上册和下册分别有 80 处和 86 处可检索栏目，覆盖各单元、总复习和附录。两册合计关联 50 个不同知识点与 332 道唯一诊断题。五年级上册有 83 处可检索栏目，关联 34 个知识点及 153 道唯一诊断题。五年级下册有 81 处可检索栏目，覆盖六个单元的正文与拼读、总复习和附录，关联 33 个知识点及 188 道唯一诊断题。六年级上册已核到六个单元的 A、B、C 栏目、总复习和附录，共 72 处可检索位置，链接 35 个知识点及 158 道唯一诊断题。六年级下册已核新版单元与附录的起始页，逐课活动仍待正文。初高中其他活动、其他出版社和教材版本的对应关系继续核对。[小学逐册记录](../textbooks/english-primary-pep.md) · [三年级上册](../textbooks/english-primary-pep-grade3-upper.md) · [三年级下册](../textbooks/english-primary-pep-grade3-lower.md) · [四年级上册](../textbooks/english-primary-pep-grade4-upper.md) · [四年级下册](../textbooks/english-primary-pep-grade4-lower.md) · [五年级上册逐页对照](../textbooks/english-primary-pep-grade5-upper.md) · [五年级下册逐页对照](../textbooks/english-primary-pep-grade5-lower.md) · [六年级上册逐页对照](../textbooks/english-primary-pep-grade6-upper.md)
+三年级上、下册有 102 和 86 处可检索栏目，覆盖单元正文、总复习和附录。两册合计关联 53 个知识点与 401 道去重诊断题。35 个字母与拼读栏目可按各自题号作答。四年级上册和下册分别有 80 处和 86 处可检索栏目，覆盖各单元、总复习和附录。两册合计关联 50 个不同知识点与 332 道唯一诊断题。五年级上册有 83 处可检索栏目，关联 34 个知识点及 153 道唯一诊断题。五年级下册有 81 处可检索栏目，覆盖六个单元的正文与拼读、总复习和附录，关联 33 个知识点及 188 道唯一诊断题。六年级上册已核到六个单元的 A、B、C 栏目、总复习和附录，共 72 处可检索位置，链接 35 个知识点及 158 道唯一诊断题。六年级下册已核新版目录及 Unit 1 第 2–7 页，登记 20 处原页入口与 1 处主题拓展，共配 42 道独立编写的诊断题。第一单元第 8–13 页及后续单元活动仍待核对。初高中其他活动、其他出版社和教材版本的对应关系继续核对。[小学逐册记录](../textbooks/english-primary-pep.md) · [三年级上册](../textbooks/english-primary-pep-grade3-upper.md) · [三年级下册](../textbooks/english-primary-pep-grade3-lower.md) · [四年级上册](../textbooks/english-primary-pep-grade4-upper.md) · [四年级下册](../textbooks/english-primary-pep-grade4-lower.md) · [五年级上册逐页对照](../textbooks/english-primary-pep-grade5-upper.md) · [五年级下册逐页对照](../textbooks/english-primary-pep-grade5-lower.md) · [六年级上册逐页对照](../textbooks/english-primary-pep-grade6-upper.md)
 
 五段新录音检验三年级学生能否听懂并回应问候、赞扬，以及五年级学生能否从通知中听出活动时间与安排变化。另有两段初中录音检验学生能否听辨并纠正姓名拼写。九年级阅读另有两篇完整的多段英文材料，检验能否区分观察与推断、提出能验证说法的问题。课堂另存学生本人跟读、即时互动、独立初稿和修改稿，记录有无提示及下次能否迁移。英语词项索引有4,439项；个人实际词汇量、持续阅读量和视听时长仍须有日期的作品与记录。[录音台词和来源](../audio/AUDIO-SOURCES.md) · [九年级实作](../practice/english-junior-grade9.md) · [词项索引](english-vocabulary.json)
 
@@ -395,7 +395,7 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 
 实际通过 806 次 HTTP 请求，145 个栏目均完成基础题与迁移题，50 道新增题还单独核对了答错反馈。24 段录音通过整段读取和范围请求。20 条辅助关系全部通过两端查询，其中 7 条跨学科。两个旧版本会话和三个本版会话都在重启后继续作答。
 
-按国家平台目录复查，人教 PEP 新版六下和人教九下仍待找到正式正文。 [外研版七上逐页对照](../textbooks/english-junior-fltrp-grade7-upper.md) · [国家平台教材目录版本清单](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json)
+本批核对时，人教 PEP 新版六下和人教九下的正式正文尚待查验。六下第 2–7 页公开书影后续另行登记。 [外研版七上逐页对照](../textbooks/english-junior-fltrp-grade7-upper.md) · [国家平台教材目录版本清单](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json)
 
 ### 外研版七上附录词汇验收
 
@@ -504,7 +504,7 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 
 新增 9 个知识点，补充 14 个义教现行课标登记项的题证。该批更新后英语已有 748 个知识点和 16,119 道诊断题，全部知识点均可经题号回查课标。五四学制教材在系统中使用初中六年级筛选。教材提前出现的过去时和辨音按教材活动组织，义教课标的直接题证仍按各条正式适用年级核对。迁移题要求核对实际条件，包括英文收费说明中按张和按单收费的区别、动物记录的范围以及受访者许可。 [直接关联题号](english.json) · [课标适用年级](english-inventory.json)
 
-人教 PEP 新版六年级下册、初中人教版九年级下册及译林版九年级下册的正式新版原页仍待核对。 [国家平台教材目录版本清单](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json)
+本批核对时，人教 PEP 新版六下、人教九下及译林九下的正式新版原页尚待查验。六下第 2–7 页公开书影后续另行登记。 [国家平台教材目录版本清单](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json)
 
 
 ### 五四学制六年级下册附录逐项验收
@@ -569,6 +569,14 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 三条跨学科关系支持从历史走向英语展签阅读、从地理走向英语地图索引。学生可以先认识甲骨文能支持什么历史判断，再练习将 oracle bone script 归入文字系统栏，也可以用木版复制过程判断 woodblock 的意思。
 
 2,292 次真实 HTTP 请求通过，逐项核对 444 个新增入口和 472 道唯一题的正确判分，验证 330 道新题的错题反馈及三条跨学科关系的双向查询。三个升级前的 SQLite 会话均从原题续答。
+
+## 人教版 PEP 小学英语六年级下册首批正文
+
+对照 2024 年审定版印刷书影，登记 Unit 1 *Happy together* 第 2–7 页的 20 处入口，另按人教社试教文章的项目设计登记 1 处同主题海报准备。共关联 12 个知识点、42 道原创诊断题和 12 段录音，新增 5 个知识点并为 9 项现行义教英语课标要求补充题证。第 8–13 页及后续单元正文仍待核对。 [六下对照](../textbooks/english-primary-pep-grade6-lower.md) · [课标题号](english.json)
+
+新增 5 条辅助关系，其中 3 条跨学科。学生可从艺术课排练表辨认出场角色，再听英文播报配对节目和语言，也可把道德与法治课中有据可查的服务行动用于介绍敬佩的人。已复核数学中单选调查对应人数的关系。
+
+192 次真实 HTTP 请求验证全部 21 个入口、正误判分、错题反馈、12 段录音的完整及分段读取和 6 条关系的双向查询。3 个原有 SQLite 会话均成功续答。
 
 ## 沪教版五四学制英语八年级下册
 
