@@ -4,7 +4,7 @@
 
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=060066ae-cd3b-d133-02c2-e34685671790&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/060066ae-cd3b-d133-02c2-e34685671790.json) · [出版信息](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/3.jpg) · [目录一](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/7.jpg) · [目录二](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/8.jpg) · [目录三](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/9.jpg) · [目录四](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/10.jpg)
 
-选择「英语」「初中」「六年级」「沪教版初中英语（五四学制·新教材）」「六年级上册」即可按栏目选练。全册已登记 214 个练习入口，关联 84 个知识点、428 道唯一诊断题和 26 段原创录音。每个入口包含基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语六年级上册诊断音频)
+选择「英语」「初中」「六年级」「沪教版初中英语（五四学制·新教材）」「六年级上册」即可按栏目选练。全册已登记 766 个入口、149 个知识点、980 道唯一诊断题和 26 段原创录音。每个入口包含基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语六年级上册诊断音频)
 
 ## Starter
 
@@ -146,6 +146,25 @@
 | 附录 · Grammar file · 让频率词对应记录 | [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/138.jpg) |
 | 附录 · Grammar file · 按信息核对需要选反意问句 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/140.jpg) |
 
+## 单元词表与 A–Z
+
+第 134–139 页的单元词表有 277 处印刷记录，去重为 276 个词项。第 140–145 页的 A–Z 各有对应位置。每个词项从两个入口进入同一组基础题与迁移题，共关联 552 道唯一诊断题。“tie” 在第 134 页为名词，表示纽带，在第 137 页为动词，表示打成平局。第 145 页的 A–Z 合在一条登记，两种用法均有题证。 [词表与 A–Z 原页索引](english-junior-shanghai-54-grade6-upper-vocabulary.json)
+
+| 印刷原页 | 入口类型 | 印刷记录 |
+| --- | --- | ---: |
+| [第 134 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/143.jpg) | 单元词表 | 51 |
+| [第 135 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/144.jpg) | 单元词表 | 55 |
+| [第 136 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/145.jpg) | 单元词表 | 54 |
+| [第 137 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/146.jpg) | 单元词表 | 50 |
+| [第 138 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/147.jpg) | 单元词表 | 54 |
+| [第 139 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/148.jpg) | 单元词表 | 13 |
+| [第 140 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/149.jpg) | A–Z | 46 |
+| [第 141 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/150.jpg) | A–Z | 49 |
+| [第 142 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/151.jpg) | A–Z | 45 |
+| [第 143 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/152.jpg) | A–Z | 54 |
+| [第 144 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/153.jpg) | A–Z | 55 |
+| [第 145 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/154.jpg) | A–Z | 27 |
+
 ## 专名、术语、数词及日历
 
 第 146–149 页共登记 124 个入口，各配基础题和迁移题，关联 248 道去重诊断题。其中 160 道独立编写，88 道复用。专名及术语的索引还保留教材标出的相关页位置。 [参考附录原页索引](english-junior-shanghai-54-grade6-upper-reference.json)
@@ -156,5 +175,3 @@
 | [第 147 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/156.jpg) | 52 | 句型、语序、时态、词性、字母和标点。附表的 the future: be going to 可选「术语 · be going to」。 |
 | [第 148 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/157.jpg) | 6 | 按 0–5、6–12、13–19、整十、复合数及一百分组六组，覆盖原页全部 31 个数词。 |
 | [第 149 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/158.jpg) | 19 | 十二个月份和七个星期名称，结合校历、活动改期和年份切换练习。 |
-
-第 134–145 页的单元词表和 A–Z 词表仍待逐项核对。

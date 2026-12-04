@@ -165,6 +165,7 @@ async fn main() -> Result<()> {
                 );
             }
             for (volume, lexicon) in [
+                ("六上", &vocabulary.shanghai_54_upper_grade_6_words),
                 ("七上", &vocabulary.shanghai_54_upper_grade_7_words),
                 ("七下", &vocabulary.shanghai_54_lower_grade_7_words),
                 ("八上", &vocabulary.shanghai_54_upper_grade_8_words),

@@ -326,6 +326,7 @@ pub struct Audit {
     pub fltrp_54_upper_grade_8_verbs: AppendixLevel,
     pub fltrp_54_grade_9: IndexedLexicon,
     pub shanghai_54_upper_grade_6_reference: AppendixLevel,
+    pub shanghai_54_upper_grade_6_words: IndexedLexicon,
     pub shanghai_54_upper_grade_7_reference: AppendixLevel,
     pub shanghai_54_lower_grade_7_reference: AppendixLevel,
     pub shanghai_54_upper_grade_7_words: IndexedLexicon,
@@ -464,6 +465,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &SHANGHAI_GRADE_7_LOWER_REFERENCE,
+        )?,
+        shanghai_54_upper_grade_6_words: audit_indexed_lexicon(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_6_UPPER_WORDS,
         )?,
         shanghai_54_upper_grade_7_words: audit_indexed_lexicon(
             graph,
@@ -1304,6 +1310,24 @@ const FLTRP_54_GRADE_9: IndexedAppendixBook = IndexedAppendixBook {
     ],
     vocabulary_json: include_str!(
         "../content/textbooks/english-junior-fltrp-54-grade9-vocabulary.json"
+    ),
+};
+
+const SHANGHAI_GRADE_6_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "沪教版五四学制六上",
+    edition: SHANGHAI_FIVE_FOUR_EDITION,
+    grade: 6,
+    volume: "六年级上册",
+    asset: SHANGHAI_GRADE_6_UPPER_ASSET,
+    page_offset: 9,
+    word_pages: 134..=139,
+    proper_pages: None,
+    alphabetical_pages: 140..=145,
+    alphabetical_only: &[],
+    word_count: 276,
+    printed_entries: &[51, 55, 54, 50, 54, 13, 46, 49, 45, 54, 55, 27],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-shanghai-54-grade6-upper-vocabulary.json"
     ),
 };
 
@@ -2690,6 +2714,39 @@ mod tests {
         assert!(
             audit_indexed_lexicon(&graph, &report.terms, book)
                 .is_err_and(|error| error.to_string().contains("原页不符 explore"))
+        );
+    }
+
+    #[test]
+    fn shanghai_grade_six_upper_tie_preserves_both_unit_pages_and_the_alphabetical_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let book = &super::SHANGHAI_GRADE_6_UPPER_WORDS;
+        let appendix = &report.shanghai_54_upper_grade_6_words;
+        assert_eq!(appendix.words.with_pair, 276);
+        assert_eq!(appendix.alphabetical_references, 276);
+
+        let inventory: super::IndexedLexiconInventory =
+            serde_json::from_str(book.vocabulary_json).unwrap();
+        assert_eq!(inventory.words["tie"].pages, [134, 137]);
+
+        let placement = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("字母表 · tie")
+            })
+            .unwrap();
+        placement.reference = placement
+            .reference
+            .as_deref()
+            .map(|url| url.replace("/154.jpg", "/153.jpg"));
+        assert!(
+            audit_indexed_lexicon(&graph, &report.terms, book)
+                .is_err_and(|error| error.to_string().contains("原页不符 tie"))
         );
     }
 
