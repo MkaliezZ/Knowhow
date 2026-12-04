@@ -19,6 +19,8 @@ const FLTRP_ALPHABETICAL: &str = "附录 A–Z";
 const FLTRP_IRREGULAR_VERBS: &str = "附录不规则动词";
 const FLTRP_LOWER_GRADE_7_PREVIOUS: &str = "不规则动词 · 第154页参照";
 const SHANGHAI_FIVE_FOUR_EDITION: &str = "沪教版初中英语（五四学制·新教材）";
+const SHANGHAI_GRADE_6_UPPER_ASSET: &str =
+    "060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392";
 const SHANGHAI_GRADE_7_UPPER_ASSET: &str =
     "9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323";
 const SHANGHAI_GRADE_7_LOWER_ASSET: &str =
@@ -85,6 +87,23 @@ struct ShanghaiReferenceBook {
     last_proper_body_page: u16,
     last_glossary_body_page: u16,
 }
+
+const SHANGHAI_GRADE_6_UPPER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenceBook {
+    volume: "六年级上册",
+    grade: 6,
+    asset: SHANGHAI_GRADE_6_UPPER_ASSET,
+    page_offset: 9,
+    inventory: include_str!(
+        "../content/textbooks/english-junior-shanghai-54-grade6-upper-reference.json"
+    ),
+    first_page: 146,
+    glossary_page: 147,
+    calendar_page: Some(149),
+    entries_by_page: &[47, 52, 6, 19],
+    proper_nouns: 47,
+    last_proper_body_page: 104,
+    last_glossary_body_page: 146,
+};
 
 const SHANGHAI_GRADE_7_UPPER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenceBook {
     volume: "七年级上册",
@@ -306,6 +325,7 @@ pub struct Audit {
     pub fltrp_54_lower_grade_7_verbs: AppendixLevel,
     pub fltrp_54_upper_grade_8_verbs: AppendixLevel,
     pub fltrp_54_grade_9: IndexedLexicon,
+    pub shanghai_54_upper_grade_6_reference: AppendixLevel,
     pub shanghai_54_upper_grade_7_reference: AppendixLevel,
     pub shanghai_54_lower_grade_7_reference: AppendixLevel,
     pub shanghai_54_upper_grade_7_words: IndexedLexicon,
@@ -430,6 +450,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             include_str!("../content/textbooks/english-junior-fltrp-54-grade8-upper-verbs.json"),
         )?,
         fltrp_54_grade_9: audit_indexed_lexicon(graph, &terms, &FLTRP_54_GRADE_9)?,
+        shanghai_54_upper_grade_6_reference: audit_shanghai_reference_appendix(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_6_UPPER_REFERENCE,
+        )?,
         shanghai_54_upper_grade_7_reference: audit_shanghai_reference_appendix(
             graph,
             &terms,
@@ -2100,6 +2125,71 @@ mod tests {
         audit_fltrp_lower_grade_7, audit_fltrp_upper_grade_7, audit_fltrp_upper_grade_8,
         audit_indexed_lexicon, audit_senior_appendix, contains_form, valid_form,
     };
+
+    #[test]
+    fn shanghai_grade_six_upper_reference_covers_all_printed_cardinal_forms() {
+        let graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let appendix = &report.shanghai_54_upper_grade_6_reference;
+        assert_eq!(appendix.with_pair, 124);
+        assert_eq!(appendix.by_printed_page[&148], 6);
+        assert_eq!(appendix.by_printed_page[&149], 19);
+
+        let answers: Vec<_> = graph
+            .topics
+            .values()
+            .flat_map(|topic| &topic.editions)
+            .filter(|scope| {
+                scope.name == super::SHANGHAI_FIVE_FOUR_EDITION
+                    && scope.volume == "六年级上册"
+                    && scope.unit.as_deref() == Some("附录数词")
+            })
+            .flat_map(|scope| &scope.diagnostic_questions)
+            .flat_map(|id| match &graph.questions[id].key {
+                super::AnswerKey::Choice { options, correct } => &options[*correct..=*correct],
+                super::AnswerKey::Text { accepted, .. } => accepted.as_slice(),
+                super::AnswerKey::Number { .. } => &[],
+            })
+            .collect();
+        for form in [
+            "zero",
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine",
+            "ten",
+            "eleven",
+            "twelve",
+            "thirteen",
+            "fourteen",
+            "fifteen",
+            "sixteen",
+            "seventeen",
+            "eighteen",
+            "nineteen",
+            "twenty",
+            "twenty-one",
+            "thirty",
+            "thirty-three",
+            "forty",
+            "fifty",
+            "sixty",
+            "seventy",
+            "eighty",
+            "ninety",
+            "one hundred",
+        ] {
+            assert!(
+                answers.iter().any(|answer| contains_form(answer, form)),
+                "六上第 148 页缺少数词题证 {form}"
+            );
+        }
+    }
 
     #[test]
     fn grade_eight_appendix_requires_every_proper_name_at_its_page() {

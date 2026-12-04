@@ -129,6 +129,11 @@ async fn main() -> Result<()> {
             }
             for (volume, label, reference) in [
                 (
+                    "六上",
+                    "专名、术语、数词与日历",
+                    &vocabulary.shanghai_54_upper_grade_6_reference,
+                ),
+                (
                     "七上",
                     "专名、术语、数词与日历",
                     &vocabulary.shanghai_54_upper_grade_7_reference,
