@@ -1135,6 +1135,8 @@ pub const CHINESE_PRIMARY_PEP_GRADE2_LOWER: &str =
     include_str!("../content/textbooks/chinese-primary-pep-grade2-lower.json");
 pub const CHINESE_PRIMARY_PEP_GRADE3_UPPER: &str =
     include_str!("../content/textbooks/chinese-primary-pep-grade3-upper.json");
+pub const CHINESE_PRIMARY_PEP_GRADE3_LOWER: &str =
+    include_str!("../content/textbooks/chinese-primary-pep-grade3-lower.json");
 
 struct ChinesePrimaryPepVolume {
     title: &'static str,
@@ -1242,7 +1244,26 @@ const CHINESE_PRIMARY_GRADE3_UPPER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     ],
 };
 
-pub fn chinese_primary_pep_textbooks(graph: &Catalog) -> Result<[usize; 5]> {
+const CHINESE_PRIMARY_GRADE3_LOWER: ChinesePrimaryPepVolume = ChinesePrimaryPepVolume {
+    title: "三年级下册",
+    resource: "8e107655-5128-451f-84e5-d158725c537b",
+    revision: "1772437266029",
+    grade: 3,
+    topic_grades: [1, 5],
+    units: &[
+        ("第一单元", (1, 14), 15, "课文", 4),
+        ("第二单元", (15, 32), 16, "课文", 4),
+        ("第三单元", (33, 42), 10, "课文", 3),
+        ("第四单元", (43, 56), 16, "课文", 4),
+        ("第五单元", (57, 68), 8, "课文", 2),
+        ("第六单元", (69, 82), 12, "课文", 4),
+        ("第七单元", (83, 94), 10, "课文", 3),
+        ("第八单元", (95, 110), 14, "课文", 3),
+        ("附表", (111, 118), 3, "附表", 3),
+    ],
+};
+
+pub fn chinese_primary_pep_textbooks(graph: &Catalog) -> Result<[usize; 6]> {
     Ok([
         check_chinese_primary_pep_textbook(
             graph,
@@ -1268,6 +1289,11 @@ pub fn chinese_primary_pep_textbooks(graph: &Catalog) -> Result<[usize; 5]> {
             graph,
             CHINESE_PRIMARY_PEP_GRADE3_UPPER,
             &CHINESE_PRIMARY_GRADE3_UPPER,
+        )?,
+        check_chinese_primary_pep_textbook(
+            graph,
+            CHINESE_PRIMARY_PEP_GRADE3_LOWER,
+            &CHINESE_PRIMARY_GRADE3_LOWER,
         )?,
     ])
 }
@@ -1367,6 +1393,9 @@ fn check_chinese_primary_pep_textbook(
                                 | "习作例文"
                                 | "交流平台"
                                 | "阅读链接"
+                                | "活动提示"
+                                | "专题学习活动"
+                                | "初试身手"
                         ),
                 "小学语文教材 {label} 缺分类、学习目标或观察记录"
             );
@@ -2293,7 +2322,7 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         assert_eq!(
             chinese_primary_pep_textbooks(&graph).unwrap(),
-            [89, 93, 100, 102, 97]
+            [89, 93, 100, 102, 97, 104]
         );
         let mut book: serde_json::Value =
             serde_json::from_str(CHINESE_PRIMARY_PEP_GRADE1_UPPER).unwrap();
