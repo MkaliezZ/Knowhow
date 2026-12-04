@@ -5,7 +5,7 @@
 
 全册有 101 个栏目选练入口，覆盖 26 篇课文、6 首单列古诗词、2 篇单列短文言、8 次习作、3 次口语交际、2 篇习作例文、快乐读书吧和两张附表。关联第三学段 40 项课标要求、40 个知识点和 202 道独立编写的诊断题。
 
-59 个入口的诊断题用于学习准备。朗读、口头交流、讨论、习作和临写的实际表现可按表中的观察项核验。写字表列 180 个字，词语表列 215 个词。两表已登记查表和回读方法，逐字逐词专项待补。
+59 个入口的诊断题用于学习准备。朗读、口头交流、讨论、习作和临写的实际表现可按表中的观察项核验。写字表的 180 个字和词语表的 215 个词均可逐项选练。395 个专项入口各有基础题和迁移题，共 790 道独立编写的题。包含正文栏目题在内，全册共 992 道去重诊断题。
 
 本册新增 14 个知识点和 14 条辅助关系，其中 11 条跨学科。用数学中的同条件同水线比较帮助复述《曹冲称象》的等量替代，用信息科技的按条件筛选辅助为不同阅读任务选择材料。
 
@@ -156,3 +156,26 @@
 | --- | --- | --- | --- |
 | 附表 · 写字表的课次定位与临写 | [126–127](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/131.jpg) | 从附表回查课次，依据范字核对笔画、结构和位置，在真实书写中复查。 | 任选两个不同结构的字，报出课次，在相同字格临写并标一处主动订正。 |
 | 附表 · 词语表的课次定位与语境用法 | [128–130](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/133.jpg) | 从表中按课次找到词项，再到使用它的句段确认义项、对象和搭配。 | 抽两个在课文中功能不同的词，回找原句，再各造一处语义和搭配相符的语境。 |
+
+### 写字表逐字诊断
+
+| 印刷页 | 写字项 |
+| --- | ---: |
+| [126](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/131.jpg) | 141 |
+| [127](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/132.jpg) | 39 |
+| 合计 | 180 |
+
+每字先选出词语中缺少的汉字，再在另一句中独立补字。比如「晕」的题先辨写「头晕」，再在新句中补写「晕头转向」。手写时用相同字格临写，回到原页比较笔画、部件位置和占格。
+
+### 词语表逐词诊断
+
+| 印刷页 | 词项 |
+| --- | ---: |
+| [128](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/133.jpg) | 83 |
+| [129](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/134.jpg) | 93 |
+| [130](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/135.jpg) | 39 |
+| 合计 | 215 |
+
+每词先根据释义选词，再结合新语境检查用法。比如辨认「潮汛」指特定时节出现的大潮，再根据多年的潮水记录选词。[「潮汛」辞典条目](https://dict.revised.moe.edu.tw/dictView.jsp?ID=122431)
+
+接口的 `writing_practice` 和 `word_practice` 提供每项所在的印刷页、书影链接和题号。将条目的 `section`（如「写字 · 晕」或「词语 · 潮汛」）设为 `scope.unit` 即可逐项诊断。写字迁移题返回 `text` 题型，手写观察方法见 `writing_observation`。
