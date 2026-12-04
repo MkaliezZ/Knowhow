@@ -2195,3 +2195,22 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-pep3-upper-appendix-alphabet-x-transfer.wav` | The label is X. |
 | `english-pep3-upper-appendix-alphabet-y-transfer.wav` | The label is Y. |
 | `english-pep3-upper-appendix-alphabet-z-transfer.wav` | The label is Z. |
+
+## 人教版 PEP 三年级下册附录诊断录音
+
+以下 12 段使用 Knowhow 独立编写的口语或听辨脚本，以 Piper 1.8.0 和公有领域 LJSpeech 音色离线合成。两组核实与确认录音分别由同一句合成语音生成，采用 Praat 调整末段音高并实际复测升降。格式为单声道、22,050 Hz、16 位 PCM WAV。[教材与分项对照](../textbooks/english-primary-pep-grade3-lower.md) · [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 录音台词 |
+| --- | --- |
+| `english-pep3-lower-appendix-song-introductions-transfer.wav` | Hi, I'm Lin. I'm from China. There are two seats here. Please sit down. Hello, I'm Bo. I'm from Canada. |
+| `english-pep3-lower-appendix-song-show-feelings-transfer.wav` | Rui is happy and sings a short song. Min feels happy too. Min draws a picture to show it. |
+| `english-pep3-lower-appendix-song-loan-transfer.wav` | Can I use your paper and your pencil, please? You can take some paper. I still need my pencil. |
+| `english-pep3-lower-appendix-song-offering-transfer.wav` | Would you like rice and soup? Yes, please. Some juice too? No juice for now, thank you. |
+| `english-pep3-lower-appendix-song-reuse-transfer.wav` | I can use this old box for my pencils. I will keep these books and read them again. |
+| `english-pep3-lower-appendix-song-bus-transfer.wav` | Eighteen people are on the bus. Four get off at the park. At the next stop, two people get on. |
+| `english-pep3-lower-appendix-expr-more-than-one-way-transfer.wav` | Li waves to a new friend. Nia writes a short hello card for her new partner. |
+| `english-pep3-lower-appendix-expr-where-old-item-transfer.wav` | Is my ruler on the table? No, it isn't. I put it in the schoolbag with the pencils. |
+| `english-pep3-lower-appendix-pron-stress-basic.wav` | Paper. Giraffe. Family. Banana. |
+| `english-pep3-lower-appendix-pron-stress-transfer.wav` | Teacher. Away. Elephant. Computer. |
+| `english-pep3-lower-appendix-pron-melody-basic.wav` | On the shelf. / On the shelf. 第一遍升、第二遍降。 |
+| `english-pep3-lower-appendix-pron-melody-transfer.wav` | In the box. / In the box. 第一遍降、第二遍升。 |

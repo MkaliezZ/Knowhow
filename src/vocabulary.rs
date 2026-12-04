@@ -1,6 +1,7 @@
 use crate::catalog::{
     AnswerKey, Catalog, Edition, PEP_FIVE_LOWER_PDF, PEP_FIVE_UPPER_ASSET, PEP_FOUR_LOWER_ASSET,
-    PEP_FOUR_UPPER_ASSET, PEP_THREE_UPPER_ASSET, Topic,
+    PEP_FOUR_UPPER_ASSET, PEP_THREE_LOWER_ASSET, PEP_THREE_UPPER_ASSET, Topic,
+    pep_three_lower_page_url,
 };
 use anyhow::{Context, Result, ensure};
 use serde::{Deserialize, Serialize};
@@ -362,6 +363,7 @@ pub struct Audit {
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
     pub pep_upper_grade_3_words: IndexedLexicon,
+    pub pep_lower_grade_3_words: IndexedLexicon,
     pub pep_upper_grade_4_words: IndexedLexicon,
     pub pep_lower_grade_4_words: IndexedLexicon,
     pub pep_upper_grade_5_words: IndexedLexicon,
@@ -495,6 +497,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             include_str!("../content/textbooks/english-primary-pep-grade6-upper-verbs.json"),
         )?,
         pep_upper_grade_3_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_3_WORDS)?,
+        pep_lower_grade_3_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_3_WORDS)?,
         pep_upper_grade_4_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_4_WORDS)?,
         pep_lower_grade_4_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_4_WORDS)?,
         pep_upper_grade_5_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_5_WORDS)?,
@@ -1263,6 +1266,25 @@ const PEP_UPPER_GRADE_3_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     ),
 };
 
+const PEP_LOWER_GRADE_3_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "人教版 PEP 三下",
+    edition: PEP_PRIMARY_EDITION,
+    grade: 3,
+    volume: "三年级下册",
+    asset: PEP_THREE_LOWER_ASSET,
+    page_offset: 5,
+    word_pages: 80..=82,
+    proper_pages: None,
+    alphabetical_pages: 83..=86,
+    alphabetical_only: &[],
+    primary_only: &[],
+    word_count: 115,
+    printed_entries: &[43, 52, 20, 33, 35, 43, 4],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-primary-pep-grade3-lower-vocabulary.json"
+    ),
+};
+
 const PEP_UPPER_GRADE_4_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     label: "人教版 PEP 四上",
     edition: PEP_PRIMARY_EDITION,
@@ -1725,10 +1747,10 @@ impl IndexedAppendixBook {
 
     fn matches_reference(&self, page: u16, reference: &str) -> bool {
         let asset_page = page + self.page_offset;
-        if self.asset.ends_with(".pdf") {
-            reference == format!("{}#page={asset_page}", self.asset)
-        } else {
-            matches_textbook_image(self.asset, asset_page, reference)
+        match self.asset {
+            PEP_THREE_LOWER_ASSET => reference == pep_three_lower_page_url(page),
+            pdf if pdf.ends_with(".pdf") => reference == format!("{pdf}#page={asset_page}"),
+            asset => matches_textbook_image(asset, asset_page, reference),
         }
     }
 }
@@ -2947,6 +2969,19 @@ mod tests {
             audit_indexed_lexicon(&graph, &report.terms, book)
                 .is_err_and(|e| e.to_string().contains("缺少相同题组的 Unit 5 定位 orange"))
         );
+    }
+
+    #[test]
+    fn pep_three_lower_checks_the_scan_page_and_surrounding_platform_images() {
+        let book = &super::PEP_LOWER_GRADE_3_WORDS;
+        assert!(book.matches_reference(84, &crate::catalog::pep_three_lower_page_url(84)));
+        assert!(book.matches_reference(85, &crate::catalog::pep_three_lower_page_url(85)));
+        assert!(book.matches_reference(86, &crate::catalog::pep_three_lower_page_url(86)));
+        assert!(!book.matches_reference(85, &crate::catalog::pep_three_lower_page_url(87)));
+        let graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        assert_eq!(report.pep_lower_grade_3_words.words.with_pair, 115);
+        assert_eq!(report.pep_lower_grade_3_words.alphabetical_references, 115);
     }
 
     #[test]

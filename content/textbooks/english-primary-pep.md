@@ -129,7 +129,7 @@
 
 ### 三年级下册
 
-六个单元、总复习及附录共有 86 处可检索栏目，拼读页有对应的录音题。音节重读、语调和开口交谈配有课堂观察方法。[三下逐页对照](english-primary-pep-grade3-lower.md)
+六个单元、总复习及附录共有 345 处可检索栏目，拼读页有对应的录音题。音节重读、语调和开口交谈配有课堂观察方法。附录的 115 个词项、六首歌曲、43 个常用表达条目及五组语音练习均可选练。[三下逐页对照](english-primary-pep-grade3-lower.md)
 
 吴欣主编、人民教育出版社和课程教材研究所编著。国家平台列为按2022年版课标修订，本条目属2025年度。数字版版权页未列版次、印次。本册同一批次平台图片序号为印刷页加5。 [学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9eb54ff2-1c7b-4441-abff-c44b714a2302&catalogType=tchMaterial&subCatalog=tchMaterial) · [目录页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/5.jpg)
 

@@ -6,6 +6,9 @@ use unicode_normalization::UnicodeNormalization;
 pub const TARGET_TOPICS: usize = 4232;
 pub const BENCHMARK_QUESTIONS: usize = 17092;
 pub const MAX_TYPED_ANSWER_CHARS: usize = 150;
+pub(crate) const PEP_THREE_LOWER_ASSET: &str =
+    "67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880";
+const PEP_THREE_LOWER_SCAN: &str = "https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAANiaqJG_m4DAr4v6_7K1uNByqQtVAcAAigfAALcuBBV_FRAXupgPaY9BA.pdf";
 pub(crate) const PEP_THREE_UPPER_ASSET: &str =
     "dd6173ba-579a-356e-900c-cb53e152229c.t/zh-CN/1787124944504";
 pub(crate) const PEP_FOUR_UPPER_ASSET: &str =
@@ -451,6 +454,40 @@ const PEP_THREE_UPPER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBoo
     pronunciation_pages: &[],
 };
 
+pub(crate) fn pep_three_lower_page_url(page: u16) -> String {
+    match page {
+        85 | 87 => format!("{PEP_THREE_LOWER_SCAN}#page={}", page + 6),
+        _ => format!(
+            "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{PEP_THREE_LOWER_ASSET}/transcode/image/{}.jpg",
+            page + 5
+        ),
+    }
+}
+
+const PEP_THREE_LOWER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook {
+    volume: "三年级下册",
+    grade: 3,
+    index_json: include_str!(
+        "../content/textbooks/english-primary-pep-grade3-lower-appendices.json"
+    ),
+    page_url: |page| pep_three_lower_page_url(u16::from(page)),
+    expression_page: 87,
+    expression_groups: 18,
+    expression_counts: [9, 6, 7, 5, 8, 8],
+    rows_on_first_page: [9, 6, 7, 0, 0, 0],
+    songs: &[
+        (1, &[78]),
+        (2, &[78]),
+        (3, &[78]),
+        (4, &[78, 79]),
+        (5, &[79]),
+        (6, &[79]),
+    ],
+    chants: &[],
+    alphabet_page: None,
+    pronunciation_pages: &[89, 89, 89, 90, 90],
+};
+
 const PEP_FOUR_UPPER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook {
     volume: "四年级上册",
     grade: 4,
@@ -574,6 +611,7 @@ impl Catalog {
     pub(crate) fn check_pep_primary_appendices(&self) -> Result<()> {
         for book in [
             &PEP_THREE_UPPER_APPENDICES,
+            &PEP_THREE_LOWER_APPENDICES,
             &PEP_FOUR_UPPER_APPENDICES,
             &PEP_FOUR_LOWER_APPENDICES,
             &PEP_FIVE_UPPER_APPENDICES,
