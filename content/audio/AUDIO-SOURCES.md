@@ -1466,3 +1466,26 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g8-lower-fashion-hear-transfer.wav` | The nineteen sixties photo shows the grounds staff wearing tall boots. It was taken outside after heavy rain. Our records do not say what the pupils wore that day. |
 | `english-shanghai54-g8-lower-sound-same-basic.wav` | We left the new paint by the door. |
 | `english-shanghai54-g8-lower-sound-same-transfer.wav` | Their coats are there, near the blue sign. |
+
+## 沪教版五四学制英语九年级上册诊断音频
+
+以下 16 段录音采用 Knowhow 独立编写的脚本，使用 Piper 1.9.0 与 LJSpeech medium 音色离线合成，输出为单声道、22,050 Hz、16 位 PCM WAV。重音、弱读、同化和失去爆破的听辨题沿用已核验录音。 [音色来源](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 完整录音脚本 |
+| --- | --- |
+| `english-shanghai54-g9-upper-teen-hear-basic.wav` | In our writing class last month, some students said a short planner made it easier to start a task. We didn't compare grades, and we didn't include other classes. |
+| `english-shanghai54-g9-upper-teen-hear-transfer.wav` | Our club heard from twelve pupils. A few preferred shorter planning meetings. I suggest we test the timing with other groups before proposing a school-wide change. |
+| `english-shanghai54-g9-upper-teen-appoint-basic.wav` | The adviser asked, Can you meet on Tuesday after school? Imani replied, Thanks for offering. I'm rehearsing until five on Tuesday. Would another day work? |
+| `english-shanghai54-g9-upper-teen-appoint-transfer.wav` | The tutor said, I can definitely see you on Friday at four. The pupil replied, That works for me. Could you let me know which room? The tutor said, I'll check the room number tomorrow. |
+| `english-shanghai54-g9-upper-teen-support-basic.wav` | I can read the introduction when I'm alone. When several people listen, I get nervous and lose my place. |
+| `english-shanghai54-g9-upper-teen-support-transfer.wav` | I would like someone to check the display with me. I'm not ready to explain it in front of all the visitors. |
+| `english-shanghai54-g9-upper-job-hear-basic.wav` | I repair display cases at a museum. I enjoy finding practical solutions with different people. The hours change from week to week. |
+| `english-shanghai54-g9-upper-job-hear-transfer.wav` | Speaker one: I work in a library, and I like explaining how to find information. Speaker two: I work in a different library. The part I value most is caring for older documents. |
+| `english-shanghai54-g9-upper-travel-pack-basic.wav` | We have packed the water bottles and the notebook. We still need a paper map because the phone signal may be weak on the hill. |
+| `english-shanghai54-g9-upper-travel-pack-transfer.wav` | We'll use the lockers at the station if they are open. If they are closed, ask our guide where we can store the bags. Keep the train booking as it is. |
+| `english-shanghai54-g9-upper-folk-hear-basic.wav` | Welcome to our crafts afternoon. The displays are open to everyone. If you'd like to try weaving, please put your name down at the desk before the next session. |
+| `english-shanghai54-g9-upper-folk-hear-transfer.wav` | Anyone can watch the dance from the courtyard. The short lesson has only ten places. Please sign up in the hall if you want to take part in that lesson. |
+| `english-shanghai54-g9-upper-build-hear-basic.wav` | The guide points out the original brick arch, still visible from the steps. The room now holds a workshop. One visitor said the arch was her favourite sight. |
+| `english-shanghai54-g9-upper-build-hear-transfer.wav` | The current map marks a reading room. An old photo shows a shopfront in the same place. We haven't found a record of the date when the first shop opened. |
+| `english-shanghai54-g9-upper-pollution-hear-basic.wav` | This week's school bulletin describes air quality near the east gate. Please come to the community meeting on Thursday to see the traffic observations and ask questions. |
+| `english-shanghai54-g9-upper-pollution-hear-transfer.wav` | Last year's city map is on the website. It gives background only. Your school team should note traffic noise at the west gate after three this afternoon and submit the record. |

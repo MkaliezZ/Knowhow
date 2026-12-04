@@ -1280,13 +1280,42 @@ mod tests {
 
     #[test]
     fn shanghai_grade_eight_lessons_use_the_five_four_volume_and_original_images() {
+        check_shanghai_lesson_images(
+            8,
+            "八年级下册",
+            "a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975",
+            &[
+                "Unit 1 Art and artists · A · Listening · 记录街访观点和理由",
+                "Unit 3 Money · Project · 为义卖成本、找零和预留作安排",
+                "Unit 5 Natural disasters · D · Writing · 按简报来源写影响地点和更新时间",
+                "附录 · Grammar file · wh 从句的语序",
+            ],
+        );
+    }
+
+    #[test]
+    fn shanghai_grade_nine_lessons_use_the_five_four_volume_and_original_images() {
+        check_shanghai_lesson_images(
+            9,
+            "九年级上册",
+            "1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828",
+            &[
+                "Unit 1 Teenage life · A · Listening · 记录成长讲座提到的观察与建议",
+                "Unit 2 People and their jobs · B · Speaking · 对照岗位时段与候选人经历",
+                "Unit 5 Buildings · Project · 提交可核对的校园建筑方案",
+                "附录 · Grammar file · 一般将来时的被动语态",
+            ],
+        );
+    }
+
+    fn check_shanghai_lesson_images(grade: u8, volume: &str, asset: &str, chapters: &[&str]) {
         let graph = Catalog::embedded().unwrap();
         let filter = Filter {
             subject: Some("英语".into()),
-            grade: Some(8),
+            grade: Some(grade),
             band: Some("初中".into()),
             edition: Some("沪教版初中英语（五四学制·新教材）".into()),
-            volume: Some("八年级下册".into()),
+            volume: Some(volume.into()),
             ..Filter::default()
         };
         let mut located = BTreeSet::new();
@@ -1302,10 +1331,7 @@ mod tests {
                     .unwrap()
                     .parse::<u16>()
                     .unwrap();
-                let image = format!(
-                    "/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/{}.jpg",
-                    printed + 7
-                );
+                let image = format!("/{asset}/transcode/image/{}.jpg", printed + 7);
                 assert!(placement.reference.as_deref().unwrap().ends_with(&image));
                 let [basic, transfer] = placement.diagnostic_questions.as_slice() else {
                     panic!("expected two questions at {}", placement.location);
@@ -1316,12 +1342,7 @@ mod tests {
                 assert!(located.insert(placement.chapter.as_deref().unwrap()));
             }
         }
-        for chapter in [
-            "Unit 1 Art and artists · A · Listening · 记录街访观点和理由",
-            "Unit 3 Money · Project · 为义卖成本、找零和预留作安排",
-            "Unit 5 Natural disasters · D · Writing · 按简报来源写影响地点和更新时间",
-            "附录 · Grammar file · wh 从句的语序",
-        ] {
+        for chapter in chapters {
             assert!(located.contains(chapter), "missing entry {chapter}");
         }
     }
