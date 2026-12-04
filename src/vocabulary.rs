@@ -11,6 +11,9 @@ pub(crate) const SENIOR_REQUIRED_VOCABULARY: &str = "附录2 · 必修词汇";
 pub(crate) const SENIOR_SELECTIVE_VOCABULARY: &str = "附录2 · 选择性必修词汇";
 pub(crate) const SENIOR_COUNTRY_NAMES: &str = "附录2 · 国家名称参考";
 const COMPULSORY_EDITION: &str = "义务教育英语课程标准（2025年修订）";
+const PEP_GRADE_9_EDITION: &str = "人教版初中英语（新教材）";
+const PEP_GRADE_9_LOWER: &str = "九年级下册";
+const PEP_GRADE_9_LOWER_READER: &str = "https://www.sohu.com/a/1090222739_122740674";
 const FLTRP_JUNIOR_EDITION: &str = "外研版初中英语（新教材）";
 const FLTRP_FIVE_FOUR_EDITION: &str = "外研版初中英语（五四学制·新教材）";
 const FLTRP_LEXICON: &str = "附录词汇";
@@ -268,6 +271,20 @@ struct IndexedLexiconWord {
 }
 
 #[derive(Deserialize)]
+struct PepLexiconInventory {
+    pages: BTreeMap<u16, String>,
+    words: BTreeMap<String, PepWord>,
+}
+
+#[derive(Deserialize)]
+struct PepWord {
+    page: u16,
+    unit: u8,
+    proper: bool,
+    alphabetical_page: Option<u16>,
+}
+
+#[derive(Deserialize)]
 struct FltrpLowerVerb {
     page: u16,
     past: Vec<String>,
@@ -335,6 +352,8 @@ pub struct Audit {
     pub fltrp_upper_grade_8_verbs: AppendixLevel,
     pub fltrp_lower_grade_8: FltrpIndexedAppendix,
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
+    pub pep_lower_grade_9_words: IndexedLexicon,
+    pub pep_lower_grade_9_verbs: AppendixLevel,
     pub fltrp_54_upper_grade_6: IndexedLexicon,
     pub fltrp_54_lower_grade_6: IndexedLexicon,
     pub fltrp_54_upper_grade_7: IndexedLexicon,
@@ -453,6 +472,13 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &FLTRP_UPPER_GRADE_9,
             FLTRP_UPPER_GRADE_9_VERBS,
+        )?,
+        pep_lower_grade_9_words: audit_pep_lower_grade_9_words(graph, &terms)?,
+        pep_lower_grade_9_verbs: audit_verb_inventory(
+            graph,
+            &terms,
+            &PEP_LOWER_GRADE_9_VERBS,
+            include_str!("../content/textbooks/english-junior-pep-grade9-lower-verbs.json"),
         )?,
         fltrp_54_upper_grade_6: audit_indexed_lexicon(graph, &terms, &FLTRP_54_UPPER_GRADE_6)?,
         fltrp_54_lower_grade_6: audit_indexed_lexicon(graph, &terms, &FLTRP_54_LOWER_GRADE_6)?,
@@ -992,7 +1018,7 @@ fn audit_past_inventory(
     );
     for (&page, reference) in &inventory.pages {
         ensure!(
-            matches_textbook_image(book.asset, page + book.page_offset, reference),
+            book.pages.matches(page, reference),
             "{label}第 {page} 页的原图定位无效"
         );
     }
@@ -1525,6 +1551,148 @@ fn matches_textbook_image(asset: &str, image: u16, reference: &str) -> bool {
         .any(|&host| url.strip_prefix(host) == Some(asset_path.as_str()))
 }
 
+fn is_pep_lower_grade_9_scan(reference: &str) -> bool {
+    let Some((host, path)) = reference
+        .strip_prefix("https://q")
+        .and_then(|rest| rest.split_once(".itc.cn/q_70/images01/20261020/"))
+    else {
+        return false;
+    };
+    host.len() == 1
+        && host.bytes().all(|digit| digit.is_ascii_digit())
+        && path.strip_suffix(".jpeg").is_some_and(|name| {
+            name.len() == 32 && name.bytes().all(|digit| digit.is_ascii_hexdigit())
+        })
+}
+
+fn audit_pep_lower_grade_9_words(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+) -> Result<IndexedLexicon> {
+    let inventory: PepLexiconInventory = serde_json::from_str(include_str!(
+        "../content/textbooks/english-junior-pep-grade9-lower-vocabulary.json"
+    ))
+    .context("读取人教版九下附录词汇书影索引")?;
+    ensure!(
+        inventory
+            .pages
+            .keys()
+            .copied()
+            .eq([88, 89, 94, 95, 96, 97, 98])
+            && inventory
+                .pages
+                .values()
+                .all(|url| is_pep_lower_grade_9_scan(url))
+            && inventory.pages.values().collect::<BTreeSet<_>>().len() == inventory.pages.len(),
+        "人教版九下附录词汇印刷页不符"
+    );
+
+    let mut primary = BTreeMap::new();
+    let mut alphabetical = BTreeMap::new();
+    let mut by_printed_page = BTreeMap::new();
+    for topic in graph.topics.values() {
+        for scope in &topic.editions {
+            let Some(unit) = scope.unit.as_deref() else {
+                continue;
+            };
+            let is_alphabetical = unit == FLTRP_ALPHABETICAL;
+            if scope.name != PEP_GRADE_9_EDITION
+                || scope.volume != PEP_GRADE_9_LOWER
+                || !(is_alphabetical
+                    || unit.starts_with("附录词汇 · Unit ")
+                    || unit.starts_with("附录专名 · Unit "))
+            {
+                continue;
+            }
+            let prefix = if is_alphabetical {
+                "字母表 · "
+            } else {
+                "词项 · "
+            };
+            let term = scope
+                .chapter
+                .as_deref()
+                .and_then(|name| name.strip_prefix(prefix))
+                .context("人教版九下附录缺少词项名称")?;
+            let row = inventory
+                .words
+                .get(term)
+                .with_context(|| format!("人教版九下附录原页缺少 {term}"))?;
+            let page = if is_alphabetical {
+                row.alphabetical_page
+                    .with_context(|| format!("人教版九下附录 {term} 缺少 A–Z 书影"))?
+            } else {
+                let group = if row.proper {
+                    "附录专名"
+                } else {
+                    "附录词汇"
+                };
+                ensure!(
+                    unit == format!("{group} · Unit {}", row.unit),
+                    "人教版九下附录 {term} 的单元或专名分类不符"
+                );
+                row.page
+            };
+            ensure!(
+                scope.grade == Some(9)
+                    && scope.band.as_deref() == Some("初中")
+                    && topic.source == "en-comp-2025"
+                    && scope.reader.as_deref() == Some(PEP_GRADE_9_LOWER_READER)
+                    && inventory.pages.contains_key(&page)
+                    && scope.reference.as_ref() == inventory.pages.get(&page),
+                "人教版九下附录 {term} 的年级、课标或书影不符"
+            );
+            audit_scope_pair(graph, terms, &term.to_lowercase(), topic, scope)?;
+            let placements = if is_alphabetical {
+                &mut alphabetical
+            } else {
+                *by_printed_page.entry(page).or_insert(0) += 1;
+                &mut primary
+            };
+            ensure!(
+                placements
+                    .insert(term, scope.diagnostic_questions.as_slice())
+                    .is_none(),
+                "人教版九下附录 {term} 重复登记"
+            );
+        }
+    }
+    for (term, row) in &inventory.words {
+        ensure!(
+            row.unit == 1
+                && (88..=89).contains(&row.page)
+                && row.alphabetical_page.is_none() == (row.proper || term == "swirl")
+                && row
+                    .alphabetical_page
+                    .is_none_or(|page| (94..=98).contains(&page)),
+            "人教版九下第一单元 {term} 的词汇或 A–Z 页码不符"
+        );
+        let pair = primary
+            .get(term.as_str())
+            .with_context(|| format!("人教版九下单元词表 {term} 缺少基础题和迁移题"))?;
+        if row.alphabetical_page.is_some() {
+            ensure!(
+                alphabetical.get(term.as_str()) == Some(pair),
+                "人教版九下词汇 {term} 的 A–Z 入口须复用单元原题"
+            );
+        }
+    }
+    ensure!(
+        by_printed_page == BTreeMap::from([(88, 51), (89, 4)])
+            && inventory.words.values().filter(|word| word.proper).count() == 14
+            && alphabetical.len() == 40,
+        "人教版九下第一单元的词项、专名或 A–Z 数量不符"
+    );
+    Ok(IndexedLexicon {
+        words: AppendixLevel {
+            expected: inventory.words.len(),
+            with_pair: primary.len(),
+            by_printed_page,
+        },
+        alphabetical_references: alphabetical.len(),
+    })
+}
+
 fn audit_fltrp_indexed_appendix(
     graph: &Catalog,
     terms: &BTreeMap<String, Vec<Evidence>>,
@@ -1704,18 +1872,44 @@ struct VerbAppendixBook {
     edition: &'static str,
     grade: u8,
     volume: &'static str,
-    asset: &'static str,
-    page_offset: u16,
+    pages: VerbPageSource,
     printed_entries: &'static [(u16, usize)],
 }
+
+enum VerbPageSource {
+    EducationPlatform { asset: &'static str, offset: u16 },
+    PepGradeNineLowerScans,
+}
+
+impl VerbPageSource {
+    fn matches(&self, page: u16, reference: &str) -> bool {
+        match *self {
+            Self::EducationPlatform { asset, offset } => {
+                matches_textbook_image(asset, page + offset, reference)
+            }
+            Self::PepGradeNineLowerScans => is_pep_lower_grade_9_scan(reference),
+        }
+    }
+}
+
+const PEP_LOWER_GRADE_9_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "人教版九下",
+    edition: PEP_GRADE_9_EDITION,
+    grade: 9,
+    volume: PEP_GRADE_9_LOWER,
+    pages: VerbPageSource::PepGradeNineLowerScans,
+    printed_entries: &[(99, 25), (100, 28), (101, 28), (102, 20)],
+};
 
 const FLTRP_54_UPPER_GRADE_7_PAST_VERBS: VerbAppendixBook = VerbAppendixBook {
     label: "外研版五四学制七上",
     edition: FLTRP_FIVE_FOUR_EDITION,
     grade: 7,
     volume: "七年级上册",
-    asset: "112bfe3b-d653-47fe-857b-5894da347c0b.t/zh-CN/1755246035830",
-    page_offset: 5,
+    pages: VerbPageSource::EducationPlatform {
+        asset: "112bfe3b-d653-47fe-857b-5894da347c0b.t/zh-CN/1755246035830",
+        offset: 5,
+    },
     printed_entries: &[(130, 34), (131, 38), (132, 34)],
 };
 
@@ -1724,8 +1918,10 @@ const SHANGHAI_GRADE_6_LOWER_PAST_VERBS: VerbAppendixBook = VerbAppendixBook {
     edition: SHANGHAI_FIVE_FOUR_EDITION,
     grade: 6,
     volume: "六年级下册",
-    asset: SHANGHAI_GRADE_6_LOWER_ASSET,
-    page_offset: 7,
+    pages: VerbPageSource::EducationPlatform {
+        asset: SHANGHAI_GRADE_6_LOWER_ASSET,
+        offset: 7,
+    },
     printed_entries: &[(135, 48), (136, 50), (137, 8)],
 };
 
@@ -1734,8 +1930,10 @@ const FLTRP_54_LOWER_GRADE_7_VERBS: VerbAppendixBook = VerbAppendixBook {
     edition: FLTRP_FIVE_FOUR_EDITION,
     grade: 7,
     volume: "七年级下册",
-    asset: "ac3cbaee-9cf9-4e47-838d-dd9b15683577.t/zh-CN/1789012286847",
-    page_offset: 6,
+    pages: VerbPageSource::EducationPlatform {
+        asset: "ac3cbaee-9cf9-4e47-838d-dd9b15683577.t/zh-CN/1789012286847",
+        offset: 6,
+    },
     printed_entries: &[
         (126, 17),
         (127, 18),
@@ -1751,8 +1949,10 @@ const FLTRP_54_UPPER_GRADE_8_VERBS: VerbAppendixBook = VerbAppendixBook {
     edition: FLTRP_FIVE_FOUR_EDITION,
     grade: 8,
     volume: "八年级上册",
-    asset: "1bdbefe3-2fdb-68fe-fc4f-88bd8522733c.t/zh-CN/1787795179803",
-    page_offset: 6,
+    pages: VerbPageSource::EducationPlatform {
+        asset: "1bdbefe3-2fdb-68fe-fc4f-88bd8522733c.t/zh-CN/1787795179803",
+        offset: 6,
+    },
     printed_entries: &[
         (127, 17),
         (128, 18),
@@ -1768,8 +1968,10 @@ const SHANGHAI_GRADE_7_LOWER_VERBS: VerbAppendixBook = VerbAppendixBook {
     edition: SHANGHAI_FIVE_FOUR_EDITION,
     grade: 7,
     volume: "七年级下册",
-    asset: SHANGHAI_GRADE_7_LOWER_ASSET,
-    page_offset: 7,
+    pages: VerbPageSource::EducationPlatform {
+        asset: SHANGHAI_GRADE_7_LOWER_ASSET,
+        offset: 7,
+    },
     printed_entries: &[(144, 42), (145, 48), (146, 16)],
 };
 
@@ -1787,8 +1989,10 @@ fn audit_fltrp_indexed_verbs(
             edition: book.edition,
             grade: book.grade,
             volume: book.volume,
-            asset: book.asset,
-            page_offset: book.page_offset,
+            pages: VerbPageSource::EducationPlatform {
+                asset: book.asset,
+                offset: book.page_offset,
+            },
             printed_entries: &[(152, 23), (153, 24), (154, 24), (155, 24), (156, 11)],
         },
         verbs_json,
@@ -1815,7 +2019,7 @@ fn audit_verb_inventory(
     );
     for (&page, reference) in &inventory.pages {
         ensure!(
-            matches_textbook_image(book.asset, page + book.page_offset, reference),
+            book.pages.matches(page, reference),
             "{label}不规则动词第 {page} 页原图定位无效"
         );
     }
@@ -1864,6 +2068,12 @@ fn audit_verb_inventory(
                 "{label}动词 {term} 的年级、课标、原页或两类题组不符"
             );
             audit_scope_pair(graph, terms, term, topic, scope)?;
+            if matches!(book.pages, VerbPageSource::PepGradeNineLowerScans) {
+                ensure!(
+                    scope.reader.as_deref() == Some(PEP_GRADE_9_LOWER_READER),
+                    "{label}动词 {term} 的公开书影出处不符"
+                );
+            }
             let answers: Vec<_> = scope
                 .diagnostic_questions
                 .iter()
@@ -2453,6 +2663,51 @@ mod tests {
                 .to_string()
                 .contains("动词 write 的年级、课标、原页或两类题组不符"))
         );
+    }
+
+    #[test]
+    fn pep_nine_lower_word_index_requires_its_printed_page_and_unit_pair() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        assert_eq!(report.pep_lower_grade_9_words.words.with_pair, 55);
+        assert_eq!(report.pep_lower_grade_9_words.alphabetical_references, 40);
+        assert_eq!(report.pep_lower_grade_9_verbs.with_pair, 101);
+        assert_eq!(report.pep_lower_grade_9_verbs.by_printed_page[&102], 20);
+
+        let topic = graph
+            .topics
+            .values_mut()
+            .find(|topic| {
+                topic.editions.iter().any(|scope| {
+                    scope.name == super::PEP_GRADE_9_EDITION
+                        && scope.volume == super::PEP_GRADE_9_LOWER
+                        && scope.chapter.as_deref() == Some("字母表 · lantern")
+                })
+            })
+            .unwrap();
+        let original_unit_reference = topic
+            .editions
+            .iter()
+            .find(|scope| {
+                scope.name == super::PEP_GRADE_9_EDITION
+                    && scope.volume == super::PEP_GRADE_9_LOWER
+                    && scope.chapter.as_deref() == Some("词项 · lantern")
+            })
+            .unwrap()
+            .reference
+            .clone();
+        let alphabetical_scope = topic
+            .editions
+            .iter_mut()
+            .find(|scope| {
+                scope.name == super::PEP_GRADE_9_EDITION
+                    && scope.volume == super::PEP_GRADE_9_LOWER
+                    && scope.chapter.as_deref() == Some("字母表 · lantern")
+            })
+            .unwrap();
+        alphabetical_scope.reference = original_unit_reference;
+        let failure = super::audit_pep_lower_grade_9_words(&graph, &report.terms);
+        assert!(failure.is_err_and(|error| error.to_string().contains("lantern")));
     }
 
     #[test]

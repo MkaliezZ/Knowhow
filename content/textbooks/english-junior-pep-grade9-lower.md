@@ -2,9 +2,9 @@
 
 封面标记 2024 年审定。按公开书影核对教材印刷页，含第 1–50 页五个单元正文、Reading Plus、两部选学戏剧及附录中的部分栏目。人民教育出版社的新版教材说明确认选学戏剧的设置。书影由公开页面提供，国家中小学智慧教育平台的同版条目仍待核实。原有公开转录样本仍可按原入口使用。 [审定封面](https://q8.itc.cn/q_70/images01/20261020/70b5ad431276494b9c093910915682af.jpeg) · [公开书影](https://www.sohu.com/a/1090222739_122740674) · [人教社教材说明](https://www.pep.com.cn/xw/zt/hd/12/xjcjs/cz/202510/t20251024_2004130.html) · [转录样本对照](english-junior-pep-grade9-lower-sample.md)
 
-在学习页选择「英语」「初中」「九年级」「人教版初中英语（新教材）」「九年级下册」，再选单元或栏目。119 个精确到印刷页的入口关联 39 个知识点和 174 道去重诊断题。每处都有基础题与迁移题，原有 106 处样本入口共用相同的题号。题干和录音为 Knowhow 独立编写。 [试听文本](../audio/AUDIO-SOURCES.md#人教版初中英语九年级诊断录音)
+在学习页选择「英语」「初中」「九年级」「人教版初中英语（新教材）」「九年级下册」，再选单元或栏目。315 个精确到印刷页的入口关联 52 个知识点和 482 道去重诊断题。每处都有基础题与迁移题，原有 106 处样本入口共用相同的题号。题干和录音为 Knowhow 独立编写。 [试听文本](../audio/AUDIO-SOURCES.md#人教版初中英语九年级诊断录音)
 
-表中附录保留原入口名称，页码对应公开书影。词汇栏目可练词义和检索策略。口语发言、完整写作与表演采用真实作品和课堂观察。
+表中附录保留原入口名称，页码对应公开书影。词汇栏目可练词义和检索策略。第一单元词汇与专名、全册不规则动词另有逐项入口。口语发言、完整写作与表演采用真实作品和课堂观察。
 
 ## Unit 1 Let's Celebrate!
 
@@ -165,6 +165,16 @@
 | 附录样本 · 按字母序及语境查词 | 依字母次序定位，再用上下文和音标查证。 | — | [第 94 页](https://q5.itc.cn/q_70/images01/20261020/a3727686ad76423bbb5029aee3086af2.jpeg) |
 | 附录样本 · 词形表练习 | 按原形与过去时或过去分词的位置核对动词。 | — | [第 99 页](https://q9.itc.cn/q_70/images01/20261020/563ec79c51314ca589fa6805c89efc8c.jpeg) |
 
+## 第一单元词汇与专名
+
+第 88–89 页的 41 个普通词汇与搭配、14 个专名和文化用词均可按「附录词汇 · Unit 1」或「附录专名 · Unit 1」选练。40 个普通词汇也可从「附录 A–Z」进入同一题组。*swirl* 见单元词表，A–Z 未单列。*Chinese lunar calendar* 按第 94 页及实际语境解释为中国农历。 [单元词表](https://q7.itc.cn/q_70/images01/20261020/d8a04cfa6c1044acbe038af6c54d4d69.jpeg) · [第 89 页](https://q6.itc.cn/q_70/images01/20261020/83484cfdb4814711a978405fcc8d937d.jpeg) · [第 94 页](https://q5.itc.cn/q_70/images01/20261020/a3727686ad76423bbb5029aee3086af2.jpeg) · [第 95 页](https://q1.itc.cn/q_70/images01/20261020/88af8a27e84146ecbe3f883db7df8b0a.jpeg) · [第 96 页](https://q6.itc.cn/q_70/images01/20261020/4af470d4918e4ef496dffb34d6a2d5e5.jpeg) · [第 97 页](https://q2.itc.cn/q_70/images01/20261020/93f4ac97fd43461baefd5b113aa78e1d.jpeg) · [第 98 页](https://q2.itc.cn/q_70/images01/20261020/55915db830b04f5282b879051075cba0.jpeg) · [词项题证索引](english-junior-pep-grade9-lower-vocabulary.json)
+
+## 不规则动词
+
+第 99–102 页分别登记 25、28、28 和 20 项，共 101 个原形。选择「附录不规则动词」后可按词选练，核对原形、过去式与过去分词，并在时间记录或完成时中应用。*read* 的拼写不变，基础题可听读音核对；*bear* 的出生和承重用法分别核对。 [第 99 页](https://q9.itc.cn/q_70/images01/20261020/563ec79c51314ca589fa6805c89efc8c.jpeg) · [第 100 页](https://q4.itc.cn/q_70/images01/20261020/aa8f370651204ddd9b4da10acc3374b4.jpeg) · [第 101 页](https://q7.itc.cn/q_70/images01/20261020/883a6c4835d0406e9bf10a50b14c3e2e.jpeg) · [第 102 页](https://q0.itc.cn/q_70/images01/20261020/f69a95c8a23246a388f9db4c8304adad.jpeg) · [动词题证索引](english-junior-pep-grade9-lower-verbs.json)
+
+公开书影第 100 页将 *get* 的一个分词印为 *gat*，将 *hide* 的过去式印为 *Heard*。第 102 页在 *swim* 的分词栏重复列出 *swam*。题目按现行课标及通行语法判分，分别接受 *got/gotten*、*hid* 和 *swum*。 [义教英语课标对照](../standards/english.json) · [剑桥英语语法](https://dictionary.cambridge.org/grammar/british-grammar/irregular-verbs) · [加拿大语言门户](https://our-languages.canada.ca/en/hypergrammar-2/forming-and-using-verb-tenses)
+
 ## 仍待核对
 
-按能力覆盖的诊断题已登记。两部戏剧未逐场测评，词汇总表、分单元词表、专名和不规则动词仍需按 2024 审定书影逐项补题。
+第二至第五单元的分单元词汇、专名及对应 A–Z 入口待逐项登记。两部戏剧已有阅读和改编诊断，逐场测评仍待补齐。

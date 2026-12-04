@@ -102,6 +102,16 @@ async fn main() -> Result<()> {
                     appendix.verbs.expected,
                 );
             }
+            let words = &vocabulary.pep_lower_grade_9_words;
+            let verbs = &vocabulary.pep_lower_grade_9_verbs;
+            println!(
+                "人教版英语九下附录：第一单元词汇和专名 {}/{} 项，A–Z 原页 {} 项，全册不规则动词 {}/{} 项",
+                words.words.with_pair,
+                words.words.expected,
+                words.alphabetical_references,
+                verbs.with_pair,
+                verbs.expected,
+            );
             for (volume, appendix) in [
                 ("六年级上册", &vocabulary.fltrp_54_upper_grade_6),
                 ("六年级下册", &vocabulary.fltrp_54_lower_grade_6),

@@ -1528,6 +1528,11 @@ mod tests {
                 scope.name == "人教版初中英语（新教材）"
                     && scope.volume == "九年级下册"
                     && !scope.diagnostic_questions.is_empty()
+                    && !scope.chapter.as_deref().is_some_and(|chapter| {
+                        chapter.starts_with("词项 · ")
+                            || chapter.starts_with("字母表 · ")
+                            || chapter.starts_with("动词 · ")
+                    })
             }) {
                 printed += 1;
                 assert_eq!(scope.grade, Some(9));
