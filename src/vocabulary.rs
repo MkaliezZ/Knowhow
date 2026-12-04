@@ -356,6 +356,7 @@ pub struct Audit {
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
+    pub pep_lower_grade_5_words: IndexedLexicon,
     pub pep_upper_grade_6_words: IndexedLexicon,
     pub pep_lower_grade_9_verbs: AppendixLevel,
     pub fltrp_54_upper_grade_6: IndexedLexicon,
@@ -484,6 +485,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &PEP_UPPER_GRADE_6_PAST_VERBS,
             include_str!("../content/textbooks/english-primary-pep-grade6-upper-verbs.json"),
         )?,
+        pep_lower_grade_5_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_5_WORDS)?,
         pep_upper_grade_6_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_6_WORDS)?,
         pep_lower_grade_9_verbs: audit_verb_inventory(
             graph,
@@ -1228,6 +1230,24 @@ struct IndexedAppendixBook {
     vocabulary_json: &'static str,
 }
 
+const PEP_LOWER_GRADE_5_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "人教版 PEP 五下",
+    edition: PEP_PRIMARY_EDITION,
+    grade: 5,
+    volume: "五年级下册",
+    asset: "https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf",
+    page_offset: 6,
+    word_pages: 81..=84,
+    proper_pages: None,
+    alphabetical_pages: 85..=88,
+    alphabetical_only: &[],
+    word_count: 141,
+    printed_entries: &[43, 46, 46, 6, 35, 39, 42, 25],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-primary-pep-grade5-lower-vocabulary.json"
+    ),
+};
+
 const PEP_UPPER_GRADE_6_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     label: "人教版 PEP 六上",
     edition: PEP_PRIMARY_EDITION,
@@ -1567,7 +1587,12 @@ impl IndexedAppendixBook {
     }
 
     fn matches_reference(&self, page: u16, reference: &str) -> bool {
-        matches_textbook_image(self.asset, page + self.page_offset, reference)
+        let asset_page = page + self.page_offset;
+        if self.asset.ends_with(".pdf") {
+            reference == format!("{}#page={asset_page}", self.asset)
+        } else {
+            matches_textbook_image(self.asset, asset_page, reference)
+        }
     }
 }
 
@@ -2726,6 +2751,33 @@ mod tests {
             .is_err_and(|err| err
                 .to_string()
                 .contains("动词 write 的年级、课标、原页或两类题组不符"))
+        );
+    }
+
+    #[test]
+    fn pep_five_lower_word_index_rejects_the_wrong_pdf_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let words = &report.pep_lower_grade_5_words;
+        assert_eq!(words.words.with_pair, 141);
+        assert_eq!(words.words.by_printed_page[&84], 6);
+        assert_eq!(words.alphabetical_references, 141);
+
+        let book = &super::PEP_LOWER_GRADE_5_WORDS;
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("词项 · May")
+            })
+            .unwrap();
+        scope.reference = Some(format!("{}#page=87", book.asset));
+        assert!(
+            audit_indexed_lexicon(&graph, &report.terms, book)
+                .is_err_and(|err| err.to_string().contains("原页不符 May"))
         );
     }
 

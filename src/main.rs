@@ -102,6 +102,11 @@ async fn main() -> Result<()> {
                     appendix.verbs.expected,
                 );
             }
+            let words = &vocabulary.pep_lower_grade_5_words;
+            println!(
+                "人教版 PEP 五下附录：词汇和专名 {}/{} 项，A–Z 原页 {} 项",
+                words.words.with_pair, words.words.expected, words.alphabetical_references,
+            );
             let verbs = &vocabulary.pep_upper_grade_6_verbs;
             let words = &vocabulary.pep_upper_grade_6_words;
             println!(
