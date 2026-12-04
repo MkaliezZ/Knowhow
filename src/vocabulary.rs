@@ -309,6 +309,7 @@ pub struct Audit {
     pub shanghai_54_upper_grade_7_reference: AppendixLevel,
     pub shanghai_54_lower_grade_7_reference: AppendixLevel,
     pub shanghai_54_upper_grade_7_words: IndexedLexicon,
+    pub shanghai_54_lower_grade_7_words: IndexedLexicon,
     pub shanghai_54_upper_grade_8_reference: AppendixLevel,
     pub shanghai_54_upper_grade_8_words: IndexedLexicon,
     pub shanghai_54_lower_grade_8_reference: AppendixLevel,
@@ -442,6 +443,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &SHANGHAI_GRADE_7_UPPER_WORDS,
+        )?,
+        shanghai_54_lower_grade_7_words: audit_indexed_lexicon(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_7_LOWER_WORDS,
         )?,
         shanghai_54_upper_grade_8_reference: audit_shanghai_reference_appendix(
             graph,
@@ -1284,6 +1290,24 @@ const SHANGHAI_GRADE_7_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     printed_entries: &[57, 64, 63, 61, 10, 53, 58, 53, 60, 31],
     vocabulary_json: include_str!(
         "../content/textbooks/english-junior-shanghai-54-grade7-upper-vocabulary.json"
+    ),
+};
+
+const SHANGHAI_GRADE_7_LOWER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "沪教版五四学制七下",
+    edition: SHANGHAI_FIVE_FOUR_EDITION,
+    grade: 7,
+    volume: "七年级下册",
+    asset: SHANGHAI_GRADE_7_LOWER_ASSET,
+    page_offset: 7,
+    word_pages: 129..=133,
+    proper_pages: None,
+    alphabetical_pages: 134..=139,
+    alphabetical_only: &[],
+    word_count: 278,
+    printed_entries: &[51, 57, 58, 56, 56, 51, 56, 50, 47, 55, 19],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-shanghai-54-grade7-lower-vocabulary.json"
     ),
 };
 
@@ -2559,6 +2583,36 @@ mod tests {
         assert!(
             audit_indexed_lexicon(&graph, &report.terms, book)
                 .is_err_and(|error| error.to_string().contains("原页不符 explore"))
+        );
+    }
+
+    #[test]
+    fn shanghai_grade_seven_lower_alphabetical_entry_requires_its_original_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let book = &super::SHANGHAI_GRADE_7_LOWER_WORDS;
+        let appendix = &report.shanghai_54_lower_grade_7_words;
+        assert_eq!(appendix.words.with_pair, 278);
+        assert_eq!(appendix.alphabetical_references, 278);
+        assert_eq!(appendix.words.by_printed_page.get(&133), Some(&56));
+
+        let placement = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("字母表 · freshwater")
+            })
+            .unwrap();
+        placement.reference = placement
+            .reference
+            .as_deref()
+            .map(|url| url.replace("/143.jpg", "/144.jpg"));
+        assert!(
+            audit_indexed_lexicon(&graph, &report.terms, book)
+                .is_err_and(|error| error.to_string().contains("原页不符 freshwater"))
         );
     }
 

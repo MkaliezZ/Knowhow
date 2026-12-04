@@ -178,10 +178,32 @@
 
 本批新增 58 道原创诊断题，复用 32 道已核对的数词题。
 
+## 单元词表与 A–Z
+
+印刷第 129–139 页共 278 个不同词项。每个词项关联一道基础题与一道迁移题，可从「词项」和「字母表」打开同一题组。第 129–133 页按单元核对，第 134–139 页按字母顺序核对。556 道唯一诊断题中有 214 道原创题、342 道复用题。 [词汇原页索引](english-junior-shanghai-54-grade7-lower-vocabulary.json)
+
+| 印刷原页 | 栏目 | 词项 |
+| --- | --- | ---: |
+| [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/136.jpg) | 单元词表 | 51 |
+| [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/137.jpg) | 单元词表 | 57 |
+| [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/138.jpg) | 单元词表 | 58 |
+| [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/139.jpg) | 单元词表 | 56 |
+| [第 133 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/140.jpg) | 单元词表 | 56 |
+| [第 134 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/141.jpg) | A–Z | 51 |
+| [第 135 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/142.jpg) | A–Z | 56 |
+| [第 136 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/143.jpg) | A–Z | 50 |
+| [第 137 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/144.jpg) | A–Z | 47 |
+| [第 138 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/145.jpg) | A–Z | 55 |
+| [第 139 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/146.jpg) | A–Z | 19 |
+
+词义按教材语境校准。音乐语境中的 rhythm 区分节奏和旋律。交流语境中的 text 表示发消息。自然单元分别处理覆盖率的分母、淡水和水的物态。
+
+全册已登记 716 个练习入口，关联 126 个知识点、810 道唯一诊断题和 36 段录音。
+
 ## 课堂取证
 
 - 保留选用曲目的版本、试听长度和推荐理由，听取同伴能否根据说明找到对应曲目。
 - 收集对话双方先后复述的字段、确认的更正和修正版记录。
 - 树木和动物的观察记录保存地点、时段、实地可见范围及核对来源。
 
-印刷第 129–139 页的单元词表与 A–Z 及其他未登记附录仍待逐项核对。
+印刷第 144–146 页的不规则动词表已确认位置，仍待逐项核对和配题。 [第 144 页原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/151.jpg)
