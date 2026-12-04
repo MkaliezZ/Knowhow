@@ -3,7 +3,7 @@
 上海教育出版社出版。国家中小学智慧教育平台于 2026 年 3 月 2 日上架本册。纸本根据 2022 年版课标修订，诊断题对照 2025 年修订版义教英语课标。
 教材图号为印刷页加 7。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f72a1e5-6754-7c81-9759-b7f310b16263&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/5f72a1e5-6754-7c81-9759-b7f310b16263.json) · [版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/3.jpg) · [目录起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f72a1e5-6754-7c81-9759-b7f310b16263.t/zh-CN/1771057435958/transcode/image/5.jpg)
 
-筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级下册」后可选择练习。已登记 160 个入口，关联 63 个知识点、254 道唯一诊断题和 36 段录音。每个入口都有基础题和迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级下册诊断音频)
+筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级下册」后可选择练习。已登记 822 个入口，关联 127 个知识点、1,019 道唯一诊断题和 37 段录音。每个入口都有基础题和迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级下册诊断音频)
 
 ## Unit 1 Music
 

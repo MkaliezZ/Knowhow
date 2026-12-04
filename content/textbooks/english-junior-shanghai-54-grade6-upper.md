@@ -1,0 +1,149 @@
+# 沪教版五四学制英语六年级上册逐页对照
+
+国家中小学智慧教育平台所用版本由上海教育出版社出版，2026 年 8 月 27 日上架。官方页图号为印刷页加 9。诊断题使用独立编写的例句、情境和录音，对照 2025 年修订版义教英语课标。
+
+[国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=060066ae-cd3b-d133-02c2-e34685671790&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/060066ae-cd3b-d133-02c2-e34685671790.json) · [出版信息](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/3.jpg) · [目录一](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/7.jpg) · [目录二](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/8.jpg) · [目录三](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/9.jpg) · [目录四](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/10.jpg)
+
+选择「英语」「初中」「六年级」「沪教版初中英语（五四学制·新教材）」「六年级上册」即可按栏目选练。已登记 90 个入口，关联 67 个知识点、180 道原创诊断题和 26 段原创录音。每个入口包含基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语六年级上册诊断音频)
+
+## Starter
+
+| 可练栏目 | 印刷原页 |
+| --- | --- |
+| Meet our new friends · 按对象介绍姓名和爱好 | [第 2 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/11.jpg) |
+| Ask Dr Hu · 用大小写字母做字母卡 | [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/12.jpg) |
+| Ask Dr Hu · 按字母顺序给词卡排序 | [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/12.jpg) |
+| Open the schoolbag · 听记物品与所在位置 | [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/13.jpg) |
+| Open the schoolbag · 一次提到和再次提到 | [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/13.jpg) |
+| Open the schoolbag · 核对物品并简短回答 | [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/13.jpg) |
+| Ask Dr Hu · 结合上下文选词典释义 | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/14.jpg) |
+| Keep in touch · 对照邮件约共同时间 | [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/15.jpg) |
+| To-do list · 用时间块安排任务 | [第 8 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/17.jpg) |
+| English learning progress · 用例子说明学到了什么 | [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/18.jpg) |
+| Getting ready · 用可做的学习动作自测 | [第 10 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/19.jpg) |
+
+## Unit 1 School life
+
+| 可练栏目 | 印刷原页 |
+| --- | --- |
+| Getting started · 用喜欢的活动说明学科偏好 | [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/21.jpg) |
+| A · Viewing · 核对课表上的时间和课名 | [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/23.jpg) |
+| A · Listening · 听懂课堂指令和动作顺序 | [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/23.jpg) |
+| A · Sound · 听辨 i 在不同词形中的读音 | [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/23.jpg) |
+| A · Word study · 按实际用途归组校园词语 | [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/24.jpg) |
+| B · Speaking · 根据海报询问报名缺项 | [第 16 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/25.jpg) |
+| C · Reading · 比对校园帖子与回复中的事实 | [第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/27.jpg) |
+| C · Grammar in use · 用一般现在时描述经常安排 | [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/29.jpg) |
+| D · Writing · 围绕问题写有例证的校园回复 | [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/31.jpg) |
+| Discovery · 以同一项目比较不同学校 | [第 24 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/33.jpg) |
+| Project · 词云用有据的关键词表示校园设想 | [第 25 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/34.jpg) |
+
+## Unit 2 Family ties
+
+| 可练栏目 | 印刷原页 |
+| --- | --- |
+| Getting started · 从家庭共同活动提取关系线索 | [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/35.jpg) |
+| A · Viewing · 沿家谱线核对亲属称谓 | [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/37.jpg) |
+| A · Listening · 听记谈话中的家庭成员 | [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/38.jpg) |
+| A · Word study · 按家庭称谓的关系分类 | [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/38.jpg) |
+| A · Sound · 对比熟词中的字母 a 和 e | [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/38.jpg) |
+| B · Speaking · 用图像证据描述相册中的人 | [第 30 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/39.jpg) |
+| C · Reading · 分清惯常家务和今天的分工 | [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/41.jpg) |
+| C · Grammar in use · 描述眼下正在做的事 | [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/43.jpg) |
+| D · Writing · 补带时间和动作的家庭照片说明 | [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/45.jpg) |
+| Discovery · 根据具体场合比较家庭庆祝 | [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/47.jpg) |
+| Project · 用具体行动呈现家庭互助 | [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/48.jpg) |
+
+## Unit 3 Food
+
+| 可练栏目 | 印刷原页 |
+| --- | --- |
+| Getting started · 从食物呈现中找来源和用途 | [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/49.jpg) |
+| A · Viewing · 根据图例辨认食物分类 | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/51.jpg) |
+| A · Listening · 听记图示中更新的食材 | [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/52.jpg) |
+| A · Word study · 按标签区分食材与菜名 | [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/52.jpg) |
+| A · Sound · 比较食物词和熟词中的 o、u | [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/52.jpg) |
+| B · Speaking · 用采购清单问数量并回应感谢 | [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/53.jpg) |
+| C · Reading · 用行动线索解释送餐的心意 | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/55.jpg) |
+| C · Grammar in use · 表达食材本身和份数 | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/57.jpg) |
+| D · Writing · 按操作顺序写菜谱 | [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/59.jpg) |
+| Discovery · 比较节日食物并保留来源和适用范围 | [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/61.jpg) |
+| Project · 按给定条件核验校园菜单 | [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/62.jpg) |
+
+## Unit 4 Sports
+
+| 可练栏目 | 印刷原页 |
+| --- | --- |
+| Getting started · 从目标判断参加体育活动的理由 | [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/63.jpg) |
+| A · Viewing · 读取运动会场地时段 | [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/65.jpg) |
+| A · Sound · 用实际读音区分 ei、ea 与 ee | [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/65.jpg) |
+| A · Listening · 听清报名项目及比赛条件 | [第 57 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/66.jpg) |
+| A · Word study · 将运动名称和常用动作配对 | [第 57 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/66.jpg) |
+| B · Speaking · 用运动安全告示核对动作顺序 | [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/67.jpg) |
+| C · Reading · 按海报条件匹配运动选择 | [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/69.jpg) |
+| C · Grammar in use · 用 what 和 who 区分提问位置 | [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/71.jpg) |
+| D · Writing · 按证据写比分变化与赛场行动 | [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/73.jpg) |
+| Discovery · 对照运动规则与文化实例 | [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/75.jpg) |
+| Project · 写可实行的日常运动海报 | [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/76.jpg) |
+
+## Unit 5 Animals and us
+
+| 可练栏目 | 印刷原页 |
+| --- | --- |
+| Getting started · 用已给材料说明动物的作用 | [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/77.jpg) |
+| A · Viewing · 从农场网页找动物与产物 | [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/79.jpg) |
+| A · Listening · 从农场问答提取确证特征 | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/80.jpg) |
+| A · Sound · 比较 ar、are、ear 的读音 | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/80.jpg) |
+| B · Viewing · 根据农场告示选择行为 | [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/81.jpg) |
+| B · Speaking · 先请求许可并保留许可边界 | [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/82.jpg) |
+| C · Reading · 按时点还原图画日记 | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/83.jpg) |
+| C · Grammar in use · 按缺失信息选择 how、when、where、why | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/85.jpg) |
+| D · Writing · 用观察记录支持动物介绍 | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/87.jpg) |
+| Discovery · 从说明卡区分吉祥物、造型和赛事 | [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/89.jpg) |
+| Project · 让动物图标和社团特点对应 | [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/90.jpg) |
+
+## Unit 6 Travelling around China
+
+| 可练栏目 | 印刷原页 |
+| --- | --- |
+| Getting started · 从旅行目的提出一个可查的问题 | [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/91.jpg) |
+| A · Viewing · 按旅行目标选用网页资料 | [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/93.jpg) |
+| A · Listening · 根据旅行对话核对行程变化 | [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/94.jpg) |
+| A · Sound · 用实际读音区分 oa 和 ou | [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/94.jpg) |
+| B · Speaking · 按时间、价格和换乘提出出行建议 | [第 86 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/95.jpg) |
+| B · Word study · 用常见搭配说明不同交通段 | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/96.jpg) |
+| C · Reading · 用统一维度比较两条旅行帖 | [第 88 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/97.jpg) |
+| C · Grammar in use · 用 be going to 表达已有计划 | [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/99.jpg) |
+| D · Writing · 区分明信片的收件人、署名和行程 | [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/101.jpg) |
+| Discovery · 区分交通距离、耗时与速度 | [第 94 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/103.jpg) |
+| Project · 把开放时间、路线和活动排成可行计划 | [第 95 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/104.jpg) |
+
+## 文化角
+
+| 可练栏目 | 印刷原页 |
+| --- | --- |
+| 文化角 · 根据采访辨认餐桌活动的说法 | [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/105.jpg) |
+| 文化角 · 区分论坛个人推荐和可核对信息 | [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/107.jpg) |
+| 文化角 · 按地名和事实制作亚洲景点说明卡 | [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/108.jpg) |
+| 文化角 · 用同一比较指标读两地旅行卡 | [第 100 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/109.jpg) |
+
+## 文学角
+
+| 可练栏目 | 印刷原页 |
+| --- | --- |
+| 文学角 · 从第一人称故事分辨人物与叙述者 | [第 102 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/111.jpg) |
+| 文学角 · 从剧本动作和对白推断人物意图 | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/113.jpg) |
+| 文学角 · 按行末声音核对押韵 | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/115.jpg) |
+| 文学角 · 用诗中意外对比解释幽默 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
+
+## 附录
+
+| 可练栏目 | 印刷原页 |
+| --- | --- |
+| 附录 · Notes · 让数字和单位准确修饰课间 | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/117.jpg) |
+| 附录 · Grammar file · 核对 SV、SVC 和 SVO | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/128.jpg) |
+| 附录 · Grammar file · 从名词关系选主格和宾格 | [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/132.jpg) |
+| 附录 · Grammar file · 让频率词对应记录 | [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/138.jpg) |
+| 附录 · Grammar file · 按信息核对需要选反意问句 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/140.jpg) |
+
+逐词索引、专名和术语、数词日历及其余未登记的附录栏目待逐项核对。

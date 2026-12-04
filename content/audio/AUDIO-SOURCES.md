@@ -1556,3 +1556,36 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g7-lower-honesty-phon-transfer.wav` | Sketch the sign. Strike out the extra word. |
 | `english-shanghai54-g7-lower-music-opening-basic.wav` | 两段使用相同音列的原创器乐音例，第二段相邻音的间隔较短。 |
 | `english-shanghai54-g7-lower-music-opening-transfer.wav` | 原创音例。第一段是有明显停顿的三个音，第二段各音连续进入。 |
+
+## 沪教版五四学制英语六年级上册诊断音频
+
+以下台词及词音组合为 Knowhow 独立编写。使用 Piper 1.9.0 与 LJSpeech medium 合成，输出单声道、22,050 Hz、16 位 PCM WAV。 [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 音频文件 | 录音脚本 |
+| --- | --- |
+| `english-shanghai54-g6-upper-schoolbag-basic.wav` | My maths notebook is not in my bag. Look down. It is under the bag. |
+| `english-shanghai54-g6-upper-schoolbag-transfer.wav` | The key isn't in the drawer. It is by the window, under the chair. That's where I put it. |
+| `english-shanghai54-g6-upper-class-hear-basic.wav` | First, circle the library on the map. Then write its number in your notebook. Leave the notebook open. |
+| `english-shanghai54-g6-upper-class-hear-transfer.wav` | Group One, don't start yet. Group Two, read the first card now. Group One can start when you hear the bell. |
+| `english-shanghai54-g6-upper-family-hear-basic.wav` | Is that your brother holding the album? No, it's my uncle. My brother is standing next to Grandma. |
+| `english-shanghai54-g6-upper-family-hear-transfer.wav` | Does your aunt live upstairs, Nora? No, my grandmother lives upstairs. My aunt comes to visit on Saturdays. |
+| `english-shanghai54-g6-upper-food-hear-basic.wav` | On this chart, the orange was just an example. Put an apple in the fruit group. Keep the carrot in the vegetable group. |
+| `english-shanghai54-g6-upper-food-hear-transfer.wav` | For the new chart, replace the apple with a pear. We are using rice instead of bread in the grain group. |
+| `english-shanghai54-g6-upper-sport-hear-basic.wav` | There's a space for new players in the gym, on court A. Court B is for today's match. Don't go to the outside court. |
+| `english-shanghai54-g6-upper-sport-hear-transfer.wav` | The relay has moved from nine to ten. It is still by the west gate. Remember to bring your class card today. |
+| `english-shanghai54-g6-upper-farm-hear-basic.wav` | Does the calf walk with every visitor? We only know that this calf often follows the keeper in the blue coat. We didn't check other calves. |
+| `english-shanghai54-g6-upper-farm-hear-transfer.wav` | What did you see when the bell rang? One hen moved towards the gate. I didn't see what the other hens did. |
+| `english-shanghai54-g6-upper-trip-hear-basic.wav` | Shall we go to the park first? It won't open until eleven. How about the museum first, then? Yes, let's meet outside the museum. |
+| `english-shanghai54-g6-upper-trip-hear-transfer.wav` | Let's meet at the west gate at nine and take a bus to the lake. Wait, the west gate will be closed and the bus is full. Let's meet at the east gate at nine and take the train instead. Great, see you then. |
+| `english-shanghai54-g6-upper-sound-i-basic.wav` | Time. Line. Fish. Sit. |
+| `english-shanghai54-g6-upper-sound-i-transfer.wav` | Ride. Fin. Five. |
+| `english-shanghai54-g6-upper-sound-a-e-basic.wav` | Hat. Cat. Cake. Bed. |
+| `english-shanghai54-g6-upper-sound-a-e-transfer.wav` | Pen. Red. Me. Ten. |
+| `english-shanghai54-g6-upper-sound-o-u-basic.wav` | Hot. Pot. Hope. Cut. |
+| `english-shanghai54-g6-upper-sound-o-u-transfer.wav` | Cup. Cut. Cute. Bus. |
+| `english-shanghai54-g6-upper-sound-ei-ea-basic.wav` | Weight. Eight. Bread. Feet. |
+| `english-shanghai54-g6-upper-sound-ei-ea-transfer.wav` | Bread. Team. Feet. |
+| `english-shanghai54-g6-upper-sound-r-basic.wav` | Bear. Care. Near. Farm. |
+| `english-shanghai54-g6-upper-sound-r-transfer.wav` | Share. Barn. Bear. |
+| `english-shanghai54-g6-upper-sound-oa-ou-basic.wav` | Boat. Road. House. Soup. |
+| `english-shanghai54-g6-upper-sound-oa-ou-transfer.wav` | House. Loud. Soup. |

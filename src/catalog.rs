@@ -1371,6 +1371,28 @@ mod tests {
         );
     }
 
+    #[test]
+    fn shanghai_grade_six_lessons_use_the_five_four_volume_and_original_images() {
+        check_shanghai_lesson_images(
+            6,
+            9,
+            "六年级上册",
+            "060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392",
+            &[
+                "Starter · Meet our new friends · 按对象介绍姓名和爱好",
+                "Unit 1 School life · A · Listening · 听懂课堂指令和动作顺序",
+                "Unit 2 Family ties · C · Grammar in use · 描述眼下正在做的事",
+                "Unit 3 Food · Project · 按给定条件核验校园菜单",
+                "Unit 4 Sports · B · Speaking · 用运动安全告示核对动作顺序",
+                "Unit 5 Animals and us · B · Viewing · 根据农场告示选择行为",
+                "Unit 6 Travelling around China · Project · 把开放时间、路线和活动排成可行计划",
+                "文化角 · 用同一比较指标读两地旅行卡",
+                "文学角 · 从剧本动作和对白推断人物意图",
+                "附录 · Grammar file · 核对 SV、SVC 和 SVO",
+            ],
+        );
+    }
+
     fn check_shanghai_lesson_images(
         grade: u8,
         page_offset: u16,
