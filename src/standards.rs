@@ -1008,11 +1008,11 @@ fn check_senior_chinese_references(
                     "篇目 {} 含未登记的分项",
                     item.title
                 );
-                if let Some(exercise) = &item.exercise {
-                    check_chinese_recitation_exercise(exercise, &label, sections)?;
-                } else {
-                    ensure!(unit == "诗词曲", "{label} 缺少逐篇练习");
-                }
+                let exercise = item
+                    .exercise
+                    .as_ref()
+                    .with_context(|| format!("{label} 缺少逐篇练习"))?;
+                check_chinese_recitation_exercise(exercise, &label, sections)?;
             }
         }
     }
@@ -1782,6 +1782,13 @@ mod tests {
                 .is_err_and(|error| error.to_string().contains("与元九书 缺少逐篇练习"))
         );
         input["recitation"][2]["items"][11]["selections"][3]["exercise"] = exercise;
+        let poem = &mut input["recitation"][3]["items"][38];
+        let exercise = poem.as_object_mut().unwrap().remove("exercise").unwrap();
+        assert!(
+            check_senior_chinese_references(&input.to_string(), &sections)
+                .is_err_and(|error| error.to_string().contains("长亭送别 缺少逐篇练习"))
+        );
+        input["recitation"][3]["items"][38]["exercise"] = exercise;
         input["recitation"][0]["items"][0]["exercise"]["topic"] =
             serde_json::json!("chinese.classical-reading-compare-gloss-and-context");
         assert!(
