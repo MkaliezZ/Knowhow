@@ -3,7 +3,7 @@
 上海教育出版社出版，国家中小学智慧教育平台于 2026 年 8 月 26 日上架本册。纸本按照 2022 年版课标修订，题证对照 2025 年修订版义教英语课标。
 教材图号为印刷页加 9。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9dafb61c-5293-2faf-f0a1-59e20b43eaed&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/3.jpg) · [目录起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/7.jpg)
 
-筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级上册」后可选择练习。已登记 711 个入口，关联 113 个知识点、872 道唯一诊断题及 36 段录音。每个入口都有一道基础题和一道迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级上册诊断音频)
+筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级上册」后可选择练习。已登记 803 个入口，关联 129 个知识点、1,058 道去重诊断题及 124 段录音。每个入口都有一道基础题和一道迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级上册诊断音频)
 
 ## Starter
 
@@ -149,8 +149,8 @@
 | 语法表 · had better 和 need | [第 133 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/142.jpg) |
 | 语法表 · 所属限定词与代词 | [第 134 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/143.jpg) |
 | 语法表 · 现在完成时 | [第 136 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/145.jpg) |
-| 语法表 · 比较级与最高级 | [第 137 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/146.jpg) |
-| 语法表 · as … as 的比较指标 | [第 140 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/149.jpg) |
+| 语法表 · 比较级与最高级 | [137](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/146.jpg)、[138](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/147.jpg) |
+| 语法表 · as … as 的比较指标 | [第 139 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/148.jpg) |
 
 ### 单元词表与 A–Z
 
@@ -187,4 +187,60 @@
 - 设备模型的介绍应按实际观察区分触发条件、可见或可听的提示，以及需要人完成的动作。
 - 影评、景观介绍和短片项目用场景、地图、实测和小组记录说明主张。
 
-其余未登记的附录项目仍待逐项核验。
+第 [157](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/166.jpg)–[159](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/168.jpg) 页不规则动词附录的题证待补。
+
+## 注释、语音、构词、交际与语法
+
+第 119–140 页核对了 93 组练习，共 186 道独立编写的题。新增 92 个入口，已有的「用音标查 /ɪ/ 与 /iː/」更新为针对这一对音的两道听辨题。每项可按本册原页做基础题和迁移题。
+
+### Notes
+
+| 印刷页 | 可练内容 |
+| --- | --- |
+| [119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/128.jpg) | U1 power 在能源材料中的动词和名词用法；U2 从前置短语后的语序找实际主语；U2 按所接对象理解 keep back |
+| [119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/128.jpg)、[120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/129.jpg) | U4 按展示主题辨认 Expo、fair、show 和 exhibition |
+| [120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/129.jpg) | U4 按词性和装置动作解释 rock；U4 区分设备拟人措辞与实际提示；U5 从语境理解夸张表达；U6 识别邀请和结果未确定的尝试 |
+| [121](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/130.jpg) | U6 用英文说明河流对城市的支持 |
+
+### Pronunciation file
+
+| 印刷页 | 可练内容 |
+| --- | --- |
+| [122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/131.jpg) | 重点音标 /iː/；重点音标 /ɪ/；查阅音标 /θ/ 与 /ð/；查阅音标 /ʃ/ 与 /ʒ/；查阅音标 /tʃ/ 与 /dʒ/；查阅音标 /h/ 与 /r/；查阅音标 /m/、/n/ 与 /ŋ/；查阅音标 /l/；查阅音标 /w/ 与 /j/；字母名 A–D；字母名 E–H；字母名 I–L；字母名 M–P；字母名 Q–T；字母名 U–X；字母名 Y–Z |
+| [123](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/132.jpg) | 重点音标 /ɜː/；重点音标 /ə/；重点音标 /ɔː/；重点音标 /ɒ/；重点音标 /uː/；重点音标 /ʊ/；重点音标 /ɑː/；重点音标 /æ/；重点音标 /e/；重点音标 /ʌ/；重点音标 /aɪ/；重点音标 /eɪ/；重点音标 /ɔɪ/；重点音标 /ɪə/；重点音标 /eə/；重点音标 /əʊ/；重点音标 /ʊə/；重点音标 /aʊ/ |
+| [124](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/133.jpg) | 重点音标 /p/；重点音标 /t/；重点音标 /k/；重点音标 /f/；重点音标 /s/；重点音标 /b/；重点音标 /d/；重点音标 /ɡ/；重点音标 /v/；重点音标 /z/ |
+
+按本册 20 个重点元音、10 个重点辅音和下册预览栏的 14 个辅音选练。26 个字母名可按 7 组听写。拼读练习采用独立词例，/ʊə/ 保留本册传统英式示范的目标音型。词尾 y 在不同教材或词典中可能按 /ɪ/ 或 /i/ 标示，请按练习录音和题目要求核对。 [配音脚本与来源](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七上附录听辨)
+
+### Word study support
+
+| 印刷页 | 可练内容 |
+| --- | --- |
+| [125](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/134.jpg) | U1 按合写、分写和连字符核对合成词 |
+| [126](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/135.jpg) | U2 把相反的描述放回具体情境 |
+| [126](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/135.jpg)、[127](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/136.jpg) | U3 用 -er、-or、-ist 辨认职业词 |
+| [127](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/136.jpg) | U4 区分智能装置的技术、功能、用途和效果 |
+| [128](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/137.jpg) | U5 用 un-、dis-、im- 和 in- 判断词义；U5 用 re- 核对再次行动；U6 选合适的词典类型并用页眉引词定位 |
+| [129](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/138.jpg) | U6 分开词条、读音、词性、义项和例句 |
+
+### My learning notes support
+
+| 印刷页 | 可练内容 |
+| --- | --- |
+| [130](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/139.jpg) | U1 针对一处含混信息请求澄清；U2 向同伴征求看法并允许有不同答案；U3 询问对活动或职业观察的印象；U4 说明喜欢的装置和具体理由 |
+| [131](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/140.jpg) | U4 表达不喜欢的程度与适用条件；U5 按对象和所需行动提出请求；U5 回应请求并说明能否完成；U6 用英语作出可执行、可核对的承诺 |
+
+### Grammar file
+
+| 印刷页 | 可练内容 |
+| --- | --- |
+| [132](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/141.jpg) | U1 辨认 SVOO 中的接收者和所给物品；U1 辨认 SVOC 中的状态或名称 |
+| [133](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/142.jpg) | U2 用 had better 和 had better not 给出带后果的建议 |
+| [133](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/142.jpg)、[134](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/143.jpg) | U2 区分 needn't、mustn't 和 need to |
+| [134](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/143.jpg) | U2 日常询问必要性与正式的情态问法；U3 在名词前用所属限定词 |
+| [135](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/144.jpg) | U3 用可独立出现的所属代词接续名词；U3 用撇号表示单数、规则及不规则复数的所属；U4 用 have 或 has 和过去分词写肯定与否定 |
+| [136](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/145.jpg) | U4 现在完成时的问句和短答；U4 用完成时位置核对规则或不规则分词；U4 用现在完成时报告当前结果；U4 用现在完成时说明延续到现在的状态 |
+| [137](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/146.jpg) | U4 按已结束时间和事件顺序选用一般过去时；U4 比较表示时长的 for 和过去时点的 ago；U5 按单音节形容词的末尾选择 -er 与 -est |
+| [138](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/147.jpg) | U5 识别辅音加 y 的词形及 more、most；U5 使用不规则比较级和最高级；U5 按比较对象和范围区分比较级与最高级 |
+| [139](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/148.jpg) | U6 用 not as 或 not so 保留比较方向；U6 用 both 覆盖两个对象并选复数谓语 |
+| [140](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/149.jpg) | U6 用 neither 排除两个对象；U6 用 all 指总量或全组并核对谓语；U6 用 none 表达在指定范围内一个或一点也没有 |

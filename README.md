@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 8,860 个知识点和 50,902 道诊断题。15,095 条关系中有 3,056 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 8,861 个知识点和 51,088 道诊断题。15,100 条关系中有 3,059 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教英语的 58 项语法项目和 12 项语音项目均有基础题与迁移题，语音题可播放录音。核心素养的 12 个分项配有在线题和课堂活动，三个年段的综合表现通过合作任务、口头交流和作品取证。[英语课标对照](content/standards/english.md) · [核心素养课堂活动](content/practice/english-core-features.md) · [语音课堂活动](content/practice/english-pronunciation.md)
 
@@ -48,7 +48,7 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 
 沪教版五四学制英语六年级下册已按印刷第 2–137 页核对六个单元、文化角、文学角和附录。全册共 943 个入口、164 个知识点、1,374 道去重诊断题和 138 段录音。第 97–118 页的 14 条注释、53 组辅音拼读、6 个词汇整理栏目、9 个交际练习入口及 40 个语法项目均可分别选练。 [沪教版六年级下册逐页对照](content/textbooks/english-junior-shanghai-54-grade6-lower.md)
 
-沪教版五四学制英语七年级上册登记 Starter、六个单元、文化角、文学角和已核附录，共 711 个入口、113 个知识点、872 道唯一诊断题和 36 段录音。第 141–150 页的 255 个词项可从单元词表或 A–Z 选练。第 151–156 页的 104 个专名、术语、数词和日历条目也可逐项练习。 [沪教版七年级上册逐页对照](content/textbooks/english-junior-shanghai-54-grade7-upper.md) · [词汇原页索引](content/textbooks/english-junior-shanghai-54-grade7-upper-vocabulary.json) · [参考附录原页索引](content/textbooks/english-junior-shanghai-54-grade7-upper-reference.json)
+沪教版五四学制英语七年级上册已核对正文和第 119–156 页附录，共 803 个入口、129 个知识点、1,058 道去重诊断题和 124 段录音。第 119–140 页的注释、发音、构词与词典、交际和语法有 93 组基础题及迁移题。第 141–150 页的 255 个词项可从单元词表或 A–Z 选练，参考附录的 104 项也可逐项练习。第 157–159 页不规则动词附录的题证待补。 [沪教版七年级上册逐页对照](content/textbooks/english-junior-shanghai-54-grade7-upper.md) · [词汇原页索引](content/textbooks/english-junior-shanghai-54-grade7-upper-vocabulary.json) · [参考附录原页索引](content/textbooks/english-junior-shanghai-54-grade7-upper-reference.json)
 
 沪教版五四学制英语七年级下册登记六个单元、文化角、文学角和已核附录，共 822 个练习入口、127 个知识点、1,019 道唯一诊断题和 37 段录音。第 129–139 页登记 278 个词项，第 140–143 页登记 45 个专名、术语和数词条目，第 144–146 页的 106 个不规则动词均可做基础题与迁移题。 [沪教版七年级下册逐页对照](content/textbooks/english-junior-shanghai-54-grade7-lower.md) · [词汇原页索引](content/textbooks/english-junior-shanghai-54-grade7-lower-vocabulary.json) · [参考附录原页索引](content/textbooks/english-junior-shanghai-54-grade7-lower-reference.json) · [不规则动词原页索引](content/textbooks/english-junior-shanghai-54-grade7-lower-verbs.json)
 
