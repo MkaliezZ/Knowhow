@@ -4,7 +4,7 @@
 
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=060066ae-cd3b-d133-02c2-e34685671790&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/060066ae-cd3b-d133-02c2-e34685671790.json) · [出版信息](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/3.jpg) · [目录一](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/7.jpg) · [目录二](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/8.jpg) · [目录三](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/9.jpg) · [目录四](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/10.jpg)
 
-选择「英语」「初中」「六年级」「沪教版初中英语（五四学制·新教材）」「六年级上册」即可按栏目选练。全册已登记 766 个入口、149 个知识点、980 道唯一诊断题和 26 段原创录音。每个入口包含基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语六年级上册诊断音频)
+选择「英语」「初中」「六年级」「沪教版初中英语（五四学制·新教材）」「六年级上册」即可按栏目选练。全册已登记 830 个入口、161 个知识点、1,108 道唯一诊断题和 26 段原创录音。每个入口包含基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语六年级上册诊断音频)
 
 ## Starter
 
@@ -136,15 +136,100 @@
 | 文学角 · 按行末声音核对押韵 | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/115.jpg) |
 | 文学角 · 用诗中意外对比解释幽默 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
 
-## 附录
+## 注释、语法和学习笔记
 
-| 可练栏目 | 印刷原页 |
-| --- | --- |
-| 附录 · Notes · 让数字和单位准确修饰课间 | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/117.jpg) |
-| 附录 · Grammar file · 核对 SV、SVC 和 SVO | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/128.jpg) |
-| 附录 · Grammar file · 从名词关系选主格和宾格 | [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/132.jpg) |
-| 附录 · Grammar file · 让频率词对应记录 | [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/138.jpg) |
-| 附录 · Grammar file · 按信息核对需要选反意问句 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/140.jpg) |
+第 107–110 页的 21 条编号注释、第 113–118 页的 16 个词汇整理及学习笔记栏目、第 119–133 页的 32 个语法项目，均可单独选练。69 个入口关联 138 道唯一题。128 道独立新编，其余 10 道沿用原入口。教材中的反意疑问句纳入六上复习，课标按现行高中英语附录 3 的对应条目登记。
+
+第 111–112 页 Sound file 的 33 个字母及字母组合分组仍待按组登记听辨题。 [印刷第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/120.jpg) · [印刷第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/121.jpg)
+
+### Notes
+
+| 原书单元或条目 | 可练内容 | 印刷原页 |
+| --- | --- | --- |
+| Starter 1 | 用 Try me 接受一项挑战 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
+| Starter 2 | 区分词中的 e 与字母组合 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
+| Starter 3 | 用简短问尾核实已有判断 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
+| Starter 4 | 根据熟悉程度选开场称呼 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
+| Unit 1.1 | 辨认 work 指劳动还是劳动成果 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
+| Unit 1.2 | 让数字和单位准确修饰课间 | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/117.jpg) |
+| Unit 1.3 | 结合校园活动理解 break 和 connect | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/117.jpg) |
+| Unit 2.1 | 核对独生子女与兄弟姐妹信息 | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/117.jpg) |
+| Unit 2.2 | 在名词前用连字符表达年龄 | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/117.jpg) |
+| Unit 2.3 | 用 look like 描述外貌相似 | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/117.jpg) |
+| Unit 2.4 | 根据材料解释符号所代表的意思 | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/117.jpg)、[第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/118.jpg) |
+| Unit 3.1 | 用上文区分制作物品和做成功 | [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/118.jpg) |
+| Unit 3.2 | 用 to 加动词说清惊讶的缘由 | [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/118.jpg) |
+| Unit 4.1 | 读出接力项目的棒次和分段距离 | [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/118.jpg) |
+| Unit 4.2 | 辨认 kind of 表示的程度与 hurt 的用法 | [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/118.jpg) |
+| Unit 4.3 | 根据情境区分询问等待对象和催促 | [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/118.jpg) |
+| Unit 4.4 | 用运动语境理解 clean 和名词 move | [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/118.jpg)、[第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/119.jpg) |
+| Unit 5.1 | 读懂 make 表示胜任或适合的角色 | [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/119.jpg) |
+| Unit 5.2 | 用行为条件和词性理解农场告示 | [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/119.jpg) |
+| Unit 6.1 | 辨认旅行网页的可执行操作 | [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/119.jpg) |
+| Unit 6.2 | 用 Could you please 提出明确请求 | [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/119.jpg) |
+
+### Word study support
+
+| 原书单元或条目 | 可练内容 | 印刷原页 |
+| --- | --- | --- |
+| Unit 1 | 按人物、学科和活动整理校园词网 | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/122.jpg) |
+| Unit 2 | 从家谱按参照人核对亲属称呼 | [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/123.jpg) |
+| Unit 3 | 按食物类别检查菜单分类 | [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/124.jpg) |
+| Unit 5 | 把成年动物和幼崽称呼配对 | [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/124.jpg) |
+| Unit 4 | 给球类、动作活动与练习配动词 | [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/125.jpg) |
+| Unit 6 | 区分搭乘、出行方式与错过班次的搭配 | [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/125.jpg) |
+
+### My learning notes
+
+| 原书单元或条目 | 可练内容 | 印刷原页 |
+| --- | --- | --- |
+| Unit 1 | 选择校园信息问句和委婉问法 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/126.jpg) |
+| Unit 2 | 选择可见外貌、衣着和动作的信息 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/126.jpg) |
+| Unit 2 | 用原因线索解释感受变化 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/126.jpg) |
+| Unit 3 | 为具体帮助向对方道谢 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/126.jpg) |
+| Unit 3 | 用次序标记重建实际制作过程 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/126.jpg) |
+| Unit 4 | 先关心同伴状况，再提供相应帮助 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/126.jpg)、[第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/127.jpg) |
+| Unit 4 | 给运动场地选合适的位置短语 | [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/127.jpg) |
+| Unit 5 | 问明许可范围再行动 | [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/127.jpg) |
+| Unit 6 | 把旅行建议与同行者的实际条件配对 | [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/127.jpg) |
+| Unit 6 | 用旅行细节解释欣喜或想家 | [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/127.jpg) |
+
+### Grammar file
+
+| 原书单元或条目 | 可练内容 | 印刷原页 |
+| --- | --- | --- |
+| Starter | 核对 SV、SVC 和 SVO | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/128.jpg) |
+| Starter | 找出主语和主要动词 | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/128.jpg)、[第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/129.jpg) |
+| Starter | 识别能独立成义的主谓结构 | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/129.jpg) |
+| Starter | 用系动词把表语与主语状态对应 | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/129.jpg) |
+| Starter | 用动词找出主谓宾结构的直接宾语 | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/129.jpg)、[第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/130.jpg) |
+| Unit 1 | 用一般现在时写肯定和否定习惯 | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/130.jpg) |
+| Unit 1 | 用 Do 或 Does 提问并简短回答 | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/130.jpg)、[第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/131.jpg) |
+| Unit 1 | 把疑问词与作息表的信息缺口配对 | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/130.jpg)、[第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/131.jpg) |
+| Unit 1 | 区分固定作息、时刻表与一般事实 | [第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/131.jpg) |
+| Unit 1 | 按词尾写第三人称单数 | [第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/131.jpg) |
+| Unit 1 | 把 says 和 does 的实际读音与拼写配对 | [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/132.jpg) |
+| Unit 2 | 从名词关系选主格和宾格 | [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/132.jpg)、[第 124 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/133.jpg) |
+| Unit 2 | 在代词表中核对人称、数量和句中位置 | [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/132.jpg)、[第 124 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/133.jpg) |
+| Unit 2 | 选择 am、is、are 和 -ing 形式 | [第 124 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/133.jpg) |
+| Unit 2 | 区分眼下动作和近期持续的活动 | [第 124 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/133.jpg) |
+| Unit 2 | 拼写现在进行时所需的 -ing 词形 | [第 125 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/134.jpg) |
+| Unit 3 | 根据可数性选择冠词、数量和容器 | [第 125 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/134.jpg)、[第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/135.jpg) |
+| Unit 3 | 选 how many 和 how much 核对所需数量 | [第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/135.jpg) |
+| Unit 3 | 区分同一食物指材料还是一份 | [第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/135.jpg) |
+| Unit 3 | 用 of the 指明从已知食材中取一部分 | [第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/135.jpg) |
+| Unit 3 | 按词尾选择常见的名词复数拼写 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/136.jpg) |
+| Unit 3 | 核对异形和不变形的名词复数 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/136.jpg) |
+| Unit 4 | 用 who 和 what 分别追问主语或宾语 | [第 128 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/137.jpg) |
+| Unit 4 | 让频率词对应记录 | [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/138.jpg) |
+| Unit 4 | 在实义动词和 be 的句子中放置频率词 | [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/138.jpg) |
+| Unit 5 | 按方式、时间、地点和原因选择问法 | [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/139.jpg) |
+| Unit 5 | 用 how 询问距离、时长、频率及数量 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/140.jpg) |
+| Unit 6 | 按信息核对需要选反意问句 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/140.jpg)、[第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/141.jpg) |
+| Unit 6 | 区分共同建议与给对方的指令问尾 | [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/141.jpg) |
+| Unit 6 | 按主语构成 be going to 的肯否和问句 | [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/141.jpg)、[第 133 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/142.jpg) |
+| Unit 6 | 从语境区分安排、意图与预测 | [第 133 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/142.jpg) |
+| Unit 6 | 在书面记录中还原口语 gonna | [第 133 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/142.jpg) |
 
 ## 单元词表与 A–Z
 

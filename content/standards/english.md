@@ -723,3 +723,15 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 8 项现行义教英语要求增加 22 个题号，涉及词义、生活表达、通告理解、情态动词、反身代词等。新增 3 条跨学科辅助关系，分别把美术的书法媒介辨认、科学的表面粗糙度观察和体育的场地及器材核对用于英文展签、材料观察表和运动装备通知。另复核两条已有跨学科关系及一条英语学科内关系。 [课标对照](english.json)
 
 2,228 次真实 HTTP 请求验收了全部 552 个选练入口、1,104 次正误判分及反馈和 6 条关系的双向检索。上一版本中保存的 3 个 SQLite 会话均可续答。
+
+### 沪教版五四学制六上注释、语法与学习笔记
+
+已核对 21 条编号注释、32 个语法项目、6 个词汇整理栏目和 10 个学习笔记栏目。69 个入口均有基础题和迁移题，其中 64 个入口和 128 道题为本批新增。全册现有 830 个入口、161 个知识点、1,108 道唯一诊断题和 26 段原创录音。第 111–112 页 Sound file 的 33 个字母及字母组合分组仍待按组登记听辨题。 [逐页入口与题证](../textbooks/english-junior-shanghai-54-grade6-upper.md#注释语法和学习笔记)
+
+本批为 23 项义教英语要求及 1 项高中英语要求补充题号。六上可选练的反意疑问句对照现行高中课标附录 3。新增 3 条跨学科关系。相等分组用于校对英文接力的棒数及每棒距离，科学的食物搭配用于判断英文菜单的类别，体育的伤情识别与报告用于练习用英语向老师说明状况。另核对了 4 条已有关系。 [现行课标对照](english.json)
+
+505 次真实 HTTP 请求验收了全部 69 个入口的筛选、138 次正确判分、138 次错误判分及对应反馈。7 条关系均可双向查询，3 个上一版本保存的 SQLite 会话均可续答。
+
+## 沪教版五四学制英语六年级下册来源
+
+已核对国家平台 2026 年 3 月 2 日上架的上海教育出版社六下原件。原件目录列有差异与个性、公共规则、跨文化节日、天气与生活、绿色社区和历史人物六个单元，分别始于印刷第 2、16、30、44、58、72 页。Notes 从第 97 页起，Sound file 从第 100 页起，Grammar file 从第 108 页起，单元词表、A–Z 词表和专名与术语从第 119、124、130 页起。诊断题待登记。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec3945f9-9e54-f3f1-471c-45d9675fa73b&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/ec3945f9-9e54-f3f1-471c-45d9675fa73b.json) · [六下目录起始页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/5.jpg) · [六下附录目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/7.jpg)

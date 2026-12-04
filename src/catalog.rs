@@ -1393,6 +1393,52 @@ mod tests {
         );
     }
 
+    #[test]
+    fn shanghai_grade_six_study_appendices_cover_each_printed_page() {
+        let graph = Catalog::embedded().unwrap();
+        let groups: [(&str, u16, &[usize]); 4] = [
+            ("Notes", 107, &[5, 6, 6, 4]),
+            ("Word study support", 113, &[1, 1, 2, 2]),
+            ("My learning notes", 117, &[6, 4]),
+            (
+                "Grammar file",
+                119,
+                &[2, 3, 3, 2, 3, 2, 2, 3, 2, 1, 2, 1, 2, 2, 2],
+            ),
+        ];
+        for (group, first, expected) in groups {
+            let prefix = format!("附录 · {group} · ");
+            let mut by_page = BTreeMap::new();
+            for scope in graph.topics.values().flat_map(|topic| &topic.editions) {
+                if scope.name != "沪教版初中英语（五四学制·新教材）"
+                    || scope.volume != "六年级上册"
+                    || !scope
+                        .chapter
+                        .as_deref()
+                        .is_some_and(|s| s.starts_with(&prefix))
+                {
+                    continue;
+                }
+                let page = scope
+                    .location
+                    .strip_prefix("印刷第 ")
+                    .unwrap()
+                    .split_once(" 页 · ")
+                    .unwrap()
+                    .0
+                    .parse::<u16>()
+                    .unwrap();
+                *by_page.entry(page).or_insert(0) += 1;
+            }
+            assert!(
+                by_page
+                    .into_iter()
+                    .eq((first..).zip(expected.iter().copied())),
+                "{group} 逐页入口与核对登记不符"
+            );
+        }
+    }
+
     fn check_shanghai_lesson_images(
         grade: u8,
         page_offset: u16,
