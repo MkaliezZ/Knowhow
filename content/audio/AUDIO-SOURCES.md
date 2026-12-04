@@ -1508,3 +1508,24 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g8-upper-team-audio-transfer.wav` | Nadia will bring the spare music stand. Before we start, Ben needs to check whether it can hold the large score. If it is too narrow, we will use the table by the piano. |
 | `english-shanghai54-g8-upper-future-audio-basic.wav` | The interviewer asks if every home will have an interactive screen. The designer says, I doubt that. Some families may share one at a community centre instead. |
 | `english-shanghai54-g8-upper-future-audio-transfer.wav` | I'm interested in the new stage, but only a small group has tried it. If more visitors can use it comfortably, we might add another show. We haven't booked it yet. |
+
+## 沪教版五四学制英语七年级上册诊断音频
+
+新增脚本由 Knowhow 独立编写，使用 Piper 1.9.0 和 LJSpeech medium 音色合成，格式为单声道、22,050 Hz、16 位 PCM WAV。部分语音栏目沿用已核对的范读。 [音色模型](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 配音文本 |
+| --- | --- |
+| `english-shanghai54-g7-upper-try-hear-basic.wav` | Ben thought about joining the swimming team, but it meets during his music lesson. He signed up for a street dance trial on Friday instead. |
+| `english-shanghai54-g7-upper-try-hear-transfer.wav` | I first chose the photography group, but it asks for a sample before you join. I don't have one yet. The model-making club has a trial for beginners. That's the one I'll try. |
+| `english-shanghai54-g7-upper-mind-hear-basic.wav` | Mara missed the same notes each time she played at full speed. She kept the same piece, but started practising only the first two bars at a slower pace. |
+| `english-shanghai54-g7-upper-mind-hear-transfer.wav` | Omar tried tracing with a large template, but it kept sliding. He switched to a short ruler so he could mark the first two corners in place before drawing the rest. |
+| `english-shanghai54-g7-upper-jobs-hear-basic.wav` | Before the library opens, I walk between the shelves to see if the aisles are clear. Later I put returned books back and check the list of new arrivals. |
+| `english-shanghai54-g7-upper-jobs-hear-transfer.wav` | First I recorded the crate number from one label. Another label was partly hidden by tape, so I checked it carefully and recorded the number again. The crate has not left the store. |
+| `english-shanghai54-g7-upper-home-hear-basic.wav` | The model lamp lights when a person comes near and the room is dark. It stays off in a bright room, even when someone walks past. |
+| `english-shanghai54-g7-upper-home-hear-transfer.wav` | In the demonstration, I moved the card away from the sensor. A small light came on. The window did not open. We still had to open it by hand. |
+| `english-shanghai54-g7-upper-film-hear-basic.wav` | Saturday's film, A Letter from the Coast, was listed for room one. The screening is now in room three. It begins at the original time, five past two. |
+| `english-shanghai54-g7-upper-film-hear-transfer.wav` | The film Bridge Lights is still showing in the small hall. One correction for the poster. It starts at four twenty, not three forty. Tickets and the film title are unchanged. |
+| `english-shanghai54-g7-upper-river-hear-basic.wav` | Two streams meet near the old bridge. East Brook is eighteen kilometres long. West Brook is twelve kilometres long. Both distances were measured from source to mouth. |
+| `english-shanghai54-g7-upper-river-hear-transfer.wav` | The lookout is four hundred and eighty metres above sea level. The final part of the footpath climbs ninety metres from the last gate, so the two figures describe different things. |
+| `english-shanghai54-g7-upper-river-phon-basic.wav` | Fine. Vine. Fan. |
+| `english-shanghai54-g7-upper-river-phon-transfer.wav` | Seal the box. Zip the bag. |

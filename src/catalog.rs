@@ -1279,9 +1279,30 @@ mod tests {
     }
 
     #[test]
+    fn shanghai_grade_seven_upper_lessons_use_the_five_four_volume_and_original_images() {
+        check_shanghai_lesson_images(
+            7,
+            9,
+            "七年级上册",
+            "9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323",
+            &[
+                "Starter · 日常英语与词典义项",
+                "Unit 1 Trying new things · A · Listening · 听出尝试的新活动及原因",
+                "Unit 1 Trying new things · C · Grammar in use · 区分 SVOO 的接受者与 SVOC 的宾语结果",
+                "Unit 4 Smart home · A · Listening · 听清智能设备的触发条件与动作",
+                "Unit 5 Films · C · Reading · 用后文证据修正对改编作品的预测",
+                "Unit 6 Mountains and rivers · Project · 为景观宣传页注明来源与适用条件",
+                "Literature corner · 根据台词和行动推断戏剧人物意图",
+                "附录 · 语法表 · SVOO 和 SVOC",
+            ],
+        );
+    }
+
+    #[test]
     fn shanghai_grade_eight_upper_lessons_use_the_five_four_volume_and_original_images() {
         check_shanghai_lesson_images(
             8,
+            7,
             "八年级上册",
             "dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393",
             &[
@@ -1301,6 +1322,7 @@ mod tests {
     fn shanghai_grade_eight_lower_lessons_use_the_five_four_volume_and_original_images() {
         check_shanghai_lesson_images(
             8,
+            7,
             "八年级下册",
             "a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975",
             &[
@@ -1316,6 +1338,7 @@ mod tests {
     fn shanghai_grade_nine_lessons_use_the_five_four_volume_and_original_images() {
         check_shanghai_lesson_images(
             9,
+            7,
             "九年级上册",
             "1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828",
             &[
@@ -1327,7 +1350,13 @@ mod tests {
         );
     }
 
-    fn check_shanghai_lesson_images(grade: u8, volume: &str, asset: &str, chapters: &[&str]) {
+    fn check_shanghai_lesson_images(
+        grade: u8,
+        page_offset: u16,
+        volume: &str,
+        asset: &str,
+        chapters: &[&str],
+    ) {
         let graph = Catalog::embedded().unwrap();
         let filter = Filter {
             subject: Some("英语".into()),
@@ -1350,7 +1379,7 @@ mod tests {
                     .unwrap()
                     .parse::<u16>()
                     .unwrap();
-                let image = format!("/{asset}/transcode/image/{}.jpg", printed + 7);
+                let image = format!("/{asset}/transcode/image/{}.jpg", printed + page_offset);
                 assert!(placement.reference.as_deref().unwrap().ends_with(&image));
                 let [basic, transfer] = placement.diagnostic_questions.as_slice() else {
                     panic!("expected two questions at {}", placement.location);
