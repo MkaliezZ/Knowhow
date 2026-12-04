@@ -297,6 +297,151 @@ struct Requirement {
     topics: Option<BTreeSet<String>>,
     evidence_sources: Option<BTreeSet<String>>,
     evidence_subjects: Option<BTreeSet<String>>,
+    observation: Option<String>,
+    #[serde(default)]
+    preparation_only: bool,
+}
+
+const CHINESE_STAGE_EDITION: &str = "义务教育语文课程标准（2025年修订）";
+const CHINESE_STAGE_SCAN: &str =
+    "https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf";
+
+fn check_chinese_stage_objectives(graph: &Catalog, requirements: &[Requirement]) -> Result<()> {
+    let stages = [
+        (
+            1,
+            "第一学段",
+            [1, 2],
+            [
+                ("识字与写字", &[(7, 7), (7, 7), (7, 7), (7, 7)][..]),
+                ("阅读与鉴赏", &[(7, 8), (8, 8), (8, 8), (8, 8), (8, 8)]),
+                ("表达与交流", &[(8, 8), (8, 8), (8, 8), (8, 8)]),
+                ("梳理与探究", &[(8, 8), (8, 9), (9, 9)]),
+            ],
+        ),
+        (
+            2,
+            "第二学段",
+            [3, 4],
+            [
+                ("识字与写字", &[(9, 9), (9, 9), (9, 9)]),
+                (
+                    "阅读与鉴赏",
+                    &[(9, 9), (9, 10), (10, 10), (10, 10), (10, 10), (10, 10)],
+                ),
+                (
+                    "表达与交流",
+                    &[(10, 10), (10, 10), (10, 10), (10, 10), (11, 11)],
+                ),
+                ("梳理与探究", &[(11, 11), (11, 11), (11, 11)]),
+            ],
+        ),
+    ];
+    let mut placements = BTreeMap::<_, Vec<_>>::new();
+    for topic in graph.topics.values() {
+        for edition in &topic.editions {
+            if edition.name == CHINESE_STAGE_EDITION {
+                let chapter = edition
+                    .chapter
+                    .as_deref()
+                    .context("小学语文课标入口缺编号")?;
+                placements
+                    .entry(chapter)
+                    .or_default()
+                    .push((topic, edition));
+            }
+        }
+    }
+    let mut numbered = BTreeMap::new();
+    for row in requirements.iter().filter(|row| row.stage.is_some()) {
+        ensure!(
+            numbered.insert(row.section.as_str(), row).is_none(),
+            "小学语文条款重复 {}",
+            row.section
+        );
+    }
+    for (stage, volume, grades, domains) in stages {
+        for (unit, pages) in domains {
+            for (index, &(first, last)) in pages.iter().enumerate() {
+                let section = format!("{volume} · {unit}第{}项", index + 1);
+                let row = numbered
+                    .remove(section.as_str())
+                    .with_context(|| format!("缺少小学语文条款 {section}"))?;
+                let reference = format!("{CHINESE_STAGE_SCAN}#page={}", first + 3);
+                ensure!(
+                    row.stage == Some(stage)
+                        && row.reference.as_deref() == Some(reference.as_str())
+                        && row
+                            .printed_pages
+                            .as_deref()
+                            .is_some_and(|pages| { pages.iter().copied().eq(first..=last) }),
+                    "小学语文条款 {section} 的学段或原件页码不符"
+                );
+                let evidence = if row.preparation_only {
+                    "准备练习"
+                } else {
+                    "在线诊断"
+                };
+                ensure!(
+                    row.observation
+                        .as_deref()
+                        .is_some_and(|text| !text.trim().is_empty()),
+                    "小学语文条款 {section} 除{evidence}外还需课堂观察记录"
+                );
+                let scoped = placements
+                    .remove(section.as_str())
+                    .with_context(|| format!("小学语文条款 {section} 缺少练习入口"))?;
+                let mut topics = BTreeSet::new();
+                let mut questions = BTreeSet::new();
+                for (topic, edition) in scoped {
+                    ensure!(
+                        topic.subject == "语文"
+                            && topic.band == "小学"
+                            && matches!(
+                                topic.source.as_str(),
+                                "zh-comp-2025" | "moe-chinese-2022" | "primary-chinese"
+                            )
+                            && (grades[0]..=grades[1]).contains(&topic.grade)
+                            && edition.grade_range == Some(grades)
+                            && edition.grade.is_none()
+                            && edition.band.as_deref() == Some("小学")
+                            && edition.volume == volume
+                            && edition.unit.as_deref() == Some(unit)
+                            && edition.reference.as_deref() == Some(reference.as_str())
+                            && topics.insert(&topic.id),
+                        "小学语文条款 {section} 的练习入口不符 {}",
+                        topic.id
+                    );
+                    let ids = &edition.diagnostic_questions;
+                    ensure!(
+                        ids.len() == 2
+                            && ids.iter().zip([false, true]).all(|(id, transfer)| {
+                                graph.questions.get(id).is_some_and(|question| {
+                                    question.topic == topic.id && question.transfer == transfer
+                                }) && questions.insert(id)
+                            }),
+                        "小学语文条款 {section} 的入口需配对基础题和迁移题 {}",
+                        topic.id
+                    );
+                }
+                ensure!(
+                    row.topics
+                        .as_ref()
+                        .is_some_and(|declared| declared.iter().eq(topics))
+                        && questions.len() == row.questions.len()
+                        && questions == row.questions.iter().collect(),
+                    "小学语文条款 {section} 的题证与练习入口不符"
+                );
+            }
+        }
+    }
+    ensure!(
+        numbered.is_empty() && placements.is_empty(),
+        "存在未对照的小学语文编号条款或入口 {:?} {:?}",
+        numbered.keys().collect::<Vec<_>>(),
+        placements.keys().collect::<Vec<_>>()
+    );
+    Ok(())
 }
 
 pub fn check(graph: &Catalog) -> Result<usize> {
@@ -496,6 +641,9 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
         ensure!(!requirements.is_empty(), "课标 {source} 没有已登记的要求");
         if source == "en-senior-2025" {
             check_senior_vocabulary_pages(graph, &requirements)?;
+        }
+        if source == "zh-comp-2025" {
+            check_chinese_stage_objectives(graph, &requirements)?;
         }
         let mut sections = BTreeSet::new();
         for requirement in &requirements {
@@ -813,6 +961,29 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn chinese_numbered_objectives_require_the_printed_pages_and_scoped_pairs() {
+        let graph = Catalog::embedded().unwrap();
+        let mut register: BTreeMap<String, Vec<Requirement>> =
+            serde_json::from_str(include_str!("../content/standards/chinese.json")).unwrap();
+        let rows = register.get_mut("zh-comp-2025").unwrap();
+        check_chinese_stage_objectives(&graph, rows).unwrap();
+        let index = rows.iter().position(|row| row.stage == Some(1)).unwrap();
+        let anchor = rows[index]
+            .reference
+            .replace(format!("{CHINESE_STAGE_SCAN}#page=11"));
+        assert!(
+            check_chinese_stage_objectives(&graph, rows)
+                .is_err_and(|error| error.to_string().contains("原件页码不符"))
+        );
+        rows[index].reference = anchor;
+        rows[index].questions.pop().unwrap();
+        assert!(
+            check_chinese_stage_objectives(&graph, rows)
+                .is_err_and(|error| error.to_string().contains("题证与练习入口不符"))
+        );
+    }
 
     #[test]
     fn senior_vocabulary_register_requires_the_questions_for_each_word_on_the_page() {
