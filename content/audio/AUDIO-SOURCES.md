@@ -1467,6 +1467,19 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g8-lower-sound-same-basic.wav` | We left the new paint by the door. |
 | `english-shanghai54-g8-lower-sound-same-transfer.wav` | Their coats are there, near the blue sign. |
 
+### 八年级下册语音附录
+
+6 段新录音以 Knowhow 独立编写的脚本通过 Piper 1.9.0 和 Cori medium 英式音色合成，为 22,050 Hz、16 位单声道 PCM WAV。核实语调的两遍使用同一段发音，调整最后有声段的音高并逐段核对升降。意群题在两个完整语块之间保留停顿。同音词题由上下文确定词义和拼写。Cori 音色源自 Cori Samuel 的 LibriVox 录音，属于 Bakhturina、Lavrukhin、Ginsburg 和 Zhang 的 NVIDIA Hi-Fi TTS 数据集。 [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/cf910fb/en/en_GB/cori/medium/MODEL_CARD) · [数据集与署名](https://www.openslr.org/109/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+| 文件 | 配音文本 |
+| --- | --- |
+| `english-shanghai54-g8-lower-appendix-sound-s-check-basic.wav` | You're ready. ／ You're ready? |
+| `english-shanghai54-g8-lower-appendix-sound-s-check-transfer.wav` | The key is here? ／ The key is here. |
+| `english-shanghai54-g8-lower-appendix-sound-s-pause-basic.wav` | After the noon rehearsal ／ leave the folder with Nina. |
+| `english-shanghai54-g8-lower-appendix-sound-s-pause-transfer.wav` | If the side gate is closed ／ use the main path. |
+| `english-shanghai54-g8-lower-appendix-sound-s-homophones-basic.wav` | I need to buy some flour to make bread. |
+| `english-shanghai54-g8-lower-appendix-sound-s-homophones-transfer.wav` | Make a round hole in the board for the rope. |
+
 ## 沪教版五四学制英语九年级上册诊断音频
 
 以下 16 段录音采用 Knowhow 独立编写的脚本，使用 Piper 1.9.0 与 LJSpeech medium 音色离线合成，输出为单声道、22,050 Hz、16 位 PCM WAV。重音、弱读、同化和失去爆破的听辨题沿用已核验录音。 [音色来源](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)

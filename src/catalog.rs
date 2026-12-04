@@ -1576,20 +1576,48 @@ mod tests {
 
     #[test]
     fn shanghai_grade_eight_upper_appendices_match_pages_and_recordings() {
+        check_shanghai_grade_eight_appendices(
+            "八年级上册",
+            "dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393",
+            &[
+                ("附录注释", 109, &[3, 4, 3, 3, 3, 1]),
+                ("附录语音", 115, &[5, 5, 3]),
+                ("附录词汇整理", 118, &[3, 1, 1, 3, 2]),
+                ("附录学习笔记", 123, &[4, 3]),
+                ("附录语法", 125, &[2, 3, 2, 2, 4, 2, 3, 2, 1]),
+            ],
+            20,
+        );
+    }
+
+    #[test]
+    fn shanghai_grade_eight_lower_appendices_match_pages_and_recordings() {
+        check_shanghai_grade_eight_appendices(
+            "八年级下册",
+            "a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975",
+            &[
+                ("附录注释", 109, &[6, 7, 4, 5, 1]),
+                ("附录语音", 114, &[5, 2]),
+                ("附录词汇整理", 116, &[1, 4, 4, 2]),
+                ("附录学习笔记", 120, &[7, 2]),
+                ("附录语法", 122, &[5, 3, 4, 2, 4, 2, 2]),
+            ],
+            6,
+        );
+    }
+
+    fn check_shanghai_grade_eight_appendices(
+        volume: &str,
+        asset: &str,
+        groups: &[(&str, u16, &[usize])],
+        expected_recordings: usize,
+    ) {
         let graph = Catalog::embedded().unwrap();
-        let groups: [(&str, u16, &[usize]); 5] = [
-            ("附录注释", 109, &[3, 4, 3, 3, 3, 1]),
-            ("附录语音", 115, &[5, 5, 3]),
-            ("附录词汇整理", 118, &[3, 1, 1, 3, 2]),
-            ("附录学习笔记", 123, &[4, 3]),
-            ("附录语法", 125, &[2, 3, 2, 2, 4, 2, 3, 2, 1]),
-        ];
         let mut counts = BTreeMap::new();
         let mut recordings = BTreeSet::new();
-        let asset = "dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393";
         for topic in graph.topics.values() {
             for scope in &topic.editions {
-                if scope.name != "沪教版初中英语（五四学制·新教材）" || scope.volume != "八年级上册"
+                if scope.name != "沪教版初中英语（五四学制·新教材）" || scope.volume != volume
                 {
                     continue;
                 }
@@ -1629,7 +1657,7 @@ mod tests {
             }
         }
         assert_eq!(counts.len(), groups.len());
-        for (unit, first, pages) in groups {
+        for &(unit, first, pages) in groups {
             assert!(
                 counts[unit]
                     .iter()
@@ -1638,7 +1666,7 @@ mod tests {
                 "{unit}"
             );
         }
-        assert_eq!(recordings.len(), 20);
+        assert_eq!(recordings.len(), expected_recordings);
     }
 
     #[test]

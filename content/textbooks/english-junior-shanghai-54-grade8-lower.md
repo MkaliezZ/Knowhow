@@ -2,7 +2,7 @@
 
 上海教育出版社出版，束定芳主编，葛现茹分册主编。国家平台书目注明按 2022 年版课标修订，2026 年 3 月 2 日上架。诊断题登记在义务教育英语 2025 年修订课标下。教材图号为印刷页码加 7。题干、场景和配音脚本均为 Knowhow 独立编写。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a5e66ba2-d435-9e52-1dc4-0034467293d2&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/a5e66ba2-d435-9e52-1dc4-0034467293d2.json) · [版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/3.jpg) · [目录首页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/5.jpg)
 
-筛选「英语」「初中」「八年级」「沪教版初中英语（五四学制·新教材）」「八年级下册」再选具体栏目。六个单元的主要栏目、文化角、文学角和已登记的附录共有 563 个练习入口，关联 86 个知识点、612 道唯一诊断题和 18 段录音。每个入口均有基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语八年级下册诊断音频)
+筛选「英语」「初中」「八年级」「沪教版初中英语（五四学制·新教材）」「八年级下册」再选具体栏目。六个单元的主要栏目、文化角、文学角和已登记的附录共有 635 个练习入口，关联 108 个知识点、756 道唯一诊断题和 24 段录音。每个入口均有基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语八年级下册诊断音频)
 
 ## Unit 1 Art and artists
 
@@ -126,6 +126,109 @@
 | A poem to savour · 用对照和重复支持解释 | 从短英语诗歌的重复和用词说明一种有据的理解 | [第 108 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/115.jpg) |
 
 ## 附录
+
+### 第 109–128 页学习附录
+
+按「附录注释」「附录语音」「附录词汇整理」「附录学习笔记」或「附录语法」选练。新增 23 条注释练习、7 组语音、11 组词汇整理、9 组交际和 22 组语法。语音训练保留第 114 页原有的选择问句与列举录音，第 115 页新增同音词的上下文听写。学生的朗读、现场发言和交际可结合课堂记录取证。
+
+#### 注释
+
+| 练习入口 | 关联知识点 | 印刷原页 |
+| --- | --- | --- |
+| U1 从 someone's thing 理解个人兴趣 | 把英语固定搭配和习语作为一个完整词条理解 | [第 109 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/116.jpg) |
+| U1 用 wonder 区分想知道与已经得知 | 把英语特殊问句嵌入宾语从句并保持陈述语序 | [第 109 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/116.jpg) |
+| U1 用 as 和进行时辨认背景与插入动作 | 用 while 把同一场景里同时进行的两件事连成一句 | [第 109 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/116.jpg) |
+| U2 用 I see your point 接住前一轮的理由 | 用上下文辨认英语口语中委婉的婉拒、建议和请求 | [第 109 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/116.jpg) |
+| U2 用 imagine 加 -ing 推演替代情形 | 读懂非谓语 -ing 与 -ed 形式说明的动作和状态 | [第 109 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/116.jpg) |
+| U2 从 stop … from … 找出受到阻止的变化 | 用 stop … from doing 指出受到阻止的动作 | [第 109 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/116.jpg) · [第 110 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/117.jpg) |
+| U2 区分突发观察与有证据的解释 | 用英语区分自然发现中的直接观察与待证实解释 | [第 110 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/117.jpg) |
+| U2 用宾语搭配辨认 course 的进程义 | 用句中位置和搭配核对同形词的词性与义项 | [第 110 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/117.jpg) |
+| U2 用形式宾语 it 找出真正能够做的事 | 辨认形式宾语 it 后真正受评价的动作 | [第 110 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/117.jpg) |
+| U3 用 be up to 还原谁有选择权 | 把英语固定搭配和习语作为一个完整词条理解 | [第 110 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/117.jpg) |
+| U3 看懂疑问词加不定式补充决策内容 | 用疑问词加不定式指出尚未决定的事项 | [第 110 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/117.jpg) |
+| U3 从 so that 说明交易步骤的目的 | 用 so that、so 或 such…that 区分目的与观察结果 | [第 110 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/117.jpg) |
+| U3 用 no such thing as 判断否认的范围 | 把英语固定搭配和习语作为一个完整词条理解 | [第 110 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/117.jpg) · [第 111 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/118.jpg) |
+| U4 从 you know me 推断所指的习惯 | 用上下文辨认英语口语中委婉的婉拒、建议和请求 | [第 111 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/118.jpg) |
+| U4 分清外层问句与内层 what 从句 | 把英语特殊问句嵌入宾语从句并保持陈述语序 | [第 111 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/118.jpg) |
+| U4 用搭配辨认 blind 的引申义和后果 | 用 so 或 such 接程度结果和 that 从句 | [第 111 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/118.jpg) |
+| U5 分开指出成因与后果的英语表达 | 按原因和结果所在位置选择连接手段 | [第 111 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/118.jpg) |
+| U5 没有资料时保留从句里的待确认信息 | 用 that 与 if 或 whether 说明陈述内容或待确认问题 | [第 112 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/119.jpg) |
+| U5 把句首 -ing 原因和行动者对齐 | 读懂非谓语 -ing 与 -ed 形式说明的动作和状态 | [第 112 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/119.jpg) |
+| U6 用对照动作理解比喻中的支持 | 用两个以上叙事线索核对隐含意思 | [第 112 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/119.jpg) |
+| U6 把明喻的事物与共有特征分开 | 从情节线索确定明喻双方的共同点 | [第 112 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/119.jpg) |
+| U6 从假设情形找出说话人看重的后果 | 用第二条件句设想与现实有距离的结果 | [第 112 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/119.jpg) · [第 113 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/120.jpg) |
+| U6 把假设和人物说出的真实决定分开 | 用两个以上叙事线索核对隐含意思 | [第 113 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/120.jpg) |
+
+#### 语音
+
+| 练习入口 | 关联知识点 | 印刷原页 |
+| --- | --- | --- |
+| 听辨同词句的降调陈述和升调核实 | 结合语调与前文区分英语口头核实和确认 | [第 114 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/121.jpg) |
+| 按问句目的使用语调标记 | 用升降符号模仿英语短问句和陈述句的读法 | [第 114 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/121.jpg) |
+| 用列举语调提示还有下一项或已经说完 | 听辨英语列举和选择问句的接续与结束 | [第 114 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/121.jpg) |
+| 为感叹与紧急祈使标出强调后的收束 | 用升降符号模仿英语短问句和陈述句的读法 | [第 114 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/121.jpg) |
+| 用停顿保留附加信息与条件的归属 | 按意群读英语口头安排并把条件和行动配对 | [第 114 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/121.jpg) |
+| 从内容词与轻读成分标出句子节奏 | 按范读突出实词并连贯读轻读的连接部分 | [第 115 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/122.jpg) |
+| 借同音词的上下文选对拼写 | 根据英语句意与词的位置写对同音词 | [第 115 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/122.jpg) |
+
+#### 词汇整理
+
+| 练习入口 | 关联知识点 | 印刷原页 |
+| --- | --- | --- |
+| U1 按作品和呈现方式扩展艺术词汇网 | 用有类别和层次的图表整理学过的英语表达 | [第 116 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/123.jpg) |
+| U2 用 -ment 识别动作、过程或结果名词 | 把词尾线索和句子功能合用来推测词义 | [第 117 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/124.jpg) |
+| U2 把 -th 名词配回度量或性质 | 把词尾线索和句子功能合用来推测词义 | [第 117 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/124.jpg) |
+| U2 用 -ness 把描述改成可谈论的性质 | 把词尾线索和句子功能合用来推测词义 | [第 117 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/124.jpg) |
+| U2 用 -ism 和上下文辨认观念或艺术流派 | 把词尾线索和句子功能合用来推测词义 | [第 117 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/124.jpg) |
+| U3 用 spend、save、earn、donate 写对钱款动作 | 按付款、价格、花费和留存用英语选词 | [第 118 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/125.jpg) |
+| U3 区分 borrow from 与 lend to 的两方 | 用 borrow 和 lend 从两方描述同一借用 | [第 118 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/125.jpg) |
+| U4 用 -able 核对事物可以怎样处理 | 把词尾线索和句子功能合用来推测词义 | [第 118 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/125.jpg) |
+| U4 用 -ic 了解特征或所属领域 | 把词尾线索和句子功能合用来推测词义 | [第 118 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/125.jpg) |
+| U5 按文本场合核对截短词和完整形式 | 根据语法和资料栏位还原英文简写 | [第 119 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/126.jpg) |
+| U6 用冠词和谓语位置识别动词转名词 | 按组成与句法位置区别合成词和词类转换 | [第 119 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/126.jpg) |
+
+#### 学习笔记
+
+| 练习入口 | 关联知识点 | 印刷原页 |
+| --- | --- | --- |
+| U1 用同一形式比较两项活动并表达个人偏好 | 用平行结构表达英语个人偏好 | [第 120 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/127.jpg) |
+| U1 用 like … better than 和 preference for 比较对象 | 用平行结构表达英语个人偏好 | [第 120 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/127.jpg) |
+| U2 区分个人判断、理由与已经核对的事实 | 区分学科偏好陈述、支持理由与课堂例子 | [第 120 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/127.jpg) |
+| U2 说明同意的部分或提出有根据的保留 | 用英语确认团队分工及其生效条件 | [第 120 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/127.jpg) |
+| U3 用总结语句收拢已讨论的证据 | 用结构提纲核对英语科普短文的问题、例子和结论 | [第 120 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/127.jpg) |
+| U4 复述日期或条件并请对方核实 | 用英语复述自己听懂的意思再请对方确认 | [第 120 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/127.jpg) |
+| U5 让警告说明即时动作和具体位置 | 在英语安全提示页上把条件与可执行动作配对 | [第 120 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/127.jpg) |
+| U6 先承认感受再问需要哪种帮助 | 听出同伴的具体顾虑并用英语提供可选择的帮助 | [第 121 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/128.jpg) |
+| U6 用征求同意的问句提出陪伴或共同解决 | 听出同伴的具体顾虑并用英语提供可选择的帮助 | [第 121 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/128.jpg) |
+
+#### 语法
+
+| 练习入口 | 关联知识点 | 印刷原页 |
+| --- | --- | --- |
+| U1 用 such a 或 such an 搭配单数可数名词 | 用 so 或 such 接程度结果和 that 从句 | [第 122 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/129.jpg) |
+| U1 用 such 修饰复数或不可数名词短语 | 用 so 或 such 接程度结果和 that 从句 | [第 122 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/129.jpg) |
+| U1 用 so 修饰形容词或副词再接实际结果 | 用 so 或 such 接程度结果和 that 从句 | [第 122 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/129.jpg) |
+| U1 按可数性选 so many、so few、so much、so little | 用 so 或 such 接程度结果和 that 从句 | [第 122 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/129.jpg) |
+| U1 从口语省略恢复程度和结果的关系 | 用 so 或 such 接程度结果和 that 从句 | [第 122 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/129.jpg) |
+| U2 按名词数和可数性组织 what 感叹句 | 按名词短语或程度表达选择 what 和 how 感叹句 | [第 123 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/130.jpg) |
+| U2 用 how 感叹特征或动作方式 | 按名词短语或程度表达选择 what 和 how 感叹句 | [第 123 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/130.jpg) |
+| U2 按口语或正式书面场合调整感叹 | 用 what 或 how 感叹事物与特征 | [第 123 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/130.jpg) |
+| U3 用 can 或 could 表出行动希望实现的目的 | 用 so that、so 或 such…that 区分目的与观察结果 | [第 124 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/131.jpg) |
+| U3 用 in order that 或 so that 选择语体并保留目的 | 用 so that、so 或 such…that 区分目的与观察结果 | [第 124 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/131.jpg) |
+| U3 区分做事的目的与已经出现的结果 | 用 so that、so 或 such…that 区分目的与观察结果 | [第 124 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/131.jpg) |
+| U4 定位 that 从句说明哪条陈述 | 用 that 与 if 或 whether 说明陈述内容或待确认问题 | [第 124 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/131.jpg) · [第 125 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/132.jpg) |
+| U4 在 sure 和 glad 后辨认确定或情感的内容 | 转述英文陈述时保留说话人和时间参照 | [第 125 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/132.jpg) |
+| U4 主句用现在时仍按内容的实际时间选从句时态 | 转述英文陈述时保留说话人和时间参照 | [第 125 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/132.jpg) |
+| U4 用过去表达与此前观察同时发生的事 | 转述英文陈述时保留说话人和时间参照 | [第 126 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/133.jpg) |
+| U4 转述过去发现时保留一般事实的现在时 | 转述英文陈述时保留说话人和时间参照 | [第 126 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/133.jpg) |
+| U5 用 whether 或 if 转述是非问句并去掉倒装 | 用 that 与 if 或 whether 说明陈述内容或待确认问题 | [第 126 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/133.jpg) |
+| U5 把 or not 放在有效位置 | 用 that 与 if 或 whether 说明陈述内容或待确认问题 | [第 126 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/133.jpg) |
+| U5 按发问对象调整人称和所指 | 用 that 与 if 或 whether 说明陈述内容或待确认问题 | [第 127 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/134.jpg) |
+| U6 用 wh 词保留未知信息并改为陈述语序 | 把英语特殊问句嵌入宾语从句并保持陈述语序 | [第 127 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/134.jpg) |
+| U6 区分 who 作主语和作表语时的语序 | 把英语特殊问句嵌入宾语从句并保持陈述语序 | [第 128 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/135.jpg) |
+| U6 用 whose、which 或 why 和正确人称转述问题 | 把英语特殊问句嵌入宾语从句并保持陈述语序 | [第 128 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/135.jpg) |
+
+### 已有附录入口
 
 | 教材栏目 | 在线任务 | 印刷页 |
 | --- | --- | --- |
