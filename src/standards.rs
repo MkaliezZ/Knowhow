@@ -1174,8 +1174,13 @@ pub const CHINESE_JUNIOR_PEP_GRADE8_LOWER: &str =
     include_str!("../content/textbooks/chinese-junior-pep-grade8-lower.json");
 pub const CHINESE_JUNIOR_PEP_GRADE9_UPPER: &str =
     include_str!("../content/textbooks/chinese-junior-pep-grade9-upper.json");
+pub const CHINESE_JUNIOR_PEP_GRADE9_LOWER_2018: &str =
+    include_str!("../content/textbooks/chinese-junior-pep-grade9-lower-2018.json");
+
+const CHINESE_COMPULSORY_REVISED_EDITION: &str = "统编语文（义教修订教材）";
 
 struct ChineseCompulsoryPepVolume {
+    edition: &'static str,
     title: &'static str,
     resource: &'static str,
     revision: &'static str,
@@ -1191,6 +1196,7 @@ struct ChineseCompulsoryPepVolume {
 }
 
 const CHINESE_PRIMARY_GRADE1_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "一年级上册",
     resource: "1c73b348-e8b6-47d6-84b0-6dbacbe28268",
     revision: "1787022982266",
@@ -1213,6 +1219,7 @@ const CHINESE_PRIMARY_GRADE1_UPPER: ChineseCompulsoryPepVolume = ChineseCompulso
 };
 
 const CHINESE_PRIMARY_GRADE1_LOWER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "一年级下册",
     resource: "b87e153f-a64c-451a-aa6c-6ed9ac7d6821",
     revision: "1772437264666",
@@ -1234,6 +1241,7 @@ const CHINESE_PRIMARY_GRADE1_LOWER: ChineseCompulsoryPepVolume = ChineseCompulso
 };
 
 const CHINESE_PRIMARY_GRADE2_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "二年级上册",
     resource: "2ce8f153-7bff-4c97-b6db-9aac414fea19",
     revision: "1787022982823",
@@ -1255,6 +1263,7 @@ const CHINESE_PRIMARY_GRADE2_UPPER: ChineseCompulsoryPepVolume = ChineseCompulso
 };
 
 const CHINESE_PRIMARY_GRADE2_LOWER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "二年级下册",
     resource: "0f93b83e-b3c2-4a5d-8acd-ea460ab962d4",
     revision: "1772437265301",
@@ -1276,6 +1285,7 @@ const CHINESE_PRIMARY_GRADE2_LOWER: ChineseCompulsoryPepVolume = ChineseCompulso
 };
 
 const CHINESE_PRIMARY_GRADE3_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "三年级上册",
     resource: "837f368e-fd4e-404a-ae3f-342d75bc0227",
     revision: "1787022983413",
@@ -1310,6 +1320,7 @@ const CHINESE_PRIMARY_GRADE3_UPPER: ChineseCompulsoryPepVolume = ChineseCompulso
 };
 
 const CHINESE_PRIMARY_GRADE3_LOWER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "三年级下册",
     resource: "8e107655-5128-451f-84e5-d158725c537b",
     revision: "1772437266029",
@@ -1344,6 +1355,7 @@ const CHINESE_PRIMARY_GRADE3_LOWER: ChineseCompulsoryPepVolume = ChineseCompulso
 };
 
 const CHINESE_PRIMARY_GRADE4_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "四年级上册",
     resource: "5cd7e623-5c38-4602-871a-3fba8a551db2",
     revision: "1787022983961",
@@ -1378,6 +1390,7 @@ const CHINESE_PRIMARY_GRADE4_UPPER: ChineseCompulsoryPepVolume = ChineseCompulso
 };
 
 const CHINESE_PRIMARY_GRADE5_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "五年级上册",
     resource: "aabf2e4a-3ceb-4e86-8804-22c10223cc57",
     revision: "1787022984543",
@@ -1412,6 +1425,7 @@ const CHINESE_PRIMARY_GRADE5_UPPER: ChineseCompulsoryPepVolume = ChineseCompulso
 };
 
 const CHINESE_PRIMARY_GRADE6_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "六年级上册",
     resource: "2e3dc199-9c42-486b-bbee-7731bd0ee227",
     revision: "1787022985331",
@@ -1442,6 +1456,7 @@ const CHINESE_PRIMARY_GRADE6_UPPER: ChineseCompulsoryPepVolume = ChineseCompulso
 };
 
 const CHINESE_JUNIOR_GRADE7_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "七年级上册",
     resource: "8b9c7052-add4-4744-ab04-69d6c180d5d9",
     revision: "1787023080332",
@@ -1460,6 +1475,7 @@ const CHINESE_JUNIOR_GRADE7_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsor
 };
 
 const CHINESE_JUNIOR_GRADE7_LOWER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "七年级下册",
     resource: "6b3ec445-9f7b-430c-a246-fc1903ca38b2",
     revision: "1772437479926",
@@ -1478,6 +1494,7 @@ const CHINESE_JUNIOR_GRADE7_LOWER: ChineseCompulsoryPepVolume = ChineseCompulsor
 };
 
 const CHINESE_JUNIOR_GRADE8_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "八年级上册",
     resource: "4f64356a-8df7-4579-9400-e32c9a7f6718",
     revision: "1787023081439",
@@ -1496,6 +1513,7 @@ const CHINESE_JUNIOR_GRADE8_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsor
 };
 
 const CHINESE_JUNIOR_GRADE8_LOWER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "八年级下册",
     resource: "8f907d12-14b5-44ba-b042-0ffbc46e085b",
     revision: "1772437481149",
@@ -1514,6 +1532,7 @@ const CHINESE_JUNIOR_GRADE8_LOWER: ChineseCompulsoryPepVolume = ChineseCompulsor
 };
 
 const CHINESE_JUNIOR_GRADE9_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_COMPULSORY_REVISED_EDITION,
     title: "九年级上册",
     resource: "a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11",
     revision: "1787023080892",
@@ -1531,7 +1550,26 @@ const CHINESE_JUNIOR_GRADE9_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsor
     ],
 };
 
-pub fn chinese_junior_pep_textbooks(graph: &Catalog) -> Result<[usize; 5]> {
+const CHINESE_JUNIOR_GRADE9_LOWER_2018: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: "统编语文（2018年审定教材）",
+    title: "九年级下册",
+    resource: "a45516ee-78ed-46f0-b88b-671174f2a2fe",
+    revision: "1772437480457",
+    image_offset: 7,
+    grade: 9,
+    topic_grades: [7, 9],
+    practice_tables: &[],
+    units: &[
+        ("第一单元", (1, 16), 12, "课文", 4),
+        ("第二单元", (17, 46), 10, "课文", 4),
+        ("第三单元", (47, 70), 16, "课文", 4),
+        ("第四单元", (71, 95), 9, "课文", 4),
+        ("第五单元", (96, 122), 8, "课文", 3),
+        ("第六单元", (123, 148), 19, "课文", 5),
+    ],
+};
+
+pub fn chinese_junior_pep_textbooks(graph: &Catalog) -> Result<[usize; 6]> {
     Ok([
         check_chinese_compulsory_pep_textbook(
             graph,
@@ -1557,6 +1595,11 @@ pub fn chinese_junior_pep_textbooks(graph: &Catalog) -> Result<[usize; 5]> {
             graph,
             CHINESE_JUNIOR_PEP_GRADE9_UPPER,
             &CHINESE_JUNIOR_GRADE9_UPPER,
+        )?,
+        check_chinese_compulsory_pep_textbook(
+            graph,
+            CHINESE_JUNIOR_PEP_GRADE9_LOWER_2018,
+            &CHINESE_JUNIOR_GRADE9_LOWER_2018,
         )?,
     ])
 }
@@ -1627,7 +1670,7 @@ fn check_chinese_compulsory_pep_textbook(
         volume.resource
     );
     ensure!(
-        book.edition == "统编语文（义教修订教材）"
+        book.edition == volume.edition
             && book.volume == volume.title
             && book.reader == reader
             && book.source == "zh-comp-2025",
@@ -1718,6 +1761,8 @@ fn check_chinese_compulsory_pep_textbook(
                                 | "阅读综合实践"
                                 | "写作"
                                 | "整本书阅读"
+                                | "名著导读"
+                                | "综合性学习"
                                 | "活动探究"
                         ),
                 "义教语文教材 {label} 缺分类、学习目标或观察记录"
@@ -2849,7 +2894,18 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         assert_eq!(
             chinese_junior_pep_textbooks(&graph).unwrap(),
-            [108, 103, 100, 76, 75]
+            [108, 103, 100, 76, 75, 74]
+        );
+        let mut legacy: serde_json::Value =
+            serde_json::from_str(CHINESE_JUNIOR_PEP_GRADE9_LOWER_2018).unwrap();
+        legacy["edition"] = CHINESE_COMPULSORY_REVISED_EDITION.into();
+        assert!(
+            check_chinese_compulsory_pep_textbook(
+                &graph,
+                &legacy.to_string(),
+                &CHINESE_JUNIOR_GRADE9_LOWER_2018
+            )
+            .is_err_and(|error| error.to_string().contains("教材版本"))
         );
         let mut book: serde_json::Value =
             serde_json::from_str(CHINESE_JUNIOR_PEP_GRADE7_UPPER).unwrap();

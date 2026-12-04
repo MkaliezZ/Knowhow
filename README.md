@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 9,483 个知识点和 63,206 道诊断题。15,807 条关系中有 3,427 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 9,498 个知识点和 63,330 道诊断题。15,822 条关系中有 3,439 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教语文 2025 年修订课标按六三学制逐条核对了一至九年级的 73 条编号学段要求及 4 段文化内容实施说明。每条配基础题、迁移题和课堂观察方法。识字积累、书法临摹、整本书阅读等表现由课堂和学习档案记录。[语文学段实作](content/practice/chinese-stages.md#一至九年级课标逐条对照)
 
@@ -41,6 +41,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 统编初中语文八年级下册（2024 年审定）核对印刷第 1–157 页。76 个入口覆盖 24 篇编号课文、科普阅读、演讲、游记、两部整本书阅读和 8 首课外古诗词，关联第四学段 38 项课标要求、37 个知识点和 152 道独立编写的诊断题。七、八年级四册合计 387 个入口、90 个去重知识点和 774 道诊断题。[八年级下册逐项对照](content/textbooks/chinese-junior-pep-grade8-lower.md)
 
 统编初中语文九年级上册（2024 年审定）核对印刷第 1–160 页。75 个入口覆盖 27 篇编号课文、诗歌朗诵与创作、议论文写作、小说阅读、两部整本书阅读及 8 首课外古诗词，关联第四学段 33 项课标要求、37 个知识点和 150 道独立编写的诊断题。初中已核对五册，共 462 个入口、110 个去重知识点和 924 道诊断题。[九年级上册逐项对照](content/textbooks/chinese-junior-pep-grade9-upper.md)
+
+统编初中语文九年级下册目前可按国家平台在架的 2018 年审定教材选练。已核对印刷第 1–148 页，24 篇编号课文及戏剧、写作、班史和名著导读等共 74 个入口，关联 2025 年修订课标第四学段 30 项要求。148 道题中，124 道为独立新编，24 道与修订九上共用题号。初中六册合计 536 个入口、127 个去重知识点和 1,048 道去重诊断题，其中九下修订本的逐页对照待正式书影。[九年级下册在架版对照](content/textbooks/chinese-junior-pep-grade9-lower-2018.md)
 
 普通高中语文 2025 年修订课标的 18 个学习任务群共 62 条编号学习目标与内容，均可按项选练，关联 63 个知识点与 126 道去重题。其中 41 项另用实读、调查、讨论、习作等成果取证。12 段学业质量描述和 10 条课程学习要求也已逐项登记。[高中语文对照与活动](content/practice/chinese-senior-standards.md)
 
@@ -153,6 +155,8 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 三年级上、下册、四年级上册和五年级上册的接口另返回 `recognition_practice`、`writing_practice` 和 `word_practice`。六年级上册的两张附表使用 `writing_practice` 和 `word_practice`。逐字逐词选练用该项的 `section` 填入 `scope.unit`，沿用对应的册次、教材版本与年级筛选。两题预算依次给出基础题和迁移题，写字迁移题的 `next.type` 为 `text`。教材接口的 `writing_observation` 提供手写观察方法。
 
 统编初中语文七、八年级上、下册及九年级上册通过 `GET /api/practice/chinese-junior-pep-{册别}` 提供原页、第四学段课标关联和课堂观察项。册别为 `grade7-upper`、`grade7-lower`、`grade8-upper`、`grade8-lower` 或 `grade9-upper`。按入口诊断使用对应年级、学段初中，以及返回的 `edition`、`volume` 和 `lessons[].section`。
+
+在架 2018 年审定九年级下册使用 `GET /api/practice/chinese-junior-pep-grade9-lower-2018`。选练时使用该接口返回的教材版本和册次。课标字段对应 2025 年修订课标。
 
 统编高中语文五册通过 `GET /api/practice/chinese-senior-pep-{册别}` 提供教材入口、原页、课标学习内容和课堂观察项。册别依次为 `required-upper`、`required-lower`、`selective-upper`、`selective-middle` 和 `selective-lower`。把返回的 `edition`、`volume` 和 `lessons[].section` 分别填入诊断 `scope` 的 `edition`、`volume` 和 `unit`，即可按入口发起两题诊断。
 
