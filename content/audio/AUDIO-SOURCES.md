@@ -2096,3 +2096,21 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | [english-pep5-lower-appendix-song-proposals-and-agreement-transfer.wav](english-pep5-lower-appendix-song-proposals-and-agreement-transfer.wav) | Shall we take the boat in the morning? / No, let's not take the boat. What about meeting at the park gate at two? / Good idea. Let's all meet there at two. |
 | [english-pep5-lower-appendix-story-phrasing-basic.wav](english-pep5-lower-appendix-story-phrasing-basic.wav) | After breakfast, / Ivor waited by the bus stop with a letter for Sal. |
 | [english-pep5-lower-appendix-story-speaker-cues-basic.wav](english-pep5-lower-appendix-story-speaker-cues-basic.wav) | Lila called for Ben. / I'm here! / Ben was behind the tall display board. |
+
+## 人教版 PEP 五年级上册附录诊断录音
+
+下列听辨台词由 Knowhow 独立编写，以 Piper 1.8.0 和本页所列公有领域 LJSpeech 声线离线合成。文件为单声道、22,050 Hz、16 位 PCM WAV。歌曲题的配套录音是新的生活对话或叙述，用于迁移练习。 [五年级上册教材定位](../textbooks/english-primary-pep-grade5-upper.md) · [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 录音文件 | 台词 |
+| --- | --- |
+| [english-pep5-upper-appendix-festival-role-transfer.wav](english-pep5-upper-appendix-festival-role-transfer.wav) | I can design the programme for the show. I can't set up the lights. |
+| [english-pep5-upper-appendix-ask-what-is-wrong-transfer.wav](english-pep5-upper-appendix-ask-what-is-wrong-transfer.wav) | I feel sad about our story. I can't find the last page. |
+| [english-pep5-upper-appendix-subjects-on-a-weekday-transfer.wav](english-pep5-upper-appendix-subjects-on-a-weekday-transfer.wav) | On Tuesday we have English in the morning. The reading club is now in the afternoon. |
+| [english-pep5-upper-appendix-order-food-politely-transfer.wav](english-pep5-upper-appendix-order-food-politely-transfer.wav) | I'd like beef and rice. Oh, can I have tofu instead of beef, please? Please keep the rice. |
+| [english-pep5-upper-appendix-forecast-by-time-transfer.wav](english-pep5-upper-appendix-forecast-by-time-transfer.wav) | It's dry now. There will be heavy rain after lunch. We visit the museum at ten and paint in the park at two. |
+| [english-pep5-upper-appendix-song-friends-and-actions-transfer.wav](english-pep5-upper-appendix-song-friends-and-actions-transfer.wav) | Lou plays a small drum at the club. Yan helps new pupils find their classrooms. |
+| [english-pep5-upper-appendix-song-change-in-feelings-transfer.wav](english-pep5-upper-appendix-song-change-in-feelings-transfer.wav) | Nia was worried when the paper plane fell apart. She fixed its wing with tape. Then it flew across the hall, and she smiled. |
+| [english-pep5-upper-appendix-song-learn-and-play-transfer.wav](english-pep5-upper-appendix-song-learn-and-play-transfer.wav) | On Wednesday morning we write our survey in class. After school, we practise running with our friends. |
+| [english-pep5-upper-appendix-song-habit-record-and-advice-transfer.wav](english-pep5-upper-appendix-song-habit-record-and-advice-transfer.wav) | Over three evenings, Lou went to bed at her planned time every night. Yan forgot all three times. If you often forget, set one reminder for bedtime. |
+| [english-pep5-upper-appendix-song-food-and-drinks-transfer.wav](english-pep5-upper-appendix-song-food-and-drinks-transfer.wav) | Please put the sandwiches on the snack tray. For drinks, we only need warm water this time. |
+| [english-pep5-upper-appendix-song-landscape-and-location-transfer.wav](english-pep5-upper-appendix-song-landscape-and-location-transfer.wav) | There is a small pool by the wooden bridge. Below the hilltop, there is a place to stop and look at the valley. |
