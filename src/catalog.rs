@@ -1407,6 +1407,116 @@ mod tests {
     }
 
     #[test]
+    fn pep_grade_six_upper_songs_and_expressions_cover_the_printed_items() {
+        #[derive(Deserialize)]
+        struct Expression {
+            unit: u8,
+            page: u8,
+            rows: Vec<u8>,
+            chapter: String,
+        }
+
+        #[derive(Deserialize)]
+        struct Song {
+            unit: u8,
+            pages: Vec<u8>,
+            chapter: String,
+        }
+
+        #[derive(Deserialize)]
+        struct Index {
+            pages: BTreeMap<u8, String>,
+            expressions: Vec<Expression>,
+            songs: Vec<Song>,
+        }
+
+        let index: Index = serde_json::from_str(include_str!(
+            "../content/textbooks/english-primary-pep-grade6-upper-expressions-and-songs.json"
+        ))
+        .unwrap();
+        assert_eq!(index.pages.len(), 6);
+        let image_base = "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image";
+        for page in [78, 79, 80, 89, 90, 91] {
+            assert_eq!(index.pages[&page], format!("{image_base}/{}.jpg", page + 5));
+        }
+
+        let graph = Catalog::embedded().unwrap();
+        let mut scopes = BTreeMap::new();
+        for topic in graph.topics.values() {
+            for scope in &topic.editions {
+                if scope.name != "人教版 PEP（三年级起点·新教材）"
+                    || scope.volume != "六年级上册"
+                    || !matches!(scope.unit.as_deref(), Some("附录常用表达" | "附录歌曲"))
+                {
+                    continue;
+                }
+                assert_eq!(scope.grade, Some(6));
+                assert_eq!(scope.band.as_deref(), Some("小学"));
+                assert_eq!(topic.source, "en-comp-2025");
+                let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
+                    panic!("expected two questions for {}", scope.location);
+                };
+                assert_eq!(graph.questions[basic].topic, topic.id);
+                assert_eq!(graph.questions[transfer].topic, topic.id);
+                assert!(!graph.questions[basic].transfer);
+                assert!(graph.questions[transfer].transfer);
+                if scope.unit.as_deref() == Some("附录歌曲") {
+                    let recording = graph.questions[transfer].audio.as_deref().unwrap();
+                    assert!(crate::audio::wav(recording).unwrap().starts_with(b"RIFF"));
+                }
+                assert!(
+                    scopes
+                        .insert(scope.chapter.as_deref().unwrap(), scope)
+                        .is_none()
+                );
+            }
+        }
+
+        let mut page_counts = BTreeMap::new();
+        let mut rows = BTreeSet::new();
+        assert_eq!(index.expressions.len(), 32);
+        for item in index.expressions {
+            let scope = scopes.remove(item.chapter.as_str()).unwrap();
+            assert_eq!(scope.unit.as_deref(), Some("附录常用表达"));
+            assert_eq!(scope.reference.as_ref(), index.pages.get(&item.page));
+            assert!(
+                item.chapter
+                    .starts_with(&format!("常用表达 · Unit {} · ", item.unit))
+            );
+            *page_counts.entry(item.page).or_insert(0) += item.rows.len();
+            for row in item.rows {
+                assert!(rows.insert((item.unit, row)));
+            }
+        }
+        assert_eq!(page_counts, BTreeMap::from([(89, 21), (90, 24), (91, 9)]));
+        assert!(
+            rows.into_iter().eq((1_u8..=6)
+                .zip([9, 10, 9, 6, 9, 11])
+                .flat_map(|(unit, count)| (1..=count).map(move |row| (unit, row))))
+        );
+
+        assert_eq!(index.songs.len(), 6);
+        for ((unit, pages), song) in [
+            (1, &[78][..]),
+            (2, &[78]),
+            (3, &[78, 79]),
+            (4, &[79]),
+            (5, &[79]),
+            (6, &[79, 80]),
+        ]
+        .into_iter()
+        .zip(index.songs)
+        {
+            assert_eq!(song.unit, unit);
+            assert_eq!(song.pages, pages);
+            let scope = scopes.remove(song.chapter.as_str()).unwrap();
+            assert_eq!(scope.unit.as_deref(), Some("附录歌曲"));
+            assert_eq!(scope.reference.as_ref(), index.pages.get(&pages[0]));
+        }
+        assert!(scopes.is_empty());
+    }
+
+    #[test]
     fn pep_grade_six_lower_connects_preview_pages_to_their_own_diagnostics() {
         let graph = Catalog::embedded().unwrap();
         let mut pages = BTreeMap::new();
