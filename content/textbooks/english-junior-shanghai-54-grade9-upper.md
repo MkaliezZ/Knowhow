@@ -2,7 +2,7 @@
 
 上海教育出版社出版。国家中小学智慧教育平台书目注明按 2022 年版课标修订，于 2026 年 8 月 27 日上架。诊断题对照义务教育英语 2025 年修订课标。教材图号为印刷页码加 7，题干和听力脚本为 Knowhow 独立编写。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1dcc5207-c993-09a4-09a8-079686747f38&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/1dcc5207-c993-09a4-09a8-079686747f38.json) · [出版页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/3.jpg) · [目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/5.jpg)
 
-筛选「英语」「初中」「九年级」「沪教版初中英语（五四学制·新教材）」「九年级上册」再选择栏目。六个单元、文化角、文学角及已核附录共登记 167 个练习入口，关联 60 个知识点、218 道唯一诊断题和 24 段录音。每处均有基础题与迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语九年级上册诊断音频)
+筛选「英语」「初中」「九年级」「沪教版初中英语（五四学制·新教材）」「九年级上册」再选择栏目。六个单元、文化角、文学角及已核附录共登记 565 个练习入口，关联 89 个知识点、616 道唯一诊断题和 24 段录音。每处均有基础题与迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语九年级上册诊断音频)
 
 ## Unit 1 Teenage life
 
@@ -158,6 +158,23 @@
 | Grammar file · 一般过去时的被动语态 | 用被动结构把接受动作的对象放在句首 | [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/137.jpg) |
 | Grammar file · 一般将来时的被动语态 | 用一般将来时的被动语态说明尚待执行的安排 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/138.jpg) |
 
+### 单元词表与 A–Z
+
+199 个不同词项均可从「附录词汇」或「附录 A–Z」作答。两个入口共用同一组基础题与迁移题。索引采用教材的主拼法，涉及拼写变体的练习按题目给定的用法判断。 [逐项原页索引](english-junior-shanghai-54-grade9-upper-vocabulary.json)
+
+| 印刷原页 | 单元词表 | A–Z |
+| --- | ---: | ---: |
+| [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/139.jpg) | 47 | |
+| [第 133 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/140.jpg) | 46 | |
+| [第 134 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/141.jpg) | 48 | |
+| [第 135 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/142.jpg) | 54 | |
+| [第 136 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/143.jpg) | 4 | |
+| [第 137 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/144.jpg) | | 47 |
+| [第 138 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/145.jpg) | | 42 |
+| [第 139 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/146.jpg) | | 48 |
+| [第 140 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/147.jpg) | | 51 |
+| [第 141 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/148.jpg) | | 11 |
+
 ### 专名、术语与数词
 
 35 个专名及相关用词和 7 个术语可按单项筛选。原页索引记录附录的印刷页、表内给出的正文定位页及 16 个数词入口。 [附录原页索引](english-junior-shanghai-54-grade9-upper-reference.json)
@@ -177,4 +194,4 @@
 - 旅行和民俗任务比较不同来源，明确引语、地点和适用范围，再让小组向同伴介绍自己的核对方法。
 - 建筑和校园环保任务可用实际地图、数量和局部观察支持建议，在纸质方案中留下行动、实测与未测条件。
 
-第 132–141 页的单元词表和 A–Z、第 147 页起的动词附录仍待逐项诊断。
+第 147 页起的动词附录仍待逐项诊断。

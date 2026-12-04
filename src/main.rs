@@ -136,11 +136,15 @@ async fn main() -> Result<()> {
                     reference.with_pair, reference.expected
                 );
             }
-            let shanghai_words = &vocabulary.shanghai_54_lower_grade_8_words;
-            println!(
-                "沪教版五四学制英语八下附录：词表与 A–Z {} 个词项，A–Z 原页 {} 项",
-                shanghai_words.words.with_pair, shanghai_words.alphabetical_references
-            );
+            for (volume, lexicon) in [
+                ("八下", &vocabulary.shanghai_54_lower_grade_8_words),
+                ("九上", &vocabulary.shanghai_54_upper_grade_9_words),
+            ] {
+                println!(
+                    "沪教版五四学制英语{volume}附录：词表与 A–Z {} 个词项，A–Z 原页 {} 项",
+                    lexicon.words.with_pair, lexicon.alphabetical_references
+                );
+            }
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"

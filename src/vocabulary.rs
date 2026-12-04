@@ -241,6 +241,7 @@ pub struct Audit {
     pub shanghai_54_lower_grade_8_reference: AppendixLevel,
     pub shanghai_54_lower_grade_8_words: IndexedLexicon,
     pub shanghai_54_upper_grade_9_reference: AppendixLevel,
+    pub shanghai_54_upper_grade_9_words: IndexedLexicon,
     words: usize,
     phrases: usize,
     diagnostic_questions: usize,
@@ -368,6 +369,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &SHANGHAI_GRADE_9_UPPER_REFERENCE,
+        )?,
+        shanghai_54_upper_grade_9_words: audit_indexed_lexicon(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_9_UPPER_WORDS,
         )?,
         words,
         phrases: terms.len() - words,
@@ -1150,6 +1156,24 @@ const SHANGHAI_GRADE_8_LOWER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     printed_entries: &[49, 51, 54, 54, 44, 52, 46, 49, 18],
     vocabulary_json: include_str!(
         "../content/textbooks/english-junior-shanghai-54-grade8-lower-vocabulary.json"
+    ),
+};
+
+const SHANGHAI_GRADE_9_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "沪教版五四学制九上",
+    edition: SHANGHAI_FIVE_FOUR_EDITION,
+    grade: 9,
+    volume: "九年级上册",
+    asset: SHANGHAI_GRADE_9_UPPER_ASSET,
+    page_offset: 7,
+    word_pages: 132..=136,
+    proper_pages: None,
+    alphabetical_pages: 137..=141,
+    alphabetical_only: &[],
+    word_count: 199,
+    printed_entries: &[47, 46, 48, 54, 4, 47, 42, 48, 51, 11],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-shanghai-54-grade9-upper-vocabulary.json"
     ),
 };
 
@@ -2238,6 +2262,34 @@ mod tests {
                 &super::SHANGHAI_GRADE_8_LOWER_REFERENCE,
             )
             .is_err_and(|error| error.to_string().contains("年级、课标、原页不符"))
+        );
+    }
+
+    #[test]
+    fn shanghai_grade_nine_alphabetical_entry_requires_the_correct_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let book = &super::SHANGHAI_GRADE_9_UPPER_WORDS;
+        let appendix = &report.shanghai_54_upper_grade_9_words;
+        assert_eq!(appendix.words.with_pair, 199);
+        assert_eq!(appendix.alphabetical_references, 199);
+        let scope = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|scope| {
+                scope.name == book.edition
+                    && scope.volume == book.volume
+                    && scope.chapter.as_deref() == Some("字母表 · pick up")
+            })
+            .unwrap();
+        scope.reference = scope
+            .reference
+            .as_deref()
+            .map(|url| url.replace("146.jpg", "148.jpg"));
+        assert!(
+            audit_indexed_lexicon(&graph, &report.terms, book)
+                .is_err_and(|error| error.to_string().contains("分组或原页不符 pick up"))
         );
     }
 
