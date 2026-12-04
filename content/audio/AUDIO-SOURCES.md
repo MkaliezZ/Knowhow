@@ -2134,3 +2134,18 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | [english-pep4-lower-appendix-song-farm-count-by-location-transfer.wav](english-pep4-lower-appendix-song-farm-count-by-location-transfer.wav) | We counted nine ducks by the pond and six ducks in the shed. Seven chickens were out in the yard. |
 | [english-pep4-lower-appendix-song-farm-work-and-purpose-transfer.wav](english-pep4-lower-appendix-song-farm-work-and-purpose-transfer.wav) | Pour water onto the soil around the roots. Put the ripe plums into the basket. Later, feed the goats. |
 | [english-pep4-lower-appendix-word-stress-basic.wav](english-pep4-lower-appendix-word-stress-basic.wav) | Market. / Today. |
+
+## 人教版 PEP 四年级上册附录诊断录音
+
+八段台词由 Knowhow 独立编写，以 Piper 1.8.0 和公有领域 LJSpeech 音色离线合成。文件为单声道、22,050 Hz、16 位 PCM WAV。歌曲入口的录音用于同主题的迁移练习。[教材与分项对照](../textbooks/english-primary-pep-grade4-upper.md) · [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 录音台词 |
+| --- | --- |
+| `english-pep4-upper-appendix-song-home.wav` | Lou and Bo put the cups away together. After that, Lou tidies her shelf, and Bo tidies his shelf. |
+| `english-pep4-upper-appendix-song-friends.wav` | An likes drawing. Bo likes drawing and football. A new pupil is looking for a game to join. |
+| `english-pep4-upper-appendix-song-community.wav` | There are many flowers in our community garden. The library is open for book loans. The bus stop is between them. |
+| `english-pep4-upper-appendix-song-helping.wav` | At nine, the park team needs help sorting tools. At three, the team will water young trees. Ali is free only in the morning and is good at putting tools in order. |
+| `english-pep4-upper-appendix-song-weather.wav` | It is raining this morning, and the field is wet. The reading room is open. The forecast says the rain may stop this afternoon. |
+| `english-pep4-upper-appendix-song-wear.wav` | It's cold, and the rain will still be falling when we walk home. Choose two things from the shelf: a warm coat, a thin T-shirt, sunglasses and an umbrella. |
+| `english-pep4-upper-appendix-expression-singing-now.wav` | Tao is in the hall with Class Two. They are singing together now. Class One will sing outside later. |
+| `english-pep4-upper-appendix-expression-phone.wav` | Hello, Lin speaking. I'm in Harbin. It's snowing here. Hi, Lin. This is Min in Chengdu. It's cloudy here. |

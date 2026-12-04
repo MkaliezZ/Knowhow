@@ -1,6 +1,6 @@
 use crate::catalog::{
     AnswerKey, Catalog, Edition, PEP_FIVE_LOWER_PDF, PEP_FIVE_UPPER_ASSET, PEP_FOUR_LOWER_ASSET,
-    Topic,
+    PEP_FOUR_UPPER_ASSET, Topic,
 };
 use anyhow::{Context, Result, ensure};
 use serde::{Deserialize, Serialize};
@@ -272,6 +272,8 @@ struct IndexedLexiconWord {
     alphabetical_page: Option<u16>,
     #[serde(default)]
     alphabetical_text_pages: Vec<u16>,
+    #[serde(default)]
+    additional_units: BTreeMap<u8, u16>,
     term: Option<String>,
 }
 
@@ -359,6 +361,7 @@ pub struct Audit {
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
+    pub pep_upper_grade_4_words: IndexedLexicon,
     pub pep_lower_grade_4_words: IndexedLexicon,
     pub pep_upper_grade_5_words: IndexedLexicon,
     pub pep_lower_grade_5_words: IndexedLexicon,
@@ -490,6 +493,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &PEP_UPPER_GRADE_6_PAST_VERBS,
             include_str!("../content/textbooks/english-primary-pep-grade6-upper-verbs.json"),
         )?,
+        pep_upper_grade_4_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_4_WORDS)?,
         pep_lower_grade_4_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_4_WORDS)?,
         pep_upper_grade_5_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_5_WORDS)?,
         pep_lower_grade_5_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_5_WORDS)?,
@@ -1238,6 +1242,25 @@ struct IndexedAppendixBook {
     vocabulary_json: &'static str,
 }
 
+const PEP_UPPER_GRADE_4_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "人教版 PEP 四上",
+    edition: PEP_PRIMARY_EDITION,
+    grade: 4,
+    volume: "四年级上册",
+    asset: PEP_FOUR_UPPER_ASSET,
+    page_offset: 5,
+    word_pages: 80..=82,
+    proper_pages: None,
+    alphabetical_pages: 83..=85,
+    alphabetical_only: &[],
+    primary_only: &[],
+    word_count: 109,
+    printed_entries: &[37, 52, 21, 35, 35, 39],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-primary-pep-grade4-upper-vocabulary.json"
+    ),
+};
+
 const PEP_LOWER_GRADE_4_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     label: "人教版 PEP 四下",
     edition: PEP_PRIMARY_EDITION,
@@ -1897,6 +1920,11 @@ fn audit_indexed_lexicon(
             row.pages.is_empty() == book.alphabetical_only.contains(&word.as_str())
                 && row.pages.iter().all(|p| allowed.contains(p))
                 && row.pages.is_sorted_by(|a, b| a < b)
+                && row.additional_units.iter().all(|(unit, page)| {
+                    book.edition == PEP_PRIMARY_EDITION
+                        && (1..=6).contains(unit)
+                        && row.pages.iter().skip(1).any(|p| p == page)
+                })
                 && row.alphabetical_text_pages.is_sorted_by(|a, b| a < b)
                 && row
                     .alphabetical_text_pages
@@ -1923,6 +1951,7 @@ fn audit_indexed_lexicon(
         "{label}附录词汇、专名与 A–Z 的逐页数量不符"
     );
     let mut primary = BTreeMap::new();
+    let mut additional_primary = BTreeMap::new();
     let mut alphabetical = BTreeMap::new();
     let mut by_printed_page = BTreeMap::new();
     let band = if book.edition == PEP_PRIMARY_EDITION {
@@ -1933,12 +1962,15 @@ fn audit_indexed_lexicon(
     for topic in graph.topics.values() {
         for scope in &topic.editions {
             let unit = scope.unit.as_deref();
+            let additional_unit = unit
+                .filter(|_| book.edition == PEP_PRIMARY_EDITION)
+                .and_then(|value| value.strip_prefix("附录词汇 · Unit "));
             if scope.name != book.edition
                 || scope.volume != book.volume
-                || !matches!(
+                || (!matches!(
                     unit,
                     Some(FLTRP_LEXICON | FLTRP_PROPER_NOUNS | FLTRP_ALPHABETICAL)
-                )
+                ) && additional_unit.is_none())
                 || (unit == Some(FLTRP_PROPER_NOUNS) && book.proper_pages.is_none())
             {
                 continue;
@@ -1954,6 +1986,17 @@ fn audit_indexed_lexicon(
                 .as_deref()
                 .and_then(|chapter| chapter.strip_prefix(prefix))
                 .with_context(|| format!("{label}附录缺少词项名称"))?;
+            let (word, additional_unit) = if let Some(unit) = additional_unit {
+                let number = unit
+                    .parse::<u8>()
+                    .with_context(|| format!("{label}附录的单元编号无效 {word}"))?;
+                let word = word
+                    .strip_suffix(&format!(" · Unit {number}"))
+                    .with_context(|| format!("{label}附录词项的单元编号不符 {word}"))?;
+                (word, Some(number))
+            } else {
+                (word, None)
+            };
             let row = inventory
                 .words
                 .get(word)
@@ -1961,6 +2004,10 @@ fn audit_indexed_lexicon(
             let page = if alphabetical_scope {
                 row.alphabetical_page
                     .with_context(|| format!("{label}缺少 {word} 的 A–Z 原页"))?
+            } else if let Some(unit) = additional_unit {
+                *row.additional_units
+                    .get(&unit)
+                    .with_context(|| format!("{label}缺少 {word} 的 Unit {unit} 原页"))?
             } else {
                 *row.pages
                     .first()
@@ -1985,17 +2032,13 @@ fn audit_indexed_lexicon(
                 topic,
                 scope,
             )?;
-            let placements = if alphabetical_scope {
-                &mut alphabetical
-            } else {
-                &mut primary
+            let pair = &scope.diagnostic_questions;
+            let previous = match (additional_unit, alphabetical_scope) {
+                (Some(unit), _) => additional_primary.insert((word, unit), pair),
+                (None, true) => alphabetical.insert(word, pair),
+                (None, false) => primary.insert(word, pair),
             };
-            ensure!(
-                placements
-                    .insert(word, &scope.diagnostic_questions)
-                    .is_none(),
-                "{label}附录词项重复 {word}"
-            );
+            ensure!(previous.is_none(), "{label}附录词项重复 {word}");
             if !alphabetical_scope || row.pages.is_empty() {
                 *by_printed_page.entry(page).or_default() += 1;
             }
@@ -2012,6 +2055,12 @@ fn audit_indexed_lexicon(
         let pair = primary
             .get(word.as_str())
             .with_context(|| format!("{label}词项缺少基础与迁移题 {word}"))?;
+        for &unit in row.additional_units.keys() {
+            ensure!(
+                additional_primary.get(&(word.as_str(), unit)) == Some(pair),
+                "{label}缺少相同题组的 Unit {unit} 定位 {word}"
+            );
+        }
         if row.alphabetical_page.is_some() {
             ensure!(
                 alphabetical.get(word.as_str()) == Some(pair),
@@ -2845,6 +2894,30 @@ mod tests {
             .is_err_and(|err| err
                 .to_string()
                 .contains("动词 write 的年级、课标、原页或两类题组不符"))
+        );
+    }
+
+    #[test]
+    fn pep_four_upper_requires_the_second_printed_use_of_cook() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let words = &report.pep_upper_grade_4_words;
+        assert_eq!(words.words.with_pair, 109);
+        assert_eq!(words.words.by_printed_page[&81], 52);
+        assert_eq!(words.alphabetical_references, 109);
+
+        let book = &super::PEP_UPPER_GRADE_4_WORDS;
+        let topic = graph
+            .topics
+            .get_mut("english.community-job-match-action-service")
+            .unwrap();
+        topic.editions.retain(|scope| {
+            scope.volume != book.volume || scope.chapter.as_deref() != Some("词项 · cook · Unit 4")
+        });
+        assert!(
+            audit_indexed_lexicon(&graph, &report.terms, book).is_err_and(|error| error
+                .to_string()
+                .contains("缺少相同题组的 Unit 4 定位 cook"))
         );
     }
 

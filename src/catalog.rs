@@ -6,6 +6,8 @@ use unicode_normalization::UnicodeNormalization;
 pub const TARGET_TOPICS: usize = 4232;
 pub const BENCHMARK_QUESTIONS: usize = 17092;
 pub const MAX_TYPED_ANSWER_CHARS: usize = 150;
+pub(crate) const PEP_FOUR_UPPER_ASSET: &str =
+    "be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912";
 pub(crate) const PEP_FOUR_LOWER_ASSET: &str =
     "18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178";
 pub(crate) const PEP_FIVE_UPPER_ASSET: &str =
@@ -398,6 +400,26 @@ struct PepPrimaryAppendixBook {
     pronunciation_pages: &'static [u8],
 }
 
+const PEP_FOUR_UPPER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook {
+    volume: "四年级上册",
+    grade: 4,
+    index_json: include_str!(
+        "../content/textbooks/english-primary-pep-grade4-upper-appendices.json"
+    ),
+    page_url: |page| {
+        format!(
+            "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{PEP_FOUR_UPPER_ASSET}/transcode/image/{}.jpg",
+            page + 5
+        )
+    },
+    expression_page: 86,
+    expression_groups: 21,
+    expression_counts: [4, 6, 6, 5, 9, 10],
+    rows_on_first_page: [4, 6, 6, 4, 0, 0],
+    song_pages: [&[78], &[78], &[78], &[78], &[78, 79], &[79]],
+    pronunciation_pages: &[],
+};
+
 const PEP_FOUR_LOWER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook {
     volume: "四年级下册",
     grade: 4,
@@ -464,6 +486,7 @@ impl Catalog {
 
     pub(crate) fn check_pep_primary_appendices(&self) -> Result<()> {
         for book in [
+            &PEP_FOUR_UPPER_APPENDICES,
             &PEP_FOUR_LOWER_APPENDICES,
             &PEP_FIVE_UPPER_APPENDICES,
             &PEP_FIVE_LOWER_APPENDICES,
