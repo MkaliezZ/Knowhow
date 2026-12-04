@@ -843,6 +843,159 @@ const CHINESE_SENIOR_TEACHING: [&[PrintedPageSpan]; 18] = [
 const CHINESE_SENIOR_RECITATION: &str = "古诗文背诵推荐篇目";
 pub const CHINESE_SENIOR_REFERENCES: &str =
     include_str!("../content/standards/chinese-senior-references.json");
+pub const CHINESE_SENIOR_PEP_REQUIRED_UPPER: &str =
+    include_str!("../content/textbooks/chinese-senior-pep-required-upper.json");
+
+const CHINESE_SENIOR_PEP_EDITION: &str = "统编高中语文（2019年审定）";
+const CHINESE_SENIOR_PEP_READER: &str = concat!(
+    "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document",
+    "&contentId=b8e9a3fe-dae7-49c0-86cb-d146f883fd8e&catalogType=tchMaterial&subCatalog=dzjc"
+);
+const CHINESE_SENIOR_PEP_IMAGE: &str = concat!(
+    "/edu_product/esp/assets/b8e9a3fe-dae7-49c0-86cb-d146f883fd8e.t/",
+    "zh-CN/1787023162466/transcode/image/"
+);
+
+#[derive(Deserialize)]
+struct ChineseSeniorTextbook {
+    edition: String,
+    volume: String,
+    reader: String,
+    source: String,
+    lessons: Vec<ChineseSeniorLesson>,
+}
+
+#[derive(Deserialize)]
+struct ChineseSeniorLesson {
+    unit: String,
+    kind: String,
+    learning_contents: Vec<String>,
+    #[serde(flatten)]
+    row: Requirement,
+}
+
+pub fn chinese_senior_pep_required_upper(graph: &Catalog) -> Result<usize> {
+    check_chinese_senior_pep_required_upper(graph, CHINESE_SENIOR_PEP_REQUIRED_UPPER)
+}
+
+fn check_chinese_senior_pep_required_upper(graph: &Catalog, input: &str) -> Result<usize> {
+    let book: ChineseSeniorTextbook = serde_json::from_str(input)?;
+    ensure!(
+        book.edition == CHINESE_SENIOR_PEP_EDITION
+            && book.volume == "必修上册"
+            && book.reader == CHINESE_SENIOR_PEP_READER
+            && book.source == "zh-senior-2025",
+        "高中语文必修上册的教材版本、原书或课标来源不符"
+    );
+    let units = [
+        ("第一单元", 1, 30, 16, 7),
+        ("第二单元", 31, 56, 15, 6),
+        ("第三单元", 57, 70, 17, 8),
+        ("第四单元", 71, 78, 10, 0),
+        ("第五单元", 79, 82, 11, 0),
+        ("第六单元", 83, 104, 15, 6),
+        ("第七单元", 105, 124, 15, 5),
+        ("第八单元", 125, 139, 16, 0),
+        ("古诗词诵读", 140, 143, 4, 4),
+    ];
+    let learning: BTreeSet<_> = senior_chinese_tasks()
+        .map(|(section, ..)| section)
+        .collect();
+    let mut placements = chinese_practice_placements(graph, &book.edition)?;
+    placements.retain(|_, entries| {
+        entries.retain(|(_, edition)| edition.volume == book.volume);
+        !entries.is_empty()
+    });
+    let mut registered = 0;
+    for (unit, first, last, expected, expected_texts) in units {
+        let mut pages_seen = BTreeSet::new();
+        let mut count = 0;
+        let mut texts = 0;
+        for lesson in book.lessons.iter().filter(|lesson| lesson.unit == unit) {
+            let row = &lesson.row;
+            let label = &row.section;
+            let pages = row
+                .printed_pages
+                .as_deref()
+                .filter(|pages| !pages.is_empty())
+                .with_context(|| format!("高中语文教材 {label} 缺印刷页"))?;
+            let (start, end) = (pages[0], pages[pages.len() - 1]);
+            ensure!(
+                start >= first
+                    && end <= last
+                    && pages.iter().copied().eq(start..=end)
+                    && chinese_senior_pep_image_matches(row.reference.as_deref(), start),
+                "高中语文教材 {label} 的印刷页或原页书影不符"
+            );
+            let is_text = if unit == "古诗词诵读" {
+                ensure!(
+                    lesson.kind == "古诗词",
+                    "高中语文教材 {label} 的附录类型不符"
+                );
+                true
+            } else {
+                matches!(lesson.kind.as_str(), "课文")
+            };
+            ensure!(
+                !label.trim().is_empty()
+                    && !lesson.kind.trim().is_empty()
+                    && !row.outcome.trim().is_empty()
+                    && row.preparation_only != is_text
+                    && row
+                        .observation
+                        .as_deref()
+                        .is_some_and(|text| !text.trim().is_empty()),
+                "高中语文教材 {label} 缺分类、学习目标或观察记录"
+            );
+            check_chinese_reference_links(label, &lesson.learning_contents, &learning)?;
+            let scoped = placements
+                .remove(label.as_str())
+                .with_context(|| format!("高中语文教材 {label} 缺独立练习入口"))?;
+            ensure!(
+                scoped.len() == 1 && scoped[0].1.reader.as_deref() == Some(book.reader.as_str()),
+                "高中语文教材 {label} 的练习入口或教材链接不符"
+            );
+            check_chinese_practice_evidence(
+                graph,
+                row,
+                &scoped,
+                ChinesePracticeScope {
+                    volume: &book.volume,
+                    unit,
+                    grades: [10, 12],
+                    band: "高中",
+                    sources: &[&book.source],
+                },
+            )?;
+            pages_seen.extend(pages.iter().copied());
+            count += 1;
+            texts += usize::from(is_text);
+        }
+        ensure!(
+            count == expected && texts == expected_texts && pages_seen.into_iter().eq(first..=last),
+            "高中语文教材 {unit} 的入口、课文数量或页码范围不全"
+        );
+        registered += count;
+    }
+    ensure!(
+        registered == book.lessons.len() && placements.is_empty(),
+        "高中语文必修上册存在未核验的练习入口"
+    );
+    Ok(registered)
+}
+
+fn chinese_senior_pep_image_matches(reference: Option<&str>, printed_page: u16) -> bool {
+    let Some(url) = reference.and_then(|url| url.parse::<axum::http::Uri>().ok()) else {
+        return false;
+    };
+    url.scheme_str() == Some("https")
+        && matches!(
+            url.authority().map(|host| host.as_str()),
+            Some("r1-ndr.ykt.cbern.com.cn" | "r2-ndr.ykt.cbern.com.cn" | "r3-ndr.ykt.cbern.com.cn")
+        )
+        && url.query().is_none()
+        && url.path() == format!("{CHINESE_SENIOR_PEP_IMAGE}{}.jpg", printed_page + 7)
+}
 
 #[derive(Deserialize)]
 struct ChineseSeniorReferences {
@@ -1068,18 +1221,8 @@ fn check_chinese_recitation_exercise(
     Ok(())
 }
 
-fn check_senior_chinese_objectives(graph: &Catalog, requirements: &[Requirement]) -> Result<()> {
-    let mut placements = chinese_practice_placements(graph, CHINESE_SENIOR_EDITION)?;
-    let mut sections = BTreeMap::new();
-    for row in requirements {
-        ensure!(
-            sections.insert(row.section.as_str(), row).is_none(),
-            "高中语文条款重复 {}",
-            row.section
-        );
-    }
-    let references = check_senior_chinese_references(CHINESE_SENIOR_REFERENCES, &sections)?;
-    let tasks = CHINESE_SENIOR_TASKS
+fn senior_chinese_tasks<'a>() -> impl Iterator<Item = (String, &'a str, &'a str, u16, u16)> {
+    CHINESE_SENIOR_TASKS
         .into_iter()
         .enumerate()
         .flat_map(|(group, (unit, spans))| {
@@ -1092,7 +1235,21 @@ fn check_senior_chinese_objectives(graph: &Catalog, requirements: &[Requirement]
                     last,
                 )
             })
-        });
+        })
+}
+
+fn check_senior_chinese_objectives(graph: &Catalog, requirements: &[Requirement]) -> Result<()> {
+    let mut placements = chinese_practice_placements(graph, CHINESE_SENIOR_EDITION)?;
+    let mut sections = BTreeMap::new();
+    for row in requirements {
+        ensure!(
+            sections.insert(row.section.as_str(), row).is_none(),
+            "高中语文条款重复 {}",
+            row.section
+        );
+    }
+    let references = check_senior_chinese_references(CHINESE_SENIOR_REFERENCES, &sections)?;
+    let tasks = senior_chinese_tasks();
     let quality = CHINESE_SENIOR_QUALITY
         .into_iter()
         .flat_map(|(volume, spans)| {
@@ -1714,6 +1871,36 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn senior_chinese_required_upper_rejects_missing_lessons_wrong_images_and_question_pairs() {
+        let graph = Catalog::embedded().unwrap();
+        assert_eq!(chinese_senior_pep_required_upper(&graph).unwrap(), 119);
+        let mut data: serde_json::Value =
+            serde_json::from_str(CHINESE_SENIOR_PEP_REQUIRED_UPPER).unwrap();
+        let lessons = data["lessons"].as_array_mut().unwrap();
+        let last = lessons.pop().unwrap();
+        assert!(
+            check_chinese_senior_pep_required_upper(&graph, &data.to_string())
+                .is_err_and(|error| error.to_string().contains("入口、课文数量或页码范围不全"))
+        );
+        data["lessons"].as_array_mut().unwrap().push(last);
+        let reference = data["lessons"][0]["reference"].take();
+        data["lessons"][0]["reference"] = data["lessons"][1]["reference"].clone();
+        assert!(
+            check_chinese_senior_pep_required_upper(&graph, &data.to_string())
+                .is_err_and(|error| error.to_string().contains("印刷页或原页书影不符"))
+        );
+        data["lessons"][0]["reference"] = reference;
+        data["lessons"][0]["questions"]
+            .as_array_mut()
+            .unwrap()
+            .pop();
+        assert!(
+            check_chinese_senior_pep_required_upper(&graph, &data.to_string())
+                .is_err_and(|error| error.to_string().contains("题证与练习入口不符"))
+        );
+    }
 
     #[test]
     fn senior_chinese_objectives_require_cross_page_anchors_and_scoped_question_pairs() {
