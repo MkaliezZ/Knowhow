@@ -2,13 +2,15 @@
 
 根据国家平台可查的人民教育出版社六三学制教材，核对印刷第 1–124 页。书影编号为印刷页加 5，随后为后记和封底。学习目标和诊断按义务教育语文课程标准 2025 年修订版第三学段登记。人教社修订解读确认五年级原上下册的动静描写主题已合并，修订本正式目录和原页待核对。[人教社教材修订解读](https://www.pep.com.cn/bks/xxyw/jzjd/202505/W020250531414714349226.pdf#page=2)
 
+人教社的识字写字修订解读确认，修订版五年级下册在一个识字栏中增设了与内心活动相关的词语，并将汉字王国活动调整为专题学习。获取正式书影后可据此优先核对识字内容和专题活动的版面。[人教社识字写字修订解读](https://www.pep.com.cn/bks/xxyw/jzjd/202505/W020250531413572751916.pdf#page=5)
+
 [国家平台条目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=98172dc9-8fba-4da6-9fae-6a3d1166f038&catalogType=tchMaterial&subCatalog=dzjc) · [平台版本信息](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/98172dc9-8fba-4da6-9fae-6a3d1166f038.json) · [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/1.jpg) · [目录一](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/4.jpg) · [目录二](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/5.jpg)
 
-本册共 96 个栏目入口，覆盖 23 篇编号课文、四次口语交际、七次习作、整本书阅读、汉字综合性学习及三个附表的查表实践。关联第三学段 41 项课标要求、33 个去重知识点和 192 道独立编写的栏目诊断题。另有 24 道可按知识点选练的原创题。三个附表的逐字逐词练习待补。
+本册共 96 个栏目入口，覆盖 23 篇编号课文、四次口语交际、七次习作、整本书阅读、汉字综合性学习及三个附表的查表实践。关联第三学段 41 项课标要求、33 个去重知识点和 192 道独立编写的栏目诊断题。另有 24 道可按知识点选练的原创题。印刷第 119–124 页的三个附表另有 534 个逐项入口和 1,068 道去重题，其中 918 道独立编写、150 道复用。
 
 新增 12 条辅助先修关系，其中 9 条跨学科。学生可用同场同日数据核对相互冲突的主张，用钟面确定实际经过后再理解叙事中的心理时长，也可借用定格动画中可见的变与不变来写一个场景的动静。
 
-接口 `GET /api/practice/chinese-primary-pep-grade5-lower-2019` 提供原页、课标关联和课堂观察项。选练用语文、年级 5、学段小学和接口返回的 `edition`、`volume`、`lessons[].section`。口语、习作、书法和其他实践栏目用题组引导准备，完成表现结合相应课堂观察核对。
+接口 `GET /api/practice/chinese-primary-pep-grade5-lower-2019` 提供原页、课标关联和课堂观察项。选练用语文、年级 5、学段小学和接口返回的 `edition`、`volume`、对应条目的 `section`。栏目见 `lessons`，逐字逐词练习见 `recognition_practice`、`writing_practice` 或 `word_practice`。口语、习作、书法和其他实践栏目用题组引导准备，完成表现结合相应课堂观察核对。
 
 ## 第一单元
 
@@ -150,3 +152,17 @@
 | 识字表 · 用原课语境核对读音 | [119–120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/124.jpg) | 把表列读音同课内用法对照，区分需学习的字与蓝色复习读音。 | 任选两处蓝色项目回看课文，解释两种读音使用条件并自查。 |
 | 写字表 · 从同课查字到独立写字 | [121–122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/126.jpg) | 按课次定位练写字，观察部件和位置，并在遮住范字后独立核对。 | 在方格纸写两遍并对照范字，圈一处笔画、占位或行距问题。 |
 | 词语表 · 按语境积累和运用 | [123–124](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/128.jpg) | 按课次查词，联系原段辨义，并在新的句子中检查搭配。 | 任选一个词口述原文所在处，再用符合相同词义的新句表达。 |
+
+### 逐字逐词练习
+
+| 印刷页 | 新认读字 | 多音复习读音 | 练写字 | 词语 |
+| --- | ---: | ---: | ---: | ---: |
+| 119 | 99 | 8 | 0 | 0 |
+| 120 | 101 | 4 | 0 | 0 |
+| 121 | 0 | 0 | 161 | 0 |
+| 122 | 0 | 0 | 19 | 0 |
+| 123 | 0 | 0 | 0 | 84 |
+| 124 | 0 | 0 | 0 | 58 |
+| 合计 | 200 | 12 | 180 | 142 |
+
+每项配基础题与迁移题。认读先辨音，再用另一处语境辨音或选字。「多音 · 啊 · ā」和「多音 · 啊 · a」分别练感叹词的第一声和语气助词的轻声。词语先辨义，再在新句里核对搭配。写字先辨形，再在新语境中键入缺字。课堂可让学生先遮住范字独立写两遍，再对照原页检查笔画、部件位置和占格。

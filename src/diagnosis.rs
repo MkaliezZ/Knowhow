@@ -700,6 +700,29 @@ mod tests {
     }
 
     #[test]
+    fn chinese_book_can_distinguish_two_review_readings_of_the_same_character() {
+        let graph = Catalog::embedded().unwrap();
+        let mut scope = Filter {
+            subject: Some("语文".into()),
+            grade: Some(5),
+            edition: Some("统编语文（2019年审定教材）".into()),
+            volume: Some("五年级下册".into()),
+            unit: Some("多音 · 啊".into()),
+            ..Filter::default()
+        };
+        assert!(graph.search(&scope).is_empty());
+        for (pronunciation, other_reading) in [("ā", "a"), ("a", "ā")] {
+            scope.unit = Some(format!("多音 · 啊 · {pronunciation}"));
+            let mut reading = Session::start_in_scope(&graph, &scope, 2, None).unwrap();
+            assert!(!reading.next(&graph).unwrap().transfer);
+            assert!(!submit(&mut reading, &graph, other_reading, false).correct);
+            assert!(reading.next(&graph).unwrap().transfer);
+            assert!(submit(&mut reading, &graph, pronunciation, false).correct);
+            assert!(reading.next(&graph).is_none());
+        }
+    }
+
+    #[test]
     fn chapter_diagnosis_leaves_outside_prerequisites_in_the_learning_path() {
         let graph = Catalog::embedded().unwrap();
         let scope = Filter {

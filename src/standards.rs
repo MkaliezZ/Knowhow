@@ -1471,7 +1471,20 @@ const CHINESE_PRIMARY_GRADE5_LOWER_2019: ChineseCompulsoryPepVolume = ChineseCom
     image_offset: 5,
     grade: 5,
     topic_grades: [3, 6],
-    practice_tables: &[],
+    practice_tables: &[
+        (
+            ChinesePrimaryPracticeKind::Word,
+            &[(123, 84, 0), (124, 58, 0)],
+        ),
+        (
+            ChinesePrimaryPracticeKind::Recognition,
+            &[(119, 107, 8), (120, 105, 4)],
+        ),
+        (
+            ChinesePrimaryPracticeKind::Writing,
+            &[(121, 161, 0), (122, 19, 0)],
+        ),
+    ],
     units: &[
         ("第一单元", (1, 16), 14, "课文", 4),
         ("第二单元", (17, 40), 12, "课文", 4),
@@ -1962,18 +1975,32 @@ fn check_chinese_pep_appendices(
             })
             .collect();
         let mut page_counts = BTreeMap::<_, (usize, usize)>::new();
+        let mut spelling_counts = BTreeMap::<_, usize>::new();
+        for row in rows {
+            *spelling_counts
+                .entry((&row.term, row.review_reading))
+                .or_default() += 1;
+        }
         let mut terms = BTreeSet::new();
         for row in rows {
             let term = &row.term;
             let heading = kind.heading(row.review_reading);
+            let section = if spelling_counts[&(term, row.review_reading)] > 1 {
+                format!(
+                    "{heading} · {term} · {}",
+                    row.pinyin.as_deref().unwrap_or_default()
+                )
+            } else {
+                format!("{heading} · {term}")
+            };
             ensure!(
                 !term.trim().is_empty()
                     && (kind == Word || term.chars().count() == 1)
                     && (!row.review_reading || kind == Recognition)
                     && (kind == Recognition)
                         == row.pinyin.as_deref().is_some_and(|v| !v.trim().is_empty())
-                    && terms.insert((term, row.review_reading))
-                    && row.section == format!("{heading} · {term}")
+                    && terms.insert((term, row.pinyin.as_deref()))
+                    && row.section == section
                     && expected.contains_key(&row.printed_page)
                     && chinese_pep_image_matches(
                         Some(&row.reference),
