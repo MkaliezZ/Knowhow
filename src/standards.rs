@@ -1133,6 +1133,8 @@ pub const CHINESE_PRIMARY_PEP_GRADE2_UPPER: &str =
     include_str!("../content/textbooks/chinese-primary-pep-grade2-upper.json");
 pub const CHINESE_PRIMARY_PEP_GRADE2_LOWER: &str =
     include_str!("../content/textbooks/chinese-primary-pep-grade2-lower.json");
+pub const CHINESE_PRIMARY_PEP_GRADE3_UPPER: &str =
+    include_str!("../content/textbooks/chinese-primary-pep-grade3-upper.json");
 
 struct ChinesePrimaryPepVolume {
     title: &'static str,
@@ -1221,7 +1223,26 @@ const CHINESE_PRIMARY_GRADE2_LOWER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     ],
 };
 
-pub fn chinese_primary_pep_textbooks(graph: &Catalog) -> Result<[usize; 4]> {
+const CHINESE_PRIMARY_GRADE3_UPPER: ChinesePrimaryPepVolume = ChinesePrimaryPepVolume {
+    title: "三年级上册",
+    resource: "837f368e-fd4e-404a-ae3f-342d75bc0227",
+    revision: "1787022983413",
+    grade: 3,
+    topic_grades: [1, 5],
+    units: &[
+        ("第一单元", (1, 12), 12, "课文", 3),
+        ("第二单元", (13, 26), 15, "课文", 4),
+        ("第三单元", (27, 44), 11, "课文", 3),
+        ("第四单元", (45, 58), 12, "课文", 3),
+        ("第五单元", (59, 68), 7, "课文", 2),
+        ("第六单元", (69, 82), 11, "课文", 4),
+        ("第七单元", (83, 94), 14, "课文", 3),
+        ("第八单元", (95, 108), 12, "课文", 4),
+        ("附表", (109, 116), 3, "附表", 3),
+    ],
+};
+
+pub fn chinese_primary_pep_textbooks(graph: &Catalog) -> Result<[usize; 5]> {
     Ok([
         check_chinese_primary_pep_textbook(
             graph,
@@ -1242,6 +1263,11 @@ pub fn chinese_primary_pep_textbooks(graph: &Catalog) -> Result<[usize; 4]> {
             graph,
             CHINESE_PRIMARY_PEP_GRADE2_LOWER,
             &CHINESE_PRIMARY_GRADE2_LOWER,
+        )?,
+        check_chinese_primary_pep_textbook(
+            graph,
+            CHINESE_PRIMARY_PEP_GRADE3_UPPER,
+            &CHINESE_PRIMARY_GRADE3_UPPER,
         )?,
     ])
 }
@@ -1266,9 +1292,10 @@ fn check_chinese_primary_pep_textbook(
     );
     let requirements: BTreeMap<String, Vec<Requirement>> =
         serde_json::from_str(include_str!("../content/standards/chinese.json"))?;
+    let stage = volume.grade.div_ceil(2);
     let learning = requirements[&book.source]
         .iter()
-        .filter(|row| row.stage == Some(1))
+        .filter(|row| row.stage == Some(stage))
         .map(|row| row.section.clone())
         .collect();
     let mut placements = ChinesePracticePlacements::new();
@@ -1335,6 +1362,11 @@ fn check_chinese_primary_pep_textbook(
                                 | "我爱阅读"
                                 | "写话"
                                 | "交流展示"
+                                | "单元导语"
+                                | "习作"
+                                | "习作例文"
+                                | "交流平台"
+                                | "阅读链接"
                         ),
                 "小学语文教材 {label} 缺分类、学习目标或观察记录"
             );
@@ -1361,7 +1393,8 @@ fn check_chinese_primary_pep_textbook(
             )?;
             pages_seen.extend(pages.iter().copied());
             count += 1;
-            lessons += usize::from(lesson.kind == kind);
+            lessons +=
+                usize::from(lesson.kind == kind || kind == "课文" && lesson.kind == "略读课文");
         }
         ensure!(
             count == expected
@@ -2256,16 +2289,18 @@ mod tests {
     use super::*;
 
     #[test]
-    fn primary_chinese_textbook_rejects_bad_page_and_senior_learning_content() {
+    fn primary_chinese_textbook_rejects_bad_pages_and_learning_stages() {
         let graph = Catalog::embedded().unwrap();
         assert_eq!(
             chinese_primary_pep_textbooks(&graph).unwrap(),
-            [89, 93, 100, 102]
+            [89, 93, 100, 102, 97]
         );
         let mut book: serde_json::Value =
             serde_json::from_str(CHINESE_PRIMARY_PEP_GRADE1_UPPER).unwrap();
         let mut lower: serde_json::Value =
             serde_json::from_str(CHINESE_PRIMARY_PEP_GRADE1_LOWER).unwrap();
+        let mut grade3: serde_json::Value =
+            serde_json::from_str(CHINESE_PRIMARY_PEP_GRADE3_UPPER).unwrap();
         let first = &mut book["lessons"][0];
         let reference = first["reference"].as_str().unwrap().to_owned();
         first["reference"] = reference.replace("/7.jpg", "/8.jpg").into();
@@ -2294,6 +2329,15 @@ mod tests {
                 &graph,
                 &book.to_string(),
                 &CHINESE_PRIMARY_GRADE1_UPPER
+            )
+            .is_err_and(|error| error.to_string().contains("学习内容关联不符"))
+        );
+        grade3["lessons"][0]["learning_contents"][0] = "第一学段 · 阅读与鉴赏第1项".into();
+        assert!(
+            check_chinese_primary_pep_textbook(
+                &graph,
+                &grade3.to_string(),
+                &CHINESE_PRIMARY_GRADE3_UPPER
             )
             .is_err_and(|error| error.to_string().contains("学习内容关联不符"))
         );
