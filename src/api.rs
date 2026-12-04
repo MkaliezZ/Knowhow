@@ -172,6 +172,15 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             }),
         )
         .route(
+            "/api/practice/chinese-primary-pep-grade4-upper",
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "application/json; charset=utf-8")],
+                    crate::standards::CHINESE_PRIMARY_PEP_GRADE4_UPPER,
+                )
+            }),
+        )
+        .route(
             "/api/practice/chinese-senior-pep-required-upper",
             get(|| async {
                 (
