@@ -306,65 +306,164 @@ const CHINESE_STAGE_EDITION: &str = "义务教育语文课程标准（2025年修
 const CHINESE_STAGE_SCAN: &str =
     "https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf";
 
-type ChineseTaskPages = [&'static [(u16, u16)]; 4];
+type PrintedPageSpan = (u16, u16);
 
-// Each range follows the printed pages of one numbered learning task.
-const CHINESE_TASK_PAGES: [(&str, ChineseTaskPages); 6] = [
-    (
-        "语言文字积累与梳理",
-        [
+struct ChineseTaskGroup {
+    name: &'static str,
+    learning: [&'static [PrintedPageSpan]; 4],
+    teaching: &'static [PrintedPageSpan],
+}
+
+const CHINESE_STAGES: [&str; 4] = ["第一学段", "第二学段", "第三学段", "第四学段"];
+const CHINESE_QUALITY_PAGES: [[PrintedPageSpan; 5]; 4] = [
+    [(37, 38), (38, 38), (38, 38), (38, 38), (38, 38)],
+    [(38, 39), (39, 39), (39, 39), (39, 39), (40, 40)],
+    [(40, 40), (40, 40), (40, 41), (41, 41), (41, 41)],
+    [(42, 42), (42, 42), (42, 43), (43, 43), (43, 43)],
+];
+
+// The slices follow the numbering and printed pages in the revised standard.
+const CHINESE_TASK_GROUPS: [ChineseTaskGroup; 6] = [
+    ChineseTaskGroup {
+        name: "语言文字积累与梳理",
+        learning: [
             &[(20, 20); 4],
             &[(21, 21); 3],
             &[(21, 21); 3],
             &[(21, 21), (21, 21), (22, 22)],
         ],
-    ),
-    (
-        "实用性阅读与交流",
-        [
+        teaching: &[(22, 22), (22, 22), (22, 23), (23, 23), (23, 23)],
+    },
+    ChineseTaskGroup {
+        name: "实用性阅读与交流",
+        learning: [
             &[(23, 23), (23, 24), (24, 24), (24, 24)],
             &[(24, 24); 3],
             &[(24, 24), (24, 24), (24, 24), (25, 25)],
             &[(25, 25); 3],
         ],
-    ),
-    (
-        "文学阅读与创意表达",
-        [
+        teaching: &[(25, 25), (25, 25), (26, 26)],
+    },
+    ChineseTaskGroup {
+        name: "文学阅读与创意表达",
+        learning: [
             &[(26, 26); 3],
             &[(26, 26), (26, 27), (27, 27)],
             &[(27, 27); 4],
             &[(27, 27), (27, 27), (27, 28), (28, 28)],
         ],
-    ),
-    (
-        "思辨性阅读与表达",
-        [
+        teaching: &[(28, 28); 3],
+    },
+    ChineseTaskGroup {
+        name: "思辨性阅读与表达",
+        learning: [
             &[(29, 29); 2],
             &[(29, 29); 3],
             &[(29, 30), (30, 30), (30, 30), (30, 30)],
             &[(30, 30); 4],
         ],
-    ),
-    (
-        "整本书阅读",
-        [
+        teaching: &[(30, 31), (31, 31), (31, 31), (31, 31)],
+    },
+    ChineseTaskGroup {
+        name: "整本书阅读",
+        learning: [
             &[(32, 32); 3],
             &[(32, 32); 3],
             &[(32, 32); 3],
             &[(33, 33); 3],
         ],
-    ),
-    (
-        "跨学科学习",
-        [
+        teaching: &[(33, 33), (33, 33), (33, 34), (34, 34)],
+    },
+    ChineseTaskGroup {
+        name: "跨学科学习",
+        learning: [
             &[(34, 34); 3],
             &[(34, 35), (35, 35), (35, 35)],
             &[(35, 35); 3],
             &[(35, 35), (35, 35), (35, 36), (36, 36), (36, 36)],
         ],
-    ),
+        teaching: &[(36, 36); 4],
+    },
 ];
+
+#[derive(Deserialize)]
+struct ChineseTeachingGuidance {
+    source: String,
+    groups: BTreeMap<String, Vec<ChineseTeachingNote>>,
+}
+
+#[derive(Deserialize)]
+struct ChineseTeachingNote {
+    number: usize,
+    printed_pages: Vec<u16>,
+    reference: String,
+    focus: String,
+    activity: String,
+    observation: String,
+    learning_contents: Vec<String>,
+}
+
+pub fn chinese_teaching_guidance() -> Result<usize> {
+    check_chinese_teaching_guidance(include_str!(
+        "../content/standards/chinese-teaching-guidance.json"
+    ))
+}
+
+fn check_chinese_teaching_guidance(input: &str) -> Result<usize> {
+    let guidance: ChineseTeachingGuidance =
+        serde_json::from_str(input).context("读取语文教学提示")?;
+    ensure!(
+        guidance.source == "zh-comp-2025",
+        "语文教学提示课标来源不符"
+    );
+    ensure!(
+        guidance.groups.len() == CHINESE_TASK_GROUPS.len(),
+        "语文教学提示任务群数量不符"
+    );
+    let mut count = 0;
+    for group in CHINESE_TASK_GROUPS {
+        let notes = guidance
+            .groups
+            .get(group.name)
+            .with_context(|| format!("缺少 {} 的教学提示", group.name))?;
+        ensure!(
+            notes.len() == group.teaching.len(),
+            "{} 的教学提示条款数量不符",
+            group.name
+        );
+        let learning: BTreeSet<_> = CHINESE_STAGES
+            .into_iter()
+            .zip(group.learning)
+            .flat_map(|(stage, ranges)| {
+                (1..=ranges.len()).map(move |item| format!("{stage} · {}第{item}项", group.name))
+            })
+            .collect();
+        for (index, (note, &(first, last))) in notes.iter().zip(group.teaching).enumerate() {
+            let label = format!("{}教学提示第{}项", group.name, index + 1);
+            ensure!(
+                note.number == index + 1
+                    && note.printed_pages.iter().copied().eq(first..=last)
+                    && note.reference == format!("{CHINESE_STAGE_SCAN}#page={}", first + 3),
+                "{label} 的序号或原件页码不符"
+            );
+            ensure!(
+                [&note.focus, &note.activity, &note.observation]
+                    .into_iter()
+                    .all(|text| !text.trim().is_empty()),
+                "{label} 缺少目标、活动或观察记录"
+            );
+            let linked: BTreeSet<_> = note.learning_contents.iter().collect();
+            ensure!(
+                !linked.is_empty()
+                    && linked.len() == note.learning_contents.len()
+                    && linked.iter().all(|section| learning.contains(*section)),
+                "{label} 的学习内容关联不符"
+            );
+            count += 1;
+        }
+    }
+    Ok(count)
+}
 
 fn check_chinese_stage_objectives(graph: &Catalog, requirements: &[Requirement]) -> Result<()> {
     let stages = [
@@ -478,9 +577,10 @@ fn check_chinese_stage_objectives(graph: &Catalog, requirements: &[Requirement])
         );
     }
     for (stage, volume, grades, band, culture_page, domains) in stages {
-        let tasks = CHINESE_TASK_PAGES
+        let stage_index = usize::from(stage) - 1;
+        let tasks = CHINESE_TASK_GROUPS
             .iter()
-            .map(|(unit, pages)| (*unit, pages[usize::from(stage) - 1]));
+            .map(|group| (group.name, group.learning[stage_index]));
         let objectives = domains.into_iter().chain(tasks).flat_map(|(unit, pages)| {
             pages
                 .iter()
@@ -489,8 +589,19 @@ fn check_chinese_stage_objectives(graph: &Catalog, requirements: &[Requirement])
                     (format!("{unit}第{}项", index + 1), unit, first, last)
                 })
         });
+        let quality = CHINESE_QUALITY_PAGES[stage_index]
+            .into_iter()
+            .enumerate()
+            .map(|(index, (first, last))| {
+                (
+                    format!("学业质量第{}段", index + 1),
+                    "学业质量",
+                    first,
+                    last,
+                )
+            });
         let culture = "文化内容实施";
-        for (heading, unit, first, last) in objectives.chain(std::iter::once((
+        for (heading, unit, first, last) in objectives.chain(quality).chain(std::iter::once((
             culture.to_owned(),
             culture,
             culture_page,
@@ -1097,6 +1208,26 @@ mod tests {
     use super::*;
 
     #[test]
+    fn chinese_teaching_guidance_validates_page_spans_and_links_to_its_own_learning_group() {
+        let input = include_str!("../content/standards/chinese-teaching-guidance.json");
+        assert_eq!(check_chinese_teaching_guidance(input).unwrap(), 23);
+        let mut data: serde_json::Value = serde_json::from_str(input).unwrap();
+        let pages = &mut data["groups"]["思辨性阅读与表达"][0]["printed_pages"];
+        pages.as_array_mut().unwrap().pop();
+        assert!(
+            check_chinese_teaching_guidance(&data.to_string())
+                .is_err_and(|error| error.to_string().contains("原件页码不符"))
+        );
+        data["groups"]["思辨性阅读与表达"][0]["printed_pages"] = serde_json::json!([30, 31]);
+        data["groups"]["思辨性阅读与表达"][0]["learning_contents"][0] =
+            serde_json::json!("第一学段 · 整本书阅读第1项");
+        assert!(
+            check_chinese_teaching_guidance(&data.to_string())
+                .is_err_and(|error| error.to_string().contains("学习内容关联不符"))
+        );
+    }
+
+    #[test]
     fn chinese_numbered_objectives_require_the_printed_pages_and_scoped_pairs() {
         let graph = Catalog::embedded().unwrap();
         let mut register: BTreeMap<String, Vec<Requirement>> =
@@ -1113,6 +1244,16 @@ mod tests {
                 .is_err_and(|error| error.to_string().contains("原件页码不符"))
         );
         rows[task].printed_pages = pages;
+        let quality = rows
+            .iter()
+            .position(|row| row.section == "第四学段 · 学业质量第3段")
+            .unwrap();
+        let pages = rows[quality].printed_pages.replace(vec![42]);
+        assert!(
+            check_chinese_stage_objectives(&graph, rows)
+                .is_err_and(|error| error.to_string().contains("原件页码不符"))
+        );
+        rows[quality].printed_pages = pages;
         let culture = rows
             .iter_mut()
             .find(|row| row.section == "第四学段 · 文化内容实施")

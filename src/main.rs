@@ -17,10 +17,14 @@ async fn main() -> Result<()> {
     match args.as_slice() {
         [cmd] if cmd == "check" => {
             let requirements = standards::check(&graph)?;
+            let chinese_teaching_guidance = standards::chinese_teaching_guidance()?;
             let vocabulary = vocabulary::audit(&graph)?;
             graph.check_pep_primary_appendices()?;
             println!("目录、来源、题目答案和先修关系校验通过");
             println!("课标对照中的 {requirements} 项要求均有可用诊断题");
+            println!(
+                "义教语文 {chinese_teaching_guidance} 条任务群教学提示有活动、观察证据及学习内容定位"
+            );
             println!(
                 "{} 个英语词项有诊断题定位，{} 项有专项题，其中 {} 项在同一知识点下兼有基础与迁移题",
                 vocabulary.entries, vocabulary.assessed_terms, vocabulary.paired_terms
