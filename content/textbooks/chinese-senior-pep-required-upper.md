@@ -172,4 +172,4 @@
 
 ## 仍待逐册核对
 
-已另行完成高中必修下册及选择性必修上、中、下册，义教教材的逐册核对待补。[必修下册教材对照](chinese-senior-pep-required-lower.md) · [选择性必修上册教材对照](chinese-senior-pep-selective-upper.md) · [选择性必修中册教材对照](chinese-senior-pep-selective-middle.md) · [选择性必修下册教材对照](chinese-senior-pep-selective-lower.md)
+已另行完成高中必修下册及选择性必修上、中、下册，小学已核对一年级上册。[小学一年级上册教材对照](chinese-primary-pep-grade1-upper.md) · [必修下册教材对照](chinese-senior-pep-required-lower.md) · [选择性必修上册教材对照](chinese-senior-pep-selective-upper.md) · [选择性必修中册教材对照](chinese-senior-pep-selective-middle.md) · [选择性必修下册教材对照](chinese-senior-pep-selective-lower.md)
