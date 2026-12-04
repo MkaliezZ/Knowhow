@@ -1276,16 +1276,26 @@ const CHINESE_PRIMARY_GRADE2_UPPER: ChineseCompulsoryPepVolume = ChineseCompulso
     image_offset: 5,
     grade: 2,
     topic_grades: [1, 5],
-    practice_tables: &[(
-        ChinesePrimaryPracticeKind::Recognition,
-        &[
-            (108, 85, 6),
-            (109, 120, 3),
-            (110, 122, 8),
-            (111, 113, 3),
-            (112, 42, 2),
-        ],
-    )],
+    practice_tables: &[
+        (
+            ChinesePrimaryPracticeKind::Recognition,
+            &[
+                (108, 85, 6),
+                (109, 120, 3),
+                (110, 122, 8),
+                (111, 113, 3),
+                (112, 42, 2),
+            ],
+        ),
+        (
+            ChinesePrimaryPracticeKind::Writing,
+            &[(113, 73, 0), (114, 111, 0), (115, 66, 0)],
+        ),
+        (
+            ChinesePrimaryPracticeKind::Word,
+            &[(116, 67, 0), (117, 109, 0), (118, 60, 0)],
+        ),
+    ],
     units: &[
         ("第一单元 阅读", (1, 15), 12, "课文", 3),
         ("第二单元 识字", (16, 27), 8, "识字课", 4),
