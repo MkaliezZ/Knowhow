@@ -27,6 +27,7 @@ async fn main() -> Result<()> {
                 chinese_primary_grade3_lower,
                 chinese_primary_grade4_upper,
                 chinese_primary_grade5_upper,
+                chinese_primary_grade6_upper,
             ] = standards::chinese_primary_pep_textbooks(&graph)?;
             let [
                 chinese_required_upper,
@@ -56,6 +57,9 @@ async fn main() -> Result<()> {
             );
             println!(
                 "统编小学语文五年级上册 {chinese_primary_grade5_upper} 个教材入口通过原页、第三学段课标与双型题证核验"
+            );
+            println!(
+                "统编小学语文六年级上册 {chinese_primary_grade6_upper} 个教材入口通过原页、第三学段课标与双型题证核验"
             );
             println!(
                 "统编高中语文必修上册 {chinese_required_upper} 个、必修下册 {chinese_required_lower} 个、选择性必修上册 {chinese_selective_upper} 个、选择性必修中册 {chinese_selective_middle} 个、选择性必修下册 {chinese_selective_lower} 个教材入口通过原页、课标与双型题证核验"

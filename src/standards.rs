@@ -1162,6 +1162,8 @@ pub const CHINESE_PRIMARY_PEP_GRADE4_UPPER: &str =
     include_str!("../content/textbooks/chinese-primary-pep-grade4-upper.json");
 pub const CHINESE_PRIMARY_PEP_GRADE5_UPPER: &str =
     include_str!("../content/textbooks/chinese-primary-pep-grade5-upper.json");
+pub const CHINESE_PRIMARY_PEP_GRADE6_UPPER: &str =
+    include_str!("../content/textbooks/chinese-primary-pep-grade6-upper.json");
 
 struct ChinesePrimaryPepVolume {
     title: &'static str,
@@ -1390,7 +1392,27 @@ const CHINESE_PRIMARY_GRADE5_UPPER: ChinesePrimaryPepVolume = ChinesePrimaryPepV
     ],
 };
 
-pub fn chinese_primary_pep_textbooks(graph: &Catalog) -> Result<[usize; 8]> {
+const CHINESE_PRIMARY_GRADE6_UPPER: ChinesePrimaryPepVolume = ChinesePrimaryPepVolume {
+    title: "六年级上册",
+    resource: "2e3dc199-9c42-486b-bbee-7731bd0ee227",
+    revision: "1787022985331",
+    grade: 6,
+    topic_grades: [3, 6],
+    practice_tables: &[],
+    units: &[
+        ("第一单元", (1, 12), 14, "课文", 3),
+        ("第二单元", (13, 30), 12, "课文", 4),
+        ("第三单元", (31, 48), 13, "课文", 3),
+        ("第四单元", (49, 68), 12, "课文", 3),
+        ("第五单元", (69, 80), 8, "课文", 2),
+        ("第六单元", (81, 96), 17, "课文", 4),
+        ("第七单元", (97, 108), 11, "课文", 3),
+        ("第八单元", (109, 125), 12, "课文", 4),
+        ("附表", (126, 130), 2, "附表", 2),
+    ],
+};
+
+pub fn chinese_primary_pep_textbooks(graph: &Catalog) -> Result<[usize; 9]> {
     Ok([
         check_chinese_primary_pep_textbook(
             graph,
@@ -1431,6 +1453,11 @@ pub fn chinese_primary_pep_textbooks(graph: &Catalog) -> Result<[usize; 8]> {
             graph,
             CHINESE_PRIMARY_PEP_GRADE5_UPPER,
             &CHINESE_PRIMARY_GRADE5_UPPER,
+        )?,
+        check_chinese_primary_pep_textbook(
+            graph,
+            CHINESE_PRIMARY_PEP_GRADE6_UPPER,
+            &CHINESE_PRIMARY_GRADE6_UPPER,
         )?,
     ])
 }
@@ -2606,7 +2633,7 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         assert_eq!(
             chinese_primary_pep_textbooks(&graph).unwrap(),
-            [89, 93, 100, 102, 97, 104, 109, 98]
+            [89, 93, 100, 102, 97, 104, 109, 98, 101]
         );
         let mut book: serde_json::Value =
             serde_json::from_str(CHINESE_PRIMARY_PEP_GRADE1_UPPER).unwrap();
