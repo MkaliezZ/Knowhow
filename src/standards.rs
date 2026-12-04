@@ -851,6 +851,8 @@ pub const CHINESE_SENIOR_PEP_SELECTIVE_UPPER: &str =
     include_str!("../content/textbooks/chinese-senior-pep-selective-upper.json");
 pub const CHINESE_SENIOR_PEP_SELECTIVE_MIDDLE: &str =
     include_str!("../content/textbooks/chinese-senior-pep-selective-middle.json");
+pub const CHINESE_SENIOR_PEP_SELECTIVE_LOWER: &str =
+    include_str!("../content/textbooks/chinese-senior-pep-selective-lower.json");
 
 const CHINESE_SENIOR_PEP_EDITION: &str = "统编高中语文（2019年审定）";
 
@@ -927,6 +929,20 @@ const CHINESE_SENIOR_SELECTIVE_MIDDLE: ChineseSeniorPepVolume = ChineseSeniorPep
     ],
 };
 
+const CHINESE_SENIOR_SELECTIVE_LOWER: ChineseSeniorPepVolume = ChineseSeniorPepVolume {
+    title: "选择性必修下册",
+    resource: "2de54e6d-1f82-4fdc-9f26-c94dfed9c5af",
+    revision: "1787023161945",
+    page_offset: 5,
+    units: &[
+        ("第一单元", 1, 20, 24, 7),
+        ("第二单元", 21, 70, 18, 7),
+        ("第三单元", 71, 90, 21, 6),
+        ("第四单元", 91, 114, 13, 3),
+        ("古诗词诵读", 115, 118, 4, 4),
+    ],
+};
+
 #[derive(Deserialize)]
 struct ChineseSeniorTextbook {
     edition: String,
@@ -945,7 +961,7 @@ struct ChineseSeniorLesson {
     row: Requirement,
 }
 
-pub fn chinese_senior_pep_textbooks(graph: &Catalog) -> Result<[usize; 4]> {
+pub fn chinese_senior_pep_textbooks(graph: &Catalog) -> Result<[usize; 5]> {
     Ok([
         check_chinese_senior_pep_textbook(
             graph,
@@ -966,6 +982,11 @@ pub fn chinese_senior_pep_textbooks(graph: &Catalog) -> Result<[usize; 4]> {
             graph,
             CHINESE_SENIOR_PEP_SELECTIVE_MIDDLE,
             &CHINESE_SENIOR_SELECTIVE_MIDDLE,
+        )?,
+        check_chinese_senior_pep_textbook(
+            graph,
+            CHINESE_SENIOR_PEP_SELECTIVE_LOWER,
+            &CHINESE_SENIOR_SELECTIVE_LOWER,
         )?,
     ])
 }
@@ -1978,7 +1999,7 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         assert_eq!(
             chinese_senior_pep_textbooks(&graph).unwrap(),
-            [119, 113, 72, 69]
+            [119, 113, 72, 69, 80]
         );
         let mut upper: serde_json::Value =
             serde_json::from_str(CHINESE_SENIOR_PEP_REQUIRED_UPPER).unwrap();
@@ -1988,10 +2009,13 @@ mod tests {
             serde_json::from_str(CHINESE_SENIOR_PEP_SELECTIVE_UPPER).unwrap();
         let mut selective_middle: serde_json::Value =
             serde_json::from_str(CHINESE_SENIOR_PEP_SELECTIVE_MIDDLE).unwrap();
+        let mut selective_lower: serde_json::Value =
+            serde_json::from_str(CHINESE_SENIOR_PEP_SELECTIVE_LOWER).unwrap();
         let lower_first_page = lower["lessons"][0]["reference"].clone();
         let upper_first_page = upper["lessons"][0]["reference"].clone();
         let selective_first_page = selective_upper["lessons"][0]["reference"].clone();
         let selective_middle_first_page = selective_middle["lessons"][0]["reference"].clone();
+        let selective_lower_first_page = selective_lower["lessons"][0]["reference"].clone();
         for (data, spec, other_volume_image) in [
             (&mut upper, &CHINESE_SENIOR_REQUIRED_UPPER, lower_first_page),
             (
@@ -2007,6 +2031,11 @@ mod tests {
             (
                 &mut selective_middle,
                 &CHINESE_SENIOR_SELECTIVE_MIDDLE,
+                selective_lower_first_page,
+            ),
+            (
+                &mut selective_lower,
+                &CHINESE_SENIOR_SELECTIVE_LOWER,
                 upper_first_page,
             ),
         ] {

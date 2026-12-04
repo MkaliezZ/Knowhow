@@ -23,6 +23,7 @@ async fn main() -> Result<()> {
                 chinese_required_lower,
                 chinese_selective_upper,
                 chinese_selective_middle,
+                chinese_selective_lower,
             ] = standards::chinese_senior_pep_textbooks(&graph)?;
             let vocabulary = vocabulary::audit(&graph)?;
             graph.check_pep_primary_appendices()?;
@@ -32,7 +33,7 @@ async fn main() -> Result<()> {
                 "义教语文 {chinese_teaching_guidance} 条任务群教学提示有活动、观察证据及学习内容定位"
             );
             println!(
-                "统编高中语文必修上册 {chinese_required_upper} 个、必修下册 {chinese_required_lower} 个、选择性必修上册 {chinese_selective_upper} 个、选择性必修中册 {chinese_selective_middle} 个教材入口通过原页、课标与双型题证核验"
+                "统编高中语文必修上册 {chinese_required_upper} 个、必修下册 {chinese_required_lower} 个、选择性必修上册 {chinese_selective_upper} 个、选择性必修中册 {chinese_selective_middle} 个、选择性必修下册 {chinese_selective_lower} 个教材入口通过原页、课标与双型题证核验"
             );
             println!(
                 "{} 个英语词项有诊断题定位，{} 项有专项题，其中 {} 项在同一知识点下兼有基础与迁移题",

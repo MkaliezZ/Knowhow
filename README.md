@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 9,164 个知识点和 54,270 道诊断题。15,503 条关系中有 3,247 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 9,182 个知识点和 54,308 道诊断题。15,521 条关系中有 3,255 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教语文 2025 年修订课标按六三学制逐条核对了一至九年级的 73 条编号学段要求及 4 段文化内容实施说明。每条配基础题、迁移题和课堂观察方法。识字积累、书法临摹、整本书阅读等表现由课堂和学习档案记录。[语文学段实作](content/practice/chinese-stages.md#一至九年级课标逐条对照)
 
@@ -20,7 +20,9 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 
 统编高中语文选择性必修上册核对印刷第 1–106 页。16 篇课文、4 首附录诗词、研习任务及“逻辑的力量”的实作练习共 72 个可选练入口，关联 45 个知识点与 90 道去重诊断题。新增 22 个知识点并独立编写 48 道题，其中 2 组在已有知识点上新编，分别对应《老子》四章和推理活动。[选择性必修上册逐项对照](content/textbooks/chinese-senior-pep-selective-upper.md)
 
-统编高中语文选择性必修中册核对印刷第 1–130 页。22 篇课文、4 首附录诗词、理论阅读、史传与申论等研习活动共 69 个可选练入口，关联 38 个知识点和 76 道去重诊断题。本轮独立编写 21 个知识点和 44 道题，含在已有知识点上补编的文言特殊句式题组。高中语文已核四册共 373 个入口。[选择性必修中册逐项对照](content/textbooks/chinese-senior-pep-selective-middle.md)
+统编高中语文选择性必修中册核对印刷第 1–130 页。22 篇课文、4 首附录诗词、理论阅读、史传与申论等研习活动共 69 个可选练入口，关联 38 个知识点和 76 道去重诊断题。新增 21 个知识点和 44 道原创题，含在已有知识点上补编的文言特殊句式题组。[选择性必修中册逐项对照](content/textbooks/chinese-senior-pep-selective-middle.md)
+
+统编高中语文选择性必修下册核对印刷第 1–118 页。23 篇课文、4 首附录诗词、拓展诵读及研习活动共 80 个可选练入口，关联 52 个知识点和 104 道去重诊断题，其中新增 18 个知识点和 38 道原创题。统编高中语文五册已逐册核对，共 453 个选练入口。[选择性必修下册逐项对照](content/textbooks/chinese-senior-pep-selective-lower.md)
 
 义教英语的 58 项语法项目和 12 项语音项目均有基础题与迁移题，语音题可播放录音。核心素养的 12 个分项配有在线题和课堂活动，三个年段的综合表现通过合作任务、口头交流和作品取证。[英语课标对照](content/standards/english.md) · [核心素养课堂活动](content/practice/english-core-features.md) · [语音课堂活动](content/practice/english-pronunciation.md)
 
@@ -114,7 +116,7 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 `GET /api/practice/chinese-senior-references` 返回高中语文教学提示、课内外读物建议和古诗文背诵原页索引。`learning_contents` 可作课标学习范围，已配逐篇诊断的普通条目带有 `exercise.section` 和知识点 ID。「古代文论选段」每个分项的练习登记在 `selections[].exercise`。[高中语文课堂使用说明](content/practice/chinese-senior-standards.md)
 
-`GET /api/practice/chinese-senior-pep-required-upper`、`GET /api/practice/chinese-senior-pep-required-lower`、`GET /api/practice/chinese-senior-pep-selective-upper` 和 `GET /api/practice/chinese-senior-pep-selective-middle` 分别返回必修上册、必修下册、选择性必修上册和选择性必修中册的教材入口、原页、课标学习内容和课堂观察项。把返回的 `edition`、`volume` 和 `lessons[].section` 分别填入诊断 `scope` 的 `edition`、`volume` 和 `unit`，即可按入口发起两题诊断。
+统编高中语文五册通过 `GET /api/practice/chinese-senior-pep-{册别}` 提供教材入口、原页、课标学习内容和课堂观察项。册别依次为 `required-upper`、`required-lower`、`selective-upper`、`selective-middle` 和 `selective-lower`。把返回的 `edition`、`volume` 和 `lessons[].section` 分别填入诊断 `scope` 的 `edition`、`volume` 和 `unit`，即可按入口发起两题诊断。
 
 ## 继续开发
 
