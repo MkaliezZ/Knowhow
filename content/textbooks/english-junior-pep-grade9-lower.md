@@ -2,9 +2,9 @@
 
 封面标记 2024 年审定。按公开书影核对教材印刷页，含第 1–50 页五个单元正文、Reading Plus、两部选学戏剧及附录中的部分栏目。人民教育出版社的新版教材说明确认选学戏剧的设置。书影由公开页面提供，国家中小学智慧教育平台的同版条目仍待核实。原有公开转录样本仍可按原入口使用。 [审定封面](https://q8.itc.cn/q_70/images01/20261020/70b5ad431276494b9c093910915682af.jpeg) · [公开书影](https://www.sohu.com/a/1090222739_122740674) · [人教社教材说明](https://www.pep.com.cn/xw/zt/hd/12/xjcjs/cz/202510/t20251024_2004130.html) · [转录样本对照](english-junior-pep-grade9-lower-sample.md)
 
-在学习页选择「英语」「初中」「九年级」「人教版初中英语（新教材）」「九年级下册」，再选单元或栏目。315 个精确到印刷页的入口关联 52 个知识点和 482 道去重诊断题。每处都有基础题与迁移题，原有 106 处样本入口共用相同的题号。题干和录音为 Knowhow 独立编写。 [试听文本](../audio/AUDIO-SOURCES.md#人教版初中英语九年级诊断录音)
+在学习页选择「英语」「初中」「九年级」「人教版初中英语（新教材）」「九年级下册」，再选单元或栏目。520 个精确到印刷页的入口关联 69 个知识点和 710 道去重诊断题。每处都有基础题与迁移题，原有 106 处样本入口共用相同的题号。题干和录音为 Knowhow 独立编写。 [试听文本](../audio/AUDIO-SOURCES.md#人教版初中英语九年级诊断录音)
 
-表中附录保留原入口名称，页码对应公开书影。词汇栏目可练词义和检索策略。第一单元词汇与专名、全册不规则动词另有逐项入口。口语发言、完整写作与表演采用真实作品和课堂观察。
+表中附录保留原入口名称，页码对应公开书影。词汇栏目可练词义和检索策略。第一至第三单元的词汇与专名、全册不规则动词另有逐项入口。口语发言、完整写作与表演采用真实作品和课堂观察。
 
 ## Unit 1 Let's Celebrate!
 
@@ -165,9 +165,12 @@
 | 附录样本 · 按字母序及语境查词 | 依字母次序定位，再用上下文和音标查证。 | — | [第 94 页](https://q5.itc.cn/q_70/images01/20261020/a3727686ad76423bbb5029aee3086af2.jpeg) |
 | 附录样本 · 词形表练习 | 按原形与过去时或过去分词的位置核对动词。 | — | [第 99 页](https://q9.itc.cn/q_70/images01/20261020/563ec79c51314ca589fa6805c89efc8c.jpeg) |
 
-## 第一单元词汇与专名
+## 第一至第三单元词汇与专名
 
 第 88–89 页的 41 个普通词汇与搭配、14 个专名和文化用词均可按「附录词汇 · Unit 1」或「附录专名 · Unit 1」选练。40 个普通词汇也可从「附录 A–Z」进入同一题组。*swirl* 见单元词表，A–Z 未单列。*Chinese lunar calendar* 按第 94 页及实际语境解释为中国农历。 [单元词表](https://q7.itc.cn/q_70/images01/20261020/d8a04cfa6c1044acbe038af6c54d4d69.jpeg) · [第 89 页](https://q6.itc.cn/q_70/images01/20261020/83484cfdb4814711a978405fcc8d937d.jpeg) · [第 94 页](https://q5.itc.cn/q_70/images01/20261020/a3727686ad76423bbb5029aee3086af2.jpeg) · [第 95 页](https://q1.itc.cn/q_70/images01/20261020/88af8a27e84146ecbe3f883db7df8b0a.jpeg) · [第 96 页](https://q6.itc.cn/q_70/images01/20261020/4af470d4918e4ef496dffb34d6a2d5e5.jpeg) · [第 97 页](https://q2.itc.cn/q_70/images01/20261020/93f4ac97fd43461baefd5b113aa78e1d.jpeg) · [第 98 页](https://q2.itc.cn/q_70/images01/20261020/55915db830b04f5282b879051075cba0.jpeg) · [词项题证索引](english-junior-pep-grade9-lower-vocabulary.json)
+
+
+第 89–91 页第二、第三单元分别登记 59 和 55 个词项。23 个专名、文化名称和技术用词可按「附录专名」选择，91 个普通词项也能从「附录 A–Z」练到同一组题。考古词汇练习可用英语说明 CT 图像和 DNA 检测各能支持什么判断。艺术词汇练习可从展签辨认作品材料、媒介和署名。 [第 89 页](https://q6.itc.cn/q_70/images01/20261020/83484cfdb4814711a978405fcc8d937d.jpeg) · [第 90 页](https://q5.itc.cn/q_70/images01/20261020/a77b23b90c3d4fc097eb8a14cdf352c1.jpeg) · [第 91 页](https://q1.itc.cn/q_70/images01/20261020/49f22474e68f4c498e5b713fc99e14c3.jpeg) · [埃及文物部门吉萨资料](https://egymonuments.gov.eg/archaeological-sites/giza-plateau/) · [FDA 的 CT 成像资料](https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct) · [卢浮宫《蒙娜丽莎》馆藏说明](https://musee.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana) · [大都会艺术博物馆明轩档案](https://www.metmuseum.org/art/collection/search/78870)
 
 ## 不规则动词
 
@@ -177,4 +180,4 @@
 
 ## 仍待核对
 
-第二至第五单元的分单元词汇、专名及对应 A–Z 入口待逐项登记。两部戏剧已有阅读和改编诊断，逐场测评仍待补齐。
+第四、第五单元的分单元词汇、专名及对应 A–Z 入口待逐项登记。两部戏剧已有阅读和改编诊断，逐场测评仍待补齐。

@@ -1578,7 +1578,7 @@ fn audit_pep_lower_grade_9_words(
             .pages
             .keys()
             .copied()
-            .eq([88, 89, 94, 95, 96, 97, 98])
+            .eq([88, 89, 90, 91, 94, 95, 96, 97, 98])
             && inventory
                 .pages
                 .values()
@@ -1657,16 +1657,25 @@ fn audit_pep_lower_grade_9_words(
             );
         }
     }
+    let mut unit_counts = BTreeMap::new();
+    let mut proper_counts = BTreeMap::new();
     for (term, row) in &inventory.words {
+        let unit_pages = match row.unit {
+            1 => 88..=89,
+            2 => 89..=90,
+            3 => 90..=91,
+            _ => anyhow::bail!("人教版九下附录 {term} 的单元未登记"),
+        };
         ensure!(
-            row.unit == 1
-                && (88..=89).contains(&row.page)
+            unit_pages.contains(&row.page)
                 && row.alphabetical_page.is_none() == (row.proper || term == "swirl")
                 && row
                     .alphabetical_page
                     .is_none_or(|page| (94..=98).contains(&page)),
-            "人教版九下第一单元 {term} 的词汇或 A–Z 页码不符"
+            "人教版九下附录 {term} 的单元词汇或 A–Z 页码不符"
         );
+        *unit_counts.entry(row.unit).or_insert(0) += 1;
+        *proper_counts.entry(row.unit).or_insert(0) += usize::from(row.proper);
         let pair = primary
             .get(term.as_str())
             .with_context(|| format!("人教版九下单元词表 {term} 缺少基础题和迁移题"))?;
@@ -1678,10 +1687,11 @@ fn audit_pep_lower_grade_9_words(
         }
     }
     ensure!(
-        by_printed_page == BTreeMap::from([(88, 51), (89, 4)])
-            && inventory.words.values().filter(|word| word.proper).count() == 14
-            && alphabetical.len() == 40,
-        "人教版九下第一单元的词项、专名或 A–Z 数量不符"
+        by_printed_page == BTreeMap::from([(88, 51), (89, 47), (90, 49), (91, 22)])
+            && unit_counts == BTreeMap::from([(1, 55), (2, 59), (3, 55)])
+            && proper_counts == BTreeMap::from([(1, 14), (2, 11), (3, 12)])
+            && alphabetical.len() == 131,
+        "人教版九下第一至第三单元的词项、专名或 A–Z 数量不符"
     );
     Ok(IndexedLexicon {
         words: AppendixLevel {
@@ -2669,8 +2679,12 @@ mod tests {
     fn pep_nine_lower_word_index_requires_its_printed_page_and_unit_pair() {
         let mut graph = Catalog::embedded().unwrap();
         let report = audit(&graph).unwrap();
-        assert_eq!(report.pep_lower_grade_9_words.words.with_pair, 55);
-        assert_eq!(report.pep_lower_grade_9_words.alphabetical_references, 40);
+        assert_eq!(report.pep_lower_grade_9_words.words.with_pair, 169);
+        assert_eq!(
+            report.pep_lower_grade_9_words.words.by_printed_page[&90],
+            49
+        );
+        assert_eq!(report.pep_lower_grade_9_words.alphabetical_references, 131);
         assert_eq!(report.pep_lower_grade_9_verbs.with_pair, 101);
         assert_eq!(report.pep_lower_grade_9_verbs.by_printed_page[&102], 20);
 
