@@ -6,6 +6,8 @@ use unicode_normalization::UnicodeNormalization;
 pub const TARGET_TOPICS: usize = 4232;
 pub const BENCHMARK_QUESTIONS: usize = 17092;
 pub const MAX_TYPED_ANSWER_CHARS: usize = 150;
+pub(crate) const PEP_THREE_UPPER_ASSET: &str =
+    "dd6173ba-579a-356e-900c-cb53e152229c.t/zh-CN/1787124944504";
 pub(crate) const PEP_FOUR_UPPER_ASSET: &str =
     "be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912";
 pub(crate) const PEP_FOUR_LOWER_ASSET: &str =
@@ -396,9 +398,58 @@ struct PepPrimaryAppendixBook {
     expression_groups: usize,
     expression_counts: [u8; 6],
     rows_on_first_page: [u8; 6],
-    song_pages: [&'static [u8]; 6],
+    songs: &'static [(u8, &'static [u8])],
+    chants: &'static [(u8, &'static [u8])],
+    alphabet_page: Option<u8>,
     pronunciation_pages: &'static [u8],
 }
+
+const PEP_THREE_UPPER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook {
+    volume: "三年级上册",
+    grade: 3,
+    index_json: include_str!(
+        "../content/textbooks/english-primary-pep-grade3-upper-appendices.json"
+    ),
+    page_url: |page| {
+        format!(
+            "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{PEP_THREE_UPPER_ASSET}/transcode/image/{}.jpg",
+            page + 5
+        )
+    },
+    expression_page: 89,
+    expression_groups: 20,
+    expression_counts: [9, 5, 11, 7, 8, 11],
+    rows_on_first_page: [9, 5, 11, 0, 0, 0],
+    songs: &[
+        (1, &[78]),
+        (2, &[78]),
+        (2, &[78]),
+        (3, &[78, 79]),
+        (4, &[79]),
+        (5, &[79]),
+        (6, &[79]),
+    ],
+    chants: &[
+        (1, &[80]),
+        (1, &[80]),
+        (2, &[80]),
+        (2, &[80]),
+        (2, &[80]),
+        (3, &[81]),
+        (3, &[81]),
+        (4, &[81]),
+        (4, &[81]),
+        (4, &[81]),
+        (5, &[81, 82]),
+        (5, &[82]),
+        (5, &[82]),
+        (6, &[82]),
+        (6, &[82]),
+        (6, &[82]),
+    ],
+    alphabet_page: Some(91),
+    pronunciation_pages: &[],
+};
 
 const PEP_FOUR_UPPER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook {
     volume: "四年级上册",
@@ -416,7 +467,16 @@ const PEP_FOUR_UPPER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook
     expression_groups: 21,
     expression_counts: [4, 6, 6, 5, 9, 10],
     rows_on_first_page: [4, 6, 6, 4, 0, 0],
-    song_pages: [&[78], &[78], &[78], &[78], &[78, 79], &[79]],
+    songs: &[
+        (1, &[78]),
+        (2, &[78]),
+        (3, &[78]),
+        (4, &[78]),
+        (5, &[78, 79]),
+        (6, &[79]),
+    ],
+    chants: &[],
+    alphabet_page: None,
     pronunciation_pages: &[],
 };
 
@@ -436,7 +496,16 @@ const PEP_FOUR_LOWER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook
     expression_groups: 18,
     expression_counts: [5, 4, 6, 6, 5, 5],
     rows_on_first_page: [5, 4, 6, 6, 1, 0],
-    song_pages: [&[78], &[78], &[78], &[78, 79], &[79], &[79]],
+    songs: &[
+        (1, &[78]),
+        (2, &[78]),
+        (3, &[78]),
+        (4, &[78, 79]),
+        (5, &[79]),
+        (6, &[79]),
+    ],
+    chants: &[],
+    alphabet_page: None,
     pronunciation_pages: &[88, 88, 88, 89, 89],
 };
 
@@ -456,7 +525,16 @@ const PEP_FIVE_UPPER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook
     expression_page: 87,
     expression_counts: [8, 7, 7, 4, 6, 6],
     rows_on_first_page: [8, 7, 7, 0, 0, 0],
-    song_pages: [&[78], &[78], &[78], &[79], &[79], &[79]],
+    songs: &[
+        (1, &[78]),
+        (2, &[78]),
+        (3, &[78]),
+        (4, &[79]),
+        (5, &[79]),
+        (6, &[79]),
+    ],
+    chants: &[],
+    alphabet_page: None,
     pronunciation_pages: &[],
 };
 
@@ -471,7 +549,16 @@ const PEP_FIVE_LOWER_APPENDICES: PepPrimaryAppendixBook = PepPrimaryAppendixBook
     expression_page: 89,
     expression_counts: [7, 8, 6, 6, 8, 9],
     rows_on_first_page: [7, 8, 5, 0, 0, 0],
-    song_pages: [&[78], &[78], &[78, 79], &[79], &[79], &[79, 80]],
+    songs: &[
+        (1, &[78]),
+        (2, &[78]),
+        (3, &[78, 79]),
+        (4, &[79]),
+        (5, &[79]),
+        (6, &[79, 80]),
+    ],
+    chants: &[],
+    alphabet_page: None,
     pronunciation_pages: &[91, 91, 91, 91, 92, 92, 92],
 };
 
@@ -486,6 +573,7 @@ impl Catalog {
 
     pub(crate) fn check_pep_primary_appendices(&self) -> Result<()> {
         for book in [
+            &PEP_THREE_UPPER_APPENDICES,
             &PEP_FOUR_UPPER_APPENDICES,
             &PEP_FOUR_LOWER_APPENDICES,
             &PEP_FIVE_UPPER_APPENDICES,
@@ -507,7 +595,7 @@ impl Catalog {
         }
 
         #[derive(Deserialize)]
-        struct Song {
+        struct UnitActivity {
             unit: u8,
             pages: Vec<u8>,
             chapter: String,
@@ -523,18 +611,21 @@ impl Catalog {
         struct Index {
             pages: BTreeMap<u8, String>,
             expressions: Vec<Expression>,
-            songs: Vec<Song>,
+            songs: Vec<UnitActivity>,
+            #[serde(default)]
+            chants: Vec<UnitActivity>,
             #[serde(default)]
             pronunciation: Vec<Pronunciation>,
         }
 
         let index: Index = serde_json::from_str(book.index_json).context("附录索引")?;
         let expected_pages: BTreeSet<_> = book
-            .song_pages
-            .into_iter()
-            .flatten()
-            .chain(book.pronunciation_pages)
-            .copied()
+            .songs
+            .iter()
+            .chain(book.chants)
+            .flat_map(|(_, pages)| pages.iter().copied())
+            .chain(book.pronunciation_pages.iter().copied())
+            .chain(book.alphabet_page)
             .chain(book.expression_page..=book.expression_page + 1)
             .collect();
         ensure!(
@@ -569,7 +660,7 @@ impl Catalog {
             );
             ensure!(
                 entries
-                    .insert(item.chapter.as_str(), ("附录常用表达", item.pages[0]))
+                    .insert(item.chapter.clone(), ("附录常用表达", item.pages[0]))
                     .is_none(),
                 "常用表达入口重复 {}",
                 item.chapter
@@ -583,29 +674,44 @@ impl Catalog {
             "常用表达未覆盖各单元的印刷条目"
         );
         ensure!(
-            index.songs.len() == 6
-                && index
-                    .pronunciation
-                    .iter()
-                    .map(|item| item.page)
-                    .eq(book.pronunciation_pages.iter().copied()),
-            "歌曲或语音小节数不符"
+            index
+                .pronunciation
+                .iter()
+                .map(|item| item.page)
+                .eq(book.pronunciation_pages.iter().copied()),
+            "语音小节数不符"
         );
-        for (i, (song, pages)) in index.songs.iter().zip(book.song_pages).enumerate() {
-            ensure!(
-                usize::from(song.unit) == i + 1
-                    && song.pages == pages
-                    && entries
-                        .insert(song.chapter.as_str(), ("附录歌曲", pages[0]))
+        for (activities, expected, group) in [
+            (&index.songs, book.songs, "附录歌曲"),
+            (&index.chants, book.chants, "附录歌谣"),
+        ] {
+            ensure!(activities.len() == expected.len(), "{group}数量不符");
+            for (activity, &(unit, pages)) in activities.iter().zip(expected) {
+                ensure!(
+                    activity.unit == unit
+                        && activity.pages == pages
+                        && entries
+                            .insert(activity.chapter.clone(), (group, pages[0]))
+                            .is_none(),
+                    "{group}的单元、原页或入口不符 {}",
+                    activity.chapter
+                );
+            }
+        }
+        if let Some(page) = book.alphabet_page {
+            for letter in 'A'..='Z' {
+                ensure!(
+                    entries
+                        .insert(format!("字母 · {letter}"), ("附录字母", page))
                         .is_none(),
-                "歌曲的单元、原页或入口不符 {}",
-                song.chapter
-            );
+                    "字母入口重复 {letter}"
+                );
+            }
         }
         for item in &index.pronunciation {
             ensure!(
                 entries
-                    .insert(item.chapter.as_str(), ("附录语音", item.page))
+                    .insert(item.chapter.clone(), ("附录语音", item.page))
                     .is_none(),
                 "语音入口重复 {}",
                 item.chapter
@@ -617,7 +723,7 @@ impl Catalog {
                     || scope.volume != book.volume
                     || !matches!(
                         scope.unit.as_deref(),
-                        Some("附录常用表达" | "附录歌曲" | "附录语音")
+                        Some("附录常用表达" | "附录歌曲" | "附录语音" | "附录歌谣" | "附录字母")
                     )
                 {
                     continue;
@@ -642,10 +748,24 @@ impl Catalog {
                         && self.questions.get(transfer).is_some_and(|q| {
                             q.topic == topic.id
                                 && q.transfer
-                                && (group != "附录歌曲" || q.audio.is_some())
+                                && (!matches!(group, "附录歌曲" | "附录歌谣" | "附录字母")
+                                    || q.audio.is_some())
                         }),
                     "附录年级、原页或题组不符 {chapter}"
                 );
+                if group == "附录字母" {
+                    let letter = chapter
+                        .strip_prefix("字母 · ")
+                        .context("缺少英文字母名称")?
+                        .to_ascii_lowercase();
+                    ensure!(
+                        matches!(&self.questions[basic].key, AnswerKey::Choice { options, correct }
+                            if options[*correct] == letter)
+                            && matches!(&self.questions[transfer].key, AnswerKey::Text { accepted, case_sensitive: true }
+                                if accepted == std::slice::from_ref(&letter)),
+                        "字母表题组的大小写答案不符 {chapter}"
+                    );
+                }
             }
         }
         ensure!(entries.is_empty(), "附录缺少栏目 {entries:?}");
@@ -1667,6 +1787,27 @@ mod tests {
                 "文学角 · 从剧本动作和对白推断人物意图",
                 "附录 · Grammar file · 核对 SV、SVC 和 SVO",
             ],
+        );
+    }
+
+    #[test]
+    fn pep_grade_three_upper_checks_each_alphabet_answer() {
+        let mut graph = Catalog::embedded().unwrap();
+        graph.check_pep_primary_appendices().unwrap();
+        let transfer = graph
+            .questions
+            .get_mut(
+                "english.alphabet-match-upper-and-lower.pep3-upper-appendix-alphabet-z-transfer",
+            )
+            .unwrap();
+        transfer.key = super::AnswerKey::Text {
+            accepted: vec!["x".into()],
+            case_sensitive: true,
+        };
+        assert!(
+            graph
+                .check_pep_primary_appendix(&super::PEP_THREE_UPPER_APPENDICES)
+                .is_err_and(|e| e.to_string().contains("大小写答案不符 字母 · Z"))
         );
     }
 

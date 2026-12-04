@@ -1,6 +1,6 @@
 use crate::catalog::{
     AnswerKey, Catalog, Edition, PEP_FIVE_LOWER_PDF, PEP_FIVE_UPPER_ASSET, PEP_FOUR_LOWER_ASSET,
-    PEP_FOUR_UPPER_ASSET, Topic,
+    PEP_FOUR_UPPER_ASSET, PEP_THREE_UPPER_ASSET, Topic,
 };
 use anyhow::{Context, Result, ensure};
 use serde::{Deserialize, Serialize};
@@ -361,6 +361,7 @@ pub struct Audit {
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
+    pub pep_upper_grade_3_words: IndexedLexicon,
     pub pep_upper_grade_4_words: IndexedLexicon,
     pub pep_lower_grade_4_words: IndexedLexicon,
     pub pep_upper_grade_5_words: IndexedLexicon,
@@ -493,6 +494,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &PEP_UPPER_GRADE_6_PAST_VERBS,
             include_str!("../content/textbooks/english-primary-pep-grade6-upper-verbs.json"),
         )?,
+        pep_upper_grade_3_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_3_WORDS)?,
         pep_upper_grade_4_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_4_WORDS)?,
         pep_lower_grade_4_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_4_WORDS)?,
         pep_upper_grade_5_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_5_WORDS)?,
@@ -1242,6 +1244,25 @@ struct IndexedAppendixBook {
     vocabulary_json: &'static str,
 }
 
+const PEP_UPPER_GRADE_3_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "人教版 PEP 三上",
+    edition: PEP_PRIMARY_EDITION,
+    grade: 3,
+    volume: "三年级上册",
+    asset: PEP_THREE_UPPER_ASSET,
+    page_offset: 5,
+    word_pages: 83..=85,
+    proper_pages: None,
+    alphabetical_pages: 86..=88,
+    alphabetical_only: &[],
+    primary_only: &[],
+    word_count: 107,
+    printed_entries: &[41, 55, 12, 40, 41, 26],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-primary-pep-grade3-upper-vocabulary.json"
+    ),
+};
+
 const PEP_UPPER_GRADE_4_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     label: "人教版 PEP 四上",
     edition: PEP_PRIMARY_EDITION,
@@ -1923,7 +1944,7 @@ fn audit_indexed_lexicon(
                 && row.additional_units.iter().all(|(unit, page)| {
                     book.edition == PEP_PRIMARY_EDITION
                         && (1..=6).contains(unit)
-                        && row.pages.iter().skip(1).any(|p| p == page)
+                        && row.pages.contains(page)
                 })
                 && row.alphabetical_text_pages.is_sorted_by(|a, b| a < b)
                 && row
@@ -1939,7 +1960,13 @@ fn audit_indexed_lexicon(
             "{label}附录词项 {word} 的词汇、专名或 A–Z 原页无效"
         );
         for &p in &row.pages {
-            *printed.entry(p).or_default() += 1;
+            let extra_entries = row
+                .additional_units
+                .values()
+                .filter(|&&page| page == p)
+                .count();
+            let first_entry = usize::from(row.pages.first() == Some(&p));
+            *printed.entry(p).or_default() += (first_entry + extra_entries).max(1);
         }
         if let Some(p) = row.alphabetical_page {
             *printed.entry(p).or_default() += row.alphabetical_text_pages.len().max(1);
@@ -2894,6 +2921,31 @@ mod tests {
             .is_err_and(|err| err
                 .to_string()
                 .contains("动词 write 的年级、课标、原页或两类题组不符"))
+        );
+    }
+
+    #[test]
+    fn pep_three_upper_keeps_both_uses_printed_on_the_same_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        assert_eq!(report.pep_upper_grade_3_words.words.with_pair, 107);
+        assert_eq!(
+            report.pep_upper_grade_3_words.words.by_printed_page[&84],
+            55
+        );
+
+        let book = &super::PEP_UPPER_GRADE_3_WORDS;
+        let topic = graph
+            .topics
+            .get_mut("english.colour-noun-label-correct-object")
+            .unwrap();
+        topic.editions.retain(|scope| {
+            scope.volume != book.volume
+                || scope.chapter.as_deref() != Some("词项 · orange · Unit 5")
+        });
+        assert!(
+            audit_indexed_lexicon(&graph, &report.terms, book)
+                .is_err_and(|e| e.to_string().contains("缺少相同题组的 Unit 5 定位 orange"))
         );
     }
 

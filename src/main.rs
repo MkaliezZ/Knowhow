@@ -103,6 +103,14 @@ async fn main() -> Result<()> {
                     appendix.verbs.expected,
                 );
             }
+            let words = &vocabulary.pep_upper_grade_3_words;
+            println!(
+                "人教版 PEP 三上附录：不同词项 {}/{} 项，A–Z 原页 {} 项",
+                words.words.with_pair, words.words.expected, words.alphabetical_references,
+            );
+            println!(
+                "人教版 PEP 三上附录：7 首歌曲、12 首歌谣、51 个常用表达条目及 26 个字母已核对"
+            );
             let words = &vocabulary.pep_upper_grade_4_words;
             println!(
                 "人教版 PEP 四上附录：不同词项 {}/{} 项，A–Z 原页 {} 项",

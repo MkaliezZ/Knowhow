@@ -52,7 +52,7 @@
 
 ### 三年级上册
 
-六个单元、总复习及附录共有 102 处可检索栏目。六组字母的听写、大小写、词首音和词尾音可按所选范围练习。[三上逐页对照](english-primary-pep-grade3-upper.md)
+六个单元、总复习及附录共有 386 处可检索入口。六组字母的听写、大小写、词首音和词尾音可按所选范围练习。附录的 107 个词项和 26 个字母均可单独作答。[三上逐页对照](english-primary-pep-grade3-upper.md)
 
 吴欣主编、人民教育出版社和课程教材研究所编著。国家平台列为按2022年版课标修订，本条目属2026年度。数字版版权页未列版次、印次。本册同一批次平台图片序号为印刷页加5。 [学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dd6173ba-579a-356e-900c-cb53e152229c&catalogType=tchMaterial&subCatalog=tchMaterial) · [目录页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dd6173ba-579a-356e-900c-cb53e152229c.t/zh-CN/1787124944504/transcode/image/5.jpg)
 

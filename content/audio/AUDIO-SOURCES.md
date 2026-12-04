@@ -2149,3 +2149,49 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-pep4-upper-appendix-song-wear.wav` | It's cold, and the rain will still be falling when we walk home. Choose two things from the shelf: a warm coat, a thin T-shirt, sunglasses and an umbrella. |
 | `english-pep4-upper-appendix-expression-singing-now.wav` | Tao is in the hall with Class Two. They are singing together now. Class One will sing outside later. |
 | `english-pep4-upper-appendix-expression-phone.wav` | Hello, Lin speaking. I'm in Harbin. It's snowing here. Hi, Lin. This is Min in Chengdu. It's cloudy here. |
+
+## 人教版 PEP 三年级上册附录诊断录音
+
+以下 39 段是 Knowhow 独立编写的同主题口语、选词听辨与逐字母短句。采用 Piper 1.8.0 与公有领域 LJSpeech 声线离线合成，输出单声道、22,050 Hz、16 位 PCM WAV。逐字母录音的 Z 读作 zed，原有歌谣练习中也保留了 zee 的读法。[教材与分项对照](../textbooks/english-primary-pep-grade3-upper.md) · [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 录音台词 |
+| --- | --- |
+| `english-pep3-upper-appendix-song-meet-transfer.wav` | Hello, I'm May. It's good to meet you. Shall we play this board game together? |
+| `english-pep3-upper-appendix-song-family-transfer.wav` | My sister is in the kitchen. My dad is in the garden. My mum is near the door. |
+| `english-pep3-upper-appendix-song-finger-family-transfer.wav` | Put Grandpa on the left, Grandma in the middle, and Dad on the right. |
+| `english-pep3-upper-appendix-song-animal-transfer.wav` | A small animal is inside. It says meow. The dog is outside by the gate. |
+| `english-pep3-upper-appendix-song-plants-transfer.wav` | We water the tree when the soil is dry. In summer, the tree gives us shade. We can sit under it. |
+| `english-pep3-upper-appendix-song-signals-transfer.wav` | In our art game, a red card means change your brush. A green card means stop for a moment. You see the red card. |
+| `english-pep3-upper-appendix-song-numbers-transfer.wav` | I'm seven years old. I have three pencils in my bag. |
+| `english-pep3-upper-appendix-chant-position-2-basic.wav` | Egg. Red. |
+| `english-pep3-upper-appendix-chant-position-2-transfer.wav` | Fan. Leaf. Gum. Dog. |
+| `english-pep3-upper-appendix-chant-position-4-basic.wav` | Hop. Cup. Cat. |
+| `english-pep3-upper-appendix-chant-position-4-transfer.wav` | Moon. Rain. Map. |
+| `english-pep3-upper-appendix-chant-position-5-basic.wav` | Top. Pet. |
+| `english-pep3-upper-appendix-chant-position-5-transfer.wav` | Sun. But. Bun. |
+| `english-pep3-upper-appendix-alphabet-a-transfer.wav` | The label is A. |
+| `english-pep3-upper-appendix-alphabet-b-transfer.wav` | The label is B. |
+| `english-pep3-upper-appendix-alphabet-c-transfer.wav` | The label is C. |
+| `english-pep3-upper-appendix-alphabet-d-transfer.wav` | The label is D. |
+| `english-pep3-upper-appendix-alphabet-e-transfer.wav` | The label is E. |
+| `english-pep3-upper-appendix-alphabet-f-transfer.wav` | The label is F. |
+| `english-pep3-upper-appendix-alphabet-g-transfer.wav` | The label is G. |
+| `english-pep3-upper-appendix-alphabet-h-transfer.wav` | The label is H. |
+| `english-pep3-upper-appendix-alphabet-i-transfer.wav` | The label is I. |
+| `english-pep3-upper-appendix-alphabet-j-transfer.wav` | The label is J. |
+| `english-pep3-upper-appendix-alphabet-k-transfer.wav` | The label is K. |
+| `english-pep3-upper-appendix-alphabet-l-transfer.wav` | The label is L. |
+| `english-pep3-upper-appendix-alphabet-m-transfer.wav` | The label is M. |
+| `english-pep3-upper-appendix-alphabet-n-transfer.wav` | The label is N. |
+| `english-pep3-upper-appendix-alphabet-o-transfer.wav` | The label is O. |
+| `english-pep3-upper-appendix-alphabet-p-transfer.wav` | The label is P. |
+| `english-pep3-upper-appendix-alphabet-q-transfer.wav` | The label is Q. |
+| `english-pep3-upper-appendix-alphabet-r-transfer.wav` | The label is R. |
+| `english-pep3-upper-appendix-alphabet-s-transfer.wav` | The label is S. |
+| `english-pep3-upper-appendix-alphabet-t-transfer.wav` | The label is T. |
+| `english-pep3-upper-appendix-alphabet-u-transfer.wav` | The label is U. |
+| `english-pep3-upper-appendix-alphabet-v-transfer.wav` | The label is V. |
+| `english-pep3-upper-appendix-alphabet-w-transfer.wav` | The label is W. |
+| `english-pep3-upper-appendix-alphabet-x-transfer.wav` | The label is X. |
+| `english-pep3-upper-appendix-alphabet-y-transfer.wav` | The label is Y. |
+| `english-pep3-upper-appendix-alphabet-z-transfer.wav` | The label is Z. |
