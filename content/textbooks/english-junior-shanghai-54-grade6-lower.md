@@ -133,7 +133,7 @@
 
 ## 附录进度
 
-印刷第 119–137 页已逐项登记 734 个入口，对应 956 道唯一诊断题，其中 316 道独立新编。含正文在内，已核部分共 821 个入口，关联 145 个知识点、1,130 道唯一诊断题和 30 段录音。每个附录入口各配一道基础题与一道迁移题。
+印刷第 119–137 页已逐项登记 734 个入口，对应 956 道唯一诊断题，其中 316 道独立新编。本节涵盖独立词项、专名、术语、数词、日历和不规则动词。每个附录入口各配一道基础题与一道迁移题。
 
 | 附录 | 单页入口数 | 印刷原页 |
 | --- | --- | --- |
@@ -149,4 +149,60 @@
 
 动词原表列原形和过去式。`read` 可以听辨原形 /riːd/ 和过去式 /red/，`must` 题比较过去的义务 `had to` 和仍有效的规则 `must`。 [动词原页索引](english-junior-shanghai-54-grade6-lower-verbs.json)
 
-第 97–118 页待核，包含注释、语音、词汇整理、学习笔记和语法。
+
+
+## 注释、语音、词汇整理、学习笔记和语法
+
+第 97–118 页共登记 122 个入口及 244 道原创题。结合正文与其他附录，本册第 2–137 页共登记 943 个入口，关联 164 个知识点、1,374 道去重诊断题和 138 段录音。
+
+### Notes
+
+| 印刷页 | 编号与诊断内容 |
+| --- | --- |
+| [97](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/104.jpg) | U1-1 地点前置后识别主语；U1-2 确信程度与从现在起的时间；U2-1 同一词组作投入物与容器标签；U2-2 禁止句里 or 的范围；U2-3 欢呼声与人物反应 |
+| [97](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/104.jpg)、[98](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/105.jpg) | U3-1 there 所指的地点和亲见的完整动作 |
+| [98](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/105.jpg) | U3-2 区分倒数动作与活动项目；U4-1 区分气温终值、降幅和单位；U4-2 日期主语引出发生的事；U4-3 用 since 界定持续到现在的比较区间 |
+| [99](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/106.jpg) | U5-1 停止混投并辨认 waste 的用法；U5-2 用 encourage 指明谁被鼓励做什么；U6-1 没听清具体信息时复核；U6-2 用序数和同位标题理解作品次序 |
+
+### Sound file
+
+| 印刷页 | 字母及字母组合 | 原表例词行 |
+| --- | --- | --- |
+| [100](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/107.jpg) | b、c、d、f、g、h、j、k、l、m、n、p、r、s、t、v、w、x、y、z、ch、sh、tch、th、wh、wr、ph、gh、bl | 39 |
+| [101](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/108.jpg) | cl、fl、gl、pl、sl、br、cr、dr、fr、gr、pr、tr、ge、dge、qu、ng、nk、kn、gn、ck、sc、sk、spr、str | 27 |
+
+按 53 组拼写选练，每组都有两道听辨题，覆盖原表 66 行例词所对应的发音类型与位置。字母 y 的练习对照 /j/、词尾轻读 /i/、词中 /ɪ/ 和 /aɪ/。ng 练习区分 /ŋ/ 与 /ŋɡ/。第 114 页的规则过去式词尾另配两段听辨录音。 [独立编写的配音脚本及来源](../audio/AUDIO-SOURCES.md#沪教版五四学制英语六下附录听辨)
+
+### Word study support
+
+| 印刷页 | 词汇类别与常见搭配 |
+| --- | --- |
+| [102](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/109.jpg) | U1 按外貌、性格、爱好和能力组词 |
+| [103](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/110.jpg) | U2 用 get、keep、stand、stay 配合状态；U3 整理节庆活动的动宾搭配 |
+| [104](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/111.jpg) | U4 区分天气现象、形容词和冷热干湿类别 |
+| [105](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/112.jpg) | U5 把减量、再利用、回收、修理分组；U6 区分闻名的身份和原因 |
+
+### My learning notes
+
+| 印刷页 | 交际目的 |
+| --- | --- |
+| [106](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/113.jpg) | U1 主动提供协助；U2 按场合发出清楚指令；U3 发出邀请 |
+| [106](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/113.jpg)、[107](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/114.jpg) | U3 接受邀请并确认安排 |
+| [107](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/114.jpg) | U3 婉拒邀请并说明限制；U4 接受建议或提出另一种做法；U5 针对进展给予鼓励；U6 在正式场合请求重说；U6 在同伴交谈中简洁请求确认 |
+
+### Grammar file
+
+| 印刷页 | 可单独诊断的语法项目 |
+| --- | --- |
+| [108](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/115.jpg) | U1 will 与 will not 加原形；U1 will 问句与短答；U1 用 will 和语气词写猜测；U1 用 will 表达说话当时的决定 |
+| [109](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/116.jpg) | U1 用证据或主观看法谈预测；U1 区分事先打算与临时决定；U1 指示代词的远近和单复数 |
+| [110](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/117.jpg) | U2 肯定祈使用动词原形或 be；U2 否定祈使用 don't、do not 或 never；U2 判断命令、警告、建议、提议和说明 |
+| [111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/118.jpg) | U2 must、mustn't 和 have to 的规则意义；U2 Must 问句与 needn't 短答；U2 用疑问词核对义务的字段 |
+| [112](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/119.jpg) | U2 日常询问是否必须；U2 用 must 或 mustn't 发布场所规则；U3 实义动词和 be 的过去陈述；U3 用 Did、Was、Were 问并简答 |
+| [113](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/120.jpg) | U3 did 后用原形提问过去行动；U3 用过去时讲已完成的活动；U3 用过去时谈当时的习惯和状态；U3 规则过去式的 -ed 与词尾 e 加 -d；U3 规则过去式双写和辅音加 y 的变形 |
+| [114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/121.jpg) | U3 根据末音辨认规则过去式 -ed；U4 用 it 表达钟点、星期和日期；U4 用 it 说明季节与天气；U4 用 it 报告气温及测量单位；U4 用 it 回答地点间的距离 |
+| [115](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/122.jpg) | U4 用形式主语 it 评价随后提出的行动；U5 情态动词后接动词原形；U5 can 表达能力、建议、请求和许可 |
+| [116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/123.jpg) | U5 could 表达过去能力、请求许可和建议；U5 may 表达可能性与礼貌许可；U5 用 should 提建议或纠正表达；U5 从上下文区分规定、义务与强推断 |
+| [117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/124.jpg) | U6 there is、there are 的肯定与否定；U6 Is there、Are there 与短答；U6 区分地点时间的存在和个人拥有 |
+| [117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/124.jpg)、[118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/125.jpg) | U6 按不可数、单数与复数选 be |
+| [118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/125.jpg) | U6 找出 there be 结构里 be 后的主语；U6 初次用 there，后续用 it 或 they |

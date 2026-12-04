@@ -1415,6 +1415,83 @@ mod tests {
     }
 
     #[test]
+    fn shanghai_grade_six_lower_appendices_cover_each_printed_group() {
+        let graph = Catalog::embedded().unwrap();
+        let groups: [(&str, u16, &[usize]); 5] = [
+            ("Notes", 97, &[6, 4, 4]),
+            ("Sound file", 100, &[29, 24]),
+            ("Word study support", 102, &[1, 2, 1, 2]),
+            ("My learning notes", 106, &[4, 5]),
+            ("Grammar file", 108, &[4, 3, 3, 3, 4, 5, 5, 3, 4, 4, 2]),
+        ];
+        let sound_groups = [
+            "b", "c", "d", "f", "g", "h", "j", "k", "l", "m", "n", "p", "r", "s", "t", "v", "w",
+            "x", "y", "z", "ch", "sh", "tch", "th", "wh", "wr", "ph", "gh", "bl", "cl", "fl", "gl",
+            "pl", "sl", "br", "cr", "dr", "fr", "gr", "pr", "tr", "ge", "dge", "qu", "ng", "nk",
+            "kn", "gn", "ck", "sc", "sk", "spr", "str",
+        ];
+        let mut heard = BTreeSet::new();
+        let mut recordings = BTreeSet::new();
+        let asset = "ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928";
+        for (group, first, expected) in groups {
+            let prefix = format!("附录 · {group} · ");
+            let mut pages = BTreeMap::new();
+            for topic in graph.topics.values() {
+                for scope in &topic.editions {
+                    if scope.name != "沪教版初中英语（五四学制·新教材）"
+                        || scope.volume != "六年级下册"
+                    {
+                        continue;
+                    }
+                    let Some(label) = scope
+                        .chapter
+                        .as_deref()
+                        .and_then(|chapter| chapter.strip_prefix(&prefix))
+                    else {
+                        continue;
+                    };
+                    let (page, _) = scope.location.split_once(" 页 · ").unwrap();
+                    let page = page
+                        .strip_prefix("印刷第 ")
+                        .unwrap()
+                        .parse::<u16>()
+                        .unwrap();
+                    let image = format!("/{asset}/transcode/image/{}.jpg", page + 7);
+                    assert!(scope.reference.as_deref().unwrap().ends_with(&image));
+                    assert_eq!(scope.grade, Some(6));
+                    assert_eq!(scope.band.as_deref(), Some("初中"));
+                    assert_eq!(topic.source, "en-comp-2025");
+                    *pages.entry(page).or_insert(0) += 1;
+                    let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
+                        panic!("expected two questions at {label}");
+                    };
+                    if group == "Sound file" {
+                        assert!(heard.insert(label.split_once(' ').unwrap().1));
+                    }
+                    for (id, is_transfer) in [(basic, false), (transfer, true)] {
+                        let q = &graph.questions[id];
+                        assert_eq!(q.topic, topic.id);
+                        assert_eq!(q.transfer, is_transfer);
+                        if group == "Sound file" || label.contains("辨认规则过去式 -ed") {
+                            let filename = q.audio.as_deref().unwrap();
+                            assert!(recordings.insert(filename));
+                            assert!(crate::audio::wav(filename).unwrap().starts_with(b"RIFF"));
+                        }
+                    }
+                }
+            }
+            assert!(
+                pages
+                    .into_iter()
+                    .eq((first..).zip(expected.iter().copied())),
+                "{group}"
+            );
+        }
+        assert_eq!(heard, BTreeSet::from(sound_groups));
+        assert_eq!(recordings.len(), 108);
+    }
+
+    #[test]
     fn shanghai_grade_six_study_appendices_cover_each_printed_page() {
         let graph = Catalog::embedded().unwrap();
         let groups: [(&str, u16, &[usize]); 4] = [

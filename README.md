@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 8,858 个知识点和 50,658 道诊断题。15,089 条关系中有 3,053 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 8,860 个知识点和 50,902 道诊断题。15,095 条关系中有 3,056 条跨学科。6,824 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教英语的 58 项语法项目和 12 项语音项目均有基础题与迁移题，语音题可播放录音。核心素养的 12 个分项配有在线题和课堂活动，三个年段的综合表现通过合作任务、口头交流和作品取证。[英语课标对照](content/standards/english.md) · [核心素养课堂活动](content/practice/english-core-features.md) · [语音课堂活动](content/practice/english-pronunciation.md)
 
@@ -46,7 +46,7 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 
 沪教版五四学制英语六年级上册登记 Starter、六个单元、文化角、文学角和已核附录，共 863 个入口、166 个知识点、1,174 道唯一诊断题和 92 段原创录音。第 134–145 页的 276 个词项可从单元词表或 A–Z 进入同一题组。已核对 21 条编号注释、32 个语法项目、6 个词汇整理栏目和 10 个学习笔记栏目。第 111–112 页 Sound file 的 33 组字母读音可按组练习，覆盖原表 61 个读音示例行，配 66 道新编听辨题及 66 段英式配音。“tie” 在两个单元词表原页分别表示家庭纽带和比赛平局，两处页码和两种用法均已登记。第 146–149 页的 47 个专名及相关词形、52 个术语、6 组数词及 19 个日历词项均可逐项练习。 [六年级上册逐页对照](content/textbooks/english-junior-shanghai-54-grade6-upper.md) · [词表与 A–Z 原页索引](content/textbooks/english-junior-shanghai-54-grade6-upper-vocabulary.json) · [参考附录原页索引](content/textbooks/english-junior-shanghai-54-grade6-upper-reference.json)
 
-沪教版五四学制英语六年级下册已核对第 2–96 页的单元正文、文化角和文学角，以及第 119–137 页的词汇和参考附录。256 个词项可从单元词表或 A–Z 进入同一题组，116 项专名、术语、数词与日历资料及 106 个不规则动词均可逐项练习。全册已核部分共 821 个入口、145 个知识点、1,130 道去重诊断题和 30 段录音。第 97–118 页的注释、语音、词汇整理、学习笔记及语法待核。 [沪教版六年级下册逐页对照](content/textbooks/english-junior-shanghai-54-grade6-lower.md)
+沪教版五四学制英语六年级下册已按印刷第 2–137 页核对六个单元、文化角、文学角和附录。全册共 943 个入口、164 个知识点、1,374 道去重诊断题和 138 段录音。第 97–118 页的 14 条注释、53 组辅音拼读、6 个词汇整理栏目、9 个交际练习入口及 40 个语法项目均可分别选练。 [沪教版六年级下册逐页对照](content/textbooks/english-junior-shanghai-54-grade6-lower.md)
 
 沪教版五四学制英语七年级上册登记 Starter、六个单元、文化角、文学角和已核附录，共 711 个入口、113 个知识点、872 道唯一诊断题和 36 段录音。第 141–150 页的 255 个词项可从单元词表或 A–Z 选练。第 151–156 页的 104 个专名、术语、数词和日历条目也可逐项练习。 [沪教版七年级上册逐页对照](content/textbooks/english-junior-shanghai-54-grade7-upper.md) · [词汇原页索引](content/textbooks/english-junior-shanghai-54-grade7-upper-vocabulary.json) · [参考附录原页索引](content/textbooks/english-junior-shanghai-54-grade7-upper-reference.json)
 

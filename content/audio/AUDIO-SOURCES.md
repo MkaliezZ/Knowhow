@@ -1697,3 +1697,118 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g6-lower-u6-sound-tr-dr-transfer.wav` | Trap. Drum. Drop. |
 | `english-shanghai54-g6-lower-extra-poem-rhyme-basic.wav` | Light. Night. Net. |
 | `english-shanghai54-g6-lower-extra-poem-rhyme-transfer.wav` | Near. Clear. Care. Car. |
+
+## 沪教版五四学制英语六下附录听辨
+
+108 段录音以 Knowhow 独立编写的脚本，通过 Piper 1.9.0 和 Cori medium 英式音色（`en-gb-x-rp`）离线合成。Cori 音色使用 Cori Samuel 的 LibriVox 录音，来自 Bakhturina、Lavrukhin、Ginsburg 与 Zhang 的 NVIDIA Hi-Fi TTS 数据集（CC BY 4.0）。输出均为单声道、22,050 Hz、16 位 PCM WAV。长斜线标出参照词后的较长停顿。happy、city 的末音用合成音素明确设为 /i/，以便和词中的 /ɪ/ 区分。 [Cori 音色说明](https://huggingface.co/rhasspy/piper-voices/blob/cf910fb/en/en_GB/cori/medium/MODEL_CARD) · [数据集及署名](https://www.openslr.org/109/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+| 文件 | 听辨词例顺序 |
+| --- | --- |
+| `english-shanghai54-g6-lower-grammar-g3-sound-ed-basic.wav` | jumped、turned、needed |
+| `english-shanghai54-g6-lower-grammar-g3-sound-ed-transfer.wav` | packed、filled、painted |
+| `english-shanghai54-g6-lower-sound-b-basic.wav` | goat、boat、coat |
+| `english-shanghai54-g6-lower-sound-b-transfer.wav` | rib ／ cap、cat、cab |
+| `english-shanghai54-g6-lower-sound-d-basic.wav` | dip、tip、zip |
+| `english-shanghai54-g6-lower-sound-d-transfer.wav` | seed ／ seat、need、neat |
+| `english-shanghai54-g6-lower-sound-f-basic.wav` | vine、pine、fine |
+| `english-shanghai54-g6-lower-sound-f-transfer.wav` | leaf ／ leave、roof、rope |
+| `english-shanghai54-g6-lower-sound-h-basic.wav` | heat、seat、beat |
+| `english-shanghai54-g6-lower-sound-h-transfer.wav` | hill ／ ill、hit、kit |
+| `english-shanghai54-g6-lower-sound-j-basic.wav` | match、chair、jar |
+| `english-shanghai54-g6-lower-sound-j-transfer.wav` | jet ／ chair、joke、goat |
+| `english-shanghai54-g6-lower-sound-k-basic.wav` | gap、cap、lap |
+| `english-shanghai54-g6-lower-sound-k-transfer.wav` | seek ／ seed、seam、peak |
+| `english-shanghai54-g6-lower-sound-l-basic.wav` | rain、lane、main |
+| `english-shanghai54-g6-lower-sound-l-transfer.wav` | bell ／ bet、sell、bed |
+| `english-shanghai54-g6-lower-sound-m-basic.wav` | moon、noon、soon |
+| `english-shanghai54-g6-lower-sound-m-transfer.wav` | jam ／ jab、pan、ham |
+| `english-shanghai54-g6-lower-sound-n-basic.wav` | map、nap、lap |
+| `english-shanghai54-g6-lower-sound-n-transfer.wav` | bean ／ beam、wing、moon |
+| `english-shanghai54-g6-lower-sound-p-basic.wav` | bat、pat、mat |
+| `english-shanghai54-g6-lower-sound-p-transfer.wav` | tap ／ cap、cat、cab |
+| `english-shanghai54-g6-lower-sound-r-basic.wav` | rock、lock、knock |
+| `english-shanghai54-g6-lower-sound-r-transfer.wav` | rail ／ late、rate、wait |
+| `english-shanghai54-g6-lower-sound-t-basic.wav` | dame、tame、name |
+| `english-shanghai54-g6-lower-sound-t-transfer.wav` | coat ／ code、goal、boat |
+| `english-shanghai54-g6-lower-sound-v-basic.wav` | fan、van、pan |
+| `english-shanghai54-g6-lower-sound-v-transfer.wav` | dove ／ rough、love、dug |
+| `english-shanghai54-g6-lower-sound-w-basic.wav` | west、vest、best |
+| `english-shanghai54-g6-lower-sound-w-transfer.wav` | wet ／ yet、vet、went |
+| `english-shanghai54-g6-lower-sound-x-basic.wav` | bats、fox、bags |
+| `english-shanghai54-g6-lower-sound-x-transfer.wav` | mix ／ pigs、box、boss |
+| `english-shanghai54-g6-lower-sound-z-basic.wav` | sink、think、zinc |
+| `english-shanghai54-g6-lower-sound-z-transfer.wav` | buzz ／ bus、brush、fizz |
+| `english-shanghai54-g6-lower-sound-sh-basic.wav` | sip、ship、chip |
+| `english-shanghai54-g6-lower-sound-sh-transfer.wav` | brush ／ rush、rough、rub |
+| `english-shanghai54-g6-lower-sound-tch-basic.wav` | batch、badge、bash |
+| `english-shanghai54-g6-lower-sound-tch-transfer.wav` | fetch ／ hedge、hush、witch |
+| `english-shanghai54-g6-lower-sound-wr-basic.wav` | wring、link、sing |
+| `english-shanghai54-g6-lower-sound-wr-transfer.wav` | wrap ／ lap、rap、tap |
+| `english-shanghai54-g6-lower-sound-ph-basic.wav` | phase、vase、maze |
+| `english-shanghai54-g6-lower-sound-ph-transfer.wav` | phrase ／ brave、fresh、grave |
+| `english-shanghai54-g6-lower-sound-gh-basic.wav` | cough、cow、comb |
+| `english-shanghai54-g6-lower-sound-gh-transfer.wav` | tough ／ glove、cliff、clip |
+| `english-shanghai54-g6-lower-sound-bl-basic.wav` | bloom、boom、room |
+| `english-shanghai54-g6-lower-sound-bl-transfer.wav` | blade ／ played、laid、blame |
+| `english-shanghai54-g6-lower-sound-cl-basic.wav` | lock、clock、cock |
+| `english-shanghai54-g6-lower-sound-cl-transfer.wav` | clap ／ cap、clear、glare |
+| `english-shanghai54-g6-lower-sound-fl-basic.wav` | fame、frame、flame |
+| `english-shanghai54-g6-lower-sound-fl-transfer.wav` | flop ／ frog、floor、four |
+| `english-shanghai54-g6-lower-sound-gl-basic.wav` | glow、low、go |
+| `english-shanghai54-g6-lower-sound-gl-transfer.wav` | glad ／ glass、grass、gasp |
+| `english-shanghai54-g6-lower-sound-pl-basic.wav` | pin、plane、crane |
+| `english-shanghai54-g6-lower-sound-pl-transfer.wav` | plot ／ pot、proud、plate |
+| `english-shanghai54-g6-lower-sound-sl-basic.wav` | sip、slip、ship |
+| `english-shanghai54-g6-lower-sound-sl-transfer.wav` | slow ／ snow、seal、slice |
+| `english-shanghai54-g6-lower-sound-br-basic.wav` | bride、bide、ride |
+| `english-shanghai54-g6-lower-sound-br-transfer.wav` | brick ／ lick、break、bike |
+| `english-shanghai54-g6-lower-sound-cr-basic.wav` | crab、cab、grab |
+| `english-shanghai54-g6-lower-sound-cr-transfer.wav` | crown ／ knock、clown、crow |
+| `english-shanghai54-g6-lower-sound-dr-basic.wav` | dear、draw、door |
+| `english-shanghai54-g6-lower-sound-dr-transfer.wav` | drum ／ dune、drop、tram |
+| `english-shanghai54-g6-lower-sound-fr-basic.wav` | fee、flea、free |
+| `english-shanghai54-g6-lower-sound-fr-transfer.wav` | frill ／ fly、froth、four |
+| `english-shanghai54-g6-lower-sound-gr-basic.wav` | gaze、glaze、graze |
+| `english-shanghai54-g6-lower-sound-gr-transfer.wav` | grain ／ grade、glade、gain |
+| `english-shanghai54-g6-lower-sound-pr-basic.wav` | press、place、pace |
+| `english-shanghai54-g6-lower-sound-pr-transfer.wav` | pride ／ pear、plum、prune |
+| `english-shanghai54-g6-lower-sound-tr-basic.wav` | tree、three、tea |
+| `english-shanghai54-g6-lower-sound-tr-transfer.wav` | train ／ drain、trail、plain |
+| `english-shanghai54-g6-lower-sound-ge-basic.wav` | page、pace、pay |
+| `english-shanghai54-g6-lower-sound-ge-transfer.wav` | age ／ cash、stage、steak |
+| `english-shanghai54-g6-lower-sound-dge-basic.wav` | latch、lamb、ledge |
+| `english-shanghai54-g6-lower-sound-dge-transfer.wav` | ridge ／ rich、witch、badge |
+| `english-shanghai54-g6-lower-sound-qu-basic.wav` | quick、kick、tick |
+| `english-shanghai54-g6-lower-sound-qu-transfer.wav` | quilt ／ king、queen、keen |
+| `english-shanghai54-g6-lower-sound-nk-basic.wav` | sang、sand、sank |
+| `english-shanghai54-g6-lower-sound-nk-transfer.wav` | link ／ rank、ran、rang |
+| `english-shanghai54-g6-lower-sound-kn-basic.wav` | kite、knock、lock |
+| `english-shanghai54-g6-lower-sound-kn-transfer.wav` | knot ／ net、kit、let |
+| `english-shanghai54-g6-lower-sound-gn-basic.wav` | assign、aside、asleep |
+| `english-shanghai54-g6-lower-sound-gn-transfer.wav` | design ／ rim、reign、ring |
+| `english-shanghai54-g6-lower-sound-ck-basic.wav` | back、bag、bad |
+| `english-shanghai54-g6-lower-sound-ck-transfer.wav` | neck ／ net、deck、dead |
+| `english-shanghai54-g6-lower-sound-sk-basic.wav` | scale、sale、stale |
+| `english-shanghai54-g6-lower-sound-sk-transfer.wav` | disk ／ best、task、bass |
+| `english-shanghai54-g6-lower-sound-spr-basic.wav` | sport、spray、stay |
+| `english-shanghai54-g6-lower-sound-spr-transfer.wav` | sprout ／ spoke、sprint、spit |
+| `english-shanghai54-g6-lower-sound-str-basic.wav` | steam、stream、seam |
+| `english-shanghai54-g6-lower-sound-str-transfer.wav` | string ／ strong、sting、swing |
+| `english-shanghai54-g6-lower-sound-c-basic.wav` | coin、cider、special |
+| `english-shanghai54-g6-lower-sound-c-transfer.wav` | cab、centre、musician |
+| `english-shanghai54-g6-lower-sound-g-basic.wav` | goat、gem |
+| `english-shanghai54-g6-lower-sound-g-transfer.wav` | golf、gentle |
+| `english-shanghai54-g6-lower-sound-s-basic.wav` | seal、rose、surely |
+| `english-shanghai54-g6-lower-sound-s-transfer.wav` | soup、cheese、insurance |
+| `english-shanghai54-g6-lower-sound-y-basic.wav` | yell、happy、myth、dry |
+| `english-shanghai54-g6-lower-sound-y-transfer.wav` | yet、city、symbol、shy |
+| `english-shanghai54-g6-lower-sound-ch-basic.wav` | chin、chorus |
+| `english-shanghai54-g6-lower-sound-ch-transfer.wav` | peach、chemist |
+| `english-shanghai54-g6-lower-sound-th-basic.wav` | thumb、those |
+| `english-shanghai54-g6-lower-sound-th-transfer.wav` | moth、smooth |
+| `english-shanghai54-g6-lower-sound-wh-basic.wav` | whole、wheel |
+| `english-shanghai54-g6-lower-sound-wh-transfer.wav` | whom、whale |
+| `english-shanghai54-g6-lower-sound-ng-basic.wav` | ring、anger |
+| `english-shanghai54-g6-lower-sound-ng-transfer.wav` | singer、hungry |
+| `english-shanghai54-g6-lower-sound-sc-basic.wav` | scarf、scene |
+| `english-shanghai54-g6-lower-sound-sc-transfer.wav` | scream、scent |
