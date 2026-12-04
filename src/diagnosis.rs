@@ -668,6 +668,38 @@ mod tests {
     }
 
     #[test]
+    fn chinese_character_practice_distinguishes_readings_and_requires_written_recall() {
+        let graph = Catalog::embedded().unwrap();
+        let mut scope = Filter {
+            subject: Some("语文".into()),
+            grade: Some(4),
+            edition: Some("统编语文（义教修订教材）".into()),
+            volume: Some("四年级上册".into()),
+            ..Filter::default()
+        };
+        for (unit, pronunciation) in [("认读 · 脏", "zāng"), ("多音 · 脏", "zàng")] {
+            scope.unit = Some(unit.into());
+            let mut reading = Session::start_in_scope(&graph, &scope, 2, None).unwrap();
+            assert!(!reading.next(&graph).unwrap().transfer);
+            assert!(submit(&mut reading, &graph, pronunciation, false).correct);
+            assert!(reading.next(&graph).unwrap().transfer);
+        }
+        scope.unit = Some("写字 · 脏".into());
+        let mut writing = Session::start_in_scope(&graph, &scope, 2, None).unwrap();
+        assert!(matches!(
+            writing.next(&graph).unwrap().key,
+            AnswerKey::Choice { .. }
+        ));
+        assert!(submit(&mut writing, &graph, "脏", false).correct);
+        assert!(matches!(
+            writing.next(&graph).unwrap().key,
+            AnswerKey::Text { .. }
+        ));
+        assert!(submit(&mut writing, &graph, "脏", false).correct);
+        assert!(writing.next(&graph).is_none());
+    }
+
+    #[test]
     fn chapter_diagnosis_leaves_outside_prerequisites_in_the_learning_path() {
         let graph = Catalog::embedded().unwrap();
         let scope = Filter {
