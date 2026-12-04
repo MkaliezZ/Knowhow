@@ -134,6 +134,11 @@ async fn main() -> Result<()> {
                     &vocabulary.shanghai_54_upper_grade_6_reference,
                 ),
                 (
+                    "六下",
+                    "专名、术语、数词和日历",
+                    &vocabulary.shanghai_54_lower_grade_6_reference,
+                ),
+                (
                     "七上",
                     "专名、术语、数词与日历",
                     &vocabulary.shanghai_54_upper_grade_7_reference,
@@ -166,6 +171,7 @@ async fn main() -> Result<()> {
             }
             for (volume, lexicon) in [
                 ("六上", &vocabulary.shanghai_54_upper_grade_6_words),
+                ("六下", &vocabulary.shanghai_54_lower_grade_6_words),
                 ("七上", &vocabulary.shanghai_54_upper_grade_7_words),
                 ("七下", &vocabulary.shanghai_54_lower_grade_7_words),
                 ("八上", &vocabulary.shanghai_54_upper_grade_8_words),
@@ -177,11 +183,15 @@ async fn main() -> Result<()> {
                     lexicon.words.with_pair, lexicon.alphabetical_references
                 );
             }
-            let verbs = &vocabulary.shanghai_54_lower_grade_7_verbs;
-            println!(
-                "沪教版五四学制英语七下附录：不规则动词 {}/{} 项有基础与迁移题",
-                verbs.with_pair, verbs.expected
-            );
+            for (volume, verbs) in [
+                ("六下", &vocabulary.shanghai_54_lower_grade_6_verbs),
+                ("七下", &vocabulary.shanghai_54_lower_grade_7_verbs),
+            ] {
+                println!(
+                    "沪教版五四学制英语{volume}附录：不规则动词 {}/{} 项有基础与迁移题",
+                    verbs.with_pair, verbs.expected
+                );
+            }
             for ((source, scope), counts) in standards::english_tables(&graph)? {
                 let school = if source == "en-comp-2025" {
                     "义教英语"

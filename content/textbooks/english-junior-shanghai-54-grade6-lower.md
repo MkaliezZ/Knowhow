@@ -133,4 +133,20 @@
 
 ## 附录进度
 
-附录尚待逐项登记。原书目录列出注释第 97 页、语音第 100 页、词汇整理第 102 页、学习笔记第 106 页、语法第 108 页、单元词表第 119 页、A–Z 第 124 页、专名与术语第 130 页。
+印刷第 119–137 页已逐项登记 734 个入口，对应 956 道唯一诊断题，其中 316 道独立新编。含正文在内，已核部分共 821 个入口，关联 145 个知识点、1,130 道唯一诊断题和 30 段录音。每个附录入口各配一道基础题与一道迁移题。
+
+| 附录 | 单页入口数 | 印刷原页 |
+| --- | --- | --- |
+| 单元词表 | 47、54、54、51、50 | [119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/126.jpg)、[120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/127.jpg)、[121](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/128.jpg)、[122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/129.jpg)、[123](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/130.jpg) |
+| A–Z | 46、45、47、49、55、14 | [124](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/131.jpg)、[125](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/132.jpg)、[126](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/133.jpg)、[127](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/134.jpg)、[128](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/135.jpg)、[129](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/136.jpg) |
+| 专名 | 60 | [130](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/137.jpg) |
+| 术语 | 16 | [131](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/138.jpg) |
+| 基数词、温度、日期 | 8、13 | [132](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/139.jpg)、[133](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/140.jpg) |
+| 日历 | 19 | [134](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/141.jpg) |
+| 不规则动词 | 48、50、8 | [135](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/142.jpg)、[136](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/143.jpg)、[137](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/144.jpg) |
+
+单元词表和 A–Z 各有 256 项，逐词对应并共享题组。参考附录包括 44 个基数词示例、5 个摄氏温度示例和 12 个英文日期。按数词范围、测量任务或日期分别进入练习。专名、术语和日历按单项选练。 [词表与 A–Z 索引](english-junior-shanghai-54-grade6-lower-vocabulary.json) · [参考附录索引](english-junior-shanghai-54-grade6-lower-reference.json)
+
+动词原表列原形和过去式。`read` 可以听辨原形 /riːd/ 和过去式 /red/，`must` 题比较过去的义务 `had to` 和仍有效的规则 `must`。 [动词原页索引](english-junior-shanghai-54-grade6-lower-verbs.json)
+
+第 97–118 页待核，包含注释、语音、词汇整理、学习笔记和语法。

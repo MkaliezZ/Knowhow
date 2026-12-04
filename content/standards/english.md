@@ -748,4 +748,12 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 
 717 次真实 HTTP 请求验收了 87 个入口、348 次正误判分与反馈、28 段音频的完整和分段读取。21 条关系均可双向查询，3 个上一版本的 SQLite 会话均可续答。
 
-第 97 页起的注释、书后语音、词汇整理、学习笔记、语法、单元词表、A–Z、专名和术语待逐项登记。 [国家平台原件](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec3945f9-9e54-f3f1-471c-45d9675fa73b&catalogType=tchMaterial&subCatalog=tchMaterial) · [附录目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/7.jpg) · [附录目录续页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/8.jpg)
+第 97–118 页的注释、书后语音、词汇整理、学习笔记及语法待逐项登记。 [国家平台原件](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec3945f9-9e54-f3f1-471c-45d9675fa73b&catalogType=tchMaterial&subCatalog=tchMaterial) · [附录目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/7.jpg) · [附录目录续页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/8.jpg)
+
+### 沪教版六下词汇与参考附录
+
+印刷第 119–137 页新增 734 个可检索入口。256 个不同词项各有单元原页和 A–Z 原页，两个入口进同一题组。另有 60 个专名、16 个术语、21 个数词和测量及日期入口、19 个日历词项和 106 个不规则动词。附录关联 956 道唯一题，316 道为本次新编，每个入口均能完成基础题与迁移题。单册进度见逐页记录。 [原页与练习](../textbooks/english-junior-shanghai-54-grade6-lower.md#附录进度)
+
+义教英语 2025 年修订版的 10 项要求追加 60 个题号，涉及公告阅读、专名大写、动词与祈使句、基数词和语境辨义。新增 3 条跨学科关系，分别用于保留气温的正负号和单位、按公历读取英文展签日期、从地图图注辨认发电站。另复核与整数数位、测温范围、小数数位和回收分类相关的 4 条已有关系。 [课标对照](english.json)
+
+本批通过 5,166 次真实 HTTP 请求。734 个入口全部验收了按册筛选、两类题作答和错误反馈，共核对 2,936 次常规判分。另验证专名首字母大小写判分、2 段录音的完整和分段读取、7 条关系的双向查询，以及 3 个旧版 SQLite 会话续答。

@@ -21,6 +21,8 @@ const FLTRP_LOWER_GRADE_7_PREVIOUS: &str = "不规则动词 · 第154页参照";
 const SHANGHAI_FIVE_FOUR_EDITION: &str = "沪教版初中英语（五四学制·新教材）";
 const SHANGHAI_GRADE_6_UPPER_ASSET: &str =
     "060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392";
+const SHANGHAI_GRADE_6_LOWER_ASSET: &str =
+    "ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928";
 const SHANGHAI_GRADE_7_UPPER_ASSET: &str =
     "9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323";
 const SHANGHAI_GRADE_7_LOWER_ASSET: &str =
@@ -103,6 +105,23 @@ const SHANGHAI_GRADE_6_UPPER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenc
     proper_nouns: 47,
     last_proper_body_page: 104,
     last_glossary_body_page: 146,
+};
+
+const SHANGHAI_GRADE_6_LOWER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenceBook {
+    volume: "六年级下册",
+    grade: 6,
+    asset: SHANGHAI_GRADE_6_LOWER_ASSET,
+    page_offset: 7,
+    inventory: include_str!(
+        "../content/textbooks/english-junior-shanghai-54-grade6-lower-reference.json"
+    ),
+    first_page: 130,
+    glossary_page: 131,
+    calendar_page: Some(134),
+    entries_by_page: &[60, 16, 8, 13, 19],
+    proper_nouns: 60,
+    last_proper_body_page: 84,
+    last_glossary_body_page: 117,
 };
 
 const SHANGHAI_GRADE_7_UPPER_REFERENCE: ShanghaiReferenceBook = ShanghaiReferenceBook {
@@ -255,7 +274,7 @@ struct FltrpLowerVerb {
 }
 
 #[derive(Deserialize)]
-struct FltrpPastInventory {
+struct PastVerbInventory {
     pages: BTreeMap<u16, String>,
     verbs: BTreeMap<String, FltrpLowerVerb>,
 }
@@ -327,6 +346,9 @@ pub struct Audit {
     pub fltrp_54_grade_9: IndexedLexicon,
     pub shanghai_54_upper_grade_6_reference: AppendixLevel,
     pub shanghai_54_upper_grade_6_words: IndexedLexicon,
+    pub shanghai_54_lower_grade_6_reference: AppendixLevel,
+    pub shanghai_54_lower_grade_6_words: IndexedLexicon,
+    pub shanghai_54_lower_grade_6_verbs: AppendixLevel,
     pub shanghai_54_upper_grade_7_reference: AppendixLevel,
     pub shanghai_54_lower_grade_7_reference: AppendixLevel,
     pub shanghai_54_upper_grade_7_words: IndexedLexicon,
@@ -456,6 +478,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &SHANGHAI_GRADE_6_UPPER_REFERENCE,
         )?,
+        shanghai_54_lower_grade_6_reference: audit_shanghai_reference_appendix(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_6_LOWER_REFERENCE,
+        )?,
         shanghai_54_upper_grade_7_reference: audit_shanghai_reference_appendix(
             graph,
             &terms,
@@ -470,6 +497,17 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &SHANGHAI_GRADE_6_UPPER_WORDS,
+        )?,
+        shanghai_54_lower_grade_6_words: audit_indexed_lexicon(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_6_LOWER_WORDS,
+        )?,
+        shanghai_54_lower_grade_6_verbs: audit_past_inventory(
+            graph,
+            &terms,
+            &SHANGHAI_GRADE_6_LOWER_PAST_VERBS,
+            include_str!("../content/textbooks/english-junior-shanghai-54-grade6-lower-verbs.json"),
         )?,
         shanghai_54_upper_grade_7_words: audit_indexed_lexicon(
             graph,
@@ -925,24 +963,37 @@ fn audit_fltrp_54_upper_grade_7_verbs(
     graph: &Catalog,
     terms: &BTreeMap<String, Vec<Evidence>>,
 ) -> Result<AppendixLevel> {
-    let inventory: FltrpPastInventory = serde_json::from_str(include_str!(
-        "../content/textbooks/english-junior-fltrp-54-grade7-upper-verbs.json"
-    ))
-    .context("读取外研版五四学制七上不规则动词原页索引")?;
+    audit_past_inventory(
+        graph,
+        terms,
+        &FLTRP_54_UPPER_GRADE_7_PAST_VERBS,
+        include_str!("../content/textbooks/english-junior-fltrp-54-grade7-upper-verbs.json"),
+    )
+}
+
+fn audit_past_inventory(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+    book: &VerbAppendixBook,
+    inventory_json: &str,
+) -> Result<AppendixLevel> {
+    let label = book.label;
+    let inventory: PastVerbInventory = serde_json::from_str(inventory_json)
+        .with_context(|| format!("读取{label}不规则动词原页索引"))?;
+    let expected = book.printed_entries.iter().map(|(_, count)| count).sum();
     ensure!(
-        inventory.verbs.len() == 106 && inventory.pages.keys().copied().eq(130..=132),
-        "外研版五四学制七上须登记第 130–132 页与 106 个不规则动词词项"
+        inventory.verbs.len() == expected
+            && inventory
+                .pages
+                .keys()
+                .copied()
+                .eq(book.printed_entries.iter().map(|&(page, _)| page)),
+        "{label}不规则动词原页或词项数不符，应有 {expected} 项"
     );
     for (&page, reference) in &inventory.pages {
-        let asset = format!(
-            "-ndr.ykt.cbern.com.cn/edu_product/esp/assets/112bfe3b-d653-47fe-857b-5894da347c0b.t/zh-CN/1755246035830/transcode/image/{}.jpg",
-            page + 5
-        );
         ensure!(
-            ["https://r1", "https://r2", "https://r3"]
-                .iter()
-                .any(|&host| reference.strip_prefix(host) == Some(asset.as_str())),
-            "外研版五四学制七上第 {page} 页的原图定位无效"
+            matches_textbook_image(book.asset, page + book.page_offset, reference),
+            "{label}第 {page} 页的原图定位无效"
         );
     }
 
@@ -950,8 +1001,8 @@ fn audit_fltrp_54_upper_grade_7_verbs(
     let mut by_printed_page = BTreeMap::new();
     for topic in graph.topics.values() {
         for scope in &topic.editions {
-            if scope.name != FLTRP_FIVE_FOUR_EDITION
-                || scope.volume != "七年级上册"
+            if scope.name != book.edition
+                || scope.volume != book.volume
                 || scope.unit.as_deref() != Some(FLTRP_IRREGULAR_VERBS)
             {
                 continue;
@@ -960,20 +1011,20 @@ fn audit_fltrp_54_upper_grade_7_verbs(
                 .chapter
                 .as_deref()
                 .and_then(|chapter| chapter.strip_prefix("动词 · "))
-                .context("外研版五四学制七上附录缺少动词原形")?;
+                .with_context(|| format!("{label}附录缺少动词原形"))?;
             let row = inventory
                 .verbs
                 .get(term)
-                .with_context(|| format!("外研版五四学制七上动词 {term} 未登记原页"))?;
+                .with_context(|| format!("{label}动词 {term} 未登记原页"))?;
             let reference = inventory.pages.get(&row.page);
-            ensure!(seen.insert(term), "外研版五四学制七上动词重复 {term}");
+            ensure!(seen.insert(term), "{label}动词重复 {term}");
             ensure!(
-                scope.grade == Some(7)
+                scope.grade == Some(book.grade)
                     && scope.band.as_deref() == Some("初中")
                     && topic.source == "en-comp-2025"
                     && reference.is_some()
                     && scope.reference.as_ref() == reference,
-                "外研版五四学制七上动词 {term} 的年级、课标或原页不符"
+                "{label}动词 {term} 的年级、课标或原页不符"
             );
             audit_scope_pair(graph, terms, term, topic, scope)?;
             audit_past_forms(graph, scope, term, &row.past)?;
@@ -981,12 +1032,15 @@ fn audit_fltrp_54_upper_grade_7_verbs(
         }
     }
     ensure!(
-        seen.len() == inventory.verbs.len()
-            && by_printed_page == BTreeMap::from([(130, 34), (131, 38), (132, 34)]),
-        "外研版五四学制七上仍有不规则动词缺少逐项题证"
+        seen.len() == expected
+            && by_printed_page
+                .iter()
+                .map(|(&page, &count)| (page, count))
+                .eq(book.printed_entries.iter().copied()),
+        "{label}仍有不规则动词缺少逐项题证，或登记页码不符"
     );
     Ok(AppendixLevel {
-        expected: inventory.verbs.len(),
+        expected,
         with_pair: seen.len(),
         by_printed_page,
     })
@@ -1331,6 +1385,24 @@ const SHANGHAI_GRADE_6_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     ),
 };
 
+const SHANGHAI_GRADE_6_LOWER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "沪教版五四学制六下",
+    edition: SHANGHAI_FIVE_FOUR_EDITION,
+    grade: 6,
+    volume: "六年级下册",
+    asset: SHANGHAI_GRADE_6_LOWER_ASSET,
+    page_offset: 7,
+    word_pages: 119..=123,
+    proper_pages: None,
+    alphabetical_pages: 124..=129,
+    alphabetical_only: &[],
+    word_count: 256,
+    printed_entries: &[47, 54, 54, 51, 50, 46, 45, 47, 49, 55, 14],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-shanghai-54-grade6-lower-vocabulary.json"
+    ),
+};
+
 const SHANGHAI_GRADE_7_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     label: "沪教版五四学制七上",
     edition: SHANGHAI_FIVE_FOUR_EDITION,
@@ -1636,6 +1708,26 @@ struct VerbAppendixBook {
     page_offset: u16,
     printed_entries: &'static [(u16, usize)],
 }
+
+const FLTRP_54_UPPER_GRADE_7_PAST_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "外研版五四学制七上",
+    edition: FLTRP_FIVE_FOUR_EDITION,
+    grade: 7,
+    volume: "七年级上册",
+    asset: "112bfe3b-d653-47fe-857b-5894da347c0b.t/zh-CN/1755246035830",
+    page_offset: 5,
+    printed_entries: &[(130, 34), (131, 38), (132, 34)],
+};
+
+const SHANGHAI_GRADE_6_LOWER_PAST_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "沪教版五四学制六下",
+    edition: SHANGHAI_FIVE_FOUR_EDITION,
+    grade: 6,
+    volume: "六年级下册",
+    asset: SHANGHAI_GRADE_6_LOWER_ASSET,
+    page_offset: 7,
+    printed_entries: &[(135, 48), (136, 50), (137, 8)],
+};
 
 const FLTRP_54_LOWER_GRADE_7_VERBS: VerbAppendixBook = VerbAppendixBook {
     label: "外研版五四学制七下",
@@ -2143,6 +2235,8 @@ fn contains_form(text: &str, form: &str) -> bool {
 
 #[cfg(test)]
 mod tests {
+    use std::collections::BTreeMap;
+
     use super::{
         Catalog, FLTRP_54_GRADE_9, FLTRP_LOWER_GRADE_8, FLTRP_LOWER_GRADE_8_VERBS,
         FLTRP_UPPER_GRADE_9, audit, audit_appendix, audit_fltrp_indexed_verbs,
@@ -2747,6 +2841,45 @@ mod tests {
         assert!(
             audit_indexed_lexicon(&graph, &report.terms, book)
                 .is_err_and(|error| error.to_string().contains("原页不符 tie"))
+        );
+    }
+
+    #[test]
+    fn shanghai_grade_six_lower_audits_its_vocab_reference_and_past_only_appendices() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        let words = report.shanghai_54_lower_grade_6_words;
+        assert_eq!(words.words.with_pair, 256);
+        assert_eq!(words.alphabetical_references, 256);
+        let reference = report.shanghai_54_lower_grade_6_reference;
+        assert_eq!(
+            reference.by_printed_page,
+            BTreeMap::from([(130, 60), (131, 16), (132, 8), (133, 13), (134, 19)])
+        );
+        let verbs = report.shanghai_54_lower_grade_6_verbs;
+        assert_eq!(
+            verbs.by_printed_page,
+            BTreeMap::from([(135, 48), (136, 50), (137, 8)])
+        );
+
+        let question = graph
+            .questions
+            .get_mut("english.modal-verb-past-correspondence-and-no-participle.shanghai54-g6-lower-verb-must-basic")
+            .unwrap();
+        let super::AnswerKey::Choice { options, correct } = &mut question.key else {
+            panic!("must requires a choice that contrasts two contexts");
+        };
+        options[*correct] = "I had to leave early yesterday.".into();
+        assert!(
+            super::audit_past_inventory(
+                &graph,
+                &report.terms,
+                &super::SHANGHAI_GRADE_6_LOWER_PAST_VERBS,
+                include_str!(
+                    "../content/textbooks/english-junior-shanghai-54-grade6-lower-verbs.json"
+                )
+            )
+            .is_err_and(|err| err.to_string().contains("must 缺少登记的过去式题证"))
         );
     }
 
