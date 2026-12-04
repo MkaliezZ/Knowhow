@@ -306,6 +306,66 @@ const CHINESE_STAGE_EDITION: &str = "义务教育语文课程标准（2025年修
 const CHINESE_STAGE_SCAN: &str =
     "https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf";
 
+type ChineseTaskPages = [&'static [(u16, u16)]; 4];
+
+// Each range follows the printed pages of one numbered learning task.
+const CHINESE_TASK_PAGES: [(&str, ChineseTaskPages); 6] = [
+    (
+        "语言文字积累与梳理",
+        [
+            &[(20, 20); 4],
+            &[(21, 21); 3],
+            &[(21, 21); 3],
+            &[(21, 21), (21, 21), (22, 22)],
+        ],
+    ),
+    (
+        "实用性阅读与交流",
+        [
+            &[(23, 23), (23, 24), (24, 24), (24, 24)],
+            &[(24, 24); 3],
+            &[(24, 24), (24, 24), (24, 24), (25, 25)],
+            &[(25, 25); 3],
+        ],
+    ),
+    (
+        "文学阅读与创意表达",
+        [
+            &[(26, 26); 3],
+            &[(26, 26), (26, 27), (27, 27)],
+            &[(27, 27); 4],
+            &[(27, 27), (27, 27), (27, 28), (28, 28)],
+        ],
+    ),
+    (
+        "思辨性阅读与表达",
+        [
+            &[(29, 29); 2],
+            &[(29, 29); 3],
+            &[(29, 30), (30, 30), (30, 30), (30, 30)],
+            &[(30, 30); 4],
+        ],
+    ),
+    (
+        "整本书阅读",
+        [
+            &[(32, 32); 3],
+            &[(32, 32); 3],
+            &[(32, 32); 3],
+            &[(33, 33); 3],
+        ],
+    ),
+    (
+        "跨学科学习",
+        [
+            &[(34, 34); 3],
+            &[(34, 35), (35, 35), (35, 35)],
+            &[(35, 35); 3],
+            &[(35, 35), (35, 35), (35, 36), (36, 36), (36, 36)],
+        ],
+    ),
+];
+
 fn check_chinese_stage_objectives(graph: &Catalog, requirements: &[Requirement]) -> Result<()> {
     let stages = [
         (
@@ -418,7 +478,10 @@ fn check_chinese_stage_objectives(graph: &Catalog, requirements: &[Requirement])
         );
     }
     for (stage, volume, grades, band, culture_page, domains) in stages {
-        let objectives = domains.into_iter().flat_map(|(unit, pages)| {
+        let tasks = CHINESE_TASK_PAGES
+            .iter()
+            .map(|(unit, pages)| (*unit, pages[usize::from(stage) - 1]));
+        let objectives = domains.into_iter().chain(tasks).flat_map(|(unit, pages)| {
             pages
                 .iter()
                 .enumerate()
@@ -1040,6 +1103,16 @@ mod tests {
             serde_json::from_str(include_str!("../content/standards/chinese.json")).unwrap();
         let rows = register.get_mut("zh-comp-2025").unwrap();
         check_chinese_stage_objectives(&graph, rows).unwrap();
+        let task = rows
+            .iter()
+            .position(|row| row.section == "第二学段 · 跨学科学习第1项")
+            .unwrap();
+        let pages = rows[task].printed_pages.replace(vec![34]);
+        assert!(
+            check_chinese_stage_objectives(&graph, rows)
+                .is_err_and(|error| error.to_string().contains("原件页码不符"))
+        );
+        rows[task].printed_pages = pages;
         let culture = rows
             .iter_mut()
             .find(|row| row.section == "第四学段 · 文化内容实施")
