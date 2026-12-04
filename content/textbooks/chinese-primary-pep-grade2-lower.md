@@ -4,7 +4,7 @@
 
 本册 102 个选练入口包括 24 课阅读、4 课识字、八个语文园地、快乐读书吧及三张附表。两组古诗课的四首诗和寓言课的两则寓言均有分篇题组。全册关联 69 个知识点和 168 道去重诊断题，其中新增 25 个知识点和 118 道原创题。
 
-默读、朗读、写话、口语交际和图书借阅实践配有课堂观察项。附表提供 450 个识字目标、250 个写字目标和 240 个词的回查入口。题组按课和栏目选练，逐字逐词诊断待补。[机器可读索引](chinese-primary-pep-grade2-lower.json)
+默读、朗读、写话、口语交际和图书借阅实践配有课堂观察项。识字表的 450 个新认读字和 15 个多音复习项都已可逐项选练。写字表 250 个字和词语表 240 个词提供整表回查，逐项诊断待补。[机器可读索引](chinese-primary-pep-grade2-lower.json)
 
 ## 第一单元 阅读
 
@@ -152,3 +152,18 @@
 | 识字表 | [113–116](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/118.jpg) | 按课回查本册 450 个识字目标，并分辨表中多音字的标注。 | 给一课选择三张字卡，回正文找到一处实际使用的词语。 |
 | 写字表 | [117–119](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/122.jpg) | 按课回查本册 250 个写字目标，把书写和认读目标分开自查。 | 选同一课两种结构的字，逐个检查占格和笔顺。 |
 | 词语表 | [120–122](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/125.jpg) | 用本册 240 个词的附表找到所在课，再用上下文复查实际用法。 | 选两课的词作回查记录，各用一句新话检验理解。 |
+
+
+### 识字表逐项选练
+
+| 印刷页 | 新认读字 | 多音复习项 | 去重诊断题 |
+| --- | ---: | ---: | ---: |
+| [113](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/118.jpg) | 104 | 2 | 212 |
+| [114](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/119.jpg) | 106 | 3 | 218 |
+| [115](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/120.jpg) | 145 | 4 | 298 |
+| [116](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/121.jpg) | 95 | 6 | 202 |
+| **合计** | **450** | **15** | **930** |
+
+每项配一道认读基础题和一道新语境迁移题。普通认读项用新句检验字形与用法，多音复习项用新句检验读音。930 道去重题中，928 道独立编写，「永」的两道题复用二年级上册练习。可从教材接口的 `recognition_practice` 取 `section`，按二年级下册进行选练。
+
+认准「羊圈」的读音后，可继续按页码与读音做查字记录。读懂「茁壮」后，可连到科学课的幼苗养护记录，用实际测量或计数比较长势。

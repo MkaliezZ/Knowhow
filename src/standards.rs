@@ -1317,7 +1317,10 @@ const CHINESE_PRIMARY_GRADE2_LOWER: ChineseCompulsoryPepVolume = ChineseCompulso
     image_offset: 5,
     grade: 2,
     topic_grades: [1, 5],
-    practice_tables: &[],
+    practice_tables: &[(
+        ChinesePrimaryPracticeKind::Recognition,
+        &[(113, 106, 2), (114, 109, 3), (115, 149, 4), (116, 101, 6)],
+    )],
     units: &[
         ("第一单元 阅读", (1, 14), 14, "课文", 4),
         ("第二单元 阅读", (15, 28), 13, "课文", 3),
