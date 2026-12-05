@@ -1202,7 +1202,7 @@ const SHANGHAI_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume 
         ("附录专名和文化", (105, 105, 32)),
         ("附录语法术语", (106, 106, 4)),
         ("附录动词复习", (107, 108, 8)),
-        ("附录初中总词表", (109, 129, 996)),
+        ("附录初中总词表", (109, 129, 1095)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[
@@ -1989,6 +1989,7 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog, vocabulary: &Audit) -
         .map(|lesson| (lesson.section.as_str(), lesson))
         .collect();
     let mut pages = BTreeMap::<u16, usize>::new();
+    let mut headwords = BTreeMap::<u16, BTreeSet<&str>>::new();
     let mut unit_reused = 0;
     let mut standard_reused = 0;
     let mut lexical_reused = 0;
@@ -2011,6 +2012,8 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog, vocabulary: &Audit) -
             .section
             .strip_prefix("初中总词表 · ")
             .context("缺少初中总词表词项")?;
+        let headword = term.split_once(" [").map_or(term, |(word, _)| word);
+        headwords.entry(*page).or_default().insert(headword);
         if let Some(section) = lesson.review_of.as_deref() {
             let original = unit_words
                 .get(section)
@@ -2067,11 +2070,26 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog, vocabulary: &Audit) -
     }
     ensure!(
         pages.into_iter().eq((109..=129).zip([
-            46, 49, 52, 48, 49, 57, 51, 49, 45, 37, 49, 43, 48, 51, 53, 55, 54, 48, 52, 40, 20,
+            62, 67, 69, 63, 68, 67, 51, 49, 45, 37, 49, 43, 48, 51, 53, 55, 54, 48, 52, 40, 24,
         ])) && unit_reused == 178
-            && standard_reused == 433
+            && standard_reused == 423
             && lexical_reused == 211,
         "沪教版九下总词表的逐页选练分布或复用数量不符"
+    );
+    let verified = [
+        (109, 62),
+        (110, 66),
+        (111, 69),
+        (112, 62),
+        (113, 67),
+        (114, 65),
+        (129, 24),
+    ];
+    ensure!(
+        verified.into_iter().all(|(page, count)| headwords
+            .get(&page)
+            .is_some_and(|words| words.len() == count)),
+        "沪教版九下总词表已逐词核验页面的词目数不符"
     );
     Ok(count)
 }
