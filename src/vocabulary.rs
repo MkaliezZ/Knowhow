@@ -37,6 +37,8 @@ pub(crate) const LUJIAO_GRADE_9_ASSET: &str =
 pub(crate) const JIJIAO_JUNIOR_EDITION: &str = "冀教版初中英语（2024年审定）";
 pub(crate) const JIJIAO_GRADE_8_UPPER_ASSET: &str =
     "448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239";
+pub(crate) const SHANGHAI_GRADE_9_LOWER_2013_ASSET: &str =
+    "8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037";
 pub(crate) const JIJIAO_GRADE_8_LOWER_ASSET: &str =
     "bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998";
 const PEP_GRADE_9_LOWER: &str = "九年级下册";
@@ -392,6 +394,7 @@ pub struct Audit {
     pub jijiao_lower_grade_8_words: IndexedLexicon,
     pub jijiao_upper_grade_8_verbs: AppendixLevel,
     pub jijiao_lower_grade_8_verbs: AppendixLevel,
+    pub shanghai_lower_grade_9_2013_verbs: AppendixLevel,
     pub yilin_lower_grade_9_2013_verbs: AppendixLevel,
     pub yilin_upper_grade_9_verbs: AppendixLevel,
     pub pep_upper_grade_3_words: IndexedLexicon,
@@ -566,6 +569,14 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &JIJIAO_LOWER_GRADE_8_VERBS,
             include_str!("../content/textbooks/english-junior-jijiao-grade8-lower-verbs.json"),
+        )?,
+        shanghai_lower_grade_9_2013_verbs: audit_verb_inventory(
+            graph,
+            &terms,
+            &SHANGHAI_LOWER_GRADE_9_2013_VERBS,
+            include_str!(
+                "../content/textbooks/english-junior-shanghai-54-grade9-lower-2013-verbs.json"
+            ),
         )?,
         yilin_lower_grade_9_2013_verbs: audit_verb_inventory(
             graph,
@@ -2481,6 +2492,19 @@ const SHANGHAI_GRADE_7_LOWER_VERBS: VerbAppendixBook = VerbAppendixBook {
         offset: 7,
     },
     printed_entries: &[(144, 42), (145, 48), (146, 16)],
+};
+
+const SHANGHAI_LOWER_GRADE_9_2013_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "沪教版五四学制九下（2013年审定）",
+    edition: "沪教版初中英语（五四学制·2013年审定）",
+    grade: 9,
+    band: "初中",
+    volume: "九年级下册",
+    pages: VerbPageSource::EducationPlatform {
+        asset: SHANGHAI_GRADE_9_LOWER_2013_ASSET,
+        offset: 10,
+    },
+    printed_entries: &[(107, 48), (108, 41)],
 };
 
 const JIJIAO_LOWER_GRADE_8_VERBS: VerbAppendixBook = VerbAppendixBook {

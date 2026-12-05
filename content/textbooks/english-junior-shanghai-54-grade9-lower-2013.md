@@ -6,9 +6,9 @@
 
 使用 `GET /api/practice/english-junior-shanghai-54-grade9-lower-2013` 获取原页、课标、题号和栏目。选练时筛选「英语」「初中」「九年级」「沪教版初中英语（五四学制·2013年审定）」「九年级下册」，将教材入口的 `section` 用作小节筛选的 `unit`。
 
-第 97–108 页已接入 422 个附录选练入口，关联 12 个知识点、12 项课标要求和 460 道独立编写的诊断题。连同正文共 488 个入口、57 个知识点、57 项课标要求、592 道去重题和 14 段录音。A–Z 复用单元词表题组。Africa、Canada 和 the Pacific 的专名入口也复用同一题组。
+第 97–108 页共有 511 个附录选练入口。首批登记 422 个入口，配 460 道独立编写的诊断题。A–Z 复用单元词表题组。Africa、Canada 和 the Pacific 的专名入口也复用同一题组。随后为第 107–108 页新增 89 个不规则动词入口，复用 176 道原创题，为 get 补编两道。所有动词均可逐项做基础与迁移题，另保留 8 组综合复习题。第 107 页的 get 两栏都印 got，专用题区分本表所列词形与其他英语语境里的 gotten。
 
-第 109–129 页的初中总词表 21 页均已逐词核对，共 1,332 个不同的印刷词目和 1,377 个分义项入口。每个入口均有基础题和迁移题。本册现有 1,865 个入口，关联 196 个知识点、60 项已登记的现行课标要求和 2,951 道去重题。第 107–108 页的不规则动词有 8 组复习题，逐词题证仍待核对。
+第 109–129 页的初中总词表 21 页均已逐词核对，共 1,332 个不同的印刷词目和 1,377 个分义项入口。每个入口均有基础题和迁移题。本册现有 1,954 个入口，关联 197 个知识点、62 项已登记的现行课标要求、3,113 道去重题和 17 段录音。
 
 第 115–121 页新增 142 个选练入口，更新了 guide、iron、letter、order 等 10 处已有入口的义项。304 道新题均独立编写，分别检验词义和新语境中的用法。第 122–128 页核对了 467 个印刷词目，新增 140 个选练入口和 324 道原创题。record、practise、shame 等 22 个已有入口切换为书中义项对应的题组。仍在进行的旧会话可用原题继续作答。
 
@@ -18,7 +18,7 @@
 | [101–104](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/111.jpg) | 189 个用法入口与单元词表共用题组。 |
 | [105](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/115.jpg) | 32 项，包括 15 个人名、10 个地名、3 个节日和 4 个其他专名或术语。 |
 | [106](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/116.jpg) | 4 项均可按术语选练。 |
-| [107–108](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/117.jpg) | 8 组原创复习题，练助动词、时态、同形词判断和常见变体。 |
+| [107](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/117.jpg) · [108](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/118.jpg) | 89 个动词可逐项选练，另有 8 组题复习助动词、时态、同形词和常见变体。 [词形索引](english-junior-shanghai-54-grade9-lower-2013-verbs.json) · [选练题号](english-junior-shanghai-54-grade9-lower-2013.json) |
 | [109–129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/119.jpg) | 1,377 个入口。第 109–129 页共 1,332 个印刷词目，均已核对。 |
 
 | 已核印刷页 | 不同词目 | 选练入口 |

@@ -61,6 +61,7 @@ async fn main() -> Result<()> {
             let english_pep_grade6_lower_2013 = standards::english_pep_grade6_lower_2013(&graph)?;
             let english_pep_grade6_lower_project =
                 standards::english_pep_grade6_lower_project(&graph)?;
+            let english_jijiao_grade7_upper = standards::english_jijiao_grade7_upper(&graph)?;
             let english_jijiao_grade8_upper = standards::english_jijiao_grade8_upper(&graph)?;
             let english_jijiao_grade8_lower = standards::english_jijiao_grade8_lower(&graph)?;
             let english_yilin_grade9_lower_2013 =
@@ -283,6 +284,9 @@ async fn main() -> Result<()> {
                 "人教版 PEP 新版六下：{english_pep_grade6_lower_project} 个配套项目入口有课标、双型题证和课堂取证"
             );
             println!(
+                "冀教版七上：第 1–2 单元 {english_jijiao_grade7_upper} 个入口通过原页、现行课标与双型题证核验"
+            );
+            println!(
                 "冀教版八上：全册 {english_jijiao_grade8_upper} 个入口通过原页、课标与双型题证核验"
             );
             println!(
@@ -359,6 +363,11 @@ async fn main() -> Result<()> {
             );
             println!(
                 "沪教版五四学制英语九下（2013年审定）：{english_shanghai_grade9_lower_2013} 个正文、项目及附录入口通过原页、现行课标与双型题证核验"
+            );
+            let verbs = &vocabulary.shanghai_lower_grade_9_2013_verbs;
+            println!(
+                "沪教版五四学制英语九下（2013年审定）：第 107–108 页不规则动词 {}/{} 项通过词形与双型题证核验",
+                verbs.with_pair, verbs.expected,
             );
             let words = &vocabulary.pep_lower_grade_9_words;
             let verbs = &vocabulary.pep_lower_grade_9_verbs;

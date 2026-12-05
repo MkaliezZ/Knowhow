@@ -2741,3 +2741,26 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao8-lower-review-money-trip-cost-listen-transfer.wav` | The venue fee is one hundred yuan, and the school will cover sixty of it. The student group needs to raise the rest. |
 | `english-jijiao8-lower-review-disaster-opinion-listen-basic.wav` | This is a practice update from the teacher. Today's exercise starts at two in Room B. The old case we read last week does not give a current location. |
 | `english-jijiao8-lower-review-disaster-opinion-listen-transfer.wav` | The teacher's log says the last drill was on Monday. In my opinion, a clearer route label might help in the next drill. That has not been tested yet. |
+
+## 冀教版初中英语七年级上册（2024 年审定）
+
+以下英语台词独立编写，采用 eSpeak NG 合成语音，配套印刷第 1–28 页的听辨题。
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-jijiao7-upper-hello-name-listen-basic.wav` | Hello. I'm Mina. Please call me Mina while we make the tour list. |
+| `english-jijiao7-upper-hello-name-listen-transfer.wav` | The card says Ken. That's a spelling mistake. My name is Ben, with a B at the start. |
+| `english-jijiao7-upper-greeting-reply-listen-basic.wav` | Voice one: I'm the student guide. I can take your group to the reading room. Voice two: Thanks, I'm new here. |
+| `english-jijiao7-upper-greeting-reply-listen-transfer.wav` | Just to check, is the music room beside the hall? I don't want to go to the wrong door. |
+| `english-jijiao7-upper-school-vowels-listen-basic.wav` | Listen to gate. Now listen to late. Next, listen to line. |
+| `english-jijiao7-upper-school-vowels-listen-transfer.wav` | Find the word with the same vowel sound as bike. Word one, rain. Word two, time. Word three, cake. |
+| `english-jijiao7-upper-learning-opinions-listen-basic.wav` | I like my English class, but I often miss the last word when I play a recording. Today I'm going to work on that part. |
+| `english-jijiao7-upper-learning-opinions-listen-transfer.wav` | Ted, would you read this notice aloud? Then check the two new words with a partner before the next lesson. |
+| `english-jijiao7-upper-learning-response-listen-basic.wav` | How do you like learning English? I'd like to know what you enjoy about it. |
+| `english-jijiao7-upper-learning-response-listen-transfer.wav` | Please check the plan with me. Did you say that we're meeting at two? |
+| `english-jijiao7-upper-english-vowel-listen-basic.wav` | Listen to these two words. Ship. Sheep. Now listen again. Ship. Sheep. |
+| `english-jijiao7-upper-english-vowel-listen-transfer.wav` | Listen to three words. Good. Food. Foot. Which vowel sounds like the one in moon? |
+| `english-jijiao7-upper-food-shopping-listen-basic.wav` | We need two bags of rice for the class meal. We already have enough milk and apples. |
+| `english-jijiao7-upper-food-shopping-listen-transfer.wav` | The old list says one egg. Please change it to three eggs. Keep one bottle of juice on the list as well. |
+| `english-jijiao7-upper-feel-blue-listen-basic.wav` | I was looking forward to seeing my friend at the party. She just told me she can't come. I feel blue today. |
+| `english-jijiao7-upper-feel-blue-listen-transfer.wav` | The pen in my bag is blue. I also feel blue because I had to miss a visit I was looking forward to. |
