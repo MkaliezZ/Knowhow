@@ -284,12 +284,17 @@ async fn main() -> Result<()> {
                 "人教版 PEP 新版六下：{english_pep_grade6_lower_project} 个配套项目入口有课标、双型题证和课堂取证"
             );
             println!(
-                "冀教版七上的正文、总复习与已登记附录共 {english_jijiao_grade7_upper} 个入口通过原页、现行课标与双型题证核验"
+                "冀教版七上的正文、总复习与附录共 {english_jijiao_grade7_upper} 个入口通过原页、现行课标与双型题证核验"
             );
             let words = &vocabulary.jijiao_upper_grade_7_words;
             println!(
                 "冀教版七上词汇及专名 {}/{} 项有双型题证，A–Z 共 {} 个原页入口",
                 words.words.with_pair, words.words.expected, words.alphabetical_references,
+            );
+            let primary_words = &vocabulary.jijiao_upper_grade_7_primary_words;
+            println!(
+                "冀教版七上小学复现词 {}/{} 项通过逐页及双型题证核验",
+                primary_words.with_pair, primary_words.expected,
             );
             let verbs = &vocabulary.jijiao_upper_grade_7_verbs;
             println!(

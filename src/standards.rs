@@ -1329,7 +1329,10 @@ const JIJIAO_GRADE7_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
         ("附录词汇", (131, 136, 295)),
         ("附录 A–Z", (137, 143, 296)),
         ("附录专名", (144, 146, 109)),
+        ("附录结构与表达", (147, 150, 109)),
         ("附录不规则动词", (151, 153, 106)),
+        ("附录小学复现词", (154, 160, 504)),
+        ("附录语法", (161, 169, 50)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[

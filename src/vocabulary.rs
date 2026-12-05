@@ -393,6 +393,7 @@ pub struct Audit {
     pub pep_upper_grade_6_verbs: AppendixLevel,
     pub pep_lower_grade_6_2013_verbs: AppendixLevel,
     pub jijiao_upper_grade_7_words: IndexedLexicon,
+    pub jijiao_upper_grade_7_primary_words: AppendixLevel,
     pub jijiao_upper_grade_7_verbs: AppendixLevel,
     pub jijiao_upper_grade_8_words: IndexedLexicon,
     pub jijiao_lower_grade_8_words: IndexedLexicon,
@@ -562,6 +563,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &JIJIAO_GRADE_7_UPPER_WORDS,
         )?,
+        jijiao_upper_grade_7_primary_words: audit_jijiao_grade7_primary_words(graph, &terms)?,
         jijiao_upper_grade_7_verbs: audit_verb_inventory(
             graph,
             &terms,
@@ -3063,6 +3065,64 @@ fn audit_country_pair(
         "国家名称 {name} 缺少相关形容词的迁移题证"
     );
     Ok(())
+}
+
+fn audit_jijiao_grade7_primary_words(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+) -> Result<AppendixLevel> {
+    let inventory: BTreeMap<String, u16> = serde_json::from_str(include_str!(
+        "../content/textbooks/english-junior-jijiao-grade7-upper-primary-words.json"
+    ))?;
+    let expected_pages = BTreeMap::from([
+        (154, 79),
+        (155, 77),
+        (156, 74),
+        (157, 74),
+        (158, 76),
+        (159, 76),
+        (160, 48),
+    ]);
+    let mut seen = BTreeSet::new();
+    let mut by_printed_page = BTreeMap::new();
+    for topic in graph.topics.values() {
+        for scope in topic.editions.iter().filter(|scope| {
+            scope.name == JIJIAO_JUNIOR_EDITION
+                && scope.volume == "七年级上册"
+                && scope.unit.as_deref() == Some("附录小学复现词")
+        }) {
+            let term = scope
+                .chapter
+                .as_deref()
+                .and_then(|chapter| chapter.strip_prefix("小学复现词 · "))
+                .context("冀教版七上小学复现词缺词头")?;
+            let &page = inventory
+                .get(term)
+                .with_context(|| format!("冀教版七上小学复现词 {term} 缺原页记录"))?;
+            ensure!(
+                expected_pages.contains_key(&page)
+                    && seen.insert(term)
+                    && scope.grade == Some(7)
+                    && scope.grade_range.is_none()
+                    && scope.band.as_deref() == Some("初中")
+                    && scope.reference.as_deref().is_some_and(|reference| {
+                        matches_textbook_image(JIJIAO_GRADE_7_UPPER_ASSET, page + 7, reference)
+                    }),
+                "冀教版七上小学复现词 {term} 的原页或选练入口不符"
+            );
+            audit_scope_pair(graph, terms, &term.to_lowercase(), topic, scope)?;
+            *by_printed_page.entry(page).or_default() += 1;
+        }
+    }
+    ensure!(
+        by_printed_page == expected_pages && seen.len() == inventory.len(),
+        "冀教版七上小学复现词的词项或逐页计数不符"
+    );
+    Ok(AppendixLevel {
+        expected: inventory.len(),
+        with_pair: seen.len(),
+        by_printed_page,
+    })
 }
 
 fn audit_scope_pair(

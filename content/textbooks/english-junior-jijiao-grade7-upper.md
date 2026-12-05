@@ -22,7 +22,11 @@
 
 本批 700 个入口覆盖 405 个词项和专名，关联 797 道去重诊断题，其中 248 道为原创，549 道为复用。对现有题只复用适合本册义项的组合。对 present 的礼物义、rest 的休息义、clear 的天气义，以及姓氏 Green 和颜色 green 的区别单独配题。
 
-目前已核对 149 个印刷页，1,055 个入口关联 139 个知识点、40 项现行课标要求、1,503 道唯一诊断题和 225 段听辨。待逐页登记的 20 页为第 147–150 页常用表达、第 154–160 页小学复现词和第 161–169 页语法。
+第 147–150 页的 109 条常用表达各配两道原创题，分别考查教材义项和学生在新场景里的用法。第 154–160 页的 504 个小学复现词逐项关联基础题与迁移题，复用 890 道去重诊断题。词表中的常见拼写和词形变体跟随对应词头。第 161–169 页的 50 个语法分项配 100 道原创题，涵盖代词、名词、be 和 have、现在进行时、情态动词、数词和 it 的情境用法。 [小学复现词逐页索引](english-junior-jijiao-grade7-upper-primary-words.json)
+
+第 161 页的物主代词练习以现行常用语法为准。its 可限定名词，也用于 of its own 等结构。 [剑桥英语语法的物主代词说明](https://dictionary.cambridge.org/uk/grammar/british-grammar/pronouns-possessive-my-mine-your-yours-etc)
+
+全册已核对第 1–169 页，1,718 个入口关联 263 个知识点、41 项现行课标要求、2,711 道唯一诊断题和 225 段听辨。本批 663 个入口复用现有知识点，新增 318 道原创题，并连接语文词义核对、数学读钟和读日历、历史节日历法。
 
 专名核对时保留南非三个首都的职能区分，以及 Big Ben 首先指大钟的用法。 [南非政府的首都说明](https://www.gov.za/about-sa/south-africas-provinces) · [英国议会的名称说明](https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/towers-of-parliament/) · [本册逐词页码](english-junior-jijiao-grade7-upper-vocabulary.json)
 
@@ -176,6 +180,26 @@
 | [144](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/151.jpg) | 专有名称，37 个入口。 |
 | [145](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/152.jpg) | 专有名称，54 个入口。 |
 | [146](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/153.jpg) | 专有名称，18 个入口。 |
+| [147](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/154.jpg) | 常用表达，27 条逐项配题。 |
+| [148](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/155.jpg) | 常用表达，29 条逐项配题。 |
+| [149](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/156.jpg) | 常用表达，29 条逐项配题。 |
+| [150](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/157.jpg) | 常用表达，24 条逐项配题。 |
 | [151](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/158.jpg) | 附录不规则动词，34 个原形逐项配题。 |
 | [152](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/159.jpg) | 附录不规则动词，36 个原形逐项配题。 |
 | [153](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/160.jpg) | 附录不规则动词，36 个原形逐项配题。 |
+| [154](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/161.jpg) | 小学复现词，79 项逐词配题。 |
+| [155](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/162.jpg) | 小学复现词，77 项逐词配题。 |
+| [156](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/163.jpg) | 小学复现词，74 项逐词配题。 |
+| [157](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/164.jpg) | 小学复现词，74 项逐词配题。 |
+| [158](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/165.jpg) | 小学复现词，76 项逐词配题。 |
+| [159](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/166.jpg) | 小学复现词，76 项逐词配题。 |
+| [160](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/167.jpg) | 小学复现词，48 项逐词配题。 |
+| [161](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/168.jpg) | 语法，4 个练习分项。 |
+| [162](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/169.jpg) | 语法，10 个练习分项。 |
+| [163](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/170.jpg) | 语法，2 个练习分项。 |
+| [164](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/171.jpg) | 语法，5 个练习分项。 |
+| [165](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/172.jpg) | 语法，9 个练习分项。 |
+| [166](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/173.jpg) | 语法，4 个练习分项。 |
+| [167](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/174.jpg) | 语法，6 个练习分项。 |
+| [168](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/175.jpg) | 语法，6 个练习分项。 |
+| [169](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/176.jpg) | 语法，4 个练习分项。 |
