@@ -1173,6 +1173,9 @@ pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_2013: &str =
 pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT: &str =
     include_str!("../content/textbooks/english-primary-pep-grade6-lower-project.json");
 
+pub const ENGLISH_JUNIOR_JIJIAO_GRADE8_UPPER: &str =
+    include_str!("../content/textbooks/english-junior-jijiao-grade8-upper.json");
+
 const PEP_GRADE6_LOWER_2013_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1417c7bc-52d9-4c4d-92fd-796a92a6d275&catalogType=tchMaterial&subCatalog=dzjc";
 
 pub const ENGLISH_JUNIOR_YILIN_GRADE9_LOWER_2013: &str =
@@ -1290,6 +1293,25 @@ struct EnglishTextbookVolume {
     wordlist_pages: &'static [(u16, usize)],
     wordlist_name_pages: &'static [u16],
 }
+
+const JIJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "冀教版八上",
+    edition: "冀教版初中英语（2024年审定）",
+    title: "八年级上册",
+    band: "初中",
+    grade: 8,
+    source: "en-comp-2025",
+    asset: "448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239",
+    image_offset: 7,
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 Me and my class", (1, 14, 18)),
+        ("Unit 2 Festivals and holidays", (15, 28, 17)),
+    ],
+    indexed_units_only: false,
+    wordlist_pages: &[],
+    wordlist_name_pages: &[],
+};
 
 const ENGLISH_PEP_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume {
     label: "人教 PEP 六下",
@@ -2061,6 +2083,11 @@ struct EnglishWorkbookTask {
 
 pub fn english_pep_grade6_lower_2013(graph: &Catalog) -> Result<usize> {
     check_english_pep_grade6_lower_2013(graph, ENGLISH_PRIMARY_PEP_GRADE6_LOWER_2013)
+}
+
+pub fn english_jijiao_grade8_upper(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_JUNIOR_JIJIAO_GRADE8_UPPER)?;
+    check_english_textbook(graph, &book, &JIJIAO_GRADE8_UPPER)
 }
 
 fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<usize> {

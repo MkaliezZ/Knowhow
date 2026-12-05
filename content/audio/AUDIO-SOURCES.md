@@ -2599,3 +2599,18 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-shanghai54-g9-lower-2013-table-tennis-results-listen-transfer.wav` | Mia won her semi-final. Eli also reached the final. The final result came in a few minutes ago. Eli won the final, eleven to eight. |
 | `english-shanghai54-g9-lower-2013-eye-lecture-listen-basic.wav` | Our next slide shows a desk and the position of its lamp in a classroom. Look at where the light falls. You can ask about the example after the talk. |
 | `english-shanghai54-g9-lower-2013-eye-lecture-listen-transfer.wav` | We planned to take questions during the final slide. We are changing that plan. Please leave written questions at the front desk when the talk is finished. |
+
+## 冀教版八年级英语上册诊断录音
+
+八段录音由 Knowhow 独立写作台词，并使用合成配音。题组考查新学科与职业意向、活动时间及场地变更、节日名称与对应活动。
+
+| 文件 | 原创台词 |
+| --- | --- |
+| `english-jijiao8-upper-new-subjects-listen-basic.wav` | I’m Nora. Design is new for me this term. I like building models. I might become an engineer one day, but I haven’t made up my mind. |
+| `english-jijiao8-upper-new-subjects-listen-transfer.wav` | Tao speaking. I have started music technology this term. My friend Liv says she might work in radio later. She is still thinking about it. |
+| `english-jijiao8-upper-after-class-listen-basic.wav` | The science lesson will take place as usual. After it finishes, please come to Room Six for the new group activity. |
+| `english-jijiao8-upper-after-class-listen-transfer.wav` | We hope to start at four. Before anyone sends invitations, please check that the art room is free. I haven’t booked it yet. |
+| `english-jijiao8-upper-festival-names-listen-basic.wav` | Our festival board shows two events. We displayed pictures of dragon boats earlier this year. For the Mid-Autumn Festival, we’re planning a lantern display in the hall. |
+| `english-jijiao8-upper-festival-names-listen-transfer.wav` | In Tuesday’s session, pupils will explain Spring Festival greetings. They will show a card for each greeting. The other festivals will be covered another week. |
+| `english-jijiao8-upper-festival-schedule-listen-basic.wav` | Here is an update about the lantern show. We’re moving it into the school hall because of the weather. It will still begin at six. |
+| `english-jijiao8-upper-festival-schedule-listen-transfer.wav` | The festival talk will take place on Saturday instead of Friday. We’re still waiting to find out which room we can use. Please check the room before you send the final notice. |
