@@ -2,13 +2,15 @@
 
 以国家平台当前公开书影定位，图片序号比印刷页大 7。题证关联普通高中英语课程标准（2017 年版 2025 年修订）的 45 项条款。在学习页选英语、高中、十年级、外研版高中英语（2019年审查通过）、必修第三册，再选择具体栏目。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=889eca45-d327-4e23-9b7d-81ab9ec5eb5d&catalogType=tchMaterial&subCatalog=dzjc) · [教材版本信息](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.json) · [高中英语课标对照](../standards/english.md)
 
-当前登记 207 个入口、30 个知识点及 414 道独立编写的诊断题。正文六个单元、六个项目、交际附录、Learning aid 和三册日常交流复习有 104 个入口。第 150–153 页的 103 行不规则动词各有基础与迁移诊断。第 134–146 页的单元词表、A–Z 和专名待逐项登记。 [栏目、形式表、条款和题号](english-senior-fltrp-required3.json) · [原创录音脚本](../audio/AUDIO-SOURCES.md#外研版高中英语必修第三册诊断录音)
+全册 861 个入口关联 52 个知识点和 1,156 道去重诊断题。正文六个单元、六个项目、交际附录、Learning aid 和三册日常交流复习有 104 个入口。第 134–146 页的词表和专名有 654 个入口，第 150–153 页的 103 行不规则动词各有基础与迁移诊断。 [栏目、形式表、条款和题号](english-senior-fltrp-required3.json) · [原创录音脚本](../audio/AUDIO-SOURCES.md#外研版高中英语必修第三册诊断录音)
 
 本轮新增六个知识点和十条关系，其中七条跨学科。学生可以借助道德与法治的志愿服务分工理解英语电话咨询，用物理对照试验整理原型发明叙事，用历史作品归属证据写英语展签，还可以依地理预警范围和数学的有效分母解释灾害报道。
 
 视频观摩、实际交流、独立写作与小组项目按栏目给出的课堂任务取证。接口 `GET /api/practice/english-senior-fltrp-required3` 提供清单和每行词形，`lessons[].section` 可用作精确栏目筛选。
 
 验收打开 91 个教材原页链接，完成 1,547 次真实 HTTP 检查，包括 207 个栏目筛选、六组并列拼写输入、10 条关系双向查询、12 段录音的完整和分段访问，以及 5 个旧版 SQLite 会话升级和 3 个本版会话重启后续答。
+
+13 页附录书影均经访问验证。真实 HTTP 通过 6,111 次检查，覆盖 861 个栏目筛选、全部栏目题的正确作答与错题反馈、12 段录音完整及分段播放、3 条跨学科关系双端查询，以及 5 个旧版和 3 个新版 SQLite 会话续答。
 
 ## Unit 1 Knowing me, knowing you
 
@@ -153,6 +155,28 @@
 | Unit 4 · 作品背景、导览表达与观察证据 | 对照注释中的作品名称、可见特征和导览者的比喻。 | — | [第 125–127 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/132.jpg) |
 | Unit 5 · 探险说明的风险词与文学视角 | 用地理背景、状态词和小说比喻确定材料的阅读方式。 | — | [第 128–130 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/135.jpg) |
 | Unit 6 · 高温、预警与灾后叙述注释 | 区分预报概念、历史背景和个人处境的事实与感受。 | — | [第 131–133 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/138.jpg) |
+
+## 单元词表、A–Z 和专名
+
+283 个词项可从单元词表或 A–Z 进入同一题组。另有 51 个人名和 37 个地名，包含城市、场馆和车站。以上共 371 项，每项都有基础题与迁移题，共 742 道，其中 604 道独立编写、138 道复用。
+
+新增三条跨学科辅助关系。先用数学判断实例中的两个加数是否为素数，再阅读英文材料说明哥德巴赫猜想实例的证据范围。先用科学中的星点形状和相对方向识别星象，再用英语区分北斗七星、小北斗七星和银河光带。先用历史来源核对纳粹迫害下的救援记录，再给 Winton 与 Schindler 分别标注明确的身份和实际行动。
+
+| 附录 | 教材原页 | 入口 |
+| --- | --- | ---: |
+| 单元词表 | [第 134 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/141.jpg) | 59 |
+| 单元词表 | [第 135 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/142.jpg) | 61 |
+| 单元词表 | [第 136 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/143.jpg) | 60 |
+| 单元词表 | [第 137 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/144.jpg) | 60 |
+| 单元词表 | [第 138 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/145.jpg) | 43 |
+| A–Z | [第 139 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/146.jpg) | 60 |
+| A–Z | [第 140 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/147.jpg) | 55 |
+| A–Z | [第 141 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/148.jpg) | 49 |
+| A–Z | [第 142 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/149.jpg) | 54 |
+| A–Z | [第 143 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/150.jpg) | 54 |
+| A–Z | [第 144 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/151.jpg) | 11 |
+| 专名 | [第 145 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/152.jpg) | 49 |
+| 专名 | [第 146 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945/transcode/image/153.jpg) | 39 |
 
 ## 日常交流复习
 
