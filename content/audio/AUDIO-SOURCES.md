@@ -3582,3 +3582,76 @@ Knowhow 独立编写台词，用 Piper 1.8 和本页所列 LJSpeech medium 声�
 | `english-jijiao5-upper-trip-phonics-e-ee-transfer.wav` | Keep. Green. Grin. Get. |
 | `english-jijiao5-upper-trip-review-heard-sequence-basic.wav` | At West Lake I walked around the lake with my family. |
 | `english-jijiao5-upper-trip-review-heard-sequence-transfer.wav` | I arrived the night before. This morning I saw the sunrise. Then I had breakfast. |
+
+## 冀教版小学英语六年级上册原创听辨
+
+Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印刷页和题型定位，课堂跟读使用各节所列的新词和新语境。
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-jijiao6-upper-p002-money-basic.wav` | I’m Eva. On weekends I feed my neighbour’s cat. She pays me five yuan for the work. |
+| `english-jijiao6-upper-p002-money-transfer.wav` | I’m Jack. I got money at a family festival. First I will put some away for school books. I might buy a kite another day. |
+| `english-jijiao6-upper-p004-shop-basic.wav` | The blue case is thirty yuan. The green one is eighteen. I have twenty yuan, so I’ll take the green one. |
+| `english-jijiao6-upper-p004-shop-transfer.wav` | Here are two boxes, one small and one large. Which one do you want? |
+| `english-jijiao6-upper-p007-ur-basic.wav` | Turn. Shirt. Short. Shut. |
+| `english-jijiao6-upper-p007-ur-transfer.wav` | Bird. Burn. Barn. Born. |
+| `english-jijiao6-upper-p011-money-basic.wav` | I used all ten yuan on snacks. My dad said, “Try keeping five yuan every week for your goal.” |
+| `english-jijiao6-upper-p011-money-transfer.wav` | Ella will still shop at the same place. Her aunt will still give her ten yuan. She used to save two yuan, but this month she’ll save four. |
+| `english-jijiao6-upper-p012-money-basic.wav` | Nora wanted a pen, a bag and a ruler. She paid for just the ruler today. |
+| `english-jijiao6-upper-p012-money-transfer.wav` | Mina has fourteen yuan. Her notebook costs six yuan. She is going to buy it now. |
+| `english-jijiao6-upper-p016-strategy-basic.wav` | I’m Dan. I knew the story, but I did not read it aloud. I was afraid I would get some words wrong. |
+| `english-jijiao6-upper-p016-strategy-transfer.wav` | Lin felt shy about speaking. First she read short lines with her cousin. Later she made a recording. |
+| `english-jijiao6-upper-p018-lost-basic.wav` | I wore my scarf to school. By the hall, I took it off and set it on a bench. That is the last place I saw it. |
+| `english-jijiao6-upper-p018-lost-transfer.wav` | I left my bottle by the window before lunch. Later the bottle was gone. I do not know how it moved. |
+| `english-jijiao6-upper-p021-wh-basic.wav` | Why. Wheat. Who. Hat. |
+| `english-jijiao6-upper-p021-wh-transfer.wav` | What and when. Who and why. Whole and where. |
+| `english-jijiao6-upper-p025-lost-basic.wav` | I left my glove beside the piano. I looked in my gym bag, then a teacher found it and took it to the school office. |
+| `english-jijiao6-upper-p025-lost-transfer.wav` | I last saw my cap by the gate. I don’t know who moved it. I found it later in Room Two. |
+| `english-jijiao6-upper-p026-problems-basic.wav` | Kai can run well, but when the team uses a hand signal he does not know what it means. |
+| `english-jijiao6-upper-p026-problems-transfer.wav` | Mia knows all the team signals. She feels tired after a short run and wants to improve gradually. |
+| `english-jijiao6-upper-p030-volunteer-basic.wav` | Rosa’s team will help at the library. They will label the shelves after the librarian sorts the books. |
+| `english-jijiao6-upper-p030-volunteer-transfer.wav` | We could spend Saturday reading stories to older people at the care home. What do you think? |
+| `english-jijiao6-upper-p032-volunteer-basic.wav` | We can help Mrs Green learn to use her phone to call a friend. We don’t need to buy her a new one. |
+| `english-jijiao6-upper-p032-volunteer-transfer.wav` | I could sing by myself or draw with the residents. I choose drawing together because they asked to join in. |
+| `english-jijiao6-upper-p035-eer-basic.wav` | Cheer. Deer. Chair. Shore. |
+| `english-jijiao6-upper-p035-eer-transfer.wav` | Near and engineer. Bear and volunteer. Cheer and more. |
+| `english-jijiao6-upper-p039-volunteer-basic.wav` | Alice went to the pet shelter on the Number Ten bus. She plans to walk to the library tomorrow. |
+| `english-jijiao6-upper-p039-volunteer-transfer.wav` | Tess will make name tags. Jo will carry the books. Ben will read a short story aloud to the older people. |
+| `english-jijiao6-upper-p040-volunteer-basic.wav` | I like reading. I can help in the library for an hour. The librarian wants someone to check book labels. |
+| `english-jijiao6-upper-p040-volunteer-transfer.wav` | I’m Mina. I enjoy talking to new people, so I asked to welcome visitors at the desk. |
+| `english-jijiao6-upper-p044-claim-basic.wav` | Our science note says the stream may get warmer in summer. That would change where some fish can live. |
+| `english-jijiao6-upper-p044-claim-transfer.wav` | The pond may shrink if our area gets less rain this summer. We will measure the water again. |
+| `english-jijiao6-upper-p046-three-basic.wav` | Use an empty jam jar to hold your pens. This is using the same thing again. |
+| `english-jijiao6-upper-p046-three-transfer.wav` | At a mill, workers process old paper into new paper. They do not simply write on it again. |
+| `english-jijiao6-upper-p049-ar-basic.wav` | Start. Park. Pack. Perk. |
+| `english-jijiao6-upper-p049-ar-transfer.wav` | Hard and far. Hat and cart. Her and car. |
+| `english-jijiao6-upper-p053-green-basic.wav` | Noor uses paper again on the other side. Her brother takes a bus. Their aunt switches off lights after dinner. |
+| `english-jijiao6-upper-p053-green-transfer.wav` | Ben takes a cloth bag to the shop. His sister walks home from sport. Their friend cleans the playground with a club. |
+| `english-jijiao6-upper-p054-festival-basic.wav` | Earth Day is on April twenty-second. This week, let’s find a way to use less energy. |
+| `english-jijiao6-upper-p054-festival-transfer.wav` | For Earth Day, walk on short trips if there is a safe path. At home, remember to turn off lamps you don’t need. |
+| `english-jijiao6-upper-p058-festival-basic.wav` | Christmas Day falls on December twenty-fifth. The evening before, December twenty-fourth, is Christmas Eve. |
+| `english-jijiao6-upper-p058-festival-transfer.wav` | Our neighbours are meeting on Christmas Eve. They will bring cards. We are opening our own gifts the next morning. |
+| `english-jijiao6-upper-p060-process-basic.wav` | First I fold the card. Next I draw a border. Finally I write a short greeting inside. |
+| `english-jijiao6-upper-p060-process-transfer.wav` | First draw an outline on the card. Then colour it. Let it dry before you put it in the envelope. |
+| `english-jijiao6-upper-p063-evowel-basic.wav` | Get. Red. Me. Seat. |
+| `english-jijiao6-upper-p063-evowel-transfer.wav` | Me and she. Bed and he. Red and see. |
+| `english-jijiao6-upper-p067-festival-basic.wav` | I’m Terra. I want to hang paper stars by the window. Grandma has a red scarf, and our glass bells stay in a box. |
+| `english-jijiao6-upper-p067-festival-transfer.wav` | At my home, we hang lights around our doorway. A friend puts lights on a small tree. Families can do different things. |
+| `english-jijiao6-upper-p068-lunar-basic.wav` | On New Year’s Eve, our neighbours stay up to greet the new year. They go to the market the next morning. |
+| `english-jijiao6-upper-p068-lunar-transfer.wav` | We have supper at home on New Year’s Eve. On New Year’s Day we visit my aunt in the morning. |
+| `english-jijiao6-upper-p072-lunar-basic.wav` | The Spring Festival starts on the first day of the first lunar month. The family has a big meal on the evening before. |
+| `english-jijiao6-upper-p072-lunar-transfer.wav` | Our family has an evening meal on Lunar New Year’s Eve. I visit my aunt on the second day. We watch a show later in the week. |
+| `english-jijiao6-upper-p074-festival-basic.wav` | On the Dragon Boat Festival, some towns hold dragon boat races. Many families make or eat zongzi. |
+| `english-jijiao6-upper-p074-festival-transfer.wav` | The Mid-Autumn Festival is on the fifteenth day of the eighth lunar month. A family may get together to enjoy the moon. |
+| `english-jijiao6-upper-p077-o-basic.wav` | Come. Some. Home. On. |
+| `english-jijiao6-upper-p077-o-transfer.wav` | Fun and colour. Cone and done. From and home. |
+| `english-jijiao6-upper-p081-festival-basic.wav` | Lan likes making a lantern. Ming likes cutting paper decorations. Wei likes putting up red signs. |
+| `english-jijiao6-upper-p081-festival-transfer.wav` | I’m Dad. I often make a lantern at home, but this year I would rather go and see the lion dance. |
+| `english-jijiao6-upper-p082-fest-chongyang-basic.wav` | The Double Ninth Festival falls on day nine of the ninth lunar month. A local group plans a walk with older neighbours. |
+| `english-jijiao6-upper-p082-fest-chongyang-transfer.wav` | The Double Ninth Festival is also called the Chongyang Festival. Our school club is planning a short visit for it. |
+| `english-jijiao6-upper-p019-past-song-basic.wav` | I lost my hat before lunch. I found it after school. |
+| `english-jijiao6-upper-p019-past-song-transfer.wav` | I lost my key on Tuesday. I found it near the door on Wednesday. |
+| `english-jijiao6-upper-p047-three-song-basic.wav` | Use less water when you wash. Use your shopping bag again. We can all start today. |
+| `english-jijiao6-upper-p047-three-song-transfer.wav` | Some old metal is made into new sheets. That is another way to care for the things we use. |
+| `english-jijiao6-upper-p059-card-song-basic.wav` | A happy holiday to everyone in our class and to all your families. |
+| `english-jijiao6-upper-p059-card-song-transfer.wav` | Listen to a note for a friend. I hope you enjoy the holidays with your family. |
