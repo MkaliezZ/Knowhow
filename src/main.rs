@@ -284,7 +284,7 @@ async fn main() -> Result<()> {
                 "人教版 PEP 新版六下：{english_pep_grade6_lower_project} 个配套项目入口有课标、双型题证和课堂取证"
             );
             println!(
-                "冀教版七上：第 1–6 单元 {english_jijiao_grade7_upper} 个入口通过原页、现行课标与双型题证核验"
+                "冀教版七上：第 1–8 单元 {english_jijiao_grade7_upper} 个入口通过原页、现行课标与双型题证核验"
             );
             println!(
                 "冀教版八上：全册 {english_jijiao_grade8_upper} 个入口通过原页、课标与双型题证核验"

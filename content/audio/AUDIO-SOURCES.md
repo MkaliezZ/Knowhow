@@ -2812,3 +2812,22 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao7-upper-route-s-listen-transfer.wav` | Wait on one of the seats by the help desk. You can sit there until the guide arrives. |
 | `english-jijiao7-upper-trip-zoo-listen-rhythm-basic.wav` | We see two ducks walking near the pool. Up in a tree, a monkey is reaching toward a branch. |
 | `english-jijiao7-upper-trip-zoo-listen-rhythm-transfer.wav` | Here are the parrots resting on a high perch. We have seen the parrots. Next we'll visit the goat field. |
+
+印刷第 85–112 页使用独立编写的英语台词，由 eSpeak NG 合成语音。
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-jijiao7-upper-calendar-question-listen-basic.wav` | What day is it? It's Wednesday. What's the date? It's the twelfth of June. Is it warm? Yes, a little. |
+| `english-jijiao7-upper-calendar-question-listen-transfer.wav` | It's Friday, October the fourth. I like autumn best. My sister likes summer. |
+| `english-jijiao7-upper-calendar-confirmation-listen-basic.wav` | The old slip says Tuesday, but our meeting has moved to Thursday. Please use Thursday on your calendar. |
+| `english-jijiao7-upper-calendar-confirmation-listen-transfer.wav` | The workshop is now on the seventeenth of May. The nineteenth was the date on the old form. We still begin in the morning. |
+| `english-jijiao7-upper-season-changes-rhythm-listen-basic.wav` | Step by the fence on a spring day. New leaves are growing by the fence. Look closely and mark what you see. |
+| `english-jijiao7-upper-season-changes-rhythm-listen-transfer.wav` | Snow was seen on the hill this morning. By the river, rain is possible later. We have not seen rain there yet. |
+| `english-jijiao7-upper-food-and-place-listen-basic.wav` | I'm Inez. I brought a rice salad today. Faris brought fruit from the market. |
+| `english-jijiao7-upper-food-and-place-listen-transfer.wav` | Hi, I'm Noah. I live in Canada, and I brought a pie from my aunt's recipe. Mei brought some fruit. |
+| `english-jijiao7-upper-country-report-listen-basic.wav` | I'm from France. I'm here in the exhibition room today. My sister is joining from Canada by video. |
+| `english-jijiao7-upper-country-report-listen-transfer.wav` | Tari is the one in the dark hat. Tari comes from Ghana. Omar is next to Tari and comes from Egypt. |
+| `english-jijiao7-upper-country-h-w-listen-basic.wav` | Listen to the start of the words. He. We. He. We. |
+| `english-jijiao7-upper-country-h-w-listen-transfer.wav` | We will carry the signs to the front door. Our whole group will work together. |
+| `english-jijiao7-upper-world-route-rhythm-listen-basic.wav` | Follow the blue path. Cross the river. Then go towards the mountain. Mark the river as your first crossing. |
+| `english-jijiao7-upper-world-route-rhythm-listen-transfer.wav` | Start at the red marker. Go east to the bay. Then turn north towards the hill. The old direction to the bay was west, but east is the correct way on this map. |

@@ -1320,6 +1320,8 @@ const JIJIAO_GRADE7_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
         ("Unit 4 My family", (43, 56, 19)),
         ("Unit 5 Animal friends", (57, 70, 19)),
         ("Unit 6 Let's go!", (71, 84, 19)),
+        ("Unit 7 Days and months", (85, 98, 18)),
+        ("Unit 8 Knowing the world", (99, 112, 21)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[],

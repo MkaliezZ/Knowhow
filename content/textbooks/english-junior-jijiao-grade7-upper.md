@@ -10,7 +10,11 @@
 
 第 5–6 单元对照印刷第 57–84 页，新增 38 个选练入口、13 个知识点、76 道原创题和 18 段合成听辨。题目考查动物观察与推断的区分、保护行动的证据、改道后的地标与入口、菜单与清单核对，以及 can 和 may 在不同对话角色中的用途。
 
-截至第 84 页，共有 109 个入口、53 个知识点、32 项现行课标要求、218 道原创题和 54 段听辨。待逐页登记的 85 页包括第 7–8 单元（第 85–112 页）、总复习（第 113–128 页）和附录（第 129–169 页）。
+第 7–8 单元对照印刷第 85–112 页，新增 39 个选练入口、9 个知识点、78 道原创题和 14 段合成听辨。题目覆盖日期更正、基数词与序数词、同一日期不同地点的天气、国家资料字段、it 的回指与情境用法，以及海域命名和海陆比例。
+
+第 1–8 单元正文共 148 个入口、68 个知识点、37 项现行课标要求、296 道原创题和 68 段听辨。待逐页登记的 57 页为总复习（第 113–128 页）和附录（第 129–169 页）。
+
+泰国概况和宋干节题分别核对了泰国外交部的国家资料与联合国教科文组织的文化遗产条目。海陆题依据 NOAA 关于相连的全球海洋、地区命名和地表覆盖率的说明，保留地图的命名约定与百分比的统计整体。 [泰国概况](https://tica-thaigov.mfa.go.th/en/content/40485-about-thailand) · [宋干节](https://ich.unesco.org/en/RL/songkran-in-thailand-traditional-thai-new-year-festival-01719) · [海洋命名与地表覆盖率](https://oceanservice.noaa.gov/facts/howmanyoceans.html)
 
 | 印刷页 | 选练栏目 |
 | --- | --- |
@@ -98,3 +102,31 @@
 | [82](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/89.jpg) | Unit 6 Let's go! · 文化 · 用城市、馆名和馆藏证据比较路线 |
 | [83](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/90.jpg) | Unit 6 Let's go! · 文化 · 根据展品内容推断以什么为主题 |
 | [84](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/91.jpg) | Unit 6 Let's go! · 自评 · 检查路线、请求和目的地介绍是否清楚 / Unit 6 Let's go! · 自评 · 从参观节奏短句听出动物和活动 |
+| [85](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/92.jpg) | Unit 7 Days and months · 导入 · 按任务区分日期、季节和活动信息 |
+| [86](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/93.jpg) | Unit 7 Days and months · Lesson 1 · 听懂日期、星期或喜好分别在问什么 |
+| [87](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/94.jpg) | Unit 7 Days and months · Lesson 1 · 听出日期更正后仍有效的安排 / Unit 7 Days and months · Lesson 1 · 根据缺失字段追问并据证据回应 |
+| [88](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/95.jpg) | Unit 7 Days and months · Lesson 2 · 区分地点的冬季描述和一次观察 |
+| [89](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/96.jpg) | Unit 7 Days and months · Lesson 2 · 用两类资料说明天气与可参加的活动 / Unit 7 Days and months · Lesson 2 · 在寒冷天气转述中保留零下符号和单位 |
+| [90](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/97.jpg) | Unit 7 Days and months · Lesson 3 · 按人名和日期字段核对生日 |
+| [91](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/98.jpg) | Unit 7 Days and months · Lesson 3 · 区分物品数量、序数位置和日期写法 / Unit 7 Days and months · Lesson 3 · 从书写和用途核对不规则序数词 |
+| [92](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/99.jpg) | Unit 7 Days and months · Lesson 4 · 按城市和时段比较同一节日的天气 |
+| [93](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/100.jpg) | Unit 7 Days and months · Lesson 4 · 写回信说清本地天气、兴趣与计划 |
+| [94](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/101.jpg) | Unit 7 Days and months · Lesson 5 · 用当地特征支持季节图的选择 |
+| [95](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/102.jpg) | Unit 7 Days and months · Lesson 5 · 分别记录季节天气、活动和特别日期 |
+| [96](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/103.jpg) | Unit 7 Days and months · 文化 · 区分节日名称、历法和当年活动时间 |
+| [97](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/104.jpg) | Unit 7 Days and months · 文化 · 用实例比较节日活动并标注讲述范围 |
+| [98](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/105.jpg) | Unit 7 Days and months · 自评 · 听出季节描述和同一地点的变化 / Unit 7 Days and months · 自评 · 复核星期、日期、天气和活动的对应 |
+| [99](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/106.jpg) | Unit 8 Knowing the world · 导入 · 按任务挑地点、景观与天气资料 |
+| [100](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/107.jpg) | Unit 8 Knowing the world · Lesson 1 · 听出谁来自哪里和带来哪种食物 |
+| [101](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/108.jpg) | Unit 8 Knowing the world · Lesson 1 · 听人物补充说明并区分城市与国家 / Unit 8 Knowing the world · Lesson 1 · 把人物站位与来源字段配齐 / Unit 8 Knowing the world · Lesson 1 · 根据 /h/ 与 /w/ 核对相近词 |
+| [102](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/109.jpg) | Unit 8 Knowing the world · Lesson 2 · 分开核对国家所在区域、首都与比较口径 |
+| [103](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/110.jpg) | Unit 8 Knowing the world · Lesson 2 · 根据国家介绍所缺字段提出具体问题 / Unit 8 Knowing the world · Lesson 2 · 用位置、来源和经过方向解释短语 |
+| [104](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/111.jpg) | Unit 8 Knowing the world · Lesson 3 · 根据英语地貌线索选地点说明 |
+| [105](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/112.jpg) | Unit 8 Knowing the world · Lesson 3 · 辨认 it 回指对象或报告所在情境 / Unit 8 Knowing the world · Lesson 3 · 在天气、时间和距离提问中选对应答语 |
+| [106](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/113.jpg) | Unit 8 Knowing the world · Lesson 4 · 保留视频对话中的同一时点和不同地点 |
+| [107](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/114.jpg) | Unit 8 Knowing the world · Lesson 4 · 写城市天气简报时保留气温正负号 / Unit 8 Knowing the world · Lesson 4 · 区分天气简报的观测时间与预报时段 |
+| [108](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/115.jpg) | Unit 8 Knowing the world · Lesson 5 · 用资料表核对泰国基本概况和节日 |
+| [109](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/116.jpg) | Unit 8 Knowing the world · Lesson 5 · 以来源、日期和范围完成国家小档案 |
+| [110](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/117.jpg) | Unit 8 Knowing the world · 文化 · 分开理解相连的全球海洋和地图命名 / Unit 8 Knowing the world · 文化 · 读懂海陆比例时核对统计整体 |
+| [111](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/118.jpg) | Unit 8 Knowing the world · 文化 · 按世界图例区分洲、海域和地标字段 |
+| [112](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/119.jpg) | Unit 8 Knowing the world · 自评 · 听地理路线里的方向和先后 / Unit 8 Knowing the world · 自评 · 核对国家卡的字段、地点和有效时段 |
