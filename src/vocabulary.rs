@@ -34,7 +34,7 @@ pub(crate) const LUJIAO_GRADE_8_UPPER_ASSET: &str =
     "68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241";
 pub(crate) const LUJIAO_GRADE_9_ASSET: &str =
     "830ebaf5-86d4-417d-b4f0-c17e757d733d.t/zh-CN/1786586781531";
-pub(crate) const JIJIAO_GRADE_8_UPPER_EDITION: &str = "冀教版初中英语（2024年审定）";
+pub(crate) const JIJIAO_JUNIOR_EDITION: &str = "冀教版初中英语（2024年审定）";
 pub(crate) const JIJIAO_GRADE_8_UPPER_ASSET: &str =
     "448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239";
 const PEP_GRADE_9_LOWER: &str = "九年级下册";
@@ -1784,7 +1784,7 @@ const SHANGHAI_GRADE_8_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
 
 const JIJIAO_GRADE_8_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     label: "冀教版八上",
-    edition: JIJIAO_GRADE_8_UPPER_EDITION,
+    edition: JIJIAO_JUNIOR_EDITION,
     grade: 8,
     volume: "八年级上册",
     asset: JIJIAO_GRADE_8_UPPER_ASSET,
@@ -2453,7 +2453,7 @@ fn audit_jijiao_upper_grade_8_verbs(
 ) -> Result<AppendixLevel> {
     let book = VerbAppendixBook {
         label: "冀教版八上",
-        edition: JIJIAO_GRADE_8_UPPER_EDITION,
+        edition: JIJIAO_JUNIOR_EDITION,
         grade: 8,
         band: "初中",
         volume: "八年级上册",

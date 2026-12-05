@@ -2672,3 +2672,22 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao8-appendix-sound-stress-meaning-transfer.wav` | The same rehearsal will still be in Room Two. We will practise on **THURSDAY** now. |
 | `english-jijiao8-appendix-sound-rhythm-extra-words-basic.wav` | We pack bags. （停顿） We will pack the bags. |
 | `english-jijiao8-appendix-sound-rhythm-extra-words-transfer.wav` | We sort boxes. （停顿） At four, we will be sorting the boxes. |
+
+## 冀教版八年级英语下册诊断录音
+
+印刷第 2–3、16–17、30–31 页各有一组基础与迁移听辨。英文台词为独立编写，英式配音通过 eSpeak NG 生成。
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-jijiao8-lower-weather-duty-listen-basic.wav` | Here is the weather for the school garden. At eight this morning it was minus two degrees Celsius. At noon it will reach ten degrees. |
+| `english-jijiao8-lower-weather-duty-listen-transfer.wav` | Our station recorded nine degrees Celsius at noon yesterday. Today's noon reading was six degrees Celsius. We will record the afternoon reading later. |
+| `english-jijiao8-lower-green-space-listen-basic.wav` | Meet at the side gate before the tree survey. Pick up a card there, then walk to the young trees with your group. |
+| `english-jijiao8-lower-green-space-listen-transfer.wav` | If the rain gets heavier, pick up your sheets in Room Twelve instead of at the school gate. The rain has just got heavier, so use the indoor meeting place. |
+| `english-jijiao8-lower-art-room-account-listen-basic.wav` | A box fell in the art room at two fifteen. We moved the paper on the table, and the office has received our note. |
+| `english-jijiao8-lower-art-room-account-listen-transfer.wav` | Maya has already told the office. Leo is on his way to write the time on the class record. |
+| `english-jijiao8-lower-classroom-safety-listen-basic.wav` | A box fell near the art room door. We told the office at two fifteen. The teacher will ask who saw it happen. |
+| `english-jijiao8-lower-classroom-safety-listen-transfer.wav` | The notice in the hall has been replaced. A new copy is ready for students to read, but this announcement does not say exactly where it is. |
+| `english-jijiao8-lower-sport-favourite-listen-basic.wav` | I often go swimming with my brother. I tried table tennis once, but badminton is my favourite sport. |
+| `english-jijiao8-lower-sport-favourite-listen-transfer.wav` | I have tried skating and swimming, said Lee. Han replied, I have tried basketball and swimming, but I haven't tried skating. |
+| `english-jijiao8-lower-sport-reasons-listen-basic.wav` | We planned to play outside. The outside court is wet, so our group will practise indoors. We still have the equipment and the scores. |
+| `english-jijiao8-lower-sport-reasons-listen-transfer.wav` | Before we start the relay, find out whether the coach has checked the route. We have already agreed on the team colours. |

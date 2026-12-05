@@ -1,6 +1,6 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
-    Audit, COMPULSORY_EDITION, JIJIAO_GRADE_8_UPPER_ASSET, JIJIAO_GRADE_8_UPPER_EDITION,
+    Audit, COMPULSORY_EDITION, JIJIAO_GRADE_8_UPPER_ASSET, JIJIAO_JUNIOR_EDITION,
     LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET,
     PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION,
     PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY,
@@ -1177,6 +1177,9 @@ pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT: &str =
 pub const ENGLISH_JUNIOR_JIJIAO_GRADE8_UPPER: &str =
     include_str!("../content/textbooks/english-junior-jijiao-grade8-upper.json");
 
+pub const ENGLISH_JUNIOR_JIJIAO_GRADE8_LOWER: &str =
+    include_str!("../content/textbooks/english-junior-jijiao-grade8-lower.json");
+
 const PEP_GRADE6_LOWER_2013_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1417c7bc-52d9-4c4d-92fd-796a92a6d275&catalogType=tchMaterial&subCatalog=dzjc";
 
 pub const ENGLISH_JUNIOR_YILIN_GRADE9_LOWER_2013: &str =
@@ -1295,9 +1298,29 @@ struct EnglishTextbookVolume {
     wordlist_name_pages: &'static [u16],
 }
 
+const JIJIAO_GRADE8_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "冀教版八下",
+    edition: JIJIAO_JUNIOR_EDITION,
+    title: "八年级下册",
+    band: "初中",
+    grade: 8,
+    source: "en-comp-2025",
+    asset: "bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998",
+    image_offset: 7,
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bfb70cd2-c00a-4bad-a7c9-79683b7f7404&catalogType=tchMaterial&subCatalog=dzjc",
+    units: &[
+        ("Unit 1 Spring is coming!", (1, 14, 14)),
+        ("Unit 2 Safety", (15, 28, 14)),
+        ("Unit 3 Amazing sports", (29, 42, 14)),
+    ],
+    indexed_units_only: false,
+    wordlist_pages: &[],
+    wordlist_name_pages: &[],
+};
+
 const JIJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
     label: "冀教版八上",
-    edition: JIJIAO_GRADE_8_UPPER_EDITION,
+    edition: JIJIAO_JUNIOR_EDITION,
     title: "八年级上册",
     band: "初中",
     grade: 8,
@@ -2136,6 +2159,11 @@ pub fn english_pep_grade6_lower_2013(graph: &Catalog) -> Result<usize> {
 pub fn english_jijiao_grade8_upper(graph: &Catalog) -> Result<usize> {
     let book = serde_json::from_str(ENGLISH_JUNIOR_JIJIAO_GRADE8_UPPER)?;
     check_english_textbook(graph, &book, &JIJIAO_GRADE8_UPPER)
+}
+
+pub fn english_jijiao_grade8_lower(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_JUNIOR_JIJIAO_GRADE8_LOWER)?;
+    check_english_textbook(graph, &book, &JIJIAO_GRADE8_LOWER)
 }
 
 fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<usize> {

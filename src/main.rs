@@ -62,6 +62,7 @@ async fn main() -> Result<()> {
             let english_pep_grade6_lower_project =
                 standards::english_pep_grade6_lower_project(&graph)?;
             let english_jijiao_grade8_upper = standards::english_jijiao_grade8_upper(&graph)?;
+            let english_jijiao_grade8_lower = standards::english_jijiao_grade8_lower(&graph)?;
             let english_yilin_grade9_lower_2013 =
                 standards::english_yilin_grade9_lower_2013(&graph)?;
             let english_yilin_grade9_upper =
@@ -283,6 +284,9 @@ async fn main() -> Result<()> {
             );
             println!(
                 "冀教版八上：全册 {english_jijiao_grade8_upper} 个入口通过原页、课标与双型题证核验"
+            );
+            println!(
+                "冀教版八下：第 1–3 单元 {english_jijiao_grade8_lower} 个入口通过原页、课标与双型题证核验"
             );
             let words = &vocabulary.jijiao_upper_grade_8_words;
             println!(
