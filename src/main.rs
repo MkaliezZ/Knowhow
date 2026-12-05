@@ -65,6 +65,7 @@ async fn main() -> Result<()> {
             let english_jijiao_grade3_lower = standards::english_jijiao_grade3_lower(&graph)?;
             let english_jijiao_grade4_upper = standards::english_jijiao_grade4_upper(&graph)?;
             let english_jijiao_grade4_lower = standards::english_jijiao_grade4_lower(&graph)?;
+            let english_jijiao_grade5_upper = standards::english_jijiao_grade5_upper(&graph)?;
             let english_jijiao_grade7_upper = standards::english_jijiao_grade7_upper(&graph)?;
             let english_jijiao_grade7_lower = standards::english_jijiao_grade7_lower(&graph)?;
             let english_jijiao_grade8_upper = standards::english_jijiao_grade8_upper(&graph)?;
@@ -319,6 +320,14 @@ async fn main() -> Result<()> {
             let words = &vocabulary.jijiao_lower_grade_4_words;
             println!(
                 "冀教版小学四下词汇 {}/{} 项有双型题证，A–Z 共 {} 个原页入口",
+                words.words.with_pair, words.words.expected, words.alphabetical_references,
+            );
+            println!(
+                "冀教版小学五上：全册 {english_jijiao_grade5_upper} 个入口通过原页、现行课标与双型题证核验"
+            );
+            let words = &vocabulary.jijiao_upper_grade_5_words;
+            println!(
+                "冀教版小学五上词汇 {}/{} 项有双型题证，A–Z 共 {} 个原页入口",
                 words.words.with_pair, words.words.expected, words.alphabetical_references,
             );
             println!(

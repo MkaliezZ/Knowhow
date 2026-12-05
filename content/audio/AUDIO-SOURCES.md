@@ -3525,3 +3525,60 @@ Knowhow 独立编写台词，用 Piper 1.8 和本页所列 LJSpeech medium 声�
 | `english-jijiao4-lower-phonics-ir-transfer.wav` | Skirt. First. Frost. Fast. |
 | `english-jijiao4-lower-safety-review-listen-basic.wav` | I walk to the park. I go to school by bus. |
 | `english-jijiao4-lower-safety-review-listen-transfer.wav` | I go to the library by bus. My friend walks to the bank. |
+
+## 冀教版小学英语五年级上册原创听辨
+
+这 50 段英语短录音使用 Piper 的 `en_US-ljspeech-medium` 模型合成，采用单声道、22,050 Hz、16 位 PCM WAV。英文试题情境与台词独立编写。录音及台词按 CC BY-SA 4.0 发布。
+
+| 文件 | 原创台词 |
+| --- | --- |
+| `english-jijiao5-upper-clubs-choose-listen-basic.wav` | I am Bo. I like drawing. I want to join the art club. |
+| `english-jijiao5-upper-clubs-choose-listen-transfer.wav` | I'm Lee. I want to join the chess club because I want to learn the game. |
+| `english-jijiao5-upper-clubs-interest-listen-basic.wav` | I'm Yun. I'm in the craft club. We cut paper and make shapes. |
+| `english-jijiao5-upper-clubs-interest-listen-transfer.wav` | I'm Ari. I can sing a song. I want to learn to play the piano. |
+| `english-jijiao5-upper-clubs-phonics-oo-basic.wav` | Good. Look. Food. Room. |
+| `english-jijiao5-upper-clubs-phonics-oo-transfer.wav` | School. Shoot. Book. Foot. |
+| `english-jijiao5-upper-clubs-review-listen-days-basic.wav` | The chess club meets on Wednesday. The art club meets on Monday. |
+| `english-jijiao5-upper-clubs-review-listen-days-transfer.wav` | There is a change. Come to the art club after school on Thursday. |
+| `english-jijiao5-upper-clubs-review-poster-fields-basic.wav` | Come to Room Four for the art club at three thirty in the afternoon. |
+| `english-jijiao5-upper-clubs-review-poster-fields-transfer.wav` | On Friday we meet Ms Yang in the school library at four. |
+| `english-jijiao5-upper-sports-game-choice-listen-basic.wav` | I'm Yun. I want to try the sack race. I can jump steadily. |
+| `english-jijiao5-upper-sports-game-choice-listen-transfer.wav` | Mina wants to join the relay because she practises running with a team. |
+| `english-jijiao5-upper-sports-wait-tie-listen-basic.wav` | Wait before you race. Tie your loose shoelace first. |
+| `english-jijiao5-upper-sports-wait-tie-listen-transfer.wav` | The space is not clear yet. Please stay behind the line. |
+| `english-jijiao5-upper-sports-phonics-ur-basic.wav` | Turn. Hurt. Hot. Hat. |
+| `english-jijiao5-upper-sports-phonics-ur-transfer.wav` | Curl. Burn. Barn. Bone. |
+| `english-jijiao5-upper-sports-review-listen-basic.wav` | Wait until you hear the teacher's signal. Then start the game. |
+| `english-jijiao5-upper-sports-review-listen-transfer.wav` | If the teacher says stop, leave the track in order. |
+| `english-jijiao5-upper-habits-frequency-listen-basic.wav` | Jin read every evening last week. May read on Monday only. |
+| `english-jijiao5-upper-habits-frequency-listen-transfer.wav` | This week Tao exercised twice, on Tuesday and Thursday. |
+| `english-jijiao5-upper-habits-frequency-chant-basic.wav` | I plant a bean, I pull a weed. Twice a week I give plants what they need. |
+| `english-jijiao5-upper-habits-frequency-chant-transfer.wav` | On Saturday I walk by the bay. On Sunday I walk the other way. |
+| `english-jijiao5-upper-habits-phonics-ch-basic.wav` | Change. Child. Shop. Skin. |
+| `english-jijiao5-upper-habits-phonics-ch-transfer.wav` | Catch. Watch. Wash. Whistle. |
+| `english-jijiao5-upper-habits-review-listen-frequency-basic.wav` | Last week May never rode a bike. Rui rode a bike every day. |
+| `english-jijiao5-upper-habits-review-listen-frequency-transfer.wav` | Bo sometimes reads in the evening. He always reads on Saturday. |
+| `english-jijiao5-upper-habits-review-listen-counts-basic.wav` | Lee visited the library once last week, on Wednesday. |
+| `english-jijiao5-upper-habits-review-listen-counts-transfer.wav` | Ari watered the garden twice this week. He did it on Monday and Friday. |
+| `english-jijiao5-upper-countries-map-listen-basic.wav` | This is Canada. It is in North America. |
+| `english-jijiao5-upper-countries-map-listen-transfer.wav` | The United Kingdom is in Europe. China is in Asia. |
+| `english-jijiao5-upper-countries-capitals-listen-basic.wav` | This card is for Canada. The capital city is Ottawa. |
+| `english-jijiao5-upper-countries-capitals-listen-transfer.wav` | London is the capital of the United Kingdom. Our next card is about Ottawa. |
+| `english-jijiao5-upper-countries-phonics-ou-basic.wav` | Cloud. Round. Road. Red. |
+| `english-jijiao5-upper-countries-phonics-ou-transfer.wav` | Mountain. Count. Coat. Cut. |
+| `english-jijiao5-upper-countries-review-listen-city-basic.wav` | China is in Asia. Beijing is the capital city of China. |
+| `english-jijiao5-upper-countries-review-listen-city-transfer.wav` | The capital of the United States is Washington, D.C. |
+| `english-jijiao5-upper-hometowns-climate-listen-basic.wav` | Guangzhou is in the south of China. The card describes its winter as warm. |
+| `english-jijiao5-upper-hometowns-climate-listen-transfer.wav` | In this northern city, winters are usually cold. It is sunny this afternoon. |
+| `english-jijiao5-upper-hometowns-guess-where-was-basic.wav` | Where were you yesterday, Jo? I was at the museum. |
+| `english-jijiao5-upper-hometowns-guess-where-was-transfer.wav` | The photo is from Sunday. We were by the lake that day. |
+| `english-jijiao5-upper-hometowns-phonics-sh-basic.wav` | Show. Shop. Stop. Top. |
+| `english-jijiao5-upper-hometowns-phonics-sh-transfer.wav` | Shore. Ship. Sip. Tip. |
+| `english-jijiao5-upper-hometowns-review-weather-listen-basic.wav` | This is a classroom sample, Changchun is sunny today. |
+| `english-jijiao5-upper-hometowns-review-weather-listen-transfer.wav` | Our sample city usually has cold winters. It rained at ten this morning. |
+| `english-jijiao5-upper-trip-listen-place-transport-basic.wav` | I'm Lee. I went to Nanjing by train. I visited a park. |
+| `english-jijiao5-upper-trip-listen-place-transport-transfer.wav` | I went to Wuhan by plane. I visited a museum there. |
+| `english-jijiao5-upper-trip-phonics-e-ee-basic.wav` | We. See. Sit. Set. |
+| `english-jijiao5-upper-trip-phonics-e-ee-transfer.wav` | Keep. Green. Grin. Get. |
+| `english-jijiao5-upper-trip-review-heard-sequence-basic.wav` | At West Lake I walked around the lake with my family. |
+| `english-jijiao5-upper-trip-review-heard-sequence-transfer.wav` | I arrived the night before. This morning I saw the sunrise. Then I had breakfast. |
