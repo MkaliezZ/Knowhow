@@ -3464,3 +3464,64 @@ Knowhow 独立编写台词，用 Piper 1.8 和本页所列 LJSpeech medium 声�
 | `english-jijiao4-upper-phonics-all-transfer.wav` | Small. Tall. Wall. Smell. |
 | `english-jijiao4-upper-profile-review-listen-basic.wav` | I'm Kai. I'm one point four five metres tall. |
 | `english-jijiao4-upper-profile-review-listen-transfer.wav` | My name is May. I am nine years old. I am one point three metres tall. |
+
+## 冀教版小学英语四年级下册原创听辨
+
+下列 54 段采用 Piper 的 `en_US-ljspeech-medium` 模型合成，格式为单声道、22,050 Hz、16 位 PCM WAV。英文题境和录音台词独立编写。录音与台词按 CC BY-SA 4.0 发布。
+
+| 文件 | 原创台词 |
+| --- | --- |
+| `english-jijiao4-lower-nature-weather-listen-basic.wav` | Here come the clouds. Then it starts to rain. |
+| `english-jijiao4-lower-nature-weather-listen-transfer.wav` | There was rain in the morning. In the afternoon we saw snow. |
+| `english-jijiao4-lower-nature-chant-notice-basic.wav` | Tap on the glass, little rain. Ride on the roof like a train. |
+| `english-jijiao4-lower-nature-chant-notice-transfer.wav` | White little flakes of snow. Down to the ground they go. |
+| `english-jijiao4-lower-rainbow-story-feelings-basic.wav` | I was sad when it rained. I am happy to see the rainbow now. |
+| `english-jijiao4-lower-rainbow-story-feelings-transfer.wav` | Oh, the sun is out! I wish I could play outside now. I'll wait until we can go out. |
+| `english-jijiao4-lower-phonics-ow-basic.wav` | Show. Grow. Cow. How. |
+| `english-jijiao4-lower-phonics-ow-transfer.wav` | Snow. Low. Blow. Now. |
+| `english-jijiao4-lower-nature-review-listen-basic.wav` | First I see thick clouds. Later I see a rainbow. |
+| `english-jijiao4-lower-nature-review-listen-transfer.wav` | Clouds arrive and the first drops fall. At last the wind stops. |
+| `english-jijiao4-lower-nature-review-wind-evidence-basic.wav` | I see the flag moving. I hear the wind in the trees. |
+| `english-jijiao4-lower-nature-review-wind-evidence-transfer.wav` | I hear the leaves shake against the window. |
+| `english-jijiao4-lower-weather-cities-listen-basic.wav` | Guilin is warm and rainy today. Lanzhou is cool and dry. |
+| `english-jijiao4-lower-weather-cities-listen-transfer.wav` | Harbin is cold and windy this afternoon. Guilin is warm. |
+| `english-jijiao4-lower-weather-clothes-listen-basic.wav` | Rain is falling. Take a raincoat for the walk. |
+| `english-jijiao4-lower-weather-clothes-listen-transfer.wav` | It is windy and cold this morning. Kai puts on a warm jacket. |
+| `english-jijiao4-lower-phonics-ai-basic.wav` | Day. Rain. Ran. Red. |
+| `english-jijiao4-lower-phonics-ai-transfer.wav` | Paint. Wait. Wet. Wit. |
+| `english-jijiao4-lower-weather-review-listen-basic.wav` | It is raining. Take an umbrella for the walk. Our town is warm today. |
+| `english-jijiao4-lower-weather-review-listen-transfer.wav` | It is cold and windy at the bus stop. Take your gloves. |
+| `english-jijiao4-lower-season-features-listen-basic.wav` | In autumn the leaves fall. In summer they are green. |
+| `english-jijiao4-lower-season-features-listen-transfer.wav` | In spring we see new leaves on the tree. |
+| `english-jijiao4-lower-season-months-listen-basic.wav` | In this northern school calendar, spring is March, April and May. |
+| `english-jijiao4-lower-season-months-listen-transfer.wav` | In the southern town's calendar, December, January and February are summer months. |
+| `english-jijiao4-lower-phonics-final-er-basic.wav` | Summer. Winter. Win. Wet. |
+| `english-jijiao4-lower-phonics-final-er-transfer.wav` | Water. Farmer. Farm. Far. |
+| `english-jijiao4-lower-season-review-listen-basic.wav` | Our autumn walk is in October. The spring show is in April. |
+| `english-jijiao4-lower-season-review-listen-transfer.wav` | This example is from southern Australia. July is a winter month here. |
+| `english-jijiao4-lower-festivals-calendar-listen-basic.wav` | On our calendar, National Day is on October first. |
+| `english-jijiao4-lower-festivals-calendar-listen-transfer.wav` | Teachers' Day is on September tenth. The class party is on September twelfth. |
+| `english-jijiao4-lower-festivals-custom-listen-basic.wav` | Our library has a card for the Dragon Boat Festival. |
+| `english-jijiao4-lower-festivals-custom-listen-transfer.wav` | On our Dragon Boat Festival card, we will watch a dragon boat race by the river. |
+| `english-jijiao4-lower-phonics-th-basic.wav` | They. This. Think. Three. |
+| `english-jijiao4-lower-phonics-th-transfer.wav` | Thin. Thank. Then. That. |
+| `english-jijiao4-lower-festivals-review-listen-basic.wav` | The Mid-Autumn Festival comes in September or October in this calendar. |
+| `english-jijiao4-lower-festivals-review-listen-transfer.wav` | Our school's Teachers' Day event is on September tenth. |
+| `english-jijiao4-lower-community-landmark-listen-basic.wav` | The cinema is next to the hospital. The park is behind the school. |
+| `english-jijiao4-lower-community-landmark-listen-transfer.wav` | Our library is between a bakery and a park. |
+| `english-jijiao4-lower-community-meet-direction-listen-basic.wav` | Meet me at the bookshop by the park. The cinema is farther away. |
+| `english-jijiao4-lower-community-meet-direction-listen-transfer.wav` | Go straight to the clock. Turn right there. The club is on your left. |
+| `english-jijiao4-lower-phonics-or-basic.wav` | Sport. Short. Start. Shirt. |
+| `english-jijiao4-lower-phonics-or-transfer.wav` | Corner. For. More. Car. |
+| `english-jijiao4-lower-community-review-listen-basic.wav` | Go straight. Turn right at the second crossing. The post office is there. |
+| `english-jijiao4-lower-community-review-listen-transfer.wav` | Turn left at the clock tower. Then the museum is on your left. |
+| `english-jijiao4-lower-safety-travel-listen-basic.wav` | Ari gets to school by bus. Bo walks to school. |
+| `english-jijiao4-lower-safety-travel-listen-transfer.wav` | Min goes to school on foot. Lee gets there by car. |
+| `english-jijiao4-lower-safety-light-listen-basic.wav` | The light is red for people walking. We are at the crossing. We must wait. |
+| `english-jijiao4-lower-safety-light-listen-transfer.wav` | The green walking light is on. Wait at the curb because a car is still moving across. |
+| `english-jijiao4-lower-safety-crossing-chant-basic.wav` | Stop at the edge. Look all around. Cross when it is safe, with feet on the ground. |
+| `english-jijiao4-lower-safety-crossing-chant-transfer.wav` | The walking light is green. Check for moving traffic. Walk across when it is safe. |
+| `english-jijiao4-lower-phonics-ir-basic.wav` | Girl. Shirt. Short. Start. |
+| `english-jijiao4-lower-phonics-ir-transfer.wav` | Skirt. First. Frost. Fast. |
+| `english-jijiao4-lower-safety-review-listen-basic.wav` | I walk to the park. I go to school by bus. |
+| `english-jijiao4-lower-safety-review-listen-transfer.wav` | I go to the library by bus. My friend walks to the bank. |
