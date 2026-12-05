@@ -1,10 +1,10 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
-    PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION,
-    PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY,
-    SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY, YILIN_GRADE_9_LOWER_2013_ASSET,
-    YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION,
-    matches_textbook_image,
+    LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET, PEP_GRADE_6_LOWER_2013_ASSET,
+    PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET,
+    SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
+    SENIOR_SELECTIVE_VOCABULARY, YILIN_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_EDITION,
+    YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION, matches_textbook_image,
 };
 use anyhow::{Context, Result, bail, ensure};
 use serde::Deserialize;
@@ -1185,9 +1185,14 @@ pub const ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_WORKBOOK: &str =
 pub const ENGLISH_JUNIOR_PEP_GRADE9_UPPER_APPENDICES: &str =
     include_str!("../content/textbooks/english-junior-pep-grade9-upper-appendices.json");
 
+pub const ENGLISH_JUNIOR_LUJIAO_GRADE8_UPPER: &str =
+    include_str!("../content/textbooks/english-junior-lujiao-54-grade8-upper.json");
+
 const YILIN_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=01b3ebf7-5e9a-471e-a5fe-beb76deb5207&catalogType=tchMaterial&subCatalog=tchMaterial";
 
 const PEP_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&contentType=assets_document&subCatalog=dzjc";
+
+const LUJIAO_GRADE8_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=68bbb81e-75e7-4fb4-a266-07607fc9a6a6&catalogType=tchMaterial&subCatalog=tchMaterial";
 
 struct EnglishTextbookVolume {
     label: &'static str,
@@ -1348,6 +1353,33 @@ const ENGLISH_PEP_GRADE9_UPPER_APPENDICES: EnglishTextbookVolume = EnglishTextbo
     ],
 };
 
+const ENGLISH_LUJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "鲁教人教五四学制八上",
+    edition: LUJIAO_FIVE_FOUR_EDITION,
+    title: "八年级上册",
+    band: "初中",
+    grade: 8,
+    asset: LUJIAO_GRADE_8_UPPER_ASSET,
+    image_offset: 9,
+    reader: LUJIAO_GRADE8_UPPER_READER,
+    indexed_units_only: false,
+    wordlist_pages: &[],
+    units: &[
+        ("Unit 1 Time to Relax", (1, 12, 12)),
+        ("Unit 2 Stay Healthy", (13, 24, 13)),
+        ("Unit 3 Growing Up", (25, 36, 12)),
+        ("Unit 4 The Wonders of Nature", (37, 48, 13)),
+        ("Unit 5 Nature's Temper", (49, 60, 13)),
+        ("Unit 6 Crossing Cultures", (61, 72, 12)),
+        ("Unit 7 To Spend or to Save", (73, 84, 14)),
+        ("Reading Plus", (85, 96, 8)),
+        ("Listening Scripts", (97, 104, 14)),
+        ("附录语法", (105, 108, 11)),
+        ("附录小学复现词", (127, 127, 14)),
+        ("附录不规则动词", (128, 132, 101)),
+    ],
+};
+
 // Each entry gives the exercise, its offset from the first page and its length in pages.
 const YILIN_WORKBOOK_SECTIONS: [(&str, u16, u16); 7] = [
     ("A1", 0, 1),
@@ -1392,6 +1424,9 @@ struct EnglishTextbookLesson {
     #[serde(default)]
     requirements: BTreeSet<String>,
     workbook: Option<EnglishWorkbookTask>,
+    #[serde(default)]
+    listening: bool,
+    classroom_evidence: Option<String>,
 }
 
 #[derive(Deserialize)]
@@ -1440,6 +1475,14 @@ pub fn english_pep_grade9_upper_appendices(graph: &Catalog) -> Result<usize> {
         graph,
         &serde_json::from_str(ENGLISH_JUNIOR_PEP_GRADE9_UPPER_APPENDICES)?,
         &ENGLISH_PEP_GRADE9_UPPER_APPENDICES,
+    )
+}
+
+pub fn english_lujiao_grade8_upper(graph: &Catalog) -> Result<usize> {
+    check_english_textbook(
+        graph,
+        &serde_json::from_str(ENGLISH_JUNIOR_LUJIAO_GRADE8_UPPER)?,
+        &ENGLISH_LUJIAO_GRADE8_UPPER,
     )
 }
 
@@ -1560,6 +1603,10 @@ fn check_english_textbook(
         ensure!(
             !section.trim().is_empty()
                 && !lesson.outcome.trim().is_empty()
+                && lesson
+                    .classroom_evidence
+                    .as_deref()
+                    .is_none_or(|evidence| !evidence.trim().is_empty())
                 && unique.insert((unit, section))
                 && lesson
                     .printed_pages
@@ -1612,7 +1659,8 @@ fn check_english_textbook(
                 question.topic == topic.id
                     && !question.preview
                     && question.transfer == transfer
-                    && ((unit != "附录语音"
+                    && ((!lesson.listening
+                        && unit != "附录语音"
                         && lesson
                             .workbook
                             .as_ref()

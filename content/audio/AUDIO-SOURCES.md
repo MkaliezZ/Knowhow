@@ -2411,3 +2411,18 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-yilin9-upper-workbook-u7-b1-transfer.wav` | The fictional Harbour Studio was founded in 2014. Its first major cartoon character appeared in 2016. A film with spoken dialogue followed in 2019. It ran for twelve minutes and used recorded music in one scene. Two earlier films had live piano at screenings but no recorded speech. |
 | `english-yilin9-upper-workbook-u8-b1-basic.wav` | The fictional writer Lila Reed was born on the fifth of May in 1870. An aunt encouraged her to tell stories. At eighteen Lila wrote her first short story. Her first book appeared in her thirties under the words, By a Teacher. She died in 1943. Libraries began collecting her manuscripts many years later. |
 | `english-yilin9-upper-workbook-u8-b1-transfer.wav` | The fictional writer Nolan Grey was born on the eighth of June in 1862. He started writing plays at fifteen and published his first novel in his twenties. The novel appeared under the name A Traveller, not Nolan Grey. He died in 1938. His early plays became well known only after a later public reading. |
+
+## 鲁教人教五四学制八年级英语上册
+
+以下八段录音使用 Knowhow 原创脚本，由 Piper 1.9.0 与 LJSpeech medium 声线合成。格式为单声道、22,050 Hz、16 位 PCM WAV。两段 read 的录音指定了目标读音。 [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 录音脚本 |
+| --- | --- |
+| `english-lujiao54-g8-upper-save-alternatives-basic.wav` | Mei: My schoolbag will not close, and I am saving for the class trip. Sam: Is the zip the only problem? Mei: I think so. Sam: You could ask the repair shop about a new zip before buying another bag. |
+| `english-lujiao54-g8-upper-save-alternatives-transfer.wav` | Mia: My bike needs a new part. I found a used bicycle for forty yuan, but I have not asked about fixing mine yet. I want to find the lower-cost option. What should I check? |
+| `english-lujiao54-g8-upper-shop-save-dialogue-basic.wav` | Yi: The pens are half price this afternoon. Shall we look? Ann: We can look. I will keep my money for the workbook I need next week. Yi: All right. We won’t buy any today. |
+| `english-lujiao54-g8-upper-shop-save-dialogue-transfer.wav` | Mina: This ball is on sale for eight yuan. Mark: I have twenty, but I need fourteen for my ferry ticket tomorrow. If I buy it now, I will be short. I’ll wait. |
+| `english-lujiao54-g8-upper-shopping-interview-basic.wav` | Reporter: What do you usually do with your pocket money, Lin? Lin: I prefer to buy used novels. The stall opens on Saturdays. Reporter: Do you buy shoes or stamps there too? Lin: No, only books. |
+| `english-lujiao54-g8-upper-shopping-interview-transfer.wav` | Host: What did you buy this weekend? Nia: I got a notebook on Sunday. I saw a bookmark that I liked, but I decided to wait until next week. Host: So only the notebook this week. Nia: Right. |
+| `english-lujiao54-g8-upper-verb-read-basic.wav` | I read the first chapter every morning. |
+| `english-lujiao54-g8-upper-verb-read-transfer.wav` | Yesterday, after dinner, I read the whole chapter. |

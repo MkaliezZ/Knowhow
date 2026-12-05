@@ -271,6 +271,15 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             }),
         )
         .route(
+            "/api/practice/english-junior-lujiao-54-grade8-upper",
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "application/json; charset=utf-8")],
+                    crate::standards::ENGLISH_JUNIOR_LUJIAO_GRADE8_UPPER,
+                )
+            }),
+        )
+        .route(
             "/api/practice/chinese-junior-pep-five-four-grade6-upper",
             get(|| async {
                 (
