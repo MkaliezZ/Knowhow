@@ -392,6 +392,7 @@ pub struct Audit {
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
     pub pep_lower_grade_6_2013_verbs: AppendixLevel,
+    pub jijiao_upper_grade_7_words: IndexedLexicon,
     pub jijiao_upper_grade_7_verbs: AppendixLevel,
     pub jijiao_upper_grade_8_words: IndexedLexicon,
     pub jijiao_lower_grade_8_words: IndexedLexicon,
@@ -555,6 +556,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &PEP_LOWER_GRADE_6_2013_PAST_VERBS,
             include_str!("../content/textbooks/english-primary-pep-grade6-lower-2013-verbs.json"),
+        )?,
+        jijiao_upper_grade_7_words: audit_indexed_lexicon(
+            graph,
+            &terms,
+            &JIJIAO_GRADE_7_UPPER_WORDS,
         )?,
         jijiao_upper_grade_7_verbs: audit_verb_inventory(
             graph,
@@ -1817,6 +1823,27 @@ const SHANGHAI_GRADE_8_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     ),
 };
 
+const JIJIAO_GRADE_7_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "冀教版七上",
+    edition: JIJIAO_JUNIOR_EDITION,
+    grade: 7,
+    volume: "七年级上册",
+    asset: JIJIAO_GRADE_7_UPPER_ASSET,
+    page_offset: 7,
+    word_pages: 131..=136,
+    proper_pages: Some(144..=146),
+    alphabetical_pages: 137..=143,
+    alphabetical_only: &["fall"],
+    primary_only: &[],
+    word_count: 405,
+    printed_entries: &[
+        50, 53, 53, 56, 51, 32, 45, 47, 43, 46, 48, 54, 13, 37, 54, 18,
+    ],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-jijiao-grade7-upper-vocabulary.json"
+    ),
+};
+
 const JIJIAO_GRADE_8_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     label: "冀教版八上",
     edition: JIJIAO_JUNIOR_EDITION,
@@ -1906,7 +1933,12 @@ const FLTRP_UPPER_GRADE_9_VERBS: &str =
 
 impl IndexedAppendixBook {
     fn vocabulary_pages(&self) -> RangeInclusive<u16> {
-        *self.word_pages.start()..=*self.alphabetical_pages.end()
+        let alphabetical_end = *self.alphabetical_pages.end();
+        let last = self
+            .proper_pages
+            .as_ref()
+            .map_or(alphabetical_end, |pages| alphabetical_end.max(*pages.end()));
+        *self.word_pages.start()..=last
     }
 
     fn is_proper_page(&self, page: u16) -> bool {

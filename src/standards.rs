@@ -1231,6 +1231,7 @@ const SHANGHAI_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume 
         (104, 41),
     ],
     wordlist_name_pages: &[],
+    alphabetical_only: &[],
 };
 
 pub const ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_APPENDICES: &str =
@@ -1301,6 +1302,7 @@ struct EnglishTextbookVolume {
     indexed_units_only: bool,
     wordlist_pages: &'static [(u16, usize)],
     wordlist_name_pages: &'static [u16],
+    alphabetical_only: &'static [&'static str],
 }
 
 const JIJIAO_GRADE7_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -1324,11 +1326,32 @@ const JIJIAO_GRADE7_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
         ("Unit 8 Knowing the world", (99, 112, 21)),
         ("总复习", (113, 128, 32)),
         ("附录语音", (129, 130, 69)),
+        ("附录词汇", (131, 136, 295)),
+        ("附录 A–Z", (137, 143, 296)),
+        ("附录专名", (144, 146, 109)),
         ("附录不规则动词", (151, 153, 106)),
     ],
     indexed_units_only: false,
-    wordlist_pages: &[],
-    wordlist_name_pages: &[],
+    wordlist_pages: &[
+        (131, 50),
+        (132, 53),
+        (133, 53),
+        (134, 56),
+        (135, 51),
+        (136, 32),
+        (137, 45),
+        (138, 47),
+        (139, 43),
+        (140, 46),
+        (141, 48),
+        (142, 54),
+        (143, 13),
+        (144, 37),
+        (145, 54),
+        (146, 18),
+    ],
+    wordlist_name_pages: &[144, 145, 146],
+    alphabetical_only: &["fall"],
 };
 
 const JIJIAO_GRADE8_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -1393,6 +1416,7 @@ const JIJIAO_GRADE8_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
         (165, 22),
     ],
     wordlist_name_pages: &[164, 165],
+    alphabetical_only: &[],
 };
 
 const JIJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -1459,6 +1483,7 @@ const JIJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
         (165, 47),
     ],
     wordlist_name_pages: &[164, 165],
+    alphabetical_only: &[],
 };
 
 const ENGLISH_PEP_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -1474,6 +1499,7 @@ const ENGLISH_PEP_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolu
     indexed_units_only: false,
     wordlist_pages: &[],
     wordlist_name_pages: &[],
+    alphabetical_only: &[],
     units: &[
         ("Unit 1 How tall are you?", (2, 11, 11)),
         ("Unit 2 Last weekend", (12, 21, 10)),
@@ -1504,6 +1530,7 @@ const ENGLISH_YILIN_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVo
     indexed_units_only: false,
     wordlist_pages: &[],
     wordlist_name_pages: &[],
+    alphabetical_only: &[],
     units: &[
         ("Unit 1 Asia", (6, 19, 14)),
         ("Unit 2 Great people", (20, 33, 13)),
@@ -1532,6 +1559,7 @@ const ENGLISH_YILIN_GRADE9_UPPER_APPENDICES: EnglishTextbookVolume = EnglishText
     reader: YILIN_GRADE9_UPPER_READER,
     indexed_units_only: true,
     wordlist_name_pages: &[],
+    alphabetical_only: &[],
     wordlist_pages: &[
         (174, 66),
         (175, 72),
@@ -1583,6 +1611,7 @@ const ENGLISH_PEP_GRADE9_UPPER_APPENDICES: EnglishTextbookVolume = EnglishTextbo
     reader: PEP_GRADE9_UPPER_READER,
     indexed_units_only: true,
     wordlist_name_pages: &[],
+    alphabetical_only: &[],
     wordlist_pages: &[
         (107, 50),
         (108, 51),
@@ -1626,6 +1655,7 @@ const ENGLISH_LUJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume
     reader: LUJIAO_GRADE8_UPPER_READER,
     indexed_units_only: false,
     wordlist_name_pages: &[110, 111, 112, 114, 116, 117],
+    alphabetical_only: &[],
     wordlist_pages: &[
         (109, 48),
         (110, 58),
@@ -1677,6 +1707,7 @@ const ENGLISH_LUJIAO_GRADE9: EnglishTextbookVolume = EnglishTextbookVolume {
     reader: LUJIAO_GRADE9_READER,
     indexed_units_only: false,
     wordlist_name_pages: &[188, 189, 190, 191, 192, 193, 194, 195, 196, 197],
+    alphabetical_only: &[],
     wordlist_pages: &[
         (187, 46),
         (188, 50),
@@ -1734,6 +1765,7 @@ const FLTRP_SENIOR_REQUIRED1: EnglishTextbookVolume = EnglishTextbookVolume {
     reader: FLTRP_SENIOR_REQUIRED1_READER,
     indexed_units_only: false,
     wordlist_name_pages: &[140],
+    alphabetical_only: &[],
     wordlist_pages: &[
         (126, 60),
         (127, 64),
@@ -1780,6 +1812,7 @@ const FLTRP_SENIOR_REQUIRED2: EnglishTextbookVolume = EnglishTextbookVolume {
     reader: FLTRP_SENIOR_REQUIRED2_READER,
     indexed_units_only: false,
     wordlist_name_pages: &[145, 146],
+    alphabetical_only: &[],
     wordlist_pages: &[
         (132, 61),
         (133, 64),
@@ -1825,6 +1858,7 @@ const FLTRP_SENIOR_REQUIRED3: EnglishTextbookVolume = EnglishTextbookVolume {
     reader: FLTRP_SENIOR_REQUIRED3_READER,
     indexed_units_only: false,
     wordlist_name_pages: &[145, 146],
+    alphabetical_only: &[],
     wordlist_pages: &[
         (134, 59),
         (135, 61),
@@ -1870,6 +1904,7 @@ const FLTRP_SENIOR_SELECTIVE1: EnglishTextbookVolume = EnglishTextbookVolume {
     reader: FLTRP_SENIOR_SELECTIVE1_READER,
     indexed_units_only: false,
     wordlist_name_pages: &[137, 138],
+    alphabetical_only: &[],
     wordlist_pages: &[
         (127, 55),
         (128, 59),
@@ -1911,6 +1946,7 @@ const FLTRP_SENIOR_SELECTIVE2: EnglishTextbookVolume = EnglishTextbookVolume {
     reader: FLTRP_SENIOR_SELECTIVE2_READER,
     indexed_units_only: false,
     wordlist_name_pages: &[138],
+    alphabetical_only: &[],
     wordlist_pages: &[
         (126, 61),
         (127, 62),
@@ -1953,6 +1989,7 @@ const FLTRP_SENIOR_SELECTIVE3: EnglishTextbookVolume = EnglishTextbookVolume {
     reader: FLTRP_SENIOR_SELECTIVE3_READER,
     indexed_units_only: false,
     wordlist_name_pages: &[144, 145],
+    alphabetical_only: &[],
     wordlist_pages: &[
         (129, 48),
         (130, 48),
@@ -1999,6 +2036,7 @@ const FLTRP_SENIOR_SELECTIVE4: EnglishTextbookVolume = EnglishTextbookVolume {
     reader: FLTRP_SENIOR_SELECTIVE4_READER,
     indexed_units_only: false,
     wordlist_name_pages: &[145],
+    alphabetical_only: &[],
     wordlist_pages: &[
         (134, 42),
         (135, 55),
@@ -2773,6 +2811,12 @@ fn check_english_textbook(
                         .is_some_and(|unit| units.contains_key(unit)))
         })
         .count();
+    for term in volume.alphabetical_only {
+        ensure!(
+            alphabetical.remove(term).is_some() && !words.contains_key(term),
+            "{label} A–Z 独有词项 {term} 的定位不符"
+        );
+    }
     ensure!(
         words == alphabetical
             && names_in_unit_wordlist

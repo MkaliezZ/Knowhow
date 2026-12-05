@@ -18,7 +18,13 @@
 
 第 151–153 页的 106 个不规则动词按原页逐词登记，复用 212 道诊断题。hang 和 lie 按本册对应义项选用 hung 与 lay、lain 的题组。情态动词保留原表没有过去分词的记录。 [七上动词词形索引](english-junior-jijiao-grade7-upper-verbs.json)
 
-目前全册已核对 133 个印刷页，355 个入口关联 76 个知识点、38 项现行课标要求、710 道唯一诊断题和 225 段听辨。待逐页登记的 36 页是第 131–150 页的词表、专名和常用表达，以及第 154–169 页的小学复现词和语法。
+词表和专名对照第 131–146 页。295 个共有词项可从单元词表和 A–Z 选练同一题组。fall 仅见于 A–Z，题组覆盖第 104 页所对应的瀑布义和表内的下落义。109 个不同专名逐项登记，其中 Australia 在同一专名页出现两次，共用一组题。
+
+本批 700 个入口覆盖 405 个词项和专名，关联 797 道去重诊断题，其中 248 道为原创，549 道为复用。对现有题只复用适合本册义项的组合。对 present 的礼物义、rest 的休息义、clear 的天气义，以及姓氏 Green 和颜色 green 的区别单独配题。
+
+目前已核对 149 个印刷页，1,055 个入口关联 139 个知识点、40 项现行课标要求、1,503 道唯一诊断题和 225 段听辨。待逐页登记的 20 页为第 147–150 页常用表达、第 154–160 页小学复现词和第 161–169 页语法。
+
+专名核对时保留南非三个首都的职能区分，以及 Big Ben 首先指大钟的用法。 [南非政府的首都说明](https://www.gov.za/about-sa/south-africas-provinces) · [英国议会的名称说明](https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/towers-of-parliament/) · [本册逐词页码](english-junior-jijiao-grade7-upper-vocabulary.json)
 
 泰国概况和宋干节题分别核对了泰国外交部的国家资料与联合国教科文组织的文化遗产条目。海陆题依据 NOAA 关于相连的全球海洋、地区命名和地表覆盖率的说明，保留地图的命名约定与百分比的统计整体。 [泰国概况](https://tica-thaigov.mfa.go.th/en/content/40485-about-thailand) · [宋干节](https://ich.unesco.org/en/RL/songkran-in-thailand-traditional-thai-new-year-festival-01719) · [海洋命名与地表覆盖率](https://oceanservice.noaa.gov/facts/howmanyoceans.html)
 
@@ -154,6 +160,22 @@
 | [128](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/135.jpg) | Unit 8 · 分辨 it 指事物、日期或天气 / Unit 8 · 在英语方位图中从已知方向按顺时针核对 |
 | [129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/136.jpg) | 音标 · /iː/ / 音标 · /ɪ/ / 音标 · /e/ / 音标 · /æ/ / 音标 · /ə/ / 音标 · /ɜː/ / 音标 · /ʌ/ / 音标 · /ɑː/ / 音标 · /ɒ/ / 音标 · /ɔː/ / 音标 · /ʊ/ / 音标 · /uː/ / 音标 · /aɪ/ / 音标 · /eɪ/ / 音标 · /ɔɪ/ / 音标 · /aʊ/ / 音标 · /əʊ/ / 音标 · /ɪə/ / 音标 · /eə/ / 音标 · /ʊə/ / 音标 · /p/ / 音标 · /b/ / 音标 · /t/ / 音标 · /d/ / 音标 · /k/ / 音标 · /ɡ/ / 音标 · /f/ / 音标 · /v/ / 音标 · /s/ / 音标 · /z/ / 音标 · /ʃ/ / 音标 · /ʒ/ / 音标 · /θ/ / 音标 · /ð/ / 音标 · /r/ / 音标 · /h/ / 音标 · /l/ / 音标 · /m/ / 音标 · /n/ / 音标 · /ŋ/ / 音标 · /w/ / 音标 · /j/ / 音标 · /tʃ/ / 音标 · /dʒ/ / 音标 · /tr/ / 音标 · /dr/ / 音标 · /ts/ / 音标 · /dz/ |
 | [130](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/137.jpg) | 读音规律 · a / 读音规律 · e / 读音规律 · i / 读音规律 · o / 读音规律 · u / 读音规律 · y / 读音规律 · ai / 读音规律 · ay / 读音规律 · ea / 读音规律 · ee / 读音规律 · ei / 读音规律 · oo / 读音规律 · ou / 读音规律 · ow / 读音规律 · ar / 读音规律 · er / 读音规律 · ir / 读音规律 · or / 读音规律 · ur / 读音规律 · air / 读音规律 · ing |
+| [131](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/138.jpg) | 单元词表，50 个入口。 |
+| [132](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/139.jpg) | 单元词表，53 个入口。 |
+| [133](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/140.jpg) | 单元词表，53 个入口。 |
+| [134](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/141.jpg) | 单元词表，56 个入口。 |
+| [135](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/142.jpg) | 单元词表，51 个入口。 |
+| [136](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/143.jpg) | 单元词表，32 个入口。 |
+| [137](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/144.jpg) | A–Z 词表，45 个入口。 |
+| [138](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/145.jpg) | A–Z 词表，47 个入口。 |
+| [139](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/146.jpg) | A–Z 词表，43 个入口。 |
+| [140](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/147.jpg) | A–Z 词表，46 个入口。 |
+| [141](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/148.jpg) | A–Z 词表，48 个入口。 |
+| [142](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/149.jpg) | A–Z 词表，54 个入口。 |
+| [143](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/150.jpg) | A–Z 词表，13 个入口。 |
+| [144](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/151.jpg) | 专有名称，37 个入口。 |
+| [145](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/152.jpg) | 专有名称，54 个入口。 |
+| [146](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/153.jpg) | 专有名称，18 个入口。 |
 | [151](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/158.jpg) | 附录不规则动词，34 个原形逐项配题。 |
 | [152](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/159.jpg) | 附录不规则动词，36 个原形逐项配题。 |
 | [153](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/160.jpg) | 附录不规则动词，36 个原形逐项配题。 |
