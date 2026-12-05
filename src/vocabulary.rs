@@ -389,6 +389,7 @@ pub struct Audit {
     pub pep_upper_grade_6_verbs: AppendixLevel,
     pub pep_lower_grade_6_2013_verbs: AppendixLevel,
     pub jijiao_upper_grade_8_words: IndexedLexicon,
+    pub jijiao_lower_grade_8_words: IndexedLexicon,
     pub jijiao_upper_grade_8_verbs: AppendixLevel,
     pub jijiao_lower_grade_8_verbs: AppendixLevel,
     pub yilin_lower_grade_9_2013_verbs: AppendixLevel,
@@ -553,6 +554,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &JIJIAO_GRADE_8_UPPER_WORDS,
+        )?,
+        jijiao_lower_grade_8_words: audit_indexed_lexicon(
+            graph,
+            &terms,
+            &JIJIAO_GRADE_8_LOWER_WORDS,
         )?,
         jijiao_upper_grade_8_verbs: audit_jijiao_upper_grade_8_verbs(graph, &terms)?,
         jijiao_lower_grade_8_verbs: audit_verb_inventory(
@@ -1809,6 +1815,27 @@ const JIJIAO_GRADE_8_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     ],
     vocabulary_json: include_str!(
         "../content/textbooks/english-junior-jijiao-grade8-upper-vocabulary.json"
+    ),
+};
+
+const JIJIAO_GRADE_8_LOWER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "冀教版八下",
+    edition: JIJIAO_JUNIOR_EDITION,
+    grade: 8,
+    volume: "八年级下册",
+    asset: JIJIAO_GRADE_8_LOWER_ASSET,
+    page_offset: 7,
+    word_pages: 145..=153,
+    proper_pages: None,
+    alphabetical_pages: 154..=163,
+    alphabetical_only: &[],
+    primary_only: &[],
+    word_count: 415,
+    printed_entries: &[
+        49, 48, 46, 55, 49, 46, 53, 49, 20, 43, 49, 48, 45, 42, 41, 40, 53, 42, 12,
+    ],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-jijiao-grade8-lower-vocabulary.json"
     ),
 };
 

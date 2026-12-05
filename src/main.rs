@@ -286,7 +286,7 @@ async fn main() -> Result<()> {
                 "冀教版八上：全册 {english_jijiao_grade8_upper} 个入口通过原页、课标与双型题证核验"
             );
             println!(
-                "冀教版八下：正文、综合复习及已登记附录 {english_jijiao_grade8_lower} 个入口通过原页、课标与双型题证核验"
+                "冀教版八下：全册 {english_jijiao_grade8_lower} 个入口通过原页、课标与双型题证核验"
             );
             let words = &vocabulary.jijiao_upper_grade_8_words;
             println!(
@@ -297,6 +297,11 @@ async fn main() -> Result<()> {
             println!(
                 "冀教版八上：第 171–172 页不规则动词 {}/{} 项通过词形与双型题证核验",
                 verbs.with_pair, verbs.expected,
+            );
+            let words = &vocabulary.jijiao_lower_grade_8_words;
+            println!(
+                "冀教版八下：分单元词表 {}/{} 个词项，A–Z 原页 {} 项共享题证",
+                words.words.with_pair, words.words.expected, words.alphabetical_references,
             );
             let verbs = &vocabulary.jijiao_lower_grade_8_verbs;
             println!(
