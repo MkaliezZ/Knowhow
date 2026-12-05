@@ -67,6 +67,7 @@ async fn main() -> Result<()> {
             let english_pep_grade9_upper = standards::english_pep_grade9_upper_appendices(&graph)?;
             let english_lujiao_grade8_upper = standards::english_lujiao_grade8_upper(&graph)?;
             let english_lujiao_grade9 = standards::english_lujiao_grade9(&graph)?;
+            let english_fltrp_senior_required1 = standards::english_fltrp_senior_required1(&graph)?;
             graph.check_pep_primary_appendices()?;
             println!("目录、来源、题目答案和先修关系校验通过");
             println!("课标对照中的 {requirements} 项要求均有可用诊断题");
@@ -289,6 +290,9 @@ async fn main() -> Result<()> {
             println!(
                 "鲁教人教五四学制英语九年级全一册：{english_lujiao_grade9} 个教材入口，第 207–210 页不规则动词 {}/{} 项有基础与迁移题",
                 verbs.with_pair, verbs.expected,
+            );
+            println!(
+                "外研版高中英语必修第一册：{english_fltrp_senior_required1} 个教材入口通过原页、现行课标与双型题证核验"
             );
             let words = &vocabulary.pep_lower_grade_9_words;
             let verbs = &vocabulary.pep_lower_grade_9_verbs;

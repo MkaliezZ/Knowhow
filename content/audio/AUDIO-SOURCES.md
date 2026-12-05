@@ -2437,3 +2437,20 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 - `english-lujiao54-g9-tower-listen-transfer.wav` — At three, we planned to meet in the upper hall of the tower. That hall is closed today. Meet at the north gate of the riverside museum. The south gate is for staff only.
 - `english-lujiao54-g9-symbol-listen-basic.wav` — The ballet programme goes in the performing arts section. Put the picture of the kite with outdoor activities, please. Let's use the chopsticks to introduce food culture.
 - `english-lujiao54-g9-symbol-listen-transfer.wav` — The owner says this kite has a bamboo frame and a paper cover. She has not found the maker's name. The owner could not say what other groups used to make festival kites.
+
+## 外研版高中英语必修第一册诊断录音
+
+以下 12 段为独立撰写的校园计划、语言澄清、家庭道歉、同伴建议、动物保护辩论和气候生活比较的诊断台词。采用 Piper 1.9.0 和 LJSpeech (medium) 合成英语语音，单声道、22,050 Hz、16 位 PCM。 [Piper](https://github.com/OHF-Voice/piper1-gpl) · [语音模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+- `english-fltrp-senior-b1-school-plan-basic.wav` — Could we meet on Tuesday at four thirty? The music room is booked that afternoon, so let's move it to Wednesday. I can get there at four ten. Great. Wednesday at four ten works for both of us.
+- `english-fltrp-senior-b1-school-plan-transfer.wav` — We have both agreed to meet at ten on Saturday, and Lina will bring the layout notes. The library is open. I still need to ask an administrator whether we are allowed to use the school printer. I will check that this afternoon.
+- `english-fltrp-senior-b1-english-clarify-basic.wav` — Before the play, Sam said, break a leg. Lee asked, do you want me to get hurt? Sam replied, no, it's a way to wish a performer good luck.
+- `english-fltrp-senior-b1-english-clarify-transfer.wav` — The editor asked for a rough draft by Friday. I wasn't sure whether rough referred to the appearance. She explained that she only needs a first version of the article. We will revise it together before anything is published.
+- `english-fltrp-senior-b1-family-apology-basic.wav` — I'm sorry I left your notebook by the open window. The rain damaged it. I can replace it tomorrow. I'll bring a new notebook to your desk before class.
+- `english-fltrp-senior-b1-family-apology-transfer.wav` — I'm sorry I wrote down the time incorrectly and we missed the visit. I understand why it mattered to you. Before the next outing, can we read the shared calendar together? Yes, let us both confirm the time in the calendar.
+- `english-fltrp-senior-b1-friends-advice-basic.wav` — I'd like to practise speaking, but at lunch I help the younger pupils. What about asking the tutor for a short session after school? That might work. I'll ask whether there is an available room.
+- `english-fltrp-senior-b1-friends-advice-transfer.wav` — We have already cancelled the first meeting. If you would like, you could send a short message before arranging another one. I can help you draft it, but it is up to you whether to send it now.
+- `english-fltrp-senior-b1-animal-debate-basic.wav` — One centre reports that its veterinary team released five recovered birds last year. That is evidence about one rescue programme. We still need other records before claiming that all centres have the same results.
+- `english-fltrp-senior-b1-animal-debate-transfer.wav` — Some visitors pass through the nesting area during the busiest hour. We propose a quiet period, then count nest visits at comparable times in the same area. Record which zone we observed before drawing a conclusion.
+- `english-fltrp-senior-b1-climate-audio-basic.wav` — At our coastal station, the June total was sixty millimetres of rain. Ten days had rainfall. The sixty is a depth in millimetres, not a count of days, and the note only covers June.
+- `english-fltrp-senior-b1-climate-audio-transfer.wav` — Both places use local supplies when possible. In the northern settlement we visited, the outdoor growing season was shorter. At the coastal site the group observed, it lasted longer. We were comparing gardens, not recording the shopping habits of every resident.

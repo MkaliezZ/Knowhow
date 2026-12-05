@@ -1192,6 +1192,9 @@ pub const ENGLISH_JUNIOR_LUJIAO_GRADE8_UPPER: &str =
 pub const ENGLISH_JUNIOR_LUJIAO_GRADE9: &str =
     include_str!("../content/textbooks/english-junior-lujiao-54-grade9.json");
 
+pub const ENGLISH_SENIOR_FLTRP_REQUIRED1: &str =
+    include_str!("../content/textbooks/english-senior-fltrp-required1.json");
+
 const YILIN_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=01b3ebf7-5e9a-471e-a5fe-beb76deb5207&catalogType=tchMaterial&subCatalog=tchMaterial";
 
 const PEP_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&contentType=assets_document&subCatalog=dzjc";
@@ -1200,12 +1203,15 @@ const LUJIAO_GRADE8_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/
 
 const LUJIAO_GRADE9_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=830ebaf5-86d4-417d-b4f0-c17e757d733d&catalogType=tchMaterial&subCatalog=tchMaterial";
 
+const FLTRP_SENIOR_REQUIRED1_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d33e4538-ed9b-413f-813d-63929d3135d6&catalogType=tchMaterial&subCatalog=dzjc";
+
 struct EnglishTextbookVolume {
     label: &'static str,
     edition: &'static str,
     title: &'static str,
     band: &'static str,
     grade: u8,
+    source: &'static str,
     asset: &'static str,
     image_offset: u16,
     reader: &'static str,
@@ -1221,6 +1227,7 @@ const ENGLISH_PEP_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolu
     title: "六年级下册",
     band: "小学",
     grade: 6,
+    source: "en-comp-2025",
     asset: PEP_GRADE_6_LOWER_2013_ASSET,
     image_offset: 5,
     reader: PEP_GRADE6_LOWER_2013_READER,
@@ -1250,6 +1257,7 @@ const ENGLISH_YILIN_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVo
     title: "九年级下册",
     band: "初中",
     grade: 9,
+    source: "en-comp-2025",
     asset: YILIN_GRADE_9_LOWER_2013_ASSET,
     image_offset: 1,
     reader: YILIN_GRADE9_LOWER_2013_READER,
@@ -1278,6 +1286,7 @@ const ENGLISH_YILIN_GRADE9_UPPER_APPENDICES: EnglishTextbookVolume = EnglishText
     title: "九年级上册",
     band: "初中",
     grade: 9,
+    source: "en-comp-2025",
     asset: YILIN_GRADE_9_UPPER_ASSET,
     image_offset: 1,
     reader: YILIN_GRADE9_UPPER_READER,
@@ -1328,6 +1337,7 @@ const ENGLISH_PEP_GRADE9_UPPER_APPENDICES: EnglishTextbookVolume = EnglishTextbo
     title: "九年级上册",
     band: "初中",
     grade: 9,
+    source: "en-comp-2025",
     asset: PEP_GRADE_9_UPPER_ASSET,
     image_offset: 9,
     reader: PEP_GRADE9_UPPER_READER,
@@ -1370,6 +1380,7 @@ const ENGLISH_LUJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume
     title: "八年级上册",
     band: "初中",
     grade: 8,
+    source: "en-comp-2025",
     asset: LUJIAO_GRADE_8_UPPER_ASSET,
     image_offset: 9,
     reader: LUJIAO_GRADE8_UPPER_READER,
@@ -1420,6 +1431,7 @@ const ENGLISH_LUJIAO_GRADE9: EnglishTextbookVolume = EnglishTextbookVolume {
     title: "九年级全一册",
     band: "初中",
     grade: 9,
+    source: "en-comp-2025",
     asset: LUJIAO_GRADE_9_ASSET,
     image_offset: 11,
     reader: LUJIAO_GRADE9_READER,
@@ -1467,6 +1479,33 @@ const ENGLISH_LUJIAO_GRADE9: EnglishTextbookVolume = EnglishTextbookVolume {
         ("附录专名", (188, 197, 77)),
         ("附录 A–Z", (198, 206, 431)),
         ("附录不规则动词", (207, 210, 103)),
+    ],
+};
+
+const FLTRP_SENIOR_REQUIRED1: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "外研版高中英语必修第一册",
+    edition: "外研版高中英语（2019年审查通过）",
+    title: "必修第一册",
+    band: "高中",
+    grade: 10,
+    source: "en-senior-2025",
+    asset: "d33e4538-ed9b-413f-813d-63929d3135d6.t/zh-CN/1787283155831",
+    image_offset: 7,
+    reader: FLTRP_SENIOR_REQUIRED1_READER,
+    indexed_units_only: false,
+    wordlist_name_pages: &[],
+    wordlist_pages: &[],
+    units: &[
+        ("Unit 1 A new start", (1, 12, 18)),
+        ("Unit 2 Exploring English", (13, 24, 11)),
+        ("Unit 3 Family matters", (25, 36, 13)),
+        ("Unit 4 Friends forever", (37, 48, 11)),
+        ("Unit 5 Into the wild", (49, 60, 11)),
+        ("Unit 6 At one with nature", (61, 72, 11)),
+        ("Project", (73, 78, 6)),
+        ("Communication bank", (81, 86, 12)),
+        ("Learning aid", (87, 104, 7)),
+        ("初中语言知识复习", (126, 130, 5)),
     ],
 };
 
@@ -1584,6 +1623,14 @@ pub fn english_lujiao_grade9(graph: &Catalog) -> Result<usize> {
     )
 }
 
+pub fn english_fltrp_senior_required1(graph: &Catalog) -> Result<usize> {
+    check_english_textbook(
+        graph,
+        &serde_json::from_str(ENGLISH_SENIOR_FLTRP_REQUIRED1)?,
+        &FLTRP_SENIOR_REQUIRED1,
+    )
+}
+
 fn check_yilin_workbook_layout(book: &EnglishTextbook) -> Result<()> {
     let units = ENGLISH_YILIN_GRADE9_UPPER_WORKBOOK.units;
     let mut sections = BTreeMap::<(usize, &str), BTreeSet<&str>>::new();
@@ -1672,7 +1719,7 @@ fn check_english_textbook(
     ensure!(
         book.edition == volume.edition
             && book.volume == volume.title
-            && book.source == "en-comp-2025"
+            && book.source == volume.source
             && book.reader == volume.reader,
         "{label}的册次、课标或原书版本不符"
     );
