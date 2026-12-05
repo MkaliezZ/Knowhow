@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 9,547 个知识点和 72,878 道诊断题。15,923 条关系中有 3,507 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 9,548 个知识点和 73,332 道诊断题。15,928 条关系中有 3,510 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教语文 2025 年修订课标按六三学制逐条核对了一至九年级的 73 条编号学段要求及 4 段文化内容实施说明。每条配基础题、迁移题和课堂观察方法。识字积累、书法临摹、整本书阅读等表现由课堂和学习档案记录。[语文学段实作](content/practice/chinese-stages.md#一至九年级课标逐条对照)
 
@@ -96,7 +96,7 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 
 人教版 PEP 英语六年级上册有 444 个练习入口。第 81–88 页的 143 个词汇和专名可从单元词表或 A–Z 选练，关联 285 道去重诊断题。第 92 页的 47 个不规则动词有逐词诊断。第 89–91 页的 54 条常用表达归为 32 组，6 首歌曲各有原页理解和同主题听辨。旅行、节日、健康、零用钱、航天和节能活动配有原创听力。[六年级上册教材定位](content/textbooks/english-primary-pep-grade6-upper.md)
 
-人教版 PEP 英语六年级下册已核对 Unit 1 *Happy together* 的第 2–7 页。20 处原页练习与 1 处同主题海报准备共配 42 道原创诊断题及 12 段录音。第 8–13 页和其余单元正文仍待核对。[六年级下册公开书影对照](content/textbooks/english-primary-pep-grade6-lower.md)
+人教版 PEP 英语六年级下册 2013 年审定版已核对国家平台书影第 2–71 页，共 362 个入口、38 个去重知识点和 544 道去重诊断题。全册包含 90 个词项的单元词表与 A–Z、54 个不规则动词和 60 组听读拼写练习，题目对照 2025 年修订课标。2024 年审定版已核对 *Happy together* 第 2–7 页，提供 20 处原页练习与 1 处海报准备。 [2013 年审定版逐页对照](content/textbooks/english-primary-pep-grade6-lower-2013.md) · [2024 年审定版公开书影](content/textbooks/english-primary-pep-grade6-lower.md)
 
 人教版初中英语七年级上、下册分别有 113 和 107 处可独立测评的栏目，覆盖听说、语音、语法、读写、项目和附录。两册合计关联 343 道去重诊断题，七下不规则动词表的 100 个词有对应题证。[七年级上册逐页对照](content/textbooks/english-junior-pep-grade7-upper.md) · [七年级下册逐页对照](content/textbooks/english-junior-pep-grade7-lower.md)
 
@@ -171,6 +171,8 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 ```
 
 打开 `http://127.0.0.1:8799/` 使用学习界面。`GET /api/coverage` 给出当前覆盖统计，`GET /api/topics` 支持按学科、年级、教材和单元检索。诊断会话保存在启动命令指定的本地数据库中。答题接口的 `next.type` 标明选择题、数值题或短文本题（`choice`、`number`、`text`）。短文本继续用同一个接口提交 `answer` 字符串，按题中要求输入词、短语或短句。专门检测大写的题保留大小写判分。`GET /api/practice/english-preparatory` 提供一至二年级可选听做活动的录音、打印图卡和教师观察判据。[教师活动指南](content/practice/english-preparatory.md)
+
+`GET /api/practice/english-primary-pep-grade6-lower-2013` 返回人教 PEP 六年级下册在架版的原页、知识点、题号和现行课标定位。按该接口给出的版本、册次和 `lessons[].section`，以小学六年级启动选练。
 
 `GET /api/practice/chinese-senior-references` 返回高中语文教学提示、课内外读物建议和古诗文背诵原页索引。`learning_contents` 可作课标学习范围，已配逐篇诊断的普通条目带有 `exercise.section` 和知识点 ID。「古代文论选段」每个分项的练习登记在 `selections[].exercise`。[高中语文课堂使用说明](content/practice/chinese-senior-standards.md)
 

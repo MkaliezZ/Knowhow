@@ -58,6 +58,7 @@ async fn main() -> Result<()> {
                 chinese_selective_lower,
             ] = standards::chinese_senior_pep_textbooks(&graph)?;
             let vocabulary = vocabulary::audit(&graph)?;
+            let english_pep_grade6_lower_2013 = standards::english_pep_grade6_lower_2013(&graph)?;
             graph.check_pep_primary_appendices()?;
             println!("目录、来源、题目答案和先修关系校验通过");
             println!("课标对照中的 {requirements} 项要求均有可用诊断题");
@@ -246,6 +247,11 @@ async fn main() -> Result<()> {
             );
             println!(
                 "人教版 PEP 六上附录：第 92 页不规则动词 {}/{} 项有基础与迁移题",
+                verbs.with_pair, verbs.expected,
+            );
+            let verbs = &vocabulary.pep_lower_grade_6_2013_verbs;
+            println!(
+                "人教版 PEP 六下（2013 年审定）：{english_pep_grade6_lower_2013} 个教材入口，第 69 页不规则动词 {}/{} 项有基础与迁移题",
                 verbs.with_pair, verbs.expected,
             );
             let words = &vocabulary.pep_lower_grade_9_words;

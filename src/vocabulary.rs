@@ -17,6 +17,9 @@ pub(crate) const SENIOR_COUNTRY_NAMES: &str = "附录2 · 国家名称参考";
 const COMPULSORY_EDITION: &str = "义务教育英语课程标准（2025年修订）";
 const PEP_PRIMARY_EDITION: &str = "人教版 PEP（三年级起点·新教材）";
 const PEP_GRADE_6_UPPER_ASSET: &str = "9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155";
+pub(crate) const PEP_GRADE_6_LOWER_2013_EDITION: &str = "人教版 PEP（三年级起点·2013年审定教材）";
+pub(crate) const PEP_GRADE_6_LOWER_2013_ASSET: &str =
+    "1417c7bc-52d9-4c4d-92fd-796a92a6d275.t/zh-CN/1772437794166";
 const PEP_GRADE_9_EDITION: &str = "人教版初中英语（新教材）";
 const PEP_GRADE_9_LOWER: &str = "九年级下册";
 const PEP_GRADE_9_LOWER_READER: &str = "https://www.sohu.com/a/1090222739_122740674";
@@ -366,6 +369,7 @@ pub struct Audit {
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
+    pub pep_lower_grade_6_2013_verbs: AppendixLevel,
     pub pep_upper_grade_3_words: IndexedLexicon,
     pub pep_lower_grade_3_words: IndexedLexicon,
     pub pep_upper_grade_4_words: IndexedLexicon,
@@ -500,6 +504,12 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &PEP_UPPER_GRADE_6_PAST_VERBS,
             include_str!("../content/textbooks/english-primary-pep-grade6-upper-verbs.json"),
+        )?,
+        pep_lower_grade_6_2013_verbs: audit_past_inventory(
+            graph,
+            &terms,
+            &PEP_LOWER_GRADE_6_2013_PAST_VERBS,
+            include_str!("../content/textbooks/english-primary-pep-grade6-lower-2013-verbs.json"),
         )?,
         pep_upper_grade_3_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_3_WORDS)?,
         pep_lower_grade_3_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_3_WORDS)?,
@@ -1765,7 +1775,7 @@ impl IndexedAppendixBook {
     }
 }
 
-fn matches_textbook_image(asset: &str, image: u16, reference: &str) -> bool {
+pub(crate) fn matches_textbook_image(asset: &str, image: u16, reference: &str) -> bool {
     let asset_path =
         format!("-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{asset}/transcode/image/{image}.jpg");
     let url = reference.strip_suffix("?original=1").unwrap_or(reference);
@@ -2174,6 +2184,19 @@ const PEP_UPPER_GRADE_6_PAST_VERBS: VerbAppendixBook = VerbAppendixBook {
         offset: 5,
     },
     printed_entries: &[(92, 47)],
+};
+
+const PEP_LOWER_GRADE_6_2013_PAST_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "人教版 PEP 六下（2013 年审定）",
+    edition: PEP_GRADE_6_LOWER_2013_EDITION,
+    grade: 6,
+    band: "小学",
+    volume: "六年级下册",
+    pages: VerbPageSource::EducationPlatform {
+        asset: PEP_GRADE_6_LOWER_2013_ASSET,
+        offset: 5,
+    },
+    printed_entries: &[(69, 54)],
 };
 
 const PEP_LOWER_GRADE_9_VERBS: VerbAppendixBook = VerbAppendixBook {

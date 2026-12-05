@@ -40,6 +40,6 @@
 - 营地对话可观察学生是否询问对方会使用什么语言，没听清时能否用短句请对方再说一遍。
 - 榜样调查与海报可保留匿名调查表、具体行动例子及同伴反馈，检查是否把个人观点扩大为整班结论。
 
-第一单元第 8–13 页及第二至第四单元、总复习和附录的正文逐页对照仍待补齐。 [全册目录](english-primary-pep.md#六年级下册目录核验)
+2024 年审定版的第一单元第 8–13 页及后续正文、总复习与附录待核。2013 年审定的在架教材已全册对照，可以按单独的版本选练。 [2013 年审定教材逐页对照](english-primary-pep-grade6-lower-2013.md) [全册目录](english-primary-pep.md#六年级下册目录核验)
 
 2026 年 12 月 4 日复查国家平台当期教材索引的四部分，对应人教 PEP 六下的仍是旧版条目。当天发布的电子课本封面及另行核验的 80 页 PDF 都印有 2013 年审定。公开新版样本的正文止于第 7 页，印刷第 8–13 页仍缺可核对的新版原页。 [国家平台目录版本清单](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json) · [国家平台旧版条目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1417c7bc-52d9-4c4d-92fd-796a92a6d275&catalogType=tchMaterial&subCatalog=dzjc) · [2013 年审定封面](https://img.bim99.cn/img/10333/2026-12-04/10333_17963241498779.webp)

@@ -2214,3 +2214,160 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-pep3-lower-appendix-pron-stress-transfer.wav` | Teacher. Away. Elephant. Computer. |
 | `english-pep3-lower-appendix-pron-melody-basic.wav` | On the shelf. / On the shelf. 第一遍升、第二遍降。 |
 | `english-pep3-lower-appendix-pron-melody-transfer.wav` | In the box. / In the box. 第一遍降、第二遍升。 |
+
+## 人教版 PEP 六年级下册（2013 年审定）诊断录音
+
+150 段独立编写的练习用 Piper 1.9.0 和 Cori medium 英式音色离线合成，输出单声道、22,050 Hz、16 位 PCM WAV。音色使用 Cori Samuel 的 LibriVox 朗读，来自 Bakhturina、Lavrukhin、Ginsburg 与 Zhang 的 NVIDIA Hi-Fi TTS 数据集。词尾 -y 的目标音 /i/ 和词尾 er 的目标音 /ə/ 在相应范例中显式指定。课程中歌曲的素材仅用于选练主题定位，配音为另编的口语或听辨练习。 [教材对照](../textbooks/english-primary-pep-grade6-lower-2013.md) · [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/cori/medium/MODEL_CARD) · [数据集与署名](https://www.openslr.org/109/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+| 录音文件 | 原创录音脚本 |
+| --- | --- |
+| `english-pep6-lower-2013-facility-listen-basic.wav` | There was a small field before. Now we have a new gym. The dining hall is still old. |
+| `english-pep6-lower-2013-facility-listen-transfer.wav` | There was grass here before. We now play badminton in a hall built on this site. |
+| `english-pep6-lower-2013-farewell-chant-basic.wav` | Our last club day is Friday. I hope to see you there. Thank you for helping me this term. |
+| `english-pep6-lower-2013-farewell-chant-transfer.wav` | We meet on Thursday. Could you bring the paper stars? Thank you, and good luck at your new school. |
+| `english-pep6-lower-2013-listen-height-basic.wav` | Lina is one metre fifty. Eva is one metre forty-six. Lina is taller. |
+| `english-pep6-lower-2013-listen-height-transfer.wav` | Jo wears size thirty-six. Mel wears size thirty-four. Jo's bag weighs three kilograms and Mel's bag weighs four. |
+| `english-pep6-lower-2013-museum-listen-basic.wav` | The first model is a small bird. The second is a tall animal. The second model is taller than the first. |
+| `english-pep6-lower-2013-museum-listen-transfer.wav` | The first animal eats fruit. It is taller than the second. The second animal eats leaves. |
+| `english-pep6-lower-2013-past-listening-basic.wav` | On Saturday, we played a board game. On Sunday, we read a comic. |
+| `english-pep6-lower-2013-past-listening-transfer.wav` | On Saturday morning I walked to the lake. On Sunday it rained, so I drew at home. |
+| `english-pep6-lower-2013-person-change-basic.wav` | In this old class photo I was very quiet. Now I give the welcome talk every week. |
+| `english-pep6-lower-2013-person-change-transfer.wav` | I couldn't skate when I was little. Now I practise every Saturday with my aunt. |
+| `english-pep6-lower-2013-phone-accident-basic.wav` | I'm at home now. I fell on the way to the station, but my knee feels better. |
+| `english-pep6-lower-2013-phone-accident-transfer.wav` | Hi. Jin is at home today. Jin hurt a foot yesterday, but says it is better now. |
+| `english-pep6-lower-2013-race-listen-basic.wav` | Before the race, Rae drank some water. Then she ran to the corner. |
+| `english-pep6-lower-2013-race-listen-transfer.wav` | They walked to the school gate. Then they ran around the field. They did not play football. |
+| `english-pep6-lower-2013-school-visit-audio-basic.wav` | My old school had a playground and a gate, but there was no computer room. |
+| `english-pep6-lower-2013-school-visit-audio-transfer.wav` | In two thousand and ten, there was no science room. Now there is one next to the library. |
+| `english-pep6-lower-2013-song-holiday-basic.wav` | Where did you go on your break? I went to a lake. What did you do? I drew a picture. |
+| `english-pep6-lower-2013-song-holiday-transfer.wav` | Where did you go? I went to the pier. What did you see? I saw fishing boats, but I did not see any buses. |
+| `english-pep6-lower-2013-sound-a-e-basic.wav` | cake. make. muck. |
+| `english-pep6-lower-2013-sound-a-e-transfer.wav` | cake. got. gate. |
+| `english-pep6-lower-2013-sound-ai-basic.wav` | rain. mail. mill. |
+| `english-pep6-lower-2013-sound-ai-transfer.wav` | rain. pin. pain. |
+| `english-pep6-lower-2013-sound-al-basic.wav` | ball. wall. well. |
+| `english-pep6-lower-2013-sound-al-transfer.wav` | ball. tell. tall. |
+| `english-pep6-lower-2013-sound-ar-basic.wav` | car. card. cord. |
+| `english-pep6-lower-2013-sound-ar-transfer.wav` | car. pork. park. |
+| `english-pep6-lower-2013-sound-ay-basic.wav` | day. way. why. |
+| `english-pep6-lower-2013-sound-ay-transfer.wav` | day. sigh. say. |
+| `english-pep6-lower-2013-sound-b-basic.wav` | boat. belt. pear. |
+| `english-pep6-lower-2013-sound-b-transfer.wav` | boat. kite. bike. |
+| `english-pep6-lower-2013-sound-br-basic.wav` | bread. brush. blush. |
+| `english-pep6-lower-2013-sound-br-transfer.wav` | bread. prick. brick. |
+| `english-pep6-lower-2013-sound-c-basic.wav` | coat. cup. city. |
+| `english-pep6-lower-2013-sound-c-transfer.wav` | coat. cent. corn. |
+| `english-pep6-lower-2013-sound-ch-basic.wav` | chair. chip. ship. |
+| `english-pep6-lower-2013-sound-ch-transfer.wav` | chair. hat. chat. |
+| `english-pep6-lower-2013-sound-cl-basic.wav` | clock. clap. cap. |
+| `english-pep6-lower-2013-sound-cl-transfer.wav` | clock. lay. clay. |
+| `english-pep6-lower-2013-sound-d-basic.wav` | day. doll. tall. |
+| `english-pep6-lower-2013-sound-d-transfer.wav` | day. keep. deep. |
+| `english-pep6-lower-2013-sound-ea-basic.wav` | tea. seat. set. |
+| `english-pep6-lower-2013-sound-ea-transfer.wav` | tea. loaf. leaf. |
+| `english-pep6-lower-2013-sound-ee-basic.wav` | see. feet. fit. |
+| `english-pep6-lower-2013-sound-ee-transfer.wav` | see. met. meet. |
+| `english-pep6-lower-2013-sound-end-e-basic.wav` | me. he. met. |
+| `english-pep6-lower-2013-sound-end-e-transfer.wav` | me. shell. she. |
+| `english-pep6-lower-2013-sound-end-y-basic.wav` | happy. puppy. pup. |
+| `english-pep6-lower-2013-sound-end-y-transfer.wav` | happy. sill. silly. |
+| `english-pep6-lower-2013-sound-er-basic.wav` | teacher. sister. sisters. |
+| `english-pep6-lower-2013-sound-er-transfer.wav` | teacher. farm. farmer. |
+| `english-pep6-lower-2013-sound-f-basic.wav` | food. fan. van. |
+| `english-pep6-lower-2013-sound-f-transfer.wav` | food. beet. feet. |
+| `english-pep6-lower-2013-sound-g-basic.wav` | game. goat. gentle. |
+| `english-pep6-lower-2013-sound-g-transfer.wav` | game. jet. gate. |
+| `english-pep6-lower-2013-sound-gr-basic.wav` | green. grape. cape. |
+| `english-pep6-lower-2013-sound-gr-transfer.wav` | green. glow. grow. |
+| `english-pep6-lower-2013-sound-h-basic.wav` | home. heel. eel. |
+| `english-pep6-lower-2013-sound-h-transfer.wav` | home. ill. hill. |
+| `english-pep6-lower-2013-sound-i-e-basic.wav` | bike. kite. kit. |
+| `english-pep6-lower-2013-sound-i-e-transfer.wav` | bike. red. ride. |
+| `english-pep6-lower-2013-sound-ir-basic.wav` | bird. shirt. short. |
+| `english-pep6-lower-2013-sound-ir-transfer.wav` | bird. dart. dirt. |
+| `english-pep6-lower-2013-sound-j-basic.wav` | jam. join. coin. |
+| `english-pep6-lower-2013-sound-j-transfer.wav` | jam. goose. juice. |
+| `english-pep6-lower-2013-sound-k-basic.wav` | kite. key. tea. |
+| `english-pep6-lower-2013-sound-k-transfer.wav` | kite. knit. kit. |
+| `english-pep6-lower-2013-sound-l-basic.wav` | leaf. lane. rain. |
+| `english-pep6-lower-2013-sound-l-transfer.wav` | leaf. night. light. |
+| `english-pep6-lower-2013-sound-m-basic.wav` | map. moon. noon. |
+| `english-pep6-lower-2013-sound-m-transfer.wav` | map. nail. mail. |
+| `english-pep6-lower-2013-sound-n-basic.wav` | nose. net. met. |
+| `english-pep6-lower-2013-sound-n-transfer.wav` | nose. light. night. |
+| `english-pep6-lower-2013-sound-ng-basic.wav` | sing. ring. rinse. |
+| `english-pep6-lower-2013-sound-ng-transfer.wav` | sing. lawn. long. |
+| `english-pep6-lower-2013-sound-nk-basic.wav` | pink. think. thin. |
+| `english-pep6-lower-2013-sound-nk-transfer.wav` | pink. bang. bank. |
+| `english-pep6-lower-2013-sound-o-e-basic.wav` | home. note. not. |
+| `english-pep6-lower-2013-sound-o-e-transfer.wav` | home. rise. rose. |
+| `english-pep6-lower-2013-sound-oo-food-basic.wav` | food. room. roam. |
+| `english-pep6-lower-2013-sound-oo-food-transfer.wav` | food. pull. pool. |
+| `english-pep6-lower-2013-sound-oo-foot-basic.wav` | book. look. lock. |
+| `english-pep6-lower-2013-sound-oo-foot-transfer.wav` | book. food. foot. |
+| `english-pep6-lower-2013-sound-or-aw-basic.wav` | fork. horse. house. |
+| `english-pep6-lower-2013-sound-or-aw-transfer.wav` | fork. farm. form. |
+| `english-pep6-lower-2013-sound-or-er-basic.wav` | word. work. walk. |
+| `english-pep6-lower-2013-sound-or-er-transfer.wav` | word. walled. world. |
+| `english-pep6-lower-2013-sound-ou-basic.wav` | cloud. loud. load. |
+| `english-pep6-lower-2013-sound-ou-transfer.wav` | cloud. moth. mouth. |
+| `english-pep6-lower-2013-sound-ow-goat-basic.wav` | slow. grow. grew. |
+| `english-pep6-lower-2013-sound-ow-goat-transfer.wav` | slow. shower. show. |
+| `english-pep6-lower-2013-sound-ow-mouth-basic.wav` | cow. down. dawn. |
+| `english-pep6-lower-2013-sound-ow-mouth-transfer.wav` | cow. born. brown. |
+| `english-pep6-lower-2013-sound-p-basic.wav` | pear. pan. ban. |
+| `english-pep6-lower-2013-sound-p-transfer.wav` | pear. bin. pin. |
+| `english-pep6-lower-2013-sound-pl-basic.wav` | plant. plate. late. |
+| `english-pep6-lower-2013-sound-pl-transfer.wav` | plant. peas. please. |
+| `english-pep6-lower-2013-sound-qu-basic.wav` | quick. queen. keen. |
+| `english-pep6-lower-2013-sound-qu-transfer.wav` | quick. kilt. quilt. |
+| `english-pep6-lower-2013-sound-r-basic.wav` | room. red. led. |
+| `english-pep6-lower-2013-sound-r-transfer.wav` | room. wide. ride. |
+| `english-pep6-lower-2013-sound-s-basic.wav` | sun. sip. zip. |
+| `english-pep6-lower-2013-sound-s-transfer.wav` | sun. zoo. soup. |
+| `english-pep6-lower-2013-sound-sh-basic.wav` | shop. ship. chip. |
+| `english-pep6-lower-2013-sound-sh-transfer.wav` | shop. sell. shell. |
+| `english-pep6-lower-2013-sound-short-a-basic.wav` | bag. map. mop. |
+| `english-pep6-lower-2013-sound-short-a-transfer.wav` | bag. cup. cap. |
+| `english-pep6-lower-2013-sound-short-e-basic.wav` | bed. pen. pin. |
+| `english-pep6-lower-2013-sound-short-e-transfer.wav` | bed. not. net. |
+| `english-pep6-lower-2013-sound-short-i-basic.wav` | sit. lid. led. |
+| `english-pep6-lower-2013-sound-short-i-transfer.wav` | sit. feet. fit. |
+| `english-pep6-lower-2013-sound-short-o-basic.wav` | pot. hot. hat. |
+| `english-pep6-lower-2013-sound-short-o-transfer.wav` | pot. luck. lock. |
+| `english-pep6-lower-2013-sound-short-u-basic.wav` | bus. cup. cap. |
+| `english-pep6-lower-2013-sound-short-u-transfer.wav` | bus. dock. duck. |
+| `english-pep6-lower-2013-sound-t-basic.wav` | tea. ten. den. |
+| `english-pep6-lower-2013-sound-t-transfer.wav` | tea. down. town. |
+| `english-pep6-lower-2013-sound-th-voiced-basic.wav` | this. that. sat. |
+| `english-pep6-lower-2013-sound-th-voiced-transfer.wav` | this. thick. those. |
+| `english-pep6-lower-2013-sound-th-voiceless-basic.wav` | thin. think. sink. |
+| `english-pep6-lower-2013-sound-th-voiceless-transfer.wav` | thin. this. thumb. |
+| `english-pep6-lower-2013-sound-u-e-basic.wav` | cute. cube. cub. |
+| `english-pep6-lower-2013-sound-u-e-transfer.wav` | cute. male. mule. |
+| `english-pep6-lower-2013-sound-ur-basic.wav` | turn. hurt. heart. |
+| `english-pep6-lower-2013-sound-ur-transfer.wav` | turn. call. curl. |
+| `english-pep6-lower-2013-sound-v-basic.wav` | van. vet. fat. |
+| `english-pep6-lower-2013-sound-v-transfer.wav` | van. fine. vine. |
+| `english-pep6-lower-2013-sound-w-basic.wav` | wet. wall. ball. |
+| `english-pep6-lower-2013-sound-w-transfer.wav` | wet. rake. wake. |
+| `english-pep6-lower-2013-sound-wh-h-basic.wav` | who. whole. while. |
+| `english-pep6-lower-2013-sound-wh-h-transfer.wav` | who. whale. whose. |
+| `english-pep6-lower-2013-sound-wh-w-basic.wav` | when. white. who. |
+| `english-pep6-lower-2013-sound-wh-w-transfer.wav` | when. whole. wheel. |
+| `english-pep6-lower-2013-sound-x-basic.wav` | box. fox. rock. |
+| `english-pep6-lower-2013-sound-x-transfer.wav` | box. sick. six. |
+| `english-pep6-lower-2013-sound-y-basic.wav` | yard. yet. net. |
+| `english-pep6-lower-2013-sound-y-transfer.wav` | yard. sung. young. |
+| `english-pep6-lower-2013-sound-z-basic.wav` | zoo. zero. seal. |
+| `english-pep6-lower-2013-sound-z-transfer.wav` | zoo. sip. zip. |
+| `english-pep6-lower-2013-travel-check-basic.wav` | At the farm, Rae fed ducks from the marked area with the feed the guide gave her. She did not ride a horse. |
+| `english-pep6-lower-2013-travel-check-transfer.wav` | Moss's group found the missing clue on Sunday. They finished the map together. That made the weekend great. |
+| `english-pep6-lower-2013-travel-talk-basic.wav` | We went to the park by bus. My brother took a taxi to work. |
+| `english-pep6-lower-2013-travel-talk-transfer.wav` | I went to the coast by train with Dad. I bought a card for my cousin and a map for myself. |
+| `english-pep6-lower-2013-weekend-call-basic.wav` | It's Saturday. We can visit my brother tomorrow. I'll call my aunt now to check the time. |
+| `english-pep6-lower-2013-weekend-call-transfer.wav` | It's Sunday. Is the match today? No, it's on Monday. I'll call Dan this afternoon to check the start time. |
+| `english-pep6-lower-2013-weekend-choices-basic.wav` | Let’s go walking first. But I need socks. All right. We can buy socks first and walk later. |
+| `english-pep6-lower-2013-weekend-choices-transfer.wav` | Shall we meet at the field? I need a water bottle from the shop. OK. Meet at the shop first. |
+| `english-pep6-lower-2013-weekend-health-basic.wav` | Lee wanted to see the film. But Lee had a cold and slept at home instead. |
+| `english-pep6-lower-2013-weekend-health-transfer.wav` | Kit had a sore throat last night. Kit stayed home and rested. The football match was just a plan. |

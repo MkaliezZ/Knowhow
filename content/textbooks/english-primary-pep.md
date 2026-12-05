@@ -48,6 +48,8 @@
 | Appendix 5 Short plays | 69 |
 | Appendix 6 Pronunciation | 76 |
 
+国家平台在架的 2013 年审定版已核对第 2–71 页，覆盖四个单元、总复习及八个附录。全册 362 个入口按独立的版本名选练。 [在架版逐页对照](english-primary-pep-grade6-lower-2013.md)
+
 ## 各册教材定位与代表性原页
 
 ### 三年级上册
