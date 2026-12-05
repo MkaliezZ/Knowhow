@@ -1,11 +1,11 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
-    Audit, COMPULSORY_EDITION, JIJIAO_GRADE_8_LOWER_ASSET, JIJIAO_GRADE_8_UPPER_ASSET,
-    JIJIAO_JUNIOR_EDITION, LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET,
-    LUJIAO_GRADE_9_ASSET, PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION,
-    PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION,
-    SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY,
-    SHANGHAI_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_ASSET,
+    Audit, COMPULSORY_EDITION, JIJIAO_GRADE_7_UPPER_ASSET, JIJIAO_GRADE_8_LOWER_ASSET,
+    JIJIAO_GRADE_8_UPPER_ASSET, JIJIAO_JUNIOR_EDITION, LUJIAO_FIVE_FOUR_EDITION,
+    LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET, PEP_GRADE_6_LOWER_2013_ASSET,
+    PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET,
+    SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
+    SENIOR_SELECTIVE_VOCABULARY, SHANGHAI_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_ASSET,
     YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION,
     matches_textbook_image,
 };
@@ -1310,7 +1310,7 @@ const JIJIAO_GRADE7_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
     band: "初中",
     grade: 7,
     source: "en-comp-2025",
-    asset: "9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986",
+    asset: JIJIAO_GRADE_7_UPPER_ASSET,
     image_offset: 7,
     reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9a302b3a-92a7-2713-ecb0-78438c05bf28&catalogType=tchMaterial&subCatalog=dzjc",
     units: &[
@@ -1322,6 +1322,9 @@ const JIJIAO_GRADE7_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
         ("Unit 6 Let's go!", (71, 84, 19)),
         ("Unit 7 Days and months", (85, 98, 18)),
         ("Unit 8 Knowing the world", (99, 112, 21)),
+        ("总复习", (113, 128, 32)),
+        ("附录语音", (129, 130, 69)),
+        ("附录不规则动词", (151, 153, 106)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[],

@@ -12,7 +12,13 @@
 
 第 7–8 单元对照印刷第 85–112 页，新增 39 个选练入口、9 个知识点、78 道原创题和 14 段合成听辨。题目覆盖日期更正、基数词与序数词、同一日期不同地点的天气、国家资料字段、it 的回指与情境用法，以及海域命名和海陆比例。
 
-第 1–8 单元正文共 148 个入口、68 个知识点、37 项现行课标要求、296 道原创题和 68 段听辨。待逐页登记的 57 页为总复习（第 113–128 页）和附录（第 129–169 页）。
+第 1–8 单元正文共 148 个入口、68 个知识点、37 项现行课标要求、296 道原创题和 68 段听辨。
+
+总复习对照第 113–128 页，新增 32 个入口和 64 道原创题，配 18 段合成听辨。语音附录对照第 129–130 页，20 项元音、28 项辅音或辅音组合及 21 组读音拼写规律各有基础题和迁移题，配 138 段合成听辨。
+
+第 151–153 页的 106 个不规则动词按原页逐词登记，复用 212 道诊断题。hang 和 lie 按本册对应义项选用 hung 与 lay、lain 的题组。情态动词保留原表没有过去分词的记录。 [七上动词词形索引](english-junior-jijiao-grade7-upper-verbs.json)
+
+目前全册已核对 133 个印刷页，355 个入口关联 76 个知识点、38 项现行课标要求、710 道唯一诊断题和 225 段听辨。待逐页登记的 36 页是第 131–150 页的词表、专名和常用表达，以及第 154–169 页的小学复现词和语法。
 
 泰国概况和宋干节题分别核对了泰国外交部的国家资料与联合国教科文组织的文化遗产条目。海陆题依据 NOAA 关于相连的全球海洋、地区命名和地表覆盖率的说明，保留地图的命名约定与百分比的统计整体。 [泰国概况](https://tica-thaigov.mfa.go.th/en/content/40485-about-thailand) · [宋干节](https://ich.unesco.org/en/RL/songkran-in-thailand-traditional-thai-new-year-festival-01719) · [海洋命名与地表覆盖率](https://oceanservice.noaa.gov/facts/howmanyoceans.html)
 
@@ -130,3 +136,24 @@
 | [110](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/117.jpg) | Unit 8 Knowing the world · 文化 · 分开理解相连的全球海洋和地图命名 / Unit 8 Knowing the world · 文化 · 读懂海陆比例时核对统计整体 |
 | [111](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/118.jpg) | Unit 8 Knowing the world · 文化 · 按世界图例区分洲、海域和地标字段 |
 | [112](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/119.jpg) | Unit 8 Knowing the world · 自评 · 听地理路线里的方向和先后 / Unit 8 Knowing the world · 自评 · 核对国家卡的字段、地点和有效时段 |
+| [113](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/120.jpg) | Unit 1 · 听校园对话确认人物及去处 / Unit 1 · 用校图和短文确定地点名称 |
+| [114](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/121.jpg) | Unit 1 · 按对话前文核对人称代词和归属 / Unit 1 · 用两类证据选择校园生活短文标题 |
+| [115](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/122.jpg) | Unit 2 · 听学习难点与实际应对办法 / Unit 2 · 针对词义、拼写或口语选择具体策略 |
+| [116](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/123.jpg) | Unit 2 · 分清野餐清单里的食物量和餐具数 / Unit 2 · 据上下文判断简写的意思和适用场合 |
+| [117](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/124.jpg) | Unit 3 · 从听到的体貌线索辨认人物 / Unit 3 · 从身体动作或兴趣语境确定词义 |
+| [118](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/125.jpg) | Unit 3 · 按主语选 be 或 have 描述外形和特点 / Unit 3 · 从自我介绍邮件找目的、兴趣和通学理由 |
+| [119](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/126.jpg) | Unit 4 · 听明白同一时点各个家人在做什么 / Unit 4 · 从家庭介绍的称谓和职业核对人物 |
+| [120](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/127.jpg) | Unit 4 · 用时间线索复核多个进行中的动作 / Unit 4 · 用同一字段组织家庭访谈结果 |
+| [121](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/128.jpg) | Unit 5 · 听动物状态和参观计划 / Unit 5 · 用实物特征、行为及喜好补动物介绍 |
+| [122](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/129.jpg) | Unit 5 · 由动物园现场问答核对当前动作 / Unit 5 · 概括保护短文并指出证据支持的行动 |
+| [123](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/130.jpg) | Unit 6 · 听入口或路线更正并核对终点 / Unit 6 · 听清点餐时替换了什么及保留项 |
+| [124](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/131.jpg) | Unit 6 · 用 can 或 may 组成请求并按权限回应 / Unit 6 · 把地点的活动与到达路线分开说明 |
+| [125](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/132.jpg) | Unit 7 · 听出个人偏好和实际天气的区别 / Unit 7 · 从寒冷天气和活动语境选合适的词 |
+| [126](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/133.jpg) | Unit 7 · 复核楼层、名次和日期的序数词 / Unit 7 · 区分节日历法、地方习惯和讲述范围 |
+| [127](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/134.jpg) | Unit 8 · 听说话人要去的地方和对应天气条件 / Unit 8 · 根据资料字段核对国家卡和旅行打算 |
+| [128](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/135.jpg) | Unit 8 · 分辨 it 指事物、日期或天气 / Unit 8 · 在英语方位图中从已知方向按顺时针核对 |
+| [129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/136.jpg) | 音标 · /iː/ / 音标 · /ɪ/ / 音标 · /e/ / 音标 · /æ/ / 音标 · /ə/ / 音标 · /ɜː/ / 音标 · /ʌ/ / 音标 · /ɑː/ / 音标 · /ɒ/ / 音标 · /ɔː/ / 音标 · /ʊ/ / 音标 · /uː/ / 音标 · /aɪ/ / 音标 · /eɪ/ / 音标 · /ɔɪ/ / 音标 · /aʊ/ / 音标 · /əʊ/ / 音标 · /ɪə/ / 音标 · /eə/ / 音标 · /ʊə/ / 音标 · /p/ / 音标 · /b/ / 音标 · /t/ / 音标 · /d/ / 音标 · /k/ / 音标 · /ɡ/ / 音标 · /f/ / 音标 · /v/ / 音标 · /s/ / 音标 · /z/ / 音标 · /ʃ/ / 音标 · /ʒ/ / 音标 · /θ/ / 音标 · /ð/ / 音标 · /r/ / 音标 · /h/ / 音标 · /l/ / 音标 · /m/ / 音标 · /n/ / 音标 · /ŋ/ / 音标 · /w/ / 音标 · /j/ / 音标 · /tʃ/ / 音标 · /dʒ/ / 音标 · /tr/ / 音标 · /dr/ / 音标 · /ts/ / 音标 · /dz/ |
+| [130](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/137.jpg) | 读音规律 · a / 读音规律 · e / 读音规律 · i / 读音规律 · o / 读音规律 · u / 读音规律 · y / 读音规律 · ai / 读音规律 · ay / 读音规律 · ea / 读音规律 · ee / 读音规律 · ei / 读音规律 · oo / 读音规律 · ou / 读音规律 · ow / 读音规律 · ar / 读音规律 · er / 读音规律 · ir / 读音规律 · or / 读音规律 · ur / 读音规律 · air / 读音规律 · ing |
+| [151](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/158.jpg) | 附录不规则动词，34 个原形逐项配题。 |
+| [152](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/159.jpg) | 附录不规则动词，36 个原形逐项配题。 |
+| [153](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/160.jpg) | 附录不规则动词，36 个原形逐项配题。 |

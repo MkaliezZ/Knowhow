@@ -35,6 +35,8 @@ pub(crate) const LUJIAO_GRADE_8_UPPER_ASSET: &str =
 pub(crate) const LUJIAO_GRADE_9_ASSET: &str =
     "830ebaf5-86d4-417d-b4f0-c17e757d733d.t/zh-CN/1786586781531";
 pub(crate) const JIJIAO_JUNIOR_EDITION: &str = "冀教版初中英语（2024年审定）";
+pub(crate) const JIJIAO_GRADE_7_UPPER_ASSET: &str =
+    "9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986";
 pub(crate) const JIJIAO_GRADE_8_UPPER_ASSET: &str =
     "448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239";
 pub(crate) const SHANGHAI_GRADE_9_LOWER_2013_ASSET: &str =
@@ -390,6 +392,7 @@ pub struct Audit {
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
     pub pep_lower_grade_6_2013_verbs: AppendixLevel,
+    pub jijiao_upper_grade_7_verbs: AppendixLevel,
     pub jijiao_upper_grade_8_words: IndexedLexicon,
     pub jijiao_lower_grade_8_words: IndexedLexicon,
     pub jijiao_upper_grade_8_verbs: AppendixLevel,
@@ -552,6 +555,12 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &PEP_LOWER_GRADE_6_2013_PAST_VERBS,
             include_str!("../content/textbooks/english-primary-pep-grade6-lower-2013-verbs.json"),
+        )?,
+        jijiao_upper_grade_7_verbs: audit_verb_inventory(
+            graph,
+            &terms,
+            &JIJIAO_UPPER_GRADE_7_VERBS,
+            include_str!("../content/textbooks/english-junior-jijiao-grade7-upper-verbs.json"),
         )?,
         jijiao_upper_grade_8_words: audit_indexed_lexicon(
             graph,
@@ -2505,6 +2514,19 @@ const SHANGHAI_LOWER_GRADE_9_2013_VERBS: VerbAppendixBook = VerbAppendixBook {
         offset: 10,
     },
     printed_entries: &[(107, 48), (108, 41)],
+};
+
+const JIJIAO_UPPER_GRADE_7_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "冀教版七上",
+    edition: JIJIAO_JUNIOR_EDITION,
+    grade: 7,
+    band: "初中",
+    volume: "七年级上册",
+    pages: VerbPageSource::EducationPlatform {
+        asset: JIJIAO_GRADE_7_UPPER_ASSET,
+        offset: 7,
+    },
+    printed_entries: &[(151, 34), (152, 36), (153, 36)],
 };
 
 const JIJIAO_LOWER_GRADE_8_VERBS: VerbAppendixBook = VerbAppendixBook {

@@ -2831,3 +2831,164 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao7-upper-country-h-w-listen-transfer.wav` | We will carry the signs to the front door. Our whole group will work together. |
 | `english-jijiao7-upper-world-route-rhythm-listen-basic.wav` | Follow the blue path. Cross the river. Then go towards the mountain. Mark the river as your first crossing. |
 | `english-jijiao7-upper-world-route-rhythm-listen-transfer.wav` | Start at the red marker. Go east to the bay. Then turn north towards the hill. The old direction to the bay was west, but east is the correct way on this map. |
+
+印刷第 113–130 页的 156 段听辨均由独立编写的台词合成。语音题的范读采用 eSpeak NG 的 en-gb 音色，对照教材音标时允许不同英式口音的语音实现差异。
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-jijiao7-upper-wrap-school-role-listen-basic.wav` | I'm a student guide. I'll meet the new pupils by the front desk, and then we'll take a short tour of the school. |
+| `english-jijiao7-upper-wrap-school-role-listen-transfer.wav` | Nia, you can borrow sports equipment from the office beside the hall. Your science class is upstairs, but that is a different place. |
+| `english-jijiao7-upper-wrap-learning-method-listen-basic.wav` | When I see a word I don't know, I check its meaning in a dictionary. Then I go back to the sentence to see if that meaning fits. |
+| `english-jijiao7-upper-wrap-learning-method-listen-transfer.wav` | I'm Mira. Long instructions are hard to follow. Before I try the task, I mark each step in the instructions. |
+| `english-jijiao7-upper-wrap-appearance-compare-listen-basic.wav` | Please meet our visitor near the gate. She has short hair and is wearing a blue scarf. |
+| `english-jijiao7-upper-wrap-appearance-compare-listen-transfer.wav` | Three pupils are wearing the same uniform. Look for the one with glasses and a striped bag, not the one with the plain bag. |
+| `english-jijiao7-upper-wrap-family-current-listen-basic.wav` | My sister is sweeping outside. My father is sorting the plates in the kitchen. Grandpa is reading by the window. |
+| `english-jijiao7-upper-wrap-family-current-listen-transfer.wav` | Aunt Rita is buying fruit at the stall. Omar is laying out the cups at the table. They'll meet again when the fruit is ready. |
+| `english-jijiao7-upper-wrap-animal-actions-listen-review-basic.wav` | I'm Mira. I'm looking after my neighbour's rabbit for two days while they're away. The rabbit will go home on Monday. |
+| `english-jijiao7-upper-wrap-animal-actions-listen-review-transfer.wav` | Let's visit the zoo on Sunday. Saturday is too busy for me. I'm Jay, and I hope we'll get to see the birds. |
+| `english-jijiao7-upper-wrap-direction-update-listen-review-basic.wav` | The west door is being repaired. You can go to the reading room through the east door. The delivery door is for staff. |
+| `english-jijiao7-upper-wrap-direction-update-listen-review-transfer.wav` | The bridge is closed today. Take the tram instead. When you get off, turn left at the clock to reach the exhibition hall. |
+| `english-jijiao7-upper-wrap-food-order-listen-review-basic.wav` | I'd like a bowl of rice, please. Actually, could I have a bowl of noodles instead? Yes, a bowl of noodles. |
+| `english-jijiao7-upper-wrap-food-order-listen-review-transfer.wav` | Please keep the two bowls of soup. Could you change the glass of tea to a glass of water? Thanks, water with the two bowls of soup. |
+| `english-jijiao7-upper-wrap-weather-preferences-listen-review-basic.wav` | I'm Noor. I like walking on a cool, dry day. When the rain is heavy I usually read indoors. |
+| `english-jijiao7-upper-wrap-weather-preferences-listen-review-transfer.wav` | It's windy here today. I'm Mina. I'd like to visit the beach another day, when the weather is calmer. |
+| `english-jijiao7-upper-wrap-travel-weather-listen-review-basic.wav` | I'm Mina. I'm visiting a place where it's cold at the moment. I plan to see a waterfall there. Omar plans to visit a market somewhere warmer. |
+| `english-jijiao7-upper-wrap-travel-weather-listen-review-transfer.wav` | It is warm at the coast today. I'm Ela, and I plan to take photographs of the boats. I haven't done that yet. |
+| `english-jijiao7-upper-ipa-long-i-basic.wav` | Word one. sheep. Word two. shop. Word three. ship. |
+| `english-jijiao7-upper-ipa-long-i-transfer.wav` | Word one. fat. Word two. feet. Word three. fit. |
+| `english-jijiao7-upper-ipa-short-i-basic.wav` | Word one. sheep. Word two. shape. Word three. ship. |
+| `english-jijiao7-upper-ipa-short-i-transfer.wav` | Word one. fit. Word two. feet. Word three. fate. |
+| `english-jijiao7-upper-ipa-short-e-basic.wav` | Word one. pin. Word two. pen. Word three. pan. |
+| `english-jijiao7-upper-ipa-short-e-transfer.wav` | Word one. met. Word two. mat. Word three. mate. |
+| `english-jijiao7-upper-ipa-short-a-basic.wav` | Word one. cup. Word two. cap. Word three. cop. |
+| `english-jijiao7-upper-ipa-short-a-transfer.wav` | Word one. beg. Word two. big. Word three. bag. |
+| `english-jijiao7-upper-ipa-schwa-basic.wav` | Word one. apple. Word two. obey. Word three. about. |
+| `english-jijiao7-upper-ipa-schwa-transfer.wav` | Word one. open. Word two. under. Word three. away. |
+| `english-jijiao7-upper-ipa-long-er-basic.wav` | Word one. board. Word two. bed. Word three. bird. |
+| `english-jijiao7-upper-ipa-long-er-transfer.wav` | Word one. tin. Word two. torn. Word three. turn. |
+| `english-jijiao7-upper-ipa-short-u-basic.wav` | Word one. cap. Word two. cop. Word three. cup. |
+| `english-jijiao7-upper-ipa-short-u-transfer.wav` | Word one. luck. Word two. lock. Word three. lake. |
+| `english-jijiao7-upper-ipa-long-a-basic.wav` | Word one. cat. Word two. cot. Word three. card. |
+| `english-jijiao7-upper-ipa-long-a-transfer.wav` | Word one. stir. Word two. start. Word three. spot. |
+| `english-jijiao7-upper-ipa-short-o-basic.wav` | Word one. cot. Word two. cut. Word three. caught. |
+| `english-jijiao7-upper-ipa-short-o-transfer.wav` | Word one. pat. Word two. part. Word three. pot. |
+| `english-jijiao7-upper-ipa-long-or-basic.wav` | Word one. board. Word two. bud. Word three. bird. |
+| `english-jijiao7-upper-ipa-long-or-transfer.wav` | Word one. tot. Word two. tut. Word three. taught. |
+| `english-jijiao7-upper-ipa-short-oo-basic.wav` | Word one. cake. Word two. cook. Word three. cup. |
+| `english-jijiao7-upper-ipa-short-oo-transfer.wav` | Word one. foot. Word two. fit. Word three. fate. |
+| `english-jijiao7-upper-ipa-long-oo-basic.wav` | Word one. gas. Word two. goose. Word three. guess. |
+| `english-jijiao7-upper-ipa-long-oo-transfer.wav` | Word one. pull. Word two. pill. Word three. pool. |
+| `english-jijiao7-upper-ipa-ai-diphthong-basic.wav` | Word one. bake. Word two. bike. Word three. back. |
+| `english-jijiao7-upper-ipa-ai-diphthong-transfer.wav` | Word one. tame. Word two. time. Word three. team. |
+| `english-jijiao7-upper-ipa-ei-diphthong-basic.wav` | Word one. gut. Word two. get. Word three. gate. |
+| `english-jijiao7-upper-ipa-ei-diphthong-transfer.wav` | Word one. till. Word two. tail. Word three. tell. |
+| `english-jijiao7-upper-ipa-oi-diphthong-basic.wav` | Word one. cone. Word two. coin. Word three. can. |
+| `english-jijiao7-upper-ipa-oi-diphthong-transfer.wav` | Word one. tie. Word two. toy. Word three. tea. |
+| `english-jijiao7-upper-ipa-ou-diphthong-basic.wav` | Word one. ten. Word two. town. Word three. torn. |
+| `english-jijiao7-upper-ipa-ou-diphthong-transfer.wav` | Word one. clued. Word two. cloud. Word three. clod. |
+| `english-jijiao7-upper-ipa-go-diphthong-basic.wav` | Word one. bat. Word two. boat. Word three. but. |
+| `english-jijiao7-upper-ipa-go-diphthong-transfer.wav` | Word one. red. Word two. rid. Word three. road. |
+| `english-jijiao7-upper-ipa-ear-diphthong-basic.wav` | Word one. nay. Word two. near. Word three. knee. |
+| `english-jijiao7-upper-ipa-ear-diphthong-transfer.wav` | Word one. fair. Word two. fear. Word three. far. |
+| `english-jijiao7-upper-ipa-air-diphthong-basic.wav` | Word one. fair. Word two. fear. Word three. far. |
+| `english-jijiao7-upper-ipa-air-diphthong-transfer.wav` | Word one. car. Word two. care. Word three. core. |
+| `english-jijiao7-upper-ipa-cure-diphthong-basic.wav` | Word one. cure. Word two. core. Word three. care. |
+| `english-jijiao7-upper-ipa-cure-diphthong-transfer.wav` | Word one. tore. Word two. tear. Word three. tour. |
+| `english-jijiao7-upper-ipa-p-basic.wav` | Word one. tin. Word two. pin. Word three. bin. |
+| `english-jijiao7-upper-ipa-p-transfer.wav` | Word one. pack. Word two. back. Word three. tack. |
+| `english-jijiao7-upper-ipa-b-basic.wav` | Word one. tin. Word two. pin. Word three. bin. |
+| `english-jijiao7-upper-ipa-b-transfer.wav` | Word one. pat. Word two. cat. Word three. bat. |
+| `english-jijiao7-upper-ipa-t-basic.wav` | Word one. kin. Word two. din. Word three. tin. |
+| `english-jijiao7-upper-ipa-t-transfer.wav` | Word one. tie. Word two. die. Word three. pie. |
+| `english-jijiao7-upper-ipa-d-basic.wav` | Word one. din. Word two. pin. Word three. tin. |
+| `english-jijiao7-upper-ipa-d-transfer.wav` | Word one. time. Word two. dime. Word three. lime. |
+| `english-jijiao7-upper-ipa-k-basic.wav` | Word one. coat. Word two. boat. Word three. goat. |
+| `english-jijiao7-upper-ipa-k-transfer.wav` | Word one. bold. Word two. gold. Word three. cold. |
+| `english-jijiao7-upper-ipa-g-basic.wav` | Word one. boat. Word two. goat. Word three. coat. |
+| `english-jijiao7-upper-ipa-g-transfer.wav` | Word one. cane. Word two. gain. Word three. pain. |
+| `english-jijiao7-upper-ipa-f-basic.wav` | Word one. man. Word two. fan. Word three. van. |
+| `english-jijiao7-upper-ipa-f-transfer.wav` | Word one. fine. Word two. vine. Word three. line. |
+| `english-jijiao7-upper-ipa-v-basic.wav` | Word one. van. Word two. fan. Word three. man. |
+| `english-jijiao7-upper-ipa-v-transfer.wav` | Word one. fine. Word two. pine. Word three. vine. |
+| `english-jijiao7-upper-ipa-s-basic.wav` | Word one. ship. Word two. zip. Word three. sip. |
+| `english-jijiao7-upper-ipa-s-transfer.wav` | Word one. sue. Word two. shoe. Word three. zoo. |
+| `english-jijiao7-upper-ipa-z-basic.wav` | Word one. sip. Word two. zip. Word three. ship. |
+| `english-jijiao7-upper-ipa-z-transfer.wav` | Word one. shoe. Word two. zoo. Word three. sue. |
+| `english-jijiao7-upper-ipa-sh-basic.wav` | Word one. chip. Word two. sip. Word three. ship. |
+| `english-jijiao7-upper-ipa-sh-transfer.wav` | Word one. sue. Word two. shoe. Word three. chew. |
+| `english-jijiao7-upper-ipa-zh-basic.wav` | Word one. mister. Word two. mission. Word three. vision. |
+| `english-jijiao7-upper-ipa-zh-transfer.wav` | Word one. treasure. Word two. pressure. Word three. teacher. |
+| `english-jijiao7-upper-ipa-th-basic.wav` | Word one. fin. Word two. thin. Word three. tin. |
+| `english-jijiao7-upper-ipa-th-transfer.wav` | Word one. tank. Word two. sank. Word three. thank. |
+| `english-jijiao7-upper-ipa-dh-basic.wav` | Word one. ten. Word two. then. Word three. den. |
+| `english-jijiao7-upper-ipa-dh-transfer.wav` | Word one. toes. Word two. doze. Word three. those. |
+| `english-jijiao7-upper-ipa-r-basic.wav` | Word one. right. Word two. light. Word three. white. |
+| `english-jijiao7-upper-ipa-r-transfer.wav` | Word one. rock. Word two. sock. Word three. lock. |
+| `english-jijiao7-upper-ipa-h-basic.wav` | Word one. wheat. Word two. heat. Word three. eat. |
+| `english-jijiao7-upper-ipa-h-transfer.wav` | Word one. wall. Word two. hall. Word three. all. |
+| `english-jijiao7-upper-ipa-l-basic.wav` | Word one. white. Word two. light. Word three. right. |
+| `english-jijiao7-upper-ipa-l-transfer.wav` | Word one. lake. Word two. wake. Word three. rake. |
+| `english-jijiao7-upper-ipa-m-basic.wav` | Word one. met. Word two. pet. Word three. net. |
+| `english-jijiao7-upper-ipa-m-transfer.wav` | Word one. take. Word two. make. Word three. wake. |
+| `english-jijiao7-upper-ipa-n-basic.wav` | Word one. net. Word two. pet. Word three. met. |
+| `english-jijiao7-upper-ipa-n-transfer.wav` | Word one. might. Word two. light. Word three. night. |
+| `english-jijiao7-upper-ipa-ng-basic.wav` | Word one. ring. Word two. rim. Word three. rinse. |
+| `english-jijiao7-upper-ipa-ng-transfer.wav` | Word one. ran. Word two. rang. Word three. ram. |
+| `english-jijiao7-upper-ipa-w-basic.wav` | Word one. met. Word two. yet. Word three. wet. |
+| `english-jijiao7-upper-ipa-w-transfer.wav` | Word one. rake. Word two. wake. Word three. lake. |
+| `english-jijiao7-upper-ipa-y-basic.wav` | Word one. get. Word two. yet. Word three. wet. |
+| `english-jijiao7-upper-ipa-y-transfer.wav` | Word one. card. Word two. hard. Word three. yard. |
+| `english-jijiao7-upper-ipa-ch-basic.wav` | Word one. ship. Word two. chip. Word three. sip. |
+| `english-jijiao7-upper-ipa-ch-transfer.wav` | Word one. chew. Word two. shoe. Word three. sue. |
+| `english-jijiao7-upper-ipa-j-basic.wav` | Word one. yam. Word two. ham. Word three. jam. |
+| `english-jijiao7-upper-ipa-j-transfer.wav` | Word one. sheep. Word two. jeep. Word three. cheap. |
+| `english-jijiao7-upper-ipa-tr-basic.wav` | Word one. train. Word two. rain. Word three. drain. |
+| `english-jijiao7-upper-ipa-tr-transfer.wav` | Word one. drip. Word two. rip. Word three. trip. |
+| `english-jijiao7-upper-ipa-dr-basic.wav` | Word one. train. Word two. rain. Word three. drain. |
+| `english-jijiao7-upper-ipa-dr-transfer.wav` | Word one. trip. Word two. drip. Word three. rip. |
+| `english-jijiao7-upper-ipa-ts-basic.wav` | Word one. hands. Word two. hats. Word three. hash. |
+| `english-jijiao7-upper-ipa-ts-transfer.wav` | Word one. sings. Word two. sits. Word three. sips. |
+| `english-jijiao7-upper-ipa-dz-basic.wav` | Word one. bells. Word two. bats. Word three. beds. |
+| `english-jijiao7-upper-ipa-dz-transfer.wav` | Word one. rides. Word two. rings. Word three. rice. |
+| `english-jijiao7-upper-spelling-a-basic.wav` | Word one. map. Word two. away. Word three. make. |
+| `english-jijiao7-upper-spelling-a-transfer.wav` | Word one. act. Word two. apron. Word three. about. |
+| `english-jijiao7-upper-spelling-e-basic.wav` | Word one. red. Word two. be. Word three. pretty. |
+| `english-jijiao7-upper-spelling-e-transfer.wav` | Word one. garden. Word two. be. Word three. red. |
+| `english-jijiao7-upper-spelling-i-basic.wav` | Word one. site. Word two. sit. Word three. machine. |
+| `english-jijiao7-upper-spelling-i-transfer.wav` | Word one. time. Word two. machine. Word three. tin. |
+| `english-jijiao7-upper-spelling-o-basic.wav` | Word one. phone. Word two. son. Word three. pond. |
+| `english-jijiao7-upper-spelling-o-transfer.wav` | Word one. son. Word two. pond. Word three. phone. |
+| `english-jijiao7-upper-spelling-u-basic.wav` | Word one. cup. Word two. full. Word three. cute. |
+| `english-jijiao7-upper-spelling-u-transfer.wav` | Word one. full. Word two. cut. Word three. cute. |
+| `english-jijiao7-upper-spelling-y-basic.wav` | Word one. gym. Word two. story. Word three. cry. |
+| `english-jijiao7-upper-spelling-y-transfer.wav` | Word one. city. Word two. cry. Word three. gym. |
+| `english-jijiao7-upper-spelling-ai-basic.wav` | Word one. run. Word two. rain. Word three. ran. |
+| `english-jijiao7-upper-spelling-ai-transfer.wav` | Word one. till. Word two. tell. Word three. tail. |
+| `english-jijiao7-upper-spelling-ay-basic.wav` | Word one. play. Word two. plea. Word three. ploy. |
+| `english-jijiao7-upper-spelling-ay-transfer.wav` | Word one. stew. Word two. sty. Word three. stay. |
+| `english-jijiao7-upper-spelling-ea-basic.wav` | Word one. head. Word two. seat. Word three. sweat. |
+| `english-jijiao7-upper-spelling-ea-transfer.wav` | Word one. leaf. Word two. sweat. Word three. meal. |
+| `english-jijiao7-upper-spelling-ee-basic.wav` | Word one. green. Word two. grain. Word three. grin. |
+| `english-jijiao7-upper-spelling-ee-transfer.wav` | Word one. fat. Word two. fit. Word three. feet. |
+| `english-jijiao7-upper-spelling-ei-basic.wav` | Word one. van. Word two. vine. Word three. vein. |
+| `english-jijiao7-upper-spelling-ei-transfer.wav` | Word one. weigh. Word two. wash. Word three. wish. |
+| `english-jijiao7-upper-spelling-oo-basic.wav` | Word one. spoon. Word two. wood. Word three. foot. |
+| `english-jijiao7-upper-spelling-oo-transfer.wav` | Word one. wood. Word two. spoon. Word three. mood. |
+| `english-jijiao7-upper-spelling-ou-basic.wav` | Word one. clod. Word two. cloud. Word three. clued. |
+| `english-jijiao7-upper-spelling-ou-transfer.wav` | Word one. rend. Word two. round. Word three. rind. |
+| `english-jijiao7-upper-spelling-ow-basic.wav` | Word one. grow. Word two. crowd. Word three. gown. |
+| `english-jijiao7-upper-spelling-ow-transfer.wav` | Word one. grow. Word two. gown. Word three. snow. |
+| `english-jijiao7-upper-spelling-ar-basic.wav` | Word one. spot. Word two. start. Word three. stir. |
+| `english-jijiao7-upper-spelling-ar-transfer.wav` | Word one. mock. Word two. murk. Word three. mark. |
+| `english-jijiao7-upper-spelling-er-basic.wav` | Word one. fawn. Word two. fan. Word three. fern. |
+| `english-jijiao7-upper-spelling-er-transfer.wav` | Word one. term. Word two. singer. Word three. fern. |
+| `english-jijiao7-upper-spelling-ir-basic.wav` | Word one. bird. Word two. bed. Word three. board. |
+| `english-jijiao7-upper-spelling-ir-transfer.wav` | Word one. first. Word two. frost. Word three. fast. |
+| `english-jijiao7-upper-spelling-or-basic.wav` | Word one. fake. Word two. fur. Word three. fork. |
+| `english-jijiao7-upper-spelling-or-transfer.wav` | Word one. north. Word two. ninth. Word three. nurse. |
+| `english-jijiao7-upper-spelling-ur-basic.wav` | Word one. nose. Word two. north. Word three. nurse. |
+| `english-jijiao7-upper-spelling-ur-transfer.wav` | Word one. boast. Word two. burst. Word three. best. |
+| `english-jijiao7-upper-spelling-air-basic.wav` | Word one. far. Word two. fear. Word three. fair. |
+| `english-jijiao7-upper-spelling-air-transfer.wav` | Word one. stairs. Word two. stores. Word three. stars. |
+| `english-jijiao7-upper-spelling-ing-basic.wav` | Word one. ran. Word two. rim. Word three. ring. |
+| `english-jijiao7-upper-spelling-ing-transfer.wav` | Word one. win. Word two. whim. Word three. wing. |
