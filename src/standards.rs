@@ -1202,6 +1202,7 @@ const SHANGHAI_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume 
         ("附录专名和文化", (105, 105, 32)),
         ("附录语法术语", (106, 106, 4)),
         ("附录动词复习", (107, 108, 8)),
+        ("附录初中总词表", (109, 129, 239)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[
@@ -1902,6 +1903,7 @@ struct EnglishTextbookLesson {
     listening: bool,
     classroom_evidence: Option<String>,
     irregular: Option<EnglishIrregularForms>,
+    review_of: Option<String>,
 }
 
 #[derive(Deserialize)]
@@ -1969,11 +1971,51 @@ pub fn english_lujiao_grade8_upper(graph: &Catalog) -> Result<usize> {
 }
 
 pub fn english_shanghai_grade9_lower_2013(graph: &Catalog) -> Result<usize> {
-    check_english_textbook(
-        graph,
-        &serde_json::from_str(ENGLISH_JUNIOR_SHANGHAI_GRADE9_LOWER_2013)?,
-        &SHANGHAI_GRADE9_LOWER_2013,
-    )
+    let book: EnglishTextbook = serde_json::from_str(ENGLISH_JUNIOR_SHANGHAI_GRADE9_LOWER_2013)?;
+    let count = check_english_textbook(graph, &book, &SHANGHAI_GRADE9_LOWER_2013)?;
+    let unit_words: BTreeMap<_, _> = book
+        .lessons
+        .iter()
+        .filter(|lesson| lesson.unit == "附录词汇")
+        .map(|lesson| (lesson.section.as_str(), lesson))
+        .collect();
+    let mut pages = BTreeMap::<u16, usize>::new();
+    let mut reused = 0;
+    for lesson in &book.lessons {
+        if lesson.unit != "附录初中总词表" {
+            ensure!(
+                lesson.review_of.is_none(),
+                "{} 不属于初中总词表",
+                lesson.section
+            );
+            continue;
+        }
+        let [page] = lesson.printed_pages.as_slice() else {
+            bail!("{} 缺少唯一的初中总词表页码", lesson.section);
+        };
+        *pages.entry(*page).or_default() += 1;
+        if let Some(section) = lesson.review_of.as_deref() {
+            let original = unit_words
+                .get(section)
+                .context("缺少被复用的单元词表入口")?;
+            ensure!(
+                original.section.rsplit_once(" · ").map(|(_, term)| term)
+                    == lesson.section.rsplit_once(" · ").map(|(_, term)| term)
+                    && original.topic == lesson.topic
+                    && original.questions == lesson.questions,
+                "{} 与单元词表的词项、知识点或题组不符",
+                lesson.section
+            );
+            reused += 1;
+        }
+    }
+    ensure!(
+        pages.into_iter().eq((109..=129).zip([
+            8, 14, 13, 12, 15, 9, 17, 11, 12, 9, 9, 11, 8, 10, 15, 15, 12, 12, 12, 11, 4,
+        ])) && reused == 170,
+        "沪教版九下总词表的逐页选练分布或复用数量不符"
+    );
+    Ok(count)
 }
 
 pub fn english_lujiao_grade9(graph: &Catalog) -> Result<usize> {
