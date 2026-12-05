@@ -1178,6 +1178,9 @@ pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT: &str =
 pub const ENGLISH_JUNIOR_JIJIAO_GRADE7_UPPER: &str =
     include_str!("../content/textbooks/english-junior-jijiao-grade7-upper.json");
 
+pub const ENGLISH_JUNIOR_JIJIAO_GRADE7_LOWER: &str =
+    include_str!("../content/textbooks/english-junior-jijiao-grade7-lower.json");
+
 pub const ENGLISH_JUNIOR_JIJIAO_GRADE8_UPPER: &str =
     include_str!("../content/textbooks/english-junior-jijiao-grade8-upper.json");
 
@@ -1355,6 +1358,26 @@ const JIJIAO_GRADE7_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
     ],
     wordlist_name_pages: &[144, 145, 146],
     alphabetical_only: &["fall"],
+};
+
+const JIJIAO_GRADE7_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "冀教版七下",
+    edition: JIJIAO_JUNIOR_EDITION,
+    title: "七年级下册",
+    band: "初中",
+    grade: 7,
+    source: "en-comp-2025",
+    asset: "f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150",
+    image_offset: 7,
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f8344d21-4e85-4a71-5f02-b4ecae943972&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 A trip to the Silk Road", (1, 14, 29)),
+        ("Unit 2 School life", (15, 28, 30)),
+    ],
+    indexed_units_only: false,
+    wordlist_pages: &[],
+    wordlist_name_pages: &[],
+    alphabetical_only: &[],
 };
 
 const JIJIAO_GRADE8_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -2284,6 +2307,19 @@ pub fn english_jijiao_grade7_upper(graph: &Catalog) -> Result<usize> {
     check_english_textbook(graph, &book, &JIJIAO_GRADE7_UPPER)
 }
 
+pub fn english_jijiao_grade7_lower(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_JUNIOR_JIJIAO_GRADE7_LOWER)?;
+    check_english_textbook_with_reference(graph, &book, &JIJIAO_GRADE7_LOWER, |page, reference| {
+        matches_textbook_image(JIJIAO_GRADE7_LOWER.asset, page + JIJIAO_GRADE7_LOWER.image_offset, reference)
+            // Page 2 is also available in the same edition's other official record.
+            || page == 2 && matches_textbook_image(
+                "f0c5df3c-b649-4309-8ce5-455914d9f15c.t/zh-CN/1741659201243",
+                9,
+                reference,
+            )
+    })
+}
+
 pub fn english_jijiao_grade8_lower(graph: &Catalog) -> Result<usize> {
     let book = serde_json::from_str(ENGLISH_JUNIOR_JIJIAO_GRADE8_LOWER)?;
     check_english_textbook(graph, &book, &JIJIAO_GRADE8_LOWER)
@@ -2642,6 +2678,17 @@ fn check_english_textbook(
     book: &EnglishTextbook,
     volume: &EnglishTextbookVolume,
 ) -> Result<usize> {
+    check_english_textbook_with_reference(graph, book, volume, |page, reference| {
+        matches_textbook_image(volume.asset, page + volume.image_offset, reference)
+    })
+}
+
+fn check_english_textbook_with_reference(
+    graph: &Catalog,
+    book: &EnglishTextbook,
+    volume: &EnglishTextbookVolume,
+    matches_reference: impl Fn(u16, &str) -> bool,
+) -> Result<usize> {
     let label = volume.label;
     ensure!(
         book.edition == volume.edition
@@ -2689,11 +2736,7 @@ fn check_english_textbook(
                     .printed_pages
                     .windows(2)
                     .all(|pair| pair[0] + 1 == pair[1])
-                && matches_textbook_image(
-                    volume.asset,
-                    first + volume.image_offset,
-                    &lesson.reference
-                ),
+                && matches_reference(first, &lesson.reference),
             "{label} {section} 的栏目或原页不符"
         );
         let checked = by_unit.entry(unit).or_default();

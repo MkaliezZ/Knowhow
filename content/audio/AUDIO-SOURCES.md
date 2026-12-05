@@ -2992,3 +2992,28 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao7-upper-spelling-air-transfer.wav` | Word one. stairs. Word two. stores. Word three. stars. |
 | `english-jijiao7-upper-spelling-ing-basic.wav` | Word one. ran. Word two. rim. Word three. ring. |
 | `english-jijiao7-upper-spelling-ing-transfer.wav` | Word one. win. Word two. whim. Word three. wing. |
+
+## 冀教版初中英语七年级下册（2024 年审定）
+
+以下 18 段听辨使用 Knowhow 独立编写的台词及词例。通过 Piper 1.8.0 和 LJSpeech medium 美式音色离线合成，为单声道、22,050 Hz、16 位 PCM WAV。ar 录音保留美式 /r/，题内说明了书中的英式标法。 [音色来源](https://brycebeattie.com/files/tts/) · [Piper 模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 脚本 |
+| --- | --- |
+| `english-jijiao7-lower-permission-listen-basic.wav` | May I join the class trip to the river park? Yes, you may go with your teacher during the day. Please come back before dinner. |
+| `english-jijiao7-lower-permission-listen-transfer.wav` | May I go on the class walk and take the boat afterwards? Yes, Lina, you may join the walk with your class. Ask me again about the boat ride when we know its time. |
+| `english-jijiao7-lower-trip-listen-basic.wav` | Nora: My aunt will bring me to the bus stop. Mr Green will lead the trip. I’m taking my sketchbook with me. |
+| `english-jijiao7-lower-trip-listen-transfer.wav` | Min: Ms Bell will take our group to the fort. I can go with my class. Will your brother come too, Min? No, my brother will stay home. |
+| `english-jijiao7-lower-phonics-road-basic.wav` | Group one: cloud, found. Group two: head, seat. Group three: late, map. |
+| `english-jijiao7-lower-phonics-road-transfer.wav` | Group one: teach, leaf. Group two: bread, seat. Group three: great, head. |
+| `english-jijiao7-lower-phonics-road-consonants-basic.wav` | Group one: drink, bank. Group two: ring, sang. Group three: bed, red. |
+| `english-jijiao7-lower-phonics-road-consonants-transfer.wav` | Group one: station, nation. Group two: kitchen, chicken. Group three: basket, jacket. |
+| `english-jijiao7-lower-school-schedule-audio-basic.wav` | I have six classes on Tuesday. I like art and music, but science is my favourite. |
+| `english-jijiao7-lower-school-schedule-audio-transfer.wav` | Mei: Today I have maths and art. Noor: I have music and art. My favourite subject is music. |
+| `english-jijiao7-lower-school-phonics-basic.wav` | Group one: moon, spoon. Group two: book, cook. Group three: bus, sun. |
+| `english-jijiao7-lower-school-phonics-transfer.wav` | Group one: goose, boot. Group two: foot, good. Group three: door, floor. |
+| `english-jijiao7-lower-school-phonics-ar-al-basic.wav` | Listen to car. Group one: park, dark. Group two: desk, last. Group three: belt, park. |
+| `english-jijiao7-lower-school-phonics-ar-al-transfer.wav` | Listen to also. Group one: already, always. Group two: pal, salt. Group three: almost, animal. |
+| `english-jijiao7-lower-school-phonics-th-ch-basic.wav` | Group one: this, mother. Group two: thin, bath. Group three: coat, hat. |
+| `english-jijiao7-lower-school-phonics-th-ch-transfer.wav` | Group one: chair, teacher. Group two: ship, brush. Group three: that, brother. |
+| `english-jijiao7-lower-school-phonics-x-basic.wav` | Group one: box, six. Group two: rice, nice. Group three: pack, pick. |
+| `english-jijiao7-lower-school-phonics-x-transfer.wav` | Group one: fox, next. Group two: bus, pass. Group three: take, back. |
