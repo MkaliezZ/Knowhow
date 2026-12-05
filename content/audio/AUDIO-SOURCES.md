@@ -232,6 +232,17 @@ The repository assets are mono, 22,050 Hz, 16-bit PCM WAV files. The rendering e
 | `english-pep6-lower-happy-together-u1-action-audio-basic.wav` | Sam made a new map. People couldn't read his first map, so he tried larger letters. Then he asked two friends to test it. |
 | `english-pep6-lower-happy-together-u1-action-audio-transfer.wav` | Mo stayed after school yesterday. She showed two new team members how to use the sign-in sheet. They filled it in themselves. |
 
+### 人物海报配套项目
+
+四段听辨使用 Knowhow 原创台词及合成配音。学生用录音和题目资料卡核对谁做了什么，或听出追问的要点再做回答。
+
+| 文件 | 原创台词 |
+| --- | --- |
+| `english-pep6-lower-happy-together-project-profile-listen-basic.wav` | The note says that Sam brought some books. On Friday, Sam read one of them to two new pupils in the hall. |
+| `english-pep6-lower-happy-together-project-profile-listen-transfer.wav` | Jo made three large signs for visitors. Ana stood by the side gate and showed visitors the way. Both jobs were on Saturday. |
+| `english-pep6-lower-happy-together-project-audience-listen-basic.wav` | Your poster says that Lian made signs for the library. Who did the signs help? |
+| `english-pep6-lower-happy-together-project-audience-listen-transfer.wav` | Your picture shows Emi outside the hall. What time did she begin helping? |
+
 ## 人教版 PEP 五年级下册诊断录音
 
 42 段录音使用 Knowhow 独立编写的英语台词。以 Piper 1.8.0 和本页所列公有领域 LJSpeech 声线离线生成，为单声道、22,050 Hz、16 位 PCM WAV。对话用停顿分开轮次，词音对照在示例间留出听辨时间。学生根据录音作答，教师可核查下表台词。[五年级下册教材定位](../textbooks/english-primary-pep-grade5-lower.md)

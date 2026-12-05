@@ -59,6 +59,8 @@ async fn main() -> Result<()> {
             ] = standards::chinese_senior_pep_textbooks(&graph)?;
             let vocabulary = vocabulary::audit(&graph)?;
             let english_pep_grade6_lower_2013 = standards::english_pep_grade6_lower_2013(&graph)?;
+            let english_pep_grade6_lower_project =
+                standards::english_pep_grade6_lower_project(&graph)?;
             let english_yilin_grade9_lower_2013 =
                 standards::english_yilin_grade9_lower_2013(&graph)?;
             let english_yilin_grade9_upper =
@@ -274,6 +276,9 @@ async fn main() -> Result<()> {
             println!(
                 "人教版 PEP 六下（2013 年审定）：{english_pep_grade6_lower_2013} 个教材入口，第 69 页不规则动词 {}/{} 项有基础与迁移题",
                 verbs.with_pair, verbs.expected,
+            );
+            println!(
+                "人教版 PEP 新版六下：{english_pep_grade6_lower_project} 个配套项目入口有课标、双型题证和课堂取证"
             );
             let verbs = &vocabulary.yilin_lower_grade_9_2013_verbs;
             println!(

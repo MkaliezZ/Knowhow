@@ -1170,6 +1170,9 @@ fn chinese_pep_image_matches(
 pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_2013: &str =
     include_str!("../content/textbooks/english-primary-pep-grade6-lower-2013.json");
 
+pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT: &str =
+    include_str!("../content/textbooks/english-primary-pep-grade6-lower-project.json");
+
 const PEP_GRADE6_LOWER_2013_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1417c7bc-52d9-4c4d-92fd-796a92a6d275&catalogType=tchMaterial&subCatalog=dzjc";
 
 pub const ENGLISH_JUNIOR_YILIN_GRADE9_LOWER_2013: &str =
@@ -1906,6 +1909,133 @@ struct EnglishTextbookLesson {
     review_of: Option<String>,
     canonical_review: Option<EnglishCanonicalWordReview>,
     lexical_review: Option<String>,
+}
+
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct EnglishProject {
+    edition: String,
+    volume: String,
+    source: String,
+    unit: String,
+    reference: String,
+    reference_type: String,
+    lessons: Vec<EnglishProjectLesson>,
+}
+
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct EnglishProjectLesson {
+    section: String,
+    topic: String,
+    outcome: String,
+    requirements: BTreeSet<String>,
+    questions: [String; 2],
+    listening: bool,
+    classroom_evidence: String,
+}
+
+pub fn english_pep_grade6_lower_project(graph: &Catalog) -> Result<usize> {
+    let project: EnglishProject = serde_json::from_str(ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT)?;
+    ensure!(
+        project.edition == "人教版 PEP（三年级起点·新教材）"
+            && project.volume == "六年级下册"
+            && project.source == "en-comp-2025"
+            && project.unit == "Unit 1 Happy together · 配套项目"
+            && project.reference_type == "publisher_pilot"
+            && project.reference
+                == "https://www.pep.com.cn/xw/zt/hd/12/djtjc/202409/t20240913_1995521.html"
+            && project.lessons.len() == 10,
+        "人教版 PEP 六下配套项目的册次、来源、栏目或数量不符"
+    );
+    let standards: BTreeMap<String, Vec<Requirement>> =
+        serde_json::from_str(include_str!("../content/standards/english.json"))?;
+    let requirements: BTreeMap<_, _> = standards[&project.source]
+        .iter()
+        .map(|row| (row.section.as_str(), row))
+        .collect();
+    let mut sections = BTreeSet::new();
+    let mut questions = BTreeSet::new();
+    let mut recordings = BTreeSet::new();
+    let section_prefix = format!("{} · ", project.unit);
+    for lesson in &project.lessons {
+        let section = lesson
+            .section
+            .strip_prefix(&section_prefix)
+            .context("配套项目栏目缺少项目单元")?;
+        ensure!(
+            !section.trim().is_empty()
+                && sections.insert(lesson.section.as_str())
+                && !lesson.outcome.trim().is_empty()
+                && !lesson.classroom_evidence.trim().is_empty()
+                && !lesson.requirements.is_empty(),
+            "配套项目缺少唯一栏目、课标或课堂取证 {}",
+            lesson.section
+        );
+        let topic = graph
+            .topics
+            .get(&lesson.topic)
+            .with_context(|| format!("配套项目缺少知识点 {}", lesson.topic))?;
+        let location = format!("人教社试教项目配套 · {section}");
+        let placement_matches = topic.editions.iter().any(|scope| {
+            scope.name == project.edition
+                && scope.volume == project.volume
+                && scope.location == location
+                && scope.unit.as_deref() == Some(project.unit.as_str())
+                && scope.chapter.as_deref() == Some(lesson.section.as_str())
+                && scope.grade == Some(6)
+                && scope.grade_range.is_none()
+                && scope.band.as_deref() == Some("小学")
+                && scope.reference.as_deref() == Some(project.reference.as_str())
+                && scope.reader.as_deref() == Some(project.reference.as_str())
+                && scope.diagnostic_questions == lesson.questions
+        });
+        ensure!(
+            topic.subject == "英语"
+                && topic.band == "小学"
+                && topic.source == project.source
+                && placement_matches,
+            "配套项目缺少同册同题组的选练入口 {}",
+            lesson.section
+        );
+        for section in &lesson.requirements {
+            let row = requirements
+                .get(section.as_str())
+                .with_context(|| format!("配套项目未登记课标 {section}"))?;
+            ensure!(
+                section.starts_with("二级 ")
+                    && row
+                        .topics
+                        .as_ref()
+                        .is_some_and(|ids| ids.contains(&topic.id))
+                    && lesson.questions.iter().all(|id| row.questions.contains(id)),
+                "配套项目的知识点或题组与课标不符 {section} {}",
+                lesson.section
+            );
+        }
+        for (id, transfer) in lesson.questions.iter().zip([false, true]) {
+            let question = graph
+                .questions
+                .get(id)
+                .with_context(|| format!("配套项目缺少诊断题 {id}"))?;
+            ensure!(
+                question.topic == topic.id
+                    && !question.preview
+                    && question.transfer == transfer
+                    && question.audio.is_some() == lesson.listening
+                    && questions.insert(id),
+                "配套项目的题型、录音或知识点不符 {id}"
+            );
+            if let Some(name) = question.audio.as_deref() {
+                ensure!(
+                    recordings.insert(name) && crate::audio::wav(name).is_some(),
+                    "配套项目的录音缺失或重复 {name}"
+                );
+            }
+        }
+    }
+    ensure!(recordings.len() == 4, "配套项目应有 4 段听辨录音");
+    Ok(sections.len())
 }
 
 #[derive(Deserialize)]
