@@ -3017,3 +3017,26 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao7-lower-school-phonics-th-ch-transfer.wav` | Group one: chair, teacher. Group two: ship, brush. Group three: that, brother. |
 | `english-jijiao7-lower-school-phonics-x-basic.wav` | Group one: box, six. Group two: rice, nice. Group three: pack, pick. |
 | `english-jijiao7-lower-school-phonics-x-transfer.wav` | Group one: fox, next. Group two: bus, pass. Group three: take, back. |
+
+### 冀教版七下第 3–4 单元
+
+以下 16 段英语听辨为 Knowhow 独立编写，用同一 LJSpeech medium 美式音色及 Piper 1.8.0 合成。对话读出说话者姓名，便于核对各方给出的信息。音节和重音使用与课文不同的常用词复测。
+
+| 文件 | 脚本 |
+| --- | --- |
+| `english-jijiao7-lower-club-date-hear-basic.wav` | Mina: Would you like to play chess on Tuesday? Jay: I have a class on Tuesday. How about Wednesday? Mina: The room is booked on Wednesday. Thursday is free. Jay: Thursday is good. Let's meet then. |
+| `english-jijiao7-lower-club-date-hear-transfer.wav` | Yao: Can we play chess on Wednesday, Bo? Bo: I have orchestra practice on Wednesday. Could we play on Friday? Yao: I’m free on Friday. Bo: Great. See you on Friday. |
+| `english-jijiao7-lower-club-hear-grid-basic.wav` | Dev: I have a swimming lesson on Tuesday. Ana: My school play practice is on Thursday. We’re both free on Saturday. Dev: Let’s play chess on Saturday. |
+| `english-jijiao7-lower-club-hear-grid-transfer.wav` | Leo: My workshop is on Monday. Yao: My match is on Wednesday. Could we play chess on Thursday? Leo: Maybe. I still need to check whether the room is free. |
+| `english-jijiao7-lower-activities-phonics-ay-basic.wav` | Group one: day, play. Group two: sky, fly. Group three: pet, pen. |
+| `english-jijiao7-lower-activities-phonics-ay-transfer.wav` | Group one: train, stay. Group two: said, toy. Group three: book, look. |
+| `english-jijiao7-lower-activities-phonics-ng-th-basic.wav` | Group one: reading, skating. Group two: read, skate. Group three: ran, ten. |
+| `english-jijiao7-lower-activities-phonics-ng-th-transfer.wav` | Group one: three, thin. Group two: these, mother. Group three: train, tree. |
+| `english-jijiao7-lower-friendship-speaker-hear-basic.wav` | Teacher: Can friends enjoy different things? Rui: Friends may enjoy the same sport. Anya: My friend likes football, and I like drawing. She still waits while I finish my picture. |
+| `english-jijiao7-lower-friendship-speaker-hear-transfer.wav` | Lei: My friend and I both like cooking. Jo: Mine likes chess while I prefer dance. Yesterday she still helped me practise a talk. |
+| `english-jijiao7-lower-friendship-summary-hear-basic.wav` | Yan: My friend and I both like badminton. We meet in the music room on Tuesdays. When I was upset, she waited and listened while I spoke. |
+| `english-jijiao7-lower-friendship-summary-hear-transfer.wav` | Nao: I like acting. My friend likes drawing. Yesterday I couldn’t find my script. She checked the stage with me and helped me find it. |
+| `english-jijiao7-lower-friend-stress-first-basic.wav` | Group one: team, help. Group two: kindness, quiet. Group three: return, alone. |
+| `english-jijiao7-lower-friend-stress-first-transfer.wav` | Group one: paper, open. Group two: arrive, enjoy. Group three: map, turn. |
+| `english-jijiao7-lower-friend-stress-second-basic.wav` | Group one: around, today. Group two: window, garden. Group three: chair, close. |
+| `english-jijiao7-lower-friend-stress-second-transfer.wav` | Group one: belong, again. Group two: winter, story. Group three: light, friend. |

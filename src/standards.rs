@@ -1373,6 +1373,8 @@ const JIJIAO_GRADE7_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
     units: &[
         ("Unit 1 A trip to the Silk Road", (1, 14, 29)),
         ("Unit 2 School life", (15, 28, 30)),
+        ("Unit 3 After-school activities", (29, 42, 31)),
+        ("Unit 4 My friends", (43, 56, 33)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[],
@@ -2310,13 +2312,15 @@ pub fn english_jijiao_grade7_upper(graph: &Catalog) -> Result<usize> {
 pub fn english_jijiao_grade7_lower(graph: &Catalog) -> Result<usize> {
     let book = serde_json::from_str(ENGLISH_JUNIOR_JIJIAO_GRADE7_LOWER)?;
     check_english_textbook_with_reference(graph, &book, &JIJIAO_GRADE7_LOWER, |page, reference| {
-        matches_textbook_image(JIJIAO_GRADE7_LOWER.asset, page + JIJIAO_GRADE7_LOWER.image_offset, reference)
-            // Page 2 is also available in the same edition's other official record.
-            || page == 2 && matches_textbook_image(
-                "f0c5df3c-b649-4309-8ce5-455914d9f15c.t/zh-CN/1741659201243",
-                9,
-                reference,
-            )
+        let image = page + JIJIAO_GRADE7_LOWER.image_offset;
+        matches_textbook_image(JIJIAO_GRADE7_LOWER.asset, image, reference)
+            // These pages also have verified images in the same edition's other official record.
+            || matches!(page, 2 | 40)
+                && matches_textbook_image(
+                    "f0c5df3c-b649-4309-8ce5-455914d9f15c.t/zh-CN/1741659201243",
+                    image,
+                    reference,
+                )
     })
 }
 

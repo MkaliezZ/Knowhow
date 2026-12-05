@@ -303,7 +303,7 @@ async fn main() -> Result<()> {
                 verbs.with_pair, verbs.expected,
             );
             println!(
-                "冀教版七下前两个单元 {english_jijiao_grade7_lower} 个入口通过原页、现行课标与双型题证核验"
+                "冀教版七下前四个单元 {english_jijiao_grade7_lower} 个入口通过原页、现行课标与双型题证核验"
             );
             println!(
                 "冀教版八上：全册 {english_jijiao_grade8_upper} 个入口通过原页、课标与双型题证核验"
