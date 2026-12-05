@@ -1,8 +1,8 @@
 # 冀教版初中英语八年级下册逐页对照
 
-河北教育出版社，封面标记 2024 年审定。国家平台条目更新于 2026 年 3 月 2 日。数字书影图号比印刷页大 7。已核对八个正文单元的印刷第 1–112 页。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bfb70cd2-c00a-4bad-a7c9-79683b7f7404&catalogType=tchMaterial&subCatalog=dzjc) · [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/1.jpg) · [目录上](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/5.jpg) · [目录下](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/6.jpg) · [附录目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/7.jpg)
+河北教育出版社，封面标记 2024 年审定。国家平台条目更新于 2026 年 3 月 2 日。数字书影图号比印刷页大 7。已核对印刷第 1–144 页的正文与综合复习，以及第 171–177 页的语法附录。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bfb70cd2-c00a-4bad-a7c9-79683b7f7404&catalogType=tchMaterial&subCatalog=dzjc) · [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/1.jpg) · [目录上](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/5.jpg) · [目录下](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/6.jpg) · [附录目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/7.jpg)
 
-112 个选练入口关联 57 个知识点和 26 项现行课标，配 224 道独立编写的诊断题，其中基础题和迁移题各 112 道。每个入口还登记了课堂取证方式。口头表达、观察日志和小组展示可由教师根据现场产出验收。 [题证与课堂取证](english-junior-jijiao-grade8-lower.json) · [32 段合成录音与原创台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语下册诊断录音)
+已登记 182 个选练入口，关联 68 个知识点和 31 项现行课标，配 364 道原创诊断题。基础题和迁移题各有 182 道。每个入口还登记了课堂取证方式。口头表达、观察日志和小组展示可由教师根据现场产出验收。 [题证与课堂取证](english-junior-jijiao-grade8-lower.json) · [48 段合成录音与原创台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语下册诊断录音)
 
 在学习页筛选「英语」「初中」「八年级」「冀教版初中英语（2024年审定）」「八年级下册」，再选单元或小节。`GET /api/practice/english-junior-jijiao-grade8-lower` 返回栏目、印刷页、课标索引与题号。API 组选练的 `unit` 可传完整 `section` 以定位单页。
 
@@ -163,6 +163,131 @@
 
 正文练习对照 2025 年修订的义教英语课标。教材第 49、63 页编排一般现在时和一般过去时被动语态。题组按八年级下册页面选练，语法条目按现行课标登记在九年级。第 91 页通过教材中的限定性定语从句考查句子修饰范围，对照八年级理解性技能。
 
+## 综合复习 · Unit 1 Spring is coming!
+
+| 选练栏目 | 印刷页 | 诊断任务 |
+| --- | ---: | --- |
+| 听说 · 天气、条件与活动 | [113](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/120.jpg) | 听出天气变化和它触发的备选集合安排。 |
+| 词汇 · 按日期说明景象和活动 | [114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/121.jpg) | 借景象和记录日期选择适合的英文词组。 |
+| 语法 · 时间、原因和条件 | [114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/121.jpg) | 按语义选择从句连接词，判断它限定哪个动作。 |
+| 综合运用 · 核对对话中的地点与天气 | [115](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/122.jpg) | 用接续问句补足两地天气交流缺少的日期或地点。 |
+| 综合运用 · 对比春季习俗的范围 | [116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/123.jpg) | 从两份英文习俗卡提取做法、地点和材料归属。 |
+
+## 综合复习 · Unit 2 Safety
+
+| 选练栏目 | 印刷页 | 诊断任务 |
+| --- | ---: | --- |
+| 听说 · 保留地点、时间和信号来源 | [117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/124.jpg) | 从模拟事件通报中提取时间和地点，分开当事人见闻与后续通报。 |
+| 词汇 · 说明预防对象和影响 | [117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/124.jpg) | 由语境选 protect 或 stop 的搭配，保留措施要避免的结果。 |
+| 语法 · 区分持续背景与突发动作 | [118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/125.jpg) | 在同一时间线辨认已经开始的背景动作及随后插入的动作。 |
+| 语法与对话 · 两个同时进行的动作 | [119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/126.jpg) | 同时报告两组人在过去指定时段正在做的事。 |
+| 综合运用 · 通过追问补齐事件记录 | [119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/126.jpg) | 针对尚未给出的地点、时刻或状态提出追问。 |
+| 综合运用 · 读生活类比并限定推断 | [120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/127.jpg) | 从说明中辨认类比所描述的现象及其证据边界。 |
+
+## 综合复习 · Unit 3 Amazing sports
+
+| 选练栏目 | 印刷页 | 诊断任务 |
+| --- | ---: | --- |
+| 听说 · 古代与现代赛事来源 | [121](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/128.jpg) | 听赛事陈列说明，区分档案对应地点、时期和比赛项目。 |
+| 词汇 · 区分器材、结果与好处 | [122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/129.jpg) | 按成绩记录的单位和上下文选择表达体育结果的词。 |
+| 语法 · 截至现在的运动记录 | [122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/129.jpg) | 判断过去发生并关联当前的经历与有明确过去时间的结果。 |
+| 语法与对话 · 持续时间的起点与长度 | [123](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/130.jpg) | 用 since 或 for 表示从过去持续到现在的状态。 |
+| 综合运用 · 区分赛事事实和象征解释 | [124](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/131.jpg) | 在赛事材料中分开有日期的事实和组织方的符号说明。 |
+
+## 综合复习 · Unit 4 Rules make for a better life!
+
+| 选练栏目 | 印刷页 | 诊断任务 |
+| --- | ---: | --- |
+| 听说 · 听争议、解释与后续选择 | [125](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/132.jpg) | 从口头对话提取行为争议与达成的后续行动。 |
+| 词汇 · 场景和行为要求 | [126](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/133.jpg) | 根据场所和对象确定给定提示的适用范围。 |
+| 语法 · 用现在时被动说明常规 | [126](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/133.jpg) | 识别常规说明中的被处理对象与执行人。 |
+| 综合运用 · 把标识和目的放在一起 | [127](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/134.jpg) | 从对话确认标识对应的场所、动作和材料提供的目的。 |
+| 综合运用 · 地点、来源与参观提示 | [128](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/135.jpg) | 读展签和公示分别定位文物信息与给访客的规则。 |
+
+## 综合复习 · Unit 5 Great inventions
+
+| 选练栏目 | 印刷页 | 诊断任务 |
+| --- | ---: | --- |
+| 听说 · 区分路线、用途与记录 | [129](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/136.jpg) | 从设施介绍提取通达范围和解决的实际需求。 |
+| 词汇 · 按语境选择物件作用 | [130](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/137.jpg) | 根据叙述中的作用选择词汇并识别尚未验证的功能。 |
+| 语法 · 报告过去怎样处理物件 | [130](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/137.jpg) | 根据明确时间将英文被动句用于过去的制作或测试。 |
+| 综合运用 · 用试验记录解释改动 | [131](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/138.jpg) | 从步骤资料归纳设计问题、变化和观测结果。 |
+| 综合运用 · 分开简介、证据和想要的功能 | [132](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/139.jpg) | 区别技术原理的材料解释和自己打算开发的用途。 |
+
+## 综合复习 · Unit 6 I love literature!
+
+| 选练栏目 | 印刷页 | 诊断任务 |
+| --- | ---: | --- |
+| 听说 · 作品偏好与论据 | [133](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/140.jpg) | 根据口述保持作品类型、人物和本人理由的对应关系。 |
+| 词汇 · 按目的选择摘要与推荐 | [133](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/140.jpg) | 按语境辨认 summary、opening 等阅读文体词所指的任务。 |
+| 语法 · 根据原问题填入宾语从句 | [134](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/141.jpg) | 使用陈述语序转述实际未解答的时间、地点或原因。 |
+| 综合运用 · 由景物和动作解释情节 | [135](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/142.jpg) | 从自编叙事的景物及人物动作选取能支持解释的细节。 |
+| 综合运用 · 重述转折和关键线索 | [136](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/143.jpg) | 依据动作先后，把动机变化、行动和后果连成可复述的顺序。 |
+
+## 综合复习 · Unit 7 The value of money
+
+| 选练栏目 | 印刷页 | 诊断任务 |
+| --- | ---: | --- |
+| 听说 · 听活动分担与金额 | [137](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/144.jpg) | 区分口头计划中的总价、单人分担和学校承担额。 |
+| 词汇 · 从上下文区分预算与追加资金 | [138](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/145.jpg) | 在英文记录中把新增金额、现有余额和花费写进对应栏。 |
+| 语法 · 核对限定范围 | [138](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/145.jpg) | 用限定性从句找出准确对应的对象及所述特征。 |
+| 综合运用 · 用叙事对象补全文段 | [139](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/146.jpg) | 从段落和角色目标判断哪个物品受限制，哪段描述支撑判断。 |
+| 综合运用 · 从账目核对故事的结局 | [140](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/147.jpg) | 按故事中的收入和既定开支核算可支配余额。 |
+
+## 综合复习 · Unit 8 Natural disasters
+
+| 选练栏目 | 印刷页 | 诊断任务 |
+| --- | ---: | --- |
+| 听说 · 辨认通报来源与作者建议 | [141](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/148.jpg) | 在模拟通报中区分发布范围、目前状态及作者意见。 |
+| 词汇 · 合在状态和所属范围中用词 | [141](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/148.jpg) | 在模拟灾害文本中正确使用 closed、under review 等词组表达状态。 |
+| 语法 · 用组成成分辨认合成词 | [142](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/149.jpg) | 用两个成分和当前语境核对合成词整体所指。 |
+| 语法 · 按语境辨别形容词及否定 | [143](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/150.jpg) | 先判断句子所需词性和含义，再通过前缀或后缀验证。 |
+| 综合运用 · 阅读公益记录中的角色和结果 | [143](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/150.jpg) | 区分公开活动办成了什么和材料有何学习效果证据。 |
+| 综合运用 · 用材料支撑志愿动机与总结 | [144](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/151.jpg) | 从模拟志愿故事中提取本人动机和有来源的活动总结。 |
+
+## 附录语法
+
+| 选练栏目 | 印刷页 | 诊断任务 |
+| --- | ---: | --- |
+| 状语从句 · when 定位背景和将来触发 | [171](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/178.jpg) | 判断 when 从句给出事件发生的时间，或触发后续安排的条件。 |
+| 状语从句 · while 和 as 标记同时 | [171](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/178.jpg) | 根据上下文辨认同时进行的动作和同步变化。 |
+| 状语从句 · because 标示原因 | [171](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/178.jpg) | 确定 because 引导的原因和主句中的结果。 |
+| 过去进行时 · was、were 和现在分词 | [172](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/179.jpg) | 根据主语和过去时间选择 was 或 were 以及动词的 -ing 形式。 |
+| 过去进行时 · 定时背景与插入事件 | [172](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/179.jpg) | 把持续动作放在背景中，再标注后发生的事件。 |
+| 现在完成时 · 经历与现在的联系 | [172](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/179.jpg) | 选择 have 或 has 加过去分词表达截至当前的相关经历。 |
+| 现在完成时 · since 起点与 for 时长 | [173](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/180.jpg) | 区分持续状态的开始时间和持续量。 |
+| 现在完成时 · 陈述、否定和简短应答 | [173](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/180.jpg) | 用助动词判断问句和短答，区分 already 与 yet。 |
+| 被动语态 · 主语、承受者与 by 短语 | [173](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/180.jpg) | 在主动和被动改写中保留已经给出的动作对象、时间和需要保留的执行者。 |
+| 被动语态 · 例行处理和既成记录 | [174](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/181.jpg) | 用 is、are、was、were 表达现在常规或过去完成的处理。 |
+| 被动语态 · 不及物和系动词的界限 | [174](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/181.jpg) | 区分有明确承受者的动作和不适用同样被动改写的发生或状态。 |
+| 被动语态 · 保留后续动作的不定式 | [174](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/181.jpg) | 把 make 或 hear 的结构改成被动时准确保留相关动作。 |
+| 被动语态 · 接收人、物品和介词 | [174](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/181.jpg) | 改写给与或带介词的动作时保留物品方向和实际关系。 |
+| 宾语从句 · 转述内容还是未知问题 | [174](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/181.jpg) | 区分 that 陈述和 whether 引出的待确定信息。 |
+| 宾语从句 · 保留特殊问句的未知项 | [175](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/182.jpg) | 把直接的 what、where、whose 问句放在宾语位置，并采用陈述语序。 |
+| 宾语从句 · 从形容词后内容读出判断 | [175](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/182.jpg) | 从 sure、afraid 等表达后找出说话人的判断或顾虑。 |
+| 宾语从句 · 跟在介词后的内容 | [175](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/182.jpg) | 按句义辨认介词后从句表示的事情、地点或未决问题。 |
+| 定语从句 · 找到被修饰名词和范围 | [175](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/182.jpg) | 找出从句所描述的名词，判断它选定的是全部还是一部分。 |
+| 定语从句 · 从句里的主语与宾语 | [176](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/183.jpg) | 在限制性从句里辨认关系词作主语或宾语，并解释何时能省略。 |
+| 定语从句 · 逗号后的补充说明 | [176](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/183.jpg) | 从逗号和先行项判断从句是补充已指明对象还是缩小选择范围。 |
+| 定语从句 · 看清带介词的对象关系 | [176](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/183.jpg) | 读出介词与关系词合用时原有的地点、对象或范围关系。 |
+| 构词 · 结合成分和用法解释合成词 | [176](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/183.jpg) | 用构成词和当前语境解释名词、形容词等合成形式。 |
+| 构词 · 不定代词的组成和指代 | [176](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/183.jpg) | 用 some、any、no 与人或物成分之间的组合确定候选及其范围。 |
+| 构词 · self 与 selves 的指向 | [176](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/183.jpg) | 按单复数确定反身词形式，区分动作回到本人和强调亲自完成。 |
+| 派生 · 否定前缀与基本词 | [177](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/184.jpg) | 结合词根与整句限定判断前缀表达的是何种否定。 |
+| 派生 · 前缀改变词义或形成动词 | [177](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/184.jpg) | 依据句子需要的动作，判断前缀增加的变化含义。 |
+| 派生 · 人员名词与活动名词 | [177](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/184.jpg) | 用后缀和句法位置辨认人员、动作过程或状态。 |
+| 派生 · 区分性质、程度和动作方式 | [177](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/184.jpg) | 借后缀与句子位置区分形容词和副词，检查 -ly 的实际词性。 |
+
+综合复习的听说、词汇、语法和语篇运用分别登记。附录中的定语从句题用于辨认修饰范围、关系词的句法位置和相关细节。不及物、感官系动词及带介词的被动改写按教材原页以专项练习呈现。
+
 ## 待登记范围
 
-综合复习第 113–144 页和附录第 145–177 页共 65 页待逐页登记。附录包含单元词表、A–Z、专名、常用表达、语音语法和不规则动词。
+印刷第 145–170 页共 26 页待逐项登记。已核对这些栏目的首尾页。
+
+| 栏目 | 印刷页 |
+| --- | --- |
+| 分单元词表 | [145](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/152.jpg)–[153](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/160.jpg) |
+| A–Z 词表 | [154](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/161.jpg)–[163](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/170.jpg) |
+| 专名表 | [164](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/171.jpg)–[165](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/172.jpg) |
+| 常用结构与表达 | [166](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/173.jpg)–[168](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/175.jpg) |
+| 不规则动词 | [169](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/176.jpg)–[170](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/177.jpg) |

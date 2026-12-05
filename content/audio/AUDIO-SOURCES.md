@@ -2718,3 +2718,26 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao8-lower-disaster-terms-listen-transfer.wav` | The library route change belongs to the drill example only. The recording does not report an actual street closure or an outdoor meeting. |
 | `english-jijiao8-lower-disaster-updates-listen-basic.wav` | Here is a practice bulletin. Park staff confirm that the lower path is closed. They will check the upper paths later and have given no reopening time. |
 | `english-jijiao8-lower-disaster-updates-listen-transfer.wav` | This is a drill message. A new check of the footbridge is planned for two o'clock. The exercise does not confirm when the bridge will reopen. |
+
+### 第 113–144 页综合复习录音
+
+每个复习单元有一组基础与迁移听辨。台词独立编写，英式配音使用 eSpeak NG。
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-jijiao8-lower-review-spring-weather-listen-basic.wav` | Our plan is to look for new leaves by the pond. If the rain begins, we will use the notes and photographs in the classroom instead. |
+| `english-jijiao8-lower-review-spring-weather-listen-transfer.wav` | The west gate is closed, as confirmed by the school office this morning. Meet at the library desk instead, and bring your observation sheet. |
+| `english-jijiao8-lower-review-safety-incident-listen-basic.wav` | This is a practice bulletin. The first note was at two ten in the north corridor. A second note came from the music room at two twenty. |
+| `english-jijiao8-lower-review-safety-incident-listen-transfer.wav` | A visitor left before the second notice. The hall attendant has just confirmed which entrance is currently open. Use that update for this practice record. |
+| `english-jijiao8-lower-review-sport-history-listen-basic.wav` | This old picture shows a running event in the old field. The same album also has a later photograph of the new swimming pool. |
+| `english-jijiao8-lower-review-sport-history-listen-transfer.wav` | The old field hosted several races. When the new sports hall opened, its first official event was a table tennis tournament. |
+| `english-jijiao8-lower-review-rules-action-listen-basic.wav` | Mila said, I was standing near Desk A when you arrived. The helper replied, your form is handled at Desk B. Mila said, all right, I will wait for my turn there. |
+| `english-jijiao8-lower-review-rules-action-listen-transfer.wav` | The extra desk is open to anyone collecting the small white forms. Other visitors can wait at the usual counter. |
+| `english-jijiao8-lower-review-invention-route-listen-basic.wav` | The model railway runs between Hill Station and Lake Village. It was built to help people reach the village without using the long main road. |
+| `english-jijiao8-lower-review-invention-route-listen-transfer.wav` | The crossing trial copies an old bridge design. The new design has a marked part for walkers and another part for delivery carts, to keep their spaces separate. |
+| `english-jijiao8-lower-review-literature-review-listen-basic.wav` | My name is Mina, and I like reading short plays most. Rory said his favourite books were travel guides, but today he picked a poem from the stack. |
+| `english-jijiao8-lower-review-literature-review-listen-transfer.wav` | Ivy chose the script because the characters explain a change in their own words. Jay said he chose it because he wanted to look at how the two scenes were organised. |
+| `english-jijiao8-lower-review-money-trip-cost-listen-basic.wav` | The visit costs one hundred yuan in total. The school pays thirty yuan, and seven members will each pay ten yuan. |
+| `english-jijiao8-lower-review-money-trip-cost-listen-transfer.wav` | The venue fee is one hundred yuan, and the school will cover sixty of it. The student group needs to raise the rest. |
+| `english-jijiao8-lower-review-disaster-opinion-listen-basic.wav` | This is a practice update from the teacher. Today's exercise starts at two in Room B. The old case we read last week does not give a current location. |
+| `english-jijiao8-lower-review-disaster-opinion-listen-transfer.wav` | The teacher's log says the last drill was on Monday. In my opinion, a clearer route label might help in the next drill. That has not been tested yet. |
