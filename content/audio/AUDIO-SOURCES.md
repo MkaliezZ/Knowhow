@@ -2371,3 +2371,20 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-pep6-lower-2013-weekend-choices-transfer.wav` | Shall we meet at the field? I need a water bottle from the shop. OK. Meet at the shop first. |
 | `english-pep6-lower-2013-weekend-health-basic.wav` | Lee wanted to see the film. But Lee had a cold and slept at home instead. |
 | `english-pep6-lower-2013-weekend-health-transfer.wav` | Kit had a sore throat last night. Kit stayed home and rested. The football match was just a plan. |
+
+## 译林版初中英语九年级下册（2013 年审定）诊断录音
+
+新增 10 段为独立编写的听说练习，用 Piper 1.9.0 和 Cori medium 英式音色离线合成，文件为单声道、22,050 Hz、16 位 PCM WAV。声音素材来自 Cori Samuel 的 LibriVox 朗读，属于 Bakhturina、Lavrukhin、Ginsburg 与 Zhang 的 NVIDIA Hi-Fi TTS 数据集。另一段 read 听辨沿用项目已核录音。 [教材对照](../textbooks/english-junior-yilin-grade9-lower-2013.md) · [音色说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/cori/medium/MODEL_CARD) · [数据集与署名](https://www.openslr.org/109/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+| 录音文件 | 原创脚本 |
+| --- | --- |
+| `english-yilin9-lower-2013-call-summary-basic.wav` | Please hold. I'll put you through to the service desk. We haven't changed your show ticket. |
+| `english-yilin9-lower-2013-call-summary-transfer.wav` | The service desk now has your fault report. We haven't set a callback time yet, and no repair has been made. |
+| `english-yilin9-lower-2013-curie-cards-basic.wav` | The notes began in May. The team gave its first talk in June. The exhibition opened in July. |
+| `english-yilin9-lower-2013-curie-cards-transfer.wav` | Chen recorded the tests. Yao checked the final figures. A later poster included the names of both. |
+| `english-yilin9-lower-2013-japan-itinerary-basic.wav` | On Monday we visit the market. On Tuesday we visit the harbour. The garden is on Wednesday. |
+| `english-yilin9-lower-2013-japan-itinerary-transfer.wav` | We were going to the garden on Thursday. The plan has changed. Thursday is for the science centre; on Friday we'll go to the garden. |
+| `english-yilin9-lower-2013-mars-audio-views-basic.wav` | The plan has room for a lab. My main worry is getting a steady water supply for everyone. |
+| `english-yilin9-lower-2013-mars-audio-views-transfer.wav` | Mina says the extra space would help the team. Theo is worried that repairs may take a long time. |
+| `english-yilin9-lower-2013-show-details-basic.wav` | The robot show opens on Saturday. Hall B is next to the library. You can book a free ticket. |
+| `english-yilin9-lower-2013-show-details-transfer.wav` | The original slot was Saturday at four. It has moved to Sunday at two. We still meet in Hall B. The booking is free. |

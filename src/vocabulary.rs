@@ -20,6 +20,9 @@ const PEP_GRADE_6_UPPER_ASSET: &str = "9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh
 pub(crate) const PEP_GRADE_6_LOWER_2013_EDITION: &str = "人教版 PEP（三年级起点·2013年审定教材）";
 pub(crate) const PEP_GRADE_6_LOWER_2013_ASSET: &str =
     "1417c7bc-52d9-4c4d-92fd-796a92a6d275.t/zh-CN/1772437794166";
+pub(crate) const YILIN_GRADE_9_LOWER_2013_EDITION: &str = "译林版初中英语（2013年审定教材）";
+pub(crate) const YILIN_GRADE_9_LOWER_2013_ASSET: &str =
+    "92286669-0bc5-423e-844c-06c4eddffd2e.t/zh-CN/1772437837619";
 const PEP_GRADE_9_EDITION: &str = "人教版初中英语（新教材）";
 const PEP_GRADE_9_LOWER: &str = "九年级下册";
 const PEP_GRADE_9_LOWER_READER: &str = "https://www.sohu.com/a/1090222739_122740674";
@@ -370,6 +373,7 @@ pub struct Audit {
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
     pub pep_lower_grade_6_2013_verbs: AppendixLevel,
+    pub yilin_lower_grade_9_2013_verbs: AppendixLevel,
     pub pep_upper_grade_3_words: IndexedLexicon,
     pub pep_lower_grade_3_words: IndexedLexicon,
     pub pep_upper_grade_4_words: IndexedLexicon,
@@ -510,6 +514,12 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &PEP_LOWER_GRADE_6_2013_PAST_VERBS,
             include_str!("../content/textbooks/english-primary-pep-grade6-lower-2013-verbs.json"),
+        )?,
+        yilin_lower_grade_9_2013_verbs: audit_verb_inventory(
+            graph,
+            &terms,
+            &YILIN_LOWER_GRADE_9_2013_VERBS,
+            include_str!("../content/textbooks/english-junior-yilin-grade9-lower-2013-verbs.json"),
         )?,
         pep_upper_grade_3_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_3_WORDS)?,
         pep_lower_grade_3_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_3_WORDS)?,
@@ -2199,6 +2209,19 @@ const PEP_LOWER_GRADE_6_2013_PAST_VERBS: VerbAppendixBook = VerbAppendixBook {
     printed_entries: &[(69, 54)],
 };
 
+const YILIN_LOWER_GRADE_9_2013_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "译林版九下（2013 年审定）",
+    edition: YILIN_GRADE_9_LOWER_2013_EDITION,
+    grade: 9,
+    band: "初中",
+    volume: "九年级下册",
+    pages: VerbPageSource::EducationPlatform {
+        asset: YILIN_GRADE_9_LOWER_2013_ASSET,
+        offset: 1,
+    },
+    printed_entries: &[(66, 52), (67, 44)],
+};
+
 const PEP_LOWER_GRADE_9_VERBS: VerbAppendixBook = VerbAppendixBook {
     label: "人教版九下",
     edition: PEP_GRADE_9_EDITION,
@@ -3841,6 +3864,41 @@ mod tests {
                 ),
             )
             .is_err_and(|error| error.to_string().contains("缺少词形 speeded"))
+        );
+    }
+
+    #[test]
+    fn yilin_grade_nine_lower_keeps_both_printed_show_participles() {
+        let mut graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        assert_eq!(
+            report.yilin_lower_grade_9_2013_verbs.by_printed_page,
+            BTreeMap::from([(66, 52), (67, 44)])
+        );
+        let prefix = "english.irregular-verb-forms-in-three-positions.yilin9-lower-2013-verb-show";
+        for (suffix, expected) in [
+            ("basic", "show；showed；shown / showed"),
+            ("transfer", "shown / showed"),
+        ] {
+            let id = format!("{prefix}-{suffix}");
+            let crate::catalog::AnswerKey::Choice { options, correct } =
+                &mut graph.questions.get_mut(&id).unwrap().key
+            else {
+                panic!("show 的教材诊断题应为选择题");
+            };
+            assert_eq!(options[*correct], expected);
+            options[*correct] = expected.replace("shown / ", "");
+        }
+        assert!(
+            super::audit_verb_inventory(
+                &graph,
+                &report.terms,
+                &super::YILIN_LOWER_GRADE_9_2013_VERBS,
+                include_str!(
+                    "../content/textbooks/english-junior-yilin-grade9-lower-2013-verbs.json"
+                ),
+            )
+            .is_err_and(|error| error.to_string().contains("缺少词形 shown"))
         );
     }
 

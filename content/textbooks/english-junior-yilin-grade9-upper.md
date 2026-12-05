@@ -231,7 +231,7 @@
 
 不规则动词附录印刷第 154 页有 53 个词，第 155 页有 48 个词，101 个词已逐词核对三栏与已有题号。地名和文化条目题区分 Dunhuang、Digital Dunhuang、Belgium、Hollywood 等名称所指，另分栏核对世界图书与版权日和学校活动日期。词汇索引净增 26 项，既有词项的新语境也保留相应题号。 [UNESCO 关于世界图书与版权日的说明](https://www.unesco.org/en/fieldoffice/brasilia/expertise/book-day)
 
-国家平台当前目录中的译林版九年级下册为旧版，版权页注明 2014 年第 2 版、2025 年 12 月第 12 次印刷。新版人教 PEP 六下及新版人教英语九下的正式正文仍待核对。 [国家平台目录版本](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json) · [译林九下旧版版权页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/92286669-0bc5-423e-844c-06c4eddffd2e.t/zh-CN/1772437837619/transcode/image/3.jpg)
+国家平台在架的译林版九年级下册为 2013 年审定本。该册已逐页对照，学生可按独立版本选练，新版教材原页仍待核对。 [九年级下册在架版逐页对照](english-junior-yilin-grade9-lower-2013.md) [国家平台目录版本](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json) · [译林九下旧版版权页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/92286669-0bc5-423e-844c-06c4eddffd2e.t/zh-CN/1772437837619/transcode/image/3.jpg)
 
 ## 验收
 

@@ -2,7 +2,8 @@ use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
     PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, SENIOR_COUNTRY_NAMES,
     SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
-    SENIOR_SELECTIVE_VOCABULARY, matches_textbook_image,
+    SENIOR_SELECTIVE_VOCABULARY, YILIN_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_EDITION,
+    matches_textbook_image,
 };
 use anyhow::{Context, Result, bail, ensure};
 use serde::Deserialize;
@@ -1169,17 +1170,85 @@ pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_2013: &str =
 
 const PEP_GRADE6_LOWER_2013_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1417c7bc-52d9-4c4d-92fd-796a92a6d275&catalogType=tchMaterial&subCatalog=dzjc";
 
+pub const ENGLISH_JUNIOR_YILIN_GRADE9_LOWER_2013: &str =
+    include_str!("../content/textbooks/english-junior-yilin-grade9-lower-2013.json");
+
+const YILIN_GRADE9_LOWER_2013_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=92286669-0bc5-423e-844c-06c4eddffd2e&catalogType=tchMaterial&subCatalog=dzjc";
+
+struct EnglishTextbookVolume {
+    label: &'static str,
+    edition: &'static str,
+    title: &'static str,
+    band: &'static str,
+    grade: u8,
+    asset: &'static str,
+    image_offset: u16,
+    reader: &'static str,
+    units: &'static [(&'static str, (u16, u16, usize))],
+}
+
+const ENGLISH_PEP_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "人教 PEP 六下",
+    edition: PEP_GRADE_6_LOWER_2013_EDITION,
+    title: "六年级下册",
+    band: "小学",
+    grade: 6,
+    asset: PEP_GRADE_6_LOWER_2013_ASSET,
+    image_offset: 5,
+    reader: PEP_GRADE6_LOWER_2013_READER,
+    units: &[
+        ("Unit 1 How tall are you?", (2, 11, 11)),
+        ("Unit 2 Last weekend", (12, 21, 10)),
+        ("Unit 3 Where did you go?", (22, 31, 9)),
+        ("Unit 4 Then and now", (32, 41, 9)),
+        ("Recycle Mike's happy days", (42, 51, 11)),
+        ("附录歌曲", (52, 53, 4)),
+        ("附录词汇", (54, 56, 90)),
+        ("附录 A–Z", (57, 59, 90)),
+        ("附录常用表达", (60, 61, 4)),
+        ("附录谚语", (61, 61, 4)),
+        ("附录短剧", (62, 68, 6)),
+        ("附录不规则动词", (69, 69, 54)),
+        ("附录语音", (70, 71, 60)),
+    ],
+};
+
+const ENGLISH_YILIN_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "译林九下",
+    edition: YILIN_GRADE_9_LOWER_2013_EDITION,
+    title: "九年级下册",
+    band: "初中",
+    grade: 9,
+    asset: YILIN_GRADE_9_LOWER_2013_ASSET,
+    image_offset: 1,
+    reader: YILIN_GRADE9_LOWER_2013_READER,
+    units: &[
+        ("Unit 1 Asia", (6, 19, 14)),
+        ("Unit 2 Great people", (20, 33, 13)),
+        ("Project 1", (34, 35, 2)),
+        ("Unit 3 Robots", (36, 49, 13)),
+        ("Unit 4 Life on Mars", (50, 63, 12)),
+        ("Project 2", (64, 65, 2)),
+        ("附录不规则动词", (66, 67, 96)),
+        ("附录注释", (68, 73, 6)),
+        ("附录语法复查", (74, 79, 6)),
+        ("附录词汇", (80, 82, 184)),
+        ("附录 A–Z", (83, 85, 184)),
+        ("附录专名", (86, 87, 40)),
+    ],
+};
+
 #[derive(Deserialize)]
-struct EnglishPepBook {
+struct EnglishTextbook {
     edition: String,
     volume: String,
     source: String,
     reader: String,
-    lessons: Vec<EnglishPepLesson>,
+    lessons: Vec<EnglishTextbookLesson>,
 }
 
 #[derive(Deserialize)]
-struct EnglishPepLesson {
+struct EnglishTextbookLesson {
     unit: String,
     section: String,
     printed_pages: Vec<u16>,
@@ -1196,13 +1265,30 @@ pub fn english_pep_grade6_lower_2013(graph: &Catalog) -> Result<usize> {
 }
 
 fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<usize> {
-    let book: EnglishPepBook = serde_json::from_str(json)?;
+    check_english_textbook(graph, json, &ENGLISH_PEP_GRADE6_LOWER_2013)
+}
+
+pub fn english_yilin_grade9_lower_2013(graph: &Catalog) -> Result<usize> {
+    check_english_textbook(
+        graph,
+        ENGLISH_JUNIOR_YILIN_GRADE9_LOWER_2013,
+        &ENGLISH_YILIN_GRADE9_LOWER_2013,
+    )
+}
+
+fn check_english_textbook(
+    graph: &Catalog,
+    json: &str,
+    volume: &EnglishTextbookVolume,
+) -> Result<usize> {
+    let label = volume.label;
+    let book: EnglishTextbook = serde_json::from_str(json)?;
     ensure!(
-        book.edition == PEP_GRADE_6_LOWER_2013_EDITION
-            && book.volume == "六年级下册"
+        book.edition == volume.edition
+            && book.volume == volume.title
             && book.source == "en-comp-2025"
-            && book.reader == PEP_GRADE6_LOWER_2013_READER,
-        "人教 PEP 六下的册次、课标或原书版本不符"
+            && book.reader == volume.reader,
+        "{label}的册次、课标或原书版本不符"
     );
     let standards: BTreeMap<String, Vec<Requirement>> =
         serde_json::from_str(include_str!("../content/standards/english.json"))?;
@@ -1210,21 +1296,7 @@ fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<us
         .iter()
         .map(|row| (row.section.as_str(), row))
         .collect();
-    let units = BTreeMap::from([
-        ("Unit 1 How tall are you?", (2, 11, 11)),
-        ("Unit 2 Last weekend", (12, 21, 10)),
-        ("Unit 3 Where did you go?", (22, 31, 9)),
-        ("Unit 4 Then and now", (32, 41, 9)),
-        ("Recycle Mike's happy days", (42, 51, 11)),
-        ("附录歌曲", (52, 53, 4)),
-        ("附录词汇", (54, 56, 90)),
-        ("附录 A–Z", (57, 59, 90)),
-        ("附录常用表达", (60, 61, 4)),
-        ("附录谚语", (61, 61, 4)),
-        ("附录短剧", (62, 68, 6)),
-        ("附录不规则动词", (69, 69, 54)),
-        ("附录语音", (70, 71, 60)),
-    ]);
+    let units: BTreeMap<_, _> = volume.units.iter().copied().collect();
     let mut by_unit = BTreeMap::<_, (usize, BTreeSet<u16>)>::new();
     let mut unique = BTreeSet::new();
     let mut words = BTreeMap::new();
@@ -1234,7 +1306,7 @@ fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<us
         let unit = lesson.unit.as_str();
         let &(start, end, _) = units
             .get(unit)
-            .with_context(|| format!("未知 PEP 六下栏目 {unit}"))?;
+            .with_context(|| format!("未知 {label} 栏目 {unit}"))?;
         let first = *lesson
             .printed_pages
             .first()
@@ -1252,11 +1324,11 @@ fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<us
                     .windows(2)
                     .all(|pair| pair[0] + 1 == pair[1])
                 && matches_textbook_image(
-                    PEP_GRADE_6_LOWER_2013_ASSET,
-                    first + 5,
+                    volume.asset,
+                    first + volume.image_offset,
                     &lesson.reference
                 ),
-            "人教 PEP 六下 {section} 的栏目或原页不符"
+            "{label} {section} 的栏目或原页不符"
         );
         let checked = by_unit.entry(unit).or_default();
         checked.0 += 1;
@@ -1269,12 +1341,13 @@ fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<us
         ensure!(
             topic.subject == "英语"
                 && topic.source == book.source
-                && topic.band == "小学"
+                && topic.grade <= volume.grade
+                && (topic.band == volume.band || topic.band == "小学")
                 && topic.editions.iter().any(|placement| {
                     placement.name == book.edition
                         && placement.volume == book.volume
-                        && placement.band.as_deref() == Some("小学")
-                        && placement.grade == Some(6)
+                        && placement.band.as_deref() == Some(volume.band)
+                        && placement.grade == Some(volume.grade)
                         && placement.grade_range.is_none()
                         && placement.unit.as_deref() == Some(unit)
                         && placement.chapter.as_deref() == Some(section)
@@ -1282,7 +1355,7 @@ fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<us
                         && placement.reader.as_deref() == Some(book.reader.as_str())
                         && placement.diagnostic_questions == lesson.questions
                 }),
-            "人教 PEP 六下 {section} 的知识点或选练入口不符"
+            "{label} {section} 的知识点或选练入口不符"
         );
         for (id, transfer) in lesson.questions.iter().zip([false, true]) {
             let question = graph
@@ -1294,7 +1367,7 @@ fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<us
                     && !question.preview
                     && question.transfer == transfer
                     && (unit != "附录语音" || question.audio.is_some()),
-                "人教 PEP 六下 {section} 的题型、音频或知识点不符 {id}"
+                "{label} {section} 的题型、音频或知识点不符 {id}"
             );
         }
         for requirement in &lesson.requirements {
@@ -1305,7 +1378,7 @@ fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<us
                         .is_some_and(|topics| topics.contains(&topic.id))
                         && lesson.questions.iter().all(|id| row.questions.contains(id))
                 }),
-                "人教 PEP 六下 {section} 的课标题证不符 {requirement}"
+                "{label} {section} 的课标题证不符 {requirement}"
             );
         }
         let word_index = match unit {
@@ -1314,13 +1387,13 @@ fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<us
             _ => continue,
         };
         let (_, term) = section
-            .split_once(" · ")
+            .rsplit_once(" · ")
             .with_context(|| format!("{section} 缺逐词定位"))?;
         ensure!(
             word_index
                 .insert(term, (&lesson.topic, &lesson.questions))
                 .is_none(),
-            "人教 PEP 六下 {unit} 重复索引 {term}"
+            "{label} {unit} 重复索引 {term}"
         );
     }
     for (unit, (start, end, count)) in units {
@@ -1328,7 +1401,7 @@ fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<us
             by_unit.get(unit).is_some_and(|(actual, pages)| {
                 *actual == count && pages.iter().copied().eq(start..=end)
             }),
-            "人教 PEP 六下 {unit} 存在未覆盖的印刷页或栏目"
+            "{label} {unit} 存在未覆盖的印刷页或栏目"
         );
     }
     let placement_count = graph
@@ -1339,7 +1412,7 @@ fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<us
         .count();
     ensure!(
         words == alphabetical && placement_count == book.lessons.len(),
-        "人教 PEP 六下词表和 A–Z 的题组或全册入口不匹配"
+        "{label}词表和 A–Z 的题组或全册入口不匹配"
     );
     Ok(book.lessons.len())
 }

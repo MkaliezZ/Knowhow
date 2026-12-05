@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 9,548 个知识点和 73,332 道诊断题。15,928 条关系中有 3,510 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 9,549 个知识点和 73,924 道诊断题。15,934 条关系中有 3,514 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教语文 2025 年修订课标按六三学制逐条核对了一至九年级的 73 条编号学段要求及 4 段文化内容实施说明。每条配基础题、迁移题和课堂观察方法。识字积累、书法临摹、整本书阅读等表现由课堂和学习档案记录。[语文学段实作](content/practice/chinese-stages.md#一至九年级课标逐条对照)
 
@@ -150,6 +150,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 
 译林版初中英语九年级上册有 160 处可筛选栏目，关联 280 道唯一诊断题，涵盖 8 个单元、2 个项目和附录。24 个重点词项各有基础和迁移练习，附录 101 个不规则动词均可查题证。[译林九上逐页对照](content/textbooks/english-junior-yilin-grade9-upper.md)
 
+译林版英语九年级下册 2013 年审定在架版已核对印刷第 6–87 页。四个单元、两个项目和附录共 572 个入口，关联 15 项现行课标要求与 776 道去重题。单元词表和 A–Z 的 179 个词项、40 个专名、96 个不规则动词可逐项选练。新版待取得正式教材原页后对照。 [译林九下在架版逐页对照](content/textbooks/english-junior-yilin-grade9-lower-2013.md)
+
 人教版高中英语必修三册已登记 276 处可独立测评的栏目，覆盖正文、练习册和附录。351 道关联诊断题含 132 道新编题，三册的 111 个不同不规则动词均有题证。[人教版高中英语必修三册逐页对照](content/textbooks/english-senior-pep-required.md)
 
 人教版高中英语选择性必修四册现有 356 处可独立测评的栏目，覆盖正文、练习册和附录，关联 373 道题，为 47 条现行课标要求补充题证。高中人教版必修与选择性必修共七册均有逐页索引。[人教版高中英语选择性必修四册逐页对照](content/textbooks/english-senior-pep-selective.md)
@@ -173,6 +175,8 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 打开 `http://127.0.0.1:8799/` 使用学习界面。`GET /api/coverage` 给出当前覆盖统计，`GET /api/topics` 支持按学科、年级、教材和单元检索。诊断会话保存在启动命令指定的本地数据库中。答题接口的 `next.type` 标明选择题、数值题或短文本题（`choice`、`number`、`text`）。短文本继续用同一个接口提交 `answer` 字符串，按题中要求输入词、短语或短句。专门检测大写的题保留大小写判分。`GET /api/practice/english-preparatory` 提供一至二年级可选听做活动的录音、打印图卡和教师观察判据。[教师活动指南](content/practice/english-preparatory.md)
 
 `GET /api/practice/english-primary-pep-grade6-lower-2013` 返回人教 PEP 六年级下册在架版的原页、知识点、题号和现行课标定位。按该接口给出的版本、册次和 `lessons[].section`，以小学六年级启动选练。
+
+`GET /api/practice/english-junior-yilin-grade9-lower-2013` 返回译林九下在架版的原页、知识点和题号。按接口给出的版本、册次和 `lessons[].section`，以初中九年级发起诊断。
 
 `GET /api/practice/chinese-senior-references` 返回高中语文教学提示、课内外读物建议和古诗文背诵原页索引。`learning_contents` 可作课标学习范围，已配逐篇诊断的普通条目带有 `exercise.section` 和知识点 ID。「古代文论选段」每个分项的练习登记在 `selections[].exercise`。[高中语文课堂使用说明](content/practice/chinese-senior-standards.md)
 
