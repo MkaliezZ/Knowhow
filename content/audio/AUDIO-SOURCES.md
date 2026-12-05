@@ -2691,3 +2691,30 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao8-lower-sport-favourite-listen-transfer.wav` | I have tried skating and swimming, said Lee. Han replied, I have tried basketball and swimming, but I haven't tried skating. |
 | `english-jijiao8-lower-sport-reasons-listen-basic.wav` | We planned to play outside. The outside court is wet, so our group will practise indoors. We still have the equipment and the scores. |
 | `english-jijiao8-lower-sport-reasons-listen-transfer.wav` | Before we start the relay, find out whether the coach has checked the route. We have already agreed on the team colours. |
+
+### 正文第 4–8 单元追加录音
+
+印刷第 44–45、58–59、72–73、86–87、100–101 页各配一组基础和迁移听辨。英文台词为独立编写，使用 eSpeak NG 英式合成配音。
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-jijiao8-lower-public-signs-listen-basic.wav` | This is the model shop. The photo room is next door, and a sign there says not to use a flash. You may read the display labels in the entrance hall. |
+| `english-jijiao8-lower-public-signs-listen-transfer.wav` | Please bring your bag inside, but do not leave it by the door. You can set it on the shelf next to your seat. |
+| `english-jijiao8-lower-public-sign-reasons-listen-basic.wav` | Put your wet umbrella in this tray so that the floor stays dry. Your bags can stay with you during the visit. |
+| `english-jijiao8-lower-public-sign-reasons-listen-transfer.wav` | Please keep food outside the reading room. Today there is one exception: the workshop leader has allowed snacks at the workshop table. |
+| `english-jijiao8-lower-inventions-listen-basic.wav` | Do loose cards ever fall while you are reading a recipe? Here is an example of a small invention. This clip holds recipe cards upright while you work. |
+| `english-jijiao8-lower-inventions-listen-transfer.wav` | The old labels slide off the boxes when they get wet. Our team is trying new labels to solve that problem. We will keep the same boxes for now. |
+| `english-jijiao8-lower-invention-idea-listen-basic.wav` | We have already made the lid wider. We want ten people to test the handle tomorrow. Right now we still have only one box. |
+| `english-jijiao8-lower-invention-idea-listen-transfer.wav` | The team has collected a piece of card and drawn a sketch. The next test will check whether the label is easy to see from the door. |
+| `english-jijiao8-lower-literature-types-listen-basic.wav` | Have you chosen your reading, Mina? Yes, I'll read a fable because it has a short story with a lesson. I will save the play for next week. |
+| `english-jijiao8-lower-literature-types-listen-transfer.wav` | Should we try a long play today? I think we need more time. Could we read a short poem together first? Good idea. Let's start this week with a short poem. |
+| `english-jijiao8-lower-lit-preferences-listen-basic.wav` | Ali said, I enjoy stories with open endings. Nora replied, I like it when a story ends with a clear lesson. |
+| `english-jijiao8-lower-lit-preferences-listen-transfer.wav` | Lee said, I picked this script for its lively dialogue. Pat said, I picked the same one because I need a script with only two parts. |
+| `english-jijiao8-lower-money-history-listen-basic.wav` | This paper ticket was first used in the local market in nineteen oh four. The museum added it to its collection many years later. |
+| `english-jijiao8-lower-money-history-listen-transfer.wav` | The original tokens must stay inside the glass case. You are welcome to pick up the copies laid out on the table. |
+| `english-jijiao8-lower-money-collector-listen-basic.wav` | There are six paper tickets in this box, according to the catalogue. I find paper tickets more interesting to look at than coins. |
+| `english-jijiao8-lower-money-collector-listen-transfer.wav` | Of the tokens in this box, I think the blue one is the most beautiful, said the collector. The museum has not given the tokens a ranking. |
+| `english-jijiao8-lower-disaster-terms-listen-basic.wav` | In this model display, days of rain made the river flow over its banks and cover the low road. The caption describes a flood. |
+| `english-jijiao8-lower-disaster-terms-listen-transfer.wav` | The library route change belongs to the drill example only. The recording does not report an actual street closure or an outdoor meeting. |
+| `english-jijiao8-lower-disaster-updates-listen-basic.wav` | Here is a practice bulletin. Park staff confirm that the lower path is closed. They will check the upper paths later and have given no reopening time. |
+| `english-jijiao8-lower-disaster-updates-listen-transfer.wav` | This is a drill message. A new check of the footbridge is planned for two o'clock. The exercise does not confirm when the bridge will reopen. |
