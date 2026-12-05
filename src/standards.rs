@@ -1644,8 +1644,21 @@ const FLTRP_SENIOR_SELECTIVE1: EnglishTextbookVolume = EnglishTextbookVolume {
     image_offset: 7,
     reader: FLTRP_SENIOR_SELECTIVE1_READER,
     indexed_units_only: false,
-    wordlist_name_pages: &[],
-    wordlist_pages: &[],
+    wordlist_name_pages: &[137, 138],
+    wordlist_pages: &[
+        (127, 55),
+        (128, 59),
+        (129, 57),
+        (130, 59),
+        (131, 36),
+        (132, 57),
+        (133, 54),
+        (134, 51),
+        (135, 52),
+        (136, 52),
+        (137, 51),
+        (138, 5),
+    ],
     units: &[
         ("Unit 1 Laugh out loud!", (1, 16, 11)),
         ("Unit 2 Onwards and upwards", (17, 32, 11)),
@@ -1655,6 +1668,9 @@ const FLTRP_SENIOR_SELECTIVE1: EnglishTextbookVolume = EnglishTextbookVolume {
         ("Unit 6 Nurturing nature", (81, 96, 11)),
         ("Project", (97, 102, 6)),
         ("Learning aid", (105, 126, 12)),
+        ("附录词汇", (127, 131, 266)),
+        ("附录 A–Z", (132, 136, 266)),
+        ("附录专名", (137, 138, 56)),
     ],
 };
 

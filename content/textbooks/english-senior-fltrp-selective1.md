@@ -1,8 +1,8 @@
 # 外研版高中英语选择性必修第一册逐页对照
 
-以国家平台在架书影为准，图片序号比印刷页码大 7。学习页选择英语、高中、十一年级、外研版高中英语（2019年审查通过）及选择性必修第一册，再选栏目。题证关联《普通高中英语课程标准（2017 年版 2025 年修订）》的 32 项条款。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c3d289ec-97ba-40f4-b068-1bd6a2405b11&catalogType=tchMaterial&subCatalog=dzjc) · [版本信息](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/c3d289ec-97ba-40f4-b068-1bd6a2405b11.json)
+以国家平台在架书影为准，图片序号比印刷页码大 7。学习页选择英语、高中、十一年级、外研版高中英语（2019年审查通过）及选择性必修第一册，再选栏目。题证关联《普通高中英语课程标准（2017 年版 2025 年修订）》的 33 项条款。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c3d289ec-97ba-40f4-b068-1bd6a2405b11&catalogType=tchMaterial&subCatalog=dzjc) · [版本信息](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/c3d289ec-97ba-40f4-b068-1bd6a2405b11.json)
 
-现有 84 个入口和 168 道独立编写的诊断题，关联 36 个知识点，其中 9 个新增。正文印刷第 1–96 页有 66 个入口，六个项目位于第 97–102 页，Learning aid 第 105–126 页有 12 个入口。词表、A–Z 和专名附录位于第 127–138 页，待逐项建立词汇诊断。第 103 页为附录目录，第 104 页为空白。 [教材栏目、课标与题号](english-senior-fltrp-selective1.json) · [听辨脚本](../audio/AUDIO-SOURCES.md#外研版高中英语选择性必修第一册诊断录音)
+全册 672 个入口、66 个知识点和 812 道去重诊断题。正文印刷第 1–96 页有 66 个入口，六个项目位于第 97–102 页，Learning aid 第 105–126 页有 12 个入口。第 127–138 页的词表、A–Z 和专名附录有 588 个入口。第 103 页为附录目录，第 104 页为空白。 [教材栏目、课标与题号](english-senior-fltrp-selective1.json) · [听辨脚本](../audio/AUDIO-SOURCES.md#外研版高中英语选择性必修第一册诊断录音)
 
 六段基础和六段迁移听辨用原创情境检查幽默转折、安慰、体育榜样、展览导览、野外观察和旅游协商。表演、写作和小组项目各列课堂取证要求。
 
@@ -10,7 +10,7 @@
 
 接口 `GET /api/practice/english-senior-fltrp-selective1` 返回当前栏目清单。用 `lessons[].section` 筛选具体选练入口。
 
-验收覆盖 124 张教材原页和 666 次真实 HTTP 请求，包括 84 个栏目筛选、基础题与迁移题作答和错题反馈、12 段录音完整及分段读取、8 条新增关系双端查询和 5 个旧版 SQLite 会话续答。
+正文、项目和 Learning aid 已核对 124 页，本轮补核 12 页词汇及专名附录。真实 HTTP 通过 4,771 次检查，覆盖全册 672 个入口的筛选、正确作答和错题反馈、12 段录音的完整及分段读取、3 条新增关系的双端查询、5 个上一版 SQLite 会话和 3 个本版会话的恢复及续答。
 
 ## Unit 1 Laugh out loud!
 
@@ -136,8 +136,23 @@
 | Unit 6 · 用地点、措施和观察理解工程背景 | 核对背景资料中地名、设施及保护措施作用范围。 | — | [第 124–125 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/131.jpg) |
 | Unit 6 · 核对遗产说明材料的用途与限度 | 从附录补充材料识别可以支持导览判断的条件与尚需验证的影响。 | — | [第 126 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/133.jpg) |
 
-## 词汇附录待对照原页
+## 单元词表、A–Z 和专名
 
-- 单元词表 [127 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/134.jpg) · [128 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/135.jpg) · [129 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/136.jpg) · [130 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/137.jpg) · [131 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/138.jpg)
-- A–Z [132 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/139.jpg) · [133 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/140.jpg) · [134 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/141.jpg) · [135 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/142.jpg) · [136 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/143.jpg)
-- 专名 [137 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/144.jpg) · [138 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/145.jpg)
+266 个词项可从单元词表或 A–Z 进入同一题组。按教材印刷标记区分 115 个标星扩展词。38 个人名和 18 个地名可各自选练基础题与迁移题。附录共关联 644 道去重诊断题，其中 508 道独立编写、136 道复用。
+
+词义以本册语境为准，例如在比赛材料中辨认 `net` 指球网，在投票材料中辨认 `favour` 指支持。专名练习要求核对名称所在的字段和地理层级。新增的三条跨学科关系把巴西区域图、孟德尔遗传证据和希腊化时期时间线分别用于英文图例或人物卡。 [加拉帕戈斯群岛资料](https://whc.unesco.org/en/list/1/) · [乌卢鲁国家公园资料](https://parksaustralia.gov.au/news/statement-uluru-kata-tjuta-national-park-board-management/) · [冻土定义](https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost)
+
+| 附录 | 教材原页 | 入口 |
+| --- | --- | ---: |
+| 单元词表 | [第 127 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/134.jpg) | 55 |
+| 单元词表 | [第 128 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/135.jpg) | 59 |
+| 单元词表 | [第 129 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/136.jpg) | 57 |
+| 单元词表 | [第 130 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/137.jpg) | 59 |
+| 单元词表 | [第 131 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/138.jpg) | 36 |
+| A–Z | [第 132 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/139.jpg) | 57 |
+| A–Z | [第 133 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/140.jpg) | 54 |
+| A–Z | [第 134 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/141.jpg) | 51 |
+| A–Z | [第 135 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/142.jpg) | 52 |
+| A–Z | [第 136 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/143.jpg) | 52 |
+| 专名 | [第 137 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/144.jpg) | 51 |
+| 专名 | [第 138 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/145.jpg) | 5 |
