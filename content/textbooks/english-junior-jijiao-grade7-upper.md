@@ -8,7 +8,9 @@
 
 第 3–4 单元继续对照印刷第 29–56 页，新增 38 个选练入口、76 道原创题和 20 段合成听辨。练习涉及按交流任务筛选自我介绍卡内容，从英文线索核对身体部位与设备用途，区分自述感受和已确认情况，描述多人同时进行的活动，以及按表头和本人说明核对姓名字段。
 
-截至第 56 页，共有 71 个入口、37 个知识点、31 项现行课标要求、142 道原创题和 36 段听辨。第 57–169 页共 113 页待逐页登记，包含第 5–8 单元、总复习与附录。
+第 5–6 单元对照印刷第 57–84 页，新增 38 个选练入口、13 个知识点、76 道原创题和 18 段合成听辨。题目考查动物观察与推断的区分、保护行动的证据、改道后的地标与入口、菜单与清单核对，以及 can 和 may 在不同对话角色中的用途。
+
+截至第 84 页，共有 109 个入口、53 个知识点、32 项现行课标要求、218 道原创题和 54 段听辨。待逐页登记的 85 页包括第 7–8 单元（第 85–112 页）、总复习（第 113–128 页）和附录（第 129–169 页）。
 
 | 印刷页 | 选练栏目 |
 | --- | --- |
@@ -68,3 +70,31 @@
 | [54](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/61.jpg) | Unit 4 My family · 文化 · 按姓名字段核对中英姓名顺序 |
 | [55](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/62.jpg) | Unit 4 My family · 文化 · 用表头与本人说明校正姓名栏 |
 | [56](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/63.jpg) | Unit 4 My family · 自评 · 听家人关系并沿关系核对称谓 / Unit 4 My family · 自评 · 从现时动作和实际帮助修订家庭介绍 |
+| [57](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/64.jpg) | Unit 5 Animal friends · 导入 · 根据学习任务挑选动物材料 |
+| [58](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/65.jpg) | Unit 5 Animal friends · Lesson 1 · 听出宠物归属、临时照护与意愿 |
+| [59](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/66.jpg) | Unit 5 Animal friends · Lesson 1 · 听出一种偏好及直接给出的理由 / Unit 5 Animal friends · Lesson 1 · 听辨 /f/ 和 /v/ 并照语境核对 / Unit 5 Animal friends · Lesson 1 · 核对结尾 /m/ 与 /n/ |
+| [60](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/67.jpg) | Unit 5 Animal friends · Lesson 2 · 按各自行动说明两个动物如何相互影响 |
+| [61](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/68.jpg) | Unit 5 Animal friends · Lesson 2 · 根据观察图区分先后与互助证据 |
+| [62](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/69.jpg) | Unit 5 Animal friends · Lesson 3 · 在现场对话里辨认许可与规则 / Unit 5 Animal friends · Lesson 3 · 区分观察、提问与猜测 |
+| [63](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/70.jpg) | Unit 5 Animal friends · Lesson 3 · 把正在发生的动作改成问句并确认 / Unit 5 Animal friends · Lesson 3 · 用问题在动作游戏里缩小猜测范围 |
+| [64](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/71.jpg) | Unit 5 Animal friends · Lesson 4 · 分开记录外形、地点、食物和本领 |
+| [65](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/72.jpg) | Unit 5 Animal friends · Lesson 4 · 把观察卡写成有依据的介绍 |
+| [66](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/73.jpg) | Unit 5 Animal friends · Lesson 5 · 把动物、所受威胁及后果连成证据链 |
+| [67](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/74.jpg) | Unit 5 Animal friends · Lesson 5 · 让海报保护行动对准材料里的威胁 |
+| [68](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/75.jpg) | Unit 5 Animal friends · 文化 · 把动物特征与材料所述功能配对 |
+| [69](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/76.jpg) | Unit 5 Animal friends · 文化 · 对照多项线索并标出未证实的推测 |
+| [70](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/77.jpg) | Unit 5 Animal friends · 自评 · 检查介绍中对动物能力与规则的表达 / Unit 5 Animal friends · 自评 · 从英语拟声词和语境核对动物 |
+| [71](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/78.jpg) | Unit 6 Let's go! · 导入 · 依据地点、行动及出行目标选信息 |
+| [72](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/79.jpg) | Unit 6 Let's go! · Lesson 1 · 听出路线的交通方式、地标和终点 |
+| [73](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/80.jpg) | Unit 6 Let's go! · Lesson 1 · 根据序号和方位在图上核对指路 / Unit 6 Let's go! · Lesson 1 · 听辨 /aɪ/ 与 /ɔː/ 的词项 / Unit 6 Let's go! · Lesson 1 · 听 /s/ 与相近声音后核对场所 |
+| [74](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/81.jpg) | Unit 6 Let's go! · Lesson 2 · 用展馆路线和展品目标确定首站 |
+| [75](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/82.jpg) | Unit 6 Let's go! · Lesson 2 · 向能核对路线的人追问并复述 / Unit 6 Let's go! · Lesson 2 · 按建筑照片和展馆主题配对 |
+| [76](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/83.jpg) | Unit 6 Let's go! · Lesson 3 · 比对原清单、添购项和核对结果 |
+| [77](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/84.jpg) | Unit 6 Let's go! · Lesson 3 · 按说话人分清请求、提议和许可 / Unit 6 Let's go! · Lesson 3 · 从提醒里核对允许、禁止与不同店员角色 |
+| [78](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/85.jpg) | Unit 6 Let's go! · Lesson 4 · 把菜单的份量、价格和点餐需要配齐 |
+| [79](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/86.jpg) | Unit 6 Let's go! · Lesson 4 · 区分确认下单、修改项和免费供应 |
+| [80](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/87.jpg) | Unit 6 Let's go! · Lesson 5 · 按同一字段比较地点和实际活动 |
+| [81](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/88.jpg) | Unit 6 Let's go! · Lesson 5 · 为指定读者写出能照着行动的地点卡 |
+| [82](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/89.jpg) | Unit 6 Let's go! · 文化 · 用城市、馆名和馆藏证据比较路线 |
+| [83](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/90.jpg) | Unit 6 Let's go! · 文化 · 根据展品内容推断以什么为主题 |
+| [84](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/91.jpg) | Unit 6 Let's go! · 自评 · 检查路线、请求和目的地介绍是否清楚 / Unit 6 Let's go! · 自评 · 从参观节奏短句听出动物和活动 |

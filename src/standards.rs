@@ -1318,6 +1318,8 @@ const JIJIAO_GRADE7_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
         ("Unit 2 Learning English is fun!", (15, 28, 17)),
         ("Unit 3 All about me", (29, 42, 19)),
         ("Unit 4 My family", (43, 56, 19)),
+        ("Unit 5 Animal friends", (57, 70, 19)),
+        ("Unit 6 Let's go!", (71, 84, 19)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[],

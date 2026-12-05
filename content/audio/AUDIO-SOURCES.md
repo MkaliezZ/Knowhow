@@ -2789,3 +2789,26 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao7-upper-family-t-d-listen-transfer.wav` | First. Put the card on the table. Second. Put the cart by the door. |
 | `english-jijiao7-upper-kinship-rhythm-listen-basic.wav` | My mother's sister helps out today. She shows me how to mend my kite. |
 | `english-jijiao7-upper-kinship-rhythm-listen-transfer.wav` | Kai is my dad's brother's child. We are learning to draw together. |
+
+印刷第 57–84 页的听辨以独立编写的英语台词制作，采用 eSpeak NG 合成语音。
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-jijiao7-upper-pet-care-status-listen-basic.wav` | I'm watching my cousin's cat until Friday. The cat belongs to my cousin, and I will take it home to her on Saturday. |
+| `english-jijiao7-upper-pet-care-status-listen-transfer.wav` | I'm Eli. This weekend I'm looking after our neighbour's dog. Someday I'd like a fish of my own. |
+| `english-jijiao7-upper-pet-preference-listen-basic.wav` | I'm Rae. When I'm ready to keep a pet, I'd like some fish because I enjoy watching them move quietly. |
+| `english-jijiao7-upper-pet-preference-listen-transfer.wav` | My name is Noor. I like watching birds in the garden, but my family hasn't decided to keep a bird. |
+| `english-jijiao7-upper-pet-fricative-listen-basic.wav` | Listen carefully. Fan. Van. Fan. Van. |
+| `english-jijiao7-upper-pet-fricative-listen-transfer.wav` | Please take the pet supplies to the van outside. The driver is waiting by the vehicle. |
+| `english-jijiao7-upper-pet-nasal-listen-basic.wav` | Listen to these words. Team. Teen. Team. Teen. |
+| `english-jijiao7-upper-pet-nasal-listen-transfer.wav` | What is the name of the volunteer team? We need the team's name for the booklet. |
+| `english-jijiao7-upper-animal-sound-word-listen-basic.wav` | A cow is standing in the field. Listen to the sound we write for it in the story. Moo. Moo. |
+| `english-jijiao7-upper-animal-sound-word-listen-transfer.wav` | A duck goes quack by the pond. Behind the gate a dog is barking. |
+| `english-jijiao7-upper-route-hear-landmarks-basic.wav` | Take the bus to Oak Street. When you get off, walk straight to the bakery. Turn left there to reach the bookshop. |
+| `english-jijiao7-upper-route-hear-landmarks-transfer.wav` | The bridge is still closed. Go past the clinic and turn right at the fountain. The reading hall is next to the clock. |
+| `english-jijiao7-upper-route-vowels-listen-basic.wav` | Listen. Light. Short. Late. |
+| `english-jijiao7-upper-route-vowels-listen-transfer.wav` | Here are four words from the route note. Sign. North. Stop. Map. |
+| `english-jijiao7-upper-route-s-listen-basic.wav` | Listen. See. She. See. She. |
+| `english-jijiao7-upper-route-s-listen-transfer.wav` | Wait on one of the seats by the help desk. You can sit there until the guide arrives. |
+| `english-jijiao7-upper-trip-zoo-listen-rhythm-basic.wav` | We see two ducks walking near the pool. Up in a tree, a monkey is reaching toward a branch. |
+| `english-jijiao7-upper-trip-zoo-listen-rhythm-transfer.wav` | Here are the parrots resting on a high perch. We have seen the parrots. Next we'll visit the goat field. |
