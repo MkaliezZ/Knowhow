@@ -1,0 +1,135 @@
+# 统编初中语文五四学制八年级下册逐项对照
+
+本册为人民教育出版社五四学制修订本，封面标注 2024 年国家教材委员会审核通过，ISBN 为 978-7-107-40580-8。国家平台教材版本记录显示 2026 年 3 月 2 日更新。对照印刷第 1–157 页，书影编号为印刷页加 7。后记、图片说明和封底用于核对版本。
+
+[国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03491549-8712-48a3-8fc8-5a616e6f492e&catalogType=tchMaterial&subCatalog=dzjc) · [平台版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/03491549-8712-48a3-8fc8-5a616e6f492e.json) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/1.jpg) · [版权页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/3.jpg) · [目录一](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/4.jpg) · [目录二](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/5.jpg) · [目录三](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/6.jpg) · [目录四](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/7.jpg) · [封底](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/167.jpg)
+
+全册关联义务教育语文 2025 年修订课标第四学段 38 项要求，涵盖科普阅读与证据、口头交流、整本书阅读、古诗文和跨学科学习。 [2025 年修订课标第四学段起始页](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=17)
+
+88 个选练入口覆盖 24 篇编号课文、5 次写作、演讲探究、两项专题、《经典常谈》《昆虫记》整本书阅读与 8 首课外古诗词。关联 40 个去重知识点和 176 道唯一诊断题，每个入口均有基础题与迁移题。两种学制书影逐页比对，155 页完全一致，2 页存在注释排版差异。复用 150 道已有题，另为民俗写作、科学判断、双轴图表、文言义项图、《经典常谈》阅读任务、演讲评议、自然史术语、同伴评语和主持讨论编写 26 道原创题。
+
+新增一个可单独练习的演讲评议知识点。7 条新增辅助关系含 5 条跨学科关系。数学课的坐标轴和尺度用于核对低碳宣传数据，科学课的昆虫形态用于查读术语，美术和音乐的观察、聆听方法用于民俗卡与演讲点评，道德与法治课的班级程序用于设计讨论规则。
+
+第 60 页图表的两类单位与年份已分别核对。单位运输工作量综合能耗在 2024 年比 2023 年略有回升。排放比较按两条折线各自的纵轴和标注读数。 [国家铁路局 2024 年铁道统计公报](https://www.nra.gov.cn/xwzx/zlzx/hytj/202506/t20250606_348988.shtml)
+
+用 `GET /api/practice/chinese-junior-pep-five-four-grade8-lower` 获取原页和课标依据。按学科 `语文`、学段 `初中`、年级 `8`、返回的 `edition`、`volume` 和 `lessons[].section` 选练。写作、整本书阅读、演讲和小组讨论可按观察项留存作品或交流记录。
+
+[机器可读索引](chinese-junior-pep-five-four-grade8-lower.json) · [五四学制八年级上册](chinese-junior-pep-five-four-grade8-upper.md)
+
+## 第一单元
+
+| 教材入口 | 印刷页 | 学习目标 | 课堂观察 |
+| --- | --- | --- | --- |
+| 第一单元 · 从生活事物进入地方文化 | [1](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/8.jpg) | 从人物、器物与声音提取具体线索，理解作品怎样表现地方的生活方式。 | 圈出两类民俗线索，注明所在场景，再说自己还想核实哪一步。 |
+| 阅读1 · 社戏 | [2–9](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/9.jpg) | 由看戏过程中的期待与落差解释回忆的情感重心，用伙伴行动支持理解。 | 画出等船、看戏、回程三步，在每一步圈一处同伴行为。 |
+| 社戏 · 沿途声色与回忆视点 | [5–8](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/12.jpg) | 沿行船视点追踪由远及近的声色，解释所见何以带着人物期待。 | 分角色读起航和返航的两段，标记视线与听觉变化。 |
+| 阅读2 · 回延安 | [10–16](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/17.jpg) | 从复沓、比兴及称呼理解诗歌的民歌节奏与重回旧地的亲切感。 | 选两小节试读，说明一处复沓和一处呼告带来的变化。 |
+| 回延安 · 并读回忆与时代材料 | [16](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/23.jpg) | 比较诗中重访与他人记录，区分亲历回忆、公共背景和写作者的情感取舍。 | 为三条背景材料注明日期、作者和它能支持的解释。 |
+| 阅读3 · 安塞腰鼓 | [17–20](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/24.jpg) | 通过句式长度、列举和停顿辨认描写的节奏变化及其感受。 | 同一句群分别作均匀和渐强朗读，指出哪一处理由来自文本。 |
+| 阅读4 · 灯笼 | [21–24](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/28.jpg) | 沿同一物件追踪叙述从童年生活到公共记忆的推进。 | 把各段灯笼出现的场合写成卡片，区别作用与写作者的联想。 |
+| 阅读综合实践 · 比较民俗的具体写法 | [25](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/32.jpg) | 把民俗活动记录与文学描写对读，举证声音、动作或物件在作品里的作用。 | 两人对照同一活动的观察表和文学片段，标出各自可证的内容。 |
+| 阅读综合实践 · 用家乡民俗卡表现具体场景 | [25](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/32.jpg) | 选取一处自己了解的传统活动，用可观察的声音、动作或器物表现当地生活及个人感受。 | 互看民俗卡，读者指出一个能想象到的细节和它怎样支持写作者的感受。 |
+| 写作 · 考虑目的和对象：建议与分享 | [26–28](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/33.jpg) | 给不同接收者选择可执行的请求、适当背景与表达方式。 | 用同一校内问题分别写给同桌和管理者，交叉检查所需信息。 |
+
+## 第二单元
+
+| 教材入口 | 印刷页 | 学习目标 | 课堂观察 |
+| --- | --- | --- | --- |
+| 第二单元 · 用证据解释自然现象 | [29](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/36.jpg) | 区分自然现象、证据和解释，带着一条可检查的问题进入科普材料。 | 为四篇文章分别写出作者想解释的现象和一种主要证据。 |
+| 阅读5 · 大自然的语言 | [30–33](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/37.jpg) | 把物候现象写成可比较的观察记录，按因素理解解释的次序。 | 用图表列出课文区分的影响因素，给每项注明比较条件。 |
+| 阅读6 · 阿西莫夫短文两篇 | [34–39](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/41.jpg) | 用证据与推断两栏理解两文怎样从不同线索解释过去的自然现象。 | 比较两文的证据种类和推断对象，给两条论证画箭头。 |
+| 科普 · 恐龙无处不有 | [34–36](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/41.jpg) | 从不同大陆的化石分布理解地理解释，并限定证据所能支持的结论。 | 把化石位置与古今两张地图配对，区分观察和由分布作出的推测。 |
+| 科普 · 被压扁的沙子 | [37–39](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/44.jpg) | 辨认矿物线索如何用于比较解释，区分线索支持与解释成立的范围。 | 画出发现、性质与结论的关系，并写还需哪种独立材料。 |
+| 阅读7 · 月亮是从哪里来的 | [40–44](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/47.jpg) | 辨认几种月球起源解释与各自困难，区分假说沿革、所据材料与待解问题。 | 为每种解释填上出发点、试图说明的材料及其尚存疑问。 |
+| 阅读8 · 时间的脚印 | [45–49](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/52.jpg) | 顺着岩石破碎、堆积与岩层证据阅读，区分作用过程与地史推断。 | 用三类箭头标变化、搬运和推断，注明山崖例子支持其中哪一环。 |
+| 阅读综合实践 · 从科学思维到独立查证 | [50–51](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/57.jpg) | 从多篇材料找出不同证据链，选择一条可以查证的问题说明研究限制。 | 让同伴按记录找到同一资料，交换还需要查的一个缺口。 |
+| 阅读综合实践 · 分开说明思路与查证方法 | [50](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/57.jpg) | 分别梳理文章怎样组织内容和作者借哪些记录或比较检验解释，把两类过程写进阅读表。 | 同伴从表里各找一条“文章先写什么”和“研究者怎样验证”，再与原段互查。 |
+| 阅读综合实践 · 按限定词辨科学判断的适用范围 | [51](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/58.jpg) | 比较表推测和确定程度的词语，复述时保留判断覆盖的对象与范围。 | 选择两句科学判断，圈出对象和限定词，再写删去限定后会造成的误读。 |
+| 写作 · 说明的顺序：随内容确定安排 | [52–54](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/59.jpg) | 根据说明目的选时间、空间或逻辑顺序，并用连接语明确层次。 | 把同一展品分别写成结构导览和制作简述，比较两种排序。 |
+| 绿水青山，低碳生活 · 查证与倡议 | [55–56](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/62.jpg) | 把校园调查中的可观察现象写成范围明确的低碳倡议。 | 核对一项现象的来源和条件，请建议接收者判断提议是否可执行。 |
+| 绿水青山，低碳生活 · 宣传海报与来源 | [56–58](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/63.jpg) | 以面向受众的图文组织低碳信息，用出处和可操作的建议支持宣传。 | 让试读同学读出行动、适用场合和资料出处，记录哪里需要改。 |
+| 绿水青山，低碳生活 · 宣传活动与现场反馈 | [56](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/63.jpg) | 制定有对象、分工和反馈方法的低碳宣传活动方案。 | 结束后访谈一位参与者，记录其理解到的行动与建议，再修改方案。 |
+| 绿水青山，低碳生活 · 阅读生态成就图表 | [59–60](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/66.jpg) | 核对统计对象、指标和年份，区分单位运输工作量能耗、能耗总量和实际波动。 | 分列图中的每单位指标和资料中的总量指标，写一条有年份、对象、单位以及变动方向的摘要。 |
+| 绿水青山，低碳生活 · 先读图例和两侧刻度再比较排放 | [60](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/67.jpg) | 在同图中按图例配对各序列的纵轴，再依据数值撰写比较句。 | 为两条折线分别写出指标名称、纵轴范围和一个年份的读数，让同伴核对读数与比较方法。 |
+
+## 第三单元
+
+| 教材入口 | 印刷页 | 学习目标 | 课堂观察 |
+| --- | --- | --- | --- |
+| 第三单元 · 对读古诗文的情景与愿望 | [61](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/68.jpg) | 从人物叙事、山水描写和抒情意象辨认作品所呈现的美好境界。 | 选两篇作双栏笔记，各标一件可见之物和它表达的愿望。 |
+| 阅读9 · 桃花源记 | [62–65](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/69.jpg) | 沿渔人的见闻和寻找过程体会理想生活的铺写与可望难即的结尾。 | 画入境、留宿、离境和再寻四段，标何时是渔人所见，何时是他人所说。 |
+| 阅读10 · 小石潭记 | [66–67](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/73.jpg) | 沿听声、见鱼、近观和环望理解游览视点与情感变化。 | 画游踪和心情两条线，引用一处所见解释情绪怎样变化。 |
+| 阅读11 · 核舟记 | [68–70](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/75.jpg) | 由整体尺寸进入舟上局部，理解空间位置和核对数量如何共同说明技艺。 | 用示意图标船头、船中、船尾和题名，回查局部与结尾合计。 |
+| 阅读12 · 《诗经》二首 | [71–73](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/78.jpg) | 对照两首诗的重复与局部变化，说明重章怎样推进求索和情感。 | 让同伴读出相同句群，标出换词后所在场景或行为发生的差异。 |
+| 诗经 · 关雎 | [71](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/78.jpg) | 联系起兴的景物和后续求取情节，说明声音与想象怎样服务诗意。 | 只用自写的两句话转述起兴与情感，让同伴确认有无误认故事结局。 |
+| 诗经 · 蒹葭 | [72–73](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/79.jpg) | 由水岸、露色与不断变化的追寻路径理解可望难即的感受。 | 做各章景物、行动和所望三栏，把变化处读给同伴听。 |
+| 阅读综合实践 · 用原文线索讨论美好境界 | [74](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/81.jpg) | 从本单元各篇选代表情景，说明美好境界如何由不同写法呈现。 | 给每次发言配一项作品实际细节，然后让同伴追问差异。 |
+| 阅读综合实践 · 为文言多义词建立有据的义项图 | [74](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/81.jpg) | 从句中搭配出发为同一文言词归类，在图表保留例句线索以及义项之间的联系。 | 任选一组课内用例做义项图，邀请同伴补一个例句并说明放在哪里。 |
+| 写作 · 学写读后感：从触动到论据 | [75–76](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/82.jpg) | 简述作品触发点，用相应内容和生活体验把感想写具体。 | 互审草稿，把作品所写、自己感想与生活例子分别标出。 |
+| 整本书阅读 · 《经典常谈》与知识性作品 | [77–80](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/84.jpg) | 用目录、导言与章节关系安排专题式阅读，追踪学术解释的出处。 | 按一个古籍问题选两篇作笔记，再把其中一条解释追到原典或可核参考书。 |
+| 经典常谈任务一 · 分栏记事实、观点与心得 | [80](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/87.jpg) | 按一种经典做分享笔记，分栏标明可查事实、导读作者的解释和个人理解。 | 同伴从分享稿抽一条内容，由讲述者指出在哪一栏、能回查到哪段。 |
+| 经典常谈任务二 · 用经典原文回证导读解释 | [80](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/87.jpg) | 带着导读提供的一个问题选读原典，用注释和上下文定出哪些理解得到支持。 | 交换原典短段及导读摘记，对照写出一处加深的理解和一处待问之处。 |
+| 经典常谈任务三 · 用亲读事例研讨读经典的意义 | [80](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/87.jpg) | 把关于阅读意义的主张和一小段真实阅读过程连起来，说明理解或提问方式怎样变化。 | 同伴在研讨记录中标出一条主张、一条具体的读书经历及一处需要进一步比较的意见。 |
+| 课外诵读 · 式微 | [81](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/88.jpg) | 用复沓与问句朗读，理解归与不归之间的张力。 | 试用两种重音读问句，并说明哪种更符合所在语境。 |
+| 课外诵读 · 子衿 | [81](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/88.jpg) | 依据等待的时间感与人物语气解释牵念。 | 朗读时比较独处等待和回想片段的语气，说明时间何以显长。 |
+| 课外诵读 · 送杜少府之任蜀州 | [82](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/89.jpg) | 由两地距离与结尾劝慰理解送别诗如何将离愁转向宽慰。 | 读前后两部分，说明诗中哪里从眼前分别转到共同处境与长久友谊。 |
+| 课外诵读 · 望洞庭湖上张丞相 | [82](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/89.jpg) | 从开阔湖景读到后段的借景寄意，区分眼前景象与所盼援引。 | 两人标出视野描写和含蓄愿望，在课堂笔记注明帮助判断的注释。 |
+
+## 第四单元
+
+| 教材入口 | 印刷页 | 学习目标 | 课堂观察 |
+| --- | --- | --- | --- |
+| 第四单元 · 听众、主张与现场联系 | [83](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/90.jpg) | 从真实听众、主张和表达场合看演讲如何与公共交流发生联系。 | 为四篇作听众、目的、可听见的表达选择三栏比较。 |
+| 演讲任务一 · 比较四篇演讲词 | [84](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/91.jpg) | 用听众处境、论据结构与句式选择比较不同演讲的表达策略。 | 比较表每行至少引用一个与所判断策略相符的文本动作。 |
+| 阅读13 · 最后一次讲演 | [85–88](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/92.jpg) | 联系发表处境理解呼告、人称切换和反问的现场指向。 | 给几处人称分别标针对的对象，试读时把对象说清。 |
+| 阅读14 · 敬业与乐业 | [89–94](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/96.jpg) | 区分关于职业态度的主张、引用和来自日常的例证。 | 挑一处引用与一处生活例子，分别解释它怎样支持同一层主张。 |
+| 演讲表达 · 设问与反问 | [94](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/101.jpg) | 依据句子的交际作用区分引出回答的设问与加强已有立场的反问。 | 给两类问句写出可能的听众反应，换为陈述句比较语势。 |
+| 阅读15 · 应有格物致知精神 | [95–98](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/102.jpg) | 提取演讲如何借实例区别凭空揣测与有目的的客观探索。 | 为一项班级小问题拟探索步骤，说明观察或实验怎样检验原来的想法。 |
+| 阅读16 · 我一生中的重要抉择 | [99–103](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/106.jpg) | 区分叙述选择、幽默自评和用于说明培养新人的事例。 | 给讲述者的一处自评和一处支持材料分别贴功能标签。 |
+| 演讲任务二 · 撰写演讲稿 | [104–105](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/111.jpg) | 确定中心主张和具体受众，使用可听清的短句、明确过渡和针对性材料。 | 计时试读一次，让听者复述主张并指出失去线索的位置。 |
+| 演讲任务三 · 举办演讲比赛 | [106–107](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/113.jpg) | 按赛前分工、现场呈现和评价反馈改善演讲。 | 分角色担任主持、演讲者与评价者，记录一项可观察的改进。 |
+| 演讲比赛 · 用同一尺度评议内容与现场表达 | [106–107](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/113.jpg) | 按公开标准分别记录论点证据和现场表达，再据具体表现提出可以试练的修改。 | 评委对两次试讲使用同一张表，每项意见至少指明一个听到的句子、停顿或听众反应。 |
+| 演讲实践 · 即席讲话 | [108](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/115.jpg) | 依据现场任务快速定中心，选择一个有助于听众理解的事例和明确收束。 | 抽取一个临时发言场合试讲一分钟，听者即时记录中心及场合适配。 |
+
+## 第五单元
+
+| 教材入口 | 印刷页 | 学习目标 | 课堂观察 |
+| --- | --- | --- | --- |
+| 第五单元 · 把旅行所见组织成游记 | [109](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/116.jpg) | 从游踪、观察点和感受三方面阅读游记，比较各篇怎样选择详略。 | 记录两篇到达各站的顺序、各自停笔细写的一站与其意义。 |
+| 阅读17 · 壶口瀑布 | [110–113](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/117.jpg) | 结合地形与时段理解两次所见，说明比喻和议论怎样由具体水势生发。 | 标同一河段两次观察的条件和描写重点，用一句话解释差异。 |
+| 阅读18 · 在长江源头各拉丹冬 | [114–118](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/121.jpg) | 把观察位置、高原处境和冰塔林细节联系起来，区分所见与想象。 | 给亲见的冰裂、受限视野与联想分色，并在地图标出地点。 |
+| 阅读19 · 登勃朗峰 | [119–122](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/126.jpg) | 比较上山所见和下山车程的叙述重心，理解人物动作与幽默怎样接入游踪。 | 两栏列风景描写和人物段落的作用，指出承上启下的位置。 |
+| 阅读20 · 一滴水经过丽江 | [123–126](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/130.jpg) | 辨认以水为叙述者的观察路径，区分可查地理线索与文学虚构。 | 在简图标水经过的地点，另标哪些观察能力来自拟人。 |
+| 阅读综合实践 · 用修饰成分解释景物特点 | [127–128](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/134.jpg) | 对照移动和静止视角下的景物描写，分析修饰语怎样限定或表现感受。 | 去掉一处修饰语再读，用前后差别说明它的具体作用。 |
+| 写作 · 学写游记：先定游踪再选详略 | [129–131](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/136.jpg) | 用游览线路串联具体见闻，按主题确定详写段，保留现场与感受之间的联系。 | 交换游记草稿，由同伴据过渡复原路线并找出一处有由来的感受。 |
+| 学写游记 · 多媒体素材与真实时间线 | [131](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/138.jpg) | 按读者需求编排图文声像，留下时间地点和素材出处。 | 请同伴按文字与照片复原游览顺序，挑出一张缺时间或来源的图。 |
+| 整本书阅读 · 《昆虫记》的观察与叙述 | [132](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/139.jpg) | 从一项昆虫行为出发记录观察条件，区分作者叙述的想象与可查的事实。 | 选一种昆虫行为，把跨章节的观察、解释和待查术语放在三栏中。 |
+| 昆虫记 · 用工具书判术语并回查叙述 | [132](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/139.jpg) | 为初遇的昆虫学术语记录工具书义项，再回原章节核对它描述的是形态、行为还是叙述形象。 | 每张批注包含术语、出处、一个作品线索和一处仍需核实的观察条件。 |
+
+## 第六单元
+
+| 教材入口 | 印刷页 | 学习目标 | 课堂观察 |
+| --- | --- | --- | --- |
+| 第六单元 · 读古典作品对社会生活的思考 | [133](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/140.jpg) | 结合文言寓言、论述和诗歌了解不同方式怎样引发社会生活的思考。 | 为一则对话和一首诗分别标证据位置，说明体裁区别。 |
+| 阅读21 · 《庄子》二则 | [134–136](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/141.jpg) | 比较夸张想象与问答辨难所用的语言手法，核对两则在思路上的不同。 | 对照划出想象中的尺度和辩论中的问题转移，说明各自的表达功能。 |
+| 庄子 · 北冥有鱼 | [134–135](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/141.jpg) | 从物象变换和远行所需条件理解夸张想象的表达作用。 | 圈化鲲为鹏、乘风远行的关系，用自己的话解释夸张提供的视角。 |
+| 庄子 · 庄子与惠子游于濠梁之上 | [135–136](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/142.jpg) | 按问答分辨对方质疑的是结论、获知途径还是问句含义。 | 并列改写双方各一句话，让同伴找争论焦点何处转换。 |
+| 阅读22 · 《礼记》二则 | [137–139](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/144.jpg) | 比较由日常经验推出学习道理和列举社会特征描画愿景的两条思路。 | 给两文分别画由例子到道理、由总领到分项的结构。 |
+| 礼记 · 虽有嘉肴 | [137](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/144.jpg) | 把试做、察觉局限和反思联系起来，理解教学相长的含义。 | 提出一项实际讲解任务，用讲前和讲后发现的问题说明变化。 |
+| 礼记 · 大道之行也 | [138–139](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/145.jpg) | 从选贤、守信和照顾不同群体的措施理解公共生活理想。 | 用三条原页线索说明理想中的公共责任，再写一个可比较的班级事例。 |
+| 阅读23 · 马说 | [140–141](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/147.jpg) | 依据饲养、使用和评价的叙述解释借马设喻，区分能力与发挥条件。 | 列识别、供给、使用三步，说明错误评价如何形成。 |
+| 阅读24 · 唐诗三首 | [142–145](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/149.jpg) | 从叙事顺序、人物处境和结尾愿望理解三首诗如何反映生活处境。 | 并列三首的叙事视角、生活困境和情感落点，圈出支撑细节。 |
+| 唐诗 · 石壕吏 | [142](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/149.jpg) | 从叙述者听见的应答、夜间行动和余波推知人物处境，关注叙述留白。 | 还原几次说话的对象与场景，将直接写出的内容和读者推断分开。 |
+| 唐诗 · 茅屋为秋风所破歌 | [143–144](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/150.jpg) | 沿失茅、漏雨到愿望的变化理解个人困境如何引出对众人的关切。 | 给三个阶段各标一个情境，用自己的话解释结尾视野的变化。 |
+| 唐诗 · 卖炭翁 | [144–145](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/151.jpg) | 用劳动、需求与被取走的结果理解叙事反差和人物困境。 | 列劳动付出、原来愿望和最后所得三栏，说明反差位置及其作用。 |
+| 阅读综合实践 · 用例整理文言词语和观点 | [146–147](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/153.jpg) | 沿上下文和注释整理古今词义与特殊用法，说明归类证据。 | 从几篇课文找三例按用法归类，标示替换后句义会怎样变。 |
+| 写作 · 负责任地表达：核实后再发布 | [148–150](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/155.jpg) | 核实事实、注明出处，保持公平语气并在有新证据时修订表达。 | 在一段校内评论中圈可查事实、个人判断、待核问题与更正方案。 |
+| 负责任地表达 · 用代表性事例写同伴评语 | [149](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/156.jpg) | 分别描述所见行动和对行动的评价，记录对方意见并修正概括过度的表述。 | 与同伴交换评语，让被评价者核对事件是否准确，修改至少一项范围太宽或理由不清的判断。 |
+| 以和为贵 · 查找与解释“和”的内涵 | [151–152](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/158.jpg) | 用原典、注释和现实例证比较“和”怎样容纳有理由的差异。 | 为两个出处写出原来的语境，再举例说明相关概念有何差别。 |
+| 以和为贵 · 分析一个真实的调解场景 | [153](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/160.jpg) | 区分冲突中各方需要、能同意的程序和待继续讨论的看法。 | 模拟一次调解，记录双方各自关切、共识和下一步核实的材料。 |
+| 以和为贵 · 组织班级讨论会 | [154–155](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/161.jpg) | 按约定规则复述不同意见，核对证据并记录未解决的分歧。 | 观察主持人是否给出复述、回应、举证和确认分歧的机会。 |
+| 以和为贵 · 主持讨论时给不同意见同等机会 | [154](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/161.jpg) | 在发言前公布议题和规则，主持时保持中立，用同一时间和回应机会处理不同意见。 | 小组用一张轮次表记各方是否都能完整说出理由，复盘主持者在何处复述或引回议题。 |
+| 课外诵读 · 题破山寺后禅院 | [156](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/163.jpg) | 从入寺、行径、见幽境与聆听的推进理解清寂如何形成。 | 沿诗中移动次序圈声音和光景，读出听觉的收束。 |
+| 课外诵读 · 送友人 | [156](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/163.jpg) | 从远景、行人和挥别的组合读离情，辨认比喻与告别动作的相互作用。 | 给意象分别写可能指向的心情，结合送别场合说明理由。 |
+| 课外诵读 · 卜算子·黄州定慧院寓居作 | [157](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/164.jpg) | 把夜景、孤鸿和人物处境联系起来，说明寄托如何由意象形成。 | 对照独处的人和孤鸿的行动，各写一处能支持关联的细节。 |
+| 课外诵读 · 卜算子·咏梅 | [157](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03491549-8712-48a3-8fc8-5a616e6f492e.t/zh-CN/1772437035126/transcode/image/164.jpg) | 比较梅所处的环境与表现，以物象理解词中坚持的品格和情感。 | 对照上片的环境压力和下片的选择、余韵，试读并举证。 |
