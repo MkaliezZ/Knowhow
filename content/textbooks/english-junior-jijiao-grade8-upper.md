@@ -1,8 +1,8 @@
 # 冀教版初中英语八年级上册逐页对照
 
-河北教育出版社，封面标记 2024 年审定。国家平台版本记录更新于 2026 年 8 月 26 日。数字书影的图号比印刷页大 7。八个正文单元已对照第 1–112 页，题目依据 2025 年修订义教英语课标独立编写。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/448cb9d0-38c8-c2a5-e7f9-13015370b307.json) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/1.jpg) · [目录上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/5.jpg) · [目录下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/6.jpg) · [附录目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/7.jpg)
+河北教育出版社，封面标记 2024 年审定。国家平台版本记录更新于 2026 年 8 月 26 日。数字书影的图号比印刷页大 7。八个正文单元和八组综合复习已对照第 1–144 页，题目依据 2025 年修订义教英语课标独立编写。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/448cb9d0-38c8-c2a5-e7f9-13015370b307.json) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/1.jpg) · [目录上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/5.jpg) · [目录下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/6.jpg) · [附录目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/7.jpg)
 
-在学习页筛选「英语」「初中」「八年级」「冀教版初中英语（2024年审定）」「八年级上册」，选单元或小节。126 个入口关联 52 个知识点、41 项现行课标、252 道唯一诊断题和 34 段原创台词的合成录音。每个入口配基础题和迁移题。 [题证与课堂取证](english-junior-jijiao-grade8-upper.json) · [录音台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语上册诊断录音)
+在学习页筛选「英语」「初中」「八年级」「冀教版初中英语（2024年审定）」「八年级上册」，选单元或小节。168 个入口关联 54 个知识点、48 项现行课标、336 道唯一诊断题和 54 段原创台词的合成录音。每个入口配基础题和迁移题。 [题证与课堂取证](english-junior-jijiao-grade8-upper.json) · [录音台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语上册诊断录音)
 
 `GET /api/practice/english-junior-jijiao-grade8-upper` 返回栏目、印刷页和题号。开始测评时将对应的 `section` 用作小节筛选值。
 
@@ -172,6 +172,90 @@
 | Understanding cultures · 按年份核验英文环保主题并提出行动 | [111](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/118.jpg) | 核对不同年份活动主题的出处，再提出与主题对应的本地行动。 |
 | Reviewing and evaluating · 检查英文环境建议的理由和实施证据 | [112](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/119.jpg) | 依据同伴反馈，分开检查环境行动执行和效果。 |
 
+## 综合复习
+
+### Unit 1 Me and my class
+
+| 栏目 | 印刷页 | 诊断任务 |
+| --- | --- | --- |
+| 听辨开学心情、已选科目和未来打算 | [113](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/120.jpg) | 从开学谈话提取已经发生的选择及仍待决定的计划。 |
+| 用小组表格追问学科兴趣与理由 | [113](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/120.jpg) | 针对同伴刚给出的兴趣提出可以展开的追问。 |
+| 按句子位置核对词汇形式 | [114](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/121.jpg) | 结合词尾、固定搭配和句意选择句子所需的词形。 |
+| 按动词需要的成分辨认简单句主干 | [114](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/121.jpg) | 区分主系表、主谓宾宾和主谓宾补。 |
+| 在固定时点写预测并标明条件 | [115](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/122.jpg) | 区分预测、已确认的安排及建议。 |
+| 梳理友谊故事里的相互帮助 | [115](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/122.jpg) | 从两段事件归纳双向帮助，并保留人物和顺序。 |
+| 从故事情境理解支持他人的短语 | [116](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/123.jpg) | 用相邻行动判断短语在具体场景的含义。 |
+| 从学校兴趣写下一次职业探索行动 | [116](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/123.jpg) | 把擅长或喜欢的东西连接到近期可做的小尝试。 |
+
+### Unit 2 Festivals and holidays
+
+| 栏目 | 印刷页 | 诊断任务 |
+| --- | --- | --- |
+| 听后按地区核对习俗、时间和祝愿 | [117](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/124.jpg) | 从节日听力材料中填对地点、活动和参与者说出的祝愿。 |
+| 按节庆短文的动作和对象选搭配 | [118](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/125.jpg) | 让节日词汇能准确表达什么人、做什么及用意。 |
+| 在习俗句里辨认时间、方式和目的状语 | [118](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/125.jpg) | 判断节日句子中一个短语对应哪项动作和信息类型。 |
+| 把节日名称、日历和活动线索接入思维图 | [119](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/126.jpg) | 在同一图中分列节日时间、食物和活动，并保留材料范围。 |
+| 为笔友写清节日时间、活动和食物 | [120](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/127.jpg) | 写清楚节日选题、历法及一个来源可核的习俗样例。 |
+
+### Unit 3 Better you, better me!
+
+| 栏目 | 印刷页 | 诊断任务 |
+| --- | --- | --- |
+| 听出一项才能和说话者怎样练习 | [121](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/128.jpg) | 从对话区分已经熟练的表现、训练方式与下一步计划。 |
+| 听出一场比赛后的评价和改进点 | [121](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/128.jpg) | 区分赛后实际发生的变化和说话者提出的建议。 |
+| 从经历句核对建议与信心词汇 | [122](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/129.jpg) | 按语义和语法位置选表达挑战、建议与信心的词。 |
+| 用并列连词保留对照、选择和结果 | [123](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/130.jpg) | 按分句意义选择 and、or、so、but。 |
+| 从人物报道区分能力叙述和训练证据 | [123](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/130.jpg) | 用可以回查的行为支撑描述，保留证据强度。 |
+| 给同伴写有选择的演出鼓励 | [124](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/131.jpg) | 倾听担忧后给出符合限制的小步骤和自主选择。 |
+
+### Unit 4 Being a good learner
+
+| 栏目 | 印刷页 | 诊断任务 |
+| --- | --- | --- |
+| 听出具体困难对应的学习建议 | [125](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/132.jpg) | 从同伴交流里把困难和可试的练习方法对应。 |
+| 听出学习者调整做法前后的细节 | [125](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/132.jpg) | 从学习叙述保留早期难点、改法和已观察的进步。 |
+| 按交际目的选择建议、许可或必须做的表达 | [126](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/133.jpg) | 用语境区分许可、建议和必须完成的事项。 |
+| 读学习方法说明并区分例子和概括 | [127](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/134.jpg) | 概括文中提到的学习方法，保留作者给例子的范围。 |
+| 用同类新任务复测一次学习调整 | [128](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/135.jpg) | 说明自己的学习做法如何变化，并用相似任务的结果检验。 |
+
+### Unit 5 Work education
+
+| 栏目 | 印刷页 | 诊断任务 |
+| --- | --- | --- |
+| 听清家务动作、对象和分工 | [129](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/136.jpg) | 从家庭对话配对每个人负责的行动和交接顺序。 |
+| 按家庭需要协商分工和安排调整 | [129](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/136.jpg) | 说明自己能做什么，并根据时间条件确认交接。 |
+| 用定语分清物品与家务交接对象 | [130](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/137.jpg) | 辨认修饰哪个名词，并按定语核对具体对象。 |
+| 从劳动故事区分字面承诺和结尾含义 | [131](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/138.jpg) | 根据行动顺序说明寓意，区分人物的原想法与结尾所学。 |
+| 用行为证据说明家务经验和所得 | [132](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/139.jpg) | 在短文里交代家务行动、时点与可以观察的变化。 |
+
+### Unit 6 Natural wonders of the world
+
+| 栏目 | 印刷页 | 诊断任务 |
+| --- | --- | --- |
+| 听自然景观谈话并区分到访经历和意见 | [133](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/140.jpg) | 把个人去过、看到、想去和作出的评价分别记录。 |
+| 区分景观高低和动作怎样完成 | [134](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/141.jpg) | 根据被比较的是景观特征或动作方式选择形容词、副词比较形式。 |
+| 用季节优缺点帮助读者选择行程 | [135](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/142.jpg) | 比较景观线路的优点、代价和旅行者明确的条件。 |
+| 用原页景观线索写旅行见闻与感受 | [136](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/143.jpg) | 把景观特征、实际经历和感受按线索组织起来。 |
+
+### Unit 7 Let’s volunteer!
+
+| 栏目 | 印刷页 | 诊断任务 |
+| --- | --- | --- |
+| 听出志愿经历中各自的任务和感受 | [137](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/144.jpg) | 记录确切执行的服务和讲述者自己的感受。 |
+| 补全决定、希望和同意做的事 | [138](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/145.jpg) | 用 to-infinitive 表达主语决定、打算或同意采取的行动。 |
+| 按志愿故事区分行动、评价和继续参与 | [139](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/146.jpg) | 从故事提取确实做过的事和人物从中得出的看法。 |
+| 写出志愿日的时段、活动、目的和分工 | [140](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/147.jpg) | 为全班写出可理解、可开始执行的志愿日说明。 |
+
+### Unit 8 Protecting the environment
+
+| 栏目 | 印刷页 | 诊断任务 |
+| --- | --- | --- |
+| 听出环保做法、节约对象及拟办活动 | [141](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/148.jpg) | 在对话中分别听出已在做的行为、行动理由和刚提出的计划。 |
+| 从不定式辨认目的和被请做事的人 | [142](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/149.jpg) | 在英语环保计划中分别回答 why 和 who needs to act。 |
+| 按当地英文标识筛选可投放物品 | [142](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/149.jpg) | 对照本地标识为物品选择投放点或核实渠道。 |
+| 从说明文找出分拣步骤和减少污染的理由 | [143](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/150.jpg) | 按英文说明把分类办法和材料处理原因配对。 |
+| 给笔友写信区分环保问题、行动和复查 | [144](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/151.jpg) | 以短信用问题、行动和结果记录说明环保项目。 |
+
 ## 课堂取证
 
 - 班级纪念册保留匿名访谈表和经过本人确认的理由。检查小组汇报是否改变了说话人、样本范围和未决定的状态。
@@ -184,6 +268,20 @@
 - 志愿项目保留日期、职责、集合点、交接和备用安排，再用活动记录及参加者反馈核对。
 - 校园环保海报记录行动对象和观察办法。用同地点、相近时段的废弃物计数比较成效，并按实际投放点标牌核对分类。课堂取证可记录学生如何根据同伴反馈调整海报。
 
+- 综合复习可选择一个听记、一次语法改写和一项真实产出。让同伴核对节目邀请中的自主选择、学习方法复测中的相同指标，以及环保信中行动与结果各自的依据。
+
 ## 后续原页
 
-综合复习见第 113–144 页，语音、词汇、专名、结构与表达、动词和语法附录见第 145–177 页。这些范围待逐页补题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial)
+第 145–177 页为附录。以下栏目已定位，逐项题证待补。
+
+| 栏目 | 印刷页 | 对照范围 |
+| --- | --- | --- |
+| 语音 | [145](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/152.jpg)–[146](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/153.jpg) | 连读和句子重音 |
+| 分单元词汇 | [147](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/154.jpg)–[154](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/161.jpg) | 按单元对照词义、词性和课内例用 |
+| 字母顺序词表 | [155](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/162.jpg)–[163](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/170.jpg) | 将同一词项连回分单元词表及题组 |
+| 专名 | [164](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/171.jpg)–[165](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/172.jpg) | 按原页区分人物、地名、机构或纪念活动 |
+| 结构与表达 | [166](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/173.jpg)–[170](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/177.jpg) | 从语境选择搭配和交际表达 |
+| 不规则动词 | [171](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/178.jpg)–[172](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/179.jpg) | 按句法位置区分过去式与过去分词 |
+| 语法 | [173](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/180.jpg)–[177](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/184.jpg) | 简单句、状语、并列连词、情态动词、定语、比较级和最高级、不定式 |
+
+[国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial)
