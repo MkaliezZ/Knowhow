@@ -936,4 +936,4 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 
 ### 外研版高中英语必修第二册
 
-正文第 1–96 页、六个项目第 97–102 页、交际附录第 105–111 页、Learning aid 第 112–131 页，共有 99 个入口和 198 道原创诊断题，联系 2025 年修订版 44 项课标要求。以相同份量读食品标签、用两组各自分母解释运动结果、根据地图核验英语问路，以及按同一任务比较环保方案均可练习。第 132–146 页的词表、A–Z 和专名待逐项登记，第三册及选择性必修四册待继续。[分册逐页对照](../textbooks/english-senior-fltrp-required2.md) · [外研社教材目录](https://www.fltrp.com/ebook/jcjyyjzx/2023_jcjyjxzy/files/basic-html/page9.html)
+正文、六个项目、交际附录和 Learning aid 有 99 个选练入口和 198 道原创诊断题。第 132–146 页的单元词表、A–Z 和专名增设 790 个入口，427 个不同词项或专名均配基础题和迁移题。词表与 A–Z 可进入同一题组，例如判断 `transfer` 在行程中表示换乘、`turkey` 在影视短评中指失败作品，以及按行政尺度区分纽芬兰岛和纽芬兰与拉布拉多省。全册对照 2025 年修订版 46 项现行课标。第三册及选择性必修四册待继续。[分册逐页对照](../textbooks/english-senior-fltrp-required2.md) · [外研社教材目录](https://www.fltrp.com/ebook/jcjyyjzx/2023_jcjyjxzy/files/basic-html/page9.html)

@@ -1,14 +1,14 @@
 # 外研版高中英语必修第二册逐页对照
 
-对照国家平台当前公开书影。图片序号比印刷页码大 7。题证关联普通高中英语课程标准（2017 年版 2025 年修订）的 44 项条款。在学习页选择英语、高中、十年级、外研版高中英语（2019年审查通过）、必修第二册，再选择具体栏目。[国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4c0aa9c6-dac6-4907-af0a-576dba1074d4&catalogType=tchMaterial&subCatalog=dzjc) · [国家平台教材版本信息](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/4c0aa9c6-dac6-4907-af0a-576dba1074d4.json) · [高中英语课标与修订原书](../standards/english.md)
+对照国家平台当前公开书影。图片序号比印刷页码大 7。题证关联普通高中英语课程标准（2017 年版 2025 年修订）的 46 项条款。在学习页选择英语、高中、十年级、外研版高中英语（2019年审查通过）、必修第二册，再选择具体栏目。[国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4c0aa9c6-dac6-4907-af0a-576dba1074d4&catalogType=tchMaterial&subCatalog=dzjc) · [国家平台教材版本信息](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/4c0aa9c6-dac6-4907-af0a-576dba1074d4.json) · [高中英语课标与修订原书](../standards/english.md)
 
-六个正文单元、六个项目、交际附录和 Learning aid 的 99 个入口关联 32 个知识点及 198 道独立编写的诊断题。六个听说栏目配 12 段原创听辨。第 132–146 页的逐词选练尚待登记，包括第 132–137 页的单元词表、第 138–144 页的 A–Z 和第 145–146 页的专名。[栏目、课标条款和题号](english-senior-fltrp-required2.json) · [原创录音脚本](../audio/AUDIO-SOURCES.md#外研版高中英语必修第二册诊断录音)
+全册 889 个入口关联 57 个知识点和 1,052 道去重诊断题。正文、六个项目、交际附录和 Learning aid 有 99 个入口和 198 道独立编写的题。六个听说栏目配 12 段原创听辨。第 132–146 页另有 790 个词汇和专名入口。单元词表与 A–Z 可进入同一题组，另有 37 个人名及 27 个地名均可选练。[栏目、课标条款和题号](english-senior-fltrp-required2.json) · [原创录音脚本](../audio/AUDIO-SOURCES.md#外研版高中英语必修第二册诊断录音)
 
 七个新知识点涵盖情态动词的规则力度、食品标签、节庆邀请、影视短评、带地图的问路、环保数据口径和礼貌插话。情态推测和英语问卷沿用原有知识点，在本册可按高一筛选。十条新关系包含八条跨学科关系，例如先把食品数据换成同等份量，再用英语解释标签；先用相同任务比较物理能耗，再给英语环保提案标出已测环节。
 
 视频观摩、实际对话、个人写作和合作作品按栏目所列课堂任务取证。接口 `GET /api/practice/english-senior-fltrp-required2` 提供完整清单，使用 `lessons[].section` 作具体栏目筛选条件。
 
-核对 82 个栏目原页链接，真实 HTTP 通过 773 次检查，包含 99 个栏目筛选、198 次正确作答、198 次错题反馈、12 段完整和分段录音的访问、10 条新增关系的双向查询，以及 5 个旧版 SQLite 会话升级和 3 个本版会话重启后续答。
+附录 15 个直接原页链接均可访问。真实 HTTP 通过 6,286 次检查，包含 889 个栏目筛选、1,778 次正确作答、1,778 次错题反馈、12 段录音的完整和分段访问、2 条新跨学科关系的双向查询，以及 5 个旧版 SQLite 会话升级和 3 个本版会话重启后续答。
 
 ## Unit 1 Food for thought
 
@@ -153,3 +153,27 @@
 | Unit 4 · 作品背景与改编评价 | 区分作品出版资料、媒介特点与评论者的评价理由。 | — | [第 125–126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/132.jpg) |
 | Unit 5 · 旅行语篇的词组、地理及指代复核 | 用前文、背景注和可核地图恢复指代与行程顺序。 | — | [第 127–129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/134.jpg) |
 | Unit 6 · 鲨鱼背景和绿色比较边界 | 找出说明文补充的实体、作用及会改变比较的条件。 | — | [第 130–131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/137.jpg) |
+
+## 单元词表、A–Z 与专名
+
+第 132–137 页的 363 个词项可从单元词表或第 138–144 页的 A–Z 进入同一组题。第 145–146 页的 37 个人名和 27 个地名也可逐项诊断。427 个不同条目均配基础题与迁移题，共 854 道去重题，其中 638 道独立编写，216 道复用。词项拼写和所在页按本版教材书影登记，题证对应 2025 年修订课标。
+
+例如学生可以辨认影视短评中的口语义项，按电影、小说和历史资料的来源区分同名人物，还可以根据国别、行政区和实际地点核对都江堰、纽芬兰与拉布拉多省等名称。两条新关系分别连接地理的政区尺度和语文的叙述视角。 [美国国家航空航天局阿姆斯特朗档案](https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/former-astronaut-neil-a-armstrong/) · [联合国教科文组织都江堰说明](https://whc.unesco.org/en/list/1001/) · [纽芬兰与拉布拉多省地理说明](https://www.gov.nl.ca/aboutnl/location.html)
+
+| 栏目 | 教材原页 | 入口数 |
+| --- | --- | ---: |
+| 附录词汇 | [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/139.jpg) | 61 |
+| 附录词汇 | [第 133 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/140.jpg) | 64 |
+| 附录词汇 | [第 134 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/141.jpg) | 65 |
+| 附录词汇 | [第 135 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/142.jpg) | 59 |
+| 附录词汇 | [第 136 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/143.jpg) | 59 |
+| 附录词汇 | [第 137 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/144.jpg) | 55 |
+| 附录 A–Z | [第 138 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/145.jpg) | 60 |
+| 附录 A–Z | [第 139 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/146.jpg) | 61 |
+| 附录 A–Z | [第 140 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/147.jpg) | 56 |
+| 附录 A–Z | [第 141 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/148.jpg) | 54 |
+| 附录 A–Z | [第 142 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/149.jpg) | 56 |
+| 附录 A–Z | [第 143 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/150.jpg) | 57 |
+| 附录 A–Z | [第 144 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/151.jpg) | 19 |
+| 附录专名 | [第 145 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/152.jpg) | 59 |
+| 附录专名 | [第 146 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632/transcode/image/153.jpg) | 5 |
