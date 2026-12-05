@@ -1187,10 +1187,13 @@ pub const CHINESE_JUNIOR_PEP_GRADE9_UPPER: &str =
     include_str!("../content/textbooks/chinese-junior-pep-grade9-upper.json");
 pub const CHINESE_JUNIOR_PEP_GRADE9_LOWER_2018: &str =
     include_str!("../content/textbooks/chinese-junior-pep-grade9-lower-2018.json");
+pub const CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE6_UPPER: &str =
+    include_str!("../content/textbooks/chinese-junior-pep-five-four-grade6-upper.json");
 pub const CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE6_LOWER: &str =
     include_str!("../content/textbooks/chinese-junior-pep-five-four-grade6-lower.json");
 
 const CHINESE_COMPULSORY_REVISED_EDITION: &str = "统编语文（义教修订教材）";
+const CHINESE_FIVE_FOUR_REVISED_EDITION: &str = "统编语文（五四学制·义教修订教材）";
 
 struct ChineseCompulsoryPepVolume {
     edition: &'static str,
@@ -1729,8 +1732,29 @@ const CHINESE_JUNIOR_GRADE9_LOWER_2018: ChineseCompulsoryPepVolume = ChineseComp
     ],
 };
 
+const CHINESE_FIVE_FOUR_GRADE6_UPPER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_FIVE_FOUR_REVISED_EDITION,
+    title: "六年级上册",
+    resource: "2ca4002f-cb3d-4a21-bcfe-ebb94032a400",
+    revision: "1787020583268",
+    image_offset: 7,
+    grade: 6,
+    topic_grades: [3, 7],
+    practice_tables: &[],
+    units: &[
+        ("第一单元", (1, 20), 15, "课文", 3),
+        ("第二单元", (21, 44), 10, "课文", 4),
+        ("第三单元", (45, 66), 11, "课文", 4),
+        ("第四单元", (67, 88), 9, "课文", 3),
+        ("第五单元", (89, 102), 6, "课文", 3),
+        ("第六单元", (103, 114), 8, "课文", 4),
+        ("第七单元", (115, 133), 10, "课文", 4),
+        ("课外古诗词诵读", (134, 137), 4, "古诗", 4),
+    ],
+};
+
 const CHINESE_FIVE_FOUR_GRADE6_LOWER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
-    edition: "统编语文（五四学制·义教修订教材）",
+    edition: CHINESE_FIVE_FOUR_REVISED_EDITION,
     title: "六年级下册",
     resource: "a953eeec-db0c-4c8b-860f-aa94f4727b6b",
     revision: "1772437035839",
@@ -1751,13 +1775,21 @@ const CHINESE_FIVE_FOUR_GRADE6_LOWER: ChineseCompulsoryPepVolume = ChineseCompul
     ],
 };
 
-pub fn chinese_five_four_pep_textbooks(graph: &Catalog) -> Result<usize> {
-    check_chinese_compulsory_pep_textbook_in_band(
-        graph,
-        CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE6_LOWER,
-        &CHINESE_FIVE_FOUR_GRADE6_LOWER,
-        "初中",
-    )
+pub fn chinese_five_four_pep_textbooks(graph: &Catalog) -> Result<[usize; 2]> {
+    Ok([
+        check_chinese_compulsory_pep_textbook_in_band(
+            graph,
+            CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE6_UPPER,
+            &CHINESE_FIVE_FOUR_GRADE6_UPPER,
+            "初中",
+        )?,
+        check_chinese_compulsory_pep_textbook_in_band(
+            graph,
+            CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE6_LOWER,
+            &CHINESE_FIVE_FOUR_GRADE6_LOWER,
+            "初中",
+        )?,
+    ])
 }
 
 pub fn chinese_junior_pep_textbooks(graph: &Catalog) -> Result<[usize; 6]> {
@@ -3171,12 +3203,12 @@ mod tests {
     #[test]
     fn five_four_chinese_sixth_grade_has_junior_placements_and_third_stage_requirements() {
         let graph = Catalog::embedded().unwrap();
-        assert_eq!(chinese_five_four_pep_textbooks(&graph).unwrap(), 65);
+        assert_eq!(chinese_five_four_pep_textbooks(&graph).unwrap(), [73, 65]);
         assert!(
             check_chinese_compulsory_pep_textbook(
                 &graph,
-                CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE6_LOWER,
-                &CHINESE_FIVE_FOUR_GRADE6_LOWER
+                CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE6_UPPER,
+                &CHINESE_FIVE_FOUR_GRADE6_UPPER
             )
             .is_err_and(|error| error.to_string().contains("练习入口不符"))
         );
