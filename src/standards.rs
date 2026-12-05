@@ -1202,7 +1202,7 @@ const SHANGHAI_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume 
         ("附录专名和文化", (105, 105, 32)),
         ("附录语法术语", (106, 106, 4)),
         ("附录动词复习", (107, 108, 8)),
-        ("附录初中总词表", (109, 129, 1237)),
+        ("附录初中总词表", (109, 129, 1377)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[
@@ -2070,33 +2070,20 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog, vocabulary: &Audit) -
     }
     ensure!(
         pages.into_iter().eq((109..=129).zip([
-            62, 67, 69, 63, 68, 67, 69, 72, 64, 65, 68, 62, 64, 51, 53, 55, 54, 48, 52, 40, 24,
+            62, 67, 69, 63, 68, 67, 69, 72, 64, 65, 68, 62, 64, 73, 71, 70, 74, 69, 74, 62, 24,
         ])) && unit_reused == 178
-            && standard_reused == 416
-            && lexical_reused == 209,
+            && standard_reused == 408
+            && lexical_reused == 202,
         "沪教版九下总词表的逐页选练分布或复用数量不符"
     );
-    let verified = [
-        (109, 62),
-        (110, 66),
-        (111, 69),
-        (112, 62),
-        (113, 67),
-        (114, 65),
-        (115, 67),
-        (116, 71),
-        (117, 63),
-        (118, 64),
-        (119, 66),
-        (120, 58),
-        (121, 61),
-        (129, 24),
-    ];
     ensure!(
-        verified.into_iter().all(|(page, count)| headwords
-            .get(&page)
-            .is_some_and(|words| words.len() == count)),
-        "沪教版九下总词表已逐词核验页面的词目数不符"
+        headwords
+            .into_iter()
+            .map(|(page, words)| (page, words.len()))
+            .eq((109..=129).zip([
+                62, 66, 69, 62, 67, 65, 67, 71, 63, 64, 66, 58, 61, 69, 69, 65, 68, 64, 72, 60, 24,
+            ])),
+        "沪教版九下初中总词表的逐页印刷词目数不符"
     );
     Ok(count)
 }

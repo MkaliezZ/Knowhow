@@ -8,9 +8,9 @@
 
 第 97–108 页已接入 422 个附录选练入口，关联 12 个知识点、12 项课标要求和 460 道独立编写的诊断题。连同正文共 488 个入口、57 个知识点、57 项课标要求、592 道去重题和 14 段录音。A–Z 复用单元词表题组。Africa、Canada 和 the Pacific 的专名入口也复用同一题组。
 
-第 109–129 页的初中总词表已登记 1,237 个入口。第 109–121 页及第 129 页已逐词核对全部 865 个印刷词目，配有 884 个入口。本册现有 1,725 个入口，关联 198 个知识点、60 项已登记的现行课标要求和 2,669 道去重题。第 122–128 页的余项与第 107–108 页的不规则动词仍待逐词核对。
+第 109–129 页的初中总词表 21 页均已逐词核对，共 1,332 个不同的印刷词目和 1,377 个分义项入口。每个入口均有基础题和迁移题。本册现有 1,865 个入口，关联 196 个知识点、60 项已登记的现行课标要求和 2,951 道去重题。第 107–108 页的不规则动词有 8 组复习题，逐词题证仍待核对。
 
-第 115–121 页新增 142 个选练入口，更新了 guide、iron、letter、order 等 10 处已有入口的义项。304 道新题均独立编写，分别检验词义和新语境中的用法。仍在进行的旧会话可用原题继续作答。
+第 115–121 页新增 142 个选练入口，更新了 guide、iron、letter、order 等 10 处已有入口的义项。304 道新题均独立编写，分别检验词义和新语境中的用法。第 122–128 页核对了 467 个印刷词目，新增 140 个选练入口和 324 道原创题。record、practise、shame 等 22 个已有入口切换为书中义项对应的题组。仍在进行的旧会话可用原题继续作答。
 
 | 印刷页 | 原书栏目及题证 |
 | --- | --- |
@@ -19,10 +19,16 @@
 | [105](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/115.jpg) | 32 项，包括 15 个人名、10 个地名、3 个节日和 4 个其他专名或术语。 |
 | [106](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/116.jpg) | 4 项均可按术语选练。 |
 | [107–108](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/117.jpg) | 8 组原创复习题，练助动词、时态、同形词判断和常见变体。 |
-| [109–129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/119.jpg) | 1,237 个入口。第 109–121 页及第 129 页已核齐印刷词目。 |
+| [109–129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/119.jpg) | 1,377 个入口。第 109–129 页共 1,332 个印刷词目，均已核对。 |
 
 | 已核印刷页 | 不同词目 | 选练入口 |
 | --- | ---: | ---: |
+| [109](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/119.jpg) | 62 | 62 |
+| [110](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/120.jpg) | 66 | 67 |
+| [111](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/121.jpg) | 69 | 69 |
+| [112](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/122.jpg) | 62 | 63 |
+| [113](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/123.jpg) | 67 | 68 |
+| [114](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/124.jpg) | 65 | 67 |
 | [115](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/125.jpg) | 67 | 69 |
 | [116](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/126.jpg) | 71 | 72 |
 | [117](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/127.jpg) | 63 | 64 |
@@ -30,6 +36,14 @@
 | [119](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/129.jpg) | 66 | 68 |
 | [120](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/130.jpg) | 58 | 62 |
 | [121](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/131.jpg) | 61 | 64 |
+| [122](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/132.jpg) | 69 | 73 |
+| [123](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/133.jpg) | 69 | 71 |
+| [124](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/134.jpg) | 65 | 70 |
+| [125](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/135.jpg) | 68 | 74 |
+| [126](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/136.jpg) | 64 | 69 |
+| [127](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/137.jpg) | 72 | 74 |
+| [128](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/138.jpg) | 60 | 62 |
+| [129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/139.jpg) | 24 | 24 |
 
 ## Unit 1 Great explorations
 
