@@ -1206,6 +1206,7 @@ struct EnglishTextbookVolume {
     units: &'static [(&'static str, (u16, u16, usize))],
     indexed_units_only: bool,
     wordlist_pages: &'static [(u16, usize)],
+    wordlist_name_pages: &'static [u16],
 }
 
 const ENGLISH_PEP_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -1219,6 +1220,7 @@ const ENGLISH_PEP_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolu
     reader: PEP_GRADE6_LOWER_2013_READER,
     indexed_units_only: false,
     wordlist_pages: &[],
+    wordlist_name_pages: &[],
     units: &[
         ("Unit 1 How tall are you?", (2, 11, 11)),
         ("Unit 2 Last weekend", (12, 21, 10)),
@@ -1247,6 +1249,7 @@ const ENGLISH_YILIN_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVo
     reader: YILIN_GRADE9_LOWER_2013_READER,
     indexed_units_only: false,
     wordlist_pages: &[],
+    wordlist_name_pages: &[],
     units: &[
         ("Unit 1 Asia", (6, 19, 14)),
         ("Unit 2 Great people", (20, 33, 13)),
@@ -1273,6 +1276,7 @@ const ENGLISH_YILIN_GRADE9_UPPER_APPENDICES: EnglishTextbookVolume = EnglishText
     image_offset: 1,
     reader: YILIN_GRADE9_UPPER_READER,
     indexed_units_only: true,
+    wordlist_name_pages: &[],
     wordlist_pages: &[
         (174, 66),
         (175, 72),
@@ -1322,6 +1326,7 @@ const ENGLISH_PEP_GRADE9_UPPER_APPENDICES: EnglishTextbookVolume = EnglishTextbo
     image_offset: 9,
     reader: PEP_GRADE9_UPPER_READER,
     indexed_units_only: true,
+    wordlist_name_pages: &[],
     wordlist_pages: &[
         (107, 50),
         (108, 51),
@@ -1363,7 +1368,27 @@ const ENGLISH_LUJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume
     image_offset: 9,
     reader: LUJIAO_GRADE8_UPPER_READER,
     indexed_units_only: false,
-    wordlist_pages: &[],
+    wordlist_name_pages: &[110, 111, 112, 114, 116, 117],
+    wordlist_pages: &[
+        (109, 48),
+        (110, 58),
+        (111, 54),
+        (112, 55),
+        (113, 48),
+        (114, 47),
+        (115, 50),
+        (116, 50),
+        (117, 45),
+        (118, 46),
+        (119, 48),
+        (120, 52),
+        (121, 47),
+        (122, 41),
+        (123, 50),
+        (124, 50),
+        (125, 47),
+        (126, 29),
+    ],
     units: &[
         ("Unit 1 Time to Relax", (1, 12, 12)),
         ("Unit 2 Stay Healthy", (13, 24, 13)),
@@ -1375,6 +1400,9 @@ const ENGLISH_LUJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume
         ("Reading Plus", (85, 96, 8)),
         ("Listening Scripts", (97, 104, 14)),
         ("附录语法", (105, 108, 11)),
+        ("附录词汇", (109, 117, 410)),
+        ("附录专名", (110, 117, 45)),
+        ("附录 A–Z", (118, 126, 410)),
         ("附录小学复现词", (127, 127, 14)),
         ("附录不规则动词", (128, 132, 101)),
     ],
@@ -1589,6 +1617,7 @@ fn check_english_textbook(
     let mut unique = BTreeSet::new();
     let mut words = BTreeMap::new();
     let mut alphabetical = BTreeMap::new();
+    let mut names_in_unit_wordlist = BTreeMap::new();
     let mut wordlist_pages = BTreeMap::<u16, usize>::new();
     for lesson in &book.lessons {
         let section = lesson.section.as_str();
@@ -1683,6 +1712,7 @@ fn check_english_textbook(
         let word_index = match unit {
             "附录词汇" => &mut words,
             "附录 A–Z" => &mut alphabetical,
+            "附录专名" if !volume.wordlist_name_pages.is_empty() => &mut names_in_unit_wordlist,
             _ => continue,
         };
         if !volume.wordlist_pages.is_empty() {
@@ -1705,7 +1735,16 @@ fn check_english_textbook(
     for (&unit, &(start, end, count)) in &units {
         ensure!(
             by_unit.get(unit).is_some_and(|(actual, pages)| {
-                *actual == count && pages.iter().copied().eq(start..=end)
+                let expected_pages = if unit == "附录专名" && !volume.wordlist_name_pages.is_empty()
+                {
+                    pages
+                        .iter()
+                        .copied()
+                        .eq(volume.wordlist_name_pages.iter().copied())
+                } else {
+                    pages.iter().copied().eq(start..=end)
+                };
+                *actual == count && expected_pages
             }),
             "{label} {unit} 存在未覆盖的印刷页或栏目"
         );
@@ -1731,7 +1770,11 @@ fn check_english_textbook(
         })
         .count();
     ensure!(
-        words == alphabetical && placement_count == book.lessons.len(),
+        words == alphabetical
+            && names_in_unit_wordlist
+                .keys()
+                .all(|term| !words.contains_key(term))
+            && placement_count == book.lessons.len(),
         "{label}词表和 A–Z 的题组或教材入口不匹配"
     );
     Ok(book.lessons.len())
