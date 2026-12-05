@@ -3,7 +3,7 @@ use crate::vocabulary::{
     PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, SENIOR_COUNTRY_NAMES,
     SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
     SENIOR_SELECTIVE_VOCABULARY, YILIN_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_EDITION,
-    matches_textbook_image,
+    YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION, matches_textbook_image,
 };
 use anyhow::{Context, Result, bail, ensure};
 use serde::Deserialize;
@@ -1175,6 +1175,11 @@ pub const ENGLISH_JUNIOR_YILIN_GRADE9_LOWER_2013: &str =
 
 const YILIN_GRADE9_LOWER_2013_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=92286669-0bc5-423e-844c-06c4eddffd2e&catalogType=tchMaterial&subCatalog=dzjc";
 
+pub const ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_APPENDICES: &str =
+    include_str!("../content/textbooks/english-junior-yilin-grade9-upper-appendices.json");
+
+const YILIN_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=01b3ebf7-5e9a-471e-a5fe-beb76deb5207&catalogType=tchMaterial&subCatalog=tchMaterial";
+
 struct EnglishTextbookVolume {
     label: &'static str,
     edition: &'static str,
@@ -1185,6 +1190,7 @@ struct EnglishTextbookVolume {
     image_offset: u16,
     reader: &'static str,
     units: &'static [(&'static str, (u16, u16, usize))],
+    appendices_only: bool,
 }
 
 const ENGLISH_PEP_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -1196,6 +1202,7 @@ const ENGLISH_PEP_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolu
     asset: PEP_GRADE_6_LOWER_2013_ASSET,
     image_offset: 5,
     reader: PEP_GRADE6_LOWER_2013_READER,
+    appendices_only: false,
     units: &[
         ("Unit 1 How tall are you?", (2, 11, 11)),
         ("Unit 2 Last weekend", (12, 21, 10)),
@@ -1222,6 +1229,7 @@ const ENGLISH_YILIN_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVo
     asset: YILIN_GRADE_9_LOWER_2013_ASSET,
     image_offset: 1,
     reader: YILIN_GRADE9_LOWER_2013_READER,
+    appendices_only: false,
     units: &[
         ("Unit 1 Asia", (6, 19, 14)),
         ("Unit 2 Great people", (20, 33, 13)),
@@ -1235,6 +1243,27 @@ const ENGLISH_YILIN_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVo
         ("附录词汇", (80, 82, 184)),
         ("附录 A–Z", (83, 85, 184)),
         ("附录专名", (86, 87, 40)),
+    ],
+};
+
+const ENGLISH_YILIN_GRADE9_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "译林九上附录",
+    edition: YILIN_GRADE_9_UPPER_EDITION,
+    title: "九年级上册",
+    band: "初中",
+    grade: 9,
+    asset: YILIN_GRADE_9_UPPER_ASSET,
+    image_offset: 1,
+    reader: YILIN_GRADE9_UPPER_READER,
+    appendices_only: true,
+    units: &[
+        ("附录不规则动词", (154, 155, 101)),
+        ("附录注释", (156, 164, 55)),
+        ("附录语法复查", (165, 173, 26)),
+        ("附录词汇", (174, 178, 29)),
+        ("附录 A–Z", (179, 183, 29)),
+        ("附录专名", (184, 185, 73)),
+        ("附录文化词例", (165, 165, 1)),
     ],
 };
 
@@ -1273,6 +1302,14 @@ pub fn english_yilin_grade9_lower_2013(graph: &Catalog) -> Result<usize> {
         graph,
         ENGLISH_JUNIOR_YILIN_GRADE9_LOWER_2013,
         &ENGLISH_YILIN_GRADE9_LOWER_2013,
+    )
+}
+
+pub fn english_yilin_grade9_upper_appendices(graph: &Catalog) -> Result<usize> {
+    check_english_textbook(
+        graph,
+        ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_APPENDICES,
+        &ENGLISH_YILIN_GRADE9_UPPER,
     )
 }
 
@@ -1396,7 +1433,7 @@ fn check_english_textbook(
             "{label} {unit} 重复索引 {term}"
         );
     }
-    for (unit, (start, end, count)) in units {
+    for (&unit, &(start, end, count)) in &units {
         ensure!(
             by_unit.get(unit).is_some_and(|(actual, pages)| {
                 *actual == count && pages.iter().copied().eq(start..=end)
@@ -1408,11 +1445,19 @@ fn check_english_textbook(
         .topics
         .values()
         .flat_map(|topic| &topic.editions)
-        .filter(|placement| placement.name == book.edition && placement.volume == book.volume)
+        .filter(|placement| {
+            placement.name == book.edition
+                && placement.volume == book.volume
+                && (!volume.appendices_only
+                    || placement
+                        .unit
+                        .as_deref()
+                        .is_some_and(|unit| units.contains_key(unit)))
+        })
         .count();
     ensure!(
         words == alphabetical && placement_count == book.lessons.len(),
-        "{label}词表和 A–Z 的题组或全册入口不匹配"
+        "{label}词表和 A–Z 的题组或教材入口不匹配"
     );
     Ok(book.lessons.len())
 }

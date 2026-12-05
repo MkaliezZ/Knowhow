@@ -23,6 +23,9 @@ pub(crate) const PEP_GRADE_6_LOWER_2013_ASSET: &str =
 pub(crate) const YILIN_GRADE_9_LOWER_2013_EDITION: &str = "译林版初中英语（2013年审定教材）";
 pub(crate) const YILIN_GRADE_9_LOWER_2013_ASSET: &str =
     "92286669-0bc5-423e-844c-06c4eddffd2e.t/zh-CN/1772437837619";
+pub(crate) const YILIN_GRADE_9_UPPER_EDITION: &str = "译林版初中英语（新教材）";
+pub(crate) const YILIN_GRADE_9_UPPER_ASSET: &str =
+    "01b3ebf7-5e9a-471e-a5fe-beb76deb5207.t/zh-CN/1787281767504";
 const PEP_GRADE_9_EDITION: &str = "人教版初中英语（新教材）";
 const PEP_GRADE_9_LOWER: &str = "九年级下册";
 const PEP_GRADE_9_LOWER_READER: &str = "https://www.sohu.com/a/1090222739_122740674";
@@ -374,6 +377,7 @@ pub struct Audit {
     pub pep_upper_grade_6_verbs: AppendixLevel,
     pub pep_lower_grade_6_2013_verbs: AppendixLevel,
     pub yilin_lower_grade_9_2013_verbs: AppendixLevel,
+    pub yilin_upper_grade_9_verbs: AppendixLevel,
     pub pep_upper_grade_3_words: IndexedLexicon,
     pub pep_lower_grade_3_words: IndexedLexicon,
     pub pep_upper_grade_4_words: IndexedLexicon,
@@ -520,6 +524,14 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &YILIN_LOWER_GRADE_9_2013_VERBS,
             include_str!("../content/textbooks/english-junior-yilin-grade9-lower-2013-verbs.json"),
+        )?,
+        yilin_upper_grade_9_verbs: audit_verb_inventory(
+            graph,
+            &terms,
+            &YILIN_UPPER_GRADE_9_VERBS,
+            include_str!(
+                "../content/textbooks/english-junior-yilin-grade9-upper-appendices-verbs.json"
+            ),
         )?,
         pep_upper_grade_3_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_3_WORDS)?,
         pep_lower_grade_3_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_3_WORDS)?,
@@ -2220,6 +2232,19 @@ const YILIN_LOWER_GRADE_9_2013_VERBS: VerbAppendixBook = VerbAppendixBook {
         offset: 1,
     },
     printed_entries: &[(66, 52), (67, 44)],
+};
+
+const YILIN_UPPER_GRADE_9_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "译林版九上（2026 年新版）",
+    edition: YILIN_GRADE_9_UPPER_EDITION,
+    grade: 9,
+    band: "初中",
+    volume: "九年级上册",
+    pages: VerbPageSource::EducationPlatform {
+        asset: YILIN_GRADE_9_UPPER_ASSET,
+        offset: 1,
+    },
+    printed_entries: &[(154, 53), (155, 48)],
 };
 
 const PEP_LOWER_GRADE_9_VERBS: VerbAppendixBook = VerbAppendixBook {

@@ -61,6 +61,8 @@ async fn main() -> Result<()> {
             let english_pep_grade6_lower_2013 = standards::english_pep_grade6_lower_2013(&graph)?;
             let english_yilin_grade9_lower_2013 =
                 standards::english_yilin_grade9_lower_2013(&graph)?;
+            let english_yilin_grade9_upper =
+                standards::english_yilin_grade9_upper_appendices(&graph)?;
             graph.check_pep_primary_appendices()?;
             println!("目录、来源、题目答案和先修关系校验通过");
             println!("课标对照中的 {requirements} 项要求均有可用诊断题");
@@ -259,6 +261,11 @@ async fn main() -> Result<()> {
             let verbs = &vocabulary.yilin_lower_grade_9_2013_verbs;
             println!(
                 "译林版九下（2013 年审定）：{english_yilin_grade9_lower_2013} 个教材入口，第 66–67 页不规则动词 {}/{} 项有基础与迁移题",
+                verbs.with_pair, verbs.expected,
+            );
+            let verbs = &vocabulary.yilin_upper_grade_9_verbs;
+            println!(
+                "译林版九上（2026 年新版）：{english_yilin_grade9_upper} 个附录入口，第 154–155 页不规则动词 {}/{} 项有基础与迁移题",
                 verbs.with_pair, verbs.expected,
             );
             let words = &vocabulary.pep_lower_grade_9_words;
