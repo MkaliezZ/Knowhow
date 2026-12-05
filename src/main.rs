@@ -79,6 +79,8 @@ async fn main() -> Result<()> {
             let english_yilin_workbook = standards::english_yilin_grade9_upper_workbook(&graph)?;
             let english_pep_grade8_upper_appendices =
                 standards::english_pep_grade8_upper_appendices(&graph)?;
+            let english_pep_grade8_upper_lexicon =
+                standards::english_pep_grade8_upper_lexicon(&graph)?;
             let english_pep_grade9_upper = standards::english_pep_grade9_upper_appendices(&graph)?;
             let english_lujiao_grade8_upper = standards::english_lujiao_grade8_upper(&graph)?;
             let english_lujiao_grade9 = standards::english_lujiao_grade9(&graph)?;
@@ -426,6 +428,11 @@ async fn main() -> Result<()> {
             );
             println!(
                 "人教版八上附录专项及正文补充：{english_pep_grade8_upper_appendices} 个入口通过原页、现行课标与双型题证核验"
+            );
+            let words = &vocabulary.pep_upper_grade_8_words;
+            println!(
+                "人教版八上词汇 {}/{} 项有双型题证，A–Z 共 {} 项，两份词表共 {english_pep_grade8_upper_lexicon} 个原页入口",
+                words.words.with_pair, words.words.expected, words.alphabetical_references,
             );
             let verbs = &vocabulary.pep_upper_grade_8_verbs;
             println!(

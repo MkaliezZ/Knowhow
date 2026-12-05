@@ -260,4 +260,29 @@
 
 跨学科练习把数学的分类准则用于限定英语最高级的组别，借语文对句子主干的分析区分英语的宾语和宾补，并用科学与语文中的共同参照来核对英语手势与位置说明。教师可另行记录学生是否说对比较基准、能否在图中找到和同伴共用的地标。
 
-第 111–122 页的普通单元词条和第 123–134 页 A–Z 逐词双索引待继续核对。 [附录分项题号和课堂取证](english-junior-pep-grade8-upper-appendices.json)
+普通词项和固定搭配的逐词题组见下方双索引。 [附录分项题号和课堂取证](english-junior-pep-grade8-upper-appendices.json)
+
+## 分单元词表与 A–Z 双索引
+
+人教版初中英语八年级上册的分单元词表（印刷第 111–122 页）和 A–Z（第 123–134 页）已逐项对照。521 个词项均可从两个索引进入同一组基础题与迁移题，共 1,042 个入口、1,042 道去重诊断题。其中 484 道为原创题，复用 558 道同义项题证。 分单元词表另列的 34 个专名沿用前述专名入口。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5700edda-c4c1-11ea-29c4-8fe2c1ca7beb&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 分单元词表 | 词项数 | A–Z | 词项数 |
+| --- | ---: | --- | ---: |
+| [111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/120.jpg) | 40 | [123](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/132.jpg) | 44 |
+| [112](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/121.jpg) | 38 | [124](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/133.jpg) | 47 |
+| [113](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/122.jpg) | 50 | [125](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/134.jpg) | 45 |
+| [114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/123.jpg) | 50 | [126](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/135.jpg) | 45 |
+| [115](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/124.jpg) | 47 | [127](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/136.jpg) | 46 |
+| [116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/125.jpg) | 47 | [128](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/137.jpg) | 44 |
+| [117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/126.jpg) | 51 | [129](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/138.jpg) | 48 |
+| [118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/127.jpg) | 44 | [130](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/139.jpg) | 50 |
+| [119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/128.jpg) | 42 | [131](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/140.jpg) | 43 |
+| [120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/129.jpg) | 44 | [132](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/141.jpg) | 49 |
+| [121](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/130.jpg) | 48 | [133](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/142.jpg) | 45 |
+| [122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/131.jpg) | 20 | [134](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/143.jpg) | 15 |
+
+mm 的语气词和计量缩写在书中各有独立条目，练习也分别出题。shoot 在植物单元按嫩茎或嫩枝练习，speaker 在交流单元指讲话的人。face to face 和 face-to-face 分别练习副词短语和名词前的形容词。
+
+跨学科关系来自三个实际使用场景。先用数学单位区分毫米与千米，再解释英文测量标签。先理解科学课的传粉过程，再区分 pollen 与 pollination。先在语文里找动作和作用对象，再判断英文搭配里哪些位置可以替换。
+
+`GET /api/practice/english-junior-pep-grade8-upper-lexicon` 返回逐词原页、知识点和题号。按八年级、初中及返回的教材版本、册次和 `lessons[].section` 发起单项诊断。 [选练题证](english-junior-pep-grade8-upper-lexicon.json) · [逐词页码](english-junior-pep-grade8-upper-vocabulary.json)

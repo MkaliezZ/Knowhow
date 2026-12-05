@@ -408,6 +408,7 @@ pub struct Audit {
     pub fltrp_upper_grade_8_verbs: AppendixLevel,
     pub fltrp_lower_grade_8: FltrpIndexedAppendix,
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
+    pub pep_upper_grade_8_words: IndexedLexicon,
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
     pub pep_lower_grade_6_2013_verbs: AppendixLevel,
@@ -575,6 +576,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &FLTRP_UPPER_GRADE_9,
             FLTRP_UPPER_GRADE_9_VERBS,
         )?,
+        pep_upper_grade_8_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_8_WORDS)?,
         pep_lower_grade_9_words: audit_pep_lower_grade_9_words(graph, &terms)?,
         pep_upper_grade_6_verbs: audit_past_inventory(
             graph,
@@ -1470,6 +1472,28 @@ struct IndexedAppendixBook {
     printed_entries: &'static [usize],
     vocabulary_json: &'static str,
 }
+
+const PEP_UPPER_GRADE_8_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "人教版八上",
+    edition: PEP_GRADE_9_EDITION,
+    grade: 8,
+    volume: "八年级上册",
+    asset: PEP_GRADE_8_UPPER_ASSET,
+    page_offset: 9,
+    word_pages: 111..=122,
+    proper_pages: None,
+    alphabetical_pages: 123..=134,
+    alphabetical_only: &[],
+    primary_only: &[],
+    word_count: 521,
+    printed_entries: &[
+        40, 38, 50, 50, 47, 47, 51, 44, 42, 44, 48, 20, 44, 47, 45, 45, 46, 44, 48, 50, 43, 49, 45,
+        15,
+    ],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-pep-grade8-upper-vocabulary.json"
+    ),
+};
 
 const PEP_UPPER_GRADE_3_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     label: "人教版 PEP 三上",
@@ -3170,7 +3194,12 @@ fn audit_indexed_lexicon(
             let word = scope
                 .chapter
                 .as_deref()
-                .and_then(|chapter| chapter.strip_prefix(prefix))
+                .and_then(|chapter| {
+                    chapter.strip_prefix(prefix).or_else(|| {
+                        unit.filter(|&name| name == FLTRP_LEXICON)
+                            .and_then(|_| chapter.strip_prefix("单元词项 · "))
+                    })
+                })
                 .with_context(|| format!("{label}附录缺少词项名称"))?;
             let (word, additional_unit) = if let Some(unit) = additional_unit {
                 let number = unit
