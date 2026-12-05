@@ -534,7 +534,8 @@ fn check_chinese_practice_evidence(
     for (topic, edition) in placements {
         ensure!(
             topic.subject == "语文"
-                && topic.band == scope.band
+                && (topic.band == scope.band
+                    || scope.grades == [6, 6] && scope.band == "初中" && topic.band == "小学")
                 && scope.sources.contains(&topic.source.as_str())
                 && (scope.topic_grades[0]..=scope.topic_grades[1]).contains(&topic.grade)
                 && edition.grade_range == Some(scope.grades)
@@ -1186,6 +1187,8 @@ pub const CHINESE_JUNIOR_PEP_GRADE9_UPPER: &str =
     include_str!("../content/textbooks/chinese-junior-pep-grade9-upper.json");
 pub const CHINESE_JUNIOR_PEP_GRADE9_LOWER_2018: &str =
     include_str!("../content/textbooks/chinese-junior-pep-grade9-lower-2018.json");
+pub const CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE6_LOWER: &str =
+    include_str!("../content/textbooks/chinese-junior-pep-five-four-grade6-lower.json");
 
 const CHINESE_COMPULSORY_REVISED_EDITION: &str = "统编语文（义教修订教材）";
 
@@ -1726,6 +1729,37 @@ const CHINESE_JUNIOR_GRADE9_LOWER_2018: ChineseCompulsoryPepVolume = ChineseComp
     ],
 };
 
+const CHINESE_FIVE_FOUR_GRADE6_LOWER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: "统编语文（五四学制·义教修订教材）",
+    title: "六年级下册",
+    resource: "a953eeec-db0c-4c8b-860f-aa94f4727b6b",
+    revision: "1772437035839",
+    image_offset: 7,
+    grade: 6,
+    topic_grades: [3, 7],
+    practice_tables: &[],
+    units: &[
+        ("第一单元", (1, 18), 10, "课文", 4),
+        ("第二单元", (19, 34), 10, "课文", 4),
+        ("第三单元", (35, 50), 9, "课文", 4),
+        ("第四单元", (51, 74), 8, "课文", 3),
+        ("第五单元", (75, 92), 6, "课文", 3),
+        ("第六单元", (93, 106), 6, "课文", 3),
+        ("第七单元", (107, 123), 7, "课文", 3),
+        ("专题学习", (124, 132), 5, "专题学习活动", 1),
+        ("课外古诗词诵读", (133, 136), 4, "古诗", 4),
+    ],
+};
+
+pub fn chinese_five_four_pep_textbooks(graph: &Catalog) -> Result<usize> {
+    check_chinese_compulsory_pep_textbook_in_band(
+        graph,
+        CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE6_LOWER,
+        &CHINESE_FIVE_FOUR_GRADE6_LOWER,
+        "初中",
+    )
+}
+
 pub fn chinese_junior_pep_textbooks(graph: &Catalog) -> Result<[usize; 6]> {
     Ok([
         check_chinese_compulsory_pep_textbook(
@@ -1831,12 +1865,21 @@ fn check_chinese_compulsory_pep_textbook(
     input: &str,
     volume: &ChineseCompulsoryPepVolume,
 ) -> Result<usize> {
-    let book: ChineseTextbook = serde_json::from_str(input)?;
     let band = if volume.grade <= 6 {
         "小学"
     } else {
         "初中"
     };
+    check_chinese_compulsory_pep_textbook_in_band(graph, input, volume, band)
+}
+
+fn check_chinese_compulsory_pep_textbook_in_band(
+    graph: &Catalog,
+    input: &str,
+    volume: &ChineseCompulsoryPepVolume,
+    band: &str,
+) -> Result<usize> {
+    let book: ChineseTextbook = serde_json::from_str(input)?;
     let reader = format!(
         "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId={}&catalogType=tchMaterial&subCatalog=dzjc",
         volume.resource
@@ -3120,6 +3163,32 @@ mod tests {
                 &graph,
                 &book.to_string(),
                 &CHINESE_JUNIOR_GRADE7_UPPER
+            )
+            .is_err_and(|error| error.to_string().contains("学习内容关联不符"))
+        );
+    }
+
+    #[test]
+    fn five_four_chinese_sixth_grade_has_junior_placements_and_third_stage_requirements() {
+        let graph = Catalog::embedded().unwrap();
+        assert_eq!(chinese_five_four_pep_textbooks(&graph).unwrap(), 65);
+        assert!(
+            check_chinese_compulsory_pep_textbook(
+                &graph,
+                CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE6_LOWER,
+                &CHINESE_FIVE_FOUR_GRADE6_LOWER
+            )
+            .is_err_and(|error| error.to_string().contains("练习入口不符"))
+        );
+        let mut book: serde_json::Value =
+            serde_json::from_str(CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE6_LOWER).unwrap();
+        book["lessons"][0]["learning_contents"][0] = "第四学段 · 阅读与鉴赏第1项".into();
+        assert!(
+            check_chinese_compulsory_pep_textbook_in_band(
+                &graph,
+                &book.to_string(),
+                &CHINESE_FIVE_FOUR_GRADE6_LOWER,
+                "初中"
             )
             .is_err_and(|error| error.to_string().contains("学习内容关联不符"))
         );
