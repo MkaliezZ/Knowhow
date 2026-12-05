@@ -24,4 +24,4 @@
 
 87 条关系均记录了具体的学习理由。其中 33 条跨学科，包括历史 9 条、语文 8 条，信息科技和物理各 4 条，地理 3 条，数学和劳动各 2 条，化学 1 条。支撑题用于复习前置技能，高中艺术诊断题由艺术知识点提供。[课堂取证](../practice/arts-senior.md)
 
-待核 2025 年修订版全文的编号条款、原页和全部学业质量描述。[粤教版四册必修](../textbooks/arts-senior-guangdong.md)已按各册目录登记 72 课。[人教版四册必修](../textbooks/arts-senior-pep.md)的 64 课均有教材原页与两类诊断题。[五个选择性必修模块](arts-senior-electives.md)另有教材定位与诊断。独立的高中音乐、美术课程按各自的标准登记。[教育部用书目录](https://www.moe.gov.cn/srcsite/A26/s8001/202305/t20230506_1058493.html)
+待核 2025 年修订版全文的编号条款、原页和全部学业质量描述。[粤教版四册必修](../textbooks/arts-senior-guangdong.md)已按各册目录登记 72 课。[人教版四册必修](../textbooks/arts-senior-pep.md)的 64 课均有教材原页与两类诊断题。[五个选择性必修模块](arts-senior-electives.md)另有教材定位与诊断。[教育部用书目录](https://www.moe.gov.cn/srcsite/A26/s8001/202305/t20230506_1058493.html)
