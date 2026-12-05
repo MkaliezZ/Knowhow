@@ -3223,3 +3223,28 @@ Knowhow 用独立选取的例词和台词编写听辨题，用 Piper 1.8 和 LJS
 | `english-jijiao7-lower-appendix-intonation-statement-transfer.wav` | The show starts now.（片段的基频中位值 206→134 Hz） |
 | `english-jijiao7-lower-appendix-intonation-list-basic.wav` | We need pens, labels, and string.（片段的基频中位值 280→364 Hz、202→291 Hz、165→128 Hz） |
 | `english-jijiao7-lower-appendix-intonation-list-transfer.wav` | The trip includes a park, a bridge, and a museum.（片段的基频中位值 168→265 Hz、160→218 Hz、165→119 Hz） |
+
+## 冀教版初中英语九年级上册原创听辨
+
+Knowhow 独立编写台词，用 Piper 1.8 和本页所列 LJSpeech medium 声线离线生成。用说话人提示和短停顿区分轮次。
+
+| 文件 | 完整台词 |
+| --- | --- |
+| `english-jijiao9-upper-health-event-listen-basic.wav` | Sam's team won the match. After everyone came off the court, Sam told his coach that he felt dizzy. The coach asked what he had noticed during the game. |
+| `english-jijiao9-upper-health-event-listen-transfer.wav` | After the relay, Maia said that she felt unwell. Her teacher asked when the feeling had started. Maia's partner offered to carry her bag. |
+| `english-jijiao9-upper-health-hypothesis-listen-basic.wav` | Jo said her stomach hurt after practice. She wondered if something she ate earlier could explain it, but said she was unsure. Her coach wrote down when the practice ended. |
+| `english-jijiao9-upper-health-hypothesis-listen-transfer.wav` | Miro told an adult he felt unwell after the event. He said he'd eaten a snack earlier. The written note says they did not know what had made him feel unwell. |
+| `english-jijiao9-upper-health-diary-listen-basic.wav` | The pupil noticed a headache after practice and told the organiser. Then the pupil rested in the staff room and went back to the club the next morning. |
+| `english-jijiao9-upper-health-diary-listen-transfer.wav` | Yesterday I sat out in the afternoon and took notes for the team. My next step was a plan, not something I had done yet. I planned to speak to the teacher the next morning. |
+| `english-jijiao9-upper-health-clinic-listen-basic.wav` | The school nurse asked two questions. Emi said she had already told a teacher and had noticed the headache in the morning. She said she had not taken anything for it. |
+| `english-jijiao9-upper-health-clinic-listen-transfer.wav` | The student said he had felt unusually tired since lunch. The nurse said, I'd like to talk with the adult who came with you. The student pointed to the chair by the door. |
+| `english-jijiao9-upper-communication-speakers-listen-basic.wav` | When our meeting finishes, I want to read the decisions back, said Nia. Last time two pupils both did the same job because nobody knew who had agreed to do it. |
+| `english-jijiao9-upper-communication-speakers-listen-transfer.wav` | Amin said that several files were hard to find after the last meeting. Eva added that the note should name who will check each version and when. |
+| `english-jijiao9-upper-communication-proposal-listen-basic.wav` | Thursday may be difficult for me because my club meets then. Would Friday after class work instead? If it does, I can bring the notes. |
+| `english-jijiao9-upper-communication-proposal-listen-transfer.wav` | I can't stay on Tuesday. How about a quick call on Wednesday? I can't start before four. Could you check whether that time works for the others? |
+| `english-jijiao9-upper-communication-relisten-detail-basic.wav` | We'll meet on Thursday. I said room two, but I meant room three. Ann will still bring the folder. Everything else on the card stays the same. |
+| `english-jijiao9-upper-communication-relisten-detail-transfer.wav` | We'll still start at three. For the check-in, please use the desk. Sorry, I mean the door by the side of it. Keep the same start time. |
+| `english-jijiao9-upper-arts-online-conversation-basic.wav` | Lian said that her group would put on a short play for the arts fair. Another student asked about a film. Lian said a different club was preparing one. |
+| `english-jijiao9-upper-arts-online-conversation-transfer.wav` | Alia has finished a short poem for the fair. Rui said that he hadn't finished his calligraphy display. He was still collecting material for it. |
+| `english-jijiao9-upper-arts-favourite-listen-basic.wav` | I enjoy watching plays, said Lin. In one scene an actor paused before a reply. That changed how I understood the next line. |
+| `english-jijiao9-upper-arts-favourite-listen-transfer.wav` | Yao likes the rhythm of a short poem. Tess prefers a film she saw at school. She noticed how part of it used images without any dialogue. |

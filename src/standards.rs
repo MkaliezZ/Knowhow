@@ -1187,6 +1187,9 @@ pub const ENGLISH_JUNIOR_JIJIAO_GRADE8_UPPER: &str =
 pub const ENGLISH_JUNIOR_JIJIAO_GRADE8_LOWER: &str =
     include_str!("../content/textbooks/english-junior-jijiao-grade8-lower.json");
 
+pub const ENGLISH_JUNIOR_JIJIAO_GRADE9_UPPER: &str =
+    include_str!("../content/textbooks/english-junior-jijiao-grade9-upper.json");
+
 const PEP_GRADE6_LOWER_2013_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1417c7bc-52d9-4c4d-92fd-796a92a6d275&catalogType=tchMaterial&subCatalog=dzjc";
 
 pub const ENGLISH_JUNIOR_YILIN_GRADE9_LOWER_2013: &str =
@@ -1474,6 +1477,27 @@ const JIJIAO_GRADE8_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
         (165, 22),
     ],
     wordlist_name_pages: &[164, 165],
+    alphabetical_only: &[],
+};
+
+const JIJIAO_GRADE9_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "冀教版九上",
+    edition: JIJIAO_JUNIOR_EDITION,
+    title: "九年级上册",
+    band: "初中",
+    grade: 9,
+    source: "en-comp-2025",
+    asset: "1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961",
+    image_offset: 6,
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1b40f564-90cc-47d8-d7fd-9ce4362cc82d&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 Staying healthy", (1, 16, 35)),
+        ("Unit 2 Communication", (17, 32, 33)),
+        ("Unit 3 Arts enrich our life", (33, 48, 33)),
+    ],
+    indexed_units_only: false,
+    wordlist_pages: &[],
+    wordlist_name_pages: &[],
     alphabetical_only: &[],
 };
 
@@ -2352,6 +2376,11 @@ pub fn english_jijiao_grade7_lower(graph: &Catalog) -> Result<usize> {
                     reference,
                 )
     })
+}
+
+pub fn english_jijiao_grade9_upper(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_JUNIOR_JIJIAO_GRADE9_UPPER)?;
+    check_english_textbook(graph, &book, &JIJIAO_GRADE9_UPPER)
 }
 
 pub fn english_jijiao_grade8_lower(graph: &Catalog) -> Result<usize> {
