@@ -2,7 +2,7 @@
 
 对照国家平台在架书影。ISBN 为 9787521317619，图片序号比印刷页码大 7。学习页选择英语、高中、十一年级、外研版高中英语（2019年审查通过）和选择性必修第三册。题证关联《普通高中英语课程标准（2017 年版 2025 年修订）》。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3833818d-30c5-4e08-a9b3-2da808a9e6d3&catalogType=tchMaterial&subCatalog=dzjc) · [教材版本信息](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/3833818d-30c5-4e08-a9b3-2da808a9e6d3.json)
 
-正文第 1–96 页有 66 个入口，项目第 97–102 页有 6 个，Learning aid 第 105–128 页有 20 个，含七篇补充阅读。92 个入口关联 27 个知识点、41 项现行课标和 184 道原创诊断题，含 12 段原创听辨。第 103 页是附录目录，第 104 页为空白页。第 129–145 页的单元词表、A–Z 词汇和人名地名附录待逐项登记。 [栏目、课标与题号](english-senior-fltrp-selective3.json) · [听辨脚本](../audio/AUDIO-SOURCES.md#外研版高中英语选择性必修第三册诊断录音)
+全册 863 个选练入口、55 个关联知识点、41 项现行课标和 1,014 道去重诊断题。正文第 1–96 页有 66 个入口，项目第 97–102 页有 6 个，Learning aid 第 105–128 页有 20 个，含七篇补充阅读。第 103 页是附录目录，第 104 页为空白页。第 129–145 页的词汇、A–Z 和专名附录可按 771 个入口选练。 [栏目、课标与题号](english-senior-fltrp-selective3.json) · [12 段听辨脚本](../audio/AUDIO-SOURCES.md#外研版高中英语选择性必修第三册诊断录音)
 
 新增 10 条辅助关系，其中 9 条跨学科。用语文小小说的伏笔检查英语科幻续写，用物理热传递和生物结构适应帮助阅读自然启发设计，用历史资料的来源和记述时点核对英文日记与纪念说明。
 
@@ -139,3 +139,33 @@
 | Unit 6 · 核对环保书评注释的证据和归因 | 从注释厘清谁提出了主张、资料支持什么样的范围。 | — | [第 126–127 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/133.jpg) |
 | Unit 6 · 从补充诗的两组意象核对朗读选择 | 从补充诗的移动、聚集和回忆意象解释重读与停顿。 | — | [第 127–128 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/134.jpg) |
 | Unit 6 · 读补充诗里的想象场景与当下听觉 | 在 Yeats 的补充诗中用地点、动词和听觉意象分辨心中的场景与当下环境。 | 圈出两组地点线索，比较不同停顿是否能听出从眼前场景到心中景物的转折。 | [第 128 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/135.jpg) |
+
+## 词汇与专名附录
+
+356 个词项包含 212 个教材标星扩展项。单元词表与 A–Z 的同一词项共用一组基础题和迁移题。专名表的 59 项包括 46 个人名与作品角色、1 个历史机器人型号和 12 个地名。附录使用 830 道去重诊断题，其中 732 道独立编写，98 道复用本库的现行高中课标词汇题。
+
+同形词按本册所列意义练习。比如 spin 考查纺纱，resign 考查 resign oneself to，rhyme 考查儿歌或童谣。自然观察中保留旧书词项定位，迁移题以现行通用名 spongy moth 标注舞毒蛾。 [美国昆虫学会命名公告](https://entsoc.org/news/press-releases/spongy-moth-approved-new-common-name-lymantria-dispar)
+
+附录增加 5 条辅助关系，其中 4 条跨学科。把语文中的原作与改编人物对应到英文演员和角色字段，用生物的双名法核对自然俗名，用地理地图核对地名层级，用物理的回声线索理解 echo-location 与 radar 的区别。
+
+本次通过 6,116 次真实 HTTP 检查，覆盖全册入口筛选、两类题的正误反馈、12 段音频完整和分段读取、5 条新增关系的双端查询，以及 5 个旧版会话和 3 个新会话的恢复与续答。
+
+| 栏目 | 印刷原页 | 该页可练条目数 |
+| --- | ---: | ---: |
+| 单元词表 | [第 129 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/136.jpg) | 48 |
+| 单元词表 | [第 130 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/137.jpg) | 48 |
+| 单元词表 | [第 131 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/138.jpg) | 48 |
+| 单元词表 | [第 132 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/139.jpg) | 53 |
+| 单元词表 | [第 133 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/140.jpg) | 53 |
+| 单元词表 | [第 134 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/141.jpg) | 54 |
+| 单元词表 | [第 135 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/142.jpg) | 52 |
+| A–Z 词汇 | [第 136 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/143.jpg) | 54 |
+| A–Z 词汇 | [第 137 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/144.jpg) | 50 |
+| A–Z 词汇 | [第 138 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/145.jpg) | 50 |
+| A–Z 词汇 | [第 139 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/146.jpg) | 45 |
+| A–Z 词汇 | [第 140 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/147.jpg) | 45 |
+| A–Z 词汇 | [第 141 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/148.jpg) | 47 |
+| A–Z 词汇 | [第 142 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/149.jpg) | 49 |
+| A–Z 词汇 | [第 143 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/150.jpg) | 16 |
+| 人名与地点 | [第 144 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/151.jpg) | 42 |
+| 人名与地点 | [第 145 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/152.jpg) | 17 |
