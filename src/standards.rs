@@ -1195,6 +1195,9 @@ pub const ENGLISH_JUNIOR_LUJIAO_GRADE9: &str =
 pub const ENGLISH_SENIOR_FLTRP_REQUIRED1: &str =
     include_str!("../content/textbooks/english-senior-fltrp-required1.json");
 
+pub const ENGLISH_SENIOR_FLTRP_REQUIRED2: &str =
+    include_str!("../content/textbooks/english-senior-fltrp-required2.json");
+
 const YILIN_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=01b3ebf7-5e9a-471e-a5fe-beb76deb5207&catalogType=tchMaterial&subCatalog=tchMaterial";
 
 const PEP_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&contentType=assets_document&subCatalog=dzjc";
@@ -1204,6 +1207,8 @@ const LUJIAO_GRADE8_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/
 const LUJIAO_GRADE9_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=830ebaf5-86d4-417d-b4f0-c17e757d733d&catalogType=tchMaterial&subCatalog=tchMaterial";
 
 const FLTRP_SENIOR_REQUIRED1_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d33e4538-ed9b-413f-813d-63929d3135d6&catalogType=tchMaterial&subCatalog=dzjc";
+
+const FLTRP_SENIOR_REQUIRED2_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4c0aa9c6-dac6-4907-af0a-576dba1074d4&catalogType=tchMaterial&subCatalog=dzjc";
 
 struct EnglishTextbookVolume {
     label: &'static str,
@@ -1528,6 +1533,32 @@ const FLTRP_SENIOR_REQUIRED1: EnglishTextbookVolume = EnglishTextbookVolume {
     ],
 };
 
+const FLTRP_SENIOR_REQUIRED2: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "外研版高中英语必修第二册",
+    edition: "外研版高中英语（2019年审查通过）",
+    title: "必修第二册",
+    band: "高中",
+    grade: 10,
+    source: "en-senior-2025",
+    asset: "4c0aa9c6-dac6-4907-af0a-576dba1074d4.t/zh-CN/1754905541632",
+    image_offset: 7,
+    reader: FLTRP_SENIOR_REQUIRED2_READER,
+    indexed_units_only: false,
+    wordlist_name_pages: &[],
+    wordlist_pages: &[],
+    units: &[
+        ("Unit 1 Food for thought", (1, 16, 12)),
+        ("Unit 2 Let’s celebrate!", (17, 32, 12)),
+        ("Unit 3 On the move", (33, 48, 12)),
+        ("Unit 4 Stage and screen", (49, 64, 12)),
+        ("Unit 5 On the road", (65, 80, 12)),
+        ("Unit 6 Earth first", (81, 96, 12)),
+        ("Project", (97, 102, 6)),
+        ("Communication bank", (105, 111, 12)),
+        ("Learning aid", (112, 131, 9)),
+    ],
+};
+
 // Each entry gives the exercise, its offset from the first page and its length in pages.
 const YILIN_WORKBOOK_SECTIONS: [(&str, u16, u16); 7] = [
     ("A1", 0, 1),
@@ -1647,6 +1678,14 @@ pub fn english_fltrp_senior_required1(graph: &Catalog) -> Result<usize> {
         graph,
         &serde_json::from_str(ENGLISH_SENIOR_FLTRP_REQUIRED1)?,
         &FLTRP_SENIOR_REQUIRED1,
+    )
+}
+
+pub fn english_fltrp_senior_required2(graph: &Catalog) -> Result<usize> {
+    check_english_textbook(
+        graph,
+        &serde_json::from_str(ENGLISH_SENIOR_FLTRP_REQUIRED2)?,
+        &FLTRP_SENIOR_REQUIRED2,
     )
 }
 
@@ -1796,11 +1835,12 @@ fn check_english_textbook(
             .topics
             .get(&lesson.topic)
             .with_context(|| format!("{section} 缺知识点"))?;
+        // An explicit placement establishes the textbook grade within the same school band.
         ensure!(
             topic.subject == "英语"
                 && topic.source == book.source
-                && topic.grade <= volume.grade
-                && (topic.band == volume.band || topic.band == "小学")
+                && (topic.band == volume.band
+                    || (topic.band == "小学" && topic.grade <= volume.grade))
                 && topic.editions.iter().any(|placement| {
                     placement.name == book.edition
                         && placement.volume == book.volume
