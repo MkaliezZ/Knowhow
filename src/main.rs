@@ -323,7 +323,7 @@ async fn main() -> Result<()> {
                 "冀教版八下：全册 {english_jijiao_grade8_lower} 个入口通过原页、课标与双型题证核验"
             );
             println!(
-                "冀教版九上第 1–3 单元 {english_jijiao_grade9_upper} 个入口通过原页、课标与双型题证核验"
+                "冀教版九上第 1–6 单元 {english_jijiao_grade9_upper} 个入口通过原页、课标与双型题证核验"
             );
             let words = &vocabulary.jijiao_upper_grade_8_words;
             println!(

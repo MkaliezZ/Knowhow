@@ -3248,3 +3248,15 @@ Knowhow 独立编写台词，用 Piper 1.8 和本页所列 LJSpeech medium 声�
 | `english-jijiao9-upper-arts-online-conversation-transfer.wav` | Alia has finished a short poem for the fair. Rui said that he hadn't finished his calligraphy display. He was still collecting material for it. |
 | `english-jijiao9-upper-arts-favourite-listen-basic.wav` | I enjoy watching plays, said Lin. In one scene an actor paused before a reply. That changed how I understood the next line. |
 | `english-jijiao9-upper-arts-favourite-listen-transfer.wav` | Yao likes the rhythm of a short poem. Tess prefers a film she saw at school. She noticed how part of it used images without any dialogue. |
+| `english-jijiao9-upper-contribution-discussion-listen-basic.wav` | Daniel helped with the neighbourhood history project. Mei and Omar interviewed residents, and Daniel checked the names before the stories were published. |
+| `english-jijiao9-upper-contribution-discussion-listen-transfer.wav` | Asha invited former pupils to speak. Other students wrote out the interviews and put up the display. The exhibition was ready by Friday. |
+| `english-jijiao9-upper-contribution-discussion-infer-basic.wav` | Rui said that the committee finally answered the letter. Mara replied, That's good. Who did they send their reply to? |
+| `english-jijiao9-upper-contribution-discussion-infer-transfer.wav` | The club hoped to save the hall in March, said Ivo. Did they vote on it that month, asked Lara, or only suggest it? We could look at the old minutes. |
+| `english-jijiao9-upper-contribution-profile-listen-basic.wav` | The group invited three neighbours. Mina trained two volunteers. Orla designed the signs, and Theo recorded the stories. |
+| `english-jijiao9-upper-contribution-profile-listen-transfer.wav` | Amir had already invited the guests when the room booking changed. He said he would check the new booking in the morning. |
+| `english-jijiao9-upper-chinatown-visit-listen-basic.wav` | I saw lanterns over the gate this afternoon, Lila said. Jun told me about a parade by the library last year, but I was away that week. |
+| `english-jijiao9-upper-chinatown-visit-listen-transfer.wav` | There was a notice at the station saying the lion dance starts at noon, said Mira. I haven't seen the dance yet. I'm meeting my uncle at eleven. |
+| `english-jijiao9-upper-chinatown-diary-listen-basic.wav` | We ate lunch near the square, said Mel. Next week there might be a lantern walk. If we get a place, I'll bring the guide to school afterwards. |
+| `english-jijiao9-upper-chinatown-diary-listen-transfer.wav` | Today one shopkeeper explained why he changed the window each spring. We might bring our class back some time, but we haven't asked our teacher yet. |
+| `english-jijiao9-upper-air-demonstration-listen-basic.wav` | I thought the card would drop at once, said Ros. But we watched it stay in place for a short time. Then it began to tilt. |
+| `english-jijiao9-upper-air-demonstration-listen-transfer.wav` | We wrote down when the card moved, said Ana. It shifted after several seconds. I suspect air entered along the edge, but we did not check for a gap. |

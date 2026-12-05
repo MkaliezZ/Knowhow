@@ -2,11 +2,13 @@
 
 河北教育出版社出版。封面为 2024 年审定，国家中小学智慧教育平台的书目记录于 2026 年 8 月 11 日上线。图号等于印刷页码加 6。课标索引使用义教英语 2025 年修订版。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1b40f564-90cc-47d8-d7fd-9ce4362cc82d&catalogType=tchMaterial&subCatalog=tchMaterial) · [官方书目记录](https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.json) · [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/1.jpg) · [目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/4.jpg) · [目录续页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/5.jpg)
 
-冀教版英语九年级上册（2024 年审定）已逐页核对前三个单元的印刷第 1–48 页，覆盖健康习惯、沟通协作与艺术。101 个选练入口关联 22 个知识点、29 项现行课标和 202 道原创诊断题，另有 18 段听辨及 4 幅原创图。新增 8 个知识点和 13 条辅助关系，其中 8 条跨学科。待核对的第 49–145 页包括第 4–6 单元、总复习和附录。
+冀教版英语九年级上册（2024 年审定）已逐页核对第 1–96 页的六个正文单元。160 个选练入口关联 33 个知识点、32 项现行课标和 320 道原创诊断题，含 30 段听辨及 8 幅原创图。第 49–96 页新登记 59 个入口，新增 7 个知识点和 19 条辅助关系，其中 12 条跨学科。待核 49 页，包括第 97–120 页的总复习和第 121–145 页的词汇、专名、结构与表达、不规则动词及语法附录。
 
 健康单元用英语核对当事人的感受、时间和已有行动，并练习区分猜测与可核事实。膳食课堂图用于识别类别和阅读口径，计划练习标明图表的适用人群和时段。沟通单元用团队记录保留最终安排、期限和负责人，并在致谢时说明应做的补救。艺术单元从可查资料核对作品、作者及创作记录，练习把舞台提示和人物掌握的信息分开。
 
 健康主题参考中国营养学会、世界卫生组织和美国疾控中心的公开资料。艺术家信息选用馆藏记录和美术馆公开介绍。题干、示意图、故事和配音脚本由 Knowhow 独立编写。 [膳食指南](https://dg.cnsoc.org/article/04/jqRp8FyyRYi2YDh3bSnLKw.html) · [青少年心理健康](https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health) · [二手烟](https://www.cdc.gov/tobacco/secondhand-smoke/) · [黄公望馆藏](https://digitalarchive.npm.gov.tw/Collection/Detail/1194?dep=P) · [梵高自画像档案](https://www.vangoghmuseum.nl/en/art-and-stories/stories/all-stories/5-things-you-need-to-know-about-van-goghs-self-portraits) · [米开朗琪罗馆藏介绍](https://www.nationalgallery.org.uk/artists/Michelangelo)
+
+人物传记核对爱因斯坦奖项、凯勒生平、袁隆平获奖记录、屠呦呦的研究时间线与白求恩生平。文化单元要求区分亲历、转述及不同家庭场合。科学单元用课堂记录区分预测、现象与解释，同时复查书籍传播的证据和 DNA 类比的范围。题目与配音台词由 Knowhow 独立编写。 [诺贝尔物理学奖档案](https://www.nobelprize.org/prizes/physics/1921/einstein/facts/) · [美国盲人基金会凯勒档案](https://www.afb.org/about-afb/history/helen-keller/biography-and-chronology/biography) · [世界粮食奖名单及获奖记录](https://www.worldfoodprize.org/blog/people/jones-and-yuan/) · [诺贝尔生理学或医学奖档案](https://www.nobelprize.org/prizes/medicine/2015/tu/facts/) · [北京大学屠呦呦年表资料](https://newsen.pku.edu.cn/news_events/news/focus/3964.html) · [加拿大公园管理局白求恩资料](https://www.canada.ca/en/parks-canada/news/2018/06/dr-norman-bethune-1890-1939.html) · [联合国教科文组织春节条目](https://ich.unesco.org/en/RL/spring-festival-social-practices-of-the-chinese-people-in-celebration-of-the-traditional-new-year-02126) · [美国国家人类基因组研究所 DNA 资料](https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet) · [伽利略博物馆斜塔史料说明](https://brunelleschi.imss.fi.it/itineraries/itinerary/PisaFollowingThePathOfGalileo.html)
 
 在学习页选择「英语」「初中」「九年级」「冀教版初中英语（2024年审定）」「九年级上册」。使用 `GET /api/practice/english-junior-jijiao-grade9-upper` 查原页、课标、题号和课堂取证方式。按小节开始诊断时，将接口返回的 `section` 用作 `unit`。 [课堂题证](english-junior-jijiao-grade9-upper.json) · [原创录音台词](../audio/AUDIO-SOURCES.md#冀教版初中英语九年级上册原创听辨)
 
@@ -72,3 +74,66 @@
 | [46](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/52.jpg) | 延伸 · 分出定义、例子和关于作用的主张 / 延伸 · 从不同视角描述同一想象情境 |
 | [47](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/53.jpg) | 延伸 · 借词根和上下文理解 consciously 和 unconsciously / 延伸 · 把想象转化成能检验的小设计 |
 | [48](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/54.jpg) | 自评 · 用新材料检验对艺术作品的观察和介绍 / 自评 · 用被动句报告作品制作日期与所知作者 |
+
+## Unit 4 Great people
+
+| 印刷页 | 选练内容 |
+| --- | --- |
+| [49](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/55.jpg) | 导入 · 为人物贡献设定可核验的问题 |
+| [50](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/56.jpg) | Lesson 1 · 听出事迹说明里的个人分工 / Lesson 1 · 听出追问是在索取哪种证据 |
+| [51](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/57.jpg) | Lesson 1 · 复听后把人物和行动填回正确表格 / Lesson 1 · 给同伴准确转述一条人物贡献 |
+| [52](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/58.jpg) | Lesson 2 · 用段落中心给科学家小传选标题 |
+| [53](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/59.jpg) | Lesson 2 · 从奖项原始记录核对获奖理由 / Lesson 2 · 分析传记里的构词和上下文 |
+| [54](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/60.jpg) | Lesson 3 · 从人物新闻导语和背景段提取不同信息 |
+| [55](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/61.jpg) | Lesson 3 · 用时间从句判断学习经历的先后 / Lesson 3 · 写出 as 引导的同步变化 |
+| [56](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/62.jpg) | Lesson 4 · 分开小传的愿望、工作和已记录结果 |
+| [57](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/63.jpg) | Lesson 4 · 将科研人物的荣誉连回有出处的贡献 / Lesson 4 · 用日期和贡献写两句人物小传 |
+| [58](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/64.jpg) | Lesson 5 · 将“英雄”评价与短文的行动证据配对 |
+| [59](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/65.jpg) | Lesson 5 · 给普通岗位的人物写有事例的评价 / Lesson 5 · 核清致敬短文里的幕后分工 |
+| [60](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/66.jpg) | 拓展阅读 · 把白求恩小传中的地点与事件对齐 |
+| [61](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/67.jpg) | 拓展阅读 · 区分纪念文里的赞许与可查事迹 |
+| [62](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/68.jpg) | 延伸 · 复核荣誉名录中的授奖者与报道日期 |
+| [63](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/69.jpg) | 延伸 · 比较农业服务与天文项目的受益证据 |
+| [64](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/70.jpg) | 自评 · 用一段短传复核年份、证据和表达 |
+
+## Unit 5 Culture shapes us!
+
+| 印刷页 | 选练内容 |
+| --- | --- |
+| [65](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/71.jpg) | 导入 · 从风俗介绍中选出可核对的范围 |
+| [66](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/72.jpg) | Lesson 1 · 听社区节庆对话并分清亲历和转述 |
+| [67](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/73.jpg) | Lesson 1 · 复听后把游记和下次计划分栏 / Lesson 1 · 用英语比较来访者所见与家庭节庆活动 |
+| [68](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/74.jpg) | Lesson 2 · 结合情境解释英语俗语的用意 |
+| [69](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/75.jpg) | Lesson 2 · 比较中英俗语的实际劝告 |
+| [70](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/76.jpg) | Lesson 3 · 区分作者亲历礼仪与对群体的概括 |
+| [71](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/77.jpg) | Lesson 3 · 用 though 和 although 连接反预期信息 / Lesson 3 · 遇到餐桌礼节差异时用英语先确认 |
+| [72](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/78.jpg) | Lesson 4 · 从英语来信辨认场景、限制和求助内容 |
+| [73](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/79.jpg) | Lesson 4 · 用条件句回信并留下和主人确认的办法 |
+| [74](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/80.jpg) | 项目阅读 · 区分建筑特征与环境解释 |
+| [75](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/81.jpg) | 项目活动 · 按地点和文化对象组织资料卡 |
+| [76](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/82.jpg) | 拓展阅读 · 识别同题短文中不同说话人的重点 |
+| [77](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/83.jpg) | 拓展阅读 · 从个案说明传统保留与形式变化 |
+| [78](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/84.jpg) | 延伸 · 根据关系与场景解释英语招呼用意 |
+| [79](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/85.jpg) | 延伸 · 分清个人观察、场所规则和礼貌询问 |
+| [80](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/86.jpg) | 自评 · 核对礼仪说明是否注明来源和例外 |
+
+## Unit 6 Looking into science
+
+| 印刷页 | 选练内容 |
+| --- | --- |
+| [81](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/87.jpg) | 导入 · 给预测、观察和结论分别选择证据 |
+| [82](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/88.jpg) | Lesson 1 · 听展示讨论并区分猜测与实际现象 |
+| [83](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/89.jpg) | Lesson 1 · 给现象解释配可区分的后续比较 |
+| [84](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/90.jpg) | Lesson 2 · 区分书写载体和复制技术给阅读带来的变化 |
+| [85](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/91.jpg) | Lesson 2 · 用英语时间线说明阅读形式变化 / Lesson 2 · 给纸书与电子书的适用情况匹配理由 |
+| [86](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/92.jpg) | Lesson 3 · 读懂 DNA 的蓝图类比和类比边界 / Lesson 3 · 用文本区分亲缘来源与性状相同 |
+| [87](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/93.jpg) | Lesson 3 · 用 will be 加过去分词表示将安排的事项 / Lesson 3 · 区分尚待执行的安排、能力与已有结果 |
+| [88](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/94.jpg) | Lesson 4 · 从使用实例定位技术功能和受益者 |
+| [89](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/95.jpg) | Lesson 4 · 用两项不同证据组织技术利弊说明 |
+| [90](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/96.jpg) | Lesson 5 · 从教师演示记录分开现象顺序与解释 |
+| [91](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/97.jpg) | Lesson 5 · 用无危险材料的比较练习写英语实验报告 |
+| [92](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/98.jpg) | 项目阅读 · 将科学应用实例归到问题和对象 |
+| [93](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/99.jpg) | 项目活动 · 区分作者态度、现有作用和未来可能 |
+| [94](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/100.jpg) | 延伸 · 核对科学史故事的出处和结论 |
+| [95](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/101.jpg) | 延伸 · 用英语归纳科学思考中的反复验证 |
+| [96](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/102.jpg) | 自评 · 用新材料复查未来表达和证据范围 |

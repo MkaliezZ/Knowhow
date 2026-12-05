@@ -10,6 +10,18 @@ macro_rules! bundled_wavs {
 pub fn wav(name: &str) -> Option<&'static [u8]> {
     bundled_wavs!(
         name,
+        "english-jijiao9-upper-contribution-discussion-listen-basic.wav",
+        "english-jijiao9-upper-contribution-discussion-listen-transfer.wav",
+        "english-jijiao9-upper-contribution-discussion-infer-basic.wav",
+        "english-jijiao9-upper-contribution-discussion-infer-transfer.wav",
+        "english-jijiao9-upper-contribution-profile-listen-basic.wav",
+        "english-jijiao9-upper-contribution-profile-listen-transfer.wav",
+        "english-jijiao9-upper-chinatown-visit-listen-basic.wav",
+        "english-jijiao9-upper-chinatown-visit-listen-transfer.wav",
+        "english-jijiao9-upper-chinatown-diary-listen-basic.wav",
+        "english-jijiao9-upper-chinatown-diary-listen-transfer.wav",
+        "english-jijiao9-upper-air-demonstration-listen-basic.wav",
+        "english-jijiao9-upper-air-demonstration-listen-transfer.wav",
         "english-jijiao9-upper-arts-favourite-listen-basic.wav",
         "english-jijiao9-upper-arts-favourite-listen-transfer.wav",
         "english-jijiao9-upper-arts-online-conversation-basic.wav",
