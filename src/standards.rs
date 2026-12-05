@@ -1,11 +1,12 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
-    Audit, COMPULSORY_EDITION, LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET,
-    LUJIAO_GRADE_9_ASSET, PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION,
-    PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION,
-    SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY,
-    YILIN_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET,
-    YILIN_GRADE_9_UPPER_EDITION, matches_textbook_image,
+    Audit, COMPULSORY_EDITION, JIJIAO_GRADE_8_UPPER_ASSET, JIJIAO_GRADE_8_UPPER_EDITION,
+    LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET,
+    PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION,
+    PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY,
+    SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY, YILIN_GRADE_9_LOWER_2013_ASSET,
+    YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION,
+    matches_textbook_image,
 };
 use anyhow::{Context, Result, bail, ensure};
 use serde::Deserialize;
@@ -1296,12 +1297,12 @@ struct EnglishTextbookVolume {
 
 const JIJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
     label: "冀教版八上",
-    edition: "冀教版初中英语（2024年审定）",
+    edition: JIJIAO_GRADE_8_UPPER_EDITION,
     title: "八年级上册",
     band: "初中",
     grade: 8,
     source: "en-comp-2025",
-    asset: "448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239",
+    asset: JIJIAO_GRADE_8_UPPER_ASSET,
     image_offset: 7,
     reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial",
     units: &[
@@ -1328,12 +1329,14 @@ const JIJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
             (141, 144, 5),
         ),
         ("附录语音", (145, 146, 6)),
+        ("附录专名", (164, 165, 84)),
         ("附录结构与表达", (166, 170, 137)),
+        ("附录不规则动词", (171, 172, 106)),
         ("附录语法", (173, 177, 21)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[],
-    wordlist_name_pages: &[],
+    wordlist_name_pages: &[164, 165],
 };
 
 const ENGLISH_PEP_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume {

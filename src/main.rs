@@ -284,6 +284,11 @@ async fn main() -> Result<()> {
             println!(
                 "冀教版八上：正文、综合复习与已补附录 {english_jijiao_grade8_upper} 个入口通过原页、课标与双型题证核验"
             );
+            let verbs = &vocabulary.jijiao_upper_grade_8_verbs;
+            println!(
+                "冀教版八上：第 171–172 页不规则动词 {}/{} 项通过词形与双型题证核验",
+                verbs.with_pair, verbs.expected,
+            );
             let verbs = &vocabulary.yilin_lower_grade_9_2013_verbs;
             println!(
                 "译林版九下（2013 年审定）：{english_yilin_grade9_lower_2013} 个教材入口，第 66–67 页不规则动词 {}/{} 项有基础与迁移题",

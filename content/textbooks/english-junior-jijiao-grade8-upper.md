@@ -1,8 +1,8 @@
 # 冀教版初中英语八年级上册逐页对照
 
-河北教育出版社，封面标记 2024 年审定。国家平台版本记录更新于 2026 年 8 月 26 日。数字书影的图号比印刷页大 7。八个正文单元和八组综合复习已对照第 1–144 页，附录语音、结构与表达及语法已对照第 145–146、166–170、173–177 页，题目依据 2025 年修订义教英语课标独立编写。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/448cb9d0-38c8-c2a5-e7f9-13015370b307.json) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/1.jpg) · [目录上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/5.jpg) · [目录下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/6.jpg) · [附录目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/7.jpg)
+河北教育出版社，封面标记 2024 年审定。国家平台版本记录更新于 2026 年 8 月 26 日。数字书影的图号比印刷页大 7。八个正文单元和八组综合复习已对照第 1–144 页，附录语音、结构与表达及语法、专名和不规则动词已对照第 145–146、164–177 页，题目依据 2025 年修订义教英语课标独立编写。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/448cb9d0-38c8-c2a5-e7f9-13015370b307.json) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/1.jpg) · [目录上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/5.jpg) · [目录下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/6.jpg) · [附录目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/7.jpg)
 
-在学习页筛选「英语」「初中」「八年级」「冀教版初中英语（2024年审定）」「八年级上册」，选单元或小节。332 个入口关联 69 个知识点、62 项现行课标、664 道唯一诊断题和 66 段原创台词的合成录音。每个入口配基础题和迁移题。 [题证与课堂取证](english-junior-jijiao-grade8-upper.json) · [录音台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语上册诊断录音)
+在学习页筛选「英语」「初中」「八年级」「冀教版初中英语（2024年审定）」「八年级上册」，选单元或小节。522 个入口关联 78 个知识点、66 项现行课标、1044 道唯一诊断题和 66 段原创台词的合成录音。每个入口配基础题和迁移题。 [题证与课堂取证](english-junior-jijiao-grade8-upper.json) · [录音台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语上册诊断录音)
 
 `GET /api/practice/english-junior-jijiao-grade8-upper` 返回栏目、印刷页和题号。开始测评时将对应的 `section` 用作小节筛选值。
 
@@ -301,15 +301,26 @@
 
 结构与表达的题组从初次理解到新场景补写逐项对应。本页仅列栏目数量，检索时可直接选具体表达。连读音频采用非卷舌英音的合成范读。朗读的连贯度和实际沟通仍可由同伴复述及教师观察取证。
 
+### 附录专名与不规则动词
+
+| 印刷页 | 选练入口 | 任务 |
+| --- | ---: | --- |
+| [164](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/171.jpg) | 专名 37 项 | 按字段分清人物、节日、奖项、机构、书名、画作与曲名。 |
+| [165](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/172.jpg) | 专名 47 项 | 按景观、地形、保护机构、铁路、活动与地名层级完成英文标注。 |
+| [171](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/178.jpg) | 动词 64 项 | 从原形、过去式和过去分词中选择句法所需的形式，辨认情态动词分词空栏。 |
+| [172](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/179.jpg) | 动词 42 项 | 用过去时间和 have 后的位置区分形式，检查并列拼写变体。 |
+
+每项专名附正文页线索，在附录小节可逐项选练。动词组选用已有的基础题和迁移题。must 的原页对应栏保留 must，过去分词栏为空；英文叙述既往义务时可选 had to。
+
+可可西里地名和物种字段对照联合国教科文组织遗产记录，画家与画作字段对照梵高博物馆藏品页，世界环境日的日期对照联合国纪念日目录。 [可可西里](https://whc.unesco.org/en/list/1540) · [《向日葵》馆藏](https://www.vangoghmuseum.nl/en/prints/collection/s0031V1962) · [世界环境日](https://www.un.org/en/observances/world-environment-day)
+
 ## 后续原页
 
-第 145–177 页为附录。剩余 21 页待补题，含第 147–165 页的两份词表与专名，以及第 171–172 页的不规则动词。
+第 147–163 页的分单元词表与字母顺序词表共 17 页待补逐项题证。
 
 | 栏目 | 印刷页 | 对照范围 |
 | --- | --- | --- |
 | 分单元词汇 | [147](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/154.jpg)–[154](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/161.jpg) | 按单元对照词义、词性和课内例用 |
 | 字母顺序词表 | [155](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/162.jpg)–[163](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/170.jpg) | 将同一词项连回分单元词表及题组 |
-| 专名 | [164](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/171.jpg)–[165](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/172.jpg) | 按原页区分人物、地名、机构或纪念活动 |
-| 不规则动词 | [171](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/178.jpg)–[172](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/179.jpg) | 按句法位置区分过去式与过去分词 |
 
 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial)

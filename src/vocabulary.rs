@@ -34,6 +34,9 @@ pub(crate) const LUJIAO_GRADE_8_UPPER_ASSET: &str =
     "68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241";
 pub(crate) const LUJIAO_GRADE_9_ASSET: &str =
     "830ebaf5-86d4-417d-b4f0-c17e757d733d.t/zh-CN/1786586781531";
+pub(crate) const JIJIAO_GRADE_8_UPPER_EDITION: &str = "冀教版初中英语（2024年审定）";
+pub(crate) const JIJIAO_GRADE_8_UPPER_ASSET: &str =
+    "448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239";
 const PEP_GRADE_9_LOWER: &str = "九年级下册";
 const PEP_GRADE_9_LOWER_READER: &str = "https://www.sohu.com/a/1090222739_122740674";
 const FLTRP_JUNIOR_EDITION: &str = "外研版初中英语（新教材）";
@@ -383,6 +386,7 @@ pub struct Audit {
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
     pub pep_lower_grade_6_2013_verbs: AppendixLevel,
+    pub jijiao_upper_grade_8_verbs: AppendixLevel,
     pub yilin_lower_grade_9_2013_verbs: AppendixLevel,
     pub yilin_upper_grade_9_verbs: AppendixLevel,
     pub pep_upper_grade_3_words: IndexedLexicon,
@@ -541,6 +545,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &PEP_LOWER_GRADE_6_2013_PAST_VERBS,
             include_str!("../content/textbooks/english-primary-pep-grade6-lower-2013-verbs.json"),
         )?,
+        jijiao_upper_grade_8_verbs: audit_jijiao_upper_grade_8_verbs(graph, &terms)?,
         yilin_lower_grade_9_2013_verbs: audit_verb_inventory(
             graph,
             &terms,
@@ -2414,6 +2419,45 @@ const SHANGHAI_GRADE_7_LOWER_VERBS: VerbAppendixBook = VerbAppendixBook {
     },
     printed_entries: &[(144, 42), (145, 48), (146, 16)],
 };
+
+fn audit_jijiao_upper_grade_8_verbs(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+) -> Result<AppendixLevel> {
+    let book = VerbAppendixBook {
+        label: "冀教版八上",
+        edition: JIJIAO_GRADE_8_UPPER_EDITION,
+        grade: 8,
+        band: "初中",
+        volume: "八年级上册",
+        pages: VerbPageSource::EducationPlatform {
+            asset: JIJIAO_GRADE_8_UPPER_ASSET,
+            offset: 7,
+        },
+        printed_entries: &[(171, 64), (172, 42)],
+    };
+    let mut inventory: FltrpVerbInventory = serde_json::from_str(SHANGHAI_GRADE_7_LOWER_VERB_INDEX)
+        .context("读取冀教版八上复用的动词形式")?;
+    inventory.pages = book
+        .printed_entries
+        .iter()
+        .map(|&(page, _)| {
+            let image = page + 7;
+            (
+                page,
+                format!(
+                    "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{JIJIAO_GRADE_8_UPPER_ASSET}/transcode/image/{image}.jpg"
+                ),
+            )
+        })
+        .collect();
+    for (term, forms) in &mut inventory.verbs {
+        forms.page = if term.as_str() <= "pay" { 171 } else { 172 };
+    }
+    inventory.verbs.get_mut("be").context("缺少 be")?.base = vec!["be".into()];
+    inventory.verbs.get_mut("must").context("缺少 must")?.past = vec!["must".into()];
+    audit_verb_inventory_rows(graph, terms, &book, &inventory)
+}
 
 const SHANGHAI_OTHER_VERB_BOOKS: [VerbAppendixBook; 4] = [
     VerbAppendixBook {
