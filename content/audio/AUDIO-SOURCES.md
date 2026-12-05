@@ -2547,3 +2547,22 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-fltrp-senior-s3-practice-conversation-transfer.wav` | Visitor: Do we begin by copying the object in the museum session? Assistant: No. There’s an introduction before the demonstration. You'll have a chance to make your own version later. Visitor: I see. I'll stay for the whole session. |
 | `english-fltrp-senior-s3-blog-check-basic.wav` | Visitor: My draft says I saw the reeds beside the bridge. Guide: Those reeds were beside the south pond. You heard the birds by the bridge. Visitor: Thanks. I'll correct the location of the reeds. |
 | `english-fltrp-senior-s3-blog-check-transfer.wav` | Gardener: That note has two versions. The first frost was by the pond, and I wrote it down on Tuesday. The plants by the school gate were still clear. Student: I'll keep Tuesday and the pond together in the final note. |
+
+## 外研版高中英语选择性必修第四册诊断录音
+
+以下 12 段听辨由 Knowhow 独立编写，用 Piper 1.3.0 与 LJSpeech medium 音色合成，采用单声道、22,050 Hz、16 位 PCM WAV。 [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 原创脚本 |
+| --- | --- |
+| `english-fltrp-senior-s4-job-interview-basic.wav` | Interviewer. Which opening did you apply for? Candidate. The Saturday library assistant role. I can work from nine to noon on Saturdays. I saw the caretaker listing, but that shift is in the evening. |
+| `english-fltrp-senior-s4-job-interview-transfer.wav` | Interviewer. What would help you label the display? Candidate. For our school exhibition, I checked the dates against the class register. I also helped hang the pictures. I would need weekday mornings free. |
+| `english-fltrp-senior-s4-life-proverbs-basic.wav` | Student. Why bring my materials the day before? Coach. The early bird catches the worm. If they're ready, you won't miss the first chance to practise. Student. I'll put them by the door tonight. |
+| `english-fltrp-senior-s4-life-proverbs-transfer.wav` | First speaker. What if another group asks for this room? Second speaker. We'll cross that bridge when we come to it. There's no conflict on the schedule now. We can talk to the organiser if a room problem really comes up. |
+| `english-fltrp-senior-s4-exchange-interview-basic.wav` | Host. Why did you choose to visit the town? Guest. I wanted to learn how the local archive records its objects. I later worked with a student group on a map, something that wasn't part of my original plan. |
+| `english-fltrp-senior-s4-exchange-interview-transfer.wav` | Host. What did you learn from the school group? Guest. They showed me how they use a shared glossary to explain local expressions. I shared one from my language and their history teacher helped us check the wording. |
+| `english-fltrp-senior-s4-records-listening-basic.wav` | Member. Why am I limited to one item today? Clerk. The record lists an overdue item. You may still borrow one. The desk is open until five, so we can check the entry with you before then. |
+| `english-fltrp-senior-s4-records-listening-transfer.wav` | Member. I returned that book on Monday, but the entry says Wednesday. Reviewer. Please send the checkout receipt showing the earlier return. I'll compare it with our register before replying. |
+| `english-fltrp-senior-s4-mystery-interview-basic.wav` | Interviewer. What have you actually seen? Researcher. The markings appeared on two mornings. They could be from water or insects. We need another record before deciding between those explanations. |
+| `english-fltrp-senior-s4-mystery-interview-transfer.wav` | Researcher. We heard the sound twice in the courtyard, but we don't know what caused it. Interviewer. Could you compare the times with wind direction and with when people used the room next to it? Researcher. Yes, those records might help. |
+| `english-fltrp-senior-s4-space-opinions-listening-basic.wav` | Host. What is your expectation for this project? Guest. I hope another team can repeat the observation. We have one recording so far, and I want to see whether an independent record agrees. |
+| `english-fltrp-senior-s4-space-opinions-listening-transfer.wav` | Host. What does the image actually tell us? Guest. It records light from a distant object. It doesn't tell us the exact cause of that light, or show any evidence that anyone lives near the source. |

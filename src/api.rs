@@ -343,6 +343,15 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             }),
         )
         .route(
+            "/api/practice/english-senior-fltrp-selective4",
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "application/json; charset=utf-8")],
+                    crate::standards::ENGLISH_SENIOR_FLTRP_SELECTIVE4,
+                )
+            }),
+        )
+        .route(
             "/api/practice/chinese-junior-pep-five-four-grade6-upper",
             get(|| async {
                 (

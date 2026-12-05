@@ -10,6 +10,18 @@ macro_rules! bundled_wavs {
 pub fn wav(name: &str) -> Option<&'static [u8]> {
     bundled_wavs!(
         name,
+        "english-fltrp-senior-s4-job-interview-basic.wav",
+        "english-fltrp-senior-s4-job-interview-transfer.wav",
+        "english-fltrp-senior-s4-life-proverbs-basic.wav",
+        "english-fltrp-senior-s4-life-proverbs-transfer.wav",
+        "english-fltrp-senior-s4-exchange-interview-basic.wav",
+        "english-fltrp-senior-s4-exchange-interview-transfer.wav",
+        "english-fltrp-senior-s4-records-listening-basic.wav",
+        "english-fltrp-senior-s4-records-listening-transfer.wav",
+        "english-fltrp-senior-s4-mystery-interview-basic.wav",
+        "english-fltrp-senior-s4-mystery-interview-transfer.wav",
+        "english-fltrp-senior-s4-space-opinions-listening-basic.wav",
+        "english-fltrp-senior-s4-space-opinions-listening-transfer.wav",
         "english-fltrp-senior-s3-speech-outline-basic.wav",
         "english-fltrp-senior-s3-speech-outline-transfer.wav",
         "english-fltrp-senior-s3-radio-gains-basic.wav",
