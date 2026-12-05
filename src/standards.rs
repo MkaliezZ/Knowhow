@@ -1307,6 +1307,9 @@ const JIJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
     units: &[
         ("Unit 1 Me and my class", (1, 14, 18)),
         ("Unit 2 Festivals and holidays", (15, 28, 17)),
+        ("Unit 3 Better you, better me!", (29, 42, 16)),
+        ("Unit 4 Being a good learner", (43, 56, 15)),
+        ("Unit 5 Work education", (57, 70, 15)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[],

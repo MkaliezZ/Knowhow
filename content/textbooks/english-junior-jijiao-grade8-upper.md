@@ -1,8 +1,8 @@
 # 冀教版初中英语八年级上册逐页对照
 
-河北教育出版社，封面标记 2024 年审定。国家平台版本记录更新于 2026 年 8 月 26 日。数字书影的图号比印刷页大 7。第一、二单元已对照第 1–28 页，题目依据 2025 年修订义教英语课标独立编写。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/448cb9d0-38c8-c2a5-e7f9-13015370b307.json) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/1.jpg) · [目录上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/5.jpg) · [目录下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/6.jpg) · [附录目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/7.jpg)
+河北教育出版社，封面标记 2024 年审定。国家平台版本记录更新于 2026 年 8 月 26 日。数字书影的图号比印刷页大 7。第一至第五单元已对照第 1–70 页，题目依据 2025 年修订义教英语课标独立编写。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/448cb9d0-38c8-c2a5-e7f9-13015370b307.json) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/1.jpg) · [目录上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/5.jpg) · [目录下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/6.jpg) · [附录目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/7.jpg)
 
-在学习页筛选「英语」「初中」「八年级」「冀教版初中英语（2024年审定）」「八年级上册」，选单元或小节。35 个入口关联 19 个知识点、23 项现行课标、70 道唯一诊断题和 8 段原创台词的合成录音。每个入口配基础题和迁移题。 [题证与课堂取证](english-junior-jijiao-grade8-upper.json) · [录音台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语上册诊断录音)
+在学习页筛选「英语」「初中」「八年级」「冀教版初中英语（2024年审定）」「八年级上册」，选单元或小节。81 个入口关联 35 个知识点、34 项现行课标、162 道唯一诊断题和 18 段原创台词的合成录音。每个入口配基础题和迁移题。 [题证与课堂取证](english-junior-jijiao-grade8-upper.json) · [录音台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语上册诊断录音)
 
 `GET /api/practice/english-junior-jijiao-grade8-upper` 返回栏目、印刷页和题号。开始测评时将对应的 `section` 用作小节筛选值。
 
@@ -51,12 +51,75 @@
 | Understanding cultures · 面向小组说明查到什么和仍缺什么 | [27](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/34.jpg) | 把查到的活动、出处和下一条待查信息编成简报。 |
 | Reviewing and evaluating · 用对照记录检查节日介绍哪里还要补 | [28](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/35.jpg) | 根据学生两次节庆介绍辨认进步和仍应复核的字段。 |
 
+## Unit 3 Better you, better me!
+
+| 栏目 | 印刷页 | 诊断任务 |
+| --- | --- | --- |
+| 开篇 · 给认识自身特点的目标配可观察行动 | [29](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/36.jpg) | 选一条能支持个人特点的具体行动，并留有现阶段还需练习的项目。 |
+| Lesson 1 · 听辨伙伴的特点、例子和提供的帮助 | [30](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/37.jpg) | 听出当事人的困难及同伴给出的选择，分清帮助是否已发生。 |
+| Lesson 1 · 听短对话补写人物特点的证据 | [31](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/38.jpg) | 从听到的描述中抽取可核的动作，配给说话人。 |
+| Lesson 1 · 对个人长处提出有信息差的追问 | [31](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/38.jpg) | 围绕对方说过的能力追问一个实例，核实记录所反映的行动。 |
+| Lesson 2 · 从成长故事核对练习和看得见的变化 | [32](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/39.jpg) | 区分练习前的困难、采用的办法与材料能支持的进步。 |
+| Lesson 2 · 用段落主旨区分进步过程与一场比赛结果 | [33](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/40.jpg) | 从多段选择共同支持的主旨，保留单一事件的具体作用。 |
+| Lesson 3 · 理清登台前后的事件和情绪变化 | [34](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/41.jpg) | 按线索排列第一次受挫、改变练法和后来的尝试。 |
+| Lesson 3 · 判断是同一主语的并列动作还是两个完整分句 | [35](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/42.jpg) | 定位并列连词两边的主谓关系，并用准确连词保持补充或转折。 |
+| Lesson 4 · 从求助邮件和回应中分清感受、困难与建议 | [36](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/43.jpg) | 给求助者的真实困难配一条可以选择的建议。 |
+| Lesson 4 · 把成长建议与它实际要解决的问题配对 | [37](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/44.jpg) | 在多个建议中按当事人限制选择可执行办法。 |
+| Lesson 4 · 第一次描述自己时用行动证据代替空泛评价 | [37](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/44.jpg) | 修改简短英语自我介绍，用真实行动说明长处并保留成长项。 |
+| Lesson 5 · 读学习受挫记录找出可以调整的原因 | [38](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/45.jpg) | 从事实找出阻碍完成任务的具体做法，并选择一个可复测的调整。 |
+| Lesson 5 · 用项目表复述困难、改变、证据和下一步 | [39](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/46.jpg) | 按时间复述受挫和改变的方法，引用一次有范围的结果。 |
+| Understanding cultures · 按英语人物资料核对时期与行动 | [40](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/47.jpg) | 从人物文化阅读区分写在年表中的行动和读者解释。 |
+| Understanding cultures · 区分名言语境与自己举的例子 | [41](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/48.jpg) | 先说明人物材料中的名言说的意思，再清楚标示自己的例子。 |
+| Reviewing and evaluating · 用自评记录选要补练的表达 | [42](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/49.jpg) | 从同伴复述和学习记录选一项还可检验的改进。 |
+
+## Unit 4 Being a good learner
+
+| 栏目 | 印刷页 | 诊断任务 |
+| --- | --- | --- |
+| 开篇 · 把英语学习难处变成可检验的目标 | [43](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/50.jpg) | 用实际任务说明难处，写下相近的复测任务和观察方法。 |
+| Lesson 1 · 听出学科难处并选择具体的学习办法 | [44](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/51.jpg) | 听出当事人遇到的问题和伙伴提出的实际建议。 |
+| Lesson 1 · 对同伴说的学习限制提出具体追问 | [45](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/52.jpg) | 根据同伴的原话追问一个可行时间、资源或需要核对的现象。 |
+| Lesson 2 · 对齐学习日记中的小组、展示和材料 | [46](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/53.jpg) | 提取各组主题和实际展示的材料，选能覆盖全篇的主旨。 |
+| Lesson 2 · 区分科学展示中的观察、解释和待测条件 | [47](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/54.jpg) | 从日记行文区分可以直接看到的变化和提出的解释。 |
+| Lesson 3 · 从学习经历中找出尝试、失败与调整 | [48](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/55.jpg) | 按记录说明原练法怎样造成困难、改了什么和为何还要用新例复测。 |
+| Lesson 3 · 在学习语境里区别能力、建议、可能推断与义务 | [49](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/56.jpg) | 依据交际情境判断同一个情态动词的作用，保留建议的力度。 |
+| Lesson 3 · 保留情态动词后的动词原形 | [49](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/56.jpg) | 把 should 或 can 引出的做法写成语法正确的学习建议。 |
+| Lesson 4 · 分清辩论中两方的观点和各自理由 | [50](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/57.jpg) | 按发言者保留独学与合作各在什么条件下有帮助。 |
+| Lesson 4 · 写出有情境和证据的学习方式偏好 | [51](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/58.jpg) | 清楚说明哪类任务时偏好哪种方法，并用实际体验支持。 |
+| Lesson 5 · 用一次任务中的表现描述有效做法 | [52](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/59.jpg) | 结合任务类型描述有效做法，并用同类材料的表现进一步核查。 |
+| Lesson 5 · 给改进计划加上时段、操作和复查办法 | [53](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/60.jpg) | 把学习计划写成一个可实施的时段、动作与检验标准。 |
+| Understanding cultures · 从作者事例区分学习难处与态度 | [54](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/61.jpg) | 用学习者的表达与行动说明态度，避免把个人经历扩大到全体。 |
+| Understanding cultures · 把建议对准学习者说出的语言难点 | [55](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/62.jpg) | 在新的语言学习情境中给出可选做法与检验方法。 |
+| Reviewing and evaluating · 用两次记录决定学习计划下一次改变 | [56](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/63.jpg) | 保留改善证据，按同样的要求复核仍未练稳的问题。 |
+
+## Unit 5 Work education
+
+| 栏目 | 印刷页 | 诊断任务 |
+| --- | --- | --- |
+| 开篇 · 从劳动计划区分任务、完成量和反思 | [57](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/64.jpg) | 用一条记录说明实际完成的劳动，再另选可以检查的结果。 |
+| Lesson 1 · 听辨家庭成员打算做的事和后来做出的选择 | [58](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/65.jpg) | 记录家庭对话中发生变化的安排和各自承担的动作。 |
+| Lesson 1 · 听家庭分工并确认工具、顺序与允许的动作 | [59](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/66.jpg) | 根据录音确认先后关系和谁可以做哪项家务。 |
+| Lesson 1 · 设计能比较具体家务与完成频次的采访 | [59](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/66.jpg) | 固定回忆时间和家务范围，让未参与者也能如实回答。 |
+| Lesson 2 · 从劳动事例找行动及对应的主要作用 | [60](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/67.jpg) | 把实际做的劳动同作者给出的直接作用配对。 |
+| Lesson 2 · 根据劳动记录分开技能、体力体验与责任 | [61](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/68.jpg) | 将经历中的动作与有证据的技能或责任对应，注明尚未观察的效果。 |
+| Lesson 3 · 按时间复述参观中看到的工序和自己的体验 | [62](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/69.jpg) | 从教育参观记录找出时间、操作与一个能说明认识变化的细节。 |
+| Lesson 3 · 找出定语修饰的名词及它缩小的范围 | [63](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/70.jpg) | 用名词前后修饰信息定位所说对象，再在新行动中保持修饰的归属。 |
+| Lesson 4 · 从职业人物事迹找实际行动和服务范围 | [64](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/71.jpg) | 分开人物的工作时期、持续行动和后人的评价。 |
+| Lesson 4 · 用做过的事说明为什么敬佩一位劳动者 | [65](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/72.jpg) | 根据可查看的服务行为写一段有理由的人物介绍。 |
+| Lesson 5 · 从劳动方案区分目的、时间、工具和分工 | [66](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/73.jpg) | 核对项目说明的各字段，区分目标描述与已经完成的记录。 |
+| Lesson 5 · 给同一劳动项目协调人员、时段和完成证据 | [67](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/74.jpg) | 用并列动作清晰安排分工，让听众知道谁在何时复核成果。 |
+| Understanding cultures · 从各地例子提取劳动教育目的与做法 | [68](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/75.jpg) | 保留材料给出的不同做法，说明它们如何支持共同目的。 |
+| Understanding cultures · 按任务对象和学习证据比较劳动活动 | [69](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/76.jpg) | 用一项共同维度比较记录，再对缺失字段提出问题。 |
+| Reviewing and evaluating · 用项目记录检验劳动描述中的范围和证据 | [70](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/77.jpg) | 分清已经说清的行动和下一次需要举证的效果。 |
+
 ## 课堂取证
 
 - 班级纪念册保留匿名访谈表和经过本人确认的理由。检查小组汇报是否改变了说话人、样本范围和未决定的状态。
 - 节日介绍保留名称、日期、习俗和当年活动的资料出处。小组互评时核对一个可比较的项目，并说明仍缺的资料。
+- 人物成长与学习策略项目保留一次实际表现、一次做法调整和一份同类任务的复测记录。
+- 劳动方案保留准备时间、工具分配和收尾记录，再用一次实际使用情况或同伴反馈核对效果。
 - 选单元自查时留一份初稿和一份修改稿。学生根据听者复述记录下一步。口语交流、写作成品及课堂歌唱另按实际表现取证。
 
 ## 后续原页
 
-第三至第八单元见印刷第 29–112 页。综合复习见第 113–144 页，语音、词汇、专名、结构与表达、动词和语法附录见第 145–177 页。这些范围待逐页补题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial)
+第六至第八单元见印刷第 71–112 页。综合复习见第 113–144 页，语音、词汇、专名、结构与表达、动词和语法附录见第 145–177 页。这些范围待逐页补题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial)

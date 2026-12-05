@@ -2602,7 +2602,7 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 
 ## 冀教版八年级英语上册诊断录音
 
-八段录音由 Knowhow 独立写作台词，并使用合成配音。题组考查新学科与职业意向、活动时间及场地变更、节日名称与对应活动。
+十八段录音由 Knowhow 独立写作台词，并使用合成配音。第一、二单元考查新学科与职业意向、活动变更和节日信息。第三至第五单元考查人物长处、学习困难和家庭分工。
 
 | 文件 | 原创台词 |
 | --- | --- |
@@ -2614,3 +2614,13 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao8-upper-festival-names-listen-transfer.wav` | In Tuesday’s session, pupils will explain Spring Festival greetings. They will show a card for each greeting. The other festivals will be covered another week. |
 | `english-jijiao8-upper-festival-schedule-listen-basic.wav` | Here is an update about the lantern show. We’re moving it into the school hall because of the weather. It will still begin at six. |
 | `english-jijiao8-upper-festival-schedule-listen-transfer.wav` | The festival talk will take place on Saturday instead of Friday. We’re still waiting to find out which room we can use. Please check the room before you send the final notice. |
+| `english-jijiao8-upper-strength-conversation-basic.wav` | Mae says, I’m not sure what to say about myself. Sam replies, Last week you helped a younger pupil read a poster. You could choose that one example for your talk. |
+| `english-jijiao8-upper-strength-conversation-transfer.wav` | Ren says, I’d like to speak, but the whole class makes me nervous. Jo replies, Would you like to practise with me and then start with a small group? Ren says, Yes, let’s try that first. |
+| `english-jijiao8-upper-strength-listen-note-basic.wav` | Nora helped two new members of the club. She showed them how to sort the tools. They were able to put the tools back in the right places. |
+| `english-jijiao8-upper-strength-listen-note-transfer.wav` | Eli drew a route for visitors. Then he asked a pupil who had never used that route to try it. After watching the trial, Eli changed one label. |
+| `english-jijiao8-upper-physics-advice-listen-basic.wav` | Tara says, I can read each step of the demonstration. What I can’t explain is why the two results differ. Is there a way to check my idea? |
+| `english-jijiao8-upper-physics-advice-listen-transfer.wav` | Lian says she can repeat the description from her notes. Mo suggests, Try a different example. Explain it in your own words and point to the evidence you used. |
+| `english-jijiao8-upper-cooking-intentions-basic.wav` | Ellie had planned to finish her game after school. Her brother asked for help setting the table. Ellie said, I’ll finish this game, then come and help at the table. |
+| `english-jijiao8-upper-cooking-intentions-transfer.wav` | Lan says, I can wash the vegetables. I don’t know who will chop them yet. Her brother replies, Let’s agree on that before we start cutting. |
+| `english-jijiao8-upper-cooking-request-listen-basic.wav` | Jay asks, What can I do now? The reply is, Please rinse the apples first. Give them to me afterwards and I’ll slice them. |
+| `english-jijiao8-upper-cooking-request-listen-transfer.wav` | Nia asks, Shall I bring the hot dish now? The reply is, Please put the bowls out first. Wait for me here before we move the hot dish. |

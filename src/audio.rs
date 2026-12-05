@@ -10,6 +10,16 @@ macro_rules! bundled_wavs {
 pub fn wav(name: &str) -> Option<&'static [u8]> {
     bundled_wavs!(
         name,
+        "english-jijiao8-upper-cooking-intentions-basic.wav",
+        "english-jijiao8-upper-cooking-intentions-transfer.wav",
+        "english-jijiao8-upper-cooking-request-listen-basic.wav",
+        "english-jijiao8-upper-cooking-request-listen-transfer.wav",
+        "english-jijiao8-upper-physics-advice-listen-basic.wav",
+        "english-jijiao8-upper-physics-advice-listen-transfer.wav",
+        "english-jijiao8-upper-strength-conversation-basic.wav",
+        "english-jijiao8-upper-strength-conversation-transfer.wav",
+        "english-jijiao8-upper-strength-listen-note-basic.wav",
+        "english-jijiao8-upper-strength-listen-note-transfer.wav",
         "english-jijiao8-upper-after-class-listen-basic.wav",
         "english-jijiao8-upper-after-class-listen-transfer.wav",
         "english-jijiao8-upper-festival-names-listen-basic.wav",
