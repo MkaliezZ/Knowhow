@@ -26,7 +26,9 @@ pub(crate) const YILIN_GRADE_9_LOWER_2013_ASSET: &str =
 pub(crate) const YILIN_GRADE_9_UPPER_EDITION: &str = "译林版初中英语（新教材）";
 pub(crate) const YILIN_GRADE_9_UPPER_ASSET: &str =
     "01b3ebf7-5e9a-471e-a5fe-beb76deb5207.t/zh-CN/1787281767504";
-const PEP_GRADE_9_EDITION: &str = "人教版初中英语（新教材）";
+pub(crate) const PEP_GRADE_9_EDITION: &str = "人教版初中英语（新教材）";
+pub(crate) const PEP_GRADE_9_UPPER_ASSET: &str =
+    "7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626";
 const PEP_GRADE_9_LOWER: &str = "九年级下册";
 const PEP_GRADE_9_LOWER_READER: &str = "https://www.sohu.com/a/1090222739_122740674";
 const FLTRP_JUNIOR_EDITION: &str = "外研版初中英语（新教材）";
@@ -385,6 +387,7 @@ pub struct Audit {
     pub pep_upper_grade_5_words: IndexedLexicon,
     pub pep_lower_grade_5_words: IndexedLexicon,
     pub pep_upper_grade_6_words: IndexedLexicon,
+    pub pep_upper_grade_9_verbs: AppendixLevel,
     pub pep_lower_grade_9_verbs: AppendixLevel,
     pub fltrp_54_upper_grade_6: IndexedLexicon,
     pub fltrp_54_lower_grade_6: IndexedLexicon,
@@ -540,6 +543,12 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
         pep_upper_grade_5_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_5_WORDS)?,
         pep_lower_grade_5_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_5_WORDS)?,
         pep_upper_grade_6_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_6_WORDS)?,
+        pep_upper_grade_9_verbs: audit_verb_inventory(
+            graph,
+            &terms,
+            &PEP_UPPER_GRADE_9_VERBS,
+            include_str!("../content/textbooks/english-junior-pep-grade9-upper-verbs.json"),
+        )?,
         pep_lower_grade_9_verbs: audit_verb_inventory(
             graph,
             &terms,
@@ -2245,6 +2254,19 @@ const YILIN_UPPER_GRADE_9_VERBS: VerbAppendixBook = VerbAppendixBook {
         offset: 1,
     },
     printed_entries: &[(154, 53), (155, 48)],
+};
+
+const PEP_UPPER_GRADE_9_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "人教版九上",
+    edition: PEP_GRADE_9_EDITION,
+    grade: 9,
+    band: "初中",
+    volume: "九年级上册",
+    pages: VerbPageSource::EducationPlatform {
+        asset: PEP_GRADE_9_UPPER_ASSET,
+        offset: 9,
+    },
+    printed_entries: &[(127, 25), (128, 29), (129, 29), (130, 18)],
 };
 
 const PEP_LOWER_GRADE_9_VERBS: VerbAppendixBook = VerbAppendixBook {

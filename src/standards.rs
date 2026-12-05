@@ -1,9 +1,10 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
-    PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, SENIOR_COUNTRY_NAMES,
-    SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
-    SENIOR_SELECTIVE_VOCABULARY, YILIN_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_EDITION,
-    YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION, matches_textbook_image,
+    PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION,
+    PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY,
+    SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY, YILIN_GRADE_9_LOWER_2013_ASSET,
+    YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION,
+    matches_textbook_image,
 };
 use anyhow::{Context, Result, bail, ensure};
 use serde::Deserialize;
@@ -1181,7 +1182,12 @@ pub const ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_APPENDICES: &str =
 pub const ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_WORKBOOK: &str =
     include_str!("../content/textbooks/english-junior-yilin-grade9-upper-workbook.json");
 
+pub const ENGLISH_JUNIOR_PEP_GRADE9_UPPER_APPENDICES: &str =
+    include_str!("../content/textbooks/english-junior-pep-grade9-upper-appendices.json");
+
 const YILIN_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=01b3ebf7-5e9a-471e-a5fe-beb76deb5207&catalogType=tchMaterial&subCatalog=tchMaterial";
+
+const PEP_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&contentType=assets_document&subCatalog=dzjc";
 
 struct EnglishTextbookVolume {
     label: &'static str,
@@ -1301,6 +1307,25 @@ const ENGLISH_YILIN_GRADE9_UPPER_WORKBOOK: EnglishTextbookVolume = EnglishTextbo
     ..ENGLISH_YILIN_GRADE9_UPPER_APPENDICES
 };
 
+const ENGLISH_PEP_GRADE9_UPPER_APPENDICES: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "人教九上附录",
+    edition: PEP_GRADE_9_EDITION,
+    title: "九年级上册",
+    band: "初中",
+    grade: 9,
+    asset: PEP_GRADE_9_UPPER_ASSET,
+    image_offset: 9,
+    reader: PEP_GRADE9_UPPER_READER,
+    indexed_units_only: true,
+    wordlist_pages: &[],
+    units: &[
+        ("附录语法分项", (104, 106, 23)),
+        ("附录专名与文化用词", (107, 116, 61)),
+        ("附录小学复现词", (126, 126, 6)),
+        ("附录不规则动词", (127, 130, 101)),
+    ],
+};
+
 // Each entry gives the exercise, its offset from the first page and its length in pages.
 const YILIN_WORKBOOK_SECTIONS: [(&str, u16, u16); 7] = [
     ("A1", 0, 1),
@@ -1386,6 +1411,14 @@ pub fn english_yilin_grade9_upper_workbook(graph: &Catalog) -> Result<usize> {
     let book = serde_json::from_str(ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_WORKBOOK)?;
     check_yilin_workbook_layout(&book)?;
     check_english_textbook(graph, &book, &ENGLISH_YILIN_GRADE9_UPPER_WORKBOOK)
+}
+
+pub fn english_pep_grade9_upper_appendices(graph: &Catalog) -> Result<usize> {
+    check_english_textbook(
+        graph,
+        &serde_json::from_str(ENGLISH_JUNIOR_PEP_GRADE9_UPPER_APPENDICES)?,
+        &ENGLISH_PEP_GRADE9_UPPER_APPENDICES,
+    )
 }
 
 fn check_yilin_workbook_layout(book: &EnglishTextbook) -> Result<()> {
