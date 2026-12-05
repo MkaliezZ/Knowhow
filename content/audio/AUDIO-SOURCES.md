@@ -2426,3 +2426,14 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-lujiao54-g8-upper-shopping-interview-transfer.wav` | Host: What did you buy this weekend? Nia: I got a notebook on Sunday. I saw a bookmark that I liked, but I decided to wait until next week. Host: So only the notebook this week. Nia: Right. |
 | `english-lujiao54-g8-upper-verb-read-basic.wav` | I read the first chapter every morning. |
 | `english-lujiao54-g8-upper-verb-read-transfer.wav` | Yesterday, after dinner, I read the whole chapter. |
+
+## 鲁教人教五四学制九年级全一册诊断录音
+
+以下 6 段为独立撰写的诊断题录音，覆盖地标所属城市、旅行安排更新、文化物件及展品材料。用 Piper 1.9.0 的 LJSpeech (medium) 英语语音生成，采样率 22,050 Hz，单声道 16 位 PCM。 [Piper](https://github.com/OHF-Voice/piper1-gpl) · [语音模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+- `english-lujiao54-g9-travel-listen-basic.wav` — Our first plan was to meet at the west entrance at nine. The morning bus has been cancelled. Please meet at the east entrance at ten.
+- `english-lujiao54-g9-travel-listen-transfer.wav` — We will meet by the river and visit the tower after lunch. The timetable says there is often a last bus at six, but I still need to ask whether it runs today.
+- `english-lujiao54-g9-tower-listen-basic.wav` — Yellow Crane Tower is in Wuhan. Our group will visit Yueyang Tower in Yueyang on Friday. Tengwang Tower in Nanchang is on next month's list.
+- `english-lujiao54-g9-tower-listen-transfer.wav` — At three, we planned to meet in the upper hall of the tower. That hall is closed today. Meet at the north gate of the riverside museum. The south gate is for staff only.
+- `english-lujiao54-g9-symbol-listen-basic.wav` — The ballet programme goes in the performing arts section. Put the picture of the kite with outdoor activities, please. Let's use the chopsticks to introduce food culture.
+- `english-lujiao54-g9-symbol-listen-transfer.wav` — The owner says this kite has a bamboo frame and a paper cover. She has not found the maker's name. The owner could not say what other groups used to make festival kites.

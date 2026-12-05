@@ -32,6 +32,8 @@ pub(crate) const PEP_GRADE_9_UPPER_ASSET: &str =
 pub(crate) const LUJIAO_FIVE_FOUR_EDITION: &str = "鲁教人教版初中英语（五四学制·新教材）";
 pub(crate) const LUJIAO_GRADE_8_UPPER_ASSET: &str =
     "68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241";
+pub(crate) const LUJIAO_GRADE_9_ASSET: &str =
+    "830ebaf5-86d4-417d-b4f0-c17e757d733d.t/zh-CN/1786586781531";
 const PEP_GRADE_9_LOWER: &str = "九年级下册";
 const PEP_GRADE_9_LOWER_READER: &str = "https://www.sohu.com/a/1090222739_122740674";
 const FLTRP_JUNIOR_EDITION: &str = "外研版初中英语（新教材）";
@@ -392,6 +394,7 @@ pub struct Audit {
     pub pep_upper_grade_6_words: IndexedLexicon,
     pub pep_upper_grade_9_verbs: AppendixLevel,
     pub lujiao_upper_grade_8_verbs: AppendixLevel,
+    pub lujiao_grade_9_verbs: AppendixLevel,
     pub pep_lower_grade_9_verbs: AppendixLevel,
     pub fltrp_54_upper_grade_6: IndexedLexicon,
     pub fltrp_54_lower_grade_6: IndexedLexicon,
@@ -558,6 +561,12 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &LUJIAO_UPPER_GRADE_8_VERBS,
             include_str!("../content/textbooks/english-junior-lujiao-54-grade8-upper-verbs.json"),
+        )?,
+        lujiao_grade_9_verbs: audit_verb_inventory(
+            graph,
+            &terms,
+            &LUJIAO_GRADE_9_VERBS,
+            include_str!("../content/textbooks/english-junior-lujiao-54-grade9-verbs.json"),
         )?,
         pep_lower_grade_9_verbs: audit_verb_inventory(
             graph,
@@ -2300,6 +2309,19 @@ const LUJIAO_UPPER_GRADE_8_VERBS: VerbAppendixBook = VerbAppendixBook {
         offset: 9,
     },
     printed_entries: &[(128, 23), (129, 24), (130, 24), (131, 24), (132, 6)],
+};
+
+const LUJIAO_GRADE_9_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "鲁教人教五四学制九年级全一册",
+    edition: LUJIAO_FIVE_FOUR_EDITION,
+    grade: 9,
+    band: "初中",
+    volume: "九年级全一册",
+    pages: VerbPageSource::EducationPlatform {
+        asset: LUJIAO_GRADE_9_ASSET,
+        offset: 11,
+    },
+    printed_entries: &[(207, 25), (208, 29), (209, 29), (210, 20)],
 };
 
 const FLTRP_54_UPPER_GRADE_7_PAST_VERBS: VerbAppendixBook = VerbAppendixBook {

@@ -1,10 +1,11 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
-    LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET, PEP_GRADE_6_LOWER_2013_ASSET,
-    PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET,
-    SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
-    SENIOR_SELECTIVE_VOCABULARY, YILIN_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_EDITION,
-    YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION, matches_textbook_image,
+    LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET,
+    PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION,
+    PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY,
+    SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY, YILIN_GRADE_9_LOWER_2013_ASSET,
+    YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION,
+    matches_textbook_image,
 };
 use anyhow::{Context, Result, bail, ensure};
 use serde::Deserialize;
@@ -1188,11 +1189,16 @@ pub const ENGLISH_JUNIOR_PEP_GRADE9_UPPER_APPENDICES: &str =
 pub const ENGLISH_JUNIOR_LUJIAO_GRADE8_UPPER: &str =
     include_str!("../content/textbooks/english-junior-lujiao-54-grade8-upper.json");
 
+pub const ENGLISH_JUNIOR_LUJIAO_GRADE9: &str =
+    include_str!("../content/textbooks/english-junior-lujiao-54-grade9.json");
+
 const YILIN_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=01b3ebf7-5e9a-471e-a5fe-beb76deb5207&catalogType=tchMaterial&subCatalog=tchMaterial";
 
 const PEP_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&contentType=assets_document&subCatalog=dzjc";
 
 const LUJIAO_GRADE8_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=68bbb81e-75e7-4fb4-a266-07607fc9a6a6&catalogType=tchMaterial&subCatalog=tchMaterial";
+
+const LUJIAO_GRADE9_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=830ebaf5-86d4-417d-b4f0-c17e757d733d&catalogType=tchMaterial&subCatalog=tchMaterial";
 
 struct EnglishTextbookVolume {
     label: &'static str,
@@ -1408,6 +1414,38 @@ const ENGLISH_LUJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume
     ],
 };
 
+const ENGLISH_LUJIAO_GRADE9: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "鲁教人教五四学制九年级全一册",
+    edition: LUJIAO_FIVE_FOUR_EDITION,
+    title: "九年级全一册",
+    band: "初中",
+    grade: 9,
+    asset: LUJIAO_GRADE_9_ASSET,
+    image_offset: 11,
+    reader: LUJIAO_GRADE9_READER,
+    indexed_units_only: false,
+    wordlist_name_pages: &[],
+    wordlist_pages: &[],
+    units: &[
+        ("Unit 1 Power of Ideas", (1, 12, 12)),
+        ("Unit 2 Beyond Earth", (13, 24, 12)),
+        ("Unit 3 Feel the Rhythm", (25, 36, 13)),
+        ("Unit 4 More than a Game", (37, 48, 13)),
+        ("Unit 5 Let's Celebrate!", (49, 60, 19)),
+        ("Unit 6 A Look into the Past", (61, 72, 19)),
+        ("Unit 7 A Taste of Art", (73, 84, 17)),
+        ("Unit 8 Reduce, Reuse, Recycle", (85, 96, 17)),
+        ("Unit 9 Travel Around", (97, 108, 11)),
+        ("Unit 10 Symbols of China", (109, 120, 11)),
+        ("Unit 11 Open to New Beginnings", (121, 132, 17)),
+        ("Reading Plus", (133, 149, 11)),
+        ("Drama", (150, 163, 6)),
+        ("Listening Scripts", (164, 177, 22)),
+        ("附录语法", (178, 186, 13)),
+        ("附录不规则动词", (207, 210, 103)),
+    ],
+};
+
 // Each entry gives the exercise, its offset from the first page and its length in pages.
 const YILIN_WORKBOOK_SECTIONS: [(&str, u16, u16); 7] = [
     ("A1", 0, 1),
@@ -1511,6 +1549,14 @@ pub fn english_lujiao_grade8_upper(graph: &Catalog) -> Result<usize> {
         graph,
         &serde_json::from_str(ENGLISH_JUNIOR_LUJIAO_GRADE8_UPPER)?,
         &ENGLISH_LUJIAO_GRADE8_UPPER,
+    )
+}
+
+pub fn english_lujiao_grade9(graph: &Catalog) -> Result<usize> {
+    check_english_textbook(
+        graph,
+        &serde_json::from_str(ENGLISH_JUNIOR_LUJIAO_GRADE9)?,
+        &ENGLISH_LUJIAO_GRADE9,
     )
 }
 
