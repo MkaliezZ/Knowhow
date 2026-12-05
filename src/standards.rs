@@ -1,6 +1,6 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
-    LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET,
+    COMPULSORY_EDITION, LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET,
     PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION,
     PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY,
     SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY, YILIN_GRADE_9_LOWER_2013_ASSET,
@@ -1202,7 +1202,7 @@ const SHANGHAI_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume 
         ("附录专名和文化", (105, 105, 32)),
         ("附录语法术语", (106, 106, 4)),
         ("附录动词复习", (107, 108, 8)),
-        ("附录初中总词表", (109, 129, 239)),
+        ("附录初中总词表", (109, 129, 725)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[
@@ -1904,6 +1904,14 @@ struct EnglishTextbookLesson {
     classroom_evidence: Option<String>,
     irregular: Option<EnglishIrregularForms>,
     review_of: Option<String>,
+    canonical_review: Option<EnglishCanonicalWordReview>,
+}
+
+#[derive(Deserialize)]
+struct EnglishCanonicalWordReview {
+    term: String,
+    volume: String,
+    reference: String,
 }
 
 #[derive(Deserialize)]
@@ -1980,11 +1988,12 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog) -> Result<usize> {
         .map(|lesson| (lesson.section.as_str(), lesson))
         .collect();
     let mut pages = BTreeMap::<u16, usize>::new();
-    let mut reused = 0;
+    let mut unit_reused = 0;
+    let mut standard_reused = 0;
     for lesson in &book.lessons {
         if lesson.unit != "附录初中总词表" {
             ensure!(
-                lesson.review_of.is_none(),
+                lesson.review_of.is_none() && lesson.canonical_review.is_none(),
                 "{} 不属于初中总词表",
                 lesson.section
             );
@@ -1994,25 +2003,55 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog) -> Result<usize> {
             bail!("{} 缺少唯一的初中总词表页码", lesson.section);
         };
         *pages.entry(*page).or_default() += 1;
+        let term = lesson
+            .section
+            .strip_prefix("初中总词表 · ")
+            .context("缺少初中总词表词项")?;
         if let Some(section) = lesson.review_of.as_deref() {
             let original = unit_words
                 .get(section)
                 .context("缺少被复用的单元词表入口")?;
+            let (_, original_term) = original
+                .section
+                .rsplit_once(" · ")
+                .context("缺少单元词项")?;
             ensure!(
-                original.section.rsplit_once(" · ").map(|(_, term)| term)
-                    == lesson.section.rsplit_once(" · ").map(|(_, term)| term)
+                lesson.canonical_review.is_none()
+                    && (original_term == term || term.strip_suffix(" [n]") == Some(original_term))
                     && original.topic == lesson.topic
                     && original.questions == lesson.questions,
                 "{} 与单元词表的词项、知识点或题组不符",
                 lesson.section
             );
-            reused += 1;
+            unit_reused += 1;
+        } else if let Some(review) = &lesson.canonical_review {
+            ensure!(
+                term == review.term
+                    && matches!(
+                        review.volume.as_str(),
+                        "附录3 · 二级词汇" | "附录3 · 三级词汇"
+                    )
+                    && graph.topics[&lesson.topic]
+                        .editions
+                        .iter()
+                        .any(|placement| {
+                            placement.name == COMPULSORY_EDITION
+                                && placement.volume == review.volume
+                                && placement.chapter.as_deref() == Some(term)
+                                && placement.reference.as_deref() == Some(review.reference.as_str())
+                                && placement.diagnostic_questions == lesson.questions
+                        }),
+                "{} 与现行课标词项、来源或题组不符",
+                lesson.section
+            );
+            standard_reused += 1;
         }
     }
     ensure!(
         pages.into_iter().eq((109..=129).zip([
-            8, 14, 13, 12, 15, 9, 17, 11, 12, 9, 9, 11, 8, 10, 15, 15, 12, 12, 12, 11, 4,
-        ])) && reused == 170,
+            30, 34, 37, 33, 39, 39, 39, 29, 37, 23, 39, 32, 36, 35, 46, 43, 41, 34, 36, 27, 16,
+        ])) && unit_reused == 178
+            && standard_reused == 434,
         "沪教版九下总词表的逐页选练分布或复用数量不符"
     );
     Ok(count)

@@ -8,7 +8,7 @@
 
 第 97–108 页已接入 422 个附录选练入口，关联 12 个知识点、12 项课标要求和 460 道独立编写的诊断题。连同正文共 488 个入口、57 个知识点、57 项课标要求、592 道去重题和 14 段录音。A–Z 复用单元词表题组。Africa、Canada 和 the Pacific 的专名入口也复用同一题组。
 
-第 109–129 页的初中总词表已登记 239 项。21 页均有可选练入口，其中 170 项复用本册单元词表的等价题组，69 项配有 138 道独立编写的诊断题。本册现有 727 个入口、65 个知识点、58 项现行课标要求和 730 道去重题。总词表仍需逐词核对其余用法，第 107–108 页的不规则动词也待补逐词题证。
+第 109–129 页的初中总词表已登记 725 项用法。其中 434 项复用现行义教词汇题组，178 项复用本册单元词表题组，113 项配有 226 道独立编写的诊断题。本册现有 1,213 个入口、161 个知识点、59 项已登记的现行课标要求，共 1,642 道去重题。总词表仍需核对其余用法，第 107–108 页的不规则动词待补逐词题证。
 
 | 印刷页 | 原书栏目及题证 |
 | --- | --- |
@@ -17,7 +17,7 @@
 | [105](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/115.jpg) | 32 项，包括 15 个人名、10 个地名、3 个节日和 4 个其他专名或术语。 |
 | [106](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/116.jpg) | 4 项均可按术语选练。 |
 | [107–108](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/117.jpg) | 8 组原创复习题，练助动词、时态、同形词判断和常见变体。 |
-| [109–129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/119.jpg) | 239 项已逐项选练，逐词验收继续。 |
+| [109–129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/119.jpg) | 725 项已逐项选练，其余用法待核。 |
 
 ## Unit 1 Great explorations
 
@@ -123,30 +123,30 @@
 
 ## 初中总词表选练
 
-总词表与单元词表在词形及用法相同时共用题组。接口的 `review_of` 字段给出原单元入口。用法有变化时分别登记，例如单元词表的 `state` 表示州，总词表的 `state` 表示陈述。教师可按以往错题涉及的词项安排复习，再让学生用新语境区分同形词。
+接口的 `canonical_review` 指向现行义教词汇附录的词项和原页，`review_of` 指向本册单元词表中同用法的入口。词义有变化时分别登记。例如总词表的 `state` 同时列出“陈述”和“州”，分别用通知转述和地点资料考查。`scissors` 可分别练习词义和辅音拼读，拼读题复用已有听辨录音。
 
-| 印刷页 | 已登记用法 | 来自单元词表的题组 | 独立编写的题组 |
-| --- | ---: | ---: | ---: |
-| [109](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/119.jpg) | 8 | 4 | 4 |
-| [110](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/120.jpg) | 14 | 10 | 4 |
-| [111](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/121.jpg) | 13 | 10 | 3 |
-| [112](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/122.jpg) | 12 | 9 | 3 |
-| [113](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/123.jpg) | 15 | 11 | 4 |
-| [114](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/124.jpg) | 9 | 5 | 4 |
-| [115](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/125.jpg) | 17 | 14 | 3 |
-| [116](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/126.jpg) | 11 | 8 | 3 |
-| [117](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/127.jpg) | 12 | 9 | 3 |
-| [118](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/128.jpg) | 9 | 6 | 3 |
-| [119](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/129.jpg) | 9 | 6 | 3 |
-| [120](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/130.jpg) | 11 | 8 | 3 |
-| [121](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/131.jpg) | 8 | 5 | 3 |
-| [122](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/132.jpg) | 10 | 7 | 3 |
-| [123](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/133.jpg) | 15 | 12 | 3 |
-| [124](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/134.jpg) | 15 | 12 | 3 |
-| [125](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/135.jpg) | 12 | 9 | 3 |
-| [126](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/136.jpg) | 12 | 8 | 4 |
-| [127](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/137.jpg) | 12 | 9 | 3 |
-| [128](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/138.jpg) | 11 | 8 | 3 |
-| [129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/139.jpg) | 4 | 0 | 4 |
+| 印刷页 | 已登记用法 | 现行课标题组 | 本册单元题组 | 独立编写的题组 |
+| --- | ---: | ---: | ---: | ---: |
+| [109](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/119.jpg) | 30 | 21 | 4 | 5 |
+| [110](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/120.jpg) | 34 | 19 | 10 | 5 |
+| [111](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/121.jpg) | 37 | 21 | 11 | 5 |
+| [112](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/122.jpg) | 33 | 19 | 9 | 5 |
+| [113](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/123.jpg) | 39 | 20 | 12 | 7 |
+| [114](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/124.jpg) | 39 | 27 | 6 | 6 |
+| [115](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/125.jpg) | 39 | 19 | 14 | 6 |
+| [116](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/126.jpg) | 29 | 15 | 9 | 5 |
+| [117](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/127.jpg) | 37 | 25 | 9 | 3 |
+| [118](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/128.jpg) | 23 | 13 | 6 | 4 |
+| [119](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/129.jpg) | 39 | 25 | 7 | 7 |
+| [120](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/130.jpg) | 32 | 18 | 8 | 6 |
+| [121](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/131.jpg) | 36 | 25 | 6 | 5 |
+| [122](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/132.jpg) | 35 | 23 | 7 | 5 |
+| [123](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/133.jpg) | 46 | 28 | 12 | 6 |
+| [124](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/134.jpg) | 43 | 25 | 13 | 5 |
+| [125](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/135.jpg) | 41 | 26 | 9 | 6 |
+| [126](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/136.jpg) | 34 | 18 | 9 | 7 |
+| [127](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/137.jpg) | 36 | 21 | 9 | 6 |
+| [128](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/138.jpg) | 27 | 14 | 8 | 5 |
+| [129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/139.jpg) | 16 | 12 | 0 | 4 |
 
-总词表选练新增 4 条跨学科关系。数学的找零支持阅读英文收据，信息科技的授权范围支持理解照片的用途许可，地理图的指向标支持英文寻路，体育课的比赛记录支持区分领先者与最终胜者。
+总词表选练已核对五条跨学科关系。数学的找零支持阅读英文收据，信息科技的授权范围支持理解照片的用途许可，地理图的指向标支持英文寻路，体育课的比赛记录支持区分领先者与最终胜者，科学课的水体分类支持读懂 `fresh water` 和盐度记录。英语内部另有一条关联衔接辅音听辨与词典音标核查。
