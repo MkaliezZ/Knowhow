@@ -1191,6 +1191,7 @@ struct EnglishTextbookVolume {
     reader: &'static str,
     units: &'static [(&'static str, (u16, u16, usize))],
     appendices_only: bool,
+    wordlist_pages: &'static [(u16, usize)],
 }
 
 const ENGLISH_PEP_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -1203,6 +1204,7 @@ const ENGLISH_PEP_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolu
     image_offset: 5,
     reader: PEP_GRADE6_LOWER_2013_READER,
     appendices_only: false,
+    wordlist_pages: &[],
     units: &[
         ("Unit 1 How tall are you?", (2, 11, 11)),
         ("Unit 2 Last weekend", (12, 21, 10)),
@@ -1230,6 +1232,7 @@ const ENGLISH_YILIN_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVo
     image_offset: 1,
     reader: YILIN_GRADE9_LOWER_2013_READER,
     appendices_only: false,
+    wordlist_pages: &[],
     units: &[
         ("Unit 1 Asia", (6, 19, 14)),
         ("Unit 2 Great people", (20, 33, 13)),
@@ -1256,12 +1259,24 @@ const ENGLISH_YILIN_GRADE9_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
     image_offset: 1,
     reader: YILIN_GRADE9_UPPER_READER,
     appendices_only: true,
+    wordlist_pages: &[
+        (174, 66),
+        (175, 72),
+        (176, 75),
+        (177, 75),
+        (178, 18),
+        (179, 62),
+        (180, 65),
+        (181, 58),
+        (182, 66),
+        (183, 55),
+    ],
     units: &[
         ("附录不规则动词", (154, 155, 101)),
         ("附录注释", (156, 164, 55)),
         ("附录语法复查", (165, 173, 26)),
-        ("附录词汇", (174, 178, 29)),
-        ("附录 A–Z", (179, 183, 29)),
+        ("附录词汇", (174, 178, 306)),
+        ("附录 A–Z", (179, 183, 306)),
         ("附录专名", (184, 185, 73)),
         ("附录文化词例", (165, 165, 1)),
     ],
@@ -1338,6 +1353,7 @@ fn check_english_textbook(
     let mut unique = BTreeSet::new();
     let mut words = BTreeMap::new();
     let mut alphabetical = BTreeMap::new();
+    let mut wordlist_pages = BTreeMap::<u16, usize>::new();
     for lesson in &book.lessons {
         let section = lesson.section.as_str();
         let unit = lesson.unit.as_str();
@@ -1423,6 +1439,13 @@ fn check_english_textbook(
             "附录 A–Z" => &mut alphabetical,
             _ => continue,
         };
+        if !volume.wordlist_pages.is_empty() {
+            ensure!(
+                lesson.printed_pages.len() == 1,
+                "{label}词项 {section} 需要定位到唯一印刷页"
+            );
+            *wordlist_pages.entry(first).or_default() += 1;
+        }
         let (_, term) = section
             .rsplit_once(" · ")
             .with_context(|| format!("{section} 缺逐词定位"))?;
@@ -1441,6 +1464,12 @@ fn check_english_textbook(
             "{label} {unit} 存在未覆盖的印刷页或栏目"
         );
     }
+    ensure!(
+        wordlist_pages
+            .into_iter()
+            .eq(volume.wordlist_pages.iter().copied()),
+        "{label}单元词表或 A–Z 的逐页词项数量不符"
+    );
     let placement_count = graph
         .topics
         .values()

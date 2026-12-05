@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 9,549 个知识点和 74,244 道诊断题。15,939 条关系中有 3,518 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 9,549 个知识点和 74,454 道诊断题。15,945 条关系中有 3,524 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教语文 2025 年修订课标按六三学制逐条核对了一至九年级的 73 条编号学段要求及 4 段文化内容实施说明。每条配基础题、迁移题和课堂观察方法。识字积累、书法临摹、整本书阅读等表现由课堂和学习档案记录。[语文学段实作](content/practice/chinese-stages.md#一至九年级课标逐条对照)
 
@@ -148,7 +148,7 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 
 人教版英语九年级上册有 140 处基于正式原页的测评栏目，九年级下册有 76 处基于公开样本的预习栏目。两部选学戏剧都有原创听读及改编练习。下册的页码和活动需用正式版复核。 [九年级上册逐页对照](content/textbooks/english-junior-pep-grade9-upper.md) · [九年级下册公开样本预对照](content/textbooks/english-junior-pep-grade9-lower-sample.md)
 
-译林版初中英语九年级上册（2026 年新版）有 477 处可筛选栏目，关联 55 个知识点和 705 道去重诊断题。书后 101 个不规则动词、73 个专名及 55 条编号注释均可逐项做基础题和迁移题，语法复查有 26 个分项练习。29 个重点词项可从单元词表和 A–Z 进入同一题组。[译林九上逐页对照](content/textbooks/english-junior-yilin-grade9-upper.md) · [附录索引](content/textbooks/english-junior-yilin-grade9-upper-appendices.json)
+译林版初中英语九年级上册（2026 年新版）有 1,031 处可筛选栏目，关联 106 个知识点和 1,256 道去重诊断题。书后 306 个词项均可从单元词表与 A–Z 进入同一组基础题和迁移题。101 个不规则动词、73 个专名、55 条编号注释及 26 个语法复查分项也可单独选练。[译林九上逐页对照](content/textbooks/english-junior-yilin-grade9-upper.md) · [附录索引](content/textbooks/english-junior-yilin-grade9-upper-appendices.json)
 
 译林版英语九年级下册 2013 年审定在架版已核对印刷第 6–87 页。四个单元、两个项目和附录共 572 个入口，关联 15 项现行课标要求与 776 道去重题。单元词表和 A–Z 的 179 个词项、40 个专名、96 个不规则动词可逐项选练。新版待取得正式教材原页后对照。 [译林九下在架版逐页对照](content/textbooks/english-junior-yilin-grade9-lower-2013.md)
 
