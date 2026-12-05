@@ -2528,3 +2528,22 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-fltrp-senior-s2-ecosystem-doubt-listen-transfer.wav` | The students have not agreed about the cause of the difference. They agree to count the two sites for equal periods next time. They will also note the weather to make clear how the observations were made. |
 | `english-fltrp-senior-s2-emergency-discussion-listen-basic.wav` | Two classmates read different messages about a venue closure. Both agree that they should tell the rest of the group where to find the current official notice. They ask the organiser to keep the original contact channel open. |
 | `english-fltrp-senior-s2-emergency-discussion-listen-transfer.wav` | The staff message has not confirmed that the courtyard reopened. The group agrees to wait in the supervised area named in the earlier plan. One person will ask staff to check the update and report it to everyone. |
+
+## 外研版高中英语选择性必修第三册诊断录音
+
+以下 12 段英语听辨由 Knowhow 独立编写，用 Piper 1.3.0 与 LJSpeech medium 音色合成，采用单声道、22,050 Hz、16 位 PCM WAV。 [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 原创脚本 |
+| --- | --- |
+| `english-fltrp-senior-s3-speech-outline-basic.wav` | Today I’ll talk about our museum label test. Readers tried a crowded label and a spaced label. They found the date more quickly on the spaced label. We tested the labels on just one display. |
+| `english-fltrp-senior-s3-speech-outline-transfer.wav` | The subject of this talk is the noticeboard in our rehearsal room. In the trial, the group that saw notices with clear symbols found the exit information sooner. The result tells us about this room; another hall could give a different result. |
+| `english-fltrp-senior-s3-radio-gains-basic.wav` | Host: What did the museum's new cards achieve? Curator: Visitors still spent about the same time in the hall, but they asked fewer questions about where to go. Host: What source shows that? Curator: The desk staff kept a daily tally for a week. |
+| `english-fltrp-senior-s3-radio-gains-transfer.wav` | Host: Did Noor make the cards? Producer: That was the designer's job. Noor reviewed our notes and spotted a date we had missed. I checked the date against the event records before the cards went out. |
+| `english-fltrp-senior-s3-interview-memories-basic.wav` | Interviewer: What do you remember from the day your family moved? Grandmother: I remember seeing the suitcases in the hall. Granddaughter: I know the story from a letter she kept. I wasn't there that day. |
+| `english-fltrp-senior-s3-interview-memories-transfer.wav` | Interviewer: Where did that detail come from? Grandfather: I remember getting on the bus, but I can't recall its color. Grandchild: The family letter says the neighbors shared a warm meal. It says nothing about how the bus looked. |
+| `english-fltrp-senior-s3-future-dialogue-basic.wav` | Visitor: Is a reading window somewhere near the entrance? Host: By window I mean a period of time. Your reading window is from two until three, in the room on the left. Visitor: Thanks. I'll be there at two. |
+| `english-fltrp-senior-s3-future-dialogue-transfer.wav` | Visitor: Does quiet mode mean I have to leave this desk? Host: You can stay and send text replies. The label means sound needs to be switched off. Visitor: I'll turn off the sound before replying. |
+| `english-fltrp-senior-s3-practice-conversation-basic.wav` | Student: Do I need to buy a guide for the nature walk? Librarian: The leader will give you a guide. First check where the walk starts. It meets at the small gate beside the garden. |
+| `english-fltrp-senior-s3-practice-conversation-transfer.wav` | Visitor: Do we begin by copying the object in the museum session? Assistant: No. There’s an introduction before the demonstration. You'll have a chance to make your own version later. Visitor: I see. I'll stay for the whole session. |
+| `english-fltrp-senior-s3-blog-check-basic.wav` | Visitor: My draft says I saw the reeds beside the bridge. Guide: Those reeds were beside the south pond. You heard the birds by the bridge. Visitor: Thanks. I'll correct the location of the reeds. |
+| `english-fltrp-senior-s3-blog-check-transfer.wav` | Gardener: That note has two versions. The first frost was by the pond, and I wrote it down on Tuesday. The plants by the school gate were still clear. Student: I'll keep Tuesday and the pond together in the final note. |
