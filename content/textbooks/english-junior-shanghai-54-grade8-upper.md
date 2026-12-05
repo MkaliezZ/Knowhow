@@ -2,7 +2,7 @@
 
 上海教育出版社出版。国家中小学智慧教育平台将本册列为根据 2022 年版课标修订，2026 年 8 月 27 日上架。诊断题对应义务教育英语 2025 年修订课标，题干、虚构材料与新增配音脚本由 Knowhow 独立编写。教材图号为印刷页加 7。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dbfcba4a-fe4e-1693-0c18-cabaccfe81cb&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.json) · [版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/3.jpg) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/5.jpg)
 
-筛选「英语」「初中」「八年级」「沪教版初中英语（五四学制·新教材）」「八年级上册」再选择栏目。已登记 716 个练习入口，关联 128 个知识点、872 道唯一诊断题和 42 段录音。每个入口都有基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语八年级上册诊断音频)
+筛选「英语」「初中」「八年级」「沪教版初中英语（五四学制·新教材）」「八年级上册」再选择栏目。已登记 822 个练习入口，关联 132 个知识点、1,084 道唯一诊断题和 43 段录音。每个入口都有基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语八年级上册诊断音频)
 
 ## Unit 1 Water
 
@@ -269,4 +269,12 @@
 - 社区比较注明取景点、日期与可复核来源，再观察学生如何说明照片范围和变化原因。
 - 团队与未来单元保存角色轮换、试行结果、现场汇报及下一步修订。
 
-第 151 页起的不规则动词附录待逐项诊断。
+## 不规则动词
+
+第 151–153 页的 106 个不同动词已逐项核对。按「附录不规则动词」或「动词 · 词项」选练，每项有基础题和迁移题。分册索引给出每页的首尾词项，词形共用七年级下册的已核清单。212 道题复用项目里已经验收的题证。 [分册原页索引](english-junior-shanghai-54-irregular-verb-pages.json) · [共用词形索引](english-junior-shanghai-54-grade7-lower-verbs.json)
+
+| 印刷页 | 词项数 | 首尾词项 |
+| --- | ---: | --- |
+| [151](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/158.jpg) | 46 | awake–hurt |
+| [152](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/159.jpg) | 48 | keep–sweep |
+| [153](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/160.jpg) | 12 | swim–write |

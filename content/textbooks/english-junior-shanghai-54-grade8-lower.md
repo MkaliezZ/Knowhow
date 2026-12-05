@@ -2,7 +2,7 @@
 
 上海教育出版社出版，束定芳主编，葛现茹分册主编。国家平台书目注明按 2022 年版课标修订，2026 年 3 月 2 日上架。诊断题登记在义务教育英语 2025 年修订课标下。教材图号为印刷页码加 7。题干、场景和配音脚本均为 Knowhow 独立编写。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a5e66ba2-d435-9e52-1dc4-0034467293d2&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/a5e66ba2-d435-9e52-1dc4-0034467293d2.json) · [版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/3.jpg) · [目录首页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/5.jpg)
 
-筛选「英语」「初中」「八年级」「沪教版初中英语（五四学制·新教材）」「八年级下册」再选具体栏目。六个单元的主要栏目、文化角、文学角和已登记的附录共有 635 个练习入口，关联 108 个知识点、756 道唯一诊断题和 24 段录音。每个入口均有基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语八年级下册诊断音频)
+筛选「英语」「初中」「八年级」「沪教版初中英语（五四学制·新教材）」「八年级下册」再选具体栏目。六个单元的主要栏目、文化角、文学角和已登记的附录共有 741 个练习入口，关联 112 个知识点、967 道唯一诊断题和 25 段录音。每个入口均有基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语八年级下册诊断音频)
 
 ## Unit 1 Art and artists
 
@@ -274,4 +274,12 @@
 
 题组按本册的义项及搭配配对。科技故事中的 course 表示事物发展的进程；天气报告中的 pick up 表示风力增强；时装语境中的 fit 表示尺码合适。英美写法有 jewellery 与 jewelry、towards 与 toward 的对应练习。学生还可用数学课学过的整体与部分解释英语的 pie chart 和 account for。
 
-第 143–145 页不规则动词的逐项诊断仍待补齐。
+## 不规则动词
+
+第 143–145 页的 106 个不同动词已逐项核对。按「附录不规则动词」或「动词 · 词项」选练，每项有基础题和迁移题。分册索引给出每页的首尾词项，词形共用七年级下册的已核清单。212 道题复用项目里已经验收的题证。 [分册原页索引](english-junior-shanghai-54-irregular-verb-pages.json) · [共用词形索引](english-junior-shanghai-54-grade7-lower-verbs.json)
+
+| 印刷页 | 词项数 | 首尾词项 |
+| --- | ---: | --- |
+| [143](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/150.jpg) | 42 | awake–hear |
+| [144](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/151.jpg) | 48 | hide–spread |
+| [145](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/152.jpg) | 16 | stand–write |

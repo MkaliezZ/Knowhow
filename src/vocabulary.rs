@@ -42,6 +42,10 @@ const SHANGHAI_GRADE_8_LOWER_ASSET: &str =
     "a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975";
 const SHANGHAI_GRADE_9_UPPER_ASSET: &str =
     "1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828";
+const SHANGHAI_GRADE_7_LOWER_VERB_INDEX: &str =
+    include_str!("../content/textbooks/english-junior-shanghai-54-grade7-lower-verbs.json");
+const SHANGHAI_IRREGULAR_VERB_PAGES: &str =
+    include_str!("../content/textbooks/english-junior-shanghai-54-irregular-verb-pages.json");
 
 #[derive(Deserialize)]
 struct Reference {
@@ -310,7 +314,7 @@ struct FltrpVerbInventory {
     verbs: BTreeMap<String, FltrpVerbForms>,
 }
 
-#[derive(Deserialize)]
+#[derive(Clone, Deserialize)]
 struct FltrpVerbForms {
     page: u16,
     base: Vec<String>,
@@ -395,6 +399,7 @@ pub struct Audit {
     pub shanghai_54_lower_grade_8_words: IndexedLexicon,
     pub shanghai_54_upper_grade_9_reference: AppendixLevel,
     pub shanghai_54_upper_grade_9_words: IndexedLexicon,
+    pub shanghai_54_additional_verb_appendices: BTreeMap<&'static str, AppendixLevel>,
     words: usize,
     phrases: usize,
     diagnostic_questions: usize,
@@ -578,7 +583,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &SHANGHAI_GRADE_7_LOWER_VERBS,
-            include_str!("../content/textbooks/english-junior-shanghai-54-grade7-lower-verbs.json"),
+            SHANGHAI_GRADE_7_LOWER_VERB_INDEX,
         )?,
         shanghai_54_upper_grade_8_reference: audit_shanghai_reference_appendix(
             graph,
@@ -609,6 +614,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &SHANGHAI_GRADE_9_UPPER_WORDS,
+        )?,
+        shanghai_54_additional_verb_appendices: audit_shanghai_verb_pages(
+            graph,
+            &terms,
+            SHANGHAI_IRREGULAR_VERB_PAGES,
         )?,
         words,
         phrases: terms.len() - words,
@@ -2255,6 +2265,111 @@ const SHANGHAI_GRADE_7_LOWER_VERBS: VerbAppendixBook = VerbAppendixBook {
     printed_entries: &[(144, 42), (145, 48), (146, 16)],
 };
 
+const SHANGHAI_OTHER_VERB_BOOKS: [VerbAppendixBook; 4] = [
+    VerbAppendixBook {
+        label: "沪教版五四学制七上",
+        volume: "七年级上册",
+        pages: VerbPageSource::EducationPlatform {
+            asset: SHANGHAI_GRADE_7_UPPER_ASSET,
+            offset: 9,
+        },
+        printed_entries: &[(157, 42), (158, 48), (159, 16)],
+        ..SHANGHAI_GRADE_7_LOWER_VERBS
+    },
+    VerbAppendixBook {
+        label: "沪教版五四学制八上",
+        grade: 8,
+        volume: "八年级上册",
+        pages: VerbPageSource::EducationPlatform {
+            asset: SHANGHAI_GRADE_8_UPPER_ASSET,
+            offset: 7,
+        },
+        printed_entries: &[(151, 46), (152, 48), (153, 12)],
+        ..SHANGHAI_GRADE_7_LOWER_VERBS
+    },
+    VerbAppendixBook {
+        label: "沪教版五四学制八下",
+        grade: 8,
+        volume: "八年级下册",
+        pages: VerbPageSource::EducationPlatform {
+            asset: SHANGHAI_GRADE_8_LOWER_ASSET,
+            offset: 7,
+        },
+        printed_entries: &[(143, 42), (144, 48), (145, 16)],
+        ..SHANGHAI_GRADE_7_LOWER_VERBS
+    },
+    VerbAppendixBook {
+        label: "沪教版五四学制九上",
+        grade: 9,
+        volume: "九年级上册",
+        pages: VerbPageSource::EducationPlatform {
+            asset: SHANGHAI_GRADE_9_UPPER_ASSET,
+            offset: 7,
+        },
+        printed_entries: &[(147, 44), (148, 48), (149, 14)],
+        ..SHANGHAI_GRADE_7_LOWER_VERBS
+    },
+];
+
+#[derive(Deserialize)]
+struct ShanghaiVerbPage {
+    image: String,
+    first: String,
+    last: String,
+}
+
+fn audit_shanghai_verb_pages(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+    index: &str,
+) -> Result<BTreeMap<&'static str, AppendixLevel>> {
+    let mut books: BTreeMap<String, BTreeMap<u16, ShanghaiVerbPage>> =
+        serde_json::from_str(index).context("读取沪教版不规则动词分册原页索引")?;
+    let shared: FltrpVerbInventory = serde_json::from_str(SHANGHAI_GRADE_7_LOWER_VERB_INDEX)
+        .context("读取沪教版不规则动词共有词形")?;
+    ensure!(
+        books.len() == SHANGHAI_OTHER_VERB_BOOKS.len(),
+        "沪教版不规则动词分册数不符"
+    );
+    let mut reports = BTreeMap::new();
+    for book in &SHANGHAI_OTHER_VERB_BOOKS {
+        let label = book.label;
+        let printed = books
+            .remove(book.volume)
+            .with_context(|| format!("{label}未登记不规则动词附录"))?;
+        let mut inventory = FltrpVerbInventory {
+            pages: BTreeMap::new(),
+            verbs: BTreeMap::new(),
+        };
+        for (page, range) in printed {
+            ensure!(
+                range.first <= range.last
+                    && shared.verbs.contains_key(&range.first)
+                    && shared.verbs.contains_key(&range.last),
+                "{label}第 {page} 页的动词首尾词项无效"
+            );
+            for (term, forms) in shared.verbs.range(range.first..=range.last) {
+                let mut forms = forms.clone();
+                forms.page = page;
+                ensure!(
+                    inventory.verbs.insert(term.clone(), forms).is_none(),
+                    "{label}第 {page} 页重复登记动词 {term}"
+                );
+            }
+            inventory.pages.insert(page, range.image);
+        }
+        ensure!(
+            inventory.verbs.keys().eq(shared.verbs.keys()),
+            "{label}不规则动词分册范围缺词"
+        );
+        reports.insert(
+            book.volume,
+            audit_verb_inventory_rows(graph, terms, book, &inventory)?,
+        );
+    }
+    Ok(reports)
+}
+
 fn audit_fltrp_indexed_verbs(
     graph: &Catalog,
     terms: &BTreeMap<String, Vec<Evidence>>,
@@ -2286,10 +2401,19 @@ fn audit_verb_inventory(
     book: &VerbAppendixBook,
     verbs_json: &str,
 ) -> Result<AppendixLevel> {
+    let inventory: FltrpVerbInventory = serde_json::from_str(verbs_json)
+        .with_context(|| format!("读取{}不规则动词原页索引", book.label))?;
+    audit_verb_inventory_rows(graph, terms, book, &inventory)
+}
+
+fn audit_verb_inventory_rows(
+    graph: &Catalog,
+    terms: &BTreeMap<String, Vec<Evidence>>,
+    book: &VerbAppendixBook,
+    inventory: &FltrpVerbInventory,
+) -> Result<AppendixLevel> {
     let label = book.label;
     let expected: usize = book.printed_entries.iter().map(|(_, count)| count).sum();
-    let inventory: FltrpVerbInventory = serde_json::from_str(verbs_json)
-        .with_context(|| format!("读取{label}不规则动词原页索引"))?;
     ensure!(
         inventory.verbs.len() == expected
             && inventory
@@ -3694,6 +3818,38 @@ mod tests {
                 ),
             )
             .is_err_and(|error| error.to_string().contains("缺少词形 speeded"))
+        );
+    }
+
+    #[test]
+    fn shanghai_verb_pages_reject_overlapping_ranges_and_another_books_image() {
+        let graph = Catalog::embedded().unwrap();
+        let report = audit(&graph).unwrap();
+        assert_eq!(
+            report.shanghai_54_additional_verb_appendices["八年级上册"].by_printed_page,
+            BTreeMap::from([(151, 46), (152, 48), (153, 12)])
+        );
+        assert_eq!(
+            report.shanghai_54_additional_verb_appendices["九年级上册"].by_printed_page,
+            BTreeMap::from([(147, 44), (148, 48), (149, 14)])
+        );
+
+        let pages: serde_json::Value =
+            serde_json::from_str(super::SHANGHAI_IRREGULAR_VERB_PAGES).unwrap();
+        let mut overlapping = pages.clone();
+        overlapping["八年级下册"]["145"]["first"] = "spread".into();
+        assert!(
+            super::audit_shanghai_verb_pages(&graph, &report.terms, &overlapping.to_string())
+                .is_err_and(|error| error.to_string().contains("重复登记动词 spread"))
+        );
+
+        let mut wrong_image = pages.clone();
+        wrong_image["九年级上册"]["147"]["image"] = pages["八年级上册"]["151"]["image"].clone();
+        assert!(
+            super::audit_shanghai_verb_pages(&graph, &report.terms, &wrong_image.to_string())
+                .is_err_and(|error| error
+                    .to_string()
+                    .contains("九上不规则动词第 147 页原图定位无效"))
         );
     }
 

@@ -3,7 +3,7 @@
 上海教育出版社出版，国家中小学智慧教育平台于 2026 年 8 月 26 日上架本册。纸本按照 2022 年版课标修订，题证对照 2025 年修订版义教英语课标。
 教材图号为印刷页加 9。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9dafb61c-5293-2faf-f0a1-59e20b43eaed&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/3.jpg) · [目录起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/7.jpg)
 
-筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级上册」后可选择练习。已登记 803 个入口，关联 129 个知识点、1,058 道去重诊断题及 124 段录音。每个入口都有一道基础题和一道迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级上册诊断音频)
+筛选「英语」「初中」「七年级」「沪教版初中英语（五四学制·新教材）」「七年级上册」后可选择练习。已登记 909 个入口，关联 132 个知识点、1,270 道去重诊断题及 125 段录音。每个入口都有一道基础题和一道迁移题。 [配音文本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语七年级上册诊断音频)
 
 ## Starter
 
@@ -187,7 +187,15 @@
 - 设备模型的介绍应按实际观察区分触发条件、可见或可听的提示，以及需要人完成的动作。
 - 影评、景观介绍和短片项目用场景、地图、实测和小组记录说明主张。
 
-第 [157](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/166.jpg)–[159](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/168.jpg) 页不规则动词附录的题证待补。
+## 不规则动词
+
+第 157–159 页的 106 个不同动词已逐项核对。按「附录不规则动词」或「动词 · 词项」选练，每项有基础题和迁移题。分册索引给出每页的首尾词项，词形共用七年级下册的已核清单。212 道题复用项目里已经验收的题证。 [分册原页索引](english-junior-shanghai-54-irregular-verb-pages.json) · [共用词形索引](english-junior-shanghai-54-grade7-lower-verbs.json)
+
+| 印刷页 | 词项数 | 首尾词项 |
+| --- | ---: | --- |
+| [157](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/166.jpg) | 42 | awake–hear |
+| [158](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/167.jpg) | 48 | hide–spread |
+| [159](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/168.jpg) | 16 | stand–write |
 
 ## 注释、语音、构词、交际与语法
 

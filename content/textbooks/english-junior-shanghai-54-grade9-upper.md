@@ -2,7 +2,7 @@
 
 上海教育出版社出版。国家中小学智慧教育平台书目注明按 2022 年版课标修订，于 2026 年 8 月 27 日上架。诊断题对照义务教育英语 2025 年修订课标。教材图号为印刷页码加 7，题干和听力脚本为 Knowhow 独立编写。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1dcc5207-c993-09a4-09a8-079686747f38&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/1dcc5207-c993-09a4-09a8-079686747f38.json) · [出版页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/3.jpg) · [目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/5.jpg)
 
-筛选「英语」「初中」「九年级」「沪教版初中英语（五四学制·新教材）」「九年级上册」再选择栏目。六个单元、文化角、文学角及已核附录共登记 640 个练习入口，关联 113 个知识点、766 道唯一诊断题和 38 段录音。每处均有基础题与迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语九年级上册诊断音频)
+筛选「英语」「初中」「九年级」「沪教版初中英语（五四学制·新教材）」「九年级上册」再选择栏目。六个单元、文化角、文学角及已核附录共登记 746 个练习入口，关联 117 个知识点、978 道唯一诊断题和 39 段录音。每处均有基础题与迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语九年级上册诊断音频)
 
 ## Unit 1 Teenage life
 
@@ -300,4 +300,12 @@
 - 旅行和民俗任务比较不同来源，明确引语、地点和适用范围，再让小组向同伴介绍自己的核对方法。
 - 建筑和校园环保任务可用实际地图、数量和局部观察支持建议，在纸质方案中留下行动、实测与未测条件。
 
-第 147 页起的不规则动词附录仍待逐项诊断。
+## 不规则动词
+
+第 147–149 页的 106 个不同动词已逐项核对。按「附录不规则动词」或「动词 · 词项」选练，每项有基础题和迁移题。分册索引给出每页的首尾词项，词形共用七年级下册的已核清单。四道独立编写的迁移题分别使用 find、show、take、write，在值班记录、演出提示、照片来源和展签日志中练习一般过去时、完成时和被动语态。其余 208 道题复用已核题。 [分册原页索引](english-junior-shanghai-54-irregular-verb-pages.json) · [共用词形索引](english-junior-shanghai-54-grade7-lower-verbs.json)
+
+| 印刷页 | 词项数 | 首尾词项 |
+| --- | ---: | --- |
+| [147](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/154.jpg) | 44 | awake–hit |
+| [148](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/155.jpg) | 48 | hold–steal |
+| [149](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/156.jpg) | 14 | stick–write |

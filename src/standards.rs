@@ -240,12 +240,24 @@ pub fn english_tables(
                         .get(id)
                         .with_context(|| format!("缺少英语题目 {id}"))?;
                     let topic = &graph.topics[&question.topic];
+                    let placed_grade_matches = !is_senior
+                        && item.scope == EnglishScope::Grammar
+                        && question.textbook_only
+                        && topic.source == source
+                        && topic.editions.iter().any(|placement| {
+                            placement.grade_range.is_none()
+                                && placement
+                                    .grade
+                                    .is_some_and(|grade| (first..=last).contains(&grade))
+                                && placement.reference.is_some()
+                                && placement.diagnostic_questions.contains(id)
+                        });
                     ensure!(
                         !question.preview
                             && topic.subject == "英语"
-                            && (first..=last).contains(&topic.grade),
-                        "英语条款 {} 的题证或学段不符",
-                        item.section
+                            && ((first..=last).contains(&topic.grade) || placed_grade_matches),
+                        "英语条款 {} 的题证或学段不符 {id}",
+                        item.section,
                     );
                     kinds.insert(question.transfer);
                     if question.audio.is_some() {
@@ -3861,6 +3873,29 @@ mod tests {
                 ("选修（提高类）", 4)
             ])
         );
+    }
+
+    #[test]
+    fn junior_english_grammar_can_use_a_question_placed_in_the_required_grade() {
+        let mut graph = Catalog::embedded().unwrap();
+        english_tables(&graph).unwrap();
+        let topic = graph
+            .topics
+            .get_mut("english.irregular-verb-forms-in-three-positions")
+            .unwrap();
+        let transfer = "english.irregular-verb-forms-in-three-positions.shanghai54-g9-upper-verb-show-transfer";
+        let placement = topic
+            .editions
+            .iter_mut()
+            .find(|placement| {
+                placement
+                    .diagnostic_questions
+                    .iter()
+                    .any(|id| id == transfer)
+            })
+            .unwrap();
+        placement.grade = Some(8);
+        assert!(english_tables(&graph).is_err_and(|error| error.to_string().contains(transfer)));
     }
 
     #[test]

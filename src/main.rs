@@ -342,7 +342,14 @@ async fn main() -> Result<()> {
             for (volume, verbs) in [
                 ("六下", &vocabulary.shanghai_54_lower_grade_6_verbs),
                 ("七下", &vocabulary.shanghai_54_lower_grade_7_verbs),
-            ] {
+            ]
+            .into_iter()
+            .chain(
+                vocabulary
+                    .shanghai_54_additional_verb_appendices
+                    .iter()
+                    .map(|(&volume, report)| (volume, report)),
+            ) {
                 println!(
                     "沪教版五四学制英语{volume}附录：不规则动词 {}/{} 项有基础与迁移题",
                     verbs.with_pair, verbs.expected
