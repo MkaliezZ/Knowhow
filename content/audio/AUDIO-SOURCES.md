@@ -3069,3 +3069,48 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao7-lower-diy-phonics-or-oo-transfer.wav` | Group one: good, foot. Group two: food, moon. Group three: road, coat. |
 | `english-jijiao7-lower-diy-phonics-sh-dr-basic.wav` | Group one: shell, dish. Group two: sell, bus. Group three: red, ride. |
 | `english-jijiao7-lower-diy-phonics-sh-dr-transfer.wav` | Group one: drop, drink. Group two: shop, shell. Group three: top, track. |
+
+### 第 7–8 单元和总复习
+
+台词由 Knowhow 编写，使用 Piper 1.8 和 en_US-ljspeech-medium 声线合成。四个语调范例用 Praat 调整并复测基频，按片段记录升降方向。
+
+| 文件 | 原创台词 |
+| --- | --- |
+| `english-jijiao7-lower-diet-choice-hear-basic.wav` | Mei usually takes noodles for lunch. Today the cook offered her more noodles, but Mei asked for some vegetables instead. |
+| `english-jijiao7-lower-diet-choice-hear-transfer.wav` | Ari said, I already brought fruit, so I'll choose water. Rui said, I'm adding some beans to my rice. |
+| `english-jijiao7-lower-diet-dream-hear-basic.wav` | I used to have the same snack after class. In a dream, the bowl on my desk started talking to me. Once I woke up, I thought about trying a different snack. |
+| `english-jijiao7-lower-diet-dream-hear-transfer.wav` | Yue dreamed that her sandwich could talk. When she woke up, she decided she would pack two different items for lunch the next day. |
+| `english-jijiao7-lower-diet-phonics-ou-ea-basic.wav` | Group one: could, would. Group two: found, cloud. Group three: round, ground. |
+| `english-jijiao7-lower-diet-phonics-ou-ea-transfer.wav` | Listen to bread. Group one: head, ready. Group two: team, leaf. Group three: great, break. |
+| `english-jijiao7-lower-diet-phonics-er-basic.wav` | Listen to the end of later. Group one: teacher, speaker. Group two: loud, proud. Group three: seat, team. |
+| `english-jijiao7-lower-diet-phonics-er-transfer.wav` | Group one: farmer, listener. Group two: agree, return. Group three: book, cook. |
+| `english-jijiao7-lower-diet-phonics-tr-ts-basic.wav` | Listen to the start of try. Group one: train, tree. Group two: chair, cheese. Group three: drain, dream. |
+| `english-jijiao7-lower-diet-phonics-tr-ts-transfer.wav` | Group one: seats, coats. Group two: seeds, roads. Group three: buses, dishes. |
+| `english-jijiao7-lower-movement-used-to-basic.wav` | I'm Ida. I used to walk home from school, but now I cycle. |
+| `english-jijiao7-lower-movement-used-to-transfer.wav` | I used to play ball after school nearly every day. This term, I go on short bike rides with my uncle at weekends. |
+| `english-jijiao7-lower-nature-plants-main-basic.wav` | The students looked at two plants by the path. One said, These plants give some insects food. Another added, That tall grass gives small animals a place to hide. |
+| `english-jijiao7-lower-nature-plants-main-transfer.wav` | The berries on this bush can feed birds. Look at the hedge, too. It gives the birds cover if they need a place to hide. |
+| `english-jijiao7-lower-nature-plants-relisten-basic.wav` | Beside the path, Sophie noticed that roots helped keep the soil in place. There was much less loose soil around the plants after the rain. |
+| `english-jijiao7-lower-nature-plants-relisten-transfer.wav` | The leaves shade the bench in the afternoon. A little farther along, the bush gives small birds cover. |
+| `english-jijiao7-lower-nature-intonation-question-basic.wav` | Can bees find water here?（基频中位值 205→261 Hz） |
+| `english-jijiao7-lower-nature-intonation-question-transfer.wav` | Where can bees find water?（基频中位值 181→120 Hz） |
+| `english-jijiao7-lower-nature-intonation-choice-basic.wav` | Would you plant mint or beans?（基频中位值 175→245 Hz、207→181 Hz） |
+| `english-jijiao7-lower-nature-intonation-choice-transfer.wav` | Should we check the pond or the hedge?（基频中位值 168→250 Hz、172→117 Hz） |
+| `english-jijiao7-lower-wrap1-listen-card-basic.wav` | The old water tower stands behind the railway station. It once stored water for the station. Today you can see its original water tank on a guided visit. |
+| `english-jijiao7-lower-wrap1-listen-card-transfer.wav` | The stone arch is beside North Square. The front steps are closed for repair, so please use the side gate. |
+| `english-jijiao7-lower-wrap2-listen-school-basic.wav` | Lina says she looks forward to science on Tuesdays. Her group gets to test its own ideas. They can use the results in their next lesson. |
+| `english-jijiao7-lower-wrap2-listen-school-transfer.wav` | Bo likes recording data in geography. May told him she enjoys comparing maps after class. They agreed to show each other one example. |
+| `english-jijiao7-lower-wrap2-sound-basic.wav` | Group one: room, moon. Group two: good, boot. Group three: book, cool. |
+| `english-jijiao7-lower-wrap2-sound-transfer.wav` | Listen to book. Group one: look, cook. Group two: boot, food. Group three: coat, boat. |
+| `english-jijiao7-lower-wrap3-listen-slot-basic.wav` | The coding club on Tuesday is full. There is one place left in the drama club on Tuesday. The chess group meets on Wednesday. |
+| `english-jijiao7-lower-wrap3-listen-slot-transfer.wav` | Jay can stay at school on Thursday only. Sketching meets that day. The teacher said, Please sign up before lunch. The repair club meets on Tuesday. |
+| `english-jijiao7-lower-wrap4-listen-roles-basic.wav` | Ben lent a pencil to the new pupil. Mira showed him how to get to the classroom. The art teacher gave the class a new timetable. |
+| `english-jijiao7-lower-wrap4-listen-roles-transfer.wav` | Tao had a spare notebook and lent it to the new pupil. Nia opened the class calendar and showed her how to read the dates for the next activities. |
+| `english-jijiao7-lower-wrap5-listen-change-basic.wav` | There was a ticket booth on this corner before. Now there is a repair corner in its place. The old bus stop was one street farther away. |
+| `english-jijiao7-lower-wrap5-listen-change-transfer.wav` | The paths used to be narrow. They are wider now. A drinking fountain has been proposed, but nobody has approved the plan yet. |
+| `english-jijiao7-lower-wrap6-listen-diy-basic.wav` | Lea started with a piece of card. She marked two fold lines, folded the edges, and then fixed the card in place. |
+| `english-jijiao7-lower-wrap6-listen-diy-transfer.wav` | First, trace a circle with a pencil. Cut it out next. When the circle is ready, tie on the string. |
+| `english-jijiao7-lower-wrap7-listen-habits-basic.wav` | Yun said she was tired at registration. She plans to try keeping the same bedtime on school nights. Next week she will check how the routine is going. |
+| `english-jijiao7-lower-wrap7-listen-habits-transfer.wav` | One student offered to walk with the other on two afternoons. They agreed to make short notes after the walks and compare the notes on Friday. |
+| `english-jijiao7-lower-wrap8-listen-threat-basic.wav` | A student saw loose fishing line beside the park pond. The group decided to tell the staff and stay on the public path. |
+| `english-jijiao7-lower-wrap8-listen-threat-transfer.wav` | The pupils heard there were bright path lights near a crossing used by animals. They plan to ask staff to look at the direction of the lights. |

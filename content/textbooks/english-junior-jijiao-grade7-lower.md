@@ -1,10 +1,10 @@
 # 冀教版初中英语七年级下册（2024 年审定）
 
-河北教育出版社出版，田贵森主编。版权页为 2024 年 12 月第 1 版和第 1 次印刷，ISBN 978-7-5545-8737-9。国家平台图号为印刷页码加 7。第 2、40、81 页使用同一版教材的另一条国家平台书影记录。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f8344d21-4e85-4a71-5f02-b4ecae943972&catalogType=tchMaterial&subCatalog=tchMaterial) · [同版书影](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f0c5df3c-b649-4309-8ce5-455914d9f15c&catalogType=tchMaterial&subCatalog=tchMaterial) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/5.jpg) · [目录续页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/6.jpg)
+河北教育出版社出版，田贵森主编。版权页为 2024 年 12 月第 1 版和第 1 次印刷，ISBN 978-7-5545-8737-9。国家平台图号为印刷页码加 7。第 2、40、81、100、112 页使用同一版教材的另一条国家平台书影记录。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f8344d21-4e85-4a71-5f02-b4ecae943972&catalogType=tchMaterial&subCatalog=tchMaterial) · [同版书影](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f0c5df3c-b649-4309-8ce5-455914d9f15c&catalogType=tchMaterial&subCatalog=tchMaterial) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/5.jpg) · [目录续页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/6.jpg)
 
-冀教版英语七年级下册（2024 年审定）已逐页核对第 1–84 页。丝绸之路、学校生活、课后活动、友情、社区生活与创意制作六个单元共 192 个选练入口，关联 65 个知识点、39 项现行课标、384 道原创诊断题及 56 段原创听辨。第 5–6 单元新增 69 个入口、138 道原创题、6 个知识点、22 段听辨、4 幅原创示意图及 7 条跨学科关系。第 85–169 页待逐页对照。
+冀教版英语七年级下册（2024 年审定）已逐页核对第 1–136 页，覆盖八个正文单元和总复习。299 个选练入口关联 83 个知识点、46 项现行课标、598 道原创诊断题及 94 段听辨。第 7–8 单元和总复习新增 107 个入口、214 道原创题、7 个知识点、38 段听辨、2 幅统计图和 9 条跨学科关系。第 137–169 页的六类附录待逐页对照。
 
-题目、反馈和录音台词由 Knowhow 独立编写，依据 2025 年修订义教英语课标。第二单元的采访、竞选演说和致谢信另列课堂观察或作品要求。丝路人物的日期和活动练习要求注明由哪份材料提供。第三单元用问卷核对命中类别和并列结果，并结合实际时段选择社团。第四单元按同伴的具体行动解释友情，用本人同意分享的内容制作破冰卡。第五单元通过社区示意图核对地标和今昔变化，用故事里的双方行动解释邻里协商。第六单元按资料来源说明工艺图案和用途，在鲁班传说题组中区分叙事与可核史料。 [课标题证](../standards/english.json) · [听辨台词](../audio/AUDIO-SOURCES.md#冀教版初中英语七年级下册2024-年审定)
+题目、反馈和录音台词由 Knowhow 独立编写，依据 2025 年修订义教英语课标。第二单元的采访、竞选演说和致谢信另列课堂观察或作品要求。丝路人物的日期和活动练习要求注明由哪份材料提供。第三单元用问卷核对命中类别和并列结果，并结合实际时段选择社团。第四单元按同伴的具体行动解释友情，用本人同意分享的内容制作破冰卡。第五单元通过社区示意图核对地标和今昔变化，用故事里的双方行动解释邻里协商。第六单元按资料来源说明工艺图案和用途，在鲁班传说题组中区分叙事与可核史料。第七单元用匿名问卷核对人数、时段和缺答，用同一情境练祈使句。第八单元看植物证据、自然场所公告和保护数据，分开记录重叠类别与统计对象，并用地球时间模型表示事件先后。总复习按原书八个单元安排听说、词汇、语法和综合主题任务。开放表达另有课堂作品或现场观察要求。 [课标题证](../standards/english.json) · [听辨台词](../audio/AUDIO-SOURCES.md#冀教版初中英语七年级下册2024-年审定)
 
 使用 `GET /api/practice/english-junior-jijiao-grade7-lower` 获取题号、原书页码和课堂取证办法。学习页选择「英语」「初中」「七年级」「冀教版初中英语（2024年审定）」「七年级下册」。可按单元筛选，选练具体小节时将返回结果中的 `section` 用作 `unit` 筛选值。
 
@@ -94,5 +94,57 @@
 | [82](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/89.jpg) | 文化 · 区分发明传说和可以复查的历史证据 / 文化 · 从原型和用途理解发明故事里的类比 |
 | [83](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/90.jpg) | 文化 · 在新语境理解“班门弄斧”并选择得体表达 / 文化 · 按资料核对中国古代发明英文名称 / 文化 · 用来源证据和用途制作发明者介绍 / 文化 · 在英文展签核对四大发明的名目 |
 | [84](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/91.jpg) | 自评 · 用作品回查步骤、反身代词和说明信息 / 趣味阅读 · 用图像、动作和感受概括创作诗 |
+| [85](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/92.jpg) | 导入 · 把生活目标写成可核对的行动 |
+| [86](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/93.jpg) | Lesson 1 · 听出午餐选择和修改原因 / Lesson 1 · 结合对话解释饮食习惯的说法 |
+| [87](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/94.jpg) | Lesson 1 · 复听区分实事、梦境与之后决定 / Lesson 1 · 按本人陈述记录食物和频次 / Lesson 1 · 听辨 ou 的 /ʊ/ 与 ea 的 /e/ / Lesson 1 · 听辨常用词尾 er 的轻读 / Lesson 1 · 听辨词首 tr 与词尾 ts |
+| [88](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/95.jpg) | Lesson 2 · 从行动和时间词还原运动习惯的改变 / Lesson 2 · 从建议诗读出同伴要表达的意思 |
+| [89](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/96.jpg) | Lesson 2 · 用 used to 和 now 写同一习惯的前后变化 / Lesson 2 · 从实际时段给出可做的活动建议 |
+| [90](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/97.jpg) | Lesson 3 · 从睡眠说明中找主旨和支持细节 / Lesson 3 · 区分解释、建议和某人的记录 |
+| [91](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/98.jpg) | Lesson 3 · 识别动词原形开头的肯定祈使句 / Lesson 3 · 用 Don’t 加原形表达不要做的事 / Lesson 3 · 回应对方说出的不适和求助意愿 |
+| [92](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/99.jpg) | Lesson 4 · 从习惯日记分出运动、作息和食物 / Lesson 4 · 用 instead of 表达一项替代选择 |
+| [93](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/100.jpg) | Lesson 4 · 用日记证据填运动、睡眠和饮食栏 / Lesson 4 · 按实际情况写一项可检查的生活调整 |
+| [94](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/101.jpg) | Lesson 5 · 读出比例所指的受访者和原问题 / Lesson 5 · 区分入睡时间、起床时间和持续时间 |
+| [95](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/102.jpg) | Lesson 5 · 写带有统一时段的匿名调查问题 / Lesson 5 · 结合图例读人数与比例 / Lesson 5 · 用英语报告范围和仍需追问的事项 |
+| [96](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/103.jpg) | 文化 · 从动作描述说明太极拳的文化特征 / 文化 · 按演示说明核对准备和反馈 |
+| [97](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/104.jpg) | 文化 · 分栏写项目类别、动作和个人感受 / 文化 · 在相同维度比较运动材料 |
+| [98](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/105.jpg) | 自评 · 用一张习惯表复测祈使句和记录范围 / 趣味阅读 · 从诗句动作概括所表达的健康习惯 |
+| [99](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/106.jpg) | 导入 · 从自然场景提出可观察的问题 |
+| [100](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f0c5df3c-b649-4309-8ce5-455914d9f15c.t/zh-CN/1741659201243/transcode/image/107.jpg) | Lesson 1 · 听出对话说明植物的共同作用 / Lesson 1 · 对照植物部分和给出的作用 |
+| [101](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/108.jpg) | Lesson 1 · 复听区分提到的作用和合理联想 / Lesson 1 · 把植物作用分入概念图 / Lesson 1 · 听辨一般疑问句和特殊疑问句的句尾 / Lesson 1 · 听辨明确二选一时两个选项的走向 |
+| [102](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/109.jpg) | Lesson 2 · 从节目介绍提取名称、频道和开播时段 / Lesson 2 · 区分节目要演示的内容和观众参加方法 |
+| [103](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/110.jpg) | Lesson 2 · 从句法位置判定同形名词和动词 / Lesson 2 · 针对具体园艺困难礼貌求助 |
+| [104](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/111.jpg) | Lesson 3 · 区分保护调查中的知识、态度和行动 / Lesson 3 · 从网页区分观察日期和发布日 |
+| [105](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/112.jpg) | Lesson 3 · 识别主语与不及物谓语的句核 / Lesson 3 · 识别系动词和说明主语的表语 / Lesson 3 · 区分动作宾语与地点短语 / Lesson 3 · 用观察信息衔接保护对话 |
+| [106](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/113.jpg) | Lesson 4 · 分辨受威胁和已经灭绝的描述 / Lesson 4 · 判断保护威胁类别能否相加 |
+| [107](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/114.jpg) | Lesson 4 · 保留资料年份和调查对象的范围 / Lesson 4 · 从物种介绍选可核对的名称、栖息地和来源 / Lesson 4 · 让保护行动回应资料指出的威胁 |
+| [108](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/115.jpg) | 文化 · 用动态和证据概括公园新闻 / 文化 · 在英文公园卡区分事实字段和发言者评价 |
+| [109](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/116.jpg) | 文化 · 从活动和人称判断公园报道中的说话者 / 文化 · 给访客写有入口和观察限制的公园卡 |
+| [110](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/117.jpg) | 延伸 · 用地球时钟比较事件先后和最近部分 / 延伸 · 按地球时钟上的同一比例解释时间 |
+| [111](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/118.jpg) | 延伸 · 按材料把事件、时点和来源填入时间表 / 延伸 · 提出有分工和复查办法的护地行动 |
+| [112](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f0c5df3c-b649-4309-8ce5-455914d9f15c.t/zh-CN/1741659201243/transcode/image/119.jpg) | 自评 · 用新资料复测自然主题的薄弱处 / 趣味阅读 · 用意象和行动概括人与自然的关系 |
+| [113](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/120.jpg) | Unit 1 · 听说 · 听填地标位置、历史用途和开放提醒 / Unit 1 · 词汇 · 在出行场景选择目的地和动作搭配 |
+| [114](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/121.jpg) | Unit 1 · 语法 · 检查将来安排的助动词和动词原形 / Unit 1 · 综合 · 用同行路线中的已知条件解释选择 |
+| [115](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/122.jpg) | Unit 1 · 综合 · 给来访同伴写城市路线和备选点 |
+| [116](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/123.jpg) | Unit 2 · 听说 · 在学校聊天中提取科目和理由 / Unit 2 · 听说 · 对比相同拼写中的不同元音 |
+| [117](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/124.jpg) | Unit 2 · 词汇 · 区分课程、作业和成果中的动作搭配 / Unit 2 · 语法 · 根据昨天的活动配对 did 与过去式 |
+| [118](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/125.jpg) | Unit 2 · 综合 · 从日常活动记叙提取学校生活的共同主题 / Unit 2 · 综合 · 选两条具体记录写自己的学校生活 |
+| [119](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/126.jpg) | Unit 3 · 听说 · 用时间及名额筛选社团报名选择 / Unit 3 · 词汇 · 按兴趣和限制给出新活动建议 |
+| [120](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/127.jpg) | Unit 3 · 语法 · 依据原记录选择频度并放到常用位置 / Unit 3 · 综合 · 从校园活动短文分出个人经验和可报名内容 |
+| [121](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/128.jpg) | Unit 3 · 综合 · 写包含集合和行动限制的出行通知 |
+| [122](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/129.jpg) | Unit 4 · 听说 · 根据行动和人名为同伴配对 / Unit 4 · 词汇 · 为猜朋友游戏挑可分享的特征和喜好 |
+| [123](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/130.jpg) | Unit 4 · 语法 · 按过去时间和主语选择 was 或 were / Unit 4 · 综合 · 为朋友的直述困难选合适回应 |
+| [124](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/131.jpg) | Unit 4 · 综合 · 用两处故事动作解释友谊的发展 / Unit 4 · 综合 · 用本人允许、有事例的描述写朋友短文 |
+| [125](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/132.jpg) | Unit 5 · 听说 · 用前后两栏记录社区变化 / Unit 5 · 词汇 · 从所需服务选择社区地点 |
+| [126](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/133.jpg) | Unit 5 · 语法 · 结合数量及时间选择存现句 / Unit 5 · 综合 · 用各方动作解释社区改进 |
+| [127](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/134.jpg) | Unit 5 · 综合 · 为不同使用者写可执行的理想社区介绍 |
+| [128](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/135.jpg) | Unit 6 · 听说 · 把听到的制作步骤填入顺序栏 / Unit 6 · 词汇 · 按制作功能选择工具和材料 |
+| [129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/136.jpg) | Unit 6 · 语法 · 按制作主体选择反身代词 / Unit 6 · 综合 · 从制作短文提取目的和可观察结果 |
+| [130](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/137.jpg) | Unit 6 · 综合 · 用过程、目的和感受介绍自己的制作物 |
+| [131](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/138.jpg) | Unit 7 · 听说 · 从回答中找习惯建议的原因与顺序 / Unit 7 · 词汇 · 结合动作和时间分辨休息与活动表达 |
+| [132](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/139.jpg) | Unit 7 · 语法 · 写图书馆的正向及否定祈使句 / Unit 7 · 综合 · 用小标题概括生活建议的同类细节 |
+| [133](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/140.jpg) | Unit 7 · 综合 · 由答句确定问题的信息缺口 / Unit 7 · 综合 · 用同伴确认的频次和计划写短介绍 |
+| [134](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/141.jpg) | Unit 8 · 听说 · 从两段对话辨识保护问题和回应 / Unit 8 · 词汇 · 按语境选择保护、危险与栖息地词语 |
+| [135](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/142.jpg) | Unit 8 · 语法 · 由过去时答句写对应的一般疑问句 / Unit 8 · 综合 · 分开保护故事中的问题、行动和已知结果 |
+| [136](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/143.jpg) | Unit 8 · 综合 · 用来源和风险写濒危动物介绍 |
 
-第 85–112 页为第 7–8 单元，第 113–136 页为总复习，第 137–169 页为语音、词汇、专名、表达、动词词形和语法附录。
+第 137–169 页为语音、词汇、专名、表达、动词词形和语法附录。
