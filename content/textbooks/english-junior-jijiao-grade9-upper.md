@@ -2,7 +2,7 @@
 
 河北教育出版社出版。封面为 2024 年审定，国家中小学智慧教育平台的书目记录于 2026 年 8 月 11 日上线。图号等于印刷页码加 6。课标索引使用义教英语 2025 年修订版。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1b40f564-90cc-47d8-d7fd-9ce4362cc82d&catalogType=tchMaterial&subCatalog=tchMaterial) · [官方书目记录](https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.json) · [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/1.jpg) · [目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/4.jpg) · [目录续页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/5.jpg)
 
-冀教版英语九年级上册（2024 年审定）已逐页核对第 1–96 页的六个正文单元。160 个选练入口关联 33 个知识点、32 项现行课标和 320 道原创诊断题，含 30 段听辨及 8 幅原创图。第 49–96 页新登记 59 个入口，新增 7 个知识点和 19 条辅助关系，其中 12 条跨学科。待核 49 页，包括第 97–120 页的总复习和第 121–145 页的词汇、专名、结构与表达、不规则动词及语法附录。
+冀教版英语九年级上册（2024 年审定）已逐页核对全册第 1–145 页。1,031 个选练入口关联 98 个知识点、35 项现行课标和 1,500 道去重诊断题。第 97–145 页新增 871 个入口，登记 35 处总复习、281 个单元词项及对应 A–Z 定位、69 项专名及文化用语、83 条结构与表达、106 个不规则动词和 16 项语法。本轮新编 580 道诊断题、合成 18 段原创听辨，新增 3 个知识点和 11 条关系，其中 8 条跨学科。
 
 健康单元用英语核对当事人的感受、时间和已有行动，并练习区分猜测与可核事实。膳食课堂图用于识别类别和阅读口径，计划练习标明图表的适用人群和时段。沟通单元用团队记录保留最终安排、期限和负责人，并在致谢时说明应做的补救。艺术单元从可查资料核对作品、作者及创作记录，练习把舞台提示和人物掌握的信息分开。
 
@@ -10,7 +10,7 @@
 
 人物传记核对爱因斯坦奖项、凯勒生平、袁隆平获奖记录、屠呦呦的研究时间线与白求恩生平。文化单元要求区分亲历、转述及不同家庭场合。科学单元用课堂记录区分预测、现象与解释，同时复查书籍传播的证据和 DNA 类比的范围。题目与配音台词由 Knowhow 独立编写。 [诺贝尔物理学奖档案](https://www.nobelprize.org/prizes/physics/1921/einstein/facts/) · [美国盲人基金会凯勒档案](https://www.afb.org/about-afb/history/helen-keller/biography-and-chronology/biography) · [世界粮食奖名单及获奖记录](https://www.worldfoodprize.org/blog/people/jones-and-yuan/) · [诺贝尔生理学或医学奖档案](https://www.nobelprize.org/prizes/medicine/2015/tu/facts/) · [北京大学屠呦呦年表资料](https://newsen.pku.edu.cn/news_events/news/focus/3964.html) · [加拿大公园管理局白求恩资料](https://www.canada.ca/en/parks-canada/news/2018/06/dr-norman-bethune-1890-1939.html) · [联合国教科文组织春节条目](https://ich.unesco.org/en/RL/spring-festival-social-practices-of-the-chinese-people-in-celebration-of-the-traditional-new-year-02126) · [美国国家人类基因组研究所 DNA 资料](https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet) · [伽利略博物馆斜塔史料说明](https://brunelleschi.imss.fi.it/itineraries/itinerary/PisaFollowingThePathOfGalileo.html)
 
-在学习页选择「英语」「初中」「九年级」「冀教版初中英语（2024年审定）」「九年级上册」。使用 `GET /api/practice/english-junior-jijiao-grade9-upper` 查原页、课标、题号和课堂取证方式。按小节开始诊断时，将接口返回的 `section` 用作 `unit`。 [课堂题证](english-junior-jijiao-grade9-upper.json) · [原创录音台词](../audio/AUDIO-SOURCES.md#冀教版初中英语九年级上册原创听辨)
+在学习页选择「英语」「初中」「九年级」「冀教版初中英语（2024年审定）」「九年级上册」。使用 `GET /api/practice/english-junior-jijiao-grade9-upper` 查原页、课标、题号和课堂取证方式。按小节开始诊断时，将接口返回的 `section` 用作 `unit`。 [课堂题证](english-junior-jijiao-grade9-upper.json) · [原创录音台词](../audio/AUDIO-SOURCES.md#冀教版初中英语九年级上册原创听辨) · [词汇、专名与 A–Z 索引](english-junior-jijiao-grade9-upper-vocabulary.json) · [不规则动词索引](english-junior-jijiao-grade9-upper-verbs.json)
 
 ## Unit 1 Staying healthy
 
@@ -137,3 +137,47 @@
 | [94](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/100.jpg) | 延伸 · 核对科学史故事的出处和结论 |
 | [95](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/101.jpg) | 延伸 · 用英语归纳科学思考中的反复验证 |
 | [96](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/102.jpg) | 自评 · 用新材料复查未来表达和证据范围 |
+
+## 总复习
+
+| 印刷页 | 选练内容 |
+| --- | --- |
+| [97](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/103.jpg) | Unit 1 · 听出习惯的时段、频次和例外 / Unit 1 · 按词性辨认健康记录中的状态和动作 |
+| [98](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/104.jpg) | Unit 1 · 用英语说明数字设备的使用条件 / Unit 1 · 用关系从句分清工具功能与使用人 |
+| [99](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/105.jpg) | Unit 1 · 从日记区分当事人感受、家人判断和实际处理 |
+| [100](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/106.jpg) | Unit 1 · 给校园健康海报挑选用语和复核方式 |
+| [101](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/107.jpg) | Unit 2 · 听出争执的起因和实际补救 / Unit 2 · 复听建议并保留适用条件 |
+| [102](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/108.jpg) | Unit 2 · 用 if 写出条件和可执行行动 / Unit 2 · 从小组讨论判断固定表达的搭配 |
+| [103](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/109.jpg) | Unit 2 · 判断合作类比说明的关系及边界 |
+| [104](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/110.jpg) | Unit 2 · 用问题、行动和结果整理合作经历 |
+| [105](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/111.jpg) | Unit 3 · 听情节转折并找到人物做法 / Unit 3 · 从听到的表演线索判断片段方式 |
+| [106](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/112.jpg) | Unit 3 · 区分现行做法与一次完成的被动动作 / Unit 3 · 用情态被动区分可执行与已完成 |
+| [107](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/113.jpg) | Unit 3 · 把影片岗位与可查分工配对 |
+| [108](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/114.jpg) | Unit 3 · 从艺术逸事区分观察细节与写作者评语 |
+| [109](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/115.jpg) | Unit 4 · 复听技术人物的分工并核对年代 |
+| [110](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/116.jpg) | Unit 4 · 用 before、after 和 as 复原经历先后 / Unit 4 · 用事例校准人物评价词的含义 |
+| [111](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/117.jpg) | Unit 4 · 比较日常岗位的服务对象与行动 |
+| [112](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/118.jpg) | Unit 4 · 为科学人物短传选择可查的荣誉与教学材料 |
+| [113](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/119.jpg) | Unit 5 · 听姓名在正式表格和称呼中的用途 / Unit 5 · 根据主人提供的信息答复来访者 |
+| [114](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/120.jpg) | Unit 5 · 在英语中改写让步句和并列转折句 / Unit 5 · 给非语言交际记录加上动作和交际目的 |
+| [115](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/121.jpg) | Unit 5 · 比较旅游见闻和现场要求 |
+| [116](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/122.jpg) | Unit 5 · 用礼貌问句处理礼仪材料的不一致 |
+| [117](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/123.jpg) | Unit 6 · 听材料并依时间复原观察和修正 / Unit 6 · 将科学讨论提出的问题与记录对应 |
+| [118](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/124.jpg) | Unit 6 · 在复习题中把待办安排和测量结果分开 / Unit 6 · 根据科学语境分辨 experiment、material 和 conclude |
+| [119](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/125.jpg) | Unit 6 · 从自然科普中找出观察和未解问题 |
+| [120](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/126.jpg) | Unit 6 · 给技术比较海报写可复查的前后例子 |
+
+## 附录
+
+分单元词表和 A–Z 对同一个词复用题组。专名练习核对英文名称所处字段，不规则动词核对双拼写及情态词的空缺分词。册内术语和词形按原页定位，练习用独立编写或已有的原创题。
+
+核对原页时发现两处印刷错误。第 134 页的卓别林生年应为 1889 年，第 135 页 Switzerland 应译为瑞士。第 135 页还把海伦·凯勒的 1903 年自传 The Story of My Life 和 1933 年文章 Three Days to See 并列为同书的异名，本库的书目与题目按两份独立出版记录处理。 [卓别林生平](https://charliechaplin.com/en/articles/21-Overview-of-His-Life?category=biography) · [外交部中英对照国名](https://cs.mfa.gov.cn/zggmcg/fjzms/dygmd/202310/t20231018_11162993.shtml) · [凯勒自传书目](https://www.afb.org/about-afb/history/helen-keller/biography-and-chronology/biography) · [文章档案](https://www.afb.org/about-afb/history/helen-keller/books-essays-speeches/senses/three-days-see-published-atlantic)
+
+| 附录 | 原页和入口数 |
+| --- | --- |
+| 附录词汇 | [121](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/127.jpg)（45） · [122](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/128.jpg)（44） · [123](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/129.jpg)（53） · [124](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/130.jpg)（51） · [125](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/131.jpg)（45） · [126](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/132.jpg)（43） |
+| 附录 A–Z | [127](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/133.jpg)（39） · [128](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/134.jpg)（43） · [129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/135.jpg)（40） · [130](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/136.jpg)（38） · [131](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/137.jpg)（45） · [132](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/138.jpg)（46） · [133](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/139.jpg)（30） |
+| 附录专名 | [134](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/140.jpg)（31） · [135](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/141.jpg)（31） · [136](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/142.jpg)（7） |
+| 附录结构与表达 | [137](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/143.jpg)（26） · [138](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/144.jpg)（27） · [139](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/145.jpg)（27） · [140](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/146.jpg)（3） |
+| 附录不规则动词 | [141](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/147.jpg)（64） · [142](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/148.jpg)（42） |
+| 附录语法 | [143](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/149.jpg)（5） · [144](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/150.jpg)（5） · [145](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/151.jpg)（6） |

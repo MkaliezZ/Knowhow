@@ -3260,3 +3260,28 @@ Knowhow 独立编写台词，用 Piper 1.8 和本页所列 LJSpeech medium 声�
 | `english-jijiao9-upper-chinatown-diary-listen-transfer.wav` | Today one shopkeeper explained why he changed the window each spring. We might bring our class back some time, but we haven't asked our teacher yet. |
 | `english-jijiao9-upper-air-demonstration-listen-basic.wav` | I thought the card would drop at once, said Ros. But we watched it stay in place for a short time. Then it began to tilt. |
 | `english-jijiao9-upper-air-demonstration-listen-transfer.wav` | We wrote down when the card moved, said Ana. It shifted after several seconds. I suspect air entered along the edge, but we did not check for a gap. |
+
+### 九年级上册总复习
+
+以下录音用 Knowhow 独立编写的校园和课堂对话，使用 Piper 1.8 和 LJSpeech medium 声线合成。
+
+| WAV | 原创台词 |
+| --- | --- |
+| `english-jijiao9-upper-review-health-listening-sequence-basic.wav` | This month I went for a walk after lunch on Mondays, Tuesdays and Thursdays. I thought about running in the evening, but I haven't tried that yet. |
+| `english-jijiao9-upper-review-health-listening-sequence-transfer.wav` | We'll usually meet by the front door after our last lesson. If it rains, come to the indoor hall. The time will stay the same. |
+| `english-jijiao9-upper-review-communication-hear-repair-basic.wav` | Jia thought her room was being taken by another group. Leon showed her the booking board. Their names were on different lines for different times, so they agreed to share the space. |
+| `english-jijiao9-upper-review-communication-hear-repair-transfer.wav` | I misunderstood when you needed the cable, Max told Jo. I'll take it back before the doors open and send you a message once it's there. |
+| `english-jijiao9-upper-review-communication-hear-advice-basic.wav` | Before anyone heads over, could you ask the group which key we should use? The building manager left two different ones, and we haven't checked the label. |
+| `english-jijiao9-upper-review-communication-hear-advice-transfer.wav` | If Dev doesn't reply while you're on your way, try the reception desk. They can tell you whether the side room is open today. |
+| `english-jijiao9-upper-review-arts-listen-character-choice-basic.wav` | Milo planned to leave a note on the exhibition wall. When he arrived, another volunteer had taken down half the display. He brought the note to the front desk instead. |
+| `english-jijiao9-upper-review-arts-listen-character-choice-transfer.wav` | At first, Ren wanted to finish all the captions alone. Two signs ended up with the wrong names. Before opening, she invited the other club to check the labels with her. |
+| `english-jijiao9-upper-review-arts-hear-genre-evidence-basic.wav` | The scene has music but no spoken words. A performer holds out an empty hat, pulls back and then bows. We follow the story through those movements. |
+| `english-jijiao9-upper-review-arts-hear-genre-evidence-transfer.wav` | I've only seen the minute they showed us at the fair. There was no dialogue in that clip. I can't say what the rest of the film sounds like. |
+| `english-jijiao9-upper-review-people-listen-inventor-credit-basic.wav` | The student display was a team effort. Bo led the trial and wrote down the problems. Lina fixed the labels after readers tested them. |
+| `english-jijiao9-upper-review-people-listen-inventor-credit-transfer.wav` | The idea for the print display was proposed in March. The doors first opened to visitors in May. In July the staff packed up the collection. |
+| `english-jijiao9-upper-review-culture-name-listen-basic.wav` | Please put your given name in the first box and your family name in the second, said the receptionist. You can leave the preferred name box empty if you like. |
+| `english-jijiao9-upper-review-culture-name-listen-transfer.wav` | The badge reads Alma Reyes, said the guide. Would you prefer Doctor Reyes or Alma? Alma, please, the visitor replied. |
+| `english-jijiao9-upper-review-science-listening-order-basic.wav` | First I labelled the two columns. Then I recorded what was visible from the window. Finally I added the exact time to the second entry. |
+| `english-jijiao9-upper-review-science-listening-order-transfer.wav` | We have two times already, but they were taken with different timers. Next time we'll use one kind for both groups. We haven't repeated the walk yet. |
+| `english-jijiao9-upper-review-science-listen-match-evidence-basic.wav` | We have two times, but the distances are different, said Isla. To compare the motion fairly, can we find two times for equal distances? |
+| `english-jijiao9-upper-review-science-listen-match-evidence-transfer.wav` | Both teams used the same start and finish marks, said Lin. We checked that this morning. We haven't collected data from any other schools. |
