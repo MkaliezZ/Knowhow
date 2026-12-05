@@ -3285,3 +3285,62 @@ Knowhow 独立编写台词，用 Piper 1.8 和本页所列 LJSpeech medium 声�
 | `english-jijiao9-upper-review-science-listening-order-transfer.wav` | We have two times already, but they were taken with different timers. Next time we'll use one kind for both groups. We haven't repeated the walk yet. |
 | `english-jijiao9-upper-review-science-listen-match-evidence-basic.wav` | We have two times, but the distances are different, said Isla. To compare the motion fairly, can we find two times for equal distances? |
 | `english-jijiao9-upper-review-science-listen-match-evidence-transfer.wav` | Both teams used the same start and finish marks, said Lin. We checked that this morning. We haven't collected data from any other schools. |
+
+## 冀教版小学英语三年级上册原创听辨
+
+以下校园、家庭和活动对话为 Knowhow 独立编写。字母、短元音和动作听辨用 Piper 1.8 与 LJSpeech medium 合成。
+
+| WAV | 原创台词 |
+| --- | --- |
+| `english-jijiao3-upper-hello-names-listening-basic.wav` | Hello, I'm Tess. What's your name? Hi, I'm Milo. |
+| `english-jijiao3-upper-hello-names-listening-transfer.wav` | My name is Ana. What's your name? My name is Jo. Hello, Ana. |
+| `english-jijiao3-upper-name-song-turn-basic.wav` | Hello! What's your name? |
+| `english-jijiao3-upper-name-song-turn-transfer.wav` | Hi, my name is Sam. What's your name? |
+| `english-jijiao3-upper-health-greeting-respond-basic.wav` | Hi, Mei. How are you today? |
+| `english-jijiao3-upper-health-greeting-respond-transfer.wav` | How are you, Bo? I'm fine, thanks. |
+| `english-jijiao3-upper-morning-in-class-basic.wav` | Good morning, class! It's eight o'clock. Hello, everyone. |
+| `english-jijiao3-upper-morning-in-class-transfer.wav` | Good morning, Bo. It's Ms Zhao. |
+| `english-jijiao3-upper-hello-review-listening-order-basic.wav` | Hi, Pat! How are you? Bye, Pat! |
+| `english-jijiao3-upper-hello-review-listening-order-transfer.wav` | What's your name? My name is Lew. Goodbye, Lew! |
+| `english-jijiao3-upper-school-tour-place-listen-basic.wav` | This is the playground. We can play here after class. |
+| `english-jijiao3-upper-school-tour-place-listen-transfer.wav` | This is the library. Let's read here. The playground is outside. |
+| `english-jijiao3-upper-classroom-letter-listen-a-g-basic.wav` | The letter is F. |
+| `english-jijiao3-upper-classroom-letter-listen-a-g-transfer.wav` | D. Then G. |
+| `english-jijiao3-upper-library-letter-h-n-basic.wav` | Hand. Hand. |
+| `english-jijiao3-upper-library-letter-h-n-transfer.wav` | Map. Lamp. |
+| `english-jijiao3-upper-school-chant-sounds-a-n-basic.wav` | Book. Bag. |
+| `english-jijiao3-upper-school-chant-sounds-a-n-transfer.wav` | Jam. Jet. |
+| `english-jijiao3-upper-colour-chant-point-basic.wav` | Point to blue. |
+| `english-jijiao3-upper-colour-chant-point-transfer.wav` | Point to orange first. Then point to purple. |
+| `english-jijiao3-upper-colour-letter-id-basic.wav` | Look for the red S. |
+| `english-jijiao3-upper-colour-letter-id-transfer.wav` | Can you see the green R? Please show me the card. |
+| `english-jijiao3-upper-colour-letter-chant-o-z-basic.wav` | Pencil. Pen. |
+| `english-jijiao3-upper-colour-letter-chant-o-z-transfer.wav` | Ruler. Sun. |
+| `english-jijiao3-upper-colour-review-listen-colour-basic.wav` | Colour the star red. Colour the circle yellow. |
+| `english-jijiao3-upper-colour-review-listen-colour-transfer.wav` | Make the square green and the circle blue. |
+| `english-jijiao3-upper-introduce-friend-hear-name-basic.wav` | Hi, I'm Ken. This is my friend. Her name is Mia. |
+| `english-jijiao3-upper-introduce-friend-hear-name-transfer.wav` | I'm Luz. This is my friend. His name is Kai. |
+| `english-jijiao3-upper-friends-lend-ruler-basic.wav` | May I use your ruler, please? Sure. Here you are. |
+| `english-jijiao3-upper-friends-lend-ruler-transfer.wav` | Can I use your pencil? Yes. Here you are. |
+| `english-jijiao3-upper-friends-story-sound-a-basic.wav` | Cap. Map. Pen. |
+| `english-jijiao3-upper-friends-story-sound-a-transfer.wav` | Can. Cat. Sit. Red. |
+| `english-jijiao3-upper-friends-review-hear-link-basic.wav` | Lan has one red pen. Min has one blue pen. |
+| `english-jijiao3-upper-friends-review-hear-link-transfer.wav` | Ming has a green pencil box. Tian has a yellow pencil box. |
+| `english-jijiao3-upper-robot-task-hear-build-basic.wav` | Let's make a paper robot. Find the head first. Then find one hand. |
+| `english-jijiao3-upper-robot-task-hear-build-transfer.wav` | Put on the arms first. Then add the legs. |
+| `english-jijiao3-upper-robot-count-six-ten-basic.wav` | Six legs. Seven arms. |
+| `english-jijiao3-upper-robot-count-six-ten-transfer.wav` | Eight hands. Nine fingers. |
+| `english-jijiao3-upper-body-song-listen-actions-basic.wav` | Clap your hands. Clap your hands. Now stop. |
+| `english-jijiao3-upper-body-song-listen-actions-transfer.wav` | Wave one hand once. Clap your hands twice. |
+| `english-jijiao3-upper-different-story-sound-e-basic.wav` | Red. Bed. Hand. |
+| `english-jijiao3-upper-different-story-sound-e-transfer.wav` | Left. Pen. Pin. Pan. |
+| `english-jijiao3-upper-body-review-colour-shape-basic.wav` | Colour the two hands red. Leave the feet white. |
+| `english-jijiao3-upper-body-review-colour-shape-transfer.wav` | Colour both eyes blue and one foot green. |
+| `english-jijiao3-upper-family-listen-member-name-basic.wav` | This is my sister. Her name is Anna. I'm Pip. |
+| `english-jijiao3-upper-family-listen-member-name-transfer.wav` | I'm Rui. This is my brother. His name is Sam. |
+| `english-jijiao3-upper-family-listen-job-name-basic.wav` | This is my mother, Mina. She's a bus driver. |
+| `english-jijiao3-upper-family-listen-job-name-transfer.wav` | My brother is a worker. My father is a teacher. |
+| `english-jijiao3-upper-family-story-sound-i-basic.wav` | Dish. Fish. Red. Cat. |
+| `english-jijiao3-upper-family-story-sound-i-transfer.wav` | Win. Sit. Set. Sat. |
+| `english-jijiao3-upper-family-review-match-listen-basic.wav` | This is my brother, Teo. This is my mother, Rosa. |
+| `english-jijiao3-upper-family-review-match-listen-transfer.wav` | My father is Max. My father and I read together. |
