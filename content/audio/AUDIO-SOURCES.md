@@ -2624,3 +2624,19 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao8-upper-cooking-intentions-transfer.wav` | Lan says, I can wash the vegetables. I don’t know who will chop them yet. Her brother replies, Let’s agree on that before we start cutting. |
 | `english-jijiao8-upper-cooking-request-listen-basic.wav` | Jay asks, What can I do now? The reply is, Please rinse the apples first. Give them to me afterwards and I’ll slice them. |
 | `english-jijiao8-upper-cooking-request-listen-transfer.wav` | Nia asks, Shall I bring the hot dish now? The reply is, Please put the bowls out first. Wait for me here before we move the hot dish. |
+| `english-jijiao8-upper-nature-trip-listen-basic.wav` | Rosa took photos at the lake last month. I haven't been there. My family plans to visit the gorge in April. |
+| `english-jijiao8-upper-nature-trip-listen-transfer.wav` | We saw birds in the wetland last Sunday. Leo says we can visit the forest next week, but he still has to check what time the bus leaves. |
+| `english-jijiao8-upper-nature-guide-listen-basic.wav` | In this photo, you can see the footbridge behind the waterfall. Mei thinks this is the best view anywhere in the park. |
+| `english-jijiao8-upper-nature-guide-listen-transfer.wav` | I took this photo just before breakfast. Mist covered the peak, but you can still see the stone steps at the edge of the picture. |
+| `english-jijiao8-upper-volunteer-weekend-listen-basic.wav` | On Saturday, Lin will help at the library. Her job is to help children find books for a reading challenge. |
+| `english-jijiao8-upper-volunteer-weekend-listen-transfer.wav` | Please come to the reading room fifteen minutes before it opens so we can sort the books before the readers arrive. |
+| `english-jijiao8-upper-volunteer-options-listen-basic.wav` | Use the online form if you want to help with the reading club. To water the garden, call the garden office instead. |
+| `english-jijiao8-upper-volunteer-options-listen-transfer.wav` | I work at the shelter on Fridays. Before my first shift, a member of staff showed me how to keep records and what to do when visitors arrive. |
+| `english-jijiao8-upper-volunteer-reflection-listen-basic.wav` | I help visitors find the right rooms at the museum once a month. I used to be nervous. Now I enjoy helping people read the building map. |
+| `english-jijiao8-upper-volunteer-reflection-listen-transfer.wav` | I help set out books at evening reading sessions. I do not know how every family feels, but I am much more comfortable talking to parents now. |
+| `english-jijiao8-upper-beach-event-listen-basic.wav` | Look just beside this rock. There's a torn bag. I remember a photo of a turtle in a magazine, but I haven't seen one here today. |
+| `english-jijiao8-upper-beach-event-listen-transfer.wav` | We saw two cups on this part of the beach. The notice at the gate reported old fishing line farther down the coast, beyond the path. |
+| `english-jijiao8-upper-clean-up-decision-listen-basic.wav` | We wanted to clean the garden after lunch, but heavy rain is expected in the afternoon. Let's meet in the morning instead. |
+| `english-jijiao8-upper-clean-up-decision-listen-transfer.wav` | We agreed on Wednesday and we will invite our class. Before then, can someone find out who will have the key to the supply room? |
+| `english-jijiao8-upper-clean-up-next-step-listen-basic.wav` | We've agreed to collect paper before lunch. Now, about finding more help. I'll ask the students in Class Two to join us. |
+| `english-jijiao8-upper-clean-up-next-step-listen-transfer.wav` | The clean-up will be Friday morning, as agreed. One more thing. Could someone ask the office whether we can borrow enough gloves? |

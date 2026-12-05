@@ -1,8 +1,8 @@
 # 冀教版初中英语八年级上册逐页对照
 
-河北教育出版社，封面标记 2024 年审定。国家平台版本记录更新于 2026 年 8 月 26 日。数字书影的图号比印刷页大 7。第一至第五单元已对照第 1–70 页，题目依据 2025 年修订义教英语课标独立编写。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/448cb9d0-38c8-c2a5-e7f9-13015370b307.json) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/1.jpg) · [目录上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/5.jpg) · [目录下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/6.jpg) · [附录目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/7.jpg)
+河北教育出版社，封面标记 2024 年审定。国家平台版本记录更新于 2026 年 8 月 26 日。数字书影的图号比印刷页大 7。八个正文单元已对照第 1–112 页，题目依据 2025 年修订义教英语课标独立编写。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/448cb9d0-38c8-c2a5-e7f9-13015370b307.json) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/1.jpg) · [目录上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/5.jpg) · [目录下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/6.jpg) · [附录目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/7.jpg)
 
-在学习页筛选「英语」「初中」「八年级」「冀教版初中英语（2024年审定）」「八年级上册」，选单元或小节。81 个入口关联 35 个知识点、34 项现行课标、162 道唯一诊断题和 18 段原创台词的合成录音。每个入口配基础题和迁移题。 [题证与课堂取证](english-junior-jijiao-grade8-upper.json) · [录音台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语上册诊断录音)
+在学习页筛选「英语」「初中」「八年级」「冀教版初中英语（2024年审定）」「八年级上册」，选单元或小节。126 个入口关联 52 个知识点、41 项现行课标、252 道唯一诊断题和 34 段原创台词的合成录音。每个入口配基础题和迁移题。 [题证与课堂取证](english-junior-jijiao-grade8-upper.json) · [录音台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语上册诊断录音)
 
 `GET /api/practice/english-junior-jijiao-grade8-upper` 返回栏目、印刷页和题号。开始测评时将对应的 `section` 用作小节筛选值。
 
@@ -112,6 +112,66 @@
 | Understanding cultures · 按任务对象和学习证据比较劳动活动 | [69](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/76.jpg) | 用一项共同维度比较记录，再对缺失字段提出问题。 |
 | Reviewing and evaluating · 用项目记录检验劳动描述中的范围和证据 | [70](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/77.jpg) | 分清已经说清的行动和下一次需要举证的效果。 |
 
+## Unit 6 Natural wonders of the world
+
+| 选练栏目 | 印刷页 | 学习目标 |
+| --- | --- | --- |
+| 开篇 · 把自然景观学习目标写成可核任务 | [71](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/78.jpg) | 把景观描述和行程目标改写为可检查的学习任务。 |
+| Lesson 1 · 听旅行谈话并区分已去与计划 | [72](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/79.jpg) | 从两个人的旅行对话听出经历和计划。 |
+| Lesson 1 · 听自然景观描述并核对照片证据 | [73](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/80.jpg) | 听出景观拍摄条件，区分讲者观点和现场证据。 |
+| Lesson 1 · 追问想去的地方、原因与活动 | [73](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/80.jpg) | 用后续问题补齐访谈对象的旅行理由或计划活动。 |
+| Lesson 2 · 从保护区访谈定位地点和迁徙时间 | [74](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/81.jpg) | 把受访者描述中的保护地点、动物与迁徙时段对应起来。 |
+| Lesson 2 · 用上下文识别守护行动和困难 | [75](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/82.jpg) | 区分野外巡护人员遇到的困难、采取的行动和感受。 |
+| Lesson 3 · 依据给定长度用英文报告两条河的差 | [76](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/83.jpg) | 读懂河长数据并用带单位的比较句给出差值。 |
+| Lesson 3 · 用比较范围和指标选形容词比较级或最高级 | [77](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/84.jpg) | 说清比较的是河长、水量或高差，并写出相应范围。 |
+| Lesson 4 · 从行程广告核对目的地、活动与服务 | [78](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/85.jpg) | 区分广告列出的游玩活动、包含的服务和自费选项。 |
+| Lesson 4 · 按日程把广告改写成过去经历邮件 | [79](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/86.jpg) | 依照实际行程写短邮件，区分宣传承诺和已经发生的活动。 |
+| Lesson 5 · 对照图文解释由西向东的地势层次 | [80](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/87.jpg) | 读位置与高度线索，分清单处地形和整体地势。 |
+| Lesson 5 · 为世界景观海报核对图注和单位 | [81](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/88.jpg) | 为地图或图片选择能核对的景观描述并注明单位。 |
+| Understanding cultures · 从英文描述匹配世界景观图片 | [82](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/89.jpg) | 按地形和地理位置线索为景观图片匹配英文图注。 |
+| Understanding cultures · 按地点、所见和感受介绍景观 | [83](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/90.jpg) | 用分开的事实和个人感受组织英语导览。 |
+| Reviewing and evaluating · 依据草稿复核行程学习目标 | [84](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/91.jpg) | 检查行程描述有没有时间、地点及活动，并据反馈调整。 |
+
+## Unit 7 Let’s volunteer!
+
+| 选练栏目 | 印刷页 | 学习目标 |
+| --- | --- | --- |
+| 开篇 · 以实际任务说明志愿目标 | [85](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/92.jpg) | 在志愿主题开篇写出可说明作用的任务和受益对象。 |
+| Lesson 1 · 听出志愿地点、服务对象和行动目的 | [86](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/93.jpg) | 听出服务任务的时间、地点及受益对象。 |
+| Lesson 1 · 复听并把志愿岗位和报名方式配对 | [87](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/94.jpg) | 在多种服务安排中区分工作、渠道和志愿者感受。 |
+| Lesson 1 · 听志愿分享并区别帮助与所得 | [87](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/94.jpg) | 从个人叙述中提取服务行动、频率和讲述者个人所得。 |
+| Lesson 2 · 按服务对象和工作选择招募网页小标题 | [88](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/95.jpg) | 用招募段落里的主要动词和服务对象匹配栏目。 |
+| Lesson 2 · 用岗位表核对技能、时段与联系方式 | [89](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/96.jpg) | 把个人的空闲时间、技能和岗位限制对齐。 |
+| Lesson 3 · 在报名对话中核实需要自备的东西 | [90](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/97.jpg) | 根据报名对话区分已确认任务、自备物品与主办方提供的用品。 |
+| Lesson 3 · 补出 want、hope 或 plan 后的动作 | [91](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/98.jpg) | 补全常见动词后表示所希望、计划或决定的动作。 |
+| Lesson 4 · 从采访提取志愿行动和反馈 | [92](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/99.jpg) | 在志愿者访谈中区分直接做过的事、反馈和推断。 |
+| Lesson 4 · 按经历、困难与所学组织志愿短文 | [93](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/100.jpg) | 把个人经历和克服困难的步骤写成可跟读短文。 |
+| Lesson 5 · 从项目网页核对必到时段及工作职责 | [94](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/101.jpg) | 区分招募网页的日期范围、工作班次、职责和加分经验。 |
+| Lesson 5 · 给志愿项目安排时间、地点、分工与交接 | [95](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/102.jpg) | 明确服务目标和行动条件，用简报说明责任人与交接。 |
+| Understanding cultures · 按赛事、岗位与统计范围读志愿资料 | [96](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/103.jpg) | 区分不同赛事日期、志愿者角色与人数比例的分母。 |
+| Understanding cultures · 以岗位需要说明赛会志愿准备 | [97](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/104.jpg) | 把赛会服务岗位和真实可练的准备行动联系起来。 |
+| Reviewing and evaluating · 核对志愿经历的事实和行动效果 | [98](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/105.jpg) | 把服务交付和具体受益证据写进不同的复盘字段。 |
+
+## Unit 8 Protecting the environment
+
+| 选练栏目 | 印刷页 | 学习目标 |
+| --- | --- | --- |
+| 开篇 · 用英语把环境现象改写成可调查的问题 | [99](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/106.jpg) | 选定学校里一个环境现象，写下准备观察的量及范围。 |
+| Lesson 1 · 听海边对话并区分现场发现与转述 | [100](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/107.jpg) | 根据消息来源区分现场发现、在别处读到的事和提议。 |
+| Lesson 1 · 复听小组协商并核对实际决定 | [101](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/108.jpg) | 听出最初的困难、后续的分组决定及所需检查。 |
+| Lesson 1 · 听第二段对话并核实召集对象和行动 | [101](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/108.jpg) | 听出转题后新增的行动与已确定的任务。 |
+| Lesson 2 · 区分塑料用途、废弃问题与替换办法 | [102](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/109.jpg) | 从说明文找出用品、使用方式和减少一次性废弃的替代办法。 |
+| Lesson 2 · 按当地投放说明区分减量和分类 | [103](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/110.jpg) | 区分源头减量与使用后分类，并保留当地规则例外。 |
+| Lesson 3 · 用日期、行动与现状读造林时间线 | [104](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/111.jpg) | 从造林记述辨认起点、持续的措施和后续观察。 |
+| Lesson 3 · 识别不定式目的与要求对象采取的行动 | [105](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/112.jpg) | 识别句首目的和宾语后不定式的动作执行者。 |
+| Lesson 4 · 分清全球变暖材料中的原因、影响和类比 | [106](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/113.jpg) | 从短文辨认因果方向并把用于解释的类比列在另一栏。 |
+| Lesson 4 · 把环境问题、证据和行动放进思维图 | [107](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/114.jpg) | 按英语因果图说明一项行动为何能够减少资源使用。 |
+| Lesson 5 · 为环保社团活动匹配标题和措施 | [108](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/115.jpg) | 根据行动对象和预期改进为环保段落匹配主题。 |
+| Lesson 5 · 让英语社团海报的行动可执行、效果可检查 | [109](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/116.jpg) | 补齐环保海报的对象、地点、日期和观察办法。 |
+| Understanding cultures · 区分纪念日宗旨与校内活动主题 | [110](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/117.jpg) | 明确环境纪念日通用宗旨与某学校某年活动的范围。 |
+| Understanding cultures · 按年份核验英文环保主题并提出行动 | [111](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/118.jpg) | 核对不同年份活动主题的出处，再提出与主题对应的本地行动。 |
+| Reviewing and evaluating · 检查英文环境建议的理由和实施证据 | [112](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/119.jpg) | 依据同伴反馈，分开检查环境行动执行和效果。 |
+
 ## 课堂取证
 
 - 班级纪念册保留匿名访谈表和经过本人确认的理由。检查小组汇报是否改变了说话人、样本范围和未决定的状态。
@@ -120,6 +180,10 @@
 - 劳动方案保留准备时间、工具分配和收尾记录，再用一次实际使用情况或同伴反馈核对效果。
 - 选单元自查时留一份初稿和一份修改稿。学生根据听者复述记录下一步。口语交流、写作成品及课堂歌唱另按实际表现取证。
 
+- 景观海报保留图像和数据来源，注明河长、宽度、相对高差或海拔。英语口头导览分别给出一个可查特征、一条已经确认的行程或一次参观感受。
+- 志愿项目保留日期、职责、集合点、交接和备用安排，再用活动记录及参加者反馈核对。
+- 校园环保海报记录行动对象和观察办法。用同地点、相近时段的废弃物计数比较成效，并按实际投放点标牌核对分类。课堂取证可记录学生如何根据同伴反馈调整海报。
+
 ## 后续原页
 
-第六至第八单元见印刷第 71–112 页。综合复习见第 113–144 页，语音、词汇、专名、结构与表达、动词和语法附录见第 145–177 页。这些范围待逐页补题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial)
+综合复习见第 113–144 页，语音、词汇、专名、结构与表达、动词和语法附录见第 145–177 页。这些范围待逐页补题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial)
