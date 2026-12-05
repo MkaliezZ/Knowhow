@@ -67,6 +67,8 @@ async fn main() -> Result<()> {
             let english_pep_grade9_upper = standards::english_pep_grade9_upper_appendices(&graph)?;
             let english_lujiao_grade8_upper = standards::english_lujiao_grade8_upper(&graph)?;
             let english_lujiao_grade9 = standards::english_lujiao_grade9(&graph)?;
+            let english_shanghai_grade9_lower_2013 =
+                standards::english_shanghai_grade9_lower_2013(&graph)?;
             let english_fltrp_senior_required1 = standards::english_fltrp_senior_required1(&graph)?;
             let english_fltrp_senior_required2 = standards::english_fltrp_senior_required2(&graph)?;
             let english_fltrp_senior_required3 = standards::english_fltrp_senior_required3(&graph)?;
@@ -321,6 +323,9 @@ async fn main() -> Result<()> {
             );
             println!(
                 "外研版高中英语选择性必修第四册：{english_fltrp_senior_selective4} 个教材入口通过原页、现行课标与双型题证核验"
+            );
+            println!(
+                "沪教版五四学制英语九下（2013年审定）：{english_shanghai_grade9_lower_2013} 个正文及项目入口通过原页、现行课标与双型题证核验"
             );
             let words = &vocabulary.pep_lower_grade_9_words;
             let verbs = &vocabulary.pep_lower_grade_9_verbs;

@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 9,616 个知识点和 81,494 道诊断题。16,080 条关系中有 3,644 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。后续开发优先覆盖英语、语文、数学、物理、化学、生物、地理、历史、思想政治和义教道德与法治。各科教材定位与待补范围见进度表。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 9,621 个知识点和 81,626 道诊断题。16,087 条关系中有 3,650 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。后续开发优先覆盖英语、语文、数学、物理、化学、生物、地理、历史、思想政治和义教道德与法治。各科教材定位与待补范围见进度表。[课程覆盖进度](content/standards/STATUS.md)
 
 义教语文 2025 年修订课标按六三学制逐条核对了一至九年级的 73 条编号学段要求及 4 段文化内容实施说明。每条配基础题、迁移题和课堂观察方法。识字积累、书法临摹、整本书阅读等表现由课堂和学习档案记录。[语文学段实作](content/practice/chinese-stages.md#一至九年级课标逐条对照)
 
@@ -154,6 +154,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 
 译林版初中英语九年级上册（2026 年新版）有 1,114 处可筛选栏目，关联 118 个知识点和 1,422 道去重诊断题。Workbook 的 56 项原书任务及 233 个小题位置对应 83 个练习入口、166 道原创题、16 段听辨音频和 20 组课堂观察。书后 306 个词项均可从单元词表与 A–Z 进入同一题组，101 个不规则动词、73 个专名、55 条编号注释及 26 个语法分项可单独选练。[译林九上逐页对照](content/textbooks/english-junior-yilin-grade9-upper.md) · [Workbook 逐项索引](content/textbooks/english-junior-yilin-grade9-upper-workbook.json) · [附录索引](content/textbooks/english-junior-yilin-grade9-upper-appendices.json)
 
+沪教版五四学制英语九年级下册（2013 年审定在架版）已逐页核对印刷第 1–96 页，六个单元与三个项目共 66 个入口，关联 49 个知识点、49 项现行课标要求、132 道独立编写的诊断题及 14 段录音。第 97–129 页的词表、专名、术语和不规则动词等附录待逐项登记。 [沪教版九下逐页对照](content/textbooks/english-junior-shanghai-54-grade9-lower-2013.md)
+
 译林版英语九年级下册 2013 年审定在架版已核对印刷第 6–87 页。四个单元、两个项目和附录共 572 个入口，关联 15 项现行课标要求与 776 道去重题。单元词表和 A–Z 的 179 个词项、40 个专名、96 个不规则动词可逐项选练。新版待取得正式教材原页后对照。 [译林九下在架版逐页对照](content/textbooks/english-junior-yilin-grade9-lower-2013.md)
 
 外研版高中英语必修第一册按国家平台当前书影登记 987 个入口，关联 58 个知识点和 1,050 道去重诊断题。第 126–140 页的 411 个词项、32 个人名和 28 个地名均可逐项做基础题与迁移题。单元词表与 A–Z 索引共用同一题组，校园计划、家庭道歉、动物保护等听说栏目配有 12 段原创听辨录音。[外研版高中英语必修第一册逐页对照](content/textbooks/english-senior-fltrp-required1.md)
@@ -195,6 +197,8 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 打开 `http://127.0.0.1:8799/` 使用学习界面。`GET /api/coverage` 给出当前覆盖统计，`GET /api/topics` 支持按学科、年级、教材和单元检索。诊断会话保存在启动命令指定的本地数据库中。答题接口的 `next.type` 标明选择题、数值题或短文本题（`choice`、`number`、`text`）。短文本继续用同一个接口提交 `answer` 字符串，按题中要求输入词、短语或短句。专门检测大写的题保留大小写判分。`GET /api/practice/english-preparatory` 提供一至二年级可选听做活动的录音、打印图卡和教师观察判据。[教师活动指南](content/practice/english-preparatory.md)
 
 `GET /api/practice/english-primary-pep-grade6-lower-2013` 返回人教 PEP 六年级下册在架版的原页、知识点、题号和现行课标定位。按该接口给出的版本、册次和 `lessons[].section`，以小学六年级启动选练。
+
+`GET /api/practice/english-junior-shanghai-54-grade9-lower-2013` 返回沪教版五四学制英语九下在架版正文及项目的原页、知识点、题号和现行课标位置。使用返回的版本、册次及栏目发起初中九年级诊断。
 
 `GET /api/practice/english-junior-yilin-grade9-lower-2013` 返回译林九下在架版的原页、知识点和题号。按接口给出的版本、册次和 `lessons[].section`，以初中九年级发起诊断。
 

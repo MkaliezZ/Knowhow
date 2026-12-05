@@ -2566,3 +2566,25 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-fltrp-senior-s4-mystery-interview-transfer.wav` | Researcher. We heard the sound twice in the courtyard, but we don't know what caused it. Interviewer. Could you compare the times with wind direction and with when people used the room next to it? Researcher. Yes, those records might help. |
 | `english-fltrp-senior-s4-space-opinions-listening-basic.wav` | Host. What is your expectation for this project? Guest. I hope another team can repeat the observation. We have one recording so far, and I want to see whether an independent record agrees. |
 | `english-fltrp-senior-s4-space-opinions-listening-transfer.wav` | Host. What does the image actually tell us? Guest. It records light from a distant object. It doesn't tell us the exact cause of that light, or show any evidence that anyone lives near the source. |
+
+
+## 沪教版五四学制英语九年级下册（2013 年审定）
+
+本节为 Knowhow 独立编写并用 Piper 的 en_US-ljspeech-medium 合成的模拟对话与简报。文件为 22,050 Hz、单声道、16 位 PCM WAV。模型来源及条款见本文开头。
+
+| 文件 | 独立编写的录音脚本 |
+| --- | --- |
+| `english-shanghai54-g9-lower-2013-silk-road-listening-basic.wav` | Our trade route began in a little town. The carts passed through the hills and stopped at the riverside market. At that market, the traders moved their goods from the carts onto boats. |
+| `english-shanghai54-g9-lower-2013-silk-road-listening-transfer.wav` | We know the group changed pack animals at a roadside inn. The diary says they reached a coastal port. The record does not say which mountain pass they used. |
+| `english-shanghai54-g9-lower-2013-culture-quiz-listen-basic.wav` | Here is our next question. It is about the old post office. Let me try that again. It is about the old library, the one beside the clock. Which room opened first? |
+| `english-shanghai54-g9-lower-2013-culture-quiz-listen-transfer.wav` | Write down London as the place. Wait, I need to correct that. Our question is about the same activity, but it took place in Wales. Keep the activity and change the place on your score sheet. |
+| `english-shanghai54-g9-lower-2013-environment-listen-basic.wav` | We first counted the empty wrappers near the club room. Next, we marked the boxes with labels. We left the boxes where they were so the next class could use them. |
+| `english-shanghai54-g9-lower-2013-environment-listen-transfer.wav` | The pupils counted the used sheets first. Some still had a clean side. They put those sheets beside the printer to be used again. |
+| `english-shanghai54-g9-lower-2013-asteroid-report-listen-basic.wav` | The observatory confirmed that it took a photograph on Tuesday. The team is still checking the width of the space rock. Friday's exhibition schedule has not been announced. |
+| `english-shanghai54-g9-lower-2013-asteroid-report-listen-transfer.wav` | Our photograph still shows the same faint object. The next bulletin was due on Tuesday. Here is the latest change. The team will issue that bulletin on Wednesday instead. |
+| `english-shanghai54-g9-lower-2013-table-tennis-notice-listen-basic.wav` | Our table tennis matches start on Friday. Please put your name on the list by the end of school on Wednesday. On Thursday morning we will post the match order. |
+| `english-shanghai54-g9-lower-2013-table-tennis-notice-listen-transfer.wav` | An update for Friday. We are moving the matches from the south hall to the north hall. The first match will still start at four. Please wait by the north entrance. |
+| `english-shanghai54-g9-lower-2013-table-tennis-results-listen-basic.wav` | In the first semi-final, Owen won eleven to nine against Leah. Owen will play in the final. Pia is helping to read out the results today. |
+| `english-shanghai54-g9-lower-2013-table-tennis-results-listen-transfer.wav` | Mia won her semi-final. Eli also reached the final. The final result came in a few minutes ago. Eli won the final, eleven to eight. |
+| `english-shanghai54-g9-lower-2013-eye-lecture-listen-basic.wav` | Our next slide shows a desk and the position of its lamp in a classroom. Look at where the light falls. You can ask about the example after the talk. |
+| `english-shanghai54-g9-lower-2013-eye-lecture-listen-transfer.wav` | We planned to take questions during the final slide. We are changing that plan. Please leave written questions at the front desk when the talk is finished. |

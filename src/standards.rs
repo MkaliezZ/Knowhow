@@ -1177,6 +1177,32 @@ pub const ENGLISH_JUNIOR_YILIN_GRADE9_LOWER_2013: &str =
 
 const YILIN_GRADE9_LOWER_2013_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=92286669-0bc5-423e-844c-06c4eddffd2e&catalogType=tchMaterial&subCatalog=dzjc";
 
+pub const ENGLISH_JUNIOR_SHANGHAI_GRADE9_LOWER_2013: &str =
+    include_str!("../content/textbooks/english-junior-shanghai-54-grade9-lower-2013.json");
+
+const SHANGHAI_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "沪教版五四学制英语九下（2013年审定）",
+    edition: "沪教版初中英语（五四学制·2013年审定）",
+    title: "九年级下册",
+    band: "初中",
+    grade: 9,
+    source: "en-comp-2025",
+    asset: "8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037",
+    image_offset: 10,
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c&catalogType=tchMaterial&subCatalog=dzjc",
+    units: &[
+        ("Unit 1 Great explorations", (1, 16, 11)),
+        ("Unit 2 Culture shock", (17, 32, 11)),
+        ("Unit 3 The environment", (33, 48, 10)),
+        ("Unit 4 Natural disasters", (49, 64, 11)),
+        ("Unit 5 Sport", (65, 80, 12)),
+        ("Unit 6 Caring for your health", (81, 96, 11)),
+    ],
+    indexed_units_only: false,
+    wordlist_pages: &[],
+    wordlist_name_pages: &[],
+};
+
 pub const ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_APPENDICES: &str =
     include_str!("../content/textbooks/english-junior-yilin-grade9-upper-appendices.json");
 
@@ -1925,6 +1951,14 @@ pub fn english_lujiao_grade8_upper(graph: &Catalog) -> Result<usize> {
         graph,
         &serde_json::from_str(ENGLISH_JUNIOR_LUJIAO_GRADE8_UPPER)?,
         &ENGLISH_LUJIAO_GRADE8_UPPER,
+    )
+}
+
+pub fn english_shanghai_grade9_lower_2013(graph: &Catalog) -> Result<usize> {
+    check_english_textbook(
+        graph,
+        &serde_json::from_str(ENGLISH_JUNIOR_SHANGHAI_GRADE9_LOWER_2013)?,
+        &SHANGHAI_GRADE9_LOWER_2013,
     )
 }
 
