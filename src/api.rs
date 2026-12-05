@@ -370,6 +370,15 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             }),
         )
         .route(
+            "/api/practice/english-junior-pep-grade8-upper-appendices",
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "application/json; charset=utf-8")],
+                    crate::standards::ENGLISH_JUNIOR_PEP_GRADE8_UPPER_APPENDICES,
+                )
+            }),
+        )
+        .route(
             "/api/practice/english-junior-pep-grade9-upper-appendices",
             get(|| async {
                 (

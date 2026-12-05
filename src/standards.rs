@@ -8,11 +8,11 @@ use crate::vocabulary::{
     JIJIAO_GRADE_8_LOWER_ASSET, JIJIAO_GRADE_8_UPPER_ASSET, JIJIAO_GRADE_9_UPPER_ASSET,
     JIJIAO_JUNIOR_EDITION, JIJIAO_PRIMARY_EDITION, LUJIAO_FIVE_FOUR_EDITION,
     LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET, PEP_GRADE_6_LOWER_2013_ASSET,
-    PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET,
-    SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
-    SENIOR_SELECTIVE_VOCABULARY, SHANGHAI_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_ASSET,
-    YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION,
-    matches_textbook_image,
+    PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_8_UPPER_ASSET, PEP_GRADE_9_EDITION,
+    PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY,
+    SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY, SHANGHAI_GRADE_9_LOWER_2013_ASSET,
+    YILIN_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET,
+    YILIN_GRADE_9_UPPER_EDITION, matches_textbook_image,
 };
 use anyhow::{Context, Result, bail, ensure};
 use serde::Deserialize;
@@ -1265,6 +1265,9 @@ pub const ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_APPENDICES: &str =
 pub const ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_WORKBOOK: &str =
     include_str!("../content/textbooks/english-junior-yilin-grade9-upper-workbook.json");
 
+pub const ENGLISH_JUNIOR_PEP_GRADE8_UPPER_APPENDICES: &str =
+    include_str!("../content/textbooks/english-junior-pep-grade8-upper-appendices.json");
+
 pub const ENGLISH_JUNIOR_PEP_GRADE9_UPPER_APPENDICES: &str =
     include_str!("../content/textbooks/english-junior-pep-grade9-upper-appendices.json");
 
@@ -1931,6 +1934,31 @@ const ENGLISH_YILIN_GRADE9_UPPER_WORKBOOK: EnglishTextbookVolume = EnglishTextbo
         ("Workbook · Unit 8", (150, 153, 11)),
     ],
     ..ENGLISH_YILIN_GRADE9_UPPER_APPENDICES
+};
+
+const ENGLISH_PEP_GRADE8_UPPER_APPENDICES: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "人教八上附录专项",
+    edition: PEP_GRADE_9_EDITION,
+    title: "八年级上册",
+    band: "初中",
+    grade: 8,
+    source: "en-comp-2025",
+    asset: PEP_GRADE_8_UPPER_ASSET,
+    image_offset: 9,
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5700edda-c4c1-11ea-29c4-8fe2c1ca7beb&catalogType=tchMaterial&subCatalog=dzjc",
+    indexed_units_only: true,
+    wordlist_name_pages: &[111, 112, 113, 115, 116, 117, 118, 119, 120, 122],
+    alphabetical_only: &[],
+    wordlist_pages: &[],
+    units: &[
+        ("正文节庆文化", (46, 46, 1)),
+        ("正文交际策略", (76, 76, 1)),
+        ("附录语音", (102, 103, 5)),
+        ("附录语法分项", (104, 110, 39)),
+        ("附录专名", (111, 122, 43)),
+        ("附录小学复现词", (135, 135, 26)),
+        ("附录不规则动词", (136, 137, 100)),
+    ],
 };
 
 const ENGLISH_PEP_GRADE9_UPPER_APPENDICES: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -2698,6 +2726,11 @@ pub fn english_yilin_grade9_upper_workbook(graph: &Catalog) -> Result<usize> {
     let book = serde_json::from_str(ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_WORKBOOK)?;
     check_yilin_workbook_layout(&book)?;
     check_english_textbook(graph, &book, &ENGLISH_YILIN_GRADE9_UPPER_WORKBOOK)
+}
+
+pub fn english_pep_grade8_upper_appendices(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_JUNIOR_PEP_GRADE8_UPPER_APPENDICES)?;
+    check_english_textbook(graph, &book, &ENGLISH_PEP_GRADE8_UPPER_APPENDICES)
 }
 
 pub fn english_pep_grade9_upper_appendices(graph: &Catalog) -> Result<usize> {

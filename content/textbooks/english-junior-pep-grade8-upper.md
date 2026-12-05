@@ -2,7 +2,7 @@
 
 按国家中小学智慧教育平台上的人民教育出版社学生用书核对原页，题证与 2025 年修订版义教英语课标对应。八个单元的正文为印刷第 1–80 页。平台图片序号比当册印刷页码多 9。独立语音页从八个单元分别核对，另登记语音附录。延伸阅读为印刷第 81–92 页，听力原稿为第 93–101 页。
 
-本册 135 处栏目关联 49 个知识点、253 道去重诊断题。55 处在基础和迁移阶段均有可播放的录音，40 处附课堂观察方法。每处诊断栏目均有基础题与迁移题。
+原有逐页对照的 135 处栏目关联 49 个知识点、253 道去重诊断题。55 处在基础和迁移阶段均有可播放的录音，40 处附课堂观察方法。每处诊断栏目均有基础题与迁移题。
 
 在学习页选择英语、八年级、人教版初中英语（新教材）和八年级上册，再选择下表中的栏目。独立朗读、真实交流、成篇写作及项目作品由教师另外根据学生完成的任务取证。 Project 与带星号的 Reading Plus 属于选学内容。 [人教社新教材说明](https://www.pep.com.cn/xw/zt/hd/12/xjcjs/cz/202510/t20251024_2004130.html)
 
@@ -188,8 +188,76 @@
 | 不规则动词第 137 页 · 逐词核对 | 照书中两栏确认原形和过去式，课标题库也能练习相关分词。 | — | [第 137 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/146.jpg) |
 | 不规则动词 · read 的发音和形态 | 通过原句辨认形式和读音，同一拼写根据句法可读作 /riːd/ 或 /red/。 | — | [第 137 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/146.jpg) |
 
-不规则动词表印刷第 136–137 页的 100 个原形均核对了过去式题证。查表练习按页选题。并列拼写及 read 的发音各有对应栏目。
+不规则动词表第 136–137 页既可按页查找，也可在下文逐动词选练。
 
 [不规则动词表](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/145.jpg)
 
 第二单元家务调查用同一周、同一计数规则比较，先查明空项代表未记录还是零次。第四单元的对比重音可以用于分清改正的对象和原有信息。第八单元的代词指代练习沿用七年级知识点，并通过本册栏目进入复习。
+
+## 新增逐项练习
+
+人民教育出版社学生用书（2024 年审定）。国家平台书目于 2026 年 8 月 19 日更新，数字书影序号为印刷页码加 9。练习关联 2025 年日常修订版义务教育英语课标。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5700edda-c4c1-11ea-29c4-8fe2c1ca7beb&catalogType=tchMaterial&subCatalog=dzjc) · [平台书目](https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.json) · [课标](https://dfl.aku.edu.cn/info/1565/10170.htm)
+
+人教版初中英语八年级上册增补 215 个可单练入口，关联 28 个知识点、25 项现行课标和 430 道去重诊断题。第 102–110 页有 5 个语音和 39 个语法分项，第 111–122 页有 43 个专名及文化用词入口，第 135 页有 26 个小学复现词，第 136–137 页的 100 个不规则过去式均可单练。正文另有南瓜馅饼和结合手势核对地标两个入口。新增 2 个知识点、418 道原创题和 6 条辅助关系，其中 4 条跨学科。
+
+调用 `GET /api/practice/english-junior-pep-grade8-upper-appendices` 可查询题组和页码。学习页筛选英语、初中、八年级、人教版初中英语（新教材）、八年级上册，选用相应小节。开始单项诊断时将接口返回的 `section` 作为 `scope.unit`。
+
+### 语音分项
+
+| 印刷页 | 可选练项目 |
+| --- | --- |
+| [102](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/111.jpg) | 核对更正的对象并保留原有信息、比较助动词 have 的两种读法 |
+| [103](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/112.jpg) | 按停顿记录条件和动作、区分上扬核实与下降确认、比较列举的中间项和结束项 |
+
+### 语法分项
+
+| 印刷页 | 可选练项目 |
+| --- | --- |
+| [104](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/113.jpg) | 人、事物与范围、some 与 any 的常见用法和邀请、both、either、neither 与 none 的所指、one、another 与 the others |
+| [105](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/114.jpg) | many、much 与名词的可数性、few、a few、little 与 a little 的含义、复合不定代词作主语、形容词修饰复合不定代词时后置、原级、比较级与最高级 |
+| [106](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/115.jpg) | 加 -er 和 -est、以 e 结尾时加 -r 和 -st、重读闭音节词尾双写、辅音字母加 y 结尾、加 more 或 most 表示程度、不规则比较词形、more、less 和 far 的不规则形式 |
+| [107](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/116.jpg) | than 后保留比较对象、最高级的范围与限定、比较级前的程度修饰、as … as 用原级比较、not as 或 not so … as、现在能力和过去能力 |
+| [108](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/117.jpg) | 请求他人做事与询问许可、can 或 could 提出可行建议、will、won’t 与动词原形、Shall I 或 Shall we 征求意见、be going to 表达已安排的意图 |
+| [109](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/118.jpg) | 陈述句用来报告事实或看法、一般疑问句、特殊疑问句与选择疑问句、反意疑问句的附加部分、肯定与否定祈使句、what 和 how 感叹句、主语和谓语、系动词和表语 |
+| [110](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/119.jpg) | 宾语和宾语补语、定语与状语的修饰对象、主谓与主（系）表、主谓宾与主谓宾宾、主谓宾补与双宾语对照 |
+
+### 专名与节庆文化用词
+
+| 印刷页 | 可选练项目 |
+| --- | --- |
+| [111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/120.jpg) | Russian、steamed chicken soup |
+| [112](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/121.jpg) | Guest-Greeting Pine、Sea of Clouds、Seattle、Red Square、Alexander Garden、Vincent、Moscow、Russia、the Victory Museum、Nazi、World War II、Moscow Metro、Scotland |
+| [113](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/122.jpg) | paper-cut |
+| [115](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/124.jpg) | Julie、Vancouver、Matt、Stephen、Diana、Edward、Mark Twain、Rose、folding fan、African |
+| [116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/125.jpg) | the Arctic Ocean、Billy |
+| [117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/126.jpg) | steamed fish、hot and sour soup、Christmas |
+| [118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/127.jpg) | Thanksgiving、Guoqiao Rice Noodles |
+| [119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/128.jpg) | Jason、Tina |
+| [120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/129.jpg) | Jennifer、Harry、Asimov、France、Mandy、German |
+| [122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/131.jpg) | Susan、Jones |
+
+### 小学复现词
+
+| 印刷页 | 可选练项目 |
+| --- | --- |
+| [135](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/144.jpg) | game、excited、sleep、worry、autumn、train、beside、sweep、floor、toilet、careful、tomorrow、face、kitchen、word、slow、fan、earth、bee、far、meat、grape、thin、worker、fire、helpful |
+
+### 不规则动词
+
+| 印刷页 | 可选练项目 |
+| --- | --- |
+| [136](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/145.jpg) | awake、be、bear、beat、become、begin、bleed、blow、break、bring、build、burn、buy、catch、choose、come、cost、cut、deal、dig、do、draw、dream、drink、drive、eat、fall、feed、feel、fight、find、fly、forget、freeze、get、give、go、grow、hang、have、hear、hide、hit、hold、hurt、keep、know、lay、lead、learn、leave、lend、let、lie、light、lose、make、mean |
+| [137](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/146.jpg) | meet、mistake、pay、put、read、ride、ring、rise、run、say、see、sell、send、set、shake、shine、shoot、shut、sing、sit、sleep、smell、speak、speed、spell、spend、spread、stand、steal、stick、sweep、swim、take、teach、tell、think、throw、understand、wake、wear、win、write |
+
+第 136 页登记 58 个原形，第 137 页登记 42 个。本册两栏分别是原形与过去式。并列形式按本册接受，例如 burnt／burned。be 在新情境里同时检查 was 和 were 的主语搭配。read 沿用已有配音，分别听辨问句原形与叙述中的过去式。 [词形和原页索引](english-junior-pep-grade8-upper-verbs.json)
+
+### 正文补充
+
+| 印刷页 | 可选练项目 |
+| --- | --- |
+| [46](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/55.jpg) | pumpkin pie |
+| [76](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/85.jpg) | 结合共同地标核对手势 |
+
+跨学科练习把数学的分类准则用于限定英语最高级的组别，借语文对句子主干的分析区分英语的宾语和宾补，并用科学与语文中的共同参照来核对英语手势与位置说明。教师可另行记录学生是否说对比较基准、能否在图中找到和同伴共用的地标。
+
+第 111–122 页的普通单元词条和第 123–134 页 A–Z 逐词双索引待继续核对。 [附录分项题号和课堂取证](english-junior-pep-grade8-upper-appendices.json)

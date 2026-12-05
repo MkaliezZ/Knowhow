@@ -27,6 +27,8 @@ pub(crate) const YILIN_GRADE_9_UPPER_EDITION: &str = "译林版初中英语（�
 pub(crate) const YILIN_GRADE_9_UPPER_ASSET: &str =
     "01b3ebf7-5e9a-471e-a5fe-beb76deb5207.t/zh-CN/1787281767504";
 pub(crate) const PEP_GRADE_9_EDITION: &str = "人教版初中英语（新教材）";
+pub(crate) const PEP_GRADE_8_UPPER_ASSET: &str =
+    "5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023";
 pub(crate) const PEP_GRADE_9_UPPER_ASSET: &str =
     "7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626";
 pub(crate) const LUJIAO_FIVE_FOUR_EDITION: &str = "鲁教人教版初中英语（五四学制·新教材）";
@@ -436,6 +438,7 @@ pub struct Audit {
     pub pep_upper_grade_5_words: IndexedLexicon,
     pub pep_lower_grade_5_words: IndexedLexicon,
     pub pep_upper_grade_6_words: IndexedLexicon,
+    pub pep_upper_grade_8_verbs: AppendixLevel,
     pub pep_upper_grade_9_verbs: AppendixLevel,
     pub lujiao_upper_grade_8_verbs: AppendixLevel,
     pub lujiao_grade_9_verbs: AppendixLevel,
@@ -695,6 +698,12 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
         pep_upper_grade_5_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_5_WORDS)?,
         pep_lower_grade_5_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_5_WORDS)?,
         pep_upper_grade_6_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_6_WORDS)?,
+        pep_upper_grade_8_verbs: audit_past_inventory(
+            graph,
+            &terms,
+            &PEP_UPPER_GRADE_8_PAST_VERBS,
+            include_str!("../content/textbooks/english-junior-pep-grade8-upper-verbs.json"),
+        )?,
         pep_upper_grade_9_verbs: audit_verb_inventory(
             graph,
             &terms,
@@ -3331,6 +3340,19 @@ const YILIN_UPPER_GRADE_9_VERBS: VerbAppendixBook = VerbAppendixBook {
         offset: 1,
     },
     printed_entries: &[(154, 53), (155, 48)],
+};
+
+const PEP_UPPER_GRADE_8_PAST_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "人教版八上",
+    edition: PEP_GRADE_9_EDITION,
+    grade: 8,
+    band: "初中",
+    volume: "八年级上册",
+    pages: VerbPageSource::EducationPlatform {
+        asset: PEP_GRADE_8_UPPER_ASSET,
+        offset: 9,
+    },
+    printed_entries: &[(136, 58), (137, 42)],
 };
 
 const PEP_UPPER_GRADE_9_VERBS: VerbAppendixBook = VerbAppendixBook {
