@@ -2471,3 +2471,20 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 - `english-fltrp-senior-b2-directions-listen-transfer.wav` — If you need to avoid steps, pass the first gate. The stairs there are not open to wheelchairs. Follow the canal path to the second gate. There is a ramp from that gate to the exhibition.
 - `english-fltrp-senior-b2-polite-interruption-basic.wav` — The monitoring team recorded fifteen in July. Sorry to interrupt. Was that fifteen episodes or fifteen days with an episode? Thank you for checking. We were counting days with a recorded episode.
 - `english-fltrp-senior-b2-polite-interruption-transfer.wav` — Our slide says twenty per cent. We counted all items from two collection bins, including bottles and paper. I have not said which group I used as the denominator. Before the report continues, what is a polite way to check that detail?
+
+## 外研版高中英语必修第三册诊断录音
+
+以下 12 段听辨台词为 Knowhow 独立编写，覆盖礼貌拒绝、志愿咨询、发明故事、艺术评价、公路旅行和天气预报。使用 Piper 1.9.0 与 LJSpeech medium 合成，单声道、22,050 Hz、16 位 PCM WAV。 [语音模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+- `english-fltrp-senior-b3-polite-refusal-basic.wav` — Could I borrow the microphone tonight and bring it back tomorrow? I’m afraid it cannot leave the building overnight. I can show you where to book a microphone on Friday.
+- `english-fltrp-senior-b3-polite-refusal-transfer.wav` — Could we go through the draft at lunch? I cannot meet at lunch because I am on duty. I could read it after class tomorrow and send you a few comments.
+- `english-fltrp-senior-b3-volunteer-enquiry-basic.wav` — I’m calling about the welcome team. Is there a requirement before I can join? Yes. You must attend one Friday briefing. The event itself is on Sunday, and the printed badges are optional.
+- `english-fltrp-senior-b3-volunteer-enquiry-transfer.wav` — Did you receive my application for the museum? Yes, we received it yesterday. The supervisor has not assigned your shift yet. Please wait for a scheduling message before you plan your arrival.
+- `english-fltrp-senior-b3-invention-story-basic.wav` — The first model caught and tore the paper. Next we kept the same paper and tried a rounded edge. The sheet moved through without tearing in that comparison.
+- `english-fltrp-senior-b3-invention-story-transfer.wav` — The hinge worked through ten openings on our bench. We have not taken it outside. An outdoor test is the next step, because wind and dust may change how it works.
+- `english-fltrp-senior-b3-contemporary-art-listen-basic.wav` — From my seat the display seemed much brighter after the light changed. The red and gold areas were suddenly easier to see. I didn’t walk to the other side, so I can only describe that seat.
+- `english-fltrp-senior-b3-contemporary-art-listen-transfer.wav` — I agree that reusing the material was a good choice. But there is one thing I still find unclear. The pieces are arranged in such a way that I cannot tell where the work begins.
+- `english-fltrp-senior-b3-road-trip-listen-basic.wav` — We were going to walk by the cliffs in the morning. A sign said the path was closed, so we went to the visitor centre instead. We still went to the riverside cafe in the afternoon.
+- `english-fltrp-senior-b3-road-trip-listen-transfer.wav` — We planned a twenty-kilometre walk. On the first day we covered twelve kilometres, then stopped at the old mill. I have not told you the distance for the second day.
+- `english-fltrp-senior-b3-weather-listen-basic.wav` — This morning the central station will have low cloud. The coastal area will be dry until afternoon. We expect heavy rain in the western hills during the evening, after six.
+- `english-fltrp-senior-b3-weather-listen-transfer.wav` — Rain has stopped at our riverside station. A new band of rain is forecast after midnight. It may reach the riverside. That is the forecast, and no midnight observation is available yet.

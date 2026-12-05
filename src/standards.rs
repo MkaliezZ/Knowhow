@@ -1198,6 +1198,9 @@ pub const ENGLISH_SENIOR_FLTRP_REQUIRED1: &str =
 pub const ENGLISH_SENIOR_FLTRP_REQUIRED2: &str =
     include_str!("../content/textbooks/english-senior-fltrp-required2.json");
 
+pub const ENGLISH_SENIOR_FLTRP_REQUIRED3: &str =
+    include_str!("../content/textbooks/english-senior-fltrp-required3.json");
+
 const YILIN_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=01b3ebf7-5e9a-471e-a5fe-beb76deb5207&catalogType=tchMaterial&subCatalog=tchMaterial";
 
 const PEP_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&contentType=assets_document&subCatalog=dzjc";
@@ -1209,6 +1212,8 @@ const LUJIAO_GRADE9_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail
 const FLTRP_SENIOR_REQUIRED1_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d33e4538-ed9b-413f-813d-63929d3135d6&catalogType=tchMaterial&subCatalog=dzjc";
 
 const FLTRP_SENIOR_REQUIRED2_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4c0aa9c6-dac6-4907-af0a-576dba1074d4&catalogType=tchMaterial&subCatalog=dzjc";
+
+const FLTRP_SENIOR_REQUIRED3_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=889eca45-d327-4e23-9b7d-81ab9ec5eb5d&catalogType=tchMaterial&subCatalog=dzjc";
 
 struct EnglishTextbookVolume {
     label: &'static str,
@@ -1578,6 +1583,34 @@ const FLTRP_SENIOR_REQUIRED2: EnglishTextbookVolume = EnglishTextbookVolume {
     ],
 };
 
+const FLTRP_SENIOR_REQUIRED3: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "外研版高中英语必修第三册",
+    edition: "外研版高中英语（2019年审查通过）",
+    title: "必修第三册",
+    band: "高中",
+    grade: 10,
+    source: "en-senior-2025",
+    asset: "889eca45-d327-4e23-9b7d-81ab9ec5eb5d.t/zh-CN/1787023698945",
+    image_offset: 7,
+    reader: FLTRP_SENIOR_REQUIRED3_READER,
+    indexed_units_only: false,
+    wordlist_name_pages: &[],
+    wordlist_pages: &[],
+    units: &[
+        ("Unit 1 Knowing me, knowing you", (1, 16, 12)),
+        ("Unit 2 Making a difference", (17, 32, 12)),
+        ("Unit 3 The world of science", (33, 48, 12)),
+        ("Unit 4 Amazing art", (49, 64, 12)),
+        ("Unit 5 What an adventure!", (65, 80, 12)),
+        ("Unit 6 Disaster and hope", (81, 96, 12)),
+        ("Project", (97, 102, 6)),
+        ("Communication bank", (105, 113, 12)),
+        ("Learning aid", (114, 133, 9)),
+        ("日常交流复习", (147, 149, 5)),
+        ("附录不规则动词", (150, 153, 103)),
+    ],
+};
+
 // Each entry gives the exercise, its offset from the first page and its length in pages.
 const YILIN_WORKBOOK_SECTIONS: [(&str, u16, u16); 7] = [
     ("A1", 0, 1),
@@ -1625,6 +1658,14 @@ struct EnglishTextbookLesson {
     #[serde(default)]
     listening: bool,
     classroom_evidence: Option<String>,
+    irregular: Option<EnglishIrregularForms>,
+}
+
+#[derive(Deserialize)]
+struct EnglishIrregularForms {
+    term: String,
+    past: Vec<String>,
+    participle: Vec<String>,
 }
 
 #[derive(Deserialize)]
@@ -1706,6 +1747,64 @@ pub fn english_fltrp_senior_required2(graph: &Catalog) -> Result<usize> {
         &serde_json::from_str(ENGLISH_SENIOR_FLTRP_REQUIRED2)?,
         &FLTRP_SENIOR_REQUIRED2,
     )
+}
+
+pub fn english_fltrp_senior_required3(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_SENIOR_FLTRP_REQUIRED3)?;
+    let count = check_english_textbook(graph, &book, &FLTRP_SENIOR_REQUIRED3)?;
+    let mut pages = BTreeMap::new();
+    let mut terms = BTreeSet::new();
+    for lesson in &book.lessons {
+        if lesson.unit != "附录不规则动词" {
+            ensure!(
+                lesson.irregular.is_none(),
+                "{} 不属于动词形式表",
+                lesson.section
+            );
+            continue;
+        }
+        let forms = lesson.irregular.as_ref().context("不规则动词缺形式表")?;
+        let [page] = lesson.printed_pages.as_slice() else {
+            bail!("{} 需对应一个印刷页", lesson.section);
+        };
+        *pages.entry(*page).or_insert(0) += 1;
+        let modal = matches!(forms.term.as_str(), "can" | "may" | "shall" | "will");
+        ensure!(
+            terms.insert(forms.term.as_str())
+                && lesson.section == format!("不规则动词 · {}", forms.term)
+                && !forms.past.is_empty()
+                && forms.participle.is_empty() == modal,
+            "{} 的动词形式缺失或重复",
+            lesson.section
+        );
+        let transfer = if modal {
+            &forms.past
+        } else {
+            &forms.participle
+        };
+        for (question, expected) in lesson.questions.iter().zip([&forms.past, transfer]) {
+            let AnswerKey::Text {
+                accepted,
+                case_sensitive,
+            } = &graph.questions[question].key
+            else {
+                bail!("{question} 需接受原表的文本词形");
+            };
+            ensure!(
+                !case_sensitive
+                    && accepted.iter().collect::<BTreeSet<_>>()
+                        == expected.iter().collect::<BTreeSet<_>>(),
+                "{question} 的可接受词形与教材形式表不符"
+            );
+        }
+    }
+    ensure!(
+        pages
+            .into_iter()
+            .eq([(150, 26), (151, 26), (152, 26), (153, 25)]),
+        "必修第三册不规则动词分布与原页不符"
+    );
+    Ok(count)
 }
 
 fn check_yilin_workbook_layout(book: &EnglishTextbook) -> Result<()> {
