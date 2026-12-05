@@ -4,7 +4,7 @@
 
 本册 102 个选练入口包括 24 课阅读、4 课识字、八个语文园地、快乐读书吧及三张附表。两组古诗课的四首诗和寓言课的两则寓言均有分篇题组。全册关联 69 个知识点和 168 道去重诊断题，其中新增 25 个知识点和 118 道原创题。
 
-默读、朗读、写话、口语交际和图书借阅实践配有课堂观察项。识字表的 450 个新认读字和 15 个多音复习项都已可逐项选练。写字表 250 个字和词语表 240 个词提供整表回查，逐项诊断待补。[机器可读索引](chinese-primary-pep-grade2-lower.json)
+默读、朗读、写话、口语交际和图书借阅实践配有课堂观察项。识字表的 450 个新认读字和 15 个多音复习项都已可逐项选练。写字表的 250 个字和词语表的 240 个词也都可逐项选练。三张附表合计 955 个逐项入口和 1,910 道去重诊断题。[机器可读索引](chinese-primary-pep-grade2-lower.json)
 
 ## 第一单元 阅读
 
@@ -167,3 +167,20 @@
 每项配一道认读基础题和一道新语境迁移题。普通认读项用新句检验字形与用法，多音复习项用新句检验读音。930 道去重题中，928 道独立编写，「永」的两道题复用二年级上册练习。可从教材接口的 `recognition_practice` 取 `section`，按二年级下册进行选练。
 
 认准「羊圈」的读音后，可继续按页码与读音做查字记录。读懂「茁壮」后，可连到科学课的幼苗养护记录，用实际测量或计数比较长势。
+
+
+### 写字表与词语表逐项选练
+
+| 附表 | 印刷页 | 条目数 | 去重诊断题 |
+| --- | --- | ---: | ---: |
+| 写字表 | [117](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/122.jpg) | 89 | 178 |
+| 写字表 | [118](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/123.jpg) | 100 | 200 |
+| 写字表 | [119](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/124.jpg) | 61 | 122 |
+| 词语表 | [120](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/125.jpg) | 70 | 140 |
+| 词语表 | [121](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/126.jpg) | 81 | 162 |
+| 词语表 | [122](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/127.jpg) | 89 | 178 |
+| **合计** | **117–122** | **490** | **980** |
+
+写字题先用普通话读音和词语挑选正确字形，再在新句里独立补写一个汉字。反馈给出占格、部件或笔画观察提示。手写可先遮住范字，再对照书上的田字格检查长短和间距。词语题先用自己能理解的说明选词，再按新句中的线索选用相应的词，反馈列出完整句子并解释词义。这里的释义、例句与题目独立编写。
+
+从教材接口的 `writing_practice` 或 `word_practice` 取 `section`，按二年级下册选练。田字格练习可衔接按字形特点给「室、定」等字的卡片归类。完成「方向、上升」的用法练习后，可接到科学课，用同一地点的影子记录比较太阳位置随时间的变化。
