@@ -3407,3 +3407,60 @@ Knowhow 独立编写台词，用 Piper 1.8 和本页所列 LJSpeech medium 声�
 | `english-jijiao3-lower-long-o-transfer.wav` | Go. Rope. Rot. Rod. |
 | `english-jijiao3-lower-week-review-listen-survey-basic.wav` | I'm Kai. I play football on Sunday. Mia plays on Monday. |
 | `english-jijiao3-lower-week-review-listen-survey-transfer.wav` | Jay will go to the park on Saturday. Mia will go to the library on Saturday. |
+
+## 冀教版小学英语四年级上册原创听辨
+
+下列 50 段采用 Piper 的 `en_US-ljspeech-medium` 模型合成，采用单声道、22,050 Hz、16 位 PCM WAV。录音台词与题目独立编写，录音与台词按 CC BY-SA 4.0 发布。比较 ask、fast 和 father 时以本段英语口音为参照。
+
+| 文件 | 原创台词 |
+| --- | --- |
+| `english-jijiao4-upper-school-floor-listen-basic.wav` | The art room is on the first floor. The library is on the second floor. |
+| `english-jijiao4-upper-school-floor-listen-transfer.wav` | The computer room is next to the music room. The gym is downstairs. |
+| `english-jijiao4-upper-school-song-places-basic.wav` | Here is a card. It says room three. In the art room you can find me. |
+| `english-jijiao4-upper-school-song-places-transfer.wav` | Our books are here. Come and see. In the library, read with me. |
+| `english-jijiao4-upper-phonics-u-music-basic.wav` | Music. Unit. Under. Must. |
+| `english-jijiao4-upper-phonics-u-music-transfer.wav` | Unit. Use. Us. Up. |
+| `english-jijiao4-upper-school-review-listen-basic.wav` | Tuesday is my favourite day. I have science on Tuesday. |
+| `english-jijiao4-upper-school-review-listen-transfer.wav` | I have art on Friday and P E on Tuesday. |
+| `english-jijiao4-upper-rules-hall-listen-basic.wav` | Walk on the right. Please slow down. |
+| `english-jijiao4-upper-rules-hall-listen-transfer.wav` | Keep your ball off the grass. Take it to the court. |
+| `english-jijiao4-upper-library-listen-basic.wav` | Please speak softly in the library. People are reading. |
+| `english-jijiao4-upper-library-listen-transfer.wav` | You should not write in library books. Write in your own notebook. |
+| `english-jijiao4-upper-phonics-ea-basic.wav` | Seat. Team. Head. Hat. |
+| `english-jijiao4-upper-phonics-ea-transfer.wav` | Eat. Meat. Heat. Bread. |
+| `english-jijiao4-upper-rules-review-listen-basic.wav` | In the gym, put every ball back after class. |
+| `english-jijiao4-upper-rules-review-listen-transfer.wav` | In the computer room, push your chair in before you go. |
+| `english-jijiao4-upper-sports-preference-listen-basic.wav` | I play football and basketball. Basketball is my favourite. |
+| `english-jijiao4-upper-sports-preference-listen-transfer.wav` | I play football after school. Table tennis is my favourite. |
+| `english-jijiao4-upper-sports-meet-listen-basic.wav` | Look! Mei is doing the long jump. Ben is running. |
+| `english-jijiao4-upper-sports-meet-listen-transfer.wav` | Ari swims on Mondays. Look, Ari is running now. |
+| `english-jijiao4-upper-phonics-ay-basic.wav` | Play. Day. Dad. Dig. |
+| `english-jijiao4-upper-phonics-ay-transfer.wav` | Ray. Say. Sat. Sit. |
+| `english-jijiao4-upper-sports-review-listen-basic.wav` | Look, two pupils are skipping by the wall. |
+| `english-jijiao4-upper-sports-review-listen-transfer.wav` | The girl is jumping. The boy is running beside her. |
+| `english-jijiao4-upper-jobs-place-listen-basic.wav` | My aunt is a nurse. She works in a hospital. |
+| `english-jijiao4-upper-jobs-place-listen-transfer.wav` | My uncle is a cook. He works at a small restaurant. |
+| `english-jijiao4-upper-jobs-services-listen-basic.wav` | A teacher helps us learn. A farmer grows food. A driver takes people to work. |
+| `english-jijiao4-upper-jobs-services-listen-transfer.wav` | A nurse helps sick people. A driver takes children to school. A shop worker sells shoes. |
+| `english-jijiao4-upper-phonics-a-ask-basic.wav` | Fast. Last. Lost. List. |
+| `english-jijiao4-upper-phonics-a-ask-transfer.wav` | Father. Palm. Fan. Pen. |
+| `english-jijiao4-upper-jobs-review-listen-basic.wav` | My brother is a driver. My aunt is a nurse. |
+| `english-jijiao4-upper-jobs-review-listen-transfer.wav` | My grandmother is a farmer. My aunt is a teacher. |
+| `english-jijiao4-upper-family-photo-listen-basic.wav` | This is my cousin. We go to the same school. |
+| `english-jijiao4-upper-family-photo-listen-transfer.wav` | My grandmother is on the left. The man next to her is my uncle. |
+| `english-jijiao4-upper-family-care-listen-basic.wav` | My grandpa likes short stories. My sister reads them to him. |
+| `english-jijiao4-upper-family-care-listen-transfer.wav` | My aunt makes lunch for us. My little brother sets the table for her. |
+| `english-jijiao4-upper-family-song-help-basic.wav` | Dad and I put plates in a row. Before dinner, off we go. |
+| `english-jijiao4-upper-family-song-help-transfer.wav` | Grandma sits here next to me. We read a book together and see the sea. |
+| `english-jijiao4-upper-phonics-y-party-basic.wav` | Party. Happy. My. Fly. |
+| `english-jijiao4-upper-phonics-y-party-transfer.wav` | Candy. Sunny. Funny. Sky. |
+| `english-jijiao4-upper-family-review-number-listen-basic.wav` | My grandpa is sixty years old. |
+| `english-jijiao4-upper-family-review-number-listen-transfer.wav` | Jo is thirteen. His aunt is thirty. |
+| `english-jijiao4-upper-profile-height-listen-basic.wav` | I am nine years old. I am one point four metres tall. |
+| `english-jijiao4-upper-profile-height-listen-transfer.wav` | I'm Bo. I'm ten years old. I'm one point five metres tall. |
+| `english-jijiao4-upper-profile-address-listen-basic.wav` | I live in a flat near a park. The station is far away. |
+| `english-jijiao4-upper-profile-address-listen-transfer.wav` | My house is next to the library. The cinema is one street away. |
+| `english-jijiao4-upper-phonics-all-basic.wav` | Ball. Call. Cat. Bed. |
+| `english-jijiao4-upper-phonics-all-transfer.wav` | Small. Tall. Wall. Smell. |
+| `english-jijiao4-upper-profile-review-listen-basic.wav` | I'm Kai. I'm one point four five metres tall. |
+| `english-jijiao4-upper-profile-review-listen-transfer.wav` | My name is May. I am nine years old. I am one point three metres tall. |

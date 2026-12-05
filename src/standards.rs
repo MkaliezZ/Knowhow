@@ -1,15 +1,16 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
     Audit, COMPULSORY_EDITION, JIJIAO_GRADE_3_LOWER_ASSET, JIJIAO_GRADE_3_LOWER_AZ_ONLY,
-    JIJIAO_GRADE_3_UPPER_ASSET, JIJIAO_GRADE_3_UPPER_AZ_ONLY, JIJIAO_GRADE_7_LOWER_ASSET,
-    JIJIAO_GRADE_7_UPPER_ASSET, JIJIAO_GRADE_8_LOWER_ASSET, JIJIAO_GRADE_8_UPPER_ASSET,
-    JIJIAO_GRADE_9_UPPER_ASSET, JIJIAO_JUNIOR_EDITION, JIJIAO_PRIMARY_EDITION,
-    LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET,
-    PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION,
-    PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY,
-    SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY, SHANGHAI_GRADE_9_LOWER_2013_ASSET,
-    YILIN_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET,
-    YILIN_GRADE_9_UPPER_EDITION, matches_textbook_image,
+    JIJIAO_GRADE_3_UPPER_ASSET, JIJIAO_GRADE_3_UPPER_AZ_ONLY, JIJIAO_GRADE_4_UPPER_ASSET,
+    JIJIAO_GRADE_4_UPPER_AZ_ONLY, JIJIAO_GRADE_7_LOWER_ASSET, JIJIAO_GRADE_7_UPPER_ASSET,
+    JIJIAO_GRADE_8_LOWER_ASSET, JIJIAO_GRADE_8_UPPER_ASSET, JIJIAO_GRADE_9_UPPER_ASSET,
+    JIJIAO_JUNIOR_EDITION, JIJIAO_PRIMARY_EDITION, LUJIAO_FIVE_FOUR_EDITION,
+    LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET, PEP_GRADE_6_LOWER_2013_ASSET,
+    PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET,
+    SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
+    SENIOR_SELECTIVE_VOCABULARY, SHANGHAI_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_ASSET,
+    YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION,
+    matches_textbook_image,
 };
 use anyhow::{Context, Result, bail, ensure};
 use serde::Deserialize;
@@ -1181,6 +1182,8 @@ pub const ENGLISH_PRIMARY_JIJIAO_GRADE3_LOWER: &str =
     include_str!("../content/textbooks/english-primary-jijiao-grade3-lower.json");
 pub const ENGLISH_PRIMARY_JIJIAO_GRADE3_UPPER: &str =
     include_str!("../content/textbooks/english-primary-jijiao-grade3-upper.json");
+pub const ENGLISH_PRIMARY_JIJIAO_GRADE4_UPPER: &str =
+    include_str!("../content/textbooks/english-primary-jijiao-grade4-upper.json");
 
 pub const ENGLISH_JUNIOR_JIJIAO_GRADE7_UPPER: &str =
     include_str!("../content/textbooks/english-junior-jijiao-grade7-upper.json");
@@ -1386,6 +1389,42 @@ const JIJIAO_GRADE3_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
     ],
     wordlist_name_pages: &[],
     alphabetical_only: JIJIAO_GRADE_3_LOWER_AZ_ONLY,
+};
+
+const JIJIAO_GRADE4_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "冀教版小学四上",
+    edition: JIJIAO_PRIMARY_EDITION,
+    title: "四年级上册",
+    band: "小学",
+    grade: 4,
+    source: "en-comp-2025",
+    asset: JIJIAO_GRADE_4_UPPER_ASSET,
+    image_offset: 6,
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6ecc6577-4e91-71c2-280d-08816ce911fd&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 School life", (1, 12, 15)),
+        ("Unit 2 School rules", (13, 24, 13)),
+        ("Unit 3 Sports", (25, 36, 13)),
+        ("Unit 4 Jobs", (37, 48, 13)),
+        ("Unit 5 Meet my family", (49, 60, 14)),
+        ("Unit 6 More about me", (61, 72, 13)),
+        ("附录词汇", (73, 75, 95)),
+        ("附录 A–Z", (76, 80, 218)),
+        ("趣味阅读", (81, 89, 9)),
+    ],
+    indexed_units_only: false,
+    wordlist_pages: &[
+        (73, 33),
+        (74, 38),
+        (75, 24),
+        (76, 40),
+        (77, 42),
+        (78, 44),
+        (79, 46),
+        (80, 46),
+    ],
+    wordlist_name_pages: &[],
+    alphabetical_only: JIJIAO_GRADE_4_UPPER_AZ_ONLY,
 };
 
 const JIJIAO_GRADE7_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -2470,6 +2509,11 @@ pub fn english_jijiao_grade3_upper(graph: &Catalog) -> Result<usize> {
 pub fn english_jijiao_grade3_lower(graph: &Catalog) -> Result<usize> {
     let book = serde_json::from_str(ENGLISH_PRIMARY_JIJIAO_GRADE3_LOWER)?;
     check_english_textbook(graph, &book, &JIJIAO_GRADE3_LOWER)
+}
+
+pub fn english_jijiao_grade4_upper(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_PRIMARY_JIJIAO_GRADE4_UPPER)?;
+    check_english_textbook(graph, &book, &JIJIAO_GRADE4_UPPER)
 }
 
 pub fn english_jijiao_grade7_upper(graph: &Catalog) -> Result<usize> {
