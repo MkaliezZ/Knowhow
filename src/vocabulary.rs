@@ -428,6 +428,18 @@ pub struct Audit {
     terms: BTreeMap<String, Vec<Evidence>>,
 }
 
+impl Audit {
+    pub(crate) fn has_assessed_pair(&self, term: &str, questions: &[String; 2]) -> bool {
+        self.terms.get(term).is_some_and(|items| {
+            questions.iter().all(|question| {
+                items
+                    .iter()
+                    .any(|item| item.assesses_term && item.question == *question)
+            })
+        })
+    }
+}
+
 pub fn audit(graph: &Catalog) -> Result<Audit> {
     let source = include_str!("../content/standards/english-vocabulary.json");
     let references: BTreeMap<String, Vec<Reference>> =

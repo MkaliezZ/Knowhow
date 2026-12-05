@@ -68,7 +68,7 @@ async fn main() -> Result<()> {
             let english_lujiao_grade8_upper = standards::english_lujiao_grade8_upper(&graph)?;
             let english_lujiao_grade9 = standards::english_lujiao_grade9(&graph)?;
             let english_shanghai_grade9_lower_2013 =
-                standards::english_shanghai_grade9_lower_2013(&graph)?;
+                standards::english_shanghai_grade9_lower_2013(&graph, &vocabulary)?;
             let english_fltrp_senior_required1 = standards::english_fltrp_senior_required1(&graph)?;
             let english_fltrp_senior_required2 = standards::english_fltrp_senior_required2(&graph)?;
             let english_fltrp_senior_required3 = standards::english_fltrp_senior_required3(&graph)?;

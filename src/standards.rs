@@ -1,11 +1,11 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
-    COMPULSORY_EDITION, LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET,
-    PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION,
-    PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY,
-    SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY, YILIN_GRADE_9_LOWER_2013_ASSET,
-    YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION,
-    matches_textbook_image,
+    Audit, COMPULSORY_EDITION, LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET,
+    LUJIAO_GRADE_9_ASSET, PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION,
+    PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION,
+    SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY,
+    YILIN_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET,
+    YILIN_GRADE_9_UPPER_EDITION, matches_textbook_image,
 };
 use anyhow::{Context, Result, bail, ensure};
 use serde::Deserialize;
@@ -1202,7 +1202,7 @@ const SHANGHAI_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume 
         ("附录专名和文化", (105, 105, 32)),
         ("附录语法术语", (106, 106, 4)),
         ("附录动词复习", (107, 108, 8)),
-        ("附录初中总词表", (109, 129, 725)),
+        ("附录初中总词表", (109, 129, 996)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[
@@ -1905,6 +1905,7 @@ struct EnglishTextbookLesson {
     irregular: Option<EnglishIrregularForms>,
     review_of: Option<String>,
     canonical_review: Option<EnglishCanonicalWordReview>,
+    lexical_review: Option<String>,
 }
 
 #[derive(Deserialize)]
@@ -1978,7 +1979,7 @@ pub fn english_lujiao_grade8_upper(graph: &Catalog) -> Result<usize> {
     )
 }
 
-pub fn english_shanghai_grade9_lower_2013(graph: &Catalog) -> Result<usize> {
+pub fn english_shanghai_grade9_lower_2013(graph: &Catalog, vocabulary: &Audit) -> Result<usize> {
     let book: EnglishTextbook = serde_json::from_str(ENGLISH_JUNIOR_SHANGHAI_GRADE9_LOWER_2013)?;
     let count = check_english_textbook(graph, &book, &SHANGHAI_GRADE9_LOWER_2013)?;
     let unit_words: BTreeMap<_, _> = book
@@ -1990,10 +1991,13 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog) -> Result<usize> {
     let mut pages = BTreeMap::<u16, usize>::new();
     let mut unit_reused = 0;
     let mut standard_reused = 0;
+    let mut lexical_reused = 0;
     for lesson in &book.lessons {
         if lesson.unit != "附录初中总词表" {
             ensure!(
-                lesson.review_of.is_none() && lesson.canonical_review.is_none(),
+                lesson.review_of.is_none()
+                    && lesson.canonical_review.is_none()
+                    && lesson.lexical_review.is_none(),
                 "{} 不属于初中总词表",
                 lesson.section
             );
@@ -2017,6 +2021,7 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog) -> Result<usize> {
                 .context("缺少单元词项")?;
             ensure!(
                 lesson.canonical_review.is_none()
+                    && lesson.lexical_review.is_none()
                     && (original_term == term || term.strip_suffix(" [n]") == Some(original_term))
                     && original.topic == lesson.topic
                     && original.questions == lesson.questions,
@@ -2026,7 +2031,8 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog) -> Result<usize> {
             unit_reused += 1;
         } else if let Some(review) = &lesson.canonical_review {
             ensure!(
-                term == review.term
+                lesson.lexical_review.is_none()
+                    && term == review.term
                     && matches!(
                         review.volume.as_str(),
                         "附录3 · 二级词汇" | "附录3 · 三级词汇"
@@ -2045,13 +2051,26 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog) -> Result<usize> {
                 lesson.section
             );
             standard_reused += 1;
+        } else if let Some(lexeme) = lesson.lexical_review.as_deref() {
+            let optional_be = term
+                .strip_prefix("(be) ")
+                .zip(lexeme.strip_prefix("be "))
+                .is_some_and(|(printed, indexed)| printed == indexed);
+            ensure!(
+                (term == lexeme || optional_be)
+                    && vocabulary.has_assessed_pair(lexeme, &lesson.questions),
+                "{} 与已核验的词汇题组不符",
+                lesson.section
+            );
+            lexical_reused += 1;
         }
     }
     ensure!(
         pages.into_iter().eq((109..=129).zip([
-            30, 34, 37, 33, 39, 39, 39, 29, 37, 23, 39, 32, 36, 35, 46, 43, 41, 34, 36, 27, 16,
+            46, 49, 52, 48, 49, 57, 51, 49, 45, 37, 49, 43, 48, 51, 53, 55, 54, 48, 52, 40, 20,
         ])) && unit_reused == 178
-            && standard_reused == 434,
+            && standard_reused == 433
+            && lexical_reused == 211,
         "沪教版九下总词表的逐页选练分布或复用数量不符"
     );
     Ok(count)
