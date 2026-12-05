@@ -325,7 +325,7 @@ async fn main() -> Result<()> {
                 "外研版高中英语选择性必修第四册：{english_fltrp_senior_selective4} 个教材入口通过原页、现行课标与双型题证核验"
             );
             println!(
-                "沪教版五四学制英语九下（2013年审定）：{english_shanghai_grade9_lower_2013} 个正文及项目入口通过原页、现行课标与双型题证核验"
+                "沪教版五四学制英语九下（2013年审定）：{english_shanghai_grade9_lower_2013} 个正文、项目及附录入口通过原页、现行课标与双型题证核验"
             );
             let words = &vocabulary.pep_lower_grade_9_words;
             let verbs = &vocabulary.pep_lower_grade_9_verbs;

@@ -1,21 +1,23 @@
-# 沪教版五四学制英语九年级下册（2013 年审定）正文对照
+# 沪教版五四学制英语九年级下册（2013 年审定）教材对照
 
-国家中小学智慧教育平台在架书影由上海教育出版社出版。封面注明 2013 年审定，版权页注明 ISBN 978-7-5444-5336-3、2015 年 1 月第 1 版、2025 年 1 月第 13 次印刷。练习关联义务教育英语 2025 年修订课标。正文图号为印刷页码加 10。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c&catalogType=tchMaterial&subCatalog=dzjc) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.json) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/1.jpg) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/3.jpg) · [目录第一部分](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/7.jpg) · [目录末页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/10.jpg)
+国家中小学智慧教育平台在架书影由上海教育出版社出版。封面注明 2013 年审定，版权页注明 ISBN 978-7-5444-5336-3、2015 年 1 月第 1 版、2025 年 1 月第 13 次印刷。练习关联义务教育英语 2025 年修订课标。书影图号为印刷页码加 10。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c&catalogType=tchMaterial&subCatalog=dzjc) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.json) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/1.jpg) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/3.jpg) · [目录第一部分](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/7.jpg) · [目录末页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/10.jpg)
 
-印刷第 1–96 页六个单元及三个项目共有 66 个练习入口，关联 49 个知识点和 49 项现行课标要求。本次新增 5 个知识点，复用 44 个知识点。132 道题及 14 段听辨录音均独立编写，每个入口包含基础题和迁移题。口语、邮件、写作和项目另登记课堂观察建议。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语九年级下册2013-年审定)
+印刷第 1–96 页六个单元及三个项目共有 66 个练习入口，关联 49 个知识点和 49 项现行课标要求。正文登记时新增 5 个知识点，复用 44 个知识点。132 道题及 14 段听辨录音均独立编写，每个入口包含基础题和迁移题。口语、邮件、写作和项目另登记课堂观察建议。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语九年级下册2013-年审定)
 
 使用 `GET /api/practice/english-junior-shanghai-54-grade9-lower-2013` 获取原页、课标、题号和栏目。选练时筛选「英语」「初中」「九年级」「沪教版初中英语（五四学制·2013年审定）」「九年级下册」，将教材入口的 `section` 用作小节筛选的 `unit`。
 
-待逐项登记的附录共 33 个印刷页。
+第 97–108 页已接入 422 个附录选练入口，关联 12 个知识点、12 项课标要求和 460 道独立编写的诊断题。连同正文共 488 个入口、57 个知识点、57 项课标要求、592 道去重题和 14 段录音。A–Z 复用单元词表题组。Africa、Canada 和 the Pacific 的专名入口也复用同一题组。
 
-| 印刷页 | 原书栏目 |
+第 109–129 页的初中总词表待逐项对照。第 107–108 页已有 8 组原创词形复习练习，按词逐行的题证尚未齐备。
+
+| 印刷页 | 原书栏目及题证 |
 | --- | --- |
-| [97–100](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/107.jpg) | 各单元词汇和短语 |
-| [101–104](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/111.jpg) | 全册词汇和短语 A–Z |
-| [105](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/115.jpg) | 专名 |
-| [106](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/116.jpg) | 语法术语表 |
-| [107–108](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/117.jpg) | 不规则动词 |
-| [109–129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/119.jpg) | 初中总词表 |
+| [97–100](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/107.jpg) | 188 个不同表头、189 项用法，含 15 个理解标记词。flood 分别练名词义和动词义。 |
+| [101–104](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/111.jpg) | 189 个用法入口与单元词表共用题组。 |
+| [105](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/115.jpg) | 32 项，包括 15 个人名、10 个地名、3 个节日和 4 个其他专名或术语。 |
+| [106](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/116.jpg) | 4 项均可按术语选练。 |
+| [107–108](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/117.jpg) | 8 组原创复习题，练助动词、时态、同形词判断和常见变体。 |
+| [109–129](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a9962e7-f8e6-4f5f-8e2a-df9bf874bf0c.t/zh-CN/1737863705037/transcode/image/119.jpg) | 初中总词表待逐项对照。 |
 
 ## Unit 1 Great explorations
 
@@ -116,3 +118,5 @@
 ## 知识关联
 
 7 条新增辅助关系包括 6 条跨学科联系和 1 条英语内部关联。丝绸之路和郑和下西洋的史料支持核对航路与见闻范围。数学的样本比例支持英语调查图注。地理的校园演练帮助核对公告来源、地点和生效时间。古希腊竞赛史料支持赛事资料阅读。生物学的青春期个体差异与英语科普概括相连。英语内部把目的、观察结果与运动经历写作相连。
+
+附录新增 3 条跨学科关系。经纬度支持南北极英文名称定位，历史课的历法与日期核对支持英语节庆资料比较，化学式与原子个数支持辨认 carbon monoxide 和 carbon dioxide。
