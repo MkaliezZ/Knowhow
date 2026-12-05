@@ -4,11 +4,11 @@
 
 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=01b3ebf7-5e9a-471e-a5fe-beb76deb5207&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/01b3ebf7-5e9a-471e-a5fe-beb76deb5207.t/zh-CN/1787281767504/transcode/image/3.jpg) · [目录左页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/01b3ebf7-5e9a-471e-a5fe-beb76deb5207.t/zh-CN/1787281767504/transcode/image/5.jpg) · [目录右页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/01b3ebf7-5e9a-471e-a5fe-beb76deb5207.t/zh-CN/1787281767504/transcode/image/6.jpg)
 
-在学习页选择英语、九年级、译林版初中英语（新教材）和九年级上册，再选择具体栏目。全册有 1,031 个不同的筛选栏目，关联 106 个知识点及 1,256 道去重诊断题，覆盖 8 个单元、2 个项目、32 个 Workbook 栏目及附录。原栏目和题号继续可用。实际讨论、独立写作和作品按下表留课堂记录。
+在学习页选择英语、九年级、译林版初中英语（新教材）和九年级上册，再选择具体栏目。全册有 1,114 个不同的筛选栏目，关联 118 个知识点及 1,422 道去重诊断题，覆盖 8 个单元、2 个项目、Workbook 及附录。
 
 ## 逐项附录练习
 
-附录共有 868 个按项选练入口，关联 1,121 道去重诊断题。各入口都有基础题和迁移题，登记原页及题证。Workbook 已登记栏目，原题对应的诊断能力仍待逐题核对。
+附录共有 868 个按项选练入口，关联 1,121 道去重诊断题。各入口都有基础题和迁移题，登记原页及题证。
 
 | 印刷页 | 练习内容 | 入口 |
 | --- | --- | ---: |
@@ -32,6 +32,27 @@
 [附录逐项索引](english-junior-yilin-grade9-upper-appendices.json) · [不规则动词原页索引](english-junior-yilin-grade9-upper-appendices-verbs.json)
 
 [课标逐项核对](../standards/english.md) · [原创录音与音型说明](../audio/AUDIO-SOURCES.md#译林版初中英语九年级上册诊断音频)
+
+## Workbook 逐项对照
+
+印刷第 122–153 页共 56 项原书任务。每单元按 A1–A3、B1–B2、C1–C2 登记，共定位 233 个编号小题或顺序框。相近小题按能力归为 83 个可选练入口，各配两道独立编写的诊断题。8 项 B1 使用 16 段原创听辨。20 个开放任务有课堂观察要求，线上题用于准备和反馈，课堂用实际口语、独立写作或作品取证。
+
+| 单元 | 印刷页 | 原书小题位置 | 选练入口 | 课堂观察 |
+| --- | --- | ---: | ---: | ---: |
+| 1 | 122–125 | 27 | 12 | 2 |
+| 2 | 126–129 | 33 | 10 | 3 |
+| 3 | 130–133 | 31 | 9 | 2 |
+| 4 | 134–137 | 30 | 11 | 3 |
+| 5 | 138–141 | 28 | 10 | 3 |
+| 6 | 142–145 | 25 | 8 | 2 |
+| 7 | 146–149 | 27 | 12 | 2 |
+| 8 | 150–153 | 32 | 11 | 3 |
+
+新增 6 条跨学科关系。学生可在艺术课核对剪辑分工和配乐后说明制作流程或作英语推荐，在语文课用意象与语气核验诗歌读法，并用信息科技课的隐私检查方法选择合适的求助渠道。
+
+真实 HTTP 验收通过 656 次请求。83 个入口均完成基础和迁移作答，核对 166 次错题反馈。16 段音频可完整读取和按字节范围读取，6 条新增关系可由两端检索。7 个更新前保存的 SQLite 会话与 3 个本版会话均在重启后续答。
+
+[Workbook 原书编号与选练题证](english-junior-yilin-grade9-upper-workbook.json) · [原创听辨脚本](../audio/AUDIO-SOURCES.md#译林版初中英语九年级上册-workbook-听辨)
 
 ## Unit 1 · Know yourself
 

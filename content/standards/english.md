@@ -465,7 +465,7 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 
 ## 译林版初中英语九年级上册验收记录
 
-2026 年新版九上全册有 1,031 处可筛选栏目，关联 106 个知识点及 1,256 道去重诊断题。书后 306 个词项在单元词表与 A–Z 的逐项定位均已核对，关联同一组 612 道去重诊断题，其中本批独立编写 210 道。为现行课标三级词汇知识第 1、3 项及语法知识第 3 项补入题证。此前春节用词练习补充了文化知识第 5 项。Workbook 已登记 32 个栏目，各道原题对应的诊断能力仍待核对。 [译林九上逐页对照](../textbooks/english-junior-yilin-grade9-upper.md) · [附录逐项索引](../textbooks/english-junior-yilin-grade9-upper-appendices.json)
+2026 年新版九上全册有 1,114 处可筛选栏目，关联 118 个知识点及 1,422 道去重诊断题。书后 306 个词项的单元词表与 A–Z 定位均已核对，关联同一组 612 道去重诊断题。Workbook 印刷第 122–153 页的 56 项任务及 233 个小题位置均登记，合计 83 个选练入口、166 道原创题、16 段听辨音频和 20 组课堂观察要求。Workbook 为 8 条现行课标要求增补题证，涉及词汇使用、成对连词与条件、语篇关系、人物材料摘记、作品解读和英语图注。 [译林九上逐页对照](../textbooks/english-junior-yilin-grade9-upper.md) · [Workbook 逐项索引](../textbooks/english-junior-yilin-grade9-upper-workbook.json) · [附录逐项索引](../textbooks/english-junior-yilin-grade9-upper-appendices.json)
 
 ## 外研版初中英语七年级上册验收记录
 

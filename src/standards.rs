@@ -1178,6 +1178,9 @@ const YILIN_GRADE9_LOWER_2013_READER: &str = "https://basic.smartedu.cn/tchMater
 pub const ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_APPENDICES: &str =
     include_str!("../content/textbooks/english-junior-yilin-grade9-upper-appendices.json");
 
+pub const ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_WORKBOOK: &str =
+    include_str!("../content/textbooks/english-junior-yilin-grade9-upper-workbook.json");
+
 const YILIN_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=01b3ebf7-5e9a-471e-a5fe-beb76deb5207&catalogType=tchMaterial&subCatalog=tchMaterial";
 
 struct EnglishTextbookVolume {
@@ -1190,7 +1193,7 @@ struct EnglishTextbookVolume {
     image_offset: u16,
     reader: &'static str,
     units: &'static [(&'static str, (u16, u16, usize))],
-    appendices_only: bool,
+    indexed_units_only: bool,
     wordlist_pages: &'static [(u16, usize)],
 }
 
@@ -1203,7 +1206,7 @@ const ENGLISH_PEP_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolu
     asset: PEP_GRADE_6_LOWER_2013_ASSET,
     image_offset: 5,
     reader: PEP_GRADE6_LOWER_2013_READER,
-    appendices_only: false,
+    indexed_units_only: false,
     wordlist_pages: &[],
     units: &[
         ("Unit 1 How tall are you?", (2, 11, 11)),
@@ -1231,7 +1234,7 @@ const ENGLISH_YILIN_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVo
     asset: YILIN_GRADE_9_LOWER_2013_ASSET,
     image_offset: 1,
     reader: YILIN_GRADE9_LOWER_2013_READER,
-    appendices_only: false,
+    indexed_units_only: false,
     wordlist_pages: &[],
     units: &[
         ("Unit 1 Asia", (6, 19, 14)),
@@ -1249,7 +1252,7 @@ const ENGLISH_YILIN_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVo
     ],
 };
 
-const ENGLISH_YILIN_GRADE9_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
+const ENGLISH_YILIN_GRADE9_UPPER_APPENDICES: EnglishTextbookVolume = EnglishTextbookVolume {
     label: "译林九上附录",
     edition: YILIN_GRADE_9_UPPER_EDITION,
     title: "九年级上册",
@@ -1258,7 +1261,7 @@ const ENGLISH_YILIN_GRADE9_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
     asset: YILIN_GRADE_9_UPPER_ASSET,
     image_offset: 1,
     reader: YILIN_GRADE9_UPPER_READER,
-    appendices_only: true,
+    indexed_units_only: true,
     wordlist_pages: &[
         (174, 66),
         (175, 72),
@@ -1282,6 +1285,45 @@ const ENGLISH_YILIN_GRADE9_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
     ],
 };
 
+const ENGLISH_YILIN_GRADE9_UPPER_WORKBOOK: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "译林九上 Workbook",
+    wordlist_pages: &[],
+    units: &[
+        ("Workbook · Unit 1", (122, 125, 12)),
+        ("Workbook · Unit 2", (126, 129, 10)),
+        ("Workbook · Unit 3", (130, 133, 9)),
+        ("Workbook · Unit 4", (134, 137, 11)),
+        ("Workbook · Unit 5", (138, 141, 10)),
+        ("Workbook · Unit 6", (142, 145, 8)),
+        ("Workbook · Unit 7", (146, 149, 12)),
+        ("Workbook · Unit 8", (150, 153, 11)),
+    ],
+    ..ENGLISH_YILIN_GRADE9_UPPER_APPENDICES
+};
+
+// Each entry gives the exercise, its offset from the first page and its length in pages.
+const YILIN_WORKBOOK_SECTIONS: [(&str, u16, u16); 7] = [
+    ("A1", 0, 1),
+    ("A2", 0, 1),
+    ("A3", 1, 1),
+    ("B1", 1, 1),
+    ("B2", 2, 1),
+    ("C1", 2, 2),
+    ("C2", 3, 1),
+];
+
+// These counts use the printed item labels, including the six lettered boxes in Unit 3 C1.
+const YILIN_WORKBOOK_ITEMS: [[u8; 7]; 8] = [
+    [5, 5, 6, 6, 0, 5, 0],
+    [8, 8, 6, 4, 0, 7, 0],
+    [5, 7, 8, 5, 0, 6, 0],
+    [5, 8, 7, 6, 0, 4, 0],
+    [6, 6, 5, 5, 0, 6, 0],
+    [5, 5, 5, 5, 0, 5, 0],
+    [5, 4, 8, 5, 0, 5, 0],
+    [6, 5, 8, 7, 0, 6, 0],
+];
+
 #[derive(Deserialize)]
 struct EnglishTextbook {
     edition: String,
@@ -1302,6 +1344,14 @@ struct EnglishTextbookLesson {
     outcome: String,
     #[serde(default)]
     requirements: BTreeSet<String>,
+    workbook: Option<EnglishWorkbookTask>,
+}
+
+#[derive(Deserialize)]
+struct EnglishWorkbookTask {
+    exercise: String,
+    items: Vec<String>,
+    classroom_evidence: Option<String>,
 }
 
 pub fn english_pep_grade6_lower_2013(graph: &Catalog) -> Result<usize> {
@@ -1309,13 +1359,17 @@ pub fn english_pep_grade6_lower_2013(graph: &Catalog) -> Result<usize> {
 }
 
 fn check_english_pep_grade6_lower_2013(graph: &Catalog, json: &str) -> Result<usize> {
-    check_english_textbook(graph, json, &ENGLISH_PEP_GRADE6_LOWER_2013)
+    check_english_textbook(
+        graph,
+        &serde_json::from_str(json)?,
+        &ENGLISH_PEP_GRADE6_LOWER_2013,
+    )
 }
 
 pub fn english_yilin_grade9_lower_2013(graph: &Catalog) -> Result<usize> {
     check_english_textbook(
         graph,
-        ENGLISH_JUNIOR_YILIN_GRADE9_LOWER_2013,
+        &serde_json::from_str(ENGLISH_JUNIOR_YILIN_GRADE9_LOWER_2013)?,
         &ENGLISH_YILIN_GRADE9_LOWER_2013,
     )
 }
@@ -1323,18 +1377,102 @@ pub fn english_yilin_grade9_lower_2013(graph: &Catalog) -> Result<usize> {
 pub fn english_yilin_grade9_upper_appendices(graph: &Catalog) -> Result<usize> {
     check_english_textbook(
         graph,
-        ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_APPENDICES,
-        &ENGLISH_YILIN_GRADE9_UPPER,
+        &serde_json::from_str(ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_APPENDICES)?,
+        &ENGLISH_YILIN_GRADE9_UPPER_APPENDICES,
     )
+}
+
+pub fn english_yilin_grade9_upper_workbook(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_WORKBOOK)?;
+    check_yilin_workbook_layout(&book)?;
+    check_english_textbook(graph, &book, &ENGLISH_YILIN_GRADE9_UPPER_WORKBOOK)
+}
+
+fn check_yilin_workbook_layout(book: &EnglishTextbook) -> Result<()> {
+    let units = ENGLISH_YILIN_GRADE9_UPPER_WORKBOOK.units;
+    let mut sections = BTreeMap::<(usize, &str), BTreeSet<&str>>::new();
+    for lesson in &book.lessons {
+        let task = lesson
+            .workbook
+            .as_ref()
+            .with_context(|| format!("{} 缺 Workbook 原题编号", lesson.section))?;
+        let exercise = task.exercise.as_str();
+        let unit = units
+            .iter()
+            .position(|(name, _)| *name == lesson.unit)
+            .with_context(|| format!("未知 Workbook 单元 {}", lesson.unit))?;
+        let &(_, offset, pages) = YILIN_WORKBOOK_SECTIONS
+            .iter()
+            .find(|&&(code, _, _)| code == exercise)
+            .with_context(|| format!("未知 Workbook 原题编号 {exercise}"))?;
+        let (_, (unit_start, _, _)) = units[unit];
+        let first = unit_start + offset;
+        let whole_classroom_task = matches!(exercise, "B2" | "C2");
+        let personal_response = exercise == "C1"
+            && task.items.iter().any(|item| {
+                matches!(
+                    (unit + 1, item.as_str()),
+                    (2, "7") | (4, "3" | "4") | (5 | 8, "6")
+                )
+            });
+        let classroom = task.classroom_evidence.as_deref();
+        ensure!(
+            lesson
+                .section
+                .starts_with(&format!("{} · {exercise} · ", lesson.unit))
+                && lesson
+                    .printed_pages
+                    .iter()
+                    .copied()
+                    .eq(first..first + pages)
+                && (whole_classroom_task == task.items.is_empty())
+                && (!(whole_classroom_task || personal_response) || classroom.is_some())
+                && classroom.is_none_or(|evidence| !evidence.trim().is_empty()),
+            "{} 的 Workbook 页码、小题编号或课堂证据无效",
+            lesson.section
+        );
+        ensure!(
+            !whole_classroom_task || !sections.contains_key(&(unit, exercise)),
+            "{} 的 Workbook 课堂任务重复登记",
+            lesson.section
+        );
+        let covered = sections.entry((unit, exercise)).or_default();
+        for item in &task.items {
+            ensure!(
+                covered.insert(item),
+                "{} 重复登记 Workbook 小题 {item}",
+                lesson.section
+            );
+        }
+    }
+    for (unit, count_row) in YILIN_WORKBOOK_ITEMS.iter().enumerate() {
+        for (&(exercise, _, _), &count) in YILIN_WORKBOOK_SECTIONS.iter().zip(count_row) {
+            let expected: BTreeSet<_> = if unit == 2 && exercise == "C1" {
+                ('a'..='f').map(|item| item.to_string()).collect()
+            } else {
+                (1..=count).map(|item| item.to_string()).collect()
+            };
+            ensure!(
+                sections.get(&(unit, exercise)).is_some_and(|items| {
+                    items
+                        .iter()
+                        .copied()
+                        .eq(expected.iter().map(String::as_str))
+                }),
+                "{} {exercise} 的 Workbook 小题未完整登记",
+                units[unit].0
+            );
+        }
+    }
+    Ok(())
 }
 
 fn check_english_textbook(
     graph: &Catalog,
-    json: &str,
+    book: &EnglishTextbook,
     volume: &EnglishTextbookVolume,
 ) -> Result<usize> {
     let label = volume.label;
-    let book: EnglishTextbook = serde_json::from_str(json)?;
     ensure!(
         book.edition == volume.edition
             && book.volume == volume.title
@@ -1419,7 +1557,12 @@ fn check_english_textbook(
                 question.topic == topic.id
                     && !question.preview
                     && question.transfer == transfer
-                    && (unit != "附录语音" || question.audio.is_some()),
+                    && ((unit != "附录语音"
+                        && lesson
+                            .workbook
+                            .as_ref()
+                            .is_none_or(|task| task.exercise != "B1"))
+                        || question.audio.is_some()),
                 "{label} {section} 的题型、音频或知识点不符 {id}"
             );
         }
@@ -1477,7 +1620,7 @@ fn check_english_textbook(
         .filter(|placement| {
             placement.name == book.edition
                 && placement.volume == book.volume
-                && (!volume.appendices_only
+                && (!volume.indexed_units_only
                     || placement
                         .unit
                         .as_deref()
@@ -3623,6 +3766,34 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn yilin_workbook_keeps_numbered_items_and_classroom_evidence() {
+        let mut book: EnglishTextbook =
+            serde_json::from_str(ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_WORKBOOK).unwrap();
+        check_yilin_workbook_layout(&book).unwrap();
+
+        let items = &mut book.lessons[0].workbook.as_mut().unwrap().items;
+        let first = items[0].clone();
+        let original = std::mem::replace(&mut items[1], first);
+        assert!(
+            check_yilin_workbook_layout(&book)
+                .is_err_and(|error| error.to_string().contains("重复登记 Workbook 小题"))
+        );
+        book.lessons[0].workbook.as_mut().unwrap().items[1] = original;
+
+        let classroom = book
+            .lessons
+            .iter_mut()
+            .filter_map(|lesson| lesson.workbook.as_mut())
+            .find(|task| task.exercise == "B2")
+            .unwrap();
+        classroom.classroom_evidence = None;
+        assert!(
+            check_yilin_workbook_layout(&book)
+                .is_err_and(|error| error.to_string().contains("课堂证据无效"))
+        );
+    }
 
     #[test]
     fn primary_chinese_textbook_rejects_bad_pages_and_learning_stages() {
