@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 9,544 个知识点和 72,826 道诊断题。15,907 条关系中有 3,496 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 9,546 个知识点和 72,852 道诊断题。15,914 条关系中有 3,501 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。各学科的教材定位和待补范围另列。[课程覆盖进度](content/standards/STATUS.md)
 
 义教语文 2025 年修订课标按六三学制逐条核对了一至九年级的 73 条编号学段要求及 4 段文化内容实施说明。每条配基础题、迁移题和课堂观察方法。识字积累、书法临摹、整本书阅读等表现由课堂和学习档案记录。[语文学段实作](content/practice/chinese-stages.md#一至九年级课标逐条对照)
 
@@ -49,6 +49,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 统编初中语文五四学制八年级上册核对印刷第 1–164 页，107 个选练入口覆盖 26 篇编号课文、新闻实作、两项专题学习和两项整本书阅读。全册关联第四学段 39 项要求、35 个去重知识点和 214 道诊断题，其中 14 道为原创。 [五四学制八年级上册逐项对照](content/textbooks/chinese-junior-pep-five-four-grade8-upper.md)
 
 统编初中语文五四学制八年级下册逐页核对印刷第 1–157 页。88 个入口关联第四学段 38 项要求、40 个去重知识点和 176 道诊断题，其中 26 道为原创。八年级两册合计 195 个入口、第四学段 45 项要求、63 个去重知识点与 390 道唯一诊断题。 [五四学制八年级下册逐项对照](content/textbooks/chinese-junior-pep-five-four-grade8-lower.md)
+
+统编初中语文五四学制九年级上册逐页核对印刷第 1–160 页。88 个入口关联第四学段 37 项要求、42 个去重知识点和 176 道诊断题，其中 26 道为原创。新增的独立知识点覆盖条件复句改写和史传材料取舍。 [五四学制九年级上册逐项对照](content/textbooks/chinese-junior-pep-five-four-grade9-upper.md)
 
 统编初中语文七年级上册（2024 年审定）核对印刷第 1–156 页。108 个入口覆盖 24 篇课文、阅读综合实践、写作、专题活动、《朝花夕拾》《西游记》及 8 首课外古诗。全册关联第四学段 36 项课标要求、36 个知识点和 216 道独立编写的诊断题。[七年级上册逐项对照](content/textbooks/chinese-junior-pep-grade7-upper.md)
 
@@ -177,6 +179,8 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 五四学制初中语文七年级上下册使用 `GET /api/practice/chinese-junior-pep-five-four-grade7-{upper|lower}`。按年级 7、学段初中及返回的教材版本、册次、栏目范围选练。
 
 五四学制初中语文八年级上下册使用 `GET /api/practice/chinese-junior-pep-five-four-grade8-{upper|lower}`。按年级 8、学段初中及返回的教材版本、册次、栏目范围选练。
+
+五四学制初中语文九年级上册使用 `GET /api/practice/chinese-junior-pep-five-four-grade9-upper`。按年级 9、学段初中及返回的教材版本、册次、栏目范围选练。
 
 统编初中语文七、八年级上、下册及九年级上册通过 `GET /api/practice/chinese-junior-pep-{册别}` 提供原页、第四学段课标关联和课堂观察项。册别为 `grade7-upper`、`grade7-lower`、`grade8-upper`、`grade8-lower` 或 `grade9-upper`。按入口诊断使用对应年级、学段初中，以及返回的 `edition`、`volume` 和 `lessons[].section`。
 

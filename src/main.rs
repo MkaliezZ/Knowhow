@@ -47,6 +47,7 @@ async fn main() -> Result<()> {
                 chinese_five_four_grade7_lower,
                 chinese_five_four_grade8_upper,
                 chinese_five_four_grade8_lower,
+                chinese_five_four_grade9_upper,
             ] = standards::chinese_five_four_pep_textbooks(&graph)?;
             let [
                 chinese_required_upper,
@@ -97,6 +98,9 @@ async fn main() -> Result<()> {
             );
             println!(
                 "统编五四学制初中语文八年级上册 {chinese_five_four_grade8_upper} 个、下册 {chinese_five_four_grade8_lower} 个教材入口通过原页、第四学段课标与双型题证核验"
+            );
+            println!(
+                "统编五四学制初中语文九年级上册 {chinese_five_four_grade9_upper} 个教材入口通过原页、第四学段课标与双型题证核验"
             );
             println!(
                 "统编初中语文七年级上册 {chinese_junior_grade7_upper} 个、下册 {chinese_junior_grade7_lower} 个教材入口通过原页、第四学段课标与双型题证核验"
