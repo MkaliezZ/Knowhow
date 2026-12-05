@@ -1,8 +1,8 @@
 # 冀教版初中英语八年级下册逐页对照
 
-河北教育出版社，封面标记 2024 年审定。国家平台条目更新于 2026 年 3 月 2 日。数字书影图号比印刷页大 7。已核对印刷第 1–144 页的正文与综合复习，以及第 171–177 页的语法附录。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bfb70cd2-c00a-4bad-a7c9-79683b7f7404&catalogType=tchMaterial&subCatalog=dzjc) · [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/1.jpg) · [目录上](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/5.jpg) · [目录下](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/6.jpg) · [附录目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/7.jpg)
+河北教育出版社，封面标记 2024 年审定。国家平台条目更新于 2026 年 3 月 2 日。数字书影图号比印刷页大 7。已核对印刷第 1–144 页的正文与综合复习，以及第 164–177 页的专名、常用表达、不规则动词和语法附录。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bfb70cd2-c00a-4bad-a7c9-79683b7f7404&catalogType=tchMaterial&subCatalog=dzjc) · [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/1.jpg) · [目录上](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/5.jpg) · [目录下](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/6.jpg) · [附录目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/7.jpg)
 
-已登记 182 个选练入口，关联 68 个知识点和 31 项现行课标，配 364 道原创诊断题。基础题和迁移题各有 182 道。每个入口还登记了课堂取证方式。口头表达、观察日志和小组展示可由教师根据现场产出验收。 [题证与课堂取证](english-junior-jijiao-grade8-lower.json) · [48 段合成录音与原创台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语下册诊断录音)
+已登记 452 个选练入口，关联 75 个知识点和 34 项现行课标，可练 904 道去重诊断题。每个入口都有基础题与迁移题。每个入口还登记了课堂取证方式。口头表达、观察日志和小组展示可由教师根据现场产出验收。 [题证与课堂取证](english-junior-jijiao-grade8-lower.json) · [48 段八下录音与原创台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语下册诊断录音)
 
 在学习页筛选「英语」「初中」「八年级」「冀教版初中英语（2024年审定）」「八年级下册」，再选单元或小节。`GET /api/practice/english-junior-jijiao-grade8-lower` 返回栏目、印刷页、课标索引与题号。API 组选练的 `unit` 可传完整 `section` 以定位单页。
 
@@ -280,14 +280,23 @@
 
 综合复习的听说、词汇、语法和语篇运用分别登记。附录中的定语从句题用于辨认修饰范围、关系词的句法位置和相关细节。不及物、感官系动词及带介词的被动改写按教材原页以专项练习呈现。
 
+## 专名
+
+第 164 页 44 项、第 165 页 22 项，每项可单独练习。节气和天气描述分栏，城市、省州、国家、河流和设施按实际所指登记。作者、作品题名与历史时期各用独立字段。 [专名原页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/171.jpg) · [续页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/172.jpg)
+
+## 常用结构与表达
+
+第 166–168 页的 98 条表达各有一题识别语义和一题在新语境中选用。题目保留原书表达形态，并在配套新句中按语境发挥，例如使用 in an emergency 说明紧急情况下的用途。 [第 166 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/173.jpg) · [第 167 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/174.jpg) · [第 168 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/175.jpg)
+
+## 不规则动词
+
+第 169 页 64 项、第 170 页 42 项。104 项的三栏词形与已核验的库内题组相符，两册可选练同一组。read 沿用库内的一段读音辨别录音。八下另外列出 hang 的 hanged 及 lie 的 lied，分别配两道题以区分词义和时态。 [逐项词形与原页](english-junior-jijiao-grade8-lower-verbs.json) · [第 169 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/176.jpg) · [第 170 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/177.jpg)
+
 ## 待登记范围
 
-印刷第 145–170 页共 26 页待逐项登记。已核对这些栏目的首尾页。
+印刷第 145–163 页共 19 页待逐词登记。分单元词表第 145–153 页与 A–Z 第 154–163 页按相同词义匹配题组。已抽核 duty（第 145、156 页）、tape（第 146、162 页）与 earthquake（第 152、156 页）。两份词表中的 lie（第 146、158 页）对应躺卧等语义，第 169 页的不规则动词表还列出了说谎义的 lied。
 
 | 栏目 | 印刷页 |
 | --- | --- |
-| 分单元词表 | [145](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/152.jpg)–[153](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/160.jpg) |
-| A–Z 词表 | [154](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/161.jpg)–[163](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/170.jpg) |
-| 专名表 | [164](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/171.jpg)–[165](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/172.jpg) |
-| 常用结构与表达 | [166](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/173.jpg)–[168](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/175.jpg) |
-| 不规则动词 | [169](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/176.jpg)–[170](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/177.jpg) |
+| 分单元词表 | [第 145 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/152.jpg)–[第 153 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/160.jpg) |
+| A–Z 词表 | [第 154 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/161.jpg)–[第 163 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998/transcode/image/170.jpg) |

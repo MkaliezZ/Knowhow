@@ -37,6 +37,8 @@ pub(crate) const LUJIAO_GRADE_9_ASSET: &str =
 pub(crate) const JIJIAO_JUNIOR_EDITION: &str = "冀教版初中英语（2024年审定）";
 pub(crate) const JIJIAO_GRADE_8_UPPER_ASSET: &str =
     "448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239";
+pub(crate) const JIJIAO_GRADE_8_LOWER_ASSET: &str =
+    "bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998";
 const PEP_GRADE_9_LOWER: &str = "九年级下册";
 const PEP_GRADE_9_LOWER_READER: &str = "https://www.sohu.com/a/1090222739_122740674";
 const FLTRP_JUNIOR_EDITION: &str = "外研版初中英语（新教材）";
@@ -388,6 +390,7 @@ pub struct Audit {
     pub pep_lower_grade_6_2013_verbs: AppendixLevel,
     pub jijiao_upper_grade_8_words: IndexedLexicon,
     pub jijiao_upper_grade_8_verbs: AppendixLevel,
+    pub jijiao_lower_grade_8_verbs: AppendixLevel,
     pub yilin_lower_grade_9_2013_verbs: AppendixLevel,
     pub yilin_upper_grade_9_verbs: AppendixLevel,
     pub pep_upper_grade_3_words: IndexedLexicon,
@@ -552,6 +555,12 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &JIJIAO_GRADE_8_UPPER_WORDS,
         )?,
         jijiao_upper_grade_8_verbs: audit_jijiao_upper_grade_8_verbs(graph, &terms)?,
+        jijiao_lower_grade_8_verbs: audit_verb_inventory(
+            graph,
+            &terms,
+            &JIJIAO_LOWER_GRADE_8_VERBS,
+            include_str!("../content/textbooks/english-junior-jijiao-grade8-lower-verbs.json"),
+        )?,
         yilin_lower_grade_9_2013_verbs: audit_verb_inventory(
             graph,
             &terms,
@@ -2445,6 +2454,19 @@ const SHANGHAI_GRADE_7_LOWER_VERBS: VerbAppendixBook = VerbAppendixBook {
         offset: 7,
     },
     printed_entries: &[(144, 42), (145, 48), (146, 16)],
+};
+
+const JIJIAO_LOWER_GRADE_8_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "冀教版八下",
+    edition: JIJIAO_JUNIOR_EDITION,
+    grade: 8,
+    band: "初中",
+    volume: "八年级下册",
+    pages: VerbPageSource::EducationPlatform {
+        asset: JIJIAO_GRADE_8_LOWER_ASSET,
+        offset: 7,
+    },
+    printed_entries: &[(169, 64), (170, 42)],
 };
 
 fn audit_jijiao_upper_grade_8_verbs(

@@ -1,12 +1,12 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
-    Audit, COMPULSORY_EDITION, JIJIAO_GRADE_8_UPPER_ASSET, JIJIAO_JUNIOR_EDITION,
-    LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET,
-    PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_9_EDITION,
-    PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY,
-    SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY, YILIN_GRADE_9_LOWER_2013_ASSET,
-    YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION,
-    matches_textbook_image,
+    Audit, COMPULSORY_EDITION, JIJIAO_GRADE_8_LOWER_ASSET, JIJIAO_GRADE_8_UPPER_ASSET,
+    JIJIAO_JUNIOR_EDITION, LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET,
+    LUJIAO_GRADE_9_ASSET, PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION,
+    PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION,
+    SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY,
+    YILIN_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET,
+    YILIN_GRADE_9_UPPER_EDITION, matches_textbook_image,
 };
 use anyhow::{Context, Result, bail, ensure};
 use serde::Deserialize;
@@ -1305,7 +1305,7 @@ const JIJIAO_GRADE8_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
     band: "初中",
     grade: 8,
     source: "en-comp-2025",
-    asset: "bfb70cd2-c00a-4bad-a7c9-79683b7f7404.t/zh-CN/1772437830998",
+    asset: JIJIAO_GRADE_8_LOWER_ASSET,
     image_offset: 7,
     reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bfb70cd2-c00a-4bad-a7c9-79683b7f7404&catalogType=tchMaterial&subCatalog=dzjc",
     units: &[
@@ -1328,11 +1328,14 @@ const JIJIAO_GRADE8_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
         ("综合复习 · Unit 6 I love literature!", (133, 136, 5)),
         ("综合复习 · Unit 7 The value of money", (137, 140, 5)),
         ("综合复习 · Unit 8 Natural disasters", (141, 144, 6)),
+        ("附录专名", (164, 165, 66)),
+        ("附录结构与表达", (166, 168, 98)),
+        ("附录不规则动词", (169, 170, 106)),
         ("附录语法", (171, 177, 28)),
     ],
     indexed_units_only: false,
-    wordlist_pages: &[],
-    wordlist_name_pages: &[],
+    wordlist_pages: &[(164, 44), (165, 22)],
+    wordlist_name_pages: &[164, 165],
 };
 
 const JIJIAO_GRADE8_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
