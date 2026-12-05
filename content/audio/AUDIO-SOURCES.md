@@ -2660,3 +2660,15 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao8-review-service-experience-listening-transfer.wav` | I was worried that the room numbers were too small. After I rewrote the signs, the visitors could read them from the door. I felt relieved. |
 | `english-jijiao8-review-green-action-reasons-listening-basic.wav` | Sam turns off the tap while putting soap on both hands. That keeps the water from running when it isn't needed. Then Sam turns it back on to rinse. |
 | `english-jijiao8-review-green-action-reasons-listening-transfer.wav` | Our class already has a place to refill bottles. What about showing new pupils how to use it after lunch tomorrow? We can ask the teacher about it first. |
+| `english-jijiao8-appendix-sound-consonant-vowel-basic.wav` | The drawer is ready. Please open it and check the number inside. |
+| `english-jijiao8-appendix-sound-consonant-vowel-transfer.wav` | Turn off the lamp, then put it in the store room. |
+| `english-jijiao8-appendix-sound-linking-r-basic.wav` | The bus stop is far away on foot. The other stop is far north of our street. |
+| `english-jijiao8-appendix-sound-linking-r-transfer.wav` | After you change the order, try the new setting for eight minutes. Then check the label. |
+| `english-jijiao8-appendix-sound-group-boundary-basic.wav` | After the bell, （停顿） hand the books to your teacher. （停顿） Before lunch, （停顿） put the spare maps in the blue box. |
+| `english-jijiao8-appendix-sound-group-boundary-transfer.wav` | Beside the door, check the list before class. （停顿） After class, return the folder to the main desk. |
+| `english-jijiao8-appendix-sound-vowel-transition-basic.wav` | Go on to the next page, and look at the map near the bottom. |
+| `english-jijiao8-appendix-sound-vowel-transition-transfer.wav` | If you see a mark beside the door, compare it with the one on this plan. |
+| `english-jijiao8-appendix-sound-stress-meaning-basic.wav` | I heard you ask for a green folder. Please bring the **BLUE** folder to the meeting tomorrow. |
+| `english-jijiao8-appendix-sound-stress-meaning-transfer.wav` | The same rehearsal will still be in Room Two. We will practise on **THURSDAY** now. |
+| `english-jijiao8-appendix-sound-rhythm-extra-words-basic.wav` | We pack bags. （停顿） We will pack the bags. |
+| `english-jijiao8-appendix-sound-rhythm-extra-words-transfer.wav` | We sort boxes. （停顿） At four, we will be sorting the boxes. |

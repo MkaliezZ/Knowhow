@@ -1,8 +1,8 @@
 # 冀教版初中英语八年级上册逐页对照
 
-河北教育出版社，封面标记 2024 年审定。国家平台版本记录更新于 2026 年 8 月 26 日。数字书影的图号比印刷页大 7。八个正文单元和八组综合复习已对照第 1–144 页，题目依据 2025 年修订义教英语课标独立编写。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/448cb9d0-38c8-c2a5-e7f9-13015370b307.json) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/1.jpg) · [目录上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/5.jpg) · [目录下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/6.jpg) · [附录目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/7.jpg)
+河北教育出版社，封面标记 2024 年审定。国家平台版本记录更新于 2026 年 8 月 26 日。数字书影的图号比印刷页大 7。八个正文单元和八组综合复习已对照第 1–144 页，附录语音、结构与表达及语法已对照第 145–146、166–170、173–177 页，题目依据 2025 年修订义教英语课标独立编写。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/448cb9d0-38c8-c2a5-e7f9-13015370b307.json) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/1.jpg) · [目录上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/5.jpg) · [目录下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/6.jpg) · [附录目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/7.jpg)
 
-在学习页筛选「英语」「初中」「八年级」「冀教版初中英语（2024年审定）」「八年级上册」，选单元或小节。168 个入口关联 54 个知识点、48 项现行课标、336 道唯一诊断题和 54 段原创台词的合成录音。每个入口配基础题和迁移题。 [题证与课堂取证](english-junior-jijiao-grade8-upper.json) · [录音台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语上册诊断录音)
+在学习页筛选「英语」「初中」「八年级」「冀教版初中英语（2024年审定）」「八年级上册」，选单元或小节。332 个入口关联 69 个知识点、62 项现行课标、664 道唯一诊断题和 66 段原创台词的合成录音。每个入口配基础题和迁移题。 [题证与课堂取证](english-junior-jijiao-grade8-upper.json) · [录音台词](../audio/AUDIO-SOURCES.md#冀教版八年级英语上册诊断录音)
 
 `GET /api/practice/english-junior-jijiao-grade8-upper` 返回栏目、印刷页和题号。开始测评时将对应的 `section` 用作小节筛选值。
 
@@ -270,18 +270,46 @@
 
 - 综合复习可选择一个听记、一次语法改写和一项真实产出。让同伴核对节目邀请中的自主选择、学习方法复测中的相同指标，以及环保信中行动与结果各自的依据。
 
+## 附录选练
+
+### 附录语音
+
+| 印刷页 | 可选入口 | 任务 |
+| --- | ---: | --- |
+| [145](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/152.jpg) | 4 | 听词末辅音接下一词元音并还原两词、在非卷舌示范里辨认词尾 r 的连读、按意群把时间和交接动作读在一起、辨认两词元音相邻时的轻微过渡 |
+| [146](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/153.jpg) | 2 | 听句子重音，核对更正的对比项目、增加轻读词时保留句子的内容重拍 |
+
+### 附录结构与表达
+
+| 印刷页 | 可选入口 | 任务 |
+| --- | ---: | --- |
+| [166](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/173.jpg) | 26 | 每项表达均可从小节独立选练。该页有 26 个表达条目。 |
+| [167](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/174.jpg) | 28 | 每项表达均可从小节独立选练。该页有 28 个表达条目。 |
+| [168](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/175.jpg) | 28 | 每项表达均可从小节独立选练。该页有 28 个表达条目。 |
+| [169](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/176.jpg) | 28 | 每项表达均可从小节独立选练。该页有 27 个表达条目及合计与平均数对照。 |
+| [170](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/177.jpg) | 27 | 每项表达均可从小节独立选练。该页有 27 个表达条目。 |
+
+### 附录语法
+
+| 印刷页 | 可选入口 | 任务 |
+| --- | ---: | --- |
+| [173](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/180.jpg) | 6 | 区分动作方式、程度和整句评价、区分宾语补足语和第二个宾语、区分接受者和实际转移的物品、在主谓宾结构里找动作的直接对象、辨认主谓句和附加的时间或方式信息、辨认系动词之后说明的主语状态 |
+| [174](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/181.jpg) | 3 | 区分 however 与 but 的连接位置、用并列连词保留并列、选择和对照、辨认方式、伴随、目的和时间状语 |
+| [175](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/182.jpg) | 4 | 区分必须、禁止和无须做、区分根据线索的推断和规定的义务、用 should 既提出建议也询问下一步、用前置定语限制名词的数量或类别 |
+| [176](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/183.jpg) | 3 | 按不定代词的范围选后置修饰语、构成形容词比较级与最高级并限定范围、识别后置修饰和它真正限定的对象 |
+| [177](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/184.jpg) | 5 | 分清不定式目的和宾语后的动作执行者、理解 way 与任务名后的不定式补充内容、用不规则形容词保留比较对象和范围、用副词的比较形式描述动作表现、辨认不定式写作主语或补全计划内容 |
+
+结构与表达的题组从初次理解到新场景补写逐项对应。本页仅列栏目数量，检索时可直接选具体表达。连读音频采用非卷舌英音的合成范读。朗读的连贯度和实际沟通仍可由同伴复述及教师观察取证。
+
 ## 后续原页
 
-第 145–177 页为附录。以下栏目已定位，逐项题证待补。
+第 145–177 页为附录。剩余 21 页待补题，含第 147–165 页的两份词表与专名，以及第 171–172 页的不规则动词。
 
 | 栏目 | 印刷页 | 对照范围 |
 | --- | --- | --- |
-| 语音 | [145](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/152.jpg)–[146](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/153.jpg) | 连读和句子重音 |
 | 分单元词汇 | [147](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/154.jpg)–[154](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/161.jpg) | 按单元对照词义、词性和课内例用 |
 | 字母顺序词表 | [155](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/162.jpg)–[163](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/170.jpg) | 将同一词项连回分单元词表及题组 |
 | 专名 | [164](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/171.jpg)–[165](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/172.jpg) | 按原页区分人物、地名、机构或纪念活动 |
-| 结构与表达 | [166](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/173.jpg)–[170](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/177.jpg) | 从语境选择搭配和交际表达 |
 | 不规则动词 | [171](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/178.jpg)–[172](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/179.jpg) | 按句法位置区分过去式与过去分词 |
-| 语法 | [173](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/180.jpg)–[177](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239/transcode/image/184.jpg) | 简单句、状语、并列连词、情态动词、定语、比较级和最高级、不定式 |
 
 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=448cb9d0-38c8-c2a5-e7f9-13015370b307&catalogType=tchMaterial&subCatalog=tchMaterial)
