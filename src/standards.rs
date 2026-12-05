@@ -1202,7 +1202,7 @@ const SHANGHAI_GRADE9_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume 
         ("附录专名和文化", (105, 105, 32)),
         ("附录语法术语", (106, 106, 4)),
         ("附录动词复习", (107, 108, 8)),
-        ("附录初中总词表", (109, 129, 1095)),
+        ("附录初中总词表", (109, 129, 1237)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[
@@ -2070,10 +2070,10 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog, vocabulary: &Audit) -
     }
     ensure!(
         pages.into_iter().eq((109..=129).zip([
-            62, 67, 69, 63, 68, 67, 51, 49, 45, 37, 49, 43, 48, 51, 53, 55, 54, 48, 52, 40, 24,
+            62, 67, 69, 63, 68, 67, 69, 72, 64, 65, 68, 62, 64, 51, 53, 55, 54, 48, 52, 40, 24,
         ])) && unit_reused == 178
-            && standard_reused == 423
-            && lexical_reused == 211,
+            && standard_reused == 416
+            && lexical_reused == 209,
         "沪教版九下总词表的逐页选练分布或复用数量不符"
     );
     let verified = [
@@ -2083,6 +2083,13 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog, vocabulary: &Audit) -
         (112, 62),
         (113, 67),
         (114, 65),
+        (115, 67),
+        (116, 71),
+        (117, 63),
+        (118, 64),
+        (119, 66),
+        (120, 58),
+        (121, 61),
         (129, 24),
     ];
     ensure!(
