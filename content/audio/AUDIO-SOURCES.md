@@ -2764,3 +2764,28 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao7-upper-food-shopping-listen-transfer.wav` | The old list says one egg. Please change it to three eggs. Keep one bottle of juice on the list as well. |
 | `english-jijiao7-upper-feel-blue-listen-basic.wav` | I was looking forward to seeing my friend at the party. She just told me she can't come. I feel blue today. |
 | `english-jijiao7-upper-feel-blue-listen-transfer.wav` | The pen in my bag is blue. I also feel blue because I had to miss a visit I was looking forward to. |
+
+印刷第 29–56 页继续使用独立编写的英语台词，经 eSpeak NG 合成。
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-jijiao7-upper-robot-help-listen-basic.wav` | I am a service robot. I can read the large signs, but the writing on these small notes is too tiny for me. |
+| `english-jijiao7-upper-robot-help-listen-transfer.wav` | I can carry a stack of blank cards in my tray. My hands can hold the tray, but they cannot write labels. |
+| `english-jijiao7-upper-action-sequence-listen-basic.wav` | Raise your left hand. Keep it up for a moment. Now turn to the right. |
+| `english-jijiao7-upper-action-sequence-listen-transfer.wav` | Tap your right knee first. After that, move your left foot. |
+| `english-jijiao7-upper-match-a-person-listen-basic.wav` | Meet me at the front door. Look for a person with short hair and a green bag. |
+| `english-jijiao7-upper-match-a-person-listen-transfer.wav` | I will be wearing glasses. I said a red umbrella before, but I have switched to a yellow umbrella. |
+| `english-jijiao7-upper-self-intro-from-clip-listen-basic.wav` | I'm Mia, and I go to the drawing group after class. I'm Liam. I like building models at home. |
+| `english-jijiao7-upper-self-intro-from-clip-listen-transfer.wav` | I'm Sam. I sometimes feel nervous before speaking to a group. I practise with a partner first. |
+| `english-jijiao7-upper-body-rhythm-listen-basic.wav` | Raise both arms. Tap your left foot twice. Now look ahead. |
+| `english-jijiao7-upper-body-rhythm-listen-transfer.wav` | Wave your right hand. Now put both hands down. |
+| `english-jijiao7-upper-family-photo-listen-basic.wav` | I'm Mia. My mother's brother is the man by the window. He likes repairing bicycles. |
+| `english-jijiao7-upper-family-photo-listen-transfer.wav` | I'm Lee. The man beside the fence is my uncle, not my father. My uncle likes making bread. |
+| `english-jijiao7-upper-family-occupation-listen-basic.wav` | I'm Ari. My mum repairs buses at work. At home she likes growing beans. |
+| `english-jijiao7-upper-family-occupation-listen-transfer.wav` | I'm Bo. My sister checks maps at a travel office. Making pottery is something she likes to do after work. |
+| `english-jijiao7-upper-family-sound-listen-basic.wav` | Listen. Fun. Far. Fan. Now listen again. Fun. Far. Fan. |
+| `english-jijiao7-upper-family-sound-listen-transfer.wav` | Listen. Cup. Car. Sofa. Now listen again. Cup. Car. Sofa. |
+| `english-jijiao7-upper-family-t-d-listen-basic.wav` | Listen to these words. Hat. Had. Hat. Had. |
+| `english-jijiao7-upper-family-t-d-listen-transfer.wav` | First. Put the card on the table. Second. Put the cart by the door. |
+| `english-jijiao7-upper-kinship-rhythm-listen-basic.wav` | My mother's sister helps out today. She shows me how to mend my kite. |
+| `english-jijiao7-upper-kinship-rhythm-listen-transfer.wav` | Kai is my dad's brother's child. We are learning to draw together. |

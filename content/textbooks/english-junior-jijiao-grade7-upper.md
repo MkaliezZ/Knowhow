@@ -6,7 +6,9 @@
 
 使用 `GET /api/practice/english-junior-jijiao-grade7-upper` 获取原页、课标、题号和课堂取证建议。按「英语」「初中」「七年级」「冀教版初中英语（2024年审定）」「七年级上册」筛选，可将栏目完整名称传给 `unit` 选练。
 
-第 29–169 页共 141 页待逐页登记，包含第 3–8 单元、总复习、词表、专名、常用表达、不规则动词和语法附录。
+第 3–4 单元继续对照印刷第 29–56 页，新增 38 个选练入口、76 道原创题和 20 段合成听辨。练习涉及按交流任务筛选自我介绍卡内容，从英文线索核对身体部位与设备用途，区分自述感受和已确认情况，描述多人同时进行的活动，以及按表头和本人说明核对姓名字段。
+
+截至第 56 页，共有 71 个入口、37 个知识点、31 项现行课标要求、142 道原创题和 36 段听辨。第 57–169 页共 113 页待逐页登记，包含第 5–8 单元、总复习与附录。
 
 | 印刷页 | 选练栏目 |
 | --- | --- |
@@ -38,3 +40,31 @@
 | [26](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/33.jpg) | Unit 2 Learning English is fun! · 文化 · 对齐不同地区的常用表达 |
 | [27](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/34.jpg) | Unit 2 Learning English is fun! · 文化 · 保留拼写样式与读者线索 |
 | [28](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/35.jpg) | Unit 2 Learning English is fun! · 自评 · 从新例子确认学习成果 |
+| [29](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/36.jpg) | Unit 3 All about me · 导入 · 根据交流目的选个人资料 |
+| [30](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/37.jpg) | Unit 3 All about me · Lesson 1 · 从动作线索认出身体部位 / Unit 3 All about me · Lesson 1 · 听机器人能做的事与限制 |
+| [31](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/38.jpg) | Unit 3 All about me · Lesson 1 · 给机器对话补一句合适的问答 / Unit 3 All about me · Lesson 1 · 听动作指令并区分身体左右 |
+| [32](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/39.jpg) | Unit 3 All about me · Lesson 2 · 分辨人物报告的感受和症状 / Unit 3 All about me · Lesson 2 · 结合词形与语境推断疼痛词 |
+| [33](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/40.jpg) | Unit 3 All about me · Lesson 2 · 先追问再转述已确认的下一步 |
+| [34](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/41.jpg) | Unit 3 All about me · Lesson 3 · 用同一行的信息辨认人物 |
+| [35](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/42.jpg) | Unit 3 All about me · Lesson 3 · 用 be 描述特征并用 have 表示拥有 / Unit 3 All about me · Lesson 3 · 听描述确认要接的人 |
+| [36](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/43.jpg) | Unit 3 All about me · Lesson 4 · 用原文证据解释爱好带来的变化 |
+| [37](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/44.jpg) | Unit 3 All about me · Lesson 4 · 用具体例子写兴趣介绍 |
+| [38](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/45.jpg) | Unit 3 All about me · Lesson 5 · 把卡片字段改写成第一人称 |
+| [39](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/46.jpg) | Unit 3 All about me · Lesson 5 · 按用途选卡片内容与同伴评语 |
+| [40](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/47.jpg) | Unit 3 All about me · 文化 · 分别记录两位受访者的回答 |
+| [41](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/48.jpg) | Unit 3 All about me · 文化 · 按听到的细节匹配不同说话人 |
+| [42](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/49.jpg) | Unit 3 All about me · 自评 · 用新例子核对自我介绍是否清楚 / Unit 3 All about me · 自评 · 按节拍连续执行身体动作 |
+| [43](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/50.jpg) | Unit 4 My family · 导入 · 根据交流目标选择家庭活动线索 |
+| [44](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/51.jpg) | Unit 4 My family · Lesson 1 · 听出亲属身份和各自的活动 |
+| [45](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/52.jpg) | Unit 4 My family · Lesson 1 · 对齐工作与日常兴趣 / Unit 4 My family · Lesson 1 · 听辨 /ʌ/、/ɑː/ 与 /ə/ / Unit 4 My family · Lesson 1 · 听词尾并核对 /t/ 和 /d/ |
+| [46](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/53.jpg) | Unit 4 My family · Lesson 2 · 把野餐动作与各自的人对应 |
+| [47](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/54.jpg) | Unit 4 My family · Lesson 2 · 用图表和对话核对当前与下一次安排 / Unit 4 My family · Lesson 2 · 回应周末提议并合并约束 |
+| [48](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/55.jpg) | Unit 4 My family · Lesson 3 · 追踪生日故事里各人的行动和揭晓时点 |
+| [49](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/56.jpg) | Unit 4 My family · Lesson 3 · 选择 be 并核对 -ing 的拼写 / Unit 4 My family · Lesson 3 · 对照场景回答谁正在做什么 |
+| [50](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/57.jpg) | Unit 4 My family · Lesson 4 · 根据收卡人和场合选择祝愿 |
+| [51](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/58.jpg) | Unit 4 My family · Lesson 4 · 写出具体感谢及与场合相配的祝愿 |
+| [52](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/59.jpg) | Unit 4 My family · Lesson 5 · 用具体行动说明人物支持 |
+| [53](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/60.jpg) | Unit 4 My family · Lesson 5 · 据亲属图写海报标签 |
+| [54](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/61.jpg) | Unit 4 My family · 文化 · 按姓名字段核对中英姓名顺序 |
+| [55](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/62.jpg) | Unit 4 My family · 文化 · 用表头与本人说明校正姓名栏 |
+| [56](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/63.jpg) | Unit 4 My family · 自评 · 听家人关系并沿关系核对称谓 / Unit 4 My family · 自评 · 从现时动作和实际帮助修订家庭介绍 |
