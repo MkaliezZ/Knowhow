@@ -70,6 +70,8 @@ async fn main() -> Result<()> {
             let english_fltrp_senior_required1 = standards::english_fltrp_senior_required1(&graph)?;
             let english_fltrp_senior_required2 = standards::english_fltrp_senior_required2(&graph)?;
             let english_fltrp_senior_required3 = standards::english_fltrp_senior_required3(&graph)?;
+            let english_fltrp_senior_selective1 =
+                standards::english_fltrp_senior_selective1(&graph)?;
             graph.check_pep_primary_appendices()?;
             println!("目录、来源、题目答案和先修关系校验通过");
             println!("课标对照中的 {requirements} 项要求均有可用诊断题");
@@ -301,6 +303,9 @@ async fn main() -> Result<()> {
             );
             println!(
                 "外研版高中英语必修第三册：{english_fltrp_senior_required3} 个教材入口通过原页、现行课标与双型题证核验，含 103 行不规则动词"
+            );
+            println!(
+                "外研版高中英语选择性必修第一册：{english_fltrp_senior_selective1} 个教材入口通过原页、现行课标与双型题证核验"
             );
             let words = &vocabulary.pep_lower_grade_9_words;
             let verbs = &vocabulary.pep_lower_grade_9_verbs;

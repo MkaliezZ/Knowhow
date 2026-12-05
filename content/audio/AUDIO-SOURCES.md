@@ -2488,3 +2488,22 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 - `english-fltrp-senior-b3-road-trip-listen-transfer.wav` — We planned a twenty-kilometre walk. On the first day we covered twelve kilometres, then stopped at the old mill. I have not told you the distance for the second day.
 - `english-fltrp-senior-b3-weather-listen-basic.wav` — This morning the central station will have low cloud. The coastal area will be dry until afternoon. We expect heavy rain in the western hills during the evening, after six.
 - `english-fltrp-senior-b3-weather-listen-transfer.wav` — Rain has stopped at our riverside station. A new band of rain is forecast after midnight. It may reach the riverside. That is the forecast, and no midnight observation is available yet.
+
+## 外研版高中英语选择性必修第一册诊断录音
+
+下列 12 段录音由 Knowhow 独立编写，用 Piper 1.3.0 和公有领域 LJSpeech medium 美式音色合成，为单声道、22,050 Hz、16 位 PCM WAV。 [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 原创脚本 |
+| --- | --- |
+| `english-fltrp-senior-s1-comic-radio-basic.wav` | On this week's radio show, Lila tells the same joke twice. First she runs straight through the ending. For the second version, she keeps the story and characters but pauses before the final word. Several listeners say they followed the second version more easily. |
+| `english-fltrp-senior-s1-comic-radio-transfer.wav` | The host asks whether the joke always works. Lila says the workshop group laughed at the ending on Friday. The Saturday group understood the setup, but found the ending less funny. The host says she will report both reactions. |
+| `english-fltrp-senior-s1-supportive-listening-basic.wav` | Sam says, I forgot my lines at rehearsal and I need a short break. Can we talk after dinner instead? Jo says, Of course. I can listen then, and we can decide together whether to change the plan. |
+| `english-fltrp-senior-s1-supportive-listening-transfer.wav` | I have not agreed to give the report, Priya says. I want to check the equipment first. Alex replies, I can help on Friday if you would like. Let me know after you have read the club's instructions. |
+| `english-fltrp-senior-s1-sports-role-listen-basic.wav` | On the school podcast, Mia says Nia is her sporting role model. Some people mention medals, but Mia gives a different example. Nia let younger players use her practice notes, then answered their questions after training. |
+| `english-fltrp-senior-s1-sports-role-listen-transfer.wav` | One speaker backs a player with the fastest race time. The other backs a coach who pairs new players with experienced ones. They keep their different choices. Both say the volunteers who welcome new players deserve recognition. |
+| `english-fltrp-senior-s1-art-audio-guide-basic.wav` | The guide says, you can see three folds in the paper. The light makes me think of a harbour, but that is my impression. In her notebook, the artist writes that she chose folded paper because the ridges could catch the light. |
+| `english-fltrp-senior-s1-art-audio-guide-transfer.wav` | In the evening tour, the guide describes shadows moving across the wall. A visitor asks what the title means. The guide explains that the artist has not given a public explanation, and the guide will leave it open to discussion. |
+| `english-fltrp-senior-s1-nature-podcast-basic.wav` | Our guest photographed a small plant in a garden yesterday. A listener asks if that proves the plant is native. The guest explains that one garden sighting shows where it was seen, while its native range needs different evidence. |
+| `english-fltrp-senior-s1-nature-podcast-transfer.wav` | The presenter asks how widely the group searched. The guest answers that the team checked the same stream on two mornings and recorded the banks near the footbridge. Its report only describes those visits. |
+| `english-fltrp-senior-s1-tourism-negotiation-basic.wav` | The guide proposes a shorter walk for the morning group. The ranger says the shorter option is possible provided visitors stay on the marked path, as the reed bed must remain undisturbed. The guide keeps the morning booking and agrees to pass on the rule. |
+| `english-fltrp-senior-s1-tourism-negotiation-transfer.wav` | The group discussed opening two routes. In the end they agreed to try one smaller morning group on the marked route. The ranger will record what happens and all three members will review the observations after a week. |
