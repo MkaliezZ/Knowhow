@@ -2507,3 +2507,24 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-fltrp-senior-s1-nature-podcast-transfer.wav` | The presenter asks how widely the group searched. The guest answers that the team checked the same stream on two mornings and recorded the banks near the footbridge. Its report only describes those visits. |
 | `english-fltrp-senior-s1-tourism-negotiation-basic.wav` | The guide proposes a shorter walk for the morning group. The ranger says the shorter option is possible provided visitors stay on the marked path, as the reed bed must remain undisturbed. The guide keeps the morning booking and agrees to pass on the rule. |
 | `english-fltrp-senior-s1-tourism-negotiation-transfer.wav` | The group discussed opening two routes. In the end they agreed to try one smaller morning group on the marked route. The ranger will record what happens and all three members will review the observations after a week. |
+
+## 外研版高中英语选择性必修第二册诊断录音
+
+这 14 段英语录音由 Knowhow 独立编写，用 Piper 1.3.0 与 LJSpeech medium 音色合成。格式为单声道、22,050 Hz、16 位 PCM WAV。成长诗行的迁移题在“Then”之前加入一秒停顿，脚本中用全角斜线标出。 [音色模型说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 原创脚本 |
+| --- | --- |
+| `english-fltrp-senior-s2-growing-poem-basic.wav` | If the bell rings, wait near the gate. If the lights dim, read the sign. Then ask the guide what comes next. |
+| `english-fltrp-senior-s2-growing-poem-transfer.wav` | If the wind shakes the branches, keep looking. If the path turns back, check the map. ／ Then tell me why you chose to stay. |
+| `english-fltrp-senior-s2-concern-and-encouragement-basic.wav` | Asha says she can reach rehearsal on time and has printed the programme. She is still worried that she will forget the first line of her introduction. Lee offers to rehearse just the opening with her. |
+| `english-fltrp-senior-s2-concern-and-encouragement-transfer.wav` | Lee asks whether Thursday will work for practising the opening. Asha agrees. Lee adds that they could also record it, if the group wants to. Asha says they can ask about recording when the others arrive. |
+| `english-fltrp-senior-s2-habits-interview-basic.wav` | The interviewer asks Jo whether she hands homework in late. Jo explains that she usually meets the deadline. By late, she means starting the work after the time she wrote in her plan. |
+| `english-fltrp-senior-s2-habits-interview-transfer.wav` | Jo made a weekday list to see which days she started on time. She tells the interviewer that her list does not cover weekends. She recorded only her own starts, rather than the habits of anyone else. |
+| `english-fltrp-senior-s2-community-comparison-listen-basic.wav` | The interviewer asks what happened upstairs before the shop moved. A local resident remembers that the room above the bookshop hosted a reading group. The ticket office was on another street, and the bicycle shop was across the road. |
+| `english-fltrp-senior-s2-community-comparison-listen-transfer.wav` | A customer says the new reading room is her favourite place. The manager checks the dated room register, which lists space for twenty people. It does not record how many seats the old room had. |
+| `english-fltrp-senior-s2-shared-initiatives-listen-basic.wav` | Two club leaders describe recent changes to their visitor information. They kept separate meeting plans and budgets. Both groups put a bilingual map by their main entrance to help people find the rooms. |
+| `english-fltrp-senior-s2-shared-initiatives-listen-transfer.wav` | A reporter asks how many people tried the new signs. The organiser replies that the team observed only one session at each site. The current report cannot show what happened over a whole year. |
+| `english-fltrp-senior-s2-ecosystem-doubt-listen-basic.wav` | One student compares the two flower visit counts. Her partner asks whether the two observation periods were equal. The first group watched for ten minutes, and the second group watched for twenty, so she questions the direct comparison. |
+| `english-fltrp-senior-s2-ecosystem-doubt-listen-transfer.wav` | The students have not agreed about the cause of the difference. They agree to count the two sites for equal periods next time. They will also note the weather to make clear how the observations were made. |
+| `english-fltrp-senior-s2-emergency-discussion-listen-basic.wav` | Two classmates read different messages about a venue closure. Both agree that they should tell the rest of the group where to find the current official notice. They ask the organiser to keep the original contact channel open. |
+| `english-fltrp-senior-s2-emergency-discussion-listen-transfer.wav` | The staff message has not confirmed that the courtyard reopened. The group agrees to wait in the supervised area named in the earlier plan. One person will ask staff to check the update and report it to everyone. |

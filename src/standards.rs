@@ -1204,6 +1204,9 @@ pub const ENGLISH_SENIOR_FLTRP_REQUIRED3: &str =
 pub const ENGLISH_SENIOR_FLTRP_SELECTIVE1: &str =
     include_str!("../content/textbooks/english-senior-fltrp-selective1.json");
 
+pub const ENGLISH_SENIOR_FLTRP_SELECTIVE2: &str =
+    include_str!("../content/textbooks/english-senior-fltrp-selective2.json");
+
 const YILIN_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=01b3ebf7-5e9a-471e-a5fe-beb76deb5207&catalogType=tchMaterial&subCatalog=tchMaterial";
 
 const PEP_GRADE9_UPPER_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&contentType=assets_document&subCatalog=dzjc";
@@ -1219,6 +1222,8 @@ const FLTRP_SENIOR_REQUIRED2_READER: &str = "https://basic.smartedu.cn/tchMateri
 const FLTRP_SENIOR_REQUIRED3_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=889eca45-d327-4e23-9b7d-81ab9ec5eb5d&catalogType=tchMaterial&subCatalog=dzjc";
 
 const FLTRP_SENIOR_SELECTIVE1_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c3d289ec-97ba-40f4-b068-1bd6a2405b11&catalogType=tchMaterial&subCatalog=dzjc";
+
+const FLTRP_SENIOR_SELECTIVE2_READER: &str = "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e1d9499b-2d8e-49c0-986a-8434ec95c8b7&catalogType=tchMaterial&subCatalog=dzjc";
 
 struct EnglishTextbookVolume {
     label: &'static str,
@@ -1674,6 +1679,31 @@ const FLTRP_SENIOR_SELECTIVE1: EnglishTextbookVolume = EnglishTextbookVolume {
     ],
 };
 
+const FLTRP_SENIOR_SELECTIVE2: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "外研版高中英语选择性必修第二册",
+    edition: "外研版高中英语（2019年审查通过）",
+    title: "选择性必修第二册",
+    band: "高中",
+    grade: 11,
+    source: "en-senior-2025",
+    asset: "e1d9499b-2d8e-49c0-986a-8434ec95c8b7.t/zh-CN/1787023193782",
+    image_offset: 7,
+    reader: FLTRP_SENIOR_SELECTIVE2_READER,
+    indexed_units_only: false,
+    wordlist_name_pages: &[],
+    wordlist_pages: &[],
+    units: &[
+        ("Unit 1 Growing up", (1, 16, 12)),
+        ("Unit 2 Improving yourself", (17, 32, 11)),
+        ("Unit 3 Times change!", (33, 48, 11)),
+        ("Unit 4 Breaking boundaries", (49, 64, 11)),
+        ("Unit 5 A delicate world", (65, 80, 11)),
+        ("Unit 6 Survival", (81, 96, 11)),
+        ("Project", (97, 102, 6)),
+        ("Learning aid", (105, 125, 12)),
+    ],
+};
+
 // Each entry gives the exercise, its offset from the first page and its length in pages.
 const YILIN_WORKBOOK_SECTIONS: [(&str, u16, u16); 7] = [
     ("A1", 0, 1),
@@ -1875,6 +1905,14 @@ pub fn english_fltrp_senior_selective1(graph: &Catalog) -> Result<usize> {
         graph,
         &serde_json::from_str(ENGLISH_SENIOR_FLTRP_SELECTIVE1)?,
         &FLTRP_SENIOR_SELECTIVE1,
+    )
+}
+
+pub fn english_fltrp_senior_selective2(graph: &Catalog) -> Result<usize> {
+    check_english_textbook(
+        graph,
+        &serde_json::from_str(ENGLISH_SENIOR_FLTRP_SELECTIVE2)?,
+        &FLTRP_SENIOR_SELECTIVE2,
     )
 }
 
