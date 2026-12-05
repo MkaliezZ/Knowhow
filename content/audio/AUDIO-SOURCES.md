@@ -3344,3 +3344,66 @@ Knowhow 独立编写台词，用 Piper 1.8 和本页所列 LJSpeech medium 声�
 | `english-jijiao3-upper-family-story-sound-i-transfer.wav` | Win. Sit. Set. Sat. |
 | `english-jijiao3-upper-family-review-match-listen-basic.wav` | This is my brother, Teo. This is my mother, Rosa. |
 | `english-jijiao3-upper-family-review-match-listen-transfer.wav` | My father is Max. My father and I read together. |
+
+## 冀教版小学英语三年级下册原创听辨
+
+下列 56 段配合独立编写的情境与题目，使用 Piper 的 `en_US-ljspeech-medium` 模型合成，采用单声道、22,050 Hz、16 位 PCM WAV。录音文本和成品按 CC BY-SA 4.0 发布。语音题使用有代表性的美式英语熟词作为参照。
+
+| 文件 | 原创台词 |
+| --- | --- |
+| `english-jijiao3-lower-food-likes-listen-basic.wav` | I like rice. I don't like carrots. |
+| `english-jijiao3-lower-food-likes-listen-transfer.wav` | I don't like apples. I like bread. |
+| `english-jijiao3-lower-food-rhyme-basic.wav` | Here is my bowl of rice. Warm and nice. |
+| `english-jijiao3-lower-food-rhyme-transfer.wav` | I bring a pear. It is for us to share. |
+| `english-jijiao3-lower-price-listen-basic.wav` | How much is the juice box? It is nine yuan. |
+| `english-jijiao3-lower-price-listen-transfer.wav` | How much are these two pears? They are ten yuan together. |
+| `english-jijiao3-lower-short-o-basic.wav` | Box. Fox. Boat. Book. |
+| `english-jijiao3-lower-short-o-transfer.wav` | Pot. Hot. Hop. Hope. |
+| `english-jijiao3-lower-food-review-listen-response-basic.wav` | How much is the rice? |
+| `english-jijiao3-lower-food-review-listen-response-transfer.wav` | How much are these two bananas together? |
+| `english-jijiao3-lower-breakfast-request-listen-basic.wav` | What would you like for breakfast? I'd like bread and milk. |
+| `english-jijiao3-lower-breakfast-request-listen-transfer.wav` | I'd like a banana and water for breakfast, please. |
+| `english-jijiao3-lower-lunch-polite-listen-basic.wav` | Would you like some soup? No, thanks. |
+| `english-jijiao3-lower-lunch-polite-listen-transfer.wav` | Would you like some rice? No, thank you. I'd like noodles, please. |
+| `english-jijiao3-lower-short-u-basic.wav` | Duck. Luck. Lake. Look. |
+| `english-jijiao3-lower-short-u-transfer.wav` | Cup. Up. Map. Top. |
+| `english-jijiao3-lower-meal-review-listen-basic.wav` | For breakfast I have an egg and toast. For lunch I have rice and peas. |
+| `english-jijiao3-lower-meal-review-listen-transfer.wav` | I have fruit and rice for lunch. I have soup and bread for dinner. |
+| `english-jijiao3-lower-morning-routine-listen-basic.wav` | First I make my bed. Then I walk to school. |
+| `english-jijiao3-lower-morning-routine-listen-transfer.wav` | I wash my face before I have breakfast. |
+| `english-jijiao3-lower-morning-song-basic.wav` | In the morning, I get up. In the morning, I wash up. |
+| `english-jijiao3-lower-morning-song-transfer.wav` | In the morning I put on shoes. In the evening I read a book. |
+| `english-jijiao3-lower-evening-routine-listen-basic.wav` | I pack my schoolbag. Then I say good night. |
+| `english-jijiao3-lower-evening-routine-listen-transfer.wav` | I do my homework. I brush my teeth before bed. |
+| `english-jijiao3-lower-long-a-basic.wav` | Cake. Lake. Cap. Cat. |
+| `english-jijiao3-lower-long-a-transfer.wav` | Mate. Take. Mat. Tap. |
+| `english-jijiao3-lower-routine-review-listen-basic.wav` | In the morning I make my bed. In the evening I read a book. |
+| `english-jijiao3-lower-routine-review-listen-transfer.wav` | I walk to school in the morning. I do homework in the evening. |
+| `english-jijiao3-lower-farm-naming-listen-basic.wav` | There are fish in the river. There is a pig by the barn. |
+| `english-jijiao3-lower-farm-naming-listen-transfer.wav` | There is a rabbit under a tree. A cow is by the fence. |
+| `english-jijiao3-lower-farm-count-listen-basic.wav` | How many ducks are in the pond? There are fourteen ducks. |
+| `english-jijiao3-lower-farm-count-listen-transfer.wav` | There are thirteen ducks and seventeen chickens. |
+| `english-jijiao3-lower-open-e-basic.wav` | Me. We. Wet. Went. |
+| `english-jijiao3-lower-open-e-transfer.wav` | Be. He. Bed. Bet. |
+| `english-jijiao3-lower-farm-review-listen-basic.wav` | The cow is under the tree. |
+| `english-jijiao3-lower-farm-review-listen-transfer.wav` | Ducks are in the pond. Rabbits are by the gate. |
+| `english-jijiao3-lower-zoo-features-listen-basic.wav` | This panda is black and white. The elephant is grey. |
+| `english-jijiao3-lower-zoo-features-listen-transfer.wav` | Here is a giraffe. Its neck is long. |
+| `english-jijiao3-lower-zoo-song-names-basic.wav` | A dog at home. A tiger at the zoo. I sing a song for me and you. |
+| `english-jijiao3-lower-zoo-song-names-transfer.wav` | We will see a bear and a giraffe at the zoo today. Our rabbit will stay home. |
+| `english-jijiao3-lower-zoo-food-listen-basic.wav` | The elephant in this zoo eats plants. |
+| `english-jijiao3-lower-zoo-food-listen-transfer.wav` | The bear has fish and berries today. |
+| `english-jijiao3-lower-long-i-basic.wav` | Time. Line. Tin. Sit. |
+| `english-jijiao3-lower-long-i-transfer.wav` | Fine. Fin. Line. Time. |
+| `english-jijiao3-lower-zoo-review-listen-basic.wav` | Here is a duck. It can swim. |
+| `english-jijiao3-lower-zoo-review-listen-transfer.wav` | This is a rabbit. Its ears are long. |
+| `english-jijiao3-lower-weekday-listen-basic.wav` | What day is it today? Today is Wednesday. |
+| `english-jijiao3-lower-weekday-listen-transfer.wav` | The class trip is on Tuesday. Sorry, it is on Friday. |
+| `english-jijiao3-lower-week-song-order-basic.wav` | Monday. Tuesday. Wednesday. |
+| `english-jijiao3-lower-week-song-order-transfer.wav` | Friday. Blank. Sunday. |
+| `english-jijiao3-lower-school-clock-listen-basic.wav` | What time is it? It's seven thirty. |
+| `english-jijiao3-lower-school-clock-listen-transfer.wav` | It's eight o'clock. It's time to go to school. |
+| `english-jijiao3-lower-long-o-basic.wav` | Home. Hope. Hop. Hot. |
+| `english-jijiao3-lower-long-o-transfer.wav` | Go. Rope. Rot. Rod. |
+| `english-jijiao3-lower-week-review-listen-survey-basic.wav` | I'm Kai. I play football on Sunday. Mia plays on Monday. |
+| `english-jijiao3-lower-week-review-listen-survey-transfer.wav` | Jay will go to the park on Saturday. Mia will go to the library on Saturday. |
