@@ -303,7 +303,17 @@ async fn main() -> Result<()> {
                 verbs.with_pair, verbs.expected,
             );
             println!(
-                "冀教版七下八个正文单元和总复习 {english_jijiao_grade7_lower} 个入口通过原页、现行课标与双型题证核验"
+                "冀教版七下全册 {english_jijiao_grade7_lower} 个入口通过原页、课标与双型题证核验"
+            );
+            let words = &vocabulary.jijiao_lower_grade_7_words;
+            println!(
+                "冀教版七下词汇及专名 {}/{} 项有双型题证，A–Z 共 {} 个原页入口",
+                words.words.with_pair, words.words.expected, words.alphabetical_references,
+            );
+            let verbs = &vocabulary.jijiao_lower_grade_7_verbs;
+            println!(
+                "冀教版七下第 161–162 页不规则动词 {}/{} 项通过词形与双型题证核验",
+                verbs.with_pair, verbs.expected,
             );
             println!(
                 "冀教版八上：全册 {english_jijiao_grade8_upper} 个入口通过原页、课标与双型题证核验"

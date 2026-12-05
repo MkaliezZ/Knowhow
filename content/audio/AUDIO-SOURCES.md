@@ -3114,3 +3114,112 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao7-lower-wrap7-listen-habits-transfer.wav` | One student offered to walk with the other on two afternoons. They agreed to make short notes after the walks and compare the notes on Friday. |
 | `english-jijiao7-lower-wrap8-listen-threat-basic.wav` | A student saw loose fishing line beside the park pond. The group decided to tell the staff and stay on the public path. |
 | `english-jijiao7-lower-wrap8-listen-threat-transfer.wav` | The pupils heard there were bright path lights near a crossing used by animals. They plan to ask staff to look at the direction of the lights. |
+
+### 冀教版七下语音附录
+
+Knowhow 用独立选取的例词和台词编写听辨题，用 Piper 1.8 和 LJSpeech medium 合成。语调录音的升降段通过 Praat 调整并复测。复用的语调和规则词尾录音见各自原有条目。
+
+| 文件 | 范读 |
+| --- | --- |
+| `english-jijiao7-lower-appendix-spelling-b-basic.wav` | Listen. Cab. Thumb. |
+| `english-jijiao7-lower-appendix-spelling-b-transfer.wav` | Listen. Climb. Crib. |
+| `english-jijiao7-lower-appendix-spelling-c-basic.wav` | Listen. Cedar. Special. Picnic. |
+| `english-jijiao7-lower-appendix-spelling-c-transfer.wav` | Listen. Ocean. Camp. Cent. |
+| `english-jijiao7-lower-appendix-spelling-d-basic.wav` | Listen. Seed. |
+| `english-jijiao7-lower-appendix-spelling-d-transfer.wav` | Listen. Made. |
+| `english-jijiao7-lower-appendix-spelling-f-basic.wav` | Listen. Fine. A bag of sand. |
+| `english-jijiao7-lower-appendix-spelling-f-transfer.wav` | Listen. A pair of gloves. Life. |
+| `english-jijiao7-lower-appendix-spelling-g-basic.wav` | Listen. Gate. Gentle. |
+| `english-jijiao7-lower-appendix-spelling-g-transfer.wav` | Listen. Badge. Garden. |
+| `english-jijiao7-lower-appendix-spelling-h-basic.wav` | Listen. Harvest. An hour. |
+| `english-jijiao7-lower-appendix-spelling-h-transfer.wav` | Listen. An honest pupil. Hallway. |
+| `english-jijiao7-lower-appendix-spelling-j-basic.wav` | Listen. Jacket. |
+| `english-jijiao7-lower-appendix-spelling-j-transfer.wav` | Listen. Adjust. |
+| `english-jijiao7-lower-appendix-spelling-k-basic.wav` | Listen. Ski. |
+| `english-jijiao7-lower-appendix-spelling-k-transfer.wav` | Listen. Bake. |
+| `english-jijiao7-lower-appendix-spelling-l-basic.wav` | Listen. Lantern. Talk. |
+| `english-jijiao7-lower-appendix-spelling-l-transfer.wav` | Listen. Walk. Bell. |
+| `english-jijiao7-lower-appendix-spelling-m-basic.wav` | Listen. Maple. |
+| `english-jijiao7-lower-appendix-spelling-m-transfer.wav` | Listen. Room. |
+| `english-jijiao7-lower-appendix-spelling-n-basic.wav` | Listen. Noon. Ink. |
+| `english-jijiao7-lower-appendix-spelling-n-transfer.wav` | Listen. Bank. Rain. |
+| `english-jijiao7-lower-appendix-spelling-p-basic.wav` | Listen. Pond. |
+| `english-jijiao7-lower-appendix-spelling-p-transfer.wav` | Listen. Cap. |
+| `english-jijiao7-lower-appendix-spelling-r-basic.wav` | Listen. Ribbon. |
+| `english-jijiao7-lower-appendix-spelling-r-transfer.wav` | Listen. Arrive. |
+| `english-jijiao7-lower-appendix-spelling-s-basic.wav` | Listen. Sand. Music. Sugar. Usual. |
+| `english-jijiao7-lower-appendix-spelling-s-transfer.wav` | Listen. Treasure. Sure. Easy. Sale. |
+| `english-jijiao7-lower-appendix-spelling-t-basic.wav` | Listen. Tent. |
+| `english-jijiao7-lower-appendix-spelling-t-transfer.wav` | Listen. Stamp. |
+| `english-jijiao7-lower-appendix-spelling-v-basic.wav` | Listen. Village. |
+| `english-jijiao7-lower-appendix-spelling-v-transfer.wav` | Listen. Save. |
+| `english-jijiao7-lower-appendix-spelling-w-basic.wav` | Listen. Wet. |
+| `english-jijiao7-lower-appendix-spelling-w-transfer.wav` | Listen. Always. |
+| `english-jijiao7-lower-appendix-spelling-x-basic.wav` | Listen. Box. Exact. |
+| `english-jijiao7-lower-appendix-spelling-x-transfer.wav` | Listen. Example. Taxi. |
+| `english-jijiao7-lower-appendix-spelling-y-basic.wav` | Listen. Yard. |
+| `english-jijiao7-lower-appendix-spelling-y-transfer.wav` | Listen. Beyond. |
+| `english-jijiao7-lower-appendix-spelling-z-basic.wav` | Listen. Zebra. |
+| `english-jijiao7-lower-appendix-spelling-z-transfer.wav` | Listen. Freeze. |
+| `english-jijiao7-lower-appendix-spelling-ch-basic.wav` | Listen. Cherry. Ache. Chef. |
+| `english-jijiao7-lower-appendix-spelling-ch-transfer.wav` | Listen. Echo. Brochure. Bench. |
+| `english-jijiao7-lower-appendix-spelling-ck-basic.wav` | Listen. Sock. |
+| `english-jijiao7-lower-appendix-spelling-ck-transfer.wav` | Listen. Jacket. |
+| `english-jijiao7-lower-appendix-spelling-dr-basic.wav` | Listen. Drop. |
+| `english-jijiao7-lower-appendix-spelling-dr-transfer.wav` | Listen. Dream. |
+| `english-jijiao7-lower-appendix-spelling-ds-basic.wav` | Listen. Cards. |
+| `english-jijiao7-lower-appendix-spelling-ds-transfer.wav` | Listen. Seeds. |
+| `english-jijiao7-lower-appendix-spelling-gh-basic.wav` | Listen. Cough. Night. |
+| `english-jijiao7-lower-appendix-spelling-gh-transfer.wav` | Listen. Light. Enough. |
+| `english-jijiao7-lower-appendix-spelling-gn-basic.wav` | Listen. Design. |
+| `english-jijiao7-lower-appendix-spelling-gn-transfer.wav` | Listen. Reign. |
+| `english-jijiao7-lower-appendix-spelling-gu-basic.wav` | Listen. Guest. |
+| `english-jijiao7-lower-appendix-spelling-gu-transfer.wav` | Listen. Guide. |
+| `english-jijiao7-lower-appendix-spelling-kn-basic.wav` | Listen. Knee. |
+| `english-jijiao7-lower-appendix-spelling-kn-transfer.wav` | Listen. Knock. |
+| `english-jijiao7-lower-appendix-spelling-mn-basic.wav` | Listen. Column. |
+| `english-jijiao7-lower-appendix-spelling-mn-transfer.wav` | Listen. Hymn. |
+| `english-jijiao7-lower-appendix-spelling-ng-basic.wav` | Listen. Wing. |
+| `english-jijiao7-lower-appendix-spelling-ng-transfer.wav` | Listen. Sung. |
+| `english-jijiao7-lower-appendix-spelling-nk-basic.wav` | Listen. Pink. |
+| `english-jijiao7-lower-appendix-spelling-nk-transfer.wav` | Listen. Sink. |
+| `english-jijiao7-lower-appendix-spelling-ph-basic.wav` | Listen. Phone. |
+| `english-jijiao7-lower-appendix-spelling-ph-transfer.wav` | Listen. Dolphin. |
+| `english-jijiao7-lower-appendix-spelling-qu-basic.wav` | Listen. Quiz. |
+| `english-jijiao7-lower-appendix-spelling-qu-transfer.wav` | Listen. Queen. |
+| `english-jijiao7-lower-appendix-spelling-sh-basic.wav` | Listen. Shell. |
+| `english-jijiao7-lower-appendix-spelling-sh-transfer.wav` | Listen. Brush. |
+| `english-jijiao7-lower-appendix-spelling-sion-basic.wav` | Listen. Vision. |
+| `english-jijiao7-lower-appendix-spelling-sion-transfer.wav` | Listen. Occasion. |
+| `english-jijiao7-lower-appendix-spelling-ssion-basic.wav` | Listen. Mission. |
+| `english-jijiao7-lower-appendix-spelling-ssion-transfer.wav` | Listen. Discussion. |
+| `english-jijiao7-lower-appendix-spelling-tch-basic.wav` | Listen. Fetch. |
+| `english-jijiao7-lower-appendix-spelling-tch-transfer.wav` | Listen. Match. |
+| `english-jijiao7-lower-appendix-spelling-th-basic.wav` | Listen. Thin. Then. |
+| `english-jijiao7-lower-appendix-spelling-th-transfer.wav` | Listen. Those. Thick. |
+| `english-jijiao7-lower-appendix-spelling-tle-basic.wav` | Listen. Gentle. |
+| `english-jijiao7-lower-appendix-spelling-tle-transfer.wav` | Listen. Turtle. |
+| `english-jijiao7-lower-appendix-spelling-tr-basic.wav` | Listen. Trail. |
+| `english-jijiao7-lower-appendix-spelling-tr-transfer.wav` | Listen. Trust. |
+| `english-jijiao7-lower-appendix-spelling-tion-basic.wav` | Listen. Station. |
+| `english-jijiao7-lower-appendix-spelling-tion-transfer.wav` | Listen. Direction. |
+| `english-jijiao7-lower-appendix-spelling-ts-basic.wav` | Listen. Boots. |
+| `english-jijiao7-lower-appendix-spelling-ts-transfer.wav` | Listen. Seats. |
+| `english-jijiao7-lower-appendix-spelling-ture-basic.wav` | Listen. Culture. |
+| `english-jijiao7-lower-appendix-spelling-ture-transfer.wav` | Listen. Lecture. |
+| `english-jijiao7-lower-appendix-spelling-wh-basic.wav` | Listen. Where. Whole. |
+| `english-jijiao7-lower-appendix-spelling-wh-transfer.wav` | Listen. Whose. When. |
+| `english-jijiao7-lower-appendix-spelling-wr-basic.wav` | Listen. Wrist. |
+| `english-jijiao7-lower-appendix-spelling-wr-transfer.wav` | Listen. Wreck. |
+| `english-jijiao7-lower-appendix-syllable-one-basic.wav` | Listen to these words. Shelf. River. Window. |
+| `english-jijiao7-lower-appendix-syllable-one-transfer.wav` | Listen to these words. Happy. Gate. Garden. |
+| `english-jijiao7-lower-appendix-stress-primary-basic.wav` | Listen to lemon. Now listen to begin. |
+| `english-jijiao7-lower-appendix-stress-primary-transfer.wav` | Listen to hotel. Now listen to window. |
+| `english-jijiao7-lower-appendix-stress-secondary-basic.wav` | Listen to education. Education. |
+| `english-jijiao7-lower-appendix-stress-secondary-transfer.wav` | Listen to celebration. Celebration. |
+| `english-jijiao7-lower-appendix-intonation-ellipsis-basic.wav` | More water?（片段的基频中位值 187→293 Hz） |
+| `english-jijiao7-lower-appendix-intonation-ellipsis-transfer.wav` | Your map?（片段的基频中位值 136→201 Hz） |
+| `english-jijiao7-lower-appendix-intonation-statement-basic.wav` | The gate is open.（片段的基频中位值 169→103 Hz） |
+| `english-jijiao7-lower-appendix-intonation-statement-transfer.wav` | The show starts now.（片段的基频中位值 206→134 Hz） |
+| `english-jijiao7-lower-appendix-intonation-list-basic.wav` | We need pens, labels, and string.（片段的基频中位值 280→364 Hz、202→291 Hz、165→128 Hz） |
+| `english-jijiao7-lower-appendix-intonation-list-transfer.wav` | The trip includes a park, a bridge, and a museum.（片段的基频中位值 168→265 Hz、160→218 Hz、165→119 Hz） |

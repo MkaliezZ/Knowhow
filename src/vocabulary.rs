@@ -37,6 +37,8 @@ pub(crate) const LUJIAO_GRADE_9_ASSET: &str =
 pub(crate) const JIJIAO_JUNIOR_EDITION: &str = "冀教版初中英语（2024年审定）";
 pub(crate) const JIJIAO_GRADE_7_UPPER_ASSET: &str =
     "9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986";
+pub(crate) const JIJIAO_GRADE_7_LOWER_ASSET: &str =
+    "f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150";
 pub(crate) const JIJIAO_GRADE_8_UPPER_ASSET: &str =
     "448cb9d0-38c8-c2a5-e7f9-13015370b307.t/zh-CN/1787711149239";
 pub(crate) const SHANGHAI_GRADE_9_LOWER_2013_ASSET: &str =
@@ -395,6 +397,8 @@ pub struct Audit {
     pub jijiao_upper_grade_7_words: IndexedLexicon,
     pub jijiao_upper_grade_7_primary_words: AppendixLevel,
     pub jijiao_upper_grade_7_verbs: AppendixLevel,
+    pub jijiao_lower_grade_7_words: IndexedLexicon,
+    pub jijiao_lower_grade_7_verbs: AppendixLevel,
     pub jijiao_upper_grade_8_words: IndexedLexicon,
     pub jijiao_lower_grade_8_words: IndexedLexicon,
     pub jijiao_upper_grade_8_verbs: AppendixLevel,
@@ -569,6 +573,17 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &JIJIAO_UPPER_GRADE_7_VERBS,
             include_str!("../content/textbooks/english-junior-jijiao-grade7-upper-verbs.json"),
+        )?,
+        jijiao_lower_grade_7_words: audit_indexed_lexicon(
+            graph,
+            &terms,
+            &JIJIAO_GRADE_7_LOWER_WORDS,
+        )?,
+        jijiao_lower_grade_7_verbs: audit_verb_inventory(
+            graph,
+            &terms,
+            &JIJIAO_LOWER_GRADE_7_VERBS,
+            include_str!("../content/textbooks/english-junior-jijiao-grade7-lower-verbs.json"),
         )?,
         jijiao_upper_grade_8_words: audit_indexed_lexicon(
             graph,
@@ -1846,6 +1861,27 @@ const JIJIAO_GRADE_7_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     ),
 };
 
+const JIJIAO_GRADE_7_LOWER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "冀教版七下",
+    edition: JIJIAO_JUNIOR_EDITION,
+    grade: 7,
+    volume: "七年级下册",
+    asset: JIJIAO_GRADE_7_LOWER_ASSET,
+    page_offset: 7,
+    word_pages: 139..=145,
+    proper_pages: Some(154..=155),
+    alphabetical_pages: 146..=153,
+    alphabetical_only: &[],
+    primary_only: &[],
+    word_count: 329,
+    printed_entries: &[
+        40, 41, 43, 40, 44, 44, 19, 37, 45, 39, 33, 37, 39, 39, 2, 38, 20,
+    ],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-jijiao-grade7-lower-vocabulary.json"
+    ),
+};
+
 const JIJIAO_GRADE_8_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     label: "冀教版八上",
     edition: JIJIAO_JUNIOR_EDITION,
@@ -2561,6 +2597,19 @@ const JIJIAO_UPPER_GRADE_7_VERBS: VerbAppendixBook = VerbAppendixBook {
         offset: 7,
     },
     printed_entries: &[(151, 34), (152, 36), (153, 36)],
+};
+
+const JIJIAO_LOWER_GRADE_7_VERBS: VerbAppendixBook = VerbAppendixBook {
+    label: "冀教版七下",
+    edition: JIJIAO_JUNIOR_EDITION,
+    grade: 7,
+    band: "初中",
+    volume: "七年级下册",
+    pages: VerbPageSource::EducationPlatform {
+        asset: JIJIAO_GRADE_7_LOWER_ASSET,
+        offset: 7,
+    },
+    printed_entries: &[(161, 64), (162, 42)],
 };
 
 const JIJIAO_LOWER_GRADE_8_VERBS: VerbAppendixBook = VerbAppendixBook {

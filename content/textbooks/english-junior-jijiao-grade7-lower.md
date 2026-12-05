@@ -2,9 +2,9 @@
 
 河北教育出版社出版，田贵森主编。版权页为 2024 年 12 月第 1 版和第 1 次印刷，ISBN 978-7-5545-8737-9。国家平台图号为印刷页码加 7。第 2、40、81、100、112 页使用同一版教材的另一条国家平台书影记录。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f8344d21-4e85-4a71-5f02-b4ecae943972&catalogType=tchMaterial&subCatalog=tchMaterial) · [同版书影](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f0c5df3c-b649-4309-8ce5-455914d9f15c&catalogType=tchMaterial&subCatalog=tchMaterial) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/5.jpg) · [目录续页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/6.jpg)
 
-冀教版英语七年级下册（2024 年审定）已逐页核对第 1–136 页，覆盖八个正文单元和总复习。299 个选练入口关联 83 个知识点、46 项现行课标、598 道原创诊断题及 94 段听辨。第 7–8 单元和总复习新增 107 个入口、214 道原创题、7 个知识点、38 段听辨、2 幅统计图和 9 条跨学科关系。第 137–169 页的六类附录待逐页对照。
+冀教版英语七年级下册（2024 年审定）已逐页核对全册第 1–169 页。1,220 个选练入口关联 152 个知识点、55 项现行课标、1,892 道唯一诊断题及 201 段听辨。第 137–169 页附录新增 921 个入口，含 53 个语音分项、271 个词汇、58 个专名、122 项结构与表达、106 个不规则动词和 40 个语法分项。271 个词汇可从分单元词表或 A–Z 索引进入同一题组。附录共关联 1,298 道去重题，其中 642 道独立编写，另有 102 段新增听辨。
 
-题目、反馈和录音台词由 Knowhow 独立编写，依据 2025 年修订义教英语课标。第二单元的采访、竞选演说和致谢信另列课堂观察或作品要求。丝路人物的日期和活动练习要求注明由哪份材料提供。第三单元用问卷核对命中类别和并列结果，并结合实际时段选择社团。第四单元按同伴的具体行动解释友情，用本人同意分享的内容制作破冰卡。第五单元通过社区示意图核对地标和今昔变化，用故事里的双方行动解释邻里协商。第六单元按资料来源说明工艺图案和用途，在鲁班传说题组中区分叙事与可核史料。第七单元用匿名问卷核对人数、时段和缺答，用同一情境练祈使句。第八单元看植物证据、自然场所公告和保护数据，分开记录重叠类别与统计对象，并用地球时间模型表示事件先后。总复习按原书八个单元安排听说、词汇、语法和综合主题任务。开放表达另有课堂作品或现场观察要求。 [课标题证](../standards/english.json) · [听辨台词](../audio/AUDIO-SOURCES.md#冀教版初中英语七年级下册2024-年审定)
+题目、反馈和录音台词由 Knowhow 独立编写，依据 2025 年修订义教英语课标。第二单元的采访、竞选演说和致谢信另列课堂观察或作品要求。丝路人物的日期和活动练习要求注明由哪份材料提供。第三单元用问卷核对命中类别和并列结果，并结合实际时段选择社团。第四单元按同伴的具体行动解释友情，用本人同意分享的内容制作破冰卡。第五单元通过社区示意图核对地标和今昔变化，用故事里的双方行动解释邻里协商。第六单元按资料来源说明工艺图案和用途，在鲁班传说题组中区分叙事与可核史料。第七单元用匿名问卷核对人数、时段和缺答，用同一情境练祈使句。第八单元看植物证据、自然场所公告和保护数据，分开记录重叠类别与统计对象，并用地球时间模型表示事件先后。总复习按原书八个单元安排听说、词汇、语法和综合主题任务。开放表达另有课堂作品或现场观察要求。附录按原页保留小写、拼写及词形区分。分单元表和 A–Z 表每词共用题组，专名和习惯用语在新的现场或文档任务里考查。第 137–138 页使用实际范读；七下所列不规则动词按原形、过去式和过去分词逐词核查。独立朗读和口头表达另有课堂证据要求。 [课标题证](../standards/english.json) · [听辨台词](../audio/AUDIO-SOURCES.md#冀教版初中英语七年级下册2024-年审定)
 
 使用 `GET /api/practice/english-junior-jijiao-grade7-lower` 获取题号、原书页码和课堂取证办法。学习页选择「英语」「初中」「七年级」「冀教版初中英语（2024年审定）」「七年级下册」。可按单元筛选，选练具体小节时将返回结果中的 `section` 用作 `unit` 筛选值。
 
@@ -146,5 +146,38 @@
 | [134](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/141.jpg) | Unit 8 · 听说 · 从两段对话辨识保护问题和回应 / Unit 8 · 词汇 · 按语境选择保护、危险与栖息地词语 |
 | [135](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/142.jpg) | Unit 8 · 语法 · 由过去时答句写对应的一般疑问句 / Unit 8 · 综合 · 分开保护故事中的问题、行动和已知结果 |
 | [136](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/143.jpg) | Unit 8 · 综合 · 用来源和风险写濒危动物介绍 |
+| [137](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/144.jpg) | 辅音及辅音组合拼读，包括不发音和多种对应读法 · 45 项 |
+| [138](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/145.jpg) | 单词音节、重音和问句、陈述、列举的语调 · 8 项 |
+| [139](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/146.jpg) | 分单元词表 · 40 项 |
+| [140](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/147.jpg) | 分单元词表 · 41 项 |
+| [141](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/148.jpg) | 分单元词表 · 43 项 |
+| [142](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/149.jpg) | 分单元词表 · 40 项 |
+| [143](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/150.jpg) | 分单元词表 · 44 项 |
+| [144](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/151.jpg) | 分单元词表 · 44 项 |
+| [145](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/152.jpg) | 分单元词表 · 19 项 |
+| [146](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/153.jpg) | A–Z 词汇索引 · 37 项 |
+| [147](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/154.jpg) | A–Z 词汇索引 · 45 项 |
+| [148](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/155.jpg) | A–Z 词汇索引 · 39 项 |
+| [149](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/156.jpg) | A–Z 词汇索引 · 33 项 |
+| [150](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/157.jpg) | A–Z 词汇索引 · 37 项 |
+| [151](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/158.jpg) | A–Z 词汇索引 · 39 项 |
+| [152](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/159.jpg) | A–Z 词汇索引 · 39 项 |
+| [153](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/160.jpg) | A–Z 词汇索引 · 2 项 |
+| [154](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/161.jpg) | 专名 · 38 项 |
+| [155](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/162.jpg) | 专名 · 20 项 |
+| [156](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/163.jpg) | 结构与表达 · 28 项 |
+| [157](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/164.jpg) | 结构与表达 · 29 项 |
+| [158](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/165.jpg) | 结构与表达 · 29 项 |
+| [159](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/166.jpg) | 结构与表达 · 29 项 |
+| [160](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/167.jpg) | 结构与表达 · 7 项 |
+| [161](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/168.jpg) | 不规则动词三栏词形 · 64 项 |
+| [162](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/169.jpg) | 不规则动词三栏词形 · 42 项 |
+| [163](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/170.jpg) | 一般将来时的时间参照、will 和 be going to · 6 项 |
+| [164](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/171.jpg) | be going to 句式、过去时间、was/were 和 didn’t · 5 项 |
+| [165](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/172.jpg) | 一般过去时问答、过去式拼写和 -ed 听辨 · 7 项 |
+| [166](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/173.jpg) | 一般现在时的惯例、be 和 do/does · 5 项 |
+| [167](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/174.jpg) | 第三人称单数及词尾读音、there be 的形式与时间 · 7 项 |
+| [168](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/175.jpg) | 反身代词的形式、所指和祈使句用途 · 5 项 |
+| [169](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/176.jpg) | 肯定与否定祈使句、let、SV/SVO/SP 句式 · 5 项 |
 
-第 137–169 页为语音、词汇、专名、表达、动词词形和语法附录。
+[词汇、A–Z 与专名原页索引](english-junior-jijiao-grade7-lower-vocabulary.json) · [不规则动词三栏词形](english-junior-jijiao-grade7-lower-verbs.json)
