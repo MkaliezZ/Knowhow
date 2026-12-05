@@ -1193,6 +1193,8 @@ pub const CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE6_LOWER: &str =
     include_str!("../content/textbooks/chinese-junior-pep-five-four-grade6-lower.json");
 pub const CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE7_UPPER: &str =
     include_str!("../content/textbooks/chinese-junior-pep-five-four-grade7-upper.json");
+pub const CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE7_LOWER: &str =
+    include_str!("../content/textbooks/chinese-junior-pep-five-four-grade7-lower.json");
 
 const CHINESE_COMPULSORY_REVISED_EDITION: &str = "统编语文（义教修订教材）";
 const CHINESE_FIVE_FOUR_REVISED_EDITION: &str = "统编语文（五四学制·义教修订教材）";
@@ -1796,7 +1798,26 @@ const CHINESE_FIVE_FOUR_GRADE7_UPPER: ChineseCompulsoryPepVolume = ChineseCompul
     ],
 };
 
-pub fn chinese_five_four_pep_textbooks(graph: &Catalog) -> Result<[usize; 3]> {
+const CHINESE_FIVE_FOUR_GRADE7_LOWER: ChineseCompulsoryPepVolume = ChineseCompulsoryPepVolume {
+    edition: CHINESE_FIVE_FOUR_REVISED_EDITION,
+    title: "七年级下册",
+    resource: "d08cae24-887e-45bd-8ccb-b56af508a293",
+    revision: "1772437033344",
+    image_offset: 7,
+    grade: 7,
+    topic_grades: [7, 9],
+    practice_tables: &[],
+    units: &[
+        ("第一单元", (1, 26), 11, "课文", 4),
+        ("第二单元", (27, 58), 20, "课文", 5),
+        ("第三单元", (59, 94), 19, "课文", 4),
+        ("第四单元", (95, 120), 17, "课文", 4),
+        ("第五单元", (121, 142), 21, "课文", 4),
+        ("第六单元", (143, 175), 20, "课文", 4),
+    ],
+};
+
+pub fn chinese_five_four_pep_textbooks(graph: &Catalog) -> Result<[usize; 4]> {
     Ok([
         check_chinese_compulsory_pep_textbook_in_band(
             graph,
@@ -1814,6 +1835,11 @@ pub fn chinese_five_four_pep_textbooks(graph: &Catalog) -> Result<[usize; 3]> {
             graph,
             CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE7_UPPER,
             &CHINESE_FIVE_FOUR_GRADE7_UPPER,
+        )?,
+        check_chinese_compulsory_pep_textbook(
+            graph,
+            CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE7_LOWER,
+            &CHINESE_FIVE_FOUR_GRADE7_LOWER,
         )?,
     ])
 }
@@ -3255,7 +3281,7 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         assert_eq!(
             chinese_five_four_pep_textbooks(&graph).unwrap(),
-            [73, 65, 111]
+            [73, 65, 111, 108]
         );
         assert!(
             check_chinese_compulsory_pep_textbook(
@@ -3282,17 +3308,24 @@ mod tests {
     #[test]
     fn five_four_chinese_seventh_grade_needs_a_stage_three_anchor() {
         let graph = Catalog::embedded().unwrap();
-        let mut book: serde_json::Value =
-            serde_json::from_str(CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE7_UPPER).unwrap();
-        book["lessons"][0]["learning_contents"] = serde_json::json!(["第四学段 · 阅读与鉴赏第1项"]);
-        assert!(
-            check_chinese_compulsory_pep_textbook(
-                &graph,
-                &book.to_string(),
+        for (data, volume) in [
+            (
+                CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE7_UPPER,
                 &CHINESE_FIVE_FOUR_GRADE7_UPPER,
-            )
-            .is_err_and(|error| error.to_string().contains("缺第三学段学习内容关联"))
-        );
+            ),
+            (
+                CHINESE_JUNIOR_PEP_FIVE_FOUR_GRADE7_LOWER,
+                &CHINESE_FIVE_FOUR_GRADE7_LOWER,
+            ),
+        ] {
+            let mut book: serde_json::Value = serde_json::from_str(data).unwrap();
+            book["lessons"][0]["learning_contents"] =
+                serde_json::json!(["第四学段 · 阅读与鉴赏第1项"]);
+            assert!(
+                check_chinese_compulsory_pep_textbook(&graph, &book.to_string(), volume)
+                    .is_err_and(|error| error.to_string().contains("缺第三学段学习内容关联"))
+            );
+        }
     }
 
     #[test]
