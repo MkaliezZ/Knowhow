@@ -2,13 +2,13 @@
 
 按国家平台在架书影对照，ISBN 为 9787521317220，图片序号比印刷页码大 8。在学习页选择英语、高中、十一年级、外研版高中英语（2019年审查通过）和选择性必修第四册。题证使用《普通高中英语课程标准（2017 年版 2025 年修订）》。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec94b647-8ff5-427f-a1a1-8e8bae07013f&catalogType=tchMaterial&subCatalog=dzjc) · [版本信息](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/ec94b647-8ff5-427f-a1a1-8e8bae07013f.json)
 
-正文第 1–96 页有 67 个入口，项目第 97–102 页有 6 个，Learning aid 第 105–133 页有 19 个，含六篇补充阅读。120 个入口关联 35 个知识点、48 项现行课标、240 道原创诊断题和 12 段原创听辨。第 103 页是附录目录，第 104 页为空白页。第 145 页的 17 个人名与作品角色、11 个地名已逐项配题。第 134–144 页的单元词表与 A–Z 词汇待逐项登记。 [栏目、课标与题号](english-senior-fltrp-selective4.json) · [听辨脚本](../audio/AUDIO-SOURCES.md#外研版高中英语选择性必修第四册诊断录音)
+全册 588 个入口关联 63 个知识点、48 项现行课标、708 道去重诊断题及 12 段原创听辨。正文第 1–96 页有 67 个入口，项目第 97–102 页有 6 个，Learning aid 第 105–133 页有 19 个，含六篇补充阅读。第 103 页是附录目录，第 104 页为空白页。词汇和专名附录覆盖第 134–145 页。 [栏目、课标与题号](english-senior-fltrp-selective4.json) · [听辨脚本](../audio/AUDIO-SOURCES.md#外研版高中英语选择性必修第四册诊断录音)
 
-本轮增加 9 条辅助关系，其中 8 条跨学科。用语文中的译本比较核对译者的选择和读者反馈，用历史中的地点与年代核验敦煌英语导览，用地理经纬度和数学样本口径理解未解现象的调查边界，用物理的信号区分阅读望远镜的观测材料。
+正文与学习附录增加 9 条辅助关系，其中 8 条跨学科。用语文中的译本比较核对译者的选择和读者反馈，用历史中的地点与年代核验敦煌英语导览，用地理经纬度和数学样本口径理解未解现象的调查边界，用物理的信号区分阅读望远镜的观测材料。
 
 接口 `GET /api/practice/english-senior-fltrp-selective4` 返回栏目清单。使用 `lessons[].section` 筛选具体入口。申请信、访谈、短讲和小组项目另列课堂观察内容。
 
-本次通过 928 次真实 HTTP 检查，覆盖已登记入口的筛选与两类题正误反馈、12 段音频完整和分段读取、9 条新增关系的双端查询，以及 6 个旧版会话和 3 个本版会话的恢复与续答。
+全册通过 4,197 次真实 HTTP 检查，覆盖入口筛选、基础题与迁移题的正误反馈、12 段音频的完整和分段读取、4 条新增关系的双端查询，以及 6 个旧版会话和 4 个本版会话的恢复与续答。
 
 ## Unit 1 Looking forwards
 
@@ -174,3 +174,26 @@
 | 地名 · Tunisia | 突尼斯，水下探索阅读中奈阿波利斯遗址所在海岸所属的北非国家。 | — | [第 145 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/153.jpg) |
 | 地名 · Nile | 尼罗河，非洲的河流，探索主题说明材料出现的地理名称。 | — | [第 145 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/153.jpg) |
 | 地名 · Himalayas | 喜马拉雅山脉，第 79 页写作活动涉及的亚洲山脉。 | — | [第 145 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/153.jpg) |
+
+## 词汇与专名附录
+
+单元词表和 A–Z 索引的 234 个词项共享基础题与迁移题，共有 468 个可筛选入口。其中 95 个词项有教材标星扩展标记。词汇题中 350 道为独立编写，118 道复用本库现行高中课标题。第 145 页另有 17 个人名与作品角色以及 11 个地名。
+
+基础题检验本册义项，如 angle 在本册作动词使用。迁移题把相同义项用到新场景，例如区分 hire、rent out 和 purchase 时先明确交易双方，再核对使用时限与所有权。
+
+本轮新增 4 条跨学科关系。用历史课的来源证据解释敦煌展签中的飞天，用地理的气象指标、海沟剖面与长度单位阅读英文自然记录，用生物对结构与栖境的描述核对 barreleye 的所指。 [数字敦煌飞天资料](https://ip.e-dunhuang.com/special.html?value=%E9%A3%9E%E5%A4%A9) · [蒙特雷湾水族馆研究所管眼鱼资料](https://www.mbari.org/animal/barreleye-fish/)
+
+| 栏目 | 教材原页 | 选练入口 |
+| --- | --- | ---: |
+| 单元词表 | [第 134 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/142.jpg) | 42 |
+| 单元词表 | [第 135 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/143.jpg) | 55 |
+| 单元词表 | [第 136 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/144.jpg) | 42 |
+| 单元词表 | [第 137 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/145.jpg) | 49 |
+| 单元词表 | [第 138 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/146.jpg) | 46 |
+| A–Z 词汇 | [第 139 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/147.jpg) | 44 |
+| A–Z 词汇 | [第 140 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/148.jpg) | 43 |
+| A–Z 词汇 | [第 141 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/149.jpg) | 42 |
+| A–Z 词汇 | [第 142 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/150.jpg) | 40 |
+| A–Z 词汇 | [第 143 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/151.jpg) | 49 |
+| A–Z 词汇 | [第 144 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/152.jpg) | 16 |
+| 专名 | [第 145 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/153.jpg) | 28 |
