@@ -1,10 +1,10 @@
 # 冀教版初中英语七年级下册（2024 年审定）
 
-河北教育出版社出版，田贵森主编。版权页为 2024 年 12 月第 1 版和第 1 次印刷，ISBN 978-7-5545-8737-9。国家平台图号为印刷页码加 7。第 2、40 页使用同一版教材的另一条国家平台书影记录。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f8344d21-4e85-4a71-5f02-b4ecae943972&catalogType=tchMaterial&subCatalog=tchMaterial) · [同版书影](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f0c5df3c-b649-4309-8ce5-455914d9f15c&catalogType=tchMaterial&subCatalog=tchMaterial) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/5.jpg) · [目录续页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/6.jpg)
+河北教育出版社出版，田贵森主编。版权页为 2024 年 12 月第 1 版和第 1 次印刷，ISBN 978-7-5545-8737-9。国家平台图号为印刷页码加 7。第 2、40、81 页使用同一版教材的另一条国家平台书影记录。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f8344d21-4e85-4a71-5f02-b4ecae943972&catalogType=tchMaterial&subCatalog=tchMaterial) · [同版书影](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f0c5df3c-b649-4309-8ce5-455914d9f15c&catalogType=tchMaterial&subCatalog=tchMaterial) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/5.jpg) · [目录续页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/6.jpg)
 
-冀教版英语七年级下册（2024 年审定）已逐页核对第 1–56 页。丝绸之路、学校生活、课后活动与友情四个单元共 123 个选练入口，关联 49 个知识点、33 项现行课标、246 道原创诊断题及 34 段原创听辨。第 3–4 单元新增 64 个入口、128 道原创题、5 个知识点和 7 条跨学科关系。第 57–169 页待逐页对照。
+冀教版英语七年级下册（2024 年审定）已逐页核对第 1–84 页。丝绸之路、学校生活、课后活动、友情、社区生活与创意制作六个单元共 192 个选练入口，关联 65 个知识点、39 项现行课标、384 道原创诊断题及 56 段原创听辨。第 5–6 单元新增 69 个入口、138 道原创题、6 个知识点、22 段听辨、4 幅原创示意图及 7 条跨学科关系。第 85–169 页待逐页对照。
 
-题目、反馈和录音台词由 Knowhow 独立编写，依据 2025 年修订义教英语课标。第二单元的采访、竞选演说和致谢信另列课堂观察或作品要求。丝路人物的日期和活动练习要求注明由哪份材料提供。第三单元用问卷核对命中类别和并列结果，并结合实际时段选择社团。第四单元按同伴的具体行动解释友情，用本人同意分享的内容制作破冰卡。 [课标题证](../standards/english.json) · [听辨台词](../audio/AUDIO-SOURCES.md#冀教版初中英语七年级下册2024-年审定)
+题目、反馈和录音台词由 Knowhow 独立编写，依据 2025 年修订义教英语课标。第二单元的采访、竞选演说和致谢信另列课堂观察或作品要求。丝路人物的日期和活动练习要求注明由哪份材料提供。第三单元用问卷核对命中类别和并列结果，并结合实际时段选择社团。第四单元按同伴的具体行动解释友情，用本人同意分享的内容制作破冰卡。第五单元通过社区示意图核对地标和今昔变化，用故事里的双方行动解释邻里协商。第六单元按资料来源说明工艺图案和用途，在鲁班传说题组中区分叙事与可核史料。 [课标题证](../standards/english.json) · [听辨台词](../audio/AUDIO-SOURCES.md#冀教版初中英语七年级下册2024-年审定)
 
 使用 `GET /api/practice/english-junior-jijiao-grade7-lower` 获取题号、原书页码和课堂取证办法。学习页选择「英语」「初中」「七年级」「冀教版初中英语（2024年审定）」「七年级下册」。可按单元筛选，选练具体小节时将返回结果中的 `section` 用作 `unit` 筛选值。
 
@@ -66,5 +66,33 @@
 | [54](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/61.jpg) | 文化 · 根据行动比较材料里的友情解释 / 文化 · 按故事说明伯牙和钟子期怎样理解彼此 |
 | [55](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/62.jpg) | 文化 · 搜集交友故事时记录出处和版本 / 文化 · 用过去时讲相识，用现在时讲常做的事 |
 | [56](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/63.jpg) | 自评 · 用作品核对友情介绍和过去时 / 趣味阅读 · 从意象与动作概括友情诗 |
+| [57](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/64.jpg) | 导入 · 从活动需要选择要介绍的社区设施 / 导入 · 用具体行动解释邻里互助的谚语 |
+| [58](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/65.jpg) | Lesson 1 · 听出搬家、地标和说话人的活动 / Lesson 1 · 用活动和服务辨认社区地点 |
+| [59](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/66.jpg) | Lesson 1 · 复听确认教什么、何时见面 / Lesson 1 · 对照第二段录音核查关键说法 / Lesson 1 · 用地点、活动和理由介绍自己的社区 / Lesson 1 · 听辨 ow 的 /aʊ/ 与 eigh 的 /eɪ/ / Lesson 1 · 听辨 there 一类词和 ee 的长元音 / Lesson 1 · 从英语词尾听出 ds 的 /dz/ |
+| [60](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/67.jpg) | Lesson 2 · 记录受访者、店铺和采访顺序 / Lesson 2 · 区分受访者自述和采访者观察 |
+| [61](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/68.jpg) | Lesson 2 · 用行动和时间核对引语属于谁 / Lesson 2 · 用行动证据说明友好与公共规则 |
+| [62](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/69.jpg) | Lesson 3 · 按方位和设施信息介绍家乡 / Lesson 3 · 用居民的行动解释乡镇生活特点 |
+| [63](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/70.jpg) | Lesson 3 · 按邻近名词的数选择 there is 或 there are / Lesson 3 · 用 there is 介绍不可数事物 / Lesson 3 · 区分首次介绍有某物和说明已知物体在哪 / Lesson 3 · 在接龙中保留已说设施并添加新项目 |
+| [64](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/71.jpg) | Lesson 4 · 结合听辨与示意图核对设施的今昔 / Lesson 4 · 区分已经变化的设施和尚在规划的项目 |
+| [65](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/72.jpg) | Lesson 4 · 结合时段选择反义词和比较描述 / Lesson 4 · 用前后两栏记录采访与现场核对 |
+| [66](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/73.jpg) | Lesson 5 · 把设施、位置、活动和居民说明分栏 / Lesson 5 · 按读者所需从设施介绍提取一项用途 |
+| [67](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/74.jpg) | Lesson 5 · 从社区草图选择连得上的步行路线 / Lesson 5 · 把邻里需求变成可解释的规划选择 |
+| [68](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/75.jpg) | 文化 · 从故事排出争议、回信、让地和结果 / 文化 · 用两侧的实际贡献解释通行结果 |
+| [69](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/76.jpg) | 文化 · 将引语大意、相互礼让与城巷来源分别说明 / 文化 · 结合场景理解谚语里的帮助和边界 |
+| [70](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/77.jpg) | 自评 · 用社区说明检验时态、地点和数量 / 趣味阅读 · 依据诗句里的行动解释社区情感 |
+| [71](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/78.jpg) | 导入 · 用具体步骤解释“动手做” / 导入 · 区分制作物品及它的使用目的 |
+| [72](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/79.jpg) | Lesson 1 · 听辨谁制作什么、做给谁 / Lesson 1 · 辨认材料、作品和使用对象 |
+| [73](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/80.jpg) | Lesson 1 · 复听并从指定人物视角概括作品 / Lesson 1 · 问清作品目的并按顺序提出步骤 / Lesson 1 · 听辨 or 一类词和 oo 的 /ʊ/ / Lesson 1 · 听辨 sh 的 /ʃ/ 和词首 dr |
+| [74](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/81.jpg) | Lesson 2 · 从实物说明辨认剪纸的形状与材料 / Lesson 2 · 从家庭叙述理解习俗及其适用范围 |
+| [75](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/82.jpg) | Lesson 2 · 从图像线索提问并核对故事与工艺 / Lesson 2 · 询问是否亲手制作并回应送礼 |
+| [76](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/83.jpg) | Lesson 3 · 区分盒中成品、造型材料和搭配动作 / Lesson 3 · 分清亲手做与请求触碰、试用 |
+| [77](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/84.jpg) | Lesson 3 · 按动作主语选择反身代词 / Lesson 3 · 区分强调亲自完成、独立完成和动作指向 / Lesson 3 · 在 help yourself、enjoy ourselves 中核对所指 |
+| [78](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/85.jpg) | Lesson 4 · 把风筝的图案、表达的愿望和活动经历分开 / Lesson 4 · 从工艺短文提取材料、步骤和观察结果 |
+| [79](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/86.jpg) | Lesson 4 · 为各段选合适的标题和支持细节 / Lesson 4 · 利用步骤的依赖关系重排行动 / Lesson 4 · 核对材料来源并写出可重做的制作说明 |
+| [80](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/87.jpg) | Lesson 5 · 区分海报主题、标题、活动信息与口号 / Lesson 5 · 按准备、核对与编排完成海报 / Lesson 5 · 识别端午海报的农历日期及活动时段 |
+| [81](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f0c5df3c-b649-4309-8ce5-455914d9f15c.t/zh-CN/1741659201243/transcode/image/88.jpg) | Lesson 5 · 从海报检索楼层、房间与参与目的 / Lesson 5 · 为指定读者设计并试读活动海报 |
+| [82](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/89.jpg) | 文化 · 区分发明传说和可以复查的历史证据 / 文化 · 从原型和用途理解发明故事里的类比 |
+| [83](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/90.jpg) | 文化 · 在新语境理解“班门弄斧”并选择得体表达 / 文化 · 按资料核对中国古代发明英文名称 / 文化 · 用来源证据和用途制作发明者介绍 / 文化 · 在英文展签核对四大发明的名目 |
+| [84](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8344d21-4e85-4a71-5f02-b4ecae943972.t/zh-CN/1772117954150/transcode/image/91.jpg) | 自评 · 用作品回查步骤、反身代词和说明信息 / 趣味阅读 · 用图像、动作和感受概括创作诗 |
 
-第 57–112 页为第 5–8 单元，第 113–136 页为总复习，第 137–169 页为语音、词汇、专名、表达、动词词形和语法附录。
+第 85–112 页为第 7–8 单元，第 113–136 页为总复习，第 137–169 页为语音、词汇、专名、表达、动词词形和语法附录。

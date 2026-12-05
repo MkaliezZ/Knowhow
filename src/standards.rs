@@ -1375,6 +1375,8 @@ const JIJIAO_GRADE7_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
         ("Unit 2 School life", (15, 28, 30)),
         ("Unit 3 After-school activities", (29, 42, 31)),
         ("Unit 4 My friends", (43, 56, 33)),
+        ("Unit 5 Our neighbourhood", (57, 70, 34)),
+        ("Unit 6 Being creative", (71, 84, 35)),
     ],
     indexed_units_only: false,
     wordlist_pages: &[],
@@ -2315,7 +2317,7 @@ pub fn english_jijiao_grade7_lower(graph: &Catalog) -> Result<usize> {
         let image = page + JIJIAO_GRADE7_LOWER.image_offset;
         matches_textbook_image(JIJIAO_GRADE7_LOWER.asset, image, reference)
             // These pages also have verified images in the same edition's other official record.
-            || matches!(page, 2 | 40)
+            || matches!(page, 2 | 40 | 81)
                 && matches_textbook_image(
                     "f0c5df3c-b649-4309-8ce5-455914d9f15c.t/zh-CN/1741659201243",
                     image,

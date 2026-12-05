@@ -3040,3 +3040,32 @@ Knowhow 独立编写下列 24 段脚本，使用 Piper 1.8.0 和 LJSpeech medium
 | `english-jijiao7-lower-friend-stress-first-transfer.wav` | Group one: paper, open. Group two: arrive, enjoy. Group three: map, turn. |
 | `english-jijiao7-lower-friend-stress-second-basic.wav` | Group one: around, today. Group two: window, garden. Group three: chair, close. |
 | `english-jijiao7-lower-friend-stress-second-transfer.wav` | Group one: belong, again. Group two: winter, story. Group three: light, friend. |
+
+### 冀教版七下第 5–6 单元
+
+以下 22 段听辨使用 Knowhow 独立编写的对话、单词和图解，采用 Piper 1.8.0 和同一 LJSpeech medium 美式音色合成。对话读出说话者姓名，there 和 north 两组录音保留美式 /r/，题目给出参照音和相应说明。
+
+| 文件 | 脚本 |
+| --- | --- |
+| `english-jijiao7-lower-neighbourhood-place-hear-basic.wav` | Teacher: Has Aki moved? Bo: Yes, Aki moved last Sunday. There is a small park next to the new flat. The public library is on a different street. |
+| `english-jijiao7-lower-neighbourhood-place-hear-transfer.wav` | Mina: I moved last Friday. There is a gym next to my home. Bo: I live near the square. I play chess in the square with my neighbours. |
+| `english-jijiao7-lower-neighbourhood-deal-hear-basic.wav` | Lin: Can you teach me to play shuttlecock on Saturday at ten? Nao: I’m not free on Saturday. How about Sunday at ten? Lin: That works for me. See you then. |
+| `english-jijiao7-lower-neighbourhood-deal-hear-transfer.wav` | Mei: Shall we practise cycling hand signals on Monday? Rui: I’m busy on Monday. Could we meet on Tuesday at half past four by the library? Mei: Yes. Let’s meet there. |
+| `english-jijiao7-lower-neighbourhood-check-hear-basic.wav` | Ali: I went past the old bookshop today. It’s still there. A small gym opened next to it on Monday. There isn’t a swimming pool on that street. |
+| `english-jijiao7-lower-neighbourhood-check-hear-transfer.wav` | Ana: The new centre has a small pool inside. Could we meet there on Friday? Rui: Friday might work, but I haven’t checked the time yet. I’ll let you know. |
+| `english-jijiao7-lower-neighbourhood-phonics-ow-eigh-basic.wav` | Group one: town, brown. Group two: snow, grow. Group three: bay, day. |
+| `english-jijiao7-lower-neighbourhood-phonics-ow-eigh-transfer.wav` | Group one: eight, weight. Group two: height, night. Group three: town, down. |
+| `english-jijiao7-lower-neighbourhood-phonics-ere-ee-basic.wav` | Listen to there. Group one: where, bear. Group two: here, deer. Group three: tree, green. |
+| `english-jijiao7-lower-neighbourhood-phonics-ere-ee-transfer.wav` | Group one: feet, green. Group two: where, bear. Group three: bread, head. |
+| `english-jijiao7-lower-neighbourhood-phonics-ds-basic.wav` | Group one: roads, beds. Group two: cats, hats. Group three: buses, dishes. |
+| `english-jijiao7-lower-neighbourhood-phonics-ds-transfer.wav` | Group one: sides, cards. Group two: wishes, watches. Group three: books, parks. |
+| `english-jijiao7-lower-changes-panels-basic.wav` | There was no lift in the building before. There are two lifts now. Both are in use. |
+| `english-jijiao7-lower-changes-panels-transfer.wav` | The reading room is open now. A station is proposed for next year. It hasn’t opened yet. |
+| `english-jijiao7-lower-diy-maker-hear-basic.wav` | Mr Hall: Aya, what will you make? Aya: I’ll make a bookmark for my grandma. Jin: My project is a stand for our model. |
+| `english-jijiao7-lower-diy-maker-hear-transfer.wav` | Noor: I’ll make a folded card for my aunt. Bo: I’ll make a paper frame. It’s for the reading club. Teacher: Please write the recipient on your plan. |
+| `english-jijiao7-lower-diy-recap-hear-basic.wav` | Lina: I made small labels from card. My partner took the large sheets and folded the envelopes. |
+| `english-jijiao7-lower-diy-recap-hear-transfer.wav` | Kai: I made a tag for our plant. Rui: I made a paper sign for the classroom door. Kai: We put the two pieces where the class could use them. |
+| `english-jijiao7-lower-diy-phonics-or-oo-basic.wav` | Listen to north. Group one: short, sport. Group two: start, part. Group three: meet, seat. |
+| `english-jijiao7-lower-diy-phonics-or-oo-transfer.wav` | Group one: good, foot. Group two: food, moon. Group three: road, coat. |
+| `english-jijiao7-lower-diy-phonics-sh-dr-basic.wav` | Group one: shell, dish. Group two: sell, bus. Group three: red, ride. |
+| `english-jijiao7-lower-diy-phonics-sh-dr-transfer.wav` | Group one: drop, drink. Group two: shop, shell. Group three: top, track. |
