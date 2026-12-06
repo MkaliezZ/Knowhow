@@ -4083,3 +4083,36 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-yilin6-upper-u8-f2-transfer.wav` | At weekends, we use a tablet to talk with family. |
 | `english-yilin6-upper-u8-wa-basic.wav` | I wrote paper letters when I was young. These days I send messages on my smartphone. |
 | `english-yilin6-upper-u8-wa-transfer.wav` | Years ago we took a slow local train to visit my aunt. Now we sometimes take a high-speed train. |
+
+## 译林版小学英语六年级下册在架本
+
+语音、节奏和听辨练习使用原创脚本，由 Microsoft Zira Desktop 以美式英语合成。语调与重音录音用语音标记控制范读。
+
+| 录音 | 脚本 |
+| --- | --- |
+| `english-yilin6-lower-u1-so-basic.wav` | What did you bring? |
+| `english-yilin6-lower-u1-so-transfer.wav` | Where did you find it? I found it by the door. |
+| `english-yilin6-lower-u2-so-basic.wav` | Sport. Spurt. Part. |
+| `english-yilin6-lower-u2-so-transfer.wav` | Please leave your coat on the porch. |
+| `english-yilin6-lower-u2-x-basic.wav` | Comb your hair, comb your hair, ready for the day. |
+| `english-yilin6-lower-u2-x-transfer.wav` | Wash your hands, one two three. Dry your hands, ready for tea. |
+| `english-yilin6-lower-u2-wb-basic.wav` | Ema gets up at six thirty. She leaves home at seven thirty. |
+| `english-yilin6-lower-u2-wb-transfer.wav` | Ray helps his grandpa after school. At night he often forgets to put his books away. |
+| `english-yilin6-lower-u3-so-basic.wav` | Shout. Shot. Shut. |
+| `english-yilin6-lower-u3-so-transfer.wav` | We walked south by the river. |
+| `english-yilin6-lower-u4-so-basic.wav` | Stop! Stand back by the gate. |
+| `english-yilin6-lower-u4-so-transfer.wav` | Wait behind the LINE, not behind the bench. |
+| `english-yilin6-lower-u5-so-basic.wav` | Snow. Now. Saw. |
+| `english-yilin6-lower-u5-so-transfer.wav` | Please look below the picture. |
+| `english-yilin6-lower-u5-wb-basic.wav` | First they buy fruit. Then they put up a banner. At the end they cut the cake. |
+| `english-yilin6-lower-u5-wb-transfer.wav` | We will check the list first. After that we'll buy juice. When our guests arrive, we'll play a game. |
+| `english-yilin6-lower-u6-so-basic.wav` | Hair. Here. High. |
+| `english-yilin6-lower-u6-so-transfer.wav` | Bring a pair of mittens. |
+| `english-yilin6-lower-u7-so-basic.wav` | Toy. Tie. Toe. |
+| `english-yilin6-lower-u7-so-transfer.wav` | I hope you enjoy the show. |
+| `english-yilin6-lower-u8-so-basic.wav` | Can you turn on the light? |
+| `english-yilin6-lower-u8-so-transfer.wav` | We look at the moon. |
+| `english-yilin6-lower-u8-x-basic.wav` | I'm the helper for this class. See the cards that I hold up. |
+| `english-yilin6-lower-u8-x-transfer.wav` | Clap once, read the word. Say it clearly, have you heard? |
+| `english-yilin6-lower-u8-wa-basic.wav` | Micah wants to be a writer. He wants to tell stories about animals. |
+| `english-yilin6-lower-u8-wa-transfer.wav` | Rui wants to be a dentist because she wants to help children care for their teeth. |

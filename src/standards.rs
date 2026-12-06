@@ -1192,6 +1192,9 @@ pub const ENGLISH_PRIMARY_YILIN_GRADE5_LOWER: &str =
 pub const ENGLISH_PRIMARY_YILIN_GRADE6_UPPER: &str =
     include_str!("../content/textbooks/english-primary-yilin-grade6-upper.json");
 
+pub const ENGLISH_PRIMARY_YILIN_GRADE6_LOWER_2013: &str =
+    include_str!("../content/textbooks/english-primary-yilin-grade6-lower-2013.json");
+
 pub const ENGLISH_PRIMARY_YILIN_GRADE4_UPPER: &str =
     include_str!("../content/textbooks/english-primary-yilin-grade4-upper.json");
 
@@ -1614,6 +1617,31 @@ const YILIN_PRIMARY_GRADE6_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
     ],
     wordlist_name_pages: &[116],
     ..YILIN_PRIMARY_GRADE5_UPPER
+};
+
+const YILIN_PRIMARY_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "译林版小学六下（2013年审定）",
+    title: "六年级下册",
+    grade: 6,
+    asset: "2b63b996-3f8c-439a-bb0c-3f127c9507af.t/zh-CN/1772437816996",
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2b63b996-3f8c-439a-bb0c-3f127c9507af&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 The lion and the mouse", (6, 15, 12)),
+        ("Unit 2 Good habits", (16, 25, 12)),
+        ("Unit 3 A healthy diet", (26, 35, 12)),
+        ("Unit 4 Road safety", (36, 45, 12)),
+        ("Project 1 Being a good student", (46, 47, 3)),
+        ("Unit 5 A party", (48, 57, 12)),
+        ("Unit 6 An interesting country", (58, 67, 14)),
+        ("Unit 7 Summer holiday plans", (68, 77, 12)),
+        ("Unit 8 Our dreams", (78, 87, 12)),
+        ("Project 2 A travel book", (88, 89, 3)),
+        ("Learning tips", (90, 91, 8)),
+        ("Project 1 海报模板", (99, 99, 1)),
+        ("Project 2 旅行册模板", (101, 101, 1)),
+    ],
+    wordlist_pages: &[],
+    ..YILIN_PRIMARY_GRADE5_LOWER
 };
 
 const FLTRP_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -3688,6 +3716,158 @@ pub fn english_yilin_primary_grade6_upper(graph: &Catalog) -> Result<usize> {
         "译林版小学六上两套词表的页码、核心词标记或 last 义项不符"
     );
     check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE6_UPPER)
+}
+
+pub fn english_yilin_primary_grade6_lower_2013(graph: &Catalog) -> Result<usize> {
+    let book: EnglishTextbook = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE6_LOWER_2013)?;
+    let volume = &YILIN_PRIMARY_GRADE6_LOWER_2013;
+    let unit_exercises = [
+        (
+            "Read and order",
+            "Ask and answer",
+            "Say and act",
+            "Look and write",
+            "Think and write",
+        ),
+        (
+            "Match and say",
+            "Think and write",
+            "Pick and say",
+            "Look and circle",
+            "Listen and choose",
+        ),
+        (
+            "True or false",
+            "Read and write",
+            "Do a survey",
+            "Ask and answer",
+            "Look and write",
+        ),
+        (
+            "Think and write",
+            "Look and say",
+            "Play a game",
+            "Read and circle",
+            "Think and write",
+        ),
+        (
+            "Match and say",
+            "True or false",
+            "Say and make",
+            "Read and answer",
+            "Listen and number",
+        ),
+        (
+            "True or false",
+            "Read and write",
+            "Make and say",
+            "Read and write",
+            "Think and say",
+        ),
+        (
+            "Match and say",
+            "Read and write",
+            "Play a game",
+            "Think and write",
+            "Ask and answer",
+        ),
+        (
+            "Match and say",
+            "Think and write",
+            "Do a survey",
+            "Listen and choose",
+            "Think and write",
+        ),
+    ];
+    for (index, ((unit, (first, _, _)), (story_a, story_b, fun, checkout_a, checkout_b))) in volume
+        .units
+        .iter()
+        .copied()
+        .filter(|(unit, _)| unit.starts_with("Unit "))
+        .zip(unit_exercises)
+        .enumerate()
+    {
+        let extra = if matches!(index, 1 | 7) {
+            "Song time"
+        } else {
+            "Culture time"
+        };
+        let expected = [
+            ("Story time".to_string(), 0, 1),
+            (format!("Story time · {story_a}"), 2, 2),
+            (format!("Story time · {story_b}"), 2, 2),
+            ("Grammar time · 1".to_string(), 3, 3),
+            ("Grammar time · 2".to_string(), 3, 3),
+            (format!("Fun time · {fun}"), 4, 4),
+            ("Sound time".to_string(), 5, 5),
+            (extra.to_string(), 5, 5),
+            ("Cartoon time".to_string(), 6, 7),
+            (format!("Checkout time · {checkout_a}"), 8, 8),
+            (format!("Checkout time · {checkout_b}"), 9, 9),
+            ("Ticking time".to_string(), 9, 9),
+        ];
+        for (activity, start, end) in expected {
+            ensure!(
+                book.lessons.iter().any(|lesson| {
+                    lesson.unit == unit
+                        && lesson.activities == [activity.as_str()]
+                        && lesson
+                            .printed_pages
+                            .iter()
+                            .copied()
+                            .eq(first + start..=first + end)
+                }),
+                "{} {unit} 缺原页对应活动 {activity}",
+                volume.label
+            );
+        }
+    }
+    for lesson in &book.lessons {
+        let [activity] = lesson.activities.as_slice() else {
+            anyhow::bail!("{} {} 缺独立活动标签", volume.label, lesson.section);
+        };
+        ensure!(
+            lesson.classroom_evidence.is_some()
+                && lesson.listening
+                    == (matches!(activity.as_str(), "Sound time" | "Song time")
+                        || activity.starts_with("Checkout time · Listen")),
+            "{} {} 缺对应课堂或听力证据",
+            volume.label,
+            lesson.section
+        );
+    }
+    for (unit, first) in [
+        ("Project 1 Being a good student", 46),
+        ("Project 2 A travel book", 88),
+    ] {
+        for (activity, page) in [
+            ("Project A", first),
+            ("Project B", first + 1),
+            ("Project C", first + 1),
+        ] {
+            ensure!(
+                book.lessons.iter().any(|lesson| {
+                    lesson.unit == unit
+                        && lesson.activities == [activity]
+                        && lesson.printed_pages == [page]
+                }),
+                "{} {unit} 缺原页对应活动 {activity}",
+                volume.label
+            );
+        }
+    }
+    for (section, page) in [("Story time", 59), ("Read and write · About Australia", 60)] {
+        ensure!(
+            book.lessons.iter().any(|lesson| {
+                lesson.unit == "Unit 6 An interesting country"
+                    && lesson.section == section
+                    && lesson.printed_pages == [page]
+            }),
+            "{} 缺原有澳大利亚教材入口 {section}",
+            volume.label
+        );
+    }
+    check_english_textbook(graph, &book, volume)
 }
 
 fn check_yilin_numbered_activities(

@@ -63,7 +63,7 @@ $Book.lessons[0].questions
 ## 从哪里继续
 
 1. 译林版小学英语五年级上册已登记 486 个入口，覆盖八个单元与两个项目的 119 个编号活动及完整词表。国家平台公开目录仍混用两版预览，应从逐页对照所列的新版路径读取原页。 [五上新版原页与诊断](../../content/textbooks/english-primary-yilin-grade5-upper.md)
-2. 译林版六上 2026 年 7 月第 1 版已登记 482 个入口，覆盖正文、项目、语音、学习提示、双词表和专名。接着登记六下 2013 年审定在架本，修订版另核版权页和正文。 [六上原页与诊断](../../content/textbooks/english-primary-yilin-grade6-upper.md) · [英语课标与覆盖记录](../../content/standards/english.md)
+2. 译林版六上 2026 年 7 月第 1 版已登记 482 个入口，覆盖正文、项目、语音、学习提示、双词表和专名。六下 2013 年审定在架本已登记 114 个正文、项目、学习提示和模板入口。接着接入第 92–98 页的两套词表，修订版另核版权页和正文。 [六下在架本原页与诊断](../../content/textbooks/english-primary-yilin-grade6-lower-2013.md) [六上原页与诊断](../../content/textbooks/english-primary-yilin-grade6-upper.md) · [英语课标与覆盖记录](../../content/standards/english.md)
 3. 英语验收后继续语文、数学及其他学科，按实际课标和学段补目录及题证。为每批新增知识点复核至少一条能说明教学顺序的关系，同时检查断开的子图、先修方向、学段、重复和两端题证。全量范围与国家课程待补项见进度表。 [各科已有与待补范围](../../content/standards/STATUS.md)
 
 国家平台已核对以下三册的版权页。五下与六下可按在架重印版继续，修订版有正式原页后另立版本。
