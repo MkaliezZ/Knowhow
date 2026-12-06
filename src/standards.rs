@@ -1637,10 +1637,20 @@ const YILIN_PRIMARY_GRADE6_LOWER_2013: EnglishTextbookVolume = EnglishTextbookVo
         ("Unit 8 Our dreams", (78, 87, 12)),
         ("Project 2 A travel book", (88, 89, 3)),
         ("Learning tips", (90, 91, 8)),
+        ("附录词汇", (92, 94, 118)),
+        ("附录 A–Z", (95, 98, 118)),
         ("Project 1 海报模板", (99, 99, 1)),
         ("Project 2 旅行册模板", (101, 101, 1)),
     ],
-    wordlist_pages: &[],
+    wordlist_pages: &[
+        (92, 42),
+        (93, 45),
+        (94, 31),
+        (95, 32),
+        (96, 33),
+        (97, 38),
+        (98, 15),
+    ],
     ..YILIN_PRIMARY_GRADE5_LOWER
 };
 
@@ -3822,7 +3832,11 @@ pub fn english_yilin_primary_grade6_lower_2013(graph: &Catalog) -> Result<usize>
             );
         }
     }
-    for lesson in &book.lessons {
+    for lesson in book
+        .lessons
+        .iter()
+        .filter(|lesson| !matches!(lesson.unit.as_str(), "附录词汇" | "附录 A–Z"))
+    {
         let [activity] = lesson.activities.as_slice() else {
             anyhow::bail!("{} {} 缺独立活动标签", volume.label, lesson.section);
         };
@@ -3867,6 +3881,12 @@ pub fn english_yilin_primary_grade6_lower_2013(graph: &Catalog) -> Result<usize>
             volume.label
         );
     }
+    check_yilin_wordlist_source_units(
+        &book,
+        volume.label,
+        [25, 13, 7, 14, 7, 23, 13, 16],
+        &[("stay（保持状态）", 4), ("stay（停留）", 7)],
+    )?;
     check_english_textbook(graph, &book, volume)
 }
 
@@ -3942,6 +3962,21 @@ fn check_yilin_numbered_activities(
 
 pub fn english_yilin_primary_grade5_lower(graph: &Catalog) -> Result<usize> {
     let book: EnglishTextbook = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE5_LOWER)?;
+    check_yilin_wordlist_source_units(
+        &book,
+        YILIN_PRIMARY_GRADE5_LOWER.label,
+        [18, 18, 26, 15, 14, 18, 26, 18],
+        &[("game（比赛）", 6), ("game（游戏）", 8)],
+    )?;
+    check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE5_LOWER)
+}
+
+fn check_yilin_wordlist_source_units(
+    book: &EnglishTextbook,
+    label: &str,
+    expected_counts: [usize; 8],
+    split_terms: &[(&str, u8)],
+) -> Result<()> {
     let mut sources = BTreeMap::<_, [Option<u8>; 2]>::new();
     let mut counts = [0; 8];
     for lesson in &book.lessons {
@@ -3953,16 +3988,16 @@ pub fn english_yilin_primary_grade5_lower(graph: &Catalog) -> Result<usize> {
         let (_, term) = lesson
             .section
             .rsplit_once(" · ")
-            .with_context(|| format!("译林版小学五下 {} 缺词项名称", lesson.section))?;
+            .with_context(|| format!("{label} {} 缺词项名称", lesson.section))?;
         let unit = lesson
             .source_unit
             .filter(|unit| (1..=8).contains(unit))
-            .with_context(|| format!("译林版小学五下 {term} 缺词表所列单元"))?;
+            .with_context(|| format!("{label} {term} 缺词表所列单元"))?;
         ensure!(
             sources.entry(term).or_default()[index]
                 .replace(unit)
                 .is_none(),
-            "译林版小学五下 {term} 的单元出处重复"
+            "{label} {term} 的单元出处重复"
         );
         if index == 0 {
             counts[usize::from(unit - 1)] += 1;
@@ -3972,12 +4007,13 @@ pub fn english_yilin_primary_grade5_lower(graph: &Catalog) -> Result<usize> {
         sources
             .values()
             .all(|[unit, alphabetical]| unit == alphabetical)
-            && counts == [18, 18, 26, 15, 14, 18, 26, 18]
-            && sources.get("game（比赛）") == Some(&[Some(6), Some(6)])
-            && sources.get("game（游戏）") == Some(&[Some(8), Some(8)]),
-        "译林版小学五下两套词表的出处或单元词项数量不符"
+            && counts == expected_counts
+            && split_terms
+                .iter()
+                .all(|(term, unit)| sources.get(term) == Some(&[Some(*unit), Some(*unit)])),
+        "{label}两套词表的出处或单元词项数量不符"
     );
-    check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE5_LOWER)
+    Ok(())
 }
 
 pub fn english_yilin_primary_grade4_upper(graph: &Catalog) -> Result<usize> {

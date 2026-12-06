@@ -274,9 +274,10 @@
     "http_requests_passed": 774,
     "legacy_sqlite_sessions_resumed": 3
   },
-  "next_focus": {
-    "subject": "英语",
-    "textbook": "译林版小学英语六年级下册",
+  "yilin_grade6_lower_2013_wordlist_batch": {
+    "compatibility_baseline_commit": "d7a3a9c",
+    "textbook": "content/textbooks/english-primary-yilin-grade6-lower-2013.json",
+    "api_path": "/api/practice/english-primary-yilin-grade6-lower-2013",
     "catalog_asset_id": "2b63b996-3f8c-439a-bb0c-3f127c9507af",
     "asset_path": "2b63b996-3f8c-439a-bb0c-3f127c9507af.t/zh-CN/1772437816996",
     "linked_preview_isbn": "978-7-5447-2452-4",
@@ -285,6 +286,38 @@
     "verified_wordlist_occurrences": 118,
     "unit_wordlist_page_counts": [42, 45, 31],
     "alphabetical_wordlist_printed_row_counts": [32, 33, 37, 15],
-    "remaining_work": "接入六下在架本第 92–98 页双词表诊断，保留第 4、7 单元的 stay，再核对修订版及其他国家课程缺项"
+    "practice_entries": 350,
+    "reused_word_pairs": 74,
+    "new_word_pairs": 44,
+    "unique_book_questions": 464,
+    "new_original_questions": 88,
+    "audio_clips": 26,
+    "linked_topics": 76,
+    "linked_requirements": 20,
+    "topics": 9845,
+    "new_topics": 1,
+    "diagnostic_questions": 99958,
+    "links": 16727,
+    "cross_subject_links": 4030,
+    "new_links": 2,
+    "new_cross_subject_links": 1,
+    "isolated_topics": 0,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 9845,
+    "rust_tests_passed": 161,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_requests_passed": 2166,
+    "legacy_sqlite_sessions_resumed": 3
+  },
+  "next_focus": {
+    "subject": "综合实践活动",
+    "source": "中小学综合实践活动课程指导纲要（教材〔2017〕4号）",
+    "source_url": "https://hudong.moe.gov.cn/srcsite/A26/s8001/201710/t20171017_316616.html",
+    "attachment_count": 6,
+    "remaining_work": "登记小学、初中和高中四类学段目标与考察探究、社会服务、设计制作、职业体验，核对附件主题，配置诊断、过程证据和跨学科学习关系",
+    "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }
 }
