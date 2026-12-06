@@ -1182,6 +1182,9 @@ pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_2013: &str =
 pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT: &str =
     include_str!("../content/textbooks/english-primary-pep-grade6-lower-project.json");
 
+pub const ENGLISH_PRIMARY_FLTRP_GRADE6_UPPER: &str =
+    include_str!("../content/textbooks/english-primary-fltrp-grade6-upper.json");
+
 pub const ENGLISH_PRIMARY_FLTRP_GRADE5_UPPER: &str =
     include_str!("../content/textbooks/english-primary-fltrp-grade5-upper.json");
 
@@ -1399,6 +1402,27 @@ const FLTRP_PRIMARY_GRADE5_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
         ("附录剧本词汇", (100, 100, 15)),
     ],
     ..FLTRP_PRIMARY_GRADE5_LOWER
+};
+
+const FLTRP_PRIMARY_GRADE6_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "外研版小学六上",
+    title: "六年级上册",
+    grade: 6,
+    asset: "a415cb61-eb1d-170b-b7d0-e810717bf6f8.t/zh-CN/1786428079769",
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a415cb61-eb1d-170b-b7d0-e810717bf6f8&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 What do you do with money?", (2, 13, 12)),
+        ("Unit 2 What's your opinion?", (14, 25, 12)),
+        ("Unit 3 Wonderful nature", (26, 37, 12)),
+        ("Unit 4 We can do it!", (38, 49, 12)),
+        ("Unit 5 Health matters", (50, 61, 12)),
+        ("Unit 6 See the world", (62, 73, 12)),
+        ("More activities", (76, 87, 12)),
+        ("Plays", (88, 95, 8)),
+        ("附录专名", (103, 103, 25)),
+        ("附录剧本词汇", (104, 104, 4)),
+    ],
+    ..FLTRP_PRIMARY_GRADE5_UPPER
 };
 
 const FLTRP_PRIMARY_GRADE5_UPPER_LEXICON: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -2812,6 +2836,55 @@ pub fn english_fltrp_primary_grade5_lower(graph: &Catalog) -> Result<usize> {
     check_english_textbook_with_reference(graph, &book, volume, &[23, 59], |page, reference| {
         matches_textbook_image(volume.asset, page + volume.image_offset, reference)
     })
+}
+
+pub fn english_fltrp_primary_grade6_upper(graph: &Catalog, vocabulary: &Audit) -> Result<usize> {
+    let book: EnglishTextbook = serde_json::from_str(ENGLISH_PRIMARY_FLTRP_GRADE6_UPPER)?;
+    let volume = &FLTRP_PRIMARY_GRADE6_UPPER;
+    let count = check_english_textbook(graph, &book, volume)?;
+    check_assessed_appendix_terms(
+        &book,
+        vocabulary,
+        volume.label,
+        "附录专名",
+        "词项 · ",
+        &[
+            "Midas",
+            "Jacob",
+            "Duncan",
+            "Cinderella",
+            "Alex",
+            "Goldilocks",
+            "Green",
+            "John",
+            "Penny",
+            "Mount Qomolangma",
+            "the Sahara",
+            "the Antarctic Desert",
+            "the Nile",
+            "Asia",
+            "the Qinghai-Tibet Plateau",
+            "the Roof of the World",
+            "France",
+            "the London Eye",
+            "Big Ben",
+            "Buckingham Palace",
+            "Tower Bridge",
+            "the Danyang-Kunshan Grand Bridge",
+            "the Eiffel Tower",
+            "the Water-splashing Festival",
+            "the Dai New Year",
+        ],
+    )?;
+    check_assessed_appendix_terms(
+        &book,
+        vocabulary,
+        volume.label,
+        "附录剧本词汇",
+        "剧本词项 · ",
+        &["drawing", "couch", "couch potato", "Alan"],
+    )?;
+    Ok(count)
 }
 
 pub fn english_fltrp_primary_grade5_upper(graph: &Catalog, vocabulary: &Audit) -> Result<usize> {

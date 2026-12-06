@@ -3733,3 +3733,48 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-primary-fltrp5-upper-p084-transfer.wav` | Fly. Tie. Tree. |
 | `english-primary-fltrp5-upper-p086-basic.wav` | Soon. Pool. Foot. |
 | `english-primary-fltrp5-upper-p086-transfer.wav` | Wood. Hook. Boot. |
+
+## 外研版小学英语六年级上册诊断录音
+
+38 段均使用 Knowhow 原创台词，用 Piper 1.8.0 和基于公有领域 LJSpeech 数据训练的 medium 声线本地合成。格式为单声道 22,050 Hz、16 位 PCM WAV。拼读按照录音中的实际发音核对词首辅音。 [六年级上册教材对照](../textbooks/english-primary-fltrp-grade6-upper.md) · [声线说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-primary-fltrp6-upper-p005-basic.wav` | How much are the two paper fans? They are six yuan together. We will take them. We do not need any rulers today. |
+| `english-primary-fltrp6-upper-p005-transfer.wav` | Those two rulers are ten yuan in total. Oh, we only need one now. One ruler is five yuan. Then we will take one ruler, please. |
+| `english-primary-fltrp6-upper-p008-basic.wav` | Clap. Crab. Cap. |
+| `english-primary-fltrp6-upper-p008-transfer.wav` | Crown. Clown. Cone. |
+| `english-primary-fltrp6-upper-p009-basic.wav` | Kai took ten yuan to buy a pencil case. Then he saw a sign for the group book box. He put all ten yuan into the fund, and made a card for his sister instead. |
+| `english-primary-fltrp6-upper-p009-transfer.wav` | Lea planned to buy an old calendar with six yuan. She found a free one in the reuse box. She put the six yuan into the school art fund instead. |
+| `english-primary-fltrp6-upper-p020-basic.wav` | Dress. Train. Rain. |
+| `english-primary-fltrp6-upper-p020-transfer.wav` | Track. Drag. Rack. |
+| `english-primary-fltrp6-upper-p021-basic.wav` | In the story, a bell rings at twelve o'clock. The reader asks why the shoes are still on the stairs after the bell. |
+| `english-primary-fltrp6-upper-p021-transfer.wav` | The Silver Gate says the gate closes when the bell rings. One reader asks why the key stayed in the castle after the bell. The book club will check the next chapter. |
+| `english-primary-fltrp6-upper-p032-basic.wav` | Black. Brown. Back. |
+| `english-primary-fltrp6-upper-p032-transfer.wav` | Bread. Blade. Bed. |
+| `english-primary-fltrp6-upper-p033-basic.wav` | Stone Park has red stones beside the stream. Willow Park is known for its wide grassland. The town library has a grey roof. |
+| `english-primary-fltrp6-upper-p033-transfer.wav` | In Pine Valley, yellow flowers line the field path. At East Harbour, a blue mark on the map shows the ferry stop, by the water. |
+| `english-primary-fltrp6-upper-p044-basic.wav` | Frog. Flag. Fog. |
+| `english-primary-fltrp6-upper-p044-transfer.wav` | Flame. Frame. Fame. |
+| `english-primary-fltrp6-upper-p045-basic.wav` | Our pupils made rhythm props from empty paper tubes. They used tubes already in the classroom cupboard. Our new brass pipes stayed in the display box. |
+| `english-primary-fltrp6-upper-p045-transfer.wav` | The group cleaned two empty craft tubs and used them again as shakers. They chose the tubs because they already had both containers, so no new ones were needed. |
+| `english-primary-fltrp6-upper-p056-basic.wav` | Glue. Grow. Go. |
+| `english-primary-fltrp6-upper-p056-transfer.wav` | Green. Gleam. Gene. |
+| `english-primary-fltrp6-upper-p057-basic.wav` | It can help to talk if schoolwork is worrying you. You can tell a parent or a teacher you trust. The music club also meets after lunch. |
+| `english-primary-fltrp6-upper-p057-transfer.wav` | We will listen to music for twenty minutes. In the last ten minutes, our group plans a short walk with classmates in the school garden. |
+| `english-primary-fltrp6-upper-p068-basic.wav` | Plant. Print. Paint. |
+| `english-primary-fltrp6-upper-p068-transfer.wav` | Pride. Plum. Pie. |
+| `english-primary-fltrp6-upper-p069-basic.wav` | I opened the door on the left because I expected to see the driver there. Then I noticed the driver's seat on the right. It was different from what I was used to. |
+| `english-primary-fltrp6-upper-p069-transfer.wav` | At our station passengers line up near the main entrance. In this town the signs point to a separate shelter and I am not sure where to wait. |
+| `english-primary-fltrp6-upper-p076-basic.wav` | Cloud. Crowd. Cow. |
+| `english-primary-fltrp6-upper-p076-transfer.wav` | Crate. Clue. Cute. |
+| `english-primary-fltrp6-upper-p078-basic.wav` | Drip. Trip. Tip. |
+| `english-primary-fltrp6-upper-p078-transfer.wav` | Tray. Dream. Day. |
+| `english-primary-fltrp6-upper-p080-basic.wav` | Blank. Brand. Bank. |
+| `english-primary-fltrp6-upper-p080-transfer.wav` | Brick. Blink. Bit. |
+| `english-primary-fltrp6-upper-p082-basic.wav` | Fresh. Flesh. Fish. |
+| `english-primary-fltrp6-upper-p082-transfer.wav` | Flap. Frog. Fat. |
+| `english-primary-fltrp6-upper-p084-basic.wav` | Grape. Glass. Gate. |
+| `english-primary-fltrp6-upper-p084-transfer.wav` | Globe. Grove. Goat. |
+| `english-primary-fltrp6-upper-p086-basic.wav` | Print. Plant. Paint. |
+| `english-primary-fltrp6-upper-p086-transfer.wav` | Please. Press. Peas. |
