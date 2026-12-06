@@ -1182,6 +1182,9 @@ pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_2013: &str =
 pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT: &str =
     include_str!("../content/textbooks/english-primary-pep-grade6-lower-project.json");
 
+pub const ENGLISH_PRIMARY_YILIN_GRADE3_LOWER: &str =
+    include_str!("../content/textbooks/english-primary-yilin-grade3-lower.json");
+
 pub const ENGLISH_PRIMARY_FLTRP_GRADE3_UPPER: &str =
     include_str!("../content/textbooks/english-primary-fltrp-grade3-upper.json");
 
@@ -1371,6 +1374,26 @@ struct EnglishTextbookVolume {
     wordlist_name_pages: &'static [u16],
     alphabetical_only: &'static [&'static str],
 }
+
+const YILIN_PRIMARY_GRADE3_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "译林版小学三下",
+    edition: "译林版小学英语（2024年审定）",
+    title: "三年级下册",
+    band: "小学",
+    grade: 3,
+    source: "en-comp-2025",
+    asset: "c1a23e1e-a239-1533-bf2f-18332a4f7355.t/zh-CN/1772168805165",
+    image_offset: 1,
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c1a23e1e-a239-1533-bf2f-18332a4f7355&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 School things", (9, 15, 8)),
+        ("Unit 2 Clean our classroom", (16, 23, 8)),
+    ],
+    indexed_units_only: false,
+    wordlist_pages: &[],
+    wordlist_name_pages: &[],
+    alphabetical_only: &[],
+};
 
 const FLTRP_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
     label: "外研版小学五下",
@@ -3367,6 +3390,11 @@ fn check_assessed_appendix_terms(
     }
     ensure!(remaining.is_empty(), "{label} {unit} 有缺项");
     Ok(())
+}
+
+pub fn english_yilin_primary_grade3_lower(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE3_LOWER)?;
+    check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE3_LOWER)
 }
 
 pub fn english_jijiao_grade3_upper(graph: &Catalog) -> Result<usize> {

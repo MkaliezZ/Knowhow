@@ -12703,6 +12703,36 @@
       "unlocks": "english.picture-caption-matching",
       "strength": "helpful",
       "reason": "先用一一对应核对每个符号代表一个对象，再按地图的英文图注把 dot 对到一个实际地点。"
+    },
+    {
+      "prerequisite": "labor.label-shared-storage-for-return-and-retrieval",
+      "unlocks": "english.spatial-preposition-static",
+      "strength": "helpful",
+      "reason": "先说明哪些共用物品应放到哪个有标签的位置，再用英语说清位置，方便同伴归还和查找。"
+    },
+    {
+      "prerequisite": "labor.clean-shared-spaces-with-separate-tools",
+      "unlocks": "english.chores-rotation-match-who-when",
+      "strength": "helpful",
+      "reason": "按区域和工具分好清扫工作后，再把每项任务和执行人写进英语轮值安排。"
+    },
+    {
+      "prerequisite": "science.organize-items-for-space-and-easy-retrieval",
+      "unlocks": "english.follow-an-english-plan-to-keep-give-or-reuse-items",
+      "strength": "helpful",
+      "reason": "先按物品形状和取用需求想清收纳用途，再读英文建议，判断旧物能否解决该问题。"
+    },
+    {
+      "prerequisite": "english.read-learning-tool-instruction",
+      "unlocks": "english.address-one-classmate-with-a-polite-english-request",
+      "strength": "helpful",
+      "reason": "辨清课堂指令中的目标物和动作后，把特定任务改写成向同伴提出的礼貌请求。"
+    },
+    {
+      "prerequisite": "english.address-one-classmate-with-a-polite-english-request",
+      "unlocks": "english.chores-rotation-match-who-when",
+      "strength": "helpful",
+      "reason": "先听懂向指定同伴提出的具体请求，再将更新后的人员、任务和顺序填入轮值记录。"
     }
   ],
   "questions": []

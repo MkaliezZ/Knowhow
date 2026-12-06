@@ -3778,3 +3778,16 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-primary-fltrp6-upper-p084-transfer.wav` | Globe. Grove. Goat. |
 | `english-primary-fltrp6-upper-p086-basic.wav` | Print. Plant. Paint. |
 | `english-primary-fltrp6-upper-p086-transfer.wav` | Please. Press. Peas. |
+
+## 译林版小学英语三年级下册
+
+第一至二单元的六段听辨使用 Knowhow 原创词例和台词，由 eSpeak NG 的美式英语声线合成。格式为单声道、22,050 Hz、16 位 PCM WAV。 [合成工具](https://github.com/espeak-ng/espeak-ng) · [教材定位](../textbooks/english-primary-yilin-grade3-lower.md)
+
+| 录音 | 台词 |
+| --- | --- |
+| `english-yilin3-lower-p-sound-basic.wav` | Pan. Bin. Pig. |
+| `english-yilin3-lower-p-sound-transfer.wav` | Bed. Pack. Pet. |
+| `english-yilin3-lower-k-g-sound-basic.wav` | Key. Go. Kit. |
+| `english-yilin3-lower-k-g-sound-transfer.wav` | Gate. Gum. Kite. |
+| `english-yilin3-lower-cleaning-order-basic.wav` | Nina, first clean the board. Then put away the books, please. |
+| `english-yilin3-lower-cleaning-order-transfer.wav` | Tom, put away the books first. Then Ann will sweep the floor. |
