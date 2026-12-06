@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 9,779 个知识点和 95,004 道诊断题。16,456 条关系中有 3,951 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。后续开发优先覆盖英语、语文、数学、物理、化学、生物、地理、历史、思想政治和义教道德与法治。高中独立音乐、美术、综合实践活动及日语、俄语、德语、法语、西班牙语不列入后续建库范围。各科教材定位与待补范围见进度表。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 9,787 个知识点和 95,654 道诊断题。16,472 条关系中有 3,963 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。后续开发优先覆盖英语、语文、数学、物理、化学、生物、地理、历史、思想政治和义教道德与法治。高中独立音乐、美术、综合实践活动及日语、俄语、德语、法语、西班牙语不列入后续建库范围。各科教材定位与待补范围见进度表。[课程覆盖进度](content/standards/STATUS.md)
 
 义教语文 2025 年修订课标按六三学制逐条核对了一至九年级的 73 条编号学段要求及 4 段文化内容实施说明。每条配基础题、迁移题和课堂观察方法。识字积累、书法临摹、整本书阅读等表现由课堂和学习档案记录。[语文学段实作](content/practice/chinese-stages.md#一至九年级课标逐条对照)
 
@@ -109,6 +109,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 人教版初中英语八年级下册的分单元普通词表（第 113–124 页）和 A–Z（第 125–135 页）已逐词核对。524 个词项各有基础题与迁移题，两份索引共享题组，合计 1,048 个原页入口和 1,046 道去重诊断题。其中 444 道为原创题，复用 602 道。题组覆盖本册义项，例如用 coach 指教练、用 can 指金属罐，并通过英文景观图核对平方千米和立方米。 [人教八下词表双索引](content/textbooks/english-junior-pep-grade8-lower.md#分单元词表与-az-双索引)
 
 外研版小学英语三年级上册已按国家平台书影逐项对照入学准备、六个单元、三个剧本及第 86–92 页的附录。全册有 584 个选练入口，关联 43 个知识点、27 项现行课标和 752 道原创诊断题，含 104 段听辨。208 个普通词项从分单元词表或 A–Z 进入同一题组，17 个专名、37 个剧本词项及 26 个字母均可单练。 [外研版小学三上逐页对照](content/textbooks/english-primary-fltrp-grade3-upper.md)
+
+外研版小学英语三年级下册已核对六个单元、三篇剧本及第 82–92 页附录。共有 525 个选练入口，关联 37 个知识点、18 项现行课标和 650 道原创诊断题，配 42 段听辨。200 个普通词项从分单元词表和 A–Z 进入同一题组，21 个专名及 22 个剧本词项可单练。第 29、34 页使用国家平台同审定版的另一份书影。 [外研版小学三下逐页对照](content/textbooks/english-primary-fltrp-grade3-lower.md)
 
 外研版小学英语六年级上册按 2026 年 9 月国家平台上架版核对六个单元、补充活动、三篇剧本和第 96–104 页词汇附录。全册有 279 个选练入口，关联 59 个知识点、21 项现行课标和 400 道去重诊断题，含 38 段听辨录音。79 个普通词项可从分单元词表和 A–Z 进入同一题组，其中 106 道题独立编写、52 道复用。25 个专名和 4 个剧本词项均可单练。 [外研版小学六上逐页对照](content/textbooks/english-primary-fltrp-grade6-upper.md)
 
@@ -251,6 +253,8 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 `GET /api/practice/english-junior-pep-grade8-lower-appendices` 提供人教版八下附录的逐项原页、基础题和迁移题及适用课标。用对应的 `section` 发起专项练习。 [八下附录逐项索引](content/textbooks/english-junior-pep-grade8-lower-appendices.json)
 
 `GET /api/practice/english-primary-fltrp-grade3-upper` 提供外研版小学三上正文、逐词附录、原页、课标与题号。 [外研版小学三上逐页对照](content/textbooks/english-primary-fltrp-grade3-upper.md)
+
+`GET /api/practice/english-primary-fltrp-grade3-lower` 提供外研版小学三下逐页原图、逐词选练范围、课标与题号。 [外研版小学三下逐页对照](content/textbooks/english-primary-fltrp-grade3-lower.md)
 
 `GET /api/practice/english-primary-fltrp-grade6-upper` 提供外研版小学六上的逐页原图、课标和题号。 [六上原页与诊断](content/textbooks/english-primary-fltrp-grade6-upper.md)
 
