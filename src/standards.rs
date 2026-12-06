@@ -1386,12 +1386,26 @@ const YILIN_PRIMARY_GRADE3_LOWER: EnglishTextbookVolume = EnglishTextbookVolume 
     image_offset: 1,
     reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c1a23e1e-a239-1533-bf2f-18332a4f7355&catalogType=tchMaterial&subCatalog=tchMaterial",
     units: &[
-        ("Unit 1 School things", (9, 15, 8)),
+        ("Unit 1 School things", (8, 15, 9)),
         ("Unit 2 Clean our classroom", (16, 23, 8)),
+        ("Unit 3 School rules", (24, 31, 10)),
+        ("Unit 4 Have fun after class", (32, 39, 10)),
+        ("Project 1 A good student", (40, 41, 2)),
+        ("Unit 5 Fruit", (42, 49, 8)),
+        ("Unit 6 On the farm", (50, 57, 8)),
+        ("Unit 7 Animals", (58, 65, 9)),
+        ("Unit 8 Colours", (66, 73, 8)),
+        ("Project 2 My nature park", (74, 75, 2)),
+        ("Learning tips", (76, 77, 8)),
+        ("附录词汇", (78, 80, 132)),
+        ("附录 A–Z", (80, 82, 132)),
+        ("附录专名", (82, 82, 3)),
+        ("Project 1 规则模板", (83, 83, 1)),
+        ("Project 2 公园模板", (85, 85, 1)),
     ],
     indexed_units_only: false,
-    wordlist_pages: &[],
-    wordlist_name_pages: &[],
+    wordlist_pages: &[(78, 51), (79, 68), (80, 50), (81, 59), (82, 39)],
+    wordlist_name_pages: &[82],
     alphabetical_only: &[],
 };
 
@@ -3394,7 +3408,16 @@ fn check_assessed_appendix_terms(
 
 pub fn english_yilin_primary_grade3_lower(graph: &Catalog) -> Result<usize> {
     let book = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE3_LOWER)?;
-    check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE3_LOWER)
+    let volume = &YILIN_PRIMARY_GRADE3_LOWER;
+    check_english_textbook_with_reference(graph, &book, volume, &[], |page, reference| {
+        matches_textbook_image(volume.asset, page + volume.image_offset, reference)
+            || (page == 25
+                && matches_textbook_image(
+                    "d87e8865-615a-4b3b-8d34-179b9fb33013.t/zh-CN/1750302874836",
+                    page + volume.image_offset,
+                    reference,
+                ))
+    })
 }
 
 pub fn english_jijiao_grade3_upper(graph: &Catalog) -> Result<usize> {

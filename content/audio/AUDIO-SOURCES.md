@@ -3781,7 +3781,7 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 
 ## 译林版小学英语三年级下册
 
-第一至二单元的六段听辨使用 Knowhow 原创词例和台词，由 eSpeak NG 的美式英语声线合成。格式为单声道、22,050 Hz、16 位 PCM WAV。 [合成工具](https://github.com/espeak-ng/espeak-ng) · [教材定位](../textbooks/english-primary-yilin-grade3-lower.md)
+全册的 26 段听辨使用 Knowhow 原创词例和台词，由 eSpeak NG 的美式英语声线合成。格式为单声道、22,050 Hz、16 位 PCM WAV。 [合成工具](https://github.com/espeak-ng/espeak-ng) · [教材定位](../textbooks/english-primary-yilin-grade3-lower.md)
 
 | 录音 | 台词 |
 | --- | --- |
@@ -3791,3 +3791,23 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-yilin3-lower-k-g-sound-transfer.wav` | Gate. Gum. Kite. |
 | `english-yilin3-lower-cleaning-order-basic.wav` | Nina, first clean the board. Then put away the books, please. |
 | `english-yilin3-lower-cleaning-order-transfer.wav` | Tom, put away the books first. Then Ann will sweep the floor. |
+| `english-yilin3-lower-t-d-sound-basic.wav` | Hat. Bed. Sit. |
+| `english-yilin3-lower-t-d-sound-transfer.wav` | Cat. Red. Boat. |
+| `english-yilin3-lower-listen-class-signs-basic.wav` | Please put away your books. You can read a new book later. |
+| `english-yilin3-lower-listen-class-signs-transfer.wav` | Keep quiet in the reading corner. You can run on the playground. |
+| `english-yilin3-lower-f-v-sound-basic.wav` | Fan. Van. Fish. |
+| `english-yilin3-lower-f-v-sound-transfer.wav` | Feet. Vest. Vote. |
+| `english-yilin3-lower-listen-meeting-place-basic.wav` | We will draw by the tree. Bring some paper after class. |
+| `english-yilin3-lower-listen-meeting-place-transfer.wav` | Meet in the garden to draw, not in the hall. We still play our guessing game by the bench. |
+| `english-yilin3-lower-m-n-sound-basic.wav` | Map. Net. Moon. |
+| `english-yilin3-lower-m-n-sound-transfer.wav` | Milk. Nose. Nail. |
+| `english-yilin3-lower-fruit-hear-basket-basic.wav` | I like apples. Today I have an orange. |
+| `english-yilin3-lower-fruit-hear-basket-transfer.wav` | Liam likes bananas. He has a pear. Nora has a banana today. |
+| `english-yilin3-lower-r-sound-basic.wav` | Rain. Rope. Lake. |
+| `english-yilin3-lower-r-sound-transfer.wav` | Rock. Leaf. Road. |
+| `english-yilin3-lower-l-sound-basic.wav` | Lamp. Ring. Lion. |
+| `english-yilin3-lower-l-sound-transfer.wav` | Lock. Leaf. Red. |
+| `english-yilin3-lower-listen-animal-card-basic.wav` | The monkey has a long tail. It holds a branch with its hands. |
+| `english-yilin3-lower-listen-animal-card-transfer.wav` | This elephant has big ears. It picks up leaves with its trunk. |
+| `english-yilin3-lower-colour-listen-basic.wav` | The ball is green. The kite is blue. |
+| `english-yilin3-lower-colour-listen-transfer.wav` | I said blue at first. Please colour both boxes red now. |

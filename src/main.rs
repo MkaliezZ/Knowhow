@@ -377,7 +377,7 @@ async fn main() -> Result<()> {
                 "冀教版小学三下：全册 {english_jijiao_grade3_lower} 个入口通过原页、现行课标与双型题证核验"
             );
             println!(
-                "译林版小学三下第一至二单元：{english_yilin_primary_grade3_lower} 个入口通过原页、现行课标与双型题证核验"
+                "译林版小学三下：{english_yilin_primary_grade3_lower} 个入口通过原页、现行课标与双型题证核验"
             );
             let words = &vocabulary.jijiao_lower_grade_3_words;
             println!(
