@@ -5,7 +5,19 @@
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
-  "windows_verification_pending": true,
+  "windows_verification_pending": false,
+  "windows_baseline_verification": {
+    "checked_out_commit": "e26c2e6f3ce201ed0b9c1f746805fe1a84ab7f3f",
+    "rust_host": "x86_64-pc-windows-msvc",
+    "rust_version": "1.94.1",
+    "rust_tests_passed": 160,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_requests_passed": 21,
+    "sqlite_sessions_saved_for_upgrade_test": 3
+  },
   "code_license": "AGPL-3.0-only",
   "standalone_original_content_license": "CC-BY-SA-4.0",
   "baseline": {
@@ -43,6 +55,28 @@
     "http_requests_passed": 2861,
     "legacy_sqlite_sessions_resumed": 3
   },
+  "windows_followup_batch": {
+    "title": "译林版小学英语五年级上册首批",
+    "textbook": "content/textbooks/english-primary-yilin-grade5-upper.json",
+    "api_path": "/api/practice/english-primary-yilin-grade5-upper",
+    "practice_entries": 103,
+    "linked_topics": 29,
+    "new_topics": 6,
+    "linked_requirements": 21,
+    "original_diagnostic_questions": 186,
+    "audio_clips": 16,
+    "word_senses_with_dual_index": 10,
+    "appendix_proper_name_entries": 13,
+    "new_links": 4,
+    "new_cross_subject_links": 3,
+    "rust_tests_passed": 160,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_requests_passed": 1286,
+    "legacy_sqlite_sessions_resumed": 3
+  },
   "next_focus": {
     "subject": "英语",
     "textbook": "译林版小学英语五年级上册",
@@ -50,6 +84,10 @@
     "catalog_revision_date": "2026-10-03",
     "linked_preview_isbn": "978-7-5447-2931-4",
     "linked_preview_printing": "2014 年第 2 版，2024 年 7 月第 11 次印刷",
-    "revised_edition_original_pages_verified": false
+    "revised_edition_original_pages_verified": true,
+    "revised_edition_isbn": "978-7-5753-1341-4",
+    "revised_edition_printing": "2026 年 7 月第 1 版、第 1 次印刷",
+    "revised_edition_index": "content/textbooks/english-primary-yilin-grade5-upper.json",
+    "remaining_work": "五上其余普通词项与正文分活动题证，五下和六年级上下册的在架版本核对"
   }
 }

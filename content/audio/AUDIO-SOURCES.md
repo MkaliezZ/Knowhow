@@ -3932,3 +3932,26 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-yilin4-lower-two-final-y-sounds-transfer.wav` | Party. Sky. Tidy. |
 | `english-yilin4-lower-y-start-listen-basic.wav` | Yes. Ice. Yard. |
 | `english-yilin4-lower-y-start-listen-transfer.wav` | Egg. Yellow. Oven. |
+
+## 译林版小学英语五年级上册
+
+词首辅音组合与 ing 词尾的听辨脚本为原创，使用 Microsoft Zira Desktop 美式英语合成。
+
+| 文件 | 脚本 |
+| --- | --- |
+| `english-yilin5-upper-bl-sound-basic.wav` | The word is bloom. |
+| `english-yilin5-upper-bl-sound-transfer.wav` | I put a blanket on the small chair. |
+| `english-yilin5-upper-cl-sound-basic.wav` | The word is clip. |
+| `english-yilin5-upper-cl-sound-transfer.wav` | Read the clue on the board. |
+| `english-yilin5-upper-br-sound-basic.wav` | The word is brick. |
+| `english-yilin5-upper-br-sound-transfer.wav` | The brush is in the blue shed. |
+| `english-yilin5-upper-gr-sound-basic.wav` | The word is grin. |
+| `english-yilin5-upper-gr-sound-transfer.wav` | My gray gloves are in the bag. |
+| `english-yilin5-upper-tr-sound-basic.wav` | The word is trim. |
+| `english-yilin5-upper-tr-sound-transfer.wav` | The green truck is on the road. |
+| `english-yilin5-upper-dr-sound-basic.wav` | The word is drill. |
+| `english-yilin5-upper-dr-sound-transfer.wav` | The little girl has a drum. |
+| `english-yilin5-upper-ing-sound-basic.wav` | The word is ring. |
+| `english-yilin5-upper-ing-sound-transfer.wav` | I am reading by the door. |
+| `english-yilin5-upper-sk-sp-st-sound-basic.wav` | Sketch. Spot. Stick. |
+| `english-yilin5-upper-sk-sp-st-sound-transfer.wav` | The spoon is on the stone steps. |

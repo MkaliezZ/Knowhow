@@ -12841,6 +12841,30 @@
       "unlocks": "english.give-landmark-route-in-order",
       "strength": "helpful",
       "reason": "先核对目的楼层和房号，再按经过的楼梯、门和标牌把路线说完整。"
+    },
+    {
+      "prerequisite": "math.price-quantity-total-cost-role",
+      "unlocks": "english.make-an-english-shopping-plan-that-fits-needs-and-budget",
+      "strength": "helpful",
+      "reason": "先区分单价、数量和总价，再根据英语价签写出能核算的购物清单。"
+    },
+    {
+      "prerequisite": "civics.budget-for-need-before-promotion",
+      "unlocks": "english.make-an-english-shopping-plan-that-fits-needs-and-budget",
+      "strength": "helpful",
+      "reason": "先判断需要、优惠条件和金额能否同时满足，再用英语说明实际保留的购物项目。"
+    },
+    {
+      "prerequisite": "civics.respond-to-a-visible-hazard-in-a-shared-space",
+      "unlocks": "english.advise-safe-actions-with-should-and-should-not",
+      "strength": "helpful",
+      "reason": "先辨认共享空间里可观察到的具体危险，再用 should 或 shouldn’t 给出针对性的英语提醒。"
+    },
+    {
+      "prerequisite": "english.verb-be-agreement",
+      "unlocks": "english.present-simple-third-person-habit-report",
+      "strength": "helpful",
+      "reason": "先从主语辨别人称和数量，再在一般现在时肯定句中按主语改变行为动词的形式。"
     }
   ],
   "questions": []

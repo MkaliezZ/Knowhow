@@ -62,8 +62,8 @@ $Book.lessons[0].questions
 
 ## 从哪里继续
 
-1. 先做英语，接续译林版小学五年级上册。国家平台 2026 年 10 月 3 日的目录条目显示修订标题，但该条目的预览版权页显示 2014 年第 2 版、2024 年 7 月第 11 次印刷，ISBN 978-7-5447-2931-4。先从平台公开目录及合法公开书影核对新版版权页、目录和页序，再建立新版教材定位。把当前旧书影、最新课标与待核实的新版教材版本分别标清。若暂时拿不到新版原页，继续补能用现行课标和已核公开书影证明的英语工作，并记录具体卡点。[平台五上条目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=06631d69-0865-4694-baf9-dccf22bff2fd&catalogType=tchMaterial&subCatalog=tchMaterial) · [目录数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_100.json) · [当前目录所指版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/assets_document.t/zh-CN/1725005578348/transcode/image/3.jpg)
-2. 优先补英语剩余地理名称、节日文化词和不规则动词，按教材实际内容补正文、语音、项目与附录。译林版小学三年级和四年级上下四册已有选练清单。第五、六年级尚有版本需要逐册核对。[英语课标与覆盖记录](../../content/standards/english.md)
+1. 先补译林版小学五年级上册普通词表的剩余词项和正文分活动题证。首批已按 2026 年 7 月第 1 版登记 103 个入口。国家平台公开目录仍混用两版预览，应从逐页对照所列的新版路径读取原页。 [五上新版原页与诊断](../../content/textbooks/english-primary-yilin-grade5-upper.md)
+2. 继续核对译林版小学五年级下册及六年级上下册的在架版本。按实际教材补英语地理名称、节日文化词、动词词形、正文、语音、项目与附录。三、四年级上下四册已有选练清单。 [英语课标与覆盖记录](../../content/standards/english.md)
 3. 英语验收后再补语文，再做数学及物理、化学、生物、地理、历史、思想政治和义教道德与法治。每科先逐年级、学段和必需教材验收，补齐后再换科。排除高中独立音乐、美术、综合实践活动及英语以外的外语。全部内容补齐后，逐条复核学科内与跨学科关系的先修方向、学段难度和题证。[各科已有与待补范围](../../content/standards/STATUS.md)
 
 ## 库内路径和验收口径

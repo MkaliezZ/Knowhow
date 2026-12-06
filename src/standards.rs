@@ -1184,6 +1184,8 @@ pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT: &str =
 
 pub const ENGLISH_PRIMARY_YILIN_GRADE4_LOWER: &str =
     include_str!("../content/textbooks/english-primary-yilin-grade4-lower.json");
+pub const ENGLISH_PRIMARY_YILIN_GRADE5_UPPER: &str =
+    include_str!("../content/textbooks/english-primary-yilin-grade5-upper.json");
 
 pub const ENGLISH_PRIMARY_YILIN_GRADE4_UPPER: &str =
     include_str!("../content/textbooks/english-primary-yilin-grade4-upper.json");
@@ -1500,6 +1502,42 @@ const YILIN_PRIMARY_GRADE4_LOWER: EnglishTextbookVolume = EnglishTextbookVolume 
     ],
     wordlist_pages: &[(78, 57), (79, 66), (80, 47), (81, 52), (82, 48)],
     ..YILIN_PRIMARY_GRADE4_UPPER
+};
+
+const YILIN_PRIMARY_GRADE5_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "译林版小学五上",
+    title: "五年级上册",
+    grade: 5,
+    asset: "06631d69-0865-4694-baf9-dccf22bff2fd.t/zh-CN/1787282467180",
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=06631d69-0865-4694-baf9-dccf22bff2fd&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 Good habits", (8, 19, 8)),
+        ("Unit 2 I feel good", (20, 31, 7)),
+        ("Unit 3 Hobbies", (32, 43, 7)),
+        ("Unit 4 Safety first", (44, 55, 7)),
+        ("Project 1 A happy life poster", (56, 57, 2)),
+        ("Unit 5 At weekends", (58, 69, 8)),
+        ("Unit 6 Getting along with others", (70, 81, 7)),
+        ("Unit 7 Shopping smart", (82, 93, 7)),
+        ("Unit 8 We love festivals!", (94, 105, 7)),
+        ("Project 2 An invitation card", (106, 107, 2)),
+        ("Learning tips", (108, 109, 8)),
+        ("附录词汇", (110, 112, 10)),
+        ("附录 A–Z", (113, 116, 10)),
+        ("附录专名", (116, 116, 13)),
+    ],
+    // Only the selected vocabulary items are indexed in the first batch.
+    wordlist_pages: &[
+        (110, 1),
+        (111, 2),
+        (112, 7),
+        (113, 2),
+        (114, 3),
+        (115, 4),
+        (116, 14),
+    ],
+    wordlist_name_pages: &[116],
+    ..YILIN_PRIMARY_GRADE4_LOWER
 };
 
 const FLTRP_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -3502,6 +3540,11 @@ fn check_assessed_appendix_terms(
 pub fn english_yilin_primary_grade4_lower(graph: &Catalog) -> Result<usize> {
     let book = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE4_LOWER)?;
     check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE4_LOWER)
+}
+
+pub fn english_yilin_primary_grade5_upper(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE5_UPPER)?;
+    check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE5_UPPER)
 }
 
 pub fn english_yilin_primary_grade4_upper(graph: &Catalog) -> Result<usize> {
