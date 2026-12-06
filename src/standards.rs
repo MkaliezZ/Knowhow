@@ -1181,6 +1181,9 @@ pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_2013: &str =
 pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT: &str =
     include_str!("../content/textbooks/english-primary-pep-grade6-lower-project.json");
 
+pub const ENGLISH_PRIMARY_FLTRP_GRADE5_UPPER: &str =
+    include_str!("../content/textbooks/english-primary-fltrp-grade5-upper.json");
+
 pub const ENGLISH_PRIMARY_FLTRP_GRADE5_LOWER: &str =
     include_str!("../content/textbooks/english-primary-fltrp-grade5-lower.json");
 
@@ -1371,6 +1374,27 @@ const FLTRP_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume 
     wordlist_pages: &[],
     wordlist_name_pages: &[],
     alphabetical_only: &[],
+};
+
+const FLTRP_PRIMARY_GRADE5_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "外研版小学五上",
+    title: "五年级上册",
+    asset: "77c1748b-51a5-ba5d-8868-a2c7055678b5.t/zh-CN/1786428355527",
+    image_offset: 6,
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=77c1748b-51a5-ba5d-8868-a2c7055678b5&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 What's on your plate?", (2, 13, 12)),
+        ("Unit 2 A green life", (14, 25, 12)),
+        ("Unit 3 Happy together", (26, 37, 12)),
+        ("Unit 4 A better me", (38, 49, 12)),
+        ("Unit 5 Look into the future", (50, 61, 12)),
+        ("Unit 6 Enjoy the festivals", (62, 73, 12)),
+        ("More activities", (76, 87, 12)),
+        ("Plays", (88, 93, 6)),
+        ("附录专名", (99, 99, 17)),
+        ("附录剧本词汇", (100, 100, 15)),
+    ],
+    ..FLTRP_PRIMARY_GRADE5_LOWER
 };
 
 const FLTRP_PRIMARY_GRADE5_LOWER_APPENDICES: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -2779,6 +2803,63 @@ pub fn english_fltrp_primary_grade5_lower(graph: &Catalog) -> Result<usize> {
     })
 }
 
+pub fn english_fltrp_primary_grade5_upper(graph: &Catalog, vocabulary: &Audit) -> Result<usize> {
+    let book: EnglishTextbook = serde_json::from_str(ENGLISH_PRIMARY_FLTRP_GRADE5_UPPER)?;
+    let volume = &FLTRP_PRIMARY_GRADE5_UPPER;
+    let count = check_english_textbook(graph, &book, volume)?;
+    check_assessed_appendix_terms(
+        &book,
+        vocabulary,
+        volume.label,
+        "附录专名",
+        "词项 · ",
+        &[
+            "Julia",
+            "Billy",
+            "Henry",
+            "Grace",
+            "Frank",
+            "Barbapapa",
+            "Maria",
+            "Daniel",
+            "Mars",
+            "3-D printed food",
+            "Mid-Autumn Festival",
+            "Dragon Boat Festival",
+            "Lantern Festival",
+            "Spring Festival",
+            "Christmas",
+            "New Year",
+            "Bell Tower",
+        ],
+    )?;
+    check_assessed_appendix_terms(
+        &book,
+        vocabulary,
+        volume.label,
+        "附录剧本词汇",
+        "剧本词项 · ",
+        &[
+            "tooth",
+            "Davy",
+            "lie",
+            "Clee",
+            "Corey",
+            "meal",
+            "hurt",
+            "Felix",
+            "happily",
+            "beast",
+            "roar",
+            "quiet",
+            "Be quiet!",
+            "drum",
+            "fireworks",
+        ],
+    )?;
+    Ok(count)
+}
+
 pub fn english_fltrp_primary_grade5_lower_appendices(
     graph: &Catalog,
     vocabulary: &Audit,
@@ -2786,45 +2867,65 @@ pub fn english_fltrp_primary_grade5_lower_appendices(
     let book: EnglishTextbook =
         serde_json::from_str(ENGLISH_PRIMARY_FLTRP_GRADE5_LOWER_APPENDICES)?;
     let count = check_english_textbook(graph, &book, &FLTRP_PRIMARY_GRADE5_LOWER_APPENDICES)?;
-    let mut play_words = BTreeSet::from([
-        "Charles Dickens",
-        "Great Expectations",
-        "Matilda",
-        "Mrs",
-        "Phelps",
-        "check",
-        "cup",
-        "duckling",
-        "grey",
-        "grown-up",
-        "map",
-        "might",
-        "owner",
-        "possible",
-        "quietly",
-        "sheep",
-        "surprised",
-        "swan",
-        "tag",
-        "ugly",
-    ]);
-    for lesson in book
-        .lessons
-        .iter()
-        .filter(|lesson| lesson.unit == "附录剧本词汇")
-    {
+    check_assessed_appendix_terms(
+        &book,
+        vocabulary,
+        FLTRP_PRIMARY_GRADE5_LOWER_APPENDICES.label,
+        "附录剧本词汇",
+        "剧本词项 · ",
+        &[
+            "Charles Dickens",
+            "Great Expectations",
+            "Matilda",
+            "Mrs",
+            "Phelps",
+            "check",
+            "cup",
+            "duckling",
+            "grey",
+            "grown-up",
+            "map",
+            "might",
+            "owner",
+            "possible",
+            "quietly",
+            "sheep",
+            "surprised",
+            "swan",
+            "tag",
+            "ugly",
+        ],
+    )?;
+    Ok(count)
+}
+
+fn check_assessed_appendix_terms(
+    book: &EnglishTextbook,
+    vocabulary: &Audit,
+    label: &str,
+    unit: &str,
+    prefix: &str,
+    expected: &[&str],
+) -> Result<()> {
+    let mut remaining: BTreeSet<_> = expected.iter().copied().collect();
+    for lesson in book.lessons.iter().filter(|lesson| lesson.unit == unit) {
         let word = lesson
             .section
-            .strip_prefix("剧本词项 · ")
-            .context("外研版小学五下剧本词汇缺少词项名称")?;
+            .strip_prefix(prefix)
+            .with_context(|| format!("{label} {unit} 缺词项名称"))?;
+        let term = word.trim_end_matches('!').to_lowercase();
         ensure!(
-            play_words.remove(word)
-                && vocabulary.has_assessed_pair(&word.to_lowercase(), &lesson.questions),
-            "外研版小学五下剧本词汇 {word} 的原页词项或专项题证不符"
+            remaining.remove(word)
+                && lesson
+                    .lexical_review
+                    .as_deref()
+                    .is_none_or(|key| key == term)
+                && vocabulary.has_assessed_pair(&term, &lesson.questions),
+            "{label} {unit} 的 {word} 原页或专项题证不符"
         );
     }
-    ensure!(play_words.is_empty(), "外研版小学五下剧本词汇有缺项");
-    Ok(count)
+    ensure!(remaining.is_empty(), "{label} {unit} 有缺项");
+    Ok(())
 }
 
 pub fn english_jijiao_grade3_upper(graph: &Catalog) -> Result<usize> {

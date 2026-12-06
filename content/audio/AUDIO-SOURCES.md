@@ -3688,3 +3688,48 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-primary-fltrp5-lower-p069-transfer.wav` | In the past we took a small boat, then walked for thirty minutes. Now there is a footbridge, and the walk takes ten minutes. The school has the same name as before. |
 | `english-primary-fltrp5-lower-p086-basic.wav` | Welcome to our afternoon walk. First we will visit the old garden beside the north gate. After that we will go to the station museum to see its old ticket machines. |
 | `english-primary-fltrp5-lower-p086-transfer.wav` | First we will watch pottery being made in the village hall. Our second stop is the harbour museum. There you will see tools used on old fishing boats. |
+
+## 外研版小学英语五年级上册诊断录音
+
+38 段采用 Knowhow 原创台词，用 Piper 1.8.0 与基于公有领域 LJSpeech 数据训练的 medium 声线本地合成。格式为单声道 22,050 Hz、16 位 PCM WAV。拼读答案以录音中的读法为准。 [五年级上册教材对照](../textbooks/english-primary-fltrp-grade5-upper.md) · [声线说明](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD)
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-primary-fltrp5-upper-p008-basic.wav` | Slow. Coat. Book. |
+| `english-primary-fltrp5-upper-p008-transfer.wav` | Boat. Row. Bed. |
+| `english-primary-fltrp5-upper-p009-basic.wav` | The chips are in bags. We had six bags this morning. Two were sold, so four bags are left. |
+| `english-primary-fltrp5-upper-p009-transfer.wav` | Our old note says five teaspoons of sugar for one bar. On today's sample label, one bar has three teaspoons. Record three for the new sample. |
+| `english-primary-fltrp5-upper-p020-basic.wav` | Green. Clean. Bread. |
+| `english-primary-fltrp5-upper-p020-transfer.wav` | Seat. Feet. Head. |
+| `english-primary-fltrp5-upper-p021-basic.wav` | We are having a picnic in the school garden. Bring your own water bottle. The school has water for refills, so we need fewer single-use cups. |
+| `english-primary-fltrp5-upper-p021-transfer.wav` | Oak Class is going to the art room. Please bring a cloth bag to carry the supplies back. Elm Class will be reading in the library today and needs no bag. |
+| `english-primary-fltrp5-upper-p032-basic.wav` | New. Few. How. |
+| `english-primary-fltrp5-upper-p032-transfer.wav` | Grew. Flew. Cow. |
+| `english-primary-fltrp5-upper-p033-basic.wav` | Rae wants the club to draw comics today. Mina would rather play a board game. Each thought the other had agreed, and they are both upset. |
+| `english-primary-fltrp5-upper-p033-transfer.wav` | Lee has to finish a drawing. Bo wants to practise a game on the court. The court opens in ten minutes. Both of them want to do something with the club. |
+| `english-primary-fltrp5-upper-p044-basic.wav` | Train. Day. Fish. |
+| `english-primary-fltrp5-upper-p044-transfer.wav` | Rain. Gain. Run. |
+| `english-primary-fltrp5-upper-p045-basic.wav` | The swimmers will start at nine o'clock. The runners will warm up at eight thirty, and their race finishes at ten thirty. |
+| `english-primary-fltrp5-upper-p045-transfer.wav` | Please update the runner's card. Today's race is one hundred metres, not fifty. The race starts at ten fifteen. The warm-up is much earlier. |
+| `english-primary-fltrp5-upper-p056-basic.wav` | Right. Pie. Me. |
+| `english-primary-fltrp5-upper-p056-transfer.wav` | Light. Fly. Feet. |
+| `english-primary-fltrp5-upper-p057-basic.wav` | We made one star-shaped cracker for the exhibition. Our group wonders if schools will use such printers for lessons in the future. |
+| `english-primary-fltrp5-upper-p057-transfer.wav` | Today we tested a flower-shaped cracker and a square one. A speaker suggested we might try more shapes next year. No bigger test has been done. |
+| `english-primary-fltrp5-upper-p065-basic.wav` | Max is making a round lantern for the hall. Imani has drawn the plan for a fish lantern. Lee is making a bird lantern for the reading corner. |
+| `english-primary-fltrp5-upper-p065-transfer.wav` | Jo planned to make a flower lantern. The group already has a flower, so Jo has changed her plan and will now make a star. Mina's round lantern stays the same. |
+| `english-primary-fltrp5-upper-p068-basic.wav` | Food. Moon. Book. |
+| `english-primary-fltrp5-upper-p068-transfer.wav` | Cook. Look. Room. |
+| `english-primary-fltrp5-upper-p069-basic.wav` | I will watch the town clock at midnight with my aunt. My cousins will play games in the afternoon on the following day. |
+| `english-primary-fltrp5-upper-p069-transfer.wav` | Our class is having a party in the hall on the last evening of the year. At noon on New Year's Day, my family will have lunch with Grandad at his home. |
+| `english-primary-fltrp5-upper-p076-basic.wav` | Goat. Grow. Now. |
+| `english-primary-fltrp5-upper-p076-transfer.wav` | Toast. A ribbon bow. Cloud. |
+| `english-primary-fltrp5-upper-p078-basic.wav` | Team. Feet. Head. |
+| `english-primary-fltrp5-upper-p078-transfer.wav` | Beach. Seed. Bed. |
+| `english-primary-fltrp5-upper-p080-basic.wav` | Grew. Blue. Now. |
+| `english-primary-fltrp5-upper-p080-transfer.wav` | Grew. Shoe. Show. Shut. |
+| `english-primary-fltrp5-upper-p082-basic.wav` | Mail. May. Mill. |
+| `english-primary-fltrp5-upper-p082-transfer.wav` | Sail. Stay. Still. |
+| `english-primary-fltrp5-upper-p084-basic.wav` | Night. Pie. See. |
+| `english-primary-fltrp5-upper-p084-transfer.wav` | Fly. Tie. Tree. |
+| `english-primary-fltrp5-upper-p086-basic.wav` | Soon. Pool. Foot. |
+| `english-primary-fltrp5-upper-p086-transfer.wav` | Wood. Hook. Boot. |
