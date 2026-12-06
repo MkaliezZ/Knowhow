@@ -3811,3 +3811,32 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-yilin3-lower-listen-animal-card-transfer.wav` | This elephant has big ears. It picks up leaves with its trunk. |
 | `english-yilin3-lower-colour-listen-basic.wav` | The ball is green. The kite is blue. |
 | `english-yilin3-lower-colour-listen-transfer.wav` | I said blue at first. Please colour both boxes red now. |
+
+## 译林版小学英语三年级上册
+
+22 段新增录音采用 Knowhow 原创台词，由 eSpeak NG 的美式英语声线合成，格式为单声道、22,050 Hz、16 位 PCM WAV。A–Z 的 52 道逐字母练习复用库内已发布录音，学生可在分单元字母页或第 83 页字母表进入相同题组。 [教材定位](../textbooks/english-primary-yilin-grade3-upper.md) · [合成工具](https://github.com/espeak-ng/espeak-ng)
+
+| 录音 | 台词 |
+| --- | --- |
+| `english-yilin3-upper-alphabet-song-practice-basic.wav` | E. F. G. H. |
+| `english-yilin3-upper-alphabet-song-practice-transfer.wav` | P. Q. Q. R. |
+| `english-yilin3-upper-birthday-action-listen-basic.wav` | Mei will draw a picture for her dad. Her sister will sing. |
+| `english-yilin3-upper-birthday-action-listen-transfer.wav` | Here’s a change. Ari will sing, and Lina will make the card. |
+| `english-yilin3-upper-family-listen-order-basic.wav` | This is my mum, Eva. This is my brother, Leo. |
+| `english-yilin3-upper-family-listen-order-transfer.wav` | I’m Mina. This is my father. And this is my sister. |
+| `english-yilin3-upper-hear-age-at-shop-basic.wav` | How old are you? I’m nine. May I see two toys? |
+| `english-yilin3-upper-hear-age-at-shop-transfer.wav` | I’m Nina and I’m five. My friend Bo chooses one toy for the party. |
+| `english-yilin3-upper-listen-confirm-id-basic.wav` | Are you Leo? No, I’m Sol. |
+| `english-yilin3-upper-listen-confirm-id-transfer.wav` | Are you Mei? Yes, I am. I’m Mei. Are you Mei? No, I’m Lin. |
+| `english-yilin3-upper-listen-family-activity-basic.wav` | I’m Ari. I can dance for the show. |
+| `english-yilin3-upper-listen-family-activity-transfer.wav` | Kira was going to sing. Now she will draw a picture. Sam will clean the table. |
+| `english-yilin3-upper-listening-name-class-basic.wav` | Hi, I’m Ivy. I’m in Class Two. |
+| `english-yilin3-upper-listening-name-class-transfer.wav` | I am Zoe. I’m sorry. I’m in Class One. Class Four is Joe’s class. |
+| `english-yilin3-upper-new-turn-voices-basic.wav` | Hi, I’m Kai. Hello, my name is Ari. |
+| `english-yilin3-upper-new-turn-voices-transfer.wav` | Hello, I’m Leo. What’s your name? My name is Anya. Tia is my friend. |
+| `english-yilin3-upper-respond-to-greeting-basic.wav` | Good afternoon. I’m Eli. |
+| `english-yilin3-upper-respond-to-greeting-transfer.wav` | I have to go now. I will see you at the book club. |
+| `english-yilin3-upper-song-remember-order-basic.wav` | M. N. O. |
+| `english-yilin3-upper-song-remember-order-transfer.wav` | U. W. V. |
+| `english-yilin3-upper-voice-name-basic.wav` | Hi, I’m Jo. Hello, I’m Ben. |
+| `english-yilin3-upper-voice-name-transfer.wav` | Hello, Maya. I’m Nora. Leo is in class. |

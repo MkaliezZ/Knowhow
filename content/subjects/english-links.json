@@ -12757,6 +12757,30 @@
       "unlocks": "english.name-plural-animal-groups-in-an-english-exchange",
       "strength": "helpful",
       "reason": "先根据远近和数量选 these 或 those，再用 They’re 加复数动物名回答同伴。"
+    },
+    {
+      "prerequisite": "math.one-to-one-count",
+      "unlocks": "english.age-question-versus-count-question",
+      "strength": "helpful",
+      "reason": "先区分一一清点得出的物品数，再听出英语对话是在问年龄还是物品数量。"
+    },
+    {
+      "prerequisite": "english.age-question-versus-count-question",
+      "unlocks": "civics.protect-personal-details-in-an-unfamiliar-contact",
+      "strength": "helpful",
+      "reason": "先听出对方问的是个人年龄还是物品数，再按交流目的判断是否需要透露个人信息。"
+    },
+    {
+      "prerequisite": "labor.clean-shared-spaces-with-separate-tools",
+      "unlocks": "english.offer-help-specific-action-needs",
+      "strength": "helpful",
+      "reason": "先明确饭后收拾的部位和工具，再用英语提出一项对方用得上的具体帮助。"
+    },
+    {
+      "prerequisite": "english.name-introduction-turn-taking",
+      "unlocks": "english.self-assess-an-english-task-from-independent-performance",
+      "strength": "helpful",
+      "reason": "先完成换角色后的独立问名和答名，再用这段交流检查自己能否独立完成任务。"
     }
   ],
   "questions": []

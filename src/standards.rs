@@ -1182,6 +1182,9 @@ pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_2013: &str =
 pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT: &str =
     include_str!("../content/textbooks/english-primary-pep-grade6-lower-project.json");
 
+pub const ENGLISH_PRIMARY_YILIN_GRADE3_UPPER: &str =
+    include_str!("../content/textbooks/english-primary-yilin-grade3-upper.json");
+
 pub const ENGLISH_PRIMARY_YILIN_GRADE3_LOWER: &str =
     include_str!("../content/textbooks/english-primary-yilin-grade3-lower.json");
 
@@ -1407,6 +1410,35 @@ const YILIN_PRIMARY_GRADE3_LOWER: EnglishTextbookVolume = EnglishTextbookVolume 
     wordlist_pages: &[(78, 51), (79, 68), (80, 50), (81, 59), (82, 39)],
     wordlist_name_pages: &[82],
     alphabetical_only: &[],
+};
+
+const YILIN_PRIMARY_GRADE3_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "译林版小学三上",
+    title: "三年级上册",
+    asset: "8a798994-386e-8659-37a2-7aa4273da7a8.t/zh-CN/1787711148865",
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8a798994-386e-8659-37a2-7aa4273da7a8&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 Hello!", (8, 15, 12)),
+        ("Unit 2 What’s your name?", (16, 23, 11)),
+        ("Unit 3 Are you Su Hai?", (24, 31, 12)),
+        ("Unit 4 This is my friend", (32, 39, 11)),
+        ("Project 1 Making friends", (40, 41, 2)),
+        ("Unit 5 She’s my mother", (42, 49, 11)),
+        ("Unit 6 Is he your grandpa?", (50, 57, 11)),
+        ("Unit 7 Happy Birthday!", (58, 65, 11)),
+        ("Unit 8 I can do this for you", (66, 73, 11)),
+        ("Project 2 My family poster", (74, 75, 2)),
+        ("Learning tips", (76, 77, 8)),
+        ("附录词汇", (78, 80, 123)),
+        ("附录 A–Z", (80, 82, 123)),
+        ("附录专名", (82, 82, 11)),
+        ("字母表", (83, 83, 26)),
+        ("字母歌", (84, 84, 1)),
+        ("Project 1 名牌模板", (85, 85, 1)),
+        ("Project 2 家庭海报模板", (87, 87, 1)),
+    ],
+    wordlist_pages: &[(78, 52), (79, 65), (80, 45), (81, 52), (82, 43)],
+    ..YILIN_PRIMARY_GRADE3_LOWER
 };
 
 const FLTRP_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -3404,6 +3436,11 @@ fn check_assessed_appendix_terms(
     }
     ensure!(remaining.is_empty(), "{label} {unit} 有缺项");
     Ok(())
+}
+
+pub fn english_yilin_primary_grade3_upper(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE3_UPPER)?;
+    check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE3_UPPER)
 }
 
 pub fn english_yilin_primary_grade3_lower(graph: &Catalog) -> Result<usize> {

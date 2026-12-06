@@ -81,6 +81,8 @@ async fn main() -> Result<()> {
                 standards::english_fltrp_primary_grade5_lower(&graph)?;
             let english_fltrp_primary_grade5_lower_appendices =
                 standards::english_fltrp_primary_grade5_lower_appendices(&graph, &vocabulary)?;
+            let english_yilin_primary_grade3_upper =
+                standards::english_yilin_primary_grade3_upper(&graph)?;
             let english_yilin_primary_grade3_lower =
                 standards::english_yilin_primary_grade3_lower(&graph)?;
             let english_jijiao_grade3_upper = standards::english_jijiao_grade3_upper(&graph)?;
@@ -375,6 +377,9 @@ async fn main() -> Result<()> {
             );
             println!(
                 "冀教版小学三下：全册 {english_jijiao_grade3_lower} 个入口通过原页、现行课标与双型题证核验"
+            );
+            println!(
+                "译林版小学三上：{english_yilin_primary_grade3_upper} 个入口通过原页、现行课标与双型题证核验"
             );
             println!(
                 "译林版小学三下：{english_yilin_primary_grade3_lower} 个入口通过原页、现行课标与双型题证核验"
