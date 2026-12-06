@@ -1,17 +1,17 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
-    Audit, COMPULSORY_EDITION, JIJIAO_GRADE_3_LOWER_ASSET, JIJIAO_GRADE_3_LOWER_AZ_ONLY,
-    JIJIAO_GRADE_3_UPPER_ASSET, JIJIAO_GRADE_3_UPPER_AZ_ONLY, JIJIAO_GRADE_4_LOWER_ASSET,
-    JIJIAO_GRADE_4_LOWER_AZ_ONLY, JIJIAO_GRADE_4_UPPER_ASSET, JIJIAO_GRADE_4_UPPER_AZ_ONLY,
-    JIJIAO_GRADE_5_UPPER_ASSET, JIJIAO_GRADE_5_UPPER_AZ_ONLY, JIJIAO_GRADE_6_UPPER_ASSET,
-    JIJIAO_GRADE_6_UPPER_AZ_ONLY, JIJIAO_GRADE_7_LOWER_ASSET, JIJIAO_GRADE_7_UPPER_ASSET,
-    JIJIAO_GRADE_8_LOWER_ASSET, JIJIAO_GRADE_8_UPPER_ASSET, JIJIAO_GRADE_9_UPPER_ASSET,
-    JIJIAO_JUNIOR_EDITION, JIJIAO_PRIMARY_EDITION, LUJIAO_FIVE_FOUR_EDITION,
-    LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET, PEP_GRADE_6_LOWER_2013_ASSET,
-    PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_8_LOWER_ASSET, PEP_GRADE_8_UPPER_ASSET,
-    PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION,
-    SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY,
-    SHANGHAI_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_ASSET,
+    Audit, COMPULSORY_EDITION, FLTRP_GRADE_5_LOWER_ASSET, FLTRP_PRIMARY_EDITION,
+    JIJIAO_GRADE_3_LOWER_ASSET, JIJIAO_GRADE_3_LOWER_AZ_ONLY, JIJIAO_GRADE_3_UPPER_ASSET,
+    JIJIAO_GRADE_3_UPPER_AZ_ONLY, JIJIAO_GRADE_4_LOWER_ASSET, JIJIAO_GRADE_4_LOWER_AZ_ONLY,
+    JIJIAO_GRADE_4_UPPER_ASSET, JIJIAO_GRADE_4_UPPER_AZ_ONLY, JIJIAO_GRADE_5_UPPER_ASSET,
+    JIJIAO_GRADE_5_UPPER_AZ_ONLY, JIJIAO_GRADE_6_UPPER_ASSET, JIJIAO_GRADE_6_UPPER_AZ_ONLY,
+    JIJIAO_GRADE_7_LOWER_ASSET, JIJIAO_GRADE_7_UPPER_ASSET, JIJIAO_GRADE_8_LOWER_ASSET,
+    JIJIAO_GRADE_8_UPPER_ASSET, JIJIAO_GRADE_9_UPPER_ASSET, JIJIAO_JUNIOR_EDITION,
+    JIJIAO_PRIMARY_EDITION, LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET,
+    LUJIAO_GRADE_9_ASSET, PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION,
+    PEP_GRADE_8_LOWER_ASSET, PEP_GRADE_8_UPPER_ASSET, PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET,
+    SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
+    SENIOR_SELECTIVE_VOCABULARY, SHANGHAI_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_ASSET,
     YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION,
     matches_textbook_image,
 };
@@ -1184,6 +1184,9 @@ pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT: &str =
 pub const ENGLISH_PRIMARY_FLTRP_GRADE5_LOWER: &str =
     include_str!("../content/textbooks/english-primary-fltrp-grade5-lower.json");
 
+pub const ENGLISH_PRIMARY_FLTRP_GRADE5_LOWER_APPENDICES: &str =
+    include_str!("../content/textbooks/english-primary-fltrp-grade5-lower-appendices.json");
+
 pub const ENGLISH_PRIMARY_JIJIAO_GRADE3_LOWER: &str =
     include_str!("../content/textbooks/english-primary-jijiao-grade3-lower.json");
 pub const ENGLISH_PRIMARY_JIJIAO_GRADE3_UPPER: &str =
@@ -1346,12 +1349,12 @@ struct EnglishTextbookVolume {
 
 const FLTRP_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
     label: "外研版小学五下",
-    edition: "外研版小学英语（三年级起点·新教材）",
+    edition: FLTRP_PRIMARY_EDITION,
     title: "五年级下册",
     band: "小学",
     grade: 5,
     source: "en-comp-2025",
-    asset: "2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850",
+    asset: FLTRP_GRADE_5_LOWER_ASSET,
     image_offset: 5,
     reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e4a649a-af6f-0905-9693-5c5c93548622&catalogType=tchMaterial&subCatalog=tchMaterial",
     units: &[
@@ -1368,6 +1371,18 @@ const FLTRP_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume 
     wordlist_pages: &[],
     wordlist_name_pages: &[],
     alphabetical_only: &[],
+};
+
+const FLTRP_PRIMARY_GRADE5_LOWER_APPENDICES: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "外研版小学五下词汇附录",
+    units: &[
+        ("附录词汇", (94, 95, 107)),
+        ("附录 A–Z", (96, 98, 107)),
+        ("附录专名", (99, 99, 19)),
+        ("附录剧本词汇", (100, 100, 20)),
+    ],
+    wordlist_pages: &[(94, 54), (95, 53), (96, 45), (97, 48), (98, 14)],
+    ..FLTRP_PRIMARY_GRADE5_LOWER
 };
 
 const JIJIAO_GRADE3_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -2762,6 +2777,54 @@ pub fn english_fltrp_primary_grade5_lower(graph: &Catalog) -> Result<usize> {
     check_english_textbook_with_reference(graph, &book, volume, &[23, 59], |page, reference| {
         matches_textbook_image(volume.asset, page + volume.image_offset, reference)
     })
+}
+
+pub fn english_fltrp_primary_grade5_lower_appendices(
+    graph: &Catalog,
+    vocabulary: &Audit,
+) -> Result<usize> {
+    let book: EnglishTextbook =
+        serde_json::from_str(ENGLISH_PRIMARY_FLTRP_GRADE5_LOWER_APPENDICES)?;
+    let count = check_english_textbook(graph, &book, &FLTRP_PRIMARY_GRADE5_LOWER_APPENDICES)?;
+    let mut play_words = BTreeSet::from([
+        "Charles Dickens",
+        "Great Expectations",
+        "Matilda",
+        "Mrs",
+        "Phelps",
+        "check",
+        "cup",
+        "duckling",
+        "grey",
+        "grown-up",
+        "map",
+        "might",
+        "owner",
+        "possible",
+        "quietly",
+        "sheep",
+        "surprised",
+        "swan",
+        "tag",
+        "ugly",
+    ]);
+    for lesson in book
+        .lessons
+        .iter()
+        .filter(|lesson| lesson.unit == "附录剧本词汇")
+    {
+        let word = lesson
+            .section
+            .strip_prefix("剧本词项 · ")
+            .context("外研版小学五下剧本词汇缺少词项名称")?;
+        ensure!(
+            play_words.remove(word)
+                && vocabulary.has_assessed_pair(&word.to_lowercase(), &lesson.questions),
+            "外研版小学五下剧本词汇 {word} 的原页词项或专项题证不符"
+        );
+    }
+    ensure!(play_words.is_empty(), "外研版小学五下剧本词汇有缺项");
+    Ok(count)
 }
 
 pub fn english_jijiao_grade3_upper(graph: &Catalog) -> Result<usize> {

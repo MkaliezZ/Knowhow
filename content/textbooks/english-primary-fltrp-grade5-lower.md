@@ -137,3 +137,23 @@
 | [91](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/96.jpg) | Unit 3 · 从角色对话解释阅读的价值 | 从人物的已有阅读出发提出具体的下一步选书请求。 |
 | [92](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/97.jpg) | Unit 5 · 从模糊标签列出可能的地点 | 记录能辨认的号码和字母，再把有证据的地点与猜测分开。 |
 | [93](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/98.jpg) | Unit 5 · 核对线索并安排安全交接 | 用写在标签上的线索核对候选地点，请可信成人协助确认和交接。 |
+
+## 词汇附录
+
+印刷第 94–100 页共有 146 个不同词项，关联 22 个已有知识点和现行义教课标二级词汇知识的两条要求。253 个入口均可做基础题与迁移题。292 道去重题中有 224 道独立编写、68 道复用。
+
+| 印刷页 | 原页栏目 | 选练入口 |
+| --- | --- | ---: |
+| [94](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/99.jpg) | 分单元词和表达 | 54 |
+| [95](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/100.jpg) | 分单元词和表达 | 53 |
+| [96](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/101.jpg) | A–Z 词表 | 45 |
+| [97](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/102.jpg) | A–Z 词表 | 48 |
+| [98](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/103.jpg) | A–Z 词表 | 14 |
+| [99](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/104.jpg) | 人名、地名及其他专名 | 19 |
+| [100](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/105.jpg) | 三篇剧本所用的词和表达 | 20 |
+
+107 个普通词项从两份索引进入同一题组。同一拼写按本册语境核义，例如 `save` 表示救助或保护，`air` 指空中，`cup` 是剧本情境里量取材料的单位。专名练习核对角色与作者、机构或地图标签，场景包括英文展签、图书卡和路线图。
+
+新增 5 条辅助关系。学生把中文数学的数位知识用于英语数词表，把科学的液体用量和材料观察用于食谱与物品标签，从语文整本书笔记过渡到英文图书卡，也可以在史料学习前先认出丝绸之路的双语地图标签。
+
+使用 `GET /api/practice/english-primary-fltrp-grade5-lower-appendices` 可取得对应教材页和题组。将 `lessons[].section` 作为选练的栏目。 [附录题证](english-primary-fltrp-grade5-lower-appendices.json) · [词表与专名原页索引](english-primary-fltrp-grade5-lower-vocabulary.json)

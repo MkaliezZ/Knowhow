@@ -26,6 +26,9 @@ pub(crate) const YILIN_GRADE_9_LOWER_2013_ASSET: &str =
 pub(crate) const YILIN_GRADE_9_UPPER_EDITION: &str = "译林版初中英语（新教材）";
 pub(crate) const YILIN_GRADE_9_UPPER_ASSET: &str =
     "01b3ebf7-5e9a-471e-a5fe-beb76deb5207.t/zh-CN/1787281767504";
+pub(crate) const FLTRP_PRIMARY_EDITION: &str = "外研版小学英语（三年级起点·新教材）";
+pub(crate) const FLTRP_GRADE_5_LOWER_ASSET: &str =
+    "2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850";
 pub(crate) const PEP_GRADE_9_EDITION: &str = "人教版初中英语（新教材）";
 pub(crate) const PEP_GRADE_8_UPPER_ASSET: &str =
     "5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023";
@@ -448,6 +451,7 @@ pub struct Audit {
     pub lujiao_upper_grade_8_verbs: AppendixLevel,
     pub lujiao_grade_9_verbs: AppendixLevel,
     pub pep_lower_grade_9_verbs: AppendixLevel,
+    pub fltrp_primary_grade_5_lower_words: IndexedLexicon,
     pub fltrp_54_upper_grade_6: IndexedLexicon,
     pub fltrp_54_lower_grade_6: IndexedLexicon,
     pub fltrp_54_upper_grade_7: IndexedLexicon,
@@ -740,6 +744,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &PEP_LOWER_GRADE_9_VERBS,
             include_str!("../content/textbooks/english-junior-pep-grade9-lower-verbs.json"),
+        )?,
+        fltrp_primary_grade_5_lower_words: audit_indexed_lexicon(
+            graph,
+            &terms,
+            &FLTRP_PRIMARY_GRADE_5_LOWER_WORDS,
         )?,
         fltrp_54_upper_grade_6: audit_indexed_lexicon(graph, &terms, &FLTRP_54_UPPER_GRADE_6)?,
         fltrp_54_lower_grade_6: audit_indexed_lexicon(graph, &terms, &FLTRP_54_LOWER_GRADE_6)?,
@@ -1483,6 +1492,25 @@ struct IndexedAppendixBook {
     printed_entries: &'static [usize],
     vocabulary_json: &'static str,
 }
+
+const FLTRP_PRIMARY_GRADE_5_LOWER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "外研版小学五下",
+    edition: FLTRP_PRIMARY_EDITION,
+    grade: 5,
+    volume: "五年级下册",
+    asset: FLTRP_GRADE_5_LOWER_ASSET,
+    page_offset: 5,
+    word_pages: 94..=95,
+    proper_pages: Some(99..=99),
+    alphabetical_pages: 96..=98,
+    alphabetical_only: &[],
+    primary_only: &[],
+    word_count: 126,
+    printed_entries: &[54, 53, 45, 48, 14, 19],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-primary-fltrp-grade5-lower-vocabulary.json"
+    ),
+};
 
 const PEP_UPPER_GRADE_8_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     label: "人教版八上",
@@ -3191,7 +3219,10 @@ fn audit_indexed_lexicon(
     let mut additional_primary = BTreeMap::new();
     let mut alphabetical = BTreeMap::new();
     let mut by_printed_page = BTreeMap::new();
-    let band = if matches!(book.edition, PEP_PRIMARY_EDITION | JIJIAO_PRIMARY_EDITION) {
+    let band = if matches!(
+        book.edition,
+        PEP_PRIMARY_EDITION | JIJIAO_PRIMARY_EDITION | FLTRP_PRIMARY_EDITION
+    ) {
         "小学"
     } else {
         "初中"

@@ -63,6 +63,8 @@ async fn main() -> Result<()> {
                 standards::english_pep_grade6_lower_project(&graph)?;
             let english_fltrp_primary_grade5_lower =
                 standards::english_fltrp_primary_grade5_lower(&graph)?;
+            let english_fltrp_primary_grade5_lower_appendices =
+                standards::english_fltrp_primary_grade5_lower_appendices(&graph, &vocabulary)?;
             let english_jijiao_grade3_upper = standards::english_jijiao_grade3_upper(&graph)?;
             let english_jijiao_grade3_lower = standards::english_jijiao_grade3_lower(&graph)?;
             let english_jijiao_grade4_upper = standards::english_jijiao_grade4_upper(&graph)?;
@@ -303,6 +305,11 @@ async fn main() -> Result<()> {
             );
             println!(
                 "外研版小学五下：六单元、补充活动与剧本的 {english_fltrp_primary_grade5_lower} 个入口通过原页、现行课标与双型题证核验"
+            );
+            let words = &vocabulary.fltrp_primary_grade_5_lower_words;
+            println!(
+                "外研版小学五下词汇附录：{english_fltrp_primary_grade5_lower_appendices} 个入口，第 94–99 页 {} 个词项与专名、{} 个 A–Z 定位及第 100 页剧本词汇均有双型题证",
+                words.words.with_pair, words.alphabetical_references,
             );
             println!(
                 "冀教版小学三上：全册 {english_jijiao_grade3_upper} 个入口通过原页、现行课标与双型题证核验"

@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 9,764 个知识点和 93,298 道诊断题。16,399 条关系中有 3,902 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。后续开发优先覆盖英语、语文、数学、物理、化学、生物、地理、历史、思想政治和义教道德与法治。高中独立音乐、美术、综合实践活动及日语、俄语、德语、法语、西班牙语不列入后续建库范围。各科教材定位与待补范围见进度表。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 9,764 个知识点和 93,522 道诊断题。16,404 条关系中有 3,907 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。后续开发优先覆盖英语、语文、数学、物理、化学、生物、地理、历史、思想政治和义教道德与法治。高中独立音乐、美术、综合实践活动及日语、俄语、德语、法语、西班牙语不列入后续建库范围。各科教材定位与待补范围见进度表。[课程覆盖进度](content/standards/STATUS.md)
 
 义教语文 2025 年修订课标按六三学制逐条核对了一至九年级的 73 条编号学段要求及 4 段文化内容实施说明。每条配基础题、迁移题和课堂观察方法。识字积累、书法临摹、整本书阅读等表现由课堂和学习档案记录。[语文学段实作](content/practice/chinese-stages.md#一至九年级课标逐条对照)
 
@@ -109,6 +109,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 人教版初中英语八年级下册的分单元普通词表（第 113–124 页）和 A–Z（第 125–135 页）已逐词核对。524 个词项各有基础题与迁移题，两份索引共享题组，合计 1,048 个原页入口和 1,046 道去重诊断题。其中 444 道为原创题，复用 602 道。题组覆盖本册义项，例如用 coach 指教练、用 can 指金属罐，并通过英文景观图核对平方千米和立方米。 [人教八下词表双索引](content/textbooks/english-junior-pep-grade8-lower.md#分单元词表与-az-双索引)
 
 外研版小学英语五年级下册的六个教学单元有 72 个练习入口，书后补充活动和三篇剧本有 18 个。合计关联 50 个知识点、17 项现行课标和 180 道原创题，含 26 段听辨录音。7 个新知识点集中在成长故事、动物生命周期图注、助人短诗和熟词听音。已直接核对 88 个印刷页。第 23 页和第 59 页对应的两项延伸练习定位到已核对的相邻页。 [外研版小学五下逐页对照](content/textbooks/english-primary-fltrp-grade5-lower.md)
+
+外研版小学五下第 94–100 页的词汇附录另有 253 个入口。107 个单元词项可从单元词表和 A–Z 进入同一题组，19 个专名和 20 个剧本词项可单独练习。附录关联 22 个已有知识点和 292 道去重诊断题，其中 224 道独立编写、68 道复用。 [附录逐项对照](content/textbooks/english-primary-fltrp-grade5-lower.md#词汇附录)
 
 人教版 PEP 英语三年级上、下册分别有 386 和 345 处教材定位。三上附录的 107 个词项、七首歌曲、十二首语音歌谣及 51 个常用表达条目均可选练，26 个字母可单独听写。三下 115 个词项均可从单元词表或 A–Z 练习，另有六首歌曲、43 个常用表达条目和五组重音与语调练习。[三年级上册逐页对照](content/textbooks/english-primary-pep-grade3-upper.md) · [三年级下册逐页对照](content/textbooks/english-primary-pep-grade3-lower.md)
 
@@ -243,6 +245,8 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 `GET /api/practice/english-junior-pep-grade8-lower-appendices` 提供人教版八下附录的逐项原页、基础题和迁移题及适用课标。用对应的 `section` 发起专项练习。 [八下附录逐项索引](content/textbooks/english-junior-pep-grade8-lower-appendices.json)
 
 `GET /api/practice/english-primary-fltrp-grade5-lower` 提供外研版小学五下六单元的教材页、课标、双型题号和课堂取证建议。 [五下原页与诊断](content/textbooks/english-primary-fltrp-grade5-lower.md)
+
+`GET /api/practice/english-primary-fltrp-grade5-lower-appendices` 提供词表、A–Z、专名和剧本词汇的页码、课标与题号。用返回的 `lessons[].section` 设置 `scope.unit`，结合对应的版本、册别和年级发起逐词诊断。 [五下附录选练索引](content/textbooks/english-primary-fltrp-grade5-lower-appendices.json)
 
 `GET /api/practice/english-junior-pep-grade8-lower-lexicon` 提供八下普通词项的两份原页索引、课标与题号。分单元和 A–Z 的 `section` 可分别发起同一词项的题组。 [八下词表选练索引](content/textbooks/english-junior-pep-grade8-lower-lexicon.json)
 
