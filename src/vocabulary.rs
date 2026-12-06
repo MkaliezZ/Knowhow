@@ -33,6 +33,8 @@ pub(crate) const FLTRP_GRADE_3_LOWER_ASSET: &str =
     "cf006d93-fbec-0d59-f36e-2253fd4bb09c.t/zh-CN/1772168805631";
 pub(crate) const FLTRP_GRADE_4_UPPER_ASSET: &str =
     "6cead28f-ad08-dcec-eda1-6cbc71f157b9.t/zh-CN/1786428337096";
+pub(crate) const FLTRP_GRADE_4_LOWER_ASSET: &str =
+    "e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840";
 pub(crate) const FLTRP_GRADE_6_UPPER_ASSET: &str =
     "a415cb61-eb1d-170b-b7d0-e810717bf6f8.t/zh-CN/1786428079769";
 pub(crate) const FLTRP_GRADE_5_UPPER_ASSET: &str =

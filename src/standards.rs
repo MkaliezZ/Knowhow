@@ -1,18 +1,18 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
     Audit, COMPULSORY_EDITION, FLTRP_GRADE_3_LOWER_ASSET, FLTRP_GRADE_3_UPPER_ASSET,
-    FLTRP_GRADE_4_UPPER_ASSET, FLTRP_GRADE_5_LOWER_ASSET, FLTRP_GRADE_5_UPPER_ASSET,
-    FLTRP_GRADE_6_UPPER_ASSET, FLTRP_PRIMARY_EDITION, JIJIAO_GRADE_3_LOWER_ASSET,
-    JIJIAO_GRADE_3_LOWER_AZ_ONLY, JIJIAO_GRADE_3_UPPER_ASSET, JIJIAO_GRADE_3_UPPER_AZ_ONLY,
-    JIJIAO_GRADE_4_LOWER_ASSET, JIJIAO_GRADE_4_LOWER_AZ_ONLY, JIJIAO_GRADE_4_UPPER_ASSET,
-    JIJIAO_GRADE_4_UPPER_AZ_ONLY, JIJIAO_GRADE_5_UPPER_ASSET, JIJIAO_GRADE_5_UPPER_AZ_ONLY,
-    JIJIAO_GRADE_6_UPPER_ASSET, JIJIAO_GRADE_6_UPPER_AZ_ONLY, JIJIAO_GRADE_7_LOWER_ASSET,
-    JIJIAO_GRADE_7_UPPER_ASSET, JIJIAO_GRADE_8_LOWER_ASSET, JIJIAO_GRADE_8_UPPER_ASSET,
-    JIJIAO_GRADE_9_UPPER_ASSET, JIJIAO_JUNIOR_EDITION, JIJIAO_PRIMARY_EDITION,
-    LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET,
-    PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_8_LOWER_ASSET,
-    PEP_GRADE_8_UPPER_ASSET, PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES,
-    SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
+    FLTRP_GRADE_4_LOWER_ASSET, FLTRP_GRADE_4_UPPER_ASSET, FLTRP_GRADE_5_LOWER_ASSET,
+    FLTRP_GRADE_5_UPPER_ASSET, FLTRP_GRADE_6_UPPER_ASSET, FLTRP_PRIMARY_EDITION,
+    JIJIAO_GRADE_3_LOWER_ASSET, JIJIAO_GRADE_3_LOWER_AZ_ONLY, JIJIAO_GRADE_3_UPPER_ASSET,
+    JIJIAO_GRADE_3_UPPER_AZ_ONLY, JIJIAO_GRADE_4_LOWER_ASSET, JIJIAO_GRADE_4_LOWER_AZ_ONLY,
+    JIJIAO_GRADE_4_UPPER_ASSET, JIJIAO_GRADE_4_UPPER_AZ_ONLY, JIJIAO_GRADE_5_UPPER_ASSET,
+    JIJIAO_GRADE_5_UPPER_AZ_ONLY, JIJIAO_GRADE_6_UPPER_ASSET, JIJIAO_GRADE_6_UPPER_AZ_ONLY,
+    JIJIAO_GRADE_7_LOWER_ASSET, JIJIAO_GRADE_7_UPPER_ASSET, JIJIAO_GRADE_8_LOWER_ASSET,
+    JIJIAO_GRADE_8_UPPER_ASSET, JIJIAO_GRADE_9_UPPER_ASSET, JIJIAO_JUNIOR_EDITION,
+    JIJIAO_PRIMARY_EDITION, LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET,
+    LUJIAO_GRADE_9_ASSET, PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION,
+    PEP_GRADE_8_LOWER_ASSET, PEP_GRADE_8_UPPER_ASSET, PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET,
+    SENIOR_COUNTRY_NAMES, SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
     SENIOR_SELECTIVE_VOCABULARY, SHANGHAI_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_ASSET,
     YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION,
     matches_textbook_image,
@@ -255,7 +255,6 @@ pub fn english_tables(
                         .with_context(|| format!("缺少英语题目 {id}"))?;
                     let topic = &graph.topics[&question.topic];
                     let placed_grade_matches = !is_senior
-                        && item.scope == EnglishScope::Grammar
                         && question.textbook_only
                         && topic.source == source
                         && topic.editions.iter().any(|placement| {
@@ -1192,6 +1191,9 @@ pub const ENGLISH_PRIMARY_FLTRP_GRADE3_LOWER: &str =
 pub const ENGLISH_PRIMARY_FLTRP_GRADE4_UPPER: &str =
     include_str!("../content/textbooks/english-primary-fltrp-grade4-upper.json");
 
+pub const ENGLISH_PRIMARY_FLTRP_GRADE4_LOWER: &str =
+    include_str!("../content/textbooks/english-primary-fltrp-grade4-lower.json");
+
 pub const ENGLISH_PRIMARY_FLTRP_GRADE6_UPPER: &str =
     include_str!("../content/textbooks/english-primary-fltrp-grade6-upper.json");
 
@@ -1517,6 +1519,27 @@ const FLTRP_PRIMARY_GRADE4_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
         (91, 13),
     ],
     ..FLTRP_PRIMARY_GRADE3_LOWER
+};
+
+const FLTRP_PRIMARY_GRADE4_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "外研版小学四下",
+    title: "四年级下册",
+    asset: FLTRP_GRADE_4_LOWER_ASSET,
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e7cf1b69-fa7b-19c5-6201-623f10c364b8&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 People at work", (2, 13, 10)),
+        ("Unit 2 How do you feel today?", (14, 25, 12)),
+        ("Unit 3 Everyone’s got talent!", (26, 37, 10)),
+        ("Unit 4 Plant life", (38, 49, 12)),
+        ("Unit 5 School activities", (50, 61, 11)),
+        ("Unit 6 Cool clothes", (62, 73, 13)),
+        ("Plays", (76, 81, 6)),
+        ("附录专名", (91, 91, 10)),
+        ("附录剧本词汇", (92, 92, 12)),
+    ],
+    wordlist_pages: &[],
+    wordlist_name_pages: &[],
+    ..FLTRP_PRIMARY_GRADE4_UPPER
 };
 
 const FLTRP_PRIMARY_GRADE6_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -3090,6 +3113,61 @@ pub fn english_fltrp_primary_grade4_upper(graph: &Catalog, vocabulary: &Audit) -
             "restaurant",
             "duck",
             "at last",
+        ],
+    )?;
+    Ok(count)
+}
+
+pub fn english_fltrp_primary_grade4_lower(graph: &Catalog, vocabulary: &Audit) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_PRIMARY_FLTRP_GRADE4_LOWER)?;
+    let volume = &FLTRP_PRIMARY_GRADE4_LOWER;
+    let count = check_english_textbook_with_reference(
+        graph,
+        &book,
+        volume,
+        &[3, 12, 26, 29, 57],
+        |page, reference| {
+            matches_textbook_image(volume.asset, page + volume.image_offset, reference)
+        },
+    )?;
+    check_assessed_appendix_terms(
+        &book,
+        vocabulary,
+        volume.label,
+        "附录专名",
+        "词项 · ",
+        &[
+            "Jake",
+            "Jay",
+            "Ray",
+            "Zach",
+            "Aki",
+            "Australia",
+            "Japan",
+            "Brazil",
+            "Italy",
+            "Beijing opera",
+        ],
+    )?;
+    check_assessed_appendix_terms(
+        &book,
+        vocabulary,
+        volume.label,
+        "附录剧本词汇",
+        "剧本词项 · ",
+        &[
+            "sell",
+            "himself",
+            "wave",
+            "funny",
+            "throw",
+            "ground",
+            "musician",
+            "wife",
+            "pass away",
+            "servant",
+            "Your Majesty",
+            "loudly",
         ],
     )?;
     Ok(count)

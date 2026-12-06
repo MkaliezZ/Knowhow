@@ -67,6 +67,8 @@ async fn main() -> Result<()> {
                 standards::english_fltrp_primary_grade3_lower(&graph, &vocabulary)?;
             let english_fltrp_primary_grade4_upper =
                 standards::english_fltrp_primary_grade4_upper(&graph, &vocabulary)?;
+            let english_fltrp_primary_grade4_lower =
+                standards::english_fltrp_primary_grade4_lower(&graph, &vocabulary)?;
             let english_fltrp_primary_grade6_upper =
                 standards::english_fltrp_primary_grade6_upper(&graph, &vocabulary)?;
             let english_fltrp_primary_grade6_upper_lexicon =
@@ -331,6 +333,9 @@ async fn main() -> Result<()> {
             println!(
                 "外研版小学四上：{english_fltrp_primary_grade4_upper} 个入口通过原页、课标和双型题证核验，{} 个单元词项与专名有双型题证，{} 个 A–Z 定位共享题组",
                 words.words.with_pair, words.alphabetical_references,
+            );
+            println!(
+                "外研版小学四下：{english_fltrp_primary_grade4_lower} 个入口通过原页、课标和双型题证核验，5 个正文印刷页与普通词表选练待补"
             );
             println!(
                 "外研版小学六上：六单元、补充活动、剧本、专名及剧本词汇共 {english_fltrp_primary_grade6_upper} 个入口通过原页、现行课标与双型题证核验"

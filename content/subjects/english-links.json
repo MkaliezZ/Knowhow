@@ -12613,6 +12613,78 @@
       "unlocks": "english.compare-season-months-for-two-places",
       "strength": "helpful",
       "reason": "先用地点和时点匹配单次天气播报，再根据不同地点和同一个月份的英语记录比较季节。"
+    },
+    {
+      "prerequisite": "chinese.trace-where-a-familiar-food-comes-from-through-its-work-steps",
+      "unlocks": "english.follow-food-route-from-source-to-table",
+      "strength": "helpful",
+      "reason": "先用中文分辨种植、加工和供应的交接，再把英语图解的职业名称对准各步的工作。"
+    },
+    {
+      "prerequisite": "arts.trace-a-facial-expression-to-changing-feature-shapes",
+      "unlocks": "english.read-feelings-from-mask-and-caption",
+      "strength": "helpful",
+      "reason": "用画表情时记录的眉眼和嘴角位置复查英语展签对面具造型的描述。"
+    },
+    {
+      "prerequisite": "arts.listen-for-tempo",
+      "unlocks": "english.compare-music-features-and-personal-feeling",
+      "strength": "helpful",
+      "reason": "先用相邻声音的间隔比较快慢，再分别陈述听到的快慢和听者报告的感受。"
+    },
+    {
+      "prerequisite": "science.pitch-and-loudness-change",
+      "unlocks": "english.compare-music-features-and-personal-feeling",
+      "strength": "helpful",
+      "reason": "先用科学听辨分开音高和强弱，再把两种变化填进英文听赏记录的不同栏。"
+    },
+    {
+      "prerequisite": "science.plant-growth-condition-comparison",
+      "unlocks": "english.track-plant-diary-entries-by-day-and-change",
+      "strength": "helpful",
+      "reason": "先用植物观察记录区分养护条件和实测结果，再根据英文日记把一次变化对准实测日期。"
+    },
+    {
+      "prerequisite": "math.count-cardinality",
+      "unlocks": "english.describe-items-in-a-scene-with-there-is-or-are",
+      "strength": "helpful",
+      "reason": "先核对展台物件的实际数量，再按数量选英文 is 或 are，并更新物件增减后的描述。"
+    },
+    {
+      "prerequisite": "arts.read-a-worker-outfits-feature-through-the-job-it-supports",
+      "unlocks": "english.match-a-clothing-design-to-a-user-need",
+      "strength": "helpful",
+      "reason": "先观察制服的一个细节服务于哪项工作，再用英语区分设计特征和穿戴者的需求。"
+    },
+    {
+      "prerequisite": "chinese.plan-a-school-reading-performance-with-stage-cues",
+      "unlocks": "english.read-short-play-speaker-stage-directions-and-cue",
+      "strength": "helpful",
+      "reason": "先把舞台提示写成可执行动作，再用英语剧本提示判断演员此刻发言的对象与观众掌握的信息。"
+    },
+    {
+      "prerequisite": "science.building-materials-natural-and-manufactured",
+      "unlocks": "english.trace-an-english-clothing-material-to-its-origin",
+      "strength": "helpful",
+      "reason": "先用自然材料与加工品的区别，再按英文 from 等线索追踪羊毛、棉或丝的来源。"
+    },
+    {
+      "prerequisite": "english.community-job-match-action-service",
+      "unlocks": "english.read-night-work-and-who-benefits",
+      "strength": "helpful",
+      "reason": "辨认职业的具体工作后，再从夜班故事中找出人员、服务时段和谁因此获得帮助。"
+    },
+    {
+      "prerequisite": "english.picture-caption-matching",
+      "unlocks": "english.describe-items-in-a-scene-with-there-is-or-are",
+      "strength": "helpful",
+      "reason": "用图文配对确认物品，再按图中数量为展台配写包含 is 或 are 的说明。"
+    },
+    {
+      "prerequisite": "english.feelings-speaker-text-clue",
+      "unlocks": "english.read-feelings-from-mask-and-caption",
+      "strength": "helpful",
+      "reason": "先练习用原话与动作支持感受判断，再比较展签和面具细节给出的情绪线索。"
     }
   ],
   "questions": []
