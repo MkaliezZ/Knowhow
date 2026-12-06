@@ -1,0 +1,74 @@
+# Windows Codex 开发交接
+
+在 Windows 的 Codex 中打开 **Knowhow 公库根目录**，把 [接手提示词](PROMPT.md) 的正文作为第一条消息发送。[验收基线](state.json) 可供脚本读取。交接时的业务提交是 `63dec57a0cc8060066ee1540ba1a76c4c750ab60`，其后的提交增加本交接文档。开发前以远端 `main`、当前工作树和实际验收输出为准。
+
+## Windows 环境
+
+新工作区可从 GitHub 克隆。已克隆的工作区先检查 `git status --short --branch`，有自己的改动时保留它们，再决定如何同步。
+
+```powershell
+git clone https://github.com/MkaliezZ/Knowhow.git
+Set-Location Knowhow
+git status --short --branch
+git log -3 --oneline
+```
+
+使用 PowerShell 7、Git 和 rustup 的稳定工具链。Windows MSVC 目标需要 C++ 构建工具和 Windows SDK，因为本项目的 SQLite 由 `rusqlite` 随程序编译。安装后打开新终端，检查 `rustc -Vv` 的 `host`，并确保 `cargo`、`rustfmt` 和 `clippy` 可用。项目声明的最低 Rust 版本是 1.85，交接基线用 Linux 上的 Rust 1.91.1 验收。Windows 构建和运行由接手会话复验。[Rust 安装](https://rust-lang.org/tools/install/) · [Windows MSVC 安装说明](https://rust-lang.github.io/rustup/installation/windows-msvc.html)
+
+```powershell
+rustc -Vv
+cargo -V
+rustup component add rustfmt clippy
+cargo fmt --check
+cargo test --release --locked
+cargo clippy --release --locked --all-targets -- -D warnings
+cargo run --release --locked -- check
+cargo run --release --locked -- coverage --enforce
+```
+
+把源码、依赖、构建和 SQLite 都放在 Windows 本地磁盘。默认构建输出为仓库下的 `target`。公开仓库自带题库、界面、音频和 Rust 服务，以上命令可在独立克隆中运行。
+
+## 本地 HTTP 验收
+
+在第一个终端启动服务。使用 `target` 中的测试库，退出时按 Ctrl+C。第二个终端查询四年级下册清单，并在指定年级、版本和册次内启动一个诊断。
+
+```powershell
+cargo run --release --locked -- serve target/knowhow-handoff.sqlite 8799
+```
+
+```powershell
+$Base = 'http://127.0.0.1:8799'
+$Book = Invoke-RestMethod "$Base/api/practice/english-primary-yilin-grade4-lower"
+$Book.lessons.Count
+$JsonType = 'application/json; charset=utf-8'
+$LearnerBody = @{ nickname = 'Windows 交接验收' } | ConvertTo-Json -Compress
+$Learner = Invoke-RestMethod "$Base/api/learners" -Method Post -ContentType $JsonType -Body $LearnerBody
+$Scope = @{
+  subject = '英语'
+  band = '小学'
+  grade = 4
+  edition = $Book.edition
+  volume = $Book.volume
+  unit = $Book.lessons[0].section
+}
+$DiagnosisBody = @{ scope = $Scope; budget = 2 } | ConvertTo-Json -Depth 5 -Compress
+$DiagnosisUri = "$Base/api/learners/$($Learner.id)/diagnoses"
+$Session = Invoke-RestMethod $DiagnosisUri -Method Post -ContentType $JsonType -Body $DiagnosisBody
+$Session.next.id
+$Book.lessons[0].questions
+```
+
+基线书目应返回 349 个入口。首题 ID 应与该入口列出的第一道题一致。给 `/api/learners/{learner}/diagnoses/{id}/answer` 提交包含 `question` 和 `answer` 的 JSON。用独立会话核对正确推进和错误反馈；用 `GET /api/learners/{learner}/diagnoses/{id}` 确认续答状态。做兼容性测试时，从旧提交运行同一服务，先在临时 SQLite 中真正生成会话，再用新版本打开该库续答。新增听辨应复核 `/audio/{name}` 的真实 HTTP 返回。新增关系应从先修端和后续端分别查询 `/api/topics/{id}/graph`。
+
+## 从哪里继续
+
+1. 先做英语，接续译林版小学五年级上册。国家平台 2026 年 10 月 3 日的目录条目显示修订标题，但该条目的预览版权页显示 2014 年第 2 版、2024 年 7 月第 11 次印刷，ISBN 978-7-5447-2931-4。先从平台公开目录及合法公开书影核对新版版权页、目录和页序，再建立新版教材定位。把当前旧书影、最新课标与待核实的新版教材版本分别标清。若暂时拿不到新版原页，继续补能用现行课标和已核公开书影证明的英语工作，并记录具体卡点。[平台五上条目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=06631d69-0865-4694-baf9-dccf22bff2fd&catalogType=tchMaterial&subCatalog=tchMaterial) · [目录数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_100.json) · [当前目录所指版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/assets_document.t/zh-CN/1725005578348/transcode/image/3.jpg)
+2. 优先补英语剩余地理名称、节日文化词和不规则动词，按教材实际内容补正文、语音、项目与附录。译林版小学三年级和四年级上下四册已有选练清单。第五、六年级尚有版本需要逐册核对。[英语课标与覆盖记录](../../content/standards/english.md)
+3. 英语验收后再补语文，再做数学及物理、化学、生物、地理、历史、思想政治和义教道德与法治。每科先逐年级、学段和必需教材验收，补齐后再换科。排除高中独立音乐、美术、综合实践活动及英语以外的外语。全部内容补齐后，逐条复核学科内与跨学科关系的先修方向、学段难度和题证。[各科已有与待补范围](../../content/standards/STATUS.md)
+
+## 库内路径和验收口径
+
+- [知识点、题目和关系](../../content/subjects)按所属知识点分文件。英语关系集中在 [english-links.json](../../content/subjects/english-links.json)。优先复用适合的知识点，有独立学习目标才建新点。保留已发布 ID 和已存会话的连续性。
+- [课标条款](../../content/standards)和[教材定位](../../content/textbooks)记录来源、印刷页、课标及基础题和迁移题。教材词表与 A–Z 可共用同一题组。公开提交包含原创题、原创听辨和可复核书影链接。课本扫描、第三方教辅和本地测试库留在公开提交范围之外。
+- [课标检查](../../src/standards.rs)、[命令入口](../../src/main.rs)、[HTTP 路由](../../src/api.rs)和[内嵌音频](../../src/audio.rs)按既有入口注册。全量验收先检查覆盖统计，再抽查原页、课堂实践与课标题证是否真正对应。已登记的条款数量是基线统计，完整度以实际对照为准。
+- 公库代码采用 AGPL-3.0-only，独立使用的原创题库、文本和录音采用 CC BY-SA 4.0，已发布的历史 MIT 版本仍按历史许可使用。修改版服务的 `KNOWHOW_SOURCE_URL` 应指向实际运行版本对应的完整源码。[代码许可](../../LICENSE) · [题库许可](../../content/LICENSE) · [历史许可](../../LICENSE-MIT) · [资料来源与署名](../../NOTICE.md)

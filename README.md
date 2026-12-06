@@ -240,6 +240,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 
 ## 本地运行
 
+Windows Codex 接手可从仓库根目录读取交接包，内含 Windows 运行指引、验收基线和接手提示词。[Windows 开发交接](handoff/windows/README.md)
+
 安装 Rust 和 Cargo 后，在仓库根目录运行。首次构建需要下载锁定的依赖。
 
 ```sh
