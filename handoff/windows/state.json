@@ -77,6 +77,34 @@
     "http_requests_passed": 1286,
     "legacy_sqlite_sessions_resumed": 3
   },
+  "full_development_batch": {
+    "compatibility_baseline_commit": "23d73e49221eceb17ab3d3cca82cf1006f6c2414",
+    "textbook": "content/textbooks/english-primary-yilin-grade5-upper.json",
+    "practice_entries": 411,
+    "new_practice_entries": 308,
+    "word_senses_with_dual_index": 164,
+    "appendix_proper_name_entries": 13,
+    "linked_topics": 73,
+    "linked_requirements": 22,
+    "unique_textbook_questions": 494,
+    "new_original_questions": 110,
+    "topics": 9811,
+    "diagnostic_questions": 98704,
+    "links": 16645,
+    "cross_subject_links": 4009,
+    "new_links": 120,
+    "new_cross_subject_links": 8,
+    "isolated_topics": 0,
+    "weakly_connected_components": 31,
+    "topics_outside_largest_component": 102,
+    "rust_tests_passed": 160,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_requests_passed": 2716,
+    "legacy_sqlite_sessions_resumed": 3
+  },
   "next_focus": {
     "subject": "英语",
     "textbook": "译林版小学英语五年级上册",
@@ -88,6 +116,6 @@
     "revised_edition_isbn": "978-7-5753-1341-4",
     "revised_edition_printing": "2026 年 7 月第 1 版、第 1 次印刷",
     "revised_edition_index": "content/textbooks/english-primary-yilin-grade5-upper.json",
-    "remaining_work": "五上其余普通词项与正文分活动题证，五下和六年级上下册的在架版本核对"
+    "remaining_work": "五上正文分活动题证，逐页登记已核过版权页的五下和六年级上下册，继续核对与主图分开的子图和其他国家课程缺项"
   }
 }

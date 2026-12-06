@@ -1522,19 +1522,18 @@ const YILIN_PRIMARY_GRADE5_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
         ("Unit 8 We love festivals!", (94, 105, 7)),
         ("Project 2 An invitation card", (106, 107, 2)),
         ("Learning tips", (108, 109, 8)),
-        ("附录词汇", (110, 112, 10)),
-        ("附录 A–Z", (113, 116, 10)),
+        ("附录词汇", (110, 112, 164)),
+        ("附录 A–Z", (113, 116, 164)),
         ("附录专名", (116, 116, 13)),
     ],
-    // Only the selected vocabulary items are indexed in the first batch.
     wordlist_pages: &[
-        (110, 1),
-        (111, 2),
-        (112, 7),
-        (113, 2),
-        (114, 3),
-        (115, 4),
-        (116, 14),
+        (110, 48),
+        (111, 55),
+        (112, 61),
+        (113, 39),
+        (114, 46),
+        (115, 57),
+        (116, 35),
     ],
     wordlist_name_pages: &[116],
     ..YILIN_PRIMARY_GRADE4_LOWER
@@ -2989,6 +2988,7 @@ struct EnglishTextbookLesson {
     unit: String,
     section: String,
     printed_pages: Vec<u16>,
+    first_printed_page: Option<u16>,
     topic: String,
     reference: String,
     questions: [String; 2],
@@ -3543,7 +3543,18 @@ pub fn english_yilin_primary_grade4_lower(graph: &Catalog) -> Result<usize> {
 }
 
 pub fn english_yilin_primary_grade5_upper(graph: &Catalog) -> Result<usize> {
-    let book = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE5_UPPER)?;
+    let book: EnglishTextbook = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE5_UPPER)?;
+    for lesson in &book.lessons {
+        if matches!(lesson.unit.as_str(), "附录词汇" | "附录 A–Z" | "附录专名") {
+            ensure!(
+                lesson
+                    .first_printed_page
+                    .is_some_and(|page| (8..=107).contains(&page)),
+                "译林版小学五上 {} 缺词表所列正文页码",
+                lesson.section
+            );
+        }
+    }
     check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE5_UPPER)
 }
 
@@ -4148,7 +4159,10 @@ fn check_english_textbook_with_reference(
             .with_context(|| format!("{section} 缺逐词定位"))?;
         ensure!(
             word_index
-                .insert(term, (&lesson.topic, &lesson.questions))
+                .insert(
+                    term,
+                    (&lesson.topic, &lesson.questions, lesson.first_printed_page)
+                )
                 .is_none(),
             "{label} {unit} 重复索引 {term}"
         );

@@ -344,6 +344,7 @@ pub struct Coverage {
     pub diagnostic_ready: usize,
     pub links: usize,
     pub cross_subject_links: usize,
+    pub isolated_topic_ids: Vec<String>,
     pub subjects: BTreeMap<String, usize>,
     pub subject_coverage: BTreeMap<String, SubjectCoverage>,
     pub target_topics: usize,
@@ -358,6 +359,7 @@ pub struct SubjectCoverage {
     pub questions: usize,
     pub diagnostic_questions: usize,
     pub diagnostic_ready: usize,
+    pub linked_topics: usize,
     pub grades: BTreeMap<u8, usize>,
     pub with_edition: usize,
 }
@@ -1259,10 +1261,16 @@ impl Catalog {
     pub fn coverage(&self) -> Coverage {
         let mut subjects = BTreeMap::new();
         let mut subject_coverage: BTreeMap<String, SubjectCoverage> = BTreeMap::new();
+        let mut isolated_topic_ids = Vec::new();
         for topic in self.topics.values() {
             *subjects.entry(topic.subject.clone()).or_insert(0) += 1;
             let area = subject_coverage.entry(topic.subject.clone()).or_default();
             area.topics += 1;
+            if self.incoming.contains_key(&topic.id) || self.outgoing.contains_key(&topic.id) {
+                area.linked_topics += 1;
+            } else {
+                isolated_topic_ids.push(topic.id.clone());
+            }
             *area.grades.entry(topic.grade).or_insert(0) += 1;
             area.with_edition += usize::from(!topic.editions.is_empty());
             let questions = self.questions_for(&topic.id);
@@ -1312,6 +1320,7 @@ impl Catalog {
             diagnostic_ready,
             links: self.links.len(),
             cross_subject_links,
+            isolated_topic_ids,
             meets_volume_target: benchmark_ready >= TARGET_TOPICS
                 && benchmark_questions >= BENCHMARK_QUESTIONS
                 && BENCHMARK_SUBJECTS
