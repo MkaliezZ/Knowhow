@@ -61,6 +61,8 @@ async fn main() -> Result<()> {
             let english_pep_grade6_lower_2013 = standards::english_pep_grade6_lower_2013(&graph)?;
             let english_pep_grade6_lower_project =
                 standards::english_pep_grade6_lower_project(&graph)?;
+            let english_fltrp_primary_grade5_lower =
+                standards::english_fltrp_primary_grade5_lower(&graph)?;
             let english_jijiao_grade3_upper = standards::english_jijiao_grade3_upper(&graph)?;
             let english_jijiao_grade3_lower = standards::english_jijiao_grade3_lower(&graph)?;
             let english_jijiao_grade4_upper = standards::english_jijiao_grade4_upper(&graph)?;
@@ -298,6 +300,9 @@ async fn main() -> Result<()> {
             );
             println!(
                 "人教版 PEP 新版六下：{english_pep_grade6_lower_project} 个配套项目入口有课标、双型题证和课堂取证"
+            );
+            println!(
+                "外研版小学五下：六单元、补充活动与剧本的 {english_fltrp_primary_grade5_lower} 个入口通过原页、现行课标与双型题证核验"
             );
             println!(
                 "冀教版小学三上：全册 {english_jijiao_grade3_upper} 个入口通过原页、现行课标与双型题证核验"

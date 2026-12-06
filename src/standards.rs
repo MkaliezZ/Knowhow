@@ -1181,6 +1181,9 @@ pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_2013: &str =
 pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT: &str =
     include_str!("../content/textbooks/english-primary-pep-grade6-lower-project.json");
 
+pub const ENGLISH_PRIMARY_FLTRP_GRADE5_LOWER: &str =
+    include_str!("../content/textbooks/english-primary-fltrp-grade5-lower.json");
+
 pub const ENGLISH_PRIMARY_JIJIAO_GRADE3_LOWER: &str =
     include_str!("../content/textbooks/english-primary-jijiao-grade3-lower.json");
 pub const ENGLISH_PRIMARY_JIJIAO_GRADE3_UPPER: &str =
@@ -1340,6 +1343,32 @@ struct EnglishTextbookVolume {
     wordlist_name_pages: &'static [u16],
     alphabetical_only: &'static [&'static str],
 }
+
+const FLTRP_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "外研版小学五下",
+    edition: "外研版小学英语（三年级起点·新教材）",
+    title: "五年级下册",
+    band: "小学",
+    grade: 5,
+    source: "en-comp-2025",
+    asset: "2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850",
+    image_offset: 5,
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e4a649a-af6f-0905-9693-5c5c93548622&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 Growing up", (2, 13, 12)),
+        ("Unit 2 You can make a difference", (14, 25, 12)),
+        ("Unit 3 We love reading", (26, 37, 12)),
+        ("Unit 4 Back in time", (38, 49, 12)),
+        ("Unit 5 Work it out", (50, 61, 12)),
+        ("Unit 6 Then and now", (62, 73, 12)),
+        ("More activities", (76, 87, 12)),
+        ("Plays", (88, 93, 6)),
+    ],
+    indexed_units_only: true,
+    wordlist_pages: &[],
+    wordlist_name_pages: &[],
+    alphabetical_only: &[],
+};
 
 const JIJIAO_GRADE3_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
     label: "冀教版小学三上",
@@ -2726,6 +2755,15 @@ pub fn english_jijiao_grade8_upper(graph: &Catalog) -> Result<usize> {
     check_english_textbook(graph, &book, &JIJIAO_GRADE8_UPPER)
 }
 
+pub fn english_fltrp_primary_grade5_lower(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_PRIMARY_FLTRP_GRADE5_LOWER)?;
+    let volume = &FLTRP_PRIMARY_GRADE5_LOWER;
+    // The two unavailable photographs are never used as lesson references.
+    check_english_textbook_with_reference(graph, &book, volume, &[23, 59], |page, reference| {
+        matches_textbook_image(volume.asset, page + volume.image_offset, reference)
+    })
+}
+
 pub fn english_jijiao_grade3_upper(graph: &Catalog) -> Result<usize> {
     let book = serde_json::from_str(ENGLISH_PRIMARY_JIJIAO_GRADE3_UPPER)?;
     check_english_textbook(graph, &book, &JIJIAO_GRADE3_UPPER)
@@ -2763,9 +2801,14 @@ pub fn english_jijiao_grade7_upper(graph: &Catalog) -> Result<usize> {
 
 pub fn english_jijiao_grade7_lower(graph: &Catalog) -> Result<usize> {
     let book = serde_json::from_str(ENGLISH_JUNIOR_JIJIAO_GRADE7_LOWER)?;
-    check_english_textbook_with_reference(graph, &book, &JIJIAO_GRADE7_LOWER, |page, reference| {
-        let image = page + JIJIAO_GRADE7_LOWER.image_offset;
-        matches_textbook_image(JIJIAO_GRADE7_LOWER.asset, image, reference)
+    check_english_textbook_with_reference(
+        graph,
+        &book,
+        &JIJIAO_GRADE7_LOWER,
+        &[],
+        |page, reference| {
+            let image = page + JIJIAO_GRADE7_LOWER.image_offset;
+            matches_textbook_image(JIJIAO_GRADE7_LOWER.asset, image, reference)
             // These pages also have verified images in the same edition's other official record.
             || matches!(page, 2 | 40 | 81 | 100 | 112)
                 && matches_textbook_image(
@@ -2773,7 +2816,8 @@ pub fn english_jijiao_grade7_lower(graph: &Catalog) -> Result<usize> {
                     image,
                     reference,
                 )
-    })
+        },
+    )
 }
 
 pub fn english_jijiao_grade9_upper(graph: &Catalog) -> Result<usize> {
@@ -3159,7 +3203,7 @@ fn check_english_textbook(
     book: &EnglishTextbook,
     volume: &EnglishTextbookVolume,
 ) -> Result<usize> {
-    check_english_textbook_with_reference(graph, book, volume, |page, reference| {
+    check_english_textbook_with_reference(graph, book, volume, &[], |page, reference| {
         matches_textbook_image(volume.asset, page + volume.image_offset, reference)
     })
 }
@@ -3168,6 +3212,7 @@ fn check_english_textbook_with_reference(
     graph: &Catalog,
     book: &EnglishTextbook,
     volume: &EnglishTextbookVolume,
+    unavailable_pages: &[u16],
     matches_reference: impl Fn(u16, &str) -> bool,
 ) -> Result<usize> {
     let label = volume.label;
@@ -3311,7 +3356,10 @@ fn check_english_textbook_with_reference(
                         .copied()
                         .eq(volume.wordlist_name_pages.iter().copied())
                 } else {
-                    pages.iter().copied().eq(start..=end)
+                    pages
+                        .iter()
+                        .copied()
+                        .eq((start..=end).filter(|page| !unavailable_pages.contains(page)))
                 };
                 *actual == count && expected_pages
             }),

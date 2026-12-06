@@ -3655,3 +3655,36 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-jijiao6-upper-p047-three-song-transfer.wav` | Some old metal is made into new sheets. That is another way to care for the things we use. |
 | `english-jijiao6-upper-p059-card-song-basic.wav` | A happy holiday to everyone in our class and to all your families. |
 | `english-jijiao6-upper-p059-card-song-transfer.wav` | Listen to a note for a friend. I hope you enjoy the holidays with your family. |
+
+## 外研版小学英语五年级下册诊断录音
+
+26 段均采用 Knowhow 原创台词，由 Piper 1.8.0 和公有领域 LJSpeech medium 声线在本地合成。格式为单声道 22,050 Hz、16 位 PCM WAV。六组词音以录音的实际读法为准，另外七组听力用新情境练习原书中的听辨任务。 [教材原页与练习](../textbooks/english-primary-fltrp-grade5-lower.md)
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-primary-fltrp5-lower-p008-basic.wav` | Shirt. Turn. Short. |
+| `english-primary-fltrp5-lower-p008-transfer.wav` | Hurt. Nurse. Horse. House. |
+| `english-primary-fltrp5-lower-p009-basic.wav` | Nia joined the school show, but she could not keep time on the drum. She asked her friend to practise with her. At the show she played the song all the way through. |
+| `english-primary-fltrp5-lower-p009-transfer.wav` | Ben could not finish all the practice before his team’s match. A teammate showed him a shorter way to practise each move. Ben learned the moves and stayed with the team. |
+| `english-primary-fltrp5-lower-p020-basic.wav` | Far. Star. Four. |
+| `english-primary-fltrp5-lower-p020-transfer.wav` | Heart. Part. Port. Pet. |
+| `english-primary-fltrp5-lower-p021-basic.wav` | A volunteer in our town helps neighbours carry heavy bags. I want to help my older neighbour carry groceries on Saturdays. I can start this weekend. |
+| `english-primary-fltrp5-lower-p021-transfer.wav` | I heard about a student who reads books with younger children. Next Wednesday I will read one page with my reading partner at school. I hope to go back every Wednesday. |
+| `english-primary-fltrp5-lower-p032-basic.wav` | Chair. Pair. Peer. Poor. |
+| `english-primary-fltrp5-lower-p032-transfer.wav` | Bear. Care. Beer. Car. |
+| `english-primary-fltrp5-lower-p033-basic.wav` | This writer loved stories in many languages. He translated two stories into English so another group of children could read them. He also wrote a book of his own. |
+| `english-primary-fltrp5-lower-p033-transfer.wav` | Mira translated three children’s stories for a local library. Later, she wrote her own school play about a lost bag. |
+| `english-primary-fltrp5-lower-p044-basic.wav` | Coin. Boy. Cow. |
+| `english-primary-fltrp5-lower-p044-transfer.wav` | Voice. Choice. Chase. Cheese. |
+| `english-primary-fltrp5-lower-p045-basic.wav` | Our map had very bright lights on it. Bright light can harm its colours, so we now use softer light and close the curtains on sunny days. |
+| `english-primary-fltrp5-lower-p045-transfer.wav` | A painted page no longer stays at the sunny entrance. We put the original in safe storage and made a clear digital image. Visitors can see that image on the screen at the entrance. |
+| `english-primary-fltrp5-lower-p056-basic.wav` | Short. North. Shirt. |
+| `english-primary-fltrp5-lower-p056-transfer.wav` | Walk. Talk. Wake. |
+| `english-primary-fltrp5-lower-p057-basic.wav` | Two children walked as far as a picnic table. At the next turn they read the official sign. An arrow on the sign pointed to the park entrance, so they followed it back. |
+| `english-primary-fltrp5-lower-p057-transfer.wav` | The visitors found a signed shelter and kept to the marked trail. They asked a ranger at the shelter to confirm where they were. The ranger pointed to the safe path back to the entrance. |
+| `english-primary-fltrp5-lower-p068-basic.wav` | Cloud. Down. Road. |
+| `english-primary-fltrp5-lower-p068-transfer.wav` | Brown. Crown. Cone. |
+| `english-primary-fltrp5-lower-p069-basic.wav` | Long ago the pupils went by boat to reach the school. Today they walk across a bridge with a teacher. The school is still in the same village. |
+| `english-primary-fltrp5-lower-p069-transfer.wav` | In the past we took a small boat, then walked for thirty minutes. Now there is a footbridge, and the walk takes ten minutes. The school has the same name as before. |
+| `english-primary-fltrp5-lower-p086-basic.wav` | Welcome to our afternoon walk. First we will visit the old garden beside the north gate. After that we will go to the station museum to see its old ticket machines. |
+| `english-primary-fltrp5-lower-p086-transfer.wav` | First we will watch pottery being made in the village hall. Our second stop is the harbour museum. There you will see tools used on old fishing boats. |
