@@ -31,6 +31,8 @@ pub(crate) const FLTRP_GRADE_3_UPPER_ASSET: &str =
     "edb32f67-1cf7-94d6-0626-e14dc08b377a.t/zh-CN/1786428202337";
 pub(crate) const FLTRP_GRADE_3_LOWER_ASSET: &str =
     "cf006d93-fbec-0d59-f36e-2253fd4bb09c.t/zh-CN/1772168805631";
+pub(crate) const FLTRP_GRADE_4_UPPER_ASSET: &str =
+    "6cead28f-ad08-dcec-eda1-6cbc71f157b9.t/zh-CN/1786428337096";
 pub(crate) const FLTRP_GRADE_6_UPPER_ASSET: &str =
     "a415cb61-eb1d-170b-b7d0-e810717bf6f8.t/zh-CN/1786428079769";
 pub(crate) const FLTRP_GRADE_5_UPPER_ASSET: &str =
@@ -461,6 +463,7 @@ pub struct Audit {
     pub pep_lower_grade_9_verbs: AppendixLevel,
     pub fltrp_primary_grade_3_upper_words: IndexedLexicon,
     pub fltrp_primary_grade_3_lower_words: IndexedLexicon,
+    pub fltrp_primary_grade_4_upper_words: IndexedLexicon,
     pub fltrp_primary_grade_6_upper_words: IndexedLexicon,
     pub fltrp_primary_grade_5_upper_words: IndexedLexicon,
     pub fltrp_primary_grade_5_lower_words: IndexedLexicon,
@@ -766,6 +769,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &FLTRP_PRIMARY_GRADE_3_LOWER_WORDS,
+        )?,
+        fltrp_primary_grade_4_upper_words: audit_indexed_lexicon(
+            graph,
+            &terms,
+            &FLTRP_PRIMARY_GRADE_4_UPPER_WORDS,
         )?,
         fltrp_primary_grade_6_upper_words: audit_indexed_lexicon(
             graph,
@@ -1588,6 +1596,19 @@ const FLTRP_PRIMARY_GRADE_3_LOWER_WORDS: IndexedAppendixBook = IndexedAppendixBo
         "../content/textbooks/english-primary-fltrp-grade3-lower-vocabulary.json"
     ),
     ..FLTRP_PRIMARY_GRADE_3_UPPER_WORDS
+};
+
+const FLTRP_PRIMARY_GRADE_4_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "外研版小学四上",
+    grade: 4,
+    volume: "四年级上册",
+    asset: FLTRP_GRADE_4_UPPER_ASSET,
+    word_count: 178,
+    printed_entries: &[38, 42, 42, 43, 33, 33, 32, 38, 29, 13],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-primary-fltrp-grade4-upper-vocabulary.json"
+    ),
+    ..FLTRP_PRIMARY_GRADE_3_LOWER_WORDS
 };
 
 const FLTRP_PRIMARY_GRADE_6_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {

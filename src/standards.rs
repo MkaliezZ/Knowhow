@@ -1,19 +1,19 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
     Audit, COMPULSORY_EDITION, FLTRP_GRADE_3_LOWER_ASSET, FLTRP_GRADE_3_UPPER_ASSET,
-    FLTRP_GRADE_5_LOWER_ASSET, FLTRP_GRADE_5_UPPER_ASSET, FLTRP_GRADE_6_UPPER_ASSET,
-    FLTRP_PRIMARY_EDITION, JIJIAO_GRADE_3_LOWER_ASSET, JIJIAO_GRADE_3_LOWER_AZ_ONLY,
-    JIJIAO_GRADE_3_UPPER_ASSET, JIJIAO_GRADE_3_UPPER_AZ_ONLY, JIJIAO_GRADE_4_LOWER_ASSET,
-    JIJIAO_GRADE_4_LOWER_AZ_ONLY, JIJIAO_GRADE_4_UPPER_ASSET, JIJIAO_GRADE_4_UPPER_AZ_ONLY,
-    JIJIAO_GRADE_5_UPPER_ASSET, JIJIAO_GRADE_5_UPPER_AZ_ONLY, JIJIAO_GRADE_6_UPPER_ASSET,
-    JIJIAO_GRADE_6_UPPER_AZ_ONLY, JIJIAO_GRADE_7_LOWER_ASSET, JIJIAO_GRADE_7_UPPER_ASSET,
-    JIJIAO_GRADE_8_LOWER_ASSET, JIJIAO_GRADE_8_UPPER_ASSET, JIJIAO_GRADE_9_UPPER_ASSET,
-    JIJIAO_JUNIOR_EDITION, JIJIAO_PRIMARY_EDITION, LUJIAO_FIVE_FOUR_EDITION,
-    LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET, PEP_GRADE_6_LOWER_2013_ASSET,
-    PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_8_LOWER_ASSET, PEP_GRADE_8_UPPER_ASSET,
-    PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION,
-    SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY,
-    SHANGHAI_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_ASSET,
+    FLTRP_GRADE_4_UPPER_ASSET, FLTRP_GRADE_5_LOWER_ASSET, FLTRP_GRADE_5_UPPER_ASSET,
+    FLTRP_GRADE_6_UPPER_ASSET, FLTRP_PRIMARY_EDITION, JIJIAO_GRADE_3_LOWER_ASSET,
+    JIJIAO_GRADE_3_LOWER_AZ_ONLY, JIJIAO_GRADE_3_UPPER_ASSET, JIJIAO_GRADE_3_UPPER_AZ_ONLY,
+    JIJIAO_GRADE_4_LOWER_ASSET, JIJIAO_GRADE_4_LOWER_AZ_ONLY, JIJIAO_GRADE_4_UPPER_ASSET,
+    JIJIAO_GRADE_4_UPPER_AZ_ONLY, JIJIAO_GRADE_5_UPPER_ASSET, JIJIAO_GRADE_5_UPPER_AZ_ONLY,
+    JIJIAO_GRADE_6_UPPER_ASSET, JIJIAO_GRADE_6_UPPER_AZ_ONLY, JIJIAO_GRADE_7_LOWER_ASSET,
+    JIJIAO_GRADE_7_UPPER_ASSET, JIJIAO_GRADE_8_LOWER_ASSET, JIJIAO_GRADE_8_UPPER_ASSET,
+    JIJIAO_GRADE_9_UPPER_ASSET, JIJIAO_JUNIOR_EDITION, JIJIAO_PRIMARY_EDITION,
+    LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET,
+    PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_8_LOWER_ASSET,
+    PEP_GRADE_8_UPPER_ASSET, PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES,
+    SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
+    SENIOR_SELECTIVE_VOCABULARY, SHANGHAI_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_ASSET,
     YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION,
     matches_textbook_image,
 };
@@ -1189,6 +1189,9 @@ pub const ENGLISH_PRIMARY_FLTRP_GRADE3_UPPER: &str =
 pub const ENGLISH_PRIMARY_FLTRP_GRADE3_LOWER: &str =
     include_str!("../content/textbooks/english-primary-fltrp-grade3-lower.json");
 
+pub const ENGLISH_PRIMARY_FLTRP_GRADE4_UPPER: &str =
+    include_str!("../content/textbooks/english-primary-fltrp-grade4-upper.json");
+
 pub const ENGLISH_PRIMARY_FLTRP_GRADE6_UPPER: &str =
     include_str!("../content/textbooks/english-primary-fltrp-grade6-upper.json");
 
@@ -1480,6 +1483,40 @@ const FLTRP_PRIMARY_GRADE3_LOWER: EnglishTextbookVolume = EnglishTextbookVolume 
     ],
     wordlist_name_pages: &[91],
     ..FLTRP_PRIMARY_GRADE3_UPPER
+};
+
+const FLTRP_PRIMARY_GRADE4_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "外研版小学四上",
+    title: "四年级上册",
+    grade: 4,
+    asset: FLTRP_GRADE_4_UPPER_ASSET,
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6cead28f-ad08-dcec-eda1-6cbc71f157b9&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 I love sports", (2, 13, 12)),
+        ("Unit 2 Helping at home", (14, 25, 12)),
+        ("Unit 3 What’s the weather like?", (26, 37, 13)),
+        ("Unit 4 Wonderful seasons", (38, 49, 12)),
+        ("Unit 5 Let’s go!", (50, 61, 12)),
+        ("Unit 6 Find your way", (62, 73, 12)),
+        ("Plays", (76, 81, 6)),
+        ("附录词汇", (82, 85, 165)),
+        ("附录 A–Z", (86, 90, 165)),
+        ("附录专名", (91, 91, 13)),
+        ("附录剧本词汇", (92, 92, 12)),
+    ],
+    wordlist_pages: &[
+        (82, 38),
+        (83, 42),
+        (84, 42),
+        (85, 43),
+        (86, 33),
+        (87, 33),
+        (88, 32),
+        (89, 38),
+        (90, 29),
+        (91, 13),
+    ],
+    ..FLTRP_PRIMARY_GRADE3_LOWER
 };
 
 const FLTRP_PRIMARY_GRADE6_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -3025,6 +3062,34 @@ pub fn english_fltrp_primary_grade3_lower(graph: &Catalog, vocabulary: &Audit) -
             "tomorrow",
             "bad",
             "in front of",
+        ],
+    )?;
+    Ok(count)
+}
+
+pub fn english_fltrp_primary_grade4_upper(graph: &Catalog, vocabulary: &Audit) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_PRIMARY_FLTRP_GRADE4_UPPER)?;
+    let volume = &FLTRP_PRIMARY_GRADE4_UPPER;
+    let count = check_english_textbook(graph, &book, volume)?;
+    check_assessed_appendix_terms(
+        &book,
+        vocabulary,
+        volume.label,
+        "附录剧本词汇",
+        "剧本词项 · ",
+        &[
+            "take off",
+            "start",
+            "shine",
+            "win",
+            "lovely",
+            "cry",
+            "I'm fine",
+            "Martin",
+            "Mike",
+            "restaurant",
+            "duck",
+            "at last",
         ],
     )?;
     Ok(count)
