@@ -210,6 +210,14 @@ impl Session {
             !focus.is_empty() && focus.iter().all(|id| graph.topics.contains_key(id)),
             "请选择有效的诊断范围"
         );
+        let focus: Vec<_> = focus
+            .into_iter()
+            .filter(|id| !graph.topics[id].is_observation_only())
+            .collect();
+        ensure!(
+            !focus.is_empty(),
+            "该范围提供自然活动观察。请选择可作答的知识点开始诊断"
+        );
         ensure!((2..=100).contains(&budget), "题量应在 2 到 100 之间");
 
         // Sample different units before spending a class-wide budget on the same unit.
@@ -523,6 +531,20 @@ mod tests {
         assert!(!grade(question, "See you on friday.").unwrap());
         assert!(!grade(question, "see you on Friday.").unwrap());
         assert!(!grade(question, "See you on Friday").unwrap());
+    }
+
+    #[test]
+    fn observation_only_topics_are_excluded_from_diagnosis() {
+        let graph = Catalog::embedded().unwrap();
+        let preschool = "early.listen-and-understand";
+        let adaptation = "adapt.school-learning-capabilities";
+        let school = "chinese.retell-short-story-event-chain";
+        let focus = |ids: &[&str]| ids.iter().map(|id| id.to_string()).collect();
+        assert!(Session::start(&graph, focus(&[preschool, adaptation]), 2, None).is_err());
+        let session =
+            Session::start(&graph, focus(&[preschool, adaptation, school]), 2, None).unwrap();
+        assert_eq!(session.focus, [school]);
+        assert_eq!(session.next(&graph).unwrap().topic, school);
     }
 
     #[test]

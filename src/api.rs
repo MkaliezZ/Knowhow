@@ -100,6 +100,12 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             }),
         )
         .route(
+            "/api/practice/early-learning",
+            get(|State(app): State<App>| async move {
+                Json(crate::early_learning::guide(&app.graph)).into_response()
+            }),
+        )
+        .route(
             "/api/practice/integrated-practice",
             get(|| async {
                 (

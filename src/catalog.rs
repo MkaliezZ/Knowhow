@@ -57,6 +57,23 @@ pub struct Topic {
     pub editions: Vec<Edition>,
     #[serde(default)]
     pub mentor: Option<String>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub observations: Vec<Observation>,
+}
+
+impl Topic {
+    pub fn is_observation_only(&self) -> bool {
+        !self.observations.is_empty()
+    }
+}
+
+#[derive(Clone, Deserialize, Serialize)]
+pub struct Observation {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub age_range: Option<[u8; 2]>,
+    pub activity: String,
+    pub look_for: String,
+    pub support: String,
 }
 
 #[derive(Clone, Deserialize, Serialize)]
@@ -90,6 +107,11 @@ impl Edition {
     }
 
     fn valid_grade_placement(&self, topic_grade: u8) -> bool {
+        if topic_grade == 0 {
+            return self.grade.is_none()
+                && self.grade_range.is_none()
+                && self.band.as_deref().is_none_or(|band| band == "学前");
+        }
         let mut grades = self.grades(topic_grade);
         !(grades.is_empty() || self.grade.is_some() && self.grade_range.is_some())
             && grades.all(|grade| {
@@ -271,6 +293,7 @@ pub struct Filter {
 
 fn band_for_grade(grade: u8) -> &'static str {
     match grade {
+        0 => "学前",
         1..=6 => "小学",
         7..=9 => "初中",
         10..=12 => "高中",
@@ -280,7 +303,7 @@ fn band_for_grade(grade: u8) -> &'static str {
 
 impl Filter {
     fn matches_level(&self, grade: u8, band: &str) -> bool {
-        self.grade.is_none_or(|value| value == grade)
+        self.grade.is_none_or(|value| grade != 0 && value == grade)
             && self.band.as_deref().is_none_or(|value| value == band)
     }
 
@@ -342,6 +365,7 @@ pub struct Coverage {
     pub diagnostic_questions: usize,
     pub practice_examples: usize,
     pub diagnostic_ready: usize,
+    pub observation_ready: usize,
     pub links: usize,
     pub cross_subject_links: usize,
     pub isolated_topic_ids: Vec<String>,
@@ -361,6 +385,7 @@ pub struct SubjectCoverage {
     pub questions: usize,
     pub diagnostic_questions: usize,
     pub diagnostic_ready: usize,
+    pub observation_ready: usize,
     pub linked_topics: usize,
     pub grades: BTreeMap<u8, usize>,
     pub with_edition: usize,
@@ -836,6 +861,10 @@ impl Catalog {
             ),
             ("劳动", include_str!("../content/subjects/labor.json")),
             (
+                crate::early_learning::SUBJECT,
+                include_str!("../content/subjects/early-learning.json"),
+            ),
+            (
                 "综合实践活动",
                 include_str!("../content/subjects/integrated-practice.json"),
             ),
@@ -957,7 +986,9 @@ impl Catalog {
             );
             let expected_band = band_for_grade(topic.grade);
             ensure!(
-                !expected_band.is_empty() && topic.band == expected_band,
+                !expected_band.is_empty()
+                    && topic.band == expected_band
+                    && (topic.grade != 0 || topic.is_observation_only()),
                 "invalid stage for {id}"
             );
             ensure!(
@@ -972,6 +1003,25 @@ impl Catalog {
                 .into_iter()
                 .all(|field| !field.trim().is_empty()),
                 "incomplete topic {id}"
+            );
+            let mut observation_ages = BTreeSet::new();
+            ensure!(
+                topic.observations.iter().all(|observation| {
+                    match observation.age_range {
+                        Some([3, 4] | [4, 5] | [5, 6]) if topic.grade == 0 => {}
+                        None if topic.grade != 0 => {}
+                        _ => return false,
+                    }
+                    observation_ages.insert(observation.age_range)
+                        && [
+                            &observation.activity,
+                            &observation.look_for,
+                            &observation.support,
+                        ]
+                        .into_iter()
+                        .all(|text| !text.trim().is_empty())
+                }),
+                "invalid or duplicate observation for {id}"
             );
             ensure!(
                 titles.insert((topic.subject.clone(), normalize(&topic.title))),
@@ -1027,6 +1077,10 @@ impl Catalog {
             ensure!(
                 valid_id(&id) && graph.topics.contains_key(&question.topic),
                 "invalid question reference {id}"
+            );
+            ensure!(
+                !graph.topics[&question.topic].is_observation_only(),
+                "observation-only topic cannot carry a question: {id}"
             );
             let stem = normalize(&question.prompt);
             ensure!(
@@ -1102,6 +1156,14 @@ impl Catalog {
             ensure!(
                 link.prerequisite != link.unlocks && !link.reason.trim().is_empty(),
                 "invalid edge at {}",
+                link.unlocks
+            );
+            ensure!(
+                link.strength == Strength::Helpful
+                    || !(graph.topics[&link.prerequisite].is_observation_only()
+                        || graph.topics[&link.unlocks].is_observation_only()),
+                "observation-only topics can only have helpful edges: {} -> {}",
+                link.prerequisite,
                 link.unlocks
             );
             ensure!(
@@ -1277,8 +1339,11 @@ impl Catalog {
             } else {
                 isolated_topic_ids.push(topic.id.clone());
             }
-            *area.grades.entry(topic.grade).or_insert(0) += 1;
+            if topic.grade != 0 {
+                *area.grades.entry(topic.grade).or_insert(0) += 1;
+            }
             area.with_edition += usize::from(!topic.editions.is_empty());
+            area.observation_ready += usize::from(topic.is_observation_only());
             let questions = self.questions_for(&topic.id);
             area.questions += questions.len();
             let mut basic = false;
@@ -1325,6 +1390,10 @@ impl Catalog {
             diagnostic_questions,
             practice_examples: self.questions.len() - diagnostic_questions,
             diagnostic_ready,
+            observation_ready: subject_coverage
+                .values()
+                .map(|area| area.observation_ready)
+                .sum(),
             links: self.links.len(),
             cross_subject_links,
             isolated_topic_ids,

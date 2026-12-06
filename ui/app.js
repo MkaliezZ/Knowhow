@@ -81,6 +81,10 @@ async function loadFacets() {
 }
 
 function displayedGrade(topic, params) {
+  if (topic.band === '学前') {
+    const ages = topic.observations.flatMap(item => item.age_range);
+    return `${Math.min(...ages)}–${Math.max(...ages)} 岁`;
+  }
   const grade = params.get('grade');
   if (grade) return `${grade} 年级`;
   const edition = params.get('edition');
@@ -143,7 +147,8 @@ async function select(id, updateHash = true) {
   if (updateHash) history.replaceState(null, '', '#topic=' + encodeURIComponent(id));
   for (const control of topics.querySelectorAll('button')) control.setAttribute('aria-pressed', String(control.dataset.topic === id));
   const detail = byId('detail');
-  detail.replaceChildren(element('p', `${topic.subject} · ${topic.band} · 建议 ${topic.grade} 年级 · ${topic.unit}`, 'meta'),
+  const level = topic.band === '学前' ? displayedGrade(topic, new URLSearchParams()) : `建议 ${topic.grade} 年级`;
+  detail.replaceChildren(element('p', `${topic.subject} · ${topic.band} · ${level} · ${topic.unit}`, 'meta'),
     element('h2', topic.title, 'lesson-title'), element('p', topic.goal), element('p', topic.explanation));
   if (topic.mentor) detail.append(element('p', `语音课堂人物 ${topic.mentor}`, 'meta'));
   const citation = element('p', undefined, 'source');
@@ -194,7 +199,18 @@ async function select(id, updateHash = true) {
     }
     detail.append(example);
   }
-  detail.append(button('测一下这个知识点', () => showStart({ topic: id }), 'primary'));
+  if (topic.observations?.length) {
+    for (const item of topic.observations) {
+      const observation = element('details');
+      observation.open = topic.observations.length === 1;
+      const label = item.age_range ? `${item.age_range.join('–')} 岁日常活动观察` : '入学适应观察';
+      observation.append(element('summary', label), element('p', item.activity),
+        element('p', `观察表现　${item.look_for}`), element('p', `成人支持　${item.support}`));
+      detail.append(observation);
+    }
+  } else {
+    detail.append(button('测一下这个知识点', () => showStart({ topic: id }), 'primary'));
+  }
   byId('graph-area').hidden = false;
   await loadGraph();
 }
@@ -326,6 +342,12 @@ function remember(profile) {
 function showStart(config = {}) {
   switchView('practice');
   const quiz = byId('quiz');
+  const scope = filterValues();
+  if (!config.topic && (scope.band === '学前' || scope.subject === '学前发展与幼小衔接')) {
+    quiz.replaceChildren(element('p', '当前范围提供日常活动观察。请打开目录中的目标查看活动与支持方法。'),
+      button('返回目录', () => switchView('library')));
+    return;
+  }
   const actions = element('div', undefined, 'actions');
   const budget = element('input');
   budget.type = 'number'; budget.min = 2; budget.max = 100; budget.value = 16;
@@ -340,7 +362,6 @@ function showStart(config = {}) {
     label.append(nickname);
     actions.append(label);
   }
-  const scope = filterValues();
   actions.append(button('开始诊断', async () => {
     if (!budget.reportValidity()) return;
     if (!learner) {
@@ -613,7 +634,7 @@ window.addEventListener('hashchange', () => run(openLinkedTopic));
 
 run(async () => {
   const stats = await api('/api/coverage');
-  byId('metrics').textContent = `${Object.keys(stats.subjects).length} 门学科 · ${stats.topics} 个知识点 · ${stats.diagnostic_questions} 道诊断题 · ${stats.cross_subject_links} 条跨学科关联`;
+  byId('metrics').textContent = `${Object.keys(stats.subjects).length} 个领域 · ${stats.topics} 个条目 · ${stats.diagnostic_questions} 道诊断题 · ${stats.cross_subject_links} 条跨学科关联`;
   for (const subject of Object.keys(stats.subjects)) filters.elements.subject.append(element('option', subject));
   for (let grade = 1; grade <= 12; grade++) {
     const option = element('option', `${grade} 年级`); option.value = String(grade);

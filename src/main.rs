@@ -2,6 +2,7 @@ mod api;
 mod audio;
 mod catalog;
 mod diagnosis;
+mod early_learning;
 mod integrated_practice;
 mod standards;
 mod vocabulary;
@@ -18,6 +19,7 @@ async fn main() -> Result<()> {
     match args.as_slice() {
         [cmd] if cmd == "check" => {
             let requirements = standards::check(&graph)?;
+            let (early_topics, early_observations) = early_learning::check(&graph)?;
             let chinese_teaching_guidance = standards::chinese_teaching_guidance()?;
             let [
                 chinese_primary_grade1_upper,
@@ -141,6 +143,9 @@ async fn main() -> Result<()> {
             graph.check_pep_primary_appendices()?;
             println!("目录、来源、题目答案和先修关系校验通过");
             println!("课标对照中的 {requirements} 项要求均有可用诊断题");
+            println!(
+                "学前发展与幼小衔接：{early_topics} 项目标，{early_observations} 个自然活动观察入口"
+            );
             println!(
                 "义教语文 {chinese_teaching_guidance} 条任务群教学提示有活动、观察证据及学习内容定位"
             );

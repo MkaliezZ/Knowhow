@@ -342,12 +342,39 @@
     "http_requests_passed": 1262,
     "legacy_sqlite_sessions_resumed": 3
   },
-  "next_focus": {
+  "early_learning_verified": {
     "subject": "学前发展与幼小衔接",
+    "api_path": "/api/practice/early-learning",
     "development_guide": "https://hudong.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html",
     "transition_guidance": "https://hudong.moe.gov.cn/srcsite/A06/s3327/202104/t20210408_525137.html",
     "assessment_guidance": "https://www.moe.gov.cn/srcsite/A06/s3327/202202/t20220214_599198.html",
-    "remaining_work": "核对五个领域和三个年龄段的 32 项发展目标，登记自然活动观察和幼小双向衔接，并连接到小学低年级相关知识点",
+    "development_objectives": 32,
+    "readiness_objectives": 16,
+    "adaptation_objectives": 16,
+    "new_observations": 128,
+    "new_links": 68,
+    "new_cross_subject_links": 19,
+    "topics": 9946,
+    "diagnostic_ready": 9882,
+    "diagnostic_questions": 100032,
+    "observation_ready": 64,
+    "links": 16852,
+    "cross_subject_links": 4066,
+    "isolated_topics": 0,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 9946,
+    "rust_tests_passed": 162,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_checks_passed": 231,
+    "legacy_sqlite_sessions_resumed": 3,
+    "edge_smoke_passed": true
+  },
+  "next_focus": {
+    "subject": "普通高中独立音乐与美术",
+    "remaining_work": "核对两门课程的正式课标版本与模块内容，补齐有缺口的知识点、图谱关系、诊断题与作品取证",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }
 }
