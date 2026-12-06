@@ -842,7 +842,30 @@ impl Catalog {
                 include_str!("../content/subjects/physical-education-senior.json"),
             ),
             ("语文", include_str!("../content/subjects/chinese.json")),
-            ("英语", include_str!("../content/subjects/english.json")),
+            (
+                "英语",
+                include_str!("../content/subjects/english-primary.json"),
+            ),
+            (
+                "英语",
+                include_str!("../content/subjects/english-junior-grade7.json"),
+            ),
+            (
+                "英语",
+                include_str!("../content/subjects/english-junior-grade8.json"),
+            ),
+            (
+                "英语",
+                include_str!("../content/subjects/english-junior-grade9.json"),
+            ),
+            (
+                "英语",
+                include_str!("../content/subjects/english-senior.json"),
+            ),
+            (
+                "英语",
+                include_str!("../content/subjects/english-links.json"),
+            ),
             ("物理", include_str!("../content/subjects/physics.json")),
             ("化学", include_str!("../content/subjects/chemistry.json")),
             ("生物", include_str!("../content/subjects/biology.json")),

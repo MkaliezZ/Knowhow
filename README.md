@@ -300,6 +300,8 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 知识点、诊断题和关系在 [content/subjects](content/subjects)，课标条款与题号的对应关系在 [content/standards](content/standards)。[教材定位](content/textbooks)保留版本和页码，[课堂活动](content/practice)说明应收集什么作品或操作证据。基础题、迁移题和学生实际完成的作品应分别核验。教材位置的 `diagnostic_questions` 可为指定栏目登记题号，至少包含同一知识点的一道基础题和一道迁移题。
 
+英语知识点按主年级归档为小学、初中七至九年级、高中共五份。题目随所属知识点归档，跨学段的教材定位仍可引用同一个知识点。英语学科文件中的关系集中在 [english-links.json](content/subjects/english-links.json)。
+
 ```sh
 cargo fmt --check
 cargo test --release --locked
