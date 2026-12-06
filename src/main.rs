@@ -1,4 +1,5 @@
 mod api;
+mod arts_standalone;
 mod audio;
 mod catalog;
 mod diagnosis;
@@ -20,6 +21,7 @@ async fn main() -> Result<()> {
         [cmd] if cmd == "check" => {
             let requirements = standards::check(&graph)?;
             let (early_topics, early_observations) = early_learning::check(&graph)?;
+            let (arts_modules, arts_topics) = arts_standalone::check(&graph)?;
             let chinese_teaching_guidance = standards::chinese_teaching_guidance()?;
             let [
                 chinese_primary_grade1_upper,
@@ -143,6 +145,9 @@ async fn main() -> Result<()> {
             graph.check_pep_primary_appendices()?;
             println!("目录、来源、题目答案和先修关系校验通过");
             println!("课标对照中的 {requirements} 项要求均有可用诊断题");
+            println!(
+                "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
+            );
             println!(
                 "学前发展与幼小衔接：{early_topics} 项目标，{early_observations} 个自然活动观察入口"
             );

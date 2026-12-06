@@ -106,6 +106,15 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             }),
         )
         .route(
+            "/api/practice/arts-senior-standalone",
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "application/json; charset=utf-8")],
+                    crate::arts_standalone::GUIDANCE,
+                )
+            }),
+        )
+        .route(
             "/api/practice/integrated-practice",
             get(|| async {
                 (

@@ -871,6 +871,10 @@ impl Catalog {
             ("艺术", include_str!("../content/subjects/arts.json")),
             ("艺术", include_str!("../content/subjects/arts-senior.json")),
             (
+                "艺术",
+                include_str!("../content/subjects/arts-senior-standalone.json"),
+            ),
+            (
                 "体育与健康",
                 include_str!("../content/subjects/physical-education.json"),
             ),
