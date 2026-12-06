@@ -3840,3 +3840,44 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-yilin3-upper-song-remember-order-transfer.wav` | U. W. V. |
 | `english-yilin3-upper-voice-name-basic.wav` | Hi, I’m Jo. Hello, I’m Ben. |
 | `english-yilin3-upper-voice-name-transfer.wav` | Hello, Maya. I’m Nora. Leo is in class. |
+
+## 译林版小学英语四年级上册
+
+以下录音使用 eSpeak NG 的美式英语声音合成，脚本为本库独立编写。
+
+| 文件 | 独立编写的脚本 |
+| --- | --- |
+| `english-yilin4-upper-ck-final-single-sound-basic.wav` | Back. Bed. Duck. |
+| `english-yilin4-upper-ck-final-single-sound-transfer.wav` | Sock. Cap. Kick. |
+| `english-yilin4-upper-hard-c-initial-basic.wav` | Cup. Sun. Coat. |
+| `english-yilin4-upper-hard-c-initial-transfer.wav` | Sit. Cat. Net. |
+| `english-yilin4-upper-listen-activity-and-clock-basic.wav` | I’m Mia. I have dinner at six fifteen. I read at seven. |
+| `english-yilin4-upper-listen-activity-and-clock-transfer.wav` | Dinner is still at six fifteen. We move drawing from seven to seven thirty. |
+| `english-yilin4-upper-listen-sport-pref-basic.wav` | I’m Rui. I used to like football. Now I like swimming best. |
+| `english-yilin4-upper-listen-sport-pref-transfer.wav` | I’m Nia. I like playing ping-pong. I’m Kai. I like running. |
+| `english-yilin4-upper-listen-subject-choices-basic.wav` | I have Science today. I like Art best. |
+| `english-yilin4-upper-listen-subject-choices-transfer.wav` | I’m Jo. I have Music today, but I like Maths best. I’m Lei. Music is my favourite. |
+| `english-yilin4-upper-listen-toy-choice-basic.wav` | The robot has long legs. I like the bear. It has big eyes. |
+| `english-yilin4-upper-listen-toy-choice-transfer.wav` | Please bring the rabbit with long ears. Wait. Bring the rabbit with short ears. |
+| `english-yilin4-upper-listen-week-plan-basic.wav` | I play football on Wednesday. I have a music lesson on Friday. |
+| `english-yilin4-upper-listen-week-plan-transfer.wav` | Swimming moves from Monday to Wednesday. Drawing stays on Friday. |
+| `english-yilin4-upper-long-a-listening-basic.wav` | Cake. Bag. Gate. |
+| `english-yilin4-upper-long-a-listening-transfer.wav` | Cat. Lake. Ham. |
+| `english-yilin4-upper-long-e-listening-basic.wav` | We. Pen. Me. |
+| `english-yilin4-upper-long-e-listening-transfer.wav` | Ten. Tree. Red. |
+| `english-yilin4-upper-party-clothes-listen-basic.wav` | Max wants a red cap. Aya wants a blue cap. |
+| `english-yilin4-upper-party-clothes-listen-transfer.wav` | Draw a blue shirt and white trousers. Wait, make the trousers grey. |
+| `english-yilin4-upper-s-voice-match-basic.wav` | Bus. Rose. Class. |
+| `english-yilin4-upper-s-voice-match-transfer.wav` | Bus. Nose. Class. |
+| `english-yilin4-upper-short-a-listening-basic.wav` | Map. Cake. Bat. |
+| `english-yilin4-upper-short-a-listening-transfer.wav` | Name. Hat. Late. |
+| `english-yilin4-upper-short-e-listening-basic.wav` | Pen. See. Red. |
+| `english-yilin4-upper-short-e-listening-transfer.wav` | Feel. Wet. Feet. |
+| `english-yilin4-upper-three-beat-stress-basic.wav` | Banana. |
+| `english-yilin4-upper-three-beat-stress-transfer.wav` | Potato. Elephant. |
+| `english-yilin4-upper-w-beginnings-basic.wav` | Wet. Net. Win. |
+| `english-yilin4-upper-w-beginnings-transfer.wav` | Red. Web. Bed. |
+| `english-yilin4-upper-weather-listen-actual-basic.wav` | It is sunny this morning. It may rain after lunch. |
+| `english-yilin4-upper-weather-listen-actual-transfer.wav` | At first it was sunny. It got windy later in the morning. |
+| `english-yilin4-upper-word-stress-basic.wav` | Jacket. |
+| `english-yilin4-upper-word-stress-transfer.wav` | Picture. About. |

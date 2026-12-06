@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 9,803 个知识点和 97,470 道诊断题。16,511 条关系中有 3,992 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。后续开发优先覆盖英语、语文、数学、物理、化学、生物、地理、历史、思想政治和义教道德与法治。高中独立音乐、美术、综合实践活动及日语、俄语、德语、法语、西班牙语不列入后续建库范围。各科教材定位与待补范围见进度表。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 9,804 个知识点和 97,974 道诊断题。16,516 条关系中有 3,995 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。后续开发优先覆盖英语、语文、数学、物理、化学、生物、地理、历史、思想政治和义教道德与法治。高中独立音乐、美术、综合实践活动及英语以外的外语不列入后续建库范围。各科教材定位与待补范围见进度表。[课程覆盖进度](content/standards/STATUS.md)
 
 义教语文 2025 年修订课标按六三学制逐条核对了一至九年级的 73 条编号学段要求及 4 段文化内容实施说明。每条配基础题、迁移题和课堂观察方法。识字积累、书法临摹、整本书阅读等表现由课堂和学习档案记录。[语文学段实作](content/practice/chinese-stages.md#一至九年级课标逐条对照)
 
@@ -89,6 +89,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 高中英语附录 4 的 5 个案例已登记 35 项。27 项有基础题与迁移题，采访、实验和独立成稿等 8 项有准备练习及课堂观察。学生可按年级或单元练习人物报道、问卷与记忆、科学调查和灾害报道。[高中教学案例与课堂记录](content/practice/english-senior-teaching-cases.md)
 
 译林版小学英语三年级上册已核对 2026 年 7 月第 3 次印刷的八个单元、两个项目、学习提示和附录。388 个选练入口关联 25 个知识点、21 项现行课标要求和 478 道去重诊断题。新增 426 道原创题、22 段听辨和 1 个知识点，复用 52 道逐字母听辨题。123 个词汇义项从分单元词表或 A–Z 进入同一题组。10 个人物名称和元旦均可单练。 两册合计 739 个选练入口与 916 道去重题。 [译林版三上逐页对照](content/textbooks/english-primary-yilin-grade3-upper.md)
+
+译林版小学英语四年级上册已核对 2026 年 7 月第 2 次印刷。八个单元、两个项目、学习提示和附录共 410 个选练入口，关联 40 个知识点、14 项现行课标要求、504 道原创诊断题，含 34 段听辨。158 个词汇义项可从分单元词表和 A–Z 进入同一题组，另有 9 项附录专名和 4 个正文城市名称。 [译林版四上逐页对照](content/textbooks/english-primary-yilin-grade4-upper.md)
 
 译林版小学英语三年级下册已登记八个单元、两个项目、学习提示和词表。全册 351 个选练入口关联 39 个知识点、21 项现行课标要求和 438 道原创诊断题，含 26 段听辨。132 个词汇义项可从分单元词表和 A–Z 进入同一题组，另有 3 个专名可单练。本轮新增 406 道题及 4 条关系，其中 3 条跨学科。 [译林版小学三下逐页对照](content/textbooks/english-primary-yilin-grade3-lower.md)
 
@@ -259,6 +261,8 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 `GET /api/practice/english-junior-pep-grade8-upper-lexicon` 提供人教版八上逐词选练题号、印刷页和课标。分单元词表和 A–Z 可用各自的 `section` 发起同一题组。 [词表双索引](content/textbooks/english-junior-pep-grade8-upper.md#分单元词表与-az-双索引)
 
 `GET /api/practice/english-junior-pep-grade8-lower-appendices` 提供人教版八下附录的逐项原页、基础题和迁移题及适用课标。用对应的 `section` 发起专项练习。 [八下附录逐项索引](content/textbooks/english-junior-pep-grade8-lower-appendices.json)
+
+`GET /api/practice/english-primary-yilin-grade4-upper` 提供译林版小学四上正文、项目及附录的原页、现行课标和题号。用返回的版本、册次和 `lessons[].section`，以小学四年级发起选练。 [译林版四上逐页对照](content/textbooks/english-primary-yilin-grade4-upper.md)
 
 `GET /api/practice/english-primary-fltrp-grade3-upper` 提供外研版小学三上正文、逐词附录、原页、课标与题号。 [外研版小学三上逐页对照](content/textbooks/english-primary-fltrp-grade3-upper.md)
 
