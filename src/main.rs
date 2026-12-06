@@ -2,6 +2,7 @@ mod api;
 mod audio;
 mod catalog;
 mod diagnosis;
+mod integrated_practice;
 mod standards;
 mod vocabulary;
 

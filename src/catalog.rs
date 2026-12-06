@@ -835,6 +835,10 @@ impl Catalog {
                 include_str!("../content/subjects/technology-engineering.json"),
             ),
             ("劳动", include_str!("../content/subjects/labor.json")),
+            (
+                "综合实践活动",
+                include_str!("../content/subjects/integrated-practice.json"),
+            ),
             ("艺术", include_str!("../content/subjects/arts.json")),
             ("艺术", include_str!("../content/subjects/arts-senior.json")),
             (

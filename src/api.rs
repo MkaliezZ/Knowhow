@@ -100,6 +100,15 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             }),
         )
         .route(
+            "/api/practice/integrated-practice",
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "application/json; charset=utf-8")],
+                    crate::integrated_practice::GUIDANCE,
+                )
+            }),
+        )
+        .route(
             "/api/practice/english-preparatory",
             get(|| async {
                 (

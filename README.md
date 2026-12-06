@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 9,845 个知识点和 99,958 道诊断题。16,727 条关系中有 4,030 条跨学科，现有知识点均可沿图谱关系连接。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。全量开发按各学段正式课程及教材逐项对照，优先补英语、语文和数学等已有工作线。 [课程覆盖进度](content/standards/STATUS.md)
+当前收录 17 个国家课程领域的 9,882 个知识点和 100,032 道诊断题。16,784 条关系中有 4,047 条跨学科，现有知识点均可沿图谱关系连接。7,124 项已登记的课程标准与课程方案要求及示例有可追溯的题证。全量开发按各学段正式课程及教材逐项对照，优先补英语、语文和数学等已有工作线。 [课程覆盖进度](content/standards/STATUS.md)
+
+综合实践活动已登记小学、初中、高中 12 项学段目标、18 个活动要素及 7 项实施与评价要点。37 个知识点有 74 道原创诊断题，152 项推荐主题各有实际任务、作品证据和观察点。 [指导纲要对照与选练](content/standards/integrated-practice.md)
 
 义教语文 2025 年修订课标按六三学制逐条核对了一至九年级的 73 条编号学段要求及 4 段文化内容实施说明。每条配基础题、迁移题和课堂观察方法。识字积累、书法临摹、整本书阅读等表现由课堂和学习档案记录。[语文学段实作](content/practice/chinese-stages.md#一至九年级课标逐条对照)
 
@@ -261,6 +263,8 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 打开 `http://127.0.0.1:8799/` 使用学习界面。`GET /api/coverage` 给出当前覆盖统计和孤立知识点 ID（`isolated_topic_ids`），每科的 `linked_topics` 统计至少有一条先修或后续关系的知识点。`GET /api/topics` 支持按学科、年级、教材和单元检索。诊断会话保存在启动命令指定的本地数据库中。答题接口的 `next.type` 标明选择题、数值题或短文本题（`choice`、`number`、`text`）。短文本继续用同一个接口提交 `answer` 字符串，按题中要求输入词、短语或短句。专门检测大写的题保留大小写判分。`GET /api/practice/english-preparatory` 提供一至二年级可选听做活动的录音、打印图卡和教师观察判据。 [教师活动指南](content/practice/english-preparatory.md)
 
 `GET /api/practice/english-primary-pep-grade6-lower-2013` 返回人教 PEP 六年级下册在架版的原页、知识点、题号和现行课标定位。按该接口给出的版本、册次和 `lessons[].section`，以小学六年级启动选练。
+
+`GET /api/practice/integrated-practice` 返回综合实践活动的学段、原表定位、诊断题和过程取证。推荐主题配有同学段准备题组。 [活动使用说明](content/standards/integrated-practice.md)
 
 `GET /api/practice/english-primary-yilin-grade6-lower-2013` 返回译林版小学英语六下在架本原页及选练入口。使用接口所列版本、册次和栏目，以小学六年级发起诊断。
 

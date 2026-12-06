@@ -6295,6 +6295,7 @@ fn check_senior_chinese_reference(row: &Requirement, first: u16, last: u16) -> R
 }
 
 pub fn check(graph: &Catalog) -> Result<usize> {
+    let integrated_practice = crate::integrated_practice::check(graph)?;
     let civics = check_subject(
         graph,
         "道德与法治",
@@ -6385,7 +6386,8 @@ pub fn check(graph: &Catalog) -> Result<usize> {
         "体育与健康",
         include_str!("../content/standards/physical-education-senior.json"),
     )?;
-    Ok(senior_physical_education
+    Ok(integrated_practice
+        + senior_physical_education
         + physical_education
         + labor
         + arts

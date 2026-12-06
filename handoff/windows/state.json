@@ -312,12 +312,42 @@
     "http_requests_passed": 2166,
     "legacy_sqlite_sessions_resumed": 3
   },
-  "next_focus": {
-    "subject": "综合实践活动",
-    "source": "中小学综合实践活动课程指导纲要（教材〔2017〕4号）",
+  "integrated_practice_batch": {
+    "compatibility_baseline_commit": "b8f51b9",
+    "standards": "content/standards/integrated-practice.json",
+    "api_path": "/api/practice/integrated-practice",
     "source_url": "https://hudong.moe.gov.cn/srcsite/A26/s8001/201710/t20171017_316616.html",
-    "attachment_count": 6,
-    "remaining_work": "登记小学、初中和高中四类学段目标与考察探究、社会服务、设计制作、职业体验，核对附件主题，配置诊断、过程证据和跨学科学习关系",
+    "stage_objectives": 12,
+    "activity_method_elements": 18,
+    "implementation_and_evaluation_entries": 7,
+    "practice_entries": 189,
+    "recommended_themes": 152,
+    "recommended_theme_counts_by_grade_range": [12, 58, 55, 27],
+    "new_topics": 37,
+    "new_original_questions": 74,
+    "new_links": 57,
+    "new_cross_subject_links": 17,
+    "topics": 9882,
+    "diagnostic_questions": 100032,
+    "links": 16784,
+    "cross_subject_links": 4047,
+    "isolated_topics": 0,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 9882,
+    "rust_tests_passed": 161,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_requests_passed": 1262,
+    "legacy_sqlite_sessions_resumed": 3
+  },
+  "next_focus": {
+    "subject": "学前发展与幼小衔接",
+    "development_guide": "https://hudong.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html",
+    "transition_guidance": "https://hudong.moe.gov.cn/srcsite/A06/s3327/202104/t20210408_525137.html",
+    "assessment_guidance": "https://www.moe.gov.cn/srcsite/A06/s3327/202202/t20220214_599198.html",
+    "remaining_work": "核对五个领域和三个年龄段的 32 项发展目标，登记自然活动观察和幼小双向衔接，并连接到小学低年级相关知识点",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }
 }
