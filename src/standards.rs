@@ -1268,6 +1268,8 @@ pub const ENGLISH_JUNIOR_YILIN_GRADE9_UPPER_WORKBOOK: &str =
 
 pub const ENGLISH_JUNIOR_PEP_GRADE8_UPPER_LEXICON: &str =
     include_str!("../content/textbooks/english-junior-pep-grade8-upper-lexicon.json");
+pub const ENGLISH_JUNIOR_PEP_GRADE8_LOWER_LEXICON: &str =
+    include_str!("../content/textbooks/english-junior-pep-grade8-lower-lexicon.json");
 
 pub const ENGLISH_JUNIOR_PEP_GRADE8_UPPER_APPENDICES: &str =
     include_str!("../content/textbooks/english-junior-pep-grade8-upper-appendices.json");
@@ -1973,6 +1975,38 @@ const ENGLISH_PEP_GRADE8_UPPER_LEXICON: EnglishTextbookVolume = EnglishTextbookV
     ],
     units: &[("附录词汇", (111, 122, 521)), ("附录 A–Z", (123, 134, 521))],
     ..ENGLISH_PEP_GRADE8_UPPER_APPENDICES
+};
+
+const ENGLISH_PEP_GRADE8_LOWER_LEXICON: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "人教八下词表",
+    wordlist_name_pages: &[],
+    wordlist_pages: &[
+        (113, 49),
+        (114, 52),
+        (115, 45),
+        (116, 59),
+        (117, 47),
+        (118, 30),
+        (119, 49),
+        (120, 46),
+        (121, 44),
+        (122, 46),
+        (123, 10),
+        (124, 47),
+        (125, 45),
+        (126, 50),
+        (127, 53),
+        (128, 54),
+        (129, 48),
+        (130, 44),
+        (131, 50),
+        (132, 50),
+        (133, 51),
+        (134, 48),
+        (135, 31),
+    ],
+    units: &[("附录词汇", (113, 124, 524)), ("附录 A–Z", (125, 135, 524))],
+    ..ENGLISH_PEP_GRADE8_LOWER_APPENDICES
 };
 
 const ENGLISH_PEP_GRADE8_UPPER_APPENDICES: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -2785,6 +2819,11 @@ pub fn english_yilin_grade9_upper_workbook(graph: &Catalog) -> Result<usize> {
 pub fn english_pep_grade8_upper_lexicon(graph: &Catalog) -> Result<usize> {
     let book = serde_json::from_str(ENGLISH_JUNIOR_PEP_GRADE8_UPPER_LEXICON)?;
     check_english_textbook(graph, &book, &ENGLISH_PEP_GRADE8_UPPER_LEXICON)
+}
+
+pub fn english_pep_grade8_lower_lexicon(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_JUNIOR_PEP_GRADE8_LOWER_LEXICON)?;
+    check_english_textbook(graph, &book, &ENGLISH_PEP_GRADE8_LOWER_LEXICON)
 }
 
 pub fn english_pep_grade8_upper_appendices(graph: &Catalog) -> Result<usize> {

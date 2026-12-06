@@ -81,6 +81,8 @@ async fn main() -> Result<()> {
                 standards::english_pep_grade8_upper_appendices(&graph)?;
             let english_pep_grade8_lower_appendices =
                 standards::english_pep_grade8_lower_appendices(&graph)?;
+            let english_pep_grade8_lower_lexicon =
+                standards::english_pep_grade8_lower_lexicon(&graph)?;
             let english_pep_grade8_upper_lexicon =
                 standards::english_pep_grade8_upper_lexicon(&graph)?;
             let english_pep_grade9_upper = standards::english_pep_grade9_upper_appendices(&graph)?;
@@ -445,6 +447,11 @@ async fn main() -> Result<()> {
             println!(
                 "人教版英语八下：{english_pep_grade8_lower_appendices} 个附录入口通过原页、课标与双型题证核验，第 137–141 页不规则动词 {}/{} 项通过三栏词形核验",
                 verbs.with_pair, verbs.expected,
+            );
+            let words = &vocabulary.pep_lower_grade_8_words;
+            println!(
+                "人教版八下词汇 {}/{} 项有双型题证，A–Z 共 {} 项，两份词表共 {english_pep_grade8_lower_lexicon} 个原页入口",
+                words.words.with_pair, words.words.expected, words.alphabetical_references,
             );
             let verbs = &vocabulary.pep_upper_grade_9_verbs;
             println!(

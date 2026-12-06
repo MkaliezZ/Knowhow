@@ -197,4 +197,10 @@
 
 按印刷页核对不规则动词的条数依次为 23、24、24、24、6。可从 `GET /api/practice/english-junior-pep-grade8-lower-appendices` 取得栏目、选练题号与相关的 111 项现行课标索引。 [不规则动词词形和原页](english-junior-pep-grade8-lower-verbs.json)
 
-印刷第 113–124 页的普通词与第 125–135 页 A–Z 仍待逐词登记。现有单元和课本章节的练习可以继续按上述逐页对照选取。
+## 分单元词表与 A–Z 双索引
+
+印刷第 113–124 页的 524 个普通词项与印刷第 125–135 页的 A–Z 词表逐项对应。两份词表共 1,048 个原页选练入口，关联 67 个现有知识点与 1,046 道去重诊断题，其中 444 道为新编，602 道复用现有题证。每个词项从任一索引开始都使用同一组基础题与迁移题。 [双索引原页和题号](english-junior-pep-grade8-lower-lexicon.json) · [逐词原页清单](english-junior-pep-grade8-lower-vocabulary.json)
+
+题目按本册义项选用。学生用 ski 表达雪上滑行，用 coach 指运动教练，用 can 指金属罐。练习还覆盖本册的问候和用餐用词。应用题要求先在同一单位下计算景观用地面积或容器体积，再填写英文数值和单位。
+
+在学习页选择英语、八年级、人教版初中英语（新教材）和八年级下册。可按「单元词项 · coach」或「字母表 · coach」进入同一题组。接口 `GET /api/practice/english-junior-pep-grade8-lower-lexicon` 返回两个来源及作答所用的题号。

@@ -411,6 +411,7 @@ pub struct Audit {
     pub fltrp_lower_grade_8: FltrpIndexedAppendix,
     pub fltrp_upper_grade_9: FltrpIndexedAppendix,
     pub pep_upper_grade_8_words: IndexedLexicon,
+    pub pep_lower_grade_8_words: IndexedLexicon,
     pub pep_lower_grade_9_words: IndexedLexicon,
     pub pep_upper_grade_6_verbs: AppendixLevel,
     pub pep_lower_grade_6_2013_verbs: AppendixLevel,
@@ -580,6 +581,7 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             FLTRP_UPPER_GRADE_9_VERBS,
         )?,
         pep_upper_grade_8_words: audit_indexed_lexicon(graph, &terms, &PEP_UPPER_GRADE_8_WORDS)?,
+        pep_lower_grade_8_words: audit_indexed_lexicon(graph, &terms, &PEP_LOWER_GRADE_8_WORDS)?,
         pep_lower_grade_9_words: audit_pep_lower_grade_9_words(graph, &terms)?,
         pep_upper_grade_6_verbs: audit_past_inventory(
             graph,
@@ -1502,6 +1504,22 @@ const PEP_UPPER_GRADE_8_WORDS: IndexedAppendixBook = IndexedAppendixBook {
     vocabulary_json: include_str!(
         "../content/textbooks/english-junior-pep-grade8-upper-vocabulary.json"
     ),
+};
+
+const PEP_LOWER_GRADE_8_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "人教版八下",
+    volume: "八年级下册",
+    asset: PEP_GRADE_8_LOWER_ASSET,
+    word_pages: 113..=124,
+    alphabetical_pages: 125..=135,
+    word_count: 524,
+    printed_entries: &[
+        49, 52, 45, 59, 47, 30, 49, 46, 44, 46, 10, 47, 45, 50, 53, 54, 48, 44, 50, 50, 51, 48, 31,
+    ],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-junior-pep-grade8-lower-vocabulary.json"
+    ),
+    ..PEP_UPPER_GRADE_8_WORDS
 };
 
 const PEP_UPPER_GRADE_3_WORDS: IndexedAppendixBook = IndexedAppendixBook {
