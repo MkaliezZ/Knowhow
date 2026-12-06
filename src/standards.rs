@@ -1560,10 +1560,20 @@ const YILIN_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume 
         ("Unit 8 Birthdays", (78, 87, 12)),
         ("Project 2 My important days", (88, 89, 4)),
         ("Learning tips", (90, 91, 8)),
+        ("附录词汇", (92, 94, 153)),
+        ("附录 A–Z", (95, 98, 153)),
         ("Project 1 地图模板", (99, 99, 1)),
         ("Project 2 重要日子模板", (101, 101, 1)),
     ],
-    wordlist_pages: &[],
+    wordlist_pages: &[
+        (92, 47),
+        (93, 51),
+        (94, 55),
+        (95, 37),
+        (96, 39),
+        (97, 38),
+        (98, 39),
+    ],
     wordlist_name_pages: &[],
     ..YILIN_PRIMARY_GRADE5_UPPER
 };
@@ -3018,6 +3028,7 @@ struct EnglishTextbookLesson {
     section: String,
     printed_pages: Vec<u16>,
     first_printed_page: Option<u16>,
+    source_unit: Option<u8>,
     topic: String,
     reference: String,
     questions: [String; 2],
@@ -3648,7 +3659,42 @@ pub fn english_yilin_primary_grade5_upper(graph: &Catalog) -> Result<usize> {
 }
 
 pub fn english_yilin_primary_grade5_lower(graph: &Catalog) -> Result<usize> {
-    let book = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE5_LOWER)?;
+    let book: EnglishTextbook = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE5_LOWER)?;
+    let mut sources = BTreeMap::<_, [Option<u8>; 2]>::new();
+    let mut counts = [0; 8];
+    for lesson in &book.lessons {
+        let index = match lesson.unit.as_str() {
+            "附录词汇" => 0,
+            "附录 A–Z" => 1,
+            _ => continue,
+        };
+        let (_, term) = lesson
+            .section
+            .rsplit_once(" · ")
+            .with_context(|| format!("译林版小学五下 {} 缺词项名称", lesson.section))?;
+        let unit = lesson
+            .source_unit
+            .filter(|unit| (1..=8).contains(unit))
+            .with_context(|| format!("译林版小学五下 {term} 缺词表所列单元"))?;
+        ensure!(
+            sources.entry(term).or_default()[index]
+                .replace(unit)
+                .is_none(),
+            "译林版小学五下 {term} 的单元出处重复"
+        );
+        if index == 0 {
+            counts[usize::from(unit - 1)] += 1;
+        }
+    }
+    ensure!(
+        sources
+            .values()
+            .all(|[unit, alphabetical]| unit == alphabetical)
+            && counts == [18, 18, 26, 15, 14, 18, 26, 18]
+            && sources.get("game（比赛）") == Some(&[Some(6), Some(6)])
+            && sources.get("game（游戏）") == Some(&[Some(8), Some(8)]),
+        "译林版小学五下两套词表的出处或单元词项数量不符"
+    );
     check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE5_LOWER)
 }
 

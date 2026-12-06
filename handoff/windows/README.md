@@ -63,7 +63,7 @@ $Book.lessons[0].questions
 ## 从哪里继续
 
 1. 译林版小学英语五年级上册已登记 486 个入口，覆盖八个单元与两个项目的 119 个编号活动及完整词表。国家平台公开目录仍混用两版预览，应从逐页对照所列的新版路径读取原页。 [五上新版原页与诊断](../../content/textbooks/english-primary-yilin-grade5-upper.md)
-2. 先补译林版五下 2013 年审定在架本第 92–98 页的双索引题证。正文、八条学习提示和项目已入库。接着核对六年级上下册，按实际教材补地理名称、节庆词、词形、语音、项目和附录。 [五下原页与诊断](../../content/textbooks/english-primary-yilin-grade5-lower.md) · [英语课标与覆盖记录](../../content/standards/english.md)
+2. 译林版五下 2013 年审定在架本已登记 414 个入口及第 92–98 页双词表。接着核对六年级上下册，先登记 2026 年 7 月第 1 版六上，再核对六下在架本和修订版原页。 [五下原页与诊断](../../content/textbooks/english-primary-yilin-grade5-lower.md) · [英语课标与覆盖记录](../../content/standards/english.md)
 3. 英语验收后继续语文、数学及其他学科，按实际课标和学段补目录及题证。为每批新增知识点复核至少一条能说明教学顺序的关系，同时检查断开的子图、先修方向、学段、重复和两端题证。全量范围与国家课程待补项见进度表。 [各科已有与待补范围](../../content/standards/STATUS.md)
 
 国家平台已核对以下三册的版权页。五下与六下可按在架重印版继续，修订版有正式原页后另立版本。
@@ -75,6 +75,8 @@ $Book.lessons[0].questions
 | 六年级下册 | 2014 年 10 月第 2 版，2025 年 12 月第 12 次印刷 | `978-7-5447-2452-4` | [国家平台版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b63b996-3f8c-439a-bb0c-3f127c9507af.t/zh-CN/1772437816996/transcode/image/3.jpg) |
 
 五下在架版已确认可连续读取 106 张书影，正文与附录的书影序号比印刷页码大 3。八个单元在印刷第 6–87 页，两个项目在第 46–47 和 88–89 页，学习提示在第 90–91 页，分单元与 A–Z 词表在第 92–98 页。第 99 页和第 101 页有项目配套印刷材料。 [五下目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d3324da8-fe96-4a0d-9259-e60794e27491.t/zh-CN/1772437816145/transcode/image/7.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d3324da8-fe96-4a0d-9259-e60794e27491.t/zh-CN/1772437816145/transcode/image/8.jpg)
+
+六上修订版可连续读取 119 张书影，页码序号比印刷页码大 1。八个单元和两个项目使用印刷第 8–107 页，学习提示在第 108–109 页，分单元与 A–Z 词表在第 110–116 页，专名同在第 116 页。第八单元的语音练习以意群为主题。 [六上目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/32d2e60a-be5a-4c1c-92d6-8b99e00f6db3.t/zh-CN/1787282514003/transcode/image/7.jpg) · [专名页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/32d2e60a-be5a-4c1c-92d6-8b99e00f6db3.t/zh-CN/1787282514003/transcode/image/117.jpg)
 
 ## 库内路径和验收口径
 
