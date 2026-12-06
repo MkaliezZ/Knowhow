@@ -345,6 +345,8 @@ pub struct Coverage {
     pub links: usize,
     pub cross_subject_links: usize,
     pub isolated_topic_ids: Vec<String>,
+    pub weakly_connected_components: usize,
+    pub largest_component_topics: usize,
     pub subjects: BTreeMap<String, usize>,
     pub subject_coverage: BTreeMap<String, SubjectCoverage>,
     pub target_topics: usize,
@@ -1303,6 +1305,7 @@ impl Catalog {
                 self.topics[&link.prerequisite].subject != self.topics[&link.unlocks].subject
             })
             .count();
+        let (weakly_connected_components, largest_component_topics) = self.component_sizes();
         let mut benchmark_ready = 0;
         let mut benchmark_questions = 0;
         for area in BENCHMARK_SUBJECTS
@@ -1321,6 +1324,8 @@ impl Catalog {
             links: self.links.len(),
             cross_subject_links,
             isolated_topic_ids,
+            weakly_connected_components,
+            largest_component_topics,
             meets_volume_target: benchmark_ready >= TARGET_TOPICS
                 && benchmark_questions >= BENCHMARK_QUESTIONS
                 && BENCHMARK_SUBJECTS
@@ -1332,6 +1337,30 @@ impl Catalog {
             target_questions: BENCHMARK_QUESTIONS,
             target_subjects: BENCHMARK_SUBJECTS.len(),
         }
+    }
+
+    fn component_sizes(&self) -> (usize, usize) {
+        let mut unvisited: BTreeSet<_> = self.topics.keys().map(String::as_str).collect();
+        let mut pending = Vec::new();
+        let mut components = 0;
+        let mut largest = 0;
+        while let Some(start) = unvisited.pop_first() {
+            components += 1;
+            let mut size = 0;
+            pending.push(start);
+            while let Some(current) = pending.pop() {
+                size += 1;
+                let before = self
+                    .edges(&self.incoming, current)
+                    .map(|link| link.prerequisite.as_str());
+                let after = self
+                    .edges(&self.outgoing, current)
+                    .map(|link| link.unlocks.as_str());
+                pending.extend(before.chain(after).filter(|id| unvisited.remove(id)));
+            }
+            largest = largest.max(size);
+        }
+        (components, largest)
     }
 }
 
@@ -1345,6 +1374,32 @@ fn valid_id(id: &str) -> bool {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn coverage_counts_shared_successors_in_one_weak_component() {
+        let mut content: Content =
+            serde_json::from_str(include_str!("../content/curriculum.json")).unwrap();
+        content.topics.truncate(4);
+        for topic in &mut content.topics {
+            topic.editions.clear();
+        }
+        content.questions.clear();
+        content.links = content.topics[..2]
+            .iter()
+            .map(|topic| Link {
+                prerequisite: topic.id.clone(),
+                unlocks: content.topics[2].id.clone(),
+                strength: Strength::Helpful,
+                reason: "关系分量测试".into(),
+            })
+            .collect();
+        let isolated = content.topics[3].id.clone();
+        let graph = Catalog::build(content).unwrap();
+        let coverage = graph.coverage();
+        assert_eq!(coverage.weakly_connected_components, 2);
+        assert_eq!(coverage.largest_component_topics, 3);
+        assert_eq!(coverage.isolated_topic_ids, [isolated]);
+    }
 
     #[test]
     fn subjects_outside_the_benchmark_do_not_fill_its_volume_target() {

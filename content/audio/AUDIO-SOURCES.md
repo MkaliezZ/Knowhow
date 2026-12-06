@@ -3935,7 +3935,7 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 
 ## 译林版小学英语五年级上册
 
-词首辅音组合与 ing 词尾的听辨脚本为原创，使用 Microsoft Zira Desktop 美式英语合成。
+词首辅音组合、ing 词尾和导入及单元巩固听辨使用原创脚本，由 Microsoft Zira Desktop 以美式英语合成。
 
 | 文件 | 脚本 |
 | --- | --- |
@@ -3955,3 +3955,31 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-yilin5-upper-ing-sound-transfer.wav` | I am reading by the door. |
 | `english-yilin5-upper-sk-sp-st-sound-basic.wav` | Sketch. Spot. Stick. |
 | `english-yilin5-upper-sk-sp-st-sound-transfer.wav` | The spoon is on the stone steps. |
+| `english-yilin5-upper-activity-u1-r2-basic.wav` | Before class, my pencils are ready. After class, I run outside. |
+| `english-yilin5-upper-activity-u1-r2-transfer.wav` | Jo reads before dinner. Lin reads after dinner. Both turn the pages with care. |
+| `english-yilin5-upper-activity-u1-wa-basic.wav` | Mia clears her desk before school. In the evening, she waters the plants. |
+| `english-yilin5-upper-activity-u1-wa-transfer.wav` | Ravi fills the dog’s water bowl when he gets home. At school, Uma takes notes. She packs her sports shoes on Fridays. |
+| `english-yilin5-upper-activity-u2-r2-basic.wav` | When I feel glad, I clap my hands. When I’m tired, I take a rest. |
+| `english-yilin5-upper-activity-u2-r2-transfer.wav` | Jay is excited. He jumps once. Mina is worried. She sits still and thinks. |
+| `english-yilin5-upper-activity-u2-wa-basic.wav` | Dev planned to sing on Saturday. The show has moved to Monday, when he can’t go. He is sad about that. |
+| `english-yilin5-upper-activity-u2-wa-transfer.wav` | Rafi’s brother took his brush without asking. Rafi felt angry. Later his brother gave it back and said sorry. |
+| `english-yilin5-upper-activity-u3-r2-basic.wav` | Drawing makes me calm. Swimming gives me a smile. |
+| `english-yilin5-upper-activity-u3-r2-transfer.wav` | Eva runs with her friends and feels full of energy. Sam likes reading because books give him ideas. |
+| `english-yilin5-upper-activity-u4-r2-basic.wav` | Wait in one line for the teacher. Please don’t push the person in front of you. |
+| `english-yilin5-upper-activity-u4-r2-transfer.wav` | There’s a trolley near the hall door. Walk slowly past it. Keep away from the wheels. |
+| `english-yilin5-upper-activity-u4-wa-basic.wav` | First put the ball on the rack. Then walk over to the bench. Wait there for your group. |
+| `english-yilin5-upper-activity-u4-wa-transfer.wav` | Step away from the running lane. Tie your laces before you go back onto the field. |
+| `english-yilin5-upper-activity-u5-r2-basic.wav` | On Saturday I play the piano at home. On Sunday I walk with my family in the garden. |
+| `english-yilin5-upper-activity-u5-r2-transfer.wav` | Lin reads at the library. Bo taps out a beat. We each have a weekend plan. |
+| `english-yilin5-upper-activity-u5-wa-basic.wav` | I play chess every weekend. I don’t go skating. |
+| `english-yilin5-upper-activity-u5-wa-transfer.wav` | Mia flew a kite twice in the past four weekends. She never played football in those four weeks. |
+| `english-yilin5-upper-activity-u6-r2-basic.wav` | Ivy spoke too fast. Tao looked away. “I’m sorry,” said Ivy. “Can we talk today?” |
+| `english-yilin5-upper-activity-u6-r2-transfer.wav` | Take a breath. Listen to your friend. Ask what they need. Then help if you can. |
+| `english-yilin5-upper-activity-u7-r2-basic.wav` | One notebook is six yuan. Lin buys three notebooks. She pays eighteen yuan. |
+| `english-yilin5-upper-activity-u7-r2-transfer.wav` | The badge costs four yuan. You asked for four badges, but you are buying only three. Your total is twelve yuan. |
+| `english-yilin5-upper-activity-u7-wa-basic.wav` | We have ten yuan for the class. We need two rolls of tape. They will cost eight yuan together. |
+| `english-yilin5-upper-activity-u7-wa-transfer.wav` | Our art group has eight yuan. We plan to buy one box of chalk for five yuan. We will save the rest. |
+| `english-yilin5-upper-activity-u8-r2-basic.wav` | In Scotland, many people sing together at New Year. In Spain, many people eat grapes at midnight. |
+| `english-yilin5-upper-activity-u8-r2-transfer.wav` | At New Year, some families in Japan visit a shrine. In Madrid, some people listen to a clock strike twelve. |
+| `english-yilin5-upper-activity-u8-wa-basic.wav` | For the Double Ninth Festival, Mei is going to walk up a hill with her aunt. Bo will send his grandpa a card. |
+| `english-yilin5-upper-activity-u8-wa-transfer.wav` | We planned to go up the hill for the Double Ninth Festival, but it is raining. This afternoon we'll visit Grandpa at his flat instead. |

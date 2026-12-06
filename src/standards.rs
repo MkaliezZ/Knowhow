@@ -1511,16 +1511,16 @@ const YILIN_PRIMARY_GRADE5_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
     asset: "06631d69-0865-4694-baf9-dccf22bff2fd.t/zh-CN/1787282467180",
     reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=06631d69-0865-4694-baf9-dccf22bff2fd&catalogType=tchMaterial&subCatalog=tchMaterial",
     units: &[
-        ("Unit 1 Good habits", (8, 19, 8)),
-        ("Unit 2 I feel good", (20, 31, 7)),
-        ("Unit 3 Hobbies", (32, 43, 7)),
-        ("Unit 4 Safety first", (44, 55, 7)),
-        ("Project 1 A happy life poster", (56, 57, 2)),
-        ("Unit 5 At weekends", (58, 69, 8)),
-        ("Unit 6 Getting along with others", (70, 81, 7)),
-        ("Unit 7 Shopping smart", (82, 93, 7)),
-        ("Unit 8 We love festivals!", (94, 105, 7)),
-        ("Project 2 An invitation card", (106, 107, 2)),
+        ("Unit 1 Good habits", (8, 19, 17)),
+        ("Unit 2 I feel good", (20, 31, 16)),
+        ("Unit 3 Hobbies", (32, 43, 16)),
+        ("Unit 4 Safety first", (44, 55, 16)),
+        ("Project 1 A happy life poster", (56, 57, 4)),
+        ("Unit 5 At weekends", (58, 69, 17)),
+        ("Unit 6 Getting along with others", (70, 81, 15)),
+        ("Unit 7 Shopping smart", (82, 93, 16)),
+        ("Unit 8 We love festivals!", (94, 105, 16)),
+        ("Project 2 An invitation card", (106, 107, 4)),
         ("Learning tips", (108, 109, 8)),
         ("附录词汇", (110, 112, 164)),
         ("附录 A–Z", (113, 116, 164)),
@@ -2998,6 +2998,8 @@ struct EnglishTextbookLesson {
     workbook: Option<EnglishWorkbookTask>,
     #[serde(default)]
     listening: bool,
+    #[serde(default)]
+    activities: Vec<String>,
     classroom_evidence: Option<String>,
     irregular: Option<EnglishIrregularForms>,
     review_of: Option<String>,
@@ -3544,6 +3546,27 @@ pub fn english_yilin_primary_grade4_lower(graph: &Catalog) -> Result<usize> {
 
 pub fn english_yilin_primary_grade5_upper(graph: &Catalog) -> Result<usize> {
     let book: EnglishTextbook = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE5_UPPER)?;
+    let unit_activities = [
+        "Get ready 1",
+        "Get ready 2",
+        "Get ready 3",
+        "Cartoon time A",
+        "Cartoon time B",
+        "Cartoon time C",
+        "Story time A",
+        "Story time B",
+        "Story time C",
+        "Grammar time A",
+        "Grammar time B",
+        "Wrap-up time A",
+        "Wrap-up time B",
+        "Wrap-up time C",
+        "Sounds in focus 1",
+        "Sounds in focus 2",
+        "Assessment time",
+    ];
+    let project_activities = ["Project A", "Project B", "Project C", "Project D"];
+    let mut by_unit = BTreeMap::<&str, BTreeSet<&str>>::new();
     for lesson in &book.lessons {
         if matches!(lesson.unit.as_str(), "附录词汇" | "附录 A–Z" | "附录专名") {
             ensure!(
@@ -3554,6 +3577,43 @@ pub fn english_yilin_primary_grade5_upper(graph: &Catalog) -> Result<usize> {
                 lesson.section
             );
         }
+        for activity in &lesson.activities {
+            let marked = by_unit.entry(&lesson.unit).or_default();
+            let must_listen = matches!(
+                activity.as_str(),
+                "Get ready 2" | "Sounds in focus 1" | "Sounds in focus 2"
+            ) || (activity == "Wrap-up time A"
+                && !lesson.unit.starts_with("Unit 3 ")
+                && !lesson.unit.starts_with("Unit 6 "));
+            ensure!(
+                marked.insert(activity)
+                    && lesson.classroom_evidence.is_some()
+                    && (!must_listen || lesson.listening),
+                "译林版小学五上 {} 的活动 {activity} 重复或缺课堂、听力证据",
+                lesson.section
+            );
+        }
+    }
+    for &(unit, _) in YILIN_PRIMARY_GRADE5_UPPER.units {
+        let expected: &[_] = if unit.starts_with("Unit ") {
+            &unit_activities
+        } else if unit.starts_with("Project ") {
+            &project_activities
+        } else {
+            &[]
+        };
+        let expected: BTreeSet<_> = expected
+            .iter()
+            .copied()
+            .filter(|activity| !unit.starts_with("Unit 6 ") || *activity != "Wrap-up time C")
+            .collect();
+        let found = by_unit.remove(unit).unwrap_or_default();
+        ensure!(
+            found == expected,
+            "译林版小学五上 {unit} 活动编号不符，缺 {:?}，多 {:?}",
+            expected.difference(&found).collect::<Vec<_>>(),
+            found.difference(&expected).collect::<Vec<_>>()
+        );
     }
     check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE5_UPPER)
 }
