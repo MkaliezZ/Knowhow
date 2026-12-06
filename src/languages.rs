@@ -68,6 +68,8 @@ struct JapaneseTextbookSection {
     activity: String,
     evidence: String,
     topics: Vec<JapaneseTextbookTopic>,
+    #[serde(default)]
+    appendix_items: Vec<JapaneseAppendixItem>,
 }
 
 #[derive(Deserialize)]
@@ -76,7 +78,15 @@ struct JapaneseTextbookTopic {
     printed_page: u16,
 }
 
-pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize)> {
+#[derive(Deserialize)]
+struct JapaneseAppendixItem {
+    #[serde(flatten)]
+    topic: JapaneseTextbookTopic,
+    chapter: String,
+    row: u8,
+}
+
+pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize)> {
     let book: JapaneseTextbook = serde_json::from_str(JAPANESE_GRADE7_GUIDANCE)?;
     let source = graph
         .sources
@@ -104,6 +114,7 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize)> {
     let with_predecessor: BTreeSet<_> = graph.links.iter().map(|e| e.unlocks.as_str()).collect();
     let mut placements = BTreeSet::new();
     let mut section_names = BTreeSet::new();
+    let mut appendix_count = 0;
     for (index, section) in book.sections.iter().enumerate() {
         let section_end = section_pages.get(index + 1).copied().unwrap_or(325);
         let unit = section.unit.as_str();
@@ -117,7 +128,57 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize)> {
                 && !section.topics.is_empty(),
             "incomplete Japanese Grade 7 section {chapter}"
         );
-        for entry in &section.topics {
+        let (prefix, appendix_pages): (&str, &[(u16, u8)]) = match section.printed_page {
+            307 => ("交际 · ", &[(307, 8), (308, 17)]),
+            309 => (
+                "语法 · ",
+                &[
+                    (309, 5),
+                    (310, 4),
+                    (311, 5),
+                    (312, 10),
+                    (313, 9),
+                    (314, 18),
+                    (315, 15),
+                    (316, 17),
+                    (317, 18),
+                    (318, 7),
+                    (319, 14),
+                ],
+            ),
+            _ => ("", &[]),
+        };
+        let appendix_positions = appendix_pages
+            .iter()
+            .flat_map(|&(page, count)| (1..=count).map(move |row| (page, row)));
+        ensure!(
+            section
+                .appendix_items
+                .iter()
+                .map(|item| (item.topic.printed_page, item.row))
+                .eq(appendix_positions),
+            "incomplete Japanese Grade 7 appendix table in {chapter}"
+        );
+        let section_topics: BTreeSet<_> = section.topics.iter().map(|t| t.id.as_str()).collect();
+        for item in &section.appendix_items {
+            ensure!(
+                item.chapter
+                    .strip_prefix(prefix)
+                    .is_some_and(|name| !name.trim().is_empty())
+                    && section_names.insert((unit, item.chapter.as_str()))
+                    && section_topics.contains(item.topic.id.as_str()),
+                "invalid Japanese Grade 7 appendix entry {}",
+                item.chapter
+            );
+        }
+        appendix_count += section.appendix_items.len();
+        let entries = section.topics.iter().map(|entry| (chapter, entry)).chain(
+            section
+                .appendix_items
+                .iter()
+                .map(|item| (item.chapter.as_str(), &item.topic)),
+        );
+        for (chapter, entry) in entries {
             let id = entry.id.as_str();
             let topic = graph.topics.get(id).context("unknown textbook topic")?;
             let question_ids = graph.questions_for(id);
@@ -177,7 +238,7 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize)> {
             }),
         "unregistered Japanese Grade 7 textbook placement"
     );
-    Ok((book.sections.len(), placements.len()))
+    Ok((book.sections.len(), placements.len(), appendix_count))
 }
 
 pub fn check(graph: &Catalog) -> Result<(usize, usize)> {
