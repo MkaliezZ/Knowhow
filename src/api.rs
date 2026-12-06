@@ -289,6 +289,15 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             }),
         )
         .route(
+            "/api/practice/english-primary-fltrp-grade6-upper-lexicon",
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "application/json; charset=utf-8")],
+                    crate::standards::ENGLISH_PRIMARY_FLTRP_GRADE6_UPPER_LEXICON,
+                )
+            }),
+        )
+        .route(
             "/api/practice/english-primary-fltrp-grade5-upper",
             get(|| async {
                 (

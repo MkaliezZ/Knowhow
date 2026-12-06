@@ -1,18 +1,18 @@
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
     Audit, COMPULSORY_EDITION, FLTRP_GRADE_5_LOWER_ASSET, FLTRP_GRADE_5_UPPER_ASSET,
-    FLTRP_PRIMARY_EDITION, JIJIAO_GRADE_3_LOWER_ASSET, JIJIAO_GRADE_3_LOWER_AZ_ONLY,
-    JIJIAO_GRADE_3_UPPER_ASSET, JIJIAO_GRADE_3_UPPER_AZ_ONLY, JIJIAO_GRADE_4_LOWER_ASSET,
-    JIJIAO_GRADE_4_LOWER_AZ_ONLY, JIJIAO_GRADE_4_UPPER_ASSET, JIJIAO_GRADE_4_UPPER_AZ_ONLY,
-    JIJIAO_GRADE_5_UPPER_ASSET, JIJIAO_GRADE_5_UPPER_AZ_ONLY, JIJIAO_GRADE_6_UPPER_ASSET,
-    JIJIAO_GRADE_6_UPPER_AZ_ONLY, JIJIAO_GRADE_7_LOWER_ASSET, JIJIAO_GRADE_7_UPPER_ASSET,
-    JIJIAO_GRADE_8_LOWER_ASSET, JIJIAO_GRADE_8_UPPER_ASSET, JIJIAO_GRADE_9_UPPER_ASSET,
-    JIJIAO_JUNIOR_EDITION, JIJIAO_PRIMARY_EDITION, LUJIAO_FIVE_FOUR_EDITION,
-    LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET, PEP_GRADE_6_LOWER_2013_ASSET,
-    PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_8_LOWER_ASSET, PEP_GRADE_8_UPPER_ASSET,
-    PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES, SENIOR_EDITION,
-    SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY, SENIOR_SELECTIVE_VOCABULARY,
-    SHANGHAI_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_ASSET,
+    FLTRP_GRADE_6_UPPER_ASSET, FLTRP_PRIMARY_EDITION, JIJIAO_GRADE_3_LOWER_ASSET,
+    JIJIAO_GRADE_3_LOWER_AZ_ONLY, JIJIAO_GRADE_3_UPPER_ASSET, JIJIAO_GRADE_3_UPPER_AZ_ONLY,
+    JIJIAO_GRADE_4_LOWER_ASSET, JIJIAO_GRADE_4_LOWER_AZ_ONLY, JIJIAO_GRADE_4_UPPER_ASSET,
+    JIJIAO_GRADE_4_UPPER_AZ_ONLY, JIJIAO_GRADE_5_UPPER_ASSET, JIJIAO_GRADE_5_UPPER_AZ_ONLY,
+    JIJIAO_GRADE_6_UPPER_ASSET, JIJIAO_GRADE_6_UPPER_AZ_ONLY, JIJIAO_GRADE_7_LOWER_ASSET,
+    JIJIAO_GRADE_7_UPPER_ASSET, JIJIAO_GRADE_8_LOWER_ASSET, JIJIAO_GRADE_8_UPPER_ASSET,
+    JIJIAO_GRADE_9_UPPER_ASSET, JIJIAO_JUNIOR_EDITION, JIJIAO_PRIMARY_EDITION,
+    LUJIAO_FIVE_FOUR_EDITION, LUJIAO_GRADE_8_UPPER_ASSET, LUJIAO_GRADE_9_ASSET,
+    PEP_GRADE_6_LOWER_2013_ASSET, PEP_GRADE_6_LOWER_2013_EDITION, PEP_GRADE_8_LOWER_ASSET,
+    PEP_GRADE_8_UPPER_ASSET, PEP_GRADE_9_EDITION, PEP_GRADE_9_UPPER_ASSET, SENIOR_COUNTRY_NAMES,
+    SENIOR_EDITION, SENIOR_REQUIRED_VOCABULARY, SENIOR_REVIEW_VOCABULARY,
+    SENIOR_SELECTIVE_VOCABULARY, SHANGHAI_GRADE_9_LOWER_2013_ASSET, YILIN_GRADE_9_LOWER_2013_ASSET,
     YILIN_GRADE_9_LOWER_2013_EDITION, YILIN_GRADE_9_UPPER_ASSET, YILIN_GRADE_9_UPPER_EDITION,
     matches_textbook_image,
 };
@@ -1185,6 +1185,9 @@ pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT: &str =
 pub const ENGLISH_PRIMARY_FLTRP_GRADE6_UPPER: &str =
     include_str!("../content/textbooks/english-primary-fltrp-grade6-upper.json");
 
+pub const ENGLISH_PRIMARY_FLTRP_GRADE6_UPPER_LEXICON: &str =
+    include_str!("../content/textbooks/english-primary-fltrp-grade6-upper-lexicon.json");
+
 pub const ENGLISH_PRIMARY_FLTRP_GRADE5_UPPER: &str =
     include_str!("../content/textbooks/english-primary-fltrp-grade5-upper.json");
 
@@ -1408,7 +1411,7 @@ const FLTRP_PRIMARY_GRADE6_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
     label: "外研版小学六上",
     title: "六年级上册",
     grade: 6,
-    asset: "a415cb61-eb1d-170b-b7d0-e810717bf6f8.t/zh-CN/1786428079769",
+    asset: FLTRP_GRADE_6_UPPER_ASSET,
     reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a415cb61-eb1d-170b-b7d0-e810717bf6f8&catalogType=tchMaterial&subCatalog=tchMaterial",
     units: &[
         ("Unit 1 What do you do with money?", (2, 13, 12)),
@@ -1423,6 +1426,21 @@ const FLTRP_PRIMARY_GRADE6_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
         ("附录剧本词汇", (104, 104, 4)),
     ],
     ..FLTRP_PRIMARY_GRADE5_UPPER
+};
+
+const FLTRP_PRIMARY_GRADE6_UPPER_LEXICON: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "外研版小学六上词表",
+    units: &[("附录词汇", (96, 98, 79)), ("附录 A–Z", (99, 102, 79))],
+    wordlist_pages: &[
+        (96, 29),
+        (97, 34),
+        (98, 16),
+        (99, 24),
+        (100, 23),
+        (101, 26),
+        (102, 6),
+    ],
+    ..FLTRP_PRIMARY_GRADE6_UPPER
 };
 
 const FLTRP_PRIMARY_GRADE5_UPPER_LEXICON: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -2942,6 +2960,11 @@ pub fn english_fltrp_primary_grade5_upper(graph: &Catalog, vocabulary: &Audit) -
         ],
     )?;
     Ok(count)
+}
+
+pub fn english_fltrp_primary_grade6_upper_lexicon(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_PRIMARY_FLTRP_GRADE6_UPPER_LEXICON)?;
+    check_english_textbook(graph, &book, &FLTRP_PRIMARY_GRADE6_UPPER_LEXICON)
 }
 
 pub fn english_fltrp_primary_grade5_upper_lexicon(graph: &Catalog) -> Result<usize> {

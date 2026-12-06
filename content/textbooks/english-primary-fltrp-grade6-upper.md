@@ -2,11 +2,11 @@
 
 外语教学与研究出版社，孙有中主编，三年级起点。本索引采用国家平台 2026 年 9 月 24 日上架版本，封面标记 2024 年审核通过。教材图号为印刷页加 6，所用诊断题按 2025 年修订义务教育英语课程标准编写。 [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a415cb61-eb1d-170b-b7d0-e810717bf6f8.t/zh-CN/1786428079769/transcode/image/1.jpg) · [目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a415cb61-eb1d-170b-b7d0-e810717bf6f8.t/zh-CN/1786428079769/transcode/image/7.jpg) · [学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a415cb61-eb1d-170b-b7d0-e810717bf6f8&catalogType=tchMaterial&subCatalog=tchMaterial) · [国家平台版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/a415cb61-eb1d-170b-b7d0-e810717bf6f8.json)
 
-六个单元的 72 个印刷页、12 页补充活动和三篇剧本的 8 页均可按页选练。第 103 页的 25 个专名和第 104 页的 4 个剧本词项可单练，共有 121 个入口、52 个去重知识点、20 项现行课标要求和 242 道原创诊断题。每个入口配基础题与迁移题，19 个听辨入口共有 38 段录音。新增 4 个知识点。
+六个单元的 72 个印刷页、12 页补充活动和三篇剧本的 8 页均可按页选练。第 96–104 页词汇附录也可逐项练习，包括第 103 页的 25 个专名和第 104 页的 4 个剧本词项。全册有 279 个入口、59 个去重知识点、21 项现行课标和 400 道去重诊断题。每个入口均配基础题和迁移题，19 个听辨入口共有 38 段录音。
 
-第 96–98 页的 79 个分单元词项与第 99–102 页 A–Z 词表逐项对应，158 个入口待配题。现有原页和每页词目数如下。
+第 96–98 页的 79 个分单元词项与第 99–102 页 A–Z 词表一一对应。两份索引的 158 个入口共用 158 道去重诊断题，其中 106 道独立编写、52 道复用。这批题证沿用 24 个已有知识点，关联现行义教英语课标的两项二级词汇知识要求。
 
-| 待配题的印刷页 | 原页词目数 |
+| 词表印刷页 | 原页词目数 |
 | --- | ---: |
 | [96](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a415cb61-eb1d-170b-b7d0-e810717bf6f8.t/zh-CN/1786428079769/transcode/image/102.jpg) | 29 |
 | [97](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a415cb61-eb1d-170b-b7d0-e810717bf6f8.t/zh-CN/1786428079769/transcode/image/103.jpg) | 34 |
@@ -16,7 +16,7 @@
 | [101](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a415cb61-eb1d-170b-b7d0-e810717bf6f8.t/zh-CN/1786428079769/transcode/image/107.jpg) | 26 |
 | [102](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a415cb61-eb1d-170b-b7d0-e810717bf6f8.t/zh-CN/1786428079769/transcode/image/108.jpg) | 6 |
 
-用 `GET /api/practice/english-primary-fltrp-grade6-upper` 获取原页、课标和双型题号。学习页可选择英语、小学、六年级、外研版小学英语（三年级起点·新教材）和六年级上册，再从对应栏目选练。程序接口用 `lessons[].section` 设置 `scope.unit`。 [教材与题证索引](english-primary-fltrp-grade6-upper.json) · [录音台词](../audio/AUDIO-SOURCES.md#外研版小学英语六年级上册诊断录音)
+用 `GET /api/practice/english-primary-fltrp-grade6-upper` 获取原页、课标和双型题号。学习页可选择英语、小学、六年级、外研版小学英语（三年级起点·新教材）和六年级上册，再从对应栏目选练。程序接口用 `lessons[].section` 设置 `scope.unit`。 用 `GET /api/practice/english-primary-fltrp-grade6-upper-lexicon` 获取词表的逐词选练入口。 [教材与题证索引](english-primary-fltrp-grade6-upper.json) · [词表选练索引](english-primary-fltrp-grade6-upper-lexicon.json) · [词项原页索引](english-primary-fltrp-grade6-upper-vocabulary.json) · [录音台词](../audio/AUDIO-SOURCES.md#外研版小学英语六年级上册诊断录音)
 
 ## Unit 1 What do you do with money?
 
@@ -191,4 +191,6 @@
 
 ## 知识关联
 
-新增 11 条辅助关系，其中 10 条跨学科。数学的单位换算和总额核对用于英文货币图签、报价及模拟消费计划。语文的事实与点评区分、证据提取用于英文意见表达。科学的设计限制、对照测试和材料选择用于英语发明与听力任务。英文地貌卡和旅行人物时间线还分别关联地理的地形辨认和历史的丝绸之路。
+正文、活动及专名的首批对照新增 11 条辅助关系，其中 10 条跨学科。数学的单位换算和总额核对用于英文货币图签、报价及模拟消费计划。语文的事实与点评区分、证据提取用于英文意见表达。科学的设计限制、对照测试和材料选择用于英语发明与听力任务。英文地貌卡和旅行人物时间线还分别关联地理的地形辨认和历史的丝绸之路。
+
+两份普通词表按本册语境选题，例如 `save` 用于储蓄，`line` 指图上画的线，`wonder` 指自然奇观，`tooth` 的迁移题检查不规则复数 `teeth`。词表新增 6 条跨学科辅助关系，例如从数学的面积单位过渡到英语 `square kilometre` 展签，用中文童话的角色和愿望解释 `golden touch` 的情节，再用地理课的等面积抽样核对区域比例。
