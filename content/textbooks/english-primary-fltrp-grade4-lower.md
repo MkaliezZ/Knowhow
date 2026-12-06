@@ -2,11 +2,15 @@
 
 孙有中主编，外语教学与研究出版社，三年级起点。国家中小学智慧教育平台于 2026 年 3 月 2 日上架此书，书影编号为印刷页加 5。 [国家平台阅读器](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e7cf1b69-fa7b-19c5-6201-623f10c364b8&catalogType=tchMaterial&subCatalog=tchMaterial) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/1.jpg) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/6.jpg)
 
-依据 2025 年修订义务教育英语课程标准第一级。本批核对六个单元及三篇剧本中的 **73 个印刷页**，并逐项核对第 91 页的 **10 个专名**和第 92 页的 **12 个剧本词项**。共 **96 个选练入口、30 个关联知识点、19 项课标要求及 192 道原创诊断题**，配有 36 段用原创英语台词合成的听辨和声响短样。
+依据 2025 年修订义务教育英语课程标准第一级。已核对六个单元及三篇剧本中的 **73 个印刷页**和第 82–92 页词汇附录。共 **318 个选练入口、36 个关联知识点、19 项课标要求及 414 道原创诊断题**，配有 36 段听辨。111 个普通词项各有基础题和迁移题，分单元词表与 A–Z 共用题组。第 91 页的 10 个专名和第 92 页的 12 个剧本词项也可逐项练习。
 
-印刷第 3、12、26、29、57 页的公开图源返回 403，尚需同版原页核对。第 82–90 页已取得书影，仍待建立分单元与 A–Z 双索引的逐词选练。
+印刷第 3、12、26、29、57 页的公开图源返回 403，尚需同版原页核对。
 
 使用 `GET /api/practice/english-primary-fltrp-grade4-lower` 查看核对过的入口及原页，再用返回的 `edition`、`volume` 及 `lessons[].section` 发起册次内选练。
+
+## 分单元词表与 A–Z
+
+学完 light 可以用灯和黑暗区域的线索判断它在本册中表示“照亮”。shine 用于评价舞台表现，vote 指投给某项选择的一票。从两个词表进入同一个词项时，均先辨认词义，再根据新情境选词。 [逐词原页索引](english-primary-fltrp-grade4-lower-vocabulary.json)
 
 分单元词表的原页为 [82](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/87.jpg)、[83](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/88.jpg)、[84](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/89.jpg)、[85](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/90.jpg)。
 

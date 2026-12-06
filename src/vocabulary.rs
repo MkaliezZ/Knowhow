@@ -466,6 +466,7 @@ pub struct Audit {
     pub fltrp_primary_grade_3_upper_words: IndexedLexicon,
     pub fltrp_primary_grade_3_lower_words: IndexedLexicon,
     pub fltrp_primary_grade_4_upper_words: IndexedLexicon,
+    pub fltrp_primary_grade_4_lower_words: IndexedLexicon,
     pub fltrp_primary_grade_6_upper_words: IndexedLexicon,
     pub fltrp_primary_grade_5_upper_words: IndexedLexicon,
     pub fltrp_primary_grade_5_lower_words: IndexedLexicon,
@@ -776,6 +777,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             graph,
             &terms,
             &FLTRP_PRIMARY_GRADE_4_UPPER_WORDS,
+        )?,
+        fltrp_primary_grade_4_lower_words: audit_indexed_lexicon(
+            graph,
+            &terms,
+            &FLTRP_PRIMARY_GRADE_4_LOWER_WORDS,
         )?,
         fltrp_primary_grade_6_upper_words: audit_indexed_lexicon(
             graph,
@@ -1611,6 +1617,18 @@ const FLTRP_PRIMARY_GRADE_4_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBo
         "../content/textbooks/english-primary-fltrp-grade4-upper-vocabulary.json"
     ),
     ..FLTRP_PRIMARY_GRADE_3_LOWER_WORDS
+};
+
+const FLTRP_PRIMARY_GRADE_4_LOWER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "外研版小学四下",
+    volume: "四年级下册",
+    asset: FLTRP_GRADE_4_LOWER_ASSET,
+    word_count: 121,
+    printed_entries: &[30, 31, 34, 16, 25, 25, 26, 28, 7, 10],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-primary-fltrp-grade4-lower-vocabulary.json"
+    ),
+    ..FLTRP_PRIMARY_GRADE_4_UPPER_WORDS
 };
 
 const FLTRP_PRIMARY_GRADE_6_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {

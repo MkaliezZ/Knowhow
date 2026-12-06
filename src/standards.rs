@@ -1534,11 +1534,23 @@ const FLTRP_PRIMARY_GRADE4_LOWER: EnglishTextbookVolume = EnglishTextbookVolume 
         ("Unit 5 School activities", (50, 61, 11)),
         ("Unit 6 Cool clothes", (62, 73, 13)),
         ("Plays", (76, 81, 6)),
+        ("附录词汇", (82, 85, 111)),
+        ("附录 A–Z", (86, 90, 111)),
         ("附录专名", (91, 91, 10)),
         ("附录剧本词汇", (92, 92, 12)),
     ],
-    wordlist_pages: &[],
-    wordlist_name_pages: &[],
+    wordlist_pages: &[
+        (82, 30),
+        (83, 31),
+        (84, 34),
+        (85, 16),
+        (86, 25),
+        (87, 25),
+        (88, 26),
+        (89, 28),
+        (90, 7),
+        (91, 10),
+    ],
     ..FLTRP_PRIMARY_GRADE4_UPPER
 };
 
