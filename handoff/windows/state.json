@@ -135,6 +135,33 @@
     "http_requests_passed": 3074,
     "legacy_sqlite_sessions_resumed": 3
   },
+  "yilin_grade5_lower_body_batch": {
+    "compatibility_baseline_commit": "2b6e2b1",
+    "textbook": "content/textbooks/english-primary-yilin-grade5-lower.json",
+    "api_path": "/api/practice/english-primary-yilin-grade5-lower",
+    "practice_entries": 108,
+    "linked_topics": 39,
+    "linked_requirements": 17,
+    "new_original_questions": 216,
+    "new_audio_clips": 26,
+    "topics": 9822,
+    "new_topics": 11,
+    "diagnostic_questions": 99070,
+    "links": 16691,
+    "cross_subject_links": 4020,
+    "new_links": 16,
+    "new_cross_subject_links": 3,
+    "isolated_topics": 0,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 9822,
+    "rust_tests_passed": 161,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_requests_passed": 742,
+    "legacy_sqlite_sessions_resumed": 3
+  },
   "next_focus": {
     "subject": "英语",
     "textbook": "译林版小学英语五年级下册",
@@ -143,6 +170,7 @@
     "linked_preview_isbn": "978-7-5447-2495-1",
     "linked_preview_printing": "2014 年 11 月第 2 版，2025 年 12 月第 12 次印刷",
     "available_images": 106,
-    "remaining_work": "逐页登记五下和六年级上下册，继续核对图谱教学关系与其他国家课程缺项"
+    "word_senses_to_link": 153,
+    "remaining_work": "补齐五下第 92–98 页的双词表题组，逐页登记六年级上下册，继续核对图谱教学关系与其他国家课程缺项"
   }
 }

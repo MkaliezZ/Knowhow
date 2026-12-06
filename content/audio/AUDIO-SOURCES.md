@@ -3983,3 +3983,36 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-yilin5-upper-activity-u8-r2-transfer.wav` | At New Year, some families in Japan visit a shrine. In Madrid, some people listen to a clock strike twelve. |
 | `english-yilin5-upper-activity-u8-wa-basic.wav` | For the Double Ninth Festival, Mei is going to walk up a hill with her aunt. Bo will send his grandpa a card. |
 | `english-yilin5-upper-activity-u8-wa-transfer.wav` | We planned to go up the hill for the Double Ninth Festival, but it is raining. This afternoon we'll visit Grandpa at his flat instead. |
+
+## 译林版小学英语五年级下册
+
+八个单元的语音例词、两段原创场景口令及就诊、家务和生日听辨，使用 Microsoft Zira Desktop 以美式英语合成。
+
+| 文件 | 脚本 |
+| --- | --- |
+| `english-yilin5-lower-u1-06-basic.wav` | Drip. Trip. Lip. |
+| `english-yilin5-lower-u1-06-transfer.wav` | I left my notebook in the drawer by the door. |
+| `english-yilin5-lower-u2-06-basic.wav` | Tray. Day. Gray. |
+| `english-yilin5-lower-u2-06-transfer.wav` | We took a tram instead of a cab. |
+| `english-yilin5-lower-u2-07-basic.wav` | Waiting, waiting. Opening, opening. Then turning. |
+| `english-yilin5-lower-u2-07-transfer.wav` | Tap once, stop at the sign. Tap twice, stop at the sign. |
+| `english-yilin5-lower-u3-06-basic.wav` | Shed. Said. Red. |
+| `english-yilin5-lower-u3-06-transfer.wav` | I found a shell beside the bell. |
+| `english-yilin5-lower-u4-06-basic.wav` | Cheese. She's. Keys. |
+| `english-yilin5-lower-u4-06-transfer.wav` | She sat on the bench beside the gate. |
+| `english-yilin5-lower-u4-10-basic.wav` | My arm hurts. I also feel cold. I can tell the teacher about it. |
+| `english-yilin5-lower-u4-10-transfer.wav` | I feel tired and my foot hurts. Please sit near the office and wait while I call your teacher. |
+| `english-yilin5-lower-u5-06-basic.wav` | Ring. Red. Rinse. |
+| `english-yilin5-lower-u5-06-transfer.wav` | We are hanging the towels by the window. |
+| `english-yilin5-lower-u5-07-basic.wav` | Wash the cups. Wash the cups. Dry the cups. Dry the cups. |
+| `english-yilin5-lower-u5-07-transfer.wav` | Pick a cup up. Pick a cup up. Put the cups away. |
+| `english-yilin5-lower-u5-10-basic.wav` | Kim is in the kitchen. She is washing a bowl. Jay is folding a towel in the hall. |
+| `english-yilin5-lower-u5-10-transfer.wav` | First, here is Lin. She is making her bed. Next, look at Mo. He is sweeping the floor. |
+| `english-yilin5-lower-u6-07-basic.wav` | Quick. Kick. Wick. |
+| `english-yilin5-lower-u6-07-transfer.wav` | I put the quilt next to my coat. |
+| `english-yilin5-lower-u7-06-basic.wav` | Thin. Tin. Sin. |
+| `english-yilin5-lower-u7-06-transfer.wav` | Thirty pupils put their cards on the table. |
+| `english-yilin5-lower-u8-06-basic.wav` | Then. Den. Ten. |
+| `english-yilin5-lower-u8-06-transfer.wav` | Those coats are on the table. |
+| `english-yilin5-lower-u8-09-basic.wav` | Lin's birthday is on the sixth of May. The picnic is on the sixteenth of May. |
+| `english-yilin5-lower-u8-09-transfer.wav` | My birthday is on the twelfth of October, but my party is on the twenty-first of October this year. |

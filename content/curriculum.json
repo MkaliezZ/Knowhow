@@ -1668,8 +1668,28 @@
           "unit": "Unit 3 Asking the way",
           "chapter": "Story time",
           "location": "印刷第26—27页（正文），先询问怎样去朋友家，到站后向警察礼貌询问到书店的路线，听对方给出沿街、转弯和所在方向。",
-          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d3324da8-fe96-4a0d-9259-e60794e27491.t/zh-CN/1772437816145/transcode/image/30.jpg",
-          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d3324da8-fe96-4a0d-9259-e60794e27491&catalogType=tchMaterial&subCatalog=tchMaterial"
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d3324da8-fe96-4a0d-9259-e60794e27491.t/zh-CN/1772437816145/transcode/image/29.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d3324da8-fe96-4a0d-9259-e60794e27491&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "band": "小学",
+          "diagnostic_questions": [
+            "english.ask-for-directions.yilin5-lower-u3-01-basic",
+            "english.ask-for-directions.yilin5-lower-u3-01-transfer"
+          ]
+        },
+        {
+          "name": "译林版小学英语（三年级起点，2014年第二版）",
+          "volume": "五年级下册",
+          "location": "印刷第 90 页 · Learning tips · Unit 3 实用的问路用语 · 积累和检索从开口到确认方向的问路短语",
+          "band": "小学",
+          "grade": 5,
+          "unit": "Learning tips",
+          "chapter": "Learning tips · Unit 3 实用的问路用语 · 积累和检索从开口到确认方向的问路短语",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d3324da8-fe96-4a0d-9259-e60794e27491.t/zh-CN/1772437816145/transcode/image/93.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d3324da8-fe96-4a0d-9259-e60794e27491&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.ask-for-directions.yilin5-lower-tips-03-basic",
+            "english.ask-for-directions.yilin5-lower-tips-03-transfer"
+          ]
         }
       ]
     },
@@ -4754,6 +4774,70 @@
       "correct": 0,
       "hint": "先找与问题直接有关的一项线索，再回材料或整句核对。",
       "feedback": "表示习惯可用一般现在时。第三人称单数在肯定句用对应形式，否定句用 doesn’t 加动词原形。"
+    },
+    {
+      "id": "english.ask-for-directions.yilin5-lower-u3-01-basic",
+      "topic": "english.ask-for-directions",
+      "prompt": "Which question asks how to reach a named station?",
+      "hint": "礼貌开口后说清所在处和想去的地方，复查方向或下车点。",
+      "transfer": false,
+      "textbook_only": true,
+      "type": "choice",
+      "options": [
+        "What is the station's colour?",
+        "Excuse me, how do I get to Hill Station?",
+        "Do you work every morning?"
+      ],
+      "correct": 1,
+      "feedback": "参考答案「Excuse me, how do I get to Hill Station?」。礼貌开口后说清所在处和想去的地方，复查方向或下车点。"
+    },
+    {
+      "id": "english.ask-for-directions.yilin5-lower-u3-01-transfer",
+      "topic": "english.ask-for-directions",
+      "prompt": "A visitor gets off at the library. She wants to know how to get to the market from there. Which question gives the useful starting point and destination?",
+      "hint": "礼貌开口后说清所在处和想去的地方，复查方向或下车点。",
+      "transfer": true,
+      "textbook_only": true,
+      "type": "choice",
+      "options": [
+        "How many trains stop at the market?",
+        "Can I use this book inside the library?",
+        "How do I get from the library to the market?"
+      ],
+      "correct": 2,
+      "feedback": "参考答案「How do I get from the library to the market?」。礼貌开口后说清所在处和想去的地方，复查方向或下车点。"
+    },
+    {
+      "id": "english.ask-for-directions.yilin5-lower-tips-03-basic",
+      "topic": "english.ask-for-directions",
+      "prompt": "Which entry belongs under “politely start asking the way”?",
+      "hint": "礼貌开口后说清所在处和想去的地方，复查方向或下车点。",
+      "transfer": false,
+      "textbook_only": true,
+      "type": "choice",
+      "options": [
+        "Excuse me, how do I get to the park?",
+        "The moon is bright tonight.",
+        "I like sitting by the window."
+      ],
+      "correct": 0,
+      "feedback": "参考答案「Excuse me, how do I get to the park?」。礼貌开口后说清所在处和想去的地方，复查方向或下车点。"
+    },
+    {
+      "id": "english.ask-for-directions.yilin5-lower-tips-03-transfer",
+      "topic": "english.ask-for-directions",
+      "prompt": "You want your phrase card to cover the start and the final check. Which pair supplies both?",
+      "hint": "礼貌开口后说清所在处和想去的地方，复查方向或下车点。",
+      "transfer": true,
+      "textbook_only": true,
+      "type": "choice",
+      "options": [
+        "How old are you? What kind of soup is this?",
+        "Excuse me, how do I get to the station? Do I turn right at the lights?",
+        "Have a good day. I keep my card in my bag."
+      ],
+      "correct": 1,
+      "feedback": "参考答案「Excuse me, how do I get to the station? Do I turn right at the lights?」。礼貌开口后说清所在处和想去的地方，复查方向或下车点。"
     }
   ]
 }

@@ -1186,6 +1186,8 @@ pub const ENGLISH_PRIMARY_YILIN_GRADE4_LOWER: &str =
     include_str!("../content/textbooks/english-primary-yilin-grade4-lower.json");
 pub const ENGLISH_PRIMARY_YILIN_GRADE5_UPPER: &str =
     include_str!("../content/textbooks/english-primary-yilin-grade5-upper.json");
+pub const ENGLISH_PRIMARY_YILIN_GRADE5_LOWER: &str =
+    include_str!("../content/textbooks/english-primary-yilin-grade5-lower.json");
 
 pub const ENGLISH_PRIMARY_YILIN_GRADE4_UPPER: &str =
     include_str!("../content/textbooks/english-primary-yilin-grade4-upper.json");
@@ -1537,6 +1539,33 @@ const YILIN_PRIMARY_GRADE5_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
     ],
     wordlist_name_pages: &[116],
     ..YILIN_PRIMARY_GRADE4_LOWER
+};
+
+const YILIN_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "译林版小学五下（2013年审定）",
+    edition: "译林版小学英语（三年级起点，2014年第二版）",
+    title: "五年级下册",
+    asset: "d3324da8-fe96-4a0d-9259-e60794e27491.t/zh-CN/1772437816145",
+    image_offset: 3,
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d3324da8-fe96-4a0d-9259-e60794e27491&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 Cinderella", (6, 15, 11)),
+        ("Unit 2 How do you come to school?", (16, 25, 11)),
+        ("Unit 3 Asking the way", (26, 35, 11)),
+        ("Unit 4 Seeing the doctor", (36, 45, 11)),
+        ("Project 1 Around our city", (46, 47, 4)),
+        ("Unit 5 Helping our parents", (48, 57, 11)),
+        ("Unit 6 In the kitchen", (58, 67, 12)),
+        ("Unit 7 Chinese festivals", (68, 77, 11)),
+        ("Unit 8 Birthdays", (78, 87, 12)),
+        ("Project 2 My important days", (88, 89, 4)),
+        ("Learning tips", (90, 91, 8)),
+        ("Project 1 地图模板", (99, 99, 1)),
+        ("Project 2 重要日子模板", (101, 101, 1)),
+    ],
+    wordlist_pages: &[],
+    wordlist_name_pages: &[],
+    ..YILIN_PRIMARY_GRADE5_UPPER
 };
 
 const FLTRP_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -3616,6 +3645,11 @@ pub fn english_yilin_primary_grade5_upper(graph: &Catalog) -> Result<usize> {
         );
     }
     check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE5_UPPER)
+}
+
+pub fn english_yilin_primary_grade5_lower(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE5_LOWER)?;
+    check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE5_LOWER)
 }
 
 pub fn english_yilin_primary_grade4_upper(graph: &Catalog) -> Result<usize> {
