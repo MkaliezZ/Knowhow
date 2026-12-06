@@ -2,11 +2,11 @@
 
 外语教学与研究出版社，孙有中主编，三年级起点。按 2026 年 8 月 21 日国家平台上架、封面标注 2024 年审核通过的版本定位，图号为印刷页加 6。诊断对应 2025 年修订义务教育英语课程标准。 [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/77c1748b-51a5-ba5d-8868-a2c7055678b5.t/zh-CN/1786428355527/transcode/image/1.jpg) · [目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/77c1748b-51a5-ba5d-8868-a2c7055678b5.t/zh-CN/1786428355527/transcode/image/7.jpg) · [学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=77c1748b-51a5-ba5d-8868-a2c7055678b5&catalogType=tchMaterial&subCatalog=tchMaterial) · [国家平台版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/77c1748b-51a5-ba5d-8868-a2c7055678b5.json)
 
-六个单元的 72 页逐页设有选练入口。书后的 12 页补充活动、6 页剧本和两页专项词汇也可按页或逐词选练。全册目前有 122 个入口，关联 55 个去重知识点和 22 项现行课标要求。244 道题均独立编写，基础题与迁移题各半。新增 5 个知识点及 38 段配套听辨录音。
+六个单元的 72 页逐页设有选练入口，书后的 12 页补充活动、6 页剧本和 7 页词汇附录均可按页或逐词选练。全册有 348 个入口，关联 67 个去重知识点、23 项现行课标要求和 470 道去重题，含 38 段听辨录音。
 
-第 94–95 页的 113 个分单元词项与第 96–98 页 A–Z 词表完全对应，226 个选练入口待配题。第 99 页的 17 项专名及用语、第 100 页的 15 项剧本词汇已全部核完，共 64 道去重题。
+第 94–95 页的 113 个分单元词项与第 96–98 页 A–Z 词表一一对应。两份索引的 226 个选练入口共用 226 道基础和迁移诊断题，其中 138 道独立编写、88 道复用。第 99 页的 17 项专名及用语、第 100 页的 15 项剧本词汇另配 64 道诊断题。
 
-| 待补选练的印刷页 | 逐项对照数量 |
+| 词表印刷页 | 逐项对照数量 |
 | --- | ---: |
 | [94](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/77c1748b-51a5-ba5d-8868-a2c7055678b5.t/zh-CN/1786428355527/transcode/image/100.jpg) | 54 |
 | [95](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/77c1748b-51a5-ba5d-8868-a2c7055678b5.t/zh-CN/1786428355527/transcode/image/101.jpg) | 59 |
@@ -14,7 +14,7 @@
 | [97](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/77c1748b-51a5-ba5d-8868-a2c7055678b5.t/zh-CN/1786428355527/transcode/image/103.jpg) | 49 |
 | [98](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/77c1748b-51a5-ba5d-8868-a2c7055678b5.t/zh-CN/1786428355527/transcode/image/104.jpg) | 17 |
 
-学习页选择英语、小学、五年级、外研版小学英语（三年级起点·新教材）和五年级上册，再选具体栏目。使用 `GET /api/practice/english-primary-fltrp-grade5-upper` 可取得页码、课标和题号。用返回的 `lessons[].section` 作为 `scope.unit` 启动逐项诊断。 [教材与题证索引](english-primary-fltrp-grade5-upper.json) · [录音台词](../audio/AUDIO-SOURCES.md#外研版小学英语五年级上册诊断录音)
+学习页选择英语、小学、五年级、外研版小学英语（三年级起点·新教材）和五年级上册，再选具体栏目。使用 `GET /api/practice/english-primary-fltrp-grade5-upper` 可取得页码、课标和题号。用返回的 `lessons[].section` 作为 `scope.unit` 启动逐项诊断。 用 `GET /api/practice/english-primary-fltrp-grade5-upper-lexicon` 获取两份词表的选练入口。 [教材与题证索引](english-primary-fltrp-grade5-upper.json) · [词表选练索引](english-primary-fltrp-grade5-upper-lexicon.json) · [词项原页索引](english-primary-fltrp-grade5-upper-vocabulary.json) · [录音台词](../audio/AUDIO-SOURCES.md#外研版小学英语五年级上册诊断录音)
 
 ## Unit 1 What's on your plate?
 
@@ -190,4 +190,6 @@
 
 ## 知识关联
 
-新增 14 条有向辅助关系，其中 12 条跨学科。数学的柱形图刻度和日历用于英语调查或活动卡。科学的食物分类、物料回收、栖息地、行星位置、农历和模型测试用于核对相应英语材料。语文的叙事取证、回应不同意见及文学与事实说明比较，支持英语故事、协商和未来设想的阅读。
+六个单元、补充活动和剧本的首批对照新增 14 条有向辅助关系，其中 12 条跨学科。数学的柱形图刻度和日历用于英语调查或活动卡。科学的食物分类、物料回收、栖息地、行星位置、农历和模型测试用于核对相应英语材料。语文的叙事取证、回应不同意见及文学与事实说明比较，支持英语故事、协商和未来设想的阅读。
+
+词表按教材语境选择词义。英语书信把 `Yours` 放在署名前，体育报道用 `set` 表示创下纪录，食谱用 `teaspoon` 保留原有计量单位，学校日记用 `goal` 表示想达到的学习目标。附录新增 7 条跨学科关系，例如将一米等于一百厘米的换算用于英文长度标签，将金属分类用于英文材料标注，并在英语节庆展签中分别记录农历日期与食物名称。
