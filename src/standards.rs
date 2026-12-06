@@ -1189,6 +1189,9 @@ pub const ENGLISH_PRIMARY_YILIN_GRADE5_UPPER: &str =
 pub const ENGLISH_PRIMARY_YILIN_GRADE5_LOWER: &str =
     include_str!("../content/textbooks/english-primary-yilin-grade5-lower.json");
 
+pub const ENGLISH_PRIMARY_YILIN_GRADE6_UPPER: &str =
+    include_str!("../content/textbooks/english-primary-yilin-grade6-upper.json");
+
 pub const ENGLISH_PRIMARY_YILIN_GRADE4_UPPER: &str =
     include_str!("../content/textbooks/english-primary-yilin-grade4-upper.json");
 
@@ -1574,6 +1577,30 @@ const YILIN_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume 
         (97, 38),
         (98, 39),
     ],
+    wordlist_name_pages: &[],
+    ..YILIN_PRIMARY_GRADE5_UPPER
+};
+
+const YILIN_PRIMARY_GRADE6_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "译林版小学六上",
+    title: "六年级上册",
+    grade: 6,
+    asset: "32d2e60a-be5a-4c1c-92d6-8b99e00f6db3.t/zh-CN/1787282514003",
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=32d2e60a-be5a-4c1c-92d6-8b99e00f6db3&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 Try your best", (8, 19, 17)),
+        ("Unit 2 Honesty", (20, 31, 17)),
+        ("Unit 3 Great people", (32, 43, 17)),
+        ("Unit 4 Getting together", (44, 55, 17)),
+        ("Project 1 A better me", (56, 57, 4)),
+        ("Unit 5 Keeping our city clean", (58, 69, 17)),
+        ("Unit 6 Going green", (70, 81, 17)),
+        ("Unit 7 Old things, new life", (82, 93, 17)),
+        ("Unit 8 Then and now", (94, 105, 17)),
+        ("Project 2 A better home", (106, 107, 4)),
+        ("Learning tips", (108, 109, 8)),
+    ],
+    wordlist_pages: &[],
     wordlist_name_pages: &[],
     ..YILIN_PRIMARY_GRADE5_UPPER
 };
@@ -3586,6 +3613,43 @@ pub fn english_yilin_primary_grade4_lower(graph: &Catalog) -> Result<usize> {
 
 pub fn english_yilin_primary_grade5_upper(graph: &Catalog) -> Result<usize> {
     let book: EnglishTextbook = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE5_UPPER)?;
+    for lesson in &book.lessons {
+        if matches!(lesson.unit.as_str(), "附录词汇" | "附录 A–Z" | "附录专名") {
+            ensure!(
+                lesson
+                    .first_printed_page
+                    .is_some_and(|page| (8..=107).contains(&page)),
+                "译林版小学五上 {} 缺词表所列正文页码",
+                lesson.section
+            );
+        }
+    }
+    check_yilin_numbered_activities(
+        &book,
+        &YILIN_PRIMARY_GRADE5_UPPER,
+        Some("Unit 6 Getting along with others"),
+        &["Unit 3 Hobbies", "Unit 6 Getting along with others"],
+    )?;
+    check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE5_UPPER)
+}
+
+pub fn english_yilin_primary_grade6_upper(graph: &Catalog) -> Result<usize> {
+    let book: EnglishTextbook = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE6_UPPER)?;
+    check_yilin_numbered_activities(
+        &book,
+        &YILIN_PRIMARY_GRADE6_UPPER,
+        None,
+        &["Unit 1 Try your best", "Unit 6 Going green"],
+    )?;
+    check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE6_UPPER)
+}
+
+fn check_yilin_numbered_activities(
+    book: &EnglishTextbook,
+    volume: &EnglishTextbookVolume,
+    unit_without_wrap_c: Option<&str>,
+    units_without_wrap_listening: &[&str],
+) -> Result<()> {
     let unit_activities = [
         "Get ready 1",
         "Get ready 2",
@@ -3608,33 +3672,24 @@ pub fn english_yilin_primary_grade5_upper(graph: &Catalog) -> Result<usize> {
     let project_activities = ["Project A", "Project B", "Project C", "Project D"];
     let mut by_unit = BTreeMap::<&str, BTreeSet<&str>>::new();
     for lesson in &book.lessons {
-        if matches!(lesson.unit.as_str(), "附录词汇" | "附录 A–Z" | "附录专名") {
-            ensure!(
-                lesson
-                    .first_printed_page
-                    .is_some_and(|page| (8..=107).contains(&page)),
-                "译林版小学五上 {} 缺词表所列正文页码",
-                lesson.section
-            );
-        }
         for activity in &lesson.activities {
             let marked = by_unit.entry(&lesson.unit).or_default();
             let must_listen = matches!(
                 activity.as_str(),
                 "Get ready 2" | "Sounds in focus 1" | "Sounds in focus 2"
             ) || (activity == "Wrap-up time A"
-                && !lesson.unit.starts_with("Unit 3 ")
-                && !lesson.unit.starts_with("Unit 6 "));
+                && !units_without_wrap_listening.contains(&lesson.unit.as_str()));
             ensure!(
                 marked.insert(activity)
                     && lesson.classroom_evidence.is_some()
                     && (!must_listen || lesson.listening),
-                "译林版小学五上 {} 的活动 {activity} 重复或缺课堂、听力证据",
+                "{} {} 的活动 {activity} 重复或缺课堂、听力证据",
+                volume.label,
                 lesson.section
             );
         }
     }
-    for &(unit, _) in YILIN_PRIMARY_GRADE5_UPPER.units {
+    for &(unit, _) in volume.units {
         let expected: &[_] = if unit.starts_with("Unit ") {
             &unit_activities
         } else if unit.starts_with("Project ") {
@@ -3645,17 +3700,18 @@ pub fn english_yilin_primary_grade5_upper(graph: &Catalog) -> Result<usize> {
         let expected: BTreeSet<_> = expected
             .iter()
             .copied()
-            .filter(|activity| !unit.starts_with("Unit 6 ") || *activity != "Wrap-up time C")
+            .filter(|activity| Some(unit) != unit_without_wrap_c || *activity != "Wrap-up time C")
             .collect();
         let found = by_unit.remove(unit).unwrap_or_default();
         ensure!(
             found == expected,
-            "译林版小学五上 {unit} 活动编号不符，缺 {:?}，多 {:?}",
+            "{} {unit} 活动编号不符，缺 {:?}，多 {:?}",
+            volume.label,
             expected.difference(&found).collect::<Vec<_>>(),
             found.difference(&expected).collect::<Vec<_>>()
         );
     }
-    check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE5_UPPER)
+    Ok(())
 }
 
 pub fn english_yilin_primary_grade5_lower(graph: &Catalog) -> Result<usize> {

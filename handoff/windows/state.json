@@ -189,6 +189,33 @@
     "http_requests_passed": 2578,
     "legacy_sqlite_sessions_resumed": 3
   },
+  "yilin_grade6_upper_body_batch": {
+    "compatibility_baseline_commit": "749e487b72ea2aa43a060dd393947fdf69416f23",
+    "textbook": "content/textbooks/english-primary-yilin-grade6-upper.json",
+    "api_path": "/api/practice/english-primary-yilin-grade6-upper",
+    "practice_entries": 152,
+    "linked_topics": 42,
+    "linked_requirements": 21,
+    "new_original_questions": 304,
+    "new_audio_clips": 60,
+    "topics": 9834,
+    "new_topics": 12,
+    "diagnostic_questions": 99478,
+    "links": 16711,
+    "cross_subject_links": 4026,
+    "new_links": 20,
+    "new_cross_subject_links": 6,
+    "isolated_topics": 0,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 9834,
+    "rust_tests_passed": 161,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_requests_passed": 1082,
+    "legacy_sqlite_sessions_resumed": 3
+  },
   "next_focus": {
     "subject": "英语",
     "textbook": "译林版小学英语六年级上册",
@@ -197,6 +224,8 @@
     "linked_preview_isbn": "978-7-5753-1340-7",
     "linked_preview_printing": "2026 年 7 月第 1 版、第 1 次印刷",
     "available_images": 119,
-    "remaining_work": "逐页登记六上新版正文、项目、语音、学习提示、两套词表和专名，续做六下及其他国家课程缺项，并维护图谱教学关系"
+    "word_senses_to_link": 158,
+    "proper_names_to_link": 14,
+    "remaining_work": "补六上印刷第 110–116 页的双词表与专名，续做六下及其他国家课程缺项，并维护图谱教学关系"
   }
 }

@@ -4016,3 +4016,70 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-yilin5-lower-u8-06-transfer.wav` | Those coats are on the table. |
 | `english-yilin5-lower-u8-09-basic.wav` | Lin's birthday is on the sixth of May. The picnic is on the sixteenth of May. |
 | `english-yilin5-lower-u8-09-transfer.wav` | My birthday is on the twelfth of October, but my party is on the twenty-first of October this year. |
+
+## 译林版小学英语六年级上册
+
+字母组合与意群、新编节奏口令和课内场景的原创音频由 Microsoft Zira Desktop 以美式英语合成。
+
+| 文件 | 脚本 |
+| --- | --- |
+| `english-yilin6-upper-u1-r2-basic.wav` | Tap, tap, hear the drum. Try one small step. Try one small step. |
+| `english-yilin6-upper-u1-r2-transfer.wav` | If the new line is hard, take a breath. Try again, try again. |
+| `english-yilin6-upper-u1-f1-basic.wav` | Green. Grin. Grain. |
+| `english-yilin6-upper-u1-f1-transfer.wav` | Keep your feet on the floor. |
+| `english-yilin6-upper-u1-f2-basic.wav` | Keep the seed. Watch the bee. |
+| `english-yilin6-upper-u1-f2-transfer.wav` | We can meet at the gate. |
+| `english-yilin6-upper-u2-r2-basic.wav` | If you make a mistake, take time to speak. Tell what really happened. You can help to put things right. |
+| `english-yilin6-upper-u2-r2-transfer.wav` | Start by telling the truth. Then help to fix the problem. |
+| `english-yilin6-upper-u2-f1-basic.wav` | Clean. Clan. Clown. |
+| `english-yilin6-upper-u2-f1-transfer.wav` | Please take a seat by the door. |
+| `english-yilin6-upper-u2-f2-basic.wav` | Reach for the book. Read the page. |
+| `english-yilin6-upper-u2-f2-transfer.wav` | Dream. Bread. Team. |
+| `english-yilin6-upper-u2-wa-basic.wav` | After school, I kicked a ball. It hit the glass flowerpot and broke it. Mei saw what happened. |
+| `english-yilin6-upper-u2-wa-transfer.wav` | It happened after school. Mei will tell the caretaker. We haven't chosen who will get a new pot yet. |
+| `english-yilin6-upper-u3-r2-basic.wav` | Look for answers, take the time. Help your class one step at a time. |
+| `english-yilin6-upper-u3-r2-transfer.wav` | Try a new way when the old one fails. Share what works with another friend. |
+| `english-yilin6-upper-u3-f1-basic.wav` | Farm. Firm. Foam. |
+| `english-yilin6-upper-u3-f1-transfer.wav` | Put the card on the hard desk. |
+| `english-yilin6-upper-u3-f2-basic.wav` | The park gets dark after six. |
+| `english-yilin6-upper-u3-f2-transfer.wav` | Jar. Sharp. Bird. Turn. |
+| `english-yilin6-upper-u3-wa-basic.wav` | Lin was a librarian. She lived above a small station. She brought books to families in her street. |
+| `english-yilin6-upper-u3-wa-transfer.wav` | Hua volunteers at a museum. He translates the signs. Rui works at a community centre. She organises free chess lessons for children. |
+| `english-yilin6-upper-u4-r2-basic.wav` | When I was small, you read to me. Now I can help and keep you company. |
+| `english-yilin6-upper-u4-r2-transfer.wav` | You used to cook for me. Today I'll bring a meal and sit down for a chat. |
+| `english-yilin6-upper-u4-f1-basic.wav` | Sister. Sit. Sits. |
+| `english-yilin6-upper-u4-f1-transfer.wav` | We had dinner with a friend. |
+| `english-yilin6-upper-u4-f2-basic.wav` | Brother. Brought. Bright. |
+| `english-yilin6-upper-u4-f2-transfer.wav` | Our helper carried the drinks. |
+| `english-yilin6-upper-u4-wa-basic.wav` | We will visit Grandma on Saturday, the fourth of May. Lin will help Grandma feed the ducks, and I will bring a book. |
+| `english-yilin6-upper-u4-wa-transfer.wav` | On Saturday, May will fetch a parcel before breakfast. On Sunday we will have lunch with Grandpa and play a game afterward. |
+| `english-yilin6-upper-u5-r2-basic.wav` | Paper scraps, paper scraps, put them in the bin. Close it gently when they're in. |
+| `english-yilin6-upper-u5-r2-transfer.wav` | Pick up litter on the path. Keep our walk clear, one step at a time. |
+| `english-yilin6-upper-u5-f1-basic.wav` | Bird. Bed. Board. |
+| `english-yilin6-upper-u5-f1-transfer.wav` | She was the first to arrive at the park. |
+| `english-yilin6-upper-u5-f2-basic.wav` | The dirty sign stood by the path. |
+| `english-yilin6-upper-u5-f2-transfer.wav` | A blue shirt. A short walk. |
+| `english-yilin6-upper-u5-wa-basic.wav` | On Saturday we'll meet by the west gate of the park at half past eight. We'll jog and pick up litter. |
+| `english-yilin6-upper-u5-wa-transfer.wav` | On Sunday we'll meet at the school gate at nine. Then we'll sweep the street next to the school. |
+| `english-yilin6-upper-u6-r2-basic.wav` | A cloth bag for our trip. Bring a cloth bag, hold it tight. |
+| `english-yilin6-upper-u6-r2-transfer.wav` | Use a little water, close the tap. Use the other side of the page. |
+| `english-yilin6-upper-u6-f1-basic.wav` | Corn. Cane. Can. |
+| `english-yilin6-upper-u6-f1-transfer.wav` | The storm passed before noon. |
+| `english-yilin6-upper-u6-f2-basic.wav` | Look north from the port. Watch the clouds. |
+| `english-yilin6-upper-u6-f2-transfer.wav` | Fort. Porch. Turn. Firm. |
+| `english-yilin6-upper-u7-r2-basic.wav` | We washed an empty jar and used it to hold our pencils. The clean newspaper became a floor cover. |
+| `english-yilin6-upper-u7-r2-transfer.wav` | I cut a slot in an old shoe box and made a drawer for little cards. Another group put lids into its picture. |
+| `english-yilin6-upper-u7-f1-basic.wav` | Burn. Barn. Born. |
+| `english-yilin6-upper-u7-f1-transfer.wav` | The bandage covered a hurt finger. |
+| `english-yilin6-upper-u7-f2-basic.wav` | Curl the paper gently. Turn the page. |
+| `english-yilin6-upper-u7-f2-transfer.wav` | A blue curtain. A small carton. |
+| `english-yilin6-upper-u7-wa-basic.wav` | The art show is open from Monday to Wednesday next week. You'll find it in the school hall. |
+| `english-yilin6-upper-u7-wa-transfer.wav` | In the school hall you will see a boat made with cardboard boxes and a dress made with old newspaper. |
+| `english-yilin6-upper-u8-r2-basic.wav` | I fit in your hand. You can call a friend with me. I have a screen for maps and messages. |
+| `english-yilin6-upper-u8-r2-transfer.wav` | I let you read on a screen. Tap to make the letters bigger. I can store many books in one small case. |
+| `english-yilin6-upper-u8-f1-basic.wav` | Three weeks ago, my family bought a new lamp. |
+| `english-yilin6-upper-u8-f1-transfer.wav` | On Friday, we brought an old radio to the repair club. |
+| `english-yilin6-upper-u8-f2-basic.wav` | In the past, I sent letters. These days, I send messages. |
+| `english-yilin6-upper-u8-f2-transfer.wav` | At weekends, we use a tablet to talk with family. |
+| `english-yilin6-upper-u8-wa-basic.wav` | I wrote paper letters when I was young. These days I send messages on my smartphone. |
+| `english-yilin6-upper-u8-wa-transfer.wav` | Years ago we took a slow local train to visit my aunt. Now we sometimes take a high-speed train. |

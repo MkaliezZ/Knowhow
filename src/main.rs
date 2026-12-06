@@ -87,6 +87,8 @@ async fn main() -> Result<()> {
                 standards::english_yilin_primary_grade5_upper(&graph)?;
             let english_yilin_primary_grade5_lower =
                 standards::english_yilin_primary_grade5_lower(&graph)?;
+            let english_yilin_primary_grade6_upper =
+                standards::english_yilin_primary_grade6_upper(&graph)?;
             let english_yilin_primary_grade4_upper =
                 standards::english_yilin_primary_grade4_upper(&graph)?;
             let english_yilin_primary_grade3_upper =
@@ -394,6 +396,9 @@ async fn main() -> Result<()> {
             );
             println!(
                 "译林版小学五下（2013年审定）：{english_yilin_primary_grade5_lower} 个入口通过原页、现行课标与双型题证核验"
+            );
+            println!(
+                "译林版小学六上：{english_yilin_primary_grade6_upper} 个入口通过原页、现行课标与双型题证核验"
             );
             println!(
                 "译林版小学四上：{english_yilin_primary_grade4_upper} 个入口通过原页、现行课标与双型题证核验"
