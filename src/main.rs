@@ -79,6 +79,8 @@ async fn main() -> Result<()> {
             let english_yilin_workbook = standards::english_yilin_grade9_upper_workbook(&graph)?;
             let english_pep_grade8_upper_appendices =
                 standards::english_pep_grade8_upper_appendices(&graph)?;
+            let english_pep_grade8_lower_appendices =
+                standards::english_pep_grade8_lower_appendices(&graph)?;
             let english_pep_grade8_upper_lexicon =
                 standards::english_pep_grade8_upper_lexicon(&graph)?;
             let english_pep_grade9_upper = standards::english_pep_grade9_upper_appendices(&graph)?;
@@ -437,6 +439,11 @@ async fn main() -> Result<()> {
             let verbs = &vocabulary.pep_upper_grade_8_verbs;
             println!(
                 "人教版八上不规则过去式 {}/{} 项有双型题证",
+                verbs.with_pair, verbs.expected,
+            );
+            let verbs = &vocabulary.pep_lower_grade_8_verbs;
+            println!(
+                "人教版英语八下：{english_pep_grade8_lower_appendices} 个附录入口通过原页、课标与双型题证核验，第 137–141 页不规则动词 {}/{} 项通过三栏词形核验",
                 verbs.with_pair, verbs.expected,
             );
             let verbs = &vocabulary.pep_upper_grade_9_verbs;

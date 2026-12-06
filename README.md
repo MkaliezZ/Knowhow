@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、学科内及跨学科先修关系、诊断题和教材定位，可以独立运行。学生能按学科、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 16 个学科的 9,757 个知识点和 92,356 道诊断题。16,384 条关系中有 3,887 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。后续开发优先覆盖英语、语文、数学、物理、化学、生物、地理、历史、思想政治和义教道德与法治。高中独立音乐、美术、综合实践活动及日语、俄语、德语、法语、西班牙语不列入后续建库范围。各科教材定位与待补范围见进度表。[课程覆盖进度](content/standards/STATUS.md)
+当前收录 16 个学科的 9,757 个知识点和 92,674 道诊断题。16,388 条关系中有 3,891 条跨学科。7,087 项已登记的课程标准与课程方案要求及示例有可追溯的题证。后续开发优先覆盖英语、语文、数学、物理、化学、生物、地理、历史、思想政治和义教道德与法治。高中独立音乐、美术、综合实践活动及日语、俄语、德语、法语、西班牙语不列入后续建库范围。各科教材定位与待补范围见进度表。[课程覆盖进度](content/standards/STATUS.md)
 
 义教语文 2025 年修订课标按六三学制逐条核对了一至九年级的 73 条编号学段要求及 4 段文化内容实施说明。每条配基础题、迁移题和课堂观察方法。识字积累、书法临摹、整本书阅读等表现由课堂和学习档案记录。[语文学段实作](content/practice/chinese-stages.md#一至九年级课标逐条对照)
 
@@ -103,6 +103,8 @@ Knowhow 是供 Jenny 使用的中小学知识库。Rust 服务内嵌知识点、
 人教版初中英语八年级上册增补 215 个可单练入口，关联 28 个知识点、25 项现行课标和 430 道去重诊断题。第 102–110 页有 5 个语音和 39 个语法分项，第 111–122 页有 43 个专名及文化用词入口，第 135 页有 26 个小学复现词，第 136–137 页的 100 个不规则过去式均可单练。正文另有南瓜馅饼和结合手势核对地标两个入口。新增 2 个知识点、418 道原创题和 6 条辅助关系，其中 4 条跨学科。 [人教版八上附录逐项对照](content/textbooks/english-junior-pep-grade8-upper.md#新增逐项练习)
 
 人教版初中英语八年级上册的分单元词表（印刷第 111–122 页）和 A–Z（第 123–134 页）已逐项对照。521 个词项均可从两个索引进入同一组基础题与迁移题，共 1,042 个入口、1,042 道去重诊断题。其中 484 道为原创题，复用 558 道同义项题证。 [人教八上词表双索引](content/textbooks/english-junior-pep-grade8-upper.md#分单元词表与-az-双索引)
+
+人教版初中英语八年级下册的附录新增 251 个可单练入口，覆盖 54 个语法分项、79 个专名、17 个小学复现词和 101 个不规则动词。502 道诊断题中有 318 道原创题。现有 18 个知识点关联这些题组，并新增 4 条与地理、历史及语文的跨学科关系。八下分单元普通词和 A–Z 词表待逐词核对。 [人教八下附录逐项练习](content/textbooks/english-junior-pep-grade8-lower.md#新增逐项练习)
 
 人教版 PEP 英语三年级上、下册分别有 386 和 345 处教材定位。三上附录的 107 个词项、七首歌曲、十二首语音歌谣及 51 个常用表达条目均可选练，26 个字母可单独听写。三下 115 个词项均可从单元词表或 A–Z 练习，另有六首歌曲、43 个常用表达条目和五组重音与语调练习。[三年级上册逐页对照](content/textbooks/english-primary-pep-grade3-upper.md) · [三年级下册逐页对照](content/textbooks/english-primary-pep-grade3-lower.md)
 
@@ -233,6 +235,8 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 `GET /api/practice/english-junior-yilin-grade9-upper-workbook` 提供译林新版九上 Workbook 原页及 A1–C2 的小题定位、诊断题和课堂观察要求。按返回的 `lessons[].section` 可发起分项诊断。
 
 `GET /api/practice/english-junior-pep-grade8-upper-lexicon` 提供人教版八上逐词选练题号、印刷页和课标。分单元词表和 A–Z 可用各自的 `section` 发起同一题组。 [词表双索引](content/textbooks/english-junior-pep-grade8-upper.md#分单元词表与-az-双索引)
+
+`GET /api/practice/english-junior-pep-grade8-lower-appendices` 提供人教版八下附录的逐项原页、基础题和迁移题及适用课标。用对应的 `section` 发起专项练习。 [八下附录逐项索引](content/textbooks/english-junior-pep-grade8-lower-appendices.json)
 
 `GET /api/practice/english-junior-pep-grade9-upper-appendices` 提供人教版九上附录分项的原页、知识点与题号。使用返回的 `lessons[].section` 可按具体动词、专名或语法条目发起诊断。
 
