@@ -5,6 +5,7 @@ mod catalog;
 mod diagnosis;
 mod early_learning;
 mod integrated_practice;
+mod languages;
 mod standards;
 mod vocabulary;
 
@@ -22,6 +23,7 @@ async fn main() -> Result<()> {
             let requirements = standards::check(&graph)?;
             let (early_topics, early_observations) = early_learning::check(&graph)?;
             let (arts_modules, arts_topics) = arts_standalone::check(&graph)?;
+            let (language_topics, language_listening) = languages::check(&graph)?;
             let chinese_teaching_guidance = standards::chinese_teaching_guidance()?;
             let [
                 chinese_primary_grade1_upper,
@@ -145,6 +147,9 @@ async fn main() -> Result<()> {
             graph.check_pep_primary_appendices()?;
             println!("目录、来源、题目答案和先修关系校验通过");
             println!("课标对照中的 {requirements} 项要求均有可用诊断题");
+            println!(
+                "日语与俄语：{language_topics} 个初高中知识点及课堂任务，{language_listening} 道听辨题"
+            );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );

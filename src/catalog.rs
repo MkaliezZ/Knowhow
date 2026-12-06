@@ -907,6 +907,8 @@ impl Catalog {
                 "英语",
                 include_str!("../content/subjects/english-links.json"),
             ),
+            ("日语", include_str!("../content/subjects/japanese.json")),
+            ("俄语", include_str!("../content/subjects/russian.json")),
             ("物理", include_str!("../content/subjects/physics.json")),
             ("化学", include_str!("../content/subjects/chemistry.json")),
             ("生物", include_str!("../content/subjects/biology.json")),
