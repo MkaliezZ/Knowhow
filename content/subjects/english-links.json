@@ -12811,6 +12811,36 @@
       "unlocks": "english.idiom-figurative-reading-and-audience-appropriate-paraphrase",
       "strength": "helpful",
       "reason": "先解释同一短语在生活语境中的两种意思，再为不同受众选择更直白、能避免歧义的复述。"
+    },
+    {
+      "prerequisite": "math.design-fixed-width-record-identifiers-that-distinguish-all-items-within-a-room",
+      "unlocks": "english.match-a-floor-label-to-a-room-in-an-english-tour",
+      "strength": "helpful",
+      "reason": "先用位置字段和顺序号区分同名条目，再把英语导览中的楼层、房名或房号逐项对应，避免只照 Room 2 找错一层。"
+    },
+    {
+      "prerequisite": "arts.keep-an-identifying-action-and-tool-when-drawing-a-worker",
+      "unlocks": "english.community-job-match-action-service",
+      "strength": "helpful",
+      "reason": "先从劳动者图中核对能识别职业的动作和工具，再用英语说明这个人提供的服务，保留图中真实发生的信息。"
+    },
+    {
+      "prerequisite": "civics.respond-to-a-visible-hazard-in-a-shared-space",
+      "unlocks": "english.read-crosswalk-and-light-instructions-together",
+      "strength": "helpful",
+      "reason": "先辨认行动路线上的现实危险并选择等待，再按英语校门模型中行人信号、标线和仍在通行的车辆一起判断。"
+    },
+    {
+      "prerequisite": "english.match-an-english-school-sign-to-a-place-and-activity",
+      "unlocks": "english.match-a-floor-label-to-a-room-in-an-english-tour",
+      "strength": "helpful",
+      "reason": "先把英文房间标牌与活动对应，再在不同楼层出现相同门牌号时用楼层信息锁定要找的房间。"
+    },
+    {
+      "prerequisite": "english.match-a-floor-label-to-a-room-in-an-english-tour",
+      "unlocks": "english.give-landmark-route-in-order",
+      "strength": "helpful",
+      "reason": "先核对目的楼层和房号，再按经过的楼梯、门和标牌把路线说完整。"
     }
   ],
   "questions": []

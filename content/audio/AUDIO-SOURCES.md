@@ -3881,3 +3881,54 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-yilin4-upper-weather-listen-actual-transfer.wav` | At first it was sunny. It got windy later in the morning. |
 | `english-yilin4-upper-word-stress-basic.wav` | Jacket. |
 | `english-yilin4-upper-word-stress-transfer.wav` | Picture. About. |
+
+## 译林版小学英语四年级下册
+
+听辨和短对话使用 eSpeak NG 英式英语声音合成。脚本均为独立编写。
+
+| 文件 | 脚本 |
+| --- | --- |
+| `english-yilin4-lower-direct-table-task-basic.wav` | First, bring two spoons. Please leave the plates on the shelf. |
+| `english-yilin4-lower-direct-table-task-transfer.wav` | I thought we had two people to eat. There are three people now. Please bring one bowl for each person. |
+| `english-yilin4-lower-happy-place-inventory-basic.wav` | There are two bicycles in the park. There is one bench. |
+| `english-yilin4-lower-happy-place-inventory-transfer.wav` | There are two cups on the blanket. Wait, there are three cups on the blanket. There is one bag under the bench. |
+| `english-yilin4-lower-hear-fill-chore-chart-basic.wav` | Ola is washing the plates. Pia is sweeping the floor. |
+| `english-yilin4-lower-hear-fill-chore-chart-transfer.wav` | Aki can make the bed. Wait, the bed is made. Aki, please clean the table. Min can still make dinner. |
+| `english-yilin4-lower-hear-share-who-basic.wav` | I am Sam. I have two stickers to share. Ani has a ribbon. |
+| `english-yilin4-lower-hear-share-who-transfer.wav` | I thought the cards were for Mira. The cards are for Lee after all. |
+| `english-yilin4-lower-introduce-people-not-stereotype-basic.wav` | My aunt drives a city bus. She takes people to work and school. |
+| `english-yilin4-lower-introduce-people-not-stereotype-transfer.wav` | Kai helps children borrow books. Noa brings meals to older people in the neighbourhood. |
+| `english-yilin4-lower-listen-care-request-basic.wav` | I’m Vee. I want a chair. I’m Bai. I’d like a cup of water. |
+| `english-yilin4-lower-listen-care-request-transfer.wav` | Thanks, but I don't want a snack. I'm tired. Please turn down the music so I can rest. |
+| `english-yilin4-lower-listen-count-cups-basic.wav` | Two cups of tea and one bowl of soup, please. |
+| `english-yilin4-lower-listen-count-cups-transfer.wav` | One glass of apple juice and one cup of tea. Make that two glasses of apple juice. Just keep one cup of tea. |
+| `english-yilin4-lower-listen-dinner-requests-basic.wav` | The soup looks good. Please pass me a spoon. |
+| `english-yilin4-lower-listen-dinner-requests-transfer.wav` | Could I have a plate? Sorry, I need a bowl for the soup. An empty bowl, please. |
+| `english-yilin4-lower-listen-make-safety-poster-basic.wav` | First, wait at the edge of the crossing. Then check the signal and look both ways. |
+| `english-yilin4-lower-listen-make-safety-poster-transfer.wav` | The crossing opposite the gate is closed. Follow the pavement to the crossing by the library. |
+| `english-yilin4-lower-listen-parent-workplace-basic.wav` | Eva's dad is a nurse at a hospital. Eva's mum drives a bus. |
+| `english-yilin4-lower-listen-parent-workplace-transfer.wav` | Ren's mum teaches at a school. His dad works at a hospital. Sorry, his dad cooks at a restaurant near their home. |
+| `english-yilin4-lower-listen-rooms-take-tour-basic.wav` | The art room is on the second floor. The science room is on the third floor. |
+| `english-yilin4-lower-listen-rooms-take-tour-transfer.wav` | The computer room is on the first floor. Sorry, it is on the second floor. The music room is still on the third floor. |
+| `english-yilin4-lower-listen-update-care-action-basic.wav` | I'm Rui. I need to rest. Please lower the sound. |
+| `english-yilin4-lower-listen-update-care-action-transfer.wav` | I thought you wanted soup. Thanks, but I have had some. Please bring me that blanket. |
+| `english-yilin4-lower-long-i-spelling-basic.wav` | Sit. Kite. Pin. |
+| `english-yilin4-lower-long-i-spelling-transfer.wav` | Bike. Five. Fish. Fill. |
+| `english-yilin4-lower-long-o-listen-basic.wav` | Home. Hot. Note. |
+| `english-yilin4-lower-long-o-listen-transfer.wav` | Hope. |
+| `english-yilin4-lower-long-u-student-basic.wav` | Music. Cup. Unit. |
+| `english-yilin4-lower-long-u-student-transfer.wav` | Sun. Cute. Bus. |
+| `english-yilin4-lower-restaurant-listen-order-basic.wav` | Would you like a hot dog? No, thank you. A sandwich, please. |
+| `english-yilin4-lower-restaurant-listen-order-transfer.wav` | Noodles and apple juice, please. Actually, water instead of apple juice. I'll still have the noodles. |
+| `english-yilin4-lower-short-i-listen-basic.wav` | Pin. Pine. Sit. |
+| `english-yilin4-lower-short-i-listen-transfer.wav` | Wipe. Win. White. |
+| `english-yilin4-lower-short-o-listen-basic.wav` | Pot. Note. Hot. |
+| `english-yilin4-lower-short-o-listen-transfer.wav` | Road. Dog. Rose. |
+| `english-yilin4-lower-short-u-mum-basic.wav` | Cup. Cute. Nut. |
+| `english-yilin4-lower-short-u-mum-transfer.wav` | Tube. Luck. Unit. |
+| `english-yilin4-lower-show-a-new-student-basic.wav` | The south gate is closed. Use the north gate to enter the school. |
+| `english-yilin4-lower-show-a-new-student-transfer.wav` | Come in at the north gate. Stop in front of the hall. You can find the playground after that. |
+| `english-yilin4-lower-two-final-y-sounds-basic.wav` | Happy. Fly. Sunny. |
+| `english-yilin4-lower-two-final-y-sounds-transfer.wav` | Party. Sky. Tidy. |
+| `english-yilin4-lower-y-start-listen-basic.wav` | Yes. Ice. Yard. |
+| `english-yilin4-lower-y-start-listen-transfer.wav` | Egg. Yellow. Oven. |

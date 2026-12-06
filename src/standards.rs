@@ -1182,6 +1182,9 @@ pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_2013: &str =
 pub const ENGLISH_PRIMARY_PEP_GRADE6_LOWER_PROJECT: &str =
     include_str!("../content/textbooks/english-primary-pep-grade6-lower-project.json");
 
+pub const ENGLISH_PRIMARY_YILIN_GRADE4_LOWER: &str =
+    include_str!("../content/textbooks/english-primary-yilin-grade4-lower.json");
+
 pub const ENGLISH_PRIMARY_YILIN_GRADE4_UPPER: &str =
     include_str!("../content/textbooks/english-primary-yilin-grade4-upper.json");
 
@@ -1470,6 +1473,33 @@ const YILIN_PRIMARY_GRADE4_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
     ],
     wordlist_pages: &[(78, 65), (79, 76), (80, 63), (81, 65), (82, 56)],
     ..YILIN_PRIMARY_GRADE3_UPPER
+};
+
+const YILIN_PRIMARY_GRADE4_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
+    label: "译林版小学四下",
+    title: "四年级下册",
+    asset: "a4fb0c8b-ebd6-4db9-bca0-705fca8126e4.t/zh-CN/1772437815342",
+    reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a4fb0c8b-ebd6-4db9-bca0-705fca8126e4&catalogType=tchMaterial&subCatalog=tchMaterial",
+    units: &[
+        ("Unit 1 We’re friends", (8, 15, 8)),
+        ("Unit 2 Helping others at school", (16, 23, 9)),
+        ("Unit 3 Road safety", (24, 31, 8)),
+        ("Unit 4 Caring about others", (32, 39, 8)),
+        ("Project 1 My school model", (40, 41, 2)),
+        ("Unit 5 Eating out", (42, 49, 8)),
+        ("Unit 6 Jobs", (50, 57, 8)),
+        ("Unit 7 Doing chores at home", (58, 65, 8)),
+        ("Unit 8 In the kitchen", (66, 73, 8)),
+        ("Project 2 A good helper", (74, 75, 2)),
+        ("Learning tips", (76, 77, 8)),
+        ("附录词汇", (78, 80, 132)),
+        ("附录 A–Z", (80, 82, 132)),
+        ("附录专名", (82, 82, 6)),
+        ("Project 1 学校模型模板", (83, 83, 1)),
+        ("Project 2 家务与菜品模板", (85, 85, 1)),
+    ],
+    wordlist_pages: &[(78, 57), (79, 66), (80, 47), (81, 52), (82, 48)],
+    ..YILIN_PRIMARY_GRADE4_UPPER
 };
 
 const FLTRP_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume {
@@ -3467,6 +3497,11 @@ fn check_assessed_appendix_terms(
     }
     ensure!(remaining.is_empty(), "{label} {unit} 有缺项");
     Ok(())
+}
+
+pub fn english_yilin_primary_grade4_lower(graph: &Catalog) -> Result<usize> {
+    let book = serde_json::from_str(ENGLISH_PRIMARY_YILIN_GRADE4_LOWER)?;
+    check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE4_LOWER)
 }
 
 pub fn english_yilin_primary_grade4_upper(graph: &Catalog) -> Result<usize> {
