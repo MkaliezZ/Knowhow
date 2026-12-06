@@ -5,6 +5,12 @@ use std::collections::{BTreeMap, BTreeSet};
 
 pub const GUIDANCE: &str = include_str!("../content/practice/japanese-russian.json");
 pub const EUROPEAN_GUIDANCE: &str = include_str!("../content/practice/german-french-spanish.json");
+pub const JAPANESE_GRADE7_GUIDANCE: &str =
+    include_str!("../content/practice/japanese-pep-grade7.json");
+
+const JAPANESE_GRADE7_EDITION: &str = "人教版义务教育日语（2022年课标修订）";
+const JAPANESE_GRADE7_VOLUME: &str = "七年级全一册";
+const JAPANESE_GRADE7_SOURCE: &str = "ja-pep-grade7";
 
 const PRIMARY: (&str, &str, &[u8]) = ("primary", "小学", &[5, 6]);
 const JUNIOR: (&str, &str, &[u8]) = ("junior", "初中", &[7, 8, 9]);
@@ -42,6 +48,136 @@ struct Entry {
     evidence: String,
     #[serde(default)]
     listening_scripts: BTreeMap<String, String>,
+}
+
+#[derive(Deserialize)]
+struct JapaneseTextbook {
+    edition: String,
+    volume: String,
+    reference: String,
+    page_images: String,
+    image_offset: u16,
+    sections: Vec<JapaneseTextbookSection>,
+}
+
+#[derive(Deserialize)]
+struct JapaneseTextbookSection {
+    unit: String,
+    chapter: String,
+    printed_page: u16,
+    activity: String,
+    evidence: String,
+    topics: Vec<JapaneseTextbookTopic>,
+}
+
+#[derive(Deserialize)]
+struct JapaneseTextbookTopic {
+    id: String,
+    printed_page: u16,
+}
+
+pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize)> {
+    let book: JapaneseTextbook = serde_json::from_str(JAPANESE_GRADE7_GUIDANCE)?;
+    let source = graph
+        .sources
+        .get(JAPANESE_GRADE7_SOURCE)
+        .context("missing original Japanese Grade 7 textbook")?;
+    let section_pages = [
+        3, 19, 35, 50, 57, 73, 87, 101, 111, 127, 143, 158, 169, 183, 197, 211, 219, 231, 245, 258,
+        266, 273, 307, 309, 320,
+    ];
+    ensure!(
+        book.edition == JAPANESE_GRADE7_EDITION
+            && book.volume == JAPANESE_GRADE7_VOLUME
+            && book.reference == source.url
+            && book.image_offset == 11
+            && book
+                .page_images
+                .starts_with("https://r2-ndr.ykt.cbern.com.cn/")
+            && book
+                .sections
+                .iter()
+                .map(|s| s.printed_page)
+                .eq(section_pages),
+        "incorrect Japanese Grade 7 textbook edition or section sequence"
+    );
+    let with_predecessor: BTreeSet<_> = graph.links.iter().map(|e| e.unlocks.as_str()).collect();
+    let mut placements = BTreeSet::new();
+    let mut section_names = BTreeSet::new();
+    for (index, section) in book.sections.iter().enumerate() {
+        let section_end = section_pages.get(index + 1).copied().unwrap_or(325);
+        let unit = section.unit.as_str();
+        let chapter = section.chapter.as_str();
+        ensure!(
+            !unit.trim().is_empty()
+                && !chapter.trim().is_empty()
+                && section_names.insert((unit, chapter))
+                && !section.activity.trim().is_empty()
+                && !section.evidence.trim().is_empty()
+                && !section.topics.is_empty(),
+            "incomplete Japanese Grade 7 section {chapter}"
+        );
+        for entry in &section.topics {
+            let id = entry.id.as_str();
+            let topic = graph.topics.get(id).context("unknown textbook topic")?;
+            let question_ids = graph.questions_for(id);
+            let [basic, transfer] = question_ids else {
+                anyhow::bail!("expected one basic and one transfer question for {id}");
+            };
+            let location = format!("印刷第 {} 页", entry.printed_page);
+            let reference = format!(
+                "{}/{}.jpg",
+                book.page_images,
+                entry.printed_page + book.image_offset
+            );
+            ensure!(
+                topic.subject == "日语"
+                    && topic.grade == 7
+                    && (section.printed_page..section_end).contains(&entry.printed_page)
+                    && with_predecessor.contains(id)
+                    && !graph.questions[basic].transfer
+                    && graph.questions[transfer].transfer
+                    && placements.insert((id, unit, chapter))
+                    && topic.editions.iter().any(|edition| {
+                        edition.name == book.edition
+                            && edition.volume == book.volume
+                            && edition.band.as_deref() == Some("初中")
+                            && edition.grade == Some(7)
+                            && edition.grade_range.is_none()
+                            && edition.unit.as_deref() == Some(unit)
+                            && edition.chapter.as_deref() == Some(chapter)
+                            && edition.location == location
+                            && edition.reference.as_deref() == Some(&reference)
+                            && edition.diagnostic_questions == question_ids
+                    }),
+                "invalid Japanese Grade 7 textbook evidence for {chapter} / {id}"
+            );
+        }
+    }
+    let actual_placements = graph.topics.values().flat_map(|topic| {
+        topic.editions.iter().filter_map(|edition| {
+            (edition.name == book.edition && edition.volume == book.volume).then_some((
+                topic.id.as_str(),
+                edition.unit.as_deref().unwrap_or_default(),
+                edition.chapter.as_deref().unwrap_or_default(),
+            ))
+        })
+    });
+    let actual: Vec<_> = actual_placements.collect();
+    ensure!(
+        actual.len() == placements.len()
+            && actual
+                .iter()
+                .all(|placement| placements.contains(placement))
+            && graph.topics.values().all(|topic| {
+                topic.source != JAPANESE_GRADE7_SOURCE
+                    || topic.editions.iter().any(|edition| {
+                        edition.name == book.edition && edition.volume == book.volume
+                    })
+            }),
+        "unregistered Japanese Grade 7 textbook placement"
+    );
+    Ok((book.sections.len(), placements.len()))
 }
 
 pub fn check(graph: &Catalog) -> Result<(usize, usize)> {
@@ -99,7 +235,12 @@ fn placement_matches(
         return false;
     }
     let Some(level) = course_level else {
-        return additional.is_empty();
+        return additional.iter().all(|placement| {
+            topic.subject == "日语"
+                && topic.grade == 7
+                && placement.name == JAPANESE_GRADE7_EDITION
+                && placement.volume == JAPANESE_GRADE7_VOLUME
+        });
     };
     let primary = topic.band == "小学";
     if canonical.band.as_deref() != Some(&topic.band)
