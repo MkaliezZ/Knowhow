@@ -1599,9 +1599,20 @@ const YILIN_PRIMARY_GRADE6_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
         ("Unit 8 Then and now", (94, 105, 17)),
         ("Project 2 A better home", (106, 107, 4)),
         ("Learning tips", (108, 109, 8)),
+        ("附录词汇", (110, 112, 158)),
+        ("附录 A–Z", (113, 116, 158)),
+        ("附录专名", (116, 116, 14)),
     ],
-    wordlist_pages: &[],
-    wordlist_name_pages: &[],
+    wordlist_pages: &[
+        (110, 49),
+        (111, 55),
+        (112, 54),
+        (113, 44),
+        (114, 44),
+        (115, 48),
+        (116, 36),
+    ],
+    wordlist_name_pages: &[116],
     ..YILIN_PRIMARY_GRADE5_UPPER
 };
 
@@ -3056,6 +3067,7 @@ struct EnglishTextbookLesson {
     printed_pages: Vec<u16>,
     first_printed_page: Option<u16>,
     source_unit: Option<u8>,
+    unit_core: Option<bool>,
     topic: String,
     reference: String,
     questions: [String; 2],
@@ -3641,6 +3653,40 @@ pub fn english_yilin_primary_grade6_upper(graph: &Catalog) -> Result<usize> {
         None,
         &["Unit 1 Try your best", "Unit 6 Going green"],
     )?;
+    let mut unit_wordlist = BTreeMap::new();
+    let mut alphabetical = BTreeMap::new();
+    for lesson in &book.lessons {
+        let index = match lesson.unit.as_str() {
+            "附录词汇" => Some(&mut unit_wordlist),
+            "附录 A–Z" => Some(&mut alphabetical),
+            "附录专名" => None,
+            _ => continue,
+        };
+        let source = lesson
+            .first_printed_page
+            .filter(|page| (8..=107).contains(page))
+            .with_context(|| format!("译林版小学六上 {} 缺词表所列正文页码", lesson.section))?;
+        if let Some(index) = index {
+            let (_, term) = lesson
+                .section
+                .rsplit_once(" · ")
+                .with_context(|| format!("译林版小学六上 {} 缺词项名称", lesson.section))?;
+            let core = lesson
+                .unit_core
+                .with_context(|| format!("译林版小学六上 {term} 缺核心词标记"))?;
+            ensure!(
+                index.insert(term, (source, core)).is_none(),
+                "译林版小学六上 {term} 的索引重复"
+            );
+        }
+    }
+    ensure!(
+        unit_wordlist == alphabetical
+            && unit_wordlist.values().filter(|(_, core)| *core).count() == 71
+            && unit_wordlist.get("last（上一个的）") == Some(&(10, true))
+            && unit_wordlist.get("last（持续）") == Some(&(75, true)),
+        "译林版小学六上两套词表的页码、核心词标记或 last 义项不符"
+    );
     check_english_textbook(graph, &book, &YILIN_PRIMARY_GRADE6_UPPER)
 }
 
