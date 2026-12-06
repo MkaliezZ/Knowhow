@@ -27,6 +27,8 @@ pub(crate) const YILIN_GRADE_9_UPPER_EDITION: &str = "译林版初中英语（�
 pub(crate) const YILIN_GRADE_9_UPPER_ASSET: &str =
     "01b3ebf7-5e9a-471e-a5fe-beb76deb5207.t/zh-CN/1787281767504";
 pub(crate) const FLTRP_PRIMARY_EDITION: &str = "外研版小学英语（三年级起点·新教材）";
+pub(crate) const FLTRP_GRADE_3_UPPER_ASSET: &str =
+    "edb32f67-1cf7-94d6-0626-e14dc08b377a.t/zh-CN/1786428202337";
 pub(crate) const FLTRP_GRADE_6_UPPER_ASSET: &str =
     "a415cb61-eb1d-170b-b7d0-e810717bf6f8.t/zh-CN/1786428079769";
 pub(crate) const FLTRP_GRADE_5_UPPER_ASSET: &str =
@@ -455,6 +457,7 @@ pub struct Audit {
     pub lujiao_upper_grade_8_verbs: AppendixLevel,
     pub lujiao_grade_9_verbs: AppendixLevel,
     pub pep_lower_grade_9_verbs: AppendixLevel,
+    pub fltrp_primary_grade_3_upper_words: IndexedLexicon,
     pub fltrp_primary_grade_6_upper_words: IndexedLexicon,
     pub fltrp_primary_grade_5_upper_words: IndexedLexicon,
     pub fltrp_primary_grade_5_lower_words: IndexedLexicon,
@@ -750,6 +753,11 @@ pub fn audit(graph: &Catalog) -> Result<Audit> {
             &terms,
             &PEP_LOWER_GRADE_9_VERBS,
             include_str!("../content/textbooks/english-junior-pep-grade9-lower-verbs.json"),
+        )?,
+        fltrp_primary_grade_3_upper_words: audit_indexed_lexicon(
+            graph,
+            &terms,
+            &FLTRP_PRIMARY_GRADE_3_UPPER_WORDS,
         )?,
         fltrp_primary_grade_6_upper_words: audit_indexed_lexicon(
             graph,
@@ -1540,6 +1548,22 @@ const FLTRP_PRIMARY_GRADE_5_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBo
         "../content/textbooks/english-primary-fltrp-grade5-upper-vocabulary.json"
     ),
     ..FLTRP_PRIMARY_GRADE_5_LOWER_WORDS
+};
+
+const FLTRP_PRIMARY_GRADE_3_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
+    label: "外研版小学三上",
+    grade: 3,
+    volume: "三年级上册",
+    asset: FLTRP_GRADE_3_UPPER_ASSET,
+    word_pages: 86..=88,
+    alphabetical_pages: 89..=91,
+    proper_pages: Some(92..=92),
+    word_count: 225,
+    printed_entries: &[66, 73, 69, 67, 70, 71, 17],
+    vocabulary_json: include_str!(
+        "../content/textbooks/english-primary-fltrp-grade3-upper-vocabulary.json"
+    ),
+    ..FLTRP_PRIMARY_GRADE_5_UPPER_WORDS
 };
 
 const FLTRP_PRIMARY_GRADE_6_UPPER_WORDS: IndexedAppendixBook = IndexedAppendixBook {
