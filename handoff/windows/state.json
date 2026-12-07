@@ -2382,9 +2382,50 @@
     "legacy_sqlite_sessions_resumed": 3,
     "edge_smoke_passed": true
   },
+  "russian_pep_grade7_lower_appendices": {
+    "subject": "俄语",
+    "api_path": "/api/practice/russian-pep-grade7-lower",
+    "edition": "人教版义务教育俄语（2022年课标修订）",
+    "volume": "七年级下册",
+    "printed_pages": [92, 97],
+    "transcription_reference": "https://www.yeyulingfeng.com/wendang/91244279.html",
+    "glossary_headwords": 136,
+    "glossary_elective_headwords": 3,
+    "glossary_related_adverbs": 13,
+    "glossary_placements": 116,
+    "glossary_unique_topics": 82,
+    "glossary_rows_by_page": [27, 25, 32, 31, 21],
+    "cardinal_values": 29,
+    "ordinal_values": 10,
+    "new_topics": 41,
+    "new_diagnostic_questions": 82,
+    "new_typed_numeral_questions": 39,
+    "new_links": 47,
+    "new_cross_subject_links": 4,
+    "volume_placements": 522,
+    "volume_unique_topics": 312,
+    "topics": 14100,
+    "diagnostic_questions": 108340,
+    "diagnostic_ready": 14036,
+    "observation_ready": 64,
+    "links": 22370,
+    "cross_subject_links": 4560,
+    "isolated_topics": 0,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 14100,
+    "rust_tests_passed": 163,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_checks_passed": 3354,
+    "http_recordings_checked": 82,
+    "legacy_sqlite_sessions_resumed": 3,
+    "edge_smoke_passed": true
+  },
   "next_focus": {
     "subject": "其他学科核对后补充俄语教材，继续全学科开发",
-    "remaining_work": "接续俄语七年级下册第 92–96 页的全册词汇表和第 97 页的基数词、序数词表，随后核对八年级上册国家平台书影和印刷目录。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–91 页均使用公开转写，原图和原音待复核。",
+    "remaining_work": "接续俄语八年级上册第 1 课印刷第 1–14 页，使用已定位的国家平台预览原页，关联七年级复习项、过去时和体育活动。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
     "russian_grade7_lower_source": {
       "transcription_reference": "https://www.yeyulingfeng.com/wendang/91244279.html",
       "lesson_start_pages": [1, 15, 29, 43, 57, 70, 84],
@@ -2459,10 +2500,20 @@
       "vocabulary_appendix_normalization": "第 92 页词头 два 对应第三课同列的 два, две。书后词表仍保留其原词头形式和选学星标。",
       "numerals_appendix_cardinal_values": 29,
       "numerals_appendix_ordinal_values": 10,
-      "source_status": "已登记印刷第 1–91 页。第 92–97 页的公开转写已定位，136 个书后词头已与课内词表预对齐。国家平台原图和录音待核。"
+      "source_status": "已按公开转写登记全册第 1–97 页。136 个词头已回连课内词表，13 个附列副词与 39 个数词值均已接入。国家平台原图和录音待核。"
     },
     "russian_grade8_upper_platform_metadata": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/d4bc29ea-c198-8bee-74af-976be2d7ce60.json",
     "russian_grade8_upper_platform_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d4bc29ea-c198-8bee-74af-976be2d7ce60&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "russian_grade8_upper_contents_verified": {
+      "platform_metadata_preview_pages": [1, 49],
+      "platform_contents_images": [5, 6],
+      "reviewed_opening_images": [8, 9, 10],
+      "printed_page_to_platform_image_offset": 7,
+      "lesson_start_pages": [1, 15, 30, 45, 62, 76, 90],
+      "vocabulary_start_page": 102,
+      "lesson1_printed_pages": [1, 14],
+      "lesson1_opening_focus": "过去时的性数及与体育项目搭配的 игра́ть + в，已核印刷第 1–3 页。"
+    },
     "source_index": "https://www.ictr.edu.cn/download_center/put.html",
     "japanese_grade8_platform_metadata": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/03cb4808-674d-422d-b813-4afa8130c6a0.json",
     "japanese_grade8_contents_verified": {
@@ -2536,7 +2587,7 @@
       "vocabulary_start_page": 71,
       "appendix_start_page": 75
     },
-    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记正文与自测第 1–91 页。义教和高中现行课标词法附录、高中日语其余课次、俄语七下附录及后续册次仍要核对。",
+    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。义教和高中现行课标词法附录、高中日语其余课次、俄语七下原图、原音及后续册次仍要核对。",
     "pending_arts_sources": "普通高中独立音乐、美术 2025 年修订全文逐条定位及各教材正文待补",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }

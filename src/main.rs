@@ -249,6 +249,13 @@ async fn main() -> Result<()> {
                 russian_grade7_lower.words
             );
             println!(
+                "人教版俄语七年级下册附录：书后词汇表 {} 个词项、{} 个附列副词、{} 个分组选练入口，数词表 {} 个选练入口",
+                russian_grade7_lower.glossary_words,
+                russian_grade7_lower.glossary_forms,
+                russian_grade7_lower.glossary_placements,
+                russian_grade7_lower.numerals
+            );
+            println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );
             println!(

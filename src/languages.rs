@@ -313,6 +313,8 @@ struct RussianTextbookSection {
     appendix_vocabulary: Vec<RussianGlossaryTerm>,
     #[serde(default)]
     phonetics_items: Vec<RussianTextbookItem>,
+    #[serde(default)]
+    numerals: Vec<RussianNumeral>,
 }
 
 #[derive(Deserialize)]
@@ -321,6 +323,24 @@ struct RussianGlossaryTerm {
     printed_page: u16,
     lesson: u8,
     lesson_printed_page: u16,
+    topic: String,
+    #[serde(default)]
+    elective: bool,
+    related_form: Option<RussianGlossaryForm>,
+}
+
+#[derive(Deserialize)]
+struct RussianGlossaryForm {
+    form: String,
+    topic: String,
+}
+
+#[derive(Deserialize)]
+struct RussianNumeral {
+    kind: String,
+    value: u16,
+    forms: Vec<String>,
+    printed_page: u16,
     topic: String,
 }
 
@@ -349,6 +369,10 @@ pub struct RussianGrade7LowerCoverage {
     pub exercises: usize,
     pub grammar: usize,
     pub words: usize,
+    pub glossary_words: usize,
+    pub glossary_placements: usize,
+    pub numerals: usize,
+    pub glossary_forms: usize,
 }
 
 struct RussianGrade7LowerLesson {
@@ -2464,7 +2488,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
             && book.reference == RUSSIAN_GRADE7_LOWER_TRANSCRIPT
             && book.reference == source.url
             && book.page_images.is_empty()
-            && book.transcribed_pages.keys().copied().eq(1..=91)
+            && book.transcribed_pages.keys().copied().eq(1..=97)
             && book.transcribed_pages.values().all(|url| {
                 url.strip_prefix(&book.reference)
                     .and_then(|fragment| fragment.strip_prefix("#:~:text="))
@@ -2777,13 +2801,12 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
             expressions: &[("До ско́рой встре́чи!", 77)],
         },
     ];
-    let (review, thematic_lessons) = book
-        .sections
-        .split_last()
-        .context("missing Russian Grade 7 lower volume review")?;
+    let [thematic_lessons @ .., review, glossary, numerals] = book.sections.as_slice() else {
+        anyhow::bail!("missing Russian Grade 7 lower volume review or appendix");
+    };
     ensure!(
         thematic_lessons.len() == lessons.len(),
-        "missing Russian Grade 7 lower volume lessons"
+        "invalid Russian Grade 7 lower volume lesson count"
     );
 
     let mut placements = RussianPlacements::new();
@@ -2795,7 +2818,8 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
                 && lesson.printed_pages == expected.pages
                 && lesson.review_groups.is_empty()
                 && lesson.appendix_vocabulary.is_empty()
-                && lesson.phonetics_items.is_empty(),
+                && lesson.phonetics_items.is_empty()
+                && lesson.numerals.is_empty(),
             "invalid Russian Grade 7 lower volume lesson {}",
             lesson.chapter
         );
@@ -2816,6 +2840,46 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
     coverage.listening += review_listening;
     coverage.words += review.lesson_vocabulary.len();
     coverage.placements = placements.len();
+    check_russian_grade7_appendix_section(glossary, "词汇表", "书后词汇表", [92, 96])?;
+    check_russian_grade7_glossary(
+        &book.sections[..=thematic_lessons.len()],
+        glossary,
+        &[(92, 27), (93, 25), (94, 32), (95, 31), (96, 21)],
+        &[
+            ("весёлый", "ве́село"),
+            ("высо́кий", "высоко́"),
+            ("интере́сный", "интере́сно"),
+            ("краси́вый", "краси́во"),
+            ("ни́зкий", "ни́зко"),
+            ("плохо́й", "пло́хо"),
+            ("пра́вильный", "пра́вильно"),
+            ("прия́тный", "прия́тно"),
+            ("серьёзный", "серьёзно"),
+            ("си́льный", "си́льно"),
+            ("чи́стый", "чи́сто"),
+            ("широ́кий", "широко́"),
+            ("хоро́ший", "хорошо́"),
+        ],
+        |word| {
+            if word == "два" {
+                "два, две"
+            } else {
+                word
+            }
+        },
+    )?;
+    check_russian_grade7_lower_numerals(numerals)?;
+    for section in [glossary, numerals] {
+        check_russian_grade7_topics(graph, &book, section, &mut placements)?;
+    }
+    coverage.glossary_words = glossary.appendix_vocabulary.len();
+    coverage.glossary_forms = glossary
+        .appendix_vocabulary
+        .iter()
+        .filter(|term| term.related_form.is_some())
+        .count();
+    coverage.glossary_placements = glossary.topics.len();
+    coverage.numerals = numerals.numerals.len();
     check_russian_grade7_placements(graph, &book, RUSSIAN_GRADE7_LOWER_SOURCE, placements)?;
     Ok(coverage)
 }
@@ -2854,7 +2918,8 @@ fn check_russian_grade7_lower_review(
             && review.unit == main.unit
             && review.printed_pages == main.pages
             && review.appendix_vocabulary.is_empty()
-            && review.phonetics_items.is_empty(),
+            && review.phonetics_items.is_empty()
+            && review.numerals.is_empty(),
         "invalid Russian Grade 7 lower volume review"
     );
     check_russian_grade7_lower_section(review, &main, ids)?;
@@ -2910,6 +2975,49 @@ fn check_russian_grade7_lower_review(
         total += activities.len();
     }
     Ok(total)
+}
+
+fn check_russian_grade7_lower_numerals(section: &RussianTextbookSection) -> Result<()> {
+    const PAGE: u16 = 97;
+    let cardinal_values = (1..=20).chain([30, 40, 50, 60, 70, 80, 90, 100, 1000]);
+    let ordered = cardinal_values
+        .map(|value| ("基数词", value))
+        .chain((1..=10).map(|value| ("序数词", value)));
+    check_russian_grade7_appendix_section(section, "基数词与序数词", "数词表", [PAGE, PAGE])?;
+    let entries: BTreeSet<_> = section
+        .numerals
+        .iter()
+        .map(|row| (row.topic.as_str(), row.printed_page))
+        .collect();
+    ensure!(
+        section.appendix_vocabulary.is_empty()
+            && section.phonetics_items.is_empty()
+            && section
+                .numerals
+                .iter()
+                .map(|row| (row.kind.as_str(), row.value))
+                .eq(ordered)
+            && section.numerals.iter().all(|row| {
+                let form_count = match (row.kind.as_str(), row.value) {
+                    ("基数词", 1) => 4,
+                    ("基数词", 2) => 2,
+                    _ => 1,
+                };
+                row.printed_page == PAGE
+                    && row.forms.len() == form_count
+                    && row.forms.iter().all(|form| !form.trim().is_empty())
+                    && row.forms.iter().collect::<BTreeSet<_>>().len() == form_count
+            })
+            && entries.len() == section.numerals.len()
+            && entries
+                == section
+                    .topics
+                    .iter()
+                    .map(|row| (row.id.as_str(), row.printed_page))
+                    .collect(),
+        "incomplete Russian Grade 7 lower numerals appendix"
+    );
+    Ok(())
 }
 
 fn check_russian_grade7_lower_section(
@@ -3189,69 +3297,15 @@ fn check_russian_grade7_appendices(
     glossary: &RussianTextbookSection,
     phonetics: &RussianTextbookSection,
 ) -> Result<()> {
-    for (section, chapter, unit, pages) in [
-        (glossary, "词汇表", "书后词汇表", [71, 74]),
-        (phonetics, "语音知识", "附录", [75, 75]),
-    ] {
-        ensure!(
-            section.chapter == chapter
-                && section.unit == unit
-                && section.printed_pages == pages
-                && section.before_class.is_empty()
-                && section.classroom_exercises.is_empty()
-                && section.dialogue_exercises.is_empty()
-                && section.reading_exercises.is_empty()
-                && section.after_class.is_empty()
-                && section.grammar_items.is_empty()
-                && section.review_groups.is_empty()
-                && section.lesson_vocabulary.is_empty()
-                && section.everyday_expressions.is_empty(),
-            "invalid Russian Grade 7 appendix section {chapter}"
-        );
-    }
-
-    let mut expected_words = BTreeSet::new();
-    for (lesson, section) in (1_u8..).zip(lessons) {
-        expected_words.extend(section.lesson_vocabulary.iter().map(|term| {
-            (
-                term.word.as_str(),
-                lesson,
-                term.printed_page,
-                term.topic.as_str(),
-            )
-        }));
-    }
-    let mut glossary_entries = BTreeSet::new();
-    let mut page_counts = BTreeMap::new();
-    for term in &glossary.appendix_vocabulary {
-        let id = term.topic.as_str();
-        ensure!(
-            expected_words.remove(&(
-                term.word.as_str(),
-                term.lesson,
-                term.lesson_printed_page,
-                id
-            )),
-            "invalid or duplicate Russian glossary word {}",
-            term.word
-        );
-        glossary_entries.insert((id, term.printed_page));
-        *page_counts.entry(term.printed_page).or_insert(0) += 1;
-    }
-    ensure!(
-        glossary.phonetics_items.is_empty()
-            && expected_words.is_empty()
-            && page_counts
-                .into_iter()
-                .eq([(71, 26), (72, 29), (73, 33), (74, 18)])
-            && glossary_entries
-                == glossary
-                    .topics
-                    .iter()
-                    .map(|entry| (entry.id.as_str(), entry.printed_page))
-                    .collect(),
-        "incomplete Russian Grade 7 glossary cross-reference"
-    );
+    check_russian_grade7_appendix_section(glossary, "词汇表", "书后词汇表", [71, 74])?;
+    check_russian_grade7_appendix_section(phonetics, "语音知识", "附录", [75, 75])?;
+    check_russian_grade7_glossary(
+        lessons,
+        glossary,
+        &[(71, 26), (72, 29), (73, 33), (74, 18)],
+        &[],
+        |word| word,
+    )?;
 
     let phonetics_entries: BTreeSet<_> = phonetics
         .phonetics_items
@@ -3260,6 +3314,7 @@ fn check_russian_grade7_appendices(
         .collect();
     ensure!(
         phonetics.appendix_vocabulary.is_empty()
+            && phonetics.numerals.is_empty()
             && phonetics
                 .phonetics_items
                 .iter()
@@ -3273,6 +3328,97 @@ fn check_russian_grade7_appendices(
                     .map(|entry| (entry.id.as_str(), entry.printed_page))
                     .collect(),
         "incomplete Russian Grade 7 phonetics appendix"
+    );
+    Ok(())
+}
+
+fn check_russian_grade7_appendix_section(
+    section: &RussianTextbookSection,
+    chapter: &str,
+    unit: &str,
+    pages: [u16; 2],
+) -> Result<()> {
+    ensure!(
+        section.chapter == chapter
+            && section.unit == unit
+            && section.printed_pages == pages
+            && section.before_class.is_empty()
+            && section.classroom_exercises.is_empty()
+            && section.dialogue_exercises.is_empty()
+            && section.reading_exercises.is_empty()
+            && section.after_class.is_empty()
+            && section.grammar_items.is_empty()
+            && section.review_groups.is_empty()
+            && section.lesson_vocabulary.is_empty()
+            && section.everyday_expressions.is_empty(),
+        "invalid Russian Grade 7 appendix section {chapter}"
+    );
+    Ok(())
+}
+
+fn check_russian_grade7_glossary(
+    lessons: &[RussianTextbookSection],
+    glossary: &RussianTextbookSection,
+    expected_page_counts: &[(u16, usize)],
+    related_forms: &[(&str, &str)],
+    lesson_headword: impl Fn(&str) -> &str,
+) -> Result<()> {
+    let mut expected_words = BTreeSet::new();
+    for (lesson, section) in (1_u8..).zip(lessons) {
+        expected_words.extend(section.lesson_vocabulary.iter().map(|term| {
+            (
+                term.word.as_str(),
+                lesson,
+                term.printed_page,
+                term.topic.as_str(),
+                term.elective,
+            )
+        }));
+    }
+    let mut glossary_entries = BTreeSet::new();
+    let mut page_counts = BTreeMap::new();
+    let mut expected_forms: BTreeMap<_, _> = related_forms.iter().copied().collect();
+    for term in &glossary.appendix_vocabulary {
+        let id = term.topic.as_str();
+        ensure!(
+            expected_words.remove(&(
+                lesson_headword(&term.word),
+                term.lesson,
+                term.lesson_printed_page,
+                id,
+                term.elective,
+            )),
+            "invalid or duplicate Russian glossary word {}",
+            term.word
+        );
+        glossary_entries.insert((id, term.printed_page));
+        let related_form = term.related_form.as_ref();
+        ensure!(
+            expected_forms.remove(term.word.as_str())
+                == related_form.map(|form| form.form.as_str()),
+            "invalid related Russian glossary form for {}",
+            term.word
+        );
+        if let Some(form) = related_form {
+            glossary_entries.insert((form.topic.as_str(), term.printed_page));
+        }
+        *page_counts.entry(term.printed_page).or_insert(0) += 1;
+    }
+    ensure!(
+        glossary.phonetics_items.is_empty()
+            && glossary.numerals.is_empty()
+            && expected_words.is_empty()
+            && expected_forms.is_empty()
+            && page_counts
+                .into_iter()
+                .eq(expected_page_counts.iter().copied())
+            && glossary_entries
+                == glossary
+                    .topics
+                    .iter()
+                    .map(|entry| (entry.id.as_str(), entry.printed_page))
+                    .collect(),
+        "incomplete Russian Grade 7 glossary cross-reference"
     );
     Ok(())
 }
