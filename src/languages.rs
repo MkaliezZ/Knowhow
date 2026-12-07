@@ -157,12 +157,21 @@ pub fn check_japanese_grade7(
     let mut verified_wordlists = BTreeSet::new();
     for section in &book.sections {
         let expected: &[(&str, u16, usize)] = match section.printed_page {
+            3 => &[("入门1-1", 12, 32), ("入门1-2", 18, 16)],
+            19 => &[("入门2-1", 28, 42), ("入门2-2", 34, 18)],
+            35 => &[("入门3-1", 43, 36), ("入门3-2", 49, 11)],
             57 => &[("1-1", 62, 35), ("1-2", 72, 37)],
             73 => &[("2-1", 78, 30), ("2-2", 86, 30)],
             87 => &[("3-1", 92, 35), ("3-2", 100, 21)],
             111 => &[("4-1", 116, 41), ("4-2", 126, 37)],
             127 => &[("5-1", 132, 33), ("5-2", 142, 40)],
             143 => &[("6-1", 148, 34), ("6-2", 157, 12)],
+            169 => &[("7-1", 174, 32), ("7-2", 182, 30)],
+            183 => &[("8-1", 188, 52), ("8-2", 196, 17)],
+            197 => &[("9-1", 202, 40), ("9-2", 210, 20)],
+            219 => &[("10-1", 224, 33), ("10-2", 230, 15)],
+            231 => &[("11-1", 236, 36), ("11-2", 244, 18)],
+            245 => &[("12-1", 250, 30), ("12-2", 257, 20)],
             _ => &[],
         };
         ensure!(
@@ -329,13 +338,13 @@ pub fn check_japanese_grade7(
             );
             let lesson = japanese_vocabulary_lesson(&item.lesson)
                 .with_context(|| format!("invalid vocabulary lesson code for {id}"))?;
-            let lesson_location = wordlist_locations.remove(id);
+            let (listed_lesson, lesson_unit, lesson_page) = wordlist_locations
+                .remove(id)
+                .with_context(|| format!("missing Japanese lesson wordlist location for {id}"))?;
             ensure!(
-                lesson_location.is_some() == verified_wordlists.contains(item.lesson.as_str())
-                    && lesson_location.is_none_or(|(code, _, _)| code == item.lesson),
+                listed_lesson == item.lesson,
                 "wrong Japanese lesson wordlist location for {id}"
             );
-            let (_, lesson_unit, lesson_page) = lesson_location.unwrap_or(("", unit, page));
             vocabulary_chapters.push((unit, format!("词汇表 · 第 {page} 页"), &item.topic, page));
             vocabulary_chapters.push((lesson_unit, lesson, &item.topic, lesson_page));
             if item.outside_standard {

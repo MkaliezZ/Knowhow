@@ -699,19 +699,52 @@
     "legacy_sqlite_sessions_resumed": 3,
     "edge_smoke_passed": true
   },
+  "japanese_pep_grade7_lesson_wordlists_complete": {
+    "subject": "日语",
+    "api_path": "/api/practice/japanese-pep-grade7",
+    "verified_wordlists": 30,
+    "verified_printed_rows": 883,
+    "verified_printed_pages": [12, 18, 28, 34, 43, 49, 62, 72, 78, 86, 92, 100, 116, 126, 132, 142, 148, 157, 174, 182, 188, 196, 202, 210, 224, 230, 236, 244, 250, 257],
+    "reused_vocabulary_topics": 886,
+    "reused_vocabulary_questions": 1772,
+    "newly_verified_wordlists": 18,
+    "newly_verified_vocabulary_topics": 498,
+    "verified_book_placements": 2981,
+    "book_unique_topics": 1041,
+    "book_unique_questions": 2082,
+    "topics": 11188,
+    "diagnostic_questions": 102516,
+    "links": 18433,
+    "cross_subject_links": 4224,
+    "isolated_topics": 0,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 11188,
+    "rust_tests_passed": 162,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_checks_passed": 7484,
+    "legacy_sqlite_sessions_resumed": 3,
+    "edge_smoke_passed": true
+  },
   "next_focus": {
     "subject": "人教版义教日语及其他外语正式课标和教材",
-    "remaining_work": "逐行核对七年级入门三课和第 7–12 课生词表，再核录音文字及学习评价量规样表。随后为八、九年级在架本补正文、附录、诊断及图谱，并核实其他外语现行修订原件、词法和在架教材。",
-    "japanese_grade7_vocabulary_source": "国家平台印刷第 273–306 页对应书影第 284–317 张，886 条词项已按 34 张原页逐行入库。第 1–6 课的 12 张课内生词表已逐行对齐。其余 18 张词表已定位表头，按下列印刷起页回查原页并复用已有词项、题号与图谱。生词表 1 对应主体内容，生词表 2 对应讲解和练习。",
-    "japanese_grade7_pending_wordlist_start_pages": {
-      "intro_1_to_3": [[12, 18], [28, 34], [43, 49]],
-      "lessons_7_to_12": [[174, 182], [188, 196], [202, 210], [224, 230], [236, 244], [250, 257]]
+    "remaining_work": "逐项核对七年级录音文字及学习评价量规样表。随后为八、九年级在架本补正文、附录、诊断及图谱，并核实其他外语现行修订原件、词法和在架教材。",
+    "japanese_grade7_vocabulary_source": "国家平台印刷第 273–306 页对应书影第 284–317 张，886 条词项已按 34 张原页逐行入库。全册 30 张课内生词表均有课内原页入口，和附录共用词项、题号及图谱。",
+    "japanese_grade7_pending_appendices": {
+      "recording_transcript_printed_pages": [266, 272],
+      "recording_transcript_platform_images": [277, 283],
+      "rubric_printed_pages": [320, 324],
+      "rubric_platform_images": [331, 335],
+      "rubric_tables": 5,
+      "rubric_criteria_rows_by_table": [3, 4, 3, 3, 4]
     },
     "source_index": "https://www.ictr.edu.cn/download_center/put.html",
     "japanese_grade8_platform_metadata": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/03cb4808-674d-422d-b813-4afa8130c6a0.json",
     "japanese_grade9_platform_metadata": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/1021e4bc-163f-4d8a-ae00-465aeaa75825.json",
     "pending_german_french_spanish_sources": "德语 2025 年修订公开副本已核过级别和零起点。三语种 2025 年修订正文的正式原页、词法附录及在架教材逐项核对待补。",
-    "pending_japanese_russian_sources": "义教、高中现行修订原件逐条核查及课标词法附录。日语七年级课内生词表原页、其他附录条目和高年级教材待续，俄语正式教材仍待核对。",
+    "pending_japanese_russian_sources": "义教、高中现行修订原件逐条核查及课标词法附录。日语七年级录音文字、量规样表和高年级教材待续，俄语正式教材仍待核对。",
     "pending_arts_sources": "普通高中独立音乐、美术 2025 年修订全文逐条定位及各教材正文待补",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }
