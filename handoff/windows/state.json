@@ -769,9 +769,45 @@
     "legacy_sqlite_sessions_resumed": 3,
     "edge_smoke_passed": true
   },
+  "japanese_pep_grade8_unit1_body_verified": {
+    "subject": "日语",
+    "api_path": "/api/practice/japanese-pep-grade8",
+    "unit": "第一单元 多彩体验",
+    "printed_source_range": [1, 50],
+    "platform_source_images": [8, 57],
+    "verified_sections": 4,
+    "printed_grammar_headings_by_lesson": [5, 6, 5],
+    "placements_by_section": [18, 18, 16, 35],
+    "book_placements": 87,
+    "book_unique_topics": 63,
+    "book_unique_questions": 126,
+    "review_placements_reusing_lesson_topics": 24,
+    "new_topics": 57,
+    "new_original_questions": 114,
+    "new_original_audio_clips": 12,
+    "new_links": 67,
+    "new_cross_subject_links": 10,
+    "topics": 11371,
+    "diagnostic_questions": 102882,
+    "diagnostic_ready": 11307,
+    "observation_ready": 64,
+    "links": 18651,
+    "cross_subject_links": 4242,
+    "isolated_topics": 0,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 11371,
+    "rust_tests_passed": 162,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_checks_passed": 653,
+    "legacy_sqlite_sessions_resumed": 3,
+    "edge_smoke_passed": true
+  },
   "next_focus": {
     "subject": "人教版义教日语及其他外语正式课标和教材",
-    "remaining_work": "为八、九年级国家平台在架本逐项补正文、附录、诊断及图谱，并核实其他外语现行修订原件、词法和在架教材。",
+    "remaining_work": "八年级第一单元继续逐词接入六张课内生词表，随后为八年级第二至第四单元及附录、九年级在架本逐项补正文、诊断和图谱；并核实其他外语现行修订原件、词法和在架教材。",
     "source_index": "https://www.ictr.edu.cn/download_center/put.html",
     "japanese_grade8_platform_metadata": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/03cb4808-674d-422d-b813-4afa8130c6a0.json",
     "japanese_grade8_contents_verified": {
@@ -780,7 +816,9 @@
       "lesson_start_pages": [1, 15, 29, 51, 65, 79, 99, 113, 127, 149, 163, 177],
       "unit_review_start_pages": [43, 91, 141, 191],
       "appendix_start_pages": {"recordings": 199, "vocabulary": 210, "grammar": 243, "rubrics": 252},
-      "next_review": "第一单元多彩体验 · 正文第 1–50 页。平台第 12 张书影对应印刷第 5 页。"
+      "next_review": "第一单元六张课内生词表已清点原页。对齐附录词汇表词项、声调和课次，按义项复用可兼容的七年级题组。随后推进第二单元第 51–98 页。",
+      "pending_unit1_wordlist_printed_pages": [7, 14, 21, 28, 35, 42],
+      "pending_unit1_wordlist_rows_by_page": [45, 35, 43, 31, 43, 29]
     },
     "japanese_grade9_platform_metadata": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/1021e4bc-163f-4d8a-ae00-465aeaa75825.json",
     "japanese_grade9_contents_verified": {
@@ -791,7 +829,7 @@
       "appendix_start_pages": {"recordings": 211, "vocabulary": 224, "grammar": 253, "rubrics": 261}
     },
     "pending_german_french_spanish_sources": "德语 2025 年修订公开副本已核过级别和零起点。三语种 2025 年修订正文的正式原页、词法附录及在架教材逐项核对待补。",
-    "pending_japanese_russian_sources": "义教、高中现行修订原件逐条核查及课标词法附录。日语八、九年级和高中教材待续，俄语正式教材仍待核对。",
+    "pending_japanese_russian_sources": "义教、高中现行修订原件逐条核查及课标词法附录。日语八年级后续单元和附录、九年级及高中教材待续，俄语正式教材仍待核对。",
     "pending_arts_sources": "普通高中独立音乐、美术 2025 年修订全文逐条定位及各教材正文待补",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }

@@ -26,6 +26,8 @@ async fn main() -> Result<()> {
             let (language_topics, language_listening) = languages::check(&graph)?;
             let (european_topics, european_listening) = languages::check_european(&graph)?;
             let japanese_grade7 = languages::check_japanese_grade7(&graph)?;
+            let (japanese_grade8_sections, japanese_grade8_placements) =
+                languages::check_japanese_grade8(&graph)?;
             let chinese_teaching_guidance = standards::chinese_teaching_guidance()?;
             let [
                 chinese_primary_grade1_upper,
@@ -172,6 +174,9 @@ async fn main() -> Result<()> {
                 japanese_grade7.recording_items,
                 japanese_grade7.rubric_tables,
                 japanese_grade7.rubric_criteria
+            );
+            println!(
+                "人教版八年级日语：{japanese_grade8_sections} 个教材栏目，{japanese_grade8_placements} 个选练入口"
             );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"

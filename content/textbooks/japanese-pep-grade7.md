@@ -92,4 +92,4 @@
 | [323](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/334.jpg) | 非文本类作品评价量规 | 3 |
 | [324](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/335.jpg) | 文本类作品评价量规 | 4 |
 
-八、九年级已定位国家平台教材，正文、附录与题证待续。 [八年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [九年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1021e4bc-163f-4d8a-ae00-465aeaa75825&catalogType=tchMaterial)
+八年级「多彩体验」三课和单元小结已有选练入口。八年级后续单元与附录，以及九年级正文与附录继续按原页核对。 [八年级教材对照](japanese-pep-grade8.md) [八年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [九年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1021e4bc-163f-4d8a-ae00-465aeaa75825&catalogType=tchMaterial)
