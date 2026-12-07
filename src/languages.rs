@@ -265,6 +265,8 @@ struct RussianTextbookSection {
     activity: String,
     evidence: String,
     topics: Vec<TextbookTopic>,
+    #[serde(default)]
+    before_class: Vec<RussianExercise>,
     classroom_exercises: Vec<RussianExercise>,
     after_class: Vec<RussianExercise>,
     lesson_vocabulary: Vec<RussianLessonTerm>,
@@ -2075,20 +2077,121 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usiz
             && book.volume == RUSSIAN_GRADE7_UPPER_VOLUME
             && book.reference == source.url
             && book.image_offset == 7
-            && book.page_images.keys().copied().eq(1..=9),
+            && book.page_images.keys().copied().eq(1..=20)
+            && book.page_images.iter().all(|(page, path)| {
+                [1, 2, 3].into_iter().any(|mirror| path.starts_with(&format!(
+                    "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE7_UPPER_BOOK_ID}.t/"
+                ))) && path.ends_with(&format!("/transcode/image/{}.jpg", page + book.image_offset))
+            }),
         "invalid Russian Grade 7 upper volume source"
     );
-    let [lesson] = book.sections.as_slice() else {
-        anyhow::bail!("expected the first Russian Grade 7 lesson");
+    let [first, second] = book.sections.as_slice() else {
+        anyhow::bail!("expected the first two Russian Grade 7 lessons");
     };
+    let mut placements = BTreeSet::new();
+    let mut listening = 0;
+    let mut words = 0;
+    for (lesson, chapter, pages, exercise_pages, vocabulary) in [
+        (
+            first,
+            "Уро́к 1",
+            [1, 9],
+            [
+                &[][..],
+                &[3, 4, 4, 5, 6, 6, 6, 6, 7, 7, 8, 8, 8, 8][..],
+                &[9, 9, 9][..],
+            ],
+            &["а", "ма́ма", "он", "она́", "па́па", "там", "тот", "тут", "э́то"][..],
+        ),
+        (
+            second,
+            "Уро́к 2",
+            [10, 20],
+            [
+                &[11, 11, 11][..],
+                &[
+                    12, 12, 12, 13, 14, 14, 14, 14, 15, 15, 16, 17, 17, 18, 18, 18, 18,
+                ][..],
+                &[19, 19, 19, 20][..],
+            ],
+            &[
+                "бума́га",
+                "да",
+                "дом",
+                "до́ма",
+                "и",
+                "кни́га",
+                "ко́мната",
+                "кто",
+                "мы",
+                "окно́",
+                "они́",
+                "оно́",
+                "ти́хо",
+                "ты",
+                "э́тот",
+            ][..],
+        ),
+    ] {
+        ensure!(
+            lesson.chapter == chapter && lesson.printed_pages == pages,
+            "invalid Russian Grade 7 upper volume lesson {chapter}"
+        );
+        listening += check_russian_grade7_lesson(graph, &book, lesson, exercise_pages, vocabulary)?;
+        words += lesson.lesson_vocabulary.len();
+        placements.extend(
+            lesson
+                .topics
+                .iter()
+                .map(|entry| (entry.id.as_str(), chapter)),
+        );
+    }
+    let count = placements.len();
+    for topic in graph.topics.values() {
+        let mut registered = false;
+        for placement in topic
+            .editions
+            .iter()
+            .filter(|e| e.name == book.edition && e.volume == book.volume)
+        {
+            ensure!(
+                placement
+                    .chapter
+                    .as_deref()
+                    .is_some_and(|chapter| { placements.remove(&(topic.id.as_str(), chapter)) }),
+                "unregistered or duplicate Russian Grade 7 upper volume placement for {}",
+                topic.id
+            );
+            registered = true;
+        }
+        ensure!(
+            registered || topic.source != RUSSIAN_GRADE7_UPPER_SOURCE,
+            "no Russian Grade 7 upper volume placement for {}",
+            topic.id
+        );
+    }
     ensure!(
-        lesson.chapter == "Уро́к 1"
-            && lesson.unit == "语音学习"
-            && lesson.printed_pages == [1, 9]
+        placements.is_empty(),
+        "missing Russian Grade 7 upper volume placements"
+    );
+    Ok((count, listening, words))
+}
+
+fn check_russian_grade7_lesson(
+    graph: &Catalog,
+    book: &RussianGrade7Upper,
+    lesson: &RussianTextbookSection,
+    exercise_pages: [&[u16]; 3],
+    vocabulary: &[&str],
+) -> Result<usize> {
+    let [first_page, last_page] = lesson.printed_pages;
+    ensure!(
+        lesson.unit == "语音学习"
             && !lesson.activity.trim().is_empty()
             && !lesson.evidence.trim().is_empty()
             && !lesson.topics.is_empty(),
-        "invalid Russian Grade 7 upper volume lesson"
+        "invalid Russian Grade 7 upper volume lesson {}",
+        lesson.chapter
     );
     let mut ids = BTreeSet::new();
     let mut listening = 0;
@@ -2112,10 +2215,7 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usiz
             topic.unit == "听辨" || id == "ru.hear-stressed-syllable-in-familiar-words";
         let location = format!("印刷第 {page} 页");
         ensure!(
-            [1, 2, 3].into_iter().any(|mirror| path.starts_with(&format!(
-                "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE7_UPPER_BOOK_ID}.t/"
-            )))
-                && path.ends_with(&format!("/transcode/image/{}.jpg", page + book.image_offset))
+            (first_page..=last_page).contains(&page)
                 && ids.insert(id)
                 && topic.subject == "俄语"
                 && topic.grade == 7
@@ -2142,12 +2242,13 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usiz
         listening += usize::from(is_listening);
     }
     for (groups, expected) in [
-        (
-            lesson.classroom_exercises.as_slice(),
-            &[3, 4, 4, 5, 6, 6, 6, 6, 7, 7, 8, 8, 8, 8][..],
-        ),
-        (lesson.after_class.as_slice(), &[9, 9, 9][..]),
-    ] {
+        &lesson.before_class,
+        &lesson.classroom_exercises,
+        &lesson.after_class,
+    ]
+    .into_iter()
+    .zip(exercise_pages)
+    {
         ensure!(
             groups
                 .iter()
@@ -2159,7 +2260,8 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usiz
                         && g.topics.iter().collect::<BTreeSet<_>>().len() == g.topics.len()
                         && g.topics.iter().all(|id| ids.contains(id.as_str()))
                 }),
-            "invalid Russian Grade 7 upper volume exercise groups"
+            "invalid Russian Grade 7 upper volume exercise groups in {}",
+            lesson.chapter
         );
     }
     ensure!(
@@ -2167,29 +2269,15 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usiz
             .lesson_vocabulary
             .iter()
             .map(|t| t.word.as_str())
-            .eq(["а", "ма́ма", "он", "она́", "па́па", "там", "тот", "тут", "э́то"])
+            .eq(vocabulary.iter().copied())
             && lesson
                 .lesson_vocabulary
                 .iter()
-                .all(|t| t.printed_page == 9 && ids.contains(t.topic.as_str())),
-        "invalid Russian Grade 7 upper volume vocabulary"
+                .all(|t| t.printed_page == last_page && ids.contains(t.topic.as_str())),
+        "invalid Russian Grade 7 upper volume vocabulary in {}",
+        lesson.chapter
     );
-    ensure!(
-        graph.topics.values().all(|topic| {
-            let placements = topic
-                .editions
-                .iter()
-                .filter(|e| e.name == book.edition && e.volume == book.volume)
-                .count();
-            if ids.contains(topic.id.as_str()) {
-                placements == 1
-            } else {
-                placements == 0 && topic.source != RUSSIAN_GRADE7_UPPER_SOURCE
-            }
-        }),
-        "unregistered Russian Grade 7 upper volume placement"
-    );
-    Ok((ids.len(), listening, lesson.lesson_vocabulary.len()))
+    Ok(listening)
 }
 
 pub fn check(graph: &Catalog) -> Result<(usize, usize)> {
