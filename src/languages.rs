@@ -9,12 +9,16 @@ pub const JAPANESE_GRADE7_GUIDANCE: &str =
     include_str!("../content/practice/japanese-pep-grade7.json");
 pub const JAPANESE_GRADE8_GUIDANCE: &str =
     include_str!("../content/practice/japanese-pep-grade8.json");
+pub const JAPANESE_GRADE9_GUIDANCE: &str =
+    include_str!("../content/practice/japanese-pep-grade9.json");
 
 const JAPANESE_PEP_EDITION: &str = "人教版义务教育日语（2022年课标修订）";
 const JAPANESE_GRADE7_VOLUME: &str = "七年级全一册";
 const JAPANESE_GRADE7_SOURCE: &str = "ja-pep-grade7";
 const JAPANESE_GRADE8_VOLUME: &str = "八年级全一册";
 const JAPANESE_GRADE8_SOURCE: &str = "ja-pep-grade8";
+const JAPANESE_GRADE9_VOLUME: &str = "九年级全一册";
+const JAPANESE_GRADE9_SOURCE: &str = "ja-pep-grade9";
 
 const PRIMARY: (&str, &str, &[u8]) = ("primary", "小学", &[5, 6]);
 const JUNIOR: (&str, &str, &[u8]) = ("junior", "初中", &[7, 8, 9]);
@@ -80,12 +84,32 @@ struct JapaneseTextbookSection {
     lesson_wordlists: Vec<JapaneseLessonWordlist>,
     #[serde(default)]
     appendix_groups: Vec<JapaneseAppendixGroup>,
+    #[serde(default)]
+    lesson_grammar: Vec<JapaneseLessonGrammar>,
+    #[serde(default)]
+    exercise_groups: Vec<JapaneseExerciseGroup>,
 }
 
 #[derive(Deserialize)]
 struct JapaneseTextbookTopic {
     id: String,
     printed_page: u16,
+}
+
+#[derive(Deserialize)]
+struct JapaneseLessonGrammar {
+    number: u8,
+    printed_page: u16,
+    form: String,
+    topics: Vec<String>,
+}
+
+#[derive(Deserialize)]
+struct JapaneseExerciseGroup {
+    number: u8,
+    printed_pages: [u16; 2],
+    topics: Vec<String>,
+    listening_items: usize,
 }
 
 #[derive(Deserialize)]
@@ -169,6 +193,14 @@ pub struct JapaneseGrade8Coverage {
     pub grammar_items: usize,
     pub rubric_tables: usize,
     pub rubric_criteria: usize,
+}
+
+pub struct JapaneseGrade9Coverage {
+    pub sections: usize,
+    pub placements: usize,
+    pub grammar_items: usize,
+    pub exercise_groups: usize,
+    pub listening_items: usize,
 }
 
 fn japanese_vocabulary_lesson(code: &str) -> Option<String> {
@@ -992,6 +1024,230 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<JapaneseGrade8Coverage> 
     })
 }
 
+pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> {
+    let book: JapaneseTextbook = serde_json::from_str(JAPANESE_GRADE9_GUIDANCE)?;
+    let source = graph
+        .sources
+        .get(JAPANESE_GRADE9_SOURCE)
+        .context("missing original Japanese Grade 9 textbook")?;
+    ensure!(
+        book.edition == JAPANESE_PEP_EDITION
+            && book.volume == JAPANESE_GRADE9_VOLUME
+            && book.reference == source.url
+            && book.image_offset == 7
+            && book.page_images.starts_with(concat!(
+                "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/",
+                "1021e4bc-163f-4d8a-ae00-465aeaa75825.t/"
+            )),
+        "incorrect Japanese Grade 9 textbook source or edition"
+    );
+    let unit = "第一单元 和谐交往";
+    let expected = [
+        ("第1课 感謝の気持ち", 1..15),
+        ("第2课 ホームステイ", 15..31),
+        ("第3课 日本語学習交流会", 31..45),
+        ("第一单元小结", 45..53),
+    ];
+    let grammar: [&[(u16, &str)]; 4] = [
+        &[
+            (9, "V時［1］"),
+            (9, "N₁にN₂をもらう"),
+            (10, "Nに"),
+            (10, "Sからです"),
+            (10, "それで"),
+            (11, "Aさ"),
+        ],
+        &[
+            (23, "Sの"),
+            (23, "V時［2］"),
+            (24, "N₁にN₂をくれる"),
+            (24, "N₁にN₂をあげる"),
+            (25, "Vていく"),
+            (25, "Nから"),
+        ],
+        &[
+            (39, "A時"),
+            (39, "Vとおりに・Nのとおりに"),
+            (40, "N（疑问词）でも"),
+            (40, "Nとして"),
+            (40, "Sので"),
+        ],
+        &[],
+    ];
+    let exercises: [&[([u16; 2], usize)]; 4] = [
+        &[
+            ([11, 12], 0),
+            ([12, 12], 0),
+            ([12, 12], 0),
+            ([13, 13], 4),
+            ([13, 13], 0),
+            ([13, 13], 0),
+            ([13, 14], 0),
+        ],
+        &[
+            ([26, 26], 0),
+            ([26, 26], 4),
+            ([27, 27], 0),
+            ([27, 27], 0),
+            ([28, 28], 0),
+            ([28, 28], 0),
+            ([28, 29], 0),
+        ],
+        &[
+            ([41, 41], 0),
+            ([41, 42], 0),
+            ([42, 42], 4),
+            ([42, 42], 0),
+            ([42, 43], 0),
+            ([43, 43], 0),
+        ],
+        &[
+            ([49, 49], 4),
+            ([49, 50], 0),
+            ([50, 51], 0),
+            ([51, 51], 0),
+            ([52, 52], 1),
+        ],
+    ];
+    ensure!(
+        book.sections.len() == expected.len(),
+        "incomplete Japanese Grade 9 sections"
+    );
+    let with_predecessor: BTreeSet<_> = graph.links.iter().map(|e| e.unlocks.as_str()).collect();
+    let mut coverage = JapaneseGrade9Coverage {
+        sections: book.sections.len(),
+        placements: 0,
+        grammar_items: 0,
+        exercise_groups: 0,
+        listening_items: 0,
+    };
+    let mut placements = BTreeSet::new();
+    for (i, (section, (chapter, pages))) in book.sections.iter().zip(expected).enumerate() {
+        ensure!(
+            section.unit == unit
+                && section.chapter == chapter
+                && section.printed_page == pages.start
+                && !section.activity.trim().is_empty()
+                && !section.evidence.trim().is_empty()
+                && !section.topics.is_empty(),
+            "incomplete Japanese Grade 9 section {chapter}"
+        );
+        let mut anchors = BTreeMap::new();
+        let mut listening = BTreeSet::new();
+        for entry in &section.topics {
+            let id = entry.id.as_str();
+            let page = entry.printed_page;
+            let topic = graph
+                .topics
+                .get(id)
+                .context("unknown Japanese Grade 9 topic")?;
+            let qids = graph.questions_for(id);
+            let [basic, transfer] = qids else {
+                anyhow::bail!("expected two Japanese Grade 9 diagnoses for {id}");
+            };
+            let (basic, transfer) = (&graph.questions[basic], &graph.questions[transfer]);
+            let has_audio = topic.unit == "听辨";
+            if has_audio {
+                listening.insert(id);
+            }
+            let location = format!("印刷第 {page} 页");
+            let reference = format!("{}/{}.jpg", book.page_images, page + book.image_offset);
+            ensure!(
+                topic.subject == "日语"
+                    && topic.grade <= 9
+                    && with_predecessor.contains(id)
+                    && pages.contains(&page)
+                    && !basic.transfer
+                    && transfer.transfer
+                    && basic.audio.is_some() == has_audio
+                    && transfer.audio.is_some() == has_audio
+                    && (!has_audio || basic.audio != transfer.audio)
+                    && anchors.insert(id, page).is_none()
+                    && placements.insert((id, chapter))
+                    && topic.editions.iter().any(|e| e.name == book.edition
+                        && e.volume == book.volume
+                        && e.grade == Some(9)
+                        && e.grade_range.is_none()
+                        && e.band.as_deref() == Some("初中")
+                        && e.unit.as_deref() == Some(unit)
+                        && e.chapter.as_deref() == Some(chapter)
+                        && e.location == location
+                        && e.reference.as_deref() == Some(&reference)
+                        && e.diagnostic_questions == qids),
+                "invalid Japanese Grade 9 evidence for {chapter} / {id}"
+            );
+        }
+        ensure!(
+            section
+                .lesson_grammar
+                .iter()
+                .map(|item| (item.printed_page, item.form.as_str()))
+                .eq(grammar[i].iter().copied())
+                && section
+                    .exercise_groups
+                    .iter()
+                    .map(|group| (group.printed_pages, group.listening_items))
+                    .eq(exercises[i].iter().copied()),
+            "incomplete Japanese Grade 9 grammar or exercise groups for {chapter}"
+        );
+        let mut grammar_topics = BTreeSet::new();
+        for (j, item) in section.lesson_grammar.iter().enumerate() {
+            ensure!(
+                usize::from(item.number) == j + 1
+                    && !item.topics.is_empty()
+                    && item.topics.iter().all(|id| {
+                        anchors.get(id.as_str()) == Some(&item.printed_page)
+                            && !listening.contains(id.as_str())
+                            && grammar_topics.insert(id.as_str())
+                    }),
+                "invalid Japanese Grade 9 grammar group {} in {chapter}",
+                item.number
+            );
+        }
+        let mut exercised_listening = BTreeSet::new();
+        for (j, group) in section.exercise_groups.iter().enumerate() {
+            let [first, last] = group.printed_pages;
+            let topics: BTreeSet<_> = group.topics.iter().map(String::as_str).collect();
+            let audio_topics: Vec<_> = topics.intersection(&listening).copied().collect();
+            ensure!(
+                usize::from(group.number) == j + 1
+                    && !topics.is_empty()
+                    && topics.len() == group.topics.len()
+                    && topics.iter().all(|id| anchors.contains_key(id))
+                    && audio_topics.len() == group.listening_items
+                    && audio_topics.iter().all(|id| {
+                        (first..=last).contains(&anchors[id]) && exercised_listening.insert(*id)
+                    }),
+                "invalid Japanese Grade 9 exercise group {} in {chapter}",
+                group.number
+            );
+        }
+        ensure!(
+            listening == exercised_listening,
+            "unregistered Japanese Grade 9 listening in {chapter}"
+        );
+        coverage.grammar_items += section.lesson_grammar.len();
+        coverage.exercise_groups += section.exercise_groups.len();
+        coverage.listening_items += listening.len();
+    }
+    let actual = graph.topics.values().flat_map(|t| {
+        t.editions.iter().filter_map(|e| {
+            (e.name == book.edition && e.volume == book.volume)
+                .then_some((t.id.as_str(), e.chapter.as_deref().unwrap_or_default()))
+        })
+    });
+    ensure!(
+        actual.clone().count() == placements.len()
+            && actual.into_iter().all(|entry| placements.contains(&entry))
+            && graph.topics.values().all(|topic| {
+                topic.source != JAPANESE_GRADE9_SOURCE || placements.iter().any(|p| p.0 == topic.id)
+            }),
+        "unregistered Japanese Grade 9 textbook placement"
+    );
+    coverage.placements = placements.len();
+    Ok(coverage)
+}
+
 pub fn check(graph: &Catalog) -> Result<(usize, usize)> {
     check_guide(graph, GUIDANCE, &[("ja", "日语"), ("ru", "俄语")])
 }
@@ -1052,7 +1308,9 @@ fn placement_matches(
                 && placement.name == JAPANESE_PEP_EDITION
                 && matches!(
                     (topic.grade, placement.grade, placement.volume.as_str()),
-                    (7, Some(7), JAPANESE_GRADE7_VOLUME) | (7 | 8, Some(8), JAPANESE_GRADE8_VOLUME)
+                    (7, Some(7), JAPANESE_GRADE7_VOLUME)
+                        | (7 | 8, Some(8), JAPANESE_GRADE8_VOLUME)
+                        | (7..=9, Some(9), JAPANESE_GRADE9_VOLUME)
                 )
         });
     };
