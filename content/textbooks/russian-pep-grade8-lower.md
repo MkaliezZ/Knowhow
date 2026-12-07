@@ -47,4 +47,20 @@
 
 货币活动查人民币元与俄罗斯卢布的官方出处。文学活动选老舍《猫》、沈石溪《狼王梦》、契诃夫《卡什坦卡》和托尔斯泰《狮子和小狗》，分别注明作者、原题与出版或馆藏来源。 [人民币单位](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_b133589d1e1c4d3ea6ac7929c23839f3.html) · [俄罗斯银行](https://www.cbr.ru/eng/cash_circulation/) · [人教社《猫》目录](https://www.pep.com.cn/products/bks/xxyw/2017/201709/201712/t20171206_1921145.shtml) · [《狼王梦》书目](https://hotbook.nbt.edu.cn/nbt/?id=13316&what=detail) · [《卡什坦卡》馆藏](https://ar.culture.ru/ru/subject/kashtanka) · [托尔斯泰全集目录](https://tolstoy.ru/online/90/91/)
 
-平台元数据预览到印刷第 42 页。第 43–49 页按同一教材编号的公开阅读目录核对同版书影，页序仍为印刷页加 7。第 4 课第 50–65 页已逐页预核，待接入选练。书后词表核到第 109 页起页。 [公开阅读目录](https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/) · [第 50 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/57.jpg) · [第 65 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/72.jpg) · [第 109 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/116.jpg)
+## Уро́к 4 · 兴趣、交往与复数第三格
+
+| 印刷页 | 活动与选练内容 |
+| --- | --- |
+| 50–53 | 读三则学生介绍并补写个人兴趣，完善中国文化词图，用复数第三格说喜欢的人、听众及亲友收信人 |
+| 54–56 | 用 по 说明行动路线，区分原先和现在的喜好，描述活动对他人的影响，听辨初次见面时的来处、所学和目的地 |
+| 57–59 | 从网络书信识别人名的格、相互关系、拟见地点和结局，举例说明网络交往对学习与生活的影响 |
+| 60–63 | 选用见面、歌唱、学习、电话和请求动词的体，练习 никто́ 的格及否定配合，写兴趣、能力、梦想和一段北京见闻 |
+| 64–65 | 核对四项音乐作品的署名与体裁，登记 27 个课内词头，含 3 个主题词，保留 78 个明列或按词尾展开的词形及 1 个附列副词 |
+
+111 个选练入口连接 51 个知识点。24 组活动保留 73 个编号小项，另登记 12 项语法及提示。新增 48 个知识点、96 道题、70 条图谱关系，其中 10 条跨学科。两个短句支持输入作答，12 段听辨使用原创合成录音，原配录音待核对。 [第 50 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/57.jpg) · [第 65 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/72.jpg)
+
+第 53 页复数第一格栏的三行印作 мой、твой、свой。选练按标准复数 мои́、твои́、свои́ 对照第三格 мои́м、твои́м、свои́м，保留原书页定位。北京见闻练习按故宫博物院与中国国家博物馆的馆方资料核对地标。 [第 53 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/60.jpg) · [俄语物主代词变格表](https://www.slovari.ru/default.aspx?p=259&s=0) · [故宫博物院](https://www.dpm.org.cn/About.html) · [中国国家博物馆](https://en.chnmuseum.cn/visit_692/)
+
+第 64 页核对聂耳《义勇军进行曲》、冼星海《黄河大合唱》、柴可夫斯基《天鹅湖》和格林卡《鲁斯兰与柳德米拉》。作品入口登记书中俄语题名与作曲者，练习区分作词、作曲、编舞和文学原作的署名。 [第 64 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/71.jpg) · [国家大剧院唱片展](https://www.chncpa.org/cgylx/yszl/zlsj/syzl/202601/t20260111_285367.shtml) · [《天鹅湖》剧目](https://site.mariinsky.ru/playbill/repertoire/ballet/swan_lake1/) · [格林卡歌剧节目](https://www.mariinsky.ru/playbill/playbill/2025/6/6/3_1900/)
+
+平台元数据预览到印刷第 42 页。第 43–65 页使用同版书影，页序为印刷页加 7。第 5 课第 66–81 页已逐页核对书影，待接入选练。书后词表从第 109 页开始。 [公开阅读目录](https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/) · [第 66 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/73.jpg) · [第 81 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/88.jpg) · [第 109 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/116.jpg)
