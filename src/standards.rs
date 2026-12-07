@@ -338,6 +338,7 @@ struct RussianLexeme {
     forms: Vec<String>,
     meaning: String,
     letter: String,
+    group: Option<String>,
     ordinal: u8,
     elective: bool,
     printed_tag: Option<String>,
@@ -7193,6 +7194,13 @@ fn russian_compulsory_lexicon_sections(rows: &[Requirement]) -> Result<Vec<Russi
         (&[84], 24, 3),
         (&[85], 23, 4),
         (&[86], 23, 1),
+        (&[87], 24, 2),
+        (&[88], 22, 2),
+        (&[89], 22, 2),
+        (&[90], 21, 0),
+        (&[91], 20, 2),
+        (&[92], 21, 0),
+        (&[93], 18, 0),
     ];
     ensure!(
         rows.len() == COUNTS.iter().map(|&(_, count, _)| count).sum::<usize>(),
@@ -7229,11 +7237,18 @@ fn russian_compulsory_lexicon_sections(rows: &[Requirement]) -> Result<Vec<Russi
             let forms: BTreeSet<_> = entry.forms.iter().map(String::as_str).collect();
             let mark = if entry.elective { "★ " } else { "" };
             let ordinal = index + 1;
+            let group = match (page, ordinal) {
+                (91, 13..) | (92, _) => Some("基数词"),
+                (93, 1..=10) => Some("顺序数词"),
+                (93, 11..) => Some("专有名词"),
+                _ => None,
+            };
             ensure!(
                 usize::from(entry.ordinal) == ordinal
                     && !entry.meaning.trim().is_empty()
                     && !letter.is_empty()
                     && entry.letter == letter
+                    && entry.group.as_deref() == group
                     && !forms.is_empty()
                     && forms.len() == entry.forms.len()
                     && forms == printed_forms
@@ -7254,9 +7269,10 @@ fn russian_compulsory_lexicon_sections(rows: &[Requirement]) -> Result<Vec<Russi
                 "义教俄语课标附录 4 第 {page} 页第 {ordinal} 条的词形或编号不符"
             );
             electives += usize::from(entry.elective);
+            let group_label = group.map(|name| format!("{name} · ")).unwrap_or_default();
             scopes.push(RussianCurriculumRow {
                 section: format!(
-                    "附录 4 · 第 {page} 页 · {ordinal} · {mark}{}",
+                    "附录 4 · 第 {page} 页 · {ordinal} · {group_label}{mark}{}",
                     entry.headword
                 ),
                 volume: RUSSIAN_COMPULSORY_LEXICON_VOLUME,
@@ -8016,6 +8032,9 @@ mod tests {
         assert_eq!(lexeme("самолёт").forms, ["самолёт"]);
         assert_eq!(lexeme("такси́").printed_tag.as_deref(), Some("中，不变"));
         assert!(lexeme("тролле́йбус").elective);
+        assert_eq!(lexeme("оди́н, одна́, одно́").group.as_deref(), Some("基数词"));
+        assert_eq!(lexeme("тре́тий").group.as_deref(), Some("顺序数词"));
+        assert_eq!(lexeme("Англия").group.as_deref(), Some("专有名词"));
 
         let wrapped = rows
             .iter()
@@ -8029,6 +8048,11 @@ mod tests {
         assert_eq!(removed, "должны́");
         assert!(check_russian_compulsory_requirements(&graph, rows).is_err());
         rows[wrapped].lexeme.as_mut().unwrap().forms.push(removed);
+
+        let name = rows.last_mut().unwrap().lexeme.as_mut().unwrap();
+        let group = name.group.take();
+        assert!(russian_compulsory_lexicon_sections(&rows[399..]).is_err());
+        rows.last_mut().unwrap().lexeme.as_mut().unwrap().group = group;
 
         let start = rows.iter_mut().find(|row| row.lexeme.is_some()).unwrap();
         start.lexeme.as_mut().unwrap().elective = true;
