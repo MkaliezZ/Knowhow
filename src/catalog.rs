@@ -1465,10 +1465,12 @@ mod tests {
     use super::*;
 
     #[test]
-    fn russian_grade8_textbook_keeps_curriculum_evidence_for_shared_topics() {
+    fn russian_textbooks_keep_curriculum_evidence_for_shared_topics() {
         let graph = Catalog::embedded().unwrap();
         crate::languages::check(&graph).unwrap();
         crate::languages::check_russian_grade8_upper(&graph).unwrap();
+        crate::standards::check(&graph).unwrap();
+        crate::languages::check_russian_senior_required1(&graph).unwrap();
     }
 
     #[test]
