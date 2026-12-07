@@ -257,7 +257,7 @@ async fn main() -> Result<()> {
                 russian_grade7_lower.numerals
             );
             println!(
-                "人教版俄语八年级上册前五课：{} 个选练入口、{} 个听辨入口、{} 组活动及 {} 个编号小项、{} 项语法及提示、{} 个词项、{} 条惯用表达、{} 组作者与作品",
+                "人教版俄语八年级上册前六课：{} 个选练入口、{} 个听辨入口、{} 组活动及 {} 个编号小项、{} 项语法及提示、{} 个词项、{} 条惯用表达、{} 组作者与作品",
                 russian_grade8_upper.placements,
                 russian_grade8_upper.listening,
                 russian_grade8_upper.exercises,

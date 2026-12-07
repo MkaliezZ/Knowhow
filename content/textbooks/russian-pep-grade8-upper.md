@@ -83,3 +83,22 @@
 新增 50 个知识点、100 道诊断题、10 段合成听辨及 62 条图谱关系，其中 5 条跨学科。信息科技的资料分栏与来源记录用于核查阅读材料，语文的事实和观点区分用于评议小说人物，艺术的乐器辨认和体育的活动线索用于识别俄语场景。三个短句支持输入作答，教材原配录音待复核。
 
 前五课累计登记 388 个选练入口、115 组活动、320 个编号小项、21 项语法及提示、113 个课内词项和 1 条惯用表达。第 6 课从印刷第 76 页开始。 [原书目录](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBjmqilE48vUAYochGCCBqRFKmCv3QAAJWIwAC3LgYVel4eJHNaUZVPQQ.pdf#page=6)
+
+## Уро́к 6 · 第五格与中俄餐饮
+
+| 印刷页 | 活动与选练内容 |
+| --- | --- |
+| 76–77 | 复习职业对话排序，按食物图示核对八个俄语名称 |
+| 78–80 | 用第五格表示同伴及配料，补写喜好问答，区分无介词的工具用法 |
+| 81–82 | 识别待客地点、人物偏好和饺子馅，练习餐桌称赞及原对话功能 |
+| 83–85 | 比较第二格原料和第五格搭配，核对中俄菜系短文的信息与上菜顺序，按来源和样本比较饮食 |
+| 86–88 | 听辨三道菜，读赴京学习对话，看图写家庭饮食短文并安排用餐 |
+| 88–89 | 选练餐桌词汇，核对星标词、附列词形及 есть 和 съесть 的十二个人称形式 |
+
+第 6 课有 69 个选练入口，关联 43 个去重知识点、23 组活动及 64 个编号小项。第 77 页保留 А、Б 分组标签和 8 个图片空位，第 85、88 页保留三组表格的 14 个空位。第 88 页有 6 个词项，第 89 页有 16 个，其中 блин 和 пельме́ни 保留星标。从词表也可检索 есть 和 съесть 的逐人称词形。印刷第 76–89 页使用同版书影，PDF 页序为印刷页加 8。 [第 6 课起页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBjmqilE48vUAYochGCCBqRFKmCv3QAAJWIwAC3LgYVel4eJHNaUZVPQQ.pdf#page=84) · [第 88 页词表](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBjmqilE48vUAYochGCCBqRFKmCv3QAAJWIwAC3LgYVel4eJHNaUZVPQQ.pdf#page=96)
+
+品鉴活动选用北京传统挂炉烤鸭及俄罗斯斯摩棱斯克州薄饼节案例。课堂对照表按实际地区、餐次和来源写实例。 [北京市国家级非遗名录](https://www.beijing.gov.cn/renwen/sy/whkb/202602/t20260211_4508762.html) · [斯摩棱斯克州薄饼节资料](https://www.culture.ru/objects/2096/maslenichnye-obryady-i-pesni-severo-zapadnykh-raionov-smolenskoi-oblasti)
+
+新增 40 个知识点、80 道诊断题、10 段合成听辨及 54 条图谱关系，其中 5 条跨学科。三个俄语短句支持输入作答，教材原配录音仍待核对。
+
+前六课累计登记 457 个选练入口、138 组活动、384 个编号小项、28 项语法及提示、135 个课内词项和 1 条惯用表达。第 7 课从印刷第 90 页开始。 [原书目录](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBjmqilE48vUAYochGCCBqRFKmCv3QAAJWIwAC3LgYVel4eJHNaUZVPQQ.pdf#page=6)

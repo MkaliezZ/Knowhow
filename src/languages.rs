@@ -2940,7 +2940,7 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
                     "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE8_UPPER_BOOK_ID}.t/"
                 ))) && path.ends_with(&format!("/transcode/image/{}.jpg", page + book.image_offset))
             })
-            && book.facsimile_pages.keys().copied().eq(43..=75)
+            && book.facsimile_pages.keys().copied().eq(43..=89)
             && book.facsimile_pages.iter().all(|(page, path)| {
                 path == &format!("{FACSIMILE}#page={}", page + 8)
             })
@@ -3194,6 +3194,62 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
         elective_words: &[],
         expressions: &[],
     };
+    let sixth = RussianThematicLesson {
+        unit: "第五格与中俄餐饮",
+        pages: [76, 89],
+        exercises: [
+            &[77, 77],
+            &[78, 78, 79, 79, 80, 80],
+            &[82, 82, 82],
+            &[84, 85, 85, 85, 85],
+            &[86, 86, 86, 87, 87, 88, 88],
+        ],
+        grammar: &[
+            ("Кто с кем?", 78),
+            ("Что с чем?", 79),
+            ("名词第五格的用法（表示行为工具）", 80),
+            ("блю́да из мя́са 中的第二格", 83),
+            ("с мя́сом 中的第五格", 83),
+            ("у́чит 和 у́чится", 83),
+            ("ку́хни 和 ку́хню", 84),
+        ],
+        vocabulary: &[
+            (
+                88,
+                &[
+                    "блю́до",
+                    "ви́лка",
+                    "вку́сный",
+                    "второ́й",
+                    "гото́вить/пригото́вить",
+                    "есть/съесть",
+                ],
+            ),
+            (
+                89,
+                &[
+                    "из",
+                    "капу́ста",
+                    "кита́ец",
+                    "ку́хня",
+                    "мя́со",
+                    "обе́дать/пообе́дать",
+                    "пе́рвый",
+                    "рис",
+                    "ры́ба",
+                    "с",
+                    "са́хар",
+                    "суп",
+                    "тре́тий",
+                    "чай",
+                    "блин",
+                    "пельме́ни",
+                ],
+            ),
+        ],
+        elective_words: &["блин", "пельме́ни"],
+        expressions: &[],
+    };
     type ActivityParts = &'static [&'static [(u16, usize)]];
     let first_subitems: [ActivityParts; 5] = [
         &[&[(2, 6)], &[]],
@@ -3276,12 +3332,35 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
             &[],
         ],
     ];
+    let sixth_subitems: [ActivityParts; 5] = [
+        &[&[(77, 7)], &[]],
+        &[
+            &[(78, 4)],
+            &[(78, 3), (79, 3)],
+            &[],
+            &[(79, 5)],
+            &[(80, 5)],
+            &[(80, 4)],
+        ],
+        &[&[], &[(82, 4)], &[]],
+        &[&[(84, 5)], &[(85, 5)], &[], &[], &[]],
+        &[
+            &[(86, 5)],
+            &[(86, 3)],
+            &[(87, 3)],
+            &[(87, 3)],
+            &[(87, 5)],
+            &[],
+            &[],
+        ],
+    ];
     let expected_lessons = [
         (first, first_subitems),
         (second, second_subitems),
         (third, third_subitems),
         (fourth, fourth_subitems),
         (fifth, fifth_subitems),
+        (sixth, sixth_subitems),
     ];
     ensure!(
         book.sections.len() == expected_lessons.len(),
@@ -3333,14 +3412,17 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
                     .subitems
                     .iter()
                     .filter_map(|part| part.printed_label.as_deref());
-                let expected_labels: &[&str] =
-                    if exercise.printed_page == 58 && exercise.number == 3 {
-                        &["А1", "А2", "А3", "Б1", "Б2", "Б3"]
-                    } else {
-                        &[]
-                    };
-                let expected_slots =
-                    (exercise.printed_page == 65 && exercise.number == 1).then_some(8);
+                let expected_labels: &[&str] = match (exercise.printed_page, exercise.number) {
+                    (58, 3) => &["А1", "А2", "А3", "Б1", "Б2", "Б3"],
+                    (77, 1) => &["А1", "А2", "А3", "А4", "Б1", "Б2", "Б3"],
+                    _ => &[],
+                };
+                let expected_slots = match (exercise.printed_page, exercise.number) {
+                    (65, 1) | (77, 2) => Some(8),
+                    (85, 4) => Some(2),
+                    (85, 5) | (88, 7) => Some(6),
+                    _ => None,
+                };
                 ensure!(
                     russian_subitems_match(exercise, pages, lesson)
                         && exercise.response_slots == expected_slots
@@ -3368,6 +3450,12 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
                 ("рука́", "ру́ку", 61),
             ],
             "Уро́к 5" => &[("ску́чный", "ску́чно", 74), ("тру́дный", "тру́дно", 75)],
+            "Уро́к 6" => &[
+                ("вку́сный", "вку́сно", 88),
+                ("второ́й", "второ́е", 88),
+                ("пе́рвый", "пе́рвое", 89),
+                ("тре́тий", "тре́тье", 89),
+            ],
             _ => &[],
         };
         ensure!(
@@ -3376,9 +3464,8 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
             lesson.chapter
         );
         for term in &lesson.lesson_vocabulary {
-            let expected: &[&str] = if lesson.chapter == "Уро́к 5" && term.word == "вре́мя"
-            {
-                &[
+            let expected: &[&str] = match (lesson.chapter.as_str(), term.word.as_str()) {
+                ("Уро́к 5", "вре́мя") => &[
                     "вре́мя",
                     "вре́мени",
                     "вре́мени",
@@ -3386,9 +3473,22 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
                     "вре́менем",
                     "о вре́мени",
                     "времена́",
-                ]
-            } else {
-                &[]
+                ],
+                ("Уро́к 6", "есть/съесть") => &[
+                    "ем",
+                    "ешь",
+                    "ест",
+                    "еди́м",
+                    "еди́те",
+                    "едя́т",
+                    "съем",
+                    "съешь",
+                    "съест",
+                    "съеди́м",
+                    "съеди́те",
+                    "съедя́т",
+                ],
+                _ => &[],
             };
             ensure!(
                 term.inflected_forms
