@@ -1175,13 +1175,14 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
         &[("2-1", 22, 20, 19), ("2-2", 30, 34, 29)],
         &[("3-1", 38, 23, 17), ("3-2", 44, 23, 18)],
         &[],
-        &[],
-        &[],
-        &[],
+        &[("4-1", 60, 52, 45), ("4-2", 66, 25, 15)],
+        &[("5-1", 74, 55, 49), ("5-2", 80, 24, 17)],
+        &[("6-1", 88, 28, 23), ("6-2", 94, 18, 11)],
         &[],
     ];
     let glossary_rows = [
-        7, 7, 7, 10, 4, 4, 3, 5, 8, 5, 6, 4, 4, 4, 5, 9, 6, 8, 9, 5, 3, 4, 6, 6, 3, 3, 3, 3, 4,
+        14, 14, 16, 18, 15, 16, 13, 12, 15, 11, 11, 11, 11, 8, 11, 13, 10, 14, 14, 14, 8, 12, 14,
+        10, 13, 10, 12, 12, 5,
     ];
     ensure!(
         book.sections.len() == expected.len(),
@@ -1287,6 +1288,11 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
                 .topics
                 .get(id)
                 .context("unknown Japanese Grade 9 vocabulary topic")?;
+            let valid_pitch = |pitch: &str| {
+                pitch
+                    .parse::<usize>()
+                    .is_ok_and(|value| value <= item.reading.chars().count())
+            };
             ensure!(
                 item.topic.printed_page == page
                     && usize::from(item.row) == *rows
@@ -1296,11 +1302,17 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
                         .written
                         .as_ref()
                         .is_none_or(|form| !form.trim().is_empty())
-                    && item.accent.as_deref().is_some_and(|accent| {
-                        accent
-                            .parse::<usize>()
-                            .is_ok_and(|value| value <= item.reading.chars().count())
-                    })
+                    && item
+                        .accent
+                        .as_deref()
+                        .is_some_and(|accent| match accent.split_once('-') {
+                            Some((first, second)) => {
+                                item.part_of_speech == "专"
+                                    && valid_pitch(first)
+                                    && valid_pitch(second)
+                            }
+                            None => valid_pitch(accent),
+                        })
                     && item.appendix_lesson.as_deref() == Some(code)
                     && (224..=252).contains(&first)
                     && last == first

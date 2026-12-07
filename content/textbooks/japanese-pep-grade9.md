@@ -62,6 +62,23 @@
 
 16 个听辨分项各配一段基础录音和一段迁移录音，均为新编合成录音。图谱把语文的意象举证、数学的轴对称与用时核对、艺术的海报阅读顺序接到对应练习。海报、剪纸操作和口头交流的实际表现需要课堂作品或观察记录。
 
+## 第二单元课内生词与附录词表
+
+六张词表的 **202 个词项**逐条对齐书后第 224–252 页，保留 160 个课标外星标。每个词项可从课内生词表、附录总表或附录原页练同一组基础题与迁移题。「こうして」「だから」「応じる」「決して」沿用本册已登记的语法题组，这批另新增 198 个知识点、396 道原创题和 292 条图谱关系，其中 17 条跨学科。
+
+| 课次词表 | 印刷原页 | 词项 | 带星标 |
+| --- | ---: | ---: | ---: |
+| 第 4 课生词表 1 | [60](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/67.jpg) | 52 | 45 |
+| 第 4 课生词表 2 | [66](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/73.jpg) | 25 | 15 |
+| 第 5 课生词表 1 | [74](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/81.jpg) | 55 | 49 |
+| 第 5 课生词表 2 | [80](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/87.jpg) | 24 | 17 |
+| 第 6 课生词表 1 | [88](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/95.jpg) | 28 | 23 |
+| 第 6 课生词表 2 | [94](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/101.jpg) | 18 | 11 |
+
+「蛙」的诗语读法「かわず」与日常读法「かえる」可分开练习。「松尾芭蕉」和「与謝蕪村」保留课内的双数字声调标注 `0-1`。「蜜蜂」在课内第 80 页标为 2，在附录第 248 页标为 0。选练词条记录课内标注，并链接到两处原页。图谱还连接了「音／恩」「想像力／創造力」等同音辨义，以及剪纸的左右、等分和轴对称。 [两种蛙读法所在原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/67.jpg) · [包含蜜蜂的附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/255.jpg)
+
+第二单元共 698 个选练入口、270 个去重知识点及 540 道去重题。前两个单元合计 **1,259 个入口、498 个去重知识点及 996 道去重题**，其中已对齐附录的课内词项有 357 个。
+
 ## 待续原页
 
-第二单元六张生词表在印刷第 60、66、74、80、88、94 页，需逐项对齐书后词汇表。第三单元从印刷第 105 页开始。 [第二单元首张生词表](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/67.jpg) · [第三单元首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/112.jpg)
+第三单元「关注现实」从印刷第 105 页开始。依次核对第 7–9 课、单元小结及相应课内词表。 [第三单元首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/112.jpg)
