@@ -677,10 +677,13 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
                 && !section.topics.is_empty(),
             "incomplete Japanese Grade 8 section {chapter}"
         );
-        let expected_wordlists: &[(&str, u16, u8, u8)] = match pages.start {
+        let expected_wordlists: &[(&str, u16, usize, usize)] = match pages.start {
             1 => &[("1-1", 7, 45, 31), ("1-2", 14, 35, 14)],
             15 => &[("2-1", 21, 43, 35), ("2-2", 28, 31, 17)],
             29 => &[("3-1", 35, 43, 33), ("3-2", 42, 29, 11)],
+            51 => &[("4-1", 57, 35, 26), ("4-2", 64, 33, 14)],
+            65 => &[("5-1", 71, 50, 45), ("5-2", 78, 25, 13)],
+            79 => &[("6-1", 85, 59, 54), ("6-2", 90, 20, 12)],
             _ => &[],
         };
         let mut entries: Vec<_> = section
@@ -688,11 +691,11 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
             .iter()
             .map(|entry| (unit, chapter.to_owned(), entry, [entry.printed_page; 2]))
             .collect();
-        let mut row_counts: BTreeMap<&str, (u8, u8)> = BTreeMap::new();
+        let mut row_counts: BTreeMap<&str, (usize, usize)> = BTreeMap::new();
         for item in &section.vocabulary_items {
             let id = item.topic.id.as_str();
             let code = item.lesson.as_str();
-            let &(.., page, _, _) = expected_wordlists
+            let &(_, page, _, _) = expected_wordlists
                 .iter()
                 .find(|&&(lesson, _, _, _)| lesson == code)
                 .with_context(|| format!("invalid Japanese Grade 8 wordlist code for {id}"))?;
@@ -703,7 +706,7 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
                 .with_context(|| format!("missing Japanese Grade 8 appendix pages for {id}"))?;
             let (rows, marked) = row_counts.entry(code).or_default();
             *rows += 1;
-            *marked += u8::from(item.outside_standard);
+            *marked += usize::from(item.outside_standard);
             let expected_range = if item.reading == "おおぜい" {
                 [213, 214]
             } else {
@@ -716,7 +719,7 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
             };
             ensure!(
                 item.topic.printed_page == page
-                    && item.row == *rows
+                    && usize::from(item.row) == *rows
                     && !item.reading.trim().is_empty()
                     && !item.part_of_speech.trim().is_empty()
                     && item
@@ -724,10 +727,8 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
                         .as_ref()
                         .is_none_or(|form| !form.trim().is_empty())
                     && item.accent.as_deref().map_or_else(
-                        || matches!(
-                            item.reading.as_str(),
-                            "だい" | "けい" | "わがはいはねこである"
-                        ),
+                        || matches!(item.part_of_speech.as_str(), "前缀" | "后缀")
+                            || item.reading == "わがはいはねこである",
                         |accent| accent.split(['/', '-']).all(|part| {
                             part.parse::<usize>()
                                 .is_ok_and(|value| value <= item.reading.chars().count())

@@ -885,9 +885,63 @@
     "legacy_sqlite_sessions_resumed": 3,
     "edge_smoke_passed": true
   },
+  "japanese_pep_grade8_unit2_wordlists_verified": {
+    "subject": "日语",
+    "api_path": "/api/practice/japanese-pep-grade8",
+    "unit": "第二单元 文化传承",
+    "lesson_wordlist_printed_pages": [57, 64, 71, 78, 85, 90],
+    "rows_by_lesson_page": [35, 33, 50, 25, 59, 20],
+    "outside_standard_by_lesson_page": [26, 14, 45, 13, 54, 12],
+    "appendix_printed_pages": [210, 242],
+    "unit2_rows_by_appendix_start_page": [6, 7, 6, 10, 7, 5, 8, 8, 7, 11, 12, 2, 6, 5, 8, 5, 3, 5, 9, 11, 4, 7, 3, 7, 11, 4, 8, 7, 10, 8, 5, 5, 2],
+    "with_printed_accent": 220,
+    "outside_standard_entries": 164,
+    "shared_written_form_distinct_readings": [
+      {
+        "word": "種",
+        "reading": "たね",
+        "lesson_row": 9,
+        "appendix_printed_page": 228
+      },
+      {
+        "word": "種",
+        "reading": "しゅ",
+        "lesson_row": 39,
+        "appendix_printed_page": 223
+      }
+    ],
+    "new_topics": 222,
+    "new_original_questions": 444,
+    "new_links": 276,
+    "new_cross_subject_links": 10,
+    "unit_placements": 761,
+    "unit_unique_topics": 290,
+    "unit_unique_questions": 580,
+    "book_sections": 8,
+    "book_placements": 1526,
+    "book_unique_topics": 575,
+    "book_unique_questions": 1150,
+    "topics": 11880,
+    "diagnostic_questions": 103900,
+    "diagnostic_ready": 11816,
+    "observation_ready": 64,
+    "links": 19268,
+    "cross_subject_links": 4278,
+    "isolated_topics": 0,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 11880,
+    "rust_tests_passed": 162,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_checks_passed": 7187,
+    "legacy_sqlite_sessions_resumed": 3,
+    "edge_smoke_passed": true
+  },
   "next_focus": {
     "subject": "人教版义教日语及其他外语正式课标和教材",
-    "remaining_work": "逐词对齐八年级第二单元的六张课内词表及附录；随后为第三、第四单元、八年级其余附录和九年级在架本补原页、诊断及图谱，并核实其他外语现行修订原件、词法和在架教材。",
+    "remaining_work": "核对并接入八年级第三单元「责任担当」；随后为第四单元、八年级其余附录和九年级在架本补原页、诊断及图谱，并核实其他外语现行修订原件、词法和在架教材。",
     "source_index": "https://www.ictr.edu.cn/download_center/put.html",
     "japanese_grade8_platform_metadata": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/03cb4808-674d-422d-b813-4afa8130c6a0.json",
     "japanese_grade8_contents_verified": {
@@ -896,10 +950,10 @@
       "lesson_start_pages": [1, 15, 29, 51, 65, 79, 99, 113, 127, 149, 163, 177],
       "unit_review_start_pages": [43, 91, 141, 191],
       "appendix_start_pages": {"recordings": 199, "vocabulary": 210, "grammar": 243, "rubrics": 252},
-      "next_review": "第二单元文化传承六张课内生词表，逐项核对附录页、声调及课标拓展标记。",
-      "unit2_platform_images_cached": [58, 105],
-      "pending_unit2_wordlist_printed_pages": [57, 64, 71, 78, 85, 90],
-      "pending_unit2_wordlist_rows_by_page": [35, 33, 50, 25, 59, 20]
+      "next_review": "核对第三单元责任担当的三课会话、语篇、语法、听力、单元小结和课内词表。",
+      "unit3_pending_printed_pages": [99, 148],
+      "unit3_platform_images": [106, 155],
+      "unit3_section_start_printed_pages": [99, 113, 127, 141]
     },
     "japanese_grade9_platform_metadata": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/1021e4bc-163f-4d8a-ae00-465aeaa75825.json",
     "japanese_grade9_contents_verified": {

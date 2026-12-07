@@ -1,6 +1,6 @@
 # 人教版八年级日语全一册
 
-国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及词汇附录的印刷页加 7 为书影序号。目前有 **860 个选练入口、353 个去重知识点、706 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
+国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及词汇附录的印刷页加 7 为书影序号。目前有 **1,526 个选练入口、575 个去重知识点、1,150 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
 
 ## 第一单元 多彩体验
 
@@ -43,6 +43,21 @@
 
 跨学科关系把书法中对同一字的结构观察接到汉字日语讲稿，把历史材料的生平时间与编写时间区分接到人物墙报，把数学的实付率和节省率区别接到「四割引」和「半額」的阅读。听辨覆盖第 63、77、89、95 页的六组原创题。 [录音制作与授权](../standards/japanese-russian.md)
 
+## 第二单元课内生词与附录词表
+
+六张课内词表的 **222 个词项**均已对齐第 210–242 页中对应的附录行。每个词项可从课内生词表、附录总表或附录印刷页进入同一组基础题和新情境迁移题。保留 164 项课标外星标及 220 项印刷声调。「後（ご）」与「各（かく）」两项词缀原页未标声调。词汇批次新增 **444 道题、276 条辅助关系**，含 10 条跨学科。第二单元共 **761 个选练入口、290 个去重知识点和 580 道去重题**。
+
+| 印刷原页 | 课次词表 | 词项 | 带星号 |
+| --- | --- | ---: | ---: |
+| [57](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/64.jpg) | 第 4 课生词表 1 | 35 | 26 |
+| [64](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/71.jpg) | 第 4 课生词表 2 | 33 | 14 |
+| [71](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/78.jpg) | 第 5 课生词表 1 | 50 | 45 |
+| [78](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/85.jpg) | 第 5 课生词表 2 | 25 | 13 |
+| [85](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/92.jpg) | 第 6 课生词表 1 | 59 | 54 |
+| [90](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/97.jpg) | 第 6 课生词表 2 | 20 | 12 |
+
+同写「種」的种子义「たね」与种类义「しゅ」分作两项，分别链接附录第 228 和 223 页。通过气温和汤的温度比较「暖かい」与「温かい」，通过举例和烹饪比较「挙げる」与「揚げる」。这些读音或写法相近的词各有独立题组，可从图谱互相查看。
+
 ## 待续原页
 
-第二单元第 57、64、71、78、85、90 页的六张课内生词表待逐词接入。第三、四单元始于第 99、149 页。录音文字、词汇表其余词项、语法项目、学习评价量规待逐项接入。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
+第三、四单元始于第 99、149 页。录音文字、词汇表其余词项、语法项目、学习评价量规待逐项接入。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
