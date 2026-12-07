@@ -7187,6 +7187,12 @@ fn russian_compulsory_lexicon_sections(rows: &[Requirement]) -> Result<Vec<Russi
         (&[78], 24, 2),
         (&[79], 23, 4),
         (&[80], 23, 0),
+        (&[81], 24, 0),
+        (&[82], 24, 2),
+        (&[83], 24, 3),
+        (&[84], 24, 3),
+        (&[85], 23, 4),
+        (&[86], 23, 1),
     ];
     ensure!(
         rows.len() == COUNTS.iter().map(|&(_, count, _)| count).sum::<usize>(),
@@ -8007,6 +8013,9 @@ mod tests {
             lexeme("прав, права́, пра́вы").forms,
             ["прав", "права́", "пра́вы"]
         );
+        assert_eq!(lexeme("самолёт").forms, ["самолёт"]);
+        assert_eq!(lexeme("такси́").printed_tag.as_deref(), Some("中，不变"));
+        assert!(lexeme("тролле́йбус").elective);
 
         let wrapped = rows
             .iter()
