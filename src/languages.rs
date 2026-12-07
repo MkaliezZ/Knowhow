@@ -643,11 +643,17 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
             )),
         "incorrect Japanese Grade 8 textbook source or edition"
     );
+    let first_unit = "第一单元 多彩体验";
+    let second_unit = "第二单元 文化传承";
     let expected = [
-        ("第1课 夏休みの思い出", 1..15),
-        ("第2课 さまざまな食べ物", 15..29),
-        ("第3课 多彩な部活動", 29..43),
-        ("第一单元小结", 43..51),
+        (first_unit, "第1课 夏休みの思い出", 1..15),
+        (first_unit, "第2课 さまざまな食べ物", 15..29),
+        (first_unit, "第3课 多彩な部活動", 29..43),
+        (first_unit, "第一单元小结", 43..51),
+        (second_unit, "第4课 小さな発見", 51..65),
+        (second_unit, "第5课 すてきな漢字", 65..79),
+        (second_unit, "第6课 好きな歴史人物", 79..91),
+        (second_unit, "第二单元小结", 91..99),
     ];
     ensure!(
         book.sections.len() == expected.len(),
@@ -660,10 +666,10 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
         .collect();
     let mut placements = BTreeSet::new();
     let mut vocabulary_ids = BTreeSet::new();
-    for (section, (chapter, pages)) in book.sections.iter().zip(expected) {
+    for (section, (expected_unit, chapter, pages)) in book.sections.iter().zip(expected) {
         let unit = section.unit.as_str();
         ensure!(
-            unit == "第一单元 多彩体验"
+            unit == expected_unit
                 && section.chapter == chapter
                 && section.printed_page == pages.start
                 && !section.activity.trim().is_empty()

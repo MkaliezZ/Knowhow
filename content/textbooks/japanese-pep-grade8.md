@@ -1,10 +1,10 @@
 # 人教版八年级日语全一册
 
-国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，第一单元的印刷页加 7 为书影序号。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
+国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及词汇附录的印刷页加 7 为书影序号。目前有 **860 个选练入口、353 个去重知识点、706 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
 
 ## 第一单元 多彩体验
 
-三课和单元小结的正文有 **87 个选练入口**，对应 **63 个去重知识点、126 道去重题**。正文批次新增 57 个知识点、114 道原创题和 67 条图谱关系，含 10 条跨学科。加上课内生词表和附录词表索引，本册已有 **765 个选练入口、289 个去重知识点、578 道去重题**。按册次筛选「八年级全一册」，可按单元、课次或词表进入。课堂活动和原页定位见 `GET /api/practice/japanese-pep-grade8`。 [课次数据](../practice/japanese-pep-grade8.json) · [日语课标对照](../standards/japanese-russian.md)
+三课和单元小结的正文有 **87 个选练入口**，对应 **63 个去重知识点、126 道去重题**。正文批次新增 57 个知识点、114 道原创题和 67 条图谱关系，含 10 条跨学科。加上课内生词表和附录词表索引，第一单元共 **765 个选练入口、289 个去重知识点、578 道去重题**。按册次筛选「八年级全一册」，可按单元、课次或词表进入。课堂活动和原页定位见 `GET /api/practice/japanese-pep-grade8`。 [课次数据](../practice/japanese-pep-grade8.json) · [日语课标对照](../standards/japanese-russian.md)
 
 | 课次 | 印刷范围 | 可练内容 | 选练入口 |
 | --- | --- | --- | ---: |
@@ -30,6 +30,19 @@
 
 「大勢」在附录第 213 页列名词声调 3，第 214 页续注副词声调 0，两个页码均保留。「どちら」在课内出现在第 3 课生词表 2，附录第 231 页的课次标为 2-1，两处照原页登记。七年级「コート」的球场义和八年级的大衣义以辅助边关联，其余三个跨册异义项为「もう」「揚げる」和「付ける」。 [大勢起页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/220.jpg) · [续页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/221.jpg) · [どちら附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/238.jpg)
 
+## 第二单元 文化传承
+
+三课和单元小结共 **95 个选练入口**，对应 **68 个去重知识点、136 道去重题**。本批新增 61 个知识点、122 道原创题、12 段合成录音和 72 条图谱关系，其中 17 条跨学科。每个知识点有基础题和迁移题。第 93–94 页的语法复习可以再次选练相关课次的同一题组。
+
+| 课次 | 印刷范围 | 可练内容 | 选练入口 |
+| --- | --- | --- | ---: |
+| 第 4 课 小さな発見 | [51–64 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/58.jpg) | 用餐开始与添份应答，食具材料、形状和用途比较，用餐习惯介绍卡。「が」转折、「より」比较基准、二类形容词「で」、手段的「て」、名词和两类形容词接「なる」。 | 18 |
+| 第 5 课 すてきな漢字 | [65–78 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/72.jpg) | 汉字结构、书法、假名对照图、字形沿革与演讲证据。「たり」列举、「ている」进行和持有、「て」表原因、「が」引出后项、「てから」标记顺序和变化起点。 | 19 |
+| 第 6 课 好きな歴史人物 | [79–90 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/86.jpg) | 人物称谓和事迹、年龄和历时、作品与传播、墙报取证。「Nのこと」「Vにくい」「Vてみる」、名词和两类形容词接「する」、「ながら」的同一主体和主次。 | 17 |
+| 第二单元小结 | [91–98 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/98.jpg) | 文化介绍自评、跨学科取证、三种动词形式对照、三个听辨题组、试吃应答、折扣阅读、住宅导览及支持单元概括词的理由。 | 41 |
+
+跨学科关系把书法中对同一字的结构观察接到汉字日语讲稿，把历史材料的生平时间与编写时间区分接到人物墙报，把数学的实付率和节省率区别接到「四割引」和「半額」的阅读。听辨覆盖第 63、77、89、95 页的六组原创题。 [录音制作与授权](../standards/japanese-russian.md)
+
 ## 待续原页
 
-第二至第四单元始于第 51、99、149 页。录音文字、词汇表其余词项、语法项目、学习评价量规仍待逐项接入。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
+第二单元第 57、64、71、78、85、90 页的六张课内生词表待逐词接入。第三、四单元始于第 99、149 页。录音文字、词汇表其余词项、语法项目、学习评价量规待逐项接入。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
