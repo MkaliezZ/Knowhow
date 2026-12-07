@@ -6294,6 +6294,280 @@ fn check_senior_chinese_reference(row: &Requirement, first: u16, last: u16) -> R
     Ok(())
 }
 
+pub(crate) const RUSSIAN_COMPULSORY: &str =
+    include_str!("../content/standards/russian-compulsory.json");
+const RUSSIAN_COMPULSORY_SOURCE: &str = "ru-compulsory-2022";
+const RUSSIAN_COMPULSORY_PDF: &str =
+    "https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582353002089.pdf";
+const RUSSIAN_COMPULSORY_EDITION: &str = "义务教育俄语课程标准（2022年版）";
+pub(crate) const RUSSIAN_COMPULSORY_VOLUME: &str = "课程目标与话题";
+
+type RussianRequirementPages = &'static [(&'static str, &'static [u16])];
+
+fn russian_compulsory_sections()
+-> impl Iterator<Item = (String, &'static str, Option<u8>, &'static [u16], bool)> {
+    let scopes: [(&str, &str, Option<u8>, bool, RussianRequirementPages); 14] = [
+        (
+            "课程目标 · 核心素养内涵",
+            "课标目标",
+            None,
+            true,
+            &[
+                ("语言能力", &[4]),
+                ("文化意识", &[5]),
+                ("思维品质", &[5]),
+                ("学习能力", &[5]),
+            ],
+        ),
+        (
+            "课程目标 · 目标要求",
+            "课标目标",
+            None,
+            true,
+            &[("总体要求", &[5, 6])],
+        ),
+        (
+            "课程目标 · 语言能力",
+            "课标目标",
+            None,
+            false,
+            &[
+                ("（1）感知与积累", &[6]),
+                ("（2）习得与建构", &[6]),
+                ("（3）表达与交流", &[6]),
+            ],
+        ),
+        (
+            "课程目标 · 文化意识",
+            "课标目标",
+            None,
+            false,
+            &[
+                ("（1）比较与判断", &[7]),
+                ("（2）调适与沟通", &[7]),
+                ("（3）感悟与内化", &[7]),
+            ],
+        ),
+        (
+            "课程目标 · 思维品质",
+            "课标目标",
+            None,
+            false,
+            &[
+                ("（1）观察与比较", &[7]),
+                ("（2）归纳与推断", &[7, 8]),
+                ("（3）批判与创新", &[8]),
+            ],
+        ),
+        (
+            "课程目标 · 学习能力",
+            "课标目标",
+            None,
+            false,
+            &[
+                ("（1）乐学与进取", &[8]),
+                ("（2）规划与调整", &[8]),
+                ("（3）合作与探究", &[8]),
+            ],
+        ),
+        (
+            "主题",
+            "课标主题",
+            None,
+            false,
+            &[
+                ("人与自我", &[10]),
+                ("人与社会", &[10]),
+                ("人与自然", &[10]),
+            ],
+        ),
+        (
+            "图 2 · 七年级",
+            "课标话题",
+            Some(7),
+            false,
+            &[
+                ("结识", &[11]),
+                ("家庭", &[11]),
+                ("学校", &[11]),
+                ("城市", &[11]),
+                ("交通", &[11]),
+            ],
+        ),
+        (
+            "图 2 · 八年级",
+            "课标话题",
+            Some(8),
+            false,
+            &[
+                ("购物", &[11]),
+                ("饮食", &[11]),
+                ("医疗", &[11]),
+                ("天气", &[11]),
+                ("体育", &[11]),
+                ("兴趣", &[11]),
+            ],
+        ),
+        (
+            "图 2 · 九年级",
+            "课标话题",
+            Some(9),
+            false,
+            &[
+                ("自然", &[11]),
+                ("休闲", &[11]),
+                ("习俗", &[11]),
+                ("文学", &[11]),
+                ("艺术", &[11]),
+                ("科技", &[11]),
+                ("媒体", &[11]),
+            ],
+        ),
+        (
+            "表 1",
+            "课标语篇",
+            None,
+            false,
+            &[
+                ("对话", &[11]),
+                ("记叙文", &[11]),
+                ("说明文", &[11]),
+                ("应用文", &[11]),
+                ("其他", &[11]),
+            ],
+        ),
+        (
+            "图 3",
+            "课标情境",
+            None,
+            false,
+            &[("地点", &[12]), ("人物", &[12]), ("活动", &[12])],
+        ),
+        (
+            "话题 · 学业要求",
+            "课标学业要求",
+            None,
+            false,
+            &[
+                ("语言能力", &[12]),
+                ("文化意识", &[12]),
+                ("思维品质", &[12]),
+                ("学习能力", &[13]),
+            ],
+        ),
+        (
+            "话题 · 教学提示",
+            "课标教学提示",
+            None,
+            true,
+            &[("第 1 段", &[13]), ("第 2 段", &[13]), ("第 3 段", &[13])],
+        ),
+    ];
+    scopes
+        .into_iter()
+        .flat_map(|(heading, unit, grade, preparation, items)| {
+            items.iter().map(move |(item, pages)| {
+                (
+                    format!("{heading} · {item}"),
+                    unit,
+                    grade,
+                    *pages,
+                    preparation,
+                )
+            })
+        })
+}
+
+fn check_russian_compulsory_requirements(graph: &Catalog, rows: &[Requirement]) -> Result<()> {
+    let expected: Vec<_> = russian_compulsory_sections().collect();
+    ensure!(
+        graph.sources[RUSSIAN_COMPULSORY_SOURCE].url == RUSSIAN_COMPULSORY_PDF
+            && rows.len() == expected.len(),
+        "义教俄语课标目录条目或正式原件不完整"
+    );
+    let mut registered = BTreeSet::new();
+    for (row, (section, unit, grade, pages, preparation)) in rows.iter().zip(expected) {
+        let reference = format!("{RUSSIAN_COMPULSORY_PDF}#page={}", pages[0] + 7);
+        let location = if let [page] = pages {
+            format!("印刷第 {page} 页")
+        } else {
+            format!("印刷第 {}–{} 页", pages[0], pages[pages.len() - 1])
+        };
+        ensure!(
+            row.section == section
+                && row.grade == grade
+                && row.printed_pages.as_deref() == Some(pages)
+                && row.reference.as_deref() == Some(&reference)
+                && row.preparation_only == preparation
+                && row
+                    .observation
+                    .as_ref()
+                    .is_some_and(|text| !text.trim().is_empty()),
+            "义教俄语课标 {section} 的册次、原页、年级或取证方式不符"
+        );
+        let ids = row.topics.as_ref().context("义教俄语课标缺知识点清单")?;
+        ensure!(!ids.is_empty(), "义教俄语课标 {section} 无知识点");
+        for id in ids {
+            let topic = graph
+                .topics
+                .get(id)
+                .with_context(|| format!("未知俄语知识点 {id}"))?;
+            let mut placements = topic.editions.iter().filter(|placement| {
+                placement.volume == RUSSIAN_COMPULSORY_VOLUME
+                    && placement.chapter.as_deref() == Some(&row.section)
+            });
+            let placement = placements.next().context("义教俄语课标缺少原页入口")?;
+            ensure!(
+                placements.next().is_none(),
+                "义教俄语课标 {section} 的知识点 {id} 重复登记原页入口"
+            );
+            let questions = &placement.diagnostic_questions;
+            ensure!(
+                topic.subject == "俄语"
+                    && topic.band == "初中"
+                    && (7..=9).contains(&topic.grade)
+                    && grade.is_none_or(|expected| expected == topic.grade)
+                    && placement.name == RUSSIAN_COMPULSORY_EDITION
+                    && placement.unit.as_deref() == Some(unit)
+                    && placement.grade == Some(topic.grade)
+                    && placement.grade_range.is_none()
+                    && placement.band.as_deref() == Some("初中")
+                    && placement.reference.as_deref() == Some(&reference)
+                    && placement.location == location
+                    && questions.len() == 2
+                    && questions.iter().enumerate().all(|(i, q)| {
+                        row.questions.contains(q)
+                            && graph.questions.get(q).is_some_and(|question| {
+                                question.topic == *id && question.transfer == (i == 1)
+                            })
+                    }),
+                "义教俄语课标 {section} 的知识点 {id} 缺原页、同年级或配套题证"
+            );
+            registered.insert((id.as_str(), row.section.as_str()));
+        }
+        ensure!(
+            row.questions.len() == ids.len() * 2,
+            "义教俄语课标 {section} 的题证与知识点不一致"
+        );
+    }
+    ensure!(
+        graph.topics.values().all(|topic| {
+            topic
+                .editions
+                .iter()
+                .filter(|placement| placement.volume == RUSSIAN_COMPULSORY_VOLUME)
+                .all(|placement| {
+                    placement
+                        .chapter
+                        .as_deref()
+                        .is_some_and(|section| registered.remove(&(topic.id.as_str(), section)))
+                })
+        }) && registered.is_empty(),
+        "义教俄语课标对照和知识点原页入口不一致"
+    );
+    Ok(())
+}
+
 pub fn check(graph: &Catalog) -> Result<usize> {
     let integrated_practice = crate::integrated_practice::check(graph)?;
     let civics = check_subject(
@@ -6326,6 +6600,7 @@ pub fn check(graph: &Catalog) -> Result<usize> {
         "英语",
         include_str!("../content/standards/english.json"),
     )?;
+    let russian = check_subject(graph, "俄语", RUSSIAN_COMPULSORY)?;
     let chinese = check_subject(
         graph,
         "语文",
@@ -6398,6 +6673,7 @@ pub fn check(graph: &Catalog) -> Result<usize> {
         + history
         + geography
         + english
+        + russian
         + chinese
         + science
         + physics
@@ -6487,10 +6763,14 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 "moe-labor-2025" | "moe-senior-labor-plan-2025"
             ),
             "艺术" => source == "moe-arts-2025",
+            "俄语" => source == RUSSIAN_COMPULSORY_SOURCE,
             _ => true,
         };
         ensure!(current_source, "未知的{subject}修订课标来源 {source}");
         ensure!(!requirements.is_empty(), "课标 {source} 没有已登记的要求");
+        if source == RUSSIAN_COMPULSORY_SOURCE {
+            check_russian_compulsory_requirements(graph, &requirements)?;
+        }
         if source == "en-senior-2025" {
             check_senior_vocabulary_pages(graph, &requirements)?;
         }
@@ -6816,6 +7096,30 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn russian_compulsory_preserves_the_grade_eight_medicine_topic_and_cross_page_requirements() {
+        let graph = Catalog::embedded().unwrap();
+        let mut registry: BTreeMap<String, Vec<Requirement>> =
+            serde_json::from_str(RUSSIAN_COMPULSORY).unwrap();
+        let rows = registry.get_mut(RUSSIAN_COMPULSORY_SOURCE).unwrap();
+        check_russian_compulsory_requirements(&graph, rows).unwrap();
+
+        let medicine = rows
+            .iter()
+            .position(|row| row.section == "图 2 · 八年级 · 医疗")
+            .unwrap();
+        assert_eq!(rows[medicine].grade.replace(9), Some(8));
+        assert!(check_russian_compulsory_requirements(&graph, rows).is_err());
+        rows[medicine].grade = Some(8);
+
+        let inference = rows
+            .iter_mut()
+            .find(|row| row.section.ends_with("（2）归纳与推断"))
+            .unwrap();
+        assert_eq!(inference.printed_pages.replace(vec![7]), Some(vec![7, 8]));
+        assert!(check_russian_compulsory_requirements(&graph, rows).is_err());
+    }
 
     #[test]
     fn yilin_workbook_keeps_numbered_items_and_classroom_evidence() {

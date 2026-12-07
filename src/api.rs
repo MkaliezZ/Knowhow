@@ -160,6 +160,15 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             }),
         )
         .route(
+            "/api/practice/russian-compulsory-standard",
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "application/json; charset=utf-8")],
+                    crate::standards::RUSSIAN_COMPULSORY,
+                )
+            }),
+        )
+        .route(
             "/api/practice/russian-pep-grade7-upper",
             get(|| async {
                 (

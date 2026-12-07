@@ -8637,19 +8637,24 @@ fn placement_matches(
     let Some(level) = course_level else {
         if topic.subject == "俄语" {
             return additional.iter().all(|e| {
-                e.name == RUSSIAN_PEP_EDITION
-                    && matches!(
-                        (e.volume.as_str(), topic.grade, e.grade),
-                        (
-                            RUSSIAN_GRADE7_UPPER_VOLUME | RUSSIAN_GRADE7_LOWER_VOLUME,
-                            7,
-                            Some(7)
-                        ) | (
-                            RUSSIAN_GRADE8_UPPER_VOLUME | RUSSIAN_GRADE8_LOWER_VOLUME,
-                            7 | 8,
-                            Some(8)
-                        ) | (RUSSIAN_GRADE9_UPPER_VOLUME, 7..=9, Some(9))
-                    )
+                let standard_entry = e.name == stage.label
+                    && e.volume == crate::standards::RUSSIAN_COMPULSORY_VOLUME
+                    && e.grade == Some(topic.grade)
+                    && topic.band == "初中";
+                standard_entry
+                    || e.name == RUSSIAN_PEP_EDITION
+                        && matches!(
+                            (e.volume.as_str(), topic.grade, e.grade),
+                            (
+                                RUSSIAN_GRADE7_UPPER_VOLUME | RUSSIAN_GRADE7_LOWER_VOLUME,
+                                7,
+                                Some(7)
+                            ) | (
+                                RUSSIAN_GRADE8_UPPER_VOLUME | RUSSIAN_GRADE8_LOWER_VOLUME,
+                                7 | 8,
+                                Some(8)
+                            ) | (RUSSIAN_GRADE9_UPPER_VOLUME, 7..=9, Some(9))
+                        )
             });
         }
         return additional.iter().all(|placement| {

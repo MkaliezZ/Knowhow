@@ -3539,9 +3539,81 @@
     "other_subject_topic_counts_matched": 22,
     "other_subject_source_catalogs_unchanged": true
   },
+  "russian_compulsory_objectives_topics_verified": {
+    "subject": "俄语",
+    "api_path": "/api/practice/russian-compulsory-standard",
+    "edition": "义务教育俄语课程标准（2022年版）",
+    "printed_page_ranges": [
+      [
+        4,
+        8
+      ],
+      [
+        10,
+        13
+      ]
+    ],
+    "pdf_page_ranges": [
+      [
+        11,
+        15
+      ],
+      [
+        17,
+        20
+      ]
+    ],
+    "pdf_sha256": "42c9c10a4374ca9b88009a666b86c622b828050da5ebaa636e72ca026b54e1cd",
+    "curriculum_rows": 53,
+    "direct_rows": 45,
+    "preparation_rows": 8,
+    "scopes": {
+      "课标目标": 17,
+      "课标主题": 3,
+      "课标话题": 18,
+      "课标语篇": 5,
+      "课标情境": 3,
+      "课标学业要求": 4,
+      "课标教学提示": 3
+    },
+    "topics_by_guide_grade": {
+      "7": 5,
+      "8": 6,
+      "9": 7
+    },
+    "topic_placements": 152,
+    "unique_evidence_topics": 56,
+    "unique_evidence_questions": 112,
+    "new_topics": 8,
+    "new_diagnostic_questions": 16,
+    "new_links": 18,
+    "new_cross_subject_links": 4,
+    "registered_curriculum_requirements": 7177,
+    "topics": 14948,
+    "diagnostic_questions": 110036,
+    "diagnostic_ready": 14884,
+    "observation_ready": 64,
+    "links": 23614,
+    "cross_subject_links": 4707,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 14948,
+    "isolated_topics": 0,
+    "rust_tests_passed": 165,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_checks_passed": 406,
+    "http_standards_scopes_diagnosed": 53,
+    "existing_recordings_checked_in_scope_smoke": 10,
+    "legacy_sqlite_sessions_resumed": 3,
+    "edge_smoke_passed": true,
+    "other_subject_topic_counts_matched": 22,
+    "other_subject_source_catalogs_unchanged": true
+  },
   "next_focus": {
     "subject": "其他学科核对后补充俄语教材，继续全学科开发",
-    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。下阶段逐条对照义教俄语课标正文，继续核对九年级下册修订本在架书影及其他未登记册次。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
+    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。续录印刷第 13–20 页语言和文化知识，并继续核对九年级下册修订本在架书影及其他未登记册次。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
       "publisher_image_base": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image",
@@ -4252,7 +4324,224 @@
         "词汇表": 54,
         "教学案例": 94
       },
-      "next_work": "以官方文本逐项建立要求与题证的对应，保持要求的实际层级和原页。后续继续查找九年级下册修订本同版书影。"
+      "next_work": "保持要求的实际层级和原页。已接入课程目标、主题与话题；接续表 2 至表 6 的语言和文化知识，同时保留九年级下册修订本待查状态。"
+    },
+    "russian_compulsory_knowledge_and_skills_source": {
+      "verified_printed_pages": [
+        13,
+        28
+      ],
+      "verified_pdf_pages": [
+        20,
+        35
+      ],
+      "next_section": "知识",
+      "tables": {
+        "表 2": {
+          "name": "语音知识",
+          "printed_pages": [
+            14
+          ],
+          "numbered_by_grade": {
+            "7": 5,
+            "8": 5,
+            "9": 4
+          }
+        },
+        "表 3": {
+          "name": "词汇知识",
+          "printed_pages": [
+            15
+          ],
+          "numbered_by_grade": {
+            "7": 4,
+            "8": 4,
+            "9": 4
+          },
+          "required_word_count": 817
+        },
+        "表 4": {
+          "name": "语法知识",
+          "printed_pages": [
+            15,
+            16
+          ],
+          "morphology": 7,
+          "syntax": 3,
+          "grade_scope": [
+            7,
+            9
+          ]
+        },
+        "表 5": {
+          "name": "文化知识",
+          "printed_pages": [
+            18
+          ],
+          "numbered_by_grade": {
+            "7": 6,
+            "8": 6,
+            "9": 6
+          }
+        },
+        "表 6": {
+          "name": "文化专题活动",
+          "printed_pages": [
+            20
+          ],
+          "activities": 10,
+          "grade_scope": [
+            7,
+            9
+          ]
+        },
+        "表 7": {
+          "name": "言语技能",
+          "printed_pages": [
+            20,
+            21
+          ],
+          "numbered_by_grade": {
+            "7": 12,
+            "8": 12,
+            "9": 8
+          }
+        },
+        "表 8": {
+          "name": "学习策略",
+          "printed_pages": [
+            23,
+            24
+          ],
+          "numbered_by_grade": {
+            "7": 5,
+            "8": 5,
+            "9": 5
+          }
+        }
+      },
+      "academic_requirements": {
+        "语言知识": [
+          [
+            16
+          ],
+          [
+            16
+          ],
+          [
+            16
+          ],
+          [
+            16,
+            17
+          ]
+        ],
+        "文化知识": [
+          [
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19
+          ],
+          [
+            19
+          ]
+        ],
+        "言语技能": [
+          [
+            22
+          ],
+          [
+            22
+          ],
+          [
+            22
+          ],
+          [
+            22
+          ]
+        ],
+        "学习策略": [
+          [
+            24
+          ],
+          [
+            24
+          ],
+          [
+            24
+          ],
+          [
+            24
+          ]
+        ]
+      },
+      "teaching_notes": {
+        "语言知识": [
+          [
+            17
+          ],
+          [
+            17
+          ],
+          [
+            17
+          ]
+        ],
+        "文化知识": [
+          [
+            19
+          ],
+          [
+            19
+          ],
+          [
+            19
+          ]
+        ],
+        "言语技能": [
+          [
+            22
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            23
+          ]
+        ],
+        "学习策略": [
+          [
+            25
+          ],
+          [
+            25
+          ],
+          [
+            25
+          ]
+        ]
+      },
+      "student_attainment_descriptions": [
+        [
+          26
+        ],
+        [
+          26
+        ],
+        [
+          27
+        ],
+        [
+          27
+        ]
+      ],
+      "implementation_begins_printed_page": 28
     },
     "russian_grade7_lower_source": {
       "transcription_reference": "https://www.yeyulingfeng.com/wendang/91244279.html",
@@ -4419,7 +4708,7 @@
       "vocabulary_start_page": 71,
       "appendix_start_page": 75
     },
-    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。义教和高中现行课标词法附录、高中日语其余课次、俄语七下原图原音、八上原配录音及八下第 1–114 页已接入，第 43–114 页使用同版书影。九年级上册修订教材第 1–108 页全册已接入。接续义教俄语课程标准逐条对照，核对九年级下册修订本和后续册次。",
+    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。义教和高中现行课标词法附录、高中日语其余课次、俄语七下原图原音、八上原配录音及八下第 1–114 页已接入，第 43–114 页使用同版书影。九年级上册修订教材第 1–108 页全册已接入。接续义教俄语课标语言和文化知识、后续正文及五个附录，继续核对九年级下册修订本和后续册次。",
     "pending_arts_sources": "普通高中独立音乐、美术 2025 年修订全文逐条定位及各教材正文待补",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }

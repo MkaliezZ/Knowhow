@@ -156,7 +156,7 @@ async fn main() -> Result<()> {
                 standards::english_fltrp_senior_selective4(&graph)?;
             graph.check_pep_primary_appendices()?;
             println!("目录、来源、题目答案和先修关系校验通过");
-            println!("课标对照中的 {requirements} 项要求均有可用诊断题");
+            println!("课标对照中的 {requirements} 项要求及示例均有诊断题或课堂准备题");
             println!(
                 "日语与俄语：{language_topics} 个初高中知识点及课堂任务，{language_listening} 道听辨题"
             );
