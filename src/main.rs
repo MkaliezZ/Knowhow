@@ -272,7 +272,7 @@ async fn main() -> Result<()> {
                 russian_grade8_upper.glossary_placements
             );
             println!(
-                "人教版俄语八年级下册前两课：{} 个选练入口、{} 个听辨入口、{} 组活动及 {} 个编号小项、{} 项语法及提示、{} 个词项（含 {} 个主题词项）",
+                "人教版俄语八年级下册前三课：{} 个选练入口、{} 个听辨入口、{} 组活动及 {} 个编号小项、{} 项语法及提示、{} 个词项（含 {} 个主题词项）、{} 个对照作品",
                 russian_grade8_lower.placements,
                 russian_grade8_lower.listening,
                 russian_grade8_lower.exercises,
@@ -280,6 +280,7 @@ async fn main() -> Result<()> {
                 russian_grade8_lower.grammar,
                 russian_grade8_lower.words,
                 russian_grade8_lower.thematic_words,
+                russian_grade8_lower.literary_works,
             );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"

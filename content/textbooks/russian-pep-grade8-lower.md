@@ -32,4 +32,19 @@
 
 第 28 页的观测活动用机构资料登记台站、时间、摄氏度和来源。漠河阿木尔和吐鲁番三堡乡的记录来自当地公布资料。俄罗斯低温采用世界气象组织表中列出的地点和精度，高温用俄罗斯沃耶伊科夫地球物理总观象台资料。比较结论限于所选记录和资料口径。 [第 28 页活动](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/35.jpg) · [漠河记录](https://mohe.gov.cn/mohe/c101079/202408/c13_290762.shtml) · [吐鲁番记录](https://wlt.xinjiang.gov.cn/wlt/c112790/202406/53095442cd2c437bbb1d4430794fa642.shtml) · [世界气象组织极值表](https://wmo.int/sites/default/files/2024-01/Table_Extreme_Records_30Jan2024.pdf#page=3) · [俄罗斯乌塔记录](https://cc.voeikovmgo.ru/images/dokumenty/2023/cp.pdf#page=7)
 
-第 3 课印刷第 33–49 页已逐页预核，选练内容待接入。平台元数据列出的预览到印刷第 42 页。同一教材编号的公开阅读目录采用相同书影路径，已核对第 43–49 页以及第 50 页第 4 课起页、第 109 页词表起页，页序仍为印刷页加 7。 [公开阅读目录](https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/) · [第 43 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/50.jpg) · [第 49 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/56.jpg) · [第 109 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/116.jpg)
+## Уро́к 3 · 购物、动词体与第五格
+
+| 印刷页 | 活动与选练内容 |
+| --- | --- |
+| 33–35 | 从持续过程说到已经完成的结果，区分一次购买和经常购买，读整十数和中俄货币单位 |
+| 36–38 | 给收礼人用第三格，给购物同伴用单数第五格，按商品的数选择 сто́ит 和 сто́ят，按金额选择 рубль、рубля́ 或 рубле́й |
+| 39–40 | 问商品价格、购买对象和去商店的频率，听辨书店对话并交换角色 |
+| 40–43 | 阅读、听辨和复述动物故事。根据文中行为解释人物选择，再查中俄各两项动物文学作品 |
+| 43–47 | 练习六组动词体，按人匹配所购物品，补全提问，用第一人称复述送礼故事，介绍附近商店和中国礼物 |
+| 48–49 | 核对 26 个词头、86 个明列或按词尾展开的词形及副词 че́стно，给跨页的 продава́ть/прода́ть 保留两页定位 |
+
+109 个选练入口连接 55 个知识点，沿用 9 个基数词题组及 1 个契诃夫作品题组。24 组活动覆盖 63 个编号小项和 4 个内嵌小问，保留六组动词体各自从 1 开始的原书编号。10 项语法及提示可以回查到原页。新增 45 个知识点、90 道题、65 条图谱关系，其中 8 条跨学科。两个短句支持输入作答，12 段听辨为合成录音，原配录音待核对。 [第 33 页书影](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/40.jpg) · [第 43 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/50.jpg) · [第 49 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/56.jpg)
+
+货币活动查人民币元与俄罗斯卢布的官方出处。文学活动选老舍《猫》、沈石溪《狼王梦》、契诃夫《卡什坦卡》和托尔斯泰《狮子和小狗》，分别注明作者、原题与出版或馆藏来源。 [人民币单位](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_b133589d1e1c4d3ea6ac7929c23839f3.html) · [俄罗斯银行](https://www.cbr.ru/eng/cash_circulation/) · [人教社《猫》目录](https://www.pep.com.cn/products/bks/xxyw/2017/201709/201712/t20171206_1921145.shtml) · [《狼王梦》书目](https://hotbook.nbt.edu.cn/nbt/?id=13316&what=detail) · [《卡什坦卡》馆藏](https://ar.culture.ru/ru/subject/kashtanka) · [托尔斯泰全集目录](https://tolstoy.ru/online/90/91/)
+
+平台元数据预览到印刷第 42 页。第 43–49 页按同一教材编号的公开阅读目录核对同版书影，页序仍为印刷页加 7。第 4 课第 50–65 页已逐页预核，待接入选练。书后词表核到第 109 页起页。 [公开阅读目录](https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/) · [第 50 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/57.jpg) · [第 65 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/72.jpg) · [第 109 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/116.jpg)

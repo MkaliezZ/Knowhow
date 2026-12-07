@@ -432,6 +432,7 @@ pub struct RussianGrade8LowerCoverage {
     pub grammar: usize,
     pub words: usize,
     pub thematic_words: usize,
+    pub literary_works: usize,
 }
 
 struct RussianThematicLesson {
@@ -3611,8 +3612,9 @@ pub fn check_russian_grade8_lower(graph: &Catalog) -> Result<RussianGrade8LowerC
                 == Some("c9f8d95d5cefe52129e4bb3502e0702f74a7463f5ca428dcf3850ce8ea26d95f")
             && book.public_preview_count == Some(48)
             && book.image_offset == 7
-            && book.page_images.keys().copied().eq(1..=32)
-            && book.page_images.iter().all(|(page, path)| {
+            && book.page_images.keys().copied().eq(1..=42)
+            && book.facsimile_pages.keys().copied().eq(43..=49)
+            && book.page_images.iter().chain(&book.facsimile_pages).all(|(page, path)| {
                 [1, 2, 3].into_iter().any(|mirror| {
                     path == &format!(
                         "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE8_LOWER_BOOK_ID}.t/zh-CN/1771057436239/transcode/image/{}.jpg",
@@ -3620,28 +3622,32 @@ pub fn check_russian_grade8_lower(graph: &Catalog) -> Result<RussianGrade8LowerC
                     )
                 })
             })
-            && book.facsimile_pages.is_empty()
             && book.transcribed_pages.is_empty(),
         "invalid Russian Grade 8 lower volume source"
     );
-    let [travel, weather] = book.sections.as_slice() else {
-        anyhow::bail!("missing Russian Grade 8 lower travel or weather lesson");
+    let [travel, weather, shopping] = book.sections.as_slice() else {
+        anyhow::bail!("missing Russian Grade 8 lower travel, weather, or shopping lesson");
     };
     let mut placements = RussianPlacements::new();
     let (travel_ids, travel_listening) =
         check_russian_textbook_topics(graph, &book, travel, 8, &mut placements)?;
     let (weather_ids, weather_listening) =
         check_russian_textbook_topics(graph, &book, weather, 8, &mut placements)?;
+    let (shopping_ids, shopping_listening) =
+        check_russian_textbook_topics(graph, &book, shopping, 8, &mut placements)?;
     let travel = check_russian_grade8_lower_travel(travel, &travel_ids, travel_listening)?;
     let weather = check_russian_grade8_lower_weather(weather, &weather_ids, weather_listening)?;
+    let shopping =
+        check_russian_grade8_lower_shopping(shopping, &shopping_ids, shopping_listening)?;
     let coverage = RussianGrade8LowerCoverage {
         placements: placements.len(),
-        listening: travel.listening + weather.listening,
-        exercises: travel.exercises + weather.exercises,
-        subitems: travel.subitems + weather.subitems,
-        grammar: travel.grammar + weather.grammar,
-        words: travel.words + weather.words,
+        listening: travel.listening + weather.listening + shopping.listening,
+        exercises: travel.exercises + weather.exercises + shopping.exercises,
+        subitems: travel.subitems + weather.subitems + shopping.subitems,
+        grammar: travel.grammar + weather.grammar + shopping.grammar,
+        words: travel.words + weather.words + shopping.words,
         thematic_words: travel.thematic_words + weather.thematic_words,
+        literary_works: shopping.literary_works,
     };
     check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE8_LOWER_SOURCE, placements)?;
     Ok(coverage)
@@ -3878,6 +3884,7 @@ fn check_russian_grade8_lower_travel(
         grammar: lesson.grammar_items.len(),
         words: lesson.lesson_vocabulary.len(),
         thematic_words: thematic_vocabulary.len(),
+        literary_works: 0,
     })
 }
 
@@ -4077,7 +4084,317 @@ fn check_russian_grade8_lower_weather(
         grammar: lesson.grammar_items.len(),
         words: lesson.lesson_vocabulary.len(),
         thematic_words: 0,
+        literary_works: 0,
     })
+}
+
+fn check_russian_grade8_lower_shopping(
+    lesson: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+    listening: usize,
+) -> Result<RussianGrade8LowerCoverage> {
+    let expected = RussianThematicLesson {
+        unit: "购物、动词体与第五格",
+        pages: [33, 49],
+        exercises: [
+            &[34, 34],
+            &[35, 35, 36, 37, 38, 39],
+            &[40, 40, 40],
+            &[41, 42, 42, 42, 42, 43],
+            &[43, 44, 45, 45, 46, 47, 47],
+        ],
+        grammar: &[
+            ("动词的体（2）", 35),
+            ("形容词和代词单数第五格", 36),
+            ("形容词和代词单数第五格（续表）", 37),
+            ("Со свое́й подру́гой / о Пеки́не", 37),
+            ("рубль / рубля́ / рубле́й", 38),
+            ("Сто́ят до́рого. / Э́то до́рого.", 39),
+            ("большу́ю / большо́й", 40),
+            ("продаёт / прода́ст", 41),
+            ("заплати́ли и взя́ли / плати́ли и бра́ли", 41),
+            ("в тот же день", 41),
+        ],
+        vocabulary: &[
+            (
+                48,
+                &[
+                    "а́дрес",
+                    "брать/взять",
+                    "дава́ть/дать",
+                    "дари́ть/подари́ть",
+                    "два́дцать",
+                    "де́ньги",
+                    "живо́тное",
+                    "забыва́ть/забы́ть",
+                    "конфе́ты",
+                    "мочь/смочь",
+                    "наза́д",
+                    "плати́ть/заплати́ть",
+                    "приезжа́ть/прие́хать",
+                    "продава́ть/прода́ть",
+                ],
+            ),
+            (
+                49,
+                &[
+                    "пятьдеся́т",
+                    "рад",
+                    "семь",
+                    "се́мьдесят",
+                    "со́рок",
+                    "сто́ить",
+                    "три́дцать",
+                    "трина́дцать",
+                    "хозя́ин",
+                    "часы́",
+                    "че́стный",
+                    "шестьдеся́т",
+                ],
+            ),
+        ],
+        elective_words: &[],
+        expressions: &[],
+    };
+    ensure!(
+        lesson.chapter == "Уро́к 3"
+            && lesson.unit == expected.unit
+            && lesson.printed_pages == expected.pages
+            && lesson.review_groups.is_empty()
+            && lesson.appendix_vocabulary.is_empty()
+            && lesson.phonetics_items.is_empty()
+            && lesson.numerals.is_empty()
+            && lesson
+                .topics
+                .iter()
+                .map(|entry| entry.printed_page)
+                .collect::<BTreeSet<_>>()
+                .into_iter()
+                .eq(33..=49),
+        "invalid Russian Grade 8 lower shopping lesson"
+    );
+    check_russian_thematic_lesson(lesson, &expected, ids)?;
+    for term in &lesson.lesson_vocabulary {
+        let forms = match term.word.as_str() {
+            "а́дрес" => "а́дреса адреса́",
+            "брать/взять" => {
+                "беру́ берёшь беру́т брал брала́ бра́ли возьму́ возьмёшь возьму́т взял взяла́ взя́ли"
+            }
+            "дава́ть/дать" => {
+                "даю́ даёшь даю́т дам дашь даст дади́м дади́те даду́т дал дала́ да́ли"
+            }
+            "дари́ть/подари́ть" => "дарю́ да́ришь да́рят подарю́ пода́ришь пода́рят",
+            "живо́тное" => "живо́тного живо́тные",
+            "забыва́ть/забы́ть" => {
+                "забыва́ю забыва́ешь забыва́ют забу́ду забу́дешь забу́дут"
+            }
+            "мочь/смочь" => {
+                "могу́ мо́жешь мо́гут мог могла́ могли́ смогу́ смо́жешь смо́гут смог смогла́ смогли́"
+            }
+            "плати́ть/заплати́ть" => {
+                "плачу́ пла́тишь пла́тят заплачу́ запла́тишь запла́тят"
+            }
+            "приезжа́ть/прие́хать" => {
+                "приезжа́ю приезжа́ешь приезжа́ют прие́ду прие́дешь прие́дут"
+            }
+            "продава́ть/прода́ть" => {
+                "продаю́ продаёшь продаю́т прода́м прода́шь прода́ст продади́м продади́те прода́дут про́дал продала́ про́дали"
+            }
+            "рад" => "ра́да ра́ды",
+            "сто́ить" => "сто́ит сто́ят",
+            "хозя́ин" => "хозя́ина хозя́ева",
+            "часы́" => "часо́в",
+            "че́стный" => "че́стная че́стное че́стные",
+            _ => "",
+        };
+        ensure!(
+            !term.thematic
+                && term.related_form.as_deref() == (term.word == "че́стный").then_some("че́стно")
+                && term
+                    .inflected_forms
+                    .iter()
+                    .map(String::as_str)
+                    .eq(forms.split_whitespace()),
+            "invalid Russian shopping vocabulary form {}",
+            term.word
+        );
+    }
+    ensure!(
+        lesson.topics.iter().any(|entry| {
+            entry.id == "ru.pep8b-choose-russian-selling-aspect-for-stock-offer-or-completed-sale"
+                && entry.printed_page == 49
+        }),
+        "missing end of the selling word entry on page 49"
+    );
+    let subitems = check_russian_grade8_lower_shopping_activities(lesson)?;
+    let records = [
+        (
+            "ru.pep8b-identify-lao-she-cat-in-a-chinese-animal-literature-catalogue",
+            "老舍",
+            "猫",
+            "https://www.pep.com.cn/products/bks/xxyw/2017/201709/201712/t20171206_1921145.shtml",
+        ),
+        (
+            "ru.pep8b-identify-shen-wolf-king-dream-by-author-and-edition",
+            "沈石溪",
+            "狼王梦",
+            "https://hotbook.nbt.edu.cn/nbt/?id=13316&what=detail",
+        ),
+        (
+            "ru.pep8a-identify-chekhov-kashtanka-through-dog-and-lost-owner",
+            "Анто́н Па́влович Че́хов",
+            "Кашта́нка",
+            "https://ar.culture.ru/ru/subject/kashtanka",
+        ),
+        (
+            "ru.pep8b-identify-tolstoy-lion-and-dog-in-a-russian-edition-record",
+            "Лев Никола́евич Толсто́й",
+            "Лев и соба́чка",
+            "https://tolstoy.ru/online/90/91/",
+        ),
+    ];
+    ensure!(
+        lesson
+            .literary_works
+            .iter()
+            .map(|work| (
+                work.topic.as_str(),
+                work.author.as_str(),
+                work.title.as_str(),
+                work.reference.as_str()
+            ))
+            .eq(records)
+            && lesson.literary_works.iter().all(|work| {
+                work.printed_page == 43
+                    && lesson.reading_exercises[5].topics.contains(&work.topic)
+                    && lesson.topics.iter().any(|entry| {
+                        entry.id == work.topic && entry.printed_page == work.printed_page
+                    })
+            }),
+        "incomplete Russian shopping lesson animal literature references"
+    );
+    const MONEY: &str = "ru.pep8b-read-russian-shopcard-numerals-and-distinguish-yuan-from-ruble";
+    let currency_sources = [
+        "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_b133589d1e1c4d3ea6ac7929c23839f3.html",
+        "https://www.cbr.ru/eng/cash_circulation/",
+    ];
+    ensure!(
+        lesson
+            .supporting_references
+            .iter()
+            .map(|entry| (entry.topic.as_str(), entry.reference.as_str()))
+            .eq(currency_sources.into_iter().map(|url| (MONEY, url)))
+            && lesson.before_class[1]
+                .topics
+                .iter()
+                .any(|topic| topic == MONEY)
+            && lesson
+                .topics
+                .iter()
+                .any(|entry| entry.id == MONEY && entry.printed_page == 34),
+        "incomplete Russian shopping lesson currency references"
+    );
+    Ok(RussianGrade8LowerCoverage {
+        placements: lesson.topics.len(),
+        listening,
+        exercises: expected.exercises.iter().map(|group| group.len()).sum(),
+        subitems,
+        grammar: lesson.grammar_items.len(),
+        words: lesson.lesson_vocabulary.len(),
+        thematic_words: 0,
+        literary_works: lesson.literary_works.len(),
+    })
+}
+
+fn check_russian_grade8_lower_shopping_activities(
+    lesson: &RussianTextbookSection,
+) -> Result<usize> {
+    type ActivityParts = &'static [&'static [(u16, usize)]];
+    let parts: [ActivityParts; 5] = [
+        &[&[(34, 6)], &[]],
+        &[&[], &[], &[(36, 5)], &[(37, 4)], &[(38, 5)], &[]],
+        &[&[], &[(40, 5)], &[]],
+        &[&[(41, 5)], &[(42, 5)], &[], &[], &[], &[]],
+        &[
+            &[(43, 11), (44, 12)],
+            &[],
+            &[],
+            &[(46, 2)],
+            &[(46, 3)],
+            &[],
+            &[],
+        ],
+    ];
+    let aspect_groups = [
+        ("приезжа́ть/прие́хать", 4),
+        ("продава́ть/прода́ть", 3),
+        ("дава́ть/дать", 5),
+        ("забыва́ть/забы́ть", 4),
+        ("брать/взять", 4),
+        ("плати́ть/заплати́ть", 3),
+    ];
+    let labels: Vec<_> = aspect_groups
+        .into_iter()
+        .flat_map(|(cue, count)| (1..=count).map(move |number| format!("{cue} · {number})")))
+        .collect();
+    let mut total = 0;
+    for (activities, inventory) in [
+        &lesson.before_class,
+        &lesson.classroom_exercises,
+        &lesson.dialogue_exercises,
+        &lesson.reading_exercises,
+        &lesson.after_class,
+    ]
+    .into_iter()
+    .zip(parts)
+    {
+        ensure!(
+            activities.len() == inventory.len(),
+            "invalid Russian shopping activity count"
+        );
+        for (activity, pages) in activities.iter().zip(inventory) {
+            let location = (activity.printed_page, activity.number);
+            let slots = match location {
+                (34, 2) | (47, 6) => Some(2),
+                (35, 2) | (39, 6) => Some(6),
+                (43, 6) | (44, 2) | (47, 7) => Some(4),
+                (45, 3) => Some(7),
+                _ => None,
+            };
+            ensure!(
+                russian_subitems_match(activity, pages, lesson) && activity.response_slots == slots,
+                "invalid Russian shopping activity at {location:?}"
+            );
+            for (index, part) in activity.subitems.iter().enumerate() {
+                let label = (location == (43, 1)).then(|| labels[index].as_str());
+                let double_slot =
+                    location == (38, 5) || (location == (43, 1) && matches!(part.number, 15 | 20));
+                let nested: &[(u16, usize)] = match (location, part.number) {
+                    ((45, 4), 1) => &[(46, 4)],
+                    _ => &[],
+                };
+                ensure!(
+                    part.printed_label.as_deref() == label
+                        && part.response_slots == double_slot.then_some(2)
+                        && russian_exercise_parts_match(
+                            &part.subitems,
+                            nested,
+                            &activity.topics,
+                            lesson
+                        )
+                        && part.subitems.iter().all(|child| {
+                            child.printed_label.is_none()
+                                && child.response_slots.is_none()
+                                && child.subitems.is_empty()
+                        }),
+                    "invalid Russian shopping subitem at {location:?} number {}",
+                    part.number
+                );
+                total += 1 + part.subitems.len();
+            }
+        }
+    }
+    Ok(total)
 }
 
 fn check_russian_grade8_literary_works(lesson: &RussianTextbookSection) -> Result<usize> {
