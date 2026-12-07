@@ -70,6 +70,8 @@ struct JapaneseTextbookSection {
     topics: Vec<JapaneseTextbookTopic>,
     #[serde(default)]
     appendix_items: Vec<JapaneseAppendixItem>,
+    #[serde(default)]
+    vocabulary_items: Vec<JapaneseVocabularyItem>,
 }
 
 #[derive(Deserialize)]
@@ -86,7 +88,31 @@ struct JapaneseAppendixItem {
     row: u8,
 }
 
-pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize)> {
+#[derive(Deserialize)]
+struct JapaneseVocabularyItem {
+    #[serde(flatten)]
+    topic: JapaneseTextbookTopic,
+    row: u8,
+    reading: String,
+    written: Option<String>,
+    accent: Option<String>,
+    part_of_speech: String,
+    lesson: String,
+    outside_standard: bool,
+}
+
+fn japanese_vocabulary_lesson(code: &str) -> Option<String> {
+    let (lesson, table) = code.split_once('-')?;
+    let (prefix, number, last_lesson) = match lesson.strip_prefix("入门") {
+        Some(number) => ("入门", number, 3),
+        None => ("", lesson, 12),
+    };
+    let number: u8 = number.parse().ok()?;
+    ((1..=last_lesson).contains(&number) && matches!(table, "1" | "2"))
+        .then(|| format!("词汇索引 · {prefix}第 {number} 课生词表 {table}"))
+}
+
+pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize, usize)> {
     let book: JapaneseTextbook = serde_json::from_str(JAPANESE_GRADE7_GUIDANCE)?;
     let source = graph
         .sources
@@ -115,6 +141,7 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize)> {
     let mut placements = BTreeSet::new();
     let mut section_names = BTreeSet::new();
     let mut appendix_count = 0;
+    let mut vocabulary_count = 0;
     for (index, section) in book.sections.iter().enumerate() {
         let section_end = section_pages.get(index + 1).copied().unwrap_or(325);
         let unit = section.unit.as_str();
@@ -172,12 +199,87 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize)> {
             );
         }
         appendix_count += section.appendix_items.len();
-        let entries = section.topics.iter().map(|entry| (chapter, entry)).chain(
+        let vocabulary_pages: &[(u16, u8)] = if section.printed_page == 273 {
+            &[
+                (273, 20),
+                (274, 27),
+                (275, 27),
+                (276, 25),
+                (277, 26),
+                (278, 27),
+                (279, 28),
+                (280, 27),
+            ]
+        } else {
+            &[]
+        };
+        let vocabulary_positions = vocabulary_pages
+            .iter()
+            .flat_map(|&(page, count)| (1..=count).map(move |row| (page, row)));
+        ensure!(
             section
-                .appendix_items
+                .vocabulary_items
                 .iter()
-                .map(|item| (item.chapter.as_str(), &item.topic)),
+                .map(|item| (item.topic.printed_page, item.row))
+                .eq(vocabulary_positions),
+            "incomplete Japanese Grade 7 vocabulary pages in {chapter}"
         );
+        let mut vocabulary_chapters = Vec::new();
+        let mut vocabulary_topics = BTreeSet::new();
+        for item in &section.vocabulary_items {
+            let id = item.topic.id.as_str();
+            let page = item.topic.printed_page;
+            let accent_valid = match item.accent.as_deref() {
+                Some(accent) => accent.split(['/', '-']).all(|part| {
+                    part.parse::<usize>()
+                        .is_ok_and(|value| value <= item.reading.chars().count())
+                }),
+                None => item.part_of_speech == "后缀",
+            };
+            ensure!(
+                !item.reading.trim().is_empty()
+                    && item
+                        .written
+                        .as_ref()
+                        .is_none_or(|form| !form.trim().is_empty())
+                    && !item.part_of_speech.trim().is_empty()
+                    && accent_valid
+                    && section_topics.contains(id)
+                    && vocabulary_topics.insert(id),
+                "invalid Japanese Grade 7 vocabulary evidence for {id}"
+            );
+            let lesson = japanese_vocabulary_lesson(&item.lesson)
+                .with_context(|| format!("invalid vocabulary lesson code for {id}"))?;
+            vocabulary_chapters.push((format!("词汇表 · 第 {page} 页"), &item.topic));
+            vocabulary_chapters.push((lesson, &item.topic));
+        }
+        if section.printed_page == 273 {
+            ensure!(
+                section
+                    .vocabulary_items
+                    .iter()
+                    .filter(|item| item.outside_standard)
+                    .count()
+                    == 63,
+                "wrong optional vocabulary markers in Japanese Grade 7"
+            );
+        }
+        vocabulary_count += section.vocabulary_items.len();
+        let entries = section
+            .topics
+            .iter()
+            .map(|entry| (chapter, entry))
+            .chain(
+                section
+                    .appendix_items
+                    .iter()
+                    .map(|item| (item.chapter.as_str(), &item.topic)),
+            )
+            .chain(
+                vocabulary_chapters
+                    .iter()
+                    .map(|(name, item)| (name.as_str(), *item)),
+            );
         for (chapter, entry) in entries {
             let id = entry.id.as_str();
             let topic = graph.topics.get(id).context("unknown textbook topic")?;
@@ -198,7 +300,7 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize)> {
                     && with_predecessor.contains(id)
                     && !graph.questions[basic].transfer
                     && graph.questions[transfer].transfer
-                    && placements.insert((id, unit, chapter))
+                    && placements.insert((id, unit, chapter.to_owned()))
                     && topic.editions.iter().any(|edition| {
                         edition.name == book.edition
                             && edition.volume == book.volume
@@ -220,7 +322,7 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize)> {
             (edition.name == book.edition && edition.volume == book.volume).then_some((
                 topic.id.as_str(),
                 edition.unit.as_deref().unwrap_or_default(),
-                edition.chapter.as_deref().unwrap_or_default(),
+                edition.chapter.as_deref().unwrap_or_default().to_owned(),
             ))
         })
     });
@@ -238,7 +340,12 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize)> {
             }),
         "unregistered Japanese Grade 7 textbook placement"
     );
-    Ok((book.sections.len(), placements.len(), appendix_count))
+    Ok((
+        book.sections.len(),
+        placements.len(),
+        appendix_count,
+        vocabulary_count,
+    ))
 }
 
 pub fn check(graph: &Catalog) -> Result<(usize, usize)> {
