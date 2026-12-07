@@ -320,6 +320,13 @@ async fn main() -> Result<()> {
                 russian_senior_required1.elective_words,
             );
             println!(
+                "人教版高中俄语必修第一册书后词表：{} 条字母词表记录、{} 个附列词形、{} 条主题词表记录和 {} 个选练入口",
+                russian_senior_required1.alphabetical_words,
+                russian_senior_required1.alphabetical_forms,
+                russian_senior_required1.thematic_entries,
+                russian_senior_required1.appendix_placements,
+            );
+            println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );
             println!(

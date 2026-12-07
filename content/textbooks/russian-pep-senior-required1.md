@@ -1,6 +1,6 @@
 # 人教版高中俄语必修第一册逐页对照
 
-人民教育出版社普通高中俄语必修第一册四课已登记印刷第 1–83 页。印刷页加 7 对应国家平台书影。知识点建议年级保留原有定级，本册练习入口按高中十年级编排。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f22034fd-b3be-4daa-bfdd-8a9e688e0dd6&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.json)
+人民教育出版社普通高中俄语必修第一册正文及书后词表已登记印刷第 1–91 页。印刷页加 7 对应国家平台书影。知识点建议年级保留原有定级，本册练习入口按高中十年级编排。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f22034fd-b3be-4daa-bfdd-8a9e688e0dd6&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.json)
 
 ## 第 1 课 对照范围
 
@@ -54,6 +54,17 @@
 
 161 个选练入口关联 142 个知识点及 284 道去重诊断题。新增 137 个知识点、274 道题、147 条图谱关系和 20 段原创合成听辨。37 道题支持输入俄语。博物馆提到的分布信息按课堂原文取证，实际比较题提供单位、时间和参照条件。
 
-本册四课正文已接入。书后第 84–87 页总词表 143 个词项，第 88–91 页主题词表 176 个词头、短语及例句，待接入选练。教材原配录音仍待核。 [人教社配套 CD](https://www.pep.com.cn/products/dzyxn/gz/ey/202207/t20220707_1978171.shtml)
+## 书后词表
 
-在目录选择「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第一册」。可按课或其中一个栏目选练，详情中的原页入口与图谱可同时核对。
+| 印刷页 | 内容与题证 |
+|---|---|
+| [84](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/91.jpg) · [85](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/92.jpg) · [86](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/93.jpg) · [87](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/94.jpg) | 字母词表 143 个词头，含 5 个专名、9 个星标及 14 个附列词形。每个词头均可回查课内词表 |
+| [88](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/95.jpg) · [89](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/96.jpg) · [90](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/97.jpg) · [91](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/98.jpg) | 主题词表 176 条，包括 143 个词头、26 个搭配、7 个例句及 23 个星标。主题涵盖外貌、性格、学习、家庭、同学老师与学校班级、生态环境 |
+
+总词表的星标表示本教材所述的初中选学、高中要求掌握。主题词表的星标表示本教材标出的非课标词。бога́тый、всего́、шко́льный 保留原印刷课号并提供实际课内词表所在课和页码。
+
+两类词表共 329 个入口，关联 282 个知识点及 564 道去重题。新增 134 个知识点、268 道题，其中 22 道可输入俄语。新增 141 条图谱关系，其中 5 条跨学科，包含用地理观测辨认地震和洪涝、用科学解释雾、用语文组织家庭成员介绍、用数学判断生日是否已到。俄语 среда́ 在第 91 页按环境义设题，星期义仍可在原词条选练。
+
+全册正文及书后词表共 853 个选练入口。教材原配录音待核。 [人教社配套 CD](https://www.pep.com.cn/products/dzyxn/gz/ey/202207/t20220707_1978171.shtml)
+
+在目录选择「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第一册」。可按课、课内栏目、全册词汇表或主题词表选练，详情中的原页入口与图谱可同时核对。
