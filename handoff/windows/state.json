@@ -1973,21 +1973,57 @@
     "legacy_sqlite_sessions_resumed": 3,
     "edge_smoke_passed": true
   },
+  "russian_pep_grade7_upper_lesson6": {
+    "subject": "俄语",
+    "api_path": "/api/practice/russian-pep-grade7-upper",
+    "edition": "人教版义务教育俄语（2022年课标修订）",
+    "volume": "七年级上册",
+    "printed_pages": [51, 62],
+    "transcribed_printed_pages": [51, 62],
+    "transcription_reference": "https://www.yeyulingfeng.com/wendang/91244278.html",
+    "book_topics": 52,
+    "reused_topics": 17,
+    "new_topics": 35,
+    "new_diagnostic_questions": 70,
+    "before_class_exercises": 3,
+    "classroom_exercises": 18,
+    "after_class_exercises": 5,
+    "lesson_terms": 17,
+    "everyday_expressions": 1,
+    "new_audio": 22,
+    "new_links": 47,
+    "new_cross_subject_links": 6,
+    "topics": 13787,
+    "diagnostic_questions": 107714,
+    "diagnostic_ready": 13723,
+    "observation_ready": 64,
+    "links": 21976,
+    "cross_subject_links": 4522,
+    "isolated_topics": 0,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 13787,
+    "rust_tests_passed": 163,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_checks_passed": 1541,
+    "http_recordings_checked": 104,
+    "legacy_sqlite_sessions_resumed": 3,
+    "edge_smoke_passed": true
+  },
   "next_focus": {
     "subject": "其他学科核对后补充俄语教材，继续全学科开发",
-    "remaining_work": "优先接续俄语七年级上册印刷第 51–62 页第 6 课，再核对第 7 课自测、词汇表及附录。保留可核查的页码来源，区分国家平台原图与公开转写。体育、艺术的版本缺口和其他外语入门教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。",
-    "russian_grade7_lesson6_source": {
-      "printed_pages": [51, 62],
-      "transcribed_printed_pages": [51, 62],
-      "transcription_references": [
-        "https://www.yeyulingfeng.com/wendang/91244278.html"
-      ],
-      "before_class_exercises": 3,
-      "classroom_exercises": 18,
-      "after_class_exercises": 5,
+    "remaining_work": "优先接续俄语七年级上册第 7 课印刷第 63–70 页自测，再核对第 71 页起的词汇表和第 75 页起的附录。保留可核查的页码来源，区分国家平台原图与公开转写。体育、艺术的版本缺口和其他外语入门教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。",
+    "russian_grade7_lesson7_source": {
+      "printed_pages": [63, 70],
+      "transcribed_printed_pages": [63, 70],
+      "transcription_reference": "https://www.yeyulingfeng.com/wendang/91244278.html",
+      "review_domains": ["拼读", "语调", "书写", "听力", "观察与交际", "记忆"],
+      "numbered_exercises_by_domain": [5, 3, 2, 1, 3, 2],
+      "lesson_vocabulary_pages": [69, 70],
       "lesson_terms": 17,
-      "everyday_expressions": 1,
-      "topics_to_register": "ш、ж、ч、щ、ц、ъ，清辅音前的浊辅音清化，что、кто、чей 及其性数形式，наш／ваш 的归属问答，家庭介绍，晚间问候及中俄手工艺。"
+      "topics_to_register": "六个自测分项，保留各自的练习编号与页码。复用前六课知识点，补充听写分类、情境辨认、单音节词的字母计数、人名拼写、字母表顺序及节律记忆。情境原图与原录音仍需核实。"
     },
     "source_index": "https://www.ictr.edu.cn/download_center/put.html",
     "japanese_grade8_platform_metadata": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/03cb4808-674d-422d-b813-4afa8130c6a0.json",
@@ -2062,7 +2098,7 @@
       "vocabulary_start_page": 71,
       "appendix_start_page": 75
     },
-    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册前五课已对照印刷第 1–50 页登记，包含原图及标注来源的公开转写。义教和高中现行课标词法附录、高中日语其余课次、俄语七上其余课次及其他册次仍要核对。",
+    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册六课语音学习正文已对照印刷第 1–62 页登记，包含原图及标注来源的公开转写。义教和高中现行课标词法附录、高中日语其余课次、俄语七上其余课次及其他册次仍要核对。",
     "pending_arts_sources": "普通高中独立音乐、美术 2025 年修订全文逐条定位及各教材正文待补",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }

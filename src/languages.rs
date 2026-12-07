@@ -2095,7 +2095,7 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usiz
                     "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE7_UPPER_BOOK_ID}.t/"
                 ))) && path.ends_with(&format!("/transcode/image/{}.jpg", page + book.image_offset))
             })
-            && book.transcribed_pages.keys().copied().eq(43..=50)
+            && book.transcribed_pages.keys().copied().eq(43..=62)
             && book.transcribed_pages.values().all(|path| {
                 path.strip_prefix(RUSSIAN_GRADE7_UPPER_TRANSCRIPT)
                     .is_some_and(|fragment| !fragment.is_empty() && !fragment.chars().any(char::is_whitespace))
@@ -2104,8 +2104,8 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usiz
                 == book.transcribed_pages.len(),
         "invalid Russian Grade 7 upper volume source"
     );
-    let [first, second, third, fourth, fifth] = book.sections.as_slice() else {
-        anyhow::bail!("expected the first five Russian Grade 7 lessons");
+    let [first, second, third, fourth, fifth, sixth] = book.sections.as_slice() else {
+        anyhow::bail!("expected the first six Russian Grade 7 lessons");
     };
     let mut placements = BTreeSet::new();
     let mut listening = 0;
@@ -2252,6 +2252,38 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usiz
                 "Меня́ зову́т…",
                 "Извини́ (-те)!",
             ][..],
+        ),
+        (
+            sixth,
+            "Уро́к 6",
+            [51, 62],
+            [
+                &[52, 52, 52][..],
+                &[
+                    53, 54, 54, 54, 55, 55, 55, 56, 56, 56, 57, 57, 58, 58, 58, 59, 59, 59,
+                ][..],
+                &[60, 60, 60, 60, 61][..],
+            ],
+            &[
+                "ба́бушка",
+                "ваш",
+                "ве́чер",
+                "де́душка",
+                "журна́л",
+                "ключ",
+                "ло́жка",
+                "наш",
+                "о́вощи",
+                "очки́",
+                "ру́чка",
+                "социали́зм",
+                "това́рищ",
+                "уче́бник",
+                "цветы́",
+                "что",
+                "шко́ла",
+            ][..],
+            &["До́брый ве́чер!"][..],
         ),
     ] {
         ensure!(
