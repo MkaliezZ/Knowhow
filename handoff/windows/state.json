@@ -2340,9 +2340,51 @@
     "legacy_sqlite_sessions_resumed": 3,
     "edge_smoke_passed": true
   },
+  "russian_pep_grade7_lower_lesson7": {
+    "subject": "俄语",
+    "api_path": "/api/practice/russian-pep-grade7-lower",
+    "edition": "人教版义务教育俄语（2022年课标修订）",
+    "volume": "七年级下册",
+    "printed_pages": [84, 91],
+    "transcription_reference": "https://www.yeyulingfeng.com/wendang/91244279.html",
+    "lesson_placements": 58,
+    "unique_topics": 45,
+    "lesson_listening_placements": 8,
+    "review_activities_by_group": [3, 2, 2, 2, 3],
+    "numbered_review_subitems": 66,
+    "lesson_terms": 14,
+    "lesson_terms_by_page": {"90": 9, "91": 5},
+    "new_topics": 26,
+    "new_diagnostic_questions": 52,
+    "new_typed_sentence_questions": 3,
+    "new_audio": 14,
+    "new_links": 37,
+    "new_cross_subject_links": 4,
+    "all_seven_lessons_placements": 367,
+    "all_seven_lessons_unique_topics": 271,
+    "all_seven_lessons_listening_placements": 46,
+    "topics": 14059,
+    "diagnostic_questions": 108258,
+    "diagnostic_ready": 13995,
+    "observation_ready": 64,
+    "links": 22323,
+    "cross_subject_links": 4556,
+    "isolated_topics": 0,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 14059,
+    "rust_tests_passed": 163,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_checks_passed": 2153,
+    "http_recordings_checked": 82,
+    "legacy_sqlite_sessions_resumed": 3,
+    "edge_smoke_passed": true
+  },
   "next_focus": {
     "subject": "其他学科核对后补充俄语教材，继续全学科开发",
-    "remaining_work": "接续俄语七年级下册第 7 课自测印刷第 84–91 页，再补第 92–96 页的全册词汇表和第 97 页的基数词、序数词表。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–83 页均使用公开转写，原图和原音待复核。",
+    "remaining_work": "接续俄语七年级下册第 92–96 页的全册词汇表和第 97 页的基数词、序数词表，随后核对八年级上册国家平台书影和印刷目录。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–91 页均使用公开转写，原图和原音待复核。",
     "russian_grade7_lower_source": {
       "transcription_reference": "https://www.yeyulingfeng.com/wendang/91244279.html",
       "lesson_start_pages": [1, 15, 29, 43, 57, 70, 84],
@@ -2412,8 +2454,15 @@
         "ilya_repin": "https://rah.ru/the_academy_today/the_members_of_the_academie/member.php?ID=53193"
       },
       "vocabulary_appendix_printed_pages": [92, 96],
-      "source_status": "已登记前六课。第七课各组起页及印刷第 84–97 页的公开转写已定位。国家平台原图和录音待核。"
+      "vocabulary_appendix_rows_by_page": [27, 25, 32, 31, 21],
+      "vocabulary_appendix_pairs_to_lesson_rows": 136,
+      "vocabulary_appendix_normalization": "第 92 页词头 два 对应第三课同列的 два, две。书后词表仍保留其原词头形式和选学星标。",
+      "numerals_appendix_cardinal_values": 29,
+      "numerals_appendix_ordinal_values": 10,
+      "source_status": "已登记印刷第 1–91 页。第 92–97 页的公开转写已定位，136 个书后词头已与课内词表预对齐。国家平台原图和录音待核。"
     },
+    "russian_grade8_upper_platform_metadata": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/d4bc29ea-c198-8bee-74af-976be2d7ce60.json",
+    "russian_grade8_upper_platform_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d4bc29ea-c198-8bee-74af-976be2d7ce60&catalogType=tchMaterial&subCatalog=tchMaterial",
     "source_index": "https://www.ictr.edu.cn/download_center/put.html",
     "japanese_grade8_platform_metadata": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/03cb4808-674d-422d-b813-4afa8130c6a0.json",
     "japanese_grade8_contents_verified": {
@@ -2487,7 +2536,7 @@
       "vocabulary_start_page": 71,
       "appendix_start_page": 75
     },
-    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记前六课第 1–83 页。义教和高中现行课标词法附录、高中日语其余课次、俄语七下第七课、附录及后续册次仍要核对。",
+    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记正文与自测第 1–91 页。义教和高中现行课标词法附录、高中日语其余课次、俄语七下附录及后续册次仍要核对。",
     "pending_arts_sources": "普通高中独立音乐、美术 2025 年修订全文逐条定位及各教材正文待补",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }
