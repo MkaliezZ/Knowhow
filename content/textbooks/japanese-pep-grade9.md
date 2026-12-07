@@ -118,6 +118,24 @@
 
 第三单元共 544 个选练入口、221 个去重知识点及 442 道去重题。九年级前三个单元共 **1,803 个选练入口、715 个去重知识点及 1,430 道去重题**，其中已对齐附录的课内词项有 506 个。
 
-## 待续原页
+## 第四单元正文与单元小结
 
-第四单元「探索未来」从印刷第 159 页开始，接续第 10–12 课、单元小结与相应词表，其后核对全册附录。 [第四单元首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/166.jpg)
+三课和小结覆盖印刷第 159–210 页，按活动和练习定位原页。71 个选练入口关联 54 个去重知识点和 108 道去重题，含 15 项编号语法讲解、23 组编号练习和 16 个听辨分项。新增 53 个知识点、106 道原创题、32 段合成录音和 58 条图谱关系。
+
+| 课次 | 印刷原页 | 选练入口 | 课堂取证 |
+| --- | ---: | ---: | --- |
+| 第 10 课 ハイブリッド稲の父 | [159–172](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/166.jpg) | 16 | 根据人物身份、时间线和具体事迹，准备约180字日语短讲。 |
+| 第 11 课 動物たちの桃源郷 | [173–186](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/180.jpg) | 14 | 展板明确保护区位置、物种、行动及观察结果，并说明资料出处。 |
+| 第 12 课 北斗衛星測位システム | [187–200](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/194.jpg) | 14 | 调查表区分使用场景、功能、实际帮助和结论适用范围。 |
+| 第四单元小结 | [201–210](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/208.jpg) | 27 | 对照词形和语篇关系，向机器人设计者回复约180字日语邮件。 |
+
+| 教材练习 | 印刷原页 | 听辨分项 |
+| --- | ---: | --- |
+| 第 10 课练习 4 | [171](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/178.jpg) | 4 项，判断让步前提及最后做出的选择 |
+| 第 11 课练习 5 | [185](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/192.jpg) | 4 项，辨认约数、数量下限及单位 |
+| 第 12 课练习 1 | [198](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/205.jpg) | 4 项，比较同一话题的两个方面 |
+| 小结综合练习 1 | [205](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/212.jpg) | 4 项，推断地点，判断交通方式、馆藏数量和未完成的活动 |
+
+听辨每项各有一段独立编写的基础和迁移录音。小结第 203–204 页重用 17 个课内入口，并加入词形和连接词的对照练习。依据适应特点、地图方向和数据记录练习解读保护区及科技应用，四条跨学科关系可从图谱两端查看。 [词形原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/210.jpg) · [语法小结原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/211.jpg)
+
+九年级全册当前有 **1,874 个选练入口、768 个去重知识点及 1,536 道去重题**。四个单元正文和小结均已登记，前三个单元有 506 个课内词项已对齐附录。接续印刷第 166、172、180、186、194、200 页的六张课内词表及其附录原页。随后继续核对第 211 页起的录音文字及全册附录。
