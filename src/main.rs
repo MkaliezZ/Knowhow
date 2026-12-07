@@ -31,6 +31,7 @@ async fn main() -> Result<()> {
             let japanese_senior_required1 = languages::check_japanese_senior_required1(&graph)?;
             let russian_grade7_upper = languages::check_russian_grade7_upper(&graph)?;
             let russian_grade7_lower = languages::check_russian_grade7_lower(&graph)?;
+            let russian_grade8_upper = languages::check_russian_grade8_upper(&graph)?;
             let chinese_teaching_guidance = standards::chinese_teaching_guidance()?;
             let [
                 chinese_primary_grade1_upper,
@@ -254,6 +255,15 @@ async fn main() -> Result<()> {
                 russian_grade7_lower.glossary_forms,
                 russian_grade7_lower.glossary_placements,
                 russian_grade7_lower.numerals
+            );
+            println!(
+                "人教版俄语八年级上册第 1 课：{} 个选练入口、{} 个听辨入口、{} 组活动及 {} 个编号小项、{} 项语法及提示、{} 个词项",
+                russian_grade8_upper.placements,
+                russian_grade8_upper.listening,
+                russian_grade8_upper.exercises,
+                russian_grade8_upper.subitems,
+                russian_grade8_upper.grammar,
+                russian_grade8_upper.words
             );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"

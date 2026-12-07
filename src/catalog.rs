@@ -1465,6 +1465,13 @@ mod tests {
     use super::*;
 
     #[test]
+    fn russian_grade8_textbook_keeps_curriculum_evidence_for_shared_topics() {
+        let graph = Catalog::embedded().unwrap();
+        crate::languages::check(&graph).unwrap();
+        crate::languages::check_russian_grade8_upper(&graph).unwrap();
+    }
+
+    #[test]
     fn coverage_counts_shared_successors_in_one_weak_component() {
         let mut content: Content =
             serde_json::from_str(include_str!("../content/curriculum.json")).unwrap();

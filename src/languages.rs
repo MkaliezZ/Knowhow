@@ -17,6 +17,8 @@ pub const RUSSIAN_GRADE7_UPPER_GUIDANCE: &str =
     include_str!("../content/practice/russian-pep-grade7-upper.json");
 pub const RUSSIAN_GRADE7_LOWER_GUIDANCE: &str =
     include_str!("../content/practice/russian-pep-grade7-lower.json");
+pub const RUSSIAN_GRADE8_UPPER_GUIDANCE: &str =
+    include_str!("../content/practice/russian-pep-grade8-upper.json");
 
 const JAPANESE_PEP_EDITION: &str = "人教版义务教育日语（2022年课标修订）";
 const JAPANESE_GRADE7_VOLUME: &str = "七年级全一册";
@@ -37,6 +39,9 @@ const RUSSIAN_GRADE7_UPPER_TRANSCRIPT: &str =
 const RUSSIAN_GRADE7_LOWER_VOLUME: &str = "七年级下册";
 const RUSSIAN_GRADE7_LOWER_SOURCE: &str = "ru-pep-grade7-lower";
 const RUSSIAN_GRADE7_LOWER_TRANSCRIPT: &str = "https://www.yeyulingfeng.com/wendang/91244279.html";
+const RUSSIAN_GRADE8_UPPER_VOLUME: &str = "八年级上册";
+const RUSSIAN_GRADE8_UPPER_SOURCE: &str = "ru-pep-grade8-upper";
+const RUSSIAN_GRADE8_UPPER_BOOK_ID: &str = "d4bc29ea-c198-8bee-74af-976be2d7ce60";
 const RUSSIAN_GRADE7_UPPER_PHONETICS: [&str; 9] = [
     "字母",
     "音",
@@ -274,7 +279,7 @@ pub struct JapaneseSeniorRequired1Coverage {
 }
 
 #[derive(Deserialize)]
-struct RussianGrade7Book {
+struct RussianTextbook {
     edition: String,
     volume: String,
     reference: String,
@@ -375,7 +380,16 @@ pub struct RussianGrade7LowerCoverage {
     pub glossary_forms: usize,
 }
 
-struct RussianGrade7LowerLesson {
+pub struct RussianGrade8UpperCoverage {
+    pub placements: usize,
+    pub listening: usize,
+    pub exercises: usize,
+    pub subitems: usize,
+    pub grammar: usize,
+    pub words: usize,
+}
+
+struct RussianThematicLesson {
     unit: &'static str,
     pages: [u16; 2],
     exercises: [&'static [u16]; 5],
@@ -2206,7 +2220,7 @@ pub fn check_japanese_senior_required1(graph: &Catalog) -> Result<JapaneseSenior
 }
 
 pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<RussianGrade7UpperCoverage> {
-    let book: RussianGrade7Book = serde_json::from_str(RUSSIAN_GRADE7_UPPER_GUIDANCE)?;
+    let book: RussianTextbook = serde_json::from_str(RUSSIAN_GRADE7_UPPER_GUIDANCE)?;
     let source = graph
         .sources
         .get(RUSSIAN_GRADE7_UPPER_SOURCE)
@@ -2452,7 +2466,8 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<RussianGrade7UpperC
             lesson.chapter == chapter && lesson.printed_pages == pages,
             "invalid Russian Grade 7 upper volume lesson {chapter}"
         );
-        let (ids, listening) = check_russian_grade7_topics(graph, &book, lesson, &mut placements)?;
+        let (ids, listening) =
+            check_russian_textbook_topics(graph, &book, lesson, 7, &mut placements)?;
         check_russian_grade7_lesson(
             lesson,
             &ids,
@@ -2467,17 +2482,17 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<RussianGrade7UpperC
     coverage.lesson_placements = placements.len();
     check_russian_grade7_appendices(&book.sections[..7], glossary, phonetics)?;
     for section in [glossary, phonetics] {
-        check_russian_grade7_topics(graph, &book, section, &mut placements)?;
+        check_russian_textbook_topics(graph, &book, section, 7, &mut placements)?;
     }
     coverage.glossary_words = glossary.appendix_vocabulary.len();
     coverage.glossary_placements = glossary.topics.len();
     coverage.phonetics_items = phonetics.phonetics_items.len();
-    check_russian_grade7_placements(graph, &book, RUSSIAN_GRADE7_UPPER_SOURCE, placements)?;
+    check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE7_UPPER_SOURCE, placements)?;
     Ok(coverage)
 }
 
 pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerCoverage> {
-    let book: RussianGrade7Book = serde_json::from_str(RUSSIAN_GRADE7_LOWER_GUIDANCE)?;
+    let book: RussianTextbook = serde_json::from_str(RUSSIAN_GRADE7_LOWER_GUIDANCE)?;
     let source = graph
         .sources
         .get(RUSSIAN_GRADE7_LOWER_SOURCE)
@@ -2505,7 +2520,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
         "invalid Russian Grade 7 lower volume source"
     );
     let lessons = [
-        RussianGrade7LowerLesson {
+        RussianThematicLesson {
             unit: "结识",
             pages: [1, 14],
             exercises: [
@@ -2550,7 +2565,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
             elective_words: &["однокла́ссник"],
             expressions: &[("Дава́йте познако́мимся!", 9), ("О́чень прия́тно!", 9)],
         },
-        RussianGrade7LowerLesson {
+        RussianThematicLesson {
             unit: "家庭",
             pages: [15, 28],
             exercises: [
@@ -2593,7 +2608,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
             elective_words: &[],
             expressions: &[],
         },
-        RussianGrade7LowerLesson {
+        RussianThematicLesson {
             unit: "亲属与数量",
             pages: [29, 42],
             exercises: [
@@ -2640,7 +2655,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
             elective_words: &["холоди́льник"],
             expressions: &[],
         },
-        RussianGrade7LowerLesson {
+        RussianThematicLesson {
             unit: "学校",
             pages: [43, 56],
             exercises: [
@@ -2697,7 +2712,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
             elective_words: &[],
             expressions: &[],
         },
-        RussianGrade7LowerLesson {
+        RussianThematicLesson {
             unit: "城市",
             pages: [57, 69],
             exercises: [
@@ -2744,7 +2759,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
             elective_words: &[],
             expressions: &[],
         },
-        RussianGrade7LowerLesson {
+        RussianThematicLesson {
             unit: "交通",
             pages: [70, 83],
             exercises: [
@@ -2823,8 +2838,9 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
             "invalid Russian Grade 7 lower volume lesson {}",
             lesson.chapter
         );
-        let (ids, listening) = check_russian_grade7_topics(graph, &book, lesson, &mut placements)?;
-        check_russian_grade7_lower_section(lesson, &expected, &ids)?;
+        let (ids, listening) =
+            check_russian_textbook_topics(graph, &book, lesson, 7, &mut placements)?;
+        check_russian_thematic_lesson(lesson, &expected, &ids)?;
         coverage.listening += listening;
         coverage.exercises += expected
             .exercises
@@ -2835,7 +2851,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
         coverage.words += lesson.lesson_vocabulary.len();
     }
     let (review_ids, review_listening) =
-        check_russian_grade7_topics(graph, &book, review, &mut placements)?;
+        check_russian_textbook_topics(graph, &book, review, 7, &mut placements)?;
     coverage.exercises += check_russian_grade7_lower_review(review, &review_ids)?;
     coverage.listening += review_listening;
     coverage.words += review.lesson_vocabulary.len();
@@ -2870,7 +2886,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
     )?;
     check_russian_grade7_lower_numerals(numerals)?;
     for section in [glossary, numerals] {
-        check_russian_grade7_topics(graph, &book, section, &mut placements)?;
+        check_russian_textbook_topics(graph, &book, section, 7, &mut placements)?;
     }
     coverage.glossary_words = glossary.appendix_vocabulary.len();
     coverage.glossary_forms = glossary
@@ -2880,7 +2896,146 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
         .count();
     coverage.glossary_placements = glossary.topics.len();
     coverage.numerals = numerals.numerals.len();
-    check_russian_grade7_placements(graph, &book, RUSSIAN_GRADE7_LOWER_SOURCE, placements)?;
+    check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE7_LOWER_SOURCE, placements)?;
+    Ok(coverage)
+}
+
+pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperCoverage> {
+    let book: RussianTextbook = serde_json::from_str(RUSSIAN_GRADE8_UPPER_GUIDANCE)?;
+    let source = graph
+        .sources
+        .get(RUSSIAN_GRADE8_UPPER_SOURCE)
+        .context("missing Russian Grade 8 upper volume source")?;
+    ensure!(
+        book.edition == RUSSIAN_PEP_EDITION
+            && book.volume == RUSSIAN_GRADE8_UPPER_VOLUME
+            && book.reference == source.url
+            && book.reference == format!("https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId={RUSSIAN_GRADE8_UPPER_BOOK_ID}&catalogType=tchMaterial&subCatalog=tchMaterial")
+            && book.image_offset == 7
+            && book.page_images.keys().copied().eq(1..=14)
+            && book.page_images.iter().all(|(page, path)| {
+                [1, 2, 3].into_iter().any(|mirror| path.starts_with(&format!(
+                    "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE8_UPPER_BOOK_ID}.t/"
+                ))) && path.ends_with(&format!("/transcode/image/{}.jpg", page + book.image_offset))
+            })
+            && book.transcribed_pages.is_empty(),
+        "invalid Russian Grade 8 upper volume source"
+    );
+    let [lesson] = book.sections.as_slice() else {
+        anyhow::bail!("invalid Russian Grade 8 upper volume lesson count");
+    };
+    let expected = RussianThematicLesson {
+        unit: "过去时与体育",
+        pages: [1, 14],
+        exercises: [
+            &[2, 2],
+            &[4, 4, 5, 6, 6, 7],
+            &[8, 8, 8],
+            &[9, 9, 9, 10, 10],
+            &[10, 11, 11, 11, 12, 12, 13],
+        ],
+        grammar: &[
+            ("动词过去时", 3),
+            ("игра́ть в + 第四格", 3),
+            ("по́сле + 第二格", 4),
+            ("быть 表示「在」", 5),
+            ("быть 表示「有」", 6),
+        ],
+        vocabulary: &[
+            (
+                13,
+                &["баскетбо́л", "быть", "весь", "ви́деть/уви́деть", "волейбо́л"],
+            ),
+            (
+                14,
+                &[
+                    "вчера́",
+                    "год",
+                    "жизнь",
+                    "игра́ть",
+                    "площа́дка",
+                    "по́сле",
+                    "пото́м",
+                    "разгова́ривать",
+                    "ра́ньше",
+                    "сего́дня",
+                    "смотре́ть/посмотре́ть",
+                    "соревнова́ние",
+                    "спорт",
+                    "тепе́рь",
+                    "физкульту́ра",
+                    "фильм",
+                    "футбо́л",
+                    "ша́хматы",
+                    "хокке́й",
+                ],
+            ),
+        ],
+        elective_words: &["хокке́й"],
+        expressions: &[],
+    };
+    ensure!(
+        lesson.chapter == "Уро́к 1"
+            && lesson.unit == expected.unit
+            && lesson.printed_pages == expected.pages
+            && lesson.review_groups.is_empty()
+            && lesson.appendix_vocabulary.is_empty()
+            && lesson.phonetics_items.is_empty()
+            && lesson.numerals.is_empty(),
+        "invalid Russian Grade 8 upper volume thematic lesson"
+    );
+    let mut placements = RussianPlacements::new();
+    let (ids, listening) = check_russian_textbook_topics(graph, &book, lesson, 8, &mut placements)?;
+    check_russian_thematic_lesson(lesson, &expected, &ids)?;
+    type ActivityParts = &'static [&'static [(u16, usize)]];
+    let subitem_pages: [ActivityParts; 5] = [
+        &[&[(2, 6)], &[]],
+        &[&[], &[(4, 6)], &[], &[(6, 4)], &[(6, 2), (7, 4)], &[(7, 6)]],
+        &[&[], &[(8, 4)], &[]],
+        &[&[(9, 5)], &[(9, 5)], &[], &[(10, 2)], &[]],
+        &[
+            &[(10, 8), (11, 8)],
+            &[(11, 4)],
+            &[],
+            &[],
+            &[(12, 5)],
+            &[],
+            &[(13, 3)],
+        ],
+    ];
+    let mut subitems = 0;
+    for (activities, parts) in [
+        &lesson.before_class,
+        &lesson.classroom_exercises,
+        &lesson.dialogue_exercises,
+        &lesson.reading_exercises,
+        &lesson.after_class,
+    ]
+    .into_iter()
+    .zip(subitem_pages)
+    {
+        ensure!(
+            activities.len() == parts.len(),
+            "invalid Russian Grade 8 upper activity inventory"
+        );
+        for (exercise, pages) in activities.iter().zip(parts) {
+            ensure!(
+                russian_subitems_match(exercise, pages, lesson),
+                "invalid Russian Grade 8 upper activity part on page {}",
+                exercise.printed_page
+            );
+            subitems += exercise.subitems.len();
+        }
+    }
+    let coverage = RussianGrade8UpperCoverage {
+        placements: placements.len(),
+        listening,
+        exercises: expected.exercises.iter().map(|pages| pages.len()).sum(),
+        subitems,
+        grammar: lesson.grammar_items.len(),
+        words: lesson.lesson_vocabulary.len(),
+    };
+    check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE8_UPPER_SOURCE, placements)?;
     Ok(coverage)
 }
 
@@ -2888,7 +3043,7 @@ fn check_russian_grade7_lower_review(
     review: &RussianTextbookSection,
     ids: &BTreeSet<&str>,
 ) -> Result<usize> {
-    let main = RussianGrade7LowerLesson {
+    let main = RussianThematicLesson {
         unit: "综合自测",
         pages: [84, 91],
         exercises: [&[]; 5],
@@ -2922,7 +3077,7 @@ fn check_russian_grade7_lower_review(
             && review.numerals.is_empty(),
         "invalid Russian Grade 7 lower volume review"
     );
-    check_russian_grade7_lower_section(review, &main, ids)?;
+    check_russian_thematic_lesson(review, &main, ids)?;
 
     // Each entry records the start page and the original numbered subitems per page.
     type ReviewActivities = &'static [(u16, &'static [(u16, usize)])];
@@ -2952,22 +3107,8 @@ fn check_russian_grade7_lower_review(
             "invalid Russian Grade 7 lower review group {title}"
         );
         for (exercise, (_, subitem_pages)) in group.exercises.iter().zip(activities) {
-            let expected_pages = subitem_pages
-                .iter()
-                .flat_map(|(page, count)| std::iter::repeat_n(*page, *count));
             ensure!(
-                exercise
-                    .subitems
-                    .iter()
-                    .map(|part| part.printed_page)
-                    .eq(expected_pages)
-                    && exercise.subitems.iter().enumerate().all(|(index, part)| {
-                        usize::from(part.number) == index + 1
-                            && exercise.topics.contains(&part.topic)
-                            && review.topics.iter().any(|entry| {
-                                entry.id == part.topic && entry.printed_page == part.printed_page
-                            })
-                    }),
+                russian_subitems_match(exercise, subitem_pages, review),
                 "invalid Russian Grade 7 lower review part in {title} exercise {}",
                 exercise.number
             );
@@ -2975,6 +3116,29 @@ fn check_russian_grade7_lower_review(
         total += activities.len();
     }
     Ok(total)
+}
+
+fn russian_subitems_match(
+    exercise: &RussianExercise,
+    pages: &[(u16, usize)],
+    section: &RussianTextbookSection,
+) -> bool {
+    let expected = pages
+        .iter()
+        .flat_map(|(page, count)| std::iter::repeat_n(*page, *count));
+    exercise
+        .subitems
+        .iter()
+        .map(|part| part.printed_page)
+        .eq(expected)
+        && exercise.subitems.iter().enumerate().all(|(index, part)| {
+            usize::from(part.number) == index + 1
+                && exercise.topics.contains(&part.topic)
+                && section
+                    .topics
+                    .iter()
+                    .any(|entry| entry.id == part.topic && entry.printed_page == part.printed_page)
+        })
 }
 
 fn check_russian_grade7_lower_numerals(section: &RussianTextbookSection) -> Result<()> {
@@ -3020,9 +3184,9 @@ fn check_russian_grade7_lower_numerals(section: &RussianTextbookSection) -> Resu
     Ok(())
 }
 
-fn check_russian_grade7_lower_section(
+fn check_russian_thematic_lesson(
     lesson: &RussianTextbookSection,
-    expected: &RussianGrade7LowerLesson,
+    expected: &RussianThematicLesson,
     ids: &BTreeSet<&str>,
 ) -> Result<()> {
     for (groups, pages) in [
@@ -3089,9 +3253,9 @@ fn check_russian_grade7_lower_section(
     Ok(())
 }
 
-fn check_russian_grade7_placements<'a>(
+fn check_russian_textbook_placements<'a>(
     graph: &'a Catalog,
-    book: &RussianGrade7Book,
+    book: &RussianTextbook,
     source: &str,
     mut placements: RussianPlacements<'a>,
 ) -> Result<()> {
@@ -3112,7 +3276,7 @@ fn check_russian_grade7_placements<'a>(
                         chapter,
                         page
                     ))),
-                "unregistered or duplicate Russian Grade 7 placement for {} in {}",
+                "unregistered or duplicate Russian textbook placement for {} in {}",
                 topic.id,
                 book.volume
             );
@@ -3120,23 +3284,24 @@ fn check_russian_grade7_placements<'a>(
         }
         ensure!(
             registered || topic.source != source,
-            "no Russian Grade 7 placement for {} in {}",
+            "no Russian textbook placement for {} in {}",
             topic.id,
             book.volume
         );
     }
     ensure!(
         placements.is_empty(),
-        "missing Russian Grade 7 placements in {}",
+        "missing Russian textbook placements in {}",
         book.volume
     );
     Ok(())
 }
 
-fn check_russian_grade7_topics<'a>(
+fn check_russian_textbook_topics<'a>(
     graph: &Catalog,
-    book: &'a RussianGrade7Book,
+    book: &'a RussianTextbook,
     section: &'a RussianTextbookSection,
+    grade: u8,
     placements: &mut RussianPlacements<'a>,
 ) -> Result<(BTreeSet<&'a str>, usize)> {
     let [first_page, last_page] = section.printed_pages;
@@ -3144,7 +3309,7 @@ fn check_russian_grade7_topics<'a>(
         !section.activity.trim().is_empty()
             && !section.evidence.trim().is_empty()
             && !section.topics.is_empty(),
-        "invalid Russian Grade 7 textbook section {}",
+        "invalid Russian textbook section {}",
         section.chapter
     );
     let mut ids = BTreeSet::new();
@@ -3176,7 +3341,7 @@ fn check_russian_grade7_topics<'a>(
             (first_page..=last_page).contains(&page)
                 && placements.insert((id, section.chapter.as_str(), path.as_str()))
                 && topic.subject == "俄语"
-                && topic.grade == 7
+                && (7..=grade).contains(&topic.grade)
                 && graph.prerequisites(id).next().is_some()
                 && !basic.transfer
                 && transfer.transfer
@@ -3187,7 +3352,7 @@ fn check_russian_grade7_topics<'a>(
                     placement.name == book.edition
                         && placement.volume == book.volume
                         && placement.location == location
-                        && placement.grade == Some(7)
+                        && placement.grade == Some(grade)
                         && placement.grade_range.is_none()
                         && placement.band.as_deref() == Some("初中")
                         && placement.chapter.as_deref() == Some(&section.chapter)
@@ -3195,7 +3360,7 @@ fn check_russian_grade7_topics<'a>(
                         && placement.reference.as_deref() == Some(path)
                         && placement.diagnostic_questions == qids
                 }),
-            "invalid Russian Grade 7 evidence for {id} in {}",
+            "invalid Russian textbook evidence for {id} in {}",
             book.volume
         );
         ids.insert(id);
@@ -3500,12 +3665,14 @@ fn placement_matches(
     let Some(level) = course_level else {
         if topic.subject == "俄语" {
             return additional.iter().all(|e| {
-                topic.grade == 7
-                    && e.grade == Some(7)
-                    && e.name == RUSSIAN_PEP_EDITION
+                e.name == RUSSIAN_PEP_EDITION
                     && matches!(
-                        e.volume.as_str(),
-                        RUSSIAN_GRADE7_UPPER_VOLUME | RUSSIAN_GRADE7_LOWER_VOLUME
+                        (e.volume.as_str(), topic.grade, e.grade),
+                        (
+                            RUSSIAN_GRADE7_UPPER_VOLUME | RUSSIAN_GRADE7_LOWER_VOLUME,
+                            7,
+                            Some(7)
+                        ) | (RUSSIAN_GRADE8_UPPER_VOLUME, 7 | 8, Some(8))
                     )
             });
         }
