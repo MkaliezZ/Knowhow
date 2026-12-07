@@ -527,6 +527,7 @@ struct RussianExercisePart {
     topic: String,
     printed_label: Option<String>,
     response_slots: Option<usize>,
+    minimum_words: Option<usize>,
     #[serde(default)]
     subitems: Vec<RussianExercisePart>,
 }
@@ -3769,7 +3770,7 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
             && book.image_offset == 7
             && book.page_images.is_empty()
             && book.transcribed_pages.is_empty()
-            && book.facsimile_pages.keys().copied().eq(1..=43)
+            && book.facsimile_pages.keys().copied().eq(1..=60)
             && book.facsimile_pages.iter().all(|(page, url)| {
                 [1, 2, 3].into_iter().any(|mirror| {
                     url == &format!(
@@ -3782,10 +3783,11 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
     );
     type LessonCheck =
         fn(&RussianTextbookSection, &BTreeSet<&str>, usize) -> Result<RussianGrade9UpperCoverage>;
-    let checks: [LessonCheck; 3] = [
+    let checks: [LessonCheck; 4] = [
         check_russian_grade9_upper_internet,
         check_russian_grade9_upper_celebrations,
         check_russian_grade9_upper_homeland,
+        check_russian_grade9_upper_professions,
     ];
     ensure!(
         book.sections.len() == checks.len(),
@@ -3810,6 +3812,293 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
     }
     check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE9_UPPER_SOURCE, placements)?;
     Ok(coverage)
+}
+
+fn check_russian_grade9_upper_professions(
+    lesson: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+    listening: usize,
+) -> Result<RussianGrade9UpperCoverage> {
+    let thematic = ["лы́жи", "поду́мать"];
+    let expected = RussianThematicLesson {
+        unit: "兴趣与职业选择",
+        pages: [44, 60],
+        exercises: [
+            &[45, 45],
+            &[46, 47, 47, 47, 48, 49],
+            &[51, 51, 51],
+            &[53, 53, 53, 53, 54],
+            &[54, 55, 55, 56, 56, 56, 57, 59],
+        ],
+        grammar: &[
+            ("名词复数第五格", 46),
+            ("形容词和代词复数第五格", 48),
+            ("игра́ми / и́гры", 51),
+            ("дела́ми / дела́", 51),
+            ("врачо́м / врач", 51),
+            ("должна́ / до́лжен", 51),
+            ("больны́ми / больны́м", 52),
+            ("свои́ми / его́", 52),
+            ("смотре́л на э́ту бума́гу", 52),
+            (
+                "а показа́ли мне, что я ничего́ не зна́ю и поэ́тому до́лжен учи́ться",
+                52,
+            ),
+        ],
+        vocabulary: &[
+            (
+                59,
+                &[
+                    "бе́гать",
+                    "выходно́й",
+                    "девя́тый",
+                    "дежу́рный",
+                    "де́ло",
+                    "де́тство",
+                    "иностра́нный",
+                    "кинотеа́тр",
+                    "настоя́щий",
+                    "опа́здывать/опозда́ть",
+                    "опя́ть",
+                ],
+            ),
+            (
+                60,
+                &[
+                    "оши́бка",
+                    "по́здно",
+                    "по́мощь",
+                    "поэ́тому",
+                    "приро́да",
+                    "профе́ссия",
+                    "рабо́чий",
+                    "рисова́ть/нарисова́ть",
+                    "рису́нок",
+                    "соглаша́ться/согласи́ться",
+                    "спеши́ть/поспеши́ть",
+                    "стара́тельный",
+                    "стро́ить/постро́ить",
+                    "счита́ть",
+                    "лы́жи",
+                    "поду́мать",
+                ],
+            ),
+        ],
+        elective_words: &[],
+        expressions: &[
+            ("Чем он/она́ интересу́ется?", 45),
+            ("Кем он/она́ хо́чет быть?", 45),
+            ("Хо́чешь, я тебе́ помогу́?", 50),
+            ("Де́ло ма́стера бои́тся.", 54),
+        ],
+    };
+    ensure!(
+        lesson.chapter == "Уро́к 4"
+            && lesson.unit == expected.unit
+            && lesson.printed_pages == expected.pages
+            && lesson.review_groups.is_empty()
+            && lesson.appendix_vocabulary.is_empty()
+            && lesson.phonetics_items.is_empty()
+            && lesson.numerals.is_empty()
+            && lesson.literary_works.is_empty()
+            && lesson.musical_works.is_empty()
+            && lesson.films.is_empty()
+            && lesson.supporting_references.is_empty()
+            && lesson
+                .topics
+                .iter()
+                .map(|entry| entry.printed_page)
+                .collect::<BTreeSet<_>>()
+                .into_iter()
+                .eq(44..=60),
+        "invalid Russian Grade 9 upper professions lesson"
+    );
+    check_russian_thematic_lesson(lesson, &expected, ids)?;
+    for term in &lesson.lesson_vocabulary {
+        let forms = match term.word.as_str() {
+            "бе́гать" => "бе́гаю|бе́гаешь|бе́гают",
+            "выходно́й" => "выходна́я|выходно́е|выходны́е|выходно́го",
+            "девя́тый" => "девя́тая|девя́тое|девя́тые",
+            "дежу́рный" => "дежу́рная|дежу́рное|дежу́рные|дежу́рного",
+            "де́ло" => "де́ла|дела́|дел|дела́м",
+            "де́тство" => "де́тства",
+            "иностра́нный" => "иностра́нная|иностра́нное|иностра́нные",
+            "кинотеа́тр" => "кинотеа́тра|кинотеа́тры",
+            "настоя́щий" => "настоя́щая|настоя́щее|настоя́щие",
+            "опа́здывать/опозда́ть" => {
+                "опа́здываю|опа́здываешь|опа́здывают|опозда́ю|опозда́ешь|опозда́ют"
+            }
+            "оши́бка" => "оши́бки",
+            "по́мощь" => "по́мощи",
+            "приро́да" => "приро́ды",
+            "профе́ссия" => "профе́ссии",
+            "рабо́чий" => "рабо́чая|рабо́чее|рабо́чие|рабо́чего",
+            "рисова́ть/нарисова́ть" => {
+                "рису́ю|рису́ешь|рису́ют|нарису́ю|нарису́ешь|нарису́ют"
+            }
+            "рису́нок" => "рису́нка|рису́нки",
+            "соглаша́ться/согласи́ться" => {
+                "соглаша́юсь|соглаша́ешься|соглаша́ются|соглашу́сь|согласи́шься|соглася́тся"
+            }
+            "спеши́ть/поспеши́ть" => {
+                "спешу́|спеши́шь|спеша́т|поспешу́|поспеши́шь|поспеша́т"
+            }
+            "стара́тельный" => "стара́тельная|стара́тельное|стара́тельные",
+            "стро́ить/постро́ить" => {
+                "стро́ю|стро́ишь|стро́ят|постро́ю|постро́ишь|постро́ят"
+            }
+            "счита́ть" => "счита́ю|счита́ешь|счита́ют",
+            _ => "",
+        };
+        ensure!(
+            term.thematic == thematic.contains(&term.word.as_str())
+                && term.related_form.as_deref()
+                    == (term.word == "стара́тельный").then_some("стара́тельно")
+                && term
+                    .inflected_forms
+                    .iter()
+                    .map(String::as_str)
+                    .eq(forms.split_terminator('|')),
+            "invalid Russian Grade 9 upper professions vocabulary form {}",
+            term.word
+        );
+    }
+    let subitems = check_russian_grade9_upper_professions_activities(lesson)?;
+    check_russian_grade9_upper_professions_figures(lesson)?;
+    Ok(RussianGrade9UpperCoverage {
+        placements: lesson.topics.len(),
+        listening,
+        exercises: expected.exercises.iter().map(|group| group.len()).sum(),
+        subitems,
+        grammar: lesson.grammar_items.len(),
+        words: lesson.lesson_vocabulary.len(),
+        thematic_words: thematic.len(),
+        expressions: lesson.everyday_expressions.len(),
+        cultural_figures: lesson.cultural_figures.len(),
+        ..Default::default()
+    })
+}
+
+fn check_russian_grade9_upper_professions_activities(
+    lesson: &RussianTextbookSection,
+) -> Result<usize> {
+    type ActivityParts = &'static [&'static [(u16, usize)]];
+    let parts: [ActivityParts; 5] = [
+        &[&[(45, 6)], &[]],
+        &[&[(46, 5)], &[], &[], &[(47, 2)], &[(49, 6)], &[(49, 5)]],
+        &[&[], &[(51, 4)], &[]],
+        &[&[(53, 4)], &[(53, 2)], &[], &[(53, 2), (54, 2)], &[]],
+        &[
+            &[(54, 5), (55, 6)],
+            &[(55, 6)],
+            &[(55, 4)],
+            &[],
+            &[],
+            &[(57, 3)],
+            &[],
+            &[(59, 3)],
+        ],
+    ];
+    let mut total = 0;
+    for (activities, inventory) in [
+        &lesson.before_class,
+        &lesson.classroom_exercises,
+        &lesson.dialogue_exercises,
+        &lesson.reading_exercises,
+        &lesson.after_class,
+    ]
+    .into_iter()
+    .zip(parts)
+    {
+        for (practice, pages) in activities.iter().zip(inventory) {
+            let location = (practice.printed_page, practice.number);
+            let slots = match location {
+                (45, 2) => Some(18),
+                (53, 3) => Some(1),
+                _ => None,
+            };
+            ensure!(
+                russian_subitems_match(practice, pages, lesson) && practice.response_slots == slots,
+                "invalid Russian Grade 9 upper professions activity at {location:?}"
+            );
+            for part in &practice.subitems {
+                let part_location = (location.0, location.1, part.number);
+                let part_slots = matches!(part_location, (53, 4, _) | (54, 1, 10)).then_some(2);
+                let minimum_words = (part_location == (56, 6, 3)).then_some(30);
+                let nested =
+                    if part_location == (56, 6, 1) {
+                        russian_exercise_parts_match(
+                            &part.subitems,
+                            &[(57, 3)],
+                            &practice.topics,
+                            lesson,
+                        ) && part.subitems.iter().zip(["(1)", "(2)", "(3)"]).all(
+                            |(question, label)| {
+                                question.printed_label.as_deref() == Some(label)
+                                    && question.minimum_words.is_none()
+                                    && question.response_slots.is_none()
+                                    && question.subitems.is_empty()
+                            },
+                        )
+                    } else {
+                        part.subitems.is_empty()
+                    };
+                ensure!(
+                    part.printed_label.is_none()
+                        && part.response_slots == part_slots
+                        && part.minimum_words == minimum_words
+                        && nested,
+                    "invalid Russian Grade 9 upper professions part at {part_location:?}"
+                );
+            }
+            total += practice.subitems.len();
+        }
+    }
+    Ok(total)
+}
+
+fn check_russian_grade9_upper_professions_figures(lesson: &RussianTextbookSection) -> Result<()> {
+    let figures = [
+        (
+            56,
+            "威尔第",
+            "Ве́рди",
+            "ru.pep9a-identify-verdi-and-mozart-in-russian-and-separate-anecdote-from-biography",
+            "https://www.casaverdi.it/en/history/giuseppe-verdis-biography/",
+        ),
+        (
+            56,
+            "莫扎特",
+            "Мо́царт",
+            "ru.pep9a-identify-verdi-and-mozart-in-russian-and-separate-anecdote-from-biography",
+            "https://mozarteum.at/en/wolfgang-amade-mozart",
+        ),
+        (
+            57,
+            "刘洋",
+            "Лю Ян",
+            "ru.pep9a-read-russian-students-letter-to-liu-yang-for-question-answer-and-respect-for-work",
+            "https://www.cmse.gov.cn/xwzx/202206/t20220604_49951.html",
+        ),
+    ];
+    ensure!(
+        lesson.cultural_figures.len() == figures.len()
+            && lesson.cultural_figures.iter().zip(figures).all(
+                |(row, (page, name, russian, topic, url))| {
+                    row.printed_page == page
+                        && row.name == name
+                        && row.russian_name == russian
+                        && row.topic == topic
+                        && row.reference == url
+                        && lesson
+                            .topics
+                            .iter()
+                            .any(|entry| entry.id == topic && entry.printed_page == page)
+                }
+            ),
+        "invalid Russian Grade 9 upper professions figures"
+    );
+    Ok(())
 }
 
 fn check_russian_grade9_upper_homeland(

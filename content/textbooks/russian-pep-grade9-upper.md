@@ -49,4 +49,19 @@
 
 城市题按机构或官方地标资料区分国家博物馆、首都博物馆、故宫、俄国艺术画廊和百货商场。地理题按河流、高山和湖泊分别为中俄两栏查证实例。全部参考条目随练习 API 提供。 [北京官方博物馆目录](https://english.beijing.gov.cn/travellinginbeijing/museums/) · [特列季亚科夫画廊](https://www.tretyakovgallery.ru/about/mission/?lang=en) · [鄱阳湖](https://english.www.gov.cn/news/202401/03/content_WS6594cb69c6d0868f4e8e2ba5.html) · [阿尔泰与鄂毕河](https://whc.unesco.org/en/list/0768/) · [贝加尔湖](https://whc.unesco.org/en/list/754/)
 
-第 4 课印刷第 44–60 页的 17 张同版书影已逐页预核，主题为兴趣与职业。已定位复数第五格、校报对话、职业短文及 27 个课内词头，选练待接入。 [第 44 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/51.jpg) · [第 60 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/67.jpg)
+## Уро́к 4 · 兴趣与职业选择
+
+| 印刷页 | 活动与选练内容 |
+| --- | --- |
+| 44–45 | 按 «Чем?» 和 «Кем?» 分辨兴趣与职业意向。保留六行、三列的同学调查表 |
+| 46–49 | 学习名词、形容词和代词的复数第五格。练习爱好与同伴、体育问答、观点分歧和从单数改为复数的对答 |
+| 50–52 | 读安娜与刘畅的校报照片对话，并听辨日期、任务、偏好及分工。结合职业故事区分第五格的角色与活动、人物义务及因果关系 |
+| 53–54 | 根据证据评价家长的引导，改用第三人称转述。按兴趣、时间和职业四问比较中俄学生样本，用文章具体情节解释谚语 |
+| 54–57 | 练习 «счита́ть» 的对象与评价、复数第五格和动词体。听辨教师的任教科目、童年愿望、决定时间与原因。读威尔第轶事和刘洋的课文来信 |
+| 57–60 | 比较三封笔友来信与三种职业情境。登记 27 个词头、73 个展开词形和 1 个附列副词，其中 2 个词头为主题词 |
+
+117 个选练入口覆盖 58 个去重知识点，其中 12 个沿用既有题组。24 组活动包含 65 个编号小项和 3 个内嵌小问，另有 10 项语法及提示和 4 类交际用语。第 57 页给刘洋的职业理想信保留至少 30 个俄语词的要求，题组练习信件内容与自检。俄语评价短句可直接输入作答。新增 46 个知识点、92 道原创题和 73 条关系，其中 10 条跨学科。12 段听辨为原创合成，教材原配录音待核查。 [本课书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/51.jpg) · [第 57 页写信要求](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/64.jpg)
+
+人物条目核对了威尔第和莫扎特的身份及生平，以及刘洋的航天员身份。轶事和来信按课文练习所用情境记录。 [威尔第生平](https://www.casaverdi.it/en/history/giuseppe-verdis-biography/) · [莫扎特生平](https://mozarteum.at/en/wolfgang-amade-mozart) · [中国载人航天工程网刘洋资料](https://www.cmse.gov.cn/xwzx/202206/t20220604_49951.html)
+
+第 5 课印刷第 61–76 页的 16 张同版书影已逐页预核。已定位钟点表示、三星堆展览对话、作息比较、谚语表和 27 个课内词头。 [本课起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/68.jpg) · [第 76 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/83.jpg)
