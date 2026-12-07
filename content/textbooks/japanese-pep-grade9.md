@@ -25,6 +25,21 @@
 
 每个听辨分项有两段独立编写的合成录音。第 52 页还附回复稿的建议、理由和盲听复核题，实际录音可按书中课堂活动完成。图谱将数学的时段核验、地理的天气窗口、科学的原料与制品、语文的具体致谢和听者复述等方法接到相应日语任务。 [录音制作与授权](../standards/japanese-russian.md)
 
+## 第一单元课内生词与附录词表
+
+六张课内词表的 **155 个词项**逐条对齐第 224–252 页的附录原页，保留 115 个课标外星标和全部声调编号。每个词项可从生词表、附录总表或附录原页练同一组基础题与迁移题。第一单元共 **561 个选练入口、228 个去重知识点和 456 道去重题**。
+
+| 课次词表 | 印刷原页 | 词项 | 带星标 |
+| --- | ---: | ---: | ---: |
+| 第 1 课生词表 1 | [8](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/15.jpg) | 27 | 19 |
+| 第 1 课生词表 2 | [14](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/21.jpg) | 28 | 13 |
+| 第 2 课生词表 1 | [22](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/29.jpg) | 20 | 19 |
+| 第 2 课生词表 2 | [30](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/37.jpg) | 34 | 29 |
+| 第 3 课生词表 1 | [38](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/45.jpg) | 23 | 17 |
+| 第 3 课生词表 2 | [44](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/51.jpg) | 23 | 18 |
+
+「もらう」「くれる」「あげる」沿用本册授受题组，「通じる」沿用八年级词汇题组。「シェア自転車」的词头、汉字和课次在附录第 234 页分两行排印，按一个带星标词项登记。新增 151 个知识点、302 道原创题和 231 条辅助关系，其中 17 条跨学科。图谱可对照「応える／答える」「向上／工場」以及表示持续状态的「続く」和由人继续行动的「続ける」。 [附录首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/231.jpg) · [シェア自転車原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/241.jpg) · [通じる原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/247.jpg)
+
 ## 待续原页
 
-第一单元六张课内词表位于印刷第 8、14、22、30、38、44 页，共核到 155 条课内记录，接续与第 224–252 页的附录词表逐项对齐并接入题组。后续三个单元、录音文字资料、语法项目和评价量规依目录顺次核对。
+第二单元「交流互鉴」由印刷第 53 页起，依次核对正文、课内词表、单元小结和对应附录。 [第二单元首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/60.jpg)

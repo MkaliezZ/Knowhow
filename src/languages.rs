@@ -201,6 +201,8 @@ pub struct JapaneseGrade9Coverage {
     pub grammar_items: usize,
     pub exercise_groups: usize,
     pub listening_items: usize,
+    pub wordlists: usize,
+    pub vocabulary: usize,
 }
 
 fn japanese_vocabulary_lesson(code: &str) -> Option<String> {
@@ -1109,6 +1111,15 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
             ([52, 52], 1),
         ],
     ];
+    let wordlists: [&[(&str, u16, usize, usize)]; 4] = [
+        &[("1-1", 8, 27, 19), ("1-2", 14, 28, 13)],
+        &[("2-1", 22, 20, 19), ("2-2", 30, 34, 29)],
+        &[("3-1", 38, 23, 17), ("3-2", 44, 23, 18)],
+        &[],
+    ];
+    let glossary_rows = [
+        7, 7, 7, 10, 4, 4, 3, 5, 8, 5, 6, 4, 4, 4, 5, 9, 6, 8, 9, 5, 3, 4, 6, 6, 3, 3, 3, 3, 4,
+    ];
     ensure!(
         book.sections.len() == expected.len(),
         "incomplete Japanese Grade 9 sections"
@@ -1120,8 +1131,49 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
         grammar_items: 0,
         exercise_groups: 0,
         listening_items: 0,
+        wordlists: 0,
+        vocabulary: 0,
     };
     let mut placements = BTreeSet::new();
+    let mut vocabulary = BTreeSet::new();
+    let mut glossary_counts = BTreeMap::new();
+    let check_placement = |topic: &Topic, unit: &str, chapter: &str, [first, last]: [u16; 2]| {
+        let id = topic.id.as_str();
+        let qids = graph.questions_for(id);
+        let [basic, transfer] = qids else {
+            anyhow::bail!("expected two Japanese Grade 9 diagnoses for {id}");
+        };
+        let (basic, transfer) = (&graph.questions[basic], &graph.questions[transfer]);
+        let listening = topic.unit == "听辨";
+        let location = if first == last {
+            format!("印刷第 {first} 页")
+        } else {
+            format!("印刷第 {first}–{last} 页")
+        };
+        let reference = format!("{}/{}.jpg", book.page_images, first + book.image_offset);
+        ensure!(
+            topic.subject == "日语"
+                && topic.grade <= 9
+                && with_predecessor.contains(id)
+                && !basic.transfer
+                && transfer.transfer
+                && basic.audio.is_some() == listening
+                && transfer.audio.is_some() == listening
+                && (!listening || basic.audio != transfer.audio)
+                && topic.editions.iter().any(|e| e.name == book.edition
+                    && e.volume == book.volume
+                    && e.grade == Some(9)
+                    && e.grade_range.is_none()
+                    && e.band.as_deref() == Some("初中")
+                    && e.unit.as_deref() == Some(unit)
+                    && e.chapter.as_deref() == Some(chapter)
+                    && e.location == location
+                    && e.reference.as_deref() == Some(&reference)
+                    && e.diagnostic_questions == qids),
+            "invalid Japanese Grade 9 evidence for {chapter} / {id}"
+        );
+        Ok(())
+    };
     for (i, (section, (chapter, pages))) in book.sections.iter().zip(expected).enumerate() {
         ensure!(
             section.unit == unit
@@ -1141,42 +1193,78 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
                 .topics
                 .get(id)
                 .context("unknown Japanese Grade 9 topic")?;
-            let qids = graph.questions_for(id);
-            let [basic, transfer] = qids else {
-                anyhow::bail!("expected two Japanese Grade 9 diagnoses for {id}");
-            };
-            let (basic, transfer) = (&graph.questions[basic], &graph.questions[transfer]);
-            let has_audio = topic.unit == "听辨";
-            if has_audio {
+            if topic.unit == "听辨" {
                 listening.insert(id);
             }
-            let location = format!("印刷第 {page} 页");
-            let reference = format!("{}/{}.jpg", book.page_images, page + book.image_offset);
             ensure!(
-                topic.subject == "日语"
-                    && topic.grade <= 9
-                    && with_predecessor.contains(id)
-                    && pages.contains(&page)
-                    && !basic.transfer
-                    && transfer.transfer
-                    && basic.audio.is_some() == has_audio
-                    && transfer.audio.is_some() == has_audio
-                    && (!has_audio || basic.audio != transfer.audio)
+                pages.contains(&page)
                     && anchors.insert(id, page).is_none()
-                    && placements.insert((id, chapter))
-                    && topic.editions.iter().any(|e| e.name == book.edition
-                        && e.volume == book.volume
-                        && e.grade == Some(9)
-                        && e.grade_range.is_none()
-                        && e.band.as_deref() == Some("初中")
-                        && e.unit.as_deref() == Some(unit)
-                        && e.chapter.as_deref() == Some(chapter)
-                        && e.location == location
-                        && e.reference.as_deref() == Some(&reference)
-                        && e.diagnostic_questions == qids),
-                "invalid Japanese Grade 9 evidence for {chapter} / {id}"
+                    && placements.insert((id, unit, chapter.to_owned())),
+                "invalid or duplicate Japanese Grade 9 chapter entry {chapter} / {id}"
             );
+            check_placement(topic, unit, chapter, [page; 2])?;
         }
+        let mut wordlist_counts: BTreeMap<&str, (usize, usize)> = BTreeMap::new();
+        for item in &section.vocabulary_items {
+            let id = item.topic.id.as_str();
+            let code = item.lesson.as_str();
+            let &(_, page, _, _) = wordlists[i]
+                .iter()
+                .find(|&&(lesson, _, _, _)| lesson == code)
+                .with_context(|| format!("invalid Japanese Grade 9 wordlist code for {id}"))?;
+            let chapter = japanese_vocabulary_lesson(code)
+                .with_context(|| format!("invalid Japanese Grade 9 vocabulary scope for {id}"))?;
+            let [first, last] = item
+                .appendix_pages
+                .with_context(|| format!("missing Japanese Grade 9 appendix pages for {id}"))?;
+            let (rows, marked) = wordlist_counts.entry(code).or_default();
+            *rows += 1;
+            *marked += usize::from(item.outside_standard);
+            let topic = graph
+                .topics
+                .get(id)
+                .context("unknown Japanese Grade 9 vocabulary topic")?;
+            ensure!(
+                item.topic.printed_page == page
+                    && usize::from(item.row) == *rows
+                    && !item.reading.trim().is_empty()
+                    && !item.part_of_speech.trim().is_empty()
+                    && item
+                        .written
+                        .as_ref()
+                        .is_none_or(|form| !form.trim().is_empty())
+                    && item.accent.as_deref().is_some_and(|accent| {
+                        accent
+                            .parse::<usize>()
+                            .is_ok_and(|value| value <= item.reading.chars().count())
+                    })
+                    && item.appendix_lesson.as_deref() == Some(code)
+                    && (224..=252).contains(&first)
+                    && last == first
+                    && topic.unit != "听辨"
+                    && vocabulary.insert(id),
+                "invalid Japanese Grade 9 vocabulary entry {id}"
+            );
+            *glossary_counts.entry(first).or_insert(0) += 1;
+            for (unit, scope, source_pages) in [
+                (unit, chapter, [page; 2]),
+                ("附录", "词汇表".to_owned(), [first, last]),
+                ("附录", format!("词汇表 · 第 {first} 页"), [first, last]),
+            ] {
+                check_placement(topic, unit, &scope, source_pages)?;
+                ensure!(
+                    placements.insert((id, unit, scope)),
+                    "duplicate Japanese Grade 9 wordlist placement for {id}"
+                );
+            }
+        }
+        ensure!(
+            wordlists[i].iter().all(|&(lesson, _, rows, marked)| {
+                wordlist_counts.get(lesson) == Some(&(rows, marked))
+            }),
+            "incomplete Japanese Grade 9 vocabulary in {chapter}"
+        );
+        coverage.wordlists += wordlists[i].len();
         ensure!(
             section
                 .lesson_grammar
@@ -1232,8 +1320,11 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
     }
     let actual = graph.topics.values().flat_map(|t| {
         t.editions.iter().filter_map(|e| {
-            (e.name == book.edition && e.volume == book.volume)
-                .then_some((t.id.as_str(), e.chapter.as_deref().unwrap_or_default()))
+            (e.name == book.edition && e.volume == book.volume).then_some((
+                t.id.as_str(),
+                e.unit.as_deref().unwrap_or_default(),
+                e.chapter.as_deref().unwrap_or_default().to_owned(),
+            ))
         })
     });
     ensure!(
@@ -1244,7 +1335,14 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
             }),
         "unregistered Japanese Grade 9 textbook placement"
     );
+    ensure!(
+        (224..=252)
+            .zip(glossary_rows)
+            .all(|(page, count)| glossary_counts.get(&page) == Some(&count)),
+        "incomplete Japanese Grade 9 glossary page links"
+    );
     coverage.placements = placements.len();
+    coverage.vocabulary = vocabulary.len();
     Ok(coverage)
 }
 

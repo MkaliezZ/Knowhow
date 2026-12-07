@@ -198,6 +198,10 @@ async fn main() -> Result<()> {
                 japanese_grade9.listening_items
             );
             println!(
+                "人教版九年级日语课内生词：{} 张词表，{} 个词项有课内与附录原页",
+                japanese_grade9.wordlists, japanese_grade9.vocabulary
+            );
+            println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );
             println!(
