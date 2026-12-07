@@ -7153,7 +7153,8 @@ fn russian_compulsory_oral_and_teaching_case_sections() -> Vec<RussianCurriculum
 }
 
 fn russian_vocabulary_forms(text: &str) -> impl Iterator<Item = &str> {
-    text.split(|c| !matches!(c, 'А'..='я' | 'Ё' | 'ё' | '\u{301}'))
+    text.split(|c| !matches!(c, 'А'..='я' | 'Ё' | 'ё' | '\u{301}' | ' ' | '-'))
+        .map(|form| form.trim_matches([' ', '-']))
         .filter(|word| !word.is_empty())
 }
 
@@ -7181,6 +7182,11 @@ fn russian_compulsory_lexicon_sections(rows: &[Requirement]) -> Result<Vec<Russi
         (&[73], 23, 5),
         (&[74], 24, 1),
         (&[75], 23, 2),
+        (&[76], 24, 2),
+        (&[77], 24, 2),
+        (&[78], 24, 2),
+        (&[79], 23, 4),
+        (&[80], 23, 0),
     ];
     ensure!(
         rows.len() == COUNTS.iter().map(|&(_, count, _)| count).sum::<usize>(),
@@ -7994,6 +8000,13 @@ mod tests {
         assert_eq!(lexeme("никто́ (не)").forms, ["никто́"]);
         assert_eq!(lexeme("ничто́ (не)").forms, ["ничто́"]);
         assert_eq!(lexeme("не́жный").forms, ["не́жный", "не́жно"]);
+        assert_eq!(lexeme("по-англи́йски").forms, ["по-англи́йски"]);
+        assert_eq!(lexeme("потому́ что").forms, ["потому́ что"]);
+        assert_eq!(lexeme("ребёнок").forms, ["ребёнок", "ребя́та"]);
+        assert_eq!(
+            lexeme("прав, права́, пра́вы").forms,
+            ["прав", "права́", "пра́вы"]
+        );
 
         let wrapped = rows
             .iter()
