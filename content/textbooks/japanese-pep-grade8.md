@@ -4,7 +4,7 @@
 
 ## 第一单元 多彩体验
 
-三课和单元小结已登记 **87 个选练入口**，对应 **63 个去重知识点、126 道去重题**。其中新增 57 个知识点、114 道原创题、67 条图谱关系，含 10 条跨学科。每个知识点均有基础题和迁移题。按册次筛选「八年级全一册」，可按单元或课次进入。课堂活动和原页定位见 `GET /api/practice/japanese-pep-grade8`。 [课次数据](../practice/japanese-pep-grade8.json) · [日语课标对照](../standards/japanese-russian.md)
+三课和单元小结的正文有 **87 个选练入口**，对应 **63 个去重知识点、126 道去重题**。正文批次新增 57 个知识点、114 道原创题和 67 条图谱关系，含 10 条跨学科。加上课内生词表和附录词表索引，本册已有 **765 个选练入口、289 个去重知识点、578 道去重题**。按册次筛选「八年级全一册」，可按单元、课次或词表进入。课堂活动和原页定位见 `GET /api/practice/japanese-pep-grade8`。 [课次数据](../practice/japanese-pep-grade8.json) · [日语课标对照](../standards/japanese-russian.md)
 
 | 课次 | 印刷范围 | 可练内容 | 选练入口 |
 | --- | --- | --- | ---: |
@@ -15,6 +15,21 @@
 
 本单元有 6 组基础与迁移听辨，共用 12 段新编日语合成录音。例如区分美食讲座的原定地点和变更后的地点，再从社团介绍中核对「去年」和「今年」各是哪项活动。图谱把七年级移动方向的「へ」接到八年级表示移动目的的「Vに」，也把语文文化卡片的出处核对接到日语美食图鉴制作。 [录音制作与授权](../standards/japanese-russian.md)
 
+## 第一单元课内生词与附录词表
+
+六张课内词表的 **226 个词项**各有一道基础题、一道新情境迁移题。每个词项可从课内生词表、附录词表或附录印刷页进入同一组题。已核对附录第 210–242 页中属于第一单元的词项，保留 141 个带星号的课标外词及 223 个有原页声调的词项。本批新增 269 条辅助关系，含 9 条跨学科。
+
+| 印刷原页 | 课次词表 | 词项 | 带星号 |
+| --- | --- | ---: | ---: |
+| [7](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/14.jpg) | 第 1 课生词表 1 | 45 | 31 |
+| [14](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/21.jpg) | 第 1 课生词表 2 | 35 | 14 |
+| [21](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/28.jpg) | 第 2 课生词表 1 | 43 | 35 |
+| [28](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/35.jpg) | 第 2 课生词表 2 | 31 | 17 |
+| [35](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/42.jpg) | 第 3 课生词表 1 | 43 | 33 |
+| [42](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/49.jpg) | 第 3 课生词表 2 | 29 | 11 |
+
+「大勢」在附录第 213 页列名词声调 3，第 214 页续注副词声调 0，两个页码均保留。「どちら」在课内出现在第 3 课生词表 2，附录第 231 页的课次标为 2-1，两处照原页登记。七年级「コート」的球场义和八年级的大衣义以辅助边关联，其余三个跨册异义项为「もう」「揚げる」和「付ける」。 [大勢起页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/220.jpg) · [续页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/221.jpg) · [どちら附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/238.jpg)
+
 ## 待续原页
 
-第一单元第 7、14、21、28、35、42 页的六张课内生词表待逐词接入。第二至第四单元始于第 51、99、149 页。录音文字、词汇表、语法项目、学习评价量规分别始于第 199、210、243、252 页。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
+第二至第四单元始于第 51、99、149 页。录音文字、词汇表其余词项、语法项目、学习评价量规仍待逐项接入。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
