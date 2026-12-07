@@ -187,6 +187,15 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             }),
         )
         .route(
+            "/api/practice/russian-pep-grade8-lower",
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "application/json; charset=utf-8")],
+                    crate::languages::RUSSIAN_GRADE8_LOWER_GUIDANCE,
+                )
+            }),
+        )
+        .route(
             "/api/practice/arts-senior-standalone",
             get(|| async {
                 (
