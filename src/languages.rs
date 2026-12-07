@@ -2455,7 +2455,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
             && book.reference == RUSSIAN_GRADE7_LOWER_TRANSCRIPT
             && book.reference == source.url
             && book.page_images.is_empty()
-            && book.transcribed_pages.keys().copied().eq(1..=42)
+            && book.transcribed_pages.keys().copied().eq(1..=56)
             && book.transcribed_pages.values().all(|url| {
                 url.strip_prefix(&book.reference)
                     .and_then(|fragment| fragment.strip_prefix("#:~:text="))
@@ -2605,6 +2605,63 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
                 (42, &["три", "у", "четы́ре", "холоди́льник"]),
             ],
             elective_words: &["холоди́льник"],
+            expressions: &[],
+        },
+        RussianGrade7LowerLesson {
+            unit: "学校",
+            pages: [43, 56],
+            exercises: [
+                &[44, 44, 44],
+                &[45, 47, 48, 48, 49, 49],
+                &[50, 50, 50, 50],
+                &[51, 52, 52, 52],
+                &[52, 53, 53, 53, 54, 54, 54],
+            ],
+            grammar: &[
+                ("动词现在时", 45),
+                ("动词变位法", 45),
+                ("第一变位法", 45),
+                ("第二变位法", 45),
+                ("及物动词和不及物动词", 46),
+                ("名词第四格的用法（与及物动词连用）", 46),
+                ("名词单数第四格", 46),
+                ("非动物名词单数第四格", 46),
+                ("动物名词单数第四格", 47),
+            ],
+            vocabulary: &[
+                (
+                    55,
+                    &[
+                        "англи́йский",
+                        "говори́ть/сказа́ть",
+                        "де́лать/сде́лать",
+                        "дома́шний",
+                        "зада́ние",
+                        "кита́йский",
+                        "люби́ть",
+                        "объясня́ть/объясни́ть",
+                        "плохо́й",
+                        "по-англи́йски",
+                        "по-кита́йски",
+                        "по-ру́сски",
+                        "пра́вильный",
+                        "сло́во",
+                        "слу́шать",
+                        "текст",
+                        "уро́к",
+                    ],
+                ),
+                (
+                    56,
+                    &[
+                        "учи́ть/вы́учить/научи́ть",
+                        "хоро́ший",
+                        "чита́ть/прочита́ть",
+                        "язы́к",
+                    ],
+                ),
+            ],
+            elective_words: &[],
             expressions: &[],
         },
     ];
