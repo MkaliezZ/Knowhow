@@ -356,7 +356,8 @@ struct RussianGrade7LowerLesson {
     pages: [u16; 2],
     exercises: [&'static [u16]; 5],
     grammar: &'static [(&'static str, u16)],
-    words: &'static [&'static str],
+    vocabulary: &'static [(u16, &'static [&'static str])],
+    elective_words: &'static [&'static str],
     expressions: &'static [(&'static str, u16)],
 }
 
@@ -2454,7 +2455,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
             && book.reference == RUSSIAN_GRADE7_LOWER_TRANSCRIPT
             && book.reference == source.url
             && book.page_images.is_empty()
-            && book.transcribed_pages.keys().copied().eq(1..=28)
+            && book.transcribed_pages.keys().copied().eq(1..=42)
             && book.transcribed_pages.values().all(|url| {
                 url.strip_prefix(&book.reference)
                     .and_then(|fragment| fragment.strip_prefix("#:~:text="))
@@ -2493,23 +2494,27 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
                 ("人称代词", 7),
                 ("人称代词的变格", 8),
             ],
-            words: &[
-                "врач",
-                "вы",
-                "звать",
-                "как",
-                "класс",
-                "о́чень",
-                "приве́т",
-                "прия́тный",
-                "роди́тели",
-                "учени́к",
-                "учени́ца",
-                "учи́тель",
-                "учи́тельница",
-                "худо́жник",
-                "однокла́ссник",
-            ],
+            vocabulary: &[(
+                14,
+                &[
+                    "врач",
+                    "вы",
+                    "звать",
+                    "как",
+                    "класс",
+                    "о́чень",
+                    "приве́т",
+                    "прия́тный",
+                    "роди́тели",
+                    "учени́к",
+                    "учени́ца",
+                    "учи́тель",
+                    "учи́тельница",
+                    "худо́жник",
+                    "однокла́ссник",
+                ],
+            )],
+            elective_words: &["однокла́ссник"],
             expressions: &[("Дава́йте познако́мимся!", 9), ("О́чень прия́тно!", 9)],
         },
         RussianGrade7LowerLesson {
@@ -2529,26 +2534,77 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
                 ("形容词", 20),
                 ("形容词第一格", 20),
             ],
-            words: &[
-                "весёлый",
-                "высо́кий",
-                "до́брый",
-                "его́",
-                "её",
-                "их",
-                "како́й",
-                "молодо́й",
-                "ни́зкий",
-                "письмо́",
-                "ру́сский",
-                "серьёзный",
-                "ста́рый",
-                "то́же",
-                "у́мный",
-                "фами́лия",
-                "чей",
-                "челове́к",
+            vocabulary: &[(
+                28,
+                &[
+                    "весёлый",
+                    "высо́кий",
+                    "до́брый",
+                    "его́",
+                    "её",
+                    "их",
+                    "како́й",
+                    "молодо́й",
+                    "ни́зкий",
+                    "письмо́",
+                    "ру́сский",
+                    "серьёзный",
+                    "ста́рый",
+                    "то́же",
+                    "у́мный",
+                    "фами́лия",
+                    "чей",
+                    "челове́к",
+                ],
+            )],
+            elective_words: &[],
+            expressions: &[],
+        },
+        RussianGrade7LowerLesson {
+            unit: "亲属与数量",
+            pages: [29, 42],
+            exercises: [
+                &[30, 30, 30],
+                &[32, 32, 33, 33, 35, 35],
+                &[36, 36, 36, 36],
+                &[37, 37, 38, 38],
+                &[38, 39, 39, 39, 40, 40, 40],
             ],
+            grammar: &[
+                ("名词第二格的用法（表示“谁有……”）", 31),
+                ("名词单数第二格", 31),
+                ("与 у 连用的第三人称代词", 32),
+                ("名词第二格的用法（表示否定意义）", 33),
+                ("基数词（1，2，3，4）", 34),
+                ("数词 2–4 与名词单数第二格", 35),
+            ],
+            vocabulary: &[
+                (
+                    41,
+                    &[
+                        "велосипе́д",
+                        "внук",
+                        "вну́чка",
+                        "вопро́с",
+                        "два, две",
+                        "дочь",
+                        "есть",
+                        "компью́тер",
+                        "мать",
+                        "но",
+                        "но́вый",
+                        "оди́н",
+                        "оте́ц",
+                        "родно́й",
+                        "ско́лько",
+                        "сын",
+                        "телеви́зор",
+                        "телефо́н",
+                    ],
+                ),
+                (42, &["три", "у", "четы́ре", "холоди́льник"]),
+            ],
+            elective_words: &["холоди́льник"],
             expressions: &[],
         },
     ];
@@ -2626,16 +2682,18 @@ fn check_russian_grade7_lower_section(
         "incomplete Russian Grade 7 lower volume grammar in {}",
         lesson.chapter
     );
-    let vocabulary_page = expected.pages[1];
+    let vocabulary = expected
+        .vocabulary
+        .iter()
+        .flat_map(|(page, words)| words.iter().map(move |word| (*word, *page)));
     ensure!(
         lesson
             .lesson_vocabulary
             .iter()
-            .map(|term| term.word.as_str())
-            .eq(expected.words.iter().copied())
+            .map(|term| (term.word.as_str(), term.printed_page))
+            .eq(vocabulary)
             && lesson.lesson_vocabulary.iter().all(|term| {
-                term.printed_page == vocabulary_page
-                    && term.elective == (term.word == "однокла́ссник")
+                term.elective == expected.elective_words.contains(&term.word.as_str())
                     && located(&term.topic, term.printed_page)
             })
             && lesson
