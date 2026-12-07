@@ -6314,6 +6314,8 @@ const RUSSIAN_COMPULSORY_EDITION: &str = "义务教育俄语课程标准（2022�
 const RUSSIAN_COMPULSORY_VOLUME: &str = "课程目标与话题";
 const RUSSIAN_COMPULSORY_KNOWLEDGE_VOLUME: &str = "语言与文化知识";
 const RUSSIAN_COMPULSORY_SKILLS_VOLUME: &str = "言语技能、学习策略与学业质量";
+const RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME: &str = "课程实施";
+const RUSSIAN_COMPULSORY_INVENTORY_VOLUME: &str = "语音与语法附录";
 
 pub(crate) fn is_russian_compulsory_volume(volume: &str) -> bool {
     matches!(
@@ -6321,6 +6323,8 @@ pub(crate) fn is_russian_compulsory_volume(volume: &str) -> bool {
         RUSSIAN_COMPULSORY_VOLUME
             | RUSSIAN_COMPULSORY_KNOWLEDGE_VOLUME
             | RUSSIAN_COMPULSORY_SKILLS_VOLUME
+            | RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME
+            | RUSSIAN_COMPULSORY_INVENTORY_VOLUME
     )
 }
 
@@ -6759,10 +6763,222 @@ fn russian_compulsory_skills_sections() -> Vec<RussianCurriculumRow> {
     rows
 }
 
+fn russian_compulsory_implementation_sections() -> Vec<RussianCurriculumRow> {
+    type Sections = &'static [(&'static str, &'static [u16])];
+    let groups: &[(&str, &str, Sections)] = &[
+        (
+            RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME,
+            "教学建议",
+            &[
+                ("教学建议 · 1 聚焦核心素养，制订教学目标", &[28]),
+                ("教学建议 · 2 整合课程资源，组织教学内容", &[29]),
+                ("教学建议 · 3 转变教学理念，创新教学方法", &[29]),
+                ("教学建议 · 4 注重综合实践，开展教学活动", &[29, 30]),
+            ],
+        ),
+        (
+            RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME,
+            "教学评价",
+            &[
+                ("教学评价 · 原则 · 促进学生素养发展", &[30, 31]),
+                ("教学评价 · 原则 · 改进和优化教学", &[31]),
+                ("教学评价 · 原则 · 评价主体多元化", &[31]),
+                ("教学评价 · 原则 · 评价方式多样化", &[31]),
+                ("教学评价 · 内容与方法 · 课堂评价", &[31, 32]),
+                ("教学评价 · 内容与方法 · 作业评价", &[32]),
+                ("教学评价 · 内容与方法 · 单元评价", &[32]),
+                ("教学评价 · 内容与方法 · 期末评价", &[32, 33]),
+            ],
+        ),
+        (
+            RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME,
+            "表 9 评价反馈",
+            &[
+                ("表 9 · 课堂观察", &[33]),
+                ("表 9 · 随堂测验", &[33]),
+                ("表 9 · 作业批改", &[33]),
+                ("表 9 · 单元测试", &[33]),
+                ("表 9 · 期末考试", &[33]),
+                ("表 9 · 师生交流", &[34]),
+                ("表 9 · 座谈讨论", &[34]),
+                ("表 9 · 自评互评", &[34]),
+                ("表 9 · 学习档案", &[34]),
+                ("表 9 · 问卷调查", &[34]),
+            ],
+        ),
+        (
+            RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME,
+            "学业水平考试",
+            &[
+                ("学业水平考试 · 考试性质和目的", &[35]),
+                ("学业水平考试 · 命题原则 · 素养立意", &[35]),
+                ("学业水平考试 · 命题原则 · 严格依标", &[35]),
+                ("学业水平考试 · 命题原则 · 创新试题形式", &[35]),
+                ("学业水平考试 · 命题规划 · 内容范围", &[35]),
+                ("学业水平考试 · 命题规划 · 水平要求", &[35, 36]),
+                ("学业水平考试 · 命题规划 · 考试形式", &[36]),
+                ("学业水平考试 · 命题规划 · 试卷结构", &[36]),
+                ("学业水平考试 · 题目命制 · 命题流程", &[36]),
+                ("学业水平考试 · 题目命制 · 考查意图", &[36]),
+                ("学业水平考试 · 题目命制 · 素材选取", &[36]),
+                ("学业水平考试 · 题目命制 · 任务设定", &[36]),
+                ("学业水平考试 · 题目命制 · 评分标准", &[36]),
+            ],
+        ),
+        (
+            RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME,
+            "学业水平考试样题",
+            &[
+                ("样题 1 · 1 来自哪里", &[36]),
+                ("样题 1 · 2 年级", &[36]),
+                ("样题 1 · 3 周末习惯", &[37]),
+                ("样题 1 · 4 是否到过某地", &[37]),
+                ("样题 1 · 5 地标在哪座城", &[37]),
+                ("样题 2 · 空 1 来处", &[37]),
+                ("样题 2 · 空 2 结识", &[37]),
+                ("样题 2 · 空 3 承上启下", &[37]),
+                ("样题 2 · 空 4 初次来访", &[37]),
+                ("样题 2 · 空 5 城市感受", &[37]),
+                ("样题 3 · 1 交谈者", &[37]),
+                ("样题 3 · 2 地点", &[37]),
+                ("样题 3 · 3 熟识程度", &[37]),
+                ("样题 4 · 看图写叙述短文", &[38]),
+            ],
+        ),
+        (
+            RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME,
+            "教材编写建议",
+            &[
+                ("教材编写建议 · 原则 · 育人", &[38]),
+                ("教材编写建议 · 原则 · 核心素养", &[38]),
+                ("教材编写建议 · 原则 · 文化自信与交流", &[39]),
+                ("教材编写建议 · 原则 · 中国实际与时代发展", &[39]),
+                ("教材编写建议 · 原则 · 学生发展规律", &[39]),
+                ("教材编写建议 · 内容 · 基本内容", &[39]),
+                ("教材编写建议 · 内容 · 主题活动", &[39]),
+                ("教材编写建议 · 内容 · 跨学科贯通", &[39, 40]),
+                ("教材编写建议 · 内容 · 选学", &[40]),
+                ("教材编写建议 · 呈现 · 教材架构", &[40]),
+                ("教材编写建议 · 呈现 · 教材栏目", &[40]),
+                ("教材编写建议 · 呈现 · 习题配置", &[40]),
+                ("教材编写建议 · 呈现 · 教材体例", &[41]),
+                ("教材编写建议 · 现代信息技术应用", &[41]),
+                ("教材编写建议 · 教学辅助资源", &[41]),
+            ],
+        ),
+        (
+            RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME,
+            "课程资源开发与利用",
+            &[
+                ("课程资源开发与利用 · 1 目标导向", &[42]),
+                ("课程资源开发与利用 · 2 核心素养", &[42]),
+                ("课程资源开发与利用 · 3 特色资源", &[42]),
+                ("课程资源开发与利用 · 4 共建共享", &[42, 43]),
+            ],
+        ),
+        (
+            RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME,
+            "教学研究与教师培训",
+            &[
+                ("教师培训 · 内容设计", &[43]),
+                ("教师培训 · 学科指导", &[43]),
+                ("教师培训 · 多种方式", &[44]),
+                ("区域教研 · 协同机制", &[44]),
+                ("区域教研 · 主题设计", &[44]),
+                ("区域教研 · 整合资源", &[44]),
+                ("校本教研 · 聚焦素养", &[45]),
+                ("校本教研 · 主题研究", &[45]),
+                ("校本教研 · 反思改进", &[45]),
+            ],
+        ),
+        (
+            RUSSIAN_COMPULSORY_INVENTORY_VOLUME,
+            "附录 1 语音",
+            &[
+                ("附录 1 · 基本读音 · 1 字母读音", &[46]),
+                ("附录 1 · 基本读音 · 2 元辅音与清浊", &[46]),
+                ("附录 1 · 基本读音 · 3 弱化与清浊变化", &[46]),
+                ("附录 1 · 音节和重音 · 1 音节", &[46]),
+                ("附录 1 · 音节和重音 · 2 单双多音节", &[46]),
+                ("附录 1 · 音节和重音 · 3 重读与非重读", &[46]),
+                ("附录 1 · 音节和重音 · 4 重音", &[46]),
+                ("附录 1 · 音节和重音 · 5 重音移动", &[46]),
+                ("附录 1 · 语调和调型 · 1 语调", &[46]),
+                ("附录 1 · 语调和调型 · 2 调型 1", &[46]),
+                ("附录 1 · 语调和调型 · 3 调型 2", &[46]),
+                ("附录 1 · 语调和调型 · 4 调型 3", &[47]),
+                ("附录 1 · 连读和停顿 · 1 连读", &[47]),
+                ("附录 1 · 连读和停顿 · 2 停顿", &[47]),
+            ],
+        ),
+        (
+            RUSSIAN_COMPULSORY_INVENTORY_VOLUME,
+            "附录 2 语法",
+            &[
+                ("附录 2 · 名词 · 1 性数格", &[48]),
+                ("附录 2 · 名词 · 2 特殊复数", &[48]),
+                ("附录 2 · 名词 · 3 特殊变格", &[48]),
+                ("附录 2 · 名词 · 4 动物性与非动物性", &[48]),
+                ("附录 2 · 代词 · 1 性数格", &[48]),
+                ("附录 2 · 代词 · 2 人称", &[48]),
+                ("附录 2 · 代词 · 3 物主", &[48]),
+                ("附录 2 · 代词 · 4 疑问", &[48]),
+                ("附录 2 · 代词 · 5 指示", &[48]),
+                ("附录 2 · 代词 · 6 限定", &[48]),
+                ("附录 2 · 代词 · 7 否定", &[48]),
+                ("附录 2 · 形容词 · 性数格", &[48]),
+                ("附录 2 · 动词 · 1 不定式", &[48]),
+                ("附录 2 · 动词 · 2 变位", &[48]),
+                ("附录 2 · 动词 · 3 及物与不及物", &[48]),
+                ("附录 2 · 动词 · 4 定向与不定向运动", &[49]),
+                ("附录 2 · 动词 · 5 人称", &[49]),
+                ("附录 2 · 动词 · 6 时态", &[49]),
+                ("附录 2 · 动词 · 7 体", &[49]),
+                ("附录 2 · 动词 · 8 第二人称命令式", &[49]),
+                ("附录 2 · 数词 · 1 基数", &[49]),
+                ("附录 2 · 数词 · 2 序数", &[49]),
+                ("附录 2 · 数词 · 3 不定量", &[49]),
+                ("附录 2 · 数词 · 4 时间", &[49]),
+                ("附录 2 · 数词 · 5 年龄", &[49]),
+                ("附录 2 · 副词 · 1 副词", &[49]),
+                ("附录 2 · 副词 · 2 谓语副词", &[49]),
+                ("附录 2 · 前置词 · 1 前置词", &[49]),
+                ("附录 2 · 前置词 · 2 接格", &[49]),
+                ("附录 2 · 连接词 · 1 并列连接", &[49]),
+                ("附录 2 · 连接词 · 2 что", &[49]),
+                ("附录 2 · 句子成分 · 主语和谓语", &[50]),
+                ("附录 2 · 简单句 · 1 陈述", &[50]),
+                ("附录 2 · 简单句 · 2 疑问", &[50]),
+                ("附录 2 · 简单句 · 3 祈使", &[50]),
+                ("附录 2 · 复合句 · 1 并列", &[50]),
+                ("附录 2 · 复合句 · 2 主从", &[50]),
+            ],
+        ),
+    ];
+    groups
+        .iter()
+        .flat_map(|&(volume, unit, sections)| {
+            sections
+                .iter()
+                .map(move |&(section, pages)| RussianCurriculumRow {
+                    section: section.into(),
+                    volume,
+                    unit,
+                    grade: None,
+                    pages,
+                    preparation: volume == RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME
+                        || section == "附录 1 · 基本读音 · 1 字母读音",
+                    required_headwords: None,
+                })
+        })
+        .collect()
+}
+
 fn check_russian_compulsory_requirements(graph: &Catalog, rows: &[Requirement]) -> Result<()> {
     let expected: Vec<_> = russian_compulsory_objective_sections()
         .chain(russian_compulsory_knowledge_sections())
         .chain(russian_compulsory_skills_sections())
+        .chain(russian_compulsory_implementation_sections())
         .collect();
     ensure!(
         graph.sources[RUSSIAN_COMPULSORY_SOURCE].url == RUSSIAN_COMPULSORY_PDF
@@ -7413,6 +7629,45 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn russian_compulsory_validates_implementation_feedback_and_appendix_boundaries() {
+        let graph = Catalog::embedded().unwrap();
+        let mut registry: BTreeMap<String, Vec<Requirement>> =
+            serde_json::from_str(RUSSIAN_COMPULSORY).unwrap();
+        let rows = registry.get_mut(RUSSIAN_COMPULSORY_SOURCE).unwrap();
+        check_russian_compulsory_requirements(&graph, rows).unwrap();
+
+        let feedback = rows
+            .iter()
+            .filter(|row| row.section.starts_with("表 9 · "))
+            .collect::<Vec<_>>();
+        assert_eq!(feedback.len(), 10);
+        assert!(
+            feedback[..5]
+                .iter()
+                .all(|row| row.printed_pages.as_deref() == Some(&[33]))
+        );
+        assert!(
+            feedback[5..]
+                .iter()
+                .all(|row| row.printed_pages.as_deref() == Some(&[34]))
+        );
+
+        let position = rows
+            .iter()
+            .position(|row| row.section == "附录 1 · 语调和调型 · 4 调型 3")
+            .unwrap();
+        rows[position].printed_pages = Some(vec![46]);
+        assert!(check_russian_compulsory_requirements(&graph, rows).is_err());
+        rows[position].printed_pages = Some(vec![47]);
+        let sample = rows
+            .iter_mut()
+            .find(|row| row.section == "样题 4 · 看图写叙述短文")
+            .unwrap();
+        sample.preparation_only = false;
+        assert!(check_russian_compulsory_requirements(&graph, rows).is_err());
+    }
 
     #[test]
     fn russian_compulsory_preserves_split_skills_pages_and_distinct_poems() {
