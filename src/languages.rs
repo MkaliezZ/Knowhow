@@ -287,6 +287,8 @@ struct RussianTextbook {
     image_offset: u16,
     #[serde(default)]
     page_images: BTreeMap<u16, String>,
+    #[serde(default)]
+    facsimile_pages: BTreeMap<u16, String>,
     transcribed_pages: BTreeMap<u16, String>,
     sections: Vec<RussianTextbookSection>,
 }
@@ -2915,6 +2917,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
 }
 
 pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperCoverage> {
+    const FACSIMILE: &str = "https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBjmqilE48vUAYochGCCBqRFKmCv3QAAJWIwAC3LgYVel4eJHNaUZVPQQ.pdf";
     let book: RussianTextbook = serde_json::from_str(RUSSIAN_GRADE8_UPPER_GUIDANCE)?;
     let source = graph
         .sources
@@ -2926,11 +2929,15 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
             && book.reference == source.url
             && book.reference == format!("https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId={RUSSIAN_GRADE8_UPPER_BOOK_ID}&catalogType=tchMaterial&subCatalog=tchMaterial")
             && book.image_offset == 7
-            && book.page_images.keys().copied().eq(1..=29)
+            && book.page_images.keys().copied().eq(1..=42)
             && book.page_images.iter().all(|(page, path)| {
                 [1, 2, 3].into_iter().any(|mirror| path.starts_with(&format!(
                     "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE8_UPPER_BOOK_ID}.t/"
                 ))) && path.ends_with(&format!("/transcode/image/{}.jpg", page + book.image_offset))
+            })
+            && book.facsimile_pages.keys().copied().eq(43..=44)
+            && book.facsimile_pages.iter().all(|(page, path)| {
+                path == &format!("{FACSIMILE}#page={}", page + 8)
             })
             && book.transcribed_pages.is_empty(),
         "invalid Russian Grade 8 upper volume source"
@@ -3027,6 +3034,56 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
         elective_words: &["зада́ча"],
         expressions: &[],
     };
+    let third = RussianThematicLesson {
+        unit: "将来时与周计划",
+        pages: [30, 44],
+        exercises: [
+            &[31, 31],
+            &[32, 33, 34, 34, 35, 36],
+            &[37, 37, 37],
+            &[39, 39, 40, 40, 40],
+            &[41, 42, 42, 42, 42, 43, 43],
+        ],
+        grammar: &[
+            ("动词将来时", 32),
+            ("动词将来时的构成", 32),
+            ("че́рез + 第四格", 34),
+            ("星期的名称和某个星期几", 35),
+            ("名词第二格的用法（表示人或物的性质和特征）", 35),
+            ("名词第二格的用法（表示人或物的所属关系）", 36),
+        ],
+        vocabulary: &[(
+            44,
+            &[
+                "воскресе́нье",
+                "вто́рник",
+                "гриб",
+                "гуля́ть",
+                "за́втра",
+                "кани́кулы",
+                "когда́",
+                "купа́ться",
+                "мо́жно",
+                "неде́ля",
+                "о́зеро",
+                "понеде́льник",
+                "пя́тница",
+                "роя́ль",
+                "снача́ла",
+                "собира́ть/собра́ть",
+                "среда́",
+                "суббо́та",
+                "танцева́ть/станцева́ть",
+                "то́лько",
+                "че́рез",
+                "четве́рг",
+                "экску́рсия",
+                "стихотворе́ние",
+            ],
+        )],
+        elective_words: &["стихотворе́ние"],
+        expressions: &[],
+    };
     type ActivityParts = &'static [&'static [(u16, usize)]];
     let first_subitems: [ActivityParts; 5] = [
         &[&[(2, 6)], &[]],
@@ -3065,7 +3122,18 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
             &[],
         ],
     ];
-    let expected_lessons = [(first, first_subitems), (second, second_subitems)];
+    let third_subitems: [ActivityParts; 5] = [
+        &[&[(31, 6)], &[]],
+        &[&[(32, 2), (33, 4)], &[], &[(34, 4)], &[], &[(35, 5)], &[]],
+        &[&[], &[(37, 4)], &[]],
+        &[&[(39, 4)], &[(39, 5)], &[], &[(40, 2)], &[]],
+        &[&[(41, 19)], &[(42, 4)], &[], &[(42, 3)], &[], &[], &[]],
+    ];
+    let expected_lessons = [
+        (first, first_subitems),
+        (second, second_subitems),
+        (third, third_subitems),
+    ];
     ensure!(
         book.sections.len() == expected_lessons.len(),
         "invalid Russian Grade 8 upper volume lesson count"
@@ -3125,10 +3193,10 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
                 .as_deref()
                 .map(|form| (term.word.as_str(), form, term.printed_page))
         });
-        let expected_forms: &[(&str, &str, u16)] = if index == 1 {
-            &[("до́лгий", "до́лго", 28)]
-        } else {
-            &[]
+        let expected_forms: &[(&str, &str, u16)] = match lesson.chapter.as_str() {
+            "Уро́к 2" => &[("до́лгий", "до́лго", 28)],
+            "Уро́к 3" => &[("среда́", "сре́ду", 44)],
+            _ => &[],
         };
         ensure!(
             related_forms.eq(expected_forms.iter().copied()),
@@ -3140,7 +3208,8 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
         } else {
             ensure!(
                 lesson.literary_works.is_empty(),
-                "unexpected Russian literary works in lesson 1"
+                "unexpected Russian literary works in {}",
+                lesson.chapter
             );
         }
         coverage.listening += listening;
@@ -3478,14 +3547,17 @@ fn check_russian_textbook_topics<'a>(
             .get(id)
             .with_context(|| format!("unknown Russian textbook topic {id}"))?;
         let page = entry.printed_page;
-        let (location, path) = match book.page_images.get(&page) {
-            Some(path) => (format!("印刷第 {page} 页"), path),
-            None => (
+        let (location, path) = if let Some(path) = book.page_images.get(&page) {
+            (format!("印刷第 {page} 页"), path)
+        } else if let Some(path) = book.facsimile_pages.get(&page) {
+            (format!("印刷第 {page} 页（同版书影）"), path)
+        } else {
+            (
                 format!("印刷第 {page} 页（公开转写）"),
                 book.transcribed_pages
                     .get(&page)
                     .context("missing Russian textbook source page")?,
-            ),
+            )
         };
         let qids = graph.questions_for(id);
         let [basic, transfer] = qids else {
@@ -3515,6 +3587,7 @@ fn check_russian_textbook_topics<'a>(
                         && placement.chapter.as_deref() == Some(&section.chapter)
                         && placement.unit.as_deref() == Some(&section.unit)
                         && placement.reference.as_deref() == Some(path)
+                        && (!book.facsimile_pages.contains_key(&page) || placement.reader.is_none())
                         && placement.diagnostic_questions == qids
                 }),
             "invalid Russian textbook evidence for {id} in {}",
