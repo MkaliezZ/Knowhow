@@ -74,6 +74,8 @@ struct JapaneseTextbookSection {
     vocabulary_items: Vec<JapaneseVocabularyItem>,
     #[serde(default)]
     lesson_wordlists: Vec<JapaneseLessonWordlist>,
+    #[serde(default)]
+    appendix_groups: Vec<JapaneseAppendixGroup>,
 }
 
 #[derive(Deserialize)]
@@ -110,6 +112,47 @@ struct JapaneseLessonWordlist {
     rows: Vec<Vec<String>>,
 }
 
+#[derive(Clone, Copy, Deserialize, PartialEq, Eq)]
+#[serde(rename_all = "snake_case")]
+enum JapaneseAppendixKind {
+    Listening,
+    Reading,
+    Rubric,
+}
+
+#[derive(Deserialize)]
+struct JapaneseAppendixGroup {
+    chapter: String,
+    heading: String,
+    number: u8,
+    printed_pages: [u16; 2],
+    kind: JapaneseAppendixKind,
+    focus: String,
+    items: Vec<JapaneseAppendixGroupItem>,
+}
+
+#[derive(Deserialize)]
+struct JapaneseAppendixGroupItem {
+    #[serde(flatten)]
+    topic: JapaneseTextbookTopic,
+    item: u8,
+    criterion: Option<String>,
+    levels: Option<[String; 3]>,
+}
+
+pub struct JapaneseGrade7Coverage {
+    pub sections: usize,
+    pub placements: usize,
+    pub grammar_and_communication: usize,
+    pub vocabulary: usize,
+    pub wordlists: usize,
+    pub wordlist_topics: usize,
+    pub recording_exercises: usize,
+    pub recording_items: usize,
+    pub rubric_tables: usize,
+    pub rubric_criteria: usize,
+}
+
 fn japanese_vocabulary_lesson(code: &str) -> Option<String> {
     let (lesson, table) = code.split_once('-')?;
     let (prefix, number, last_lesson) = match lesson.strip_prefix("入门") {
@@ -121,9 +164,106 @@ fn japanese_vocabulary_lesson(code: &str) -> Option<String> {
         .then(|| format!("词汇索引 · {prefix}第 {number} 课生词表 {table}"))
 }
 
-pub fn check_japanese_grade7(
+fn check_japanese_appendix_groups<'a>(
+    section: &'a JapaneseTextbookSection,
     graph: &Catalog,
-) -> Result<(usize, usize, usize, usize, usize, usize)> {
+    section_topics: &BTreeSet<&str>,
+    section_names: &mut BTreeSet<(&'a str, &'a str)>,
+) -> Result<()> {
+    use JapaneseAppendixKind::{Listening, Reading, Rubric};
+    let expected: &[(JapaneseAppendixKind, [u16; 2], u8, usize)] = match section.printed_page {
+        266 => &[
+            (Listening, [266, 266], 2, 3),
+            (Listening, [266, 266], 3, 8),
+            (Listening, [266, 266], 2, 12),
+            (Listening, [266, 266], 3, 8),
+            (Listening, [266, 266], 2, 12),
+            (Listening, [266, 266], 3, 9),
+            (Listening, [267, 267], 2, 12),
+            (Listening, [267, 267], 3, 4),
+            (Listening, [267, 267], 5, 4),
+            (Listening, [268, 268], 5, 4),
+            (Listening, [268, 268], 1, 4),
+            (Listening, [268, 269], 8, 1),
+            (Listening, [269, 269], 1, 4),
+            (Listening, [269, 270], 7, 4),
+            (Listening, [270, 270], 4, 4),
+            (Listening, [270, 270], 1, 4),
+            (Listening, [271, 271], 4, 1),
+            (Listening, [271, 272], 4, 4),
+            (Listening, [272, 272], 1, 6),
+            (Reading, [272, 272], 7, 1),
+        ],
+        320 => &[
+            (Rubric, [320, 320], 1, 3),
+            (Rubric, [321, 321], 2, 4),
+            (Rubric, [322, 322], 3, 3),
+            (Rubric, [323, 323], 4, 3),
+            (Rubric, [324, 324], 5, 4),
+        ],
+        _ => &[],
+    };
+    ensure!(
+        section
+            .appendix_groups
+            .iter()
+            .map(|group| (
+                group.kind,
+                group.printed_pages,
+                group.number,
+                group.items.len()
+            ))
+            .eq(expected.iter().copied()),
+        "incomplete Japanese Grade 7 appendix groups in {}",
+        section.chapter
+    );
+    for group in &section.appendix_groups {
+        let [first, last] = group.printed_pages;
+        let prefix = match group.kind {
+            Listening => "录音 · ",
+            Reading => "附录阅读 · ",
+            Rubric => "量规 · ",
+        };
+        ensure!(
+            group
+                .chapter
+                .strip_prefix(prefix)
+                .is_some_and(|name| !name.trim().is_empty())
+                && section_names.insert((section.unit.as_str(), group.chapter.as_str()))
+                && !group.heading.trim().is_empty()
+                && !group.focus.trim().is_empty(),
+            "invalid Japanese Grade 7 appendix group {}",
+            group.chapter
+        );
+        for (i, item) in group.items.iter().enumerate() {
+            let id = item.topic.id.as_str();
+            let valid_fields = if group.kind == Rubric {
+                item.criterion
+                    .as_ref()
+                    .is_some_and(|name| !name.trim().is_empty())
+                    && item.levels.as_ref().is_some_and(|levels| {
+                        levels.iter().all(|level| !level.trim().is_empty())
+                            && levels.iter().collect::<BTreeSet<_>>().len() == 3
+                    })
+            } else {
+                item.criterion.is_none() && item.levels.is_none()
+            };
+            ensure!(
+                usize::from(item.item) == i + 1
+                    && (first..=last).contains(&item.topic.printed_page)
+                    && section_topics.contains(id)
+                    && valid_fields
+                    && graph.questions_for(id).iter().all(|q| {
+                        graph.questions[q].audio.is_some() == (group.kind == Listening)
+                    }),
+                "invalid Japanese Grade 7 appendix group item for {id}"
+            );
+        }
+    }
+    Ok(())
+}
+
+pub fn check_japanese_grade7(graph: &Catalog) -> Result<JapaneseGrade7Coverage> {
     let book: JapaneseTextbook = serde_json::from_str(JAPANESE_GRADE7_GUIDANCE)?;
     let source = graph
         .sources
@@ -153,6 +293,10 @@ pub fn check_japanese_grade7(
     let mut section_names = BTreeSet::new();
     let mut appendix_count = 0;
     let mut vocabulary_count = 0;
+    let mut recording_exercises = 0;
+    let mut recording_items = 0;
+    let mut rubric_tables = 0;
+    let mut rubric_criteria = 0;
     let mut wordlist_locations = BTreeMap::new();
     let mut verified_wordlists = BTreeSet::new();
     for section in &book.sections {
@@ -260,6 +404,16 @@ pub fn check_japanese_grade7(
             );
         }
         appendix_count += section.appendix_items.len();
+        check_japanese_appendix_groups(section, graph, &section_topics, &mut section_names)?;
+        for group in &section.appendix_groups {
+            if group.kind == JapaneseAppendixKind::Rubric {
+                rubric_tables += 1;
+                rubric_criteria += group.items.len();
+            } else {
+                recording_exercises += 1;
+                recording_items += group.items.len();
+            }
+        }
         let vocabulary_pages: &[(u16, u8, usize)] = if section.printed_page == 273 {
             &[
                 (273, 20, 3),
@@ -374,6 +528,16 @@ pub fn check_japanese_grade7(
                     item.topic.printed_page,
                 )
             }))
+            .chain(section.appendix_groups.iter().flat_map(|group| {
+                group.items.iter().map(move |item| {
+                    (
+                        unit,
+                        group.chapter.as_str(),
+                        &item.topic,
+                        item.topic.printed_page,
+                    )
+                })
+            }))
             .chain(
                 vocabulary_chapters
                     .iter()
@@ -442,14 +606,18 @@ pub fn check_japanese_grade7(
             }),
         "unregistered Japanese Grade 7 textbook placement"
     );
-    Ok((
-        book.sections.len(),
-        placements.len(),
-        appendix_count,
-        vocabulary_count,
-        verified_wordlists.len(),
-        verified_wordlist_topics,
-    ))
+    Ok(JapaneseGrade7Coverage {
+        sections: book.sections.len(),
+        placements: placements.len(),
+        grammar_and_communication: appendix_count,
+        vocabulary: vocabulary_count,
+        wordlists: verified_wordlists.len(),
+        wordlist_topics: verified_wordlist_topics,
+        recording_exercises,
+        recording_items,
+        rubric_tables,
+        rubric_criteria,
+    })
 }
 
 pub fn check(graph: &Catalog) -> Result<(usize, usize)> {

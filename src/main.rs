@@ -25,14 +25,7 @@ async fn main() -> Result<()> {
             let (arts_modules, arts_topics) = arts_standalone::check(&graph)?;
             let (language_topics, language_listening) = languages::check(&graph)?;
             let (european_topics, european_listening) = languages::check_european(&graph)?;
-            let (
-                japanese_grade7_sections,
-                japanese_grade7_placements,
-                japanese_grade7_appendix,
-                japanese_grade7_vocabulary,
-                japanese_grade7_wordlists,
-                japanese_grade7_wordlist_topics,
-            ) = languages::check_japanese_grade7(&graph)?;
+            let japanese_grade7 = languages::check_japanese_grade7(&graph)?;
             let chinese_teaching_guidance = standards::chinese_teaching_guidance()?;
             let [
                 chinese_primary_grade1_upper,
@@ -163,10 +156,22 @@ async fn main() -> Result<()> {
                 "德语、法语与西班牙语：{european_topics} 个知识点及课堂任务，{european_listening} 道听辨题"
             );
             println!(
-                "人教版七年级日语：{japanese_grade7_sections} 个教材栏目，{japanese_grade7_placements} 个练习入口，含 {japanese_grade7_appendix} 个语法和交际附录分项及 {japanese_grade7_vocabulary} 个词汇条目"
+                "人教版七年级日语：{} 个教材栏目，{} 个练习入口，含 {} 个语法和交际附录分项及 {} 个词汇条目",
+                japanese_grade7.sections,
+                japanese_grade7.placements,
+                japanese_grade7.grammar_and_communication,
+                japanese_grade7.vocabulary
             );
             println!(
-                "人教版七年级日语课内生词：{japanese_grade7_wordlists} 张词表，{japanese_grade7_wordlist_topics} 个词项有课内原页"
+                "人教版七年级日语课内生词：{} 张词表，{} 个词项有课内原页",
+                japanese_grade7.wordlists, japanese_grade7.wordlist_topics
+            );
+            println!(
+                "人教版七年级日语录音附录和量规：{} 组共 {} 个题项，{} 张量规共 {} 个评价要素",
+                japanese_grade7.recording_exercises,
+                japanese_grade7.recording_items,
+                japanese_grade7.rubric_tables,
+                japanese_grade7.rubric_criteria
             );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"

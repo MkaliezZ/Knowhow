@@ -2,7 +2,7 @@
 
 依据国家中小学智慧教育平台在架本。编写说明注明依据《义务教育日语课程标准（2022 年版）》，平台书影共 338 张，正文印刷页加 11 为书影序号。版权页可核人民教育出版社、主编及编写单位，未载具体印次及 ISBN。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2b2b93de-48d9-742d-4409-7e3aedc90a59&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/6.jpg) · [目录起页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/8.jpg)
 
-全册已有 **25 个教材栏目、2,981 个练习入口**，涉及 1,041 个去重知识点和 2,082 道去重题。每个栏目有一项课堂活动和可观察证据。六批共加入 1,358 条辅助关系，其中 81 条跨学科。 [栏目、原页定位与课堂任务](../practice/japanese-pep-grade7.json) · [义教日语课标](../standards/japanese-russian.md)
+全册已有 **25 个教材栏目、3,233 个练习入口**，涉及 1,167 个去重知识点和 2,334 道去重题。每个栏目有一项课堂活动和可观察证据。七批共加入 1,509 条辅助关系，其中 89 条跨学科。 [栏目、原页定位与课堂任务](../practice/japanese-pep-grade7.json) · [义教日语课标](../standards/japanese-russian.md)
 
 | 教材单元 | 印刷起页及核对范围 | 练习入口 |
 | --- | --- | ---: |
@@ -11,7 +11,7 @@
 | 第二单元 休闲活动 | 三课始于 111、127、143 页，小结 158 页。爱好交流、运动会报道、家庭休闲发言、交际回应和 6 张生词表。 | 205 |
 | 第三单元 感知社会 | 三课始于 169、183、197 页，小结 211 页。料理卡、职业介绍、守约事例、不同场合的开场和 6 张生词表。 | 199 |
 | 第四单元 健康成长 | 三课始于 219、231、245 页，小结 258 页。习惯记录、留言建议、成长证据、复测计划和 6 张生词表。 | 160 |
-| 附录 | 录音文字、词汇表、交际用语、语法项目与学习评价量规分别始于 266、273、307、309、320 页。交际、语法和已核词汇范围列在下文。 | 2,050 |
+| 附录 | 录音文字、词汇表、交际用语、语法项目与学习评价量规分别始于 266、273、307、309、320 页。五类附录的逐项核对范围见下文。 | 2,302 |
 
 目录筛选依次选「日语」「初中」「7 年级」，在教材版本中选「人教版义务教育日语（2022年课标修订）」，册次选「七年级全一册」。可按单元或课次选练。复用题保持原知识点与题目编号，可从教材或课标入口进入。课堂任务接口为 `GET /api/practice/japanese-pep-grade7`。
 
@@ -66,4 +66,30 @@
 | 第 11 课 | [236](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/247.jpg) | [244](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/255.jpg) | 54 |
 | 第 12 课 | [250](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/261.jpg) | [257](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/268.jpg) | 50 |
 
-第 266–272 页录音文字和第 320–324 页学习评价量规样表仍待逐项入库。八、九年级已定位国家平台教材，正文、附录与题证待续。 [八年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [九年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1021e4bc-163f-4d8a-ae00-465aeaa75825&catalogType=tchMaterial)
+## 录音文字第 266–272 页
+
+附录的 20 组共 109 项均有分组选练入口和印刷页定位。19 组听辨共 108 项，每项有两道新编听辨题，共用 206 段合成录音。第四单元综合练习第 7 题是一项书面回应，从「附录阅读」入口选练。跨页题组保留完整页幅，各小项链接至其实际印刷页。 [录音制作与授权](../standards/japanese-russian.md)
+
+| 组起页 | 开始于该页的题组 | 这些组的小项合计 |
+| --- | ---: | ---: |
+| [266](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/277.jpg) | 6 | 52 |
+| [267](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/278.jpg) | 3 | 20 |
+| [268](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/279.jpg) | 3 | 9 |
+| [269](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/280.jpg) | 2 | 8 |
+| [270](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/281.jpg) | 2 | 8 |
+| [271](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/282.jpg) | 2 | 5 |
+| [272](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/283.jpg) | 2 | 7 |
+
+## 学习评价量规第 320–324 页
+
+五张表的 17 项评价要素各有 A、B、C 三级课堂证据示例，以及一题基础判断和一题迁移。比如「实时记录」可用笔记中的建议提出人和相关事实，核对讨论中的意见能否回查。录音附录和量规合计新增 126 个知识点、252 道原创题及 151 条辅助关系，其中 8 条跨学科。
+
+| 印刷原页 | 量规 | 评价要素 |
+| --- | --- | ---: |
+| [320](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/331.jpg) | 信息搜集评价量规 | 3 |
+| [321](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/332.jpg) | 小组讨论评价量规 | 4 |
+| [322](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/333.jpg) | 汇报表现评价量规 | 3 |
+| [323](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/334.jpg) | 非文本类作品评价量规 | 3 |
+| [324](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/335.jpg) | 文本类作品评价量规 | 4 |
+
+八、九年级已定位国家平台教材，正文、附录与题证待续。 [八年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [九年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1021e4bc-163f-4d8a-ae00-465aeaa75825&catalogType=tchMaterial)
