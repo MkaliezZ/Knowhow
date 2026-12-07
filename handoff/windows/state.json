@@ -3948,9 +3948,62 @@
     "other_subject_topic_counts_matched": 22,
     "other_subject_source_catalogs_unchanged": true
   },
+  "russian_compulsory_lexicon_second_pages_verified": {
+    "subject": "俄语",
+    "api_path": "/api/practice/russian-compulsory-standard",
+    "edition": "义务教育俄语课程标准（2022年版）",
+    "volume": "词汇附录",
+    "printed_pages": [
+      64,
+      70
+    ],
+    "pdf_pages": [
+      71,
+      77
+    ],
+    "new_curriculum_rows": 163,
+    "cumulative_curriculum_rows": 774,
+    "required_words_scoped": 147,
+    "elective_words_scoped": 16,
+    "reused_topic_pairs": 20,
+    "new_topics": 143,
+    "new_diagnostic_questions": 286,
+    "typed_questions": 13,
+    "unique_evidence_questions": 326,
+    "words_with_printed_tags": 33,
+    "words_with_multiple_forms": 15,
+    "links_added": 168,
+    "cross_subject_links_added": 7,
+    "suggested_grade_counts": {
+      "8": 66,
+      "7": 96,
+      "9": 1
+    },
+    "registered_curriculum_requirements": 7898,
+    "topics": 15338,
+    "diagnostic_questions": 110876,
+    "diagnostic_ready": 15274,
+    "observation_ready": 64,
+    "links": 24084,
+    "cross_subject_links": 4736,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 15338,
+    "isolated_topics": 0,
+    "rust_tests_passed": 169,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_checks_passed": 1199,
+    "http_vocabulary_scopes_diagnosed": 163,
+    "legacy_sqlite_sessions_resumed": 3,
+    "edge_smoke_passed": true,
+    "other_subject_topic_counts_matched": 22,
+    "other_subject_source_catalogs_unchanged": true
+  },
   "next_focus": {
     "subject": "其他学科核对后补充俄语教材，继续全学科开发",
-    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语课标共 611 项已接入，含附录 4 首批印刷第 54–63 页 212 个词条。续做余下 687 个词条，继续核对九年级下册修订本在架书影。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
+    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语课标共 774 项已接入，含附录 4 印刷第 54–70 页 375 个词条。续做第 71–93 页余下 524 个词条，继续核对九年级下册修订本在架书影。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
       "publisher_image_base": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image",
@@ -4661,7 +4714,7 @@
         "词汇表": 54,
         "教学案例": 94
       },
-      "next_work": "保持要求的实际层级和原页。附录 4 印刷第 54–63 页的 212 个词条已配题入库。第 64–70 页 163 个词条已校读原形、重音及标记，接续配题并核对余页。"
+      "next_work": "保持要求的实际层级和原页。附录 4 印刷第 54–70 页的 375 个词条已配题入库。第 71–75 页 116 个词条已初步校读原形、重音及标记，接续配题并核对余页。"
     },
     "russian_compulsory_knowledge_and_skills_source": {
       "verified_printed_pages": [
@@ -4672,7 +4725,7 @@
         20,
         35
       ],
-      "next_section": "附录 4 第 64–93 页",
+      "next_section": "附录 4 第 71–93 页",
       "tables": {
         "表 2": {
           "name": "语音知识",
@@ -4921,7 +4974,7 @@
       ],
       "required_vocabulary_target": 817,
       "elective_vocabulary_target": 82,
-      "status": "第 28–63、94–104 页已入库。附录 4 第 54–63 页逐词题证已接入，接续第 64–70 页的 163 个已校读词条和第 71–93 页。继续用实际题目逐词核对。"
+      "status": "第 28–70、94–104 页已入库。附录 4 第 54–70 页逐词题证已接入，接续第 71–75 页的 116 个已校读词条和第 76–93 页。"
     },
     "russian_compulsory_lexicon_source": {
       "official_pdf": "https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582353002089.pdf#page=61",
@@ -5031,35 +5084,35 @@
         0,
         0
       ],
-      "first_transcribed_printed_pages": [
+      "transcribed_rows": 491,
+      "transcribed_required": 440,
+      "transcribed_elective": 51,
+      "status": "899 项已按原版版面词条与星标核对。第 54–70 页已接入，第 71–75 页已校读原文，余页继续核对。",
+      "transcribed_printed_pages": [
         54,
-        63
-      ],
-      "transcribed_rows": 212,
-      "transcribed_required": 188,
-      "transcribed_elective": 24,
-      "status": "899 项为按原版版面词条与星标核对的总数。印刷第 54–63 页已接入，印刷第 64–70 页已校读原文。继续词条题证，并校读印刷第 71–93 页。"
+        75
+      ]
     },
     "russian_compulsory_lexicon_next_pages": {
       "registered_printed_pages": [
         54,
-        63
-      ],
-      "registered_words": 212,
-      "remaining_printed_pages": [
-        64,
-        93
-      ],
-      "remaining_required": 629,
-      "remaining_elective": 58,
-      "next_transcribed_printed_pages": [
-        64,
         70
       ],
-      "next_transcribed_required": 147,
-      "next_transcribed_elective": 16,
-      "next_transcribed_total": 163,
-      "status": "原页词条已校读，进入配题时保留不变格及词类标记。"
+      "registered_words": 375,
+      "remaining_printed_pages": [
+        71,
+        93
+      ],
+      "remaining_required": 482,
+      "remaining_elective": 42,
+      "next_transcribed_printed_pages": [
+        71,
+        75
+      ],
+      "next_transcribed_required": 105,
+      "next_transcribed_elective": 11,
+      "next_transcribed_total": 116,
+      "status": "第 71–75 页已校读词形、重音和标记。接续配题，保留否定代词搭配的原表说明。"
     },
     "russian_senior_textbook_sources": {
       "public_reader_index": "https://textbook.synaiv.com/library/e7bbcefe/6a747ea8/",
@@ -5299,7 +5352,7 @@
       "vocabulary_start_page": 71,
       "appendix_start_page": 75
     },
-    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。义教和高中现行课标词法附录、高中日语其余课次、俄语七下原图原音、八上原配录音及八下第 1–114 页已接入，第 43–114 页使用同版书影。九年级上册修订教材第 1–108 页全册已接入。义教俄语课标课程实施和附录 1、2、3、5 已接入。附录 4 首批完成，继续第 64–93 页词条、九年级下册修订本及已核书目的七册高中教材。",
+    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。义教和高中现行课标词法附录、高中日语其余课次、俄语七下原图原音、八上原配录音及八下第 1–114 页已接入，第 43–114 页使用同版书影。九年级上册修订教材第 1–108 页全册已接入。义教俄语课标课程实施和附录 1、2、3、5 已接入。附录 4 第 54–70 页已接入，继续第 71–93 页词条、九年级下册修订本及已核书目的七册高中教材。",
     "pending_arts_sources": "普通高中独立音乐、美术 2025 年修订全文逐条定位及各教材正文待补",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }

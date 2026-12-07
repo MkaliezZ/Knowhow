@@ -7169,6 +7169,13 @@ fn russian_compulsory_lexicon_sections(rows: &[Requirement]) -> Result<Vec<Russi
         (&[61], 23, 2),
         (&[62], 21, 1),
         (&[63], 22, 0),
+        (&[64], 22, 2),
+        (&[65], 23, 0),
+        (&[66], 24, 3),
+        (&[67], 24, 4),
+        (&[68], 23, 1),
+        (&[69], 23, 2),
+        (&[70], 24, 4),
     ];
     ensure!(
         rows.len() == COUNTS.iter().map(|&(_, count, _)| count).sum::<usize>(),
@@ -7188,7 +7195,12 @@ fn russian_compulsory_lexicon_sections(rows: &[Requirement]) -> Result<Vec<Russi
                 .take(1)
                 .flat_map(char::to_uppercase)
                 .collect();
-            let printed_forms: BTreeSet<_> = russian_vocabulary_forms(&entry.headword)
+            let expanded_headword = entry
+                .headword
+                .strip_suffix("(-те)")
+                .map(|stem| format!("{stem}/{stem}те"));
+            let headword = expanded_headword.as_deref().unwrap_or(&entry.headword);
+            let printed_forms: BTreeSet<_> = russian_vocabulary_forms(headword)
                 .chain(
                     entry
                         .form_note
@@ -7208,7 +7220,17 @@ fn russian_compulsory_lexicon_sections(rows: &[Requirement]) -> Result<Vec<Russi
                     && forms.len() == entry.forms.len()
                     && forms == printed_forms
                     && entry.printed_tag.as_deref().is_none_or(|tag| {
-                        matches!(tag, "阳" | "阴" | "中" | "复" | "未" | "完" | "短尾")
+                        matches!(
+                            tag,
+                            "阳" | "阴"
+                                | "中"
+                                | "复"
+                                | "未"
+                                | "完"
+                                | "短尾"
+                                | "阳，不变"
+                                | "中，不变"
+                        )
                     })
                     && seen.insert(entry.headword.as_str()),
                 "义教俄语课标附录 4 第 {page} 页第 {ordinal} 条的词形或编号不符"
@@ -7950,6 +7972,19 @@ mod tests {
             .find(|row| row.section == "附录 4 · 第 62 页 · 7 · есть/съесть")
             .unwrap();
         assert_ne!(possession.topics, eating.topics);
+
+        let lexeme = |headword: &str| {
+            rows.iter()
+                .filter_map(|row| row.lexeme.as_ref())
+                .find(|entry| entry.headword == headword)
+                .unwrap()
+        };
+        assert_eq!(
+            lexeme("здра́вствуй(-те)").forms,
+            ["здра́вствуй", "здра́вствуйте"]
+        );
+        assert_eq!(lexeme("кино́").printed_tag.as_deref(), Some("中，不变"));
+        assert_eq!(lexeme("ко́фе").printed_tag.as_deref(), Some("阳，不变"));
 
         let wrapped = rows
             .iter()
