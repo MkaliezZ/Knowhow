@@ -328,7 +328,8 @@ async fn main() -> Result<()> {
                 russian_senior_required1.appendix_placements,
             );
             println!(
-                "人教版高中俄语必修第二册第 1 课：{} 个选练入口、{} 个听辨入口、{} 组活动和 {} 个词项",
+                "人教版高中俄语必修第二册前 {} 课：{} 个选练入口、{} 个听辨入口、{} 组活动和 {} 个词项",
+                russian_senior_required2.lessons,
                 russian_senior_required2.placements,
                 russian_senior_required2.listening,
                 russian_senior_required2.exercises,

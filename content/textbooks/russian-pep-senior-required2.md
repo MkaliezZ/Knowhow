@@ -1,6 +1,6 @@
 # 人教版高中俄语必修第二册逐页对照
 
-人民教育出版社普通高中俄语必修第二册第 1 课覆盖印刷第 1–23 页。ISBN 为 9787107335952。印刷页加 7 对应国家平台书影页序。目录按「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第二册」选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=904ead74-41d3-4aa6-867f-5c401b0bb52d&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required2.json)
+人民教育出版社普通高中俄语必修第二册前两课已接入印刷第 1–43 页，共 416 个选练入口。ISBN 为 9787107335952。印刷页加 7 对应国家平台书影页序。目录按「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第二册」选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=904ead74-41d3-4aa6-867f-5c401b0bb52d&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required2.json)
 
 ## 第 1 课 朋友与友谊
 
@@ -17,4 +17,19 @@
 
 17 项听辨共配 34 段原创合成录音。课堂讲述、实际采访和角色演练的表现需另行取证。读到课本人物关于动物行为的解释时，题组要求区分叙述观察与可复查的科学证据。教材原配录音待核。 [美国地质调查局地震科普](https://www.usgs.gov/faqs/can-animals-predict-earthquakes)
 
-本册五课起页为第 1、24、44、63、85 页。字母词表在第 109–113 页，主题词表在第 113–117 页，数词表在第 117 页。平台第 8–49 张为印刷第 1–42 页的官方预览，印刷第 43 页以后采用公开阅读目录核对的国家平台同版书影。接续第 2 课第 24–43 页。 [同版公开阅读目录](https://textbook.synaiv.com/book/904ead74-41d3-4aa6-867f-5c401b0bb52d/)
+## 第 2 课 电话与互联网
+
+| 印刷页 | 内容与题证 |
+|---|---|
+| [24](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/31.jpg) | 区分通话渠道和设备功能，提出跨国拨号和学生上网的讨论任务 |
+| [25–26](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/32.jpg) | 3 组课前活动，保留双轮电话对话的 9 个留白及 4 类资料准备 |
+| [26–34](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/33.jpg) | 11 组课堂活动，含日记 6 处词形变化、号码表 6 项、三段话轮排序、三段对话补全、5 项电话正误、6 幅情景图听辨、电话礼节、正反各 5 条论据、手机功能对话及 6 项调查字段 |
+| [35–38](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/42.jpg) | 3 组阅读活动，含词干和词尾、8 组同源词、15 个第四格和第五格填空，以及 4 项选择和跨页 5 项简答。保留资料来源、免费与收费范围、网上学习、隐私保护、5 个家庭角色和《天鹅湖》的参照 |
+| [39–42](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/46.jpg) | 7 组选学活动，含 4 个介词用法、6 个电话动词分项、5 个错拨听辨、4 个跨页通话情景、电话礼节、给妮娜回信和六位学生的访谈 |
+| [42](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/49.jpg) · [43，同版书影](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/50.jpg) | 33 个普通词头、6 个选学词和 5 个附列副词。добавля́ть／доба́вить 的变位跨第 42–43 页，同一个题组链接到两页 |
+
+第 2 课有 223 个选练入口，关联 191 个知识点及 382 道去重诊断题。新增 189 个知识点、378 道题和 203 条图谱关系，其中 8 条跨学科。46 道题可输入俄语。21 项听辨配 42 段原创合成录音。教材原配录音待核。
+
+跨国拨号练习保留原书的位置与举例，给出国际接入前缀、国别码和目的地号码各自的字段。课本的「007」按原例理解，题组以指定拨出条件和号码占位符练习。现行编号表列俄罗斯 +7、中国 +86。 [ITU 国别编号](https://www.itu.int/oth/t0202/en) · [ITU-T E.164](https://www.itu.int/rec/T-REC-E.164-202602-I/en)
+
+本册五课起页为第 1、24、44、63、85 页。字母词表在第 109–113 页，主题词表在第 113–117 页，数词表在第 117 页。第 1–42 页使用官方平台预览，第 43 页使用经过核对的同版书影。接续第 3 课第 44–62 页。 [同版公开阅读目录](https://textbook.synaiv.com/book/904ead74-41d3-4aa6-867f-5c401b0bb52d/)

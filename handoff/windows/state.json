@@ -4645,9 +4645,118 @@
     "other_subject_topic_counts_matched": 22,
     "other_subject_source_catalogs_unchanged": true
   },
+  "russian_senior_required2_lesson2_verified": {
+    "subject": "俄语",
+    "api_path": "/api/practice/russian-pep-senior-required2",
+    "edition": "人教版普通高中俄语",
+    "volume": "必修第二册",
+    "lesson": 2,
+    "printed_pages": [
+      24,
+      43
+    ],
+    "official_platform_image_range": [
+      31,
+      49
+    ],
+    "same_edition_facsimile_images": [
+      50
+    ],
+    "image_sha256": {
+      "31": "2447861af213ea69badcbf0efbaeca782971973cc0397f3d4f824c7f50917ccf",
+      "32": "16d184de43f5df44fb954b2691020a0d3a62cd6fbc78e54714604aa29c8cd616",
+      "33": "bbec27d7c486ac52152611ea55d72965b9e2be6828db755aedc0fe8558b1e29a",
+      "34": "6f090bc46eeb2b780bf404ffd42cfcb7dbc3253e76b964d69df5e86376697ce0",
+      "35": "bad5ec10b552c97c9b77c21e872e55d0a0a57b239887f329b56c088b216a080e",
+      "36": "1207d9dff4ceca063d7a3f0f00d964f1b3946d8c1d8759e14c8e6a2e4a47ee91",
+      "37": "20be0bc0ce0e5b313e4baf341d80ec2e07dbe69ef2df62f93864fcd5dba73d26",
+      "38": "6c188d86ad56f88a378d260c88a92686a3b6dd78ee6d5d68cb4288246f2ec0da",
+      "39": "7cd7b289943aaa6eb446ce4e2312f299cd16d284ac22b42e2427aa0542ff2583",
+      "40": "8b30e287a108993c302a2c6b8273a6c0d5324b55a7dbeff0962b85fd46ff7e7f",
+      "41": "14f9bb9b5c31d326b8975443c9afa9b1d55caf09653999e7a6d8223408a7fcd8",
+      "42": "3cd3ebea6a08d448379b19b66fb1b4d7de96c389463696d7016eb2748198be50",
+      "43": "6781f5cfd0dd08304856a36755c0e655e2411f5a64e42141440b2e3015a48b0b",
+      "44": "5ee55818b6d12d014c4b432455e447fbceb34d61b56bb1a1ebc96e7de4251292",
+      "45": "a091b607e27e30b0c73530b44c95d73e2f8185d0220c5daf917036fd30329db6",
+      "46": "c6de402852218098e2c40004defe1112393d13f1d74039d44d6653a16591da98",
+      "47": "74df9b1e599e50a02d2b60bda048299922f556990cbaff69bee5d8347c72cf45",
+      "48": "0805ace5c02c40b31e313a7dd8fde9f97c432d4e24004113ff6f919f4c742f90",
+      "49": "aa6297b07391d8b8ac2a47ed204d0ca6994dbcff5dc2a8198362b6e8d8c948d8",
+      "50": "bb2c5a13c63e60fe9c0054d22dccc9d3e702cb1e73eedd7f4491ea6c5e1058fe"
+    },
+    "topic_placements": 223,
+    "scoped_topics": 191,
+    "scoped_diagnostic_questions": 382,
+    "new_topics": 189,
+    "new_diagnostic_questions": 378,
+    "reused_topic_pairs": 2,
+    "typed_questions": 46,
+    "lesson_words": 39,
+    "elective_words": 6,
+    "related_adverbs": 5,
+    "aspect_pairs": 9,
+    "exercise_groups": {
+      "课前活动": 3,
+      "课堂活动": 11,
+      "篇章阅读与思考": 3,
+      "课内课外选学": 7
+    },
+    "pre_class_exchange_slots": 9,
+    "diary_morphology_slots": 6,
+    "dialling_code_slots": 6,
+    "telephone_order_slots": 18,
+    "telephone_dialogue_cloze_slots": 8,
+    "telephone_comprehension_slots": 5,
+    "internet_picture_slots": 6,
+    "debate_printed_points": 10,
+    "phone_use_survey_fields": 6,
+    "word_formation_families": 8,
+    "reading_morphology_slots": [
+      6,
+      4,
+      5
+    ],
+    "reading_choices": 4,
+    "reading_short_responses": 5,
+    "household_role_cards": 5,
+    "optional_call_verb_slots": 6,
+    "wrong_dial_listening_slots": 5,
+    "phone_etiquette_lexicon_grid_slots": 4,
+    "interview_role_samples": 6,
+    "reading_cultural_work": "П. И. Чайко́вский · Лебеди́ное о́зеро",
+    "cross_page_word": "добавля́ть/доба́вить",
+    "cross_page_word_printed_pages": [
+      42,
+      43
+    ],
+    "listening_placements": 21,
+    "original_synthetic_audio_clips": 42,
+    "original_publisher_audio_verified": false,
+    "links_added": 203,
+    "cross_subject_links_added": 8,
+    "topics": 16723,
+    "diagnostic_questions": 113646,
+    "diagnostic_ready": 16659,
+    "observation_ready": 64,
+    "links": 25670,
+    "cross_subject_links": 4809,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 16723,
+    "isolated_topics": 0,
+    "rust_tests_passed": 169,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_checks_passed": 1418,
+    "legacy_sqlite_sessions_resumed": 3,
+    "edge_smoke_passed": true,
+    "other_subject_topic_counts_matched": 22,
+    "other_subject_source_catalogs_unchanged": true
+  },
   "next_focus": {
     "subject": "其他学科核对后补充俄语教材，继续全学科开发",
-    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1 课印刷第 1–23 页已接入，接续第 2 课第 24–43 页。第 43 页使用已核同版书影。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
+    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册前两课印刷第 1–43 页已接入，共 416 个入口。接续第 3 课第 44–62 页，已核同版书影和词表。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
       "publisher_image_base": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image",
@@ -5761,7 +5870,7 @@
         "义务教育教科书·俄语九年级全一册",
         "俄语九年级上册（根据2022年版课程标准修订）"
       ],
-      "next_work": "接续高中必修第二册第 2 课印刷第 24–43 页。已核对原页分项、33 个普通词头与 6 个选学词项，以及课内跨国拨号示例所需的 ITU 资料。同时追查九年级下册修订版和高中课标原文。"
+      "next_work": "接续高中必修第二册第 3 课印刷第 44–62 页。已核对第 51–69 张同版书影、9 个钟面读法、7 个作息段的时长、35 个普通词头和 4 个选学词项。同时追查九年级下册修订版和高中课标原文。"
     },
     "russian_senior_textbook_sources": {
       "public_reader_index": "https://textbook.synaiv.com/library/e7bbcefe/6a747ea8/",
@@ -5869,6 +5978,27 @@
           ],
           "second_lesson_wordlist_headwords": 33,
           "second_lesson_elective_terms": 6,
+          "second_lesson_registered": true,
+          "third_lesson_printed_pages": [
+            44,
+            62
+          ],
+          "third_lesson_verified_platform_images": [
+            51,
+            69
+          ],
+          "third_lesson_numbered_activities": [
+            3,
+            8,
+            4,
+            7
+          ],
+          "third_lesson_wordlist_printed_pages": [
+            61,
+            62
+          ],
+          "third_lesson_wordlist_headwords": 35,
+          "third_lesson_elective_terms": 4,
           "international_dialling_reference": "https://www.itu.int/oth/t0202/en"
         },
         "必修第一册": {
@@ -6136,7 +6266,7 @@
       "vocabulary_start_page": 71,
       "appendix_start_page": 75
     },
-    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。俄语八年级下册第 1–114 页已接入，第 43–114 页使用同版书影。俄语七下原图原音、八年级原配录音和高中日语其余课次待核。九年级上册修订教材第 1–108 页全册已接入。义教俄语课标课程实施和附录 1、2、3、5 已接入。附录 4 第 54–93 页已全部接入。高中俄语必修第一册正文及书后词表已接入。必修第二册第 1 课已接入并验证，接续第 2 课。继续核对九年级下册修订本、高中俄语 2025 年日常修订课标和高中其他册次。",
+    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。俄语八年级下册第 1–114 页已接入，第 43–114 页使用同版书影。俄语七下原图原音、八年级原配录音和高中日语其余课次待核。九年级上册修订教材第 1–108 页全册已接入。义教俄语课标课程实施和附录 1、2、3、5 已接入。附录 4 第 54–93 页已全部接入。高中俄语必修第一册正文及书后词表已接入。必修第二册前两课已接入并验证，接续第 3 课。继续核对九年级下册修订本、高中俄语 2025 年日常修订课标和高中其他册次。",
     "pending_arts_sources": "普通高中独立音乐、美术 2025 年修订全文逐条定位及各教材正文待补",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }
