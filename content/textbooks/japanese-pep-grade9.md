@@ -153,6 +153,17 @@
 
 跨行排印的专名各登记为一个词项，「国家最高科学技術賞」保留三段印刷声调 `1-0-6`。学生可用同形字题区分「止める」的「とめる／やめる」及「名」的「な／めい」，在图谱中将湿地和动物保护、地图方向及设备数据运用联系到日语词汇。 [科技奖附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/239.jpg) · [北斗系统附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/254.jpg)
 
-第四单元共有 650 个选练入口、243 个去重知识点及 486 道去重题。九年级 24 张词表的 699 个词项均已对应第 224–252 页词汇附录。全册当前有 **2,453 个选练入口、957 个去重知识点及 1,914 道去重题**。
+第四单元共有 650 个选练入口、243 个去重知识点及 486 道去重题。九年级 24 张词表的 699 个词项均已对应第 224–252 页词汇附录。## 录音文字附录
 
-接续核对第 211–223 页录音文字附录，再处理第 253 页起的语法及第 261 页起的评价附录。 [录音附录首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/218.jpg)
+第 211–223 页录音文字附录有 17 组、68 个选练分项，包含一个示例。49 项沿用课内题组，新增 19 个知识点、38 道原创题和 38 段合成录音。另外登记 27 条辅助关系，其中 5 条跨学科。可从「录音文字资料」总入口或所选课次题组练习，境遇有差别的附录题使用独立的原创语境和录音。
+
+| 教材单元 | 印刷原页 | 题组 | 选练分项 |
+| --- | ---: | ---: | ---: |
+| 第一单元 | [211–214](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/218.jpg) | 5 | 18，包括第 1 课示例 |
+| 第二单元 | [214–217](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/221.jpg) | 4 | 16 |
+| 第三单元 | [217–220](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/224.jpg) | 4 | 18 |
+| 第四单元 | [220–223](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/227.jpg) | 4 | 16 |
+
+跨页题组保留原页范围，分项可直接追溯其主要听辨信息所在的页。通过第 11 课印件题区分已备数量、实际人数和差量下限。第四单元综合练习要求比较曾经到过的地方、建议前往的地方与当前的位置线索。 [第 11 课录音文字](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/228.jpg) · [第四单元综合练习](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/229.jpg)
+
+全册当前有 **2,589 个选练入口、976 个去重知识点及 1,952 道去重题**。继续核对第 253–260 页语法项目和第 261–266 页六张学习评价量规。

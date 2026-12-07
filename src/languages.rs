@@ -204,6 +204,8 @@ pub struct JapaneseGrade9Coverage {
     pub listening_items: usize,
     pub wordlists: usize,
     pub vocabulary: usize,
+    pub recording_exercises: usize,
+    pub recording_items: usize,
 }
 
 fn japanese_vocabulary_lesson(code: &str) -> Option<String> {
@@ -224,65 +226,85 @@ fn check_japanese_appendix_groups<'a>(
     section_names: &mut BTreeSet<(&'a str, &'a str)>,
 ) -> Result<()> {
     use JapaneseAppendixKind::{Listening, Reading, Rubric};
-    let expected: &[(JapaneseAppendixKind, [u16; 2], u8, usize)] = match section.printed_page {
-        199 => &[
-            (Listening, [199, 199], 2, 5),
-            (Listening, [199, 200], 5, 5),
-            (Listening, [200, 200], 6, 4),
-            (Listening, [200, 201], 1, 3),
-            (Listening, [201, 202], 6, 4),
-            (Listening, [202, 202], 6, 4),
-            (Listening, [202, 203], 5, 4),
-            (Listening, [203, 203], 1, 3),
-            (Listening, [203, 204], 5, 4),
-            (Listening, [204, 205], 6, 4),
-            (Listening, [205, 205], 6, 4),
-            (Listening, [205, 206], 1, 3),
-            (Listening, [206, 206], 6, 6),
-            (Listening, [207, 207], 7, 4),
-            (Listening, [207, 208], 6, 4),
-            (Listening, [208, 208], 7, 4),
-            (Listening, [209, 209], 1, 3),
-        ],
-        252 => &[
-            (Rubric, [252, 252], 1, 3),
-            (Rubric, [253, 253], 2, 4),
-            (Rubric, [254, 254], 3, 3),
-            (Rubric, [255, 255], 4, 4),
-            (Rubric, [256, 256], 5, 3),
-            (Rubric, [257, 257], 6, 4),
-        ],
-        266 => &[
-            (Listening, [266, 266], 2, 3),
-            (Listening, [266, 266], 3, 8),
-            (Listening, [266, 266], 2, 12),
-            (Listening, [266, 266], 3, 8),
-            (Listening, [266, 266], 2, 12),
-            (Listening, [266, 266], 3, 9),
-            (Listening, [267, 267], 2, 12),
-            (Listening, [267, 267], 3, 4),
-            (Listening, [267, 267], 5, 4),
-            (Listening, [268, 268], 5, 4),
-            (Listening, [268, 268], 1, 4),
-            (Listening, [268, 269], 8, 1),
-            (Listening, [269, 269], 1, 4),
-            (Listening, [269, 270], 7, 4),
-            (Listening, [270, 270], 4, 4),
-            (Listening, [270, 270], 1, 4),
-            (Listening, [271, 271], 4, 1),
-            (Listening, [271, 272], 4, 4),
-            (Listening, [272, 272], 1, 6),
-            (Reading, [272, 272], 7, 1),
-        ],
-        320 => &[
-            (Rubric, [320, 320], 1, 3),
-            (Rubric, [321, 321], 2, 4),
-            (Rubric, [322, 322], 3, 3),
-            (Rubric, [323, 323], 4, 3),
-            (Rubric, [324, 324], 5, 4),
-        ],
-        _ => &[],
-    };
+    let expected: &[(JapaneseAppendixKind, [u16; 2], u8, usize)] =
+        match (section.unit.as_str(), section.printed_page) {
+            ("附录", 199) => &[
+                (Listening, [199, 199], 2, 5),
+                (Listening, [199, 200], 5, 5),
+                (Listening, [200, 200], 6, 4),
+                (Listening, [200, 201], 1, 3),
+                (Listening, [201, 202], 6, 4),
+                (Listening, [202, 202], 6, 4),
+                (Listening, [202, 203], 5, 4),
+                (Listening, [203, 203], 1, 3),
+                (Listening, [203, 204], 5, 4),
+                (Listening, [204, 205], 6, 4),
+                (Listening, [205, 205], 6, 4),
+                (Listening, [205, 206], 1, 3),
+                (Listening, [206, 206], 6, 6),
+                (Listening, [207, 207], 7, 4),
+                (Listening, [207, 208], 6, 4),
+                (Listening, [208, 208], 7, 4),
+                (Listening, [209, 209], 1, 3),
+            ],
+            ("附录", 211) => &[
+                (Listening, [211, 211], 4, 5),
+                (Listening, [212, 212], 2, 4),
+                (Listening, [212, 213], 3, 4),
+                (Listening, [213, 213], 1, 4),
+                (Listening, [214, 214], 5, 1),
+                (Listening, [214, 214], 1, 4),
+                (Listening, [215, 215], 1, 4),
+                (Listening, [215, 216], 2, 4),
+                (Listening, [216, 217], 1, 4),
+                (Listening, [217, 217], 1, 4),
+                (Listening, [218, 218], 5, 4),
+                (Listening, [218, 219], 5, 4),
+                (Listening, [219, 220], 1, 6),
+                (Listening, [220, 220], 4, 4),
+                (Listening, [220, 221], 5, 4),
+                (Listening, [221, 222], 1, 4),
+                (Listening, [222, 223], 1, 4),
+            ],
+            ("附录", 252) => &[
+                (Rubric, [252, 252], 1, 3),
+                (Rubric, [253, 253], 2, 4),
+                (Rubric, [254, 254], 3, 3),
+                (Rubric, [255, 255], 4, 4),
+                (Rubric, [256, 256], 5, 3),
+                (Rubric, [257, 257], 6, 4),
+            ],
+            ("附录", 266) => &[
+                (Listening, [266, 266], 2, 3),
+                (Listening, [266, 266], 3, 8),
+                (Listening, [266, 266], 2, 12),
+                (Listening, [266, 266], 3, 8),
+                (Listening, [266, 266], 2, 12),
+                (Listening, [266, 266], 3, 9),
+                (Listening, [267, 267], 2, 12),
+                (Listening, [267, 267], 3, 4),
+                (Listening, [267, 267], 5, 4),
+                (Listening, [268, 268], 5, 4),
+                (Listening, [268, 268], 1, 4),
+                (Listening, [268, 269], 8, 1),
+                (Listening, [269, 269], 1, 4),
+                (Listening, [269, 270], 7, 4),
+                (Listening, [270, 270], 4, 4),
+                (Listening, [270, 270], 1, 4),
+                (Listening, [271, 271], 4, 1),
+                (Listening, [271, 272], 4, 4),
+                (Listening, [272, 272], 1, 6),
+                (Reading, [272, 272], 7, 1),
+            ],
+            ("附录", 320) => &[
+                (Rubric, [320, 320], 1, 3),
+                (Rubric, [321, 321], 2, 4),
+                (Rubric, [322, 322], 3, 3),
+                (Rubric, [323, 323], 4, 3),
+                (Rubric, [324, 324], 5, 4),
+            ],
+            _ => &[],
+        };
     ensure!(
         section
             .appendix_groups
@@ -328,18 +350,15 @@ fn check_japanese_appendix_groups<'a>(
             } else {
                 item.criterion.is_none() && item.levels.is_none()
             };
-            let source_item = if section.printed_page != 199 {
-                None
-            } else if first == 206 {
-                Some(["1", "2①", "2②", "2③", "2④", "3"][i].to_owned())
-            } else if first == 199 {
-                Some(if i == 0 {
+            let source_item = match (section.printed_page, first) {
+                (199, 206) => Some(["1", "2①", "2②", "2③", "2④", "3"][i].to_owned()),
+                (199, 199) | (211, 211) => Some(if i == 0 {
                     "例".to_owned()
                 } else {
                     i.to_string()
-                })
-            } else {
-                Some((i + 1).to_string())
+                }),
+                (199 | 211, _) => Some((i + 1).to_string()),
+                _ => None,
             };
             ensure!(
                 usize::from(item.item) == i + 1
@@ -1065,8 +1084,9 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
         (unit4, "第11课 動物たちの桃源郷", 173..187),
         (unit4, "第12课 北斗衛星測位システム", 187..201),
         (unit4, "第四单元小结", 201..211),
+        ("附录", "录音文字资料", 211..224),
     ];
-    let grammar: [&[([u16; 2], &str)]; 16] = [
+    let grammar: [&[([u16; 2], &str)]; 17] = [
         &[
             ([9, 9], "V時［1］"),
             ([9, 9], "N₁にN₂をもらう"),
@@ -1158,8 +1178,9 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
             ([197, 197], "Sみたいだ"),
         ],
         &[],
+        &[],
     ];
-    let exercises: [&[([u16; 2], usize)]; 16] = [
+    let exercises: [&[([u16; 2], usize)]; 17] = [
         &[
             ([11, 12], 0),
             ([12, 12], 0),
@@ -1287,8 +1308,9 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
             ([207, 207], 0),
             ([208, 210], 0),
         ],
+        &[],
     ];
-    let wordlists: [&[(&str, u16, usize, usize)]; 16] = [
+    let wordlists: [&[(&str, u16, usize, usize)]; 17] = [
         &[("1-1", 8, 27, 19), ("1-2", 14, 28, 13)],
         &[("2-1", 22, 20, 19), ("2-2", 30, 34, 29)],
         &[("3-1", 38, 23, 17), ("3-2", 44, 23, 18)],
@@ -1304,6 +1326,7 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
         &[("10-1", 166, 44, 41), ("10-2", 172, 18, 15)],
         &[("11-1", 180, 57, 54), ("11-2", 186, 12, 9)],
         &[("12-1", 194, 52, 45), ("12-2", 200, 10, 8)],
+        &[],
         &[],
     ];
     let glossary_rows = [
@@ -1323,8 +1346,11 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
         listening_items: 0,
         wordlists: 0,
         vocabulary: 0,
+        recording_exercises: 0,
+        recording_items: 0,
     };
     let mut placements = BTreeSet::new();
+    let mut appendix_names = BTreeSet::new();
     let mut vocabulary = BTreeSet::new();
     let mut glossary_counts = BTreeMap::new();
     let check_placement = |topic: &Topic, unit: &str, chapter: &str, [first, last]: [u16; 2]| {
@@ -1527,13 +1553,29 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
                 group.number
             );
         }
+        coverage.listening_items += exercised_listening.len();
+        check_japanese_appendix_groups(section, graph, &listening, &mut appendix_names)?;
+        for group in &section.appendix_groups {
+            coverage.recording_exercises += 1;
+            coverage.recording_items += group.items.len();
+            for item in &group.items {
+                let id = item.topic.id.as_str();
+                let page = item.topic.printed_page;
+                ensure!(
+                    anchors.get(id) == Some(&page)
+                        && exercised_listening.insert(id)
+                        && placements.insert((id, unit, group.chapter.clone())),
+                    "invalid Japanese Grade 9 recording appendix placement {id}"
+                );
+                check_placement(&graph.topics[id], unit, &group.chapter, [page; 2])?;
+            }
+        }
         ensure!(
             listening == exercised_listening,
             "unregistered Japanese Grade 9 listening in {chapter}"
         );
         coverage.grammar_items += section.lesson_grammar.len();
         coverage.exercise_groups += section.exercise_groups.len();
-        coverage.listening_items += listening.len();
     }
     let actual = graph.topics.values().flat_map(|t| {
         t.editions.iter().filter_map(|e| {

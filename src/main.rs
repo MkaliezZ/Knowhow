@@ -202,6 +202,10 @@ async fn main() -> Result<()> {
                 japanese_grade9.wordlists, japanese_grade9.vocabulary
             );
             println!(
+                "人教版九年级日语录音附录：{} 组共 {} 个选练分项",
+                japanese_grade9.recording_exercises, japanese_grade9.recording_items
+            );
+            println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );
             println!(
