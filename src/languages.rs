@@ -3769,7 +3769,7 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
             && book.image_offset == 7
             && book.page_images.is_empty()
             && book.transcribed_pages.is_empty()
-            && book.facsimile_pages.keys().copied().eq(1..=28)
+            && book.facsimile_pages.keys().copied().eq(1..=43)
             && book.facsimile_pages.iter().all(|(page, url)| {
                 [1, 2, 3].into_iter().any(|mirror| {
                     url == &format!(
@@ -3782,9 +3782,10 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
     );
     type LessonCheck =
         fn(&RussianTextbookSection, &BTreeSet<&str>, usize) -> Result<RussianGrade9UpperCoverage>;
-    let checks: [LessonCheck; 2] = [
+    let checks: [LessonCheck; 3] = [
         check_russian_grade9_upper_internet,
         check_russian_grade9_upper_celebrations,
+        check_russian_grade9_upper_homeland,
     ];
     ensure!(
         book.sections.len() == checks.len(),
@@ -3809,6 +3810,299 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
     }
     check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE9_UPPER_SOURCE, placements)?;
     Ok(coverage)
+}
+
+fn check_russian_grade9_upper_homeland(
+    lesson: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+    listening: usize,
+) -> Result<RussianGrade9UpperCoverage> {
+    let thematic = ["марабу́", "Национа́льный музе́й Кита́я", "Столи́чный музе́й"];
+    let expected = RussianThematicLesson {
+        unit: "祖国、家乡与城市景观",
+        pages: [29, 43],
+        exercises: [
+            &[30, 30],
+            &[32, 32, 33, 34, 34, 35],
+            &[36, 36, 36],
+            &[38, 39, 39, 39, 39],
+            &[40, 40, 40, 41, 41, 42, 42],
+        ],
+        grammar: &[
+            ("名词复数第二格", 31),
+            ("不定量数词", 32),
+            ("形容词和代词复数第二格", 33),
+            ("ме́сяцев / ме́сяц", 37),
+            ("в метро́ / на метро́", 37),
+            ("интере́сных магази́нов / интере́сные магази́ны", 37),
+            ("стоя́ла на одно́й ноге́", 37),
+            ("стои́т / стоя́ла", 38),
+            ("в го́сти / в гостя́х", 38),
+            ("свою́ / его́", 38),
+        ],
+        vocabulary: &[
+            (
+                42,
+                &["бе́лый", "во́здух", "де́рево", "де́сять", "зда́ние", "ката́ться"],
+            ),
+            (
+                43,
+                &[
+                    "ло́дка",
+                    "лу́чше",
+                    "ме́сто",
+                    "ме́сяц",
+                    "мост",
+                    "находи́ться",
+                    "не́сколько",
+                    "ничто́",
+                    "обе́д",
+                    "пло́щадь",
+                    "пти́ца",
+                    "ро́дина",
+                    "ста́нция",
+                    "стена́",
+                    "столи́ца",
+                    "стоя́ть",
+                    "страна́",
+                    "галере́я",
+                    "наве́рное",
+                    "марабу́",
+                    "Национа́льный музе́й Кита́я",
+                    "Столи́чный музе́й",
+                ],
+            ),
+        ],
+        elective_words: &["галере́я", "наве́рное"],
+        expressions: &[
+            ("Из како́го го́рода…?", 30),
+            ("Ско́лько о́зёр в ва́шем го́роде?", 32),
+            ("На́ш Кита́й — прекра́сная страна́!", 36),
+        ],
+    };
+    ensure!(
+        lesson.chapter == "Уро́к 3"
+            && lesson.unit == expected.unit
+            && lesson.printed_pages == expected.pages
+            && lesson.review_groups.is_empty()
+            && lesson.appendix_vocabulary.is_empty()
+            && lesson.phonetics_items.is_empty()
+            && lesson.numerals.is_empty()
+            && lesson.literary_works.is_empty()
+            && lesson.musical_works.is_empty()
+            && lesson.cultural_figures.is_empty()
+            && lesson.films.is_empty()
+            && lesson
+                .topics
+                .iter()
+                .map(|entry| entry.printed_page)
+                .collect::<BTreeSet<_>>()
+                .into_iter()
+                .eq(29..=43),
+        "invalid Russian Grade 9 upper homeland lesson"
+    );
+    check_russian_thematic_lesson(lesson, &expected, ids)?;
+    for term in &lesson.lesson_vocabulary {
+        let forms = match term.word.as_str() {
+            "бе́лый" => "бе́лая|бе́лое|бе́лые",
+            "во́здух" => "во́здуха",
+            "де́рево" => "де́рева|дере́вья|дере́вьев",
+            "зда́ние" => "зда́ния",
+            "ката́ться" => "ката́юсь|ката́ешься|ката́ются",
+            "ло́дка" => "ло́дки",
+            "ме́сто" => "ме́ста|места́",
+            "ме́сяц" => "ме́сяца|ме́сяцы",
+            "мост" => "мо́ста|моста́|о мо́сте|на мосту́|мосты́",
+            "находи́ться" => "нахожу́сь|нахо́дишься|нахо́дятся",
+            "ничто́" => "ничего́|ничему́|ничто́|ниче́м|ни о чём",
+            "обе́д" => "обе́да|обе́ды",
+            "пло́щадь" => "пло́щади|площаде́й",
+            "пти́ца" => "пти́цы",
+            "ро́дина" => "ро́дины",
+            "ста́нция" => "ста́нции",
+            "стена́" => "стены́|сте́ну|сте́ны|стен|стена́м",
+            "столи́ца" => "столи́цы",
+            "стоя́ть" => "стою́|стои́шь|стоя́т",
+            "страна́" => "страны́|стра́ны",
+            _ => "",
+        };
+        ensure!(
+            term.thematic == thematic.contains(&term.word.as_str())
+                && term.related_form.is_none()
+                && term
+                    .inflected_forms
+                    .iter()
+                    .map(String::as_str)
+                    .eq(forms.split_terminator('|')),
+            "invalid Russian Grade 9 upper homeland vocabulary form {}",
+            term.word
+        );
+    }
+    let subitems = check_russian_grade9_upper_homeland_activities(lesson)?;
+    check_russian_grade9_upper_homeland_references(lesson)?;
+    Ok(RussianGrade9UpperCoverage {
+        placements: lesson.topics.len(),
+        listening,
+        exercises: expected.exercises.iter().map(|group| group.len()).sum(),
+        subitems,
+        grammar: lesson.grammar_items.len(),
+        words: lesson.lesson_vocabulary.len(),
+        thematic_words: thematic.len(),
+        expressions: lesson.everyday_expressions.len(),
+        ..Default::default()
+    })
+}
+
+fn check_russian_grade9_upper_homeland_activities(
+    lesson: &RussianTextbookSection,
+) -> Result<usize> {
+    type ActivityParts = &'static [&'static [(u16, usize)]];
+    let parts: [ActivityParts; 5] = [
+        &[&[(30, 5)], &[]],
+        &[&[(32, 4)], &[(32, 6)], &[], &[(34, 5)], &[], &[(35, 6)]],
+        &[&[], &[(36, 6)], &[]],
+        &[&[(38, 5)], &[(39, 2)], &[], &[(39, 3)], &[]],
+        &[
+            &[(40, 5)],
+            &[(40, 4)],
+            &[(40, 4)],
+            &[],
+            &[(41, 5)],
+            &[(42, 3)],
+            &[],
+        ],
+    ];
+    let mut total = 0;
+    for (activities, inventory) in [
+        &lesson.before_class,
+        &lesson.classroom_exercises,
+        &lesson.dialogue_exercises,
+        &lesson.reading_exercises,
+        &lesson.after_class,
+    ]
+    .into_iter()
+    .zip(parts)
+    {
+        for (activity, pages) in activities.iter().zip(inventory) {
+            let location = (activity.printed_page, activity.number);
+            let slots = match location {
+                (30, 2) => Some(3),
+                (39, 3) => Some(1),
+                (39, 5) | (42, 7) => Some(6),
+                (41, 4) => Some(2),
+                _ => None,
+            };
+            ensure!(
+                russian_subitems_match(activity, pages, lesson) && activity.response_slots == slots,
+                "invalid Russian Grade 9 upper homeland activity at {location:?}"
+            );
+            for part in &activity.subitems {
+                let double = (location == (40, 1) && part.number == 5).then_some(2);
+                ensure!(
+                    part.printed_label.is_none()
+                        && part.response_slots == double
+                        && part.subitems.is_empty(),
+                    "invalid Russian Grade 9 upper homeland part at {location:?} number {}",
+                    part.number
+                );
+            }
+            total += activity.subitems.len();
+        }
+    }
+    Ok(total)
+}
+
+fn check_russian_grade9_upper_homeland_references(lesson: &RussianTextbookSection) -> Result<()> {
+    let expected: &[(&str, u16, &[&str])] = &[
+        (
+            "ru.pep9a-match-russian-landmark-cards-to-wuhan-hangzhou-kazan-and-sochi",
+            30,
+            &[
+                "https://english.wuhan.gov.cn/travel/tourist4attractions4an4incomplete4list/202110/t20211026_1819226.shtml",
+                "https://whc.unesco.org/en/list/1334/",
+                "https://whc.unesco.org/en/list/980",
+                "https://fisht.info/contacts/",
+            ],
+        ),
+        (
+            "ru.pep9a-distinguish-russian-names-of-national-and-capital-museums-in-beijing",
+            34,
+            &[
+                "https://english.beijing.gov.cn/travellinginbeijing/museums/",
+                "https://whc.unesco.org/en/list/439",
+            ],
+        ),
+        (
+            "ru.pep9a-record-chinese-and-russian-rivers-mountains-and-lakes-in-russian",
+            39,
+            &[
+                "https://english.www.gov.cn/news/202401/03/content_WS6594cb69c6d0868f4e8e2ba5.html",
+                "https://whc.unesco.org/en/list/779/",
+                "https://whc.unesco.org/en/list/0768/",
+                "https://whc.unesco.org/en/list/754/",
+            ],
+        ),
+        (
+            "ru.pep9a-identify-moscow-and-petersburg-landmarks-with-russian-name-and-type",
+            41,
+            &[
+                "https://whc.unesco.org/en/list/545",
+                "https://www.tretyakovgallery.ru/about/mission/?lang=en",
+                "https://whc.unesco.org/en/list/540",
+                "https://hermitagemuseum.org/visitus/winter-palace?l=&lng=en",
+                "https://gum.ru/4press/",
+            ],
+        ),
+        (
+            "ru.pep9a-distinguish-beijing-landmarks-by-russian-name-and-cultural-function",
+            41,
+            &[
+                "https://whc.unesco.org/en/list/880",
+                "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line8/202206/t20220624_2750396.html",
+                "https://whc.unesco.org/en/list/439",
+                "https://whc.unesco.org/en/list/438/",
+            ],
+        ),
+        (
+            "ru.pep9a-build-a-russian-heritage-comparison-for-chinese-and-russian-sites-with-evidence",
+            42,
+            &[
+                "https://whc.unesco.org/en/list/438/",
+                "https://whc.unesco.org/en/list/545",
+            ],
+        ),
+        (
+            "ru.pep9a-read-russian-homeland-dialogue-by-speaker-example-and-preferred-city",
+            36,
+            &[
+                "https://english.shanghai.gov.cn/en-ScenicSpots/20231205/584672cc6d044eabb5f7f6fc9049a19f.html",
+            ],
+        ),
+    ];
+    let references = expected
+        .iter()
+        .flat_map(|(id, page, urls)| urls.iter().map(move |url| (*id, *page, *url)));
+    ensure!(
+        lesson.supporting_references.len()
+            == expected
+                .iter()
+                .map(|(_, _, urls)| urls.len())
+                .sum::<usize>()
+            && lesson
+                .supporting_references
+                .iter()
+                .zip(references)
+                .all(|(row, (id, page, url))| {
+                    row.topic == id
+                        && row.reference == url
+                        && lesson
+                            .topics
+                            .iter()
+                            .any(|entry| entry.id == id && entry.printed_page == page)
+                }),
+        "invalid Russian Grade 9 upper homeland references"
+    );
+    Ok(())
 }
 
 fn check_russian_grade9_upper_celebrations(

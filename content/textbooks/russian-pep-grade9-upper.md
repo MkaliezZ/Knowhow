@@ -34,4 +34,19 @@
 
 庆祝习俗依据具体事例。中国资料记录闽清的地方庆寿活动，俄罗斯资料记录一所学校的课堂生日庆祝。 [闽清线面习俗](https://www.fzmq.gov.cn/xjwz/zwgk/zfxxgkzdgz/ggwhty/whycbh/201906/t20190624_2923606.htm) · [俄罗斯课堂生日活动](https://urok.1sept.ru/publication/5180)
 
-第 3 课印刷第 29–43 页的同版书影已逐页预核。主题包括祖国和家乡、城市及其景观复数形式。《萨沙在想什么？》、23 组活动及 28 个课内词头待接入。 [第 29 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/36.jpg) · [第 43 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/50.jpg)
+## Уро́к 3 · 祖国、家乡与城市景观
+
+| 印刷页 | 活动与选练内容 |
+| --- | --- |
+| 29–31 | 用 «из» 加第二格询问来自哪座城市。第 30 页的武汉黄鹤楼例子及杭州、喀山、索契三个待填地标按资料核对。第 31 页分别练习三种名词性别的复数第二格 |
+| 32–35 | 用 «Ско́лько» 问设施数量，按回答中的确数或不定量选择词形，练复数第二格形容词及代词，介绍照片里的四座城市 |
+| 35–36 | 根据课堂对话区分学生如何理解祖国、喜欢哪座城市及探亲路线的变化，安排三个相应的听辨入口 |
+| 37–39 | 梳理《萨沙在想什么？》的叙事顺序，区分人物所说、可见动作和猜测，按第一人称转述。比较两国河、山、湖的例子 |
+| 40–42 | 辨认赴俄旅行季节、天数及莫斯科和圣彼得堡所见。回复安东邮件，并核对中俄名胜的俄语名称、城市和类型 |
+| 42–43 | 登记 28 个词头和 47 个附列词形。保留 2 个选学词与 3 个主题词 |
+
+115 个选练入口覆盖 53 个去重知识点，其中 12 个沿用既有题组。23 组活动有 63 个编号小项、10 项语法及提示和 3 类交际用语。第 41 页邮件按原版记录「收件人」和「主题」两个字段。新增 41 个知识点、82 道原创题和 68 条图谱关系，其中 10 条跨学科。城市数量描述支持短句输入。12 段听辨为原创合成，教材原配录音待核查。 [本课起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/36.jpg) · [第 43 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/50.jpg)
+
+城市题按机构或官方地标资料区分国家博物馆、首都博物馆、故宫、俄国艺术画廊和百货商场。地理题按河流、高山和湖泊分别为中俄两栏查证实例。全部参考条目随练习 API 提供。 [北京官方博物馆目录](https://english.beijing.gov.cn/travellinginbeijing/museums/) · [特列季亚科夫画廊](https://www.tretyakovgallery.ru/about/mission/?lang=en) · [鄱阳湖](https://english.www.gov.cn/news/202401/03/content_WS6594cb69c6d0868f4e8e2ba5.html) · [阿尔泰与鄂毕河](https://whc.unesco.org/en/list/0768/) · [贝加尔湖](https://whc.unesco.org/en/list/754/)
+
+第 4 课印刷第 44–60 页的 17 张同版书影已逐页预核，主题为兴趣与职业。已定位复数第五格、校报对话、职业短文及 27 个课内词头，选练待接入。 [第 44 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/51.jpg) · [第 60 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/67.jpg)
