@@ -29,8 +29,7 @@ async fn main() -> Result<()> {
             let japanese_grade8 = languages::check_japanese_grade8(&graph)?;
             let japanese_grade9 = languages::check_japanese_grade9(&graph)?;
             let japanese_senior_required1 = languages::check_japanese_senior_required1(&graph)?;
-            let (russian_grade7_upper, russian_listening, russian_words, russian_expressions) =
-                languages::check_russian_grade7_upper(&graph)?;
+            let russian_grade7_upper = languages::check_russian_grade7_upper(&graph)?;
             let chinese_teaching_guidance = standards::chinese_teaching_guidance()?;
             let [
                 chinese_primary_grade1_upper,
@@ -228,7 +227,17 @@ async fn main() -> Result<()> {
                 japanese_senior_required1.wordlists, japanese_senior_required1.vocabulary
             );
             println!(
-                "人教版七年级上册俄语：七课正文与自测 {russian_grade7_upper} 个课次选练入口、{russian_listening} 个课次听辨入口、{russian_words} 个课内词项、{russian_expressions} 条常用表达"
+                "人教版七年级上册俄语：七课正文与自测 {} 个课次选练入口、{} 个课次听辨入口、{} 个课内词项、{} 条常用表达",
+                russian_grade7_upper.lesson_placements,
+                russian_grade7_upper.lesson_listening,
+                russian_grade7_upper.lesson_words,
+                russian_grade7_upper.everyday_expressions
+            );
+            println!(
+                "人教版七年级上册俄语：书后词汇表 {} 个词项、{} 个分组选练入口，语音附录 {} 个选练入口",
+                russian_grade7_upper.glossary_words,
+                russian_grade7_upper.glossary_placements,
+                russian_grade7_upper.phonetics_items
             );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
