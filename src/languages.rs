@@ -393,6 +393,8 @@ struct RussianGlossaryTerm {
     topic: String,
     #[serde(default)]
     elective: bool,
+    #[serde(default)]
+    thematic: bool,
     related_form: Option<RussianGlossaryForm>,
 }
 
@@ -470,6 +472,10 @@ pub struct RussianGrade8LowerCoverage {
     pub musical_works: usize,
     pub cultural_figures: usize,
     pub films: usize,
+    pub review_placements: usize,
+    pub glossary_words: usize,
+    pub glossary_forms: usize,
+    pub glossary_placements: usize,
 }
 
 struct RussianThematicLesson {
@@ -3650,7 +3656,7 @@ pub fn check_russian_grade8_lower(graph: &Catalog) -> Result<RussianGrade8LowerC
             && book.public_preview_count == Some(48)
             && book.image_offset == 7
             && book.page_images.keys().copied().eq(1..=42)
-            && book.facsimile_pages.keys().copied().eq(43..=98)
+            && book.facsimile_pages.keys().copied().eq(43..=114)
             && book.page_images.iter().chain(&book.facsimile_pages).all(|(page, path)| {
                 [1, 2, 3].into_iter().any(|mirror| {
                     path == &format!(
@@ -3672,13 +3678,16 @@ pub fn check_russian_grade8_lower(graph: &Catalog) -> Result<RussianGrade8LowerC
         check_russian_grade8_lower_school,
         check_russian_grade8_lower_family,
     ];
+    let [lessons @ .., review, glossary] = book.sections.as_slice() else {
+        anyhow::bail!("missing Russian Grade 8 lower review or glossary");
+    };
     ensure!(
-        book.sections.len() == checks.len(),
+        lessons.len() == checks.len(),
         "invalid number of Russian Grade 8 lower lessons"
     );
     let mut placements = RussianPlacements::new();
     let mut coverage = RussianGrade8LowerCoverage::default();
-    for (lesson, check) in book.sections.iter().zip(checks) {
+    for (lesson, check) in lessons.iter().zip(checks) {
         let (ids, listening) =
             check_russian_textbook_topics(graph, &book, lesson, 8, &mut placements)?;
         let report = check(lesson, &ids, listening)?;
@@ -3694,6 +3703,23 @@ pub fn check_russian_grade8_lower(graph: &Catalog) -> Result<RussianGrade8LowerC
         coverage.cultural_figures += report.cultural_figures;
         coverage.films += report.films;
     }
+    let (ids, listening) = check_russian_textbook_topics(graph, &book, review, 8, &mut placements)?;
+    let (exercises, subitems) = check_russian_grade8_lower_review(review, &ids)?;
+    coverage.review_placements = review.topics.len();
+    coverage.listening += listening;
+    coverage.exercises += exercises;
+    coverage.subitems += subitems;
+    coverage.words += review.lesson_vocabulary.len();
+    check_russian_grade8_lower_glossary(&book.sections[..=lessons.len()], glossary)?;
+    check_russian_textbook_topics(graph, &book, glossary, 8, &mut placements)?;
+    coverage.glossary_words = glossary.appendix_vocabulary.len();
+    coverage.glossary_forms = glossary
+        .appendix_vocabulary
+        .iter()
+        .filter(|term| term.related_form.is_some())
+        .count();
+    coverage.glossary_placements = glossary.topics.len();
+    coverage.placements = placements.len();
     check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE8_LOWER_SOURCE, placements)?;
     Ok(coverage)
 }
@@ -5428,6 +5454,268 @@ fn check_russian_grade8_literary_works(lesson: &RussianTextbookSection) -> Resul
         "incomplete Russian Grade 8 upper literary activity on page {page}"
     );
     Ok(topics.len())
+}
+
+fn check_russian_grade8_lower_review(
+    review: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+) -> Result<(usize, usize)> {
+    let expected = RussianThematicLesson {
+        unit: "综合自测",
+        pages: [99, 108],
+        exercises: [&[]; 5],
+        grammar: &[],
+        vocabulary: &[
+            (107, &["бо́льше", "бы́стрый", "восьмо́й"]),
+            (
+                108,
+                &[
+                    "для",
+                    "жена́",
+                    "карто́фель",
+                    "муж",
+                    "нос",
+                    "но́чью",
+                    "пла́тье",
+                    "прямо́й",
+                    "тогда́",
+                    "тра́нспорт",
+                    "пятёрка",
+                    "смартфо́н",
+                    "увлече́ние",
+                ],
+            ),
+        ],
+        elective_words: &["пятёрка", "смартфо́н", "увлече́ние"],
+        expressions: &[],
+    };
+    ensure!(
+        review.chapter == "Уро́к 7"
+            && review.unit == expected.unit
+            && review.printed_pages == expected.pages
+            && review.appendix_vocabulary.is_empty()
+            && review.phonetics_items.is_empty()
+            && review.numerals.is_empty()
+            && review.literary_works.is_empty()
+            && review.musical_works.is_empty()
+            && review.cultural_figures.is_empty()
+            && review.films.is_empty()
+            && review
+                .topics
+                .iter()
+                .map(|entry| entry.printed_page)
+                .collect::<BTreeSet<_>>()
+                .into_iter()
+                .eq(99..=108),
+        "invalid Russian Grade 8 lower review section"
+    );
+    check_russian_thematic_lesson(review, &expected, ids)?;
+    for term in &review.lesson_vocabulary {
+        let (forms, related) = match term.word.as_str() {
+            "бы́стрый" => ("бы́страя|бы́строе|бы́стрые", Some("бы́стро")),
+            "восьмо́й" => ("восьма́я|восьмо́е|восьмы́е", None),
+            "жена́" => ("жены́|жёны", None),
+            "карто́фель" => ("карто́феля", None),
+            "муж" => ("му́жа|мужья́", None),
+            "нос" => ("но́са|о но́се|на носу́|носы́", None),
+            "пла́тье" => ("пла́тья", None),
+            "прямо́й" => ("пряма́я|прямо́е|прямы́е", Some("пря́мо")),
+            "тра́нспорт" => ("тра́нспорта", None),
+            _ => ("", None),
+        };
+        ensure!(
+            !term.thematic
+                && term.related_form.as_deref() == related
+                && term
+                    .inflected_forms
+                    .iter()
+                    .map(String::as_str)
+                    .eq(forms.split_terminator('|')),
+            "invalid Russian Grade 8 lower review vocabulary form {}",
+            term.word
+        );
+    }
+    let arbat = "ru.pep8b-read-russian-arbat-passage-for-city-street-activity-and-museum";
+    ensure!(
+        review
+            .supporting_references
+            .iter()
+            .map(|entry| (entry.topic.as_str(), entry.reference.as_str()))
+            .eq([(
+                arbat,
+                "https://www.pushkinmuseum.ru/filialy/memorialnaya-kvartira-a-s-pushkina-na-arbate/"
+            )])
+            && review
+                .topics
+                .iter()
+                .any(|entry| entry.id == arbat && entry.printed_page == 105),
+        "missing Russian Grade 8 lower review museum reference"
+    );
+    check_russian_grade8_lower_review_groups(review, ids)
+}
+
+fn check_russian_grade8_lower_review_groups(
+    review: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+) -> Result<(usize, usize)> {
+    type ActivityPages = (u16, &'static [(u16, usize)]);
+    let groups: [(&str, &[ActivityPages]); 5] = [
+        (
+            "语法与词汇",
+            &[(99, &[(99, 13), (100, 12), (101, 5)]), (101, &[(101, 10)])],
+        ),
+        (
+            "听力",
+            &[
+                (102, &[(102, 9)]),
+                (102, &[(102, 2)]),
+                (102, &[]),
+                (103, &[]),
+            ],
+        ),
+        ("口语", &[(103, &[(104, 3)]), (104, &[(104, 4)])]),
+        (
+            "阅读",
+            &[(104, &[]), (104, &[(105, 5)]), (105, &[(106, 2)])],
+        ),
+        ("写作", &[(106, &[(106, 4)]), (106, &[]), (107, &[])]),
+    ];
+    let dialogue_labels: Vec<_> = [(1, 1), (2, 2), (3, 4), (5, 6), (7, 9)]
+        .into_iter()
+        .enumerate()
+        .flat_map(|(dialogue, (first, last))| {
+            (first..=last).map(move |number| format!("Диало́г {} · {number})", dialogue + 1))
+        })
+        .collect();
+    ensure!(
+        review.review_groups.len() == groups.len(),
+        "missing Russian Grade 8 lower review groups"
+    );
+    let (mut exercises, mut parts) = (0, 0);
+    for (group, (title, inventory)) in review.review_groups.iter().zip(groups) {
+        let pages: Vec<_> = inventory.iter().map(|(page, _)| *page).collect();
+        ensure!(
+            group.title == title && russian_exercises_match(&group.exercises, &pages, ids),
+            "invalid Russian Grade 8 lower review group {title}"
+        );
+        for (exercise, (_, pages)) in group.exercises.iter().zip(inventory) {
+            let number = exercise.number;
+            let slots = match (title, number) {
+                ("听力", 3) => Some(4),
+                ("听力", 4) | ("阅读", 1) => Some(1),
+                ("写作", 2 | 3) => Some(2),
+                _ => None,
+            };
+            ensure!(
+                russian_subitems_match(exercise, pages, review) && exercise.response_slots == slots,
+                "invalid Russian Grade 8 lower review exercise {title} {number}"
+            );
+            for (index, part) in exercise.subitems.iter().enumerate() {
+                let label =
+                    (title == "听力" && number == 1).then(|| dialogue_labels[index].as_str());
+                let part_slots = match (title, number, part.number) {
+                    ("语法与词汇", 1, 14 | 17 | 18 | 19 | 27) | ("语法与词汇", 2, 2) => {
+                        Some(2)
+                    }
+                    ("语法与词汇", 1, 15) => Some(3),
+                    ("语法与词汇", 1, 16 | 26) => Some(4),
+                    ("阅读", 3, 2) => Some(1),
+                    _ => None,
+                };
+                let nested: &[(u16, usize)] = match (title, number, part.number) {
+                    ("阅读", 3, 1) => &[(106, 3)],
+                    _ => &[],
+                };
+                ensure!(
+                    part.printed_label.as_deref() == label
+                        && part.response_slots == part_slots
+                        && russian_exercise_parts_match(
+                            &part.subitems,
+                            nested,
+                            &exercise.topics,
+                            review
+                        )
+                        && part.subitems.iter().all(|child| {
+                            child.printed_label.is_none()
+                                && child.response_slots.is_none()
+                                && child.subitems.is_empty()
+                        }),
+                    "invalid Russian Grade 8 lower review part {title} {number}.{}",
+                    part.number
+                );
+                parts += 1 + part.subitems.len();
+            }
+        }
+        exercises += inventory.len();
+    }
+    Ok((exercises, parts))
+}
+
+fn check_russian_grade8_lower_glossary(
+    lessons: &[RussianTextbookSection],
+    glossary: &RussianTextbookSection,
+) -> Result<()> {
+    check_russian_appendix_section(glossary, "词汇表", "书后词汇表", [109, 114])?;
+    check_russian_glossary(
+        lessons,
+        glossary,
+        &[
+            (109, 26),
+            (110, 25),
+            (111, 31),
+            (112, 33),
+            (113, 29),
+            (114, 16),
+        ],
+        &[
+            ("бы́стрый", "бы́стро"),
+            ("ва́жный", "ва́жно"),
+            ("далёкий", "далеко́"),
+            ("дли́нный", "дли́нно"),
+            ("жа́ркий", "жа́рко"),
+            ("обы́чный", "обы́чно"),
+            ("опа́сный", "опа́сно"),
+            ("прохла́дный", "прохла́дно"),
+            ("прямо́й", "пря́мо"),
+            ("ре́дкий", "ре́дко"),
+            ("све́тлый", "светло́"),
+            ("сме́лый", "сме́ло"),
+            ("стро́гий", "стро́го"),
+            ("счастли́вый", "счастли́во"),
+            ("тёплый", "тепло́"),
+            ("холо́дный", "хо́лодно"),
+            ("че́стный", "че́стно"),
+        ],
+        |word| word,
+    )?;
+    let thematic = [
+        ("гео́лог", 6),
+        ("ка́мень", 6),
+        ("космона́втика", 1),
+        ("ко́смос", 1),
+        ("ла́герь", 1),
+        ("мечта́", 4),
+        ("погиба́ть/поги́бнуть", 6),
+        ("режиссёр", 4),
+        ("спосо́бность", 4),
+        ("уступа́ть/уступи́ть ме́сто", 1),
+        ("фотографи́роваться/сфотографи́роваться", 1),
+    ];
+    ensure!(
+        glossary
+            .appendix_vocabulary
+            .iter()
+            .filter(|term| term.thematic)
+            .map(|term| (term.word.as_str(), term.lesson, term.printed_page))
+            .eq(thematic.map(|(word, lesson)| (word, lesson, 114)))
+            && glossary.appendix_vocabulary.iter().all(|term| {
+                term.related_form
+                    .as_ref()
+                    .is_none_or(|form| form.topic == term.topic)
+            }),
+        "incomplete Russian Grade 8 lower glossary thematic and related-form placements"
+    );
+    Ok(())
 }
 
 fn check_russian_grade8_upper_review(

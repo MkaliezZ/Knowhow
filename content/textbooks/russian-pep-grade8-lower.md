@@ -95,4 +95,22 @@
 
 第 86 页复数第一格栏的三行印作 мой、твой、свой。选练用 标准复数 мои́、твои́、свои́，对照指人时第四格的 мои́х、твои́х、свои́х。练习等待时用指人的 «ждать кого́» 例句，同时保留词表中事物搭配可见第二格的说明。 [第 86 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/93.jpg) · [俄语变格表](https://www.slovari.ru/default.aspx?p=259&s=0) · [ждать 格位用法](https://gramota.ru/spravka/vopros/172983)
 
-平台元数据预览到印刷第 42 页。第 43–98 页使用同版书影，页序为印刷页加 7。第 7 课全册自测在第 99–108 页，词汇表在第 109–114 页。两部分书影已逐页核对，选练与词项回查待接入。 [公开阅读目录](https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/) · [第 99 页自测起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/106.jpg) · [第 109 页词表起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/116.jpg)
+## Уро́к 7 · 综合自测
+
+| 印刷页 | 活动与选练内容 |
+| --- | --- |
+| 99–101 | 练习 весь 表示完整时段，按句法选择亲属词和疑问词的格，复习三对运动动词、动词体及时态，并按用途选择介词 |
+| 102–103 | 从五组对话听辨原因、目的地、词典所有者及送礼，听主旨、填四列目的地表，并按参与人和科目匹配课堂图示 |
+| 103–104 | 用 «зову́т» 介绍自己、亲属和朋友，口头练习人物、物品、受领者和谈论对象的格 |
+| 104–106 | 根据句子限制解亲属关系谜语，从街道短文和馆方资料定位阿尔巴特街，梳理生日礼物候选并根据人物想法续写 |
+| 106–108 | 按家庭、学校、朋友和爱好写个人简介，分别接写夏冬假期并向维佳回邮件。登记 16 个词头、20 个词形及 2 个附列副词 |
+
+57 个自测选练入口连接 48 个去重知识点。14 组活动保留 69 个编号小项及 3 个内嵌小问，听力保留五组原书对话的编号。新增 31 个知识点、62 道题和 48 条图谱关系，其中 4 条跨学科。一个短句支持输入作答。18 段听辨按相同能力点原创合成，教材原配录音待核对。 [第 99 页起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/106.jpg) · [第 108 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/115.jpg)
+
+阿尔巴特街阅读区分城市、街道活动、画家和访客的偏好。书中配图的普希金故居博物馆可在馆方资料回查。 [第 105 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/112.jpg) · [普希金故居博物馆](https://www.pushkinmuseum.ru/filialy/memorialnaya-kvartira-a-s-pushkina-na-arbate/)
+
+## 书后词汇表
+
+印刷第 109–114 页逐页登记 26、25、31、33、29、16 个词头，共 160 个。其中 11 个是主题词，6 个带选学星标，17 个有附列副词。每项保留原课号、课内页和书后页，从任一原页可进入对应知识点的基础与迁移题。同一页上的词头可以共用对应知识点，书后形成 137 个选练入口。 [第 109 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/116.jpg) · [第 114 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/121.jpg)
+
+全册接入印刷第 1–114 页，共 771 个选练入口、52 个听辨入口和 156 组活动。平台元数据预览到印刷第 42 页，第 43–114 页使用同版书影，页序为印刷页加 7。第 115 页为后记。 [公开阅读目录](https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/)
