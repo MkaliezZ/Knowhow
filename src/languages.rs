@@ -142,11 +142,13 @@ struct JapaneseVocabularyItem {
     #[serde(flatten)]
     topic: JapaneseTextbookTopic,
     row: u8,
+    column: Option<u8>,
     reading: String,
     written: Option<String>,
     accent: Option<String>,
     part_of_speech: String,
     lesson: String,
+    #[serde(default)]
     outside_standard: bool,
     appendix_pages: Option<[u16; 2]>,
     appendix_lesson: Option<String>,
@@ -235,6 +237,8 @@ pub struct JapaneseSeniorRequired1Coverage {
     pub exercise_groups: usize,
     pub listening_groups: usize,
     pub listening_items: usize,
+    pub wordlists: usize,
+    pub vocabulary: usize,
 }
 
 fn japanese_vocabulary_lesson(code: &str) -> Option<String> {
@@ -1796,12 +1800,14 @@ pub fn check_japanese_senior_required1(graph: &Catalog) -> Result<JapaneseSenior
         &[(1, 1, 14, 3), (2, 2, 17, 6)],
         &[(1, 1, 26, 5), (2, 2, 29, 3)],
     ];
+    let wordlists = [(7, [38, 38]), (19, [41, 40]), (31, [41, 42])];
     ensure!(
         book.sections.len() == chapters.len(),
         "incomplete Japanese senior required volume 1 chapters"
     );
     let mut coverage = JapaneseSeniorRequired1Coverage::default();
     let mut registered = BTreeSet::new();
+    let mut vocabulary = BTreeSet::new();
     for (i, (section, (chapter, pages))) in book.sections.iter().zip(chapters).enumerate() {
         ensure!(
             section.unit == "第一单元"
@@ -1815,9 +1821,7 @@ pub fn check_japanese_senior_required1(graph: &Catalog) -> Result<JapaneseSenior
                 && section.lesson_listening.len() == listening[i].len(),
             "invalid Japanese senior required volume 1 chapter: {chapter}"
         );
-        let mut section_topics = BTreeMap::new();
-        let mut listening_topics = BTreeSet::new();
-        for entry in &section.topics {
+        let mut register_placement = |entry: &JapaneseTextbookTopic, placement: &str| {
             let id = entry.id.as_str();
             let page = entry.printed_page;
             let topic = graph
@@ -1848,18 +1852,87 @@ pub fn check_japanese_senior_required1(graph: &Catalog) -> Result<JapaneseSenior
                         && e.grade_range.is_none()
                         && e.band.as_deref() == Some("高中")
                         && e.unit.as_deref() == Some(&section.unit)
-                        && e.chapter.as_deref() == Some(chapter)
+                        && e.chapter.as_deref() == Some(placement)
                         && e.location == location
                         && e.reference.as_deref() == Some(&reference)
                         && e.diagnostic_questions == qids)
-                    && registered.insert((id, chapter))
-                    && section_topics.insert(id, page).is_none(),
-                "invalid Japanese senior required volume 1 evidence for {chapter} / {id}"
+                    && registered.insert((id.to_owned(), placement.to_owned())),
+                "invalid Japanese senior required volume 1 evidence for {placement} / {id}"
+            );
+            Ok(has_audio)
+        };
+        let mut section_topics = BTreeMap::new();
+        let mut listening_topics = BTreeSet::new();
+        for entry in &section.topics {
+            let id = entry.id.as_str();
+            let has_audio = register_placement(entry, chapter)?;
+            ensure!(
+                section_topics.insert(id, entry.printed_page).is_none(),
+                "duplicate Japanese senior required volume 1 topic for {chapter} / {id}"
             );
             if has_audio {
                 listening_topics.insert(id);
             }
         }
+        let (wordlist_page, [first_column, second_column]) = wordlists[i];
+        let [wordlist] = section.lesson_wordlists.as_slice() else {
+            anyhow::bail!("expected one Japanese senior volume 1 wordlist for {chapter}");
+        };
+        let lesson = (i + 1).to_string();
+        let index = format!("词汇索引 · 第 {lesson} 课生词表");
+        let count = first_column + second_column;
+        ensure!(
+            wordlist.lesson == lesson
+                && wordlist.printed_page == wordlist_page
+                && wordlist.rows.len() == count
+                && section.vocabulary_items.len() == count,
+            "incomplete Japanese senior volume 1 wordlist for {chapter}"
+        );
+        for (position, (entry, row)) in section
+            .vocabulary_items
+            .iter()
+            .zip(&wordlist.rows)
+            .enumerate()
+        {
+            let id = &entry.topic.id;
+            let column = if position < first_column { 1 } else { 2 };
+            let valid_accent = entry.accent.as_deref().map_or_else(
+                || {
+                    entry.part_of_speech == "后缀"
+                        && entry
+                            .written
+                            .as_deref()
+                            .is_some_and(|written| written.starts_with('～'))
+                },
+                |accent| {
+                    accent
+                        .parse::<usize>()
+                        .is_ok_and(|pitch| pitch <= entry.reading.chars().count())
+                },
+            );
+            ensure!(
+                row == std::slice::from_ref(id)
+                    && vocabulary.insert(id.as_str())
+                    && entry.lesson == lesson
+                    && usize::from(entry.row) == position + 1
+                    && entry.column == Some(column)
+                    && entry.topic.printed_page == wordlist_page
+                    && !entry.reading.trim().is_empty()
+                    && !entry.part_of_speech.trim().is_empty()
+                    && entry
+                        .written
+                        .as_deref()
+                        .is_none_or(|written| !written.trim().is_empty())
+                    && valid_accent
+                    && entry.appendix_pages.is_none()
+                    && entry.appendix_lesson.is_none()
+                    && !entry.outside_standard
+                    && !register_placement(&entry.topic, chapter)?
+                    && !register_placement(&entry.topic, &index)?,
+                "invalid Japanese senior volume 1 wordlist entry for {chapter} / {id}"
+            );
+        }
+        coverage.wordlists += 1;
         let check_group = |topics: &[String]| {
             !topics.is_empty()
                 && topics.iter().collect::<BTreeSet<_>>().len() == topics.len()
@@ -1930,7 +2003,7 @@ pub fn check_japanese_senior_required1(graph: &Catalog) -> Result<JapaneseSenior
         .flat_map(|topic| {
             topic.editions.iter().filter_map(|e| {
                 (e.name == book.edition && e.volume == book.volume)
-                    .then_some((topic.id.as_str(), e.chapter.as_deref().unwrap_or_default()))
+                    .then_some((topic.id.clone(), e.chapter.clone().unwrap_or_default()))
             })
         })
         .collect();
@@ -1944,6 +2017,7 @@ pub fn check_japanese_senior_required1(graph: &Catalog) -> Result<JapaneseSenior
         "unregistered Japanese senior required volume 1 textbook placement"
     );
     coverage.placements = registered.len();
+    coverage.vocabulary = vocabulary.len();
     Ok(coverage)
 }
 

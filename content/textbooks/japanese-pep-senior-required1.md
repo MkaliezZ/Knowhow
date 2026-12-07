@@ -15,6 +15,19 @@
 
 目录选择「日语 → 高中 → 10 年级 → 人教版普通高中日语 → 必修第一册」后可按课次选练。年级表示建议选练顺序。课堂听辨用 `lesson_listening` 标注教材 Step、练习编号及印刷页。语法讲解和课后练习分别记录在 `lesson_grammar` 与 `exercise_groups`。可用 `GET /api/practice/japanese-pep-senior-required1` 取回教材位置、课堂任务和题库入口。
 
+## 课内生词
+
+| 课次 | 印刷页 | 第一栏 | 第二栏 | 词项 |
+| --- | ---: | ---: | ---: | ---: |
+| 第 1 课 | 7 | 38 | 38 | 76 |
+| 第 2 课 | 19 | 41 | 40 | 81 |
+| 第 3 课 | 31 | 41 | 42 | 83 |
+| 合计 | | 120 | 120 | 240 |
+
+每个词项都可从所属课次和对应的「词汇索引」选练，两处共用一对基础题和迁移题。沿用 144 个已有的知识点，新增 96 个知识点、192 道诊断题和 119 条辅助关系。图谱连接同音词、自动词与他动词、词义及实际活动。例如，先用「折る」识别施力动作，再练「折れる」描述物体断折的结果。新增关系中有 6 条跨学科，涉及摩擦、合奏、项目分工与资料使用许可。
+
+词形、假名、词性和声调依照课内词表记录。对第二、第三张词表中换行的释义按一个词项计数。两个后缀「～者」「～系」的课内行只有读音，声调字段留空。本批的词汇锚点均为课内原页。前三课合计 545 条教材定位、305 个不同知识点与 610 道可选练题。 [第 1 课原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c71014f5-3bf1-47e2-b9db-d70b79f2b33d.t/zh-CN/1787023160054/transcode/image/16.jpg) · [第 2 课原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c71014f5-3bf1-47e2-b9db-d70b79f2b33d.t/zh-CN/1787023160054/transcode/image/28.jpg) · [第 3 课原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c71014f5-3bf1-47e2-b9db-d70b79f2b33d.t/zh-CN/1787023160054/transcode/image/40.jpg)
+
 ## 待补范围
 
-前三课的课内生词表在印刷第 7、19、31 页。第 4 课从第 37 页开始，单元回顾与综合练习分别从第 49、51 页开始。在架书影目录中，录音文字、词汇、语法与表达、学习评价量规分别从第 57、62、74、76 页开始。整册 PDF 的公开搜索索引能辅助核对，语法和量规在索引目录中列为第 75、77 页。在架本后续定位仍需回查原页。 [在架目录续页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c71014f5-3bf1-47e2-b9db-d70b79f2b33d.t/zh-CN/1787023160054/transcode/image/8.jpg) · [平台整册 PDF 索引来源](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/c71014f5-3bf1-47e2-b9db-d70b79f2b33d.pkg/pdf.pdf#page=8)
+第 4 课从第 37 页开始，单元回顾与综合练习分别从第 49、51 页开始。在架书影目录中，录音文字、词汇、语法与表达、学习评价量规分别从第 57、62、74、76 页开始。整册 PDF 的公开搜索索引能辅助核对，语法和量规在索引目录中列为第 75、77 页。在架本后续定位仍需回查原页。 [在架目录续页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c71014f5-3bf1-47e2-b9db-d70b79f2b33d.t/zh-CN/1787023160054/transcode/image/8.jpg) · [平台整册 PDF 索引来源](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/c71014f5-3bf1-47e2-b9db-d70b79f2b33d.pkg/pdf.pdf#page=8)

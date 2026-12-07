@@ -222,6 +222,10 @@ async fn main() -> Result<()> {
                 japanese_senior_required1.listening_items
             );
             println!(
+                "人教版高中日语必修第一册课内生词：{} 张词表、{} 个词项有课内原页",
+                japanese_senior_required1.wordlists, japanese_senior_required1.vocabulary
+            );
+            println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );
             println!(
