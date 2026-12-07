@@ -228,7 +228,7 @@ async fn main() -> Result<()> {
                 japanese_senior_required1.wordlists, japanese_senior_required1.vocabulary
             );
             println!(
-                "人教版七年级上册俄语：前六课 {russian_grade7_upper} 个课次选练入口、{russian_listening} 个课次听辨入口、{russian_words} 个课内词项、{russian_expressions} 条常用表达"
+                "人教版七年级上册俄语：七课正文与自测 {russian_grade7_upper} 个课次选练入口、{russian_listening} 个课次听辨入口、{russian_words} 个课内词项、{russian_expressions} 条常用表达"
             );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
