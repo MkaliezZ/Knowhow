@@ -422,6 +422,7 @@ struct RussianExercise {
     number: u8,
     printed_page: u16,
     topics: Vec<String>,
+    response_slots: Option<usize>,
     #[serde(default)]
     subitems: Vec<RussianExercisePart>,
 }
@@ -448,6 +449,8 @@ struct RussianLessonTerm {
     #[serde(default)]
     elective: bool,
     related_form: Option<String>,
+    #[serde(default)]
+    inflected_forms: Vec<String>,
 }
 
 #[derive(Deserialize)]
@@ -2937,7 +2940,7 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
                     "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE8_UPPER_BOOK_ID}.t/"
                 ))) && path.ends_with(&format!("/transcode/image/{}.jpg", page + book.image_offset))
             })
-            && book.facsimile_pages.keys().copied().eq(43..=61)
+            && book.facsimile_pages.keys().copied().eq(43..=75)
             && book.facsimile_pages.iter().all(|(page, path)| {
                 path == &format!("{FACSIMILE}#page={}", page + 8)
             })
@@ -3143,6 +3146,54 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
         elective_words: &["го́рло"],
         expressions: &[("Не́ за что!", 52)],
     };
+    let fifth = RussianThematicLesson {
+        unit: "第五格与兴趣志向",
+        pages: [62, 75],
+        exercises: [
+            &[63, 63],
+            &[65, 65, 65, 66, 66, 67],
+            &[68, 68, 68],
+            &[69, 70, 70, 70, 70],
+            &[71, 71, 72, 72, 72, 73, 73],
+        ],
+        grammar: &[
+            ("名词第五格的用法（与某些动词连用）", 64),
+            ("名词单数第五格", 64),
+        ],
+        vocabulary: &[
+            (
+                74,
+                &[
+                    "вели́кий",
+                    "вре́мя",
+                    "занима́ться/заня́ться",
+                    "интересова́ться",
+                    "кружо́к",
+                    "матема́тика",
+                    "музыка́нт",
+                    "нра́виться/понра́виться",
+                    "о",
+                    "понима́ть/поня́ть",
+                    "расска́зывать/рассказа́ть",
+                    "ско́ро",
+                    "ску́чный",
+                    "спортсме́н",
+                ],
+            ),
+            (
+                75,
+                &[
+                    "станови́ться/стать",
+                    "тру́дный",
+                    "университе́т",
+                    "фи́зика",
+                    "экза́мен",
+                ],
+            ),
+        ],
+        elective_words: &[],
+        expressions: &[],
+    };
     type ActivityParts = &'static [&'static [(u16, usize)]];
     let first_subitems: [ActivityParts; 5] = [
         &[&[(2, 6)], &[]],
@@ -3210,11 +3261,27 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
             &[],
         ],
     ];
+    let fifth_subitems: [ActivityParts; 5] = [
+        &[&[], &[]],
+        &[&[], &[(65, 4)], &[(65, 4)], &[(66, 5)], &[], &[]],
+        &[&[], &[(68, 4)], &[]],
+        &[&[(69, 5)], &[(70, 5)], &[], &[(70, 2)], &[]],
+        &[
+            &[(71, 11)],
+            &[(71, 3)],
+            &[(72, 4)],
+            &[(72, 3)],
+            &[],
+            &[],
+            &[],
+        ],
+    ];
     let expected_lessons = [
         (first, first_subitems),
         (second, second_subitems),
         (third, third_subitems),
         (fourth, fourth_subitems),
+        (fifth, fifth_subitems),
     ];
     ensure!(
         book.sections.len() == expected_lessons.len(),
@@ -3272,8 +3339,11 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
                     } else {
                         &[]
                     };
+                let expected_slots =
+                    (exercise.printed_page == 65 && exercise.number == 1).then_some(8);
                 ensure!(
                     russian_subitems_match(exercise, pages, lesson)
+                        && exercise.response_slots == expected_slots
                         && (expected_labels.is_empty()
                             || exercise.subitems.len() == expected_labels.len())
                         && labels.eq(expected_labels.iter().copied()),
@@ -3297,6 +3367,7 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
                 ("норма́льный", "норма́льно", 60),
                 ("рука́", "ру́ку", 61),
             ],
+            "Уро́к 5" => &[("ску́чный", "ску́чно", 74), ("тру́дный", "тру́дно", 75)],
             _ => &[],
         };
         ensure!(
@@ -3304,15 +3375,31 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
             "invalid Russian Grade 8 upper related vocabulary in {}",
             lesson.chapter
         );
-        if index == 1 {
-            coverage.literary_works = check_russian_grade8_literary_works(lesson)?;
-        } else {
+        for term in &lesson.lesson_vocabulary {
+            let expected: &[&str] = if lesson.chapter == "Уро́к 5" && term.word == "вре́мя"
+            {
+                &[
+                    "вре́мя",
+                    "вре́мени",
+                    "вре́мени",
+                    "вре́мя",
+                    "вре́менем",
+                    "о вре́мени",
+                    "времена́",
+                ]
+            } else {
+                &[]
+            };
             ensure!(
-                lesson.literary_works.is_empty(),
-                "unexpected Russian literary works in {}",
-                lesson.chapter
+                term.inflected_forms
+                    .iter()
+                    .map(String::as_str)
+                    .eq(expected.iter().copied()),
+                "invalid Russian Grade 8 upper inflected forms for {}",
+                term.word
             );
         }
+        coverage.literary_works += check_russian_grade8_literary_works(lesson)?;
         coverage.listening += listening;
         coverage.exercises += expected
             .exercises
@@ -3329,7 +3416,7 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
 }
 
 fn check_russian_grade8_literary_works(lesson: &RussianTextbookSection) -> Result<usize> {
-    let expected = [
+    const CROSS_CULTURAL: &[(&str, &str)] = &[
         ("Сыма́ Цянь", "Истори́ческие запи́ски"),
         ("Цюй Юа́нь", "Лиса́о"),
         ("У Чэнъэ́нь", "Путеше́ствие на За́пад"),
@@ -3341,19 +3428,34 @@ fn check_russian_grade8_literary_works(lesson: &RussianTextbookSection) -> Resul
         ("М. Го́рький", "Мать"),
         ("А. П. Че́хов", "Дя́дя Ва́ня"),
     ];
-    let activity = lesson
-        .after_class
-        .last()
-        .context("missing Russian literary activity")?;
+    const CHEKHOV: &[(&str, &str)] = &[
+        ("Анто́н Па́влович Че́хов", "Хамелео́н"),
+        ("Анто́н Па́влович Че́хов", "То́лстый и то́нкий"),
+        ("Анто́н Па́влович Че́хов", "Кашта́нка"),
+        ("Анто́н Па́влович Че́хов", "Лошади́ная фами́лия"),
+    ];
+    let (page, activity, expected) = match lesson.chapter.as_str() {
+        "Уро́к 2" => (28, lesson.after_class.last(), CROSS_CULTURAL),
+        "Уро́к 5" => (70, lesson.reading_exercises.last(), CHEKHOV),
+        _ => {
+            ensure!(
+                lesson.literary_works.is_empty(),
+                "unexpected Russian literary works in {}",
+                lesson.chapter
+            );
+            return Ok(0);
+        }
+    };
+    let activity = activity.context("missing Russian literary activity")?;
     let mut topics = BTreeSet::new();
     ensure!(
         lesson
             .literary_works
             .iter()
             .map(|work| (work.author.as_str(), work.title.as_str()))
-            .eq(expected)
+            .eq(expected.iter().copied())
             && lesson.literary_works.iter().all(|work| {
-                work.printed_page == 28
+                work.printed_page == page
                     && work.printed_page == activity.printed_page
                     && work.reference.starts_with("https://")
                     && activity.topics.contains(&work.topic)
@@ -3362,7 +3464,7 @@ fn check_russian_grade8_literary_works(lesson: &RussianTextbookSection) -> Resul
                         entry.id == work.topic && entry.printed_page == work.printed_page
                     })
             }),
-        "incomplete Russian Grade 8 upper literary activity on page 28"
+        "incomplete Russian Grade 8 upper literary activity on page {page}"
     );
     Ok(topics.len())
 }
