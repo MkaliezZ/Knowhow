@@ -402,6 +402,7 @@ pub struct RussianGrade8UpperCoverage {
     pub grammar: usize,
     pub words: usize,
     pub literary_works: usize,
+    pub expressions: usize,
 }
 
 struct RussianThematicLesson {
@@ -430,6 +431,7 @@ struct RussianExercisePart {
     number: u8,
     printed_page: u16,
     topic: String,
+    printed_label: Option<String>,
 }
 
 #[derive(Deserialize)]
@@ -2935,7 +2937,7 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
                     "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE8_UPPER_BOOK_ID}.t/"
                 ))) && path.ends_with(&format!("/transcode/image/{}.jpg", page + book.image_offset))
             })
-            && book.facsimile_pages.keys().copied().eq(43..=44)
+            && book.facsimile_pages.keys().copied().eq(43..=61)
             && book.facsimile_pages.iter().all(|(page, path)| {
                 path == &format!("{FACSIMILE}#page={}", page + 8)
             })
@@ -3084,6 +3086,63 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
         elective_words: &["стихотворе́ние"],
         expressions: &[],
     };
+    let fourth = RussianThematicLesson {
+        unit: "第三格与健康交流",
+        pages: [45, 61],
+        exercises: [
+            &[46, 46],
+            &[48, 49, 49, 50, 51, 52],
+            &[53, 53, 53],
+            &[55, 55, 55, 56, 56],
+            &[57, 58, 58, 58, 59, 59, 60],
+        ],
+        grammar: &[
+            ("名词第三格的用法（表示及物动词的间接客体）", 47),
+            ("名词单数第三格", 47),
+            ("形容词和代词单数第三格", 48),
+            ("形容词和代词单数第三格（续表）", 49),
+            ("谓语副词 на́до、ну́жно、мо́жно、нельзя́", 51),
+            ("体温的报告方式", 51),
+        ],
+        vocabulary: &[
+            (
+                60,
+                &[
+                    "боле́ть",
+                    "больно́й",
+                    "всегда́",
+                    "глаз",
+                    "голова́",
+                    "грипп",
+                    "заболе́ть",
+                    "крова́ть",
+                    "лежа́ть",
+                    "лека́рство",
+                    "молоко́",
+                    "нельзя́",
+                    "нога́",
+                    "норма́льный",
+                ],
+            ),
+            (
+                61,
+                &[
+                    "ну́жно",
+                    "пить/вы́пить",
+                    "покупа́ть/купи́ть",
+                    "помога́ть/помо́чь",
+                    "рука́",
+                    "свой",
+                    "себя́",
+                    "температу́ра",
+                    "чу́вствовать/почу́вствовать",
+                    "го́рло",
+                ],
+            ),
+        ],
+        elective_words: &["го́рло"],
+        expressions: &[("Не́ за что!", 52)],
+    };
     type ActivityParts = &'static [&'static [(u16, usize)]];
     let first_subitems: [ActivityParts; 5] = [
         &[&[(2, 6)], &[]],
@@ -3129,10 +3188,33 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
         &[&[(39, 4)], &[(39, 5)], &[], &[(40, 2)], &[]],
         &[&[(41, 19)], &[(42, 4)], &[], &[(42, 3)], &[], &[], &[]],
     ];
+    let fourth_subitems: [ActivityParts; 5] = [
+        &[&[(46, 8)], &[]],
+        &[
+            &[(48, 4)],
+            &[(49, 4)],
+            &[(49, 1), (50, 6)],
+            &[(50, 4)],
+            &[],
+            &[(52, 5)],
+        ],
+        &[&[], &[(53, 4)], &[]],
+        &[&[(55, 4)], &[(55, 5)], &[], &[(56, 2)], &[]],
+        &[
+            &[(57, 18)],
+            &[(58, 3)],
+            &[(58, 6)],
+            &[],
+            &[(59, 2)],
+            &[],
+            &[],
+        ],
+    ];
     let expected_lessons = [
         (first, first_subitems),
         (second, second_subitems),
         (third, third_subitems),
+        (fourth, fourth_subitems),
     ];
     ensure!(
         book.sections.len() == expected_lessons.len(),
@@ -3180,8 +3262,21 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
                 lesson.chapter
             );
             for (exercise, pages) in activities.iter().zip(parts) {
+                let labels = exercise
+                    .subitems
+                    .iter()
+                    .filter_map(|part| part.printed_label.as_deref());
+                let expected_labels: &[&str] =
+                    if exercise.printed_page == 58 && exercise.number == 3 {
+                        &["А1", "А2", "А3", "Б1", "Б2", "Б3"]
+                    } else {
+                        &[]
+                    };
                 ensure!(
-                    russian_subitems_match(exercise, pages, lesson),
+                    russian_subitems_match(exercise, pages, lesson)
+                        && (expected_labels.is_empty()
+                            || exercise.subitems.len() == expected_labels.len())
+                        && labels.eq(expected_labels.iter().copied()),
                     "invalid Russian Grade 8 upper activity part on page {}",
                     exercise.printed_page
                 );
@@ -3196,6 +3291,12 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
         let expected_forms: &[(&str, &str, u16)] = match lesson.chapter.as_str() {
             "Уро́к 2" => &[("до́лгий", "до́лго", 28)],
             "Уро́к 3" => &[("среда́", "сре́ду", 44)],
+            "Уро́к 4" => &[
+                ("голова́", "го́лову", 60),
+                ("нога́", "но́гу", 60),
+                ("норма́льный", "норма́льно", 60),
+                ("рука́", "ру́ку", 61),
+            ],
             _ => &[],
         };
         ensure!(
@@ -3220,6 +3321,7 @@ pub fn check_russian_grade8_upper(graph: &Catalog) -> Result<RussianGrade8UpperC
             .sum::<usize>();
         coverage.grammar += lesson.grammar_items.len();
         coverage.words += lesson.lesson_vocabulary.len();
+        coverage.expressions += lesson.everyday_expressions.len();
     }
     coverage.placements = placements.len();
     check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE8_UPPER_SOURCE, placements)?;

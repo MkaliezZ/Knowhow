@@ -51,4 +51,19 @@
 
 新增 41 个知识点、82 道诊断题、8 段自编情境的合成录音和 53 条图谱关系。其中 4 条跨学科关系把日历换算、分栏记录和活动进度核对用于俄语的周计划与阅读。可筛选「将来时与周计划」或「Уро́к 3」练习，两个短句支持输入作答。原配录音待复核，角色对话和整周计划可结合课堂产出评价。
 
-前三课累计登记 193 个选练入口、69 组活动、194 个编号小项、13 项语法及 70 个课内词项。第 4 课从印刷第 45 页开始。 [原书目录](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBjmqilE48vUAYochGCCBqRFKmCv3QAAJWIwAC3LgYVel4eJHNaUZVPQQ.pdf#page=6)
+## Уро́к 4 · 第三格与健康交流
+
+| 印刷页 | 活动与选练内容 |
+| --- | --- |
+| 45–46 | 询问对方的感受，说清是谁的哪个部位不适，按星期回顾过去的所在 |
+| 47–49 | 用 Кому́? 识别动作的领受者，练习阳、中、阴性名词及形容词、物主和指示代词的单数第三格 |
+| 50–52 | 说明不适是否仍持续，区分需要、许可、限制及其过去形式，按情境报告体温并回应感谢 |
+| 52–56 | 听辨电话中谁对谁说、转述的信息来源和约定的行动，阅读故事、评议角色做法、核对中俄谚语 |
+| 57–59 | 按场景选择喝、购买、帮助等动词的体，听取感觉、部位与体温，理解幽默并转述人物经历 |
+| 60–61 | 用给定卡片讨论不适与协助，选练课内词表及相关形式 |
+
+第 4 课有 107 个选练入口，对应 49 个去重知识点、23 组活动及 76 个编号小项。第 49–50 页的跨页练习保留各小项页码，第 58 页第 3 组保留 А1–А3、Б1–Б3 的原书分组。6 项语法讲解、提示及续表覆盖第三格、情态和体温表达。第 52 页登记惯用语 Не́ за что!。第 60、61 页分别登记 14、10 个词项，保留 4 个附列形式和 го́рло 的选学标记。 [第 4 课起页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBjmqilE48vUAYochGCCBqRFKmCv3QAAJWIwAC3LgYVel4eJHNaUZVPQQ.pdf#page=53) · [第 58 页练习](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBjmqilE48vUAYochGCCBqRFKmCv3QAAJWIwAC3LgYVel4eJHNaUZVPQQ.pdf#page=66) · [第 60–61 页词表起页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBjmqilE48vUAYochGCCBqRFKmCv3QAAJWIwAC3LgYVel4eJHNaUZVPQQ.pdf#page=68)
+
+新增 46 个知识点、92 道诊断题、8 段合成听辨及 57 条图谱关系，其中 5 条跨学科。体育与健康的感受交流、科学的体温记录、信息科技的分栏和出处核查、语文的事实与观点判断，都用于俄语的对话或阅读任务。教材第 45–61 页使用同版书影，PDF 页序为印刷页加 8。三个短句支持输入作答，原配录音待复核。
+
+前四课累计登记 300 个选练入口、92 组活动、270 个编号小项、19 项语法及提示、94 个课内词项和 1 条惯用表达。第 5 课从印刷第 62 页开始。 [原书目录](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBjmqilE48vUAYochGCCBqRFKmCv3QAAJWIwAC3LgYVel4eJHNaUZVPQQ.pdf#page=6)
