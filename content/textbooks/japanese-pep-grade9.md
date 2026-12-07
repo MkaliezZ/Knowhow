@@ -1,6 +1,6 @@
 # 人教版九年级日语全一册
 
-国家中小学智慧教育平台在架本由人民教育出版社出版，编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台列有 275 张书影，第一单元印刷页加 7 为书影序号。 [在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1021e4bc-163f-4d8a-ae00-465aeaa75825&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/1021e4bc-163f-4d8a-ae00-465aeaa75825.json) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/4.jpg) · [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/7.jpg)
+国家中小学智慧教育平台在架本由人民教育出版社出版，编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台列有 275 张书影，已登记的印刷页加 7 为书影序号。 [在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1021e4bc-163f-4d8a-ae00-465aeaa75825&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/1021e4bc-163f-4d8a-ae00-465aeaa75825.json) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/4.jpg) · [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/7.jpg)
 
 ## 第一单元 和谐交往
 
@@ -40,6 +40,28 @@
 
 「もらう」「くれる」「あげる」沿用本册授受题组，「通じる」沿用八年级词汇题组。「シェア自転車」的词头、汉字和课次在附录第 234 页分两行排印，按一个带星标词项登记。新增 151 个知识点、302 道原创题和 231 条辅助关系，其中 17 条跨学科。图谱可对照「応える／答える」「向上／工場」以及表示持续状态的「続く」和由人继续行动的「続ける」。 [附录首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/231.jpg) · [シェア自転車原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/241.jpg) · [通じる原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/247.jpg)
 
+## 第二单元 交流互鉴
+
+第 53–104 页已按平台书影 60–111 核对。三课正文与小结共有 **92 个选练入口、72 个去重知识点、144 道去重题**。15 项编号语法讲解及 23 组编号练习均有印刷页定位。本次新增 68 个知识点、136 道原创题和 88 条图谱关系，含 13 条跨学科。 [册级课次数据](../practice/japanese-pep-grade9.json)
+
+| 教材部分 | 印刷页 | 课堂任务与证据 | 选练入口 |
+| --- | --- | --- | ---: |
+| 第 4 课 俳句 | [53–66](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/60.jpg) | 按音拍划分五七五，从季语、色彩和声音举证，为选定的俳句制作海报。 | 20 |
+| 第 5 课 身近な中国剪紙 | [67–80](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/74.jpg) | 用剪纸成品和展板分别讲清文化背景、纹样和步骤，保留一处可核对的修改。 | 19 |
+| 第 6 课 小さな架け橋 | [81–94](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/88.jpg) | 按听众兴趣选择文化经历，用一件可查的事例写约 150 字日语征文并互评。 | 19 |
+| 第二单元小结 | [95–104](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/102.jpg) | 自评三项作品，复练条件与传闻表达，读通知并按个人时限准备口头分享。 | 34 |
+
+「ば」和「たら」均可练动词、形容词和名词的接续，再结合上下文选择条件表达。小结第 97–99 页有 20 个入口复用课内题组，另有 1 个入口提供两类题，用于横向检查接续表。第 75 页「Vた後で」与第 89 页条件应答沿用已有诊断，同时保留本册原页。 [ば原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/83.jpg) · [たら原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/96.jpg) · [小结接续表](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/104.jpg)
+
+| 教材练习 | 印刷原页 | 听辨分项 |
+| --- | --- | --- |
+| 第 4 课练习 1 | [63](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/70.jpg) | 4 个，区分实际经历、计划、提议者和信息来源 |
+| 第 5 课练习 1 | [78](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/85.jpg) | 4 个，核对路线、改道原因、季节顺序和态度变化 |
+| 第 6 课练习 2 | [92–93](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/99.jpg) | 4 个，听出「だから」前后的原因、应对与已知结果 |
+| 单元综合练习 1 | [100](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/107.jpg) | 4 个，核对人物和去向、经历频率、路线和流程例外 |
+
+16 个听辨分项各配一段基础录音和一段迁移录音，均为新编合成录音。图谱把语文的意象举证、数学的轴对称与用时核对、艺术的海报阅读顺序接到对应练习。海报、剪纸操作和口头交流的实际表现需要课堂作品或观察记录。
+
 ## 待续原页
 
-第二单元「交流互鉴」由印刷第 53 页起，依次核对正文、课内词表、单元小结和对应附录。 [第二单元首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/60.jpg)
+第二单元六张生词表在印刷第 60、66、74、80、88、94 页，需逐项对齐书后词汇表。第三单元从印刷第 105 页开始。 [第二单元首张生词表](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/67.jpg) · [第三单元首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/112.jpg)

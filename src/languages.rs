@@ -100,6 +100,7 @@ struct JapaneseTextbookTopic {
 struct JapaneseLessonGrammar {
     number: u8,
     printed_page: u16,
+    printed_end_page: Option<u16>,
     form: String,
     topics: Vec<String>,
 }
@@ -1043,40 +1044,67 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
             )),
         "incorrect Japanese Grade 9 textbook source or edition"
     );
-    let unit = "第一单元 和谐交往";
+    let unit1 = "第一单元 和谐交往";
+    let unit2 = "第二单元 交流互鉴";
     let expected = [
-        ("第1课 感謝の気持ち", 1..15),
-        ("第2课 ホームステイ", 15..31),
-        ("第3课 日本語学習交流会", 31..45),
-        ("第一单元小结", 45..53),
+        (unit1, "第1课 感謝の気持ち", 1..15),
+        (unit1, "第2课 ホームステイ", 15..31),
+        (unit1, "第3课 日本語学習交流会", 31..45),
+        (unit1, "第一单元小结", 45..53),
+        (unit2, "第4课 俳句", 53..67),
+        (unit2, "第5课 身近な中国剪紙", 67..81),
+        (unit2, "第6课 小さな架け橋", 81..95),
+        (unit2, "第二单元小结", 95..105),
     ];
-    let grammar: [&[(u16, &str)]; 4] = [
+    let grammar: [&[([u16; 2], &str)]; 8] = [
         &[
-            (9, "V時［1］"),
-            (9, "N₁にN₂をもらう"),
-            (10, "Nに"),
-            (10, "Sからです"),
-            (10, "それで"),
-            (11, "Aさ"),
+            ([9, 9], "V時［1］"),
+            ([9, 9], "N₁にN₂をもらう"),
+            ([10, 10], "Nに"),
+            ([10, 10], "Sからです"),
+            ([10, 10], "それで"),
+            ([11, 11], "Aさ"),
         ],
         &[
-            (23, "Sの"),
-            (23, "V時［2］"),
-            (24, "N₁にN₂をくれる"),
-            (24, "N₁にN₂をあげる"),
-            (25, "Vていく"),
-            (25, "Nから"),
+            ([23, 23], "Sの"),
+            ([23, 23], "V時［2］"),
+            ([24, 24], "N₁にN₂をくれる"),
+            ([24, 24], "N₁にN₂をあげる"),
+            ([25, 25], "Vていく"),
+            ([25, 25], "Nから"),
         ],
         &[
-            (39, "A時"),
-            (39, "Vとおりに・Nのとおりに"),
-            (40, "N（疑问词）でも"),
-            (40, "Nとして"),
-            (40, "Sので"),
+            ([39, 39], "A時"),
+            ([39, 39], "Vとおりに・Nのとおりに"),
+            ([40, 40], "N（疑问词）でも"),
+            ([40, 40], "Nとして"),
+            ([40, 40], "Sので"),
+        ],
+        &[],
+        &[
+            ([61, 61], "Vたことがある"),
+            ([61, 61], "N₁はN₂のことだ"),
+            ([62, 62], "Nを通して"),
+            ([62, 62], "Sなあ"),
+            ([63, 63], "Sそうだ"),
+        ],
+        &[
+            ([75, 75], "N₁からN₂へ"),
+            ([75, 75], "Vた後で"),
+            ([76, 76], "こうして"),
+            ([76, 76], "V直す"),
+            ([76, 78], "Vば・Aば・(N)であれば"),
+        ],
+        &[
+            ([89, 90], "Vたら・Aたら・(N)だったら"),
+            ([90, 90], "だから"),
+            ([91, 91], "Nに応じて"),
+            ([91, 91], "Aみ"),
+            ([92, 92], "決して～ない"),
         ],
         &[],
     ];
-    let exercises: [&[([u16; 2], usize)]; 4] = [
+    let exercises: [&[([u16; 2], usize)]; 8] = [
         &[
             ([11, 12], 0),
             ([12, 12], 0),
@@ -1110,11 +1138,46 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
             ([51, 51], 0),
             ([52, 52], 1),
         ],
+        &[
+            ([63, 63], 4),
+            ([63, 64], 0),
+            ([64, 64], 0),
+            ([64, 64], 0),
+            ([64, 65], 0),
+            ([65, 65], 0),
+        ],
+        &[
+            ([78, 78], 4),
+            ([78, 78], 0),
+            ([78, 79], 0),
+            ([79, 79], 0),
+            ([79, 79], 0),
+            ([80, 80], 0),
+        ],
+        &[
+            ([92, 92], 0),
+            ([92, 93], 4),
+            ([93, 93], 0),
+            ([93, 93], 0),
+            ([93, 93], 0),
+            ([94, 94], 0),
+        ],
+        &[
+            ([100, 100], 4),
+            ([100, 101], 0),
+            ([101, 101], 0),
+            ([102, 102], 0),
+            ([103, 104], 0),
+        ],
     ];
-    let wordlists: [&[(&str, u16, usize, usize)]; 4] = [
+    let wordlists: [&[(&str, u16, usize, usize)]; 8] = [
         &[("1-1", 8, 27, 19), ("1-2", 14, 28, 13)],
         &[("2-1", 22, 20, 19), ("2-2", 30, 34, 29)],
         &[("3-1", 38, 23, 17), ("3-2", 44, 23, 18)],
+        &[],
+        &[],
+        &[],
+        &[],
         &[],
     ];
     let glossary_rows = [
@@ -1174,7 +1237,7 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
         );
         Ok(())
     };
-    for (i, (section, (chapter, pages))) in book.sections.iter().zip(expected).enumerate() {
+    for (i, (section, (unit, chapter, pages))) in book.sections.iter().zip(expected).enumerate() {
         ensure!(
             section.unit == unit
                 && section.chapter == chapter
@@ -1269,7 +1332,15 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
             section
                 .lesson_grammar
                 .iter()
-                .map(|item| (item.printed_page, item.form.as_str()))
+                .map(|item| {
+                    (
+                        [
+                            item.printed_page,
+                            item.printed_end_page.unwrap_or(item.printed_page),
+                        ],
+                        item.form.as_str(),
+                    )
+                })
                 .eq(grammar[i].iter().copied())
                 && section
                     .exercise_groups
@@ -1280,11 +1351,14 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
         );
         let mut grammar_topics = BTreeSet::new();
         for (j, item) in section.lesson_grammar.iter().enumerate() {
+            let pages = item.printed_page..=item.printed_end_page.unwrap_or(item.printed_page);
             ensure!(
                 usize::from(item.number) == j + 1
                     && !item.topics.is_empty()
                     && item.topics.iter().all(|id| {
-                        anchors.get(id.as_str()) == Some(&item.printed_page)
+                        anchors
+                            .get(id.as_str())
+                            .is_some_and(|page| pages.contains(page))
                             && !listening.contains(id.as_str())
                             && grammar_topics.insert(id.as_str())
                     }),
