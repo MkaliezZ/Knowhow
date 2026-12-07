@@ -484,6 +484,7 @@ pub struct RussianGrade8LowerCoverage {
     pub glossary_placements: usize,
 }
 
+#[derive(Default)]
 pub struct RussianGrade9UpperCoverage {
     pub placements: usize,
     pub listening: usize,
@@ -494,6 +495,7 @@ pub struct RussianGrade9UpperCoverage {
     pub thematic_words: usize,
     pub expressions: usize,
     pub cultural_figures: usize,
+    pub literary_works: usize,
 }
 
 struct RussianThematicLesson {
@@ -3767,7 +3769,7 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
             && book.image_offset == 7
             && book.page_images.is_empty()
             && book.transcribed_pages.is_empty()
-            && book.facsimile_pages.keys().copied().eq(1..=15)
+            && book.facsimile_pages.keys().copied().eq(1..=28)
             && book.facsimile_pages.iter().all(|(page, url)| {
                 [1, 2, 3].into_iter().any(|mirror| {
                     url == &format!(
@@ -3778,14 +3780,326 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
             }),
         "invalid Russian Grade 9 upper volume source"
     );
-    let [lesson] = book.sections.as_slice() else {
-        anyhow::bail!("invalid number of Russian Grade 9 upper lessons");
-    };
+    type LessonCheck =
+        fn(&RussianTextbookSection, &BTreeSet<&str>, usize) -> Result<RussianGrade9UpperCoverage>;
+    let checks: [LessonCheck; 2] = [
+        check_russian_grade9_upper_internet,
+        check_russian_grade9_upper_celebrations,
+    ];
+    ensure!(
+        book.sections.len() == checks.len(),
+        "invalid number of Russian Grade 9 upper lessons"
+    );
     let mut placements = RussianPlacements::new();
-    let (ids, listening) = check_russian_textbook_topics(graph, &book, lesson, 9, &mut placements)?;
-    let report = check_russian_grade9_upper_internet(lesson, &ids, listening)?;
+    let mut coverage = RussianGrade9UpperCoverage::default();
+    for (lesson, check) in book.sections.iter().zip(checks) {
+        let (ids, listening) =
+            check_russian_textbook_topics(graph, &book, lesson, 9, &mut placements)?;
+        let report = check(lesson, &ids, listening)?;
+        coverage.placements += report.placements;
+        coverage.listening += report.listening;
+        coverage.exercises += report.exercises;
+        coverage.subitems += report.subitems;
+        coverage.grammar += report.grammar;
+        coverage.words += report.words;
+        coverage.thematic_words += report.thematic_words;
+        coverage.expressions += report.expressions;
+        coverage.cultural_figures += report.cultural_figures;
+        coverage.literary_works += report.literary_works;
+    }
     check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE9_UPPER_SOURCE, placements)?;
-    Ok(report)
+    Ok(coverage)
+}
+
+fn check_russian_grade9_upper_celebrations(
+    lesson: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+    listening: usize,
+) -> Result<RussianGrade9UpperCoverage> {
+    let expected = RussianThematicLesson {
+        unit: "年龄与节日祝福",
+        pages: [16, 28],
+        exercises: [
+            &[17, 17],
+            &[18, 18, 19, 19, 20, 20],
+            &[21, 21, 21],
+            &[23, 24, 24, 24, 24],
+            &[25, 25, 25, 26, 26, 26, 27],
+        ],
+        grammar: &[
+            ("年龄表示法", 18),
+            ("родны́е", 22),
+            ("ему́ / он", 22),
+            ("ей гру́стно", 22),
+            ("Что же мне де́лать?", 22),
+            ("с днём рожде́ния", 22),
+            ("в октябре́", 23),
+            ("непра́вду", 23),
+            ("полу́чишь / получа́ешь", 23),
+        ],
+        vocabulary: &[
+            (
+                27,
+                &[
+                    "восемна́дцать",
+                    "двена́дцать",
+                    "девятна́дцать",
+                    "жела́ть/пожела́ть",
+                    "же́нский",
+                    "ию́ль",
+                    "лу́чший",
+                    "мяч",
+                    "оди́ннадцать",
+                ],
+            ),
+            (
+                28,
+                &[
+                    "октя́брь",
+                    "поздравля́ть/поздра́вить",
+                    "получа́ть/получи́ть",
+                    "по́мнить",
+                    "пра́здник",
+                    "прекра́сный",
+                    "приходи́ть/прийти́",
+                    "пятна́дцать",
+                    "семна́дцать",
+                    "совсе́м",
+                    "сча́стье",
+                    "удивля́ться/удиви́ться",
+                    "четы́рнадцать",
+                    "шестна́дцать",
+                    "шокола́д",
+                    "откры́тка",
+                    "пра́вда",
+                ],
+            ),
+        ],
+        elective_words: &["откры́тка", "пра́вда"],
+        expressions: &[
+            ("Что же мне де́лать?", 22),
+            ("С днём рожде́ния!", 24),
+            ("Поздравля́ю Вас с Днём учи́теля!", 27),
+        ],
+    };
+    ensure!(
+        lesson.chapter == "Уро́к 2"
+            && lesson.unit == expected.unit
+            && lesson.printed_pages == expected.pages
+            && lesson.review_groups.is_empty()
+            && lesson.appendix_vocabulary.is_empty()
+            && lesson.phonetics_items.is_empty()
+            && lesson.numerals.is_empty()
+            && lesson.musical_works.is_empty()
+            && lesson.cultural_figures.is_empty()
+            && lesson.films.is_empty()
+            && lesson
+                .topics
+                .iter()
+                .map(|entry| entry.printed_page)
+                .collect::<BTreeSet<_>>()
+                .into_iter()
+                .eq(16..=28),
+        "invalid Russian Grade 9 upper celebrations lesson"
+    );
+    check_russian_thematic_lesson(lesson, &expected, ids)?;
+    for term in &lesson.lesson_vocabulary {
+        let forms = match term.word.as_str() {
+            "жела́ть/пожела́ть" => {
+                "жела́ю|жела́ешь|жела́ют|пожела́ю|пожела́ешь|пожела́ют"
+            }
+            "же́нский" => "же́нская|же́нское|же́нские",
+            "ию́ль" => "ию́ля",
+            "лу́чший" => "лу́чшая|лу́чшее|лу́чшие",
+            "мяч" => "мяча́|мячи́",
+            "октя́брь" => "октября́",
+            "поздравля́ть/поздра́вить" => {
+                "поздравля́ю|поздравля́ешь|поздравля́ют|поздра́влю|поздра́вишь|поздра́вят"
+            }
+            "получа́ть/получи́ть" => {
+                "получа́ю|получа́ешь|получа́ют|получу́|полу́чишь|полу́чат"
+            }
+            "по́мнить" => "по́мню|по́мнишь|по́мнят",
+            "пра́здник" => "пра́здника|пра́здники",
+            "прекра́сный" => "прекра́сная|прекра́сное|прекра́сные",
+            "приходи́ть/прийти́" => {
+                "прихожу́|прихо́дишь|прихо́дят|приду́|придёшь|приду́т|пришёл|пришла́|пришли́"
+            }
+            "сча́стье" => "сча́стья",
+            "удивля́ться/удиви́ться" => {
+                "удивля́юсь|удивля́ешься|удивля́ются|удивлю́сь|удиви́шься|удивя́тся"
+            }
+            "шокола́д" => "шокола́да",
+            _ => "",
+        };
+        let related = (term.word == "прекра́сный").then_some("прекра́сно");
+        ensure!(
+            !term.thematic
+                && term.related_form.as_deref() == related
+                && term
+                    .inflected_forms
+                    .iter()
+                    .map(String::as_str)
+                    .eq(forms.split_terminator('|')),
+            "invalid Russian Grade 9 upper celebrations vocabulary form {}",
+            term.word
+        );
+    }
+    let subitems = check_russian_grade9_upper_celebrations_activities(lesson)?;
+    check_russian_grade9_upper_celebrations_references(lesson)?;
+    Ok(RussianGrade9UpperCoverage {
+        placements: lesson.topics.len(),
+        listening,
+        exercises: expected.exercises.iter().map(|group| group.len()).sum(),
+        subitems,
+        grammar: lesson.grammar_items.len(),
+        words: lesson.lesson_vocabulary.len(),
+        thematic_words: 0,
+        expressions: lesson.everyday_expressions.len(),
+        cultural_figures: 0,
+        literary_works: lesson.literary_works.len(),
+    })
+}
+
+fn check_russian_grade9_upper_celebrations_activities(
+    lesson: &RussianTextbookSection,
+) -> Result<usize> {
+    type ActivityParts = &'static [&'static [(u16, usize)]];
+    let parts: [ActivityParts; 5] = [
+        &[&[(17, 6)], &[]],
+        &[
+            &[(18, 6)],
+            &[(18, 3), (19, 3)],
+            &[(19, 5)],
+            &[(19, 6)],
+            &[(20, 4)],
+            &[(20, 6)],
+        ],
+        &[&[], &[(21, 4)], &[]],
+        &[&[(23, 4)], &[(24, 2)], &[], &[], &[]],
+        &[&[(25, 9)], &[], &[(25, 5)], &[], &[], &[], &[]],
+    ];
+    let mut total = 0;
+    for (activities, inventory) in [
+        &lesson.before_class,
+        &lesson.classroom_exercises,
+        &lesson.dialogue_exercises,
+        &lesson.reading_exercises,
+        &lesson.after_class,
+    ]
+    .into_iter()
+    .zip(parts)
+    {
+        ensure!(
+            activities.len() == inventory.len(),
+            "invalid Russian Grade 9 upper celebrations activity count"
+        );
+        for (activity, pages) in activities.iter().zip(inventory) {
+            let location = (activity.printed_page, activity.number);
+            let slots = match location {
+                (17, 2) | (25, 2) => Some(4),
+                (24, 3) | (26, 5) => Some(1),
+                (24, 5) => Some(2),
+                (26, 4) => Some(5),
+                _ => None,
+            };
+            ensure!(
+                russian_subitems_match(activity, pages, lesson) && activity.response_slots == slots,
+                "invalid Russian Grade 9 upper celebrations activity at {location:?}"
+            );
+            for part in &activity.subitems {
+                let slots = match (location.0, location.1, part.number) {
+                    (18, 2, _) | (20, 6, 4) => Some(2),
+                    (20, 6, 6) => Some(3),
+                    _ => None,
+                };
+                ensure!(
+                    part.printed_label.is_none()
+                        && part.response_slots == slots
+                        && part.subitems.is_empty(),
+                    "invalid Russian Grade 9 upper celebrations part at {location:?} number {}",
+                    part.number
+                );
+            }
+            total += activity.subitems.len();
+        }
+    }
+    Ok(total)
+}
+
+fn check_russian_grade9_upper_celebrations_references(
+    lesson: &RussianTextbookSection,
+) -> Result<()> {
+    let [work] = lesson.literary_works.as_slice() else {
+        anyhow::bail!("invalid Russian Grade 9 upper literary work count")
+    };
+    ensure!(
+        work.printed_page == 21
+            && work.author == "Сыма́ Цянь"
+            && work.title == "Истори́ческие запи́ски"
+            && work.reference == "https://ctext.org/library.pl?if=gb&remap=gb&res=97113"
+            && work.topic == "ru.pep8a-match-russian-book-catalogue-sima-qian"
+            && lesson.dialogue_exercises[1].topics.contains(&work.topic)
+            && lesson
+                .topics
+                .iter()
+                .any(|entry| entry.id == work.topic && entry.printed_page == 21),
+        "invalid Russian Grade 9 upper literary work"
+    );
+    let expected = [
+        (
+            "ru.pep9a-compare-russian-holiday-greetings-by-country-occasion-and-calendar-date",
+            17,
+            "https://www.un.org/en/observances/womens-day",
+        ),
+        (
+            "ru.pep9a-compare-russian-holiday-greetings-by-country-occasion-and-calendar-date",
+            17,
+            "https://www.moe.gov.cn/jyb_xxgk/xxgk_jyta/jyta_jiaoshisi/201912/t20191204_410808.html",
+        ),
+        (
+            "ru.pep9a-compare-russian-holiday-greetings-by-country-occasion-and-calendar-date",
+            17,
+            "https://edu.gov.ru/press/12156/pozdravlenie-ministra-prosvescheniya-rossiyskoy-federacii-sergeya-kravcova-s-dnem-uchitelya/",
+        ),
+        (
+            "ru.pep9a-compare-birthday-customs-with-sourced-chinese-and-russian-examples",
+            24,
+            "https://www.fzmq.gov.cn/xjwz/zwgk/zfxxgkzdgz/ggwhty/whycbh/201906/t20190624_2923606.htm",
+        ),
+        (
+            "ru.pep9a-compare-birthday-customs-with-sourced-chinese-and-russian-examples",
+            24,
+            "https://urok.1sept.ru/publication/5180",
+        ),
+        (
+            "ru.pep9a-hear-russian-greetings-for-chinese-spring-and-mid-autumn-festivals",
+            25,
+            "https://ich.unesco.org/en/RL/spring-festival-social-practices-of-the-chinese-people-in-celebration-of-the-traditional-new-year-02126",
+        ),
+        (
+            "ru.pep9a-hear-russian-greetings-for-chinese-spring-and-mid-autumn-festivals",
+            25,
+            "https://www.moe.gov.cn/jyb_xxgk/gk_gbgg/moe_0/moe_495/moe_1079/tnull_12331.html",
+        ),
+    ];
+    ensure!(
+        lesson.supporting_references.len() == expected.len()
+            && lesson
+                .supporting_references
+                .iter()
+                .zip(expected)
+                .all(|(row, (id, page, url))| {
+                    row.topic == id
+                        && row.reference == url
+                        && lesson
+                            .topics
+                            .iter()
+                            .any(|entry| entry.id == id && entry.printed_page == page)
+                }),
+        "invalid Russian Grade 9 upper celebrations sources"
+    );
+    Ok(())
 }
 
 fn check_russian_grade9_upper_internet(
@@ -3937,6 +4251,7 @@ fn check_russian_grade9_upper_internet(
         thematic_words: thematic.len(),
         expressions: lesson.everyday_expressions.len(),
         cultural_figures: lesson.cultural_figures.len(),
+        literary_works: 0,
     })
 }
 

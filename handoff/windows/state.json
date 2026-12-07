@@ -3145,9 +3145,61 @@
     "edge_smoke_passed": true,
     "other_subject_topic_counts_matched": 22
   },
+  "russian_pep_grade9_upper_lesson2": {
+    "subject": "俄语",
+    "api_path": "/api/practice/russian-pep-grade9-upper",
+    "edition": "人教版义务教育俄语（2022年课标修订）",
+    "volume": "九年级上册",
+    "printed_pages": [16, 28],
+    "platform_book_id": "70c2533f-eec7-93db-996b-99cba618458b",
+    "same_edition_facsimiles": [23, 35],
+    "lesson_placements": 105,
+    "lesson_unique_topics": 48,
+    "lesson_listening_placements": 7,
+    "numbered_exercises_by_group": [2, 6, 3, 5, 7],
+    "numbered_subitems_by_group": [6, 33, 4, 6, 14],
+    "subitems_with_original_group_number": 0,
+    "unnumbered_response_slots": 17,
+    "slots_inside_numbered_subitems": 17,
+    "grammar_items": 9,
+    "lesson_terms_by_page": {"27": 9, "28": 17},
+    "thematic_terms": 0,
+    "related_vocab_forms": 1,
+    "inflected_vocab_forms": 53,
+    "literary_works": 1,
+    "everyday_expressions": 3,
+    "supporting_references": 7,
+    "reused_topics": 12,
+    "new_topics": 36,
+    "new_diagnostic_questions": 72,
+    "new_typed_sentence_questions": 2,
+    "new_audio": 12,
+    "new_links": 58,
+    "new_cross_subject_links": 8,
+    "topics": 14744,
+    "diagnostic_questions": 109628,
+    "diagnostic_ready": 14680,
+    "observation_ready": 64,
+    "links": 23272,
+    "cross_subject_links": 4653,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 14744,
+    "isolated_topics": 0,
+    "rust_tests_passed": 164,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_checks_passed": 742,
+    "http_recordings_checked": 12,
+    "legacy_sqlite_sessions_resumed": 3,
+    "edge_smoke_passed": true,
+    "other_subject_topic_counts_matched": 22,
+    "other_subject_source_catalogs_unchanged": true
+  },
   "next_focus": {
     "subject": "其他学科核对后补充俄语教材，继续全学科开发",
-    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材第 1 课印刷第 1–15 页已接入。接续第 2 课印刷第 16–28 页，已逐页预核。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
+    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材第 1–2 课印刷第 1–28 页已接入。接续第 3 课印刷第 29–43 页，已逐页预核。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
       "publisher_image_base": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image",
@@ -3264,6 +3316,52 @@
       "lesson_terms_by_page": {"27": 9, "28": 17},
       "festival_references": {"International Women's Day": "https://www.un.org/en/observances/womens-day", "China Teacher's Day": "https://www.moe.gov.cn/jyb_xxgk/xxgk_jyta/jyta_jiaoshisi/201912/t20191204_410808.html", "Russia Teacher's Day": "https://edu.gov.ru/press/12156/pozdravlenie-ministra-prosvescheniya-rossiyskoy-federacii-sergeya-kravcova-s-dnem-uchitelya/"},
       "image_sha256": {"23": "0c5530db7fa4187429963ebacb220234b88d4710ea8dc3e03d1eee4e88998045", "24": "8787cdffe8bdd8ad398c429699bfab6ff86a577049aa6b636d48f69b4c2975f3", "25": "d891e15cf7b4e19f656c20777f56cf8e3c6ef4d5b343c64c76654a91b94139a0", "26": "3725b903b62ec0d1e895d5735bbd7282a01c8765b302696053f96b977aa77988", "27": "93bab1ac9b8d4d3793529b78bfdec59e8108786cab419409770eea9eb2d8dffd", "28": "75d9ea473f45275e8641696942d6bb43c90102d1cd3a27ac98f506770eb0a88b", "29": "ce1223394c77ce2df71e8ea90763ff1251afe88a325c0cdd530b81c440f30e90", "30": "f6551d1771b6f18a25d20b5657653e50ed6969ff03e1eb3b28896f6c8db7b79e", "31": "35933ebec63af15b6f7d977a4ddfb1fbe96a45c4d0f2cf803e053fa0d43f2a91", "32": "fbbe82d67c93f9f0d93200b88798bb5af5c7686fa1fee6aa6115f8994e8832ec", "33": "ef2e4ca7f30d566f178502b97c9b0995ad63d9e942db798dfe7aabecc86d9f47", "34": "8642bb8dea9f14e47632a3b1fd8804d4fc00450581ac68cf579167aee52097b3", "35": "97a9128e8c6d40f6628a14b227e74d6ffa53deaf784d41b53578cab799289aea"}
+    },
+    "russian_grade9_upper_lesson3_source": {
+      "chapter": "Уро́к 3",
+      "title": "Что вы зна́ете о свое́й Ро́дине?",
+      "verified_printed_pages": [29, 43],
+      "same_edition_facsimiles": [36, 50],
+      "next_section_printed_page": 44,
+      "next_section_facsimile": 51,
+      "image_offset": 7,
+      "numbered_activities_by_group": [2, 6, 3, 5, 7],
+      "numbered_items_by_group": [5, 21, 6, 10, 21],
+      "exercise_pages_by_group": [
+        [30, 30],
+        [32, 32, 33, 34, 34, 35],
+        [36, 36, 36],
+        [38, 39, 39, 39, 39],
+        [40, 40, 40, 41, 41, 42, 42]
+      ],
+      "headwords_by_page": {
+        "42": ["бе́лый", "во́здух", "де́рево", "де́сять", "зда́ние", "ката́ться"],
+        "43": ["ло́дка", "лу́чше", "ме́сто", "ме́сяц", "мост", "находи́ться", "не́сколько", "ничто́", "обе́д", "пло́щадь", "пти́ца", "ро́дина", "ста́нция", "стена́", "столи́ца", "стоя́ть", "страна́", "галере́я", "наве́рное", "марабу́", "Национа́льный музе́й Кита́я", "Столи́чный музе́й"]
+      },
+      "elective_headwords": ["галере́я", "наве́рное"],
+      "thematic_headwords": ["марабу́", "Национа́льный музе́й Кита́я", "Столи́чный музе́й"],
+      "formal_grammar": [
+        ["名词复数第二格", 31],
+        ["不定量数词", 32],
+        ["形容词和代词复数第二格", 33]
+      ],
+      "reading_notes": [
+        ["ме́сяцев / ме́сяц", 37],
+        ["в метро́ / на метро́", 37],
+        ["интере́сных магази́нов / интере́сные магази́ны", 37],
+        ["стоя́ла на одно́й ноге́", 37],
+        ["стои́т / стоя́ла", 38],
+        ["в го́сти / в гостя́х", 38],
+        ["свою́ / его́", 38]
+      ],
+      "open_slots": [
+        {"group": "before_class", "exercise": 2, "slots": 3, "printed_page": 30},
+        {"group": "reading_exercises", "exercise": 3, "slots": 1, "printed_page": 39},
+        {"group": "reading_exercises", "exercise": 5, "slots": 6, "printed_page": 39},
+        {"group": "after_class", "exercise": 7, "slots": 6, "printed_page": 42}
+      ],
+      "reference_candidates": {"武汉黄鹤楼": "https://english.wuhan.gov.cn/travel/tourist4attractions4an4incomplete4list/202110/t20211026_1819226.shtml", "杭州西湖": "https://whc.unesco.org/en/list/1334/", "喀山克里姆林宫": "https://whc.unesco.org/en/list/980", "北京中国国家博物馆与首都博物馆": "https://english.beijing.gov.cn/travellinginbeijing/museums/", "北京颐和园": "https://whc.unesco.org/en/list/880", "北京国家体育场": "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line8/202206/t20220624_2750396.html", "莫斯科克里姆林宫与红场": "https://whc.unesco.org/en/list/545", "莫斯科特列季亚科夫画廊": "https://www.tretyakovgallery.ru/about/mission/?lang=en", "圣彼得堡历史中心": "https://whc.unesco.org/en/list/540", "艾尔米塔什博物馆冬宫": "https://hermitagemuseum.org/visitus/winter-palace?l=&lng=en"},
+      "image_sha256": {"36": "037612acb3ee880e458fc889a35b94d0c9ea3b2101e3db050160b7979ffd08cf", "37": "efba44f76b8de12782184bad3d6f85fc2a692724b9678d2906c8335807ef0055", "38": "3de06e8d13f097005865d53167cf849fc1b8b8e96166c820b4d2f084e15fabae", "39": "aaf8ce600000686972d937852c672bcc097a293d19bc532c1c2c565c9dc285d3", "40": "fdaa9cee3be61fdd2f048891842c61a76c87312acfab7353799fc8f427855538", "41": "a6a670c8aabc9927cbd6a73299a154100a78f82a24c0e051cde02e5050f38b38", "42": "86803d5ee67b04ae9592e4c8ca6d10ba4072ff3aa3cc2422cb09743fd6199f15", "43": "6ce22bfe96d93491afa1fd78fcc3cfee3e67a2875df30e0c9fa3983ccee5f31f", "44": "91a810094570b659bfa2189af1fba95cc86c0c279e02383b4b5ead8627048fb3", "45": "d570941b9d09eb4e15eda261d3fcf8d9997d285c01efe47a6a3b71c80e3ff507", "46": "60fa3f17ea7426c54b372b4b0dfd4cd85dc4583b6d5148e63da5be265fa0e678", "47": "b3836476261803bc0ad290042c963a92a57b0195da8f7043dfbd8c5fac3fa776", "48": "5bac2ace96c3f575792acf82eb31c0d8987ad6e608566082c76f46a9b1f5ad57", "49": "e49bee9b6b73d75c4deb6406eafe9b7a87868936d2cfe55f82eef7f9e298e82a", "50": "65d6b57a3a0e0ce9fb03d73b5cea3fabec050edff101e240818e48485be38655", "51": "bad1cd551a3aa8cfd97ee54a4cee41e2f0e7440b2da29e7dd51514029afb72c6"}
     },
     "russian_grade7_lower_source": {
       "transcription_reference": "https://www.yeyulingfeng.com/wendang/91244279.html",
@@ -3430,7 +3528,7 @@
       "vocabulary_start_page": 71,
       "appendix_start_page": 75
     },
-    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。义教和高中现行课标词法附录、高中日语其余课次、俄语七下原图原音、八上原配录音及八下第 1–114 页已接入，第 43–114 页使用同版书影。九年级上册修订教材第 1 课已接入。继续核对第 2 课起及后续册次。",
+    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。义教和高中现行课标词法附录、高中日语其余课次、俄语七下原图原音、八上原配录音及八下第 1–114 页已接入，第 43–114 页使用同版书影。九年级上册修订教材第 1–2 课已接入。继续核对第 3 课起及后续册次。",
     "pending_arts_sources": "普通高中独立音乐、美术 2025 年修订全文逐条定位及各教材正文待补",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }
