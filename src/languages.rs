@@ -25,6 +25,8 @@ pub const RUSSIAN_GRADE9_UPPER_GUIDANCE: &str =
     include_str!("../content/practice/russian-pep-grade9-upper.json");
 pub const RUSSIAN_SENIOR_REQUIRED1_GUIDANCE: &str =
     include_str!("../content/practice/russian-pep-senior-required1.json");
+pub const RUSSIAN_SENIOR_REQUIRED2_GUIDANCE: &str =
+    include_str!("../content/practice/russian-pep-senior-required2.json");
 
 const JAPANESE_PEP_EDITION: &str = "人教版义务教育日语（2022年课标修订）";
 const JAPANESE_GRADE7_VOLUME: &str = "七年级全一册";
@@ -58,6 +60,17 @@ const RUSSIAN_SENIOR_PEP_EDITION: &str = "人教版普通高中俄语";
 const RUSSIAN_SENIOR_REQUIRED1_VOLUME: &str = "必修第一册";
 const RUSSIAN_SENIOR_REQUIRED1_SOURCE: &str = "ru-pep-senior-required1";
 const RUSSIAN_SENIOR_REQUIRED1_BOOK_ID: &str = "f22034fd-b3be-4daa-bfdd-8a9e688e0dd6";
+const RUSSIAN_SENIOR_REQUIRED2_VOLUME: &str = "必修第二册";
+const RUSSIAN_SENIOR_REQUIRED2_SOURCE: &str = "ru-pep-senior-required2";
+const RUSSIAN_SENIOR_REQUIRED2_BOOK_ID: &str = "904ead74-41d3-4aa6-867f-5c401b0bb52d";
+const RUSSIAN_SENIOR_SECTION_LABELS: [&str; 6] = [
+    "主题导入",
+    "课前活动",
+    "课堂活动与对话",
+    "篇章阅读与思考",
+    "课内课外活动（选学）",
+    "课内词表",
+];
 const RUSSIAN_GRADE7_UPPER_PHONETICS: [&str; 9] = [
     "字母",
     "音",
@@ -543,6 +556,22 @@ pub struct RussianSeniorRequired1Coverage {
     pub alphabetical_words: usize,
     pub alphabetical_forms: usize,
     pub thematic_entries: usize,
+}
+
+pub struct RussianSeniorRequired2Coverage {
+    pub placements: usize,
+    pub listening: usize,
+    pub exercises: usize,
+    pub words: usize,
+}
+
+struct RussianSeniorBookSource {
+    volume: &'static str,
+    source: &'static str,
+    book_id: &'static str,
+    metadata_sha256: &'static str,
+    image_stamp: &'static str,
+    platform_page_count: usize,
 }
 
 struct RussianThematicLesson {
@@ -3794,50 +3823,89 @@ pub fn check_russian_grade8_lower(graph: &Catalog) -> Result<RussianGrade8LowerC
     Ok(coverage)
 }
 
-pub fn check_russian_senior_required1(graph: &Catalog) -> Result<RussianSeniorRequired1Coverage> {
-    let book: RussianTextbook = serde_json::from_str(RUSSIAN_SENIOR_REQUIRED1_GUIDANCE)?;
+fn check_russian_senior_source(
+    graph: &Catalog,
+    book: &RussianTextbook,
+    source: RussianSeniorBookSource,
+    last_printed_page: u16,
+) -> Result<()> {
+    let book_id = source.book_id;
     let reader = format!(
-        "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId={RUSSIAN_SENIOR_REQUIRED1_BOOK_ID}&catalogType=tchMaterial&subCatalog=tchMaterial"
+        "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId={book_id}&catalogType=tchMaterial&subCatalog=tchMaterial"
     );
     let metadata = format!(
-        "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/{RUSSIAN_SENIOR_REQUIRED1_BOOK_ID}.json"
+        "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/{book_id}.json"
     );
     ensure!(
         book.edition == RUSSIAN_SENIOR_PEP_EDITION
-            && book.volume == RUSSIAN_SENIOR_REQUIRED1_VOLUME
+            && book.volume == source.volume
             && book.reference == reader
             && graph
                 .sources
-                .get(RUSSIAN_SENIOR_REQUIRED1_SOURCE)
-                .is_some_and(|source| source.url == reader)
+                .get(source.source)
+                .is_some_and(|entry| entry.url == reader)
             && book.platform_metadata.as_deref() == Some(metadata.as_str())
-            && book.metadata_sha256.as_deref()
-                == Some("71b4bf3a032516ca3f2daa39cb273e77e645e77a2fe289694adce7cbaeec15f8")
+            && book.metadata_sha256.as_deref() == Some(source.metadata_sha256)
             && book.public_preview_count == Some(49)
-            && book.platform_page_count == Some(102)
+            && book.platform_page_count == Some(source.platform_page_count)
             && book.image_offset == 7
             && book.transcribed_pages.is_empty()
-            && book.page_images.keys().copied().eq(1..=42)
-            && book.facsimile_pages.keys().copied().eq(43..=91)
+            && book.page_images.keys().copied().eq(1..=last_printed_page.min(42))
+            && book.facsimile_pages.keys().copied().eq(43..=last_printed_page)
             && book.page_images.iter().chain(&book.facsimile_pages).all(|(page, url)| {
                 [1, 2, 3].into_iter().any(|mirror| {
                     url == &format!(
-                        "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_SENIOR_REQUIRED1_BOOK_ID}.t/zh-CN/1787291657690/transcode/image/{}.jpg",
+                        "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{book_id}.t/zh-CN/{}/transcode/image/{}.jpg",
+                        source.image_stamp,
                         page + book.image_offset
                     )
                 })
             }),
-        "invalid Russian senior required volume 1 source"
+        "invalid Russian senior textbook source for {}",
+        source.volume,
     );
+    Ok(())
+}
 
-    const SECTION_LABELS: [&str; 6] = [
-        "主题导入",
-        "课前活动",
-        "课堂活动与对话",
-        "篇章阅读与思考",
-        "课内课外活动（选学）",
-        "课内词表",
-    ];
+fn check_russian_senior_lesson_sections(
+    sections: &[RussianTextbookSection],
+    chapter: &str,
+    unit: &str,
+    ranges: [[u16; 2]; 6],
+) -> Result<()> {
+    ensure!(
+        sections.len() == RUSSIAN_SENIOR_SECTION_LABELS.len(),
+        "incomplete Russian senior lesson {chapter}"
+    );
+    for (section, (label, pages)) in sections
+        .iter()
+        .zip(RUSSIAN_SENIOR_SECTION_LABELS.into_iter().zip(ranges))
+    {
+        ensure!(
+            section.chapter == format!("{chapter} · {label}")
+                && section.unit == unit
+                && section.printed_pages == pages,
+            "invalid Russian senior textbook section {chapter} · {label}"
+        );
+    }
+    Ok(())
+}
+
+pub fn check_russian_senior_required1(graph: &Catalog) -> Result<RussianSeniorRequired1Coverage> {
+    let book: RussianTextbook = serde_json::from_str(RUSSIAN_SENIOR_REQUIRED1_GUIDANCE)?;
+    check_russian_senior_source(
+        graph,
+        &book,
+        RussianSeniorBookSource {
+            volume: RUSSIAN_SENIOR_REQUIRED1_VOLUME,
+            source: RUSSIAN_SENIOR_REQUIRED1_SOURCE,
+            book_id: RUSSIAN_SENIOR_REQUIRED1_BOOK_ID,
+            metadata_sha256: "71b4bf3a032516ca3f2daa39cb273e77e645e77a2fe289694adce7cbaeec15f8",
+            image_stamp: "1787291657690",
+            platform_page_count: 102,
+        },
+        91,
+    )?;
     type LessonCheck = fn(&[RussianTextbookSection]) -> Result<usize>;
     let lessons = [
         (
@@ -3867,22 +3935,17 @@ pub fn check_russian_senior_required1(graph: &Catalog) -> Result<RussianSeniorRe
     ];
     let (body, appendices) = book
         .sections
-        .split_at_checked(lessons.len() * SECTION_LABELS.len())
+        .split_at_checked(lessons.len() * RUSSIAN_SENIOR_SECTION_LABELS.len())
         .context("missing Russian senior required volume 1 lesson sections")?;
 
     let mut coverage = RussianSeniorRequired1Coverage::default();
     let mut placements = BTreeSet::new();
-    for (sections, (chapter, unit, ranges, check)) in
-        body.chunks_exact(SECTION_LABELS.len()).zip(lessons)
+    for (sections, (chapter, unit, ranges, check)) in body
+        .chunks_exact(RUSSIAN_SENIOR_SECTION_LABELS.len())
+        .zip(lessons)
     {
-        for (section, (label, pages)) in sections.iter().zip(SECTION_LABELS.into_iter().zip(ranges))
-        {
-            ensure!(
-                section.chapter == format!("{chapter} · {label}")
-                    && section.unit == unit
-                    && section.printed_pages == pages,
-                "invalid Russian senior required volume 1 section {chapter} · {label}"
-            );
+        check_russian_senior_lesson_sections(sections, chapter, unit, ranges)?;
+        for section in sections {
             let (_, listening) =
                 check_russian_textbook_topics(graph, &book, section, 10, &mut placements)?;
             coverage.placements += section.topics.len();
@@ -4095,7 +4158,7 @@ fn check_russian_senior_required1_themes(sections: &[RussianTextbookSection]) ->
 // Printed group page, numbered subitems by page, and unnumbered response slots.
 type RussianSeniorActivityLayout = (u16, &'static [(u16, usize)], Option<usize>);
 
-fn check_russian_senior_required1_activities(
+fn check_russian_senior_activities(
     activities: [(
         &RussianTextbookSection,
         &[RussianExercise],
@@ -4119,7 +4182,7 @@ fn check_russian_senior_required1_activities(
                         russian_subitems_match(exercise, parts, section)
                             && exercise.response_slots == slots
                     }),
-            "invalid Russian senior required volume 1 exercise groups in {}",
+            "invalid Russian senior exercise groups in {}",
             section.chapter
         );
         count += exercises.len();
@@ -4127,11 +4190,288 @@ fn check_russian_senior_required1_activities(
     Ok(count)
 }
 
+pub fn check_russian_senior_required2(graph: &Catalog) -> Result<RussianSeniorRequired2Coverage> {
+    let book: RussianTextbook = serde_json::from_str(RUSSIAN_SENIOR_REQUIRED2_GUIDANCE)?;
+    check_russian_senior_source(
+        graph,
+        &book,
+        RussianSeniorBookSource {
+            volume: RUSSIAN_SENIOR_REQUIRED2_VOLUME,
+            source: RUSSIAN_SENIOR_REQUIRED2_SOURCE,
+            book_id: RUSSIAN_SENIOR_REQUIRED2_BOOK_ID,
+            metadata_sha256: "959bae22ecbf4c79c06788cf7258bae8ff36ae9dd7d1f33999d750166338bb6c",
+            image_stamp: "1787291658476",
+            platform_page_count: 126,
+        },
+        23,
+    )?;
+    check_russian_senior_lesson_sections(
+        &book.sections,
+        "Уро́к 1 · Кака́я подру́га лу́чше?",
+        "第 1 课 · 朋友与友谊",
+        [[1, 1], [2, 3], [3, 13], [14, 18], [18, 22], [22, 23]],
+    )?;
+    let [_, prep, class, reading, optional, vocabulary] = book.sections.as_slice() else {
+        anyhow::bail!("missing Russian senior required volume 2 lesson 1 sections");
+    };
+    let mut placements = BTreeSet::new();
+    let mut listening = 0;
+    for section in &book.sections {
+        let (_, count) = check_russian_textbook_topics(graph, &book, section, 10, &mut placements)?;
+        listening += count;
+    }
+    let exercises = check_russian_senior_activities([
+        (
+            prep,
+            &prep.before_class,
+            &[
+                (2, &[], None),
+                (2, &[(2, 2)], Some(16)),
+                (3, &[(3, 4)], Some(4)),
+            ],
+        ),
+        (
+            class,
+            &class.classroom_exercises,
+            &[
+                (4, &[(4, 5)], Some(6)),
+                (5, &[], None),
+                (5, &[(5, 8)], None),
+                (7, &[(7, 2)], Some(12)),
+                (7, &[(7, 3)], None),
+                (8, &[(8, 2)], Some(6)),
+                (9, &[(9, 2), (10, 1)], None),
+                (10, &[(10, 7)], Some(7)),
+                (10, &[], None),
+                (11, &[(11, 4), (12, 2)], Some(12)),
+                (12, &[], None),
+                (13, &[], None),
+            ],
+        ),
+        (
+            reading,
+            &reading.reading_exercises,
+            &[
+                (14, &[(14, 6)], Some(6)),
+                (15, &[(15, 1), (16, 4), (17, 1)], None),
+            ],
+        ),
+        (
+            optional,
+            &optional.after_class,
+            &[
+                (18, &[(18, 5), (19, 3)], Some(9)),
+                (19, &[(19, 5)], Some(5)),
+                (19, &[(19, 14)], Some(14)),
+                (20, &[], None),
+                (20, &[(20, 7)], None),
+                (20, &[], None),
+                (20, &[(21, 2)], Some(6)),
+                (21, &[(21, 7)], None),
+                (22, &[(22, 5)], Some(6)),
+            ],
+        ),
+    ])?;
+    check_russian_senior_required2_nested_parts(prep, class, reading, optional)?;
+    check_russian_senior_required2_wordlist(vocabulary)?;
+    ensure!(
+        listening == 17
+            && reading.literary_works.len() == 1
+            && reading.literary_works.iter().all(|work| {
+                work.printed_page == 18
+                    && work.author == "А. С. Пушкин"
+                    && work.title == "Ня́не"
+                    && book.page_images.get(&18) == Some(&work.reference)
+                    && reading
+                        .topics
+                        .iter()
+                        .any(|entry| entry.id == work.topic && entry.printed_page == 18)
+            })
+            && [class, reading]
+                .iter()
+                .flat_map(|section| &section.grammar_items)
+                .count()
+                == 13
+            && [class, reading]
+                .iter()
+                .all(|section| section.grammar_items.iter().all(|item| {
+                    !item.heading.is_empty()
+                        && section.topics.iter().any(|entry| {
+                            entry.id == item.topic && entry.printed_page == item.printed_page
+                        })
+                })),
+        "incomplete senior Russian required volume 2 language, listening, or literary material"
+    );
+    check_russian_textbook_placements(graph, &book, RUSSIAN_SENIOR_REQUIRED2_SOURCE, placements)?;
+    Ok(RussianSeniorRequired2Coverage {
+        placements: book
+            .sections
+            .iter()
+            .map(|section| section.topics.len())
+            .sum(),
+        listening,
+        exercises,
+        words: vocabulary.lesson_vocabulary.len(),
+    })
+}
+
+type RussianSeniorNestedLayout<'a> = (
+    &'a RussianTextbookSection,
+    &'a RussianExercise,
+    usize,
+    &'static [(u16, usize)],
+    Option<usize>,
+);
+
+fn check_russian_senior_required2_nested_parts(
+    prep: &RussianTextbookSection,
+    class: &RussianTextbookSection,
+    reading: &RussianTextbookSection,
+    optional: &RussianTextbookSection,
+) -> Result<()> {
+    let questions = &prep.before_class[1];
+    let classroom = &class.classroom_exercises;
+    let story = &reading.reading_exercises[1];
+    let choice = &optional.after_class;
+    let layouts: [RussianSeniorNestedLayout<'_>; 14] = [
+        (prep, questions, 0, &[(2, 8)], Some(8)),
+        (prep, questions, 1, &[(2, 3), (3, 5)], Some(8)),
+        (class, &classroom[0], 0, &[(4, 2)], Some(2)),
+        (class, &classroom[3], 0, &[(7, 6)], Some(6)),
+        (class, &classroom[3], 1, &[(7, 6)], Some(6)),
+        (class, &classroom[4], 2, &[(8, 5)], None),
+        (class, &classroom[5], 0, &[(8, 3)], Some(3)),
+        (class, &classroom[5], 1, &[(8, 3)], Some(3)),
+        (class, &classroom[6], 0, &[(9, 2)], None),
+        (class, &classroom[6], 1, &[(9, 3), (10, 1)], None),
+        (reading, story, 0, &[(15, 3), (16, 4)], None),
+        (reading, story, 4, &[(16, 1), (17, 2)], Some(24)),
+        (reading, story, 5, &[(17, 4)], Some(4)),
+        (optional, &choice[0], 0, &[(18, 2)], Some(2)),
+    ];
+    for (section, exercise, index, pages, slots) in layouts {
+        let part = &exercise.subitems[index];
+        ensure!(
+            part.response_slots == slots
+                && russian_exercise_parts_match(&part.subitems, pages, &exercise.topics, section),
+            "invalid required volume 2 exercise detail {} / {} / {}",
+            section.chapter,
+            exercise.number,
+            part.number
+        );
+    }
+    ensure!(
+        classroom[9]
+            .subitems
+            .iter()
+            .map(|part| part.printed_label.as_deref())
+            .eq(["Ми́ша", "Са́ша", "Ле́на", "А́лла", "Оле́г", "Андре́й"].map(Some))
+            && choice[8]
+                .subitems
+                .iter()
+                .map(|part| part.printed_label.as_deref())
+                .eq([
+                    "第 1 行 · готов_ю",
+                    "第 2 行 · вы_чу",
+                    "第 3 行 · встре_у",
+                    "第 4 行 · про_у",
+                    "第 5 行 · отв_чу"
+                ]
+                .map(Some)),
+        "incomplete required volume 2 named interviews or crossword"
+    );
+    Ok(())
+}
+
+fn check_russian_senior_required2_wordlist(section: &RussianTextbookSection) -> Result<()> {
+    let page22 = [
+        "вне́шний",
+        "во́зраст",
+        "вре́менный",
+        "глу́пый",
+        "еда́",
+        "жа́дный",
+        "журнали́ст",
+        "землетрясе́ние",
+        "зна́чит",
+        "интервью́",
+    ];
+    let page23 = [
+        "красота́",
+        "медве́дь",
+        "молчали́вый",
+        "общи́тельный",
+        "пала́тка",
+        "пече́нье",
+        "плащ",
+        "подходи́ть/подойти́",
+        "пожило́й",
+        "посло́вица",
+        "ра́достный",
+        "ра́дость",
+        "ра́зный",
+        "рисова́ть/нарисова́ть",
+        "рюкза́к",
+        "серди́тый",
+        "ска́зка",
+        "ска́чивать/скача́ть",
+        "скро́мный",
+        "убега́ть/убежа́ть",
+        "уда́ча",
+        "фле́шка",
+        "фотоаппара́т",
+        "шути́ть/пошути́ть",
+        "эконо́мить/сэконо́мить",
+    ];
+    let elective = ["добродушный", "лови́ть мыше́й", "стра́нное поведе́ние"];
+    let expected = page22
+        .map(|word| (22, word, false))
+        .into_iter()
+        .chain(page23.map(|word| (23, word, false)))
+        .chain(elective.map(|word| (23, word, true)));
+    ensure!(
+        section
+            .lesson_vocabulary
+            .iter()
+            .map(|term| (term.printed_page, term.word.as_str(), term.elective))
+            .eq(expected)
+            && section.lesson_vocabulary.iter().all(|term| {
+                let related = match term.word.as_str() {
+                    "вре́менный" => Some("вре́менно"),
+                    "глу́пый" => Some("глу́по"),
+                    "жа́дный" => Some("жа́дно"),
+                    "ра́достный" => Some("ра́достно"),
+                    "серди́тый" => Some("серди́то"),
+                    "скро́мный" => Some("скро́мно"),
+                    _ => None,
+                };
+                let valid_forms = match term.word.as_str() {
+                    "подходи́ть/подойти́" => term.inflected_forms.len() == 9,
+                    word if word.contains('/') => term.inflected_forms.len() == 6,
+                    _ => term.inflected_forms.len() <= 2,
+                };
+                !term.proper && term.related_form.as_deref() == related && valid_forms
+            })
+            && section
+                .lesson_vocabulary
+                .iter()
+                .map(|term| (term.topic.as_str(), term.printed_page))
+                .collect::<BTreeSet<_>>()
+                == section
+                    .topics
+                    .iter()
+                    .map(|entry| (entry.id.as_str(), entry.printed_page))
+                    .collect(),
+        "incomplete senior Russian required volume 2 lesson 1 wordlist"
+    );
+    Ok(())
+}
+
 fn check_russian_senior_required1_lesson1(sections: &[RussianTextbookSection]) -> Result<usize> {
     let [_, prep, class, reading, optional, vocabulary] = sections else {
         anyhow::bail!("missing Russian senior required volume 1 lesson 1 sections");
     };
-    let count = check_russian_senior_required1_activities([
+    let count = check_russian_senior_activities([
         (
             prep,
             &prep.before_class,
@@ -4284,7 +4624,7 @@ fn check_russian_senior_required1_lesson2(sections: &[RussianTextbookSection]) -
     let [_, prep, class, reading, optional, vocabulary] = sections else {
         anyhow::bail!("missing Russian senior required volume 1 lesson 2 sections");
     };
-    let count = check_russian_senior_required1_activities([
+    let count = check_russian_senior_activities([
         (
             prep,
             &prep.before_class,
@@ -4459,7 +4799,7 @@ fn check_russian_senior_required1_lesson3(sections: &[RussianTextbookSection]) -
     let [_, prep, class, reading, optional, vocabulary] = sections else {
         anyhow::bail!("missing Russian senior required volume 1 lesson 3 sections");
     };
-    let count = check_russian_senior_required1_activities([
+    let count = check_russian_senior_activities([
         (
             prep,
             &prep.before_class,
@@ -4767,7 +5107,7 @@ fn check_russian_senior_required1_lesson4(sections: &[RussianTextbookSection]) -
     let [_, prep, class, reading, optional, vocabulary] = sections else {
         anyhow::bail!("missing Russian senior required volume 1 lesson 4 sections");
     };
-    let count = check_russian_senior_required1_activities([
+    let count = check_russian_senior_activities([
         (
             prep,
             &prep.before_class,
