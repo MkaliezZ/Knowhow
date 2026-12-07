@@ -675,7 +675,7 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
         .map(|edge| edge.unlocks.as_str())
         .collect();
     let mut placements = BTreeSet::new();
-    let mut vocabulary_ids = BTreeSet::new();
+    let mut vocabulary_ids: BTreeMap<&str, &JapaneseVocabularyItem> = BTreeMap::new();
     for (section, (expected_unit, chapter, pages)) in book.sections.iter().zip(expected) {
         let unit = section.unit.as_str();
         ensure!(
@@ -697,6 +697,9 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
             99 => &[("7-1", 105, 42, 30), ("7-2", 112, 24, 11)],
             113 => &[("8-1", 119, 41, 33), ("8-2", 126, 25, 17)],
             127 => &[("9-1", 133, 31, 18), ("9-2", 140, 22, 14)],
+            149 => &[("10-1", 155, 29, 24), ("10-2", 162, 27, 19)],
+            163 => &[("11-1", 169, 53, 46), ("11-2", 176, 30, 22)],
+            177 => &[("12-1", 183, 35, 30), ("12-2", 190, 44, 31)],
             _ => &[],
         };
         let mut entries: Vec<_> = section
@@ -725,11 +728,12 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
             } else {
                 [first, first]
             };
-            let appendix_lesson = if item.reading == "どちら" && code == "3-2" {
-                "2-1"
-            } else {
-                code
+            let appendix_lesson = match (item.reading.as_str(), code) {
+                ("どちら", "3-2") => "2-1",
+                ("きほん", "10-1") => "5-1",
+                _ => code,
             };
+            let prior = vocabulary_ids.insert(id, item);
             ensure!(
                 item.topic.printed_page == page
                     && usize::from(item.row) == *rows
@@ -750,19 +754,31 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
                     && item.appendix_lesson.as_deref() == Some(appendix_lesson)
                     && (210..=242).contains(&first)
                     && [first, last] == expected_range
-                    && vocabulary_ids.insert(id),
+                    && ((item.reading != "きほん" || code != "10-1") || prior.is_some())
+                    && prior.is_none_or(|original| {
+                        item.lesson != original.lesson
+                            && item.reading == original.reading
+                            && item.written == original.written
+                            && item.accent == original.accent
+                            && item.part_of_speech == original.part_of_speech
+                            && item.outside_standard == original.outside_standard
+                            && item.appendix_pages == original.appendix_pages
+                            && item.appendix_lesson == original.appendix_lesson
+                    }),
                 "invalid Japanese Grade 8 vocabulary evidence for {id}"
             );
-            entries.extend([
-                (unit, scope, &item.topic, [page; 2]),
-                ("附录", "词汇表".to_owned(), &item.topic, [first, last]),
-                (
-                    "附录",
-                    format!("词汇表 · 第 {first} 页"),
-                    &item.topic,
-                    [first, last],
-                ),
-            ]);
+            entries.push((unit, scope, &item.topic, [page; 2]));
+            if prior.is_none() {
+                entries.extend([
+                    ("附录", "词汇表".to_owned(), &item.topic, [first, last]),
+                    (
+                        "附录",
+                        format!("词汇表 · 第 {first} 页"),
+                        &item.topic,
+                        [first, last],
+                    ),
+                ]);
+            }
         }
         ensure!(
             expected_wordlists

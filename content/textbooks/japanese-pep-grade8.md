@@ -1,6 +1,6 @@
 # 人教版八年级日语全一册
 
-国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及词汇附录的印刷页加 7 为书影序号。目前有 **2,262 个选练入口、867 个去重知识点、1,734 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
+国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及词汇附录的印刷页加 7 为书影序号。目前有 **2,914 个选练入口、1,084 个去重知识点、2,168 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
 
 ## 第一单元 多彩体验
 
@@ -101,6 +101,21 @@
 
 第 10 课卫生自查以给定材料中可观察的行为为记录对象。第 11 课答复题据题给资料配对物品、来源、日期和适用范围，未覆盖的项目保留待查。 [学校手部卫生资料](https://www.cdc.gov/clean-hands/prevention/about-hand-hygiene-in-schools-and-early-care-and-education-settings.html) · [农业农村部与海关总署原文](https://xmsyj.moa.gov.cn/gjjlhz/202111/t20211102_6381054.htm)
 
+## 第四单元课内生词与附录词表
+
+六张词表的 **218 个课内词项**均已对齐附录第 210–242 页的对应条目。保留 172 项课标外星标与 217 项印刷声调，前缀「全（ぜん）」的原页未标声调。学生可从课内生词表、附录总表或附录印刷页进入基础题与新情境迁移题。词汇批次新增 **217 个知识点、434 道题、314 条关系**，其中 20 条跨学科。「基本」在第五课和第十课各有课内原页，附录第 218 页标作 5-1，两处课内入口共用一个知识点、同一套题和同一处附录证据。 [基本附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/225.jpg)
+
+| 印刷原页 | 课次词表 | 词项 | 带星号 |
+| --- | --- | ---: | ---: |
+| [155](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/162.jpg) | 第 10 课生词表 1 | 29 | 24 |
+| [162](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/169.jpg) | 第 10 课生词表 2 | 27 | 19 |
+| [169](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/176.jpg) | 第 11 课生词表 1 | 53 | 46 |
+| [176](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/183.jpg) | 第 11 课生词表 2 | 30 | 22 |
+| [183](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/190.jpg) | 第 12 课生词表 1 | 35 | 30 |
+| [190](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/197.jpg) | 第 12 课生词表 2 | 44 | 31 |
+
+第四单元共有 311 个课内选练入口，关联 283 个去重知识点及 566 道去重题。本批为全册新增 652 个选练入口，其中包括 218 个课内词表入口与 434 个附录入口。同音的「拭く／吹く」按擦拭和刮风区分，「着ける／付ける」按佩戴与附上区分。自他动词关系另有「割れる／割る」「閉まる／閉める」等对照。
+
 ## 待续原页
 
-第四单元的六张课内生词表位于印刷第 155、162、169、176、183、190 页，对应附录词项仍待逐一接入。录音文字、语法项目和学习评价量规也待继续核对。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
+四个单元的正文、小结和 24 张课内词表已逐项登记。851 条课内词表记录对应 850 个去重词项。接续核对录音文字、语法项目、学习评价量规及附录中没有课内入口的条目。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
