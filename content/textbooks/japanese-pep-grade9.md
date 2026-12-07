@@ -166,4 +166,30 @@
 
 跨页题组保留原页范围，分项可直接追溯其主要听辨信息所在的页。通过第 11 课印件题区分已备数量、实际人数和差量下限。第四单元综合练习要求比较曾经到过的地方、建议前往的地方与当前的位置线索。 [第 11 课录音文字](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/228.jpg) · [第四单元综合练习](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/229.jpg)
 
-全册当前有 **2,589 个选练入口、976 个去重知识点及 1,952 道去重题**。继续核对第 253–260 页语法项目和第 261–266 页六张学习评价量规。
+## 语法项目与学习评价量规
+
+语法项目 93 行对应 93 个独立原页入口及 72 个去重知识点。共有 12 个新增语法知识点，集中对照动词的不同接续、不规则「来る」的读音，以及形容词和判断词的肯定、否定条件。其余入口沿用课内题组，包括分别定位「たがる」作为构词要素和作为完整表达的两处原页。
+
+| 印刷原页 | 项目 | 选练分项 |
+| --- | --- | ---: |
+| [253](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/260.jpg) | 五段动词的四种连用形式 | 10 |
+| [254](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/261.jpg) | 一段和不规则动词连用形式、动词终止形式 | 17 |
+| [255](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/262.jpg) | 形容词条件形、连词 | 7 |
+| [256](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/263.jpg) | 连词、判断词条件形、助词 | 6 |
+| [257](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/264.jpg) | 助词、构词词根 | 13 |
+| [258](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/265.jpg) | 构词后缀、主要表达形式 | 11 |
+| [259](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/266.jpg) | 主要表达形式续表 | 15 |
+| [260](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/267.jpg) | 主要表达形式续表 | 14 |
+
+| 量规 | 印刷原页 | 评价要素 |
+| --- | ---: | --- |
+| 自主学习信息搜集 | [261](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/268.jpg) | 前期准备、搜集过程、搜集结果、梳理归纳 |
+| 合作学习信息搜集个人贡献度 | [262](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/269.jpg) | 任务分工、搜集过程、搜集结果、汇总整理 |
+| 小组讨论 | [263](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/270.jpg) | 信息共享、讨论交流、实时记录、合作意识 |
+| 汇报表现 | [264](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/271.jpg) | 语言表达、互动表现、仪态举止 |
+| 非文本类作品 | [265](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/272.jpg) | 作品内容、作品设计、语言表达 |
+| 文本类作品 | [266](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/273.jpg) | 文本内容、文本结构、语言表达、体例样式 |
+
+22 个量规要素均可先用原创案例判断等级，再选择能改善对应维度的做法。实际表现可用搜集记录、讨论纪要、汇报或作品核对。两类附录合计新增 34 个知识点、68 道原创题及 72 条图谱关系，其中 10 条跨学科。
+
+九年级四个单元及四类学习附录现有 **2,798 个选练入口、1,010 个去重知识点及 2,020 道去重题**。

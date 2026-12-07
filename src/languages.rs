@@ -206,6 +206,9 @@ pub struct JapaneseGrade9Coverage {
     pub vocabulary: usize,
     pub recording_exercises: usize,
     pub recording_items: usize,
+    pub appendix_grammar_items: usize,
+    pub rubric_tables: usize,
+    pub rubric_criteria: usize,
 }
 
 fn japanese_vocabulary_lesson(code: &str) -> Option<String> {
@@ -273,6 +276,14 @@ fn check_japanese_appendix_groups<'a>(
                 (Rubric, [255, 255], 4, 4),
                 (Rubric, [256, 256], 5, 3),
                 (Rubric, [257, 257], 6, 4),
+            ],
+            ("附录", 261) => &[
+                (Rubric, [261, 261], 1, 4),
+                (Rubric, [262, 262], 2, 4),
+                (Rubric, [263, 263], 3, 4),
+                (Rubric, [264, 264], 4, 3),
+                (Rubric, [265, 265], 5, 3),
+                (Rubric, [266, 266], 6, 4),
             ],
             ("附录", 266) => &[
                 (Listening, [266, 266], 2, 3),
@@ -1085,8 +1096,10 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
         (unit4, "第12课 北斗衛星測位システム", 187..201),
         (unit4, "第四单元小结", 201..211),
         ("附录", "录音文字资料", 211..224),
+        ("附录", "语法项目", 253..261),
+        ("附录", "学习评价量规样表", 261..267),
     ];
-    let grammar: [&[([u16; 2], &str)]; 17] = [
+    let grammar: [&[([u16; 2], &str)]; 19] = [
         &[
             ([9, 9], "V時［1］"),
             ([9, 9], "N₁にN₂をもらう"),
@@ -1179,8 +1192,10 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
         ],
         &[],
         &[],
+        &[],
+        &[],
     ];
-    let exercises: [&[([u16; 2], usize)]; 17] = [
+    let exercises: [&[([u16; 2], usize)]; 19] = [
         &[
             ([11, 12], 0),
             ([12, 12], 0),
@@ -1309,8 +1324,10 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
             ([208, 210], 0),
         ],
         &[],
+        &[],
+        &[],
     ];
-    let wordlists: [&[(&str, u16, usize, usize)]; 17] = [
+    let wordlists: [&[(&str, u16, usize, usize)]; 19] = [
         &[("1-1", 8, 27, 19), ("1-2", 14, 28, 13)],
         &[("2-1", 22, 20, 19), ("2-2", 30, 34, 29)],
         &[("3-1", 38, 23, 17), ("3-2", 44, 23, 18)],
@@ -1326,6 +1343,8 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
         &[("10-1", 166, 44, 41), ("10-2", 172, 18, 15)],
         &[("11-1", 180, 57, 54), ("11-2", 186, 12, 9)],
         &[("12-1", 194, 52, 45), ("12-2", 200, 10, 8)],
+        &[],
+        &[],
         &[],
         &[],
     ];
@@ -1348,6 +1367,9 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
         vocabulary: 0,
         recording_exercises: 0,
         recording_items: 0,
+        appendix_grammar_items: 0,
+        rubric_tables: 0,
+        rubric_criteria: 0,
     };
     let mut placements = BTreeSet::new();
     let mut appendix_names = BTreeSet::new();
@@ -1554,22 +1576,81 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
             );
         }
         coverage.listening_items += exercised_listening.len();
-        check_japanese_appendix_groups(section, graph, &listening, &mut appendix_names)?;
+        let section_topics = anchors.keys().copied().collect();
+        check_japanese_appendix_groups(section, graph, &section_topics, &mut appendix_names)?;
+        let expected_rows: &[u8] = if pages.start == 253 {
+            &[10, 17, 7, 6, 13, 11, 15, 14]
+        } else {
+            &[]
+        };
+        let grammar_positions = (253..261)
+            .zip(expected_rows)
+            .flat_map(|(page, &count)| (1..=count).map(move |row| (page, row)));
+        ensure!(
+            section
+                .appendix_items
+                .iter()
+                .map(|item| (item.topic.printed_page, item.row))
+                .eq(grammar_positions),
+            "incomplete Japanese Grade 9 appendix grammar in {chapter}"
+        );
+        for item in &section.appendix_items {
+            let prefix = format!("语法 · 第 {} 页 · ", item.topic.printed_page);
+            ensure!(
+                item.chapter
+                    .strip_prefix(&prefix)
+                    .is_some_and(|label| !label.trim().is_empty())
+                    && appendix_names.insert((unit, item.chapter.as_str()))
+                    && !listening.contains(item.topic.id.as_str()),
+                "invalid Japanese Grade 9 appendix grammar scope {}",
+                item.chapter
+            );
+        }
+        coverage.appendix_grammar_items += section.appendix_items.len();
         for group in &section.appendix_groups {
-            coverage.recording_exercises += 1;
-            coverage.recording_items += group.items.len();
-            for item in &group.items {
-                let id = item.topic.id.as_str();
-                let page = item.topic.printed_page;
+            if group.kind == JapaneseAppendixKind::Rubric {
+                coverage.rubric_tables += 1;
+                coverage.rubric_criteria += group.items.len();
+            } else {
+                coverage.recording_exercises += 1;
+                coverage.recording_items += group.items.len();
                 ensure!(
-                    anchors.get(id) == Some(&page)
-                        && exercised_listening.insert(id)
-                        && placements.insert((id, unit, group.chapter.clone())),
-                    "invalid Japanese Grade 9 recording appendix placement {id}"
+                    group
+                        .items
+                        .iter()
+                        .all(|item| exercised_listening.insert(item.topic.id.as_str())),
+                    "duplicate Japanese Grade 9 recording appendix entry in {}",
+                    group.chapter
                 );
-                check_placement(&graph.topics[id], unit, &group.chapter, [page; 2])?;
             }
         }
+        let appendix_entries = section
+            .appendix_items
+            .iter()
+            .map(|item| (item.chapter.as_str(), &item.topic))
+            .chain(section.appendix_groups.iter().flat_map(|group| {
+                group
+                    .items
+                    .iter()
+                    .map(|item| (group.chapter.as_str(), &item.topic))
+            }));
+        let mut first_anchors = BTreeMap::new();
+        for (name, entry) in appendix_entries {
+            let id = entry.id.as_str();
+            let page = entry.printed_page;
+            ensure!(
+                pages.contains(&page)
+                    && anchors.contains_key(id)
+                    && placements.insert((id, unit, name.to_owned())),
+                "invalid Japanese Grade 9 appendix placement {id}"
+            );
+            check_placement(&graph.topics[id], unit, name, [page; 2])?;
+            first_anchors.entry(id).or_insert(page);
+        }
+        ensure!(
+            unit != "附录" || first_anchors == anchors,
+            "incomplete Japanese Grade 9 appendix topic registration in {chapter}"
+        );
         ensure!(
             listening == exercised_listening,
             "unregistered Japanese Grade 9 listening in {chapter}"
