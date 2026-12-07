@@ -2077,7 +2077,7 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usiz
             && book.volume == RUSSIAN_GRADE7_UPPER_VOLUME
             && book.reference == source.url
             && book.image_offset == 7
-            && book.page_images.keys().copied().eq(1..=20)
+            && book.page_images.keys().copied().eq(1..=29)
             && book.page_images.iter().all(|(page, path)| {
                 [1, 2, 3].into_iter().any(|mirror| path.starts_with(&format!(
                     "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE7_UPPER_BOOK_ID}.t/"
@@ -2085,8 +2085,8 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usiz
             }),
         "invalid Russian Grade 7 upper volume source"
     );
-    let [first, second] = book.sections.as_slice() else {
-        anyhow::bail!("expected the first two Russian Grade 7 lessons");
+    let [first, second, third] = book.sections.as_slice() else {
+        anyhow::bail!("expected the first three Russian Grade 7 lessons");
     };
     let mut placements = BTreeSet::new();
     let mut listening = 0;
@@ -2130,6 +2130,36 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usiz
                 "ти́хо",
                 "ты",
                 "э́тот",
+            ][..],
+        ),
+        (
+            third,
+            "Уро́к 3",
+            [21, 29],
+            [
+                &[22, 22, 22][..],
+                &[
+                    23, 23, 24, 24, 24, 24, 25, 25, 25, 25, 26, 26, 26, 27, 27, 27, 28,
+                ][..],
+                &[28, 28, 28][..],
+            ],
+            &[
+                "алло́",
+                "брат",
+                "вино́",
+                "вот",
+                "гора́",
+                "до́ктор",
+                "игра́",
+                "ка́рта",
+                "карти́на",
+                "ла́мпа",
+                "лифт",
+                "луна́",
+                "па́рта",
+                "подру́га",
+                "пол",
+                "фру́кты",
             ][..],
         ),
     ] {
