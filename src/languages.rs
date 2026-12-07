@@ -8638,7 +8638,7 @@ fn placement_matches(
         if topic.subject == "俄语" {
             return additional.iter().all(|e| {
                 let standard_entry = e.name == stage.label
-                    && e.volume == crate::standards::RUSSIAN_COMPULSORY_VOLUME
+                    && crate::standards::is_russian_compulsory_volume(&e.volume)
                     && e.grade == Some(topic.grade)
                     && topic.band == "初中";
                 standard_entry

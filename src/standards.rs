@@ -323,6 +323,7 @@ struct Requirement {
     evidence_sources: Option<BTreeSet<String>>,
     evidence_subjects: Option<BTreeSet<String>>,
     observation: Option<String>,
+    required_headwords: Option<u16>,
     #[serde(default)]
     preparation_only: bool,
 }
@@ -6300,12 +6301,29 @@ const RUSSIAN_COMPULSORY_SOURCE: &str = "ru-compulsory-2022";
 const RUSSIAN_COMPULSORY_PDF: &str =
     "https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582353002089.pdf";
 const RUSSIAN_COMPULSORY_EDITION: &str = "义务教育俄语课程标准（2022年版）";
-pub(crate) const RUSSIAN_COMPULSORY_VOLUME: &str = "课程目标与话题";
+const RUSSIAN_COMPULSORY_VOLUME: &str = "课程目标与话题";
+const RUSSIAN_COMPULSORY_KNOWLEDGE_VOLUME: &str = "语言与文化知识";
+
+pub(crate) fn is_russian_compulsory_volume(volume: &str) -> bool {
+    matches!(
+        volume,
+        RUSSIAN_COMPULSORY_VOLUME | RUSSIAN_COMPULSORY_KNOWLEDGE_VOLUME
+    )
+}
+
+struct RussianCurriculumRow {
+    section: String,
+    volume: &'static str,
+    unit: &'static str,
+    grade: Option<u8>,
+    pages: &'static [u16],
+    preparation: bool,
+    required_headwords: Option<u16>,
+}
 
 type RussianRequirementPages = &'static [(&'static str, &'static [u16])];
 
-fn russian_compulsory_sections()
--> impl Iterator<Item = (String, &'static str, Option<u8>, &'static [u16], bool)> {
+fn russian_compulsory_objective_sections() -> impl Iterator<Item = RussianCurriculumRow> {
     let scopes: [(&str, &str, Option<u8>, bool, RussianRequirementPages); 14] = [
         (
             "课程目标 · 核心素养内涵",
@@ -6466,27 +6484,182 @@ fn russian_compulsory_sections()
     scopes
         .into_iter()
         .flat_map(|(heading, unit, grade, preparation, items)| {
-            items.iter().map(move |(item, pages)| {
-                (
-                    format!("{heading} · {item}"),
-                    unit,
-                    grade,
-                    *pages,
-                    preparation,
-                )
+            items.iter().map(move |(item, pages)| RussianCurriculumRow {
+                section: format!("{heading} · {item}"),
+                volume: RUSSIAN_COMPULSORY_VOLUME,
+                unit,
+                grade,
+                pages,
+                preparation,
+                required_headwords: None,
             })
         })
 }
 
+fn russian_compulsory_knowledge_sections() -> Vec<RussianCurriculumRow> {
+    let mut rows = Vec::new();
+    let mut add = |section, unit, grade, pages, preparation, required_headwords| {
+        rows.push(RussianCurriculumRow {
+            section,
+            volume: RUSSIAN_COMPULSORY_KNOWLEDGE_VOLUME,
+            unit,
+            grade,
+            pages,
+            preparation,
+            required_headwords,
+        });
+    };
+
+    for (table, unit, count, page) in [
+        (2, "课标语音", [5, 5, 4], &[14][..]),
+        (3, "课标词汇", [4, 4, 4], &[15][..]),
+    ] {
+        for ((grade, name), count) in [(7, "七年级"), (8, "八年级"), (9, "九年级")]
+            .into_iter()
+            .zip(count)
+        {
+            for number in 1..=count {
+                let vocabulary_target = table == 3 && grade == 9 && number == 1;
+                add(
+                    format!("表 {table} · {name} · {number}"),
+                    unit,
+                    Some(grade),
+                    page,
+                    vocabulary_target || (table == 2 && grade == 9 && number == 1),
+                    vocabulary_target.then_some(817),
+                );
+            }
+        }
+    }
+
+    for (group, items) in [
+        (
+            "词法",
+            &[
+                ("名词", &[15][..]),
+                ("代词", &[15][..]),
+                ("形容词", &[15][..]),
+                ("动词", &[15][..]),
+                ("数词", &[16][..]),
+                ("副词", &[16][..]),
+                ("前置词", &[16][..]),
+            ][..],
+        ),
+        (
+            "句法",
+            &[
+                ("句子成分", &[16][..]),
+                ("简单句", &[16][..]),
+                ("复合句", &[16][..]),
+            ][..],
+        ),
+    ] {
+        for (index, (name, pages)) in items.iter().enumerate() {
+            add(
+                format!("表 4 · {group} · {} {name}", index + 1),
+                "课标语法",
+                None,
+                *pages,
+                false,
+                None,
+            );
+        }
+    }
+
+    for (grade, name) in [(7, "七年级"), (8, "八年级"), (9, "九年级")] {
+        for number in 1..=6 {
+            add(
+                format!("表 5 · {name} · {number}"),
+                "课标文化",
+                Some(grade),
+                &[18],
+                false,
+                None,
+            );
+        }
+    }
+
+    for title in [
+        "中俄餐饮美食品鉴",
+        "中俄名胜古迹概览",
+        "中俄手工艺品赏鉴",
+        "中俄科技成就展示",
+        "中俄音乐作品赏析",
+        "中俄影视作品赏析",
+        "中俄传统节日比较",
+        "中俄文学作品简介",
+        "中俄谚语俗语对比",
+        "中俄地理历史概观",
+    ] {
+        add(
+            format!("表 6 · {title}"),
+            "文化专题活动",
+            None,
+            &[20],
+            true,
+            None,
+        );
+    }
+
+    for (name, academic, teaching) in [
+        (
+            "语言知识",
+            [&[16][..], &[16][..], &[16][..], &[16, 17][..]],
+            &[17][..],
+        ),
+        (
+            "文化知识",
+            [&[18][..], &[18, 19][..], &[19][..], &[19][..]],
+            &[19][..],
+        ),
+    ] {
+        for (ability, pages) in ["语言能力", "文化意识", "思维品质", "学习能力"]
+            .into_iter()
+            .zip(academic)
+        {
+            add(
+                format!("{name} · 学业要求 · {ability}"),
+                "课标学业要求",
+                None,
+                pages,
+                false,
+                None,
+            );
+        }
+        for number in 1..=3 {
+            add(
+                format!("{name} · 教学提示 · 第 {number} 段"),
+                "课标教学提示",
+                None,
+                teaching,
+                true,
+                None,
+            );
+        }
+    }
+    rows
+}
+
 fn check_russian_compulsory_requirements(graph: &Catalog, rows: &[Requirement]) -> Result<()> {
-    let expected: Vec<_> = russian_compulsory_sections().collect();
+    let expected: Vec<_> = russian_compulsory_objective_sections()
+        .chain(russian_compulsory_knowledge_sections())
+        .collect();
     ensure!(
         graph.sources[RUSSIAN_COMPULSORY_SOURCE].url == RUSSIAN_COMPULSORY_PDF
             && rows.len() == expected.len(),
         "义教俄语课标目录条目或正式原件不完整"
     );
     let mut registered = BTreeSet::new();
-    for (row, (section, unit, grade, pages, preparation)) in rows.iter().zip(expected) {
+    for (row, expected) in rows.iter().zip(expected) {
+        let RussianCurriculumRow {
+            section,
+            volume,
+            unit,
+            grade,
+            pages,
+            preparation,
+            required_headwords,
+        } = expected;
         let reference = format!("{RUSSIAN_COMPULSORY_PDF}#page={}", pages[0] + 7);
         let location = if let [page] = pages {
             format!("印刷第 {page} 页")
@@ -6499,6 +6672,7 @@ fn check_russian_compulsory_requirements(graph: &Catalog, rows: &[Requirement]) 
                 && row.printed_pages.as_deref() == Some(pages)
                 && row.reference.as_deref() == Some(&reference)
                 && row.preparation_only == preparation
+                && row.required_headwords == required_headwords
                 && row
                     .observation
                     .as_ref()
@@ -6513,8 +6687,7 @@ fn check_russian_compulsory_requirements(graph: &Catalog, rows: &[Requirement]) 
                 .get(id)
                 .with_context(|| format!("未知俄语知识点 {id}"))?;
             let mut placements = topic.editions.iter().filter(|placement| {
-                placement.volume == RUSSIAN_COMPULSORY_VOLUME
-                    && placement.chapter.as_deref() == Some(&row.section)
+                placement.volume == volume && placement.chapter.as_deref() == Some(&row.section)
             });
             let placement = placements.next().context("义教俄语课标缺少原页入口")?;
             ensure!(
@@ -6555,7 +6728,7 @@ fn check_russian_compulsory_requirements(graph: &Catalog, rows: &[Requirement]) 
             topic
                 .editions
                 .iter()
-                .filter(|placement| placement.volume == RUSSIAN_COMPULSORY_VOLUME)
+                .filter(|placement| is_russian_compulsory_volume(&placement.volume))
                 .all(|placement| {
                     placement
                         .chapter
@@ -7118,6 +7291,21 @@ mod tests {
             .find(|row| row.section.ends_with("（2）归纳与推断"))
             .unwrap();
         assert_eq!(inference.printed_pages.replace(vec![7]), Some(vec![7, 8]));
+        assert!(check_russian_compulsory_requirements(&graph, rows).is_err());
+        rows.iter_mut()
+            .find(|row| row.section.ends_with("（2）归纳与推断"))
+            .unwrap()
+            .printed_pages = Some(vec![7, 8]);
+
+        let target = rows
+            .iter()
+            .position(|row| row.section == "表 3 · 九年级 · 1")
+            .unwrap();
+        assert_eq!(rows[target].required_headwords, Some(817));
+        rows[target].preparation_only = false;
+        assert!(check_russian_compulsory_requirements(&graph, rows).is_err());
+        rows[target].preparation_only = true;
+        rows[target].required_headwords = Some(816);
         assert!(check_russian_compulsory_requirements(&graph, rows).is_err());
     }
 
