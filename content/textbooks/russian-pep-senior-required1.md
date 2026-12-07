@@ -1,6 +1,6 @@
 # 人教版高中俄语必修第一册逐页对照
 
-人民教育出版社普通高中俄语必修第一册前三课已登记印刷第 1–60 页。印刷页加 7 对应国家平台书影。知识点建议年级保留原有定级，本册练习入口按高中十年级编排。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f22034fd-b3be-4daa-bfdd-8a9e688e0dd6&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.json)
+人民教育出版社普通高中俄语必修第一册四课已登记印刷第 1–83 页。印刷页加 7 对应国家平台书影。知识点建议年级保留原有定级，本册练习入口按高中十年级编排。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f22034fd-b3be-4daa-bfdd-8a9e688e0dd6&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.json)
 
 ## 第 1 课 对照范围
 
@@ -41,6 +41,19 @@
 
 128 个选练入口关联 114 个知识点和 228 道去重诊断题。新增 113 个知识点、226 道题、123 条图谱关系和 14 段原创合成听辨。1 个已有知识点沿用原题组，10 道新题支持输入俄语。整岁计算、年份读法、家庭介绍和按事致谢有 4 条跨学科关系。印刷第 39–42 页来自国家平台预览，印刷第 43–60 页来自公开阅读目录核实的同版书影。 [同版公开阅读目录](https://textbook.synaiv.com/book/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6/)
 
-第 4 课和书后两类词汇表的书影已取得。第 4 课为印刷第 61–83 页，全册词汇表第 84–87 页清点 143 个词项，主题词表第 88–91 页清点 176 个词头、短语及例句。两表的选练入口待接入。前三课的听辨是原创合成练习，教材原配录音待核。 [第 4 课起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/68.jpg) · [人教社配套 CD](https://www.pep.com.cn/products/dzyxn/gz/ey/202207/t20220707_1978171.shtml)
+## 第 4 课 对照范围
+
+| 印刷页 | 内容与题证 |
+|---|---|
+| [61](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/68.jpg) | 主题导入。描述自然现象并说明保护行动 |
+| [62](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/69.jpg) | 3 组课前活动。两轮天气电话共 8 个补全位，准备 4 项自然与生态资料 |
+| [63–73](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/70.jpg) | 9 组课堂活动。形容词和副词比较级、四组跨页图片、博物馆图注和判断、日记、七位角色观点及环境对话 |
+| [73–77](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/81.jpg) | 4 组阅读活动。区分动词体，练 беречь 的 8 个词形位置，阅读环保篇章并从语气、证据和行动说明 |
+| [78–82](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/85.jpg) | 8 组选学活动。比较级与词法、标志听辨、写回信、比较季节。字谜原有 8 个横向和 9 个纵向分项，均有独立题组 |
+| [82–83](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f22034fd-b3be-4daa-bfdd-8a9e688e0dd6.t/zh-CN/1787291657690/transcode/image/89.jpg) | 35 个普通词项、3 个选学词项和 5 个专名 |
+
+161 个选练入口关联 142 个知识点及 284 道去重诊断题。新增 137 个知识点、274 道题、147 条图谱关系和 20 段原创合成听辨。37 道题支持输入俄语。博物馆提到的分布信息按课堂原文取证，实际比较题提供单位、时间和参照条件。
+
+本册四课正文已接入。书后第 84–87 页总词表 143 个词项，第 88–91 页主题词表 176 个词头、短语及例句，待接入选练。教材原配录音仍待核。 [人教社配套 CD](https://www.pep.com.cn/products/dzyxn/gz/ey/202207/t20220707_1978171.shtml)
 
 在目录选择「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第一册」。可按课或其中一个栏目选练，详情中的原页入口与图谱可同时核对。

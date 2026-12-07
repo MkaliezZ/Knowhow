@@ -565,6 +565,8 @@ struct RussianLessonTerm {
     #[serde(default)]
     elective: bool,
     #[serde(default)]
+    proper: bool,
+    #[serde(default)]
     thematic: bool,
     related_form: Option<String>,
     #[serde(default)]
@@ -3788,7 +3790,7 @@ pub fn check_russian_senior_required1(graph: &Catalog) -> Result<RussianSeniorRe
             && book.image_offset == 7
             && book.transcribed_pages.is_empty()
             && book.page_images.keys().copied().eq(1..=42)
-            && book.facsimile_pages.keys().copied().eq(43..=60)
+            && book.facsimile_pages.keys().copied().eq(43..=83)
             && book.page_images.iter().chain(&book.facsimile_pages).all(|(page, url)| {
                 [1, 2, 3].into_iter().any(|mirror| {
                     url == &format!(
@@ -3827,6 +3829,12 @@ pub fn check_russian_senior_required1(graph: &Catalog) -> Result<RussianSeniorRe
             "第 3 课 · 家庭与长辈",
             [[39, 39], [40, 41], [41, 49], [50, 53], [54, 59], [59, 60]],
             check_russian_senior_required1_lesson3,
+        ),
+        (
+            "Уро́к 4 · Вы лю́бите приро́ду?",
+            "第 4 课 · 自然与环境",
+            [[61, 61], [62, 62], [63, 73], [73, 77], [78, 82], [82, 83]],
+            check_russian_senior_required1_lesson4,
         ),
     ];
     ensure!(
@@ -4529,6 +4537,223 @@ fn check_russian_senior_required1_lesson3(sections: &[RussianTextbookSection]) -
             && terms[15].inflected_forms.len() == 14
             && terms[22].inflected_forms.len() == 14,
         "invalid Russian senior required volume 1 lesson 3 vocabulary"
+    );
+    Ok(count)
+}
+
+fn check_russian_senior_required1_lesson4(sections: &[RussianTextbookSection]) -> Result<usize> {
+    let [_, prep, class, reading, optional, vocabulary] = sections else {
+        anyhow::bail!("missing Russian senior required volume 1 lesson 4 sections");
+    };
+    let count = check_russian_senior_required1_activities([
+        (
+            prep,
+            &prep.before_class,
+            &[
+                (62, &[], None),
+                (62, &[(62, 2)], Some(8)),
+                (62, &[], Some(4)),
+            ],
+        ),
+        (
+            class,
+            &class.classroom_exercises,
+            &[
+                (64, &[(64, 2), (65, 2)], None),
+                (65, &[(65, 6)], None),
+                (66, &[(66, 6)], None),
+                (67, &[(68, 6)], None),
+                (68, &[(68, 1), (69, 1)], None),
+                (69, &[(69, 2), (70, 5)], None),
+                (70, &[(70, 4), (71, 2)], Some(6)),
+                (72, &[(72, 3)], None),
+                (73, &[], Some(10)),
+            ],
+        ),
+        (
+            reading,
+            &reading.reading_exercises,
+            &[
+                (74, &[], Some(2)),
+                (74, &[], Some(8)),
+                (75, &[], None),
+                (76, &[(76, 3), (77, 3)], None),
+            ],
+        ),
+        (
+            optional,
+            &optional.after_class,
+            &[
+                (78, &[(78, 16)], Some(18)),
+                (78, &[(78, 5), (79, 1)], None),
+                (79, &[], Some(10)),
+                (79, &[(79, 5)], Some(5)),
+                (79, &[(79, 1), (80, 2)], None),
+                (80, &[(80, 1), (81, 1)], None),
+                (81, &[], Some(2)),
+                (81, &[(81, 6), (82, 11)], Some(17)),
+            ],
+        ),
+    ])?;
+    let prep_exchange = &prep.before_class[1];
+    let weather_dialogue = &class.classroom_exercises[7];
+    let nature_text = &reading.reading_exercises[3];
+    let comparative_forms = &optional.after_class[0];
+    let letter = &optional.after_class[5];
+    let crossword = &optional.after_class[7];
+    ensure!(
+        prep_exchange.subitems.iter().all(|part| {
+            part.response_slots == Some(4)
+                && russian_exercise_parts_match(
+                    &part.subitems,
+                    &[(62, 4)],
+                    &prep_exchange.topics,
+                    prep,
+                )
+        }) && class.classroom_exercises[4].subitems[0].response_slots == Some(5)
+            && class.classroom_exercises[5]
+                .subitems
+                .iter()
+                .map(|part| part.printed_label.as_deref())
+                .eq(["李明", "安东", "王丽丽", "何英", "张思琳", "妮娜", "孙达"].map(Some))
+            && russian_exercise_parts_match(
+                &weather_dialogue.subitems[0].subitems,
+                &[(72, 3)],
+                &weather_dialogue.topics,
+                class
+            )
+            && weather_dialogue.subitems[0]
+                .subitems
+                .iter()
+                .map(|part| part.printed_label.as_deref())
+                .eq(["惊讶", "解释", "提议"].map(Some))
+            && russian_exercise_parts_match(
+                &weather_dialogue.subitems[1].subitems,
+                &[(72, 6)],
+                &weather_dialogue.topics,
+                class
+            )
+            && russian_exercise_parts_match(
+                &nature_text.subitems[0].subitems,
+                &[(76, 7)],
+                &nature_text.topics,
+                reading
+            )
+            && russian_exercise_parts_match(
+                &nature_text.subitems[1].subitems,
+                &[(76, 6)],
+                &nature_text.topics,
+                reading
+            )
+            && nature_text.subitems[4].response_slots == Some(2)
+            && comparative_forms.subitems[0].response_slots == Some(3)
+            && russian_exercise_parts_match(
+                &comparative_forms.subitems[0].subitems,
+                &[(78, 3)],
+                &comparative_forms.topics,
+                optional
+            )
+            && optional.after_class[3]
+                .subitems
+                .iter()
+                .map(|part| part.printed_label.as_deref())
+                .eq(["采花禁令", "保护青蛙", "鸟食槽", "捕蝶禁令", "勿折树枝"].map(Some))
+            && letter.subitems[1].response_slots == Some(4)
+            && crossword.subitems.iter().enumerate().all(|(i, part)| {
+                part.printed_label.as_deref() == Some(if i < 8 { "横向" } else { "纵向" })
+                    && part.topic == format!("ru.pep-senior1-lesson4-crossword-{}", i + 1)
+            })
+            && reading
+                .cultural_figures
+                .iter()
+                .map(|entry| (entry.printed_page, entry.russian_name.as_str()))
+                .eq([(77, "Иван Иванович Шишкин")]),
+        "invalid Russian senior required volume 1 lesson 4 activity evidence"
+    );
+
+    const WORDS: [&str; 43] = [
+        "бежа́ть",
+        "бере́чь",
+        "бо́лее",
+        "броса́ть/бро́сить",
+        "везде́",
+        "вы́ход",
+        "глубо́кий",
+        "держа́ть",
+        "дуб",
+        "желе́зо",
+        "занима́ть/заня́ть",
+        "звезда́",
+        "зо́лото",
+        "из-за",
+        "ко́шка",
+        "кре́пкий",
+        "лома́ть/слома́ть",
+        "нефть",
+        "окружа́ть/окружи́ть",
+        "осо́бенный",
+        "оставля́ть/оста́вить",
+        "отве́тственность",
+        "отправля́ть/отпра́вить",
+        "па́нда",
+        "побежда́ть/победи́ть",
+        "по́здний",
+        "пробле́ма",
+        "разреша́ть/разреши́ть",
+        "расте́ние",
+        "сосна́",
+        "часть",
+        "челове́чество",
+        "чем",
+        "экологи́ческий",
+        "эколо́гия",
+        "му́сор",
+        "царь",
+        "рвать цветы́",
+        "Санкт-Петербу́рг",
+        "Шанха́й",
+        "Байка́л",
+        "Во́лга",
+        "река́ Чанцзя́н",
+    ];
+    let terms = &vocabulary.lesson_vocabulary;
+    ensure!(
+        terms.iter().map(|term| term.word.as_str()).eq(WORDS)
+            && terms.iter().enumerate().all(|(i, term)| {
+                term.printed_page == if i < 8 { 82 } else { 83 }
+                    && term.elective == (35..38).contains(&i)
+                    && term.proper == (i >= 38)
+                    && vocabulary.topics.iter().any(|entry| {
+                        entry.id == term.topic && entry.printed_page == term.printed_page
+                    })
+            })
+            && terms[1].inflected_forms
+                == [
+                    "берегу́",
+                    "бережёшь",
+                    "берегу́т",
+                    "берёг",
+                    "берегла́",
+                    "берегли́"
+                ]
+            && terms
+                .iter()
+                .filter_map(|term| term.related_form.as_deref())
+                .eq([
+                    "бро́сить",
+                    "глубоко́",
+                    "заня́ть",
+                    "кре́пко",
+                    "слома́ть",
+                    "окружи́ть",
+                    "осо́бенно",
+                    "оста́вить",
+                    "отпра́вить",
+                    "победи́ть",
+                    "по́здно",
+                    "разреши́ть"
+                ]),
+        "invalid Russian senior required volume 1 lesson 4 vocabulary"
     );
     Ok(count)
 }
