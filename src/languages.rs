@@ -217,6 +217,14 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize, us
                 (286, 29, 16),
                 (287, 29, 18),
                 (288, 26, 16),
+                (289, 27, 15),
+                (290, 25, 11),
+                (291, 29, 15),
+                (292, 27, 11),
+                (293, 25, 6),
+                (294, 27, 9),
+                (295, 27, 9),
+                (296, 27, 8),
             ]
         } else {
             &[]
@@ -243,7 +251,7 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize, us
                     part.parse::<usize>()
                         .is_ok_and(|value| value <= item.reading.chars().count())
                 }),
-                None => item.part_of_speech == "后缀",
+                None => matches!(item.part_of_speech.as_str(), "前缀" | "后缀"),
             };
             ensure!(
                 !item.reading.trim().is_empty()

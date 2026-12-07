@@ -2,7 +2,7 @@
 
 依据国家中小学智慧教育平台在架本。编写说明注明依据《义务教育日语课程标准（2022 年版）》，平台书影共 338 张，正文印刷页加 11 为书影序号。版权页可核人民教育出版社、主编及编写单位，未载具体印次及 ISBN。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2b2b93de-48d9-742d-4409-7e3aedc90a59&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/6.jpg) · [目录起页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/8.jpg)
 
-全册已有 **25 个教材栏目、1,598 个练习入口**，涉及 580 个去重知识点和 1,160 道去重题。每个栏目有一项课堂活动和可观察证据。四批共加入 698 条辅助关系，其中 47 条跨学科。 [栏目、原页定位与课堂任务](../practice/japanese-pep-grade7.json) · [义教日语课标](../standards/japanese-russian.md)
+全册已有 **25 个教材栏目、2,240 个练习入口**，涉及 794 个去重知识点和 1,588 道去重题。每个栏目有一项课堂活动和可观察证据。五批共加入 996 条辅助关系，其中 63 条跨学科。 [栏目、原页定位与课堂任务](../practice/japanese-pep-grade7.json) · [义教日语课标](../standards/japanese-russian.md)
 
 | 教材单元 | 印刷起页及核对范围 | 练习入口 |
 | --- | --- | ---: |
@@ -11,7 +11,7 @@
 | 第二单元 休闲活动 | 三课始于 111、127、143 页，小结 158 页。爱好交流、运动会报道、家庭休闲发言和交际回应。 | 8 |
 | 第三单元 感知社会 | 三课始于 169、183、197 页，小结 211 页。料理卡、职业介绍、守约事例与不同场合的开场。 | 8 |
 | 第四单元 健康成长 | 三课始于 219、231、245 页，小结 258 页。习惯记录、留言建议、成长证据和复测计划。 | 8 |
-| 附录 | 录音文字、词汇表、交际用语、语法项目与学习评价量规分别始于 266、273、307、309、320 页。交际、语法和已核词汇范围列在下文。 | 1,553 |
+| 附录 | 录音文字、词汇表、交际用语、语法项目与学习评价量规分别始于 266、273、307、309、320 页。交际、语法和已核词汇范围列在下文。 | 2,195 |
 
 目录筛选依次选「日语」「初中」「7 年级」，在教材版本中选「人教版义务教育日语（2022年课标修订）」，册次选「七年级全一册」。可按单元或课次选练。复用题保持原知识点与题目编号，可从教材或课标入口进入。课堂任务接口为 `GET /api/practice/japanese-pep-grade7`。
 
@@ -26,9 +26,9 @@
 | [314–316 起页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/325.jpg) | 助词及前后缀起始表 | 50 |
 | [317–319 起页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/328.jpg) | 后缀续表及主要表达形式 | 39 |
 
-## 词汇表第 273–288 页
+## 词汇表第 273–296 页
 
-印刷第 273–288 页的 **425 条词项**均有一题基础题和一题情境迁移题。记录保留假名、书影列出的汉字写法、词类、声调和课次编码。422 条有书影声调，3 条后缀原页未标声调。教材用星号标注的 173 个课标外词保留拓展标记。
+印刷第 273–296 页的 **639 条词项**均有一题基础题和一题情境迁移题。记录保留假名、书影列出的汉字写法、词类、声调和课次编码。633 条有书影声调，6 条前后缀原页未标声调。教材用星号标注的 257 个课标外词保留拓展标记。「たくさん」保留主标 3 和作副词时标注的 0。
 
 | 印刷页 | 逐页核对的词条数 |
 | --- | ---: |
@@ -36,7 +36,9 @@
 | 277、278、279、[280](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/291.jpg) | 26、27、28、27 |
 | [281](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/292.jpg)、282、283、284 | 27、27、26、27 |
 | 285、286、287、[288](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/299.jpg) | 27、29、29、26 |
+| [289](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/300.jpg)、290、291、292 | 27、25、29、27 |
+| 293、294、295、[296](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/307.jpg) | 25、27、27、27 |
 
-词汇表总入口、印刷页入口和 30 组课次索引共用同一词条及题号。课次索引依据附录列出的生词表编号，原页链接指向附录词汇行。两批词汇新增 532 条辅助关系，含 24 条跨学科。同音词分别选练，例如「自信／地震」「週間／習慣」。同写作「九」的「きゅう／く」按数值与日期时刻的场景练习。
+词汇表总入口、印刷页入口和 30 组课次索引共用同一词条及题号。课次索引依据附录列出的生词表编号，原页链接指向附录词汇行。三批词汇新增 830 条辅助关系，含 40 条跨学科。同音词分别选练，例如「付く／着く」「生徒／成都」。「一日」按时长与每月首日分别读作「いちにち／ついたち」，「何」在「何を」和「何時」中按场景练习「なに／なん」。
 
-全册词汇表第 289–306 页、课内两类生词表的独立原页、录音文字等附录的内部条目仍待逐项核对。八、九年级已定位国家平台教材，正文、附录与题证待续。 [八年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [九年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1021e4bc-163f-4d8a-ae00-465aeaa75825&catalogType=tchMaterial)
+全册词汇表第 297–306 页、课内两类生词表的独立原页、录音文字等附录的内部条目仍待逐项核对。八、九年级已定位国家平台教材，正文、附录与题证待续。 [八年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [九年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1021e4bc-163f-4d8a-ae00-465aeaa75825&catalogType=tchMaterial)
