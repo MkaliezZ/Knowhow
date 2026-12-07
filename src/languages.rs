@@ -646,6 +646,7 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
     let first_unit = "第一单元 多彩体验";
     let second_unit = "第二单元 文化传承";
     let third_unit = "第三单元 责任担当";
+    let fourth_unit = "第四单元 人与自然";
     let expected = [
         (first_unit, "第1课 夏休みの思い出", 1..15),
         (first_unit, "第2课 さまざまな食べ物", 15..29),
@@ -659,6 +660,10 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
         (third_unit, "第8课 充実した実践活動", 113..127),
         (third_unit, "第9课 わたしたちの町", 127..141),
         (third_unit, "第三单元小结", 141..149),
+        (fourth_unit, "第10课 ウイルス感染の予防", 149..163),
+        (fourth_unit, "第11课 危ない「来客」", 163..177),
+        (fourth_unit, "第12课 自然環境とわたしたちの生活", 177..191),
+        (fourth_unit, "第四单元小结", 191..199),
     ];
     ensure!(
         book.sections.len() == expected.len(),

@@ -1,6 +1,6 @@
 # 人教版八年级日语全一册
 
-国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及词汇附录的印刷页加 7 为书影序号。目前有 **2,169 个选练入口、813 个去重知识点、1,626 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
+国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及词汇附录的印刷页加 7 为书影序号。目前有 **2,262 个选练入口、867 个去重知识点、1,734 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
 
 ## 第一单元 多彩体验
 
@@ -86,6 +86,21 @@
 
 「迷惑」在第 239 页分两行列出词头、释义和课次，按一个带星标的词项登记。同音的「自身・自信・地震」可按本人、信心和自然现象区分；「あれ」在本课用作表示意外的感叹词，图谱关联七年级用于指物的同形词。「敬意／経緯」和「開く／空く」也有可分别核查的用法。 [迷惑附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/246.jpg) · [あれ附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/218.jpg)
 
+## 第四单元 人与自然
+
+三课和单元小结共 **93 个选练入口**，关联 **65 个去重知识点、130 道去重题**。其中新增 53 个知识点、106 道原创题、10 段新编合成录音及 68 条图谱关系，10 条跨学科。原书 16 个语法讲解条目均有练习。第 193–194 页可再次选练各课的同一套语法题。
+
+| 课次 | 印刷范围 | 可练内容 | 选练入口 |
+| --- | --- | --- | ---: |
+| 第 10 课 ウイルス感染の予防 | [149–162 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/156.jpg) | 校园卫生文章与自查、分角色记录。动词中顿形、「Vこと・Aこと・Sこと」、表示习惯的「Vている」、内嵌疑问「Sか」及「～より～ほうが」。 | 18 |
+| 第 11 课 危ない「来客」 | [163–176 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/170.jpg) | 海报读证、生态影响、入境资料的来源与适用范围。 「に伴って」「Vてくる」「ぜんぜん」、「N1というN2・SというN」及「Vたいと思う」。 | 17 |
+| 第 12 课 自然環境とわたしたちの生活 | [177–190 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/184.jpg) | 环境交流、提言书的四部分及倡议取证。自他动词、「ほど」「Vてある」「に従って」「Vてしまう」和形容词中顿形。 | 19 |
+| 第四单元小结 | [191–198 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/198.jpg) | 三项成果自评、资料来源复核、语法梳理、综合听读、湖泊变化短文及社区日语宣传稿。 | 39 |
+
+第 161、175、189、195 页的五组听辨使用新编语料。学生先听出人物、习惯或已布置好的物品，再从对话核对最终购买、休息日改期或未来打算。 [录音制作与授权](../standards/japanese-russian.md)
+
+第 10 课卫生自查以给定材料中可观察的行为为记录对象。第 11 课答复题据题给资料配对物品、来源、日期和适用范围，未覆盖的项目保留待查。 [学校手部卫生资料](https://www.cdc.gov/clean-hands/prevention/about-hand-hygiene-in-schools-and-early-care-and-education-settings.html) · [农业农村部与海关总署原文](https://xmsyj.moa.gov.cn/gjjlhz/202111/t20211102_6381054.htm)
+
 ## 待续原页
 
-第四单元始于第 149 页。第四单元正文、词表和剩余附录中的录音文字、词汇、语法及学习评价量规仍待逐项接入。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
+第四单元的六张课内生词表位于印刷第 155、162、169、176、183、190 页，对应附录词项仍待逐一接入。录音文字、语法项目和学习评价量规也待继续核对。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
