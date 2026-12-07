@@ -21,6 +21,8 @@ pub const RUSSIAN_GRADE8_UPPER_GUIDANCE: &str =
     include_str!("../content/practice/russian-pep-grade8-upper.json");
 pub const RUSSIAN_GRADE8_LOWER_GUIDANCE: &str =
     include_str!("../content/practice/russian-pep-grade8-lower.json");
+pub const RUSSIAN_GRADE9_UPPER_GUIDANCE: &str =
+    include_str!("../content/practice/russian-pep-grade9-upper.json");
 
 const JAPANESE_PEP_EDITION: &str = "人教版义务教育日语（2022年课标修订）";
 const JAPANESE_GRADE7_VOLUME: &str = "七年级全一册";
@@ -47,6 +49,9 @@ const RUSSIAN_GRADE8_UPPER_BOOK_ID: &str = "d4bc29ea-c198-8bee-74af-976be2d7ce60
 const RUSSIAN_GRADE8_LOWER_VOLUME: &str = "八年级下册";
 const RUSSIAN_GRADE8_LOWER_SOURCE: &str = "ru-pep-grade8-lower";
 const RUSSIAN_GRADE8_LOWER_BOOK_ID: &str = "c2c5a5fb-12ea-27bf-cc0d-203da8b438d7";
+const RUSSIAN_GRADE9_UPPER_VOLUME: &str = "九年级上册";
+const RUSSIAN_GRADE9_UPPER_SOURCE: &str = "ru-pep-grade9-upper";
+const RUSSIAN_GRADE9_UPPER_BOOK_ID: &str = "70c2533f-eec7-93db-996b-99cba618458b";
 const RUSSIAN_GRADE7_UPPER_PHONETICS: [&str; 9] = [
     "字母",
     "音",
@@ -291,6 +296,7 @@ struct RussianTextbook {
     platform_metadata: Option<String>,
     metadata_sha256: Option<String>,
     public_preview_count: Option<usize>,
+    platform_page_count: Option<usize>,
     #[serde(default)]
     image_offset: u16,
     #[serde(default)]
@@ -476,6 +482,18 @@ pub struct RussianGrade8LowerCoverage {
     pub glossary_words: usize,
     pub glossary_forms: usize,
     pub glossary_placements: usize,
+}
+
+pub struct RussianGrade9UpperCoverage {
+    pub placements: usize,
+    pub listening: usize,
+    pub exercises: usize,
+    pub subitems: usize,
+    pub grammar: usize,
+    pub words: usize,
+    pub thematic_words: usize,
+    pub expressions: usize,
+    pub cultural_figures: usize,
 }
 
 struct RussianThematicLesson {
@@ -3724,6 +3742,369 @@ pub fn check_russian_grade8_lower(graph: &Catalog) -> Result<RussianGrade8LowerC
     Ok(coverage)
 }
 
+pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperCoverage> {
+    let book: RussianTextbook = serde_json::from_str(RUSSIAN_GRADE9_UPPER_GUIDANCE)?;
+    let source = graph
+        .sources
+        .get(RUSSIAN_GRADE9_UPPER_SOURCE)
+        .context("missing Russian Grade 9 upper volume source")?;
+    let reader = format!(
+        "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId={RUSSIAN_GRADE9_UPPER_BOOK_ID}&catalogType=tchMaterial&subCatalog=tchMaterial"
+    );
+    let metadata = format!(
+        "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/{RUSSIAN_GRADE9_UPPER_BOOK_ID}.json"
+    );
+    ensure!(
+        book.edition == RUSSIAN_PEP_EDITION
+            && book.volume == RUSSIAN_GRADE9_UPPER_VOLUME
+            && book.reference == source.url
+            && book.reference == reader
+            && book.platform_metadata.as_deref() == Some(metadata.as_str())
+            && book.metadata_sha256.as_deref()
+                == Some("ef644ceaa9d62e25f09c121a85f6cfb464ef24c1926f0545a6c2df724c26002e")
+            && book.platform_page_count == Some(118)
+            && book.public_preview_count.is_none()
+            && book.image_offset == 7
+            && book.page_images.is_empty()
+            && book.transcribed_pages.is_empty()
+            && book.facsimile_pages.keys().copied().eq(1..=15)
+            && book.facsimile_pages.iter().all(|(page, url)| {
+                [1, 2, 3].into_iter().any(|mirror| {
+                    url == &format!(
+                        "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE9_UPPER_BOOK_ID}.t/zh-CN/1786675956327/transcode/image/{}.jpg",
+                        page + book.image_offset
+                    )
+                })
+            }),
+        "invalid Russian Grade 9 upper volume source"
+    );
+    let [lesson] = book.sections.as_slice() else {
+        anyhow::bail!("invalid number of Russian Grade 9 upper lessons");
+    };
+    let mut placements = RussianPlacements::new();
+    let (ids, listening) = check_russian_textbook_topics(graph, &book, lesson, 9, &mut placements)?;
+    let report = check_russian_grade9_upper_internet(lesson, &ids, listening)?;
+    check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE9_UPPER_SOURCE, placements)?;
+    Ok(report)
+}
+
+fn check_russian_grade9_upper_internet(
+    lesson: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+    listening: usize,
+) -> Result<RussianGrade9UpperCoverage> {
+    let thematic = &[
+        "Вели́кий шёлковый путь",
+        "вести́ себя́",
+        "моби́льный",
+        "нача́ло",
+        "отве́т",
+        "удо́бно",
+    ];
+    let expected = RussianThematicLesson {
+        unit: "电话交流与网络学习",
+        pages: [1, 15],
+        exercises: [
+            &[2, 2],
+            &[3, 4, 4, 4, 5, 5],
+            &[7, 7, 7],
+            &[9, 10, 10, 10, 10],
+            &[11, 12, 12, 12, 13, 13, 13],
+        ],
+        grammar: &[
+            ("Чей э́то но́мер телефо́на?", 3),
+            ("电话号码逐位读法", 3),
+            ("зна́ю / узнаю́", 8),
+            ("обо мне", 8),
+            ("ему́ / он", 8),
+            ("её", 8),
+            ("две / два", 8),
+            ("о ней", 8),
+            ("сестре́ / сестра́", 8),
+            ("Ле́не / Ле́на", 9),
+            ("бу́дете / бу́дут", 9),
+            ("об О́ле / о Ле́не", 9),
+        ],
+        vocabulary: &[
+            (
+                14,
+                &[
+                    "биле́т",
+                    "вещь",
+                    "во́семь",
+                    "гро́мкий",
+                    "де́вять",
+                    "конце́рт",
+                    "ле́тний",
+                    "лёгкий",
+                    "находи́ть/найти́",
+                ],
+            ),
+            (
+                15,
+                &[
+                    "онла́йн",
+                    "пожа́луйста",
+                    "пока́",
+                    "посыла́ть/посла́ть",
+                    "пять",
+                    "самостоя́тельный",
+                    "сеть",
+                    "сиде́ть",
+                    "шесть",
+                    "явля́ться",
+                    "Вича́т",
+                    "литерату́ра",
+                    "поэ́т",
+                    "Вели́кий шёлковый путь",
+                    "вести́ себя́",
+                    "моби́льный",
+                    "нача́ло",
+                    "отве́т",
+                    "удо́бно",
+                ],
+            ),
+        ],
+        elective_words: &["Вича́т", "литерату́ра", "поэ́т"],
+        expressions: &[("Извини́ (-те), пожа́луйста…", 7)],
+    };
+    ensure!(
+        lesson.chapter == "Уро́к 1"
+            && lesson.unit == expected.unit
+            && lesson.printed_pages == expected.pages
+            && lesson.review_groups.is_empty()
+            && lesson.appendix_vocabulary.is_empty()
+            && lesson.phonetics_items.is_empty()
+            && lesson.numerals.is_empty()
+            && lesson.literary_works.is_empty()
+            && lesson.musical_works.is_empty()
+            && lesson.films.is_empty()
+            && lesson
+                .topics
+                .iter()
+                .map(|entry| entry.printed_page)
+                .collect::<BTreeSet<_>>()
+                .into_iter()
+                .eq(1..=15),
+        "invalid Russian Grade 9 upper internet lesson"
+    );
+    check_russian_thematic_lesson(lesson, &expected, ids)?;
+    for term in &lesson.lesson_vocabulary {
+        let (forms, related) = match term.word.as_str() {
+            "биле́т" => ("биле́та|биле́ты", None),
+            "вещь" => ("ве́щи|веще́й", None),
+            "гро́мкий" => ("гро́мкая|гро́мкое|гро́мкие", Some("гро́мко")),
+            "конце́рт" => ("конце́рта|конце́рты", None),
+            "ле́тний" => ("ле́тняя|ле́тнее|ле́тние", None),
+            "лёгкий" => ("лёгкая|лёгкое|лёгкие", Some("легко́")),
+            "находи́ть/найти́" => (
+                "нахожу́|нахо́дишь|нахо́дят|найду́|найдёшь|найду́т|нашёл|нашла́|нашли́",
+                None,
+            ),
+            "посыла́ть/посла́ть" => {
+                ("посыла́ю|посыла́ешь|посыла́ют|пошлю́|пошлёшь|пошлю́т", None)
+            }
+            "самостоя́тельный" => (
+                "самостоя́тельная|самостоя́тельное|самостоя́тельные",
+                Some("самостоя́тельно"),
+            ),
+            "сеть" => ("се́ти|о се́ти|в се́ти|в сети́|сете́й", None),
+            "сиде́ть" => ("сижу́|сиди́шь|сидя́т", None),
+            "явля́ться" => ("явля́юсь|явля́ешься|явля́ются", None),
+            _ => ("", None),
+        };
+        ensure!(
+            term.thematic == thematic.contains(&term.word.as_str())
+                && term.related_form.as_deref() == related
+                && term
+                    .inflected_forms
+                    .iter()
+                    .map(String::as_str)
+                    .eq(forms.split_terminator('|')),
+            "invalid Russian Grade 9 upper internet vocabulary form {}",
+            term.word
+        );
+    }
+    let subitems = check_russian_grade9_upper_internet_activities(lesson)?;
+    check_russian_grade9_upper_internet_references(lesson)?;
+    Ok(RussianGrade9UpperCoverage {
+        placements: lesson.topics.len(),
+        listening,
+        exercises: expected.exercises.iter().map(|group| group.len()).sum(),
+        subitems,
+        grammar: lesson.grammar_items.len(),
+        words: lesson.lesson_vocabulary.len(),
+        thematic_words: thematic.len(),
+        expressions: lesson.everyday_expressions.len(),
+        cultural_figures: lesson.cultural_figures.len(),
+    })
+}
+
+fn check_russian_grade9_upper_internet_activities(
+    lesson: &RussianTextbookSection,
+) -> Result<usize> {
+    type ActivityParts = &'static [&'static [(u16, usize)]];
+    let parts: [ActivityParts; 5] = [
+        &[&[(2, 12)], &[]],
+        &[
+            &[(3, 6)],
+            &[(4, 3)],
+            &[(4, 6)],
+            &[(4, 1), (5, 5)],
+            &[(5, 6)],
+            &[],
+        ],
+        &[&[], &[(7, 5)], &[]],
+        &[&[(9, 7)], &[(10, 4)], &[(10, 2)], &[], &[(10, 5)]],
+        &[
+            &[(11, 19)],
+            &[(12, 4)],
+            &[(12, 6)],
+            &[(12, 2)],
+            &[],
+            &[(13, 2)],
+            &[],
+        ],
+    ];
+    let labels: Vec<_> = ["А", "Б"]
+        .into_iter()
+        .flat_map(|group| (1..=6).map(move |number| format!("{group} · {number})")))
+        .collect();
+    let mut total = 0;
+    for (activities, inventory) in [
+        &lesson.before_class,
+        &lesson.classroom_exercises,
+        &lesson.dialogue_exercises,
+        &lesson.reading_exercises,
+        &lesson.after_class,
+    ]
+    .into_iter()
+    .zip(parts)
+    {
+        ensure!(
+            activities.len() == inventory.len(),
+            "invalid Russian Grade 9 upper activity count"
+        );
+        for (activity, pages) in activities.iter().zip(inventory) {
+            let location = (activity.printed_page, activity.number);
+            let slots = match location {
+                (2, 2) | (10, 4) => Some(1),
+                (13, 5) => Some(2),
+                (13, 7) => Some(8),
+                _ => None,
+            };
+            ensure!(
+                russian_subitems_match(activity, pages, lesson) && activity.response_slots == slots,
+                "invalid Russian Grade 9 upper internet activity at {location:?}"
+            );
+            for (index, part) in activity.subitems.iter().enumerate() {
+                let label = (location == (2, 1)).then(|| labels[index].as_str());
+                let double = location == (11, 1) && part.number == 6;
+                ensure!(
+                    part.printed_label.as_deref() == label
+                        && part.response_slots == double.then_some(2)
+                        && part.subitems.is_empty(),
+                    "invalid Russian Grade 9 upper internet part at {location:?} number {}",
+                    part.number
+                );
+            }
+            total += activity.subitems.len();
+        }
+    }
+    let privacy = "ru.pep9a-draft-russian-privacy-and-courtesy-promises-with-never-and-always";
+    ensure!(
+        lesson.after_class[6].topics.iter().any(|id| id == privacy)
+            && [13, 14].into_iter().all(|page| {
+                lesson
+                    .topics
+                    .iter()
+                    .any(|entry| entry.id == privacy && entry.printed_page == page)
+            }),
+        "missing Russian Grade 9 upper privacy activity continuation"
+    );
+    Ok(total)
+}
+
+fn check_russian_grade9_upper_internet_references(lesson: &RussianTextbookSection) -> Result<()> {
+    let located = |id: &str, page| {
+        lesson
+            .topics
+            .iter()
+            .any(|entry| entry.id == id && entry.printed_page == page)
+    };
+    let figures = [
+        ("李白", "Ли Бо", "https://www.dpm.org.cn/lemmas/240150.html"),
+        (
+            "鲁迅",
+            "Лу Синь",
+            "https://www.chinawriter.com.cn/n1/2020/0331/c419384-31655463.html",
+        ),
+        ("巴金", "Ба Цзинь", "https://www.wxg.org.cn/wwxy/5066.jhtml"),
+        (
+            "莱蒙托夫",
+            "М. Ю. Ле́рмонтов",
+            "https://www.culture.ru/poems/36610/parus",
+        ),
+        (
+            "列夫·托尔斯泰",
+            "Л. Н. Толсто́й",
+            "https://www.tolstoy.ru/creativity/90-volume-collection-of-the-works/694/",
+        ),
+        (
+            "契诃夫",
+            "А. П. Че́хов",
+            "https://search.rsl.ru/ru/record/01005207841",
+        ),
+    ];
+    ensure!(
+        lesson
+            .cultural_figures
+            .iter()
+            .map(|row| (
+                row.name.as_str(),
+                row.russian_name.as_str(),
+                row.reference.as_str()
+            ))
+            .eq(figures)
+            && lesson
+                .cultural_figures
+                .iter()
+                .map(|row| &row.topic)
+                .collect::<BTreeSet<_>>()
+                .len()
+                == figures.len()
+            && lesson.cultural_figures.iter().all(|row| {
+                row.printed_page == 6
+                    && located(&row.topic, row.printed_page)
+                    && lesson.classroom_exercises[5].topics.contains(&row.topic)
+            }),
+        "incomplete Russian Grade 9 upper reading choices"
+    );
+    let heritage =
+        "ru.pep9a-verify-russian-xian-silk-road-and-terracotta-references-with-place-evidence";
+    let supporting = [
+        (
+            "ru.pep9a-identify-li-bai-in-russian-by-dynasty-and-catalogue-evidence",
+            "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/KS1_10.pdf#page=1",
+        ),
+        (heritage, "https://whc.unesco.org/en/list/441"),
+        (heritage, "https://whc.unesco.org/en/list/1442"),
+    ];
+    ensure!(
+        lesson
+            .supporting_references
+            .iter()
+            .map(|entry| (entry.topic.as_str(), entry.reference.as_str()))
+            .eq(supporting)
+            && lesson
+                .supporting_references
+                .iter()
+                .all(|entry| located(&entry.topic, 6)),
+        "incomplete Russian Grade 9 upper supporting sources"
+    );
+    Ok(())
+}
+
 fn check_russian_grade8_lower_travel(
     lesson: &RussianTextbookSection,
     ids: &BTreeSet<&str>,
@@ -6520,7 +6901,7 @@ fn placement_matches(
                             RUSSIAN_GRADE8_UPPER_VOLUME | RUSSIAN_GRADE8_LOWER_VOLUME,
                             7 | 8,
                             Some(8)
-                        )
+                        ) | (RUSSIAN_GRADE9_UPPER_VOLUME, 7..=9, Some(9))
                     )
             });
         }

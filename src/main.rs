@@ -33,6 +33,7 @@ async fn main() -> Result<()> {
             let russian_grade7_lower = languages::check_russian_grade7_lower(&graph)?;
             let russian_grade8_upper = languages::check_russian_grade8_upper(&graph)?;
             let russian_grade8_lower = languages::check_russian_grade8_lower(&graph)?;
+            let russian_grade9_upper = languages::check_russian_grade9_upper(&graph)?;
             let chinese_teaching_guidance = standards::chinese_teaching_guidance()?;
             let [
                 chinese_primary_grade1_upper,
@@ -288,6 +289,18 @@ async fn main() -> Result<()> {
                 russian_grade8_lower.glossary_words,
                 russian_grade8_lower.glossary_forms,
                 russian_grade8_lower.glossary_placements,
+            );
+            println!(
+                "人教版俄语九年级上册第 1 课有 {} 个选练入口、{} 个听辨入口、{} 组活动、{} 个编号小项、{} 项语法及提示、{} 个词项（含 {} 个主题词项）、{} 类交际用语和 {} 位作家",
+                russian_grade9_upper.placements,
+                russian_grade9_upper.listening,
+                russian_grade9_upper.exercises,
+                russian_grade9_upper.subitems,
+                russian_grade9_upper.grammar,
+                russian_grade9_upper.words,
+                russian_grade9_upper.thematic_words,
+                russian_grade9_upper.expressions,
+                russian_grade9_upper.cultural_figures,
             );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
