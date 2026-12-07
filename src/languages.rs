@@ -72,6 +72,8 @@ struct JapaneseTextbookSection {
     appendix_items: Vec<JapaneseAppendixItem>,
     #[serde(default)]
     vocabulary_items: Vec<JapaneseVocabularyItem>,
+    #[serde(default)]
+    lesson_wordlists: Vec<JapaneseLessonWordlist>,
 }
 
 #[derive(Deserialize)]
@@ -101,6 +103,13 @@ struct JapaneseVocabularyItem {
     outside_standard: bool,
 }
 
+#[derive(Deserialize)]
+struct JapaneseLessonWordlist {
+    lesson: String,
+    printed_page: u16,
+    rows: Vec<Vec<String>>,
+}
+
 fn japanese_vocabulary_lesson(code: &str) -> Option<String> {
     let (lesson, table) = code.split_once('-')?;
     let (prefix, number, last_lesson) = match lesson.strip_prefix("入门") {
@@ -112,7 +121,9 @@ fn japanese_vocabulary_lesson(code: &str) -> Option<String> {
         .then(|| format!("词汇索引 · {prefix}第 {number} 课生词表 {table}"))
 }
 
-pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize, usize)> {
+pub fn check_japanese_grade7(
+    graph: &Catalog,
+) -> Result<(usize, usize, usize, usize, usize, usize)> {
     let book: JapaneseTextbook = serde_json::from_str(JAPANESE_GRADE7_GUIDANCE)?;
     let source = graph
         .sources
@@ -142,6 +153,47 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize, us
     let mut section_names = BTreeSet::new();
     let mut appendix_count = 0;
     let mut vocabulary_count = 0;
+    let mut wordlist_locations = BTreeMap::new();
+    let mut verified_wordlists = BTreeSet::new();
+    for section in &book.sections {
+        let expected: &[(&str, u16, usize)] = match section.printed_page {
+            57 => &[("1-1", 62, 35), ("1-2", 72, 37)],
+            73 => &[("2-1", 78, 30), ("2-2", 86, 30)],
+            87 => &[("3-1", 92, 35), ("3-2", 100, 21)],
+            111 => &[("4-1", 116, 41), ("4-2", 126, 37)],
+            127 => &[("5-1", 132, 33), ("5-2", 142, 40)],
+            143 => &[("6-1", 148, 34), ("6-2", 157, 12)],
+            _ => &[],
+        };
+        ensure!(
+            section
+                .lesson_wordlists
+                .iter()
+                .map(|list| (list.lesson.as_str(), list.printed_page, list.rows.len()))
+                .eq(expected.iter().copied()),
+            "incomplete Japanese Grade 7 lesson wordlists in {}",
+            section.chapter
+        );
+        for list in &section.lesson_wordlists {
+            let code = list.lesson.as_str();
+            verified_wordlists.insert(code);
+            for row in &list.rows {
+                ensure!(!row.is_empty(), "empty row in Japanese wordlist {code}");
+                for id in row {
+                    ensure!(
+                        wordlist_locations
+                            .insert(
+                                id.as_str(),
+                                (code, section.unit.as_str(), list.printed_page)
+                            )
+                            .is_none(),
+                        "duplicate Japanese lesson wordlist topic {id}"
+                    );
+                }
+            }
+        }
+    }
+    let verified_wordlist_topics = wordlist_locations.len();
     for (index, section) in book.sections.iter().enumerate() {
         let section_end = section_pages.get(index + 1).copied().unwrap_or(325);
         let unit = section.unit.as_str();
@@ -277,8 +329,15 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize, us
             );
             let lesson = japanese_vocabulary_lesson(&item.lesson)
                 .with_context(|| format!("invalid vocabulary lesson code for {id}"))?;
-            vocabulary_chapters.push((format!("词汇表 · 第 {page} 页"), &item.topic));
-            vocabulary_chapters.push((lesson, &item.topic));
+            let lesson_location = wordlist_locations.remove(id);
+            ensure!(
+                lesson_location.is_some() == verified_wordlists.contains(item.lesson.as_str())
+                    && lesson_location.is_none_or(|(code, _, _)| code == item.lesson),
+                "wrong Japanese lesson wordlist location for {id}"
+            );
+            let (_, lesson_unit, lesson_page) = lesson_location.unwrap_or(("", unit, page));
+            vocabulary_chapters.push((unit, format!("词汇表 · 第 {page} 页"), &item.topic, page));
+            vocabulary_chapters.push((lesson_unit, lesson, &item.topic, lesson_page));
             if item.outside_standard {
                 *marked_vocabulary_by_page.entry(page).or_insert(0) += 1;
             }
@@ -297,30 +356,34 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize, us
         let entries = section
             .topics
             .iter()
-            .map(|entry| (chapter, entry))
-            .chain(
-                section
-                    .appendix_items
-                    .iter()
-                    .map(|item| (item.chapter.as_str(), &item.topic)),
-            )
+            .map(|entry| (unit, chapter, entry, entry.printed_page))
+            .chain(section.appendix_items.iter().map(|item| {
+                (
+                    unit,
+                    item.chapter.as_str(),
+                    &item.topic,
+                    item.topic.printed_page,
+                )
+            }))
             .chain(
                 vocabulary_chapters
                     .iter()
-                    .map(|(name, item)| (name.as_str(), *item)),
+                    .map(|(unit, name, item, source_page)| {
+                        (*unit, name.as_str(), *item, *source_page)
+                    }),
             );
-        for (chapter, entry) in entries {
+        for (unit, chapter, entry, source_page) in entries {
             let id = entry.id.as_str();
             let topic = graph.topics.get(id).context("unknown textbook topic")?;
             let question_ids = graph.questions_for(id);
             let [basic, transfer] = question_ids else {
                 anyhow::bail!("expected one basic and one transfer question for {id}");
             };
-            let location = format!("印刷第 {} 页", entry.printed_page);
+            let location = format!("印刷第 {source_page} 页");
             let reference = format!(
                 "{}/{}.jpg",
                 book.page_images,
-                entry.printed_page + book.image_offset
+                source_page + book.image_offset
             );
             ensure!(
                 topic.subject == "日语"
@@ -357,7 +420,8 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize, us
     });
     let actual: Vec<_> = actual_placements.collect();
     ensure!(
-        actual.len() == placements.len()
+        wordlist_locations.is_empty()
+            && actual.len() == placements.len()
             && actual
                 .iter()
                 .all(|placement| placements.contains(placement))
@@ -374,6 +438,8 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize, us
         placements.len(),
         appendix_count,
         vocabulary_count,
+        verified_wordlists.len(),
+        verified_wordlist_topics,
     ))
 }
 

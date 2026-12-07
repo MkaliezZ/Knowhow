@@ -30,6 +30,8 @@ async fn main() -> Result<()> {
                 japanese_grade7_placements,
                 japanese_grade7_appendix,
                 japanese_grade7_vocabulary,
+                japanese_grade7_wordlists,
+                japanese_grade7_wordlist_topics,
             ) = languages::check_japanese_grade7(&graph)?;
             let chinese_teaching_guidance = standards::chinese_teaching_guidance()?;
             let [
@@ -162,6 +164,9 @@ async fn main() -> Result<()> {
             );
             println!(
                 "人教版七年级日语：{japanese_grade7_sections} 个教材栏目，{japanese_grade7_placements} 个练习入口，含 {japanese_grade7_appendix} 个语法和交际附录分项及 {japanese_grade7_vocabulary} 个词汇条目"
+            );
+            println!(
+                "人教版七年级日语课内生词：{japanese_grade7_wordlists} 张词表，{japanese_grade7_wordlist_topics} 个词项有课内原页"
             );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"

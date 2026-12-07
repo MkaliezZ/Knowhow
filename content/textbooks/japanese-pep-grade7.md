@@ -7,11 +7,11 @@
 | 教材单元 | 印刷起页及核对范围 | 练习入口 |
 | --- | --- | ---: |
 | 入门单元 初识日语 | 三课始于 3、19、35 页，小结 50 页。区分两套假名、清浊半浊、拨音、促音和拗音，以新词复测。 | 11 |
-| 第一单元 学校生活 | 三课始于 57、73、87 页，小结 101 页。初次相识、清晨活动、校园介绍和来访信息核对。 | 10 |
-| 第二单元 休闲活动 | 三课始于 111、127、143 页，小结 158 页。爱好交流、运动会报道、家庭休闲发言和交际回应。 | 8 |
+| 第一单元 学校生活 | 三课始于 57、73、87 页，小结 101 页。初次相识、清晨活动、校园介绍、来访信息核对和 6 张生词表。 | 201 |
+| 第二单元 休闲活动 | 三课始于 111、127、143 页，小结 158 页。爱好交流、运动会报道、家庭休闲发言、交际回应和 6 张生词表。 | 205 |
 | 第三单元 感知社会 | 三课始于 169、183、197 页，小结 211 页。料理卡、职业介绍、守约事例与不同场合的开场。 | 8 |
 | 第四单元 健康成长 | 三课始于 219、231、245 页，小结 258 页。习惯记录、留言建议、成长证据和复测计划。 | 8 |
-| 附录 | 录音文字、词汇表、交际用语、语法项目与学习评价量规分别始于 266、273、307、309、320 页。交际、语法和已核词汇范围列在下文。 | 2,936 |
+| 附录 | 录音文字、词汇表、交际用语、语法项目与学习评价量规分别始于 266、273、307、309、320 页。交际、语法和已核词汇范围列在下文。 | 2,548 |
 
 目录筛选依次选「日语」「初中」「7 年级」，在教材版本中选「人教版义务教育日语（2022年课标修订）」，册次选「七年级全一册」。可按单元或课次选练。复用题保持原知识点与题目编号，可从教材或课标入口进入。课堂任务接口为 `GET /api/practice/japanese-pep-grade7`。
 
@@ -42,6 +42,19 @@
 | 301、302、303、304 | 25、27、23、25 |
 | 305、[306](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/317.jpg) | 25、19 |
 
-词汇表总入口、印刷页入口和 30 组课次索引共用同一词条及题号。课次索引依据附录列出的生词表编号，原页链接指向附录词汇行。四批词汇新增 1,192 条辅助关系，含 58 条跨学科。同形同音的「日」按太阳义和日子义分别登记声调 0、1。「目」按序数后缀和眼睛义分开。「四」在「四月」「四時」「四百」等场景分别练习「し」「よ」「よん」。「20日」与「二十日」可检索到同一「はつか」题组。
+词汇表总入口、印刷页入口和 30 组课次索引共用同一词条及题号。已核对课次的索引指向课内原页，待核课次仍按附录课次编号索引。四批词汇新增 1,192 条辅助关系，含 58 条跨学科。同形同音的「日」按太阳义和日子义分别登记声调 0、1。「目」按序数后缀和眼睛义分开。「四」在「四月」「四時」「四百」等场景分别练习「し」「よ」「よん」。「20日」与「二十日」可检索到同一「はつか」题组。
 
-编写说明将课内生词表 1 对应主体内容，将生词表 2 对应讲解和练习。两类生词表的课内原页、录音文字及学习评价量规样表仍待逐项核对。八、九年级已定位国家平台教材，正文、附录与题证待续。 [八年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [九年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1021e4bc-163f-4d8a-ae00-465aeaa75825&catalogType=tchMaterial)
+## 第 1–6 课生词表原页
+
+第 1–6 课的两类生词表已逐行核对，共 12 张表、385 个印刷行、388 个词项。生词表 1 对应每课主体内容，生词表 2 对应讲解和练习。课内入口和附录使用同一题组及图谱节点。「七」的「しち／なな」同在第 62 页一行。「四」的「し／よん」与「九」的「きゅう／く」在第 72 页各占一行。
+
+| 课次 | 生词表 1 | 生词表 2 | 关联词项 |
+| --- | --- | --- | ---: |
+| 第 1 课 | [62](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/73.jpg) | [72](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/83.jpg) | 75 |
+| 第 2 课 | [78](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/89.jpg) | [86](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/97.jpg) | 60 |
+| 第 3 课 | [92](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/103.jpg) | [100](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/111.jpg) | 56 |
+| 第 4 课 | [116](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/127.jpg) | [126](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/137.jpg) | 78 |
+| 第 5 课 | [132](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/143.jpg) | [142](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/153.jpg) | 73 |
+| 第 6 课 | [148](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/159.jpg) | [157](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b2b93de-48d9-742d-4409-7e3aedc90a59.t/zh-CN/1787127823577/transcode/image/168.jpg) | 46 |
+
+入门三课和第 7–12 课生词表原页、录音文字及学习评价量规样表仍待逐项核对。八、九年级已定位国家平台教材，正文、附录与题证待续。 [八年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [九年级在架本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1021e4bc-163f-4d8a-ae00-465aeaa75825&catalogType=tchMaterial)
