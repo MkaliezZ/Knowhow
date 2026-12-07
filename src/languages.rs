@@ -3611,7 +3611,7 @@ pub fn check_russian_grade8_lower(graph: &Catalog) -> Result<RussianGrade8LowerC
                 == Some("c9f8d95d5cefe52129e4bb3502e0702f74a7463f5ca428dcf3850ce8ea26d95f")
             && book.public_preview_count == Some(48)
             && book.image_offset == 7
-            && book.page_images.keys().copied().eq(1..=17)
+            && book.page_images.keys().copied().eq(1..=32)
             && book.page_images.iter().all(|(page, path)| {
                 [1, 2, 3].into_iter().any(|mirror| {
                     path == &format!(
@@ -3624,9 +3624,34 @@ pub fn check_russian_grade8_lower(graph: &Catalog) -> Result<RussianGrade8LowerC
             && book.transcribed_pages.is_empty(),
         "invalid Russian Grade 8 lower volume source"
     );
-    let [lesson] = book.sections.as_slice() else {
-        anyhow::bail!("missing Russian Grade 8 lower travel lesson");
+    let [travel, weather] = book.sections.as_slice() else {
+        anyhow::bail!("missing Russian Grade 8 lower travel or weather lesson");
     };
+    let mut placements = RussianPlacements::new();
+    let (travel_ids, travel_listening) =
+        check_russian_textbook_topics(graph, &book, travel, 8, &mut placements)?;
+    let (weather_ids, weather_listening) =
+        check_russian_textbook_topics(graph, &book, weather, 8, &mut placements)?;
+    let travel = check_russian_grade8_lower_travel(travel, &travel_ids, travel_listening)?;
+    let weather = check_russian_grade8_lower_weather(weather, &weather_ids, weather_listening)?;
+    let coverage = RussianGrade8LowerCoverage {
+        placements: placements.len(),
+        listening: travel.listening + weather.listening,
+        exercises: travel.exercises + weather.exercises,
+        subitems: travel.subitems + weather.subitems,
+        grammar: travel.grammar + weather.grammar,
+        words: travel.words + weather.words,
+        thematic_words: travel.thematic_words + weather.thematic_words,
+    };
+    check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE8_LOWER_SOURCE, placements)?;
+    Ok(coverage)
+}
+
+fn check_russian_grade8_lower_travel(
+    lesson: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+    listening: usize,
+) -> Result<RussianGrade8LowerCoverage> {
     let thematic_vocabulary = [
         "космона́втика",
         "ко́смос",
@@ -3715,9 +3740,7 @@ pub fn check_russian_grade8_lower(graph: &Catalog) -> Result<RussianGrade8LowerC
                 .eq(1..=17),
         "invalid Russian Grade 8 lower travel lesson"
     );
-    let mut placements = RussianPlacements::new();
-    let (ids, listening) = check_russian_textbook_topics(graph, &book, lesson, 8, &mut placements)?;
-    check_russian_thematic_lesson(lesson, &expected, &ids)?;
+    check_russian_thematic_lesson(lesson, &expected, ids)?;
     for term in &lesson.lesson_vocabulary {
         let related = match term.word.as_str() {
             "обы́чный" => Some("обы́чно"),
@@ -3847,17 +3870,214 @@ pub fn check_russian_grade8_lower(graph: &Catalog) -> Result<RussianGrade8LowerC
             }),
         "incomplete Russian space and museum references"
     );
-    let coverage = RussianGrade8LowerCoverage {
-        placements: placements.len(),
+    Ok(RussianGrade8LowerCoverage {
+        placements: lesson.topics.len(),
         listening,
         exercises: expected.exercises.iter().map(|g| g.len()).sum(),
         subitems,
         grammar: lesson.grammar_items.len(),
         words: lesson.lesson_vocabulary.len(),
         thematic_words: thematic_vocabulary.len(),
+    })
+}
+
+fn check_russian_grade8_lower_weather(
+    lesson: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+    listening: usize,
+) -> Result<RussianGrade8LowerCoverage> {
+    let expected = RussianThematicLesson {
+        unit: "天气与第六格",
+        pages: [18, 32],
+        exercises: [
+            &[19, 19],
+            &[21, 21, 22, 22, 23, 24],
+            &[25, 25, 25],
+            &[26, 26, 27, 27, 28],
+            &[28, 28, 29, 29, 30, 30, 30],
+        ],
+        grammar: &[
+            ("形容词和代词单数第六格", 20),
+            ("О чём?", 20),
+            ("в э́том году́ / в про́шлом году́", 21),
+            ("Холо́дный / Хо́лодно", 22),
+            ("Идёт снег. / Идёт дождь.", 23),
+            ("Анто́ну хо́лодно / бы́ло хо́лодно / бу́дет хо́лодно", 23),
+            ("холо́дная / хо́лодно", 25),
+            ("тепло́ / тёплое", 25),
+            ("дождя́ / дождь", 26),
+            ("ве́тра / ве́тер", 26),
+            ("необы́чная", 26),
+        ],
+        vocabulary: &[
+            (
+                31,
+                &[
+                    "быва́ть",
+                    "весно́й",
+                    "ве́тер",
+                    "восто́к",
+                    "гра́дус",
+                    "дли́нный",
+                    "дождь",
+                    "жа́ркий",
+                    "зима́",
+                    "зимо́й",
+                    "золото́й",
+                    "ле́то",
+                    "называ́ться",
+                    "о́сень",
+                    "пого́да",
+                    "прохла́дный",
+                    "про́шлый",
+                    "со́лнце",
+                    "тёплый",
+                ],
+            ),
+            (32, &["холо́дный", "ра́зный"]),
+        ],
+        elective_words: &["ра́зный"],
+        expressions: &[],
     };
-    check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE8_LOWER_SOURCE, placements)?;
-    Ok(coverage)
+    ensure!(
+        lesson.chapter == "Уро́к 2"
+            && lesson.unit == expected.unit
+            && lesson.printed_pages == expected.pages
+            && lesson.review_groups.is_empty()
+            && lesson.appendix_vocabulary.is_empty()
+            && lesson.phonetics_items.is_empty()
+            && lesson.numerals.is_empty()
+            && lesson.literary_works.is_empty()
+            && lesson
+                .topics
+                .iter()
+                .map(|p| p.printed_page)
+                .collect::<BTreeSet<_>>()
+                .into_iter()
+                .eq(18..=32),
+        "invalid Russian Grade 8 lower weather lesson"
+    );
+    check_russian_thematic_lesson(lesson, &expected, ids)?;
+    for term in &lesson.lesson_vocabulary {
+        let related = match term.word.as_str() {
+            "дли́нный" => Some("дли́нно"),
+            "жа́ркий" => Some("жа́рко"),
+            "прохла́дный" => Some("прохла́дно"),
+            "тёплый" => Some("тепло́"),
+            "холо́дный" => Some("хо́лодно"),
+            _ => None,
+        };
+        let forms: &[&str] = match term.word.as_str() {
+            "ве́тер" => &["ве́тра", "ве́тры"],
+            "дождь" => &["дождя́", "дожди́"],
+            _ => &[],
+        };
+        ensure!(
+            !term.thematic
+                && term.related_form.as_deref() == related
+                && term
+                    .inflected_forms
+                    .iter()
+                    .map(String::as_str)
+                    .eq(forms.iter().copied()),
+            "invalid Russian Grade 8 lower weather vocabulary form {}",
+            term.word
+        );
+    }
+
+    type ActivityParts = &'static [&'static [(u16, usize)]];
+    let parts: [ActivityParts; 5] = [
+        &[&[], &[]],
+        &[
+            &[(21, 5)],
+            &[(21, 3), (22, 1)],
+            &[(22, 5)],
+            &[],
+            &[],
+            &[(24, 5)],
+        ],
+        &[&[], &[(25, 5)], &[]],
+        &[&[(26, 5)], &[(26, 5)], &[], &[], &[]],
+        &[
+            &[(28, 9)],
+            &[(28, 4)],
+            &[],
+            &[(29, 4)],
+            &[(30, 4)],
+            &[(30, 6)],
+            &[],
+        ],
+    ];
+    let mut subitems = 0;
+    for (activities, inventory) in [
+        &lesson.before_class,
+        &lesson.classroom_exercises,
+        &lesson.dialogue_exercises,
+        &lesson.reading_exercises,
+        &lesson.after_class,
+    ]
+    .into_iter()
+    .zip(parts)
+    {
+        ensure!(
+            activities.len() == inventory.len(),
+            "invalid Russian weather activity count"
+        );
+        for (activity, pages) in activities.iter().zip(inventory) {
+            let location = (activity.printed_page, activity.number);
+            let slots = match location {
+                (19, 2) => Some(8),
+                (22, 4) => Some(6),
+                (23, 5) | (28, 5) => Some(4),
+                (27, 3) => Some(3),
+                (27, 4) => Some(5),
+                _ => None,
+            };
+            let part_slots = (location == (26, 2)).then_some(2);
+            ensure!(
+                russian_subitems_match(activity, pages, lesson)
+                    && activity.response_slots == slots
+                    && activity.subitems.iter().all(|part| {
+                        part.printed_label.is_none()
+                            && part.response_slots == part_slots
+                            && part.subitems.is_empty()
+                    }),
+                "invalid Russian weather activity on page {} number {}",
+                activity.printed_page,
+                activity.number
+            );
+            subitems += activity.subitems.len();
+        }
+    }
+    const RECORDS: &str =
+        "ru.pep8b-compare-chinese-russian-extreme-weather-records-with-station-and-scope";
+    let references = [
+        "https://mohe.gov.cn/mohe/c101079/202408/c13_290762.shtml",
+        "https://wlt.xinjiang.gov.cn/wlt/c112790/202406/53095442cd2c437bbb1d4430794fa642.shtml",
+        "https://wmo.int/sites/default/files/2024-01/Table_Extreme_Records_30Jan2024.pdf#page=3",
+        "https://cc.voeikovmgo.ru/images/dokumenty/2023/cp.pdf#page=7",
+    ];
+    ensure!(
+        lesson
+            .supporting_references
+            .iter()
+            .map(|entry| (entry.topic.as_str(), entry.reference.as_str()))
+            .eq(references.into_iter().map(|reference| (RECORDS, reference)))
+            && lesson
+                .topics
+                .iter()
+                .any(|p| p.id == RECORDS && p.printed_page == 28),
+        "incomplete Russian extreme weather record references"
+    );
+    Ok(RussianGrade8LowerCoverage {
+        placements: lesson.topics.len(),
+        listening,
+        exercises: expected.exercises.iter().map(|g| g.len()).sum(),
+        subitems,
+        grammar: lesson.grammar_items.len(),
+        words: lesson.lesson_vocabulary.len(),
+        thematic_words: 0,
+    })
 }
 
 fn check_russian_grade8_literary_works(lesson: &RussianTextbookSection) -> Result<usize> {
