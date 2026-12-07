@@ -138,4 +138,21 @@
 
 听辨每项各有一段独立编写的基础和迁移录音。小结第 203–204 页重用 17 个课内入口，并加入词形和连接词的对照练习。依据适应特点、地图方向和数据记录练习解读保护区及科技应用，四条跨学科关系可从图谱两端查看。 [词形原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/210.jpg) · [语法小结原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/211.jpg)
 
-九年级全册当前有 **1,874 个选练入口、768 个去重知识点及 1,536 道去重题**。四个单元正文和小结均已登记，前三个单元有 506 个课内词项已对齐附录。接续印刷第 166、172、180、186、194、200 页的六张课内词表及其附录原页。随后继续核对第 211 页起的录音文字及全册附录。
+## 第四单元课内生词与附录词表
+
+第四单元六张课内词表的 193 个词项与附录逐项对齐，保留 172 个课标外星标。新增 189 个知识点、378 道原创题及 242 条图谱关系。「それでも」「けれども」「そこで」「ところが」沿用第四单元的课内题组。「一方」在词表练习补入口头或文中指两者之一的名词用法。
+
+| 课次词表 | 印刷原页 | 词项 | 带星标 |
+| --- | ---: | ---: | ---: |
+| 第 10 课生词表 1 | [166](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/173.jpg) | 44 | 41 |
+| 第 10 课生词表 2 | [172](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/179.jpg) | 18 | 15 |
+| 第 11 课生词表 1 | [180](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/187.jpg) | 57 | 54 |
+| 第 11 课生词表 2 | [186](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/193.jpg) | 12 | 9 |
+| 第 12 课生词表 1 | [194](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/201.jpg) | 52 | 45 |
+| 第 12 课生词表 2 | [200](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/207.jpg) | 10 | 8 |
+
+跨行排印的专名各登记为一个词项，「国家最高科学技術賞」保留三段印刷声调 `1-0-6`。学生可用同形字题区分「止める」的「とめる／やめる」及「名」的「な／めい」，在图谱中将湿地和动物保护、地图方向及设备数据运用联系到日语词汇。 [科技奖附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/239.jpg) · [北斗系统附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/254.jpg)
+
+第四单元共有 650 个选练入口、243 个去重知识点及 486 道去重题。九年级 24 张词表的 699 个词项均已对应第 224–252 页词汇附录。全册当前有 **2,453 个选练入口、957 个去重知识点及 1,914 道去重题**。
+
+接续核对第 211–223 页录音文字附录，再处理第 253 页起的语法及第 261 页起的评价附录。 [录音附录首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/218.jpg)

@@ -1301,14 +1301,14 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
         &[("8-1", 126, 38, 33), ("8-2", 132, 17, 11)],
         &[("9-1", 140, 32, 29), ("9-2", 148, 27, 24)],
         &[],
-        &[],
-        &[],
-        &[],
+        &[("10-1", 166, 44, 41), ("10-2", 172, 18, 15)],
+        &[("11-1", 180, 57, 54), ("11-2", 186, 12, 9)],
+        &[("12-1", 194, 52, 45), ("12-2", 200, 10, 8)],
         &[],
     ];
     let glossary_rows = [
-        18, 17, 18, 22, 20, 22, 20, 17, 22, 18, 17, 19, 17, 14, 16, 20, 16, 22, 17, 20, 16, 18, 19,
-        13, 16, 14, 17, 14, 7,
+        20, 25, 24, 29, 27, 25, 27, 21, 27, 27, 26, 26, 25, 26, 24, 26, 23, 27, 26, 24, 20, 27, 26,
+        21, 24, 22, 25, 21, 8,
     ];
     ensure!(
         book.sections.len() == expected.len(),
@@ -1426,14 +1426,13 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
                     && item.part_of_speech == "前缀"
                     && item.accent.is_none()
             } else {
-                item.accent
-                    .as_deref()
-                    .is_some_and(|accent| match accent.split_once('-') {
-                        Some((first, second)) => {
-                            item.part_of_speech == "专" && valid_pitch(first) && valid_pitch(second)
-                        }
-                        None => valid_pitch(accent),
-                    })
+                item.accent.as_deref().is_some_and(|accent| {
+                    let mut parts = accent.split('-');
+                    // Long proper names can have up to three printed pitch marks.
+                    (item.part_of_speech == "专" || !accent.contains('-'))
+                        && parts.clone().count() <= 3
+                        && parts.all(valid_pitch)
+                })
             };
             ensure!(
                 item.topic.printed_page == page
