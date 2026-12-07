@@ -398,6 +398,13 @@ pub fn normalize(text: &str) -> String {
         .collect()
 }
 
+fn normalize_search_term(text: &str) -> String {
+    match text {
+        "%" | "％" => "%".into(),
+        _ => normalize(text),
+    }
+}
+
 pub fn normalize_short_text(text: &str, case_sensitive: bool) -> String {
     let normalized = text
         .split_whitespace()
@@ -1071,7 +1078,7 @@ impl Catalog {
                     .into_iter()
                     .chain(topic.aliases.iter())
                     .chain(topic.mentor.iter())
-                    .map(|v| normalize(v))
+                    .map(|v| normalize_search_term(v))
                     .collect(),
             );
             ensure!(
@@ -1271,7 +1278,7 @@ impl Catalog {
         let words: Vec<_> = filter
             .q
             .split_whitespace()
-            .map(normalize)
+            .map(normalize_search_term)
             .filter(|w| !w.is_empty())
             .collect();
         let mut found: Vec<_> = self
@@ -2957,6 +2964,26 @@ mod tests {
             ..Filter::default()
         });
         assert!(found.is_empty());
+    }
+
+    #[test]
+    fn vocabulary_search_finds_the_percent_symbol_in_both_widths() {
+        let graph = Catalog::embedded().unwrap();
+        let mut filter = Filter {
+            subject: Some("日语".into()),
+            grade: Some(9),
+            edition: Some("人教版义务教育日语（2022年课标修订）".into()),
+            volume: Some("九年级全一册".into()),
+            unit: Some("词汇索引 · 第 7 课生词表 1".into()),
+            ..Filter::default()
+        };
+        for query in ["%", "％", "パーセント"] {
+            filter.q = query.into();
+            let [topic] = graph.search(&filter)[..] else {
+                panic!("expected one percent vocabulary topic for {query}");
+            };
+            assert_eq!(topic.id, "ja.pep9-vocabulary-112-03");
+        }
     }
 
     #[test]

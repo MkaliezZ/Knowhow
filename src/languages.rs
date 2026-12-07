@@ -1239,14 +1239,14 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
         &[("5-1", 74, 55, 49), ("5-2", 80, 24, 17)],
         &[("6-1", 88, 28, 23), ("6-2", 94, 18, 11)],
         &[],
-        &[],
-        &[],
-        &[],
+        &[("7-1", 112, 18, 15), ("7-2", 118, 17, 15)],
+        &[("8-1", 126, 38, 33), ("8-2", 132, 17, 11)],
+        &[("9-1", 140, 32, 29), ("9-2", 148, 27, 24)],
         &[],
     ];
     let glossary_rows = [
-        14, 14, 16, 18, 15, 16, 13, 12, 15, 11, 11, 11, 11, 8, 11, 13, 10, 14, 14, 14, 8, 12, 14,
-        10, 13, 10, 12, 12, 5,
+        18, 17, 18, 22, 20, 22, 20, 17, 22, 18, 17, 19, 17, 14, 16, 20, 16, 22, 17, 20, 16, 18, 19,
+        13, 16, 14, 17, 14, 7,
     ];
     ensure!(
         book.sections.len() == expected.len(),
@@ -1357,6 +1357,22 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
                     .parse::<usize>()
                     .is_ok_and(|value| value <= item.reading.chars().count())
             };
+            let valid_accent = if code == "8-1" && item.row == 20 {
+                // Both printed entries for this prefix give a reading without a pitch number.
+                item.reading == "そう"
+                    && item.written.as_deref() == Some("総")
+                    && item.part_of_speech == "前缀"
+                    && item.accent.is_none()
+            } else {
+                item.accent
+                    .as_deref()
+                    .is_some_and(|accent| match accent.split_once('-') {
+                        Some((first, second)) => {
+                            item.part_of_speech == "专" && valid_pitch(first) && valid_pitch(second)
+                        }
+                        None => valid_pitch(accent),
+                    })
+            };
             ensure!(
                 item.topic.printed_page == page
                     && usize::from(item.row) == *rows
@@ -1366,17 +1382,7 @@ pub fn check_japanese_grade9(graph: &Catalog) -> Result<JapaneseGrade9Coverage> 
                         .written
                         .as_ref()
                         .is_none_or(|form| !form.trim().is_empty())
-                    && item
-                        .accent
-                        .as_deref()
-                        .is_some_and(|accent| match accent.split_once('-') {
-                            Some((first, second)) => {
-                                item.part_of_speech == "专"
-                                    && valid_pitch(first)
-                                    && valid_pitch(second)
-                            }
-                            None => valid_pitch(accent),
-                        })
+                    && valid_accent
                     && item.appendix_lesson.as_deref() == Some(code)
                     && (224..=252).contains(&first)
                     && last == first

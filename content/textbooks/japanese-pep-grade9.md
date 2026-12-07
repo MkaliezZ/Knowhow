@@ -101,8 +101,23 @@
 
 每个分项有一段基础录音和一段迁移录音，共 36 段独立编写的合成录音。图谱把数学的调查分母、时间换算和图例配对接到日语读图，把地理的铁路可达性接到铁路资料解读，把语文的出处核对与互评接到展板和回信。
 
-九年级全册目前共登记 12 个教材栏目、**1,356 个选练入口、567 个去重知识点及 1,134 道去重题**，其中已对齐附录的课内词项有 357 个。
+## 第三单元课内生词与附录词表
+
+六张词表的 **149 个词项**逐条对齐书后第 224–252 页，保留 127 个课标外星标。每个词项可从课内词表、附录总表或单独的附录原页进入同一组基础题和迁移题。「せい」沿用本单元的原因表达题组。这批新增 148 个知识点、296 道原创题和 246 条图谱关系，其中 20 条跨学科。
+
+| 课次词表 | 印刷原页 | 词项 | 带星标 |
+| --- | ---: | ---: | ---: |
+| 第 7 课生词表 1 | [112](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/119.jpg) | 18 | 15 |
+| 第 7 课生词表 2 | [118](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/125.jpg) | 17 | 15 |
+| 第 8 课生词表 1 | [126](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/133.jpg) | 38 | 33 |
+| 第 8 课生词表 2 | [132](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/139.jpg) | 17 | 11 |
+| 第 9 课生词表 1 | [140](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/147.jpg) | 32 | 29 |
+| 第 9 课生词表 2 | [148](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/155.jpg) | 27 | 24 |
+
+「総」的课内和附录原页只给读音「そう」，选练词条据此保留声调空值。「乗り心地」和「専門学校」在附录跨行排印，各按一个带星标词项登记。「パーセント」可直接用半角 `%` 或全角 `％` 检索。图谱可对照「超える／越える」「占める／閉める」「化学／科学」等同音词，也将调查分母、铁路可达性与数字化资料处理接到相应词项。 [含総与専門学校的附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/245.jpg) · [含乗り心地的附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/251.jpg)
+
+第三单元共 544 个选练入口、221 个去重知识点及 442 道去重题。九年级前三个单元共 **1,803 个选练入口、715 个去重知识点及 1,430 道去重题**，其中已对齐附录的课内词项有 506 个。
 
 ## 待续原页
 
-第三单元六张课内词表在印刷第 112、118、126、132、140、148 页，需逐项与书后词汇对应。其后接续第四单元及全册附录。 [第三单元首张课内词表](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/119.jpg)
+第四单元「探索未来」从印刷第 159 页开始，接续第 10–12 课、单元小结与相应词表，其后核对全册附录。 [第四单元首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/166.jpg)
