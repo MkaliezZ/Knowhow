@@ -79,6 +79,30 @@
 
 第二单元共 698 个选练入口、270 个去重知识点及 540 道去重题。前两个单元合计 **1,259 个入口、498 个去重知识点及 996 道去重题**，其中已对齐附录的课内词项有 357 个。
 
+## 第三单元 关注现实
+
+第 105–158 页已按平台书影 112–165 核对。三课正文与小结共有 **97 个选练入口、73 个去重知识点、146 道去重题**，覆盖 16 项编号语法讲解、24 组编号练习和 18 个听辨分项。本次新增 66 个知识点、132 道原创题和 92 条图谱关系，其中 18 条跨学科。 [册级课次数据](../practice/japanese-pep-grade9.json)
+
+| 教材部分 | 印刷页 | 课堂任务与证据 | 选练入口 |
+| --- | --- | --- | ---: |
+| 第 7 课 インターネットの利用状況 | [105–118](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/112.jpg) | 调查上网用途和时长，以样本、图例和单位说明发现，区分图中事实与原因推测，再用同一口径复核改进。 | 17 |
+| 第 8 课 速さと温かみ | [119–132](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/126.jpg) | 比较座席、乘车服务与线路资料，做一块铁路主题展板，按年份、指标和出处答问。 | 25 |
+| 第 9 课 明るい未来 | [133–148](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/140.jpg) | 区分校友经历、当前工作和未来意向，用目标、理由和近期行动制作个人梦想卡。 | 19 |
+| 第三单元小结 | [149–158](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/156.jpg) | 按作品自评，复练活用和语用，读取同伴的梦想留言，写约 180 字的日语回信。 | 36 |
+
+小结第 151–153 页有 21 个入口沿用课内题组，另有 2 个入口比较活用和助词功能。第 8 课许可语法、第 9 课混合练习与小结可从不同原页进入同一组「てもいい／なくてもいい」诊断。学生还可单独练「でしょう」的推测与确认用法。 [许可语法原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/135.jpg) · [确认表达原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/149.jpg) · [小结活用对照](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/158.jpg)
+
+| 教材练习 | 印刷原页 | 听辨分项 |
+| --- | --- | --- |
+| 第 7 课练习 1 | [115](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/122.jpg) | 4 项，听出用途和目的 |
+| 第 8 课练习 5 | [131](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/138.jpg) | 4 项，听出遗漏、原因、结果和指示 |
+| 第 9 课练习 5 | [146](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/153.jpg) | 4 项，核对已接受的物品、餐点、交付日期和页数 |
+| 单元综合练习 1 | [154](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/161.jpg) | 6 项，核对原因、许可范围、缺席、计划、数量和担忧 |
+
+每个分项有一段基础录音和一段迁移录音，共 36 段独立编写的合成录音。图谱把数学的调查分母、时间换算和图例配对接到日语读图，把地理的铁路可达性接到铁路资料解读，把语文的出处核对与互评接到展板和回信。
+
+九年级全册目前共登记 12 个教材栏目、**1,356 个选练入口、567 个去重知识点及 1,134 道去重题**，其中已对齐附录的课内词项有 357 个。
+
 ## 待续原页
 
-第三单元「关注现实」从印刷第 105 页开始。依次核对第 7–9 课、单元小结及相应课内词表。 [第三单元首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/112.jpg)
+第三单元六张课内词表在印刷第 112、118、126、132、140、148 页，需逐项与书后词汇对应。其后接续第四单元及全册附录。 [第三单元首张课内词表](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1021e4bc-163f-4d8a-ae00-465aeaa75825.t/zh-CN/1787127964858/transcode/image/119.jpg)
