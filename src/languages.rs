@@ -2455,7 +2455,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
             && book.reference == RUSSIAN_GRADE7_LOWER_TRANSCRIPT
             && book.reference == source.url
             && book.page_images.is_empty()
-            && book.transcribed_pages.keys().copied().eq(1..=56)
+            && book.transcribed_pages.keys().copied().eq(1..=69)
             && book.transcribed_pages.values().all(|url| {
                 url.strip_prefix(&book.reference)
                     .and_then(|fragment| fragment.strip_prefix("#:~:text="))
@@ -2658,6 +2658,53 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
                         "хоро́ший",
                         "чита́ть/прочита́ть",
                         "язы́к",
+                    ],
+                ),
+            ],
+            elective_words: &[],
+            expressions: &[],
+        },
+        RussianGrade7LowerLesson {
+            unit: "城市",
+            pages: [57, 69],
+            exercises: [
+                &[58, 58, 58],
+                &[59, 60, 60, 61, 62, 63],
+                &[63, 63, 64, 64],
+                &[65, 65, 65, 65],
+                &[66, 66, 66, 67, 67, 68, 68],
+            ],
+            grammar: &[
+                ("名词第六格的用法（表示地点）", 59),
+                ("名词单数第六格", 59),
+                ("指示代词", 61),
+                ("主语和谓语", 62),
+                ("主语和谓语的一致", 63),
+            ],
+            vocabulary: &[
+                (68, &["большо́й", "в", "дере́вня", "ещё", "жить"]),
+                (
+                    69,
+                    &[
+                        "знать",
+                        "интере́сный",
+                        "Кита́й",
+                        "краси́вый",
+                        "магази́н",
+                        "Москва́",
+                        "на",
+                        "но́мер",
+                        "отвеча́ть/отве́тить",
+                        "парк",
+                        "Пеки́н",
+                        "писа́ть/написа́ть",
+                        "рабо́тать",
+                        "Росси́я",
+                        "спра́шивать/спроси́ть",
+                        "теа́тр",
+                        "у́лица",
+                        "учи́ться/научи́ться",
+                        "широ́кий",
                     ],
                 ),
             ],
