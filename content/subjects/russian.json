@@ -7,6 +7,10 @@
     "ru-senior": {
       "label": "教育部《普通高中俄语课程标准（2017年版2020年修订）》",
       "url": "https://www.ictr.edu.cn/Uploads/File/2025/02/07/18.%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E4%BF%84%E8%AF%AD%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%EF%BC%882017%E5%B9%B4%E7%89%882020%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.20250207124735.pdf"
+    },
+    "ru-pep-grade7-upper": {
+      "label": "国家中小学智慧教育平台 · 人教版义务教育俄语七年级上册",
+      "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=920b02e2-b783-d924-0ee8-24f4e76989eb&catalogType=tchMaterial&subCatalog=tchMaterial"
     }
   },
   "topics": [
@@ -35,6 +39,20 @@
           "grade": 7,
           "band": "初中",
           "reference": "https://www.ictr.edu.cn/Uploads/File/2022/04/28/8.%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E4%BF%84%E8%AF%AD%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%EF%BC%882022%E5%B9%B4%E7%89%88%EF%BC%89.20220428160716.pdf#page=21",
+          "diagnostic_questions": [
+            "ru.hear-stressed-syllable-in-familiar-words.basic",
+            "ru.hear-stressed-syllable-in-familiar-words.transfer"
+          ]
+        },
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 5 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/12.jpg",
           "diagnostic_questions": [
             "ru.hear-stressed-syllable-in-familiar-words.basic",
             "ru.hear-stressed-syllable-in-familiar-words.transfer"
@@ -1033,6 +1051,699 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ru.pep7a-alphabet-sort-vowels-consonants-signs",
+      "title": "区分俄语元音字母、辅音字母和不单独发音的符号",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "语音与文字",
+      "goal": "能区分俄语元音字母、辅音字母和不单独发音的符号，并在新词或新交往情境中核对依据。",
+      "explanation": "俄语字母表按功能可分为元音字母、辅音字母和两个符号。先辨认三类，再用元音字母寻找音节核心。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 2 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "区分俄语元音字母、辅音字母和不单独发音的符号"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 2 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/9.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-alphabet-sort-vowels-consonants-signs.basic",
+            "ru.pep7a-alphabet-sort-vowels-consonants-signs.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-vowel-a-o-u-e-uppercase-lowercase",
+      "title": "给 А、О、У、Э 配对同一个俄语元音的小写",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "语音与文字",
+      "goal": "能给 А、О、У、Э 配对同一个俄语元音的小写，并在新词或新交往情境中核对依据。",
+      "explanation": "大写和小写仍表示同一俄语字母。练习这一组时保持 A 的两个书写形式和俄语 Э 与 Е 的字形有区别。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 3 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "给 А、О、У、Э 配对同一个俄语元音的小写"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 3 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-vowel-a-o-u-e-uppercase-lowercase.basic",
+            "ru.pep7a-vowel-a-o-u-e-uppercase-lowercase.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-consonant-m-n-t-p-printed-pairs",
+      "title": "配对 М、Н、Т、П 的俄语印刷体大小写",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "语音与文字",
+      "goal": "能配对 М、Н、Т、П 的俄语印刷体大小写，并在新词或新交往情境中核对依据。",
+      "explanation": "俄语 Н 的小写是 н，П 的小写是 п。比对印刷体时看横竖笔画，再到音节练习中核对它们代表的声音。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 4 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "配对 М、Н、Т、П 的俄语印刷体大小写"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 4 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/11.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-consonant-m-n-t-p-printed-pairs.basic",
+            "ru.pep7a-consonant-m-n-t-p-printed-pairs.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-count-syllables-by-vowel-letter",
+      "title": "根据俄语词里的元音找出音节数",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "语音与文字",
+      "goal": "能根据俄语词里的元音找出音节数，并在新词或新交往情境中核对依据。",
+      "explanation": "这些入门词中，每个音节有一个元音核心。标记元音后数出核心，不把词末辅音再数一次。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 5 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "根据俄语词里的元音找出音节数"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 5 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/12.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-count-syllables-by-vowel-letter.basic",
+            "ru.pep7a-count-syllables-by-vowel-letter.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-place-written-stress-over-vowel",
+      "title": "把俄语重音符号放在重读元音上",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "语音与文字",
+      "goal": "能把俄语重音符号放在重读元音上，并在新词或新交往情境中核对依据。",
+      "explanation": "练习卡上的重音标在重读元音上方。按音节定位到元音后再标记；练习中的单音节词一般省略重音标。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 5 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "把俄语重音符号放在重读元音上"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 5 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/12.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-place-written-stress-over-vowel.basic",
+            "ru.pep7a-place-written-stress-over-vowel.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-compare-unaccented-o-a-with-accented-vowels",
+      "title": "根据重音位置判断 о 和 а 哪处需要弱读",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "语音与文字",
+      "goal": "能根据重音位置判断 о 和 а 哪处需要弱读，并在新词或新交往情境中核对依据。",
+      "explanation": "本课先练重读元音较清晰、非重读的 о 和 а 往往变短并弱化。标记重音，再核对弱化的位置和原来写下的字母。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 5 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "根据重音位置判断 о 和 а 哪处需要弱读"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 5 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/12.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-compare-unaccented-o-a-with-accented-vowels.basic",
+            "ru.pep7a-compare-unaccented-o-a-with-accented-vowels.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-rhythm-match-number-of-syllables-and-stress",
+      "title": "用强弱节拍记下俄语词的音节数和重音位置",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "语音与文字",
+      "goal": "能用强弱节拍记下俄语词的音节数和重音位置，并在新词或新交往情境中核对依据。",
+      "explanation": "每个音节给一个节拍，用强拍标重读。比较两个词的节律时同时核对总拍数和强拍位置。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 6 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "用强弱节拍记下俄语词的音节数和重音位置"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 6 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/13.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-rhythm-match-number-of-syllables-and-stress.basic",
+            "ru.pep7a-rhythm-match-number-of-syllables-and-stress.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-capitalize-and-space-in-naming-sentence",
+      "title": "在俄语短句中处理句首、人名和词间空格",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "语音与文字",
+      "goal": "能在俄语短句中处理句首、人名和词间空格，并在新词或新交往情境中核对依据。",
+      "explanation": "书写简单俄语句子时，句首和人名首字母大写，各词之间留空格。可用这一方法核对同伴写下的姓名介绍。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 7 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "在俄语短句中处理句首、人名和词间空格"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 7 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/14.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-capitalize-and-space-in-naming-sentence.basic",
+            "ru.pep7a-capitalize-and-space-in-naming-sentence.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-neutral-declarative-ik-one-fall",
+      "title": "在中性俄语陈述中找出调型 1 的降调位置",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "语音与文字",
+      "goal": "能在中性俄语陈述中找出调型 1 的降调位置，并在新词或新交往情境中核对依据。",
+      "explanation": "调型 1 常用于说完没有特殊情绪的陈述。听辨或标注时找承载主要信息的重读音节，看调心处的音高向下。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 7 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "在中性俄语陈述中找出调型 1 的降调位置"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 7 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/14.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-neutral-declarative-ik-one-fall.basic",
+            "ru.pep7a-neutral-declarative-ik-one-fall.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-identify-person-with-eto",
+      "title": "用 «Это» 加称呼或姓名把家人和同学介绍给人",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "互动与交际",
+      "goal": "能用 «Это» 加称呼或姓名把家人和同学介绍给人，并在新词或新交往情境中核对依据。",
+      "explanation": "指着人或照片介绍对象时，「Это」后可直接说姓名或身份。后续再用代词或地点说明介绍的是谁、在哪里。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 8 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "用 «Это» 加称呼或姓名把家人和同学介绍给人"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 8 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/15.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-identify-person-with-eto.basic",
+            "ru.pep7a-identify-person-with-eto.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-track-on-ona-after-named-person",
+      "title": "用 он 或 она 继续说明刚介绍的人",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "互动与交际",
+      "goal": "能用 он 或 она 继续说明刚介绍的人，并在新词或新交往情境中核对依据。",
+      "explanation": "课内的两句式先点出人物，再用 он 或 она 回指。选代词前确认人物所指和性别，避免误指另一位。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 8 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "用 он 或 она 继续说明刚介绍的人"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 8 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/15.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-track-on-ona-after-named-person.basic",
+            "ru.pep7a-track-on-ona-after-named-person.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-choose-tut-tam-from-speakers-position",
+      "title": "用 тут 和 там 说明人物相对于说话者的位置",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "互动与交际",
+      "goal": "能用 тут 和 там 说明人物相对于说话者的位置，并在新词或新交往情境中核对依据。",
+      "explanation": "тут 接近说话人所指的这里，там 表示那里。看图题要先定位说话者，再给所述人物选择相对位置。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 8 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "用 тут 和 там 说明人物相对于说话者的位置"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 8 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/15.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-choose-tut-tam-from-speakers-position.basic",
+            "ru.pep7a-choose-tut-tam-from-speakers-position.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-connect-parallel-information-with-a",
+      "title": "用 а 并列介绍两个人或对照他们的位置",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "互动与交际",
+      "goal": "能用 а 并列介绍两个人或对照他们的位置，并在新词或新交往情境中核对依据。",
+      "explanation": "当两个并列分句描述不同的人或不同位置时，可用 а 引出后半句。核对连接词前后分别在说谁。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 8 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "用 а 并列介绍两个人或对照他们的位置"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 8 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/15.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-connect-parallel-information-with-a.basic",
+            "ru.pep7a-connect-parallel-information-with-a.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-vocabulary-parents-mama-papa",
+      "title": "辨认 ма́ма 与 па́па 所指的家人",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "词汇",
+      "goal": "能辨认 ма́ма 与 па́па 所指的家人，并在新词或新交往情境中核对依据。",
+      "explanation": "介绍照片中的家人时，ма́ма 指妈妈，па́па 指爸爸。重点结合可见人物核对称呼，不用词尾猜测两者的指代。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 9 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "辨认 ма́ма 与 па́па 所指的家人"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 9 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/16.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-vocabulary-parents-mama-papa.basic",
+            "ru.pep7a-vocabulary-parents-mama-papa.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-vocabulary-distal-tot-and-introducing-eto",
+      "title": "区分指较远对象的 тот 和用于介绍的 это",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "词汇",
+      "goal": "能区分指较远对象的 тот 和用于介绍的 это，并在新词或新交往情境中核对依据。",
+      "explanation": "本课词表收录了 тот 与 э́то。对照「тот дом」这样的简单搭配时，тот 用来在同类事物中指出较远的那个；「Это дом」中的 это 引入实际所指的事物。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 9 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "区分指较远对象的 тот 和用于介绍的 это"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 9 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/16.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-vocabulary-distal-tot-and-introducing-eto.basic",
+            "ru.pep7a-vocabulary-distal-tot-and-introducing-eto.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-listen-match-a-word-with-written-o",
+      "title": "把听到的词与拼写中含 о 的学习卡对上",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "听辨",
+      "goal": "能把听到的词与拼写中含 о 的学习卡对上，并在新词或新交往情境中核对依据。",
+      "explanation": "先根据音频找对应的词，再从已给的写法核对哪个包含 о。弱读元音也有自己的拼写，不能只凭听起来像什么来倒推字母。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 9 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "把听到的词与拼写中含 о 的学习卡对上"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 9 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/16.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-listen-match-a-word-with-written-o.basic",
+            "ru.pep7a-listen-match-a-word-with-written-o.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-listen-order-four-vowel-sounds",
+      "title": "听辨入门练习里俄语元音出现的顺序",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "听辨",
+      "goal": "能听辨入门练习里俄语元音出现的顺序，并在新词或新交往情境中核对依据。",
+      "explanation": "先听清各段之间的停顿，然后依序记录元音。新例仅练读音辨识，书写可另按字母表核对。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 3 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "听辨入门练习里俄语元音出现的顺序"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 3 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-listen-order-four-vowel-sounds.basic",
+            "ru.pep7a-listen-order-four-vowel-sounds.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-listen-initial-consonants-m-n-t-p",
+      "title": "听辨词首的 м、н、т、п 并按顺序记录",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "听辨",
+      "goal": "能听辨词首的 м、н、т、п 并按顺序记录，并在新词或新交往情境中核对依据。",
+      "explanation": "把注意力放在每个词发音开始时的辅音，后续元音或其他声音属于其余部分。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 4 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "听辨词首的 м、н、т、п 并按顺序记录"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 4 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/11.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-listen-initial-consonants-m-n-t-p.basic",
+            "ru.pep7a-listen-initial-consonants-m-n-t-p.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-listen-match-person-to-near-or-far",
+      "title": "从简短俄语介绍中分别听出人物和所在位置",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "听辨",
+      "goal": "能从简短俄语介绍中分别听出人物和所在位置，并在新词或新交往情境中核对依据。",
+      "explanation": "听见姓名后暂记一栏，再把反复出现的 тут、там 归给正确的人。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 8 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "从简短俄语介绍中分别听出人物和所在位置"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 8 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/15.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-listen-match-person-to-near-or-far.basic",
+            "ru.pep7a-listen-match-person-to-near-or-far.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-recognize-au-as-calling-someone",
+      "title": "根据场景理解 «Ау!» 是呼唤对方的声音",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "互动与交际",
+      "goal": "能根据场景理解 «Ау!» 是呼唤对方的声音，并在新词或新交往情境中核对依据。",
+      "explanation": "找同伴并试着让对方应答时，可以喊 «Ау!»。这种呼唤与见面问候、道别的用途不同。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 6 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "根据场景理解 «Ау!» 是呼唤对方的声音"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 6 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/13.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-recognize-au-as-calling-someone.basic",
+            "ru.pep7a-recognize-au-as-calling-someone.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.pep7a-read-location-with-u-and-person",
+      "title": "在课内的短句格式中理解 «у» 引出的所在位置",
+      "subject": "俄语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "互动与交际",
+      "goal": "能在课内的短句格式中理解 «у» 引出的所在位置，并在新词或新交往情境中核对依据。",
+      "explanation": "在回答人在哪里时，「кто-то у …」可表示人在某人那里。先找句子的主题人物，再用 «у» 后面的名称定位。",
+      "source": "ru-pep-grade7-upper",
+      "section": "Уро́к 1 · 印刷第 8 页",
+      "aliases": [
+        "Уро́к 1",
+        "第1课",
+        "在课内的短句格式中理解 «у» 引出的所在位置"
+      ],
+      "editions": [
+        {
+          "name": "人教版义务教育俄语（2022年课标修订）",
+          "volume": "七年级上册",
+          "location": "印刷第 8 页",
+          "chapter": "Уро́к 1",
+          "unit": "语音学习",
+          "grade": 7,
+          "band": "初中",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/15.jpg",
+          "diagnostic_questions": [
+            "ru.pep7a-read-location-with-u-and-person.basic",
+            "ru.pep7a-read-location-with-u-and-person.transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -1239,6 +1950,168 @@
       "unlocks": "ru.use-motion-prefix-to-distinguish-arrival-and-exit",
       "strength": "helpful",
       "reason": "在路线复述中先标每次出发或到达的时刻，有助于辨认同一前缀动词涉及哪一段行程。"
+    },
+    {
+      "prerequisite": "ru.use-soft-sign-without-adding-a-syllable",
+      "unlocks": "ru.pep7a-alphabet-sort-vowels-consonants-signs",
+      "strength": "helpful",
+      "reason": "已知道软音符号不增加音节后，可以用它与硬音符号、元音和辅音做分类。"
+    },
+    {
+      "prerequisite": "ru.pep7a-alphabet-sort-vowels-consonants-signs",
+      "unlocks": "ru.pep7a-vowel-a-o-u-e-uppercase-lowercase",
+      "strength": "helpful",
+      "reason": "先判断字符属于元音字母，再按相同字母配对两种书写形式。"
+    },
+    {
+      "prerequisite": "ru.pep7a-vowel-a-o-u-e-uppercase-lowercase",
+      "unlocks": "ru.pep7a-consonant-m-n-t-p-printed-pairs",
+      "strength": "helpful",
+      "reason": "从固定元音组的大小写配对方法过渡到辅音组。"
+    },
+    {
+      "prerequisite": "ru.pep7a-alphabet-sort-vowels-consonants-signs",
+      "unlocks": "ru.pep7a-count-syllables-by-vowel-letter",
+      "strength": "helpful",
+      "reason": "先把元音字母和辅音区分开，再以元音为核心数音节。"
+    },
+    {
+      "prerequisite": "ru.pep7a-count-syllables-by-vowel-letter",
+      "unlocks": "ru.pep7a-place-written-stress-over-vowel",
+      "strength": "helpful",
+      "reason": "先把单词分成音节并定位每个元音，再给实际重读的元音标注符号。"
+    },
+    {
+      "prerequisite": "ru.pep7a-place-written-stress-over-vowel",
+      "unlocks": "ru.pep7a-compare-unaccented-o-a-with-accented-vowels",
+      "strength": "helpful",
+      "reason": "先知道重音在哪个元音上，再判断哪些拼写为 о 或 а 的位置属于非重读音节。"
+    },
+    {
+      "prerequisite": "ru.pep7a-place-written-stress-over-vowel",
+      "unlocks": "ru.pep7a-rhythm-match-number-of-syllables-and-stress",
+      "strength": "helpful",
+      "reason": "把元音上的重音记号转化成强拍后，可以比较不同词的节律。"
+    },
+    {
+      "prerequisite": "ru.pep7a-consonant-m-n-t-p-printed-pairs",
+      "unlocks": "ru.pep7a-capitalize-and-space-in-naming-sentence",
+      "strength": "helpful",
+      "reason": "能识别字母大小写后，再判断哪些位置应采用大写并保留词界。"
+    },
+    {
+      "prerequisite": "ru.pep7a-rhythm-match-number-of-syllables-and-stress",
+      "unlocks": "ru.pep7a-neutral-declarative-ik-one-fall",
+      "strength": "helpful",
+      "reason": "先能定位一个词的重读音节，再在句子中找主要信息的调心并判断音高变化。"
+    },
+    {
+      "prerequisite": "ru.pep7a-capitalize-and-space-in-naming-sentence",
+      "unlocks": "ru.pep7a-identify-person-with-eto",
+      "strength": "helpful",
+      "reason": "先会在书面便签中区分句首和姓名，再在介绍语中把姓名放在指示词之后。"
+    },
+    {
+      "prerequisite": "ru.pep7a-identify-person-with-eto",
+      "unlocks": "ru.pep7a-track-on-ona-after-named-person",
+      "strength": "helpful",
+      "reason": "先用 «Это» 明确人物，然后把随后一句的代词与已知对象对应。"
+    },
+    {
+      "prerequisite": "ru.pep7a-identify-person-with-eto",
+      "unlocks": "ru.pep7a-choose-tut-tam-from-speakers-position",
+      "strength": "helpful",
+      "reason": "先找出是谁，再把对话中的人物和地点分别填写。"
+    },
+    {
+      "prerequisite": "ru.pep7a-choose-tut-tam-from-speakers-position",
+      "unlocks": "ru.pep7a-connect-parallel-information-with-a",
+      "strength": "helpful",
+      "reason": "先会说每个人在哪里，再用连接词把两条并列信息合在一句中。"
+    },
+    {
+      "prerequisite": "ru.pep7a-identify-person-with-eto",
+      "unlocks": "ru.pep7a-vocabulary-parents-mama-papa",
+      "strength": "helpful",
+      "reason": "会把姓名或身份放入介绍句后，练习把家人称呼与照片正确对应。"
+    },
+    {
+      "prerequisite": "ru.pep7a-identify-person-with-eto",
+      "unlocks": "ru.pep7a-vocabulary-distal-tot-and-introducing-eto",
+      "strength": "helpful",
+      "reason": "先熟悉「Это」用于首次介绍，再辨认名词前指点某一个对象的 тот。"
+    },
+    {
+      "prerequisite": "ru.pep7a-compare-unaccented-o-a-with-accented-vowels",
+      "unlocks": "ru.pep7a-listen-match-a-word-with-written-o",
+      "strength": "helpful",
+      "reason": "先区分听到的弱读和保留的拼写，再逐词核对字形中的 о。"
+    },
+    {
+      "prerequisite": "ru.pep7a-vowel-a-o-u-e-uppercase-lowercase",
+      "unlocks": "ru.pep7a-listen-order-four-vowel-sounds",
+      "strength": "helpful",
+      "reason": "用认识的元音字形去记录顺序，再回听核对替换了哪一个元音。"
+    },
+    {
+      "prerequisite": "ru.pep7a-consonant-m-n-t-p-printed-pairs",
+      "unlocks": "ru.pep7a-listen-initial-consonants-m-n-t-p",
+      "strength": "helpful",
+      "reason": "认出字形后，再用词首的实际辅音判断该选哪个字母。"
+    },
+    {
+      "prerequisite": "ru.pep7a-connect-parallel-information-with-a",
+      "unlocks": "ru.pep7a-listen-match-person-to-near-or-far",
+      "strength": "helpful",
+      "reason": "能读懂并列分句后，在音频中找到连接部分并正确追踪两个人。"
+    },
+    {
+      "prerequisite": "ru.pep7a-identify-person-with-eto",
+      "unlocks": "ru.pep7a-recognize-au-as-calling-someone",
+      "strength": "helpful",
+      "reason": "先能识别一个人的姓名，再观察呼叫场景中说话人想让谁回应。"
+    },
+    {
+      "prerequisite": "ru.pep7a-choose-tut-tam-from-speakers-position",
+      "unlocks": "ru.pep7a-read-location-with-u-and-person",
+      "strength": "helpful",
+      "reason": "由「在这里、在那里」的相对位置表达过渡到说明人在谁那里。"
+    },
+    {
+      "prerequisite": "ja.recognize-matching-kana-rows",
+      "unlocks": "ru.pep7a-vowel-a-o-u-e-uppercase-lowercase",
+      "strength": "helpful",
+      "reason": "沿用配对两种字形表示同一单位的方法，辨认俄语元音的大小写。"
+    },
+    {
+      "prerequisite": "arts.keep-a-shared-pulse-in-a-simple-ensemble",
+      "unlocks": "ru.pep7a-rhythm-match-number-of-syllables-and-stress",
+      "strength": "helpful",
+      "reason": "用对齐拍点的方法记录每个俄语音节，再标记哪一拍承载重音。"
+    },
+    {
+      "prerequisite": "it.structure-collected-observations-as-comparable-rows",
+      "unlocks": "ru.pep7a-listen-match-person-to-near-or-far",
+      "strength": "helpful",
+      "reason": "用姓名和地点两列分别记录所听信息，再逐人核对所在位置。"
+    },
+    {
+      "prerequisite": "geography.map-orientation-arrow",
+      "unlocks": "ru.pep7a-choose-tut-tam-from-speakers-position",
+      "strength": "helpful",
+      "reason": "先确定谁在观察及参照位置，再判断俄语的这里和那里分别指哪里。"
+    },
+    {
+      "prerequisite": "ru.hear-stressed-syllable-in-familiar-words",
+      "unlocks": "ru.pep7a-compare-unaccented-o-a-with-accented-vowels",
+      "strength": "helpful",
+      "reason": "听出给定单词重读的音节后，再核对其他位置的 о 和 а 如何弱化。"
+    },
+    {
+      "prerequisite": "ru.pep7a-vowel-a-o-u-e-uppercase-lowercase",
+      "unlocks": "ru.pep7a-place-written-stress-over-vowel",
+      "strength": "helpful",
+      "reason": "先辨认字母的元音类别，再把书面重音符号放在相应元音上。"
     }
   ],
   "questions": [
@@ -2207,6 +3080,644 @@
         "На следующей неделе снова посчитаем опоздания по тому же правилу.",
         "Больше ничего не будем записывать, но результат будет лучше.",
         "Следующий урок перенесём без дальнейшего сравнения."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ru.pep7a-alphabet-sort-vowels-consonants-signs.basic",
+      "topic": "ru.pep7a-alphabet-sort-vowels-consonants-signs",
+      "prompt": "下面哪组三项依次是元音字母、辅音字母和不单独发音的符号？",
+      "hint": "逐一核对三个位置的类别。",
+      "feedback": "у 是元音字母，м 是辅音字母，ъ 不单独表示一个声音。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "у、м、ъ",
+        "м、у、ъ",
+        "у、ъ、м"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ru.pep7a-alphabet-sort-vowels-consonants-signs.transfer",
+      "topic": "ru.pep7a-alphabet-sort-vowels-consonants-signs",
+      "prompt": "整理字母卡时，哪一组只包含两个不独立发音的符号？",
+      "hint": "别把形状相近的 ы 和 ь 放在同一组。",
+      "feedback": "ъ 和 ь 都没有自己的音；ы 是元音字母，й 是辅音字母。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "ы、ь",
+        "ъ、ь",
+        "ь、й"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ru.pep7a-vowel-a-o-u-e-uppercase-lowercase.basic",
+      "topic": "ru.pep7a-vowel-a-o-u-e-uppercase-lowercase",
+      "prompt": "按 А、Э、О、У 的顺序，哪一组小写正确？",
+      "hint": "对照片上的形状与顺序。",
+      "feedback": "Э 对应 э，О 对应 о；大写与小写一一对应。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "а、е、о、у",
+        "а、э、о、у",
+        "о、э、а、у"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ru.pep7a-vowel-a-o-u-e-uppercase-lowercase.transfer",
+      "topic": "ru.pep7a-vowel-a-o-u-e-uppercase-lowercase",
+      "prompt": "同伴提交「Эа」当作一个字母的大小写。应怎样修正？",
+      "hint": "左边的大写给出了要保留的字母。",
+      "feedback": "Э 和 э 是同一个字母的大小写。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Еэ",
+        "Эу",
+        "Ээ"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ru.pep7a-consonant-m-n-t-p-printed-pairs.basic",
+      "topic": "ru.pep7a-consonant-m-n-t-p-printed-pairs",
+      "prompt": "把「П Т Н М」改为俄语小写，哪组字母顺序相同？",
+      "hint": "先认清 П 和 Т 的不同形状。",
+      "feedback": "逐个改写得到 п、т、н、м，位置保持一致。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "т п н м",
+        "п м н т",
+        "п т н м"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ru.pep7a-consonant-m-n-t-p-printed-pairs.transfer",
+      "topic": "ru.pep7a-consonant-m-n-t-p-printed-pairs",
+      "prompt": "要给俄罗斯名字「Ната」另印全小写练习卡，首字母应用哪个俄语印刷体？",
+      "hint": "看原名字的第一个字母。",
+      "feedback": "印刷体 Н 的小写对应 н。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "н",
+        "п",
+        "т"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ru.pep7a-count-syllables-by-vowel-letter.basic",
+      "topic": "ru.pep7a-count-syllables-by-vowel-letter",
+      "prompt": "「туман」有几个音节？",
+      "hint": "先找出每个元音字母。",
+      "feedback": "туман 的元音是 у 和 а，有两个核心。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "2 个",
+        "1 个",
+        "3 个"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ru.pep7a-count-syllables-by-vowel-letter.transfer",
+      "topic": "ru.pep7a-count-syllables-by-vowel-letter",
+      "prompt": "辨认「музыка」的音节数，哪条记录能复核？",
+      "hint": "不要漏看词末的 а。",
+      "feedback": "音节数来自 у、ы、а 三个元音，不依据辅音数量。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "м、з、к 共三个辅音，所以是三个音节。",
+        "у、ы、а 共三个元音，三个音节。",
+        "у、ы 共两个元音，所以是两个音节。"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ru.pep7a-place-written-stress-over-vowel.basic",
+      "topic": "ru.pep7a-place-written-stress-over-vowel",
+      "prompt": "老师说「лампа」重读第一音节。哪张学习卡标注正确？",
+      "hint": "顺着词形从左到右找到第一个元音。",
+      "feedback": "第一音节的 а 应标重音。第二个 а 对应后一个音节。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "卡片 А · лампа́",
+        "卡片 Б · ла́мпа",
+        "卡片 В · ла̇мпа́"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ru.pep7a-place-written-stress-over-vowel.transfer",
+      "topic": "ru.pep7a-place-written-stress-over-vowel",
+      "prompt": "拼成「пано́ра́ма」的同学误加了两个重音，词典给出的重音落在 ра。依照课堂记号应怎样改？",
+      "hint": "定位所给音节 ра 对应的俄语字母。",
+      "feedback": "ра 中的 а 是指定重读元音。按这个练习要求只保留该处记号。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "卡片 А · пано́ра́ма",
+        "卡片 Б · панорама́",
+        "卡片 В · панора́ма"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ru.pep7a-compare-unaccented-o-a-with-accented-vowels.basic",
+      "topic": "ru.pep7a-compare-unaccented-o-a-with-accented-vowels",
+      "prompt": "「вода́」中，哪一个元音要特别留意弱化？",
+      "hint": "在字形上先找重音记号。",
+      "feedback": "а 上有重音符号，前面的 о 位于非重读音节。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "第二个音节里的 а",
+        "两个元音都作为重读元音",
+        "第一个字母 о 所对应的元音"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ru.pep7a-compare-unaccented-o-a-with-accented-vowels.transfer",
+      "topic": "ru.pep7a-compare-unaccented-o-a-with-accented-vowels",
+      "prompt": "同伴将「молоко́」里的三个 о 都按重读的音值读。练习重点是什么？",
+      "hint": "把词的拼写、重音位置与实际读法分开。",
+      "feedback": "最后一个 о 有重音，其余元音需按非重读位置练习，拼写保持原样。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "保留最后一个 о 的重读，前两个 о 处于非重读位置。",
+        "把第一个 о 改成重读并省略后两个元音。",
+        "按听到的弱化把拼写中的三个 о 都改写成 а。"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ru.pep7a-rhythm-match-number-of-syllables-and-stress.basic",
+      "topic": "ru.pep7a-rhythm-match-number-of-syllables-and-stress",
+      "prompt": "把「маши́на」记作节拍，按顺序是哪一种？",
+      "hint": "先数三拍，再找中间的重音。",
+      "feedback": "这个词有三个音节，第二个音节的 и 带重音。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "弱、强、弱",
+        "强、弱、弱",
+        "弱、弱、强"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ru.pep7a-rhythm-match-number-of-syllables-and-stress.transfer",
+      "topic": "ru.pep7a-rhythm-match-number-of-syllables-and-stress",
+      "prompt": "「молоко́」和「рабо́та」都记为三拍，哪条比较正确？",
+      "hint": "按每个例词上给出的符号判读。",
+      "feedback": "总拍数和重读位置是两个独立信息。молоко́ 的末拍强，рабо́та 的中间拍强。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "两项均第一拍强。",
+        "「молоко́」是第三拍强，「рабо́та」是第二拍强。",
+        "节拍数相同，所以重音位置必定相同。"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ru.pep7a-capitalize-and-space-in-naming-sentence.basic",
+      "topic": "ru.pep7a-capitalize-and-space-in-naming-sentence",
+      "prompt": "同学指着照片介绍奥莉娅。哪一条便签的大小写和空格正确？",
+      "hint": "检查两个词各自的首字母和词界。",
+      "feedback": "句首 Это 的 Э 大写；人名 Оля 的 О 大写；两个词之间空开。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "便签 А · это Оля.",
+        "便签 Б · Это Оля.",
+        "便签 В · Этооля."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ru.pep7a-capitalize-and-space-in-naming-sentence.transfer",
+      "topic": "ru.pep7a-capitalize-and-space-in-naming-sentence",
+      "prompt": "便签上写了「оля там.」，怎样只修正大小写和词界？",
+      "hint": "保留原意和原来的两个词。",
+      "feedback": "句首的人名写 Оля，普通副词 там 保持小写，两词分开。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "便签 А · ОляТам.",
+        "便签 Б · оля Там.",
+        "便签 В · Оля там."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ru.pep7a-neutral-declarative-ik-one-fall.basic",
+      "topic": "ru.pep7a-neutral-declarative-ik-one-fall",
+      "prompt": "向同伴平静说明「Лена тут.」，用本课的调型 1 时，主要信息处的音高应怎样变化？",
+      "hint": "场景是平静告知一件事。",
+      "feedback": "调型 1 常用于中性陈述，调心附近音高下降。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "突然上升并保持高音",
+        "每个音节都等高",
+        "向下降"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ru.pep7a-neutral-declarative-ik-one-fall.transfer",
+      "topic": "ru.pep7a-neutral-declarative-ik-one-fall",
+      "prompt": "两位同学读同一陈述句。甲的调心在突出音节并逐渐下降；乙在同位置明显上扬。谁的调型记录符合本课的调型 1？",
+      "hint": "只比较调心处的音高方向。",
+      "feedback": "甲的音高方向符合教材归纳的调型 1。实际朗读由同伴或教师结合语音复核。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "甲",
+        "乙",
+        "两种都符合本课的调型 1"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ru.pep7a-identify-person-with-eto.basic",
+      "topic": "ru.pep7a-identify-person-with-eto",
+      "prompt": "指着照片，哪一句适合介绍这是一位叫 Саша 的同学？",
+      "hint": "问句要求回答「这是谁」。",
+      "feedback": "Это Саша. 给出所指人物的姓名；另两句给出某人所在的位置。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Это Саша.",
+        "Саша там.",
+        "Она тут."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ru.pep7a-identify-person-with-eto.transfer",
+      "topic": "ru.pep7a-identify-person-with-eto",
+      "prompt": "在两张照片中介绍第一张是 Коля，第二张是 Оля。怎样把两个人分别指给听众？",
+      "hint": "检查选项是否给出了两次人物介绍。",
+      "feedback": "两个「это」分别指向照片，后面的姓名完成介绍。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Коля там, а Оля тут.",
+        "Это Коля, а это Оля.",
+        "Он тут, а она там."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ru.pep7a-track-on-ona-after-named-person.basic",
+      "topic": "ru.pep7a-track-on-ona-after-named-person",
+      "prompt": "介绍一位叫 Оля 的女同学后，哪句话可以继续说她在这儿？",
+      "hint": "要同时核对代词和地点。",
+      "feedback": "она 指前面介绍的女同学，тут 表示在这里。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Он тут.",
+        "Она тут.",
+        "Она там."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ru.pep7a-track-on-ona-after-named-person.transfer",
+      "topic": "ru.pep7a-track-on-ona-after-named-person",
+      "prompt": "「Это дедушка Пётр. Он там.」中的 Он 指谁？",
+      "hint": "先找出前一句明确说出的对象。",
+      "feedback": "第二句的 Он 承接前一句介绍的男性 Пётр。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "讲话者自己",
+        "文本没有提到的人",
+        "刚介绍的 Пётр"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ru.pep7a-choose-tut-tam-from-speakers-position.basic",
+      "topic": "ru.pep7a-choose-tut-tam-from-speakers-position",
+      "prompt": "你在教室门口，指身旁的 Олег 说他在这里。哪句符合？",
+      "hint": "从说话者的视角判断远近。",
+      "feedback": "身边的位置用 тут；只说 «Это Олег» 可认人，未说明他在什么位置。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Олег там.",
+        "Это Олег.",
+        "Олег тут."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ru.pep7a-choose-tut-tam-from-speakers-position.transfer",
+      "topic": "ru.pep7a-choose-tut-tam-from-speakers-position",
+      "prompt": "同伴站在甲展台，他说 «Наташа там.»，同时指向乙展台。记录哪项？",
+      "hint": "用手势提供的方向确定「那里」是哪一处。",
+      "feedback": "там 对应说话人指向的那个位置。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Наташа 在乙展台。",
+        "Наташа 在甲展台。",
+        "说话人已经到了乙展台。"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ru.pep7a-connect-parallel-information-with-a.basic",
+      "topic": "ru.pep7a-connect-parallel-information-with-a",
+      "prompt": "补全信息 «Ира тут, ___ Саша там.»，接下来仍在对照两人的所在位置。",
+      "hint": "空格里需要连接前后两条信息的词。",
+      "feedback": "а 连接两个各有落点的分句。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "а",
+        "он",
+        "там"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ru.pep7a-connect-parallel-information-with-a.transfer",
+      "topic": "ru.pep7a-connect-parallel-information-with-a",
+      "prompt": "说话者先介绍小伊戈尔，接着指另一张照片介绍妮娜。哪句符合两项并列介绍？",
+      "hint": "找保留两个人名并各自完成介绍的一句。",
+      "feedback": "а 引入并列的「这是妮娜」，保留了两个姓名和两次指示。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Это Игорь, она там.",
+        "Это Игорь, а это Нина.",
+        "Это Игорь, он тут."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ru.pep7a-vocabulary-parents-mama-papa.basic",
+      "topic": "ru.pep7a-vocabulary-parents-mama-papa",
+      "prompt": "介绍父亲的照片，哪条词卡对应？",
+      "hint": "先确定照片中要介绍的是哪位家人。",
+      "feedback": "па́па 对应爸爸。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "ма́ма",
+        "па́па",
+        "тот"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ru.pep7a-vocabulary-parents-mama-papa.transfer",
+      "topic": "ru.pep7a-vocabulary-parents-mama-papa",
+      "prompt": "在相册中先介绍妈妈，接着介绍爸爸。按顺序使用哪两个词？",
+      "hint": "题目要家人词汇及两个位置的顺序。",
+      "feedback": "两张照片依次配上妈妈和爸爸的称呼。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "па́па，ма́ма",
+        "она́，тот",
+        "ма́ма，па́па"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ru.pep7a-vocabulary-distal-tot-and-introducing-eto.basic",
+      "topic": "ru.pep7a-vocabulary-distal-tot-and-introducing-eto",
+      "prompt": "Вы стоите у окна。近处和远处各有一座房子，想说「远处的那座房子」时在 «___ дом» 填什么？",
+      "hint": "空格在名词前，要求指出某个对象。",
+      "feedback": "«тот дом» 指被选出来的那座房子。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "тут",
+        "он",
+        "тот"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ru.pep7a-vocabulary-distal-tot-and-introducing-eto.transfer",
+      "topic": "ru.pep7a-vocabulary-distal-tot-and-introducing-eto",
+      "prompt": "«Это школьный двор.» 和 «тот двор» 分别起什么作用？",
+      "hint": "比较一整句介绍与名词前的限定。",
+      "feedback": "Это 引入所指对象，тот 放在名词前可指出较远或前面提到的那个。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "前者引入所指是什么，后者在几个院子里指那个院子。",
+        "前者指陈述者位置，后者问人的姓名。",
+        "两个表达都只说「在这里」。"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ru.pep7a-listen-match-a-word-with-written-o.basic",
+      "topic": "ru.pep7a-listen-match-a-word-with-written-o",
+      "prompt": "从录音出现的词中，哪张词卡的拼写带有字母 о？",
+      "hint": "先辨认三个词的顺序，再看哪个词形有 о。",
+      "feedback": "第二个词是 дом，拼写中含有 о。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "дом",
+        "там",
+        "мама"
+      ],
+      "correct": 0,
+      "audio": "ru-pep7a-listen-match-a-word-with-written-o-basic.wav"
+    },
+    {
+      "id": "ru.pep7a-listen-match-a-word-with-written-o.transfer",
+      "topic": "ru.pep7a-listen-match-a-word-with-written-o",
+      "prompt": "听三词并核对拼写，哪个词写有 о？",
+      "hint": "不要因第一个元音较弱而把它从词形中删掉。",
+      "feedback": "末项是 потом，书面有两个 о，第一个处于非重读音节。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "утка",
+        "потом",
+        "папа"
+      ],
+      "correct": 1,
+      "audio": "ru-pep7a-listen-match-a-word-with-written-o-transfer.wav"
+    },
+    {
+      "id": "ru.pep7a-listen-order-four-vowel-sounds.basic",
+      "topic": "ru.pep7a-listen-order-four-vowel-sounds",
+      "prompt": "短录音中三个元音出现的顺序是什么？",
+      "hint": "每处停顿后记一个字母，不要把第二和第三个交换。",
+      "feedback": "实际顺序是 а、у、о。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "у、а、о",
+        "а、у、о",
+        "а、о、у"
+      ],
+      "correct": 1,
+      "audio": "ru-pep7a-listen-order-four-vowel-sounds-basic.wav"
+    },
+    {
+      "id": "ru.pep7a-listen-order-four-vowel-sounds.transfer",
+      "topic": "ru.pep7a-listen-order-four-vowel-sounds",
+      "prompt": "听到的下一组元音按什么顺序出现？",
+      "hint": "先辨开首尾，再回听中间的一项。",
+      "feedback": "第一段是 э，接着是 о，最后是 у。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "у、о、э",
+        "э、у、о",
+        "э、о、у"
+      ],
+      "correct": 2,
+      "audio": "ru-pep7a-listen-order-four-vowel-sounds-transfer.wav"
+    },
+    {
+      "id": "ru.pep7a-listen-initial-consonants-m-n-t-p.basic",
+      "topic": "ru.pep7a-listen-initial-consonants-m-n-t-p",
+      "prompt": "两个词开头的辅音依次是哪个？",
+      "hint": "听每个词刚开始的声音。",
+      "feedback": "先听到 мост 的 м，接着 нос 以 н 开头。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "н、м",
+        "т、п",
+        "м、н"
+      ],
+      "correct": 2,
+      "audio": "ru-pep7a-listen-initial-consonants-m-n-t-p-basic.wav"
+    },
+    {
+      "id": "ru.pep7a-listen-initial-consonants-m-n-t-p.transfer",
+      "topic": "ru.pep7a-listen-initial-consonants-m-n-t-p",
+      "prompt": "另一组中两个词开头的辅音依次是什么？",
+      "hint": "只听词首，不数后面的元音。",
+      "feedback": "ток 从 т 开始，пух 从 п 开始。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "т、п",
+        "п、т",
+        "м、н"
+      ],
+      "correct": 0,
+      "audio": "ru-pep7a-listen-initial-consonants-m-n-t-p-transfer.wav"
+    },
+    {
+      "id": "ru.pep7a-listen-match-person-to-near-or-far.basic",
+      "topic": "ru.pep7a-listen-match-person-to-near-or-far",
+      "prompt": "按录音内容，哪条位置记录准确？",
+      "hint": "记下第一个姓名后紧跟的地点词。",
+      "feedback": "Нина 后的 тут 说明她在这里，Олег 后的 там 指那里。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "妮娜在这儿，奥列格在那儿。",
+        "奥列格在这儿，妮娜在那儿。",
+        "妮娜和奥列格都在这儿。"
+      ],
+      "correct": 0,
+      "audio": "ru-pep7a-listen-match-person-to-near-or-far-basic.wav"
+    },
+    {
+      "id": "ru.pep7a-listen-match-person-to-near-or-far.transfer",
+      "topic": "ru.pep7a-listen-match-person-to-near-or-far",
+      "prompt": "两个人的位置应怎样填写？",
+      "hint": "听出 Она 对应前面哪一个人。",
+      "feedback": "先介绍的是 Вера，Она 回指她；另一句的 тут 指伊戈尔在这里。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "薇拉在这儿，伊戈尔在那儿。",
+        "薇拉在那儿，伊戈尔在这儿。",
+        "只有伊戈尔的位置被提到。"
+      ],
+      "correct": 1,
+      "audio": "ru-pep7a-listen-match-person-to-near-or-far-transfer.wav"
+    },
+    {
+      "id": "ru.pep7a-recognize-au-as-calling-someone.basic",
+      "topic": "ru.pep7a-recognize-au-as-calling-someone",
+      "prompt": "在室内游戏里看不见同伴，想让对方听见并回应，哪一句适合这个场景？",
+      "hint": "看说话者是呼叫对方、告别还是给别人介绍。",
+      "feedback": "«Ау!» 用来向暂时看不见的人发出呼唤。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "До свидания, Лена!",
+        "Ау, Лена!",
+        "Это Лена."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ru.pep7a-recognize-au-as-calling-someone.transfer",
+      "topic": "ru.pep7a-recognize-au-as-calling-someone",
+      "prompt": "听见同伴隔着屏风喊 «Ау, Ира!»。他想做什么？",
+      "hint": "把名字和前面的呼唤声合起来理解。",
+      "feedback": "称呼 «Ира» 说明呼唤的对象，«Ау!» 表示需要对方注意并回应。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "宣布伊拉已经离开。",
+        "介绍自己就叫伊拉。",
+        "呼叫伊拉并希望她作出回应。"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ru.pep7a-read-location-with-u-and-person.basic",
+      "topic": "ru.pep7a-read-location-with-u-and-person",
+      "prompt": "接待者说 «Папа у Оли.»。他给出的位置信息是什么？",
+      "hint": "用 «у» 找位置提示。",
+      "feedback": "Папа 是被问到的人，у Оли 给出了所在位置。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "奥莉娅在爸爸那里。",
+        "两个人都和说话者在一起。",
+        "爸爸在奥莉娅那里。"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ru.pep7a-read-location-with-u-and-person.transfer",
+      "topic": "ru.pep7a-read-location-with-u-and-person",
+      "prompt": "名牌写着 «Нина у Веры.»。下面哪项与名牌一致？",
+      "hint": "分清句首所说的人和 у 后面的名称。",
+      "feedback": "先说的是妮娜；у 后面的 Веры 表示她所在的是薇拉那儿。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "妮娜在薇拉那里。",
+        "薇拉在妮娜那里。",
+        "妮娜在这里，薇拉在那里。"
       ],
       "correct": 0
     }

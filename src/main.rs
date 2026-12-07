@@ -29,6 +29,8 @@ async fn main() -> Result<()> {
             let japanese_grade8 = languages::check_japanese_grade8(&graph)?;
             let japanese_grade9 = languages::check_japanese_grade9(&graph)?;
             let japanese_senior_required1 = languages::check_japanese_senior_required1(&graph)?;
+            let (russian_grade7_upper, russian_listening, russian_words) =
+                languages::check_russian_grade7_upper(&graph)?;
             let chinese_teaching_guidance = standards::chinese_teaching_guidance()?;
             let [
                 chinese_primary_grade1_upper,
@@ -224,6 +226,9 @@ async fn main() -> Result<()> {
             println!(
                 "人教版高中日语必修第一册课内生词：{} 张词表、{} 个词项有课内原页",
                 japanese_senior_required1.wordlists, japanese_senior_required1.vocabulary
+            );
+            println!(
+                "人教版七年级上册俄语：第 1 课 {russian_grade7_upper} 个选练入口、{russian_listening} 个听辨知识点、{russian_words} 个课内词项"
             );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"

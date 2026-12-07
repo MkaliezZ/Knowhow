@@ -13,6 +13,8 @@ pub const JAPANESE_GRADE9_GUIDANCE: &str =
     include_str!("../content/practice/japanese-pep-grade9.json");
 pub const JAPANESE_SENIOR_REQUIRED1_GUIDANCE: &str =
     include_str!("../content/practice/japanese-pep-senior-required1.json");
+pub const RUSSIAN_GRADE7_UPPER_GUIDANCE: &str =
+    include_str!("../content/practice/russian-pep-grade7-upper.json");
 
 const JAPANESE_PEP_EDITION: &str = "人教版义务教育日语（2022年课标修订）";
 const JAPANESE_GRADE7_VOLUME: &str = "七年级全一册";
@@ -24,6 +26,10 @@ const JAPANESE_GRADE9_SOURCE: &str = "ja-pep-grade9";
 const JAPANESE_SENIOR_PEP_EDITION: &str = "人教版普通高中日语";
 const JAPANESE_SENIOR_REQUIRED1_VOLUME: &str = "必修第一册";
 const JAPANESE_SENIOR_REQUIRED1_SOURCE: &str = "ja-pep-senior-required1";
+const RUSSIAN_PEP_EDITION: &str = "人教版义务教育俄语（2022年课标修订）";
+const RUSSIAN_GRADE7_UPPER_VOLUME: &str = "七年级上册";
+const RUSSIAN_GRADE7_UPPER_SOURCE: &str = "ru-pep-grade7-upper";
+const RUSSIAN_GRADE7_UPPER_BOOK_ID: &str = "920b02e2-b783-d924-0ee8-24f4e76989eb";
 
 const PRIMARY: (&str, &str, &[u8]) = ("primary", "小学", &[5, 6]);
 const JUNIOR: (&str, &str, &[u8]) = ("junior", "初中", &[7, 8, 9]);
@@ -81,7 +87,7 @@ struct JapaneseTextbookSection {
     printed_page: u16,
     activity: String,
     evidence: String,
-    topics: Vec<JapaneseTextbookTopic>,
+    topics: Vec<TextbookTopic>,
     #[serde(default)]
     appendix_items: Vec<JapaneseAppendixItem>,
     #[serde(default)]
@@ -99,7 +105,7 @@ struct JapaneseTextbookSection {
 }
 
 #[derive(Deserialize)]
-struct JapaneseTextbookTopic {
+struct TextbookTopic {
     id: String,
     printed_page: u16,
 }
@@ -132,7 +138,7 @@ struct JapaneseLessonListening {
 #[derive(Deserialize)]
 struct JapaneseAppendixItem {
     #[serde(flatten)]
-    topic: JapaneseTextbookTopic,
+    topic: TextbookTopic,
     chapter: String,
     row: u8,
 }
@@ -140,7 +146,7 @@ struct JapaneseAppendixItem {
 #[derive(Deserialize)]
 struct JapaneseVocabularyItem {
     #[serde(flatten)]
-    topic: JapaneseTextbookTopic,
+    topic: TextbookTopic,
     row: u8,
     column: Option<u8>,
     reading: String,
@@ -183,7 +189,7 @@ struct JapaneseAppendixGroup {
 #[derive(Deserialize)]
 struct JapaneseAppendixGroupItem {
     #[serde(flatten)]
-    topic: JapaneseTextbookTopic,
+    topic: TextbookTopic,
     item: u8,
     source_item: Option<String>,
     criterion: Option<String>,
@@ -239,6 +245,43 @@ pub struct JapaneseSeniorRequired1Coverage {
     pub listening_items: usize,
     pub wordlists: usize,
     pub vocabulary: usize,
+}
+
+#[derive(Deserialize)]
+struct RussianGrade7Upper {
+    edition: String,
+    volume: String,
+    reference: String,
+    image_offset: u16,
+    page_images: BTreeMap<u16, String>,
+    sections: Vec<RussianTextbookSection>,
+}
+
+#[derive(Deserialize)]
+struct RussianTextbookSection {
+    chapter: String,
+    unit: String,
+    printed_pages: [u16; 2],
+    activity: String,
+    evidence: String,
+    topics: Vec<TextbookTopic>,
+    classroom_exercises: Vec<RussianExercise>,
+    after_class: Vec<RussianExercise>,
+    lesson_vocabulary: Vec<RussianLessonTerm>,
+}
+
+#[derive(Deserialize)]
+struct RussianExercise {
+    number: u8,
+    printed_page: u16,
+    topics: Vec<String>,
+}
+
+#[derive(Deserialize)]
+struct RussianLessonTerm {
+    printed_page: u16,
+    word: String,
+    topic: String,
 }
 
 fn japanese_vocabulary_lesson(code: &str) -> Option<String> {
@@ -1821,7 +1864,7 @@ pub fn check_japanese_senior_required1(graph: &Catalog) -> Result<JapaneseSenior
                 && section.lesson_listening.len() == listening[i].len(),
             "invalid Japanese senior required volume 1 chapter: {chapter}"
         );
-        let mut register_placement = |entry: &JapaneseTextbookTopic, placement: &str| {
+        let mut register_placement = |entry: &TextbookTopic, placement: &str| {
             let id = entry.id.as_str();
             let page = entry.printed_page;
             let topic = graph
@@ -2021,6 +2064,134 @@ pub fn check_japanese_senior_required1(graph: &Catalog) -> Result<JapaneseSenior
     Ok(coverage)
 }
 
+pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usize)> {
+    let book: RussianGrade7Upper = serde_json::from_str(RUSSIAN_GRADE7_UPPER_GUIDANCE)?;
+    let source = graph
+        .sources
+        .get(RUSSIAN_GRADE7_UPPER_SOURCE)
+        .context("missing Russian Grade 7 source")?;
+    ensure!(
+        book.edition == RUSSIAN_PEP_EDITION
+            && book.volume == RUSSIAN_GRADE7_UPPER_VOLUME
+            && book.reference == source.url
+            && book.image_offset == 7
+            && book.page_images.keys().copied().eq(1..=9),
+        "invalid Russian Grade 7 upper volume source"
+    );
+    let [lesson] = book.sections.as_slice() else {
+        anyhow::bail!("expected the first Russian Grade 7 lesson");
+    };
+    ensure!(
+        lesson.chapter == "Уро́к 1"
+            && lesson.unit == "语音学习"
+            && lesson.printed_pages == [1, 9]
+            && !lesson.activity.trim().is_empty()
+            && !lesson.evidence.trim().is_empty()
+            && !lesson.topics.is_empty(),
+        "invalid Russian Grade 7 upper volume lesson"
+    );
+    let mut ids = BTreeSet::new();
+    let mut listening = 0;
+    for entry in &lesson.topics {
+        let id = entry.id.as_str();
+        let topic = graph
+            .topics
+            .get(id)
+            .with_context(|| format!("unknown Russian textbook topic {id}"))?;
+        let page = entry.printed_page;
+        let path = book
+            .page_images
+            .get(&page)
+            .context("missing Russian textbook source page")?;
+        let qids = graph.questions_for(id);
+        let [basic, transfer] = qids else {
+            anyhow::bail!("expected basic and transfer questions for Russian textbook topic {id}");
+        };
+        let (basic, transfer) = (&graph.questions[basic], &graph.questions[transfer]);
+        let is_listening =
+            topic.unit == "听辨" || id == "ru.hear-stressed-syllable-in-familiar-words";
+        let location = format!("印刷第 {page} 页");
+        ensure!(
+            [1, 2, 3].into_iter().any(|mirror| path.starts_with(&format!(
+                "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE7_UPPER_BOOK_ID}.t/"
+            )))
+                && path.ends_with(&format!("/transcode/image/{}.jpg", page + book.image_offset))
+                && ids.insert(id)
+                && topic.subject == "俄语"
+                && topic.grade == 7
+                && graph.prerequisites(id).next().is_some()
+                && !basic.transfer
+                && transfer.transfer
+                && basic.audio.is_some() == is_listening
+                && transfer.audio.is_some() == is_listening
+                && (!is_listening || basic.audio != transfer.audio)
+                && topic.editions.iter().any(|placement| {
+                    placement.name == book.edition
+                        && placement.volume == book.volume
+                        && placement.location == location
+                        && placement.grade == Some(7)
+                        && placement.grade_range.is_none()
+                        && placement.band.as_deref() == Some("初中")
+                        && placement.chapter.as_deref() == Some(&lesson.chapter)
+                        && placement.unit.as_deref() == Some(&lesson.unit)
+                        && placement.reference.as_deref() == Some(path)
+                        && placement.diagnostic_questions == qids
+                }),
+            "invalid Russian Grade 7 upper volume evidence for {id}"
+        );
+        listening += usize::from(is_listening);
+    }
+    for (groups, expected) in [
+        (
+            lesson.classroom_exercises.as_slice(),
+            &[3, 4, 4, 5, 6, 6, 6, 6, 7, 7, 8, 8, 8, 8][..],
+        ),
+        (lesson.after_class.as_slice(), &[9, 9, 9][..]),
+    ] {
+        ensure!(
+            groups
+                .iter()
+                .map(|g| g.printed_page)
+                .eq(expected.iter().copied())
+                && groups.iter().enumerate().all(|(i, g)| {
+                    usize::from(g.number) == i + 1
+                        && !g.topics.is_empty()
+                        && g.topics.iter().collect::<BTreeSet<_>>().len() == g.topics.len()
+                        && g.topics.iter().all(|id| ids.contains(id.as_str()))
+                }),
+            "invalid Russian Grade 7 upper volume exercise groups"
+        );
+    }
+    ensure!(
+        lesson
+            .lesson_vocabulary
+            .iter()
+            .map(|t| t.word.as_str())
+            .eq(["а", "ма́ма", "он", "она́", "па́па", "там", "тот", "тут", "э́то"])
+            && lesson
+                .lesson_vocabulary
+                .iter()
+                .all(|t| t.printed_page == 9 && ids.contains(t.topic.as_str())),
+        "invalid Russian Grade 7 upper volume vocabulary"
+    );
+    ensure!(
+        graph.topics.values().all(|topic| {
+            let placements = topic
+                .editions
+                .iter()
+                .filter(|e| e.name == book.edition && e.volume == book.volume)
+                .count();
+            if ids.contains(topic.id.as_str()) {
+                placements == 1
+            } else {
+                placements == 0 && topic.source != RUSSIAN_GRADE7_UPPER_SOURCE
+            }
+        }),
+        "unregistered Russian Grade 7 upper volume placement"
+    );
+    Ok((ids.len(), listening, lesson.lesson_vocabulary.len()))
+}
+
 pub fn check(graph: &Catalog) -> Result<(usize, usize)> {
     check_guide(graph, GUIDANCE, &[("ja", "日语"), ("ru", "俄语")])
 }
@@ -2076,6 +2247,14 @@ fn placement_matches(
         return false;
     }
     let Some(level) = course_level else {
+        if topic.subject == "俄语" {
+            return additional.iter().all(|e| {
+                topic.grade == 7
+                    && e.grade == Some(7)
+                    && e.name == RUSSIAN_PEP_EDITION
+                    && e.volume == RUSSIAN_GRADE7_UPPER_VOLUME
+            });
+        }
         return additional.iter().all(|placement| {
             topic.subject == "日语"
                 && matches!(
