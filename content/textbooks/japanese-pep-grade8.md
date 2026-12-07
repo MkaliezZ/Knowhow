@@ -1,6 +1,6 @@
 # 人教版八年级日语全一册
 
-国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及词汇附录的印刷页加 7 为书影序号。目前有 **1,526 个选练入口、575 个去重知识点、1,150 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
+国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及词汇附录的印刷页加 7 为书影序号。目前有 **1,614 个选练入口、628 个去重知识点、1,256 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
 
 ## 第一单元 多彩体验
 
@@ -58,6 +58,19 @@
 
 同写「種」的种子义「たね」与种类义「しゅ」分作两项，分别链接附录第 228 和 223 页。通过气温和汤的温度比较「暖かい」与「温かい」，通过举例和烹饪比较「挙げる」与「揚げる」。这些读音或写法相近的词各有独立题组，可从图谱互相查看。
 
+## 第三单元 责任担当
+
+三课与单元小结共 **88 个选练入口**，关联 **64 个去重知识点、128 道去重题**。其中新增 53 个知识点、106 道原创题、12 段合成录音及 65 条图谱关系，5 条跨学科。原书 15 个语法讲解条目均有练习。小结的第 143–144 页可以再次选练对应课次的同一套题。
+
+| 课次 | 印刷范围 | 可练内容 | 选练入口 |
+| --- | --- | --- | ---: |
+| 第 7 课 学校生活のマナー | [99–112 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/106.jpg) | 校园班会、道歉和补救、班规与倡议书。非过去简体、敬体与简体场合、「N中」「Sから」「Vないでください」。 | 16 |
+| 第 8 课 充実した実践活動 | [113–126 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/120.jpg) | 社会实践经历、参观报告结构、同伴反馈。过去简体、「Sと思う」「Nに沿って」「Vの・Aの・Sの」「Sでしょう」和动词连体形式。 | 19 |
+| 第 9 课 わたしたちの町 | [127–140 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/134.jpg) | 家乡变化、设施和使用对象、图注及期望。「Vている」的结果持续、「Sのだ」、「ずいぶん・かなり」及「Sだろう」。 | 16 |
+| 第三单元小结 | [141–148 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/148.jpg) | 校园倡议、实践报告及家乡手抄报的自评，简体四格、程度副词、助词与表达形式复习，志愿活动和造纸阅读、村庄调查听辨与报告。 | 37 |
+
+第 110、125、139、145、148 页设有新编听辨练习。学生可先读「窓が開いている」区分结果状态，再听问答辨认地点或原因，最后从村庄调查录音提取交通、住宅、公园和果园信息。 [录音制作与授权](../standards/japanese-russian.md)
+
 ## 待续原页
 
-第三、四单元始于第 99、149 页。录音文字、词汇表其余词项、语法项目、学习评价量规待逐项接入。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
+第三单元六张课内生词表位于印刷第 105、112、119、126、133、140 页。第四单元始于第 149 页。课内剩余词项及录音文字、附录词汇、语法和学习评价量规仍待逐项接入。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
