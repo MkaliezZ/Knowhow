@@ -496,6 +496,10 @@ pub struct RussianGrade9UpperCoverage {
     pub expressions: usize,
     pub cultural_figures: usize,
     pub literary_works: usize,
+    pub review_placements: usize,
+    pub glossary_words: usize,
+    pub glossary_forms: usize,
+    pub glossary_placements: usize,
 }
 
 struct RussianThematicLesson {
@@ -3770,7 +3774,7 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
             && book.image_offset == 7
             && book.page_images.is_empty()
             && book.transcribed_pages.is_empty()
-            && book.facsimile_pages.keys().copied().eq(1..=92)
+            && book.facsimile_pages.keys().copied().eq(1..=108)
             && book.facsimile_pages.iter().all(|(page, url)| {
                 [1, 2, 3].into_iter().any(|mirror| {
                     url == &format!(
@@ -3791,13 +3795,16 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
         check_russian_grade9_upper_leisure,
         check_russian_grade9_upper_shopping,
     ];
+    let [lessons @ .., review, glossary] = book.sections.as_slice() else {
+        anyhow::bail!("missing Russian Grade 9 upper review or glossary");
+    };
     ensure!(
-        book.sections.len() == checks.len(),
+        lessons.len() == checks.len(),
         "invalid number of Russian Grade 9 upper lessons"
     );
     let mut placements = RussianPlacements::new();
     let mut coverage = RussianGrade9UpperCoverage::default();
-    for (lesson, check) in book.sections.iter().zip(checks) {
+    for (lesson, check) in lessons.iter().zip(checks) {
         let (ids, listening) =
             check_russian_textbook_topics(graph, &book, lesson, 9, &mut placements)?;
         let report = check(lesson, &ids, listening)?;
@@ -3812,8 +3819,264 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
         coverage.cultural_figures += report.cultural_figures;
         coverage.literary_works += report.literary_works;
     }
+    let (ids, listening) = check_russian_textbook_topics(graph, &book, review, 9, &mut placements)?;
+    let (exercises, subitems) = check_russian_grade9_upper_review(review, &ids)?;
+    coverage.review_placements = review.topics.len();
+    coverage.listening += listening;
+    coverage.exercises += exercises;
+    coverage.subitems += subitems;
+    coverage.words += review.lesson_vocabulary.len();
+    check_russian_grade9_upper_glossary(&book.sections[..=lessons.len()], glossary)?;
+    check_russian_textbook_topics(graph, &book, glossary, 9, &mut placements)?;
+    coverage.glossary_words = glossary.appendix_vocabulary.len();
+    coverage.glossary_forms = glossary
+        .appendix_vocabulary
+        .iter()
+        .filter(|term| term.related_form.is_some())
+        .count();
+    coverage.glossary_placements = glossary.topics.len();
+    coverage.placements = placements.len();
     check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE9_UPPER_SOURCE, placements)?;
     Ok(coverage)
+}
+
+fn check_russian_grade9_upper_review(
+    review: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+) -> Result<(usize, usize)> {
+    let expected = RussianThematicLesson {
+        unit: "综合自测",
+        pages: [93, 102],
+        exercises: [&[]; 5],
+        grammar: &[],
+        vocabulary: &[
+            (
+                101,
+                &[
+                    "брю́ки",
+                    "дива́н",
+                    "до",
+                    "же́нщина",
+                    "изве́стный",
+                    "институ́т",
+                    "коро́ткий",
+                    "пе́ред",
+                    "похо́жий",
+                    "ра́но",
+                    "сад",
+                ],
+            ),
+            (102, &["село́", "сло́жный", "сосе́дка", "сре́дний", "столо́вая"]),
+        ],
+        elective_words: &[],
+        expressions: &[],
+    };
+    ensure!(
+        review.chapter == "Уро́к 7"
+            && review.unit == expected.unit
+            && review.printed_pages == expected.pages
+            && review.appendix_vocabulary.is_empty()
+            && review.phonetics_items.is_empty()
+            && review.numerals.is_empty()
+            && review.literary_works.is_empty()
+            && review.musical_works.is_empty()
+            && review.cultural_figures.is_empty()
+            && review.films.is_empty()
+            && review.supporting_references.is_empty()
+            && review
+                .topics
+                .iter()
+                .map(|entry| entry.printed_page)
+                .collect::<BTreeSet<_>>()
+                .into_iter()
+                .eq(93..=102),
+        "invalid Russian Grade 9 upper review section"
+    );
+    check_russian_thematic_lesson(review, &expected, ids)?;
+    for term in &review.lesson_vocabulary {
+        let (forms, related) = match term.word.as_str() {
+            "брю́ки" => ("брюк", None),
+            "дива́н" => ("дива́на|дива́ны", None),
+            "же́нщина" => ("же́нщины", None),
+            "изве́стный" => ("изве́стная|изве́стное|изве́стные", None),
+            "институ́т" => ("институ́та|институ́ты", None),
+            "коро́ткий" => ("коро́ткая|коро́ткое|коро́ткие", Some("ко́ротко")),
+            "похо́жий" => ("похо́жая|похо́жее|похо́жие", None),
+            "сад" => ("са́да|о са́де|в саду́|сады́", None),
+            "село́" => ("села́|сёла", None),
+            "сло́жный" => ("сло́жная|сло́жное|сло́жные", Some("сло́жно")),
+            "сосе́дка" => ("сосе́дки", None),
+            "сре́дний" => ("сре́дняя|сре́днее|сре́дние", None),
+            "столо́вая" => ("столо́вой|столо́вые", None),
+            _ => ("", None),
+        };
+        ensure!(
+            !term.thematic
+                && term.related_form.as_deref() == related
+                && term
+                    .inflected_forms
+                    .iter()
+                    .map(String::as_str)
+                    .eq(forms.split_terminator('|')),
+            "invalid Russian Grade 9 upper review vocabulary form {}",
+            term.word
+        );
+    }
+    check_russian_grade9_upper_review_groups(review, ids)
+}
+
+fn check_russian_grade9_upper_review_groups(
+    review: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+) -> Result<(usize, usize)> {
+    type ActivityPages = (u16, &'static [(u16, usize)]);
+    let groups: [(&str, &[ActivityPages]); 5] = [
+        (
+            "Прове́рьте, как вы зна́ете грамма́тику и ле́ксику.",
+            &[
+                (93, &[(93, 10), (94, 15), (95, 6)]),
+                (95, &[(95, 6)]),
+                (95, &[(95, 1), (96, 1)]),
+                (96, &[(96, 4)]),
+            ],
+        ),
+        (
+            "Прове́рьте, как вы уме́ете понима́ть на слух.",
+            &[(96, &[(96, 4)])],
+        ),
+        (
+            "Прове́рьте, как вы уме́ете говори́ть.",
+            &[(97, &[]), (97, &[(97, 7)])],
+        ),
+        (
+            "Прове́рьте, как вы уме́ете чита́ть.",
+            &[(98, &[(98, 3)]), (98, &[(99, 1), (100, 2)])],
+        ),
+        (
+            "Прове́рьте, как вы уме́ете писа́ть.",
+            &[(100, &[(100, 3)]), (101, &[(101, 3)])],
+        ),
+    ];
+    ensure!(
+        review.review_groups.len() == groups.len(),
+        "missing Russian Grade 9 upper review groups"
+    );
+    let (mut exercises, mut parts) = (0, 0);
+    for (group_index, (group, (title, inventory))) in
+        review.review_groups.iter().zip(groups).enumerate()
+    {
+        let pages: Vec<_> = inventory.iter().map(|(page, _)| *page).collect();
+        ensure!(
+            group.title == title && russian_exercises_match(&group.exercises, &pages, ids),
+            "invalid Russian Grade 9 upper review group {title}"
+        );
+        for (exercise, (_, pages)) in group.exercises.iter().zip(inventory) {
+            let number = exercise.number;
+            let slots = matches!((group_index, number), (2, 1) | (4, 1 | 2)).then_some(1);
+            ensure!(
+                russian_subitems_match(exercise, pages, review) && exercise.response_slots == slots,
+                "invalid Russian Grade 9 upper review exercise {title} {number}"
+            );
+            for part in &exercise.subitems {
+                let label = (group_index == 4 && number == 2).then(|| format!("{})", part.number));
+                let part_slots = match (group_index, number, part.number) {
+                    (0, 1, 5 | 7 | 10 | 11 | 24) | (0, 3, 1) => Some(2),
+                    (0, 1, 21) | (0, 3, 2) => Some(3),
+                    (2, 2, _) | (3, 2, 2) => Some(1),
+                    _ => None,
+                };
+                let nested: &[(u16, usize)] = match (group_index, number, part.number) {
+                    (3, 2, 1) => &[(99, 2), (100, 3)],
+                    (3, 2, 3) => &[(100, 2)],
+                    _ => &[],
+                };
+                ensure!(
+                    part.printed_label == label
+                        && part.response_slots == part_slots
+                        && russian_exercise_parts_match(
+                            &part.subitems,
+                            nested,
+                            &exercise.topics,
+                            review,
+                        )
+                        && part.subitems.iter().all(|child| {
+                            child.printed_label.as_deref() == Some(&format!("({})", child.number))
+                                && child.response_slots.is_none()
+                                && child.subitems.is_empty()
+                        }),
+                    "invalid Russian Grade 9 upper review part {title} {number}.{}",
+                    part.number
+                );
+                parts += 1 + part.subitems.len();
+            }
+        }
+        exercises += inventory.len();
+    }
+    Ok((exercises, parts))
+}
+
+fn check_russian_grade9_upper_glossary(
+    lessons: &[RussianTextbookSection],
+    glossary: &RussianTextbookSection,
+) -> Result<()> {
+    check_russian_appendix_section(glossary, "词汇表", "书后词汇表", [103, 108])?;
+    check_russian_glossary(
+        lessons,
+        glossary,
+        &[
+            (103, 31),
+            (104, 26),
+            (105, 33),
+            (106, 36),
+            (107, 29),
+            (108, 25),
+        ],
+        &[
+            ("гро́мкий", "гро́мко"),
+            ("лёгкий", "легко́"),
+            ("самостоя́тельный", "самостоя́тельно"),
+            ("прекра́сный", "прекра́сно"),
+            ("стара́тельный", "стара́тельно"),
+            ("свобо́дный", "свобо́дно"),
+            ("отли́чный", "отли́чно"),
+            ("коро́ткий", "ко́ротко"),
+            ("сло́жный", "сло́жно"),
+        ],
+        |word| word,
+    )?;
+    let thematic = [
+        ("Вели́кий шёлковый путь", 1),
+        ("вести́ себя́", 1),
+        ("во́ля", 5),
+        ("двор", 5),
+        ("запла́кать", 6),
+        ("кото́рый", 5),
+        ("лы́жи", 4),
+        ("марабу́", 3),
+        ("моби́льный", 1),
+        ("Национа́льный музе́й Кита́я", 3),
+        ("нача́ло", 1),
+        ("отве́т", 1),
+        ("поду́мать", 4),
+        ("поку́пка", 6),
+        ("Столи́чный музе́й", 3),
+        ("удо́бно", 1),
+    ];
+    ensure!(
+        glossary
+            .appendix_vocabulary
+            .iter()
+            .filter(|term| term.thematic)
+            .map(|term| (term.word.as_str(), term.lesson, term.printed_page))
+            .eq(thematic.map(|(word, lesson)| (word, lesson, 108)))
+            && glossary.appendix_vocabulary.iter().all(|term| {
+                term.related_form
+                    .as_ref()
+                    .is_none_or(|form| form.topic == term.topic)
+            }),
+        "incomplete Russian Grade 9 upper glossary thematic and related-form placements"
+    );
+    Ok(())
 }
 
 fn check_russian_grade9_upper_shopping(
@@ -3969,6 +4232,7 @@ fn check_russian_grade9_upper_shopping(
         expressions: lesson.everyday_expressions.len(),
         cultural_figures: lesson.cultural_figures.len(),
         literary_works: lesson.literary_works.len(),
+        ..Default::default()
     })
 }
 
@@ -5124,6 +5388,7 @@ fn check_russian_grade9_upper_celebrations(
         expressions: lesson.everyday_expressions.len(),
         cultural_figures: 0,
         literary_works: lesson.literary_works.len(),
+        ..Default::default()
     })
 }
 
@@ -5418,6 +5683,7 @@ fn check_russian_grade9_upper_internet(
         expressions: lesson.everyday_expressions.len(),
         cultural_figures: lesson.cultural_figures.len(),
         literary_works: 0,
+        ..Default::default()
     })
 }
 
