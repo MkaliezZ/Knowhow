@@ -7176,6 +7176,11 @@ fn russian_compulsory_lexicon_sections(rows: &[Requirement]) -> Result<Vec<Russi
         (&[68], 23, 1),
         (&[69], 23, 2),
         (&[70], 24, 4),
+        (&[71], 23, 1),
+        (&[72], 23, 2),
+        (&[73], 23, 5),
+        (&[74], 24, 1),
+        (&[75], 23, 2),
     ];
     ensure!(
         rows.len() == COUNTS.iter().map(|&(_, count, _)| count).sum::<usize>(),
@@ -7200,6 +7205,7 @@ fn russian_compulsory_lexicon_sections(rows: &[Requirement]) -> Result<Vec<Russi
                 .strip_suffix("(-те)")
                 .map(|stem| format!("{stem}/{stem}те"));
             let headword = expanded_headword.as_deref().unwrap_or(&entry.headword);
+            let headword = headword.strip_suffix(" (не)").unwrap_or(headword);
             let printed_forms: BTreeSet<_> = russian_vocabulary_forms(headword)
                 .chain(
                     entry
@@ -7985,6 +7991,9 @@ mod tests {
         );
         assert_eq!(lexeme("кино́").printed_tag.as_deref(), Some("中，不变"));
         assert_eq!(lexeme("ко́фе").printed_tag.as_deref(), Some("阳，不变"));
+        assert_eq!(lexeme("никто́ (не)").forms, ["никто́"]);
+        assert_eq!(lexeme("ничто́ (не)").forms, ["ничто́"]);
+        assert_eq!(lexeme("не́жный").forms, ["не́жный", "не́жно"]);
 
         let wrapped = rows
             .iter()
