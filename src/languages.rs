@@ -199,23 +199,31 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize, us
             );
         }
         appendix_count += section.appendix_items.len();
-        let vocabulary_pages: &[(u16, u8)] = if section.printed_page == 273 {
+        let vocabulary_pages: &[(u16, u8, usize)] = if section.printed_page == 273 {
             &[
-                (273, 20),
-                (274, 27),
-                (275, 27),
-                (276, 25),
-                (277, 26),
-                (278, 27),
-                (279, 28),
-                (280, 27),
+                (273, 20, 3),
+                (274, 27, 9),
+                (275, 27, 8),
+                (276, 25, 11),
+                (277, 26, 7),
+                (278, 27, 7),
+                (279, 28, 6),
+                (280, 27, 12),
+                (281, 27, 9),
+                (282, 27, 14),
+                (283, 26, 17),
+                (284, 27, 8),
+                (285, 27, 12),
+                (286, 29, 16),
+                (287, 29, 18),
+                (288, 26, 16),
             ]
         } else {
             &[]
         };
         let vocabulary_positions = vocabulary_pages
             .iter()
-            .flat_map(|&(page, count)| (1..=count).map(move |row| (page, row)));
+            .flat_map(|&(page, count, _)| (1..=count).map(move |row| (page, row)));
         ensure!(
             section
                 .vocabulary_items
@@ -226,6 +234,7 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize, us
         );
         let mut vocabulary_chapters = Vec::new();
         let mut vocabulary_topics = BTreeSet::new();
+        let mut marked_vocabulary_by_page = BTreeMap::new();
         for item in &section.vocabulary_items {
             let id = item.topic.id.as_str();
             let page = item.topic.printed_page;
@@ -252,18 +261,20 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<(usize, usize, usize, us
                 .with_context(|| format!("invalid vocabulary lesson code for {id}"))?;
             vocabulary_chapters.push((format!("词汇表 · 第 {page} 页"), &item.topic));
             vocabulary_chapters.push((lesson, &item.topic));
+            if item.outside_standard {
+                *marked_vocabulary_by_page.entry(page).or_insert(0) += 1;
+            }
         }
-        if section.printed_page == 273 {
-            ensure!(
-                section
-                    .vocabulary_items
-                    .iter()
-                    .filter(|item| item.outside_standard)
-                    .count()
-                    == 63,
-                "wrong optional vocabulary markers in Japanese Grade 7"
-            );
-        }
+        ensure!(
+            vocabulary_pages.iter().all(|(page, _, marked)| {
+                marked_vocabulary_by_page
+                    .get(page)
+                    .copied()
+                    .unwrap_or_default()
+                    == *marked
+            }),
+            "wrong optional vocabulary markers in Japanese Grade 7"
+        );
         vocabulary_count += section.vocabulary_items.len();
         let entries = section
             .topics
