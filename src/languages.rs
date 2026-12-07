@@ -8265,6 +8265,18 @@ fn check_russian_textbook_placements<'a>(
     Ok(())
 }
 
+fn default_diagnostic_questions(graph: &Catalog, topic: &str) -> Vec<String> {
+    graph
+        .questions_for(topic)
+        .iter()
+        .filter(|id| {
+            let question = &graph.questions[*id];
+            !question.preview && !question.textbook_only
+        })
+        .cloned()
+        .collect()
+}
+
 fn check_russian_textbook_topics<'a>(
     graph: &Catalog,
     book: &'a RussianTextbook,
@@ -8301,8 +8313,8 @@ fn check_russian_textbook_topics<'a>(
                     .context("missing Russian textbook source page")?,
             )
         };
-        let qids = graph.questions_for(id);
-        let [basic, transfer] = qids else {
+        let qids = default_diagnostic_questions(graph, id);
+        let [basic, transfer] = qids.as_slice() else {
             anyhow::bail!("expected basic and transfer questions for Russian textbook topic {id}");
         };
         let (basic, transfer) = (&graph.questions[basic], &graph.questions[transfer]);
@@ -8787,12 +8799,12 @@ fn check_guide(graph: &Catalog, input: &str, languages: &[(&str, &str)]) -> Resu
                             && !entry.evidence.trim().is_empty(),
                         "invalid curriculum, classroom, or graph evidence for {id}"
                     );
-                    let question_ids = graph.questions_for(id);
-                    let [basic, transfer] = question_ids else {
+                    let question_ids = default_diagnostic_questions(graph, id);
+                    let [basic, transfer] = question_ids.as_slice() else {
                         anyhow::bail!("expected two questions for {id}");
                     };
                     ensure!(
-                        placement_matches(topic, &stage, course, &reference, question_ids)
+                        placement_matches(topic, &stage, course, &reference, &question_ids)
                             && !graph.questions[basic].transfer
                             && graph.questions[transfer].transfer,
                         "invalid diagnostic pair for {id}"

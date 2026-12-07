@@ -6316,6 +6316,8 @@ const RUSSIAN_COMPULSORY_KNOWLEDGE_VOLUME: &str = "语言与文化知识";
 const RUSSIAN_COMPULSORY_SKILLS_VOLUME: &str = "言语技能、学习策略与学业质量";
 const RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME: &str = "课程实施";
 const RUSSIAN_COMPULSORY_INVENTORY_VOLUME: &str = "语音与语法附录";
+const RUSSIAN_COMPULSORY_ORAL_VOLUME: &str = "日常用语附录";
+const RUSSIAN_COMPULSORY_CASES_VOLUME: &str = "教学案例附录";
 
 pub(crate) fn is_russian_compulsory_volume(volume: &str) -> bool {
     matches!(
@@ -6325,6 +6327,8 @@ pub(crate) fn is_russian_compulsory_volume(volume: &str) -> bool {
             | RUSSIAN_COMPULSORY_SKILLS_VOLUME
             | RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME
             | RUSSIAN_COMPULSORY_INVENTORY_VOLUME
+            | RUSSIAN_COMPULSORY_ORAL_VOLUME
+            | RUSSIAN_COMPULSORY_CASES_VOLUME
     )
 }
 
@@ -6974,11 +6978,171 @@ fn russian_compulsory_implementation_sections() -> Vec<RussianCurriculumRow> {
         .collect()
 }
 
+fn russian_compulsory_oral_and_teaching_case_sections() -> Vec<RussianCurriculumRow> {
+    type Sections = &'static [(&'static str, &'static [u16])];
+    let oral: &[(&str, Sections)] = &[
+        (
+            "问候",
+            &[
+                ("附录 3 · 问候 · 1 Здравствуй(-те)!", &[51]),
+                ("附录 3 · 问候 · 2 Доброе утро!", &[51]),
+                ("附录 3 · 问候 · 3 Добрый день!", &[51]),
+                ("附录 3 · 问候 · 4 Добрый вечер!", &[51]),
+                ("附录 3 · 问候 · 5 Привет!", &[51]),
+                ("附录 3 · 问候 · 6 Очень рад(-а) вас видеть!", &[51]),
+            ],
+        ),
+        (
+            "结识",
+            &[
+                (
+                    "附录 3 · 结识 · 1 Давай(-те) знакомиться (познакомимся)!",
+                    &[51],
+                ),
+                ("附录 3 · 结识 · 2 Познакомьтесь!", &[51]),
+                (
+                    "附录 3 · 结识 · 3 Очень рад(-а) познакомиться с вами!",
+                    &[51],
+                ),
+                ("附录 3 · 结识 · 4 Очень приятно!", &[51]),
+            ],
+        ),
+        (
+            "告别",
+            &[
+                ("附录 3 · 告别 · 1 До свидания!", &[51]),
+                ("附录 3 · 告别 · 2 До завтра!", &[51]),
+                ("附录 3 · 告别 · 3 До скорой встречи!", &[51]),
+                ("附录 3 · 告别 · 4 До встречи!", &[51]),
+                ("附录 3 · 告别 · 5 Пока!", &[51]),
+                ("附录 3 · 告别 · 6 Спокойной ночи!", &[51]),
+            ],
+        ),
+        (
+            "祝贺",
+            &[
+                ("附录 3 · 祝贺 · 1 С праздником!", &[52]),
+                ("附录 3 · 祝贺 · 2 С Новым годом!", &[52]),
+                ("附录 3 · 祝贺 · 3 Желаю счастья!", &[52]),
+                ("附录 3 · 祝贺 · 4 Удачи!", &[52]),
+            ],
+        ),
+        (
+            "请求",
+            &[
+                ("附录 3 · 请求 · 1 Скажите, пожалуйста…", &[52]),
+                ("附录 3 · 请求 · 2 Будьте добры…", &[52]),
+                ("附录 3 · 请求 · 3 Не скажете ли вы…", &[52]),
+            ],
+        ),
+        (
+            "赞同",
+            &[
+                ("附录 3 · 赞同 · 1 Да.", &[52]),
+                ("附录 3 · 赞同 · 2 Хорошо.", &[52]),
+                ("附录 3 · 赞同 · 3 Да, конечно.", &[52]),
+            ],
+        ),
+        (
+            "致谢与回答",
+            &[
+                ("附录 3 · 致谢与回答 · 1 Спасибо!", &[52]),
+                ("附录 3 · 致谢与回答 · 2 Большое (Огромное) спасибо!", &[52]),
+                ("附录 3 · 致谢与回答 · 3 Благодарю вас!", &[52]),
+                ("附录 3 · 致谢与回答 · 4 Пожалуйста!", &[52]),
+                ("附录 3 · 致谢与回答 · 5 Не за что!", &[52]),
+            ],
+        ),
+        (
+            "致歉与回答",
+            &[
+                ("附录 3 · 致歉与回答 · 1 Простите, пожалуйста.", &[52]),
+                ("附录 3 · 致歉与回答 · 2 Извините, пожалуйста.", &[52]),
+                ("附录 3 · 致歉与回答 · 3 К сожалению.", &[53]),
+                ("附录 3 · 致歉与回答 · 4 Пожалуйста.", &[53]),
+                ("附录 3 · 致歉与回答 · 5 Ничего.", &[53]),
+            ],
+        ),
+    ];
+    let cases: &[(&str, Sections)] = &[
+        (
+            "主题活动",
+            &[
+                ("案例 1 · 设计与目标 · 活动设计", &[94]),
+                ("案例 1 · 设计与目标 · 活动目标", &[94]),
+                ("案例 1 · 活动内容 · 1 语言知识", &[94]),
+                ("案例 1 · 活动内容 · 2 文化知识", &[94]),
+                ("案例 1 · 活动内容 · 3 言语技能", &[95]),
+                ("案例 1 · 活动内容 · 4 学习策略", &[95]),
+                ("案例 1 · 活动 1 · 看图描述", &[95]),
+                ("案例 1 · 活动 2 · 依范例表达场景", &[95, 96]),
+                ("案例 1 · 活动 3 · 听对话描述主人公", &[96]),
+                ("案例 1 · 活动 4 · 情境表达交流", &[96, 97]),
+                ("案例 1 · 活动 5 · 听短文并转述", &[97]),
+                ("案例 1 · 活动 6 · 读家庭兴趣短文", &[98]),
+                ("案例 1 · 活动 7 · 按系列图片讲述", &[98]),
+                ("案例 1 · 活动 8 · 说明健康的业余生活", &[98, 99]),
+                ("案例 1 · 活动 9 · 说明家人工作与兴趣", &[99]),
+            ],
+        ),
+        (
+            "文化专题活动",
+            &[
+                ("案例 2 · 设计与目标 · 活动设计", &[99, 100]),
+                ("案例 2 · 设计与目标 · 活动目标", &[100]),
+                ("案例 2 · 活动要求 · 1 收集材料与礼仪", &[100]),
+                ("案例 2 · 活动要求 · 2 编排和展示", &[100]),
+                ("案例 2 · 活动要求 · 3 自评互评", &[100]),
+                ("案例 2 · 活动准备 · 1 任务布置", &[100]),
+                ("案例 2 · 活动准备 · 2 人员分配", &[100, 101]),
+                ("案例 2 · 活动准备 · 3 小组准备", &[101]),
+                ("案例 2 · 情境导入 · 1 展示材料", &[101]),
+                ("案例 2 · 情境导入 · 2 穿插提问", &[101]),
+                ("案例 2 · 小组展示 · 1 短剧表演", &[101]),
+                ("案例 2 · 小组展示 · 2 诗歌朗诵", &[101]),
+                ("案例 2 · 小组展示 · 3 歌曲比赛", &[101]),
+                ("案例 2 · 小组展示 · 4 舞蹈表演", &[101]),
+                ("案例 2 · 交流感想 · 1 展示手工作品", &[101]),
+                ("案例 2 · 交流感想 · 2 讨论与分享", &[101]),
+                ("案例 2 · 交流感想 · 3 按角色演唱", &[102]),
+                ("案例 2 · 活动评价 · 1 评价量表", &[103]),
+                ("案例 2 · 活动评价 · 2 作业布置", &[103]),
+                ("案例 2 · 实施建议 · 1 年级梯度", &[103]),
+                ("案例 2 · 实施建议 · 2 活用情境材料", &[103]),
+                ("案例 2 · 实施建议 · 3 循环进阶", &[104]),
+                ("案例 2 · 实施建议 · 4 校情与本地", &[104]),
+            ],
+        ),
+    ];
+    [
+        (RUSSIAN_COMPULSORY_ORAL_VOLUME, None, oral),
+        (RUSSIAN_COMPULSORY_CASES_VOLUME, Some(8), cases),
+    ]
+    .into_iter()
+    .flat_map(|(volume, grade, groups)| {
+        groups.iter().flat_map(move |&(unit, sections)| {
+            sections
+                .iter()
+                .map(move |&(section, pages)| RussianCurriculumRow {
+                    section: section.into(),
+                    volume,
+                    unit,
+                    grade,
+                    pages,
+                    preparation: true,
+                    required_headwords: None,
+                })
+        })
+    })
+    .collect()
+}
+
 fn check_russian_compulsory_requirements(graph: &Catalog, rows: &[Requirement]) -> Result<()> {
     let expected: Vec<_> = russian_compulsory_objective_sections()
         .chain(russian_compulsory_knowledge_sections())
         .chain(russian_compulsory_skills_sections())
         .chain(russian_compulsory_implementation_sections())
+        .chain(russian_compulsory_oral_and_teaching_case_sections())
         .collect();
     ensure!(
         graph.sources[RUSSIAN_COMPULSORY_SOURCE].url == RUSSIAN_COMPULSORY_PDF
@@ -7076,6 +7240,17 @@ fn check_russian_compulsory_requirements(graph: &Catalog, rows: &[Requirement]) 
                     }),
                 "义教俄语课标 {section} 的知识点 {id} 缺原页、同年级或配套题证"
             );
+            if volume == RUSSIAN_COMPULSORY_ORAL_VOLUME {
+                ensure!(
+                    ids.len() == 1
+                        && graph.questions[&questions[0]]
+                            .audio
+                            .as_deref()
+                            .is_some_and(|audio| audio
+                                .starts_with(&format!("ru-standard-oral-p{}-", pages[0]))),
+                    "义教俄语课标 {section} 缺少该原页口头用语录音"
+                );
+            }
             registered.insert((id.as_str(), row.section.as_str()));
         }
         ensure!(
@@ -7629,6 +7804,39 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn russian_compulsory_oral_and_case_entries_keep_preparation_and_original_grade() {
+        let graph = Catalog::embedded().unwrap();
+        let mut registry: BTreeMap<String, Vec<Requirement>> =
+            serde_json::from_str(RUSSIAN_COMPULSORY).unwrap();
+        let rows = registry.get_mut(RUSSIAN_COMPULSORY_SOURCE).unwrap();
+        check_russian_compulsory_requirements(&graph, rows).unwrap();
+
+        let oral = rows
+            .iter()
+            .filter(|row| row.section.starts_with("附录 3 · "))
+            .collect::<Vec<_>>();
+        assert_eq!(oral.len(), 36);
+        assert!(
+            oral.iter()
+                .all(|row| row.preparation_only && row.questions.len() == 2)
+        );
+        assert_eq!(
+            oral.iter()
+                .filter(|row| row.printed_pages.as_deref() == Some(&[53]))
+                .count(),
+            3
+        );
+
+        let row = rows
+            .iter_mut()
+            .find(|row| row.section == "案例 2 · 活动准备 · 2 人员分配")
+            .unwrap();
+        assert_eq!(row.printed_pages.as_deref(), Some(&[100, 101][..]));
+        assert_eq!(row.grade.replace(9), Some(8));
+        assert!(check_russian_compulsory_requirements(&graph, rows).is_err());
+    }
 
     #[test]
     fn russian_compulsory_validates_implementation_feedback_and_appendix_boundaries() {
