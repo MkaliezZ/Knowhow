@@ -2455,7 +2455,7 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
             && book.reference == RUSSIAN_GRADE7_LOWER_TRANSCRIPT
             && book.reference == source.url
             && book.page_images.is_empty()
-            && book.transcribed_pages.keys().copied().eq(1..=69)
+            && book.transcribed_pages.keys().copied().eq(1..=83)
             && book.transcribed_pages.values().all(|url| {
                 url.strip_prefix(&book.reference)
                     .and_then(|fragment| fragment.strip_prefix("#:~:text="))
@@ -2710,6 +2710,62 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
             ],
             elective_words: &[],
             expressions: &[],
+        },
+        RussianGrade7LowerLesson {
+            unit: "交通",
+            pages: [70, 83],
+            exercises: [
+                &[71, 71, 71],
+                &[72, 72, 73, 73, 74, 76],
+                &[78, 78, 78, 78],
+                &[79, 79, 79, 79],
+                &[80, 80, 80, 81, 81, 81, 82],
+            ],
+            grammar: &[
+                ("名词第四格的用法（表示运动方向）", 72),
+                ("名词第六格的用法（表示乘坐交通工具）", 73),
+                ("形容词和代词单数第四格", 75),
+                ("阳性动物名词的形容词", 75),
+                ("阳性动物名词的代词", 75),
+                ("阴性名词的形容词", 76),
+                ("阴性名词的代词", 76),
+            ],
+            vocabulary: &[
+                (
+                    82,
+                    &[
+                        "авто́бус",
+                        "библиоте́ка",
+                        "больни́ца",
+                        "ве́чером",
+                        "вы́ставка",
+                        "е́хать",
+                        "идти́",
+                        "иногда́",
+                        "кино́",
+                        "куда́",
+                        "маши́на",
+                        "метро́",
+                    ],
+                ),
+                (
+                    83,
+                    &[
+                        "отдыха́ть/отдохну́ть",
+                        "по́езд",
+                        "ребёнок",
+                        "сейча́с",
+                        "си́ний",
+                        "стадио́н",
+                        "такси́",
+                        "туда́",
+                        "у́тром",
+                        "тролле́йбус",
+                    ],
+                ),
+            ],
+            elective_words: &["тролле́йбус"],
+            expressions: &[("До ско́рой встре́чи!", 77)],
         },
     ];
     ensure!(

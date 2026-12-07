@@ -241,7 +241,7 @@ async fn main() -> Result<()> {
                 russian_grade7_upper.phonetics_items
             );
             println!(
-                "人教版七年级下册俄语前五课：{} 个选练入口、{} 个听辨入口、{} 组编号活动、{} 项语法及注释、{} 个词项",
+                "人教版七年级下册俄语前六课：{} 个选练入口、{} 个听辨入口、{} 组编号活动、{} 项语法及注释、{} 个词项",
                 russian_grade7_lower.placements,
                 russian_grade7_lower.listening,
                 russian_grade7_lower.exercises,
