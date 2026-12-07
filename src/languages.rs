@@ -142,6 +142,7 @@ struct JapaneseAppendixGroupItem {
     #[serde(flatten)]
     topic: JapaneseTextbookTopic,
     item: u8,
+    source_item: Option<String>,
     criterion: Option<String>,
     levels: Option<[String; 3]>,
 }
@@ -157,6 +158,14 @@ pub struct JapaneseGrade7Coverage {
     pub recording_items: usize,
     pub rubric_tables: usize,
     pub rubric_criteria: usize,
+}
+
+pub struct JapaneseGrade8Coverage {
+    pub sections: usize,
+    pub placements: usize,
+    pub vocabulary: usize,
+    pub recording_exercises: usize,
+    pub recording_items: usize,
 }
 
 fn japanese_vocabulary_lesson(code: &str) -> Option<String> {
@@ -178,6 +187,25 @@ fn check_japanese_appendix_groups<'a>(
 ) -> Result<()> {
     use JapaneseAppendixKind::{Listening, Reading, Rubric};
     let expected: &[(JapaneseAppendixKind, [u16; 2], u8, usize)] = match section.printed_page {
+        199 => &[
+            (Listening, [199, 199], 2, 5),
+            (Listening, [199, 200], 5, 5),
+            (Listening, [200, 200], 6, 4),
+            (Listening, [200, 201], 1, 3),
+            (Listening, [201, 202], 6, 4),
+            (Listening, [202, 202], 6, 4),
+            (Listening, [202, 203], 5, 4),
+            (Listening, [203, 203], 1, 3),
+            (Listening, [203, 204], 5, 4),
+            (Listening, [204, 205], 6, 4),
+            (Listening, [205, 205], 6, 4),
+            (Listening, [205, 206], 1, 3),
+            (Listening, [206, 206], 6, 6),
+            (Listening, [207, 207], 7, 4),
+            (Listening, [207, 208], 6, 4),
+            (Listening, [208, 208], 7, 4),
+            (Listening, [209, 209], 1, 3),
+        ],
         266 => &[
             (Listening, [266, 266], 2, 3),
             (Listening, [266, 266], 3, 8),
@@ -220,7 +248,7 @@ fn check_japanese_appendix_groups<'a>(
                 group.items.len()
             ))
             .eq(expected.iter().copied()),
-        "incomplete Japanese Grade 7 appendix groups in {}",
+        "incomplete Japanese textbook appendix groups in {}",
         section.chapter
     );
     for group in &section.appendix_groups {
@@ -238,7 +266,7 @@ fn check_japanese_appendix_groups<'a>(
                 && section_names.insert((section.unit.as_str(), group.chapter.as_str()))
                 && !group.heading.trim().is_empty()
                 && !group.focus.trim().is_empty(),
-            "invalid Japanese Grade 7 appendix group {}",
+            "invalid Japanese textbook appendix group {}",
             group.chapter
         );
         for (i, item) in group.items.iter().enumerate() {
@@ -254,15 +282,29 @@ fn check_japanese_appendix_groups<'a>(
             } else {
                 item.criterion.is_none() && item.levels.is_none()
             };
+            let source_item = if section.printed_page != 199 {
+                None
+            } else if first == 206 {
+                Some(["1", "2①", "2②", "2③", "2④", "3"][i].to_owned())
+            } else if first == 199 {
+                Some(if i == 0 {
+                    "例".to_owned()
+                } else {
+                    i.to_string()
+                })
+            } else {
+                Some((i + 1).to_string())
+            };
             ensure!(
                 usize::from(item.item) == i + 1
+                    && item.source_item == source_item
                     && (first..=last).contains(&item.topic.printed_page)
                     && section_topics.contains(id)
                     && valid_fields
                     && graph.questions_for(id).iter().all(|q| {
                         graph.questions[q].audio.is_some() == (group.kind == Listening)
                     }),
-                "invalid Japanese Grade 7 appendix group item for {id}"
+                "invalid Japanese textbook appendix group item for {id}"
             );
         }
     }
@@ -626,7 +668,7 @@ pub fn check_japanese_grade7(graph: &Catalog) -> Result<JapaneseGrade7Coverage> 
     })
 }
 
-pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
+pub fn check_japanese_grade8(graph: &Catalog) -> Result<JapaneseGrade8Coverage> {
     let book: JapaneseTextbook = serde_json::from_str(JAPANESE_GRADE8_GUIDANCE)?;
     let source = graph
         .sources
@@ -664,6 +706,7 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
         (fourth_unit, "第11课 危ない「来客」", 163..177),
         (fourth_unit, "第12课 自然環境とわたしたちの生活", 177..191),
         (fourth_unit, "第四单元小结", 191..199),
+        ("附录", "录音文字资料", 199..210),
     ];
     ensure!(
         book.sections.len() == expected.len(),
@@ -676,6 +719,9 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
         .collect();
     let mut placements = BTreeSet::new();
     let mut vocabulary_ids: BTreeMap<&str, &JapaneseVocabularyItem> = BTreeMap::new();
+    let mut section_names = BTreeSet::new();
+    let mut recording_exercises = 0;
+    let mut recording_items = 0;
     for (section, (expected_unit, chapter, pages)) in book.sections.iter().zip(expected) {
         let unit = section.unit.as_str();
         ensure!(
@@ -707,6 +753,31 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
             .iter()
             .map(|entry| (unit, chapter.to_owned(), entry, [entry.printed_page; 2]))
             .collect();
+        let section_topics: BTreeSet<_> = section.topics.iter().map(|t| t.id.as_str()).collect();
+        check_japanese_appendix_groups(section, graph, &section_topics, &mut section_names)?;
+        if section.printed_page == 199 {
+            recording_exercises = section.appendix_groups.len();
+            recording_items = section.appendix_groups.iter().map(|g| g.items.len()).sum();
+            let group_topics: BTreeSet<_> = section
+                .appendix_groups
+                .iter()
+                .flat_map(|g| g.items.iter().map(|item| item.topic.id.as_str()))
+                .collect();
+            ensure!(
+                group_topics.len() == recording_items && group_topics == section_topics,
+                "incomplete Japanese Grade 8 recording topic registration"
+            );
+            entries.extend(section.appendix_groups.iter().flat_map(|group| {
+                group.items.iter().map(|item| {
+                    (
+                        unit,
+                        group.chapter.clone(),
+                        &item.topic,
+                        [item.topic.printed_page; 2],
+                    )
+                })
+            }));
+        }
         let mut row_counts: BTreeMap<&str, (usize, usize)> = BTreeMap::new();
         for item in &section.vocabulary_items {
             let id = item.topic.id.as_str();
@@ -848,7 +919,13 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<(usize, usize, usize)> {
             }),
         "unregistered Japanese Grade 8 textbook placement"
     );
-    Ok((book.sections.len(), placements.len(), vocabulary_ids.len()))
+    Ok(JapaneseGrade8Coverage {
+        sections: book.sections.len(),
+        placements: placements.len(),
+        vocabulary: vocabulary_ids.len(),
+        recording_exercises,
+        recording_items,
+    })
 }
 
 pub fn check(graph: &Catalog) -> Result<(usize, usize)> {

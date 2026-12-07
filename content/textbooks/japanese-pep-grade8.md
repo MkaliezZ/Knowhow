@@ -1,6 +1,6 @@
 # 人教版八年级日语全一册
 
-国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及词汇附录的印刷页加 7 为书影序号。目前有 **2,914 个选练入口、1,084 个去重知识点、2,168 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
+国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及附录印刷页加 7 为书影序号。目前有 **3,050 个选练入口、1,148 个去重知识点、2,296 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
 
 ## 第一单元 多彩体验
 
@@ -116,6 +116,19 @@
 
 第四单元共有 311 个课内选练入口，关联 283 个去重知识点及 566 道去重题。本批为全册新增 652 个选练入口，其中包括 218 个课内词表入口与 434 个附录入口。同音的「拭く／吹く」按擦拭和刮风区分，「着ける／付ける」按佩戴与附上区分。自他动词关系另有「割れる／割る」「閉まる／閉める」等对照。
 
+## 录音文字资料
+
+印刷第 199–209 页的 **17 组材料、68 个选练分项**逐项链接原页。分项包含 60 个编号小题、两条例题和村庄调查的六项练习。村庄调查沿用原书的三步顺序，依次听记设施、提取交通／住宅／公园／果园四栏信息，并选出可用于实践报告的证据。原书相应的课堂报告仍可按第 148 页完成。
+
+| 教材对应部分 | 附录印刷页 | 题组 | 分项 |
+| --- | --- | ---: | ---: |
+| 第 1–3 课及第一单元综合练习 | 199–201 | 4 | 17 |
+| 第 4–6 课及第二单元综合练习 | 201–203 | 4 | 15 |
+| 第 7–9 课及第三单元综合练习 | 203–206 | 5 | 21 |
+| 第 10–12 课及第四单元综合练习 | 207–209 | 4 | 15 |
+
+附录总栏和具体题组均可选练，每个分项有一道基础题和一道迁移题。四项沿用对应课次的同一题组。其余 64 个知识点新增 128 道独立编写的日语听辨题、118 段合成录音及 94 条辅助关系，其中 12 条跨学科。村庄调查的六个分项共用两段录音，便于围绕同一语境反复听记。 [附录首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/206.jpg) · [村庄调查原题](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/155.jpg) · [调查录音文字](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/213.jpg) · [附录末页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/216.jpg) · [录音制作与授权](../standards/japanese-russian.md)
+
 ## 待续原页
 
-四个单元的正文、小结和 24 张课内词表已逐项登记。851 条课内词表记录对应 850 个去重词项。接续核对录音文字、语法项目、学习评价量规及附录中没有课内入口的条目。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
+四个单元的正文、小结、24 张课内词表和录音文字附录已登记。851 条课内词表记录对应 850 个去重词项。接续核对第 243–251 页语法附录、第 252–257 页学习评价量规及词汇附录中没有课内入口的条目。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
