@@ -1,6 +1,6 @@
 # 人教版八年级日语全一册
 
-国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及词汇附录的印刷页加 7 为书影序号。目前有 **1,614 个选练入口、628 个去重知识点、1,256 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
+国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及词汇附录的印刷页加 7 为书影序号。目前有 **2,169 个选练入口、813 个去重知识点、1,626 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
 
 ## 第一单元 多彩体验
 
@@ -71,6 +71,21 @@
 
 第 110、125、139、145、148 页设有新编听辨练习。学生可先读「窓が開いている」区分结果状态，再听问答辨认地点或原因，最后从村庄调查录音提取交通、住宅、公园和果园信息。 [录音制作与授权](../standards/japanese-russian.md)
 
+## 第三单元课内生词与附录词表
+
+六张词表的 **185 个词项**均已对齐第 210–242 页的对应附录行。保留全部印刷声调与 123 项课标外星标。每个词项可从课内生词表、附录总表或附录印刷页进入同一组基础题和新情境迁移题。词汇批次新增 **370 道题、273 条辅助关系**，其中 18 条跨学科。第三单元共 **643 个选练入口、249 个去重知识点、498 道去重题**。
+
+| 印刷原页 | 课次词表 | 词项 | 带星号 |
+| --- | --- | ---: | ---: |
+| [105](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/112.jpg) | 第 7 课生词表 1 | 42 | 30 |
+| [112](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/119.jpg) | 第 7 课生词表 2 | 24 | 11 |
+| [119](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/126.jpg) | 第 8 课生词表 1 | 41 | 33 |
+| [126](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/133.jpg) | 第 8 课生词表 2 | 25 | 17 |
+| [133](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/140.jpg) | 第 9 课生词表 1 | 31 | 18 |
+| [140](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/147.jpg) | 第 9 课生词表 2 | 22 | 14 |
+
+「迷惑」在第 239 页分两行列出词头、释义和课次，按一个带星标的词项登记。同音的「自身・自信・地震」可按本人、信心和自然现象区分；「あれ」在本课用作表示意外的感叹词，图谱关联七年级用于指物的同形词。「敬意／経緯」和「開く／空く」也有可分别核查的用法。 [迷惑附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/246.jpg) · [あれ附录原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/218.jpg)
+
 ## 待续原页
 
-第三单元六张课内生词表位于印刷第 105、112、119、126、133、140 页。第四单元始于第 149 页。课内剩余词项及录音文字、附录词汇、语法和学习评价量规仍待逐项接入。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
+第四单元始于第 149 页。第四单元正文、词表和剩余附录中的录音文字、词汇、语法及学习评价量规仍待逐项接入。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
