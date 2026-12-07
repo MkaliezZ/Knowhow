@@ -166,6 +166,9 @@ pub struct JapaneseGrade8Coverage {
     pub vocabulary: usize,
     pub recording_exercises: usize,
     pub recording_items: usize,
+    pub grammar_items: usize,
+    pub rubric_tables: usize,
+    pub rubric_criteria: usize,
 }
 
 fn japanese_vocabulary_lesson(code: &str) -> Option<String> {
@@ -205,6 +208,14 @@ fn check_japanese_appendix_groups<'a>(
             (Listening, [207, 208], 6, 4),
             (Listening, [208, 208], 7, 4),
             (Listening, [209, 209], 1, 3),
+        ],
+        252 => &[
+            (Rubric, [252, 252], 1, 3),
+            (Rubric, [253, 253], 2, 4),
+            (Rubric, [254, 254], 3, 3),
+            (Rubric, [255, 255], 4, 4),
+            (Rubric, [256, 256], 5, 3),
+            (Rubric, [257, 257], 6, 4),
         ],
         266 => &[
             (Listening, [266, 266], 2, 3),
@@ -707,6 +718,8 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<JapaneseGrade8Coverage> 
         (fourth_unit, "第12课 自然環境とわたしたちの生活", 177..191),
         (fourth_unit, "第四单元小结", 191..199),
         ("附录", "录音文字资料", 199..210),
+        ("附录", "语法项目", 243..252),
+        ("附录", "学习评价量规样表", 252..258),
     ];
     ensure!(
         book.sections.len() == expected.len(),
@@ -722,6 +735,9 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<JapaneseGrade8Coverage> 
     let mut section_names = BTreeSet::new();
     let mut recording_exercises = 0;
     let mut recording_items = 0;
+    let mut grammar_items = 0;
+    let mut rubric_tables = 0;
+    let mut rubric_criteria = 0;
     for (section, (expected_unit, chapter, pages)) in book.sections.iter().zip(expected) {
         let unit = section.unit.as_str();
         ensure!(
@@ -755,29 +771,74 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<JapaneseGrade8Coverage> 
             .collect();
         let section_topics: BTreeSet<_> = section.topics.iter().map(|t| t.id.as_str()).collect();
         check_japanese_appendix_groups(section, graph, &section_topics, &mut section_names)?;
-        if section.printed_page == 199 {
-            recording_exercises = section.appendix_groups.len();
-            recording_items = section.appendix_groups.iter().map(|g| g.items.len()).sum();
-            let group_topics: BTreeSet<_> = section
-                .appendix_groups
+        let grammar_counts: &[u8] = if pages.start == 243 {
+            &[11, 13, 13, 13, 13, 16, 13, 16, 9]
+        } else {
+            &[]
+        };
+        let grammar_positions = (243..252)
+            .zip(grammar_counts)
+            .flat_map(|(page, &count)| (1..=count).map(move |row| (page, row)));
+        ensure!(
+            section
+                .appendix_items
                 .iter()
-                .flat_map(|g| g.items.iter().map(|item| item.topic.id.as_str()))
-                .collect();
+                .map(|item| (item.topic.printed_page, item.row))
+                .eq(grammar_positions),
+            "incomplete Japanese Grade 8 grammar appendix in {chapter}"
+        );
+        grammar_items += section.appendix_items.len();
+        for item in &section.appendix_items {
+            let prefix = format!("语法 · 第 {} 页 · ", item.topic.printed_page);
             ensure!(
-                group_topics.len() == recording_items && group_topics == section_topics,
-                "incomplete Japanese Grade 8 recording topic registration"
+                item.chapter
+                    .strip_prefix(&prefix)
+                    .is_some_and(|label| !label.trim().is_empty())
+                    && section_names.insert((unit, item.chapter.as_str())),
+                "invalid Japanese Grade 8 grammar appendix scope {}",
+                item.chapter
             );
-            entries.extend(section.appendix_groups.iter().flat_map(|group| {
-                group.items.iter().map(|item| {
-                    (
-                        unit,
-                        group.chapter.clone(),
-                        &item.topic,
-                        [item.topic.printed_page; 2],
-                    )
-                })
-            }));
         }
+        let appendices = section
+            .appendix_items
+            .iter()
+            .map(|item| (item.chapter.as_str(), &item.topic))
+            .chain(section.appendix_groups.iter().flat_map(|group| {
+                group
+                    .items
+                    .iter()
+                    .map(|item| (group.chapter.as_str(), &item.topic))
+            }));
+        if unit == "附录" {
+            let mut first_anchors = BTreeMap::new();
+            for (_, entry) in appendices.clone() {
+                first_anchors
+                    .entry(entry.id.as_str())
+                    .or_insert(entry.printed_page);
+            }
+            ensure!(
+                first_anchors.len() == section.topics.len()
+                    && (section.appendix_groups.is_empty()
+                        || first_anchors.len() == appendices.clone().count())
+                    && section.topics.iter().all(|entry| {
+                        first_anchors.get(entry.id.as_str()) == Some(&entry.printed_page)
+                    }),
+                "incomplete Japanese Grade 8 appendix topic registration in {chapter}"
+            );
+        }
+        for group in &section.appendix_groups {
+            if group.kind == JapaneseAppendixKind::Rubric {
+                rubric_tables += 1;
+                rubric_criteria += group.items.len();
+            } else {
+                recording_exercises += 1;
+                recording_items += group.items.len();
+            }
+        }
+        entries.extend(
+            appendices
+                .map(|(scope, entry)| (unit, scope.to_owned(), entry, [entry.printed_page; 2])),
+        );
         let mut row_counts: BTreeMap<&str, (usize, usize)> = BTreeMap::new();
         for item in &section.vocabulary_items {
             let id = item.topic.id.as_str();
@@ -925,6 +986,9 @@ pub fn check_japanese_grade8(graph: &Catalog) -> Result<JapaneseGrade8Coverage> 
         vocabulary: vocabulary_ids.len(),
         recording_exercises,
         recording_items,
+        grammar_items,
+        rubric_tables,
+        rubric_criteria,
     })
 }
 

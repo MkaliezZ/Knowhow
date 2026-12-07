@@ -183,6 +183,12 @@ async fn main() -> Result<()> {
                 japanese_grade8.recording_exercises, japanese_grade8.recording_items
             );
             println!(
+                "人教版八年级日语语法附录和量规：{} 个语法分项，{} 张量规共 {} 个评价要素",
+                japanese_grade8.grammar_items,
+                japanese_grade8.rubric_tables,
+                japanese_grade8.rubric_criteria
+            );
+            println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );
             println!(

@@ -1,6 +1,6 @@
 # 人教版八年级日语全一册
 
-国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及附录印刷页加 7 为书影序号。目前有 **3,050 个选练入口、1,148 个去重知识点、2,296 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
+国家中小学智慧教育平台在架本由人民教育出版社出版。编写说明注明依据《义务教育日语课程标准（2022 年版）》。平台共 266 张书影，已核对的正文及附录印刷页加 7 为书影序号。目前有 **3,310 个选练入口、1,176 个去重知识点、2,352 道去重题**。 [在架教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03cb4808-674d-422d-b813-4afa8130c6a0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/3.jpg) · [编写说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/4.jpg)
 
 ## 第一单元 多彩体验
 
@@ -129,6 +129,27 @@
 
 附录总栏和具体题组均可选练，每个分项有一道基础题和一道迁移题。四项沿用对应课次的同一题组。其余 64 个知识点新增 128 道独立编写的日语听辨题、118 段合成录音及 94 条辅助关系，其中 12 条跨学科。村庄调查的六个分项共用两段录音，便于围绕同一语境反复听记。 [附录首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/206.jpg) · [村庄调查原题](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/155.jpg) · [调查录音文字](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/213.jpg) · [附录末页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/216.jpg) · [录音制作与授权](../standards/japanese-russian.md)
 
-## 待续原页
+## 语法项目
 
-四个单元的正文、小结、24 张课内词表和录音文字附录已登记。851 条课内词表记录对应 850 个去重词项。接续核对第 243–251 页语法附录、第 252–257 页学习评价量规及词汇附录中没有课内入口的条目。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
+第 243–251 页七类语法项目共 **117 个选练分项**，关联 101 个知识点和 202 道题。分项按词形、接续及用法登记，同一用法在两页出现时可从各自原页练习。动词和形容词的活用表按变形规律组织。96 个知识点复用已有题组，新增的五项分别练习一类动词过去否定、一类和二类形容词的否定中顿、名词判断的过去及否定连体形式，以及用「んですか」针对情境追问。 [动词活用起页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/250.jpg) · [形容词活用原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/252.jpg) · [判断词及助词原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/253.jpg) · [主要表达形式起页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/255.jpg)
+
+## 学习评价量规样表
+
+第 252–257 页的六张量规共 **21 个评价要素**。每项有 A／B／C 观察提示、等级判断题和改进情境题。五项沿用七年级同类量规的题组。新增 16 个知识点，用于围绕人物资料、家乡调查、口头交流、美食图鉴与社团文稿练习取证。实际学生表现可用课堂记录、汇报录音或作品判断。
+
+| 样表 | 印刷页 | 要素 |
+| --- | ---: | --- |
+| 自主学习信息搜集 | [252](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/259.jpg) | 前期准备、搜集过程、梳理归纳 |
+| 合作学习信息搜集个人贡献度 | [253](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/260.jpg) | 任务规划、任务分工、搜集过程、信息汇总 |
+| 小组讨论 | [254](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/261.jpg) | 观点陈述、讨论交流、合作意识 |
+| 汇报表现 | [255](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/262.jpg) | 内容组织、语言表达、仪态举止、互动表现 |
+| 非文本类作品 | [256](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/263.jpg) | 整体设计、内容编排、语言表达 |
+| 文本类作品 | [257](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/264.jpg) | 文本内容、文本结构、语言表达、体例样式 |
+
+语法与量规共新增 260 个选练入口、42 道原创题和 49 条辅助关系，其中 12 条跨学科。
+
+## 附录词表反向核对
+
+从第 210–242 页按词头和印刷课次反查，逐页登记了 850 个不同词项，与课内词表的 850 个词项一一对应。原图复核了识别模糊的词和换行条目。「大勢」的起页和次页声调注合计一个词项；「付ける」的课次标在同页续行，也按一个词项核对。
+
+下一册为九年级在架本。八年级的四个单元、录音、语法、词表与量规已入库。 [目录前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/6.jpg) · [目录后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/03cb4808-674d-422d-b813-4afa8130c6a0.t/zh-CN/1787127895004/transcode/image/7.jpg)
