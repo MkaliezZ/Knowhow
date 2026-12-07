@@ -30,6 +30,8 @@ const RUSSIAN_PEP_EDITION: &str = "人教版义务教育俄语（2022年课标�
 const RUSSIAN_GRADE7_UPPER_VOLUME: &str = "七年级上册";
 const RUSSIAN_GRADE7_UPPER_SOURCE: &str = "ru-pep-grade7-upper";
 const RUSSIAN_GRADE7_UPPER_BOOK_ID: &str = "920b02e2-b783-d924-0ee8-24f4e76989eb";
+const RUSSIAN_GRADE7_UPPER_TRANSCRIPT: &str =
+    "https://www.yeyulingfeng.com/wendang/91244278.html#:~:text=";
 
 const PRIMARY: (&str, &str, &[u8]) = ("primary", "小学", &[5, 6]);
 const JUNIOR: (&str, &str, &[u8]) = ("junior", "初中", &[7, 8, 9]);
@@ -254,6 +256,7 @@ struct RussianGrade7Upper {
     reference: String,
     image_offset: u16,
     page_images: BTreeMap<u16, String>,
+    transcribed_pages: BTreeMap<u16, String>,
     sections: Vec<RussianTextbookSection>,
 }
 
@@ -2086,16 +2089,23 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usiz
             && book.volume == RUSSIAN_GRADE7_UPPER_VOLUME
             && book.reference == source.url
             && book.image_offset == 7
-            && book.page_images.keys().copied().eq(1..=39)
+            && book.page_images.keys().copied().eq(1..=42)
             && book.page_images.iter().all(|(page, path)| {
                 [1, 2, 3].into_iter().any(|mirror| path.starts_with(&format!(
                     "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE7_UPPER_BOOK_ID}.t/"
                 ))) && path.ends_with(&format!("/transcode/image/{}.jpg", page + book.image_offset))
-            }),
+            })
+            && book.transcribed_pages.keys().copied().eq(43..=50)
+            && book.transcribed_pages.values().all(|path| {
+                path.strip_prefix(RUSSIAN_GRADE7_UPPER_TRANSCRIPT)
+                    .is_some_and(|fragment| !fragment.is_empty() && !fragment.chars().any(char::is_whitespace))
+            })
+            && book.transcribed_pages.values().collect::<BTreeSet<_>>().len()
+                == book.transcribed_pages.len(),
         "invalid Russian Grade 7 upper volume source"
     );
-    let [first, second, third, fourth] = book.sections.as_slice() else {
-        anyhow::bail!("expected the first four Russian Grade 7 lessons");
+    let [first, second, third, fourth, fifth] = book.sections.as_slice() else {
+        anyhow::bail!("expected the first five Russian Grade 7 lessons");
     };
     let mut placements = BTreeSet::new();
     let mut listening = 0;
@@ -2205,6 +2215,44 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<(usize, usize, usiz
             ][..],
             &["Здра́вствуй (-те)!", "Мину́тку!", "Прости́ (-те)!", "Спаси́бо!"][..],
         ),
+        (
+            fifth,
+            "Уро́к 5",
+            [40, 50],
+            [
+                &[41, 41, 41][..],
+                &[42, 43, 43, 43, 44, 44, 45, 45, 46, 46, 47, 47, 48, 48][..],
+                &[49, 49, 49, 50][..],
+            ],
+            &[
+                "берёза",
+                "газе́та",
+                "где",
+                "дя́дя",
+                "ёлка",
+                "здесь",
+                "здра́вствуй (-те)",
+                "и́ли",
+                "костю́м",
+                "не",
+                "нет",
+                "па́ртия",
+                "рюкза́к",
+                "сестра́",
+                "тётя",
+                "я",
+                "я́блоко",
+            ][..],
+            &[
+                "До́брое у́тро!",
+                "До́брый день!",
+                "Приве́т!",
+                "До свида́ния!",
+                "Как тебя́ зову́т?",
+                "Меня́ зову́т…",
+                "Извини́ (-те)!",
+            ][..],
+        ),
     ] {
         ensure!(
             lesson.chapter == chapter && lesson.printed_pages == pages,
@@ -2284,10 +2332,15 @@ fn check_russian_grade7_lesson(
             .get(id)
             .with_context(|| format!("unknown Russian textbook topic {id}"))?;
         let page = entry.printed_page;
-        let path = book
-            .page_images
-            .get(&page)
-            .context("missing Russian textbook source page")?;
+        let (location, path) = match book.page_images.get(&page) {
+            Some(path) => (format!("印刷第 {page} 页"), path),
+            None => (
+                format!("印刷第 {page} 页（公开转写）"),
+                book.transcribed_pages
+                    .get(&page)
+                    .context("missing Russian textbook source page")?,
+            ),
+        };
         let qids = graph.questions_for(id);
         let [basic, transfer] = qids else {
             anyhow::bail!("expected basic and transfer questions for Russian textbook topic {id}");
@@ -2295,7 +2348,6 @@ fn check_russian_grade7_lesson(
         let (basic, transfer) = (&graph.questions[basic], &graph.questions[transfer]);
         let is_listening =
             topic.unit == "听辨" || id == "ru.hear-stressed-syllable-in-familiar-words";
-        let location = format!("印刷第 {page} 页");
         ensure!(
             (first_page..=last_page).contains(&page)
                 && ids.insert(id)
