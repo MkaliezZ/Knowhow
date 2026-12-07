@@ -63,4 +63,22 @@
 
 第 64 页核对聂耳《义勇军进行曲》、冼星海《黄河大合唱》、柴可夫斯基《天鹅湖》和格林卡《鲁斯兰与柳德米拉》。作品入口登记书中俄语题名与作曲者，练习区分作词、作曲、编舞和文学原作的署名。 [第 64 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/71.jpg) · [国家大剧院唱片展](https://www.chncpa.org/cgylx/yszl/zlsj/syzl/202601/t20260111_285367.shtml) · [《天鹅湖》剧目](https://site.mariinsky.ru/playbill/repertoire/ballet/swan_lake1/) · [格林卡歌剧节目](https://www.mariinsky.ru/playbill/playbill/2025/6/6/3_1900/)
 
-平台元数据预览到印刷第 42 页。第 43–65 页使用同版书影，页序为印刷页加 7。第 5 课第 66–81 页已逐页核对书影，待接入选练。书后词表从第 109 页开始。 [公开阅读目录](https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/) · [第 66 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/73.jpg) · [第 81 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/88.jpg) · [第 109 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/116.jpg)
+## Уро́к 5 · 学校、课堂与复数第六格
+
+| 印刷页 | 活动与选练内容 |
+| --- | --- |
+| 66–69 | 按场所选择 в 或 на，查证四位中国文艺人物，将单数话题改为复数。用名词、形容词和代词的复数第六格回答 О ком? 或 О чём? |
+| 70–73 | 补全跨页学校短文，用四处空位写教室、课程和谈话内容。听辨来客身份、学校设施、讨论话题及受邀课程，进行五人角色练习 |
+| 73–76 | 阅读《航天员》，按老师与学生的言行定位证据，从学生视角复述，并用六张提示条与一张自填提示说明兴趣、梦想和行动 |
+| 77–79 | 区分主动听与听见，练习听、选择、得知、学习的动词体及课程与职业问答，借普希金短文及五项提示拟写学校介绍 |
+| 80–81 | 依据五项提示制作图书简介，查证中俄语影片和海报线索，登记 21 个词头、47 个明列或按词尾展开的词形及 1 个附列副词 |
+
+92 个选练入口连接 47 个去重知识点。24 组活动保留 71 个编号小项和 9 项语法及提示。新增 45 个知识点、90 道题和 68 条图谱关系，其中 6 条跨学科。一个短句支持输入作答。8 段听辨使用原创合成录音，教材原配录音待核对。 [第 66 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/73.jpg) · [第 81 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/88.jpg)
+
+第 69 页复数第一格栏的三行印作 мой、твой、свой。选练用标准复数 мои́、твои́、свои́ 对照第六格 мои́х、твои́х、свои́х。 [第 69 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/76.jpg) · [俄语物主代词变格表](https://www.slovari.ru/default.aspx?p=259&s=0)
+
+第 67 页四位人物沿用教材所列俄文姓名。老舍沿用第 3 课文学题组，鲁迅、齐白石和徐悲鸿各有题组。第 79 页追加普希金博物馆资料，供阅读时回查。 [老舍旧居](https://wwj.beijing.gov.cn/bjww/362679/362680/482911/608440/index.html) · [北京画院齐白石条目](https://www.bjaa.com.cn/artist.html?artist=319&clg=82&hcs=1) · [故宫博物院鲁迅条目](https://www.dpm.org.cn/lemmas/241203.html) · [徐悲鸿纪念馆](https://www.xbhjng.com.cn/web/) · [普希金博物馆](https://www.pushkinmuseum.ru/filialy/gosudarstvennyy-muzey-a-s-pushkina/)
+
+第 80 页影片活动选三部中国动画《小蝌蚪找妈妈》《大闹天宫》《九色鹿》，三部苏联俄语动画 «Та́йна тре́тьей плане́ты»、«Кани́кулы Бонифа́ция» 和 «Ви́нни-Пух»。练习用原题和制作背景识别版本，用海报的可见细节和机构简介分别支持观察与情节说明。 [第 80 页活动](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/87.jpg) · [中国动画资料](https://animation.china.com.cn/2024-03/19/content_42713931.html) · [上海市政府新闻办片单](https://www.shio.gov.cn/TrueCMS/shxwbgs/ywts/content/9957a612-0279-42c6-a241-db31cd41226a.htm) · [《第三行星的秘密》档案](https://www.rusf.ru/kb/films/tajna_tretej_planety/film.htm) · [《狮子波尼法斯的假期》节目目录](https://www.karusel-tv.ru/announce/9950-kanikuly_bonifaciya) · [《维尼熊》文化目录](https://www.culture.ru/s/souzmultfilm/)
+
+平台元数据预览到印刷第 42 页。第 43–81 页使用同版书影，页序为印刷页加 7。第 6 课第 82–98 页已逐页核对书影，待接入选练。第 7 课为全册自测，从印刷第 99 页开始。书后词表从第 109 页开始。 [公开阅读目录](https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/) · [第 82 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/89.jpg) · [第 99 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/106.jpg)
