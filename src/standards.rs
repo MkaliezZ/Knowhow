@@ -327,8 +327,21 @@ struct Requirement {
     required_readings: Option<[u8; 2]>,
     #[serde(default)]
     reading_samples: Vec<RussianReadingSample>,
+    lexeme: Option<RussianLexeme>,
     #[serde(default)]
     preparation_only: bool,
+}
+
+#[derive(Deserialize)]
+struct RussianLexeme {
+    headword: String,
+    forms: Vec<String>,
+    meaning: String,
+    letter: String,
+    ordinal: u8,
+    elective: bool,
+    printed_tag: Option<String>,
+    form_note: Option<String>,
 }
 
 #[derive(Deserialize)]
@@ -6318,6 +6331,7 @@ const RUSSIAN_COMPULSORY_IMPLEMENTATION_VOLUME: &str = "课程实施";
 const RUSSIAN_COMPULSORY_INVENTORY_VOLUME: &str = "语音与语法附录";
 const RUSSIAN_COMPULSORY_ORAL_VOLUME: &str = "日常用语附录";
 const RUSSIAN_COMPULSORY_CASES_VOLUME: &str = "教学案例附录";
+const RUSSIAN_COMPULSORY_LEXICON_VOLUME: &str = "词汇附录";
 
 pub(crate) fn is_russian_compulsory_volume(volume: &str) -> bool {
     matches!(
@@ -6329,6 +6343,7 @@ pub(crate) fn is_russian_compulsory_volume(volume: &str) -> bool {
             | RUSSIAN_COMPULSORY_INVENTORY_VOLUME
             | RUSSIAN_COMPULSORY_ORAL_VOLUME
             | RUSSIAN_COMPULSORY_CASES_VOLUME
+            | RUSSIAN_COMPULSORY_LEXICON_VOLUME
     )
 }
 
@@ -7137,19 +7152,111 @@ fn russian_compulsory_oral_and_teaching_case_sections() -> Vec<RussianCurriculum
     .collect()
 }
 
+fn russian_vocabulary_forms(text: &str) -> impl Iterator<Item = &str> {
+    text.split(|c| !matches!(c, 'А'..='я' | 'Ё' | 'ё' | '\u{301}'))
+        .filter(|word| !word.is_empty())
+}
+
+fn russian_compulsory_lexicon_sections(rows: &[Requirement]) -> Result<Vec<RussianCurriculumRow>> {
+    const COUNTS: &[(&[u16], usize, usize)] = &[
+        (&[54], 6, 1),
+        (&[55], 23, 3),
+        (&[56], 23, 1),
+        (&[57], 24, 4),
+        (&[58], 23, 5),
+        (&[59], 23, 4),
+        (&[60], 24, 3),
+        (&[61], 23, 2),
+        (&[62], 21, 1),
+        (&[63], 22, 0),
+    ];
+    ensure!(
+        rows.len() == COUNTS.iter().map(|&(_, count, _)| count).sum::<usize>(),
+        "义教俄语课标附录 4 已核词条数不完整"
+    );
+    let mut rows = rows.iter();
+    let mut seen = BTreeSet::new();
+    let mut scopes = Vec::new();
+    for &(pages, count, elective_count) in COUNTS {
+        let page = pages[0];
+        let mut electives = 0;
+        for (index, row) in rows.by_ref().take(count).enumerate() {
+            let entry = row.lexeme.as_ref().context("义教俄语课标缺词条信息")?;
+            let letter: String = entry
+                .headword
+                .chars()
+                .take(1)
+                .flat_map(char::to_uppercase)
+                .collect();
+            let printed_forms: BTreeSet<_> = russian_vocabulary_forms(&entry.headword)
+                .chain(
+                    entry
+                        .form_note
+                        .iter()
+                        .flat_map(|note| russian_vocabulary_forms(note)),
+                )
+                .collect();
+            let forms: BTreeSet<_> = entry.forms.iter().map(String::as_str).collect();
+            let mark = if entry.elective { "★ " } else { "" };
+            let ordinal = index + 1;
+            ensure!(
+                usize::from(entry.ordinal) == ordinal
+                    && !entry.meaning.trim().is_empty()
+                    && !letter.is_empty()
+                    && entry.letter == letter
+                    && !forms.is_empty()
+                    && forms.len() == entry.forms.len()
+                    && forms == printed_forms
+                    && entry.printed_tag.as_deref().is_none_or(|tag| {
+                        matches!(tag, "阳" | "阴" | "中" | "复" | "未" | "完" | "短尾")
+                    })
+                    && seen.insert(entry.headword.as_str()),
+                "义教俄语课标附录 4 第 {page} 页第 {ordinal} 条的词形或编号不符"
+            );
+            electives += usize::from(entry.elective);
+            scopes.push(RussianCurriculumRow {
+                section: format!(
+                    "附录 4 · 第 {page} 页 · {ordinal} · {mark}{}",
+                    entry.headword
+                ),
+                volume: RUSSIAN_COMPULSORY_LEXICON_VOLUME,
+                unit: if entry.elective {
+                    "选学词"
+                } else {
+                    "必学词"
+                },
+                grade: None,
+                pages,
+                preparation: false,
+                required_headwords: None,
+            });
+        }
+        ensure!(
+            electives == elective_count,
+            "义教俄语课标附录 4 第 {page} 页选学数量不符"
+        );
+    }
+    Ok(scopes)
+}
+
 fn check_russian_compulsory_requirements(graph: &Catalog, rows: &[Requirement]) -> Result<()> {
-    let expected: Vec<_> = russian_compulsory_objective_sections()
+    let mut expected: Vec<_> = russian_compulsory_objective_sections()
         .chain(russian_compulsory_knowledge_sections())
         .chain(russian_compulsory_skills_sections())
         .chain(russian_compulsory_implementation_sections())
         .chain(russian_compulsory_oral_and_teaching_case_sections())
         .collect();
+    let lexicon_rows = rows
+        .get(expected.len()..)
+        .context("义教俄语课标正文或附录缺项")?;
+    expected.extend(russian_compulsory_lexicon_sections(lexicon_rows)?);
     ensure!(
         graph.sources[RUSSIAN_COMPULSORY_SOURCE].url == RUSSIAN_COMPULSORY_PDF
             && rows.len() == expected.len(),
         "义教俄语课标目录条目或正式原件不完整"
     );
     let mut registered = BTreeSet::new();
+    let mut lexicon_questions = BTreeSet::new();
     for (row, expected) in rows.iter().zip(expected) {
         let RussianCurriculumRow {
             section,
@@ -7173,6 +7280,7 @@ fn check_russian_compulsory_requirements(graph: &Catalog, rows: &[Requirement]) 
                 && row.reference.as_deref() == Some(&reference)
                 && row.preparation_only == preparation
                 && row.required_headwords == required_headwords
+                && row.lexeme.is_some() == (volume == RUSSIAN_COMPULSORY_LEXICON_VOLUME)
                 && row
                     .observation
                     .as_ref()
@@ -7205,6 +7313,12 @@ fn check_russian_compulsory_requirements(graph: &Catalog, rows: &[Requirement]) 
         );
         let ids = row.topics.as_ref().context("义教俄语课标缺知识点清单")?;
         ensure!(!ids.is_empty(), "义教俄语课标 {section} 无知识点");
+        if row.lexeme.is_some() {
+            ensure!(
+                ids.len() == 1 && row.questions.iter().all(|id| lexicon_questions.insert(id)),
+                "义教俄语课标 {section} 缺独立词条题证"
+            );
+        }
         for id in ids {
             let topic = graph
                 .topics
@@ -7240,6 +7354,20 @@ fn check_russian_compulsory_requirements(graph: &Catalog, rows: &[Requirement]) 
                     }),
                 "义教俄语课标 {section} 的知识点 {id} 缺原页、同年级或配套题证"
             );
+            if let Some(entry) = &row.lexeme
+                && id.starts_with("ru.standard-lexicon-")
+            {
+                let basic_forms: BTreeSet<_> =
+                    russian_vocabulary_forms(&graph.questions[&questions[0]].prompt).collect();
+                ensure!(
+                    topic.source == RUSSIAN_COMPULSORY_SOURCE
+                        && entry
+                            .forms
+                            .iter()
+                            .all(|form| basic_forms.contains(form.as_str())),
+                    "义教俄语课标 {section} 缺词头或附列词形"
+                );
+            }
             if volume == RUSSIAN_COMPULSORY_ORAL_VOLUME {
                 ensure!(
                     ids.len() == 1
@@ -7804,6 +7932,42 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn russian_compulsory_lexicon_keeps_electives_wrapped_forms_and_homographs() {
+        let graph = Catalog::embedded().unwrap();
+        let mut registry: BTreeMap<String, Vec<Requirement>> =
+            serde_json::from_str(RUSSIAN_COMPULSORY).unwrap();
+        let rows = registry.get_mut(RUSSIAN_COMPULSORY_SOURCE).unwrap();
+        check_russian_compulsory_requirements(&graph, rows).unwrap();
+
+        let possession = rows
+            .iter()
+            .find(|row| row.section == "附录 4 · 第 62 页 · 6 · есть")
+            .unwrap();
+        let eating = rows
+            .iter()
+            .find(|row| row.section == "附录 4 · 第 62 页 · 7 · есть/съесть")
+            .unwrap();
+        assert_ne!(possession.topics, eating.topics);
+
+        let wrapped = rows
+            .iter()
+            .position(|row| {
+                row.lexeme
+                    .as_ref()
+                    .is_some_and(|entry| entry.headword.starts_with("до́лжен,"))
+            })
+            .unwrap();
+        let removed = rows[wrapped].lexeme.as_mut().unwrap().forms.pop().unwrap();
+        assert_eq!(removed, "должны́");
+        assert!(check_russian_compulsory_requirements(&graph, rows).is_err());
+        rows[wrapped].lexeme.as_mut().unwrap().forms.push(removed);
+
+        let start = rows.iter_mut().find(|row| row.lexeme.is_some()).unwrap();
+        start.lexeme.as_mut().unwrap().elective = true;
+        assert!(russian_compulsory_lexicon_sections(&rows[399..]).is_err());
+    }
 
     #[test]
     fn russian_compulsory_oral_and_case_entries_keep_preparation_and_original_grade() {
