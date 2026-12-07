@@ -272,7 +272,7 @@ async fn main() -> Result<()> {
                 russian_grade8_upper.glossary_placements
             );
             println!(
-                "人教版俄语八年级下册前五课：{} 个选练入口、{} 个听辨入口、{} 组活动及 {} 个编号小项、{} 项语法及提示、{} 个词项（含 {} 个主题词项）、{} 个对照文学作品、{} 项音乐作品、{} 位文艺人物及 {} 部影片",
+                "人教版俄语八年级下册前六课：{} 个选练入口、{} 个听辨入口、{} 组活动及 {} 个编号小项、{} 项语法及提示、{} 个词项（含 {} 个主题词项）、{} 个对照文学作品、{} 项音乐作品、{} 位文艺人物及 {} 部影片",
                 russian_grade8_lower.placements,
                 russian_grade8_lower.listening,
                 russian_grade8_lower.exercises,

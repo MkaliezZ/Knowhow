@@ -81,4 +81,18 @@
 
 第 80 页影片活动选三部中国动画《小蝌蚪找妈妈》《大闹天宫》《九色鹿》，三部苏联俄语动画 «Та́йна тре́тьей плане́ты»、«Кани́кулы Бонифа́ция» 和 «Ви́нни-Пух»。练习用原题和制作背景识别版本，用海报的可见细节和机构简介分别支持观察与情节说明。 [第 80 页活动](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/87.jpg) · [中国动画资料](https://animation.china.com.cn/2024-03/19/content_42713931.html) · [上海市政府新闻办片单](https://www.shio.gov.cn/TrueCMS/shxwbgs/ywts/content/9957a612-0279-42c6-a241-db31cd41226a.htm) · [《第三行星的秘密》档案](https://www.rusf.ru/kb/films/tajna_tretej_planety/film.htm) · [《狮子波尼法斯的假期》节目目录](https://www.karusel-tv.ru/announce/9950-kanikuly_bonifaciya) · [《维尼熊》文化目录](https://www.culture.ru/s/souzmultfilm/)
 
-平台元数据预览到印刷第 42 页。第 43–81 页使用同版书影，页序为印刷页加 7。第 6 课第 82–98 页已逐页核对书影，待接入选练。第 7 课为全册自测，从印刷第 99 页开始。书后词表从第 109 页开始。 [公开阅读目录](https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/) · [第 82 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/89.jpg) · [第 99 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/106.jpg)
+## Уро́к 6 · 家庭与复数第四格
+
+| 印刷页 | 活动与选练内容 |
+| --- | --- |
+| 82–86 | 用单数格位表达看见、询问姓名或打电话，绘制家庭树，按动物性区分复数第四格的词形，说明亲属的职业和日常活动 |
+| 87–89 | 配合复数形容词与代词，练习从宾语切换到主语。按图表达家务行动，听辨生日礼物和亲子对话 |
+| 90–92 | 按母亲出发、父女迁居、石上署名和海边谈话读《妈妈》。区分正在理解与终于明白，并引用细节描述故事人物 |
+| 92–94 | 区分开始、出发、生气、发生、出错和寻找等动词，听出父母及祖父母的生日礼物 |
+| 95–98 | 补全家庭短文，按第三人称复述玛莎的看法，回应生活困扰并做家务自评。登记 24 个词头、64 个明列或按词尾展开的词形及 4 个附列副词 |
+
+91 个选练入口连接 43 个去重知识点。24 组活动保留 74 个编号小项和 4 个内嵌小问。11 项语法及提示可定位到原页。新增 39 个知识点、78 道题和 61 条图谱关系，其中 5 条跨学科。一个短句支持输入作答，12 段听辨使用原创合成录音，教材原配录音待核对。 [第 82 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/89.jpg) · [第 98 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/105.jpg)
+
+第 86 页复数第一格栏的三行印作 мой、твой、свой。选练用 标准复数 мои́、твои́、свои́，对照指人时第四格的 мои́х、твои́х、свои́х。练习等待时用指人的 «ждать кого́» 例句，同时保留词表中事物搭配可见第二格的说明。 [第 86 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/93.jpg) · [俄语变格表](https://www.slovari.ru/default.aspx?p=259&s=0) · [ждать 格位用法](https://gramota.ru/spravka/vopros/172983)
+
+平台元数据预览到印刷第 42 页。第 43–98 页使用同版书影，页序为印刷页加 7。第 7 课全册自测在第 99–108 页，词汇表在第 109–114 页。两部分书影已逐页核对，选练与词项回查待接入。 [公开阅读目录](https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/) · [第 99 页自测起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/106.jpg) · [第 109 页词表起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image/116.jpg)

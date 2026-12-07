@@ -3650,7 +3650,7 @@ pub fn check_russian_grade8_lower(graph: &Catalog) -> Result<RussianGrade8LowerC
             && book.public_preview_count == Some(48)
             && book.image_offset == 7
             && book.page_images.keys().copied().eq(1..=42)
-            && book.facsimile_pages.keys().copied().eq(43..=81)
+            && book.facsimile_pages.keys().copied().eq(43..=98)
             && book.page_images.iter().chain(&book.facsimile_pages).all(|(page, path)| {
                 [1, 2, 3].into_iter().any(|mirror| {
                     path == &format!(
@@ -3664,12 +3664,13 @@ pub fn check_russian_grade8_lower(graph: &Catalog) -> Result<RussianGrade8LowerC
     );
     type LessonCheck =
         fn(&RussianTextbookSection, &BTreeSet<&str>, usize) -> Result<RussianGrade8LowerCoverage>;
-    let checks: [LessonCheck; 5] = [
+    let checks: [LessonCheck; 6] = [
         check_russian_grade8_lower_travel,
         check_russian_grade8_lower_weather,
         check_russian_grade8_lower_shopping,
         check_russian_grade8_lower_interests,
         check_russian_grade8_lower_school,
+        check_russian_grade8_lower_family,
     ];
     ensure!(
         book.sections.len() == checks.len(),
@@ -5109,6 +5110,270 @@ fn check_russian_grade8_lower_school_references(lesson: &RussianTextbookSection)
         "incomplete Russian school lesson supporting sources"
     );
     Ok(())
+}
+
+fn check_russian_grade8_lower_family(
+    lesson: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+    listening: usize,
+) -> Result<RussianGrade8LowerCoverage> {
+    let thematic = &["гео́лог", "ка́мень", "погиба́ть/поги́бнуть"];
+    let expected = RussianThematicLesson {
+        unit: "家庭与复数第四格",
+        pages: [82, 98],
+        exercises: [
+            &[83, 83],
+            &[85, 85, 87, 87, 88, 88],
+            &[89, 89, 90],
+            &[91, 92, 92, 92, 92],
+            &[92, 94, 94, 94, 95, 95, 96, 97],
+        ],
+        grammar: &[
+            ("名词复数第四格", 84),
+            ("Что? / Кого?", 84),
+            ("形容词和代词复数第四格", 86),
+            ("тебя́ и твои́х сестёр", 86),
+            ("роди́телей / роди́тели", 90),
+            ("пое́хала / прие́хала", 90),
+            ("позвони́ла / звони́ла", 90),
+            ("прие́хали / е́хали", 90),
+            ("М. Г. То́карева", 91),
+            ("поняла́ / не понима́ла", 91),
+            ("каки́м мо́жет быть то́лько мо́ре", 91),
+        ],
+        vocabulary: &[
+            (
+                97,
+                &[
+                    "ва́жный",
+                    "гость",
+                    "доро́га",
+                    "ждать",
+                    "иска́ть",
+                    "мо́ре",
+                    "наприме́р",
+                    "начина́ть/нача́ть",
+                ],
+            ),
+            (
+                98,
+                &[
+                    "немно́го",
+                    "о́коло",
+                    "опа́сный",
+                    "ошиба́ться/ошиби́ться",
+                    "пое́хать",
+                    "пойти́",
+                    "раз",
+                    "серди́ться/рассерди́ться",
+                    "случа́ться/случи́ться",
+                    "сме́лый",
+                    "стро́гий",
+                    "уважа́ть",
+                    "зна́чит",
+                    "гео́лог",
+                    "ка́мень",
+                    "погиба́ть/поги́бнуть",
+                ],
+            ),
+        ],
+        elective_words: &["зна́чит"],
+        expressions: &[],
+    };
+    ensure!(
+        lesson.chapter == "Уро́к 6"
+            && lesson.unit == expected.unit
+            && lesson.printed_pages == expected.pages
+            && lesson.review_groups.is_empty()
+            && lesson.appendix_vocabulary.is_empty()
+            && lesson.phonetics_items.is_empty()
+            && lesson.numerals.is_empty()
+            && lesson.literary_works.is_empty()
+            && lesson.musical_works.is_empty()
+            && lesson.cultural_figures.is_empty()
+            && lesson.films.is_empty()
+            && lesson
+                .topics
+                .iter()
+                .map(|entry| entry.printed_page)
+                .collect::<BTreeSet<_>>()
+                .into_iter()
+                .eq(82..=98),
+        "invalid Russian Grade 8 lower family lesson"
+    );
+    check_russian_thematic_lesson(lesson, &expected, ids)?;
+    for term in &lesson.lesson_vocabulary {
+        let forms = match term.word.as_str() {
+            "ва́жный" => "ва́жная|ва́жное|ва́жные",
+            "гость" => "го́стя|го́сти|госте́й",
+            "доро́га" => "доро́ги",
+            "ждать" => "жду́|ждёшь|ждут",
+            "иска́ть" => "ищу́|и́щешь|и́щут",
+            "мо́ре" => "мо́ря|моря́",
+            "начина́ть/нача́ть" => {
+                "начина́ю|начина́ешь|начина́ют|начну́|начнёшь|начну́т|на́чал|начала́|на́чали"
+            }
+            "опа́сный" => "опа́сная|опа́сное|опа́сные",
+            "ошиба́ться/ошиби́ться" => {
+                "ошиба́юсь|ошиба́ешься|ошиба́ются|ошибу́сь|ошибёшься|ошибу́тся|оши́бся|оши́блась|оши́блись"
+            }
+            "пое́хать" => "пое́ду|пое́дешь|пое́дут",
+            "пойти́" => "пойду́|пойдёшь|пойду́т",
+            "раз" => "ра́за|ра́зу|разы́",
+            "серди́ться/рассерди́ться" => {
+                "сержу́сь|се́рдишься|се́рдятся|рассержу́сь|рассе́рдишься|рассе́рдятся"
+            }
+            "случа́ться/случи́ться" => "случа́ется|случа́ются|случи́тся|случа́тся",
+            "сме́лый" => "сме́лая|сме́лое|сме́лые",
+            "стро́гий" => "стро́гая|стро́гое|стро́гие",
+            "уважа́ть" => "уважа́ю|уважа́ешь|уважа́ют",
+            _ => "",
+        };
+        let related = match term.word.as_str() {
+            "ва́жный" => Some("ва́жно"),
+            "опа́сный" => Some("опа́сно"),
+            "сме́лый" => Some("сме́ло"),
+            "стро́гий" => Some("стро́го"),
+            _ => None,
+        };
+        ensure!(
+            term.thematic == thematic.contains(&term.word.as_str())
+                && term.related_form.as_deref() == related
+                && term
+                    .inflected_forms
+                    .iter()
+                    .map(String::as_str)
+                    .eq(forms.split_terminator('|')),
+            "invalid Russian family lesson vocabulary form {}",
+            term.word
+        );
+    }
+    let supporting = [
+        (
+            "ru.pep8b-agree-russian-plural-accusative-adjectives-and-determiners-by-animacy",
+            86,
+            "https://www.slovari.ru/default.aspx?p=259&s=0",
+        ),
+        (
+            "ru.pep8b-use-russian-zhdat-and-uvazhat-with-family-objects",
+            97,
+            "https://gramota.ru/spravka/vopros/172983",
+        ),
+    ];
+    ensure!(
+        lesson
+            .supporting_references
+            .iter()
+            .map(|entry| (entry.topic.as_str(), entry.reference.as_str()))
+            .eq(supporting.iter().map(|(id, _, url)| (*id, *url)))
+            && supporting.iter().all(|(id, page, _)| {
+                lesson
+                    .topics
+                    .iter()
+                    .any(|entry| entry.id == *id && entry.printed_page == *page)
+            }),
+        "incomplete Russian family lesson supporting sources"
+    );
+    let subitems = check_russian_grade8_lower_family_activities(lesson)?;
+    Ok(RussianGrade8LowerCoverage {
+        placements: lesson.topics.len(),
+        listening,
+        exercises: expected.exercises.iter().map(|group| group.len()).sum(),
+        subitems,
+        grammar: lesson.grammar_items.len(),
+        words: lesson.lesson_vocabulary.len(),
+        thematic_words: thematic.len(),
+        ..Default::default()
+    })
+}
+
+fn check_russian_grade8_lower_family_activities(lesson: &RussianTextbookSection) -> Result<usize> {
+    type ActivityParts = &'static [&'static [(u16, usize)]];
+    let parts: [ActivityParts; 5] = [
+        &[&[(83, 4)], &[]],
+        &[
+            &[(85, 4)],
+            &[(85, 4)],
+            &[(87, 6)],
+            &[(87, 5)],
+            &[(88, 2)],
+            &[],
+        ],
+        &[&[], &[(89, 4), (90, 1)], &[]],
+        &[&[(91, 5)], &[(92, 6)], &[], &[], &[]],
+        &[
+            &[(92, 2), (93, 15)],
+            &[(94, 8)],
+            &[(94, 4)],
+            &[(94, 2)],
+            &[],
+            &[(96, 2)],
+            &[],
+            &[],
+        ],
+    ];
+    let labels: Vec<_> = ["ошиба́ться/ошиби́ться", "иска́ть"]
+        .into_iter()
+        .flat_map(|cue| (1..=4).map(move |number| format!("{cue} · {number})")))
+        .collect();
+    let mut total = 0;
+    for (activities, inventory) in [
+        &lesson.before_class,
+        &lesson.classroom_exercises,
+        &lesson.dialogue_exercises,
+        &lesson.reading_exercises,
+        &lesson.after_class,
+    ]
+    .into_iter()
+    .zip(parts)
+    {
+        ensure!(
+            activities.len() == inventory.len(),
+            "invalid Russian family activity count"
+        );
+        for (activity, pages) in activities.iter().zip(inventory) {
+            let location = (activity.printed_page, activity.number);
+            let slots = match location {
+                (83, 2) => Some(6),
+                (88, 6) | (92, 4) | (96, 7) => Some(3),
+                (92, 3) => Some(8),
+                (95, 5) => Some(13),
+                (97, 8) => Some(2),
+                _ => None,
+            };
+            ensure!(
+                russian_subitems_match(activity, pages, lesson) && activity.response_slots == slots,
+                "invalid Russian family activity at {location:?}"
+            );
+            for (index, part) in activity.subitems.iter().enumerate() {
+                let label = (location == (94, 2)).then(|| labels[index].as_str());
+                let double_slot = location == (83, 1) && part.number == 2;
+                let nested: &[(u16, usize)] = match (location, part.number) {
+                    ((95, 6), 1) => &[(96, 4)],
+                    _ => &[],
+                };
+                ensure!(
+                    part.printed_label.as_deref() == label
+                        && part.response_slots == double_slot.then_some(2)
+                        && russian_exercise_parts_match(
+                            &part.subitems,
+                            nested,
+                            &activity.topics,
+                            lesson
+                        )
+                        && part.subitems.iter().all(|child| {
+                            child.printed_label.is_none()
+                                && child.response_slots.is_none()
+                                && child.subitems.is_empty()
+                        }),
+                    "invalid Russian family subitem at {location:?} number {}",
+                    part.number
+                );
+                total += 1 + part.subitems.len();
+            }
+        }
+    }
+    Ok(total)
 }
 
 fn check_russian_grade8_literary_works(lesson: &RussianTextbookSection) -> Result<usize> {
