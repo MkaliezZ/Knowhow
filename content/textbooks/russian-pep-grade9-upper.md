@@ -79,4 +79,19 @@
 
 三星堆展览名称与主题可回查馆方资料。教材中的集合时间按对话作答。苏霍姆林斯基人物条目按教育图书馆资料核对。中俄作息对照活动记录当地时间、样本和来源。 [中国国家博物馆三星堆资料](https://www.chnmuseum.cn/sp/gbzl/202601/t20260113_278471.shtml) · [苏霍姆林斯基生平](https://dnpb.gov.ua/informatsiyno-bibliohrafichni-resursy/vydatni-pedahohy/sukhomlynskyy-v-o/biohrafiya/)
 
-第 6 课印刷第 77–92 页的 16 张同版书影已逐页预核。已定位第二人称命令式、标价与购物、唐诗选本对话、给妈妈选礼物及 28 个课内词头。 [第 77 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/84.jpg) · [第 92 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/99.jpg)
+## Уро́к 6 · 购物、价格与命令式
+
+| 印刷页 | 活动与选练内容 |
+| --- | --- |
+| 77–79 | 按食品和文具分类并说购买地点，读 80、90、100 和 1000，核查中俄网购材料的调查范围与指标。区分亲近和礼貌的命令式 |
+| 80–82 | 用常见词干形式发出请求或劝阻，按标价报出多位数和卢布词形，用总金额与已知项目求清单缺项，并重组服装店对话 |
+| 82–84 | 听辨莫斯科书店中赠礼对象、实体店偏好、《唐诗三百首》及结账方式。区分诗人署名与选本编选者 |
+| 84–87 | 梳理科利亚为妈妈买花的原因，分别记录家人送的礼物。以第一人称改述，核对日期、第三格、买和选的动词体及引出情绪原因的 «от» |
+| 87–90 | 按实际任务用命令式和例句补全购物短文，比较网购和实体店理由，依据人物、购买地点及价格三张编号卡设计并演出短剧 |
+| 90–92 | 登记 28 个课内词头、75 个展开或附列词形和 1 个附列副词。林列的两个选学词和两个主题词可单独识别 |
+
+122 个选练入口覆盖 57 个去重知识点，其中 14 个沿用既有题组。23 组活动含 54 个编号小项、12 项语法及提示和 5 类交际用语。另核对 3 位诗人与 1 部选本。新增 43 个知识点、86 道原创题和 71 条图谱关系，其中 12 条跨学科。礼貌命令式可直接输入俄语短句。新增 14 段原创合成听辨，教材原配录音待核查。 [第 77 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/84.jpg) · [第 92 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/99.jpg)
+
+《唐诗三百首》按书目及编选资料登记，李白、杜甫和白居易是课文明确提到的三位作者。在网购调查活动中，零售额、是否使用网购与网购偏好分别按各资料的实际指标填写。 [《唐诗三百首》书目](https://ctext.org/library.pl?if=en&remap=gb&res=87925) · [孙洙与选本](https://daj.wuxi.gov.cn/doc/2009/02/17/2425127.shtml) · [俄罗斯国家统计局调查资料](https://rosstat.gov.ru/opendata/7708234640-IKT-twenty-twenty-five) · [中国国家统计局网上零售数据](https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962323.html)
+
+第 7 课印刷第 93–102 页的自测与第 103–108 页书后词表已逐页预核。已定位自测五组活动、16 个自测词头，以及可回查七课词表的 180 个书后词头。 [第 93 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/100.jpg) · [第 108 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/115.jpg)

@@ -3770,7 +3770,7 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
             && book.image_offset == 7
             && book.page_images.is_empty()
             && book.transcribed_pages.is_empty()
-            && book.facsimile_pages.keys().copied().eq(1..=76)
+            && book.facsimile_pages.keys().copied().eq(1..=92)
             && book.facsimile_pages.iter().all(|(page, url)| {
                 [1, 2, 3].into_iter().any(|mirror| {
                     url == &format!(
@@ -3783,12 +3783,13 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
     );
     type LessonCheck =
         fn(&RussianTextbookSection, &BTreeSet<&str>, usize) -> Result<RussianGrade9UpperCoverage>;
-    let checks: [LessonCheck; 5] = [
+    let checks: [LessonCheck; 6] = [
         check_russian_grade9_upper_internet,
         check_russian_grade9_upper_celebrations,
         check_russian_grade9_upper_homeland,
         check_russian_grade9_upper_professions,
         check_russian_grade9_upper_leisure,
+        check_russian_grade9_upper_shopping,
     ];
     ensure!(
         book.sections.len() == checks.len(),
@@ -3813,6 +3814,331 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
     }
     check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE9_UPPER_SOURCE, placements)?;
     Ok(coverage)
+}
+
+fn check_russian_grade9_upper_shopping(
+    lesson: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+    listening: usize,
+) -> Result<RussianGrade9UpperCoverage> {
+    let thematic = ["запла́кать", "поку́пка"];
+    let expected = RussianThematicLesson {
+        unit: "购物、价格与命令式",
+        pages: [77, 92],
+        exercises: [
+            &[78, 78],
+            &[80, 80, 81, 81, 82, 82],
+            &[83, 84, 84],
+            &[86, 86, 86, 87, 87],
+            &[87, 88, 88, 89, 89, 89, 90],
+        ],
+        grammar: &[
+            ("动词第二人称命令式", 79),
+            ("动词第二人称命令式的构成", 79),
+            ("建议或告诫的否定命令式", 81),
+            ("Ко́ле / Ко́ля", 84),
+            ("вы́брал / выбира́л", 84),
+            ("покупа́ет / ку́пит", 84),
+            ("ма́ме / ма́му", 85),
+            ("тебе́ / тебя́", 85),
+            ("выбира́й / выбира́ешь", 85),
+            ("в но́вом пла́тье", 85),
+            ("вспомина́ть о со́лнце и ле́те", 86),
+            ("от сча́стья", 86),
+        ],
+        vocabulary: &[
+            (90, &["во́семьдесят", "девяно́сто", "дека́брь", "за"]),
+            (
+                91,
+                &[
+                    "зи́мний",
+                    "ла́дно",
+                    "от",
+                    "отли́чный",
+                    "передава́ть/переда́ть",
+                    "пла́кать",
+                    "подожда́ть",
+                    "руба́шка",
+                    "сади́ться/сесть",
+                    "све́жий",
+                    "собира́ться/собра́ться",
+                    "соль",
+                    "ста́вить/поста́вить",
+                    "сто",
+                    "торт",
+                    "ты́сяча",
+                ],
+            ),
+            (
+                92,
+                &[
+                    "улыба́ться/улыбну́ться",
+                    "цвет",
+                    "цена́",
+                    "ша́пка",
+                    "молча́ть",
+                    "сок",
+                    "запла́кать",
+                    "поку́пка",
+                ],
+            ),
+        ],
+        elective_words: &["молча́ть", "сок"],
+        expressions: &[
+            ("Скажи́те, пожа́луйста…", 79),
+            ("Ско́лько сто́ит…?", 81),
+            ("Ла́дно, я возьму́.", 82),
+            ("Куда́ мне плати́ть?", 83),
+            ("Плати́те вот здесь.", 83),
+        ],
+    };
+    ensure!(
+        lesson.chapter == "Уро́к 6"
+            && lesson.unit == expected.unit
+            && lesson.printed_pages == expected.pages
+            && lesson.review_groups.is_empty()
+            && lesson.appendix_vocabulary.is_empty()
+            && lesson.phonetics_items.is_empty()
+            && lesson.numerals.is_empty()
+            && lesson.musical_works.is_empty()
+            && lesson.films.is_empty()
+            && lesson
+                .topics
+                .iter()
+                .map(|entry| entry.printed_page)
+                .collect::<BTreeSet<_>>()
+                .into_iter()
+                .eq(77..=92),
+        "invalid Russian Grade 9 upper shopping lesson"
+    );
+    check_russian_thematic_lesson(lesson, &expected, ids)?;
+    for term in &lesson.lesson_vocabulary {
+        let forms = match term.word.as_str() {
+            "дека́брь" => "декабря́",
+            "зи́мний" => "зи́мняя|зи́мнее|зи́мние",
+            "отли́чный" => "отли́чная|отли́чное|отли́чные",
+            "передава́ть/переда́ть" => {
+                "передаю́|передаёшь|передаю́т|переда́м|переда́шь|переда́ст|передади́м|передади́те|передаду́т|пе́редал|переда́л|передала́|пе́редали|переда́ли"
+            }
+            "пла́кать" => "пла́чу|пла́чешь|пла́чут",
+            "подожда́ть" => "подожду́|подождёшь|подожду́т|подожда́л|подождала́|подожда́ли",
+            "руба́шка" => "руба́шки",
+            "сади́ться/сесть" => {
+                "сажу́сь|сади́шься|садя́тся|ся́ду|ся́дешь|ся́дут|сел|се́ла|се́ли"
+            }
+            "све́жий" => "све́жая|све́жее|све́жие",
+            "собира́ться/собра́ться" => {
+                "собира́юсь|собира́ешься|собира́ются|соберу́сь|соберёшься|соберу́тся|собра́лся|собрала́сь|собрали́сь"
+            }
+            "соль" => "со́ли",
+            "ста́вить/поста́вить" => {
+                "ста́влю|ста́вишь|ста́вят|поста́влю|поста́вишь|поста́вят"
+            }
+            "торт" => "то́рта|то́рты",
+            "ты́сяча" => "ты́сячи",
+            "улыба́ться/улыбну́ться" => {
+                "улыба́юсь|улыба́ешься|улыба́ются|улыбну́сь|улыбнёшься|улыбну́тся"
+            }
+            "цвет" => "цве́та|цвета́|цвето́в",
+            "цена́" => "цены́|це́ну|це́ны",
+            "ша́пка" => "ша́пки",
+            _ => "",
+        };
+        ensure!(
+            term.thematic == thematic.contains(&term.word.as_str())
+                && term.related_form.as_deref() == (term.word == "отли́чный").then_some("отли́чно")
+                && term
+                    .inflected_forms
+                    .iter()
+                    .map(String::as_str)
+                    .eq(forms.split_terminator('|')),
+            "invalid Russian Grade 9 upper shopping vocabulary form {}",
+            term.word
+        );
+    }
+    let subitems = check_russian_grade9_upper_shopping_activities(lesson)?;
+    check_russian_grade9_upper_shopping_references(lesson)?;
+    Ok(RussianGrade9UpperCoverage {
+        placements: lesson.topics.len(),
+        listening,
+        exercises: expected.exercises.iter().map(|group| group.len()).sum(),
+        subitems,
+        grammar: lesson.grammar_items.len(),
+        words: lesson.lesson_vocabulary.len(),
+        thematic_words: thematic.len(),
+        expressions: lesson.everyday_expressions.len(),
+        cultural_figures: lesson.cultural_figures.len(),
+        literary_works: lesson.literary_works.len(),
+    })
+}
+
+fn check_russian_grade9_upper_shopping_activities(
+    lesson: &RussianTextbookSection,
+) -> Result<usize> {
+    type ActivityParts = &'static [&'static [(u16, usize)]];
+    let parts: [ActivityParts; 5] = [
+        &[&[], &[]],
+        &[
+            &[(80, 6)],
+            &[(80, 4)],
+            &[(81, 3)],
+            &[],
+            &[(82, 3)],
+            &[(82, 6)],
+        ],
+        &[&[], &[(84, 5)], &[]],
+        &[&[(86, 5)], &[(86, 5)], &[(86, 3)], &[], &[]],
+        &[
+            &[(87, 3), (88, 4)],
+            &[(88, 4)],
+            &[],
+            &[],
+            &[],
+            &[],
+            &[(90, 3)],
+        ],
+    ];
+    let mut total = 0;
+    for (activities, inventory) in [
+        &lesson.before_class,
+        &lesson.classroom_exercises,
+        &lesson.dialogue_exercises,
+        &lesson.reading_exercises,
+        &lesson.after_class,
+    ]
+    .into_iter()
+    .zip(parts)
+    {
+        for (practice, pages) in activities.iter().zip(inventory) {
+            let location = (practice.printed_page, practice.number);
+            let slots = match location {
+                (78, 1) => Some(10),
+                (78, 2) => Some(2),
+                (81, 4) => Some(5),
+                (87, 4) | (89, 5) | (89, 6) => Some(1),
+                (87, 5) | (89, 4) => Some(4),
+                _ => None,
+            };
+            ensure!(
+                russian_subitems_match(practice, pages, lesson) && practice.response_slots == slots,
+                "invalid Russian Grade 9 upper shopping activity at {location:?}"
+            );
+            for part in &practice.subitems {
+                let part_slots = (location == (80, 2)).then_some(1);
+                let label = (location == (90, 7)).then(|| format!("{})", part.number));
+                ensure!(
+                    part.printed_label == label
+                        && part.response_slots == part_slots
+                        && part.minimum_words.is_none()
+                        && part.subitems.is_empty(),
+                    "invalid Russian Grade 9 upper shopping part at {location:?} number {}",
+                    part.number
+                );
+            }
+            total += practice.subitems.len();
+        }
+    }
+    Ok(total)
+}
+
+fn check_russian_grade9_upper_shopping_references(lesson: &RussianTextbookSection) -> Result<()> {
+    let [work] = lesson.literary_works.as_slice() else {
+        anyhow::bail!("invalid Russian Grade 9 upper shopping literary work count");
+    };
+    let located = |id, page| {
+        lesson
+            .topics
+            .iter()
+            .any(|entry| entry.id == id && entry.printed_page == page)
+    };
+    ensure!(
+        work.printed_page == 83
+            && work.author == "孙洙（蘅塘退士，编选）"
+            && work.title == "Три́ста стихотворе́ний та́нских поэ́тов"
+            && work.topic
+                == "ru.pep9a-identify-tang-anthology-in-russian-and-distinguish-listed-poets-from-compilation"
+            && work.reference == "https://ctext.org/library.pl?if=en&remap=gb&res=87925"
+            && located(work.topic.as_str(), 83)
+            && lesson.dialogue_exercises[1].topics.contains(&work.topic),
+        "invalid Russian Grade 9 upper shopping literary work"
+    );
+    let figures = [
+        (
+            "李白",
+            "Ли Бо",
+            "ru.pep9a-identify-li-bai-in-russian-by-dynasty-and-catalogue-evidence",
+            "https://www.dpm.org.cn/lemmas/240150.html",
+        ),
+        (
+            "杜甫",
+            "Ду Фу",
+            "ru.pep9a-identify-tang-anthology-in-russian-and-distinguish-listed-poets-from-compilation",
+            "https://www.cddfct.cn/go-c11.htm",
+        ),
+        (
+            "白居易",
+            "Бо Цзюйи́",
+            "ru.pep9a-identify-tang-anthology-in-russian-and-distinguish-listed-poets-from-compilation",
+            "https://www.hzarchives.org.cn/info/4733",
+        ),
+    ];
+    ensure!(
+        lesson.cultural_figures.len() == figures.len()
+            && lesson.cultural_figures.iter().zip(figures).all(
+                |(row, (name, russian, topic, url))| {
+                    row.printed_page == 83
+                        && row.name == name
+                        && row.russian_name == russian
+                        && row.topic == topic
+                        && row.reference == url
+                        && located(topic, 83)
+                }
+            ),
+        "invalid Russian Grade 9 upper shopping figures"
+    );
+    let expected: &[(&str, u16, &[&str])] = &[
+        (
+            "ru.pep9a-verify-russian-shopping-habit-claims-with-regional-scope-and-metric",
+            78,
+            &[
+                "https://rosstat.gov.ru/opendata/7708234640-IKT-twenty-twenty-five",
+                "https://11.rosstat.gov.ru/news/document/280566",
+                "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962323.html",
+            ],
+        ),
+        (
+            "ru.pep9a-identify-tang-anthology-in-russian-and-distinguish-listed-poets-from-compilation",
+            83,
+            &["https://daj.wuxi.gov.cn/doc/2009/02/17/2425127.shtml"],
+        ),
+        (
+            "ru.pep9a-compare-russian-and-chinese-birthday-gift-examples-by-recipient-and-source",
+            87,
+            &[
+                "https://www.fzmq.gov.cn/xjwz/zwgk/zfxxgkzdgz/ggwhty/whycbh/201906/t20190624_2923606.htm",
+                "https://urok.1sept.ru/publication/5180",
+            ],
+        ),
+    ];
+    let references = expected
+        .iter()
+        .flat_map(|(id, page, urls)| urls.iter().map(move |url| (*id, *page, *url)));
+    ensure!(
+        lesson.supporting_references.len()
+            == expected
+                .iter()
+                .map(|(_, _, urls)| urls.len())
+                .sum::<usize>()
+            && lesson
+                .supporting_references
+                .iter()
+                .zip(references)
+                .all(|(row, (id, page, url))| {
+                    row.topic == id && row.reference == url && located(id, page)
+                }),
+        "invalid Russian Grade 9 upper shopping references"
+    );
+    Ok(())
 }
 
 fn check_russian_grade9_upper_leisure(
