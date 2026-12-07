@@ -3302,9 +3302,83 @@
     "other_subject_topic_counts_matched": 22,
     "other_subject_source_catalogs_unchanged": true
   },
+  "russian_pep_grade9_upper_lesson5": {
+    "subject": "俄语",
+    "api_path": "/api/practice/russian-pep-grade9-upper",
+    "edition": "人教版义务教育俄语（2022年课标修订）",
+    "volume": "九年级上册",
+    "printed_pages": [
+      61,
+      76
+    ],
+    "platform_book_id": "70c2533f-eec7-93db-996b-99cba618458b",
+    "same_edition_facsimiles": [
+      68,
+      83
+    ],
+    "lesson_placements": 130,
+    "lesson_unique_topics": 64,
+    "lesson_listening_placements": 11,
+    "numbered_exercises_by_group": [
+      2,
+      6,
+      3,
+      5,
+      8
+    ],
+    "numbered_subitems_by_group": [
+      5,
+      17,
+      4,
+      7,
+      20
+    ],
+    "subitems_with_original_group_number": 0,
+    "unnumbered_response_slots": 98,
+    "slots_inside_numbered_subitems": 18,
+    "grammar_items": 10,
+    "lesson_terms_by_page": {
+      "75": 14,
+      "76": 13
+    },
+    "thematic_terms": 3,
+    "related_vocab_forms": 1,
+    "inflected_vocab_forms": 88,
+    "everyday_expressions": 5,
+    "culture_figures": 1,
+    "nested_questions": 0,
+    "supporting_references": 1,
+    "reused_topics": 21,
+    "new_topics": 43,
+    "new_diagnostic_questions": 86,
+    "new_typed_sentence_questions": 1,
+    "new_audio": 14,
+    "new_links": 69,
+    "new_cross_subject_links": 12,
+    "topics": 14874,
+    "diagnostic_questions": 109888,
+    "diagnostic_ready": 14810,
+    "observation_ready": 64,
+    "links": 23482,
+    "cross_subject_links": 4685,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 14874,
+    "isolated_topics": 0,
+    "rust_tests_passed": 164,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_checks_passed": 944,
+    "http_recordings_checked": 16,
+    "legacy_sqlite_sessions_resumed": 3,
+    "edge_smoke_passed": true,
+    "other_subject_topic_counts_matched": 22,
+    "other_subject_source_catalogs_unchanged": true
+  },
   "next_focus": {
     "subject": "其他学科核对后补充俄语教材，继续全学科开发",
-    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材第 1–4 课印刷第 1–60 页已接入。接续第 5 课印刷第 61–76 页，已逐页预核。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
+    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材第 1–5 课印刷第 1–76 页已接入。接续第 6 课印刷第 77–92 页，已逐页预核。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
       "publisher_image_base": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image",
@@ -3586,6 +3660,227 @@
       "reference_candidates": {"中国国家博物馆的三星堆资料": "https://www.chnmuseum.cn/sp/gbzl/202601/t20260113_278471.shtml", "苏霍姆林斯基生平": "https://dnpb.gov.ua/informatsiyno-bibliohrafichni-resursy/vydatni-pedahohy/sukhomlynskyy-v-o/biohrafiya/"},
       "image_sha256": {"68": "dd7de96b0c70a7e7a592dfecebe9d801408f31f766dc2dc21ec802cd83728d11", "69": "e2969628e9ab1a1addd84b4baaf2a531c5674b29dcb033fca90bd8f13ac2a08b", "70": "fcba4bd780a1e9b40cfd262bae2629ee1f2d301f105102a5f2851cad7edb4d81", "71": "38bd4e4cd0decb831a10ccb890e5892cf769944819daf479730e216f8e2fce59", "72": "4a096186aadc91a99e4f470e6995575641c8b81dcef3febfee501972f66301b0", "73": "74c8d139aff1c749e1943820fdb0d6c9cdde104bec02e33f7da9491f53d870cf", "74": "e45622399e1df31ef3e0c8c0e1678d0a14b978eff51e3f04cc78d3dab1969716", "75": "db8be8ddd24b3bdcef9f7db3fe79b099469fa38587d9c9c0df908063b68196eb", "76": "d84cf6b64fbffaa89f7a4c1035a9983d2b1ad5a8210a4146336d55ae2713d02c", "77": "8664fcf5c618a2c50acf6353e561c19f18fdfe79f860e67c23a1151d15a24ee1", "78": "3b5b98b2e095ab8ce4d2f2295e9570d7d756d357042ea62bb40963c87957a29d", "79": "1e421ef0dba6e72ed0734ea24dbb3e327592220ea665ef06253064ab28a3db76", "80": "7fb9624003ac6203fcd701e3230e0bee8965afac44c592b2fac422b75d29b3c3", "81": "4db28f874f802be407dc5067e9d883a5fbad3aeae91a16006101f6787d79842b", "82": "f1ce01035016a011f3518a080738cc7a1358b48739fb4036c5721c5d4c2e27bf", "83": "c46bc038649c085451c936b1a8afc2a36c7d3f640a25c26f003b1fe45601ed9e", "84": "7aa720c41e8fbb4f6dd138704c61ded0d15110dc8b4ea79fa5025aa256670de7"}
     },
+    "russian_grade9_upper_lesson6_source": {
+      "chapter": "Уро́к 6",
+      "title": "Где вы де́лаете поку́пки?",
+      "verified_printed_pages": [
+        77,
+        92
+      ],
+      "same_edition_facsimiles": [
+        84,
+        99
+      ],
+      "next_section_printed_page": 93,
+      "next_section_facsimile": 100,
+      "image_offset": 7,
+      "numbered_activities_by_group": [
+        2,
+        6,
+        3,
+        5,
+        7
+      ],
+      "numbered_items_by_group": [
+        0,
+        22,
+        5,
+        13,
+        14
+      ],
+      "exercise_pages_by_group": [
+        [
+          78,
+          78
+        ],
+        [
+          80,
+          80,
+          81,
+          81,
+          82,
+          82
+        ],
+        [
+          83,
+          84,
+          84
+        ],
+        [
+          86,
+          86,
+          86,
+          87,
+          87
+        ],
+        [
+          87,
+          88,
+          88,
+          89,
+          89,
+          89,
+          90
+        ]
+      ],
+      "headwords_by_page": {
+        "90": [
+          "во́семьдесят",
+          "девяно́сто",
+          "дека́брь",
+          "за"
+        ],
+        "91": [
+          "зи́мний",
+          "ла́дно",
+          "от",
+          "отли́чный",
+          "передава́ть/переда́ть",
+          "пла́кать",
+          "подожда́ть",
+          "руба́шка",
+          "сади́ться/сесть",
+          "све́жий",
+          "собира́ться/собра́ться",
+          "соль",
+          "ста́вить/поста́вить",
+          "сто",
+          "торт",
+          "ты́сяча"
+        ],
+        "92": [
+          "улыба́ться/улыбну́ться",
+          "цвет",
+          "цена́",
+          "ша́пка",
+          "молча́ть",
+          "сок",
+          "запла́кать",
+          "поку́пка"
+        ]
+      },
+      "elective_headwords": [
+        "молча́ть",
+        "сок"
+      ],
+      "related_forms": {
+        "отли́чный": "отли́чно"
+      },
+      "thematic_headwords": [
+        "запла́кать",
+        "поку́пка"
+      ],
+      "formal_grammar": [
+        [
+          "动词第二人称命令式",
+          79
+        ],
+        [
+          "动词第二人称命令式的构成",
+          79
+        ],
+        [
+          "建议或告诫的否定命令式",
+          81
+        ]
+      ],
+      "reading_notes": [
+        [
+          "Ко́ле / Ко́ля",
+          84
+        ],
+        [
+          "вы́брал / выбира́л",
+          84
+        ],
+        [
+          "покупа́ет / ку́пит",
+          84
+        ],
+        [
+          "ма́ме / ма́му",
+          85
+        ],
+        [
+          "тебе́ / тебя́",
+          85
+        ],
+        [
+          "выбира́й / выбира́ешь",
+          85
+        ],
+        [
+          "в но́вом пла́тье",
+          85
+        ],
+        [
+          "вспомина́ть о со́лнце и ле́те",
+          86
+        ],
+        [
+          "от сча́стья",
+          86
+        ]
+      ],
+      "activity_notes": {
+        "before_class_1_blank_shelf_labels": 8,
+        "before_class_1_blank_dialogue_replies": 2,
+        "before_class_2_unnumbered_inquiry_prompts": 2,
+        "classroom_2_blank_replies": 4,
+        "classroom_4_picture_price_labels": 6,
+        "classroom_4_supplied_example": 1,
+        "classroom_5_listed_total_rubles": 1054,
+        "dialogue_anthology_price_rubles": 480,
+        "reading_1_listening_parts": 5,
+        "reading_4_retell_slots": 1,
+        "reading_5_blank_table_cells": 4,
+        "after_class_1_parts_pages": [
+          87,
+          87,
+          87,
+          88,
+          88,
+          88,
+          88
+        ],
+        "after_class_4_blank_forms": 4,
+        "after_class_5_story_continuation_slots": 1,
+        "after_class_6_positions_on_pages": [
+          89,
+          89,
+          90,
+          90
+        ],
+        "after_class_6_blank_personal_position": 1,
+        "after_class_7_labeled_prompt_cards": 3
+      },
+      "reference_candidates": {
+        "唐诗三百首书目": "https://ctext.org/library.pl?if=en&remap=gb&res=87925",
+        "成都杜甫草堂": "https://www.cddfct.cn/go-c11.htm",
+        "俄罗斯联邦国家统计局 2025 年居民信息技术调查": "https://rosstat.gov.ru/opendata/7708234640-IKT-twenty-twenty-five",
+        "俄罗斯科米共和国 2024 年互联网使用调查": "https://11.rosstat.gov.ru/news/document/280566",
+        "中国国家统计局 2025 年网上零售分类口径": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962323.html"
+      },
+      "image_sha256": {
+        "84": "7aa720c41e8fbb4f6dd138704c61ded0d15110dc8b4ea79fa5025aa256670de7",
+        "85": "c316d7b8bc8b5b63354e4bf40c2be9b413d8ff7ba33164fc0e16f8a29a76ff60",
+        "86": "6bbaf95a8f5001c09c92d30c8838a323d6fb303f1edab4420b350967465dd5c1",
+        "87": "fbbc02f47ceb0d8302ed88073170f794bcc2eb85dfc9d8f85e0e98e6c82e3f9e",
+        "88": "b2a1bb9b7e169aa41e185cda524c42d31a80b44ea300b444fa38898205014b31",
+        "89": "bb8a6751e3a4472f2ca5c7296f0d6ab6b99f069efcc4366e7d5f90dca493ea80",
+        "90": "4270a91af1a2599e0ab7927f80dc9c1b8baf2fee39819032a3a846a6bc667b1b",
+        "91": "f6aafd74eb7fab3a554cc2f1ce79ae2cb92d744af296a102052bca95e1ae4a5b",
+        "92": "f5f29139e9c33131ab062a7d7f4cc56af3229f85cc46a7f3dab8f2d93ca34085",
+        "93": "04ca3bf551fff9a6ec5303f8dc843246e8f9089cb3aa806810f70dcc090e0604",
+        "94": "6f244a0ed7424834d6d7649c082161800efc720f49c9619b866ad9bb42feb55e",
+        "95": "a73668e5d95f64ddb9fecef9ed39b4ba3f6e6cc570a28f6d11cf373f0393fa49",
+        "96": "cb4c0734dbd823f4b5438c21405ac2f1a9a1e7f9bbf746ba5938f004ee9ca4d3",
+        "97": "4520c8775b88c3953e24886890d05c03ed4ba44b535fe709ed79ad2cfce06cfe",
+        "98": "e54ed7a279356da6bf1429466be2e2e701d9cfc603fa5f32735e4f3fd3dce5b7",
+        "99": "fc8d1042db9ec041f8fe9388128d9d274b4d6fc29b0400ce2b0c52c7b9b09266",
+        "100": "207f2a3376396994387666e7d4b0780eb0f7fb38cfde249adaf2c0373f291938"
+      }
+    },
     "russian_grade7_lower_source": {
       "transcription_reference": "https://www.yeyulingfeng.com/wendang/91244279.html",
       "lesson_start_pages": [1, 15, 29, 43, 57, 70, 84],
@@ -3751,7 +4046,7 @@
       "vocabulary_start_page": 71,
       "appendix_start_page": 75
     },
-    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。义教和高中现行课标词法附录、高中日语其余课次、俄语七下原图原音、八上原配录音及八下第 1–114 页已接入，第 43–114 页使用同版书影。九年级上册修订教材第 1–4 课已接入。继续核对第 5 课起及后续册次。",
+    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。义教和高中现行课标词法附录、高中日语其余课次、俄语七下原图原音、八上原配录音及八下第 1–114 页已接入，第 43–114 页使用同版书影。九年级上册修订教材第 1–5 课已接入。继续核对第 6 课起及后续册次。",
     "pending_arts_sources": "普通高中独立音乐、美术 2025 年修订全文逐条定位及各教材正文待补",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }

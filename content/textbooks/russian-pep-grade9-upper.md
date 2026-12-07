@@ -64,4 +64,19 @@
 
 人物条目核对了威尔第和莫扎特的身份及生平，以及刘洋的航天员身份。轶事和来信按课文练习所用情境记录。 [威尔第生平](https://www.casaverdi.it/en/history/giuseppe-verdis-biography/) · [莫扎特生平](https://mozarteum.at/en/wolfgang-amade-mozart) · [中国载人航天工程网刘洋资料](https://www.cmse.gov.cn/xwzx/202206/t20220604_49951.html)
 
-第 5 课印刷第 61–76 页的 16 张同版书影已逐页预核。已定位钟点表示、三星堆展览对话、作息比较、谚语表和 27 个课内词头。 [本课起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/68.jpg) · [第 76 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/83.jpg)
+## Уро́к 5 · 钟点、作息与休闲
+
+| 印刷页 | 活动与选练内容 |
+| --- | --- |
+| 61–63 | 区分整个时段与具体钟点，按长短针读表，练俄语时、分及口语中省略单位的说法 |
+| 64–66 | 分别问现在几点及活动何时开始，用时刻与路程判断是否赶得上。第 66 页保留安东周日表的七个待填写时间、活动对 |
+| 66–67 | 根据对话区分三星堆展览开场和两位同学的会合时间，练习提议同行并说明集合地点 |
+| 67–70 | 区分苏霍姆林斯基的作息主张、伊拉与安德烈的经历及热尼亚的担忧。按两段时间改用第一人称转述，用同一口径整理中俄作息样本 |
+| 71–74 | 区分起床、用餐、穿衣、睡觉和赶时间的动词体。听辨公园同行、回家和就寝时刻，安排家庭周末、说明不同休闲方式，比较中俄谚语 |
+| 75–76 | 登记 27 个词头、88 个展开或附列词形及 1 个附列副词。保留 1 个选学词和 3 个主题词 |
+
+130 个选练入口覆盖 64 个去重知识点，其中 21 个沿用既有题组。24 组活动含 53 个编号小项、10 项语法及提示和 5 类交际用语。作息对照表保留 31 个空白格，家庭周末表保留 24 个空白格。新增 43 个知识点、86 道原创题和 69 条图谱关系，其中 12 条跨学科。钟点支持俄语短句输入。新增 14 段原创合成听辨，教材原配录音待核查。 [第 61 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/68.jpg) · [第 76 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/83.jpg)
+
+三星堆展览名称与主题可回查馆方资料。教材中的集合时间按对话作答。苏霍姆林斯基人物条目按教育图书馆资料核对。中俄作息对照活动记录当地时间、样本和来源。 [中国国家博物馆三星堆资料](https://www.chnmuseum.cn/sp/gbzl/202601/t20260113_278471.shtml) · [苏霍姆林斯基生平](https://dnpb.gov.ua/informatsiyno-bibliohrafichni-resursy/vydatni-pedahohy/sukhomlynskyy-v-o/biohrafiya/)
+
+第 6 课印刷第 77–92 页的 16 张同版书影已逐页预核。已定位第二人称命令式、标价与购物、唐诗选本对话、给妈妈选礼物及 28 个课内词头。 [第 77 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/84.jpg) · [第 92 页词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/70c2533f-eec7-93db-996b-99cba618458b.t/zh-CN/1786675956327/transcode/image/99.jpg)

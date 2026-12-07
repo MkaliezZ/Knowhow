@@ -3770,7 +3770,7 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
             && book.image_offset == 7
             && book.page_images.is_empty()
             && book.transcribed_pages.is_empty()
-            && book.facsimile_pages.keys().copied().eq(1..=60)
+            && book.facsimile_pages.keys().copied().eq(1..=76)
             && book.facsimile_pages.iter().all(|(page, url)| {
                 [1, 2, 3].into_iter().any(|mirror| {
                     url == &format!(
@@ -3783,11 +3783,12 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
     );
     type LessonCheck =
         fn(&RussianTextbookSection, &BTreeSet<&str>, usize) -> Result<RussianGrade9UpperCoverage>;
-    let checks: [LessonCheck; 4] = [
+    let checks: [LessonCheck; 5] = [
         check_russian_grade9_upper_internet,
         check_russian_grade9_upper_celebrations,
         check_russian_grade9_upper_homeland,
         check_russian_grade9_upper_professions,
+        check_russian_grade9_upper_leisure,
     ];
     ensure!(
         book.sections.len() == checks.len(),
@@ -3812,6 +3813,262 @@ pub fn check_russian_grade9_upper(graph: &Catalog) -> Result<RussianGrade9UpperC
     }
     check_russian_textbook_placements(graph, &book, RUSSIAN_GRADE9_UPPER_SOURCE, placements)?;
     Ok(coverage)
+}
+
+fn check_russian_grade9_upper_leisure(
+    lesson: &RussianTextbookSection,
+    ids: &BTreeSet<&str>,
+    listening: usize,
+) -> Result<RussianGrade9UpperCoverage> {
+    let thematic = ["во́ля", "двор", "кото́рый"];
+    let expected = RussianThematicLesson {
+        unit: "钟点、作息与休闲",
+        pages: [61, 76],
+        exercises: [
+            &[62, 62],
+            &[63, 64, 64, 64, 65, 65],
+            &[67, 67, 67],
+            &[69, 69, 70, 70, 70],
+            &[71, 71, 72, 72, 73, 73, 74, 74],
+        ],
+        grammar: &[
+            ("钟点表示法", 63),
+            ("口语常省略 час 和 минута", 63),
+            ("свобо́дного / свобо́дных", 67),
+            ("им / они́", 68),
+            ("бо́льше свобо́дного вре́мени", 68),
+            ("отвеча́л / отвеча́ет", 68),
+            ("часо́в / час", 68),
+            ("встава́ли / вста́ли", 68),
+            ("иду́т / хо́дят", 68),
+            ("А вдруг я не вста́ну в шесть часо́в утра́?", 69),
+        ],
+        vocabulary: &[
+            (
+                75,
+                &[
+                    "аэропо́рт",
+                    "боя́ться",
+                    "вокза́л",
+                    "встава́ть/встать",
+                    "гости́ница",
+                    "за́втрак",
+                    "за́втракать/поза́втракать",
+                    "кабине́т",
+                    "клуб",
+                    "конча́ться/ко́нчиться",
+                    "ложи́ться/лечь",
+                    "начина́ться/нача́ться",
+                    "одева́ться/оде́ться",
+                    "по́ле",
+                ],
+            ),
+            (
+                76,
+                &[
+                    "пора́",
+                    "послеза́втра",
+                    "свобо́дный",
+                    "сюда́",
+                    "у́жин",
+                    "у́жинать/поу́жинать",
+                    "успева́ть/успе́ть",
+                    "устава́ть/уста́ть",
+                    "це́лый",
+                    "позавчера́",
+                    "во́ля",
+                    "двор",
+                    "кото́рый",
+                ],
+            ),
+        ],
+        elective_words: &["позавчера́"],
+        expressions: &[
+            ("Кото́рый час?", 63),
+            ("В кото́ром часу́?", 63),
+            ("Мне пора́ идти́.", 63),
+            ("До встре́чи!", 67),
+            ("Мно́го сне́га, мно́го хле́ба.", 74),
+        ],
+    };
+    ensure!(
+        lesson.chapter == "Уро́к 5"
+            && lesson.unit == expected.unit
+            && lesson.printed_pages == expected.pages
+            && lesson.review_groups.is_empty()
+            && lesson.appendix_vocabulary.is_empty()
+            && lesson.phonetics_items.is_empty()
+            && lesson.numerals.is_empty()
+            && lesson.literary_works.is_empty()
+            && lesson.musical_works.is_empty()
+            && lesson.films.is_empty()
+            && lesson
+                .topics
+                .iter()
+                .map(|entry| entry.printed_page)
+                .collect::<BTreeSet<_>>()
+                .into_iter()
+                .eq(61..=76),
+        "invalid Russian Grade 9 upper leisure lesson"
+    );
+    check_russian_thematic_lesson(lesson, &expected, ids)?;
+    for term in &lesson.lesson_vocabulary {
+        let forms = match term.word.as_str() {
+            "аэропо́рт" => "аэропо́рта|об аэропо́рте|в аэропорту́|аэропо́рты",
+            "боя́ться" => "бою́сь|бои́шься|боя́тся",
+            "вокза́л" => "вокза́ла|вокза́лы",
+            "встава́ть/встать" => "встаю́|встаёшь|встаю́т|вста́ну|вста́нешь|вста́нут",
+            "гости́ница" => "гости́ницы",
+            "за́втрак" => "за́втрака|за́втраки",
+            "за́втракать/поза́втракать" => {
+                "за́втракаю|за́втракаешь|за́втракают|поза́втракаю|поза́втракаешь|поза́втракают"
+            }
+            "кабине́т" => "кабине́та|кабине́ты",
+            "клуб" => "клу́ба|клу́бы",
+            "конча́ться/ко́нчиться" => "конча́ется|конча́ются|ко́нчится|ко́нчатся",
+            "ложи́ться/лечь" => {
+                "ложу́сь|ложи́шься|ложа́тся|ля́гу|ля́жешь|ля́гут|лёг|легла́|легли́"
+            }
+            "начина́ться/нача́ться" => {
+                "начина́ется|начина́ются|начнётся|начну́тся|нача́лся|начала́сь|начали́сь"
+            }
+            "одева́ться/оде́ться" => {
+                "одева́юсь|одева́ешься|одева́ются|оде́нусь|оде́нешься|оде́нутся"
+            }
+            "по́ле" => "по́ля|поля́|поле́й",
+            "пора́" => "поры́|по́ру|по́ры|пор|пора́м",
+            "свобо́дный" => "свобо́дная|свобо́дное|свобо́дные",
+            "у́жин" => "у́жина|у́жины",
+            "у́жинать/поу́жинать" => {
+                "у́жинаю|у́жинаешь|у́жинают|поу́жинаю|поу́жинаешь|поу́жинают"
+            }
+            "успева́ть/успе́ть" => {
+                "успева́ю|успева́ешь|успева́ют|успе́ю|успе́ешь|успе́ют"
+            }
+            "устава́ть/уста́ть" => "устаю́|устаёшь|устаю́т|уста́ну|уста́нешь|уста́нут",
+            "це́лый" => "це́лая|це́лое|це́лые",
+            _ => "",
+        };
+        ensure!(
+            term.thematic == thematic.contains(&term.word.as_str())
+                && term.related_form.as_deref() == (term.word == "свобо́дный").then_some("свобо́дно")
+                && term
+                    .inflected_forms
+                    .iter()
+                    .map(String::as_str)
+                    .eq(forms.split_terminator('|')),
+            "invalid Russian Grade 9 upper leisure vocabulary form {}",
+            term.word
+        );
+    }
+    let subitems = check_russian_grade9_upper_leisure_activities(lesson)?;
+    check_russian_grade9_upper_leisure_references(lesson)?;
+    Ok(RussianGrade9UpperCoverage {
+        placements: lesson.topics.len(),
+        listening,
+        exercises: expected.exercises.iter().map(|group| group.len()).sum(),
+        subitems,
+        grammar: lesson.grammar_items.len(),
+        words: lesson.lesson_vocabulary.len(),
+        thematic_words: thematic.len(),
+        expressions: lesson.everyday_expressions.len(),
+        cultural_figures: lesson.cultural_figures.len(),
+        ..Default::default()
+    })
+}
+
+fn check_russian_grade9_upper_leisure_activities(lesson: &RussianTextbookSection) -> Result<usize> {
+    type ActivityParts = &'static [&'static [(u16, usize)]];
+    let parts: [ActivityParts; 5] = [
+        &[&[(62, 5)], &[]],
+        &[&[], &[(64, 6)], &[(64, 6)], &[(64, 1), (65, 4)], &[], &[]],
+        &[&[], &[(67, 4)], &[]],
+        &[&[(69, 5)], &[(69, 2)], &[], &[], &[]],
+        &[
+            &[(71, 12)],
+            &[(71, 1), (72, 3)],
+            &[(72, 4)],
+            &[],
+            &[],
+            &[],
+            &[],
+            &[],
+        ],
+    ];
+    let mut total = 0;
+    for (activities, inventory) in [
+        &lesson.before_class,
+        &lesson.classroom_exercises,
+        &lesson.dialogue_exercises,
+        &lesson.reading_exercises,
+        &lesson.after_class,
+    ]
+    .into_iter()
+    .zip(parts)
+    {
+        for (practice, pages) in activities.iter().zip(inventory) {
+            let location = (practice.printed_page, practice.number);
+            let slots = match location {
+                (62, 2) => Some(8),
+                (63, 1) | (65, 5) => Some(4),
+                (65, 6) => Some(14),
+                (70, 3) => Some(2),
+                (70, 5) => Some(31),
+                (73, 5) => Some(24),
+                (74, 7) => Some(1),
+                (74, 8) => Some(10),
+                _ => None,
+            };
+            ensure!(
+                russian_subitems_match(practice, pages, lesson) && practice.response_slots == slots,
+                "invalid Russian Grade 9 upper leisure activity at {location:?}"
+            );
+            for part in &practice.subitems {
+                let part_slots = matches!(location, (64, 4) | (72, 3)).then_some(2);
+                ensure!(
+                    part.printed_label.is_none()
+                        && part.response_slots == part_slots
+                        && part.minimum_words.is_none()
+                        && part.subitems.is_empty(),
+                    "invalid Russian Grade 9 upper leisure part at {location:?} number {}",
+                    part.number
+                );
+            }
+            total += practice.subitems.len();
+        }
+    }
+    Ok(total)
+}
+
+fn check_russian_grade9_upper_leisure_references(lesson: &RussianTextbookSection) -> Result<()> {
+    let [figure] = lesson.cultural_figures.as_slice() else {
+        anyhow::bail!("invalid Russian Grade 9 upper leisure figure count");
+    };
+    let [museum] = lesson.supporting_references.as_slice() else {
+        anyhow::bail!("invalid Russian Grade 9 upper leisure museum reference count");
+    };
+    let located = |id, page| {
+        lesson
+            .topics
+            .iter()
+            .any(|entry| entry.id == id && entry.printed_page == page)
+    };
+    ensure!(
+        figure.printed_page == 69
+            && figure.name == "苏霍姆林斯基"
+            && figure.russian_name == "В. А. Сухомли́нский"
+            && figure.topic
+                == "ru.pep9a-identify-sukhomlynsky-in-russian-and-distinguish-biography-from-a-texts-claims"
+            && figure.reference
+                == "https://dnpb.gov.ua/informatsiyno-bibliohrafichni-resursy/vydatni-pedahohy/sukhomlynskyy-v-o/biohrafiya/"
+            && located(figure.topic.as_str(), 69)
+            && museum.topic
+                == "ru.pep9a-identify-sanxingdui-in-russian-and-verify-exhibition-theme-with-a-museum-record"
+            && museum.reference == "https://www.chnmuseum.cn/sp/gbzl/202601/t20260113_278471.shtml"
+            && located(museum.topic.as_str(), 67),
+        "invalid Russian Grade 9 upper leisure sources"
+    );
+    Ok(())
 }
 
 fn check_russian_grade9_upper_professions(
