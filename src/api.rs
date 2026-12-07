@@ -142,6 +142,15 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             }),
         )
         .route(
+            "/api/practice/japanese-pep-senior-required1",
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "application/json; charset=utf-8")],
+                    crate::languages::JAPANESE_SENIOR_REQUIRED1_GUIDANCE,
+                )
+            }),
+        )
+        .route(
             "/api/practice/japanese-russian",
             get(|| async {
                 (
