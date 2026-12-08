@@ -1,6 +1,6 @@
 # 地理课程与教材
 
-地理收录591 个知识点和 2,381 道诊断题。2,305 道题直接关联课标条目，其余76道用于专题练习。题目详情列出所用教材、章节、页码和原始案例。
+地理收录 591 个知识点和 2,384 道诊断题。2,308 道题直接关联课标条目，其余 76 道用于专题练习。题目详情列出所用教材、章节、页码和原始案例。
 
 | 学段 | 课标原文与题证 |
 | --- | --- |
@@ -83,3 +83,29 @@
 | 9.9 | 区分过线人次和不重复的访客人数 | 华盛顿州交通厅 · 自行车与行人计数指南 · [印刷第 14 页 · 人工计数 · 按方向记录经过计数线的事件](https://wsdot.wa.gov/sites/default/files/2021-10/Bike-Ped-Count-Guidebook.pdf#page=14) |
 
 样方图使用三块等面积样方的原创数据。通行图把观察线和每次通过的方向画在一起，学生需判断一人往返两次对计数有什么影响。野外安全资料供教师带队情境使用，地质图资料采用 1995 年草案中的底图说明作为读图例子。
+
+## 环境保护与政治地理的六项原页活动
+
+在学习页选择高三、地理，按下表资料选择活动。每项各有一道基础题和迁移题。题目中的模拟情境与原件的历史记录分别标明。
+
+| 模块 | 活动 | 原始资料与页码 |
+| --- | --- | --- |
+| 环境保护专题资料 | 辨认干湿质量分母并换算每千克干土的量 | [HJ 613—2011 土壤 干物质和水分的测定 重量法，印刷第 1 页，术语和定义 3.1–3.2](https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/jcffbz/201104/W020130206500294340245.pdf#page=6) |
+| 选修7 政治地理 | 按购买力平价的适用范围评价跨国比较 | [Purchasing Power Parities for Policy Making，印刷第 3 页，购买力平价的用途与局限、框 1](https://documents1.worldbank.org/curated/en/779381623349931051/pdf/Purchasing-Power-Parities-for-Policy-Making-A-Visual-Guide-to-Using-Data-from-the-International-Comparison-Program.pdf#page=14) |
+| 选修7 政治地理 | 按条约第七、八条分清界线生效与工程费用 | [United Nations Treaty Series，第 505 卷，印刷第 190 页，第七、八条](https://treaties.un.org/doc/Publication/UNTS/Volume%20505/v505.pdf#page=202) |
+| 环境保护专题资料 | 结合光照条件区分近地面臭氧与高空臭氧 | [Ozone and Your Health（2009），PDF 第 2 页，What is ozone?](https://www.epa.gov/sites/default/files/2015-06/documents/ozone_and_your_health.pdf#page=2) |
+| 环境保护专题资料 | 把卫星热压力与礁区现场白化观测相对照 | [NOAA Coral Reef Watch Methodology（Bilko 教程），印刷第 14 页，四处礁区的现场调查与误差线](https://coralreefwatch.noaa.gov/satellite/education/docs/NOAA_Coral_Reef_Watch_lesson.pdf#page=14) |
+| 选修7 政治地理 | 结合干流和支流站点解释枯水期的变化 | [2020—2021 年湄公河下游枯水季水文状况报告，印刷第 9 页，图 6 及下游支流来水讨论](https://www.mrcmekong.org/?document_id=01ULUAGOHDH5QIEX6PIFD3J74MGKS2X4RA&download_document=1&name=Situation-Report-on-Dry-Season-Hydrological-Conditions-in-the-Lower-Mekong-River-Basin-November-2020%E2%80%93May-2021.pdf#page=16) |
+
+## 人教版高中五册的编号小节与问题研究
+
+核对五册目录及正文起页后，在学习页选择地理、人教版（普通高中）和对应册次，可用章节名称查到全部 69 节的知识点。现有 216 条该版本的知识点定位。各入口沿用知识点题池，按本册具体小节指定基础题和迁移题的工作仍待完成。另有 24 个「问题研究」栏目可单独核对。
+
+| 教材目录 | 有知识点映射的编号小节 | 已指定本版题组的小节 | 问题研究栏目 |
+| --- | ---: | ---: | ---: |
+| [必修第一册](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=4) | 17 | 0 | 6 |
+| [必修第二册](https://jks-ai.bdfz.net/pdf/8452d2cf-1a23-4656-84b9-26616cbd2eff#page=4) | 14 | 0 | 5 |
+| [选择性必修1 自然地理基础](https://jks-ai.bdfz.net/pdf/373d48bd-c1b4-4edd-b148-628713692ba3#page=4) | 13 | 0 | 5 |
+| [选择性必修2 区域发展](https://jks-ai.bdfz.net/pdf/db7e6c9c-44b3-4818-96c6-ce81dabb3cc7#page=4) | 11 | 0 | 4 |
+| [选择性必修3 资源、环境与国家安全](https://jks-ai.bdfz.net/pdf/f07377f5-2ced-4d59-a59d-fe3b37800ead#page=4) | 14 | 0 | 4 |
+| **合计** | **69** | **0** | **24** |
