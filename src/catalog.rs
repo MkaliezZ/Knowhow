@@ -379,6 +379,19 @@ pub struct Coverage {
     pub meets_volume_target: bool,
 }
 
+impl Coverage {
+    pub fn enforce(&self) -> Result<()> {
+        if let Some(first) = self.isolated_topic_ids.first() {
+            anyhow::bail!(
+                "{} 个知识点缺少先修或后续关系，首个为 {first}。完整列表见 isolated_topic_ids",
+                self.isolated_topic_ids.len()
+            );
+        }
+        ensure!(self.meets_volume_target, "知识点、题库或学科规模尚未达标");
+        Ok(())
+    }
+}
+
 #[derive(Default, Serialize)]
 pub struct SubjectCoverage {
     pub topics: usize,
@@ -1523,6 +1536,27 @@ mod tests {
         assert!(coverage.diagnostic_ready >= TARGET_TOPICS);
         assert!(coverage.diagnostic_questions >= BENCHMARK_QUESTIONS);
         assert!(!coverage.meets_volume_target);
+        assert!(coverage.enforce().is_err());
+    }
+
+    #[test]
+    fn enforcement_rejects_an_unlinked_topic_outside_the_volume_benchmark() {
+        let mut graph = Catalog::embedded().unwrap();
+        graph.coverage().enforce().unwrap();
+
+        let id = "test.unlinked-russian-topic";
+        let mut topic = graph
+            .topics
+            .values()
+            .find(|t| t.subject == "俄语")
+            .unwrap()
+            .clone();
+        topic.id = id.into();
+        graph.topics.insert(topic.id.clone(), topic);
+        let coverage = graph.coverage();
+        assert!(coverage.meets_volume_target);
+        assert_eq!(coverage.isolated_topic_ids, [id]);
+        assert!(coverage.enforce().unwrap_err().to_string().contains(id));
     }
 
     #[test]

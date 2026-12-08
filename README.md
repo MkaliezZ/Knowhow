@@ -304,6 +304,8 @@ cargo run --release --locked -- coverage --enforce
 cargo run --release --locked -- serve knowhow.sqlite 8799
 ```
 
+`coverage --enforce` 同时检查原有 11 科的规模门槛和全库的孤立知识点。任一学科有知识点缺少关系时，命令返回失败，完整 ID 列在 JSON 的 `isolated_topic_ids` 中。
+
 打开 `http://127.0.0.1:8799/` 使用学习界面。`GET /api/coverage` 给出当前覆盖统计和孤立知识点 ID（`isolated_topic_ids`），每科的 `linked_topics` 统计至少有一条先修或后续关系的知识点。`GET /api/topics` 支持按学科、年级、教材和单元检索。诊断会话保存在启动命令指定的本地数据库中。答题接口的 `next.type` 标明选择题、数值题或短文本题（`choice`、`number`、`text`）。短文本继续用同一个接口提交 `answer` 字符串，按题中要求输入词、短语或短句。专门检测大写的题保留大小写判分。`GET /api/practice/english-preparatory` 提供一至二年级可选听做活动的录音、打印图卡和教师观察判据。 [教师活动指南](content/practice/english-preparatory.md)
 
 `GET /api/practice/english-primary-pep-grade6-lower-2013` 返回人教 PEP 六年级下册在架版的原页、知识点、题号和现行课标定位。按该接口给出的版本、册次和 `lessons[].section`，以小学六年级启动选练。

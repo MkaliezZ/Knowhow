@@ -1044,10 +1044,9 @@ async fn main() -> Result<()> {
         [cmd, flags @ ..] if cmd == "coverage" && (flags.is_empty() || flags == ["--enforce"]) => {
             let coverage = graph.coverage();
             println!("{}", serde_json::to_string_pretty(&coverage)?);
-            ensure!(
-                flags.is_empty() || coverage.meets_volume_target,
-                "知识点、题库或学科规模尚未达标"
-            );
+            if !flags.is_empty() {
+                coverage.enforce()?;
+            }
         }
         [cmd, params @ ..] if cmd == "serve" && params.len() <= 2 => {
             let db = params
