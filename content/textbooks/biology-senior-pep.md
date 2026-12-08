@@ -1,11 +1,11 @@
 # 人教版高中生物学教材逐节选练
 
-国家平台在列的两册必修、三册选择性必修，共有 82 个编号小节。逐一核对目录和小节起页后，现有 53 节可从本版教材原页进入基础题和迁移题，其中《分子与细胞》19 节、《稳态与调节》18 节、《生物与环境》14 节均已全册接入。其余 29 节待配本版原页题组。这里按教材编号小节计数，教材中的栏目、复习与提高、附录及其他版本的专题活动分别核对。
+国家平台在列的两册必修、三册选择性必修，共有 82 个编号小节。逐一核对目录和小节起页后，现有 71 节可从本版教材原页进入基础题和迁移题，其中《分子与细胞》19 节、《遗传与进化》18 节、《稳态与调节》18 节、《生物与环境》14 节均已全册接入。其余 11 节均在《生物技术与工程》。这里按教材编号小节计数，教材中的栏目、复习与提高、附录及其他版本的专题活动分别核对。
 
 | 教材目录 | 编号小节 | 已有原页题组 | 待配题组 |
 | --- | ---: | ---: | ---: |
 | [必修1 分子与细胞](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=4) | 19 | 19 | 0 |
-| [必修2 遗传与进化](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=4) | 18 | 0 | 18 |
+| [必修2 遗传与进化](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=4) | 18 | 18 | 0 |
 | [选择性必修1 稳态与调节](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=4) | 18 | 18 | 0 |
 | [选择性必修2 生物与环境](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=4) | 14 | 14 | 0 |
 | [选择性必修3 生物技术与工程](https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=4) | 13 | 2 | 11 |
@@ -35,6 +35,31 @@
 | [第6章第1节 细胞的增殖](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=119) | [区分细胞体积增大和细胞数量增加对生长的贡献（110 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=119)、[在连续增殖模型中划定细胞周期和间期（111 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=120)、[按着丝粒和DNA分子分开核算有丝分裂的数量（112 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=121)、[用分列位置与核结构证据辨认有丝分裂阶段（113 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=122)、[用细胞类型与结构序列区分几类细胞分裂（115 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=124)、[用表面积与体积缩放解释细胞变大的交换负担（115 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=124)、[在代表性根尖装片中用相对频数近似阶段时长（117 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=126) |
 | [第6章第2节 细胞的分化](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=127) | [用遗传材料与表达资料解释分化中的功能分工（119 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=128)、[用可形成的后代类型比较细胞的发育潜能（121 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=130) |
 | [第6章第3节 细胞的衰老和死亡](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=132) | [用长期跟踪区分细胞衰老与可逆静止（123 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=132)、[区分细胞衰老、组织变化和个体衰老的证据（124 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=133)、[用过程和组织后果区分凋亡与急性损伤死亡（126 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=135)、[用被分解的对象区分细胞自噬与整细胞死亡（126 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=135) |
+
+## 遗传与进化
+
+在学习页选择高中、高一、生物、人教版和《必修2 遗传与进化》，再选具体活动。六章 18 节共有 54 项活动，配有 108 道去重诊断题。其中 96 道复用现有题库，12 道为本册新增。“DNA 是主要的遗传物质”一节使用印刷第 61 页章小结，练习区分本代暂时变化与跨代传递的证据。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89f0368-11c8-4a21-a767-a9102c9ce872&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 章与节 | 活动与印刷页 |
+| --- | --- |
+| [第1章第1节 孟德尔的豌豆杂交实验（一）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=11) | [用亲本互换和子一代记录限定显隐性结论（4 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=13)、[用配子组合表区分子代基因型比例和表型比例（5 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=14)、[审核性状分离模拟的抽样规则和偏差（6 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=15)、[用隐性纯合测交检验显性个体的基因型（7 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=16) |
+| [第1章第2节 孟德尔的豌豆杂交实验（二）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=18) | [由两对等位基因组合列出配子类型与权重（10 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=19)、[用独立的单位点分布计算双性状的联合概率（10 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=19)、[用预期数量、独立复验和偏差方向评价遗传比例（11 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=20) |
+| [第2章第1节 减数分裂和受精作用](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=27) | [用亲本来源和复制关系区分同源染色体与姐妹染色单体（20 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=29)、[按分离对象和两轮顺序区分减数第一次与第二次分裂（22 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=31)、[分别核算减数分裂产物与能参与受精的配子（22 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=31)、[分开记录减数分裂的染色体组数与DNA量（23 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=32)、[用现成减数分裂图像检验阶段判据（24 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=33)、[用配子到合子的流向核对染色体组数恢复（27 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=36) |
+| [第2章第2节 基因在染色体上](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=38) | [区分平行行为推测和基因染色体定位的实验依据（30 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=39)、[在同一条遗传图上比较基因次序与间距（32 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=41) |
+| [第2章第3节 伴性遗传](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=43) | [用谱系中的必需传递关系排查候选遗传方式（35 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=44)、[按配子来源追踪典型X连锁性状的传递路线（36 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=45)、[分开计算给定性别和全体子代中的X连锁概率（37 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=46) |
+| 第3章第1节 DNA 是主要的遗传物质（起页 42） | [用持久传递与成分对照判断遗传物质证据（61 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=70) |
+| [第3章第2节 DNA 的结构](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=57) | [用双链模型核对DNA的骨架、互补配对与方向（50 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=59)、[用互补配对约束双链整体的碱基含量（51 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=60) |
+| [第3章第3节 DNA 的复制](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=62) | [用两代标签分布检验DNA半保留复制（54 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=63)、[区分复制保持全套信息和表达读取局部信息（55 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=64) |
+| [第3章第4节 基因通常是有遗传效应的DNA 片段](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=66) | [用功能和层级证据区分基因与任意DNA区段（59 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=68) |
+| [第4章第1节 基因指导蛋白质的合成](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=73) | [用纸上分子图辨认转录的模板链和RNA产物方向（65 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=74)、[用纸上三格阅读框模型追踪翻译的读取边界（67 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=76)、[由给定密码表区分不同密码组合和不同翻译结果（67 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=76) |
+| [第4章第2节 基因表达与性状的关系](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=80) | [用中间产物定位酶影响性状的环节（71 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=80)、[用DNA、RNA、蛋白量和活性定位表达差异（72 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=81)、[对照序列、表达与保留时间判断表观遗传证据（74 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=83)、[用两种环境中的成对记录判断植物性状差异（75 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=84) |
+| [第5章第1节 基因突变和基因重组](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=89) | [通过对齐前后序列判断替换、插入与缺失（81 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=90)、[从翻译结果到细胞功能限定基因突变的影响（81 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=90)、[沿细胞谱系判断变异能否进入后代（81 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=90)、[用双色同源模型区分交换重组与新等位基因产生（84 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=93) |
+| [第5章第2节 染色体变异](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=96) | [按同源类别区分整套倍性改变和个别染色体增减（87 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=96)、[用四个配子计数反推不分离发生的阶段（88 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=97)、[从着丝粒和色段顺序判断染色体结构变异（90 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=99) |
+| [第5章第3节 人类遗传病](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=101) | [区分单基因、染色体和多因素遗传资料（93 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=102)、[用匿名课堂数据区分筛查阳性和确证结果（95 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=104) |
+| [第6章第1节 生物有共同祖先的证据](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=109) | [用已定年的化石限定类群已知存在的年代（101 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=110)、[用化石、构造和发育资料交叉检验共同祖先（102 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=111)、[在相同参照位点上解释分子差异与亲缘证据（104 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=113) |
+| [第6章第2节 自然选择与适应的形成](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=115) | [换一个环境检验同一性状的适应价值（106 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=115)、[用可检验预测比较进化历史解释和机制（107 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=116)、[用个体的平均繁殖贡献计算选择作用的大小与方向（108 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=117)、[用个体初值与世代数据区分差异筛选和定向产生（108 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=117) |
+| [第6章第3节 种群基因组成的变化与物种的形成](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=119) | [按二倍体等位基因拷贝计算群体基因频率（111 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=120)、[用随机结合模型核对等位基因与基因型比例的关系（112 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=121)、[按有效贡献区分个体移动和基因流（116 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=125)、[按受精前后定位隔离证据并区分空间障碍（118 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=127) |
+| [第6章第4节 协同进化与生物多样性的形成](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=128) | [用双向繁殖差异证据判断协同进化（119 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=128)、[按比较对象区分生物多样性的三个层次（121 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=130)、[从新增、消失与期末类群数读出多样性变化（122 页）](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=131) |
 
 ## 稳态与调节
 
@@ -92,15 +117,13 @@
 | 第3节 基因工程的应用 | [区分作物性状、分地块产量和适用范围（第 87 页）](https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=96) | 按地点分别比较新品种和对照；从成分占比推向总收获时还要知道质量。 |
 | 第1节 转基因产品的安全性 | [区分一次观测、持续出现和生态影响（第 104 页）](https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=113) | 出现一次、持续出现和影响生态功能是不同主张，各自需要相应证据。 |
 
-## 待配题组的教材起页
+## 待配题组的章节
 
-《遗传与进化》18 节均已核对印刷起页，待配本版基础题和迁移题。下表按章列出各节的起页，以便从原书接续核对。其余 11 节在《生物技术与工程》。
+《生物技术与工程》13 个编号小节中已有 2 节接入原页定向题组。以下按章列出余下 11 节的分布。
 
-| 教材 | 章 | 各节起页（印刷页） |
-| --- | --- | --- |
-| 必修2 遗传与进化 | 第1章 | [第1节 · 2页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=11)、[第2节 · 9页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=18) |
-| 必修2 遗传与进化 | 第2章 | [第1节 · 18页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=27)、[第2节 · 29页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=38)、[第3节 · 34页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=43) |
-| 必修2 遗传与进化 | 第3章 | [第1节 · 42页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=51)、[第2节 · 48页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=57)、[第3节 · 53页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=62)、[第4节 · 57页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=66) |
-| 必修2 遗传与进化 | 第4章 | [第1节 · 64页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=73)、[第2节 · 71页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=80) |
-| 必修2 遗传与进化 | 第5章 | [第1节 · 80页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=89)、[第2节 · 87页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=96)、[第3节 · 92页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=101) |
-| 必修2 遗传与进化 | 第6章 | [第1节 · 100页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=109)、[第2节 · 106页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=115)、[第3节 · 110页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=119)、[第4节 · 119页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=128) |
+| 章 | 编号小节 | 已有定向题组 | 待配 |
+| --- | ---: | ---: | ---: |
+| 第1章 | 3 | 0 | 3 |
+| 第2章 | 3 | 0 | 3 |
+| 第3章 | 4 | 1 | 3 |
+| 第4章 | 3 | 1 | 2 |
