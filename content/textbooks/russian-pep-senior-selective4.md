@@ -4,7 +4,7 @@
 
 ## 第 1 课 · 孩子与父母
 
-已核对本课全部 24 张书影。下表供编写题组时回查，学生选练入口和图谱关系尚待接入。
+本课 24 张书影已逐页对齐 205 个教材入口。学生选择「俄语 → 高中 → 12 年级 → 人教版普通高中俄语 → 选择性必修第四册」，即可按整课或栏目选练、查看原页和关系图谱。平台将本册标为高中，12 年级为项目选练位置。 [机器可读的课次与题组](../practice/russian-pep-senior-selective4.json)
 
 | 印刷页 | 教材内容 | 原页 |
 | --- | --- | --- |
@@ -14,4 +14,16 @@
 | 11–13 | 篇章阅读与思考第 1–6 组。区分 остановиться 表示停下和借宿，辨认 уважать 词族、年龄约数的词序，以及 труд 词族。第 6 组的读前对话延续到第 14 页。 | [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/18.jpg) · [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/19.jpg) · [第 13 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/20.jpg) |
 | 14–19 | 阅读改写故事《Сынок》。第 7 组保留六个任务，含信息选择、问答、讨论、补全提纲、角色表演和读后对话。人物对访客身份的猜测与后来得到的信息分开取证。 | [第 14 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/21.jpg) · [第 16 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/23.jpg) · [第 18 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/25.jpg) · [第 19 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/26.jpg) |
 | 19–22 | 课内课外选学第 1–7 组，含格和介词、动词体、что / чтобы、邮件、三组场所听辨、四幅图的情境表达和写作。教材录音待核实。 | [第 19 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/26.jpg) · [第 20 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/27.jpg) · [第 21 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/28.jpg) · [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/29.jpg) |
-| 23–24 | 课内双栏词表同时标有词形变化、体、格支配和选学标记。 | [第 23 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/30.jpg) · [第 24 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/31.jpg) |
+| 23–24 | 课内双栏词表共 42 个词头，均未加选学星标；另列女性称谓 госпожа́ 和副词 мо́дно。 | [第 23 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/30.jpg) · [第 24 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/31.jpg) |
+
+六个栏目的入口数依次为 3、5、58、56、39、44。200 个不同知识点中，13 个沿用已有词汇题组，187 个新增知识点各有一道基础选择题与一道迁移输入题。学生从第 11 页和第 19 页遇到同一借宿句式时，可以进入同一题组。词表另按作用区分 очередь 的轮次和排队语境，及 отношение 的态度和复数的「相互关系」。
+
+29 组编号活动保留原页。第 16–18 页读后检查的六项任务包括 6 道理解选择、8 个问答、4 个讨论问题、5 项提纲、角色表演和读后对话。课堂观察另列 10 项，教师可记录换位交流、问句语调、访谈引述、祝贺信、角色演绎和人物习作的表现。11 个听辨知识点配有 22 段独立改编的合成录音。歌曲原声及教材配套录音仍待复核。
+
+新增 205 条图谱关系，含 5 条跨学科关系。家庭分工连接道德与法治的双向沟通；采访和情节提纲连接语文；角色的动作与画像线索连接艺术。俄语词表保留 господи́н 单数第二格 господи́на 与复数第二格 госпо́д 的重音差异。 [词表原页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/30.jpg) · [Грамота 词形核对](https://gramota.ru/meta/gospodin)
+
+## 第 2 课与册末页码
+
+第 2 课《教师与学生》为第 25–44 页。书影中课前活动 2 组、课堂活动 9 组、篇章阅读 6 组、选学活动 6 组。第 29 页是四位教师的观点，第 34–35 页练习短尾形容词、父称及关系代词，第 36–39 页阅读《Третий в пятом ряду》，第 42 页另有独立阅读，第 43–44 页为课内词表。这 20 页已核对原页，练习与图谱待接入。 [第 25 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/32.jpg) · [第 35 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/42.jpg) · [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/49.jpg) · [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/51.jpg)
+
+书后字母词表在第 96 页结束，第 97–99 页是主题词表，其后为后记。按印刷学习页计，本册已接入 24/99 页。 [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/103.jpg) · [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/106.jpg) · [后记](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/107.jpg)

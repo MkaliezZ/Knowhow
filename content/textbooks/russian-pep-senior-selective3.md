@@ -1,6 +1,6 @@
 # 人教版高中俄语选择性必修第三册逐页对照
 
-选择性必修第三册四课及两份册末词表已逐页接入第 1–105 页，共 1,455 个教材入口。第 4 课《自测》和两份词表覆盖 590 个入口，新增 302 个知识点、604 道诊断题和 315 条图谱关系。高中俄语接续选择性必修第四册第 1 课《孩子与父母》。
+选择性必修第三册四课及两份册末词表已逐页接入第 1–105 页，共 1,455 个教材入口。第 4 课《自测》和两份词表覆盖 590 个入口，新增 302 个知识点、604 道诊断题和 315 条图谱关系。第四册第 1 课《孩子与父母》也已接入。 [第四册逐页对照](russian-pep-senior-selective4.md)
 
 平台元数据标注高中年级。项目将本册列在高中 12 年级供筛选。全册有 114 张平台图，公开预览目录列出前 49 张。正文及词表对应平台第 8–112 张。印刷第 1–42 页可从预览目录直接进入，第 43–105 页采用同版书影。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3f36bcf6-c849-4b36-83c3-c2c538a78e80&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/3f36bcf6-c849-4b36-83c3-c2c538a78e80.json) · [机器可读对照](../practice/russian-pep-senior-selective3.json)
 

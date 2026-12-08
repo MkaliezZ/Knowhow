@@ -35,6 +35,8 @@ pub const RUSSIAN_SENIOR_SELECTIVE2_GUIDANCE: &str =
     include_str!("../content/practice/russian-pep-senior-selective2.json");
 pub const RUSSIAN_SENIOR_SELECTIVE3_GUIDANCE: &str =
     include_str!("../content/practice/russian-pep-senior-selective3.json");
+pub const RUSSIAN_SENIOR_SELECTIVE4_GUIDANCE: &str =
+    include_str!("../content/practice/russian-pep-senior-selective4.json");
 
 const JAPANESE_PEP_EDITION: &str = "人教版义务教育日语（2022年课标修订）";
 const JAPANESE_GRADE7_VOLUME: &str = "七年级全一册";
@@ -4727,6 +4729,190 @@ pub fn check_russian_senior_required3(graph: &Catalog) -> Result<RussianSeniorRe
             .iter()
             .map(|section| section.thematic_vocabulary.len())
             .sum(),
+    })
+}
+
+pub fn check_russian_senior_selective4(graph: &Catalog) -> Result<RussianSeniorLessonCoverage> {
+    const SOURCE: &str = "ru-pep-senior-selective4";
+    let book: RussianTextbook = serde_json::from_str(RUSSIAN_SENIOR_SELECTIVE4_GUIDANCE)?;
+    check_russian_senior_source(
+        graph,
+        &book,
+        RussianSeniorBookSource {
+            volume: "选择性必修第四册",
+            source: SOURCE,
+            book_id: "843d88cb-5137-4498-b9d9-b3bb3e8a1b07",
+            metadata_sha256: "8789439cb978c0e25d2f33dbe06270845211f1ceda092e10f4bc2e21276489cf",
+            image_stamp: "1756191736988",
+            platform_page_count: 110,
+        },
+        24,
+    )?;
+    check_russian_senior_lesson_sections(
+        &book.sections,
+        "Уро́к 1 · Де́ти и роди́тели",
+        "第 1 课 · 孩子与父母",
+        [[1, 1], [2, 2], [2, 11], [11, 19], [19, 22], [23, 24]],
+    )?;
+    let [intro, prep, class, read, opt, words] = book.sections.as_slice() else {
+        anyhow::bail!("missing children and parents lesson in Russian selective volume four");
+    };
+    let mut placements = BTreeSet::new();
+    let listening = check_russian_senior_topics(
+        graph,
+        &book,
+        12,
+        [
+            (intro, 0, &[1, 1]),
+            (prep, 0, &[]),
+            (class, 6, &[3, 3]),
+            (read, 2, &[11, 11, 12, 12, 13]),
+            (opt, 3, &[]),
+            (words, 0, &[]),
+        ],
+        &mut placements,
+    )?;
+    let exercises = check_russian_senior_activities([
+        (
+            prep,
+            &prep.before_class,
+            &[(2, &[], None), (2, &[(2, 4)], None)],
+        ),
+        (
+            class,
+            &class.classroom_exercises,
+            &[
+                (2, &[], None),
+                (3, &[(3, 5)], Some(6)),
+                (4, &[(4, 3)], None),
+                (5, &[(5, 2)], None),
+                (5, &[], None),
+                (6, &[], None),
+                (6, &[(6, 4)], None),
+                (7, &[(7, 4)], None),
+                (8, &[(8, 7)], None),
+                (8, &[(8, 1), (9, 2)], None),
+                (9, &[(9, 1), (10, 2)], Some(3)),
+                (10, &[(10, 3)], None),
+                (10, &[], None),
+            ],
+        ),
+        (
+            read,
+            &read.reading_exercises,
+            &[
+                (11, &[(11, 4)], Some(4)),
+                (12, &[], None),
+                (12, &[(12, 5)], Some(5)),
+                (13, &[(13, 3)], Some(4)),
+                (13, &[(13, 4)], Some(4)),
+                (13, &[], None),
+                (16, &[(16, 1), (17, 3), (18, 2)], None),
+            ],
+        ),
+        (
+            opt,
+            &opt.after_class,
+            &[
+                (19, &[(19, 8)], Some(9)),
+                (19, &[(19, 5), (20, 4)], Some(9)),
+                (20, &[(20, 10)], Some(10)),
+                (20, &[(20, 5)], Some(5)),
+                (21, &[(21, 3)], Some(3)),
+                (21, &[(21, 4)], None),
+                (22, &[], None),
+            ],
+        ),
+    ])?;
+    check_russian_selective1_observations(
+        &book.sections,
+        [&[], &[2], &[4, 5, 6, 10, 11], &[12, 18], &[21, 22], &[]],
+    )?;
+    let headwords = [
+        "акаде́мик",
+        "борода́",
+        "бу́дто",
+        "возража́ть/возрази́ть",
+        "воспомина́ние",
+        "всё-таки",
+        "выключа́ть/вы́ключить",
+        "выража́ть/вы́разить",
+        "господи́н",
+        "дружи́ть",
+        "душа́",
+        "же",
+        "коллекти́в",
+        "корми́ть",
+        "крестья́нин",
+        "кто́-то",
+        "меня́ть/поменя́ть",
+        "мо́да",
+        "мо́дный",
+        "мысль",
+        "обеща́ть/пообеща́ть",
+        "обма́нывать/обману́ть",
+        "ока́нчивать/око́нчить",
+        "остально́й",
+        "отноше́ние",
+        "о́чередь",
+        "парикма́хер",
+        "посту́пок",
+        "посу́да",
+        "прие́зд",
+        "рове́сник",
+        "ситуа́ция",
+        "собы́тие",
+        "сообща́ть/сообщи́ть",
+        "статья́",
+        "то есть",
+        "тре́бовать/потре́бовать",
+        "труд",
+        "тру́дность",
+        "угоща́ть/угости́ть",
+        "фо́рма",
+        "что́-нибудь",
+    ];
+    let terms = &words.lesson_vocabulary;
+    ensure!(
+        terms.iter().map(|term| term.word.as_str()).eq(headwords)
+            && terms.iter().enumerate().all(|(i, term)| {
+                term.printed_page == if i < 33 { 23 } else { 24 }
+                    && !term.elective
+                    && term.related_form.as_deref()
+                        == match term.word.as_str() {
+                            "господи́н" => Some("госпожа́"),
+                            "мо́дный" => Some("мо́дно"),
+                            _ => None,
+                        }
+                    && words
+                        .topics
+                        .iter()
+                        .any(|t| t.id == term.topic && t.printed_page == term.printed_page)
+                    && graph
+                        .topics
+                        .get(&term.topic)
+                        .is_some_and(|t| t.aliases.contains(&term.word))
+            }),
+        "invalid children and parents lesson vocabulary"
+    );
+    for (page, form) in [(23, "госпожа́"), (23, "мо́дно")] {
+        ensure!(
+            words.topics.iter().any(|entry| entry.printed_page == page
+                && graph
+                    .topics
+                    .get(&entry.id)
+                    .is_some_and(|topic| topic.aliases.iter().any(|alias| alias == form))),
+            "missing companion vocabulary in the children and parents lesson: {form}"
+        );
+    }
+    let count = placements.len();
+    check_russian_textbook_placements(graph, &book, SOURCE, placements)?;
+    Ok(RussianSeniorLessonCoverage {
+        placements: count,
+        listening,
+        exercises,
+        words: terms.len(),
+        elective_words: terms.iter().filter(|t| t.elective).count(),
     })
 }
 
