@@ -4717,7 +4717,7 @@ pub fn check_russian_senior_required3(graph: &Catalog) -> Result<RussianSeniorRe
 
 pub fn check_russian_senior_selective2(
     graph: &Catalog,
-) -> Result<[RussianSeniorLessonCoverage; 3]> {
+) -> Result<[RussianSeniorLessonCoverage; 4]> {
     let book: RussianTextbook = serde_json::from_str(RUSSIAN_SENIOR_SELECTIVE2_GUIDANCE)?;
     check_russian_senior_source(
         graph,
@@ -4730,23 +4730,304 @@ pub fn check_russian_senior_selective2(
             image_stamp: "1787023142218",
             platform_page_count: 110,
         },
-        71,
+        91,
     )?;
     let (sports, remaining) = book
         .sections
         .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
         .context("missing Russian selective volume 2 leisure lesson")?;
-    let (leisure, shop) = remaining
+    let (leisure, remaining) = remaining
         .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
         .context("missing Russian selective volume 2 shopping lesson")?;
+    let (shop, review) = remaining
+        .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
+        .context("missing Russian selective volume 2 self-check lesson")?;
     let mut placements = BTreeSet::new();
     let lessons = [
         check_russian_selective2_sports(graph, &book, sports, &mut placements)?,
         check_russian_selective2_leisure(graph, &book, leisure, &mut placements)?,
         check_russian_selective2_shop(graph, &book, shop, &mut placements)?,
+        check_russian_selective2_review(graph, &book, review, &mut placements)?,
     ];
     check_russian_textbook_placements(graph, &book, RUSSIAN_SENIOR_SELECTIVE2_SOURCE, placements)?;
     Ok(lessons)
+}
+
+fn check_russian_selective2_review<'a>(
+    graph: &Catalog,
+    book: &'a RussianTextbook,
+    sections: &'a [RussianTextbookSection],
+    placements: &mut RussianPlacements<'a>,
+) -> Result<RussianSeniorLessonCoverage> {
+    let [
+        intro,
+        grammar,
+        listening,
+        speaking,
+        reading,
+        writing,
+        vocabulary,
+    ] = sections
+    else {
+        anyhow::bail!("missing Russian selective volume 2 self-check sections");
+    };
+    let mut ids = Vec::with_capacity(sections.len());
+    for (section, (title, pages, audio)) in sections.iter().zip([
+        ("自测阶梯", [72, 72], 0),
+        ("语法与词汇", [73, 82], 0),
+        ("听力", [82, 83], 11),
+        ("口语", [83, 84], 0),
+        ("阅读", [84, 87], 0),
+        ("写作", [87, 90], 0),
+        ("课内词表", [91, 91], 0),
+    ]) {
+        let (section_ids, count) =
+            check_russian_textbook_topics(graph, book, section, 11, placements)?;
+        ensure!(
+            section.chapter == format!("Уро́к 4 · Самопрове́рка · {title}")
+                && section.unit == "第 4 课 · 自我检查"
+                && section.printed_pages == pages
+                && count == audio
+                && (section.lesson_vocabulary.is_empty() == (title != "课内词表"))
+                && section
+                    .topics
+                    .iter()
+                    .map(|topic| topic.printed_page)
+                    .collect::<BTreeSet<_>>()
+                    .into_iter()
+                    .eq(pages[0]..=pages[1]),
+            "incomplete Russian selective volume 2 self-check section {title}"
+        );
+        ids.push(section_ids);
+    }
+    ensure!(
+        intro
+            .review_steps
+            .iter()
+            .map(|step| step.heading.as_str())
+            .eq([
+                "Я не буду это делать.",
+                "Я не умею это делать.",
+                "Я хочу это сделать!",
+                "Как мне это сделать?",
+                "Я постараюсь...",
+                "Я могу это сделать!",
+                "Я это сделаю!",
+                "Это же так просто!",
+            ])
+            && intro
+                .review_steps
+                .iter()
+                .map(|step| step.topic.as_str())
+                .collect::<BTreeSet<_>>()
+                == ids[0]
+            && intro
+                .review_steps
+                .iter()
+                .all(|step| step.printed_page == 72),
+        "invalid Russian selective volume 2 reflection steps"
+    );
+    let activities: [(&str, &[RussianSeniorActivityLayout]); 5] = [
+        (
+            "语法与词汇",
+            &[
+                (73, &[(73, 16), (74, 24), (75, 13)], Some(53)),
+                (75, &[(75, 8), (76, 20)], Some(29)),
+                (76, &[(76, 5)], Some(5)),
+                (77, &[(77, 17)], Some(17)),
+                (77, &[(77, 13), (78, 7)], Some(20)),
+                (78, &[(78, 7)], Some(7)),
+                (79, &[(79, 29)], Some(29)),
+                (80, &[(80, 16), (81, 2)], Some(18)),
+                (81, &[(81, 10)], Some(10)),
+                (82, &[(82, 9)], Some(9)),
+            ],
+        ),
+        (
+            "听力",
+            &[
+                (82, &[(82, 3), (83, 1)], Some(4)),
+                (83, &[(83, 7)], Some(7)),
+            ],
+        ),
+        ("口语", &[(83, &[(83, 4)], None), (84, &[(84, 4)], None)]),
+        (
+            "阅读",
+            &[
+                (84, &[(85, 3), (86, 2)], Some(5)),
+                (86, &[(87, 10)], Some(10)),
+            ],
+        ),
+        (
+            "写作",
+            &[
+                (87, &[(87, 5)], None),
+                (88, &[(88, 13)], Some(16)),
+                (88, &[(89, 2)], None),
+                (89, &[(89, 5), (90, 2)], Some(7)),
+                (90, &[(90, 6)], None),
+                (90, &[(90, 8)], Some(8)),
+            ],
+        ),
+    ];
+    let mut exercises = 0;
+    for ((section, section_ids), (title, layout)) in
+        sections[1..].iter().zip(&ids[1..]).zip(activities)
+    {
+        let [group] = section.review_groups.as_slice() else {
+            anyhow::bail!("missing Russian selective volume 2 self-check exercises for {title}");
+        };
+        let pages: Vec<_> = layout.iter().map(|&(page, _, _)| page).collect();
+        ensure!(
+            group.title == title
+                && russian_exercises_match(&group.exercises, &pages, section_ids)
+                && group
+                    .exercises
+                    .iter()
+                    .zip(layout)
+                    .all(|(exercise, &(_, parts, slots))| {
+                        russian_subitems_match(exercise, parts, section)
+                            && exercise.response_slots == slots
+                    }),
+            "invalid Russian selective volume 2 self-check exercises for {title}"
+        );
+        exercises += group.exercises.len();
+    }
+
+    let grammar_exercises = &grammar.review_groups[0].exercises;
+    let oral = &speaking.review_groups[0].exercises[0];
+    let writing_exercises = &writing.review_groups[0].exercises;
+    let form = &writing_exercises[1];
+    let tradeoffs = &writing_exercises[2];
+    let nested: &[RussianSeniorNestedLayout<'_>] = &[
+        (grammar, &grammar_exercises[1], 6, &[(75, 2)], Some(2)),
+        (writing, form, 4, &[(88, 3)], Some(3)),
+        (writing, form, 6, &[(88, 2)], Some(2)),
+        (writing, tradeoffs, 0, &[(88, 4), (89, 1)], None),
+        (writing, tradeoffs, 1, &[(89, 3)], None),
+    ];
+    for &(section, exercise, position, pages, slots) in nested {
+        let item = &exercise.subitems[position];
+        ensure!(
+            russian_exercise_parts_match(&item.subitems, pages, &exercise.topics, section)
+                && item.response_slots == slots,
+            "invalid Russian selective volume 2 exercise detail {} / {} / {}",
+            section.chapter,
+            exercise.number,
+            item.number,
+        );
+    }
+    ensure!(
+        oral.subitems.iter().all(|item| {
+            item.minimum_sentences_per_speaker == Some(5)
+                && item.printed_label.as_deref() == Some(&format!("Ситуа́ция {}", item.number))
+                && russian_exercise_parts_match(&item.subitems, &[(83, 2)], &oral.topics, speaking)
+        }) && form.subitems.iter().enumerate().all(|(index, item)| {
+            matches!(index, 4 | 6) || (item.response_slots == Some(1) && item.subitems.is_empty())
+        }),
+        "incomplete Russian selective volume 2 oral or lodging tasks"
+    );
+
+    let prefix = "ru.pep-senior-selective2-lesson4-";
+    for (section, key, pages) in [
+        (grammar, "serov-14", &[77, 78][..]),
+        (grammar, "may-form-01", &[80, 81][..]),
+        (grammar, "may-read-01", &[80, 81][..]),
+        (reading, "race-question-3", &[85, 86][..]),
+        (writing, "online-selection", &[88, 89][..]),
+    ] {
+        let id = format!("{prefix}{key}");
+        ensure!(
+            pages.iter().all(|page| section
+                .topics
+                .iter()
+                .any(|row| row.id == id && row.printed_page == *page)),
+            "missing Russian selective volume 2 cross-page placement {key}"
+        );
+    }
+    ensure!(
+        grammar_exercises[7].subitems[..16]
+            .iter()
+            .all(|item| grammar
+                .topics
+                .iter()
+                .any(|row| { row.id == item.topic && row.printed_page == 81 }))
+            && listening.supporting_references.len() == 4
+            && speaking.supporting_references.len() == 4
+            && grammar.supporting_references.len() == 1,
+        "incomplete Russian selective volume 2 answer bank or supporting evidence"
+    );
+    let terms = &vocabulary.lesson_vocabulary;
+    let expected_wordlist = [
+        "бага́ж",
+        "бара́нина",
+        "беда́",
+        "буке́т",
+        "говя́дина",
+        "го́лубь",
+        "гру́ша",
+        "заменя́ть/замени́ть",
+        "за́нятый",
+        "йо́гурт",
+        "како́й-нибудь",
+        "кефи́р",
+        "компо́т",
+        "корзи́на",
+        "мультимеди́йный",
+        "недоста́ток",
+        "никуда́ (не)",
+        "омле́т",
+        "па́хнуть",
+        "пляж",
+        "по́дпись",
+        "президе́нт",
+        "прия́тель",
+        "провожа́ть/проводи́ть",
+        "пусть",
+        "расстра́иваться/расстро́иться",
+        "ро́за",
+        "ро́зовый",
+        "сапоги́",
+        "стро́йка",
+        "стюарде́сса",
+        "суперма́ркет",
+        "факульте́т",
+        "хими́ческий",
+        "ча́стный",
+        "я́года",
+    ];
+    ensure!(
+        terms
+            .iter()
+            .map(|term| term.word.as_str())
+            .eq(expected_wordlist)
+            && terms.iter().all(|term| term.printed_page == 91
+                && !term.elective
+                && vocabulary
+                    .topics
+                    .iter()
+                    .any(|row| row.id == term.topic && row.printed_page == 91)),
+        "incomplete Russian selective volume 2 self-check vocabulary"
+    );
+    check_russian_selective1_observations(
+        sections,
+        [
+            &[72],
+            &[78, 82],
+            &[83],
+            &[83, 83, 83, 83, 84],
+            &[86, 87],
+            &[87, 88, 89, 90, 90],
+            &[],
+        ],
+    )?;
+    Ok(RussianSeniorLessonCoverage {
+        placements: sections.iter().map(|section| section.topics.len()).sum(),
+        listening: 11,
+        exercises,
+        words: terms.len(),
+        elective_words: 0,
+    })
 }
 
 fn check_russian_selective2_sports<'a>(
