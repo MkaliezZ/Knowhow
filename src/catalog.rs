@@ -1524,13 +1524,14 @@ mod tests {
     }
 
     #[test]
-    fn civics_lessons_in_grades_one_to_four_offer_exercises_on_the_correct_printed_pages() {
+    fn civics_textbook_lessons_offer_exercises_on_the_correct_printed_pages() {
         let graph = Catalog::embedded().unwrap();
-        let books: &[(u8, &str, &str, &[usize])] = &[
+        let books: &[(u8, &str, &str, usize, &[usize])] = &[
             (
                 1,
                 "一年级上册",
                 "bdc00134-465d-454b-a541-dcd0cec4d86e",
+                5,
                 &[
                     2, 6, 10, 14, 18, 22, 25, 29, 34, 37, 41, 44, 48, 52, 55, 58, 61,
                 ],
@@ -1539,6 +1540,7 @@ mod tests {
                 1,
                 "一年级下册",
                 "1e04e52e-41df-4689-b12a-f3b7315a4243",
+                5,
                 &[
                     2, 6, 10, 14, 18, 22, 26, 30, 34, 38, 41, 45, 50, 54, 57, 60, 63,
                 ],
@@ -1547,6 +1549,7 @@ mod tests {
                 2,
                 "二年级上册",
                 "cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6",
+                5,
                 &[
                     2, 6, 9, 13, 18, 22, 26, 29, 34, 38, 41, 45, 50, 54, 58, 62, 66,
                 ],
@@ -1555,6 +1558,7 @@ mod tests {
                 2,
                 "二年级下册",
                 "9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07",
+                5,
                 &[
                     2, 5, 9, 12, 16, 20, 24, 28, 32, 36, 39, 42, 46, 50, 54, 58, 62,
                 ],
@@ -1563,30 +1567,41 @@ mod tests {
                 3,
                 "三年级上册",
                 "87b8e557-b0b8-4456-ab8d-9d48bbdf302c",
+                5,
                 &[2, 6, 14, 24, 30, 36, 42, 49, 55, 62, 68, 73, 79, 88],
             ),
             (
                 3,
                 "三年级下册",
                 "298c4008-cc8e-4ab4-ba45-a52c346e7a26",
+                5,
                 &[2, 9, 14, 20, 25, 32, 37, 42, 50, 56, 62, 70, 78],
             ),
             (
                 4,
                 "四年级上册",
                 "d0b4fc66-7de6-4e81-b965-7cc6f34a48be",
+                5,
                 &[2, 9, 15, 22, 27, 35, 42, 48, 54, 62, 71, 78, 85],
             ),
             (
                 4,
                 "四年级下册",
                 "2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a",
+                5,
                 &[2, 10, 18, 28, 36, 44, 52, 58, 64, 72, 82, 90, 96],
             ),
+            (
+                5,
+                "五年级下册",
+                "b0d10d30-4837-452d-9221-599f230d237e",
+                3,
+                &[2, 10, 16, 22],
+            ),
         ];
-        for &(grade, volume, book_id, starts) in books {
+        for &(grade, volume, book_id, pdf_prefix_pages, starts) in books {
             let lessons = 1..starts.len();
-            let edition = if volume == "四年级下册" {
+            let edition = if matches!(volume, "四年级下册" | "五年级下册") {
                 "统编版道德与法治（国家平台在列过渡册）"
             } else {
                 "统编版道德与法治（按2022年版课标修订）"
@@ -1615,7 +1630,11 @@ mod tests {
                         .split_once("#page=")
                         .unwrap();
                     assert!(source.ends_with(book_id), "{volume} {unit}");
-                    let printed = anchor.parse::<usize>().unwrap().checked_sub(5).unwrap();
+                    let printed = anchor
+                        .parse::<usize>()
+                        .unwrap()
+                        .checked_sub(pdf_prefix_pages)
+                        .unwrap();
                     assert!(printed >= starts[lesson - 1]);
                     assert!(
                         printed < starts[lesson],

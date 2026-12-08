@@ -8171,6 +8171,13 @@
     }
   },
   "english_textbook_page_activities": {
+    "local_verification": {
+      "json_api_requests": 81,
+      "verified_audio_responses": 6,
+      "browser_activities": 4,
+      "sessions_resumed_after_restart": 2,
+      "prior_release_session_recovered": true
+    },
     "existing_topics_with_first_page_link": 6,
     "new_topic": "english.keep-numeric-bounds-and-estimates-in-an-english-report",
     "activities": 10,
@@ -8187,8 +8194,36 @@
     },
     "source": "content/standards/english.md#教材原页选练"
   },
+  "grade_five_civics_family_unit": {
+    "local_verification": {
+      "json_api_requests": 66,
+      "browser_activities": 3,
+      "sessions_resumed_after_restart": 1
+    },
+    "books": {
+      "upper": {
+        "lessons": 13,
+        "lessons_with_existing_page_placements": 9,
+        "lessons_with_scoped_tasks": 0,
+        "scoped_activities": 0,
+        "pdf_sha256": "69f278aef600bc43f433d364160b490de332a9d779a677cb7cdef717eb93e96c"
+      },
+      "lower": {
+        "lessons": 12,
+        "lessons_with_existing_page_placements": 8,
+        "lessons_with_scoped_tasks": 3,
+        "scoped_activities": 6,
+        "pdf_sha256": "24d360be334a6fecd69c14d8d9aa30707a845f8b693303bbb8338980644c0f5f"
+      }
+    },
+    "topics_added": 3,
+    "questions_added": 12,
+    "relations_added": 6,
+    "cross_subject_relations_added": 1,
+    "source": "content/textbooks/civics-grade5.md"
+  },
   "next_focus": {
-    "subject": "按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核五年级起道德与法治的缺课与专项选题，补数学、地理、生物和历史的原页。",
+    "subject": "按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，补五年级上册 13 课和下册第 4–12 课的道德与法治专项选题，补数学、地理、生物和历史的原页。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。九科在库知识点仍有 106 个只有章节或网页等定位，继续对照适用原页。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
