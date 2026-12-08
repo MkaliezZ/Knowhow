@@ -1478,14 +1478,14 @@ mod tests {
     use super::*;
 
     #[test]
-    fn first_stage_civics_lessons_offer_exercises_on_the_correct_printed_pages() {
+    fn civics_lessons_in_grades_one_to_three_offer_exercises_on_the_correct_printed_pages() {
         let graph = Catalog::embedded().unwrap();
-        for (grade, volume, book_id, starts) in [
+        let books: &[(u8, &str, &str, &[usize])] = &[
             (
                 1,
                 "一年级上册",
                 "bdc00134-465d-454b-a541-dcd0cec4d86e",
-                [
+                &[
                     2, 6, 10, 14, 18, 22, 25, 29, 34, 37, 41, 44, 48, 52, 55, 58, 61,
                 ],
             ),
@@ -1493,7 +1493,7 @@ mod tests {
                 1,
                 "一年级下册",
                 "1e04e52e-41df-4689-b12a-f3b7315a4243",
-                [
+                &[
                     2, 6, 10, 14, 18, 22, 26, 30, 34, 38, 41, 45, 50, 54, 57, 60, 63,
                 ],
             ),
@@ -1501,7 +1501,7 @@ mod tests {
                 2,
                 "二年级上册",
                 "cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6",
-                [
+                &[
                     2, 6, 9, 13, 18, 22, 26, 29, 34, 38, 41, 45, 50, 54, 58, 62, 66,
                 ],
             ),
@@ -1509,11 +1509,25 @@ mod tests {
                 2,
                 "二年级下册",
                 "9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07",
-                [
+                &[
                     2, 5, 9, 12, 16, 20, 24, 28, 32, 36, 39, 42, 46, 50, 54, 58, 62,
                 ],
             ),
-        ] {
+            (
+                3,
+                "三年级上册",
+                "87b8e557-b0b8-4456-ab8d-9d48bbdf302c",
+                &[2, 6, 14, 24, 30, 36, 42, 49, 55, 62, 68, 73, 79, 88],
+            ),
+            (
+                3,
+                "三年级下册",
+                "298c4008-cc8e-4ab4-ba45-a52c346e7a26",
+                &[2, 9, 14, 20, 25, 32, 37, 42, 50, 56, 62, 70, 78],
+            ),
+        ];
+        for &(grade, volume, book_id, starts) in books {
+            let lessons = 1..starts.len();
             let mut covered = BTreeSet::new();
             for topic in graph.topics.values().filter(|t| t.subject == "道德与法治") {
                 for entry in topic.editions.iter().filter(|entry| {
@@ -1530,7 +1544,7 @@ mod tests {
                         .0
                         .parse()
                         .unwrap();
-                    assert!((1..=16).contains(&lesson), "{volume} {unit}");
+                    assert!(lessons.contains(&lesson), "{volume} {unit}");
                     let (source, anchor) = entry
                         .reference
                         .as_deref()
@@ -1553,7 +1567,7 @@ mod tests {
                     covered.insert(lesson);
                 }
             }
-            assert_eq!(covered, (1..=16).collect(), "{volume}");
+            assert_eq!(covered, lessons.collect(), "{volume}");
         }
     }
 
