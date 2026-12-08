@@ -81,3 +81,26 @@
 | 10.3 聚类方法 · 改变计量单位后复查距离分组 | 10.3 节距离度量与标准化的影响 | [398](https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=413) |
 
 课标对照包括选修 A、B 类的多元回归、B 类的聚类方法和 C 类的逻辑斯蒂模型。在 B 类聚类活动中，学生先按近中心分组并更新均值，再比较相同样本、尺度和簇数下不同运行的类内平方和。最后一步作为教材拓展登记。层次聚类另用四个样本的树状图，让学生在两个高度分别读出簇数与成员。
+
+## 高中选修数学与艺术
+
+在高三数学选择“高中数学选修 D · 数学与艺术”，再按资料与活动选练。14 项活动各有一道基础题和一道迁移题，覆盖美与数学、音乐中的数学和美术中的数学的 8 条课标要求。练习数据、两段合成录音和两张读图题均由本库编写。
+
+| 可选活动 | 阅读资料 | 原页与定位 |
+| --- | --- | --- |
+| 从一次替换推算边界总长 | 犹他州数学竞赛 · 2018 高中组题解 | [试卷 PDF 第 17 页 · 第 33 题的前四幅构造图](https://www.math.utah.edu/high-school-program/state_math_contest_past_exams/2018_senior_exam_and_solutions.pdf#page=17) |
+| 从边长缩放计算每轮新添面积 | 犹他州数学竞赛 · 2018 高中组题解 | [试卷 PDF 第 17 页 · 第 33 题的面积递推表](https://www.math.utah.edu/high-school-program/state_math_contest_past_exams/2018_senior_exam_and_solutions.pdf#page=17) |
+| 把快振动频率与响度起伏分开 | Dave Benson · Music: A Mathematical Offering | [印刷第 19 页 · 1.8 节 · 和差化积与波形图](https://homepages.abdn.ac.uk/d.j.benson/pages/html/music.pdf#page=33) |
+| 听两次调音后的拍速变化 | Dave Benson · Music: A Mathematical Offering | [印刷第 20 页 · 1.8 节 · 由两弦的差频辨认拍](https://homepages.abdn.ac.uk/d.j.benson/pages/html/music.pdf#page=34) |
+| 用音分叠加相邻音程 | Dave Benson · Music: A Mathematical Offering | [印刷第 158 页 · 5.4 节 · 频率比与音分的换算](https://homepages.abdn.ac.uk/d.j.benson/pages/html/music.pdf#page=172) |
+| 在同一起音上比较两种五度 | Dave Benson · Music: A Mathematical Offering | [印刷第 160 页 · 5.5 节 · 纯律音阶的比值与音分表](https://homepages.abdn.ac.uk/d.j.benson/pages/html/music.pdf#page=174) |
+| 从固定弦的波腹数识别谐波 | Dave Benson · Music: A Mathematical Offering | [印刷第 90 页 · 式 3.2.7 · 两端固定理想弦的空间振型](https://homepages.abdn.ac.uk/d.j.benson/pages/html/music.pdf#page=104) |
+| 由同向深度边的延长线定位灭点 | Frantz 与 Crannell · Vanishing Points and Looking at Art | [讲义第 3–1 页 · 图 1 · 同一族平行建筑边的像](https://www.math.miami.edu/~ltsai/pdfs/FrantzCrannell-Perspective-Lesson3.pdf#page=2) |
+| 在向下增长的屏幕纵轴上定位 | David J. Eck · Introduction to Computer Graphics 1.3.1 | [印刷第 15 页 · 2.1.2 节 · 坐标区间映射公式](https://math.hws.edu/eck/cs424/downloads/graphicsbook-1.3.1.pdf#page=27) |
+| 等比装入视口并计算留白 | David J. Eck · Introduction to Computer Graphics 1.3.1 | [印刷第 16 页 · 2.1.3 节 · 三个宽高比下的圆](https://math.hws.edu/eck/cs424/downloads/graphicsbook-1.3.1.pdf#page=28) |
+| 借行和回填幻方再检验对角线 | Heinz Klaus Strick · Albrecht Dürer | [讲义第 2 页 · 《忧郁 I》图版与四阶幻方说明](https://mathshistory.st-andrews.ac.uk/Strick/durer.pdf#page=2) |
+| 按每条棱的两个邻面核算顶点数 | Heinz Klaus Strick · Albrecht Dürer | [讲义第 2 页 · 丢勒多面体的两个三角形面和六个五边形面](https://mathshistory.st-andrews.ac.uk/Strick/durer.pdf#page=2) |
+| 按有向半音差辨别移调和倒影 | Robert Hutchinson · Music Theory for the 21st-Century Classroom（2025 年 9 月版） | [印刷第 479 页 · 34.1.1 节 · 音程方向与倒影](https://musictheory.pugetsound.edu/hw/MusicTheory-Sep-2025.pdf?curriculum=math#page=492) |
+| 把旋律的时间逆行同音高反射分开 | Robert Hutchinson · Music Theory for the 21st-Century Classroom（2025 年 9 月版） | [印刷第 128 页 · 11.2.7 节 · 逆行与原音序](https://musictheory.pugetsound.edu/hw/MusicTheory-Sep-2025.pdf?curriculum=math#page=141) |
+
+拍频录音连续呈现两组纯音，先听每秒约两次的响度起伏，再听约五次的起伏。旋律录音把四音动机与倒影前后对照，题面同时给出半音编号。固定弦和走廊的示意图附读图说明。雪花题分别计算边数、周长和新添面积，绘图题要求在横纵倍率不同的条件下求等比缩放与居中留白。
