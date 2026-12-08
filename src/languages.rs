@@ -4734,7 +4734,7 @@ pub fn check_russian_senior_required3(graph: &Catalog) -> Result<RussianSeniorRe
 
 pub fn check_russian_senior_selective4(
     graph: &Catalog,
-) -> Result<[RussianSeniorLessonCoverage; 3]> {
+) -> Result<[RussianSeniorLessonCoverage; 4]> {
     const SOURCE: &str = "ru-pep-senior-selective4";
     let book: RussianTextbook = serde_json::from_str(RUSSIAN_SENIOR_SELECTIVE4_GUIDANCE)?;
     check_russian_senior_source(
@@ -4748,23 +4748,69 @@ pub fn check_russian_senior_selective4(
             image_stamp: "1756191736988",
             platform_page_count: 110,
         },
-        69,
+        73,
     )?;
     let (first, remaining) = book
         .sections
         .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
         .context("missing Russian selective volume four lessons")?;
-    let (second, third) = remaining
+    let (second, remaining) = remaining
         .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
         .context("missing Russian selective volume four second lesson")?;
+    let (third, review) = remaining
+        .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
+        .context("missing Russian selective volume four third lesson")?;
     let mut placements = BTreeSet::new();
     let lessons = [
         check_russian_senior_selective4_lesson1(graph, &book, first, &mut placements)?,
         check_russian_senior_selective4_lesson2(graph, &book, second, &mut placements)?,
         check_russian_senior_selective4_lesson3(graph, &book, third, &mut placements)?,
+        check_russian_selective4_review(graph, &book, review, &mut placements)?,
     ];
     check_russian_textbook_placements(graph, &book, SOURCE, placements)?;
     Ok(lessons)
+}
+
+fn check_russian_selective4_review<'a>(
+    graph: &Catalog,
+    book: &'a RussianTextbook,
+    sections: &'a [RussianTextbookSection],
+    placements: &mut RussianPlacements<'a>,
+) -> Result<RussianSeniorLessonCoverage> {
+    let exercises = check_russian_senior_review_layout(
+        graph,
+        book,
+        sections,
+        placements,
+        RussianSeniorReviewLayout {
+            grade: 12,
+            unit: "第 4 课 · 自测",
+            sections: [("自测阶梯", [70, 70], 0), ("语法与对话", [71, 73], 0)],
+            activities: [(
+                "语法与对话",
+                &[
+                    (71, &[(71, 20), (72, 20), (73, 12)], Some(52)),
+                    (73, &[(73, 7)], Some(7)),
+                ],
+            )],
+        },
+    )?;
+    let grammar = &sections[1].review_groups[0];
+    ensure!(
+        grammar.exercises.iter().all(|exercise| exercise
+            .subitems
+            .iter()
+            .enumerate()
+            .all(|(i, part)| part.printed_label.as_deref() == Some((i + 1).to_string().as_str()))),
+        "invalid Russian selective volume four printed self-check numbering"
+    );
+    Ok(RussianSeniorLessonCoverage {
+        placements: sections.iter().map(|section| section.topics.len()).sum(),
+        listening: 0,
+        exercises,
+        words: 0,
+        elective_words: 0,
+    })
 }
 
 fn check_russian_senior_selective4_lesson1<'a>(
@@ -6472,19 +6518,19 @@ fn check_russian_selective2_appendices<'a>(
     ))
 }
 
-struct RussianSeniorReviewLayout {
+struct RussianSeniorReviewLayout<const SECTIONS: usize, const GROUPS: usize> {
     grade: u8,
     unit: &'static str,
-    sections: [(&'static str, [u16; 2], usize); 7],
-    activities: [(&'static str, &'static [RussianSeniorActivityLayout]); 5],
+    sections: [(&'static str, [u16; 2], usize); SECTIONS],
+    activities: [(&'static str, &'static [RussianSeniorActivityLayout]); GROUPS],
 }
 
-fn check_russian_senior_review_layout<'a>(
+fn check_russian_senior_review_layout<'a, const SECTIONS: usize, const GROUPS: usize>(
     graph: &Catalog,
     book: &'a RussianTextbook,
     sections: &'a [RussianTextbookSection],
     placements: &mut RussianPlacements<'a>,
-    layout: RussianSeniorReviewLayout,
+    layout: RussianSeniorReviewLayout<SECTIONS, GROUPS>,
 ) -> Result<usize> {
     let RussianSeniorReviewLayout {
         grade,
@@ -6493,7 +6539,13 @@ fn check_russian_senior_review_layout<'a>(
         activities,
     } = layout;
     ensure!(
-        sections.len() == layout.len(),
+        !sections.is_empty()
+            && sections.len() == layout.len()
+            && activities.len()
+                == layout[1..]
+                    .iter()
+                    .filter(|(name, _, _)| *name != "课内词表")
+                    .count(),
         "incomplete Russian senior review sections"
     );
     let intro = &sections[0];
@@ -6546,8 +6598,11 @@ fn check_russian_senior_review_layout<'a>(
         "invalid Russian senior reflection steps"
     );
     let mut exercises = 0;
-    for ((section, section_ids), (title, layout)) in
-        sections[1..].iter().zip(&ids[1..]).zip(activities)
+    for ((section, section_ids), (title, layout)) in sections[1..]
+        .iter()
+        .zip(&ids[1..])
+        .filter(|(section, _)| section.lesson_vocabulary.is_empty())
+        .zip(activities)
     {
         let [group] = section.review_groups.as_slice() else {
             anyhow::bail!("missing Russian senior self-check exercises for {title}");

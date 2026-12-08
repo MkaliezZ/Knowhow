@@ -422,9 +422,14 @@ async fn main() -> Result<()> {
                 russian_senior_selective3.alphabetical_forms,
                 russian_senior_selective3.thematic_entries
             );
-            for (title, lesson) in ["孩子与父母", "教师与学生", "人与人之间的关系"]
-                .into_iter()
-                .zip(russian_senior_selective4)
+            for (title, lesson) in [
+                "孩子与父母",
+                "教师与学生",
+                "人与人之间的关系",
+                "自测（第 70–73 页）",
+            ]
+            .into_iter()
+            .zip(russian_senior_selective4)
             {
                 println!(
                     "人教版高中俄语选择性必修第四册《{title}》共 {} 个入口、{} 个听辨入口、{} 组编号活动和 {} 个词头（含 {} 项选学）",
