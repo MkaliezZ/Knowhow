@@ -1,6 +1,6 @@
 # 物理课标与题证
 
-[逐条题号](physics.json) · [现场实验记录](../practice/physics-experiments.md) · [高中六册目录与必修一逐节活动](../textbooks/physics-senior-pep.md)
+[逐条题号](physics.json) · [现场实验记录](../practice/physics-experiments.md) · [高中六册教材逐节活动](../textbooks/physics-senior-pep.md)
 
 ## 初中五个主题
 
@@ -46,11 +46,11 @@
 
 ### 人教版普通高中物理必修第一册
 
-本册的 61 个在库知识点有 87 条教材定位。原先指向整册首页的 56 条已改到 19 个节首页，覆盖运动的描述、匀变速直线运动、相互作用、运动和力的关系四章。另外 31 条正文、例题和实验定位已换成同册国家平台书影，保留印刷页、平台阅读及复制原页地址。教师实验指引中的 4 个页码也已对应到实际书页。 [实验指引](../practice/physics-experiments.md)
+必修第一册当前有 63 个知识点、121 条教材定位，其中 34 项活动配有可按顺序作答的基础题和迁移题。首次逐页核对涉及 61 个知识点、87 条定位。原先指向整册首页的 56 条已改到 19 个节首页，覆盖运动的描述、匀变速直线运动、相互作用、运动和力的关系四章。另外 31 条正文、例题和实验定位已换成同册国家平台书影，保留印刷页、平台阅读及复制原页地址。教师实验指引中的 4 个页码也已对应到实际书页。 [实验指引](../practice/physics-experiments.md)
 
-国家平台第 4 张是目录，印刷页加 5 是本册书影序号。逐条定位涉及 44 张不同书页。加速度的引入在印刷第 27 页；探究加速度与力、质量关系的实验从第 88 页开始；利用图线处理实验数据在第 91 页。 [本册目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/4.jpg) · [印刷第 27 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/32.jpg) · [印刷第 88 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/93.jpg) · [印刷第 91 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/96.jpg)
+国家平台第 4 张是目录，印刷页加 5 是本册书影序号。首次核对的定位涉及 44 张不同书页。加速度的引入在印刷第 27 页；探究加速度与力、质量关系的实验从第 88 页开始；利用图线处理实验数据在第 91 页。 [本册目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/4.jpg) · [印刷第 27 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/32.jpg) · [印刷第 88 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/93.jpg) · [印刷第 91 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/96.jpg)
 
-人教版高中其他五册已逐节核对目录、正文标题和印刷页码。303 个知识点的 315 条教材定位现可直达 106 个节首页。以选择性必修第一册为例，「光的折射」指向第四章印刷第 85 页。 [光的折射原页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/90.jpg)
+人教版高中其他五册已逐节核对目录、正文标题和印刷页码。303 个知识点的 315 条节首页定位覆盖 106 个编号小节。五册另有 193 项定向选练，分别对应 171 个活动印刷页。其中电路图线交点、分段电流有效值、热平衡测温等 5 个知识点各新增两道诊断题。以选择性必修第一册为例，「光的折射」指向第四章印刷第 85 页。 [光的折射原页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/90.jpg)
 
 | 册次 | 节首页数 | 已直达节首页的教材定位 | 目录书影 |
 | --- | ---: | ---: | --- |
