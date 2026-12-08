@@ -1,6 +1,6 @@
 # 人教版高中俄语选择性必修第四册逐页对照
 
-国家平台教材标识为 `843d88cb-5137-4498-b9d9-b3bb3e8a1b07`。第 5–6 张目录列出四课，分别是《孩子与父母》（印刷第 1 页起）、《教师与学生》（第 25 页起）、《人与人之间的关系》（第 45 页起）及《自测》（第 70 页起）。印刷第 1–44 页与平台第 8–51 张一一对应。 [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.json) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/5.jpg)
+国家平台教材标识为 `843d88cb-5137-4498-b9d9-b3bb3e8a1b07`。第 5–6 张目录列出四课，分别是《孩子与父母》（印刷第 1 页起）、《教师与学生》（第 25 页起）、《人与人之间的关系》（第 45 页起）及《自测》（第 70 页起）。印刷第 1–69 页与平台第 8–76 张一一对应。 [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.json) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/5.jpg)
 
 ## 第 1 课 · 孩子与父母
 
@@ -30,17 +30,24 @@
 
 本课新增 150 个知识点、300 道诊断题和 161 条关系，包含 6 条跨学科关系。10 个听辨入口各有两段独立编写的合成录音。另设 9 项课堂观察，供教师记录学生朗读、采访、讨论和写作时的表现。教材歌曲可从标题和节选进入讨论，原配音频仍待核。 [课次与题组](../practice/russian-pep-senior-selective4.json)
 
-书后字母词表在第 96 页结束，第 97–99 页是主题词表，其后为后记。按印刷学习页计，本册已接入 44/99 页。 [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/103.jpg) · [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/106.jpg) · [后记](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/107.jpg)
-
 第 43 页有 33 个词表条目，第 44 页有 10 个，其中 3 个列在「选学」。另有 7 个副词附在对应形容词之后。词表有 9 项沿用既有题组。наде́жда 按普通名词「希望」设题，ка́чество 按人物品质设题，буфе́т 用校园小卖部和餐柜两种场景练习。 [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/50.jpg) · [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/51.jpg)
+
+## 第 3 课 · 人与人之间的关系
+
+印刷第 45–69 页有 23 组编号活动，学生可按 6 个栏目选练。课前先为交流对象、意见分歧、毕业告别等话题作准备。课堂活动由三只动物拉车的寓言引出合作，用加糖的茶、邻居的收音机、排队、乘车四种场景比较说话的方式，再从毕业生的回答中区分担心与打算。 [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/53.jpg) · [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/57.jpg) · [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/58.jpg)
+
+篇章部分练习带介词的否定代词、-то 和 -нибудь、消息来源及六组运动动词前缀。学生阅读《Простите нас》后可按叙述中的时间和行动线索找出主人公回乡、重访教师和发电报的顺序，并解释为什么用复数致歉。选学部分覆盖 11 个格与介词填空、3 个听辨场所、5 种婉拒请求，以及送便条、清洁工和久留的客人三篇材料。 [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/60.jpg) · [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/63.jpg) · [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/66.jpg) · [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/70.jpg) · [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/74.jpg)
+
+191 个教材入口对应 171 个不同知识点，其中 153 个为新增，配 306 道新题、20 段独立编写的合成录音和 165 条新增关系，含 5 条跨学科关系。两页词表分别有 36 和 7 条，含 2 项选学、4 个附列副词。18 个词头沿用已有题组，свет 按本课的「世间」设题。另设 10 项课堂观察，用于教师记录对话、朗读、角色扮演和写作表现。 [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/75.jpg) · [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/76.jpg)
 
 ## 全册剩余练习
 
-余下 55 个学习页的原页均已取得。第 3 课占 25 页，自测占 23 页，两份书后词表占 7 页。
+书后字母词表在第 96 页结束，第 97–99 页是主题词表，其后为后记。按印刷学习页计，本册已接入 69/99 页。 [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/103.jpg) · [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/106.jpg) · [后记](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/107.jpg)
+
+余下 30 个学习页的书影均已取得。自测占 23 页，两份书后词表占 7 页。
 
 | 教材内容 | 印刷页 | 已核对的任务与原页 |
 | --- | --- | --- |
-| 第 3 课 · 人与人之间的关系 | 45–69（25 页） | 23 组编号活动。复习否定及不定代词、消息来源和运动动词前缀；阅读《Простите нас》，第 68–69 页为课内词表。 [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/60.jpg) · [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/63.jpg) · [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/67.jpg) · [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/76.jpg) |
 | 第 4 课 · 自测 | 70–92（23 页） | 先做 52 道填空选择及 7 组对话配对，再按三个单元完成 7、11、9 组任务。两个听力任务分别在第 75 页和第 83 页。第 91–92 页为课内词表。 [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/78.jpg) · [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/80.jpg) · [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/82.jpg) · [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/90.jpg) · [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/99.jpg) |
 | 字母词表 | 93–96（4 页） | 按词头与课次编号回查，部分词条同列体对或派生副词。 [第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/100.jpg) · [第 95 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/102.jpg) · [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/103.jpg) |
 | 主题词表 | 97–99（3 页） | 按人与自我、人与社会、人与自然三类主题选词，逐页区分带星号的词条。 [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/104.jpg) · [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/105.jpg) · [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/106.jpg) |

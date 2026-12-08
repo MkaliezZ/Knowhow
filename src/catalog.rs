@@ -427,7 +427,7 @@ pub fn normalize_short_text(text: &str, case_sensitive: bool) -> String {
     if case_sensitive {
         normalized
     } else {
-        normalized.to_ascii_lowercase()
+        normalized.to_lowercase()
     }
 }
 

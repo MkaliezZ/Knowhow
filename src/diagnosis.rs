@@ -524,6 +524,17 @@ mod tests {
     }
 
     #[test]
+    fn russian_dictation_accepts_case_variants_but_checks_spelling_and_stress() {
+        let graph = Catalog::embedded().unwrap();
+        let question =
+            &graph.questions["ru.pep7a-review-dictation-restore-a-or-o-with-stress.transfer"];
+        assert!(grade(question, "МОРОЗ").unwrap());
+        assert!(grade(question, "Моро́з").unwrap());
+        assert!(!grade(question, "мо́роз").unwrap());
+        assert!(!grade(question, "мароз").unwrap());
+    }
+
+    #[test]
     fn writing_a_date_can_require_correct_capitalization() {
         let graph = Catalog::embedded().unwrap();
         let question = &graph.questions["english.write-a-greeting-card-fit-occasion-and-reader.write-the-capitals-in-a-card-date"];

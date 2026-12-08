@@ -4734,7 +4734,7 @@ pub fn check_russian_senior_required3(graph: &Catalog) -> Result<RussianSeniorRe
 
 pub fn check_russian_senior_selective4(
     graph: &Catalog,
-) -> Result<[RussianSeniorLessonCoverage; 2]> {
+) -> Result<[RussianSeniorLessonCoverage; 3]> {
     const SOURCE: &str = "ru-pep-senior-selective4";
     let book: RussianTextbook = serde_json::from_str(RUSSIAN_SENIOR_SELECTIVE4_GUIDANCE)?;
     check_russian_senior_source(
@@ -4748,16 +4748,20 @@ pub fn check_russian_senior_selective4(
             image_stamp: "1756191736988",
             platform_page_count: 110,
         },
-        44,
+        69,
     )?;
-    let (first, second) = book
+    let (first, remaining) = book
         .sections
         .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
         .context("missing Russian selective volume four lessons")?;
+    let (second, third) = remaining
+        .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
+        .context("missing Russian selective volume four second lesson")?;
     let mut placements = BTreeSet::new();
     let lessons = [
         check_russian_senior_selective4_lesson1(graph, &book, first, &mut placements)?,
         check_russian_senior_selective4_lesson2(graph, &book, second, &mut placements)?,
+        check_russian_senior_selective4_lesson3(graph, &book, third, &mut placements)?,
     ];
     check_russian_textbook_placements(graph, &book, SOURCE, placements)?;
     Ok(lessons)
@@ -4848,89 +4852,76 @@ fn check_russian_senior_selective4_lesson1<'a>(
         sections,
         [&[], &[2], &[4, 5, 6, 10, 11], &[12, 18], &[21, 22], &[]],
     )?;
-    let headwords = [
-        "акаде́мик",
-        "борода́",
-        "бу́дто",
-        "возража́ть/возрази́ть",
-        "воспомина́ние",
-        "всё-таки",
-        "выключа́ть/вы́ключить",
-        "выража́ть/вы́разить",
-        "господи́н",
-        "дружи́ть",
-        "душа́",
-        "же",
-        "коллекти́в",
-        "корми́ть",
-        "крестья́нин",
-        "кто́-то",
-        "меня́ть/поменя́ть",
-        "мо́да",
-        "мо́дный",
-        "мысль",
-        "обеща́ть/пообеща́ть",
-        "обма́нывать/обману́ть",
-        "ока́нчивать/око́нчить",
-        "остально́й",
-        "отноше́ние",
-        "о́чередь",
-        "парикма́хер",
-        "посту́пок",
-        "посу́да",
-        "прие́зд",
-        "рове́сник",
-        "ситуа́ция",
-        "собы́тие",
-        "сообща́ть/сообщи́ть",
-        "статья́",
-        "то есть",
-        "тре́бовать/потре́бовать",
-        "труд",
-        "тру́дность",
-        "угоща́ть/угости́ть",
-        "фо́рма",
-        "что́-нибудь",
-    ];
-    let terms = &words.lesson_vocabulary;
-    ensure!(
-        terms.iter().map(|term| term.word.as_str()).eq(headwords)
-            && terms.iter().enumerate().all(|(i, term)| {
-                term.printed_page == if i < 33 { 23 } else { 24 }
-                    && !term.elective
-                    && term.related_form.as_deref()
-                        == match term.word.as_str() {
-                            "господи́н" => Some("госпожа́"),
-                            "мо́дный" => Some("мо́дно"),
-                            _ => None,
-                        }
-                    && words
-                        .topics
-                        .iter()
-                        .any(|t| t.id == term.topic && t.printed_page == term.printed_page)
-                    && graph
-                        .topics
-                        .get(&term.topic)
-                        .is_some_and(|t| t.aliases.contains(&term.word))
-            }),
-        "invalid children and parents lesson vocabulary"
-    );
-    for (page, form) in [(23, "госпожа́"), (23, "мо́дно")] {
-        ensure!(
-            words.topics.iter().any(|entry| entry.printed_page == page
-                && graph
-                    .topics
-                    .get(&entry.id)
-                    .is_some_and(|topic| topic.aliases.iter().any(|alias| alias == form))),
-            "missing companion vocabulary in the children and parents lesson: {form}"
-        );
-    }
+    check_russian_selective4_wordlist(
+        graph,
+        words,
+        [
+            (
+                23,
+                &[
+                    "акаде́мик",
+                    "борода́",
+                    "бу́дто",
+                    "возража́ть/возрази́ть",
+                    "воспомина́ние",
+                    "всё-таки",
+                    "выключа́ть/вы́ключить",
+                    "выража́ть/вы́разить",
+                    "господи́н",
+                    "дружи́ть",
+                    "душа́",
+                    "же",
+                    "коллекти́в",
+                    "корми́ть",
+                    "крестья́нин",
+                    "кто́-то",
+                    "меня́ть/поменя́ть",
+                    "мо́да",
+                    "мо́дный",
+                    "мысль",
+                    "обеща́ть/пообеща́ть",
+                    "обма́нывать/обману́ть",
+                    "ока́нчивать/око́нчить",
+                    "остально́й",
+                    "отноше́ние",
+                    "о́чередь",
+                    "парикма́хер",
+                    "посту́пок",
+                    "посу́да",
+                    "прие́зд",
+                    "рове́сник",
+                    "ситуа́ция",
+                    "собы́тие",
+                ],
+            ),
+            (
+                24,
+                &[
+                    "сообща́ть/сообщи́ть",
+                    "статья́",
+                    "то есть",
+                    "тре́бовать/потре́бовать",
+                    "труд",
+                    "тру́дность",
+                    "угоща́ть/угости́ть",
+                    "фо́рма",
+                    "что́-нибудь",
+                ],
+            ),
+        ],
+        &[],
+        &[("господи́н", "госпожа́"), ("мо́дный", "мо́дно")],
+    )?;
     Ok(RussianSeniorLessonCoverage {
         placements: sections.iter().map(|section| section.topics.len()).sum(),
         listening,
         exercises,
-        words: terms.len(),
-        elective_words: terms.iter().filter(|t| t.elective).count(),
+        words: words.lesson_vocabulary.len(),
+        elective_words: words
+            .lesson_vocabulary
+            .iter()
+            .filter(|t| t.elective)
+            .count(),
     })
 }
 
@@ -5033,98 +5024,318 @@ fn check_russian_senior_selective4_lesson2<'a>(
         sections,
         [&[], &[26], &[28, 29, 30, 31, 33], &[38, 39], &[42], &[]],
     )?;
-    let headwords = [
-        "буфе́т",
-        "бы́вший",
-        "ве́жливый",
-        "ведь",
-        "ве́рхний",
-        "ви́дно",
-        "вме́сто",
-        "впечатле́ние",
-        "го́рдый",
-        "до́брый",
-        "дока́зывать/доказа́ть",
-        "иде́я",
-        "како́й-то",
-        "ка́чество",
-        "лени́вый",
-        "мно́гий",
-        "мя́гкий",
-        "наде́жда",
-        "напро́тив",
-        "недалеко́",
-        "обижа́ть/оби́деть",
-        "обижа́ться/оби́деться",
-        "оконча́ние",
-        "опера́ция",
-        "о́пыт",
-        "перестава́ть/переста́ть",
-        "поговори́ть",
-        "по́лка",
-        "послу́шный",
-        "проща́ть/прости́ть",
-        "реши́тельный",
-        "симпати́чный",
-        "сле́ва",
-        "слу́чай",
-        "содержа́ние",
-        "спра́ва",
-        "тала́нтливый",
-        "трусли́вый",
-        "уве́ренный",
-        "фо́то",
-        "Вам повезло́.",
-        "производи́ть/произвести́ глубо́кое впечатле́ние на кого́",
-        "несправедли́во",
-    ];
-    let terms = &words.lesson_vocabulary;
-    ensure!(
-        terms.iter().map(|term| term.word.as_str()).eq(headwords),
-        "invalid teachers and students vocabulary order"
-    );
-    for (i, term) in terms.iter().enumerate() {
-        let companion = match term.word.as_str() {
-            "ве́жливый" => Some("ве́жливо"),
-            "го́рдый" => Some("го́рдо"),
-            "лени́вый" => Some("лени́во"),
-            "мя́гкий" => Some("мя́гко"),
-            "реши́тельный" => Some("реши́тельно"),
-            "трусли́вый" => Some("трусли́во"),
-            "уве́ренный" => Some("уве́ренно"),
-            _ => None,
-        };
-        let page = if i < 33 { 43 } else { 44 };
-        let topic_on_page = |id: &str, alias: &str| {
-            words.topics.iter().any(|entry| {
-                entry.id == id
-                    && entry.printed_page == page
-                    && graph
-                        .topics
-                        .get(id)
-                        .is_some_and(|topic| topic.aliases.iter().any(|name| name == alias))
-            })
-        };
-        ensure!(
-            term.printed_page == page
-                && term.elective == (i >= 40)
-                && term.related_form.as_deref() == companion
-                && topic_on_page(&term.topic, &term.word)
-                && companion.is_none_or(|form| words
-                    .topics
-                    .iter()
-                    .any(|entry| topic_on_page(&entry.id, form))),
-            "invalid teachers and students vocabulary entry {}",
-            term.word
-        );
-    }
+    check_russian_selective4_wordlist(
+        graph,
+        words,
+        [
+            (
+                43,
+                &[
+                    "буфе́т",
+                    "бы́вший",
+                    "ве́жливый",
+                    "ведь",
+                    "ве́рхний",
+                    "ви́дно",
+                    "вме́сто",
+                    "впечатле́ние",
+                    "го́рдый",
+                    "до́брый",
+                    "дока́зывать/доказа́ть",
+                    "иде́я",
+                    "како́й-то",
+                    "ка́чество",
+                    "лени́вый",
+                    "мно́гий",
+                    "мя́гкий",
+                    "наде́жда",
+                    "напро́тив",
+                    "недалеко́",
+                    "обижа́ть/оби́деть",
+                    "обижа́ться/оби́деться",
+                    "оконча́ние",
+                    "опера́ция",
+                    "о́пыт",
+                    "перестава́ть/переста́ть",
+                    "поговори́ть",
+                    "по́лка",
+                    "послу́шный",
+                    "проща́ть/прости́ть",
+                    "реши́тельный",
+                    "симпати́чный",
+                    "сле́ва",
+                ],
+            ),
+            (
+                44,
+                &[
+                    "слу́чай",
+                    "содержа́ние",
+                    "спра́ва",
+                    "тала́нтливый",
+                    "трусли́вый",
+                    "уве́ренный",
+                    "фо́то",
+                    "Вам повезло́.",
+                    "производи́ть/произвести́ глубо́кое впечатле́ние на кого́",
+                    "несправедли́во",
+                ],
+            ),
+        ],
+        &[
+            "Вам повезло́.",
+            "производи́ть/произвести́ глубо́кое впечатле́ние на кого́",
+            "несправедли́во",
+        ],
+        &[
+            ("ве́жливый", "ве́жливо"),
+            ("го́рдый", "го́рдо"),
+            ("лени́вый", "лени́во"),
+            ("мя́гкий", "мя́гко"),
+            ("реши́тельный", "реши́тельно"),
+            ("трусли́вый", "трусли́во"),
+            ("уве́ренный", "уве́ренно"),
+        ],
+    )?;
     Ok(RussianSeniorLessonCoverage {
         placements: sections.iter().map(|section| section.topics.len()).sum(),
         listening,
         exercises,
-        words: terms.len(),
-        elective_words: terms.iter().filter(|w| w.elective).count(),
+        words: words.lesson_vocabulary.len(),
+        elective_words: words
+            .lesson_vocabulary
+            .iter()
+            .filter(|w| w.elective)
+            .count(),
     })
+}
+
+fn check_russian_senior_selective4_lesson3<'a>(
+    graph: &'a Catalog,
+    book: &'a RussianTextbook,
+    sections: &'a [RussianTextbookSection],
+    placements: &mut RussianPlacements<'a>,
+) -> Result<RussianSeniorLessonCoverage> {
+    check_russian_senior_lesson_sections(
+        sections,
+        "Уро́к 3 · Отноше́ния ме́жду людьми́",
+        "第 3 课 · 人与人之间的关系",
+        [[45, 45], [46, 46], [46, 53], [53, 62], [63, 67], [68, 69]],
+    )?;
+    let [intro, prep, class, read, opt, words] = sections else {
+        anyhow::bail!("missing relationships lesson in Russian selective volume four");
+    };
+    let listening = check_russian_senior_topics(
+        graph,
+        book,
+        12,
+        [
+            (intro, 0, &[45, 45]),
+            (prep, 0, &[]),
+            (class, 6, &[47, 48]),
+            (
+                read,
+                1,
+                &[53, 53, 53, 54, 55, 55, 55, 56, 56, 56, 56, 56, 56],
+            ),
+            (opt, 3, &[]),
+            (words, 0, &[]),
+        ],
+        placements,
+    )?;
+    let exercises = check_russian_senior_activities([
+        (
+            prep,
+            &prep.before_class,
+            &[(46, &[], None), (46, &[(46, 5)], None)],
+        ),
+        (
+            class,
+            &class.classroom_exercises,
+            &[
+                (46, &[], None),
+                (47, &[(47, 2)], None),
+                (48, &[(48, 4)], None),
+                (49, &[(49, 3)], None),
+                (50, &[(50, 4)], None),
+                (51, &[(51, 3)], Some(4)),
+                (52, &[], None),
+                (52, &[(52, 6)], Some(6)),
+            ],
+        ),
+        (
+            read,
+            &read.reading_exercises,
+            &[
+                (54, &[(54, 7)], Some(7)),
+                (54, &[(54, 4), (55, 1)], Some(5)),
+                (55, &[(55, 8)], Some(8)),
+                (56, &[(56, 7)], Some(8)),
+                (57, &[], None),
+                (60, &[(60, 2), (61, 4)], None),
+            ],
+        ),
+        (
+            opt,
+            &opt.after_class,
+            &[
+                (63, &[(63, 7)], Some(7)),
+                (63, &[(63, 11)], Some(11)),
+                (63, &[(63, 3)], Some(3)),
+                (64, &[(64, 5)], Some(5)),
+                (64, &[], Some(10)),
+                (66, &[], None),
+                (67, &[], None),
+            ],
+        ),
+    ])?;
+    for (section, exercise, index, page, count) in [
+        (class, &class.classroom_exercises[3], 0, 49, 2),
+        (read, &read.reading_exercises[3], 5, 56, 2),
+        (read, &read.reading_exercises[5], 0, 60, 5),
+        (read, &read.reading_exercises[5], 1, 60, 8),
+        (read, &read.reading_exercises[5], 2, 61, 8),
+        (read, &read.reading_exercises[5], 3, 61, 4),
+        (read, &read.reading_exercises[5], 4, 61, 3),
+    ] {
+        ensure!(
+            russian_exercise_parts_match(
+                &exercise.subitems[index].subitems,
+                &[(page, count)],
+                &exercise.topics,
+                section
+            ),
+            "invalid relationships exercise on page {page}"
+        );
+    }
+    check_russian_selective1_observations(
+        sections,
+        [&[], &[46], &[47, 49, 50, 52, 53], &[61, 62], &[64, 67], &[]],
+    )?;
+    check_russian_selective4_wordlist(
+        graph,
+        words,
+        [
+            (
+                68,
+                &[
+                    "алло́",
+                    "аудито́рия",
+                    "бана́н",
+                    "ба́ня",
+                    "ба́сня",
+                    "борьба́",
+                    "вверх",
+                    "веду́щий",
+                    "взгляд",
+                    "выпускни́к",
+                    "где́-нибудь",
+                    "гроза́",
+                    "клубни́ка",
+                    "когда́-нибудь",
+                    "кто́-нибудь",
+                    "ми́мо",
+                    "моде́ль",
+                    "наводне́ние",
+                    "наро́чно",
+                    "неожи́данный",
+                    "но́вость",
+                    "осторо́жный",
+                    "отве́т",
+                    "переда́ча",
+                    "пи́сьменный",
+                    "почто́вый",
+                    "прилета́ть/прилете́ть",
+                    "руководи́тель",
+                    "салфе́тка",
+                    "свет",
+                    "случа́йный",
+                    "сомнева́ться",
+                    "сро́чный",
+                    "стуча́ть",
+                    "термина́л",
+                    "успока́иваться/успоко́иться",
+                ],
+            ),
+            (
+                69,
+                &[
+                    "ча́йник",
+                    "чере́шня",
+                    "что́-то",
+                    "чу́до",
+                    "юри́ст",
+                    "а́лгебра",
+                    "волнова́ть",
+                ],
+            ),
+        ],
+        &["а́лгебра", "волнова́ть"],
+        &[
+            ("неожи́данный", "неожи́данно"),
+            ("осторо́жный", "осторо́жно"),
+            ("случа́йный", "случа́йно"),
+            ("сро́чный", "сро́чно"),
+        ],
+    )?;
+    Ok(RussianSeniorLessonCoverage {
+        placements: sections.iter().map(|section| section.topics.len()).sum(),
+        listening,
+        exercises,
+        words: words.lesson_vocabulary.len(),
+        elective_words: words
+            .lesson_vocabulary
+            .iter()
+            .filter(|term| term.elective)
+            .count(),
+    })
+}
+
+fn check_russian_selective4_wordlist(
+    graph: &Catalog,
+    section: &RussianTextbookSection,
+    pages: [(u16, &[&str]); 2],
+    elective: &[&str],
+    companions: &[(&str, &str)],
+) -> Result<()> {
+    let expected = pages
+        .into_iter()
+        .flat_map(|(page, words)| words.iter().map(move |&word| (page, word)));
+    let terms = &section.lesson_vocabulary;
+    ensure!(
+        terms
+            .iter()
+            .map(|t| (t.printed_page, t.word.as_str()))
+            .eq(expected),
+        "invalid vocabulary order or pages in {}",
+        section.chapter
+    );
+    for term in terms {
+        let matches_entry = |id: Option<&str>, alias: &str| {
+            section.topics.iter().any(|entry| {
+                entry.printed_page == term.printed_page
+                    && id.is_none_or(|key| entry.id == key)
+                    && graph
+                        .topics
+                        .get(&entry.id)
+                        .is_some_and(|t| t.aliases.iter().any(|a| a == alias))
+            })
+        };
+        let companion = companions
+            .iter()
+            .find(|&&(head, _)| head == term.word)
+            .map(|&(_, form)| form);
+        ensure!(
+            term.elective == elective.contains(&term.word.as_str())
+                && term.related_form.as_deref() == companion
+                && matches_entry(Some(&term.topic), &term.word)
+                && companion.is_none_or(|form| matches_entry(None, form)),
+            "invalid vocabulary entry {} in {}",
+            term.word,
+            section.chapter
+        );
+    }
+    Ok(())
 }
 
 pub fn check_russian_senior_selective3(graph: &Catalog) -> Result<RussianSeniorSelectiveCoverage> {

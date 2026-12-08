@@ -422,7 +422,7 @@ async fn main() -> Result<()> {
                 russian_senior_selective3.alphabetical_forms,
                 russian_senior_selective3.thematic_entries
             );
-            for (title, lesson) in ["孩子与父母", "教师与学生"]
+            for (title, lesson) in ["孩子与父母", "教师与学生", "人与人之间的关系"]
                 .into_iter()
                 .zip(russian_senior_selective4)
             {
