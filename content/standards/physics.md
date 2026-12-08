@@ -50,6 +50,16 @@
 
 国家平台第 4 张是目录，印刷页加 5 是本册书影序号。逐条定位涉及 44 张不同书页。加速度的引入在印刷第 27 页；探究加速度与力、质量关系的实验从第 88 页开始；利用图线处理实验数据在第 91 页。 [本册目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/4.jpg) · [印刷第 27 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/32.jpg) · [印刷第 88 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/93.jpg) · [印刷第 91 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/96.jpg)
 
+人教版高中其他五册的目录共列 106 个节首页。逐册对照国家平台第 4 张目录书影，315 条指向整册的教材定位中，节名与所列起页均可回查。一个节首页可以对应多个知识点。后续切换到单页链接时，还要打开正文核对标题和印刷页码。
+
+| 册次 | 节首页数 | 待换单页的教材定位 | 目录书影 |
+| --- | ---: | ---: | --- |
+| 必修第二册 | 18 | 60 | [人教版必修第二册目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/55baa3cc-156f-4358-8e28-bfa21a864450.t/zh-CN/1787023184000/transcode/image/4.jpg) |
+| 必修第三册 | 23 | 76 | [人教版必修第三册目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dcd8cc6b-5380-4008-a2d0-a061f24d34dd.t/zh-CN/1787023185024/transcode/image/4.jpg) |
+| 选择性必修第一册 | 23 | 58 | [人教版选择性必修第一册目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/4.jpg) |
+| 选择性必修第二册 | 19 | 61 | [人教版选择性必修第二册目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1.t/zh-CN/1787023185557/transcode/image/4.jpg) |
+| 选择性必修第三册 | 23 | 60 | [人教版选择性必修第三册目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/4.jpg) |
+
 ## 学业要求和学业质量
 
 初中另登记 18 项可用具体题目核对的学业要求，高中另登记 12 项模块学业要求及质量水平描述。各条列出对应知识点和可独立作答的题号。实际装置、原始记录、研究报告等交教师按操作与作品核验。
