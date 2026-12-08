@@ -2864,6 +2864,7 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<RussianGrade7UpperC
 }
 
 pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerCoverage> {
+    const FACSIMILE: &str = "https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBXmqiZ-xRXAME3QFAw9gluuHXVMbEAAK5HwAC3LgQVSECqxNP7eYPPQQ.pdf";
     let book: RussianTextbook = serde_json::from_str(RUSSIAN_GRADE7_LOWER_GUIDANCE)?;
     let source = graph
         .sources
@@ -2872,12 +2873,17 @@ pub fn check_russian_grade7_lower(graph: &Catalog) -> Result<RussianGrade7LowerC
     ensure!(
         book.edition == RUSSIAN_PEP_EDITION
             && book.volume == RUSSIAN_GRADE7_LOWER_VOLUME
-            && book.reference == RUSSIAN_GRADE7_LOWER_TRANSCRIPT
+            && book.reference == FACSIMILE
             && book.reference == source.url
             && book.page_images.is_empty()
+            && book.image_offset == 8
+            && book.facsimile_pages.keys().copied().eq(1..=97)
+            && book.facsimile_pages.iter().all(|(page, path)| {
+                path == &format!("{FACSIMILE}#page={}", page + book.image_offset)
+            })
             && book.transcribed_pages.keys().copied().eq(1..=97)
             && book.transcribed_pages.values().all(|url| {
-                url.strip_prefix(&book.reference)
+                url.strip_prefix(RUSSIAN_GRADE7_LOWER_TRANSCRIPT)
                     .and_then(|fragment| fragment.strip_prefix("#:~:text="))
                     .is_some_and(|anchor| {
                         !anchor.is_empty() && !anchor.chars().any(char::is_whitespace)

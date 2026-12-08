@@ -2,6 +2,8 @@
 
 人民教育出版社按照 2022 年版课标修订的义务教育俄语七年级下册，共六课主题活动、一课复习及书后词汇表。课次起页为 1、15、29、43、57、70、84，词汇表从第 92 页开始。 [义务教育教学用书目录](https://www.moe.gov.cn/srcsite/A26/s8001/202408/W020250418502592948423.pdf#page=7) · [教材公开转写](https://www.yeyulingfeng.com/wendang/91244279.html)
 
+已核对封面审定标记、出版信息、目录和印刷页序。公开扫描共 108 张，印刷第 1–97 页为 PDF 第 9–105 张。全册 522 个选练入口现可打开对应书影，原配录音待核。 [同版扫描目录](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBXmqiZ-xRXAME3QFAw9gluuHXVMbEAAK5HwAC3LgQVSECqxNP7eYPPQQ.pdf#page=6) · [词汇表首页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBXmqiZ-xRXAME3QFAw9gluuHXVMbEAAK5HwAC3LgQVSECqxNP7eYPPQQ.pdf#page=100) · [数词表](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBXmqiZ-xRXAME3QFAw9gluuHXVMbEAAK5HwAC3LgQVSECqxNP7eYPPQQ.pdf#page=105)
+
 ## Уро́к 1 · 结识
 
 | 印刷页 | 已接入内容 |
@@ -17,7 +19,7 @@
 
 本课新增 35 个知识点、70 道题、8 段合成录音及 42 条图谱关系，其中四条跨学科。用信息科技的一致字段拆分名字、父称和姓氏，用语文的转述方法核对俄语人称和名字指向，用数学的分类与方格位置分别检查名词归类和姓名字母路径。
 
-在知识库筛选「人教版义务教育俄语（2022年课标修订）」「七年级下册」「结识」。接口 `/api/practice/russian-pep-grade7-lower` 提供分组、词项、语法和教材页码。第 1–14 页使用公开转写定位。听辨与听写使用原创短句及 RHVoice Aleksandr HQ 合成录音，图片与迷宫任务使用自编文字或方格情境，课本原图、原音及课堂实际表演仍待核对。 [教材公开转写](https://www.yeyulingfeng.com/wendang/91244279.html)
+在知识库筛选「人教版义务教育俄语（2022年课标修订）」「七年级下册」「结识」。接口 `/api/practice/russian-pep-grade7-lower` 提供分组、词项、语法和教材页码。第 1–14 页使用同版书影定位。听辨与听写使用原创短句及 RHVoice Aleksandr HQ 合成录音，图片与迷宫任务使用自编文字或方格情境，教材原配录音及课堂实际表演仍待核对。 [印刷第 1 页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBXmqiZ-xRXAME3QFAw9gluuHXVMbEAAK5HwAC3LgQVSECqxNP7eYPPQQ.pdf#page=9)
 
 ## Уро́к 2 · 家庭
 
@@ -33,7 +35,7 @@
 
 本课新增 34 个知识点、68 道题、8 段合成录音和 41 条图谱关系，其中 4 条跨学科。用信息科技的字段比对核对姓名、职业和特征，用语文的视角转换方法把俄语自述转成第三人称，用数学的计数和方格定位方法分别检查口头人物清单及填字交叉处。
 
-在同一册次选择「家庭」，可按语法标题或俄语词搜索。词项与相关语法可共用题组并保留各自页码。第 15–28 页使用公开转写定位。合影问答、听写及填字使用自编录音或例题，原图、原音和实际口语表现仍待核对。前两课共 94 个选练入口、85 个去重知识点。 [教材公开转写](https://www.yeyulingfeng.com/wendang/91244279.html)
+在同一册次选择「家庭」，可按语法标题或俄语词搜索。词项与相关语法可共用题组并保留各自页码。第 15–28 页使用同版书影定位。合影问答、听写及填字使用自编录音或例题，原配录音和实际口语表现仍待核对。前两课共 94 个选练入口、85 个去重知识点。 [印刷第 15 页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBXmqiZ-xRXAME3QFAw9gluuHXVMbEAAK5HwAC3LgQVSECqxNP7eYPPQQ.pdf#page=23)
 
 ## Уро́к 3 · 亲属与数量
 
@@ -49,7 +51,7 @@
 
 新增 33 个知识点、66 道诊断题、6 段合成录音和 42 条图谱关系，其中 4 条跨学科。数学的一对一计数用于核对数词与名词搭配，信息科技的字段记录用于按人分开听记家庭事实，语文中的叙述视角转换用于俄语转述。
 
-在同一册次选择「亲属与数量」，可按语法或词项定位材料。书面输入检查指定的俄语句子，家庭短文和接龙可由教师查看实际表达。第 29–42 页使用公开转写定位，听辨使用自编话语的合成音频。教材原图、原音和实际口语仍待核对。前三课共 145 个选练入口、120 个去重知识点。 [教材公开转写](https://www.yeyulingfeng.com/wendang/91244279.html)
+在同一册次选择「亲属与数量」，可按语法或词项定位材料。书面输入检查指定的俄语句子，家庭短文和接龙可由教师查看实际表达。第 29–42 页使用同版书影定位，听辨使用自编话语的合成音频。教材原配录音和实际口语仍待核对。前三课共 145 个选练入口、120 个去重知识点。 [印刷第 29 页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBXmqiZ-xRXAME3QFAw9gluuHXVMbEAAK5HwAC3LgQVSECqxNP7eYPPQQ.pdf#page=37)
 
 ## Уро́к 4 · 学校
 
@@ -65,7 +67,7 @@
 
 本课新增 38 个知识点、76 道诊断题、8 段合成录音和 46 条图谱关系，其中 4 条跨学科。信息科技的字段记录用于听记人物、行动和对象，语文的叙述视角用于换人称后重选俄语动词，英语宾语练习和俄语第四格也可沿图谱对照。
 
-在同一册次筛选「学校」。第 43–56 页按公开转写定位，录音使用自编话语。输入题检查指定句子的第四格，完整短文、角色演练和口语表现可由教师核对。教材原图和原音仍待复核。前四课共 198 个选练入口、160 个去重知识点。 [教材公开转写](https://www.yeyulingfeng.com/wendang/91244279.html)
+在同一册次筛选「学校」。第 43–56 页按同版书影定位，录音使用自编话语。输入题检查指定句子的第四格，完整短文、角色演练和口语表现可由教师核对。教材原配录音仍待复核。前四课共 198 个选练入口、160 个去重知识点。 [印刷第 43 页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBXmqiZ-xRXAME3QFAw9gluuHXVMbEAAK5HwAC3LgQVSECqxNP7eYPPQQ.pdf#page=51)
 
 ## Уро́к 5 · 城市
 
@@ -83,7 +85,7 @@
 
 城市比较使用上海港与涅瓦河口的资料识别上海和圣彼得堡。两国首都活动以故宫博物院、莫斯科国家历史博物馆和红场为可查的地标，让学生分别核对名称、类别和城市。 [上海市港口资料](https://english.shanghai.gov.cn/en-LocalRules/20240911/11c0c5e739a84954b41a37615cba2392.html) · [圣彼得堡历史中心](https://whc.unesco.org/en/list/540/) · [故宫博物院](https://english.beijing.gov.cn/travellinginbeijing/museums/202603/t20260320_4562527.html) · [莫斯科国家历史博物馆](https://en.shm.ru/lang_version/museum/gim/) · [莫斯科红场](https://whc.unesco.org/en/list/0545/)
 
-在同一册次筛选「城市」。第 57–69 页按公开转写定位，听辨使用原创话语的合成录音。原图、原音和课堂口语表现仍待核对。前五课共 253 个选练入口、205 个去重知识点。 [教材公开转写](https://www.yeyulingfeng.com/wendang/91244279.html)
+在同一册次筛选「城市」。第 57–69 页按同版书影定位，听辨使用原创话语的合成录音。原配录音和课堂口语表现仍待核对。前五课共 253 个选练入口、205 个去重知识点。 [印刷第 57 页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBXmqiZ-xRXAME3QFAw9gluuHXVMbEAAK5HwAC3LgQVSECqxNP7eYPPQQ.pdf#page=65)
 
 ## Уро́к 6 · 交通
 
@@ -100,7 +102,7 @@
 
 新增 36 个知识点、72 道诊断题、8 段原创话语的合成录音和 46 条图谱关系。跨学科关系包括地理的方位、数学的逐项计数、信息科技的分栏记录和语文的书信结构。列车故事用地图核对三座城市相对位置。班级调查可以用匿名记录和逐项汇总核对各类人数。 [俄罗斯主要城市图](https://www.iss.europa.eu/sites/default/files/EUISSFiles/cp060e.pdf#page=109)
 
-在同一册次筛选「交通」。完整句输入检查第四格的去向和第六格的乘车方式。完整作品和实际口语表现可由教师查看。第 70–83 页按公开转写定位，教材原图和原音仍待复核。前六课共 309 个选练入口、245 个去重知识点。 [教材公开转写](https://www.yeyulingfeng.com/wendang/91244279.html)
+在同一册次筛选「交通」。完整句输入检查第四格的去向和第六格的乘车方式。完整作品和实际口语表现可由教师查看。第 70–83 页按同版书影定位，教材原配录音仍待复核。前六课共 309 个选练入口、245 个去重知识点。 [印刷第 70 页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBXmqiZ-xRXAME3QFAw9gluuHXVMbEAAK5HwAC3LgQVSECqxNP7eYPPQQ.pdf#page=78)
 
 ## Уро́к 7 · 综合自测
 
@@ -117,7 +119,7 @@
 
 中俄人物活动按资料核对人物的国别、职业和姓名，用俄语介绍鲁迅、老舍、高尔基、齐白石与列宾。 [中国作家协会鲁迅专题](https://www.chinawriter.com.cn/z/jnlxdcysszn/index.shtml) · [老舍纪念馆](https://www.bjlsjng.com/) · [高尔基生平](https://www.culture.ru/persons/10003/maksim-gorkii?hl=ru_RU) · [首都博物馆齐白石展览](https://www.capitalmuseum.org.cn/exhibition/604e72abc3d3455da15369e587c3d7e6) · [俄罗斯艺术科学院列宾资料](https://rah.ru/the_academy_today/the_members_of_the_academie/member.php?ID=53193)
 
-在同一册次筛选「综合自测」。印刷第 84–91 页使用公开转写，教材原图和原音待复核。前七课共 367 个选练入口、271 个去重知识点。词汇表和数词表可在下文查到。 [教材公开转写](https://www.yeyulingfeng.com/wendang/91244279.html)
+在同一册次筛选「综合自测」。印刷第 84–91 页已核对同版书影，教材原配录音待复核。前七课共 367 个选练入口、271 个去重知识点。词汇表和数词表可在下文查到。 [印刷第 84 页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBXmqiZ-xRXAME3QFAw9gluuHXVMbEAAK5HwAC3LgQVSECqxNP7eYPPQQ.pdf#page=92)
 
 ## 附录 · 词汇表与数词表
 
@@ -134,4 +136,4 @@
 
 数词表为每个数值配两题。基数词 1 的四种性数形式和 2 的两种性别形式均登记，序数词可用课次、楼层和入场顺序练习。图谱把基数与同值序数连接，并关联数学的计数单位和顺序活动。
 
-全册印刷第 1–97 页现有 522 个选练入口，对应 312 个去重知识点。其中附录新增 41 个知识点、82 道诊断题和 47 条关系。在同一册次筛选「书后词汇表」或「数词表」。教材页码按公开转写定位，原图和原音仍待核对。 [教材公开转写](https://www.yeyulingfeng.com/wendang/91244279.html)
+全册印刷第 1–97 页现有 522 个选练入口，对应 312 个去重知识点。其中附录新增 41 个知识点、82 道诊断题和 47 条关系。在同一册次筛选「书后词汇表」或「数词表」。教材页码按同版书影定位，原配录音仍待核对。 [印刷第 97 页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAAIBXmqiZ-xRXAME3QFAw9gluuHXVMbEAAK5HwAC3LgQVSECqxNP7eYPPQQ.pdf#page=105)
