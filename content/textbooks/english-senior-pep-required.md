@@ -10,6 +10,8 @@
 
 [必修第一册](#必修第一册) · [必修第二册](#必修第二册) · [必修第三册](#必修第三册)
 
+本册另可按以下教材活动选练：转述听到的定义并保留适用范围（第 26 页）、互改摘要时核对范围与信息来源（第 55 页）、辨读报道里的数量下限、上限和估计（第 54 页）。每项各有两道原创题。 [活动与原页](../standards/english.md#教材原页选练)
+
 ## 必修第一册
 
 103 处栏目关联 37 个知识点、213 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e62f140-1990-411e-8831-59a69bb53c1d&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/5.jpg) · [人教社配套录音说明](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978063.shtml)

@@ -3,7 +3,7 @@
 人民教育出版社、课程教材研究所编著。封面标记 2024 年审定，目录确认四个教学单元和总复习。公开书影可核对第一单元第 2–7 页，当前国家平台目录中检得的人教版六下为旧版。本册题目依据 2025 年修订义教英语课标设计，题干、情境和配音均由 Knowhow 独立编写。
 [新版封面](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252319780.webp) · [新版目录](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252335073.webp) · [公开书影](https://www.yeyulingfeng.com/a/1392731.html) · [国家平台目录版本清单](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json) · [国家平台旧版条目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1417c7bc-52d9-4c4d-92fd-796a92a6d275&catalogType=tchMaterial&subCatalog=dzjc)
 
-在学习页筛选「英语」「小学」「六年级」「人教版 PEP（三年级起点·新教材）」「六年级下册」，再选「Unit 1 Happy together」或具体栏目。本页共列 31 处入口，关联 20 个知识点、62 道唯一诊断题和 16 段录音。学生可在单元筛选中选择「Unit 1 Happy together · 配套项目」，逐项练习人物介绍、海报展示和反馈。 [录音文本](../audio/AUDIO-SOURCES.md#人教版-pep-六年级下册诊断录音)
+在学习页筛选「英语」「小学」「六年级」「人教版 PEP（三年级起点·新教材）」「六年级下册」，再选「Unit 1 Happy together」或具体栏目。本页共列 32 处入口，关联 20 个知识点、64 道唯一诊断题和 18 段录音。学生可在单元筛选中选择「Unit 1 Happy together · 配套项目」，逐项练习人物介绍、海报展示和反馈。 [录音文本](../audio/AUDIO-SOURCES.md#人教版-pep-六年级下册诊断录音)
 
 ## Unit 1 Happy together
 
@@ -26,6 +26,7 @@
 | B · Let’s talk · 区分故事角色、家人和身边劳动者 | [第 6 页](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252463986.webp) | 用材料描述同伴的一次做法并区分它与对人的评价 |
 | B · Do a survey · 分开受访者、榜样和理由 | [第 6 页](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252463986.webp) | 用一项可核的行动说明为什么敬佩一位榜样 |
 | B · Do a survey · 按样本报告多数或个别观点 | [第 6 页](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252463986.webp) | 按调查记录用英语报告哪组人选了什么 |
+| B · Do a survey · 听人物海报追问并对照调查栏作答 | [第 6 页](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252463986.webp) | 从调查表回答谁和为什么，遇到未记录的时间说明核对方法 |
 | B · Let’s learn · 用具体行为理解关心和坚持 | [第 7 页](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252494335.webp) | 用一项可核的行动说明为什么敬佩一位榜样 |
 | B · Let’s learn · 听同学讲行动并选有根据的描述 | [第 7 页](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252494335.webp) | 用一项可核的行动说明为什么敬佩一位榜样 |
 | B · Write and discuss · 用思维导图配对做法与人物 | [第 7 页](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252494335.webp) | 用有类别和层次的图表整理学过的英语表达 |

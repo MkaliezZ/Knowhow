@@ -24027,6 +24027,21 @@
           "unit": "Unit 7 Happy Birthday!",
           "location": "Unit 7 Happy Birthday!",
           "reference": "https://www.pep.com.cn/zslth/yyptzy/czyy/7s/index.html"
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "unit": "Unit 7 Happy Birthday!",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33f98190-ed21-f303-9657-d29d792f27a9&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "初中",
+          "chapter": "Unit 7 Happy Birthday! · 根据表头把邀请日期写成英文月份",
+          "location": "印刷第 68 页 · Section A 的英美日期写法与序数词；以下邀请卡为原创。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/77.jpg",
+          "diagnostic_questions": [
+            "english.unambiguous-date-format-use-labeled-convention.textbook-date-basic",
+            "english.unambiguous-date-format-use-labeled-convention.textbook-date-transfer"
+          ]
         }
       ]
     },
@@ -515463,6 +515478,36 @@
       "feedback": "etc. 在本册语境中表示放在有代表性的列举末尾表示还有同类项目。本题应填 etc.。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "english.unambiguous-date-format-use-labeled-convention.textbook-date-basic",
+      "topic": "english.unambiguous-date-format-use-labeled-convention",
+      "type": "choice",
+      "prompt": "The visit is on 04/11 (DD/MM). Write the date in words for a visitor.",
+      "hint": "把 DD 和 MM 逐个对到原来的位置。",
+      "feedback": "04 在日栏，11 在月栏，所以是 11 月 4 日。",
+      "options": [
+        "4 November",
+        "11 April",
+        "4 April"
+      ],
+      "correct": 0,
+      "transfer": false
+    },
+    {
+      "id": "english.unambiguous-date-format-use-labeled-convention.textbook-date-transfer",
+      "topic": "english.unambiguous-date-format-use-labeled-convention",
+      "type": "choice",
+      "prompt": "One form says 07/03 (MM/DD). Another says 03/07 (DD/MM). Do the two forms give the same date?",
+      "hint": "分别读两张表的月份栏。",
+      "feedback": "第一张先月后日，第二张先日后月，两张的月份栏都是 07。",
+      "options": [
+        "No. One means March 7th.",
+        "Yes. Both mean March 7th.",
+        "Yes. Both mean July 3rd."
+      ],
+      "correct": 2,
+      "transfer": true
     }
   ]
 }

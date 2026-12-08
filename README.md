@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 23,556 个知识点和发展目标，以及 127,389 道诊断题。32,821 条关系中有 5,011 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。全量开发按各学段正式课程及教材逐项对照。 [俄语第四册逐页对照](content/textbooks/russian-pep-senior-selective4.md) · [一年级道德与法治](content/textbooks/civics-grade1.md) · [二年级道德与法治](content/textbooks/civics-grade2.md) · [三年级道德与法治](content/textbooks/civics-grade3.md) · [四年级道德与法治](content/textbooks/civics-grade4.md) · [高中数学选修统计](content/standards/math.md#高中选修统计的教材活动) · [高中地理野外实习原页活动](content/standards/geography.md#高中选修地理野外实习的原页活动) · [课程覆盖进度](content/standards/STATUS.md)
+当前收录 23 个领域的 23,557 个知识点和发展目标，以及 127,409 道诊断题。32,824 条关系中有 5,012 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。全量开发按各学段正式课程及教材逐项对照。 [俄语第四册逐页对照](content/textbooks/russian-pep-senior-selective4.md) · [一年级道德与法治](content/textbooks/civics-grade1.md) · [二年级道德与法治](content/textbooks/civics-grade2.md) · [三年级道德与法治](content/textbooks/civics-grade3.md) · [四年级道德与法治](content/textbooks/civics-grade4.md) · [高中数学选修统计](content/standards/math.md#高中选修统计的教材活动) · [高中地理野外实习原页活动](content/standards/geography.md#高中选修地理野外实习的原页活动) · [课程覆盖进度](content/standards/STATUS.md) · [英语十项教材原页选练](content/standards/english.md#教材原页选练)
 
 日语和俄语分别覆盖七至十二年级的首批学习路径，各有 32 个知识点、64 道诊断题及 8 段听辨。两语种共新增 69 条辅助关系及 64 项课堂取证任务。 [课标来源与内容对照](content/standards/japanese-russian.md)
 
@@ -174,7 +174,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 外研版小学英语三年级下册已核对六个单元、三篇剧本及第 82–92 页附录。共有 525 个选练入口，关联 37 个知识点、18 项现行课标和 650 道原创诊断题，配 42 段听辨。200 个普通词项从分单元词表和 A–Z 进入同一题组，21 个专名及 22 个剧本词项可单练。第 29、34 页使用国家平台同审定版的另一份书影。 [外研版小学三下逐页对照](content/textbooks/english-primary-fltrp-grade3-lower.md)
 
-外研版小学英语四年级下册已核对六个单元和三篇剧本的 73 个印刷页，以及第 82–92 页词汇附录。111 个普通词项分别从分单元词表和 A–Z 进入同一题组。另有 10 个专名和 12 个剧本词项可单练。全册已登记 318 个选练入口，关联 36 个知识点、19 项现行课标与 414 道原创诊断题，含 36 段听辨。第 3、12、26、29、57 页原页待核。 [外研版小学四下逐页对照](content/textbooks/english-primary-fltrp-grade4-lower.md)
+外研版小学英语四年级下册已核对六个单元和三篇剧本的 73 个印刷页，以及第 82–92 页词汇附录。111 个普通词项分别从分单元词表和 A–Z 进入同一题组。另有 10 个专名和 12 个剧本词项可单练。全册已登记 320 个选练入口，关联 37 个知识点、20 项现行课标与 418 道原创诊断题，含 36 段听辨。第 3、12、26、29、57 页原页待核。 [外研版小学四下逐页对照](content/textbooks/english-primary-fltrp-grade4-lower.md)
 
 外研版小学英语四年级上册已核对六个单元、三篇剧本及第 82–92 页附录。434 个选练入口关联 41 个知识点、15 项现行课标和 538 道原创诊断题，配 40 段听辨。165 个普通词项从分单元词表和 A–Z 共用题组，13 个专名及 12 个剧本词项可单练。 [外研版小学四上逐页对照](content/textbooks/english-primary-fltrp-grade4-upper.md)
 

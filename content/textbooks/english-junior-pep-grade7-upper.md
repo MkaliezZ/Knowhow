@@ -8,6 +8,8 @@
 
 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33f98190-ed21-f303-9657-d29d792f27a9&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/5.jpg) · [人教社配套音频](https://www.pep.com.cn/zslth/yyptzy/czyy/7s/index.html) · [Knowhow 录音脚本](../audio/AUDIO-SOURCES.md#人教版初中英语七年级上下册诊断录音)
 
+本册另可按以下教材活动选练：根据表头把邀请日期写成英文月份（第 68 页）。每项各有两道原创题。 [活动与原页](../standards/english.md#教材原页选练)
+
 ## Starter Unit 1 Hello!
 
 | 栏目 | 学习任务 | 课堂观察 | 教材原页 |

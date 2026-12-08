@@ -4370,6 +4370,36 @@
           "unit": "补弱 · 应用写作",
           "location": "基础类 · 补弱 · 应用写作",
           "reference": "https://dfl.aku.edu.cn/info/1565/10089.htm"
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "unit": "Unit 3 The Internet",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=144425f4-87a0-4a3a-82b7-ea7be112856c&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "高中",
+          "chapter": "Unit 3 The Internet · 转述听到的定义并保留适用范围",
+          "location": "印刷第 26 页 · Listening and Speaking 活动 3 听词义与解释；以下两个数字工具及定义为原创。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/33.jpg",
+          "diagnostic_questions": [
+            "english.paraphrase-retain-claim.textbook-restate-basic",
+            "english.paraphrase-retain-claim.textbook-restate-transfer"
+          ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "unit": "Unit 4 Natural Disasters",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e62f140-1990-411e-8831-59a69bb53c1d&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "高中",
+          "chapter": "Unit 4 Natural Disasters · 互改摘要时核对范围与信息来源",
+          "location": "印刷第 55 页 · Reading for Writing 的摘要步骤与同伴互评；以下校讯和改写为原创。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/62.jpg",
+          "diagnostic_questions": [
+            "english.paraphrase-retain-claim.textbook-sumcheck-basic",
+            "english.paraphrase-retain-claim.textbook-sumcheck-transfer"
+          ]
         }
       ]
     },
@@ -153942,9 +153972,56 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.keep-numeric-bounds-and-estimates-in-an-english-report",
+      "title": "在英语报道中区分数量下限、上限和估计值",
+      "subject": "英语",
+      "grade": 10,
+      "band": "高中",
+      "unit": "Unit 4 Natural Disasters",
+      "section": "语言技能 · 新闻阅读",
+      "goal": "遇到带数量限定的英语简讯时，判断边界能否取到，并在转述时保留近似数与确数的区别。",
+      "explanation": "at least 30 包括 30，more than 30 排除 30。at most 30 给出上限，about 30 表示约数，不能据此指定精确人数。",
+      "aliases": [
+        "英语报道数量限定",
+        "at least 与 more than",
+        "about 与 at most"
+      ],
+      "source": "en-senior-2025",
+      "editions": [
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "unit": "Unit 4 Natural Disasters",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e62f140-1990-411e-8831-59a69bb53c1d&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "高中",
+          "chapter": "Unit 4 Natural Disasters · 辨读报道里的数量下限、上限和估计",
+          "location": "印刷第 54 页 · Reading for Writing 新闻报道有下限、超过某数等限定；以下社团简讯为原创。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/61.jpg",
+          "diagnostic_questions": [
+            "english.keep-numeric-bounds-and-estimates-in-an-english-report.textbook-summary-basic",
+            "english.keep-numeric-bounds-and-estimates-in-an-english-report.textbook-summary-transfer"
+          ]
+        }
+      ]
     }
   ],
-  "links": [],
+  "links": [
+    {
+      "prerequisite": "math.translate-inequality-verbal-ceilings-floors-and-strictly",
+      "unlocks": "english.keep-numeric-bounds-and-estimates-in-an-english-report",
+      "strength": "helpful",
+      "reason": "先辨认含等号和不含等号的边界，再判断英文报道中的数量限定是否允许端点。"
+    },
+    {
+      "prerequisite": "english.keep-numeric-bounds-and-estimates-in-an-english-report",
+      "unlocks": "english.paraphrase-retain-claim",
+      "strength": "helpful",
+      "reason": "能区分估计值、下限和确数后，改写简讯时才能保留原文的数量范围。"
+    }
+  ],
   "questions": [
     {
       "id": "english.restrictive-relative-identification.q1",
@@ -339800,6 +339877,98 @@
       "hint": "Read what one blue dot stands for, including the time period.",
       "feedback": "One dot records a location with a sighting in May. Several birds could share a location, and the black line is a separate map symbol.",
       "transfer": false
+    },
+    {
+      "id": "english.paraphrase-retain-claim.textbook-restate-basic",
+      "topic": "english.paraphrase-retain-claim",
+      "type": "choice",
+      "prompt": "听社团成员解释校内使用的词。哪句保留了原定义中谁能写笔记？",
+      "hint": "把听到的 read 和 add 分别配上主语。",
+      "feedback": "阅读面向访客，而添加笔记的权限限定为成员。转述要保留两种行为的不同范围。 录音原文：“A club wall is a page that visitors can read. Only club members can add notes to it.”",
+      "options": [
+        "Anyone who reads the page can add notes.",
+        "Visitors can read the page, but only members can add notes.",
+        "Only members can read what is on the page."
+      ],
+      "correct": 1,
+      "transfer": false,
+      "audio": "english-textbook-restate-basic.wav"
+    },
+    {
+      "id": "english.paraphrase-retain-claim.textbook-restate-transfer",
+      "topic": "english.paraphrase-retain-claim",
+      "type": "choice",
+      "prompt": "听另一位同学介绍课堂工具。哪句准确改述这项工具的用途？",
+      "hint": "听清谁提出建议，谁作最后决定。",
+      "feedback": "语音中工具给出一个可能的标签，由学生选择是否采用。 录音原文：“A photo helper suggests a possible label for a picture. The student chooses whether to use that label.”",
+      "options": [
+        "It can suggest a label for a photo. A student decides whether to use it.",
+        "It chooses the final label for every photo without a student.",
+        "A student writes a label and the tool must accept it."
+      ],
+      "correct": 0,
+      "transfer": true,
+      "audio": "english-textbook-restate-transfer.wav"
+    },
+    {
+      "id": "english.paraphrase-retain-claim.textbook-sumcheck-basic",
+      "topic": "english.paraphrase-retain-claim",
+      "type": "choice",
+      "prompt": "Bulletin: “Some bus stops near the river were closed on Friday.” Which summary keeps the same scope?",
+      "hint": "圈出 some、near the river 和 on Friday。",
+      "feedback": "正确摘要保留了涉及的站点、范围和时间。另两句分别扩大到全市和整周。",
+      "options": [
+        "On Friday, every bus stop in town was closed.",
+        "Stops near the river were closed for the whole week.",
+        "On Friday, some stops near the river were closed."
+      ],
+      "correct": 2,
+      "transfer": false
+    },
+    {
+      "id": "english.paraphrase-retain-claim.textbook-sumcheck-transfer",
+      "topic": "english.paraphrase-retain-claim",
+      "type": "choice",
+      "prompt": "Report: “Two coaches said the change might help younger players.” A draft says, “The change helped every player.” Which revision keeps the evidence?",
+      "hint": "检查消息来源、适用对象以及 might 所表示的确定程度。",
+      "feedback": "原文是两名教练对年幼球员的可能影响所作判断。没有报告已经发生的普遍结果。",
+      "options": [
+        "All players improved, according to the coaches.",
+        "Two coaches thought younger players might benefit from the change.",
+        "Younger players proved the coaches had been wrong."
+      ],
+      "correct": 1,
+      "transfer": true
+    },
+    {
+      "id": "english.keep-numeric-bounds-and-estimates-in-an-english-report.textbook-summary-basic",
+      "topic": "english.keep-numeric-bounds-and-estimates-in-an-english-report",
+      "type": "choice",
+      "prompt": "One report says “at least 40 volunteers”; another says “more than 40 volunteers.” If the final count is exactly 40, which report could still be right?",
+      "hint": "试把 40 本身放进两个表达。",
+      "feedback": "at least 40 包含 40。more than 40 严格大于 40，排除了 40 本身。",
+      "options": [
+        "Only the first report.",
+        "Only the second report.",
+        "Both reports."
+      ],
+      "correct": 0,
+      "transfer": false
+    },
+    {
+      "id": "english.keep-numeric-bounds-and-estimates-in-an-english-report.textbook-summary-transfer",
+      "topic": "english.keep-numeric-bounds-and-estimates-in-an-english-report",
+      "type": "choice",
+      "prompt": "Notice: “About 80 people visited. At most 30 stayed for the talk.” Which version can an editor safely print?",
+      "hint": "分别判断 about 是否给出精确值，以及 at most 是否包括上限。",
+      "feedback": "about 给出估计值，未指定高于或低于 80。at most 30 表示人数不超过 30。",
+      "options": [
+        "Exactly 80 visited. At least 30 stayed for the talk.",
+        "Fewer than 80 visited. Exactly 30 stayed for the talk.",
+        "The visit drew roughly 80 people. No more than 30 stayed for the talk."
+      ],
+      "correct": 2,
+      "transfer": true
     }
   ]
 }

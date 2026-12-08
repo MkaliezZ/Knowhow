@@ -4,6 +4,25 @@
 
 六个知识点可从知识点详情返回课标原页，也可按课标、案例和具体任务选练。九年级 5 个入口覆盖国际合作简讯和探险日记，高中 13 个入口覆盖外交年表、公共保障、英语记忆报告和灾害报道。16 个入口关联课标题证，两项课堂任务的准备题分别服务于模拟采访和独立作品。两项课堂表现仍按观察记录评价。 [义教探险日记案例](https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=191) · [高中灾害报道案例](https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=168)
 
+## 教材原页选练
+
+下列 10 项活动各有一道基础题和一道迁移题。听力使用原创配音，作答反馈附台词；演练题另配一张校园路线图。学习页按表中册次和活动名可直接选练。
+
+| 册次 | 选练活动 | 教材依据和题目情境 | 原页 |
+| --- | --- | --- | --- |
+| 人教版初中英语（新教材） 七年级上册 | 根据表头把邀请日期写成英文月份 | Section A 的英美日期写法与序数词；以下邀请卡为原创。 | [第 68 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/77.jpg) |
+| 外研版小学英语（三年级起点·新教材） 四年级下册 | 读植物种植卡并核对比较条件 | Hit it big 的种植卡列出浇水频率和光照时长；以下两盆豆苗的数据为原创。 | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/51.jpg) |
+| 外研版小学英语（三年级起点·新教材） 四年级下册 | 从同一天的植物日记读出差异 | Hit it big 的植物日记按日期记录可见变化；以下两份观察日志为原创。 | [第 47 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/52.jpg) |
+| 人教版 PEP（三年级起点·新教材） 五年级下册 | 为图书角规则核对允许的条件 | B · Read and write 收集并改进图书馆规则；以下借阅条件为原创。 | [第 9 页](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=15) |
+| 人教版初中英语（新教材） 八年级下册 | 用 unless 核对参观规则的例外 | Grammar Focus 4a–4b 在礼仪语境中使用 unless；以下访客卡为原创。 | [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/64.jpg) |
+| 人教版初中英语（新教材） 八年级下册 | 在演练路线图上更新已确认的通行信息 | Section A 2b–2c 分辨采访与天气播报；以下学校通知、路线及音频为原创。 | [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/52.jpg) |
+| 人教版 PEP（三年级起点·新教材） 六年级下册 | 听人物海报追问并对照调查栏作答 | B · Do a survey 记录受访者、榜样和理由；以下海报、调查结果和观众追问为原创。 | [第 6 页](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252463986.webp) |
+| 人教版高中英语（2019年版） 必修第二册 | 转述听到的定义并保留适用范围 | Listening and Speaking 活动 3 听词义与解释；以下两个数字工具及定义为原创。 | [第 26 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/33.jpg) |
+| 人教版高中英语（2019年版） 必修第一册 | 互改摘要时核对范围与信息来源 | Reading for Writing 的摘要步骤与同伴互评；以下校讯和改写为原创。 | [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/62.jpg) |
+| 人教版高中英语（2019年版） 必修第一册 | 辨读报道里的数量下限、上限和估计 | Reading for Writing 新闻报道有下限、超过某数等限定；以下社团简讯为原创。 | [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/61.jpg) |
+
+人教版六年级下册第 6 页使用 2024 年审定本的公开书影。原来的海报项目另有试教文章定位，第 8–13 页仍待核。高二转述知识点可从高一两册的相关活动复习。 [人物海报项目](../textbooks/english-primary-pep-grade6-lower.md) · [录音台词](../audio/AUDIO-SOURCES.md#教材原页选练听辨)
+
 ## 已核登记范围
 
 “基础与迁移”指两类直接题均有，“单型”指只有一种直接题。最后一列统计另有观察要求的总项数，其中一部分同时有在线题证。

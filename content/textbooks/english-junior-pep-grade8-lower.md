@@ -8,6 +8,8 @@
 
 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=467816b8-e76c-43fc-afc7-91638f97dba8&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/zslth/yyptzy/czyy/8x/index.html) · [Knowhow 原创录音脚本](../audio/AUDIO-SOURCES.md#人教版初中英语八年级上下册诊断录音)
 
+本册另可按以下教材活动选练：用 unless 核对参观规则的例外（第 55 页）、在演练路线图上更新已确认的通行信息（第 43 页）。每项各有两道原创题。 [活动与原页](../standards/english.md#教材原页选练)
+
 ## Unit 1 Time to Relax
 
 | 栏目 | 对应学习任务 | 课堂观察 | 教材原页 |

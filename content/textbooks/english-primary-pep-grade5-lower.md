@@ -8,6 +8,8 @@
 
 [学生用书](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf) · [原书目录](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=6) · [人教社五下配套音频](https://www.pep.com.cn/zslth/yyptzy/xypep/5x/) · [Knowhow 录音台词](../audio/AUDIO-SOURCES.md#人教版-pep-五年级下册诊断录音)
 
+本册另可按以下教材活动选练：为图书角规则核对允许的条件（第 9 页）。每项各有两道原创题。 [活动与原页](../standards/english.md#教材原页选练)
+
 ## Unit 1 Following the rules
 
 | 栏目 | 印刷页 | 诊断或课堂准备任务 |

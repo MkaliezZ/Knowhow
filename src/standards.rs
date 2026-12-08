@@ -1837,7 +1837,7 @@ const FLTRP_PRIMARY_GRADE4_LOWER: EnglishTextbookVolume = EnglishTextbookVolume 
         ("Unit 1 People at work", (2, 13, 10)),
         ("Unit 2 How do you feel today?", (14, 25, 12)),
         ("Unit 3 Everyone’s got talent!", (26, 37, 10)),
-        ("Unit 4 Plant life", (38, 49, 12)),
+        ("Unit 4 Plant life", (38, 49, 14)),
         ("Unit 5 School activities", (50, 61, 11)),
         ("Unit 6 Cool clothes", (62, 73, 13)),
         ("Plays", (76, 81, 6)),

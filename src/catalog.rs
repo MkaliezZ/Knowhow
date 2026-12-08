@@ -2475,10 +2475,10 @@ mod tests {
         }
         assert_eq!(
             pages,
-            BTreeMap::from([(2, 1), (3, 3), (4, 4), (5, 4), (6, 5), (7, 3)])
+            BTreeMap::from([(2, 1), (3, 3), (4, 4), (5, 4), (6, 6), (7, 3)])
         );
         assert!(project);
-        assert_eq!(recordings.len(), 12);
+        assert_eq!(recordings.len(), 14);
     }
 
     #[test]

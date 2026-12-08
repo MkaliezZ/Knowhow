@@ -4116,3 +4116,16 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-yilin6-lower-u8-x-transfer.wav` | Clap once, read the word. Say it clearly, have you heard? |
 | `english-yilin6-lower-u8-wa-basic.wav` | Micah wants to be a writer. He wants to tell stories about animals. |
 | `english-yilin6-lower-u8-wa-transfer.wav` | Rui wants to be a dentist because she wants to help children care for their teeth. |
+
+## 教材原页选练听辨
+
+以下六段为 Knowhow 原创台词，使用 Microsoft Zira Desktop 美式英语音色合成，单声道、22,050 Hz、16 位 PCM。
+
+| 文件 | 台词 |
+| --- | --- |
+| `english-textbook-weather-basic.wav` | School update at eight. The east path is closed after the rain. We have checked the west path. It is open. |
+| `english-textbook-weather-transfer.wav` | The south gate is open now. The north gate is still closed. Staff will check it at ten. |
+| `english-textbook-survey-basic.wav` | Which person did Kai choose, and why? |
+| `english-textbook-survey-transfer.wav` | When did Mister Green start growing food for the school? |
+| `english-textbook-restate-basic.wav` | A club wall is a page that visitors can read. Only club members can add notes to it. |
+| `english-textbook-restate-transfer.wav` | A photo helper suggests a possible label for a picture. The student chooses whether to use that label. |
