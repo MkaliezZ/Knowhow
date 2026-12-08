@@ -4717,7 +4717,9 @@ pub fn check_russian_senior_required3(graph: &Catalog) -> Result<RussianSeniorRe
     })
 }
 
-pub fn check_russian_senior_selective3(graph: &Catalog) -> Result<RussianSeniorLessonCoverage> {
+pub fn check_russian_senior_selective3(
+    graph: &Catalog,
+) -> Result<[RussianSeniorLessonCoverage; 2]> {
     const SOURCE: &str = "ru-pep-senior-selective3";
     let book: RussianTextbook = serde_json::from_str(RUSSIAN_SENIOR_SELECTIVE3_GUIDANCE)?;
     check_russian_senior_source(
@@ -4731,21 +4733,37 @@ pub fn check_russian_senior_selective3(graph: &Catalog) -> Result<RussianSeniorL
             image_stamp: "1756191736180",
             platform_page_count: 114,
         },
-        24,
+        52,
     )?;
+    let (first, second) = book
+        .sections
+        .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
+        .ok_or_else(|| anyhow::anyhow!("incomplete Russian selective volume three"))?;
+    let mut placements = BTreeSet::new();
+    let first = check_russian_senior_selective3_lesson1(graph, &book, first, &mut placements)?;
+    let second = check_russian_senior_selective3_lesson2(graph, &book, second, &mut placements)?;
+    check_russian_textbook_placements(graph, &book, SOURCE, placements)?;
+    Ok([first, second])
+}
+
+fn check_russian_senior_selective3_lesson1<'a>(
+    graph: &'a Catalog,
+    book: &'a RussianTextbook,
+    sections: &'a [RussianTextbookSection],
+    placements: &mut RussianPlacements<'a>,
+) -> Result<RussianSeniorLessonCoverage> {
     check_russian_senior_lesson_sections(
-        &book.sections,
+        sections,
         "Уро́к 1 · Росси́я",
         "第 1 课 · 俄罗斯",
         [[1, 1], [2, 3], [3, 15], [15, 19], [19, 23], [23, 24]],
     )?;
-    let [intro, prep, class, read, opt, words] = book.sections.as_slice() else {
+    let [intro, prep, class, read, opt, words] = sections else {
         anyhow::bail!("missing Russia lesson in Russian selective volume three");
     };
-    let mut placements = BTreeSet::new();
     let listening = check_russian_senior_topics(
         graph,
-        &book,
+        book,
         12,
         [
             (intro, 0, &[1, 1]),
@@ -4755,7 +4773,7 @@ pub fn check_russian_senior_selective3(graph: &Catalog) -> Result<RussianSeniorL
             (opt, 6, &[]),
             (words, 0, &[]),
         ],
-        &mut placements,
+        placements,
     )?;
     let exercises = check_russian_senior_activities([
         (
@@ -4808,10 +4826,7 @@ pub fn check_russian_senior_selective3(graph: &Catalog) -> Result<RussianSeniorL
             ],
         ),
     ])?;
-    check_russian_selective1_observations(
-        &book.sections,
-        [&[], &[], &[13, 14], &[18], &[23], &[]],
-    )?;
+    check_russian_selective1_observations(sections, [&[], &[], &[13, 14], &[18], &[23], &[]])?;
     let headwords = [
         "А́зия",
         "бизнесме́н",
@@ -4880,14 +4895,176 @@ pub fn check_russian_senior_selective3(graph: &Catalog) -> Result<RussianSeniorL
             }),
         "invalid Russia lesson vocabulary"
     );
-    let count = placements.len();
-    check_russian_textbook_placements(graph, &book, SOURCE, placements)?;
     Ok(RussianSeniorLessonCoverage {
-        placements: count,
+        placements: sections.iter().map(|section| section.topics.len()).sum(),
         listening,
         exercises,
         words: terms.len(),
         elective_words: terms.iter().filter(|t| t.elective).count(),
+    })
+}
+
+fn check_russian_senior_selective3_lesson2<'a>(
+    graph: &'a Catalog,
+    book: &'a RussianTextbook,
+    sections: &'a [RussianTextbookSection],
+    placements: &mut RussianPlacements<'a>,
+) -> Result<RussianSeniorLessonCoverage> {
+    check_russian_senior_lesson_sections(
+        sections,
+        "Уро́к 2 · На́ша Ро́дина — Кита́й",
+        "第 2 课 · 我们的祖国——中国",
+        [[25, 25], [26, 27], [27, 40], [40, 44], [45, 50], [51, 52]],
+    )?;
+    let [intro, prep, class, read, opt, words] = sections else {
+        anyhow::bail!("missing China lesson in Russian selective volume three")
+    };
+    let listening = check_russian_senior_topics(
+        graph,
+        book,
+        12,
+        [
+            (intro, 0, &[25, 25, 25, 25, 25]),
+            (prep, 0, &[]),
+            (class, 9, &[28, 28, 28, 30, 30, 34]),
+            (read, 3, &[41]),
+            (opt, 7, &[]),
+            (words, 0, &[]),
+        ],
+        placements,
+    )?;
+    let exercises = check_russian_senior_activities([
+        (
+            prep,
+            &prep.before_class,
+            &[(26, &[(26, 2)], Some(9)), (27, &[(27, 7)], None)],
+        ),
+        (
+            class,
+            &class.classroom_exercises,
+            &[
+                (27, &[], None),
+                (28, &[(29, 5)], None),
+                (29, &[(29, 6)], None),
+                (29, &[], None),
+                (30, &[(30, 8)], Some(8)),
+                (31, &[], Some(21)),
+                (32, &[(32, 9)], Some(9)),
+                (33, &[], None),
+                (34, &[(34, 10)], Some(20)),
+                (35, &[], Some(7)),
+                (37, &[(37, 3)], None),
+                (37, &[], None),
+                (39, &[], Some(6)),
+                (39, &[], None),
+            ],
+        ),
+        (
+            read,
+            &read.reading_exercises,
+            &[
+                (40, &[(40, 4)], None),
+                (41, &[], None),
+                (43, &[(43, 6), (44, 2)], None),
+            ],
+        ),
+        (
+            opt,
+            &opt.after_class,
+            &[
+                (45, &[(45, 26), (46, 2)], Some(28)),
+                (46, &[], None),
+                (46, &[(46, 1), (47, 6)], Some(7)),
+                (47, &[], None),
+                (48, &[], None),
+                (48, &[], None),
+                (49, &[], None),
+                (50, &[], None),
+                (50, &[], None),
+            ],
+        ),
+    ])?;
+    check_russian_selective1_observations(
+        sections,
+        [&[], &[], &[32, 35, 37], &[43], &[50, 50], &[]],
+    )?;
+    let headwords = [
+        "акти́вный",
+        "во́время",
+        "враг",
+        "газ",
+        "гото́вый",
+        "густо́й",
+        "добива́ться/доби́ться",
+        "живопи́сный",
+        "забо́та",
+        "забо́титься/позабо́титься",
+        "иеро́глиф",
+        "иннова́ция",
+        "иностра́нец",
+        "исполня́ться/испо́лниться",
+        "ита́к",
+        "кло́ун",
+        "ма́лый",
+        "мужско́й",
+        "навсегда́",
+        "национа́льность",
+        "ну",
+        "огро́мный",
+        "одина́ковый",
+        "официа́льный",
+        "план",
+        "пусты́ня",
+        "респу́блика",
+        "ро́дственник",
+        "серебро́",
+        "сла́ва",
+        "служи́ть",
+        "торже́ственный",
+        "уважа́емый",
+        "филосо́фия",
+        "фона́рь",
+        "церемо́ния",
+        "цирк",
+        "чуде́сный",
+        "эконо́мика",
+        "экономи́ческий",
+        "коли́чество населе́ния",
+        "непа́рное коли́чество",
+    ];
+    let terms = &words.lesson_vocabulary;
+    ensure!(
+        terms.iter().map(|t| t.word.as_str()).eq(headwords)
+            && terms.iter().enumerate().all(|(i, t)| {
+                t.printed_page == if i < 37 { 51 } else { 52 }
+                    && t.elective == (i >= 40)
+                    && t.related_form.as_deref()
+                        == match t.word.as_str() {
+                            "акти́вный" => Some("акти́вно"),
+                            "густо́й" => Some("гу́сто"),
+                            "огро́мный" => Some("огро́мно"),
+                            "одина́ковый" => Some("одина́ково"),
+                            "торже́ственный" => Some("торже́ственно"),
+                            "чуде́сный" => Some("чуде́сно"),
+                            _ => None,
+                        }
+                    && words
+                        .topics
+                        .iter()
+                        .any(|row| row.id == t.topic && row.printed_page == t.printed_page)
+                    && graph
+                        .topics
+                        .get(&t.topic)
+                        .is_some_and(|topic| topic.aliases.contains(&t.word))
+            }),
+        "invalid China lesson vocabulary"
+    );
+    Ok(RussianSeniorLessonCoverage {
+        placements: sections.iter().map(|section| section.topics.len()).sum(),
+        listening,
+        exercises,
+        words: terms.len(),
+        elective_words: terms.iter().filter(|term| term.elective).count(),
     })
 }
 

@@ -39,7 +39,7 @@ async fn main() -> Result<()> {
             let russian_senior_required3 = languages::check_russian_senior_required3(&graph)?;
             let russian_senior_selective1 = languages::check_russian_senior_selective1(&graph)?;
             let russian_senior_selective2 = languages::check_russian_senior_selective2(&graph)?;
-            let russia = languages::check_russian_senior_selective3(&graph)?;
+            let russian_senior_selective3 = languages::check_russian_senior_selective3(&graph)?;
             let chinese_teaching_guidance = standards::chinese_teaching_guidance()?;
             let [
                 chinese_primary_grade1_upper,
@@ -401,14 +401,19 @@ async fn main() -> Result<()> {
                 russian_senior_selective2.alphabetical_forms,
                 russian_senior_selective2.thematic_entries,
             );
-            println!(
-                "人教版高中俄语选择性必修第三册《俄罗斯》共 {} 个入口、{} 个听辨入口、{} 组编号活动和 {} 个词头（含 {} 个选学词）",
-                russia.placements,
-                russia.listening,
-                russia.exercises,
-                russia.words,
-                russia.elective_words
-            );
+            for (title, lesson) in ["俄罗斯", "我们的祖国——中国"]
+                .iter()
+                .zip(russian_senior_selective3)
+            {
+                println!(
+                    "人教版高中俄语选择性必修第三册《{title}》共 {} 个入口、{} 个听辨入口、{} 组编号活动和 {} 个词头（含 {} 个选学词）",
+                    lesson.placements,
+                    lesson.listening,
+                    lesson.exercises,
+                    lesson.words,
+                    lesson.elective_words
+                );
+            }
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );

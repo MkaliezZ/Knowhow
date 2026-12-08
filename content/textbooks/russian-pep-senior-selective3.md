@@ -1,8 +1,8 @@
 # 人教版高中俄语选择性必修第三册逐页对照
 
-选择性必修第三册第 1 课《俄罗斯》已登记印刷第 1–24 页，含 315 个知识点、630 道诊断题、28 组编号活动和 50 段独立改编的合成听辨。接续第 2 课《我们的祖国——中国》（印刷第 25–52 页）。
+选择性必修第三册已接入第 1–2 课（印刷第 1–52 页）。第 2 课《我们的祖国——中国》新增 305 个知识点、610 道诊断题、28 组编号活动及 38 段独立改编的合成听辨。接续第 3 课《太空旅行》（第 53–73 页）。
 
-平台元数据标注高中年级。项目将本册列在高中 12 年级供筛选。全册有 114 张平台图，公开预览目录列出前 49 张。本课使用平台第 8–31 张，对应印刷第 1–24 页。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3f36bcf6-c849-4b36-83c3-c2c538a78e80&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/3f36bcf6-c849-4b36-83c3-c2c538a78e80.json) · [机器可读对照](../practice/russian-pep-senior-selective3.json)
+平台元数据标注高中年级。项目将本册列在高中 12 年级供筛选。全册有 114 张平台图，公开预览目录列出前 49 张。前两课使用平台第 8–59 张，对应印刷第 1–52 页。第 43–52 页采用同版书影。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3f36bcf6-c849-4b36-83c3-c2c538a78e80&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/3f36bcf6-c849-4b36-83c3-c2c538a78e80.json) · [机器可读对照](../practice/russian-pep-senior-selective3.json)
 
 ## 第 1 课 · 俄罗斯
 
@@ -19,9 +19,20 @@
 
 教材中的莫斯科人口、城龄约数、节庆活动和礼俗按段落语境作答。第 16–17 页的红场旧词义解释可与专题资料对读。 [联合国教科文组织的克里姆林宫与红场](https://whc.unesco.org/en/list/545/) · [莫斯科市历史资料](https://www.mos.ru/upload/documents/files/5776/Moskvoved4Sp.pdf#page=4)
 
-## 第 2 课原页核对
+## 第 2 课 · 我们的祖国——中国
 
-《我们的祖国——中国》从印刷第 25 页开始，第 53 页转入第 3 课《太空旅行》。下表记录第二课已核得的原页，诊断题和图谱接入进度另记。 [第 2 课首页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/32.jpg) · [第 2 课末页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/59.jpg) · [第 3 课首页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/60.jpg)
+《我们的祖国——中国》从印刷第 25 页开始，第 53 页转入第 3 课《太空旅行》。第 2 课已逐页接入题库和图谱。 [第 2 课首页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/32.jpg) · [第 2 课末页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/59.jpg) · [第 3 课首页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/60.jpg)
+
+| 印刷页 | 栏目 | 知识点 | 可练内容 |
+| --- | --- | ---: | --- |
+| 25 | 主题导入 | 7 | 从地理和文化介绍中国，向来访同学询问意愿，说明事实。 |
+| 26–27 | 课前活动 | 16 | 补两段公园对话，并为七类国情话题准备材料。 |
+| 27–40 | 课堂活动与对话 | 126 | 比较从句与词形，组织国情访谈、礼俗讨论、长城游览及京剧邀约。 |
+| 40–44 | 篇章阅读与思考 | 47 | 辨析词族和装饰搭配，阅读方志敏作品改编，引用段落解释比喻。 |
+| 45–50 | 课内课外活动（选学） | 61 | 完成词形自查，制定北京行程，听辨徐悲鸿生平，转述日记并写家乡信。 |
+| 51–52 | 课内词表 | 48 | 练习课内词头、附列副词、动词体与两条选学表达。 |
+
+每个知识点各有一道选择题和一道迁移输入题。19 个听辨知识点各用两段独立录音。词表含 40 个必学词头、2 个选学词头和 6 个附列词形。另有六项课堂观察活动，覆盖分组报告、礼俗比较、角色对话、分段复述、家乡来信和未来图画说明。312 条新增图谱关系中，4 条跨学科关系分别连接人口地理、文化景观、语文资料查证和美术作品观察。
 
 | 印刷页 | 教学内容与核对重点 |
 | --- | --- |
@@ -33,3 +44,21 @@
 | 51–52 | 跨两页词表保留副词、动词体及两条选学表达。 |
 
 方志敏材料可与《可爱的中国》写作时间和馆藏手稿对照。徐悲鸿的生卒年、留学及任教经历、纪念馆所在地均有机构资料可查，供选学题另编听辨使用，原配音频仍待核对。 [中国作家网](https://www.chinawriter.com.cn/n1/2021/0621/c419384-32135386.html) · [中国国家博物馆馆藏](https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211207_252708.shtml) · [故宫博物院人物资料](https://www.dpm.org.cn/lemmas/241713.html) · [徐悲鸿纪念馆资料](https://www.dpm.org.cn/lemmas/241187.html)
+
+国情报告用新数据时需交代资料的日期和口径。第 31 页的教材人口排序按写作时点理解。徐悲鸿的上海求学与南京中央大学任教用于两段不同的听辨，题干限定相应时期与学校。 [联合国人口司](https://desapublications.un.org/policy-briefs/un-desa-policy-brief-no-153-india-overtakes-china-worlds-most-populous-country) · [上海市民政局转载的文史资料](https://mzj.sh.gov.cn/lnb-wsws/20241226/70703730f28d4ef6b8264b94faeca8b7.html) · [中央美术学院](https://www.cafa.edu.cn/st/2013/9026267.htm)
+
+## 第 3 课原页核对
+
+第 53–73 页是《太空旅行》，第 74 页转入《自测》。已核对第 3 课的全部书影，下列范围用于接续题库开发。 [第 3 课首页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/60.jpg) · [第 3 课末页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/80.jpg) · [第 4 课首页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/81.jpg)
+
+| 印刷页 | 课文与活动 |
+| --- | --- |
+| 53–54 | 航天员、太空与飞船，国际营地交往。物理小组两段师生对话各补四处，随后准备四类调查材料。 |
+| 55–62 | 辨认杨利伟，区分表示人物、学科和性质的词；讨论是否建校内社团，比较语调；研读航天史图文并回答问题；转述奥列格的国际营地经历，交换同伴评价。 |
+| 62–67 | 比较持续时间与完成所用时间；在关系从句中按支配关系使用 который；阅读杨利伟篇章，填履历、判断四条陈述并解释判断依据。 |
+| 67–72 | 完成语法自查、加加林成长短文、家庭对话听写、同伴访谈和想象故事图文配对，给莫斯科同伴回信。 |
+| 72–73 | 跨页词表含日常活动、航天名词、动词体、附列副词，末尾列四条选学表达。 |
+
+编写航天史题时，把莱卡的纪录准确写成「首只绕地球轨道飞行的动物」。神舟五号的飞行时长和绕行圈数可与中国载人航天工程资料对读。 [NASA 航天史](https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/) · [中国载人航天工程](https://www.cmse.gov.cn/xwzx/202310/t20231015_54387.html)
+
+本册供学习使用的印刷页到第 105 页为止。前两课已接入 52 页，余 53 页。第 3 课占 21 页，第 4 课《自测》在第 74–98 页，占 25 页；字母顺序词表在第 99–102 页，主题词表在第 103–105 页，共 7 页。平台随后两张是后记与封底。 [自测末页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/105.jpg) · [总词表首页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/106.jpg) · [主题词表首页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/110.jpg) · [主题词表末页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/112.jpg)
