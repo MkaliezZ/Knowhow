@@ -1,5 +1,7 @@
 # 复制给 Windows Codex
 
+俄语高中七册已接入。主科从数学、地理、生物、历史、英语尚缺页码链接的 106 个在库知识点续做，并逐项补课程清单中缺少的内容和图谱关系。物理六册共 125 个节首页已核。英语六个知识点的 18 个课标任务及旧版九年级数学的圆周率估计和复抽估计已接入。当前分科统计见 [国家课程覆盖进度](../../content/standards/STATUS.md)。
+
 你现在接手 Knowhow 公共仓库 https://github.com/MkaliezZ/Knowhow。使用 Windows 上打开的 Knowhow Git 工作区，先读取handoff/windows/README.md、handoff/windows/state.json，再阅读仓库根 README.md、content/standards/STATUS.md 和 content/standards/english.md。检查 `git status --short --branch`、当前提交和远端分支，保护已有工作区修改。直接使用公库的 Rust 服务与内容。交接文档给的是历史基线，新提交以仓库实际状态为准。
 
 本轮先在 Windows 复验格式、锁定依赖的 release 测试与 Clippy、`check`、`coverage --enforce`，并按交接 README 走真实 HTTP 筛选、作答、错题反馈和 SQLite 续答。交接代码基线是 63dec57a0cc8060066ee1540ba1a76c4c750ab60。该版本新增译林版小学英语四年级下册 349 个入口和 434 道原创诊断题。先确认基线，再开始增加内容。

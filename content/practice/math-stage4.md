@@ -4,6 +4,8 @@
 
 下列表格给出原课标编号、印刷页、已直接关联的 Knowhow 知识点 ID 和该点登记的人教版教材位置。教材版本随行标出。标有“页起”的记录只定位到小节开头。只有节号的记录尚未取得印刷页。诊断题和答案可按知识点 ID 前往完整对照查询。[课标原件](https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220510531636118932.pdf) · [第四学段逐条对照](../standards/math-stage4.md) · [知识点与题号](../standards/math.json)
 
+人教版九年级上册旧版按 2011 年课标编写，第二十五章为「概率初步」。本章已有 38 处定位可返回原页。另有两个可以按栏目选练的活动，印刷第 149 页用均匀落点的频率估计 π，第 153 页复习题第 11 题讨论封闭区域内的数量估计。圆周率估计的两道题同时关联现行数学课标第四学段印刷第 74 页的频率估计要求。教材 PDF 页码比印刷页码大 7。根据 2022 年课标修订的同名上册把第二十五章编为「一元二次方程」。 [出版社旧版目录](https://www.pep.com.cn/products/jc/czjks/201602/t20160228_1258416.shtml) · [旧版正文第 149 页](https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@de89447d696c521cb3873d3224a387271a697323/%E5%88%9D%E4%B8%AD/%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%88-%E4%BA%BA%E6%B0%91%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E4%B9%9D%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E6%95%B0%E5%AD%A6%E4%B9%9D%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=156) · [旧版正文第 153 页](https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@de89447d696c521cb3873d3224a387271a697323/%E5%88%9D%E4%B8%AD/%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%88-%E4%BA%BA%E6%B0%91%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E4%B9%9D%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E6%95%B0%E5%AD%A6%E4%B9%9D%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=160) · [修订版目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/5.jpg)
+
 课后可照此留一行记录。小组作品另写下个人负责的步骤。暂缺证据时写明下一次需要观察的动作。
 
 | 日期、学生或组别 | 教材活动或原作业 | 课标条款 | 作品位置、本人动作或原话 | 独立完成／提示后完成／待观察 |
@@ -427,8 +429,8 @@
 
 | 课标条款及印刷页 | 可查的知识点 ID | 对应初中教材 |
 | --- | --- | --- |
-| 统计与概率 · 2. 随机事件的概率（1） · 印刷第75页 | `math.complete-and-audit-a-two-stage-outcome-grid` | 人教版（旧版）九年级上册 · 第二十五章 概率初步 · [25.2 用列举法求概率](https://www.pep.com.cn/products/jc/czjks/201602/t20160228_1258416.shtml)（印刷页未登记） |
-| 统计与概率 · 2. 随机事件的概率（2） · 印刷第75页 | `math.read-stabilization-with-fluctuation-in-a-cumulative-frequency-trace` | 人教版（旧版）九年级上册 · 第二十五章 概率初步 · [25.3 用频率估计概率](https://www.pep.com.cn/products/jc/czjks/201602/t20160228_1258416.shtml)（印刷页未登记） |
+| 统计与概率 · 2. 随机事件的概率（1） · 印刷第75页 | `math.complete-and-audit-a-two-stage-outcome-grid` | 人教版（旧版）九年级上册 · 第二十五章 概率初步 · [印刷第 137 页 · 表 25-2 · 两个骰子的有序结果](https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@de89447d696c521cb3873d3224a387271a697323/%E5%88%9D%E4%B8%AD/%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%88-%E4%BA%BA%E6%B0%91%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E4%B9%9D%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E6%95%B0%E5%AD%A6%E4%B9%9D%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=144)（印刷页未登记） |
+| 统计与概率 · 2. 随机事件的概率（2） · 印刷第75页 | `math.read-stabilization-with-fluctuation-in-a-cumulative-frequency-trace` | 人教版（旧版）九年级上册 · 第二十五章 概率初步 · [印刷第 143 页 · 重复抛币的频率变化](https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@de89447d696c521cb3873d3224a387271a697323/%E5%88%9D%E4%B8%AD/%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%88-%E4%BA%BA%E6%B0%91%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E4%B9%9D%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E6%95%B0%E5%AD%A6%E4%B9%9D%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=150)（印刷页未登记） |
 
 ## 跨学科项目的个人贡献与报告
 

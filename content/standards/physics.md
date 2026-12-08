@@ -33,7 +33,7 @@
 
 ## 高中九个课程模块
 
-高中采用《普通高中物理课程标准日常修订版（2017年版2025年修订）》。印刷页与PDF文件页相差三页。学生用书按实际正文定位，物理、信息技术等跨学科用书以及国外拓展资料均保留原名。 [学校公开印行本](https://www.scmlzx.net/uploadfile/2025/1110/（8）普通高中物理课程标准日常修订版（2017年版2025年修订）.pdf) · [分节阅读](https://www.enjoyphysics.cn/Article3616)
+高中采用《普通高中物理课程标准日常修订版（2017年版2025年修订）》。印刷页与PDF文件页相差三页。学生用书按实际正文定位，物理、信息技术等跨学科用书以及国外拓展资料均保留原名。 [2025 年修订版全文](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762761470592.pdf) · [分节阅读](https://www.enjoyphysics.cn/Article3616)
 
 | 课程 | 内容要求 | 课标印刷页 |
 | --- | ---: | --- |
@@ -50,15 +50,17 @@
 
 国家平台第 4 张是目录，印刷页加 5 是本册书影序号。逐条定位涉及 44 张不同书页。加速度的引入在印刷第 27 页；探究加速度与力、质量关系的实验从第 88 页开始；利用图线处理实验数据在第 91 页。 [本册目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/4.jpg) · [印刷第 27 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/32.jpg) · [印刷第 88 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/93.jpg) · [印刷第 91 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/96.jpg)
 
-人教版高中其他五册的目录共列 106 个节首页。逐册对照国家平台第 4 张目录书影，315 条指向整册的教材定位中，节名与所列起页均可回查。一个节首页可以对应多个知识点。后续切换到单页链接时，还要打开正文核对标题和印刷页码。
+人教版高中其他五册已逐节核对目录、正文标题和印刷页码。303 个知识点的 315 条教材定位现可直达 106 个节首页。以选择性必修第一册为例，「光的折射」指向第四章印刷第 85 页。 [光的折射原页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/90.jpg)
 
-| 册次 | 节首页数 | 待换单页的教材定位 | 目录书影 |
+| 册次 | 节首页数 | 已直达节首页的教材定位 | 目录书影 |
 | --- | ---: | ---: | --- |
 | 必修第二册 | 18 | 60 | [人教版必修第二册目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/55baa3cc-156f-4358-8e28-bfa21a864450.t/zh-CN/1787023184000/transcode/image/4.jpg) |
 | 必修第三册 | 23 | 76 | [人教版必修第三册目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dcd8cc6b-5380-4008-a2d0-a061f24d34dd.t/zh-CN/1787023185024/transcode/image/4.jpg) |
 | 选择性必修第一册 | 23 | 58 | [人教版选择性必修第一册目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/4.jpg) |
 | 选择性必修第二册 | 19 | 61 | [人教版选择性必修第二册目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1.t/zh-CN/1787023185557/transcode/image/4.jpg) |
 | 选择性必修第三册 | 23 | 60 | [人教版选择性必修第三册目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/4.jpg) |
+
+两项高三选修内容另有课标和资料原页。CT 成像对应课标印刷第 37 页，美国国立生物医学成像与生物工程研究所资料第 1 页说明多角度 X 射线投影如何重建切片。宇宙学参数测量对应课标印刷第 40 页，Riess 等人 2019 年论文第 17 页给出哈勃常数的测量值和不确定度。 [CT 成像资料](https://www.nibib.nih.gov/sites/default/files/2022-04/Fact-Sheet-Computed-Tomography.pdf#page=1) · [哈勃常数测量论文](https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2019/04/STScI-01EVSQTYM6WDN2SSWQ1VFS865S.pdf#page=17)
 
 ## 学业要求和学业质量
 
