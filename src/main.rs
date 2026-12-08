@@ -401,9 +401,9 @@ async fn main() -> Result<()> {
                 russian_senior_selective2.alphabetical_forms,
                 russian_senior_selective2.thematic_entries,
             );
-            for (title, lesson) in ["俄罗斯", "我们的祖国——中国", "太空旅行"]
+            for (title, lesson) in ["俄罗斯", "我们的祖国——中国", "太空旅行", "自测"]
                 .iter()
-                .zip(russian_senior_selective3)
+                .zip(russian_senior_selective3.lessons)
             {
                 println!(
                     "人教版高中俄语选择性必修第三册《{title}》共 {} 个入口、{} 个听辨入口、{} 组编号活动和 {} 个词头（含 {} 个选学词）",
@@ -414,6 +414,13 @@ async fn main() -> Result<()> {
                     lesson.elective_words
                 );
             }
+            println!(
+                "人教版高中俄语选择性必修第三册附录共 {} 个入口、{} 个字母词头、{} 个附列形式和 {} 条主题词表记录",
+                russian_senior_selective3.appendix_placements,
+                russian_senior_selective3.alphabetical_words,
+                russian_senior_selective3.alphabetical_forms,
+                russian_senior_selective3.thematic_entries
+            );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );

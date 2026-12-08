@@ -1,8 +1,8 @@
 # 人教版高中俄语选择性必修第三册逐页对照
 
-选择性必修第三册已接入第 1–3 课（印刷第 1–73 页）。第 3 课《太空旅行》新增 238 个知识点、476 道诊断题和 246 条图谱关系。该课有 25 组编号活动、46 个词头和 28 段独立改编听辨录音。本册剩第 74–98 页《自测》和第 99–105 页两份词表。
+选择性必修第三册四课及两份册末词表已逐页接入第 1–105 页，共 1,455 个教材入口。第 4 课《自测》和两份词表覆盖 590 个入口，新增 302 个知识点、604 道诊断题和 315 条图谱关系。高中俄语接续选择性必修第四册第 1 课《孩子与父母》。
 
-平台元数据标注高中年级。项目将本册列在高中 12 年级供筛选。全册有 114 张平台图，公开预览目录列出前 49 张。前三课使用平台第 8–80 张，对应印刷第 1–73 页。第 43–73 页采用同版书影。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3f36bcf6-c849-4b36-83c3-c2c538a78e80&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/3f36bcf6-c849-4b36-83c3-c2c538a78e80.json) · [机器可读对照](../practice/russian-pep-senior-selective3.json)
+平台元数据标注高中年级。项目将本册列在高中 12 年级供筛选。全册有 114 张平台图，公开预览目录列出前 49 张。正文及词表对应平台第 8–112 张。印刷第 1–42 页可从预览目录直接进入，第 43–105 页采用同版书影。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3f36bcf6-c849-4b36-83c3-c2c538a78e80&catalogType=tchMaterial&subCatalog=tchMaterial) · [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/3f36bcf6-c849-4b36-83c3-c2c538a78e80.json) · [机器可读对照](../practice/russian-pep-senior-selective3.json)
 
 ## 第 1 课 · 俄罗斯
 
@@ -65,14 +65,14 @@
 
 编写航天史题时，把莱卡的纪录准确写成「首只绕地球轨道飞行的动物」。神舟五号的飞行时长和绕行圈数可与中国载人航天工程资料对读。 [NASA 航天史](https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/) · [中国载人航天工程](https://www.cmse.gov.cn/xwzx/202310/t20231015_54387.html)
 
-本册供学习使用的印刷页到第 105 页为止。前三课已接入 73 页，余 32 页。第 4 课《自测》在第 74–98 页，占 25 页；字母顺序词表在第 99–102 页，主题词表在第 103–105 页，共 7 页。平台随后两张是后记与封底。 [自测末页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/105.jpg) · [总词表首页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/106.jpg) · [主题词表首页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/110.jpg) · [主题词表末页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/112.jpg)
+本册供学习使用的印刷页到第 105 页为止。四课和两份词表均已接入。第 4 课《自测》在第 74–98 页，占 25 页；字母顺序词表在第 99–102 页，主题词表在第 103–105 页，共 7 页。平台随后两张是后记与封底。 [自测末页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/105.jpg) · [总词表首页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/106.jpg) · [主题词表首页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/110.jpg) · [主题词表末页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/112.jpg)
 
 
-## 第 4 课《自测》待接入范围
+## 第 4 课 · 自测
 
 | 印刷页 | 栏目与核对重点 |
 | --- | --- |
-| 74 | 阶梯图的 8 句自评与选择性必修第二册自测阶梯相同，可复用原有诊断对。 |
+| 74 | 阶梯图的 8 句自评与选择性必修第二册自测阶梯相同，复用原有诊断对。 |
 | 75–84 | 语法与词汇共 5 组。第一组有 80 个编号，末题两空。第 78 页情境配对后，依次是图示动词与介词、节日叙事中的动词体和寓言中的形容词短尾。 |
 | 84–85 | 听力共 3 组，分别为语调焦点、两段生日邀约对话和出行信息备忘录。原录音须单独核对。 |
 | 85–86 | 口语共 3 组，练习节日情境、城市参观对话和中国传统文化介绍。 |
@@ -80,4 +80,15 @@
 | 93–97 | 写作共 9 组，从电子请柬、节日图序与礼貌言行，到谚语、送礼情境、节日说明、人物动机、中俄生活比较和街区规划。 |
 | 97–98 | 第 97 页起列 15 个词头，第 98 页起列 19 个，合计 34 个，含 2 个选学词和 1 个附列副词。 |
 
-复用词表诊断前要同时检查词义和题目。第 98 页 мир 指「和平」，现有必修第三册同形词条的迁移题考查「世界」。第 97 页 балкон 同列阳台及剧场楼座两个义项，既有艺术主题练习仅覆盖楼座。
+第 4 课有 287 个教材入口、30 组编号活动。语法第一组的 80 题共 81 个空位，各题保留印刷编号和页码。听力的 16 个知识点各配两段独立改编录音。口语、阅读和写作另有 7 项观察任务，供教师记录学生完成对话、解释文本和展示作品时的表现。画廊参观题区分莫斯科主馆和其他城市的外展，出行备忘录使用练习设定的车次与开放时间。 [画廊主馆地址](https://www.tretyakovgallery.ru/for-visitors/museums/istoricheskoe-zdanie/)
+
+课内词表分别训练第 98 页 мир 的「和平」义和第 97 页 балко́н 的阳台及剧场楼座两种用法。原书配套录音仍待核实。
+
+## 册末词表
+
+| 印刷页 | 内容 | 教材入口 |
+| --- | --- | ---: |
+| 99–102 | 字母词表共 155 个词头、15 个附列副词。每个词头可回查教材标注的课号及对应课内页。 | 170 |
+| 103–105 | 主题词表分为情感（24）、家乡和国家（81）、历史（6）、科技（6）、宇宙与航天（16）。共 118 行词头、12 条搭配和 3 条例句，保留 14 个星标。 | 133 |
+
+第 101 页的 носки́（短袜）标为第 4 课，在第 76 页第 35 题出现。课内词表未单列它，两个位置沿用同一题组。第 2 课内列 чуде́сный 的副词 чуде́сно，字母表只重印形容词。词表保留这两处差异，学生从课内或书后都能查到相应题组。 [第 76 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/83.jpg) · [第 101 页书影](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3f36bcf6-c849-4b36-83c3-c2c538a78e80.t/zh-CN/1756191736180/transcode/image/108.jpg)
