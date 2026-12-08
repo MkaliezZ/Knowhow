@@ -422,13 +422,19 @@ async fn main() -> Result<()> {
                 russian_senior_selective3.alphabetical_forms,
                 russian_senior_selective3.thematic_entries
             );
-            println!(
-                "人教版高中俄语选择性必修第四册《孩子与父母》共 {} 个入口、{} 个听辨入口、{} 组编号活动和 {} 个词头",
-                russian_senior_selective4.placements,
-                russian_senior_selective4.listening,
-                russian_senior_selective4.exercises,
-                russian_senior_selective4.words
-            );
+            for (title, lesson) in ["孩子与父母", "教师与学生"]
+                .into_iter()
+                .zip(russian_senior_selective4)
+            {
+                println!(
+                    "人教版高中俄语选择性必修第四册《{title}》共 {} 个入口、{} 个听辨入口、{} 组编号活动和 {} 个词头（含 {} 项选学）",
+                    lesson.placements,
+                    lesson.listening,
+                    lesson.exercises,
+                    lesson.words,
+                    lesson.elective_words
+                );
+            }
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );
