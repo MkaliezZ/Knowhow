@@ -1,6 +1,6 @@
 # 地理课程与教材
 
-地理收录589个知识点和2,329道诊断题。2,253道题直接关联课标条目，其余76道用于专题练习。题目详情列出所用教材、章节、页码和原始案例。
+地理收录589个知识点和2,349道诊断题。2,273道题直接关联课标条目，其余76道用于专题练习。题目详情列出所用教材、章节、页码和原始案例。
 
 | 学段 | 课标原文与题证 |
 | --- | --- |
@@ -27,6 +27,25 @@
 
 气候图题直接给出气温曲线和降水柱。等高线题通过山谷、山脊的弯曲方向和坡面排水验证判断。城市、流域和遥感案例把不同时期、单位和观测对象写入题干或图例。
 
-与地理有关的1,377条关系中，881条连接本科知识点，496条连接其他学科。比例尺换算、密度分母和图表读数按任务列为必要或有帮助的准备。
+全库与地理有关的 1,575 条关系中，882 条连接两个地理知识点，693 条连接地理与其他学科。比例尺换算、密度分母和图表读数按任务列为必要或有帮助的准备。
 
 [课堂观察、测量、地图作品与野外记录](../practice/geography-fieldwork.md)
+
+## 高中选修地理野外实习的原页活动
+
+高三“地理野外实习”选修 9 的 9.3–9.6 四条要求，配有以下 10 项教材活动。选择北佐治亚大学出版社的《地质学入门实验手册》可按活动选练。原手册由 Bradley Deline、Randa Harris 和 Karen Tefend 编写。以下题目与 4 张读图示意使用本库编写的情境和数据。 [出版社书目](https://ung.edu/university-press/books/laboratory-manual-for-introductory-geology.php)
+
+| 活动 | 原书图表或小节 | 印刷页／PDF 页 |
+| --- | --- | --- |
+| 循等高线弯曲和标高判断谷地水流（配图） | 图 3.4 与练习 5–7 | [49／53](https://web.ung.edu/media/university-press/Laboratory%20Manual%20for%20Introductory%20Geology%20Updated%20061620.pdf#page=53) |
+| 将沿线位置与高程画在同一剖面（配图） | 图 3.6 | [51／55](https://web.ung.edu/media/university-press/Laboratory%20Manual%20for%20Introductory%20Geology%20Updated%20061620.pdf#page=55) |
+| 换算纵横比例尺并解释纵向夸大 | 图 3.7 与原剖面对比 | [52／56](https://web.ung.edu/media/university-press/Laboratory%20Manual%20for%20Introductory%20Geology%20Updated%20061620.pdf#page=56) |
+| 用图例读走向长线、倾向短线和倾角（配图） | 图 12.9 的地质图产状符号 | [291／289](https://web.ung.edu/media/university-press/Laboratory%20Manual%20for%20Introductory%20Geology%20Updated%20061620.pdf#page=289) |
+| 在同一层面区分走向、倾向与倾角 | 图 12.8 的水平面与倾斜岩层模型 | [290／288](https://web.ung.edu/media/university-press/Laboratory%20Manual%20for%20Introductory%20Geology%20Updated%20061620.pdf#page=288) |
+| 沿固定横线分别量谷口宽度与相对高度（配图） | 图 3.6 的横向位置和高程轴 | [51／55](https://web.ung.edu/media/university-press/Laboratory%20Manual%20for%20Introductory%20Geology%20Updated%20061620.pdf#page=55) |
+| 用硬度比较缩小候选矿物范围 | 图 7.5 莫氏硬度表 | [143／141](https://web.ung.edu/media/university-press/Laboratory%20Manual%20for%20Introductory%20Geology%20Updated%20061620.pdf#page=141) |
+| 从重复破裂的平面识别解理 | 7.5 节解释晶面与解理面 | [148／146](https://web.ung.edu/media/university-press/Laboratory%20Manual%20for%20Introductory%20Geology%20Updated%20061620.pdf#page=146) |
+| 根据颗粒大小和胶结识别碎屑岩 | 表 10.1 沉积岩分类 | [232／230](https://web.ung.edu/media/university-press/Laboratory%20Manual%20for%20Introductory%20Geology%20Updated%20061620.pdf#page=230) |
+| 区别变质条带和沉积层理 | 图 11.3 两种片麻岩的矿物条带 | [266／264](https://web.ung.edu/media/university-press/Laboratory%20Manual%20for%20Introductory%20Geology%20Updated%20061620.pdf#page=264) |
+
+同一册中，不同章的印刷页与 PDF 页序差值不同。表中两个页号分别从页脚和 PDF 实际页序核对。实习作品可提交自绘剖面、测量记录或标本观察卡。 [课堂与野外活动记录](../practice/geography-fieldwork.md)

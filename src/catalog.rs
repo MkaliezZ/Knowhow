@@ -1478,6 +1478,52 @@ mod tests {
     use super::*;
 
     #[test]
+    fn field_lab_activities_keep_their_printed_pages_and_diagnostic_pairs() {
+        let graph = Catalog::embedded().unwrap();
+        let expected = [
+            (49, 53, "valley-flow"),
+            (51, 55, "profile-stations"),
+            (52, 56, "vertical-scale"),
+            (291, 289, "map-symbol"),
+            (290, 288, "model-dip"),
+            (51, 55, "transect-width"),
+            (143, 141, "mineral-hardness"),
+            (148, 146, "mineral-cleavage"),
+            (232, 230, "sedimentary-grains"),
+            (266, 264, "metamorphic-bands"),
+        ];
+        for (printed, pdf, activity) in expected {
+            let suffix = format!(".ung-{activity}-basic");
+            let basic = graph
+                .questions
+                .values()
+                .find(|q| q.id.ends_with(&suffix))
+                .unwrap();
+            let topic = &graph.topics[&basic.topic];
+            let transfer = format!("{}.ung-{activity}-transfer", topic.id);
+            let entry = topic
+                .editions
+                .iter()
+                .find(|e| e.diagnostic_questions.contains(&basic.id))
+                .unwrap();
+            assert_eq!(
+                entry.diagnostic_questions,
+                [basic.id.clone(), transfer.clone()]
+            );
+            assert_eq!(graph.questions[&transfer].topic, topic.id);
+            assert!(!basic.transfer && graph.questions[&transfer].transfer);
+            assert!(entry.location.starts_with(&format!("印刷第 {printed} 页")));
+            assert!(
+                entry
+                    .reference
+                    .as_ref()
+                    .unwrap()
+                    .ends_with(&format!("#page={pdf}"))
+            );
+        }
+    }
+
+    #[test]
     fn civics_lessons_in_grades_one_to_four_offer_exercises_on_the_correct_printed_pages() {
         let graph = Catalog::embedded().unwrap();
         let books: &[(u8, &str, &str, &[usize])] = &[
