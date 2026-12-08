@@ -1,6 +1,6 @@
 # 人教版高中俄语必修第三册逐页对照
 
-已登记第 1–3 课印刷第 1–63 页，共 706 个选练入口。教材 ISBN 为 9787107340116，印刷页加 7 对应国家平台预览序号。可在「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第三册」按栏目选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3d3ad398-f5e8-4344-a2de-ee7b2e496973&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required3.json) · [高一年级用书参照](https://www.jining.gov.cn/art/2024/5/17/art_90590_2870699.html)
+已登记第 1–4 课印刷第 1–86 页，共 978 个选练入口。教材 ISBN 为 9787107340116，印刷页加 7 对应国家平台预览序号。可在「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第三册」按栏目选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3d3ad398-f5e8-4344-a2de-ee7b2e496973&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required3.json) · [高一年级用书参照](https://www.jining.gov.cn/art/2024/5/17/art_90590_2870699.html)
 
 ## 第 1 课 职业选择
 
@@ -58,4 +58,24 @@
 
 第 39–42 页使用公开元数据索引的原页，第 43–63 页回查国家平台同版书影。《Два бра́та》按教材记录改写署名，另附托尔斯泰文集中的原作。 [托尔斯泰《两个兄弟》](https://rvb.ru/tolstoy/01text/vol_10/01text/0149.htm)
 
-第 4 课从印刷第 64 页开始，第 87 页起为总复习。 [教材目录预览](https://v1.ykt.cbern.com.cn/65/document/0f200dd49af811ec9c6bfa20200f090a/pdf.pdf#page=5)
+## 第 4 课 乘车礼仪
+
+| 印刷页 | 内容与题证 |
+|---|---|
+| [64](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/71.jpg) | 区分交通工具、标志和公共交通举止。通过等绿灯和乘车例句初步识别时间从句 |
+| [65–66](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/72.jpg) · [课前资料与语法](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/73.jpg) | 两段公交问答各 5 个留白，另有 4 项资料准备。区分 когда 提问与时间从句，按原图解释行人等待 |
+| [67](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/74.jpg) | 比较两列各 11 个道路标志位置，完成 4 项配对及 5 幅图的时间句解释 |
+| [68–69](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/75.jpg) · [动作配对与墙报](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/76.jpg) | 6 条乘车建议听辨、两列各写 3 项的表格、五组分工与 10 组情景、5 幅采访墙报图 |
+| [70–73](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/77.jpg) · [配图与对话](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/78.jpg) · [对话续页与听辨](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/79.jpg) · [比较报告](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/80.jpg) | вести/водить、5 项动作转换及四组跨页图文配对。核读李明与妮娜对话、两种听辨话轮、共享租车及两国交通比较。歌曲登记题名及主题 |
+| [73–78 阅读](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/81.jpg) · [节省时间](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/82.jpg) · [阅读与讨论](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/84.jpg) · [莫斯科河图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/85.jpg) | 六个运动动词前缀场景、四道乘车选择问答、《节省时间》7 条边注、6 道选择、2 个词形补充、3 道讨论，另有复述、对话、短文及水陆交通观察 |
+| [78–81 选学](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/86.jpg) · [城市游览图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/87.jpg) · [指路与偏好](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/88.jpg) | 五幅图含 21 个动词留白，城市游览有 17 个留白及 4 个原创听辨分项。看图说明电影院路线，比较六种交通选择 |
+| [82–84 选学](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/89.jpg) · [查票与学开车](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/90.jpg) · [做客图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/91.jpg) | 共享租车调查，阅读《查票》《学开车》，按七幅图写科利亚做客路线。调查题按城市、日期和来源界定结论的适用范围 |
+| [85–86](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/92.jpg) · [选学词](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/93.jpg) | 35 个普通词头、7 个选学词头、3 个附列副词和 54 个书列动词变位 |
+
+本课有 272 个选练入口，关联 262 个去重知识点和 524 道去重诊断题。新增 255 个知识点、510 道题，其中 243 道可输入答案。7 个词头共用已有题组。12 个听辨分项配 24 段原创合成录音，出版社原配音频待核。小组报告、角色表演和自由写作需现场评价。
+
+新增 271 条图谱关系，其中 8 条跨学科。学生可以用数学的地图转向和时刻计算梳理路线与小说时序，用语文的材料核验和信息表组织调查，用道德与法治的公共场合礼仪方法概括乘车举止。
+
+第 64–86 页使用国家平台同版书影。第 70 页的 проводить 随语境确定词义和体，另附词典支持。 [Грамота.ру 词典](https://gramota.ru/meta/provodit) · [Грамота.ру 词义辨析](https://gramota.ru/spravka/vopros/273274)
+
+第 5 课全册自测从印刷第 87 页开始，课内词表在第 110 页，字母词表及主题词表在第 111–118 页。 [教材目录预览](https://v1.ykt.cbern.com.cn/65/document/0f200dd49af811ec9c6bfa20200f090a/pdf.pdf#page=5)
