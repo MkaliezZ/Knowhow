@@ -60974,6 +60974,34 @@
           "unit": "5.3 The Multiple Linear Regression Model",
           "location": "模型参数解释段分别固定其余预测量，说明一个预测量增一单位时平均响应的变化。相邻模型定义及误差说明给出拟合响应与实测响应的差。",
           "reference": "https://online.stat.psu.edu/stat501/Lesson05#interpretation-of-the-model-parameters"
+        },
+        {
+          "name": "Springer 统计学习教材（高中数学选修拓展）",
+          "volume": "An Introduction to Statistical Learning with Applications in R（第一版第七次印刷）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "3.2 多元线性回归",
+          "chapter": "3.2 多元线性回归 · 固定另一个变量计算模型预测差",
+          "location": "印刷第 72 页 · 3.2 节固定其他预测量的系数解释及式 3.20",
+          "reference": "https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=87",
+          "diagnostic_questions": [
+            "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.isl-r1-basic",
+            "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.isl-r1-transfer"
+          ]
+        },
+        {
+          "name": "Springer 统计学习教材（高中数学选修拓展）",
+          "volume": "An Introduction to Statistical Learning with Applications in R（第一版第七次印刷）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "3.2 多元线性回归",
+          "chapter": "3.2 多元线性回归 · 区分单项关系与控制另一项后的系数",
+          "location": "印刷第 74 页 · 3.2 节表 3.4 后的边际与调整后关系",
+          "reference": "https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=89",
+          "diagnostic_questions": [
+            "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.isl-r2-basic",
+            "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.isl-r2-transfer"
+          ]
         }
       ]
     },
@@ -61058,6 +61086,34 @@
           "unit": "14.7 K-Means Procedure",
           "location": "逐步算出观测到候选中心的距离，按最近中心分组，再用当前成员的坐标均值更新中心。数值例给出改派成员前后的平方距离和。",
           "reference": "https://online.stat.psu.edu/stat505/Lesson14#k-means-procedure"
+        },
+        {
+          "name": "Springer 统计学习教材（高中数学选修拓展）",
+          "volume": "An Introduction to Statistical Learning with Applications in R（第一版第七次印刷）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "10.3 聚类方法",
+          "chapter": "10.3 聚类方法 · 先分配给近中心再更新组均值",
+          "location": "印刷第 388 页 · 10.3 节算法 10.1 的更新与分配",
+          "reference": "https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=403",
+          "diagnostic_questions": [
+            "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.isl-k1-basic",
+            "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.isl-k1-transfer"
+          ]
+        },
+        {
+          "name": "Springer 统计学习教材（高中数学选修拓展）",
+          "volume": "An Introduction to Statistical Learning with Applications in R（第一版第七次印刷）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "10.3 聚类方法",
+          "chapter": "10.3 聚类方法 · 改变计量单位后复查距离分组",
+          "location": "印刷第 398 页 · 10.3 节距离度量与标准化的影响",
+          "reference": "https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=413",
+          "diagnostic_questions": [
+            "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.isl-k3-basic",
+            "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.isl-k3-transfer"
+          ]
         }
       ]
     },
@@ -61323,6 +61379,34 @@
           "unit": "19.1 Decision Boundaries 与 19.4 Changing the Classification Threshold",
           "location": "把逻辑斯蒂函数的概率输出与选定阈值比较取得类别。19.4 在同一批预测概率上改变阈值，比较类别和误判率如何改变。",
           "reference": "https://ds100.org/course-notes-su23/logistic_regression_2/logistic_reg_2.html#changing-the-classification-threshold"
+        },
+        {
+          "name": "Springer 统计学习教材（高中数学选修拓展）",
+          "volume": "An Introduction to Statistical Learning with Applications in R（第一版第七次印刷）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "4.3 逻辑斯蒂回归",
+          "chapter": "4.3 逻辑斯蒂回归 · 对照同一组概率检查阈值变化",
+          "location": "印刷第 131 页 · 4.3 节图 4.2 附近的概率与分类阈值",
+          "reference": "https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=146",
+          "diagnostic_questions": [
+            "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold.isl-l1-basic",
+            "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold.isl-l1-transfer"
+          ]
+        },
+        {
+          "name": "Springer 统计学习教材（高中数学选修拓展）",
+          "volume": "An Introduction to Statistical Learning with Applications in R（第一版第七次印刷）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "4.3 逻辑斯蒂回归",
+          "chapter": "4.3 逻辑斯蒂回归 · 从模型分数换算概率再判定类别",
+          "location": "印刷第 132 页 · 4.3.1 节式 4.2 的概率表示",
+          "reference": "https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=147",
+          "diagnostic_questions": [
+            "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold.isl-l2-basic",
+            "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold.isl-l2-transfer"
+          ]
         }
       ]
     },
@@ -61806,6 +61890,34 @@
           "unit": "14.3 Agglomerative Hierarchical Clustering 与 14.4 数值例",
           "location": "每次合并距离最小的两簇。单链接用跨簇最近点对、全链接用最远点对更新距离，树形图的截断高度决定组数。",
           "reference": "https://online.stat.psu.edu/stat505/Lesson14#agglomerative-hierarchical-clustering"
+        },
+        {
+          "name": "Springer 统计学习教材（高中数学选修拓展）",
+          "volume": "An Introduction to Statistical Learning with Applications in R（第一版第七次印刷）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "10.3 聚类方法",
+          "chapter": "10.3 聚类方法 · 按合并高度读取树状图的分组",
+          "location": "印刷第 392 页 · 10.3 节图 10.9 及树状图的截取",
+          "reference": "https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=407",
+          "diagnostic_questions": [
+            "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.isl-h1-basic",
+            "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.isl-h1-transfer"
+          ]
+        },
+        {
+          "name": "Springer 统计学习教材（高中数学选修拓展）",
+          "volume": "An Introduction to Statistical Learning with Applications in R（第一版第七次印刷）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "10.3 聚类方法",
+          "chapter": "10.3 聚类方法 · 按完全联结或单联结更新簇间距离",
+          "location": "印刷第 395 页 · 10.3 节算法 10.2 与表 10.2",
+          "reference": "https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=410",
+          "diagnostic_questions": [
+            "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.isl-h2-basic",
+            "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.isl-h2-transfer"
+          ]
         }
       ]
     },
@@ -62898,6 +63010,38 @@
           "diagnostic_questions": [
             "math.estimate-pi-from-uniform-dots-in-an-inscribed-circle.estimate",
             "math.estimate-pi-from-uniform-dots-in-an-inscribed-circle.sampling-frame"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.elective-compare-k-means-restarts-at-the-same-k-by-within-cluster-squared-distances",
+      "title": "用类内平方和比较相同 K 下的多次聚类结果",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "选修 B 类 · 应用统计",
+      "section": "非参数检验、聚类与正交设计",
+      "goal": "固定样本、尺度和簇数后，计算并比较候选划分的类内平方和。",
+      "explanation": "给每个点找到所属簇的均值中心，累加到该中心的距离平方。样本、尺度和簇数相同时，较小的总和表示该目标下更紧凑的划分。交换簇编号不影响结果，多次初始化后可选出已试结果中最小的一个。",
+      "source": "moe-senior-math-2025",
+      "aliases": [
+        "K 均值多次初始化",
+        "类内平方和"
+      ],
+      "editions": [
+        {
+          "name": "Springer 统计学习教材（高中数学选修拓展）",
+          "volume": "An Introduction to Statistical Learning with Applications in R（第一版第七次印刷）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "10.3 聚类方法",
+          "chapter": "10.3 聚类方法 · 比较相同 K 的多次初始化结果",
+          "location": "印刷第 390 页 · 10.3 节图 10.7 的多次运行与类内变异",
+          "reference": "https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=405",
+          "diagnostic_questions": [
+            "math.elective-compare-k-means-restarts-at-the-same-k-by-within-cluster-squared-distances.isl-k2-basic",
+            "math.elective-compare-k-means-restarts-at-the-same-k-by-within-cluster-squared-distances.isl-k2-transfer"
           ]
         }
       ]
@@ -93287,6 +93431,24 @@
       "unlocks": "math.elective-recover-marginal-distributions-from-a-joint-probability-table-and-check-independence-cell-by-cell",
       "strength": "helpful",
       "reason": "每个观测只计入一个交叉格，行列合计才分别给出两个变量的边缘分布。"
+    },
+    {
+      "prerequisite": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales",
+      "unlocks": "math.elective-compare-k-means-restarts-at-the-same-k-by-within-cluster-squared-distances",
+      "strength": "helpful",
+      "reason": "先会把样本分到近中心并更新均值，才能比较不同初始化所得划分的类内平方和。"
+    },
+    {
+      "prerequisite": "it.turn-measurement-into-switch-by-threshold",
+      "unlocks": "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold",
+      "strength": "helpful",
+      "reason": "把数值和明示阈值比较的规则，也用于把预测概率转换为分类决定。"
+    },
+    {
+      "prerequisite": "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations",
+      "unlocks": "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed",
+      "strength": "helpful",
+      "reason": "先区分观测关系与因果解释，有助于解释控制其他变量后回归系数的含义。"
     }
   ],
   "questions": [
@@ -383843,6 +384005,794 @@
       "hint": "这里给的是模型概率。计算边缘概率的乘积，再比较交集概率。",
       "feedback": "若独立则交集概率为 0.20。实际 0.28，不满足独立；交集又不为零，因此也不是互斥。",
       "transfer": true
+    },
+    {
+      "id": "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.isl-r1-basic",
+      "topic": "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed",
+      "type": "number",
+      "prompt": "某实验室用两项测量预测烘干时间：ŷ＝12＋2x＋3z（分钟）。当 z 都等于 4，x 从 5 增到 8 时，预测时间增加多少分钟？",
+      "value": 6.0,
+      "unit": "分钟",
+      "hint": "只看发生变化的那一项。",
+      "feedback": "z 固定，预测差为 2×(8−5)＝6 分钟。",
+      "tolerance": 0.0,
+      "transfer": false
+    },
+    {
+      "id": "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.isl-r1-transfer",
+      "topic": "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed",
+      "type": "choice",
+      "prompt": "同一模型的资料只覆盖 x 为 2 至 8、z 为 3 至 5 的组合。要展示 x 的系数怎样解释，哪一对模型预测最合适？",
+      "hint": "同时检查 z 是否不变、x 是否在已覆盖范围。",
+      "feedback": "第一组只改变 x，预测差为 4。第二组还改变了 z，第三组是范围外推。",
+      "transfer": true,
+      "options": [
+        "对比 (4,4) 与 (6,5)，把全部变化归给 x。",
+        "对比 (40,4) 与 (60,4)，作为已观测范围内的例子。",
+        "对比 (4,4) 与 (6,4)，两点均在资料范围内。"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.isl-r2-basic",
+      "topic": "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed",
+      "type": "choice",
+      "prompt": "校内观察中，只用 x 预测 y 的斜率为 3；同时使用 x 和 z 时，x 的系数是 0.5。若要求“在 z 相同的条件下”，应取哪个数？",
+      "hint": "先确定问题要读的是哪个模型。",
+      "feedback": "单独拟合得到的 3 描述边际关系。固定 z 时要使用同时纳入 z 的模型。",
+      "transfer": false,
+      "options": [
+        "3，因为单项模型的数据更容易画图。",
+        "0.5，因为这是双变量模型里 x 的系数。",
+        "3.5，因为两个模型都提到了 x。"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.isl-r2-transfer",
+      "topic": "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed",
+      "type": "choice",
+      "prompt": "在观察资料中，单项斜率较大，加入 z 后 x 的系数接近 0。哪句适合写进报告？",
+      "hint": "区分模型描述、观测值和因果解释。",
+      "feedback": "改变解释变量组合会改变系数的含义。观察性拟合本身不能保证干预会产生某种结果。",
+      "transfer": true,
+      "options": [
+        "在这个模型中，控制 z 后，x 与预测值的线性关系较弱。",
+        "两次拟合证明只要人为提高 z，y 就一定增加。",
+        "加入 z 后，小组以前观测到的数据都被改写了。"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold.isl-l1-basic",
+      "topic": "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold",
+      "type": "number",
+      "prompt": "四张图卡被模型评为需要人工复核的概率分别是 0.30、0.49、0.50、0.84。规则是“概率大于或等于 0.50 就送审”。有几张送审？",
+      "value": 2.0,
+      "unit": "张",
+      "hint": "单独检查恰好等于 0.50 的图卡。",
+      "feedback": "0.50 和 0.84 都满足题定规则，共 2 张。",
+      "tolerance": 0.0,
+      "transfer": false
+    },
+    {
+      "id": "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold.isl-l1-transfer",
+      "topic": "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold",
+      "type": "choice",
+      "prompt": "同一批图卡保持原来的预测概率，把送审阈值从 0.50 降至 0.40。已知一张卡的概率为 0.45，哪项会变化？",
+      "hint": "模型输出和依据输出采取的行动是两件事。",
+      "feedback": "0.45 低于旧阈值但达到新阈值。改变阈值改变决定，实际真值还需另外核对。",
+      "transfer": true,
+      "options": [
+        "概率自动变成 0.40，送审决定保持原状。",
+        "这张卡会从不送审改为送审，概率仍为 0.45。",
+        "概率自动上升至 0.55，因此一定判断正确。"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold.isl-l2-basic",
+      "topic": "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold",
+      "type": "number",
+      "prompt": "模型规定 p＝eˢ/(1＋eˢ)。某样本满足 eˢ＝3，预测概率换算成百分数是多少？只填百分号前的数。",
+      "value": 75.0,
+      "unit": "%",
+      "hint": "先把 3 代入分子与分母。",
+      "feedback": "p＝3/(1＋3)＝0.75，即 75%。",
+      "tolerance": 0.0,
+      "transfer": false
+    },
+    {
+      "id": "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold.isl-l2-transfer",
+      "topic": "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold",
+      "type": "choice",
+      "prompt": "另一张卡的分数 s＝0。若规则是 p≥0.60 才送审，这张卡的概率与决定是什么？",
+      "hint": "先算 e⁰，再与 0.60 比较。",
+      "feedback": "e⁰＝1，p＝1/(1＋1)＝0.50，小于阈值。分数 0 不是概率 0。",
+      "transfer": true,
+      "options": [
+        "p＝0，不送审。",
+        "p＝1，送审。",
+        "p＝0.50，不送审。"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.isl-k1-basic",
+      "topic": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales",
+      "type": "number",
+      "prompt": "一维点为 0、2、7、9，当前中心为 0 和 10。按最近中心分配一次，再对各组求均值。原来中心为 10 的组，新中心是多少？",
+      "value": 8.0,
+      "unit": "",
+      "hint": "先写下离 10 比离 0 更近的点。",
+      "feedback": "7 和 9 归到右组，新中心是 (7＋9)/2＝8。",
+      "tolerance": 0.0,
+      "transfer": false
+    },
+    {
+      "id": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.isl-k1-transfer",
+      "topic": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales",
+      "type": "number",
+      "prompt": "另一轮里左组原先包含 0、2，重新分配后还得到点 4。只按本轮组内数据更新，左组中心是多少？",
+      "value": 2.0,
+      "unit": "",
+      "hint": "更新用当前组内的全部点，旧中心不能再算作一个观测。",
+      "feedback": "本轮三点的平均数是 (0＋2＋4)/3＝2。",
+      "tolerance": 0.0,
+      "transfer": true
+    },
+    {
+      "id": "math.elective-compare-k-means-restarts-at-the-same-k-by-within-cluster-squared-distances.isl-k2-basic",
+      "topic": "math.elective-compare-k-means-restarts-at-the-same-k-by-within-cluster-squared-distances",
+      "type": "number",
+      "prompt": "在一维数据上，某次划分得到两簇 {0,2} 和 {6,8}，中心为 1 和 7。以每个点到自己簇中心的距离平方求和，总和是多少？",
+      "value": 4.0,
+      "unit": "",
+      "hint": "四个点到各自中心的距离都是 1。",
+      "feedback": "四个平方距离相加，1＋1＋1＋1＝4。",
+      "tolerance": 0.0,
+      "transfer": false
+    },
+    {
+      "id": "math.elective-compare-k-means-restarts-at-the-same-k-by-within-cluster-squared-distances.isl-k2-transfer",
+      "topic": "math.elective-compare-k-means-restarts-at-the-same-k-by-within-cluster-squared-distances",
+      "type": "choice",
+      "prompt": "相同的样本、尺度和 K＝2，三次运行结束的类内平方和为 18、12、15。哪句结论最准确？",
+      "hint": "先问目标是最小化还是最大化，再看运行次数能证明什么。",
+      "feedback": "12 是三个候选中最小的平方和。不同初始分配可能收敛到不同结果。",
+      "transfer": true,
+      "options": [
+        "选第一次；目标越大就说明簇越紧。",
+        "按这个目标选第二次；仅凭三次运行还不能断定 12 是全局最小值。",
+        "三次终止都表示找到了同一个全局解，所以数值应相加。"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.isl-h1-basic",
+      "topic": "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage",
+      "type": "number",
+      "prompt": "观察树状图。若在高度 3 横切，A、B 已在高度 1 合并，C、D 要到高度 4 才合并。此时有几个簇？",
+      "value": 3.0,
+      "unit": "个",
+      "hint": "只保留不高于切线的合并，再数还分开的组。",
+      "feedback": "高度 3 时有 {A,B}、{C}、{D} 三个簇。",
+      "tolerance": 0.0,
+      "transfer": false,
+      "figure": {
+        "width": 360,
+        "height": 205,
+        "caption": "四个样本的层次聚类树。A、B 合并高度为 1，C、D 为 4，最终合并高度为 7。",
+        "marks": [
+          {
+            "type": "label",
+            "at": [
+              9,
+              16
+            ],
+            "text": "高度"
+          },
+          {
+            "type": "line",
+            "from": [
+              43,
+              175
+            ],
+            "to": [
+              43,
+              29
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              39,
+              175
+            ],
+            "to": [
+              46,
+              175
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              19,
+              179
+            ],
+            "text": "0"
+          },
+          {
+            "type": "line",
+            "from": [
+              39,
+              155
+            ],
+            "to": [
+              46,
+              155
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              19,
+              159
+            ],
+            "text": "1"
+          },
+          {
+            "type": "line",
+            "from": [
+              39,
+              115
+            ],
+            "to": [
+              46,
+              115
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              19,
+              119
+            ],
+            "text": "3"
+          },
+          {
+            "type": "line",
+            "from": [
+              39,
+              95
+            ],
+            "to": [
+              46,
+              95
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              19,
+              99
+            ],
+            "text": "4"
+          },
+          {
+            "type": "line",
+            "from": [
+              39,
+              75
+            ],
+            "to": [
+              46,
+              75
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              19,
+              79
+            ],
+            "text": "5"
+          },
+          {
+            "type": "line",
+            "from": [
+              39,
+              35
+            ],
+            "to": [
+              46,
+              35
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              19,
+              39
+            ],
+            "text": "7"
+          },
+          {
+            "type": "line",
+            "from": [
+              86,
+              175
+            ],
+            "to": [
+              86,
+              155
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              160,
+              175
+            ],
+            "to": [
+              160,
+              155
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              86,
+              155
+            ],
+            "to": [
+              160,
+              155
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              250,
+              175
+            ],
+            "to": [
+              250,
+              95
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              330,
+              175
+            ],
+            "to": [
+              330,
+              95
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              250,
+              95
+            ],
+            "to": [
+              330,
+              95
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              123,
+              155
+            ],
+            "to": [
+              123,
+              35
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              290,
+              95
+            ],
+            "to": [
+              290,
+              35
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              123,
+              35
+            ],
+            "to": [
+              290,
+              35
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              82,
+              195
+            ],
+            "text": "A"
+          },
+          {
+            "type": "label",
+            "at": [
+              156,
+              195
+            ],
+            "text": "B"
+          },
+          {
+            "type": "label",
+            "at": [
+              246,
+              195
+            ],
+            "text": "C"
+          },
+          {
+            "type": "label",
+            "at": [
+              326,
+              195
+            ],
+            "text": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.isl-h1-transfer",
+      "topic": "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage",
+      "type": "choice",
+      "prompt": "同一张树上，A 与 B 在高度 1 合并，C 与 D 在高度 4 合并，两大组在高度 7 才相连。改在高度 5 横切，得到哪组划分？",
+      "hint": "不要用叶子在纸面上的左右位置代替合并高度。",
+      "feedback": "高度 5 已越过两次组内合并，但还未到两大组相连的高度 7。",
+      "transfer": true,
+      "options": [
+        "{A,B,C} 与 {D}。",
+        "{A,B,C,D}。",
+        "{A,B} 与 {C,D}。"
+      ],
+      "correct": 2,
+      "figure": {
+        "width": 360,
+        "height": 205,
+        "caption": "四个样本的层次聚类树。A、B 合并高度为 1，C、D 为 4，最终合并高度为 7。",
+        "marks": [
+          {
+            "type": "label",
+            "at": [
+              9,
+              16
+            ],
+            "text": "高度"
+          },
+          {
+            "type": "line",
+            "from": [
+              43,
+              175
+            ],
+            "to": [
+              43,
+              29
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              39,
+              175
+            ],
+            "to": [
+              46,
+              175
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              19,
+              179
+            ],
+            "text": "0"
+          },
+          {
+            "type": "line",
+            "from": [
+              39,
+              155
+            ],
+            "to": [
+              46,
+              155
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              19,
+              159
+            ],
+            "text": "1"
+          },
+          {
+            "type": "line",
+            "from": [
+              39,
+              115
+            ],
+            "to": [
+              46,
+              115
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              19,
+              119
+            ],
+            "text": "3"
+          },
+          {
+            "type": "line",
+            "from": [
+              39,
+              95
+            ],
+            "to": [
+              46,
+              95
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              19,
+              99
+            ],
+            "text": "4"
+          },
+          {
+            "type": "line",
+            "from": [
+              39,
+              75
+            ],
+            "to": [
+              46,
+              75
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              19,
+              79
+            ],
+            "text": "5"
+          },
+          {
+            "type": "line",
+            "from": [
+              39,
+              35
+            ],
+            "to": [
+              46,
+              35
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              19,
+              39
+            ],
+            "text": "7"
+          },
+          {
+            "type": "line",
+            "from": [
+              86,
+              175
+            ],
+            "to": [
+              86,
+              155
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              160,
+              175
+            ],
+            "to": [
+              160,
+              155
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              86,
+              155
+            ],
+            "to": [
+              160,
+              155
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              250,
+              175
+            ],
+            "to": [
+              250,
+              95
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              330,
+              175
+            ],
+            "to": [
+              330,
+              95
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              250,
+              95
+            ],
+            "to": [
+              330,
+              95
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              123,
+              155
+            ],
+            "to": [
+              123,
+              35
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              290,
+              95
+            ],
+            "to": [
+              290,
+              35
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              123,
+              35
+            ],
+            "to": [
+              290,
+              35
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              82,
+              195
+            ],
+            "text": "A"
+          },
+          {
+            "type": "label",
+            "at": [
+              156,
+              195
+            ],
+            "text": "B"
+          },
+          {
+            "type": "label",
+            "at": [
+              246,
+              195
+            ],
+            "text": "C"
+          },
+          {
+            "type": "label",
+            "at": [
+              326,
+              195
+            ],
+            "text": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.isl-h2-basic",
+      "topic": "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage",
+      "type": "number",
+      "prompt": "已知 A、B 合并为一簇，且 d(A,C)＝3，d(B,C)＝7。使用完全联结，新簇与单点 C 的距离是多少？",
+      "value": 7.0,
+      "unit": "",
+      "hint": "完全联结取跨簇点对的最大距离。",
+      "feedback": "两个候选距离为 3 和 7，最大值是 7。",
+      "tolerance": 0.0,
+      "transfer": false
+    },
+    {
+      "id": "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.isl-h2-transfer",
+      "topic": "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage",
+      "type": "choice",
+      "prompt": "{A,B} 与单点 C 的两个跨簇距离是 3 和 7。另一对簇的距离是 5（两簇都是单点），没有其他候选。哪种规则会让 {A,B} 和 C 先合并？",
+      "hint": "在每种规则下都先算簇间距离，再选当前最小的一对。",
+      "feedback": "单联结取最小跨簇距离 3，完全联结取 7。另一对的 5 不变，因此下一次合并可以不同。",
+      "transfer": true,
+      "options": [
+        "单联结取 3，小于 5。",
+        "完全联结取 7，小于 5。",
+        "两种规则必然选相同的一对。"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.isl-k3-basic",
+      "topic": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales",
+      "type": "choice",
+      "prompt": "两项指标分别是身高（米）和测验分数。把身高改记为厘米，直接用原数值算欧氏距离，为什么分组可能改变？",
+      "hint": "只有一个指标的数值尺度发生了变化。",
+      "feedback": "总距离把不同指标的平方差相加，单列改单位会改变它相对其他列的贡献。",
+      "transfer": false,
+      "options": [
+        "每个人的实际身高真的变了 100 倍。",
+        "统一换长度单位永远不会影响多指标距离。",
+        "身高数值差扩大 100 倍，平方距离中该项的权重随之改变。"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.isl-k3-transfer",
+      "topic": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales",
+      "type": "choice",
+      "prompt": "两组同学决定把每列转成 z 分数，用同一批训练数据的均值和正标准差。一组身高用米，另一组按相同记录换成厘米。身高的 z 分数会怎样？",
+      "hint": "把 (x−均值)/标准差 的分子、分母一起换单位。",
+      "feedback": "分子和分母同乘 100，比例不变。标准化保留了各观测相对同组均值的位置。",
+      "transfer": true,
+      "options": [
+        "全变为原来的 100 倍，因为数值单位是厘米。",
+        "相同，因为观测、均值和标准差都按相同比例换算。",
+        "全变成 0，因为标准化抹去了人与人之间的差异。"
+      ],
+      "correct": 1
     }
   ]
 }

@@ -63,3 +63,21 @@
 | 3.4 列联表 · 用行列总数检查边缘概率与联合概率 | 184 | 表 3.3 用行列合计及交叉格计算一个或两个事件的概率。[教材原页](https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=196) |
 
 两个活动共用同一个 t 检验知识点。单样本活动用样本标准差估计均值标准误，配对活动先按同一对象求差，后者在图谱中可追溯到按编号对齐测量记录。列联表活动可追溯到确定每个观测所属的交叉格。
+
+## 高中选修回归与聚类
+
+在高三数学中选择“Springer 统计学习教材（高中数学选修拓展）”，可按章或具体活动练习。9 项活动分别配一题基础题和一题迁移题，另编数据与树状图。原页取自 James、Witten、Hastie 与 Tibshirani 合著的《An Introduction to Statistical Learning with Applications in R》第一版第七次印刷。该书用作高中普通选修拓展。链接打开 PDF 对应页，页序比印刷页大 15。[作者书页](https://trevorhastie.github.io/ISLR/)
+
+| 学习活动 | 原页中的依据 | 印刷页 |
+| --- | --- | ---: |
+| 3.2 多元线性回归 · 固定另一个变量计算模型预测差 | 3.2 节固定其他预测量的系数解释及式 3.20 | [72](https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=87) |
+| 3.2 多元线性回归 · 区分单项关系与控制另一项后的系数 | 3.2 节表 3.4 后的边际与调整后关系 | [74](https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=89) |
+| 4.3 逻辑斯蒂回归 · 对照同一组概率检查阈值变化 | 4.3 节图 4.2 附近的概率与分类阈值 | [131](https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=146) |
+| 4.3 逻辑斯蒂回归 · 从模型分数换算概率再判定类别 | 4.3.1 节式 4.2 的概率表示 | [132](https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=147) |
+| 10.3 聚类方法 · 先分配给近中心再更新组均值 | 10.3 节算法 10.1 的更新与分配 | [388](https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=403) |
+| 10.3 聚类方法 · 比较相同 K 的多次初始化结果 | 10.3 节图 10.7 的多次运行与类内变异 | [390](https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=405) |
+| 10.3 聚类方法 · 按合并高度读取树状图的分组 | 10.3 节图 10.9 及树状图的截取 | [392](https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=407) |
+| 10.3 聚类方法 · 按完全联结或单联结更新簇间距离 | 10.3 节算法 10.2 与表 10.2 | [395](https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=410) |
+| 10.3 聚类方法 · 改变计量单位后复查距离分组 | 10.3 节距离度量与标准化的影响 | [398](https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=413) |
+
+课标对照包括选修 A、B 类的多元回归、B 类的聚类方法和 C 类的逻辑斯蒂模型。在 B 类聚类活动中，学生先按近中心分组并更新均值，再比较相同样本、尺度和簇数下不同运行的类内平方和。最后一步作为教材拓展登记。层次聚类另用四个样本的树状图，让学生在两个高度分别读出簇数与成员。
