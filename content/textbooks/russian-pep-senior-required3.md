@@ -1,6 +1,6 @@
 # 人教版高中俄语必修第三册逐页对照
 
-已登记第 1–4 课印刷第 1–86 页，共 978 个选练入口。教材 ISBN 为 9787107340116，印刷页加 7 对应国家平台预览序号。可在「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第三册」按栏目选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3d3ad398-f5e8-4344-a2de-ee7b2e496973&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required3.json) · [高一年级用书参照](https://www.jining.gov.cn/art/2024/5/17/art_90590_2870699.html)
+已登记第 1–5 课印刷第 1–110 页，共 1,261 个选练入口。教材 ISBN 为 9787107340116，印刷页加 7 对应国家平台预览序号。可在「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第三册」按栏目选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3d3ad398-f5e8-4344-a2de-ee7b2e496973&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required3.json) · [高一年级用书参照](https://www.jining.gov.cn/art/2024/5/17/art_90590_2870699.html)
 
 ## 第 1 课 职业选择
 
@@ -78,4 +78,22 @@
 
 第 64–86 页使用国家平台同版书影。第 70 页的 проводить 随语境确定词义和体，另附词典支持。 [Грамота.ру 词典](https://gramota.ru/meta/provodit) · [Грамота.ру 词义辨析](https://gramota.ru/spravka/vopros/273274)
 
-第 5 课全册自测从印刷第 87 页开始，课内词表在第 110 页，字母词表及主题词表在第 111–118 页。 [教材目录预览](https://v1.ykt.cbern.com.cn/65/document/0f200dd49af811ec9c6bfa20200f090a/pdf.pdf#page=5)
+## 第 5 课 全册自测
+
+| 印刷页 | 内容与题证 |
+|---|---|
+| [87](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/94.jpg) | 辨认八个学习台阶表达，结合复习任务记录能力和需要帮助的环节 |
+| [88–89](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/95.jpg) · [语法词汇续页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/96.jpg) | 按原题号登记 52 项语法词汇自测，含 3 项各有两个介词留白。练习外貌、格、连接词、运动动词和固定搭配 |
+| [90–92](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/97.jpg) · [看图问答](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/98.jpg) · [体貌及听力起页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/99.jpg) | 8 个交际应答，时间、人物比较和肖像的跨页任务。《柴可夫斯基的一天》有 11 个体貌和动词形式留白 |
+| [92–94 听力](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/100.jpg) · [居住地表格](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/101.jpg) | 电话、广播广告和天气 3 个情景。接机备忘录按四人保留 7 个字段，居住地表 4 项。全部配原创听辨题组 |
+| [94–97 口语](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/101.jpg) · [情景对话与生日](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/102.jpg) · [餐桌图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/103.jpg) · [学习方法与职业](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/104.jpg) | 改写天气问答，六选一看图说至少五句。三选一情景对话每人至少五句。另有生日叙述、餐桌举止、六种外语学习方式及四种职业条件 |
+| [98–102 阅读](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/105.jpg) · [交通问题](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/106.jpg) · [冼星海资料卡](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/107.jpg) · [阅读与广告续页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/108.jpg) · [报纸故事排序](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/109.jpg) | 自然现象填表 5 项、交通 4 项、音乐家友谊 6 项，以及广告匹配和 5 幅图排序。冼星海的历史背景另附外交机构资料 |
+| [103–107 写作与文化](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/110.jpg) · [人物与观点写作](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/111.jpg) · [问候续页与判断](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/112.jpg) · [文化和节日表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/113.jpg) · [习俗表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/114.jpg) | 申请表 7 栏、回信 5 部分、家庭介绍 8 项、6 个观点话题、15 条问候分类，以及节日短写、8 项判断、6 项选择、8 个节日月份格、12 行双列习俗 |
+| [108–109 自评](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/115.jpg) · [分值、区间与评价](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/116.jpg) | 8 项自评保留 А、Б、В 分组及各选项分值。题组练习按例读取分值和参考区间，自评由学习者据自己的实际情况填写 |
+| [110](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/117.jpg) | 25 个普通词头、6 个选学词头、2 个附列副词和 22 个书列动词变位 |
+
+本课有 283 个选练入口，关联 282 个去重知识点和 564 道去重诊断题。新增 278 个知识点、556 道题，其中 264 道可输入答案。4 个词头共用已有题组。14 个听辨分项配 28 段原创合成录音，出版社原配录音待核。口语、完整写作和自评保留现场任务及观察依据。
+
+新增 294 条图谱关系，其中 10 条跨学科。学生可把数学的钟面读数用于查电影场次，用物理和科学知识理解自然篇的声音问题，用历史时间线和语文的材料核对方法理解友谊叙事。 [驻阿拉木图总领馆资料](https://almaty.china-consulate.gov.cn/chn/zlgdt/202304/t20230407_11056299.htm)
+
+第 87–110 页使用国家平台同版书影。接下来登记第 111–115 页字母词表及第 115–118 页主题词表，并核对字母词表标注的课次。 [教材目录预览](https://v1.ykt.cbern.com.cn/65/document/0f200dd49af811ec9c6bfa20200f090a/pdf.pdf#page=5)
