@@ -7995,8 +7995,104 @@
       "cross": 5004
     }
   },
+  "grade_four_civics_textbook_tasks": {
+    "verified_on": "2026-12-08",
+    "reference": "content/textbooks/civics-grade4.md",
+    "books": {
+      "四年级上册": {
+        "platform_id": "d0b4fc66-7de6-4e81-b965-7cc6f34a48be",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "contents_pdf_pages": [
+          4
+        ],
+        "printed_page_starts": [
+          2,
+          9,
+          15,
+          22,
+          27,
+          35,
+          42,
+          48,
+          54,
+          62,
+          71,
+          78
+        ],
+        "pdf_printed_offset": 5,
+        "sha256": "a808260bbc53ff1f0e09ec9e556c4dfb2b7fd5b98652e6e00f26ba85d2a465e9",
+        "activities": 17,
+        "previously_missing_lessons": [
+          7,
+          8,
+          10
+        ]
+      },
+      "四年级下册": {
+        "platform_id": "2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a",
+        "edition": "统编版道德与法治（国家平台在列过渡册）",
+        "contents_pdf_pages": [
+          5,
+          6
+        ],
+        "printed_page_starts": [
+          2,
+          10,
+          18,
+          28,
+          36,
+          44,
+          52,
+          58,
+          64,
+          72,
+          82,
+          90
+        ],
+        "pdf_printed_offset": 5,
+        "sha256": "7c2d6eea39b95f226d19584c78014ba5ccc40830721d6236cf19f9487f677d9d",
+        "activities": 14,
+        "previously_missing_lessons": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    "activities": 31,
+    "activity_topics": 25,
+    "activity_unique_questions": 58,
+    "new_topics": 11,
+    "new_diagnostic_questions": 30,
+    "new_graph_links": 16,
+    "new_cross_subject_links": 4,
+    "stage_two": [
+      61,
+      142
+    ],
+    "nine_priority_subjects": {
+      "topics": 7621,
+      "diagnostic_questions": 94489,
+      "page_link": 7521
+    },
+    "runtime_verification": {
+      "cargo_tests": 172,
+      "edge_volumes": 2,
+      "pre_upgrade_grade_three_sessions": 2,
+      "http_requests": 287,
+      "activities": 31,
+      "resumed_after_restart": 2,
+      "topics": 23556,
+      "questions": 127369,
+      "links": 32817,
+      "cross": 5008
+    }
+  },
   "next_focus": {
-    "subject": "按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核四年级起道德与法治的缺课与专项选题，补数学、地理、生物、历史和英语的原页。",
+    "subject": "按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核五年级起道德与法治的缺课与专项选题，补数学、地理、生物、历史和英语的原页。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。九科在库知识点仍有 106 个只有章节或网页等定位，继续对照适用原页。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

@@ -1478,7 +1478,7 @@ mod tests {
     use super::*;
 
     #[test]
-    fn civics_lessons_in_grades_one_to_three_offer_exercises_on_the_correct_printed_pages() {
+    fn civics_lessons_in_grades_one_to_four_offer_exercises_on_the_correct_printed_pages() {
         let graph = Catalog::embedded().unwrap();
         let books: &[(u8, &str, &str, &[usize])] = &[
             (
@@ -1525,14 +1525,31 @@ mod tests {
                 "298c4008-cc8e-4ab4-ba45-a52c346e7a26",
                 &[2, 9, 14, 20, 25, 32, 37, 42, 50, 56, 62, 70, 78],
             ),
+            (
+                4,
+                "四年级上册",
+                "d0b4fc66-7de6-4e81-b965-7cc6f34a48be",
+                &[2, 9, 15, 22, 27, 35, 42, 48, 54, 62, 71, 78, 85],
+            ),
+            (
+                4,
+                "四年级下册",
+                "2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a",
+                &[2, 10, 18, 28, 36, 44, 52, 58, 64, 72, 82, 90, 96],
+            ),
         ];
         for &(grade, volume, book_id, starts) in books {
             let lessons = 1..starts.len();
+            let edition = if volume == "四年级下册" {
+                "统编版道德与法治（国家平台在列过渡册）"
+            } else {
+                "统编版道德与法治（按2022年版课标修订）"
+            };
             let mut covered = BTreeSet::new();
             for topic in graph.topics.values().filter(|t| t.subject == "道德与法治") {
                 for entry in topic.editions.iter().filter(|entry| {
                     entry.volume == volume
-                        && entry.name == "统编版道德与法治（按2022年版课标修订）"
+                        && entry.name == edition
                         && !entry.diagnostic_questions.is_empty()
                 }) {
                     let unit = entry.unit.as_deref().unwrap();
@@ -1564,6 +1581,8 @@ mod tests {
                         panic!("{volume} {unit} 缺少基础题或迁移题");
                     };
                     assert!(!graph.questions[basic].transfer && graph.questions[transfer].transfer);
+                    assert_eq!(graph.questions[basic].topic, topic.id);
+                    assert_eq!(graph.questions[transfer].topic, topic.id);
                     covered.insert(lesson);
                 }
             }

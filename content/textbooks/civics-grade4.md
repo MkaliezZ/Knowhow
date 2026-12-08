@@ -1,0 +1,47 @@
+# 四年级道德与法治逐课对照
+
+四年级道德与法治上下册各 12 课。上册按 2022 年版课标修订，下册使用国家平台在列过渡册。补齐原来缺少入口的 9 课后，两册共有 31 个原页活动、25 个知识点、58 道去重诊断题。
+
+在学生端依次选择道德与法治、小学、四年级，再按版本和上下册选活动。选具体活动时，先做基础题，再用迁移题检查能否在新情境中作出判断。
+
+## 四年级上册
+
+统编版道德与法治（按2022年版课标修订）。目录列出 12 课，已接入 17 个活动。印刷页加 5 对应 PDF 页序。 [国家平台在列版本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0b4fc66-7de6-4e81-b965-7cc6f34a48be&catalogType=tchMaterial&subCatalog=dzjc) · [目录](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=4)
+
+| 课次 | 活动与印刷原页 |
+| --- | --- |
+| 第1课 热爱班集体 | [说出集体成果中每一份具体贡献（第 6 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=11)、[找出集体任务里漏掉的分工（第 6 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=11) |
+| 第2课 选举班委会 | [先公布规则，再按程序参与选举（第 12 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=17)、[区分无记名投票和公开计票（第 13 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=18) |
+| 第3课 协商决定班级事务 | [用相同标准听取每个人的意见（第 18 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=23) |
+| 第4课 我是独特的 | [用一次具体行动说明优点和可练之处（第 25 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=30) |
+| 第5课 生命最宝贵 | [认出不顺心时的情绪，再选择应对行动（第 33 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=38) |
+| 第6课 自我保护，免受伤害 | [遇到索要个人信息先核实用途（第 39 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=44) |
+| 第7课 神奇的世界 | [按观看任务选择实时、回看或投屏（第 43 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=48) |
+| 第8课 别让它抢走太多 | [把屏幕使用约定写成能执行的行动（第 53 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=58) |
+| 第9课 安全文明上网 | [先核消息再决定要不要转发（第 58 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=63) |
+| 第10课 购物有学问 | [从包装查商品的适用条件（第 64 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=69)、[区分交易凭证与商品广告（第 66 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=71) |
+| 第11课 学会合理消费 | [分清实际需要和促销带来的冲动（第 73 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=78)、[在家庭预算里先安排已经明确的支出（第 76 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=81) |
+| 第12课 反对浪费 | [调查哪些资源被浪费并检查改进（第 80 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=85)、[按实际需要准备食物（第 83 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=88) |
+
+## 四年级下册
+
+统编版道德与法治（国家平台在列过渡册）。目录列出 12 课，已接入 14 个活动。印刷页加 5 对应 PDF 页序。 [国家平台在列版本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a&catalogType=tchMaterial&subCatalog=dzjc) · [目录1](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=5) · [目录2](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=6)
+
+| 课次 | 活动与印刷原页 |
+| --- | --- |
+| 第1课 我们的好朋友 | [拒绝朋友不合理的请求，并陪他补救（第 8 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=13) |
+| 第2课 说话要算数 | [发现承诺不能按时完成时怎样补救（第 14 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=19) |
+| 第3课 当冲突发生 | [受到持续欺负时向可信成人求助（第 25 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=30) |
+| 第4课 买东西的学问 | [看标签核对商品是否符合用途（第 29 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=34)、[带着订单和故障现象沟通售后（第 35 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=40) |
+| 第5课 合理消费 | [依据已有用品和预算决定是否购买（第 40 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=45) |
+| 第6课 有多少浪费本可避免 | [根据剩余情况调整下一次分餐（第 47 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=52) |
+| 第7课 我们的衣食之源 | [从衣物和食品追到农业原料（第 57 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=62) |
+| 第8课 这些东西哪里来 | [追踪一件产品从设计到检验的工序（第 59 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=64) |
+| 第9课 生活离不开他们 | [指出一路上有哪些劳动者提供服务（第 65 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=70) |
+| 第10课 我们当地的风俗 | [从场合和做法解释家乡习俗（第 72 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=77) |
+| 第11课 多姿多彩的民间艺术 | [为民间艺术安排传承与保护（第 89 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=94)、[为民间艺术学习安排示范、练习和回访（第 89 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=94) |
+| 第12课 家乡的喜与忧 | [用同类记录比较家乡教育条件的变化（第 92 页）](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=97) |
+
+上册原有入口覆盖第 1–6、9、11、12 课，下册原有入口覆盖第 1–3、10–12 课。下册既有记录的两个版本名称指向同一平台标识。本次把同册专项练习放在“国家平台在列过渡册”下，五四学制册仍按独立版本检索。
+
+第 2 课选举活动可在班里用模拟选票实施。保留空白选票样式、公开计票表与票数核对结果，教师观察学生能否同时说明个人选择如何保密、集体结果如何接受核查。 [课堂实践](../practice/civics-inquiry.md)
