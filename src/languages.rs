@@ -4748,7 +4748,7 @@ pub fn check_russian_senior_selective4(
             image_stamp: "1756191736988",
             platform_page_count: 110,
         },
-        73,
+        77,
     )?;
     let (first, remaining) = book
         .sections
@@ -4785,14 +4785,32 @@ fn check_russian_selective4_review<'a>(
         RussianSeniorReviewLayout {
             grade: 12,
             unit: "第 4 课 · 自测",
-            sections: [("自测阶梯", [70, 70], 0), ("语法与对话", [71, 73], 0)],
-            activities: [(
-                "语法与对话",
-                &[
-                    (71, &[(71, 20), (72, 20), (73, 12)], Some(52)),
-                    (73, &[(73, 7)], Some(7)),
-                ],
-            )],
+            sections: [
+                ("自测阶梯", [70, 70], 0),
+                ("语法与对话", [71, 73], 0),
+                ("第一单元", [74, 77], 18),
+            ],
+            activities: [
+                (
+                    "语法与对话",
+                    &[
+                        (71, &[(71, 20), (72, 20), (73, 12)], Some(52)),
+                        (73, &[(73, 7)], Some(7)),
+                    ],
+                ),
+                (
+                    "第一单元",
+                    &[
+                        (74, &[(74, 14)], Some(14)),
+                        (74, &[(74, 1), (75, 1)], None),
+                        (75, &[(75, 2), (76, 1)], None),
+                        (76, &[(76, 2)], None),
+                        (76, &[(76, 2)], None),
+                        (76, &[(77, 2)], None),
+                        (77, &[], None),
+                    ],
+                ),
+            ],
         },
     )?;
     let grammar = &sections[1].review_groups[0];
@@ -4804,9 +4822,52 @@ fn check_russian_selective4_review<'a>(
             .all(|(i, part)| part.printed_label.as_deref() == Some((i + 1).to_string().as_str()))),
         "invalid Russian selective volume four printed self-check numbering"
     );
+    let first_unit = &sections[2];
+    let groups = &first_unit.review_groups[0].exercises;
+    for (group, task, page, count) in [
+        (1, 0, 74, 4),
+        (1, 1, 75, 2),
+        (2, 0, 75, 2),
+        (2, 1, 75, 10),
+        (2, 2, 76, 6),
+        (5, 0, 77, 4),
+        (5, 1, 77, 4),
+    ] {
+        let exercise = &groups[group];
+        ensure!(
+            russian_exercise_parts_match(
+                &exercise.subitems[task].subitems,
+                &[(page, count)],
+                &exercise.topics,
+                first_unit
+            ),
+            "invalid Russian selective volume four first unit task {}.{}",
+            group + 1,
+            task + 1
+        );
+    }
+    let word_families = &groups[1].subitems[1].subitems;
+    for (family, size) in word_families.iter().zip([3, 4]) {
+        ensure!(
+            russian_exercise_parts_match(
+                &family.subitems,
+                &[(75, size)],
+                &groups[1].topics,
+                first_unit
+            ) && family.subitems.iter().enumerate().all(
+                |(i, part)| part.printed_label.as_deref() == Some((i + 1).to_string().as_str())
+            ),
+            "invalid Russian upbringing or respect word-family subgroup"
+        );
+    }
+    check_russian_selective1_observations(&sections[2..3], [&[74, 76, 76, 77]])?;
     Ok(RussianSeniorLessonCoverage {
         placements: sections.iter().map(|section| section.topics.len()).sum(),
-        listening: 0,
+        listening: first_unit
+            .topics
+            .iter()
+            .filter(|entry| graph.topics[&entry.id].unit == "听辨")
+            .count(),
         exercises,
         words: 0,
         elective_words: 0,

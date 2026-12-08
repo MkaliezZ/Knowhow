@@ -426,7 +426,7 @@ async fn main() -> Result<()> {
                 "孩子与父母",
                 "教师与学生",
                 "人与人之间的关系",
-                "自测（第 70–73 页）",
+                "自测（第 70–77 页）",
             ]
             .into_iter()
             .zip(russian_senior_selective4)
