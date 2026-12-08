@@ -33,6 +33,8 @@ pub const RUSSIAN_SENIOR_SELECTIVE1_GUIDANCE: &str =
     include_str!("../content/practice/russian-pep-senior-selective1.json");
 pub const RUSSIAN_SENIOR_SELECTIVE2_GUIDANCE: &str =
     include_str!("../content/practice/russian-pep-senior-selective2.json");
+pub const RUSSIAN_SENIOR_SELECTIVE3_GUIDANCE: &str =
+    include_str!("../content/practice/russian-pep-senior-selective3.json");
 
 const JAPANESE_PEP_EDITION: &str = "人教版义务教育日语（2022年课标修订）";
 const JAPANESE_GRADE7_VOLUME: &str = "七年级全一册";
@@ -4712,6 +4714,180 @@ pub fn check_russian_senior_required3(graph: &Catalog) -> Result<RussianSeniorRe
             .iter()
             .map(|section| section.thematic_vocabulary.len())
             .sum(),
+    })
+}
+
+pub fn check_russian_senior_selective3(graph: &Catalog) -> Result<RussianSeniorLessonCoverage> {
+    const SOURCE: &str = "ru-pep-senior-selective3";
+    let book: RussianTextbook = serde_json::from_str(RUSSIAN_SENIOR_SELECTIVE3_GUIDANCE)?;
+    check_russian_senior_source(
+        graph,
+        &book,
+        RussianSeniorBookSource {
+            volume: "选择性必修第三册",
+            source: SOURCE,
+            book_id: "3f36bcf6-c849-4b36-83c3-c2c538a78e80",
+            metadata_sha256: "097098340d19254cff1a74fcf76154d6af92ba7d36f681248106a8e9f5086242",
+            image_stamp: "1756191736180",
+            platform_page_count: 114,
+        },
+        24,
+    )?;
+    check_russian_senior_lesson_sections(
+        &book.sections,
+        "Уро́к 1 · Росси́я",
+        "第 1 课 · 俄罗斯",
+        [[1, 1], [2, 3], [3, 15], [15, 19], [19, 23], [23, 24]],
+    )?;
+    let [intro, prep, class, read, opt, words] = book.sections.as_slice() else {
+        anyhow::bail!("missing Russia lesson in Russian selective volume three");
+    };
+    let mut placements = BTreeSet::new();
+    let listening = check_russian_senior_topics(
+        graph,
+        &book,
+        12,
+        [
+            (intro, 0, &[1, 1]),
+            (prep, 0, &[]),
+            (class, 13, &[4, 4, 4, 4, 4, 12, 12, 12]),
+            (read, 6, &[17]),
+            (opt, 6, &[]),
+            (words, 0, &[]),
+        ],
+        &mut placements,
+    )?;
+    let exercises = check_russian_senior_activities([
+        (
+            prep,
+            &prep.before_class,
+            &[(2, &[(2, 2)], Some(8)), (2, &[(2, 3), (3, 4)], None)],
+        ),
+        (
+            class,
+            &class.classroom_exercises,
+            &[
+                (3, &[], None),
+                (4, &[(4, 6)], Some(7)),
+                (4, &[(4, 2), (5, 3)], Some(6)),
+                (5, &[(5, 2)], None),
+                (6, &[(6, 10)], None),
+                (7, &[], None),
+                (8, &[(8, 3)], Some(3)),
+                (8, &[(8, 8)], None),
+                (9, &[(9, 4)], None),
+                (10, &[(10, 6)], None),
+                (10, &[(10, 5)], None),
+                (12, &[(12, 3)], None),
+                (12, &[(13, 2)], Some(11)),
+                (14, &[], None),
+                (14, &[(14, 6)], None),
+            ],
+        ),
+        (
+            read,
+            &read.reading_exercises,
+            &[
+                (15, &[(15, 4)], None),
+                (17, &[(17, 3), (18, 2)], None),
+                (18, &[(19, 4)], None),
+            ],
+        ),
+        (
+            opt,
+            &opt.after_class,
+            &[
+                (19, &[(19, 6)], None),
+                (20, &[(20, 2)], Some(19)),
+                (20, &[(20, 3), (21, 3)], None),
+                (21, &[], None),
+                (21, &[], None),
+                (21, &[(21, 1), (22, 1)], None),
+                (23, &[(23, 7)], None),
+                (23, &[(23, 5)], None),
+            ],
+        ),
+    ])?;
+    check_russian_selective1_observations(
+        &book.sections,
+        [&[], &[], &[13, 14], &[18], &[23], &[]],
+    )?;
+    let headwords = [
+        "А́зия",
+        "бизнесме́н",
+        "буты́лка",
+        "ве́чный",
+        "вообще́",
+        "вся́кий",
+        "вход",
+        "гостеприи́мный",
+        "драко́н",
+        "Евро́па",
+        "европе́йский",
+        "земля́",
+        "иску́сственный",
+        "кроссо́вки",
+        "культу́ра",
+        "культу́рный",
+        "москви́ч",
+        "нож",
+        "но́жницы",
+        "обы́чай",
+        "переу́лок",
+        "пусто́й",
+        "секре́т",
+        "секу́нда",
+        "си́мвол",
+        "сове́тский",
+        "сою́з",
+        "спаса́ть/спасти́",
+        "террито́рия",
+        "торопи́ться/поторопи́ться",
+        "тост",
+        "тума́н",
+        "улы́бка",
+        "ую́тный",
+        "хорово́д",
+        "ча́йная",
+        "чужо́й",
+        "шкаф",
+        "эскала́тор",
+        "ю́мор",
+        "архитекту́ра",
+        "бамбу́к",
+    ];
+    let terms = &words.lesson_vocabulary;
+    ensure!(
+        terms.iter().map(|term| term.word.as_str()).eq(headwords)
+            && terms.iter().enumerate().all(|(i, term)| {
+                term.printed_page == if i < 8 { 23 } else { 24 }
+                    && term.elective == (i >= 40)
+                    && term.related_form.as_deref()
+                        == match term.word.as_str() {
+                            "ве́чный" => Some("ве́чно"),
+                            "иску́сственный" => Some("иску́сственно"),
+                            "ую́тный" => Some("ую́тно"),
+                            _ => None,
+                        }
+                    && words
+                        .topics
+                        .iter()
+                        .any(|t| t.id == term.topic && t.printed_page == term.printed_page)
+                    && graph
+                        .topics
+                        .get(&term.topic)
+                        .is_some_and(|t| t.aliases.contains(&term.word))
+            }),
+        "invalid Russia lesson vocabulary"
+    );
+    let count = placements.len();
+    check_russian_textbook_placements(graph, &book, SOURCE, placements)?;
+    Ok(RussianSeniorLessonCoverage {
+        placements: count,
+        listening,
+        exercises,
+        words: terms.len(),
+        elective_words: terms.iter().filter(|t| t.elective).count(),
     })
 }
 
