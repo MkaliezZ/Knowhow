@@ -1,15 +1,74 @@
 # 人教版高中化学逐节选练
 
-五册教材共有 60 个编号小节。现已逐页核对目录和小节起页。《物质结构与性质》的 9 节可以选择具体活动，依次完成该活动的基础题和迁移题。其余四册已有按章节和知识点筛选的入口，51 节待编排本版定向题组。表中按教材编号小节计数，整理与提升、实验活动和附录另行核对。
+五册的 60 个编号小节均可选到本节的基础题和迁移题。181 项活动定位到 165 个印刷页，共用到 362 道不同的诊断题。学习页可按学段、年级、学科、教材版本和册次筛选，再在章节栏中选择活动。
 
-| 教材目录 | 编号小节 | 已接入定向选练的小节 | 选练活动 |
-| --- | ---: | ---: | ---: |
-| [必修第一册](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=5) | 11 | 0 | 0 |
-| [必修第二册](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=4) | 12 | 0 | 0 |
-| [选择性必修1 化学反应原理](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=4) | 13 | 0 | 0 |
-| [选择性必修2 物质结构与性质](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=4) | 9 | 9 | 41 |
-| [选择性必修3 有机化学基础](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=4) | 15 | 0 | 0 |
-| **合计** | **60** | **9** | **41** |
+| 教材目录 | 编号小节 | 选练活动 | 活动所引印刷页数 | 目录另列的整理与提升 | 目录另列的实验活动 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [必修第一册](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=5) | 11 | 32 | 31 | 4 | 3 |
+| [必修第二册](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=4) | 12 | 34 | 30 | 4 | 6 |
+| [选择性必修1 化学反应原理](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=4) | 13 | 36 | 32 | 4 | 5 |
+| [选择性必修2 物质结构与性质](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=4) | 9 | 41 | 36 | 3 | 1 |
+| [选择性必修3 有机化学基础](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=4) | 15 | 38 | 36 | 5 | 3 |
+| **合计** | **60** | **181** | **165** | **20** | **18** |
+
+目录中另列的 20 处「整理与提升」、18 项实验活动及书末附录仍需逐项核对。实验的课堂观察与表现记录另有入口。 [化学实验及项目记录](../practice/chemistry-experiments.md)
+
+## 必修第一册
+
+在学习页选择高一、化学、人教版（2017课标）和本册。下表给出每节起页及可单独选择的活动。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5cd19072-e40d-4a73-8580-7b7ada5d4005&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 章与节（印刷起页） | 活动与印刷页 |
+| --- | --- |
+| 第一章 物质及其变化 · 第一节 物质的分类及转化（6 页） | [用分类树和交叉分类核对物质的归属（7 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=12)、[用分散质粒子尺度区分溶液、胶体和浊液（8 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=13)、[用光路对照解释丁达尔效应并排查背景光（9 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=14) |
+| 第一章 物质及其变化 · 第二节 离子反应（14 页） | [根据自由移动离子的来源判断常见电解质与非电解质（16 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=21)、[写常见电解质电离式并核对粒子数和电荷（16 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=21)、[从全离子式删去旁观离子并核对净离子式（18 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=23) |
+| 第一章 物质及其变化 · 第三节 氧化还原反应（22 页） | [按总化合价与粒子电荷求氧化数（22 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=27)、[逐个追踪化合价判断反应是否属于氧化还原（23 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=28)、[由电子转移方向识别氧化剂、还原剂及其产物（25 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=30) |
+| 第二章 海水中的重要元素——钠和氯 · 第一节 钠及其化合物（34 页） | [用不同转化记录辨认碳酸钠和碳酸氢钠（39 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=44)、[用参比和空白解读焰色记录中的钠、钾信号（41 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=46) |
+| 第二章 海水中的重要元素——钠和氯 · 第二节 氯及其化合物（44 页） | [用化学式区分氯单质、氯离子和含氯含氧粒子（50 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=55)、[用沉淀和干扰对照判读氯离子检验（49 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=54) |
+| 第二章 海水中的重要元素——钠和氯 · 第三节 物质的量（53 页） | [先明确计数对象，再由化学式换算物质的量（54 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=59)、[从样品质量到物质的量，再按方程式联算产物（55 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=60)、[按温度和压强选择气体摩尔体积再求物质的量（57 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=62)、[以最终溶液体积计算指定溶质的物质的量浓度（58 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=63)、[用溶质 mol 数守恒计算定容稀释（60 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=65) |
+| 第三章 铁 金属材料 · 第一节 铁及其化合物（68 页） | [用组成和价态证据区分常见的铁氧化物（71 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=76)、[从时间序列和对照辨认铁的氢氧化物转化（72 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=77)、[用参照显色和独立转换记录识别 Fe³⁺（73 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=78) |
+| 第三章 铁 金属材料 · 第二节 金属材料（78 页） | [按使用要求比较纯金属和合金的实测性能（78 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=83)、[按各批实际质量计算混合后合金的成分（80 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=85)、[按单位质量承载及耐蚀要求比较工程合金（83 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=88) |
+| 第四章 物质结构 元素周期律 · 第一节 原子结构与元素周期表（92 页） | [按周期表单元格核对符号、原子序数和相对原子质量（92 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=97)、[用同位素组成解释相对原子质量为什么常见小数（97 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=102)、[由电子层数和常见最外层计数推断周期与主族（95 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=100) |
+| 第四章 物质结构 元素周期律 · 第二节 元素周期律（107 页） | [用同周期或同主族条件解释原子半径的递变（110 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=115)、[用给定证据比较同周期元素的金属性与非金属性（109 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=114) |
+| 第四章 物质结构 元素周期律 · 第三节 化学键（113 页） | [用异号离子间的作用和电中性解释离子键（113 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=118)、[从电子式区分共价键的共享电子对和未成键电子（114 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=119)、[在含多原子离子的盐中区分离子间作用和离子内部共价键（115 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=120) |
+
+## 必修第二册
+
+在学习页选择高一、化学、人教版（2017课标）和本册。下表给出每节起页及可单独选择的活动。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07f7d663-a867-4eb6-ad39-03b55dbd4a65&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 章与节（印刷起页） | 活动与印刷页 |
+| --- | --- |
+| 第五章 化工生产中的重要非金属元素 · 第一节 硫及其化合物（2 页） | [按硫的物质类别与价态读含硫物质的转化图（7 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=12)、[用硫元素收支区分跨界迁移和区内形态变化（8 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=13) |
+| 第五章 化工生产中的重要非金属元素 · 第二节 氮及其化合物（11 页） | [用含氮物质的身份判定氮的固定（11 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=16)、[沿监测记录区分氮氧化物来源、价态转化与二次污染（17 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=22) |
+| 第五章 化工生产中的重要非金属元素 · 第三节 无机非金属材料（19 页） | [用组成与性能区分硅单质、二氧化硅及硅酸盐材料（21 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=26)、[按任务条件比较玻璃、陶瓷、水泥及新型无机非金属材料（23 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=28) |
+| 第六章 化学反应与能量 · 第一节 化学反应与能量变化（32 页） | [用温度记录和对照识别化学变化中的能量转移（32 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=37)、[分清断键吸能、成键放能与反应净热效应（33 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=38)、[由电极上的氧化和还原判断原电池极性与电子方向（37 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=42)、[按实际负载下的电量记录比较化学电源的有效输出（39 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=44) |
+| 第六章 化学反应与能量 · 第二节 化学反应的速率与限度（42 页） | [用指定物质的浓度变化和时间窗求平均反应速率（43 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=48)、[由正逆速率与组成稳定辨认可逆反应的动态平衡（47 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=52)、[用达到平台的时间和平台高度分开评价快慢与限度（49 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=54) |
+| 第七章 有机化合物 · 第一节 认识有机化合物（60 页） | [从碳的成键数读有机物的连接式并补足隐含氢（61 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=66)、[用元素清单和连接关系辨认同分异构体（63 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=68)、[从链状饱和烃的碳骨架推导烷烃通式（63 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=68) |
+| 第七章 有机化合物 · 第二节 乙烯与有机高分子材料（67 页） | [沿乙烯双键追踪加成前后的两个连接位置（68 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=73)、[由乙烯单体写聚乙烯重复结构并区分链端（69 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=74)、[区分合成高分子与制品成形的证据（72 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=77) |
+| 第七章 有机化合物 · 第三节 乙醇与乙酸（77 页） | [识别乙醇羟基并追踪其氧化中的两碳骨架（79 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=84)、[由羧基识别乙酸并读出与碱或碳酸盐反应的产物（79 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=84)、[用完整原子账辨认乙酸乙酯的酯键和酯化产物（80 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=85) |
+| 第七章 有机化合物 · 第四节 基本营养物质（83 页） | [沿消化和缓慢氧化追踪营养物质的变化（83 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=88)、[按糖单元数与水解产物区分葡萄糖、糖二聚体和淀粉（83 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=88)、[用结构层次和产物证据区分蛋白质变性与水解（86 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=91) |
+| 第八章 化学与可持续发展 · 第一节 自然资源的开发利用（98 页） | [用形成和补给时标判断煤、石油、天然气的资源属性（102 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=107)、[用进料与产品的分子清单区分石油分馏和裂化（103 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=108)、[按出水与浓缩物流区分海水淡化和资源回收目标（100 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=105) |
+| 第八章 化学与可持续发展 · 第二节 化学品的合理使用（107 页） | [按氮磷钾来源与含量核对肥料标签和用途（107 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=112)、[用食品性质的对照指标区分常见添加剂功能（113 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=118)、[按食品类别与统一单位核对添加剂使用记录（114 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=119) |
+| 第八章 化学与可持续发展 · 第三节 环境保护与绿色化学（117 页） | [用物料衡算比较污染源头减量和末端治理（120 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=125)、[沿废水净化流程追踪污染物进入出水、污泥或生成物（118 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=123)、[由配平方程式比较原子利用率和实际产率（120 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=125) |
+
+## 选择性必修1 化学反应原理
+
+在学习页选择高二、化学、人教版（2017课标）和本册。下表给出每节起页及可单独选择的活动。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3502fe81-b23e-4f68-aa3d-7921e7932ec9&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 章与节（印刷起页） | 活动与印刷页 |
+| --- | --- |
+| 第一章 化学反应的热效应 · 第一节 反应热（4 页） | [选定反应体系边界后分别记热、功和内能变化（4 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=9)、[用规定的温压和符号解读反应焓变（6 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=11)、[随热化学方程式的倍乘和反向改写焓变（9 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=14)、[用量热模型估算反应热并核对每份反应口径（5 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=10) |
+| 第一章 化学反应的热效应 · 第二节 反应热的计算（14 页） | [用盖斯定律组合反应式并逐项消去相同物态的粒子（15 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=20)、[判断给出的焓变数据能否唯一确定目标焓变（17 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=22) |
+| 第二章 化学反应速率与化学平衡 · 第一节 化学反应速率（24 页） | [按配平系数换算同一反应中不同物质的速率（25 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=30)、[用已校准的可观测信号推算指定物种的速率（26 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=31) |
+| 第二章 化学反应速率与化学平衡 · 第二节 化学平衡（32 页） | [用计量指数和参与相写浓度平衡常数（34 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=39)、[化学方程式反向或倍乘时换算平衡常数（34 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=39)、[用初始量、反应变化量和平衡量解算转化率（36 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=41)、[用同温的浓度商和平衡常数判断净反应方向（35 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=40) |
+| 第二章 化学反应速率与化学平衡 · 第三节 化学反应的方向（43 页） | [用聚集状态和粒子分布判断熵变趋势（44 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=49)、[按 ΔH－TΔS 判断指定条件下的反应趋势（45 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=50) |
+| 第二章 化学反应速率与化学平衡 · 第四节 化学反应的调控（46 页） | [用达到平台的时间和平台高度分开评价快慢与限度（46 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=51)、[在同一产量任务下综合比较速率、限度和能耗（49 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=54) |
+| 第三章 水溶液中的离子反应与平衡 · 第一节 电离平衡（58 页） | [在同浓度条件下用微粒比例区分强弱电解质（59 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=64)、[用平衡浓度求弱酸电离常数并比较给质子倾向（60 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=65)、[按每次失去一个质子读取多元弱酸的分步电离（60 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=65) |
+| 第三章 水溶液中的离子反应与平衡 · 第二节 水的电离和溶液的pH（63 页） | [用温度对应的水离子积判断溶液是否中性（64 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=69)、[用十进对数在 pH 与氢离子浓度之间换算（65 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=70)、[用滴定体积、等量点和重复数据核验强酸强碱滴定（67 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=72) |
+| 第三章 水溶液中的离子反应与平衡 · 第三节 盐类的水解（71 页） | [沿盐的离子组成判断哪些粒子水解以及水样酸碱性（73 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=78)、[用水解平衡解释外加酸碱和稀释的效应（76 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=81)、[用电荷守恒和组分守恒核对盐溶液中的各粒子（74 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=79) |
+| 第三章 水溶液中的离子反应与平衡 · 第四节 沉淀溶解平衡（79 页） | [由溶度积求纯水中的摩尔溶解度并检查计量（80 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=85)、[用混合后离子积与溶度积判定沉淀或溶解趋势（81 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=86)、[看共有离子与离子消耗如何改变沉淀平衡（81 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=86) |
+| 第四章 化学反应与电能 · 第一节 原电池（96 页） | [在原电池图中分开追踪外电路电子和电解质中的离子（97 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=102)、[按电极是否参与反应解释两极的质量变化（97 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=102)、[按放电与充电的反应方向辨认一次和二次电池（99 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=104) |
+| 第四章 化学反应与电能 · 第二节 电解池（104 页） | [在电解池中用外电源连接和电极反应判断极性（104 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=109)、[沿电解精炼的三类物流核对金属转移与杂质去向（108 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=113) |
+| 第四章 化学反应与电能 · 第三节 金属的腐蚀与防护（111 页） | [从成对锈蚀记录识别水、氧及环境因素的作用（111 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=116)、[按阻隔和电子供应原理区分三类防腐方式（113 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=118)、[用局部电偶方向解释金属镀层破损后的差异（114 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=119) |
 
 ## 物质结构与性质
 
@@ -26,3 +85,25 @@
 | [第三章 晶体结构与性质 · 第二节 分子晶体与共价晶体](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=81) | [从能否划出完整分子区分分子晶体和共价晶体（81 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=84)、[按被削弱的相互作用区分晶体熔化与化学分解（78 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=81)、[用开放的氢键排列解释冰和液水的密度差（79 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=82)、[用层内与层间作用解释层状固体的方向差异（83 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=86) |
 | [第三章 晶体结构与性质 · 第三节 金属晶体与离子晶体](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=89) | [用离域电子解释金属键与金属晶体导电（86 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=89)、[用层移后邻接和相互作用解释金属延展与离子晶体脆性（87 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=90)、[按离子是否可移动解释固态、熔融和溶解时的导电差别（89 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=92)、[按最近异号邻居判断离子晶体配位数（87 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=90) |
 | [第三章 晶体结构与性质 · 第四节 配合物与超分子](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=98) | [用给体电子对与受体位置辨认配位键（95 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=98)、[按直接连接的配位原子数计算配位数（96 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=99)、[按括号内中心与配体核验配离子电荷和外界离子（96 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=99)、[用孔腔尺寸和多处作用检验超分子的主客体识别（98 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=101) |
+
+## 选择性必修3 有机化学基础
+
+在学习页选择高三、化学、人教版（2017课标）和本册。下表给出每节起页及可单独选择的活动。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c561d8ee-7c06-4cb1-9a4d-e34036f02d53&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 章与节（印刷起页） | 活动与印刷页 |
+| --- | --- |
+| 第一章 有机化合物的结构特点与研究方法 · 第一节 有机化合物的结构特点（4 页） | [从邻接环境识别多官能团并避免重复计数（5 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=10)、[从键线式顶点和端点恢复碳及隐含氢（10 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=15)、[用骨架反向和等价位置去除同分异构体的重复写法（10 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=15) |
+| 第一章 有机化合物的结构特点与研究方法 · 第二节 研究有机化合物的一般方法（13 页） | [把元素含量换成物质的量并求最简式（16 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=21)、[用可靠的分子相对质量将最简式换成分子式（17 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=22)、[用红外特征带筛选官能团并保留连接候选（19 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=24)、[由氢核磁的信号组数和积分比核验氢环境（20 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=25)、[结合电荷数解释质谱峰的质荷比（18 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=23) |
+| 第二章 烃 · 第一节 烷烃（28 页） | [按母体、编号和取代基写简单有机物名称（31 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=36)、[按同系规模和支链比较烷烃的沸点数据（30 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=35) |
+| 第二章 烃 · 第二节 烯烃 炔烃（34 页） | [由双键两端各自的基团判断顺反异构（35 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=40)、[按缺氢量核对环和多重键的可能组合（34 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=39) |
+| 第二章 烃 · 第三节 芳香烃（43 页） | [用键长与等价位置解释苯环的离域结构（43 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=48) |
+| 第三章 烃的衍生物 · 第一节 卤代烃（54 页） | [用组成和离子证据区分碳卤键与游离卤离子（54 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=59) |
+| 第三章 烃的衍生物 · 第二节 醇 酚（59 页） | [按氧的邻接区分醇、醚和酚的结构与相互作用（59 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=64)、[数羟基所连碳的碳近邻判断醇的初级氧化产物（62 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=67) |
+| 第三章 烃的衍生物 · 第三节 醛 酮（68 页） | [用对照记录在给定候选中区分醛与酮（68 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=73)、[沿羰基碳核对还原后羟基的位置与碳骨架（71 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=76) |
+| 第三章 烃的衍生物 · 第四节 羧酸 羧酸衍生物（73 页） | [按电离数据和可反应羧基数比较有机酸（73 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=78)、[按酯键端点和酸碱模型追踪酯水解的两部分（78 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=83)、[以羰基碳的直接邻接区分胺、酰胺和酯（81 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=86) |
+| 第三章 烃的衍生物 · 第五节 有机合成（84 页） | [用逐步收率和统一产物口径评价纸面有机路线（89 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=94) |
+| 第四章 生物大分子 · 第一节 糖类（102 页） | [用开链和平衡环状模型解释葡萄糖的结构证据（104 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=109)、[用葡萄糖单元的连法解释淀粉和纤维素性质差异（108 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=113)、[结合底物与产物两项证据判断淀粉水解进程（111 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=116) |
+| 第四章 生物大分子 · 第二节 蛋白质（112 页） | [从氨基与羧基跟踪氨基酸不同酸碱条件下的粒子形态（113 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=118)、[从羰基与氮的连接读取肽键、残基和链方向（114 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=119)、[用不同层次的证据区分蛋白质序列、折叠和亚基组合（115 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=120) |
+| 第四章 生物大分子 · 第三节 核酸（122 页） | [按糖、磷酸和碱基区分核苷酸的组成层次（123 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=128)、[用糖、典型碱基和聚集形式比较 DNA 和 RNA（123 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=128)、[用互补配对和两类连接解释 DNA 的双链模型（124 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=129) |
+| 第五章 合成高分子 · 第一节 合成高分子的基本方法（132 页） | [把取代烯烃的原子映射到加聚物主链和侧基（132 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=137)、[用链节连接与小分子副产物账区分加聚和缩聚（133 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=138)、[按单体连接数核对线性缩聚的端基和副产物（134 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=139) |
+| 第五章 合成高分子 · 第二节 高分子材料（136 页） | [区分合成高分子与制品成形的证据（136 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=141)、[用拉伸和卸载数据解释橡胶链段取向与回弹（144 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=149)、[用链取向和同口径拉伸数据比较合成纤维（142 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=147)、[用选择透过和通量评价高分子膜的任务表现（148 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=153) |
