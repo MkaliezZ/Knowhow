@@ -328,12 +328,20 @@ async fn main() -> Result<()> {
                 russian_senior_required1.appendix_placements,
             );
             println!(
-                "人教版高中俄语必修第二册前 {} 课：{} 个选练入口、{} 个听辨入口、{} 组活动和 {} 个词项",
+                "人教版高中俄语必修第二册正文 {} 课：{} 个选练入口、{} 个听辨入口、{} 组活动和 {} 个词项",
                 russian_senior_required2.lessons,
                 russian_senior_required2.placements,
                 russian_senior_required2.listening,
                 russian_senior_required2.exercises,
                 russian_senior_required2.words,
+            );
+            println!(
+                "人教版高中俄语必修第二册附录：{} 个字母词表词头、{} 个附列词形、{} 条主题词表记录、{} 个数词和 {} 个选练入口",
+                russian_senior_required2.alphabetical_words,
+                russian_senior_required2.alphabetical_forms,
+                russian_senior_required2.thematic_entries,
+                russian_senior_required2.numeral_entries,
+                russian_senior_required2.appendix_placements,
             );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"

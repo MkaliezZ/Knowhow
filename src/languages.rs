@@ -564,6 +564,11 @@ pub struct RussianSeniorRequired2Coverage {
     pub listening: usize,
     pub exercises: usize,
     pub words: usize,
+    pub appendix_placements: usize,
+    pub alphabetical_words: usize,
+    pub alphabetical_forms: usize,
+    pub thematic_entries: usize,
+    pub numeral_entries: usize,
 }
 
 struct RussianSeniorBookSource {
@@ -4094,10 +4099,6 @@ fn check_russian_senior_required1_themes(sections: &[RussianTextbookSection]) ->
         ),
         ("人与自然 · 生态环境", [90, 91], [2, 25], [24, 2, 1], 7),
     ];
-    ensure!(
-        sections.len() == themes.len(),
-        "incomplete senior Russian thematic glossary"
-    );
     let examples = [
         (88, "Ми́ша высо́кого ро́ста."),
         (89, "Па́пе испо́лнилось 40 лет."),
@@ -4107,8 +4108,23 @@ fn check_russian_senior_required1_themes(sections: &[RussianTextbookSection]) ->
         (90, "Раздели́тесь на гру́ппы."),
         (91, "Береги́те приро́ду!"),
     ];
+    check_russian_senior_themes(sections, &themes, &examples)
+}
+
+// Section, printed page range, row counts by page and kind, and starred rows.
+type RussianSeniorThemeLayout = (&'static str, [u16; 2], [usize; 2], [usize; 3], usize);
+
+fn check_russian_senior_themes(
+    sections: &[RussianTextbookSection],
+    themes: &[RussianSeniorThemeLayout],
+    examples: &[(u16, &str)],
+) -> Result<()> {
+    ensure!(
+        sections.len() == themes.len(),
+        "incomplete senior Russian thematic glossary"
+    );
     let mut actual_examples = Vec::new();
-    for (section, (label, pages, page_counts, kinds, stars)) in sections.iter().zip(themes) {
+    for (section, &(label, pages, page_counts, kinds, stars)) in sections.iter().zip(themes) {
         check_russian_appendix_section(section, &format!("主题词表 · {label}"), "主题词表", pages)?;
         let mut starred = 0;
         let mut by_kind = [0; 3];
@@ -4137,6 +4153,7 @@ fn check_russian_senior_required1_themes(sections: &[RussianTextbookSection]) ->
         }
         ensure!(
             section.appendix_vocabulary.is_empty()
+                && section.numerals.is_empty()
                 && by_page == page_counts
                 && by_kind == kinds
                 && starred == stars
@@ -4204,15 +4221,14 @@ pub fn check_russian_senior_required2(graph: &Catalog) -> Result<RussianSeniorRe
             image_stamp: "1787291658476",
             platform_page_count: 126,
         },
-        108,
+        117,
     )?;
-    let lessons = book
+    let lesson_size = RUSSIAN_SENIOR_SECTION_LABELS.len();
+    let (body, appendices) = book
         .sections
-        .chunks_exact(RUSSIAN_SENIOR_SECTION_LABELS.len());
-    ensure!(
-        lessons.len() == 5 && lessons.remainder().is_empty(),
-        "missing Russian senior required volume 2 lesson sections"
-    );
+        .split_at_checked(5 * lesson_size)
+        .context("missing Russian senior required volume 2 lesson sections")?;
+    let lessons = body.chunks_exact(lesson_size);
     let mut lesson_sections = lessons.clone();
     let first = lesson_sections.next().expect("verified first lesson");
     let second = lesson_sections.next().expect("verified second lesson");
@@ -4246,22 +4262,210 @@ pub fn check_russian_senior_required2(graph: &Catalog) -> Result<RussianSeniorRe
         );
         listening += lesson_listening;
     }
+    let [glossary, themes @ .., numerals] = appendices else {
+        anyhow::bail!("missing Russian senior required volume 2 appendices");
+    };
+    let alphabetical_forms = check_russian_senior_required2_glossary(body, glossary)?;
+    check_russian_senior_themes(
+        themes,
+        &[
+            ("人与自我 · 朋友", [113, 114], [4, 33], [37, 0, 0], 6),
+            ("人与社会 · 媒体、网络", [114, 115], [23, 1], [20, 3, 1], 6),
+            ("人与社会 · 传统、习俗", [115, 115], [33, 0], [31, 1, 1], 10),
+            ("人与社会 · 餐饮", [115, 116], [20, 50], [63, 6, 1], 0),
+            ("人与自然 · 动物", [116, 117], [7, 10], [17, 0, 0], 1),
+        ],
+        &[
+            (114, "Но́мер моби́льного телефо́на измени́лся."),
+            (115, "Пусть но́вый год принесёт тебе́ мно́го сча́стья!"),
+            (116, "Ку́шайте на здоро́вье!"),
+        ],
+    )?;
+    check_russian_senior_required2_numerals(numerals)?;
+    for section in appendices {
+        let (_, listening) =
+            check_russian_textbook_topics(graph, &book, section, 10, &mut placements)?;
+        ensure!(
+            listening == 0,
+            "unexpected listening entry in {}",
+            section.chapter
+        );
+    }
     check_russian_textbook_placements(graph, &book, RUSSIAN_SENIOR_REQUIRED2_SOURCE, placements)?;
     Ok(RussianSeniorRequired2Coverage {
         lessons: lessons.len(),
-        placements: book
-            .sections
-            .iter()
-            .map(|section| section.topics.len())
-            .sum(),
+        placements: body.iter().map(|section| section.topics.len()).sum(),
         listening,
         exercises,
-        words: book
-            .sections
+        words: body
             .iter()
             .map(|section| section.lesson_vocabulary.len())
             .sum(),
+        appendix_placements: appendices.iter().map(|section| section.topics.len()).sum(),
+        alphabetical_words: glossary.appendix_vocabulary.len(),
+        alphabetical_forms,
+        thematic_entries: themes
+            .iter()
+            .map(|section| section.thematic_vocabulary.len())
+            .sum(),
+        numeral_entries: numerals.numerals.len(),
     })
+}
+
+fn check_russian_senior_required2_glossary(
+    body: &[RussianTextbookSection],
+    section: &RussianTextbookSection,
+) -> Result<usize> {
+    check_russian_appendix_section(section, "全册词汇表", "全册词汇表", [109, 113])?;
+    let mut lesson_terms: BTreeMap<_, _> = (1_u8..)
+        .zip(body.chunks_exact(RUSSIAN_SENIOR_SECTION_LABELS.len()))
+        .flat_map(|(lesson, sections)| {
+            sections.iter().flat_map(move |section| {
+                section
+                    .lesson_vocabulary
+                    .iter()
+                    .filter(|term| !term.elective)
+                    .map(move |term| (term.topic.as_str(), (lesson, term)))
+            })
+        })
+        .collect();
+    // The printed lesson number and the independently verified body page are distinct.
+    let mut proper_names = BTreeMap::from([
+        ("А́зия", (5, 5, 98)),
+        ("Вели́кая Кита́йская стена́", (4, 4, 71)),
+        ("Герма́ния", (1, 1, 8)),
+        ("Кремль", (3, 3, 58)),
+        ("Междунаро́дный же́нский день", (4, 4, 67)),
+        ("Ма́сленица", (4, 4, 68)),
+        ("Но́вый год", (4, 4, 72)),
+        ("Пра́здник Весны́", (4, 1, 67)),
+        ("Пра́здник Луны́", (4, 4, 72)),
+    ]);
+    let mut related_forms = BTreeMap::from([
+        ("безопа́сный", "безопа́сно"),
+        ("беспла́тный", "беспла́тно"),
+        ("ве́рный", "ве́рно"),
+        ("вре́дный", "вре́дно"),
+        ("вре́менный", "вре́менно"),
+        ("глу́пый", "глу́по"),
+        ("горя́чий", "горячо́"),
+        ("жа́дный", "жа́дно"),
+        ("ли́чный", "ли́чно"),
+        ("обра́тный", "обра́тно"),
+        ("о́стрый", "о́стро"),
+        ("официа́нт", "официа́нтка"),
+        ("ра́достный", "ра́достно"),
+        ("серди́тый", "серди́то"),
+        ("сла́дкий", "сла́дко"),
+        ("удо́бный", "удо́бно"),
+    ]);
+    let mut by_page = BTreeMap::new();
+    let mut placed = BTreeSet::new();
+    let mut forms = 0;
+    for entry in &section.appendix_vocabulary {
+        let word = entry.word.as_str();
+        let (lesson, printed_lesson, lesson_page) = if entry.proper {
+            proper_names
+                .remove(word)
+                .with_context(|| format!("unknown senior Russian glossary proper name {word}"))?
+        } else {
+            let (lesson, term) = lesson_terms.remove(entry.topic.as_str()).with_context(|| {
+                format!("unknown or duplicate senior Russian glossary term {word}")
+            })?;
+            ensure!(
+                term.word == word,
+                "mismatched senior Russian glossary term {word}"
+            );
+            let printed = if word == "догова́риваться/договори́ться" {
+                2
+            } else {
+                lesson
+            };
+            (lesson, printed, term.printed_page)
+        };
+        ensure!(
+            entry.lesson == lesson
+                && entry.printed_lesson == Some(printed_lesson)
+                && entry.lesson_printed_page == lesson_page
+                && !entry.elective
+                && !entry.thematic
+                && entry.starred == matches!(word, "моро́женое" | "по́вар" | "позавчера́")
+                && entry.related_form.as_ref().map(|form| form.form.as_str())
+                    == related_forms.remove(word)
+                && placed.insert((entry.topic.as_str(), entry.printed_page)),
+            "invalid senior Russian glossary entry {word}"
+        );
+        *by_page.entry(entry.printed_page).or_insert(0) += 1;
+        if let Some(form) = &entry.related_form {
+            ensure!(
+                placed.insert((form.topic.as_str(), entry.printed_page)),
+                "duplicate senior Russian glossary form {}",
+                form.form
+            );
+            forms += 1;
+        }
+    }
+    ensure!(
+        lesson_terms.is_empty()
+            && proper_names.is_empty()
+            && related_forms.is_empty()
+            && section.thematic_vocabulary.is_empty()
+            && section.numerals.is_empty()
+            && by_page
+                .into_iter()
+                .eq([(109, 38), (110, 42), (111, 50), (112, 40), (113, 15)])
+            && placed
+                == section
+                    .topics
+                    .iter()
+                    .map(|row| (row.id.as_str(), row.printed_page))
+                    .collect(),
+        "incomplete senior Russian required volume 2 alphabetical glossary"
+    );
+    Ok(forms)
+}
+
+fn check_russian_senior_required2_numerals(section: &RussianTextbookSection) -> Result<()> {
+    const PAGE: u16 = 117;
+    check_russian_appendix_section(section, "基数词与序数词", "数词表", [PAGE, PAGE])?;
+    let first_values = (0..=20).chain((30..=90).step_by(10));
+    let expected = first_values
+        .clone()
+        .chain((100..=1000).step_by(100))
+        .map(|value| ("基数词", value))
+        .chain(first_values.map(|value| ("序数词", value)));
+    let placed: BTreeSet<_> = section
+        .numerals
+        .iter()
+        .map(|row| (row.topic.as_str(), row.printed_page))
+        .collect();
+    ensure!(
+        section.appendix_vocabulary.is_empty()
+            && section.thematic_vocabulary.is_empty()
+            && section
+                .numerals
+                .iter()
+                .map(|row| (row.kind.as_str(), row.value))
+                .eq(expected)
+            && section.numerals.iter().all(|row| {
+                row.printed_page == PAGE
+                    && match (row.kind.as_str(), row.value) {
+                        ("基数词", 0) => row.forms == ["ноль", "нуль"],
+                        ("基数词", 1) => row.forms == ["оди́н", "одна́", "одно́"],
+                        ("基数词", 2) => row.forms == ["два", "две"],
+                        _ => row.forms.len() == 1 && !row.forms[0].trim().is_empty(),
+                    }
+            })
+            && placed.len() == section.numerals.len()
+            && placed
+                == section
+                    .topics
+                    .iter()
+                    .map(|row| (row.id.as_str(), row.printed_page))
+                    .collect(),
+        "incomplete senior Russian required volume 2 numerals"
+    );
+    Ok(())
 }
 
 fn check_russian_senior_required2_lesson1(

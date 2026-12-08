@@ -1,6 +1,6 @@
 # 人教版高中俄语必修第二册逐页对照
 
-人民教育出版社普通高中俄语必修第二册五课正文已接入印刷第 1–108 页，共 1,213 个选练入口。ISBN 为 9787107335952。印刷页加 7 对应国家平台书影页序。目录按「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第二册」选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=904ead74-41d3-4aa6-867f-5c401b0bb52d&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required2.json)
+人民教育出版社普通高中俄语必修第二册已接入印刷第 1–117 页，共 1,661 个选练入口，其中正文 1,213 个、书后附录 448 个。ISBN 为 9787107335952。印刷页加 7 对应国家平台书影页序。目录按「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第二册」选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=904ead74-41d3-4aa6-867f-5c401b0bb52d&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required2.json)
 
 ## 第 1 课 朋友与友谊
 
@@ -75,4 +75,16 @@
 
 饮食情景练习按明确给定的条件转述已知要求，课堂讨论区分饮食信息和治疗主张。菜单改写保留主要食材和配菜之间的区别。《老人与苹果树》保留教材位置，并可查对托尔斯泰的其他版本。 [世界卫生组织流感资料](https://www.who.int/zh/news-room/fact-sheets/detail/influenza-%28seasonal%29) · [托尔斯泰全集第 21 卷](https://tolstoy.ru/online/90/21/)
 
-本册五课正文覆盖印刷第 1–108 页。第 1–42 页使用官方平台预览，第 43–108 页使用核过的同版书影。字母词表在第 109–113 页、主题词表在第 113–117 页，数词表在第 117 页，已核原页，继续逐项接入。 [同版公开阅读目录](https://textbook.synaiv.com/book/904ead74-41d3-4aa6-867f-5c401b0bb52d/)
+## 书后附录
+
+| 印刷页 | 内容与题证 |
+|---|---|
+| [109–113](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/116.jpg) · [专有名词及词表说明](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/120.jpg) | 字母词表 185 个词头，其中 9 个专有名词。16 个附列词形各有题组。176 个普通词头复用课内题组 |
+| [113–114](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/120.jpg) · [114–115](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/121.jpg) · [115–116](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/122.jpg) · [116–117](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/123.jpg) | 主题词表 181 条记录，覆盖朋友、媒体与网络、传统与习俗、餐饮和动物。保留 10 条搭配、3 个例句和用语，以及 23 个课标外星标 |
+| [117](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/124.jpg) | 38 个基数词与 28 个序数词。保留零的两个写法、一的三个单数形式和二的两个性别形式 |
+
+附录有 448 个入口，关联 387 个知识点。232 个沿用已有关联和题组，新增 155 个知识点、310 道题和 161 条图谱关系，其中 10 条跨学科。餐饮中的 ку́рица 用于说鸡肉，动物栏的同形词用于说母鸡。
+
+字母词表的 3 个星标按本书说明表示高中课标要求掌握、曾在初中教材作为选学词出现的词。词表把 догова́риваться/договори́ться 标在第 2 课，课内词表回查至第 3 课第 61 页。Пра́здник Весны́ 印作第 1 课，在第 4 课第 67、72 页可核到用例。两类课号均在对照表保存。
+
+本册覆盖印刷第 1–117 页。第 1–42 页使用官方平台预览，第 43–117 页使用核过的同版书影。原配录音仍待核对。 [同版公开阅读目录](https://textbook.synaiv.com/book/904ead74-41d3-4aa6-867f-5c401b0bb52d/)
