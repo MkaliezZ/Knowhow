@@ -344,14 +344,17 @@ async fn main() -> Result<()> {
                 russian_senior_required2.numeral_entries,
                 russian_senior_required2.appendix_placements,
             );
-            println!(
-                "人教版高中俄语必修第三册第 1 课：{} 个选练入口、{} 个听辨入口、{} 组活动及 {} 个词项（含 {} 个选学词项）",
-                russian_senior_required3.placements,
-                russian_senior_required3.listening,
-                russian_senior_required3.exercises,
-                russian_senior_required3.words,
-                russian_senior_required3.elective_words,
-            );
+            for (index, lesson) in russian_senior_required3.iter().enumerate() {
+                println!(
+                    "人教版高中俄语必修第三册第 {} 课：{} 个选练入口、{} 个听辨入口、{} 组活动及 {} 个词项（含 {} 个选学词项）",
+                    index + 1,
+                    lesson.placements,
+                    lesson.listening,
+                    lesson.exercises,
+                    lesson.words,
+                    lesson.elective_words,
+                );
+            }
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );
