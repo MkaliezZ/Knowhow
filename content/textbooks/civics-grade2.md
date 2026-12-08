@@ -1,0 +1,59 @@
+# 统编版道德与法治二年级上下册逐课对照
+
+二年级道德与法治上下册各 16 课。原先有 15 课缺少课次入口，现已逐课配齐 32 个选练活动、62 道去重题。活动对应 29 个知识点。本次新增 13 个知识点、36 道原创诊断题和 13 条有向关系。
+
+按年级和册次筛选，在“单元”选择下面的活动，先做基础题，再做迁移题。点击表中页码可对照同版教材；在应用中可打开国家平台阅读或取用对应的原页地址。
+
+## 二年级上册
+
+这次补上第 1、2、4、5、7、9、10、11、16 课，并给其余课次逐一指定选题。 [国家中小学智慧教育平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 课次 | 原页活动 |
+| --- | --- |
+| 第1课 假期有收获 | [用一件学会的事介绍假期收获（第 5 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=10) |
+| 第2课 教师节快乐 | [为老师做的具体工作道谢（第 7 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=12) |
+| 第3课 团团圆圆过中秋 | [把中秋节配上相应的习俗（第 9 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=14) |
+| 第4课 欢欢喜喜庆国庆 | [给国庆日配上纪念说明（第 13 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=18) |
+| 第5课 这是我们班 | [从做过的事中找到集体努力（第 21 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=26) |
+| 第6课 班级生活有规则 | [从共同需要提出一条班级规则（第 23 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=28) |
+| 第7课 我是班级值日生 | [按值日职责提供帮助（第 26 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=31) |
+| 第8课 我为班级作贡献 | [找出班级还需要人做的事（第 31 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=36) |
+| 第9课 我爱家乡山和水 | [说清家乡哪一处景物有什么特点（第 34 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=39) |
+| 第10课 家乡物产养育我 | [从产地标签判断家乡物产（第 38 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=43) |
+| 第11课 可亲可敬的家乡人 | [用访问或观察介绍家乡人的贡献（第 43 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=48) |
+| 第12课 家乡新变化 | [用同一地点的前后记录认识变化（第 45 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=50) |
+| 第13课 美丽中国我们的家 | [给国家地图写准确的名称（第 50 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=55) |
+| 第14课 我们都是中国人 | [不同民族共同生活在一个国家（第 54 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=59) |
+| 第15课 红红火火中国年 | [从年俗辨认春节（第 58 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=63) |
+| 第16课 祖国，我为您自豪 | [用事实介绍文化传承和今天的新成就（第 63 页）](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=68) · [另见第 64–65 页](https://jks-ai.bdfz.net/pdf/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6#page=69) |
+
+## 二年级下册
+
+这次补上第 1、3、5、7、13、16 课，并给其余课次逐一指定选题。 [国家中小学智慧教育平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 课次 | 原页活动 |
+| --- | --- |
+| 第1课 身心健康很重要 | [把自己的不舒服或难过告诉合适的大人（第 4 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=9) |
+| 第2课 学做“快乐鸟” | [选一种自己能用的调节办法（第 8 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=13) |
+| 第3课 做个“开心果” | [看见同伴难过，先问再帮（第 10 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=15) |
+| 第4课 坚持才会有收获 | [用练习记录看坚持带来的改变（第 12 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=17) |
+| 第5课 亲近大自然 | [从饭碗追到田间的原料（第 18 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=23) |
+| 第6课 爱护动植物 | [选择能仔细观察又爱护花草的办法（第 21 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=26) |
+| 第7课 小水滴的诉说 | [在哪一步可以把水关小或关掉（第 27 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=32) |
+| 第8课 我是一张纸 | [顺着原料和劳动找纸从哪里来（第 29 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=34) |
+| 第9课 勤俭传家好 | [按需要取用材料和食物（第 35 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=40) |
+| 第10课 诚信贵如金 | [有变动时怎样守约（第 38 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=43) |
+| 第11课 少年当自强 | [用行动辨认遇到困难后的坚持（第 40 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=45) |
+| 第12课 见贤要思齐 | [找出榜样身上自己可以学的一点（第 44 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=49) |
+| 第13课 每个人都有梦想 | [找到梦想从哪件事开始（第 48 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=53) |
+| 第14课 我们共同的梦想 | [一个人的梦想能给谁带来好处（第 52 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=57) |
+| 第15课 梦想接力棒 | [用人物事迹讲清不同的贡献（第 54 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=59) · [另见第 55 页](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=60) |
+| 第16课 实现梦想从现在做起 | [把想学的本领写成可做的第一步（第 61 页）](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=66) |
+
+## 从教材回到生活
+
+上册第 9 课从家乡景物练习记录观察地点，第 10 课继续分清在哪里看到商品、在哪里生产。下册第 5 课把日用品沿着原料和人的劳动往回追，第 7 课转向自己的日常用水。两条路径都连到小学科学。
+
+课堂上可以带两张商品标签，让同学指出产地信息，给信息不足的样本留一个待查问题。节水任务可以观察清扫时哪一步用水、哪一步可以关水，并把建议交给下一组试用。教师可以记录学生怎样使用证据和调整办法。 [课堂观察任务](../practice/civics-inquiry.md)
+
+本表核对两册目录和所列教材活动。各课其余活动、三年级起各册以及学生现场表现继续按课程和实践清单核对。 [义务教育教学用书目录](https://www.moe.gov.cn/srcsite/A26/s8001/202408/W020250418502592948423.pdf#page=1) · [课标逐项题证](../standards/civics.json)

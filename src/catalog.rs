@@ -1478,10 +1478,11 @@ mod tests {
     use super::*;
 
     #[test]
-    fn grade_one_civics_lessons_offer_exercises_on_the_correct_printed_pages() {
+    fn first_stage_civics_lessons_offer_exercises_on_the_correct_printed_pages() {
         let graph = Catalog::embedded().unwrap();
-        for (volume, book_id, starts) in [
+        for (grade, volume, book_id, starts) in [
             (
+                1,
                 "一年级上册",
                 "bdc00134-465d-454b-a541-dcd0cec4d86e",
                 [
@@ -1489,10 +1490,27 @@ mod tests {
                 ],
             ),
             (
+                1,
                 "一年级下册",
                 "1e04e52e-41df-4689-b12a-f3b7315a4243",
                 [
                     2, 6, 10, 14, 18, 22, 26, 30, 34, 38, 41, 45, 50, 54, 57, 60, 63,
+                ],
+            ),
+            (
+                2,
+                "二年级上册",
+                "cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6",
+                [
+                    2, 6, 9, 13, 18, 22, 26, 29, 34, 38, 41, 45, 50, 54, 58, 62, 66,
+                ],
+            ),
+            (
+                2,
+                "二年级下册",
+                "9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07",
+                [
+                    2, 5, 9, 12, 16, 20, 24, 28, 32, 36, 39, 42, 46, 50, 54, 58, 62,
                 ],
             ),
         ] {
@@ -1526,7 +1544,7 @@ mod tests {
                         printed < starts[lesson],
                         "{volume} {unit} 印刷第 {printed} 页"
                     );
-                    assert_eq!(entry.grade, Some(1));
+                    assert_eq!(entry.grade, Some(grade));
                     assert!(entry.location.contains(&format!("印刷第 {printed} 页")));
                     let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
                         panic!("{volume} {unit} 缺少基础题或迁移题");
