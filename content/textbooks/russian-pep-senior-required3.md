@@ -1,6 +1,6 @@
 # 人教版高中俄语必修第三册逐页对照
 
-已登记第 1–2 课印刷第 1–38 页，共 455 个选练入口。教材 ISBN 为 9787107340116，印刷页加 7 对应国家平台预览序号。可在「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第三册」按栏目选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3d3ad398-f5e8-4344-a2de-ee7b2e496973&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required3.json) · [高一年级用书参照](https://www.jining.gov.cn/art/2024/5/17/art_90590_2870699.html)
+已登记第 1–3 课印刷第 1–63 页，共 706 个选练入口。教材 ISBN 为 9787107340116，印刷页加 7 对应国家平台预览序号。可在「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第三册」按栏目选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3d3ad398-f5e8-4344-a2de-ee7b2e496973&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required3.json) · [高一年级用书参照](https://www.jining.gov.cn/art/2024/5/17/art_90590_2870699.html)
 
 ## 第 1 课 职业选择
 
@@ -38,4 +38,24 @@
 
 第 35 页影视插图的版本待考，小说另附图书馆书目。第 36–37 页按教材保留《Два дру́га》题名，并链接题为《Два товарища》的托尔斯泰文本供对读。 [俄罗斯国立图书馆小说书目](https://search.rsl.ru/ru/record/01001074143) · [托尔斯泰文本](https://rvb.ru/tolstoy/01text/vol_10/01text/0213.htm)
 
-第 3 课「Вы лю́бите путеше́ствовать?」从印刷第 39 页开始。后续课次起页为第 64、87 页。 [教材目录预览](https://v1.ykt.cbern.com.cn/65/document/0f200dd49af811ec9c6bfa20200f090a/pdf.pdf#page=5)
+## 第 3 课 旅行
+
+| 印刷页 | 内容与题证 |
+|---|---|
+| [39](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/46.jpg) | 从旅行叙事提取地点、目的地和去返方式，说明选择交通工具的条件 |
+| [40–41](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/47.jpg) · [街头问答续页与语法](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/48.jpg) | 两轮街头问答共 17 个留白，另有 4 项课前准备。用是否同主体判断 что́бы 后的形态 |
+| [42–44](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/49.jpg) · [配对和例图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/50.jpg) · [运动动词表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/51.jpg) | 6 个场景各练同主体与异主体，6 组目的与行动配对，4 幅图各练两种目的。按交通工具及路线区分运动动词 |
+| [45–47](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/52.jpg) · [交通插图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/53.jpg) · [信息表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/54.jpg) | 4 组去返路线、4 幅乘车乘船等对应图、6 个旅行目的与交通选择及 6 行旅行信息 |
+| [48–50](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/55.jpg) · [听辨与理解](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/56.jpg) · [旅游分类](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/57.jpg) | 口头赛、5 人主对话、3 个听辨话轮、8 个理解分项和 7 类旅游 |
+| [51–53](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/58.jpg) · [阅读与调研](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/59.jpg) · [邀请答语](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/60.jpg) | 登记第 50–51 页共 4 张广告，按去程、换乘、住宿和价格读旅社电话，区分文章偏好与本班调查，练习 8 条答语。歌曲登记题名和主题 |
+| [54–58](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/61.jpg) · [《两个兄弟》](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/62.jpg) · [讨论与续写](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/64.jpg) · [图文资料](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/65.jpg) | 7 个 удава́ться/уда́ться 选填、3 个各列两条理由的情景、7 条课文边注。阅读题保留 6 空、4 个选择、5 个事实题、人物判断、讨论及续写 |
+| [58–61 选学](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/66.jpg) · [笑话与叙事](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/67.jpg) · [看图转述](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/68.jpg) | 7 个目的句选填、8 个转换、5 个祖孙对话留白、4 幅图的听辨、两则笑话、《三个学生》和 5 格误车故事 |
+| [62–63](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/69.jpg) · [选学词](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/70.jpg) | 35 个普通词头、9 个选学词头、3 个附列副词及 37 个书列动词变位 |
+
+本课有 251 个选练入口，关联 251 个知识点和 502 道去重诊断题。新增 250 个知识点和 500 道题，其中 243 道可输入答案。1 个词头沿用已有题组。7 个听辨入口配 14 段原创合成录音。出版社原配音频待核，访谈、口头赛和自由续写需现场评价。
+
+新增 257 条图谱关系，其中 5 条跨学科。学生可以用数学里的时刻差核对到站后距发车的时间，用语文的信息整理方法区别文章与班级调查，用地理的相对位置认识伏尔加河。
+
+第 39–42 页使用公开元数据索引的原页，第 43–63 页回查国家平台同版书影。《Два бра́та》按教材记录改写署名，另附托尔斯泰文集中的原作。 [托尔斯泰《两个兄弟》](https://rvb.ru/tolstoy/01text/vol_10/01text/0149.htm)
+
+第 4 课从印刷第 64 页开始，第 87 页起为总复习。 [教材目录预览](https://v1.ykt.cbern.com.cn/65/document/0f200dd49af811ec9c6bfa20200f090a/pdf.pdf#page=5)

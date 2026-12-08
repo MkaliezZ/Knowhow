@@ -4481,7 +4481,7 @@ fn check_russian_senior_required2_numerals(section: &RussianTextbookSection) -> 
     Ok(())
 }
 
-pub fn check_russian_senior_required3(graph: &Catalog) -> Result<[RussianSeniorLessonCoverage; 2]> {
+pub fn check_russian_senior_required3(graph: &Catalog) -> Result<[RussianSeniorLessonCoverage; 3]> {
     let book: RussianTextbook = serde_json::from_str(RUSSIAN_SENIOR_REQUIRED3_GUIDANCE)?;
     check_russian_senior_source(
         graph,
@@ -4494,17 +4494,21 @@ pub fn check_russian_senior_required3(graph: &Catalog) -> Result<[RussianSeniorL
             image_stamp: "1787291659201",
             platform_page_count: 130,
         },
-        38,
+        63,
     )?;
-    let (first, second) = book
+    let (first, remaining) = book
         .sections
         .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
         .context("missing Russian senior required volume 3 lesson sections")?;
+    let (second, third) = remaining
+        .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
+        .context("missing Russian senior required volume 3 lesson 3 sections")?;
     let mut placements = BTreeSet::new();
     let first = check_russian_senior_required3_lesson1(graph, &book, first, &mut placements)?;
     let second = check_russian_senior_required3_lesson2(graph, &book, second, &mut placements)?;
+    let third = check_russian_senior_required3_lesson3(graph, &book, third, &mut placements)?;
     check_russian_textbook_placements(graph, &book, RUSSIAN_SENIOR_REQUIRED3_SOURCE, placements)?;
-    Ok([first, second])
+    Ok([first, second, third])
 }
 
 fn check_russian_senior_required3_lesson1<'a>(
@@ -4832,6 +4836,287 @@ fn check_russian_senior_required3_lesson2<'a>(
             .filter(|term| term.elective)
             .count(),
     })
+}
+
+fn check_russian_senior_required3_lesson3<'a>(
+    graph: &'a Catalog,
+    book: &'a RussianTextbook,
+    sections: &'a [RussianTextbookSection],
+    placements: &mut RussianPlacements<'a>,
+) -> Result<RussianSeniorLessonCoverage> {
+    check_russian_senior_lesson_sections(
+        sections,
+        "Уро́к 3 · Вы лю́бите путеше́ствовать?",
+        "第 3 课 · 旅行",
+        [[39, 39], [40, 41], [41, 53], [54, 58], [58, 61], [62, 63]],
+    )?;
+    let [intro, prep, class, reading, optional, vocabulary] = sections else {
+        anyhow::bail!("missing Russian senior required volume 3 lesson 3 sections");
+    };
+    let exercises = check_russian_senior_activities([
+        (
+            prep,
+            &prep.before_class,
+            &[
+                (40, &[], None),
+                (40, &[(40, 2)], Some(17)),
+                (41, &[(41, 4)], Some(4)),
+            ],
+        ),
+        (
+            class,
+            &class.classroom_exercises,
+            &[
+                (42, &[(42, 5), (43, 1)], Some(12)),
+                (43, &[(43, 6)], Some(6)),
+                (43, &[(43, 1), (44, 3)], None),
+                (45, &[(45, 4)], None),
+                (46, &[(46, 4)], None),
+                (47, &[(47, 6)], Some(6)),
+                (48, &[], Some(2)),
+                (49, &[(49, 2), (50, 1)], None),
+                (50, &[(50, 2), (51, 2)], None),
+                (51, &[(51, 3)], None),
+                (52, &[(52, 2)], None),
+                (53, &[(53, 8)], None),
+            ],
+        ),
+        (
+            reading,
+            &reading.reading_exercises,
+            &[
+                (54, &[(54, 7)], Some(7)),
+                (55, &[(55, 3)], Some(6)),
+                (56, &[(56, 2), (57, 4)], None),
+            ],
+        ),
+        (
+            optional,
+            &optional.after_class,
+            &[
+                (58, &[(58, 7)], Some(7)),
+                (58, &[(59, 8)], Some(8)),
+                (59, &[(59, 5)], Some(5)),
+                (59, &[(59, 4)], None),
+                (60, &[], None),
+                (60, &[(60, 2)], None),
+                (60, &[(60, 2), (61, 1)], None),
+                (61, &[(61, 5)], None),
+            ],
+        ),
+    ])?;
+    let interview = &prep.before_class[1];
+    let purpose_pairs = &class.classroom_exercises[0];
+    let figure_pairs = &class.classroom_exercises[2];
+    let dialogue = &class.classroom_exercises[7];
+    let story = &reading.reading_exercises[2];
+    let layouts: [RussianSeniorNestedLayout<'_>; 20] = [
+        (prep, interview, 0, &[(40, 8)], Some(8)),
+        (prep, interview, 1, &[(40, 3), (41, 6)], Some(9)),
+        (class, purpose_pairs, 0, &[(42, 2)], Some(2)),
+        (class, purpose_pairs, 1, &[(42, 2)], Some(2)),
+        (class, purpose_pairs, 2, &[(42, 2)], Some(2)),
+        (class, purpose_pairs, 3, &[(42, 2)], Some(2)),
+        (class, purpose_pairs, 4, &[(42, 2)], Some(2)),
+        (class, purpose_pairs, 5, &[(43, 2)], Some(2)),
+        (class, figure_pairs, 0, &[(43, 2)], Some(2)),
+        (class, figure_pairs, 1, &[(44, 2)], Some(2)),
+        (class, figure_pairs, 2, &[(44, 2)], Some(2)),
+        (class, figure_pairs, 3, &[(44, 2)], Some(2)),
+        (class, dialogue, 0, &[(49, 3)], None),
+        (class, dialogue, 1, &[(49, 5), (50, 3)], None),
+        (class, dialogue, 2, &[(48, 1), (49, 2), (50, 2)], None),
+        (reading, story, 0, &[(56, 4)], Some(6)),
+        (reading, story, 1, &[(56, 1), (57, 3)], None),
+        (reading, story, 2, &[(57, 5)], None),
+        (reading, story, 3, &[(57, 2)], None),
+        (reading, story, 4, &[(57, 3)], None),
+    ];
+    for (section, exercise, index, pages, slots) in layouts {
+        let part = &exercise.subitems[index];
+        ensure!(
+            part.response_slots == slots
+                && russian_exercise_parts_match(&part.subitems, pages, &exercise.topics, section),
+            "invalid Russian senior volume 3 lesson 3 exercise detail {} / {} / {}",
+            section.chapter,
+            exercise.number,
+            part.number
+        );
+    }
+    let story_fill = &story.subitems[0].subitems;
+    for (part, (slots, pages)) in story_fill.iter().zip([
+        (2, &[(56, 2)][..]),
+        (1, &[][..]),
+        (1, &[][..]),
+        (2, &[(56, 2)][..]),
+    ]) {
+        ensure!(
+            part.response_slots == Some(slots)
+                && russian_exercise_parts_match(&part.subitems, pages, &story.topics, reading),
+            "invalid Russian senior volume 3 lesson 3 story fill item {}",
+            part.number
+        );
+    }
+    ensure!(
+        reading.reading_exercises[1]
+            .subitems
+            .iter()
+            .all(|part| part.response_slots == Some(2))
+            && optional.after_class[3]
+                .subitems
+                .iter()
+                .map(|part| part.printed_label.as_deref())
+                .eq(["上排左", "上排右", "下排左", "下排右"].map(Some)),
+        "missing Russian senior volume 3 lesson 3 response slots or illustration labels"
+    );
+    let listening = check_russian_senior_required3_topics(
+        graph,
+        book,
+        [
+            (intro, 0, &[]),
+            (prep, 0, &[]),
+            (class, 3, &[41, 41, 42, 42, 44]),
+            (reading, 0, &[54, 54]),
+            (optional, 4, &[]),
+            (vocabulary, 0, &[]),
+        ],
+        placements,
+    )?;
+    check_russian_senior_required3_lesson3_wordlist(vocabulary)?;
+    let [work] = reading.literary_works.as_slice() else {
+        anyhow::bail!("missing Russian senior volume 3 lesson 3 reading Два бра́та");
+    };
+    ensure!(
+        work.printed_page == 55
+            && work.author == "По Л. Н. Толсто́му"
+            && work.title == "Два бра́та"
+            && reading
+                .topics
+                .iter()
+                .any(|row| row.id == work.topic && row.printed_page == 55)
+            && book.facsimile_pages.get(&55) == Some(&work.reference)
+            && reading.supporting_references.iter().any(|row| {
+                row.topic == work.topic
+                    && row.reference == "https://rvb.ru/tolstoy/01text/vol_10/01text/0149.htm"
+            }),
+        "invalid Russian senior volume 3 lesson 3 literary evidence"
+    );
+    Ok(RussianSeniorLessonCoverage {
+        placements: sections.iter().map(|section| section.topics.len()).sum(),
+        listening,
+        exercises,
+        words: vocabulary.lesson_vocabulary.len(),
+        elective_words: vocabulary
+            .lesson_vocabulary
+            .iter()
+            .filter(|term| term.elective)
+            .count(),
+    })
+}
+
+fn check_russian_senior_required3_lesson3_wordlist(section: &RussianTextbookSection) -> Result<()> {
+    let expected_words = [
+        "бе́рег",
+        "верши́на",
+        "вид",
+        "включа́ть/включи́ть",
+        "во-вторы́х",
+        "волк",
+        "во-пе́рвых",
+        "вспомина́ть/вспо́мнить",
+        "в-тре́тьих",
+        "выи́грывать/вы́играть",
+        "го́ре",
+        "дворе́ц",
+        "дре́вний",
+        "заче́м",
+        "ка́сса",
+        "кора́бль",
+        "люби́тель",
+        "отправля́ться/отпра́виться",
+        "подро́бный",
+        "пое́здка",
+        "полюби́ть",
+        "похо́д",
+        "причи́на",
+        "ра́зве",
+        "рекла́ма",
+        "смешно́й",
+        "сувени́р",
+        "торго́вый",
+        "тури́зм",
+        "тури́ст",
+        "туристи́ческий",
+        "удава́ться/уда́ться",
+        "удиви́тельный",
+        "ука́зывать/указа́ть",
+        "цель",
+        "за рубежо́м",
+        "и так да́лее",
+        "к сожале́нию",
+        "ледяны́е скульпту́ры",
+        "маршру́т",
+        "с трудо́м",
+        "теплохо́д",
+        "трамва́й",
+        "туристи́ческое аге́нтство",
+    ];
+    ensure!(
+        section
+            .lesson_vocabulary
+            .iter()
+            .map(|term| (term.word.as_str(), term.printed_page, term.elective))
+            .eq(expected_words.into_iter().enumerate().map(|(index, word)| {
+                if index < 35 {
+                    (word, 62, false)
+                } else {
+                    (word, 63, true)
+                }
+            })),
+        "incomplete Russian senior volume 3 lesson 3 wordlist"
+    );
+    let mut expected_locations = BTreeSet::from([
+        ("ru.pep-senior3-lesson3-form-detailed", 62),
+        ("ru.pep-senior3-lesson3-form-funny", 62),
+        ("ru.pep-senior3-lesson3-form-astonishing", 62),
+    ]);
+    for term in &section.lesson_vocabulary {
+        let related = match term.word.as_str() {
+            "подро́бный" => Some("подро́бно"),
+            "смешно́й" => Some("смешно́"),
+            "удиви́тельный" => Some("удиви́тельно"),
+            _ => None,
+        };
+        let forms = match term.word.as_str() {
+            "полюби́ть" => 3,
+            "удава́ться/уда́ться" => 4,
+            word if word.contains('/') => 6,
+            _ => 0,
+        };
+        ensure!(
+            term.related_form.as_deref() == related
+                && term.inflected_forms.len() == forms
+                && term
+                    .inflected_forms
+                    .iter()
+                    .all(|form| !form.trim().is_empty())
+                && !term.proper
+                && !term.thematic
+                && expected_locations.insert((term.topic.as_str(), term.printed_page)),
+            "invalid Russian senior volume 3 lesson 3 word {}",
+            term.word
+        );
+    }
+    ensure!(
+        expected_locations
+            == section
+                .topics
+                .iter()
+                .map(|row| (row.id.as_str(), row.printed_page))
+                .collect(),
+        "incomplete Russian senior volume 3 lesson 3 vocabulary placements"
+    );
+    Ok(())
 }
 
 fn check_russian_senior_required3_lesson2_wordlist(section: &RussianTextbookSection) -> Result<()> {

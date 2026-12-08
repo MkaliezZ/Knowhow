@@ -5294,9 +5294,90 @@
     "other_subject_topic_counts_matched": 22,
     "other_subject_source_catalogs_unchanged": true
   },
+  "russian_senior_required3_lesson3_verified": {
+    "subject": "俄语",
+    "api_path": "/api/practice/russian-pep-senior-required3",
+    "edition": "人教版普通高中俄语",
+    "volume": "必修第三册",
+    "lesson": 3,
+    "printed_pages": [
+      39,
+      63
+    ],
+    "official_preview_images": [
+      46,
+      49
+    ],
+    "platform_facsimile_images": [
+      50,
+      70
+    ],
+    "image_sha256": {
+      "46": "62c46a064db50ceb5ff6c0e915df292e249ec9dd981604823bfb65d6fce9055d",
+      "47": "cb9d10506ca86d88ae3dc6104702a51dc4b57b10dca10c4396e87c2668304c41",
+      "48": "df268feca6d1144817fc464b6d9bbe8c7a71906664568964c77eaa2a36ee2ccb",
+      "49": "96ffa70a39616218ae23199275c29ff3b48ad6418900aad194cd669aa6915c02",
+      "50": "4c8cb0f17d1a04e8fad52382c99a69bc454e084b61293e477a391f0215fa52f5",
+      "51": "6cd2200ea3aee9ad52743e39e04de0cfd3ad85493b75dc0800159da4cac83f1a",
+      "52": "89bf206e489d24a58a932c1867d8d44280b1c75930854ec6b1a30b66ae40d3e9",
+      "53": "4e4dab487e1e0f2d9a3c2bd1a158f498ad6af7a3b751ef03b38142c3fa4961a1",
+      "54": "ee6560ba96df480e071e1b978f6d2c9422080ea2e1fbdbeb3855da93d0440bfd",
+      "55": "db8c82af8ca54928794b328e3782bd7fbb26a5980965ae3b9bbbf41a0b2f2dc7",
+      "56": "13a38a3912955f152a89c10386ce045f9f2c5276c6d465bec96e42b844c80c3a",
+      "57": "3973492db727dcda95ea2aa8ca5110673ae83326b00ac940f9a13c82ad7f2585",
+      "58": "82f027c7dff33cf32649585a80f261ca233c35f6be4b8e8b7e975e0b6242e36c",
+      "59": "ba90af90b689033133cb9f06fd77f10ef262faf45d4a3fb281ff7a14c3a7e843",
+      "60": "5c898e1fdbc28f4d7e61a3680e0888c607c87de73c3776311d9037f932b7c57e",
+      "61": "f81f63162ea5bc43525cdc1a69a2972ba3f090b5635eeb5b6e2b715e9765f84e",
+      "62": "48a6306702d8fea2d3dcb31d5c3d9347c6f081eabced530c40e0755591626d8d",
+      "63": "32a56ea6f54a014d029fb8a08430022f02b3f655d81495e97647a6613e223e95",
+      "64": "12c853c91a0dfe4784893f37e08c2d190feaa46734fda0d892f478eb61f1df52",
+      "65": "370bf8ba0e3af3a55f03bf7f00e7b1fbf7c7b418ddae4fc0b39b8d0f0e613d9b",
+      "66": "2457e9b2f2650daf7d1f88fd23da334648a97d77b7a431b31d9bbe3bde60acd4",
+      "67": "c484f736ed436756e4e4d5fe3b30a23579abb8ae589511c02c6484748178e74d",
+      "68": "e162d89337ac6f2e34ece4e02e1f1699a920b241dfb005058e138edf0ad326e2",
+      "69": "426cd981a579d94fa6ae9291e749019cb950c38eec2e098e62c54d77d3a898ca",
+      "70": "2c3985f903afb88d3f9805439f28a95cf22a23cd039cab8289d6476a95271228"
+    },
+    "topic_placements": 251,
+    "scoped_topics": 251,
+    "scoped_diagnostic_questions": 502,
+    "new_topics": 250,
+    "new_diagnostic_questions": 500,
+    "reused_topic_pairs": 1,
+    "typed_questions": 243,
+    "lesson_words": 44,
+    "elective_words": 9,
+    "related_forms": 3,
+    "listed_verb_forms": 37,
+    "exercise_groups": {
+      "课前活动": 3,
+      "课堂活动": 12,
+      "篇章阅读与思考": 3,
+      "课内课外选学": 8
+    },
+    "preparatory_dialogue_slots": 17,
+    "paired_purpose_slots": 12,
+    "reading_story_fill_slots": 6,
+    "picture_listening_items": 4,
+    "listening_placements": 7,
+    "original_synthetic_audio_clips": 14,
+    "original_publisher_audio_verified": false,
+    "links_added": 257,
+    "cross_subject_links_added": 5,
+    "topics": 18260,
+    "diagnostic_questions": 116720,
+    "diagnostic_ready": 18196,
+    "observation_ready": 64,
+    "links": 27276,
+    "cross_subject_links": 4862,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 18260,
+    "isolated_topics": 0
+  },
   "next_focus": {
     "subject": "其他学科核对后补充俄语教材，继续全学科开发",
-    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册第 1–2 课印刷第 1–38 页已接入，接续第 3 课印刷第 39–63 页。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
+    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册第 1–3 课印刷第 1–63 页已接入，接续第 4 课印刷第 64–86 页。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
       "publisher_image_base": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image",
@@ -6410,7 +6491,7 @@
         "义务教育教科书·俄语九年级全一册",
         "俄语九年级上册（根据2022年版课程标准修订）"
       ],
-      "next_work": "接续高中必修第三册第 3 课印刷第 39–63 页，同时追查九年级下册修订版和高中俄语 2025 年日常修订课标原文。"
+      "next_work": "接续高中必修第三册第 4 课印刷第 64–86 页，同时追查九年级下册修订版和高中俄语 2025 年日常修订课标原文。"
     },
     "russian_senior_textbook_sources": {
       "public_reader_index": "https://textbook.synaiv.com/library/e7bbcefe/6a747ea8/",
@@ -6744,7 +6825,7 @@
         "legacy_platform_pdf_access_status": "该 PDF 下载请求返回 403，已用公开阅读目录的国家平台同源书影核对原页。",
         "publisher_audio_cd_reference": "https://www.pep.com.cn/products/dzyxn/gz/ey/202207/t20220707_1978171.shtml"
       },
-      "curation_status": "必修第一册印刷第 1–91 页及必修第二册印刷第 1–117 页已接入。必修第三册第 1–2 课印刷第 1–38 页已接入，接续第 3 课的旅行和目的从句。高中俄语 2025 年日常修订版正式全文及原配录音待核。"
+      "curation_status": "必修第一册印刷第 1–91 页及必修第二册印刷第 1–117 页已接入。必修第三册第 1–3 课印刷第 1–63 页已接入，接续第 4 课。高中俄语 2025 年日常修订版正式全文及原配录音待核。"
     },
     "russian_grade7_lower_source": {
       "transcription_reference": "https://www.yeyulingfeng.com/wendang/91244279.html",
@@ -6911,7 +6992,7 @@
       "vocabulary_start_page": 71,
       "appendix_start_page": 75
     },
-    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。俄语八年级下册第 1–114 页已接入，第 43–114 页使用同版书影。俄语七下原图原音、八年级原配录音和高中日语其余课次待核。九年级上册修订教材第 1–108 页全册已接入。义教俄语课标课程实施和附录 1、2、3、5 已接入。附录 4 第 54–93 页已全部接入。高中俄语必修第一册正文及书后词表已接入。必修第二册五课正文及书后附录已接入。必修第三册第 1–2 课已接入，续做第 3 课。继续核对九年级下册修订本、高中俄语 2025 年日常修订课标和高中其他册次。",
+    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。俄语八年级下册第 1–114 页已接入，第 43–114 页使用同版书影。俄语七下原图原音、八年级原配录音和高中日语其余课次待核。九年级上册修订教材第 1–108 页全册已接入。义教俄语课标课程实施和附录 1、2、3、5 已接入。附录 4 第 54–93 页已全部接入。高中俄语必修第一册正文及书后词表已接入。必修第二册五课正文及书后附录已接入。必修第三册第 1–3 课已接入，续做第 4 课及全册复习和附录。继续核对九年级下册修订本、高中俄语 2025 年日常修订课标和高中其他册次。",
     "pending_arts_sources": "普通高中独立音乐、美术 2025 年修订全文逐条定位及各教材正文待补",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }
