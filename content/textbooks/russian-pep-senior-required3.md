@@ -1,6 +1,6 @@
 # 人教版高中俄语必修第三册逐页对照
 
-已登记第 1–5 课印刷第 1–110 页，共 1,261 个选练入口。教材 ISBN 为 9787107340116，印刷页加 7 对应国家平台预览序号。可在「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第三册」按栏目选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3d3ad398-f5e8-4344-a2de-ee7b2e496973&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required3.json) · [高一年级用书参照](https://www.jining.gov.cn/art/2024/5/17/art_90590_2870699.html)
+已登记 5 课及两类书后词表，覆盖印刷第 1–118 页，共 1,609 个选练入口。教材 ISBN 为 9787107340116，印刷页加 7 对应国家平台预览序号。可在「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第三册」按栏目选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3d3ad398-f5e8-4344-a2de-ee7b2e496973&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required3.json) · [高一年级用书参照](https://www.jining.gov.cn/art/2024/5/17/art_90590_2870699.html)
 
 ## 第 1 课 职业选择
 
@@ -96,4 +96,19 @@
 
 新增 294 条图谱关系，其中 10 条跨学科。学生可把数学的钟面读数用于查电影场次，用物理和科学知识理解自然篇的声音问题，用历史时间线和语文的材料核对方法理解友谊叙事。 [驻阿拉木图总领馆资料](https://almaty.china-consulate.gov.cn/chn/zlgdt/202304/t20230407_11056299.htm)
 
-第 87–110 页使用国家平台同版书影。接下来登记第 111–115 页字母词表及第 115–118 页主题词表，并核对字母词表标注的课次。 [教材目录预览](https://v1.ykt.cbern.com.cn/65/document/0f200dd49af811ec9c6bfa20200f090a/pdf.pdf#page=5)
+第 87–110 页使用国家平台同版书影。
+
+## 书后字母词表和主题词表
+
+| 印刷页 | 内容 | 记录数 |
+|---|---|---:|
+| [111–115](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/118.jpg) · [字母表末页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/122.jpg) | 全册字母词表，包含 3 个专名、14 个附列形式及机场词条的星标。逐项回查原书课号和课内页 | 172 个词头 |
+| [115–116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/122.jpg) · [职业续页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/123.jpg) | 职业，包含职业称谓、工作动作及对应搭配 | 54 条 |
+| [116–117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/123.jpg) · [旅行续页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/124.jpg) | 旅行，包含坐船方式、行程询价和旅行社 | 36 条 |
+| [117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/124.jpg) | 专有名词，包含河湖、城市和地标 | 14 条 |
+| [117–118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/124.jpg) · [交通续页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/125.jpg) | 交通，包含交通工具、换乘、街道、路标和让路搭配 | 45 条 |
+| [118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3d3ad398-f5e8-4344-a2de-ee7b2e496973.t/zh-CN/1787291659201/transcode/image/125.jpg) | 山川湖海、森林河流，包含海岸、森林、上下山及河水流动 | 13 条 |
+
+书后词表共 **348 个选练入口**，关联 297 个去重知识点和 594 道去重诊断题。209 个知识点与已有词表或题组共用，补入 88 个知识点、176 道题和 96 条图谱关系，其中 6 条跨学科。字母词表中的「полго́да」回查第 4 课合列的「полго́да/полуго́да」。主题表按原页保留 22 个星标及词头、搭配、完整例句三种类型。
+
+全册印刷第 1–118 页现有 1,609 个选练入口。印刷第 1–42 页使用国家平台公开预览，第 43–118 页使用同版书影。 [教材目录预览](https://v1.ykt.cbern.com.cn/65/document/0f200dd49af811ec9c6bfa20200f090a/pdf.pdf#page=5)

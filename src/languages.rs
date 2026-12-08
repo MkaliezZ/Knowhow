@@ -586,6 +586,14 @@ pub struct RussianSeniorLessonCoverage {
     pub elective_words: usize,
 }
 
+pub struct RussianSeniorRequired3Coverage {
+    pub lessons: [RussianSeniorLessonCoverage; 5],
+    pub appendix_placements: usize,
+    pub alphabetical_words: usize,
+    pub alphabetical_forms: usize,
+    pub thematic_entries: usize,
+}
+
 struct RussianSeniorBookSource {
     volume: &'static str,
     source: &'static str,
@@ -4508,7 +4516,7 @@ fn check_russian_senior_required2_numerals(section: &RussianTextbookSection) -> 
     Ok(())
 }
 
-pub fn check_russian_senior_required3(graph: &Catalog) -> Result<[RussianSeniorLessonCoverage; 5]> {
+pub fn check_russian_senior_required3(graph: &Catalog) -> Result<RussianSeniorRequired3Coverage> {
     let book: RussianTextbook = serde_json::from_str(RUSSIAN_SENIOR_REQUIRED3_GUIDANCE)?;
     check_russian_senior_source(
         graph,
@@ -4521,7 +4529,7 @@ pub fn check_russian_senior_required3(graph: &Catalog) -> Result<[RussianSeniorL
             image_stamp: "1787291659201",
             platform_page_count: 130,
         },
-        110,
+        118,
     )?;
     let (first, remaining) = book
         .sections
@@ -4533,17 +4541,164 @@ pub fn check_russian_senior_required3(graph: &Catalog) -> Result<[RussianSeniorL
     let (third, remaining) = remaining
         .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
         .context("missing Russian senior required volume 3 lesson 4 sections")?;
-    let (fourth, review) = remaining
+    let (fourth, remaining) = remaining
         .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
         .context("missing Russian senior required volume 3 review sections")?;
+    let (review, appendices) = remaining
+        .split_at_checked(7)
+        .context("missing Russian senior required volume 3 appendices")?;
+    let [glossary, themes @ ..] = appendices else {
+        anyhow::bail!("missing Russian senior required volume 3 alphabetical glossary");
+    };
+    let alphabetical_forms =
+        check_russian_senior_required3_glossary([first, second, third, fourth, review], glossary)?;
+    check_russian_senior_themes(
+        themes,
+        &[
+            ("人与自我 · 职业", [115, 116], [10, 44], [51, 3, 0], 7),
+            ("人与自我 · 旅行", [116, 117], [13, 23], [31, 4, 1], 7),
+            ("人与自我 · 专有名词", [117, 117], [14, 0], [14, 0, 0], 0),
+            ("人与社会 · 交通", [117, 118], [17, 28], [34, 10, 1], 8),
+            (
+                "人与自然 · 山川湖海、森林河流",
+                [118, 118],
+                [13, 0],
+                [8, 5, 0],
+                0,
+            ),
+        ],
+        &[
+            (117, "Ско́лько сто́ит така́я пое́здка?"),
+            (118, "Маши́на стои́т в про́бках."),
+        ],
+    )?;
     let mut placements = BTreeSet::new();
+    for section in appendices {
+        let (_, listening) =
+            check_russian_textbook_topics(graph, &book, section, 10, &mut placements)?;
+        ensure!(
+            listening == 0,
+            "unexpected Russian senior volume 3 appendix audio"
+        );
+    }
     let first = check_russian_senior_required3_lesson1(graph, &book, first, &mut placements)?;
     let second = check_russian_senior_required3_lesson2(graph, &book, second, &mut placements)?;
     let third = check_russian_senior_required3_lesson3(graph, &book, third, &mut placements)?;
     let fourth = check_russian_senior_required3_lesson4(graph, &book, fourth, &mut placements)?;
     let review = check_russian_senior_required3_lesson5(graph, &book, review, &mut placements)?;
     check_russian_textbook_placements(graph, &book, RUSSIAN_SENIOR_REQUIRED3_SOURCE, placements)?;
-    Ok([first, second, third, fourth, review])
+    Ok(RussianSeniorRequired3Coverage {
+        lessons: [first, second, third, fourth, review],
+        appendix_placements: appendices.iter().map(|section| section.topics.len()).sum(),
+        alphabetical_words: glossary.appendix_vocabulary.len(),
+        alphabetical_forms,
+        thematic_entries: themes
+            .iter()
+            .map(|section| section.thematic_vocabulary.len())
+            .sum(),
+    })
+}
+
+fn check_russian_senior_required3_glossary(
+    lessons: [&[RussianTextbookSection]; 5],
+    glossary: &RussianTextbookSection,
+) -> Result<usize> {
+    check_russian_appendix_section(glossary, "全册词汇表", "全册词汇表", [111, 115])?;
+    let mut lesson_words = BTreeMap::new();
+    for (lesson, sections) in (1_u8..).zip(lessons) {
+        for section in sections {
+            for term in section
+                .lesson_vocabulary
+                .iter()
+                .filter(|term| !term.elective)
+            {
+                let lookup = if term.word == "полго́да/полуго́да" {
+                    "полго́да"
+                } else {
+                    term.word.as_str()
+                };
+                ensure!(
+                    lesson_words
+                        .insert(lookup, (lesson, term, section))
+                        .is_none(),
+                    "duplicate Russian senior volume 3 headword {lookup}"
+                );
+            }
+        }
+    }
+    let mut names = BTreeMap::from([
+        (
+            "музе́й Гугу́н",
+            (3, 41, "ru.pep-senior3-appendix-palace-museum"),
+        ),
+        ("Нева́", (5, 105, "ru.pep-senior3-appendix-neva")),
+        ("Сиби́рь", (5, 98, "ru.pep-senior3-appendix-siberia")),
+    ]);
+    let mut forms = 0;
+    let mut counts = BTreeMap::new();
+    let mut placements = BTreeSet::new();
+    for entry in &glossary.appendix_vocabulary {
+        let word = entry.word.as_str();
+        let (lesson, lesson_page, topic) =
+            if entry.proper {
+                ensure!(
+                    entry.related_form.is_none(),
+                    "unexpected Russian glossary form for {word}"
+                );
+                names.remove(word).with_context(|| {
+                    format!("unknown Russian senior volume 3 proper name {word}")
+                })?
+            } else {
+                let (lesson, term, section) = lesson_words
+                    .remove(word)
+                    .with_context(|| format!("unknown Russian senior volume 3 headword {word}"))?;
+                ensure!(
+                    entry.related_form.as_ref().map(|form| form.form.as_str())
+                        == term.related_form.as_deref(),
+                    "invalid Russian senior volume 3 related form for {word}"
+                );
+                if let Some(form) = &entry.related_form {
+                    ensure!(
+                        section.topics.iter().any(
+                            |row| row.id == form.topic && row.printed_page == term.printed_page
+                        ) && placements.insert((form.topic.as_str(), entry.printed_page)),
+                        "missing or duplicated Russian senior volume 3 form placement for {word}"
+                    );
+                    forms += 1;
+                }
+                (lesson, term.printed_page, term.topic.as_str())
+            };
+        ensure!(
+            entry.lesson == lesson
+                && entry.printed_lesson == Some(lesson)
+                && entry.lesson_printed_page == lesson_page
+                && entry.topic == topic
+                && !entry.elective
+                && !entry.thematic
+                && entry.starred == (word == "аэропо́рт")
+                && placements.insert((entry.topic.as_str(), entry.printed_page)),
+            "invalid Russian senior volume 3 glossary entry {word}"
+        );
+        *counts.entry(entry.printed_page).or_insert(0) += 1;
+    }
+    ensure!(
+        lesson_words.is_empty()
+            && names.is_empty()
+            && forms == 14
+            && counts
+                .into_iter()
+                .eq([(111, 42), (112, 35), (113, 48), (114, 41), (115, 6)])
+            && glossary.thematic_vocabulary.is_empty()
+            && glossary.numerals.is_empty()
+            && placements
+                == glossary
+                    .topics
+                    .iter()
+                    .map(|row| (row.id.as_str(), row.printed_page))
+                    .collect(),
+        "incomplete Russian senior volume 3 alphabetical glossary"
+    );
+    Ok(forms)
 }
 
 fn check_russian_senior_required3_lesson1<'a>(
