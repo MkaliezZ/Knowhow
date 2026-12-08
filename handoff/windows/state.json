@@ -8785,8 +8785,161 @@
       "isolated_topics": 0
     }
   },
+  "senior_math_models_activities": {
+    "reference": "content/standards/math.md#高中选修统计与建模的原页活动",
+    "verified_on": "2026-12-08",
+    "original_page_gaps_closed": 13,
+    "activities": 17,
+    "standard_rows": 22,
+    "new_questions": 34,
+    "new_topics": 2,
+    "new_graph_links": 9,
+    "new_cross_subject_links": 3,
+    "sources": {
+      "cov": {
+        "volume": "Siva Balakrishnan · 概率与数理统计讲义",
+        "sha256": "4c0ddda389679134676c5770fd82e6d882b7e4d52d9a1c40df98955f11ced333",
+        "pdf_leaves": [
+          7
+        ]
+      },
+      "df": {
+        "volume": "Gürsoy 等 · 概率与统计导论",
+        "sha256": "4ecc9153a7de877067d51c796056c878f598fb139ce6e3ec0cfcbe212b19e52b",
+        "pdf_leaves": [
+          69
+        ]
+      },
+      "harmonic": {
+        "volume": "Crossroads Academy · 调和平均问题",
+        "sha256": "bf4ec97eead2c9d8628f6a64c6c2307948b2205763209ba2d131878da41295bd",
+        "pdf_leaves": [
+          2
+        ]
+      },
+      "lik": {
+        "volume": "MIT 18.05 · 最大似然估计",
+        "sha256": "595cbbfd98f2894c7f6afd968a8e505fb30604545df1ce23933f3aee5cdc0387",
+        "pdf_leaves": [
+          2
+        ]
+      },
+      "linear": {
+        "volume": "Atteberry 与 O’Brien · Leontief 投入产出模型",
+        "sha256": "c6c878435938060731d09e02c8953701aa7c17ea2d68598c4419d122c9732cd5",
+        "pdf_leaves": [
+          7
+        ]
+      },
+      "macro": {
+        "volume": "Menzie D. Chinn · 凯恩斯收入决定模型",
+        "sha256": "87f8645ba5c529ffa51357bb9cc4c0006edc84cd79e53889115375080a7a54b6",
+        "pdf_leaves": [
+          2
+        ]
+      },
+      "mom": {
+        "volume": "芝加哥大学 STAT 244 · 参数估计",
+        "sha256": "78bd26d84c048dde17ef819a2074106f92704323f0bd0dd2381fad27e18275e3",
+        "pdf_leaves": [
+          28,
+          30
+        ]
+      },
+      "norm": {
+        "volume": "Howard Seltman · 实验设计与统计分析",
+        "sha256": "e4a754474f151dfe5221add8b9ec2c52a30166ee3bab138297d52da3973ff359",
+        "pdf_leaves": [
+          5
+        ]
+      },
+      "principal": {
+        "volume": "艾奥瓦州立大学 · 分期归还本金的两种安排",
+        "sha256": "ef17fc4733ebe242c34896c6b5817d120c79a9b1e90be6b76f8bbc4ab114c335",
+        "pdf_leaves": [
+          1
+        ]
+      },
+      "reg": {
+        "volume": "Rebecca C. Steorts · 回归模型讲义",
+        "sha256": "d2736f7853aef3371405ded123e7a329dc19415f4e5fce043c621a4714804cd4",
+        "pdf_leaves": [
+          3
+        ]
+      },
+      "rod": {
+        "volume": "CLP-2 · 积分学问题集",
+        "sha256": "61902298bf7610e74b730567ae8dc6aaffe86f4772c6fe810ca5961c7247004c",
+        "pdf_leaves": [
+          83
+        ]
+      },
+      "sample": {
+        "volume": "联合国统计司 · 发展中与转型国家住户抽样调查",
+        "sha256": "77e92b9852236af256f09949358e00a936e95ee9b2b110469288ea8c0a1d2a52",
+        "pdf_leaves": [
+          53,
+          136
+        ]
+      },
+      "sign": {
+        "volume": "Jack Prins · The Student’s SEMSTAT",
+        "sha256": "85b803cc6c30c9500cfff0adb9758b7ea28a9aba579aed031e627a618b12c2da",
+        "pdf_leaves": [
+          154
+        ]
+      },
+      "tstudent": {
+        "volume": "华盛顿大学 CSE 547 · 概率与证明方法复习",
+        "sha256": "268d2e285c3d67bf537071a62589ec3e1dc10f3a475f4ba88310f90c414ef01f",
+        "pdf_leaves": [
+          14
+        ]
+      }
+    },
+    "math": {
+      "topics": 2310,
+      "questions": 9692,
+      "mapped_qs": 7660,
+      "direct_topics": 2055,
+      "grade12": [
+        101,
+        428,
+        428
+      ],
+      "edges": 6195,
+      "cross": 1576
+    },
+    "priority": [
+      7651,
+      94765,
+      7612
+    ],
+    "remaining_page_gaps": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 18,
+      "历史": 0,
+      "地理": 21,
+      "道德与法治": 0
+    },
+    "verified": {
+      "cargo_tests": 174,
+      "http_requests": 234,
+      "edge_activities": 17,
+      "sessions_after_restart": 14,
+      "previous_version_music_session_resumed": true,
+      "native_figures": 1,
+      "independent_numeric_answers": 20,
+      "graph_components": 1,
+      "isolated_topics": 0
+    }
+  },
   "next_focus": {
-    "subject": "按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治的缺课和专项选题，补数学、地理和生物的原页。",
+    "subject": "按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治的缺课和专项选题，补地理和生物的原页，继续核对数学教材未入库的内容。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。九科在库知识点仍有 106 个只有章节或网页等定位，继续对照适用原页。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

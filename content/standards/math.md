@@ -104,3 +104,29 @@
 | 把旋律的时间逆行同音高反射分开 | Robert Hutchinson · Music Theory for the 21st-Century Classroom（2025 年 9 月版） | [印刷第 128 页 · 11.2.7 节 · 逆行与原音序](https://musictheory.pugetsound.edu/hw/MusicTheory-Sep-2025.pdf?curriculum=math#page=141) |
 
 拍频录音连续呈现两组纯音，先听每秒约两次的响度起伏，再听约五次的起伏。旋律录音把四音动机与倒影前后对照，题面同时给出半音编号。固定弦和走廊的示意图附读图说明。雪花题分别计算边数、周长和新添面积，绘图题要求在横纵倍率不同的条件下求等比缩放与居中留白。
+
+## 高中选修统计与建模的原页活动
+
+在高三数学选择“高中数学选修 · 统计与建模资料”，可从 14 份资料进入 17 项活动。每项含基础题与迁移题各一题，合计直接关联 22 条 A、B、C 类选修要求。原页提供方法、公式或图例，活动使用本库另编的数据。
+
+| 可选活动 | 阅读资料 | 原页与定位 |
+| --- | --- | --- |
+| 先算乘积的期望再求协方差 | Siva Balakrishnan · 概率与数理统计讲义 | [讲义第 3–7 页 · 3.7 节 · 联合乘积期望与协方差](https://www.stat.cmu.edu/~siva/teaching/700/lec3.pdf#page=7) |
+| 用样本一阶矩反推分布参数 | 芝加哥大学 STAT 244 · 参数估计 | [讲义第 24 张 · 矩估计的三个步骤](https://www.stat.uchicago.edu/~yibi/teaching/stat244/L14.pdf#page=28) |
+| 检查估出的均匀分布上界能否容纳原样本 | 芝加哥大学 STAT 244 · 参数估计 | [讲义第 26 张 · 例 4 · 均匀分布的支持集与矩估计](https://www.stat.uchicago.edu/~yibi/teaching/stat244/L14.pdf#page=30) |
+| 固定同一组观测比较候选参数 | MIT 18.05 · 最大似然估计 | [印刷第 2 页 · 抛硬币的二项似然例](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class10-prep-b.pdf#page=2) |
+| 从椭圆的中心和倾向解释相关性 | Howard Seltman · 实验设计与统计分析 | [印刷第 343 页 · 图 14.1 · 二维正态分布的等密度轮廓](https://www.stat.cmu.edu/~hseltman/309/Book/chapter14.pdf#page=5) |
+| 分开零差并检查单侧检验方向 | Jack Prins · The Student’s SEMSTAT | [印刷第 153 页 · Sign Test · 配对正负号与二项尾部](https://www.itl.nist.gov/div898/handbook/semstat/semstat-doc.pdf#page=154) |
+| 计算小样本的精确符号概率 | Jack Prins · The Student’s SEMSTAT | [印刷第 153 页 · Sign Test · 二项分布与一侧、两侧的取值](https://www.itl.nist.gov/div898/handbook/semstat/semstat-doc.pdf#page=154) |
+| 按供应部门逐行核算中间需求 | Atteberry 与 O’Brien · Leontief 投入产出模型 | [讲义第 6 张 · 投入产出关系 x=Cx+d](https://www.pcc.edu/staff/damien-adams1/wp-content/uploads/sites/341/2024/05/HansKevin_Leontief.pdf#page=7) |
+| 从期初余额分开核算本金和利息 | 艾奥瓦州立大学 · 分期归还本金的两种安排 | [资料第 1 页 · Even Principal Payments · 表 1](https://www.extension.iastate.edu/agdm/wholefarm/pdf/c5-93.pdf#page=1) |
+| 依据总路程与总用时选择平均速度 | Crossroads Academy · 调和平均问题 | [印刷第 2 页 · 第 3 节 · 相等路程的调和平均](https://people.csail.mit.edu/ddeford/Crossroads_pdfs/Harmonic_Mean.pdf#page=2) |
+| 在简化支出模型中求均衡与增量 | Menzie D. Chinn · 凯恩斯收入决定模型 | [讲义第 2 页 · 式 12 · 自主支出与均衡收入](https://users.ssc.wisc.edu/~mchinn/e302_keynesian_f09.pdf#page=2) |
+| 把先中组和组内入样机会相乘 | 联合国统计司 · 发展中与转型国家住户抽样调查 | [印刷第 17 页 · 第 23 段 · 两阶段最终入样概率](https://unstats.un.org/unsd/hhsurveys/pdf/household_surveys.pdf#page=53) |
+| 用基础设计权重合并不等机会的回答 | 联合国统计司 · 发展中与转型国家住户抽样调查 | [印刷第 100 页 · 第 12 段 · 基础权重与入样概率的倒数](https://unstats.un.org/unsd/hhsurveys/pdf/household_surveys.pdf#page=136) |
+| 用一阶矩和质量定位细杆质心 | CLP-2 · 积分学问题集 | [印刷第 74 页 · 2.3 节 · 变线密度细杆的质量和质心](https://clp.math.uky.edu/clp_2_ic_problems.pdf#page=83) |
+| 用正交预测列分别求回归斜率 | Rebecca C. Steorts · 回归模型讲义 | [讲义第 3 张 · Orthogonal predictor variables · 点积系数](https://www2.stat.duke.edu/~rcs46/lectures_2015/08-reg2/14-reg2.pdf#page=3) |
+| 从独立标准正态平方和确定自由度 | Gürsoy 等 · 概率与统计导论 | [印刷第 53 页 · 2.6.10 节 · 卡方变量的均值与方差](https://sites.rutgers.edu/kemal-gursoy/wp-content/uploads/sites/294/2020/06/GursoyStatBookUpdate.pdf#page=69) |
+| 先查自由度再谈 t 分布的矩 | 华盛顿大学 CSE 547 · 概率与证明方法复习 | [讲义第 14 页 · Student’s t · 矩存在的条件](https://courses.cs.washington.edu/courses/cse547/24sp/handouts/CSE547_Proofs_Probability.pdf#page=14) |
+
+例如，均匀分布活动让学生先计算矩估计，再检查所得上界能否容纳实测最大值。两阶段抽样活动先求最终入样概率，再用基础设计权重计算加权平均。符号检验要求预先确定单侧方向、排除零差并将所有更极端的情形计入尾部。等额本金与均衡收入活动均给定简化条件，可直接复算每期余额或模型内的增量。

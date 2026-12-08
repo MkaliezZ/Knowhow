@@ -60512,6 +60512,20 @@
           "unit": "18.1 Covariance 与 18.2 Correlation Coefficient",
           "location": "先按联合概率加权计算乘积期望，再减两个均值的乘积。18.2 的离散反例以一个概率为0的格子与边缘概率之积比较，说明零相关也可能有依赖。",
           "reference": "https://online.stat.psu.edu/stat414/Lesson18#covariance-of-x-and-y"
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "Siva Balakrishnan · 概率与数理统计讲义",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 A 类 · 概率与统计 · 连续与二维随机变量",
+          "chapter": "选修 A 类 · 概率与统计 · 连续与二维随机变量 · 先算乘积的期望再求协方差",
+          "location": "讲义第 3–7 页 · 3.7 节 · 联合乘积期望与协方差",
+          "reference": "https://www.stat.cmu.edu/~siva/teaching/700/lec3.pdf#page=7",
+          "diagnostic_questions": [
+            "math.elective-compute-covariance-from-joint-values-and-separate-zero-covariance-from-independence.modelread-cov-basic",
+            "math.elective-compute-covariance-from-joint-values-and-separate-zero-covariance-from-independence.modelread-cov-transfer"
+          ]
         }
       ]
     },
@@ -60540,6 +60554,20 @@
           "unit": "3.2 Method of Moments",
           "location": "由样本原点矩等于模型原点矩建立估计方程；一参数例用一阶矩，后续例子将待估参数数量和所需矩数对应。",
           "reference": "https://online.stat.psu.edu/stat415/Lesson03#method-of-moments"
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "芝加哥大学 STAT 244 · 参数估计",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 A 类 · 概率与统计 · 参数估计与检验",
+          "chapter": "选修 A 类 · 概率与统计 · 参数估计与检验 · 用样本一阶矩反推分布参数",
+          "location": "讲义第 24 张 · 矩估计的三个步骤",
+          "reference": "https://www.stat.uchicago.edu/~yibi/teaching/stat244/L14.pdf#page=28",
+          "diagnostic_questions": [
+            "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment.modelread-moment-basic",
+            "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment.modelread-moment-transfer"
+          ]
         }
       ]
     },
@@ -60568,6 +60596,20 @@
           "unit": "4.1 The Basic Idea",
           "location": "定义4.1把观测固定，将独立样本的概率或密度连乘；二项样本例把同一组实测值代入乘积后，再在参数范围内比较。",
           "reference": "https://online.stat.psu.edu/stat415/Lesson04#the-basic-idea"
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "MIT 18.05 · 最大似然估计",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 A 类 · 概率与统计 · 参数估计与检验",
+          "chapter": "选修 A 类 · 概率与统计 · 参数估计与检验 · 固定同一组观测比较候选参数",
+          "location": "印刷第 2 页 · 抛硬币的二项似然例",
+          "reference": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class10-prep-b.pdf#page=2",
+          "diagnostic_questions": [
+            "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.modelread-likelihood-basic",
+            "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.modelread-likelihood-transfer"
+          ]
         }
       ]
     },
@@ -61030,6 +61072,20 @@
           "unit": "21.1 条件分布与 21.2 联合密度",
           "location": "从联合密度识别两个中心、两个标准差及相关系数。21.1 的条件均值斜率含ρ，21.2 将ρ＝0时代入密度并分解为边缘密度之积。",
           "reference": "https://online.stat.psu.edu/stat414/Lesson21#joint-pdf-of-x-and-y"
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "Howard Seltman · 实验设计与统计分析",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 A、B 类 · 概率与统计 · 检验、回归与联合分布",
+          "chapter": "选修 A、B 类 · 概率与统计 · 检验、回归与联合分布 · 从椭圆的中心和倾向解释相关性",
+          "location": "印刷第 343 页 · 图 14.1 · 二维正态分布的等密度轮廓",
+          "reference": "https://www.stat.cmu.edu/~hseltman/309/Book/chapter14.pdf#page=5",
+          "diagnostic_questions": [
+            "math.elective-interpret-bivariate-normal-parameters-as-centers-scales-and-tilt.modelread-ellipses-basic",
+            "math.elective-interpret-bivariate-normal-parameters-as-centers-scales-and-tilt.modelread-ellipses-transfer"
+          ]
         }
       ]
     },
@@ -61058,6 +61114,34 @@
           "unit": "SIGN TEST · Description 与 Two Sample Paired Sign Test",
           "location": "逐对取差并计正负，删去零差；以有效对数作试验次数、成功概率取0.5，由备择方向确定单尾或双尾。",
           "reference": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/signtest.htm"
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "Jack Prins · The Student’s SEMSTAT",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 B 类 · 应用统计 · 非参数检验、聚类与正交设计",
+          "chapter": "选修 B 类 · 应用统计 · 非参数检验、聚类与正交设计 · 分开零差并检查单侧检验方向",
+          "location": "印刷第 153 页 · Sign Test · 配对正负号与二项尾部",
+          "reference": "https://www.itl.nist.gov/div898/handbook/semstat/semstat-doc.pdf#page=154",
+          "diagnostic_questions": [
+            "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs.modelread-sign-basic",
+            "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs.modelread-sign-transfer"
+          ]
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "Jack Prins · The Student’s SEMSTAT",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 B 类 · 应用统计 · 非参数检验、聚类与正交设计",
+          "chapter": "选修 B 类 · 应用统计 · 非参数检验、聚类与正交设计 · 计算小样本的精确符号概率",
+          "location": "印刷第 153 页 · Sign Test · 二项分布与一侧、两侧的取值",
+          "reference": "https://www.itl.nist.gov/div898/handbook/semstat/semstat-doc.pdf#page=154",
+          "diagnostic_questions": [
+            "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs.modelread-tail-basic",
+            "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs.modelread-tail-transfer"
+          ]
         }
       ]
     },
@@ -61295,6 +61379,20 @@
           "unit": "The open Leontief input-output model in economics",
           "location": "用各列表示相应部门单位产出的投入量，计算中间需求Cx，和最终需求d相加得到总产量。三部门例以(I−C)x＝d求解并列出产量。",
           "reference": "https://tudelft.roelofkoekoek.nl/teaching/linalg/matrices/applications.html"
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "Atteberry 与 O’Brien · Leontief 投入产出模型",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 B 类、C 类 · 数学模型 · 线性投入产出模型",
+          "chapter": "选修 B 类、C 类 · 数学模型 · 线性投入产出模型 · 按供应部门逐行核算中间需求",
+          "location": "讲义第 6 张 · 投入产出关系 x=Cx+d",
+          "reference": "https://www.pcc.edu/staff/damien-adams1/wp-content/uploads/sites/341/2024/05/HansKevin_Leontief.pdf#page=7",
+          "diagnostic_questions": [
+            "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows.modelread-flow-basic",
+            "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows.modelread-flow-transfer"
+          ]
         }
       ]
     },
@@ -61323,6 +61421,20 @@
           "unit": "Table 2 · Equal principal plan",
           "location": "等额本金表从每期相同的本金偿还额出发，按期初未偿余额计息，比较各期本金、利息、总支付额和期末余额。",
           "reference": "https://extension.colostate.edu/resource/long-term-loan-repayment-methods/"
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "艾奥瓦州立大学 · 分期归还本金的两种安排",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 C 类 · 数学模型 · 费用、产出与等级模型",
+          "chapter": "选修 C 类 · 数学模型 · 费用、产出与等级模型 · 从期初余额分开核算本金和利息",
+          "location": "资料第 1 页 · Even Principal Payments · 表 1",
+          "reference": "https://www.extension.iastate.edu/agdm/wholefarm/pdf/c5-93.pdf#page=1",
+          "diagnostic_questions": [
+            "math.elective-separate-equal-principal-payments-from-interest-on-the-remaining-balance.modelread-principal-basic",
+            "math.elective-separate-equal-principal-payments-from-interest-on-the-remaining-balance.modelread-principal-transfer"
+          ]
         }
       ]
     },
@@ -61435,6 +61547,20 @@
           "unit": "Averages · Equal distance 与 Equal time",
           "location": "比较同样路程和同样时间两种行程：前者用各段路程除以各自速率，累加总时间后求总路程与总时间之比，得到两速率的调和平均。",
           "reference": "https://undergroundmathematics.org/introducing-calculus/average-speed/averages"
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "Crossroads Academy · 调和平均问题",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 C 类 · 数学模型 · 费用、产出与等级模型",
+          "chapter": "选修 C 类 · 数学模型 · 费用、产出与等级模型 · 依据总路程与总用时选择平均速度",
+          "location": "印刷第 2 页 · 第 3 节 · 相等路程的调和平均",
+          "reference": "https://people.csail.mit.edu/ddeford/Crossroads_pdfs/Harmonic_Mean.pdf#page=2",
+          "diagnostic_questions": [
+            "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time.modelread-speed-basic",
+            "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time.modelread-speed-transfer"
+          ]
         }
       ]
     },
@@ -61463,6 +61589,20 @@
           "unit": "Equilibrium in the Keynesian Cross Model / The Multiplier Effect",
           "location": "将总支出代入产出等于支出的均衡方程；以支出函数斜率求均衡变化与初始支出变化之比。简化为只有消费随收入变动时，斜率就是边际消费倾向。",
           "reference": "https://openstax.org/books/principles-economics-2e/pages/d-the-expenditure-output-model#fs-idm3201520"
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "Menzie D. Chinn · 凯恩斯收入决定模型",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 C 类 · 数学模型 · 消费与收入模型",
+          "chapter": "选修 C 类 · 数学模型 · 消费与收入模型 · 在简化支出模型中求均衡与增量",
+          "location": "讲义第 2 页 · 式 12 · 自主支出与均衡收入",
+          "reference": "https://users.ssc.wisc.edu/~mchinn/e302_keynesian_f09.pdf#page=2",
+          "diagnostic_questions": [
+            "math.elective-solve-a-simple-income-expenditure-equilibrium-and-explain-its-marginal-multiplier.modelread-income-basic",
+            "math.elective-solve-a-simple-income-expenditure-equilibrium-and-explain-its-marginal-multiplier.modelread-income-transfer"
+          ]
         }
       ]
     },
@@ -61491,6 +61631,20 @@
           "unit": "11.5.1 Inclusion probabilities",
           "location": "先写群的纳入概率，再写群已入样时群内个体的条件纳入概率；两者相乘得到个体的总纳入概率。原式同时列出群大小与群内抽取数。",
           "reference": "https://homepages.ecs.vuw.ac.nz/~rarnold/STAT392/SampleSurveysBook/_book/cluster-sampling.html#inclusion-probabilities-3"
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "联合国统计司 · 发展中与转型国家住户抽样调查",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 C 类 · 社会调查与数据分析 · 抽样设计与报告",
+          "chapter": "选修 C 类 · 社会调查与数据分析 · 抽样设计与报告 · 把先中组和组内入样机会相乘",
+          "location": "印刷第 17 页 · 第 23 段 · 两阶段最终入样概率",
+          "reference": "https://unstats.un.org/unsd/hhsurveys/pdf/household_surveys.pdf#page=53",
+          "diagnostic_questions": [
+            "math.elective-trace-two-stage-sampling-inclusion-as-the-product-of-group-and-within-group-probabilities.modelread-two-stage-basic",
+            "math.elective-trace-two-stage-sampling-inclusion-as-the-product-of-group-and-within-group-probabilities.modelread-two-stage-transfer"
+          ]
         }
       ]
     },
@@ -61867,6 +62021,20 @@
           "unit": "6.4 Density, Mass, and Center of Mass",
           "location": "第6.4节连续质量分布及例6.63。细杆各小段按位置和线密度加权，质量一阶矩除以总质量得到质心。",
           "reference": "https://mathbooks.unl.edu/Calculus/sec-6-4-mass.html"
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "CLP-2 · 积分学问题集",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 A 类 · 微积分 · 定积分与质量分布",
+          "chapter": "选修 A 类 · 微积分 · 定积分与质量分布 · 用一阶矩和质量定位细杆质心",
+          "location": "印刷第 74 页 · 2.3 节 · 变线密度细杆的质量和质心",
+          "reference": "https://clp.math.uky.edu/clp_2_ic_problems.pdf#page=83",
+          "diagnostic_questions": [
+            "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass.modelread-mass-basic",
+            "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass.modelread-mass-transfer"
+          ]
         }
       ]
     },
@@ -61945,6 +62113,20 @@
           "unit": "25.4 Multiple Regression · Ordinary Least Squares",
           "location": "以设计矩阵的正规方程求回归系数。两列中心化使其与常数列正交，两列的交叉和为零时正规方程对角化，可分别用内积求斜率，并由均值还原截距。",
           "reference": "https://data140.org/fa18/textbook/chapters/Chapter_25/04_Multiple_Regression#ordinary-least-squares"
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "Rebecca C. Steorts · 回归模型讲义",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 A、B 类 · 概率与统计 · 双自变量最小二乘估计",
+          "chapter": "选修 A、B 类 · 概率与统计 · 双自变量最小二乘估计 · 用正交预测列分别求回归斜率",
+          "location": "讲义第 3 张 · Orthogonal predictor variables · 点积系数",
+          "reference": "https://www2.stat.duke.edu/~rcs46/lectures_2015/08-reg2/14-reg2.pdf#page=3",
+          "diagnostic_questions": [
+            "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.modelread-orthogonal-basic",
+            "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.modelread-orthogonal-transfer"
+          ]
         }
       ]
     },
@@ -62507,6 +62689,34 @@
           "unit": "1.3.6.6.6 Chi-Square Distribution · Common Statistics",
           "location": "卡方分布的均值为自由度ν，标准差为√(2ν)；平方得方差2ν，可与同自由度的t分布分别核对。",
           "reference": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3666.htm"
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "Gürsoy 等 · 概率与统计导论",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 A、B 类 · 概率与统计 · 连续分布的数字特征",
+          "chapter": "选修 A、B 类 · 概率与统计 · 连续分布的数字特征 · 从独立标准正态平方和确定自由度",
+          "location": "印刷第 53 页 · 2.6.10 节 · 卡方变量的均值与方差",
+          "reference": "https://sites.rutgers.edu/kemal-gursoy/wp-content/uploads/sites/294/2020/06/GursoyStatBookUpdate.pdf#page=69",
+          "diagnostic_questions": [
+            "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-chi-basic",
+            "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-chi-transfer"
+          ]
+        },
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "华盛顿大学 CSE 547 · 概率与证明方法复习",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 A、B 类 · 概率与统计 · 连续分布的数字特征",
+          "chapter": "选修 A、B 类 · 概率与统计 · 连续分布的数字特征 · 先查自由度再谈 t 分布的矩",
+          "location": "讲义第 14 页 · Student’s t · 矩存在的条件",
+          "reference": "https://courses.cs.washington.edu/courses/cse547/24sp/handouts/CSE547_Proofs_Probability.pdf#page=14",
+          "diagnostic_questions": [
+            "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-student-basic",
+            "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-student-transfer"
+          ]
         }
       ]
     },
@@ -63276,6 +63486,72 @@
           "diagnostic_questions": [
             "math.elective-fit-an-undistorted-drawing-to-a-viewport-and-calculate-the-margins.artmath-fit-basic",
             "math.elective-fit-an-undistorted-drawing-to-a-viewport-and-calculate-the-margins.artmath-fit-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.elective-test-a-moment-estimated-upper-endpoint-against-the-sample-maximum",
+      "title": "检查矩估计给出的分布上界能否容纳已观测的最大值",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "选修 A 类 · 概率与统计",
+      "section": "参数估计与检验",
+      "goal": "先匹配均匀分布的一阶矩，再将拟合上界同实测最大值比较。",
+      "explanation": "若总体在 [0,θ] 上均匀分布，理论均值为 θ/2。矩匹配令 θ̂=2x̄，但有限样本的矩估计有可能小于样本最大值。报告这一情形需要同时保留计算结果与支持集检查。",
+      "source": "moe-senior-math-2025",
+      "aliases": [
+        "矩估计的支持约束",
+        "均匀分布上界",
+        "样本最大值"
+      ],
+      "editions": [
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "芝加哥大学 STAT 244 · 参数估计",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 A 类 · 概率与统计 · 参数估计与检验",
+          "chapter": "选修 A 类 · 概率与统计 · 参数估计与检验 · 检查估出的均匀分布上界能否容纳原样本",
+          "location": "讲义第 26 张 · 例 4 · 均匀分布的支持集与矩估计",
+          "reference": "https://www.stat.uchicago.edu/~yibi/teaching/stat244/L14.pdf#page=30",
+          "diagnostic_questions": [
+            "math.elective-test-a-moment-estimated-upper-endpoint-against-the-sample-maximum.modelread-support-basic",
+            "math.elective-test-a-moment-estimated-upper-endpoint-against-the-sample-maximum.modelread-support-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.elective-combine-survey-responses-with-inverse-inclusion-weights",
+      "title": "利用入样概率的倒数加权比较调查读数",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "选修 C 类 · 社会调查与数据分析",
+      "section": "抽样设计与报告",
+      "goal": "由已知的最终入样概率求基础设计权重，按权重合并不同单位的读数。",
+      "explanation": "对最终入样概率为 π 且 π>0 的单位，基础设计权重为 1/π。比较样本的加权平均时，将读数乘权重后求和，再除以权重总和。无应答和覆盖缺失需要另行处理。",
+      "source": "moe-senior-math-2025",
+      "aliases": [
+        "设计权重",
+        "不等概率抽样",
+        "逆概率权重"
+      ],
+      "editions": [
+        {
+          "name": "高中数学选修 · 统计与建模资料",
+          "volume": "联合国统计司 · 发展中与转型国家住户抽样调查",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修 C 类 · 社会调查与数据分析 · 抽样设计与报告",
+          "chapter": "选修 C 类 · 社会调查与数据分析 · 抽样设计与报告 · 用基础设计权重合并不等机会的回答",
+          "location": "印刷第 100 页 · 第 12 段 · 基础权重与入样概率的倒数",
+          "reference": "https://unstats.un.org/unsd/hhsurveys/pdf/household_surveys.pdf#page=136",
+          "diagnostic_questions": [
+            "math.elective-combine-survey-responses-with-inverse-inclusion-weights.modelread-weights-basic",
+            "math.elective-combine-survey-responses-with-inverse-inclusion-weights.modelread-weights-transfer"
           ]
         }
       ]
@@ -93731,6 +94007,60 @@
       "unlocks": "math.elective-check-the-euler-characteristic-of-a-sphere-like-polyhedral-surface-under-edge-subdivision",
       "strength": "helpful",
       "reason": "先确定封闭立体由哪些多边形面围成，再做面、棱和顶点的计数核查。"
+    },
+    {
+      "prerequisite": "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment",
+      "unlocks": "math.elective-test-a-moment-estimated-upper-endpoint-against-the-sample-maximum",
+      "strength": "helpful",
+      "reason": "先求出矩匹配得到的上界，才能检查它是否覆盖实际观测。"
+    },
+    {
+      "prerequisite": "math.elective-calculate-uniform-interval-probabilities-from-length-proportions-and-check-support",
+      "unlocks": "math.elective-test-a-moment-estimated-upper-endpoint-against-the-sample-maximum",
+      "strength": "helpful",
+      "reason": "先理解均匀分布的支持区间，才能判断估出的上界是否排除了已经发生的观测。"
+    },
+    {
+      "prerequisite": "math.elective-trace-two-stage-sampling-inclusion-as-the-product-of-group-and-within-group-probabilities",
+      "unlocks": "math.elective-combine-survey-responses-with-inverse-inclusion-weights",
+      "strength": "helpful",
+      "reason": "先求每个单位从两阶段最终入样的概率，然后才能将其倒数作为基础设计权重。"
+    },
+    {
+      "prerequisite": "math.rv-aggregate-conditional-means-using-source-weights-and-distinguish-the-overall-target-population",
+      "unlocks": "math.elective-combine-survey-responses-with-inverse-inclusion-weights",
+      "strength": "helpful",
+      "reason": "加权合并时先分清每个权重对应的来源，再依选择机会构造调查权重。"
+    },
+    {
+      "prerequisite": "geography.urban-rural-field-diary-flow-rates-and-observation-interview-reconciliation",
+      "unlocks": "math.elective-combine-survey-responses-with-inverse-inclusion-weights",
+      "strength": "helpful",
+      "reason": "城乡调查中应先交代样点和访问范围，有抽样设计时才能解释各项基础权重。"
+    },
+    {
+      "prerequisite": "physics.compare-a-combined-trip-average-velocity-with-average-speed-using-the-same-window",
+      "unlocks": "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time",
+      "strength": "helpful",
+      "reason": "明确全程路程与总时长后，可用两段路程相等的条件推导调和平均速率。"
+    },
+    {
+      "prerequisite": "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass",
+      "unlocks": "geography.earth-moon-common-barycenter-and-orbit-scales",
+      "strength": "helpful",
+      "reason": "理解质心按质量给位置加权，有助于解释地月共同质心为什么靠近质量较大的一方。"
+    },
+    {
+      "prerequisite": "math.paired-infer-the-correlation-sign-from-products-of-centered-paired-deviations",
+      "unlocks": "math.elective-interpret-bivariate-normal-parameters-as-centers-scales-and-tilt",
+      "strength": "helpful",
+      "reason": "从偏差同号或异号解释相关方向，再读二维正态的等密度线倾向。"
+    },
+    {
+      "prerequisite": "math.elective-compute-covariance-from-joint-values-and-separate-zero-covariance-from-independence",
+      "unlocks": "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns",
+      "strength": "helpful",
+      "reason": "会计算中心化乘积后，可以用交叉点积检验正交条件是否成立。"
     }
   ],
   "questions": [
@@ -386030,6 +386360,1036 @@
         "−6、+3、−4。"
       ],
       "correct": 2
+    },
+    {
+      "id": "math.elective-compute-covariance-from-joint-values-and-separate-zero-covariance-from-independence.modelread-cov-basic",
+      "topic": "math.elective-compute-covariance-from-joint-values-and-separate-zero-covariance-from-independence",
+      "type": "number",
+      "prompt": "一台课堂随机装置有两种等可能的读数对 (X,Y)，分别是 (0,1) 和 (2,5)。已知 E(X)=1、E(Y)=3，求 Cov(X,Y)。",
+      "value": 2.0,
+      "tolerance": 0.0,
+      "unit": "",
+      "hint": "分别计算每一对的 XY，再按概率取平均。",
+      "feedback": "E(XY)=(0×1+2×5)/2=5。协方差为 5−1×3=2。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-compute-covariance-from-joint-values-and-separate-zero-covariance-from-independence.modelread-cov-transfer",
+      "topic": "math.elective-compute-covariance-from-joint-values-and-separate-zero-covariance-from-independence",
+      "type": "choice",
+      "prompt": "X 等可能地取 −1、0、1，Y=X²。由对称性可算得 E(X)=E(XY)=0。由此能得出哪一项？",
+      "hint": "看 X=0 时 Y 的取值，再与 Y 在全部样本中的分布比较。",
+      "feedback": "协方差描述线性关联。P(Y=0)=1/3，而 P(Y=0|X=0)=1，说明仍有依赖。",
+      "transfer": true,
+      "options": [
+        "协方差为零，所以所有关于 X 的信息都不能改变 Y 的条件分布。",
+        "Y 由 X 决定，因此它们的协方差必然大于零。",
+        "二者协方差为零，但知道 X=0 就能确定 Y=0，故它们不独立。"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment.modelread-moment-basic",
+      "topic": "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment",
+      "type": "number",
+      "prompt": "某模型给出 E(X)=3θ。记录值为 3、6、9、18。若将样本平均数与这个理论矩相等，θ 的矩估计是多少？",
+      "value": 3.0,
+      "tolerance": 0.0,
+      "unit": "",
+      "hint": "先把四个记录相加除以 4，再解 3θ 等于这个平均数。",
+      "feedback": "样本均值为 9，解 3θ=9 得到 3。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment.modelread-moment-transfer",
+      "topic": "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment",
+      "type": "choice",
+      "prompt": "同一模型声明 E(X²)=2θ²，若选第二个原点矩匹配，应该用哪项样本量和它相等？",
+      "hint": "观察理论矩中平方和取期望的先后次序。",
+      "feedback": "E(X²) 的样本对应量是各 xᵢ² 的平均；样本均值的平方对应另一个表达式。",
+      "transfer": true,
+      "options": [
+        "先把每个观测平方，再取这些平方的平均。",
+        "先把所有观测取平均，再把所得平均数平方。",
+        "用样本最大值减去最小值，再把差平方。"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.elective-test-a-moment-estimated-upper-endpoint-against-the-sample-maximum.modelread-support-basic",
+      "topic": "math.elective-test-a-moment-estimated-upper-endpoint-against-the-sample-maximum",
+      "type": "number",
+      "prompt": "在区间 [0,θ] 上的均匀分布模型里，矩估计为 θ̂=2x̄。样本是 1、3、4、12。按公式算出的 θ̂ 是多少？",
+      "value": 10.0,
+      "tolerance": 0.0,
+      "unit": "",
+      "hint": "先求四个数的平均。",
+      "feedback": "平均为 5，矩估计为 10。还要把这个数同观测最大值对照。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-test-a-moment-estimated-upper-endpoint-against-the-sample-maximum.modelread-support-transfer",
+      "topic": "math.elective-test-a-moment-estimated-upper-endpoint-against-the-sample-maximum",
+      "type": "choice",
+      "prompt": "某组数据的观测最大值为 12，矩估计给出 [0,10]。写报告时怎样解释？",
+      "hint": "矩匹配只检查一个平均量，支持集要求逐个观测都能出现。",
+      "feedback": "这两个检查给出不同信息。拟合上界 10 小于实测的 12，需要重新审视估计方法或模型。",
+      "transfer": true,
+      "options": [
+        "把 12 当作不可能发生而自动删除，无需查证。",
+        "如实报告矩匹配结果，再指出拟合分布的支持集遗漏了一个实测值。",
+        "只要匹配到样本均值，就能断定全部观测落在 [0,10] 内。"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.modelread-likelihood-basic",
+      "topic": "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed",
+      "type": "choice",
+      "prompt": "一枚硬币独立抛四次，记录的顺序是正、正、正、反。比较候选正面概率 p=1/2 和 p=3/4，应该比较哪两项？",
+      "hint": "每个候选值都要解释同一份已发生的记录。",
+      "feedback": "对固定顺序的四个结果，似然为 p³(1−p)。若只记次数，两边乘同一个组合系数，比较结论相同。",
+      "transfer": false,
+      "options": [
+        "在 p=1/2 下恰好两次正面和在 p=3/4 下恰好三次正面的概率。",
+        "(1/2)³(1/2) 和 (3/4)³(1/4)。",
+        "1/2 和 3/4 本身，把更大的参数直接当作更可信。"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.modelread-likelihood-transfer",
+      "topic": "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed",
+      "type": "choice",
+      "prompt": "一个较小模型中，同一份记录在候选参数甲和乙下的似然分别为 0.12 和 0.04。哪项解释正确？",
+      "hint": "似然的比较对象是固定观测在不同参数下的支持程度。",
+      "feedback": "似然比 0.12/0.04=3。要转为参数的后验概率还需候选集合及先验等信息。",
+      "transfer": true,
+      "options": [
+        "甲参数发生的概率已确定为 0.75，无须给出任何先验条件。",
+        "甲比乙多解释了 3 次观测，因此应再补做 3 次记录。",
+        "这份记录的似然在甲下是乙下的 3 倍。"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.elective-interpret-bivariate-normal-parameters-as-centers-scales-and-tilt.modelread-ellipses-basic",
+      "topic": "math.elective-interpret-bivariate-normal-parameters-as-centers-scales-and-tilt",
+      "type": "choice",
+      "prompt": "图中横轴向右、纵轴向上。课堂构造的二维正态等密度线由左下向右上伸展。最内圈与外圈有同一中心。图形支持哪一判断？",
+      "hint": "区分沿长轴的走向与由中心向外的密度变化。",
+      "feedback": "朝右上倾斜表示较大的横坐标通常伴随较大的纵坐标；轮廓仍有宽度。",
+      "transfer": false,
+      "options": [
+        "两变量呈负相关，因为从最内圈走向外圈密度降低。",
+        "每个点都落在一条上升直线上，所以相关系数必为 1。",
+        "两变量呈正相关，中心给出二者均值的位置。"
+      ],
+      "correct": 2,
+      "figure": {
+        "width": 290,
+        "height": 136,
+        "caption": "同一中心的两条椭圆等密度线。有向坐标轴 X 向右、Y 向上，长轴从左下伸向右上。",
+        "marks": [
+          {
+            "type": "line",
+            "from": [
+              28,
+              112
+            ],
+            "to": [
+              268,
+              112
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              28,
+              112
+            ],
+            "to": [
+              28,
+              11
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              261,
+              127
+            ],
+            "text": "X"
+          },
+          {
+            "type": "label",
+            "at": [
+              14,
+              19
+            ],
+            "text": "Y"
+          },
+          {
+            "type": "line",
+            "from": [
+              219,
+              25
+            ],
+            "to": [
+              214,
+              21
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              214,
+              21
+            ],
+            "to": [
+              205,
+              20
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              205,
+              20
+            ],
+            "to": [
+              191,
+              22
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              191,
+              22
+            ],
+            "to": [
+              175,
+              27
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              175,
+              27
+            ],
+            "to": [
+              156,
+              34
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              156,
+              34
+            ],
+            "to": [
+              138,
+              44
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              138,
+              44
+            ],
+            "to": [
+              119,
+              54
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              119,
+              54
+            ],
+            "to": [
+              103,
+              65
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              103,
+              65
+            ],
+            "to": [
+              90,
+              77
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              90,
+              77
+            ],
+            "to": [
+              81,
+              87
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              81,
+              87
+            ],
+            "to": [
+              76,
+              95
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              76,
+              95
+            ],
+            "to": [
+              77,
+              101
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              77,
+              101
+            ],
+            "to": [
+              82,
+              105
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              82,
+              105
+            ],
+            "to": [
+              91,
+              106
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              91,
+              106
+            ],
+            "to": [
+              105,
+              104
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              105,
+              104
+            ],
+            "to": [
+              121,
+              99
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              121,
+              99
+            ],
+            "to": [
+              140,
+              92
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              140,
+              92
+            ],
+            "to": [
+              158,
+              82
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              158,
+              82
+            ],
+            "to": [
+              177,
+              72
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              177,
+              72
+            ],
+            "to": [
+              193,
+              61
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              193,
+              61
+            ],
+            "to": [
+              206,
+              49
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              206,
+              49
+            ],
+            "to": [
+              215,
+              39
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              215,
+              39
+            ],
+            "to": [
+              220,
+              31
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              220,
+              31
+            ],
+            "to": [
+              219,
+              25
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              187,
+              42
+            ],
+            "to": [
+              184,
+              40
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              184,
+              40
+            ],
+            "to": [
+              179,
+              39
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              179,
+              39
+            ],
+            "to": [
+              172,
+              41
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              172,
+              41
+            ],
+            "to": [
+              163,
+              43
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              163,
+              43
+            ],
+            "to": [
+              153,
+              47
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              153,
+              47
+            ],
+            "to": [
+              142,
+              52
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              142,
+              52
+            ],
+            "to": [
+              132,
+              58
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              132,
+              58
+            ],
+            "to": [
+              123,
+              64
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              123,
+              64
+            ],
+            "to": [
+              116,
+              70
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              116,
+              70
+            ],
+            "to": [
+              111,
+              76
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              111,
+              76
+            ],
+            "to": [
+              109,
+              81
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              109,
+              81
+            ],
+            "to": [
+              109,
+              84
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              109,
+              84
+            ],
+            "to": [
+              112,
+              86
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              112,
+              86
+            ],
+            "to": [
+              117,
+              87
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              117,
+              87
+            ],
+            "to": [
+              124,
+              85
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              124,
+              85
+            ],
+            "to": [
+              133,
+              83
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              133,
+              83
+            ],
+            "to": [
+              143,
+              79
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              143,
+              79
+            ],
+            "to": [
+              154,
+              74
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              154,
+              74
+            ],
+            "to": [
+              164,
+              68
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              164,
+              68
+            ],
+            "to": [
+              173,
+              62
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              173,
+              62
+            ],
+            "to": [
+              180,
+              56
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              180,
+              56
+            ],
+            "to": [
+              185,
+              50
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              185,
+              50
+            ],
+            "to": [
+              187,
+              45
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              187,
+              45
+            ],
+            "to": [
+              187,
+              42
+            ]
+          },
+          {
+            "type": "dot",
+            "at": [
+              148,
+              63
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "math.elective-interpret-bivariate-normal-parameters-as-centers-scales-and-tilt.modelread-ellipses-transfer",
+      "topic": "math.elective-interpret-bivariate-normal-parameters-as-centers-scales-and-tilt",
+      "type": "choice",
+      "prompt": "改变记录单位，把 Y 的所有数值乘 10，X 原样记录。对非退化二维正态模型而言，哪项随之变化？",
+      "hint": "标准差有单位，相关系数用标准化后的量计算。",
+      "feedback": "正比例换算改变 Y 的量纲数值，同时把协方差和 Y 标准差按同一倍率放大，相关系数不变。",
+      "transfer": true,
+      "options": [
+        "Y 的标准差扩大为原来的 10 倍，相关系数保持原值。",
+        "Y 的标准差保持原值，相关系数变为原来的 10 倍。",
+        "椭圆看起来更高，就能断定两变量增加了因果联系。"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs.modelread-sign-basic",
+      "topic": "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs",
+      "type": "number",
+      "prompt": "取配对差为“新方法减旧方法”。采用排除零差的符号检验，六对差值为 +3、0、−1、+2、0、+4。有效对数是多少？",
+      "value": 4.0,
+      "tolerance": 0.0,
+      "unit": "对",
+      "hint": "只计可分为正或负的配对差。",
+      "feedback": "3 个正差、1 个负差、2 个零差，有效对数为 4。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs.modelread-sign-transfer",
+      "topic": "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs",
+      "type": "choice",
+      "prompt": "研究在看数据前提出“新方法的典型得分更高”。把每对差定义为新减旧，且各个非零差的符号独立。单侧符号检验该检查哪个尾部？",
+      "hint": "备择方向与差的定义共同决定用上尾还是下尾。",
+      "feedback": "假设新方法提高得分时，异常多的正差才支持预定的方向。",
+      "transfer": true,
+      "options": [
+        "检查至多得到这么多正差的概率，正差越多越支持正差偏少。",
+        "检查在等可能正负号下得到至少这么多正差的概率。",
+        "先看正差和负差哪个多，再根据数据决定原先的单侧方向。"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs.modelread-tail-basic",
+      "topic": "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs",
+      "type": "number",
+      "prompt": "假设 5 个非零配对差的符号独立，正负各半。用同样可能的正负序列列举，一共有多少种序列？",
+      "value": 32.0,
+      "tolerance": 0.0,
+      "unit": "种",
+      "hint": "每对都有两种符号。",
+      "feedback": "共有 2⁵=32 种。若事前选择上尾，5 对全正恰好对应其中 1 种。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs.modelread-tail-transfer",
+      "topic": "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs",
+      "type": "choice",
+      "prompt": "在上述独立等可能条件下，事先只检验正向变化，5 个差中观察到 4 个正差。哪一项是精确的单侧 p 值？",
+      "hint": "上尾包括观测值及所有朝备择方向更极端的值。",
+      "feedback": "P(K≥4)=[C(5,4)+C(5,5)]/2⁵=6/32。",
+      "transfer": true,
+      "options": [
+        "5/32，因为只需计算与所见结果同样多正差的情形。",
+        "12/32，因为单侧检验也要纳入另一边同样极端的结果。",
+        "6/32，因为 4 个正差有 5 种排列，5 个正差还有 1 种。"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows.modelread-flow-basic",
+      "topic": "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows",
+      "type": "number",
+      "prompt": "表格按供应部门分行、使用部门分列。甲部门产出 100 单位，甲部门自己使用其中 15，乙部门使用其中 25，其余用于最终需求。甲部门的最终需求是多少单位？",
+      "value": 60.0,
+      "tolerance": 0.0,
+      "unit": "单位",
+      "hint": "从甲的总产出中扣除甲行的内部使用。",
+      "feedback": "100−15−25=60。这里查甲所供应的一行。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows.modelread-flow-transfer",
+      "topic": "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows",
+      "type": "number",
+      "prompt": "两部门总产出向量为 (100,80)。技术系数矩阵的第一行为 (0.2,0.5)，表示甲向两使用部门每单位产出供应的数量。甲的中间需求与最终需求合起来为 100，其中最终需求为多少？",
+      "value": 40.0,
+      "tolerance": 0.0,
+      "unit": "单位",
+      "hint": "先将第一行同产出向量作点积。",
+      "feedback": "中间需求为 0.2×100+0.5×80=60，所以最终需求为 40。",
+      "transfer": true
+    },
+    {
+      "id": "math.elective-separate-equal-principal-payments-from-interest-on-the-remaining-balance.modelread-principal-basic",
+      "topic": "math.elective-separate-equal-principal-payments-from-interest-on-the-remaining-balance",
+      "type": "number",
+      "prompt": "课堂模型把 1200 元本金分 4 期等额归还，每期按期初余额的 5% 计息，期末付款。第一期应还本金和利息合计多少元？",
+      "value": 360.0,
+      "tolerance": 0.0,
+      "unit": "元",
+      "hint": "固定的每期本金，加上此时尚欠本金的利息。",
+      "feedback": "每期还本金 300，第一期利息 60，合计 360 元。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-separate-equal-principal-payments-from-interest-on-the-remaining-balance.modelread-principal-transfer",
+      "topic": "math.elective-separate-equal-principal-payments-from-interest-on-the-remaining-balance",
+      "type": "number",
+      "prompt": "沿用相同的课堂模型，前两期已按期付款。第三期的利息是多少元？",
+      "value": 30.0,
+      "tolerance": 0.0,
+      "unit": "元",
+      "hint": "只扣去已归还的本金。",
+      "feedback": "第三期期初余额为 1200−2×300=600，第三期利息为 600×5%=30 元。",
+      "transfer": true
+    },
+    {
+      "id": "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time.modelread-speed-basic",
+      "topic": "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time",
+      "type": "number",
+      "prompt": "一辆车去程 60 千米，速度为 30 千米/时；沿原路返回时速度为 60 千米/时。忽略停留，整个往返的平均速率是多少千米/时？",
+      "value": 40.0,
+      "tolerance": 0.0,
+      "unit": "千米/时",
+      "hint": "先把两段的用时分别算出来。",
+      "feedback": "总路程 120 千米，用时 2+1=3 小时，平均为 40 千米/时。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time.modelread-speed-transfer",
+      "topic": "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time",
+      "type": "choice",
+      "prompt": "另一辆车先以 30 千米/时行驶 1 小时，再以 60 千米/时行驶 1 小时。为什么这次平均速率可以写成 (30+60)/2？",
+      "hint": "速度平均应按用时加权。",
+      "feedback": "同样各行驶一小时，总路程 90 千米、总用时 2 小时，平均 45 千米/时。",
+      "transfer": true,
+      "options": [
+        "只要两段速度不同，任何行程都可以取算术平均。",
+        "两段路程也一定相等，因此算术平均和调和平均必然相同。",
+        "两段用时相等，各自速度在总用时中占相同权重。"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.elective-solve-a-simple-income-expenditure-equilibrium-and-explain-its-marginal-multiplier.modelread-income-basic",
+      "topic": "math.elective-solve-a-simple-income-expenditure-equilibrium-and-explain-its-marginal-multiplier",
+      "type": "number",
+      "prompt": "课堂采用封闭的简化模型，计划总支出 A(Y)=40+0.8Y，均衡要求 Y=A(Y)。均衡收入是多少个模型单位？",
+      "value": 200.0,
+      "tolerance": 0.0,
+      "unit": "单位",
+      "hint": "把含 Y 的项移到等式同一边。",
+      "feedback": "0.2Y=40，因此 Y=200。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-solve-a-simple-income-expenditure-equilibrium-and-explain-its-marginal-multiplier.modelread-income-transfer",
+      "topic": "math.elective-solve-a-simple-income-expenditure-equilibrium-and-explain-its-marginal-multiplier",
+      "type": "number",
+      "prompt": "保持斜率 0.8 及其他模型条件不变，自主支出从 40 增加至 46。模型给出的均衡收入增加多少个单位？",
+      "value": 30.0,
+      "tolerance": 0.0,
+      "unit": "单位",
+      "hint": "先找自主支出的变化，再用 1/(1−0.8) 放大。",
+      "feedback": "自主支出增加 6，模型乘数为 5，均衡收入增加 30。",
+      "transfer": true
+    },
+    {
+      "id": "math.elective-trace-two-stage-sampling-inclusion-as-the-product-of-group-and-within-group-probabilities.modelread-two-stage-basic",
+      "topic": "math.elective-trace-two-stage-sampling-inclusion-as-the-product-of-group-and-within-group-probabilities",
+      "type": "number",
+      "prompt": "在一个只归属一组的名册中，某小组以 1/2 的概率被抽中；若该组中选，组内每人被选的条件概率为 1/4。该组某人最终被选的概率是 1/n，n 是多少？",
+      "value": 8.0,
+      "tolerance": 0.0,
+      "unit": "",
+      "hint": "第二阶段的概率以第一阶段成功为条件。",
+      "feedback": "(1/2)×(1/4)=1/8。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-trace-two-stage-sampling-inclusion-as-the-product-of-group-and-within-group-probabilities.modelread-two-stage-transfer",
+      "topic": "math.elective-trace-two-stage-sampling-inclusion-as-the-product-of-group-and-within-group-probabilities",
+      "type": "choice",
+      "prompt": "甲乙两组都以 1/2 的概率先入样。中选后都从组内简单随机抽 4 人。甲有 8 人，乙有 16 人。比较两组中一名指定成员的最终入样概率。",
+      "hint": "检查组内抽 4 人时，每个成员的机会是否相同。",
+      "feedback": "两组的条件概率分别为 4/8 和 4/16，分别乘 1/2 即可。",
+      "transfer": true,
+      "options": [
+        "甲乙都为 1/2，因为第一阶段入样机会相同。",
+        "甲为 1/4、乙为 1/8。",
+        "甲为 1/8、乙为 1/4，因为乙组成员更多。"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.elective-combine-survey-responses-with-inverse-inclusion-weights.modelread-weights-basic",
+      "topic": "math.elective-combine-survey-responses-with-inverse-inclusion-weights",
+      "type": "number",
+      "prompt": "某份分层调查中，一名应答者的入样概率为 0.2。只计算抽样设计的基础权重，该应答者的权重是多少？",
+      "value": 5.0,
+      "tolerance": 0.0,
+      "unit": "",
+      "hint": "基础权重是入样概率的倒数。",
+      "feedback": "1/0.2=5。这里没有加入无应答调整。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-combine-survey-responses-with-inverse-inclusion-weights.modelread-weights-transfer",
+      "topic": "math.elective-combine-survey-responses-with-inverse-inclusion-weights",
+      "type": "number",
+      "prompt": "一份课堂样本中，甲的读数为 20、基础权重为 3，乙的读数为 40、基础权重为 1。按加权总和除以权重总和，样本的加权平均读数是多少？",
+      "value": 25.0,
+      "tolerance": 0.0,
+      "unit": "",
+      "hint": "每个读数先乘自己的权重。",
+      "feedback": "(3×20+1×40)/(3+1)=25。直接平均这两个读数会忽略选择机会的差别。",
+      "transfer": true
+    },
+    {
+      "id": "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass.modelread-mass-basic",
+      "topic": "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass",
+      "type": "number",
+      "prompt": "从左端起取 x 为厘米数。一根细杆占 0≤x≤6，线密度为 ρ(x)=x 克/厘米。已算得质量为 18 克，关于左端的一阶矩为 72 克·厘米。质心距左端多少厘米？",
+      "value": 4.0,
+      "tolerance": 0.0,
+      "unit": "厘米",
+      "hint": "一阶矩除以总质量后，单位剩下长度。",
+      "feedback": "72/18=4 厘米。右段较重，质心在中点 3 厘米的右侧。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass.modelread-mass-transfer",
+      "topic": "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass",
+      "type": "choice",
+      "prompt": "若把上述细杆每处的线密度都乘 3，杆仍放在原位置，质心会怎样？",
+      "hint": "在 ∫xρ(x)dx 与 ∫ρ(x)dx 中分别代入 3ρ(x)。",
+      "feedback": "分子与分母的共同因子约去，相对质量分布保持原样。",
+      "transfer": true,
+      "options": [
+        "保持原坐标，因为一阶矩和质量同时乘 3。",
+        "向右移动到原坐标的 3 倍，因为密度增大。",
+        "移到几何中点，因为乘同一常数后各处都变成等密度。"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.modelread-orthogonal-basic",
+      "topic": "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns",
+      "type": "number",
+      "prompt": "两列已中心化且互相正交。在带截距的最小二乘模型中，第一列与中心化响应的点积是 12，这一列与自身的点积是 4。其斜率是多少？",
+      "value": 3.0,
+      "tolerance": 0.0,
+      "unit": "",
+      "hint": "正交时，这一列的斜率等于其独立投影系数。",
+      "feedback": "12/4=3。另一列的正交性使它不占用沿第一列方向的投影。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.modelread-orthogonal-transfer",
+      "topic": "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns",
+      "type": "choice",
+      "prompt": "加入更多样本后，两列各自仍已中心化，但相互点积为 5。还能直接把两条单变量回归斜率当作联合模型的斜率吗？",
+      "hint": "中心化对应与常数列正交，列间正交还要检查交叉点积。",
+      "feedback": "交叉点积进入联合模型的正规方程，单列投影的简化一般失效。",
+      "transfer": true,
+      "options": [
+        "可以，任何两列只要各自中心化，其相关就必然为零。",
+        "一般需要联立求解；列均值为零不能保证列与列的点积为零。",
+        "可以，把两个单变量斜率都减去 5 就得到联合模型的斜率。"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-chi-basic",
+      "topic": "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom",
+      "type": "number",
+      "prompt": "四个相互独立的标准正态变量的平方和服从卡方分布。这个平方和的期望是多少？",
+      "value": 4.0,
+      "tolerance": 0.0,
+      "unit": "",
+      "hint": "每个标准正态变量平方后的期望为 1。",
+      "feedback": "自由度为 4，四个平方项的期望相加得 4。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-chi-transfer",
+      "topic": "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom",
+      "type": "number",
+      "prompt": "另一个卡方变量的自由度为 7。用卡方分布的方差公式求方差。",
+      "value": 14.0,
+      "tolerance": 0.0,
+      "unit": "",
+      "hint": "卡方变量的方差等于自由度的两倍。",
+      "feedback": "2×7=14。均值为 7，要区分均值与方差。",
+      "transfer": true
+    },
+    {
+      "id": "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-student-basic",
+      "topic": "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom",
+      "type": "choice",
+      "prompt": "标准 t 分布的自由度为 2。查均值和方差的存在条件，哪项正确？",
+      "hint": "均值为零要求自由度大于 1；有限方差要求自由度大于 2。",
+      "feedback": "自由度 2 达到均值存在的条件，尚未达到方差有限的条件。",
+      "transfer": false,
+      "options": [
+        "均值和有限方差都等于 0，因为图形对称。",
+        "均值不存在，方差等于 2。",
+        "均值为 0，没有有限方差。"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-student-transfer",
+      "topic": "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom",
+      "type": "number",
+      "prompt": "标准 t 分布在 ν>2 时方差为 ν/(ν−2)。若自由度 ν=4，方差是多少？",
+      "value": 2.0,
+      "tolerance": 0.0,
+      "unit": "",
+      "hint": "检查适用范围后再代入。",
+      "feedback": "4 大于 2，方差为 4/(4−2)=2。",
+      "transfer": true
     }
   ]
 }
