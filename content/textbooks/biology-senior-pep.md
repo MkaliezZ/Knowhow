@@ -1,12 +1,12 @@
 # 人教版高中生物学教材逐节选练
 
-国家平台在列的两册必修、三册选择性必修，共有 82 个编号小节。逐一核对目录和小节起页后，现有 35 节可从本版教材原页进入基础题和迁移题，其中《分子与细胞》全册 19 节、《生物与环境》全册 14 节均可选练。其余 47 节待配本版原页题组。这里按教材编号小节计数，教材中的栏目、复习与提高、附录及其他版本的专题活动分别核对。
+国家平台在列的两册必修、三册选择性必修，共有 82 个编号小节。逐一核对目录和小节起页后，现有 53 节可从本版教材原页进入基础题和迁移题，其中《分子与细胞》19 节、《稳态与调节》18 节、《生物与环境》14 节均已全册接入。其余 29 节待配本版原页题组。这里按教材编号小节计数，教材中的栏目、复习与提高、附录及其他版本的专题活动分别核对。
 
 | 教材目录 | 编号小节 | 已有原页题组 | 待配题组 |
 | --- | ---: | ---: | ---: |
 | [必修1 分子与细胞](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=4) | 19 | 19 | 0 |
 | [必修2 遗传与进化](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=4) | 18 | 0 | 18 |
-| [选择性必修1 稳态与调节](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=4) | 18 | 0 | 18 |
+| [选择性必修1 稳态与调节](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=4) | 18 | 18 | 0 |
 | [选择性必修2 生物与环境](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=4) | 14 | 14 | 0 |
 | [选择性必修3 生物技术与工程](https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=4) | 13 | 2 | 11 |
 
@@ -35,6 +35,31 @@
 | [第6章第1节 细胞的增殖](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=119) | [区分细胞体积增大和细胞数量增加对生长的贡献（110 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=119)、[在连续增殖模型中划定细胞周期和间期（111 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=120)、[按着丝粒和DNA分子分开核算有丝分裂的数量（112 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=121)、[用分列位置与核结构证据辨认有丝分裂阶段（113 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=122)、[用细胞类型与结构序列区分几类细胞分裂（115 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=124)、[用表面积与体积缩放解释细胞变大的交换负担（115 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=124)、[在代表性根尖装片中用相对频数近似阶段时长（117 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=126) |
 | [第6章第2节 细胞的分化](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=127) | [用遗传材料与表达资料解释分化中的功能分工（119 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=128)、[用可形成的后代类型比较细胞的发育潜能（121 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=130) |
 | [第6章第3节 细胞的衰老和死亡](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=132) | [用长期跟踪区分细胞衰老与可逆静止（123 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=132)、[区分细胞衰老、组织变化和个体衰老的证据（124 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=133)、[用过程和组织后果区分凋亡与急性损伤死亡（126 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=135)、[用被分解的对象区分细胞自噬与整细胞死亡（126 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=135) |
+
+## 稳态与调节
+
+在学习页选择高中、高二、生物、人教版和《选择性必修1 稳态与调节》。五章 18 节共 49 项活动，配 98 道去重题。学习记忆一节区分即时成绩和延迟回忆；植物调节部分分别练习激素比值、光受体状态和发育响应。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec6ab12c-0b06-43a5-bf62-ee90b619f607&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 章与节 | 活动与印刷页 |
+| --- | --- |
+| [第1章第1节 细胞生活的环境](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=11) | [按组织边界判断液体是否属于内环境（4 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=13)、[沿组织液、淋巴和血浆追踪物质交换路线（3 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=12)、[依据血液分层的组分证据识别血浆与血细胞（3 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=12) |
+| [第1章第2节 内环境的稳态](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=16) | [用波动范围和恢复过程识别动态稳态（10 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=19)、[用配对pH变化判断缓冲效果与容量限制（8 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=17)、[从器官收支图解释多个系统对内环境的协调（9 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=18) |
+| [第2章第1节 神经调节的结构基础](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=25) | [从细胞角色判断神经系统的支持和信号通路（20 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=29)、[用内脏效应图辨认自主神经两支的协调（19 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=28) |
+| [第2章第2节 神经调节的基本方式](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=31) | [用反射与直接刺激的配对资料定位通路中断（23 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=32)、[用配对与撤除记录区分关联学习和反应恢复（25 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=34) |
+| [第2章第3节 神经冲动的产生和传导](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=36) | [按同一参考方向解释静息电位和离子分布（28 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=37)、[读动作电位曲线辨认阈值、复极与恢复阶段（28 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=37)、[沿化学突触图解释信息的方向与转换（29 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=38) |
+| [第2章第4节 神经系统的分级调节](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=42) | [用保留的反射与随意控制区分中枢的分级作用（34 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=43)、[用内脏反馈和随意调节区分输出通路（35 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=44) |
+| [第2章第5节 人脑的高级功能](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=46) | [用不同语言任务区分大脑皮层功能线索（37 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=46)、[用即时和延迟回忆记录区分当场表现与记忆保持（38 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=47) |
+| [第3章第1节 激素与内分泌系统](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=53) | [用导管与体液路径区分内分泌和外分泌（44 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=53)、[从分泌腺的不同部位和靶点核对激素通路（48 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=57) |
+| [第3章第2节 激素调节的过程](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=59) | [用受体与响应解释激素广泛运输和特定靶向（54 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=63)、[用贮存、释放和利用方向连起餐后与空腹反馈（52 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=61)、[用变量偏离方向判断反馈扩大还是缩小偏差（52 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=61)、[沿下丘脑、垂体和甲状腺图区分促进与反馈（53 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=62) |
+| [第3章第3节 体液调节与神经调节的关系](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=66) | [用二氧化碳供排模型解释呼吸调节（57 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=66)、[用时序、路径与作用范围比较神经和体液调节（57 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=66)、[用产生与散失的收支解释体温反馈（58 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=67)、[沿渗透条件、激素和肾端解释水量反馈（60 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=69)、[在水盐模型中分别追踪浓度、钠总量与水总量（61 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=70) |
+| [第4章第1节 免疫系统的组成和功能](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=75) | [按产生、成熟、相遇和执行区分免疫系统的组成（67 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=76)、[按对象区分免疫防御、监视与清除的证据（69 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=78) |
+| [第4章第2节 特异性免疫](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=80) | [沿B细胞与抗体的路径解释体液免疫（72 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=81)、[用对照证据区分细胞免疫的识别和执行结果（73 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=82)、[读配对曲线辨认再次应答并排除不同抗原混淆（75 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=84) |
+| [第4章第3节 免疫失调](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=86) | [用靶对象与响应方式区分几类免疫失调（77 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=86) |
+| [第4章第4节 免疫学的应用](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=91) | [用绝对风险与相对风险读懂群体防护资料（83 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=92) |
+| [第5章第1节 植物生长素](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=99) | [用遮挡与间隔对照区分植物感光部位和弯曲部位（91 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=100)、[用根和芽的剂量曲线判断促进、抑制与敏感性（94 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=103)、[用双侧伸长记录预测芽或根的弯曲方向（93 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=102) |
+| [第5章第2节 其他植物激素](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=105) | [按发育阶段把主要植物激素与作用线索配对（96 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=105)、[用四组对照辨认植物激素的协同与拮抗（98 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=107)、[从同一发育阶段的资料中区分植物激素比值与绝对量（98 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=107) |
+| [第5章第3节 植物生长调节剂的应用](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=109) | [用模拟扦插数据评价生根调节作用（103 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=112)、[用多指标时序资料判断果实催熟的证据（102 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=111)、[用多个生产指标评价植物生长调节方案（100 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=109) |
+| [第5章第4节 环境因素参与调节植物的生命活动](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=114) | [用等效条件区分光作环境信号与供能（106 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=115)、[从光敏色素的状态变化追踪植物光信号（106 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=115)、[用昼夜长度和夜间中断图判断花期控制线索（105 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=114)、[用旋转和匹配光照资料核验根与芽的向重性（108 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=117)、[用生长温度和先前冷经历区分发育信号（107 页）](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=116) |
 
 ## 生物与环境
 
@@ -69,7 +94,7 @@
 
 ## 待配题组的教材起页
 
-《遗传与进化》《稳态与调节》合计 36 节，均已核对印刷起页，待配本版基础题和迁移题。下表按章列出各节的起页，以便从原书接续核对。其余 11 节在《生物技术与工程》。
+《遗传与进化》18 节均已核对印刷起页，待配本版基础题和迁移题。下表按章列出各节的起页，以便从原书接续核对。其余 11 节在《生物技术与工程》。
 
 | 教材 | 章 | 各节起页（印刷页） |
 | --- | --- | --- |
@@ -79,8 +104,3 @@
 | 必修2 遗传与进化 | 第4章 | [第1节 · 64页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=73)、[第2节 · 71页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=80) |
 | 必修2 遗传与进化 | 第5章 | [第1节 · 80页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=89)、[第2节 · 87页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=96)、[第3节 · 92页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=101) |
 | 必修2 遗传与进化 | 第6章 | [第1节 · 100页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=109)、[第2节 · 106页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=115)、[第3节 · 110页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=119)、[第4节 · 119页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=128) |
-| 选择性必修1 稳态与调节 | 第1章 | [第1节 · 2页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=11)、[第2节 · 7页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=16) |
-| 选择性必修1 稳态与调节 | 第2章 | [第1节 · 16页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=25)、[第2节 · 22页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=31)、[第3节 · 27页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=36)、[第4节 · 33页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=42)、[第5节 · 37页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=46) |
-| 选择性必修1 稳态与调节 | 第3章 | [第1节 · 44页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=53)、[第2节 · 50页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=59)、[第3节 · 57页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=66) |
-| 选择性必修1 稳态与调节 | 第4章 | [第1节 · 66页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=75)、[第2节 · 71页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=80)、[第3节 · 77页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=86)、[第4节 · 82页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=91) |
-| 选择性必修1 稳态与调节 | 第5章 | [第1节 · 90页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=99)、[第2节 · 96页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=105)、[第3节 · 100页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=109)、[第4节 · 105页](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=114) |
