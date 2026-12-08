@@ -1,6 +1,6 @@
 # 人教版高中俄语选择性必修第一册逐页对照
 
-全书 ISBN 为 9787107341519。前三课已登记印刷第 1–71 页，平台图片序号等于印刷页加 7。练习可按「俄语 · 高中 · 11 年级 · 人教版普通高中俄语 · 选择性必修第一册」筛选。11 年级是本项目的选练索引，参考学校公开的选用目录。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b9f9e380-dc25-4acc-b9ff-5ebfdb53afaf&catalogType=tchMaterial&subCatalog=tchMaterial) · [高二用书参照](https://www.jining.gov.cn/art/2024/5/17/art_90590_2870699.html) · [机器可读对照](../practice/russian-pep-senior-selective1.json)
+全书 ISBN 为 9787107341519。已登记印刷第 1–80 页，覆盖前三课及第 4 课前四个栏目，平台图片序号等于印刷页加 7。练习可按「俄语 · 高中 · 11 年级 · 人教版普通高中俄语 · 选择性必修第一册」筛选。11 年级是本项目的选练索引，参考学校公开的选用目录。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b9f9e380-dc25-4acc-b9ff-5ebfdb53afaf&catalogType=tchMaterial&subCatalog=tchMaterial) · [高二用书参照](https://www.jining.gov.cn/art/2024/5/17/art_90590_2870699.html) · [机器可读对照](../practice/russian-pep-senior-selective1.json)
 
 ## 第 1 课 健康
 
@@ -57,4 +57,19 @@
 
 23 个听辨入口配 46 段原创合成录音，教材配套录音待复核。16 项课堂观察覆盖角色问答、图文识读、分组表演、人物介绍、调查写作和照片故事。新增 322 条图谱关系，其中 6 条跨学科，连接英语定语从句、语文人物话语取证及来源核查、美术人物资料、数学样本范围及百分点。
 
-第 4 课「自我检测」从印刷第 72 页开始，书后词表从第 98 页开始。
+## 第 4 课 自我检测
+
+第 72–80 页使用国家平台同版书影第 79–87 张。133 个选练入口关联 131 个去重知识点，有 262 道诊断题，其中 113 道输入题。跨页选项涉及 2 个知识点，均保留原题页及选项页。 [教材目录与正文](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b9f9e380-dc25-4acc-b9ff-5ebfdb53afaf&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-selective1.json)
+
+| 印刷页 | 教材栏目 | 选练入口 | 内容 |
+|---|---|---:|---|
+| 72 | 自测阶梯 | 8 | 七阶及顶部感叹，从意愿、能力和求助到尝试及完成 |
+| 73–78 | 语法与词汇 | 99 | 五组原题，含 52 个语法题号和 53 个空位、13 道对话、12 处动词体和词形、11 处完形填空及运动动词篇图匹配 |
+| 79 | 听力 | 18 | 两组原题，含通知三问、六项是非、五个图中线索和四道关系词答复 |
+| 80 | 口语 | 8 | 四种师生或同伴口语情境，及唐诗、武术、传统中医和国画四种文化介绍 |
+
+语法自测第 1 组的第 22 与第 24 项保留第 73–74 页的跨页原题及选项。第 50 项按原编号保留两个介词空，并分别配练习。第 78 页按原图记录四种飞行、游动方向的配合，再与叙事原文核对。第 80 页四个对话情境均保留每位参与者不少于五句话的要求，口头表达由教师观察任务取证。
+
+18 个听辨入口配 36 段原创合成音频，题目以原创听段为答案证据。教材配套录音待复核。10 项课堂观察用于叙事复述、听后表达、四种口语交际及四种文化介绍。新增 144 条图谱关系，其中 6 条跨学科。
+
+第 4 课阅读、写作和课内词表从第 81 页接续，书后词表从第 98 页开始。
