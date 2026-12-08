@@ -65,7 +65,7 @@
 
 本课 46 个课次入口覆盖三组课前活动、14 组课堂练习和四组课后活动。新增 32 个知识点、64 道诊断题、22 段合成听辨和 41 条图谱关系，其中四条跨学科。沿用 14 个既有题组。第 42 页可参考原图练写字母，口语与手写仍有课堂观察任务。
 
-印刷第 40–42 页对应国家平台第 47–49 张原图。第 43–50 页的栏目和内容根据两份公开转写核对，教材入口标为「公开转写」，链接定位到对应页的文字。转写可能影响版面、图注与词表分列的复核。接口的 `page_images` 和 `transcribed_pages` 分别提供两类证据。 [国家平台本课首页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/47.jpg) · [公开转写](https://www.yeyulingfeng.com/wendang/91244278.html) · [对照转写](https://www.scribd.com/document/1048770055/%E6%A0%B9%E6%8D%AE2022%E5%B9%B4%E7%89%88%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2-%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6-%E4%BF%84%E8%AF%AD-%E4%B8%83%E5%B9%B4%E7%BA%A7-%E4%B8%8A%E5%86%8C)
+印刷第 40–42 页对应国家平台第 47–49 张原图。第 43–50 页已核对同版书影，能直接查看第 44 页选择问句的语调说明、第 46 页人物问答图及第 50 页课内词表。接口的 `page_images` 对应公开预览目录，`facsimile_pages` 给出后续书影，`transcribed_pages` 保留文字对照。 [国家平台本课首页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/47.jpg) · [公开转写](https://www.yeyulingfeng.com/wendang/91244278.html) · [对照转写](https://www.scribd.com/document/1048770055/%E6%A0%B9%E6%8D%AE2022%E5%B9%B4%E7%89%88%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2-%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6-%E4%BF%84%E8%AF%AD-%E4%B8%83%E5%B9%B4%E7%BA%A7-%E4%B8%8A%E5%86%8C)
 
 ## Уро́к 6
 
@@ -77,7 +77,7 @@
 | 58–59 | 含 ц 的词语与节律、区分市中心与首都、识别 ъ 的分隔作用、晚间问候、家庭介绍 |
 | 60–62 | 五组课后活动、17 个词项及一条晚间问候用语 |
 
-本课 52 个课次入口覆盖三组课前活动、18 组课堂练习和五组课后活动。新增 35 个知识点、70 道诊断题、22 段合成听辨及 47 条图谱关系，其中六条跨学科。沿用 17 个既有知识点。第 51–62 页的入口以印刷页码关联公开转写，图像和排版仍待按原图复核。 [第 6 课公开转写](https://www.yeyulingfeng.com/wendang/91244278.html)
+本课 52 个课次入口覆盖三组课前活动、18 组课堂练习和五组课后活动。新增 35 个知识点、70 道诊断题、22 段合成听辨及 47 条图谱关系，其中六条跨学科。沿用 17 个既有知识点。第 51–62 页均已核对同版书影。第 53 和 55 页可核对印刷体与手写体，第 61 页可对照中俄工艺图片，第 62 页收录本课词表。 [第 61 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/68.jpg) · [第 6 课公开转写](https://www.yeyulingfeng.com/wendang/91244278.html)
 
 第 61 页活动要求根据资料填写中俄手工艺对照表。题组用风筝、中国结、俄罗斯套娃和霍赫洛马彩绘核对俄语名称与出处，活动记录还可填材料或用途。 [风筝馆藏](https://gmfyg.org.cn/collection/list?category=06) · [中国结](https://www.lymuseum.cn/lbmoment/289.html) · [俄罗斯套娃](https://russianculture.cn/ru/proekt-russkij-muzej-detyam-predstavlen-v-rkts-v-pekine-2/) · [霍赫洛马彩绘花瓶](https://sswgw.org.cn/wwdc/sqlww/8466.htm)
 
@@ -94,7 +94,7 @@
 
 六个分项保留各自的练习编号，共 16 组。第 69–70 页的 17 个词项保留各自的印刷页码。新增 28 个知识点、56 道诊断题、28 段合成听辨和 36 条关系，另有 25 个课次入口沿用前六课的题组。五组选字母听写各配一道完整单词输入题。自测课可从「综合复习」进入，接口的 `review_groups` 返回分项及练习位置。
 
-第 63–70 页链接公开转写。图片匹配和唱诵的原图、原音仍待复核，课内自编题使用文字情境及合成短句。教师可在课堂记录原任务的口头复述、手写和唱诵表现。 [自测公开转写](https://www.yeyulingfeng.com/wendang/91244278.html)
+第 63–70 页的入口已关联同版书影。第 67 页可查看听力匹配图，第 69 页可核对唱诵版面。原配音频待复核，课内自编题使用文字情境及合成短句。教师可在课堂记录原任务的口头复述、手写和唱诵表现。 [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/74.jpg) · [第 69 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/76.jpg) · [自测公开转写](https://www.yeyulingfeng.com/wendang/91244278.html)
 
 七课正文与自测合计 290 个课次入口，对应 202 个去重知识点、106 个课内词项和 12 条常用表达。
 
@@ -112,4 +112,4 @@
 
 第 75 页分别登记字母、音、元音、辅音、清辅音和浊辅音、硬辅音和软辅音、音节、重音及节律。新增四个知识点、八道诊断题和十条图谱关系，其中两条跨学科。学生可用数学的分类计数分别记录字母和语音，用科学的振动观察区分声带振动与气流受阻。关于语音数量的题目使用本册教材的分类口径。
 
-正文、自测与书后两部分合计 389 个选练入口、206 个去重知识点。接口 `/api/practice/russian-pep-grade7-upper` 提供 `appendix_vocabulary` 和 `phonetics_items`。第 43–75 页均用公开转写定位，原图、原音及课堂实际表现仍待复核。 [教材公开转写](https://www.yeyulingfeng.com/wendang/91244278.html)
+正文、自测与书后两部分合计 389 个选练入口、206 个去重知识点。接口 `/api/practice/russian-pep-grade7-upper` 提供 `appendix_vocabulary` 和 `phonetics_items`。第 43–75 页的 33 张同版书影已逐页核对，145 个知识点的 237 条教材记录直接链接相应页。原配录音及学生课堂表现仍待核验。 [书后词表首页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/78.jpg) · [语音知识](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/920b02e2-b783-d924-0ee8-24f4e76989eb.t/zh-CN/1787023047528/transcode/image/82.jpg) · [教材公开转写](https://www.yeyulingfeng.com/wendang/91244278.html)

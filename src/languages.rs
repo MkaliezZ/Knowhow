@@ -2600,11 +2600,13 @@ pub fn check_russian_grade7_upper(graph: &Catalog) -> Result<RussianGrade7UpperC
             && book.volume == RUSSIAN_GRADE7_UPPER_VOLUME
             && book.reference == source.url
             && book.image_offset == 7
+            && book.public_preview_count == Some(49)
+            && book.metadata_sha256.as_deref() == Some("495a73e9bc2112fda7140e66a511811fb2a5e33bdaf23263a793f26aceaa685e")
             && book.page_images.keys().copied().eq(1..=42)
-            && book.page_images.iter().all(|(page, path)| {
-                [1, 2, 3].into_iter().any(|mirror| path.starts_with(&format!(
-                    "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE7_UPPER_BOOK_ID}.t/"
-                ))) && path.ends_with(&format!("/transcode/image/{}.jpg", page + book.image_offset))
+            && book.facsimile_pages.keys().copied().eq(43..=75)
+            && book.page_images.iter().chain(&book.facsimile_pages).all(|(page,path)| {
+                [1,2,3].into_iter().any(|mirror| path == &format!(
+                    "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{RUSSIAN_GRADE7_UPPER_BOOK_ID}.t/zh-CN/1787023047528/transcode/image/{}.jpg",page+book.image_offset))
             })
             && book.transcribed_pages.keys().copied().eq(43..=75)
             && book.transcribed_pages.values().all(|path| {
