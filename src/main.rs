@@ -426,10 +426,10 @@ async fn main() -> Result<()> {
                 "孩子与父母",
                 "教师与学生",
                 "人与人之间的关系",
-                "自测（第 70–77 页）",
+                "自测（第 70–92 页）",
             ]
             .into_iter()
-            .zip(russian_senior_selective4)
+            .zip(russian_senior_selective4.lessons)
             {
                 println!(
                     "人教版高中俄语选择性必修第四册《{title}》共 {} 个入口、{} 个听辨入口、{} 组编号活动和 {} 个词头（含 {} 项选学）",
@@ -440,6 +440,13 @@ async fn main() -> Result<()> {
                     lesson.elective_words
                 );
             }
+            println!(
+                "人教版高中俄语选择性必修第四册附录共 {} 个入口、{} 个字母词头、{} 个附列形式和 {} 条主题词表记录",
+                russian_senior_selective4.appendix_placements,
+                russian_senior_selective4.alphabetical_words,
+                russian_senior_selective4.alphabetical_forms,
+                russian_senior_selective4.thematic_entries
+            );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );

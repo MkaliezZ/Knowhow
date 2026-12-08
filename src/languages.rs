@@ -4732,9 +4732,7 @@ pub fn check_russian_senior_required3(graph: &Catalog) -> Result<RussianSeniorRe
     })
 }
 
-pub fn check_russian_senior_selective4(
-    graph: &Catalog,
-) -> Result<[RussianSeniorLessonCoverage; 4]> {
+pub fn check_russian_senior_selective4(graph: &Catalog) -> Result<RussianSeniorSelectiveCoverage> {
     const SOURCE: &str = "ru-pep-senior-selective4";
     let book: RussianTextbook = serde_json::from_str(RUSSIAN_SENIOR_SELECTIVE4_GUIDANCE)?;
     check_russian_senior_source(
@@ -4748,7 +4746,7 @@ pub fn check_russian_senior_selective4(
             image_stamp: "1756191736988",
             platform_page_count: 110,
         },
-        77,
+        99,
     )?;
     let (first, remaining) = book
         .sections
@@ -4757,9 +4755,12 @@ pub fn check_russian_senior_selective4(
     let (second, remaining) = remaining
         .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
         .context("missing Russian selective volume four second lesson")?;
-    let (third, review) = remaining
+    let (third, remainder) = remaining
         .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
         .context("missing Russian selective volume four third lesson")?;
+    let (review, appendices) = remainder
+        .split_at_checked(6)
+        .context("missing Russian selective volume four self-check")?;
     let mut placements = BTreeSet::new();
     let lessons = [
         check_russian_senior_selective4_lesson1(graph, &book, first, &mut placements)?,
@@ -4767,8 +4768,22 @@ pub fn check_russian_senior_selective4(
         check_russian_senior_selective4_lesson3(graph, &book, third, &mut placements)?,
         check_russian_selective4_review(graph, &book, review, &mut placements)?,
     ];
+    let (alphabetical_words, alphabetical_forms, thematic_entries) =
+        check_russian_selective4_appendices(
+            graph,
+            &book,
+            [first, second, third, review],
+            appendices,
+            &mut placements,
+        )?;
     check_russian_textbook_placements(graph, &book, SOURCE, placements)?;
-    Ok(lessons)
+    Ok(RussianSeniorSelectiveCoverage {
+        lessons,
+        appendix_placements: appendices.iter().map(|s| s.topics.len()).sum(),
+        alphabetical_words,
+        alphabetical_forms,
+        thematic_entries,
+    })
 }
 
 fn check_russian_selective4_review<'a>(
@@ -4789,6 +4804,9 @@ fn check_russian_selective4_review<'a>(
                 ("自测阶梯", [70, 70], 0),
                 ("语法与对话", [71, 73], 0),
                 ("第一单元", [74, 77], 18),
+                ("第二单元", [78, 83], 17),
+                ("第三单元", [84, 90], 0),
+                ("课内词表", [91, 92], 0),
             ],
             activities: [
                 (
@@ -4808,6 +4826,36 @@ fn check_russian_selective4_review<'a>(
                         (76, &[(76, 2)], None),
                         (76, &[(77, 2)], None),
                         (77, &[], None),
+                    ],
+                ),
+                (
+                    "第二单元",
+                    &[
+                        (78, &[(79, 3)], None),
+                        (79, &[(79, 1), (80, 12)], Some(13)),
+                        (80, &[(80, 3)], Some(3)),
+                        (80, &[], None),
+                        (81, &[(81, 7)], Some(7)),
+                        (81, &[], None),
+                        (81, &[(81, 3)], Some(3)),
+                        (81, &[(81, 3), (82, 2)], Some(5)),
+                        (82, &[], None),
+                        (82, &[(82, 2)], None),
+                        (83, &[(83, 4)], None),
+                    ],
+                ),
+                (
+                    "第三单元",
+                    &[
+                        (84, &[(84, 14)], Some(14)),
+                        (84, &[], None),
+                        (84, &[(84, 4)], None),
+                        (85, &[(85, 6)], Some(9)),
+                        (85, &[(86, 4)], None),
+                        (86, &[(86, 4)], Some(8)),
+                        (86, &[(87, 1), (88, 1)], None),
+                        (88, &[(89, 1), (90, 1)], None),
+                        (90, &[(90, 5)], None),
                     ],
                 ),
             ],
@@ -4860,17 +4908,119 @@ fn check_russian_selective4_review<'a>(
             "invalid Russian upbringing or respect word-family subgroup"
         );
     }
-    check_russian_selective1_observations(&sections[2..3], [&[74, 76, 76, 77]])?;
+    for (section, exercise, task, pages) in [
+        (3, 0, 0, &[(79_u16, 6_usize)][..]),
+        (3, 0, 1, &[(79, 3)]),
+        (3, 10, 1, &[(83, 11)]),
+        (3, 10, 2, &[(83, 5)]),
+        (3, 10, 3, &[(83, 3)]),
+        (4, 3, 0, &[(85, 2)]),
+        (4, 3, 1, &[(85, 1)]),
+        (4, 3, 2, &[(85, 2)]),
+        (4, 3, 3, &[(85, 2)]),
+        (4, 3, 4, &[(85, 1)]),
+        (4, 3, 5, &[(85, 1)]),
+        (4, 6, 0, &[(87, 7), (88, 2)]),
+        (4, 7, 0, &[(89, 4), (90, 2)]),
+        (4, 7, 1, &[(90, 6)]),
+    ] {
+        let review = &sections[section];
+        let group = &review.review_groups[0].exercises[exercise];
+        ensure!(
+            russian_exercise_parts_match(
+                &group.subitems[task].subitems,
+                pages,
+                &group.topics,
+                review
+            ),
+            "invalid nested Russian review activity {}.{} in {}",
+            exercise + 1,
+            task + 1,
+            review.chapter
+        );
+    }
+    check_russian_selective1_observations(
+        &sections[2..5],
+        [
+            &[74, 76, 76, 77],
+            &[79, 80, 81, 82, 82, 83],
+            &[84, 84, 86, 87, 88, 90, 90],
+        ],
+    )?;
+    let words = &sections[5];
+    check_russian_selective4_wordlist(
+        graph,
+        words,
+        [
+            (
+                91,
+                &[
+                    "ава́рия",
+                    "авиа́ция",
+                    "алле́я",
+                    "биогра́фия",
+                    "бра́ться/взя́ться",
+                    "дирижёр",
+                    "доходи́ть/дойти́",
+                    "есте́ственный",
+                    "запи́сывать/записа́ть",
+                    "запи́сываться/записа́ться",
+                    "кафе́",
+                    "к сожале́нию",
+                    "ме́неджер",
+                    "ми́лый",
+                    "направля́ть/напра́вить",
+                    "нача́льник",
+                    "неве́ста",
+                    "неме́цкий",
+                    "нигде́",
+                    "ого́нь",
+                    "проезжа́ть/прое́хать",
+                    "проспе́кт",
+                    "разбива́ть/разби́ть",
+                    "среда́",
+                    "сюрпри́з",
+                    "таре́лка",
+                    "у́ровень",
+                    "хор",
+                    "хоть",
+                    "япо́нский",
+                ],
+            ),
+            (
+                92,
+                &[
+                    "благодаря́",
+                    "взаимопонима́ние",
+                    "знамени́тый",
+                    "по́двиг",
+                    "связь",
+                ],
+            ),
+        ],
+        &[
+            "благодаря́",
+            "взаимопонима́ние",
+            "знамени́тый",
+            "по́двиг",
+            "связь",
+        ],
+        &[("ми́лый", "ми́ло")],
+    )?;
     Ok(RussianSeniorLessonCoverage {
         placements: sections.iter().map(|section| section.topics.len()).sum(),
-        listening: first_unit
-            .topics
+        listening: sections
             .iter()
+            .flat_map(|s| &s.topics)
             .filter(|entry| graph.topics[&entry.id].unit == "听辨")
             .count(),
         exercises,
-        words: 0,
-        elective_words: 0,
+        words: words.lesson_vocabulary.len(),
+        elective_words: words
+            .lesson_vocabulary
+            .iter()
+            .filter(|w| w.elective)
+            .count(),
     })
 }
 
@@ -6183,17 +6333,14 @@ fn check_russian_selective3_review<'a>(
     })
 }
 
-fn check_russian_selective3_appendices<'a>(
+fn check_russian_selective_alphabetical(
     graph: &Catalog,
-    book: &'a RussianTextbook,
     lessons: [&[RussianTextbookSection]; 4],
-    appendices: &'a [RussianTextbookSection],
-    placements: &mut RussianPlacements<'a>,
-) -> Result<(usize, usize, usize)> {
-    let [alphabetical, themes @ ..] = appendices else {
-        anyhow::bail!("missing Russian selective volume 3 alphabetical or thematic appendix");
-    };
-    check_russian_appendix_section(alphabetical, "全册词汇表", "全册词汇表", [99, 102])?;
+    alphabetical: &RussianTextbookSection,
+    expected_pages: [(u16, usize); 4],
+    expected_forms: usize,
+    includes_index_only: bool,
+) -> Result<usize> {
     let mut lesson_terms: BTreeMap<_, _> = (1_u8..)
         .zip(lessons)
         .flat_map(|(number, sections)| {
@@ -6218,17 +6365,18 @@ fn check_russian_selective3_appendices<'a>(
                     && row.lesson == lesson
                     && row.lesson_printed_page == term.printed_page
                     && row.related_form.as_ref().map(|form| form.form.as_str())
-                        == if row.word == "чуде́сный" {
+                        == if includes_index_only && row.word == "чуде́сный" {
                             None
                         } else {
                             term.related_form.as_deref()
                         },
-                "invalid Russian selective volume 3 alphabetical lesson mapping: {}",
+                "invalid Russian selective alphabetical lesson mapping: {}",
                 row.word
             );
         } else {
             ensure!(
-                row.topic == "ru.pep-senior-selective2-appendix-theme-socks"
+                includes_index_only
+                    && row.topic == "ru.pep-senior-selective2-appendix-theme-socks"
                     && row.printed_page == 101
                     && row.lesson == 4
                     && row.lesson_printed_page == 76
@@ -6238,7 +6386,7 @@ fn check_russian_selective3_appendices<'a>(
                         .any(|t| t.id == row.topic && t.printed_page == 76)
                     && row.word == "носки́"
                     && row.related_form.is_none(),
-                "unrecognized Russian selective volume 3 alphabetical headword: {}",
+                "unrecognized Russian selective alphabetical headword: {}",
                 row.word
             );
             index_only += 1;
@@ -6250,7 +6398,7 @@ fn check_russian_selective3_appendices<'a>(
                 && !row.starred
                 && !row.proper
                 && placed.insert((row.topic.as_str(), row.printed_page)),
-            "invalid Russian selective volume 3 alphabetical headword: {}",
+            "invalid Russian selective alphabetical headword: {}",
             row.word
         );
         *pages.entry(row.printed_page).or_insert(0) += 1;
@@ -6261,28 +6409,85 @@ fn check_russian_selective3_appendices<'a>(
                 .is_some_and(|topic| topic.aliases.iter().any(|alias| alias == &form.form));
             ensure!(
                 linked_form && placed.insert((form.topic.as_str(), row.printed_page)),
-                "invalid Russian selective volume 3 alphabetical related form: {}",
+                "invalid Russian selective alphabetical related form: {}",
                 form.form
             );
             forms += 1;
         }
     }
     ensure!(
-        index_only == 1
-            && forms == 15
+        index_only == usize::from(includes_index_only)
+            && forms == expected_forms
             && lesson_terms.is_empty()
-            && pages
-                .into_iter()
-                .eq([(99, 35), (100, 38), (101, 48), (102, 34)])
+            && pages.into_iter().eq(expected_pages)
             && placed
                 == alphabetical
                     .topics
                     .iter()
                     .map(|row| (row.id.as_str(), row.printed_page))
                     .collect(),
-        "incomplete Russian selective volume 3 alphabetical index"
+        "incomplete Russian selective alphabetical index"
     );
 
+    Ok(forms)
+}
+
+fn check_russian_selective_appendix_links<'a>(
+    graph: &Catalog,
+    book: &'a RussianTextbook,
+    appendices: &'a [RussianTextbookSection],
+    placements: &mut RussianPlacements<'a>,
+) -> Result<()> {
+    for section in appendices {
+        let (_, listening) = check_russian_textbook_topics(graph, book, section, 12, placements)?;
+        ensure!(
+            listening == 0,
+            "unexpected listening in Russian selective appendices"
+        );
+        let mut prior_headword = None;
+        let mut headwords = BTreeSet::new();
+        for row in &section.thematic_vocabulary {
+            match row.kind {
+                RussianThematicTermKind::Headword => {
+                    ensure!(
+                        row.headword.is_none() && headwords.insert(row.item.as_str()),
+                        "duplicate Russian selective theme headword: {}",
+                        row.item
+                    );
+                    prior_headword = Some(row.item.as_str());
+                }
+                RussianThematicTermKind::Collocation | RussianThematicTermKind::Example => {
+                    ensure!(
+                        prior_headword.is_some() && row.headword.as_deref() == prior_headword,
+                        "invalid Russian selective parent headword: {}",
+                        row.item
+                    );
+                }
+            }
+        }
+    }
+    Ok(())
+}
+
+fn check_russian_selective3_appendices<'a>(
+    graph: &Catalog,
+    book: &'a RussianTextbook,
+    lessons: [&[RussianTextbookSection]; 4],
+    appendices: &'a [RussianTextbookSection],
+    placements: &mut RussianPlacements<'a>,
+) -> Result<(usize, usize, usize)> {
+    let [alphabetical, themes @ ..] = appendices else {
+        anyhow::bail!("missing Russian selective volume 3 alphabetical or thematic appendix");
+    };
+    check_russian_appendix_section(alphabetical, "全册词汇表", "全册词汇表", [99, 102])?;
+    let forms = check_russian_selective_alphabetical(
+        graph,
+        lessons,
+        alphabetical,
+        [(99, 35), (100, 38), (101, 48), (102, 34)],
+        15,
+        true,
+    )?;
     check_russian_senior_themes(
         themes,
         &[
@@ -6310,34 +6515,65 @@ fn check_russian_selective3_appendices<'a>(
             (104, "Кли́мат разнообра́зен."),
         ],
     )?;
-    for section in appendices {
-        let (_, listening) = check_russian_textbook_topics(graph, book, section, 12, placements)?;
-        ensure!(
-            listening == 0,
-            "unexpected listening in Russian selective volume 3 appendices"
-        );
-        let mut prior_headword = None;
-        let mut headwords = BTreeSet::new();
-        for row in &section.thematic_vocabulary {
-            match row.kind {
-                RussianThematicTermKind::Headword => {
-                    ensure!(
-                        row.headword.is_none() && headwords.insert(row.item.as_str()),
-                        "duplicate Russian selective volume 3 theme headword: {}",
-                        row.item
-                    );
-                    prior_headword = Some(row.item.as_str());
-                }
-                RussianThematicTermKind::Collocation | RussianThematicTermKind::Example => {
-                    ensure!(
-                        prior_headword.is_some() && row.headword.as_deref() == prior_headword,
-                        "invalid Russian selective volume 3 parent headword: {}",
-                        row.item
-                    );
-                }
-            }
-        }
-    }
+    check_russian_selective_appendix_links(graph, book, appendices, placements)?;
+    Ok((
+        alphabetical.appendix_vocabulary.len(),
+        forms,
+        appendices
+            .iter()
+            .map(|section| section.thematic_vocabulary.len())
+            .sum(),
+    ))
+}
+
+fn check_russian_selective4_appendices<'a>(
+    graph: &Catalog,
+    book: &'a RussianTextbook,
+    lessons: [&[RussianTextbookSection]; 4],
+    appendices: &'a [RussianTextbookSection],
+    placements: &mut RussianPlacements<'a>,
+) -> Result<(usize, usize, usize)> {
+    let [alphabetical, themes @ ..] = appendices else {
+        anyhow::bail!("missing Russian selective volume 4 alphabetical or thematic appendix");
+    };
+    check_russian_appendix_section(alphabetical, "全册词汇表", "全册词汇表", [93, 96])?;
+    let forms = check_russian_selective_alphabetical(
+        graph,
+        lessons,
+        alphabetical,
+        [(93, 41), (94, 34), (95, 46), (96, 32)],
+        14,
+        false,
+    )?;
+    check_russian_senior_themes(
+        themes,
+        &[
+            ("人与自我 · 相识、会面", [97, 97], [18, 0], [17, 0, 1], 2),
+            ("人与自我 · 礼貌用语", [97, 97], [1, 0], [1, 0, 0], 0),
+            ("人与自我 · 住所", [97, 98], [21, 15], [28, 7, 1], 2),
+            (
+                "人与自我 · 留学、实习、工作",
+                [98, 98],
+                [32, 0],
+                [31, 1, 0],
+                5,
+            ),
+            ("人与社会 · 教育", [98, 99], [8, 25], [27, 4, 2], 6),
+            ("人与自然 · 气候、季节", [99, 99], [11, 0], [10, 0, 1], 0),
+            ("人与自然 · 时间", [99, 99], [10, 0], [10, 0, 0], 0),
+        ],
+        &[
+            (97, "Всем прия́тного аппети́та!"),
+            (97, "Часы́ отстаю́т на 5 мину́т."),
+            (99, "Кни́га — исто́чник зна́ний."),
+            (
+                99,
+                "В Росси́и шко́льники называ́ют учителе́й по и́мени-о́тчеству.",
+            ),
+            (99, "Со́лнце све́тит."),
+        ],
+    )?;
+    check_russian_selective_appendix_links(graph, book, appendices, placements)?;
     Ok((
         alphabetical.appendix_vocabulary.len(),
         forms,

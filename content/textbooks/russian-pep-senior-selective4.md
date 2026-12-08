@@ -1,6 +1,6 @@
 # 人教版高中俄语选择性必修第四册逐页对照
 
-国家平台教材标识为 `843d88cb-5137-4498-b9d9-b3bb3e8a1b07`。第 5–6 张目录列出四课，分别是《孩子与父母》（印刷第 1 页起）、《教师与学生》（第 25 页起）、《人与人之间的关系》（第 45 页起）及《自测》（第 70 页起）。印刷第 1–77 页与平台第 8–84 张一一对应。 [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.json) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/5.jpg)
+国家平台教材标识为 `843d88cb-5137-4498-b9d9-b3bb3e8a1b07`。第 5–6 张目录列出四课，分别是《孩子与父母》（印刷第 1 页起）、《教师与学生》（第 25 页起）、《人与人之间的关系》（第 45 页起）及《自测》（第 70 页起）。印刷第 1–99 页与平台第 8–106 张一一对应。 [平台元数据](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.json) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/5.jpg)
 
 ## 第 1 课 · 孩子与父母
 
@@ -52,16 +52,20 @@
 
 52 个不同知识点中，34 个为本次新增，配有 68 道诊断题、37 条图谱关系，其中 3 条跨学科。升学听辨参照教材的两种说话立场、10 条判断与 6 处续句新编了 36 段合成录音，可练习辨认说话人、观点、条件和时间。 [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/82.jpg) · [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/83.jpg)
 
-## 全册剩余练习
+### 第二单元 · 教师与学生
 
-书后字母词表在第 96 页结束，第 97–99 页是主题词表，其后为后记。按印刷学习页计，本册已接入 77/99 页。 [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/103.jpg) · [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/106.jpg) · [后记](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/107.jpg)
+第 78–83 页共 11 组练习。学生从柯尔恰克的传记找出支持人物评价的具体行动，用俄语写读后感；在学校回忆中填写 13 处词形，练习 7 对品质反义词，并给老师写一张贺卡。第 83 页的听辨把两种板书场景、11 条判断和 5 处续句分别关联到练习，共 17 项、34 段新编合成录音。教师可用 6 项课堂观察记录看图叙述、贺卡及双人交谈的表现。 [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/85.jpg) · [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/87.jpg) · [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/90.jpg)
 
-余下 22 个学习页的书影均已取得。两个自测单元占 13 页，课内词表占 2 页，两份书后词表占 7 页。
+### 第三单元 · 交往与礼貌
 
-| 教材内容 | 印刷页 | 已核对的任务与原页 |
+第 84–90 页共 9 组练习。学生在短文中练习 14 处词形，通过 6 段对话区分不定代词与否定代词。读《Случай с книгой》时，可从 9 组角色中任选一组编对白，再把童年回忆改写成第三人称。《Заячьи лапы》保留 6 项译意匹配与 6 个可讨论的主旨。书面与口头开放表达配有 7 项课堂观察，接受能用文本或画面支持的不同解读。 [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/91.jpg) · [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/94.jpg) · [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/97.jpg)
+
+## 课内与书后词表
+
+| 栏目 | 印刷页 | 可选练的内容 |
 | --- | --- | --- |
-| 第二单元 | 78–83 | 11 组任务。读科扎克的事迹，运用词形介绍学校与老师，写贺卡、找反义词、看图叙述、补对话，听学生介绍教师。 [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/85.jpg) · [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/87.jpg) · [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/90.jpg) |
-| 第三单元 | 84–90 | 9 组任务。读现代交往与礼貌，讨论通信方式，处理否定代词，读《Случай с книгой》和《Заячьи лапы》，根据材料及配图讨论人物行动。 [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/91.jpg) · [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/94.jpg) · [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/97.jpg) |
-| 课内词表 | 91–92 | 第 91 页 30 个词头及附列副词 ми́ло，第 92 页另列 5 个选学词。среда́ 在本课指环境或氛围。 [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/98.jpg) · [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/99.jpg) |
-| 字母词表 | 93–96（4 页） | 四页分别列 41、34、46、32 个词头。153 个词头和 14 个附列形式均已按印刷课号回查到对应课内词表，待接入附录选练。 [第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/100.jpg) · [第 95 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/102.jpg) · [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/103.jpg) |
-| 主题词表 | 97–99（3 页） | 按人与自我、人与社会、人与自然三类主题列出 141 条记录，各页 40、55、46 条。15 项带星号，原书用星号标明该版教材所据的 2017 年课标以外词汇，待逐项接入。 [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/104.jpg) · [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/105.jpg) · [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/106.jpg) |
+| 自测课内词表 | 91–92 | 30 个常规词头、5 个选学词头，另有副词 ми́ло。среда́ 在本课表示环境。 [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/98.jpg) · [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/99.jpg) |
+| 全册字母词表 | 93–96 | 153 个词头，四页分别为 41、34、46、32 项。保留 14 个附列形式，全部按印刷课号回查课内词表。 [第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/100.jpg) · [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/103.jpg) |
+| 主题词表 | 97–99 | 共 141 条，分属 7 个栏目。每条例句和搭配均与所属词头关联；15 个星标沿用原书对 2017 年课标外词汇的标记。 [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/104.jpg) · [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/105.jpg) · [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/843d88cb-5137-4498-b9d9-b3bb3e8a1b07.t/zh-CN/1756191736988/transcode/image/106.jpg) |
+
+第四册 99 个印刷学习页共 1,153 个选练入口。同一知识点在课内、字母词表和主题词表可以多次出现。原配录音仍待核对。
