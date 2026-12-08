@@ -363,7 +363,7 @@ async fn main() -> Result<()> {
                 russian_senior_required3.thematic_entries,
                 russian_senior_required3.appendix_placements,
             );
-            for (index, lesson) in russian_senior_selective1.iter().enumerate() {
+            for (index, lesson) in russian_senior_selective1.lessons.iter().enumerate() {
                 println!(
                     "人教版高中俄语选择性必修第一册第 {} 课：{} 个选练入口、{} 个听辨入口、{} 组编号活动及 {} 个词项（含 {} 个选学词项）",
                     index + 1,
@@ -374,6 +374,13 @@ async fn main() -> Result<()> {
                     lesson.elective_words,
                 );
             }
+            println!(
+                "人教版高中俄语选择性必修第一册附录：{} 个选练入口、{} 个字母词头、{} 个附列形式、{} 条主题词表记录",
+                russian_senior_selective1.appendix_placements,
+                russian_senior_selective1.alphabetical_words,
+                russian_senior_selective1.alphabetical_forms,
+                russian_senior_selective1.thematic_entries,
+            );
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );

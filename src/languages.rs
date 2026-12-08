@@ -365,6 +365,8 @@ struct RussianTextbookSection {
     #[serde(default)]
     review_steps: Vec<RussianTextbookItem>,
     #[serde(default)]
+    jar_pieces: Vec<RussianJarPiece>,
+    #[serde(default)]
     self_assessment: Vec<RussianReviewSelfAssessment>,
     lesson_vocabulary: Vec<RussianLessonTerm>,
     #[serde(default)]
@@ -537,6 +539,16 @@ struct RussianThematicTerm {
     kind: RussianThematicTermKind,
     starred: bool,
     topic: String,
+    headword: Option<String>,
+}
+
+#[derive(Deserialize)]
+struct RussianJarPiece {
+    printed_page: u16,
+    number: usize,
+    topic: String,
+    description: String,
+    letter: Option<String>,
 }
 
 #[derive(Deserialize)]
@@ -667,6 +679,14 @@ pub struct RussianSeniorLessonCoverage {
 
 pub struct RussianSeniorRequired3Coverage {
     pub lessons: [RussianSeniorLessonCoverage; 5],
+    pub appendix_placements: usize,
+    pub alphabetical_words: usize,
+    pub alphabetical_forms: usize,
+    pub thematic_entries: usize,
+}
+
+pub struct RussianSeniorSelective1Coverage {
+    pub lessons: [RussianSeniorLessonCoverage; 4],
     pub appendix_placements: usize,
     pub alphabetical_words: usize,
     pub alphabetical_forms: usize,
@@ -4679,9 +4699,7 @@ pub fn check_russian_senior_required3(graph: &Catalog) -> Result<RussianSeniorRe
     })
 }
 
-pub fn check_russian_senior_selective1(
-    graph: &Catalog,
-) -> Result<[RussianSeniorLessonCoverage; 4]> {
+pub fn check_russian_senior_selective1(graph: &Catalog) -> Result<RussianSeniorSelective1Coverage> {
     let book: RussianTextbook = serde_json::from_str(RUSSIAN_SENIOR_SELECTIVE1_GUIDANCE)?;
     check_russian_senior_source(
         graph,
@@ -4694,7 +4712,7 @@ pub fn check_russian_senior_selective1(
             image_stamp: "1787023141713",
             platform_page_count: 114,
         },
-        80,
+        104,
     )?;
     let (health, rest) = book
         .sections
@@ -4703,16 +4721,39 @@ pub fn check_russian_senior_selective1(
     let (art, rest) = rest
         .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
         .context("missing Russian selective volume 1 hobbies lesson")?;
-    let (hobbies, review) = rest
+    let (hobbies, rest) = rest
         .split_at_checked(RUSSIAN_SENIOR_SECTION_LABELS.len())
         .context("missing Russian selective volume 1 review")?;
+    let (review, appendices) = rest
+        .split_at_checked(7)
+        .context("missing Russian selective volume 1 appendices")?;
     let mut placements = BTreeSet::new();
-    let health = check_russian_selective1_health(graph, &book, health, &mut placements)?;
-    let art = check_russian_selective1_art(graph, &book, art, &mut placements)?;
-    let hobbies = check_russian_selective1_hobbies(graph, &book, hobbies, &mut placements)?;
-    let review = check_russian_selective1_review(graph, &book, review, &mut placements)?;
+    let health_coverage = check_russian_selective1_health(graph, &book, health, &mut placements)?;
+    let art_coverage = check_russian_selective1_art(graph, &book, art, &mut placements)?;
+    let hobbies_coverage =
+        check_russian_selective1_hobbies(graph, &book, hobbies, &mut placements)?;
+    let review_coverage = check_russian_selective1_review(graph, &book, review, &mut placements)?;
+    let (alphabetical_words, alphabetical_forms, thematic_entries) =
+        check_russian_selective1_appendices(
+            graph,
+            &book,
+            [health, art, hobbies, review],
+            appendices,
+            &mut placements,
+        )?;
     check_russian_textbook_placements(graph, &book, RUSSIAN_SENIOR_SELECTIVE1_SOURCE, placements)?;
-    Ok([health, art, hobbies, review])
+    Ok(RussianSeniorSelective1Coverage {
+        lessons: [
+            health_coverage,
+            art_coverage,
+            hobbies_coverage,
+            review_coverage,
+        ],
+        appendix_placements: appendices.iter().map(|section| section.topics.len()).sum(),
+        alphabetical_words,
+        alphabetical_forms,
+        thematic_entries,
+    })
 }
 
 fn check_russian_selective1_review<'a>(
@@ -4721,7 +4762,16 @@ fn check_russian_selective1_review<'a>(
     sections: &'a [RussianTextbookSection],
     placements: &mut RussianPlacements<'a>,
 ) -> Result<RussianSeniorLessonCoverage> {
-    let [intro, grammar, listening, speaking] = sections else {
+    let [
+        intro,
+        grammar,
+        listening,
+        speaking,
+        reading,
+        writing,
+        vocabulary,
+    ] = sections
+    else {
         anyhow::bail!("missing Russian selective volume 1 review sections");
     };
     let mut ids = Vec::with_capacity(sections.len());
@@ -4730,6 +4780,9 @@ fn check_russian_selective1_review<'a>(
         ("语法与词汇", [73, 78], 0),
         ("听力", [79, 79], 18),
         ("口语", [80, 80], 0),
+        ("阅读", [81, 89], 0),
+        ("写作", [89, 96], 0),
+        ("课内词表", [96, 97], 0),
     ]) {
         let (section_ids, count) =
             check_russian_textbook_topics(graph, book, section, 11, placements)?;
@@ -4738,7 +4791,7 @@ fn check_russian_selective1_review<'a>(
                 && section.unit == "第 4 课 · 自我检测"
                 && section.printed_pages == pages
                 && count == audio
-                && section.lesson_vocabulary.is_empty()
+                && (section.lesson_vocabulary.is_empty() == (title != "课内词表"))
                 && section
                     .topics
                     .iter()
@@ -4782,7 +4835,7 @@ fn check_russian_selective1_review<'a>(
     );
 
     let mut exercises = 0;
-    let activities: [(&str, &[RussianSeniorActivityLayout]); 3] = [
+    let activities: [(&str, &[RussianSeniorActivityLayout]); 5] = [
         (
             "语法与词汇",
             &[
@@ -4795,6 +4848,34 @@ fn check_russian_selective1_review<'a>(
         ),
         ("听力", &[(79, &[(79, 3)], Some(3)), (79, &[(79, 3)], None)]),
         ("口语", &[(80, &[(80, 4)], None), (80, &[(80, 4)], None)]),
+        (
+            "阅读",
+            &[
+                (81, &[(82, 5)], Some(5)),
+                (82, &[(83, 6)], Some(6)),
+                (83, &[(83, 1), (84, 1)], None),
+                (85, &[(85, 8)], Some(8)),
+                (85, &[(87, 3)], None),
+                (87, &[(88, 3)], None),
+                (88, &[(88, 1), (89, 1)], Some(14)),
+            ],
+        ),
+        (
+            "写作",
+            &[
+                (89, &[(89, 1), (90, 1)], None),
+                (90, &[(90, 7), (91, 7)], Some(14)),
+                (91, &[(91, 3), (92, 3)], Some(6)),
+                (92, &[(92, 6)], Some(6)),
+                (92, &[(92, 6)], Some(6)),
+                (93, &[(93, 4)], Some(4)),
+                (93, &[(93, 4), (94, 1)], Some(5)),
+                (94, &[(94, 8)], Some(16)),
+                (94, &[(94, 2)], Some(2)),
+                (95, &[(95, 3)], None),
+                (96, &[(96, 13)], None),
+            ],
+        ),
     ];
     for ((section, section_ids), (title, layout)) in
         sections[1..].iter().zip(&ids[1..]).zip(activities)
@@ -4871,15 +4952,391 @@ fn check_russian_selective1_review<'a>(
             }),
         "incomplete Russian selective review oral scenarios",
     );
-    check_russian_selective1_observations(sections, [&[], &[78], &[79], &[80; 8]])?;
+    check_russian_selective1_review_reading(reading)?;
+    check_russian_selective1_review_writing(writing)?;
+    check_russian_selective1_review_wordlist(vocabulary)?;
+    check_russian_selective1_observations(
+        sections,
+        [
+            &[],
+            &[78],
+            &[79],
+            &[80; 8],
+            &[82, 83, 84, 84, 84, 84, 84, 87, 87, 87, 88, 88, 89],
+            &[90, 91, 92, 92, 92, 93, 94, 94, 95, 95, 96],
+            &[],
+        ],
+    )?;
 
     Ok(RussianSeniorLessonCoverage {
         placements: sections.iter().map(|section| section.topics.len()).sum(),
         listening: ids[2].len(),
         exercises,
-        words: 0,
-        elective_words: 0,
+        words: vocabulary.lesson_vocabulary.len(),
+        elective_words: vocabulary
+            .lesson_vocabulary
+            .iter()
+            .filter(|term| term.elective)
+            .count(),
     })
+}
+
+fn check_russian_selective1_review_reading(section: &RussianTextbookSection) -> Result<()> {
+    let exercises = &section.review_groups[0].exercises;
+    let layouts = [
+        (
+            &exercises[2],
+            &[(&[(83, 4), (84, 18)][..], Some(22)), (&[(84, 5)][..], None)][..],
+        ),
+        (
+            &exercises[4],
+            &[
+                (&[(87, 3)][..], None),
+                (&[(87, 2)][..], None),
+                (&[][..], None),
+            ][..],
+        ),
+        (
+            &exercises[6],
+            &[(&[(88, 10)][..], Some(10)), (&[(89, 4)][..], Some(4))][..],
+        ),
+    ];
+    for (exercise, layout) in layouts {
+        ensure!(
+            exercise.subitems.len() == layout.len()
+                && exercise
+                    .subitems
+                    .iter()
+                    .zip(layout)
+                    .all(|(part, &(pages, slots))| {
+                        part.response_slots == slots
+                            && russian_exercise_parts_match(
+                                &part.subitems,
+                                pages,
+                                &exercise.topics,
+                                section,
+                            )
+                    }),
+            "invalid Russian selective review reading subtasks on printed page {}",
+            exercise.printed_page,
+        );
+    }
+    let positions = [
+        "上排第 1 幅",
+        "上排第 2 幅",
+        "下排第 1 幅",
+        "下排第 2 幅",
+        "上排第 3 幅",
+        "上排第 4 幅",
+        "下排第 3 幅",
+        "下排第 4 幅",
+    ];
+    ensure!(
+        exercises[0].subitems.iter().take(4).all(|part| {
+            section
+                .topics
+                .iter()
+                .any(|row| row.id == part.topic && row.printed_page == 81)
+        }) && exercises[3]
+            .subitems
+            .iter()
+            .map(|part| part.printed_label.as_deref())
+            .eq(positions.map(Some))
+            && section.films.len() == 1
+            && section.films.iter().all(|film| {
+                film.printed_page == 83
+                    && film.title == "Па́вел Корча́гин"
+                    && film.production == "1956"
+                    && film.reference == "https://gosfilmofond.ru/films/243062/"
+                    && exercises[2].topics.contains(&film.topic)
+            })
+            && section
+                .cultural_figures
+                .iter()
+                .map(|row| row.printed_page)
+                .eq([83, 88, 89])
+            && section.supporting_references.len() == 4
+            && section.supporting_references.iter().all(|row| {
+                row.reference.starts_with("https://")
+                    && section.topics.iter().any(|topic| topic.id == row.topic)
+            }),
+        "missing Russian selective review reading source details",
+    );
+    Ok(())
+}
+
+fn check_russian_selective1_review_writing(section: &RussianTextbookSection) -> Result<()> {
+    let exercises = &section.review_groups[0].exercises;
+    let letter = &exercises[0];
+    let boat = &exercises[9];
+    ensure!(
+        russian_exercise_parts_match(
+            &letter.subitems[0].subitems,
+            &[(89, 11)],
+            &letter.topics,
+            section
+        ) && letter.subitems[1].response_slots == Some(4)
+            && russian_exercise_parts_match(
+                &letter.subitems[1].subitems,
+                &[(90, 4)],
+                &letter.topics,
+                section
+            )
+            && exercises[7]
+                .subitems
+                .iter()
+                .all(|part| part.response_slots == Some(2))
+            && russian_exercise_parts_match(
+                &boat.subitems[2].subitems,
+                &[(95, 2)],
+                &boat.topics,
+                section
+            ),
+        "invalid Russian selective review letter, table or river puzzle",
+    );
+
+    let pieces = &section.jar_pieces;
+    let inventory = &exercises[10].subitems;
+    let matched: Vec<_> = pieces
+        .iter()
+        .filter_map(|row| row.letter.as_deref().map(|letter| (row.number, letter)))
+        .collect();
+    ensure!(
+        pieces.len() == inventory.len()
+            && pieces
+                .iter()
+                .zip(inventory)
+                .enumerate()
+                .all(|(index, (piece, part))| {
+                    piece.number == index + 1
+                        && piece.printed_page == 96
+                        && piece.topic == part.topic
+                        && !piece.description.trim().is_empty()
+                })
+            && matched
+                == [
+                    (1, "И"),
+                    (2, "Б"),
+                    (5, "В"),
+                    (6, "Ж"),
+                    (7, "Н"),
+                    (10, "Е"),
+                    (11, "А"),
+                    (12, "К"),
+                    (13, "З")
+                ],
+        "invalid Russian selective review jar pieces",
+    );
+    Ok(())
+}
+
+fn check_russian_selective1_review_wordlist(section: &RussianTextbookSection) -> Result<()> {
+    let expected = [
+        (96, "апельси́н", false),
+        (96, "биологи́ческий", false),
+        (96, "бу́ква", false),
+        (96, "влия́ние", false),
+        (96, "где́-то", false),
+        (96, "достава́ть/доста́ть", false),
+        (96, "дружи́ться/подружи́ться", false),
+        (96, "за́муж", false),
+        (96, "зарубе́жный", false),
+        (96, "кольцо́", false),
+        (96, "лев", false),
+        (96, "ли́ния", false),
+        (97, "мо́крый", false),
+        (97, "одея́ло", false),
+        (97, "ока́зывать/оказа́ть", false),
+        (97, "осе́нний", false),
+        (97, "отли́чник", false),
+        (97, "па́дать/упа́сть", false),
+        (97, "перевози́ть/перевезти́", false),
+        (97, "победи́тель", false),
+        (97, "повсю́ду", false),
+        (97, "приме́р", false),
+        (97, "соверша́ть/соверши́ть", false),
+        (97, "спуска́ться/спусти́ться", false),
+        (97, "стари́к", false),
+        (97, "сто́лько", false),
+        (97, "судьба́", false),
+        (97, "сухо́й", false),
+        (97, "теря́ть/потеря́ть", false),
+        (97, "улета́ть/улете́ть", false),
+        (97, "урожа́й", false),
+        (97, "у́стный", false),
+        (97, "францу́зский", false),
+        (97, "ци́фра", false),
+        (97, "всё равно́", true),
+        (97, "охо́та", true),
+        (97, "всей душо́й", true),
+        (97, "смея́ться над кем", true),
+    ];
+    let forms = BTreeMap::from([
+        ("мо́крый", "мо́кро"),
+        ("отли́чник", "отли́чница"),
+        ("сухо́й", "су́хо"),
+        ("у́стный", "у́стно"),
+    ]);
+    let words = &section.lesson_vocabulary;
+    ensure!(
+        section.review_groups.is_empty()
+            && words
+                .iter()
+                .map(|row| (row.printed_page, row.word.as_str(), row.elective))
+                .eq(expected)
+            && words
+                .iter()
+                .map(|row| row.topic.as_str())
+                .collect::<BTreeSet<_>>()
+                .len()
+                == words.len()
+            && words
+                .iter()
+                .filter(|row| !row.inflected_forms.is_empty())
+                .count()
+                == 12
+            && words.iter().all(|row| {
+                row.related_form.as_deref() == forms.get(row.word.as_str()).copied()
+                    && section.topics.iter().any(|topic| {
+                        topic.id == row.topic && topic.printed_page == row.printed_page
+                    })
+            })
+            && words.iter().any(|row| row.word == "перевози́ть/перевезти́"
+                && row.inflected_forms.ends_with(&[
+                    "перевёз".into(),
+                    "перевезла́".into(),
+                    "перевезло́".into(),
+                    "перевезли́".into()
+                ])),
+        "invalid Russian selective self-check wordlist"
+    );
+    Ok(())
+}
+
+fn check_russian_selective1_appendices<'a>(
+    graph: &Catalog,
+    book: &'a RussianTextbook,
+    lessons: [&[RussianTextbookSection]; 4],
+    appendices: &'a [RussianTextbookSection],
+    placements: &mut RussianPlacements<'a>,
+) -> Result<(usize, usize, usize)> {
+    let (alphabetical, themes) = appendices
+        .split_first()
+        .context("missing Russian selective glossary")?;
+    check_russian_appendix_section(alphabetical, "全册词汇表", "全册词汇表", [98, 101])?;
+    let layouts = [
+        ("人与自我 · 兴趣", [102, 102], [20, 0], [16, 4, 0], 7),
+        ("人与自我 · 健康", [102, 102], [16, 0], [16, 0, 0], 0),
+        ("人与社会 · 医疗、保健", [102, 103], [3, 16], [14, 2, 3], 0),
+        (
+            "人与社会 · 艺术、文化、文学",
+            [103, 104],
+            [40, 36],
+            [71, 4, 1],
+            14,
+        ),
+        ("人与自然 · 植物", [104, 104], [11, 0], [9, 1, 1], 1),
+    ];
+    let examples = [
+        (102, "На что вы жа́луетесь?"),
+        (103, "Врач спас жизнь больно́му."),
+        (103, "Опера́ция удала́сь."),
+        (104, "Изве́стный режиссёр снял э́тот фильм."),
+        (104, "Не́которые дере́вья расту́т о́чень ме́дленно."),
+    ];
+    check_russian_senior_themes(themes, &layouts, &examples)?;
+    for section in appendices {
+        let (_, listening) = check_russian_textbook_topics(graph, book, section, 11, placements)?;
+        ensure!(
+            listening == 0,
+            "unexpected listening in Russian selective glossary"
+        );
+        let mut headwords = BTreeSet::new();
+        for row in &section.thematic_vocabulary {
+            match row.kind {
+                RussianThematicTermKind::Headword => {
+                    ensure!(
+                        row.headword.is_none() && headwords.insert(row.item.as_str()),
+                        "invalid Russian selective vocabulary headword {}",
+                        row.item
+                    );
+                }
+                RussianThematicTermKind::Collocation | RussianThematicTermKind::Example => {
+                    ensure!(
+                        row.headword
+                            .as_deref()
+                            .is_some_and(|word| headwords.contains(word)),
+                        "missing preceding Russian selective headword for {}",
+                        row.item
+                    );
+                }
+            }
+        }
+    }
+
+    let mut indexed: BTreeMap<_, _> = (1_u8..)
+        .zip(lessons)
+        .flat_map(|(lesson, sections)| {
+            sections.iter().flat_map(move |section| {
+                section
+                    .lesson_vocabulary
+                    .iter()
+                    .filter(|term| !term.elective)
+                    .map(move |term| (term.topic.as_str(), (lesson, term)))
+            })
+        })
+        .collect();
+    let mut pages = BTreeMap::new();
+    let mut placed = BTreeSet::new();
+    let mut forms = 0;
+    for entry in &alphabetical.appendix_vocabulary {
+        let (lesson, term) = indexed
+            .remove(entry.topic.as_str())
+            .with_context(|| format!("unknown Russian selective glossary term {}", entry.word))?;
+        ensure!(
+            entry.word == term.word
+                && entry.lesson == lesson
+                && entry.printed_lesson == Some(lesson)
+                && entry.lesson_printed_page == term.printed_page
+                && entry.related_form.as_ref().map(|form| form.form.as_str())
+                    == term.related_form.as_deref()
+                && !entry.elective
+                && !entry.proper
+                && !entry.starred
+                && !entry.thematic
+                && placed.insert((entry.topic.as_str(), entry.printed_page)),
+            "invalid Russian selective glossary source for {}",
+            entry.word,
+        );
+        *pages.entry(entry.printed_page).or_insert(0) += 1;
+        if let Some(form) = &entry.related_form {
+            ensure!(
+                placed.insert((form.topic.as_str(), entry.printed_page)),
+                "duplicate Russian selective related form {}",
+                form.form
+            );
+            forms += 1;
+        }
+    }
+    ensure!(
+        indexed.is_empty()
+            && pages
+                .into_iter()
+                .eq([(98, 36), (99, 42), (100, 51), (101, 29)])
+            && forms == 11
+            && placed
+                == alphabetical
+                    .topics
+                    .iter()
+                    .map(|row| (row.id.as_str(), row.printed_page))
+                    .collect(),
+        "incomplete Russian selective alphabetical index",
+    );
+    Ok((
+        alphabetical.appendix_vocabulary.len(),
+        forms,
+        themes.iter().map(|s| s.thematic_vocabulary.len()).sum(),
+    ))
 }
 
 fn check_russian_selective1_health<'a>(
