@@ -100,6 +100,51 @@ pub struct Edition {
 }
 
 impl Edition {
+    fn has_page_reference(&self) -> bool {
+        let Some(reference) = self.reference.as_deref() else {
+            return false;
+        };
+        let (resource, fragment) = reference.split_once('#').unwrap_or((reference, ""));
+        if fragment.split('&').any(|field| {
+            field.strip_prefix("page=").is_some_and(|page| {
+                page.bytes().all(|b| b.is_ascii_digit()) && page.bytes().any(|b| b != b'0')
+            })
+        }) {
+            return true;
+        }
+        let path = resource.split('?').next().unwrap_or_default();
+        let Some((stem, extension)) = path.rsplit_once('.') else {
+            return false;
+        };
+        let jpeg = extension.eq_ignore_ascii_case("jpg") || extension.eq_ignore_ascii_case("jpeg");
+        if !jpeg
+            && !extension.eq_ignore_ascii_case("png")
+            && !extension.eq_ignore_ascii_case("webp")
+        {
+            return false;
+        }
+        if jpeg
+            && stem
+                .rsplit_once("/transcode/image/")
+                .is_some_and(|(_, number)| {
+                    !number.is_empty() && number.bytes().all(|b| b.is_ascii_digit())
+                })
+        {
+            return true;
+        }
+        self.location.split('第').skip(1).any(|suffix| {
+            let Some((numbers, _)) = suffix.split_once('页') else {
+                return false;
+            };
+            numbers
+                .split(['、', '，', ',', '-', '–', '—', '至', '~', '～'])
+                .all(|part| {
+                    let digits = part.trim();
+                    !digits.is_empty() && digits.bytes().all(|b| b.is_ascii_digit())
+                })
+        })
+    }
+
     fn grades(&self, topic_grade: u8) -> std::ops::RangeInclusive<u8> {
         let grade = self.grade.unwrap_or(topic_grade);
         let [first, last] = self.grade_range.unwrap_or([grade, grade]);
@@ -402,6 +447,7 @@ pub struct SubjectCoverage {
     pub linked_topics: usize,
     pub grades: BTreeMap<u8, usize>,
     pub with_edition: usize,
+    pub with_page_reference: usize,
 }
 
 pub fn normalize(text: &str) -> String {
@@ -1372,6 +1418,8 @@ impl Catalog {
                 *area.grades.entry(topic.grade).or_insert(0) += 1;
             }
             area.with_edition += usize::from(!topic.editions.is_empty());
+            area.with_page_reference +=
+                usize::from(topic.editions.iter().any(Edition::has_page_reference));
             area.observation_ready += usize::from(topic.is_observation_only());
             let questions = self.questions_for(&topic.id);
             area.questions += questions.len();
@@ -1690,6 +1738,45 @@ mod tests {
         crate::languages::check_russian_senior_selective2(&graph).unwrap();
         crate::languages::check_russian_senior_selective3(&graph).unwrap();
         crate::languages::check_russian_senior_selective4(&graph).unwrap();
+    }
+
+    #[test]
+    fn edition_page_references_require_a_page_or_an_identifiable_scan() {
+        let mut edition: Edition = serde_json::from_value(serde_json::json!({
+            "name": "测试版", "volume": "上册", "location": "第二章"
+        }))
+        .unwrap();
+        assert!(!edition.has_page_reference());
+        for (url, location, expected) in [
+            ("https://example.org/book#page=21", "第二章", true),
+            ("https://example.org/book#page=002", "第二章", true),
+            (
+                "https://example.org/book.pdf#page=3&zoom=90",
+                "第二章",
+                true,
+            ),
+            ("https://example.org/book#page=0", "第二章", false),
+            ("https://example.org/book#page=3a", "第二章", false),
+            ("https://example.org/book.pdf", "印刷第 12 页", false),
+            (
+                "https://example.org/transcode/image/17.jpeg?size=full",
+                "",
+                true,
+            ),
+            ("https://example.org/transcode/image/cover.jpg", "", false),
+            (
+                "https://example.org/scan.WEBP?key=one",
+                "第一章 · 第 12–13 页",
+                true,
+            ),
+            ("https://example.org/cover.png", "第三章", false),
+            ("https://example.org/cover.png", "第 3 章标题页", false),
+            ("https://example.org/view?file=scan.jpg", "第 3 页", false),
+        ] {
+            edition.reference = Some(url.to_string());
+            edition.location = location.to_string();
+            assert_eq!(edition.has_page_reference(), expected, "{url} {location}");
+        }
     }
 
     #[test]

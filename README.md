@@ -2,7 +2,7 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 23,581 个知识点和发展目标，以及 127,569 道诊断题。32,871 条关系中有 5,027 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。全量开发按各学段正式课程及教材逐项对照。 [俄语第四册逐页对照](content/textbooks/russian-pep-senior-selective4.md) · [一年级道德与法治](content/textbooks/civics-grade1.md) · [二年级道德与法治](content/textbooks/civics-grade2.md) · [三年级道德与法治](content/textbooks/civics-grade3.md) · [四年级道德与法治](content/textbooks/civics-grade4.md) · [高中数学选修统计](content/standards/math.md#高中选修统计的教材活动) · [高中数学回归与聚类](content/standards/math.md#高中选修回归与聚类) · [高中地理野外实习原页活动](content/standards/geography.md#高中选修地理野外实习的原页活动) · [高中历史史料逐页活动](content/standards/history.md#高中选修史料的逐页活动) · [高中生物证据阅读与伦理案例](content/standards/biology.md#高中生物证据阅读与伦理案例) · [课程覆盖进度](content/standards/STATUS.md) · [五年级道德与法治](content/textbooks/civics-grade5.md) · [六年级道德与法治](content/textbooks/civics-grade6.md) · [英语十项教材原页选练](content/standards/english.md#教材原页选练)
+当前收录 23 个领域的 23,582 个知识点和发展目标，以及 127,583 道诊断题。32,876 条关系中有 5,030 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。全量开发按各学段正式课程及教材逐项对照。 [俄语第四册逐页对照](content/textbooks/russian-pep-senior-selective4.md) · [一年级道德与法治](content/textbooks/civics-grade1.md) · [二年级道德与法治](content/textbooks/civics-grade2.md) · [三年级道德与法治](content/textbooks/civics-grade3.md) · [四年级道德与法治](content/textbooks/civics-grade4.md) · [高中数学选修统计](content/standards/math.md#高中选修统计的教材活动) · [高中数学回归与聚类](content/standards/math.md#高中选修回归与聚类) · [高中地理野外实习原页活动](content/standards/geography.md#高中选修地理野外实习的原页活动) · [高中历史史料逐页活动](content/standards/history.md#高中选修史料的逐页活动) · [高中生物证据阅读与伦理案例](content/standards/biology.md#高中生物证据阅读与伦理案例) · [高中地理野外记录与观云](content/standards/geography.md#野外记录与观云的逐页活动) · [课程覆盖进度](content/standards/STATUS.md) · [五年级道德与法治](content/textbooks/civics-grade5.md) · [六年级道德与法治](content/textbooks/civics-grade6.md) · [英语十项教材原页选练](content/standards/english.md#教材原页选练)
 
 日语和俄语分别覆盖七至十二年级的首批学习路径，各有 32 个知识点、64 道诊断题及 8 段听辨。两语种共新增 69 条辅助关系及 64 项课堂取证任务。 [课标来源与内容对照](content/standards/japanese-russian.md)
 
@@ -305,6 +305,8 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 ```
 
 `coverage --enforce` 同时检查原有 11 科的规模门槛和全库的孤立知识点。任一学科有知识点缺少关系时，命令返回失败，完整 ID 列在 JSON 的 `isolated_topic_ids` 中。
+
+核对逐页出处时，在命令输出或 `GET /api/coverage` 的 `subject_coverage` 中选择学科。每科的 `with_edition` 是有版本记录的知识点数，`with_page_reference` 是其中能定位到具体页的知识点数。同一知识点有多个页码仍只计一次。用 `topics - with_page_reference` 可算出该科在库知识点还缺多少逐页出处。
 
 打开 `http://127.0.0.1:8799/` 使用学习界面。`GET /api/coverage` 给出当前覆盖统计和孤立知识点 ID（`isolated_topic_ids`），每科的 `linked_topics` 统计至少有一条先修或后续关系的知识点。`GET /api/topics` 支持按学科、年级、教材和单元检索。诊断会话保存在启动命令指定的本地数据库中。答题接口的 `next.type` 标明选择题、数值题或短文本题（`choice`、`number`、`text`）。短文本继续用同一个接口提交 `answer` 字符串，按题中要求输入词、短语或短句。专门检测大写的题保留大小写判分。`GET /api/practice/english-preparatory` 提供一至二年级可选听做活动的录音、打印图卡和教师观察判据。 [教师活动指南](content/practice/english-preparatory.md)
 

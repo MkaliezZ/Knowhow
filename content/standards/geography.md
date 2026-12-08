@@ -1,6 +1,6 @@
 # 地理课程与教材
 
-地理收录589个知识点和2,349道诊断题。2,273道题直接关联课标条目，其余76道用于专题练习。题目详情列出所用教材、章节、页码和原始案例。
+地理收录590个知识点和2,363道诊断题。2,287道题直接关联课标条目，其余76道用于专题练习。题目详情列出所用教材、章节、页码和原始案例。
 
 | 学段 | 课标原文与题证 |
 | --- | --- |
@@ -21,13 +21,13 @@
 | 8 | 74 | 293 | 272 |
 | 10 | 73 | 290 | 282 |
 | 11 | 112 | 444 | 433 |
-| 12 | 239 | 956 | 942 |
+| 12 | 240 | 990 | 976 |
 
 ## 读图和现场任务
 
 气候图题直接给出气温曲线和降水柱。等高线题通过山谷、山脊的弯曲方向和坡面排水验证判断。城市、流域和遥感案例把不同时期、单位和观测对象写入题干或图例。
 
-全库与地理有关的 1,575 条关系中，882 条连接两个地理知识点，693 条连接地理与其他学科。比例尺换算、密度分母和图表读数按任务列为必要或有帮助的准备。
+全库与地理有关的 1,580 条关系中，884 条连接两个地理知识点，696 条连接地理与其他学科。比例尺换算、密度分母和图表读数按任务列为必要或有帮助的准备。
 
 [课堂观察、测量、地图作品与野外记录](../practice/geography-fieldwork.md)
 
@@ -49,3 +49,19 @@
 | 区别变质条带和沉积层理 | 图 11.3 两种片麻岩的矿物条带 | [266／264](https://web.ung.edu/media/university-press/Laboratory%20Manual%20for%20Introductory%20Geology%20Updated%20061620.pdf#page=264) |
 
 同一册中，不同章的印刷页与 PDF 页序差值不同。表中两个页号分别从页脚和 PDF 实际页序核对。实习作品可提交自绘剖面、测量记录或标本观察卡。 [课堂与野外活动记录](../practice/geography-fieldwork.md)
+
+## 野外记录与观云的逐页活动
+
+从高三地理的“高中地理野外实习 · 教学资料”选择资料和活动。每项有一道基础题与一道迁移题。方位图、测站编号、岩样情境和观云日志均为原创课堂材料。
+
+| 选修条目 | 活动 | 资料与原页 |
+| --- | --- | --- |
+| 9.2 | 让照片、测站与地图指向同一地点 | 加州大学伯克利分校课程资料 · 野外地质笔记，[讲义 PDF 第 3 页 · Notebook Etiquette · 每个露头的记录](https://seismo.berkeley.edu/~burgmann/EPS116/labs/Lab_06_MossBeach/Taking_field_notes.pdf#page=3) |
+| 9.4 | 从相同视点读景观草图 | 美国古生物研究所 · 美国东南部地质教师指南，[印刷第 156 页 · Photographs 与 Drawings](https://geology.teacherfriendlyguide.org/downloads/se/v1/TFGG_SE-All_chapters.pdf#page=164) |
+| 9.5 | 用照片和草图完成禁止采集点的记录 | 美国古生物研究所 · 美国东南部地质教师指南，[印刷第 156 页 · Collecting specimens · 采集许可与原位记录](https://geology.teacherfriendlyguide.org/downloads/se/v1/TFGG_SE-All_chapters.pdf#page=164) |
+| 9.5 | 区分捡到岩块的位置和岩块来源 | 美国古生物研究所 · 美国东南部地质教师指南，[印刷第 157 页 · 样品编号、地图位置与散落岩块](https://geology.teacherfriendlyguide.org/downloads/se/v1/TFGG_SE-All_chapters.pdf#page=165) |
+| 9.6 | 把岩层出露和山脊位置一起解释 | 美国古生物研究所 · 美国东南部地质教师指南，[印刷第 60 页 · 图 2.26 · 褶皱与差异风化形成的地形](https://geology.teacherfriendlyguide.org/downloads/se/v1/TFGG_SE-All_chapters.pdf#page=68) |
+| 9.8 | 用同一方向的云照比较形态变化 | GLOBE 数据使用手册 · 第 2.0 版，[印刷第 21 页 · 图 4 与 2.3.1 节 · 方位照片](https://www.globe.gov/documents/10157/2592674/GLOBE%2BData%2BUser%2BGuide_v2_final.pdf#page=21) |
+| 9.8 | 分开记录晴空、遮蔽与漏观 | GLOBE 数据使用手册 · 第 2.0 版，[印刷第 22 页 · 2.3.1 节 · 云量与遮蔽的记录项目](https://www.globe.gov/documents/10157/2592674/GLOBE%2BData%2BUser%2BGuide_v2_final.pdf#page=22) |
+
+草图题要求学生在图上确定自己站在哪里、面向何方，再判断地标落在身体哪一侧。岩样题把地图位置、样本标签和原位证据分开记录。观云题借 GLOBE 手册的记录项目，要求解释为什么明确无云、雾遮蔽和漏观要分别登记，并写出计算晴空比例所用的分母。
