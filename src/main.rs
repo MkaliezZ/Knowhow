@@ -382,14 +382,17 @@ async fn main() -> Result<()> {
                 russian_senior_selective1.alphabetical_forms,
                 russian_senior_selective1.thematic_entries,
             );
-            println!(
-                "人教版高中俄语选择性必修第二册第 1 课：{} 个选练入口、{} 个听辨入口、{} 组编号活动及 {} 个词项（含 {} 个选学词项）",
-                russian_senior_selective2.placements,
-                russian_senior_selective2.listening,
-                russian_senior_selective2.exercises,
-                russian_senior_selective2.words,
-                russian_senior_selective2.elective_words,
-            );
+            for (index, lesson) in russian_senior_selective2.iter().enumerate() {
+                println!(
+                    "人教版高中俄语选择性必修第二册第 {} 课：{} 个选练入口、{} 个听辨入口、{} 组编号活动及 {} 个词项（含 {} 个选学词项）",
+                    index + 1,
+                    lesson.placements,
+                    lesson.listening,
+                    lesson.exercises,
+                    lesson.words,
+                    lesson.elective_words,
+                );
+            }
             println!(
                 "普通高中独立音乐与美术：{arts_modules} 个模块，{arts_topics} 个知识点及课堂取证任务"
             );
