@@ -1,14 +1,40 @@
 # 人教版高中生物学教材逐节选练
 
-国家平台在列的两册必修、三册选择性必修，共有 82 个编号小节。逐一核对目录和小节起页后，现有 16 节可从本版教材原页进入基础题和迁移题，其中《生物与环境》全册 14 节均可选练。其余 66 节待配本版原页题组。这里按教材编号小节计数，教材中的栏目、复习与提高、附录及其他版本的专题活动分别核对。
+国家平台在列的两册必修、三册选择性必修，共有 82 个编号小节。逐一核对目录和小节起页后，现有 35 节可从本版教材原页进入基础题和迁移题，其中《分子与细胞》全册 19 节、《生物与环境》全册 14 节均可选练。其余 47 节待配本版原页题组。这里按教材编号小节计数，教材中的栏目、复习与提高、附录及其他版本的专题活动分别核对。
 
 | 教材目录 | 编号小节 | 已有原页题组 | 待配题组 |
 | --- | ---: | ---: | ---: |
-| [必修1 分子与细胞](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=4) | 19 | 0 | 19 |
+| [必修1 分子与细胞](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=4) | 19 | 19 | 0 |
 | [必修2 遗传与进化](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=4) | 18 | 0 | 18 |
 | [选择性必修1 稳态与调节](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=4) | 18 | 0 | 18 |
 | [选择性必修2 生物与环境](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=4) | 14 | 14 | 0 |
 | [选择性必修3 生物技术与工程](https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=4) | 13 | 2 | 11 |
+
+## 分子与细胞
+
+在学习页选择高中、高一、生物、人教版和《必修1 分子与细胞》。六章 19 节共 56 项活动，每项分别配一道基础题和一道迁移题，共 112 道去重题。下表按印刷页链接到活动依据。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9d522562-b529-446c-9b5b-084812beee6e&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 章与节 | 活动与印刷页 |
+| --- | --- |
+| [第1章第1节 细胞是生命活动的基本单位](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=11) | [从独立的观察证据推断细胞学说的适用范围（4 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=13)、[从个体边界判断单细胞活动与多细胞分工（5 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=14) |
+| [第1章第2节 细胞的多样性和统一性](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=18) | [用阳性结构证据判定原核与真核细胞（10 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=19) |
+| [第2章第1节 细胞中的元素和化合物](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=25) | [按湿重和干重统一细胞元素的含量分母（16 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=25)、[用阳性和阴性对照解释生物组织显色记录（18 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=27) |
+| [第2章第2节 细胞中的无机物](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=29) | [根据交换能力分辨细胞中的自由水和结合水（21 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=30)、[辨认无机元素的分子组分与游离离子功能（22 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=31) |
+| [第2章第3节 细胞中的糖类和脂质](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=32) | [按单体与连接解释糖类的储能和结构用途（25 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=34)、[从组成和位置区分脂肪、磷脂与固醇（27 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=36) |
+| [第2章第4节 蛋白质是生命活动的主要承担者](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=37) | [用共有骨架和侧链区分蛋白质的氨基酸单位（29 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=38)、[按链和残基数核对肽键与脱水的数量（30 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=39)、[从实验记录区分蛋白质折叠破坏和肽链断裂（32 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=41) |
+| [第2章第5节 核酸是遗传信息的携带者](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=43) | [从单体组成和排列区分DNA与RNA的信息层次（35 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=44)、[用碳骨架模型解释同元素组成的结构多样性（36 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=45) |
+| [第3章第1节 细胞膜的结构和功能](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=49) | [从结合与内外位置证据区分膜识别和进入（41 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=50)、[用脂质模型和标记分布解释质膜的侧向流动（44 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=53)、[按传递路径区分细胞间信息交流方式（41 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=50) |
+| [第3章第2节 细胞器之间的分工合作](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=56) | [用区室丰度和定位证据识别细胞器的专门功能（49 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=58)、[以固定细胞边界核验叶绿体示踪的细胞质流动（50 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=59)、[从结构图和轨迹判断细胞骨架的作用（50 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=59)、[沿内质网、高尔基体和囊泡定位分泌路径阻断（52 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=61)、[用直接连续与囊泡交通辨认细胞内膜系统（53 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=62) |
+| [第3章第3节 细胞核的结构和功能](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=63) | [从细胞核模型读核孔、核仁和染色质的分工（56 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=65)、[按比例、定位和作用证据审核三维细胞模型（57 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=66) |
+| [第4章第1节 被动运输](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=71) | [用选择性膜和不可透溶质解释渗透净流向（63 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=72)、[用图像序列定位质壁分离和复原（65 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=74)、[用梯度和速率曲线区分两类被动运输（66 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=75) |
+| [第4章第2节 主动运输与胞吞、胞吐](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=78) | [用梯度、能量和膜蛋白证据判断主动运输（70 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=79)、[用膜内陷与融合图区分胞吞、胞吐和直接跨膜（71 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=80) |
+| [第5章第1节 降低化学反应活化能的酶](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=85) | [从能量图解释酶如何加快到达反应结果（78 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=87)、[用相同起始量和无催化对照验证酶的催化效率（78 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=87)、[用酶、底物和检测对照分开验证催化专一性（82 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=91)、[从条件曲线和恢复对照判断酶活性变化（83 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=92) |
+| [第5章第2节 细胞的能量“货币”ATP](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=95) | [追踪ATP、ADP和磷酸在细胞供能中的循环（87 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=96) |
+| [第5章第3节 细胞呼吸的原理和应用](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=99) | [由内膜区室和表面积解释两类能量转换细胞器（92 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=101)、[用氧、二氧化碳和产物对照判读呼吸方式记录（92 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=101)、[按反应区室追踪有氧呼吸的碳和氧（93 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=102)、[按供氧状态和产物资料比较有氧与无氧能量获取（94 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=103) |
+| [第5章第4节 光合作用与能量转化](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=106) | [沿共同起点与溶剂前沿解释叶片色素层析图（99 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=108)、[对齐波长比较色素吸收光谱与光合作用速率（99 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=108)、[按区室和载能分子串联光反应与碳同化（104 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=113)、[用净交换和呼吸量还原总光合速率（105 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=114)、[用配对曲线辨认光合限制因素的转换（105 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=114) |
+| [第6章第1节 细胞的增殖](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=119) | [区分细胞体积增大和细胞数量增加对生长的贡献（110 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=119)、[在连续增殖模型中划定细胞周期和间期（111 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=120)、[按着丝粒和DNA分子分开核算有丝分裂的数量（112 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=121)、[用分列位置与核结构证据辨认有丝分裂阶段（113 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=122)、[用细胞类型与结构序列区分几类细胞分裂（115 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=124)、[用表面积与体积缩放解释细胞变大的交换负担（115 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=124)、[在代表性根尖装片中用相对频数近似阶段时长（117 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=126) |
+| [第6章第2节 细胞的分化](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=127) | [用遗传材料与表达资料解释分化中的功能分工（119 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=128)、[用可形成的后代类型比较细胞的发育潜能（121 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=130) |
+| [第6章第3节 细胞的衰老和死亡](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=132) | [用长期跟踪区分细胞衰老与可逆静止（123 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=132)、[区分细胞衰老、组织变化和个体衰老的证据（124 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=133)、[用过程和组织后果区分凋亡与急性损伤死亡（126 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=135)、[用被分解的对象区分细胞自噬与整细胞死亡（126 页）](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=135) |
 
 ## 生物与环境
 
@@ -43,16 +69,10 @@
 
 ## 待配题组的教材起页
 
-《分子与细胞》《遗传与进化》《稳态与调节》合计 55 节，均已核对印刷起页，待配本版基础题和迁移题。下表按章列出各节的起页，以便从原书接续核对。其余 11 节在《生物技术与工程》。
+《遗传与进化》《稳态与调节》合计 36 节，均已核对印刷起页，待配本版基础题和迁移题。下表按章列出各节的起页，以便从原书接续核对。其余 11 节在《生物技术与工程》。
 
 | 教材 | 章 | 各节起页（印刷页） |
 | --- | --- | --- |
-| 必修1 分子与细胞 | 第1章 | [第1节 · 2页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=11)、[第2节 · 9页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=18) |
-| 必修1 分子与细胞 | 第2章 | [第1节 · 16页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=25)、[第2节 · 20页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=29)、[第3节 · 23页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=32)、[第4节 · 28页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=37)、[第5节 · 34页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=43) |
-| 必修1 分子与细胞 | 第3章 | [第1节 · 40页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=49)、[第2节 · 47页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=56)、[第3节 · 54页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=63) |
-| 必修1 分子与细胞 | 第4章 | [第1节 · 62页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=71)、[第2节 · 69页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=78) |
-| 必修1 分子与细胞 | 第5章 | [第1节 · 76页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=85)、[第2节 · 86页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=95)、[第3节 · 90页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=99)、[第4节 · 97页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=106) |
-| 必修1 分子与细胞 | 第6章 | [第1节 · 110页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=119)、[第2节 · 118页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=127)、[第3节 · 123页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=132) |
 | 必修2 遗传与进化 | 第1章 | [第1节 · 2页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=11)、[第2节 · 9页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=18) |
 | 必修2 遗传与进化 | 第2章 | [第1节 · 18页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=27)、[第2节 · 29页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=38)、[第3节 · 34页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=43) |
 | 必修2 遗传与进化 | 第3章 | [第1节 · 42页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=51)、[第2节 · 48页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=57)、[第3节 · 53页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=62)、[第4节 · 57页](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=66) |
