@@ -1478,6 +1478,68 @@ mod tests {
     use super::*;
 
     #[test]
+    fn grade_one_civics_lessons_offer_exercises_on_the_correct_printed_pages() {
+        let graph = Catalog::embedded().unwrap();
+        for (volume, book_id, starts) in [
+            (
+                "一年级上册",
+                "bdc00134-465d-454b-a541-dcd0cec4d86e",
+                [
+                    2, 6, 10, 14, 18, 22, 25, 29, 34, 37, 41, 44, 48, 52, 55, 58, 61,
+                ],
+            ),
+            (
+                "一年级下册",
+                "1e04e52e-41df-4689-b12a-f3b7315a4243",
+                [
+                    2, 6, 10, 14, 18, 22, 26, 30, 34, 38, 41, 45, 50, 54, 57, 60, 63,
+                ],
+            ),
+        ] {
+            let mut covered = BTreeSet::new();
+            for topic in graph.topics.values().filter(|t| t.subject == "道德与法治") {
+                for entry in topic.editions.iter().filter(|entry| {
+                    entry.volume == volume
+                        && entry.name == "统编版道德与法治（按2022年版课标修订）"
+                        && !entry.diagnostic_questions.is_empty()
+                }) {
+                    let unit = entry.unit.as_deref().unwrap();
+                    let lesson: usize = unit
+                        .strip_prefix('第')
+                        .unwrap()
+                        .split_once('课')
+                        .unwrap()
+                        .0
+                        .parse()
+                        .unwrap();
+                    assert!((1..=16).contains(&lesson), "{volume} {unit}");
+                    let (source, anchor) = entry
+                        .reference
+                        .as_deref()
+                        .unwrap()
+                        .split_once("#page=")
+                        .unwrap();
+                    assert!(source.ends_with(book_id), "{volume} {unit}");
+                    let printed = anchor.parse::<usize>().unwrap().checked_sub(5).unwrap();
+                    assert!(printed >= starts[lesson - 1]);
+                    assert!(
+                        printed < starts[lesson],
+                        "{volume} {unit} 印刷第 {printed} 页"
+                    );
+                    assert_eq!(entry.grade, Some(1));
+                    assert!(entry.location.contains(&format!("印刷第 {printed} 页")));
+                    let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
+                        panic!("{volume} {unit} 缺少基础题或迁移题");
+                    };
+                    assert!(!graph.questions[basic].transfer && graph.questions[transfer].transfer);
+                    covered.insert(lesson);
+                }
+            }
+            assert_eq!(covered, (1..=16).collect(), "{volume}");
+        }
+    }
+
+    #[test]
     fn russian_textbooks_keep_curriculum_evidence_for_shared_topics() {
         let graph = Catalog::embedded().unwrap();
         crate::languages::check(&graph).unwrap();
