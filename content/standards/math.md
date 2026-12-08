@@ -47,3 +47,19 @@
 | 普通选修 E | 4 | 第71页以拓展视野、日常生活、地方特色、大学先修列举校本方向。按学校实际开课选用。 |
 
 教材检索保留出版社、册次与知识点建议年级。如“对立事件的概率”按人教A版高中必修第二册归入高一，原有4道题随知识点归入高一筛选。初中学生可先通过树状图列全基本结果并比较机会。[人教A版高中必修第二册](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0)
+
+## 高中选修统计的教材活动
+
+高中数学课标选修 A 类“概率与统计”和 B 类“应用统计”共 10 条登记要求用到下列题组。学生可在高三数学中选择《Introductory Statistics 2e》及具体活动。书中表格、公式与例题用于定位，基础题和迁移题使用另外编写的数据。
+
+| 选练活动 | 印刷页 | 原页依据 |
+| --- | ---: | --- |
+| 5.2 连续均匀分布 · 先求有效区间，再读密度图的面积 | 298 | 例 5.4 用等候时间的区间长度和密度求概率。[教材原页](https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=310) |
+| 5.2 连续均匀分布 · 改变起点或单位时追踪均值和方差 | 296 | 例 5.2 后的均值和标准差公式可用于比较不同起点和区间宽度。[教材原页](https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=308) |
+| 9.3 单样本检验的参考分布 · 总体标准差未知时把均值偏差除以标准误 | 466 | 表 9.3 区分总体标准差已知与未知时的参考分布，条件见下页。[教材原页](https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=478) |
+| 10.4 配对样本 · 先按同一对象配对，再检验差值的均值 | 528 | 例 10.11 之前列出配对差值的假设、标准误和 t 统计量。[教材原页](https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=540) |
+| 11.2 拟合优度检验 · 把给定比例换成期望频数，再累加偏差 | 565 | 拟合优度公式和例 11.1 区分各类观测频数与期望频数。[教材原页](https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=577) |
+| 11.6 单总体方差检验 · 将样本方差换成无量纲的卡方统计量 | 582 | 单总体方差检验的卡方统计量和自由度；下一页例 11.11 展示左尾备择。[教材原页](https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=594) |
+| 3.4 列联表 · 用行列总数检查边缘概率与联合概率 | 184 | 表 3.3 用行列合计及交叉格计算一个或两个事件的概率。[教材原页](https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=196) |
+
+两个活动共用同一个 t 检验知识点。单样本活动用样本标准差估计均值标准误，配对活动先按同一对象求差，后者在图谱中可追溯到按编号对齐测量记录。列联表活动可追溯到确定每个观测所属的交叉格。

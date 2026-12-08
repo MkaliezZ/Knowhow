@@ -2,7 +2,7 @@
 
 一年级道德与法治 32 课已接入 39 个原页活动。二年级两册的 32 课也已逐课接入。三年级上下册 25 课已配 38 个专项活动。继续核四年级起各册及其他八门主科的缺课和缺题。 [三年级逐课对照](../../content/textbooks/civics-grade3.md) [二年级逐课对照](../../content/textbooks/civics-grade2.md) [一年级逐课对照](../../content/textbooks/civics-grade1.md)
 
-俄语高中七册已接入。主科从数学、地理、生物、历史、英语尚缺页码链接的 106 个在库知识点续做，并逐项补课程清单中缺少的内容和图谱关系。物理六册共 125 个节首页已核。英语六个知识点的 18 个课标任务及旧版九年级数学的圆周率估计和复抽估计已接入。当前分科统计见 [国家课程覆盖进度](../../content/standards/STATUS.md)。
+俄语高中七册已接入。主科从数学、地理、生物、历史、英语尚缺页码链接的 100 个在库知识点续做，并逐项补课程清单中缺少的内容和图谱关系。物理六册共 125 个节首页已核。英语六个知识点的 18 个课标任务及旧版九年级数学的圆周率估计和复抽估计已接入。高中数学选修统计的 6 个知识点已接入 7 组原页练习。当前分科统计见 [国家课程覆盖进度](../../content/standards/STATUS.md)。
 
 你现在接手 Knowhow 公共仓库 https://github.com/MkaliezZ/Knowhow。使用 Windows 上打开的 Knowhow Git 工作区，先读取handoff/windows/README.md、handoff/windows/state.json，再阅读仓库根 README.md、content/standards/STATUS.md 和 content/standards/english.md。检查 `git status --short --branch`、当前提交和远端分支，保护已有工作区修改。直接使用公库的 Rust 服务与内容。交接文档给的是历史基线，新提交以仓库实际状态为准。
 

@@ -60430,6 +60430,19 @@
           "unit": "14.6 Uniform Distributions",
           "location": "图14.10、14.11及分布函数推导。密度在支持区间内恒定，端点以外累计概率分别为0和1；由两个端点的累计概率之差可求相交区间的长度比例。",
           "reference": "https://online.stat.psu.edu/stat414/Lesson14#uniform-distributions"
+        },
+        {
+          "name": "莱斯大学 OpenStax 开放教材 · 选修拓展",
+          "volume": "Introductory Statistics 2e（统计学导论，第2版）",
+          "grade": 12,
+          "chapter": "5.2 连续均匀分布 · 先求有效区间，再读密度图的面积",
+          "unit": "5.2 连续均匀分布",
+          "location": "印刷第 298 页。例 5.4 用等候时间的区间长度和密度求概率。",
+          "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=310",
+          "diagnostic_questions": [
+            "math.elective-calculate-uniform-interval-probabilities-from-length-proportions-and-check-support.openstax-overlapping-support",
+            "math.elective-calculate-uniform-interval-probabilities-from-length-proportions-and-check-support.openstax-disjoint-windows"
+          ]
         }
       ]
     },
@@ -60458,6 +60471,19 @@
           "unit": "17.1 Two Discrete Random Variables",
           "location": "按行列汇总二维概率表，得到单个变量的边缘概率；再按独立的定义逐个比较联合概率与两个边缘概率的乘积。",
           "reference": "https://online.stat.psu.edu/stat414/Lesson17#two-discrete-random-variables"
+        },
+        {
+          "name": "莱斯大学 OpenStax 开放教材 · 选修拓展",
+          "volume": "Introductory Statistics 2e（统计学导论，第2版）",
+          "grade": 12,
+          "chapter": "3.4 列联表 · 用行列总数检查边缘概率与联合概率",
+          "unit": "3.4 列联表",
+          "location": "印刷第 184 页。表 3.3 用行列合计及交叉格计算一个或两个事件的概率。",
+          "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=196",
+          "diagnostic_questions": [
+            "math.elective-recover-marginal-distributions-from-a-joint-probability-table-and-check-independence-cell-by-cell.openstax-marginal-from-counts",
+            "math.elective-recover-marginal-distributions-from-a-joint-probability-table-and-check-independence-cell-by-cell.openstax-joint-versus-marginals"
+          ]
         }
       ]
     },
@@ -60580,6 +60606,32 @@
           "unit": "9.2 Two Independent Means",
           "location": "明确分别来自两组的观察，按两组方差、样本数求均值差的标准误，和配对差值的做法区分。",
           "reference": "https://online.stat.psu.edu/stat200/Lesson09#two-independent-means"
+        },
+        {
+          "name": "莱斯大学 OpenStax 开放教材 · 选修拓展",
+          "volume": "Introductory Statistics 2e（统计学导论，第2版）",
+          "grade": 12,
+          "chapter": "9.3 单样本检验的参考分布 · 总体标准差未知时把均值偏差除以标准误",
+          "unit": "9.3 单样本检验的参考分布",
+          "location": "印刷第 466 页。表 9.3 区分总体标准差已知与未知时的参考分布，条件见下页。",
+          "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=478",
+          "diagnostic_questions": [
+            "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.openstax-standard-error-scale",
+            "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.openstax-target-standard-error"
+          ]
+        },
+        {
+          "name": "莱斯大学 OpenStax 开放教材 · 选修拓展",
+          "volume": "Introductory Statistics 2e（统计学导论，第2版）",
+          "grade": 12,
+          "chapter": "10.4 配对样本 · 先按同一对象配对，再检验差值的均值",
+          "unit": "10.4 配对样本",
+          "location": "印刷第 528 页。例 10.11 之前列出配对差值的假设、标准误和 t 统计量。",
+          "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=540",
+          "diagnostic_questions": [
+            "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.openstax-paired-t-denominator",
+            "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.openstax-recover-pairing"
+          ]
         }
       ]
     },
@@ -60840,6 +60892,19 @@
           "unit": "11.2 Goodness of Fit Test 与 11.3 独立性检验",
           "location": "单一分类变量用样本量乘假设比例求各类期望数，并累计各类平方偏差除以期望数；下一节改用双向列联表检验两个变量的关系。",
           "reference": "https://online.stat.psu.edu/stat200/Lesson11#goodness-of-fit-test"
+        },
+        {
+          "name": "莱斯大学 OpenStax 开放教材 · 选修拓展",
+          "volume": "Introductory Statistics 2e（统计学导论，第2版）",
+          "grade": 12,
+          "chapter": "11.2 拟合优度检验 · 把给定比例换成期望频数，再累加偏差",
+          "unit": "11.2 拟合优度检验",
+          "location": "印刷第 565 页。拟合优度公式和例 11.1 区分各类观测频数与期望频数。",
+          "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=577",
+          "diagnostic_questions": [
+            "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence.openstax-unequal-probabilities",
+            "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence.openstax-fit-vs-cross-tab"
+          ]
         }
       ]
     },
@@ -60868,6 +60933,19 @@
           "unit": "1.3.5.8 Chi-Square Test for the Variance",
           "location": "Definition 表列样本量减一乘样本方差、除假设方差的检验量及双侧、上侧和下侧拒绝域；正态总体是这项精确检验的分布条件。",
           "reference": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda358.htm"
+        },
+        {
+          "name": "莱斯大学 OpenStax 开放教材 · 选修拓展",
+          "volume": "Introductory Statistics 2e（统计学导论，第2版）",
+          "grade": 12,
+          "chapter": "11.6 单总体方差检验 · 将样本方差换成无量纲的卡方统计量",
+          "unit": "11.6 单总体方差检验",
+          "location": "印刷第 582 页。单总体方差检验的卡方统计量和自由度；下一页例 11.11 展示左尾备择。",
+          "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=594",
+          "diagnostic_questions": [
+            "math.elective-judge-a-normal-populations-variance-using-the-observed-spread-and-the-right-reference-scale.openstax-square-target-sd",
+            "math.elective-judge-a-normal-populations-variance-using-the-observed-spread-and-the-right-reference-scale.openstax-lower-variance-tail"
+          ]
         }
       ]
     },
@@ -61649,6 +61727,19 @@
           "unit": "14.7 Uniform Properties",
           "location": "正文分别推导均匀分布的期望为区间两端的平均数、方差为区间宽度平方除以12。移动两端或等比改变宽度后，可分别跟踪两项。",
           "reference": "https://online.stat.psu.edu/stat414/Lesson14#uniform-properties"
+        },
+        {
+          "name": "莱斯大学 OpenStax 开放教材 · 选修拓展",
+          "volume": "Introductory Statistics 2e（统计学导论，第2版）",
+          "grade": 12,
+          "chapter": "5.2 连续均匀分布 · 改变起点或单位时追踪均值和方差",
+          "unit": "5.2 连续均匀分布",
+          "location": "印刷第 296 页。例 5.2 后的均值和标准差公式可用于比较不同起点和区间宽度。",
+          "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/introductory-statistics-2e_-_WEB.pdf#page=308",
+          "diagnostic_questions": [
+            "math.elective-calculate-uniform-distribution-mean-and-variance-by-tracking-shifts-and-scales.openstax-spread-after-rescale",
+            "math.elective-calculate-uniform-distribution-mean-and-variance-by-tracking-shifts-and-scales.openstax-shift-and-unit"
+          ]
         }
       ]
     },
@@ -93184,6 +93275,18 @@
       "unlocks": "biology.ecology-density-standardize-area-or-volume-and-zero",
       "strength": "helpful",
       "reason": "在边界和面积已知的调查区内，先用复抽估计个体数，再换算单位面积的种群密度。"
+    },
+    {
+      "prerequisite": "math.match-physical-measurement-records-by-id-before-analyzing-two-variables",
+      "unlocks": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null",
+      "strength": "helpful",
+      "reason": "先按对象编号对齐测量记录，才能计算配对差值并检验均值。"
+    },
+    {
+      "prerequisite": "math.paired-construct-a-two-by-two-contingency-table-with-one-cell-per-complete-categorical-observation",
+      "unlocks": "math.elective-recover-marginal-distributions-from-a-joint-probability-table-and-check-independence-cell-by-cell",
+      "strength": "helpful",
+      "reason": "每个观测只计入一个交叉格，行列合计才分别给出两个变量的边缘分布。"
     }
   ],
   "questions": [
@@ -383551,6 +383654,195 @@
         "应把分母改成圆外的点数，再用结果乘 4。"
       ],
       "correct": 1
+    },
+    {
+      "id": "math.elective-calculate-uniform-interval-probabilities-from-length-proportions-and-check-support.openstax-overlapping-support",
+      "topic": "math.elective-calculate-uniform-interval-probabilities-from-length-proportions-and-check-support",
+      "prompt": "摆渡车发车间隔固定。假设到站时刻在一个周期内均匀，等待时间 X 均匀分布于 [0,12] 分钟。记录栏把 8 到 15 分钟归为一类，这类的概率是多少？用小数作答，保留四位。",
+      "type": "number",
+      "value": 0.3333,
+      "tolerance": 0.0001,
+      "unit": "",
+      "hint": "15 已超出等待时间的取值范围。先截取落在 [0,12] 内的部分。",
+      "feedback": "有效长度为 12−8＝4，总长度为 12，因此概率为 4/12，约 0.3333。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-calculate-uniform-interval-probabilities-from-length-proportions-and-check-support.openstax-disjoint-windows",
+      "topic": "math.elective-calculate-uniform-interval-probabilities-from-length-proportions-and-check-support",
+      "prompt": "均匀读数在 [2,12] 上。只要落入 [1,4] 或 [9,15] 就亮灯，亮灯概率是多少？",
+      "type": "choice",
+      "options": [
+        "0.50，两个有效区间的长度之和是 2＋3。",
+        "0.90，把未截取的两个区间长度直接相加。",
+        "1.00，把两个区间之间的空隙也算在内。"
+      ],
+      "correct": 0,
+      "hint": "画出支持区间，两头分别取交集，留意中间的空隙。",
+      "feedback": "有效区间为 [2,4]、[9,12]，没有重叠，总长度 5，占取值区间长度 10 的一半。",
+      "transfer": true
+    },
+    {
+      "id": "math.elective-calculate-uniform-distribution-mean-and-variance-by-tracking-shifts-and-scales.openstax-spread-after-rescale",
+      "topic": "math.elective-calculate-uniform-distribution-mean-and-variance-by-tracking-shifts-and-scales",
+      "prompt": "记录器 X 的读数均匀分布于 [1,5]。新刻度为 Y＝3X−1。用新区间的两个端点求 Y 的方差。",
+      "type": "number",
+      "value": 12,
+      "tolerance": 0.0001,
+      "unit": "",
+      "hint": "新区间长度是旧长度的 3 倍。连续均匀分布的方差是区间宽度的平方除以 12。",
+      "feedback": "新端点为 2 和 14，宽度 12，因此方差为 12²/12＝12。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-calculate-uniform-distribution-mean-and-variance-by-tracking-shifts-and-scales.openstax-shift-and-unit",
+      "topic": "math.elective-calculate-uniform-distribution-mean-and-variance-by-tracking-shifts-and-scales",
+      "prompt": "模拟用时 X 均匀分布于 [1,3] 分钟。系统改用秒，并给每次读数加上固定的 10 秒。与 X 的均值和方差的数值相比，新读数怎样变化？",
+      "type": "choice",
+      "options": [
+        "均值乘 60 后加 10，方差也乘 60 后加 10。",
+        "均值乘 60 后加 10，方差乘 3600。",
+        "均值只加 10，方差只乘 60。"
+      ],
+      "correct": 1,
+      "hint": "方差考察相对均值的偏离。固定偏移对这些偏离有什么作用？",
+      "feedback": "Y＝60X＋10，固定平移不改变离散程度；偏差放大 60 倍，平方后的方差放大 3600 倍。",
+      "transfer": true
+    },
+    {
+      "id": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.openstax-standard-error-scale",
+      "topic": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null",
+      "prompt": "从近似正态总体独立随机抽取 16 个读数，样本均值 52，样本标准差 4。检验总体均值是否为 50 时，t 统计量是多少？",
+      "type": "number",
+      "value": 2,
+      "tolerance": 0.0001,
+      "unit": "",
+      "hint": "标准误的估计为 s/√n，分子是样本均值减假设均值。",
+      "feedback": "4/√16＝1，均值偏差为 2，故 t＝2，自由度为 15。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.openstax-target-standard-error",
+      "topic": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null",
+      "prompt": "一页报告把同一批 25 个独立读数的样本标准差 5 直接当成了样本均值的标准误。总体标准差未知。哪种改法正确？",
+      "type": "choice",
+      "options": [
+        "把 5 除以 25，得 0.2。",
+        "继续用 5，因为未知总体标准差时完全不能使用样本数。",
+        "把 5 除以 √25，得 1。"
+      ],
+      "correct": 2,
+      "hint": "单个读数的离散程度与样本均值的抽样波动有不同的尺度。",
+      "feedback": "独立样本的均值标准误估计为 s/√n＝1。σ 未知时以 t 分布标定标准化后的均值偏差。",
+      "transfer": true
+    },
+    {
+      "id": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.openstax-paired-t-denominator",
+      "topic": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null",
+      "prompt": "9 个相互独立的物件各用两种方法测一次。统一按“新方法减旧方法”求差；差值近似正态，样本均差 2，差值样本标准差 3。检验总体均差为 0，t 值是多少？",
+      "type": "number",
+      "value": 2,
+      "tolerance": 0.0001,
+      "unit": "",
+      "hint": "把每个物件的一对读数变成一个差，样本数为 9。",
+      "feedback": "差值均值的标准误为 3/√9＝1，t＝(2−0)/1＝2。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.openstax-recover-pairing",
+      "topic": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null",
+      "prompt": "同一批零件更换仪器前后各测一次。分析员把两列分别从小到大排了序才相减，得出误差很小。该怎样复核？",
+      "type": "choice",
+      "options": [
+        "两列各自排序会使配对更准确，因此直接采用。",
+        "先按零件编号恢复前后配对，再用这些差估计均差和标准误。",
+        "把每件零件的两个读数都当作独立零件，样本量翻倍。"
+      ],
+      "correct": 1,
+      "hint": "原设计的“一对”是同一个零件的两次测量。",
+      "feedback": "分别排序可能把不同零件拼成一对，并改变差值波动。按原编号恢复配对才能估计原问题的误差。",
+      "transfer": true
+    },
+    {
+      "id": "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence.openstax-unequal-probabilities",
+      "topic": "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence",
+      "prompt": "分色器按事先给定的模型输出三种颜色，概率为 0.5、0.3、0.2。独立抽取 100 次得到 45、35、20 次。求 Pearson 拟合优度统计量，四舍五入到小数点后四位。",
+      "type": "number",
+      "value": 1.3333,
+      "tolerance": 0.0001,
+      "unit": "",
+      "hint": "先分别算 100p，再算每类 (O−E)²/E。",
+      "feedback": "三个期望频数为 50、30、20，贡献为 25/50、25/30、0，合计 4/3。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence.openstax-fit-vs-cross-tab",
+      "topic": "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence",
+      "prompt": "甲组只记每枚棋子的颜色，想检验色比是否符合给定的 1∶2∶1。乙组按颜色和生产班次交叉统计，想知道两者是否有关。哪项对应正确？",
+      "type": "choice",
+      "options": [
+        "甲、乙都把三个颜色的期望频数设成相等。",
+        "乙只需把所有班次合并，检验合并后的总色比。",
+        "甲检验是否符合给定分布，乙检验两个分类变量的独立性。"
+      ],
+      "correct": 2,
+      "hint": "区分“单一变量对预给比例”和“两个变量的关联”。",
+      "feedback": "甲的期望频数来自给定色比；乙在独立假设下根据行列合计计算各格期望频数。",
+      "transfer": true
+    },
+    {
+      "id": "math.elective-judge-a-normal-populations-variance-using-the-observed-spread-and-the-right-reference-scale.openstax-square-target-sd",
+      "topic": "math.elective-judge-a-normal-populations-variance-using-the-observed-spread-and-the-right-reference-scale",
+      "prompt": "12 个独立的正态测量误差给出样本标准差 3。要检验总体标准差是否为 2，求卡方统计量。",
+      "type": "number",
+      "value": 24.75,
+      "tolerance": 0.0001,
+      "unit": "",
+      "hint": "假设给的是标准差。把样本和假设里的尺度都化为方差。",
+      "feedback": "统计量 (n−1)s²/σ₀²＝11×9/4＝24.75，自由度 11。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-judge-a-normal-populations-variance-using-the-observed-spread-and-the-right-reference-scale.openstax-lower-variance-tail",
+      "topic": "math.elective-judge-a-normal-populations-variance-using-the-observed-spread-and-the-right-reference-scale",
+      "prompt": "改装后想检验机器读数是否比原来的标准差 4 更稳定。误差满足独立正态模型，“更稳定”专指总体方差更小。以原方差作原假设时，应留意哪一端？",
+      "type": "choice",
+      "options": [
+        "关注小的卡方统计量，因为观测方差相对假设方差更小。",
+        "关注大的卡方统计量，因为所有卡方检验都只看右端。",
+        "关注样本均值的正负，因为它决定方差变大或变小。"
+      ],
+      "correct": 0,
+      "hint": "写出备择 σ²＜16，再看统计量随 s² 怎么变。",
+      "feedback": "在相同 n 和假设方差下，样本方差越小，统计量越小。这个单侧备择对应下尾。",
+      "transfer": true
+    },
+    {
+      "id": "math.elective-recover-marginal-distributions-from-a-joint-probability-table-and-check-independence-cell-by-cell.openstax-marginal-from-counts",
+      "topic": "math.elective-recover-marginal-distributions-from-a-joint-probability-table-and-check-independence-cell-by-cell",
+      "prompt": "从 100 张标签中等可能地抽一张。按颜色和形状交叉统计，蓝色一行里圆形、方形、三角形各有 8、13、19 张。抽到蓝色的概率是多少？用小数作答。",
+      "type": "number",
+      "value": 0.4,
+      "tolerance": 0.0001,
+      "unit": "",
+      "hint": "蓝色这行的不同形状互斥，先加总，再除以标签总数。",
+      "feedback": "蓝色共有 8＋13＋19＝40 张，边缘概率为 40/100＝0.4。",
+      "transfer": false
+    },
+    {
+      "id": "math.elective-recover-marginal-distributions-from-a-joint-probability-table-and-check-independence-cell-by-cell.openstax-joint-versus-marginals",
+      "topic": "math.elective-recover-marginal-distributions-from-a-joint-probability-table-and-check-independence-cell-by-cell",
+      "prompt": "一份确切的二维分布给出 P(A)＝0.4，P(B)＝0.5，P(A且B)＝0.28。关于事件 A、B，哪项正确？",
+      "type": "choice",
+      "options": [
+        "独立，因为两个边缘概率都小于 1。",
+        "不独立，因为 0.28 与 0.4×0.5 不相等。",
+        "一定互斥，因为 0.28 小于任一边缘概率。"
+      ],
+      "correct": 1,
+      "hint": "这里给的是模型概率。计算边缘概率的乘积，再比较交集概率。",
+      "feedback": "若独立则交集概率为 0.20。实际 0.28，不满足独立；交集又不为零，因此也不是互斥。",
+      "transfer": true
     }
   ]
 }
