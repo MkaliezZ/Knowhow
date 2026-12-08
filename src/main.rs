@@ -401,7 +401,7 @@ async fn main() -> Result<()> {
                 russian_senior_selective2.alphabetical_forms,
                 russian_senior_selective2.thematic_entries,
             );
-            for (title, lesson) in ["俄罗斯", "我们的祖国——中国"]
+            for (title, lesson) in ["俄罗斯", "我们的祖国——中国", "太空旅行"]
                 .iter()
                 .zip(russian_senior_selective3)
             {
