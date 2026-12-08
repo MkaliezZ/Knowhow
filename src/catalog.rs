@@ -1474,6 +1474,7 @@ mod tests {
         crate::languages::check_russian_senior_required2(&graph).unwrap();
         crate::languages::check_russian_senior_required3(&graph).unwrap();
         crate::languages::check_russian_senior_selective1(&graph).unwrap();
+        crate::languages::check_russian_senior_selective2(&graph).unwrap();
     }
 
     #[test]
