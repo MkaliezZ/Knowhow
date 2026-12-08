@@ -1605,10 +1605,25 @@ mod tests {
                 3,
                 &[2, 10, 16, 22, 28, 34, 44, 52, 58, 66, 76, 86, 96],
             ),
+            (
+                6,
+                "六年级上册",
+                "c6ce4c92-b125-48cb-9b5b-4d336f28f242",
+                5,
+                &[2, 8, 12, 18, 24, 31, 36, 40, 45, 52, 58, 64],
+            ),
+            (
+                6,
+                "六年级下册",
+                "4c7f4f5d-ff5a-47db-98be-92d38009172a",
+                3,
+                &[2, 12, 20, 28, 36, 44, 50, 58, 66, 74, 82],
+            ),
         ];
         for &(grade, volume, book_id, pdf_prefix_pages, starts) in books {
             let lessons = 1..starts.len();
-            let edition = if matches!(volume, "四年级下册" | "五年级下册") {
+            let edition = if matches!(volume, "四年级下册" | "五年级下册" | "六年级下册")
+            {
                 "统编版道德与法治（国家平台在列过渡册）"
             } else {
                 "统编版道德与法治（按2022年版课标修订）"
