@@ -263,25 +263,25 @@
 
 在纸带上标出目标时刻与其两侧的等时时刻，或记录遮光片有效宽度与过门时长。交出原始距离、时长、单位和计算，并说明缩小取样区间后估计怎样改变。
 
-[教材印刷第22页](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=27)
+[教材印刷第22页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/27.jpg)
 
 ## 高中必修实验 2　探究弹簧弹力与形变量的关系
 
 先量自然长度，再逐级加载、卸载并记录每次伸长，以同一单位作力对伸长图；标出线性范围、斜率，以及卸载后能否回到初始长度。
 
-[教材印刷第60页](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=65)
+[教材印刷第60页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/65.jpg)
 
 ## 高中必修实验 3　探究两个互成角度的力的合成规律
 
 用两根测力计将结点拉到做好标记的位置，记下两力方向和大小；改用单力达到同一位置，按相同比例尺作图，比较合力和实测单力的方向及大小。
 
-[教材印刷第73页](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=78)
+[教材印刷第73页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/78.jpg)
 
 ## 高中必修实验 4　探究加速度与物体受力、物体质量的关系
 
 保留固定质量变合力和固定合力变质量的两组原始数据，记录测加速度的方法。分别检验加速度与合力、与质量倒数的关系，指出造成偏差的装置因素。
 
-[教材印刷第88页](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=93)
+[教材印刷第88页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/93.jpg)
 
 ## 高中必修实验 5　验证机械能守恒定律
 
