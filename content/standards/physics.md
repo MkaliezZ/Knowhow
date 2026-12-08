@@ -1,6 +1,6 @@
 # 物理课标与题证
 
-[逐条题号](physics.json) · [现场实验记录](../practice/physics-experiments.md)
+[逐条题号](physics.json) · [现场实验记录](../practice/physics-experiments.md) · [高中六册目录与必修一逐节活动](../textbooks/physics-senior-pep.md)
 
 ## 初中五个主题
 
