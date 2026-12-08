@@ -8365,8 +8365,146 @@
       "isolated_topics": 0
     }
   },
+  "senior_history_source_activities": {
+    "reference": "content/standards/history.md#高中选修史料的逐页活动",
+    "verified_on": "2026-12-08",
+    "original_page_gaps_closed": 12,
+    "activities": 18,
+    "new_questions": 36,
+    "new_topics": 2,
+    "new_graph_links": 10,
+    "new_cross_subject_links": 2,
+    "books": {
+      "thinking": {
+        "volume": "历史思维项目 · 历史思维的六个概念 · Guideposts",
+        "sha256": "5a762981456337988813628206c4ad89d23b9cb3c3c3e420df49e9391e51db8e",
+        "pdf_leaves": [
+          2,
+          1
+        ]
+      },
+      "cn": {
+        "volume": "人民教育出版社 · 统编高中语文 · 必修上册（2019 年审定）",
+        "sha256": "e635902fe13148feda47872803ea3dc298509641aa3f342ba5598a1104010fe7",
+        "pdf_leaves": [
+          125
+        ]
+      },
+      "calendar": {
+        "volume": "美国国家航空航天局 · Five Millennium Canon of Solar Eclipses（正文）",
+        "sha256": "c8de965a05bf6b55cc2a451456fafb78507ac329cc0a27f3c553bbf70d4a180c",
+        "pdf_leaves": [
+          11
+        ]
+      },
+      "museum": {
+        "volume": "故宫博物院 · 苏轼《治平帖》图版",
+        "sha256": "bca673ad85ee1fc7a61964225ff254314845fc845fc9482105a24a8007753d2b",
+        "pdf_leaves": [
+          1
+        ]
+      },
+      "chgis": {
+        "volume": "中国历史地理信息系统 · 历史地理信息系统的时间序列数据模型",
+        "sha256": "be125cab2f9908213168def61aa7a75296326e6e7c348de99a3cc137be690969",
+        "pdf_leaves": [
+          2
+        ]
+      },
+      "paper": {
+        "volume": "科罗拉多大学丹佛分校历史系 · Helpful Intro for Writing Historical Papers",
+        "sha256": "bb052a19115193b0ca643a70c5cfabf0f395976e73ebd6e3df6a3433d4025ae2",
+        "pdf_leaves": [
+          3
+        ]
+      },
+      "guide": {
+        "volume": "帕特里克·雷尔 · Reading, Writing, and Researching for History",
+        "sha256": "d8d4c016102e69135d053720578ddbe724f11c6c961f6729cf9c3b6d0ea5d049",
+        "pdf_leaves": [
+          51
+        ]
+      },
+      "records": {
+        "volume": "国家档案局 · 归档文件整理规则（DA/T 22—2015）",
+        "sha256": "a6e4bc56ad302e891e1589423d9aac0439e533febdf4d6b9c881f4ae094ba937",
+        "pdf_leaves": [
+          4,
+          8
+        ]
+      },
+      "photo": {
+        "volume": "美国国会图书馆 · Analyzing Photographs（教师研修材料）",
+        "sha256": "de2bf5ba1c33a3ba860f8f5c39c1710d9b9a58846f420a9b654b8412031cc594",
+        "pdf_leaves": [
+          4
+        ]
+      },
+      "oral": {
+        "volume": "口述历史协会 · Principles and Best Practices（2025）",
+        "sha256": "0067b61fcf69fae99ce1dc0da857b0aa12e5793c6daa7c7bc7eb4f0abb016a99",
+        "pdf_leaves": [
+          18
+        ]
+      },
+      "press": {
+        "volume": "美国国会图书馆 · Chronicling America 历史报刊使用指南（2022）",
+        "sha256": "d93fe75cc6118f91fb5daee291a1fa5b599b7b5c961788cb00c9c64a3dea1f9d",
+        "pdf_leaves": [
+          13,
+          22,
+          9
+        ]
+      },
+      "web": {
+        "volume": "林肯律师学院图书馆 · 如何查找网上发布资料的存档版本",
+        "sha256": "215e81d614154d95f65c91dd28b7163c7df868524f37c9390e87251bc01cf1ab",
+        "pdf_leaves": [
+          4
+        ]
+      }
+    },
+    "history": {
+      "topics": 1063,
+      "questions": 4274,
+      "mapped_qs": 1879,
+      "direct_topics": 940,
+      "grade12": [
+        86,
+        380,
+        163
+      ],
+      "edges": 2149,
+      "cross": 725
+    },
+    "priority": [
+      7645,
+      94671,
+      7574
+    ],
+    "remaining_page_gaps": {
+      "英语": 0,
+      "数学": 21,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 24,
+      "历史": 0,
+      "地理": 26,
+      "道德与法治": 0
+    },
+    "verified": {
+      "cargo_tests": 173,
+      "http_requests": 225,
+      "edge_activities": 6,
+      "sessions_after_restart": 12,
+      "previous_version_photo_session_resumed": true,
+      "graph_components": 1,
+      "isolated_topics": 0
+    }
+  },
   "next_focus": {
-    "subject": "按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治的缺课和专项选题，补数学、地理、生物和历史的原页。",
+    "subject": "按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治的缺课和专项选题，补数学、地理和生物的原页。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。九科在库知识点仍有 106 个只有章节或网页等定位，继续对照适用原页。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
