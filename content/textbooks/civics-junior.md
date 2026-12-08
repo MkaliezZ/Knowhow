@@ -1,0 +1,100 @@
+# 初中道德与法治六册教材与选练
+
+六三学制国家平台在列的初中六册共 67 课，现有 69 项可按原页选练的活动，涉及 60 个知识点、136 道去重诊断题。七上已登记的 13 课另有逐课表。以下五册的 54 课配有 56 项活动，含 62 道新编题和 50 道逐题对照后选入的已有题，共对应 43 行第四学段课标。 [七上逐课表](civics-grade7-upper.md) · [分科课标对照](../standards/civics.md)
+
+学生可在学习页选择道德与法治、初中、年级和册次，再进入表中的具体活动。每项活动先做基础题，再做迁移题。下表的起页是课的首页，活动页是编写或选入题组所依据的教材页。
+
+## 七年级下册
+
+按 2022 年版课标修订。本册 11 课，共 11 项原页活动。原先缺课次入口的是第三课、第四课、第五课、第九课。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2&catalogType=tchMaterial&subCatalog=dzjc) · [教材目录](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=4)
+
+| 课次 | 起页 | 活动对应原页 | 题组 |
+| --- | ---: | --- | --- |
+| 第一课 青春正当时 | [2](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=9) | [根据青春期发育差异尊重交往边界（第 3 页）](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=10) | 复用已核题组 |
+| 第二课 做情绪情感的主人 | [13](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=20) | [分开一时情绪、已有事实和应对行动（第 17 页）](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=24) | 复用已核题组 |
+| 第三课 人贵自尊 | [26](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=33) | [接受具体批评并指出有损人格的说法（第 31 页）](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=38) | 本次新编 |
+| 第四课 自信给人力量 | [33](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=40) | [凭实际表现判断有根据的自信（第 35 页）](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=42) | 本次新编 |
+| 第五课 人生当自强 | [41](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=48) | [在遇到困难时调整练习并坚持检验（第 46 页）](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=53) | 本次新编 |
+| 第六课 传承核心思想理念 | [50](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=57) | [如实记录问题并在实践中改进（第 52 页）](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=59) | 复用已核题组 |
+| 第七课 弘扬中华人文精神 | [58](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=65) | [在共同目标下保留有依据的分歧（第 59 页）](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=66) | 本次新编 |
+| 第八课 践行中华传统美德 | [65](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=72) | [从行动辨认美德并实践见贤思齐（第 67 页）](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=74) | 复用已核题组 |
+| 第九课 法律为我们护航 | [76](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=83) | [从权利和公共利益解释生活中的法律规则（第 80 页）](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=87) | 本次新编 |
+| 第十课 走近民法典 | [83](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=90) | [按受影响的对象辨别人身权与财产权（第 88 页）](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=95) | 复用已核题组 |
+| 第十一课 远离违法犯罪 | [93](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=100) | [按文书和措施判断承担责任的性质（第 98 页）](https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=105) | 复用已核题组 |
+
+## 八年级上册
+
+按 2022 年版课标修订。本册 12 课，共 12 项原页活动。原先缺课次入口的是第一课、第六课、第七课、第八课、第十课、第十一课。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5a29b928-d6da-4131-a69e-4c54941f7651&catalogType=tchMaterial&subCatalog=dzjc) · [教材目录](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=4)
+
+| 课次 | 起页 | 活动对应原页 | 题组 |
+| --- | ---: | --- | --- |
+| 第一课 丰富的社会生活 | [2](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=9) | [用关系的形成依据区分亲属、邻里和同业（第 7 页）](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=14) | 本次新编 |
+| 第二课 在社会中健康成长 | [9](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=16) | [解释亲社会行动怎样帮助他人并促进个人成长（第 13 页）](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=20) | 本次新编 |
+| 第三课 共建网络美好家园 | [16](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=23) | [从被转发的信息追查原始材料（第 21 页）](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=28) | 复用已核题组 |
+| 第四课 遵守社会规则 | [26](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=33) | [当个人约定碰到公共规则（第 27 页）](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=34) | 复用已核题组 |
+| 第五课 社会生活讲道德 | [34](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=41) | [如实说明承诺的条件和变化（第 39 页）](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=46) | 本次新编 |
+| 第六课 提升法治素养 | [46](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=53) | [根据所需帮助辨认咨询、调解与审判（第 52 页）](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=59) | 本次新编 |
+| 第七课 追求自由平等 | [58](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=65) | [在行使表达与使用权利时照顾他人（第 61 页）](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=68) | 复用已核题组 |
+| 第八课 维护公平正义 | [66](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=73) | [用事先公布的标准和复核程序解释公平（第 68 页）](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=75) | 本次新编 |
+| 第九课 积极奉献社会 | [75](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=82) | [用参与者的反馈改进志愿服务（第 82 页）](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=89) | 复用已核题组 |
+| 第十课 国家利益至上 | [86](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=93) | [从共同生活的条件解释国家利益与个人利益（第 89 页）](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=96) | 本次新编 |
+| 第十一课 军强才能国安 | [93](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=100) | [从公开事例辨认人民军队承担的公共任务（第 97 页）](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=104) | 本次新编 |
+| 第十二课 树立总体国家安全观 | [102](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=109) | [按对象区分安全领域与公民职责（第 104 页）](https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=111) | 复用已核题组 |
+
+## 八年级下册
+
+按 2022 年版课标修订。本册 14 课，共 16 项原页活动。原先缺课次入口的是第三课、第六课、第七课、第八课、第十课、第十一课、第十二课。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f1db2a19-2513-4626-8e6c-275cf549bdf2&catalogType=tchMaterial&subCatalog=dzjc) · [教材目录](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=4)
+
+| 课次 | 起页 | 活动对应原页 | 题组 |
+| --- | ---: | --- | --- |
+| 第一课 治国安邦的总章程 | [2](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=9) | [从宪法授权说明国家机构的职权边界（第 7 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=14) | 本次新编 |
+| 第二课 维护宪法权威 | [11](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=18) | [依据宪法的法律效力审查规则（第 12 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=19) | 复用已核题组 |
+| 第三课 公民的基本权利和义务 | [22](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=29) | [用受教育的实例区分权利保障与义务履行（第 27 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=34) | 本次新编 |
+| 第四课 依法行使权利和履行义务 | [33](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=40) | [带着可核对的材料按程序表达诉求（第 37 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=44) | 复用已核题组 |
+| 第五课 我国的政治制度 | [46](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=53) | [沿群众意见、代表反映和办理情况追踪监督（第 48 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=55) | 复用已核题组 |
+| 第六课 我国的基本经济制度 | [59](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=66) | [按生产资料归属判断所有制（第 59 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=66) | 本次新编 |
+| 第六课 我国的基本经济制度 | [59](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=66) | [根据所得依据区分按劳分配的工资和按资本分配的股息（第 62 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=69) | 本次新编 |
+| 第六课 我国的基本经济制度 | [59](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=66) | [在同一市场事件中区分价格信号和公共调节（第 64 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=71) | 本次新编 |
+| 第七课 国家权力机关 | [68](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=75) | [用会议记录区分决定、任免与监督（第 71 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=78) | 本次新编 |
+| 第八课 中华人民共和国主席 | [73](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=80) | [区分通过法律的决定与国家主席依法公布（第 75 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=82) | 本次新编 |
+| 第九课 国家行政机关 | [77](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=84) | [按政府组织实施和报告工作的材料辨认行政职能（第 78 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=85) | 复用已核题组 |
+| 第十课 中央军事委员会 | [83](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=90) | [按宪法区分中央军委的领导职权与负责关系（第 83 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=90) | 本次新编 |
+| 第十一课 国家监察机关 | [89](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=96) | [区分监察调查、移送审查起诉与法院判决（第 92 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=99) | 本次新编 |
+| 第十二课 国家司法机关 | [94](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=101) | [用文书区分检察机关和审判机关（第 94 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=101) | 本次新编 |
+| 第十三课 坚持全面依法治国 | [102](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=109) | [区分法治工作的领导、审议和公众参与（第 104 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=111) | 复用已核题组 |
+| 第十四课 以法治推进国家治理现代化 | [109](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=116) | [依据试点授权与法律文本追踪改革（第 110 页）](https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=117) | 复用已核题组 |
+
+第六课的三组题分别检查产权归属、收入依据和市场运行。国家机构题要求按文书、作出行为的机关和法定职权判断。国家主席公布法律的练习对应宪法第八十条，中央军委的两种关系对应第九十三、九十四条，法院与检察院的区分对应第一百二十八、一百三十四条。 [宪法全文](https://www.mfa.gov.cn/ziliao_674904/zt_674979/dnzt_674981/qtzt/twwt/stflgf/202206/t20220606_10698959.html)
+
+## 九年级上册
+
+按 2022 年版课标修订。本册 10 课，共 10 项原页活动。原先缺课次入口的是第三课、第八课。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03d41525-a373-4286-92c3-3f2d7cbe3b79&catalogType=tchMaterial&subCatalog=dzjc) · [教材目录](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=4)
+
+| 课次 | 起页 | 活动对应原页 | 题组 |
+| --- | ---: | --- | --- |
+| 第一课 百年大党风华正茂 | [2](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=9) | [用时间和史料区分建党事件与精神传承（第 7 页）](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=14) | 复用已核题组 |
+| 第二课 坚持以人民为中心 | [13](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=20) | [比较政策实施前后不同群体的实际处境（第 18 页）](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=25) | 本次新编 |
+| 第三课 党是领导一切的 | [21](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=28) | [区分总体方向、部门办理和群众反馈（第 24 页）](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=31) | 本次新编 |
+| 第四课 新的历史方位 | [30](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=37) | [按地区和群体对照生活需要与发展差异（第 31 页）](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=38) | 复用已核题组 |
+| 第五课 新时代的思想旗帜 | [38](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=45) | [对照理论文献、建设目标和实际成果（第 43 页）](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=50) | 本次新编 |
+| 第六课 中国腾飞谱新篇 | [46](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=53) | [用作品和受众反馈解释文化表达的变化（第 56 页）](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=63) | 复用已核题组 |
+| 第七课 擘画宏伟蓝图 | [68](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=75) | [分辨阶段性目标和现代化建设领域（第 70 页）](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=77) | 复用已核题组 |
+| 第八课 实现高质量发展 | [76](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=83) | [用多项可比指标解释发展质量（第 77 页）](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=84) | 本次新编 |
+| 第九课 凝聚团结伟力 | [86](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=93) | [按基本法材料辨认中央与特别行政区的职责（第 91 页）](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=98) | 复用已核题组 |
+| 第十课 实现伟大梦想 | [98](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=105) | [把个人行动与共同事业的具体需要联系起来（第 100 页）](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=107) | 本次新编 |
+
+## 九年级下册
+
+国家平台在列过渡本。本册 7 课，共 7 项原页活动。原先缺课次入口的是第一课、第三课、第四课、第七课。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845ceea7-36c6-4db8-b032-998193173585&catalogType=tchMaterial&subCatalog=dzjc) · [教材目录](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=4)
+
+| 课次 | 起页 | 活动对应原页 | 题组 |
+| --- | ---: | --- | --- |
+| 第一课 同住地球村 | [2](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=7) | [在产品链中分辨跨国生产分工和贸易（第 6 页）](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=11) | 本次新编 |
+| 第二课 构建人类命运共同体 | [16](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=21) | [从共同问题判断合作机制需要协调什么（第 23 页）](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=28) | 复用已核题组 |
+| 第三课 与世界紧相连 | [28](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=33) | [把国际合作中的参与行动和可核对的结果分开（第 30 页）](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=35) | 本次新编 |
+| 第四课 与世界共发展 | [40](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=45) | [按合作各方的实际变化说明共享发展机遇（第 49 页）](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=54) | 本次新编 |
+| 第五课 少年的担当 | [54](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=59) | [以任务、行动和受益者说明青少年的担当（第 63 页）](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=68) | 复用已核题组 |
+| 第六课 我的毕业季 | [66](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=71) | [用职业职责、试做表现和反馈修订规划（第 75 页）](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=80) | 复用已核题组 |
+| 第七课 从这里出发 | [80](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=85) | [对照自己的条件和路径要求作出毕业选择（第 84 页）](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=89) | 本次新编 |
+
+五册新增 31 条有向关系，包括 5 条跨学科关系。例如，先在地理中识别运输链角色，再在道德与法治中画出跨国生产与交易环节；从历史材料认识第一届全国人民代表大会后，继续按现实会议记录判断人大行使的职权。
