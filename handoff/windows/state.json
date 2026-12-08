@@ -4842,9 +4842,108 @@
     "other_subject_topic_counts_matched": 22,
     "other_subject_source_catalogs_unchanged": true
   },
+  "russian_senior_required2_lesson4_verified": {
+    "subject": "俄语",
+    "api_path": "/api/practice/russian-pep-senior-required2",
+    "edition": "人教版普通高中俄语",
+    "volume": "必修第二册",
+    "lesson": 4,
+    "printed_pages": [
+      63,
+      84
+    ],
+    "same_edition_facsimile_image_range": [
+      70,
+      91
+    ],
+    "image_sha256": {
+      "70": "5f15ddda1a663975969d9bb193f12078b2e205d88f999680fb3cef1c5b1ec6b8",
+      "71": "17dfeead0e1341819bb4339d77f8568c0f29d77536e815488ece40ab8139bb87",
+      "72": "ad240cddb9ffc22de2de536fd235d9e8f85ebd60d848182a9a16f7db1d8c13b1",
+      "73": "feeee0fa41bc7fc7ba4b08af25327a56976c7d6b502a60623392531c599d74b1",
+      "74": "88815f7650d2952db9339bd418eaf080920ee5b3fdfae9c43a777b456a70e6e5",
+      "75": "be2047821050b6a3b9691ff56525be664376ffbd6cc51b0c895327f68654083e",
+      "76": "4f7926d346cda813196228728be882404106ba7d07499bb7d8088a4887cff140",
+      "77": "ee72d48c33ed691fa190bb4cea18640a93f3aa940f1d085dee62551ec66ad95a",
+      "78": "e97772f18b9011616b5178c2c739e228ddfe80eca31305960c3ad4c0267c6af5",
+      "79": "53f24e4d3640400ae8125f6d2a9bdb35c26ec4a042184be3c18d421dc10e5fce",
+      "80": "16cf3f5153ff6105476d8d616cab479396aafa7506879f30bf8e87a0ffc30ec0",
+      "81": "28de9d429890a4503bfd561eddf209e9bdef6c2971aa16a1d47c9dd0534bb9fa",
+      "82": "a55a3f247f6ad2edfab217e561a99346515587083e96e17bb49451d55491bd9c",
+      "83": "077ea9d649ada0e7ed9ece5da3c97b39c8a107bbd086910c99266e4d931fc792",
+      "84": "75ef6798dd19bb700a05ff6293f384228aa95d21b0e2cfa37ccfd44d2a4e1be8",
+      "85": "79cc0a88523c63572ee998ab257b6d44816190337938af3b84b52c42bbf02f72",
+      "86": "f369f98b25a365910795013e67871e27219051b9ab850d28779e20a6e76f8acd",
+      "87": "13a0c9e174e72a77aa0a74029217ac811c6d4402a6b86de3705046d3394a644f",
+      "88": "7c30f40eb57eb68bae99ef8191de5ee59b26cf57cebe73c6f34a619d7a26f6fe",
+      "89": "cc64526482251489e8a3be0813d9c8e041d600805d3997e408d531183a8397e6",
+      "90": "e51bca9313abc5bad6d4a8cd5fbe7549c86829e8145bb9d32f7ca09f2968c005",
+      "91": "c0c07f83769dd69dc0b73bd8cd6668a493002d01522328e9004f1ea45e1dd446"
+    },
+    "topic_placements": 307,
+    "scoped_topics": 280,
+    "scoped_diagnostic_questions": 560,
+    "new_topics": 278,
+    "new_diagnostic_questions": 556,
+    "reused_topic_pairs": 2,
+    "typed_questions": 145,
+    "lesson_words": 40,
+    "elective_words": 3,
+    "related_adverbs": 1,
+    "exercise_groups": {
+      "课前活动": 3,
+      "课堂活动": 11,
+      "篇章阅读与思考": 3,
+      "课内课外选学": 9
+    },
+    "calendar_figures": 10,
+    "date_ordinal_pairs": 13,
+    "printed_birthday_cards": 5,
+    "birthday_survey_month_columns": 12,
+    "writer_profiles": 6,
+    "writer_date_and_anniversary_entries": 24,
+    "newyear_passage_cloze_items": 12,
+    "family_records": 11,
+    "family_comparison_questions": 8,
+    "reading_word_family_items": 9,
+    "reading_annotations": 4,
+    "reading_multiple_choice_items": 6,
+    "reading_short_response_items": 6,
+    "reading_sentence_expansions": 6,
+    "reading_role_cards": 6,
+    "elena_autobiography_listening_items": 7,
+    "autobiography_recording_is_original": true,
+    "personal_table_profiles": 5,
+    "postcard_prompts": 2,
+    "letter_example": "А. П. Че́хов · Письмо́ К. С. Станисла́вскому",
+    "listening_placements": 12,
+    "original_synthetic_audio_clips": 24,
+    "original_publisher_audio_verified": false,
+    "links_added": 291,
+    "cross_subject_links_added": 9,
+    "topics": 17202,
+    "diagnostic_questions": 114604,
+    "diagnostic_ready": 17138,
+    "observation_ready": 64,
+    "links": 26172,
+    "cross_subject_links": 4823,
+    "weakly_connected_components": 1,
+    "largest_component_topics": 17202,
+    "isolated_topics": 0,
+    "rust_tests_passed": 169,
+    "cargo_fmt_check_passed": true,
+    "cargo_clippy_warnings_as_errors_passed": true,
+    "catalog_check_passed": true,
+    "coverage_enforce_passed": true,
+    "http_checks_passed": 2218,
+    "legacy_sqlite_sessions_resumed": 3,
+    "edge_smoke_passed": true,
+    "other_subject_topic_counts_matched": 22,
+    "other_subject_source_catalogs_unchanged": true
+  },
   "next_focus": {
     "subject": "其他学科核对后补充俄语教材，继续全学科开发",
-    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册前三课印刷第 1–62 页已接入，共 630 个入口。接续第 4 课第 63–84 页，同版书影已核对。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
+    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册前四课印刷第 1–84 页已接入，共 937 个入口。接续第 5 课第 85–108 页及第 109–117 页书后附录，原页图已逐页核对。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。体育、艺术的版本缺口和其余外语教材继续核对。高中日语必修第一册仍待补第 4 课、单元回顾、综合练习及附录。俄语七上第 43–75 页和七下第 1–97 页均使用公开转写，原图和原音待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
       "publisher_image_base": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image",
@@ -5958,7 +6057,7 @@
         "义务教育教科书·俄语九年级全一册",
         "俄语九年级上册（根据2022年版课程标准修订）"
       ],
-      "next_work": "接续高中必修第二册第 4 课印刷第 63–84 页。已按第 70–91 张同版书影核对日期表、中俄节日对照、双家庭资料、生日祝贺、练习和词表。同时追查九年级下册修订版和高中课标原文。"
+      "next_work": "接续高中必修第二册第 5 课印刷第 85–108 页。已核对同版书影第 92–115 张上的无人称结构、菜单、餐厅对话、活动和词表。第 109–117 页附录原页已找到。同时追查九年级下册修订版和高中课标原文。"
     },
     "russian_senior_textbook_sources": {
       "public_reader_index": "https://textbook.synaiv.com/library/e7bbcefe/6a747ea8/",
@@ -6105,6 +6204,32 @@
           "fourth_lesson_wordlist_printed_pages": [
             83,
             84
+          ],
+          "fourth_lesson_registered": true,
+          "fourth_lesson_wordlist_headwords": 37,
+          "fourth_lesson_elective_terms": 3,
+          "fifth_lesson_printed_pages": [
+            85,
+            108
+          ],
+          "fifth_lesson_verified_platform_images": [
+            92,
+            115
+          ],
+          "fifth_lesson_numbered_activities": [
+            3,
+            14,
+            3,
+            9
+          ],
+          "fifth_lesson_wordlist_printed_pages": [
+            108,
+            108
+          ],
+          "fifth_lesson_wordlist_headwords": 36,
+          "appendix_verified_platform_images": [
+            116,
+            124
           ],
           "international_dialling_reference": "https://www.itu.int/oth/t0202/en"
         },
@@ -6373,7 +6498,7 @@
       "vocabulary_start_page": 71,
       "appendix_start_page": 75
     },
-    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。俄语八年级下册第 1–114 页已接入，第 43–114 页使用同版书影。俄语七下原图原音、八年级原配录音和高中日语其余课次待核。九年级上册修订教材第 1–108 页全册已接入。义教俄语课标课程实施和附录 1、2、3、5 已接入。附录 4 第 54–93 页已全部接入。高中俄语必修第一册正文及书后词表已接入。必修第二册前三课已接入并验证，接续第 4 课。继续核对九年级下册修订本、高中俄语 2025 年日常修订课标和高中其他册次。",
+    "pending_japanese_russian_sources": "七、八、九年级人教版日语的正文和附录已登记，高中必修第一册前三课正文与词表已登记。俄语七年级上册已登记印刷第 1–75 页，七年级下册已登记全册第 1–97 页。俄语八年级上册七课和词表已登记印刷第 1–107 页，第 43–107 页使用同版书影。俄语八年级下册第 1–114 页已接入，第 43–114 页使用同版书影。俄语七下原图原音、八年级原配录音和高中日语其余课次待核。九年级上册修订教材第 1–108 页全册已接入。义教俄语课标课程实施和附录 1、2、3、5 已接入。附录 4 第 54–93 页已全部接入。高中俄语必修第一册正文及书后词表已接入。必修第二册前四课已接入并验证，接续第 5 课及书后附录。继续核对九年级下册修订本、高中俄语 2025 年日常修订课标和高中其他册次。",
     "pending_arts_sources": "普通高中独立音乐、美术 2025 年修订全文逐条定位及各教材正文待补",
     "pending_english_sources": "译林版小学英语五下、六下修订版待取得可靠版权页和正式原页"
   }

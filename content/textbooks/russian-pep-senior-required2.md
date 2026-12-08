@@ -1,6 +1,6 @@
 # 人教版高中俄语必修第二册逐页对照
 
-人民教育出版社普通高中俄语必修第二册前三课已接入印刷第 1–62 页，共 630 个选练入口。ISBN 为 9787107335952。印刷页加 7 对应国家平台书影页序。目录按「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第二册」选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=904ead74-41d3-4aa6-867f-5c401b0bb52d&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required2.json)
+人民教育出版社普通高中俄语必修第二册前四课已接入印刷第 1–84 页，共 937 个选练入口。ISBN 为 9787107335952。印刷页加 7 对应国家平台书影页序。目录按「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第二册」选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=904ead74-41d3-4aa6-867f-5c401b0bb52d&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required2.json)
 
 ## 第 1 课 朋友与友谊
 
@@ -45,4 +45,19 @@
 
 第 3 课有 214 个选练入口，关联 204 个知识点及 408 道去重诊断题。新增 201 个知识点、402 道题、211 条图谱关系，其中 5 条连接数学和语文。76 道新增题接受输入答案，23 道含钟面图。9 个听辨入口配 18 段原创合成录音，电视节目表沿用原页时刻并使用原创栏目。教材原配录音仍待核对。 [诗歌署名资料](https://vkr.pspu.ru/uploads/7548/vkr.pdf#page=80) · [莫斯科市政资料](https://www.mos.ru/upload/documents/oiv/capital-ideas_7.pdf#page=69)
 
-本册五课起页为第 1、24、44、63、85 页。字母词表在第 109–113 页，主题词表在第 113–117 页，数词表在第 117 页。第 1–42 页使用官方平台预览，第 43–62 页使用经过核对的同版书影。接续第 4 课第 63–84 页。 [同版公开阅读目录](https://textbook.synaiv.com/book/904ead74-41d3-4aa6-867f-5c401b0bb52d/)
+## 第 4 课 生日与节日
+
+| 印刷页 | 内容与题证 |
+|---|---|
+| [63](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/70.jpg) · [64](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/71.jpg) | 日期问答与 3 组课前活动，保留生日对话中的 6 处留白和 4 项资料准备 |
+| [65–69](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/72.jpg) | 日期表的 13 组序数词形、5 张家庭生日卡及范例、教师节例和 3 个节日对照、12 个月份表和 6 个问题、谢肉节对话及 5 问 |
+| [69–75](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/76.jpg) · [70](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/77.jpg) · [73](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/80.jpg) · [74](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/81.jpg) | 6 项日历卡配对、6 位作家的生卒与纪年、生日插图 7 问、节日对话听辨、12 处俄语新年短文变格、5 类节日字段、两家 11 位人物的出生日期和 8 个图文问题 |
+| [75–79](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/82.jpg) · [77](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/84.jpg) | 9 组词族和 5 处程度表达、《Праздники》的 4 条边注、6 道选择、6 道简答、6 处扩句、讨论、续写和 6 张角色卡。第 75 页保留生日歌曲的演唱来源 |
+| [79–83](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/86.jpg) · [80](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/87.jpg) · [82](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/89.jpg) · [83](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/90.jpg) | 选学 9 组，含 11 道语法检测、两段日历对话、7 项模拟自传听辨、5 条人物资料、中俄新年 7 问、契诃夫贺信、生日推算、两张贺卡与 10 道配图月历题 |
+| [83](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/90.jpg) · [84](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/91.jpg) | 37 个常规词项和 3 个选学词项，保留 горячо́ 和动词体词形 |
+
+第 4 课有 307 个选练入口，关联 280 个知识点及 560 道去重诊断题。新增 278 个知识点、556 道原创诊断题、291 条图谱关系，其中 9 条跨学科。145 道题接受输入答案，10 道含月历图。12 个听辨入口配 24 段原创合成录音。教材原配录音仍待核对。
+
+作家资料以公历记录出生和逝世日期，原始资料并列新旧历时在题组中注明。周年年份由生年计算。节日比较同时给出国家、历法和活动例子。谢肉节日期题使用教材对话给出的末日及明确的闰年条件。 [莱蒙托夫资料](https://www.prlib.ru/history/619629) · [中国教师节资料](https://www.moe.gov.cn/jyb_xxgk/jyta/jyta_jiaoshisi/201912/t20191204_410808.html) · [俄罗斯教师节资料](https://yeltsin.ru/uploads/upload/2015/06/12/up-1994_1961.pdf#page=1)
+
+本册五课起页为第 1、24、44、63、85 页。字母词表在第 109–113 页，主题词表在第 113–117 页，数词表在第 117 页。第 1–42 页使用官方平台预览，第 43–84 页使用核过的同版书影。接续第 5 课第 85–108 页。 [同版公开阅读目录](https://textbook.synaiv.com/book/904ead74-41d3-4aa6-867f-5c401b0bb52d/)
