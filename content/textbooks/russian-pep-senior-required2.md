@@ -1,6 +1,6 @@
 # 人教版高中俄语必修第二册逐页对照
 
-人民教育出版社普通高中俄语必修第二册前四课已接入印刷第 1–84 页，共 937 个选练入口。ISBN 为 9787107335952。印刷页加 7 对应国家平台书影页序。目录按「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第二册」选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=904ead74-41d3-4aa6-867f-5c401b0bb52d&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required2.json)
+人民教育出版社普通高中俄语必修第二册五课正文已接入印刷第 1–108 页，共 1,213 个选练入口。ISBN 为 9787107335952。印刷页加 7 对应国家平台书影页序。目录按「俄语 · 高中 · 10 年级 · 人教版普通高中俄语 · 必修第二册」选练。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=904ead74-41d3-4aa6-867f-5c401b0bb52d&catalogType=tchMaterial&subCatalog=tchMaterial) · [机器可读对照](../practice/russian-pep-senior-required2.json)
 
 ## 第 1 课 朋友与友谊
 
@@ -60,4 +60,19 @@
 
 作家资料以公历记录出生和逝世日期，原始资料并列新旧历时在题组中注明。周年年份由生年计算。节日比较同时给出国家、历法和活动例子。谢肉节日期题使用教材对话给出的末日及明确的闰年条件。 [莱蒙托夫资料](https://www.prlib.ru/history/619629) · [中国教师节资料](https://www.moe.gov.cn/jyb_xxgk/jyta/jyta_jiaoshisi/201912/t20191204_410808.html) · [俄罗斯教师节资料](https://yeltsin.ru/uploads/upload/2015/06/12/up-1994_1961.pdf#page=1)
 
-本册五课起页为第 1、24、44、63、85 页。字母词表在第 109–113 页，主题词表在第 113–117 页，数词表在第 117 页。第 1–42 页使用官方平台预览，第 43–84 页使用核过的同版书影。接续第 5 课第 85–108 页。 [同版公开阅读目录](https://textbook.synaiv.com/book/904ead74-41d3-4aa6-867f-5c401b0bb52d/)
+## 第 5 课 饮食与餐厅
+
+| 印刷页 | 内容与题证 |
+|---|---|
+| [85](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/92.jpg) · [86](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/93.jpg) | 无人称句导入，3 组课前活动，包括餐序对话的 7 处留白和 4 项资料准备 |
+| [87–90](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/94.jpg) · [89](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/96.jpg) | 无人称愿望、需要、难易与禁止。逐项登记 6 个婉拒、6 张餐点图、6 个购物回应和 6 个给定限制的情景 |
+| [90–98](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/97.jpg) · [92](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/99.jpg) · [93](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/100.jpg) · [95](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/102.jpg) · [97](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/104.jpg) | 中俄菜品、邀请与烹调分工、菜单的 13 项原料表达、5 类菜单与 5 行餐点推荐、跨页聚餐对话和 6 个补话场景。第 98 页有食物歌曲的原创俄语概要和夸张辨析 |
+| [98–101](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/105.jpg) · [99](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/106.jpg) | 5 组词族、6 个不定词形、食堂故事及 5 条边注。4 道选择、6 道简答、5 栏礼仪讨论、续写和 6 张角色卡 |
+| [101–107](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/108.jpg) · [103](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/110.jpg) · [105](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/112.jpg) · [107](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/114.jpg) | 9 组选学，含 12 道词形题、6 个第三格、3 个原创听辨情景、菜谱、广告、双篇复述和第 107 页 8 条交叉填字 |
+| [108](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/904ead74-41d3-4aa6-867f-5c401b0bb52d.t/zh-CN/1787291658476/transcode/image/115.jpg) | 36 个常规词项，保留 о́стро、сла́дко、официа́нтка 及词表变位 |
+
+第 5 课有 276 个选练入口，关联 245 个知识点及 490 道去重诊断题。新增 241 个知识点、482 道原创诊断题、254 条图谱关系，其中 9 条跨学科。122 道题可输入答案，8 道以原页填字交叉关系重绘。7 个听辨入口使用 14 段原创合成录音，教材原配录音仍待核对。
+
+饮食情景练习按明确给定的条件转述已知要求，课堂讨论区分饮食信息和治疗主张。菜单改写保留主要食材和配菜之间的区别。《老人与苹果树》保留教材位置，并可查对托尔斯泰的其他版本。 [世界卫生组织流感资料](https://www.who.int/zh/news-room/fact-sheets/detail/influenza-%28seasonal%29) · [托尔斯泰全集第 21 卷](https://tolstoy.ru/online/90/21/)
+
+本册五课正文覆盖印刷第 1–108 页。第 1–42 页使用官方平台预览，第 43–108 页使用核过的同版书影。字母词表在第 109–113 页、主题词表在第 113–117 页，数词表在第 117 页，已核原页，继续逐项接入。 [同版公开阅读目录](https://textbook.synaiv.com/book/904ead74-41d3-4aa6-867f-5c401b0bb52d/)
