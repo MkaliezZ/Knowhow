@@ -1,6 +1,6 @@
 # 义务教育信息科技课堂实作与证据记录
 
-按六三学制的四个学段，依次列出模块观察、跨学科主题活动和学段目标观察。页码均为修订本印刷页，PDF 阅读器页序比印刷页大 3。各条款的基础题和迁移题可在课标对照中按名称、编号查找。四年级教学指南另有全册逐课索引。[教育部制定的修订本](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603180409032.pdf) · [逐条课标与题号](../standards/information-technology.json) · [四年级教学指南全册](../textbooks/information-technology-grade4-guide.md)
+按六三学制的四个学段，依次列出模块观察、跨学科主题活动和学段目标观察。页码均为修订本印刷页，PDF 阅读器页序比印刷页大 3。各条款的基础题和迁移题可在课标对照中按名称、编号查找。三、四、五年级教学指南的 90 个编号课次均有同页练习。选原课名后可查看本课知识点，选“课名 · 学习任务”可答指定的基础题和迁移题。三册中重复使用的题只计一次，共 177 道。[教育部制定的修订本](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603180409032.pdf) · [逐条课标与题号](../standards/information-technology.json) · [三年级《在线学习与生活》](../textbooks/information-technology-grade3-guide.md) · [四年级《数据与编码》](../textbooks/information-technology-grade4-guide.md) · [五年级《身边的算法》](../textbooks/information-technology-grade5-guide.md)
 
 教师可以沿用本班已有作品。在记录上写清日期、任务、学生亲自完成的步骤、所需提示和可复查的作品位置，按现场证据记录“独立完成”“提示后完成”或“待观察”。选择题可以发现判断上的误解，实际操作、共同创作和持续学习习惯须在课堂另取证。本表收录 17 项课标具名跨学科活动，所列均为实施建议。
 

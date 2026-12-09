@@ -1,6 +1,8 @@
 # 人教版（2017课标）《物理必修第二册》逐页选练
 
-选择物理、高中、高一和本册后，可按章节或题组名称进入练习。当前登记的 69 个知识点都有本册基础题与迁移题，合计 73 条题组记录，分布在 50 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=55baa3cc-156f-4358-8e28-bfa21a864450&catalogType=tchMaterial&subCatalog=dzjc)
+本册当前共有 71 个知识点、75 个原页题组，使用 146 道不同的诊断题。册末新增的 2 个题组见文末。
+
+选择物理、高中、高一和本册后，可按章节或题组名称进入练习。前期登记的 69 个知识点都有本册基础题与迁移题，合计 73 条题组记录，分布在 50 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=55baa3cc-156f-4358-8e28-bfa21a864450&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 70 页的列车情境用于区分闪光发生与被看见的时间。第 104 页对照腕部传感器的位置和指尖轨迹，两处测点的径向加速度需分别解释。
 
@@ -191,3 +193,8 @@
 | 教材页 | 知识点 | 原页与练习的关系 |
 | --- | --- | --- |
 | [第 104 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=109) | 根据测点、转动半径和坐标轴解释手腕传感器读数 | 在图上标出腕部测点、指尖与指向转动中心的轴，比较两处的径向加速度。 |
+
+## 册末补充练习
+
+- 在同一坐标系叠加转轴位移与末端相对位移。[教材第 103 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=108)
+- 用同平面的已知长度标定照片中的位移。[教材第 103 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=108)

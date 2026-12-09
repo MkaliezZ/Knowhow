@@ -105,22 +105,21 @@ impl Edition {
             return false;
         };
         let (resource, fragment) = reference.split_once('#').unwrap_or((reference, ""));
-        if fragment.split('&').any(|field| {
-            field.strip_prefix("page=").is_some_and(|page| {
-                page.bytes().all(|b| b.is_ascii_digit()) && page.bytes().any(|b| b != b'0')
-            })
-        }) {
-            return true;
-        }
         let path = resource.split('?').next().unwrap_or_default();
-        let Some((stem, extension)) = path.rsplit_once('.') else {
-            return false;
-        };
+        let (stem, extension) = path.rsplit_once('.').unwrap_or((path, ""));
         let jpeg = extension.eq_ignore_ascii_case("jpg") || extension.eq_ignore_ascii_case("jpeg");
-        if !jpeg
-            && !extension.eq_ignore_ascii_case("png")
-            && !extension.eq_ignore_ascii_case("webp")
-        {
+        let image =
+            jpeg || extension.eq_ignore_ascii_case("png") || extension.eq_ignore_ascii_case("webp");
+        let mut page_fields = fragment
+            .split('&')
+            .filter_map(|field| field.strip_prefix("page="));
+        if !image {
+            return page_fields.any(|page| {
+                page.bytes().all(|b| b.is_ascii_digit()) && page.bytes().any(|b| b != b'0')
+            });
+        }
+        // A PDF page selector cannot navigate to another page of a single image.
+        if page_fields.next().is_some() {
             return false;
         }
         if jpeg
@@ -3506,6 +3505,16 @@ mod tests {
                 true,
             ),
             ("https://example.org/transcode/image/cover.jpg", "", false),
+            (
+                "https://example.org/transcode/image/30.jpg#page=122",
+                "第 117 页",
+                false,
+            ),
+            (
+                "https://example.org/cover.PNG?size=2#zoom=90&page=9",
+                "第 9 页",
+                false,
+            ),
             (
                 "https://example.org/scan.WEBP?key=one",
                 "第一章 · 第 12–13 页",

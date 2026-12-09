@@ -89,3 +89,42 @@
 | 第28课 认识决策树算法 | [第157–161页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/158.jpg) | `it.test-a-small-decision-tree-with-labeled-examples`<br>`it.flowchart-read-decision-exits`<br>沿给定的树从根到叶核查样例分类，在已知标签的样例上定位误分。自行挑选特征、画树并用新样例测试，还须保留课堂作品。 | 用带特征的卡片设计一棵小分类树，同伴按所给的条件从根走到叶。再用没有参与设计的卡测试，保存发生误判的节点和修改依据。 |
 | 第29课 智能工具再体验 | [第162–165页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/163.jpg) | `it.refine-a-generation-request-and-check-the-result`<br>`it.design-algorithm-and-verify-by-running`<br>四年级先备题考限定用途并核验生成结果。五年级题考用独立预期验证算法。 | 保留自己的需求、生成的作品或算法草稿、验证输入与实测结果。学生指出一次工具给出但未验证的说法，说明怎样查原资料或运行程序核实。 |
 | 第30课 生命游戏有规则 | [第166–170页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/167.jpg) | `it.compute-grid-updates-from-one-saved-generation`<br>辨认单格的下一状态必须依据同一轮旧图，解释遍历先后引起差异的原因。 | 画一张小方格初态，事先约定边界外状态，按指南邻格规则在另一张图画下一代。与同伴交换并逐格查邻居数，分开保存初态与后续两代。 |
+
+## 按原页练习
+
+打开学生页的“信息科技”，选择小学五年级、国家平台教学指南和本册。选完整课名可查看本课的知识点；选“课名 · 学习任务”可直接进入表中的一组题。
+
+全册 8 个单元、30 个编号课次，共有 30 个原页活动，对应 23 个知识点和 60 道不同的题。页码链接指向国家平台原始页图。课堂的实际操作和作品证据见上方逐课索引。
+
+| 课次 | 原页学习任务 | 指南印刷页 |
+| --- | --- | ---: |
+| 第1课 生活处处有算法 | 辨认可执行的步骤 | [第 12 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/13.jpg) |
+| 第2课 算法认识与体验 | 区分输入、处理和输出 | [第 16 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/17.jpg) |
+| 第3课 游戏体验寻规律 | 逐步重演圆环移动 | [第 22 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/23.jpg) |
+| 第4课 算法应用在身边 | 按算法使用的信息解释搜索或导航结果 | [第 26 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/27.jpg) |
+| 第5课 数学运算讲方法 | 依次计算组内数和累计数 | [第 33 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/34.jpg) |
+| 第6课 判断选择用分支 | 按票价判断框检查边界出口 | [第 37 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/38.jpg) |
+| 第7课 重复操作用循环 | 判断等待循环何时退出 | [第 41 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/42.jpg) |
+| 第8课 算法验证与实现 | 用已知输入核验水果总价程序 | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/49.jpg) |
+| 第9课 互传密信有诀窍 | 把约定的环形纸卡移位倒回原符号 | [第 55 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/56.jpg) |
+| 第10课 猜数游戏有捷径 | 根据中间项的比较结果缩小范围 | [第 61 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/62.jpg) |
+| 第11课 闰年平年我知道（1） | 沿年份判断图走完世纪年的分支 | [第 65 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/66.jpg) |
+| 第12课 闰年平年我知道（2） | 为分支程序设置能检验规则的输入 | [第 68 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/69.jpg) |
+| 第13课 让计算机会数数 | 按循环条件追踪最后一次输出 | [第 75 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/76.jpg) |
+| 第14课 算法效率比一比 | 在同一时间假设下比较运算工作量 | [第 82 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/83.jpg) |
+| 第15课 简单密码易破解 | 计算固定位数和符号范围可表示的编号数 | [第 86 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/87.jpg) |
+| 第16课 比较交换找最值 | 逐张扫描并保留到目前为止的最大值 | [第 93 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/94.jpg) |
+| 第17课 选择排序轻松做 | 在待排区选最大项并与首位交换 | [第 98 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/99.jpg) |
+| 第18课 冒泡排序我体验（1） | 走完一轮相邻比较并检查末位 | [第 103 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/104.jpg) |
+| 第19课 冒泡排序我体验（2） | 在下一轮相邻比较中缩短待排区 | [第 108 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/109.jpg) |
+| 第20课 化大为小桶排序 | 区分分桶、桶内排序和按桶序拼接 | [第 113 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/114.jpg) |
+| 第21课 鸡兔同笼巧计算 | 固定总数枚举两类对象的数量组合 | [第 120 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/121.jpg) |
+| 第22课 兔子增长有规律（1） | 由前两项推算下一项 | [第 124 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/125.jpg) |
+| 第23课 兔子增长有规律（2） | 用已知月份的值核验递推程序 | [第 128 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/129.jpg) |
+| 第24课 多人过河巧安排 | 重复运送步骤时保留船的位置和容量条件 | [第 134 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/135.jpg) |
+| 第25课 有趣的七桥问题 | 用连通性和奇点判断一笔画路线 | [第 139 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/140.jpg) |
+| 第26课 寻找最短的路径 | 将到前一站的最短时间加上最后一段 | [第 144 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/145.jpg) |
+| 第27课 网页排名有策略 | 沿链接按分配量统计网页所得权重 | [第 152 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/153.jpg) |
+| 第28课 认识决策树算法 | 沿决策树逐层判断并核对类别 | [第 158 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/159.jpg) |
+| 第29课 智能工具再体验 | 指定生成任务并检查实际输出 | [第 163 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/164.jpg) |
+| 第30课 生命游戏有规则 | 按旧图和邻格规则决定灯的下一轮状态 | [第 167 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/168.jpg) |

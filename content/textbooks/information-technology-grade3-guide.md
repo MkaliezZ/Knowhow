@@ -84,3 +84,42 @@
 | 第30课　在线安全防范（[第122–125页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/123.jpg)） | 角色扮演收到与原活动约定不符的在线请求。学生可停止操作，选择独立的核实入口或可信师长，解释哪些信息和决定不能交给陌生人。 | `it.recognize-when-an-online-step-would-authorize-a-payment.q2`<br>`it.limit-profile-details-to-the-sharing-purpose.q1`<br>`it.separate-login-secrets-across-accounts.q2` | 二维码、连接陌生网络等其他情形与现实中的持续防护要结合不同案例观察。 |
 
 全册共8个单元、30课。建议先复核第4–7、13–14课的原始素材、编辑稿和可播放作品，再复核第23–26课的个人交付与评价。第28–30课宜看学生能否自行分清事实与示意、授权与查看、账号标识与口令。以上材料需由实际课堂采集。
+
+## 按原页练习
+
+打开学生页的“信息科技”，选择小学三年级、国家平台教学指南和本册。选完整课名可查看本课的知识点；选“课名 · 学习任务”可直接进入表中的一组题。
+
+全册 8 个单元、30 个编号课次，共有 30 个原页活动，对应 26 个知识点和 60 道不同的题。页码链接指向国家平台原始页图。课堂的实际操作和作品证据见上方逐课索引。
+
+| 课次 | 原页学习任务 | 指南印刷页 |
+| --- | --- | ---: |
+| 第1课 寻找信息科技 | 按采集和输出任务选设备 | [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/13.jpg) |
+| 第2课 使用数字设备 | 区分鼠标硬件和正在使用的软件 | [第 14 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/15.jpg) |
+| 第3课 体验人机交互 | 按已知线索选择手写或语音输入 | [第 19 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/20.jpg) |
+| 第4课 图片记录瞬间 | 用对焦和横竖取景拍清主体 | [第 24 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/25.jpg) |
+| 第5课 美化处理图片 | 为照片问题选择旋转或裁剪 | [第 27 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/28.jpg) |
+| 第6课 视频记录片段 | 截取有完整起止的校园视频 | [第 31 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/32.jpg) |
+| 第7课 音频记录声音 | 在录音前后检查目标声音 | [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/35.jpg) |
+| 第8课 浏览网络资源 | 沿馆站栏目找到指定展览页 | [第 40 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/41.jpg) |
+| 第9课 在线搜索资源 | 增减关键词缩小搜索范围 | [第 43 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/44.jpg) |
+| 第10课 保存信息资源 | 检查下载素材是否准许使用 | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/48.jpg) |
+| 第11课 整理信息资源 | 按内容和文件类型找回素材 | [第 50 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/51.jpg) |
+| 第12课 认识数字作品 | 按照需求和素材的先后安排创作 | [第 55 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/56.jpg) |
+| 第13课 制作数字相册 | 用照片文字和音乐表达相册主题 | [第 59 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/60.jpg) |
+| 第14课 制作数字小报 | 把小报图片放到对应的文字旁 | [第 63 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/64.jpg) |
+| 第15课 展示数字作品 | 按观众的时间和场地选择展示方式 | [第 66 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/67.jpg) |
+| 第16课 畅享在线交流 | 按成员能否同时在线选择交流方式 | [第 71 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/72.jpg) |
+| 第17课 参与网络社交 | 核实直播和转发信息的原始出处 | [第 75 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/76.jpg) |
+| 第18课 在线行为规范 | 把上网时段和休息安排进计划 | [第 76 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/77.jpg) |
+| 第19课 认识数字身份 | 依据账号行为记录判断信用 | [第 80 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/81.jpg) |
+| 第20课 体验在线学习 | 按学习任务选择在线课程 | [第 84 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/85.jpg) |
+| 第21课 分享学习资源 | 填写能让同伴找到资源的分享记录 | [第 89 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/90.jpg) |
+| 第22课 探讨在线学习 | 根据使用记录调整在线学习安排 | [第 91 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/92.jpg) |
+| 第23课 分解描述问题 | 把好书分享目标分成相依的子问题 | [第 94 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/95.jpg) |
+| 第24课 分组分派任务 | 按作品组成落实分工 | [第 98 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/99.jpg) |
+| 第25课 合作制作作品 | 用片头目录和正文组织荐书内容 | [第 102 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/103.jpg) |
+| 第26课 完善评价作品 | 从头回看作品并据问题修订 | [第 104 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/105.jpg) |
+| 第27课 感悟在线社会 | 分清线上办理和仍需现场完成的环节 | [第 110 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/111.jpg) |
+| 第28课 初识人工智能 | 分清按文字生成的图和现场记录 | [第 116 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/117.jpg) |
+| 第29课 了解自主可控 | 从研发维护能力辨认自主可控 | [第 120 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/121.jpg) |
+| 第30课 在线安全防范 | 识别付款确认并请家长核对 | [第 123 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/124.jpg) |

@@ -1,6 +1,8 @@
 # 人教版高中物理必修第三册逐页选练
 
-在物理的高中、高二教材筛选器选择本册。本册 92 个在库知识点均已配齐基础题与迁移题，共有 96 条活动记录，分布在 64 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dcd8cc6b-5380-4008-a2d0-a061f24d34dd&catalogType=tchMaterial&subCatalog=dzjc)
+本册当前共有 92 个知识点、97 个原页题组，使用 190 道不同的诊断题。册末新增的 1 个题组见文末。
+
+在物理的高中、高二教材筛选器选择本册。前期核对的 92 个在库知识点均已配齐基础题与迁移题，共有 96 条活动记录，分布在 64 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dcd8cc6b-5380-4008-a2d0-a061f24d34dd&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 60 页可用铂电阻的校准记录估温，再检查引线造成的偏差。第 134 页比较充电宝输出端与电芯的不同测量结果，判断单次电压能否区分剩余电量。
 
@@ -249,3 +251,7 @@
 | 印刷页 | 知识点 | 练习定位 |
 | --- | --- | --- |
 | [第 134 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=139) | 对照充电宝输出与电芯数据，判断单次端电压能否估计剩余电量 | 明确电压测在哪里，比较多档剩余电量下输出是否足以区别这些状态。 |
+
+## 册末补充练习
+
+- 从端电压—电流图的截距和负斜率求电动势、内阻。[教材第 133 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=138)

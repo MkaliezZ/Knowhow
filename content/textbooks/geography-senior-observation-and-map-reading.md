@@ -28,3 +28,17 @@
 | 由水柱高度比较两份透明度记录 | [黄河水利出版社（高职环境监测教材）《水环境监测与评价》第 68 页](https://jwc.hwec.edu.cn/__local/5/87/70/A13F6FA738633FACD5996D722A8_CB303EEE_FCCCFC.pdf#page=76) | 透明度小节给出标记辨认终点和厘米读数。比较题中给定的模拟读数，区分透明度、浊度和酸碱度。 |
 | 从计划路线和实走轨迹判断可以分享的位置 | [QGIS 项目（官方软件手册）《QGIS Desktop 3.40 用户指南（简体中文下载版）》第 889 页](https://docs.qgis.org/3.40/pdf/zh_Hans/QGIS-3.40-DesktopUserGuide-zh_Hans.pdf#page=903) | 第 20.1.1 节区分接收机记录的航点、路线和轨迹。先辨认数据类型，再判断发布课堂路线时哪些点涉及个人位置。 |
 | 用同一方位基准核对正向与反向观测 | [尼日利亚国立开放大学（测量课程补充资料）《ESM 421 · Elements of Surveying》第 35 页](https://nou.edu.ng/coursewarecontent/ESM%20421%20ELEMENTS%20OF%20SURVEYING.pdf#page=47) | 图 3.2 标出同一直线两端的北方向，配合本页往返观测说明核对记录与反方位角。 |
+
+## 从同址影像和断面判断沟蚀与堆积
+
+高三选修“地理野外实习”9.7 有三个研究来源。先读同一模型坡面在六场模拟降雨中的细沟记录，再读吉林九台实际农田多年重复拍摄的沟缘和地形断面。每项活动各有一道基础题和一道迁移题。
+
+| 活动 | 原页中可核对的证据 | 来源 |
+| --- | --- | --- |
+| 用连续场次辨认模型坡面的细沟发育 | 表2列出各场模拟降雨后的最大沟长和最大沟深。第2场和第4场的最大沟长分别为1.51米和3.76米。农田沟线的形成时间还须查当地影像或整修记录。 | [吴淑芳等，2019，印刷第117页／PDF第4页](https://nygcxb.ijournals.cn/nygcxb/article/pdf/20190914#page=4) |
+| 在六期航片上用同一沟缘线定位 | 图8按2015年10月31日至2020年11月4日排列同址影像，每列都叠加2020年的沟缘红线。把某年影像中实际可辨的边缘与这条线对齐，才可判断平面变化。 | [Wang 等，2022，文章第11页／PDF第11页](https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-01479/article_deploy/remotesensing-14-01479-v2.pdf#page=11) |
+| 从沟床抬高检验两种物质来源 | 图9的断面1先下切，后来沟床变宽并有堆积；断面2五年间沟底升高0.52米。作者还提出耕作可能影响沟床，追查物料来源须对齐降雨、田间作业和堆积出现的时间。 | [Wang 等，2022，文章第12页／PDF第12页](https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-01479/article_deploy/remotesensing-14-01479-v2.pdf#page=12) |
+| 从当年和历年沟沿读沟头推进 | 二道沟图2的红线表示当年沟沿，蓝线表示历年沟沿。2017—2021年主沟头向南推进3.01米。这是地面上的水平距离；同一断面上的高程另行测量。 | [柯力玮等，2025，印刷第2769页／PDF第5页](https://www.ygxb.ac.cn/rc-pub/front/front-article/download/50119761/lowqualitypdf/Spatiotemporal%20analysis%20of%20gully%20three-dimensional%20morphological%20evolution%20in%20the%20northeast%20black%20soil%20region%20based%20on%20drone%20remote%20sensing.pdf#page=5) |
+| 沿同一沟道断面比较先冲后淤 | 图5b给出二道沟同一沟道断面的五期测量。离线题图摘取2018和2020年的局部高程，可读出两次测量之间哪个位置净堆积。若要判定另一处坡脚堆积的来历，仍需追踪相连流路、检查物料并核对可能的弃土记录。 | [柯力玮等，2025，印刷第2771页／PDF第7页](https://www.ygxb.ac.cn/rc-pub/front/front-article/download/50119761/lowqualitypdf/Spatiotemporal%20analysis%20of%20gully%20three-dimensional%20morphological%20evolution%20in%20the%20northeast%20black%20soil%20region%20based%20on%20drone%20remote%20sensing.pdf#page=7) |
+
+两项野外研究的沟缘图例、断面位置和观测年份各按原论文读取。原文记录了切沟内的冲淤；两组断面均未直接示踪从某条微沟一直到另一处坡脚堆积带的物料。

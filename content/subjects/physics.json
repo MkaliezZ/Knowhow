@@ -19013,6 +19013,21 @@
             "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.q1",
             "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.q3"
           ]
+        },
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第三册",
+          "grade": 11,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dcd8cc6b-5380-4008-a2d0-a061f24d34dd&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "课题研究",
+          "chapter": "课题研究 · 第133页 · 从端电压—电流图的截距和负斜率求电动势、内阻",
+          "location": "教材印刷第 133 页 · 在给定的稳态数据区间内，从端电压随输出电流的变化估计等效电动势与内阻。",
+          "reference": "https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=138",
+          "diagnostic_questions": [
+            "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.research-b3-133-basic",
+            "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.research-b3-133-transfer"
+          ]
         }
       ]
     },
@@ -24767,6 +24782,21 @@
           "diagnostic_questions": [
             "physics.infer-ntc-thermistor-temperature-trends-from-controlled-resistance-data.q1",
             "physics.infer-ntc-thermistor-temperature-trends-from-controlled-resistance-data.q3"
+          ]
+        },
+        {
+          "name": "人教版（2017课标）",
+          "volume": "选择性必修第二册",
+          "grade": 12,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2ee7d7fa-1920-4d37-a179-91d5fd59b8c1&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "课题研究",
+          "chapter": "课题研究 · 第114页 · 用如实配对的温度—电阻数据识别负温度系数热敏电阻",
+          "location": "教材印刷第 114 页 · 先将温度与同一时刻的电阻成对记录，再用标定结果判断温控阈值。",
+          "reference": "https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=119",
+          "diagnostic_questions": [
+            "physics.infer-ntc-thermistor-temperature-trends-from-controlled-resistance-data.research-e2-114-basic",
+            "physics.infer-ntc-thermistor-temperature-trends-from-controlled-resistance-data.research-e2-114-transfer"
           ]
         }
       ]
@@ -31938,6 +31968,366 @@
           ]
         }
       ]
+    },
+    {
+      "id": "physics.read-equal-time-frame-gaps-to-identify-a-steady-motion-window",
+      "title": "用等时帧间距划定近似匀速的观测区间",
+      "subject": "物理",
+      "band": "高中",
+      "grade": 10,
+      "unit": "课题研究",
+      "section": "课题研究 · 用等时帧间距划定近似匀速的观测区间",
+      "goal": "先核对拍摄间隔和位置标尺，再比较相邻帧之间的位移。",
+      "explanation": "先核对拍摄间隔和位置标尺，再比较相邻帧之间的位移。一个区间的平均速度不足以验证速度稳定。",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=708256b6-6f06-4d14-89c7-4df16dfe3b81&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "课题研究",
+          "chapter": "课题研究 · 第117页 · 用等时帧间距划定近似匀速的观测区间",
+          "location": "教材印刷第 117 页 · 先核对拍摄间隔和位置标尺，再比较相邻帧之间的位移。一个区间的平均速度不足以验证速度稳定。",
+          "reference": "https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=122",
+          "diagnostic_questions": [
+            "physics.read-equal-time-frame-gaps-to-identify-a-steady-motion-window.research-b1-117-basic",
+            "physics.read-equal-time-frame-gaps-to-identify-a-steady-motion-window.research-b1-117-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.bound-a-drag-speed-fit-by-the-object-and-observed-speed-range",
+      "title": "给阻力与速率的拟合结论标明对象和区间",
+      "subject": "物理",
+      "band": "高中",
+      "grade": 10,
+      "unit": "课题研究",
+      "section": "课题研究 · 给阻力与速率的拟合结论标明对象和区间",
+      "goal": "散点靠近过原点的直线，可支持一定条件下的近似正比。",
+      "explanation": "散点靠近过原点的直线，可支持一定条件下的近似正比。换形状或越出速率区间都引入了未经检验的条件。",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=708256b6-6f06-4d14-89c7-4df16dfe3b81&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "课题研究",
+          "chapter": "课题研究 · 第119页 · 给阻力与速率的拟合结论标明对象和区间",
+          "location": "教材印刷第 119 页 · 散点靠近过原点的直线，可支持一定条件下的近似正比。换形状或越出速率区间都引入了未经检验的条件。",
+          "reference": "https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=124",
+          "diagnostic_questions": [
+            "physics.bound-a-drag-speed-fit-by-the-object-and-observed-speed-range.research-b1-119-basic",
+            "physics.bound-a-drag-speed-fit-by-the-object-and-observed-speed-range.research-b1-119-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions",
+      "title": "在相同伸长量处比较橡皮筋的加载与卸载",
+      "subject": "物理",
+      "band": "高中",
+      "grade": 10,
+      "unit": "课题研究",
+      "section": "课题研究 · 在相同伸长量处比较橡皮筋的加载与卸载",
+      "goal": "给每个读数保留增载或减载的方向，在两条曲线上按同一伸长量比较拉力。",
+      "explanation": "给每个读数保留增载或减载的方向，在两条曲线上按同一伸长量比较拉力。各段斜率还可以检验能否用一个常数描述整条曲线。",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=708256b6-6f06-4d14-89c7-4df16dfe3b81&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "课题研究",
+          "chapter": "课题研究 · 第120页 · 在相同伸长量处比较橡皮筋的加载与卸载",
+          "location": "教材印刷第 120 页 · 给每个读数保留增载或减载的方向，在两条曲线上按同一伸长量比较拉力。各段斜率还可以检验能否用一个常数描述整条曲线。",
+          "reference": "https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=125",
+          "diagnostic_questions": [
+            "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions.research-b1-120-basic",
+            "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions.research-b1-120-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.preserve-original-observations-when-recomputing-derived-results",
+      "title": "保留原始读数并记录推算值的修订",
+      "subject": "物理",
+      "band": "高中",
+      "grade": 10,
+      "unit": "学生实验",
+      "section": "学生实验 · 保留原始读数并记录推算值的修订",
+      "goal": "报告应让他人由原始记录重算结果。",
+      "explanation": "报告应让他人由原始记录重算结果。发现单位或计算问题时，保留测量记录，在计算栏注明修改依据。",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=708256b6-6f06-4d14-89c7-4df16dfe3b81&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "学生实验",
+          "chapter": "学生实验 · 第123页 · 保留原始读数并记录推算值的修订",
+          "location": "教材印刷第 123 页 · 报告应让他人由原始记录重算结果。发现单位或计算问题时，保留测量记录，在计算栏注明修改依据。",
+          "reference": "https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=128",
+          "diagnostic_questions": [
+            "physics.preserve-original-observations-when-recomputing-derived-results.research-b1-123-basic",
+            "physics.preserve-original-observations-when-recomputing-derived-results.research-b1-123-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.state-the-reference-denominator-when-reporting-relative-measurement-error",
+      "title": "报告相对误差时说明所用分母",
+      "subject": "物理",
+      "band": "高中",
+      "grade": 10,
+      "unit": "学生实验",
+      "section": "学生实验 · 报告相对误差时说明所用分母",
+      "goal": "本页按测量值作分母，并提示存在其他约定。",
+      "explanation": "本页按测量值作分母，并提示存在其他约定。比较百分比时需说明分母以及绝对差取值的方式。",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=708256b6-6f06-4d14-89c7-4df16dfe3b81&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "学生实验",
+          "chapter": "学生实验 · 第124页 · 报告相对误差时说明所用分母",
+          "location": "教材印刷第 124 页 · 本页按测量值作分母，并提示存在其他约定。比较百分比时需说明分母以及绝对差取值的方式。",
+          "reference": "https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=129",
+          "diagnostic_questions": [
+            "physics.state-the-reference-denominator-when-reporting-relative-measurement-error.research-b1-124-basic",
+            "physics.state-the-reference-denominator-when-reporting-relative-measurement-error.research-b1-124-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.compose-a-joint-displacement-with-the-motion-of-its-pivot",
+      "title": "在同一坐标系叠加转轴位移与末端相对位移",
+      "subject": "物理",
+      "band": "高中",
+      "grade": 10,
+      "unit": "课题研究",
+      "section": "课题研究 · 在同一坐标系叠加转轴位移与末端相对位移",
+      "goal": "原图的各段围绕不同关节转动。",
+      "explanation": "原图的各段围绕不同关节转动。比较相邻时刻时，将转轴相对地面的位移和末端相对转轴的位置矢量变化用同一组方向表示。",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=55baa3cc-156f-4358-8e28-bfa21a864450&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "课题研究",
+          "chapter": "课题研究 · 第103页 · 在同一坐标系叠加转轴位移与末端相对位移",
+          "location": "教材印刷第 103 页 · 原图的各段围绕不同关节转动。比较相邻时刻时，将转轴相对地面的位移和末端相对转轴的位置矢量变化用同一组方向表示。",
+          "reference": "https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=108",
+          "diagnostic_questions": [
+            "physics.compose-a-joint-displacement-with-the-motion-of-its-pivot.research-b2-103-basic",
+            "physics.compose-a-joint-displacement-with-the-motion-of-its-pivot.research-b2-103-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.calibrate-a-photo-distance-with-a-coplanar-length-reference",
+      "title": "用同平面的已知长度标定照片中的位移",
+      "subject": "物理",
+      "band": "高中",
+      "grade": 10,
+      "unit": "课题研究",
+      "section": "课题研究 · 用同平面的已知长度标定照片中的位移",
+      "goal": "先求实际长度与照片长度之比，再换算画面中同一平面的距离。",
+      "explanation": "先求实际长度与照片长度之比，再换算画面中同一平面的距离。裁切、缩放和前后景变化都可能影响比例的可移用性。",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=55baa3cc-156f-4358-8e28-bfa21a864450&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "课题研究",
+          "chapter": "课题研究 · 第103页 · 用同平面的已知长度标定照片中的位移",
+          "location": "教材印刷第 103 页 · 先求实际长度与照片长度之比，再换算画面中同一平面的距离。裁切、缩放和前后景变化都可能影响比例的可移用性。",
+          "reference": "https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=108",
+          "diagnostic_questions": [
+            "physics.calibrate-a-photo-distance-with-a-coplanar-length-reference.research-b2-103-basic",
+            "physics.calibrate-a-photo-distance-with-a-coplanar-length-reference.research-b2-103-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.linearize-pendulum-period-against-inverse-square-root-of-effective-acceleration",
+      "title": "用加速度平方根的倒数检验摆的周期关系",
+      "subject": "物理",
+      "band": "高中",
+      "grade": 11,
+      "unit": "课题研究",
+      "section": "课题研究 · 用加速度平方根的倒数检验摆的周期关系",
+      "goal": "在相同摆长和小摆角条件下，按有效加速度换算横坐标，以周期为纵坐标检验是否近似过原点。",
+      "explanation": "在相同摆长和小摆角条件下，按有效加速度换算横坐标，以周期为纵坐标检验是否近似过原点。",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "选择性必修第一册",
+          "grade": 11,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=346c3c04-1663-472c-849e-ff876dcf293f&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "课题研究",
+          "chapter": "课题研究 · 第119页 · 用加速度平方根的倒数检验摆的周期关系",
+          "location": "教材印刷第 119 页 · 在相同摆长和小摆角条件下，按有效加速度换算横坐标，以周期为纵坐标检验是否近似过原点。",
+          "reference": "https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=124",
+          "diagnostic_questions": [
+            "physics.linearize-pendulum-period-against-inverse-square-root-of-effective-acceleration.research-e1-119-basic",
+            "physics.linearize-pendulum-period-against-inverse-square-root-of-effective-acceleration.research-e1-119-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.include-preload-and-compare-local-sensitivity-on-a-pressure-sensor-curve",
+      "title": "计入初始载荷并比较压力传感器的局部灵敏度",
+      "subject": "物理",
+      "band": "高中",
+      "grade": 12,
+      "unit": "课题研究",
+      "section": "课题研究 · 计入初始载荷并比较压力传感器的局部灵敏度",
+      "goal": "区分附加载荷与作用在敏感面上的总压力，再由相邻点的电阻差与压力差估计局部响应。",
+      "explanation": "区分附加载荷与作用在敏感面上的总压力，再由相邻点的电阻差与压力差估计局部响应。",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "选择性必修第二册",
+          "grade": 12,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2ee7d7fa-1920-4d37-a179-91d5fd59b8c1&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "课题研究",
+          "chapter": "课题研究 · 第112页 · 计入初始载荷并比较压力传感器的局部灵敏度",
+          "location": "教材印刷第 112 页 · 区分附加载荷与作用在敏感面上的总压力，再由相邻点的电阻差与压力差估计局部响应。",
+          "reference": "https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=117",
+          "diagnostic_questions": [
+            "physics.include-preload-and-compare-local-sensitivity-on-a-pressure-sensor-curve.research-e2-112-basic",
+            "physics.include-preload-and-compare-local-sensitivity-on-a-pressure-sensor-curve.research-e2-112-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output",
+      "title": "沿压力、电阻和分压判断分拣器是否越过阈值",
+      "subject": "物理",
+      "band": "高中",
+      "grade": 12,
+      "unit": "课题研究",
+      "section": "课题研究 · 沿压力、电阻和分压判断分拣器是否越过阈值",
+      "goal": "在恒定电源下，压敏电阻与定值电阻串联，读定值电阻两端电压。",
+      "explanation": "在恒定电源下，压敏电阻与定值电阻串联，读定值电阻两端电压。把压力引起的阻值改变追踪到阈值判断。",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "选择性必修第二册",
+          "grade": 12,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2ee7d7fa-1920-4d37-a179-91d5fd59b8c1&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "课题研究",
+          "chapter": "课题研究 · 第113页 · 沿压力、电阻和分压判断分拣器是否越过阈值",
+          "location": "教材印刷第 113 页 · 在恒定电源下，压敏电阻与定值电阻串联，读定值电阻两端电压。把压力引起的阻值改变追踪到阈值判断。",
+          "reference": "https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=118",
+          "diagnostic_questions": [
+            "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output.research-e2-113-basic",
+            "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output.research-e2-113-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.separate-direct-heat-loss-from-heat-leaving-water-in-an-energy-account",
+      "title": "在烧水的能量账中分清直接散失与水向外散热",
+      "subject": "物理",
+      "band": "高中",
+      "grade": 12,
+      "unit": "课题研究",
+      "section": "课题研究 · 在烧水的能量账中分清直接散失与水向外散热",
+      "goal": "在忽略容器储能的简化模型中，把燃料释放的能量分成水最后增加的内能、直接加热周围的能量和水吸收后又散出的能量。",
+      "explanation": "在忽略容器储能的简化模型中，把燃料释放的能量分成水最后增加的内能、直接加热周围的能量和水吸收后又散出的能量。",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "选择性必修第三册",
+          "grade": 12,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2109c25c-2e52-4da3-8ab3-18cbe632ec11&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "课题研究",
+          "chapter": "课题研究 · 第132页 · 在烧水的能量账中分清直接散失与水向外散热",
+          "location": "教材印刷第 132 页 · 在忽略容器储能的简化模型中，把燃料释放的能量分成水最后增加的内能、直接加热周围的能量和水吸收后又散出的能量。",
+          "reference": "https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=137",
+          "diagnostic_questions": [
+            "physics.separate-direct-heat-loss-from-heat-leaving-water-in-an-energy-account.research-e3-132-basic",
+            "physics.separate-direct-heat-loss-from-heat-leaving-water-in-an-energy-account.research-e3-132-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.compare-water-heater-efficiency-using-useful-heat-per-fuel-volume",
+      "title": "用水的有效吸热量和耗气量比较热水器效率",
+      "subject": "物理",
+      "band": "高中",
+      "grade": 12,
+      "unit": "课题研究",
+      "section": "课题研究 · 用水的有效吸热量和耗气量比较热水器效率",
+      "goal": "将同一气源的表读差换成燃料消耗，以水的质量、比热容和温升计算有效输出。",
+      "explanation": "将同一气源的表读差换成燃料消耗，以水的质量、比热容和温升计算有效输出。若被加热水量或温升不同，需先换算有效输出。",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "选择性必修第三册",
+          "grade": 12,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2109c25c-2e52-4da3-8ab3-18cbe632ec11&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "课题研究",
+          "chapter": "课题研究 · 第135页 · 用水的有效吸热量和耗气量比较热水器效率",
+          "location": "教材印刷第 135 页 · 将同一气源的表读差换成燃料消耗，以水的质量、比热容和温升计算有效输出。若被加热水量或温升不同，需先换算有效输出。",
+          "reference": "https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=140",
+          "diagnostic_questions": [
+            "physics.compare-water-heater-efficiency-using-useful-heat-per-fuel-volume.research-e3-135-basic",
+            "physics.compare-water-heater-efficiency-using-useful-heat-per-fuel-volume.research-e3-135-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -38582,6 +38972,78 @@
       "unlocks": "physics.distinguish-sensor-range-change-from-path-length-after-a-turn",
       "strength": "helpful",
       "reason": "计算平均速率需要实际路程，先厘清距传感器的位置变化是否等于走过的路程。"
+    },
+    {
+      "prerequisite": "physics.select-a-clock-or-video-timebase-and-compute-the-interval-between-the-same-events",
+      "unlocks": "physics.read-equal-time-frame-gaps-to-identify-a-steady-motion-window",
+      "strength": "helpful",
+      "reason": "先确定相邻帧的时间间隔，再比较各间隔内的位移。"
+    },
+    {
+      "prerequisite": "math.test-a-quadratic-model-of-stopping-distance-against-simulated-observations",
+      "unlocks": "physics.bound-a-drag-speed-fit-by-the-object-and-observed-speed-range",
+      "strength": "helpful",
+      "reason": "先区分观测点和外推值，再为特定物体的阻力拟合标出适用区间。"
+    },
+    {
+      "prerequisite": "physics.find-a-spring-constant-from-force-versus-extension-and-its-valid-range",
+      "unlocks": "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions",
+      "strength": "helpful",
+      "reason": "掌握力与伸长图的斜率后，可用分段斜率和增减载记录检验橡皮筋的表现。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "physics.preserve-original-observations-when-recomputing-derived-results",
+      "strength": "helpful",
+      "reason": "先识别可能的误差和操作问题，再决定如何在报告中保留证据与修订。"
+    },
+    {
+      "prerequisite": "math.check-an-individual-tolerance-before-comparing-summary-performance",
+      "unlocks": "physics.state-the-reference-denominator-when-reporting-relative-measurement-error",
+      "strength": "helpful",
+      "reason": "计算绝对偏差后，需说明把偏差与哪个量相比才得到相对数值。"
+    },
+    {
+      "prerequisite": "physics.align-time-origin-and-reference-events-before-comparing-two-motion-records",
+      "unlocks": "physics.compose-a-joint-displacement-with-the-motion-of-its-pivot",
+      "strength": "helpful",
+      "reason": "把两段记录对齐到同一时间窗后，才可叠加固定坐标轴上的位移。"
+    },
+    {
+      "prerequisite": "physics.select-a-clock-or-video-timebase-and-compute-the-interval-between-the-same-events",
+      "unlocks": "physics.calibrate-a-photo-distance-with-a-coplanar-length-reference",
+      "strength": "helpful",
+      "reason": "视频测速除了帧间时长，还需要把同一运动平面上的图像间隔换成实际位移。"
+    },
+    {
+      "prerequisite": "physics.check-small-angle-pendulum-conditions-and-compare-period-by-length-and-gravity",
+      "unlocks": "physics.linearize-pendulum-period-against-inverse-square-root-of-effective-acceleration",
+      "strength": "helpful",
+      "reason": "固定摆长并核对小摆角条件后，才能用有效加速度来线性化周期关系。"
+    },
+    {
+      "prerequisite": "physics.use-two-point-sensor-calibration-and-check-linear-range-offset-and-resolution",
+      "unlocks": "physics.include-preload-and-compare-local-sensitivity-on-a-pressure-sensor-curve",
+      "strength": "helpful",
+      "reason": "从两点标定出发，再比较非线性曲线不同工作区间的局部响应。"
+    },
+    {
+      "prerequisite": "physics.calculate-loaded-voltage-divider-using-the-loads-parallel-equivalent",
+      "unlocks": "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output",
+      "strength": "helpful",
+      "reason": "识别分压输出端后，可把压敏阻值、读数变化与分拣阈值连成可核查的因果链。"
+    },
+    {
+      "prerequisite": "physics.combine-heat-and-work-with-a-consistent-sign-convention-in-a-multistep-process",
+      "unlocks": "physics.separate-direct-heat-loss-from-heat-leaving-water-in-an-energy-account",
+      "strength": "helpful",
+      "reason": "分清跨越系统边界的能量变化，再把各条热损失分别记账。"
+    },
+    {
+      "prerequisite": "physics.compute-heat-engine-efficiency-for-the-same-system-and-load",
+      "unlocks": "physics.compare-water-heater-efficiency-using-useful-heat-per-fuel-volume",
+      "strength": "helpful",
+      "reason": "先用有用输出与输入之比比较效率，再用水的温升和燃气表读差确定两项。"
     }
   ],
   "questions": [
@@ -81650,6 +82112,426 @@
       "correct": 0,
       "hint": "检查两组数据究竟在测同一个路段的用时，还是两个不同路段各自的用时。",
       "feedback": "上、下段的运动状态可能不同，把真实的分段差异当成随机读数波动会丢失运动信息。"
+    },
+    {
+      "id": "physics.read-equal-time-frame-gaps-to-identify-a-steady-motion-window.research-b1-117-basic",
+      "topic": "physics.read-equal-time-frame-gaps-to-identify-a-steady-motion-window",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "固定相机每隔0.10秒记录气球的位置。竖直向下的位置读数依次为0、2、6、12、18、24厘米。哪段有连续多个等间隔位移，最支持近似匀速？",
+      "options": [
+        "从0厘米到6厘米。",
+        "从6厘米到24厘米。",
+        "从0厘米到12厘米。"
+      ],
+      "correct": 1,
+      "hint": "逐对相减，再把相同的差连续排起来。",
+      "feedback": "帧间位移分别为2、4、6、6、6厘米。后三个相等，对应6至24厘米这一段。"
+    },
+    {
+      "id": "physics.read-equal-time-frame-gaps-to-identify-a-steady-motion-window.research-b1-117-transfer",
+      "topic": "physics.read-equal-time-frame-gaps-to-identify-a-steady-motion-window",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "某段视频的起止位置相距30厘米，历时0.50秒。要判断其间是否近似匀速，哪项补充资料最有用？",
+      "options": [
+        "把首末位移用毫米重写一遍。",
+        "中间各帧的时间和同一标尺上的位置。",
+        "只报告平均速度60厘米每秒。"
+      ],
+      "correct": 1,
+      "hint": "一种平均值可由很多不同的运动过程产生。",
+      "feedback": "逐段比较相同时间里的位移，才有机会发现中间的加速或减速。"
+    },
+    {
+      "id": "physics.bound-a-drag-speed-fit-by-the-object-and-observed-speed-range.research-b1-119-basic",
+      "topic": "physics.bound-a-drag-speed-fit-by-the-object-and-observed-speed-range",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "同一只外形不变的气球在四个稳定速率下的阻力点接近一条过原点直线。报告哪句话最贴合记录？",
+      "options": [
+        "任何形状在任意速率下都遵循这条直线。",
+        "只要有四个点，真实阻力就严格没有波动。",
+        "该气球在已测速率范围内，阻力大小与速率近似成正比。"
+      ],
+      "correct": 2,
+      "hint": "对照记录里的对象、区间和散点的离散程度。",
+      "feedback": "散点提供的是特定条件下的近似关系，不能直接给新对象或未测区间作保证。"
+    },
+    {
+      "id": "physics.bound-a-drag-speed-fit-by-the-object-and-observed-speed-range.research-b1-119-transfer",
+      "topic": "physics.bound-a-drag-speed-fit-by-the-object-and-observed-speed-range",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "同学把原报告的拟合线延长到已测速率的三倍，写下一个阻力数值。应如何标注它？",
+      "options": [
+        "延长线上的直接实测值。",
+        "超出数据范围的模型预测，还需该范围的独立观测。",
+        "重复测量所得的平均值。"
+      ],
+      "correct": 1,
+      "hint": "看这一点是否真的参加过测量。",
+      "feedback": "能在直线上读出数值并不等于做过对应测量。外推时模型是否仍适用有待检验。"
+    },
+    {
+      "id": "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions.research-b1-120-basic",
+      "topic": "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "同一橡皮筋缓慢增载时伸长2厘米对应1.0牛，缓慢减载时同样伸长2厘米对应0.8牛。哪项比较直接来自记录？",
+      "options": [
+        "减载过程在所有伸长量处都低0.2牛。",
+        "在该伸长量处，两次记录的拉力相差0.2牛。",
+        "减载时橡皮筋一定缩短了0.2厘米。"
+      ],
+      "correct": 1,
+      "hint": "两条记录的横坐标已经相同。",
+      "feedback": "同一伸长量处可直接相减纵坐标。一个配对点还不能给出两条完整曲线的间距。"
+    },
+    {
+      "id": "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions.research-b1-120-transfer",
+      "topic": "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "某次增载读得伸长1、2、3厘米时拉力依次为0.4、1.0、1.9牛。怎样检验“各段劲度相同”？",
+      "options": [
+        "只算三个拉力的平均值，单位是牛每厘米。",
+        "分别算相邻段的拉力增量除以伸长增量，得到0.6和0.9牛每厘米。",
+        "比较相邻两段的伸长增量相等就能断定劲度相同。"
+      ],
+      "correct": 1,
+      "hint": "比较图线上两段的斜率。",
+      "feedback": "两段横向都增加1厘米，纵向增量不同。单凭这组三点不宜给整个区间指定同一个斜率。"
+    },
+    {
+      "id": "physics.preserve-original-observations-when-recomputing-derived-results.research-b1-123-basic",
+      "topic": "physics.preserve-original-observations-when-recomputing-derived-results",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "小组的原始表记着时间0.80秒，计算表却把它按0.08秒代入。应怎样修改记录？",
+      "options": [
+        "保留原始读数，在计算栏改正代入值，并标明原因。",
+        "把原始表改成0.08秒，让两表看起来一致。",
+        "删去单位，再对两个数取平均。"
+      ],
+      "correct": 0,
+      "hint": "先判断哪一个是仪器读数，哪一个是抄录过程的产物。",
+      "feedback": "原始读数使其他人能查出十倍差异，修改计算栏才能留下完整的核查依据。"
+    },
+    {
+      "id": "physics.preserve-original-observations-when-recomputing-derived-results.research-b1-123-transfer",
+      "topic": "physics.preserve-original-observations-when-recomputing-derived-results",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "四次独立计时中有一次明显偏长，原表没有记下原因。写报告时怎样处理最便于复核？",
+      "options": [
+        "保留四次读数，说明异常与未知原因，必要时补做并另记。",
+        "删掉偏长值并把剩下三次标成全部记录。",
+        "把偏长值改到最接近理论值。"
+      ],
+      "correct": 0,
+      "hint": "思考另一组能否还原你看到的全部信息。",
+      "feedback": "猜测不能替代原始观察。保留这次读数及处理理由，读者才能判断异常会怎样影响结论。"
+    },
+    {
+      "id": "physics.state-the-reference-denominator-when-reporting-relative-measurement-error.research-b1-124-basic",
+      "topic": "physics.state-the-reference-denominator-when-reporting-relative-measurement-error",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "按本页约定，取误差的大小除以测量值。测量值20.0毫米，参考值19.0毫米，误差大小1.0毫米。所得百分数是多少？",
+      "options": [
+        "5.0%。",
+        "约5.3%。",
+        "约95%。"
+      ],
+      "correct": 0,
+      "hint": "先把本题指定的分母写出来。",
+      "feedback": "1.0除以20.0为0.05。若改用19.0作分母，会对应另一种报告约定。"
+    },
+    {
+      "id": "physics.state-the-reference-denominator-when-reporting-relative-measurement-error.research-b1-124-transfer",
+      "topic": "physics.state-the-reference-denominator-when-reporting-relative-measurement-error",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两份报告都给出误差大小2毫米。甲以测量值100毫米作分母，乙以参考值98毫米作分母，分别报2.00%和约2.04%。应怎样解读？",
+      "options": [
+        "分母约定不同，比较前可用同一约定重算。",
+        "百分数不同，说明乙一定多测错了一次。",
+        "把两个百分数相加就是这次测量的相对误差。"
+      ],
+      "correct": 0,
+      "hint": "先核对百分数里的100%代表哪个量。",
+      "feedback": "两份报告的绝对差一致。即使采用同一组原始数据，分母的选择也会改变百分比。"
+    },
+    {
+      "id": "physics.compose-a-joint-displacement-with-the-motion-of-its-pivot.research-b2-103-basic",
+      "topic": "physics.compose-a-joint-displacement-with-the-motion-of-its-pivot",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "两帧间腕部相对地面向右移动3厘米，指尖相对腕部的位置矢量变化也向右2厘米，均用固定地面坐标轴表示。指尖相对地面的位移是多少？",
+      "options": [
+        "向右5厘米。",
+        "向右2厘米。",
+        "向右1厘米。"
+      ],
+      "correct": 0,
+      "hint": "把两段位移写在同一根水平轴上。",
+      "feedback": "指尖对地位置等于腕部对地位置加指尖相对腕部位置，两时刻相减后仍可相加。"
+    },
+    {
+      "id": "physics.compose-a-joint-displacement-with-the-motion-of-its-pivot.research-b2-103-transfer",
+      "topic": "physics.compose-a-joint-displacement-with-the-motion-of-its-pivot",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "机械臂铰点在两个时刻间向右移4厘米。尖端相对铰点的位置矢量变化为向左4厘米，方向沿固定地面坐标轴。能得出什么？",
+      "options": [
+        "尖端首末位置相同，途中仍可能经过其他位置。",
+        "尖端全程一定静止。",
+        "尖端相对地面向右移动了8厘米。"
+      ],
+      "correct": 0,
+      "hint": "位移相消只约束两个时刻的位置。",
+      "feedback": "两项变化相加为零，因此首末位置相同。两帧未记录中间的完整轨迹。"
+    },
+    {
+      "id": "physics.calibrate-a-photo-distance-with-a-coplanar-length-reference.research-b2-103-basic",
+      "topic": "physics.calibrate-a-photo-distance-with-a-coplanar-length-reference",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "在一张正对运动平面拍摄的照片中，同平面的40厘米标尺占80像素。两个位置的间隔为30像素，对应实际距离多少？",
+      "options": [
+        "60厘米。",
+        "15厘米。",
+        "30厘米。"
+      ],
+      "correct": 1,
+      "hint": "先求一个像素对应的实际长度。",
+      "feedback": "40除以80等于0.5厘米每像素，30像素对应15厘米。"
+    },
+    {
+      "id": "physics.calibrate-a-photo-distance-with-a-coplanar-length-reference.research-b2-103-transfer",
+      "topic": "physics.calibrate-a-photo-distance-with-a-coplanar-length-reference",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "第二张照片经过放大，且标尺在近景、被测物在明显更远的平面。怎样得到可信的距离换算？",
+      "options": [
+        "沿用第一张图的像素比例。",
+        "用近景标尺的像素长度直接代替远处物体的实际长度。",
+        "在被测平面放置已知长度并针对第二张图重新标定。"
+      ],
+      "correct": 2,
+      "hint": "相机视角和目标深度会影响成像大小。",
+      "feedback": "同样的实际长度在不同深度可占不同像素，缩放也会改变像素比例，需要与目标匹配的标定。"
+    },
+    {
+      "id": "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.research-b3-133-basic",
+      "topic": "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一组模拟端口读数为0.5安时5.0伏、1.5安时4.8伏。该段可用直线近似，按U＝E－rI估计内阻是多少？",
+      "options": [
+        "0.20欧。",
+        "0.10欧。",
+        "4.9欧。"
+      ],
+      "correct": 0,
+      "hint": "内阻取电压下降量与电流增加量的比。",
+      "feedback": "电流增加1.0安，电压下降0.2伏，内阻估计为0.20欧。"
+    },
+    {
+      "id": "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.research-b3-133-transfer",
+      "topic": "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两个端口在各自测试区间内近似线性，电压随电流增加的斜率相同，外推至零电流的截距分别为5.1伏和4.9伏。哪项判断成立？",
+      "options": [
+        "等效电动势相同，等效内阻不同。",
+        "等效内阻相同，等效电动势不同。",
+        "电量百分比一定相差0.2%。"
+      ],
+      "correct": 1,
+      "hint": "分别对照斜率和截距在模型中的位置。",
+      "feedback": "在U＝E－rI中斜率是－r，纵轴截距是E。这两项本身不给出剩余电量。"
+    },
+    {
+      "id": "physics.linearize-pendulum-period-against-inverse-square-root-of-effective-acceleration.research-e1-119-basic",
+      "topic": "physics.linearize-pendulum-period-against-inverse-square-root-of-effective-acceleration",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "保持摆长与小摆角。要检验周期T是否与有效加速度a的平方根成反比，哪组横纵坐标最便于用过原点的直线检验？",
+      "options": [
+        "横轴取1/√a，纵轴取T。",
+        "横轴取a，纵轴取T。",
+        "横轴取a²，纵轴取T。"
+      ],
+      "correct": 0,
+      "hint": "令横坐标等于假设中与T成正比的量。",
+      "feedback": "若T＝k/√a，令x＝1/√a即可写成T＝kx。"
+    },
+    {
+      "id": "physics.linearize-pendulum-period-against-inverse-square-root-of-effective-acceleration.research-e1-119-transfer",
+      "topic": "physics.linearize-pendulum-period-against-inverse-square-root-of-effective-acceleration",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两次记录的有效加速度分别为2和8米每二次方秒。若摆长相同且模型适用，第二次周期应约为第一次的多少？",
+      "options": [
+        "四分之一。",
+        "两倍。",
+        "二分之一。"
+      ],
+      "correct": 2,
+      "hint": "先比较加速度的平方根，再取倒数。",
+      "feedback": "有效加速度增为四倍，平方根增为两倍，周期按其倒数变为一半。"
+    },
+    {
+      "id": "physics.include-preload-and-compare-local-sensitivity-on-a-pressure-sensor-curve.research-e2-112-basic",
+      "topic": "physics.include-preload-and-compare-local-sensitivity-on-a-pressure-sensor-curve",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "未加额外砝码时，托架已给传感器0.5牛压力。再增加1.0牛后，以总压力为横轴应记多少？",
+      "options": [
+        "1.5牛。",
+        "1.0牛。",
+        "0.5牛。"
+      ],
+      "correct": 0,
+      "hint": "先写出传感器开始时已经承受的压力。",
+      "feedback": "传感器承受托架原有的0.5牛和后加的1.0牛。只有另定义附加压力轴时原点才不同。"
+    },
+    {
+      "id": "physics.include-preload-and-compare-local-sensitivity-on-a-pressure-sensor-curve.research-e2-112-transfer",
+      "topic": "physics.include-preload-and-compare-local-sensitivity-on-a-pressure-sensor-curve",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "某传感器在总压力1至2牛间电阻由30降至24千欧，在4至5牛间由18降至16千欧。以每牛引起的电阻变化大小计，哪段更灵敏？",
+      "options": [
+        "1至2牛，约6千欧每牛。",
+        "4至5牛，约16千欧每牛。",
+        "两段一样，因为压力都增加1牛。"
+      ],
+      "correct": 0,
+      "hint": "对每段求电阻改变量大小，再除以相应压力增量。",
+      "feedback": "两段响应大小分别为6和2千欧每牛，电阻下降的负号表示方向。"
+    },
+    {
+      "id": "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output.research-e2-113-basic",
+      "topic": "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "水果分拣器的串联电路接恒定电源。压力增大时压敏电阻变小，比较器读定值电阻两端的电压。该电压怎样变化？",
+      "options": [
+        "减小，因为两只电阻都变小。",
+        "不变，因为电源电压不变。",
+        "增大，因为串联电流增大。"
+      ],
+      "correct": 2,
+      "hint": "先看总电阻和电流，再看定值电阻的电压。",
+      "feedback": "总电阻减小使电流增大，定值电阻两端电压随电流增大。"
+    },
+    {
+      "id": "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output.research-e2-113-transfer",
+      "topic": "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "模拟分拣器采用6伏恒定电源，定值电阻为2千欧，读它两端的电压；达到3伏才触发。某样品下压敏电阻为4千欧。此时结果怎样？",
+      "options": [
+        "输出2伏，未触发。",
+        "输出4伏，已触发。",
+        "输出6伏，已触发。"
+      ],
+      "correct": 0,
+      "hint": "用定值电阻占串联总电阻的比例分配电压。",
+      "feedback": "输出为6×2/(4＋2)＝2伏，仍低于3伏阈值。"
+    },
+    {
+      "id": "physics.infer-ntc-thermistor-temperature-trends-from-controlled-resistance-data.research-e2-114-basic",
+      "topic": "physics.infer-ntc-thermistor-temperature-trends-from-controlled-resistance-data",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "某元件三组稳定的温度、电阻读数为20℃与12千欧、30℃与8千欧、40℃与6千欧。哪项陈述得到数据支持？",
+      "options": [
+        "每升高10℃电阻必减半。",
+        "温度和电阻数值之和恒定。",
+        "在已测范围内，温度越高，电阻越小。"
+      ],
+      "correct": 2,
+      "hint": "同时比较两对相邻温度和电阻。",
+      "feedback": "两次升温电阻都下降，但下降量分别为4和2千欧，数据不支持固定比例。"
+    },
+    {
+      "id": "physics.infer-ntc-thermistor-temperature-trends-from-controlled-resistance-data.research-e2-114-transfer",
+      "topic": "physics.infer-ntc-thermistor-temperature-trends-from-controlled-resistance-data",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "已知某元件在标定范围内阻值随温度单调降低，稳定温度35℃对应7千欧。读数降至6.5千欧且传感器达到热平衡时，怎样判断？",
+      "options": [
+        "温度必为35.5℃。",
+        "温度低于35℃，因为读数较小。",
+        "温度高于35℃，具体数值需查标定曲线。"
+      ],
+      "correct": 2,
+      "hint": "已知的是单调方向和一个标定点。",
+      "feedback": "单调性可判断位于阈值哪一侧，电阻差不能直接当作摄氏温差。"
+    },
+    {
+      "id": "physics.separate-direct-heat-loss-from-heat-leaving-water-in-an-energy-account.research-e3-132-basic",
+      "topic": "physics.separate-direct-heat-loss-from-heat-leaving-water-in-an-energy-account",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "模拟能量账中燃料释放100千焦，25千焦直接散给周围，水吸收其余部分后又向空气散出10千焦。水最终增加多少内能？",
+      "options": [
+        "75千焦。",
+        "65千焦。",
+        "85千焦。"
+      ],
+      "correct": 1,
+      "hint": "将没有留在水中的两项分别扣除一次。",
+      "feedback": "水先吸收75千焦，再散出10千焦，最终净增65千焦。"
+    },
+    {
+      "id": "physics.separate-direct-heat-loss-from-heat-leaving-water-in-an-energy-account.research-e3-132-transfer",
+      "topic": "physics.separate-direct-heat-loss-from-heat-leaving-water-in-an-energy-account",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两组记录的燃料输入和水最终增加的内能相同。甲组测得直接加热周围的能量比乙少，且两组都只考虑这两条损失途径。哪项推断成立？",
+      "options": [
+        "甲组水向空气散出的能量更多。",
+        "甲组总损失必定更小。",
+        "甲组水最终温升一定更大。"
+      ],
+      "correct": 0,
+      "hint": "先用输入减去水的净增量确定总损失。",
+      "feedback": "总损失相同，一条途径少的部分须由另一条补足，才符合该模型的能量账。"
+    },
+    {
+      "id": "physics.compare-water-heater-efficiency-using-useful-heat-per-fuel-volume.research-e3-135-basic",
+      "topic": "physics.compare-water-heater-efficiency-using-useful-heat-per-fuel-volume",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "同一气源下两组记录都加热10千克水，温升分别为20℃和30℃，分别耗气0.10和0.15立方米。忽略其他有用输出，两次效率怎样？",
+      "options": [
+        "第二次一定更低，因为耗气更多。",
+        "第二次一定更高，因为温升更大。",
+        "相同，有效吸热量和耗气量都增到原来的1.5倍。"
+      ],
+      "correct": 2,
+      "hint": "比较单位耗气对应的水吸热量。",
+      "feedback": "同质量同种水的吸热量与温升成正比。分子分母按相同比例改变，效率不变。"
+    },
+    {
+      "id": "physics.compare-water-heater-efficiency-using-useful-heat-per-fuel-volume.research-e3-135-transfer",
+      "topic": "physics.compare-water-heater-efficiency-using-useful-heat-per-fuel-volume",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "另一组实验中，两次交付同样质量、同样初末温度的水，燃气热值相同。燃气表分别由10.20到10.28、由26.40到26.50立方米。哪次效率较高？",
+      "options": [
+        "第一次，完成相同加热任务只耗气0.08立方米。",
+        "第二次，因为结束读数26.50更大。",
+        "无法比较，因为两次开始读数不同。"
+      ],
+      "correct": 0,
+      "hint": "每次先求表的终读数减初读数。",
+      "feedback": "第二次耗气0.10立方米。有效输出相同且气源相同，输入较少的第一次效率较高。"
     }
   ]
 }
