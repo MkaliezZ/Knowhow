@@ -1,0 +1,78 @@
+# 人教版八年级下册地理逐页选练
+
+本册登记的 41 个知识点均有本册原页题组。41 个入口分布在 35 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择地理、初中、8 年级、人教版（2022年课标修订）和八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f02521c3-69db-4125-ab18-16e2232863ea&catalogType=tchMaterial&subCatalog=dzjc)
+
+第 25 页用同年度人口和粮食产量占全国的比重估算相对人均产量。比较实际外销量时需另查调运、消费和库存数据。
+
+## 第六章 中国的地理差异
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/9.jpg) | 用秦岭—淮河对读多种南北差异 | 结合本页的秦岭、淮河，在同一比例尺的图上比较一月气温、年降水和农田分布，识别分界附近的过渡与例外。 |
+| [第 8 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/13.jpg) | 按主导条件判断我国四大地理区域 | 结合本页的主导、四大地理区域，用地势、季风影响和南北差异辨认四大地理区域，检查自然界线与政区的关系。 |
+| [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/14.jpg) | 用节气与当地物候设计农事观察 | 结合本页的农事、物候，把同一节气的时刻作为比较窗口，利用温度、物候和农事记录解释地区差异。 |
+| [第 10 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/15.jpg) | 用太阳周年位置理解二十四节气的顺序 | 结合本页的节气、公转，区分节气的太阳周年定位与普通日历日期，用顺序理解昼长周期。 |
+
+## 第七章 北方地区
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/22.jpg) | 比较北方旱作农区的生长期与灌溉需求 | 结合本页的缺水，用温度、月降水、土壤与农事资料解释北方旱作生产的时间差及补水条件。 |
+| [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/24.jpg) | 用山脉、河流和平原图解释东北农业分布 | 结合本页的平原、山脉，辨认东北三省的主要平原与山地，结合水热条件说明生产用地的差别。 |
+| [第 24 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/29.jpg) | 用对照田块检验东北黑土地保护措施 | 结合本页的保护，把土壤覆盖、坡度、径流泥沙和产量列为不同证据，评估秸秆覆盖或少耕实践。 |
+| [第 25 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/30.jpg) | 用粮食产量与人口占比解释人均粮食产量 | 对同一年度、同一全国口径的产量占比和人口占比作比，判断地区人均粮食产量与全国平均的关系。 |
+| [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/31.jpg) | 用油田、城市用地和就业资料认识大庆的发展 | 根据东北三省矿产图文定位大庆油田，再用题给用地和就业记录解释城市变化。 |
+| [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/34.jpg) | 结合地形与生活史解释黄土高原窑洞景观 | 结合本页的窑洞、黄土，从坡位、地质、施工材料和居民使用方式解释窑洞实例，并限定空间范围。 |
+| [第 30 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/35.jpg) | 区分黄土堆积环境与黄土高原沟壑的形成 | 结合本页的黄土、堆积，用沉积粒度和剖面证据解释黄土堆积，再用坡面与沟谷证据解释侵蚀。 |
+| [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/37.jpg) | 用坡面到沟口的泥沙证据比较黄土高原治理 | 结合本页的水土流失、治理，分别检验坡面保土与沟道拦沙作用，关注耕作需要和下游风险。 |
+| [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/42.jpg) | 用山地、平原和水系识别北京的自然地理格局 | 结合本页的北京、地形，从北京西北山地、东南平原与河网判断建设和供水的地区条件。 |
+| [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/45.jpg) | 用设施分布与实际活动区分北京的首都职能 | 结合本页的政治中心、文化中心，将政治、文化、国际交往和科技创新中心职能对应到具体机构和活动。 |
+| [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/46.jpg) | 沿北京中轴线比较传统都城格局与现代城市建设 | 结合本页的中轴线，在不同时期的地图上追踪中轴线、建筑和交通变化，理解传统布局的延续与保护。 |
+
+## 第八章 南方地区
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/55.jpg) | 用岷江分流图理解都江堰灌溉工程 | 结合本页的都江堰、岷江，沿进水、引水和排水路径说明都江堰如何服务成都平原部分农田，并标出工程证据。 |
+| [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/56.jpg) | 用水热和微地形解释南方水田与丘陵农业 | 结合本页的水田、水稻，比较南方低平地、水网和丘陵的生产条件，判断水田和其他农业的空间组合。 |
+| [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/56.jpg) | 用高差和水网解释南方低地排涝与坡地利用 | 结合本页的地形，对读降雨、河网水位和局地地形，区分低地积水、山坡冲刷与生产活动。 |
+| [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/60.jpg) | 用河网、地面和用地图认识长江三角洲生产条件 | 结合本页的长江三角洲、河网，联系长江入海处的低地与河湖，区分三角洲地貌和较广的经济合作范围。 |
+| [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/61.jpg) | 用河流、街巷和历史用途解释江南水乡景观 | 结合本页的水乡、周庄，把水乡民居、街巷、河埠和传统运输功能放回同一地理图，分析当代保护需求。 |
+| [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/66.jpg) | 用长三角通勤和用地变化解释城市群发展 | 结合本页的同城效应、交通，按两期路网、用地和可达时间比较城际服务及城乡增长，提出有条件的趋势判断。 |
+| [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/68.jpg) | 用河口海陆图比较香港和澳门的用地条件 | 结合本页的珠江口，定位两特别行政区并比较丘陵、岛屿、半岛和可建设平地对城市空间的影响。 |
+| [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/68.jpg) | 用澳门旧城图解释港口交流形成的文化景观 | 结合本页的澳门，对读澳门历史城区、旧岸线、街巷与文化功能资料，比较海陆交通和文化交流。 |
+| [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/71.jpg) | 用维多利亚港两岸的图和记录认识香港港城景观 | 结合本页的香港，区分港湾条件、码头用途和两岸公共交通的变化，用图文互证地方文化。 |
+| [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/73.jpg) | 用服务流和交通记录解释港澳与内地的协作 | 结合本页的香港、澳门，区分香港、澳门和邻近内地城市的具体功能，识别跨界交通带来的双向联系。 |
+| [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/74.jpg) | 用台湾岛东西地形剖面解释生产和聚居差异 | 结合本页的地形，从中央山地、西部平原和湿风路径说明农业、城镇和水系的地区差别。 |
+| [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/75.jpg) | 用地方文化和迁移记录认识台湾与祖国大陆的联系 | 结合本页的福建，用有出处的族谱、地方记录和聚落资料辨认历史联系，区分相似外观与可验证的传播。 |
+| [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/75.jpg) | 用标准地图与时间线认识台湾的地理位置和历史联系 | 结合本页的台湾省、海峡，在中国标准地图标明台湾岛和台湾海峡，并用不同时期有出处的记录说明历史联系。 |
+| [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/79.jpg) | 用跨海客货和产业项目资料分析两岸交流 | 结合本页的两岸、贸易，把具体的人员、货物和生产服务联系放回海峡两岸的空间，理解合作怎样产生实际作用。 |
+| [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/81.jpg) | 用地图与地方记录核验家乡地名的由来和变化 | 结合本页的家乡、资料，按地点和年代整理地名线索，用地方志、档案和口述记录交叉检验。 |
+| [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/81.jpg) | 用家乡走访比较不同居民对同一地点的理解 | 结合本页的家乡，按统一路线记录自然和人文线索，分类整理不同住户对家乡用地及变化的意见。 |
+
+## 第九章 西北地区
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/84.jpg) | 沿西北地区东西剖面对读水分和植被 | 结合本页的草原、荒漠，用同季节的降水、地形和植被图说明总体变化，辨认迎风坡与灌溉绿洲等局地差异。 |
+| [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/87.jpg) | 比较西北绿洲种植与草原放牧的用水条件 | 结合本页的灌溉，按水源、需水季节和草地恢复速度判断不同生产活动的适宜范围。 |
+| [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/89.jpg) | 沿塔里木流域追踪山地补水与下游用水 | 结合本页的塔里木，从流域图追踪山地、绿洲、荒漠之间的水流和取水，判断下游的季节性水量约束。 |
+| [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/92.jpg) | 用两地供需和共享基础设施解释区域协作 | 结合本页的西气东输、东部，把需求、供给、交换线路和两地共同承担的成本列在一张表中，比较协作安排。 |
+| [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/92.jpg) | 用塔里木天然气案例分析气源、管道与用地约束 | 结合本页的西气东输、油气，在天然气产地、输送干线和消费市场之间追踪供应环节，比较线路各段的区域条件。 |
+
+## 第十章 青藏地区
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 94 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/99.jpg) | 用河谷小气候和灌溉解释青藏高原的种植布局 | 结合本页的河谷、农业，用热量、霜冻、坡度和水源资料判定河谷农田分布及作物适宜期。 |
+| [第 94 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/99.jpg) | 用高原海拔和气候解释青藏地区的草场利用 | 结合本页的青藏、高寒，区分辐射、气温和牧草条件，读牧场高程和物候资料分析季节安排。 |
+| [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/103.jpg) | 沿图识别三江源与长江、黄河、澜沧江的下游联系 | 结合本页的长江、澜沧江，用源区河流和流域界定位三条河的水系，解释上游状态影响下游的路径与尺度。 |
+| [第 100 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/105.jpg) | 用水位和草地对照评价三江源保护措施 | 结合本页的三江源、保护，设计长期配对监测，分开评价湿地水文、草地压力与生产生活变化。 |
+
+## 第十一章 奋进中的中国
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/110.jpg) | 用产销线路与进博会记录理解市场双向联系 | 从经济特区与开放格局的图文出发，按题内货物流向和展会资料区分进口、出口及后续实际交易。 |
+
+国家平台书影的文件序号比本册印刷页码大 5。题干单列的数据和场景均按题给条件解释。

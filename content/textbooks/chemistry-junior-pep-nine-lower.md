@@ -1,0 +1,176 @@
+# 人教版九年级下册化学逐页选练
+
+本册登记的 58 个知识点均有本册原页题组。59 个入口分布在 47 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
+
+第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。
+
+## 课题1 金属材料
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/9.jpg) | 从材料性质解释导线内外层选材 | 结合本页的导电性、电线，把导电性和绝缘需求分别对应到不同材料。 |
+| [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/10.jpg) | 按使用要求比较纯金属和合金的实测性能 | 结合本页的合金、硬度，用给定的质量、强度、导电和耐蚀资料选择金属材料，解释合金性质随组成和加工条件而变。 |
+| [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/11.jpg) | 按用途选择材料，并用两项可检验的性质说明取舍 | 结合本页的合金、用途，从用途提出两个性质要求，用给定资料选材并指出需再测的性能。 |
+
+## 课题2 金属的化学性质
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 10 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/15.jpg) | 按可比的稀酸反应记录判断金属相对氢的位置 | 结合本页的金属、酸，从教师提供的产物和对照记录判断常见金属是否可置换出氢，避免将一次反应速度当作完整活动性顺序。 |
+| [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/17.jpg) | 按单质与化合物的角色识别置换反应 | 结合本页的置换反应、单质，检查反应前后物质类别及某元素从化合物到单质的转变，区分置换与化合、分解。 |
+| [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/17.jpg) | 用金属和盐溶液的置换证据建立相对活动性顺序 | 结合本页的活动性、金属，由可靠产物记录得到成对的活动性关系，合并多条证据并指出仍不能比较的金属。 |
+
+## 课题3 金属资源的利用和保护
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/22.jpg) | 沿铁元素去向解释炼铁中矿石质量和铁产量的区别 | 结合本页的铁矿石，由含铁物的组成和工艺记录估算理论铁量，说明氧和其他组分不计入产出的纯铁质量。 |
+| [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/25.jpg) | 从成对锈蚀记录识别水、氧及环境因素的作用 | 结合本页的生锈、水，用两组恰当的对照分别判断水和氧是否参与常见铁锈蚀，并区分促进作用和必要条件。 |
+| [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/25.jpg) | 解释防锈涂层隔绝了什么 | 结合本页的防锈、空气，结合水、氧气与表面保护比较铁材料的储存条件。 |
+
+## 实验活动5 常见金属的物理性质和化学性质
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 27 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/32.jpg) | 给金属样品配对物理和化学性质的独立检验 | 结合本页的金属、实验，将导电、硬度和反应产物分别配到测量，单项失效时判断哪些结论仍有证据。 |
+
+## 跨学科实践活动7 垃圾的分类与回收利用
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/33.jpg) | 由物质流向、纯度和回收率评价校园回收方案 | 结合本页的回收、金属，把目标材料的回收量与混入物区分，按同一收集边界解释纯度和回收率的取舍。 |
+
+## 课题1 溶液及其应用
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 30 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/35.jpg) | 从均一稳定的混合物记录识别溶质和溶剂 | 结合本页的均一、稳定，依据给定组成和取样资料识别水溶液中的组分，区分溶质原来的物态和形成后的整体物态。 |
+| [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/38.jpg) | 从空白温度记录判断溶解时的能量变化 | 结合本页的溶解、温度，用无溶质空白和同样的测温条件区分溶解效应与外界热交换。 |
+| [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/40.jpg) | 用分层和液滴证据区分乳化与溶解 | 结合本页的乳浊液，辨认油滴暂时分散、乳化后分散时间改变与形成真溶液的差别。 |
+
+## 课题2 溶解度
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/42.jpg) | 在指定温度判断溶液是否饱和 | 结合本页的饱和溶液、溶解，理解增加溶剂与增加溶质对饱和状态的不同效果。 |
+| [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/42.jpg) | 比较不同溶质时分开判断浓稀和饱和 | 结合本页的饱和溶液，用各自溶解度和溶质质量分数说明饱和与浓度的两个比较基准。 |
+| [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/42.jpg) | 用达到平衡前后的记录区分溶解速率和溶解度 | 结合本页的饱和溶液、溶解，分别读取达到同一溶解量的时间与最终最大溶解量，识别搅拌造成快慢差时的结论边界。 |
+| [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/43.jpg) | 按溶解度随温度的变化和目标选择结晶思路 | 结合本页的结晶，根据候选物质曲线判断减水或降温哪种更利于析出目标，并保留母液和混入物的检查。 |
+| [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/45.jpg) | 把固体溶解度换算成给定水量的最大溶质量 | 结合本页的溶解度、100g，按指定温度下每 100 g 溶剂的溶解度换算，分别求溶解量、剩余固体量与饱和液质量。 |
+| [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/46.jpg) | 从溶解度曲线读交点并计算降温析晶量 | 结合本页的溶解度曲线、温度，用起止温度和未改变的水量读两次溶解上限，判断曲线交点的含义及何时没有晶体析出。 |
+| [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/48.jpg) | 用温度和气体分压解释给定气体的溶解变化 | 结合本页的气体、压强，用气体溶解性的常见温度及压强趋势解释给定记录，设计只改变其中一项的比较。 |
+
+## 课题3 溶质的质量分数
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/51.jpg) | 根据溶质和溶液质量计算质量分数 | 结合本页的溶液，区分溶剂质量和溶液质量，计算质量分数。 |
+| [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/53.jpg) | 用溶质质量守恒求加水稀释量 | 结合本页的稀释、溶质，在不发生反应和损失的水溶液中记清稀释前后溶质质量不变，量出所需的加水质量。 |
+| [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/54.jpg) | 将同种溶质的两份溶液按各自质量加权合并 | 结合本页的溶质质量、溶液，从两份溶液的质量和浓度求合并后的质量分数，识别浓度简单平均何时才适用。 |
+| [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/55.jpg) | 先求溶液中的实际反应物再计算生成物质量 | 结合本页的质量分数、反应，把溶液总质量转换成有效溶质质量，再按给定已配平的质量比计算，核对过量与无反应成分。 |
+
+## 实验活动6 一定溶质质量分数的氯化钠溶液的配制
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/60.jpg) | 按液面、量程和分度读取液体体积 | 结合本页的量筒、量取，在量程够用且分度合适的量具上依凹液面正确读数，识别视线偏差。 |
+| [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/60.jpg) | 核查氯化钠溶液配制时的称量、转移和配制误差 | 结合本页的配制、称量，读实验记录推算目标质量，判断偏差的方向并用核对标签与物料的方法定位原因。 |
+
+## 实验活动7 粗盐中难溶性杂质的去除
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/61.jpg) | 沿粗盐初步提纯记录追踪盐、难溶物与损失 | 结合本页的粗盐、蒸发，把盐在滤液和晶体间的去向与难溶残渣分开，解释回收率和进一步纯度检验。 |
+| [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/61.jpg) | 用过滤分离不溶固体 | 结合本页的过滤、粗盐，根据物质是否溶解选择过滤步骤。 |
+
+## 跨学科实践活动8 海洋资源的综合利用与制盐
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/63.jpg) | 从蒸发、析晶和母液记录解释海盐及海洋资源利用 | 从海水制盐的调查出发，按练习给出的蒸发、析晶与母液记录追踪溶质。 |
+
+## 课题1 溶液的酸碱性
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/65.jpg) | 按判定需求选择酸碱指示剂或 pH 试纸 | 结合本页的指示剂、酚酞，用给定变色表判断测试用途，区分酸碱性的定性结果、pH 的近似范围和无法由颜色确定的成分。 |
+| [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/66.jpg) | 在相同温度用 pH 比较水溶液的酸碱程度并识别比例误读 | 结合本页的酸碱度、pH，排序同温溶液的酸碱程度，说明 pH 差的数值不可直接当作溶液体积或酸用量的差。 |
+| [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/66.jpg) | 用 pH 区分常温下溶液的酸碱性 | 结合本页的酸碱性、pH，用 pH 相对于七的位置比较酸碱。 |
+
+## 课题2 常见的酸和碱
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/74.jpg) | 从已有产物记录判断酸与某些金属氧化物的反应 | 结合本页的酸，从给定的物质转化分辨酸遇金属氧化物与遇金属单质的不同产物，解释表面氧化层为何可被改变。 |
+| [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/74.jpg) | 分开判断酸的共同性质、组成和溶液浓度 | 结合本页的酸，用给定盐酸和硫酸的标签、安全资料与反应证据，区分溶质身份、浓度和酸性共有表现。 |
+| [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/75.jpg) | 用水溶液中的特征离子辨认常见酸与碱 | 结合本页的离子、盐酸，从给定物质和溶液粒子资料识别教材中的酸、碱及其特征，避免按化学式中的 H 或 OH 字样机械分类。 |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/78.jpg) | 从溶解情况和反应记录区分氢氧化钠与氢氧化钙 | 结合本页的氢氧化钙、氢氧化钠，将固体在水中的溶解能力与已溶部分的碱性分别判断，说明常见碱有共性也有用途差异。 |
+| [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/81.jpg) | 用盐和水的生成与剩余组分判断中和进程 | 结合本页的中和反应、盐，用中和模型解释混合时的酸碱变化，区分发生了中和与酸或碱恰好反应完。 |
+
+## 课题3 常见的盐
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/83.jpg) | 按盐的组成识别氯化钠、碳酸钠等常见盐 | 结合本页的盐、氯化钠，由给定离子说明盐是一类化合物，并将食盐、纯碱、小苏打和碳酸钙各自对应到符合证据的物质。 |
+| [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/84.jpg) | 用性质和用途证据辨认几种常见盐的实际角色 | 结合本页的碳酸钠、氯化钠，结合给定产品说明和反应记录，匹配氯化钠、碳酸钠、碳酸氢钠和碳酸钙在材料、食品或工业情境中的不同作用。 |
+| [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/87.jpg) | 按交换成分及生成条件判断常见复分解反应 | 结合本页的复分解反应、沉淀，从已知物质提出交换后的候选产物，利用给定溶解性或气体、水的形成证据判断是否发生课内常见复分解。 |
+| [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/88.jpg) | 按氮磷钾来源与含量核对肥料标签和用途 | 结合本页的钾肥、磷肥，在给定标签中辨认目标营养元素及其质量份额，说明农业施肥选择还需土壤和作物数据。 |
+| [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/89.jpg) | 核对我国化学家贡献中的研究对象、成果和用途 | 结合本页的侯德榜、范旭东，从资料中提取研究对象和可查成果，准确说明一项化学贡献怎样用于科研或生产。 |
+
+## 实验活动8 常见酸、碱的化学性质
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/95.jpg) | 用独立对照核对常见酸、碱的共同性质和差异 | 结合本页的化学性质、酸，审核包含指示、产物和安全条件的实验记录，指出只靠一次变色不足以推断未知化学品身份。 |
+
+## 跨学科实践活动9 探究土壤酸碱性对植物生长的影响
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/97.jpg) | 用重复取样与受控植株记录核验土壤酸碱性对生长的影响 | 结合本页的土壤、酸碱性，用给定资料对齐土壤背景、植物品种、水光与测量时点，区分相关记录和经过控制后可解释的影响。 |
+
+## 课题1 化学与人体健康
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 95 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/100.jpg) | 从元素形态、含量和作用理解人体的常量与微量元素 | 结合本页的常量元素、微量元素，区分元素含量的大小和生理重要性，并按资料分开化合物中的元素、健康所需量与污染暴露。 |
+| [第 95 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/100.jpg) | 判断常见有机物和含碳无机物的类别 | 结合本页的有机物、碳，用给定的物质组成和课内分类约定判断有机物，识别二氧化碳、碳酸盐等含碳例外。 |
+| [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/102.jpg) | 沿消化和缓慢氧化追踪营养物质的变化 | 结合本页的糖类、蛋白质，区分较大营养物质分解成可吸收组分与这些组分在体内后续氧化供能两个阶段。 |
+| [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/103.jpg) | 依据食品类别和检测项目判断标准的适用范围 | 从食品标签与标准的调查出发，按题内规则卡核对食品类别、比较份量和检测项目。 |
+| [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/103.jpg) | 用同一份量读营养成分表和配料表 | 结合本页的营养成分、配料，分清营养成分表的计量基础、配料表给出的成分身份及营养素参考值比例所回答的问题。 |
+| [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/103.jpg) | 用标签与来源核对食品和药品资料的适用范围 | 结合本页的食品安全、添加剂，区分成分声明、风险警示、贮存条件和宣传用语，识别学校化学资料不能替代真实安全判定的情形。 |
+
+## 课题2 化学与可持续发展
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 103 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/108.jpg) | 用形成和补给时标判断煤、石油、天然气的资源属性 | 结合本页的化石能源、能源，把化石燃料本身、加工后的燃料和使用时产物分开，说明清洁表现与可再生性是不同指标。 |
+| [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/109.jpg) | 沿输入与输出分辨电池、燃料电池和光伏的能量链 | 结合本页的电池、能源，用给定流程图识别能量从化学物质或光等输入到电能输出的环节，保留资源消耗和尾端处理说明。 |
+| [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/110.jpg) | 比较天然和合成高分子材料的结构线索及使用性能 | 结合本页的合成材料、高分子，将重复结构和材料性质的证据对应到塑料、橡胶、纤维等类型，避免仅依天然或合成判断性能。 |
+| [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/115.jpg) | 用物料衡算比较污染源头减量和末端治理 | 结合本页的环境、污染，区分废物从源头少生成与产生后被拦截或转移，按同等产出核对水、气和固体各去向。 |
+
+## 复习与提高
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/119.jpg) | 依据食品类别和检测项目判断标准的适用范围 | 对照教材中的蛋白质换算习题，只按题中给定的成分占比、下限和批次作判断。 |
+
+## 第十一单元 · 复习与应用
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/119.jpg) | 对齐月份和监测口径比较大气污染物浓度 | 用同地点、同月份和相同单位的两组监测记录描述变化，再指出核查排放原因所需的独立证据。 |
+
+## 跨学科实践活动10 调查我国航天科技领域中新型材料、新型能源的应用
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/120.jpg) | 用任务约束检验航天新材料和新型能源的选型依据 | 结合本页的航天、材料，从公开资料区分试验样件、在轨验证和已经使用的信息，并用质量、耐环境和供电指标比较方案。 |
+
+## 部分酸、碱和盐的溶解性表（室温）
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/121.jpg) | 用室温溶解性表筛选能区分候选离子的证据 | 结合本页的溶解性、盐，用给定小表查阳离子与阴离子的交叉项，预测哪个组合会沉淀，以及何时备选离子仍难以区分。 |
+
+国家平台书影的文件序号比本册印刷页码大 5。题干单列的数据和场景均按题给条件解释。
