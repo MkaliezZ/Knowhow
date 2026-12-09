@@ -1576,67 +1576,113 @@ mod tests {
     }
 
     #[test]
-    fn completed_math_and_history_books_pair_every_registered_topic_with_its_own_page() {
+    fn completed_books_pair_every_registered_topic_with_its_own_page() {
+        enum Pages {
+            Pdf(&'static str),
+            Images(&'static str),
+        }
+        use Pages::{Images, Pdf};
+
         let graph = Catalog::embedded().unwrap();
-        for (subject, edition, volume, pdf_id, minimum_topics) in [
+        for (subject, edition, volume, pages, minimum_topics) in [
             (
                 "数学",
                 "人教A版",
                 "必修 第一册",
-                "6e764703-6e5e-4ea3-9462-34652c2678ef",
+                Pdf("6e764703-6e5e-4ea3-9462-34652c2678ef"),
                 270,
             ),
             (
                 "数学",
                 "人教A版",
                 "必修 第二册",
-                "d296fc79-8d47-4b18-862c-6df49adc2ce0",
+                Pdf("d296fc79-8d47-4b18-862c-6df49adc2ce0"),
                 248,
             ),
             (
                 "数学",
                 "人教A版",
                 "选择性必修 第一册",
-                "d0fd2c1f-6b4f-43f0-8229-de0a53b197df",
+                Pdf("d0fd2c1f-6b4f-43f0-8229-de0a53b197df"),
                 174,
             ),
             (
                 "历史",
                 "统编版",
                 "七年级上册",
-                "8fc851b4-28df-4eaa-8e55-08d63dc1fe38",
+                Pdf("8fc851b4-28df-4eaa-8e55-08d63dc1fe38"),
                 83,
             ),
             (
                 "数学",
                 "人教A版",
                 "选择性必修 第二册",
-                "99c1fb5b-d1e0-4238-90b9-a573ab84bf08",
+                Pdf("99c1fb5b-d1e0-4238-90b9-a573ab84bf08"),
                 108,
             ),
             (
                 "历史",
                 "统编版",
                 "七年级下册",
-                "d5b610a4-f7ff-4212-9749-6bebac05ee0f",
+                Pdf("d5b610a4-f7ff-4212-9749-6bebac05ee0f"),
                 103,
             ),
             (
                 "数学",
                 "人教A版",
                 "选择性必修 第三册",
-                "ffaba6c3-497d-47b0-b91a-784f43625507",
+                Pdf("ffaba6c3-497d-47b0-b91a-784f43625507"),
                 157,
             ),
             (
                 "历史",
                 "统编版",
                 "八年级上册",
-                "c1becbb7-300c-4ded-9310-f4444788b998",
+                Pdf("c1becbb7-300c-4ded-9310-f4444788b998"),
                 110,
             ),
+            (
+                "英语",
+                "人教版 PEP（三年级起点·新教材）",
+                "五年级上册",
+                Images(PEP_FIVE_UPPER_ASSET),
+                85,
+            ),
+            (
+                "语文",
+                "统编语文（义教修订教材）",
+                "五年级上册",
+                Images("aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543"),
+                52,
+            ),
+            (
+                "道德与法治",
+                "统编版道德与法治（按2022年版课标修订）",
+                "七年级下册",
+                Pdf("4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2"),
+                22,
+            ),
+            (
+                "数学",
+                "人教版（2022课标）",
+                "九年级上册",
+                Images("937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162"),
+                254,
+            ),
+            (
+                "历史",
+                "统编版",
+                "九年级上册",
+                Pdf("61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c"),
+                113,
+            ),
         ] {
-            let prefix = format!("https://jks-ai.bdfz.net/pdf/{pdf_id}#page=");
+            let prefixes = match pages {
+                Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],
+                Images(asset) => (1..=3)
+                    .map(|mirror| format!("https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{asset}/transcode/image/"))
+                    .collect(),
+            };
             let mut registered = 0;
             for topic in graph.topics.values().filter(|t| t.subject == subject) {
                 let mut entries = topic
@@ -1654,14 +1700,15 @@ mod tests {
                             return false;
                         };
                         e.has_page_reference()
-                            && e.reference
-                                .as_deref()
-                                .is_some_and(|r| r.starts_with(&prefix))
+                            && e.reference.as_deref().is_some_and(|r| {
+                                prefixes.iter().any(|prefix| r.starts_with(prefix))
+                            })
                             && !graph.questions[basic].transfer
                             && graph.questions[transfer].transfer
-                            && [basic, transfer]
-                                .iter()
-                                .all(|id| graph.questions[*id].topic == topic.id)
+                            && [basic, transfer].iter().all(|id| {
+                                let question = &graph.questions[*id];
+                                question.topic == topic.id && !question.preview
+                            })
                     }),
                     "{volume} 缺少知识点 {} 的本册原页题组",
                     topic.id
