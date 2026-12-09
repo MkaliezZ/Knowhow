@@ -1,6 +1,8 @@
 # 物理课标与题证
 
-人教版八年级上册第一章已有 13 项原页练习，覆盖长度与时间的测量、运动的描述、运动的快慢和速度的测量。 [八年级函数图象与机械运动](../textbooks/math-physics-grade-eight-motion.md)
+人教版八年级上册 76 个在库点均已配齐本册原页练习。第 47 页由反射声的往返时间解释听觉现象，第 128 页核对透镜焦度的正负号和单位。 [八上逐页选练](../textbooks/physics-junior-pep-eight-upper.md)
+
+第一章已有 13 项原页练习，覆盖长度与时间的测量、运动的描述、运动的快慢和速度的测量。 [八年级函数图象与机械运动](../textbooks/math-physics-grade-eight-motion.md)
 
 [逐条题号](physics.json) · [现场实验记录](../practice/physics-experiments.md) · [高中六册教材逐节活动](../textbooks/physics-senior-pep.md)
 
