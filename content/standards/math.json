@@ -5746,7 +5746,8 @@
         "math.prime-composite-exhaust-factor-pairs",
         "math.factor-multiple",
         "math.prime-factor-tree",
-        "math.enumerate-factor-pairs-and-square-middle"
+        "math.enumerate-factor-pairs-and-square-middle",
+        "math.recognize-coprime-pairs-by-their-common-divisors"
       ],
       "questions": [
         "math.last-digit-multiple-divisibility-two-five-ten.q1",
@@ -5784,7 +5785,9 @@
         "math.factor-multiple.q3",
         "math.factor-multiple.q4",
         "math.common-multiple.q3",
-        "math.common-multiple.q4"
+        "math.common-multiple.q4",
+        "math.recognize-coprime-pairs-by-their-common-divisors.basic",
+        "math.recognize-coprime-pairs-by-their-common-divisors.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5801,7 +5804,9 @@
         "math.reduce-fractions",
         "math.mixed-fraction-quotient",
         "math.fraction-compare-using-a-benchmark",
-        "math.decimal-division-repeating-remainder-or-terminate"
+        "math.decimal-division-repeating-remainder-or-terminate",
+        "math.compare-equal-numerator-fractions-by-the-size-of-one-share",
+        "math.decide-terminating-decimals-from-the-reduced-denominator"
       ],
       "questions": [
         "math.fraction-number-line-distance.q1",
@@ -5825,7 +5830,11 @@
         "math.decimal-division-repeating-remainder-or-terminate.q1",
         "math.decimal-division-repeating-remainder-or-terminate.q2",
         "math.decimal-division-repeating-remainder-or-terminate.q3",
-        "math.decimal-division-repeating-remainder-or-terminate.q4"
+        "math.decimal-division-repeating-remainder-or-terminate.q4",
+        "math.compare-equal-numerator-fractions-by-the-size-of-one-share.basic",
+        "math.compare-equal-numerator-fractions-by-the-size-of-one-share.transfer",
+        "math.decide-terminating-decimals-from-the-reduced-denominator.basic",
+        "math.decide-terminating-decimals-from-the-reduced-denominator.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5864,7 +5873,8 @@
         "math.division-by-fraction-predict-result-relative-to-input",
         "math.fraction-known-part-recover-referent-whole",
         "math.check-a-truncated-decimal-quotient-by-rebuilding-the-original-total-and-reading-the-remainder-unit",
-        "math.check-that-a-fraction-of-an-indivisible-count-yields-a-feasible-whole-number"
+        "math.check-that-a-fraction-of-an-indivisible-count-yields-a-feasible-whole-number",
+        "math.track-each-ingredient-through-refilling-and-pouring-a-uniform-mixture"
       ],
       "questions": [
         "math.fraction-common-denominator.q1",
@@ -5917,7 +5927,9 @@
         "math.check-that-a-fraction-of-an-indivisible-count-yields-a-feasible-whole-number.q1",
         "math.check-that-a-fraction-of-an-indivisible-count-yields-a-feasible-whole-number.q2",
         "math.check-that-a-fraction-of-an-indivisible-count-yields-a-feasible-whole-number.q4",
-        "math.fraction-division-units.six-upper-basic"
+        "math.fraction-division-units.six-upper-basic",
+        "math.track-each-ingredient-through-refilling-and-pouring-a-uniform-mixture.basic",
+        "math.track-each-ingredient-through-refilling-and-pouring-a-uniform-mixture.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6300,7 +6312,8 @@
         "math.cone-volume-equal-base-height-third-cylinder",
         "math.cuboid-edge-lengths-by-parallel-groups",
         "math.upright-container-height-change-by-fixed-base",
-        "math.three-dimensional-uniform-scale-volume-factor"
+        "math.three-dimensional-uniform-scale-volume-factor",
+        "math.fold-an-open-box-after-removing-four-equal-corner-squares"
       ],
       "questions": [
         "math.rectangular-prism-net-opposite.q1",
@@ -6351,7 +6364,9 @@
         "math.three-dimensional-uniform-scale-volume-factor.q3",
         "math.three-dimensional-uniform-scale-volume-factor.q4",
         "math.measure-cylinder-and-cone-heights-perpendicular-to-the-base.q2",
-        "math.measure-cylinder-and-cone-heights-perpendicular-to-the-base.q4"
+        "math.measure-cylinder-and-cone-heights-perpendicular-to-the-base.q4",
+        "math.fold-an-open-box-after-removing-four-equal-corner-squares.basic",
+        "math.fold-an-open-box-after-removing-four-equal-corner-squares.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6380,7 +6395,8 @@
       "topics": [
         "math.net-folding-overlap-versus-six-squares",
         "math.composite-solid-volume-separate-levels-and-voids",
-        "math.same-cuboid-volume-compare-surface-by-dimensions"
+        "math.same-cuboid-volume-compare-surface-by-dimensions",
+        "math.count-the-two-exposed-or-hidden-contact-faces-when-cutting-or-joining-blocks"
       ],
       "questions": [
         "math.net-folding-overlap-versus-six-squares.q2",
@@ -6389,10 +6405,13 @@
         "math.composite-solid-volume-separate-levels-and-voids.q4",
         "math.same-cuboid-volume-compare-surface-by-dimensions.q2",
         "math.same-cuboid-volume-compare-surface-by-dimensions.q3",
-        "math.composite-solid-volume-separate-levels-and-voids.q1"
+        "math.composite-solid-volume-separate-levels-and-voids.q1",
+        "math.count-the-two-exposed-or-hidden-contact-faces-when-cutting-or-joining-blocks.basic",
+        "math.count-the-two-exposed-or-hidden-contact-faces-when-cutting-or-joining-blocks.transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {

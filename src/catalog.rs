@@ -2034,6 +2034,20 @@ mod tests {
                 PdfOrImages("298c4008-cc8e-4ab4-ba45-a52c346e7a26.t/zh-CN/1772437270700"),
                 22,
             ),
+            (
+                "数学",
+                "人教版（旧版）",
+                "五年级下册",
+                Images("83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495"),
+                50,
+            ),
+            (
+                "地理",
+                "人教版（普通高中）",
+                "选择性必修3 资源、环境与国家安全",
+                PdfOrImages("f07377f5-2ced-4d59-a59d-fe3b37800ead.t/zh-CN/1787023155925"),
+                43,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],
