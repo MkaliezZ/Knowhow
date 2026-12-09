@@ -1579,9 +1579,10 @@ mod tests {
     fn completed_books_pair_every_registered_topic_with_its_own_page() {
         enum Pages {
             Pdf(&'static str),
+            PublishedPdf(&'static str),
             Images(&'static str),
         }
-        use Pages::{Images, Pdf};
+        use Pages::{Images, Pdf, PublishedPdf};
 
         let graph = Catalog::embedded().unwrap();
         for (subject, edition, volume, pages, minimum_topics) in [
@@ -1900,9 +1901,51 @@ mod tests {
                 Images("aadd94cd-2d05-4716-aa25-dab70c9fc7a4.t/zh-CN/1787023149873"),
                 156,
             ),
+            (
+                "数学",
+                "人教版（2022课标）",
+                "一年级下册",
+                Images("6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206"),
+                49,
+            ),
+            (
+                "历史",
+                "统编版",
+                "中外历史纲要（下）",
+                Images("ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168"),
+                140,
+            ),
+            (
+                "历史",
+                "英格兰历史遗产保护机构（选修方法读物）",
+                "2018年发掘记录手册",
+                PublishedPdf(
+                    "https://historicengland.org.uk/content/docs/research/historic-england-archaeological-recording-manual-2018/",
+                ),
+                1,
+            ),
+            (
+                "历史",
+                "英格兰历史遗产保护机构（选修方法读物）",
+                "历史建筑记录指南",
+                PublishedPdf(
+                    "https://historicengland.org.uk/images-books/publications/understanding-historic-buildings/heag099-understanding-historic-buildings/",
+                ),
+                1,
+            ),
+            (
+                "历史",
+                "美国国会图书馆（选修教学资料）",
+                "动态影像分析工作页",
+                PublishedPdf(
+                    "https://www.loc.gov/static/programs/teachers/getting-started-with-primary-sources/documents/Analyzing_Motion_Pictures.pdf",
+                ),
+                1,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],
+                PublishedPdf(url) => vec![format!("{url}#page=")],
                 Images(asset) => (1..=3)
                     .map(|mirror| format!("https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{asset}/transcode/image/"))
                     .collect(),

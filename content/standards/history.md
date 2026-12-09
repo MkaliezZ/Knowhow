@@ -1,5 +1,17 @@
 # 初高中历史
 
+高中必修《中外历史纲要（下）》的 140 个已登记知识点均已配齐本册题组，包括 23 课、活动课与 11 页中外大事年表。 [逐页选练](../textbooks/history-senior-outline-lower.md)
+
+**高中历史选修方法读物**　下面三份资料各有一组基础题和迁移题，可从高中三年级的「史料研读」选择具体栏目。
+
+| 资料原页 | 学生要核对的证据 |
+| --- | --- |
+| [2018年发掘记录手册，文件第 47 页](https://historicengland.org.uk/content/docs/research/historic-england-archaeological-recording-manual-2018/#page=47) | 把剖面上的切口、被切地层和坑内填土分列，核对一件遗物来自哪一处。 |
+| [历史建筑记录指南，文件第 40 页](https://historicengland.org.uk/images-books/publications/understanding-historic-buildings/heag099-understanding-historic-buildings/#page=40) | 对照门窗图例辨认后来封堵的窗洞，再用砖石接缝和修缮记录检验相对先后。 |
+| [动态影像分析工作页，文件第 1 页](https://www.loc.gov/static/programs/teachers/getting-started-with-primary-sources/documents/Analyzing_Motion_Pictures.pdf#page=1) | 将看见的画面和听到的声音分别记录，追问制作者、场景、制作时间与预期受众。 |
+
+若英国历史遗产委员会的网站限制脚本下载，建筑记录指南也可从约克大学考古数据服务馆藏打开。下载后翻到文件第 40 页，可对照同一幅门窗图例。[馆藏记录与下载](https://doi.org/10.5284/1113029)
+
 高中必修《中外历史纲要（上）》的 156 个已登记知识点已配齐本册题组，覆盖 30 课和活动课。 [逐页选练](../textbooks/history-senior-outline-upper.md)
 
 《文化交流与传播》63 个已登记知识点已配齐本册题组。六个单元的 15 课及信息革命活动课均有原页入口。 [逐页选练](../textbooks/history-senior-cultural-exchange.md)
@@ -10,7 +22,7 @@
 
 九下历史登记的 129 个知识点已配齐本册原页题组。第 43–48 页按年代区分十月革命后政权的措施与苏联的成立。第 104 页区分世界妇女大会通过的文件和目标落实的证据。第 106 页用出版、公众讨论和实施记录追踪环境议题。 [九下历史逐页选练](../textbooks/history-junior-nine-lower.md)
 
-1,101个知识点配有4,398道诊断题，覆盖七至十二年级。每个知识点分别设基础和迁移任务。1,967道题直接对照具体要求，其余2,431道供学生练习和拓展。
+1,106个知识点配有4,434道诊断题，覆盖七至十二年级。每个知识点分别设基础和迁移任务。2,001道题直接对照具体要求，其余2,433道供学生练习和拓展。
 
 九上 113 个在库知识点已配齐本册题组，包括比较图像所见与解释、分清古道与现代国界、为同时期的跨地区事件寻找联系证据。 [九上历史逐页选练](../textbooks/history-junior-nine-upper.md)
 
