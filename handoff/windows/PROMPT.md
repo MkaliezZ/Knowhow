@@ -1,5 +1,7 @@
 # 复制给 Windows Codex
 
+物理现有 613 个知识点，全部能从教材、课标或有页码的资料进入同页基础题和迁移题。高中选择性必修第一册的 64 个在库点均已配齐本册题组，含课题研究中的斜面摆。三个高中选修系列另外补齐 10 个在库点，手机发展与智能手机功能分两条课标要求选练。 [物理选择性必修第一册](../../content/textbooks/physics-senior-pep-select-first.md) · [高中物理选修课标原页](../../content/standards/physics-elective-page-practice.md)
+
 人教三上数学的 47 个、高中英语必修第一册的 60 个在库知识点均有本册原页基础题和迁移题。数学第 95–97 页接入航线里程、分数墙和同一路线的路段距离。英语第 8 页让学生换一种说法解释人物习惯，第 39 页区分课文明说、根据文字推断和读者自己的经验。 [三上数学](../../content/textbooks/math-primary-pep-three-upper.md) · [高中英语必修第一册](../../content/textbooks/english-senior-pep-required-first-activities.md)
 
 高中物理选择性必修第二册的 70 个、化学《物质结构与性质》的 67 个和生物《遗传与进化》的 64 个在库知识点均已配齐本册原页题组。三册新增 70 个选练入口、15 道诊断题和 8 条知识关联。 [物理选择性必修第二册](../../content/textbooks/physics-senior-pep-select-second.md) · [物质结构与性质](../../content/textbooks/chemistry-senior-pep-structure.md) · [遗传与进化](../../content/textbooks/biology-senior-pep-inheritance.md)
@@ -12,7 +14,7 @@
 
 人教六上数学 49 个、高中物理必修第一册 64 个、地理必修第二册 51 个在库知识点均已配齐本册原页基础题与迁移题。地理另一个既有册名指向同一平台原书，其中两个知识点已在两种册名下接入同一题组。 [六上数学](../../content/textbooks/math-primary-pep-six-upper.md) · [物理必修第一册](../../content/textbooks/physics-senior-pep-required-first.md) · [地理必修第二册](../../content/textbooks/geography-senior-pep-required-second.md)
 
-九门优先学科的 7,933 个在库知识点中，7,470 个已有同一原页的基础题和迁移题，463 个待配。按科目分为数学 181、地理 180、生物 49、物理 28、化学 25。英语、语文、历史和义教道德与法治的在库点均已有同页题组，还需按正式教材检查未登记的知识与栏目。下一批接续人教二下数学、物理选择性必修第一册、化学选修课标的实验数据判读、生物《分子与细胞》与地理《自然地理基础》。高中英语必修第二册另有 16 个本册缺口需要定位数字页码，其余小语种后置。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批原页练习的册次)
+九门优先学科的 7,935 个在库知识点中，7,500 个已有同一原页的基础题和迁移题，435 个待配。按科目分为数学 181、地理 180、生物 49、化学 25。英语、语文、物理、历史和义教道德与法治的在库点均已有同页题组，还需按正式教材检查未登记的知识与栏目。下一批接续人教二下数学、化学选修课标的实验数据判读、生物《分子与细胞》与地理《自然地理基础》。高中英语必修第二册另有 16 个本册缺口需要定位数字页码，其余小语种后置。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批原页练习的册次)
 
 《中外历史纲要（下）》的四个历史材料题组已分别核对教材背景和补充史料。罗塞塔石碑题可从铭文使用的文字和法令年代入手，罗马公民权题可对读敕令与纸草残本的年代，工人状况题可查恩格斯如何结合文献与走访，战后流离失所者题可用档案目录分开登记、迁居和返乡三类证据。四项已接入对应原页。 [大英博物馆展览指南](https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=23) · [吉森大学纸草收藏](https://www.uni-giessen.de/ub/de/ueber-uns/sam/papyri-ostraka-keilschrifttafeln/papyri) · [恩格斯致英国工人](https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch00.htm) · [阿罗尔森档案 DE ITS 3](https://collections.arolsen-archives.org/en/archive/3)
 

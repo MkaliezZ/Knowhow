@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 23,868 个知识点和发展目标，以及 129,109 道诊断题。33,454 条关系中有 5,160 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，7,470 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 463 个待配。其余八门普通学科另有 2,319 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,106 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 23,870 个知识点和发展目标，以及 129,130 道诊断题。33,459 条关系中有 5,162 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，7,500 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 435 个待配。其余八门普通学科另有 2,319 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,106 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+物理现有 613 个知识点，全部能从教材、课标或有页码的资料进入同页基础题和迁移题。高中选择性必修第一册的 64 个在库点均已配齐本册题组，含课题研究中的斜面摆。三个高中选修系列另外补齐 10 个在库点，手机发展与智能手机功能分两条课标要求选练。 [物理选择性必修第一册](content/textbooks/physics-senior-pep-select-first.md) · [高中物理选修课标原页](content/standards/physics-elective-page-practice.md)
 
 人教三上数学的 47 个、高中英语必修第一册的 60 个在库知识点均有本册原页基础题和迁移题。数学第 95–97 页接入航线里程、分数墙和同一路线的路段距离。英语第 8 页让学生换一种说法解释人物习惯，第 39 页区分课文明说、根据文字推断和读者自己的经验。 [三上数学](content/textbooks/math-primary-pep-three-upper.md) · [高中英语必修第一册](content/textbooks/english-senior-pep-required-first-activities.md)
 
@@ -260,7 +262,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 沪教版七上、八上、八下、九上的不规则动词附录共新增 424 个分册入口，关联 216 道去重题，其中 4 道为新编。学生可在展签和排练记录中练习区分完成时与被动语态。 [四册不规则动词原页索引](content/textbooks/english-junior-shanghai-54-irregular-verb-pages.json)
 
-外研版五四学制九年级英语全一册按正式原页登记 135 处教材栏目和 463 个词项、专名与 A–Z 入口。205 个单元词项、53 个专名和文化术语都有基础和迁移题。学生可以从 A–Z 检索同一题组，也可以用英语核对正式遗产身份及旅游评选的来源。 [五四学制九年级英语逐页对照](content/textbooks/english-junior-fltrp-54-grade9.md) · [附录逐项索引](content/textbooks/english-junior-fltrp-54-grade9-vocabulary.json)
+外研版五四学制九年级英语全一册按正式原页登记 135 处教材栏目和 435 个词项、专名与 A–Z 入口。205 个单元词项、53 个专名和文化术语都有基础和迁移题。学生可以从 A–Z 检索同一题组，也可以用英语核对正式遗产身份及旅游评选的来源。 [五四学制九年级英语逐页对照](content/textbooks/english-junior-fltrp-54-grade9.md) · [附录逐项索引](content/textbooks/english-junior-fltrp-54-grade9-vocabulary.json)
 
 人教版初中英语八年级上、下册有 135 和 125 处可独立测评的栏目，两册合计关联 366 道去重诊断题。八上登记了语音页，八下每个单元的两组听说均可单独练习。不规则动词按教材附录的实际词形练习。 [八年级上册逐页对照](content/textbooks/english-junior-pep-grade8-upper.md) · [八年级下册逐页对照](content/textbooks/english-junior-pep-grade8-lower.md)
 

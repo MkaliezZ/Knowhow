@@ -2083,6 +2083,13 @@ mod tests {
                 Images("8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151"),
                 60,
             ),
+            (
+                "物理",
+                "人教版（2017课标）",
+                "选择性必修第一册",
+                PdfOrImages("346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532"),
+                64,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],
@@ -2644,6 +2651,60 @@ mod tests {
             graph.coverage().subject_coverage["物理"].with_page_anchored_practice,
             1
         );
+    }
+
+    #[test]
+    fn physics_elective_activities_keep_their_standard_clauses_and_printed_pages() {
+        let catalog = Catalog::embedded().unwrap();
+        let coverage = catalog.coverage();
+        let physics = &coverage.subject_coverage["物理"];
+        assert_eq!(physics.with_page_anchored_practice, physics.topics);
+
+        for (clause, printed_page) in [
+            ("1.2.4", 36),
+            ("1.3.3", 36),
+            ("2.1.4", 37),
+            ("2.4.2", 39),
+            ("2.4.3", 39),
+            ("2.4.4", 39),
+            ("2.4.5", 39),
+            ("3.1.3", 39),
+            ("3.2.4", 40),
+            ("3.3.3", 40),
+            ("3.3.5", 40),
+        ] {
+            let heading = format!("课标 {clause} · 第{printed_page}页 · ");
+            let anchor = format!("#page={}", printed_page + 3);
+            let found = catalog
+                .topics
+                .values()
+                .filter(|t| t.subject == "物理")
+                .any(|topic| {
+                    topic.editions.iter().any(|edition| {
+                        let [basic, transfer] = edition.diagnostic_questions.as_slice() else {
+                            return false;
+                        };
+                        edition.name == "普通高中物理课程标准（2025年修订）"
+                            && edition
+                                .chapter
+                                .as_deref()
+                                .is_some_and(|c| c.starts_with(&heading))
+                            && edition.reference.as_deref().is_some_and(|url| {
+                                url.contains("1762761470592.pdf") && url.ends_with(&anchor)
+                            })
+                            && [(basic, false), (transfer, true)].iter().all(|(id, flag)| {
+                                let question = &catalog.questions[*id];
+                                question.topic == topic.id
+                                    && question.transfer == *flag
+                                    && !question.preview
+                            })
+                    })
+                });
+            assert!(
+                found,
+                "缺少课标 {clause} 第 {printed_page} 页的同点基础与迁移题"
+            );
+        }
     }
 
     #[test]
