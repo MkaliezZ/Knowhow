@@ -2,9 +2,9 @@
 
 全量目标先按中国学前、义务教育与普通高中公开的国家课程方案和分科课标建立清单，再逐项核对正式修订、适用学段及教材。义教记录六三、五四学制的适用差异，高中区分必修、选择性必修和选修。每项学习内容追溯到来源、知识点、诊断题或实际表现取证，并核对有教学意义的先修与后续关系。 [学前发展指南](https://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html) · [义务教育课程方案及课标](https://www.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html) · [普通高中课程方案及课标](https://jsj.moe.gov.cn/news/2/1507.shtml)
 
-俄语收尾后，优先补齐英语、数学、语文、物理、化学、生物、历史、地理和义教道德与法治，再补其他普通学科。其余小语种放到最后。上述九科现有 7,783 个知识点、95,693 道去重诊断题。另计高中思想政治后合计 7,894 个知识点、95,931 道去重诊断题。`coverage --enforce` 按项目原有 11 科门槛核验规模，并检查全库各学科的知识点至少有一条先修或后续关系。全量进度以课程清单逐项对照为准。
+俄语收尾后，优先补齐英语、数学、语文、物理、化学、生物、历史、地理和义教道德与法治，再补其他普通学科。其余小语种放到最后。上述九科现有 7,789 个知识点、95,708 道去重诊断题。另计高中思想政治后合计 7,900 个知识点、95,946 道去重诊断题。`coverage --enforce` 按项目原有 11 科门槛核验规模，并检查全库各学科的知识点至少有一条先修或后续关系。全量进度以课程清单逐项对照为准。
 
-本次逐科复核，九门优先学科连同高中思想政治的 7,894 个在库知识点全部能从关系边找到。英语的国际合作简讯、探险日记、外交年表、公共保障案例、英语记忆报告和灾害报道已接入 18 个课标原页选练入口，来源标为对应学段的英语课程标准。各科登记的版本记录还包含章节定位和补充材料，全量验收需继续按正式课标及教材原页对照。
+本次逐科复核，九门优先学科连同高中思想政治的 7,900 个在库知识点全部能从关系边找到。英语的国际合作简讯、探险日记、外交年表、公共保障案例、英语记忆报告和灾害报道已接入 18 个课标原页选练入口，来源标为对应学段的英语课程标准。各科登记的版本记录还包含章节定位和补充材料，全量验收需继续按正式课标及教材原页对照。
 
 下面按知识点去重。「记录带页码链接」统计至少一条教材定位含 PDF 页码锚点、国家平台单页书影，或同时有印刷页说明和单页图片链接。可用 `coverage --enforce` 输出的各科 `subject_coverage` 中的 `with_page_reference` 复核本列。统计读取仓库记录，链接的逐页实测范围另记于分科文档。网页教材、课标案例和选修资料还可使用章节标题定位。
 
@@ -14,16 +14,18 @@
 | 数学 | 2,340 | 10,247 | 2,340 | 2,340 | 971 | 1,369 |
 | 语文 | 783 | 19,554 | 783 | 783 | 783 | 0 |
 | 物理 | 596 | 2,373 | 596 | 596 | 241 | 355 |
-| 化学 | 424 | 1,691 | 424 | 424 | 204 | 220 |
-| 生物 | 564 | 2,246 | 564 | 556 | 200 | 364 |
+| 化学 | 427 | 1,698 | 427 | 427 | 266 | 161 |
+| 生物 | 567 | 2,254 | 567 | 559 | 261 | 306 |
 | 历史 | 1,082 | 4,334 | 1,082 | 1,082 | 418 | 664 |
 | 地理 | 603 | 2,417 | 603 | 603 | 270 | 333 |
 | 道德与法治 | 254 | 622 | 254 | 254 | 254 | 0 |
-| 合计 | 7,783 | 95,693 | 7,783 | 7,775 | 4,478 | 3,305 |
+| 合计 | 7,789 | 95,708 | 7,789 | 7,781 | 4,601 | 3,188 |
 
 “同一原页配有定向题组”统计至少有一条教材或资料记录同时带页码定位和指定基础、迁移题的知识点，多册或多页沿用同一知识点只计一次。CLI 和 HTTP 覆盖报告的字段为 `subject_coverage[学科].with_page_anchored_practice`。此列的分母是已入库知识点。尚待配组的条目仍可有通用练习，未入库的课内细分内容另需逐册核对。
 
 义教道德与法治全部 254 个在库知识点已有同页定向题组。本批补齐的 43 个知识点分别列出了实际使用的版本和印刷页。 [道德与法治逐点原页选练](../textbooks/civics-page-practice.md)
+
+人教版七上生物的 61 个在库点和九上化学的 66 个在库点均有本册原页与定向题组。 [七上生物](../textbooks/biology-junior-pep-seven-upper.md) · [九上化学](../textbooks/chemistry-junior-pep-nine-upper.md)
 
 人教版七年级上册地理的 57 个在库知识点已配齐本册原页题组，涉及地图判读、海陆、天气与气候等六章。 [七上地理六章逐项入口](../textbooks/geography-junior-pep-seven-upper.md)
 
@@ -72,8 +74,8 @@
 | 地理 | [地理课标与教材](geography.md)登记初中98项、高中171项，603 个知识点、2,417 道诊断题。[课堂与野外活动](../practice/geography-fieldwork.md)含校园坡地积水调查。高中选修 9 的实习备选、底图、样方与人流计数已接入 9 项原页活动。 [原页清单](geography.md#野外实习的备选方案图层样方与人流调查) |
 | 科学 | [四学段课标、教材和诊断题](science.md)覆盖692个知识点、2,441道题。小学252项、初中264项均配同学段科学基础题和迁移题。附录4列出[小学78项](../practice/science-appendix4-primary.md)和[初中48项](../practice/science-appendix4-junior.md)课堂观察与作品要求。 |
 | 物理 | [课标与原页](physics.md)登记初中 115 项、高中 171 项。其中包含高中 138 条编号内容要求及 21 项必做实验。596 个知识点、2,373 道诊断题。 [高中六册逐节活动](../textbooks/physics-senior-pep.md) [课堂实验记录](../practice/physics-experiments.md)列出操作、数据和复核要求。 初中115项逐条对应修订版印刷原页，包含89条编号内容要求、18项学业要求、4项目标和4段学业质量。另两项学业要求按课堂表现记录。 |
-| 化学 | [分学段课标与教材依据](chemistry.md)已登记初中 87 项、高中 219 项。424 个知识点、1,691 道诊断题。[实作记录](../practice/chemistry-experiments.md)区分必做实验、选择性项目和课堂观察。 人教版高中化学五册的 60 个编号小节均可按教材原页选练，合计 181 项活动、362 道去重题。五册另列的 20 处整理与提升均已配一组章末题。18 项教材实验均可按原页选择书面题组。16 项附录和 5 张卷末周期表也已接入练习。 [五册清单](../textbooks/chemistry-senior-pep.md) |
-| 生物学 | [初高中生物](biology.md)收录 564 个知识点和 2,246 道诊断题。人教版高中五册 82 节中 75 节有本版原页题组，其中《分子与细胞》19 节、《遗传与进化》18 节、《稳态与调节》18 节、《生物与环境》14 节均已逐节接入。 [逐节核对](../textbooks/biology-senior-pep.md) [逐项对照](biology.json)登记初中181项、高中210项，高中含22个可选模块。另见[课堂观察](../practice/biology-inquiry.md)。 |
+| 化学 | [分学段课标与教材依据](chemistry.md)已登记初中 87 项、高中 219 项。427 个知识点、1,698 道诊断题。[实作记录](../practice/chemistry-experiments.md)区分必做实验、选择性项目和课堂观察。 人教版高中化学五册的 60 个编号小节均可按教材原页选练，合计 181 项活动、362 道去重题。五册另列的 20 处整理与提升均已配一组章末题。18 项教材实验均可按原页选择书面题组。16 项附录和 5 张卷末周期表也已接入练习。 [五册清单](../textbooks/chemistry-senior-pep.md) |
+| 生物学 | [初高中生物](biology.md)收录 567 个知识点和 2,254 道诊断题。人教版高中五册 82 节中 75 节有本版原页题组，其中《分子与细胞》19 节、《遗传与进化》18 节、《稳态与调节》18 节、《生物与环境》14 节均已逐节接入。 [逐节核对](../textbooks/biology-senior-pep.md) [逐项对照](biology.json)登记初中181项、高中210项，高中含22个可选模块。另见[课堂观察](../practice/biology-inquiry.md)。 |
 | 道德与法治 | [课标与教材](civics.md)覆盖 254 个知识点、622 道诊断题。初中六册 67 课均可按原页选练，共 69 项活动、136 道去重题。 [初中六册清单](../textbooks/civics-junior.md) 六年级两册 21 课均有基础题和迁移题。 [六年级逐课对照](../textbooks/civics-grade6.md) 五年级两册 25 课均可按课选练，共 35 个专项活动和 70 道原创题。 [五年级逐课对照](../textbooks/civics-grade5.md) [一年级上下册逐课对照](../textbooks/civics-grade1.md)收录32课、39个活动。[二年级上下册逐课对照](../textbooks/civics-grade2.md)收录另32课、32个活动。[三年级上下册逐课对照](../textbooks/civics-grade3.md)收录25课、38个活动。[280项课标对照](civics.json)登记原书页码和同学段双型题证。 [课堂作品](../practice/civics-inquiry.md) |
 | 思想政治 | [课标与教材](politics.md)覆盖111个知识点、238道诊断题。[134项课标对照](politics.json)登记原书页码和同学段双型题证。 [课堂作品](../practice/politics-inquiry.md) |
 | 义务教育信息科技 | [2025 年修订课标](information-technology.md)已登记四学段 57 条内容要求、9 组模块学业要求、48 项学段目标、4 段学业质量描述及 52 项附录特征，另有 4 项贯穿各学段的课程总目标，共 174 项。题库现有 212 个知识点、426 道唯一诊断题、38 条跨学科关系。17 个跨学科活动已列[课堂取证](../practice/information-technology.md)，含[在线数字气象站详案](../practice/information-technology-appendices.md)。一至二年级新增[国家平台指南正文定位](../textbooks/information-technology-supplements.md#一二年级教学指南)。全国三至八年级六册共 184 课已[按现行版核对](../textbooks/information-technology-supplements.md)。[第四学段人工智能专册](../textbooks/information-technology-ai-guide.md)的 30 课及 16 个附录术语已核对。全国 214 课和安徽六年级 28 课均可按册、单元或课次筛选诊断。学生实际操作与持续表现仍待课堂取证。 |
@@ -102,10 +104,10 @@
 | [数学八年级下册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc) | 人教版（2022课标） | 285 | 6 | 279 |
 | [物理八年级上册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc) | 人教版（2022课标） | 74 | 13 | 61 |
 | [地理七年级上册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4d045a6b-46f3-42de-9c91-89bc443cbeff&catalogType=tchMaterial&subCatalog=dzjc) | 人教版（2022年课标修订） | 57 | 57 | 0 |
-| [生物七年级上册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc) | 人教版（2022课标） | 58 | 0 | 58 |
+| [生物七年级上册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc) | 人教版（2022课标） | 61 | 61 | 0 |
 | [历史八年级下册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&catalogType=tchMaterial&subCatalog=dzjc) | 统编版 | 104 | 37 | 67 |
-| [化学九年级上册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=dzjc) | 人教版（2022课标） | 63 | 0 | 63 |
-| 合计 | | 641 | 113 | 528 |
+| [化学九年级上册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=dzjc) | 人教版（2022课标） | 66 | 66 | 0 |
+| 合计 | | 647 | 240 | 407 |
 
 ## 科学学段目标对照（第 7–15 页）
 
@@ -154,8 +156,8 @@
 | 语文 | 783 | 19,554 | 338 | 0 |
 | 数学 | 2,340 | 10,247 | 719 | 0 |
 | 物理 | 596 | 2,373 | 286 | 0 |
-| 化学 | 424 | 1,691 | 306 | 0 |
-| 生物学 | 564 | 2,246 | 391 | 0 |
+| 化学 | 427 | 1,698 | 306 | 0 |
+| 生物学 | 567 | 2,254 | 391 | 0 |
 | 科学 | 692 | 2,441 | 516 | 0 |
 | 历史 | 1,082 | 4,334 | 288 | 0 |
 | 地理 | 603 | 2,417 | 269 | 0 |

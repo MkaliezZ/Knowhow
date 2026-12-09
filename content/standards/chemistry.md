@@ -1,8 +1,10 @@
 # 化学课程标准、教材和诊断题
 
-九年级与普通高中现有 424 个知识点、1,691 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
+九年级与普通高中现有 427 个知识点、1,698 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
 
 ## 九年级
+
+人教版九年级上册的 66 个在库点均已配齐本册原页题组，涉及绪论及七个单元。 [九上化学逐页选练](../textbooks/chemistry-junior-pep-nine-upper.md)
 
 义务教育修订版原书有83个PDF文件页，文件页比印刷页大3。五个主题的内容和学业要求、课程目标、整门学业质量、学生必做实验及可选跨学科实践分别登记。实验在若干主题再次出现时保留交叉位置，同一项只登记一次。 [修订版原书](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506aa3f5dc/1766131370_2595_20436.pdf) · [学校课程目录](https://fxzx.qpedu.cn/jhzx/kcjs/kcbz/511628.htm)
 
