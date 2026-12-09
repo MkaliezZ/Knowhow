@@ -494,7 +494,9 @@
         "physics.infer-static-friction-from-the-tendency-to-slip.q1",
         "physics.infer-static-friction-from-the-tendency-to-slip.q2",
         "physics.infer-static-friction-from-the-tendency-to-slip.q3",
-        "physics.infer-static-friction-from-the-tendency-to-slip.q4"
+        "physics.infer-static-friction-from-the-tendency-to-slip.q4",
+        "physics.distinguish-rolling-supports-from-separating-the-contact-surfaces.pep-eight-lower-p31-basic",
+        "physics.distinguish-rolling-supports-from-separating-the-contact-surfaces.pep-eight-lower-p31-transfer"
       ],
       "topics": [
         "physics.force-agent-receiver-contact",
@@ -508,7 +510,8 @@
         "physics.measure-sliding-friction-at-constant-speed",
         "physics.select-traction-or-friction-reduction-by-function",
         "physics.test-center-of-gravity-with-two-suspensions",
-        "physics.test-elastic-limit-by-unloading"
+        "physics.test-elastic-limit-by-unloading",
+        "physics.distinguish-rolling-supports-from-separating-the-contact-surfaces"
       ],
       "reference": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=18"
     },
@@ -683,7 +686,9 @@
         "physics.reason-about-flow-speed-and-pressure-under-comparable-conditions.q1",
         "physics.reason-about-flow-speed-and-pressure-under-comparable-conditions.q2",
         "physics.reason-about-flow-speed-and-pressure-under-comparable-conditions.q3",
-        "physics.reason-about-flow-speed-and-pressure-under-comparable-conditions.q4"
+        "physics.reason-about-flow-speed-and-pressure-under-comparable-conditions.q4",
+        "physics.predict-water-level-and-pressure-difference-in-a-lock-chamber-model.pep-eight-lower-p50-basic",
+        "physics.predict-water-level-and-pressure-difference-in-a-lock-chamber-model.pep-eight-lower-p50-transfer"
       ],
       "topics": [
         "physics.compare-liquid-pressure-at-equal-depth-in-different-directions",
@@ -693,7 +698,8 @@
         "physics.predict-connected-liquid-levels-from-equal-pressure-reference",
         "physics.predict-hydrostatic-pressure-from-vertical-depth-and-liquid-density",
         "physics.reason-about-flow-speed-and-pressure-under-comparable-conditions",
-        "physics.trace-check-valves-through-two-strokes-of-a-model-pump"
+        "physics.trace-check-valves-through-two-strokes-of-a-model-pump",
+        "physics.predict-water-level-and-pressure-difference-in-a-lock-chamber-model"
       ],
       "reference": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=19"
     },
@@ -1282,13 +1288,16 @@
         "physics.compute-power-over-a-stated-window-including-pauses.q1",
         "physics.compute-power-over-a-stated-window-including-pauses.q2",
         "physics.compute-power-over-a-stated-window-including-pauses.q3",
-        "physics.compute-power-over-a-stated-window-including-pauses.q4"
+        "physics.compute-power-over-a-stated-window-including-pauses.q4",
+        "physics.infer-a-steady-traction-force-from-mechanical-output-power-and-speed.pep-eight-lower-p90-basic",
+        "physics.infer-a-steady-traction-force-from-mechanical-output-power-and-speed.pep-eight-lower-p90-transfer"
       ],
       "topics": [
         "physics.compare-work-with-aligned-force-and-its-own-displacement",
         "physics.compute-power-over-a-stated-window-including-pauses",
         "physics.power-work-rate",
-        "physics.work-aligned-force"
+        "physics.work-aligned-force",
+        "physics.infer-a-steady-traction-force-from-mechanical-output-power-and-speed"
       ],
       "reference": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=26"
     },
@@ -1307,12 +1316,15 @@
         "physics.compare-effort-travel-and-efficiency-as-separate-design-outcomes.q1",
         "physics.compare-effort-travel-and-efficiency-as-separate-design-outcomes.q2",
         "physics.compare-effort-travel-and-efficiency-as-separate-design-outcomes.q3",
-        "physics.compare-effort-travel-and-efficiency-as-separate-design-outcomes.q4"
+        "physics.compare-effort-travel-and-efficiency-as-separate-design-outcomes.q4",
+        "physics.test-pulley-efficiency-changes-against-a-fixed-extra-work-assumption.pep-eight-lower-p120-basic",
+        "physics.test-pulley-efficiency-changes-against-a-fixed-extra-work-assumption.pep-eight-lower-p120-transfer"
       ],
       "topics": [
         "physics.classify-useful-total-and-extra-work-from-the-stated-task",
         "physics.compare-effort-travel-and-efficiency-as-separate-design-outcomes",
-        "physics.measure-pulley-efficiency-with-matched-travel-and-a-stable-pull"
+        "physics.measure-pulley-efficiency-with-matched-travel-and-a-stable-pull",
+        "physics.test-pulley-efficiency-changes-against-a-fixed-extra-work-assumption"
       ],
       "reference": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=26"
     },
@@ -2412,7 +2424,9 @@
         "physics.trace-a-relays-control-circuit-and-separate-switched-load-path.q3",
         "physics.trace-a-relays-control-circuit-and-separate-switched-load-path.q4",
         "physics.choose-a-light-insulating-material-using-two-independent-tests.q1",
-        "physics.choose-a-light-insulating-material-using-two-independent-tests.q2"
+        "physics.choose-a-light-insulating-material-using-two-independent-tests.q2",
+        "physics.size-a-hydrometer-stem-from-displaced-volume-and-required-mark-spacing.pep-eight-lower-p78-basic",
+        "physics.size-a-hydrometer-stem-from-displaced-volume-and-required-mark-spacing.pep-eight-lower-p78-transfer"
       ],
       "topics": [
         "physics.apply-average-density-to-a-sealed-floating-structure-and-ballast",
@@ -2420,7 +2434,8 @@
         "physics.compare-energy-pathways-in-a-model-water-turbine-or-generator",
         "physics.isolate-an-air-gap-in-a-model-by-sealing-it-without-changing-the-wall-material",
         "physics.trace-a-relays-control-circuit-and-separate-switched-load-path",
-        "physics.trace-check-valves-through-two-strokes-of-a-model-pump"
+        "physics.trace-check-valves-through-two-strokes-of-a-model-pump",
+        "physics.size-a-hydrometer-stem-from-displaced-volume-and-required-mark-spacing"
       ],
       "reference": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=38"
     },
