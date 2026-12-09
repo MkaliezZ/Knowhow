@@ -12434,8 +12434,102 @@
       }
     ]
   },
+  "senior_math_selective_third_and_history_grade_eight_upper": {
+    "senior_math": {
+      "volume": "选择性必修 第三册",
+      "index": "content/textbooks/math-senior-pep-a-selective-third-volume.md",
+      "pdf": "https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507",
+      "sha256": "f1c9d9863aedc86fdad2d07fcb8b89b8c9bb98c1bf2fef731a0c9a384e87d9cf",
+      "pdf_page_offset": 5,
+      "registered_topics": 157,
+      "with_book_specific_practice": 157,
+      "page_activities": 191,
+      "added_activities": 171,
+      "new_topics": [
+        "math.condition-a-prize-switch-on-how-the-host-selects-an-empty-box",
+        "math.count-equiprobable-galton-board-paths-that-merge-in-the-same-bin",
+        "math.recover-category-counts-from-normalized-stacked-bars-only-with-group-totals",
+        "math.invert-an-empirical-mean-response-line-with-units-and-a-calibration-range"
+      ],
+      "new_questions": 78,
+      "new_links": 8,
+      "http_requests": 1935,
+      "sessions_resumed": 171,
+      "glossary_printed_page": 147,
+      "glossary_terms": 28
+    },
+    "junior_history": {
+      "volume": "八年级上册",
+      "index": "content/textbooks/history-junior.md#八年级上册细分知识点",
+      "pdf": "https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998",
+      "sha256": "c39754670f25f722fcecb887003248953cfdd32745b87df4e236b944683fbcaf",
+      "pdf_page_offset": 5,
+      "registered_topics": 110,
+      "with_book_specific_practice": 110,
+      "page_activities": 112,
+      "added_activities": 76,
+      "new_topics": [
+        "history.distinguish-an-editorial-an-indictment-and-a-judgment-in-the-subao-case",
+        "history.date-the-event-the-writing-and-the-first-performance-of-a-commemorative-work",
+        "history.label-and-source-relations-in-an-interdisciplinary-history-concept-map"
+      ],
+      "new_questions": 6,
+      "new_links": 6,
+      "http_requests": 875,
+      "sessions_resumed": 76
+    },
+    "priority_subjects": {
+      "topics": 7778,
+      "diagnostic_questions": 95663,
+      "linked_topics": 7778,
+      "with_page_reference": 7767,
+      "with_page_anchored_practice": 4399,
+      "still_without_page_pair": {
+        "英语": 0,
+        "数学": 1374,
+        "语文": 0,
+        "物理": 367,
+        "化学": 220,
+        "生物": 367,
+        "历史": 664,
+        "地理": 387,
+        "道德与法治": 0
+      }
+    },
+    "catalog": {
+      "topics": 23713,
+      "diagnostic_questions": 128543,
+      "links": 33180,
+      "cross_subject_links": 5118,
+      "weakly_connected_components": 1
+    },
+    "verification": {
+      "rust_tests_passed": 180,
+      "cargo_fmt_check": true,
+      "cargo_clippy_warnings_as_errors": true,
+      "catalog_check": true,
+      "coverage_enforce": true,
+      "book_activities_checked_in_edge": 247,
+      "graded_answers_in_edge": 494,
+      "nine_subjects_http_requests": 95
+    },
+    "next_book_inventories": [
+      {
+        "subject": "history",
+        "volume": "八年级下册",
+        "edition": "统编版",
+        "pdf": "https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac",
+        "sha256": "25291c68632939976a0554c6f5739af8ae814ba4e1c5454186f7066c435247a5",
+        "registered": 104,
+        "pending": 67,
+        "observed_pdf_page_offsets": {
+          "5": 144
+        }
+      }
+    ]
+  },
   "next_focus": {
-    "subject": "初中六册道德与法治的 67 课均已逐课选练。按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治各课的细分概念和专项选题，补生物 11 个在库点的原页，继续核对地理教材附录、节内活动与其他版本的细分概念。核对人教版高中化学节内探究、研究与实践及其他教材版本，同时核对高中生物《生物技术与工程》其余 7 节，人教 A 版高中数学五册的 73 个编号小节均有固定题组，18 章各有三项复习活动，接续其他章末题型及建模、探究和阅读。统编历史六册 134 课、13 项学史方法与 15 页大事年表均有固定题组。按九科清单继续补课内细分内容，英语 1,137 个、语文 783 个和道德与法治 254 个在库点已有同页题组，数学剩 1,505 个、历史剩 737 个在库点待配。数学必修第一册的 270 个在库点均已有同页题组；必修第二册248个在库点也均已配本册题组。选择性必修第一册174个在库点和统编七上历史83个在库点均已配齐本册题组。数学选择性必修第二册108个在库点和统编七下历史103个在库点已配齐本册题组。下一册已据原书及现有记录核得：数学选择性必修第三册136个、统编八上历史73个在库点待配。继续核对高中物理六册的其他章末题型、实验扩展与节内细分知识点。",
+    "subject": "初中六册道德与法治的 67 课均已逐课选练。按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治各课的细分概念和专项选题，补生物 11 个在库点的原页，继续核对地理教材附录、节内活动与其他版本的细分概念。核对人教版高中化学节内探究、研究与实践及其他教材版本，同时核对高中生物《生物技术与工程》其余 7 节，人教 A 版高中数学五册的 73 个编号小节均有固定题组，18 章各有三项复习活动，接续其他章末题型及建模、探究和阅读。统编历史六册 134 课、13 项学史方法与 15 页大事年表均有固定题组。按九科清单继续补课内细分内容，英语 1,137 个、语文 783 个和道德与法治 254 个在库点已有同页题组，数学剩 1,374 个、历史剩 664 个在库点待配。数学必修第一册的 270 个在库点均已有同页题组；必修第二册248个在库点也均已配本册题组。选择性必修第一册174个在库点和统编七上历史83个在库点均已配齐本册题组。数学选择性必修第二册108个在库点和统编七下历史103个在库点已配齐本册题组。数学选择性必修第三册157个在库点、统编八上历史110个在库点均已配齐。高中数学人教A版五册的957个知识点册次均已配本册原页题组。继续初中数学与物理、地理等优先学科；统编八下历史还有67个本册在库点待配。继续核对高中物理六册的其他章末题型、实验扩展与节内细分知识点。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 600 个在库知识点均有原页定位，九科剩余 11 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

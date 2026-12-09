@@ -8,8 +8,10 @@
 | [必修 第二册](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=6) | 19 | 19 | 0 | 248 | 248 | 0 |
 | [选择性必修 第一册](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=5) | 12 | 12 | 0 | 174 | 174 | 0 |
 | [选择性必修 第二册](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=5) | 7 | 7 | 0 | 108 | 108 | 0 |
-| [选择性必修 第三册](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=5) | 11 | 11 | 0 | 153 | 17 | 136 |
-| 合计 | 73 | 73 | 0 | 953 | 817 | 136 |
+| [选择性必修 第三册](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=5) | 11 | 11 | 0 | 157 | 157 | 0 |
+| 合计 | 73 | 73 | 0 | 957 | 957 | 0 |
+
+五册合计有 1,158 个教材原页选练入口。选择性必修第三册的 157 个在库点均已配齐，含三章小结、两个数学活动及 28 条册末索引。 [本册 191 个入口](math-senior-pep-a-selective-third-volume.md)
 
 选择性必修第二册的数列、导数和中英文索引已逐项配题。 [本册 125 个选练入口](math-senior-pep-a-selective-second-volume.md)
 

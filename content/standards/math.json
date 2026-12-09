@@ -19107,14 +19107,17 @@
       "section": "选择性必修 · 主题三 概率与统计 · 2 概率（1）随机事件的条件概率④ · 贝叶斯公式（选学）（第 46 页）",
       "outcome": "已知观察结果后，按全部产生它的路径更新来源权重。",
       "topics": [
-        "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths"
+        "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths",
+        "math.condition-a-prize-switch-on-how-the-host-selects-an-empty-box"
       ],
       "questions": [
         "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths.q1",
         "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths.q3",
         "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths.q4",
         "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths.q5",
-        "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths.pep-a-review-2-10c-transfer"
+        "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths.pep-a-review-2-10c-transfer",
+        "math.condition-a-prize-switch-on-how-the-host-selects-an-empty-box.pep-s3-reveal-rule-basic",
+        "math.condition-a-prize-switch-on-how-the-host-selects-an-empty-box.pep-s3-reveal-rule-transfer"
       ]
     },
     {
@@ -19164,7 +19167,8 @@
         "math.rv-choose-a-short-complement-sum-for-a-binomial-tail-and-check-the-threshold",
         "math.rv-derive-binomial-mean-and-variance-from-the-sum-of-independent-indicators",
         "math.rv-derive-the-exact-binomial-mass-from-success-position-count-and-a-common-path-probability",
-        "math.rv-represent-one-bernoulli-trial-by-a-zero-one-indicator-and-read-its-mean-and-variance"
+        "math.rv-represent-one-bernoulli-trial-by-a-zero-one-indicator-and-read-its-mean-and-variance",
+        "math.count-equiprobable-galton-board-paths-that-merge-in-the-same-bin"
       ],
       "questions": [
         "math.rv-derive-the-exact-binomial-mass-from-success-position-count-and-a-common-path-probability.q1",
@@ -19183,7 +19187,9 @@
         "math.rv-choose-a-short-complement-sum-for-a-binomial-tail-and-check-the-threshold.q3",
         "math.rv-choose-a-short-complement-sum-for-a-binomial-tail-and-check-the-threshold.q4",
         "math.rv-derive-binomial-mean-and-variance-from-the-sum-of-independent-indicators.q3",
-        "math.rv-derive-binomial-mean-and-variance-from-the-sum-of-independent-indicators.q4"
+        "math.rv-derive-binomial-mean-and-variance-from-the-sum-of-independent-indicators.q4",
+        "math.count-equiprobable-galton-board-paths-that-merge-in-the-same-bin.pep-s3-peg-paths-basic",
+        "math.count-equiprobable-galton-board-paths-that-merge-in-the-same-bin.pep-s3-peg-paths-transfer"
       ]
     },
     {
@@ -19389,12 +19395,15 @@
       "section": "选择性必修 · 主题三 概率与统计 · 3 统计（2）一元线性回归模型②（第 47 页）",
       "outcome": "代入经验线前同时检查输入范围和适用对象。",
       "topics": [
-        "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population"
+        "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population",
+        "math.invert-an-empirical-mean-response-line-with-units-and-a-calibration-range"
       ],
       "questions": [
         "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population.q1",
         "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population.q2",
-        "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population.q4"
+        "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population.q4",
+        "math.invert-an-empirical-mean-response-line-with-units-and-a-calibration-range.pep-s3-inverse-target-basic",
+        "math.invert-an-empirical-mean-response-line-with-units-and-a-calibration-range.pep-s3-inverse-target-transfer"
       ]
     },
     {
@@ -19404,7 +19413,8 @@
         "math.paired-check-tabulation-margins-and-detect-duplicated-or-inconsistent-counting-units-before-analysis",
         "math.paired-compare-group-specific-rates-in-a-contingency-table-using-the-correct-marginal-denominators",
         "math.paired-construct-a-two-by-two-contingency-table-with-one-cell-per-complete-categorical-observation",
-        "math.paired-distinguish-describing-a-complete-population-table-from-testing-a-sampled-population-hypothesis"
+        "math.paired-distinguish-describing-a-complete-population-table-from-testing-a-sampled-population-hypothesis",
+        "math.recover-category-counts-from-normalized-stacked-bars-only-with-group-totals"
       ],
       "questions": [
         "math.paired-construct-a-two-by-two-contingency-table-with-one-cell-per-complete-categorical-observation.q1",
@@ -19424,7 +19434,9 @@
         "math.paired-distinguish-describing-a-complete-population-table-from-testing-a-sampled-population-hypothesis.q2",
         "math.paired-distinguish-describing-a-complete-population-table-from-testing-a-sampled-population-hypothesis.q3",
         "math.paired-distinguish-describing-a-complete-population-table-from-testing-a-sampled-population-hypothesis.q4",
-        "math.paired-construct-a-two-by-two-contingency-table-with-one-cell-per-complete-categorical-observation.pep-a-book-section-transfer"
+        "math.paired-construct-a-two-by-two-contingency-table-with-one-cell-per-complete-categorical-observation.pep-a-book-section-transfer",
+        "math.recover-category-counts-from-normalized-stacked-bars-only-with-group-totals.pep-s3-stacked-bars-basic",
+        "math.recover-category-counts-from-normalized-stacked-bars-only-with-group-totals.pep-s3-stacked-bars-transfer"
       ]
     },
     {

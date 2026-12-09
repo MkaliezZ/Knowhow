@@ -1621,6 +1621,20 @@ mod tests {
                 "d5b610a4-f7ff-4212-9749-6bebac05ee0f",
                 103,
             ),
+            (
+                "数学",
+                "人教A版",
+                "选择性必修 第三册",
+                "ffaba6c3-497d-47b0-b91a-784f43625507",
+                157,
+            ),
+            (
+                "历史",
+                "统编版",
+                "八年级上册",
+                "c1becbb7-300c-4ded-9310-f4444788b998",
+                110,
+            ),
         ] {
             let prefix = format!("https://jks-ai.bdfz.net/pdf/{pdf_id}#page=");
             let mut registered = 0;
@@ -1681,6 +1695,14 @@ mod tests {
                 105,
                 110,
                 14,
+            ),
+            (
+                "选择性必修 第三册",
+                "ffaba6c3-497d-47b0-b91a-784f43625507",
+                11,
+                147,
+                152,
+                28,
             ),
         ] {
             let reference = format!("https://jks-ai.bdfz.net/pdf/{book_id}#page={pdf_page}");

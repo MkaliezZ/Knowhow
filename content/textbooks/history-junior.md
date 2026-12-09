@@ -2,13 +2,13 @@
 
 在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
 
-六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。340 项活动共使用 667 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。416 项活动共使用 819 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
 
 | 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 | 本册在库点 | 已配本册题组 | 待配知识点 |
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
 | [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 84 | 83 | 83 | 0 |
 | [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 104 | 103 | 103 | 0 |
-| [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 36 | 107 | 34 | 73 |
+| [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 112 | 110 | 110 | 0 |
 | [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 40 | 104 | 37 | 67 |
 | [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 39 | 110 | 37 | 73 |
 | [九年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=b21d337a-5bd5-4753-a515-013eb789656c&contentType=assets_document&subCatalog=tchMaterial) | 23 | 0 | 109–110 | 37 | 127 | 34 | 93 |
@@ -173,6 +173,45 @@
 | 如何从历史图像中获取信息 | [从历史图像中区分画面线索与图像制作目的（第 136 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=141) |
 | 如何从重大历史题材影视剧中获取信息 | [用档案核对历史题材影视中的叙事与细节（第 137 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=142) |
 | 附录 · 中国近现代史大事年表（上） | [对照1858年和1860年条约及其权限变化（第 138 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=143) · [读懂年表共用的年份栏，保留同年事件先后待查（第 139 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=144) · [结合政党文件识别第二次国共合作正式形成（第 140 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) |
+
+### 八年级上册细分知识点
+
+全册 110 个在库知识点均有本册原页题组，共 112 个入口。这批新增的 76 个入口列在下表。第 51 页用刊文和案件文书分别核对《苏报》案的发表与判决，第 93 页分开标注《长征组歌》所述经历、歌词创作和首演时间，第 134 页的活动练习为历史知识图谱的每条关系注明证据。编年活动可从印刷第 138–140 页的年表进入。
+
+| 教材栏目 | 活动及印刷页 |
+| --- | --- |
+| 第1课 鸦片战争 | [用贸易和民生材料区分正常通商与鸦片走私（4）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=9) · [用多条史料区分事件导火索和较长时期矛盾（5）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=10) · [从《南京条约》条款说明主权受到的损害（8）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=13) |
+| 第1课 鸦片战争 | [比较后续不平等条约怎样扩大外来特权（8）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=13) · [区分魏源介绍外部世界与主张学习技术（9）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=14) · [用政治与经济证据解释近代社会性质变化的开端（9）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=14) |
+| 第2课 第二次鸦片战争 | [区分第二次鸦片战争的扩张要求与出兵借口（10）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=15) · [用条约与分区地图辨认俄国侵占中国北方领土（13）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=18) · [用分期文书理解葡萄牙逐步侵占澳门（14）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=19) |
+| 第3课 太平天国运动 | [用时序与地域解释太平天国运动的兴起和发展（15）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=20) · [把天京事变和太平天国失败区分为两个阶段（18）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=23) |
+| 第4课 洋务运动和边疆危机 | [比较洋务运动军事与民用工业的作用（23）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=28) · [定位1874年日本侵台与交涉结果（24）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=29) · [用产出与政策目标评价洋务运动的成效和局限（24）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=29) |
+| 第5课 甲午中日战争与列强瓜分中国狂潮 | [用朝鲜局势和战争时序理解甲午中日战争（29）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=34) · [用企业资料认识张謇与近代民族工业（32）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=37) · [辨认租借地、势力范围和“门户开放”的不同含义（32）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=37) |
+| 第5课 甲午中日战争与列强瓜分中国狂潮 | [用地方材料认识1895年台湾人民反抗日本侵占（33）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=38) |
+| 第7课 义和团运动和八国联军侵华 | [在历史语境中辨认义和团的反帝行动和局限（39）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=44) · [区分清末新政措施与预备立宪（43）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=48) |
+| 第8课 中国同盟会 | [定位孙中山从早期探求到创立兴中会的历程（46）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=51) · [用报刊和小册子理解晚清革命思想的传播（47）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=52) · [把民族、民权、民生与同盟会的历史主张对应起来（48）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=53) |
+| 第8课 中国同盟会 | [用《苏报》原刊和案件文书分别核查报刊主张与审判结果（51）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=56) |
+| 第9课 辛亥革命 | [用保路运动与各省响应解释武昌起义的背景（52）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=57) · [分层说明辛亥革命的历史贡献与未竟任务（55）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=60) · [用政治时序解释袁世凯掌权与二次革命（56）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=61) |
+| 第9课 辛亥革命 | [用民国报刊的订阅、广告与传阅材料认识日常生活变化（56）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=61) |
+| 第10课 帝制复辟与军阀割据 | [区分日本提出“二十一条”与交涉后的结果（58）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=63) · [读分期地图解释北洋军阀分化和地方割据（60）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=65) · [从市场变化解释一战期间民族工业的短暂发展（61）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=66) |
+| 第10课 帝制复辟与军阀割据 | [用护法运动说明约法与国会之争（61）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=66) |
+| 第11课 五四运动 | [从刊物与校园辨认新文化运动的兴起（64）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=69) · [用城市和参与者变化梳理五四运动的扩大（68）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=73) · [从社会参与和思想传播理解五四运动的意义（69）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=74) |
+| 第12课 中国共产党诞生 | [用早期建党史料理解伟大建党精神的历史依据（73）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=78) · [从京汉铁路工人运动认识早期工运的发展与挫折（74）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=79) · [用中共二大纲领区分近期目标与长期目标（74）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=79) |
+| 第13课 国共合作与北伐战争 | [辨认黄埔军校与广州国民政府的组织职能（79）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=84) · [区分南京国民政府的政治性质与形式上的统一（82）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=87) |
+| 第14课 毛泽东开辟井冈山道路 | [用古田会议决议理解人民军队的组织建设（86）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=91) · [从土地、地方政权和组织发展解释农村革命根据地（87）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=92) |
+| 第15课 中国工农红军长征与遵义会议 | [从根据地危机解释中央红军开始战略转移（89）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=94) · [用分期地图区分中央红军到陕北及三大主力会师（92）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=97) · [区分《长征组歌》所述经历、歌词创作与首演的年代（93）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=98) |
+| 第16课 从九一八事变到西安事变 | [用东北和上海的不同记录理解局部抗战（97）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=102) · [以西安事变的发生与和平解决理解合作转折（99）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=104) · [用华北危机和一二九运动理解抗日救亡的扩大（99）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=104) |
+| 第17课 七七事变与全民族抗战 | [用淞沪会战与内迁记录解释战局对社会的影响（103）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=108) · [用多来源史料认识南京大屠杀及其纪念（105）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=110) |
+| 第18课 全民族抗战中的正面战场和敌后战场 | [将中国战场放进世界反法西斯战争的多区域框架（111）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=116) |
+| 第19课 抗日战争的胜利 | [用抗日根据地政务与生产记录理解抗战基础（114）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=119) · [用多层证据说明抗战胜利的原因与影响（116）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=121) · [用多项外交文书辨认日本投降与台湾光复（116）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=121) |
+| 第19课 抗日战争的胜利 | [用战时家庭与救护记录解释抗战精神的具体体现（117）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=122) |
+| 第20课 国民党挑起内战 | [用延安撤离与陕北文件区分城市易手和工作连续（123）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=128) · [并读战局与学生运动材料，认识内战中的防御和社会反应（125）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=130) |
+| 第21课 人民解放战争的胜利 | [综合战局、民众参与和政治经济材料解释解放战争胜利（130）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=135) · [用七届二中全会和解放战争结果说明工作重心的转向（131）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=136) |
+| 第22课 活动课 探寻红色文化的历史基因 | [给历史知识图谱的连线写明关系和出处（134）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=139) · [编写带有史料说明的历史短剧场景（134）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=139) |
+| 附录 中国近现代史大事年表（上） | [区分中法战争的地区战况与最后议约（138）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=143) · [区分收复新疆、伊犁交涉和新疆建省（138）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=143) · [按战争、抗争与议约顺序定位第一次鸦片战争（138）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=143) |
+| 附录 中国近现代史大事年表（上） | [按时空辨认武昌起义前的革命实践与社会反响（138）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=143) · [从起义、三湾改编和会师分辨井冈山道路的起点（139）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=144) · [用地图与社会记录解释北伐进展和国民革命动员（139）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=144) |
+| 附录 中国近现代史大事年表（上） | [辨认国民革命失败与南京国民政府建立的时序（139）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=144) · [利用局部冲突与全面进攻材料定位全面内战爆发（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) · [把渡江战役、南京解放与新中国成立分别定位（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) |
+| 附录 中国近现代史大事年表（上） | [比较七七事变与九一八事变标志的抗战阶段（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) · [用1947年史事辨认人民解放军转入战略进攻（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) · [用主张与实践解释中国共产党在全民族抗战中的作用（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) |
+| 附录 中国近现代史大事年表（上） | [用区域与时间比较辽沈、淮海和平津战役（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) · [用根据地与战事材料识别敌后战场的形成（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) · [给正面战场的主要会战和抗战阶段定位（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) |
 
 ## 八年级下册
 
