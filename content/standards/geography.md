@@ -1,8 +1,10 @@
 # 地理课程与教材
 
-高三地理的 23 项调查与公共资料选练覆盖 20 个知识点，包括城乡分层抽样、水质断面选择和两类地图界线。644 个地理知识点中，630 个已配同页基础与迁移题，14 个待补。 [调查、环境与公共资料逐页选练](../textbooks/geography-senior-surveys-and-environment.md)
+高三地理的 23 项调查与公共资料选练覆盖 20 个知识点，包括城乡分层抽样、水质断面选择和两类地图界线。644 个地理知识点中，643 个已配同页基础与迁移题，1 个待补。 [调查、环境与公共资料逐页选练](../textbooks/geography-senior-surveys-and-environment.md)
 
 高中地理另有 11 项地图软件和配准案例练习，可练习区分无数据和数值零、使用独立检查点核查偏移。气象与环境资料新增 6 项，分别注明机构、统计时段和适用范围。 [地图软件与历史地图](../textbooks/geography-senior-gis-page-practice.md) · [气象与环境资料](../textbooks/geography-senior-surveys-and-environment.md)
+
+自然地理与观测资料补入 13 个原页活动，公共地理补入 10 个原页活动。当前余下的微沟地貌成因题还需同址跨期资料。西北农林科技大学团队记录了模型坡面在六场模拟降雨中的细沟演变，可用于辨认形成顺序。若要解释野外某个堆积带的来历，还需把实地沟道、出口和前后影像对齐。 [自然地理与观测资料](../textbooks/geography-senior-observation-and-map-reading.md) · [公共地理案例](../textbooks/geography-senior-public-cases.md) · [模型坡面细沟演变研究](https://www.aeeisp.com/nygcxb/cn/article/pdf/preview/10.11975/j.issn.1002-6819.2019.09.014.pdf#page=1)
 
 《自然灾害与防治》《环境保护》《地理信息技术应用》三册历史选修教材的 43 节共配 54 项活动。《当代国际政治与经济》四个单元另配 11 项跨学科活动。 [四册逐页选练](../textbooks/geography-senior-historical-electives.md)
 
@@ -28,7 +30,7 @@
 
 八下地理登记的 41 个知识点已全部配齐本册原页题组。第 25 页用同年度人口和粮食产量占全国的比重估算相对人均产量。比较实际外销量时需另查调运、消费和库存数据。 [八下地理逐页选练](../textbooks/geography-junior-pep-eight-lower.md)
 
-地理收录 644 个知识点和 2,605 道诊断题。2,459 道题直接关联课标条目，其余 146 道用于专题练习。题目详情列出所用教材、章节、页码和原始案例。
+地理收录 644 个知识点和 2,624 道诊断题。2,479 道题直接关联课标条目，其余 145 道用于专题练习。题目详情列出所用教材、章节、页码和原始案例。
 
 人教版七年级上册的 57 个在库知识点已各自对齐本册书页和具体题组。 [六章逐项入口](../textbooks/geography-junior-pep-seven-upper.md)
 

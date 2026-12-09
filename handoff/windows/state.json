@@ -19004,8 +19004,150 @@
       "content/standards/biology.md#史料阅读与人道教育"
     ]
   },
+  "geography_observation_and_grade_four_information_technology": {
+    "recorded_on": "2026-12-09",
+    "baseline_commit": "e1e1a8c92e8f9dabfe48eaf47edbda42c6a95a79",
+    "catalog": {
+      "topics": 24025,
+      "questions": 129941,
+      "diagnostic_questions": 129925,
+      "diagnostic_topics": 23961,
+      "links": 33737,
+      "cross_subject_links": 5219,
+      "paired_diagnostic_topics": 22083,
+      "unpaired_diagnostic_topics": 1878
+    },
+    "changes": {
+      "topics": 0,
+      "questions": 49,
+      "diagnostic_questions": 49,
+      "diagnostic_topics": 0,
+      "links": 0,
+      "cross_subject_links": 0,
+      "paired_diagnostic_topics": 37,
+      "unpaired_diagnostic_topics": -37
+    },
+    "activities": {
+      "地理": 23,
+      "信息科技": 30
+    },
+    "source_groups": 22,
+    "distinct_activity_questions": 106,
+    "old_topics_with_first_anchored_pair": {
+      "地理": 13,
+      "信息科技": 24
+    },
+    "registry_coverage": {
+      "priority_subjects": {
+        "topics": 8082,
+        "paired": 8062,
+        "unpaired": {
+          "英语": 0,
+          "数学": 0,
+          "语文": 0,
+          "物理": 0,
+          "化学": 0,
+          "生物": 19,
+          "历史": 0,
+          "地理": 1,
+          "道德与法治": 0
+        }
+      },
+      "other_subjects_unpaired": {
+        "科学": 337,
+        "信息科技": 314,
+        "体育与健康": 486,
+        "艺术": 549,
+        "思想政治": 29,
+        "劳动": 47,
+        "技术与工程": 59,
+        "综合实践活动": 37
+      }
+    },
+    "remaining_geography": "同一位置的微沟、出口沉积与可配准的前后影像仍待核对。",
+    "grade4_information_technology": {
+      "guide": "数据与编码",
+      "units": 6,
+      "numbered_lessons": 30,
+      "strict_activities": 30,
+      "original_lesson_aliases": 30,
+      "topics": 24,
+      "distinct_questions": 60,
+      "source_pages_in_platform_resource": 124,
+      "index": "content/textbooks/information-technology-grade4-guide.md"
+    },
+    "source_page_corrections": [
+      {
+        "source": "OpenStax Astronomy 2e 图 29.21 与表 29.2",
+        "printed_page": 1007,
+        "file_page": 1022
+      },
+      {
+        "source": "美国环保署 Watershed Academy 氮循环图 32",
+        "printed_page": 27,
+        "file_page": 27
+      }
+    ],
+    "verification": {
+      "binary_sha256": "163c98d98d17066adc238b3dcd56f26511a3678d3621b1ed5abe90243e890d3b",
+      "rust_tests": 189,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "acyclic": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "activity_replay": {
+        "http_requests": 867,
+        "interrupted": 53,
+        "edges": 0,
+        "activities": 53,
+        "correct_grades": 212,
+        "incorrect_grades_with_feedback": 106,
+        "completed_corrected_retries": 53,
+        "resumed_after_restart": 53,
+        "browser_graded": 106,
+        "browser_incorrect": 53,
+        "browser_history_resumed": 53,
+        "separate_platform_and_direct_url": 39,
+        "sole_direct_url": 14
+      },
+      "legacy_replay": {
+        "http_requests": 195,
+        "interrupted": 12,
+        "edges": 1,
+        "activities": 12,
+        "correct_grades": 48,
+        "incorrect_grades_with_feedback": 24,
+        "completed_corrected_retries": 12,
+        "resumed_after_restart": 12,
+        "browser_graded": 24,
+        "browser_incorrect": 12,
+        "browser_history_resumed": 12,
+        "separate_platform_and_direct_url": 10,
+        "sole_direct_url": 2
+      },
+      "information_technology_lesson_replay": {
+        "information_technology_original_lessons": 30,
+        "total_http": 444,
+        "diagnosis_sessions": 94,
+        "answered": 222,
+        "candidate_preservation": true
+      },
+      "representative_subject_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 91
+      }
+    },
+    "indexes": [
+      "content/textbooks/geography-senior-observation-and-map-reading.md",
+      "content/textbooks/geography-senior-public-cases.md",
+      "content/standards/STATUS.md"
+    ]
+  },
   "next_focus": {
-    "subject": "九门优先学科登记 8,082 个知识点，其中 8,049 个已有同一原页的基础题和迁移题。余下 33 个均在高中，地理 14 个、生物 19 个。其余八门普通学科还有 1,882 个在库点待配。继续核对各册尚未建档的课内栏目，其余小语种放在最后。",
+    "subject": "九门优先学科登记 8,082 个知识点，其中 8,062 个可从同一原页完成基础题和迁移题。尚有高中地理 1 个、高中生物 19 个待配。其余八门普通学科还有 1,858 个在库点待配。后续继续核对课内细分内容和课堂表现，小语种排在普通学科之后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

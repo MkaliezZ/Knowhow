@@ -76,6 +76,47 @@
 | 第29课 生成式人工智能 | [第116–119页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/117.jpg) | `it.refine-a-generation-request-and-check-the-result`<br>按受众、用途或呈现形式修改要求，并依据原任务检查输出。 | 围绕同一创作任务保留首轮要求与结果，再改一处关键信息并生成第二版。让同伴逐项核对目标和作品，标出仍须改动之处。 |
 | 第30课 应对智能新挑战 | [第120–122页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/121.jpg) | `it.refine-a-generation-request-and-check-the-result`<br>`it.check-a-live-caption-against-the-original-speech`<br>据任务检查输出，用原材料核验自动生成的信息。 | 用教师提供的生成结果标出答非所问、作者归属或算术等可疑处。分别查原作品或独立验算，记录原说法、查证依据、修正和适用的分享范围。 |
 
+## 按原页练习
+
+在学生页选择“信息科技 → 小学 → 四年级 → 义务教育信息科技教学指南（国家平台）→ 四年级全一册 · 数据与编码”。选择完整课名可查看本课已登记的知识点，选择“课名 · 学习任务”可练习表中指定的基础题和迁移题。
+
+全册 6 个单元、30 个编号课次各有一组练习，覆盖 24 个知识点、60 道不同的题。表中页码可直接打开国家平台本次发布的原始页图；课次范围与课堂作品要求见上方逐课索引。
+
+| 课次 | 原页学习任务 | 指南印刷页 |
+| --- | --- | ---: |
+| 第1课 数据宝藏在身边 | 从生活记录读出数字的含义 | [第 10 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/11.jpg) |
+| 第2课 获取数据有方法 | 选择能回答本地气温问题的数据来源 | [第 14 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/15.jpg) |
+| 第3课 寻找可靠数据源 | 核对数据发布者、地点和日期 | [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/18.jpg) |
+| 第4课 记录数据讲诀窍 | 把气温记录整理成可比较的表格 | [第 20 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/21.jpg) |
+| 第5课 数据价值巧发现 | 追踪网上购票依赖的数据和改变的步骤 | [第 22 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/23.jpg) |
+| 第6课 古往今来话编码 | 用共同约定解释同一符号 | [第 28 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/29.jpg) |
+| 第7课 数据编码随处见 | 区分商品种类编号和单件编号 | [第 32 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/33.jpg) |
+| 第8课 编码管理我知道 | 区分图书出版信息与馆藏副本 | [第 35 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/36.jpg) |
+| 第9课 二维码伴我生活 | 观察图码损伤对可读性的影响 | [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/39.jpg) |
+| 第10课 数据错误及时验 | 比较校验结果与按规则重算的结果 | [第 42 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/43.jpg) |
+| 第11课 嘀嘀嗒嗒的秘密 | 按同一代码表编码、分隔和解读 | [第 47 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/48.jpg) |
+| 第12课 二值的黑白图像 | 把黑白格编码后按原约定复原 | [第 50 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/51.jpg) |
+| 第13课 多彩的数字世界 | 用定长色码描述每个像素 | [第 53 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/54.jpg) |
+| 第14课 编码也能动起来 | 用动作代码描述并重放移动路线 | [第 57 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/58.jpg) |
+| 第15课 自定编码讲规则 | 按学号设计条件检验编码容量 | [第 60 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/61.jpg) |
+| 第16课 数据管理与编码 | 用稳定编号把一条记录与其资料对上 | [第 68 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/69.jpg) |
+| 第17课 查找筛选讲效率 | 按字段条件筛出符合要求的记录 | [第 70 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/71.jpg) |
+| 第18课 排序计算有方法 | 按指定范围计算一组记录的平均值 | [第 73 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/74.jpg) |
+| 第19课 数据安全意识强 | 识别超出约定用途的个人数据使用 | [第 75 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/76.jpg) |
+| 第20课 保护数据小妙招 | 用独立备份保留可恢复的记录 | [第 79 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/80.jpg) |
+| 第21课 展现数量的关系 | 用饼形图表达同一总体的构成 | [第 87 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/88.jpg) |
+| 第22课 探寻趋势与规律 | 按时间顺序区分总体趋势与局部回落 | [第 89 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/90.jpg) |
+| 第23课 挑战多角度比拼 | 在共同评分尺度上阅读雷达图各轴 | [第 93 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/94.jpg) |
+| 第24课 抽取文本汇词云 | 回到词频记录解释词云字号 | [第 97 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/98.jpg) |
+| 第25课 知识图谱来帮忙 | 从文本证据抽取节点与带含义的关系 | [第 100 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/101.jpg) |
+| 第26课 用数据支撑观点 | 用图中的具体数值限定能够支持的比较 | [第 105 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/106.jpg) |
+| 第27课 数据点亮新生活 | 使交通数据对应实际路线服务 | [第 110 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/111.jpg) |
+| 第28课 大数据助力智能 | 将识别任务与有覆盖面的示例资料对应 | [第 114 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/115.jpg) |
+| 第29课 生成式人工智能 | 比较生成结果是否满足指令中的明确要求 | [第 118 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/119.jpg) |
+| 第30课 应对智能新挑战 | 依据可靠资料核查生成回答的出处 | [第 121 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/122.jpg) |
+
+例如，第 17 课使用包含边界值的气温记录练习筛选，第 24 课从词频表解释词云字号。课堂另留学生操作后的筛选表、词云及其原始词频记录，便于复核结果。
+
 ## 其他年级的国家平台入口
 
 国家平台列出的下列六册均为全一册。资源提供者为人民教育出版社，上线时间为 2024 年 8 月。此处的其他年级链接用于查找对应资源。
