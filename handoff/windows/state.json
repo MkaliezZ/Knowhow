@@ -17590,8 +17590,158 @@
       "all_edition_gaps": 21
     }
   },
+  "grade_four_lower_math_shared_activities": {
+    "recorded_on": "2026-12-09",
+    "topics": 23963,
+    "diagnostic_questions": 129473,
+    "links": 33612,
+    "cross_subject_links": 5196,
+    "weakly_connected_components": 1,
+    "isolated_topics": 0,
+    "diagnostic_topics": 23899,
+    "paired_diagnostic_topics": 21320,
+    "nine_priority": {
+      "registered": 8028,
+      "paired": 7768,
+      "remaining": {
+        "英语": 0,
+        "数学": 68,
+        "语文": 0,
+        "物理": 0,
+        "化学": 25,
+        "生物": 37,
+        "历史": 0,
+        "地理": 130,
+        "道德与法治": 0
+      }
+    },
+    "other_ordinary_without_pair": 2319,
+    "book": {
+      "resource": "aa00ab9d-b343-4542-b16d-9c3900b3444b",
+      "editions": [
+        "人教版（旧版）",
+        "人教版（2011课标）"
+      ],
+      "previous_registrations": [
+        34,
+        3
+      ],
+      "previous_distinct": 37,
+      "registered": 56,
+      "new_topics": [
+        "math.minimize-boat-hire-cost-with-spare-seats-and-whole-boats",
+        "math.reconstruct-a-cube-layout-by-cross-checking-three-views",
+        "math.combine-successive-subtractions-by-tracking-the-removed-total",
+        "math.write-decimal-placeholders-from-spoken-tenths-hundredths-thousandths",
+        "math.separate-an-exact-change-to-wan-or-yi-units-from-rounding",
+        "math.derive-quadrilateral-angle-sum-by-accounting-for-partition-angles",
+        "math.test-a-candidate-symmetry-axis-against-the-entire-pattern",
+        "math.measure-a-curved-grid-region-by-matching-cut-and-translated-boundaries",
+        "math.allocate-boundary-scores-to-exclusive-bar-chart-intervals",
+        "math.enumerate-three-dish-sets-once-before-testing-menu-constraints",
+        "math.account-for-both-gained-and-avoided-lost-points-in-a-score-swap",
+        "math.verify-a-reflected-and-translated-figure-using-a-moved-axis",
+        "math.convert-mixed-metric-measures-by-separating-whole-and-part",
+        "math.rank-round-by-round-decimal-scores-using-running-totals"
+      ],
+      "new_questions": 42,
+      "reused_from_other_books": 5,
+      "distinct_activities": 64,
+      "numbered_practice_pages": 54,
+      "unnumbered_supplements": [
+        1,
+        2
+      ],
+      "chapter_activities": {
+        "四则运算": 9,
+        "运算律": 6,
+        "小数的加法和减法": 3,
+        "平均数与条形统计图": 9,
+        "图形的运动（二）": 4,
+        "三角形": 7,
+        "小数的意义和性质": 7,
+        "观察物体（二）": 4,
+        "营养午餐": 3,
+        "数学广角——鸡兔同笼": 3,
+        "总复习": 7,
+        "附页1": 1,
+        "附页2": 1
+      },
+      "new_links": 24,
+      "cross_subject_links": 3,
+      "all_edition_gaps_closed": 14,
+      "closed_by_band": {
+        "小学": 14
+      }
+    },
+    "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aa00ab9d-b343-4542-b16d-9c3900b3444b&catalogType=tchMaterial&subCatalog=dzjc",
+    "numbered_page_to_image_offset": 5,
+    "unnumbered_supplement_images": [
+      118,
+      120
+    ],
+    "student_self_assessment_printed_page": 111,
+    "checks": {
+      "rust_release_tests": 187,
+      "coverage_enforced": true,
+      "fmt": true,
+      "clippy": true,
+      "acyclic": true,
+      "coverage_tables_checked": true,
+      "http_requests_by_book_name": {
+        "legacy": 770,
+        "standard2011": 770
+      },
+      "resumed_after_restart_per_name": 64,
+      "browser_graded_answers_per_name": 128,
+      "nine_priority_http": 47,
+      "other_eight_http": 50
+    },
+    "next_math": {
+      "four_upper": {
+        "pdf": "https://www.bairenciai.org/UpLoadFile/Files/2020/1/2/1548282607e4111fe-6.pdf",
+        "printed_to_file_offset": 4,
+        "printed_pages": [
+          78,
+          90
+        ],
+        "examples": [
+          "两位数除数的估商与乘回",
+          "商不变和余数的回验"
+        ]
+      },
+      "five_lower": {
+        "image_root": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/",
+        "printed_to_platform_offset": 5,
+        "printed_pages": [
+          30,
+          41
+        ],
+        "examples": [
+          "长方体和正方体体积",
+          "相同正方体拼接"
+        ]
+      }
+    },
+    "next_chemistry": {
+      "registered": 35,
+      "missing_across_all_editions": 12,
+      "standard_printed_pages": [
+        52,
+        53,
+        54,
+        55
+      ],
+      "standard_pdf_pages": [
+        55,
+        56,
+        57,
+        58
+      ]
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科已登记 8,014 个知识点，7,740 个配有同页基础题和迁移题。剩余 274 个，其中地理 130、数学 82、生物 37、化学 25。实验教材《旅游地理》5 章 12 节现有 43 个原页题组。下一批接续旧版四下数学（两个版本名下 37 个本册待配点，已取得 123 张平台图）、高中实验化学的数据判读、生物资料和《宇宙与地球》。其他八门普通学科仍有 2,319 个在库点缺同页题组。逐册核对未登记知识与活动，并连接图谱。其余小语种最后开发。",
+    "subject": "九科已登记 8,028 个知识点，7,768 个配有同页基础与迁移题，剩余 260 个。地理 130、数学 68、生物 37、化学 25。四下数学两个版本入口现共用 56 个点、64 组练习。先接续四上试商与商的变化、五下体积两项，合计小学数学最后 5 个在库缺口。接着完成高中实验化学数据判读、生物资料及地理《宇宙与地球》。其他八门普通学科还有 2,319 个在库点缺同页题组。继续逐册排查未登记知识与实际操作，补知识图谱，其余小语种最后开发。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

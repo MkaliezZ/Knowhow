@@ -2290,73 +2290,26 @@ mod tests {
     }
 
     #[test]
-    fn grade_six_lower_math_shares_printed_activities_between_the_two_catalog_names() {
+    fn primary_math_reprints_share_page_specific_practice_across_both_catalog_names() {
         let graph = Catalog::embedded().unwrap();
         let names = ["人教版（旧版）", "人教版（2011课标）"];
-        let image_root = "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/";
-        let mut units = std::collections::BTreeSet::new();
-        let mut registered_topics = 0;
-        for topic in graph.topics.values().filter(|t| t.subject == "数学") {
-            let mut registered = false;
-            let activities = names.map(|name| {
-                let mut rows = std::collections::BTreeMap::new();
-                for entry in topic
-                    .editions
-                    .iter()
-                    .filter(|e| e.name == name && e.volume == "六年级下册")
-                {
-                    registered = true;
-                    if entry.diagnostic_questions.is_empty() {
-                        continue;
-                    }
-                    let image: u16 = entry
-                        .reference
-                        .as_deref()
-                        .unwrap()
-                        .strip_prefix(image_root)
-                        .unwrap()
-                        .strip_suffix(".jpg")
-                        .unwrap()
-                        .parse()
-                        .unwrap();
-                    let printed = image.checked_sub(5).unwrap();
-                    assert!(
-                        entry
-                            .location
-                            .starts_with(&format!("印刷第 {printed} 页 · "))
-                    );
-                    assert_eq!(entry.grade, Some(6));
-                    assert!(entry.has_page_reference());
-                    let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
-                        panic!("原页题组须含基础和迁移两题 {}", topic.id);
-                    };
-                    for (id, kind) in [(basic, false), (transfer, true)] {
-                        let q = &graph.questions[id];
-                        assert_eq!(q.topic, topic.id);
-                        assert_eq!(q.transfer, kind);
-                        assert!(!q.preview);
-                    }
-                    units.insert(entry.unit.as_deref().unwrap());
-                    let previous = rows.insert(
-                        entry.chapter.as_deref().unwrap(),
-                        (printed, &entry.unit, basic, transfer),
-                    );
-                    assert!(previous.is_none(), "重复的页码选练入口 {}", topic.id);
-                }
-                rows
-            });
-            if registered {
-                assert!(!activities[0].is_empty(), "缺少本册原页题组 {}", topic.id);
-                assert_eq!(
-                    activities[0], activities[1],
-                    "两个册名给出了不同的题组 {}",
-                    topic.id
-                );
-                registered_topics += 1;
-            }
-        }
-        assert!(registered_topics >= 54);
-        for unit in [
+        let fourth_sections = [
+            (7, "四则运算"),
+            (18, "观察物体（二）"),
+            (22, "运算律"),
+            (37, "小数的意义和性质"),
+            (62, "三角形"),
+            (74, "小数的加法和减法"),
+            (84, "图形的运动（二）"),
+            (92, "平均数与条形统计图"),
+            (102, "营养午餐"),
+            (104, "数学广角——鸡兔同笼"),
+            (108, "总复习"),
+            (118, "附页1"),
+            (120, "附页2"),
+        ];
+        let fourth_units = fourth_sections.map(|(_, unit)| unit);
+        let sixth_units = [
             "负数",
             "百分数（二）",
             "生活与百分数",
@@ -2365,8 +2318,99 @@ mod tests {
             "自行车里的数学",
             "数学广角——鸽巢问题",
             "整理和复习",
+        ];
+        for (volume, grade, image_root, expected_units, min_topics) in [
+            (
+                "四年级下册",
+                4,
+                "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.t/zh-CN/1772437369798/transcode/image/",
+                &fourth_units[..],
+                56,
+            ),
+            (
+                "六年级下册",
+                6,
+                "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/",
+                &sixth_units[..],
+                54,
+            ),
         ] {
-            assert!(units.contains(unit), "缺少目录板块 {unit}");
+            let mut units = std::collections::BTreeSet::new();
+            let mut registered_topics = 0;
+            for topic in graph.topics.values().filter(|t| t.subject == "数学") {
+                let mut registered = false;
+                let activities = names.map(|name| {
+                    let mut rows = std::collections::BTreeMap::new();
+                    for entry in topic
+                        .editions
+                        .iter()
+                        .filter(|e| e.name == name && e.volume == volume)
+                    {
+                        registered = true;
+                        if entry.diagnostic_questions.is_empty() {
+                            continue;
+                        }
+                        let image: u16 = entry
+                            .reference
+                            .as_deref()
+                            .unwrap()
+                            .strip_prefix(image_root)
+                            .unwrap()
+                            .strip_suffix(".jpg")
+                            .unwrap()
+                            .parse()
+                            .unwrap();
+                        let label = match (grade, image) {
+                            (4, 118) => "附页1".to_string(),
+                            (4, 120) => "附页2".to_string(),
+                            _ => format!("印刷第 {} 页", image.checked_sub(5).unwrap()),
+                        };
+                        assert!(entry.location.starts_with(&format!("{label} · ")));
+                        assert_eq!(entry.grade, Some(grade));
+                        if grade == 4 {
+                            let (first_image, unit) = fourth_sections
+                                .iter()
+                                .rev()
+                                .find(|(n, _)| *n <= image)
+                                .unwrap();
+                            if image > 116 {
+                                assert_eq!(image, *first_image, "册末附页图号");
+                            }
+                            assert_eq!(entry.unit.as_deref(), Some(*unit));
+                        }
+                        assert!(entry.has_page_reference());
+                        let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
+                            panic!("原页题组须含基础和迁移两题 {}", topic.id);
+                        };
+                        for (id, kind) in [(basic, false), (transfer, true)] {
+                            let q = &graph.questions[id];
+                            assert_eq!(q.topic, topic.id);
+                            assert_eq!(q.transfer, kind);
+                            assert!(!q.preview);
+                        }
+                        units.insert(entry.unit.as_deref().unwrap());
+                        let previous = rows.insert(
+                            entry.chapter.as_deref().unwrap(),
+                            (image, &entry.unit, basic, transfer),
+                        );
+                        assert!(previous.is_none(), "重复的页码选练入口 {}", topic.id);
+                    }
+                    rows
+                });
+                if registered {
+                    assert!(!activities[0].is_empty(), "缺少本册原页题组 {}", topic.id);
+                    assert_eq!(
+                        activities[0], activities[1],
+                        "两个册名给出了不同的题组 {}",
+                        topic.id
+                    );
+                    registered_topics += 1;
+                }
+            }
+            assert!(registered_topics >= min_topics);
+            for &unit in expected_units {
+                assert!(units.contains(unit), "缺少目录板块 {unit}");
+            }
         }
     }
 
