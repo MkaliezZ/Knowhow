@@ -1718,6 +1718,42 @@ mod tests {
     }
 
     #[test]
+    fn civics_historical_fifth_grade_activities_keep_their_own_edition_and_pages() {
+        let graph = Catalog::embedded().unwrap();
+        for (chapter, printed) in [
+            ("第3课 主动拒绝烟酒与毒品", 25),
+            ("第5课 协商决定班级事务", 38),
+            ("第7课 中华民族一家亲", 60),
+            ("第9课 古代科技 耀我中华", 80),
+        ] {
+            let entry = graph
+                .topics
+                .values()
+                .filter(|t| t.subject == "道德与法治")
+                .flat_map(|t| &t.editions)
+                .find(|e| {
+                    e.name.contains("2019年版，历史教材补证")
+                        && e.grade == Some(5)
+                        && e.volume == "五年级上册"
+                        && e.unit.as_deref() == Some(chapter)
+                        && e.location.starts_with(&format!("印刷第 {printed} 页"))
+                        && e.diagnostic_questions.len() == 2
+                })
+                .unwrap();
+            assert!(
+                entry
+                    .reference
+                    .as_deref()
+                    .unwrap()
+                    .ends_with(&format!("#page={}", printed + 3))
+            );
+            let questions = &entry.diagnostic_questions;
+            assert!(!graph.questions[&questions[0]].transfer);
+            assert!(graph.questions[&questions[1]].transfer);
+        }
+    }
+
+    #[test]
     fn civics_textbook_lessons_offer_exercises_on_the_correct_printed_pages() {
         let graph = Catalog::embedded().unwrap();
         let books: &[(u8, &str, &str, usize, &[usize])] = &[
