@@ -17332,8 +17332,145 @@
       "all_edition_gaps": 22
     }
   },
+  "grade_one_upper_math_printed_activities": {
+    "recorded_on": "2026-12-09",
+    "topics": 23936,
+    "diagnostic_questions": 129402,
+    "links": 33568,
+    "cross_subject_links": 5189,
+    "weakly_connected_components": 1,
+    "isolated_topics": 0,
+    "diagnostic_topics": 23872,
+    "paired_diagnostic_topics": 21256,
+    "nine_priority": {
+      "registered": 8001,
+      "paired": 7704,
+      "remaining": {
+        "英语": 0,
+        "数学": 82,
+        "语文": 0,
+        "物理": 0,
+        "化学": 25,
+        "生物": 37,
+        "历史": 0,
+        "地理": 153,
+        "道德与法治": 0
+      }
+    },
+    "other_ordinary_without_pair": 2319,
+    "book": {
+      "resource": "c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc",
+      "registered_before": 25,
+      "previous_unpaired_all_editions": 13,
+      "new_topics": [
+        "math.balance-team-counts-before-comparing-a-tug-game",
+        "math.write-related-additions-and-subtractions-from-one-part-whole-picture",
+        "math.read-the-brace-and-question-mark-to-identify-whole-or-part",
+        "math.fit-cube-block-pieces-by-counting-and-checking-their-shapes",
+        "math.pair-small-collections-to-explain-the-alternation-of-odd-and-even",
+        "math.reconstruct-the-starting-collection-from-items-removed-and-left",
+        "math.reconstruct-queue-size-by-including-the-reporter-once",
+        "math.complete-a-number-grid-that-increases-by-one-in-two-directions",
+        "math.locate-equal-sums-on-an-addition-table-by-trading-one-between-addends",
+        "math.list-possible-totals-when-choosing-two-of-three-distinct-boxes"
+      ],
+      "reused_from_other_books": 7,
+      "registered": 42,
+      "distinct_activities": 56,
+      "distinct_pages": 47,
+      "new_questions": 60,
+      "new_links": 18,
+      "cross_subject_links": 3,
+      "chapter_activities": {
+        "6～10的认识和加、减法": 10,
+        "数学游戏": 5,
+        "5以内数的认识和加、减法": 12,
+        "20以内的进位加法": 7,
+        "11～20的认识": 9,
+        "认识立体图形": 5,
+        "复习与关联": 8
+      },
+      "closed_all_edition_gaps": 13
+    },
+    "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc&catalogType=tchMaterial&subCatalog=dzjc",
+    "printed_page_to_image_offset": 5,
+    "checks": {
+      "rust_release_tests": 187,
+      "fmt": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "acyclic": true,
+      "coverage_tables_checked": true,
+      "http_requests": 664,
+      "resumed_after_restart": 56,
+      "browser_graded_answers": 112,
+      "nine_priority_http": 47,
+      "other_eight_http": 50
+    },
+    "next_math": {
+      "edition": "人教版（旧版）",
+      "volume": "四年级下册",
+      "resource": "aa00ab9d-b343-4542-b16d-9c3900b3444b",
+      "registered": 34,
+      "book_gaps": 34,
+      "all_edition_gaps": 13,
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aa00ab9d-b343-4542-b16d-9c3900b3444b&catalogType=tchMaterial&subCatalog=dzjc",
+      "cover_approval_year": 2022,
+      "contents_images": [
+        5,
+        6
+      ],
+      "numbered_unit_openings": [
+        2,
+        13,
+        17,
+        32,
+        57,
+        69,
+        79,
+        87,
+        99,
+        103
+      ],
+      "lunch_activity": 97
+    },
+    "next_geography": {
+      "volume": "选修3 旅游地理（历史版）",
+      "registered": 26,
+      "all_edition_gaps": 22,
+      "edition_cover_approved": 2005,
+      "printed_contents": "https://blogphoto.planetgis.cn/PicGo/2026-08-30-xz3-2.jpg",
+      "section_openings": [
+        2,
+        7,
+        14,
+        20,
+        26,
+        32,
+        35,
+        44,
+        54,
+        59,
+        66,
+        76
+      ],
+      "appendix_pages": [
+        81,
+        82
+      ],
+      "section_names_without_direct_registration": [
+        "现代旅游",
+        "旅游景观的审美特征",
+        "旅游景观欣赏的方法"
+      ]
+    },
+    "other_subject_reconciliation": {
+      "it_with_page_reference": 335,
+      "senior_chinese_standard_rows": 161
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科在库 7,991 个知识点，7,681 个已配同页基础与迁移题。余 310 个，地理 153、数学 95、生物 37、化学 25。人教六下数学（2022 年审定）已核对两个册名对应的原书，均可选 54 个点、57 组活动。接续人教当前一年级上册数学（25 点缺本册题组，其中 13 点跨版本仍缺）、《旅游地理》（26 点，其中 22 点跨版本仍缺）、化学实验数据判读及生物资料判读。其他普通学科还有 2,319 个在库点缺同页题组。继续逐册核查未登记的知识、跨学科关系及需要课堂观察的活动，其他小语种最后开发。",
+    "subject": "九门优先学科在库 8,001 个知识点，7,704 个已配同页基础与迁移题。余 297 个，地理 153、数学 82、生物 37、化学 25。现行一上数学七个板块已有 42 个知识点、56 组原页练习。下一批先补高中旧版《旅游地理》（5 章 12 节，26 个在库点待配本册题组，22 个跨版本仍缺），接续旧版四下数学（34 个点待配本册题组，13 个跨版本仍缺）、化学实验数据与生物资料判读。其他普通学科仍有 2,319 个在库点缺同页题组。逐册继续找未登记的知识、跨学科关系和课堂操作。其他小语种最后开发。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

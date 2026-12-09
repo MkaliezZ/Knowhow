@@ -2211,6 +2211,85 @@ mod tests {
     }
 
     #[test]
+    fn grade_one_upper_math_covers_every_registered_unit_with_scoped_printed_practice() {
+        use std::collections::BTreeSet;
+        let graph = Catalog::embedded().unwrap();
+        let sections = [
+            (1, "数学游戏"),
+            (12, "5以内数的认识和加、减法"),
+            (34, "6～10的认识和加、减法"),
+            (67, "认识立体图形"),
+            (73, "11～20的认识"),
+            (88, "20以内的进位加法"),
+            (103, "复习与关联"),
+        ];
+        let mut covered = BTreeSet::new();
+        let mut registered = 0;
+        for topic in graph.topics.values().filter(|t| t.subject == "数学") {
+            let mut expected_units = BTreeSet::new();
+            let mut paired_units = BTreeSet::new();
+            for e in topic
+                .editions
+                .iter()
+                .filter(|e| e.name == "人教版（2022课标）" && e.volume == "一年级上册")
+            {
+                let unit = e.unit.as_deref().unwrap();
+                expected_units.insert(unit);
+                if e.diagnostic_questions.is_empty() {
+                    continue;
+                }
+                let (location, _) = e.location.split_once(" · ").unwrap();
+                let page: u16 = location
+                    .strip_prefix("印刷第 ")
+                    .unwrap()
+                    .strip_suffix(" 页")
+                    .unwrap()
+                    .parse()
+                    .unwrap();
+                assert!((1..=110).contains(&page));
+                let expected = sections
+                    .iter()
+                    .rev()
+                    .find(|(start, _)| *start <= page)
+                    .unwrap()
+                    .1;
+                assert_eq!(unit, expected);
+                assert_eq!(e.grade, Some(1));
+                assert!(e.has_page_reference());
+                let url = format!(
+                    "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc.t/zh-CN/1787023025887/transcode/image/{}.jpg",
+                    page + 5
+                );
+                assert_eq!(e.reference.as_deref(), Some(url.as_str()));
+                let [basic, transfer] = e.diagnostic_questions.as_slice() else {
+                    panic!("本页需要基础和迁移题 {}", topic.id)
+                };
+                for (id, kind) in [(basic, false), (transfer, true)] {
+                    let q = &graph.questions[id];
+                    assert_eq!(q.topic, topic.id);
+                    assert_eq!(q.transfer, kind);
+                    assert!(!q.preview);
+                }
+                covered.insert(unit);
+                paired_units.insert(unit);
+            }
+            if !expected_units.is_empty() {
+                assert_eq!(
+                    expected_units, paired_units,
+                    "该知识点所登记的每个单元均须有原页题组 {}",
+                    topic.id
+                );
+                registered += 1;
+            }
+        }
+        assert!(registered >= 42);
+        assert_eq!(
+            covered,
+            sections.into_iter().map(|(_, unit)| unit).collect()
+        );
+    }
+
+    #[test]
     fn grade_six_lower_math_shares_printed_activities_between_the_two_catalog_names() {
         let graph = Catalog::embedded().unwrap();
         let names = ["人教版（旧版）", "人教版（2011课标）"];
