@@ -3801,7 +3801,9 @@
         "biology.cell-enzyme-activity-temperature-ph-and-recovery",
         "biology.ecology-local-environment-action-baseline-and-followup",
         "biology.ecology-quadrat-random-placement-boundary-and-strata",
-        "biology.biotech-selective-observation-and-missed-members"
+        "biology.biotech-selective-observation-and-missed-members",
+        "biology.distinguish-enumerated-cell-observations-from-an-open-inductive-claim",
+        "biology.interpret-floating-leaf-disc-counts-as-an-indirect-observation"
       ],
       "questions": [
         "biology.cell-enzyme-activity-temperature-ph-and-recovery.q1",
@@ -3811,7 +3813,11 @@
         "biology.ecology-local-environment-action-baseline-and-followup.q1",
         "biology.ecology-local-environment-action-baseline-and-followup.q3",
         "biology.biotech-selective-observation-and-missed-members.page-evidence-basic",
-        "biology.biotech-selective-observation-and-missed-members.page-evidence-transfer"
+        "biology.biotech-selective-observation-and-missed-members.page-evidence-transfer",
+        "biology.distinguish-enumerated-cell-observations-from-an-open-inductive-claim.basic",
+        "biology.distinguish-enumerated-cell-observations-from-an-open-inductive-claim.transfer",
+        "biology.interpret-floating-leaf-disc-counts-as-an-indirect-observation.basic",
+        "biology.interpret-floating-leaf-disc-counts-as-an-indirect-observation.transfer"
       ],
       "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=10",
       "printed_pages": [
@@ -3886,13 +3892,16 @@
       "outcome": "区分按湿重或干重计算的元素含量，用碳骨架模型解释有机分子多样性。",
       "topics": [
         "biology.cell-carbon-skeleton-composition-and-structure",
-        "biology.cell-wet-dry-mass-common-denominator"
+        "biology.cell-wet-dry-mass-common-denominator",
+        "biology.separate-elements-abundance-from-evidence-of-biological-importance"
       ],
       "questions": [
         "biology.cell-wet-dry-mass-common-denominator.q1",
         "biology.cell-wet-dry-mass-common-denominator.q3",
         "biology.cell-carbon-skeleton-composition-and-structure.q1",
-        "biology.cell-carbon-skeleton-composition-and-structure.q3"
+        "biology.cell-carbon-skeleton-composition-and-structure.q3",
+        "biology.separate-elements-abundance-from-evidence-of-biological-importance.basic",
+        "biology.separate-elements-abundance-from-evidence-of-biological-importance.transfer"
       ],
       "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=16",
       "printed_pages": [
@@ -4175,13 +4184,16 @@
       "outcome": "由可透与不可透成分和细胞边界观察解释净水流与选择透过性。",
       "topics": [
         "biology.cell-osmosis-effective-solute-and-net-water",
-        "biology.cell-plasmolysis-wall-boundary-and-recovery"
+        "biology.cell-plasmolysis-wall-boundary-and-recovery",
+        "biology.explain-why-an-osmotic-column-reaches-a-stable-height"
       ],
       "questions": [
         "biology.cell-osmosis-effective-solute-and-net-water.q1",
         "biology.cell-osmosis-effective-solute-and-net-water.q3",
         "biology.cell-plasmolysis-wall-boundary-and-recovery.q1",
-        "biology.cell-plasmolysis-wall-boundary-and-recovery.q3"
+        "biology.cell-plasmolysis-wall-boundary-and-recovery.q3",
+        "biology.explain-why-an-osmotic-column-reaches-a-stable-height.basic",
+        "biology.explain-why-an-osmotic-column-reaches-a-stable-height.transfer"
       ],
       "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=17",
       "printed_pages": [
@@ -4417,7 +4429,8 @@
       "topics": [
         "biology.cell-carbohydrate-linkages-and-role",
         "biology.cell-lipid-types-structure-function",
-        "biology.cell-protein-folding-versus-sequence-change"
+        "biology.cell-protein-folding-versus-sequence-change",
+        "biology.relate-waters-specific-heat-to-buffered-temperature-change"
       ],
       "questions": [
         "biology.cell-carbohydrate-linkages-and-role.q1",
@@ -4425,7 +4438,9 @@
         "biology.cell-lipid-types-structure-function.q1",
         "biology.cell-lipid-types-structure-function.q3",
         "biology.cell-protein-folding-versus-sequence-change.q1",
-        "biology.cell-protein-folding-versus-sequence-change.q3"
+        "biology.cell-protein-folding-versus-sequence-change.q3",
+        "biology.relate-waters-specific-heat-to-buffered-temperature-change.basic",
+        "biology.relate-waters-specific-heat-to-buffered-temperature-change.transfer"
       ],
       "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=18",
       "printed_pages": [
@@ -4499,7 +4514,8 @@
       "topics": [
         "biology.cell-apoptosis-versus-acute-injury-evidence",
         "biology.cell-differentiation-selective-expression-evidence",
-        "biology.cell-mitosis-stage-from-multiple-structural-cues"
+        "biology.cell-mitosis-stage-from-multiple-structural-cues",
+        "biology.distinguish-cell-lifespan-from-the-ability-to-divide"
       ],
       "questions": [
         "biology.cell-mitosis-stage-from-multiple-structural-cues.q1",
@@ -4507,7 +4523,9 @@
         "biology.cell-differentiation-selective-expression-evidence.q1",
         "biology.cell-differentiation-selective-expression-evidence.q4",
         "biology.cell-apoptosis-versus-acute-injury-evidence.q1",
-        "biology.cell-apoptosis-versus-acute-injury-evidence.q3"
+        "biology.cell-apoptosis-versus-acute-injury-evidence.q3",
+        "biology.distinguish-cell-lifespan-from-the-ability-to-divide.basic",
+        "biology.distinguish-cell-lifespan-from-the-ability-to-divide.transfer"
       ],
       "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=19",
       "printed_pages": [

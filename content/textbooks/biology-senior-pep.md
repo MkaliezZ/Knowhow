@@ -12,6 +12,8 @@
 
 ## 分子与细胞
 
+本册 71 个已登记知识点均有本册原页题组。[补充选练与知识关联](biology-senior-pep-molecules-cells.md)
+
 在学习页选择高中、高一、生物、人教版和《必修1 分子与细胞》。六章 19 节共 56 项活动，每项分别配一道基础题和一道迁移题，共 112 道去重题。下表按印刷页链接到活动依据。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9d522562-b529-446c-9b5b-084812beee6e&catalogType=tchMaterial&subCatalog=dzjc)
 
 | 章与节 | 活动与印刷页 |

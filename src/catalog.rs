@@ -2104,6 +2104,13 @@ mod tests {
                 PdfOrImages("373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422"),
                 49,
             ),
+            (
+                "生物",
+                "人教版",
+                "必修1 分子与细胞",
+                PdfOrImages("9d522562-b529-446c-9b5b-084812beee6e.t/zh-CN/1787291655029"),
+                71,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],
