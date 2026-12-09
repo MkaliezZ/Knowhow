@@ -10867,8 +10867,188 @@
       "old_burette_session_resumed": true
     }
   },
+  "senior_physics_six_books_chapter_review_practice": {
+    "verified_on": "2026-12-08",
+    "reference": "content/textbooks/physics-senior-pep.md#章末复习与提高",
+    "books": {
+      "必修第一册": {
+        "source": "https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81",
+        "sha256": "b0a84622a6ddc13c693ace0c5f4c8e906d7343ce2da47aa5ff396d063b88052a",
+        "printed_chapter_review_start_pages": [
+          33,
+          54,
+          80,
+          113
+        ]
+      },
+      "必修第二册": {
+        "source": "https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450",
+        "sha256": "367414e1cffd74c8f9a4d3ceac666f675a2b005f31c558449ebbef4f70183d8e",
+        "printed_chapter_review_start_pages": [
+          19,
+          40,
+          71,
+          99
+        ]
+      },
+      "必修第三册": {
+        "source": "https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd",
+        "sha256": "0067ec9533094c02e85e619e6f713b6aedff7f704410753cb72df124b93d4951",
+        "printed_chapter_review_start_pages": [
+          23,
+          50,
+          75,
+          100,
+          129
+        ]
+      },
+      "选择性必修第一册": {
+        "source": "https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f",
+        "sha256": "4e9e5e29e6420035e008e2b0494c9d6ee2c64600c6d861f96bc63ec139aae79a",
+        "printed_chapter_review_start_pages": [
+          29,
+          59,
+          82,
+          114
+        ]
+      },
+      "选择性必修第二册": {
+        "source": "https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1",
+        "sha256": "e134c14fbfe6d4242a6dcb8677d43bd889fe6a6d48b3dc7358ed911f86033bed",
+        "printed_chapter_review_start_pages": [
+          21,
+          45,
+          68,
+          88,
+          108
+        ]
+      },
+      "选择性必修第三册": {
+        "source": "https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11",
+        "sha256": "f8c2e78365349f773f03185b70790c3088225de6c7469e5078c4049a12cfab9e",
+        "printed_chapter_review_start_pages": [
+          17,
+          42,
+          64,
+          98,
+          131
+        ]
+      }
+    },
+    "chapter_review_practice": {
+      "new_topics": 1,
+      "new_questions": 28,
+      "new_questions_directly_aligned": 23,
+      "new_links": 3,
+      "new_cross": 1,
+      "activities": 27,
+      "unique_questions": 54,
+      "existing_questions_reused": 26,
+      "topics": 23665,
+      "diagnostic_questions": 127933,
+      "links": 33070,
+      "cross_subject_links": 5086
+    },
+    "six_book_scope": {
+      "numbered_sections": 125,
+      "section_practice_activities": 227,
+      "chapter_reviews": 27,
+      "activities": 254,
+      "unique_questions": 482
+    },
+    "physics": {
+      "topics": 595,
+      "diagnostic_questions": 2371,
+      "topics_with_page_references": 595
+    },
+    "priority_nine": {
+      "topics": 7730,
+      "diagnostic_questions": 95053,
+      "with_page_reference": 7719,
+      "linked_topics": 7730
+    },
+    "verified": {
+      "rust_tests": 175,
+      "edge_activities": 27,
+      "edge_graded": 54,
+      "prior_food_table_session_resumed": true,
+      "three_subjects_latest_binary": {
+        "activities": 82,
+        "resumed_after_restart": 82,
+        "http_requests": 1053
+      },
+      "priority_nine_sample": {
+        "http_requests": 95,
+        "subjects": {
+          "英语": {
+            "topic": "english.read-an-expedition-diary-with-problems-responses-and-limits",
+            "volume": "附录5 · 教学案例",
+            "reference": "https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=191",
+            "graded": 2,
+            "graph_links": 10
+          },
+          "数学": {
+            "topic": "math.mark-remix-resample-estimate-closed-population-count",
+            "volume": "九年级上册",
+            "reference": "https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@de89447d696c521cb3873d3224a387271a697323/%E5%88%9D%E4%B8%AD/%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%88-%E4%BA%BA%E6%B0%91%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E4%B9%9D%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E6%95%B0%E5%AD%A6%E4%B9%9D%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=160",
+            "graded": 2,
+            "graph_links": 15
+          },
+          "语文": {
+            "topic": "chinese.whole-book-recommend-with-reader-fit",
+            "volume": "第三学段",
+            "reference": "https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=15",
+            "graded": 2,
+            "graph_links": 5
+          },
+          "物理": {
+            "topic": "physics.estimate-parallel-resistance-by-the-smaller-branch-and-quantify-the-error",
+            "volume": "必修第三册",
+            "reference": "https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=80",
+            "graded": 2,
+            "graph_links": 13
+          },
+          "化学": {
+            "topic": "chemistry.cross-check-element-symbol-capitalization-against-bilingual-element-names",
+            "volume": "必修第一册",
+            "reference": "https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=133",
+            "graded": 2,
+            "graph_links": 3
+          },
+          "生物": {
+            "topic": "biology.convert-purchased-food-mass-to-edible-portion-for-composition-tables",
+            "volume": "食物营养成分数据库 SR28 · 蔬菜",
+            "reference": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=448",
+            "graded": 2,
+            "graph_links": 8
+          },
+          "历史": {
+            "topic": "history.digital-newspaper-ocr-and-page-image-verification",
+            "volume": "美国国会图书馆 · Chronicling America 历史报刊使用指南（2022）",
+            "reference": "https://www.loc.gov/ndnp/guidelines/docs/202212_FDLP_UsingChroniclingAmerica.pdf#page=9",
+            "graded": 2,
+            "graph_links": 10
+          },
+          "地理": {
+            "topic": "geography.celestial-systems-scale-and-orbital-evidence",
+            "volume": "必修第一册",
+            "reference": "https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=8",
+            "graded": 2,
+            "graph_links": 17
+          },
+          "道德与法治": {
+            "topic": "civics.verify-digital-message",
+            "volume": "八年级上册",
+            "reference": "https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=28",
+            "graded": 2,
+            "graph_links": 4
+          }
+        }
+      }
+    }
+  },
   "next_focus": {
-    "subject": "初中六册道德与法治的 67 课均已逐课选练。按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治各课的细分概念和专项选题，补生物 11 个在库点的原页，继续核对地理教材附录、节内活动与其他版本的细分概念；核对人教版高中化学节内探究、研究与实践及其他教材版本及高中生物《生物技术与工程》其余 7 节，继续核对数学教材未入库的内容及高中物理六册 27 个章末复习栏目的综合题、实验扩展与节内细分知识点。",
+    "subject": "初中六册道德与法治的 67 课均已逐课选练。按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治各课的细分概念和专项选题，补生物 11 个在库点的原页，继续核对地理教材附录、节内活动与其他版本的细分概念。核对人教版高中化学节内探究、研究与实践及其他教材版本，同时核对高中生物《生物技术与工程》其余 7 节，继续核对数学教材未入库的内容及高中物理六册的其他章末题型、实验扩展与节内细分知识点。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 600 个在库知识点均有原页定位，九科剩余 14 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

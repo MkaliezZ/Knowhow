@@ -2,6 +2,8 @@
 
 [逐条题号](physics.json) · [现场实验记录](../practice/physics-experiments.md) · [高中六册教材逐节活动](../textbooks/physics-senior-pep.md)
 
+高中六册的 125 个编号小节和 27 个章末复习栏目都可按教材原页选练。章末练习覆盖运动和力、电路、振动与波、热学及近代物理等内容。 [六册章末复习与提高](../textbooks/physics-senior-pep.md#章末复习与提高)
+
 ## 初中五个主题
 
 初中115项均回指教育部《义务教育物理课程标准日常修订版（2022年版2025年修订）》的印刷原页。PDF共67页，印刷第1页对应文件第4页。五个主题含18个二级主题、89条编号内容要求。 [修订版原书](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf) · [教育信息机构发布页](https://shjyxxzx.tianyuyun.com/index.php?r=space/org/content/view&sid=83b0fc096649400b87cdf4a44ae65da4&id=4417458&cid=552112)

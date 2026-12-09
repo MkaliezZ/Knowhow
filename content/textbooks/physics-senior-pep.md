@@ -1,6 +1,6 @@
 # 人教版高中物理逐节选练
 
-六册教材的 125 个编号小节均可从学习页选择对应活动。每项活动都链接到教材印刷页，并按顺序提供基础题和迁移题。下表按编号小节统计，章末复习、附录和节内细分知识点另行核对。
+六册教材的 125 个编号小节均可从学习页选择对应活动。每项活动都链接到教材印刷页，并按顺序提供基础题和迁移题。下表按编号小节统计。另有 27 个章末复习栏目可从下方选练，附录与节内其他活动仍待逐项核对。
 
 | 教材目录 | 已接入小节 / 编号小节 | 选练活动 |
 | --- | ---: | ---: |
@@ -12,18 +12,39 @@
 | [选择性必修第三册](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=4) | 23 / 23 | 40 |
 | **合计** | **125 / 125** | **227** |
 
-## 章末复习待核
+## 章末复习与提高
 
-六册共有 27 个题为“复习与提高”的章末栏目。以下印刷页已核对，可据此逐题检查跨节综合能力和已有题组的匹配程度。学习页目前可按编号小节选练，章末栏目还需单独编排。
+六册 27 个章末栏目各有一组基础题和迁移题，共 54 道，其中新编 28 道、复用 26 道。选择学段、教材和册次后，可按章末栏目或表中活动选练。题目采用独立编写的情境和数值。全六册连同编号小节共有 254 项活动、482 道去重题。
 
-| 册次 | 各章复习起始页 |
-| --- | --- |
-| 必修第一册 | [第一章（33 页）](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=38)、[第二章（54 页）](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=59)、[第三章（80 页）](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=85)、[第四章（113 页）](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=118) |
-| 必修第二册 | [第五章（19 页）](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=24)、[第六章（40 页）](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=45)、[第七章（71 页）](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=76)、[第八章（99 页）](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=104) |
-| 必修第三册 | [第九章（23 页）](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=28)、[第十章（50 页）](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=55)、[第十一章（75 页）](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=80)、[第十二章（100 页）](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=105)、[第十三章（129 页）](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=134) |
-| 选择性必修第一册 | [第一章（29 页）](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=34)、[第二章（59 页）](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=64)、[第三章（82 页）](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=87)、[第四章（114 页）](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=119) |
-| 选择性必修第二册 | [第一章（21 页）](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=26)、[第二章（45 页）](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=50)、[第三章（68 页）](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=73)、[第四章（88 页）](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=93)、[第五章（108 页）](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=113) |
-| 选择性必修第三册 | [第一章（17 页）](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=22)、[第二章（42 页）](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=47)、[第三章（64 页）](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=69)、[第四章（98 页）](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=103)、[第五章（131 页）](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=136) |
+| 册次 | 章 | 本章可选的综合练习与教材依据 |
+| --- | --- | --- |
+| 必修第一册 | 第一章 运动的描述 | [按端点和经过路线比较位移与路程（印刷第 33 页）](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=38) |
+| 必修第一册 | 第二章 匀变速直线运动的研究 | [由停车时间和平均速度核对滑行余量（印刷第 54 页）](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=59) |
+| 必修第一册 | 第三章 相互作用——力 | [用水平和竖直分量求对称绳的拉力（印刷第 80 页）](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=85) |
+| 必修第一册 | 第四章 运动和力的关系 | [用导出单位筛查位移候选式（印刷第 113 页）](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=118) |
+| 必修第二册 | 第五章 抛体运动 | [用平面坐标求两端的合位移（印刷第 19 页）](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=24) |
+| 必修第二册 | 第六章 圆周运动 | [把无滑动皮带与同轴转动连续换算（印刷第 40 页）](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=45) |
+| 必修第二册 | 第七章 万有引力与宇宙航行 | [从两天体之间的距离比判断等引力位置（印刷第 71 页）](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=76) |
+| 必修第二册 | 第八章 机械能守恒定律 | [跨越下落与反弹过程核算机械能（印刷第 99 页）](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=104) |
+| 必修第三册 | 第九章 静电场及其应用 | [用场强方向和平方反比求抵消位置（印刷第 23 页）](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=28) |
+| 必修第三册 | 第十章 静电场中的能量 | [用电荷符号与电势差求静电力功（印刷第 50 页）](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=55) |
+| 必修第三册 | 第十一章 电路及其应用 | [依据支路电流比较并联电阻估算误差（印刷第 75 页）](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=80) |
+| 必修第三册 | 第十二章 电能 能量守恒定律 | [由两条伏安关系求工作点与输出功率（印刷第 100 页）](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=105) |
+| 必修第三册 | 第十三章 电磁感应与电磁波初步 | [用垂直导线的电流和长度比较磁场力（印刷第 129 页）](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=134) |
+| 选择性必修第一册 | 第一章 动量守恒定律 | [从停止时间与动量变化求平均作用力（印刷第 29 页）](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=34) |
+| 选择性必修第一册 | 第二章 机械振动 | [在平衡位置核对速度方向与能量（印刷第 59 页）](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=64) |
+| 选择性必修第一册 | 第三章 机械波 | [比较开口相对波长与水波侧向扩散（印刷第 82 页）](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=87) |
+| 选择性必修第一册 | 第四章 光 | [用旋转偏振片的观察辨认横向振动（印刷第 114 页）](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=119) |
+| 选择性必修第二册 | 第一章 安培力与洛伦兹力 | [用第二个导线方向检验零磁场解释（印刷第 21 页）](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=26) |
+| 选择性必修第二册 | 第二章 电磁感应 | [从磁通的变化方向判断线圈电流（印刷第 45 页）](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=50) |
+| 选择性必修第二册 | 第三章 交变电流 | [从并联灯的用电功率求变压器输入电流（印刷第 68 页）](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=73) |
+| 选择性必修第二册 | 第四章 电磁振荡与电磁波 | [把电荷量变化与两类储能对应（印刷第 88 页）](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=93) |
+| 选择性必修第二册 | 第五章 传感器 | [沿控制线圈和常闭触点判断负载状态（印刷第 108 页）](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=113) |
+| 选择性必修第三册 | 第一章 分子动理论 | [从平衡间距附近的势能判断分子作用力（印刷第 17 页）](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=22) |
+| 选择性必修第三册 | 第二章 气体、固体和液体 | [用绝对压强和体积换算等温状态（印刷第 42 页）](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=47) |
+| 选择性必修第三册 | 第三章 热力学定律 | [为连续两段气体过程分别记能量收支（印刷第 64 页）](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=69) |
+| 选择性必修第三册 | 第四章 原子结构和波粒二象性 | [由两条谱线波长比较跃迁能量差（印刷第 98 页）](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=103) |
+| 选择性必修第三册 | 第五章 原子核 | [用连续减半估算总体剩余原核数（印刷第 131 页）](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=136) |
 
 ## 必修第一册
 
