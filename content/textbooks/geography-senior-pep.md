@@ -71,6 +71,8 @@
 
 ## 选择性必修1 自然地理基础
 
+本册 49 个已登记知识点均有本册原页题组。[补充选练与知识关联](geography-senior-pep-physical-foundations.md)
+
 按教材目录顺序列出活动。各活动链接指向题目所依据的教材页，教学算例使用题面给定的数据。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=373d48bd-c1b4-4edd-b148-628713692ba3&catalogType=tchMaterial&subCatalog=dzjc)
 
 | 章与小节或栏目（印刷起页） | 活动与印刷页 |

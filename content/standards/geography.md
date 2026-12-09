@@ -1,5 +1,7 @@
 # 地理课程与教材
 
+《自然地理基础》的 49 个在库知识点均有本册原页题组。第 32 页把山区道路的高差与沿线水平距离联系起来，第 96 页用图例区分常年与时令水体。 [本册逐页选练](../textbooks/geography-senior-pep-physical-foundations.md)
+
 《资源、环境与国家安全》的 43 个知识点均有本册题组，涉及 35 个印刷页。第 38 页的两个图表用于区分省域平均质量、等级构成与田块证据。 [全册逐页选练](../textbooks/geography-senior-pep-resource-security.md)
 
 第 65–66 页讨论莱茵河跨境治理，第 82 页比较棉纺织业转移，第 87 页研究渝新欧班列。新安江和中老铁路的情境由练习补充。 [本册补充原页选练](../textbooks/geography-senior-pep-regional-development.md#补充原页选练)

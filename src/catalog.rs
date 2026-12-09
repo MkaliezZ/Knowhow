@@ -2090,6 +2090,20 @@ mod tests {
                 PdfOrImages("346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532"),
                 64,
             ),
+            (
+                "数学",
+                "人教版（2022课标）",
+                "二年级下册",
+                Images("c1897b18-b302-4e8d-9fd4-40915c4b05c2.t/zh-CN/1772437368178"),
+                46,
+            ),
+            (
+                "地理",
+                "人教版（普通高中）",
+                "选择性必修1 自然地理基础",
+                PdfOrImages("373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422"),
+                49,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],

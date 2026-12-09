@@ -16512,8 +16512,101 @@
       "clippy": true
     }
   },
+  "grade_two_lower_math_and_senior_physical_geography": {
+    "recorded_on": "2026-12-09",
+    "topics": 23884,
+    "diagnostic_questions": 129174,
+    "links": 33481,
+    "cross_subject_links": 5168,
+    "weakly_connected_components": 1,
+    "isolated_topics": 0,
+    "books": {
+      "math": {
+        "edition": "人教版（2022课标）",
+        "volume": "二年级下册",
+        "id": "c1897b18-b302-4e8d-9fd4-40915c4b05c2",
+        "registered": 46,
+        "activities": 46,
+        "new_topics": [
+          "math.calibrate-a-counted-time-estimate-with-a-clock",
+          "math.combine-two-whole-container-sizes-for-an-exact-total",
+          "math.infer-extra-weekdays-from-full-weeks-and-leftover-days",
+          "math.recompute-an-age-multiple-when-both-ages-change",
+          "math.use-row-column-and-box-to-find-a-cells-only-digit",
+          "math.locate-the-only-cell-available-for-a-particular-digit",
+          "math.reverse-two-place-value-copy-errors-in-an-addition-total",
+          "math.revise-a-math-comic-so-another-reader-can-recover-the-operation",
+          "math.infer-possible-divisors-from-a-total-and-its-remainder",
+          "math.choose-the-least-available-score-that-strictly-overtakes-a-leader"
+        ],
+        "topics_new_to_this_book": [],
+        "questions": 27,
+        "links": 14,
+        "cross": 2,
+        "pages": 40,
+        "guide": "math-primary-pep-two-lower",
+        "guide_path": "content/textbooks/math-primary-pep-two-lower.md",
+        "restarted": 46,
+        "http_requests": 546
+      },
+      "geography": {
+        "edition": "人教版（普通高中）",
+        "volume": "选择性必修1 自然地理基础",
+        "id": "373d48bd-c1b4-4edd-b148-628713692ba3",
+        "registered": 49,
+        "activities": 9,
+        "new_topics": [
+          "geography.compare-rotation-distance-at-equal-time-on-different-parallels",
+          "geography.explain-a-mountain-road-bend-by-rise-and-horizontal-run",
+          "geography.compare-leaching-and-retention-under-different-water-budgets",
+          "geography.read-seasonal-water-symbols-without-assuming-real-time-flow"
+        ],
+        "topics_new_to_this_book": [
+          "geography.polaris-direction-and-latitude-with-horizon-correction",
+          "geography.earth-rotation-coriolis-direction-and-limits",
+          "geography.water-cycle-boundary-branches-and-budget",
+          "geography.loess-plateau-uniform-deposit-and-wind-evidence"
+        ],
+        "questions": 17,
+        "links": 8,
+        "cross": 4,
+        "pages": 8,
+        "guide": "geography-senior-pep-physical-foundations",
+        "guide_path": "content/textbooks/geography-senior-pep-physical-foundations.md",
+        "restarted": 9,
+        "http_requests": 125
+      }
+    },
+    "nine_priority": {
+      "registered": 7949,
+      "paired": 7536,
+      "remaining": {
+        "英语": 0,
+        "数学": 161,
+        "语文": 0,
+        "物理": 0,
+        "化学": 25,
+        "生物": 49,
+        "历史": 0,
+        "地理": 178,
+        "道德与法治": 0
+      }
+    },
+    "other_ordinary_without_pair": 2319,
+    "checks": {
+      "http_requests": 671,
+      "restarted": 55,
+      "browser_graded": 110,
+      "nine_priority_http": 47,
+      "other_eight_http": 50,
+      "coverage_enforced": true,
+      "rust_release_tests_passed": 182,
+      "fmt": true,
+      "clippy": true
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科现有 7,935 个在库点，其中 7,500 个已有同一原页的基础与迁移题。剩余 435 个，数学 181、地理 180、生物 49、化学 25。物理、英语、语文、历史、义教道德与法治的已登记点均已配组，仍须逐册排查未入库内容。接续二下数学、地理《自然地理基础》、化学选修课标的实验数据判读、生物《分子与细胞》以及英语必修第二册、四下语文、九上道德与法治的本版缺口。其他小语种后置。",
+    "subject": "九门优先学科现有 7,949 个在库点，其中 7,536 个已有同一原页的基础与迁移题。剩余 413 个，数学 161、地理 178、生物 49、化学 25。二下数学和高中《自然地理基础》的在库点已配齐。接续生物《分子与细胞》、化学选修实验数据判读、旧版九上数学、高中实验教材《海洋地理》与英语必修第二册等本版缺口。继续按正式教材核对未登记内容，其余小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
