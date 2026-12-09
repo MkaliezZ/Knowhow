@@ -4,6 +4,8 @@
 
 人教 A 版必修第一册现有 325 个原页入口，可从 24 个编号小节、专题栏目、章末复习和中英词汇索引进入。 [全册原页选练](../textbooks/math-senior-pep-a-first-volume.md)
 
+第二册 248 个在库知识点均已对齐本册题组，313 个入口可由教材栏目或印刷页查找。 [第二册全册原页清单](../textbooks/math-senior-pep-a-second-volume.md)
+
 第二册第六章的向量运算、坐标与力学应用、解三角形和两项阅读也可逐点选练。 [平面向量原页清单](../textbooks/math-senior-pep-a.md#第六章平面向量逐点选练)
 
 ## 集合与常用逻辑用语逐项选练

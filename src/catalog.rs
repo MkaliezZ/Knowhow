@@ -1576,20 +1576,69 @@ mod tests {
     }
 
     #[test]
-    fn senior_math_first_book_glossary_keeps_both_pages_and_distinct_question_pairs() {
+    fn senior_math_required_books_pair_every_registered_topic_with_its_own_page() {
+        let graph = Catalog::embedded().unwrap();
+        for (volume, pdf_id, minimum_topics) in [
+            ("必修 第一册", "6e764703-6e5e-4ea3-9462-34652c2678ef", 270),
+            ("必修 第二册", "d296fc79-8d47-4b18-862c-6df49adc2ce0", 248),
+        ] {
+            let prefix = format!("https://jks-ai.bdfz.net/pdf/{pdf_id}#page=");
+            let mut registered = 0;
+            for topic in graph.topics.values().filter(|t| t.subject == "数学") {
+                let mut entries = topic
+                    .editions
+                    .iter()
+                    .filter(|e| e.name == "人教A版" && e.volume == volume)
+                    .peekable();
+                if entries.peek().is_none() {
+                    continue;
+                }
+                registered += 1;
+                assert!(
+                    entries.any(|e| {
+                        let [basic, transfer] = e.diagnostic_questions.as_slice() else {
+                            return false;
+                        };
+                        e.has_page_reference()
+                            && e.reference
+                                .as_deref()
+                                .is_some_and(|r| r.starts_with(&prefix))
+                            && !graph.questions[basic].transfer
+                            && graph.questions[transfer].transfer
+                            && [basic, transfer]
+                                .iter()
+                                .all(|id| graph.questions[*id].topic == topic.id)
+                    }),
+                    "{volume} 缺少知识点 {} 的本册原页题组",
+                    topic.id
+                );
+            }
+            assert!(
+                registered >= minimum_topics,
+                "{volume} 仅有 {registered} 个在库知识点"
+            );
+        }
+    }
+
+    #[test]
+    fn senior_math_required_books_keep_each_glossary_page_and_distinct_question_pairs() {
         let graph = Catalog::embedded().unwrap();
         let mut entries = BTreeSet::new();
         let mut questions = BTreeSet::new();
-        for (printed, expected) in [(258, 28), (259, 18)] {
-            let reference = format!(
-                "https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page={}",
-                printed + 7
-            );
+        let first = "6e764703-6e5e-4ea3-9462-34652c2678ef";
+        let second = "d296fc79-8d47-4b18-862c-6df49adc2ce0";
+        for (volume, book_id, printed, expected) in [
+            ("必修 第一册", first, 258, 28),
+            ("必修 第一册", first, 259, 18),
+            ("必修 第二册", second, 269, 27),
+            ("必修 第二册", second, 270, 25),
+        ] {
+            let reference = format!("https://jks-ai.bdfz.net/pdf/{book_id}#page={}", printed + 7);
             let mut count = 0;
             for topic in graph.topics.values().filter(|t| t.subject == "数学") {
                 for edition in topic.editions.iter().filter(|e| {
                     e.name == "人教A版"
-                        && e.volume == "必修 第一册"
+                        && e.volume == volume
                         && e.unit.as_deref() == Some("部分中英文词汇索引")
                         && e.reference.as_deref() == Some(&reference)
                 }) {
@@ -1599,7 +1648,7 @@ mod tests {
                             .location
                             .starts_with(&format!("印刷第 {printed} 页"))
                     );
-                    assert!(entries.insert(edition.chapter.as_deref().unwrap()));
+                    assert!(entries.insert((volume, edition.chapter.as_deref().unwrap())));
                     let [basic, transfer] = edition.diagnostic_questions.as_slice() else {
                         panic!("词条缺少两道配套练习");
                     };
