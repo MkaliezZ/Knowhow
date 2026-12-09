@@ -17193,8 +17193,147 @@
       "all_edition_gaps": 22
     }
   },
+  "grade_six_lower_math_shared_printed_activities": {
+    "recorded_on": "2026-12-09",
+    "topics": 23926,
+    "diagnostic_questions": 129342,
+    "links": 33550,
+    "cross_subject_links": 5186,
+    "weakly_connected_components": 1,
+    "isolated_topics": 0,
+    "diagnostic_topics": 23862,
+    "paired_diagnostic_topics": 21233,
+    "nine_priority": {
+      "registered": 7991,
+      "paired": 7681,
+      "remaining": {
+        "英语": 0,
+        "数学": 95,
+        "语文": 0,
+        "物理": 0,
+        "化学": 25,
+        "生物": 37,
+        "历史": 0,
+        "地理": 153,
+        "道德与法治": 0
+      }
+    },
+    "other_ordinary_without_pair": 2319,
+    "book": {
+      "resource": "8e650f4c-e616-4699-ac0a-4911b22e2f2e",
+      "editions": [
+        "人教版（旧版）",
+        "人教版（2011课标）"
+      ],
+      "previous_registrations": [
+        29,
+        5
+      ],
+      "previous_distinct": 34,
+      "registered": 54,
+      "new_topics": [
+        "math.distinguish-percent-of-baseline-from-an-increase-in-tenths",
+        "math.apply-a-given-tax-rate-to-the-specified-assessment-base",
+        "math.count-complete-spending-thresholds-before-comparing-a-percentage-discount",
+        "math.normalize-percent-per-mille-and-per-ten-thousand-to-the-same-denominator",
+        "math.combine-liquid-and-air-cylindrical-sections-after-inverting-a-bottle",
+        "math.identify-radius-and-height-from-the-chosen-rotation-axis-of-a-rectangle",
+        "math.distinguish-shifter-combinations-from-distinct-tooth-ratios",
+        "math.count-unordered-point-pairs-by-adding-the-new-segments",
+        "math.identify-exclusive-partners-from-complementary-attendance-records",
+        "math.budget-family-travel-by-person-night-and-room-against-an-itinerary",
+        "math.compare-count-times-arm-length-on-a-balanced-beam-with-equal-weights"
+      ],
+      "new_questions": 32,
+      "reused_from_other_books": 9,
+      "distinct_activities": 57,
+      "distinct_pages": 49,
+      "chapter_activities": {
+        "负数": 3,
+        "百分数（二）": 7,
+        "比例": 12,
+        "圆柱与圆锥": 8,
+        "整理和复习": 19,
+        "生活与百分数": 3,
+        "自行车里的数学": 2,
+        "数学广角——鸽巢问题": 3
+      },
+      "new_links": 17,
+      "cross_subject_links": 3
+    },
+    "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e650f4c-e616-4699-ac0a-4911b22e2f2e&catalogType=tchMaterial&subCatalog=dzjc",
+    "printed_page_offset": 5,
+    "chapter_openings": [
+      2,
+      8,
+      15,
+      16,
+      38,
+      65,
+      67,
+      71
+    ],
+    "checks": {
+      "人教版（旧版）": {
+        "activities": 57,
+        "resumed_after_restart": 57,
+        "browser_graded": 114,
+        "http_requests": 674
+      },
+      "人教版（2011课标）": {
+        "activities": 57,
+        "resumed_after_restart": 57,
+        "browser_graded": 114,
+        "http_requests": 674
+      },
+      "rust_release_tests": 186,
+      "fmt": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "acyclic": true,
+      "nine_priority_http": 47,
+      "other_eight_http": 50
+    },
+    "next_math": {
+      "volume": "一年级上册",
+      "edition": "人教版（2022课标）",
+      "resource": "c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc",
+      "registered": 25,
+      "without_this_edition_pair": 25,
+      "all_edition_gaps": 13,
+      "section_opening_printed_pages": [
+        1,
+        12,
+        34,
+        67,
+        73,
+        88,
+        103
+      ],
+      "source_checks": {
+        "platform_image_count": 118,
+        "printed_page_to_image_offset": 5,
+        "reviewed_examples": {
+          "4": "根据图形选择单脚或双脚跳",
+          "19": "从指定端区分第几和几个",
+          "30": "空盘里的零与尺上的零",
+          "41": "系统列出两部分的分法",
+          "70": "用全部积木搭稳并尽量搭高",
+          "76": "用一捆和散根表示十几",
+          "92": "同一个进位加法有两种凑十方法",
+          "96": "同一组人可以按两种标准分组求总数",
+          "107": "按两个加数定位加法表中的算式"
+        }
+      }
+    },
+    "next_geography": {
+      "volume": "选修3 旅游地理（历史版）",
+      "registered": 26,
+      "all_edition_gaps": 22
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科在库 7,980 个知识点，7,651 个已配同页基础与迁移题。余 329 个，地理 153、数学 114、生物 37、化学 25。《海洋地理》16 节的 41 个在库点和生物现实生活应用 7 个选修模块已配齐。下一批按旧版六下数学双册名的同一原书（34 点、8 个目录板块）、《旅游地理》（26 点）及化学实验数据判读等逐册推进。生物继续对照教材补资料判读。其他普通学科还有 2,319 个在库点缺同页题组。继续逐册核查未登记的知识、跨学科关系和需要课堂观察的活动，其他小语种最后开发。",
+    "subject": "九门优先学科在库 7,991 个知识点，7,681 个已配同页基础与迁移题。余 310 个，地理 153、数学 95、生物 37、化学 25。人教六下数学（2022 年审定）已核对两个册名对应的原书，均可选 54 个点、57 组活动。接续人教当前一年级上册数学（25 点缺本册题组，其中 13 点跨版本仍缺）、《旅游地理》（26 点，其中 22 点跨版本仍缺）、化学实验数据判读及生物资料判读。其他普通学科还有 2,319 个在库点缺同页题组。继续逐册核查未登记的知识、跨学科关系及需要课堂观察的活动，其他小语种最后开发。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

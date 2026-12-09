@@ -2211,6 +2211,87 @@ mod tests {
     }
 
     #[test]
+    fn grade_six_lower_math_shares_printed_activities_between_the_two_catalog_names() {
+        let graph = Catalog::embedded().unwrap();
+        let names = ["人教版（旧版）", "人教版（2011课标）"];
+        let image_root = "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/";
+        let mut units = std::collections::BTreeSet::new();
+        let mut registered_topics = 0;
+        for topic in graph.topics.values().filter(|t| t.subject == "数学") {
+            let mut registered = false;
+            let activities = names.map(|name| {
+                let mut rows = std::collections::BTreeMap::new();
+                for entry in topic
+                    .editions
+                    .iter()
+                    .filter(|e| e.name == name && e.volume == "六年级下册")
+                {
+                    registered = true;
+                    if entry.diagnostic_questions.is_empty() {
+                        continue;
+                    }
+                    let image: u16 = entry
+                        .reference
+                        .as_deref()
+                        .unwrap()
+                        .strip_prefix(image_root)
+                        .unwrap()
+                        .strip_suffix(".jpg")
+                        .unwrap()
+                        .parse()
+                        .unwrap();
+                    let printed = image.checked_sub(5).unwrap();
+                    assert!(
+                        entry
+                            .location
+                            .starts_with(&format!("印刷第 {printed} 页 · "))
+                    );
+                    assert_eq!(entry.grade, Some(6));
+                    assert!(entry.has_page_reference());
+                    let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
+                        panic!("原页题组须含基础和迁移两题 {}", topic.id);
+                    };
+                    for (id, kind) in [(basic, false), (transfer, true)] {
+                        let q = &graph.questions[id];
+                        assert_eq!(q.topic, topic.id);
+                        assert_eq!(q.transfer, kind);
+                        assert!(!q.preview);
+                    }
+                    units.insert(entry.unit.as_deref().unwrap());
+                    let previous = rows.insert(
+                        entry.chapter.as_deref().unwrap(),
+                        (printed, &entry.unit, basic, transfer),
+                    );
+                    assert!(previous.is_none(), "重复的页码选练入口 {}", topic.id);
+                }
+                rows
+            });
+            if registered {
+                assert!(!activities[0].is_empty(), "缺少本册原页题组 {}", topic.id);
+                assert_eq!(
+                    activities[0], activities[1],
+                    "两个册名给出了不同的题组 {}",
+                    topic.id
+                );
+                registered_topics += 1;
+            }
+        }
+        assert!(registered_topics >= 54);
+        for unit in [
+            "负数",
+            "百分数（二）",
+            "生活与百分数",
+            "圆柱与圆锥",
+            "比例",
+            "自行车里的数学",
+            "数学广角——鸽巢问题",
+            "整理和复习",
+        ] {
+            assert!(units.contains(unit), "缺少目录板块 {unit}");
+        }
+    }
+
+    #[test]
     fn marine_geography_sections_offer_printed_page_practice_for_every_registered_topic() {
         let graph = Catalog::embedded().unwrap();
         let sections = [
