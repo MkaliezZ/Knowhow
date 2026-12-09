@@ -1576,6 +1576,46 @@ mod tests {
     }
 
     #[test]
+    fn senior_math_first_book_glossary_keeps_both_pages_and_distinct_question_pairs() {
+        let graph = Catalog::embedded().unwrap();
+        let mut entries = BTreeSet::new();
+        let mut questions = BTreeSet::new();
+        for (printed, expected) in [(258, 28), (259, 18)] {
+            let reference = format!(
+                "https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page={}",
+                printed + 7
+            );
+            let mut count = 0;
+            for topic in graph.topics.values().filter(|t| t.subject == "数学") {
+                for edition in topic.editions.iter().filter(|e| {
+                    e.name == "人教A版"
+                        && e.volume == "必修 第一册"
+                        && e.unit.as_deref() == Some("部分中英文词汇索引")
+                        && e.reference.as_deref() == Some(&reference)
+                }) {
+                    assert_eq!(edition.grade, Some(10));
+                    assert!(
+                        edition
+                            .location
+                            .starts_with(&format!("印刷第 {printed} 页"))
+                    );
+                    assert!(entries.insert(edition.chapter.as_deref().unwrap()));
+                    let [basic, transfer] = edition.diagnostic_questions.as_slice() else {
+                        panic!("词条缺少两道配套练习");
+                    };
+                    for (id, is_transfer) in [(basic, false), (transfer, true)] {
+                        assert!(questions.insert(id));
+                        assert_eq!(graph.questions[id].topic, topic.id);
+                        assert_eq!(graph.questions[id].transfer, is_transfer);
+                    }
+                    count += 1;
+                }
+            }
+            assert_eq!(count, expected, "印刷第 {printed} 页词条数");
+        }
+    }
+
+    #[test]
     fn junior_history_books_keep_page_specific_pairs_for_each_lesson_and_chronology_page() {
         let graph = Catalog::embedded().unwrap();
         let books = [
