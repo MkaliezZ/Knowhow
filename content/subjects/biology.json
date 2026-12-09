@@ -17079,6 +17079,21 @@
           "chapter": "1.2 Data, Sampling, and Variation · sampling bias",
           "location": "1.2 Data, Sampling, and Variation · sampling bias · 从纸卡的纳入规则识别抽样偏差，限定统计结果能代表的对象。",
           "reference": "https://openstax.org/books/introductory-business-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling"
+        },
+        {
+          "name": "人教A版数学（生物统计拓展）",
+          "volume": "数学必修第二册（生物统计选读）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第九章 统计 · 小结",
+          "chapter": "第九章 统计 · 小结 · 样本的代表性",
+          "location": "印刷第 223 页 · 由样本的纳入条件判断调查结论适用的人群或生物范围。",
+          "reference": "https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=230",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d296fc79-8d47-4b18-862c-6df49adc2ce0&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.biotech-selective-observation-and-missed-members.page-evidence-basic",
+            "biology.biotech-selective-observation-and-missed-members.page-evidence-transfer"
+          ]
         }
       ]
     },
@@ -17597,6 +17612,21 @@
           "chapter": "1.2 Themes and Concepts of Biology · levels of organization",
           "location": "1.2 Themes and Concepts of Biology · levels of organization · 按细胞、组织、器官和完整个体分层，在单类细胞中记录到的变化先归入对应层次。",
           "reference": "https://openstax.org/books/biology-ap-courses/pages/1-2-themes-and-concepts-of-biology"
+        },
+        {
+          "name": "人教版",
+          "volume": "必修1 分子与细胞",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第1章 走近细胞 · 第1节 细胞是生命活动的基本单位",
+          "chapter": "第1章 走近细胞 · 第1节 细胞是生命活动的基本单位 · 细胞所处的生命系统层次",
+          "location": "印刷第 5 页 · 从缩手反射示意图辨别单个细胞、多个组织协作和个体反应的证据。",
+          "reference": "https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=14",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9d522562-b529-446c-9b5b-084812beee6e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.biotech-animal-cell-model-versus-whole-organism-scope.page-evidence-basic",
+            "biology.biotech-animal-cell-model-versus-whole-organism-scope.page-evidence-transfer"
+          ]
         }
       ]
     },
@@ -17625,6 +17655,35 @@
           "chapter": "第3课第1节 · proportions，分子与分母",
           "location": "第3课第1节 · proportions，分子与分母 · 计算虚拟观察单元的存活比例时，以满足条件的部分作分子、同一批观察的全部个体作分母。",
           "reference": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section1.html"
+        },
+        {
+          "name": "人教A版数学（生物统计拓展）",
+          "volume": "数学必修第二册（生物统计选读）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第九章 统计 · 9.2 用样本估计总体",
+          "chapter": "第九章 统计 · 9.2 用样本估计总体 · 在观察表中选对频数和分母",
+          "location": "印刷第 195 页 · 将频数除以相应样本量的读表方法，用于区分全样本比例和存活组内比例。",
+          "reference": "https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=202",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d296fc79-8d47-4b18-862c-6df49adc2ce0&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.biotech-animal-cell-count-viability-and-function-readouts.page-evidence-basic",
+            "biology.biotech-animal-cell-count-viability-and-function-readouts.page-evidence-transfer"
+          ]
+        },
+        {
+          "name": "美国CDC统计学教学读本",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "第3课第1节 · 比例中的分子和分母",
+          "location": "印刷第 3-5 页 · 同一子集在不同总体中所占的比例取决于分母；读给定记录表时先标出计数范围。",
+          "reference": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/SS1978.pdf#page=184",
+          "band": "高中",
+          "diagnostic_questions": [
+            "biology.biotech-animal-cell-count-viability-and-function-readouts.q1",
+            "biology.biotech-animal-cell-count-viability-and-function-readouts.q4"
+          ]
         }
       ]
     },
@@ -64113,6 +64172,96 @@
       "unit": "微克",
       "tolerance": 0.05,
       "transfer": true
+    },
+    {
+      "id": "biology.biotech-selective-observation-and-missed-members.page-evidence-basic",
+      "topic": "biology.biotech-selective-observation-and-missed-members",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "学校把路灯下拍到的夜蛾整理成图册。若要说明校园里所有飞蛾的组成，最先需要核对什么？",
+      "options": [
+        "这一本图册印了多少份",
+        "没有到灯下的飞蛾是否也有机会被记录",
+        "每张照片是否都换成彩色"
+      ],
+      "correct": 1,
+      "hint": "先找出哪些对象能进入样本。",
+      "feedback": "调查只收录灯下的记录，能否推广到全校园取决于样本怎样覆盖总体。"
+    },
+    {
+      "id": "biology.biotech-selective-observation-and-missed-members.page-evidence-transfer",
+      "topic": "biology.biotech-selective-observation-and-missed-members",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两班都统计校园树叶的完整比例。甲班只拍树上易看清的叶，乙班把同一区域落叶也列入。直接比较两个百分数前应先做什么？",
+      "options": [
+        "删除两班样本末尾的同样条数",
+        "把每班样本量都写成百分数",
+        "约定要比较的叶片范围，并统一纳入规则"
+      ],
+      "correct": 2,
+      "hint": "想一想两班的分母各包含谁。",
+      "feedback": "两组叶片进入记录的条件不同。先统一调查对象和抽样方法，才能比较同一个指标。"
+    },
+    {
+      "id": "biology.biotech-animal-cell-model-versus-whole-organism-scope.page-evidence-basic",
+      "topic": "biology.biotech-animal-cell-model-versus-whole-organism-scope",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "资料显示一个感觉神经细胞对刺激有反应。要写一句直接由该资料支持的结论，应选哪项？",
+      "options": [
+        "这个个体一定完成了缩手动作",
+        "这个个体的所有肌细胞都已收缩",
+        "该细胞在这次记录中对刺激有反应"
+      ],
+      "correct": 2,
+      "hint": "先确定记录来自哪一个层次。",
+      "feedback": "记录的对象是一个细胞。完整反射还涉及感受、传递和肌肉活动等环节。"
+    },
+    {
+      "id": "biology.biotech-animal-cell-model-versus-whole-organism-scope.page-evidence-transfer",
+      "topic": "biology.biotech-animal-cell-model-versus-whole-organism-scope",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "甲图画出单个肌细胞收缩，乙图记录同一动物受提示后整条前肢的运动。若问整条前肢有没有动，首先引用哪条证据？",
+      "options": [
+        "乙图，并说明它记录的是整条前肢的运动",
+        "只引用甲图，因为细胞收缩必然使整条前肢运动",
+        "把两个层次的结果相加作为运动次数"
+      ],
+      "correct": 0,
+      "hint": "问题中的观察对象是整条前肢。",
+      "feedback": "乙图与所问层次对应。甲图可说明一个细胞的活动，仍需整体层次的记录来回答前肢是否运动。"
+    },
+    {
+      "id": "biology.biotech-animal-cell-count-viability-and-function-readouts.page-evidence-basic",
+      "topic": "biology.biotech-animal-cell-count-viability-and-function-readouts",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "给定一张模拟细胞记录表，共有 100 个观察单元，80 个标记为存活，其中 20 个显示目标功能。显示目标功能的占全部观察单元的百分之几？",
+      "options": [
+        "25%",
+        "80%",
+        "20%"
+      ],
+      "correct": 2,
+      "hint": "用有目标功能的个数除以全部观察单元数。",
+      "feedback": "全样本有 100 个，其中 20 个显示目标功能，20 ÷ 100 = 20%。"
+    },
+    {
+      "id": "biology.biotech-animal-cell-count-viability-and-function-readouts.page-evidence-transfer",
+      "topic": "biology.biotech-animal-cell-count-viability-and-function-readouts",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "另一张记录表只选取存活的 30 个单元，其中 12 个有某项功能。原始样本共 60 个，另 30 个均已确认没有该功能。40% 和 20% 分别描述什么？",
+      "options": [
+        "40% 是全样本的比例，20% 是存活组内的比例",
+        "40% 是存活组内的比例，20% 是全样本的比例",
+        "两个数都表示存活组内的比例"
+      ],
+      "correct": 1,
+      "hint": "两次计算的分子都是 12，分母是 30 或 60。",
+      "feedback": "功能阳性个数同为 12，12 ÷ 30 = 40%，12 ÷ 60 = 20%。报告比例需要指明分母。"
     }
   ]
 }

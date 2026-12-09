@@ -12545,7 +12545,7 @@
           {
             "printed_page": 105,
             "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/112.jpg",
-            "sha256": "52d481091707f171bfc9cf344b43b89ead9616df5044e31e2baa6f7d96c046df"
+            "sha256": "19d21e2d2af0f390072cde3085a289d0380b64719f7cac581b9da7c342c288db"
           }
         ]
       },
@@ -12642,9 +12642,169 @@
       "edge_graded_answers": 38
     }
   },
+  "biology_sample_denominators_and_levels_of_organization": {
+    "guide": "content/standards/biology.md#样本分母与生命系统层次",
+    "topics": [
+      "biology.biotech-selective-observation-and-missed-members",
+      "biology.biotech-animal-cell-model-versus-whole-organism-scope",
+      "biology.biotech-animal-cell-count-viability-and-function-readouts"
+    ],
+    "entries": [
+      {
+        "grade": 11,
+        "name": "人教A版数学（生物统计拓展）",
+        "volume": "数学必修第二册（生物统计选读）",
+        "page": 223,
+        "reference": "https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=230"
+      },
+      {
+        "grade": 10,
+        "name": "人教版",
+        "volume": "必修1 分子与细胞",
+        "page": 5,
+        "reference": "https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=14"
+      },
+      {
+        "grade": 11,
+        "name": "人教A版数学（生物统计拓展）",
+        "volume": "数学必修第二册（生物统计选读）",
+        "page": 195,
+        "reference": "https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=202"
+      },
+      {
+        "grade": 11,
+        "name": "美国CDC统计学教学读本",
+        "volume": "公开配套资料（课堂应用）",
+        "page": "3-5",
+        "reference": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/SS1978.pdf#page=184"
+      }
+    ],
+    "source_files": [
+      {
+        "url": "https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0",
+        "sha256": "d54f89313043a8b2cfb2fb0f0a76c4b939e0482dfa7e6bcfaef681bb0e11347f"
+      },
+      {
+        "url": "https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e",
+        "sha256": "b02fac36b03bce0898410915fb4abecb3f62f287ee9aafb776f7b758b06806c6"
+      },
+      {
+        "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/SS1978.pdf",
+        "sha256": "30256d4fa0d56481e6b55ae91eb2b45452ccca0c035ebdecc6ede3b7c7d8ee8b"
+      }
+    ],
+    "added_diagnostic_questions": 6,
+    "activities": 4,
+    "subject": {
+      "registered": 564,
+      "diagnostic_questions": 2246,
+      "with_page_reference": 556,
+      "with_page_anchored_practice": 200,
+      "missing_page_reference": 8,
+      "pending_page_anchored_practice": 364
+    },
+    "nine_priority_subjects": {
+      "topics": 7780,
+      "diagnostic_questions": 95683,
+      "with_page_reference": 7772,
+      "with_page_anchored_practice": 4421,
+      "pending_page_anchored_practice": 3359
+    },
+    "catalog": {
+      "topics": 23715,
+      "diagnostic_questions": 128563,
+      "links": 33184,
+      "cross_subject_links": 5120,
+      "weakly_connected_components": 1
+    },
+    "verification": {
+      "rust_tests_passed": 180,
+      "release_build": true,
+      "catalog_check": true,
+      "coverage_enforced": true,
+      "clippy_warnings": 0,
+      "original_page_http_requests": 55,
+      "sessions_resumed_after_restart": 4,
+      "edge_activities": 4,
+      "edge_answers": 8,
+      "nine_subjects_opened_graph_and_completed_two_questions_each": true
+    },
+    "junior_book_inventory": [
+      {
+        "subject": "math",
+        "edition": "人教版（2022课标）",
+        "volume": "八年级下册",
+        "registered": 285,
+        "with_book_page_practice": 6,
+        "pending_in_book": 279,
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+        "pdf": "https://jks-ai.bdfz.net/pdf/e91a6f80-2a9a-4452-a47e-b9ec164156ff",
+        "sha256": "0a82b2e6e1f0b3dbccdfb3d6afb8b943d9dc5ad04eaa59fc6e787c26d5946adf",
+        "pdf_pages": 206
+      },
+      {
+        "subject": "physics",
+        "edition": "人教版（2022课标）",
+        "volume": "八年级上册",
+        "registered": 74,
+        "with_book_page_practice": 13,
+        "pending_in_book": 61,
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc",
+        "pdf": "https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391",
+        "sha256": "1f6f8405e480209a157479615436ce6ff14d68d0cf2c7fc6f74ff754ed123819",
+        "pdf_pages": 170
+      },
+      {
+        "subject": "geography",
+        "edition": "人教版（2022年课标修订）",
+        "volume": "七年级上册",
+        "registered": 54,
+        "with_book_page_practice": 0,
+        "pending_in_book": 54,
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4d045a6b-46f3-42de-9c91-89bc443cbeff&catalogType=tchMaterial&subCatalog=dzjc",
+        "pdf": "https://jks-ai.bdfz.net/pdf/4d045a6b-46f3-42de-9c91-89bc443cbeff",
+        "sha256": "dd405cb3279d4aba4325e31acfffa2f5a371320ef569781fcab871efa3c9e130",
+        "pdf_pages": 129
+      },
+      {
+        "subject": "biology",
+        "edition": "人教版（2022课标）",
+        "volume": "七年级上册",
+        "registered": 58,
+        "with_book_page_practice": 0,
+        "pending_in_book": 58,
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc",
+        "official_catalog": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/405270eb-9f00-4bba-b0f6-da863340625f.json",
+        "official_title": "（根据2022年版课程标准修订）义务教育教科书·生物学七年级上册"
+      },
+      {
+        "subject": "history",
+        "edition": "统编版",
+        "volume": "八年级下册",
+        "registered": 104,
+        "with_book_page_practice": 37,
+        "pending_in_book": 67,
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&catalogType=tchMaterial&subCatalog=dzjc",
+        "pdf": "https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac",
+        "sha256": "25291c68632939976a0554c6f5739af8ae814ba4e1c5454186f7066c435247a5",
+        "pdf_pages": 158
+      },
+      {
+        "subject": "chemistry",
+        "edition": "人教版（2022课标）",
+        "volume": "九年级上册",
+        "registered": 63,
+        "with_book_page_practice": 0,
+        "pending_in_book": 63,
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=dzjc",
+        "official_catalog": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/8c419b19-b3a9-4dbf-a8b4-546b7d337528.json",
+        "official_title": "（根据2022年版课程标准修订）义务教育教科书·化学九年级上册"
+      }
+    ]
+  },
   "next_focus": {
-    "subject": "初中六册道德与法治的 67 课均已逐课选练。按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治各课的细分概念和专项选题，补生物 11 个在库点的原页，继续核对地理教材附录、节内活动与其他版本的细分概念。核对人教版高中化学节内探究、研究与实践及其他教材版本，同时核对高中生物《生物技术与工程》其余 7 节，人教 A 版高中数学五册的 73 个编号小节均有固定题组，18 章各有三项复习活动，接续其他章末题型及建模、探究和阅读。统编历史六册 134 课、13 项学史方法与 15 页大事年表均有固定题组。按九科清单继续补课内细分内容，英语 1,137 个、语文 783 个和道德与法治 254 个在库点已有同页题组，数学剩 1,369 个、物理剩 355 个、历史剩 664 个在库点待配。数学必修第一册的 270 个在库点均已有同页题组；必修第二册248个在库点也均已配本册题组。选择性必修第一册174个在库点和统编七上历史83个在库点均已配齐本册题组。数学选择性必修第二册108个在库点和统编七下历史103个在库点已配齐本册题组。数学选择性必修第三册157个在库点、统编八上历史110个在库点均已配齐。高中数学人教A版五册的957个知识点册次均已配本册原页题组。八下数学第 105 页和八上物理第一章已接入 19 个本册原页活动，下一批继续八下数学其他页、八上物理后续章，以及地理等优先学科；统编八下历史还有67个本册在库点待配。继续核对高中物理六册的其他章末题型、实验扩展与节内细分知识点。",
-    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 600 个在库知识点均有原页定位，九科剩余 11 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
+    "subject": "初中六册道德与法治的 67 课均已逐课选练。按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治各课的细分概念和专项选题，补生物剩余 8 个在库点的原页，继续核对地理教材附录、节内活动与其他版本的细分概念。核对人教版高中化学节内探究、研究与实践及其他教材版本，同时核对高中生物《生物技术与工程》其余 7 节，人教 A 版高中数学五册的 73 个编号小节均有固定题组，18 章各有三项复习活动，接续其他章末题型及建模、探究和阅读。统编历史六册 134 课、13 项学史方法与 15 页大事年表均有固定题组。按九科清单继续补课内细分内容，英语 1,137 个、语文 783 个和道德与法治 254 个在库点已有同页题组，数学剩 1,369 个、物理剩 355 个、历史剩 664 个在库点待配。数学必修第一册的 270 个在库点均已有同页题组；必修第二册248个在库点也均已配本册题组。选择性必修第一册174个在库点和统编七上历史83个在库点均已配齐本册题组。数学选择性必修第二册108个在库点和统编七下历史103个在库点已配齐本册题组。数学选择性必修第三册157个在库点、统编八上历史110个在库点均已配齐。高中数学人教A版五册的957个知识点册次均已配本册原页题组。八下数学第 105 页和八上物理第一章已接入 19 个本册原页活动，下一批继续八下数学其他页、八上物理后续章，以及地理等优先学科；统编八下历史还有67个本册在库点待配。继续核对高中物理六册的其他章末题型、实验扩展与节内细分知识点。",
+    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 600 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
       "publisher_image_base": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image",
