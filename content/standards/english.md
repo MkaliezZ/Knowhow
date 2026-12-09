@@ -4,6 +4,32 @@
 
 六个知识点可从知识点详情返回课标原页，也可按课标、案例和具体任务选练。九年级 5 个入口覆盖国际合作简讯和探险日记，高中 13 个入口覆盖外交年表、公共保障、英语记忆报告和灾害报道。16 个入口关联课标题证，两项课堂任务的准备题分别服务于模拟采访和独立作品。两项课堂表现仍按观察记录评价。 [义教探险日记案例](https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=191) · [高中灾害报道案例](https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=168)
 
+## 从教材原页选择英语题组
+
+1,137 个在库英语知识点各有至少一个可按原页选择的基础、迁移题组。下表列出补齐的 17 个入口。表中按教材的实际使用年级列册次；同一项高中用法也可在高三专题复习中出现。
+
+| 册次 | 学习任务 | 教材栏目与原页 |
+| --- | --- | --- |
+| 四年级上册 | 在词首和词中听辨 ph | [Unit 4 Helping in the community，第 42 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/47.jpg) |
+| 四年级下册 | 核对买赠告示的商品与数量 | [Unit 4 Going shopping，第 45 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/50.jpg) |
+| 四年级下册 | 标出句中重音并更正听错的颜色 | [Appendix 5 Pronunciation，第 88 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/93.jpg) |
+| 五年级上册 | 按日期用英语讲清植物的生长顺序 | [Unit 5 Food we eat，第 59 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/64.jpg) |
+| 五年级上册 | 从三条河流的发源地解释水塔称呼 | [Unit 6 Nature and us，第 73 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/78.jpg) |
+| 五年级下册 | 听辨 ey 的两种词尾读音 | [Unit 1 Following the rules，第 6 页](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=12) |
+| 五年级下册 | 用英文说明种子怎样到了新地点 | [Unit 5 Travelling around，第 61 页](https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=67) |
+| 六年级上册 | 核对付现金和用手机付款的条件 | [Unit 4 Managing money well，第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/54.jpg) |
+| 九年级上册 | 从通知和发言中记下任务要找的信息 | [Unit 4 Our Memory，第 36 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/45.jpg) |
+| 必修第一册 | 从前置地点读出出现的人或物 | [Unit 2 Travelling Around，第 103 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/110.jpg) |
+| 必修第三册 | 从升调和上下文判断谁接着说 | [Unit 2 Morals and Virtues，第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/22.jpg) |
+| 必修第三册 | 用强调句更正行动者 | [Unit 5 The Value of Money，第 96 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/103.jpg) |
+| 必修第二册 | 用 only 前置说明事情何时才发生 | [Unit 2 Wildlife Protection，第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/100.jpg) |
+| 选择性必修第三册 | 用具体工作记录说明工匠精神 | [Unit 2 A life's work，第 29 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3833818d-30c5-4e08-a9b3-2da808a9e6d3.t/zh-CN/1787023699721/transcode/image/36.jpg) |
+| 选择性必修第二册 | 区分证据提示的结论和行动建议 | [Unit 3 Food and Culture，第 101 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/108.jpg) |
+| English Language, Student Book, Senior Six (2023) | 写出与过去事实相反的条件和结果 | [Unit 6 · Incomes and Taxes，第 107 页](https://elearning.reb.rw/pluginfile.php/42587/mod_resource/content/1/English%20S6_SB.pdf#page=119) |
+| Literature in English, Student Book, Senior Six | 按五行诗的韵式修改结尾 | [Unit 4 · Limericks，第 74 页](https://elearning.reb.rw/pluginfile.php/86877/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S6-SB.pdf#page=82) |
+
+词尾 ey 和字母组合 ph 的四道题配有听辨音频。句子重读和升调活动使用标记文字判断表达意图。两项 Senior Six 活动采用卢旺达基础教育委员会学生用书，分别练习过去虚拟条件及五行打油诗的韵式。
+
 ## 教材原页选练
 
 下列 10 项活动各有一道基础题和一道迁移题。听力使用原创配音，作答反馈附台词；演练题另配一张校园路线图。学习页按表中册次和活动名可直接选练。
