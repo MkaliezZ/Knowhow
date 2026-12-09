@@ -2,12 +2,12 @@
 
 在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
 
-六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。282 项活动共使用 555 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。340 项活动共使用 667 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
 
 | 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 | 本册在库点 | 已配本册题组 | 待配知识点 |
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
 | [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 84 | 83 | 83 | 0 |
-| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 46 | 100 | 45 | 55 |
+| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 104 | 103 | 103 | 0 |
 | [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 36 | 107 | 34 | 73 |
 | [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 40 | 104 | 37 | 67 |
 | [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 39 | 110 | 37 | 73 |
@@ -108,6 +108,40 @@
 | （一）如何读懂文献史料 | [在文献史料中提取主张并保留话语背景（第 130 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=135) |
 | （二）如何把握史事要素 | [用史事要素卡区分起因、经过、结果和影响（第 131 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=136) |
 | 附录 · 中国古代史大事年表（下） | [区分隋建国和隋统一全国（第 132 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=137) · [按时序区分蒙古统一、元建国与全国统一（第 133 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=138) |
+
+### 七年级下册细分知识点
+
+本册 103 个在库知识点均可从本册书页进入基础题和迁移题，共 104 个活动。下表列出这次补齐的 58 项。第 127 页比较清代典籍的编排和查检用途，第 128 页以有时代与地点线索的画作讨论节日传承，第 130 页区分史传里的说话者、编撰者及现代释义。
+
+| 教材栏目 | 活动及印刷页 |
+| --- | --- |
+| 第1课 隋朝统一与灭亡 | [从《隋书》的流求记述追查早期跨海活动（5）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=10) · [用多类史料解释隋朝为何迅速灭亡（7）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=12) |
+| 第5课 隋唐时期的民族交往与交融 | [对照地图和文书辨认唐代各区域交往与治理（29）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=34) |
+| 第6课 隋唐时期的中外文化交流 | [用有出处的器物和住址记录解释唐代中外往来（33）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=38) |
+| 第7课 隋唐时期的科技与文化 | [比较孙思邈医书与官修本草的历史作用（38）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=43) · [用观测与历日核对解释一行的历法工作（38）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=43) · [对照韩愈与柳宗元的材料认识唐代思想争论（39）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=44) |
+| 第7课 隋唐时期的科技与文化 | [比较李白、杜甫、白居易的作品怎样呈现社会经验（39）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=44) · [用地点和时代辨认隋唐书画与敦煌壁画（40）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=45) |
+| 第8课 北宋的政治 | [用军权和行政权解释北宋加强中央控制（45）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=50) |
+| 第10课 金与南宋对峙 | [用不同史事解释抗金与宋金和议（55）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=60) |
+| 第11课 元朝的建立与统一 | [用元统一进程和作品理解文天祥的历史选择（60）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=65) · [把元代不同边疆管理机构放到区域框架中（62）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=67) · [用迁徙、生产和制度资料认识元代各群体交往（62）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=67) |
+| 第12课 辽宋夏金元时期经济的繁荣 | [从稻种和水利解释宋代南方农业变化（64）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=69) · [用作坊、商品和分工证据认识宋元手工业（66）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=71) |
+| 第13课 辽宋夏金元时期的对外交流 | [用驿站、交通线和旅行记录解释宋元中外交往（71）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=76) · [用文献比较火药应用和传播的历史证据（74）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=79) |
+| 第14课 辽宋夏金元时期的科技与文化 | [从科学著述辨认观察、解释与改进的记录（79）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=84) · [从苏颂的水运仪象台区分天文观测与计时装置（79）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=84) · [用测量记录理解郭守敬与授时历（79）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=84) |
+| 第14课 辽宋夏金元时期的科技与文化 | [从注释文本与教育材料理解宋代理学（80）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=85) · [用体裁和场景比较宋词、元曲及城市文化（81）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=86) · [比较《资治通鉴》的编年结构与纪传体（82）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=87) |
+| 第14课 辽宋夏金元时期的科技与文化 | [用作品场景和出处理解宋元书画的历史价值（83）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=88) |
+| 第15课 明朝的统治 | [区分明朝建立、元朝退回北方和迁都北京（86）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=91) · [区分明代内阁辅政与厂卫监督（87）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=92) · [比较科举取士和明代八股文的限制（88）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=93) |
+| 第15课 明朝的统治 | [用地方记录辨认明代东北的奴儿干都司（89）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=94) |
+| 第16课 明朝的对外关系 | [从沿海史料解释戚继光抗倭保护的对象（94）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=99) · [区分隆庆和议与万历援朝的对象与影响（95）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=100) · [用港口与管理记录理解明代海贸和澳门租住（95）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=100) |
+| 第17课 明朝的灭亡和清朝的建立 | [区分张居正改革中的官员考核与赋役调整（97）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=102) · [用赋税、灾害和政局解释明末起义（99）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=104) · [从编户与职责辨认八旗制度的组织特点（101）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=106) |
+| 第18课 清朝的边疆治理 | [区分荷兰侵占台湾和郑成功收复台湾的史事（102）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=107) · [从迁徙路线和安置材料理解土尔扈特回归（106）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=111) · [用不同地区与机构解释清朝巩固西北边疆（106）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=111) |
+| 第18课 清朝的边疆治理 | [用时序区分雅克萨边境冲突与尼布楚议界（107）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=112) · [按时点区分清代疆域图与岛屿治理文献（108）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=113) |
+| 第19课 清朝君主专制的强化 | [用多个社会因素解释清前期后段的矛盾（113）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=118) · [区分清代通商限制、广州十三行与马戛尔尼来华（115）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=120) |
+| 第20课 明清时期社会经济的发展 | [用工价、作坊和货运资料解释明清手工业与商业（117）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=122) · [从账册与会馆判断晋商、徽商的经营联系（118）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=123) · [用人口与土地的比值理解明清人口增长的影响（120）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=125) |
+| 第21课 明清时期的科技与文化 | [用《本草纲目》认识明代药物知识的整理（121）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=126) · [用《天工开物》辨认明代生产图说与工艺分工（122）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=127) · [用版本和术语辨认《几何原本》的明代翻译（122）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=127) |
+| 第21课 明清时期的科技与文化 | [用路线和城关遗存解释明长城的工程体系（122）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=127) · [用宫城、皇城与城市空间认识明代北京（123）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=128) · [比较明清思想家的问题意识和论证（124）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=129) |
+| 第21课 明清时期的科技与文化 | [用作品背景辨认明清小说的叙事与社会线索（125）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=130) · [用剧本、声腔与演出记录辨认昆曲和京剧的发展（126）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=131) · [按字头、分类摘录和经史子集区分清代典籍的用途（127）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=132) |
+| 第22课 活动课 我国传统节日的起源与传承 | [区分农历月日、节气和公历记录节日（128）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=133) · [用有年代和地点的风俗画核对节日习俗（128）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=133) |
+| 学史方法 （一）如何读懂文献史料 | [分清史传引语的说话者、编撰者与现代注释者（130）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=135) |
+| 学史方法 （二）如何把握史事要素 | [区分事件先后与因果（131）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=136) |
 
 ## 八年级上册
 

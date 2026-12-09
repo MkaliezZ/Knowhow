@@ -12298,8 +12298,144 @@
       "nine_subjects_http_requests": 95
     }
   },
+  "senior_math_selective_second_and_history_grade_seven_lower": {
+    "senior_math": {
+      "volume": "选择性必修 第二册",
+      "index": "content/textbooks/math-senior-pep-a-selective-second-volume.md",
+      "pdf": "https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08",
+      "sha256": "8e6a392c4fe703c327344b1c5237a895aa5a6eb3f24e79c59833734740095453",
+      "pdf_page_offset": 5,
+      "registered_topics": 108,
+      "with_book_specific_practice": 108,
+      "page_activities": 125,
+      "added_activities": 112,
+      "new_topics": [
+        "math.tile-a-fibonacci-rectangle-to-sum-squares-of-successive-terms",
+        "math.model-defective-unit-counts-with-geometric-output-and-a-changing-reject-rate",
+        "math.separate-repeated-square-area-sums-from-the-area-of-their-union"
+      ],
+      "new_questions": 58,
+      "new_links": 6,
+      "http_requests": 1271,
+      "sessions_resumed": 112,
+      "glossary_printed_page": 105,
+      "glossary_terms": 14
+    },
+    "junior_history": {
+      "volume": "七年级下册",
+      "index": "content/textbooks/history-junior.md#七年级下册细分知识点",
+      "pdf": "https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f",
+      "sha256": "cb41f952e9fdd6796b3a122c4a41ce17d38b2d0a09689fa7d6870bdd7a44fb01",
+      "pdf_page_offset": 5,
+      "registered_topics": 103,
+      "with_book_specific_practice": 103,
+      "page_activities": 104,
+      "added_activities": 58,
+      "new_topics": [
+        "history.select-a-qing-reference-work-by-its-entries-excerpts-or-four-divisions",
+        "history.bound-claims-about-festival-customs-from-a-dated-genre-painting",
+        "history.separate-a-quoted-speaker-from-a-biographer-and-a-modern-gloss"
+      ],
+      "new_questions": 6,
+      "new_links": 5,
+      "http_requests": 673,
+      "sessions_resumed": 58
+    },
+    "priority_subjects": {
+      "topics": 7771,
+      "diagnostic_questions": 95579,
+      "linked_topics": 7771,
+      "with_page_reference": 7760,
+      "with_page_anchored_practice": 4188,
+      "still_without_page_pair": {
+        "英语": 0,
+        "数学": 1505,
+        "语文": 0,
+        "物理": 367,
+        "化学": 220,
+        "生物": 367,
+        "历史": 737,
+        "地理": 387,
+        "道德与法治": 0
+      }
+    },
+    "catalog": {
+      "topics": 23706,
+      "diagnostic_questions": 128459,
+      "links": 33166,
+      "cross_subject_links": 5116,
+      "weakly_connected_components": 1
+    },
+    "verification": {
+      "rust_tests_passed": 180,
+      "cargo_fmt_check": true,
+      "cargo_clippy_warnings_as_errors": true,
+      "catalog_check": true,
+      "coverage_enforce": true,
+      "book_activities_checked_in_edge": 170,
+      "graded_answers_in_edge": 340,
+      "nine_subjects_http_requests": 95
+    },
+    "next_book_inventories": [
+      {
+        "volume": "选择性必修 第三册",
+        "pdf": "https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507",
+        "sha256": "f1c9d9863aedc86fdad2d07fcb8b89b8c9bb98c1bf2fef731a0c9a384e87d9cf",
+        "pdf_page_offset": 5,
+        "registered_topics_still_without_book_pair": 136,
+        "pending_by_first_registered_unit": {
+          "回归模型的诊断与预测": 8,
+          "变量的相关关系": 4,
+          "分类加法计数原理与分步乘法计数原理": 8,
+          "离散型随机变量的方差": 6,
+          "分类变量与列联表": 5,
+          "条件概率": 7,
+          "子集的个数有多少": 1,
+          "排列": 1,
+          "排列数": 7,
+          "组合": 1,
+          "组合数": 7,
+          "组合数的两个性质": 2,
+          "二项式定理": 7,
+          "二项式系数的性质": 6,
+          "杨辉三角的性质与应用": 2,
+          "全概率公式": 3,
+          "贝叶斯公式": 3,
+          "离散型随机变量及其分布列": 7,
+          "离散型随机变量的均值": 6,
+          "二项分布": 4,
+          "二项分布的性质": 2,
+          "超几何分布": 5,
+          "正态分布": 6,
+          "概率分布图及概率计算": 1,
+          "样本相关系数": 6,
+          "一元线性回归模型": 2,
+          "一元线性回归模型参数的最小二乘估计": 7,
+          "回归与相关": 1,
+          "独立性检验": 9,
+          "数学建模 建立统计模型进行预测": 2
+        }
+      },
+      {
+        "volume": "八年级上册",
+        "pdf": "https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998",
+        "sha256": "c39754670f25f722fcecb887003248953cfdd32745b87df4e236b944683fbcaf",
+        "pdf_page_offset": 5,
+        "registered_topics_still_without_book_pair": 73,
+        "pending_by_first_registered_unit": {
+          "第一单元 中国开始沦为半殖民地半封建社会": 12,
+          "第二单元 早期现代化的初步探索和民族危机加剧": 11,
+          "第三单元 资产阶级民主革命与中华民国的建立": 12,
+          "第四单元 新民主主义革命的兴起": 6,
+          "第五单元 从国共合作到农村革命根据地的建立": 9,
+          "第六单元 中华民族的抗日战争": 14,
+          "第七单元 人民解放战争": 9
+        }
+      }
+    ]
+  },
   "next_focus": {
-    "subject": "初中六册道德与法治的 67 课均已逐课选练。按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治各课的细分概念和专项选题，补生物 11 个在库点的原页，继续核对地理教材附录、节内活动与其他版本的细分概念。核对人教版高中化学节内探究、研究与实践及其他教材版本，同时核对高中生物《生物技术与工程》其余 7 节，人教 A 版高中数学五册的 73 个编号小节均有固定题组，18 章各有三项复习活动，接续其他章末题型及建模、探究和阅读。统编历史六册 134 课、13 项学史方法与 15 页大事年表均有固定题组。按九科清单继续补课内细分内容，英语 1,137 个、语文 783 个和道德与法治 254 个在库点已有同页题组，数学剩 1,594 个、历史剩 790 个在库点待配。数学必修第一册的 270 个在库点均已有同页题组；必修第二册248个在库点也均已配本册题组。选择性必修第一册174个在库点和统编七上历史83个在库点均已配齐本册题组。接续数学选择性必修第二、三册，现分别有93、136个在库点待配；统编七下历史还有55个本册在库点待配。继续核对高中物理六册的其他章末题型、实验扩展与节内细分知识点。",
+    "subject": "初中六册道德与法治的 67 课均已逐课选练。按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治各课的细分概念和专项选题，补生物 11 个在库点的原页，继续核对地理教材附录、节内活动与其他版本的细分概念。核对人教版高中化学节内探究、研究与实践及其他教材版本，同时核对高中生物《生物技术与工程》其余 7 节，人教 A 版高中数学五册的 73 个编号小节均有固定题组，18 章各有三项复习活动，接续其他章末题型及建模、探究和阅读。统编历史六册 134 课、13 项学史方法与 15 页大事年表均有固定题组。按九科清单继续补课内细分内容，英语 1,137 个、语文 783 个和道德与法治 254 个在库点已有同页题组，数学剩 1,505 个、历史剩 737 个在库点待配。数学必修第一册的 270 个在库点均已有同页题组；必修第二册248个在库点也均已配本册题组。选择性必修第一册174个在库点和统编七上历史83个在库点均已配齐本册题组。数学选择性必修第二册108个在库点和统编七下历史103个在库点已配齐本册题组。下一册已据原书及现有记录核得：数学选择性必修第三册136个、统编八上历史73个在库点待配。继续核对高中物理六册的其他章末题型、实验扩展与节内细分知识点。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 600 个在库知识点均有原页定位，九科剩余 11 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

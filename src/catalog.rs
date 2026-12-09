@@ -1607,6 +1607,20 @@ mod tests {
                 "8fc851b4-28df-4eaa-8e55-08d63dc1fe38",
                 83,
             ),
+            (
+                "数学",
+                "人教A版",
+                "选择性必修 第二册",
+                "99c1fb5b-d1e0-4238-90b9-a573ab84bf08",
+                108,
+            ),
+            (
+                "历史",
+                "统编版",
+                "七年级下册",
+                "d5b610a4-f7ff-4212-9749-6bebac05ee0f",
+                103,
+            ),
         ] {
             let prefix = format!("https://jks-ai.bdfz.net/pdf/{pdf_id}#page=");
             let mut registered = 0;
@@ -1660,6 +1674,14 @@ mod tests {
             ("必修 第二册", second, 10, 269, 276, 27),
             ("必修 第二册", second, 10, 270, 277, 25),
             ("选择性必修 第一册", selective, 11, 147, 152, 29),
+            (
+                "选择性必修 第二册",
+                "99c1fb5b-d1e0-4238-90b9-a573ab84bf08",
+                11,
+                105,
+                110,
+                14,
+            ),
         ] {
             let reference = format!("https://jks-ai.bdfz.net/pdf/{book_id}#page={pdf_page}");
             let mut count = 0;
