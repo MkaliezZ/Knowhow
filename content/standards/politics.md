@@ -2,6 +2,8 @@
 
 必修四册、选择性必修三册与课标列举的三个选修模块共99条编号内容要求。每条都配有基础题和新情境迁移题。另有四组综合材料，要求学生比较史料、识别数据中的混杂因素、梳理法律程序或评估公共方案。 [课标修订原书](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945054a3b52b/1766131018_2429_51743.pdf) · [逐项教材与题证](politics.json)
 
+统编高中思想政治七册学生用书的 58 个编号课次均可按印刷页选练，共有 87 个基础与迁移题组。必修课可用建国史料、企业出资表和行政机关的办理记录练习证据判断。选择性必修可从联合国机构分工、诉讼举证和带条件的预测中练习论证。教材练习可从册次与栏目进入，课标条文的直接题证另列。 [七册学生用书逐页索引](../textbooks/politics-senior-pep.md) · [课标直接题证](politics.json)
+
 | 模块 | 内容要求 | 教材与阅读 |
 | --- | ---: | --- |
 | 必修1 中国特色社会主义 | 6 | [国家教材平台](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c7c07640-970b-4def-814a-0f77eba4a2d9&catalogType=tchMaterial&subCatalog=dzjc) |

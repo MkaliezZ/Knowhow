@@ -90,7 +90,7 @@
 
 ## 生物与环境
 
-在学习页选择高中、高二、生物、人教版和《选择性必修2 生物与环境》。下表列出 14 个编号小节的 15 项练习。本册共有 74 个知识点、74 项原页活动，第二章可选水层与食物、季节与演替、林隙与光照等六项观察题。《人类活动对生态环境的影响》分别练习资源收支和生态足迹。 [各章逐页选练](biology-senior-pep-organisms-environment.md) · [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
+在学习页选择高中、高二、生物、人教版和《选择性必修2 生物与环境》。下表列出 14 个编号小节的 15 项练习。本册共有 78 个知识点、82 项原页活动。第二章可选群落结构与演替观察题，并可按第 33–37 页连续练习《群落的主要类型》的八项读图与资料判断。《人类活动对生态环境的影响》分别练习资源收支和生态足迹。 [各章逐页选练](biology-senior-pep-organisms-environment.md) · [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
 
 | 章与节 | 起页 | 活动原页 | 题组 |
 | --- | ---: | --- | --- |

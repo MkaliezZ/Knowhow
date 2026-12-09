@@ -2491,6 +2491,164 @@ mod tests {
     }
 
     #[test]
+    fn primary_science_lessons_keep_their_reviewed_pairs_under_the_original_lesson_filter() {
+        let graph = Catalog::embedded().unwrap();
+        for (grade, volume, resource, lessons, offset) in [
+            (
+                1,
+                "一年级下册",
+                "e231dd57-90b2-49c3-a82f-a44a72f8e330",
+                12,
+                5,
+            ),
+            (
+                1,
+                "一年级上册",
+                "64e96b25-9c23-498a-91da-c63e1ef531c7",
+                12,
+                5,
+            ),
+            (
+                2,
+                "二年级下册",
+                "3908f76e-f017-4002-b675-3007005d3b9a",
+                12,
+                5,
+            ),
+            (
+                2,
+                "二年级上册",
+                "4fefad7e-ded1-4b6e-8798-4c53f7d18fd3",
+                12,
+                5,
+            ),
+            (
+                3,
+                "三年级下册",
+                "92b96caf-648e-4e33-86b7-8ae0045d6087",
+                19,
+                5,
+            ),
+            (
+                3,
+                "三年级上册",
+                "514a37c8-107a-42b4-a4e7-b385debef4f2",
+                19,
+                5,
+            ),
+            (
+                4,
+                "四年级下册",
+                "00af1648-7893-427d-a8e2-ec26cd73da47",
+                18,
+                3,
+            ),
+            (
+                4,
+                "四年级上册",
+                "dc128ba8-658e-4b17-bdc9-f1de1b81d211",
+                19,
+                5,
+            ),
+            (
+                5,
+                "五年级下册",
+                "74252724-0655-41e5-80c0-8d7387eb6fad",
+                16,
+                3,
+            ),
+            (
+                5,
+                "五年级上册",
+                "e46d4ba6-c572-4fb0-b77d-d8b0e9d5a026",
+                19,
+                5,
+            ),
+            (
+                6,
+                "六年级下册",
+                "93aeceec-7684-462b-93d0-4dc12fd4c515",
+                14,
+                3,
+            ),
+            (
+                6,
+                "六年级上册",
+                "6782eaa6-91c5-4dd7-925e-a8be66aff00e",
+                19,
+                5,
+            ),
+        ] {
+            let pdf = format!("https://jks-ai.bdfz.net/pdf/{resource}#page=");
+            let mut numbered_lessons = std::collections::BTreeSet::new();
+            for topic in graph
+                .topics
+                .values()
+                .filter(|topic| topic.subject == "科学")
+            {
+                for entry in topic
+                    .editions
+                    .iter()
+                    .filter(|entry| entry.volume == volume && entry.grade == Some(grade))
+                {
+                    let Some(source_page) = entry
+                        .reference
+                        .as_deref()
+                        .and_then(|url| url.strip_prefix(&pdf))
+                    else {
+                        continue;
+                    };
+                    let Some((lesson, _)) = entry
+                        .chapter
+                        .as_deref()
+                        .and_then(|title| title.split_once(" · "))
+                    else {
+                        continue;
+                    };
+                    let Some((number, _)) = lesson
+                        .strip_prefix('第')
+                        .and_then(|label| label.split_once('课'))
+                    else {
+                        continue;
+                    };
+                    let number: usize = number.parse().unwrap();
+                    let file_page: u16 = source_page.parse().unwrap();
+                    let page = file_page.checked_sub(offset).unwrap();
+                    assert!(page > 0 && entry.location.starts_with(&format!("印刷第 {page} 页")));
+                    assert!(
+                        entry
+                            .reader
+                            .as_deref()
+                            .is_some_and(|url| url.contains(resource))
+                    );
+                    let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
+                        panic!("缺少基础或迁移题 {volume} {lesson}");
+                    };
+                    for (id, role) in [(basic, false), (transfer, true)] {
+                        let q = &graph.questions[id];
+                        assert_eq!(q.topic, topic.id);
+                        assert!(!q.preview && q.transfer == role);
+                    }
+                    assert!(
+                        topic.editions.iter().any(|old| old.name == entry.name
+                            && old.volume == volume
+                            && old.grade == Some(grade)
+                            && old.chapter.as_deref() == Some(lesson)
+                            && old.diagnostic_questions.contains(basic)
+                            && old.diagnostic_questions.contains(transfer)),
+                        "{volume} {lesson} 课名入口未接入对应题组"
+                    );
+                    numbered_lessons.insert(number);
+                }
+            }
+            assert!(
+                numbered_lessons.into_iter().eq(1..=lessons),
+                "{volume} 缺少已定位的课次"
+            );
+        }
+    }
+
+    #[test]
     fn junior_civics_closing_activities_keep_their_printed_pages_and_question_pairs() {
         let graph = Catalog::embedded().unwrap();
         for (volume, pdf, printed_pages, offset) in [

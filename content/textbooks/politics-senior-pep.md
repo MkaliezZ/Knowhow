@@ -1,0 +1,137 @@
+# 普通高中思想政治七册学生用书原页选练
+
+七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。另外，《经济与社会》和《当代国际政治与经济》各有一项综合探究。以下 87 个入口各有一道基础题和一道迁移题。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
+
+本页按印刷页码编排。电子书文件页序比印刷页大 5，例如《法律与生活》印刷第 97 页对应文件第 102 页。课堂案例的设问和选项由本库编写。 [课标要求与题证](../standards/politics.md)
+
+| 册次 | 编号课次 | 原页活动 |
+| --- | ---: | ---: |
+| [必修1 中国特色社会主义](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c7c07640-970b-4def-814a-0f77eba4a2d9&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 6 |
+| [必修2 经济与社会](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 11 |
+| [必修3 政治与法治](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=507cf8b4-327e-41ad-9f6d-babb59f5eef1&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 13 |
+| [必修4 哲学与文化](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 10 |
+| [选择性必修1 当代国际政治与经济](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9cee6cbd-4ce9-43a2-b884-895dafd832af&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 |
+| [选择性必修2 法律与生活](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc) | 10 | 18 |
+| [选择性必修3 逻辑与思维](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33a1cf09-b3e4-4874-95f4-25d38a5847c3&catalogType=tchMaterial&subCatalog=dzjc) | 13 | 15 |
+
+## 必修1 中国特色社会主义
+
+| 课次或栏目 | 原页 | 练习所用的方法 |
+| --- | --- | --- |
+| 第一课 社会主义从空想到科学、从理论到实践的发展 | [第 3 页](https://jks-ai.bdfz.net/pdf/c7c07640-970b-4def-814a-0f77eba4a2d9#page=8) | 比较土地、工具的归属和劳动产品的支配方式 |
+| 第一课 社会主义从空想到科学、从理论到实践的发展 | [第 15 页](https://jks-ai.bdfz.net/pdf/c7c07640-970b-4def-814a-0f77eba4a2d9#page=20) | 根据著作发表辨认思想主张，再比较历史行动证据 |
+| 第二课 只有社会主义才能救中国 | [第 24 页](https://jks-ai.bdfz.net/pdf/c7c07640-970b-4def-814a-0f77eba4a2d9#page=29) | 从新中国成立史料区分建立政权与制度转变 |
+| 第二课 只有社会主义才能救中国 | [第 26 页](https://jks-ai.bdfz.net/pdf/c7c07640-970b-4def-814a-0f77eba4a2d9#page=31) | 以生产资料权属的变化说明社会主义改造 |
+| 第三课 只有中国特色社会主义才能发展中国 | [第 31 页](https://jks-ai.bdfz.net/pdf/c7c07640-970b-4def-814a-0f77eba4a2d9#page=36) | 区分改革开放的历史起点和此前的所有制改造 |
+| 第四课 只有坚持和发展中国特色社会主义才能实现中华民族伟大复兴 | [第 57 页](https://jks-ai.bdfz.net/pdf/c7c07640-970b-4def-814a-0f77eba4a2d9#page=62) | 按文献类别区分理论成果与实施情况 |
+
+## 必修2 经济与社会
+
+| 课次或栏目 | 原页 | 练习所用的方法 |
+| --- | --- | --- |
+| 第一课 我国的生产资料所有制 | [第 4 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=9) | 分别核对生产资料归属、分配方式和生产安排 |
+| 第一课 我国的生产资料所有制 | [第 9 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=14) | 区分企业的出资构成与企业间的购销关系 |
+| 第二课 我国的社会主义市场经济体制 | [第 15 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=20) | 沿图示分别判断供给和需求变化对价格的压力 |
+| 第二课 我国的社会主义市场经济体制 | [第 16 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=21) | 用独立的供给和需求记录检验同一涨价现象的解释 |
+| 第二课 我国的社会主义市场经济体制 | [第 19 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=24) | 从消费是否相互排斥和能否排除付费者以外的人辨认公共物品 |
+| 第二课 我国的社会主义市场经济体制 | [第 23 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=28) | 以使用者的需要检验公共服务效果 |
+| 第二课 我国的社会主义市场经济体制 | [第 24 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=29) | 按主体辨认经营者的市场响应和政府宏观调控 |
+| 第二课 我国的社会主义市场经济体制 | [第 25 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=30) | 按实施主体及措施区分货币政策与商业银行信贷 |
+| 第三课 我国的经济发展 | [第 32 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=37) | 对照教材家乡调查，用同口径指标解释发展质量 |
+| 第四课 我国的个人收入分配与社会保障 | [第 48 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=53) | 依照收入来源区分劳动报酬与社会转移支付 |
+| 综合探究 践行社会责任 促进社会进步 | [第 57 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=62) | 从制造业职工的操作和技术改进记录辨认劳动贡献 |
+
+## 必修3 政治与法治
+
+| 课次或栏目 | 原页 | 练习所用的方法 |
+| --- | --- | --- |
+| 第一课 历史和人民的选择 | [第 2 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=7) | 在新中国成立专题中按日期和事件选择史料 |
+| 第二课 中国共产党的先进性 | [第 16 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=21) | 对照组织宗旨的正式表述与服务群众的个案 |
+| 第三课 坚持和加强党的全面领导 | [第 31 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=36) | 依据主体与法定程序区分党的依法执政和行政机关履职 |
+| 第四课 人民民主专政的社会主义国家 | [第 43 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=48) | 按工作目的区分维护社会秩序与组织社会发展 |
+| 第五课 我国的根本政治制度 | [第 48 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=53) | 把人大代表的建议、质询与国家机关的决定分开 |
+| 第六课 我国的基本政治制度 | [第 57 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=62) | 沿政协提案的提出和办理区分建议与决定 |
+| 第六课 我国的基本政治制度 | [第 61 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=66) | 结合宪法法律与自治地方层级理解自治权 |
+| 第六课 我国的基本政治制度 | [第 66 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=71) | 依居民委员会和居民会议的职能判断自治事项 |
+| 第七课 治国理政的基本方式 | [第 79 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=84) | 分别用规范文本和实施记录说明法治建设 |
+| 第八课 法治中国建设 | [第 89 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=94) | 从法治政府的职能与权责判断哪些依据要核实 |
+| 第八课 法治中国建设 | [第 91 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=96) | 从公开标准和办事记录分析程序监督 |
+| 第九课 全面推进依法治国的基本要求 | [第 97 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=102) | 按行为和主体区分立法、执法、司法与守法 |
+| 第九课 全面推进依法治国的基本要求 | [第 104 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=109) | 从程序公正与结果公正分析当事人的参与机会 |
+
+## 必修4 哲学与文化
+
+| 课次或栏目 | 原页 | 练习所用的方法 |
+| --- | --- | --- |
+| 第一课 时代精神的精华 | [第 5 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=10) | 区分具体科学所问的问题和哲学所问的一般性问题 |
+| 第二课 探究世界的本质 | [第 25 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=30) | 比较现场记录和最初假设，修订实施方案 |
+| 第三课 把握世界的规律 | [第 30 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=35) | 对照部分运行和整体效果分析相互作用 |
+| 第四课 探索认识的奥秘 | [第 52 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=57) | 以实践结果检验判断，并根据不同条件修正认识 |
+| 第五课 寻觅社会的真谛 | [第 60 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=65) | 将不同年代的社会观念放回当时生活条件中解释 |
+| 第六课 实现人生的价值 | [第 76 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=81) | 区分可查证的对象状况与基于需要的价值判断 |
+| 第六课 实现人生的价值 | [第 80 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=85) | 从劳动过程和实际贡献说明个人价值 |
+| 第七课 继承发展中华优秀传统文化 | [第 99 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=104) | 辨认传统文化中得到延续的内容与新的呈现形式 |
+| 第八课 学习借鉴外来文化的有益成果 | [第 105 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=110) | 从不同奥运会徽的文化印记迁移到跨文化解读 |
+| 第九课 发展中国特色社会主义文化 | [第 116 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=121) | 从具体作品与读者反应查证文化作品的作用 |
+
+## 选择性必修1 当代国际政治与经济
+
+| 课次或栏目 | 原页 | 练习所用的方法 |
+| --- | --- | --- |
+| 第一课 国体与政体 | [第 6 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=11) | 从比较对象区分国家性质与政权组织形式 |
+| 第二课 国家的结构形式 | [第 18 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=23) | 从权力来源与分配判断单一制和联邦制的比较维度 |
+| 综合探究 国家安全与核心利益 | [第 23 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=28) | 考察经济、社会等安全领域之间的联系 |
+| 第三课 多极化趋势 | [第 31 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=36) | 将联合声明已经表达的安排与后续落实记录区分 |
+| 第三课 多极化趋势 | [第 32 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=37) | 从共同收益和不同诉求分析合作与分歧 |
+| 第四课 世界之问 | [第 40 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=45) | 用议程与修订记录检验各方共同参与治理的主张 |
+| 第五课 中国的外交 | [第 43 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=48) | 区分独立自主的外交立场与两国达成的协议 |
+| 第六课 走进经济全球化 | [第 60 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=65) | 以同样资源在两种用途间的取舍说明放弃的备选收益 |
+| 第六课 走进经济全球化 | [第 60 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=65) | 据劳动产量的比较优势示例比较相对机会成本 |
+| 第六课 走进经济全球化 | [第 67 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=72) | 同时检验跨国分工带来的机会与供应风险 |
+| 第七课 经济全球化与中国 | [第 74 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=79) | 将交易参与记录和受益群体获得的结果分开 |
+| 第八课 主要的国际组织 | [第 91 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=96) | 根据国际组织的分工与授权核对材料出处 |
+| 第八课 主要的国际组织 | [第 94 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=99) | 从地理范围和成员资格区分组织成员与外部伙伴 |
+| 第九课 中国与国际组织 | [第 105 页](https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=110) | 沿联合国秘书长任命案例区分推荐机关和任命机关 |
+
+## 选择性必修2 法律与生活
+
+| 课次或栏目 | 原页 | 练习所用的方法 |
+| --- | --- | --- |
+| 第一课 在生活中学民法用民法 | [第 2 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=7) | 依主体是否平等区分民事活动和行政行为 |
+| 第二课 依法有效保护财产权 | [第 18 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=23) | 区分实体作品载体所有权与复制等著作权 |
+| 第三课 订约履约诚信为本 | [第 23 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=28) | 从协议当事人及格式条款约束理解合同生效的边界 |
+| 第三课 订约履约诚信为本 | [第 24 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=29) | 沿买卖双方往来区分询价、明确要约与承诺 |
+| 第四课 侵权责任与权利界限 | [第 33 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=38) | 从行为、损害和因果关系辨明需要的证据 |
+| 第五课 在和睦家庭中成长 | [第 44 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=49) | 依亲属关系和给付方向区分赡养与抚养 |
+| 第六课 珍惜婚姻关系 | [第 51 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=56) | 以依法登记的记录判断婚姻关系成立的依据 |
+| 第七课 做个明白的劳动者 | [第 62 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=67) | 对照劳动合同条款核对报酬及履行材料 |
+| 第八课 自主创业与诚信经营 | [第 72 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=77) | 区分营业登记能证明的事项和实际履约情况 |
+| 第九课 纠纷的多元解决方式 | [第 83 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=88) | 从自愿协商过程区分调解建议和协议 |
+| 第九课 纠纷的多元解决方式 | [第 84 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=89) | 按争议性质区分劳动仲裁与商事仲裁的适用情形 |
+| 第九课 纠纷的多元解决方式 | [第 87 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=92) | 按被诉行为区分民事、行政和刑事诉讼 |
+| 第十课 诉讼实现公平正义 | [第 89 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=94) | 用可能影响公正审理的情形理解回避制度 |
+| 第十课 诉讼实现公平正义 | [第 89 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=94) | 按辩护职责区分当事方意见和法院裁判 |
+| 第十课 诉讼实现公平正义 | [第 90 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=95) | 区分法律援助的申请和案件的实体结果 |
+| 第十课 诉讼实现公平正义 | [第 90 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=95) | 从法律援助事例分析法律服务如何帮助当事人参与程序 |
+| 第十课 诉讼实现公平正义 | [第 93 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=98) | 按庭审流程区分事实调查、辩论和裁判 |
+| 第十课 诉讼实现公平正义 | [第 97 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=102) | 核对行政机关对被诉行政行为承担的举证责任 |
+
+## 选择性必修3 逻辑与思维
+
+| 课次或栏目 | 原页 | 练习所用的方法 |
+| --- | --- | --- |
+| 第一课 走进思维世界 | [第 4 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=9) | 区分当下观察的现象与据此作出的推断 |
+| 第一课 走进思维世界 | [第 6 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=11) | 比较形象模型与抽象概念能够表达的信息 |
+| 第二课 把握逻辑要义 | [第 10 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=15) | 按同一时间、条件与对象检查概念是否偷换 |
+| 第三课 领会科学思维 | [第 15 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=20) | 从对日食观测结果的预言分析证据的区分力 |
+| 第四课 准确把握概念 | [第 24 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=29) | 比较修改概念内涵前后的外延 |
+| 第五课 正确运用判断 | [第 33 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=38) | 核对全称、特称判断的量项及所指范围 |
+| 第五课 正确运用判断 | [第 41 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=46) | 将充分、必要条件转换成可检查的推论方向 |
+| 第六课 掌握演绎推理方法 | [第 45 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=50) | 分别检查演绎推理的形式与前提真假 |
+| 第七课 学会归纳与类比推理 | [第 61 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=66) | 核对有限观察能否推出全称结论，并寻找反例 |
+| 第八课 把握辩证分合 | [第 79 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=84) | 从分项分析回到整体中的相互作用 |
+| 第九课 理解质量互变 | [第 81 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=86) | 依量和质的关系区分逐步变化与跨越阈值 |
+| 第十课 推动认识发展 | [第 86 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=91) | 区分辩证否定中被克服与被保留的因素 |
+| 第十一课 创新思维要善于联想 | [第 97 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=102) | 从创新思维的实践基础设计新方案的检验办法 |
+| 第十二课 创新思维要多路探索 | [第 107 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=112) | 依候选方案和筛选标准区分发散与聚合思维 |
+| 第十三课 创新思维要力求超前 | [第 116 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=121) | 写明预测的前提并在条件变化后复核预判 |

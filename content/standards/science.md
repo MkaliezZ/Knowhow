@@ -2,7 +2,20 @@
 
 第四学段的「宇宙中的地球」和「地球系统」已按课标印刷第 74、80 页逐项核查。两页 20 项要求对应 19 个在库知识点、21 个原页练习入口。 [分年级任务清单](../practice/science-junior-earth-page-practice.md)
 
-692个知识点覆盖小学一年级至初中九年级，配有2,444道诊断题。931道用于具体课标条款的书面判断，其余1,513道用于同知识点的练习与拓展。
+科学已登记 695 个知识点，覆盖小学一年级至初中九年级，共有 2,520 道诊断题。其中 963 道对应具体课标条款，其余 1,557 道用于知识点练习与拓展。
+
+## 小学科学逐课选练
+
+小学科学一至六年级十二册的 191 课均可按原页选练，共 365 项课内活动。一、二年级另有 16 项单元回顾，列出需要教师观察或查看的学生作品。按年级选册后，可以从原课名开始，也可以选择课名下的单个知识点。
+
+| 年级 | 上册 | 下册 |
+| --- | --- | --- |
+| 1 | [上册](../textbooks/science-pep-hubei-grade1-upper-2024.md) | [下册](../textbooks/science-pep-hubei-grade1-lower-2024.md) |
+| 2 | [上册](../textbooks/science-pep-hubei-grade2-upper-2024.md) | [下册](../textbooks/science-pep-hubei-grade2-lower-2024.md) |
+| 3 | [上册](../textbooks/science-pep-hubei-grade3-upper-2024.md) | [下册](../textbooks/science-pep-hubei-grade3-lower-2024.md) |
+| 4 | [上册](../textbooks/science-pep-hubei-grade4-upper-2024.md) | [下册](../textbooks/science-pep-hubei-grade4-lower-2019.md) |
+| 5 | [上册](../textbooks/science-pep-hubei-grade5-upper-2024.md) | [下册](../textbooks/science-pep-hubei-grade5-lower-2019.md) |
+| 6 | [上册](../textbooks/science-pep-hubei-grade6-upper-2024.md) | [下册](../textbooks/science-pep-hubei-grade6-lower-2019.md) |
 
 ## 课程要求与评价
 

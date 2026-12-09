@@ -18790,8 +18790,90 @@
       }
     }
   },
+  "primary_science_and_senior_politics_page_activities": {
+    "recorded_on": "2026-12-09",
+    "baseline_commit": "14edd63880d1ee6e7cd43d9d2560e0d21c146862",
+    "catalog": {
+      "topics": 24025,
+      "questions": 129871,
+      "diagnostic_questions": 129855,
+      "diagnostic_topics": 23961,
+      "links": 33736,
+      "cross_subject_links": 5219,
+      "paired_diagnostic_topics": 22033,
+      "unpaired_diagnostic_topics": 1928
+    },
+    "changes": {
+      "topics": 12,
+      "questions": 116,
+      "diagnostic_questions": 116,
+      "diagnostic_topics": 12,
+      "links": 25,
+      "cross_subject_links": 3,
+      "paired_diagnostic_topics": 450,
+      "unpaired_diagnostic_topics": -438
+    },
+    "activities": {
+      "科学": 381,
+      "生物": 9,
+      "思想政治": 87,
+      "地理": 23
+    },
+    "closed_pre_existing_gaps": 438,
+    "nine_priority": {
+      "registered": 8082,
+      "diagnostic_ready": 8082,
+      "paired": 8036,
+      "unpaired": 46
+    },
+    "other_eight_unpaired": 1882,
+    "primary_science": {
+      "lesson_volumes": 12,
+      "numbered_lessons": 191,
+      "lesson_activities": 365,
+      "unit_reviews": 16,
+      "review_volumes": 4,
+      "distinct_questions": 720,
+      "existing_questions_corrected": 24,
+      "index": "content/standards/science.md"
+    },
+    "politics": {
+      "volumes": 7,
+      "numbered_lessons": 58,
+      "projects": 2,
+      "activities": 87,
+      "index": "content/textbooks/politics-senior-pep.md"
+    },
+    "verification": {
+      "rust_tests": 189,
+      "release_sha256": "78f2d53772668626e6983710b2f55f629f1bb42811475cbc5688855dcebbe756",
+      "clippy": true,
+      "tables_verified": true,
+      "coverage_enforced": true,
+      "graph_acyclic": true,
+      "weakly_connected_components": 1,
+      "isolated_topics": 0,
+      "source_groups": 41,
+      "distinct_activity_questions": 958,
+      "offline_edge_external_page_requests": 0,
+      "http_requests": 7788,
+      "interrupted": 500,
+      "edges": 25,
+      "activities": 500,
+      "correct_grades": 2000,
+      "incorrect_grades_with_feedback": 1000,
+      "completed_corrected_retries": 500,
+      "resumed_after_restart": 500,
+      "browser_graded": 1000,
+      "browser_incorrect": 500,
+      "browser_history_resumed": 500,
+      "cross_subject_homonym_scopes": 12,
+      "representative_subject_api_requests": 188
+    },
+    "coverage_scope": "同页题组覆盖以已登记的知识点为分母。教材外沿、原配音视频、学生作品与课堂表现按分册和课程要求继续验收。"
+  },
   "next_focus": {
-    "subject": "九门优先学科共有 8,078 个在库知识点，8,012 个已有同一原页的基础题和迁移题。剩余 66 个均在高中，其中地理 46 个、生物 20 个。其余八门普通学科有 2,300 个在库点待配。继续核对正式教材尚未建档的栏目，其余小语种排在最后。",
+    "subject": "九门优先学科登记 8,082 个知识点，其中 8,036 个已有同一原页的基础题和迁移题。余下 46 个均在高中，地理 26 个、生物 20 个。其余八门普通学科还有 1,882 个在库点待配。继续核对各册尚未建档的课内栏目，其余小语种放在最后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
