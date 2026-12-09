@@ -4738,7 +4738,9 @@
         "math.long-division-placeholder-zero-quotient",
         "math.carry-through-an-interior-zero-when-multiplying-by-one-digit",
         "math.count-trailing-zeros-in-an-integer-product-by-testing-the-nonzero-parts",
-        "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place"
+        "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place",
+        "math.distinguish-a-digit-limit-from-the-absence-of-a-largest-natural-number",
+        "math.compare-additive-counting-marks-with-decimal-place-value"
       ],
       "questions": [
         "math.large-integers-four-digit-groups.q1",
@@ -4776,7 +4778,12 @@
         "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place.q3",
         "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place.q4",
         "math.exchange-a-remainder-in-a-higher-place-for-ten-times-as-many-next-place-units.q2",
-        "math.exchange-a-remainder-in-a-higher-place-for-ten-times-as-many-next-place-units.q4"
+        "math.exchange-a-remainder-in-a-higher-place-for-ten-times-as-many-next-place-units.q4",
+        "math.repair-a-rounded-factor-product-by-adjusting-every-copy-exactly-once.four-upper-basic",
+        "math.distinguish-a-digit-limit-from-the-absence-of-a-largest-natural-number.basic",
+        "math.distinguish-a-digit-limit-from-the-absence-of-a-largest-natural-number.transfer",
+        "math.compare-additive-counting-marks-with-decimal-place-value.basic",
+        "math.compare-additive-counting-marks-with-decimal-place-value.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -4906,7 +4913,8 @@
         "math.replace-two-successive-equal-partitions-with-one-combined-group-count.q4",
         "math.use-the-inverse-product-to-explain-zero-dividend-and-impossible-zero-divisor.q1",
         "math.use-the-inverse-product-to-explain-zero-dividend-and-impossible-zero-divisor.q2",
-        "math.use-the-inverse-product-to-explain-zero-dividend-and-impossible-zero-divisor.q3"
+        "math.use-the-inverse-product-to-explain-zero-dividend-and-impossible-zero-divisor.q3",
+        "math.fixed-block-product-meaning-with-capacity-limit.four-upper-basic"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5051,7 +5059,8 @@
         "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified.q1",
         "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified.q2",
         "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified.q3",
-        "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified.q4"
+        "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified.q4",
+        "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified.four-upper-basic"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5101,7 +5110,8 @@
         "math.navigate-monthly-calendar-rows-using-seven-day-weekday-offsets.q4",
         "math.division-remainder.q5",
         "math.division-remainder.q6",
-        "math.sequence-gap-count-vs-mark-count-endpoints.one-lower-page-basic"
+        "math.sequence-gap-count-vs-mark-count-endpoints.one-lower-page-basic",
+        "math.division-remainder.four-upper-basic"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5118,7 +5128,8 @@
         "math.plane-straight-lines-extend-before-classify",
         "math.set-square-perpendicular-through-point",
         "math.perpendicular-distance-from-point-to-line",
-        "math.parallel-lines-constant-perpendicular-separation"
+        "math.parallel-lines-constant-perpendicular-separation",
+        "math.trace-the-face-and-boundary-of-a-half-twisted-paper-loop"
       ],
       "questions": [
         "math.segment-ray-line.q1",
@@ -5154,7 +5165,9 @@
         "math.copy-a-segment-using-fixed-compass-opening.q6",
         "math.perpendicular-distance-from-point-to-line.q5",
         "math.perpendicular-distance-from-point-to-line.q6",
-        "math.segment-ray-line.q6"
+        "math.segment-ray-line.q6",
+        "math.trace-the-face-and-boundary-of-a-half-twisted-paper-loop.basic",
+        "math.trace-the-face-and-boundary-of-a-half-twisted-paper-loop.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9030,7 +9043,8 @@
         "math.adjacent-angle-add-subtract-check-inner-ray.q4",
         "math.adjacent-angle-add-subtract-check-inner-ray.q5",
         "math.adjacent-angle-add-subtract-check-inner-ray.q6",
-        "math.adjacent-angle-add-subtract-check-inner-ray.q7"
+        "math.adjacent-angle-add-subtract-check-inner-ray.q7",
+        "math.adjacent-angle-add-subtract-check-inner-ray.four-upper-basic"
       ],
       "evidence_sources": [
         "moe-math-2022"

@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 23,839 个知识点和发展目标，以及 128,967 道诊断题。33,393 条关系中有 5,145 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，7,236 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 668 个待配。其余八门普通学科另有 2,319 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,106 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 23,846 个知识点和发展目标，以及 128,997 道诊断题。33,405 条关系中有 5,147 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，7,332 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 579 个待配。其余八门普通学科另有 2,319 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,106 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+四上数学有 49 个已登记知识点，物理选择性必修第三册有 72 个，化学必修第二册有 75 个，生物《稳态与调节》有 65 个。这 261 个知识点都可在相应教材的原页记录中选练基础题和迁移题。 [四上数学](content/textbooks/math-primary-pep-four-upper.md) · [物理选择性必修第三册](content/textbooks/physics-senior-pep-select-third.md) · [化学必修第二册](content/textbooks/chemistry-senior-pep-required-second.md) · [生物《稳态与调节》](content/textbooks/biology-senior-pep-homeostasis.md)
 
 人教六上数学 49 个、高中物理必修第一册 64 个、地理必修第二册 51 个在库知识点均已配齐本册原页基础题与迁移题。地理另一个既有册名指向同一平台原书，其中两个知识点已在两种册名下接入同一题组。 [六上数学](content/textbooks/math-primary-pep-six-upper.md) · [物理必修第一册](content/textbooks/physics-senior-pep-required-first.md) · [地理必修第二册](content/textbooks/geography-senior-pep-required-second.md)
 

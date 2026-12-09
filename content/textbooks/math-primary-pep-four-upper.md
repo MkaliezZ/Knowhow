@@ -1,0 +1,102 @@
+# 人教版四年级上册数学原页选练
+
+本册 49 个已登记知识点有 49 处原页题组，分布在 42 个印刷页，使用 98 道不同的基础题和迁移题。
+
+在学习页选择「数学 → 小学 → 4 年级 → 人教版（2022课标） → 四年级上册」，再选择表中的活动。印刷页加 5 即为书影图序。 [国家中小学智慧教育平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc)
+
+第 33 页可用两块三角尺的已知角拼出新角。第 54 页的车辆容量支持比较座位上限，练习另给人数和预留座位。第 84 页从两种纸环的表面出发，再追踪它们的边界。
+
+## 万以上数的认识
+
+| 教材原页 | 知识点 | 学生练习 |
+| --- | --- | --- |
+| [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/8.jpg) | 用加一解释自然数没有最大数 | 举例说明给定位数内的最大值，并给任意写出的自然数找到更大的数。 |
+| [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/11.jpg) | 用零保留整数中间空着的数位 | 用空位上的零占位，反查改动后的读数和数值。 |
+| [第 11 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/16.jpg) | 用从右起每四位一组读写含万级和亿级的整数 | 从个位向左每四位分一级，再从最高一级开始读。 |
+| [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/20.jpg) | 从高位开始比较多位数大小 | 先比位数，再找从左数第一个不同的数位。 |
+| [第 16 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/21.jpg) | 区别改写成整万与四舍五入保留到万位 | 分别写出整万数的精确改写和非整万数的四舍五入结果。 |
+| [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/22.jpg) | 按指定数位作近似并判断范围 | 圈出保留位，再看紧挨右侧的数字决定是否进一。 |
+| [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/25.jpg) | 比较累加记数符号和十进位值记数 | 根据给出的两套记数规则解读同一数量，说明交换符号位置是否改变数值。 |
+
+## 1亿有多大
+
+| 教材原页 | 知识点 | 学生练习 |
+| --- | --- | --- |
+| [第 25 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/30.jpg) | 用同样薄片的叠厚推得一层平均厚度 | 用一叠同样厚的纸的总厚度和张数推算单张厚度。 |
+| [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/31.jpg) | 用有代表性的重复单位估计较大总量 | 给出每组的数量和质量，从若干组的测量估计总体。 |
+
+## 角的度量
+
+| 教材原页 | 知识点 | 学生练习 |
+| --- | --- | --- |
+| [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/33.jpg) | 用两条边张开的程度比较角的大小 | 以同一条边作起始射线，比另一条边转过的幅度。 |
+| [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/34.jpg) | 以直角、半周和一周的转动量给角分类 | 把开口同直角和平角比较，判定角的类别。 |
+| [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/34.jpg) | 用半周或一周的度数核对转动路径和余角 | 以半周或一周为已知总角度，求另一段转动还差多少。 |
+| [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/36.jpg) | 用量角器对准顶点和起边后从正确的零读数 | 对齐量角器中心和起始边，再沿对应的零刻度读取终边。 |
+| [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/37.jpg) | 对准给定起边标出所需角度并连接终边 | 从顶点画起始射线，在量角器上找准刻度再画终边。 |
+| [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/38.jpg) | 用三角板已有的角在共同顶点拼出指定角 | 用三角尺上的两个已知角拼角，检查共边和相加方向。 |
+| [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/39.jpg) | 确认分割射线在角内后建立角的和与差 | 先确认分角的射线在角内，按相邻小角的和或差验算。 |
+| [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/40.jpg) | 从当前面朝的方向换算左转或右转后的基本方位 | 把原地转向和向前移动分开记录，每转一次都更新朝向。 |
+
+## 多位数乘两位数
+
+| 教材原页 | 知识点 | 学生练习 |
+| --- | --- | --- |
+| [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/45.jpg) | 把乘整十理解为先求有几个十 | 把整十数中的十看作计数单位，解释积为什么扩大十倍。 |
+| [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/48.jpg) | 按十位和个位分别求部分积并对齐相加 | 用整十组和剩余组拆分件数，将两行部分积按数位相加。 |
+| [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/48.jpg) | 把一个乘数凑到整十后，用差量修正正确的乘积 | 把乘数拆成整十和相差的份数，每份的增减各算一次。 |
+| [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/51.jpg) | 用计算器核对输入、运算顺序与结果量级 | 用估算或重新输入检查按键记录，找出错误的数位。 |
+| [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/53.jpg) | 乘数末尾有零时先用计数单位算，再检查积末尾的零 | 把因数拆成非零末位部分与整十倍数，再检查前一部分相乘是否产生新零。 |
+| [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/55.jpg) | 用计算器列多个算例后检验自己猜到的数量规律 | 从计算器结果提出规律，再选一个新输入检验猜想。 |
+| [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/58.jpg) | 用向上或向下的估算保证买得起或判断一定超额 | 根据要证明预算够用还是不够用，决定取价格上界还是下界。 |
+| [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/59.jpg) | 按题意解释除法的余数 | 用车辆载客上限求所需车辆或可安排的完整小组，结合剩余人数决定商的取整方向。 |
+| [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/59.jpg) | 先扣除已经占用的容量，再用剩余量安排等量小组 | 先扣除每组预留的位置，再按相同的实际容量估计总量。 |
+
+## 加法模型和乘法模型
+
+| 教材原页 | 知识点 | 学生练习 |
+| --- | --- | --- |
+| [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/63.jpg) | 用两部分完整覆盖同一个总数 | 写出分类标准，检查两类是否有重复或遗漏，再求总人数。 |
+| [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/67.jpg) | 从每份单价和购买份数求总价或倒求未知量 | 从购物小票的单价和数量求金额，用单位检验所选算式。 |
+| [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/68.jpg) | 在两步实际问题中先求第二步要用的量 | 分别用总价差与每件差价核对省下的钱，给中间量写单位。 |
+| [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/72.jpg) | 按单位时间的路程建立速度时间路程关系 | 用同一时间单位表示速度和用时，再计算路程。 |
+| [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/73.jpg) | 按总路程和所选时间范围求分段行程的平均速率 | 从里程记录求一段路程，说明所用的时间是否包括途中停留。 |
+
+## 平行四边形和梯形
+
+| 教材原页 | 知识点 | 学生练习 |
+| --- | --- | --- |
+| [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/76.jpg) | 延长同一平面内的直线后判断相交或平行 | 在同一平面延长两条直线后判断是否相交。 |
+| [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/77.jpg) | 用三角尺的直角边过指定点画已知直线的垂线 | 让三角尺的一条直角边沿直线移动，使另一条通过指定点。 |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/78.jpg) | 在同一个点连向直线的各线段中找到垂直短线 | 从同一点连到直线的不同位置，比较斜线段与垂线段。 |
+| [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/79.jpg) | 给任意选定的底找对应的垂直高 | 从两平行线间的垂直距离出发，在题给的平行四边形上选择与指定底相对应的高。 |
+| [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/79.jpg) | 用不同位置的垂直线段检验两条平行线间距相等 | 沿垂直于两条平行线的方向作多次测量，再比较距离。 |
+| [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/83.jpg) | 在方格图上用对边走向辨认平行四边形 | 沿四边形的边分别找两组对边，检查各组方向。 |
+| [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/86.jpg) | 根据平行对边有几组区分梯形和平行四边形 | 逐组检查对边，按有一组或两组平行对边给图形归类。 |
+| [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/89.jpg) | 沿纸带追线来辨别普通纸环与莫比乌斯带 | 通过追踪纸带表面和边界说明半扭转接合带来的变化。 |
+
+## 条形统计图
+
+| 教材原页 | 知识点 | 学生练习 |
+| --- | --- | --- |
+| [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/95.jpg) | 先读纵轴刻度再比较柱形图 | 根据统计轴上一格代表的人数还原柱高，读出两项的差。 |
+| [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/95.jpg) | 用统一基线、等距刻度和等宽条表达类别数量 | 先确定轴的单位和等距刻度，再绘制等宽的柱。 |
+| [第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/98.jpg) | 根据标题、时间和参与范围限定图表能支持的结论 | 从图题与日期确定统计的时间和对象，限制结论的适用范围。 |
+| [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/102.jpg) | 用同一数量轴与图例读各类别的两组数据 | 看图例辨认每类的两根柱，在同类内比较两组数值。 |
+| [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/104.jpg) | 从复式条形图逐类核对总量为什么增减 | 按同一分类分别计算两组差值，再与总数差核对。 |
+
+## 寻找宝藏
+
+| 教材原页 | 知识点 | 学生练习 |
+| --- | --- | --- |
+| [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/109.jpg) | 从已知的一个基本方向确定其余三个 | 按指南针标出北，再找相反方向和左右相邻方位。 |
+| [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/109.jpg) | 根据相邻两个基本方向辨认东北等斜向 | 借助南北和东西两个方向辨认四个斜向方位。 |
+| [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/110.jpg) | 用两条位置线索共同筛出藏宝点 | 在校园图上同时应用地点和相对位置线索，排除只符合一条的地方。 |
+| [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/110.jpg) | 按带方向和起点的指令逐段写出行走路线 | 在校园图上标明起点，更新每一段的朝向和到达地点。 |
+| [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/112.jpg) | 以观察者当下的正前方为十二点钟判断方向 | 把观察者的正前方定为十二点钟，再确定其余点钟方位。 |
+
+## 课堂任务
+
+**沿纸环的边界回到起点。** 做两个同样大小的纸环，一个平接，一个半扭转后接合。用彩笔在接缝旁标出起点，沿一条原纸边连续描线，直到首次回到起点。再检查原纸条的另一条长边是否已经被描过。 [教材第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/89.jpg)
+
+教师核阅学生作品。交两只纸环或四张过程图，标明两条原长边、接缝和行进方向。能区分描表面中线与描边界，并用描线结果说明两个环各有几个边界圈。

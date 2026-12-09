@@ -1,8 +1,10 @@
 # 复制给 Windows Codex
 
+四上数学有 49 个已登记知识点，物理选择性必修第三册有 72 个，化学必修第二册有 75 个，生物《稳态与调节》有 65 个。这 261 个知识点都可在相应教材的原页记录中选练基础题和迁移题。 [四上数学](../../content/textbooks/math-primary-pep-four-upper.md) · [物理选择性必修第三册](../../content/textbooks/physics-senior-pep-select-third.md) · [化学必修第二册](../../content/textbooks/chemistry-senior-pep-required-second.md) · [生物《稳态与调节》](../../content/textbooks/biology-senior-pep-homeostasis.md)
+
 人教六上数学 49 个、高中物理必修第一册 64 个、地理必修第二册 51 个在库知识点均已配齐本册原页基础题与迁移题。地理另一个既有册名指向同一平台原书，其中两个知识点已在两种册名下接入同一题组。 [六上数学](../../content/textbooks/math-primary-pep-six-upper.md) · [物理必修第一册](../../content/textbooks/physics-senior-pep-required-first.md) · [地理必修第二册](../../content/textbooks/geography-senior-pep-required-second.md)
 
-九门优先学科的 7,904 个在库知识点中，7,236 个已有同一原页的基础题和迁移题，668 个待配。按科目分为数学 273、地理 192、物理 79、生物 72、化学 52。英语、语文、历史和义教道德与法治的在库点均已有同页题组，还需按正式教材检查未登记的知识与栏目。接续人教四上数学、高中物理选择性必修第三册、化学必修第二册与生物《稳态与调节》，其余小语种后置。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批原页练习的册次)
+九门优先学科的 7,911 个在库知识点中，7,332 个已有同一原页的基础题和迁移题，579 个待配。按科目分为数学 240、地理 192、生物 58、物理 52、化学 37。英语、语文、历史和义教道德与法治的在库点均已有同页题组，还需按正式教材检查未登记的知识与栏目。下一批接续人教五下数学（目录标注旧版）、物理选择性必修第二册、化学《物质结构与性质》、生物《遗传与进化》与地理《区域发展》。九上英语和高中语文必修上册另需核准教材页码，其余小语种后置。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批原页练习的册次)
 
 《中外历史纲要（下）》的四个历史材料题组已分别核对教材背景和补充史料。罗塞塔石碑题可从铭文使用的文字和法令年代入手，罗马公民权题可对读敕令与纸草残本的年代，工人状况题可查恩格斯如何结合文献与走访，战后流离失所者题可用档案目录分开登记、迁居和返乡三类证据。四项已接入对应原页。 [大英博物馆展览指南](https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=23) · [吉森大学纸草收藏](https://www.uni-giessen.de/ub/de/ueber-uns/sam/papyri-ostraka-keilschrifttafeln/papyri) · [恩格斯致英国工人](https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch00.htm) · [阿罗尔森档案 DE ITS 3](https://collections.arolsen-archives.org/en/archive/3)
 

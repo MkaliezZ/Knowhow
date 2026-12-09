@@ -1,5 +1,7 @@
 # 化学课程标准、教材和诊断题
 
+化学必修第二册的 75 个已登记知识点均有本册原页题组。第 74 页比较天然橡胶与合成橡胶。第 115 页的豆制品项目引出成分核算，练习另给湿质量、蛋白质质量分数和投入量。第 127 页可按室温溶解性表的行列及图例查证结论。 [本册逐页选练](../textbooks/chemistry-senior-pep-required-second.md)
+
 《有机化学基础》的 77 个在库知识点已配齐本册原页题组。第 141 页沿高分子主链的来源辨别再生纤维与合成纤维。第 147 页按每克干料计算吸水量，并检查凝胶吸水后为何仍保持整体。 [逐页选练](../textbooks/chemistry-senior-pep-organic-chemistry.md)
 
 必修第一册化学的 68 个在库知识点已配齐本册原页题组。第 80 页将合金牌号的成分要求逐项与样品检测区间比较。第 127 页由本册图例区分“难”与“—”，再判断现有资料能否确认沉淀组成。 [必修第一册化学逐页选练](../textbooks/chemistry-senior-pep-required-first.md)
@@ -8,7 +10,7 @@
 
 九下化学登记的 58 个知识点已全部配齐本册原页题组。第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。 [九下化学逐页选练](../textbooks/chemistry-junior-pep-nine-lower.md)
 
-九年级与普通高中现有 435 个知识点、1,716 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
+九年级与普通高中现有 436 个知识点、1,722 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
 
 ## 九年级
 
@@ -66,6 +68,6 @@
 | 年级 | 知识点 | 诊断题 | 可追溯到本版课标的题 | 专题练习 |
 | ---: | ---: | ---: | ---: | ---: |
 | 9 | 119 | 461 | 450 | 11 |
-| 10 | 112 | 445 | 435 | 10 |
+| 10 | 112 | 445 | 436 | 10 |
 | 11 | 111 | 439 | 420 | 19 |
 | 12 | 91 | 367 | 360 | 7 |
