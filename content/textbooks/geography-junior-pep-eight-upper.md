@@ -1,0 +1,127 @@
+# 人教版八年级上册地理逐页选练
+
+本册 37 个在库知识点均有指定的基础题和迁移题，可从 37 个印刷页进入。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e916d49-8495-4606-9a97-672ba6489eb8&catalogType=tchMaterial&subCatalog=dzjc)
+
+第 51 页沿黄河追踪泥沙来源和淤积，第 68 页从南水北调图例区分工程与方案，实际输水量用题给受水口记录判断。第 83 页用灌溉遗产清单制作分类图，辨认图中空白所能支持的结论。
+
+## 第一节 疆域
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 2 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/7.jpg) | 用方向和相邻地带描述中国的地理位置 | 从世界位置图说明半球位置与海陆方位；相邻国家可再对照第 5 页。 |
+| [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/10.jpg) | 用标准地图复核大陆和海岛的版图表示 | 利用疆域图、附图和图例核对岛屿的表示位置。 |
+| [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/14.jpg) | 在政区图上对应省级行政区、简称和行政中心 | 从同一行读取省级行政区、简称和行政中心，再到第 8 页地图核查位置。 |
+
+## 第二节 人口
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/19.jpg) | 从普查表分辨常住地、户籍地和年龄结构 | 用普查年龄表核对分母和时点；常住、户籍口径另见题给资料。 |
+| [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/20.jpg) | 用人口密度图梳理中国的人口地区差异 | 按相同图例比较黑河—腾冲线两侧人口密度，并检验局部例外。 |
+
+## 第三节 民族
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 21 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/26.jpg) | 用同口径普查图理解中国民族的交错分布 | 结合民族分布图和统计单位，辨认总体格局与交错居住。 |
+
+## 第一节 地形
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 25 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/30.jpg) | 用东西向地形剖面解释中国的地势阶梯 | 沿东西剖面确认地势阶梯的转折，再结合河流流向作解释。 |
+| [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/31.jpg) | 用地形图解释中国平原、盆地与山地的用地差异 | 比较各类地形的利用条件，检查将某种用地推广到所有地形的说法。 |
+
+## 第二节 气候
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/36.jpg) | 对比中国冬夏气温图中的南北差异与高地例外 | 读一月气温分布，以第 32 页七月图复查冬夏差异及高原例外。 |
+| [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/37.jpg) | 用水汽路线解释中国年降水的东南至西北差异 | 从降水量图读出东南沿海到西北内陆的总体变化，再用水汽来向解释。 |
+| [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/44.jpg) | 用夏季风和水汽解释降水季节性 | 沿夏季风箭头追踪海洋水汽，再与东部降水的季节变化对照。 |
+
+## 第三节 河流与湖泊
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/47.jpg) | 用排水去向界定流域而非行政边界 | 追踪河流最终去向，在题给水系图上划出汇入同一出口的区域。 |
+| [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/49.jpg) | 用同季节湖泊面积和进出水资料分析调蓄 | 确认湖泊与河流是否连通，再用题给同季水位与进出水记录判断调蓄变化。 |
+| [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/51.jpg) | 分河段说明长江的航运和洪水风险 | 标出上中下游的分界和水系联系，用题给通航与洪水材料判断各段条件。 |
+| [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/56.jpg) | 沿黄河追踪泥沙来源、输送和下游淤积 | 顺中游来沙、下游流速变化和淤积的位置解释泥沙传递。 |
+
+## 跨学科主题学习 探究“束水攻沙”原理
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/59.jpg) | 用对照模型探究束水攻沙及其适用条件 | 在束水攻沙模型记录中区分河道宽度、其他控制条件和观察结果。 |
+
+## 第一节 土地资源
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/65.jpg) | 用土地利用图比较中国耕地、林地与草地分布 | 根据土地资源分布活动，再对照上一页类型图，比较耕地、林地与草地。 |
+| [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/67.jpg) | 根据补给速度判断资源利用是否可持续 | 从耕地保护实例出发，在题给补给与利用量之间作比较。 |
+
+## 第二节 水资源
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/69.jpg) | 用区域和季节两种尺度判断中国水资源供需 | 比较水量的全国总数、人均值和南北分布；逐月数字由练习补充。 |
+| [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/73.jpg) | 从调水路线图分清规划线路、输水方向与实际到水量 | 对照图例和文字说明识别工程与方案，再用同一时期的出库、输水和受水记录检查实际供水。 |
+
+## 第三节 矿产资源
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/76.jpg) | 用矿产图和生产表区分储量、产量与消费地点 | 从油气田和矿产用途图分清储量与消费，再核对题给生产、运输记录。 |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/78.jpg) | 用简单碳账理解碳达峰、净零和气候适应 | 分清碳达峰与碳中和的含义，用题给同口径排放和吸收量核算。 |
+
+## 第四节 海洋资源
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/81.jpg) | 用海图比较我国近海资源的利用和保护 | 按海盐、油气、能源等用途区分海域利用，在题给海图检验空间重叠。 |
+
+## 跨学科主题学习 认识我国的“世界灌溉工程遗产”
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/87.jpg) | 用岷江分流图理解都江堰灌溉工程 | 确认灌溉工程遗产项目中列出的都江堰，按题给分水图解释下游用途。 |
+| [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/88.jpg) | 按同一版名录给灌溉遗产分类落图并解释空白区 | 记录名录截止时间，以不同符号表示工程类别，核对每个标记对应的地点并限定空白区的含义。 |
+
+## 第一节 农业
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/92.jpg) | 按水热与耕地条件解读中国农业分布 | 按水热条件和耕地位置解释农区与牧区分布，并核对粮食主产区。 |
+| [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/94.jpg) | 用对照数据评估农业技术提高产出的条件 | 用高标准农田的节水与产出目标，检查题给对照数据的土地条件和投入。 |
+
+## 第二节 工业
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/98.jpg) | 用分工和实际货流识别中国工业集聚 | 从工业生产环节出发，利用题给地区间的供货记录判断是否形成分工。 |
+| [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/102.jpg) | 用多项信息比较工业选址 | 从工业布局的实例辨认资源、市场和运输条件，再比较候选点。 |
+| [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/103.jpg) | 从科研、人才和产业环节解释中国高技术产业分布 | 以东数西算为例，区分需求地、数据传输和计算设施的区位条件。 |
+
+## 第三节 交通运输
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 101 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/106.jpg) | 用运输网络图比较中国客运与大宗货运路线 | 把客货运输网络的分布与题给线路、运价和衔接成本结合起来。 |
+| [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/111.jpg) | 用门到门时间检验高铁对出行的影响 | 从高铁站间可达时间出发，补上题给两端接驳和候车时间再比较。 |
+
+## 第一节 自然灾害与防灾减灾
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/115.jpg) | 分开灾害强度与人群暴露 | 把灾害造成的损失和灾害强度、人群暴露分别记录，人口数据由题干给出。 |
+| [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/119.jpg) | 用降雨和坡沟图判断灾害的连锁关系 | 对照灾害分布、地形和降水，检验山地坡沟中可能接续发生的灾害。 |
+| [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/120.jpg) | 用官方预警和路线图选择校园演练中的安全行动 | 从监测预警和应急响应出发，按照题给校园演练信息核对时间与路线。 |
+
+## 第二节 环境保护与发展
+
+| 印刷页 | 知识点 | 练习定位 |
+| --- | --- | --- |
+| [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/124.jpg) | 用前后与对照资料判断生态修复确有改善 | 根据分阶段的治理措施与成效，在题给同期参照点检验环境变化。 |
+| [第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/127.jpg) | 用地图、问卷和实测制定社区环境方案 | 从河道再自然化与绿色生活案例出发，核对题给社区调查的点位、时段与指标。 |

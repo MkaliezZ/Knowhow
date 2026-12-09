@@ -6856,7 +6856,9 @@
         "math.irrational-number-membership",
         "math.real-line-each-coordinate-has-unique-point",
         "math.sqrt-two-irrational-reduced-fraction-parity",
-        "math.rational-irrational-operation-invariance-and-counterexample"
+        "math.rational-irrational-operation-invariance-and-counterexample",
+        "math.disprove-a-least-positive-real-with-a-smaller-positive-witness",
+        "math.use-unbounded-digit-gaps-to-rule-out-a-repeating-decimal-tail"
       ],
       "questions": [
         "math.irrational-number-membership.q1",
@@ -6871,7 +6873,11 @@
         "math.rational-irrational-operation-invariance-and-counterexample.q1",
         "math.rational-irrational-operation-invariance-and-counterexample.q2",
         "math.rational-irrational-operation-invariance-and-counterexample.q3",
-        "math.rational-irrational-operation-invariance-and-counterexample.q4"
+        "math.rational-irrational-operation-invariance-and-counterexample.q4",
+        "math.disprove-a-least-positive-real-with-a-smaller-positive-witness.basic",
+        "math.disprove-a-least-positive-real-with-a-smaller-positive-witness.transfer",
+        "math.use-unbounded-digit-gaps-to-rule-out-a-repeating-decimal-tail.basic",
+        "math.use-unbounded-digit-gaps-to-rule-out-a-repeating-decimal-tail.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7781,7 +7787,8 @@
         "math.two-linear-measurements-with-fixed-baseline-and-unit-step",
         "math.system-common-total-equate-overlapping-groups",
         "math.rate-pair-from-opposite-and-same-direction-laps",
-        "math.system-mix-by-conserving-component-and-total-mass"
+        "math.system-mix-by-conserving-component-and-total-mass",
+        "math.recover-tiered-unit-prices-from-two-bills-above-one-cutoff"
       ],
       "questions": [
         "math.system-elimination.q1",
@@ -7829,7 +7836,9 @@
         "math.system-common-total-equate-overlapping-groups.q4",
         "math.rate-pair-from-opposite-and-same-direction-laps.q3",
         "math.system-mix-by-conserving-component-and-total-mass.q2",
-        "math.system-mix-by-conserving-component-and-total-mass.q3"
+        "math.system-mix-by-conserving-component-and-total-mass.q3",
+        "math.recover-tiered-unit-prices-from-two-bills-above-one-cutoff.basic",
+        "math.recover-tiered-unit-prices-from-two-bills-above-one-cutoff.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11673,7 +11682,8 @@
         "math.axis-aligned-rectangle-area-perimeter-from-corners",
         "math.coordinate-triangle-axis-base-perpendicular-height",
         "math.recenter-local-coordinates-while-preserving-displacements",
-        "math.identify-angle-versus-distance-location-coordinates"
+        "math.identify-angle-versus-distance-location-coordinates",
+        "math.recover-axis-vertices-from-triangle-area-and-both-axis-cases"
       ],
       "questions": [
         "math.local-map-frame-origin-orientation-and-units.q1",
@@ -11690,7 +11700,9 @@
         "math.recenter-local-coordinates-while-preserving-displacements.q4",
         "math.identify-angle-versus-distance-location-coordinates.q1",
         "math.identify-angle-versus-distance-location-coordinates.q2",
-        "math.identify-angle-versus-distance-location-coordinates.q4"
+        "math.identify-angle-versus-distance-location-coordinates.q4",
+        "math.recover-axis-vertices-from-triangle-area-and-both-axis-cases.basic",
+        "math.recover-axis-vertices-from-triangle-area-and-both-axis-cases.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
