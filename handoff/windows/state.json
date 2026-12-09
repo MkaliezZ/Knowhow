@@ -15769,8 +15769,301 @@
       "browser_answers": 260
     }
   },
+  "english_chinese_geography_and_civics_page_practice": {
+    "topics": 23846,
+    "diagnostic_questions": 129011,
+    "links": 33410,
+    "cross_subject_links": 5151,
+    "weakly_connected_components": 1,
+    "recorded_on": "2026-12-09",
+    "isolated_topics": 0,
+    "nine_priority": {
+      "registered": 7911,
+      "paired": 7338,
+      "without_page_pair": 573,
+      "reduction_from_previous_handoff": 6,
+      "remaining_by_subject": {
+        "英语": 0,
+        "数学": 240,
+        "语文": 0,
+        "物理": 52,
+        "化学": 37,
+        "生物": 58,
+        "历史": 0,
+        "地理": 186,
+        "道德与法治": 0
+      }
+    },
+    "all_diagnostic_topics": {
+      "registered": 23782,
+      "paired": 20890,
+      "without_page_pair": 2892
+    },
+    "changes": {
+      "topics": 0,
+      "questions": 14,
+      "links": 5,
+      "cross": 4,
+      "sites": 37
+    },
+    "books": [
+      {
+        "subject": "英语",
+        "edition": "人教版初中英语（新教材）",
+        "volume": "九年级上册",
+        "registered": 125,
+        "guide": "content/textbooks/english-junior-pep-grade9-upper.md",
+        "new_page_activities": 18,
+        "verified_new_page_images": 18,
+        "official_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&catalogType=tchMaterial&subCatalog=dzjc",
+        "ordered_new_page_sha256": "b5412e03193725bd6302b0158533ed89fd1bbbd99e60ba6018d562b9b0358946",
+        "verified_original_pdf_sha256": "25538732ec8a26780cfad5984fea5bccd7c755aa3a78686e8b10c1f8e2863de0",
+        "original_manifest_digest": "1212072ddb842bf1175672f81aff6922"
+      },
+      {
+        "subject": "语文",
+        "edition": "统编语文（普通高中）",
+        "volume": "必修上册",
+        "registered": 8,
+        "guide": "content/textbooks/chinese-senior-pep-required-upper.md",
+        "new_page_activities": 8,
+        "verified_new_page_images": 7,
+        "official_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b8e9a3fe-dae7-49c0-86cb-d146f883fd8e&catalogType=tchMaterial&subCatalog=dzjc",
+        "ordered_new_page_sha256": "235d1613e5edacfda840a73ecbd91a46668811b5b40b875122801eb417fb079f",
+        "verified_original_pdf_sha256": "e635902fe13148feda47872803ea3dc298509641aa3f342ba5598a1104010fe7",
+        "original_manifest_digest": "f8e3ebf065311378561be9f6c552fd50-3",
+        "alternate_edition_label": "统编高中语文（2019年审定）",
+        "alternate_label_topics": 67,
+        "distinct_topics_across_both_labels": 68
+      },
+      {
+        "subject": "地理",
+        "edition": "人教版（普通高中）",
+        "volume": "选择性必修2 区域发展",
+        "registered": 36,
+        "guide": "content/textbooks/geography-senior-pep-regional-development.md",
+        "new_page_activities": 7,
+        "verified_new_page_images": 7,
+        "official_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=db7e6c9c-44b3-4818-96c6-ce81dabb3cc7&catalogType=tchMaterial&subCatalog=dzjc",
+        "ordered_new_page_sha256": "89f5d648db2b54a8cc6aebb6253845f5d4feb3f58212f892bb5294039f27e595",
+        "verified_original_pdf_sha256": "63a7bf9c238c36955ae1c158be3b4fed9d4a3cca9b15ed705bea664271c56777",
+        "original_manifest_digest": "841ab54fec758627d193b70a2877fa17-4"
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "三年级下册",
+        "registered": 22,
+        "guide": "content/textbooks/civics-grade3.md",
+        "new_page_activities": 4,
+        "verified_new_page_images": 4,
+        "official_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=298c4008-cc8e-4ab4-ba45-a52c346e7a26&catalogType=tchMaterial&subCatalog=dzjc",
+        "ordered_new_page_sha256": "56852630d0a9667c63d5b367f806ed40dda734bf4cee8f01204c6519655a1434",
+        "verified_original_pdf_sha256": "0190d67ceb539081f72e15209c930f2206e921442dca85e8ee87f436e134a896",
+        "original_manifest_digest": "ec734085cb4cf7023d0ba3250bc16e47"
+      }
+    ],
+    "checks": {
+      "rust": 180,
+      "clippy_all_targets": true,
+      "format_check": true,
+      "check": true,
+      "coverage_enforced": true,
+      "combined_book_count": 8,
+      "activity_http": 1960,
+      "resumed_after_restart": 167,
+      "browser_answers": 334,
+      "nine_priority_http": 47,
+      "other_ordinary_http": 50,
+      "legacy_chinese": {
+        "registered": 67,
+        "paired_entries": 119,
+        "grades_answered": [
+          10,
+          11,
+          12
+        ],
+        "graded": 6,
+        "http": 81
+      }
+    },
+    "next_priority_books": [
+      {
+        "subject": "英语",
+        "edition": "人教版高中英语（2019年版）",
+        "volume": "必修第一册",
+        "id": "8e62f140-1990-411e-8831-59a69bb53c1d",
+        "points": 58,
+        "book_missing": 18,
+        "global_missing": 0,
+        "already_located": 0,
+        "located_book_gaps": 2,
+        "platform_title": "普通高中教科书·英语必修 第一册",
+        "platform_subject_tags": [
+          "英语"
+        ],
+        "unanchored": 16,
+        "cross_subject_volumes_deferred": []
+      },
+      {
+        "subject": "数学",
+        "edition": "人教版（旧版）",
+        "volume": "五年级下册",
+        "id": "83339b94-2b33-4a9b-ba0e-026b4fdd4f0e",
+        "points": 41,
+        "book_missing": 41,
+        "global_missing": 31,
+        "already_located": 31,
+        "platform_title": "义务教育教科书·数学五年级下册",
+        "platform_subject_tags": [
+          "数学"
+        ],
+        "unanchored": 0,
+        "cross_subject_volumes_deferred": []
+      },
+      {
+        "subject": "语文",
+        "edition": "统编语文（义务教育教科书）",
+        "volume": "四年级下册",
+        "id": "53d6315e-5f90-42c4-904f-2d4e95fe99ed",
+        "points": 7,
+        "book_missing": 7,
+        "global_missing": 0,
+        "already_located": 0,
+        "located_book_gaps": 7,
+        "platform_title": "义务教育教科书·语文四年级下册",
+        "platform_subject_tags": [
+          "语文"
+        ],
+        "unanchored": 0,
+        "cross_subject_volumes_deferred": []
+      },
+      {
+        "subject": "物理",
+        "edition": "人教版（2017课标）",
+        "volume": "选择性必修第二册",
+        "id": "2ee7d7fa-1920-4d37-a179-91d5fd59b8c1",
+        "points": 69,
+        "book_missing": 35,
+        "global_missing": 24,
+        "already_located": 24,
+        "platform_title": "普通高中教科书·物理选择性必修 第二册",
+        "platform_subject_tags": [
+          "物理"
+        ],
+        "unanchored": 0,
+        "cross_subject_volumes_deferred": []
+      },
+      {
+        "subject": "化学",
+        "edition": "人教版（2017课标）",
+        "volume": "选择性必修2 物质结构与性质",
+        "id": "b82cefe7-d631-4bde-baf9-352ca033cba4",
+        "points": 66,
+        "book_missing": 23,
+        "global_missing": 12,
+        "already_located": 12,
+        "platform_title": "普通高中教科书·化学选择性必修2 物质结构与性质",
+        "platform_subject_tags": [
+          "化学"
+        ],
+        "unanchored": 0,
+        "cross_subject_volumes_deferred": []
+      },
+      {
+        "subject": "生物",
+        "edition": "人教版",
+        "volume": "必修2 遗传与进化",
+        "id": "f89f0368-11c8-4a21-a767-a9102c9ce872",
+        "points": 63,
+        "book_missing": 9,
+        "global_missing": 9,
+        "already_located": 9,
+        "platform_title": "普通高中教科书·生物学必修2 遗传与进化",
+        "platform_subject_tags": [
+          "生物学"
+        ],
+        "unanchored": 0,
+        "cross_subject_volumes_deferred": []
+      },
+      {
+        "subject": "地理",
+        "edition": "人教版（普通高中）",
+        "volume": "选择性必修3 资源、环境与国家安全",
+        "id": "f07377f5-2ced-4d59-a59d-fe3b37800ead",
+        "points": 42,
+        "book_missing": 9,
+        "global_missing": 6,
+        "already_located": 6,
+        "platform_title": "普通高中教科书·地理选择性必修3 资源、环境与国家安全",
+        "platform_subject_tags": [
+          "地理"
+        ],
+        "unanchored": 0,
+        "cross_subject_volumes_deferred": [
+          [
+            "普通高中教科书 思想政治 选择性必修1《当代国际政治与经济》",
+            [
+              "思想政治"
+            ]
+          ]
+        ]
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "九年级上册",
+        "id": "03d41525-a373-4286-92c3-3f2d7cbe3b79",
+        "points": 18,
+        "book_missing": 4,
+        "global_missing": 0,
+        "already_located": 0,
+        "located_book_gaps": 4,
+        "platform_title": "（根据2022年版课程标准修订）义务教育教科书·道德与法治九年级上册",
+        "platform_subject_tags": [
+          "道德与法治"
+        ],
+        "unanchored": 0,
+        "cross_subject_volumes_deferred": []
+      }
+    ],
+    "next_original_pages_checked": [
+      {
+        "subject": "数学",
+        "volume": "五年级下册",
+        "printed": 5,
+        "file_page": 10,
+        "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/10.jpg",
+        "scope": "五下数学用能否整除引入因数和倍数。最小公倍数和通分的原有记录还需分别定位到相应操作页。"
+      },
+      {
+        "subject": "物理",
+        "volume": "选择性必修第二册",
+        "printed": 8,
+        "file_page": 13,
+        "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1.t/zh-CN/1787023185557/transcode/image/13.jpg",
+        "scope": "物理选择性必修第二册提出磁场对运动电荷的作用方向与大小问题，轨迹及初速度条件须按题给资料核对。"
+      },
+      {
+        "subject": "化学",
+        "volume": "选择性必修2 物质结构与性质",
+        "printed": 6,
+        "file_page": 9,
+        "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b82cefe7-d631-4bde-baf9-352ca033cba4.t/zh-CN/1787023190566/transcode/image/9.jpg",
+        "scope": "《物质结构与性质》从原子模型解释周期律的历史问题切入，对照不同模型时要指出它们各能解释的观察。"
+      },
+      {
+        "subject": "生物",
+        "volume": "必修2 遗传与进化",
+        "printed": 31,
+        "file_page": 40,
+        "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/40.jpg",
+        "scope": "《遗传与进化》在果蝇案例中区分常染色体与性染色体。另行比较亲本型和重组型时需要题给的后代分类计数。"
+      }
+    ]
+  },
   "next_focus": {
-    "subject": "九科已登记 7,911 个知识点，7,332 个已配同页基础题和迁移题，579 个待配。数学 240、地理 192、生物 58、物理 52、化学 37。先补五下数学、物理选择性必修第二册、化学《物质结构与性质》、生物《遗传与进化》和地理《区域发展》。同步核对九上英语与高中语文必修上册的原页、各册尚未登记的内容和课堂实作，其他小语种后置。",
+    "subject": "九门优先学科的 7,911 个在库点中，7,338 个已配同一原页的基础和迁移题，573 个待配。数学 240、地理 186、生物 58、物理 52、化学 37。接续五下数学、物理选择性必修第二册、化学《物质结构与性质》、生物《遗传与进化》和地理《资源、环境与国家安全》，同步核对高中英语必修第一册、语文四下和九上道德与法治。其他小语种放在最后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

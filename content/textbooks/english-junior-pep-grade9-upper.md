@@ -219,3 +219,28 @@
 印刷第 127–130 页的动词附录有 101 个原形，均核对其过去式及过去分词的题证。另设并列拼写、read 的读法、born 和 borne 的选择练习。题目按本册实际的表列查练，义教课标附录所列情态动词可从课标入口复习。
 
 [教材不规则动词表](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/136.jpg) · [义教课标题证](../standards/english.md)
+
+## 补充原页选练
+
+「人教版初中英语（新教材） → 九年级上册」中登记的 125 个知识点均有本册的原页基础题和迁移题。下表列出本轮新增的 18 个选练入口。 第 34 页有突出关键词的提示，第 65 页通过音乐例句辨认关系从句。第 72 页的体育活动可引出英文训练简报，出手与命中数据由练习提供。 [国家平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 2 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/11.jpg) | 用有日期的英语记录核对同一地点的今昔变化 | 用村镇前后两张照片核对时间和地点，再在题给记录中比较定义一致的指标。 |
+| [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/13.jpg) | 用 used to 对比过去的惯常状态和现在 | 读村庄访谈中过去与现在的对照，用 used to 表示已改变的习惯或状态。 |
+| [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/14.jpg) | 用时间状语识别持续到现在的状态 | 在过去时与现在完成时的对比中，用起点或时段判断一种状态是否持续到现在。 |
+| [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/28.jpg) | 把人物访谈的自述改写为准确的第三人称介绍 | 从人物介绍范例比较叙述者与传主。用题给的访谈改写为第三人称，核对代词、谓语和事实。 |
+| [第 23 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/32.jpg) | 抓住实际英语交流机会，问清缺少的信息 | 读同伴交流和英语学习方式的调查，在题给对话中补问尚缺的信息。 |
+| [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/37.jpg) | 英语小组互教后，用复述核实彼此理解 | 用课文介绍的同伴讲解策略设计检查步骤，请同伴不用原句复述。 |
+| [第 30 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/39.jpg) | 英语计划复盘区分做了什么和达到什么 | 从学习方法调查中的行动与结果出发，用另给的目标和记录区分已做的事情与可以验证的成效。 |
+| [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/43.jpg) | 按范读突出实词并连贯读轻读的连接部分 | 根据教材关于突出关键词的提示，在自拟短句中标出重读信息和轻读连接词，再按相同意思朗读。 |
+| [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/45.jpg) | 让声音、图像和动作共同提示一项英语意义 | 比较课文列举的记忆方法，选能指向同一意义的声音、动作和图像线索。 |
+| [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/48.jpg) | 根据 before 和 after 给家庭约定的两项活动排序 | 借助记忆挑战日记整理事件次序，用题给的家庭约定辨认 before、after 各自连接的两件事。 |
+| [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/51.jpg) | 从英文记录比较沟通方式能传递的信息和时间 | 先辨认教材列举的通信发明，再按题给的两组记录比较可传递的信息及是否同步。 |
+| [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/59.jpg) | 用英语读发明试验记录并区分测试结果与推广结论 | 从发明项目提出的用途出发，读另给的试制记录，判断哪些性能和使用范围已有证据。 |
+| [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/64.jpg) | 用 there will be 转述给定条件下未来会有多少 | 用课文对未来太空活动的展望引入预测，再用题给数量与条件练习 there will be。 |
+| [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/65.jpg) | 用英语从示意图分清天体自转和绕行 | 从太空探索的科普阅读进入题内另给的两幅示意图，把自转和绕行分别写成英语图注。 |
+| [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/69.jpg) | 从航天英文时间线分清人物、任务和实际完成的事 | 依照中国航天项目海报的资料组织方式，对照题给的日期、人物与事件，区分计划和已完成的事。 |
+| [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/71.jpg) | 从短英语诗歌的重复和用词说明一种有据的理解 | 教材采访涉及听者欣赏的歌词。另读题给的原创英语短诗，从重复的词和动作解释阅读感受。 |
+| [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/74.jpg) | 用限制性定语从句从多个同类对象中指明所指 | 找出音乐例句中的关系从句和它修饰的名词，删去限定语后再看能否唯一指认对象。 |
+| [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/81.jpg) | 在英语训练简报里区分次数、命中和按次数计算的比例 | 从校运会项目图识别运动名词，再用题给的出手和命中次数算成功比例，写清分母。 |

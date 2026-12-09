@@ -437,6 +437,21 @@
             "english.present-perfect-unfinished.pep8-lower-appendix-perfect-v-ended-time-basic",
             "english.present-perfect-unfinished.pep8-lower-appendix-perfect-v-ended-time-transfer"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级上册",
+          "band": "初中",
+          "grade": 9,
+          "unit": "Unit 1 The Changing World",
+          "chapter": "Unit 1 The Changing World · 第5页 · 用时间状语识别持续到现在的状态",
+          "location": "印刷第 5 页 · 在过去时与现在完成时的对比中，用起点或时段判断一种状态是否持续到现在。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/14.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.present-perfect-unfinished.q1",
+            "english.present-perfect-unfinished.q2"
+          ]
         }
       ]
     },
@@ -20270,6 +20285,21 @@
             "english.plan-review-separate-action-completion-from-outcome.appendix3-worst-basic",
             "english.plan-review-separate-action-completion-from-outcome.appendix3-worst-transfer"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级上册",
+          "band": "初中",
+          "grade": 9,
+          "unit": "Unit 3 Smart Learning",
+          "chapter": "Unit 3 Smart Learning · 第30页 · 英语计划复盘区分做了什么和达到什么",
+          "location": "印刷第 30 页 · 从学习方法调查中的行动与结果出发，用另给的目标和记录区分已做的事情与可以验证的成效。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/39.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.plan-review-separate-action-completion-from-outcome.nine-upper-original-basic",
+            "english.plan-review-separate-action-completion-from-outcome.q3"
+          ]
         }
       ]
     },
@@ -20364,6 +20394,21 @@
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5700edda-c4c1-11ea-29c4-8fe2c1ca7beb&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
             "english.future-there-will-be-count-with-conditions.q1",
+            "english.future-there-will-be-count-with-conditions.q3"
+          ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级上册",
+          "band": "初中",
+          "grade": 9,
+          "unit": "Unit 6 Beyond Earth",
+          "chapter": "Unit 6 Beyond Earth · 第55页 · 用 there will be 转述给定条件下未来会有多少",
+          "location": "印刷第 55 页 · 用课文对未来太空活动的展望引入预测，再用题给数量与条件练习 there will be。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/64.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.future-there-will-be-count-with-conditions.nine-upper-original-basic",
             "english.future-there-will-be-count-with-conditions.q3"
           ]
         }
@@ -201751,6 +201796,36 @@
       "feedback": "cheers 在本册语境中表示非正式告别或举杯祝愿时的表达。本题应填 cheers。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "english.plan-review-separate-action-completion-from-outcome.nine-upper-original-basic",
+      "topic": "english.plan-review-separate-action-completion-from-outcome",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "英语学习小组打算帮助三位同学学会解释一种策略。汇报只写“We interviewed three classmates.” 哪项最适合补进结果栏？",
+      "options": [
+        "The same sentence about the three interviews, written twice.",
+        "We achieved our goal because we interviewed three people.",
+        "How many classmates could explain the strategy afterwards, with an example of a response."
+      ],
+      "correct": 2,
+      "hint": "先区分做了哪些事和目标要求出现怎样的表现。",
+      "feedback": "访谈次数记录了过程；解释策略的表现才直接对应目标。"
+    },
+    {
+      "id": "english.future-there-will-be-count-with-conditions.nine-upper-original-basic",
+      "topic": "english.future-there-will-be-count-with-conditions",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "太空展馆介绍写着 “Two models are on show. If the new model arrives on Friday, it will join the display.” 哪句预测保留了数量和条件？",
+      "options": [
+        "There are already three models on show.",
+        "There will be two new models on Friday in every case.",
+        "If the new model arrives on Friday, there will be three models on show."
+      ],
+      "correct": 2,
+      "hint": "区别现在已有的数量和满足条件后的数量。",
+      "feedback": "已有两个，另一个到达后才会有三个，条件不能省去。"
     }
   ]
 }

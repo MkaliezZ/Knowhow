@@ -173,3 +173,18 @@
 ## 仍待逐册核对
 
 已另行完成高中必修下册及选择性必修上、中、下册，小学已核对一年级上、下册。[小学一年级上册教材对照](chinese-primary-pep-grade1-upper.md) · [小学一年级下册教材对照](chinese-primary-pep-grade1-lower.md) · [必修下册教材对照](chinese-senior-pep-required-lower.md) · [选择性必修上册教材对照](chinese-senior-pep-selective-upper.md) · [选择性必修中册教材对照](chinese-senior-pep-selective-middle.md) · [选择性必修下册教材对照](chinese-senior-pep-selective-lower.md)
+
+## 补充原页选练
+
+「统编语文（普通高中）」下登记的 8 个点已配齐本版原页题组。「统编高中语文（2019年审定）」原有 67 个已配组知识点，其中 7 个两处共有。两个版本名称共涉及同册的 68 个不同知识点。 第 28 页的学习提示串起衣肩破口在不同场景中的变化，第 72 页要求按访问主题选择人物和提纲，第 132 页可将文言文中的词放回句子比较古今义。 [国家平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b8e9a3fe-dae7-49c0-86cb-d146f883fd8e&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b8e9a3fe-dae7-49c0-86cb-d146f883fd8e.t/zh-CN/1787023162466/transcode/image/35.jpg) | 通过反复细节在不同场景的变化解释象征线索 | 从《百合花》的学习提示回读破损的衣肩在前后两个场景里的细节，说明相同物件怎样带出人物关系的变化。 |
+| [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b8e9a3fe-dae7-49c0-86cb-d146f883fd8e.t/zh-CN/1787023162466/transcode/image/77.jpg) | 从表达方式和文本效果写一则文学短评 | 选一个具体的表达特点，给出原句细节和可检验的阅读效果，写成短评。 |
+| [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b8e9a3fe-dae7-49c0-86cb-d146f883fd8e.t/zh-CN/1787023162466/transcode/image/79.jpg) | 文化访谈中保留可比较的主问题并作中性追问 | 写一个两地受访者都能回答的主问题，再用中性追问记录不同经历。 |
+| [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b8e9a3fe-dae7-49c0-86cb-d146f883fd8e.t/zh-CN/1787023162466/transcode/image/79.jpg) | 用文化调查提纲连接访问问题和材料范围 | 按家乡人物访问的主题选择对象、问题与资料范围，注明受访者来自哪个群体。 |
+| [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b8e9a3fe-dae7-49c0-86cb-d146f883fd8e.t/zh-CN/1787023162466/transcode/image/88.jpg) | 用各章功能画出论著的论述关系 | 用《乡土中国》的核心概念梳理相邻章节的论述作用，再把题给的反例章放进论证关系图。 |
+| [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b8e9a3fe-dae7-49c0-86cb-d146f883fd8e.t/zh-CN/1787023162466/transcode/image/134.jpg) | 用两则例句解释词义怎样引申 | 结合教材对词义联系的举例，写明原义和新语境义之间相似或相关的地方。 |
+| [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b8e9a3fe-dae7-49c0-86cb-d146f883fd8e.t/zh-CN/1787023162466/transcode/image/137.jpg) | 按受众转换口语记录和书面表达 | 把访谈的口头陈述改写为简报，保留说话人对时间、条件和可能性的限制。 |
+| [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b8e9a3fe-dae7-49c0-86cb-d146f883fd8e.t/zh-CN/1787023162466/transcode/image/139.jpg) | 用句中搭配比较文言注解和古今表达 | 从古今用词差异的例子出发，读题给文句中谓语前后的搭配，再决定注释。 |

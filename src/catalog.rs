@@ -2006,6 +2006,34 @@ mod tests {
                 Images("ec6ab12c-0b06-43a5-bf62-ee90b619f607.t/zh-CN/1787023133369"),
                 2,
             ),
+            (
+                "英语",
+                "人教版初中英语（新教材）",
+                "九年级上册",
+                Images("7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626"),
+                125,
+            ),
+            (
+                "语文",
+                "统编语文（普通高中）",
+                "必修上册",
+                PdfOrImages("b8e9a3fe-dae7-49c0-86cb-d146f883fd8e.t/zh-CN/1787023162466"),
+                8,
+            ),
+            (
+                "地理",
+                "人教版（普通高中）",
+                "选择性必修2 区域发展",
+                PdfOrImages("db7e6c9c-44b3-4818-96c6-ce81dabb3cc7.t/zh-CN/1787023156469"),
+                36,
+            ),
+            (
+                "道德与法治",
+                "统编版道德与法治（按2022年版课标修订）",
+                "三年级下册",
+                PdfOrImages("298c4008-cc8e-4ab4-ba45-a52c346e7a26.t/zh-CN/1772437270700"),
+                22,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],
@@ -2381,13 +2409,24 @@ mod tests {
                         .parse()
                         .unwrap();
                     assert!(lessons.contains(&lesson), "{volume} {unit}");
-                    let (source, anchor) = entry
-                        .reference
-                        .as_deref()
-                        .unwrap()
-                        .split_once("#page=")
-                        .unwrap();
-                    assert!(source.ends_with(book_id), "{volume} {unit}");
+                    let reference = entry.reference.as_deref().unwrap();
+                    let anchor = if let Some((source, page)) = reference.split_once("#page=") {
+                        assert!(source.ends_with(book_id), "{volume} {unit}");
+                        page
+                    } else {
+                        let (asset, file) = reference.split_once("/transcode/image/").unwrap();
+                        let revision = (1..=3)
+                            .find_map(|mirror| {
+                                asset.strip_prefix(&format!(
+                                    "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{book_id}.t/zh-CN/"
+                                ))
+                            })
+                            .expect("书影须属于本册国家平台资源");
+                        assert!(
+                            !revision.is_empty() && revision.bytes().all(|b| b.is_ascii_digit())
+                        );
+                        file.strip_suffix(".jpg").unwrap()
+                    };
                     let printed = anchor
                         .parse::<usize>()
                         .unwrap()

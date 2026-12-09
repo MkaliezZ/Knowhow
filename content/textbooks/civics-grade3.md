@@ -50,3 +50,14 @@
 下册第 11 课让同伴用几张小纸条拼图。遇到困难时，一人说出卡住的步骤，另一人给一条提示，让对方亲手再试。交换角色后，各指出哪条提示帮了忙。教师可以直接观察提示是否具体、学生能否独立完成。 [课堂观察任务](../practice/civics-inquiry.md)
 
 本表逐课核对两册目录，原页栏列出已经接入的活动。每课其余栏目和课堂实际表现继续分别核对。 [课标逐项题证](../standards/civics.json) · [四年级两册逐课对照](civics-grade4.md)
+
+## 补充原页选练
+
+「统编版道德与法治（按2022年版课标修订） → 三年级下册」中登记的 22 个知识点均有本册的原页基础题和迁移题。下表列出本轮新增的 4 个选练入口。 第 27 页以班级大扫除讨论劳动分工，第 44 页从了解长辈的行动认识家庭美德，第 53 页用倾听和复述协商生活需要。 [国家平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=298c4008-cc8e-4ab4-ba45-a52c346e7a26&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 27 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/298c4008-cc8e-4ab4-ba45-a52c346e7a26.t/zh-CN/1772437270700/transcode/image/32.jpg) | 在集体活动中选择维护卫生的做法 | 用集体大扫除的情境核对劳动分工，再在题给的活动室中判断现场清洁和物品交接是否完成。 |
+| [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/298c4008-cc8e-4ab4-ba45-a52c346e7a26.t/zh-CN/1772437270700/transcode/image/49.jpg) | 用一件家事说明家风怎样传下去 | 从访问长辈和记录具体家庭行动出发，写一则标明人物、做法与记忆来源的家风小故事。 |
+| [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/298c4008-cc8e-4ab4-ba45-a52c346e7a26.t/zh-CN/1772437270700/transcode/image/58.jpg) | 与邻居商量共享空间的时间和位置 | 参照课堂的倾听方法，分别复述两户需要使用的时间、位置与通行条件，再拟一个双方能说明白的约定。 |
+| [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/298c4008-cc8e-4ab4-ba45-a52c346e7a26.t/zh-CN/1772437270700/transcode/image/77.jpg) | 用公正和诚信解释共同决定 | 先辨认如实记录的要求，再在班级已有共同规则的情境下，区分个人偏好与一致执行。 |

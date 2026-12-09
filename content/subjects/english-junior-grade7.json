@@ -11461,6 +11461,21 @@
             "english.rewrite-interview-as-third-person-profile.shanghai54-g6-upper-lex-born-basic",
             "english.rewrite-interview-as-third-person-profile.shanghai54-g6-upper-lex-born-transfer"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级上册",
+          "band": "初中",
+          "grade": 9,
+          "unit": "Unit 2 Inspiring People",
+          "chapter": "Unit 2 Inspiring People · 第19页 · 把人物访谈的自述改写为准确的第三人称介绍",
+          "location": "印刷第 19 页 · 从人物介绍范例比较叙述者与传主。用题给的访谈改写为第三人称，核对代词、谓语和事实。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/28.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.rewrite-interview-as-third-person-profile.nine-upper-original-basic",
+            "english.rewrite-interview-as-third-person-profile.q3"
+          ]
         }
       ]
     },
@@ -31618,6 +31633,21 @@
           "diagnostic_questions": [
             "english.english-sports-report-distinguish-attempts-hits-and-rate.appendix3-badminton-basic",
             "english.english-sports-report-distinguish-attempts-hits-and-rate.appendix3-badminton-transfer"
+          ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级上册",
+          "band": "初中",
+          "grade": 9,
+          "unit": "Unit 8 More than a Game",
+          "chapter": "Unit 8 More than a Game · 第72页 · 在英语训练简报里区分次数、命中和按次数计算的比例",
+          "location": "印刷第 72 页 · 从校运会项目图识别运动名词，再用题给的出手和命中次数算成功比例，写清分母。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/81.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.english-sports-report-distinguish-attempts-hits-and-rate.nine-upper-original-basic",
+            "english.english-sports-report-distinguish-attempts-hits-and-rate.q3"
           ]
         }
       ]
@@ -149320,6 +149350,21 @@
           "diagnostic_questions": [
             "english.pair-sound-action-and-image-cues-to-recall-english.jijiao7-upper-wrap-learning-tip-check-basic",
             "english.pair-sound-action-and-image-cues-to-recall-english.jijiao7-upper-wrap-learning-tip-check-transfer"
+          ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级上册",
+          "band": "初中",
+          "grade": 9,
+          "unit": "Unit 4 Our Memory",
+          "chapter": "Unit 4 Our Memory · 第36页 · 让声音、图像和动作共同提示一项英语意义",
+          "location": "印刷第 36 页 · 比较课文列举的记忆方法，选能指向同一意义的声音、动作和图像线索。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/45.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.pair-sound-action-and-image-cues-to-recall-english.multi-01",
+            "english.pair-sound-action-and-image-cues-to-recall-english.multi-02"
           ]
         }
       ]
@@ -515508,6 +515553,36 @@
       ],
       "correct": 2,
       "transfer": true
+    },
+    {
+      "id": "english.rewrite-interview-as-third-person-profile.nine-upper-original-basic",
+      "topic": "english.rewrite-interview-as-third-person-profile",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "校刊收到 Rui 的访谈记录：“I collect old tickets because they tell stories.” 哪一句可放入介绍 Rui 的第三人称人物短文？",
+      "options": [
+        "I collects old tickets because she tells stories.",
+        "Rui collects old tickets because they tell stories.",
+        "Rui collect new tickets because they are cheap."
+      ],
+      "correct": 1,
+      "hint": "保留原来的爱好和原因，检查主语变成 Rui 后的谓语。",
+      "feedback": "主语由 I 换为 Rui，动词 collect 加 s；票的种类和收集原因都要保留。"
+    },
+    {
+      "id": "english.english-sports-report-distinguish-attempts-hits-and-rate.nine-upper-original-basic",
+      "topic": "english.english-sports-report-distinguish-attempts-hits-and-rate",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "体育小组的英文记录写着 “Practice shots: 20. Hits: 8.” 哪句简报和数据相符？",
+      "options": [
+        "The players made twenty hits from eight shots.",
+        "Eight shots were successful, so the hit rate was 8%.",
+        "Eight of twenty shots were successful, a hit rate of 40%."
+      ],
+      "correct": 2,
+      "hint": "先找总尝试次数，再找其中成功的次数。",
+      "feedback": "8÷20＝40%。英语简报要让读者看出成功的次数和百分比的分母。"
     }
   ]
 }
