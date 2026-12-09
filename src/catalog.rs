@@ -2048,6 +2048,27 @@ mod tests {
                 PdfOrImages("f07377f5-2ced-4d59-a59d-fe3b37800ead.t/zh-CN/1787023155925"),
                 43,
             ),
+            (
+                "物理",
+                "人教版（2017课标）",
+                "选择性必修第二册",
+                PdfOrImages("2ee7d7fa-1920-4d37-a179-91d5fd59b8c1.t/zh-CN/1787023185557"),
+                70,
+            ),
+            (
+                "化学",
+                "人教版（2017课标）",
+                "选择性必修2 物质结构与性质",
+                PdfOrImages("b82cefe7-d631-4bde-baf9-352ca033cba4.t/zh-CN/1787023190566"),
+                67,
+            ),
+            (
+                "生物",
+                "人教版",
+                "必修2 遗传与进化",
+                PdfOrImages("f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973"),
+                64,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],

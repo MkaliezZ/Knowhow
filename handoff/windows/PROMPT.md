@@ -1,5 +1,7 @@
 # 复制给 Windows Codex
 
+高中物理选择性必修第二册的 70 个、化学《物质结构与性质》的 67 个和生物《遗传与进化》的 64 个在库知识点均已配齐本册原页题组。三册新增 70 个选练入口、15 道诊断题和 8 条知识关联。 [物理选择性必修第二册](../../content/textbooks/physics-senior-pep-select-second.md) · [物质结构与性质](../../content/textbooks/chemistry-senior-pep-structure.md) · [遗传与进化](../../content/textbooks/biology-senior-pep-inheritance.md)
+
 五下数学的 50 个在库知识点、地理《资源、环境与国家安全》的 43 个在库知识点均有本册原页题组。五下数学新增互质、有限小数判定、同分子比较、兑水后成分记账、切面面积和剪角折盒六个知识点。地理新增用图表区分省域平均等级与田块质量，并关联到数学的加权比例。 [五下数学](../../content/textbooks/math-primary-pep-five-lower.md) · [地理《资源、环境与国家安全》](../../content/textbooks/geography-senior-pep-resource-security.md)
 
 九上英语的 125 个在库知识点、地理《区域发展》的 36 个和三下道德与法治的 22 个均有本册原页基础题与迁移题。高中语文必修上册在两个版本名称下共涉及 68 个不同知识点，两种入口均已配组。 [九上英语](../../content/textbooks/english-junior-pep-grade9-upper.md#补充原页选练) · [高中语文必修上册](../../content/textbooks/chinese-senior-pep-required-upper.md#补充原页选练) · [地理《区域发展》](../../content/textbooks/geography-senior-pep-regional-development.md#补充原页选练) · [三下道德与法治](../../content/textbooks/civics-grade3.md#补充原页选练)
@@ -8,7 +10,7 @@
 
 人教六上数学 49 个、高中物理必修第一册 64 个、地理必修第二册 51 个在库知识点均已配齐本册原页基础题与迁移题。地理另一个既有册名指向同一平台原书，其中两个知识点已在两种册名下接入同一题组。 [六上数学](../../content/textbooks/math-primary-pep-six-upper.md) · [物理必修第一册](../../content/textbooks/physics-senior-pep-required-first.md) · [地理必修第二册](../../content/textbooks/geography-senior-pep-required-second.md)
 
-九门优先学科的 7,921 个在库知识点中，7,388 个已有同一原页的基础题和迁移题，533 个待配。按科目分为数学 206、地理 180、生物 58、物理 52、化学 37。英语、语文、历史和义教道德与法治的在库点均已有同页题组，还需按正式教材检查未登记的知识与栏目。下一批接续人教三上数学、物理选择性必修第二册、化学《物质结构与性质》、生物《遗传与进化》与地理《自然地理基础》。高中英语必修第一册另有 16 个本册缺口需要定位数字页码，其余小语种后置。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批原页练习的册次)
+九门优先学科的 7,924 个在库知识点中，7,436 个已有同一原页的基础题和迁移题，488 个待配。按科目分为数学 206、地理 180、生物 49、物理 28、化学 25。英语、语文、历史和义教道德与法治的在库点均已有同页题组，还需按正式教材检查未登记的知识与栏目。下一批接续人教三上数学、物理选择性必修第一册、化学选修课标的实验数据判读、生物《分子与细胞》与地理《自然地理基础》。高中英语必修第一册另有 16 个本册缺口需要定位数字页码，其余小语种后置。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批原页练习的册次)
 
 《中外历史纲要（下）》的四个历史材料题组已分别核对教材背景和补充史料。罗塞塔石碑题可从铭文使用的文字和法令年代入手，罗马公民权题可对读敕令与纸草残本的年代，工人状况题可查恩格斯如何结合文献与走访，战后流离失所者题可用档案目录分开登记、迁居和返乡三类证据。四项已接入对应原页。 [大英博物馆展览指南](https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=23) · [吉森大学纸草收藏](https://www.uni-giessen.de/ub/de/ueber-uns/sam/papyri-ostraka-keilschrifttafeln/papyri) · [恩格斯致英国工人](https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch00.htm) · [阿罗尔森档案 DE ITS 3](https://collections.arolsen-archives.org/en/archive/3)
 

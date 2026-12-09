@@ -16229,8 +16229,102 @@
       "other_ordinary_http": 50
     }
   },
+  "electromagnetism_structure_and_inheritance_textbooks": {
+    "topics": 23859,
+    "diagnostic_questions": 129062,
+    "links": 33438,
+    "cross_subject_links": 5155,
+    "weakly_connected_components": 1,
+    "recorded_on": "2026-12-09",
+    "edition_books": {
+      "physics": {
+        "edition": "人教版（2017课标）",
+        "volume": "选择性必修第二册",
+        "platform_id": "2ee7d7fa-1920-4d37-a179-91d5fd59b8c1",
+        "guide": "content/textbooks/physics-senior-pep-select-second.md",
+        "registered_with_own_page": 70,
+        "new_page_activities": 36,
+        "new_topics": 1,
+        "new_diagnostic_questions": 5,
+        "new_links": 3,
+        "new_cross_subject_links": 1,
+        "original_pdf_sha256": "e134c14fbfe6d4242a6dcb8677d43bd889fe6a6d48b3dc7358ed911f86033bed",
+        "manifest_digest": "a9e5db2db34a45361f6975eb2bfaeb1a-2",
+        "original_page_images_checked": 29
+      },
+      "chemistry": {
+        "edition": "人教版（2017课标）",
+        "volume": "选择性必修2 物质结构与性质",
+        "platform_id": "b82cefe7-d631-4bde-baf9-352ca033cba4",
+        "guide": "content/textbooks/chemistry-senior-pep-structure.md",
+        "registered_with_own_page": 67,
+        "new_page_activities": 24,
+        "new_topics": 1,
+        "new_diagnostic_questions": 5,
+        "new_links": 2,
+        "new_cross_subject_links": 1,
+        "original_pdf_sha256": "80bd01587de4d10cd78949e707477df14b2b6848cbc37c9154c72dfc37eedce3",
+        "manifest_digest": "6b9d438dc46e17139aedfc5bbc197267-3",
+        "original_page_images_checked": 22
+      },
+      "biology": {
+        "edition": "人教版",
+        "volume": "必修2 遗传与进化",
+        "platform_id": "f89f0368-11c8-4a21-a767-a9102c9ce872",
+        "guide": "content/textbooks/biology-senior-pep-inheritance.md",
+        "registered_with_own_page": 64,
+        "new_page_activities": 10,
+        "new_topics": 1,
+        "new_diagnostic_questions": 5,
+        "new_links": 3,
+        "new_cross_subject_links": 1,
+        "original_pdf_sha256": "be085dbfa35af897050f58a1f411785840fa7f515220014acf14416cb3092dd1",
+        "manifest_digest": "d14516e97e17abd2df096c50b42bb107-3",
+        "original_page_images_checked": 10
+      }
+    },
+    "nine_priority": {
+      "registered": 7924,
+      "paired": 7436,
+      "remaining": {
+        "英语": 0,
+        "数学": 206,
+        "语文": 0,
+        "物理": 28,
+        "化学": 25,
+        "生物": 49,
+        "历史": 0,
+        "地理": 180,
+        "道德与法治": 0
+      }
+    },
+    "other_ordinary_without_pair": 2319,
+    "isolated_topics": 0,
+    "checks": {
+      "rust_release_tests_passed": 181,
+      "clippy": true,
+      "fmt": true,
+      "coverage_enforced": true,
+      "five_book_verification": {
+        "activities_resumed_after_restart": 130,
+        "graded_browser_answers": 260,
+        "five_book_http_requests": 1529,
+        "original_pages_opened_by_book": {
+          "math": 45,
+          "geography": 35,
+          "physics": 29,
+          "chemistry": 22,
+          "biology": 10
+        },
+        "nine_priority_http_requests": 47,
+        "nine_priority_graded_answers": 18,
+        "other_eight_http_requests": 50,
+        "other_eight_graded_answers": 16
+      }
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科有 7,921 个在库知识点。7,388 个具备同页基础和迁移题，533 个待配。数学 206、地理 180、生物 58、物理 52、化学 37。接续三上数学、物理选择性必修第二册、化学《物质结构与性质》、生物《遗传与进化》、地理《自然地理基础》及英语必修一、四下语文、九上道德与法治。其他小语种后置。",
+    "subject": "九门优先学科的 7,924 个在库点中，7,436 个已有同一原页的基础与迁移题。剩余 488 个，分为数学 206、地理 180、生物 49、物理 28、化学 25。接续三上数学、高中物理选择性必修第一册、生物《分子与细胞》、地理《自然地理基础》、英语必修第一册、四下语文和九上道德与法治。化学先补选修课标实验数据的判读。继续对照教材寻找尚未入库的知识点，其他小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
