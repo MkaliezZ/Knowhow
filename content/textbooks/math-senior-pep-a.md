@@ -1,0 +1,132 @@
+# 人教 A 版高中数学逐节选练
+
+按五册教材的目录和小节起页，共核到 73 个编号小节。五册的每个编号小节均有一组固定练习，共 146 道不同的题。先选择“高中”“数学”“人教A版”和相应册次，再按小节选活动。两处星号选学内容在学习页和下表均有标记。原页链接按 PDF 文件页定位，表中同时注明教材印刷页。
+
+| 册次及目录 | 编号小节 | 已配固定题组 | 待配 |
+| --- | ---: | ---: | ---: |
+| [必修 第一册](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=6) | 24 | 24 | 0 |
+| [必修 第二册](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=6) | 19 | 19 | 0 |
+| [选择性必修 第一册](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=5) | 12 | 12 | 0 |
+| [选择性必修 第二册](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=5) | 7 | 7 | 0 |
+| [选择性必修 第三册](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=5) | 11 | 11 | 0 |
+| 合计 | 73 | 73 | 0 |
+
+## 必修第一册
+
+下列 48 道题中，42 道沿用原题，6 道迁移题为本次编写。目录起页和活动依据页分别列出，便于找到知识点在教材中的具体位置。专题阅读、章末题和建模栏目另计。
+
+| 小节 | 教材起页 | 练习与依据页 |
+| --- | ---: | --- |
+| 1.1 集合的概念 | [2](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=9) | [带着取值范围在列举法和描述法之间转换（第 4 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=11) |
+| 1.2 集合间的基本关系 | [7](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=14) | [按每个成员的取舍列全有限集合的子集（第 8 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=15) |
+| 1.3 集合的基本运算 | [10](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=17) | [先固定全集，再列出指定子集的补集（第 13 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=20) |
+| 1.4 充分条件与必要条件 | [17](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=24) | [从自然语言中提取一个条件命题的前件、后件和方向（第 18 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=25) |
+| 1.5 全称量词与存在量词 | [26](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=33) | [比较同一个量词命题在不同论域中的真值（第 27 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=34) |
+| 2.1 等式性质与不等式性质 | [37](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=44) | [作差并判号以比较两个式子（第 39 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=46) |
+| 2.2 基本不等式 | [44](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=51) | [在正数和固定时求乘积最大值并验证取等（第 47 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=54) |
+| 2.3 二次函数与一元二次方程、不等式 | [50](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=57) | [从两个一次因子的符号表解释二次式的区间符号（第 53 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=60) |
+| 3.1 函数的概念及其表示 | [60](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=67) | [区分对应关系指定的目标集合和实际取得的值域（第 62 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=69) |
+| 3.2 函数的基本性质 | [76](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=83) | [在分离的闭区间上比较二次函数的全域最值（第 81 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=88) |
+| 3.3 幂函数 | [89](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=96) | [在规则中辨认以自变量为底、常数为指数的标准幂函数（第 90 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=97) |
+| 3.4 函数的应用（一） | [93](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=100) | [换输入时间单位时改写整个自变量，并单独审查速率单位（第 95 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=102) |
+| 4.1 指数 | [104](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=111) | [按指数奇偶和目标正负判定n次方程的实根个数（第 105 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=112) |
+| 4.2 指数函数 | [111](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=118) | [辨认全实数定义的标准指数函数并检查底数限制（第 113 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=120) |
+| 4.3 对数 | [122](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=129) | [在含参对数中同时筛选可用底数与正真数（第 123 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=130) |
+| 4.4 对数函数 | [130](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=137) | [读出标准对数图像的正输入、全实数输出及共同点（第 133 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=140) |
+| 4.5 函数的应用（二） | [142](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=149) | [用中点函数值更新二分法区间，始终保留异号边界（第 145 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=152) |
+| 5.1 任意角和弧度制 | [168](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=175) | [按半圈的等价关系互换度数与弧度（第 173 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=180) |
+| 5.2 三角函数的概念 | [177](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=184) | [将终边上任一点归一化得到任意角三角函数值（第 179 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=186) |
+| 5.3 诱导公式 | [188](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=195) | [用纵轴反射计算补角的三角函数（第 191 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=198) |
+| 5.4 三角函数的图象与性质 | [196](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=203) | [把单位圆纵坐标按转角展开并画正弦的五个关键点（第 197 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=204) |
+| 5.5 三角恒等变换 | [215](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=222) | [由余弦差公式得到正弦和差公式并合成准确角（第 219 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=226) |
+| 5.6 函数 y=A sin(ωx+φ) | [231](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=238) | [从最大最小读出振幅和竖直中线（第 237 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=244) |
+| 5.7 三角函数的应用 | [242](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=249) | [将匀速圆周运动的竖直坐标写成带初始角的时间函数（第 245 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=252) |
+
+## 必修第二册
+
+全册 19 个编号小节共 38 道固定练习题。
+
+| 小节 | 教材起页 | 练习与依据页 |
+| --- | ---: | --- |
+| 6.1 平面向量的概念 | [2](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=9) | [通过平移有向线段识别相等、反向或仅等模的向量（第 4 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=11) |
+| 6.2 平面向量的运算 | [7](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=14) | [用首尾相接把连续位移化为一个起终点向量（第 7 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=14) |
+| 6.3 平面向量基本定理及坐标表示 | [25](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=32) | [用两条非共线方向判断能否唯一表示平面上的任意向量（第 25 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=32) |
+| 6.4 平面向量的应用 | [38](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=45) | [由两边及夹角用余弦定理解第三边（第 42 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=49) |
+| 7.1 复数的概念 | [68](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=75) | [从实数域不能平方为负解释虚数单位的引入（第 68 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=75) |
+| 7.2 复数的四则运算 | [75](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=82) | [用 i 的平方关系计算复数乘积（第 77 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=84) |
+| 7.3 复数的三角表示（选学） | [83](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=90) | [从复数的直角坐标求正模和象限正确的一个辐角（第 85 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=92) |
+| 8.1 基本立体图形 | [97](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=104) | [由平行全等底面与互相平行的侧棱识别棱柱（第 98 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=105) |
+| 8.2 立体图形的直观图 | [107](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=114) | [用斜二测规则从坐标轴画底面并保持高度方向（第 108 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=115) |
+| 8.3 简单几何体的表面积与体积 | [114](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=121) | [用等底等高的比较说明圆锥体积是圆柱的三分之一（第 117 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=124) |
+| 8.4 空间点、直线、平面之间的位置关系 | [124](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=131) | [用不共线的三点确定唯一平面并说明共线时的反例（第 125 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=132) |
+| 8.5 空间直线、平面的平行 | [133](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=140) | [用一条面外线平行于面内线来证明线面平行（第 136 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=143) |
+| 8.6 空间直线、平面的垂直 | [146](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=153) | [找出面内两条相交直线并分别证明垂直于待证线（第 150 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=157) |
+| 9.1 随机抽样 | [173](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=180) | [按群体人数分配样本名额并在群内随机选人（第 182 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=189) |
+| 9.2 用样本估计总体 | [193](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=200) | [在分组频数与相对频数之间换算并核对合计（第 195 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=202) |
+| 9.3 统计案例 公司员工的体重指数调查分析 | [220](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=227) | [按问题、抽样、图表与结论四个相连环节设计可核验统计案例（第 220 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=227) |
+| 10.1 随机事件与概率 | [228](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=235) | [把随机事件写成样本空间中满足条件的一组结果（第 229 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=236) |
+| 10.2 事件的相互独立性 | [249](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=256) | [用联合概率与边际概率的乘积检验两事件独立（第 249 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=256) |
+| 10.3 频率与概率 | [254](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=261) | [从累计频率图判断波动是否在某个值附近收窄（第 255 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=262) |
+
+## 选择性必修第一册
+
+全册 12 个编号小节共 24 道固定练习题。
+
+| 小节 | 教材起页 | 练习与依据页 |
+| --- | ---: | --- |
+| 1.1 空间向量及其运算 | [2](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=7) | [用两次平行四边形合成解释平行六面体的体对角线（第 4 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=9) |
+| 1.2 空间向量基本定理 | [11](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=16) | [用第三个方向能否跳出已张成的平面检验空间基底（第 12 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=17) |
+| 1.3 空间向量及其运算的坐标表示 | [16](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=21) | [用正交单位基展开数量积并消去异轴交叉项（第 19 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=24) |
+| 1.4 空间向量的应用 | [26](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=31) | [用点到平面的垂线段作为距离并验证斜线段更长（第 34 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=39) |
+| 2.1 直线的倾斜角与斜率 | [51](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=56) | [用半周范围的倾斜角解释斜率正负和竖直线例外（第 51 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=56) |
+| 2.2 直线的方程 | [59](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=64) | [从给定点和斜率建立点斜式，遇竖直方向改用固定横坐标（第 59 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=64) |
+| 2.3 直线的交点坐标与距离公式 | [70](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=75) | [通过联立消元找到交点并把坐标代回两个式子（第 70 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=75) |
+| 2.4 圆的方程 | [82](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=87) | [从平方和的形式读出圆心与半径（第 82 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=87) |
+| 2.5 直线与圆、圆与圆的位置关系 | [91](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=96) | [用最短距离及勾股关系解释 d 与 r 的三种比较（第 92 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=97) |
+| 3.1 椭圆 | [105](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=110) | [用到两定点的距离和识别椭圆及退化边界（第 105 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=110) |
+| 3.2 双曲线 | [118](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=123) | [先用反三角不等式判定定差轨迹是双曲线、两条射线还是空集（第 118 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=123) |
+| 3.3 抛物线 | [130](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=135) | [从到一个点和一条线等距识别抛物线，并排除焦点落在准线上的情形（第 130 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=135) |
+
+## 选择性必修第二册
+
+全册 7 个编号小节共 14 道固定练习题。
+
+| 小节 | 教材起页 | 练习与依据页 |
+| --- | ---: | --- |
+| 4.1 数列的概念 | [2](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=7) | [分清数列的项、项数和项的序号，并保留重复出现的值（第 3 页）](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=8) |
+| 4.2 等差数列 | [12](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=17) | [由两个不相邻的项及序号反求公差和通项（第 14 页）](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=19) |
+| 4.3 等比数列 | [27](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=32) | [用固定项比建立等比模型（第 28 页）](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=33) |
+| 4.4 数学归纳法（选学） | [44](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=49) | [数学归纳法要从真实起点验证，再证明任意一步的传递（第 46 页）](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=51) |
+| 5.1 导数的概念及其意义 | [59](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=64) | [用导数解释某点的瞬时变化率（第 64 页）](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=69) |
+| 5.2 导数的运算 | [72](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=77) | [用幂函数导数规则处理立方、倒数及平方根，并保留可导范围（第 74 页）](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=79) |
+| 5.3 导数在研究函数中的应用 | [84](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=89) | [根据导数在零点两侧的符号判断极值（第 89 页）](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=94) |
+
+## 选择性必修第三册
+
+全册 11 个编号小节共 22 道固定练习题。
+
+| 小节 | 教材起页 | 练习与依据页 |
+| --- | ---: | --- |
+| 6.1 分类加法计数原理与分步乘法计数原理 | [2](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=7) | [先规定一个完整结果包含哪些信息（第 2 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=7) |
+| 6.2 排列与组合 | [14](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=19) | [由角色是否区分决定用排列还是组合（第 21 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=26) |
+| 6.3 二项式定理 | [29](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=34) | [用杨辉三角邻和规则读取小次数二项式展开系数（第 32 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=37) |
+| 7.1 条件概率与全概率公式 | [44](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=49) | [限制条件后重建概率分母（第 44 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=49) |
+| 7.2 离散型随机变量及其分布列 | [56](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=61) | [检查有限样本点的概率表是否由非负权重组成且总和为1（第 58 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=63) |
+| 7.3 离散型随机变量的数字特征 | [62](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=67) | [用离均差的平方解释方差（第 67 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=72) |
+| 7.4 二项分布与超几何分布 | [72](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=77) | [判断计数能否用二项模型（第 72 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=77) |
+| 7.5 正态分布 | [83](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=88) | [用中心对称转移正态区间概率，并成对计算两侧尾部（第 83 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=88) |
+| 8.1 成对数据的统计相关性 | [93](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=98) | [用对象和时点核对两列是否真的成对（第 93 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=98) |
+| 8.2 一元线性回归模型及其应用 | [105](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=110) | [按单位解释经验回归斜率，并检查截距是否有实际情境（第 105 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=110) |
+| 8.3 列联表与独立性检验 | [124](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=129) | [把两个二分类变量的完整配对落入列联表四格（第 124 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=129) |
+
+## 章末复习参考题
+
+五册另有 18 处章末“复习参考题”。下表给出已核对的起页，供继续配综合题时使用。
+
+| 册次 | 各章复习参考题起页 |
+| --- | --- |
+| 必修 第一册 | [第 1 章（34 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=41)、[第 2 章（57 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=64)、[第 3 章（100 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=107)、[第 4 章（159 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=166)、[第 5 章（253 页）](https://jks-ai.bdfz.net/pdf/6e764703-6e5e-4ea3-9462-34652c2678ef#page=260) |
+| 必修 第二册 | [第 6 章（59 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=66)、[第 7 章（94 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=101)、[第 8 章（169 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=176)、[第 9 章（224 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=231)、[第 10 章（266 页）](https://jks-ai.bdfz.net/pdf/d296fc79-8d47-4b18-862c-6df49adc2ce0#page=273) |
+| 选择性必修 第一册 | [第 1 章（47 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=52)、[第 2 章（102 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=107)、[第 3 章（145 页）](https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df#page=150) |
+| 选择性必修 第二册 | [第 4 章（54 页）](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=59)、[第 5 章（103 页）](https://jks-ai.bdfz.net/pdf/99c1fb5b-d1e0-4238-90b9-a573ab84bf08#page=108) |
+| 选择性必修 第三册 | [第 6 章（37 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=42)、[第 7 章（90 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=95)、[第 8 章（138 页）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=143) |
