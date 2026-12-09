@@ -1,6 +1,6 @@
 # 地理课程与教材
 
-地理收录 600 个知识点和 2,402 道诊断题。2,318 道题直接关联课标条目，其余 84 道用于专题练习。题目详情列出所用教材、章节、页码和原始案例。
+地理收录 600 个知识点和 2,407 道诊断题。2,323 道题直接关联课标条目，其余 84 道用于专题练习。题目详情列出所用教材、章节、页码和原始案例。
 
 | 学段 | 课标原文与题证 |
 | --- | --- |
@@ -100,3 +100,24 @@
 ## 人教版高中五册的编号小节与问题研究
 
 人教版高中地理五册的 69 个编号小节和 24 个问题研究栏目均已配定向练习，共 180 项活动、360 道去重题。活动链接定位到 161 个印刷页。学生可以比较两期滩面与潮位的相对高程，核算循环供水的净补给量，也可以按各年级实际人数合并校园环境问卷结果。 [五册逐节选练](../textbooks/geography-senior-pep.md)
+
+## 高中地理十一项专题资料原页
+
+高中选学的 11 个知识点可按资料版本、专题和活动名进入对应的基础题和迁移题。14 项活动使用 11 份公开文件的 12 个原页。
+
+| 资料与原页 | 学生练习 |
+| --- | --- |
+| 美国国家海洋和大气管理局（海底调查教学资料），《Seafloor Mapping：Mapping and Diving》。[PDF 第 1 页，多波束测绘与潜器观测](https://oceanexplorer.noaa.gov/edu/materials/map-dive-exploration-note.pdf#page=1) | 分别用海底地形图和有定位的近景记录核查底质。 |
+| 中国海洋石油有限公司（项目披露），《2023 年环境、社会及管治报告》。[印刷第 16 页，海油观澜号并网案例](https://www.cnoocltd.com/kcxfz/hjshjgzbg/202409/P020240925654295973286.pdf#page=19) | 用浮式平台案例判断适用海况与推广证据。按统计时段区分风机装机容量、累计供电和年均发电。 |
+| 美国地质调查局（专业报告），《美国西部生态系统碳储存与温室气体通量基线和预测（PP 1797）》。[印刷第 125 页，第十章内陆水体的碳输运、释放和沉积](https://pubs.usgs.gov/pp/1797/pdf/PP1797_WholeDocument.pdf#page=137) | 在流域和河道两种边界下核算碳的保留与输出。 |
+| 美国跨部门海洋酸化工作组（监测规划），《Ocean Acidification Monitoring Prioritization Plan》。[印刷第 6 页，沿海酸化成因与河口长期监测](https://oceanacidification.noaa.gov/wp-content/uploads/2024/08/OceanAcidificationMonitoringPrioritizationPlan.pdf#page=11) | 用多年同季资料检验河口酸化的驱动因素。 |
+| 人民日报海外版（新华社转述水利部公报），《2026 年 7 月 1 日海外版 · 要闻》。[第 2 版，2025 年度中国水资源公报数据报道](https://paper.people.com.cn/rmrbhwb/pc/attachement/202607/01/09f0ca24-cf36-4adf-9c6a-65defbf8ecce.pdf#page=1) | 以全国总用水量为分母核验分项用水。 |
+| 生态环境部（年度公报），《2025 中国生态环境状况公报》。[印刷第 35 页，全国地表水水质与图 2-1](https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=39) | 从年度曲线读优良断面比例和百分点变化。区分监测断面、支流和湖库的评价范围。 |
+| 生态环境部等部门（行动方案），《重污染天气消除攻坚行动方案（2022 年）》。[印刷第 19 页，强化监管执法攻坚行动](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202211/W020221116629515083620.pdf#page=8) | 用执法记录和排放时序核查重污染应对措施。 |
+| 香港工业贸易署（转载生态环境部法典文本），《中华人民共和国生态环境法典（2026 年）》。[附件第 14 页，第一百零一条](https://www.tid.gov.hk/en/tradecircular/files/2026/ci2482026a.pdf#page=14) | 从报批前的公众意见及其处理记录审读项目环评。 |
+| 香港工业贸易署（转载生态环境部法典文本），《中华人民共和国生态环境法典（2026 年）》。[附件第 22 页，第一百八十一条](https://www.tid.gov.hk/en/tradecircular/files/2026/ci2482026a.pdf#page=22) | 结合许可事项和运行记录核查模拟项目的实际排放。 |
+| 南非政府新闻与传播局（资料手册），《Pocket Guide to South Africa 2015/16 · South Africa at a glance》。[印刷第 vi 页，Capitals 栏](https://www.gcis.gov.za/sites/default/files/docs/resourcecentre/pocketguide/PocketGuide15-16SA-glance.pdf#page=2) | 依据机构所在地分别标注南非的首都职能。 |
+| 美国政府出版局（历史条约原件），《美国成文法汇编第 24 卷 · 1884 年美墨河界公约》。[印刷第 1012 页，第一、二条](https://www.govinfo.gov/content/pkg/STATUTE-24/pdf/STATUTE-24-Pg1011.pdf#page=2) | 读历史公约区分河道逐渐移动和突然改道。 |
+| 安大略省开放教育资源库（开放教材），《Fundamentals of Operations Management》。[印刷第 117 页，第 4.9 节流程瓶颈](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2312/2/Fundamentals-of-Operations-Management-1724770083.pdf#page=133) | 按各工序单位时间产能判断扩建后新的限制环节。 |
+
+地表水题按公报图 2-1 区分断面数和占比。2025 年实际监测 3,634 个断面，其中 Ⅰ—Ⅲ 类占 91.4%，较上年上升 1.0 个百分点。水资源用量题依据《人民日报海外版》所载新华社报道。流域碳资料取自美国西部区域研究，河界题考查 1884 年美墨公约的条文，南非机构所在地按 2015/16 年版手册阅读。
