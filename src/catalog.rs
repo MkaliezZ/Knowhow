@@ -2371,9 +2371,9 @@ mod tests {
     }
 
     #[test]
-    fn marine_geography_sections_offer_printed_page_practice_for_every_registered_topic() {
+    fn historical_geography_electives_offer_printed_page_practice_in_every_section() {
         let graph = Catalog::embedded().unwrap();
-        let sections = [
+        let marine = [
             (2, "第一章第一节 地球上的海与洋"),
             (5, "第一章第二节 人类对海洋的探索与认识"),
             (10, "第二章第一节 海岸"),
@@ -2391,58 +2391,92 @@ mod tests {
             (74, "第六章第二节 海洋环境问题与环境保护"),
             (81, "第六章第三节 维护海洋权益，加强国际合作"),
         ];
-        let mut covered = std::collections::BTreeSet::new();
-        let mut topics = 0;
-        for topic in graph.topics.values().filter(|t| t.subject == "地理") {
-            let mut registered = false;
-            let mut paired = false;
-            for entry in topic.editions.iter().filter(|e| {
-                e.name == "人教版普通高中课程标准实验教科书（2005年版）"
-                    && e.volume == "选修2 海洋地理"
-            }) {
-                registered = true;
-                if entry.diagnostic_questions.is_empty() {
-                    continue;
-                }
-                let page: u8 = entry
-                    .reference
-                    .as_deref()
-                    .unwrap()
-                    .strip_prefix("https://www.dljs.net/uploads/allimg/rjxx2/")
-                    .unwrap()
-                    .strip_suffix(".jpg")
-                    .unwrap()
-                    .parse()
-                    .unwrap();
-                assert!((2..=85).contains(&page));
-                let (_, section) = sections
+        let tourism = [
+            (2, "第一章第一节 现代旅游"),
+            (7, "第一章第二节 现代旅游对区域发展的意义"),
+            (14, "第二章第一节 旅游资源的分类与特性"),
+            (20, "第二章第二节 旅游资源开发条件的评价"),
+            (26, "第二章第三节 我国的旅游资源"),
+            (32, "第三章第一节 旅游景观的审美特征"),
+            (35, "第三章第二节 旅游景观欣赏的方法"),
+            (44, "第三章第三节 中外著名旅游景观欣赏"),
+            (54, "第四章第一节 旅游规划"),
+            (59, "第四章第二节 旅游开发中的环境保护"),
+            (66, "第五章第一节 设计旅游活动"),
+            (76, "第五章第二节 参与旅游环境保护"),
+        ];
+        for (edition, volume, prefix, sections, last_page, min_topics) in [
+            (
+                "人教版普通高中课程标准实验教科书（2005年版）",
+                "选修2 海洋地理",
+                "https://www.dljs.net/uploads/allimg/rjxx2/",
+                &marine[..],
+                85,
+                41,
+            ),
+            (
+                "人教版（普通高中课程标准实验教科书）",
+                "选修3 旅游地理（历史版）",
+                "https://www.dljs.net/uploads/allimg/rjxx3/",
+                &tourism[..],
+                80,
+                43,
+            ),
+        ] {
+            let mut covered = std::collections::BTreeSet::new();
+            let mut topics = 0;
+            for topic in graph.topics.values().filter(|t| t.subject == "地理") {
+                let mut registered = false;
+                let mut paired = false;
+                for entry in topic
+                    .editions
                     .iter()
-                    .rev()
-                    .find(|(first, _)| *first <= page)
-                    .unwrap();
-                assert_eq!(entry.unit.as_deref(), Some(*section));
-                assert_eq!(entry.grade, Some(12));
-                assert!(entry.location.starts_with(&format!("印刷第 {page} 页")));
-                assert!(entry.has_page_reference());
-                let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
-                    panic!("原页题组应有基础和迁移两题 {}", topic.id);
-                };
-                for (id, kind) in [(basic, false), (transfer, true)] {
-                    let question = &graph.questions[id];
-                    assert_eq!(question.topic, topic.id);
-                    assert_eq!(question.transfer, kind);
-                    assert!(!question.preview);
+                    .filter(|e| e.name == edition && e.volume == volume)
+                {
+                    registered = true;
+                    if entry.diagnostic_questions.is_empty() {
+                        continue;
+                    }
+                    let page: u8 = entry
+                        .reference
+                        .as_deref()
+                        .unwrap()
+                        .strip_prefix(prefix)
+                        .unwrap()
+                        .strip_suffix(".jpg")
+                        .unwrap()
+                        .parse()
+                        .unwrap();
+                    assert!((sections[0].0..=last_page).contains(&page));
+                    let (_, section) = sections
+                        .iter()
+                        .rev()
+                        .find(|(first, _)| *first <= page)
+                        .unwrap();
+                    assert_eq!(entry.unit.as_deref(), Some(*section));
+                    assert_eq!(entry.grade, Some(12));
+                    assert!(entry.location.starts_with(&format!("印刷第 {page} 页")));
+                    assert!(entry.has_page_reference());
+                    let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
+                        panic!("原页题组应有基础和迁移两题 {}", topic.id);
+                    };
+                    for (id, kind) in [(basic, false), (transfer, true)] {
+                        let question = &graph.questions[id];
+                        assert_eq!(question.topic, topic.id);
+                        assert_eq!(question.transfer, kind);
+                        assert!(!question.preview);
+                    }
+                    covered.insert(*section);
+                    paired = true;
                 }
-                covered.insert(*section);
-                paired = true;
+                if registered {
+                    assert!(paired, "缺少本册原页题组 {}", topic.id);
+                    topics += 1;
+                }
             }
-            if registered {
-                assert!(paired, "缺少本册原页题组 {}", topic.id);
-                topics += 1;
-            }
+            assert!(topics >= min_topics, "{volume}");
+            assert_eq!(covered.len(), sections.len(), "{volume}");
         }
-        assert!(topics >= 41);
-        assert_eq!(covered.len(), sections.len());
     }
 
     #[test]
