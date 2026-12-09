@@ -1,5 +1,7 @@
 # 化学课程标准、教材和诊断题
 
+人教版选择性必修 1《化学反应原理》的 79 个在库点均可在本册原页练习。第 31 页的曲线与第 108 页的阴极反应分别用于速率读图和电量换算的迁移题，新增题分别考查滴定指示剂、沉淀显色阈值和电池质量的两项约束。 [化学反应原理逐页选练](../textbooks/chemistry-senior-pep-reaction-principles.md)
+
 九下化学登记的 58 个知识点已全部配齐本册原页题组。第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。 [九下化学逐页选练](../textbooks/chemistry-junior-pep-nine-lower.md)
 
 九年级与普通高中现有 428 个知识点、1,702 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
