@@ -7440,7 +7440,8 @@
         "math.normalize-opposite-binomial-factors-to-expose-a-common-factor",
         "math.group-terms-to-create-repeatable-polynomial-factors",
         "math.order-factorization-by-common-factor-before-a-quadratic-pattern",
-        "math.audit-factored-result-for-remaining-common-factors-and-equivalence"
+        "math.audit-factored-result-for-remaining-common-factors-and-equivalence",
+        "math.sort-evaluated-polynomial-factors-and-use-their-differences-to-recover-a-missing-value"
       ],
       "questions": [
         "math.factor-common-term.q1",
@@ -7473,7 +7474,9 @@
         "math.factor-nested-differences-of-squares-and-retain-stopping-domain.q2",
         "math.factor-nested-differences-of-squares-and-retain-stopping-domain.q4",
         "math.audit-factored-result-for-remaining-common-factors-and-equivalence.q1",
-        "math.audit-factored-result-for-remaining-common-factors-and-equivalence.q4"
+        "math.audit-factored-result-for-remaining-common-factors-and-equivalence.q4",
+        "math.sort-evaluated-polynomial-factors-and-use-their-differences-to-recover-a-missing-value.pep-eight-upper-p134-basic",
+        "math.sort-evaluated-polynomial-factors-and-use-their-differences-to-recover-a-missing-value.pep-eight-upper-p134-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8798,7 +8801,8 @@
         "math.abstract-point-straight-line-plane-from-measured-object",
         "math.trace-geometric-dimension-by-moving-point-line-face",
         "math.prism-pyramid-distinguish-base-and-side-face-incidence",
-        "math.prism-edge-count-by-base-correspondence"
+        "math.prism-edge-count-by-base-correspondence",
+        "math.count-equilateral-loops-in-a-spatial-equal-rod-frame-with-shared-edges"
       ],
       "questions": [
         "math.abstract-point-straight-line-plane-from-measured-object.q1",
@@ -8817,7 +8821,9 @@
         "math.prism-edge-count-by-base-correspondence.q2",
         "math.prism-edge-count-by-base-correspondence.q3",
         "math.prism-edge-count-by-base-correspondence.q4",
-        "math.trace-geometric-dimension-by-moving-point-line-face.q6"
+        "math.trace-geometric-dimension-by-moving-point-line-face.q6",
+        "math.count-equilateral-loops-in-a-spatial-equal-rod-frame-with-shared-edges.pep-eight-upper-p19-basic",
+        "math.count-equilateral-loops-in-a-spatial-equal-rod-frame-with-shared-edges.pep-eight-upper-p19-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9268,7 +9274,9 @@
         "math.triangle-angle-sum-prove-by-parallel-through-vertex",
         "math.triangle-exterior-remote-angles",
         "math.triangle-interior-angle-constraints-use-sum-and-positive-check",
-        "math.angles-at-intersection-of-two-interior-triangle-bisectors"
+        "math.angles-at-intersection-of-two-interior-triangle-bisectors",
+        "math.convert-forward-and-reverse-bearings-to-the-interior-angles-of-a-survey-triangle",
+        "math.recover-the-five-tip-angle-sum-of-an-irregular-pentagram"
       ],
       "questions": [
         "math.triangle-angle-sum-prove-by-parallel-through-vertex.q1",
@@ -9284,7 +9292,11 @@
         "math.triangle-interior-angle-constraints-use-sum-and-positive-check.q4",
         "math.angles-at-intersection-of-two-interior-triangle-bisectors.q1",
         "math.angles-at-intersection-of-two-interior-triangle-bisectors.q3",
-        "math.angles-at-intersection-of-two-interior-triangle-bisectors.q4"
+        "math.angles-at-intersection-of-two-interior-triangle-bisectors.q4",
+        "math.convert-forward-and-reverse-bearings-to-the-interior-angles-of-a-survey-triangle.pep-eight-upper-p17-basic",
+        "math.convert-forward-and-reverse-bearings-to-the-interior-angles-of-a-survey-triangle.pep-eight-upper-p17-transfer",
+        "math.recover-the-five-tip-angle-sum-of-an-irregular-pentagram.pep-eight-upper-p22-basic",
+        "math.recover-the-five-tip-angle-sum-of-an-irregular-pentagram.pep-eight-upper-p22-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9330,7 +9342,8 @@
         "math.transfer-congruence-to-corresponding-medians-or-altitudes",
         "math.measure-inaccessible-segment-by-constructed-congruent-copy",
         "math.dynamic-geometry-test-congruence-while-preserving-given-constraints",
-        "math.plan-congruence-proof-from-target-and-check-conditions-vs-results"
+        "math.plan-congruence-proof-from-target-and-check-conditions-vs-results",
+        "math.distinguish-reflection-and-half-turn-when-joining-congruent-triangles-at-a-side"
       ],
       "questions": [
         "math.triangle-congruence-check-rigid-superposition-with-size.q1",
@@ -9357,7 +9370,9 @@
         "math.plan-congruence-proof-from-target-and-check-conditions-vs-results.q1",
         "math.plan-congruence-proof-from-target-and-check-conditions-vs-results.q2",
         "math.plan-congruence-proof-from-target-and-check-conditions-vs-results.q3",
-        "math.plan-congruence-proof-from-target-and-check-conditions-vs-results.q4"
+        "math.plan-congruence-proof-from-target-and-check-conditions-vs-results.q4",
+        "math.distinguish-reflection-and-half-turn-when-joining-congruent-triangles-at-a-side.pep-eight-upper-p56-basic",
+        "math.distinguish-reflection-and-half-turn-when-joining-congruent-triangles-at-a-side.pep-eight-upper-p56-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9432,7 +9447,8 @@
       "topics": [
         "math.angle-bisector-both-interior-and-two-equal-angles",
         "math.angle-bisector-equal-perpendicular-distances-to-two-sides",
-        "math.angle-interior-equidistant-point-implies-internal-bisector"
+        "math.angle-interior-equidistant-point-implies-internal-bisector",
+        "math.construct-angle-bisector-equal-arcs-intersection"
       ],
       "questions": [
         "math.angle-bisector-both-interior-and-two-equal-angles.q1",
@@ -9444,7 +9460,9 @@
         "math.angle-interior-equidistant-point-implies-internal-bisector.q2",
         "math.angle-interior-equidistant-point-implies-internal-bisector.q3",
         "math.angle-bisector-equal-perpendicular-distances-to-two-sides.q4",
-        "math.angle-interior-equidistant-point-implies-internal-bisector.q4"
+        "math.angle-interior-equidistant-point-implies-internal-bisector.q4",
+        "math.construct-angle-bisector-equal-arcs-intersection.pep-eight-upper-p49-basic",
+        "math.construct-angle-bisector-equal-arcs-intersection.pep-eight-upper-p49-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -9779,7 +9797,8 @@
         "math.calculate-regular-polygon-single-interior-or-exterior-angles-and-test-feasibility",
         "math.screen-a-single-regular-polygon-tile-by-its-vertex-angle-and-covering-pattern",
         "math.verify-mixed-polygon-tile-junctions-before-claiming-a-global-tiling",
-        "math.triangulate-a-hinged-polygon-frame-with-nonintersecting-interior-braces"
+        "math.triangulate-a-hinged-polygon-frame-with-nonintersecting-interior-braces",
+        "math.count-triangulations-by-the-unique-triangle-on-a-chosen-polygon-edge"
       ],
       "questions": [
         "math.read-polygon-vertex-order-and-distinguish-adjacent-sides-from-diagonals.q1",
@@ -9829,7 +9848,11 @@
         "math.verify-mixed-polygon-tile-junctions-before-claiming-a-global-tiling.q3",
         "math.verify-mixed-polygon-tile-junctions-before-claiming-a-global-tiling.q4",
         "math.triangulate-a-hinged-polygon-frame-with-nonintersecting-interior-braces.q1",
-        "math.triangulate-a-hinged-polygon-frame-with-nonintersecting-interior-braces.q2"
+        "math.triangulate-a-hinged-polygon-frame-with-nonintersecting-interior-braces.q2",
+        "math.derive-convex-polygon-angle-sum-from-a-vertex-fan-triangulation.pep-eight-upper-p19-basic",
+        "math.derive-convex-polygon-angle-sum-from-a-vertex-fan-triangulation.pep-eight-upper-p19-transfer",
+        "math.count-triangulations-by-the-unique-triangle-on-a-chosen-polygon-edge.pep-eight-upper-p19-basic",
+        "math.count-triangulations-by-the-unique-triangle-on-a-chosen-polygon-edge.pep-eight-upper-p19-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12482,7 +12505,8 @@
         "math.locate-uniform-plate-center-from-symmetry-axes",
         "math.separate-timetable-observations-from-distance-estimates-in-a-rail-report",
         "math.evaluate-a-paper-strip-pentagon-by-separating-measurement-variation-from-geometric-proof",
-        "math.compare-packaging-material-mass-by-area-thickness-and-material-density"
+        "math.compare-packaging-material-mass-by-area-thickness-and-material-density",
+        "math.recover-a-perforated-uniform-plate-centroid-by-restoring-the-cutout"
       ],
       "questions": [
         "math.locate-thin-plate-center-by-two-plumb-lines-and-check.q1",
@@ -12507,7 +12531,9 @@
         "math.separate-timetable-observations-from-distance-estimates-in-a-rail-report.q4",
         "math.evaluate-a-paper-strip-pentagon-by-separating-measurement-variation-from-geometric-proof.q3",
         "math.compare-packaging-material-mass-by-area-thickness-and-material-density.q3",
-        "math.compare-packaging-material-mass-by-area-thickness-and-material-density.q4"
+        "math.compare-packaging-material-mass-by-area-thickness-and-material-density.q4",
+        "math.recover-a-perforated-uniform-plate-centroid-by-restoring-the-cutout.pep-eight-upper-p26-basic",
+        "math.recover-a-perforated-uniform-plate-centroid-by-restoring-the-cutout.pep-eight-upper-p26-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
