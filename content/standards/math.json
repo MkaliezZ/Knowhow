@@ -7217,7 +7217,8 @@
         "math.evaluate-algebraic-expression-with-signed-input",
         "math.brackets-negative-factor",
         "math.evaluate-expression-by-substituting-known-group",
-        "math.evaluate-by-factoring-to-match-a-given-sum-or-difference"
+        "math.evaluate-by-factoring-to-match-a-given-sum-or-difference",
+        "math.translate-polynomial-into-a-cell-formula"
       ],
       "questions": [
         "math.evaluate-algebraic-expression-with-signed-input.q1",
@@ -7230,7 +7231,9 @@
         "math.evaluate-by-factoring-to-match-a-given-sum-or-difference.q1",
         "math.evaluate-by-factoring-to-match-a-given-sum-or-difference.q2",
         "math.evaluate-by-factoring-to-match-a-given-sum-or-difference.q3",
-        "math.evaluate-by-factoring-to-match-a-given-sum-or-difference.q4"
+        "math.evaluate-by-factoring-to-match-a-given-sum-or-difference.q4",
+        "math.translate-polynomial-into-a-cell-formula.basic",
+        "math.translate-polynomial-into-a-cell-formula.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12484,7 +12487,8 @@
         "math.minimize-closed-box-area-among-single-layer-aligned-cylinder-factor-pairs",
         "math.enumerate-cylinder-packing-layers-and-keep-the-vertical-factor-distinct",
         "math.test-allowed-rectangular-product-orientations-before-optimizing-a-packing-grid",
-        "math.check-a-sports-field-layout-against-the-entire-available-width-and-length"
+        "math.check-a-sports-field-layout-against-the-entire-available-width-and-length",
+        "math.unroll-cylinder-shortest-route-with-prescribed-winding"
       ],
       "questions": [
         "math.linear-model-meeting-and-catching-up-same-clock.q1",
@@ -12514,7 +12518,9 @@
         "math.check-a-sports-field-layout-against-the-entire-available-width-and-length.q3",
         "math.check-a-sports-field-layout-against-the-entire-available-width-and-length.q4",
         "math.survey-define-population-observation-unit-and-target-window.pep-eight-lower-p194-basic",
-        "math.survey-define-population-observation-unit-and-target-window.pep-eight-lower-p194-transfer"
+        "math.survey-define-population-observation-unit-and-target-window.pep-eight-lower-p194-transfer",
+        "math.unroll-cylinder-shortest-route-with-prescribed-winding.basic",
+        "math.unroll-cylinder-shortest-route-with-prescribed-winding.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -13874,7 +13880,9 @@
       "topics": [
         "math.verbal-to-algebra-comparison-order-and-grouping",
         "math.quadratic-binomial-square-cross",
-        "math.use-factorization-to-prove-integer-divisibility-without-enumeration"
+        "math.use-factorization-to-prove-integer-divisibility-without-enumeration",
+        "math.calendar-nine-cell-sum-center-and-edge-conditions",
+        "math.prove-decimal-digit-sum-test-via-place-value"
       ],
       "questions": [
         "math.verbal-to-algebra-comparison-order-and-grouping.q1",
@@ -13882,10 +13890,15 @@
         "math.quadratic-binomial-square-cross.q1",
         "math.quadratic-binomial-square-cross.q2",
         "math.use-factorization-to-prove-integer-divisibility-without-enumeration.q1",
-        "math.use-factorization-to-prove-integer-divisibility-without-enumeration.q3"
+        "math.use-factorization-to-prove-integer-divisibility-without-enumeration.q3",
+        "math.calendar-nine-cell-sum-center-and-edge-conditions.basic",
+        "math.calendar-nine-cell-sum-center-and-edge-conditions.transfer",
+        "math.prove-decimal-digit-sum-test-via-place-value.basic",
+        "math.prove-decimal-digit-sum-test-via-place-value.transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {

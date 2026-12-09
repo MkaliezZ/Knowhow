@@ -1865,6 +1865,13 @@ mod tests {
                 Pdf("183e709c-5a7f-44b9-a633-51eb0cd81f0b"),
                 62,
             ),
+            (
+                "数学",
+                "人教版（2022课标）",
+                "七年级上册",
+                Images("540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563"),
+                76,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],
