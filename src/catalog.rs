@@ -448,6 +448,7 @@ pub struct SubjectCoverage {
     pub grades: BTreeMap<u8, usize>,
     pub with_edition: usize,
     pub with_page_reference: usize,
+    pub with_page_anchored_practice: usize,
 }
 
 pub fn normalize(text: &str) -> String {
@@ -1420,6 +1421,9 @@ impl Catalog {
             area.with_edition += usize::from(!topic.editions.is_empty());
             area.with_page_reference +=
                 usize::from(topic.editions.iter().any(Edition::has_page_reference));
+            area.with_page_anchored_practice += usize::from(topic.editions.iter().any(|edition| {
+                !edition.diagnostic_questions.is_empty() && edition.has_page_reference()
+            }));
             area.observation_ready += usize::from(topic.is_observation_only());
             let questions = self.questions_for(&topic.id);
             area.questions += questions.len();
@@ -1777,6 +1781,45 @@ mod tests {
             edition.location = location.to_string();
             assert_eq!(edition.has_page_reference(), expected, "{url} {location}");
         }
+    }
+
+    #[test]
+    fn page_anchored_practice_counts_topics_only_when_one_edition_has_both() {
+        let mut content: Content =
+            serde_json::from_str(include_str!("../content/curriculum.json")).unwrap();
+        let id = "physics.displaced-volume";
+        content.topics.retain(|topic| topic.id == id);
+        content.questions.retain(|q| q.topic == id);
+        content.links.clear();
+        let page: Edition = serde_json::from_value(serde_json::json!({
+            "name": "测试版", "volume": "上册", "location": "第 8 页",
+            "reference": "https://example.org/book.pdf#page=8"
+        }))
+        .unwrap();
+        let mut activity = page.clone();
+        activity.chapter = Some("排开液体的体积".into());
+        activity.reference = Some("https://example.org/book.pdf".into());
+        activity.diagnostic_questions = vec![format!("{id}.q1"), format!("{id}.q2")];
+        content.topics[0].editions = vec![page, activity.clone()];
+        let mut graph = Catalog::build(content).unwrap();
+        let coverage = graph.coverage();
+        let physics = &coverage.subject_coverage["物理"];
+        assert_eq!(physics.with_page_reference, 1);
+        assert_eq!(physics.with_page_anchored_practice, 0);
+
+        activity.reference = Some("https://example.org/book.pdf#page=9".into());
+        graph
+            .topics
+            .get_mut(id)
+            .unwrap()
+            .editions
+            .push(activity.clone());
+        activity.volume = "下册".into();
+        graph.topics.get_mut(id).unwrap().editions.push(activity);
+        assert_eq!(
+            graph.coverage().subject_coverage["物理"].with_page_anchored_practice,
+            1
+        );
     }
 
     #[test]
