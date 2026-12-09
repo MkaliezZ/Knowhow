@@ -6020,7 +6020,9 @@
         "math.compare-unit-rate-choice-by-division",
         "math.compare-two-part-cost-plans-with-fixed-charge",
         "math.combine-unit-task-rates-by-shared-time",
-        "math.split-an-unshared-and-a-shared-work-phase-before-dividing-by-combined-rates"
+        "math.split-an-unshared-and-a-shared-work-phase-before-dividing-by-combined-rates",
+        "math.charge-only-the-excess-distance-in-whole-fare-units",
+        "math.count-equal-gaps-on-a-closed-loop-without-repeating-the-start"
       ],
       "questions": [
         "math.reverse-quantity-formula-by-meaning.q2",
@@ -6053,7 +6055,11 @@
         "math.round-decimal-quotient-for-purpose.q5",
         "math.round-decimal-quotient-for-purpose.q6",
         "math.combine-unit-task-rates-by-shared-time.q5",
-        "math.combine-unit-task-rates-by-shared-time.q6"
+        "math.combine-unit-task-rates-by-shared-time.q6",
+        "math.charge-only-the-excess-distance-in-whole-fare-units.basic",
+        "math.charge-only-the-excess-distance-in-whole-fare-units.transfer",
+        "math.count-equal-gaps-on-a-closed-loop-without-repeating-the-start.basic",
+        "math.count-equal-gaps-on-a-closed-loop-without-repeating-the-start.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6157,7 +6163,9 @@
         "math.trapezoid-area-two-congruent-copies",
         "math.area-decomposition",
         "math.triangle-area-compare-shared-height-base-ratio",
-        "math.predict-trapezoid-area-when-the-two-bases-change-but-their-sum-is-known"
+        "math.predict-trapezoid-area-when-the-two-bases-change-but-their-sum-is-known",
+        "math.convert-between-hectares-square-kilometres-and-square-metres",
+        "math.separate-interior-and-boundary-lattice-points-to-check-area"
       ],
       "questions": [
         "math.parallelogram-area-cut-move-base-height.q1",
@@ -6182,7 +6190,11 @@
         "math.predict-trapezoid-area-when-the-two-bases-change-but-their-sum-is-known.q2",
         "math.predict-trapezoid-area-when-the-two-bases-change-but-their-sum-is-known.q3",
         "math.predict-trapezoid-area-when-the-two-bases-change-but-their-sum-is-known.q4",
-        "math.triangle-area-origin.q3"
+        "math.triangle-area-origin.q3",
+        "math.convert-between-hectares-square-kilometres-and-square-metres.basic",
+        "math.convert-between-hectares-square-kilometres-and-square-metres.transfer",
+        "math.separate-interior-and-boundary-lattice-points-to-check-area.basic",
+        "math.separate-interior-and-boundary-lattice-points-to-check-area.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6402,7 +6414,8 @@
         "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn",
         "math.trace-two-reflections-across-perpendicular-grid-lines-to-compare-with-a-half-turn",
         "math.compose-repeat-pattern-by-local-transform-rules",
-        "math.complete-a-half-pattern-and-check-its-translated-copy"
+        "math.complete-a-half-pattern-and-check-its-translated-copy",
+        "math.move-a-cutout-to-a-matching-edge-for-periodic-tiling"
       ],
       "questions": [
         "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn.q2",
@@ -6414,7 +6427,9 @@
         "math.complete-a-half-pattern-and-check-its-translated-copy.q1",
         "math.complete-a-half-pattern-and-check-its-translated-copy.q2",
         "math.trace-two-reflections-across-perpendicular-grid-lines-to-compare-with-a-half-turn.q2",
-        "math.trace-two-reflections-across-perpendicular-grid-lines-to-compare-with-a-half-turn.q3"
+        "math.trace-two-reflections-across-perpendicular-grid-lines-to-compare-with-a-half-turn.q3",
+        "math.move-a-cutout-to-a-matching-edge-for-periodic-tiling.basic",
+        "math.move-a-cutout-to-a-matching-edge-for-periodic-tiling.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6599,7 +6614,8 @@
       "outcome": "从生活或试验情境辨认有多种可能结果的现象，区分可能、必然和不可能的事件。",
       "topics": [
         "math.random-events-possible-results-not-order",
-        "math.random-repeated-results-data-tendency-limits"
+        "math.random-repeated-results-data-tendency-limits",
+        "math.update-possible-results-after-drawing-without-replacement"
       ],
       "questions": [
         "math.random-events-possible-results-not-order.q1",
@@ -6609,10 +6625,13 @@
         "math.random-repeated-results-data-tendency-limits.q1",
         "math.random-repeated-results-data-tendency-limits.q4",
         "math.random-repeated-results-data-tendency-limits.q2",
-        "math.random-repeated-results-data-tendency-limits.q3"
+        "math.random-repeated-results-data-tendency-limits.q3",
+        "math.update-possible-results-after-drawing-without-replacement.basic",
+        "math.update-possible-results-after-drawing-without-replacement.transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -12407,7 +12426,8 @@
         "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules.q1",
         "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules.q2",
         "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules.q3",
-        "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules.q4"
+        "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules.q4",
+        "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules.five-upper-page-basic"
       ],
       "evidence_sources": [
         "moe-math-2022",

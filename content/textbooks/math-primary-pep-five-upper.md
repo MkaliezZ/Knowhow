@@ -1,0 +1,111 @@
+# 人教版小学数学五年级上册逐页选练
+
+在数学中选择「人教版（2022课标）」和「五年级上册」。56 个已登记知识点各配一组基础题和迁移题，分布在 45 个印刷页。点击表中的页码可以打开国家平台的教材原页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc)
+
+从第 19 页的车费规则练习分段计费，在第 76 页用边长解释公顷，第 91 页用内部和边界格点检验面积。第 95–97 页的「有趣的密铺」把剪移、拼接和检验连在一起。书后「数学广角」把直路两端的栽法与绕池一圈的栽法放在相邻两页，可对比段数相同而标记数不同的原因。 [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/5.jpg) · [直路植树](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/121.jpg) · [环形植树](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/122.jpg)
+
+## 观察简单组合体
+
+| 教材印刷页 | 知识点 | 从原页怎样进入练习 |
+| --- | --- | --- |
+| [第 1 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/6.jpg) | 根据观察方向辨认方块组合的正视、俯视和侧视形状 | 对着积木组合从正面、上方及左面观察，辨认被前方方块挡住的位置。 |
+| [第 1 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/6.jpg) | 沿相邻的整面查积木是否连成一个组合体 | 依照摆组合体时相邻方块的连接要求，检查是否只在棱或顶点处接触。 |
+| [第 2 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/7.jpg) | 判断只看一面时能否唯一确定立体物体 | 对照同一方向所见相同的几种摆法，解释缺少另一方向视图时的歧义。 |
+| [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/8.jpg) | 用占位和各方向最高层数共同限制积木摆法 | 用俯视确定占位，再用正、侧视图限制各排各列能堆的层数。 |
+| [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/11.jpg) | 用最高堆和观察方向解释同一排积木的两个轮廓 | 根据俯视格中的层数，沿观察方向留下每列可见的最高层。 |
+
+## 小数乘法
+
+| 教材印刷页 | 知识点 | 从原页怎样进入练习 |
+| --- | --- | --- |
+| [第 8 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/13.jpg) | 用相邻计数单位的十倍关系解释小数缩放 | 从小数乘整数的算理检查把一个量改写成较小单位时数字怎样变化。 |
+| [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/14.jpg) | 按小数缩放关系计算乘积 | 从试验田长、宽所写的小数出发，用长度和面积单位的变化解释乘积的小数点。 |
+| [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/17.jpg) | 按指定小数位取近似值并保留所需末尾零 | 按题意保留指定小数位；结果末位为零时仍要表示出取到哪一位。 |
+| [第 13 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/18.jpg) | 按计价规则区分逐件取近似和合计后取近似 | 借水果单价、质量与总价的购物情境，对照逐项取近似与合计后取近似。 |
+| [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/20.jpg) | 用乘法分配律合并计算 | 从彩带价钱和简算例子中提取相同因数，把两项合在一组。 |
+| [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/24.jpg) | 在分段计价中只把超出部分按计费单位进一 | 标出起步额度，扣掉已含里程，再把正的零头按题设进一。 |
+| [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/24.jpg) | 对同一需求比较有固定费用和单价的两种方案 | 读清起步价覆盖的里程和超出部分的计费办法，再比较不同方案。 |
+
+## 小数除法
+
+| 教材印刷页 | 知识点 | 从原页怎样进入练习 |
+| --- | --- | --- |
+| [第 24 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/29.jpg) | 按数位均分小数并从余下部分继续换单位 | 从平均分回收款的竖式检查小数点的位置，继续分剩下的钱。 |
+| [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/31.jpg) | 从余数是否再次出现判断小数除法会继续怎样算 | 对照除法竖式追踪余数，检查从哪一位起会重复计算。 |
+| [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/36.jpg) | 将小数除数化成整数时对被除数用同一个倍率 | 对照编中国结的用绳量，将被除数与除数同时扩大相同倍数。 |
+| [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/40.jpg) | 按公平分配、容量上限或结算要求处理小数商 | 对照装瓶和计算单价的要求，分别决定应取整、进一还是保留小数。 |
+| [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/40.jpg) | 按实际单位乘回去检查小数商保留后还剩多少 | 用装瓶数量乘回每瓶容量，检验按实际要求取整后的余量。 |
+
+## 图形的运动
+
+| 教材印刷页 | 知识点 | 从原页怎样进入练习 |
+| --- | --- | --- |
+| [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/45.jpg) | 按到对称轴的垂直格数逐点补全对称图形 | 从各顶点数到虚线的格数，找出镜像顶点；轴上的点另行检验。 |
+| [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/46.jpg) | 在方格图上用相同位移平移图形 | 找出图形上的关键点，所有点都沿同一方向移动相同的格数。 |
+| [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/49.jpg) | 补全半边格点图案，再检验平移副本的对应点 | 用轴对称补全图形后，再以平移距离检查对应点；核对两种操作各自保持的性质。 |
+| [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/51.jpg) | 用中心、方向和角度在方格图上确定旋转后的位置 | 把时针的中心、转向和转角标出，迁移到方格上找旋转后的点。 |
+| [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/52.jpg) | 按同一四分之一转动跟踪整条线段的方向和长度 | 跟踪车杆两端的位置，判断转过直角后线段指向以及长度。 |
+| [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/56.jpg) | 用同一基本形状和可重复的变换规则延续图案 | 比较铜镜纹样和织物的重复图形，用相同变换延续一个基本图案。 |
+| [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/57.jpg) | 用对应点的方向和距离区分平移、旋转与轴对称 | 用本单元知识结构图比较对应点的运动，分别找平移、旋转和轴对称的依据。 |
+| [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/57.jpg) | 用方格点核对互相垂直的两次翻折与半周旋转的关系 | 利用轴对称和旋转后的对应点特征，检验连续两次垂直翻折的结果。 |
+
+## 用字母表示数和数量关系
+
+| 教材印刷页 | 知识点 | 从原页怎样进入练习 |
+| --- | --- | --- |
+| [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/60.jpg) | 区分固定量和可变量，用字母写同一数量关系 | 从年龄关系中分清每年变化的量和固定的差，再写字母式。 |
+| [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/61.jpg) | 按起点和每次等量变化写出过程中的数量 | 从年龄的固定差和同时增长规律写式，再判断变换输入后的数量。 |
+| [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/61.jpg) | 根据量的种类决定输入能否取小数 | 在年龄、路程一类的代数表示中，先确认单位及题意允许的输入。 |
+| [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/63.jpg) | 从字母等式判断换序、换组或分配 | 从字母等式中辨认加法、乘法的交换律和结合律，以及乘法分配律。 |
+| [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/63.jpg) | 从已知结果和一个因子恢复公式中的另一个量 | 从路程、速度、时间的字母等式反求未知因子，把结果代回检查。 |
+| [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/63.jpg) | 在同一个算式里给同一字母始终代入同一个数 | 将正方形边长代入面积公式，同一个字母在各处取同一个值。 |
+| [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/63.jpg) | 给字母代入正确的数量并带着单位解释结果 | 在路程和面积公式中代入带单位的值，为所得数写清实际含义。 |
+| [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/64.jpg) | 给等式两边做同样的合法运算保持平衡 | 利用等式两端同时变化的例子，判断哪一步保持相等。 |
+| [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/73.jpg) | 用同一个字母连接相邻整数和奇偶数的结构 | 利用百数表中相邻格相差一或十的结构，用同一字母表示其他格；迁移到相邻整数。 |
+
+## 多边形的面积
+
+| 教材印刷页 | 知识点 | 从原页怎样进入练习 |
+| --- | --- | --- |
+| [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/79.jpg) | 用剪移拼成长方形解释平行四边形的底乘高 | 沿高剪开平移成长方形，追踪底、高和实际铺面的对应关系。 |
+| [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/81.jpg) | 用方形土地的边长解释公顷与平方千米的换算 | 从边长100米和1000米的两个正方形推出公顷、平方千米和平方米的关系。 |
+| [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/85.jpg) | 用共高三角形的底边长成比例比较面积 | 对照三角形的底高公式，固定高后只改变底，比较面积的变化。 |
+| [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/85.jpg) | 用对应底高求三角形面积 | 在三角形中选定一条底，找到与它对应的垂直高，再判断移顶点后什么量没变。 |
+| [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/85.jpg) | 给任意选定的底找对应的垂直高 | 对同一个三角形更换底边，逐次寻找与所选底边垂直的高度。 |
+| [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/88.jpg) | 用两个相同梯形拼成平行四边形解释面积公式 | 拼两个一样的梯形，标出新底与原来两底的关系，算回一个梯形的面积。 |
+| [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/89.jpg) | 用上下底的和与高判断两种梯形面积是否相同 | 从梯形截面的面积计算，分别改变两底的分配或高度来比较结果。 |
+| [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/92.jpg) | 把组合图形拆成可计算的面积 | 对照组合图形的分割线，先分成已会计算的图形，再核查公共边和有无重叠。 |
+| [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/96.jpg) | 分开数内部格点和边界格点核验面积 | 对单位方格中的无孔简单格点多边形，把边界格点含顶点计一次，再与内部格点数合用并以割补核验。 |
+
+## 有趣的密铺
+
+| 教材印刷页 | 知识点 | 从原页怎样进入练习 |
+| --- | --- | --- |
+| [第 95 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/100.jpg) | 用图形纸片恰好拼满目标轮廓 | 对照砖面和蜂巢图案，检查纸片拼接处是否重叠或露出空白。 |
+| [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/101.jpg) | 用公共顶点一周的角度检验密铺 | 把几块多边形围到公共顶点，检查角能否填满一周。 |
+| [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/102.jpg) | 把剪下的边形按同一变换移到配对边设计密铺 | 跟踪剪下的边形如何移到配对边，再通过重复拼接检查凹凸轮廓能否吻合。 |
+
+## 可能性
+
+| 教材印刷页 | 知识点 | 从原页怎样进入练习 |
+| --- | --- | --- |
+| [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/103.jpg) | 用一次试验的可能结果判断事件是否可能或必然 | 列出节目卡上写着的结果，判断抽到某节目是可能、必然还是不可能。 |
+| [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/104.jpg) | 抽签不放回时按剩余签更新可能结果 | 每抽出一张就从现有卡组去掉这一张，判断下一次还可能抽到什么。 |
+| [第 100 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/105.jpg) | 在物品等大且充分混合时用有利结果数比较机会 | 在同样的随机摸取条件下，比较各色棋子所占的份数。 |
+| [第 101 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/106.jpg) | 用多次试验的结果判断可能性线索并保留不确定性 | 汇总各组摸球记录，用次数提出关于数量的猜测，保留试验的不确定性。 |
+| [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/109.jpg) | 用结果表列全两次简单随机动作的等可能结果 | 用两枚骰子的有序点数组合区分点数和相同的多种情况。 |
+| [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/111.jpg) | 核对先等可能选容器与把物品混在一起抽的差别 | 比较不同盒子里的颜色组成，再区分先选盒与把物品混合后抽取。 |
+| [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/111.jpg) | 用同样总量作参照比较两组随机抽取机会 | 比较题中各盒颜色组成，先把每盒总数和有利颜色数放在一起看。 |
+
+## 复习与关联
+
+| 教材印刷页 | 知识点 | 从原页怎样进入练习 |
+| --- | --- | --- |
+| [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/118.jpg) | 对称转动条件下按颜色合计圆心角比较转盘机会 | 从各颜色覆盖的转盘区域比较机会，同色分散时先合并所占角度。 |
+
+## 数学广角：植树问题
+
+| 教材印刷页 | 知识点 | 从原页怎样进入练习 |
+| --- | --- | --- |
+| [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/121.jpg) | 根据是否包含两端区分标记数和间隔数 | 比较两端都栽与两端都不栽的直线路段，用间隔数检验树的棵数。 |
+| [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/122.jpg) | 沿闭合路线按等间距布点时只数一次起点 | 把环形路线沿一个标记展开，重合复原时扣掉重复的首尾点。 |
