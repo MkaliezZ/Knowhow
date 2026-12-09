@@ -3795,7 +3795,12 @@ mod tests {
         assert_eq!(graph.search(&filter)[0].id, topic.id);
         assert_eq!(
             filter.units_for(topic).collect::<Vec<_>>(),
-            ["一次函数的图象和性质", "第二十三章 一次函数"]
+            [
+                "一次函数的图象和性质",
+                "第二十三章 一次函数",
+                "23.2 一次函数的图象和性质",
+                "23.2 一次函数的图象和性质 · 第119页 · 把正比例表中的成对数据画在经过原点的直线上",
+            ]
         );
         filter.unit = Some("第二十三章 一次函数".into());
         assert_eq!(graph.search(&filter)[0].id, topic.id);
