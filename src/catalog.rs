@@ -1589,6 +1589,15 @@ mod tests {
         for (subject, edition, volume, pages, minimum_topics) in [
             (
                 "数学",
+                "人教版（2011课标）",
+                "四年级上册",
+                PublishedPdf(
+                    "https://www.bairenciai.org/UpLoadFile/Files/2020/1/2/1548282607e4111fe-6.pdf",
+                ),
+                3,
+            ),
+            (
+                "数学",
                 "人教A版",
                 "必修 第一册",
                 Pdf("6e764703-6e5e-4ea3-9462-34652c2678ef"),
@@ -2309,6 +2318,19 @@ mod tests {
             (120, "附页2"),
         ];
         let fourth_units = fourth_sections.map(|(_, unit)| unit);
+        let fifth_units = [
+            "分数的加法和减法",
+            "分数的意义和性质",
+            "因数和倍数",
+            "图形的运动（三）",
+            "怎样通知最快",
+            "总复习",
+            "折线统计图",
+            "探索图形",
+            "数学广角——找次品",
+            "观察物体（三）",
+            "长方体和正方体",
+        ];
         let sixth_units = [
             "负数",
             "百分数（二）",
@@ -2326,6 +2348,13 @@ mod tests {
                 "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.t/zh-CN/1772437369798/transcode/image/",
                 &fourth_units[..],
                 56,
+            ),
+            (
+                "五年级下册",
+                5,
+                "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/",
+                &fifth_units[..],
+                52,
             ),
             (
                 "六年级下册",

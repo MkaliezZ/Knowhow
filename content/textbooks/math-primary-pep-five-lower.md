@@ -1,6 +1,6 @@
 # 人教版五年级下册数学原页选练
 
-本册的 50 个在库知识点均有基础题和迁移题。以下为每个知识点列出一个教材入口，共涉及 45 个不同印刷页、100 道不同的诊断题。封面标注教育部 2022 年审定，学习页的版本名称是「人教版（旧版）」。选「数学 → 小学 → 5 年级 → 人教版（旧版） → 五年级下册」，可从具体页码选择题组。九个编号单元和两项独立活动均有入口。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=83339b94-2b33-4a9b-ba0e-026b4fdd4f0e&catalogType=tchMaterial&subCatalog=dzjc)
+本册 52 个在库知识点各有一组基础题和迁移题，共涉及 46 个不同印刷页、104 道不同的诊断题。封面标注教育部 2022 年审定。选「数学 → 小学 → 5 年级」，在「人教版（旧版）」或「人教版（2011课标）」名下打开五年级下册，都可从下面的原页进入相同的练习。九个编号单元和两项独立活动均有入口。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=83339b94-2b33-4a9b-ba0e-026b4fdd4f0e&catalogType=tchMaterial&subCatalog=dzjc)
 
 ## 观察物体（三）
 
@@ -31,11 +31,13 @@
 | [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/31.jpg) | 切开或拼接方体时按接触面成对计算表面积变化 | 沿与一个面平行的平面把长方体切为两块，或让两块长方体整面贴合，辨认增加或隐藏的两个面。 |
 | [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/34.jpg) | 用不同长宽高核对等体积容器的外表面积 | 从相同数量的单位方块能摆成不同长方体出发，再比较题给两种摆法的六面面积。 |
 | [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/34.jpg) | 用层数解释长方体体积 | 从一层的单位方块数推到完整的层数，并用底面积乘高复核。 |
+| [第 30 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/35.jpg) | 把长宽高的同倍率变化分别计入体积 | 从长、宽、高相乘的体积式追踪同倍率改变尺寸后各个因数的变化。 |
 | [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/42.jpg) | 按三向各自容纳的整块数估定整齐装箱容量 | 先沿长、宽、高分别数每向能放几整块，再相乘；题给固定摆法时逐向舍去余量。 |
 | [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/43.jpg) | 用单位立方体说明立方单位进率与升毫升换算 | 用各方向的单位长度解释相邻立方单位的进率，再把升和毫升换成相应的体积单位。 |
 | [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/43.jpg) | 用容器内部的长宽高求实际可盛容量 | 实际容量要从内侧量长、宽、高，并把算出的体积单位换成容量单位。 |
 | [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/44.jpg) | 用完全浸没前后量杯读数之差推算物体体积 | 完全浸没且没有水漏出或溢出时，用两次读数的差表示被排开水的体积。 |
 | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/46.jpg) | 在截面恒定的直盒里用液面升降换算体积变化 | 用直壁鱼缸的内底面积乘水面上升的高度，检验浸没物排开的体积。 |
+| [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/46.jpg) | 用互不重叠的分层或扣除空缺求组合体积 | 从拼接相同正方体的题出发，辨认只贴面或实心相交两种情况，核对各块体积。 |
 
 ## 探索图形
 
