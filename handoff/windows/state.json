@@ -13649,8 +13649,154 @@
       "nine_subject_sample": true
     }
   },
+  "junior_biology_eight_upper_history_nine_lower_geography_seven_lower_complete_book_page_practice": {
+    "books": [
+      {
+        "subject": "生物",
+        "edition": "人教版（2022课标）",
+        "volume": "八年级上册",
+        "registered_and_paired": 61,
+        "book_page_activities": 63,
+        "distinct_printed_pages": 53,
+        "new_activities": 63,
+        "new_topics": 2,
+        "new_diagnostic_questions": 6,
+        "new_links": 3,
+        "new_cross_subject_links": 1,
+        "guide": "content/textbooks/biology-junior-pep-eight-upper.md",
+        "source_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5a29010d-b2f0-4bf0-9e05-e311168cd929&catalogType=tchMaterial&subCatalog=dzjc",
+        "http_requests": 708,
+        "sessions_resumed": 63,
+        "edge_graded_answers": 126
+      },
+      {
+        "subject": "历史",
+        "edition": "统编版（2018年审定）",
+        "volume": "九年级下册",
+        "registered_and_paired": 129,
+        "book_page_activities": 134,
+        "distinct_printed_pages": 79,
+        "new_activities": 97,
+        "new_topics": 2,
+        "new_diagnostic_questions": 6,
+        "new_links": 3,
+        "new_cross_subject_links": 1,
+        "guide": "content/textbooks/history-junior-nine-lower.md",
+        "source_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b21d337a-5bd5-4753-a515-013eb789656c&catalogType=tchMaterial&subCatalog=dzjc",
+        "http_requests": 1101,
+        "sessions_resumed": 97,
+        "edge_graded_answers": 194
+      },
+      {
+        "subject": "地理",
+        "edition": "人教版（2022年课标修订）",
+        "volume": "七年级下册",
+        "registered_and_paired": 40,
+        "book_page_activities": 41,
+        "distinct_printed_pages": 38,
+        "new_activities": 41,
+        "new_topics": 2,
+        "new_diagnostic_questions": 6,
+        "new_links": 3,
+        "new_cross_subject_links": 1,
+        "guide": "content/textbooks/geography-junior-pep-seven-lower.md",
+        "source_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac&catalogType=tchMaterial&subCatalog=dzjc",
+        "http_requests": 467,
+        "sessions_resumed": 41,
+        "edge_graded_answers": 82
+      }
+    ],
+    "nine_subjects": {
+      "registered": 7833,
+      "page_practice": 5962,
+      "remaining": 1871
+    },
+    "catalog": {
+      "topics": 23768,
+      "diagnostic_questions": 128740,
+      "links": 33268,
+      "cross_subject_links": 5135,
+      "weakly_connected_components": 1
+    },
+    "verification": {
+      "rust_tests": 180,
+      "clippy": true,
+      "fmt": true,
+      "check": true,
+      "coverage_enforced": true,
+      "nine_subject_sample": true
+    },
+    "next_volumes": [
+      {
+        "subject": "数学",
+        "edition": "人教版（2022课标）",
+        "volume": "七年级下册",
+        "id": "81d65033-4cb1-4cf0-ae27-8c367c537c30",
+        "points": 136,
+        "book_missing": 136,
+        "global_missing": 118,
+        "already_located": 118,
+        "platform_title": "（根据2022年版课程标准修订）义务教育教科书·数学七年级下册"
+      },
+      {
+        "subject": "物理",
+        "edition": "人教版（2017课标）",
+        "volume": "必修第三册",
+        "id": "dcd8cc6b-5380-4008-a2d0-a061f24d34dd",
+        "points": 90,
+        "book_missing": 42,
+        "global_missing": 34,
+        "already_located": 34,
+        "platform_title": "普通高中教科书·物理必修 第三册"
+      },
+      {
+        "subject": "化学",
+        "edition": "人教版（2017课标）",
+        "volume": "必修第一册",
+        "id": "5cd19072-e40d-4a73-8580-7b7ada5d4005",
+        "points": 66,
+        "book_missing": 26,
+        "global_missing": 21,
+        "already_located": 21,
+        "platform_title": "普通高中教科书·化学必修 第一册"
+      },
+      {
+        "subject": "生物",
+        "edition": "人教版（2022课标）",
+        "volume": "八年级下册",
+        "id": "f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84",
+        "points": 59,
+        "book_missing": 59,
+        "global_missing": 58,
+        "already_located": 58,
+        "platform_title": "（根据2022年版课程标准修订）义务教育教科书·生物学八年级下册"
+      },
+      {
+        "subject": "历史",
+        "edition": "统编版",
+        "volume": "选择性必修1 国家制度与社会治理",
+        "id": "7786158e-01d7-4544-a358-5759664c78ea",
+        "points": 64,
+        "book_missing": 63,
+        "global_missing": 63,
+        "already_located": 61,
+        "platform_title": "普通高中教科书·历史选择性必修1 国家制度与社会治理"
+      },
+      {
+        "subject": "地理",
+        "edition": "人教版（2022年课标修订）",
+        "volume": "八年级上册",
+        "id": "4e916d49-8495-4606-9a97-672ba6489eb8",
+        "points": 35,
+        "book_missing": 35,
+        "global_missing": 33,
+        "already_located": 33,
+        "platform_title": "（根据2022年版课程标准修订）义务教育教科书·地理八年级上册"
+      }
+    ]
+  },
   "next_focus": {
-    "subject": "继续补齐九门优先学科的在库原页练习、尚未登记的细分知识点及先修和后续关系。九科有 7,827 个在库点，其中 2,058 个尚缺同页定向题组，生物有 8 个在库点仍待定位原页。接续八上生物、九下历史与七下地理，三册共 187 个在库点在任何版本均缺少同页题组。其余小语种继续后置。分册清单见 content/standards/STATUS.md。",
+    "subject": "按教材补九门优先学科的原页题组、未登记的细分知识点及图谱关系。九科 7,833 个在库点中有 1,871 个尚缺同页定向题组。下一批七下数学、物理必修第三册、化学必修第一册、八下生物、历史《国家制度与社会治理》和八上地理共涉及其中 327 个，325 个已有本册页码。另核对生物待定位原页的 8 个点。其余小语种继续后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
