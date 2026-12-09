@@ -8703,7 +8703,8 @@
         "math.inverse-proportion-invariant-product",
         "math.recover-a-signed-reciprocal-coefficient-from-one-valid-point",
         "math.recognize-the-unshifted-reciprocal-function-and-its-nonzero-constant",
-        "math.fit-an-inverse-model-by-averaging-measured-products-and-checking-residuals"
+        "math.fit-an-inverse-model-by-averaging-measured-products-and-checking-residuals",
+        "math.compose-two-reciprocal-functions-and-retain-the-excluded-zero"
       ],
       "questions": [
         "math.inverse-proportion-invariant-product.q1",
@@ -8719,7 +8720,9 @@
         "math.recover-a-signed-reciprocal-coefficient-from-one-valid-point.q4",
         "math.fit-an-inverse-model-by-averaging-measured-products-and-checking-residuals.q1",
         "math.fit-an-inverse-model-by-averaging-measured-products-and-checking-residuals.q2",
-        "math.fit-an-inverse-model-by-averaging-measured-products-and-checking-residuals.q4"
+        "math.fit-an-inverse-model-by-averaging-measured-products-and-checking-residuals.q4",
+        "math.compose-two-reciprocal-functions-and-retain-the-excluded-zero.basic",
+        "math.compose-two-reciprocal-functions-and-retain-the-excluded-zero.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10998,7 +11001,8 @@
       "topics": [
         "math.test-both-corresponding-angles-and-one-uniform-side-scale-for-polygon-similarity",
         "math.read-ordered-vertex-and-side-correspondences-from-a-similarity-statement",
-        "math.derive-the-golden-rectangle-ratio-from-removing-a-square-and-preserving-shape"
+        "math.derive-the-golden-rectangle-ratio-from-removing-a-square-and-preserving-shape",
+        "math.derive-a-rectangle-aspect-ratio-preserved-by-halving-the-long-side"
       ],
       "questions": [
         "math.test-both-corresponding-angles-and-one-uniform-side-scale-for-polygon-similarity.q1",
@@ -11009,7 +11013,9 @@
         "math.test-both-corresponding-angles-and-one-uniform-side-scale-for-polygon-similarity.q2",
         "math.test-both-corresponding-angles-and-one-uniform-side-scale-for-polygon-similarity.q4",
         "math.read-ordered-vertex-and-side-correspondences-from-a-similarity-statement.q2",
-        "math.read-ordered-vertex-and-side-correspondences-from-a-similarity-statement.q4"
+        "math.read-ordered-vertex-and-side-correspondences-from-a-similarity-statement.q4",
+        "math.derive-a-rectangle-aspect-ratio-preserved-by-halving-the-long-side.basic",
+        "math.derive-a-rectangle-aspect-ratio-preserved-by-halving-the-long-side.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11053,7 +11059,8 @@
         "math.test-sss-triangle-similarity-by-one-scale-on-all-three-legal-sides",
         "math.pair-the-crossing-diagonal-triangles-in-a-trapezoid-and-propagate-the-base-ratio",
         "math.align-the-three-similar-right-triangles-created-by-the-altitude-to-a-hypotenuse",
-        "math.derive-hypotenuse-projection-formulas-for-the-altitude-and-legs-of-a-right-triangle"
+        "math.derive-hypotenuse-projection-formulas-for-the-altitude-and-legs-of-a-right-triangle",
+        "math.test-right-triangle-similarity-from-the-hypotenuse-and-one-leg"
       ],
       "questions": [
         "math.establish-triangle-similarity-from-two-matched-angle-pairs.q1",
@@ -11070,7 +11077,9 @@
         "math.align-the-three-similar-right-triangles-created-by-the-altitude-to-a-hypotenuse.q2",
         "math.align-the-three-similar-right-triangles-created-by-the-altitude-to-a-hypotenuse.q3",
         "math.align-the-three-similar-right-triangles-created-by-the-altitude-to-a-hypotenuse.q4",
-        "math.derive-hypotenuse-projection-formulas-for-the-altitude-and-legs-of-a-right-triangle.q1"
+        "math.derive-hypotenuse-projection-formulas-for-the-altitude-and-legs-of-a-right-triangle.q1",
+        "math.test-right-triangle-similarity-from-the-hypotenuse-and-one-leg.basic",
+        "math.test-right-triangle-similarity-from-the-hypotenuse-and-one-leg.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11086,7 +11095,8 @@
         "math.apply-and-compose-uniform-length-scale-factors-with-an-explicit-direction",
         "math.derive-perimeter-scaling-by-summing-only-corresponding-boundary-edges",
         "math.use-the-outer-to-inner-similarity-scale-to-compute-a-remainder-region",
-        "math.recover-two-perimeters-from-an-area-ratio-and-a-combined-length-constraint"
+        "math.recover-two-perimeters-from-an-area-ratio-and-a-combined-length-constraint",
+        "math.track-the-piece-count-and-total-boundary-length-of-a-snowflake-iteration"
       ],
       "questions": [
         "math.scale-corresponding-triangle-medians-altitudes-and-angle-bisectors-as-linear-distances.q1",
@@ -11112,7 +11122,9 @@
         "math.recover-two-perimeters-from-an-area-ratio-and-a-combined-length-constraint.q3",
         "math.recover-two-perimeters-from-an-area-ratio-and-a-combined-length-constraint.q4",
         "math.similar-scale-area.q3",
-        "math.similar-scale-area.q4"
+        "math.similar-scale-area.q4",
+        "math.track-the-piece-count-and-total-boundary-length-of-a-snowflake-iteration.basic",
+        "math.track-the-piece-count-and-total-boundary-length-of-a-snowflake-iteration.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11489,7 +11501,8 @@
         "math.test-cube-view-feasibility-with-peak-witnesses",
         "math.maximize-cube-count-under-feasible-view-constraints",
         "math.construct-distinct-cube-solids-with-identical-three-views",
-        "math.compute-actual-solid-measures-only-after-identifying-the-shape"
+        "math.compute-actual-solid-measures-only-after-identifying-the-shape",
+        "math.select-the-covered-faces-of-a-solid-from-its-views-and-purpose"
       ],
       "questions": [
         "math.read-the-three-dimension-pairs-in-orthographic-views.q1",
@@ -11555,7 +11568,9 @@
         "math.compute-actual-solid-measures-only-after-identifying-the-shape.q1",
         "math.compute-actual-solid-measures-only-after-identifying-the-shape.q2",
         "math.compute-actual-solid-measures-only-after-identifying-the-shape.q3",
-        "math.compute-actual-solid-measures-only-after-identifying-the-shape.q4"
+        "math.compute-actual-solid-measures-only-after-identifying-the-shape.q4",
+        "math.select-the-covered-faces-of-a-solid-from-its-views-and-purpose.basic",
+        "math.select-the-covered-faces-of-a-solid-from-its-views-and-purpose.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",

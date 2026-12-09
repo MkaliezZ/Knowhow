@@ -25,7 +25,7 @@
 
 ## 四年级下册
 
-统编版道德与法治（国家平台在列过渡册）。目录列出 12 课，已接入 14 个活动。印刷页加 5 对应 PDF 页序。 [国家平台在列版本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a&catalogType=tchMaterial&subCatalog=dzjc) · [目录1](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=5) · [目录2](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=6)
+统编版道德与法治（国家平台在列过渡册）。目录列出 12 课，在此版本名称下已接入 19 个活动。印刷页加 5 对应 PDF 页序。 [国家平台在列版本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a&catalogType=tchMaterial&subCatalog=dzjc) · [目录1](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=5) · [目录2](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=6)
 
 | 课次 | 活动与印刷原页 |
 | --- | --- |
@@ -45,3 +45,17 @@
 上册原有入口覆盖第 1–6、9、11、12 课，下册原有入口覆盖第 1–3、10–12 课。下册既有记录的两个版本名称指向同一平台标识。本次把同册专项练习放在“国家平台在列过渡册”下，五四学制册仍按独立版本检索。
 
 第 2 课选举活动可在班里用模拟选票实施。保留空白选票样式、公开计票表与票数核对结果，教师观察学生能否同时说明个人选择如何保密、集体结果如何接受核查。 [课堂实践](../practice/civics-inquiry.md)
+
+## 本册知识点补充选练
+
+下册的两个版本名称指向同一份平台教材，合计 19 个不同的已登记知识点。“国家平台在列过渡册”可以选到全部 19 个，原有通用版本名称下的 7 个也都有本册题组。学生可在第 33 页练习怎样核实商品的用途，遇到样品和待售商品型号不同时，再向店员询问。 下表列出补齐的 7 组练习，同一页可能对应不同任务。
+
+| 印刷页 | 知识点 | 学习任务 |
+| --- | --- | --- |
+| [第 4 页](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=9) | 当环境改变时重新安排可行的办法 | 从转学生适应新学校的故事出发，用题给的新班级规则改写旧安排。 |
+| [第 21 页](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=26) | 辨认情绪并为对话选一个适当时机 | 从同桌发生冲突的场景找出情绪反应，选择合适的时间开口商量。 |
+| [第 33 页](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=38) | 查看样品时兼顾自己的需要和其他顾客 | 根据需要选同款样品或向店员询问，试用后放回，给后来顾客留下完好的商品。 |
+| [第 74 页](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=79) | 用一件家事说明家风怎样传下去 | 看照片或听长辈讲祝寿故事，再用一件有据可查的家事说明晚辈怎样学做。 |
+| [第 75 页](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=80) | 用地点、时间和活动说明传统习俗 | 读地方节日风俗的例子，再用题给材料说清哪一地在什么时候做什么。 |
+| [第 92 页](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=97) | 用同类记录比较生活条件的变化 | 比较两代人上学时的学校与教室，在题给的路程记录里核对地点和出行条件。 |
+| [第 94 页](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=99) | 同时考虑环境保护和当地生活需要 | 从家乡调查中的农田与建设用地问题出发，比较题给的保护和生活方案。 |

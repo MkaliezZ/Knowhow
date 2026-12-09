@@ -922,6 +922,21 @@
             "english.timeline-past.q1",
             "english.timeline-past.q2"
           ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "Unit 2 Getting together",
+          "chapter": "Unit 2 Getting together · 第20页 · 用时间词建立过去叙事",
+          "location": "印刷第 20 页 · 按日记中的时间线重排已经发生的事，再把另一次经历写成过去时。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9e2878bf-964d-47fb-85ba-937cf61159a5&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/25.jpg",
+          "diagnostic_questions": [
+            "english.timeline-past.q1",
+            "english.timeline-past.q2"
+          ]
         }
       ]
     },
@@ -2124,6 +2139,21 @@
           "diagnostic_questions": [
             "english.ask-for-directions.yilin5-lower-word-excuse-me-basic",
             "english.ask-for-directions.yilin5-lower-word-excuse-me-transfer"
+          ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "Revision Learning in museums",
+          "chapter": "Revision Learning in museums · 第75页 · 用礼貌句式问路",
+          "location": "印刷第 75 页 · 先认出博物馆展区，再在题给的新对话中询问展区位置，并读懂方位答复。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9e2878bf-964d-47fb-85ba-937cf61159a5&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/80.jpg",
+          "diagnostic_questions": [
+            "english.ask-for-directions.z-pe6-p075-basic",
+            "english.ask-for-directions.z-pe6-p075-transfer"
           ]
         }
       ]
@@ -5548,6 +5578,36 @@
       "correct": 1,
       "hint": "各自用末位置减去初位置。",
       "feedback": "乙只前进12米，平均3米/秒；领先位置本身没有给出变化快慢。"
+    },
+    {
+      "id": "english.ask-for-directions.z-pe6-p075-basic",
+      "topic": "english.ask-for-directions",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "在展馆想礼貌地问航天展区在哪里。哪句合适？",
+      "options": [
+        "Excuse me, where is the space section?",
+        "Where did you go last Saturday?",
+        "Did you like the space section?"
+      ],
+      "correct": 0,
+      "hint": "想一想，你要问的是地点、过去的去向，还是感受。",
+      "feedback": "Excuse me 用来礼貌地开口，where is 接着问展区的位置。"
+    },
+    {
+      "id": "english.ask-for-directions.z-pe6-p075-transfer",
+      "topic": "english.ask-for-directions",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "工作人员回答 The robot is opposite the space section, next to the stairs. 朋友说机器人在航天展区里面。你怎样帮他找到？",
+      "options": [
+        "Go inside the space section and look at the ceiling.",
+        "Go upstairs. It is above the robot.",
+        "Look across from the space section, beside the stairs."
+      ],
+      "correct": 2,
+      "hint": "分别核对 opposite 和 next to 后面的地点。",
+      "feedback": "opposite 表示在对面，next to the stairs 又给了楼梯旁这个线索。"
     }
   ]
 }

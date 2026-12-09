@@ -2,7 +2,7 @@
 
 核对国家中小学智慧教育平台的新版学生用书。六个编号单元从印刷第 2 页到第 73 页，含 A、B、C、项目与拓展阅读。总复习见第 74–77 页，附录见第 78–92 页。链接图号比本册印刷页多五页。
 
-正文和总复习有 61 处代表性栏目，另有 11 处附录查阅栏目。本册共登记 444 个入口，其中单元词表和 A–Z 共有 287 处，不规则动词有 47 处，常用表达有 32 处，歌曲有 6 处。跟唱、真实表演和项目成品留课堂记录。
+正文和总复习有 61 处代表性栏目，另有 11 处附录查阅栏目。上述栏目原有 444 个入口，其中单元词表和 A–Z 共有 287 处，不规则动词有 47 处，常用表达有 32 处，歌曲有 6 处。跟唱、真实表演和项目成品留课堂记录。
 
 在学习页选择英语、六年级、人教版 PEP（三年级起点·新教材）和六年级上册，再从单元栏选择单元或栏目。相同的 A、B、C 栏目按单元区分。教材原页单独查阅，题目和录音为项目独立编写。
 
@@ -153,3 +153,34 @@
 | 给未来自己的英语信 | 留下当前读过的材料和一个具体的目标。隔一段时间回信时，拿老师可查的一份笔记或作品核对。 |
 
 火星例题根据可以观察到的线索判断材料支持什么，问题中仍未有结论的内容留作待查。地月与太阳的运动按模型所表示的对象描述。[NASA 火星资料](https://science.nasa.gov/mars/facts/) · [NASA 月球资料](https://science.nasa.gov/moon/facts/)
+
+## 本册知识点补充选练
+
+本册 70 个已登记知识点均可从本版原页进入基础题和迁移题。第 20 页写赛龙舟，学生先从日记里读出开赛顺序，再看新的运动指令，判断什么时候需要等候。第 48 页介绍物物交换，练习给出两个人的供求卡，要求同时核对双方是否愿意交换。 下表列出补齐的 24 组练习，同一页可能对应不同任务。
+
+| 印刷页 | 知识点 | 学习任务 |
+| --- | --- | --- |
+| [第 8 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/13.jpg) | 在英文评论页分清页面总评分与署名者各自的经历 | 从旅游网页中区分页面总评分与署名评论。用新评论核对谁亲身经历了什么。 |
+| [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/22.jpg) | 在英文日历区分节日名称、日期和活动 | 用家人描述的活动辨认节日，再将题给校园日历的节日名称与庆祝活动分栏。 |
+| [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/25.jpg) | 从英语节日卡认出端午的名称和典型活动 | 根据赛龙舟日记认出节日及活动，再读一张新写的端午节活动卡。 |
+| [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/25.jpg) | 从运动任务卡找出开始、停止和等候的条件 | 从裁判倒数与开赛的先后出发，根据题给运动指令判定何时等候、何时行动。 |
+| [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/25.jpg) | 用时间词建立过去叙事 | 按日记中的时间线重排已经发生的事，再把另一次经历写成过去时。 |
+| [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/27.jpg) | 用英语复述自己听懂的意思再请对方确认 | 读学生确认照片属于哪次活动的问答，再在新情境中复述自己理解的安排并请对方核实。 |
+| [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/27.jpg) | 用英语记录工作已完成的部分和下一位同伴要接手的任务 | 分开去年完成的事与今年的计划。用题给小组记录写清已完成工作和下一步。 |
+| [第 23 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/28.jpg) | 给活动照片配上对应人物、动作和时间的英文说明 | 给活动照片配文字，把图中人物和动作同题给日期核对。 |
+| [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/37.jpg) | 在英语短文和回信中配对困难、建议与实际跟进 | 在师生谈话中区分倾诉的困难、已经试过的做法与新建议，再读两则独立编写的留言。 |
+| [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/41.jpg) | 从英语寓言的行动和结果提炼有根据的启示 | 对照拟人叙事中的行动与结果，再为一则新寓言选择有情节支持的启示。 |
+| [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/45.jpg) | 从英语零用钱账本读出收入、支出和余额 | 区分手上已有的钱和打算购买的物品，再从题给账本计算实际余额。 |
+| [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/49.jpg) | 读英语零用钱故事时按花用、分享和储存归类 | 从英文零用钱报道分辨来款和用途，再按题给金额说明花用及预留的部分。 |
+| [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/53.jpg) | 用英语核对交换双方能提供和想得到的物品 | 先找每个人能拿出什么，再判断所求物品能否在这次交换中同时得到。 |
+| [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/65.jpg) | 利用比较级比较两个对象 | 从木星风暴的介绍辨认两个明确的比较对象，再用 than 比较题给数据。 |
+| [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/65.jpg) | 在明确范围中用最高级描述一个对象 | 找出行星之中离太阳最近、温度最高分别比较什么，再确认最高级的范围。 |
+| [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/71.jpg) | 根据英文用能记录在相同条件下比较消耗 | 先读班里的节能建议，再用题给相同时间和条件的用能记录比较消耗。 |
+| [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/76.jpg) | 围绕一个问题组织英语短讲的证据和结尾 | 根据能源展示任务组织开头、主体与结尾，再检验题给的行动建议是否回答开头的问题。 |
+| [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/79.jpg) | 从小组聚会对话区分提议、反对和最终约定 | 从全班讨论想参观哪些博物馆出发，读题给三人对话，找出哪项提议得到同意。 |
+| [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/80.jpg) | 在博物馆英文展签中区分原件、复制件和示意模型 | 从参观者所见的飞船与微型空间站出发，读题给展签，核实展品是原件、复制件还是模型。 |
+| [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/80.jpg) | 用礼貌句式问路 | 先认出博物馆展区，再在题给的新对话中询问展区位置，并读懂方位答复。 |
+| [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/80.jpg) | 用英语区分自己观察到的特征与展签提供的说明 | 分清记者所问、参观者所见，再用题给展签核对仅凭观察无法知道的年代。 |
+| [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/81.jpg) | 从英语短剧片段分清角色台词、动作提示和接话信号 | 在月宫短剧里区分角色与接话顺序，再从一段新剧本找出不读出声的动作提示。 |
+| [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/82.jpg) | 为英语读书笔记选关键词并保留一个待查问题 | 读展区健康说明，将笔记里的主题词与有待求证的问题分开。 |
+| [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/82.jpg) | 在写给未来自己的英语信中安排可核对的下一步 | 按写给未来自己的信所设的情境，用题给资料拟出有时间、有办法核实的下一步。 |

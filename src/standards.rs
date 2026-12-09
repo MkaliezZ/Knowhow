@@ -5118,12 +5118,12 @@ const CHINESE_PRIMARY_GRADE5_LOWER_2019: ChineseCompulsoryPepVolume = ChineseCom
     units: &[
         ("第一单元", (1, 16), 14, "课文", 4),
         ("第二单元", (17, 40), 12, "课文", 4),
-        ("第三单元", (41, 52), 12, "综合性学习", 1),
+        ("第三单元", (41, 52), 15, "综合性学习", 1),
         ("第四单元", (53, 68), 13, "课文", 4),
         ("第五单元", (69, 82), 11, "课文", 2),
         ("第六单元", (83, 92), 10, "课文", 3),
         ("第七单元", (93, 106), 11, "课文", 3),
-        ("第八单元", (107, 118), 10, "课文", 3),
+        ("第八单元", (107, 118), 11, "课文", 3),
         ("附表", (119, 124), 3, "附表", 3),
     ],
 };
@@ -8231,7 +8231,7 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         assert_eq!(
             chinese_primary_pep_textbooks(&graph).unwrap(),
-            [89, 93, 100, 102, 97, 104, 109, 96, 106, 96, 101, 100]
+            [89, 93, 100, 102, 97, 104, 109, 96, 106, 100, 101, 100]
         );
         let mut book: serde_json::Value =
             serde_json::from_str(CHINESE_PRIMARY_PEP_GRADE1_UPPER).unwrap();

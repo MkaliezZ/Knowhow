@@ -6,7 +6,7 @@
 
 [国家平台条目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=98172dc9-8fba-4da6-9fae-6a3d1166f038&catalogType=tchMaterial&subCatalog=dzjc) · [平台版本信息](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/98172dc9-8fba-4da6-9fae-6a3d1166f038.json) · [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/1.jpg) · [目录一](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/4.jpg) · [目录二](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/5.jpg)
 
-本册共 96 个栏目入口，覆盖 23 篇编号课文、四次口语交际、七次习作、整本书阅读、汉字综合性学习及三个附表的查表实践。关联第三学段 41 项课标要求、33 个去重知识点和 192 道独立编写的栏目诊断题。另有 24 道可按知识点选练的原创题。印刷第 119–124 页的三个附表另有 534 个逐项入口和 1,068 道去重题，其中 918 道独立编写、150 道复用。
+本册共 100 个栏目入口，覆盖 23 篇编号课文、四次口语交际、七次习作、整本书阅读、汉字综合性学习及三个附表的查表实践。关联第三学段 41 项课标要求、37 个去重知识点和 200 道栏目诊断题。另有 24 道可按知识点选练的原创题。印刷第 119–124 页的三个附表另有 534 个逐项入口和 1,068 道去重题，其中 918 道独立编写、150 道复用。
 
 新增 12 条辅助先修关系，其中 9 条跨学科。学生可用同场同日数据核对相互冲突的主张，用钟面确定实际经过后再理解叙事中的心理时长，也可借用定格动画中可见的变与不变来写一个场景的动静。
 
@@ -166,3 +166,19 @@
 | 合计 | 200 | 12 | 180 | 142 |
 
 每项配基础题与迁移题。认读先辨音，再用另一处语境辨音或选字。「多音 · 啊 · ā」和「多音 · 啊 · a」分别练感叹词的第一声和语气助词的轻声。词语先辨义，再在新句里核对搭配。写字先辨形，再在新语境中键入缺字。课堂可让学生先遮住范字独立写两遍，再对照原页检查笔画、部件位置和占格。
+
+## 本册知识点补充选练
+
+平台的 2019 年审定本在题库里有两个版本名称，合计 40 个不同的已登记知识点。“统编语文（2019年审定教材）”可以选到全部 40 个，“统编语文（义务教育教科书）”原有的 8 个加上本次新增的 1 个，也都可以从这一名称进入。本册第 52 页同时出现传说和有统计年份的材料，学生要为两种结论分别注明依据。 下表列出补齐的 9 组练习，同一页可能对应不同任务。
+
+| 印刷页 | 知识点 | 学习任务 |
+| --- | --- | --- |
+| [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/48.jpg) | 用封面、目录和索引解决不同查找任务 | 先读教材怎样用书名、目录和简介初选资料，再用题给的目录与索引完成不同查找任务。 |
+| [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/51.jpg) | 用形旁估计义类并用声旁提示读音 | 根据“星”等例字的构形说明，判断形旁和声旁分别能提示什么。 |
+| [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/52.jpg) | 用错字记录区分形近与音近，再选复查办法 | 从调查用字的任务出发，依据题给的原句与书写者说明，判断应复查读音还是字形。 |
+| [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/57.jpg) | 给姓氏小报告的结论标明传说来源和统计范围 | 分清姓氏来历的传说与当年统计，写结论时保留消息性质、年份和统计对象。 |
+| [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/70.jpg) | 用能够观察的细节表现情绪 | 读习作提示，从神态、动作和说话方式中选出能表现同一种心情的细节。 |
+| [第 100 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/105.jpg) | 在图注和表格之间核对同一项观察 | 对照金字塔图注和说明，区分原高、现高；换一张桥梁图后仍按同一口径读取。 |
+| [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/109.jpg) | 用可回查的摘记写一段小研究报告 | 按搜集、分类、写作的提示选资料，用注明出处的摘记介绍一处文化遗产。 |
+| [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/114.jpg) | 判断说明文中的例子具体解释了什么 | 从扶琴、抵住等动作概括作者举例要表现的大拇指特点。 |
+| [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.t/zh-CN/1772437267582/transcode/image/114.jpg) | 根据表达动作区分比喻和拟人 | 看作者怎样把人的性格赋予手指，再比较自拟例句中的拟人和比喻。 |
