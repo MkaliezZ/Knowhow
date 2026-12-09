@@ -2132,6 +2132,15 @@ mod tests {
                 PdfOrImages("53d6315e-5f90-42c4-904f-2d4e95fe99ed.t/zh-CN/1772437266852"),
                 50,
             ),
+            (
+                "数学",
+                "人教版（旧版）",
+                "九年级上册",
+                PublishedPdf(
+                    "https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@de89447d696c521cb3873d3224a387271a697323/%E5%88%9D%E4%B8%AD/%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%88-%E4%BA%BA%E6%B0%91%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E4%B9%9D%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E6%95%B0%E5%AD%A6%E4%B9%9D%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+                ),
+                191,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],
@@ -2183,6 +2192,63 @@ mod tests {
                 "{volume} 仅有 {registered} 个在库知识点"
             );
         }
+    }
+
+    #[test]
+    fn older_grade_nine_math_index_links_each_term_to_a_separate_question_pair() {
+        let graph = Catalog::embedded().unwrap();
+        let mut entries = std::collections::BTreeMap::new();
+        let mut basic_questions = std::collections::BTreeSet::new();
+        for topic in graph.topics.values().filter(|t| t.subject == "数学") {
+            for entry in topic.editions.iter().filter(|e| {
+                e.name == "人教版（旧版）"
+                    && e.volume == "九年级上册"
+                    && e.unit.as_deref() == Some("部分中英文词汇索引")
+            }) {
+                let title = entry.chapter.as_deref().unwrap();
+                let term = title.split(" · ").nth(1).unwrap();
+                assert!(entry.reference.as_deref().unwrap().ends_with("#page=161"));
+                let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
+                    panic!("索引词条缺少双题 {term}");
+                };
+                assert!(basic_questions.insert(basic));
+                assert!(graph.questions[basic].textbook_only);
+                for (id, kind) in [(basic, false), (transfer, true)] {
+                    let question = &graph.questions[id];
+                    assert_eq!(question.topic, topic.id);
+                    assert_eq!(question.transfer, kind);
+                    assert!(!question.preview);
+                }
+                assert!(entries.insert(term, entry.location.as_str()).is_none());
+            }
+        }
+        for (term, printed) in [
+            ("一元二次方程", 3),
+            ("根", 3),
+            ("二次函数", 29),
+            ("旋转", 59),
+            ("中心对称", 64),
+            ("中心对称图形", 67),
+            ("圆", 79),
+            ("圆心", 79),
+            ("半径", 79),
+            ("弦", 80),
+            ("直径", 80),
+            ("弧", 80),
+            ("半圆", 80),
+            ("圆心角", 83),
+            ("圆周角", 85),
+            ("外接圆", 94),
+            ("外心", 94),
+            ("切线", 96),
+            ("内切圆", 100),
+            ("内心", 100),
+            ("随机事件", 128),
+            ("概率", 130),
+        ] {
+            assert!(entries[term].contains(&format!("正文第 {printed} 页")));
+        }
+        assert_eq!(entries.len(), 22);
     }
 
     #[test]
