@@ -18872,8 +18872,140 @@
     },
     "coverage_scope": "同页题组覆盖以已登记的知识点为分母。教材外沿、原配音视频、学生作品与课堂表现按分册和课程要求继续验收。"
   },
+  "senior_geography_and_biology_source_reading": {
+    "recorded_on": "2026-12-09",
+    "previous_commit": "ecf63a26e3ea0f48e6495edf2fb9c01fde3668a2",
+    "catalog": {
+      "topics": 24025,
+      "questions": 129892,
+      "diagnostic_questions": 129876,
+      "diagnostic_topics": 23961,
+      "links": 33737,
+      "cross_subject_links": 5219,
+      "paired_diagnostic_topics": 22046,
+      "unpaired_diagnostic_topics": 1915
+    },
+    "changes": {
+      "topics": 0,
+      "questions": 21,
+      "diagnostic_questions": 21,
+      "diagnostic_topics": 0,
+      "links": 1,
+      "cross_subject_links": 0,
+      "paired_diagnostic_topics": 13,
+      "unpaired_diagnostic_topics": -13
+    },
+    "subject_activities": {
+      "地理": 17,
+      "生物": 2
+    },
+    "source_groups": 9,
+    "closed_existing_gaps": {
+      "地理": 12,
+      "生物": 1
+    },
+    "nine_priority": {
+      "registered": 8082,
+      "paired": 8049,
+      "remaining": {
+        "英语": 0,
+        "数学": 0,
+        "语文": 0,
+        "物理": 0,
+        "化学": 0,
+        "生物": 19,
+        "历史": 0,
+        "地理": 14,
+        "道德与法治": 0
+      }
+    },
+    "other_eight_remaining": 1882,
+    "learning_entries": {
+      "anchored_pdf": 18,
+      "original_web_article": 1,
+      "links_when_different": [
+        "平台阅读",
+        "打开原页"
+      ]
+    },
+    "verification": {
+      "release_sha256": "e52fef38d09a015b8db9f3876fd5903d2e45e55053bd10ea5a769a82adbe78dc",
+      "rust_tests": 189,
+      "clippy": true,
+      "coverage_enforced": true,
+      "subject_tables_match": true,
+      "acyclic": true,
+      "weakly_connected_components": 1,
+      "isolated_topics": 0,
+      "ui_navigation_fixture": true,
+      "exercise_replay": {
+        "http_requests": 322,
+        "interrupted": 19,
+        "edges": 1,
+        "activities": 19,
+        "correct_grades": 76,
+        "incorrect_grades_with_feedback": 38,
+        "completed_corrected_retries": 19,
+        "resumed_after_restart": 19,
+        "browser_graded": 38,
+        "browser_incorrect": 19,
+        "browser_history_resumed": 19,
+        "separate_platform_and_direct_url": 11,
+        "sole_direct_url": 8
+      },
+      "sources_by_suite": {
+        "geo-gis-practice": {
+          "activities": 11,
+          "source_groups": 2,
+          "distinct_question_ids": 22,
+          "two_endpoint_edges": 1,
+          "browser_graded": 22
+        },
+        "geo-atmosphere-practice": {
+          "activities": 6,
+          "source_groups": 5,
+          "distinct_question_ids": 12,
+          "two_endpoint_edges": 0,
+          "browser_graded": 12
+        },
+        "bio-humanity-practice": {
+          "activities": 2,
+          "source_groups": 2,
+          "distinct_question_ids": 4,
+          "two_endpoint_edges": 0,
+          "browser_graded": 4
+        }
+      },
+      "previous_science_volume": {
+        "http_requests": 374,
+        "interrupted": 24,
+        "edges": 4,
+        "activities": 24,
+        "correct_grades": 96,
+        "incorrect_grades_with_feedback": 48,
+        "completed_corrected_retries": 24,
+        "resumed_after_restart": 24,
+        "browser_graded": 48,
+        "browser_incorrect": 24,
+        "browser_history_resumed": 24,
+        "separate_platform_and_direct_url": 24,
+        "sole_direct_url": 0
+      },
+      "student_report_checked": true,
+      "representative_subject_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 91
+      }
+    },
+    "indexes": [
+      "content/textbooks/geography-senior-gis-page-practice.md",
+      "content/textbooks/geography-senior-surveys-and-environment.md",
+      "content/standards/biology.md#史料阅读与人道教育"
+    ]
+  },
   "next_focus": {
-    "subject": "九门优先学科登记 8,082 个知识点，其中 8,036 个已有同一原页的基础题和迁移题。余下 46 个均在高中，地理 26 个、生物 20 个。其余八门普通学科还有 1,882 个在库点待配。继续核对各册尚未建档的课内栏目，其余小语种放在最后。",
+    "subject": "九门优先学科登记 8,082 个知识点，其中 8,049 个已有同一原页的基础题和迁移题。余下 33 个均在高中，地理 14 个、生物 19 个。其余八门普通学科还有 1,882 个在库点待配。继续核对各册尚未建档的课内栏目，其余小语种放在最后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

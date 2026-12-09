@@ -167,6 +167,12 @@ async function select(id, updateHash = true) {
       link.referrerPolicy = 'no-referrer';
       location.append(link);
       if (edition.reader) {
+        if (edition.reader !== edition.reference) {
+          const original = element('a', '打开原页');
+          original.href = edition.reference;
+          original.referrerPolicy = 'no-referrer';
+          location.append(' · ', original);
+        }
         const copy = button('复制原页地址', async () => {
           try {
             await navigator.clipboard.writeText(edition.reference);

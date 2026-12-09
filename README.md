@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,025 个知识点和发展目标，以及 129,855 道诊断题。33,736 条关系中有 5,219 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,036 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 46 个待配。其余八门普通学科另有 1,882 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,108 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,025 个知识点和发展目标，以及 129,876 道诊断题。33,737 条关系中有 5,219 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,049 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 33 个待配。其余八门普通学科另有 1,882 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,108 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+高中地理新增 17 项专项活动，包括用地图图层判断内部与共边、用长期记录检验物候变化。高中生物新增两项史料阅读，分别核对国际公约的人道目的和纪念馆名单的取证范围。 [地理信息技术](content/textbooks/geography-senior-gis-page-practice.md) · [气候与环境](content/textbooks/geography-senior-surveys-and-environment.md) · [生物与人道教育](content/standards/biology.md#史料阅读与人道教育)
 
 小学科学一至六年级十二册的 191 课均可按原页选练，共 365 项课内活动。一、二年级另有 16 项单元回顾，列出需要教师观察或查看的学生作品。高中思想政治七册的 58 个编号课次已有原页练习，全套另含两项综合探究。 [小学科学分册索引](content/standards/science.md) · [高中思想政治七册](content/textbooks/politics-senior-pep.md) · [地理调查与资料判读](content/textbooks/geography-senior-surveys-and-environment.md)
 

@@ -23941,6 +23941,36 @@
           "chapter": "1972 Convention · introduction and humanitarian aims，PDF第1页",
           "location": "1972 Convention · introduction and humanitarian aims，PDF第1页 · 对照有出版机构与日期的正式历史资料，解释保护民众、禁止使用及预防伤害的意义。",
           "reference": "https://www.icrc.org/sites/default/files/document/file_list/1972-bacteriological-weapons-icrc-eng.pdf#page=1"
+        },
+        {
+          "grade": 11,
+          "band": "高中",
+          "name": "红十字国际委员会人道教育资料",
+          "volume": "公开配套资料（课堂应用）",
+          "unit": "机构配套案例",
+          "chapter": "人道保护 · 阅读公约说明与选择地方史料",
+          "location": "PDF 第 1 页 · 导言与公约目的。读出国际规则保护人的理由，再选择能核实地方受害者经历的证据。",
+          "reference": "https://www.icrc.org/sites/default/files/document/file_list/1972-bacteriological-weapons-icrc-eng.pdf#page=1",
+          "reader": "https://www.icrc.org/sites/default/files/document/file_list/1972-bacteriological-weapons-icrc-eng.pdf#page=1",
+          "diagnostic_questions": [
+            "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust.humanitarian-purpose-basic",
+            "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust.humanitarian-purpose-transfer"
+          ]
+        },
+        {
+          "grade": 11,
+          "band": "高中",
+          "name": "黑龙江省文化和旅游厅（纪念馆展陈报道）",
+          "volume": "七三一部队罪证陈列馆 · 名单墙",
+          "unit": "人道教育与证据",
+          "chapter": "从名单墙核查史料来源和统计范围",
+          "location": "2024 年 12 月 16 日网页「原有“殉难者名单墙”恢复展出」。查阅资料来源、纪念范围与尚未查明身份者的说明。",
+          "reference": "https://wlt.hlj.gov.cn/wlt/c114165/202412/c00_31793121.shtml",
+          "reader": "https://wlt.hlj.gov.cn/wlt/c114165/202412/c00_31793121.shtml",
+          "diagnostic_questions": [
+            "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust.memorial-basic",
+            "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust.memorial-transfer"
+          ]
         }
       ]
     },
@@ -72361,6 +72391,36 @@
       "correct": 1,
       "hint": "说法同时涉及长期结局和不同地块。",
       "feedback": "要检验普遍结局，应在明确管理史与环境背景的多个地点追踪多年，单年出现树苗仅是一个阶段的观察。"
+    },
+    {
+      "id": "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust.humanitarian-purpose-basic",
+      "topic": "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一份红十字国际委员会的资料把禁止生物武器与减轻战争造成的痛苦联系起来。为班级史料展拟标题，哪一句最符合这页资料？",
+      "options": [
+        "用战争统计推算每个家庭的伤亡",
+        "用国际规则约束作战手段，保护人的生命与健康",
+        "按签署日期确定每名受害者的身份"
+      ],
+      "correct": 1,
+      "hint": "先辨认资料要说明的规则以及规则保护的对象。",
+      "feedback": "资料第 1 页说明，交战方选择作战手段受到限制，相关国际规则的人道目的在于减轻战争造成的痛苦。"
+    },
+    {
+      "id": "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust.humanitarian-purpose-transfer",
+      "topic": "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "同学准备把这页国际公约说明用在地方纪念馆的展板上。他还想写出当地受害者的经历。应怎样选用资料？",
+      "options": [
+        "将公约签署国数当作受害者人数",
+        "只用公约生效年份推断当地受害者的经历",
+        "用公约说明保护人的共同目的，再用当地档案和可核验的证言叙述个人经历"
+      ],
+      "correct": 2,
+      "hint": "规则的目的和一个人的具体遭遇需要各自相符的材料。",
+      "feedback": "公约说明可以支持保护生命和减轻战争痛苦的判断。叙述个人遭遇时还应核对有出处的档案和证言，并说明调查范围。"
     }
   ]
 }

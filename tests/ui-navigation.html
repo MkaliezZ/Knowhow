@@ -28,7 +28,11 @@ try {
   const template = new DOMParser().parseFromString(markup, 'text/html');
   document.body.replaceChildren(status, ...template.body.children);
   const topic = { id: 'test.one', title: '数轴', subject: '数学', band: '初中', grade: 7,
-    unit: '有理数', goal: '在数轴上读数', explanation: '从原点沿正方向读数。', editions: [] };
+    unit: '有理数', goal: '在数轴上读数', explanation: '从原点沿正方向读数。', editions: [
+      { name: '测试版', volume: '上册', location: '第 8 页', reader: '/book', reference: '/book.pdf#page=8' },
+      { name: '测试版', volume: '下册', location: '第 3 页', reader: '/part.pdf#page=3', reference: '/part.pdf#page=3' },
+      { name: '展陈资料', volume: '馆藏记录', location: '名单说明', reference: '/archive' },
+    ] };
   const facets = gate();
   const detail = gate();
   const detailRead = gate();
@@ -66,6 +70,11 @@ try {
   await until(() => find('[data-topic="test.one"]'), '目录未加载');
   find('[data-topic="test.one"]').click();
   await until(() => find('#detail h2')?.textContent === topic.title, '知识点未打开');
+  for (const edition of topic.editions) {
+    const links = document.querySelectorAll(`#detail a[href="${edition.reference}"]`);
+    check(links.length === 1, edition.location + '没有唯一的原文直链');
+  }
+  check(find('#detail a[href="/book"]'), '缺少平台阅读入口');
   find('[data-view="practice"]').click();
   facets.release();
   await until(() => find('#edition-options option'), '初次筛选未完成');
