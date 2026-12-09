@@ -1,5 +1,7 @@
 # 物理课标与题证
 
+人教版八年级上册第一章已有 13 项原页练习，覆盖长度与时间的测量、运动的描述、运动的快慢和速度的测量。 [八年级函数图象与机械运动](../textbooks/math-physics-grade-eight-motion.md)
+
 [逐条题号](physics.json) · [现场实验记录](../practice/physics-experiments.md) · [高中六册教材逐节活动](../textbooks/physics-senior-pep.md)
 
 高中六册的 125 个编号小节和 27 个章末复习栏目都可按教材原页选练。章末练习覆盖运动和力、电路、振动与波、热学及近代物理等内容。 [六册章末复习与提高](../textbooks/physics-senior-pep.md#章末复习与提高)

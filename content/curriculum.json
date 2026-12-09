@@ -296,6 +296,21 @@
           "location": "印刷第20–23页。分别确定路程与经历的时间，用速度及其单位比较运动。",
           "reference": "https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=27",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=tchMaterial"
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第一章 机械运动 · 第3节 运动的快慢",
+          "chapter": "第一章 机械运动 · 第3节 运动的快慢 · 用路程与时间求平均速度",
+          "location": "印刷第 23 页 · 以全程路程除以所用时间求平均速度。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/30.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.scalars-speed.q1",
+            "physics.scalars-speed.q2"
+          ]
         }
       ]
     },
@@ -1422,6 +1437,21 @@
           "unit": "一次函数的图象和性质",
           "grade": 8,
           "chapter": "第二十三章 一次函数"
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二十二章 函数 · 函数的表示",
+          "chapter": "第二十二章 函数 · 函数的表示 · 用斜率解释变化率",
+          "location": "印刷第 105 页 · 把累计工作量的纵向增量除以该段实际时长。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/112.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.slope-as-rate.pep-motion-basic",
+            "math.slope-as-rate.pep-motion-transfer"
+          ]
         }
       ]
     },
@@ -5143,6 +5173,36 @@
       ],
       "correct": 0,
       "feedback": "参考答案「Excuse me, may I get past?」。先找人、动作、场所或时间等上下文线索，再判断 excuse me 在本句的用法。"
+    },
+    {
+      "id": "math.slope-as-rate.pep-motion-basic",
+      "topic": "math.slope-as-rate",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一张累计工作量图从(1小时,20件)到(3小时,80件)是一段直线。这段平均每小时完成几件？",
+      "options": [
+        "40件",
+        "30件",
+        "60件"
+      ],
+      "correct": 1,
+      "hint": "使用纵坐标的变化量和实际经过时间。",
+      "feedback": "(80−20)/(3−1)=30件/小时。"
+    },
+    {
+      "id": "math.slope-as-rate.pep-motion-transfer",
+      "topic": "math.slope-as-rate",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两张运动图的坐标单位相同。甲由(0秒,0米)到(4秒,20米)，乙由(0秒,60米)到(4秒,72米)，均沿同一正方向作直线运动。谁的平均速率较大？",
+      "options": [
+        "乙，18米/秒",
+        "甲，5米/秒",
+        "乙，因为末位置更靠前"
+      ],
+      "correct": 1,
+      "hint": "各自用末位置减去初位置。",
+      "feedback": "乙只前进12米，平均3米/秒；领先位置本身没有给出变化快慢。"
     }
   ]
 }
