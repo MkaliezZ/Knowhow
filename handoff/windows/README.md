@@ -60,6 +60,8 @@ $Book.lessons[0].questions
 
 基线书目应返回 349 个入口。首题 ID 应与该入口列出的第一道题一致。给 `/api/learners/{learner}/diagnoses/{id}/answer` 提交包含 `question` 和 `answer` 的 JSON。用独立会话核对正确推进和错误反馈；用 `GET /api/learners/{learner}/diagnoses/{id}` 确认续答状态。做兼容性测试时，从旧提交运行同一服务，先在临时 SQLite 中真正生成会话，再用新版本打开该库续答。新增听辨应复核 `/audio/{name}` 的真实 HTTP 返回。新增关系应从先修端和后续端分别查询 `/api/topics/{id}/graph`。
 
+首次加载和导航顺序可用[浏览器回归用例](../../tests/ui-navigation.html)复验。在仓库根目录运行 `python -m http.server 8099 --bind 127.0.0.1`，用浏览器打开 `http://127.0.0.1:8099/tests/ui-navigation.html`。用例分别延迟首次筛选响应和知识点详情响应，然后切到诊断练习。两次都保留练习页时，页首显示「通过」。
+
 ## 从哪里继续
 
 1. 译林版小学英语五年级上册已登记 486 个入口，覆盖八个单元与两个项目的 119 个编号活动及完整词表。国家平台公开目录仍混用两版预览，应从逐页对照所列的新版路径读取原页。 [五上新版原页与诊断](../../content/textbooks/english-primary-yilin-grade5-upper.md)

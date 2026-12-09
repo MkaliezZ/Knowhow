@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>知识点导航回归测试</title>
+<body>
+<script type="module">
+// Serve the repository root with a static HTTP server and open /tests/ui-navigation.html.
+const status = document.createElement('output');
+status.textContent = '运行中';
+function check(condition, message) {
+  if (!condition) throw new Error(message);
+}
+async function until(predicate, message) {
+  const deadline = performance.now() + 5000;
+  while (!predicate()) {
+    check(performance.now() < deadline, message);
+    await new Promise(resolve => setTimeout(resolve, 10));
+  }
+}
+function gate() {
+  let release;
+  const pending = new Promise(resolve => { release = resolve; });
+  return { pending, release };
+}
+
+try {
+  const markup = await (await fetch('../ui/index.html')).text();
+  const template = new DOMParser().parseFromString(markup, 'text/html');
+  document.body.replaceChildren(status, ...template.body.children);
+  const topic = { id: 'test.one', title: '数轴', subject: '数学', band: '初中', grade: 7,
+    unit: '有理数', goal: '在数轴上读数', explanation: '从原点沿正方向读数。', editions: [] };
+  const facets = gate();
+  const detail = gate();
+  const detailRead = gate();
+  let detailRequests = 0;
+  let holdDetail = false;
+  window.fetch = async path => {
+    const url = new URL(path, location.href);
+    let data;
+    if (url.pathname === '/api/coverage') {
+      data = { subjects: { 数学: 1 }, topics: 1, diagnostic_questions: 2, cross_subject_links: 0 };
+    } else if (url.pathname === '/api/facets') {
+      await facets.pending;
+      data = { unit: ['有理数'], edition: ['测试版'], volume: ['上册'] };
+    } else if (url.pathname === '/api/topics') {
+      data = { items: [topic], total: 1 };
+    } else if (url.pathname === '/api/topics/test.one') {
+      detailRequests++;
+      if (holdDetail) await detail.pending;
+      data = { topic, source: { label: '测试资料', url: '/' }, sample_questions: [] };
+    } else if (url.pathname === '/api/topics/test.one/graph') {
+      data = { nodes: [topic], links: [] };
+    } else {
+      throw new Error('意外请求 ' + url.pathname);
+    }
+    return { ok: true, json: async () => {
+      if (holdDetail && url.pathname === '/api/topics/test.one') detailRead.release();
+      return data;
+    } };
+  };
+  history.replaceState(null, '', location.pathname);
+  const script = document.createElement('script');
+  script.src = '../ui/app.js';
+  document.head.append(script);
+  const find = selector => document.querySelector(selector);
+  await until(() => find('[data-topic="test.one"]'), '目录未加载');
+  find('[data-topic="test.one"]').click();
+  await until(() => find('#detail h2')?.textContent === topic.title, '知识点未打开');
+  find('[data-view="practice"]').click();
+  facets.release();
+  await until(() => find('#edition-options option'), '初次筛选未完成');
+  check(!find('#practice').hidden && detailRequests === 1, '初次加载覆盖了练习页');
+
+  holdDetail = true;
+  history.replaceState(null, '', location.pathname);
+  location.hash = 'topic=test.one';
+  await until(() => detailRequests > 1, '知识点链接未发出请求');
+  find('[data-view="practice"]').click();
+  detail.release();
+  await detailRead.pending;
+  await new Promise(resolve => setTimeout(resolve, 0));
+  check(!find('#practice').hidden, '迟到的知识点详情覆盖了练习页');
+  check(find('#notice').hidden, find('#notice').textContent);
+  status.textContent = '通过';
+} catch (error) {
+  status.textContent = '失败：' + error.message;
+  document.body.prepend(status);
+  throw error;
+}
+</script>
+</body>
+</html>

@@ -57,6 +57,7 @@ async function run(action) {
 }
 
 function switchView(name) {
+  if (name !== 'library') detailSerial++;
   for (const section of ['library', 'practice', 'history']) byId(section).hidden = section !== name;
   for (const control of document.querySelectorAll('[data-view]')) {
     if (control.dataset.view === name) control.setAttribute('aria-current', 'page');
@@ -632,6 +633,7 @@ async function openLinkedTopic() {
 }
 window.addEventListener('hashchange', () => run(openLinkedTopic));
 
+run(openLinkedTopic);
 run(async () => {
   const stats = await api('/api/coverage');
   byId('metrics').textContent = `${Object.keys(stats.subjects).length} 个领域 · ${stats.topics} 个条目 · ${stats.diagnostic_questions} 道诊断题 · ${stats.cross_subject_links} 条跨学科关联`;
@@ -641,5 +643,4 @@ run(async () => {
     filters.elements.grade.append(option);
   }
   await Promise.all([search(), loadFacets()]);
-  await openLinkedTopic();
 });
