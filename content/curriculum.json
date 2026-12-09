@@ -809,6 +809,39 @@
             "chinese.context-clue.q1",
             "chinese.context-clue.q2"
           ]
+        },
+        {
+          "name": "统编语文（义务教育教科书）",
+          "volume": "四年级下册",
+          "band": "小学",
+          "grade": 4,
+          "unit": "第二单元",
+          "chapter": "第二单元 · 第19页 · 用上下文猜词义",
+          "location": "印刷第 19 页 · 借琥珀形成的前后情境理解词语，再找出支持词义的句子。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=53d6315e-5f90-42c4-904f-2d4e95fe99ed&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/53d6315e-5f90-42c4-904f-2d4e95fe99ed.t/zh-CN/1772437266852/transcode/image/24.jpg",
+          "diagnostic_questions": [
+            "chinese.context-clue.pep-four-lower-context-basic",
+            "chinese.context-clue.q2"
+          ]
+        },
+        {
+          "name": "统编语文（2019年审定教材）",
+          "volume": "四年级下册",
+          "band": "小学",
+          "unit": "第二单元",
+          "chapter": "第二单元 · 第19页 · 用上下文猜词义",
+          "location": "印刷第 19 页 · 借琥珀形成的前后情境理解词语，再找出支持词义的句子。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=53d6315e-5f90-42c4-904f-2d4e95fe99ed&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/53d6315e-5f90-42c4-904f-2d4e95fe99ed.t/zh-CN/1772437266852/transcode/image/24.jpg",
+          "diagnostic_questions": [
+            "chinese.context-clue.pep-four-lower-context-basic",
+            "chinese.context-clue.q2"
+          ],
+          "grade_range": [
+            4,
+            4
+          ]
         }
       ]
     },
@@ -5773,6 +5806,21 @@
       "correct": 2,
       "hint": "分别核对 opposite 和 next to 后面的地点。",
       "feedback": "opposite 表示在对面，next to the stairs 又给了楼梯旁这个线索。"
+    },
+    {
+      "id": "chinese.context-clue.pep-four-lower-context-basic",
+      "topic": "chinese.context-clue",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "小组读科普短文：“泥沙慢慢沉积，河底的细沙一层一层厚起来。”哪几个字最能帮助理解“沉积”？",
+      "options": [
+        "小组读科普短文",
+        "河里有水",
+        "河底的细沙一层一层厚起来"
+      ],
+      "correct": 2,
+      "hint": "找出描述泥沙后来在哪里、变成什么样的词。",
+      "feedback": "细沙落到河底并逐层积起，后一句给出了词义线索。"
     }
   ]
 }

@@ -16759,8 +16759,151 @@
       "distinct_original_images_checked": 23
     }
   },
+  "english_required_two_and_grade_four_chinese_shared_edition": {
+    "recorded_on": "2026-12-09",
+    "topics": 23895,
+    "diagnostic_questions": 129222,
+    "links": 33497,
+    "cross_subject_links": 5173,
+    "isolated_topics": 0,
+    "weakly_connected_components": 1,
+    "book_editions": {
+      "english": {
+        "edition": "人教版高中英语（2019年版）",
+        "volume": "必修第二册",
+        "registered": 53,
+        "new_topics": [
+          "english.distinguish-singers-submissions-and-locations-in-virtual-performance-reports",
+          "english.recognize-an-audience-question-that-introduces-a-personal-speech"
+        ],
+        "added_to_book": [
+          "english.write-a-short-profile-with-a-verifiable-quotation",
+          "english.distinguish-intended-purpose-from-observed-result-in-english"
+        ],
+        "shared_with_canonical": [],
+        "activities": 26,
+        "questions": 20,
+        "links": 4,
+        "cross": 2,
+        "guide": "english-senior-pep-required-second-activities"
+      },
+      "chinese_generic": {
+        "edition": "统编语文（义务教育教科书）",
+        "volume": "四年级下册",
+        "registered": 7,
+        "new_topics": [],
+        "added_to_book": [],
+        "shared_with_canonical": [],
+        "activities": 7,
+        "questions": 2,
+        "links": 0,
+        "cross": 0,
+        "guide": "chinese-primary-pep-grade4-lower-2019-activities"
+      },
+      "chinese": {
+        "edition": "统编语文（2019年审定教材）",
+        "volume": "四年级下册",
+        "registered": 50,
+        "new_topics": [
+          "chinese.infer-affection-behind-mock-complaints-from-actions-and-context",
+          "chinese.write-how-a-learner-changed-a-method-after-a-specific-difficulty",
+          "chinese.revise-a-self-portrait-when-a-familiar-reader-finds-a-trait-unconvincing"
+        ],
+        "added_to_book": [],
+        "shared_with_canonical": [
+          "chinese.context-clue",
+          "chinese.paragraph-central-sentence",
+          "chinese.formal-notice-required-fields",
+          "chinese.spoken-summary-retain-terms",
+          "chinese.edit-observation-draft-for-reader",
+          "chinese.choose-medium-for-observation-evidence"
+        ],
+        "activities": 9,
+        "questions": 6,
+        "links": 4,
+        "cross": 1,
+        "guide": "chinese-primary-pep-grade4-lower-2019-activities",
+        "teaching_entries": 105
+      }
+    },
+    "nine_priority": {
+      "registered": 7960,
+      "paired": 7553,
+      "remaining": {
+        "英语": 0,
+        "数学": 161,
+        "语文": 0,
+        "物理": 0,
+        "化学": 25,
+        "生物": 43,
+        "历史": 0,
+        "地理": 178,
+        "道德与法治": 0
+      }
+    },
+    "other_ordinary_without_pair": 2319,
+    "checks": {
+      "activities_resumed_after_restart": 111,
+      "graded_browser_answers": 222,
+      "activity_http_requests": 1364,
+      "per_selection": {
+        "english": {
+          "activities": 26,
+          "resumed_after_restart": 26,
+          "graded_browser_answers": 52,
+          "http_requests": 308
+        },
+        "chinese_legacy": {
+          "activities": 7,
+          "resumed_after_restart": 7,
+          "graded_browser_answers": 14,
+          "http_requests": 86
+        },
+        "chinese_2019": {
+          "activities": 9,
+          "resumed_after_restart": 9,
+          "graded_browser_answers": 18,
+          "http_requests": 118
+        },
+        "biology": {
+          "activities": 14,
+          "resumed_after_restart": 14,
+          "graded_browser_answers": 28,
+          "http_requests": 181
+        },
+        "math": {
+          "activities": 46,
+          "resumed_after_restart": 46,
+          "graded_browser_answers": 92,
+          "http_requests": 546
+        },
+        "geography": {
+          "activities": 9,
+          "resumed_after_restart": 9,
+          "graded_browser_answers": 18,
+          "http_requests": 125
+        }
+      },
+      "nine_priority_http": 47,
+      "other_eight_http": 50,
+      "rust_release_tests_passed": 183,
+      "coverage_enforced": true,
+      "fmt": true,
+      "clippy": true,
+      "chinese_standard_grade_selections": {
+        "grades": [
+          3,
+          4
+        ],
+        "topics": 3,
+        "completed_sessions": 6,
+        "graded": 12,
+        "http_requests": 29
+      }
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科现有 7,955 个在库点，其中 7,548 个已有同一原页的基础与迁移题。剩余 407 个，地理 178、数学 161、生物 43、化学 25。人教高中地理五册的本版已登记点均已配齐；高中生物五册中还有选择性必修3的6个本版点待配。接续旧版九上数学第二十一至二十四章的教材定位、概率章38组本版题、历史版《海洋地理》、化学实验数据判读、生物现实生活应用和英语必修第二册。逐册核对未登记内容，其余小语种后置。",
+    "subject": "九门优先学科中 7,553／7,960 个在库点已有同一原页的基础与迁移题。剩余 407 个，地理 178、数学 161、生物 43、化学 25。先补旧版九上数学第二十一至二十四章的教材定位、概率章38组本版题、历史版《海洋地理》、化学实验数据判读和生物现实生活应用。高中人教生物《生物技术与工程》还有 6 个本版点待配。英语必修第二册53点与统编四下语文2019年审定本50点均有本册题组。继续逐册排查未登记知识和关联，其他小语种最后开发。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

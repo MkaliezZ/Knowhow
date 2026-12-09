@@ -5030,7 +5030,8 @@ const CHINESE_PRIMARY_GRADE4_LOWER_2019: ChineseCompulsoryPepVolume = ChineseCom
     revision: "1772437266852",
     image_offset: 5,
     grade: 4,
-    topic_grades: [3, 4],
+    // The spoken-summary topic is shared with Grade 5. This book places its task in Grade 4.
+    topic_grades: [3, 5],
     practice_tables: &[
         (
             ChinesePrimaryPracticeKind::Word,
@@ -5046,13 +5047,13 @@ const CHINESE_PRIMARY_GRADE4_LOWER_2019: ChineseCompulsoryPepVolume = ChineseCom
         ),
     ],
     units: &[
-        ("第一单元", (1, 14), 13, "课文", 4),
-        ("第二单元", (15, 34), 12, "课文", 4),
+        ("第一单元", (1, 14), 15, "课文", 4),
+        ("第二单元", (15, 34), 13, "课文", 4),
         ("第三单元", (35, 46), 14, "课文", 4),
-        ("第四单元", (47, 62), 11, "课文", 3),
-        ("第五单元", (63, 74), 7, "课文", 2),
-        ("第六单元", (75, 100), 12, "课文", 4),
-        ("第七单元", (101, 120), 15, "课文", 4),
+        ("第四单元", (47, 62), 13, "课文", 3),
+        ("第五单元", (63, 74), 9, "课文", 2),
+        ("第六单元", (75, 100), 13, "课文", 4),
+        ("第七单元", (101, 120), 16, "课文", 4),
         ("第八单元", (121, 136), 9, "课文", 3),
         ("附表", (137, 144), 3, "附表", 3),
     ],
@@ -8231,7 +8232,7 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         assert_eq!(
             chinese_primary_pep_textbooks(&graph).unwrap(),
-            [89, 93, 100, 102, 97, 104, 109, 96, 106, 100, 101, 100]
+            [89, 93, 100, 102, 97, 104, 109, 105, 106, 100, 101, 100]
         );
         let mut book: serde_json::Value =
             serde_json::from_str(CHINESE_PRIMARY_PEP_GRADE1_UPPER).unwrap();

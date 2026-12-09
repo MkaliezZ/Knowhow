@@ -2111,6 +2111,27 @@ mod tests {
                 PdfOrImages("9d522562-b529-446c-9b5b-084812beee6e.t/zh-CN/1787291655029"),
                 71,
             ),
+            (
+                "英语",
+                "人教版高中英语（2019年版）",
+                "必修第二册",
+                PdfOrImages("144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684"),
+                53,
+            ),
+            (
+                "语文",
+                "统编语文（义务教育教科书）",
+                "四年级下册",
+                PdfOrImages("53d6315e-5f90-42c4-904f-2d4e95fe99ed.t/zh-CN/1772437266852"),
+                7,
+            ),
+            (
+                "语文",
+                "统编语文（2019年审定教材）",
+                "四年级下册",
+                PdfOrImages("53d6315e-5f90-42c4-904f-2d4e95fe99ed.t/zh-CN/1772437266852"),
+                50,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],
@@ -2162,6 +2183,36 @@ mod tests {
                 "{volume} 仅有 {registered} 个在库知识点"
             );
         }
+    }
+
+    #[test]
+    fn fourth_grade_chinese_legacy_name_remains_available_in_the_2019_edition() {
+        let graph = Catalog::embedded().unwrap();
+        let volume = "四年级下册";
+        let legacy = "统编语文（义务教育教科书）";
+        let canonical = "统编语文（2019年审定教材）";
+        let book_id = "53d6315e-5f90-42c4-904f-2d4e95fe99ed";
+        let mut matched = 0;
+        for topic in graph
+            .topics
+            .values()
+            .filter(|topic| topic.subject == "语文")
+        {
+            let has_book = |name: &str| {
+                topic.editions.iter().any(|e| {
+                    e.volume == volume
+                        && e.name == name
+                        && e.reference.as_deref().is_some_and(|r| r.contains(book_id))
+                        && e.has_page_reference()
+                        && !e.diagnostic_questions.is_empty()
+                })
+            };
+            if has_book(legacy) {
+                assert!(has_book(canonical), "2019年审定本缺少 {}", topic.id);
+                matched += 1;
+            }
+        }
+        assert!(matched >= 7);
     }
 
     #[test]

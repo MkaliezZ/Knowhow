@@ -185,6 +185,8 @@
 
 ## 必修第二册
 
+本册 53 个在库点均已配齐本册原页基础题和迁移题。 [补充原页选练与知识关联](english-senior-pep-required-second-activities.md)
+
 84 处栏目关联 29 个知识点、189 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=144425f4-87a0-4a3a-82b7-ea7be112856c&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/5.jpg) · [人教社配套录音说明](https://www.pep.com.cn/products/dzyxn/gz/yy/202101/t20210112_1964123.shtml)
 
 ### Unit 1 Cultural Heritage

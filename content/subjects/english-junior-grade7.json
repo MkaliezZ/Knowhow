@@ -12930,6 +12930,21 @@
             "english.profile-match-public-fields-to-situation.pep-required-one-basic",
             "english.profile-match-public-fields-to-situation.q3"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "必修第二册",
+          "band": "高中",
+          "grade": 10,
+          "unit": "Unit 3 The Internet",
+          "chapter": "Unit 3 The Internet · 第32页 · 把个人资料改写成可公开展示的英文卡片",
+          "location": "印刷第 32 页 · 从博客建议选出适合公开的社团信息。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=144425f4-87a0-4a3a-82b7-ea7be112856c&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/39.jpg",
+          "diagnostic_questions": [
+            "english.profile-match-public-fields-to-situation.q1",
+            "english.profile-match-public-fields-to-situation.q3"
+          ]
         }
       ]
     },
@@ -27480,6 +27495,21 @@
           "diagnostic_questions": [
             "english.animal-description-link-feature-to-a-supported-function.appendix3-ocean-basic",
             "english.animal-description-link-feature-to-a-supported-function.appendix3-ocean-transfer"
+          ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "必修第二册",
+          "band": "高中",
+          "grade": 10,
+          "unit": "Workbook · Unit 2 Wildlife Protection",
+          "chapter": "Workbook · Unit 2 Wildlife Protection · 第70页 · 从动物说明中核对特征和材料明确给出的作用",
+          "location": "印刷第 70 页 · 分开记录麋鹿的外形、食性与文中明说的功能。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=144425f4-87a0-4a3a-82b7-ea7be112856c&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/77.jpg",
+          "diagnostic_questions": [
+            "english.animal-description-link-feature-to-a-supported-function.pep-required-two-context-basic",
+            "english.animal-description-link-feature-to-a-supported-function.q3"
           ]
         }
       ]
@@ -515703,6 +515733,21 @@
       "correct": 2,
       "hint": "区分尝试总数和命中次数。",
       "feedback": "taken 记录16次尝试，made 是其中的12次命中，比例为12/16。"
+    },
+    {
+      "id": "english.animal-description-link-feature-to-a-supported-function.pep-required-two-context-basic",
+      "topic": "english.animal-description-link-feature-to-a-supported-function",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "A field note says: “The deer has a long tail and eats grass.” What does it tell us about the tail?",
+      "options": [
+        "It pulls grass out with its tail.",
+        "Its length is described, but its use is not explained.",
+        "Its tail helps it find food at night."
+      ],
+      "correct": 1,
+      "hint": "Find the words that describe the tail itself.",
+      "feedback": "The note gives a feature and a separate fact about food. It gives no function for the tail."
     }
   ]
 }
