@@ -11586,9 +11586,174 @@
       "all_edges_follow_suggested_grade_order": 33097
     }
   },
+  "junior_history_six_books_lessons_methods_and_chronologies": {
+    "scope": "统编初中历史六册逐课、学史方法、年表及九下译名表，另核两份罗马法史料。九下为2018年审定版。",
+    "sources": [
+      {
+        "volume": "七年级上册",
+        "pdf": "https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38",
+        "sha256": "72413be9091e13dce2e4e1e8aecb1933bbda548efa64ef5453d4d2f26f3eb8f3"
+      },
+      {
+        "volume": "七年级下册",
+        "pdf": "https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f",
+        "sha256": "cb41f952e9fdd6796b3a122c4a41ce17d38b2d0a09689fa7d6870bdd7a44fb01"
+      },
+      {
+        "volume": "八年级上册",
+        "pdf": "https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998",
+        "sha256": "c39754670f25f722fcecb887003248953cfdd32745b87df4e236b944683fbcaf"
+      },
+      {
+        "volume": "八年级下册",
+        "pdf": "https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac",
+        "sha256": "25291c68632939976a0554c6f5739af8ae814ba4e1c5454186f7066c435247a5"
+      },
+      {
+        "volume": "九年级上册",
+        "pdf": "https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c",
+        "sha256": "f5a7ae82b539b8168b64c79bf68b1444dcb004c3317f73e665e5155bd503f82b"
+      },
+      {
+        "volume": "九年级下册",
+        "pdf": "https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c",
+        "sha256": "219983d4dc29f3b040a3e5d5d1154f43b0bfbb7b8eab1fe378fba7c101b66078"
+      }
+    ],
+    "book_totals": {
+      "七年级上册": {
+        "lessons": 21,
+        "methods": 3,
+        "activities": 26,
+        "distinct_questions": 52,
+        "chronology_pages": [
+          124,
+          125
+        ],
+        "glossary_pages": []
+      },
+      "七年级下册": {
+        "lessons": 22,
+        "methods": 2,
+        "activities": 46,
+        "distinct_questions": 92,
+        "chronology_pages": [
+          132,
+          133
+        ],
+        "glossary_pages": []
+      },
+      "八年级上册": {
+        "lessons": 22,
+        "methods": 3,
+        "activities": 36,
+        "distinct_questions": 70,
+        "chronology_pages": [
+          138,
+          139,
+          140
+        ],
+        "glossary_pages": []
+      },
+      "八年级下册": {
+        "lessons": 24,
+        "methods": 3,
+        "activities": 40,
+        "distinct_questions": 77,
+        "chronology_pages": [
+          146,
+          147,
+          148
+        ],
+        "glossary_pages": []
+      },
+      "九年级上册": {
+        "lessons": 22,
+        "methods": 2,
+        "activities": 39,
+        "distinct_questions": 76,
+        "chronology_pages": [
+          126,
+          127,
+          128
+        ],
+        "glossary_pages": []
+      },
+      "九年级下册": {
+        "lessons": 23,
+        "methods": 0,
+        "activities": 37,
+        "distinct_questions": 72,
+        "chronology_pages": [
+          109,
+          110
+        ],
+        "glossary_pages": [
+          111,
+          112
+        ]
+      }
+    },
+    "junior_book_practice": {
+      "lessons": 134,
+      "methods": 13,
+      "activities": 224,
+      "distinct_questions": 439,
+      "chronology_pages": 15
+    },
+    "change": {
+      "new_topics": 9,
+      "new_questions": 36,
+      "new_direct_alignments": 10,
+      "new_links": 19,
+      "new_cross": 8,
+      "activities": 202,
+      "distinct_questions": 394,
+      "topics": 23682,
+      "diagnostic_questions": 128050,
+      "links": 33116,
+      "cross_subject_links": 5105
+    },
+    "history": {
+      "topics": 1072,
+      "questions": 4314,
+      "direct": 1889,
+      "other": 2425,
+      "links": 2176,
+      "inner": 1435,
+      "cross": 741
+    },
+    "priority_subjects": {
+      "topics": 7747,
+      "diagnostic_questions": 95170,
+      "with_page_reference": 7736,
+      "with_page_anchored_practice": 3337,
+      "remaining": 4410
+    },
+    "verification": {
+      "release_tests": 177,
+      "release_clippy": true,
+      "fmt": true,
+      "check": true,
+      "coverage_enforce": true,
+      "all_subject_counts_verified": 23,
+      "weakly_connected_components": 1,
+      "isolated_topics": 0,
+      "new_activity_http_requests": 2404,
+      "new_completed_and_resumed": 202,
+      "previous_book_http_requests": 303,
+      "previous_book_completed_and_resumed": 24,
+      "old_database_session_replayed": true,
+      "edge_activities": 202,
+      "edge_graded_answers": 404,
+      "nine_subject_smoke_requests": 95,
+      "nine_subject_graded_answers": 18
+    },
+    "index": "content/textbooks/history-junior.md"
+  },
   "next_focus": {
-    "subject": "初中六册道德与法治的 67 课均已逐课选练。按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治各课的细分概念和专项选题，补生物 11 个在库点的原页，继续核对地理教材附录、节内活动与其他版本的细分概念。核对人教版高中化学节内探究、研究与实践及其他教材版本，同时核对高中生物《生物技术与工程》其余 7 节，人教 A 版高中数学五册的 73 个编号小节均有固定题组，18 章各有三项复习活动，接续其他章末题型及建模、探究和阅读。统编历史七上 21 课及三项学史方法已配组，接续七下并逐项补其他科目的原页定向活动。继续核对高中物理六册的其他章末题型、实验扩展与节内细分知识点。",
-    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 600 个在库知识点均有原页定位，九科剩余 14 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
+    "subject": "初中六册道德与法治的 67 课均已逐课选练。按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治各课的细分概念和专项选题，补生物 11 个在库点的原页，继续核对地理教材附录、节内活动与其他版本的细分概念。核对人教版高中化学节内探究、研究与实践及其他教材版本，同时核对高中生物《生物技术与工程》其余 7 节，人教 A 版高中数学五册的 73 个编号小节均有固定题组，18 章各有三项复习活动，接续其他章末题型及建模、探究和阅读。统编历史六册 134 课、13 项学史方法与 15 页大事年表均有固定题组。按九科清单继续补课内细分内容，英语剩 17 个、数学剩 2,165 个、历史剩 844 个在库点缺同页题组。继续核对高中物理六册的其他章末题型、实验扩展与节内细分知识点。",
+    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 600 个在库知识点均有原页定位，九科剩余 11 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
       "publisher_image_base": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image",

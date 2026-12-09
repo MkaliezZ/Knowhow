@@ -1,0 +1,205 @@
+# 统编初中历史六册逐课选练
+
+在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
+
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。224 项活动共使用 439 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+
+| 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 |
+| --- | ---: | ---: | --- | ---: |
+| [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 26 |
+| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 46 |
+| [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 36 |
+| [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 40 |
+| [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 39 |
+| [九年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=b21d337a-5bd5-4753-a515-013eb789656c&contentType=assets_document&subCatalog=tchMaterial) | 23 | 0 | 109–110 | 37 |
+
+## 七年级上册
+
+| 教材栏目 | 活动与印刷页 |
+| --- | --- |
+| 第1课 远古时期的人类活动 | [用周口店的遗存组合认识北京人的生活（第 6 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=11) |
+| 第2课 原始农业与史前社会 | [用作物和房屋比较河姆渡、半坡的生活环境（第 12 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=17) |
+| 第3课 中华文明的起源 | [从良渚水利与城址推断组织能力（第 16 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=21) |
+| 第4课 夏商西周王朝的更替 | [用利簋说明铭文怎样补充传世文献（第 25 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=30) |
+| 第5课 动荡变化中的春秋时期 | [用王室能力与诸侯会盟理解春秋争霸（第 29 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=34) |
+| 第6课 战国时期的社会变革 | [用地势和分水说明都江堰的作用（第 37 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=42) |
+| 第7课 百家争鸣 | [用仁、礼和教育理解孔子的主张（第 41 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=46) |
+| 第8课 夏商周时期的科技与文化 | [用可释读的成组记录辨认早期汉字体系（第 45 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=50) |
+| 第9课 秦统一中国 | [用交易和政令说明秦的统一标准（第 55 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=60) |
+| 第10课 秦末农民大起义 | [区分秦末起义的长期压力和直接契机（第 58 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=63) |
+| 第11课 西汉建立和“文景之治” | [用减轻民负解释西汉初年的休养生息（第 64 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=69) |
+| 第12课 大一统王朝的巩固 | [比较推恩令前后的诸侯国继承方式（第 67 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=72) |
+| 第13课 东汉的兴衰 | [把光武中兴放在东汉建立和恢复生产的脉络中（第 74 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=79) |
+| 第14课 丝绸之路的开通与经营西域 | [用双向往来解释丝绸之路意义（第 80 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=85) |
+| 第15课 秦汉时期的科技与文化 | [用纪传体结构理解《史记》怎样组织历史（第 87 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=92) |
+| 第16课 三国鼎立 | [用三国时间轴和都城识别魏蜀吴并立（第 95 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=100) |
+| 第17课 西晋的短暂统一和北方各族的内迁 | [把西晋建立、统一与衰亡区分为三个阶段（第 98 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=103) |
+| 第18课 东晋南朝政治和江南地区开发 | [用人口、技术与自然条件解释江南开发（第 104 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=109) |
+| 第19课 北朝政治和北方民族大交融 | [用北魏统一北方与迁都洛阳解释政治中心变化（第 109 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=114) |
+| 第20课 三国两晋南北朝时期的科技与文化 | [把祖冲之的圆周率成果读成上下界（第 114 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=119) |
+| 第21课 从考古发现看中华文明的起源 | [把考古发掘记录组织成可以复查的展签（第 120 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=125) |
+| （一）如何从出土文物中获取信息 | [用器形、磨痕与伴出遗物推断出土器物的用途（第 121 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=126) |
+| （二）如何掌握历史纪年法 | [在公元纪年中比较跨公元前后的年代（第 122 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=127) |
+| （三）如何阅读历史地图 | [用年代与图例判断历史地图能说明什么（第 123 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=128) |
+| 附录 · 中国古代史大事年表（上） | [区分遗址活动年代范围与单件遗物的具体年代（第 124 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=129) · [用三国时间轴和都城识别魏蜀吴并立（第 125 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=130) |
+
+## 七年级下册
+
+| 教材栏目 | 活动与印刷页 |
+| --- | --- |
+| 第1课 隋朝统一与灭亡 | [从水系和货运解释隋代大运河的作用（第 5 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=10) · [比较考试选官与凭家世选官（第 6 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=11) |
+| 第2课 唐朝建立与“贞观之治” | [区分唐朝建立与贞观政策的历史阶段（第 9 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=14) · [在唐代年表上定位武周和武则天的用人措施（第 11 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=16) |
+| 第3课 “开元盛世”与唐朝经济的繁荣 | [用可比指标解释开元时期经济和社会发展（第 13 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=18) · [从农具、手工业和长安格局认识盛唐经济（第 14 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=19) · [用曲辕犁与筒车的图像区分耕地和提水（第 14 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=19) |
+| 第4课 安史之乱与唐朝衰亡 | [用前后材料解释安史之乱的政治与经济影响（第 20 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=25) · [用并行年表理解唐亡与五代十国（第 22 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=27) |
+| 第5课 隋唐时期的民族交往与交融 | [用文成公主入藏理解唐蕃交往（第 25 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=30) |
+| 第6课 隋唐时期的中外文化交流 | [比较鉴真东渡与日本遣唐使的交流方向（第 32 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=37) · [用目的、路线和文字成果解释玄奘西行（第 34 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=39) |
+| 第7课 隋唐时期的科技与文化 | [从整页木版和印本判断唐代雕版印刷（第 37 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=42) · [用照片与年代解释赵州桥的建筑成就（第 41 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=46) |
+| 第8课 北宋的政治 | [区分北宋建立、局部统一与其他政权并立（第 44 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=49) · [用目标与实际执行区分王安石变法的成效（第 47 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=52) |
+| 第9课 辽、西夏与北宋并立 | [用并行年表和地图定位辽、西夏、北宋（第 49 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=54) · [区分宋辽和议的条款与边境往来的证据（第 51 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=56) |
+| 第10课 金与南宋对峙 | [串起金建立、北宋灭亡与南宋形成（第 55 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=60) |
+| 第11课 元朝的建立与统一 | [按时序区分蒙古统一、元建国与全国统一（第 58 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=63) · [用元代行省和中书省解释中央与地方的治理（第 62 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=67) |
+| 第12课 辽宋夏金元时期经济的繁荣 | [用交易证据理解宋代城市市场与交子（第 68 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=73) · [从摊贩和演出记录分清宋代瓦子与勾栏（第 68 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=73) · [用跨时段和多类指标判断经济重心南移（第 69 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=74) |
+| 第13课 辽宋夏金元时期的对外交流 | [用港口材料说明海上贸易（第 73 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=78) · [用宋元货物来源、沉船和港口文书复核贸易路线（第 74 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=79) |
+| 第14课 辽宋夏金元时期的科技与文化 | [比较毕昇活字与雕版印刷的复用方式（第 76 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=81) · [说明指南针使用如何帮助宋元航海（第 77 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=82) |
+| 第15课 明朝的统治 | [用职权图解释明初设三司与废丞相（第 87 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=92) |
+| 第16课 明朝的对外关系 | [用路线和记录理解郑和下西洋的交往范围（第 93 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=98) |
+| 第17课 明朝的灭亡和清朝的建立 | [按政权名称和都城定位后金、清朝与入关（第 100 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=105) |
+| 第18课 清朝的边疆治理 | [按时序辨认清朝统一台湾、设府与建省（第 104 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=109) · [用不同文书辨认清朝治理西藏的制度（第 105 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=110) |
+| 第19课 清朝君主专制的强化 | [用奏折处理流程理解清代军机处（第 110 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=115) · [从案件和目录区分文字狱与出版控制（第 111 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=116) |
+| 第20课 明清时期社会经济的发展 | [用复垦、赋役与水利记录说明明清农业恢复（第 116 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=121) · [用地域材料区分美洲作物传入与推广（第 117 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=122) · [分开标注明清商帮的籍贯和跨地区经营地点（第 118 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=123) |
+| 第21课 明清时期的科技与文化 | [从行程和观察材料理解《徐霞客游记》（第 121 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=126) · [用《农政全书》解释明代农业经验怎样汇集（第 121 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=126) |
+| 第22课 活动课 我国传统节日的起源与传承 | [把节日传说、早期记载和后续习俗分别放入时间线（第 129 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=134) · [用可复查的多地资料记录节日传承（第 129 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=134) |
+| （一）如何读懂文献史料 | [在文献史料中提取主张并保留话语背景（第 130 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=135) |
+| （二）如何把握史事要素 | [用史事要素卡区分起因、经过、结果和影响（第 131 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=136) |
+| 附录 · 中国古代史大事年表（下） | [区分隋建国和隋统一全国（第 132 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=137) · [按时序区分蒙古统一、元建国与全国统一（第 133 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=138) |
+
+## 八年级上册
+
+| 教材栏目 | 活动与印刷页 |
+| --- | --- |
+| 第1课 鸦片战争 | [定位林则徐禁烟和虎门销烟的历史作用（第 6 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=11) · [比较近代条约赔款前先核对银元与银两口径（第 8 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=13) |
+| 第2课 第二次鸦片战争 | [对照1858年和1860年条约及其权限变化（第 11 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=16) · [用遗址和文献理解圆明园劫掠与焚毁（第 12 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=17) |
+| 第3课 太平天国运动 | [比较《天朝田亩制度》和《资政新篇》关注的问题（第 17 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=22) |
+| 第4课 洋务运动和边疆危机 | [用学校、译书和运输电报辨认洋务运动的人才建设（第 28 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=33) |
+| 第5课 甲午中日战争与列强瓜分中国狂潮 | [分类读取《马关条约》新增的权利和义务（第 31 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=36) |
+| 第6课 戊戌变法 | [用上书、学会和报刊理解维新思想传播（第 35 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=40) · [区分百日维新的颁布措施、执行与中断（第 36 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=41) |
+| 第7课 义和团运动和八国联军侵华 | [用多地资料理解八国联军侵华和民众所受伤害（第 39 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=44) · [用《辛丑条约》说明赔款、使馆区及驻兵等限制（第 42 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=47) |
+| 第8课 中国同盟会 | [用宗旨和团体关系理解中国同盟会成立（第 48 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=53) |
+| 第9课 辛亥革命 | [按时序分辨武昌起义与民国建立（第 55 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=60) · [用条文解释《中华民国临时约法》的共和设计（第 55 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=60) |
+| 第10课 帝制复辟与军阀割据 | [用帝制复辟与护国运动辨认共和制度受到的挑战（第 59 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=64) |
+| 第11课 五四运动 | [用巴黎和会材料解释五四运动的直接背景（第 66 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=71) · [分辨民主、科学和文学革新在新文化运动中的作用（第 66 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=71) |
+| 第12课 中国共产党诞生 | [用译本、研究团体和办学记录追踪马克思主义的早期传播（第 70 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=75) · [分辨中共早期组织与中共一大召开（第 72 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=77) |
+| 第13课 国共合作与北伐战争 | [用两次党代会定位第一次国共合作的形成（第 78 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=83) |
+| 第14课 毛泽东开辟井冈山道路 | [区分南昌起义与八七会议的日期及历史作用（第 84 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=89) |
+| 第15课 中国工农红军长征与遵义会议 | [用遵义会议前后证据说明历史转折的含义（第 90 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=95) |
+| 第16课 从九一八事变到西安事变 | [区分九一八事变、东北沦陷与日本扶植伪满洲国（第 97 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=102) |
+| 第17课 七七事变与全民族抗战 | [结合政党文件识别第二次国共合作正式形成（第 102 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=107) |
+| 第18课 全民族抗战中的正面战场和敌后战场 | [用两战场与社会参与史料理解抗战的协作和困难（第 110 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=115) |
+| 第19课 抗日战争的胜利 | [依据中共七大材料区分组织决定和抗战阶段（第 115 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=120) |
+| 第20课 国民党挑起内战 | [用重庆谈判和政治协商会议材料解释战后和平努力（第 121 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=126) |
+| 第21课 人民解放战争的胜利 | [用《中国土地法大纲》及地方资料解释解放区土地改革（第 126 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=131) |
+| 第22课 活动课 探寻红色文化的历史基因 | [把本地革命历史线索整理成可核查的调查（第 134 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=139) · [把历史调查转为观众能复核的小型展览（第 134 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=139) |
+| 如何评价历史人物 | [用多时期证据在当时处境中评价历史人物（第 135 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=140) |
+| 如何从历史图像中获取信息 | [从历史图像中区分画面线索与图像制作目的（第 136 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=141) |
+| 如何从重大历史题材影视剧中获取信息 | [用档案核对历史题材影视中的叙事与细节（第 137 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=142) |
+| 附录 · 中国近现代史大事年表（上） | [对照1858年和1860年条约及其权限变化（第 138 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=143) · [读懂年表共用的年份栏，保留同年事件先后待查（第 139 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=144) · [结合政党文件识别第二次国共合作正式形成（第 140 页）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) |
+
+## 八年级下册
+
+| 教材栏目 | 活动与印刷页 |
+| --- | --- |
+| 第1课 中华人民共和国成立 | [用第一届人民政协会议和《共同纲领》解释建国准备（第 5 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=10) · [从开国大典记录识别共和国成立的时间和象征（第 6 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=11) |
+| 第2课 巩固人民民主政权 | [用1950年土地改革法与地方档案解释农村土地权属变化（第 11 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=16) · [从首部婚姻法辨认法律权利与社会实践的关系（第 17 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=22) |
+| 第3课 社会主义制度建立 | [用一五计划的项目和产出证据说明工业化起步（第 20 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=25) · [比较农业和手工业合作化的对象及组织形式（第 22 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=27) |
+| 第4课 独立自主的和平外交 | [用中印、中缅外交文件追踪和平共处五项原则（第 26 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=31) |
+| 第5课 艰辛探索与曲折发展 | [读《论十大关系》等史料，识别早期建设探索的问题（第 32 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=37) |
+| 第6课 社会主义建设的巨大成就和先锋模范 | [用红旗渠资料区分水利工程建成与实际受益（第 43 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=48) |
+| 第7课 国防现代化起步和外交工作新突破 | [用联合国大会2758号决议辨认中国代表权恢复（第 48 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=53) · [从接触、上海公报和建交文书区分中美关系三个节点（第 48 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=53) |
+| 第8课 伟大的历史转折 | [用十一届三中全会文件定位改革开放的历史转折（第 53 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=58) |
+| 第9课 改革开放的起步 | [从小岗村合同理解家庭联产承包责任制（第 57 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=62) · [辨认首批经济特区与对外开放试点的地点及作用（第 59 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=64) |
+| 第10课 改革开放和社会主义现代化建设的全面展开 | [比较城市经济改革全面展开和沿海开放范围扩大（第 63 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=68) · [分辨1982年宪法和基层群众自治材料的层次（第 64 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=69) |
+| 第11课 社会主义初级阶段基本路线 | [用阶段目标与指标核查“三步走”发展战略（第 71 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=76) · [用海南和上海浦东案例识别扩大开放的新阶段（第 71 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=76) |
+| 第12课 加快改革开放和社会主义现代化建设步伐 | [用1992和1993年文献区分市场经济体制目标与制度安排（第 76 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=81) |
+| 第13课 中国特色社会主义事业取得新成就 | [用同期人口核对历史统计中的总量和人均量（第 82 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=87) · [用交接记录与基本法辨认香港、澳门回归（第 84 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=89) |
+| 第14课 国防和外交工作新局面 | [用多边文件辨认世纪之交的不同外交平台（第 91 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=96) |
+| 第15课 开始全面建设小康社会 | [用法令和农户记录理解取消农业税及农村公共服务变化（第 97 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=102) |
+| 第16课 夺取全面建设小康社会新胜利 | [用工程和赛事实例理解新世纪综合国力提升（第 99 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=104) |
+| 第17课 推进国防军队建设和外交工作 | [从周边、发展中国家和全球论坛辨认新世纪外交合作（第 105 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=110) |
+| 第18课 擘画中国梦宏伟蓝图 | [从2012年会议与后续讲话辨认中国梦和奋斗目标（第 110 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=115) · [比较“五位一体”总体布局的不同建设领域（第 111 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=116) |
+| 第19课 决胜全面建成小康社会 | [用地方记录解释精准扶贫如何区分对象和措施（第 116 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=121) |
+| 第20课 维护国家安全和推进祖国统一 | [区分新时代港澳治理、区域合作和两岸关系史事（第 123 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=128) |
+| 第21课 构建人类命运共同体与中国特色大国外交 | [从倡议、合作文件和工程记录辨认“一带一路”的进程（第 125 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=130) |
+| 第22课 实现第一个百年奋斗目标 | [给全面建成小康社会的阶段目标及宣告定年（第 132 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=137) |
+| 第23课 开启全面建设社会主义现代化国家新征程 | [用二十大报告核对中国式现代化的目标与“两步走”安排（第 139 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=144) |
+| 第24课 活动课 新时代社会生活的巨大变化 | [把社会生活调查整理成可复核的展报（第 141 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=146) · [用访谈与实物开展社会生活变迁调查（第 142 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=147) |
+| 如何建立历史的纵向联系 | [用跨时期材料检验历史事项的纵向联系（第 143 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=148) |
+| 如何解读统计图表 | [从图表口径、趋势及史实解释历史统计（第 144 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=149) |
+| 如何制作历史年表 | [制作有主题、时段和来源的历史年表（第 145 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=150) |
+| 附录 · 中国近现代史大事年表（下） | [用第一届人民政协会议和《共同纲领》解释建国准备（第 146 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=151) · [辨认首批经济特区与对外开放试点的地点及作用（第 147 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=152) · [用法令和农户记录理解取消农业税及农村公共服务变化（第 148 页）](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=153) |
+
+## 九年级上册
+
+| 教材栏目 | 活动与印刷页 |
+| --- | --- |
+| 第1课 从原始社会到奴隶社会 | [用化石和迁徙证据理解非洲起源与人类分支（第 4 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=9) · [用多地动植物遗存解释食物生产的转变（第 6 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=11) |
+| 第2课 古代两河流域 | [用两河地图和渠系遗存理解早期城市国家兴起（第 9 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=14) · [从公文格式与度量衡辨认阿卡德跨城治理的证据（第 10 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=15) · [读《汉谟拉比法典》的条件与结果，辨认身份差异（第 11 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=16) |
+| 第3课 古代埃及 | [用尼罗河泛滥与遗址分布解释古埃及农业（第 14 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=19) · [用金字塔及相关遗址认识王权和工程组织（第 15 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=20) |
+| 第4课 古代印度 | [从印度河古城遗址认识城市规划及证据限度（第 18 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=23) · [读四种姓规范与其他材料辨认等级关系（第 19 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=24) |
+| 第5课 古代希腊 | [用权利资格和议事资料理解雅典民主及其局限（第 26 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=31) |
+| 第6课 古代罗马 | [辨认罗马共和国的机构及平民争取权利（第 31 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=36) |
+| 第7课 法兰克王国和西欧封建制度 | [用800年和843年材料区分查理加冕与帝国分割（第 39 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=44) · [用效忠、封授与义务材料理解西欧封君封臣关系（第 40 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=45) |
+| 第8课 西欧的城市和大学 | [从大学章程与课表理解中古欧洲大学兴起（第 45 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=50) · [从城市位置和特许状理解西欧城市兴起与自治（第 46 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=51) |
+| 第9课 拜占庭帝国 | [区分查士丁尼法典汇编及其后来的传播（第 49 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=54) · [用海峡、港口与市场材料理解拜占庭都城的区位（第 50 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=55) |
+| 第10课 封建时代的日本 | [用大化改新的土地、行政与赋役材料认识制度改革（第 55 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=60) |
+| 第11课 阿拉伯帝国 | [从巴格达译本与著作理解阿拉伯文化交流和创新（第 60 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=65) |
+| 第12课 中古时期的非洲和美洲 | [用沙漠、河谷与市场材料解释西非长途贸易（第 63 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=68) · [从碑铭、建筑和数字记录理解玛雅文明成就（第 65 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=70) |
+| 第13课 西欧经济社会发展与文艺复兴运动 | [从具体作品线索理解文艺复兴的人文关怀（第 72 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=77) |
+| 第14课 探寻新航路 | [用非洲沿岸航线图区分迪亚士与达·伽马的航程（第 77 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=82) · [区分哥伦布向西航行的目的与1492年的实际到达地（第 77 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=82) |
+| 第15课 早期殖民掠夺 | [按港口、矿场和种植园比较葡萄牙与西班牙的早期殖民（第 80 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=85) |
+| 第16课 英国资产阶级革命 | [从征税与拘禁争议理解英国王权和议会的冲突（第 88 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=93) |
+| 第17课 美国的独立 | [分别阅读《独立宣言》的建国主张、政治原则和实际适用（第 95 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=100) |
+| 第18课 法国大革命和拿破仑帝国 | [用等级与财政证据解释法国旧制度的危机（第 99 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=104) |
+| 第19课 第一次工业革命 | [区分家庭手工业和机器工厂生产（第 107 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=112) |
+| 第20课 马克思主义的诞生 | [用调查著作、交往与组织文献解释马克思恩格斯的合作（第 114 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=119) · [辨认1848年《共产党宣言》的主题和历史地位（第 116 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=121) |
+| 第21课 第一国际和巴黎公社 | [从成立大会与跨国文件辨认第一国际的组织方式（第 118 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=123) |
+| 第22课 活动课 唱响《国际歌》 | [用翻译、会议和演唱资料展示《国际歌》在中国的传播（第 122 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=127) · [用可追溯的谱本区分《国际歌》作词、谱曲与传播（第 123 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=128) |
+| 如何建立历史的横向联系 | [把不同地区同一时段的事件放在一张可核对的联系表中（第 124 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=129) |
+| 如何研读经典著作——以阅读《共产党宣言》为例 | [从出版背景、术语和读者记录研读《共产党宣言》（第 125 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=130) |
+| 附录 · 世界历史大事年表（上） | [用分期年表定位古埃及统一、王朝和外来统治（第 126 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=131) · [用800年和843年材料区分查理加冕与帝国分割（第 127 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=132) · [分别阅读《独立宣言》的建国主张、政治原则和实际适用（第 128 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=133) |
+
+## 九年级下册
+
+| 教材栏目 | 活动与印刷页 |
+| --- | --- |
+| 第1课 殖民地人民的反抗斗争 | [用地点与次序区分玻利瓦尔和圣马丁的独立行动（第 3 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=8) |
+| 第2课 俄国的改革 | [把1861年俄国改革中的人身地位、用地与赎买条件分开（第 8 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=13) |
+| 第3课 美国内战 | [用人口、生产与政治文件解释美国内战前的奴隶制争端（第 11 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=16) · [从《宅地法》条文辨认申请资格、取得土地的条件及影响（第 12 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=17) |
+| 第4课 日本明治维新 | [从改革措施解释明治维新的现代化取向（第 16 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=21) |
+| 第5课 第二次工业革命 | [由灯具、电站和线路辨认电照明推广所需的系统（第 18 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=23) · [把电磁感应发现与发电设备的后续应用放在分段时间轴上（第 18 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=23) |
+| 第6课 工业化国家的社会变化 | [用统一人口口径比较工业化中的城镇增长与乡村迁移（第 24 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=29) · [用设校法令、经费和到校记录认识大众教育的扩展（第 26 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=31) |
+| 第7课 近代科学与文化 | [用1687年《自然哲学的数学原理》认识牛顿的科学贡献（第 28 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=33) · [用《人间喜剧》的情节与版本资料理解巴尔扎克怎样描写社会（第 29 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=34) |
+| 第8课 第一次世界大战 | [用1914年危机文件区分萨拉热窝事件、列强决策和战争爆发（第 35 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=40) |
+| 第9课 列宁与十月革命 | [用俄历与公历对照梳理十月革命及政权更替（第 41 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=46) |
+| 第10课 《凡尔赛条约》和《九国公约》 | [区分巴黎和会、对德和约与凡尔赛体系的范围（第 46 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=51) · [从章程、成员和个案资料评价国际联盟的目标与局限（第 46 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=51) |
+| 第11课 苏联的社会主义建设 | [区分战时共产主义政策与1921年新经济政策（第 47 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=52) |
+| 第12课 亚非拉民族民主运动的高涨 | [用倡议、参与和暂停记录解释印度早期非暴力不合作运动（第 53 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=58) · [用华夫脱运动和英国声明解释埃及独立及保留事项（第 54 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=59) |
+| 第13课 罗斯福新政 | [区分1929年股市暴跌、银行危机和实体经济萧条（第 59 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=64) · [从银行休业、检查与保险区分新政金融措施（第 61 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=66) |
+| 第14课 法西斯国家的侵略扩张 | [用意大利政权材料与非洲档案辨认法西斯扩张（第 63 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=68) |
+| 第15课 第二次世界大战 | [用宣战和入侵记录定位二战在欧洲全面爆发（第 67 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=72) |
+| 第16课 冷战 | [用项目档案辨认马歇尔计划的经济援助与政治背景（第 75 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=80) |
+| 第17课 二战后资本主义的新变化 | [按条约的时间和合作范围理解战后欧洲联合（第 80 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=85) |
+| 第18课 社会主义的发展与挫折 | [用农业、企业和政治材料分析赫鲁晓夫改革的方向与限度（第 84 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=89) |
+| 第19课 亚非拉国家的新发展 | [用参会国与共同议题认识万隆会议在去殖民化中的作用（第 87 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=92) · [用逐年独立记录理解“非洲年”及去殖民化进程（第 88 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=93) |
+| 第20课 联合国与世界贸易组织 | [把《联合国宪章》的签署、生效与联合国成立排在时间轴上（第 93 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=98) |
+| 第21课 冷战后的世界格局 | [用多类指标解释冷战后世界多极化趋势（第 99 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=104) |
+| 第22课 不断发展的现代社会 | [用万维网的发明与推广理解社会信息化（第 102 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=107) · [用人口、资源消耗与可持续发展目标分析全球共同问题（第 105 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=110) |
+| 第23课 活动课：时事溯源 | [从原始材料追溯时事的时间、地点与历史背景（第 107 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=112) · [用问题、证据和解释写一段可查证的历史小论证（第 108 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=113) |
+| 附录 · 世界历史大事年表（下） | [把1861年俄国改革中的人身地位、用地与赎买条件分开（第 109 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=114) · [按条约的时间和合作范围理解战后欧洲联合（第 110 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=115) |
+| 附录 · 译名对照表（下） | [用译名表核对历史专名所指的人、组织或文件（第 111 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=116) · [区分国际组织和国际文件的全称（第 112 页）](https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=117) |
+
+## 《十二铜表法》的两份补充材料
+
+九年级上册第 31 页记载罗马共和国的政治机构，可用于了解时代背景。讨论成文法公开和条文存留情况时，学习端另列两个活动。
+
+- 用《十二铜表法》理解法条公开与规则保护的边界。[选择性必修1 国家制度与社会治理，印刷第 50 页](https://jks-ai.bdfz.net/pdf/7786158e-01d7-4544-a358-5759664c78ea#page=55)
+- 用《十二铜表法》理解法条公开与规则保护的边界。[《十二铜表法》导言与译文，PDF 第 1 页](https://journals.library.wustl.edu/lawreview/article/id/3298/download/pdf/#page=1)

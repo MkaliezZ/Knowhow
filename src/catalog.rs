@@ -1576,6 +1576,108 @@ mod tests {
     }
 
     #[test]
+    fn junior_history_books_keep_page_specific_pairs_for_each_lesson_and_chronology_page() {
+        let graph = Catalog::embedded().unwrap();
+        let books = [
+            (
+                "七年级上册",
+                7,
+                21,
+                124..=125,
+                "8fc851b4-28df-4eaa-8e55-08d63dc1fe38",
+            ),
+            (
+                "七年级下册",
+                7,
+                22,
+                132..=133,
+                "d5b610a4-f7ff-4212-9749-6bebac05ee0f",
+            ),
+            (
+                "八年级上册",
+                8,
+                22,
+                138..=140,
+                "c1becbb7-300c-4ded-9310-f4444788b998",
+            ),
+            (
+                "八年级下册",
+                8,
+                24,
+                146..=148,
+                "c91cf483-b7ca-4ab5-a9c8-7e64a90158ac",
+            ),
+            (
+                "九年级上册",
+                9,
+                22,
+                126..=128,
+                "61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c",
+            ),
+            (
+                "九年级下册",
+                9,
+                23,
+                109..=110,
+                "b21d337a-5bd5-4753-a515-013eb789656c",
+            ),
+        ];
+        for (volume, grade, last_lesson, chronology_pages, book) in books {
+            let prefix = format!("https://jks-ai.bdfz.net/pdf/{book}#page=");
+            let mut lessons = BTreeSet::new();
+            let mut chronology = BTreeSet::new();
+            for topic in graph.topics.values().filter(|t| t.subject == "历史") {
+                for e in topic
+                    .editions
+                    .iter()
+                    .filter(|e| e.volume == volume && e.grade == Some(grade))
+                {
+                    let Some(file_page) = e
+                        .reference
+                        .as_deref()
+                        .and_then(|url| url.strip_prefix(&prefix))
+                        .and_then(|n| n.parse::<usize>().ok())
+                    else {
+                        continue;
+                    };
+                    let Some(printed) = file_page.checked_sub(5) else {
+                        continue;
+                    };
+                    let Some(unit) = e.unit.as_deref() else {
+                        continue;
+                    };
+                    let [basic, transfer] = e.diagnostic_questions.as_slice() else {
+                        continue;
+                    };
+                    if !e.location.starts_with(&format!("印刷第 {printed} 页"))
+                        || !e
+                            .chapter
+                            .as_deref()
+                            .is_some_and(|ch| ch.starts_with(&format!("{unit} · ")))
+                        || graph.questions[basic].transfer
+                        || !graph.questions[transfer].transfer
+                    {
+                        continue;
+                    }
+                    if let Some(number) = unit
+                        .strip_prefix('第')
+                        .and_then(|rest| rest.split_once('课'))
+                        .and_then(|(n, _)| n.parse::<usize>().ok())
+                    {
+                        lessons.insert(number);
+                    } else if unit.starts_with("附录") && unit.contains("大事年表") {
+                        chronology.insert(printed);
+                    }
+                }
+            }
+            assert_eq!(lessons, (1..=last_lesson).collect(), "{volume}课次");
+            for page in chronology_pages {
+                assert!(chronology.contains(&page), "{volume}年表第{page}页");
+            }
+        }
+    }
+
+    #[test]
     fn civics_textbook_lessons_offer_exercises_on_the_correct_printed_pages() {
         let graph = Catalog::embedded().unwrap();
         let books: &[(u8, &str, &str, usize, &[usize])] = &[
