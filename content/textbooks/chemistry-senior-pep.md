@@ -11,7 +11,7 @@
 | [选择性必修3 有机化学基础](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=4) | 15 | 38 | 36 | 5 | 3 |
 | **合计** | **60** | **181** | **165** | **20** | **18** |
 
-目录另列的 20 处「整理与提升」均已配章末选练。18 项实验活动及书末附录仍需逐项核对。实验的课堂观察与表现记录另有入口。 [化学实验及项目记录](../practice/chemistry-experiments.md)
+目录另列的 20 处「整理与提升」均已配章末选练。18 项实验活动、16 项附录和 5 张卷末周期表已有按页选练入口。实验的课堂观察与表现记录另有入口。 [化学实验及项目记录](../practice/chemistry-experiments.md)
 
 ## 五册章末整理与提升
 
@@ -41,6 +41,76 @@
 | 选择性必修3 有机化学基础 | 第五章 合成高分子 | [用链端和小分子账核查聚合类型（第 152 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=157) |
 
 晶体题给出两种纯晶体在固态、熔融时的导电记录。学生还需结合粒子结构解释载流子。绿色化学题使用等量合格产品，分别计算副产物的生成量、收集量和排放量。两题的观测数据均为课堂模拟。
+
+## 实验活动与书末资料
+
+五册的 18 项实验活动现有 23 组书面练习。16 项附录与 5 张卷末周期表共配 22 组。选择教材、册次和实验或附录名，可按活动名进入基础题和迁移题。45 组共 90 道不同的题，其中 42 道新编。连同逐节和章末题组，五册合计 246 项活动、457 道去重题。
+
+教材提供实验目标、图表和题目依据。练习中的模拟读数在题内给出，例如先算两次滴定各自的初末读数差，再求平均。现场操作和个人分工仍由教师记录。 [化学实验与项目现场记录](../practice/chemistry-experiments.md)
+
+### 必修第一册的实验与附录
+
+| 教材栏目 | 活动原页 |
+| --- | --- |
+| 实验活动 1 配制一定物质的量浓度的溶液 | [用转移记录与定容刻度判断配制偏差（第 65 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=70)；[用实际转入的溶质量核算定容后的浓度（第 66 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=71) |
+| 实验活动 2 铁及其化合物的性质 | [比较同批铁样的起点、终点和空白（第 90 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=95) |
+| 实验活动 3 同周期、同主族元素性质的递变 | [按周期或主族统一比较条件（第 122 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=127) |
+| 附录 I 实验室突发事件的应对措施和常见废弃物的处理方法 | [核对废弃物分类交接的证据（第 123 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=128) |
+| 附录 II 一些化学品安全使用标识 | [从标识栏区分危险类别与运输用标识（第 124 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=129)；[分开记录明示危险与运输栏缺项（第 125 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=130) |
+| 附录 III 名词索引 | [从索引找到物质的量并明确计数对象（第 126 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=131)，回查正文[第 53 页](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=58)、[第 57 页](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=62) |
+| 附录 IV 部分酸、碱和盐的溶解性表(室温) | [分辨室温溶解性表的“难”“微”和横线（第 127 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=132) |
+| 附录 V 一些常见元素中英文名称对照表 | [按英文名核对元素符号的大小写（第 128 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=133) |
+| 附录 VI 相对原子质量表 | [根据脚注区分质量数与丰度区间（第 129 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=134) |
+| 卷末附表 元素周期表 | [从卷末图版读取原子序数与位置（PDF 第 138 页）](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=138) |
+
+### 必修第二册的实验与附录
+
+| 教材栏目 | 活动原页 |
+| --- | --- |
+| 实验活动 4 用化学沉淀法去除粗盐中的杂质离子 | [追踪粗盐杂质与滤液中剩余离子（第 29 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=34) |
+| 实验活动 5 不同价态含硫物质的转化 | [用样品编号和产物证据判定硫价态变化（第 30 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=35) |
+| 实验活动 6 化学能转化成电能 | [区分外电路电流与识别电极产物的证据（第 56 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=61) |
+| 实验活动 7 化学反应速率的影响因素 | [在共同计时起点和终点下比较速率（第 57 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=62)；[由相同终点的成对计时比较重复实验（第 58 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=63) |
+| 实验活动 8 搭建球棍模型认识有机化合物分子结构的特点 | [用多个观察方向检验球棍模型的空间结构（第 95 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=100) |
+| 实验活动 9 乙醇、乙酸的主要性质 | [用匹配对照区分乙醇与乙酸的性质记录（第 96 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=101) |
+| 附录 I 名词索引 | [用索引回查同分异构体并检查原子连接（第 126 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=131)，回查正文[第 63 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=68) |
+| 附录 II 部分酸、碱和盐的溶解性表(室温) | [在同一温度下比较两种盐的表格位置（第 127 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=132) |
+| 附录 III 一些常见元素中英文名称对照表 | [用双语表查证名称与符号的对应（第 128 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=133) |
+| 附录 IV 相对原子质量表 | [解释相对原子质量末位括号的不确定度（第 129 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=134) |
+| 卷末附表 元素周期表 | [用同一周期或同一主族约束原子半径比较（PDF 第 138 页）](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=138) |
+
+### 选择性必修1 化学反应原理的实验与附录
+
+| 教材栏目 | 活动原页 |
+| --- | --- |
+| 实验活动 1 探究影响化学平衡移动的因素 | [用独立观测和对照判断平衡移动（第 55 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=60) |
+| 实验活动 2 强酸与强碱的中和滴定 | [把滴定的计量点、指示终点与有效复测区分开（第 91 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=96)；[从各次初末刻度求交付体积（第 92 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=97)；[由取样体积与 pH 记录定位突跃区间（第 93 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=98) |
+| 实验活动 3 盐类水解的应用 | [从澄清和对照记录判别盐类水解的应用（第 94 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=99) |
+| 实验活动 4 简单的电镀实验 | [区分镀层组成、覆盖范围与工件质量（第 122 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=127) |
+| 实验活动 5 制作简单的燃料电池 | [用带负载记录判断电池是否向外供能（第 123 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=128) |
+| 附录 I 某些物质的燃烧热(25°C,101kPa) | [按表列物态和每摩尔口径换算放热量（第 124 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=129) |
+| 附录 II 某些弱电解质的电离常数(25°C) | [按同一温度与电离级数读常数表（第 125 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=130) |
+| 附录 III 常见难溶电解质的溶度积常数(25°C) | [结合固体化学式解释同温溶度积（第 126 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=131) |
+| 附录 IV 名词索引 | [回查浓度商与平衡常数并区分瞬时值（第 127 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=132)，回查正文[第 34 页](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=39) |
+| 卷末附表 元素周期表 | [从同一主族的表格位置检验外围电子规律（PDF 第 138 页）](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=138) |
+
+### 选择性必修2 物质结构与性质的实验与附录
+
+| 教材栏目 | 活动原页 |
+| --- | --- |
+| 实验活动 简单配合物的形成 | [用独立参比区分配合物信号和原液颜色（第 104 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=107) |
+| 附录 名词索引 | [按索引回查氢键并核对供体与受体（第 105 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=108)，回查正文[第 56 页](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=59)、[第 57 页](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=60) |
+| 卷末附表 元素周期表 | [结合周期表位置与分区核对电子排布（PDF 第 114 页）](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=114) |
+
+### 选择性必修3 有机化学基础的实验与附录
+
+| 教材栏目 | 活动原页 |
+| --- | --- |
+| 实验活动 1 乙酸乙酯的制备与性质 | [区分产物身份、收集量与回收比例（第 98 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=103) |
+| 实验活动 2 有机化合物中常见官能团的检验 | [核对官能团检验的阳性参比和干扰（第 99 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=104)；[依据候选物对照表识别未能排除的解释（第 100 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=105) |
+| 实验活动 3 糖类的性质 | [用原样、处理后样品与空白比较糖类性质（第 130 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=135) |
+| 附录 名词索引 | [从名词索引回查两类聚合并核对小分子账（第 154 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=159)，回查正文[第 132 页](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=137)、[第 133 页](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=138) |
+| 卷末附表 元素周期表 | [区分表中每种元素的相对原子质量与分子总量（PDF 第 162 页）](https://jks-ai.bdfz.net/pdf/c561d8ee-7c06-4cb1-9a4d-e34036f02d53#page=162) |
 
 ## 必修第一册
 

@@ -535,6 +535,27 @@ mod tests {
     }
 
     #[test]
+    fn cobalt_symbol_keeps_its_case_in_the_bilingual_element_table() {
+        let graph = Catalog::embedded().unwrap();
+        let topic = &graph.topics["chemistry.cross-check-element-symbol-capitalization-against-bilingual-element-names"];
+        let entry = topic
+            .editions
+            .iter()
+            .find(|entry| {
+                entry.volume == "必修第一册"
+                    && entry
+                        .unit
+                        .as_deref()
+                        .is_some_and(|unit| unit.contains("中英文名称对照表"))
+            })
+            .unwrap();
+        let question = &graph.questions[&entry.diagnostic_questions[0]];
+        assert!(grade(question, "Co").unwrap());
+        assert!(!grade(question, "CO").unwrap());
+        assert!(!grade(question, "co").unwrap());
+    }
+
+    #[test]
     fn writing_a_date_can_require_correct_capitalization() {
         let graph = Catalog::embedded().unwrap();
         let question = &graph.questions["english.write-a-greeting-card-fit-occasion-and-reader.write-the-capitals-in-a-card-date"];
