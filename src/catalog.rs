@@ -2141,6 +2141,13 @@ mod tests {
                 ),
                 191,
             ),
+            (
+                "数学",
+                "人教版（2022课标）",
+                "二年级上册",
+                Images("8cfc5a2a-425c-4b9a-a97c-e78d4a4c1e3a.t/zh-CN/1787023026468"),
+                37,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],

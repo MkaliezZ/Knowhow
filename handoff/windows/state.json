@@ -16977,8 +16977,102 @@
       "clippy": true
     }
   },
+  "grade_two_upper_math_original_pages_and_next_volume_scope": {
+    "recorded_on": "2026-12-09",
+    "topics": 23908,
+    "diagnostic_questions": 129291,
+    "links": 33519,
+    "cross_subject_links": 5180,
+    "weakly_connected_components": 1,
+    "isolated_topics": 0,
+    "book": {
+      "edition": "人教版（2022课标）",
+      "volume": "二年级上册",
+      "resource": "8cfc5a2a-425c-4b9a-a97c-e78d4a4c1e3a",
+      "registered": 37,
+      "previously_registered": 27,
+      "reused_from_other_books": 4,
+      "new_topics": [
+        "math.count-kinds-that-can-supply-a-matching-pair",
+        "math.count-a-partly-filled-last-group-by-adding-occupants-or-removing-empty-places",
+        "math.translate-between-single-foot-advances-and-paired-steps-in-a-labeled-diagram",
+        "math.recover-a-two-digit-dividend-after-its-digits-were-reversed",
+        "math.restore-a-multiplication-table-fragment-from-neighboring-product-differences",
+        "math.compare-whole-pack-costs-for-an-exact-requested-number-of-items"
+      ],
+      "questions": 24,
+      "activities": 42,
+      "pages": 35,
+      "chapter_activities": {
+        "1～6的表内乘法": 6,
+        "分类与整理": 9,
+        "1～6的表内除法": 3,
+        "厘米和米": 7,
+        "校园小导游": 3,
+        "身体上的尺子": 3,
+        "7～9的表内乘、除法": 6,
+        "复习与关联": 5
+      },
+      "links": 9,
+      "cross": 2
+    },
+    "nine_priority": {
+      "registered": 7973,
+      "paired": 7613,
+      "remaining": {
+        "英语": 0,
+        "数学": 114,
+        "语文": 0,
+        "物理": 0,
+        "化学": 25,
+        "生物": 43,
+        "历史": 0,
+        "地理": 178,
+        "道德与法治": 0
+      }
+    },
+    "other_ordinary_without_pair": 2319,
+    "next_math": {
+      "volume": "六年级下册",
+      "resource": "8e650f4c-e616-4699-ac0a-4911b22e2f2e",
+      "legacy_edition_topics": 29,
+      "edition_2011_topics": 5,
+      "distinct_topics": 34,
+      "all_edition_gaps": 19
+    },
+    "marine_geography": {
+      "registered_topics": 24,
+      "printed_page_images": 23,
+      "book_placements": 26,
+      "represented_sections": 12,
+      "book_sections": 16,
+      "missing_sections": [
+        "地球上的海与洋",
+        "人类对海洋的探索与认识",
+        "厄尔尼诺和拉尼娜现象",
+        "海洋空间的开发利用"
+      ],
+      "contents": "https://www.dljs.net/dlkb/430/"
+    },
+    "checks": {
+      "activities_resumed_after_restart": 42,
+      "activity_http_requests": 493,
+      "graded_browser_answers": 84,
+      "nine_priority_http": 47,
+      "other_eight_http": 50,
+      "rust_release_tests_passed": 184,
+      "coverage_enforced": true,
+      "fmt": true,
+      "clippy": true,
+      "older_math_rechecked_on_same_binary": {
+        "activities_resumed_after_restart": 211,
+        "graded_browser_answers": 422,
+        "activity_http_requests": 2358
+      }
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科中 7,589／7,967 个在库点已有同页基础题和迁移题。余 378 个，地理 178、数学 132、生物 43、化学 25。旧版九上数学的 191 个在库点已能按本版选练。接续现行人教二上数学、实验教材《海洋地理》、化学实验数据判读及生物现实生活应用，再按课程清单补未登记知识与关系。其他小语种最后开发。",
+    "subject": "九门优先学科中 7,613／7,973 个在库点已有同页基础题和迁移题。余 360 个，地理 178、数学 114、生物 43、化学 25。继续核对《海洋地理》24 个在库点和 4 个未建入口的节次。旧版六下数学两个名称指向同一原书，共 34 个待配点。另有化学实验数据判读、生物现实生活应用等待补内容。现行二上数学 37 点和旧版九上数学 191 点已配齐本册题组。按课程及教材清单补未登记知识与关系，其他小语种最后开发。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

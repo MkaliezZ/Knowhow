@@ -4241,7 +4241,9 @@
         "math.select-an-equal-group-plan-by-testing-two-limits-on-table-fact-candidates",
         "math.bound-the-dividend-when-quotient-and-divisor-are-known-but-remainder-is-hidden",
         "math.find-the-fewest-items-to-complete-the-next-group-from-a-nonzero-remainder",
-        "math.infer-possible-divisors-from-a-total-and-its-remainder"
+        "math.infer-possible-divisors-from-a-total-and-its-remainder",
+        "math.count-a-partly-filled-last-group-by-adding-occupants-or-removing-empty-places",
+        "math.recover-a-two-digit-dividend-after-its-digits-were-reversed"
       ],
       "questions": [
         "math.multiplication-fact-from-neighboring-group.q1",
@@ -4256,7 +4258,11 @@
         "math.find-the-fewest-items-to-complete-the-next-group-from-a-nonzero-remainder.q2",
         "math.find-the-fewest-items-to-complete-the-next-group-from-a-nonzero-remainder.q3",
         "math.infer-possible-divisors-from-a-total-and-its-remainder.basic",
-        "math.infer-possible-divisors-from-a-total-and-its-remainder.transfer"
+        "math.infer-possible-divisors-from-a-total-and-its-remainder.transfer",
+        "math.count-a-partly-filled-last-group-by-adding-occupants-or-removing-empty-places.basic",
+        "math.count-a-partly-filled-last-group-by-adding-occupants-or-removing-empty-places.transfer",
+        "math.recover-a-two-digit-dividend-after-its-digits-were-reversed.basic",
+        "math.recover-a-two-digit-dividend-after-its-digits-were-reversed.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -4329,7 +4335,8 @@
         "math.stop-repeated-equal-packing-when-too-few-items-remain",
         "math.count-a-final-partial-trip-when-every-item-must-be-moved",
         "math.combine-two-whole-container-sizes-for-an-exact-total",
-        "math.recompute-an-age-multiple-when-both-ages-change"
+        "math.recompute-an-age-multiple-when-both-ages-change",
+        "math.compare-whole-pack-costs-for-an-exact-requested-number-of-items"
       ],
       "questions": [
         "math.additive-comparison-reference-unknown.q1",
@@ -4349,7 +4356,9 @@
         "math.combine-two-whole-container-sizes-for-an-exact-total.basic",
         "math.combine-two-whole-container-sizes-for-an-exact-total.transfer",
         "math.recompute-an-age-multiple-when-both-ages-change.basic",
-        "math.recompute-an-age-multiple-when-both-ages-change.transfer"
+        "math.recompute-an-age-multiple-when-both-ages-change.transfer",
+        "math.compare-whole-pack-costs-for-an-exact-requested-number-of-items.basic",
+        "math.compare-whole-pack-costs-for-an-exact-requested-number-of-items.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -4364,7 +4373,8 @@
         "math.additive-growth-constant-increment",
         "math.use-an-unchanged-number-of-groups-to-derive-how-total-changes",
         "math.use-fixed-ten-column-grid-to-find-adjacent-number-patterns",
-        "math.infer-extra-weekdays-from-full-weeks-and-leftover-days"
+        "math.infer-extra-weekdays-from-full-weeks-and-leftover-days",
+        "math.restore-a-multiplication-table-fragment-from-neighboring-product-differences"
       ],
       "questions": [
         "math.repeating-pattern-smallest-whole-block.q1",
@@ -4379,7 +4389,9 @@
         "math.additive-growth-constant-increment.q3",
         "math.additive-growth-constant-increment.q4",
         "math.infer-extra-weekdays-from-full-weeks-and-leftover-days.basic",
-        "math.infer-extra-weekdays-from-full-weeks-and-leftover-days.transfer"
+        "math.infer-extra-weekdays-from-full-weeks-and-leftover-days.transfer",
+        "math.restore-a-multiplication-table-fragment-from-neighboring-product-differences.basic",
+        "math.restore-a-multiplication-table-fragment-from-neighboring-product-differences.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -4540,7 +4552,8 @@
         "math.tally-every-item-write-once",
         "math.read-count-table-intersection",
         "math.one-choice-survey-total-versus-marks",
-        "math.audit-category-labels-against-each-object-when-all-totals-match"
+        "math.audit-category-labels-against-each-object-when-all-totals-match",
+        "math.count-kinds-that-can-supply-a-matching-pair"
       ],
       "questions": [
         "math.classification-two-level-count-check.q1",
@@ -4566,10 +4579,13 @@
         "math.one-choice-survey-total-versus-marks.q4",
         "math.audit-category-labels-against-each-object-when-all-totals-match.q2",
         "math.audit-category-labels-against-each-object-when-all-totals-match.q4",
-        "math.tally-every-item-write-once.q5"
+        "math.tally-every-item-write-once.q5",
+        "math.count-kinds-that-can-supply-a-matching-pair.basic",
+        "math.count-kinds-that-can-supply-a-matching-pair.transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -4716,7 +4732,8 @@
         "math.length-estimate-unit-using-benchmark",
         "math.length-compare-varying-informal-units",
         "math.length-transfer-marked-strip",
-        "math.calibrate-a-body-based-length-unit-before-estimating-another-object"
+        "math.calibrate-a-body-based-length-unit-before-estimating-another-object",
+        "math.translate-between-single-foot-advances-and-paired-steps-in-a-labeled-diagram"
       ],
       "questions": [
         "math.length-estimate-unit-using-benchmark.q1",
@@ -4728,10 +4745,13 @@
         "math.calibrate-a-body-based-length-unit-before-estimating-another-object.q1",
         "math.calibrate-a-body-based-length-unit-before-estimating-another-object.q3",
         "math.length-estimate-unit-using-benchmark.q4",
-        "math.length-compare-varying-informal-units.q4"
+        "math.length-compare-varying-informal-units.q4",
+        "math.translate-between-single-foot-advances-and-paired-steps-in-a-labeled-diagram.basic",
+        "math.translate-between-single-foot-advances-and-paired-steps-in-a-labeled-diagram.transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
