@@ -16323,8 +16323,89 @@
       }
     }
   },
+  "grade_three_upper_math_and_senior_required_english_one": {
+    "topics": 23868,
+    "diagnostic_questions": 129109,
+    "links": 33454,
+    "cross_subject_links": 5160,
+    "weakly_connected_components": 1,
+    "recorded_on": "2026-12-09",
+    "edition_books": {
+      "math": {
+        "subject": "数学",
+        "platform_id": "33c8d495-9862-4e19-aab9-61d2af08608a",
+        "edition": "人教版（2022课标）",
+        "volume": "三年级上册",
+        "registered": 47,
+        "new_topics": 7,
+        "questions": 20,
+        "activities": 47,
+        "links": 13,
+        "cross_subject_links": 3,
+        "guide": "content/textbooks/math-primary-pep-three-upper.md",
+        "new_topic_ids": [
+          "math.track-face-adjacency-when-opening-and-refolding-a-box",
+          "math.compare-two-whole-group-counts-using-the-same-group-size",
+          "math.calibrate-personal-pace-before-estimating-a-walking-distance",
+          "math.weigh-a-counted-batch-before-estimating-one-light-object",
+          "math.keep-an-assigned-student-id-stable-when-grade-level-changes",
+          "math.compare-a-connecting-route-with-a-direct-route-between-the-same-places",
+          "math.join-different-unit-fractions-across-a-common-whole-fraction-wall"
+        ],
+        "original_page_images_checked": 39,
+        "printed_to_platform_page_offset": 5
+      },
+      "english": {
+        "subject": "英语",
+        "platform_id": "8e62f140-1990-411e-8831-59a69bb53c1d",
+        "edition": "人教版高中英语（2019年版）",
+        "volume": "必修第一册",
+        "registered": 60,
+        "new_topics": 2,
+        "questions": 27,
+        "activities": 25,
+        "links": 3,
+        "cross_subject_links": 2,
+        "guide": "content/textbooks/english-senior-pep-required-first-activities.md",
+        "new_topic_ids": [
+          "english.read-never-without-as-a-presence-claim-in-a-personal-profile",
+          "english.separate-text-statement-supported-inference-and-reader-experience"
+        ],
+        "original_page_images_checked": 20,
+        "printed_to_platform_page_offset": 7
+      }
+    },
+    "nine_priority": {
+      "registered": 7933,
+      "paired": 7470,
+      "remaining": {
+        "英语": 0,
+        "数学": 181,
+        "语文": 0,
+        "物理": 28,
+        "化学": 25,
+        "生物": 49,
+        "历史": 0,
+        "地理": 180,
+        "道德与法治": 0
+      }
+    },
+    "other_ordinary_without_pair": 2319,
+    "isolated_topics": 0,
+    "checks": {
+      "rust_release_tests_passed": 181,
+      "fmt": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "http_requests": 851,
+      "activities_resumed_after_restart": 72,
+      "graded_browser_answers": 144,
+      "nine_priority_http": 47,
+      "other_ordinary_http": 50
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科的 7,924 个在库点中，7,436 个已有同一原页的基础与迁移题。剩余 488 个，分为数学 206、地理 180、生物 49、物理 28、化学 25。接续三上数学、高中物理选择性必修第一册、生物《分子与细胞》、地理《自然地理基础》、英语必修第一册、四下语文和九上道德与法治。化学先补选修课标实验数据的判读。继续对照教材寻找尚未入库的知识点，其他小语种后置。",
+    "subject": "九门优先学科 7,933 个在库点中 7,470 个已有同页基础和迁移题。尚缺 463 个，数学 181、地理 180、生物 49、物理 28、化学 25。接续二下数学、物理选择性必修第一册、英语必修第二册、四下语文、九上道德与法治、化学选修课标的实验数据判读、生物《分子与细胞》、地理《自然地理基础》。按教材继续查找未登记内容，其他小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

@@ -14,6 +14,8 @@
 
 ## 必修第一册
 
+全册 60 个已登记知识点均有本册原页基础题和迁移题。第 8 页和第 39 页另有针对具体语句及阅读方法的练习。 [知识点补充选练](english-senior-pep-required-first-activities.md)
+
 103 处栏目关联 37 个知识点、213 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e62f140-1990-411e-8831-59a69bb53c1d&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/5.jpg) · [人教社配套录音说明](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978063.shtml)
 
 ### Welcome Unit

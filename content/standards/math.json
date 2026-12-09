@@ -4809,7 +4809,8 @@
         "math.scale-decimal-by-ten-using-place-value-units",
         "math.estimate-decimal-sum-or-difference-with-one-sided-tenths-bounds",
         "math.reconcile-equal-parts-with-a-change-in-grouping-of-one-whole",
-        "math.find-which-tenths-mark-is-permitted-between-two-measured-decimals"
+        "math.find-which-tenths-mark-is-permitted-between-two-measured-decimals",
+        "math.join-different-unit-fractions-across-a-common-whole-fraction-wall"
       ],
       "questions": [
         "math.decimal-tenths-hundredths-same-unit.q1",
@@ -4865,7 +4866,9 @@
         "math.fraction-unit.q3",
         "math.fraction-unit.q4",
         "math.decimal-place-alignment.q3",
-        "math.decimal-place-alignment.q4"
+        "math.decimal-place-alignment.q4",
+        "math.join-different-unit-fractions-across-a-common-whole-fraction-wall.basic",
+        "math.join-different-unit-fractions-across-a-common-whole-fraction-wall.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -4952,7 +4955,8 @@
       "topics": [
         "math.structured-code-read-fields-preserve-width",
         "math.design-fixed-width-record-identifiers-that-distinguish-all-items-within-a-room",
-        "math.verify-a-code-against-field-ranges-and-the-original-item-record"
+        "math.verify-a-code-against-field-ranges-and-the-original-item-record",
+        "math.keep-an-assigned-student-id-stable-when-grade-level-changes"
       ],
       "questions": [
         "math.structured-code-read-fields-preserve-width.q1",
@@ -4963,7 +4967,9 @@
         "math.design-fixed-width-record-identifiers-that-distinguish-all-items-within-a-room.q3",
         "math.verify-a-code-against-field-ranges-and-the-original-item-record.q1",
         "math.verify-a-code-against-field-ranges-and-the-original-item-record.q3",
-        "math.verify-a-code-against-field-ranges-and-the-original-item-record.q4"
+        "math.verify-a-code-against-field-ranges-and-the-original-item-record.q4",
+        "math.keep-an-assigned-student-id-stable-when-grade-level-changes.basic",
+        "math.keep-an-assigned-student-id-stable-when-grade-level-changes.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5042,7 +5048,8 @@
         "math.recover-a-road-segment-length-from-two-mileage-markers-on-the-same-chain",
         "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified",
         "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row",
-        "math.bundle-shared-portions-before-checking-person-and-item-totals"
+        "math.bundle-shared-portions-before-checking-person-and-item-totals",
+        "math.compare-a-connecting-route-with-a-direct-route-between-the-same-places"
       ],
       "questions": [
         "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total.q1",
@@ -5066,7 +5073,9 @@
         "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row.basic",
         "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row.transfer",
         "math.bundle-shared-portions-before-checking-person-and-item-totals.basic",
-        "math.bundle-shared-portions-before-checking-person-and-item-totals.transfer"
+        "math.bundle-shared-portions-before-checking-person-and-item-totals.transfer",
+        "math.compare-a-connecting-route-with-a-direct-route-between-the-same-places.basic",
+        "math.compare-a-connecting-route-with-a-direct-route-between-the-same-places.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5101,7 +5110,8 @@
         "math.division-remainder",
         "math.navigate-monthly-calendar-rows-using-seven-day-weekday-offsets",
         "math.sequence-gap-count-vs-mark-count-endpoints",
-        "math.check-integer-feasibility-in-a-two-type-total-with-endpoint-and-step"
+        "math.check-integer-feasibility-in-a-two-type-total-with-endpoint-and-step",
+        "math.compare-two-whole-group-counts-using-the-same-group-size"
       ],
       "questions": [
         "math.division-remainder.q1",
@@ -5121,7 +5131,9 @@
         "math.division-remainder.q5",
         "math.division-remainder.q6",
         "math.sequence-gap-count-vs-mark-count-endpoints.one-lower-page-basic",
-        "math.division-remainder.four-upper-basic"
+        "math.division-remainder.four-upper-basic",
+        "math.compare-two-whole-group-counts-using-the-same-group-size.basic",
+        "math.compare-two-whole-group-counts-using-the-same-group-size.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5240,7 +5252,8 @@
         "math.convert-area-units",
         "math.area-unit-scale-choose-square-measure",
         "math.extend-a-short-ruler-measurement-by-marking-each-contiguous-segment",
-        "math.measure-one-surface-with-nonoverlapping-units-and-detect-double-coverage"
+        "math.measure-one-surface-with-nonoverlapping-units-and-detect-double-coverage",
+        "math.calibrate-personal-pace-before-estimating-a-walking-distance"
       ],
       "questions": [
         "math.length-mm-dm-km-scale-selection.q1",
@@ -5258,10 +5271,13 @@
         "math.convert-area-units.q1",
         "math.measure-one-surface-with-nonoverlapping-units-and-detect-double-coverage.q1",
         "math.extend-a-short-ruler-measurement-by-marking-each-contiguous-segment.q4",
-        "math.convert-area-units.q4"
+        "math.convert-area-units.q4",
+        "math.calibrate-personal-pace-before-estimating-a-walking-distance.basic",
+        "math.calibrate-personal-pace-before-estimating-a-walking-distance.transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -5385,7 +5401,8 @@
         "math.infer-view-ambiguity-request-second-view",
         "math.perimeter-area-separate-under-fixed-boundary",
         "math.area-unit-scale-choose-square-measure",
-        "math.recognize-edge-connected-four-square-puzzles-under-turns"
+        "math.recognize-edge-connected-four-square-puzzles-under-turns",
+        "math.track-face-adjacency-when-opening-and-refolding-a-box"
       ],
       "questions": [
         "math.infer-view-ambiguity-request-second-view.q1",
@@ -5397,7 +5414,9 @@
         "math.area-unit-scale-choose-square-measure.q1",
         "math.infer-view-ambiguity-request-second-view.q2",
         "math.recognize-edge-connected-four-square-puzzles-under-turns.basic",
-        "math.recognize-edge-connected-four-square-puzzles-under-turns.transfer"
+        "math.recognize-edge-connected-four-square-puzzles-under-turns.transfer",
+        "math.track-face-adjacency-when-opening-and-refolding-a-box.basic",
+        "math.track-face-adjacency-when-opening-and-refolding-a-box.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5655,7 +5674,8 @@
         "math.mass-g-kg-tonne-choose-convert",
         "math.equal-quantity-replacement-weigh-in-parts",
         "math.check-that-a-shared-displacement-mark-justifies-equal-replacement",
-        "math.mass-container-difference-net"
+        "math.mass-container-difference-net",
+        "math.weigh-a-counted-batch-before-estimating-one-light-object"
       ],
       "questions": [
         "math.mass-g-kg-tonne-choose-convert.q1",
@@ -5675,7 +5695,9 @@
         "math.equal-quantity-replacement-weigh-in-parts.q4",
         "math.check-that-a-shared-displacement-mark-justifies-equal-replacement.q2",
         "math.check-that-a-shared-displacement-mark-justifies-equal-replacement.q3",
-        "math.equal-quantity-replacement-weigh-in-parts.q6"
+        "math.equal-quantity-replacement-weigh-in-parts.q6",
+        "math.weigh-a-counted-batch-before-estimating-one-light-object.basic",
+        "math.weigh-a-counted-batch-before-estimating-one-light-object.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
