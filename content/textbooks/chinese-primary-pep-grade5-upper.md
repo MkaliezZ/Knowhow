@@ -163,3 +163,18 @@
 | 词语表 | [120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/125.jpg) · [121](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/126.jpg) · [122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/127.jpg) | 213 个词逐项配释义辨析和新语境选词练习。 |
 
 接口 `GET /api/practice/chinese-primary-pep-grade5-upper` 返回 `recognition_practice`、`writing_practice`、`word_practice` 和 `writing_observation`。把条目的 `section` 用作 `scope.unit`，例如「多音 · 冠」「写字 · 舅」和「词语 · 不卑不亢」，并沿用五年级上册的年级和教材筛选。
+
+## 本册知识点补充选练
+
+五年级上册登记的 52 个知识点均有本册原页和一组基础、迁移题。下表列出此次补齐的 8 个入口。学生可先从海力布的故事练习转述，也可用同一页的荐书任务比较小说片段与科普解释各能支持什么理由。
+
+| 印刷页 | 知识点 | 学习任务 |
+| --- | --- | --- |
+| [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/14.jpg) | 归纳讨论的共识和仍待决定的问题 | 把小组提案与全班表决结果分开，归纳已达成的共识与待议事项。 |
+| [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/41.jpg) | 转述时保留原指令中的限制条件 | 围绕海力布的劝迁情节，在转述中保留当晚行动的要求。 |
+| [第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/50.jpg) | 转换人称时保持说话人和指向一致 | 用民间故事角色的口吻讲述时，检查我、你、他分别指谁。 |
+| [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/68.jpg) | 比较近义词在程度和场合上的差异 | 比较意思接近的词，把评价色彩、语气和具体情境对应起来。 |
+| [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/116.jpg) | 按书的类型给推荐理由选证据 | 为故事书选能说明人物或情节的片段，为科普书选能说明问题或讲解方法的内容。 |
+| [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/116.jpg) | 读完一本书后介绍一个具体片段 | 以可指出的书中情节、引文或内容来说明推荐的理由。 |
+| [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/118.jpg) | 区分并列词语的顿号与分句之间的逗号 | 结合人名列举的顿号，区别并列词语与完整分句的停顿。 |
+| [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/118.jpg) | 根据表达动作区分比喻和拟人 | 从把书比作其他事物的写话任务出发，说明喻体与本体的相似处。 |

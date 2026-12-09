@@ -155,3 +155,44 @@
 介绍植物时，学生用不同日期的同一株照片或观察图标注部位，按先后说明可看到的变化。茶文化题分别考查加工与待客做法，以及带日期的记录能说明的范围。[联合国教科文组织非遗资料](https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884)
 
 自然公园任务可用一张虚构预报和一份游览表。听者检查哪一组、哪个时段和哪处停留需要变更。阅读三江源介绍时，分清河流发源和经过，并找出支撑水源地称呼的地理信息。[国家林草局三江源资料](https://www.forestry.gov.cn/c/www/wmdgjgy/370348.jhtml)
+
+## 本册知识点补充选练
+
+五年级上册登记的 85 个知识点均有本册原页和一组基础、迁移题。下表列出此次补齐的 34 个入口。18 道听辨题沿用对应录音。涉及食谱、周末活动和人物介绍的迁移题在题干中给出新增情境或数据。
+
+| 印刷页 | 知识点 | 学习任务 |
+| --- | --- | --- |
+| [第 3 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/8.jpg) | 从问句结构区分“人怎么样”和“喜欢什么” | 在同伴介绍中判断问题要的是特点还是喜好，再选能回答它的信息。 |
+| [第 5 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/10.jpg) | 利用比较级比较两个对象 | 利用人物特点词汇做比较级拓展；比较所需的两份测量值由题目给出。 |
+| [第 5 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/10.jpg) | 用材料描述同伴的一次做法并区分它与对人的评价 | 从画面和人物做过的事提取依据，避免把一次表现说成一贯特征。 |
+| [第 6 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/11.jpg) | 用熟词中的 ai 和 ay 拼读换了开头的单音节词 | 用 ai、ay 例词的录音核对共同元音，同时辨别开头与词尾。 |
+| [第 9 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/14.jpg) | 用熟悉经历和已有英语完成一个新任务 | 由才艺活动的介绍图，把会说的能力表达用到新人物或新节目。 |
+| [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/16.jpg) | 在朋友介绍中用同一方面和尺度比较两个人 | 用介绍相册中同一栏的信息比较同伴，信息不足时说明还要查什么。 |
+| [第 13 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/18.jpg) | 按场合回应感谢或道歉 | 联系故事末尾同伴对帮助的致谢，选择与致谢或道歉匹配的回应。 |
+| [第 15 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/20.jpg) | 让手势、目光或动作与英语口头说明互相配合 | 在猜感受的活动中让表情与英语说明一致，并向听者核对。 |
+| [第 18 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/23.jpg) | 用听到的元音核对 ee、ea 熟词的两个读音组 | 听 ee 和 ea 例词，将实际元音相同的词归组。 |
+| [第 23 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/28.jpg) | 用有类别和层次的图表整理学过的英语表达 | 按感受手册的不同栏目分开填写触发事情、反应和可行办法。 |
+| [第 27 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/32.jpg) | 用现在进行时描述正在发生的动作 | 开篇看图提问人物此刻的动作，将观察到的行为写成进行时。 |
+| [第 30 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/35.jpg) | 听读 ie 和 igh 熟词中的 /aɪ/ 并保留词尾辅音 | 听 ie、igh 的例词，再利用词尾辅音区分拼写。 |
+| [第 31 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/36.jpg) | 听家务对话时分清平时、眼下和之后的安排 | 听懂平时周末谁做哪项家务，再区分一次临时调整。 |
+| [第 32 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/37.jpg) | 一般现在时表达习惯 | 从周末安排表提取人物、动作和经常发生的时间，转述时改变动词形式。 |
+| [第 32 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/37.jpg) | 听家务对话时分清平时、眼下和之后的安排 | 从周末安排表转入两段录音，把平时的分工与眼下的一次调整分开。 |
+| [第 34 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/39.jpg) | 用有类别和层次的图表整理学过的英语表达 | 按上课与周末活动给短语分栏，遇到不能归入旧栏的材料就检查分类标准。 |
+| [第 39 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/44.jpg) | 把频率副词放在合适位置 | 由日常习惯问答练习频率副词在实义动词和 be 前后的不同位置。 |
+| [第 42 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/47.jpg) | 听读 oa 和部分 ow 熟词中的 /oʊ/ 或 /əʊ/ | 比较所听 oa 与 ow 例词中的共同元音，并保留不同的辅音。 |
+| [第 51 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/56.jpg) | 按口味、口感和温度用英语说明食物差别 | 在食物喜好交流中区分味道和口感；具体描述见题目中的食物卡。 |
+| [第 52 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/57.jpg) | 按英语食谱标出的份数同比例调整用量 | 从单人点餐表拓展到多人共餐的配方。食材用量与每份大小由练习另给。 |
+| [第 53 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/58.jpg) | 按名词可数性选择数量问法 | 根据菜单里的可数食物和不按个数计的饮品，拓展练习 how many 与 how much。 |
+| [第 54 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/59.jpg) | 用录音区分 oo 在 book 和 food 两组常用词中的元音 | 听 oo 在两组词中的读音，再将新词按实际元音归组。 |
+| [第 57 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/62.jpg) | 用英语食物说明核对相同名称下的配料差别 | 从莲的不同可食部位及用途拓展到配料卡；不同沙拉的配料以练习材料为准。 |
+| [第 58 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/63.jpg) | 区分 and 的并列要求和 or 的备选要求 | 从任务指令及种植季节的选择，分辨两项都要做和可选一项。 |
+| [第 60 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/65.jpg) | 从英语材料中分清食物的做法与交流证据 | 读茶的图文材料，依据明确的时间、地点或交往记录说明做法与交流。 |
+| [第 63 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/68.jpg) | 围绕家乡介绍的主句选出一致的地点和体验细节 | 挑选与自然景观介绍主句相符的地点及体验细节。 |
+| [第 66 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/71.jpg) | 对照 al、au、aw 熟词的实际元音和辅音 | 听 al、au、aw 例词，核对元音与相邻辅音。 |
+| [第 70 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/75.jpg) | 从英语自然观察表区分观察到零与缺失记录 | 由公园介绍及图文记录拓展到同一地的观察表，区别计数为零和未到访。 |
+| [第 74 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/79.jpg) | 用英语记录工作已完成的部分和下一位同伴要接手的任务 | 借助聚会筹备分工，把已经核对的事项和下一人要完成的事项分别写清。 |
+| [第 77 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/82.jpg) | 按社团活动海报的读者和用途选择表达格式 | 利用海报上的日期、时间、地点和活动栏，检查读者能否查到关键信息。 |
+| [第 77 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/82.jpg) | 用有类别和层次的图表整理学过的英语表达 | 听辨拼读宾果中的例词，再把相同元音的不同拼写归入对应栏。 |
+| [第 77 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/82.jpg) | 用简短英语回复邀请并确认需带物品和时间 | 从聚会海报的日期、时间、活动等信息出发，在题给邀请中核对回复期限及所带物品。 |
+| [第 77 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/82.jpg) | 读节庆材料辨认采用的历法并比较活动习俗 | 用海报写明的 1 月 1 日辨认公历日期；春节活动的历法与时间另按题给资料核对。 |
+| [第 83 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/88.jpg) | 找第一个不同字母确定词的字母序 | 按词表的字母顺序比较第一个不同字母，并处理一个词是另一个词开头的情况。 |

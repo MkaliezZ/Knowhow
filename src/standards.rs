@@ -5065,7 +5065,7 @@ const CHINESE_PRIMARY_GRADE5_UPPER: ChineseCompulsoryPepVolume = ChineseCompulso
     revision: "1787022984543",
     image_offset: 5,
     grade: 5,
-    topic_grades: [3, 6],
+    topic_grades: [2, 6],
     practice_tables: &[
         (
             ChinesePrimaryPracticeKind::Word,
@@ -5081,14 +5081,14 @@ const CHINESE_PRIMARY_GRADE5_UPPER: ChineseCompulsoryPepVolume = ChineseCompulso
         ),
     ],
     units: &[
-        ("第一单元", (1, 12), 12, "课文", 3),
+        ("第一单元", (1, 12), 13, "课文", 3),
         ("第二单元", (13, 32), 11, "课文", 4),
-        ("第三单元", (33, 50), 13, "课文", 3),
-        ("第四单元", (51, 64), 15, "课文", 4),
+        ("第三单元", (33, 50), 15, "课文", 3),
+        ("第四单元", (51, 64), 16, "课文", 4),
         ("第五单元", (65, 74), 8, "课文", 2),
         ("第六单元", (75, 90), 12, "课文", 3),
         ("第七单元", (91, 100), 12, "课文", 3),
-        ("第八单元", (101, 114), 12, "课文", 3),
+        ("第八单元", (101, 114), 16, "课文", 3),
         ("附表", (115, 122), 3, "附表", 3),
     ],
 };
@@ -8231,7 +8231,7 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         assert_eq!(
             chinese_primary_pep_textbooks(&graph).unwrap(),
-            [89, 93, 100, 102, 97, 104, 109, 96, 98, 96, 101, 100]
+            [89, 93, 100, 102, 97, 104, 109, 96, 106, 96, 101, 100]
         );
         let mut book: serde_json::Value =
             serde_json::from_str(CHINESE_PRIMARY_PEP_GRADE1_UPPER).unwrap();
