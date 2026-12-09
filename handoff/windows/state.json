@@ -16062,8 +16062,111 @@
       }
     ]
   },
+  "fourth_grade_math_term_review_and_optional_heads_and_feet": {
+    "topics": 23849,
+    "diagnostic_questions": 129021,
+    "links": 33416,
+    "cross_subject_links": 5151,
+    "weakly_connected_components": 1,
+    "recorded_on": "2026-12-09",
+    "isolated_topics": 0,
+    "nine_priority": {
+      "registered": 7914,
+      "paired": 7341,
+      "without_page_pair": 573,
+      "remaining_by_subject": {
+        "英语": 0,
+        "数学": 240,
+        "语文": 0,
+        "物理": 52,
+        "化学": 37,
+        "生物": 58,
+        "历史": 0,
+        "地理": 186,
+        "道德与法治": 0
+      }
+    },
+    "all_diagnostic_topics": {
+      "registered": 23785,
+      "paired": 20893,
+      "without_page_pair": 2892
+    },
+    "changes": {
+      "topics": 3,
+      "questions": 10,
+      "links": 6,
+      "cross": 0,
+      "sites": 5
+    },
+    "grade_four_upper": {
+      "edition": "人教版（2022课标）",
+      "volume": "四年级上册",
+      "official_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc",
+      "registered": 52,
+      "paired_activity_entries": 54,
+      "distinct_questions": 108,
+      "distinct_printed_pages": 46,
+      "activity_entries_by_unit": {
+        "万以上数的认识": 7,
+        "1亿有多大": 2,
+        "角的度量": 8,
+        "多位数乘两位数": 9,
+        "加法模型和乘法模型": 5,
+        "平行四边形和梯形": 8,
+        "条形统计图": 5,
+        "寻找宝藏": 5,
+        "复习与关联": 2,
+        "数学广角：鸡兔同笼（选学）": 3
+      },
+      "guide": "content/textbooks/math-primary-pep-four-upper.md",
+      "original_pdf_sha256": "b8c56400784534fc89ab2b7c6835d7ade229d158d88f13302c28b2c6c5b3b7e2",
+      "manifest_file_digest": "cfc3a8e055d3ad232bd46944b39afaaa-2",
+      "page_images": 127,
+      "closing_activities": [
+        {
+          "topic": "math.two-step-intermediate-quantity",
+          "printed_page": 110,
+          "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/115.jpg"
+        },
+        {
+          "topic": "math.locate-a-map-point-by-cross-checking-two-location-clues",
+          "printed_page": 113,
+          "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/118.jpg"
+        },
+        {
+          "topic": "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row",
+          "printed_page": 118,
+          "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/123.jpg"
+        },
+        {
+          "topic": "math.derive-the-number-of-replacements-from-an-all-one-type-baseline",
+          "printed_page": 119,
+          "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/124.jpg"
+        },
+        {
+          "topic": "math.bundle-shared-portions-before-checking-person-and-item-totals",
+          "printed_page": 119,
+          "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/124.jpg"
+        }
+      ]
+    },
+    "checks": {
+      "rust": 181,
+      "clippy_all_targets": true,
+      "format_check": true,
+      "check": true,
+      "coverage_enforced": true,
+      "book_volumes": 8,
+      "activity_http": 2034,
+      "resumed_after_restart": 172,
+      "browser_answers": 344,
+      "nine_priority_http": 47,
+      "other_ordinary_http": 50
+    },
+    "handoff_scope": "延续前一检查点已逐科核对的八册队列。目录单元均有入口与课内所有题目逐题覆盖分别统计。"
+  },
   "next_focus": {
-    "subject": "九门优先学科的 7,911 个在库点中，7,338 个已配同一原页的基础和迁移题，573 个待配。数学 240、地理 186、生物 58、物理 52、化学 37。接续五下数学、物理选择性必修第二册、化学《物质结构与性质》、生物《遗传与进化》和地理《资源、环境与国家安全》，同步核对高中英语必修第一册、语文四下和九上道德与法治。其他小语种放在最后。",
+    "subject": "九门优先学科的 7,914 个在库点中，7,341 个已配同一原页的基础和迁移题，573 个待配。数学 240、地理 186、生物 58、物理 52、化学 37。接续五下数学、物理选择性必修第二册、化学《物质结构与性质》、生物《遗传与进化》和地理《资源、环境与国家安全》，同步核对高中英语必修第一册、语文四下和九上道德与法治。其他小语种放在最后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

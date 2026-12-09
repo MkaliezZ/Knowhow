@@ -6561,6 +6561,21 @@
             "math.two-step-intermediate-quantity.q1",
             "math.two-step-intermediate-quantity.q2"
           ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "四年级上册",
+          "band": "小学",
+          "grade": 4,
+          "unit": "复习与关联",
+          "chapter": "复习与关联 · 第110页 · 在两步实际问题中先求第二步要用的量",
+          "location": "印刷第 110 页 · 先把两段路程合并，再用每天的骑行量判断计划天数是否足够。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/115.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.two-step-intermediate-quantity.four-upper-review.basic",
+            "math.two-step-intermediate-quantity.four-upper-review.transfer"
+          ]
         }
       ]
     },
@@ -94394,6 +94409,21 @@
             "math.locate-a-map-point-by-cross-checking-two-location-clues.q1",
             "math.locate-a-map-point-by-cross-checking-two-location-clues.q3"
           ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "四年级上册",
+          "band": "小学",
+          "grade": 4,
+          "unit": "复习与关联",
+          "chapter": "复习与关联 · 第113页 · 用两条位置线索共同筛出藏宝点",
+          "location": "印刷第 113 页 · 读导游图时固定指北方向和参照地点，再利用第二条线索确定目的地。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/118.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.locate-a-map-point-by-cross-checking-two-location-clues.four-upper-review.basic",
+            "math.locate-a-map-point-by-cross-checking-two-location-clues.four-upper-review.transfer"
+          ]
         }
       ]
     },
@@ -102280,6 +102310,106 @@
           "diagnostic_questions": [
             "math.trace-the-face-and-boundary-of-a-half-twisted-paper-loop.basic",
             "math.trace-the-face-and-boundary-of-a-half-twisted-paper-loop.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row",
+      "title": "按顺序列表找出同时满足头数和脚数的组合",
+      "subject": "数学",
+      "band": "小学",
+      "grade": 4,
+      "unit": "数学广角：鸡兔同笼（选学）",
+      "section": "鸡兔同笼 · 按顺序列表找出同时满足头数和脚数的组合",
+      "goal": "保持总只数固定，一次把一只鸡换成一只兔，按顺序检查脚数。",
+      "explanation": "先从全是鸡开始，每行减少一只鸡、增加一只兔，头数保持不变，脚数增加两只。按同一方向列到全是兔，能检查有没有跳过或重复的组合。",
+      "source": "moe-math-2025",
+      "aliases": [
+        "鸡兔同笼",
+        "有序列表",
+        "固定头数"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "四年级上册",
+          "band": "小学",
+          "grade": 4,
+          "unit": "数学广角：鸡兔同笼（选学）",
+          "chapter": "数学广角：鸡兔同笼（选学） · 第118页 · 按顺序列表找出同时满足头数和脚数的组合",
+          "location": "印刷第 118 页 · 保持总只数固定，一次把一只鸡换成一只兔，按顺序检查脚数。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/123.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row.basic",
+            "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.derive-the-number-of-replacements-from-an-all-one-type-baseline",
+      "title": "用全按一种来算的差额求出需要替换的个数",
+      "subject": "数学",
+      "band": "小学",
+      "grade": 4,
+      "unit": "数学广角：鸡兔同笼（选学）",
+      "section": "鸡兔同笼 · 用全按一种来算的差额求出需要替换的个数",
+      "goal": "先按一种对象计算总量，再把总差额除以每替换一个所产生的差。",
+      "explanation": "把所有头先当作鸡头，按每只两只脚计算。实际多出的脚数来自兔子，每把一只鸡换成兔就多两只脚。先求兔数，再用总只数求鸡数，最后核对头与脚。",
+      "source": "moe-math-2025",
+      "aliases": [
+        "鸡兔同笼假设法",
+        "每次替换的差额"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "四年级上册",
+          "band": "小学",
+          "grade": 4,
+          "unit": "数学广角：鸡兔同笼（选学）",
+          "chapter": "数学广角：鸡兔同笼（选学） · 第119页 · 用全按一种来算的差额求出需要替换的个数",
+          "location": "印刷第 119 页 · 先按一种对象计算总量，再把总差额除以每替换一个所产生的差。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/124.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.derive-the-number-of-replacements-from-an-all-one-type-baseline.basic",
+            "math.derive-the-number-of-replacements-from-an-all-one-type-baseline.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.bundle-shared-portions-before-checking-person-and-item-totals",
+      "title": "把几人共用一份按整组计数，再核对人数和份数",
+      "subject": "数学",
+      "band": "小学",
+      "grade": 4,
+      "unit": "数学广角：鸡兔同笼（选学）",
+      "section": "鸡兔同笼 · 把几人共用一份按整组计数，再核对人数和份数",
+      "goal": "遇到一人用若干份、几人共用一份的问题时，把共用者编成完整小组，分别检查两项总数。",
+      "explanation": "三人共用一份时，三人合起来耗用一份。先检查共用者能否分成完整小组，再分别计算人数、物品数。把每人使用和每组使用混在同一列会算错。",
+      "source": "moe-math-2025",
+      "aliases": [
+        "鸡兔同笼拓展",
+        "按整组计份"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "四年级上册",
+          "band": "小学",
+          "grade": 4,
+          "unit": "数学广角：鸡兔同笼（选学）",
+          "chapter": "数学广角：鸡兔同笼（选学） · 第119页 · 把几人共用一份按整组计数，再核对人数和份数",
+          "location": "印刷第 119 页 · 遇到一人用若干份、几人共用一份的问题时，把共用者编成完整小组，分别检查两项总数。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/124.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.bundle-shared-portions-before-checking-person-and-item-totals.basic",
+            "math.bundle-shared-portions-before-checking-person-and-item-totals.transfer"
           ]
         }
       ]
@@ -133713,6 +133843,42 @@
       "unlocks": "math.trace-the-face-and-boundary-of-a-half-twisted-paper-loop",
       "strength": "helpful",
       "reason": "沿规定路线连续追踪，才能区分回到起点和抵达纸带的另一面。"
+    },
+    {
+      "prerequisite": "math.integer-parts-conserve-total",
+      "unlocks": "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row",
+      "strength": "helpful",
+      "reason": "两类数量相加必须保持为同一个总数，才能按顺序列出所有组合。"
+    },
+    {
+      "prerequisite": "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row",
+      "unlocks": "math.derive-the-number-of-replacements-from-an-all-one-type-baseline",
+      "strength": "helpful",
+      "reason": "相邻两行总脚数的固定差，解释了为什么总差额除以每次差额能直接求出替换次数。"
+    },
+    {
+      "prerequisite": "math.two-step-intermediate-quantity",
+      "unlocks": "math.derive-the-number-of-replacements-from-an-all-one-type-baseline",
+      "strength": "helpful",
+      "reason": "先算全按一种时的总量，再用与实际总量的差确定替换次数。"
+    },
+    {
+      "prerequisite": "math.two-step-intermediate-quantity",
+      "unlocks": "math.bundle-shared-portions-before-checking-person-and-item-totals",
+      "strength": "helpful",
+      "reason": "先把合作人数换成完整组数，才能把组用量与个人用量相加。"
+    },
+    {
+      "prerequisite": "math.division-remainder",
+      "unlocks": "math.bundle-shared-portions-before-checking-person-and-item-totals",
+      "strength": "helpful",
+      "reason": "要检查能否完整组队；分组有余数时不能直接按整组的用量结算。"
+    },
+    {
+      "prerequisite": "math.derive-the-number-of-replacements-from-an-all-one-type-baseline",
+      "unlocks": "math.model-capacity-and-cost-when-one-item-type-replaces-another",
+      "strength": "helpful",
+      "reason": "小学用每次替换的差口算需要换几次，初中再把替换次数写成变量表示容量或总成本。"
     }
   ],
   "questions": [
@@ -437414,6 +437580,156 @@
       "correct": 0,
       "hint": "想一想哪种接法让两条长边在接缝相接。",
       "feedback": "半扭转接合把两条长边接成一个闭合边界，平接则留下两条。"
+    },
+    {
+      "id": "math.two-step-intermediate-quantity.four-upper-review.basic",
+      "topic": "math.two-step-intermediate-quantity",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "骑行计划分两段，分别是72千米、48千米。按每天骑30千米，走完全程需要几天？",
+      "options": [
+        "3天",
+        "2天",
+        "4天"
+      ],
+      "correct": 2,
+      "hint": "先算合计要骑多远。",
+      "feedback": "72＋48＝120千米，120÷30＝4天。"
+    },
+    {
+      "id": "math.two-step-intermediate-quantity.four-upper-review.transfer",
+      "topic": "math.two-step-intermediate-quantity",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "路线甲有两段，分别是45千米和35千米；路线乙为78千米。小林只能骑3天，每天最多26千米。哪项判断同时考虑了路线和每天的上限？",
+      "options": [
+        "两条都可以，因为每段都短于78千米",
+        "甲可以，乙需要4天",
+        "乙可以，甲差2千米"
+      ],
+      "correct": 2,
+      "hint": "先求3天一共最多能骑多远。",
+      "feedback": "上限26×3＝78千米。甲共80千米，超过2千米，乙正好78千米。"
+    },
+    {
+      "id": "math.locate-a-map-point-by-cross-checking-two-location-clues.four-upper-review.basic",
+      "topic": "math.locate-a-map-point-by-cross-checking-two-location-clues",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一张上北下南的方格导游图中，大门在正中，从大门往北一格是花坛，往东一格是水池。亭子既在花坛正东一格，又在水池正北一格。亭子在大门的哪个方向？",
+      "options": [
+        "西北",
+        "东南",
+        "东北"
+      ],
+      "correct": 2,
+      "hint": "从花坛和水池各走一次，检查是否到同一格。",
+      "feedback": "从大门先北后东或先东后北都到东北一格，两条线索指向同一地点。"
+    },
+    {
+      "id": "math.locate-a-map-point-by-cross-checking-two-location-clues.four-upper-review.transfer",
+      "topic": "math.locate-a-map-point-by-cross-checking-two-location-clues",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "上北下南的图上，茶亭在桥的正东，书屋在桥的正北，花坛在书屋正东、茶亭正北。题卡写“从桥向北一格，再向东一格，到书屋”。已知每处都相邻一格，应怎样校对？",
+      "options": [
+        "路径会到花坛，把终点改成花坛；如要去书屋，应只走北一格",
+        "路径和“书屋”都正确，因为途中经过书屋",
+        "把终点改成茶亭，向东走过就一定停在茶亭"
+      ],
+      "correct": 0,
+      "hint": "分别用终点名称和逐段路径定位。",
+      "feedback": "第一步到书屋，第二步到花坛。经过一个地点和最后停在那里是两件事。"
+    },
+    {
+      "id": "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row.basic",
+      "topic": "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "笼中共有5只鸡和兔。表头是“鸡数、兔数、脚数”。前两行是（5，0，10）和（4，1，12），继续按同一顺序，下一行怎样填？",
+      "options": [
+        "（3，2，14）",
+        "（4，2，16）",
+        "（2，3，16）"
+      ],
+      "correct": 0,
+      "hint": "每行只换一只动物，鸡兔总数一直为5。",
+      "feedback": "一只鸡换成一只兔，鸡少1只、兔多1只，脚数增加2。"
+    },
+    {
+      "id": "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row.transfer",
+      "topic": "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "停车区有6辆两轮车和三轮车，共16个轮子。小方列出“两轮车6辆，三轮车0辆，一共12轮”，又列出“两轮车3辆，三轮车3辆，一共15轮”。怎样补表找答案并避免漏掉组合？",
+      "options": [
+        "每行两轮车减1辆、三轮车加1辆；到2辆两轮车和4辆三轮车时为16轮",
+        "在第二行只把三轮车加1辆，其余不动",
+        "每次把两种车各加1辆，直到凑足16轮"
+      ],
+      "correct": 0,
+      "hint": "换一种车时既要改两列车数，也要检查总车数。",
+      "feedback": "保持总车数6辆。每次替换增加1轮，2×2＋4×3＝16。"
+    },
+    {
+      "id": "math.derive-the-number-of-replacements-from-an-all-one-type-baseline.basic",
+      "topic": "math.derive-the-number-of-replacements-from-an-all-one-type-baseline",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "鸡兔共12只，共有34只脚。如果先全看作鸡，需要把几只换成兔？",
+      "options": [
+        "5只",
+        "10只",
+        "7只"
+      ],
+      "correct": 0,
+      "hint": "先算12只鸡会有多少只脚，再算换一次会增加几只脚。",
+      "feedback": "12只鸡共有24只脚，每换一只多2只脚，差的10只脚需要换5只。剩下7只鸡，共34只脚。"
+    },
+    {
+      "id": "math.derive-the-number-of-replacements-from-an-all-one-type-baseline.transfer",
+      "topic": "math.derive-the-number-of-replacements-from-an-all-one-type-baseline",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "演出共售出15张票，一种每张8元，另一种每张5元，共收99元。先按每张5元计算，哪组票数能通过张数和金额两项复核？",
+      "options": [
+        "8元票8张，5元票7张",
+        "8元票7张，5元票8张",
+        "8元票3张，5元票12张"
+      ],
+      "correct": 0,
+      "hint": "全按5元票是75元；每换一张增加3元。",
+      "feedback": "99－75＝24，24÷3＝8。两种票共15张，总额8×8＋7×5＝99元。"
+    },
+    {
+      "id": "math.bundle-shared-portions-before-checking-person-and-item-totals.basic",
+      "topic": "math.bundle-shared-portions-before-checking-person-and-item-totals",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "材料卡规定：独立作业者每人用2张纸，合作作业者每3人共用1张。4人独立、6人合作，一共用多少张？",
+      "options": [
+        "10张",
+        "14张",
+        "26张"
+      ],
+      "correct": 0,
+      "hint": "合作的6人要先分成几个3人组？",
+      "feedback": "4人独立用8张，6人组成2个合作组用2张，共10张。"
+    },
+    {
+      "id": "math.bundle-shared-portions-before-checking-person-and-item-totals.transfer",
+      "topic": "math.bundle-shared-portions-before-checking-person-and-item-totals",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "课堂有12人，采用“独立者每人用2套材料，合作者每3人共用1套”的规则，总共用了9套，全班都参加且没有散组。哪项安排符合记录？",
+      "options": [
+        "6人独立、6人合作",
+        "2人独立、10人合作",
+        "3人独立、9人合作"
+      ],
+      "correct": 2,
+      "hint": "先检查合作人数能否分成完整的3人组，再逐项算套数。",
+      "feedback": "3人用6套，9人合作组成3组用3套，合计12人、9套。"
     }
   ]
 }

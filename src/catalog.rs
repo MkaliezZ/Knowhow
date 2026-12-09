@@ -1976,7 +1976,7 @@ mod tests {
                 "人教版（2022课标）",
                 "四年级上册",
                 Images("654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567"),
-                49,
+                52,
             ),
             (
                 "物理",
@@ -2084,6 +2084,58 @@ mod tests {
                 registered >= minimum_topics,
                 "{volume} 仅有 {registered} 个在库知识点"
             );
+        }
+    }
+
+    #[test]
+    fn fourth_grade_math_review_and_optional_puzzle_keep_their_printed_pages() {
+        let graph = Catalog::embedded().unwrap();
+        let base = "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image";
+        for (topic, section, printed) in [
+            ("math.two-step-intermediate-quantity", "复习与关联", 110),
+            (
+                "math.locate-a-map-point-by-cross-checking-two-location-clues",
+                "复习与关联",
+                113,
+            ),
+            (
+                "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row",
+                "数学广角：鸡兔同笼（选学）",
+                118,
+            ),
+            (
+                "math.derive-the-number-of-replacements-from-an-all-one-type-baseline",
+                "数学广角：鸡兔同笼（选学）",
+                119,
+            ),
+            (
+                "math.bundle-shared-portions-before-checking-person-and-item-totals",
+                "数学广角：鸡兔同笼（选学）",
+                119,
+            ),
+        ] {
+            let entry = graph.topics[topic]
+                .editions
+                .iter()
+                .find(|entry| {
+                    entry.name == "人教版（2022课标）"
+                        && entry.volume == "四年级上册"
+                        && entry.unit.as_deref() == Some(section)
+                        && entry.reference.as_deref()
+                            == Some(&format!("{base}/{}.jpg", printed + 5))
+                })
+                .expect("期末复习和选学的条目应保留在自己的原页");
+            assert_eq!(entry.grade, Some(4));
+            assert!(entry.location.contains(&format!("印刷第 {printed} 页")));
+            let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
+                panic!("{topic} 缺少原页基础题或迁移题");
+            };
+            for (id, is_transfer) in [(basic, false), (transfer, true)] {
+                let question = &graph.questions[id];
+                assert_eq!(question.topic, topic);
+                assert_eq!(question.transfer, is_transfer);
+                assert!(!question.preview);
+            }
         }
     }
 

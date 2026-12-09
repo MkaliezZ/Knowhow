@@ -1,6 +1,6 @@
 # 人教版四年级上册数学原页选练
 
-本册 49 个已登记知识点有 49 处原页题组，分布在 42 个印刷页，使用 98 道不同的基础题和迁移题。
+本册 52 个已登记知识点有 54 处原页题组，分布在 46 个印刷页，使用 108 道不同的基础题和迁移题。目录列出的七个编号单元、两项独立活动，以及书后的星号选学专题均有入口。
 
 在学习页选择「数学 → 小学 → 4 年级 → 人教版（2022课标） → 四年级上册」，再选择表中的活动。印刷页加 5 即为书影图序。 [国家中小学智慧教育平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc)
 
@@ -94,6 +94,42 @@
 | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/110.jpg) | 用两条位置线索共同筛出藏宝点 | 在校园图上同时应用地点和相对位置线索，排除只符合一条的地方。 |
 | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/110.jpg) | 按带方向和起点的指令逐段写出行走路线 | 在校园图上标明起点，更新每一段的朝向和到达地点。 |
 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/112.jpg) | 以观察者当下的正前方为十二点钟判断方向 | 把观察者的正前方定为十二点钟，再确定其余点钟方位。 |
+
+## 复习与关联
+
+| 教材原页 | 知识点 | 学生练习 |
+| --- | --- | --- |
+| [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/115.jpg) | 在两步实际问题中先求第二步要用的量 | 先把两段路程合并，再用每天的骑行量判断计划天数是否足够。 |
+| [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/118.jpg) | 用两条位置线索共同筛出藏宝点 | 读导游图时固定指北方向和参照地点，再利用第二条线索确定目的地。 |
+
+## 数学广角：鸡兔同笼（选学）
+
+| 教材原页 | 知识点 | 学生练习 |
+| --- | --- | --- |
+| [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/123.jpg) | 按顺序列表找出同时满足头数和脚数的组合 | 保持总只数固定，一次把一只鸡换成一只兔，按顺序检查脚数。 |
+| [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/124.jpg) | 用全按一种来算的差额求出需要替换的个数 | 先按一种对象计算总量，再把总差额除以每替换一个所产生的差。 |
+| [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/124.jpg) | 把几人共用一份按整组计数，再核对人数和份数 | 遇到一人用若干份、几人共用一份的问题时，把共用者编成完整小组，分别检查两项总数。 |
+
+### 知识点之间的关系
+
+按顺序列表时，相邻两行互换一只动物，头数相同，脚数相差二。学生可以据此理解差额的算法，并在八年级把替换次数写成变量。
+
+```mermaid
+flowchart TD
+    A["分量合起来等于总量"]
+    B["按顺序列表"]
+    C["用差额求替换次数"]
+    D["八年级用变量表示容量或总成本"]
+    E["先求中间量"]
+    F["检查分组有无余数"]
+    G["按整组计份，再核对总人数"]
+    A --> B
+    B --> C
+    E --> C
+    E --> G
+    F --> G
+    C --> D
+```
 
 ## 课堂任务
 

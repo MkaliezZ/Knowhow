@@ -5040,7 +5040,9 @@
         "math.price-quantity-total-cost-role",
         "math.uniform-speed-distance-time-roles",
         "math.recover-a-road-segment-length-from-two-mileage-markers-on-the-same-chain",
-        "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified"
+        "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified",
+        "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row",
+        "math.bundle-shared-portions-before-checking-person-and-item-totals"
       ],
       "questions": [
         "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total.q1",
@@ -5060,7 +5062,11 @@
         "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified.q2",
         "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified.q3",
         "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified.q4",
-        "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified.four-upper-basic"
+        "math.combine-trip-segments-by-total-distance-over-total-time-including-stops-when-specified.four-upper-basic",
+        "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row.basic",
+        "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row.transfer",
+        "math.bundle-shared-portions-before-checking-person-and-item-totals.basic",
+        "math.bundle-shared-portions-before-checking-person-and-item-totals.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5072,16 +5078,20 @@
       "outcome": "在称量或替换情境中，用同一个经核实的中间量联系两个量，并说明据此判断相等的条件。",
       "topics": [
         "math.equal-quantity-replacement-weigh-in-parts",
-        "math.check-that-a-shared-displacement-mark-justifies-equal-replacement"
+        "math.check-that-a-shared-displacement-mark-justifies-equal-replacement",
+        "math.derive-the-number-of-replacements-from-an-all-one-type-baseline"
       ],
       "questions": [
         "math.equal-quantity-replacement-weigh-in-parts.q1",
         "math.equal-quantity-replacement-weigh-in-parts.q5",
         "math.check-that-a-shared-displacement-mark-justifies-equal-replacement.q1",
-        "math.check-that-a-shared-displacement-mark-justifies-equal-replacement.q4"
+        "math.check-that-a-shared-displacement-mark-justifies-equal-replacement.q4",
+        "math.derive-the-number-of-replacements-from-an-all-one-type-baseline.basic",
+        "math.derive-the-number-of-replacements-from-an-all-one-type-baseline.transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
