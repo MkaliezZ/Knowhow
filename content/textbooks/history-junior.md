@@ -2,16 +2,18 @@
 
 在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
 
-六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。224 项活动共使用 439 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。282 项活动共使用 555 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
 
-| 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 |
-| --- | ---: | ---: | --- | ---: |
-| [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 26 |
-| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 46 |
-| [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 36 |
-| [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 40 |
-| [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 39 |
-| [九年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=b21d337a-5bd5-4753-a515-013eb789656c&contentType=assets_document&subCatalog=tchMaterial) | 23 | 0 | 109–110 | 37 |
+| 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 | 本册在库点 | 已配本册题组 | 待配知识点 |
+| --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
+| [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 84 | 83 | 83 | 0 |
+| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 46 | 100 | 45 | 55 |
+| [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 36 | 107 | 34 | 73 |
+| [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 40 | 104 | 37 | 67 |
+| [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 39 | 110 | 37 | 73 |
+| [九年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=b21d337a-5bd5-4753-a515-013eb789656c&contentType=assets_document&subCatalog=tchMaterial) | 23 | 0 | 109–110 | 37 | 127 | 34 | 93 |
+
+最后三列按每册登记的知识点去重。一本书每课都有活动时，课内的不同概念仍可能需要各自的题组；同一个知识点出现在多个册次时，也要核对各册实际使用的教材页。
 
 ## 七年级上册
 
@@ -42,6 +44,40 @@
 | （二）如何掌握历史纪年法 | [在公元纪年中比较跨公元前后的年代（第 122 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=127) |
 | （三）如何阅读历史地图 | [用年代与图例判断历史地图能说明什么（第 123 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=128) |
 | 附录 · 中国古代史大事年表（上） | [区分遗址活动年代范围与单件遗物的具体年代（第 124 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=129) · [用三国时间轴和都城识别魏蜀吴并立（第 125 页）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=130) |
+
+### 七年级上册细分知识点
+
+本册 83 个在库知识点共有 84 个本册原页入口。以下 58 项补充活动覆盖课内概念与“学史方法”。第 119 页可练习区别出土部件和复原图中的推定部分，第 121 页可练习为器物问题选择证据，第 122 页可用干支循环及年号元年核验日期。
+
+| 教材栏目 | 活动及印刷页 |
+| --- | --- |
+| 第1课 远古时期的人类活动 | [根据地层与扰动辨认遗物的相对先后（4）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=9) · [比较中国境内早期人类遗址的年代与位置（4）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=9) · [用装饰品和墓葬现象认识山顶洞人的生活（7）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=12) |
+| 第2课 原始农业与史前社会 | [从遗物组合推断早期农业（9）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=14) · [从动植物遗存辨认耕作与采猎并存（11）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=16) · [用家庭储藏与聚落记录理解早期占有和社会分化（13）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=18) |
+| 第2课 原始农业与史前社会 | [用仰韶彩陶比较区域联系（14）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=19) |
+| 第3课 中华文明的起源 | [从牛河梁祭祀设施判断共同礼仪的线索（15）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=20) · [用聚落、分工与权力线索辨认早期国家（16）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=21) · [用墓葬差异讨论史前社会分化（17）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=22) |
+| 第3课 中华文明的起源 | [用多地考古线索解释中华文明起源的多元和联系（18）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=23) · [区分远古传说的文化记忆与可核实史实（19）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=24) |
+| 第4课 夏商西周王朝的更替 | [用二里头遗址研究早期王朝与聚落中心（22）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=27) · [从礼器使用说明商周社会等级（23）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=28) · [按证据建立夏、商、西周的更替顺序（25）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=30) |
+| 第4课 夏商西周王朝的更替 | [用权利和义务解释西周分封（25）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=30) |
+| 第5课 动荡变化中的春秋时期 | [说明铁农具和牛耕如何改变农业生产（31）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=36) |
+| 第6课 战国时期的社会变革 | [用战国列国地图比较竞争格局（34）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=39) · [根据受影响对象解释商鞅变法（35）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=40) |
+| 第7课 百家争鸣 | [识别老子思想中的变化、节制与治理（39）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=44) · [把百家争鸣的主张放回社会问题中比较（42）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=47) |
+| 第8课 夏商周时期的科技与文化 | [区分农历月日、节气和公历记录节日（44）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=49) · [用天象与历法记录分辨观测和制度安排（44）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=49) · [区分扁鹊的医学记述和《黄帝内经》的文本价值（45）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=50) |
+| 第8课 夏商周时期的科技与文化 | [用甲骨文字判断史料能回答的问题（46）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=51) · [从《诗经》与楚辞辨认早期文学和社会线索（48）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=53) |
+| 第9课 秦统一中国 | [用时序比较秦统一前后的政权格局（52）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=57) · [用行政管理解释郡县制和统一（54）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=59) · [把秦塞、岭南和灵渠放在空间框架中理解治理（56）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=61) |
+| 第10课 秦末农民大起义 | [按政权变化辨认秦亡与楚汉相争（61）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=66) |
+| 第12课 大一统王朝的巩固 | [从官学和人才培养理解汉代儒学地位（69）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=74) · [区分盐铁管理和铸币管理的财政作用（69）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=74) · [用分期理解汉朝与匈奴的往来和冲突（70）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=75) |
+| 第13课 东汉的兴衰 | [用改革措施与社会反应解释西汉、东汉之间的过渡（73）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=78) · [从朝廷权力和社会处境解释东汉衰落（75）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=80) |
+| 第14课 丝绸之路的开通与经营西域 | [区分张骞出使的起初任务与扩大交流的影响（79）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=84) · [按时序区分西汉西域都护府与东汉西域经营（82）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=87) · [从海路记载辨认秦汉时期的海上活动（83）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=88) |
+| 第15课 秦汉时期的科技与文化 | [从出土纸和文献区分纸的早期使用与造纸改进（84）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=89) · [区分张仲景的著作和华佗的行医记述（86）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=91) · [区分汉代佛教传入与道教形成的历史线索（88）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=93) |
+| 第16课 三国鼎立 | [官渡之战与北方局势（93）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=98) · [刘备与蜀汉的建立（95）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=100) · [赤壁之战与孙刘联盟（95）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=100) |
+| 第16课 三国鼎立 | [比较三国各自发展生产与区域往来的历史证据（96）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=101) · [用东吴航海记述理解跨海往来（96）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=101) |
+| 第17课 西晋的短暂统一和北方各族的内迁 | [从多类材料识别北方人群内迁与交往（101）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=106) |
+| 第18课 东晋南朝政治和江南地区开发 | [用都城与时段串起东晋和南朝（102）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=107) |
+| 第19课 北朝政治和北方民族大交融 | [从淝水之战前后说明南北政权互动（108）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=113) · [用北魏改革与日常材料说明交往交融（111）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=116) |
+| 第20课 三国两晋南北朝时期的科技与文化 | [用条件判断《齐民要术》的农事经验适用范围（113）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=118) · [用书画作品和摹本说明魏晋艺术传承（116）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=121) · [比较云冈、龙门石窟中的艺术线索（117）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=122) |
+| 第21课 从考古发现看中华文明的起源 | [在文物复原图上区别出土部件与推定部分（119）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=124) |
+| （一）如何从出土文物中获取信息 | [按研究问题选择文物的出土记录、成分或纹饰证据（121）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=126) |
+| （二）如何掌握历史纪年法 | [区分事件先后与因果（122）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=127) · [区分君主在位元年与改用年号后的元年（122）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=127) · [用已知纪年和时间范围辨认重复出现的干支年（122）](https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38#page=127) |
 
 ## 七年级下册
 

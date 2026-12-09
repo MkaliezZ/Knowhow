@@ -12182,8 +12182,124 @@
       "priority_subjects_checked": 9
     }
   },
+  "senior_math_selective_first_and_history_grade_seven_upper": {
+    "senior_math": {
+      "book": "人教A版选择性必修第一册",
+      "index": "content/textbooks/math-senior-pep-a-selective-first-volume.md",
+      "pdf": "https://jks-ai.bdfz.net/pdf/d0fd2c1f-6b4f-43f0-8229-de0a53b197df",
+      "sha256": "52a40d8d65cbce83b17707c87c18985065147441faa080491a635c865dd614ae",
+      "registered_topics": 174,
+      "with_book_specific_practice": 174,
+      "page_activities": 204,
+      "added_activities": 183,
+      "new_topics": [
+        "math.align-corresponding-components-for-arithmetic-on-data-vectors",
+        "math.assign-a-measurement-vector-to-fixed-reference-profiles-by-distance",
+        "math.translate-geometric-hypotheses-and-conclusions-into-polynomial-conditions",
+        "math.derive-an-ellipse-locus-by-scaling-one-coordinate-of-a-circle"
+      ],
+      "new_questions": 100,
+      "new_links": 9,
+      "glossary_printed_page": 147,
+      "glossary_terms": 29,
+      "http_requests": 2062,
+      "sessions_resumed": 183
+    },
+    "junior_history": {
+      "book": "统编版七年级上册",
+      "index": "content/textbooks/history-junior.md",
+      "pdf": "https://jks-ai.bdfz.net/pdf/8fc851b4-28df-4eaa-8e55-08d63dc1fe38",
+      "sha256": "72413be9091e13dce2e4e1e8aecb1933bbda548efa64ef5453d4d2f26f3eb8f3",
+      "registered_topics": 83,
+      "with_book_specific_practice": 83,
+      "page_activities": 84,
+      "added_activities": 58,
+      "new_topics": [
+        "history.mark-excavated-parts-and-inferred-parts-in-an-archaeological-reconstruction",
+        "history.match-questions-about-an-artifact-to-context-material-or-decoration",
+        "history.disambiguate-a-sexagenary-year-with-a-dated-reference-and-a-time-window",
+        "history.distinguish-a-rulers-first-year-from-the-first-year-of-an-era-name"
+      ],
+      "new_questions": 8,
+      "new_links": 6,
+      "http_requests": 677,
+      "sessions_resumed": 58,
+      "books": [
+        {
+          "volume": "七年级上册",
+          "registered": 83,
+          "with_book_specific_practice": 83,
+          "remaining": 0
+        },
+        {
+          "volume": "七年级下册",
+          "registered": 100,
+          "with_book_specific_practice": 45,
+          "remaining": 55
+        },
+        {
+          "volume": "八年级上册",
+          "registered": 107,
+          "with_book_specific_practice": 34,
+          "remaining": 73
+        },
+        {
+          "volume": "八年级下册",
+          "registered": 104,
+          "with_book_specific_practice": 37,
+          "remaining": 67
+        },
+        {
+          "volume": "九年级上册",
+          "registered": 110,
+          "with_book_specific_practice": 37,
+          "remaining": 73
+        },
+        {
+          "volume": "九年级下册",
+          "registered": 127,
+          "with_book_specific_practice": 34,
+          "remaining": 93
+        }
+      ]
+    },
+    "priority_subjects": {
+      "topics": 7765,
+      "diagnostic_questions": 95515,
+      "with_page_reference": 7754,
+      "with_page_anchored_practice": 4040,
+      "still_without_page_pair": {
+        "英语": 0,
+        "数学": 1594,
+        "语文": 0,
+        "物理": 367,
+        "化学": 220,
+        "生物": 367,
+        "历史": 790,
+        "地理": 387,
+        "道德与法治": 0
+      }
+    },
+    "catalog": {
+      "topics": 23700,
+      "diagnostic_questions": 128395,
+      "links": 33155,
+      "cross_subject_links": 5114,
+      "weakly_connected_components": 1
+    },
+    "verification": {
+      "rust_tests_passed": 180,
+      "cargo_fmt_check": true,
+      "cargo_clippy_warnings_as_errors": true,
+      "catalog_check": true,
+      "coverage_enforce": true,
+      "book_activities_checked_in_edge": 241,
+      "graded_answers_in_edge": 482,
+      "nine_subjects_http_requests": 95
+    }
+  },
   "next_focus": {
-    "subject": "初中六册道德与法治的 67 课均已逐课选练。按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治各课的细分概念和专项选题，补生物 11 个在库点的原页，继续核对地理教材附录、节内活动与其他版本的细分概念。核对人教版高中化学节内探究、研究与实践及其他教材版本，同时核对高中生物《生物技术与工程》其余 7 节，人教 A 版高中数学五册的 73 个编号小节均有固定题组，18 章各有三项复习活动，接续其他章末题型及建模、探究和阅读。统编历史六册 134 课、13 项学史方法与 15 页大事年表均有固定题组。按九科清单继续补课内细分内容，英语 1,137 个、语文 783 个和道德与法治 254 个在库点已有同页题组，数学剩 1,728 个、历史剩 844 个在库点待配。数学必修第一册的 270 个在库点均已有同页题组；必修第二册248个在库点也均已配本册题组。按册核对选择性必修第一至三册的细分概念、专题和附录，现分别有148、93、136个在库点缺少本册原页题组。继续核对高中物理六册的其他章末题型、实验扩展与节内细分知识点。",
+    "subject": "初中六册道德与法治的 67 课均已逐课选练。按课程清单继续补齐九门优先学科，继续对照九门主科的课标和教材，核初中道德与法治各课的细分概念和专项选题，补生物 11 个在库点的原页，继续核对地理教材附录、节内活动与其他版本的细分概念。核对人教版高中化学节内探究、研究与实践及其他教材版本，同时核对高中生物《生物技术与工程》其余 7 节，人教 A 版高中数学五册的 73 个编号小节均有固定题组，18 章各有三项复习活动，接续其他章末题型及建模、探究和阅读。统编历史六册 134 课、13 项学史方法与 15 页大事年表均有固定题组。按九科清单继续补课内细分内容，英语 1,137 个、语文 783 个和道德与法治 254 个在库点已有同页题组，数学剩 1,594 个、历史剩 790 个在库点待配。数学必修第一册的 270 个在库点均已有同页题组；必修第二册248个在库点也均已配本册题组。选择性必修第一册174个在库点和统编七上历史83个在库点均已配齐本册题组。接续数学选择性必修第二、三册，现分别有93、136个在库点待配；统编七下历史还有55个本册在库点待配。继续核对高中物理六册的其他章末题型、实验扩展与节内细分知识点。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 600 个在库知识点均有原页定位，九科剩余 11 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

@@ -1576,19 +1576,45 @@ mod tests {
     }
 
     #[test]
-    fn senior_math_required_books_pair_every_registered_topic_with_its_own_page() {
+    fn completed_math_and_history_books_pair_every_registered_topic_with_its_own_page() {
         let graph = Catalog::embedded().unwrap();
-        for (volume, pdf_id, minimum_topics) in [
-            ("必修 第一册", "6e764703-6e5e-4ea3-9462-34652c2678ef", 270),
-            ("必修 第二册", "d296fc79-8d47-4b18-862c-6df49adc2ce0", 248),
+        for (subject, edition, volume, pdf_id, minimum_topics) in [
+            (
+                "数学",
+                "人教A版",
+                "必修 第一册",
+                "6e764703-6e5e-4ea3-9462-34652c2678ef",
+                270,
+            ),
+            (
+                "数学",
+                "人教A版",
+                "必修 第二册",
+                "d296fc79-8d47-4b18-862c-6df49adc2ce0",
+                248,
+            ),
+            (
+                "数学",
+                "人教A版",
+                "选择性必修 第一册",
+                "d0fd2c1f-6b4f-43f0-8229-de0a53b197df",
+                174,
+            ),
+            (
+                "历史",
+                "统编版",
+                "七年级上册",
+                "8fc851b4-28df-4eaa-8e55-08d63dc1fe38",
+                83,
+            ),
         ] {
             let prefix = format!("https://jks-ai.bdfz.net/pdf/{pdf_id}#page=");
             let mut registered = 0;
-            for topic in graph.topics.values().filter(|t| t.subject == "数学") {
+            for topic in graph.topics.values().filter(|t| t.subject == subject) {
                 let mut entries = topic
                     .editions
                     .iter()
-                    .filter(|e| e.name == "人教A版" && e.volume == volume)
+                    .filter(|e| e.name == edition && e.volume == volume)
                     .peekable();
                 if entries.peek().is_none() {
                     continue;
@@ -1621,19 +1647,21 @@ mod tests {
     }
 
     #[test]
-    fn senior_math_required_books_keep_each_glossary_page_and_distinct_question_pairs() {
+    fn senior_math_completed_books_keep_each_glossary_page_and_distinct_question_pairs() {
         let graph = Catalog::embedded().unwrap();
         let mut entries = BTreeSet::new();
         let mut questions = BTreeSet::new();
         let first = "6e764703-6e5e-4ea3-9462-34652c2678ef";
         let second = "d296fc79-8d47-4b18-862c-6df49adc2ce0";
-        for (volume, book_id, printed, expected) in [
-            ("必修 第一册", first, 258, 28),
-            ("必修 第一册", first, 259, 18),
-            ("必修 第二册", second, 269, 27),
-            ("必修 第二册", second, 270, 25),
+        let selective = "d0fd2c1f-6b4f-43f0-8229-de0a53b197df";
+        for (volume, book_id, grade, printed, pdf_page, expected) in [
+            ("必修 第一册", first, 10, 258, 265, 28),
+            ("必修 第一册", first, 10, 259, 266, 18),
+            ("必修 第二册", second, 10, 269, 276, 27),
+            ("必修 第二册", second, 10, 270, 277, 25),
+            ("选择性必修 第一册", selective, 11, 147, 152, 29),
         ] {
-            let reference = format!("https://jks-ai.bdfz.net/pdf/{book_id}#page={}", printed + 7);
+            let reference = format!("https://jks-ai.bdfz.net/pdf/{book_id}#page={pdf_page}");
             let mut count = 0;
             for topic in graph.topics.values().filter(|t| t.subject == "数学") {
                 for edition in topic.editions.iter().filter(|e| {
@@ -1642,7 +1670,7 @@ mod tests {
                         && e.unit.as_deref() == Some("部分中英文词汇索引")
                         && e.reference.as_deref() == Some(&reference)
                 }) {
-                    assert_eq!(edition.grade, Some(10));
+                    assert_eq!(edition.grade, Some(grade));
                     assert!(
                         edition
                             .location
@@ -3769,6 +3797,9 @@ mod tests {
             reason: "cycle test".into(),
         });
         let error = Catalog::build(content).err().unwrap();
-        assert!(error.to_string().contains("prerequisite cycle"));
+        assert!(
+            error.to_string().contains("prerequisite cycle"),
+            "expected a prerequisite cycle, got {error}"
+        );
     }
 }
