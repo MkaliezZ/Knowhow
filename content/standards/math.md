@@ -1,5 +1,7 @@
 # 数学课标、教材与诊断题
 
+六上数学的 49 个在库点有 50 处原页练习。圆心定位、圆罐捆扎、同分达标和单利问题均已入库。 [本册逐页选练](../textbooks/math-primary-pep-six-upper.md)
+
 一下数学的 49 个已登记知识点均已配齐本册题组，覆盖认识平面图形、数与运算、购物活动和复习。 [逐页选练](../textbooks/math-primary-pep-one-lower.md)
 
 五上数学的 56 个已登记知识点已配齐本册题组，含密铺专题、复习与关联和书后植树问题。 [逐页选练](../textbooks/math-primary-pep-five-upper.md)

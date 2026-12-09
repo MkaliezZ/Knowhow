@@ -1580,9 +1580,10 @@ mod tests {
         enum Pages {
             Pdf(&'static str),
             PublishedPdf(&'static str),
+            PdfOrImages(&'static str),
             Images(&'static str),
         }
-        use Pages::{Images, Pdf, PublishedPdf};
+        use Pages::{Images, Pdf, PdfOrImages, PublishedPdf};
 
         let graph = Catalog::embedded().unwrap();
         for (subject, edition, volume, pages, minimum_topics) in [
@@ -1942,13 +1943,48 @@ mod tests {
                 ),
                 1,
             ),
+            (
+                "数学",
+                "人教版（2022课标）",
+                "六年级上册",
+                Images("845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637"),
+                49,
+            ),
+            (
+                "物理",
+                "人教版（2017课标）",
+                "必修第一册",
+                PdfOrImages("708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495"),
+                64,
+            ),
+            (
+                "地理",
+                "人教版（普通高中）",
+                "必修第二册",
+                PdfOrImages("8452d2cf-1a23-4656-84b9-26616cbd2eff.t/zh-CN/1787023154905"),
+                51,
+            ),
+            (
+                "地理",
+                "人教版（普通高中教科书）",
+                "普通高中教科书·地理必修 第二册",
+                Images("8452d2cf-1a23-4656-84b9-26616cbd2eff.t/zh-CN/1787023154905"),
+                2,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],
                 PublishedPdf(url) => vec![format!("{url}#page=")],
-                Images(asset) => (1..=3)
-                    .map(|mirror| format!("https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{asset}/transcode/image/"))
-                    .collect(),
+                Images(asset) | PdfOrImages(asset) => {
+                    let mut prefixes: Vec<_> = (1..=3)
+                        .map(|mirror| format!("https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{asset}/transcode/image/"))
+                        .collect();
+                    if matches!(pages, PdfOrImages(_)) {
+                        let (book_id, _) = asset.split_once(".t/").expect("教材书影路径含资源编号");
+                        prefixes.push(format!("https://jks-ai.bdfz.net/pdf/{book_id}#page="));
+                    }
+                    prefixes
+                }
             };
             let mut registered = 0;
             for topic in graph.topics.values().filter(|t| t.subject == subject) {
