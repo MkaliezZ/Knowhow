@@ -1872,6 +1872,20 @@ mod tests {
                 Images("540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563"),
                 76,
             ),
+            (
+                "数学",
+                "人教版（2022课标）",
+                "三年级下册",
+                Images("8666a8bd-a0e7-49aa-ba07-bf419ceead24.t/zh-CN/1772437368975"),
+                54,
+            ),
+            (
+                "历史",
+                "统编版",
+                "选择性必修3 文化交流与传播",
+                Images("f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365"),
+                63,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],

@@ -4946,7 +4946,8 @@
         "math.length-mm-dm-km-scale-selection",
         "math.rounding-place-interval",
         "math.small-length-stack-divide-per-layer",
-        "math.choose-decimal-rounded-precision-with-place-value-evidence"
+        "math.choose-decimal-rounded-precision-with-place-value-evidence",
+        "math.bracket-a-primary-division-result-with-nearby-divisible-tens"
       ],
       "questions": [
         "math.relative-budget-estimate-bound-safe.q1",
@@ -4969,7 +4970,9 @@
         "math.choose-decimal-rounded-precision-with-place-value-evidence.q2",
         "math.choose-decimal-rounded-precision-with-place-value-evidence.q3",
         "math.choose-decimal-rounded-precision-with-place-value-evidence.q4",
-        "math.rounding-place-interval.q5"
+        "math.rounding-place-interval.q5",
+        "math.bracket-a-primary-division-result-with-nearby-divisible-tens.basic",
+        "math.bracket-a-primary-division-result-with-nearby-divisible-tens.transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5333,7 +5336,8 @@
       "topics": [
         "math.infer-view-ambiguity-request-second-view",
         "math.perimeter-area-separate-under-fixed-boundary",
-        "math.area-unit-scale-choose-square-measure"
+        "math.area-unit-scale-choose-square-measure",
+        "math.recognize-edge-connected-four-square-puzzles-under-turns"
       ],
       "questions": [
         "math.infer-view-ambiguity-request-second-view.q1",
@@ -5343,10 +5347,13 @@
         "math.area-unit-scale-choose-square-measure.q3",
         "math.area-unit-scale-choose-square-measure.q2",
         "math.area-unit-scale-choose-square-measure.q1",
-        "math.infer-view-ambiguity-request-second-view.q2"
+        "math.infer-view-ambiguity-request-second-view.q2",
+        "math.recognize-edge-connected-four-square-puzzles-under-turns.basic",
+        "math.recognize-edge-connected-four-square-puzzles-under-turns.transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -5406,7 +5413,8 @@
         "math.collect-data-select-method-match-question",
         "math.frequency-table-category",
         "math.scaled-pictograph-use-key-interval",
-        "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total"
+        "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total",
+        "math.classify-integer-measurements-on-the-boundaries-of-bands"
       ],
       "questions": [
         "math.collect-data-select-method-match-question.q1",
@@ -5421,10 +5429,13 @@
         "math.collect-data-select-method-match-question.q4",
         "math.scaled-pictograph-use-key-interval.q1",
         "math.scaled-pictograph-use-key-interval.q2",
-        "math.frequency-table-category.q4"
+        "math.frequency-table-category.q4",
+        "math.classify-integer-measurements-on-the-boundaries-of-bands.basic",
+        "math.classify-integer-measurements-on-the-boundaries-of-bands.transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -5433,7 +5444,8 @@
       "topics": [
         "math.identify-what-a-category-tally-can-no-longer-reveal-about-order-or-individuals",
         "math.statistics-context-scope-bounded-claim",
-        "math.reconcile-total-change-with-signed-category-differences-from-paired-bars"
+        "math.reconcile-total-change-with-signed-category-differences-from-paired-bars",
+        "math.count-distinct-pupils-from-two-overlapping-class-lists"
       ],
       "questions": [
         "math.identify-what-a-category-tally-can-no-longer-reveal-about-order-or-individuals.q1",
@@ -5442,10 +5454,13 @@
         "math.statistics-context-scope-bounded-claim.q4",
         "math.reconcile-total-change-with-signed-category-differences-from-paired-bars.q2",
         "math.reconcile-total-change-with-signed-category-differences-from-paired-bars.q4",
-        "math.identify-what-a-category-tally-can-no-longer-reveal-about-order-or-individuals.q2"
+        "math.identify-what-a-category-tally-can-no-longer-reveal-about-order-or-individuals.q2",
+        "math.count-distinct-pupils-from-two-overlapping-class-lists.basic",
+        "math.count-distinct-pupils-from-two-overlapping-class-lists.transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -5508,7 +5523,9 @@
         "math.mean-by-equal-sharing-redistribution.q4",
         "math.mean-reconstruct-total-and-missing-entry.q1",
         "math.mean-reconstruct-total-and-missing-entry.q2",
-        "math.mean-by-equal-sharing-redistribution.q3"
+        "math.mean-by-equal-sharing-redistribution.q3",
+        "math.mean-by-equal-sharing-redistribution.grade-three-electricity-basic",
+        "math.mean-by-equal-sharing-redistribution.grade-three-electricity-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
