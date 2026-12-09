@@ -2148,6 +2148,15 @@ mod tests {
                 Images("8cfc5a2a-425c-4b9a-a97c-e78d4a4c1e3a.t/zh-CN/1787023026468"),
                 37,
             ),
+            (
+                "生物",
+                "教育部生物学课程标准（地方选修模块建议）",
+                "现实生活应用",
+                PublishedPdf(
+                    "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf",
+                ),
+                7,
+            ),
         ] {
             let prefixes = match pages {
                 Pdf(id) => vec![format!("https://jks-ai.bdfz.net/pdf/{id}#page=")],
@@ -2199,6 +2208,81 @@ mod tests {
                 "{volume} 仅有 {registered} 个在库知识点"
             );
         }
+    }
+
+    #[test]
+    fn marine_geography_sections_offer_printed_page_practice_for_every_registered_topic() {
+        let graph = Catalog::embedded().unwrap();
+        let sections = [
+            (2, "第一章第一节 地球上的海与洋"),
+            (5, "第一章第二节 人类对海洋的探索与认识"),
+            (10, "第二章第一节 海岸"),
+            (15, "第二章第二节 海底地形的分布"),
+            (19, "第二章第三节 海底地形的形成"),
+            (24, "第三章第一节 海水的温度和盐度"),
+            (28, "第三章第二节 海水的运动"),
+            (36, "第四章第一节 海—气相互作用及其影响"),
+            (41, "第四章第二节 厄尔尼诺和拉尼娜现象"),
+            (46, "第五章第一节 海岸带的开发"),
+            (52, "第五章第二节 海洋资源的开发利用"),
+            (59, "第五章第三节 海洋能的开发利用"),
+            (62, "第五章第四节 海洋空间的开发利用"),
+            (68, "第六章第一节 海洋自然灾害与防范"),
+            (74, "第六章第二节 海洋环境问题与环境保护"),
+            (81, "第六章第三节 维护海洋权益，加强国际合作"),
+        ];
+        let mut covered = std::collections::BTreeSet::new();
+        let mut topics = 0;
+        for topic in graph.topics.values().filter(|t| t.subject == "地理") {
+            let mut registered = false;
+            let mut paired = false;
+            for entry in topic.editions.iter().filter(|e| {
+                e.name == "人教版普通高中课程标准实验教科书（2005年版）"
+                    && e.volume == "选修2 海洋地理"
+            }) {
+                registered = true;
+                if entry.diagnostic_questions.is_empty() {
+                    continue;
+                }
+                let page: u8 = entry
+                    .reference
+                    .as_deref()
+                    .unwrap()
+                    .strip_prefix("https://www.dljs.net/uploads/allimg/rjxx2/")
+                    .unwrap()
+                    .strip_suffix(".jpg")
+                    .unwrap()
+                    .parse()
+                    .unwrap();
+                assert!((2..=85).contains(&page));
+                let (_, section) = sections
+                    .iter()
+                    .rev()
+                    .find(|(first, _)| *first <= page)
+                    .unwrap();
+                assert_eq!(entry.unit.as_deref(), Some(*section));
+                assert_eq!(entry.grade, Some(12));
+                assert!(entry.location.starts_with(&format!("印刷第 {page} 页")));
+                assert!(entry.has_page_reference());
+                let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
+                    panic!("原页题组应有基础和迁移两题 {}", topic.id);
+                };
+                for (id, kind) in [(basic, false), (transfer, true)] {
+                    let question = &graph.questions[id];
+                    assert_eq!(question.topic, topic.id);
+                    assert_eq!(question.transfer, kind);
+                    assert!(!question.preview);
+                }
+                covered.insert(*section);
+                paired = true;
+            }
+            if registered {
+                assert!(paired, "缺少本册原页题组 {}", topic.id);
+                topics += 1;
+            }
+        }
+        assert!(topics >= 41);
+        assert_eq!(covered.len(), sections.len());
     }
 
     #[test]
