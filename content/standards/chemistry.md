@@ -12,7 +12,7 @@
 
 九下化学登记的 58 个知识点已全部配齐本册原页题组。第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。 [九下化学逐页选练](../textbooks/chemistry-junior-pep-nine-lower.md)
 
-九年级与普通高中现有 437 个知识点、1,727 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
+九年级与普通高中现有 443 个知识点、1,739 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
 
 ## 九年级
 
@@ -36,6 +36,8 @@
 - 九年级下册。[国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 ## 普通高中
+
+三个选修系列按印刷第 52–61 页配有 92 个活动入口，涉及 10 个内容主题和 11 条可书面检验的学业要求。可练习校园包装周转、食醋总酸换算、膜截留率和水回收率等任务。 [逐页活动索引](chemistry-elective-series.md)
 
 高中修订版原书108个PDF文件页，文件页比印刷页大3。已逐项核对 220 个条目，其中 219 项有书面题证。发展中的化学科学系列第4项学业要求关注学生的兴趣和志向，记入自主选题与后续学习观察。 [修订版原书](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf) · [学校发布页](https://www.scmlzx.net/news/202511/497838942620618752.html)
 

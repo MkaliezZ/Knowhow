@@ -1,5 +1,7 @@
 # 数学课标、教材与诊断题
 
+高中历史选修《选修2-2》可从 10 个印刷页选练。大学层次的选修拓展读物按资料名称另列。 [数学选修与拓展逐页清单](../textbooks/math-senior-historical-and-extension.md)
+
 小学数学现有 469 个在库知识点，均能从同一条原页记录进入基础题和迁移题。四上试商题要求把试商乘回，看剩下的钱够不够再买一个。五下用拼接的正方体区分接触面和重叠的体积。 [四上试商与余数](../textbooks/math-primary-pep-four-upper.md#2011-课标版的试商与余数) · [五下体积](../textbooks/math-primary-pep-five-lower.md#长方体和正方体)
 
 四下数学的两个版本名现可选同一套 56 个知识点、64 组原页练习。第 16 页用三个方向的视图还原积木，第 75 页从逐轮小数得分排累计名次，两份无页码附页可分别练对折和平移。 [四下数学逐页选练](../textbooks/math-primary-pep-four-lower-2022-reviewed.md)

@@ -17887,8 +17887,338 @@
       "across_all_editions_unpaired": 5
     }
   },
+  "senior_electives_and_junior_science_page_practice": {
+    "recorded_on": "2026-12-09",
+    "topics": 23971,
+    "diagnostic_topics": 23907,
+    "diagnostic_questions": 129555,
+    "graph_links": 33641,
+    "cross_subject_links": 5205,
+    "weakly_connected_components": 1,
+    "isolated_topics": 0,
+    "paired_diagnostic_topics": 21462,
+    "remaining_diagnostic_topics": 2445,
+    "nine_priority": {
+      "registered": 8036,
+      "paired": 7891,
+      "remaining_by_subject": {
+        "英语": 0,
+        "数学": 32,
+        "语文": 0,
+        "物理": 0,
+        "化学": 0,
+        "生物": 25,
+        "历史": 0,
+        "地理": 88,
+        "道德与法治": 0
+      },
+      "remaining_by_band": {
+        "高中": 145
+      }
+    },
+    "other_eight_remaining": 2300,
+    "new_topics": 8,
+    "new_questions": 78,
+    "new_links": 27,
+    "new_cross_subject_links": 9,
+    "activities_by_subject": {
+      "化学": 92,
+      "生物": 12,
+      "数学": 39,
+      "地理": 55,
+      "科学": 21
+    },
+    "closed_pre_existing_gaps": {
+      "化学": 25,
+      "地理": 42,
+      "数学": 31,
+      "生物": 12,
+      "科学": 19
+    },
+    "verification": {
+      "rust_tests": 187,
+      "clippy": true,
+      "fmt": true,
+      "check": true,
+      "coverage_enforced": true,
+      "tables_checked": true,
+      "existing_content_preserved": true,
+      "acyclic": true,
+      "nine_priority_http": 47,
+      "other_eight_http": 50,
+      "activities": 219,
+      "browser_answers": 438,
+      "http_requests": 2625,
+      "resumed": 219
+    },
+    "verified_sources": {
+      "普通高中化学课程标准（2025年修订） · 选修系列1 · 实验化学 · 12年级": {
+        "activities": 38,
+        "distinct_topics": 37,
+        "source_example": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=55",
+        "http_requests": 440
+      },
+      "普通高中化学课程标准（2025年修订） · 选修系列2 · 化学与社会 · 12年级": {
+        "activities": 27,
+        "distinct_topics": 24,
+        "source_example": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=60",
+        "http_requests": 316
+      },
+      "普通高中化学课程标准（2025年修订） · 选修系列3 · 发展中的化学科学 · 12年级": {
+        "activities": 27,
+        "distinct_topics": 26,
+        "source_example": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=63",
+        "http_requests": 316
+      },
+      "Hebert 等（专题读物） · 哥斯达黎加弄蝶研究 · 11年级": {
+        "activities": 1,
+        "distinct_topics": 1,
+        "source_example": "https://dnabarcoding101.org/files/references/Butterflies.pdf#page=1",
+        "http_requests": 19
+      },
+      "联合国粮农组织及世卫组织食品法典委员会 · 公开配套资料（课堂应用） · 11年级": {
+        "activities": 1,
+        "distinct_topics": 1,
+        "source_example": "https://www.fao.org/input/download/standards/175/CXS_283e.pdf#page=1",
+        "http_requests": 17
+      },
+      "国际益生菌和益生元科学协会公众教育读本 · 公开配套资料（课堂应用） · 11年级": {
+        "activities": 3,
+        "distinct_topics": 3,
+        "source_example": "https://isappscience.org/wp-content/uploads/2019/04/FermentedFoods_outline_rev1029.pdf#page=1",
+        "http_requests": 39
+      },
+      "教育部生物学课程标准（地方选修模块建议） · 学业发展基础 · 12年级": {
+        "activities": 5,
+        "distinct_topics": 5,
+        "source_example": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=47",
+        "http_requests": 70
+      },
+      "美国环境保护署公民科学教育手册 · 公开配套资料（课堂应用） · 11年级": {
+        "activities": 2,
+        "distinct_topics": 2,
+        "source_example": "https://19january2021snapshot.epa.gov/sites/static/files/2019-03/documents/508_csqapphandbook_3_5_19_mmedits.pdf#page=17",
+        "http_requests": 30
+      },
+      "OpenStax 微积分（选修拓展） · Calculus Volume 1 · 12年级": {
+        "activities": 16,
+        "distinct_topics": 14,
+        "source_example": "https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-1_-_WEB.pdf#page=91",
+        "http_requests": 196
+      },
+      "人教A版（2003课标选修·历史教材） · 选修2-2 · 12年级": {
+        "activities": 10,
+        "distinct_topics": 8,
+        "source_example": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE2-2.pdf#page=27",
+        "http_requests": 124
+      },
+      "佐治亚理工学院线性代数（选修拓展） · Interactive Linear Algebra · 12年级": {
+        "activities": 13,
+        "distinct_topics": 11,
+        "source_example": "https://textbooks.math.gatech.edu/ila/ila.pdf#page=41",
+        "http_requests": 162
+      },
+      "人教版普通高中课程标准实验教科书（2005年版） · 选修1 宇宙与地球 · 12年级": {
+        "activities": 30,
+        "distinct_topics": 30,
+        "source_example": "https://www.dljs.net/uploads/allimg/rjxx1/14.jpg",
+        "http_requests": 350
+      },
+      "人教版（普通高中课程标准实验教科书） · 选修4 城乡规划（历史版） · 12年级": {
+        "activities": 25,
+        "distinct_topics": 25,
+        "source_example": "https://www.dljs.net/uploads/allimg/rjxx4/41.jpg",
+        "http_requests": 295
+      },
+      "义务教育科学课程标准（2022年版2025年修订） · 第四学段（七至九年级） · 7年级": {
+        "activities": 11,
+        "distinct_topics": 10,
+        "source_example": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120258271.webp",
+        "http_requests": 128
+      },
+      "义务教育科学课程标准（2022年版2025年修订） · 第四学段（七至九年级） · 8年级": {
+        "activities": 7,
+        "distinct_topics": 7,
+        "source_example": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120258271.webp",
+        "http_requests": 84
+      },
+      "义务教育科学课程标准（2022年版2025年修订） · 第四学段（七至九年级） · 9年级": {
+        "activities": 3,
+        "distinct_topics": 2,
+        "source_example": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120258271.webp",
+        "http_requests": 39
+      }
+    },
+    "next": {
+      "geography": "高中历史选修《自然灾害与防治》12个未配点",
+      "math": "优先正式教材，另有《Calculus Volume 3》6个已登记拓展点待补",
+      "biology": "25个在库点待配，其中7个需补具体原页；继续核对实际课堂观察证据",
+      "ordinary_science": "19/692个在库点有同页题组，第四学段两个单元已核对",
+      "coverage_scope": "同页题组以在库知识点去重，未登记的正式教材内容及课堂实作另行核验",
+      "geography_source_pages": [
+        {
+          "topic": "geography.disaster-loss-absolute-and-relative-recovery-denominators",
+          "readiness": "原页可推进",
+          "sources": [
+            "https://www.dljs.net/uploads/allimg/rjxx5/4.jpg",
+            "https://www.dljs.net/uploads/allimg/rjxx5/5.jpg"
+          ]
+        },
+        {
+          "topic": "geography.debris-flow-catchment-channel-fan-and-blockage",
+          "readiness": "原页可推进",
+          "sources": [
+            "https://www.dljs.net/uploads/allimg/rjxx5/13.jpg"
+          ]
+        },
+        {
+          "topic": "geography.coastal-compound-flood-sea-boundary-and-river-flow",
+          "readiness": "需配资料",
+          "sources": [
+            "https://www.dljs.net/uploads/allimg/rjxx5/41.jpg",
+            "https://www.dljs.net/uploads/allimg/rjxx5/42.jpg"
+          ]
+        },
+        {
+          "topic": "geography.migratory-insect-crop-damage-area-and-verification",
+          "readiness": "原页可推进",
+          "sources": [
+            "https://www.dljs.net/uploads/allimg/rjxx5/58.jpg",
+            "https://www.dljs.net/uploads/allimg/rjxx5/59.jpg"
+          ]
+        },
+        {
+          "topic": "geography.rodent-damage-field-storage-signs-and-standardized-comparison",
+          "readiness": "需配资料",
+          "sources": [
+            "https://www.dljs.net/uploads/allimg/rjxx5/60.jpg",
+            "https://www.dljs.net/uploads/allimg/rjxx5/59.jpg"
+          ]
+        },
+        {
+          "topic": "geography.human-slope-modification-drainage-and-residual-landslide-risk",
+          "readiness": "需配资料",
+          "sources": [
+            "https://www.dljs.net/uploads/allimg/rjxx5/12.jpg",
+            "https://www.dljs.net/uploads/allimg/rjxx5/19.jpg"
+          ]
+        },
+        {
+          "topic": "geography.floodplain-development-levee-protection-and-risk-transfer",
+          "readiness": "原页可推进",
+          "sources": [
+            "https://www.dljs.net/uploads/allimg/rjxx5/44.jpg",
+            "https://www.dljs.net/uploads/allimg/rjxx5/22.jpg"
+          ]
+        },
+        {
+          "topic": "geography.same-hazard-comparable-intensity-damage-and-recording",
+          "readiness": "原页可推进",
+          "sources": [
+            "https://www.dljs.net/uploads/allimg/rjxx5/6.jpg",
+            "https://www.dljs.net/uploads/allimg/rjxx5/21.jpg"
+          ]
+        },
+        {
+          "topic": "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard",
+          "readiness": "原页可推进",
+          "sources": [
+            "https://www.dljs.net/uploads/allimg/rjxx5/35.jpg",
+            "https://www.dljs.net/uploads/allimg/rjxx5/36.jpg"
+          ]
+        },
+        {
+          "topic": "geography.china-seasonal-hazard-regions-coast-north-and-river-basins",
+          "readiness": "原页可推进",
+          "sources": [
+            "https://www.dljs.net/uploads/allimg/rjxx5/29.jpg",
+            "https://www.dljs.net/uploads/allimg/rjxx5/46.jpg"
+          ]
+        },
+        {
+          "topic": "geography.slope-warning-precursors-multiple-signals-and-reporting",
+          "readiness": "需配资料",
+          "sources": [
+            "https://www.dljs.net/uploads/allimg/rjxx5/37.jpg",
+            "https://www.dljs.net/uploads/allimg/rjxx5/63.jpg"
+          ]
+        },
+        {
+          "topic": "geography.community-flood-drill-confirmation-accessible-assistance-and-return",
+          "readiness": "需配资料",
+          "sources": [
+            "https://www.dljs.net/uploads/allimg/rjxx5/77.jpg",
+            "https://www.dljs.net/uploads/allimg/rjxx5/83.jpg"
+          ]
+        }
+      ],
+      "math_extension_source_pages": [
+        {
+          "topic": "math.elective-use-the-cross-product-to-build-an-oriented-normal-and-measure-parallelogram-area",
+          "basis": "直接依据",
+          "printed_pages": [
+            174,
+            167,
+            173
+          ],
+          "qualification": "先交代哪两边和外积顺序；面积取模。两向量平行或一向量为零时不能归一化。"
+        },
+        {
+          "topic": "math.elective-calculate-partial-derivatives-by-holding-one-coordinate-fixed-and-interpreting-axis-directions",
+          "basis": "直接依据",
+          "printed_pages": [
+            371,
+            373
+          ],
+          "qualification": "把沿 x、y 坐标方向的截线斜率与两坐标同时改变的情境区分。"
+        },
+        {
+          "topic": "math.elective-find-a-two-variable-stationary-point-and-compare-interior-and-boundary-candidates",
+          "basis": "直接依据，第4.40例只采用核算无误的 b 项",
+          "printed_pages": [
+            447,
+            448,
+            450,
+            451
+          ],
+          "qualification": "第448页4.40(a)算得矩形内点(3,1)函数值17，第449页却误将边界值20写成全域最小值。由 f＝(x−y−2)²＋3(y−1)²＋17 可复核内点才是最小点。"
+        },
+        {
+          "topic": "math.elective-read-radius-pitch-and-direction-from-a-helical-space-parametrization",
+          "basis": "公式直接支持，必须由解析式核算",
+          "printed_pages": [
+            688,
+            262,
+            264
+          ],
+          "qualification": "第264页表3.3中 t＝0 的向量写为4i，与表题的单位半径公式不符，亦有其他表项错误。第285页带 N 圈的公式中 h 是全高，由公式可得每圈 h/N；中文记录不采用该页括注。"
+        },
+        {
+          "topic": "math.elective-rescale-an-elliptic-disk-to-bound-a-quadratic-objective",
+          "basis": "跨页组合依据",
+          "printed_pages": [
+            630,
+            447,
+            469
+          ],
+          "qualification": "第630页原任务求积分；把平方加权目标在单位圆盘上估界、给出取等号的点，是跨页迁移，需要明确给出推导。第469页是等式约束的边界，不能替代整个闭椭圆盘。"
+        },
+        {
+          "topic": "math.elective-use-a-common-normal-for-the-distance-between-skew-lines",
+          "basis": "直接依据",
+          "printed_pages": [
+            204,
+            205,
+            206
+          ],
+          "qualification": "取投影的绝对值作为距离；若两方向平行，叉积为零，原步骤不能单位化。"
+        }
+      ],
+      "math_extension_source": "https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf"
+    }
+  },
   "next_focus": {
-    "subject": "九科已登记 8,028 个知识点，7,773 个配有同一原页的基础与迁移题。剩余 255 个均在高中，地理 130、数学 63、生物 37、化学 25。小学数学 469 个在库点均有同页题组，五下两个库内版本名均可选同一套 52 组。下一批接续高中《实验化学》课程标准的四个主题与五条学业要求，补充高中生物资料、地理《宇宙与地球》和高中数学历史选修册。其他八门普通学科还有 2,319 个在库点缺同页题组。继续逐册核查尚未登记的知识与课堂操作，建立图谱关联，其余小语种最后开发。",
+    "subject": "九门优先学科共有 8,036 个在库知识点，7,891 个已有同一原页的基础题和迁移题。剩余 145 个均在高中，地理 88、数学 32、生物 25。其余八门普通学科还有 2,300 个在库点待配。继续按教材册次核对尚未建档的内容和课堂任务，其余小语种最后开发。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

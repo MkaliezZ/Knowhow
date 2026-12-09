@@ -1585,8 +1585,55 @@ mod tests {
         }
         use Pages::{Images, Pdf, PdfOrImages, PublishedPdf};
 
+        const SENIOR_CHEMISTRY_STANDARD: &str = "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf";
         let graph = Catalog::embedded().unwrap();
         for (subject, edition, volume, pages, minimum_topics) in [
+            (
+                "数学",
+                "佐治亚理工学院线性代数（选修拓展）",
+                "Interactive Linear Algebra",
+                PublishedPdf("https://textbooks.math.gatech.edu/ila/ila.pdf"),
+                11,
+            ),
+            (
+                "数学",
+                "OpenStax 微积分（选修拓展）",
+                "Calculus Volume 1",
+                PublishedPdf(
+                    "https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-1_-_WEB.pdf",
+                ),
+                14,
+            ),
+            (
+                "数学",
+                "人教A版（2003课标选修·历史教材）",
+                "选修2-2",
+                PublishedPdf(
+                    "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE2-2.pdf",
+                ),
+                8,
+            ),
+            (
+                "化学",
+                "普通高中化学课程标准（2025年修订）",
+                "选修系列1 · 实验化学",
+                PublishedPdf(SENIOR_CHEMISTRY_STANDARD),
+                37,
+            ),
+            (
+                "化学",
+                "普通高中化学课程标准（2025年修订）",
+                "选修系列2 · 化学与社会",
+                PublishedPdf(SENIOR_CHEMISTRY_STANDARD),
+                24,
+            ),
+            (
+                "化学",
+                "普通高中化学课程标准（2025年修订）",
+                "选修系列3 · 发展中的化学科学",
+                PublishedPdf(SENIOR_CHEMISTRY_STANDARD),
+                26,
+            ),
             (
                 "数学",
                 "人教版（2011课标）",
@@ -2446,6 +2493,30 @@ mod tests {
     #[test]
     fn historical_geography_electives_offer_printed_page_practice_in_every_section() {
         let graph = Catalog::embedded().unwrap();
+        let cosmos = [
+            (2, "第一章第一节 天体和星空"),
+            (15, "第一章第二节 探索宇宙"),
+            (24, "第一章第三节 恒星的一生和宇宙的演化"),
+            (38, "第二章第一节 太阳和太阳系"),
+            (49, "第二章第二节 月球和地月系"),
+            (56, "第二章第三节 月相和潮汐变化"),
+            (64, "第三章第一节 地球的早期演化和地质年代"),
+            (74, "第三章第二节 板块构造学说"),
+            (81, "第三章第三节 地表形态的变化"),
+        ];
+        let planning = [
+            (2, "第一章第一节 聚落的形成和发展"),
+            (14, "第一章第二节 城市化与城市环境问题"),
+            (26, "第二章第一节 城市空间形态及变化"),
+            (33, "第二章第二节 城镇布局与协调发展"),
+            (39, "第二章第三节 城乡特色景观与传统文化的保护"),
+            (46, "第三章第一节 城乡规划的内容及意义"),
+            (52, "第三章第二节 城乡土地利用与功能分区"),
+            (57, "第三章第三节 城乡规划中的主要产业布局"),
+            (66, "第四章第一节 城乡人居环境"),
+            (75, "第四章第二节 城乡商业与生活环境"),
+            (80, "第四章第三节 城乡公共服务设施与生活环境"),
+        ];
         let marine = [
             (2, "第一章第一节 地球上的海与洋"),
             (5, "第一章第二节 人类对海洋的探索与认识"),
@@ -2479,6 +2550,22 @@ mod tests {
             (76, "第五章第二节 参与旅游环境保护"),
         ];
         for (edition, volume, prefix, sections, last_page, min_topics) in [
+            (
+                "人教版（普通高中课程标准实验教科书）",
+                "选修4 城乡规划（历史版）",
+                "https://www.dljs.net/uploads/allimg/rjxx4/",
+                &planning[..],
+                81,
+                25,
+            ),
+            (
+                "人教版普通高中课程标准实验教科书（2005年版）",
+                "选修1 宇宙与地球",
+                "https://www.dljs.net/uploads/allimg/rjxx1/",
+                &cosmos[..],
+                84,
+                30,
+            ),
             (
                 "人教版普通高中课程标准实验教科书（2005年版）",
                 "选修2 海洋地理",
