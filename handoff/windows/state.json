@@ -13853,8 +13853,100 @@
       "nine_subject_sample": true
     }
   },
+  "senior_physics_third_chemistry_first_governance_and_junior_biology_eight_lower_complete_book_page_practice": {
+    "books": [
+      {
+        "edition": "人教版（2017课标）",
+        "volume": "必修第三册",
+        "source_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dcd8cc6b-5380-4008-a2d0-a061f24d34dd&catalogType=tchMaterial&subCatalog=dzjc",
+        "guide": "content/textbooks/physics-senior-pep-required-third.md",
+        "registered_and_paired": 92,
+        "book_page_activities": 96,
+        "distinct_printed_pages": 64,
+        "new_activities": 44,
+        "new_topics": 2,
+        "new_questions": 4,
+        "new_links": 2,
+        "new_cross_subject_links": 0,
+        "edge_answers": 88,
+        "http_requests": 514,
+        "sessions_resumed": 44
+      },
+      {
+        "edition": "人教版（2017课标）",
+        "volume": "必修第一册",
+        "source_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5cd19072-e40d-4a73-8580-7b7ada5d4005&catalogType=tchMaterial&subCatalog=dzjc",
+        "guide": "content/textbooks/chemistry-senior-pep-required-first.md",
+        "registered_and_paired": 68,
+        "book_page_activities": 76,
+        "distinct_printed_pages": 63,
+        "new_activities": 28,
+        "new_topics": 2,
+        "new_questions": 4,
+        "new_links": 2,
+        "new_cross_subject_links": 0,
+        "edge_answers": 56,
+        "http_requests": 331,
+        "sessions_resumed": 28
+      },
+      {
+        "edition": "人教版（2022课标）",
+        "volume": "八年级下册",
+        "source_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84&catalogType=tchMaterial&subCatalog=dzjc",
+        "guide": "content/textbooks/biology-junior-pep-eight-lower.md",
+        "registered_and_paired": 61,
+        "book_page_activities": 61,
+        "distinct_printed_pages": 49,
+        "new_activities": 61,
+        "new_topics": 2,
+        "new_questions": 4,
+        "new_links": 3,
+        "new_cross_subject_links": 1,
+        "edge_answers": 122,
+        "http_requests": 684,
+        "sessions_resumed": 61
+      },
+      {
+        "edition": "统编版",
+        "volume": "选择性必修1 国家制度与社会治理",
+        "source_reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=dzjc",
+        "guide": "content/textbooks/history-senior-governance-selective-first.md",
+        "registered_and_paired": 66,
+        "book_page_activities": 66,
+        "distinct_printed_pages": 51,
+        "new_activities": 65,
+        "new_topics": 2,
+        "new_questions": 6,
+        "new_links": 3,
+        "new_cross_subject_links": 1,
+        "edge_answers": 130,
+        "http_requests": 733,
+        "sessions_resumed": 65
+      }
+    ],
+    "nine_subjects": {
+      "registered": 7847,
+      "page_practice": 6303,
+      "remaining": 1544
+    },
+    "catalog": {
+      "topics": 23782,
+      "diagnostic_questions": 128770,
+      "links": 33286,
+      "cross_subject_links": 5138,
+      "weakly_connected_components": 1
+    },
+    "verification": {
+      "rust_tests": 180,
+      "clippy": true,
+      "fmt": true,
+      "check": true,
+      "coverage_enforced": true,
+      "nine_subject_sample": true
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科 7,839 个在库点，仍有 1,720 个待配同一原页的基础与迁移题。物理必修第三册、化学必修第一册、八下生物与历史《国家制度与社会治理》共涉及其中 176 个。同时核对尚未登记的教材细分点和先修关系，其余小语种后置。",
+    "subject": "九科 7,847 个在库点中有 1,544 个尚缺同一原页的基础与迁移题。接续六上英语、五下语文、四下道德与法治等九册。六门尚缺题组的学科所列教材涉及 292 个跨版本缺口。其余小语种后置，逐页核对尚未登记的细分点及关联。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
