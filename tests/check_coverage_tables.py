@@ -1,5 +1,6 @@
 """Check the subject tables in STATUS.md against the built catalog and standards."""
 
+from collections import Counter
 import json
 from pathlib import Path
 import subprocess
@@ -35,12 +36,28 @@ def check_counts(rows, expected):
             raise ValueError(f"{name}：表中 {actual}，当前数据 {values}")
 
 
+def check_subject_totals(lines, report):
+    rows = table(lines, "| 学科 | 已有知识点 | 诊断题 |")
+    total = rows.pop("**合计**")
+    expected = {}
+    for name, counts in report["subject_coverage"].items():
+        label = "生物学" if name == "生物" else name
+        expected[label] = [
+            counts["topics"], counts["diagnostic_questions"],
+            counts["topics"] - counts["with_edition"],
+        ]
+    check_counts({name: [r[0], r[1], r[3]] for name, r in rows.items()}, expected)
+    sums = [sum(int(r[i].replace(",", "")) for r in rows.values()) for i in range(4)]
+    check_counts({"合计": [cell.strip("*") for cell in total]}, {"合计": sums})
+
+
 def main(executable):
     report = json.loads(subprocess.check_output(
         [str(executable.resolve()), "coverage", "--enforce"], cwd=ROOT
     ))
     coverage = report["subject_coverage"]
     lines = (ROOT / "content/standards/STATUS.md").read_text(encoding="utf-8").splitlines()
+    check_subject_totals(lines, report)
     priority = {}
     for name in PRIORITY:
         counts = coverage[name]
@@ -61,6 +78,15 @@ def main(executable):
     check_counts(table(lines, "| 学科 | 在库知识点 | 已有原页定位 |"), other)
 
     stages = table(lines, "| 学科 | 小学知识点／诊断题 |")
+    topic_stages = {}
+    question_topics = {}
+    content = ROOT / "content"
+    for path in [content / "curriculum.json", *sorted((content / "subjects").glob("*.json"))]:
+        pack = json.loads(path.read_bytes())
+        topic_stages.update({t["id"]: (t["subject"], t["band"]) for t in pack["topics"]})
+        question_topics.update({q["id"]: q["topic"] for q in pack["questions"] if not q.get("preview")})
+    topics_by_stage = Counter(topic_stages.values())
+    questions_by_stage = Counter(topic_stages[topic] for topic in question_topics.values())
     for name, filename, compulsory, senior in [
         ("语文", "chinese", "zh-comp-2025", "zh-senior-2025"),
         ("数学", "math", "moe-math-2025", "moe-senior-math-2025"),
@@ -68,10 +94,18 @@ def main(executable):
     ]:
         path = ROOT / "content" / "standards" / f"{filename}.json"
         standards = json.loads(path.read_bytes())
-        check_counts({name: stages[name][3:5]}, {
-            name: [len(standards[compulsory]), len(standards[senior])]
-        })
-    print("九科与其他八科的覆盖统计、语数英课标登记行数均与当前数据一致。")
+        direct = {
+            question_topics[q] for source in (compulsory, senior)
+            for row in standards[source] for q in row["questions"]
+        }
+        counts = []
+        for stage in ("小学", "初中", "高中"):
+            counts.extend([topics_by_stage[name, stage], questions_by_stage[name, stage]])
+        counts.extend([len(standards[compulsory]), len(standards[senior]),
+                       len(direct), coverage[name]["topics"]])
+        values = [value for cell in stages[name] for value in cell.split("／")]
+        check_counts({name: values}, {name: counts})
+    print("全科总表、九科与其他八科覆盖统计、语数英学段与课标题证均与当前数据一致。")
 
 
 if __name__ == "__main__":

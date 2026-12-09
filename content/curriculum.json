@@ -2001,6 +2001,21 @@
           "location": "印刷第150页 · *5.4 反函数。通过指定区间上的二次函数和负半轴上的平方函数，判断反向对应与可逆区间。",
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71ede6e4-951d-43a5-ae62-58bd9ec0a2a0.t/zh-CN/1787023684113/transcode/image/157.jpg",
           "reader": "https://jks-ai.bdfz.net/pdf/71ede6e4-951d-43a5-ae62-58bd9ec0a2a0#page=157"
+        },
+        {
+          "name": "沪教版",
+          "volume": "必修 第一册",
+          "band": "高中",
+          "grade": 10,
+          "unit": "5.4 反函数",
+          "chapter": "5.4 反函数 · 第150页 · 用限制定义域使函数可逆",
+          "location": "印刷第 150 页 · 在题给的二次函数区间内检查同一输出能否还原唯一输入，再从负半轴平方函数的输出找回原输入。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71ede6e4-951d-43a5-ae62-58bd9ec0a2a0.t/zh-CN/1787023684113/transcode/image/157.jpg",
+          "diagnostic_questions": [
+            "math.inverse-function-domain.q3",
+            "math.inverse-function-domain.q2"
+          ],
+          "reader": "https://jks-ai.bdfz.net/pdf/71ede6e4-951d-43a5-ae62-58bd9ec0a2a0#page=157"
         }
       ]
     },
@@ -2161,6 +2176,21 @@
           "diagnostic_questions": [
             "chinese.claim-evidence.q1",
             "chinese.claim-evidence.q2"
+          ]
+        },
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "九年级上册",
+          "band": "初中",
+          "grade": 9,
+          "unit": "第三单元",
+          "chapter": "写作 · 议论要言之有据 · 第63页 · 一组事实能支持哪一层主张",
+          "location": "教材印刷第 63 页 · 围绕选定角度筛材料，分清一个班级里的事实和超出材料范围的概括。 本题用于成稿前的选材与修改。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/70.jpg",
+          "diagnostic_questions": [
+            "chinese.claim-evidence.argument-writing-63-basic",
+            "chinese.claim-evidence.argument-writing-63-transfer"
           ]
         }
       ]
@@ -5954,6 +5984,36 @@
       "hint": "圆规两脚跨的是半径。",
       "feedback": "直径等于半径的两倍，所以开口取 7 厘米。",
       "textbook_only": true
+    },
+    {
+      "id": "chinese.claim-evidence.argument-writing-63-basic",
+      "topic": "chinese.claim-evidence",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "小组要论证“如实写明共用器材的损坏情况，有助于下一个班安排使用”。哪条资料最贴近？",
+      "options": [
+        "一名同学说校器材室的墙壁颜色很好看。",
+        "上一组在交接单标出坏螺丝，下一组据此换用了备用支架。",
+        "本周天气预报两次更新。"
+      ],
+      "correct": 1,
+      "hint": "看证据是否表明真实记录怎样帮助了后来的使用者。",
+      "feedback": "交接记录和后续调整把诚实说明与实际作用联系起来。"
+    },
+    {
+      "id": "chinese.claim-evidence.argument-writing-63-transfer",
+      "topic": "chinese.claim-evidence",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "稿件据一次按时归还图书的经历，推出“本市每个人都会按时履约”。如何使论证与证据吻合？",
+      "options": [
+        "删去时间地点，使这次经历看起来适用于所有人。",
+        "把主张收窄到这次守约如何帮助后续借阅，或另补能支持更广范围的材料。",
+        "把“都会”改成“永远都会”。"
+      ],
+      "correct": 1,
+      "hint": "判断资料覆盖了谁，再核对结论声称了谁。",
+      "feedback": "单个事件可以说明具体作用，推广到全市所有人需要不同范围和数量的证据。"
     }
   ]
 }

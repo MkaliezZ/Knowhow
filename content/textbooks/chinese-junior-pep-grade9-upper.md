@@ -4,7 +4,7 @@
 
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11&catalogType=tchMaterial&subCatalog=dzjc) · [平台版本信息](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.json) · [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/1.jpg) · [目录一](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/4.jpg) · [目录二](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/5.jpg) · [目录三](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/6.jpg) · [目录四](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/7.jpg)
 
-本册共 75 个选练入口，覆盖 27 篇编号课文、诗歌活动探究、五次写作、五个阅读综合实践、两项专题学习、《简·爱》《唐诗三百首》整本书阅读及 8 首课外古诗词。关联义教语文 2025 年修订课标第四学段 33 项要求、37 个去重知识点和 150 道独立编写的诊断题。
+本册目录设 75 个选练入口，覆盖 27 篇编号课文、诗歌活动探究、五次写作、五个阅读综合实践、两项专题学习、《简·爱》《唐诗三百首》整本书阅读及 8 首课外古诗词。关联义教语文 2025 年修订课标第四学段 33 项要求、37 个去重知识点和 150 道独立编写的诊断题。
 
 44 个入口的题组用于学习准备。朗诵、写作、演讲、辩论和整本书阅读另用课堂表现、阅读档案与成稿取证。新增 18 个可在常规学科诊断中独立选练的知识点和同数的辅助先修关系，其中 14 条跨学科。
 
@@ -114,3 +114,20 @@
 | 课外诵读 · 无题 | [159](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/166.jpg) | 由分别、自然物象和寄语理解相思，限制超出作品的身份推断。 | 为意象选不同朗读轻重，让同伴解释这些位置如何支持感受。 |
 | 课外诵读 · 浣溪沙（漠漠轻寒上小楼） | [160](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/167.jpg) | 从轻寒、飞花、细雨等低强度景物理解朦胧和幽微的情绪。 | 比较两个富有触感或动感的词，试读它们怎样共同形成氛围。 |
 | 课外诵读 · 丑奴儿·书博山道中壁 | [160](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/167.jpg) | 比较少年与而今两组言说及含蓄结尾，理解表面语和实际经验的反差。 | 朗读时用语气区分原先想说与后来难说，说明写天气的一句为何能收束。 |
+
+## 议论文写作的页内练习
+
+第二、三、五单元的三次写作另有 10 个可独立选择的片段练习。学生先判断论据与观点能否相互支持，再为自己的作文补写理由、处理反例或修改段落次序。教师可对照初稿和改稿核查学生如何使用证据。接口的 `page_activities` 给出所属目录栏目、印刷页和两道题号，按其中的 `section` 可直接开始诊断。
+
+| 单元 | 页内选练 | 印刷页 |
+| --- | --- | ---: |
+| 第二单元 | 说明论据如何支持结论，并检查例外和替代解释 | [44](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/51.jpg) |
+| 第二单元 | 界定论题后清楚陈述可讨论的立场 | [44](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/51.jpg) |
+| 第二单元 | 在说服信中回应收信人的具体顾虑并约定可核对的办法 | [45](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/52.jpg) |
+| 第三单元 | 区分原始记录和经过转引的材料 | [63](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/70.jpg) |
+| 第三单元 | 判断材料是否支撑观点 | [63](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/70.jpg) |
+| 第三单元 | 围绕同一论点配对正反事例并说明各自的证明作用 | [64](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/71.jpg) |
+| 第三单元 | 按素材、大纲、初稿和互评逐步修订独立习作 | [64](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/71.jpg) |
+| 第五单元 | 把中心主张拆成分工明确的分论点 | [128](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/135.jpg) |
+| 第五单元 | 复原对方论证后选择具体反驳环节 | [129](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/136.jpg) |
+| 第五单元 | 从材料中的形象对照提炼有边界的论点 | [129](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/136.jpg) |

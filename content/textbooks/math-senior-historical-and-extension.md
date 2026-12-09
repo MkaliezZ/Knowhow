@@ -1,6 +1,79 @@
-# 高中数学历版选修教材与拓展读物
+# 高中数学教材原页与选修拓展
 
-人教 A 版《选修2-2》覆盖复合函数求导、积分与做功等原页任务。OpenStax 等拓展读物按本库已登记的高中选修方向单列，供希望深入学习的学生选用。拓展内容不计作普通高中全体学生的必学条目。
+本页新增的 43 项活动可从 22 个教材或专题入口进入，涉及 21 种书或资料。每项都能从同一页练一道基础题和一道迁移题。链接直接打开原页，表中使用印刷页码。另可选练下方历次登记的人教 A 版《选修2-2》、OpenStax《Calculus Volume 1》和佐治亚理工学院《Interactive Linear Algebra》。
+
+## 现行高中教材
+
+在沪教版必修第一册检验函数的定义域怎样影响可逆性。
+
+| 册次或资料 | 原页 | 学习任务 |
+| --- | --- | --- |
+| 沪教版必修第一册 | [第 150 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71ede6e4-951d-43a5-ae62-58bd9ec0a2a0.t/zh-CN/1787023684113/transcode/image/157.jpg) | 在题给的二次函数区间内检查同一输出能否还原唯一输入，再从负半轴平方函数的输出找回原输入。 |
+
+## 历版高中选修教材
+
+下列册次为人教 A 版普通高中课程标准实验教科书。学生可以按原册的章节与印刷页选练。
+
+| 册次或资料 | 原页 | 学习任务 |
+| --- | --- | --- |
+| 人教 A 版选修 3-3《球面上的几何》 | [第 8 页](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE3-3.pdf#page=18) | 比较大圆劣弧与同纬度的小圆弧，用理想球面上的最短路径解释航线。 |
+| 人教 A 版选修 3-3《球面上的几何》 | [第 10 页](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE3-3.pdf#page=20) | 在交点取沿两大圆弧出发的切射线，用平面中的夹角判断球面角。 |
+| 人教 A 版选修 3-4《对称与群》 | [第 14 页](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE3-4.pdf#page=22) | 逐一追踪正方形顶点，检查两次保持图形不变的变换复合后仍属于哪一组。 |
+| 人教 A 版选修 3-4《对称与群》 | [第 39 页](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE3-4.pdf#page=47) | 用图3-9的带轴和花纹方向检查能使整带重合的平移距离及镜面对称。 |
+| 人教 A 版选修 3-4《对称与群》 | [第 39 页](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE3-4.pdf#page=47) | 将带轴两侧的标记按图3-9的滑动反射思路配对，分别核验反射和平移的效果。 |
+| 人教 A 版选修 4-4《坐标系与参数方程》 | [第 23 页](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-4.pdf#page=29) | 从同一圆周上水平、竖直坐标的正负和参数增大方向判断实际走过的弧。 |
+| 人教 A 版选修 4-4《坐标系与参数方程》 | [第 24 页](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-4.pdf#page=30) | 沿例2把固定点和动点取中点，分别检查中点轨迹的中心位置、半径和能否走满一圈。 |
+| 人教 A 版选修 4-4《坐标系与参数方程》 | [第 25 页](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-4.pdf#page=31) | 消去参数后，依据原参数允许的坐标范围裁去没有轨迹点的部分。 |
+| 人教 A 版选修 4-7《优选法与试验设计初步》 | [第 30 页](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-7.pdf#page=36) | 逐对列出二水平正交表中的水平组合，再检查每一列单独均衡是否足够。 |
+| 人教 A 版选修 4-7《优选法与试验设计初步》 | [第 32 页](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-7.pdf#page=38) | 从分组结果分别计算各水平的平均值，比较影响大小，并安排单独确认。 |
+
+## 借用现行高中教材的选修与校本活动
+
+以下各页出自国内正式高中教材。教师可将抽样调查、人口模型、运动与回归等活动用于选修或校本课。人口和 GDP 题使用练习内给出的模拟数据。人教 A 版必修第二册的问卷与运动活动在系统中有两个选课入口。
+
+| 册次或资料 | 原页 | 学习任务 |
+| --- | --- | --- |
+| 北师大版必修第一册 · 调查证据 | [第 146 页](https://jks-ai.bdfz.net/pdf/b9b57499-3594-4ae3-a33b-4c440739c28a#page=155) | 区分直接观察、受访者陈述和间接资料。由观察确定到访次数，调查原因时检查不同证据的范围。 |
+| 北师大版必修第一册 · 调查证据 | [第 152 页](https://jks-ai.bdfz.net/pdf/b9b57499-3594-4ae3-a33b-4c440739c28a#page=161) | 核对计划访问和实际应答的分母，并辨认名录覆盖和选择性应答是否同时影响结果。 |
+| 人教 A 版必修第一册 · 人口模型 | [第 148 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e764703-6e5e-4ea3-9462-34652c2678ef.t/zh-CN/1787023173400/transcode/image/155.jpg) | 从两个年份的记录估计固定年度倍率，再选留出的观测比较预测与实测。练习使用题给模拟人口。 |
+| 人教 A 版必修第二册 · 问卷预测试 | [第 185 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d296fc79-8d47-4b18-862c-6df49adc2ce0.t/zh-CN/1787023173902/transcode/image/192.jpg) | 借原页关于问卷措辞的讨论，让立场分歧的试填者分别解释同一问题，判断是否混问或诱导。 |
+| 人教 A 版必修第二册 · 向量与运动统计 | [第 52 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d296fc79-8d47-4b18-862c-6df49adc2ce0.t/zh-CN/1787023173902/transcode/image/59.jpg) | 从渡河题读出相对于水与相对于岸的两个速度，比较垂直河岸的航向与垂直河岸的实际轨迹。 |
+| 人教 A 版必修第二册 · 向量与运动统计 | [第 211 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d296fc79-8d47-4b18-862c-6df49adc2ce0.t/zh-CN/1787023173902/transcode/image/218.jpg) | 对照同场射击成绩的中心和波动，比较同一项目的成绩记录时固定次数和汇总方法。 |
+| 人教 A 版选择性必修第三册 · 回归预测 | [第 120 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ffaba6c3-497d-47b0-b91a-784f43625507.t/zh-CN/1787023175649/transcode/image/125.jpg) | 按教材练习先拟合一段年份的 GDP 表，再用同一年份比较两套拟合窗口的预测误差。题中另给模拟数据。 |
+
+## 国际教材与专题拓展
+
+下列大学教材、外国中学教材、教学论文及专业手册供专题选修。选择节奏、竞赛编排、跑道、建筑等活动时，可从问题所在的实际情境进入原页。CBSE 教材沿用其章内页号。
+
+| 册次或资料 | 原页 | 学习任务 |
+| --- | --- | --- |
+| OpenStax《Calculus Volume 2》 | [第 379 页](https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-2_-_WEB.pdf#page=387) | 用任意误差带检验数列从某一项起始终接近极限。给定误差后，检查从某一项起的所有项。 |
+| OpenStax《Calculus Volume 2》 | [第 381 页](https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-2_-_WEB.pdf#page=389) | 核对数列极限四则运算需要的有限极限和非零分母。分母的极限为零时，先考察通项再作判断。 |
+| OpenStax《Calculus Volume 2》 | [第 387 页](https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-2_-_WEB.pdf#page=395) | 同时用单调性和相应方向的界判断数列收敛。把递增与上界、递减与下界分别配对。 |
+| OpenStax《Calculus Volume 3》 | [第 167 页](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=175) | 由右手定则读法向，交换两个向量，检查法向改变的部分。 |
+| OpenStax《Calculus Volume 3》 | [第 174 页](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=182) | 由平行四边形的底、高核验外积的模，再把同顶点两条边用于三角形面积。 |
+| OpenStax《Calculus Volume 3》 | [第 205 页](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=213) | 在两条不平行直线之间任选一条连接线，取其在单位共同法向上的投影长度给出间距。 |
+| OpenStax《Calculus Volume 3》 | [第 285 页](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=293) | 根据圆柱上均匀螺旋的参数区间核对总高和圈数，用实际单圈高差与圆周长计算线长。 |
+| OpenStax《Calculus Volume 3》 | [第 371 页](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=379) | 分别固定一个输入求另一个方向的导数，再解释给定模型的变化率单位。 |
+| OpenStax《Calculus Volume 3》 | [第 373 页](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=381) | 从图4.22的固定坐标截线出发，用题设等高线标值和坐标差估计局部斜率。 |
+| OpenStax《Calculus Volume 3》 | [第 447 页](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=455) | 用闭有界域上的取值规则列出内部与边界候选，比较函数值后才作出判断。 |
+| OpenStax《Calculus Volume 3》 | [第 450 页](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=458) | 将圆盘内部的候选与圆周上取得的值分别核对，辨认配方中心是否落在可行域内。 |
+| OpenStax《Calculus Volume 3》 | [第 630 页](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=638) | 沿习题394–395把椭圆盘按两轴缩放为单位圆盘，迁移到二次目标的界并检查等号可达。 |
+| OpenStax《Calculus Volume 3》 | [第 688 页](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=696) | 从原书弹簧练习给出的三个坐标求水平投影与每圈升高，并改变参数范围检验圈数。 |
+| Jiří Lebl《Basic Analysis I》 | [第 54 页](https://www.jirka.org/ra/realanal.pdf#page=54) | 用收敛数列的尾部界和有限个前项构造全局界。把有限个早期项的绝对值和尾项上界取最大值。 |
+| Open Logic Project《forall x: Calgary》 | [第 158 页](https://forallx.openlogicproject.org/forallxyyc.pdf#page=168) | 固定对象和措辞后区分排中律与矛盾律。写出一个命题与其完整否定的析取。 |
+| Open Logic Project《forall x: Calgary》 | [第 171 页](https://forallx.openlogicproject.org/forallxyyc.pdf#page=181) | 固定对象和措辞后区分排中律与矛盾律。判断同一命题及其否定能否同时为真。 |
+| 德雷塞尔大学《Mathematics 533》 | [第 36 页](https://www.math.drexel.edu/~rboyer/courses/math533_03/lectures.pdf#page=36) | 用立方体坐标复合空间对称并求逆变换。顺次对立方体顶点置换坐标和变号。 |
+| 印度 CBSE《Applied Mathematics》线性规划章 | [第 8.19 页](https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/chapter8_Linear_Programming_Problems.pdf#page=19) | 用目标等值线判断多边形约束下的最优点或最优边。平移等利润线，求最后接触的顶点。 |
+| 印度 CBSE《Applied Mathematics》线性规划章 | [第 8.23 页](https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/chapter8_Linear_Programming_Problems.pdf#page=23) | 用目标等值线判断多边形约束下的最优点或最优边。找出平行于目标等值线的一整条最优边。 |
+| 加州大学戴维斯分校《Analysis of Economics Data》 | [第 310 页](https://faculty.econ.ucdavis.edu/faculty/cameron/e102/aedmast_march292015.pdf#page=333) | 固定另一种投入解释生产函数幂指数并作对数线性化。比较只改变一种投入与同时按比例改变两种投入的产量。 |
+| 培生《Edexcel GCSE Mathematics · Grades 7–9 Revision & Practice》 | [第 8 页](https://www.pearsonschoolsandfecolleges.co.uk/asset-library/pdf/Secondary/mathematics/edexcel-gcse-maths/revise-samples/edexcel-gcse-maths-7-9-revision-and-practice-h.pdf#page=11) | 用测量误差区间核验艺术设计中的黄金分割。用正商上下界判断测量结果能否与黄金比相容。 |
+| 华盛顿大学《ESS 210 · Laboratory 11》 | [第 3 页](https://courses.washington.edu/ess210/Laboratory_files/11Lab_Maps.pdf#page=3) | 按横纵比例分别校正地方建筑剖面图的坡度。分别换算高差与水平距离，再求实际坡度。 |
+| Nick Rissman《Cycling Through Polyrhythms》 | [第 66 页](https://journals.ou.edu/jmtp/article/download/692/1533/1523#page=2) | 用共同时间分格求节奏叠加中的重合时刻。先找共同的最小分格，再标出两声部同时起音的位置。 |
+| 国际棋联《Arbiters’ Manual》2022 年 10 月版 | [第 152 页](https://arbiters.fide.com/wp-content/uploads/Publications/Manual/ARBManual2022_1st_October.pdf#page=165) | 用轮转配对编排单循环赛并核对轮空。从奇数队单循环的配对表识别轮空并核查总场次。 |
+| 世界田联《Track and Field Facilities Manual》2019 年版 | [第 39 页](https://worldathletics.org/download/download?filename=7d39b677-8043-45f4-89f4-6c8814023057.pdf&urlslug=Track+and+Field+Facilities+Manual+2019+Edition+-+Chapters+1-3#page=37) | 把转弯弧长差与并道斜线路程合并计算起点补偿。用题内模拟路线求弯道与汇合直段的总距离差。 |
+
+《Calculus Volume 3》的螺旋线题使用第 688 页习题 93 给出的参数式核对螺距。最值题取第 450 页圆盘示例，同时检查内部与圆周。第 264 页表中坐标与半径的写法有出入，第 449 页例 4.40(a) 列出的边界结果还需与内部取值比较。 [螺旋线习题](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=696) · [圆盘示例](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=458)
 
 ## 人教 A 版普通高中课程标准实验教科书《选修2-2》
 

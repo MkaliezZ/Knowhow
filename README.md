@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 23,971 个知识点和发展目标，以及 129,555 道诊断题。33,641 条关系中有 5,205 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，7,891 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 145 个待配。其余八门普通学科另有 2,300 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,106 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,013 个知识点和发展目标，以及 129,739 道诊断题。33,711 条关系中有 5,216 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,012 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 66 个待配。其余八门普通学科另有 2,300 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,108 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+数学已有 2,470 个在库知识点可按原页选练。道德与法治新增 63 项初中单元和课后活动，语文九上新增 10 个议论文片段练习。地理三册历史选修可按节读图，另有 11 个知识点可从思想政治教材读国际经济材料。 [数学逐页索引](content/textbooks/math-senior-historical-and-extension.md) · [道德与法治六册](content/textbooks/civics-junior-unit-activities.md) · [语文九上](content/textbooks/chinese-junior-pep-grade9-upper.md#议论文写作的页内练习) · [地理逐页来源](content/textbooks/geography-senior-historical-electives.md)
 
 高中化学三个选修系列已有 92 个原页活动。地理《宇宙与地球》九节均可选练，数学历史选修《选修2-2》可按页练习求导、积分与做功，生物新增成品标签、校园调查和物种鉴定的资料题。 [化学](content/standards/chemistry-elective-series.md) · [地理](content/textbooks/geography-senior-historical-cosmos.md) · [数学](content/textbooks/math-senior-historical-and-extension.md) · [生物](content/textbooks/biology-senior-project-records.md)
 
@@ -30,7 +32,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 人教二下数学的 46 个在库点全部配齐本册原页题组，覆盖七个目录板块。高中地理《自然地理基础》的 49 个在库点也已配齐，含山区道路、同转角的自转路程、溶质淋溶和地图中时令水体的判读。 [二下数学](content/textbooks/math-primary-pep-two-lower.md) · [自然地理基础](content/textbooks/geography-senior-pep-physical-foundations.md)
 
-物理现有 613 个知识点，全部能从教材、课标或有页码的资料进入同页基础题和迁移题。高中选择性必修第一册的 64 个在库点均已配齐本册题组，含课题研究中的斜面摆。三个高中选修系列另外补齐 10 个在库点，手机发展与智能手机功能分两条课标要求选练。 [物理选择性必修第一册](content/textbooks/physics-senior-pep-select-first.md) · [高中物理选修课标原页](content/standards/physics-elective-page-practice.md)
+物理现有 617 个知识点，全部能从教材、课标或有页码的资料进入同页基础题和迁移题。高中选择性必修第一册的 64 个在库点均已配齐本册题组，含课题研究中的斜面摆。三个高中选修系列另外补齐 10 个在库点，手机发展与智能手机功能分两条课标要求选练。 [物理选择性必修第一册](content/textbooks/physics-senior-pep-select-first.md) · [高中物理选修课标原页](content/standards/physics-elective-page-practice.md)
 
 人教三上数学的 47 个、高中英语必修第一册的 60 个在库知识点均有本册原页基础题和迁移题。数学第 95–97 页接入航线里程、分数墙和同一路线的路段距离。英语第 8 页让学生换一种说法解释人物习惯，第 39 页区分课文明说、根据文字推断和读者自己的经验。 [三上数学](content/textbooks/math-primary-pep-three-upper.md) · [高中英语必修第一册](content/textbooks/english-senior-pep-required-first-activities.md)
 
@@ -184,7 +186,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 译林版小学英语五年级上册已核对 2026 年 7 月第 1 版。八个单元与两个项目的 119 个导入、正文和项目活动均有选练与课堂观察方法。全册包含 486 个选练入口、644 道去重诊断题和 44 段听辨，普通词表的 164 个用法均可从单元词表和 A–Z 进入。 [译林版五上原页与诊断](content/textbooks/english-primary-yilin-grade5-upper.md)
 
-译林版小学英语五年级下册（2013 年审定）已登记印刷第 6–99、101 页的正文、两个项目、学习提示、两套模板及双词表。全册 414 个入口关联 71 个知识点、19 项现行课标、522 道去重诊断题和 26 段原创听辨。153 个词汇用法可从分单元词表与 A–Z 进入同一对题组。 [译林版五下原页与诊断](content/textbooks/english-primary-yilin-grade5-lower.md)
+译林版小学英语五年级下册（2013 年审定）已登记印刷第 6–99、101 页的正文、两个项目、学习提示、两套模板及双词表。全册 416 个入口关联 73 个知识点、19 项现行课标、526 道去重诊断题和 26 段原创听辨。153 个词汇用法可从分单元词表与 A–Z 进入同一对题组。 [译林版五下原页与诊断](content/textbooks/english-primary-yilin-grade5-lower.md)
 
 译林版小学英语六年级上册 2026 年 7 月第 1 版已逐项登记印刷第 8–116 页，覆盖正文、两个项目、语音、学习提示、双词表和专名。482 个入口关联 85 个知识点、24 项现行课标、648 道去重诊断题和 60 段听辨。158 个词项可以从分单元词表或 A–Z 进入同一题组，另有 14 项专名。 [译林版六上原页与诊断](content/textbooks/english-primary-yilin-grade6-upper.md)
 

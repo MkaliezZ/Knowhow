@@ -48,6 +48,8 @@
 | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d522562-b529-446c-9b5b-084812beee6e.t/zh-CN/1787291655029/transcode/image/130.jpg) | 用完整再生与持续生长证据判断植物潜能 | 根据图片中器官是否齐全和后续生长记录，比较支持完整植株形成的证据。 |
 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d522562-b529-446c-9b5b-084812beee6e.t/zh-CN/1787291655029/transcode/image/136.jpg) | 分开读取细胞寿命与分裂能力两列记录 | 用资料表中的反例检验“寿命长短决定能否分裂”的说法。 |
 
+高三跨册阅读另设图 6-7 的独立活动。箭头给出造血干细胞与成熟血细胞的关系。要判断是否自我更新，还须在题给的跨时间记录中找到持续产生的同类型干细胞。 [第 121 页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=130) · [跨册入口](biology-senior-project-records.md#从课本图解读细胞发育)
+
 ## 知识关联
 
 | 先学 | 接续学习 | 关联理由 |

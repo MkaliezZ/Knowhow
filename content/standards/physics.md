@@ -1,6 +1,6 @@
 # 物理课标与题证
 
-物理现有 613 个知识点，全部能从教材、课标或有页码的资料进入同页基础题和迁移题。高中选择性必修第一册的 64 个在库点均已配齐本册题组，含课题研究中的斜面摆。三个高中选修系列另外补齐 10 个在库点，手机发展与智能手机功能分两条课标要求选练。 [选择性必修第一册逐页选练](../textbooks/physics-senior-pep-select-first.md) · [选修课标逐条选练](physics-elective-page-practice.md)
+物理现有 617 个知识点、2,451 道诊断题。全部知识点均能从教材、课标或有页码的资料进入同页基础题和迁移题。高中选择性必修第一册的 64 个在库点均已配齐本册题组，含课题研究中的斜面摆。三个高中选修系列另外补齐 10 个在库点，手机发展与智能手机功能分两条课标要求选练。 [选择性必修第一册逐页选练](../textbooks/physics-senior-pep-select-first.md) · [选修课标逐条选练](physics-elective-page-practice.md)
 
 物理选择性必修第二册的 70 个在库知识点已配齐本册题组。第 53 页从中性面的位置读出磁通量的极值，再用变化率判断感应电动势。 [本册逐页选练](../textbooks/physics-senior-pep-select-second.md)
 
@@ -16,9 +16,9 @@
 
 九年级物理登记的 74 个知识点已全部配齐本册原页题组。第 106 页先检查开关切换时原支路端电压是否变化，再用干路电流找到新增支路的电流。 [九年级物理逐页选练](../textbooks/physics-junior-pep-nine.md)
 
-人教版八年级上册 76 个在库点均已配齐本册原页练习。第 47 页由反射声的往返时间解释听觉现象，第 128 页核对透镜焦度的正负号和单位。 [八上逐页选练](../textbooks/physics-junior-pep-eight-upper.md)
+人教版八年级上册 80 个在库点均已配齐本册原页练习。第 47 页由反射声的往返时间解释听觉现象，第 128 页核对透镜焦度的正负号和单位。 [八上逐页选练](../textbooks/physics-junior-pep-eight-upper.md)
 
-第一章已有 13 项原页练习，覆盖长度与时间的测量、运动的描述、运动的快慢和速度的测量。 [八年级函数图象与机械运动](../textbooks/math-physics-grade-eight-motion.md)
+第一章共有 20 项原页练习。新增的 7 项涉及读尺、双盘秒表、硬币直径和周长、摆的周期，以及小车分段计时和折返路程。课堂实验还需学生实际读数和记录。 [八年级函数图象与机械运动](../textbooks/math-physics-grade-eight-motion.md)
 
 [逐条题号](physics.json) · [现场实验记录](../practice/physics-experiments.md) · [高中六册教材逐节活动](../textbooks/physics-senior-pep.md)
 
@@ -68,7 +68,7 @@
 
 ### 人教版普通高中物理必修第一册
 
-必修第一册当前有 63 个知识点、121 条教材定位，其中 34 项活动配有可按顺序作答的基础题和迁移题。首次逐页核对涉及 61 个知识点、87 条定位。原先指向整册首页的 56 条已改到 19 个节首页，覆盖运动的描述、匀变速直线运动、相互作用、运动和力的关系四章。另外 31 条正文、例题和实验定位已换成同册国家平台书影，保留印刷页、平台阅读及复制原页地址。教师实验指引中的 4 个页码也已对应到实际书页。 [实验指引](../practice/physics-experiments.md)
+必修第一册当前有 64 个知识点、155 条教材定位，其中 68 项活动配有可按顺序作答的基础题和迁移题。首次逐页核对涉及 61 个知识点、87 条定位。原先指向整册首页的 56 条已改到 19 个节首页，覆盖运动的描述、匀变速直线运动、相互作用、运动和力的关系四章。另外 31 条正文、例题和实验定位已换成同册国家平台书影，保留印刷页、平台阅读及复制原页地址。教师实验指引中的 4 个页码也已对应到实际书页。 [实验指引](../practice/physics-experiments.md)
 
 国家平台第 4 张是目录，印刷页加 5 是本册书影序号。首次核对的定位涉及 44 张不同书页。加速度的引入在印刷第 27 页；探究加速度与力、质量关系的实验从第 88 页开始；利用图线处理实验数据在第 91 页。 [本册目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/4.jpg) · [印刷第 27 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/32.jpg) · [印刷第 88 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/93.jpg) · [印刷第 91 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/96.jpg)
 

@@ -226703,6 +226703,66 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.expand-or-contract-when-is-in-a-singular-event-question",
+      "title": "在询问单个活动时间时互换 When is 和 When’s",
+      "subject": "英语",
+      "grade": 5,
+      "band": "小学",
+      "unit": "Unit 8 Birthdays",
+      "section": "Unit 8 Birthdays · Grammar time · 在询问单个活动时间时互换 When is 和 When’s",
+      "goal": "辨认时间问句中的缩约形式，并在展开与缩写时保持主语和所问事件。",
+      "explanation": "When’s the concert? 中的 When’s 展开为 When is。缩写替代这两个词，问的仍是同一场活动的时间。",
+      "source": "en-comp-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "译林版小学英语（三年级起点，2014年第二版）",
+          "volume": "五年级下册",
+          "location": "印刷第 81 页 · Unit 8 Birthdays · Grammar time · 在询问单个活动时间时互换 When is 和 When’s",
+          "band": "小学",
+          "grade": 5,
+          "unit": "Unit 8 Birthdays",
+          "chapter": "Unit 8 Birthdays · Grammar time · 在询问单个活动时间时互换 When is 和 When’s",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d3324da8-fe96-4a0d-9259-e60794e27491.t/zh-CN/1772437816145/transcode/image/84.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d3324da8-fe96-4a0d-9259-e60794e27491&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.expand-or-contract-when-is-in-a-singular-event-question.yilin5-lower-p81-basic",
+            "english.expand-or-contract-when-is-in-a-singular-event-question.yilin5-lower-p81-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.proofread-numeral-suffixes-in-english-ordinal-labels",
+      "title": "核对英文序数数字标记的末尾字母",
+      "subject": "英语",
+      "grade": 5,
+      "band": "小学",
+      "unit": "Unit 8 Birthdays",
+      "section": "Unit 8 Birthdays · Grammar time · 核对英文序数数字标记的末尾字母",
+      "goal": "把序数词与数字缩写对照，发现并改正序号标记中数字和后缀不匹配的地方。",
+      "explanation": "序号用数字写时保留表示序数的末尾字母。twelfth 写作 12th，twenty-second 则写作 22nd。21st、22nd、23rd 分别与以 first、second、third 结尾的词形相配。",
+      "source": "en-comp-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "译林版小学英语（三年级起点，2014年第二版）",
+          "volume": "五年级下册",
+          "location": "印刷第 81 页 · Unit 8 Birthdays · Grammar time · 核对英文序数数字标记的末尾字母",
+          "band": "小学",
+          "grade": 5,
+          "unit": "Unit 8 Birthdays",
+          "chapter": "Unit 8 Birthdays · Grammar time · 核对英文序数数字标记的末尾字母",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d3324da8-fe96-4a0d-9259-e60794e27491.t/zh-CN/1772437816145/transcode/image/84.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d3324da8-fe96-4a0d-9259-e60794e27491&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.proofread-numeral-suffixes-in-english-ordinal-labels.yilin5-lower-p81-basic",
+            "english.proofread-numeral-suffixes-in-english-ordinal-labels.yilin5-lower-p81-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -480149,6 +480209,66 @@
       "correct": 0,
       "hint": "Separate the words after see from the words after the label.",
       "feedback": "The holes can be seen. The date was supplied by the label."
+    },
+    {
+      "id": "english.expand-or-contract-when-is-in-a-singular-event-question.yilin5-lower-p81-basic",
+      "topic": "english.expand-or-contract-when-is-in-a-singular-event-question",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "Which words are shortened in “When’s the picnic?”",
+      "options": [
+        "When does",
+        "When has",
+        "When is"
+      ],
+      "correct": 2,
+      "hint": "这句话用来问野餐是在什么时候。",
+      "feedback": "When is the picnic? 与题干问的是同一个活动的时间。"
+    },
+    {
+      "id": "english.expand-or-contract-when-is-in-a-singular-event-question.yilin5-lower-p81-transfer",
+      "topic": "english.expand-or-contract-when-is-in-a-singular-event-question",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "A school card lists a play and a concert. Expand “When’s the play?” while keeping both the event and the information requested.",
+      "options": [
+        "When is the play?",
+        "When is the concert?",
+        "Where is the play?"
+      ],
+      "correct": 0,
+      "hint": "展开缩写，同时保留活动名称和疑问词。",
+      "feedback": "When’s 在这个问句中表示 When is。改为 concert 会换成另一场活动，改为 Where 则询问地点。"
+    },
+    {
+      "id": "english.proofread-numeral-suffixes-in-english-ordinal-labels.yilin5-lower-p81-basic",
+      "topic": "english.proofread-numeral-suffixes-in-english-ordinal-labels",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "One label has the wrong ending. Which correction keeps its number and fixes the label?",
+      "options": [
+        "22nd → 22th",
+        "12nd → 12th",
+        "21st → 21th"
+      ],
+      "correct": 1,
+      "hint": "把数字对应的完整序数读出来，尤其留意 twelfth 和 twenty-second。",
+      "feedback": "twelfth 的数字写法为 12th。22nd 和 21st 原本就正确。"
+    },
+    {
+      "id": "english.proofread-numeral-suffixes-in-english-ordinal-labels.yilin5-lower-p81-transfer",
+      "topic": "english.proofread-numeral-suffixes-in-english-ordinal-labels",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "The finish list says Jo: twenty-third, Kim: twelfth, Lee: twenty-first. Which set of short labels keeps every place?",
+      "options": [
+        "Jo 23th, Kim 12nd, Lee 21st",
+        "Jo 23rd, Kim 12th, Lee 21st",
+        "Jo 23rd, Kim 21st, Lee 12th"
+      ],
+      "correct": 1,
+      "hint": "逐名核对名次，再看每个数字的后缀是否与该序数词相合。",
+      "feedback": "twenty-third 对应23rd，twelfth 对应12th，twenty-first 对应21st；正确标签还要保留人与名次的配对。"
     }
   ]
 }

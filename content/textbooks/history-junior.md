@@ -2,16 +2,16 @@
 
 在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
 
-六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。416 项活动共使用 819 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。666 项活动共使用 1,313 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
 
 | 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 | 本册在库点 | 已配本册题组 | 待配知识点 |
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
 | [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 84 | 83 | 83 | 0 |
-| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 104 | 103 | 103 | 0 |
+| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 108 | 106 | 106 | 0 |
 | [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 112 | 110 | 110 | 0 |
-| [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 40 | 104 | 37 | 67 |
-| [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 39 | 110 | 37 | 73 |
-| [九年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=b21d337a-5bd5-4753-a515-013eb789656c&contentType=assets_document&subCatalog=tchMaterial) | 23 | 0 | 109–110 | 37 | 127 | 34 | 93 |
+| [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 110 | 106 | 106 | 0 |
+| [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 118 | 113 | 113 | 0 |
+| [九年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=b21d337a-5bd5-4753-a515-013eb789656c&contentType=assets_document&subCatalog=tchMaterial) | 23 | 0 | 109–110 | 134 | 129 | 129 | 0 |
 
 最后三列按每册登记的知识点去重。一本书每课都有活动时，课内的不同概念仍可能需要各自的题组；同一个知识点出现在多个册次时，也要核对各册实际使用的教材页。
 
@@ -109,9 +109,20 @@
 | （二）如何把握史事要素 | [用史事要素卡区分起因、经过、结果和影响（第 131 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=136) |
 | 附录 · 中国古代史大事年表（下） | [区分隋建国和隋统一全国（第 132 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=137) · [按时序区分蒙古统一、元建国与全国统一（第 133 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=138) |
 
+### 第12课的纸币与针铺广告
+
+在七年级下册选「第12课 辽宋夏金元时期经济的繁荣」。先辨认第 68 页纸币图像的来源，再读第 70 页“知识拓展”的济南刘家功夫针铺铜版及拓片。下表四个活动各有一道基础题和一道迁移题。
+
+| 印刷页 | 活动 | 史料能回答什么 |
+| --- | --- | --- |
+| [第 68 页](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=73) | 纸币铜版拓片与交易记录 | 按图注把图像登记为南宋纸币铜版的拓片。研究实际支付次数还需要有日期、范围和笔数的交易记录。 |
+| [第 70 页](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=75) | 同一块铜版的照片与拓片 | 用照片辨认器形，用同版拓片补读图文。两者可以相互补细节，来源仍是一块铜版。 |
+| [第 70 页](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=75) | 铺号、顾客与交易 | 由铺号、白兔标识和批买优惠判断商铺怎样招徕顾客。广告中的用料是商家的自述，验证实际质量和成交量还需其他材料。 |
+| [第 70 页](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=75) | 早期实物与起源年代 | 以教材所说的“目前已知”限定早期实物的年代。若发现可断代的更早实物，要更新早晚排序。这一件铜版仍可作为宋代已有印刷广告的证据。 |
+
 ### 七年级下册细分知识点
 
-本册 103 个在库知识点均可从本册书页进入基础题和迁移题，共 104 个活动。下表列出这次补齐的 58 项。第 127 页比较清代典籍的编排和查检用途，第 128 页以有时代与地点线索的画作讨论节日传承，第 130 页区分史传里的说话者、编撰者及现代释义。
+本册 106 个在库知识点均可从本册书页进入基础题和迁移题，共 108 个活动。下表列出这次补齐的 58 项。第 127 页比较清代典籍的编排和查检用途，第 128 页以有时代与地点线索的画作讨论节日传承，第 130 页区分史传里的说话者、编撰者及现代释义。
 
 | 教材栏目 | 活动及印刷页 |
 | --- | --- |

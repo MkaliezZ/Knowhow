@@ -2491,6 +2491,99 @@ mod tests {
     }
 
     #[test]
+    fn junior_civics_closing_activities_keep_their_printed_pages_and_question_pairs() {
+        let graph = Catalog::embedded().unwrap();
+        for (volume, pdf, printed_pages, offset) in [
+            (
+                "七年级上册",
+                "https://jks-ai.bdfz.net/pdf/11446212-4b7b-4094-afe3-bd5b4f2b3f0c",
+                &[23, 24, 57, 58, 81, 81, 101, 102][..],
+                7,
+            ),
+            (
+                "七年级下册",
+                "https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2",
+                &[23, 24, 47, 48, 73, 74, 103, 104][..],
+                7,
+            ),
+            (
+                "八年级上册",
+                "https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651",
+                &[23, 24, 55, 56, 83, 84, 109, 110][..],
+                7,
+            ),
+            (
+                "八年级下册",
+                "https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2",
+                &[19, 20, 43, 44, 65, 66, 99, 100, 116, 117][..],
+                7,
+            ),
+            (
+                "九年级上册",
+                "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79",
+                &[27, 28, 65, 66, 83, 84, 106, 107][..],
+                7,
+            ),
+            (
+                "九年级下册",
+                "https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585",
+                &[9, 15, 21, 26, 32, 39, 46, 52, 60, 65, 72, 79, 85, 90][..],
+                5,
+            ),
+        ] {
+            let mut activities = std::collections::BTreeSet::new();
+            for topic in graph.topics.values().filter(|t| t.subject == "道德与法治") {
+                for entry in topic.editions.iter().filter(|e| e.volume == volume) {
+                    let unit = entry.unit.as_deref().unwrap_or_default();
+                    if !unit.ends_with(" · 单元思考与行动") && !unit.ends_with(" · 拓展空间")
+                    {
+                        continue;
+                    }
+                    let Some(fragment) = entry
+                        .reference
+                        .as_deref()
+                        .and_then(|url| url.strip_prefix(pdf))
+                    else {
+                        continue;
+                    };
+                    let file_page: u16 = fragment.strip_prefix("#page=").unwrap().parse().unwrap();
+                    let printed = file_page.checked_sub(offset).unwrap();
+                    assert!(entry.location.starts_with(&format!("印刷第 {printed} 页")));
+                    let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
+                        panic!("缺少活动题组 {volume} {unit}");
+                    };
+                    assert_eq!(graph.questions[basic].topic, topic.id);
+                    assert_eq!(graph.questions[transfer].topic, topic.id);
+                    assert!(!graph.questions[basic].transfer && graph.questions[transfer].transfer);
+                    let part = entry.chapter.as_deref().unwrap();
+                    let role = if unit.ends_with("拓展空间") {
+                        "拓展空间"
+                    } else if part.contains(" · 情境思考 · ") {
+                        "情境思考"
+                    } else {
+                        assert!(part.contains(" · 实践活动 · "));
+                        "实践活动"
+                    };
+                    activities.insert((printed, role));
+                }
+            }
+            for (index, &page) in printed_pages.iter().enumerate() {
+                let role = if offset == 5 {
+                    "拓展空间"
+                } else if index % 2 == 0 {
+                    "情境思考"
+                } else {
+                    "实践活动"
+                };
+                assert!(
+                    activities.contains(&(page, role)),
+                    "{volume} 第{page}页 {role}"
+                );
+            }
+        }
+    }
+
+    #[test]
     fn historical_geography_electives_offer_printed_page_practice_in_every_section() {
         let graph = Catalog::embedded().unwrap();
         let cosmos = [
@@ -2516,6 +2609,55 @@ mod tests {
             (66, "第四章第一节 城乡人居环境"),
             (75, "第四章第二节 城乡商业与生活环境"),
             (80, "第四章第三节 城乡公共服务设施与生活环境"),
+        ];
+        let hazards = [
+            (2, "第一章第一节 自然灾害及其影响"),
+            (7, "第一章第二节 主要自然灾害的形成与分布"),
+            (19, "第一章第三节 人类活动对自然灾害的影响"),
+            (25, "第二章第一节 中国自然灾害的特点"),
+            (31, "第二章第二节 中国的地质灾害"),
+            (38, "第二章第三节 中国的水文灾害"),
+            (46, "第二章第四节 中国的气象灾害"),
+            (56, "第二章第五节 中国的生物灾害"),
+            (63, "第三章第一节 自然灾害的监测与防御"),
+            (72, "第三章第二节 自然灾害的救援与救助"),
+            (79, "第三章第三节 自然灾害中的自救与互救"),
+        ];
+        let gis = [
+            (2, "第一章第一节 席卷全球的数字化浪潮"),
+            (5, "第一章第二节 地理信息技术的发展与应用"),
+            (10, "第二章第一节 地图和地图投影"),
+            (17, "第二章第二节 不同地图的特点和用途"),
+            (24, "第三章第一节 什么是遥感"),
+            (30, "第三章第二节 遥感信息的获取和处理"),
+            (37, "第三章第三节 遥感图像的目视判读及其在地图编制中的应用"),
+            (44, "第四章第一节 什么是GPS"),
+            (50, "第四章第二节 GPS的应用与发展"),
+            (56, "第五章第一节 什么是GIS"),
+            (62, "第五章第二节 GIS的基本功能"),
+            (73, "第五章第三节 GIS的数据库及其应用"),
+            (80, "第五章第四节 GIS的发展"),
+            (84, "第六章第一节 3S技术的集成及其应用"),
+            (89, "第六章第二节 中国数字地球的建设"),
+        ];
+        let environment = [
+            (2, "第一章第一节 我们周围的环境"),
+            (4, "第一章第二节 当代环境问题的产生及其特点"),
+            (11, "第一章第三节 解决环境问题的基本思想"),
+            (16, "第二章第一节 水污染及其成因"),
+            (22, "第二章第二节 固体废弃物污染及其危害"),
+            (27, "第二章第三节 大气污染及其防治"),
+            (35, "第三章第一节 人类面临的主要资源问题"),
+            (42, "第三章第二节 非可再生资源合理开发利用对策"),
+            (54, "第三章第三节 可再生资源的合理利用与保护"),
+            (62, "第四章第一节 森林及其保护"),
+            (66, "第四章第二节 草地退化及其防治"),
+            (69, "第四章第三节 湿地干涸及其恢复"),
+            (75, "第四章第四节 生物多样性保护"),
+            (79, "第四章第五节 中国区域生态环境问题及其防治途径"),
+            (84, "第五章第一节 认识环境管理"),
+            (90, "第五章第二节 环境管理的国际合作"),
+            (93, "第五章第三节 公众参与"),
         ];
         let marine = [
             (2, "第一章第一节 地球上的海与洋"),
@@ -2550,6 +2692,30 @@ mod tests {
             (76, "第五章第二节 参与旅游环境保护"),
         ];
         for (edition, volume, prefix, sections, last_page, min_topics) in [
+            (
+                "人教版（2003课标实验教材·历史版本）",
+                "选修5 自然灾害与防治",
+                "https://www.dljs.net/uploads/allimg/rjxx5/",
+                &hazards[..],
+                83,
+                18,
+            ),
+            (
+                "人教版（2003课标实验教材·历史版本）",
+                "选修7 地理信息技术应用",
+                "https://www.dljs.net/uploads/allimg/rjxx7/",
+                &gis[..],
+                92,
+                17,
+            ),
+            (
+                "人教版（历史实验教材）",
+                "普通高中课程标准实验教科书 地理 选修6 环境保护",
+                "https://www.dljs.net/uploads/allimg/rjxx6/",
+                &environment[..],
+                96,
+                19,
+            ),
             (
                 "人教版（普通高中课程标准实验教科书）",
                 "选修4 城乡规划（历史版）",

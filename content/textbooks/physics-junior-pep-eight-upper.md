@@ -1,6 +1,6 @@
 # 人教版八年级上册物理逐页选练
 
-本册已登记的 76 个知识点对应 76 个选练入口，分布在 61 个不同印刷页。学习页选择物理、初中、八年级、人教版（2022课标）、八年级上册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记的 80 个知识点对应 83 个选练入口，共使用 165 道不同的题，分布在 64 个印刷页。学习页选择物理、初中、八年级、人教版（2022课标）、八年级上册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 36 页用回声往返时间估算墙距，第 47 页用圜丘的反射解释为什么有时只觉得声音更响。第 128 页的镜片问题要先统一焦距的长度单位，再核对度数的符号。
 
@@ -9,11 +9,15 @@
 | 印刷页 | 知识点 | 练习所据的内容 |
 | --- | --- | --- |
 | [第 12 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/19.jpg) | 按量程、分度值和形状选长度测量工具 | 比较量程与分度值，并结合被测物体的形状选用工具。 |
+| [第 13 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/20.jpg) | 用零线与视线核对读尺操作 | 按图 1.1-4、1.1-5 检查尺边、零线和视线。若把尺边误作零线，多次求平均仍保留同一个偏差。 |
 | [第 14 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/21.jpg) | 先统一量纲和单位，再比较微观物体与天体的尺度 | 比较不同尺度的长度记录时先换成相同单位。 |
+| [第 14 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/21.jpg) | 合读机械秒表的分针与两圈秒数 | 先读小盘的整分和是否已过半分，再从同一刻线选择秒数。题中秒表的长针每 30 秒转一圈。 |
 | [第 15 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/22.jpg) | 区分测量误差、读数波动和可纠正的操作错误 | 区分仪器和方法引起的测量误差与可以避免的操作错误。 |
 | [第 15 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/22.jpg) | 把多个同样的小长度合起来测量，再折算一个 | 由十次脉搏的总时间估算一次时长，迁移到多个相同薄片的厚度测量。 |
 | [第 15 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/22.jpg) | 用已校准的步长或节拍估测长度和时间 | 用重复计时标定步行节拍，迁移到步长估测。 |
 | [第 15 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/22.jpg) | 选择合适的计时工具，用起止时刻的差记录时长 | 选择秒表并对齐起止事件，用示数差求时长。 |
+| [第 16 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/23.jpg) | 用相切挡板测直径、用完整滚动测周长 | 两平行挡板相切时读内侧间距。沿直线无滑动滚动时，用起止距离除以完整圈数求周长。 |
+| [第 16 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/23.jpg) | 用同向返回的次数计算摆的周期 | 计时起止应取相同位置和运动方向。第 1 次到第 11 次同向经过中线，中间有 10 个完整周期。 |
 | [第 18 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/25.jpg) | 说明相对哪个参照物后再判断位置是否变化 | 先选参照物，再看被研究物体相对它的位置是否改变。 |
 | [第 20 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/27.jpg) | 用起始位置和计时区间判断领先者是否跑得更快 | 从赛跑示意图的同起点、同时刻条件迁移到起点错开的比较。 |
 | [第 21 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/28.jpg) | 把路程和时间的单位同时换算后比较速度 | 把路程、时间同步换算后比较速度。 |
@@ -21,6 +25,9 @@
 | [第 23 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/30.jpg) | 用路程与时间求平均速度 | 以全程路程除以所用时间求平均速度。 |
 | [第 26 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/33.jpg) | 把分段记录合成总路程和总用时，并用局部值识别变速 | 用全程、前段与后段记录分别计算平均速度。 |
 | [第 26 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/33.jpg) | 测小车速度时让计时起止事件与路段标记一一对应 | 对齐小车到达两个标志处的时刻与两标志之间的路程。 |
+| [第 26 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/33.jpg) | 核验分段记录是否来自连续的一趟 | 对比同一辆小车连续经过中点与从中点重新静止释放。分段相加前要核对起点、终点及进入该段时的运动状态。 |
+| [第 26 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/33.jpg) | 从固定传感器的距离记录判断折返路程 | 沿传感器测量轴的直线运动，须确认相邻读数间没有折返，才可相加各段距离变化量的绝对值。首尾同距时也可能发生过往返运动。 |
+| [第 27 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/34.jpg) | 比较同段计时与不同路段的用时 | 练习给出模拟的手动计时。比较两人对同一段的读数时核对起止事件。比较小车上、下两段的用时则要分别计算各段速度。 |
 
 ## 第二章　声现象
 

@@ -18217,8 +18217,581 @@
       "math_extension_source": "https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf"
     }
   },
+  "textbook_page_activities_and_senior_math_coverage": {
+    "recorded_on": "2026-12-09",
+    "topics": 24013,
+    "diagnostic_questions": 129739,
+    "diagnostic_topics": 23949,
+    "links": 33711,
+    "cross_subject_links": 5216,
+    "paired_diagnostic_topics": 21583,
+    "unpaired_diagnostic_topics": 2366,
+    "nine_priority": {
+      "registered": 8078,
+      "paired": 8012,
+      "remaining": {
+        "英语": 0,
+        "数学": 0,
+        "语文": 0,
+        "物理": 0,
+        "化学": 0,
+        "生物": 20,
+        "历史": 0,
+        "地理": 46,
+        "道德与法治": 0
+      }
+    },
+    "other_eight_unpaired": 2300,
+    "new": {
+      "topics": 42,
+      "questions": 184,
+      "links": 70,
+      "cross_subject_links": 11
+    },
+    "activities": {
+      "地理": 65,
+      "道德与法治": 63,
+      "物理": 7,
+      "生物": 11,
+      "语文": 10,
+      "英语": 2,
+      "历史": 4,
+      "数学": 43
+    },
+    "closed_pre_existing_gaps": {
+      "地理": 42,
+      "数学": 32,
+      "生物": 5
+    },
+    "verification": {
+      "rust_tests": 188,
+      "clippy": true,
+      "coverage_enforced": true,
+      "acyclic": true,
+      "weakly_connected_components": 1,
+      "isolated_topics": 0,
+      "browser_answers_graded": 410,
+      "activities_resumed_after_server_restart": 205,
+      "activity_http_requests": 2722,
+      "nine_subject_http_requests": 47,
+      "other_eight_http_requests": 50,
+      "specialized_textbook_http_requests": 91
+    },
+    "source_groups": [
+      {
+        "edition": "人教版（历史实验教材）",
+        "volume": "普通高中课程标准实验教科书 地理 选修6 环境保护",
+        "activities": 19,
+        "reference": "https://www.dljs.net/uploads/allimg/rjxx6/67.jpg"
+      },
+      {
+        "edition": "人教版（2003课标实验教材·历史版本）",
+        "volume": "选修7 地理信息技术应用",
+        "activities": 17,
+        "reference": "https://www.dljs.net/uploads/allimg/rjxx7/84.jpg"
+      },
+      {
+        "edition": "人教版（2003课标实验教材·历史版本）",
+        "volume": "选修5 自然灾害与防治",
+        "activities": 18,
+        "reference": "https://www.dljs.net/uploads/allimg/rjxx5/4.jpg"
+      },
+      {
+        "edition": "人民教育出版社（国内高中跨学科教材正文）",
+        "volume": "普通高中教科书 思想政治 选择性必修1《当代国际政治与经济》",
+        "activities": 11,
+        "reference": "https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=8"
+      },
+      {
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "八年级下册",
+        "activities": 13,
+        "reference": "https://jks-ai.bdfz.net/pdf/f1db2a19-2513-4626-8e6c-275cf549bdf2#page=26"
+      },
+      {
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "八年级上册",
+        "activities": 8,
+        "reference": "https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=30"
+      },
+      {
+        "edition": "统编版道德与法治",
+        "volume": "九年级下册",
+        "activities": 14,
+        "reference": "https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=14"
+      },
+      {
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "九年级上册",
+        "activities": 12,
+        "reference": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=34"
+      },
+      {
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "七年级下册",
+        "activities": 8,
+        "reference": "https://jks-ai.bdfz.net/pdf/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2#page=30"
+      },
+      {
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "七年级上册",
+        "activities": 8,
+        "reference": "https://jks-ai.bdfz.net/pdf/11446212-4b7b-4094-afe3-bd5b4f2b3f0c#page=30"
+      },
+      {
+        "edition": "人教版（2022课标）",
+        "volume": "八年级上册",
+        "activities": 7,
+        "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/20.jpg"
+      },
+      {
+        "edition": "人教版（高中选修跨册阅读）",
+        "volume": "必修1 分子与细胞",
+        "activities": 1,
+        "reference": "https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=130"
+      },
+      {
+        "edition": "人教版",
+        "volume": "选择性必修3 生物技术与工程",
+        "activities": 4,
+        "reference": "https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=67"
+      },
+      {
+        "edition": "人教版",
+        "volume": "选择性必修2 生物与环境",
+        "activities": 6,
+        "reference": "https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=33"
+      },
+      {
+        "edition": "统编语文（义教修订教材）",
+        "volume": "九年级上册",
+        "activities": 10,
+        "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/51.jpg"
+      },
+      {
+        "edition": "译林版小学英语（三年级起点，2014年第二版）",
+        "volume": "五年级下册",
+        "activities": 2,
+        "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d3324da8-fe96-4a0d-9259-e60794e27491.t/zh-CN/1772437816145/transcode/image/84.jpg"
+      },
+      {
+        "edition": "统编版",
+        "volume": "七年级下册",
+        "activities": 4,
+        "reference": "https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=73"
+      },
+      {
+        "edition": "北师大版高中数学（选修专题的教材先备例） · 选修拓展",
+        "volume": "必修第一册（原书高一）",
+        "activities": 2,
+        "reference": "https://jks-ai.bdfz.net/pdf/b9b57499-3594-4ae3-a33b-4c440739c28a#page=155"
+      },
+      {
+        "edition": "OpenStax 微积分（选修拓展）",
+        "volume": "Calculus Volume 3",
+        "activities": 10,
+        "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=175"
+      },
+      {
+        "edition": "人教A版（2003课标选修·历史教材）",
+        "volume": "选修4-7 优选法与试验设计初步",
+        "activities": 2,
+        "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-7.pdf#page=36"
+      },
+      {
+        "edition": "人教A版（2003课标选修·历史教材）",
+        "volume": "选修4-4 坐标系与参数方程",
+        "activities": 3,
+        "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-4.pdf#page=29"
+      },
+      {
+        "edition": "人教A版高中数学（选修专题的教材应用） · 选修拓展",
+        "volume": "必修第一册（原书高一）",
+        "activities": 1,
+        "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e764703-6e5e-4ea3-9462-34652c2678ef.t/zh-CN/1787023173400/transcode/image/155.jpg"
+      },
+      {
+        "edition": "人教A版高中数学（选修专题的教材应用） · 选修拓展",
+        "volume": "选择性必修第三册",
+        "activities": 1,
+        "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ffaba6c3-497d-47b0-b91a-784f43625507.t/zh-CN/1787023175649/transcode/image/125.jpg"
+      },
+      {
+        "edition": "人教A版高中数学（选修专题的教材先备例） · 选修拓展",
+        "volume": "必修第二册（原书高一）",
+        "activities": 1,
+        "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d296fc79-8d47-4b18-862c-6df49adc2ce0.t/zh-CN/1787023173902/transcode/image/192.jpg"
+      },
+      {
+        "edition": "人教A版高中数学（选修专题的教材应用） · 选修拓展",
+        "volume": "必修第二册（原书高一）",
+        "activities": 2,
+        "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d296fc79-8d47-4b18-862c-6df49adc2ce0.t/zh-CN/1787023173902/transcode/image/59.jpg"
+      },
+      {
+        "edition": "沪教版",
+        "volume": "必修 第一册",
+        "activities": 1,
+        "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71ede6e4-951d-43a5-ae62-58bd9ec0a2a0.t/zh-CN/1787023684113/transcode/image/157.jpg"
+      },
+      {
+        "edition": "人教A版（2003课标选修·历史教材）",
+        "volume": "选修3-3 球面上的几何",
+        "activities": 2,
+        "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE3-3.pdf#page=18"
+      },
+      {
+        "edition": "人教A版（2003课标选修·历史教材）",
+        "volume": "选修3-4 对称与群",
+        "activities": 3,
+        "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE3-4.pdf#page=22"
+      },
+      {
+        "edition": "OpenStax 微积分（选修拓展）",
+        "volume": "Calculus Volume 2",
+        "activities": 3,
+        "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-2_-_WEB.pdf#page=387"
+      },
+      {
+        "edition": "Jiří Lebl 分析教材（选修拓展）",
+        "volume": "Basic Analysis I",
+        "activities": 1,
+        "reference": "https://www.jirka.org/ra/realanal.pdf#page=54"
+      },
+      {
+        "edition": "Open Logic Project 开放教材 · 选修拓展",
+        "volume": "forall x: Calgary · An Introduction to Formal Logic",
+        "activities": 2,
+        "reference": "https://forallx.openlogicproject.org/forallxyyc.pdf#page=168"
+      },
+      {
+        "edition": "加州大学戴维斯分校经济系公开教材 · 选修拓展",
+        "volume": "A. Colin Cameron · Analysis of Economics Data（2015）",
+        "activities": 1,
+        "reference": "https://faculty.econ.ucdavis.edu/faculty/cameron/e102/aedmast_march292015.pdf#page=333"
+      },
+      {
+        "edition": "国际棋联裁判委员会规则原书 · 选修拓展",
+        "volume": "Arbiters’ Manual（2022年10月版）",
+        "activities": 1,
+        "reference": "https://arbiters.fide.com/wp-content/uploads/Publications/Manual/ARBManual2022_1st_October.pdf#page=165"
+      },
+      {
+        "edition": "Journal of Music Theory Pedagogy 原创教学论文 · 选修拓展",
+        "volume": "Nick Rissman · Cycling Through Polyrhythms",
+        "activities": 1,
+        "reference": "https://journals.ou.edu/jmtp/article/download/692/1533/1523#page=2"
+      },
+      {
+        "edition": "印度中央中等教育委员会高中应用数学教材 · 选修拓展",
+        "volume": "Applied Mathematics · Linear Programming Problem",
+        "activities": 2,
+        "reference": "https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/chapter8_Linear_Programming_Problems.pdf#page=19"
+      },
+      {
+        "edition": "世界田联场地设施手册 · 选修拓展",
+        "volume": "Track and Field Facilities Manual（2019）",
+        "activities": 1,
+        "reference": "https://worldathletics.org/download/download?filename=7d39b677-8043-45f4-89f4-6c8814023057.pdf&urlslug=Track+and+Field+Facilities+Manual+2019+Edition+-+Chapters+1-3#page=37"
+      },
+      {
+        "edition": "培生英国中学数学复习教材 · 选修拓展",
+        "volume": "Pearson Edexcel GCSE Mathematics · Grades 7–9 Revision & Practice",
+        "activities": 1,
+        "reference": "https://www.pearsonschoolsandfecolleges.co.uk/asset-library/pdf/Secondary/mathematics/edexcel-gcse-maths/revise-samples/edexcel-gcse-maths-7-9-revision-and-practice-h.pdf#page=11"
+      },
+      {
+        "edition": "华盛顿大学地球科学公开实验教材 · 选修拓展",
+        "volume": "ESS 210 · Laboratory 11",
+        "activities": 1,
+        "reference": "https://courses.washington.edu/ess210/Laboratory_files/11Lab_Maps.pdf#page=3"
+      },
+      {
+        "edition": "德雷塞尔大学公开群论讲义 · 选修拓展",
+        "volume": "Robert S. Boyer · Mathematics 533",
+        "activities": 1,
+        "reference": "https://www.math.drexel.edu/~rboyer/courses/math533_03/lectures.pdf#page=36"
+      }
+    ],
+    "next_source_review": {
+      "geography": {
+        "remaining": 46,
+        "status": {
+          "已核国内印刷原页": 14,
+          "已核国内电子原页，文件无印刷页号": 2,
+          "部分依据": 4,
+          "待补直接原页": 26
+        },
+        "verified": [
+          {
+            "topic": "geography.china-marine-economy-value-added-and-comparison-denominators",
+            "title": "读中国海洋经济公报中的规模、结构与增速",
+            "verified_pages": [
+              {
+                "source": "3",
+                "printed_page": 1,
+                "pdf_page": 2,
+                "url": "https://t4.chei.com.cn/news/getfile/2293872769-2293872768-be7007ce87e14105508b33fc949bb0fd.pdf#page=2",
+                "evidence": "初步核算的全国海洋生产总值、占国内生产总值的比重和三次产业构成为不同指标。"
+              },
+              {
+                "source": "3",
+                "printed_page": 6,
+                "pdf_page": 7,
+                "url": "https://t4.chei.com.cn/news/getfile/2293872769-2293872768-be7007ce87e14105508b33fc949bb0fd.pdf#page=7",
+                "evidence": "注释逐项指明价格口径、统计范围和初步核算状态。"
+              }
+            ]
+          },
+          {
+            "topic": "geography.surface-water-sampling-site-time-and-mixing-design",
+            "title": "按问题布设上游、下游和混合区采样点",
+            "verified_pages": [
+              {
+                "source": "7",
+                "printed_page": 4,
+                "pdf_page": 7,
+                "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/jcffbz/202205/W020220506653788208550.pdf#page=7",
+                "evidence": "4.1.2 分列对照与控制断面；下游控制断面要考虑混合条件。"
+              }
+            ]
+          },
+          {
+            "topic": "geography.water-sample-labels-field-duplicates-and-blank-evidence",
+            "title": "用样号、平行样及空白判断水质数据可信度",
+            "verified_pages": [
+              {
+                "source": "7",
+                "printed_page": 10,
+                "pdf_page": 13,
+                "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/jcffbz/202205/W020220506653788208550.pdf#page=13",
+                "evidence": "第7.2节区分器具本底、全程序空白、现场平行样并要求记录样品信息。"
+              }
+            ]
+          },
+          {
+            "topic": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison",
+            "title": "用中国空气监测资料区分区域均值和重污染天数",
+            "verified_pages": [
+              {
+                "source": "01",
+                "printed_page": 42,
+                "pdf_page": 47,
+                "url": "https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=47",
+                "evidence": "问题研究使用重点城市优良天数比例、重污染天数等指标；实际分区浓度、天数从部委年度通报另取。"
+              }
+            ]
+          },
+          {
+            "topic": "geography.china-winter-regional-smog-process-emissions-weather-and-transport",
+            "title": "沿站点时序解释中国秋冬重污染过程",
+            "verified_pages": [
+              {
+                "source": "01",
+                "printed_page": 43,
+                "pdf_page": 48,
+                "url": "https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=48",
+                "evidence": "教材把排放和扩散气象条件并列；地区峰值的先后从另列京津冀通报或清楚标明的模拟时序给出。"
+              }
+            ]
+          },
+          {
+            "topic": "geography.china-solid-waste-reported-generation-utilization-storage-denominators",
+            "title": "读我国固体废物统计中的产生、利用、处置和贮存",
+            "verified_pages": [
+              {
+                "source": "14",
+                "printed_page": 28,
+                "pdf_page": 28,
+                "url": "https://www.mee.gov.cn/hjzl/sthjzk/sthjtjnb/202511/W020251128751529122742.pdf#page=28",
+                "evidence": "4.1.1的一般工业固废统计区分产生、综合利用、处置及统计对象。"
+              },
+              {
+                "source": "14b",
+                "printed_page": 57,
+                "pdf_page": 57,
+                "url": "https://www.mee.gov.cn/hjzl/sthjzk/sthjtjnb/202301/W020240722344836501082.pdf#page=57",
+                "evidence": "指标释义区分当年量与处置或利用以前年度的贮存量。"
+              }
+            ]
+          },
+          {
+            "topic": "geography.solid-waste-city-material-fit-and-residual-safety",
+            "title": "用无废城市案例框架比较综合利用与残余风险",
+            "verified_pages": [
+              {
+                "source": "15",
+                "printed_page": 19,
+                "pdf_page": 16,
+                "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202112/W020211215761126730366.pdf#page=16",
+                "evidence": "指标表的一般工业固体废物综合利用率明确了当年利用往年贮存量的口径。"
+              },
+              {
+                "source": "15",
+                "printed_page": 23,
+                "pdf_page": 20,
+                "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202112/W020211215761126730366.pdf#page=20",
+                "evidence": "指标表另列一般工业固体废物贮存处置等指标。"
+              }
+            ]
+          },
+          {
+            "topic": "geography.soil-pollution-sources-legacy-background-and-land-use",
+            "title": "用历史地块和土层资料区分土壤污染的来源",
+            "verified_pages": [
+              {
+                "source": "16",
+                "printed_page": 3,
+                "pdf_page": 6,
+                "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/trhj/201912/W020240222658301178403.pdf#page=6",
+                "evidence": "第5.1节规定收集土地使用、变迁等资料，现场调查与资料收集属于识别假设阶段。"
+              },
+              {
+                "source": "16",
+                "printed_page": 4,
+                "pdf_page": 7,
+                "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/trhj/201912/W020240222658301178403.pdf#page=7",
+                "evidence": "第5.2节要求核对地块内外环境、踏勘重点与已有资料。"
+              }
+            ]
+          },
+          {
+            "topic": "geography.soil-sampling-grid-hotspot-background-and-compositing",
+            "title": "按网格、疑点与背景设计土壤样点",
+            "verified_pages": [
+              {
+                "source": "17",
+                "printed_page": 4,
+                "pdf_page": 7,
+                "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/jcffbz/202602/W020260228616659533678.pdf#page=7",
+                "evidence": "区域调查的网格布点要兼顾空间覆盖及不同监测单元。"
+              },
+              {
+                "source": "16",
+                "printed_page": 6,
+                "pdf_page": 9,
+                "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/trhj/201912/W020240222658301178403.pdf#page=9",
+                "evidence": "表1比较专业判断、系统随机等布点方法，正文说明可选择附近清洁对照点。"
+              }
+            ]
+          },
+          {
+            "topic": "geography.soil-remediation-removal-containment-and-rebound-verification",
+            "title": "比较土壤修复和风险管控后应保留的监测",
+            "verified_pages": [
+              {
+                "source": "18",
+                "printed_page": 2,
+                "pdf_page": 6,
+                "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/trhj/201901/W020200410503176383211.pdf#page=6",
+                "evidence": "扫描原页4.3分列修复目标、风险管控效果与后期监管。"
+              },
+              {
+                "source": "18",
+                "printed_page": 3,
+                "pdf_page": 7,
+                "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/trhj/201901/W020200410503176383211.pdf#page=7",
+                "evidence": "扫描图1列出两条评价路径及未达目标时的复查。"
+              }
+            ]
+          },
+          {
+            "topic": "geography.field-inquiry-question-measurable-variable-and-source-triangulation",
+            "title": "把地理探究问题转成可核验的野外方案",
+            "verified_pages": [
+              {
+                "source": "regional",
+                "printed_page": 50,
+                "pdf_page": 55,
+                "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b3a1593d-8033-4ed1-9e54-ccb07b8cfd36.pkg/pdf.pdf#page=55",
+                "evidence": "调查从选题和制订计划开始，区分路线考察与典型地段考察及其作用。"
+              },
+              {
+                "source": "regional",
+                "printed_page": 51,
+                "pdf_page": 56,
+                "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b3a1593d-8033-4ed1-9e54-ccb07b8cfd36.pkg/pdf.pdf#page=56",
+                "evidence": "调查前准备把目的和内容转为时间、路线、方法和步骤。"
+              }
+            ]
+          },
+          {
+            "topic": "geography.neutral-survey-items-consent-and-protect-geographic-identifiability",
+            "title": "写无诱导的调查问题并保护参与者位置隐私",
+            "verified_pages": [
+              {
+                "source": "regional",
+                "printed_page": 51,
+                "pdf_page": 56,
+                "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b3a1593d-8033-4ed1-9e54-ccb07b8cfd36.pkg/pdf.pdf#page=56",
+                "evidence": "问卷设计同时限制索取隐私以及暗示性、主观性表述。"
+              }
+            ]
+          },
+          {
+            "topic": "geography.field-report-question-method-results-limits-and-indexed-evidence",
+            "title": "用索引证据撰写可复查的野外考察报告",
+            "verified_pages": [
+              {
+                "source": "regional",
+                "printed_page": 55,
+                "pdf_page": 60,
+                "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b3a1593d-8033-4ed1-9e54-ccb07b8cfd36.pkg/pdf.pdf#page=60",
+                "evidence": "调查报告要用地图、图表、照片支持分析，并列出参考资料作者、名称与页码。"
+              }
+            ]
+          },
+          {
+            "topic": "geography.field-presentation-claim-evidence-counterexample-and-replicable-handoff",
+            "title": "用有编号的图表汇报并回应同伴质询",
+            "verified_pages": [
+              {
+                "source": "xfirst",
+                "printed_page": 68,
+                "pdf_page": 74,
+                "url": "https://jks-ai.bdfz.net/pdf/31bcd4b6-a640-4f86-8611-e2e42c9e5e5a#page=74",
+                "evidence": "课堂任务要求依据典型地貌的判断理由派代表汇报，并撰写、分享考察报告。"
+              },
+              {
+                "source": "regional",
+                "printed_page": 55,
+                "pdf_page": 60,
+                "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b3a1593d-8033-4ed1-9e54-ccb07b8cfd36.pkg/pdf.pdf#page=60",
+                "evidence": "报告需用证据图表说明分析并可回查文献页码。"
+              }
+            ]
+          }
+        ]
+      },
+      "biology": {
+        "remaining": 20,
+        "status": {
+          "general_statistics_only": 5,
+          "no_matching_classroom_page": 10,
+          "related_textbook_page": 3,
+          "direct_classroom_reading": 1,
+          "outside_current_review": 1
+        },
+        "direct_classroom_reading": [
+          {
+            "title": "用成对指标比较蛋白质产品的初始活性与使用稳定性",
+            "pages": [
+              {
+                "title": "北师大版高中生物学《必修1 分子与细胞》",
+                "kind": "学生教材",
+                "printed_page": 100,
+                "pdf_page": 107,
+                "reference": "https://jks-ai.bdfz.net/pdf/b1eb6065-df9c-4e04-8199-078f55b61097#page=107",
+                "page_evidence": "第2题给出同一种淀粉酶的两条曲线，一条是不同温度下的相对活性，另一条是相应条件下的残余活性。横轴表示温度。"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科共有 8,036 个在库知识点，7,891 个已有同一原页的基础题和迁移题。剩余 145 个均在高中，地理 88、数学 32、生物 25。其余八门普通学科还有 2,300 个在库点待配。继续按教材册次核对尚未建档的内容和课堂任务，其余小语种最后开发。",
+    "subject": "九门优先学科共有 8,078 个在库知识点，8,012 个已有同一原页的基础题和迁移题。剩余 66 个均在高中，其中地理 46 个、生物 20 个。其余八门普通学科有 2,300 个在库点待配。继续核对正式教材尚未建档的栏目，其余小语种排在最后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

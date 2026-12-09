@@ -1,6 +1,6 @@
 # 人教版高中生物学教材逐节选练
 
-国家平台在列的两册必修、三册选择性必修，共有 82 个编号小节。逐一核对目录和小节起页后，现有 75 节可从本版教材原页进入基础题和迁移题，其中《分子与细胞》19 节、《遗传与进化》18 节、《稳态与调节》18 节、《生物与环境》14 节均已全册接入。其余 7 节均在《生物技术与工程》。这里按教材编号小节计数，教材中的栏目、复习与提高、附录及其他版本的专题活动分别核对。
+国家平台在列的两册必修、三册选择性必修，共有 82 个编号小节。逐一核对目录和小节起页后，现有 76 节可从本版教材原页进入基础题和迁移题，其中《分子与细胞》19 节、《遗传与进化》18 节、《稳态与调节》18 节、《生物与环境》14 节均已全册接入。其余 6 节均在《生物技术与工程》。这里按教材编号小节计数，教材中的栏目、复习与提高、附录及其他版本的专题活动分别核对。
 
 | 教材目录 | 编号小节 | 已有原页题组 | 待配题组 |
 | --- | ---: | ---: | ---: |
@@ -8,13 +8,13 @@
 | [必修2 遗传与进化](https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=4) | 18 | 18 | 0 |
 | [选择性必修1 稳态与调节](https://jks-ai.bdfz.net/pdf/ec6ab12c-0b06-43a5-bf62-ee90b619f607#page=4) | 18 | 18 | 0 |
 | [选择性必修2 生物与环境](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=4) | 14 | 14 | 0 |
-| [选择性必修3 生物技术与工程](https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=4) | 13 | 6 | 7 |
+| [选择性必修3 生物技术与工程](https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=4) | 13 | 7 | 6 |
 
 ## 分子与细胞
 
 本册 71 个已登记知识点均有本册原页题组。[补充选练与知识关联](biology-senior-pep-molecules-cells.md)
 
-在学习页选择高中、高一、生物、人教版和《必修1 分子与细胞》。六章 19 节共 56 项活动，每项分别配一道基础题和一道迁移题，共 112 道去重题。下表按印刷页链接到活动依据。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9d522562-b529-446c-9b5b-084812beee6e&catalogType=tchMaterial&subCatalog=dzjc)
+在学习页选择高中、高一、生物、人教版和《必修1 分子与细胞》。下表列出六章 19 节的 56 项活动，每项分别配一道基础题和一道迁移题，共 112 道去重题。下表按印刷页链接到活动依据。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9d522562-b529-446c-9b5b-084812beee6e&catalogType=tchMaterial&subCatalog=dzjc)
 
 | 章与节 | 活动与印刷页 |
 | --- | --- |
@@ -40,7 +40,7 @@
 
 ## 遗传与进化
 
-在学习页选择高中、高一、生物、人教版和《必修2 遗传与进化》，再选具体活动。六章 18 节共有 54 项活动，配有 108 道去重诊断题。其中 96 道复用现有题库，12 道为本册新增。“DNA 是主要的遗传物质”一节使用印刷第 61 页章小结，练习区分本代暂时变化与跨代传递的证据。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89f0368-11c8-4a21-a767-a9102c9ce872&catalogType=tchMaterial&subCatalog=dzjc)
+在学习页选择高中、高一、生物、人教版和《必修2 遗传与进化》，再选具体活动。下表列出六章 18 节的 54 项活动，配有 108 道去重诊断题。其中 96 道复用现有题库，12 道为本册新增。“DNA 是主要的遗传物质”一节使用印刷第 61 页章小结，练习区分本代暂时变化与跨代传递的证据。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89f0368-11c8-4a21-a767-a9102c9ce872&catalogType=tchMaterial&subCatalog=dzjc)
 
 | 章与节 | 活动与印刷页 |
 | --- | --- |
@@ -65,7 +65,7 @@
 
 ## 稳态与调节
 
-在学习页选择高中、高二、生物、人教版和《选择性必修1 稳态与调节》。五章 18 节共 49 项活动，配 98 道去重题。学习记忆一节区分即时成绩和延迟回忆；植物调节部分分别练习激素比值、光受体状态和发育响应。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec6ab12c-0b06-43a5-bf62-ee90b619f607&catalogType=tchMaterial&subCatalog=dzjc)
+在学习页选择高中、高二、生物、人教版和《选择性必修1 稳态与调节》。下表列出五章 18 节的 49 项活动，配 98 道去重题。学习记忆一节区分即时成绩和延迟回忆；植物调节部分分别练习激素比值、光受体状态和发育响应。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec6ab12c-0b06-43a5-bf62-ee90b619f607&catalogType=tchMaterial&subCatalog=dzjc)
 
 | 章与节 | 活动与印刷页 |
 | --- | --- |
@@ -90,7 +90,7 @@
 
 ## 生物与环境
 
-在学习页选择高中、高二、生物、人教版和《选择性必修2 生物与环境》。全册 14 个编号小节共 15 项原页活动，选择具体活动便可进入相应的两道题。《人类活动对生态环境的影响》分别练习资源收支和生态足迹。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
+在学习页选择高中、高二、生物、人教版和《选择性必修2 生物与环境》。下表列出 14 个编号小节的 15 项练习。本册共有 74 个知识点、74 项原页活动，第二章可选水层与食物、季节与演替、林隙与光照等六项观察题。《人类活动对生态环境的影响》分别练习资源收支和生态足迹。 [各章逐页选练](biology-senior-pep-organisms-environment.md) · [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
 
 | 章与节 | 起页 | 活动原页 | 题组 |
 | --- | ---: | --- | --- |
@@ -109,6 +109,10 @@
 | 第4章 人与环境 · 第1节 人类活动对生态环境的影响 | [82](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=91) | [在同一口径下比较资源需求和供给（第 83 页）](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=92) | 复用已核题组 |
 | 第4章 人与环境 · 第2节 生物多样性及其保护 | [90](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=99) | [按保护目标选择能反映生态服务的指标（第 92 页）](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=101) | 复用已核题组 |
 | 第4章 人与环境 · 第3节 生态工程 | [98](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=107) | [核算生态工程资源的再用、输入和损失（第 100 页）](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=109) | 本次新编 |
+
+## 细胞发育与课堂资料判断
+
+选择性必修 3 第二章第 3 节的两个活动都在印刷第 58 页，分别判断卵裂时的数量与大小、剖面所示的发育阶段。第四章第 1 节的两项资料活动分别用第 103 页的辩论核查论据，用第 104 页的产品标识核对批次。高三另有必修 1 第 121 页的跨册活动，用图 6-7 检查分化与自我更新分别需要什么记录。 [五项活动、原页与选择入口](biology-senior-project-records.md#从课本图解读细胞发育)
 
 ## 生物技术与工程的作物与环境资料阅读
 
@@ -155,11 +159,11 @@
 
 ## 待配题组的章节
 
-《生物技术与工程》13 个编号小节中已有 6 节接入原页定向题组。以下按章列出余下 7 节的分布。
+《生物技术与工程》13 个编号小节中已有 7 节接入原页定向题组。以下按章列出余下 6 节的分布。
 
 | 章 | 编号小节 | 已有定向题组 | 待配 |
 | --- | ---: | ---: | ---: |
 | 第1章 | 3 | 2 | 1 |
-| 第2章 | 3 | 1 | 2 |
+| 第2章 | 3 | 2 | 1 |
 | 第3章 | 4 | 1 | 3 |
 | 第4章 | 3 | 2 | 1 |
