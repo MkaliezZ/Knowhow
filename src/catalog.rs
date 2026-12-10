@@ -4084,6 +4084,33 @@ mod tests {
                     .filter(|p| p.name == edition && p.volume == volume)
                 {
                     let chapter = place.chapter.as_deref().unwrap();
+                    if let Some((lesson, activity)) = chapter.split_once(" · ") {
+                        assert!(expected.iter().any(|(name, _)| *name == lesson));
+                        let (label, title) = activity.split_once(" · ").unwrap();
+                        let page: usize = label
+                            .strip_prefix('第')
+                            .and_then(|n| n.strip_suffix('页'))
+                            .unwrap()
+                            .parse()
+                            .unwrap();
+                        let source = place.reference.as_deref().unwrap();
+                        let file_page = page + offset;
+                        assert!(
+                            !title.is_empty()
+                                && place.location.starts_with(&format!("印刷第 {page} 页"))
+                                && (source.ends_with(&format!("/{file_page}.jpg"))
+                                    || source.ends_with(&format!("#page={file_page}")))
+                        );
+                        let [basic, transfer] = place.diagnostic_questions.as_slice() else {
+                            panic!("{volume} {chapter} 缺少原页基础题或迁移题");
+                        };
+                        for (id, role) in [(basic, false), (transfer, true)] {
+                            let question = &graph.questions[id];
+                            assert_eq!(question.topic, topic.id);
+                            assert!(!question.preview && question.transfer == role);
+                        }
+                        continue;
+                    }
                     let (_, pdf_page) = place
                         .reference
                         .as_deref()

@@ -4,7 +4,7 @@
 
 核对范围为印刷第 **1–100 页**（PDF 共 107 页；平台阅读器页数比印刷页多 5，例如印刷第 2 页对应阅读器第 7 页）。目录的五个单元已核对；本文件逐课登记第一至五单元（印刷第 1–100 页），全册 19 课已登记。
 
-在学习页选择「科学 → 小学 → 3 年级 → 人教/鄂教版（2022课标） → 三年级上册」。选单元后，在课名下选择表中列出的活动，即可依次作答基础题和迁移题。第一列的活动链接可打开对应的教材印刷页。本册 19 课共有 37 个正文入口，使用 74 道不同的题。
+在学习页选择「科学 → 小学 → 3 年级 → 人教/鄂教版（2022课标） → 三年级上册」。选单元后，在课名下选择表中列出的活动，即可依次作答基础题和迁移题。第一列的活动链接可打开对应的教材印刷页。本册 19 课共有 55 个课内选练入口，使用 110 道不同的题。
 
 **读表：**「主活动」指已找到对应主要环节的基础与迁移题；「部分」指已有子目标或通用方法证据，还缺专用题。`知识点ID.题号后缀` 为完整题号；按原题号可以核查相应题目。实作列写应留存的作品、读数或观察记录，待学生实际完成后核验。
 
@@ -61,6 +61,31 @@
 | [第17课 建筑中的材料](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=514a37c8-107a-42b4-a4e7-b385debef4f2&catalogType=tchMaterial&subCatalog=dzjc&page=88)（83–86）<br>[区分人的制作和材料来自自然这两件事（第 85 页）](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=90)<br>[区分建筑材料的来源和天然人造属性（第 85 页）](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=90) | **主活动**：观察建筑，认识木材、石材、钢材、水泥、玻璃、砖、涂料等材料及其特点用途（第 83–84 页）；调查材料来源，区分天然材料和人造材料（第 85 页）；了解技术推动建筑材料发展（第 86 页）。 | `science.natural-manufactured-object-materials`：`q1`、`q2`、`q3`、`q4`<br>`science.resource-origin-to-product-and-recovery`：`z-2025-01`、`z-2025-02`<br>`science.building-materials-natural-and-manufactured`：`z-pep-3a-build-01`、`z-pep-3a-build-02`、`z-pep-3a-build-03`、`z-pep-3a-build-04` | 观察校园或图片中的建筑，记录材料与用途；给木材、石材、砖、玻璃等分类为天然/人造材料，说明来源；调查一种建筑材料的生产过程，注明资料出处。 | 材料分类和来源调查须用可查资料核验；人造材料的原料仍可能来自自然，不能把两者混为一谈。 |
 | [第18课 建筑中的结构](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=514a37c8-107a-42b4-a4e7-b385debef4f2&catalogType=tchMaterial&subCatalog=dzjc&page=92)（87–91）<br>[比较结构形状对承重的影响（第 89 页）](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=94)<br>[用重量集中位置相对支撑范围的变化比较倾倒可能性（第 88 页）](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=93)<br>[用框架、重心和柱形实验比较稳定性与承载（第 88 页）](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=93) | **主活动**：用框架实验比较三角形、四边形、五边形的稳定性，给四边形加斜撑（第 87–88 页）；用纸筒和重物比较重心位置对稳定性的影响（第 88 页）；比较三棱柱、四棱柱、圆柱和拱形、平面的承载能力（第 89–90 页）；了解榫卯结构（第 91 页）。 | `science.mechanical-support-shape`：`q1`、`q2`、`followup-01`、`followup-02`<br>`science.stable-support-footprint-lean`：`q1`、`q2`<br>`science.joint-reinforcement-holds-load`：`q1`、`q2`<br>`science.frame-shape-stability-and-load`：`z-pep-3a-frame-01`、`z-pep-3a-frame-02`、`z-pep-3a-frame-03`、`z-pep-3a-frame-04` | 用纸条或吸管做三角形、四边形、五边形框架，轻推并记录变形；给四边形加斜撑再试；用纸筒绑重物在不同高度轻推；用同样的纸折柱和拱形，逐个加同重物比较承载。 | 框架、重心和承载实验须现场核验；比较时要控制材料用量、加载位置和推力，不能只凭一次结果。 |
 | [第19课 设计制作建筑模型](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=514a37c8-107a-42b4-a4e7-b385debef4f2&catalogType=tchMaterial&subCatalog=dzjc&page=97)（92–97）<br>[用简图和注释交代原型部件的位置与连接关系（第 94 页）](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=99)<br>[按任务单设计制作并测试建筑模型（第 94 页）](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=99) | **主活动**：观察建筑和模型，写塔或桥的工程任务单（外形、尺寸、连接、稳定、承载、美观），画设计图（第 92–94 页）；选材制作，按任务测试稳定性和承载并改进（第 95 页）；了解古代建筑工具和茅以升（第 96–97 页）。 | `science.design-criteria-vs-constraints`：`q1`、`q2`、`q3`、`q4`<br>`science.sketch-location-assembly-annotation`：`q1`、`q2`<br>`science.prototype-before-after-same-test`：`q1`、`q2`<br>`science.building-model-task-design-and-test`：`z-pep-3a-model-01`、`z-pep-3a-model-02`、`z-pep-3a-model-03`、`z-pep-3a-model-04` | 小组选塔或桥，写可检查的任务单，画带名称、设计人、材料和连接的设计图；用身边材料制作，按任务单量尺寸、加规定重物、轻推测稳定，记录并改进后复测。 | 设计图、制作和测试须现场核验；改进要用相同条件和载荷复测，不能只加装饰。 |
+
+## 原页补充选练
+
+可在学习页按下表的完整活动名选题。每项各有一道基础题和一道迁移题。表中观察内容可用来核对学生的读图或读表依据。
+
+| 课次与活动 | 原页观察内容 | 教材印刷页 |
+| --- | --- | --- |
+| 第3课 指南针 · 先定北再对齐底盘 | 原页要求指南针保持水平，再使方位盘南北刻度与指针重合，测量窗户朝向。 | [第 11 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=16) |
+| 第6课 认识液体 · 等水面静止后再判断方向 | 原页用同一容器的不同倾斜姿态观察稳定后的液面。 | [第 27 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=32) |
+| 第6课 认识液体 · 异形瓶上同样高的水线 | 原页先比较形状不同、液面同高的瓶子，再讨论使用同一容器和刻度测量。 | [第 28 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=33) |
+| 第6课 认识液体 · 把眼睛移到量筒液面同高处 | 原页的量筒说明要求放平，视线与凹液面最低处持平。 | [第 28 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=33) |
+| 第7课 比较气体、液体和固体 · 从封住的空气柱读体积变化 | 原页在封口条件下比较注射器中空气、水和木块被挤压时的表现。 | [第 30 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=35) |
+| 第8课 手电筒的秘密 · 按两个接点比较灯泡连接图 | 原页要求用画图记录电池、小灯泡亮与不亮时的连接情形。 | [第 37 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=42) |
+| 第10课 检测电路 · 有序列出暗箱的六种触点配对 | 原页给出四个触点的低压教学暗箱，要求安排检测顺序，使每一对都能被检查。 | [第 47 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=52) |
+| 第10课 检测电路 · 按亮灭记录推断哪两个触点导通 | 原页的暗箱表按起点列出接点组合，学生用亮或不亮比较教学模型的端子。 | [第 48 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=53) |
+| 第12课 食物的营养 · 先核对食物原色再读指示记录 | 原页把馒头和白菜的颜色变化记录并列，用观察提示食物中是否有淀粉。 | [第 60 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=65) |
+| 第12课 食物的营养 · 区分暂时湿痕与留下的油迹 | 原页把黄瓜与核桃在纸上的痕迹分栏记录，并说明水迹和油迹的区别。 | [第 60 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=65) |
+| 第13课 消化器官 · 简易消化器官模型能展示哪段过程 | 原页用不同材料组成两个消化器官模型。练习区分模型显示的通路与模型无法独立检验的变化。 | [第 66 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=71) |
+| 第14课 呼吸器官 · 脉搏记录先看计数时长 | 原页把运动前后一分钟的呼吸和脉搏分别记入表格。练习只用给定数据读数。 | [第 68 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=73) |
+| 第14课 呼吸器官 · 对照图辨认食物和空气的不同路线 | 原页用人体示意图追踪吸入、呼出气体的通路；题卡另给同册消化图中的食管与胃。 | [第 70 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=75) |
+| 第14课 呼吸器官 · 用瓶底膜和小气球解释吸气时的变化 | 原页的肺模型图标明胸廓、肺和膈肌，比较拉动与放松底膜时的现象。 | [第 71 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=76) |
+| 第14课 呼吸器官 · 从肺泡接着追踪氧的去向 | 原页说明肺泡附近有血管，氧从肺泡进入血液后可运到身体其他部位。 | [第 71 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=76) |
+| 第15课 我们的呼吸 · 从成分记录区分吸入和呼出气体 | 原页并列氧气和二氧化碳两项，描述吸入空气和呼出气体都是混合物。 | [第 73 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=78) |
+| 第15课 我们的呼吸 · 把呼出总量与每分钟次数分开 | 原页说明肺活量记录的含义，给出以毫升表示的量表。题目只判断给定记录表示的量。 | [第 74 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=79) |
+| 第19课 设计制作建筑模型 · 从模型连接处的表现判断加固效果 | 原页的塔模型任务单要求连接牢固、结构稳定，桥梁任务单规定承载条件。练习另给同一模型的检查结果。 | [第 94 页](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=99) |
 
 ## 实作核验记录
 

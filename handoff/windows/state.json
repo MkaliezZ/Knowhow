@@ -2,6 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
+  "latest_verified_batch": "seven_subject_source_page_practice_and_original_lesson_filters",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -20846,8 +20847,518 @@
       "content/standards/STATUS.md"
     ]
   },
+  "seven_subject_source_page_practice_and_original_lesson_filters": {
+    "recorded_on": "2026-12-09",
+    "title": "三科原页细读、书面表达与计数，生物资料判读及三年级科学体育和高中美术选练",
+    "baseline_commit": "40093198dc18b934f07f2322621b144475ae88b1",
+    "catalog": {
+      "topics": 24116,
+      "questions": 130652,
+      "diagnostic_questions": 130636,
+      "diagnostic_topics": 24052,
+      "links": 33851,
+      "cross_subject_links": 5230,
+      "paired_diagnostic_topics": 22562,
+      "unpaired_diagnostic_topics": 1490
+    },
+    "changes": {
+      "topics": 16,
+      "questions": 128,
+      "diagnostic_questions": 128,
+      "diagnostic_topics": 16,
+      "links": 20,
+      "cross_subject_links": 2,
+      "paired_diagnostic_topics": 73,
+      "unpaired_diagnostic_topics": -57
+    },
+    "activities": 92,
+    "distinct_practice_questions": 184,
+    "unique_grade_selectors": 138,
+    "older_topics_first_paired": 57,
+    "subject_changes": {
+      "biology": {
+        "activities": 3,
+        "distinct_target_topics": 3,
+        "closed_existing": 2,
+        "new_topics": 0,
+        "new_questions": 6,
+        "reused_questions": 0,
+        "distinct_questions": 6,
+        "new_links": 0,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "orchard": 1,
+          "rice": 2
+        },
+        "append_sha256": "db9909e6f18e728253b7905d5f33db17be9f21ccb05200dbc044dbb022d80ebb"
+      },
+      "pe": {
+        "activities": 29,
+        "distinct_target_topics": 17,
+        "closed_existing": 6,
+        "new_topics": 6,
+        "new_questions": 50,
+        "reused_questions": 8,
+        "distinct_questions": 58,
+        "new_links": 7,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "shanghai-grade3-lesson-3": 7,
+          "shanghai-grade3-lesson-4": 8,
+          "shanghai-grade3-lesson-5": 5,
+          "shanghai-grade3-lesson-6": 9
+        },
+        "append_sha256": "a86e8d28dbea9458e51756f10d5146b4814535b02d3c5009743213201c6edc72"
+      },
+      "arts": {
+        "activities": 23,
+        "distinct_target_topics": 23,
+        "closed_existing": 21,
+        "new_topics": 2,
+        "new_questions": 27,
+        "reused_questions": 19,
+        "distinct_questions": 46,
+        "new_links": 2,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "pep-creative-practice": 23
+        },
+        "append_sha256": "fba0de4c88db67f3ecd079a6dd41a4830613d7fdcb878b16b33ddfb397506ad8"
+      },
+      "science": {
+        "activities": 33,
+        "distinct_target_topics": 33,
+        "closed_existing": 28,
+        "new_topics": 4,
+        "new_questions": 37,
+        "reused_questions": 29,
+        "distinct_questions": 66,
+        "new_links": 5,
+        "cross_subject_links": 1,
+        "source_groups": {
+          "grade3-lower": 15,
+          "grade3-upper": 18
+        },
+        "append_sha256": "706578a7f8e62547e62e5a54d2e1cfa97b40db84e98f68daae4fe01e32cdaccb"
+      },
+      "english": {
+        "activities": 1,
+        "distinct_target_topics": 1,
+        "closed_existing": 0,
+        "new_topics": 1,
+        "new_questions": 2,
+        "reused_questions": 0,
+        "distinct_questions": 2,
+        "new_links": 1,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "four": 1
+        },
+        "append_sha256": "b02ea47a365d180b97d0d393c356ffc396bc700b13694ff95d55a4779a791a26"
+      },
+      "math": {
+        "activities": 1,
+        "distinct_target_topics": 1,
+        "closed_existing": 0,
+        "new_topics": 1,
+        "new_questions": 2,
+        "reused_questions": 0,
+        "distinct_questions": 2,
+        "new_links": 2,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "pep-a-selective-third": 1
+        },
+        "append_sha256": "5426714b64930e812035802ed586450d0dcaaf40da188dbb1622c137bb026f38"
+      },
+      "chinese": {
+        "activities": 2,
+        "distinct_target_topics": 2,
+        "closed_existing": 0,
+        "new_topics": 2,
+        "new_questions": 4,
+        "reused_questions": 0,
+        "distinct_questions": 4,
+        "new_links": 3,
+        "cross_subject_links": 1,
+        "source_groups": {
+          "grade9-upper": 2
+        },
+        "append_sha256": "2c54b5e3700d164dcd136148150467abb8766141136ec9a80beabae5e1b87e33"
+      }
+    },
+    "source_groups": {
+      "biology": {
+        "orchard": 1,
+        "rice": 2
+      },
+      "pe": {
+        "shanghai-grade3-lesson-3": 7,
+        "shanghai-grade3-lesson-4": 8,
+        "shanghai-grade3-lesson-5": 5,
+        "shanghai-grade3-lesson-6": 9
+      },
+      "arts": {
+        "pep-creative-practice": 23
+      },
+      "science": {
+        "grade3-lower": 15,
+        "grade3-upper": 18
+      },
+      "english": {
+        "four": 1
+      },
+      "math": {
+        "pep-a-selective-third": 1
+      },
+      "chinese": {
+        "grade9-upper": 2
+      }
+    },
+    "priority_nine": {
+      "topics": 8121,
+      "diagnostic_questions": 97125,
+      "with_page_reference": 8117,
+      "with_page_anchored_practice": 8116
+    },
+    "other_eight": {
+      "topics": 2427,
+      "diagnostic_questions": 6443,
+      "with_page_reference": 2036,
+      "with_page_anchored_practice": 942
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 5,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 291,
+      "信息科技": 220,
+      "体育与健康": 451,
+      "艺术": 464,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 59,
+      "综合实践活动": 0
+    },
+    "classroom_and_source_notes": {
+      "语文": "统编九上41–42页已核对原书书影。两项对应课标入口能在第四学段选练。2025修订文本转载附件本轮返回403，对应的正文页次仍待独立复核，已与教育部2022版原文交叉对照。讨论、演说与独立写作需实际作品。",
+      "艺术": "人教《美术创意实践》四单元16课。第58页的平台书影缺苏州博物馆全景，改指向同印本PDF第65页。",
+      "生物": "果园资料与稻米成分表支持三项记录判读，另五个优先学科知识点待配。",
+      "体育与健康": "沪教五四三年级全册6课共46项，需现场核验运动表现。",
+      "科学": "三上18项、三下15项，原课名与具体活动均可进入。",
+      "英语": "四下第13页原有食品交接活动保留。新活动先选后写，按所给词块描述同一物品的两种制作者。",
+      "数学": "选必三第38页对照复习参考题6第7题，先核非退化条件，再用分步乘法从每组各选一对。"
+    },
+    "verification": {
+      "binary_sha256": "0f3e2305b83ca260d1fc36f4da230d6ad00dd92c6f70f6c0b55192351dd6b7b8",
+      "rust_tests": 189,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "science_parent_aliases": 33,
+      "science_parent_filters": 20,
+      "standard_entries_added_chinese": 2,
+      "changed_standards": {
+        "biology": {
+          "rows": 3,
+          "topic_refs": 1,
+          "question_refs": 6
+        },
+        "pe": {
+          "rows": 9,
+          "topic_refs": 5,
+          "question_refs": 27
+        },
+        "arts": {
+          "rows": 0,
+          "topic_refs": 0,
+          "question_refs": 0
+        },
+        "science": {
+          "rows": 13,
+          "topic_refs": 4,
+          "question_refs": 22
+        },
+        "english": {
+          "rows": 1,
+          "topic_refs": 1,
+          "question_refs": 2
+        },
+        "math": {
+          "rows": 2,
+          "topic_refs": 2,
+          "question_refs": 4
+        },
+        "chinese": {
+          "rows": 2,
+          "topic_refs": 2,
+          "question_refs": 4
+        }
+      },
+      "source_audit_material_hashes": true,
+      "four_subjects": {
+        "totals": {
+          "http_requests": 1388,
+          "interrupted": 88,
+          "edges": 14,
+          "activities": 88,
+          "correct_grades": 352,
+          "incorrect_grades_with_feedback": 176,
+          "completed_corrected_retries": 88,
+          "resumed_after_restart": 88,
+          "browser_graded": 176,
+          "browser_audio_plays": 0,
+          "browser_incorrect": 88,
+          "browser_history_resumed": 88,
+          "separate_platform_and_direct_url": 85,
+          "sole_direct_url": 3
+        },
+        "legacy_totals": {
+          "http_requests": 69,
+          "interrupted": 4,
+          "edges": 0,
+          "activities": 4,
+          "correct_grades": 16,
+          "incorrect_grades_with_feedback": 8,
+          "completed_corrected_retries": 4,
+          "resumed_after_restart": 4,
+          "browser_graded": 8,
+          "browser_audio_plays": 2,
+          "browser_incorrect": 4,
+          "browser_history_resumed": 4,
+          "separate_platform_and_direct_url": 4,
+          "sole_direct_url": 0
+        },
+        "sqlite_direct_readback": {
+          "integrity": "ok",
+          "foreign_key_violations": 0,
+          "learners": 108,
+          "completed_two_answer_sessions": 376,
+          "activities_with_correct_and_incorrect_sqlite_evidence": 94,
+          "distinct_question_pairs": 92,
+          "all_answers_and_feedback_match_canonical": true
+        }
+      },
+      "three_priority_subjects": {
+        "totals": {
+          "http_requests": 82,
+          "interrupted": 4,
+          "edges": 6,
+          "activities": 4,
+          "correct_grades": 16,
+          "incorrect_grades_with_feedback": 8,
+          "completed_corrected_retries": 4,
+          "resumed_after_restart": 4,
+          "browser_graded": 8,
+          "browser_audio_plays": 0,
+          "browser_incorrect": 4,
+          "browser_history_resumed": 4,
+          "separate_platform_and_direct_url": 4,
+          "sole_direct_url": 0
+        },
+        "legacy_totals": {
+          "http_requests": 115,
+          "interrupted": 7,
+          "edges": 0,
+          "activities": 7,
+          "correct_grades": 28,
+          "incorrect_grades_with_feedback": 14,
+          "completed_corrected_retries": 7,
+          "resumed_after_restart": 7,
+          "browser_graded": 14,
+          "browser_audio_plays": 4,
+          "browser_incorrect": 7,
+          "browser_history_resumed": 7,
+          "separate_platform_and_direct_url": 7,
+          "sole_direct_url": 0
+        },
+        "sqlite_direct_readback": {
+          "integrity": "ok",
+          "foreign_key_violations": 0,
+          "learners": 35,
+          "completed_two_answer_sessions": 84,
+          "activities_with_correct_and_incorrect_sqlite_evidence": 21,
+          "distinct_question_pairs": 11,
+          "all_answers_and_feedback_match_canonical": true
+        }
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 112
+      },
+      "science_original_lesson_replay": {
+        "status": "passed",
+        "baseline": "4009319",
+        "original_lessons": 20,
+        "focused_topic_pairs": 33,
+        "full_scope_sessions": 20,
+        "filtered_sessions": 33,
+        "answered": 230,
+        "http_requests": 370
+      },
+      "chinese_standard_clauses": {
+        "chinese-standard/第四学段 · 思辨性阅读与表达第4项": {
+          "results": {
+            "http_requests": 19,
+            "interrupted": 1,
+            "edges": 0,
+            "activities": 1,
+            "correct_grades": 4,
+            "incorrect_grades_with_feedback": 2,
+            "completed_corrected_retries": 1,
+            "resumed_after_restart": 1,
+            "browser_graded": 2,
+            "browser_audio_plays": 0,
+            "browser_incorrect": 1,
+            "browser_history_resumed": 1,
+            "separate_platform_and_direct_url": 1,
+            "sole_direct_url": 0
+          },
+          "chapter": "第四学段 · 思辨性阅读与表达第4项",
+          "reference": "https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=33",
+          "candidates": [
+            "chinese.argument-qualifier-strength",
+            "chinese.claim-evidence",
+            "chinese.distinguish-rebutting-a-claim-from-supporting-an-alternative",
+            "chinese.oral-rebuttal-address-focus-and-evidence",
+            "chinese.verify-a-classical-annotation-before-use"
+          ],
+          "questions": [
+            "chinese.distinguish-rebutting-a-claim-from-supporting-an-alternative.pep9-logic-basic",
+            "chinese.distinguish-rebutting-a-claim-from-supporting-an-alternative.pep9-logic-transfer"
+          ]
+        },
+        "chinese-standard/第四学段 · 阅读与鉴赏第5项": {
+          "results": {
+            "http_requests": 19,
+            "interrupted": 1,
+            "edges": 0,
+            "activities": 1,
+            "correct_grades": 4,
+            "incorrect_grades_with_feedback": 2,
+            "completed_corrected_retries": 1,
+            "resumed_after_restart": 1,
+            "browser_graded": 2,
+            "browser_audio_plays": 0,
+            "browser_incorrect": 1,
+            "browser_history_resumed": 1,
+            "separate_platform_and_direct_url": 1,
+            "sole_direct_url": 0
+          },
+          "chapter": "第四学段 · 阅读与鉴赏第5项",
+          "reference": "https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=17",
+          "candidates": [
+            "chinese.claim-evidence",
+            "chinese.exposition-structure-relationship",
+            "chinese.fact-opinion-language-evidence",
+            "chinese.information-table-summary",
+            "chinese.match-deductive-inductive-and-analogical-inferences-to-their-claims",
+            "chinese.news-lead-key-event"
+          ],
+          "questions": [
+            "chinese.match-deductive-inductive-and-analogical-inferences-to-their-claims.pep9-logic-basic",
+            "chinese.match-deductive-inductive-and-analogical-inferences-to-their-claims.pep9-logic-transfer"
+          ]
+        }
+      },
+      "controlled_writing_inputs": [
+        {
+          "id": "english.describe-how-two-jobs-help-make-the-same-item.fltrp4-makers-cup-transfer",
+          "phrase": "A potter makes the cup. An artist paints the flowers.",
+          "correct": true
+        },
+        {
+          "id": "english.describe-how-two-jobs-help-make-the-same-item.fltrp4-makers-cup-transfer",
+          "phrase": "A potter makes the cup and an artist paints the flowers.",
+          "correct": true
+        },
+        {
+          "id": "english.describe-how-two-jobs-help-make-the-same-item.fltrp4-makers-cup-transfer",
+          "phrase": "A potter makes the cup.",
+          "correct": false
+        },
+        {
+          "id": "english.describe-how-two-jobs-help-make-the-same-item.fltrp4-makers-cup-transfer",
+          "phrase": "An artist makes the cup. A potter paints the flowers.",
+          "correct": false
+        }
+      ],
+      "numeric_browser_observations": [
+        {
+          "id": "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction.pep-s3-boundaries-transfer",
+          "correct": false
+        },
+        {
+          "id": "math.collect-the-target-power-in-a-product-by-matching-exponent-pairs.pep-a-review-5-6c-basic",
+          "correct": false
+        },
+        {
+          "id": "math.collect-the-target-power-in-a-product-by-matching-exponent-pairs.pep-a-review-5-6c-transfer",
+          "correct": true
+        },
+        {
+          "id": "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction.pep-s3-boundaries-transfer",
+          "correct": true
+        },
+        {
+          "id": "math.enumerate-subsets-by-independent-include-or-exclude-decisions.pep-a-review-5-6a-transfer",
+          "correct": true
+        },
+        {
+          "id": "math.count-distinct-intersections-by-pairs-and-correct-for-parallelism-or-concurrence.pep-a-review-5-6b-basic",
+          "correct": true
+        },
+        {
+          "id": "math.count-distinct-intersections-by-pairs-and-correct-for-parallelism-or-concurrence.pep-a-review-5-6b-transfer",
+          "correct": false
+        },
+        {
+          "id": "math.collect-the-target-power-in-a-product-by-matching-exponent-pairs.pep-a-review-5-6c-basic",
+          "correct": true
+        },
+        {
+          "id": "math.collect-the-target-power-in-a-product-by-matching-exponent-pairs.pep-a-review-5-6c-transfer",
+          "correct": false
+        },
+        {
+          "id": "math.enumerate-subsets-by-independent-include-or-exclude-decisions.pep-a-review-5-6a-transfer",
+          "correct": false
+        },
+        {
+          "id": "math.count-distinct-intersections-by-pairs-and-correct-for-parallelism-or-concurrence.pep-a-review-5-6b-basic",
+          "correct": false
+        },
+        {
+          "id": "math.count-distinct-intersections-by-pairs-and-correct-for-parallelism-or-concurrence.pep-a-review-5-6b-transfer",
+          "correct": true
+        }
+      ]
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/english-primary-fltrp-grade4-lower.md",
+      "content/textbooks/math-senior-pep-a-selective-third-volume.md",
+      "content/textbooks/chinese-junior-pep-grade9-upper.md",
+      "content/standards/biology.md",
+      "content/textbooks/arts-senior-pep-electives.md",
+      "content/textbooks/physical-education-five-four.md",
+      "content/textbooks/science-pep-hubei-grade3-upper-2024.md",
+      "content/textbooks/science-pep-hubei-grade3-lower-2024.md"
+    ]
+  },
   "next_focus": {
-    "subject": "九门优先学科登记 8,117 个知识点，其中 8,110 个可从同一原页完成基础题和迁移题。余下 7 个都在高中生物。其余八门普通学科还有 1,540 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
+    "subject": "九门优先学科登记 8,121 个知识点，其中 8,116 个可从同一原页完成基础题和迁移题。余下 5 个都在高中生物。其余八门普通学科还有 1,485 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

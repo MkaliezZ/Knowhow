@@ -2,7 +2,7 @@
 
 孙有中主编，外语教学与研究出版社，三年级起点。国家中小学智慧教育平台于 2026 年 3 月 2 日上架此书，书影编号为印刷页加 5。 [国家平台阅读器](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e7cf1b69-fa7b-19c5-6201-623f10c364b8&catalogType=tchMaterial&subCatalog=tchMaterial) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/1.jpg) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/6.jpg)
 
-依据 2025 年修订义务教育英语课程标准第一级。已核对六个单元及三篇剧本中的 **78 个印刷页**和第 82–92 页词汇附录。共 **326 个选练入口、39 个关联知识点、20 项课标要求及 430 道原创诊断题**，配有 38 段听辨。111 个普通词项各有基础题和迁移题，分单元词表与 A–Z 共用题组。第 91 页的 10 个专名和第 92 页的 12 个剧本词项也可逐项练习。
+依据 2025 年修订义务教育英语课程标准第一级。已核对六个单元及三篇剧本中的 **78 个印刷页**和第 82–92 页词汇附录。共 **327 个选练入口、40 个关联知识点、20 项课标要求及 432 道原创诊断题**，配有 38 段听辨。111 个普通词项各有基础题和迁移题，分单元词表与 A–Z 共用题组。第 91 页的 10 个专名和第 92 页的 12 个剧本词项也可逐项练习。
 
 印刷第 3、12、26、29、57 页已核对同版整册 PDF 的可见页脚，并各配两道原创题。
 
@@ -42,6 +42,7 @@
 | [10](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/15.jpg) | Hit it big · 区分职业愿望和当前身份 | 用 want to be 表达愿望，并用相应工作说明理由。 |
 | [11](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/16.jpg) | Hit it big · 用职业地图补全一段介绍 | 把思维图里的地点、对象、行动写进一段职业介绍。 展示职业卡时由同伴按地点、服务对象和具体行动三项核对。 |
 | [13](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/18.jpg) | Let’s explore · 按原料和交接追踪分工 | 从图解区分种植、加工、配送，并定位每一步的工作交接。 为身边一种食物画交接图，让同伴从上一步说出能交给下一步的东西。 |
+| [13](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/18.jpg) | Let’s explore · 用两句英语介绍同一件物品的制作者 | 根据绘本制作卡核对作家和画家的贡献，再仿写陶工与画家制作花纹杯的两句话。课堂自选物品，核实制作者并独立介绍。 |
 
 ## Unit 2 How do you feel today?
 

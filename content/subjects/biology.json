@@ -22441,6 +22441,20 @@
           "chapter": "动植物配子的含义",
           "location": "配子词条以生殖细胞为定义对象，可用来辨别学生示意图标注的来源。",
           "reference": "https://www.genome.gov/genetics-glossary/Gamete"
+        },
+        {
+          "name": "佛罗里达大学 · 果园观察资料（课堂补充阅读）",
+          "volume": "柑橘砧木与果园影像 · 2019",
+          "band": "高中",
+          "grade": 11,
+          "unit": "果园中的砧木品种及来源",
+          "chapter": "从果园品种表辨认两类亲缘记录",
+          "location": "印刷第 3 页（PDF 第 3 页） · 第3页表1的表注分别解释＋和×。RS-3一行用＋，C-22一行用×；图2另有实际树行的影像。",
+          "reference": "https://www.1stfruits.co.za/wp/wp-content/uploads/2020/09/Citrus-rootstock-evaluation-utilizing-UAV-based-remote-sensing-and-artificial-intelligence.pdf#page=3",
+          "diagnostic_questions": [
+            "biology.biotech-plant-fusion-origin-markers-versus-pollen-inheritance.orchard-pedigree-basic",
+            "biology.biotech-plant-fusion-origin-markers-versus-pollen-inheritance.orchard-pedigree-transfer"
+          ]
         }
       ]
     },
@@ -23295,6 +23309,20 @@
           "chapter": "What exactly is N? · experimental units and observational units",
           "location": "What exactly is N? · experimental units and observational units · PDF第1页 · 把相同对象的多张图、重复读数及真正独立的实验单位分别计数。",
           "reference": "https://pdixon.stat.iastate.edu/stat571/readings/Lazic%202018%20Replication.pdf#page=1"
+        },
+        {
+          "name": "国际水稻研究所等 · 稻米成分资料（课堂补充阅读）",
+          "volume": "GR2E 稻米与常规对照的成分比较 · 2019",
+          "band": "高中",
+          "grade": 11,
+          "unit": "成分比较表及其注释",
+          "chapter": "从稻米成分表的表注核对样品数与读数范围",
+          "location": "印刷第 7990 页（PDF 第 5 页） · 第7990页表5说明每组24份样品来自4个地点、2个生长季，每地每季3份。表内分别报告维生素与类胡萝卜素。",
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6646955.1/PMC6646955.1.pdf#page=5",
+          "diagnostic_questions": [
+            "biology.biotech-readout-normalization-positive-negative-and-replication.rice-sample-denominator-basic",
+            "biology.biotech-readout-normalization-positive-negative-and-replication.rice-endpoint-transfer"
+          ]
         }
       ]
     },
@@ -23696,6 +23724,20 @@
           "diagnostic_questions": [
             "biology.biotech-food-composition-variation-reference-range-and-repetition.evidence-range-basic",
             "biology.biotech-food-composition-variation-reference-range-and-repetition.evidence-range-transfer"
+          ]
+        },
+        {
+          "name": "国际水稻研究所等 · 稻米成分资料（课堂补充阅读）",
+          "volume": "GR2E 稻米与常规对照的成分比较 · 2019",
+          "band": "高中",
+          "grade": 11,
+          "unit": "成分比较表及其注释",
+          "chapter": "用表中的参照范围解释稻谷硬脂酸数据",
+          "location": "印刷第 7990 页（PDF 第 5 页） · 第7990页表4按占总脂肪酸的百分比列出硬脂酸。两组均值为2.25和2.11；本文引用的文献范围为1.50至2.80。",
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6646955.1/PMC6646955.1.pdf#page=5",
+          "diagnostic_questions": [
+            "biology.biotech-food-composition-variation-reference-range-and-repetition.rice-component-reference-basic",
+            "biology.biotech-food-composition-variation-reference-range-and-repetition.rice-reference-transfer"
           ]
         }
       ]
@@ -73392,6 +73434,96 @@
       ],
       "correct": 2,
       "transfer": true
+    },
+    {
+      "id": "biology.biotech-plant-fusion-origin-markers-versus-pollen-inheritance.orchard-pedigree-basic",
+      "topic": "biology.biotech-plant-fusion-origin-markers-versus-pollen-inheritance",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "这份柑橘果园报告表1把 RS-3 的来源写为“葡萄柚＋枳”，把 C-22 写为“橘×枳”。根据本表对两个符号的说明，哪项读法正确？",
+      "options": [
+        "两行都有两个亲本名，因此都登记为配子结合的后代",
+        "RS-3 的加号表示把两株树同时种在一个位置，C-22 的乘号表示田间重复",
+        "RS-3 登记为体细胞杂交来源，C-22 登记为有性杂交来源"
+      ],
+      "correct": 2,
+      "hint": "回到表注辨认符号；出现两个亲本名这一点，两行是相同的。",
+      "feedback": "在这张表里，加号标体细胞杂交，乘号标有性杂交。这个约定供读者辨认登记的来源。"
+    },
+    {
+      "id": "biology.biotech-plant-fusion-origin-markers-versus-pollen-inheritance.orchard-pedigree-transfer",
+      "topic": "biology.biotech-plant-fusion-origin-markers-versus-pollen-inheritance",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "同页图2显示排列成行的果树，表1列出砧木品种及其亲缘。有人指着照片说：“这一株肯定是 RS-3，而且继承了两个亲本的高产特点。”仅凭这一页，怎样修改图注才准确？",
+      "options": [
+        "表中有 RS-3 的来源记录，照片能看到果树；要认准这一株及其产量，还需对上树号、品种记录和收获数据",
+        "表中有两个亲本名，照片又能看到完整树冠，因此这一株的品种和产量都能确定",
+        "无法从照片认出 RS-3，所以连品种表中登记的亲缘也不能引用"
+      ],
+      "correct": 0,
+      "hint": "分别问三件事各由什么材料支持：登记的来源、照片里是哪一株、收获表现如何。",
+      "feedback": "表1可支持所列品种的亲缘类别。图2展示实际树行，没有为所指单株标注品种或产量，两项判断都需单株资料。"
+    },
+    {
+      "id": "biology.biotech-readout-normalization-positive-negative-and-replication.rice-sample-denominator-basic",
+      "topic": "biology.biotech-readout-normalization-positive-negative-and-replication",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "表5脚注给出两组稻米各自的样品数：4个地点，2个生长季，每地每季3份。三张班级海报分别转载同一张表。制作结果摘要时，每组样品数应怎样记录？",
+      "options": [
+        "每组8份，因为同一地点同一季的3份应合并为一个数字",
+        "每组24份，三张海报沿用同一研究的样品，不再累加",
+        "每组72份，因为每张海报都报告了24份"
+      ],
+      "correct": 1,
+      "hint": "分开数原研究采得的样品和后来转引同一页的次数。",
+      "feedback": "每组4×2×3＝24份。这些样品来自四个地点；不能写成24个独立地点，也不能把同一张表的转载当作新的采样。"
+    },
+    {
+      "id": "biology.biotech-readout-normalization-positive-negative-and-replication.rice-endpoint-transfer",
+      "topic": "biology.biotech-readout-normalization-positive-negative-and-replication",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "表5中，GR2E与对照的维生素B1均值分别为3.13和3.08 mg/kg干重；全反式β-胡萝卜素分别为3.57 mg/kg干重与“低于定量限”。哪一条摘要符合两行记录？",
+      "options": [
+        "把对照的“低于定量限”记作零，就能算出增加了多少倍",
+        "只看维生素B1的两个均值相近，就能推断全反式β-胡萝卜素在两组也一样",
+        "分别报告两种成分；全反式β-胡萝卜素对照项没有可供计算准确倍数的数值"
+      ],
+      "correct": 2,
+      "hint": "先对齐成分名和单位，再看对照栏给的是一个数量，还是一个测量限度。",
+      "feedback": "两行测量不同成分，结论可以不同。“低于定量限”只界定本次资料能报告到哪里，无法作为已知的零或确定数值代入倍数计算。"
+    },
+    {
+      "id": "biology.biotech-food-composition-variation-reference-range-and-repetition.rice-component-reference-basic",
+      "topic": "biology.biotech-food-composition-variation-reference-range-and-repetition",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "表4的硬脂酸一行，GR2E栏写2.25（1.95–2.78），对照栏写2.11（1.71–2.68），文献范围为1.50–2.80。这些数值按总脂肪酸的百分比报告。哪项标注正确？",
+      "options": [
+        "2.25是GR2E组均值，1.95–2.78是该组样品的实测范围",
+        "1.50–2.80是此次对照组的实测范围",
+        "2.25是每100克稻米中硬脂酸的克数"
+      ],
+      "correct": 0,
+      "hint": "表头把均值、本研究的范围与文献范围列在不同位置。",
+      "feedback": "2.25概括该组；括号记录该组样品的最低和最高值。分母是总脂肪酸，不能直接当作整粒稻谷的质量。"
+    },
+    {
+      "id": "biology.biotech-food-composition-variation-reference-range-and-repetition.rice-reference-transfer",
+      "topic": "biology.biotech-food-composition-variation-reference-range-and-repetition",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "同一行的组间比较为 p＝0.049，表注采用 p＜0.05。两组均值2.25和2.11又都落在文献范围1.50–2.80之内。给展板写哪一句最妥当？",
+      "options": [
+        "均值都落在文献范围内，就应删除本研究报告的组间差异",
+        "本研究按其判据报告两组有差异；两组均值也都落在已列出的文献范围内，两项判断可同时成立",
+        "达到统计判据说明这份稻米的全部脂肪酸含量都高过常规稻米"
+      ],
+      "correct": 1,
+      "hint": "同一研究内的组间比较与拿均值对照文献范围，回答的是两个问题。",
+      "feedback": "前者比较这项研究的两组，后者把均值放进外部参考范围。仅凭硬脂酸这一行还不能得出整个食品的安全或营养结论。"
     }
   ]
 }

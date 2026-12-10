@@ -115706,6 +115706,39 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction",
+      "title": "按方向各选一对边界，数平行四边形与平行六面体",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "unit": "复习参考题6",
+      "section": "综合运用 · 计数原理",
+      "source": "moe-senior-math-2025",
+      "aliases": [
+        "分组选择对边",
+        "由平行平面数平行六面体"
+      ],
+      "editions": [
+        {
+          "name": "人教A版",
+          "volume": "选择性必修 第三册",
+          "band": "高中",
+          "grade": 11,
+          "unit": "第6章 计数原理 · 复习参考题6",
+          "chapter": "第6章 计数原理 · 复习参考题6 · 第7题 · 从相对边到相对面，按组各选一对",
+          "location": "印刷第38页，PDF第43页。第7题的两问分别给出两组平行线和三组平行平面；空间题还规定不同组平面相交且交线不都平行。选练新增两种模型以检查能否围合。",
+          "reference": "https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=43",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ffaba6c3-497d-47b0-b91a-784f43625507&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction.pep-s3-boundaries-basic",
+            "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction.pep-s3-boundaries-transfer"
+          ]
+        }
+      ],
+      "goal": "把一个图形同各方向选出的无序边界对一一对应。迁移到空间时，先判断三组平面能否围出有界立体，再把各组选择数相乘。",
+      "explanation": "平面中，两族直线方向不同，同族直线各不重合。从每族各取两条，一组选择就确定一个平行四边形，反过来也能由边找回这两对直线。空间中每族平面互相平行且各不重合；若从三个族各取一个平面总恰交于一点，各族选两面就围成一个有界且体积非零的平行六面体。组内选取不计顺序，组间用乘法。若不同族的平面两两相交，但交线全平行，就围不住这样的立体。"
     }
   ],
   "links": [
@@ -147994,6 +148027,18 @@
       "unlocks": "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts",
       "strength": "helpful",
       "reason": "先按 1 至 k 的行数和求出一个三角形层的球数，再按层累计或扣除指定层。"
+    },
+    {
+      "prerequisite": "math.count-derive-the-combination-count-by-grouping-ordered-results-into-equal-size-fibers",
+      "unlocks": "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction",
+      "strength": "helpful",
+      "reason": "同一方向任取两条边或两个面时，交换取出次序仍是同一对边界，因此每组应按组合计数。"
+    },
+    {
+      "prerequisite": "math.count-multiply-the-choices-for-required-stages-when-each-partial-result-has-the-same-number-of-continuations",
+      "unlocks": "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction",
+      "strength": "helpful",
+      "reason": "一种非退化图形须同时确定各个方向的边界；先定某个方向的边界并不改变其他方向可选的对数。"
     }
   ],
   "questions": [
@@ -456840,6 +456885,129 @@
       "type": "number",
       "value": 360.0,
       "tolerance": 1e-06,
+      "unit": "个"
+    },
+    {
+      "id": "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction.pep-s3-boundaries-basic",
+      "topic": "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "图中有 3 条不同的水平线、5 条不同的平行斜线。边必须落在图中直线上，允许图形内部还有其他线。小方想一次不漏地数出所有平行四边形。哪份记录正确？",
+      "hint": "圈出一个小格，再圈出一个跨过小格的大图形。哪个对象能从图形的四条边唯一找回？",
+      "feedback": "每个平行四边形各用两条水平线、两条斜线。一个图形可以唯一找回这两对边界，因此有 C(3,2)×C(5,2)＝3×10＝30 个。只选相邻线得到的是 8 个小格，只选一条水平线和一条斜线得到的是交点。",
+      "options": [
+        "两组都只选相邻线，(3−1)×(5−1)＝8 个。",
+        "两组各选一条线，3×5＝15 个。",
+        "两组各选两条不同的线，组内不记先后，C(3,2)×C(5,2)＝30 个。",
+        "每对线分别指定第一条和第二条，3×2×5×4＝120 个。"
+      ],
+      "correct": 2,
+      "figure": {
+        "width": 360,
+        "height": 150,
+        "caption": "原创网格示意。三条水平线与五条平行斜线相交；图中画出的是各直线的一部分。",
+        "marks": [
+          {
+            "type": "line",
+            "from": [
+              15,
+              39
+            ],
+            "to": [
+              330,
+              39
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              15,
+              75
+            ],
+            "to": [
+              330,
+              75
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              15,
+              111
+            ],
+            "to": [
+              330,
+              111
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              23,
+              132
+            ],
+            "to": [
+              73,
+              20
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              72,
+              132
+            ],
+            "to": [
+              122,
+              20
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              121,
+              132
+            ],
+            "to": [
+              171,
+              20
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              170,
+              132
+            ],
+            "to": [
+              220,
+              20
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              219,
+              132
+            ],
+            "to": [
+              269,
+              20
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction.pep-s3-boundaries-transfer",
+      "topic": "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction",
+      "type": "number",
+      "transfer": true,
+      "prompt": "甲、乙两个空间模型各有三组平面，每组内平面平行且互不重合，三组的数量分别为 3、4、5。甲模型中，从每组各取一个平面总恰好交于一点。乙模型中，不同组的平面两两相交，但所有交线方向相同。分别数两个模型中由所给平面围成的有界平行六面体，允许有其他平面穿过内部。两个模型的个数合计是多少？",
+      "hint": "先看乙的平面能否沿交线方向封住立体。在能围合的模型里，每一对相对面必须从同一组选择。",
+      "feedback": "甲中六个边界面确定唯一立体。每组各选两个，得到 C(3,2)×C(4,2)×C(5,2)＝3×6×10＝180 个。乙中沿所有交线的共同方向没有边界能将立体封住，贡献 0 个。两模型合计 180 个。",
+      "value": 180.0,
+      "tolerance": 0.0,
       "unit": "个"
     }
   ]

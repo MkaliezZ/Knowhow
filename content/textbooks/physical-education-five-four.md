@@ -2,7 +2,7 @@
 
 上海小学为一至五年级，初中为六至九年级。针对沪教版学生用书，选择“体育与健康”、教材版本“沪教版体育与健康（五四学制）”和相应册次，可按原课目筛选和诊断。六年级全一册的教材定位在初中。体育与健康课标按学习成果划分四个水平，知识点的课标水平另按学习要求登记。一个知识点可供不同册次学习和复习。[上海市教委学制通知](https://edu.sh.gov.cn/xxgk_zcfg_jcjy/20200514/0015-gw_2042015001.html) · [国家课程用书目录](https://www.moe.gov.cn/srcsite/A26/s8001/202408/W020250418502592948423.pdf#page=23) · [2025 年修订课标](https://qn1-next.xuetangonline.com/17882549454821.pdf#page=14)
 
-已逐一核对国家平台学生用书的八张目录和 48 个课目首页。以下为每册六课的印刷首页，平台页序比印刷页码大 5。知识点详情链接到所配课目的原页。八册的课目首页共登记 65 个知识点、84 条定位。二年级六课共有 48 项指向正文页的选练，三年级第一、二课另有 17 项。八册合计 78 个不同知识点、149 条教材定位。
+已逐一核对国家平台学生用书的八张目录和 48 个课目首页。以下为每册六课的印刷首页，平台页序比印刷页码大 5。知识点详情链接到所配课目的原页。八册的课目首页共登记 65 个知识点、84 条定位。二年级六课共有 48 项指向正文页的选练，三年级六课共有 46 项。八册合计 88 个不同知识点、178 条教材定位。
 
 | 学段和册次 | 六课首页 | 课目首页定位数 | 教材来源 |
 | --- | --- | ---: | --- |
@@ -153,3 +153,60 @@
 | [第 15 页 · 用事例检验自己会不会选择情绪调节办法](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/20.jpg) | 课末将知道办法、交流表达方式、与同伴合作应用等自评项目分开。 | 6 | 选一张虚构情境卡，说明准备怎样处理并在事后回看是否有帮助。 |
 
 二年级第 42–44 页按教材明示的项目、类别和文体安排文化阅读。第 45 页只核对是否实际看过表演，第 46、47 页区分说得出礼仪和真实致意。三年级第 6 页的说话观察是对当次感受的粗略说明，不能换算心率或用来诊断。课堂无需追求力竭；出现明显不适应立即停止并告诉成人。第 8–15 页可使用虚构角色或自愿匿名的观察记录，避免替同伴判定没有说出的心情。 [国家卫生健康委儿童青少年身体活动强度分级](https://www.nhc.gov.cn/wjw/c100378/202412/f3f58b54fbeb4c87b14164fac898bf08/files/1736390749000_59785.pdf#page=30)
+
+## 三年级第三至六课原页选练
+
+四课共 29 个选练入口。学生选择沪教版五四学制三年级全一册，再选择下表的课和活动。每项有一道基础题和一道迁移题。印刷页码比平台书影编号小 5。
+
+### 三年级 · 第3课 常见运动损伤及处理
+
+| 学生活动与印刷页 | 原页内容 | 课堂观察 |
+| --- | --- | --- |
+| [第 16 页 · 分清碰撞后看见的事实和同伴的猜想](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/21.jpg) | 篮球课故事里同伴看见膝部出血、听到喊痛，几位同学对伤情作不同推测。 | 课堂用虚构事件练习报告，学生无需扮演患者。 |
+| [第 17 页 · 用教材标签辨认擦伤和撞击的文字线索](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/22.jpg) | 本页按刺伤、擦伤、挫伤列举例子，其中一例是摔倒时皮肤表面摩擦。 | 只用书中虚构资料作分类，不用同学的伤口演示。 |
+| [第 18 页 · 知道关节异常时要停下求助](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/23.jpg) | 本页介绍踝部扭伤，也提醒脱臼、骨折等情况可能较严重。 | 纸面只判断停止与报告；由教师、校医依校方安排处理。 |
+| [第 19 页 · 按活动需要检查衣鞋和装备](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/24.jpg) | 正文举鞋和衣服妨碍动作的例子；下面的表把室外温度与运动穿着相对照。 | 课前在教师组织下看装备是否合适，温度表用于教材阅读。 |
+| [第 20 页 · 从场地图指出需要先处理的风险](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/25.jpg) | 本页把湿滑、凹凸不平的地面和运动准备列为影响因素。 | 用场地图和教师指定区域观察，场地可用性由教师确认。 |
+| [第 24 页 · 按炎热或寒冷的天气调整活动条件](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/29.jpg) | 本页分别讨论炎热天气调整活动时段、强度，寒冷环境关注易受冻的部位与保暖。 | 教师依据实际天气安排课堂；题目不评价疾病或个人耐热水平。 |
+| [第 25 页 · 把预防知识和已经做过的课前检查分栏](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/30.jpg) | 自评表把认识原因与在生活中选择场地、作好天气防护分在智慧和行动栏。 | 可用教师在场时记录的检查事实，给未经历的活动留空。 |
+
+第 21–23 页含包扎、加压等处置图示。本课学生练习限于识别环境风险、停止活动、报告所见；伤情判断及处理由成人和医务人员依实际情况安排。[儿童运动损伤预防，美国儿科学会](https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Sports-Injuries-Treatment.aspx)
+
+### 三年级 · 第4课 源自古希腊的人类盛典
+
+| 学生活动与印刷页 | 原页内容 | 课堂观察 |
+| --- | --- | --- |
+| [第 27 页 · 区分带年代的赛事资料和起源传说](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/32.jpg) | 页首给出奥林匹亚、古代赛事记录和周期；下半页用“传说”引出起源故事。 | 制作资料卡时保留文字的来源和文体，只比较可见信息。 |
+| [第 27 页 · 在历史资料卡上定位古代奥运会](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/32.jpg) | 页首写出举办地奥林匹亚，介绍有年代的古代赛事及其周期。 | 比较时代时标明现代对照卡给出的时间和地点。 |
+| [第 28 页 · 分辨故事续篇和休战约定的作用](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/33.jpg) | 页上接续起源传说，下面另列古代神圣休战条约及赛事期间的共同约定。 | 借两段材料区分叙事与约定；课堂只作和平参与的资料阅读。 |
+| [第 29 页 · 按先后读出古代比赛项目的变化](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/34.jpg) | 正文说古代奥运会最早的竞赛项目是赛跑，后来比赛项目逐渐增多。 | 用教材项目卡排先后，自编卡片不作为古代实物陈列。 |
+| [第 30 页 · 给古代跑道的距离标明适用范围](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/35.jpg) | 资料栏将约192米的距离联系到古代奥林匹亚的跑道，并提及后来有往返赛跑。 | 读数字对应的场地和赛制，长度以教材示例为限。 |
+| [第 31 页 · 用展签解释古代优胜者的橄榄枝花冠](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/36.jpg) | 上段及图签介绍橄榄枝花环，说明古代奥运会优胜者获花冠的荣誉。 | 按展签说明文化含义，课堂不进行点火等演示。 |
+| [第 32 页 · 从五环相连理解现代奥林匹克运动的标志](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/37.jpg) | 页面展示交织的五环及其现代背景，本练习以相连的整体象征团结为据。 | 看图辨认图形组合，五种颜色不与五洲逐一配对。 |
+| [第 33 页 · 区分认得标志与实际参加过的体验](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/38.jpg) | 自评表将知道项目、认识标志同参与体育项目、与同伴制作作品分栏。 | 真实参加以本人活动记录为据，不能由标志识读成绩替代。 |
+
+第 26 页是导入。第 31 页采用古代优胜者的橄榄枝花冠；现代夏季奥运会火炬接力始于 1936 年。第 32 页采用五环整体象征团结的说明，国际奥委会明确五种颜色与五大洲没有固定的一一对应。这两点用于区分古今和读准图义。[国际奥委会火炬接力资料](https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-torch-relay.pdf#page=1) · [奥林匹克博物馆教学资料](https://stillmed.olympics.com/media/Document%20Library/Museum/Visit/TOM-Schools/Teaching-Resources/All-different-All-Winners/All-different-All-Winners-EN.pdf#page=15)
+
+### 三年级 · 第5课 我爱看比赛
+
+| 学生活动与印刷页 | 原页内容 | 课堂观察 |
+| --- | --- | --- |
+| [第 34 页 · 把当队员和为同学加油记入相应栏目](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/39.jpg) | 对话把代表班级参加足球比赛与给其他比赛的同伴加油分开。 | 参加与观赛都需本人真实经历，口头计划只记为计划。 |
+| [第 35 页 · 看成绩记给个人还是记给队伍](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/40.jpg) | 本页区分独立参赛与同伴合作参赛，用足球、跳远等图例提出分类问题。 | 读校园比赛办法，说清评分对象；实际比赛结果由现场记录确认。 |
+| [第 36 页 · 根据观看地点和现场边界选择加油方式](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/41.jpg) | 图示有现场和在家两种观看方式，正文讨论为场上队员加油，插图展示观众行为。 | 用观众区图判断位置；文明观赛的实际表现由现场观察。 |
+| [第 37 页 · 按赛场提示掌握安静和鼓掌的时机](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/42.jpg) | 短歌提到按秩序入场、适时加油、尊重对手和裁判，并提醒观众有序退场。 | 教师可用校园观赛场景作角色观察；书面作答只评行为判断。 |
+| [第 38 页 · 按真实观看情况登记场次而不重复计数](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/43.jpg) | 自评区分知道观看方式与通过不同方式实际观看若干场比赛。 | 观赛可用日期、项目、场次和观看方式核对，课堂判断不自动增加场次。 |
+
+### 三年级 · 第6课 传统体育游戏助成长
+
+| 学生活动与印刷页 | 原页内容 | 课堂观察 |
+| --- | --- | --- |
+| [第 39 页 · 为传统游戏介绍卡写出流传和共同玩法](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/44.jpg) | 开篇举跳皮筋、踢毽子，说到游戏在民间活动中逐步形成并流传。 | 向家人或同伴交流时注明本次所见版本，可用资料卡完成。 |
+| [第 40 页 · 从歌谣与动作的配合辨认节奏和协调](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/45.jpg) | 正文以跳皮筋说明，动作与歌谣按节拍互相配合需要节奏感和协调性。 | 教师以自选、安全的表现形式观察节奏；纸上不评分动作难度。 |
+| [第 41 页 · 在踢毽子场景找出眼与脚的配合](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/46.jpg) | 正文明确写到踢毽子需要眼睛观察，并用脚对毽子的变化作出相应动作。 | 实际控毽次数可另行记录，本题只从文字画面判断协调关系。 |
+| [第 42 页 · 在保留玩法时调整跳房子的路线条件](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/47.jpg) | 正文列举跳房子时方向、单脚双脚以及停顿的变化；举例的童谣也可随地方变化。 | 在纸上的方格路线修改一种玩法，真实参加由教师布置。 |
+| [第 43 页 · 把移动中保持身体稳定与原地站稳分开](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/48.jpg) | 正文要求在跳房子时控制落地位置、保持平衡，并联系到其他项目中的身体稳定。 | 用教师选择的低风险任务另作观察；实际能力由现场表现判断。 |
+| [第 44 页 · 分开对信号的反应和之后的移动速度](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/49.jpg) | 本页把游戏情境中快速反应与后续运动表现联系起来。练习用教师出示的方向色牌作替代信号。 | 纸面只比较记录，不安排躲避来物。 |
+| [第 45 页 · 用器物方向变化观察手眼控制](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/50.jpg) | 本页从手部操控器物谈到方向感和控制能力。题中改用桌面活动记录观察方向变化。 | 只观察器物与动作的对应，课堂使用教师许可的替代器材。 |
+| [第 46 页 · 根据共同约定判定挑木棍游戏何时交接](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/51.jpg) | 文字约定每次只动选中一根；如果碰动其他木棍，就换另一方。 | 用印刷记录或纸条代替器具，只看能否解释共同规则。 |
+| [第 47 页 · 读记录表时分清次数、高度类别和花样种数](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/52.jpg) | 页上活动表为一分钟踢毽次数、跳皮筋高度和跳房子花样种数分别设栏。 | 本人成绩须据实记录；用虚构数据即可完成本题。 |

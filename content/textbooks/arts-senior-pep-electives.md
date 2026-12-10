@@ -1,14 +1,14 @@
 # 人教版普通高中艺术选择性必修教材逐课对照
 
-五册共 78 个编号课次。116 处教材定位关联 107 个不同知识点和 214 道不同诊断题。跨册复用题组按题号去重，每个知识点都有基础题和迁移题。每课至少有一组高中知识点的诊断，部分课次同时复用较早学段的题组检查先修能力。
+五册共 78 个编号课次。原有 116 处定位可按编号课查找，关联 107 个知识点及其 214 道基础、迁移题。《美术创意实践》另有 23 个可按教材具体页直接作答的子活动。两种入口合计 139 处，知识点和题号分别去重后为 110 个、241 道。部分高中课次复用较早学段的知识点。
 
-复用 73 个已有知识点，新增 34 个知识点和 68 道独立编写的诊断题。新增 40 条辅助关系，其中 15 条跨学科。各课以题组检验能书面作答的判断，表演、排练和制作另留课堂证据。
+初次按编号课建表时，复用 73 个已有知识点，新增 34 个知识点、68 道题和 40 条辅助关系，其中 15 条跨学科。此次《美术创意实践》原页补充 2 个新点、27 道题及 2 条本科先修关系。各课以题组检验能书面作答的判断，表演、排练和制作另留课堂证据。
 
 宋瑾主编，人民教育出版社与陕西人民出版社出版。五份链接所指 PDF 均在电子第 6 页列目录，编号课次的印刷起页加 7 即正文电子页。原书后记注明编写所据为 2017 年版 2020 年修订课标，2025 年修订课标的正式对照另行登记。[全国教学用书目录](https://jyt.fujian.gov.cn/xxgk/zywj/202305/P020230524555546764045.pdf#page=39) · [课程覆盖进度](../standards/STATUS.md)
 
 ## 选择性必修1 美术创意实践
 
-本册主编尹小丽。全书 98 个电子页，16 个编号课次关联 31 个知识点和 62 道诊断题。[国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dce0829e-3b87-4e6f-98f8-c4d024764ff2&catalogType=tchMaterial&subCatalog=dzjc) · [印本目录](https://media.keben.app/12b79fa9d2174aefe7ed252eebee7401a02aff0e9eca86d4a425a96e64d83132.pdf#page=6)
+本册主编尹小丽。全书 98 个电子页，原有 16 个编号课名保留 32 处知识点定位，关联 31 个知识点及其 62 道基础、迁移题。现在每课都可进一步选择具体原页活动，每个活动绑定一对基础题与迁移题。全册共 55 处定位，两个层次的知识点和题号去重后为 34 个、89 道。[国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dce0829e-3b87-4e6f-98f8-c4d024764ff2&catalogType=tchMaterial&subCatalog=dzjc) · [印本目录](https://media.keben.app/12b79fa9d2174aefe7ed252eebee7401a02aff0e9eca86d4a425a96e64d83132.pdf#page=6)
 
 课堂取证可保留一张设计草图、材料小样和一次修改后的成品，请学生指出观察或试作如何改变作品。
 
@@ -30,6 +30,31 @@
 | 创意设计与校园文化 | [73 · 校园文创产品设计](https://media.keben.app/12b79fa9d2174aefe7ed252eebee7401a02aff0e9eca86d4a425a96e64d83132.pdf#page=80) | 第74–77页要求调研校内可辨认的文化元素，将草图发展为多款可制作的产品。题组先检验同一特征在不同载体上的识别，再据可用工具比较试样。<br>第77页以队徽为例完成设计、打印与局部装配。已有两题分别检查印出的纹饰细节和接口间隙，可用于该课采用打印工艺的小组。 |
 | 创意设计与校园文化 | [78 · 校园艺术与科学](https://media.keben.app/12b79fa9d2174aefe7ed252eebee7401a02aff0e9eca86d4a425a96e64d83132.pdf#page=85) | 第80–82页要求把校园的一角变为可观看、可参与的环境装置并论证可行性。两题用装置位置、观看人群和原有通行路线对照试摆效果。<br>第79页赏析把校园壁画与潘洛斯阶梯结合的作品。两题分别沿闭合台阶找出空间矛盾、换视点检查错觉，对应本课的视觉数学案例。<br>第82页要求调研班级垃圾分类使用状况，做分类容器的模型和展示。两题围绕纸屑分布和回收角试放记录，用实际变化修订环境设计提案。 |
 | 创意设计与校园文化 | [83 · 校园艺术文化展](https://media.keben.app/12b79fa9d2174aefe7ed252eebee7401a02aff0e9eca86d4a425a96e64d83132.pdf#page=90) | 第83–87页先定校园展主题，再组织作品，最后根据同学的观察意见改进。现有两题分别判断作品组织和展板信息是否让观众读出策展意图。<br>第84–86页用空间退距、作品大小、灯与人的位置以及展线设计布置作品。题组以现场视点区分反光和照度不足，也检验大幅作品更换位置后能否被看全。 |
+
+### 按具体原页进入练习
+
+在本册选择表中选下列完整活动名即可开始两题。23 个活动使用 22 个不同印刷页、46 道不同题，其中首次编入 27 道。第一课两道题附原创构图示意，可直接看图作答。其余题目可打开对应原书页，再依据图例、局部或步骤进行比较。
+
+| 原课 | 印刷页与分项练习 | 课堂可观察的证据 |
+| --- | --- | --- |
+| 道法自然的中国山水画 | [第2页 · 从长卷局部寻找下一段的视觉接续](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/9.jpg)<br>[第3页 · 由近处行旅与远处主峰判断高远](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/10.jpg)<br>[第3页 · 比较群峰与疏树如何传达山水意境](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/10.jpg)<br>[第4页 · 从三种皴笔辨认山体表面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/11.jpg)<br>[第5页 · 用转折线和明暗面读懂“石分三面”](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/12.jpg)<br>[第6页 · 分开安排山脚的淡墨、石面和点景](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/13.jpg) | 画出至少两段能各自成景的连续草图，请同伴指出从上一段进入下一段的视觉线索。 |
+| 情趣盎然的中国花鸟画 | [第8页 · 同题荷花怎样画出不同的气质](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/15.jpg)<br>[第9页 · 区别花瓣局部的分染与统一罩色](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/16.jpg) | 用相同荷叶轮廓试作两张小稿，保存工具痕迹和不同的观看解释。 |
+| 生动写实的素描肖像画 | [第15页 · 从测量的比例确定肖像五官的位置](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/22.jpg) | 对照写生对象标记两处可测比例，保留调整之前和之后的头像。 |
+| 瑰丽纷呈的色彩静物画 | [第20页 · 用衬布对照辨认静物暗部的环境色](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/27.jpg) | 在不换物体与光源的情况下改变衬布颜色，画下两次色块再比较。 |
+| 纸上生花的立体造型 | [第27页 · 从隧道书的观察口检查叠层遮挡](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/34.jpg) | 拉开纸模型，从设计观察口看中、远层，移动一层后复查。 |
+| 质朴纯真的民间泥塑 | [第30页 · 由泥塑的形象与节俗证据解释寓意](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/37.jpg)<br>[第33页 · 借雕塑的空洞与外缘解释动态](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/40.jpg) | 选两件有出处的民间泥塑制作对照展签，分别注明造型证据和节俗出处。 |
+| 铜筋铁骨的金属雕塑 | [第37页 · 先检查海豚骨架再定位表面缠绕](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/44.jpg) | 用可获得的课堂线材或纸条制作体积模型，从两个方向检查骨架，再观察外层效果。 |
+| 巧夺天工的玉雕工艺 | [第42页 · 把玉猪的正侧底三面草稿对齐](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/49.jpg) | 先用纸上三视图标出需要保留的体量，再向教师展示仿制方案。 |
+| 空间透视的建筑绘画 | [第47页 · 从平行与成角透视图追踪消失点](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/54.jpg) | 用尺在平视照片的复印件上追踪两组檐线，给出视平线与会聚位置。 |
+| 诗情画意的中国园林 | [第53页 · 从园路的转折解释先藏后露](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/60.jpg) | 在简化园路图标两个观察点，画出两处能够看见的景物。 |
+| 多元创新的现代建筑 | [第58页 · 从苏州博物馆的叠石与墙面看新旧呼应](https://media.keben.app/12b79fa9d2174aefe7ed252eebee7401a02aff0e9eca86d4a425a96e64d83132.pdf#page=65) | 从现场观察点画一张新旧建筑关系草图，给图上形式选择补上对应的场地依据。 |
+| 三维立体的建筑模型 | [第61页 · 按问题选择结构、体积或空间模型](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/68.jpg) | 说明小组正在检验的空间问题，制作能展示相应部位的模型并实际观察。 |
+| 校园活动招贴画 | [第70页 · 把核实过的活动要求放入招贴画](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/77.jpg) | 请未参加设计的同学依据海报复述何时去哪里、要准备什么，再与主办方记录核对。 |
+| 校园文创产品设计 | [第76页 · 从颜色和笔触提取成组文创的识别线索](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/83.jpg) | 展示两种尺寸的文创草样，由观者在不看系列名时指出共同的视觉线索。 |
+| 校园艺术与科学 | [第79页 · 沿阶梯一周检验局部合理与整体矛盾](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/86.jpg) | 画一个能逐段追踪的示意，邀请同伴找到构成矛盾的接合关系。 |
+| 校园艺术文化展 | [第86页 · 按观众眼高与作品尺幅安排展墙](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dce0829e-3b87-4e6f-98f8-c4d024764ff2.t/zh-CN/1756191727252/transcode/image/93.jpg) | 在现场从不同身高观者的实际位置检查主画，再调整悬挂高度与周围小画的间距。 |
+
+印刷第 58 页的国家平台第 65 图保留正文及三幅细图，页首前庭全景留白。上表为这一活动链接保留全景的同版整册 PDF。题目检验的是根据图文做出的判断，临摹、写生、布展与制作还需保存实际作品、观察记录和修改前后对照。
 
 ## 选择性必修2 音乐情境表演
 

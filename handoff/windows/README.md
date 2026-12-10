@@ -2,6 +2,8 @@
 
 在 Windows 的 Codex 中打开 **Knowhow 公库根目录**，把 [接手提示词](PROMPT.md) 的正文作为第一条消息发送。[验收基线](state.json) 可供脚本读取。交接时的业务提交是 `63dec57a0cc8060066ee1540ba1a76c4c750ab60`，其后的提交增加本交接文档。开发前以远端 `main`、当前工作树和实际验收输出为准。
 
+[机器可读验收记录](state.json) 的 `latest_verified_batch` 指向最近一次通过 Windows 验收的开发批次，其中有题库总数、学生端实测和各科剩余缺口。按教材和年级查看当前内容，请从[课程覆盖进度](../../content/standards/STATUS.md)进入。
+
 ## Windows 环境
 
 新工作区可从 GitHub 克隆。已克隆的工作区先检查 `git status --short --branch`，有自己的改动时保留它们，再决定如何同步。

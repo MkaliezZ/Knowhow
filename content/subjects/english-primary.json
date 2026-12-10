@@ -226897,6 +226897,38 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.describe-how-two-jobs-help-make-the-same-item",
+      "title": "用英语说明两种职业怎样共同制作一件物品",
+      "subject": "英语",
+      "grade": 4,
+      "band": "小学",
+      "unit": "人与社会",
+      "section": "用英语介绍身边物品的制作者",
+      "goal": "根据物品卡，把两种职业各自承担的工作说清楚，用两句简短的英语回答哪些人参与制作这件物品。",
+      "explanation": "先认清两个人在制作哪一件物品，再为每个人选能说清贡献的动作。用“职业＋动作＋做出的部分”写两句，检查两句谈的是同一件作品。",
+      "source": "en-comp-2025",
+      "aliases": [
+        "介绍物品制作者及其分工"
+      ],
+      "editions": [
+        {
+          "name": "外研版小学英语（三年级起点·新教材）",
+          "volume": "四年级下册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "Unit 1 People at work",
+          "chapter": "Unit 1 People at work · Let’s explore · 用两句英语介绍同一件物品的制作者",
+          "location": "印刷第 13 页 · 第3项让学生自选身边物品，说出哪些职业参与制作，配图包括书和食物。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/18.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e7cf1b69-fa7b-19c5-6201-623f10c364b8&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.describe-how-two-jobs-help-make-the-same-item.fltrp4-makers-book-basic",
+            "english.describe-how-two-jobs-help-make-the-same-item.fltrp4-makers-cup-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -226929,6 +226961,12 @@
       "unlocks": "english.recount-a-volunteer-experience-and-personal-learning",
       "reason": "确认分工之后，可以把实际承担的工作写进活动回顾。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.community-job-match-action-service",
+      "unlocks": "english.describe-how-two-jobs-help-make-the-same-item",
+      "strength": "helpful",
+      "reason": "先能用一句英语把职业与其职责配对，再用两句介绍不同职业对同一件物品的贡献。"
     }
   ],
   "questions": [
@@ -480665,6 +480703,38 @@
       "hint": "可以复听两遍。第一遍轻哼 A 和 B 的音，第二遍留意哪个声音较轻。",
       "feedback": "两声能哼成同一个音，B 的响度较小。音量变轻可以说 quieter，音高没有变低。",
       "audio": "english-fltrp4-lower-feelings-table-transfer.wav"
+    },
+    {
+      "id": "english.describe-how-two-jobs-help-make-the-same-item.fltrp4-makers-book-basic",
+      "topic": "english.describe-how-two-jobs-help-make-the-same-item",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "同学用“A baker makes the bread.”介绍面包师。现在要给一本绘本写两句类似的介绍。制作卡写着：作家写了故事，画家为这本书画了插图。哪组英文说明符合卡片？",
+      "options": [
+        "A writer draws the pictures. An artist writes the story.",
+        "A writer writes the story. An artist draws the pictures for this book.",
+        "A writer writes the story. An artist draws a picture for another book."
+      ],
+      "correct": 1,
+      "hint": "依次检查两点：每个人的工作是否对应，插图是不是给这本书画的。",
+      "feedback": "制作卡把故事归给作家，把这本书的插图归给画家。第二组既说清两个人各做了什么，也保留了两项工作指向同一本书。"
+    },
+    {
+      "id": "english.describe-how-two-jobs-help-make-the-same-item.fltrp4-makers-cup-transfer",
+      "topic": "english.describe-how-two-jobs-help-make-the-same-item",
+      "type": "text",
+      "transfer": true,
+      "prompt": "杯子的制作卡画了两格：陶工做出杯子，画家在杯上画花。仿照“A writer writes the story. An artist draws the pictures.”，用英语回答“What jobs help to make this cup?”。先说陶工，再说画家。每个词块用一次，两个动词改成合适的形式；可分两句或用 and 连接。词块：the flowers / a potter（陶工）/ paint / the cup / make / an artist。",
+      "accepted": [
+        "A potter makes the cup. An artist paints the flowers",
+        "A potter makes the cup. An artist paints the flowers.",
+        "A potter makes the cup and an artist paints the flowers",
+        "A potter makes the cup and an artist paints the flowers.",
+        "A potter makes the cup, and an artist paints the flowers",
+        "A potter makes the cup, and an artist paints the flowers."
+      ],
+      "hint": "第一句写出谁做杯子，第二句写出谁画花。每句都只有一个人作主语。",
+      "feedback": "可以写“A potter makes the cup. An artist paints the flowers.”。makes 说的是做杯子的贡献，paints 说的是为这只杯子画花，两句各有自己的主语。"
     }
   ]
 }
