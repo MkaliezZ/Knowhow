@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "biology_records_thermal_physics_primary_civics_and_structure_design",
+  "latest_verified_batch": "primary_pep_english_zhejiang_science_ecnu_pe_and_senior_arts",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -21901,8 +21901,333 @@
       }
     ]
   },
+  "primary_pep_english_zhejiang_science_ecnu_pe_and_senior_arts": {
+    "recorded_on": "2026-12-09",
+    "title": "人教PEP小学英语四册、浙教八下科学、华东师大版九年级体育与人教高中艺术必修二",
+    "baseline_commit": "c9ef7e787e864d408d62353ad79c28962cd1cb00",
+    "catalog": {
+      "topics": 24152,
+      "questions": 130985,
+      "diagnostic_questions": 130969,
+      "diagnostic_topics": 24088,
+      "links": 33892,
+      "cross_subject_links": 5231,
+      "paired_diagnostic_topics": 22733,
+      "unpaired_diagnostic_topics": 1355
+    },
+    "changes": {
+      "topics": 8,
+      "questions": 135,
+      "diagnostic_questions": 135,
+      "diagnostic_topics": 8,
+      "links": 10,
+      "cross_subject_links": 0,
+      "paired_diagnostic_topics": 84,
+      "unpaired_diagnostic_topics": -76
+    },
+    "activities": 148,
+    "distinct_practice_questions": 296,
+    "unique_grade_selectors": 208,
+    "older_topics_first_paired": 76,
+    "subjects": {
+      "arts": {
+        "activities": 30,
+        "new_topics": 3,
+        "new_questions": 28,
+        "reused_questions": 32,
+        "closed_existing": 26,
+        "source_groups": {
+          "pep-culture-form": 7,
+          "pep-culture-lines": 8,
+          "pep-culture-rhythm": 9,
+          "pep-culture-style": 6
+        }
+      },
+      "science": {
+        "activities": 44,
+        "new_topics": 1,
+        "new_questions": 35,
+        "reused_questions": 53,
+        "closed_existing": 30,
+        "source_groups": {
+          "zhejiang-eight-lower": 44
+        }
+      },
+      "pe": {
+        "activities": 27,
+        "new_topics": 3,
+        "new_questions": 29,
+        "reused_questions": 25,
+        "closed_existing": 20,
+        "source_groups": {
+          "ecnu-grade9": 27
+        }
+      },
+      "english": {
+        "activities": 18,
+        "new_topics": 1,
+        "new_questions": 24,
+        "reused_questions": 12,
+        "closed_existing": 0,
+        "source_groups": {
+          "pep3l": 13,
+          "pep3u": 5
+        }
+      },
+      "english-upper": {
+        "activities": 29,
+        "new_topics": 0,
+        "new_questions": 19,
+        "reused_questions": 39,
+        "closed_existing": 0,
+        "source_groups": {
+          "pep4l": 15,
+          "pep5l": 14
+        }
+      }
+    },
+    "english_volumes": {
+      "pep3u": {
+        "total": 45,
+        "paired": 45,
+        "missing": 0,
+        "activities": 5,
+        "before_missing": 5
+      },
+      "pep3l": {
+        "total": 66,
+        "paired": 65,
+        "missing": 1,
+        "activities": 13,
+        "before_missing": 11
+      },
+      "pep4l": {
+        "total": 67,
+        "paired": 66,
+        "missing": 1,
+        "activities": 15,
+        "before_missing": 14
+      },
+      "pep5l": {
+        "total": 65,
+        "paired": 64,
+        "missing": 1,
+        "activities": 14,
+        "before_missing": 13
+      }
+    },
+    "priority_nine": {
+      "topics": 8134,
+      "diagnostic_questions": 97233,
+      "with_page_reference": 8132,
+      "with_page_anchored_practice": 8131
+    },
+    "other_eight": {
+      "topics": 2450,
+      "diagnostic_questions": 6668,
+      "with_page_reference": 2062,
+      "with_page_anchored_practice": 1098
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 3,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 261,
+      "信息科技": 176,
+      "体育与健康": 424,
+      "艺术": 438,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 53,
+      "综合实践活动": 0
+    },
+    "source_and_classroom_notes": {
+      "英语": "四册共47项。从三年级上册全部45个已登记点均可选本册题组。三下行号与座号、四下观察条件比较、五下纠正性重音仍待相应原页。独立朗读和角色合作继续用现场记录。",
+      "科学": "44项覆盖八下全部20个小节。31个本册原登记点已配齐，材料全寿命比较仍待相应原页。",
+      "体育与健康": "9课有27项，23个本册原登记点已配齐，运动技能与持续行为需在课内观察。",
+      "艺术": "4单元16课有30项，26个本册原登记点已配齐。原创练习录音与教材作品欣赏分别注明出处。"
+    },
+    "verification": {
+      "binary_sha256": "9799bcb1dffc0880ef773a48e88c0b69a5fdf58a8f65a59bc7bf73892cba9d4a",
+      "rust_tests": 189,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "material_hashes_verified": true,
+      "original_filters": 97,
+      "existing_editions_preserved": 113763,
+      "changed_standards": {
+        "arts": {
+          "rows": 0,
+          "topic_refs": 0,
+          "question_refs": 0
+        },
+        "science": {
+          "rows": 12,
+          "topic_refs": 1,
+          "question_refs": 35
+        },
+        "pe": {
+          "rows": 11,
+          "topic_refs": 9,
+          "question_refs": 29
+        },
+        "english": {
+          "rows": 6,
+          "topic_refs": 4,
+          "question_refs": 16
+        },
+        "english-upper": {
+          "rows": 7,
+          "topic_refs": 0,
+          "question_refs": 11
+        }
+      },
+      "students": {
+        "http_requests": 2299,
+        "interrupted": 148,
+        "edges": 10,
+        "activities": 148,
+        "correct_grades": 592,
+        "incorrect_grades_with_feedback": 296,
+        "completed_corrected_retries": 148,
+        "resumed_after_restart": 148,
+        "browser_graded": 296,
+        "browser_audio_plays": 43,
+        "browser_incorrect": 148,
+        "browser_history_resumed": 148,
+        "separate_platform_and_direct_url": 148,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 234,
+        "completed_two_answer_sessions": 744,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 186,
+        "distinct_question_pairs": 152,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "old_student_regressions": {
+        "http_requests": 72,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 112
+      },
+      "legacy_book_filters": 1725,
+      "original_lesson_selections": {
+        "arts": {
+          "passed": true,
+          "original_entries": 48,
+          "focused_target_topics": 90,
+          "registered_target_pairs": 90,
+          "actual_answers": 390,
+          "http_requests": 757
+        },
+        "pe": {
+          "passed": true,
+          "original_entries": 9,
+          "focused_target_topics": 26,
+          "registered_target_pairs": 27,
+          "actual_answers": 110,
+          "http_requests": 964
+        },
+        "science": {
+          "passed": true,
+          "original_entries": 20,
+          "focused_target_topics": 36,
+          "registered_target_pairs": 44,
+          "actual_answers": 144,
+          "http_requests": 1257
+        },
+        "english": {
+          "passed": true,
+          "original_entries": 8,
+          "focused_target_topics": 8,
+          "registered_target_pairs": 8,
+          "actual_answers": 32,
+          "http_requests": 1330
+        },
+        "english-upper": {
+          "passed": true,
+          "original_entries": 28,
+          "focused_target_topics": 32,
+          "registered_target_pairs": 33,
+          "actual_answers": 132,
+          "http_requests": 1615
+        }
+      },
+      "online_grade3_image_hashes_rechecked": 17
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/standards/english.md",
+      "content/textbooks/science-zhejiang-grade8-lower.md",
+      "content/textbooks/physical-education-ecnu-grade9.md",
+      "content/textbooks/arts-senior-pep-culture-upper-practice.md"
+    ],
+    "next_reviewed_books": [
+      {
+        "subject": "艺术",
+        "edition": "人教版高中艺术",
+        "volume": "必修2 艺术与文化（下册）",
+        "existing_topics_missing_here": 16,
+        "also_missing_globally": 14,
+        "candidate_printed": 55,
+        "candidate_reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2bd5522-062c-45c1-b38c-422f26c3d44d.t/zh-CN/1756191729470/transcode/image/62.jpg"
+      },
+      {
+        "subject": "技术与工程",
+        "edition": "人教版普通高中通用技术",
+        "volume": "选择性必修3 工程设计基础",
+        "existing_topics_missing_here": 10,
+        "also_missing_globally": 10,
+        "candidate_printed": 76,
+        "candidate_reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/83.jpg"
+      },
+      {
+        "subject": "科学",
+        "edition": "人教/鄂教版（2017课标）",
+        "volume": "六年级下册",
+        "existing_topics_missing_here": 18,
+        "also_missing_globally": 17,
+        "candidate_printed": 35,
+        "candidate_reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/38.jpg"
+      }
+    ],
+    "next_math_original_page": {
+      "title": "在给定的前后链轮配对中，比较齿数比并选出相同踏数下行程最大的一组",
+      "printed": 66,
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/71.jpg"
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科登记 8,133 个知识点，其中 8,130 个可从同一原页完成基础题和迁移题。余下 3 个都在高中生物。其余八门普通学科还有 1,428 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
+    "subject": "九门优先学科登记 8,134 个知识点，其中 8,131 个可从同一原页完成基础题和迁移题。余下 3 个都在高中生物。其余八门普通学科还有 1,352 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

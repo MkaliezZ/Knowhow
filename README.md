@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,144 个知识点和发展目标，以及 130,834 道诊断题。33,882 条关系中有 5,231 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,130 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,428 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,108 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,152 个知识点和发展目标，以及 130,969 道诊断题。33,892 条关系中有 5,231 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,131 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,352 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,108 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+人教 PEP 小学英语四册新增 47 项按页选练。三上已登记的 45 个点都有本册题组，三下把旧玩具部件再利用接入了对话理解图谱。浙教八下科学 20 个小节新增 44 项，九年级体育 9 课新增 27 项，高中艺术《艺术与文化（上）》16 课新增 30 项。 [三上英语](content/textbooks/english-primary-pep-grade3-upper.md) · [三下英语](content/textbooks/english-primary-pep-grade3-lower.md) · [四下英语](content/textbooks/english-primary-pep-grade4-lower.md) · [五下英语](content/textbooks/english-primary-pep-grade5-lower.md) · [八下科学](content/textbooks/science-zhejiang-grade8-lower.md) · [九年级体育](content/textbooks/physical-education-ecnu-grade9.md) · [高中艺术](content/textbooks/arts-senior-pep-culture-upper-practice.md)
 
 高中生物新增 6 项农业和食品原始资料判读，补齐 2 个知识点。高中物理选必三的热学和光学新增 16 项，六册索引现有 242 个术语可从首见页练习。道德与法治五、六年级下册各补 3 项。高中技术与工程《技术与设计 2》第一章有 15 项结构练习。 [生物资料判读](content/standards/biology.md) · [物理索引](content/textbooks/physics-senior-pep-index.md) · [五年级道法](content/textbooks/civics-grade5.md) · [六年级道法](content/textbooks/civics-grade6.md) · [技术与设计](content/standards/technology-engineering.md)
 
@@ -454,7 +456,7 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 知识点、诊断题和关系在 [content/subjects](content/subjects)，课标条款与题号的对应关系在 [content/standards](content/standards)。[教材定位](content/textbooks)保留版本和页码，[课堂活动](content/practice)说明应收集什么作品或操作证据。基础题、迁移题和学生实际完成的作品应分别核验。教材位置的 `diagnostic_questions` 可为指定栏目登记题号，至少包含同一知识点的一道基础题和一道迁移题。
 
-英语知识点按主年级归档为小学、初中七至九年级、高中共五份。题目随所属知识点归档，跨学段的教材定位仍可引用同一个知识点。英语学科文件中的关系集中在 [english-links.json](content/subjects/english-links.json)。
+英语知识点按主年级归档为小学、初中七至九年级、高中共五份。题目随所属知识点归档，跨学段的教材定位仍可引用同一个知识点。英语学科的多数关系收录在 [english-links.json](content/subjects/english-links.json)，部分分册新增关系随学段题库归档。
 
 ```sh
 cargo fmt --check

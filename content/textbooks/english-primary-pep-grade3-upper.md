@@ -172,3 +172,15 @@
 附录 1 的歌曲和附录 2 的歌谣可作为跟唱材料。教师记录一个能独立跟读的词、一个仍需要提示的词，并换新的词例再听读。原书与配套音频的个别单元名称有差异，章节按学生用书印刷页登记。[歌曲原页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dd6173ba-579a-356e-900c-cb53e152229c.t/zh-CN/1787124944504/transcode/image/83.jpg) · [人教社三上配套录音](https://www.pep.com.cn/zslth/yyptzy/xypep/3s/)
 
 问候任务可让两人交换名牌，记录同伴有没有听出一次姓名更正。纸花园先问哪项条件是植物需要的，再用图证实植物能提供的一样东西。数词任务可用同一个数字分别作年龄、计数和标签，请同伴根据提问判断用途。
+
+## 可按原页进入的基础题与迁移题
+
+在英语教材筛选中选择下表的活动，可做同一页对应的两道题。题目另编或选自现有题库，听辨活动使用配套练习录音。
+
+| 教材位置 | 选练活动 | 原页中的任务 |
+| --- | --- | --- |
+| Unit 1 Making friends，[第 5 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dd6173ba-579a-356e-900c-cb53e152229c.t/zh-CN/1787124944504/transcode/image/10.jpg) | 听清身体部位和动作 | 课堂游戏要求听动作词，同时分清手、手臂、耳或嘴。 |
+| Unit 1 Making friends，[第 7 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dd6173ba-579a-356e-900c-cb53e152229c.t/zh-CN/1787124944504/transcode/image/12.jpg) | 分享物品时接住同伴的话 | 分享和道谢的场景把前一句的意思与合适的回应配对。 |
+| Unit 1 Making friends，[第 10 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dd6173ba-579a-356e-900c-cb53e152229c.t/zh-CN/1787124944504/transcode/image/15.jpg) | 听前选定交友行动这一目标 | 项目先提出交友问题，学生带着问题听，再标记人物采取的行动。 |
+| Unit 3 Our animal friends，[第 35 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dd6173ba-579a-356e-900c-cb53e152229c.t/zh-CN/1787124944504/transcode/image/40.jpg) | 给单只动物写图签 | 动物图画书展示了如何用 a 或 an 介绍单只动物；新练习把图签换成其他动物。 |
+| Unit 5 The colourful world，[第 57 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dd6173ba-579a-356e-900c-cb53e152229c.t/zh-CN/1787124944504/transcode/image/62.jpg) | 按场地说明读颜色标志 | 图中红、绿、黄、蓝各有说明。读者须把颜色和这张标志卡要求的行动对上。 |

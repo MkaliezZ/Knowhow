@@ -98,7 +98,7 @@
 | B · Read and write | [第 69 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/74.jpg) | 读储蓄罐和购物短文，区分存下的金额、价格与书的件数。 |
 | C · Project · 准备与材料 | [第 70 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/75.jpg) | 听摊位准备了多少食材，并分别记在清单上。 |
 | C · Project · Make and sell fun sandwiches | [第 71 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/76.jpg) | 做摊位清单与商品标签，说清数量和要付的钱。 |
-| C · Reading time | [第 72 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/77.jpg)—[第 73 页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAANiaqJG_m4DAr4v6_7K1uNByqQtVAcAAigfAALcuBBV_FRAXupgPaY9BA.pdf#page=79) | 用读到的情境说明数字可以表示数量、位置和时刻。 |
+| C · Reading time | [第 72 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/77.jpg)—[第 73 页](https://p.20190723.xyz/file/BQACAgUAAyEGAATrEHjgAANiaqJG_m4DAr4v6_7K1uNByqQtVAcAAigfAALcuBBV_FRAXupgPaY9BA.pdf#page=79) | 根据鸡蛋、钟面、手机号和球队人数的场景，区分物品数量、钟面时刻和号码中的数字。 |
 
 ## Revision Going to a school fair
 
@@ -155,3 +155,25 @@
 附录 1 的六首歌用于跟唱观察。感官书给每条观察分别写感官和实际证据，让另一位学生据记录找到哪种性质可以直接查到。旧物项目记录一件物品的原用途、新用途与可继续使用的条件。[歌曲原页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/83.jpg)
 
 用集市的角色卡分别问一件多少钱、几件合购多少钱。临时换一次购买件数，请另一位同学确认最终数量和合计。餐盘项目让孩子说清客人真正接受的食物和饮品，再按给出的餐别安排图卡。
+
+## 可按原页进入的基础题与迁移题
+
+在英语教材筛选中选择下表的活动，可做同一页对应的两道题。题目另编或选自现有题库，听辨活动使用配套练习录音。
+
+| 教材位置 | 选练活动 | 原页中的任务 |
+| --- | --- | --- |
+| Unit 1 Meeting new people，[第 6 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/11.jpg) | 在短元音和带词尾 e 的单词中辨音 | 拼读页并列短 a 与带不发音词尾 e 的形式，学生听辨后圈出相应单词。 |
+| Unit 1 Meeting new people，[第 7 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/12.jpg) | 给邻居提出眼前用得上的帮助 | 门口相遇的对话展示礼让和主动帮忙。新题要求说出能解决眼前困难的具体动作。 |
+| Unit 1 Meeting new people，[第 7 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/12.jpg) | 听道谢后选择礼貌回应 | 新邻居帮忙和让行的对话中，一方表达感谢，另一方回应。 |
+| Unit 2 My words and actions，[第 17 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/22.jpg) | 听宠物韵文辨认行末押韵 | 宠物韵文把 cat 和 fat 放在相邻行尾，也把 slow 与 know 配成一组。 |
+| Unit 2 My words and actions，[第 22 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/27.jpg) | 分清项目中的备选主题和两项操作 | 项目先让学生在宠物和朋友中选择主题，再要求选词并和同伴交流。 |
+| Unit 3 Tools and senses for learning，[第 29 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/34.jpg) | 照范例抄全简短指令 | 听做栏目展示了分词书写并以句号收尾的短指令。练习沿用书写格式，要求核对词序、空格和句号。 |
+| Unit 3 Tools and senses for learning，[第 33 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/38.jpg) | 根据动作图改写感官句 | 页面把感官活动同图配对，并用动词和身体部位词完成自己的表达。新题用文字交代图中动作。 |
+| Unit 4 Healthy food，[第 46 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/51.jpg) | 看署名回答 Whose 并迁移到玩具 | 项目用 Whose 发问，并在两套餐盘下分别写出所属人。题目沿用所属问答，再换成贴名签的玩具。 |
+| Unit 4 Healthy food，[第 48 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/53.jpg) | 把食物选择和人物给出的理由连起来 | 故事用几句短话交代动物喜欢和推荐的一种食物及其特点。配套题要求用 because 连接同一人的选择和理由。 |
+| Unit 5 Old things，[第 61 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/66.jpg) | 把旧玩具的一部分配给新用途 | 角色先说玩具机器人缺什么，再从一件旧玩具中选出能充当那个部位的一部分。 |
+| Unit 6 Numbers in life，[第 69 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/74.jpg) | 分清 How many 的件数和 How much 的单价 | 买书对话分别询问现有书的数量和每本的价格，再记录付款。 |
+| Unit 6 Numbers in life，[第 72 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/77.jpg) | 读出同一数字在鸡蛋篮和钟面上的意思 | 故事把鸡蛋的数量和钟面上的数字放在一起。练习给出不同物品上的英语提示，要求区分数字的作用。 |
+| Revision Going to a school fair，[第 74 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/79.jpg) | 从集市海报找要去的活动 | 集市海报列出旧物售卖、水果拼盘和歌舞等活动。读者要按自己的目的选对一栏。 |
+
+本册“读英文票面配对行号和座号”仍待能同时核对两个字段的原页。

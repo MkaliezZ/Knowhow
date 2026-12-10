@@ -1,5 +1,14 @@
 # 英语课标和教材的逐项核对
 
+人教 PEP 三上、三下、四下和五下新增 47 项同页题组。三上已覆盖本册全部 45 个在库知识点。三下用鸡蛋、钟面与电话号码辨别数字的作用，读票面行号、座号的目标留待相符的原页。 [三上英语](../textbooks/english-primary-pep-grade3-upper.md) · [三下英语](../textbooks/english-primary-pep-grade3-lower.md) · [四下英语](../textbooks/english-primary-pep-grade4-lower.md) · [五下英语](../textbooks/english-primary-pep-grade5-lower.md)
+
+| 人教 PEP 分册 | 本次选练活动 | 已配本册原页题组／本册在库点 | 本册仍待配 |
+| --- | ---: | ---: | ---: |
+| [三年级上册](../textbooks/english-primary-pep-grade3-upper.md) | 5 | 45／45 | 0 |
+| [三年级下册](../textbooks/english-primary-pep-grade3-lower.md) | 13 | 65／66 | 1 |
+| [四年级下册](../textbooks/english-primary-pep-grade4-lower.md) | 15 | 66／67 | 1 |
+| [五年级下册](../textbooks/english-primary-pep-grade5-lower.md) | 14 | 64／65 | 1 |
+
 高中必修第二册的 53 个在库知识点均有本册原页题组。学生可按页区分报道中的演唱人数与录音份数，也可判断演讲开头的问题是否要求现场作答。 [补充原页选练](../textbooks/english-senior-pep-required-second-activities.md)
 
 高中英语必修第一册 60 个在库知识点均有本册原页题组。第 8、39 页补入人物简介和运动员报道阅读，附录第 125 页可单独选练 beat 的三态和 dream 的并列词形。 [本册逐页选练](../textbooks/english-senior-pep-required-first-activities.md)

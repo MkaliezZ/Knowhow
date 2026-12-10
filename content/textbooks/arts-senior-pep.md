@@ -1,6 +1,6 @@
 # 人教版普通高中艺术必修教材逐课对照
 
-四册共 64 个编号课次，82 处定位关联 74 个不同知识点和 148 道不同诊断题。每课至少一组题对应该学段的知识点，可按高中年级和册次检索。
+首轮四册共 64 个编号课次，82 处定位关联 74 个不同知识点和 148 道不同诊断题。每课至少一组题对应该学段的知识点，可按高中年级和册次检索。
 
 四册均为宋瑾主编，人民教育出版社与陕西人民出版社出版。四份链接的 PDF 各有 114 个电子页，目录均在电子第 6 页，已逐课核对，正文印刷第 n 页对应所链接 PDF 第 n+7 页。《艺术与生活》另有将扉页顺延一页的电子本，查阅其他文件时请以印刷页为准。原书注明课程依据为 2017 年版 2020 年修订的高中艺术课标。本表记录教材和原创题组的对应关系，现行课标编号与页码另在[课程覆盖进度](../standards/STATUS.md)登记。[全国教学用书目录](https://jyt.fujian.gov.cn/xxgk/zywj/202305/P020230524555546764045.pdf#page=39)
 
@@ -31,7 +31,9 @@
 
 ## 必修2 艺术与文化（上册）
 
-本册 16 课关联 27 个知识点、54 道诊断题。[国家平台阅读原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2a568732-9ba0-4b24-aa8b-1fa76418c8f2&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://media.keben.app/70eddc3adde0bc454afe9fc649f509aa26cea28cee55239d3ec3c36b2b0f8020.pdf#page=6)
+全册已逐课核对正文与续页，30项固定题对分布在29个印刷页，含3个新增知识点。原登记中仅“三远法与用笔设色”仍待本册充分题证。原课名可同时查阅教材的早期课首定位和已落实的具体目标。[本册30项逐页练习](arts-senior-pep-culture-upper-practice.md)
+
+首轮本册 16 课关联 27 个知识点、54 道诊断题。[国家平台阅读原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2a568732-9ba0-4b24-aa8b-1fa76418c8f2&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://media.keben.app/70eddc3adde0bc454afe9fc649f509aa26cea28cee55239d3ec3c36b2b0f8020.pdf#page=6)
 
 | 单元 | 课次 | 印刷起页 | 可诊断的学习任务 |
 | --- | --- | ---: | --- |

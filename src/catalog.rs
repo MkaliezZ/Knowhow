@@ -1588,6 +1588,13 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         for (subject, edition, volume, pages, minimum_topics) in [
             (
+                "英语",
+                "人教版 PEP（三年级起点·新教材）",
+                "三年级上册",
+                Images("dd6173ba-579a-356e-900c-cb53e152229c.t/zh-CN/1787124944504"),
+                45,
+            ),
+            (
                 "数学",
                 "佐治亚理工学院线性代数（选修拓展）",
                 "Interactive Linear Algebra",
@@ -4097,7 +4104,10 @@ mod tests {
                         let file_page = page + offset;
                         assert!(
                             !title.is_empty()
-                                && place.location.starts_with(&format!("印刷第 {page} 页"))
+                                && place
+                                    .location
+                                    .replace(' ', "")
+                                    .starts_with(&format!("印刷第{page}页"))
                                 && (source.ends_with(&format!("/{file_page}.jpg"))
                                     || source.ends_with(&format!("#page={file_page}")))
                         );
@@ -4109,6 +4119,30 @@ mod tests {
                             assert_eq!(question.topic, topic.id);
                             assert!(!question.preview && question.transfer == role);
                         }
+                        continue;
+                    }
+                    if !place.diagnostic_questions.is_empty() {
+                        // A lesson can also open the pair from a specific activity inside it.
+                        let prefix = format!("{chapter} · ");
+                        assert!(
+                            topic.editions.iter().any(|activity| {
+                                activity.name == place.name
+                                    && activity.volume == place.volume
+                                    && activity.unit == place.unit
+                                    && activity.grade == place.grade
+                                    && activity.grade_range == place.grade_range
+                                    && activity.band == place.band
+                                    && activity
+                                        .chapter
+                                        .as_deref()
+                                        .is_some_and(|c| c.starts_with(&prefix))
+                                    && activity.location == place.location
+                                    && activity.reference == place.reference
+                                    && activity.reader == place.reader
+                                    && activity.diagnostic_questions == place.diagnostic_questions
+                            }),
+                            "{volume} {chapter} 的原课题组应与具体活动的页码和题号一致"
+                        );
                         continue;
                     }
                     let (_, pdf_page) = place

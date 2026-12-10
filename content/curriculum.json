@@ -1177,6 +1177,36 @@
             "english.timeline-past.q1",
             "english.timeline-past.q2"
           ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "band": "小学",
+          "grade": 5,
+          "volume": "五年级下册",
+          "unit": "Unit 6 Making a travel plan",
+          "chapter": "Unit 6 · C · Reading time · 第73页 · 从周六和周日的画格读出已发生的事",
+          "location": "学生用书印刷第73页，PDF 第79页。周六将结束时 Mike 用 took 说做计划已经花了太久；下格转为周日早上的建议。只评价已发生与仍待做的动作。",
+          "reference": "https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=79",
+          "reader": "https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf",
+          "diagnostic_questions": [
+            "english.timeline-past.pep5-lower-page-73-basic",
+            "english.timeline-past.grade5-04"
+          ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "band": "小学",
+          "grade": 5,
+          "volume": "五年级下册",
+          "unit": "Unit 6 Making a travel plan",
+          "chapter": "Unit 6 · C · Reading time",
+          "location": "学生用书印刷第73页，PDF 第79页。周六将结束时 Mike 用 took 说做计划已经花了太久；下格转为周日早上的建议。只评价已发生与仍待做的动作。",
+          "reference": "https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=79",
+          "reader": "https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf",
+          "diagnostic_questions": [
+            "english.timeline-past.pep5-lower-page-73-basic",
+            "english.timeline-past.grade5-04"
+          ]
         }
       ]
     },
@@ -6142,6 +6172,21 @@
       "correct": 1,
       "hint": "把质量的作用与当前速度分开。",
       "feedback": "质量衡量惯性。配重加入后参与运动的总质量增大，改变运动状态更困难。"
+    },
+    {
+      "id": "english.timeline-past.pep5-lower-page-73-basic",
+      "topic": "english.timeline-past",
+      "type": "choice",
+      "prompt": "在周六快结束的一格，Mike 说 “My planning took too long.” 哪一句说明这个 took 的时间？",
+      "options": [
+        "他保证明天一定会用很长时间做计划。",
+        "到他说话时，做计划已经花了很长时间。",
+        "他正在请妈妈明天替他做计划。"
+      ],
+      "correct": 1,
+      "hint": "took 是 take 的过去式。",
+      "feedback": "Mike 回顾已经用在计划上的时间。接下来周日的活动是另一个时段。",
+      "transfer": false
     }
   ]
 }

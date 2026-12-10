@@ -2,7 +2,7 @@
 
 核对国家中小学智慧教育平台的新版学生用书。第 2–73 页为六个编号单元，含 A、B、C 栏目及拓展阅读。总复习见第 74–77 页，附录见第 78–89 页。国家平台图号比本册印刷页码多 5。
 
-六个单元登记 60 处，总复习 8 处，附录 2–5 登记 18 处。86 处定位关联 33 个不同知识点和 208 道诊断题，题号在这批栏目中按册去重。32 处听辨栏目均关联基础和迁移录音题。附录 1、4、5 另有 29 个分项入口，附录 2、3 另有 250 个逐词入口。全册合计 365 处逐页对照入口，关联 51 个知识点与 336 道去重诊断题。
+六个单元登记 60 处，总复习 8 处，附录 2–5 登记 18 处。86 处定位关联 33 个不同知识点和 208 道诊断题，题号在这批栏目中按册去重。32 处听辨栏目均关联基础和迁移录音题。附录 1、4、5 另有 29 个分项入口，附录 2、3 另有 250 个逐词入口。以上各栏最初合计 365 处逐页对照入口，关联 51 个知识点与 336 道去重诊断题。
 
 在学习页选择英语、四年级、人教版 PEP（三年级起点·新教材）和四年级下册，然后从单元栏选一个栏目。课堂任务可留学生本人朗读、即时交谈、成品和修改稿。
 
@@ -155,6 +155,32 @@
 选「附录词汇」按单元词项或数词作答，选「附录 A–Z」可做同一单元词项的两道题。28 个数词只在第 82 页定位。250 个入口复用 42 个知识点，关联 276 道去重题，其中 190 道独立编写，86 道沿用已有题。每个词项有基础题和迁移题，题证按本册语境核对。比如在回收情境判断 `can` 是金属罐，在农场流程中判断 `milk` 是挤奶，再按日历把 `one week later` 转成明确的提交日。[逐词与原页索引](english-primary-pep-grade4-lower-vocabulary.json)
 
 使用旧版及本版服务完成 1,610 次真实 HTTP 请求，核对所有逐词入口的筛选、答题及反馈。28 个数词均实际提交英文拼写，3 个旧 SQLite 会话续答成功，3 条新增跨学科关系可从两端查询。
+
+## 按原页学习目标选练
+
+这批练习覆盖 13 个此前仅有本册定位的知识点，共 15 项，每项各有基础题和迁移题。选择下表的目标名进入固定题对，也能从相应原栏目进入。
+
+按整册所有登记点复算，目前 66/67 个知识点有本册同页题对。尚待补的是在作物和天数相同的两条记录间比较单一条件。第 69 页记有每周浇水，没有给出平行比较条件。
+
+| 印刷页 | 学习目标 | 原页证据 |
+| --- | --- | --- |
+| [第 6 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/11.jpg) | 从 car 和 farm 试读含 ar 的词 | 歌谣、辨读与填词用 car、card、farm、hard 示范 ar。 |
+| [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/16.jpg) | 区分班规标牌与讨论标牌的对话 | 同页有班规牌的制作、墙上展示和两名学生问答标牌所代表的规则。 |
+| [第 18 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/23.jpg) | 听出双音节词末尾轻读的 er | 歌谣中的 summer、dinner、father、brother、water 与听辨词组提供词尾轻读范例。 |
+| [第 23 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/28.jpg) | 提出可共同遵守的家庭约定 | 小组拟定家庭规则，示例要求友善表达、互相倾听，由成员写名确认。 |
+| [第 30 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/35.jpg) | 分清 fork 与 work 中的 or | 本页把 fork、horse、short 一组与 word、work、world 一组并列，读音以熟词或本题录音为准。 |
+| [第 42 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/47.jpg) | 听辨 ir 与 ur 拼写不同的相近元音 | 歌谣及听辨含 girl、skirt、bird、hurt、nurse、turn。 |
+| [第 48 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/53.jpg) | 从单车故事分清攒钱与花钱 | Ben 看中红色自行车，提出先攒钱再买车；故事跳到两个月后。购买行为和价格标签可用来换角色造句。 |
+| [第 49 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/54.jpg) | 从 your money 到 The money is yours | 父亲谈到给 Ben 的礼物和 Ben 自己的钱，our 和 your 后都直接接名词。题内给出独立用法作迁移。 |
+| [第 54 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/59.jpg) | 听辨有共同 air 音段的完整单词 | 本页歌谣与听写用 chair、fair、pair、hair 对照共同元音和不同词首。 |
+| [第 66 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/71.jpg) | 按 near 与 bear 的实际读音分 ear 词 | 拼读页用 near、dear 和 bear、pear 等词对照两组 ear 的读音。 |
+| [第 71 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/76.jpg) | 在家庭农场日广告里找日期与活动 | 广告邀请全家每周六参加，列出种植、浇水、采摘和喂农场动物等不同活动。 |
+| [第 72 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/77.jpg) | 读农场照片中的眼前动作 | 阅读先介绍农场，再用进行时指出画面中机器人正在种土豆、摘番茄。练习另给日常记录供比较。 |
+| [第 76 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/81.jpg) | 雨天根据限制调整农场计划 | Sarah 一家原本准备挤奶，遇雨后推迟并改在温室采番茄。 |
+| [第 77 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/82.jpg) | 在周末歌谣中对照 ar 与 or | 歌谣把农场、谷仓、玉米、叉子等词放在同一段，可同时核对 ar 与 or。 |
+| [第 83 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/88.jpg) | 按第一个不同字母给词条排序 | 附录词表依次列出 can、carrot、chair 等词，并显示词条及其原课页码。 |
+
+带试听按钮的题目使用本库独立录制的练习音频。家庭约定可请学生两人协商、口头确认。发音表现需另听学生本人朗读。
 
 ## 课堂取证
 
