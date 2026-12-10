@@ -1,8 +1,24 @@
 # 人教版八年级上册数学逐页选练
 
-按数学、初中、八年级、人教版（2022课标）、八年级上册选择本册。169 个知识点分布在 109 个印刷页，每项配一道基础题和一道迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81264e9e-22bc-4289-8389-13b40433b5ba&catalogType=tchMaterial&subCatalog=dzjc)
+按数学、初中、八年级、人教版（2022课标）、八年级上册选择本册。175 个知识点共有 176 组基础题与迁移题，分布在 114 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81264e9e-22bc-4289-8389-13b40433b5ba&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 19 页的多边形活动可以分别练一次剖分的三角形块数和不同剖法数。第 26 页用补回缺口的方法求匀质薄板重心，第 56 页用公共边的端点对应关系区分镜像和半转。第 134 页从因式代值后的数卡顺序反推缺项。
+
+## 阅读、探究与习题选练
+
+在教材筛选中可输入原栏目名，也可输入编号小节。第 132 页的两项任务可分别选择。
+
+| 原栏目与印刷页 | 可练任务 | 本页依据 |
+| --- | --- | --- |
+| 阅读与思考《为什么要证明》[第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/25.jpg) | 辨认测量记录与一般证明的区别 | 对三角形内角和的测量可有误差；即便全部样本恰为180°，有限样本也没有穷尽一切三角形。对话要求对一般三角形进行推理。 |
+| 信息技术应用《探究三角形全等的条件》[第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/54.jpg) | 从B端夹角读出动点在射线上的位置 | 图5–8在射线AC上拖动C′，固定基边AB和A角，比较∠ABC′与∠ABC，区分C′位于边AC内部、点C、越过C的延长线上。 |
+| 图说数学史《公理化方法》[第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/61.jpg) | 在几何推理展签中辨认定义与定理 | 《原本》的示意介绍定义、公理/公设和推导出的定理。页中提到译本与人物，学科候选取演绎体系而非史实记忆。 |
+| 图说数学史《公理化方法》[第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/62.jpg) | 由同旁两个内角的和判断延长相交方向 | 首段给出欧氏第五公设中同侧两个内角和小于180°时该侧相交。下半图对比欧氏、双曲、球面三种几何内的平行情况和三角形角和。 |
+| 探究与发现《三角形中边与角之间的不等关系》[第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/94.jpg) | 从翻折后的等角推出原角的严格大小关系 | 页首给出∠C=∠ADE，∠ADE>∠B而推出∠C>∠B，归纳为在较大的量中找出与较小者相等的部分，并提出反向命题。 |
+| 习题《习题17.2》[第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/139.jpg) | 把首末平方对应的正负两种中间项都列出 | 第8题给4y²+my+9为完全平方，第9题由相邻正整数构造三项和，要求从若干等式归纳结论并证明。第7题是整除性，已有独立题。 |
+| 习题《习题17.2》[第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/139.jpg) | 把相邻整数的乘积作为整体辨认完全平方 | 第8题给4y²+my+9为完全平方，第9题由相邻正整数构造三项和，要求从若干等式归纳结论并证明。第7题是整除性，已有独立题。 |
+
+第 87 页的严格比较以折点在边的内部为条件。第 132 页反求缺项的活动保留第 131 页原有题组，两页可分别进入。
 
 ## 第十三章 三角形
 

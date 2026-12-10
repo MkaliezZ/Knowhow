@@ -7700,14 +7700,15 @@
       "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（3）代数式⑥ · 印刷第55页",
       "outcome": "从代数展开和图形面积理解平方差及和、差的完全平方公式，用公式计算和说明结果。",
       "topics": [
-        "math.quadratic-binomial-square-cross",
-        "math.derive-difference-of-squares-by-rearranging-nonoverlapping-areas",
         "math.apply-product-formulas-for-near-round-number-arithmetic",
+        "math.complete-a-square-of-an-adjacent-integer-product-using-the-unit-gap",
+        "math.derive-difference-of-squares-by-rearranging-nonoverlapping-areas",
+        "math.determine-missing-coefficient-or-constant-for-a-perfect-square",
         "math.insert-parentheses-with-signed-groups-before-using-product-formula",
         "math.model-maximum-product-at-equal-parts-with-a-fixed-sum",
-        "math.determine-missing-coefficient-or-constant-for-a-perfect-square",
-        "math.use-a-nonnegative-square-to-prove-a-bound-and-equality-case",
-        "math.preserve-the-double-cross-term-in-squares-of-radical-binomial-sums"
+        "math.preserve-the-double-cross-term-in-squares-of-radical-binomial-sums",
+        "math.quadratic-binomial-square-cross",
+        "math.use-a-nonnegative-square-to-prove-a-bound-and-equality-case"
       ],
       "questions": [
         "math.quadratic-binomial-square-cross.q1",
@@ -7729,7 +7730,11 @@
         "math.preserve-the-double-cross-term-in-squares-of-radical-binomial-sums.q1",
         "math.preserve-the-double-cross-term-in-squares-of-radical-binomial-sums.q2",
         "math.preserve-the-double-cross-term-in-squares-of-radical-binomial-sums.q3",
-        "math.preserve-the-double-cross-term-in-squares-of-radical-binomial-sums.q4"
+        "math.preserve-the-double-cross-term-in-squares-of-radical-binomial-sums.q4",
+        "math.determine-missing-coefficient-or-constant-for-a-perfect-square.pep8u-feature-p132-basic",
+        "math.determine-missing-coefficient-or-constant-for-a-perfect-square.pep8u-feature-p132-transfer",
+        "math.complete-a-square-of-an-adjacent-integer-product-using-the-unit-gap.pep8u-feature-p132-basic",
+        "math.complete-a-square-of-an-adjacent-integer-product-using-the-unit-gap.pep8u-feature-p132-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9464,17 +9469,21 @@
       "outcome": "从同位角判据出发，推导以相等的内错角或互补的同旁内角判定平行的方法。",
       "topics": [
         "math.derive-parallel-angle-relations-by-local-pair-substitution",
-        "math.parallel-criteria-angle-evidence-implies-lines"
+        "math.parallel-criteria-angle-evidence-implies-lines",
+        "math.use-the-sum-of-interior-angles-to-locate-the-intersection-side-of-a-transversal"
       ],
       "questions": [
         "math.derive-parallel-angle-relations-by-local-pair-substitution.q1",
         "math.derive-parallel-angle-relations-by-local-pair-substitution.q2",
         "math.derive-parallel-angle-relations-by-local-pair-substitution.q4",
         "math.parallel-criteria-angle-evidence-implies-lines.q2",
-        "math.parallel-criteria-angle-evidence-implies-lines.q4"
+        "math.parallel-criteria-angle-evidence-implies-lines.q4",
+        "math.use-the-sum-of-interior-angles-to-locate-the-intersection-side-of-a-transversal.pep8u-feature-p55-basic",
+        "math.use-the-sum-of-interior-angles-to-locate-the-intersection-side-of-a-transversal.pep8u-feature-p55-transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -9602,12 +9611,13 @@
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（3）三角形② · 印刷第64页",
       "outcome": "证明三角形内角和定理，运用一个外角等于与它不相邻的两个内角之和的推论。",
       "topics": [
-        "math.triangle-angle-sum-prove-by-parallel-through-vertex",
-        "math.triangle-exterior-remote-angles",
-        "math.triangle-interior-angle-constraints-use-sum-and-positive-check",
         "math.angles-at-intersection-of-two-interior-triangle-bisectors",
         "math.convert-forward-and-reverse-bearings-to-the-interior-angles-of-a-survey-triangle",
-        "math.recover-the-five-tip-angle-sum-of-an-irregular-pentagram"
+        "math.prove-a-strict-opposite-angle-comparison-with-a-reflected-angle-and-an-exterior-angle",
+        "math.recover-the-five-tip-angle-sum-of-an-irregular-pentagram",
+        "math.triangle-angle-sum-prove-by-parallel-through-vertex",
+        "math.triangle-exterior-remote-angles",
+        "math.triangle-interior-angle-constraints-use-sum-and-positive-check"
       ],
       "questions": [
         "math.triangle-angle-sum-prove-by-parallel-through-vertex.q1",
@@ -9627,7 +9637,9 @@
         "math.convert-forward-and-reverse-bearings-to-the-interior-angles-of-a-survey-triangle.pep-eight-upper-p17-basic",
         "math.convert-forward-and-reverse-bearings-to-the-interior-angles-of-a-survey-triangle.pep-eight-upper-p17-transfer",
         "math.recover-the-five-tip-angle-sum-of-an-irregular-pentagram.pep-eight-upper-p22-basic",
-        "math.recover-the-five-tip-angle-sum-of-an-irregular-pentagram.pep-eight-upper-p22-transfer"
+        "math.recover-the-five-tip-angle-sum-of-an-irregular-pentagram.pep-eight-upper-p22-transfer",
+        "math.prove-a-strict-opposite-angle-comparison-with-a-reflected-angle-and-an-exterior-angle.pep8u-feature-p87-basic",
+        "math.prove-a-strict-opposite-angle-comparison-with-a-reflected-angle-and-an-exterior-angle.pep8u-feature-p87-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9729,16 +9741,20 @@
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（3）三角形⑥ · 印刷第64页",
       "outcome": "把两角与夹边对应相等作为判定三角形全等的基本事实。",
       "topics": [
+        "math.locate-a-moving-ray-point-from-the-order-of-base-end-angles",
         "math.prove-congruence-by-asa-with-included-side"
       ],
       "questions": [
         "math.prove-congruence-by-asa-with-included-side.q1",
         "math.prove-congruence-by-asa-with-included-side.q3",
         "math.prove-congruence-by-asa-with-included-side.q2",
-        "math.prove-congruence-by-asa-with-included-side.q4"
+        "math.prove-congruence-by-asa-with-included-side.q4",
+        "math.locate-a-moving-ray-point-from-the-order-of-base-end-angles.pep8u-feature-p47-basic",
+        "math.locate-a-moving-ray-point-from-the-order-of-base-end-angles.pep8u-feature-p47-transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -10852,7 +10868,9 @@
         "math.proposition-truth-value-distinguish-definition-and-theorem.q1",
         "math.proposition-truth-value-distinguish-definition-and-theorem.q3",
         "math.proposition-truth-value-distinguish-definition-and-theorem.q4",
-        "math.proposition-truth-value-distinguish-definition-and-theorem.q2"
+        "math.proposition-truth-value-distinguish-definition-and-theorem.q2",
+        "math.proposition-truth-value-distinguish-definition-and-theorem.pep8u-feature-p54-basic",
+        "math.proposition-truth-value-distinguish-definition-and-theorem.pep8u-feature-p54-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -10886,7 +10904,9 @@
         "math.geometry-direct-proof-chain-check-known-and-conclusion.q4",
         "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof.q1",
         "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof.q3",
-        "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof.q4"
+        "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof.q4",
+        "math.geometry-direct-proof-chain-check-known-and-conclusion.pep8u-feature-p18-basic",
+        "math.geometry-direct-proof-chain-check-known-and-conclusion.pep8u-feature-p18-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",

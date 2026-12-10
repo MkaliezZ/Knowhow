@@ -281,3 +281,16 @@
 | [第 200 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/207.jpg) | 为节能方案设同服务基准、量化指标和复测 | 结合本页的节能、项目，说明改造前后要满足同样需求，记录输入能量，并检查是否把用能移到其他时间或其他设备。 |
 
 国家平台书影的文件序号比本册印刷页码大 7。题干单列的数据和场景均按题给条件解释。
+
+## 电磁波与通信原页练习
+
+六项练习用射电天文、广播接收、直线路径和光纤类比区分不同场景下的物理证据。第181页的两题分别按赫和米输入数值。第183和184页用题给模型判断能否通过中继或覆盖区传送。
+
+| 印刷页 | 学生活动 |
+| --- | --- |
+| [第178页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/185.jpg) | 区分射电观测和主动通信的信号方向 |
+| [第180页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/187.jpg) | 分开选择电台与恢复声音 |
+| [第181页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/188.jpg) | 在同一广播材料里用正确的频率作计算 |
+| [第183页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/190.jpg) | 逐段检查中继是否能补足直视路径 |
+| [第184页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/191.jpg) | 分开相对地面不动和覆盖范围 |
+| [第185页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/192.jpg) | 说清光沿弯曲路径传播的类比范围 |

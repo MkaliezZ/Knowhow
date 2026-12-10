@@ -2,7 +2,7 @@
 
 本表核对国家中小学智慧教育平台的人教版学生用书。每条保存印刷页码和原页链接，图片编号为印刷页加 7。诊断题按 2025 年修订版普通高中英语课标登记。
 
-原有四册对照表合计 356 处，关联 77 个知识点、373 道去重诊断题。选必二另列9项同页选练，四册表内现有365处。每处有基础题与迁移题。动词附录逐册核对 114、121、124、129 个原形，合计 129 个不同动词。所缺词形与变体用新的语境题补齐。
+原有四册对照表合计 356 处，关联 77 个知识点、373 道去重诊断题。选必二另列第一、二、四单元共28项同页选练，四册导读共384处。每处有基础题与迁移题。动词附录逐册核对 114、121、124、129 个原形，合计 129 个不同动词。所缺词形与变体用新的语境题补齐。
 
 学习页选择英语、人教版高中英语（2019年版）和册次。沿用已有年级定位，前三册在十一年级，第四册在十二年级。视频、口头表达、合作项目和独立成稿另按右栏留作品或观察记录。
 
@@ -165,7 +165,7 @@
 
 ## 选择性必修第二册
 
-原有89处栏目关联33个知识点及211道去重诊断题。加上第一单元9项、第二单元9项原页选练，本册导读共107处。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978066.shtml)
+原有89处栏目关联33个知识点及211道去重诊断题。加上第一单元9项、第二单元9项、第四单元10项原页选练，本册导读共117处。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978066.shtml)
 
 ### Unit 1 Science and Scientists
 
@@ -253,15 +253,34 @@
 
 | 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
 | --- | --- | --- | --- |
-| 单元导入 · 路线和时刻 | 区分所经站点、进入时区和用时。 | — | [第 37 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/44.jpg) |
+| 单元导入 · 路线和时刻 | 从雪山、铁路照片讨论可能的地点、季节与旅行见闻；时差题另需给出数据。 | — | [第 37 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/44.jpg) |
 | Reading and Thinking · 加拿大铁路旅行 | 用行程图、时间和连接语确认地点与经历的顺序。 | — | [第 38 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/45.jpg) |
 | Learning About Language · 路程中的搭配 | 按客观情况选择表示旅程、景物和观察的搭配。 | — | [第 40 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/47.jpg) |
 | Learning About Language · 过去分词和 -ing | 用动作实施者及先后关系区别两类分词。 | — | [第 41 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/48.jpg) |
 | Using Language · 旅途见闻与交谈 | 按说话人实际经历核对地点、时间和改线后的安排。 | — | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/49.jpg) |
 | Using Language · 旅行邮件 | 把路线、最初印象和后来的信息按观察位置组织。 | 给读者写一封独立旅行邮件，保留所见与转述的区别。 | [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/51.jpg) |
 | Assessing Your Progress · 旅途词形 | 根据句法和表达目的选动词、分词或其它词形。 | — | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/53.jpg) |
-| Project · 设计长线旅行 | 根据地图、日程、时区和实际可达条件调整计划。 | 请另一组用路线卡核对两个换乘条件。 | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/54.jpg) |
+| Project · 设计长线旅行 | 根据示例的起止地、预计时长、里程和装备要求讨论路线与准备。 | 请另一组用路线卡核对两个换乘条件。 | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/54.jpg) |
 | Video Time · 魁北克见闻 | 比较旅行者初印象和之后看到的实际材料。 | — | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/55.jpg) |
+
+#### 第四单元和 Workbook 的同页选练
+
+第四单元正文为印刷第37–48页，Workbook 为第82–88页。下列10项采用8处正文或练习册书页，每项各含基础和迁移一题。三项分词语法沿用原有迁移题，其余17题为原创。原课栏目仍可选择。
+
+| 印刷页 | 栏目 | 同页选练 |
+| ---: | --- | --- |
+| [第38页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/45.jpg) | Reading and Thinking · 加拿大铁路旅行 | 用两句的事实关系解释衔接语。阅读提示分类介绍添加、对照、原因和结果；正文把温哥华首日下雨和如愿乘船并置，又补充沿途看到的动物。 |
+| [第41页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/48.jpg) | Learning About Language · 过去分词和 -ing | 区分旅人的感受和句首给出的情境。Discover useful structures 要求对照 -ed/-ing 填空，既以系动词后的形式说明旅人的感受，又示范把 when 从句改成过去分词结构。 |
+| [第41页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/48.jpg) | Learning About Language · 过去分词和 -ing | 区分令人感兴趣的景物、人的感受和进行中的动作。第1、2题把产生感受的事物与体验者配对；第2题还出现修饰 things 的形式、系动词后描述旅程的形式和叙述天气的进行时。 |
+| [第44页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/51.jpg) | Using Language · 旅行邮件 | 在同一句中找出观察者和被观察到的动作。多伦多段落用句首 Standing 交代旅行者的观察位置；see 后由 misty clouds 与 rising 组成所见的进行中景象。后文还有 heard people talking。 |
+| [第44页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/51.jpg) | Using Language · 旅行邮件 | 将蒙特利尔的现场观察和当地人的说法分别署明。文中写两位旅人在车站听见法语、看见法语标牌，又引述 Jean-Philippe 对当地语言和文化的介绍。 |
+| [第45页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/52.jpg) | Using Language · 旅行邮件 | 用路线图和动词分清到过与正前往的地点。末段写列车正沿圣劳伦斯河向东行驶，并提到哈利法克斯这个方向上的目的地；第2、3题要求在加拿大图上作行程笔记，依据地图和笔记写邮件。 |
+| [第82页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/89.jpg) | Unit 4 Journey Across a Vast Land · Using Words and Expressions | 用拼写构成和句中位置辨合成与转类。Workbook 第3题要求把词分入 compounding、derivation、conversion 三类，以 alongside、duration 和既可作名词又可作动词的 bend 分别举例。 |
+| [第83页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/90.jpg) | Unit 4 Journey Across a Vast Land · Using Structures | 核查广告里的房型和观看条件。第3题给出旅行短篇征文的奖品广告：Falls View 房可由客房看瀑布，River View 或普通房住客另有14楼观景室。此活动取广告的条件信息。 |
+| [第86页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/93.jpg) | Unit 4 Journey Across a Vast Land · Reading and Writing · 旅行人物记录 | 区分现代作者在洞中的亲历和对徐霞客的想象。作者叙述自己与同伴在洞中玩泥，继而设问徐霞客当年是否也这样做；第3题第5小问要求判断是否同意作者的猜想并给理由。 |
+| [第87页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/94.jpg) | Unit 4 Journey Across a Vast Land · Expanding Your World · 历史旅行经历 | 把作家在北方的见闻、现实原型和虚构的巴克分开。Journeys by Dog Sled 写 Jack London 在北方见到雪橇犬，又写朋友的一只混种狗给小说主角带来灵感，接下来引入小说中的 Buck。 |
+
+第41页的语法任务可核对状态表语和句首情境，也可区分事物性质、人的感受与进行中的动作。第44页的观察者与云的动作支持感知结构。第45页按底图和文章描路线，图上没有可用比例尺。第39页写一处到站时刻，第47页长线项目给预计时长和里程，跨时区对照仍需另备日程。三项跨学段复习沿用英语知识点的建议年级，教材入口为高二。学生的独立旅行邮件、地图描线与口头表达可在课堂看原作。
 
 ### Unit 5 First Aid
 

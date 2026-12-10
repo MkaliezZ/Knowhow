@@ -1,5 +1,7 @@
 # 英语课标和教材的逐项核对
 
+人教高中英语选必二第四单元的8个印刷页增加10项活动。第41、44页支持三项分词语法，工作手册第86页可区别现代游记作者亲历与对徐霞客行迹的推想。本册68个登记点中已有61个可按原页选练。 [第四单元和 Workbook 原页](../textbooks/english-senior-pep-selective.md#第四单元和-workbook-的同页选练)
+
 人教高中英语选必二第一单元增加9项正文与 Workbook 原页活动。第7页可听两段原创短讲，辨出演示如何支持主张。第一单元正文第1–12页和 Workbook 第61–67页均有选练，本册共有51/61个登记点可以按本书原页选练。 [第一单元选练](../textbooks/english-senior-pep-selective.md#unit-1-science-and-scientists)
 
 人教高中英语选择性必修第二册 Unit 2 可从正文及 Workbook 的7个印刷页选9项练习。听辨访谈场合、辨认改述与例证、按来信需求回信分别接入高中理解、语篇与语用条款。转述特殊疑问、陈述与待确认问题、解释文化专名及因果连接等沿用原有义教知识点，在高二分册复习。 [第二单元原页活动](../textbooks/english-senior-pep-selective.md#正文与-workbook-同页选练)
