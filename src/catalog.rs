@@ -4774,6 +4774,7 @@ mod tests {
         let sample = "https://www.easethework.com/book/RJG9Xbook.html";
         let mut scopes = BTreeMap::new();
         let mut recordings = BTreeSet::new();
+        let mut printed_aliases = BTreeSet::new();
         let mut new_pairs = 0;
         for topic in graph.topics.values() {
             for scope in &topic.editions {
@@ -4786,7 +4787,48 @@ mod tests {
                 assert_eq!(scope.reader.as_deref(), Some(sample));
                 let chapter = scope.chapter.as_deref().unwrap();
                 let reference = scope.reference.as_deref().unwrap();
-                let anchor = reference.strip_prefix(sample).unwrap();
+                let Some(anchor) = reference.strip_prefix(sample) else {
+                    let (original_chapter, printed_page) =
+                        chapter.rsplit_once(" · 同版印刷第").unwrap();
+                    let printed_page = printed_page
+                        .strip_suffix('页')
+                        .unwrap()
+                        .parse::<u8>()
+                        .unwrap();
+                    assert!(printed_aliases.insert(chapter));
+                    let original = topic
+                        .editions
+                        .iter()
+                        .find(|record| {
+                            record.name == scope.name
+                                && record.volume == scope.volume
+                                && record.grade == scope.grade
+                                && record.chapter.as_deref() == Some(original_chapter)
+                                && record.reference.as_deref().is_some_and(|url| {
+                                    url.strip_prefix(sample)
+                                        .is_some_and(|anchor| anchor.starts_with("#u"))
+                                })
+                        })
+                        .expect("印刷页别名须保留同章转录记录");
+                    let printed = topic
+                        .editions
+                        .iter()
+                        .find(|record| {
+                            record.name == "人教版初中英语（新教材）"
+                                && record.volume == scope.volume
+                                && record.grade == scope.grade
+                                && record.chapter.as_deref() == Some(original_chapter)
+                                && record.reference.as_deref() == Some(reference)
+                                && record
+                                    .location
+                                    .starts_with(&format!("印刷第 {printed_page} 页"))
+                        })
+                        .expect("转录别名须对应同一正式书页");
+                    assert_eq!(scope.diagnostic_questions, original.diagnostic_questions);
+                    assert_eq!(scope.diagnostic_questions, printed.diagnostic_questions);
+                    assert!(scope.has_page_reference());
+                    continue;
+                };
                 assert!(anchor.starts_with("#u"));
                 assert!(scopes.insert(chapter, anchor).is_none());
                 let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
@@ -4806,7 +4848,13 @@ mod tests {
                 }
             }
         }
-        assert!(scopes.len() >= 106);
+        assert_eq!(scopes.len(), 106);
+        assert_eq!(printed_aliases.len(), 20);
+        assert!(
+            printed_aliases
+                .iter()
+                .all(|chapter| !scopes.contains_key(chapter))
+        );
         assert_eq!(scopes["Unit 3 · Writing · 为作品写有依据的图注"], "#u3-s20");
         assert_eq!(
             scopes["Unit 3 · Writing 3a–3c · 用时间线和资料卡写艺术家简介"],
@@ -4914,7 +4962,7 @@ mod tests {
                 (("Drama 2", "Act 3 Scene 2"), 72),
             ])
         );
-        assert_eq!(printed, 132);
+        assert_eq!(printed, 134);
         assert_eq!(supplemental, 16);
         assert_eq!(
             supplemental_pages,

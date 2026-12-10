@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,464 个知识点和发展目标，以及 132,835 道诊断题。34,448 条关系包含 29,087 条学科内关系和 5,361 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,430 个在库知识点中，8,428 个已有同页基础题和迁移题。其余八门普通学科另有 963 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,143 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,464 个知识点和发展目标，以及 132,849 道诊断题。34,453 条关系包含 29,089 条学科内关系和 5,364 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,430 个在库知识点中，8,428 个已有同页基础题和迁移题。其余八门普通学科另有 963 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,143 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、生物、历史和地理补齐 33 处已登记册次缺口。人教八上英语新增聚会讨论，九下新增习俗与传说、直接引语两项读写练习。九下公开转录的 20 组原题接入经核对的同版书影。北师大八上生物补齐呼吸健康和鸟类发育两项，高中生物补入生态监测与地方选修资料，高中历史可用口述资料核对访问、署名和保存记录，地理可按联合国贸发会议报告区分贸易份额和金额。新增 16 项独立活动、14 道题、2 条同科关系和 3 条跨科关系。 [人教英语八上](content/textbooks/english-junior-pep-grade8-upper.md) · [人教英语九下](content/textbooks/english-junior-pep-grade9-lower.md) · [九下转录选练](content/textbooks/english-junior-pep-grade9-lower-sample.md) · [生物原页与课标](content/standards/biology.md#北师大八上与高中保护资料选练) · [口述历史](content/textbooks/history-source-reading-steel-cooperation-and-records.md) · [国际贸易统计](content/standards/geography.md#联合国贸发会议贸易统计资料)
 
 九上数学、七下语文和九下化学新增 16 项原页选练。人教九上数学《二次函数》新增 7 项，可练按两段销量规则比较定价、依据球路所在分支选根。统编七下语文新增 6 项，涵盖写作中的印象转变、照片背景和《骆驼祥子》的圈点与读书笔记。人教九下化学新增 3 项，涵盖去除水分后重算组成、用化学式求元素质量分数和比较材料年产量。新增 10 个知识点、26 道题和 12 条关系，其中 3 条跨科。 [九上数学](content/textbooks/math-junior-pep-nine-upper.md) · [七下语文](content/textbooks/chinese-junior-pep-grade7-lower.md) · [九下化学](content/textbooks/chemistry-junior-pep-nine-lower.md)
 

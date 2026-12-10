@@ -262,3 +262,16 @@ hCG 是一种人体激素。两页审评摘要都是课堂补充资料，供学�
 ## 高中配套阅读：用遗传学词条判读图表
 
 美国国家人类基因组研究所（NHGRI）的公众词典用一个个体内可辨认的两种表现说明共显性（第4页），用受精卵的个数区分两类双生（第13页）。第19页的两个词条分别讨论系谱和多基因性状。学生从虚构家系中分别统计已知和未知观察，再用第20页的先证者词条判断箭头指向谁。第21页安排一组来源图阅读，分别核对图中材料的出处和有关性状表现的证据。这六组练习均可按英文词头进入。 [NHGRI 公众遗传学词典](https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf)
+
+## 北师大八上与高中保护资料选练
+
+北师大版八上按第41、73页增加呼吸健康示意和鸟类发育记录。高中按地方选修建议的第40、43、48页增加景观、受胁物种保护和生态安全选练，并接入世界自然保护联盟指南第34页的廊道监测。高中课标所列三项为基于模块建议设计的原创延伸，课堂调查数据为题设。
+
+| 原页 | 选练 |
+| --- | --- |
+| [第 41 页](https://jks-ai.bdfz.net/pdf/4ed36fa7-9b13-4d7c-bb68-fcb5cb02a98c#page=46) | 用纸面空气流向图区分传播范围和暴露证据 |
+| [第 73 页](https://jks-ai.bdfz.net/pdf/4ed36fa7-9b13-4d7c-bb68-fcb5cb02a98c#page=78) | 按产卵、孵出和育雏分栏记录 |
+| [第 48 页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=51) | 用同口径的偏离幅度和恢复用时比较两处生境 |
+| [第 40 页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=43) | 评估校园绿带的空间连接与实测通行 |
+| [第 43 页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=46) | 用跨时点种群记录核对具体保护目标 |
+| [第 34 页](https://ger.org.au/wp-content/uploads/2020/08/IUCN-Guidelines-for-conserving-connectivity.pdf#page=50) | 按监测目标区分栖息地资料和穿行记录 |

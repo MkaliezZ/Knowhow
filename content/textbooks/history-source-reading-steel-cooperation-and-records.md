@@ -10,3 +10,17 @@
 | 口述历史协会（选修方法读物） · [第 5 页](https://oralhistory.org/wp-content/uploads/2025/12/2025-OHA-PrinciplesBP_Best-Practices.pdf#page=5) | 用外部材料和追问核对回忆的日期 | 指南第5页要求用追问澄清陈述。第3页建议在访谈前查人物和历史背景。题组用独立时间锚点帮助核查，同时保留原有讲述。 |
 
 数学课用相同年份和口径比较数据的做法，可用于历史课核对工业资料。照片练习也可与证据矩阵结合，记录每张照片能支持的细节。
+
+## 口述史访谈与存档的原页选练
+
+高中历史选修可从两份口述历史协会读物进入五组练习。访谈指南采用协会当前提供的2025年独立分册，已有第5页选练继续可用。存档手册采用协会所附2019年完整版；两个读物各按自身页码定位。
+
+| 读物与原页 | 学习任务 |
+| --- | --- |
+| [口述史访谈指南第 4 页](https://oralhistory.org/wp-content/uploads/2025/12/2025-OHA-PrinciplesBP_Best-Practices.pdf#page=4) | 为两个讲述版本分别建立场合记录 |
+| [口述史访谈指南第 7 页](https://oralhistory.org/wp-content/uploads/2025/12/2025-OHA-PrinciplesBP_Best-Practices.pdf#page=7) | 在比较讲述时保留视角，为事实判断另找佐证 |
+| [口述史访谈指南第 6 页](https://oralhistory.org/wp-content/uploads/2025/12/2025-OHA-PrinciplesBP_Best-Practices.pdf#page=6) | 用带时码的索引连回原录音 |
+| [口述史存档手册第 5 页](https://oralhistory.org/wp-content/uploads/2019/11/OHA-Archives-Principles-and-Best-Practices-Complete-Manual.pdf#page=5) | 为衍生副本记录生成过程与原件关系 |
+| [口述史存档手册第 10 页](https://oralhistory.org/wp-content/uploads/2019/11/OHA-Archives-Principles-and-Best-Practices-Complete-Manual.pdf#page=10) | 用原录音校对转写，标明听辨差异 |
+
+同一传说的不同录音应保留各自的讲述场合。若要据此判断迁居发生的年份，还需与独立史料相核。录音原件、播放副本和转写稿应能相互定位，方便读者核查剪辑、异听及日期。 [协会访谈指南](https://oralhistory.org/best-practices/) · [协会存档手册](https://oralhistory.org/archives-principles-and-best-practices-complete-manual/)

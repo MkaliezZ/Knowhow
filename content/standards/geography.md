@@ -173,3 +173,7 @@ Webb《海洋学导论》作为高三拓展读物，8 个登记点现均可在�
 | 安大略省开放教育资源库（开放教材），《Fundamentals of Operations Management》。[印刷第 117 页，第 4.9 节流程瓶颈](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2312/2/Fundamentals-of-Operations-Management-1724770083.pdf#page=133) | 按各工序单位时间产能判断扩建后新的限制环节。 |
 
 地表水题按公报图 2-1 区分断面数和占比。2025 年实际监测 3,634 个断面，其中 Ⅰ—Ⅲ 类占 91.4%，较上年上升 1.0 个百分点。水资源用量题依据《人民日报海外版》所载新华社报道。流域碳资料取自美国西部区域研究，河界题考查 1884 年美墨公约的条文，南非机构所在地按 2015/16 年版手册阅读。
+
+## 联合国贸发会议贸易统计资料
+
+《2025年国际贸易主要统计与趋势》有两项同页选练。第3页区分货物与服务贸易额及其增速。第24页读贸易伙伴的份额变化，练习用题设总额换算贸易金额，并判断图表能否支持有关实物量的结论。 [报告第3页](https://unctad.org/system/files/official-document/ditctab2026d1_en.pdf#page=13) · [报告第24页](https://unctad.org/system/files/official-document/ditctab2026d1_en.pdf#page=34)

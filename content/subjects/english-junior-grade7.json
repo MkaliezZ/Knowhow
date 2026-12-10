@@ -140750,6 +140750,21 @@
             "english.punctuate-short-direct-speech-with-speaker-tag.shanghai54-g7-lower-reference-glossary-direct-speech-basic",
             "english.punctuate-short-direct-speech-with-speaker-tag.shanghai54-g7-lower-reference-glossary-direct-speech-transfer"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "Reading Plus · Unit 2",
+          "chapter": "Reading Plus · Unit 2 Into the Unknown · 用引号和提示语标清哪部分是直接引语",
+          "location": "印刷第 53 页 · 亚特兰蒂斯段中一位教授的原话有起止引号，said a professor放在引号外。练习用自编故事中的短句检验相同的标点和归属。",
+          "reference": "https://q8.itc.cn/q_70/images01/20261020/a670b6de9ade417b94838a6ad0742a76.jpeg",
+          "reader": "https://www.sohu.com/a/1090222739_122740674",
+          "diagnostic_questions": [
+            "english.punctuate-short-direct-speech-with-speaker-tag.r84-pep9l-p53-basic",
+            "english.punctuate-short-direct-speech-with-speaker-tag.q3"
+          ]
         }
       ]
     },
@@ -516744,6 +516759,21 @@
       "feedback": "结尾让物主检查已出现的把手标记，说明怎样识别替换物，也保留了班级演出和借还的经过。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "english.punctuate-short-direct-speech-with-speaker-tag.r84-pep9l-p53-basic",
+      "topic": "english.punctuate-short-direct-speech-with-speaker-tag",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "The textbook places a speaker tag after a quotation. A guide’s exact words in a class story are “We have one clue.” Which line uses that pattern correctly?",
+      "options": [
+        "“We have one clue, said the guide.”",
+        "We have one clue, “said the guide.”",
+        "“We have one clue,” said the guide."
+      ],
+      "correct": 2,
+      "hint": "Keep the words spoken inside the quotation marks and place the speaker tag after them.",
+      "feedback": "The guide says only “We have one clue”. The comma ends the quoted statement before the tag."
     }
   ]
 }
