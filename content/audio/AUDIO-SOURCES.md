@@ -4162,3 +4162,12 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | [english-pep3-morals-p14-transfer.wav](english-pep3-morals-p14-transfer.wav) | A — I gave the visitors my word that I would guide them at noon. The choir needs me to lead rehearsal then, too. / B — Maybe Sam can cover rehearsal. Ask him first, before you tell the visitors you are free. |
 | [english-pep3-morals-p19-basic.wav](english-pep3-morals-p19-basic.wav) | A — Omar lent Marta a raincoat on Monday. She returned it on Tuesday and thanked him. Later she saw an art pupil struggling in the rain and helped him carry his drawings indoors. |
 | [english-pep3-morals-p19-transfer.wav](english-pep3-morals-p19-transfer.wav) | B — Jo lent Lena a folder for the exhibition. Lena returned it after lunch. Then another exhibitor ran out of paper, so Lena shared her spare sheets with him. |
+
+## 人教版高中英语选择性必修第二册 Unit 2 访谈场景
+
+第18页的听力提示要求借助谈话场合辨认说话人、地点及主题。以下台词由项目另写并使用 Microsoft Zira Desktop 合成。
+
+| 录音 | 人物对话 |
+| --- | --- |
+| [第18页基础](english-peps2-bridging-p18-basic.wav) | A — Good morning, listeners. We are back in our school radio studio. Where did your class go yesterday? B — We visited the museum gallery. Our school bus took us there after lunch. |
+| [第18页迁移](english-peps2-bridging-p18-transfer.wav) | A — Here at the welcome desk, may I see your registration card? B — Certainly. Is the library tour today? A — No, that is tomorrow. Pick up your badge here now, and meet us at the library in the morning. |

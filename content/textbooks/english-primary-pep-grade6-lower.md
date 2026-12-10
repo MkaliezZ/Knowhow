@@ -1,5 +1,7 @@
 # 人教版 PEP 小学英语六年级下册公开书影对照
 
+本册现登记34个知识点，13个已有本版同页基础题和迁移题。其余21个中，12个只查到目录、6个仅见出版社配套项目，1个兼有目录与项目，另2个的单元开篇页可见，但没有呈现所需的冲突故事或感谢短笺。2024年审定本的正文书影可逐页核对第2–7页。2026年12月10日复核国家平台的四份目录分片，吴欣主编人教六下唯一匹配条目的原封面标注2013年审定。 [新版书影](https://www.yeyulingfeng.com/a/1392731.html) · [国家平台同名旧版封面](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1417c7bc-52d9-4c4d-92fd-796a92a6d275.t/zh-CN/1772437794166/transcode/image/1.jpg)
+
 人民教育出版社、课程教材研究所编著。封面标记 2024 年审定，目录确认四个教学单元和总复习。公开书影可核对第一单元第 2–7 页。2026 年 12 月 9 日复查国家平台目录版本 493379552 的四份清单，按人教版（吴欣主编）、小学英语、六年级下册筛得一册，封面标记为 2013 年审定。新版第 8–13 页仍待取得可核对的书影。本册题目依据 2025 年修订义教英语课标设计，题干、情境和配音均由 Knowhow 独立编写。
 [新版封面](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252319780.webp) · [新版目录](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252335073.webp) · [公开书影](https://www.yeyulingfeng.com/a/1392731.html) · [国家平台目录版本清单](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json) · [国家平台旧版条目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1417c7bc-52d9-4c4d-92fd-796a92a6d275&catalogType=tchMaterial&subCatalog=dzjc)
 

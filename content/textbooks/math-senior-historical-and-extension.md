@@ -1,5 +1,7 @@
 # 高中数学教材原页与选修拓展
 
+人教A版历史选修4-2的11项原页练习另列，涵盖第一讲各栏目和第二讲复合变换的开头。 [矩阵与变换](math-senior-pep-a-matrices-and-transformations.md)
+
 本页新增的 43 项活动可从 22 个教材或专题入口进入，涉及 21 种书或资料。每项都能从同一页练一道基础题和一道迁移题。链接直接打开原页，表中使用印刷页码。另可选练下方历次登记的人教 A 版《选修2-2》、OpenStax《Calculus Volume 1》和佐治亚理工学院《Interactive Linear Algebra》。
 
 ## 现行高中教材

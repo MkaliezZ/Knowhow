@@ -2,11 +2,13 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,221 个知识点和发展目标，以及 131,516 道诊断题。33,990 条关系中有 5,236 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,186 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,193 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,116 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,259 个知识点和发展目标，以及 131,684 道诊断题。34,033 条关系中有 5,238 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,224 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 2 个待配。其余八门普通学科另有 1,167 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,121 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
 
-三册教材新增52项原页选练。统编语文三年级下册补入12项，原来缺本册题组的4个知识点均已配齐。人教八上物理2012年审定本新增31项，覆盖六章26个编号小节和第五章小结。人教历史选修6《实验化学》新增9项，学生可从教材数据判断平行测量的差异和计算结果。 [统编三下语文](content/textbooks/chinese-primary-pep-grade3-lower.md) · [人教八上物理2012年审定本](content/textbooks/physics-junior-pep-eight-upper-2012.md) · [人教历史选修6《实验化学》](content/textbooks/chemistry-senior-pep-experimental-chemistry.md)
+七科新增84项原页选练。高中英语选必二增加9项日记、访谈与写作等练习，数学旧版选修《矩阵与变换》增加11项。高中地理用15项活动覆盖自然保护区单元的两个主题、复习和研学。六上道德与法治有8项，七上历史第一单元有8项。沪教田径教师用书增加27项资料判读，动作与体能由教师现场评价。高中生物的6项活动使用公开科学词典。 [人教高中英语选必二](content/textbooks/english-senior-pep-selective.md) · [人教A版《矩阵与变换》](content/textbooks/math-senior-pep-a-matrices-and-transformations.md) · [中图中华地图版《资源、环境与国家安全》](content/textbooks/geography-senior-zhongtu-zhonghua-reserves.md) · [统编六上道德与法治](content/textbooks/civics-grade6.md) · [统编七上历史](content/textbooks/history-junior.md) · [沪教田径教师用书](content/textbooks/physical-education-shanghai-athletics.md) · [生物配套科学词典](content/standards/biology.md)
 
-上一批六科新增78项教材原页选练。高中英语必修三用9项活动练习听辨、人物传记和短评，冀教四上数学用8项活动比较尺制和量器。七上生物有10项图表判读，浙教八上科学有34项，28个原有科学知识点首次配齐同页题组。小学道德与法治四册补入10项，高中历史《经济与社会生活》补入7项交通史材料研读。 [人教高中英语必修三](content/textbooks/english-senior-pep-required.md) · [冀教四上数学](content/standards/math.md#冀教版四年级上册度量衡的故事) · [人教七上生物](content/textbooks/biology-junior-pep-seven-upper.md) · [浙教八上科学](content/textbooks/science-zhejiang-grade8-upper-practice.md) · [低年级道德与法治](content/textbooks/civics-grade1.md) · [高中历史《经济与社会生活》](content/textbooks/history-senior-economic-and-social-life.md)
+上一批三册教材新增52项原页选练。统编语文三年级下册补入12项，原来缺本册题组的4个知识点均已配齐。人教八上物理2012年审定本新增31项，覆盖六章26个编号小节和第五章小结。人教历史选修6《实验化学》新增9项，学生可从教材数据判断平行测量的差异和计算结果。 [统编三下语文](content/textbooks/chinese-primary-pep-grade3-lower.md) · [人教八上物理2012年审定本](content/textbooks/physics-junior-pep-eight-upper-2012.md) · [人教历史选修6《实验化学》](content/textbooks/chemistry-senior-pep-experimental-chemistry.md)
+
+此前六科新增78项教材原页选练。高中英语必修三用9项活动练习听辨、人物传记和短评，冀教四上数学用8项活动比较尺制和量器。七上生物有10项图表判读，浙教八上科学有34项，28个原有科学知识点首次配齐同页题组。小学道德与法治四册补入10项，高中历史《经济与社会生活》补入7项交通史材料研读。 [人教高中英语必修三](content/textbooks/english-senior-pep-required.md) · [冀教四上数学](content/standards/math.md#冀教版四年级上册度量衡的故事) · [人教七上生物](content/textbooks/biology-junior-pep-seven-upper.md) · [浙教八上科学](content/textbooks/science-zhejiang-grade8-upper-practice.md) · [低年级道德与法治](content/textbooks/civics-grade1.md) · [高中历史《经济与社会生活》](content/textbooks/history-senior-economic-and-social-life.md)
 
 此前六科新增31项教材原页选练。人教八上英语有 11 项，含辨认确认语气的两段原创录音。沪教四上数学用 5 项活动练习五种运算律，统编九上语文用 3 项活动细读文言文。粤教高中物理用 4 项活动区分位移与路程，苏教高中化学用 3 项活动分析析铜、腐蚀和反应速率，湘教高中地理用 5 项活动读矿区铁路图、碳排放资料和三条控制线。 [人教八上英语](content/textbooks/english-junior-pep-grade8-upper.md) · [沪教四上数学](content/standards/math.md) · [统编九上语文](content/textbooks/chinese-junior-pep-grade9-upper.md) · [苏教高中化学](content/textbooks/chemistry-senior-sujiao-reaction-principles.md) · [湘教高中地理](content/textbooks/geography-senior-hunan-resource-security.md) · [粤教高中物理](content/textbooks/physics-senior-guangdong-motion.md)
 
@@ -44,7 +46,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 综合实践活动的 37 个在库点现均有原页题组，教师可按任务查看需要收集的作品与观察记录。信息科技六年级《过程与控制》接入 34 课，高中思想政治补入 41 个练习入口，高中生物新增食品生产用水和废弃物台账判读。 [综合实践原页](content/textbooks/integrated-practice-guidance-page-practice.md) · [六年级信息科技](content/textbooks/information-technology-grade6-guide.md) · [高中思想政治](content/standards/politics.md) · [生物环境记录](content/standards/biology.md#发酵食品生产的环境记录) 物理六册索引的 267 条术语已核对正文首见页。 [物理术语与题组](content/textbooks/physics-senior-pep-index.md)
 
-地理 647 个在库知识点现均有同页题组。高中物理六册补入 14 项册末练习，高中生物补入 6 项资料阅读。信息科技三、五年级各 30 课可按原课名或具体学习任务进入。 [物理册末练习](content/textbooks/physics-senior-pep.md#册末课题研究与学生实验) · [地理观测](content/textbooks/geography-senior-observation-and-map-reading.md) · [生物资料](content/standards/biology.md) · [信息科技三年级](content/textbooks/information-technology-grade3-guide.md) · [信息科技五年级](content/textbooks/information-technology-grade5-guide.md)
+该批完成时，地理的647个在库知识点均已配齐同页题组。高中物理六册补入 14 项册末练习，高中生物补入 6 项资料阅读。信息科技三、五年级各 30 课可按原课名或具体学习任务进入。 [物理册末练习](content/textbooks/physics-senior-pep.md#册末课题研究与学生实验) · [地理观测](content/textbooks/geography-senior-observation-and-map-reading.md) · [生物资料](content/standards/biology.md) · [信息科技三年级](content/textbooks/information-technology-grade3-guide.md) · [信息科技五年级](content/textbooks/information-technology-grade5-guide.md)
 
 四年级信息科技可按现行教学指南《数据与编码》的 30 个编号课次选练。高中地理补齐了原有 13 个知识点的同页题组，涵盖自然地理、公共决策、巡天观测和地图判读。 [信息科技四年级](content/textbooks/information-technology-grade4-guide.md) · [自然地理与观测资料](content/textbooks/geography-senior-observation-and-map-reading.md) · [公共地理案例](content/textbooks/geography-senior-public-cases.md)
 
@@ -52,7 +54,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 小学科学一至六年级十二册的 191 课均可按原页选练，共 365 项课内活动。一、二年级另有 16 项单元回顾，列出需要教师观察或查看的学生作品。高中思想政治七册的 58 个编号课次已有原页练习，全套另含两项综合探究。 [小学科学分册索引](content/standards/science.md) · [高中思想政治七册](content/textbooks/politics-senior-pep.md) · [地理调查与资料判读](content/textbooks/geography-senior-surveys-and-environment.md)
 
-数学已有 2,477 个在库知识点可按原页选练。道德与法治新增 63 项初中单元和课后活动，语文九上当时新增 10 个议论文片段练习。地理三册历史选修可按节读图，另有 11 个知识点可从思想政治教材读国际经济材料。 [数学逐页索引](content/textbooks/math-senior-historical-and-extension.md) · [道德与法治六册](content/textbooks/civics-junior-unit-activities.md) · [语文九上](content/textbooks/chinese-junior-pep-grade9-upper.md#议论文写作的页内练习) · [地理逐页来源](content/textbooks/geography-senior-historical-electives.md)
+数学已有 2,487 个在库知识点可按原页选练。道德与法治新增 63 项初中单元和课后活动，语文九上当时新增 10 个议论文片段练习。地理三册历史选修可按节读图，另有 11 个知识点可从思想政治教材读国际经济材料。 [数学逐页索引](content/textbooks/math-senior-historical-and-extension.md) · [道德与法治六册](content/textbooks/civics-junior-unit-activities.md) · [语文九上](content/textbooks/chinese-junior-pep-grade9-upper.md#议论文写作的页内练习) · [地理逐页来源](content/textbooks/geography-senior-historical-electives.md)
 
 高中化学三个选修系列已有 92 个原页活动。地理《宇宙与地球》九节均可选练，数学历史选修《选修2-2》可按页练习求导、积分与做功，生物新增成品标签、校园调查和物种鉴定的资料题。 [化学](content/standards/chemistry-elective-series.md) · [地理](content/textbooks/geography-senior-historical-cosmos.md) · [数学](content/textbooks/math-senior-historical-and-extension.md) · [生物](content/textbooks/biology-senior-project-records.md)
 
@@ -394,6 +396,7 @@ Windows Codex 接手可从仓库根目录读取交接包，内含 Windows 运行
 cargo run --release --locked -- check
 cargo run --release --locked -- coverage --enforce
 cargo run --release --locked -- coverage --by-volume 数学
+cargo run --release --locked -- coverage --by-volume 体育与健康 6
 cargo run --release --locked -- serve knowhow.sqlite 8799
 ```
 
@@ -401,7 +404,9 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 核对逐页出处时，在命令输出或 `GET /api/coverage` 的 `subject_coverage` 中选择学科。每科的 `with_edition` 是有版本记录的知识点数，`with_page_reference` 是其中能定位到具体页的知识点数。同一知识点有多个页码仍只计一次。用 `topics - with_page_reference` 可算出该科在库知识点还缺多少逐页出处。
 
-`coverage --by-volume` 按库中登记的学科、版本和册次列出结果，可在命令末尾加学科名。每册的 `registered_topics` 按知识点去重，`with_page_anchored_practice` 统计在该册同一原页记录上配有基础与迁移题的点。`missing_practice_topic_ids` 列出本册仍待配题的知识点，课堂观察目标另计入 `observation_only`。课标和配套资料按各自登记名称列出。同一知识点可关联多册，各册合计会重复计数。尚未录入的教材内容仍需对照原书核查。
+`coverage --by-volume` 按库中登记的学科、版本和册次列出结果。命令末尾可以加学科名，再加年级（1 至 12，学前用 0）。指定年级后，只统计教材中适用于该年级的记录；同册高年级复习题不会计入低年级的已配题数。
+
+每册的 `registered_topics` 按知识点去重，`with_page_anchored_practice` 统计在该册同一原页记录上配有基础与迁移题的点。`missing_practice_topic_ids` 列出本册仍待配题的知识点，课堂观察目标另计入 `observation_only`。课标和配套资料按各自登记名称列出。同一知识点可关联多册，各册合计会重复计数。尚未录入的教材内容仍需对照原书核查。
 
 打开 `http://127.0.0.1:8799/` 使用学习界面。`GET /api/coverage` 给出当前覆盖统计和孤立知识点 ID（`isolated_topic_ids`），每科的 `linked_topics` 统计至少有一条先修或后续关系的知识点。`GET /api/topics` 支持按学科、年级、教材和单元检索。诊断会话保存在启动命令指定的本地数据库中。答题接口的 `next.type` 标明选择题、数值题或短文本题（`choice`、`number`、`text`）。短文本继续用同一个接口提交 `answer` 字符串，按题中要求输入词、短语或短句。专门检测大写的题保留大小写判分。`GET /api/practice/english-preparatory` 提供一至二年级可选听做活动的录音、打印图卡和教师观察判据。 [教师活动指南](content/practice/english-preparatory.md)
 

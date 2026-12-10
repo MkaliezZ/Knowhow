@@ -1413,7 +1413,11 @@ impl Catalog {
         (topics, connections)
     }
 
-    pub fn volume_coverage(&self, subject: Option<&str>) -> Vec<VolumeCoverage<'_>> {
+    pub fn volume_coverage(
+        &self,
+        subject: Option<&str>,
+        grade: Option<u8>,
+    ) -> Vec<VolumeCoverage<'_>> {
         let mut volumes = BTreeMap::new();
         for topic in self.topics.values() {
             if subject.is_some_and(|name| name != topic.subject) {
@@ -1422,6 +1426,9 @@ impl Catalog {
             // A topic can occur in several chapters or at several review grades in one volume.
             let mut placements = BTreeMap::new();
             for entry in &topic.editions {
+                if grade.is_some_and(|grade| !entry.grades(topic.grade).contains(&grade)) {
+                    continue;
+                }
                 let key = (entry.name.as_str(), entry.volume.as_str());
                 let (has_page, has_practice) = placements.entry(key).or_insert((false, false));
                 if entry.has_page_reference() {
@@ -1800,8 +1807,8 @@ mod tests {
                 "历史",
                 "统编版",
                 "七年级上册",
-                Pdf("8fc851b4-28df-4eaa-8e55-08d63dc1fe38"),
-                83,
+                PdfOrImages("8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582"),
+                88,
             ),
             (
                 "数学",
@@ -3714,7 +3721,7 @@ mod tests {
             graph.coverage().subject_coverage["物理"].with_page_anchored_practice,
             1
         );
-        let rows = graph.volume_coverage(Some("物理"));
+        let rows = graph.volume_coverage(Some("物理"), None);
         assert_eq!(rows.len(), 3);
         assert!(
             rows.iter()
@@ -3729,7 +3736,39 @@ mod tests {
                 assert!(row.missing_practice_topic_ids.is_empty());
             }
         }
-        assert!(graph.volume_coverage(Some("数学")).is_empty());
+        assert!(graph.volume_coverage(Some("数学"), None).is_empty());
+    }
+
+    #[test]
+    fn volume_practice_is_counted_at_the_grade_of_its_own_placement() {
+        let mut content: Content =
+            serde_json::from_str(include_str!("../content/curriculum.json")).unwrap();
+        let id = "physics.displaced-volume";
+        content.topics.retain(|topic| topic.id == id);
+        content.questions.retain(|q| q.topic == id);
+        content.links.clear();
+        let page: Edition = serde_json::from_value(serde_json::json!({
+            "name": "测试版", "volume": "合订本", "location": "第 8 页",
+            "reference": "https://example.org/book.pdf#page=8"
+        }))
+        .unwrap();
+        let mut review = page.clone();
+        review.chapter = Some("排开液体的体积".into());
+        review.grade_range = Some([10, 11]);
+        review.diagnostic_questions = vec![format!("{id}.q1"), format!("{id}.q2")];
+        let original_grade = content.topics[0].grade;
+        content.topics[0].editions = vec![page, review];
+        let graph = Catalog::build(content).unwrap();
+        let original = graph.volume_coverage(Some("物理"), Some(original_grade));
+        assert_eq!(original.len(), 1);
+        assert_eq!(original[0].missing_practice_topic_ids, [id]);
+        for grade in [None, Some(10), Some(11)] {
+            let rows = graph.volume_coverage(Some("物理"), grade);
+            assert_eq!(rows.len(), 1);
+            assert_eq!(rows[0].registered_topics, 1);
+            assert_eq!(rows[0].with_page_anchored_practice, 1);
+        }
+        assert!(graph.volume_coverage(Some("物理"), Some(12)).is_empty());
     }
 
     #[test]

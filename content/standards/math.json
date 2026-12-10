@@ -20939,7 +20939,9 @@
       "outcome": "区分同形矩阵相加、数乘和行列配对的乘法，核验变换次序。",
       "topics": [
         "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match",
-        "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order"
+        "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order",
+        "math.solve-planar-matrix-equality-by-matching-indexed-entries",
+        "math.apply-a-two-by-two-matrix-to-a-plane-column-vector-by-rows"
       ],
       "questions": [
         "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order.q1",
@@ -20949,7 +20951,13 @@
         "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match.q1",
         "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match.q2",
         "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match.q3",
-        "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match.q4"
+        "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match.q4",
+        "math.solve-planar-matrix-equality-by-matching-indexed-entries.pep-a42-p10-basic",
+        "math.solve-planar-matrix-equality-by-matching-indexed-entries.pep-a42-p10-transfer",
+        "math.apply-a-two-by-two-matrix-to-a-plane-column-vector-by-rows.pep-a42-p12-basic",
+        "math.apply-a-two-by-two-matrix-to-a-plane-column-vector-by-rows.pep-a42-p12-transfer",
+        "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order.pep-a42-p32-basic",
+        "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order.pep-a42-p32-transfer"
       ]
     },
     {
@@ -21134,7 +21142,9 @@
       "outcome": "在固定原点的线性变换及附加平移的坐标表达之间换算。",
       "topics": [
         "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map",
-        "math.elective-test-a-square-matrix-for-orthogonality-and-use-its-transpose-for-the-inverse"
+        "math.elective-test-a-square-matrix-for-orthogonality-and-use-its-transpose-for-the-inverse",
+        "math.read-counterclockwise-planar-rotation-from-its-two-by-two-matrix",
+        "math.distinguish-axis-reflections-by-the-coordinate-kept-fixed"
       ],
       "questions": [
         "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map.q1",
@@ -21142,7 +21152,11 @@
         "math.elective-test-a-square-matrix-for-orthogonality-and-use-its-transpose-for-the-inverse.q1",
         "math.elective-test-a-square-matrix-for-orthogonality-and-use-its-transpose-for-the-inverse.q2",
         "math.elective-test-a-square-matrix-for-orthogonality-and-use-its-transpose-for-the-inverse.q3",
-        "math.elective-test-a-square-matrix-for-orthogonality-and-use-its-transpose-for-the-inverse.q4"
+        "math.elective-test-a-square-matrix-for-orthogonality-and-use-its-transpose-for-the-inverse.q4",
+        "math.read-counterclockwise-planar-rotation-from-its-two-by-two-matrix.pep-a42-p5-basic",
+        "math.read-counterclockwise-planar-rotation-from-its-two-by-two-matrix.pep-a42-p5-transfer",
+        "math.distinguish-axis-reflections-by-the-coordinate-kept-fixed.pep-a42-p6-basic",
+        "math.distinguish-axis-reflections-by-the-coordinate-kept-fixed.pep-a42-p6-transfer"
       ]
     },
     {
@@ -22282,7 +22296,11 @@
       "outcome": "比较平面各方向的线性变换效果，从矩阵读出坐标变化。",
       "topics": [
         "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match",
-        "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order"
+        "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order",
+        "math.infer-axis-stretch-factors-from-a-diagonal-planar-map",
+        "math.recover-the-shared-coordinate-and-lost-direction-in-a-planar-projection",
+        "math.infer-a-horizontal-shear-factor-from-level-and-displacement",
+        "math.reconstruct-the-image-of-a-unit-square-from-the-ordered-images-of-its-basis-edges"
       ],
       "questions": [
         "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order.q1",
@@ -22292,7 +22310,15 @@
         "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match.q1",
         "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match.q2",
         "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match.q3",
-        "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match.q4"
+        "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match.q4",
+        "math.infer-axis-stretch-factors-from-a-diagonal-planar-map.pep-a42-p7-basic",
+        "math.infer-axis-stretch-factors-from-a-diagonal-planar-map.pep-a42-p7-transfer",
+        "math.recover-the-shared-coordinate-and-lost-direction-in-a-planar-projection.pep-a42-p8-basic",
+        "math.recover-the-shared-coordinate-and-lost-direction-in-a-planar-projection.pep-a42-p8-transfer",
+        "math.infer-a-horizontal-shear-factor-from-level-and-displacement.pep-a42-p8-basic",
+        "math.infer-a-horizontal-shear-factor-from-level-and-displacement.pep-a42-p8-transfer",
+        "math.reconstruct-the-image-of-a-unit-square-from-the-ordered-images-of-its-basis-edges.pep-a42-p20-basic",
+        "math.reconstruct-the-image-of-a-unit-square-from-the-ordered-images-of-its-basis-edges.pep-a42-p20-transfer"
       ]
     },
     {

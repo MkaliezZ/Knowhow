@@ -59,4 +59,21 @@
 | [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/60.jpg) | 第10课 用好法律 维护权利 | 把商品争议说成可核实的请求 |
 | [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/61.jpg) | 第10课 用好法律 维护权利 | 按亲眼所见写清证言的范围 |
 
-本册现有 16／18 个登记知识点可从同一原页完成题组。第 28 页是公民义务分类活动，第 40 页是保护规划的目标清单；按参与记录核查合作、在被要求保密时选择求助仍需更贴合这两项能力的本册材料。
+上表五项接入后，六上当时有16／18个登记点可从同一原页完成题组。
+
+## 六上第5至7课的权利、机构和儿童保护资料
+
+这三课的八项活动每项含一道基础题和一道迁移题。国家平台图序比印刷页大5。第28页把原有的民族交往与互助目标接到本册；另外七项是新登记的学习目标。六上现有24／25个登记点具备本册题组。 [国家平台修订版六上](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c6ce4c92-b125-48cb-9b5b-4d336f28f242&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/4.jpg)
+
+| 印刷页 | 教材课次 | 学习任务与原页材料 |
+| ---: | --- | --- |
+| [第24页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/29.jpg) | 第5课 公民的基本权利和义务 | 按事情中的具体困难辨认基本权利。活动园列出老年津贴、应聘时遇到性别限制以及员工经常加班不能休假三个场景，要求把事例与三种权利相配。 |
+| [第26页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/31.jpg) | 第5课 公民的基本权利和义务 | 从信息怎样传达辨认无障碍服务。活动园要求把生活情境与权利相配，其中一例是电视节目有手语主持人，对应残疾人的权利。 |
+| [第28页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/33.jpg) | 第5课 公民的基本权利和义务 | 用两位同学的合作记录说明互助。左下图写小月和图雅经常互帮互助、共同参加学校主题演讲比赛；活动要求辨认维护国家统一和民族团结的义务。图文没有交代两人的民族或具体分工。 |
+| [第29页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/34.jpg) | 第5课 公民的基本权利和义务 | 分清消费发票能说明的交易事实。活动园写一家饭店以赠品劝顾客不开发票并设置消费金额条件，要求判断这些说法；父亲在对话中说明发票与纳税的关系。 |
+| [第32页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/37.jpg) | 第6课 了解国家机构 | 按职权范围区分中央和地方国家机关。正文区分中央和地方国家机关，写明两者行使职权的地域范围，下面列举国家机关及其职权。 |
+| [第33页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/38.jpg) | 第6课 了解国家机构 | 沿关系图辨认组成、产生和监督。图示人民选举人大代表，人大代表组成人民代表大会；“一府一委两院”由同级人大产生、受同级人大监督。 |
+| [第34页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/39.jpg) | 第6课 了解国家机构 | 对照职责卡辨认不履职和越权。正文同时列明国家机关应在法定职权范围内按法定程序行使权力，不能应履行的职责不履行，也不能超越职责范围。 |
+| [第39页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/44.jpg) | 第7课 未成年人需特殊保护 | 在儿童权利公约时间线上辨认不同事件。时间线分列1959年《儿童权利宣言》、1989年《儿童权利公约》获通过、1990年我国政府签署公约，以及2015年缔约国数量。 |
+
+第28页没有写出两位同学的民族或具体分工；迁移题另给两位参与者已确认的记录。第39页的缔约国数只对应教材所列年份。第40页是儿童保护规划目标，第57页是学生脱险后向班主任报告，两页均保留原位置供阅读。六上关于身体边界受侵害并被要求保密时继续求助的专项仍待对应页。

@@ -323,3 +323,18 @@
 
 - 用《十二铜表法》理解法条公开与规则保护的边界。[选择性必修1 国家制度与社会治理，印刷第 50 页](https://jks-ai.bdfz.net/pdf/7786158e-01d7-4544-a358-5759664c78ea#page=55)
 - 用《十二铜表法》理解法条公开与规则保护的边界。[《十二铜表法》导言与译文，PDF 第 1 页](https://journals.library.wustl.edu/lawreview/article/id/3298/download/pdf/#page=1)
+
+## 七上第一单元的原页练习
+
+第一课读遗址分布图和用火比较表。第二课从贾湖的物证推断农业与饲养活动，读蛋壳陶的局部厚度记录，并分清彩陶的出土地与制作地。第三课对照良渚图里的天然山体和人工坝体，分开陶寺遗迹的发现和观象用途的推测，再读治水画像所承载的后世记忆。这8项活动配有16道原创题。七上本版88个登记点均可从本册原页进入基础题和迁移题。可按下表页码查看材料，在学生端选择对应原课或活动。
+
+| 印刷页 | 活动 |
+| --- | --- |
+| [第5页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/10.jpg) | 区别遗址符号和现代参照线 |
+| [第7页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/12.jpg) | 把“可能”带回比较表 |
+| [第11页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/16.jpg) | 按发现对象解释贾湖聚落的经济活动 |
+| [第13页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/18.jpg) | 给蛋壳陶的厚度记录补全测量位置 |
+| [第14页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/19.jpg) | 把彩陶图注中的出土地登记到正确栏目 |
+| [第16页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/21.jpg) | 在良渚水利示意中区别人工设施与自然地形 |
+| [第17页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/22.jpg) | 把陶寺遗迹的发现与用途推断分别写入展签 |
+| [第19页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/24.jpg) | 说明治水形象怎样被后人记忆 |

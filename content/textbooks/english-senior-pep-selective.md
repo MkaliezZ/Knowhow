@@ -2,7 +2,7 @@
 
 本表核对国家中小学智慧教育平台的人教版学生用书。每条保存印刷页码和原页链接，图片编号为印刷页加 7。诊断题按 2025 年修订版普通高中英语课标登记。
 
-四册合计 356 处，关联 77 个知识点、373 道去重诊断题。每处有基础题与迁移题。动词附录逐册核对 114、121、124、129 个原形，合计 129 个不同动词。所缺词形与变体用新的语境题补齐。
+原有四册对照表合计 356 处，关联 77 个知识点、373 道去重诊断题。选必二另列9项同页选练，四册表内现有365处。每处有基础题与迁移题。动词附录逐册核对 114、121、124、129 个原形，合计 129 个不同动词。所缺词形与变体用新的语境题补齐。
 
 学习页选择英语、人教版高中英语（2019年版）和册次。沿用已有年级定位，前三册在十一年级，第四册在十二年级。视频、口头表达、合作项目和独立成稿另按右栏留作品或观察记录。
 
@@ -165,7 +165,7 @@
 
 ## 选择性必修第二册
 
-89 处栏目，关联 33 个知识点和 211 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978066.shtml)
+原有89处栏目关联33个知识点及211道去重诊断题。加上下表的第二单元9项新选练，本册导读共98处。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978066.shtml)
 
 ### Unit 1 Science and Scientists
 
@@ -197,6 +197,22 @@
 | Assessing Your Progress · 从句与连接 | 核查前后信息的指代和承接，让连接方式保持逻辑关系。 | — | [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/29.jpg) |
 | Project · 给交流生介绍学校 | 用明确日期、地点和适用对象介绍入校信息。 | 让两位假想来访者根据介绍问出各自所需信息。 | [第 23 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/30.jpg) |
 | Video Time · 在中国学习的经历 | 对比四位学生的实际经历并保留个人范围。 | — | [第 24 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/31.jpg) |
+
+#### 正文与 Workbook 同页选练
+
+本单元正文为印刷第13–24页，练习册为第68–74页。选择下列独立活动，或从原栏目中选择对应知识点。第18页使用两段原创访谈录音。全册现有55个登记点，其中43个在本册已有同页基础题和迁移题。
+
+| 印刷页 | 学习活动 | 题目要核实什么 |
+| --- | --- | --- |
+| [第15页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/22.jpg) | 用经历解释感受怎样改变 | 用具体经历说明人物为何改变感受。 |
+| [第18页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1756191755236/transcode/image/25.jpg) | 听出谈话当下的场合 | 听开场、角色称呼和正在发生的动作，定位访谈场合。 |
+| [第21页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/28.jpg) | 保持论证句的因果方向 | 重写句子时保持原因和结果的方向。 |
+| [第21页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/28.jpg) | 把观点改述与新增例证分开 | 检查后句是否增加可以核实的例证。 |
+| [第70页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/77.jpg) | 向初访者解释青铜礼仪用语 | 按展签已知用途向外宾解释仪式，不扩大适用范围。 |
+| [第71页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/78.jpg) | 把亲友的特殊疑问转述进来信 | 把亲友询问的未知项和陈述语序一起保留。 |
+| [第71页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/78.jpg) | 在邮件中区分已转告的事与仍待确认的问题 | 区分已经转告的事实与尚待确认的问题。 |
+| [第72页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/79.jpg) | 用主人家的实际安排回应来信需要 | 以家庭能提供的具体活动回应来信者的需要。 |
+| [第74页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/81.jpg) | 从求学经历辨别专业选择与后来贡献 | 分清启发专业选择的经历与后来可查的贡献。 |
 
 ### Unit 3 Food and Culture
 
