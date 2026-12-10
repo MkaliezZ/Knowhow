@@ -10,6 +10,24 @@
 
 本册另可按以下教材活动选练：用 unless 核对参观规则的例外（第 55 页）、在演练路线图上更新已确认的通行信息（第 43 页）。每项各有两道原创题。 [活动与原页](../standards/english.md#教材原页选练)
 
+## 按原页补练
+
+本册登记 105 个知识点，其中 103 个在本版有同页基础题与迁移题。下面 9 个知识点可从原栏目或表内的学习任务进入。
+
+| 教材栏目和印刷页 | 学习任务 |
+| --- | --- |
+| [Unit 1 · Writing · 写爱好和体验 · 第9页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/18.jpg) | 为爱好写出可理解的理由 |
+| [Unit 3 · Section A 对话与交流 · 对话 · 比较期待和沟通态度 · 第24页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/33.jpg) | 复述双方的顾虑并找到能继续沟通的办法 |
+| [Unit 4 · Section A 对话与交流 · 对话 · 比较河流与自然景观 · 第34页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/43.jpg) | 用最高级说明比较范围 |
+| [Unit 4 · Grammar Focus · 复习比较级和最高级 · 第35页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/44.jpg) | 对两个地点按同一指标作比较 |
+| [Unit 4 · Writing · 写景观导览 · 第39页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/48.jpg) | 从两张英文资料卡核对国家和地貌 |
+| [Unit 7 · Grammar Focus · 现在完成时及相关副词 · 第65页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/74.jpg) | 区分明确的过去时点与截至目前的进展 |
+| [Unit 7 · Section B 阅读整理 · 小说梗概和情节图 · 第67页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/76.jpg) | 从早先出现的线索解释后段结果 |
+| [Unit 8 · Project 与 Reflecting · 策划一个志愿小组 · 第80页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/89.jpg) | 同时核对志愿岗位的本领和时段 |
+| [听力原稿 · Unit 2 · 身体感受与初始报告 · 第96页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/105.jpg) | 读原稿区分主人招待与客人婉拒 |
+
+第67页用五个情节阶段梳理一则故事梗概。第96页可以读到主人招待点心和客人婉拒的完整话轮，此处按书面原稿作答。可回查的个人习惯目标与复盘记录、带比例尺地图与示意图的辨读两项仍待相应原页。
+
 ## Unit 1 Time to Relax
 
 | 栏目 | 对应学习任务 | 课堂观察 | 教材原页 |

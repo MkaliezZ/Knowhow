@@ -1869,6 +1869,36 @@
             "science.control-variables.re3l19-p17-basic",
             "science.control-variables.bank-02"
           ]
+        },
+        {
+          "name": "人教/鄂教版（2022课标）",
+          "grade": 6,
+          "band": "小学",
+          "volume": "六年级上册",
+          "unit": "第五单元 建造“植物工厂”",
+          "chapter": "第17课 走进植物工厂 · 从两组绿豆图中选择公平比较",
+          "reference": "https://jks-ai.bdfz.net/pdf/6782eaa6-91c5-4dd7-925e-a8be66aff00e#page=92",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6782eaa6-91c5-4dd7-925e-a8be66aff00e&catalogType=tchMaterial&subCatalog=dzjc",
+          "location": "印刷第 87 页（PDF 第 92 页）。课页把干燥、潮湿、水浸没画为一组，温暖与冷藏画为另一组，要求在每次比较中只改变要研究的因素。",
+          "diagnostic_questions": [
+            "science.control-variables.pep6u24-p87-basic",
+            "science.control-variables.q2"
+          ]
+        },
+        {
+          "name": "人教/鄂教版（2022课标）",
+          "grade": 6,
+          "band": "小学",
+          "volume": "六年级上册",
+          "unit": "第五单元 建造“植物工厂”",
+          "chapter": "第17课 走进植物工厂",
+          "reference": "https://jks-ai.bdfz.net/pdf/6782eaa6-91c5-4dd7-925e-a8be66aff00e#page=92",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6782eaa6-91c5-4dd7-925e-a8be66aff00e&catalogType=tchMaterial&subCatalog=dzjc",
+          "location": "印刷第 87 页（PDF 第 92 页）。课页把干燥、潮湿、水浸没画为一组，温暖与冷藏画为另一组，要求在每次比较中只改变要研究的因素。",
+          "diagnostic_questions": [
+            "science.control-variables.pep6u24-p87-basic",
+            "science.control-variables.q2"
+          ]
         }
       ]
     },
@@ -6976,6 +7006,21 @@
       "correct": 1,
       "hint": "要让最后看到的差异有比较明确的解释。",
       "feedback": "把幼苗、光照和水分等条件尽量保持相同，才能把观察到的差异同土壤类型联系起来。"
+    },
+    {
+      "id": "science.control-variables.pep6u24-p87-basic",
+      "topic": "science.control-variables",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "参照两组绿豆示意图，研究温度是否影响萌发，哪一对记录能把温度的作用单独辨出来？",
+      "options": [
+        "同批绿豆、相同湿度和观察时长，一份温暖、一份冷藏。",
+        "温暖组保持潮湿，冷藏组保持干燥。",
+        "温暖组观察两天，冷藏组只观察半天，直接比较萌发数。"
+      ],
+      "correct": 0,
+      "hint": "温度是要改变的因素，再找两组仍需相同的条件。",
+      "feedback": "温度以外的含水条件、种子来源和观察时长相同，萌发差异才可以和温度联系。"
     }
   ]
 }

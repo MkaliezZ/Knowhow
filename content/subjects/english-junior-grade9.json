@@ -449,6 +449,36 @@
             "english.present-perfect-past-anchor.q1",
             "english.present-perfect-past-anchor.q2"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 7 A Good Read",
+          "chapter": "Unit 7 · Grammar Focus · 现在完成时及相关副词 · 第65页 · 区分明确的过去时点与截至目前的进展",
+          "location": "学生用书印刷第65页，国家平台文件第74页。4c 明确要求在一般过去时和现在完成时中选择，把年初作出的决定与至今累计的阅读经历区分；4a、4b 同页练 ever、already 等。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/74.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=467816b8-e76c-43fc-afc7-91638f97dba8&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.present-perfect-past-anchor.pep8l-p065-basic",
+            "english.present-perfect-past-anchor.pep8l-p065-transfer"
+          ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 7 A Good Read",
+          "chapter": "Unit 7 · Grammar Focus · 现在完成时及相关副词",
+          "location": "学生用书印刷第65页，国家平台文件第74页。4c 明确要求在一般过去时和现在完成时中选择，把年初作出的决定与至今累计的阅读经历区分；4a、4b 同页练 ever、already 等。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/74.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=467816b8-e76c-43fc-afc7-91638f97dba8&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.present-perfect-past-anchor.pep8l-p065-basic",
+            "english.present-perfect-past-anchor.pep8l-p065-transfer"
+          ]
         }
       ]
     },
@@ -105399,6 +105429,36 @@
       "transfer": true,
       "hint": "逐句找从句动作的执行者。",
       "feedback": "A 是 Lina 录制歌曲，B 是歌曲获奖。已给主语与仍缺主语决定能否省略。"
+    },
+    {
+      "id": "english.present-perfect-past-anchor.pep8l-p065-basic",
+      "topic": "english.present-perfect-past-anchor",
+      "type": "choice",
+      "prompt": "Choose the pair: ‘Last Saturday we ___ our book display. So far we ___ it twice.’",
+      "options": [
+        "have changed / changed",
+        "have changed / have changed",
+        "changed / have changed"
+      ],
+      "correct": 2,
+      "hint": "Last Saturday 已经结束；so far 统计到现在。",
+      "feedback": "两个空都描述调整展台，但时间范围不同。",
+      "transfer": false
+    },
+    {
+      "id": "english.present-perfect-past-anchor.pep8l-p065-transfer",
+      "topic": "english.present-perfect-past-anchor",
+      "type": "choice",
+      "prompt": "A club report written on Thursday says the group picked a title on Monday and has finished four chapters by now. Which sentence preserves both time anchors?",
+      "options": [
+        "We chose the title on Monday and have finished four chapters so far.",
+        "We have chosen the title on Monday and have finished four chapters so far.",
+        "We choose the title on Monday and will finish four chapters tomorrow."
+      ],
+      "correct": 0,
+      "hint": "分开记录已确定日期的动作和截至发稿时的累计进度。",
+      "feedback": "明确过去的 Monday 用过去时，延伸到写稿时的数量用现在完成时。",
+      "transfer": true
     }
   ]
 }

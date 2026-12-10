@@ -131,6 +131,8 @@
 
 ## 选择性必修5 影视与数字媒体艺术实践
 
+本册 24 项精确到印刷页的基础和迁移题，可在册次筛选中从原课名进入。 [影视与数字媒体原页选练](arts-senior-pep-film-page-practice.md)
+
 本册主编周星。全书 98 个电子页，16 个编号课次关联 25 个知识点和 50 道诊断题。[国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3e205fb5-2ce6-4224-8803-e20e13a1aa6b&catalogType=tchMaterial&subCatalog=dzjc) · [印本目录](https://media.keben.app/d5d30cef42488ae197bdf39332e37528b719a27a3662b6f23d6d9e2ac1a149c5.pdf#page=6)
 
 课堂取证可把分镜表、粗剪、成片和一则带时间位置的观众反馈放在一起，检查哪一项声画处理实际改变了理解。

@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,356 个知识点，其中 8,354 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 712 个缺口。其余八门普通学科有 1,033 个在库点待配，其中艺术有 365 个，科学有 172 个，信息科技有 125 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,356 个知识点，其中 8,354 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 696 个缺口。其余八门普通学科有 988 个在库点待配，其中艺术有 348 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、化学、艺术、科学和信息科技补入 74 项原页选练，共用 148 道题，其中 46 道新编。补齐 72 个既有分册缺口，45 个在库知识点首次有同页基础题和迁移题。人教八下英语已配齐 103／105，四上与六上科学分别为 49／53、38／43。一、二年级信息科技已配齐两册的 17 个登记点。新增 12 条同科关系和 8 条跨科关系。 [人教英语八下](../../content/textbooks/english-junior-pep-grade8-lower.md) · [高中化学](../../content/textbooks/chemistry-senior-structural-and-evidence-practice.md) · [高中影视艺术](../../content/textbooks/arts-senior-pep-film-page-practice.md) · [小学科学四上](../../content/textbooks/science-pep-hubei-grade4-upper-2024.md) · [小学科学六上](../../content/textbooks/science-pep-hubei-grade6-upper-2024.md) · [信息科技一、二年级](../../content/textbooks/information-technology-first-stage-guides.md)
 
 高中英语、信息科技和小学科学新增 48 项原页选练，共用 96 道题，其中 51 道新编。三科合计补齐 43 个原有分册缺口，增加 9 条同科和 5 条跨科关系。人教高中英语选择性必修第一册现为 37／41，第三册为 39／41。信息科技复核资料的接收与发布、数字身份和控制测试。小学科学使用 2019 年第一版的教材原页，题组与现行修订册分开登记。 [人教高中英语选择性必修第一、三册](../../content/textbooks/english-senior-pep-selective.md) · [信息科技三册](../../content/textbooks/information-technology-three-guides-page-practice.md) · [人教／鄂教版科学三下 2019 年版](../../content/textbooks/science-pep-hubei-grade3-lower-2019.md)
 

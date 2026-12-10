@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,390 个知识点和发展目标，以及 132,496 道诊断题。34,268 条关系包含 28,970 条学科内关系和 5,298 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,356 个在库知识点中，8,354 个已有同页基础题和迁移题。其余八门普通学科另有 1,033 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,139 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,390 个知识点和发展目标，以及 132,542 道诊断题。34,288 条关系包含 28,982 条学科内关系和 5,306 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,356 个在库知识点中，8,354 个已有同页基础题和迁移题。其余八门普通学科另有 988 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,139 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、化学、艺术、科学和信息科技补入 74 项原页选练，共用 148 道题，其中 46 道新编。补齐 72 个既有分册缺口，45 个在库知识点首次有同页基础题和迁移题。人教八下英语已配齐 103／105，四上与六上科学分别为 49／53、38／43。一、二年级信息科技已配齐两册的 17 个登记点。新增 12 条同科关系和 8 条跨科关系。 [人教英语八下](content/textbooks/english-junior-pep-grade8-lower.md) · [高中化学](content/textbooks/chemistry-senior-structural-and-evidence-practice.md) · [高中影视艺术](content/textbooks/arts-senior-pep-film-page-practice.md) · [小学科学四上](content/textbooks/science-pep-hubei-grade4-upper-2024.md) · [小学科学六上](content/textbooks/science-pep-hubei-grade6-upper-2024.md) · [信息科技一、二年级](content/textbooks/information-technology-first-stage-guides.md)
 
 高中英语、信息科技和小学科学新增 48 项原页选练，共用 96 道题，其中 51 道新编。三科合计补齐 43 个原有分册缺口，增加 9 条同科和 5 条跨科关系。人教高中英语选择性必修第一册现为 37／41，第三册为 39／41。信息科技复核资料的接收与发布、数字身份和控制测试。小学科学使用 2019 年第一版的教材原页，题组与现行修订册分开登记。 [人教高中英语选择性必修第一、三册](content/textbooks/english-senior-pep-selective.md) · [信息科技三册](content/textbooks/information-technology-three-guides-page-practice.md) · [人教／鄂教版科学三下 2019 年版](content/textbooks/science-pep-hubei-grade3-lower-2019.md)
 

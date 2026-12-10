@@ -1,5 +1,7 @@
 # 英语课标和教材的逐项核对
 
+人教版八下补入 9 项选练，现有 103／105 个在册点有同页题组。新版六下已核的样张到印刷第 7 页，剩余分册条目按版次留档。 [八下原页](../textbooks/english-junior-pep-grade8-lower.md) · [六下待核条目](../textbooks/english-primary-pep-grade6-lower.md)
+
 人教高中英语选择性必修第一、三册增加 20 项原页选练，补齐 15 个既有分册缺口。两项听辨题沿用已核对的录音。 [人教高中英语选择性必修第一、三册](../textbooks/english-senior-pep-selective.md)
 
 译林版八上、八下、七下英语共增加 8 项阅读与语法选练。八上第 115 页分开核对报道中的已知事实与可能影响，八下第 40 页根据后接词还原 he’s，七下第 62 页借主语和回应区分请求帮助与征求许可。八上 53 个、八下 36 个登记点均有本册题组，七下 47 个中已有 46 个。16 道原创题中，10 道接入 5 条义教英语课标要求。 [译林八年级逐页选练](../textbooks/english-junior-yilin-grade8.md) · [译林七年级逐页选练](../textbooks/english-junior-yilin-grade7.md)

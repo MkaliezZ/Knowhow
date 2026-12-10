@@ -13903,6 +13903,18 @@
       "unlocks": "english.art-description-separate-visual-feature-interpretation-and-attribution",
       "strength": "helpful",
       "reason": "先说清明喻依靠什么可见形状、颜色或动感，再区分本页画上的特征与据此产生的个人解读。"
+    },
+    {
+      "prerequisite": "math.compare-multidigit-leading",
+      "unlocks": "english.superlative-comparison-group",
+      "strength": "helpful",
+      "reason": "先在同一单位的长度数据中找出最大值，再用英语说明它在这组河流中的排序，使第34页的最高级说法保留比较范围。"
+    },
+    {
+      "prerequisite": "english.timeline-past",
+      "unlocks": "english.present-perfect-past-anchor",
+      "strength": "helpful",
+      "reason": "先按时间词给已发生的事定位，再把确切过去时点和截至目前的累计进度区分开，用于第65页阅读报告中的两种时态。"
     }
   ],
   "questions": []

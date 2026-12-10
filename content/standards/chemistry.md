@@ -1,5 +1,7 @@
 # 化学课程标准、教材和诊断题
 
+高中化学补齐 7 项原页选练，涵盖等电子离子、双糖结构、材料耐候性、校园废物调查、排放强度、模拟浸出证据与实验室清单判读。课本与拓展资料分别保留原册定位。 [结构与证据原页选练](../textbooks/chemistry-senior-structural-and-evidence-practice.md)
+
 人教历史教材选修6《实验化学》的12个登记点中，11个已配本册原页题组。第2页可用模拟记录补全样品与读数信息，第48页可用题给标准曲线判断水样指标。第16页的迁移练习用原创食用色素图，第45–47页分别处理测量偏离、读数末位和色阶区间，第54页核算原食醋总酸。 [实验化学逐页选练](../textbooks/chemistry-senior-pep-experimental-chemistry.md) · [原始记录和校准资料](../textbooks/chemistry-senior-luke-and-historical-material-practice.md)
 
 苏教版选择性必修1《化学反应原理》原有3个登记点已配齐本册题组。第28页用电子数核对析铜量，第32页比较镀锡铁和镀锌铁划痕，第41页依据浓度表区分区间平均与瞬时速率。 [苏教版原页选练](../textbooks/chemistry-senior-sujiao-reaction-principles.md)
