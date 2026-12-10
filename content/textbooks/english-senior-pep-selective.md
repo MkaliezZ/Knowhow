@@ -2,7 +2,7 @@
 
 本表核对国家中小学智慧教育平台的人教版学生用书。每条保存印刷页码和原页链接，图片编号为印刷页加 7。高三教材可复习义教阶段已有的学习点。课标直接题证按知识点所属学段登记。
 
-原有四册对照表合计 356 处，关联 77 个知识点、373 道去重诊断题。选必二第一、二、四单元另列 28 项同页选练，选必四另列 12 项。四册导读共 396 处。每处有基础题与迁移题。动词附录逐册核对 114、121、124、129 个原形，合计 129 个不同动词。所缺词形与变体用新的语境题补齐。
+原有四册对照表合计 356 处，关联 77 个知识点、373 道去重诊断题。选必二第一、二、四单元另列 28 项同页选练，选必四另列 12 项。第一、三册另列 20 项可按原题编号进入的学习任务，四册导读共 416 处。每处有基础题与迁移题。动词附录逐册核对 114、121、124、129 个原形，合计 129 个不同动词。所缺词形与变体用新的语境题补齐。
 
 学习页选择英语、人教版高中英语（2019年版）和册次。沿用已有年级定位，前三册在十一年级，第四册在十二年级。视频、口头表达、合作项目和独立成稿另按右栏留作品或观察记录。
 
@@ -11,6 +11,21 @@
 [选择性必修第一册](#选择性必修第一册) · [选择性必修第二册](#选择性必修第二册) · [选择性必修第三册](#选择性必修第三册) · [选择性必修第四册](#选择性必修第四册)
 
 ## 选择性必修第一册
+
+本册登记 41 个知识点，其中 37 个有本版同页题组。下表列出 8 组按原题编号定位的练习。
+
+| 原书印刷页与任务 | 可以练习的内容 |
+| --- | --- |
+| [Unit 1 People of Achievement · 第5页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/12.jpg) · 练习 1–2 | 判断逗号改变了哪些人的范围 |
+| [Unit 1 People of Achievement · 第8页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/15.jpg) · 练习 1 | 区分职业转折与可以归给本人的成果 |
+| [Unit 2 Looking into the Future · 第21页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/28.jpg) · 练习 2–4 | 把技术观点文的理由、转折和结论分开 |
+| [Unit 2 Looking into the Future · 第23页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/30.jpg) · 练习 1–2 | 分清未来来信的设定、预测和准备建议 |
+| [Unit 3 Fascinating Parks · 第28页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/35.jpg) · 练习 1–2 | 在公园笔记里用句法和词的组成核对词义 |
+| [Unit 3 Fascinating Parks · 第33页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/40.jpg) · 练习 2–4 | 从分栏笔记选择有据可依的公园导览句 |
+| [Unit 4 Body Language · 第42页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/49.jpg) · 练习 3–4 | 根据会话线索推断未明说的意图 |
+| [Workbook · Unit 3 Fascinating Parks · 第79页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/86.jpg) · 练习 3–6 | 同一趟行程在短明信片和详写电邮之间取舍 |
+
+第42页可播放两段英语会话，听出邀请答复和间接请求。第79页给明信片挑选核心行程，再按笔记为电邮增补细节。初稿、口头表达和课堂展示可另留作品。地图比例尺、对话态度的前后变化、现在进行时表既定安排、学科偏好陈述四项仍待相应的同页证据。
 
 92 处栏目，关联 29 个知识点和 185 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec1adf40-7bf0-48a4-9902-89162f59277d&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202101/t20210112_1964126.shtml)
 
@@ -369,6 +384,25 @@
 动词附录共 121 个原形，其中第 122 页 66 项、第 123 页 55 项。
 
 ## 选择性必修第三册
+
+本册登记 41 个知识点，其中 39 个有本版同页题组。下表列出 12 组按原题编号定位的练习。
+
+| 原书印刷页与任务 | 可以练习的内容 |
+| --- | --- |
+| [Unit 1 Art · 第8页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/15.jpg) · 练习 1 | 在展览说明中把作品、制作者和形式对齐 |
+| [Unit 1 Art · 第9页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/16.jpg) · 练习 2–4 | 把展览入场信息和班级集合安排分别写清 |
+| [Unit 2 Healthy Lifestyle · 第21页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/28.jpg) · 练习 2–4 | 用行动记录区分计划与已经发生的结果 |
+| [Unit 3 Environmental Protection · 第29页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/36.jpg) · 练习 1–2 | 转述特殊疑问句时保留疑问词并恢复陈述语序 |
+| [Unit 3 Environmental Protection · 第34页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/41.jpg) · 练习 1–2 | 报道中保留发言人、观察范围和引语力度 |
+| [Unit 4 Adversity and Courage · 第41页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/48.jpg) · 练习 2–4 | 用起点或持续时长读出活动与现在的联系 |
+| [Unit 4 Adversity and Courage · 第45页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/52.jpg) · 练习 2–3 | 用人物的选择与行动支持对品质的判断 |
+| [Unit 5 Poems · 第50页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/57.jpg) · 练习 2 | 用重复和末行用词解释短诗 |
+| [Unit 5 Poems · 第53页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/60.jpg) · 练习 1–2 | 在人名与类别后区分补充说明和筛选 |
+| [Workbook · Unit 1 Art · 第65页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/72.jpg) · 练习 3–5 | 把作品观察与对画家心情的推断分别写清 |
+| [Workbook · Unit 1 Art · 第65页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/72.jpg) · 练习 2、4 | 用轮廓、颜色或运动感解释视觉明喻 |
+| [Workbook · Unit 5 Poems · 第90页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/97.jpg) · 练习 1–2 | 看关系词在从句里作主语还是宾语 |
+
+第45页练习用行动说明人物品质。原书要求在完整文章中综合日记和回忆；两份回忆出现事实分歧时如何核验，以及按来信限制给建议并商定回顾方式，两项仍待相应原页。
 
 86 处栏目，关联 28 个知识点和 204 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=671e59b0-608f-49c6-8f23-e076decf27e2&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978069.shtml)
 

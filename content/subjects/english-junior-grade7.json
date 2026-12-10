@@ -273635,6 +273635,36 @@
             "english.infer-what-a-story-character-values-from-a-choice.jijiao7-lower-movement-story-basic",
             "english.infer-what-a-story-character-values-from-a-choice.jijiao7-lower-movement-story-transfer"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第三册",
+          "band": "高中",
+          "grade": 11,
+          "unit": "Unit 4 Adversity and Courage",
+          "chapter": "Unit 4 Adversity and Courage · Using Language · 续写坚持与协作 · 第45页 · 用人物的选择与行动支持对品质的判断",
+          "location": "学生用书印刷第45页，电子第52页；本页练习 2–3。第2题讨论团队维持信心的办法，第3题要求用日记与回忆中的事例解释对人物关系、行动与品质的看法。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/52.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=671e59b0-608f-49c6-8f23-e076decf27e2&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.infer-what-a-story-character-values-from-a-choice.pep-s3-p045-basic",
+            "english.infer-what-a-story-character-values-from-a-choice.pep-s3-p045-transfer"
+          ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第三册",
+          "band": "高中",
+          "grade": 11,
+          "unit": "Unit 4 Adversity and Courage",
+          "chapter": "Unit 4 Adversity and Courage · Using Language · 续写坚持与协作",
+          "location": "学生用书印刷第45页，电子第52页；本页练习 2–3。第2题讨论团队维持信心的办法，第3题要求用日记与回忆中的事例解释对人物关系、行动与品质的看法。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/52.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=671e59b0-608f-49c6-8f23-e076decf27e2&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.infer-what-a-story-character-values-from-a-choice.pep-s3-p045-basic",
+            "english.infer-what-a-story-character-values-from-a-choice.pep-s3-p045-transfer"
+          ]
         }
       ]
     },
@@ -516592,6 +516622,36 @@
       "hint": "把椅子的顺序和开始放映的条件分开核对。",
       "feedback": "椅子先归位，地面后整理；全室整洁后才可以放映。",
       "transfer": true
+    },
+    {
+      "id": "english.infer-what-a-story-character-values-from-a-choice.pep-s3-p045-basic",
+      "topic": "english.infer-what-a-story-character-values-from-a-choice",
+      "type": "choice",
+      "prompt": "故事中 Eli had one dry blanket. He gave it to the new walker and repaired his own damp cover. 哪项评价最有行动依据？",
+      "options": [
+        "Eli put another walker’s immediate need ahead of his own comfort.",
+        "Eli knew the weather would be dry for the rest of the trip.",
+        "Eli had promised to buy a blanket before the trip."
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "问材料真正写出的选择是什么。",
+      "feedback": "把唯一干毯给同伴、自己修湿毯，能支持他照顾同伴的判断；其余说法都缺事件依据。"
+    },
+    {
+      "id": "english.infer-what-a-story-character-values-from-a-choice.pep-s3-p045-transfer",
+      "topic": "english.infer-what-a-story-character-values-from-a-choice",
+      "type": "choice",
+      "prompt": "同伴的短评写 Noor took responsibility for the group. 哪句日记最适合作为紧随其后的事例？",
+      "options": [
+        "Noor wore a blue coat with two buttons.",
+        "When the route list went missing, Noor checked each turn again and shared the corrected list.",
+        "The group arrived on a Friday, and Noor was there."
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "能显示承担责任的材料应写出她怎样应对问题。",
+      "feedback": "主动复核路线并给全组修订表，正是承担责任的可述行为。"
     }
   ]
 }

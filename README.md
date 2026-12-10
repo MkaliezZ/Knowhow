@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,389 个知识点和发展目标，以及 132,445 道诊断题。34,254 条关系包含 28,961 条学科内关系和 5,293 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,355 个在库知识点中，8,353 个已有同页基础题和迁移题。其余八门普通学科另有 1,043 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,139 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,390 个知识点和发展目标，以及 132,496 道诊断题。34,268 条关系包含 28,970 条学科内关系和 5,298 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,356 个在库知识点中，8,354 个已有同页基础题和迁移题。其余八门普通学科另有 1,033 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,139 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+高中英语、信息科技和小学科学新增 48 项原页选练，共用 96 道题，其中 51 道新编。三科合计补齐 43 个原有分册缺口，增加 9 条同科和 5 条跨科关系。人教高中英语选择性必修第一册现为 37／41，第三册为 39／41。信息科技复核资料的接收与发布、数字身份和控制测试。小学科学使用 2019 年第一版的教材原页，题组与现行修订册分开登记。 [人教高中英语选择性必修第一、三册](content/textbooks/english-senior-pep-selective.md) · [信息科技三册](content/textbooks/information-technology-three-guides-page-practice.md) · [人教／鄂教版科学三下 2019 年版](content/textbooks/science-pep-hubei-grade3-lower-2019.md)
 
 物理、数学、地理、道德与法治和历史新增 59 项原页选练，补齐 45 个既有分册缺口。物理覆盖高中三个选修系列，数学扩展人教八上五处此前未配题的印刷页，地理补齐 QGIS 3.40 英文教学手册的 13 个已登记知识点。道德与法治用任务表、消息和水表资料练习证据判断。历史用报告、制度文件、照片工作页和访谈指南辨别不同材料能支持的结论。 [高中物理选修](content/standards/physics-elective-page-practice.md) · [人教八上数学](content/textbooks/math-junior-pep-eight-upper.md) · [地理信息技术选练](content/textbooks/geography-senior-qgis-340-english.md) · [道德与法治](content/textbooks/civics-cross-subject-primary-and-junior.md) · [历史补充资料](content/textbooks/history-source-reading-steel-cooperation-and-records.md)
 

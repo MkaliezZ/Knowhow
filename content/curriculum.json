@@ -1839,6 +1839,36 @@
             "science.control-variables.ecnu7l-p174-basic",
             "science.control-variables.ecnu7l-p174-transfer"
           ]
+        },
+        {
+          "name": "人教/鄂教版（2017课标）",
+          "volume": "三年级下册",
+          "band": "小学",
+          "grade": 3,
+          "unit": "第二单元 种凤仙花",
+          "chapter": "第5课 养护凤仙花 · 给凤仙花换土时保留相同的养护条件",
+          "location": "印刷第17页（PDF第19页）。相同养护换土或同组只调浇水条件。可要求读两幅组照辨识被改变与保持的条件。",
+          "reader": "https://github.com/TapXWorld/ChinaTextbook/blob/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf",
+          "reference": "https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=19",
+          "diagnostic_questions": [
+            "science.control-variables.re3l19-p17-basic",
+            "science.control-variables.bank-02"
+          ]
+        },
+        {
+          "name": "人教/鄂教版（2017课标）",
+          "volume": "三年级下册",
+          "band": "小学",
+          "grade": 3,
+          "unit": "第二单元 种凤仙花",
+          "chapter": "第5课 养护凤仙花",
+          "location": "印刷第17页（PDF第19页）。相同养护换土或同组只调浇水条件。可要求读两幅组照辨识被改变与保持的条件。",
+          "reader": "https://github.com/TapXWorld/ChinaTextbook/blob/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf",
+          "reference": "https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=19",
+          "diagnostic_questions": [
+            "science.control-variables.re3l19-p17-basic",
+            "science.control-variables.bank-02"
+          ]
         }
       ]
     },
@@ -6931,6 +6961,21 @@
       "correct": 2,
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "science.control-variables.re3l19-p17-basic",
+      "topic": "science.control-variables",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "课本把凤仙花幼苗移到不同类型的土中，想看土壤类型与生长的关系。哪份观察记录最适合比较？",
+      "options": [
+        "一盆种沙质土放窗前，另一盆种黏质土放暗处",
+        "选大小相近的苗，统一光照和浇水，只换土壤类型",
+        "在同一种土里给两盆浇不同量的水"
+      ],
+      "correct": 1,
+      "hint": "要让最后看到的差异有比较明确的解释。",
+      "feedback": "把幼苗、光照和水分等条件尽量保持相同，才能把观察到的差异同土壤类型联系起来。"
     }
   ]
 }
