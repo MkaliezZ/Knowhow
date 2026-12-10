@@ -22789,6 +22789,34 @@
           "location": "正文印刷第82页 · 按图的匹配对象解释已有信号所能支持的结合关系，结合题内阳性及背景参照作判断。",
           "reference": "https://jks-ai.bdfz.net/pdf/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2#page=90",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2&catalogType=tchMaterial&subCatalog=dzjc"
+        },
+        {
+          "name": "美国食品药品监督管理局器械审评公开摘要（课堂补充阅读）",
+          "volume": "One Step hCG Urine Pregnancy Test · K071930",
+          "grade": 11,
+          "band": "高中",
+          "unit": "PDF第3页 检测区与内部对照",
+          "chapter": "区分hCG报告的目标检测线与内部对照线",
+          "location": "第3页页首说明T区和C区分别报告的内容，M.1.b说明该器械给出定性结果。只依据公开图例的文字说明判断已有记录。",
+          "reference": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K071930.pdf#page=3",
+          "diagnostic_questions": [
+            "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.hcg-control-line-basic",
+            "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.hcg-incomplete-record-transfer"
+          ]
+        },
+        {
+          "name": "美国食品药品监督管理局器械审评公开摘要（课堂补充阅读）",
+          "volume": "One Step hCG Urine Pregnancy Test · K071930",
+          "grade": 11,
+          "band": "高中",
+          "unit": "PDF第4页 检出结果与分析特异性",
+          "chapter": "从hCG报告的计数表辨认目标信号与背景",
+          "location": "第4页上表的0、12.5、25 mIU/mL三列各有40个记录，阳性数分别为0、4、40。同页分析特异性表的hLH栏可用于对读背景。迁移题使用假设的背景转强情形。",
+          "reference": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K071930.pdf#page=4",
+          "diagnostic_questions": [
+            "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.hcg-reported-counts-basic",
+            "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.q3"
+          ]
         }
       ]
     },
@@ -72813,6 +72841,51 @@
         "能，只须把两张卡的纯度百分数相减。"
       ],
       "correct": 1
+    },
+    {
+      "id": "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.hcg-control-line-basic",
+      "topic": "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control",
+      "prompt": "FDA报告第3页分别说明T区与C区。把报告做成读图图例，哪种写法准确？",
+      "hint": "找出报告说各种样本均可出现的那条线。",
+      "feedback": "报告把T区列为目标检测区，把C区列为器械内部对照区。C线出现本身不能指认目标。",
+      "type": "choice",
+      "options": [
+        "T区指目标信号，C区提供报告规定的内部对照信息。",
+        "C区指目标信号，T区提供报告规定的内部对照信息。",
+        "T区和C区各自确认一种不同的人体激素。"
+      ],
+      "correct": 0,
+      "transfer": false
+    },
+    {
+      "id": "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.hcg-incomplete-record-transfer",
+      "topic": "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control",
+      "prompt": "校刊的一幅模拟图只抄下“C线出现”，没有记录T区，并在图注中填了“目标阳性”。依据原报告，哪项修改最准确？",
+      "hint": "缺失的记录和已经观察到的结果是两回事。",
+      "feedback": "记录只支持内部对照线已出现。目标区未记录，阳性或阴性都缺少依据。原报告给出定性结果，也没有给出由线深推算浓度的刻度。",
+      "type": "choice",
+      "options": [
+        "改成“目标阴性”，因为记录里只提到了C线。",
+        "保留“目标阳性”，把C线的深浅补写为目标浓度。",
+        "写明“已记录C线，T区记录缺失”，把目标结果留作待核。"
+      ],
+      "correct": 2,
+      "transfer": true
+    },
+    {
+      "id": "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.hcg-reported-counts-basic",
+      "topic": "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control",
+      "prompt": "FDA报告第4页上表列出各组阳性、阴性及总数。按原表顺序读0、12.5、25 mIU/mL三列，哪项正确记录了各列的阳性次数？",
+      "hint": "在同一行横向读三个数，再用总数行检查分母。",
+      "feedback": "阳性次数依次为0、4、40，各列总数都是40。12.5一列还有36个阴性记录；不能把该组概括成全阴或全阳。",
+      "type": "choice",
+      "options": [
+        "0/40、36/40、40/40。",
+        "0/40、4/40、40/40。",
+        "40/40、4/40、0/40。"
+      ],
+      "correct": 1,
+      "transfer": false
     }
   ]
 }

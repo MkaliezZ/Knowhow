@@ -83,7 +83,8 @@
         "science.moon-visible-shape-by-date",
         "science.rough-east-west-shadow-reference",
         "science.season-from-several-local-records",
-        "science.shared-environment-link-need-to-resource"
+        "science.shared-environment-link-need-to-resource",
+        "science.sky-view-safe-day-evening"
       ],
       "questions": [
         "science.rough-east-west-shadow-reference.q1",
@@ -96,7 +97,9 @@
         "science.local-weather-effect-on-activity.z-2025-01",
         "science.local-weather-effect-on-activity.z-2025-02",
         "science.shared-environment-link-need-to-resource.z-2025-01",
-        "science.shared-environment-link-need-to-resource.z-2025-02"
+        "science.shared-environment-link-need-to-resource.z-2025-02",
+        "science.sky-view-safe-day-evening.dx-day-night-record",
+        "science.sky-view-safe-day-evening.q2"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118664044.webp",
       "stage_goal": "S1-V3",
@@ -158,7 +161,9 @@
         "science.point-relative-to-reference",
         "science.rough-east-west-shadow-reference",
         "science.sort-properties-rule",
-        "science.track-without-seeing-animal"
+        "science.track-without-seeing-animal",
+        "science.water-downhill-route",
+        "science.look-from-other-side-hidden-part"
       ],
       "questions": [
         "science.point-relative-to-reference.q1",
@@ -171,7 +176,11 @@
         "science.object-description-observed-property.q1",
         "science.object-description-observed-property.q2",
         "science.track-without-seeing-animal.q1",
-        "science.track-without-seeing-animal.q4"
+        "science.track-without-seeing-animal.q4",
+        "science.water-downhill-route.dx-wheel-and-channel",
+        "science.water-downhill-route.q2",
+        "science.look-from-other-side-hidden-part.dx-rabbit-hidden-tail",
+        "science.look-from-other-side-hidden-part.q2"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118713643.webp",
       "stage_goal": "S1-T2",
@@ -245,14 +254,19 @@
       "outcome": "用同伴能复查的记录说明观察过程和结果，指出一次需要重看的地方。",
       "topics": [
         "science.bib-number-object-record-check",
-        "science.weather-time-location-record"
+        "science.weather-time-location-record",
+        "science.sky-view-safe-day-evening"
       ],
       "questions": [
         "science.bib-number-object-record-check.q1",
         "science.bib-number-object-record-check.q2",
         "science.bib-number-object-record-check.z-stage-goal-01",
         "science.weather-time-location-record.q1",
-        "science.weather-time-location-record.q2"
+        "science.weather-time-location-record.q2",
+        "science.sky-view-safe-day-evening.q1",
+        "science.sky-view-safe-day-evening.dx-view-safe-sky-log",
+        "science.sky-view-safe-day-evening.dx-daytime-moon-log",
+        "science.sky-view-safe-day-evening.q4"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118741897.webp",
       "stage_goal": "S1-P3",
@@ -401,7 +415,9 @@
       ],
       "questions": [
         "science.air-clear-trace-movement.q2",
-        "science.air-clear-trace-movement.z-first-stage-01"
+        "science.air-clear-trace-movement.z-first-stage-01",
+        "science.air-clear-trace-movement.dx-fan-pinwheel",
+        "science.air-clear-trace-movement.q4"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118896354.webp",
       "evidence_sources": [
