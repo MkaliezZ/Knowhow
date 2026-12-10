@@ -66,3 +66,20 @@
 | [第 21 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/26.jpg) | 看到伙伴一个人时怎样发出邀请 | 图片给出安慰、谦让和体谅的同伴交往情境，其中两名同学邀请站在一旁的伙伴一起玩。 |
 
 本册当前登记 23 个知识点，其中 22 个已配本册同页的基础题与迁移题。第 2–4 页可练个人和班级目标。遇到学校临时更换地点时怎样重新安排行动，仍需另核本册材料。
+
+## 一年级下册第一单元第2、3课
+
+两课从“哪里容易出错”读到“改过以后有了什么变化”。八组书面选练对应印刷第6至13页。第8页原有清单收尾题和第11页原有认错补救题继续可选。
+
+| 课次 | 教材页与国家平台图序 | 学生可以练什么 |
+|---|---|---|
+| 第2课 做事要仔细 | [印刷6／原图11](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/11.jpg) | 出门前自己核对上课要带的东西 |
+| 第2课 做事要仔细 | [印刷7／原图12](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/12.jpg) | 根据发生的事找出疏漏在哪一步 |
+| 第2课 做事要仔细 | [印刷8／原图13](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/13.jpg) | 用一句具体的话提醒伙伴 |
+| 第2课 做事要仔细 | [印刷9／原图14](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/14.jpg) | 按顺序看两幅图，把查过的地方做记号 |
+| 第3课 错了就要改 | [印刷10／原图15](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/15.jpg) | 说清自己不小心造成了什么 |
+| 第3课 错了就要改 | [印刷11／原图16](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/16.jpg) | 分清自己改正和请别人提醒 |
+| 第3课 错了就要改 | [印刷12／原图17](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/17.jpg) | 从后来多次的行动看出习惯在改变 |
+| 第3课 错了就要改 | [印刷13／原图18](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/18.jpg) | 用前后两次表现说出自己学会了什么 |
+
+纸面题可以检查孩子能否说清漏了哪一步、选出提醒或补救的做法。要了解是否已经养成习惯，可在收拾物品、归还借物等日常活动中观察多次。第12页的运动场来自孩子对上次踢球的反思；学校临时通知变更地点或顺序仍缺同册题证。

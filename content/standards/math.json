@@ -8581,15 +8581,16 @@
       "outcome": "读取实际问题的函数图象，将坐标、交点或不同区段解释为对应的现实关系。",
       "topics": [
         "math.compare-two-functions-at-matching-inputs",
+        "math.construct-a-story-consistent-with-a-staged-function-graph",
+        "math.distinguish-cumulative-distance-from-distance-to-start",
+        "math.find-all-admissible-inputs-for-a-target-output",
+        "math.infer-separate-inflow-and-outflow-rates-from-net-graph-slopes",
         "math.interpret-a-function-model-as-an-approximation-with-scope",
         "math.label-function-axes-and-scales",
-        "math.read-graph-extremes-with-their-inputs",
-        "math.read-threshold-crossings-and-total-time-above-level",
-        "math.read-elapsed-time-and-stops-from-a-time-axis",
-        "math.distinguish-cumulative-distance-from-distance-to-start",
-        "math.construct-a-story-consistent-with-a-staged-function-graph",
         "math.model-a-signed-gap-with-two-changing-positions",
-        "math.infer-separate-inflow-and-outflow-rates-from-net-graph-slopes"
+        "math.read-elapsed-time-and-stops-from-a-time-axis",
+        "math.read-graph-extremes-with-their-inputs",
+        "math.read-threshold-crossings-and-total-time-above-level"
       ],
       "questions": [
         "math.compare-two-functions-at-matching-inputs.q1",
@@ -8626,7 +8627,11 @@
         "math.infer-separate-inflow-and-outflow-rates-from-net-graph-slopes.q1",
         "math.infer-separate-inflow-and-outflow-rates-from-net-graph-slopes.q2",
         "math.infer-separate-inflow-and-outflow-rates-from-net-graph-slopes.q3",
-        "math.infer-separate-inflow-and-outflow-rates-from-net-graph-slopes.q4"
+        "math.infer-separate-inflow-and-outflow-rates-from-net-graph-slopes.q4",
+        "math.find-all-admissible-inputs-for-a-target-output.pep8l-linear-practice-p132-basic",
+        "math.find-all-admissible-inputs-for-a-target-output.pep8l-linear-practice-p132-transfer",
+        "math.distinguish-cumulative-distance-from-distance-to-start.q1",
+        "math.distinguish-cumulative-distance-from-distance-to-start.pep8l-linear-practice-p136-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8734,7 +8739,9 @@
         "math.test-constant-change-across-unequal-table-intervals.q2",
         "math.derive-constant-increment-by-differencing-affine-values.q4",
         "math.compare-whole-window-and-active-time-rates-on-a-cumulative-output-graph.pep-motion-basic",
-        "math.compare-whole-window-and-active-time-rates-on-a-cumulative-output-graph.pep-motion-transfer"
+        "math.compare-whole-window-and-active-time-rates-on-a-cumulative-output-graph.pep-motion-transfer",
+        "math.derive-constant-increment-by-differencing-affine-values.q2",
+        "math.derive-constant-increment-by-differencing-affine-values.pep8l-linear-practice-p124-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8853,17 +8860,19 @@
       "section": "第四学段 · 数与代数 · 内容要求 3. 函数（2）一次函数④ · 印刷第57页",
       "outcome": "用一次函数对生活中的线性变化建模，核对可行范围并据此作决策。",
       "topics": [
-        "math.optimize-an-affine-objective-on-the-integer-feasible-range",
-        "math.normalize-two-affine-models-to-the-same-input-and-output-units",
-        "math.express-a-linked-quantity-under-a-fixed-total",
+        "math.account-for-a-collection-baseline-when-extrapolating-a-flow",
         "math.apply-a-segment-rule-at-a-function-breakpoint",
-        "math.recover-each-stage-of-a-piecewise-affine-graph",
-        "math.distinguish-marginal-tier-pricing-from-all-unit-discounts",
         "math.compare-piecewise-affine-plans-on-a-common-partition",
         "math.compute-stepped-charges-by-rounding-only-the-excess",
+        "math.derive-unit-sales-from-a-price-reduction-before-computing-sales-revenue",
+        "math.distinguish-marginal-tier-pricing-from-all-unit-discounts",
         "math.eliminate-fixed-totals-in-a-two-by-two-transport-cost-model",
-        "math.account-for-a-collection-baseline-when-extrapolating-a-flow",
-        "math.model-capacity-and-cost-when-one-item-type-replaces-another"
+        "math.express-a-linked-quantity-under-a-fixed-total",
+        "math.model-capacity-and-cost-when-one-item-type-replaces-another",
+        "math.normalize-two-affine-models-to-the-same-input-and-output-units",
+        "math.optimize-an-affine-objective-on-the-integer-feasible-range",
+        "math.recover-each-stage-of-a-piecewise-affine-graph",
+        "math.recover-usage-from-a-progressive-bill-by-comparing-the-charge-at-the-breakpoint"
       ],
       "questions": [
         "math.optimize-an-affine-objective-on-the-integer-feasible-range.q1",
@@ -8888,7 +8897,11 @@
         "math.model-capacity-and-cost-when-one-item-type-replaces-another.q3",
         "math.model-capacity-and-cost-when-one-item-type-replaces-another.q4",
         "math.apply-a-segment-rule-at-a-function-breakpoint.pep-eight-lower-p131-basic",
-        "math.apply-a-segment-rule-at-a-function-breakpoint.pep-eight-lower-p131-transfer"
+        "math.apply-a-segment-rule-at-a-function-breakpoint.pep-eight-lower-p131-transfer",
+        "math.recover-usage-from-a-progressive-bill-by-comparing-the-charge-at-the-breakpoint.pep8l-linear-practice-p124-basic",
+        "math.recover-usage-from-a-progressive-bill-by-comparing-the-charge-at-the-breakpoint.pep8l-linear-practice-p124-transfer",
+        "math.derive-unit-sales-from-a-price-reduction-before-computing-sales-revenue.pep8l-linear-practice-p135-basic",
+        "math.derive-unit-sales-from-a-price-reduction-before-computing-sales-revenue.pep8l-linear-practice-p135-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",

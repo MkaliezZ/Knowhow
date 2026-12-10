@@ -45791,6 +45791,36 @@
             "english.story-ending-keep-established-character-goal-and-object.appendix3-lonely-basic",
             "english.story-ending-keep-established-character-goal-and-object.appendix3-lonely-transfer"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "unit": "Drama 2 The Necklace",
+          "location": "印刷第 73 页，2024 年审定本公开书影。第73页通过重新说明借用物与替换物之间的关系解释此前的长期后果。题组使用虚构故事，核对一个能回连前文线索的结尾。",
+          "reference": "https://q4.itc.cn/q_70/images01/20261020/5dd21effb8364556a017b997263406cd.jpeg",
+          "band": "初中",
+          "chapter": "Drama 2 · 用结局的迟到信息重读开场判断 · 第73页 · 用结尾新知解释早先目标和道具怎样保留",
+          "reader": "https://www.sohu.com/a/1090222739_122740674",
+          "diagnostic_questions": [
+            "english.story-ending-keep-established-character-goal-and-object.q1",
+            "english.story-ending-keep-established-character-goal-and-object.pep9lower-source-p73-transfer"
+          ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "unit": "Drama 2 The Necklace",
+          "location": "印刷第 73 页，2024 年审定本公开书影。第73页通过重新说明借用物与替换物之间的关系解释此前的长期后果。题组使用虚构故事，核对一个能回连前文线索的结尾。",
+          "reference": "https://q4.itc.cn/q_70/images01/20261020/5dd21effb8364556a017b997263406cd.jpeg",
+          "band": "初中",
+          "chapter": "Drama 2 · 用结局的迟到信息重读开场判断",
+          "reader": "https://www.sohu.com/a/1090222739_122740674",
+          "diagnostic_questions": [
+            "english.story-ending-keep-established-character-goal-and-object.q1",
+            "english.story-ending-keep-established-character-goal-and-object.pep9lower-source-p73-transfer"
+          ]
         }
       ]
     },
@@ -516697,6 +516727,23 @@
       "hint": "Look for the word after five.",
       "feedback": "Other countries adds five to the three that are named. Their individual names are not supplied by that line.",
       "transfer": false
+    },
+    {
+      "id": "english.story-ending-keep-established-character-goal-and-object.pep9lower-source-p73-transfer",
+      "topic": "english.story-ending-keep-established-character-goal-and-object",
+      "type": "choice",
+      "prompt": "A story says Nora borrowed a blue lantern for the class show and returned a similar one after breaking its handle. The owner had drawn a moon inside the original handle. Which ending follows the clues?",
+      "options": [
+        "The owner checks the handle, finds no moon, and asks Nora about the lantern before the next show.",
+        "Nora wakes up and says that no lantern ever existed.",
+        "The owner recognises the lantern by the moon printed on its window, a mark introduced only in the ending.",
+        "Nora returns the lantern before she borrows it and the show ends."
+      ],
+      "correct": 0,
+      "hint": "核对最初借物的用途，以及前文把标记放在哪里。",
+      "feedback": "结尾让物主检查已出现的把手标记，说明怎样识别替换物，也保留了班级演出和借还的经过。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

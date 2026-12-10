@@ -4804,8 +4804,10 @@ mod tests {
     fn pep_grade_nine_lower_printed_pages_resolve_the_same_sample_questions() {
         let graph = Catalog::embedded().unwrap();
         let mut pages = BTreeSet::new();
+        let mut supplemental_pages = BTreeSet::new();
         let mut drama_scenes = BTreeMap::new();
         let mut printed = 0;
+        let mut supplemental = 0;
         let mut reused = 0;
         for topic in graph.topics.values() {
             for scope in topic.editions.iter().filter(|scope| {
@@ -4818,22 +4820,26 @@ mod tests {
                             || chapter.starts_with("动词 · ")
                     })
             }) {
-                printed += 1;
                 assert_eq!(scope.grade, Some(9));
                 assert_eq!(scope.band.as_deref(), Some("初中"));
                 assert_eq!(
                     scope.reader.as_deref(),
                     Some("https://www.sohu.com/a/1090222739_122740674")
                 );
-                let page = scope
+                let (page, description) = scope
                     .location
                     .strip_prefix("印刷第 ")
                     .unwrap()
-                    .split_once(" 页 · ")
-                    .unwrap()
-                    .0
-                    .parse::<u8>()
+                    .split_once(" 页")
                     .unwrap();
+                let page = page.parse::<u8>().unwrap();
+                if description.starts_with("，2024 年审定本公开书影。") {
+                    supplemental += 1;
+                    supplemental_pages.insert(page);
+                } else {
+                    assert!(description.starts_with(" · "));
+                    printed += 1;
+                }
                 pages.insert(page);
                 let reference = scope.reference.as_deref().unwrap();
                 assert!(reference.contains(".itc.cn/q_70/images01/20261020/"));
@@ -4889,6 +4895,11 @@ mod tests {
             ])
         );
         assert_eq!(printed, 132);
+        assert_eq!(supplemental, 16);
+        assert_eq!(
+            supplemental_pages,
+            BTreeSet::from([24, 25, 35, 39, 45, 50, 73])
+        );
         assert_eq!(reused, 106);
     }
 

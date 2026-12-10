@@ -1,6 +1,6 @@
 # 人教版八年级下册数学逐页选练
 
-本册已登记的 299 个知识点对应 310 个选练入口，覆盖 159 个不同印刷页。每个入口含基础题和迁移题。学习页依次选择数学、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记的 301 个知识点对应 316 个选练入口，覆盖 163 个不同印刷页。每个入口含基础题和迁移题。学习页依次选择数学、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc)
 
 同一知识点在不同原页可以承担不同任务。例如第 109 页通过分段过程辨认临界点，第 131 页则核算过门槛后只有超出部分改价。第 194 页的体质调查还可以用来区分按规定等级统计与另设训练分组的两种目的。
 
@@ -230,6 +230,19 @@
 | [第 112 页](https://jks-ai.bdfz.net/pdf/e91a6f80-2a9a-4452-a47e-b9ec164156ff#page=119) | 根据图形是否退化确定区间端点 | 几何量允许的端点及退化 |
 | [第 112 页](https://jks-ai.bdfz.net/pdf/e91a6f80-2a9a-4452-a47e-b9ec164156ff#page=119) | 用数轴距离定位绝对值图象的最低点与两侧 | 数轴动点距离与绝对值图象 |
 | [第 112 页](https://jks-ai.bdfz.net/pdf/e91a6f80-2a9a-4452-a47e-b9ec164156ff#page=119) | 用独立实点画只接受离散输入的函数图象 | 边数等离散输入的函数图象 |
+
+## 第二十三章的水费图、座位表与骑行图
+
+本组从水费折点反推用量，按年卡的水平收费段还原可能的到馆次数，并用实际成交价核对销售额。骑行图以离家距离为纵轴，返程与停留须分段读取。学生题中的模拟图表另给数据和单位。
+
+| 印刷页与原题 | 学习任务 |
+| --- | --- |
+| [第 124 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/131.jpg) · 习题23.2 · 综合运用第7题 | 用输入差比较截距未知时的三个函数值 |
+| [第 124 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/131.jpg) · 习题23.2 · 综合运用第9题 | 读水费折线，按门槛费用反推用水量 |
+| [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/139.jpg) · 探究1 · 表23.4-1与图23.4-2 | 从年卡收费表反查可能的全部到馆次数 |
+| [第 135 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/142.jpg) · 习题23.4 · 复习巩固第3题 | 先算相对原价的降幅，再把现价乘以本周销量 |
+| [第 135 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/142.jpg) · 习题23.4 · 综合运用第5题 | 以行号1为起点推算指定排的座位数 |
+| [第 136 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/143.jpg) · 习题23.4 · 拓广探索第8题 | 从离家距离折线求含休息时段的实际路程与平均速率 |
 
 ## 第二十三章　一次函数
 

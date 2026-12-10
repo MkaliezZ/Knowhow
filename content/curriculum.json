@@ -1447,6 +1447,36 @@
             "english.timeline-past.q1",
             "english.timeline-past.q2"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "unit": "Unit 5 Open to New Beginnings",
+          "location": "印刷第 45 页，2024 年审定本公开书影。第45页4b根据过去的明确时点及when引出的事件选择动词时态。题组用已给的时间词和实际先后续写两步过去故事。",
+          "reference": "https://q8.itc.cn/q_70/images01/20261020/080e00d7504044dc87f60e8e6d8b9402.jpeg",
+          "band": "初中",
+          "chapter": "Unit 5 · Grammar Focus · 各时态复习 · 第45页 · 按过去时间提示接续一段英语叙事",
+          "reader": "https://www.sohu.com/a/1090222739_122740674",
+          "diagnostic_questions": [
+            "english.timeline-past.q1",
+            "english.timeline-past.pep9lower-source-p45-transfer"
+          ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "unit": "Unit 5 Open to New Beginnings",
+          "location": "印刷第 45 页，2024 年审定本公开书影。第45页4b根据过去的明确时点及when引出的事件选择动词时态。题组用已给的时间词和实际先后续写两步过去故事。",
+          "reference": "https://q8.itc.cn/q_70/images01/20261020/080e00d7504044dc87f60e8e6d8b9402.jpeg",
+          "band": "初中",
+          "chapter": "Unit 5 · Grammar Focus · 各时态复习",
+          "reader": "https://www.sohu.com/a/1090222739_122740674",
+          "diagnostic_questions": [
+            "english.timeline-past.q1",
+            "english.timeline-past.pep9lower-source-p45-transfer"
+          ]
         }
       ]
     },
@@ -7186,6 +7216,23 @@
         "在晚上会发出五种光"
       ],
       "correct": 1
+    },
+    {
+      "id": "english.timeline-past.pep9lower-source-p45-transfer",
+      "topic": "english.timeline-past",
+      "type": "choice",
+      "prompt": "Complete the story in past time. “Last Friday I was setting out photographs when the bell rang. A minute later, …” Which ending keeps the order and the time clear?",
+      "options": [
+        "I will finish the display tomorrow.",
+        "the bell rings before I put out the photographs every day.",
+        "our teacher opened the doors and the visitors came in.",
+        "our teacher has opened the doors every Friday since then."
+      ],
+      "correct": 2,
+      "hint": "A minute later 仍指叙述中的上周五。",
+      "feedback": "铃响以后门开、参观者进来，都是过去发生的动作，用一般过去时保持时间一致。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

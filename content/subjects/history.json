@@ -47279,6 +47279,36 @@
             "history.modern-chinese-historiography-questions-sources-and-frameworks.q1",
             "history.modern-chinese-historiography-questions-sources-and-frameworks.q3"
           ]
+        },
+        {
+          "name": "梁启超《饮冰室合集》（选修原典）",
+          "volume": "《新史学》",
+          "grade": 12,
+          "unit": "史学入门",
+          "chapter": "中国之旧史，书影第4页 · 从史家的问题意识核对研究对象和材料",
+          "location": "印刷第 3 页（PDF 第 4 页）。《中国之旧史》此页依次讨论朝廷与国家、个人与群体等史学关注范围。题组用书的序言、正文目录和民众记录核对研究对象是否实际扩大。",
+          "reference": "https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-10jh001885-28778_%E9%A3%B2%E5%86%B0%E5%AE%A4%E5%90%88%E9%9B%86.pdf#page=4",
+          "reader": "https://commons.wikimedia.org/wiki/File:NLC416-10jh001885-28778_%E9%A3%B2%E5%86%B0%E5%AE%A4%E5%90%88%E9%9B%86.pdf",
+          "band": "高中",
+          "diagnostic_questions": [
+            "history.modern-chinese-historiography-questions-sources-and-frameworks.q1",
+            "history.modern-chinese-historiography-questions-sources-and-frameworks.q4"
+          ]
+        },
+        {
+          "name": "梁启超《饮冰室合集》（选修原典）",
+          "volume": "《新史学》",
+          "grade": 12,
+          "unit": "史学入门",
+          "chapter": "中国之旧史，书影第4页",
+          "location": "印刷第 3 页（PDF 第 4 页）。《中国之旧史》此页依次讨论朝廷与国家、个人与群体等史学关注范围。题组用书的序言、正文目录和民众记录核对研究对象是否实际扩大。",
+          "reference": "https://upload.wikimedia.org/wikipedia/commons/f/f6/NLC416-10jh001885-28778_%E9%A3%B2%E5%86%B0%E5%AE%A4%E5%90%88%E9%9B%86.pdf#page=4",
+          "reader": "https://commons.wikimedia.org/wiki/File:NLC416-10jh001885-28778_%E9%A3%B2%E5%86%B0%E5%AE%A4%E5%90%88%E9%9B%86.pdf",
+          "band": "高中",
+          "diagnostic_questions": [
+            "history.modern-chinese-historiography-questions-sources-and-frameworks.q1",
+            "history.modern-chinese-historiography-questions-sources-and-frameworks.q4"
+          ]
         }
       ]
     },
@@ -47331,6 +47361,36 @@
           "diagnostic_questions": [
             "history.herodotus-attributed-accounts-and-authorial-belief.q1",
             "history.herodotus-attributed-accounts-and-authorial-belief.q3"
+          ]
+        },
+        {
+          "name": "希罗多德《历史》（选修原典）",
+          "volume": "《历史》第七卷",
+          "grade": 12,
+          "unit": "史学入门",
+          "chapter": "第152节 · 把传闻归属和作者采信分栏登记",
+          "location": "印刷第 188 页（PDF 第 198 页）。麦考莱英译本第七卷第152节跨页。印刷第188页保留作者对记载传闻与采信的明确区分，并继续交代所转述说法。题组据此制作证据卡。",
+          "reference": "https://archive.org/download/historyofherodo02hero/historyofherodo02hero.pdf#page=198",
+          "reader": "https://www.gutenberg.org/cache/epub/2456/pg2456-images.html",
+          "band": "高中",
+          "diagnostic_questions": [
+            "history.herodotus-attributed-accounts-and-authorial-belief.q1",
+            "history.herodotus-attributed-accounts-and-authorial-belief.q5"
+          ]
+        },
+        {
+          "name": "希罗多德《历史》（选修原典）",
+          "volume": "《历史》第七卷",
+          "grade": 12,
+          "unit": "史学入门",
+          "chapter": "第152节",
+          "location": "印刷第 188 页（PDF 第 198 页）。麦考莱英译本第七卷第152节跨页。印刷第188页保留作者对记载传闻与采信的明确区分，并继续交代所转述说法。题组据此制作证据卡。",
+          "reference": "https://archive.org/download/historyofherodo02hero/historyofherodo02hero.pdf#page=198",
+          "reader": "https://www.gutenberg.org/cache/epub/2456/pg2456-images.html",
+          "band": "高中",
+          "diagnostic_questions": [
+            "history.herodotus-attributed-accounts-and-authorial-belief.q1",
+            "history.herodotus-attributed-accounts-and-authorial-belief.q5"
           ]
         }
       ]
@@ -64882,6 +64942,18 @@
       "unlocks": "history.historical-research-question-and-literature-gap-plan",
       "strength": "helpful",
       "reason": "先识别论著的研究问题、材料和推断，再根据历史文献的缺口和可查范围收窄自己的问题。"
+    },
+    {
+      "prerequisite": "chinese.review-research-claim-method-and-inference",
+      "unlocks": "history.modern-chinese-historiography-questions-sources-and-frameworks",
+      "strength": "helpful",
+      "reason": "先区分论著陈述的方法和实际采用的材料，再比较两位史家的研究对象、取证范围和解释。"
+    },
+    {
+      "prerequisite": "history.historical-evidence-matrix-independence-and-disagreement",
+      "unlocks": "history.herodotus-attributed-accounts-and-authorial-belief",
+      "strength": "helpful",
+      "reason": "在证据表分列传述者、文本作者及其他原件，再辨清谁提出说法、谁记录说法以及能否交叉核对。"
     }
   ],
   "questions": [
