@@ -65877,6 +65877,21 @@
             "chinese.classical-judgment-translation.pep8l-p064-basic",
             "chinese.classical-judgment-translation.q4"
           ]
+        },
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第六单元",
+          "chapter": "阅读综合实践 · 原典人物话语和后世评价 · 第154页 · 补出判断关系并保留被说明的人",
+          "location": "学生用书印刷第154页，国家平台第161图。本页综合实践把判断句、被动句和倒装句并列，在判断句一栏用陈胜与籍贯举例，要求整理结构相同的句子。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/161.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.classical-judgment-translation.pep9u-reading-154-basic",
+            "chinese.classical-judgment-translation.pep9u-reading-154-transfer"
+          ]
         }
       ]
     },
@@ -65946,6 +65961,21 @@
           "diagnostic_questions": [
             "chinese.classical-structural-zhi.pep8l-p135-basic",
             "chinese.classical-structural-zhi.q4"
+          ]
+        },
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第六单元",
+          "chapter": "阅读23 · 曹刿论战 · 第137页 · 从所在位置辨别两个“之”的作用",
+          "location": "学生用书印刷第137页，国家平台第144图。正文在同页分别写“小大之狱”和“故克之”，页下注又释“狱”为诉讼案件，可据语序和上下文区分连接与代称。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/144.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.classical-structural-zhi.pep9u-reading-137-basic",
+            "chinese.classical-structural-zhi.pep9u-reading-137-transfer"
           ]
         }
       ]
@@ -68742,6 +68772,21 @@
           "diagnostic_questions": [
             "chinese.explain-open-ended-evidence.q1",
             "chinese.explain-open-ended-evidence.q2"
+          ]
+        },
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第三单元",
+          "chapter": "阅读11 · 岳阳楼记 · 第52页 · 用两句相照应的文字支持对“忧”的解释",
+          "location": "学生用书印刷第52页，国家平台第59图。思考题要求结合具体语句分析写景、抒情与议论，末段列出在朝与在野两种位置中的忧思。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/59.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.explain-open-ended-evidence.pep9u-reading-52-basic",
+            "chinese.explain-open-ended-evidence.pep9u-reading-52-transfer"
           ]
         }
       ]
@@ -535823,6 +535868,96 @@
       "correct": 2,
       "hint": "把“联系成功”和“有没有电话号码”分别填进两栏。",
       "feedback": "记录中联系成功而缺少所谓必要条件，已构成反例。持有号码却联系失败只能说明号码不足以保证成功。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.explain-open-ended-evidence.pep9u-reading-52-basic",
+      "topic": "chinese.explain-open-ended-evidence",
+      "type": "choice",
+      "prompt": "有同学读《岳阳楼记》末段，认为作者写的“忧”越出了个人际遇。哪一处证据最直接支持这个解释？",
+      "options": [
+        "文末交代作文年月，说明这篇文章写在秋天。",
+        "他分写居高位时忧百姓、远离朝廷时忧君主，处境虽异，关怀都指向别人。",
+        "篇中用了反问语气，所以作者一定遇到了个人不幸。"
+      ],
+      "correct": 1,
+      "hint": "找出文中到底忧“谁”，再说明这个对象与解释的联系。",
+      "feedback": "写清“其民”“其君”两个对象，才能具体说明这份关怀怎样超出个人得失。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.explain-open-ended-evidence.pep9u-reading-52-transfer",
+      "topic": "chinese.explain-open-ended-evidence",
+      "type": "choice",
+      "prompt": "另一位同学把“进亦忧，退亦忧”解释成“作者认为快乐毫无价值”。怎样据本页文字调整这一解释？",
+      "options": [
+        "末段设问后就落了写作日期，日期可以证明作者反对一切快乐。",
+        "“进”与“退”方向相反，因此两处“忧”一定在说两件完全矛盾的事。",
+        "末段仍谈天下人何时能乐，所强调的是忧与乐的先后和所关心的对象。"
+      ],
+      "correct": 2,
+      "hint": "比较“忧”与后文谈“乐”的关系，能同时解释两处文字的判断更合适。",
+      "feedback": "文本既论忧也论乐；以天下人忧乐安排自己的先后，不能推出作者否定快乐。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.classical-structural-zhi.pep9u-reading-137-basic",
+      "topic": "chinese.classical-structural-zhi",
+      "type": "choice",
+      "prompt": "读“小大之狱”和“故克之”。哪一种批注既看见了“之”的位置，又说清楚了两句各指什么？",
+      "options": [
+        "前一句的“之”连接“小大”和“狱”；后一句的“之”作“克”的宾语，指上文的齐军。",
+        "前一句的“之”代指齐军；后一句的“之”连接“克”和后面的名词。",
+        "两句的“之”都表示“到……去”，只是所去地点省略了。"
+      ],
+      "correct": 0,
+      "hint": "先看“之”的后面有没有被修饰的名词，再看动词“克”需要什么对象。",
+      "feedback": "“小大之狱”说大小案件；“克之”说战胜了谁，宾语由“之”回指。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.classical-structural-zhi.pep9u-reading-137-transfer",
+      "topic": "chinese.classical-structural-zhi",
+      "type": "choice",
+      "prompt": "读自拟短句“园中之竹，童子护之”。若沿用课文中区分两个“之”的办法，哪一种解读合适？",
+      "options": [
+        "前一个代指童子；后一个表示竹所在的地点。",
+        "前一个连接“园中”与“竹”；后一个代指竹，是“护”的对象。",
+        "两个都要译成“的”，第二句的“护的”就是保护的意思。"
+      ],
+      "correct": 1,
+      "hint": "用“哪里的竹”和“护什么”分别追问。",
+      "feedback": "园中的竹子是所说的物；后一分句的动词是“护”，代词“之”把这一物接回句中。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.classical-judgment-translation.pep9u-reading-154-basic",
+      "topic": "chinese.classical-judgment-translation",
+      "type": "choice",
+      "prompt": "表格把“陈胜者，阳城人也”放在判断句一栏。哪种今译保留了句中人物和所断定的身份信息？",
+      "options": [
+        "陈胜是阳城人。",
+        "陈胜去过阳城。",
+        "阳城人见到了陈胜。"
+      ],
+      "correct": 0,
+      "hint": "把话题放在“是”之前，再看后半句说明人物的什么信息。",
+      "feedback": "原句说明陈胜的籍贯，以“是”显出判断；没有说出行或相见。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.classical-judgment-translation.pep9u-reading-154-transfer",
+      "topic": "chinese.classical-judgment-translation",
+      "type": "choice",
+      "prompt": "整理判断句时，学生补写自拟句“执灯者，村中医者也”。哪种翻译既写出判断，又没有添出新的动作？",
+      "options": [
+        "村里的医生把灯交给了别人。",
+        "举灯的人是村里的医生。",
+        "举灯的人正在村里学医。"
+      ],
+      "correct": 1,
+      "hint": "前半句给出要说明的人，后半句给出此人的身份。",
+      "feedback": "“执灯者”所指的人与“村中医者”是同一人；递灯、学医都未出现在原句中。",
       "transfer": true
     }
   ]

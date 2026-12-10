@@ -4142,3 +4142,12 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | [english-fltrp7l-outlook-transfer.wav](english-fltrp7l-outlook-transfer.wav) | The rehearsal started late for both singers. June worried there would be no time for the last song. Leo used the wait to check the words on his card. |
 | [english-fltrp7l-meal-basic.wav](english-fltrp7l-meal-basic.wav) | Pat suggested adding carrots to the soup. Jo said, keep the soup, but I would add beans. Those were their two suggestions. |
 | [english-fltrp7l-meal-transfer.wav](english-fltrp7l-meal-transfer.wav) | Lin said, take the bread off our picnic list. Chris disagreed. He wanted to keep the bread and add fruit instead. |
+
+## 人教八上英语核实日期与时间
+
+以下两段原创英语对话对应第23页的核实消息练习。使用 Microsoft Zira Desktop（en-US）离线合成。A 的语速档为 −1、音高加 3%，B 的语速档为 0、音高降 12%，说话人之间加入 0.20 秒停顿。
+
+| 文件 | 原创对话 |
+| --- | --- |
+| [english-pep8u-echo-basic.wav](english-pep8u-echo-basic.wav) | A: The art club meet-up is on Thursday at three. / B: Thursday? I thought you said Tuesday. / A: Thursday is right. Three o’clock, as before. |
+| [english-pep8u-echo-transfer.wav](english-pep8u-echo-transfer.wav) | B: We will rehearse in West Hall at four fifteen. / A: Did you say four fifty or four fifteen? / B: Four fifteen. A quarter past four. We are still in West Hall. |

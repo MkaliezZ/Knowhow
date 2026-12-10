@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "textbook_volume_coverage_civics_science_english_and_music",
+  "latest_verified_batch": "priority_textbook_motion_reading_operation_laws_chemistry_and_geography",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -23910,8 +23910,363 @@
       }
     ]
   },
+  "priority_textbook_motion_reading_operation_laws_chemistry_and_geography": {
+    "baseline_commit": "fe7af3ead3131308b45c162bb0f915ee50eeec43",
+    "verified_utc": "2026-12-10T07:54:10.930908+00:00",
+    "previous": {
+      "topics": 24177,
+      "questions": 131287,
+      "diagnostic_questions": 131271,
+      "diagnostic_topics": 24113,
+      "links": 33929,
+      "cross_subject_links": 5233,
+      "paired_diagnostic_topics": 22889,
+      "unpaired_diagnostic_topics": 1224
+    },
+    "current": {
+      "topics": 24178,
+      "questions": 131341,
+      "diagnostic_questions": 131325,
+      "diagnostic_topics": 24114,
+      "links": 33933,
+      "cross_subject_links": 5234,
+      "paired_diagnostic_topics": 22890,
+      "unpaired_diagnostic_topics": 1224
+    },
+    "delta": {
+      "topics": 1,
+      "questions": 54,
+      "diagnostic_questions": 54,
+      "diagnostic_topics": 1,
+      "links": 4,
+      "cross_subject_links": 1,
+      "paired_diagnostic_topics": 1,
+      "unpaired_diagnostic_topics": 0
+    },
+    "subjects": {
+      "english": {
+        "activities": 11,
+        "closed_existing": 0,
+        "new_topics": 0,
+        "new_questions": 22,
+        "reused_questions": 0,
+        "new_links": 1,
+        "source_groups": {
+          "pep8u": 11
+        }
+      },
+      "math": {
+        "activities": 5,
+        "closed_existing": 0,
+        "new_topics": 0,
+        "new_questions": 10,
+        "reused_questions": 0,
+        "new_links": 0,
+        "source_groups": {
+          "shanghai54-grade4-upper": 5
+        }
+      },
+      "chinese": {
+        "activities": 3,
+        "closed_existing": 0,
+        "new_topics": 0,
+        "new_questions": 6,
+        "reused_questions": 0,
+        "new_links": 0,
+        "source_groups": {
+          "pep-grade9-upper": 3
+        }
+      },
+      "physics": {
+        "activities": 4,
+        "closed_existing": 0,
+        "new_topics": 1,
+        "new_questions": 8,
+        "reused_questions": 0,
+        "new_links": 3,
+        "source_groups": {
+          "yue-required-one": 4
+        }
+      },
+      "chem": {
+        "activities": 3,
+        "closed_existing": 0,
+        "new_topics": 0,
+        "new_questions": 3,
+        "reused_questions": 3,
+        "new_links": 0,
+        "source_groups": {
+          "su-chem-principles": 3
+        }
+      },
+      "geo": {
+        "activities": 5,
+        "closed_existing": 0,
+        "new_topics": 0,
+        "new_questions": 5,
+        "reused_questions": 5,
+        "new_links": 0,
+        "source_groups": {
+          "hunan-resource-security": 5
+        }
+      }
+    },
+    "independent_activities": 31,
+    "distinct_source_pages": 29,
+    "distinct_practice_questions": 62,
+    "original_book_coverage": [
+      {
+        "subject": "英语",
+        "edition": "人教版初中英语（新教材）",
+        "volume": "八年级上册",
+        "registered_topics": 112,
+        "with_page_anchored_practice": 107,
+        "missing_practice_topic_ids": [
+          "english.chores-rotation-match-who-when",
+          "english.graduation-reflect-on-one-skill-and-evidence",
+          "english.group-conversation-keep-proposal-and-agreement-separate",
+          "english.old-new-technology-compare-what-a-task-can-do",
+          "english.recipe-scale-each-ingredient-by-same-factor"
+        ],
+        "guide": "content/textbooks/english-junior-pep-grade8-upper.md"
+      },
+      {
+        "subject": "数学",
+        "edition": "沪教版（五四学制，2022课标）",
+        "volume": "四年级上册",
+        "registered_topics": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": [],
+        "guide": "content/standards/math.md"
+      },
+      {
+        "subject": "语文",
+        "edition": "统编语文（义教修订教材）",
+        "volume": "九年级上册",
+        "registered_topics": 50,
+        "with_page_anchored_practice": 50,
+        "missing_practice_topic_ids": [],
+        "guide": "content/textbooks/chinese-junior-pep-grade9-upper.md"
+      },
+      {
+        "subject": "物理",
+        "edition": "粤教版（2017课标）",
+        "volume": "必修第一册",
+        "registered_topics": 3,
+        "with_page_anchored_practice": 2,
+        "missing_practice_topic_ids": [
+          "physics.infer-satellite-positioning-from-signal-travel-time-geometry-and-clock-offset"
+        ],
+        "guide": "content/textbooks/physics-senior-guangdong-motion.md"
+      },
+      {
+        "subject": "化学",
+        "edition": "苏教版（2017课标）",
+        "volume": "选择性必修1 化学反应原理",
+        "registered_topics": 3,
+        "with_page_anchored_practice": 3,
+        "missing_practice_topic_ids": [],
+        "guide": "content/textbooks/chemistry-senior-sujiao-reaction-principles.md"
+      },
+      {
+        "subject": "地理",
+        "edition": "湘教版（普通高中）",
+        "volume": "选择性必修3 资源、环境与国家安全",
+        "registered_topics": 7,
+        "with_page_anchored_practice": 5,
+        "missing_practice_topic_ids": [
+          "geography.battery-lithium-recycling-lead-time-and-primary-supply",
+          "geography.china-lithium-resource-types-belt-and-development-stage"
+        ],
+        "guide": "content/textbooks/geography-senior-hunan-resource-security.md"
+      }
+    ],
+    "priority_nine": {
+      "topics": 8148,
+      "paired": 8145,
+      "diagnostic_questions": 97394
+    },
+    "other_eight": {
+      "topics": 2462,
+      "paired": 1241,
+      "diagnostic_questions": 6863
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 3,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 244,
+      "信息科技": 161,
+      "体育与健康": 375,
+      "艺术": 398,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 43,
+      "综合实践活动": 0
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1167,
+      "groups_with_missing_practice": 628,
+      "priority_nine": {
+        "subject_edition_volume_groups": 770,
+        "groups_with_missing_practice": 389,
+        "unpaired_topic_volume_placements": 951
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 239,
+        "unpaired_topic_volume_placements": 1833
+      }
+    },
+    "verification": {
+      "release_sha256": "62a1e58a5fa69264e18b8adb91d818818c809d068bfe3e2f74d0c8a386bc5975",
+      "rust_tests": 191,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "format": true,
+      "clippy": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "source_files_verified": 29,
+      "live_sources_with_matching_sha256": 29,
+      "students": {
+        "http_requests": 499,
+        "interrupted": 31,
+        "edges": 4,
+        "activities": 31,
+        "correct_grades": 124,
+        "incorrect_grades_with_feedback": 62,
+        "completed_corrected_retries": 31,
+        "resumed_after_restart": 31,
+        "browser_graded": 62,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 31,
+        "browser_history_resumed": 31,
+        "separate_platform_and_direct_url": 31,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 75,
+        "completed_two_answer_sessions": 200,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 50,
+        "distinct_question_pairs": 37,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "older_lessons_browser": {
+        "http_requests": 108,
+        "interrupted": 6,
+        "edges": 0,
+        "activities": 6,
+        "correct_grades": 24,
+        "incorrect_grades_with_feedback": 12,
+        "completed_corrected_retries": 6,
+        "resumed_after_restart": 6,
+        "browser_graded": 12,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 6,
+        "browser_history_resumed": 6,
+        "separate_platform_and_direct_url": 6,
+        "sole_direct_url": 0
+      },
+      "old_volume_filters": 1553,
+      "original_chinese_book_and_cross_subject_routes": {
+        "passed": true,
+        "book": "content/textbooks/chinese-junior-pep-grade9-upper.json",
+        "prior_page_activities": 13,
+        "new_page_activities": 3,
+        "originals_checked": 75,
+        "page_activities_checked": 16,
+        "http_requests": 373
+      },
+      "original_lesson_selections": {
+        "english": {
+          "passed": true,
+          "original_entries": 11,
+          "focused_target_topics": 11,
+          "registered_target_pairs": 11,
+          "actual_answers": 66,
+          "http_requests": 122
+        },
+        "math": {
+          "passed": true,
+          "original_entries": 1,
+          "focused_target_topics": 1,
+          "registered_target_pairs": 1,
+          "actual_answers": 4,
+          "http_requests": 132
+        },
+        "chinese": {
+          "passed": true,
+          "original_entries": 0,
+          "focused_target_topics": 0,
+          "registered_target_pairs": 0,
+          "actual_answers": 0,
+          "http_requests": 133
+        },
+        "chem": {
+          "passed": true,
+          "original_entries": 5,
+          "focused_target_topics": 6,
+          "registered_target_pairs": 6,
+          "actual_answers": 24,
+          "http_requests": 186
+        },
+        "geo": {
+          "passed": true,
+          "original_entries": 5,
+          "focused_target_topics": 8,
+          "registered_target_pairs": 8,
+          "actual_answers": 32,
+          "http_requests": 253
+        },
+        "physics": {
+          "passed": true,
+          "original_entries": 0,
+          "focused_target_topics": 0,
+          "registered_target_pairs": 0,
+          "actual_answers": 0,
+          "http_requests": 254
+        }
+      },
+      "checked_registry_rows": 1167,
+      "registered_english_audio": [
+        {
+          "file": "english-pep8u-echo-basic.wav",
+          "sha256": "30ced412f2b0c0bd5acf7389091ad9136774b42781aea156e8aebcfc716afc83"
+        },
+        {
+          "file": "english-pep8u-echo-transfer.wav",
+          "sha256": "822674d6af9d3157f1fac46614596e7dfa4db9378883e8fbfa521b69338ec885"
+        }
+      ]
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/english-junior-pep-grade8-upper.md",
+      "content/standards/math.md",
+      "content/textbooks/chinese-junior-pep-grade9-upper.md",
+      "content/textbooks/physics-senior-guangdong-motion.md",
+      "content/textbooks/chemistry-senior-sujiao-reaction-principles.md",
+      "content/textbooks/geography-senior-hunan-resource-security.md"
+    ],
+    "scope": "九上语文把三个新活动挂到原课次，沪教四上五种运算律分别定位。粤教物理的北斗资料可说明不同阶段的服务范围，湘教地理对国内锂成矿带和退役电池回收时滞仍需相应正文。这些分册计数只涵盖在库记录。"
+  },
   "next_focus": {
-    "subject": "九门优先学科已登记 8,147 个知识点，其中 8,144 个已配同页基础题和迁移题，高中生物还有 3 个待配。其他八门普通学科有 1,221 个待配。用 coverage --by-volume 按版本和册次回查待配清单，并与教材目录和正文核对遗漏的知识点。小语种后置。",
+    "subject": "九门优先学科已登记 8,148 个知识点，其中 8,145 个已配同页基础题和迁移题，高中生物还有 3 个待配。其他八门普通学科有 1,221 个待配。优先九科不同版本和册次内还有 951 处待配记录。继续核正文、附录和未登记的知识点，小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

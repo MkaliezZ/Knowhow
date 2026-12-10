@@ -1,5 +1,7 @@
 # 复制给 Windows Codex
 
+六科新增 31 项教材原页选练。人教八上英语有 11 项，含辨认确认语气的两段原创录音。沪教四上数学用 5 项活动练习五种运算律，统编九上语文用 3 项活动细读文言文。粤教高中物理用 4 项活动区分位移与路程，苏教高中化学用 3 项活动分析析铜、腐蚀和反应速率，湘教高中地理用 5 项活动读矿区铁路图、碳排放资料和三条控制线。 [人教八上英语](../../content/textbooks/english-junior-pep-grade8-upper.md) · [沪教四上数学](../../content/standards/math.md) · [统编九上语文](../../content/textbooks/chinese-junior-pep-grade9-upper.md) · [苏教高中化学](../../content/textbooks/chemistry-senior-sujiao-reaction-principles.md) · [湘教高中地理](../../content/textbooks/geography-senior-hunan-resource-security.md) · [粤教高中物理](../../content/textbooks/physics-senior-guangdong-motion.md)
+
 四科新增 56 项原页选练。外研七下英语有 6 项，三处听力活动配有 6 段原创录音。四上、六上道德与法治有 9 项。苏教五上科学有 15 项，学生从实测条件和记录判断力与运动。高中艺术《音乐情境表演》有 26 项，可比较旋律、声部、唱词和舞台行动。 [外研七下英语](../../content/textbooks/english-junior-fltrp-grade7-lower.md) · [四上道德与法治](../../content/textbooks/civics-grade4.md) · [六上道德与法治](../../content/textbooks/civics-grade6.md) · [苏教五上科学](../../content/textbooks/science-sujiao-grade5-upper-practice.md) · [高中艺术《音乐情境表演》](../../content/textbooks/arts-senior-pep-musical-scenarios.md)
 
 四科新增 74 项原页选练。八下历史有 3 项，分别读工业统计的年份、建设分布图和汽车出厂照片。高中信息科技《数据与数据结构》有 16 项，高中艺术《影视与数字媒体艺术实践》有 21 项。沪教体育教师用书《体能全一册》有 34 项，学生练习比较计划、路线和记录，教师在课堂另评动作与体能。 [八下历史](../../content/textbooks/history-junior-eight-lower.md) · [数据与数据结构](../../content/textbooks/information-technology-senior.md) · [影视与数字媒体艺术实践](../../content/textbooks/arts-senior-shanghai-digital-media-practice.md) · [体育教师用书《体能全一册》](../../content/textbooks/physical-education-five-four-teachers.md)
@@ -72,7 +74,7 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,147 个知识点，其中 8,144 个可从同一原页完成基础题和迁移题。余下 3 个都在高中生物。其余八门普通学科还有 1,221 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,148 个知识点，其中 8,145 个可从同一原页完成基础题和迁移题。余下 3 个都在高中生物。其余八门普通学科还有 1,221 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
 《中外历史纲要（下）》的四个历史材料题组已分别核对教材背景和补充史料。罗塞塔石碑题可从铭文使用的文字和法令年代入手，罗马公民权题可对读敕令与纸草残本的年代，工人状况题可查恩格斯如何结合文献与走访，战后流离失所者题可用档案目录分开登记、迁居和返乡三类证据。四项已接入对应原页。 [大英博物馆展览指南](https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=23) · [吉森大学纸草收藏](https://www.uni-giessen.de/ub/de/ueber-uns/sam/papyri-ostraka-keilschrifttafeln/papyri) · [恩格斯致英国工人](https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch00.htm) · [阿罗尔森档案 DE ITS 3](https://collections.arolsen-archives.org/en/archive/3)
 

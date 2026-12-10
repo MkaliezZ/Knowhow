@@ -1207,6 +1207,36 @@
             "english.timeline-past.pep5-lower-page-73-basic",
             "english.timeline-past.grade5-04"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 1 Happy Holiday",
+          "chapter": "Unit 1 · Writing · 假期故事 · 第9页 · 区分一次旅行与叙述者平日的生活",
+          "location": "学生用书印刷第9页。3a把上次假期的一次目击同叙述者平时住在哪里放在一篇短文中，3b要求交代事情何时发生。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/18.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5700edda-c4c1-11ea-29c4-8fe2c1ca7beb&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.timeline-past.pep8u-past-basic",
+            "english.timeline-past.pep8u-past-transfer"
+          ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 1 Happy Holiday",
+          "chapter": "Unit 1 · Writing · 假期故事",
+          "location": "学生用书印刷第9页。3a把上次假期的一次目击同叙述者平时住在哪里放在一篇短文中，3b要求交代事情何时发生。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/18.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5700edda-c4c1-11ea-29c4-8fe2c1ca7beb&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.timeline-past.pep8u-past-basic",
+            "english.timeline-past.pep8u-past-transfer"
+          ]
         }
       ]
     },
@@ -6247,6 +6277,33 @@
       "correct": 1,
       "hint": "“望”是眼睛看见，“思”是心里想起。",
       "feedback": "诗人看到了月亮，心里想起了故乡。用不同画法可以把所见和所思分开。"
+    },
+    {
+      "id": "english.timeline-past.pep8u-past-basic",
+      "topic": "english.timeline-past",
+      "prompt": "游记作者今天仍住在海边。哪句话把平时的住处和上周日的行程都说清了？",
+      "hint": "把平时住处与一次具体的周日分开。",
+      "feedback": "live 描述仍然成立的住处，last Sunday 和 walked 把行程放在已经结束的那一天。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "I live by the sea. Last Sunday I walked to the lighthouse.",
+        "I lived by the sea last Sunday. Today I walk to the lighthouse.",
+        "I live by the sea. Every Sunday I walk to the lighthouse."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.timeline-past.pep8u-past-transfer",
+      "topic": "english.timeline-past",
+      "prompt": "为展板补一个词。I usually take photos on my walks. On last Saturday’s walk, I ___ a sketch instead. 用 make 的恰当形式。",
+      "hint": "第二句说的是已经结束的那一次。",
+      "feedback": "last Saturday’s walk 指已结束的行程，make 的过去式是 made。",
+      "transfer": true,
+      "type": "text",
+      "accepted": [
+        "made"
+      ]
     }
   ]
 }

@@ -1,5 +1,7 @@
 # 英语课标和教材的逐项核对
 
+人教版八年级上册新增11项原页活动，已配齐本册题组的知识点增至107/112。第23页可听两段原创录音辨认被重新确认的细节，书后听力原稿的三项活动练习阅读对话。 [八上英语原页选练](../textbooks/english-junior-pep-grade8-upper.md)
+
 外研七年级下册新增6项学生可选活动，其中3页配6段原创录音。学生能听调查的做法和结论、听人物怎样回应挫折、核对餐食安排被纠正的部分，还能从原页练习过去时及表达订正。人教PEP六下试教项目的7个候选目前保留出版社配套来源，新版学生书后续页仍待核对。[外研七下活动与来源](../textbooks/english-junior-fltrp-grade7-lower.md) · [人教PEP六下材料范围](../textbooks/english-primary-pep-grade6-lower.md)
 
 人教 PEP 三上、三下、四下和五下新增 47 项同页题组。三上已覆盖本册全部 45 个在库知识点。三下用鸡蛋、钟面与电话号码辨别数字的作用，读票面行号、座号的目标留待相符的原页。 [三上英语](../textbooks/english-primary-pep-grade3-upper.md) · [三下英语](../textbooks/english-primary-pep-grade3-lower.md) · [四下英语](../textbooks/english-primary-pep-grade4-lower.md) · [五下英语](../textbooks/english-primary-pep-grade5-lower.md)
@@ -23,7 +25,7 @@
 
 ## 从教材原页选择英语题组
 
-1,146 个在库英语知识点各有至少一个可按原页选择的基础、迁移题组。六上人教 PEP 本册 70 个登记点均有可点选的题组。 [六上原页选练](../textbooks/english-primary-pep-grade6-upper.md#本册知识点补充选练)
+1,149 个在库英语知识点各有至少一个可按原页选择的基础、迁移题组。六上人教 PEP 本册 70 个登记点均有可点选的题组。 [六上原页选练](../textbooks/english-primary-pep-grade6-upper.md#本册知识点补充选练)
 
 下表列出较早补齐的 17 个入口。表中按教材的实际使用年级列册次；同一项高中用法也可在高三专题复习中出现。
 

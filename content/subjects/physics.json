@@ -12868,6 +12868,51 @@
             "physics.compare-signed-displacement-and-path-length-after-a-direction-change.q1",
             "physics.compare-signed-displacement-and-path-length-after-a-direction-change.chapter-review-transfer"
           ]
+        },
+        {
+          "name": "粤教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第二节 位置 位移",
+          "chapter": "第二节 位置 位移 · 第9页 · 换一条路线后比较位移",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/22.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b10989ae-52a4-4b32-ad3f-0e8867744635&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "location": "印刷第 9 页。图1-2-4把几条不同路径的有向线段画在相同的起点和终点之间。",
+          "diagnostic_questions": [
+            "physics.compare-signed-displacement-and-path-length-after-a-direction-change.yue-motion-1-basic",
+            "physics.compare-signed-displacement-and-path-length-after-a-direction-change.yue-motion-1-transfer"
+          ]
+        },
+        {
+          "name": "粤教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第二节 位置 位移",
+          "chapter": "第二节 位置 位移 · 第11页 · 在移动的会合点重算返程距离",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/24.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b10989ae-52a4-4b32-ad3f-0e8867744635&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "location": "印刷第 11 页。例题用路线图对照出发时和返回时移动队伍的位置，返程在新的会合点截止。",
+          "diagnostic_questions": [
+            "physics.compare-signed-displacement-and-path-length-after-a-direction-change.yue-motion-2-basic",
+            "physics.compare-signed-displacement-and-path-length-after-a-direction-change.yue-motion-2-transfer"
+          ]
+        },
+        {
+          "name": "粤教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第二节 位置 位移",
+          "chapter": "第二节 位置 位移 · 第13页 · 比较整圈与半圈的端点",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/26.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b10989ae-52a4-4b32-ad3f-0e8867744635&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "location": "印刷第 13 页。练习第3题以跑道图比较绕完整圈后路程与位移，鼓励学生先确认终点。",
+          "diagnostic_questions": [
+            "physics.compare-signed-displacement-and-path-length-after-a-direction-change.yue-motion-4-basic",
+            "physics.compare-signed-displacement-and-path-length-after-a-direction-change.yue-motion-4-transfer"
+          ]
         }
       ]
     },
@@ -34312,6 +34357,40 @@
           ]
         }
       ]
+    },
+    {
+      "id": "physics.find-the-resultant-displacement-from-two-perpendicular-legs",
+      "title": "用相互垂直的两段运动求位移的大小和方向",
+      "subject": "物理",
+      "band": "高中",
+      "grade": 10,
+      "unit": "运动的描述",
+      "source": "moe-senior-physics-2025",
+      "section": "必修1 · 1.1.3 位移、速度与加速度",
+      "goal": "把垂直的两段直线运动画在同一坐标系中，连接起点和终点求位移的大小，并用象限或箭头表示方向。",
+      "explanation": "先标出终点相对起点向东或向西、向北或向南的距离。两段相互垂直时，位移的大小可以用勾股定理求出。把两段的长度相加得到沿途路程。",
+      "aliases": [
+        "平面位移",
+        "两段垂直运动",
+        "位移的大小与方向"
+      ],
+      "editions": [
+        {
+          "name": "粤教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第二节 位置 位移",
+          "chapter": "第二节 位置 位移 · 第13页 · 按两个垂直方向确定终点与位移",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/26.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b10989ae-52a4-4b32-ad3f-0e8867744635&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "location": "印刷第 13 页。练习第2题在东西、南北坐标轴上给出两段互相垂直的行程，要求比较路程与有向位移。",
+          "diagnostic_questions": [
+            "physics.find-the-resultant-displacement-from-two-perpendicular-legs.yue-motion-3-basic",
+            "physics.find-the-resultant-displacement-from-two-perpendicular-legs.yue-motion-3-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -41232,6 +41311,24 @@
       "unlocks": "physics.audit-household-electricity-savings-with-matched-service-and-on-time",
       "strength": "helpful",
       "reason": "读清标签给定的测量周期后，可以在相同服务和使用时间下估算节电量。"
+    },
+    {
+      "prerequisite": "math.pythagoras-right",
+      "unlocks": "physics.find-the-resultant-displacement-from-two-perpendicular-legs",
+      "strength": "helpful",
+      "reason": "起点与终点连成的线段是直角三角形的斜边，勾股定理可用两个垂直方向的长度求出位移大小。"
+    },
+    {
+      "prerequisite": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "unlocks": "physics.find-the-resultant-displacement-from-two-perpendicular-legs",
+      "strength": "helpful",
+      "reason": "先从路线中找准两个端点，再把两个方向的位置变化画成一个位移箭头。"
+    },
+    {
+      "prerequisite": "physics.find-the-resultant-displacement-from-two-perpendicular-legs",
+      "unlocks": "physics.distinguish-projectile-velocity-direction-from-displacement-direction",
+      "strength": "helpful",
+      "reason": "读懂水平与竖直位置变化合成的位移箭头，有助于把它和某一时刻的速度方向区分开。"
     }
   ],
   "questions": [
@@ -86705,6 +86802,126 @@
       "correct": 2,
       "hint": "比较测量用的整段时间和压缩机运转的那一段。",
       "feedback": "1.20 kWh 除以 24 h 得 0.05 kW。压缩机只在部分时段运转，所以运转时功率可以高于周期平均值。"
+    },
+    {
+      "id": "physics.compare-signed-displacement-and-path-length-after-a-direction-change.yue-motion-1-basic",
+      "topic": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "小颂从校门到图书馆，上午走花园，下午绕过球场。两次都从同一扇门出发，也到同一入口。哪一项可以确定相同？",
+      "options": [
+        "位移的大小和方向",
+        "走过的总路程",
+        "所用的时间"
+      ],
+      "correct": 0,
+      "hint": "画出每次出发点到到达点的箭头。",
+      "feedback": "两次箭头的起点、终点都相同，经过的位置可以不同。"
+    },
+    {
+      "id": "physics.compare-signed-displacement-and-path-length-after-a-direction-change.yue-motion-1-transfer",
+      "topic": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "地面向东为正。甲乙都从 +2 m 的标记处出发，最后停在 −3 m 处。乙中途向东绕了一段，甲一直向西。哪项判断成立？",
+      "options": [
+        "乙的位移比甲更向西",
+        "两人位移均为 −5 m，乙的路程较长",
+        "两人路程都是 5 m"
+      ],
+      "correct": 1,
+      "hint": "有向位移用终点坐标减起点坐标。再考虑乙多走的那一段。",
+      "feedback": "两人的端点相同。乙曾向东走，回到同一终点时比甲多走了一段往返路。"
+    },
+    {
+      "id": "physics.compare-signed-displacement-and-path-length-after-a-direction-change.yue-motion-2-basic",
+      "topic": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "直道旁的地面刻度向东增大。小车从 0 m 走到 90 m 处折返，回到 24 m 处和同伴会合。全程路程是多少？",
+      "options": [
+        "156 m",
+        "180 m",
+        "24 m"
+      ],
+      "correct": 0,
+      "hint": "返程从 90 m 到 24 m。",
+      "feedback": "去程 90 m，返程 66 m，路程合计 156 m。"
+    },
+    {
+      "id": "physics.compare-signed-displacement-and-path-length-after-a-direction-change.yue-motion-2-transfer",
+      "topic": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "接力活动中，记录员从 0 m 向东走到 120 m 再向西返回。同伴向东走，在 35 m 处与他会合。应怎样分别记录记录员的位移和路程？",
+      "options": [
+        "位移向西 85 m，路程 205 m",
+        "位移向东 35 m，路程 205 m",
+        "位移向东 35 m，路程 240 m"
+      ],
+      "correct": 1,
+      "hint": "以地面为参照标出实际会合位置。",
+      "feedback": "实际终点是起点以东 35 m。去程 120 m 加上返程 85 m，路程为 205 m。"
+    },
+    {
+      "id": "physics.find-the-resultant-displacement-from-two-perpendicular-legs.yue-motion-3-basic",
+      "topic": "physics.find-the-resultant-displacement-from-two-perpendicular-legs",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "操场上，小雨先向东走 6 m，再向北走 8 m。图上从起点指向终点的箭头应怎样标？",
+      "options": [
+        "长度 10 m，指向东北",
+        "长度 14 m，指向东北",
+        "长度 10 m，指向西南"
+      ],
+      "correct": 0,
+      "hint": "东、北两段是直角三角形的两条直角边。",
+      "feedback": "位移从起点指向终点。两直角边为 6 m、8 m，斜边为 10 m，终点在东北方向。"
+    },
+    {
+      "id": "physics.find-the-resultant-displacement-from-two-perpendicular-legs.yue-motion-3-transfer",
+      "topic": "physics.find-the-resultant-displacement-from-two-perpendicular-legs",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "校园地图上，一名同学先向南走 12 m，再向西走 5 m 到树下。另一名同学从同一起点直接沿直线走到同一棵树。哪项记录适用于两人？",
+      "options": [
+        "两人的路程均为 17 m",
+        "位移大小均为 13 m，方向均为西南",
+        "两人的位移大小均为 17 m，方向均向西"
+      ],
+      "correct": 1,
+      "hint": "标出相同端点，分别检查直线路程和折线路程。",
+      "feedback": "相同端点确定相同的位移。5、12 为直角边，斜边长 13 m。两人的路程分别为 17 m 和 13 m。"
+    },
+    {
+      "id": "physics.compare-signed-displacement-and-path-length-after-a-direction-change.yue-motion-4-basic",
+      "topic": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "小叶在一条每圈 300 m 的环形步道走完两圈，停在出发标记处。应如何记录这次运动？",
+      "options": [
+        "路程为零，位移 600 m",
+        "路程 600 m，位移为零",
+        "路程与位移大小都是 600 m"
+      ],
+      "correct": 1,
+      "hint": "先找出最后停的位置，再累计走过的长度。",
+      "feedback": "两圈的路程是 600 m，起点和终点重合。"
+    },
+    {
+      "id": "physics.compare-signed-displacement-and-path-length-after-a-direction-change.yue-motion-4-transfer",
+      "topic": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一条圆形步道每半圈的弧长是 94 m，直径为 60 m。小方从最西端沿步道走半圈到最东端。应怎样标注？",
+      "options": [
+        "路程 60 m，位移向东 94 m",
+        "路程 94 m，位移为零",
+        "路程 94 m，位移向东 60 m"
+      ],
+      "correct": 2,
+      "hint": "画出西端到东端的直线，并与半圆弧区别。",
+      "feedback": "脚下走的是半圆弧。两端的有向直线是从西向东的直径。"
     }
   ]
 }

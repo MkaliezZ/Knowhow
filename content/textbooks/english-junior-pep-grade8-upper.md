@@ -286,3 +286,23 @@ mm 的语气词和计量缩写在书中各有独立条目，练习也分别出�
 跨学科关系来自三个实际使用场景。先用数学单位区分毫米与千米，再解释英文测量标签。先理解科学课的传粉过程，再区分 pollen 与 pollination。先在语文里找动作和作用对象，再判断英文搭配里哪些位置可以替换。
 
 `GET /api/practice/english-junior-pep-grade8-upper-lexicon` 返回逐词原页、知识点和题号。按八年级、初中及返回的教材版本、册次和 `lessons[].section` 发起单项诊断。 [选练题证](english-junior-pep-grade8-upper-lexicon.json) · [逐词页码](english-junior-pep-grade8-upper-vocabulary.json)
+
+## 从教材原句到新情境
+
+本册已登记的112个知识点中，107个已有本册原页基础题和迁移题。以下11项保留原栏目名称，可在学习页选择具体的页内练习。第23页的两段原创录音供听辨核实消息，第95、96、101页按印刷对话做阅读判断。
+
+| 印刷页 | 页内练习 | 可从本页判断的内容 |
+| --- | --- | --- |
+| [7](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/16.jpg) | 把两件已发生的事和亲身感受写进游记 | 7月18日的日记从上午写到下午，记录出行、结识同学以及当时的感受，1c要求补时间线。 |
+| [9](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/18.jpg) | 区分一次旅行与叙述者平日的生活 | 3a把上次假期的一次目击同叙述者平时住在哪里放在一篇短文中，3b要求交代事情何时发生。 |
+| [23](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/32.jpg) | 听出被重新确认的细节并更新记录 | 语调示例借重复人名和日期向对方核实消息，日期对话最后由说话人确认是哪一天。 |
+| [25](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/34.jpg) | 让比较级、对象和数据方向对应 | 3c把两座城市并列，要求根据同一行数据用 than 完成句子。 |
+| [26](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/35.jpg) | 用 but 找到两组人对友谊的相反看法 | 1b的论坛开帖用 but 连接两组人对朋友应相似还是应有差异的不同主张，随后一名发帖人举例。 |
+| [35](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/44.jpg) | 先圈定候选范围再写最高级 | 3a和3b分别限定比较范围，例句有全部陆生动物，练习也给出三个指定候选。 |
+| [42](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/51.jpg) | 按完成条件还原说明中的动作顺序 | 1c列出的土豆泥步骤写明土豆须煮到变软，之后才可压泥；1d提示下一步怎样表达。 |
+| [44](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/53.jpg) | 按食材或计量单位选择 how much 与 how many | 2d给出食材清单，分别用 how much 询问牛肉、盐等用量，用 how many 询问彩椒、洋葱等个数。 |
+| [95](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/104.jpg) | 读准备房间的对话，针对需要提出帮助 | Unit 2 的完整印刷对话中，家人安排房间，Helen 主动提议在窗边放花，父亲回应并说明来客喜欢花。 |
+| [96](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/105.jpg) | 按两人的自述区分共有信息和个人回答 | Unit 3 完整访谈以两人都唱歌为已知背景，再分别询问空闲爱好；两人各给不同的个人回答。 |
+| [101](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/110.jpg) | 在接送便签上分开约定与交通条件 | Unit 8 接送对话的结尾把校门作为等候地点，说会在约定时间见面，同时提醒堵车时需要多等一会儿。 |
+
+一次家务分配和一张食材清单分别不足以推算换班安排和按份数同比例调整用量。聚会的集体决议、新旧技术完成同一任务的对照、毕业时用作品证明进步也仍待取证。课堂另外留存学生口头追问、同伴交流和独立写成的完整日记。

@@ -10,6 +10,8 @@ macro_rules! bundled_wavs {
 pub fn wav(name: &str) -> Option<&'static [u8]> {
     bundled_wavs!(
         name,
+        "english-pep8u-echo-basic.wav",
+        "english-pep8u-echo-transfer.wav",
         "english-fltrp7l-survey-basic.wav",
         "english-fltrp7l-survey-transfer.wav",
         "english-fltrp7l-outlook-basic.wav",

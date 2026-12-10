@@ -4,7 +4,7 @@
 
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11&catalogType=tchMaterial&subCatalog=dzjc) · [平台版本信息](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.json) · [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/1.jpg) · [目录一](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/4.jpg) · [目录二](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/5.jpg) · [目录三](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/6.jpg) · [目录四](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/7.jpg)
 
-本册目录设 75 个选练入口，覆盖 27 篇编号课文、诗歌活动探究、五次写作、五个阅读综合实践、两项专题学习、《简·爱》《唐诗三百首》整本书阅读及 8 首课外古诗词。这 75 个目录入口关联义教语文 2025 年修订课标第四学段 33 项要求、37 个去重知识点和 150 道原创诊断题。另有 11 个页内写作活动和 2 个议论文阅读活动，全册共有 88 个入口，关联 47 个不同知识点、176 道不同题目。
+本册目录设 75 个选练入口，覆盖 27 篇编号课文、诗歌活动探究、五次写作、五个阅读综合实践、两项专题学习、《简·爱》《唐诗三百首》整本书阅读及 8 首课外古诗词。这 75 个目录入口关联义教语文 2025 年修订课标第四学段 33 项要求、37 个去重知识点和 150 道原创诊断题。另有 11 个页内写作活动、2 个议论文阅读活动和 3 个文言文阅读活动，全册共有 91 个入口，关联 50 个不同知识点、182 道不同题目。
 
 44 个入口的题组用于学习准备。朗诵、写作、演讲、辩论和整本书阅读另用课堂表现、阅读档案与成稿取证。建立这 75 个目录入口时，新增 18 个可在常规学科诊断中独立选练的知识点和同数的辅助先修关系，其中 14 条跨学科。
 
@@ -139,3 +139,13 @@
 
 - **分清驳倒原说与支持新主张的两步**。学生在自行选择的短评上分别标出对方的理由、回应和作者的新主张。若文章还为新主张给出根据，另圈出该处，向同伴解释各句发挥的作用。 [教材第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/48.jpg)
 - **按推理方式判断结论能说多满**。学生从书评或科普短文摘出前提与结论，画出推理方向。互评时指出一处可保留的肯定语气和一处需要增加条件或改为推测的表述。 [教材第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/49.jpg)
+
+## 文言文原页选练
+
+下列三组题按页内选练登记，各自保留所属原课。每组给出一项有文字依据的判断，并换一个解释或语境复核。
+
+| 教材印刷页 | 独立选练 | 页上依据 |
+| --- | --- | --- |
+| [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/59.jpg) | 用两句相照应的文字支持对“忧”的解释 | 思考题要求结合具体语句分析写景、抒情与议论，末段列出在朝与在野两种位置中的忧思。 |
+| [第 137 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/144.jpg) | 从所在位置辨别两个“之”的作用 | 正文在同页分别写“小大之狱”和“故克之”，页下注又释“狱”为诉讼案件，可据语序和上下文区分连接与代称。 |
+| [第 154 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/161.jpg) | 补出判断关系并保留被说明的人 | 本页综合实践把判断句、被动句和倒装句并列，在判断句一栏用陈胜与籍贯举例，要求整理结构相同的句子。 |

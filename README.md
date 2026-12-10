@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,177 个知识点和发展目标，以及 131,271 道诊断题。33,929 条关系中有 5,233 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,144 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,221 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,109 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,178 个知识点和发展目标，以及 131,325 道诊断题。33,933 条关系中有 5,234 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,145 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,221 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,109 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+六科新增 31 项教材原页选练。人教八上英语有 11 项，含辨认确认语气的两段原创录音。沪教四上数学用 5 项活动练习五种运算律，统编九上语文用 3 项活动细读文言文。粤教高中物理用 4 项活动区分位移与路程，苏教高中化学用 3 项活动分析析铜、腐蚀和反应速率，湘教高中地理用 5 项活动读矿区铁路图、碳排放资料和三条控制线。 [人教八上英语](content/textbooks/english-junior-pep-grade8-upper.md) · [沪教四上数学](content/standards/math.md) · [统编九上语文](content/textbooks/chinese-junior-pep-grade9-upper.md) · [苏教高中化学](content/textbooks/chemistry-senior-sujiao-reaction-principles.md) · [湘教高中地理](content/textbooks/geography-senior-hunan-resource-security.md) · [粤教高中物理](content/textbooks/physics-senior-guangdong-motion.md)
 
 四科新增 56 项原页选练。外研七下英语有 6 项，三处听力活动配有 6 段原创录音。四上、六上道德与法治有 9 项。苏教五上科学有 15 项，学生从实测条件和记录判断力与运动。高中艺术《音乐情境表演》有 26 项，可比较旋律、声部、唱词和舞台行动。 [外研七下英语](content/textbooks/english-junior-fltrp-grade7-lower.md) · [四上道德与法治](content/textbooks/civics-grade4.md) · [六上道德与法治](content/textbooks/civics-grade6.md) · [苏教五上科学](content/textbooks/science-sujiao-grade5-upper-practice.md) · [高中艺术《音乐情境表演》](content/textbooks/arts-senior-pep-musical-scenarios.md)
 
