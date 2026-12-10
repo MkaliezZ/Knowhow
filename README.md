@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,098 个知识点和发展目标，以及 130,500 道诊断题。33,828 条关系中有 5,228 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,108 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 7 个待配。其余八门普通学科另有 1,540 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,108 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,100 个知识点和发展目标，以及 130,508 道诊断题。33,831 条关系中有 5,228 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,110 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 7 个待配。其余八门普通学科另有 1,540 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,108 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+外研英语四下第 25 页新增两段可播放的音高与响度听辨。人教 A 版数学选择性必修第三册第 41 页可分别选练古算四次方和三角垛计数。统编语文九上第 43 页新增标题、开头与结尾如何亮明论点的练习，并附短评改写的课堂评价方法。 [英语四下听辨](content/textbooks/english-primary-fltrp-grade4-lower.md) · [数学选必三](content/textbooks/math-senior-pep-a-selective-third-volume.md) · [语文九上写作](content/textbooks/chinese-junior-pep-grade9-upper.md)
 
 人教高中物理选择性必修第一册的 49 个索引词均可从首见页进入题组。高中生物补上 4 个成品资料判读题组；沪教小学体育二年级第六课和三年级前两课新增 23 项选练。劳动学科的 52 个在库知识点均可按原页选练，包含家庭劳动清单、跨岗位交接和高中志愿服务记录。 [选择性必修第一册物理索引](content/textbooks/physics-senior-pep-index.md) · [高中生物资料判读](content/standards/biology.md) · [小学体育](content/textbooks/physical-education-five-four.md) · [劳动分学段原页](content/textbooks/labor-page-practice.md)
 
@@ -24,7 +26,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 小学科学一至六年级十二册的 191 课均可按原页选练，共 365 项课内活动。一、二年级另有 16 项单元回顾，列出需要教师观察或查看的学生作品。高中思想政治七册的 58 个编号课次已有原页练习，全套另含两项综合探究。 [小学科学分册索引](content/standards/science.md) · [高中思想政治七册](content/textbooks/politics-senior-pep.md) · [地理调查与资料判读](content/textbooks/geography-senior-surveys-and-environment.md)
 
-数学已有 2,470 个在库知识点可按原页选练。道德与法治新增 63 项初中单元和课后活动，语文九上新增 10 个议论文片段练习。地理三册历史选修可按节读图，另有 11 个知识点可从思想政治教材读国际经济材料。 [数学逐页索引](content/textbooks/math-senior-historical-and-extension.md) · [道德与法治六册](content/textbooks/civics-junior-unit-activities.md) · [语文九上](content/textbooks/chinese-junior-pep-grade9-upper.md#议论文写作的页内练习) · [地理逐页来源](content/textbooks/geography-senior-historical-electives.md)
+数学已有 2,471 个在库知识点可按原页选练。道德与法治新增 63 项初中单元和课后活动，语文九上当时新增 10 个议论文片段练习。地理三册历史选修可按节读图，另有 11 个知识点可从思想政治教材读国际经济材料。 [数学逐页索引](content/textbooks/math-senior-historical-and-extension.md) · [道德与法治六册](content/textbooks/civics-junior-unit-activities.md) · [语文九上](content/textbooks/chinese-junior-pep-grade9-upper.md#议论文写作的页内练习) · [地理逐页来源](content/textbooks/geography-senior-historical-electives.md)
 
 高中化学三个选修系列已有 92 个原页活动。地理《宇宙与地球》九节均可选练，数学历史选修《选修2-2》可按页练习求导、积分与做功，生物新增成品标签、校园调查和物种鉴定的资料题。 [化学](content/standards/chemistry-elective-series.md) · [地理](content/textbooks/geography-senior-historical-cosmos.md) · [数学](content/textbooks/math-senior-historical-and-extension.md) · [生物](content/textbooks/biology-senior-project-records.md)
 
@@ -238,7 +240,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 外研版小学英语三年级下册已核对六个单元、三篇剧本及第 82–92 页附录。共有 525 个选练入口，关联 37 个知识点、18 项现行课标和 650 道原创诊断题，配 42 段听辨。200 个普通词项从分单元词表和 A–Z 进入同一题组，21 个专名及 22 个剧本词项可单练。第 29、34 页使用国家平台同审定版的另一份书影。 [外研版小学三下逐页对照](content/textbooks/english-primary-fltrp-grade3-lower.md)
 
-外研版小学英语四年级下册已核对六个单元和三篇剧本的 78 个印刷页，以及第 82–92 页词汇附录。111 个普通词项分别从分单元词表和 A–Z 进入同一题组。另有 10 个专名和 12 个剧本词项可单练。全册已登记 325 个选练入口，关联 39 个知识点、20 项现行课标与 428 道原创诊断题，含 36 段听辨。第 3、12、26、29、57 页已按同版整册 PDF 接入。 [外研版小学四下逐页对照](content/textbooks/english-primary-fltrp-grade4-lower.md)
+外研版小学英语四年级下册已核对六个单元和三篇剧本的 78 个印刷页，以及第 82–92 页词汇附录。111 个普通词项分别从分单元词表和 A–Z 进入同一题组。另有 10 个专名和 12 个剧本词项可单练。全册已登记 326 个选练入口，关联 39 个知识点、20 项现行课标与 430 道原创诊断题，含 38 段听辨。第 3、12、26、29、57 页已按同版整册 PDF 接入。 [外研版小学四下逐页对照](content/textbooks/english-primary-fltrp-grade4-lower.md)
 
 外研版小学英语四年级上册已核对六个单元、三篇剧本及第 82–92 页附录。434 个选练入口关联 41 个知识点、15 项现行课标和 538 道原创诊断题，配 40 段听辨。165 个普通词项从分单元词表和 A–Z 共用题组，13 个专名及 12 个剧本词项可单练。 [外研版小学四上逐页对照](content/textbooks/english-primary-fltrp-grade4-upper.md)
 

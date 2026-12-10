@@ -219089,6 +219089,21 @@
             "english.compare-music-features-and-personal-feeling.fltrp4-lower-p025-basic",
             "english.compare-music-features-and-personal-feeling.fltrp4-lower-p025-transfer"
           ]
+        },
+        {
+          "name": "外研版小学英语（三年级起点·新教材）",
+          "volume": "四年级下册",
+          "band": "小学",
+          "grade": 4,
+          "unit": "Unit 2 How do you feel today?",
+          "chapter": "Unit 2 How do you feel today? · Let’s explore · 用英语区分音高与响度",
+          "location": "印刷第 25 页 · 读懂活动卡上的 high/low 和 loud/quiet 两栏，听两次单音后选择与指定栏目相符的英语描述。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/30.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e7cf1b69-fa7b-19c5-6201-623f10c364b8&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.compare-music-features-and-personal-feeling.fltrp4-feelings-pitch-basic",
+            "english.compare-music-features-and-personal-feeling.fltrp4-feelings-volume-transfer"
+          ]
         }
       ]
     },
@@ -480618,6 +480633,38 @@
       "feedback": "这两句按图交代了风筝遇到的问题与解决结果。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "english.compare-music-features-and-personal-feeling.fltrp4-feelings-pitch-basic",
+      "topic": "english.compare-music-features-and-personal-feeling",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "音乐活动卡有两栏：“High or low?” 和 “Loud or quiet?”。先听 A，再听 B。如果现在只填写第一栏，哪句英语描述与录音相符？",
+      "options": [
+        "B is lower than A.",
+        "B is higher than A.",
+        "B has the same pitch as A."
+      ],
+      "correct": 1,
+      "hint": "先跟着 A 在心里哼一个音，再与 B 比较。第一栏问的是音高。",
+      "feedback": "B 的音高比 A 高，所以第一栏选 higher。录音用同样的时长和振幅生成两声，问题只要求比较音高。",
+      "audio": "english-fltrp4-lower-feelings-table-basic.wav"
+    },
+    {
+      "id": "english.compare-music-features-and-personal-feeling.fltrp4-feelings-volume-transfer",
+      "topic": "english.compare-music-features-and-personal-feeling",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "换一段录音。活动卡要分别回答 “High or low?” 和 “Loud or quiet?”。依次听 A 和 B，哪条英文记录把两栏都填对了？",
+      "options": [
+        "B is lower and quieter than A.",
+        "B has the same pitch as A, but B is louder.",
+        "B has the same pitch as A, but B is quieter."
+      ],
+      "correct": 2,
+      "hint": "可以复听两遍。第一遍轻哼 A 和 B 的音，第二遍留意哪个声音较轻。",
+      "feedback": "两声能哼成同一个音，B 的响度较小。音量变轻可以说 quieter，音高没有变低。",
+      "audio": "english-fltrp4-lower-feelings-table-transfer.wav"
     }
   ]
 }

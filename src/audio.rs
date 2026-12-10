@@ -552,6 +552,8 @@ pub fn wav(name: &str) -> Option<&'static [u8]> {
         "english-primary-fltrp4-lower-p021-transfer.wav",
         "english-primary-fltrp4-lower-p025-basic.wav",
         "english-primary-fltrp4-lower-p025-transfer.wav",
+        "english-fltrp4-lower-feelings-table-basic.wav",
+        "english-fltrp4-lower-feelings-table-transfer.wav",
         "english-primary-fltrp4-lower-p032-basic.wav",
         "english-primary-fltrp4-lower-p032-transfer.wav",
         "english-primary-fltrp4-lower-p033-basic.wav",

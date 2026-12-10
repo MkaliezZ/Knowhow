@@ -91535,6 +91535,21 @@
             "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.q1",
             "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.q3"
           ]
+        },
+        {
+          "name": "人教A版",
+          "volume": "选择性必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "数学探究 杨辉三角的性质与应用",
+          "chapter": "三角垛图 5 · 分开点算底层与缺层后的球数",
+          "location": "印刷第 41 页（PDF 第 46 页） · 图 5 与正文说明底层为每边 n 个球的实心三角形，逐层每边少一个球；古算示例给出底边 12 个。移走两层为自编盘点情境。",
+          "reference": "https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=46",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ffaba6c3-497d-47b0-b91a-784f43625507&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.pep-s3-yanghui-stack-basic",
+            "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.pep-s3-yanghui-stack-transfer"
+          ]
         }
       ]
     },
@@ -115654,6 +115669,40 @@
           "diagnostic_questions": [
             "math.elective-test-a-frieze-glide-reflection-by-composing-a-flip-and-a-half-period-shift.symmetry-groups-p39-basic",
             "math.elective-test-a-frieze-glide-reflection-by-composing-a-flip-and-a-half-period-shift.symmetry-groups-p39-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion",
+      "title": "把古算“三乘方”写成方程，用二项展开检验候选正根",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "unit": "杨辉三角的性质与应用",
+      "section": "探究 · 计数原理",
+      "goal": "按古算用语写出四次方程，从杨辉三角取系数并展开候选正数的四次方，检验它是否等于给定的积。",
+      "explanation": "原页用“三乘方”表示今天的四次方。题目给出积，要求找一个正数 x，使 x 的四次方恰好等于这个积。把候选数写成两个便于计算的数的和或差，四次展开要保留五项；系数依次为 1、4、6、4、1，差的奇次项带负号。",
+      "source": "moe-senior-math-2025",
+      "aliases": [
+        "三乘方",
+        "古算开四次方",
+        "用杨辉三角验算四次方"
+      ],
+      "editions": [
+        {
+          "name": "人教A版",
+          "volume": "选择性必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "数学探究 杨辉三角的性质与应用",
+          "chapter": "古算开方 · 由“三乘方”列方程并检验候选正根",
+          "location": "印刷第 41 页（PDF 第 46 页） · 原页给出古算的积与现代四次方程，并说明古人借杨辉三角各行系数开方。练习用现代二项展开核验正根。",
+          "reference": "https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=46",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ffaba6c3-497d-47b0-b91a-784f43625507&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion.pep-s3-yanghui-root-basic",
+            "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion.pep-s3-yanghui-root-transfer"
           ]
         }
       ]
@@ -147933,6 +147982,18 @@
       "unlocks": "math.elective-test-a-frieze-glide-reflection-by-composing-a-flip-and-a-half-period-shift",
       "strength": "helpful",
       "reason": "把两个变换按先后次序复合，能说明同一滑动反射做两次为何正好得到一次平移。"
+    },
+    {
+      "prerequisite": "math.count-prove-the-binomial-theorem-by-choosing-which-factors-supply-the-second-addend",
+      "unlocks": "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion",
+      "strength": "helpful",
+      "reason": "从四个括号选择取项的位置，就能检验候选数四次方所需的 1、4、6、4、1 五个系数。"
+    },
+    {
+      "prerequisite": "math.translate-an-increasing-row-stack-into-a-triangular-total-model",
+      "unlocks": "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts",
+      "strength": "helpful",
+      "reason": "先按 1 至 k 的行数和求出一个三角形层的球数，再按层累计或扣除指定层。"
     }
   ],
   "questions": [
@@ -456724,6 +456785,62 @@
       "correct": 0,
       "hint": "写出第一次变换后的顶点，再按第二个规则重排。",
       "feedback": "R 将原顶点送到(1,1,−1)，接着 S 交换第一与第三坐标，得到(−1,1,1)。"
+    },
+    {
+      "id": "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion.pep-s3-yanghui-root-basic",
+      "topic": "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion",
+      "prompt": "古算题给定积 1 336 336，问哪个正数的“三乘方”等于这个积。按教材说明，当时把平方称为自乘、立方称为再自乘。设所求的正数为 x。有人试取 34＝30＋4，哪一份验算单能同时检验方程和取值？",
+      "hint": "先从自乘到再自乘往后数一次，再想四个相同括号相乘时怎样取项。",
+      "feedback": "按这道题的古算用法应列 x⁴＝1 336 336。四个括号中恰从两个取 4，有 6 种选法。五项之和为 810 000＋432 000＋86 400＋7 680＋256＝1 336 336，故 34 符合所求正数的条件。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "列 x³＝1 336 336，用 1、3、3、1 展开 (30＋4)³。",
+        "列 x⁴＝1 336 336，用 1、4、6、4、1 展开 (30＋4)⁴。",
+        "列 x⁴＝1 336 336，将 30⁴ 和 4⁴ 直接相加。",
+        "列 4x＝1 336 336，用 4×30＋4×4 检验。"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion.pep-s3-yanghui-root-transfer",
+      "topic": "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion",
+      "prompt": "你要仿照古算题编一张新题卡，请读者依据给定的积求正数。卡片沿用“三乘方”表示四次方，希望读者求出的正数是 29，于是把 29 写成 30−1。用二项展开验算后，题卡上应填写的积是多少？",
+      "hint": "从四个括号 (30−1) 中取一个、两个、三个负数时，分别有几种取法？逐项保留符号。",
+      "feedback": "用系数 1、4、6、4、1 展开得到 30⁴−4×30³＋6×30²−4×30＋1＝810 000−108 000＋5 400−120＋1＝707 281。只算 30⁴−1 会漏掉三个混合项，末项的符号也会错。",
+      "transfer": true,
+      "type": "number",
+      "value": 707281.0,
+      "tolerance": 1e-06,
+      "unit": ""
+    },
+    {
+      "id": "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.pep-s3-yanghui-stack-basic",
+      "topic": "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts",
+      "prompt": "图 5 的三角垛每层都用圆球排成实心三角形。原题说底层每边有 12 个球。从一个顶点逐行数底层，各行有 1 至 12 个球。只给底层贴标签，需要多少张？",
+      "hint": "数的是一个完整三角形。把第一行和最后一行配成一组，再继续往中间配。",
+      "feedback": "底层的 12 行可配为 6 组，每组 13 个球，共 78 个。12 是一条边上的球数，144 是 12 行每行都摆 12 个的方阵，364 则把整垛各层都算进去了。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "12 张",
+        "144 张",
+        "364 张",
+        "78 张"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.pep-s3-yanghui-stack-transfer",
+      "topic": "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts",
+      "prompt": "展台原有一座完整的三角垛。顶层 1 个球，向下各层的每边依次有 2 至 12 个球，各层都摆成实心三角形。为展示内部结构，工作人员把最上面两层的球全部移走。展台原处还剩多少个球？",
+      "hint": "从顶层往下，第 k 层有 k(k＋1)/2 个球。先求全垛，再核对移走的是哪两层。",
+      "feedback": "按层相加，完整三角垛有 1＋3＋6＋10＋15＋21＋28＋36＋45＋55＋66＋78＝364 个球。移走的是一球层与三球层，余 364−1−3＝360 个。",
+      "transfer": true,
+      "type": "number",
+      "value": 360.0,
+      "tolerance": 1e-06,
+      "unit": "个"
     }
   ]
 }

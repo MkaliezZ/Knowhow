@@ -225965,6 +225965,58 @@
           ]
         }
       ]
+    },
+    {
+      "id": "chinese.place-an-argumentative-claim-where-the-reader-needs-it",
+      "title": "按读者与材料选择亮明中心论点的位置",
+      "subject": "语文",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第二单元",
+      "section": "议论文写作 · 观点的呈现位置",
+      "goal": "识别标题亮明、开篇提出和结尾归结的中心论点，根据短评的读者、用途及材料顺序选择一种布局并说明理由。",
+      "explanation": "先找表达明确判断的句子。标题可以直接提出主张，也可以只交代话题；正文可以开篇亮明主张再分析，也可以先呈现事实再在结尾归结。安排位置时要问读者在哪一步最需要知道作者的判断，并检查材料能否支撑它。",
+      "source": "zh-comp-2025",
+      "aliases": [
+        "标题亮明论点",
+        "开篇提出论点",
+        "结尾归结论点"
+      ],
+      "editions": [
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "九年级上册",
+          "band": "初中",
+          "grade": 9,
+          "unit": "第二单元",
+          "chapter": "写作 · 观点要明确 · 第43页 · 选择亮明中心论点的位置",
+          "location": "印刷第 43 页 · 识别标题亮明、开篇提出和结尾归结的中心论点，根据短评的读者、用途及材料顺序选择一种布局并说明理由。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/50.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.place-an-argumentative-claim-where-the-reader-needs-it.pep9-claim-position-basic",
+            "chinese.place-an-argumentative-claim-where-the-reader-needs-it.pep9-claim-position-transfer"
+          ]
+        },
+        {
+          "name": "义务教育语文课程标准（2025年修订）",
+          "volume": "第四学段",
+          "grade_range": [
+            7,
+            9
+          ],
+          "band": "初中",
+          "unit": "表达与交流",
+          "chapter": "第四学段 · 表达与交流第5项",
+          "location": "印刷第 16 页 · 学段要求。结合表达目的和读者安排段落先后，本题组用标题、开头、结尾三种布局检查论点出现的位置。",
+          "reader": "https://fxzx.qpedu.cn/jhzx/kcjs/kcbz/511663.htm",
+          "reference": "https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=19",
+          "diagnostic_questions": [
+            "chinese.place-an-argumentative-claim-where-the-reader-needs-it.pep9-claim-position-basic",
+            "chinese.place-an-argumentative-claim-where-the-reader-needs-it.pep9-claim-position-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -231313,6 +231365,12 @@
       "unlocks": "chinese.assign-distinct-subclaims-to-an-argument-outline",
       "strength": "helpful",
       "reason": "由形象材料提炼出可讨论的立意之后，再安排各段如何分步论证它。"
+    },
+    {
+      "prerequisite": "chinese.state-a-testable-standpoint-with-a-clearly-delimited-topic",
+      "unlocks": "chinese.place-an-argumentative-claim-where-the-reader-needs-it",
+      "strength": "helpful",
+      "reason": "先明确文章支持什么及主张的范围，才能比较同一论点出现在标题、开头或结尾时对读者的作用。"
     }
   ],
   "questions": [
@@ -534203,6 +534261,36 @@
       "correct": 2,
       "hint": "形象所说明的是视角变化，还是绝对的居住条件？",
       "feedback": "材料说明改变观察角度可能带来新认识，不能证明离家是学习的唯一条件。"
+    },
+    {
+      "id": "chinese.place-an-argumentative-claim-where-the-reader-needs-it.pep9-claim-position-basic",
+      "topic": "chinese.place-an-argumentative-claim-where-the-reader-needs-it",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "下面三则短评都谈排队。甲的题目是《给下车的人留条路》，正文解释这样做的理由。乙的题目是《车门口》，首句说“站在两侧候车更方便大家”，后面举例。丙也题作《车门口》，先写人群让路前后的两次经过，末句才说“所以，等车的人应先让出下车通道”。按甲、乙、丙的顺序，三篇各在哪里首次亮明主张？",
+      "options": [
+        "标题、开头、结尾",
+        "标题、结尾、开头",
+        "开头、标题、结尾"
+      ],
+      "correct": 0,
+      "hint": "只报出讨论对象的标题还没有说作者主张什么。按阅读顺序找第一次看得出立场的地方。",
+      "feedback": "甲的标题已经提出让路的主张；乙的标题只给场景，首句才表态；丙列出两次经历后由末句提出主张。"
+    },
+    {
+      "id": "chinese.place-an-argumentative-claim-where-the-reader-needs-it.pep9-claim-position-transfer",
+      "topic": "chinese.place-an-argumentative-claim-where-the-reader-needs-it",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "校园刊物要介绍两次图书归还试行记录：走回服务台还书时常排长队，增设还书箱后，高峰等待缩短了。编辑希望未见过这两次记录的读者能先比较材料，再看到作者对下个月的建议。哪份提纲符合这次约稿？",
+      "options": [
+        "标题直接写“下月应保留还书箱”，开头重复这项建议，末段列两次记录",
+        "用“午休还书的两个星期”作标题，正文按相同时段并列两次记录，结尾据此建议下月在高峰继续设箱",
+        "用“午休还书的两个星期”作标题，先比较两次记录，结尾只重报等待时长，把是否保留留给读者猜"
+      ],
+      "correct": 1,
+      "hint": "同时核对两件事：读者何时看到可以比较的材料，文末能否找到作者明确、适度的建议。",
+      "feedback": "第二份让读者先看到同一时段的差异，再读到与高峰时段相称的建议。第一份适合需要迅速看到主张的场合，第三份尚未表达作者怎样主张。"
     }
   ]
 }

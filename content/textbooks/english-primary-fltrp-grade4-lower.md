@@ -2,7 +2,7 @@
 
 孙有中主编，外语教学与研究出版社，三年级起点。国家中小学智慧教育平台于 2026 年 3 月 2 日上架此书，书影编号为印刷页加 5。 [国家平台阅读器](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e7cf1b69-fa7b-19c5-6201-623f10c364b8&catalogType=tchMaterial&subCatalog=tchMaterial) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/1.jpg) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/6.jpg)
 
-依据 2025 年修订义务教育英语课程标准第一级。已核对六个单元及三篇剧本中的 **78 个印刷页**和第 82–92 页词汇附录。共 **325 个选练入口、39 个关联知识点、20 项课标要求及 428 道原创诊断题**，配有 36 段听辨。111 个普通词项各有基础题和迁移题，分单元词表与 A–Z 共用题组。第 91 页的 10 个专名和第 92 页的 12 个剧本词项也可逐项练习。
+依据 2025 年修订义务教育英语课程标准第一级。已核对六个单元及三篇剧本中的 **78 个印刷页**和第 82–92 页词汇附录。共 **326 个选练入口、39 个关联知识点、20 项课标要求及 430 道原创诊断题**，配有 38 段听辨。111 个普通词项各有基础题和迁移题，分单元词表与 A–Z 共用题组。第 91 页的 10 个专名和第 92 页的 12 个剧本词项也可逐项练习。
 
 印刷第 3、12、26、29、57 页已核对同版整册 PDF 的可见页脚，并各配两道原创题。
 
@@ -59,6 +59,7 @@
 | [23](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/28.jpg) | Hit it big · 给自己设计的面具配一句话 | 让表达的感受、面具细节和展示时的问题相互对应。 根据自己的表达选择面具特征。展示时允许同伴提出猜想，由设计者确认。 |
 | [24](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/29.jpg) | Wrap up · 让问题和动作、感受对应 | 区分问正在做的事与问当时的感受，回应相应问题。 |
 | [25](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/30.jpg) | Let’s explore · 比较乐曲可听见的特征 | 把速度、强弱等听到的特征与自己报告的感受分别记录。 两人听同一段材料，分别记录声音特征和感受，再对照共同听到的线索。 |
+| [25](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/30.jpg) | Let’s explore · 用英语区分音高与响度 | 听两段原创单音对比录音，按 high/low 与 loud/quiet 两栏分别记录。基础题只改变音高，迁移题保持音高相同、减小第二声音量。课堂可让学生读出两栏记录，再与同伴复听核对。 |
 
 ## Unit 3 Everyone’s got talent!
 

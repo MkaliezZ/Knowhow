@@ -4,9 +4,9 @@
 
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11&catalogType=tchMaterial&subCatalog=dzjc) · [平台版本信息](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.json) · [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/1.jpg) · [目录一](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/4.jpg) · [目录二](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/5.jpg) · [目录三](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/6.jpg) · [目录四](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/7.jpg)
 
-本册目录设 75 个选练入口，覆盖 27 篇编号课文、诗歌活动探究、五次写作、五个阅读综合实践、两项专题学习、《简·爱》《唐诗三百首》整本书阅读及 8 首课外古诗词。关联义教语文 2025 年修订课标第四学段 33 项要求、37 个去重知识点和 150 道独立编写的诊断题。
+本册目录设 75 个选练入口，覆盖 27 篇编号课文、诗歌活动探究、五次写作、五个阅读综合实践、两项专题学习、《简·爱》《唐诗三百首》整本书阅读及 8 首课外古诗词。这 75 个目录入口关联义教语文 2025 年修订课标第四学段 33 项要求、37 个去重知识点和 150 道原创诊断题。加上 11 个页内写作活动，全册共有 86 个入口，关联 45 个不同知识点、172 道不同题目。
 
-44 个入口的题组用于学习准备。朗诵、写作、演讲、辩论和整本书阅读另用课堂表现、阅读档案与成稿取证。新增 18 个可在常规学科诊断中独立选练的知识点和同数的辅助先修关系，其中 14 条跨学科。
+44 个入口的题组用于学习准备。朗诵、写作、演讲、辩论和整本书阅读另用课堂表现、阅读档案与成稿取证。建立这 75 个目录入口时，新增 18 个可在常规学科诊断中独立选练的知识点和同数的辅助先修关系，其中 14 条跨学科。
 
 接口 `GET /api/practice/chinese-junior-pep-grade9-upper` 返回原页、课标关联和课堂观察项。选练时使用语文、年级 9、初中，以及返回的 `edition`、`volume` 和 `lessons[].section`。
 
@@ -117,10 +117,11 @@
 
 ## 议论文写作的页内练习
 
-第二、三、五单元的三次写作另有 10 个可独立选择的片段练习。学生先判断论据与观点能否相互支持，再为自己的作文补写理由、处理反例或修改段落次序。教师可对照初稿和改稿核查学生如何使用证据。接口的 `page_activities` 给出所属目录栏目、印刷页和两道题号，按其中的 `section` 可直接开始诊断。
+第二、三、五单元的三次写作另有 11 个可独立选择的片段练习。第 43 页可以比较在标题、开篇或结尾亮明中心论点的效果。写短评时，请同伴指出最先读出主张的位置，作者再结合读者和写作目的说明布局理由。学生先判断论据与观点能否相互支持，再为自己的作文补写理由、处理反例或修改段落次序。教师可对照初稿和改稿核查学生如何使用证据。接口的 `page_activities` 给出所属目录栏目、印刷页和两道题号，按其中的 `section` 可直接开始诊断。
 
 | 单元 | 页内选练 | 印刷页 |
 | --- | --- | ---: |
+| 第二单元 | 选择亮明中心论点的位置 | [43](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/50.jpg) |
 | 第二单元 | 说明论据如何支持结论，并检查例外和替代解释 | [44](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/51.jpg) |
 | 第二单元 | 界定论题后清楚陈述可讨论的立场 | [44](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/51.jpg) |
 | 第二单元 | 在说服信中回应收信人的具体顾虑并约定可核对的办法 | [45](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/52.jpg) |

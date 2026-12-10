@@ -20329,8 +20329,525 @@
       "content/standards/STATUS.md"
     ]
   },
+  "english_pitch_math_yang_hui_and_chinese_claim_placement": {
+    "recorded_on": "2026-12-09",
+    "baseline_commit": "62ef3da2ecdc0a58e79ea09b07d17b8b08442ebf",
+    "catalog": {
+      "topics": 24100,
+      "questions": 130524,
+      "diagnostic_questions": 130508,
+      "diagnostic_topics": 24036,
+      "links": 33831,
+      "cross_subject_links": 5228,
+      "paired_diagnostic_topics": 22489,
+      "unpaired_diagnostic_topics": 1547
+    },
+    "changes": {
+      "topics": 2,
+      "questions": 8,
+      "diagnostic_questions": 8,
+      "diagnostic_topics": 2,
+      "links": 3,
+      "cross_subject_links": 0,
+      "paired_diagnostic_topics": 2,
+      "unpaired_diagnostic_topics": 0
+    },
+    "subjects": {
+      "english": {
+        "activities": 1,
+        "new_topics": 0,
+        "new_questions": 2,
+        "reused_questions": 0,
+        "closed_existing": 0,
+        "distinct_target_topics": 1,
+        "distinct_questions": 2,
+        "new_links": 0,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "english": 1
+        },
+        "append_sha256": "0fce7bf6b407140b8a760467a447d8f3cab71adb7798eb0937c75da7f8a90942"
+      },
+      "chinese": {
+        "activities": 1,
+        "new_topics": 1,
+        "new_questions": 2,
+        "reused_questions": 0,
+        "closed_existing": 0,
+        "distinct_target_topics": 1,
+        "distinct_questions": 2,
+        "new_links": 1,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "chinese": 1
+        },
+        "append_sha256": "cf64935cb0318a16cf72be2fb4b4f9c07b8dc4b9488e0a98d62b92d847d43e9e"
+      },
+      "math": {
+        "activities": 2,
+        "new_topics": 1,
+        "new_questions": 4,
+        "reused_questions": 0,
+        "closed_existing": 0,
+        "distinct_target_topics": 2,
+        "distinct_questions": 4,
+        "new_links": 2,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "pep-a-selective-third": 2
+        },
+        "append_sha256": "9c495903529d34d01f38d191ed880cc0a69417052101e8cd5d81e30894541d30"
+      }
+    },
+    "books": {
+      "english": {
+        "previous": {
+          "entries": 325,
+          "topics": 39,
+          "questions": 428,
+          "requirements": 20,
+          "audio_files": 36
+        },
+        "current": {
+          "entries": 326,
+          "topics": 39,
+          "questions": 430,
+          "requirements": 20,
+          "audio_files": 38
+        },
+        "original_sections": 325,
+        "current_sections": 326,
+        "previous_page_activities": 0,
+        "current_page_activities": 0
+      },
+      "chinese": {
+        "previous": {
+          "entries": 85,
+          "topics": 44,
+          "questions": 170,
+          "requirements": 33,
+          "audio_files": 0
+        },
+        "current": {
+          "entries": 86,
+          "topics": 45,
+          "questions": 172,
+          "requirements": 33,
+          "audio_files": 0
+        },
+        "original_sections": 75,
+        "current_sections": 75,
+        "previous_page_activities": 10,
+        "current_page_activities": 11
+      },
+      "math": {
+        "previous": {
+          "entries": 191,
+          "topics": 157,
+          "questions": 373
+        },
+        "current": {
+          "entries": 193,
+          "topics": 159,
+          "questions": 377
+        }
+      }
+    },
+    "priority_nine": {
+      "topics": 8117,
+      "diagnostic_questions": 97111,
+      "with_page_reference": 8113,
+      "with_page_anchored_practice": 8110
+    },
+    "other_eight": {
+      "topics": 2415,
+      "diagnostic_questions": 6329,
+      "with_page_reference": 2018,
+      "with_page_anchored_practice": 875
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 7,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 319,
+      "信息科技": 220,
+      "体育与健康": 457,
+      "艺术": 485,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 59,
+      "综合实践活动": 0
+    },
+    "subject_notes": {
+      "英语": "外研四下第25页新增音高和音量两组实际可听音频；原页的速度与感受练习保留。",
+      "数学": "人教A版选择性必修第三册第41页补入古算中用二项展开验四次方及三角垛分层计数。",
+      "语文": "统编九上第43页补入根据读者与用途选择论点位置。对应第四学段表达与交流第5项按原登记页码接入；本次课标转载站返回403，教材原页另外核对。"
+    },
+    "verification": {
+      "binary_sha256": "005e1c60b92781c02f58a6cc71a73b4821896f5d0ce5707ad9f8eb7b0216b470",
+      "rust_tests": 189,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "new_activity_replay": {
+        "http_requests": 76,
+        "interrupted": 4,
+        "edges": 3,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "regression": {
+        "http_requests": 72,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "sqlite_readback": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 27,
+        "completed_two_answer_sessions": 60,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 15,
+        "distinct_question_pairs": 12,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "representative_subject_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 98
+      },
+      "original_textbooks": {
+        "chinese": {
+          "endpoint": "/api/practice/chinese-junior-pep-grade9-upper",
+          "old_section": "写作 · 观点要明确：先界定论题再表态",
+          "old_questions": [
+            "chinese.state-a-testable-standpoint-with-a-clearly-delimited-topic.pep9-upper-043-01-basic",
+            "chinese.state-a-testable-standpoint-with-a-clearly-delimited-topic.pep9-upper-043-01-transfer"
+          ],
+          "new_section": "写作 · 观点要明确 · 第43页 · 选择亮明中心论点的位置",
+          "new_questions": [
+            "chinese.place-an-argumentative-claim-where-the-reader-needs-it.pep9-claim-position-basic",
+            "chinese.place-an-argumentative-claim-where-the-reader-needs-it.pep9-claim-position-transfer"
+          ],
+          "book_lessons": 75,
+          "book_page_activities": 11,
+          "all_original_rows_preserved": true
+        },
+        "english": {
+          "endpoint": "/api/practice/english-primary-fltrp-grade4-lower",
+          "old_section": "Unit 2 How do you feel today? · Let’s explore · 比较乐曲可听见的特征",
+          "old_questions": [
+            "english.compare-music-features-and-personal-feeling.fltrp4-lower-p025-basic",
+            "english.compare-music-features-and-personal-feeling.fltrp4-lower-p025-transfer"
+          ],
+          "new_section": "Unit 2 How do you feel today? · Let’s explore · 用英语区分音高与响度",
+          "new_questions": [
+            "english.compare-music-features-and-personal-feeling.fltrp4-feelings-pitch-basic",
+            "english.compare-music-features-and-personal-feeling.fltrp4-feelings-volume-transfer"
+          ],
+          "book_lessons": 326,
+          "book_page_activities": 0,
+          "all_original_rows_preserved": true,
+          "released_audio": {
+            "english-fltrp4-lower-feelings-table-basic.wav": {
+              "duration": 2.980045351473923,
+              "tones": [
+                {
+                  "pitch_hz": 392.42,
+                  "amplitude": 0.19
+                },
+                {
+                  "pitch_hz": 587.36,
+                  "amplitude": 0.19
+                }
+              ],
+              "sha256": "4be4441a41f3748c7d0467a75e8f9459a325edd7956286c9786ed845f3f3d981"
+            },
+            "english-fltrp4-lower-feelings-table-transfer.wav": {
+              "duration": 2.980045351473923,
+              "tones": [
+                {
+                  "pitch_hz": 465.84,
+                  "amplitude": 0.25
+                },
+                {
+                  "pitch_hz": 465.84,
+                  "amplitude": 0.0625
+                }
+              ],
+              "sha256": "ab2d56c26087866f9f85ebd96373810074e18b474cece69a3bca2f1d71918331"
+            }
+          }
+        },
+        "math": {
+          "original_unit": "数学探究 杨辉三角的性质与应用",
+          "original_pages": [
+            40,
+            41
+          ],
+          "original_chapters": [
+            "数学探究 杨辉三角的性质与应用 · 用按最大编号分类证明杨辉三角斜线求和",
+            "数学探究 杨辉三角的性质与应用 · 用杨辉三角的行递推证明整行性质"
+          ],
+          "new_chapters": [
+            "古算开方 · 由“三乘方”列方程并检验候选正根",
+            "三角垛图 5 · 分开点算底层与缺层后的球数"
+          ],
+          "filtered_candidates": [
+            "math.count-prove-a-diagonal-sum-in-pascals-triangle-by-classifying-a-selection-by-its-largest-label",
+            "math.count-test-and-explain-a-pattern-across-pascal-rows-by-separating-observations-from-an-inductive-proof",
+            "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts",
+            "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion"
+          ]
+        }
+      },
+      "chinese_standard_clause": {
+        "scope": {
+          "name": "义务教育语文课程标准（2025年修订）",
+          "volume": "第四学段",
+          "grade_range": [
+            7,
+            9
+          ],
+          "band": "初中",
+          "unit": "表达与交流",
+          "chapter": "第四学段 · 表达与交流第5项",
+          "location": "印刷第 16 页 · 学段要求。结合表达目的和读者安排段落先后，本题组用标题、开头、结尾三种布局检查论点出现的位置。",
+          "reader": "https://fxzx.qpedu.cn/jhzx/kcjs/kcbz/511663.htm",
+          "reference": "https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=19",
+          "diagnostic_questions": [
+            "chinese.place-an-argumentative-claim-where-the-reader-needs-it.pep9-claim-position-basic",
+            "chinese.place-an-argumentative-claim-where-the-reader-needs-it.pep9-claim-position-transfer"
+          ]
+        },
+        "candidates": [
+          "chinese.genre-rewrite-and-factual-boundary",
+          "chinese.parallel-clause-punctuation-level",
+          "chinese.place-an-argumentative-claim-where-the-reader-needs-it",
+          "chinese.select-a-genre-by-reader-task-and-support"
+        ],
+        "selected_topic": "chinese.place-an-argumentative-claim-where-the-reader-needs-it",
+        "results": {
+          "http_requests": 19,
+          "interrupted": 1,
+          "edges": 0,
+          "activities": 1,
+          "correct_grades": 4,
+          "incorrect_grades_with_feedback": 2,
+          "completed_corrected_retries": 1,
+          "resumed_after_restart": 1,
+          "browser_graded": 2,
+          "browser_audio_plays": 0,
+          "browser_incorrect": 1,
+          "browser_history_resumed": 1,
+          "separate_platform_and_direct_url": 1,
+          "sole_direct_url": 0
+        }
+      },
+      "math_numeric_browser_second_pass": {
+        "numeric-repeat/math/pep-a-selective-third": {
+          "http_requests": 33,
+          "interrupted": 2,
+          "edges": 0,
+          "activities": 2,
+          "correct_grades": 8,
+          "incorrect_grades_with_feedback": 4,
+          "completed_corrected_retries": 2,
+          "resumed_after_restart": 2,
+          "browser_graded": 4,
+          "browser_audio_plays": 0,
+          "browser_incorrect": 2,
+          "browser_history_resumed": 2,
+          "separate_platform_and_direct_url": 2,
+          "sole_direct_url": 0
+        }
+      },
+      "numeric_browser_observations": [
+        {
+          "id": "physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation.q1",
+          "correct": true
+        },
+        {
+          "id": "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion.pep-s3-yanghui-root-transfer",
+          "correct": false
+        },
+        {
+          "id": "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.pep-s3-yanghui-stack-transfer",
+          "correct": false
+        },
+        {
+          "id": "math.count-prove-a-diagonal-sum-in-pascals-triangle-by-classifying-a-selection-by-its-largest-label.q1",
+          "correct": false
+        },
+        {
+          "id": "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion.pep-s3-yanghui-root-transfer",
+          "correct": true
+        },
+        {
+          "id": "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.pep-s3-yanghui-stack-transfer",
+          "correct": true
+        }
+      ],
+      "browser_audio_observations": [
+        {
+          "suite_key": "english/english",
+          "chapter": "Unit 2 How do you feel today? · Let’s explore · 用英语区分音高与响度",
+          "played": [
+            {
+              "id": "english.compare-music-features-and-personal-feeling.fltrp4-feelings-pitch-basic",
+              "seconds": 2.980045,
+              "duration": 2.980045,
+              "ended": true,
+              "unmuted": true
+            },
+            {
+              "id": "english.compare-music-features-and-personal-feeling.fltrp4-feelings-volume-transfer",
+              "seconds": 2.980045,
+              "duration": 2.980045,
+              "ended": true,
+              "unmuted": true
+            }
+          ],
+          "numeric": [],
+          "audio_plays": 2,
+          "graded": 2,
+          "wrong": 1,
+          "history": 1,
+          "separate": true,
+          "sole_direct": false
+        },
+        {
+          "suite_key": "original/english",
+          "chapter": "Unit 2 How do you feel today? · Let’s explore · 比较乐曲可听见的特征",
+          "played": [
+            {
+              "id": "english.compare-music-features-and-personal-feeling.fltrp4-lower-p025-basic",
+              "seconds": 4.919909,
+              "duration": 4.919909,
+              "ended": true,
+              "unmuted": true
+            },
+            {
+              "id": "english.compare-music-features-and-personal-feeling.fltrp4-lower-p025-transfer",
+              "seconds": 5.04,
+              "duration": 5.04,
+              "ended": true,
+              "unmuted": true
+            }
+          ],
+          "numeric": [],
+          "audio_plays": 2,
+          "graded": 2,
+          "wrong": 1,
+          "history": 1,
+          "separate": true,
+          "sole_direct": false
+        }
+      ],
+      "source_groups": {
+        "chinese/chinese": {
+          "http_requests": 20,
+          "interrupted": 1,
+          "edges": 1,
+          "activities": 1,
+          "correct_grades": 4,
+          "incorrect_grades_with_feedback": 2,
+          "completed_corrected_retries": 1,
+          "resumed_after_restart": 1,
+          "browser_graded": 2,
+          "browser_audio_plays": 0,
+          "browser_incorrect": 1,
+          "browser_history_resumed": 1,
+          "separate_platform_and_direct_url": 1,
+          "sole_direct_url": 0
+        },
+        "math/pep-a-selective-third": {
+          "http_requests": 37,
+          "interrupted": 2,
+          "edges": 2,
+          "activities": 2,
+          "correct_grades": 8,
+          "incorrect_grades_with_feedback": 4,
+          "completed_corrected_retries": 2,
+          "resumed_after_restart": 2,
+          "browser_graded": 4,
+          "browser_audio_plays": 0,
+          "browser_incorrect": 2,
+          "browser_history_resumed": 2,
+          "separate_platform_and_direct_url": 2,
+          "sole_direct_url": 0
+        },
+        "english/english": {
+          "http_requests": 18,
+          "interrupted": 1,
+          "edges": 0,
+          "activities": 1,
+          "correct_grades": 4,
+          "incorrect_grades_with_feedback": 2,
+          "completed_corrected_retries": 1,
+          "resumed_after_restart": 1,
+          "browser_graded": 2,
+          "browser_audio_plays": 2,
+          "browser_incorrect": 1,
+          "browser_history_resumed": 1,
+          "separate_platform_and_direct_url": 1,
+          "sole_direct_url": 0
+        }
+      },
+      "whole_chinese_standard_clause": {
+        "confirmed": {
+          "6": {
+            "asked": 6,
+            "all_in_clause": true,
+            "external_prerequisite_in_learning_path": true
+          },
+          "8": {
+            "asked": 8,
+            "all_in_clause": true,
+            "external_prerequisite_in_learning_path": true
+          }
+        },
+        "http_requests": 18
+      }
+    },
+    "indexes": [
+      "content/textbooks/english-primary-fltrp-grade4-lower.md",
+      "content/textbooks/math-senior-pep-a-selective-third-volume.md",
+      "content/textbooks/chinese-junior-pep-grade9-upper.md",
+      "content/standards/STATUS.md"
+    ]
+  },
   "next_focus": {
-    "subject": "九门优先学科登记 8,115 个知识点，其中 8,108 个可从同一原页完成基础题和迁移题。余下 7 个都在高中生物。其余八门普通学科还有 1,540 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
+    "subject": "九门优先学科登记 8,117 个知识点，其中 8,110 个可从同一原页完成基础题和迁移题。余下 7 个都在高中生物。其余八门普通学科还有 1,540 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

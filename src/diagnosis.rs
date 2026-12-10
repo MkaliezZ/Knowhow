@@ -787,13 +787,15 @@ mod tests {
             unit: Some("第四学段 · 表达与交流第5项".into()),
             ..Filter::default()
         };
-        let mut session = Session::start_in_scope(&graph, &scope, 6, Some(1)).unwrap();
+        let budget = graph.search(&scope).len() * 2;
+        let mut session = Session::start_in_scope(&graph, &scope, budget, Some(1)).unwrap();
         let questions: BTreeSet<_> = session
             .chapter_questions
             .values()
             .flatten()
             .cloned()
             .collect();
+        assert_eq!(questions.len(), budget);
         let prerequisite = "chinese.dunhao-versus-comma-units";
         assert!(
             graph
