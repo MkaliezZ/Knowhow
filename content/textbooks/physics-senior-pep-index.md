@@ -2,7 +2,7 @@
 
 六册人教版高中物理教材（2017 年版课标）各有一页按音序分栏的术语索引，共 267 条。下表“首见页”沿用原书索引标注，点击页码可直接阅读正文。六份 PDF 的文件页序均为印刷页加 5。正文中的括注提供了 265 条英文。另外两条在表中注明原文情况。
 
-230 条词条已核实对应同册学习目标。212 条在首见页已有定向基础题和迁移题，另 18 条可按同册知识点学习，尚待为首见页配题。其余 37 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
+237 条词条已核实对应同册学习目标。225 条在首见页已有定向基础题和迁移题，另 12 条可按同册知识点学习，尚待为首见页配题。其余 30 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
 
 | 册次 | 原书索引印刷页 | 词条 | 已核同册知识目标 | 首见页已有该点题组 | 已有目标待补首见页题组 | 待确认同册目标 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -10,9 +10,9 @@
 | 必修第二册 | [第 106 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111) | 26 | 26 | 26 | 0 | 0 |
 | 必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) | 51 | 51 | 51 | 0 | 0 |
 | 选择性必修第一册 | [第 121 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126) | 49 | 49 | 49 | 0 | 0 |
-| 选择性必修第二册 | [第 115 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=120) | 28 | 21 | 15 | 6 | 7 |
+| 选择性必修第二册 | [第 115 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=120) | 28 | 28 | 28 | 0 | 0 |
 | 选择性必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141) | 60 | 30 | 18 | 12 | 30 |
-| **合计** |  | **267** | **230** | **212** | **18** | **37** |
+| **合计** |  | **267** | **237** | **225** | **12** | **30** |
 
 短词按原书单列的词形核对。必修第二册列“功率”。必修第三册把“电势能”“电势”“电势差”分别指向第 28、29、31 页。选择性必修第一册分别列“光导纤维”“偏振光”和“激光”。表中保留各自的完整词形。 [必修第二册索引](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111) · [必修第三册索引](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) · [选择性必修第一册索引](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126)
 
@@ -2587,36 +2587,437 @@
 
 索引印刷第 115 页，PDF 第 120 页。 [国家平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2ee7d7fa-1920-4d37-a179-91d5fd59b8c1&catalogType=tchMaterial&subCatalog=dzjc) · [本册原书索引](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=120)
 
+28 个术语共用 22 个首见页活动、44 道不同题。此次补齐 13 条首见页缺口，另为变压器、原线圈、副线圈、自感、调制、解调 6 个已登记术语选了更贴近该页的题对。第 3 页判断通电导线受力，第 28 页判断运动导体中的感应电流，比较时请先分清已知量和待判断的量。第 58 页依据输入和输出区分原、副线圈，第 72 页对照振荡电流与电荷曲线。
+
 | 术语 | 正文外文 | 首见页 | 同册对应学习目标 | 首见页定向题 |
 | --- | --- | ---: | --- | --- |
-| 安培力 | Ampère’s force | [第 2 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=7) | 用电流与磁场夹角及有效导线长度计算安培力 | 本页未见该点题组 |
-| 变压器 | transformer | [第 58 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=63) | 用匝数比与理想功率收支同时求变压器电压、电流 | 基础＋迁移 |
-| 传感器 | sensor | [第 92 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=97) | 沿输入、敏感元件和电输出辨认传感器的作用 | 本页未见该点题组 |
-| 法拉第电磁感应定律 | Faraday’s law of electromagnetic induction | [第 31 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=36) | 从磁通—时间图的斜率和匝数求感应电动势 | 基础＋迁移 |
-| 峰值 | peak value | [第 52 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=57) | 用示波时间刻度、零线和每格电压读取周期与峰值 | 本页未见该点题组 |
-| 副线圈 | secondary coil | [第 58 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=63) | 用匝数比与理想功率收支同时求变压器电压、电流 | 基础＋迁移 |
-| 感生电场 | induced electric field | [第 35 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=40) | 待确认同册目标 | — |
-| 感应电动势 | induction electromotive force | [第 31 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=36) | 从磁通—时间图的斜率和匝数求感应电动势 | 基础＋迁移 |
-| 亨利 | henry | [第 43 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=48) | 待确认同册目标 | — |
-| 互感 | mutual induction | [第 40 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=45) | 用两路独立电路追踪互感与自感各自的磁通来源 | 基础＋迁移 |
-| 回旋加速器 | cyclotron | [第 19 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=24) | 区分回旋加速器中磁场弯轨和间隙电场加速 | 本页未见该点题组 |
-| 交变电流 | alternating current, AC | [第 49 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=54) | 用电流—时间图的正负判断是否交变，而非只看大小起伏 | 基础＋迁移 |
-| 解调 | demodulation | [第 82 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=87) | 沿选频、解调和输出三环节排查无线接收 | 基础＋迁移 |
-| 楞次定律 | Lenz’s law | [第 26 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=31) | 先判原磁通增减，再用楞次定律确定感应电流方向 | 基础＋迁移 |
-| 洛伦兹力 | Lorentz force | [第 8 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=13) | 先判正电荷的洛伦兹力方向，再按电荷符号反向 | 基础＋迁移 |
-| 扫描 | scanning | [第 11 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=16) | 待确认同册目标 | — |
-| 调谐 | tuning | [第 81 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=86) | 沿选频、解调和输出三环节排查无线接收 | 本页未见该点题组 |
-| 调制 | modulation | [第 81 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=86) | 对比调幅与调频时，识别哪一个载波特征携带信息 | 基础＋迁移 |
-| 涡流 | eddy current | [第 36 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=41) | 用导体内部的闭合路径解释涡流发热及抑制 | 基础＋迁移 |
-| 有效值 | effective value | [第 55 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=60) | 用等效发热定义有效值，并检查峰值换算的波形条件 | 基础＋迁移 |
-| 右手定则 | right-hand rule | [第 28 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=33) | 待确认同册目标 | — |
-| 原线圈 | primary coil | [第 58 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=63) | 用匝数比与理想功率收支同时求变压器电压、电流 | 基础＋迁移 |
-| 振荡电流 | oscillating current | [第 72 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=77) | 待确认同册目标 | — |
-| 振荡电路 | oscillating circuit | [第 72 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=77) | 待确认同册目标 | — |
-| 正弦式电流 | sinusoidal current | [第 52 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=57) | 用等效发热定义有效值，并检查峰值换算的波形条件 | 本页未见该点题组 |
-| 直流 | direct current, DC | [第 49 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=54) | 用电流—时间图的正负判断是否交变，而非只看大小起伏 | 基础＋迁移 |
-| 自感 | self-induction | [第 40 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=45) | 用两路独立电路追踪互感与自感各自的磁通来源 | 基础＋迁移 |
-| 左手定则 | left-hand rule | [第 3 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=8) | 待确认同册目标 | — |
+| 安培力 | Ampère’s force | [第 2 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=7) | 把导体棒的受力和有无电流对应起来 | [基础](#e2-q-959d6eeb4) · [迁移](#e2-q-6c0e778e7) |
+| 变压器 | transformer | [第 58 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=63) | 按电源与负载辨认原副线圈的角色 | [基础](#e2-q-c294db315) · [迁移](#e2-q-228f44773) |
+| 传感器 | sensor | [第 92 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=97) | 从自动门的输入区分传感、判断与执行 | [基础](#e2-q-13ebdf6bd) · [迁移](#e2-q-194860e8d) |
+| 法拉第电磁感应定律 | Faraday’s law of electromagnetic induction | [第 31 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=36) | 从磁通—时间图的斜率和匝数求感应电动势 | [基础](#e2-q-e10cd2f3a) · [迁移](#e2-q-e7677db5d) |
+| 峰值 | peak value | [第 52 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=57) | 从正弦图的零线、波峰和过零点读电流 | [基础](#e2-q-aca8fc23b) · [迁移](#e2-q-7219f7151) |
+| 副线圈 | secondary coil | [第 58 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=63) | 按电源与负载辨认原副线圈的角色 | [基础](#e2-q-c294db315) · [迁移](#e2-q-228f44773) |
+| 感生电场 | induced electric field | [第 35 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=40) | 把感生电场与闭合导体内的电流分开判断 | [基础](#e2-q-c68c014da) · [迁移](#e2-q-2afd6d9a5) |
+| 感应电动势 | induction electromotive force | [第 31 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=36) | 从磁通—时间图的斜率和匝数求感应电动势 | [基础](#e2-q-e10cd2f3a) · [迁移](#e2-q-e7677db5d) |
+| 亨利 | henry | [第 43 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=48) | 从电流的变化率求以亨利计的电感 | [基础](#e2-q-251d9af04) · [迁移](#e2-q-d21010cbd) |
+| 互感 | mutual induction | [第 40 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=45) | 用两路独立电路追踪互感与自感各自的磁通来源 | [基础](#e2-q-938806296) · [迁移](#e2-q-bb7379377) |
+| 回旋加速器 | cyclotron | [第 19 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=24) | 从弧段和盒间隙区分弯轨与动能变化 | [基础](#e2-q-ac7ade2ba) · [迁移](#e2-q-bb2eb642f) |
+| 交变电流 | alternating current, AC | [第 49 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=54) | 用电流—时间图的正负判断是否交变，而非只看大小起伏 | [基础](#e2-q-1d4eb41a6) · [迁移](#e2-q-4df26efa7) |
+| 解调 | demodulation | [第 82 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=87) | 从已选中的高频电流恢复声音信号 | [基础](#e2-q-d56c907b2) · [迁移](#e2-q-8c056ab6e) |
+| 楞次定律 | Lenz’s law | [第 26 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=31) | 先判原磁通增减，再用楞次定律确定感应电流方向 | [基础](#e2-q-b084b50fb) · [迁移](#e2-q-b81543710) |
+| 洛伦兹力 | Lorentz force | [第 8 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=13) | 先判正电荷的洛伦兹力方向，再按电荷符号反向 | [基础](#e2-q-20647ce00) · [迁移](#e2-q-09c3d28c5) |
+| 扫描 | scanning | [第 11 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=16) | 追踪一个光点如何扫过整幅荧光屏 | [基础](#e2-q-e6e2d8e45) · [迁移](#e2-q-1a53d41e3) |
+| 调谐 | tuning | [第 81 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=86) | 用振荡电流的强弱找出被选中的频率 | [基础](#e2-q-4b304a31d) · [迁移](#e2-q-79eb977f4) |
+| 调制 | modulation | [第 81 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=86) | 比较载波的振幅与疏密，判断怎样编码声音 | [基础](#e2-q-a3cecd72e) · [迁移](#e2-q-ea10800bb) |
+| 涡流 | eddy current | [第 36 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=41) | 用导体内部的闭合路径解释涡流发热及抑制 | [基础](#e2-q-6756aee01) · [迁移](#e2-q-35e9503bd) |
+| 有效值 | effective value | [第 55 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=60) | 用等效发热定义有效值，并检查峰值换算的波形条件 | [基础](#e2-q-005bf6187) · [迁移](#e2-q-2b3c68112) |
+| 右手定则 | right-hand rule | [第 28 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=33) | 用拇指与四指区分棒的运动方向和感应电流 | [基础](#e2-q-d15fab9d9) · [迁移](#e2-q-0debfeedc) |
+| 原线圈 | primary coil | [第 58 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=63) | 按电源与负载辨认原副线圈的角色 | [基础](#e2-q-c294db315) · [迁移](#e2-q-228f44773) |
+| 振荡电流 | oscillating current | [第 72 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=77) | 沿一段放电过程对照电荷与振荡电流 | [基础](#e2-q-5f98f985c) · [迁移](#e2-q-eb67b0c8a) |
+| 振荡电路 | oscillating circuit | [第 72 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=77) | 沿一段放电过程对照电荷与振荡电流 | [基础](#e2-q-5f98f985c) · [迁移](#e2-q-eb67b0c8a) |
+| 正弦式电流 | sinusoidal current | [第 52 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=57) | 从正弦图的零线、波峰和过零点读电流 | [基础](#e2-q-aca8fc23b) · [迁移](#e2-q-7219f7151) |
+| 直流 | direct current, DC | [第 49 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=54) | 用电流—时间图的正负判断是否交变，而非只看大小起伏 | [基础](#e2-q-1d4eb41a6) · [迁移](#e2-q-4df26efa7) |
+| 自感 | self-induction | [第 40 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=45) | 区别一个线圈自身与邻近线圈产生的感应电动势 | [基础](#e2-q-058bbabaa) · [迁移](#e2-q-340126095) |
+| 左手定则 | left-hand rule | [第 3 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=8) | 由掌心、四指和拇指判断第三个方向 | [基础](#e2-q-a9a1c1485) · [迁移](#e2-q-99170afb7) |
+
+### 选择性必修第二册题目
+
+44 道题按首见页排列。展开题目可查看答案、解析和题号。
+
+<a id="e2-q-959d6eeb4"></a>
+<details>
+<summary>第 2 页 · 基础 · 演示图中，悬在磁极间的导体棒通电后发生偏移。题目用“安培力”指下面哪一项？</summary>
+
+<p>A. 支架对悬线的拉力<br>B. 地球对蹄形磁体的重力<br>C. 磁场对通电导体棒的作用力</p>
+<p>答案 C。通电导线处于磁场中，磁场对这段导线的作用力称为安培力。</p>
+<p>题号 <code>physics.predict-a-current-carrying-conductors-force-direction-after-field-or-current-reversal.index-s2-2-5fdc3-basic</code></p>
+</details>
+
+<a id="e2-q-6c0e778e7"></a>
+<details>
+<summary>第 2 页 · 迁移 · 想检验磁场方向对导体受力方向的影响。哪项对照更清楚？</summary>
+
+<p>A. 固定导体布置及电流方向，只反转磁场，再比较偏移<br>B. 同时反转磁场和电流，只记录变化前<br>C. 换磁场、改电流大小和导线位置三项一起做</p>
+<p>答案 A。单独改变磁场方向，才能把偏移反转与它联系。</p>
+<p>题号 <code>physics.predict-a-current-carrying-conductors-force-direction-after-field-or-current-reversal.q4</code></p>
+</details>
+
+<a id="e2-q-a9a1c1485"></a>
+<details>
+<summary>第 3 页 · 基础 · 图纸正对读者。一条直导线中的电流向右，磁场垂直纸面向里，且二者垂直。用左手定则判断，这段导线受到的安培力朝哪里？</summary>
+
+<p>A. 纸面内向下<br>B. 纸面内向上<br>C. 沿电流向右</p>
+<p>答案 B。左手四指沿向右的电流、磁场进入掌心，伸开的拇指向上。受力同时垂直于电流和磁场。</p>
+<p>题号 <code>physics.predict-a-current-carrying-conductors-force-direction-after-field-or-current-reversal.index-s2-3-c4024-basic</code></p>
+</details>
+
+<a id="e2-q-99170afb7"></a>
+<details>
+<summary>第 3 页 · 迁移 · 原来电流向右、磁场向纸内，直导线受力向上。甲只对调电源接线，乙从原配置出发同时对调接线和磁极。哪项预报符合左手定则？</summary>
+
+<p>A. 甲受力向下，乙仍向上<br>B. 甲仍向上，乙受力向下<br>C. 甲、乙都向下，因为它们的电流都反向了</p>
+<p>答案 A。甲只改变一个方向，力反向；乙把两个方向同时反转，两次反向的作用抵消。</p>
+<p>题号 <code>physics.predict-a-current-carrying-conductors-force-direction-after-field-or-current-reversal.index-s2-3-c4024-transfer</code></p>
+</details>
+
+<a id="e2-q-20647ce00"></a>
+<details>
+<summary>第 8 页 · 基础 · 纸面中正粒子速度向右，匀强磁场向纸内。忽略其他力，磁力在纸面内指哪？</summary>
+
+<p>A. 向下<br>B. 向上<br>C. 向右</p>
+<p>答案 B。右向与入纸面方向按正电荷约定得到纸内的向上磁力。</p>
+<p>题号 <code>physics.predict-lorentz-force-direction-using-charge-sign-and-the-velocity-field-plane.q1</code></p>
+</details>
+
+<a id="e2-q-09c3d28c5"></a>
+<details>
+<summary>第 8 页 · 迁移 · 对同一带电粒子同时反转速度和磁场，原来的洛伦兹力非零。新的力怎样？</summary>
+
+<p>A. 反向而大小保持<br>B. 一定消失，因为两个箭头都反过来<br>C. 保持原方向和大小</p>
+<p>答案 C。两个反号互相抵消，所以固定大小条件下力矢量保持。</p>
+<p>题号 <code>physics.predict-lorentz-force-direction-using-charge-sign-and-the-velocity-field-plane.q3</code></p>
+</details>
+
+<a id="e2-q-e6e2d8e45"></a>
+<details>
+<summary>第 11 页 · 基础 · 显示原理图中，一个光点刚扫完最上方的一行。若还有许多行等着扫描，这一刻可以说已经完成什么？</summary>
+
+<p>A. 一场，因为每次横向扫过就是一场<br>B. 整个屏幕的每一点在这一瞬间都被光点同时照到<br>C. 一行，尚未完成从最上到最下的一场</p>
+<p>答案 C。扫完一行只覆盖屏的一部分。按照图示走过各行，从最上一行到最下一行才算一场。</p>
+<p>题号 <code>physics.explain-a-raster-field-by-tracing-a-moving-spot-through-successive-lines.index-s2-11-bf421-basic</code></p>
+</details>
+
+<a id="e2-q-1a53d41e3"></a>
+<details>
+<summary>第 11 页 · 迁移 · 教学动画本来让光点逐行下移，每秒完整扫过50场。现在保留快速横向往返，却让光点始终停留在同一高度。最可能看到什么变化？</summary>
+
+<p>A. 因横向仍然很快，原来各行会继续被逐行扫亮<br>B. 场数一定增加为原来的两倍，与光点是否下移无关<br>C. 反复扫亮同一行，其余各行得不到这束光点的扫描</p>
+<p>答案 C。整屏的视觉效果来自光点按次序到达许多行。只在同一高度横扫时，横向重复次数再多也不能覆盖其他行。</p>
+<p>题号 <code>physics.explain-a-raster-field-by-tracing-a-moving-spot-through-successive-lines.index-s2-11-bf421-transfer</code></p>
+</details>
+
+<a id="e2-q-ac7ade2ba"></a>
+<details>
+<summary>第 19 页 · 基础 · 教学仿真关闭间隙电场而磁场保持，带电粒子 仍在理想场内绕行。其动能会因为多绕几圈自动增加吗？</summary>
+
+<p>A. 不会，磁场只改变运动方向<br>B. 会，每绕半圈就得到一次磁场供能<br>C. 会，因为磁场的圆周力与当前速度同向</p>
+<p>答案 A。纯磁力与速度垂直，不做功。关闭加速电场后没有原来设计的动能增量。</p>
+<p>题号 <code>physics.distinguish-bending-field-and-energy-gain-gaps-in-a-cyclotron-model.q1</code></p>
+</details>
+
+<a id="e2-q-bb2eb642f"></a>
+<details>
+<summary>第 19 页 · 迁移 · 模型带电粒子过隙后获正功，进入同一匀强磁场中的后一弧段。若仍在非相对论范围，轨道半径怎样？</summary>
+
+<p>A. 因能量变大而减小<br>B. 因速率提高而增大<br>C. 始终不变，因为周期可能不变</p>
+<p>答案 B。半径正比于速率，固定磁场与粒子参数时半径增大。</p>
+<p>题号 <code>physics.distinguish-bending-field-and-energy-gain-gaps-in-a-cyclotron-model.q3</code></p>
+</details>
+
+<a id="e2-q-b084b50fb"></a>
+<details>
+<summary>第 26 页 · 基础 · 外场指向纸内、穿过纸面闭合线圈的磁通大小不断增加。从纸前观察，感应电流怎样？</summary>
+
+<p>A. 顺时针，感应磁场与原场都朝内<br>B. 逆时针，感应磁场朝纸外<br>C. 不产生电流，因为原场方向没反转</p>
+<p>答案 B。需要向外的感应场，按右手关系从纸前看是逆时针。</p>
+<p>题号 <code>physics.apply-lenz-law-to-the-change-in-oriented-flux-before-reading-a-coil-current.q1</code></p>
+</details>
+
+<a id="e2-q-b81543710"></a>
+<details>
+<summary>第 26 页 · 迁移 · 按固定法线，某时段原通量恒为负，但数值从 −8 变到 −2。感应场的通量贡献方向应该如何？</summary>
+
+<p>A. 为正，因为 −2 是比 −8 更大的数<br>B. 为零，因为始末数都为负<br>C. 为负，阻碍原通量向正数方向变化</p>
+<p>答案 C。通量改变量为 +6。感应场沿负法线一侧提供阻碍作用。</p>
+<p>题号 <code>physics.apply-lenz-law-to-the-change-in-oriented-flux-before-reading-a-coil-current.q3</code></p>
+</details>
+
+<a id="e2-q-d15fab9d9"></a>
+<details>
+<summary>第 28 页 · 基础 · 竖直导体棒和上、下两条水平导轨组成闭合回路；棒在纸面内向右平移，磁场垂直纸面向里。按右手定则，棒内常规感应电流朝哪方？</summary>
+
+<p>A. 沿棒向下<br>B. 跟着棒一起水平向右<br>C. 沿棒向上</p>
+<p>答案 C。右移是导体整体的运动。按右手定则，在这个磁场方向下导体棒内的常规感应电流向上。</p>
+<p>题号 <code>physics.compare-induced-current-polarity-using-motion-and-field-reversal-in-a-generator-demo.index-s2-28-7e833-basic</code></p>
+</details>
+
+<a id="e2-q-0debfeedc"></a>
+<details>
+<summary>第 28 页 · 迁移 · 一轮既把运动方向调反，又翻转磁场方向，其他都相同。与原来相比理论偏向如何？</summary>
+
+<p>A. 必与原来相反，因为总共有两个改动<br>B. 与原来相同，两项反向各造成一次方向反转<br>C. 一定为零，因为两种变化抵消了发电本身</p>
+<p>答案 B。单因素反转改变符号，两项都反转后符号恢复。</p>
+<p>题号 <code>physics.compare-induced-current-polarity-using-motion-and-field-reversal-in-a-generator-demo.q3</code></p>
+</details>
+
+<a id="e2-q-e10cd2f3a"></a>
+<details>
+<summary>第 31 页 · 基础 · 一个 20 匝的模型线圈每匝通量在 0.2 s 内匀变 0.03 Wb。平均感应电动势大小为多少伏？</summary>
+
+<p>答案 3 伏。20×0.03/0.2＝3 V。</p>
+<p>题号 <code>physics.estimate-induced-emf-from-a-flux-versus-time-slope-and-account-for-turn-count.q1</code></p>
+</details>
+
+<a id="e2-q-e7677db5d"></a>
+<details>
+<summary>第 31 页 · 迁移 · 两组单匝线圈的磁通从相同起值变到相同末值，甲用时更短。哪组平均电动势大小较大？</summary>
+
+<p>A. 乙，因为持续时间长一定峰值及平均都高<br>B. 必须相等，因为只看末磁通<br>C. 甲，同变化量用较少时间</p>
+<p>答案 C。相同改变量除以较短时间给较大平均变化率。</p>
+<p>题号 <code>physics.estimate-induced-emf-from-a-flux-versus-time-slope-and-account-for-turn-count.q3</code></p>
+</details>
+
+<a id="e2-q-c68c014da"></a>
+<details>
+<summary>第 35 页 · 基础 · 在变化的磁场中撤走原先用于观察感应电流的闭合线圈。按麦克斯韦理论，对原区域应怎样判断？</summary>
+
+<p>A. 变化的磁场仍能产生电场，撤走线圈后没有原来的回路电流<br>B. 线圈撤走，变化磁场就不能产生电场<br>C. 只要磁场在变，已经撤走的线圈中仍有电流</p>
+<p>答案 A。感应电场可以存在于没有导线的空间。回路电流则需要有可移动电荷的导电路径。</p>
+<p>题号 <code>physics.relate-changing-electric-and-magnetic-fields-with-and-without-a-conducting-loop.index-b3-119-82453-basic</code></p>
+</details>
+
+<a id="e2-q-2afd6d9a5"></a>
+<details>
+<summary>第 35 页 · 迁移 · 同一区域中磁场按原来方式随时间变化，依次放入闭合铜环、取走铜环。以下判断哪项与本页解释一致？</summary>
+
+<p>A. 有环时感生电场可推动自由电荷形成环流，取走环后该处仍可有感生电场<br>B. 只有铜环闭合，磁场才有能力在空间激发电场<br>C. 铜环取走后仍有原先那圈铜中的自由电荷沿原路径流动</p>
+<p>答案 A。变化的磁场可以在空间中激发电场；闭合导体使其中的自由电荷能够形成沿回路的感应电流。</p>
+<p>题号 <code>physics.relate-changing-electric-and-magnetic-fields-with-and-without-a-conducting-loop.index-s2-35-b02f9-transfer</code></p>
+</details>
+
+<a id="e2-q-6756aee01"></a>
+<details>
+<summary>第 36 页 · 基础 · 绝缘支撑上的一整片金属没有两根外接电线，处在变化磁场中却升温。哪项可能解释？</summary>
+
+<p>A. 任何电流都一定需要外接两线，否则因磁场无热<br>B. 材料内部可形成涡流闭合路径并产生电热<br>C. 温度升高只表示质量立刻变为零</p>
+<p>答案 B。变化磁通可引起片内局部环流，其电阻引起耗散。</p>
+<p>题号 <code>physics.infer-eddy-current-heating-from-closed-local-paths-and-control-comparisons.q1</code></p>
+</details>
+
+<a id="e2-q-35e9503bd"></a>
+<details>
+<summary>第 36 页 · 迁移 · 两次加热演示一组换了样片材质，也提高了发射侧变化强度。能据温升差独立比较材质影响吗？</summary>
+
+<p>A. 能，磁场变化强度不会影响任何涡流<br>B. 能，材料比较只看颜色便够<br>C. 不能，源条件也变了，宜用同驱动做材料对照</p>
+<p>答案 C。材料电性、磁响应、几何和场变化都可影响测温。对照需固定非目标因素。</p>
+<p>题号 <code>physics.infer-eddy-current-heating-from-closed-local-paths-and-control-comparisons.q3</code></p>
+</details>
+
+<a id="e2-q-938806296"></a>
+<details>
+<summary>第 40 页 · 基础 · 两线圈互不通电连接，甲电流变化。乙开路端口在靠近摆放时出现短暂电压。哪项最符合？</summary>
+
+<p>A. 没有导线直连绝不可能在乙两端检测电压<br>B. 甲引起穿过乙的磁通变化，乙有互感电动势<br>C. 乙的全部能量都是来自它无变化的直流</p>
+<p>答案 B。不同回路之间可以通过变化场耦合，乙开路仍可检测电动势。</p>
+<p>题号 <code>physics.separate-mutual-induction-from-self-induction-using-two-isolated-coil-circuits.q1</code></p>
+</details>
+
+<a id="e2-q-058bbabaa"></a>
+<details>
+<summary>第 40 页 · 基础 · 两个彼此耦合的线圈中，甲电流在变化。甲的端口也测到与它自身电流改变相关的一项电动势。该项与乙端因甲磁通变化而出现的电动势分别归什么？</summary>
+
+<p>A. 前者可为自感，后者可为互感<br>B. 两项都只能叫乙的自感<br>C. 两项都与通量变化无关</p>
+<p>答案 A。自身电流改变可反馈到甲，自身场还可影响乙，机制有关但回路不同。</p>
+<p>题号 <code>physics.separate-mutual-induction-from-self-induction-using-two-isolated-coil-circuits.q2</code></p>
+</details>
+
+<a id="e2-q-340126095"></a>
+<details>
+<summary>第 40 页 · 迁移 · 两个相邻线圈甲、乙彼此绝缘。甲的电流正在变化，乙一直开路。甲端观测到与自身电流变化有关的电动势，乙端也观测到电动势。哪项解释同时符合两处记录？</summary>
+
+<p>A. 乙没有闭合回路，所以乙端不可能出现任何电动势<br>B. 甲涉及自感，乙涉及由甲引起的互感；乙开路仍可出现感应电动势<br>C. 甲、乙都叫自感，因为只有一个外接输入</p>
+<p>答案 B。甲的变化电流既可在甲自身激发电动势，也可通过变化磁场在另一线圈乙激发电动势。开路阻止持续电流，并不否定端口电动势。</p>
+<p>题号 <code>physics.separate-mutual-induction-from-self-induction-using-two-isolated-coil-circuits.index-s2-40-200ba-transfer</code></p>
+</details>
+
+<a id="e2-q-bb7379377"></a>
+<details>
+<summary>第 40 页 · 迁移 · 让两个静止线圈隔得更远，甲仍按原电流曲线驱动，乙的脉冲减小。哪项解释可用？</summary>
+
+<p>A. 较远只会改变几何图，不会改变任何穿过量<br>B. 甲电流必停止，因为乙没有电压<br>C. 穿过乙的有效磁通变化可能减少，互感耦合减弱</p>
+<p>答案 C。距离和对准改变可影响链接到乙的通量，即使甲的电流历程没变。</p>
+<p>题号 <code>physics.separate-mutual-induction-from-self-induction-using-two-isolated-coil-circuits.q3</code></p>
+</details>
+
+<a id="e2-q-251d9af04"></a>
+<details>
+<summary>第 43 页 · 基础 · 一段观测记录中，线圈电流以每秒4安的速率变化，自感电动势大小为2伏。线圈电感为多少？</summary>
+
+<p>A. 2 H<br>B. 0.5 H<br>C. 8 H</p>
+<p>答案 B。电感为2÷4＝0.5 H，即500 mH。</p>
+<p>题号 <code>physics.infer-inductance-in-henries-from-current-change-rate-and-self-induced-emf.index-s2-43-9d3e4-basic</code></p>
+</details>
+
+<a id="e2-q-d21010cbd"></a>
+<details>
+<summary>第 43 页 · 迁移 · 甲线圈的电流在0.20 s内均匀改变0.40 A，自感电动势大小为0.30 V。乙线圈的电流在0.10 s内均匀改变0.40 A，电动势大小为0.60 V。由记录能判断什么？</summary>
+
+<p>A. 两者电感均为0.15 H<br>B. 乙的电感一定为甲的两倍，因为乙的电动势较大<br>C. 两者电感均为0.75 H，因为两次电流变化量相同</p>
+<p>答案 A。甲的变化率为2 A/s，乙为4 A/s，0.30÷2与0.60÷4相等，对应电感均为0.15 H。</p>
+<p>题号 <code>physics.infer-inductance-in-henries-from-current-change-rate-and-self-induced-emf.index-s2-43-9d3e4-transfer</code></p>
+</details>
+
+<a id="e2-q-1d4eb41a6"></a>
+<details>
+<summary>第 49 页 · 基础 · 示波图上周期电流在 0 到 +3 A 间起伏，从未进入负值。对实际流向能肯定什么？</summary>
+
+<p>A. 大小周期变化，但没有由该图给出的反向段<br>B. 一定每周期都向两种方向流动，因为读数有高低<br>C. 只要经过零点都能证明由正跨入负</p>
+<p>答案 A。全程非负可以是单向脉动。碰到零再回到正不代表反向。</p>
+<p>题号 <code>physics.read-alternating-versus-unidirectional-current-from-the-sign-of-a-time-trace.q1</code></p>
+</details>
+
+<a id="e2-q-4df26efa7"></a>
+<details>
+<summary>第 49 页 · 迁移 · 同一支路固定仪器参考，曲线在相继两个时间段分别小于零和大于零。最直接表示什么？</summary>
+
+<p>A. 两个时段电流方向一样，只是温度反向<br>B. 两个时段常规电流方向相反<br>C. 电路中原有电子一定已耗尽</p>
+<p>答案 B。负读数表示流向与既定正方向相反，正读数则同向。</p>
+<p>题号 <code>physics.read-alternating-versus-unidirectional-current-from-the-sign-of-a-time-trace.q3</code></p>
+</details>
+
+<a id="e2-q-aca8fc23b"></a>
+<details>
+<summary>第 52 页 · 基础 · 零线居中的正弦图，每格 2 V，最高点到最低点共 6 格。电压峰值大小是多少？</summary>
+
+<p>A. 12 V<br>B. 6 V<br>C. 3 V</p>
+<p>答案 B。整幅高为 12 V。无直流偏置时，零线到峰的幅值为 6 V。</p>
+<p>题号 <code>physics.extract-period-peak-value-and-bias-from-an-oscilloscope-trace-with-axis-scales.q2</code></p>
+</details>
+
+<a id="e2-q-7219f7151"></a>
+<details>
+<summary>第 52 页 · 迁移 · 电阻中的正弦电流以零为中线，表达式为 i＝4 sin(ωt) A。时刻甲满足 sin(ωt)＝1/2，时刻乙满足 sin(ωt)＝−1。记录表怎样填写？</summary>
+
+<p>A. 峰值4 A，甲的瞬时值2 A，乙的瞬时值−4 A<br>B. 峰值8 A，甲为2 A，乙为−4 A<br>C. 峰值4 A，甲和乙的瞬时值都取为正4 A</p>
+<p>答案 A。4 A是可以达到的最大绝对值，峰到谷的总差是8 A。代入两时刻的正弦因子，所得电流分别为2 A和−4 A。</p>
+<p>题号 <code>physics.extract-period-peak-value-and-bias-from-an-oscilloscope-trace-with-axis-scales.index-s2-52-767ee-transfer</code></p>
+</details>
+
+<a id="e2-q-005bf6187"></a>
+<details>
+<summary>第 55 页 · 基础 · 纯电阻中的正弦电流一个周期有向平均恰好为零。其有效值与发热如何？</summary>
+
+<p>A. 可非零，正负方向都产生热<br>B. 都为零，因为电流一正一负所以热也相减<br>C. 有效值必须为负，因负半周期散热</p>
+<p>答案 A。正负电流的有向和可抵消，但平方和不会，因此能发热。</p>
+<p>题号 <code>physics.compare-ac-effective-values-by-equal-heating-and-limit-the-sine-peak-formula.q1</code></p>
+</details>
+
+<a id="e2-q-2b3c68112"></a>
+<details>
+<summary>第 55 页 · 迁移 · 两个周期电流峰值相同。甲在整周内交替取 +3 A 与 −3 A，乙为峰值 3 A 的正弦。接同样电阻，谁每周期平均发热功率更大？</summary>
+
+<p>A. 乙，因为正弦较光滑所以热必更多<br>B. 甲，电流大小始终为 3 A，有效值更高<br>C. 一样，因为有效值无条件等于同峰值除以 √2</p>
+<p>答案 B。甲平方为恒定的 9 A²，乙平均平方较小。峰值相同并不保证有效值相同。</p>
+<p>题号 <code>physics.compare-ac-effective-values-by-equal-heating-and-limit-the-sine-peak-formula.q3</code></p>
+</details>
+
+<a id="e2-q-c294db315"></a>
+<details>
+<summary>第 58 页 · 基础 · 教学图上，绕在同一铁芯上的甲线圈接交流电源，乙线圈接小灯泡。只根据接线功能，哪一项标注正确？</summary>
+
+<p>A. 匝数较多的线圈永远叫原线圈，接在哪一侧都一样<br>B. 只要共用铁芯，两个线圈就属于同一个导电回路<br>C. 甲为原线圈，乙为副线圈</p>
+<p>答案 C。在这次接法中，接输入电源的甲为原线圈，接负载的乙为副线圈。</p>
+<p>题号 <code>physics.compare-ideal-transformer-voltage-ratio-and-current-ratio-with-a-defined-load.index-s2-58-0ea01-basic</code></p>
+</details>
+
+<a id="e2-q-228f44773"></a>
+<details>
+<summary>第 58 页 · 迁移 · 原侧长期使用稳定直流，变压器两线圈固定。能否套额定交流匝数比估持续副侧输出？</summary>
+
+<p>A. 能，电压比公式与电流是否变化无关<br>B. 能，只要原侧电流大，必持续按比例输出<br>C. 不能，稳态直流缺少维持互感输出的变化磁通</p>
+<p>答案 C。稳态直流可建立恒定场，副侧没有相应的持续变化磁通。</p>
+<p>题号 <code>physics.compare-ideal-transformer-voltage-ratio-and-current-ratio-with-a-defined-load.q3</code></p>
+</details>
+
+<a id="e2-q-5f98f985c"></a>
+<details>
+<summary>第 72 页 · 基础 · 理想 LC 回路某刻电容器电荷量大小到最大、开始掉头。电流大小怎样？</summary>
+
+<p>A. 也最大并与前面同向<br>B. 瞬时为零<br>C. 与电荷量是同一数值</p>
+<p>答案 B。电荷量在极端时变化率为零，故该刻电流为零。</p>
+<p>题号 <code>physics.track-electric-and-magnetic-energy-exchange-in-an-ideal-lc-loop.q1</code></p>
+</details>
+
+<a id="e2-q-eb67b0c8a"></a>
+<details>
+<summary>第 72 页 · 迁移 · 理想LC振荡电路中，记录从电容器正向充满且电流为零时开始。第一段放电刚完，某人看到电荷曲线第一次过零，就判断这一刻振荡电流也为零。怎样用电流曲线订正？</summary>
+
+<p>A. 电流与电荷都为零，所以回路从这时起保持静止<br>B. 此时电流大小达到最大，电荷第一次归零与电流第一次极值相对应<br>C. 电流与电荷在所有时刻都同时最大，图上的相对错开是测量错误</p>
+<p>答案 B。电荷量从最大降为零的过程中，电流由零增至最大。两个量在同一时刻可以处于不同阶段。</p>
+<p>题号 <code>physics.track-electric-and-magnetic-energy-exchange-in-an-ideal-lc-loop.index-s2-72-d7acf-transfer</code></p>
+</details>
+
+<a id="e2-q-a3cecd72e"></a>
+<details>
+<summary>第 81 页 · 基础 · 画面上一段高频载波峰间距近似不变，但高低峰沿外包线慢慢变化。它更像哪种表示？</summary>
+
+<p>A. 调幅<br>B. 理想的纯调频且幅度恒定<br>C. 始终没有任何信息映射，因为只要周期性都是单色</p>
+<p>答案 A。近似同峰距、不同包络表示主要改变幅值，符合调幅示意。</p>
+<p>题号 <code>physics.compare-amplitude-and-frequency-modulation-by-tracking-which-carrier-feature-encodes-information.q1</code></p>
+</details>
+
+<a id="e2-q-4b304a31d"></a>
+<details>
+<summary>第 81 页 · 基础 · 接收天线端测到几个不同频率分量。调到某个频道主要先完成哪件事？</summary>
+
+<p>A. 仅靠调谐就自动生成全部原始声音<br>B. 在多个频率中增强所需频段的响应<br>C. 把远处发射机的物理频率改成零</p>
+<p>答案 B。调谐承担信号选择，恢复消息通常还需解调与输出。</p>
+<p>题号 <code>physics.diagnose-radio-reception-by-separating-tuning-demodulation-and-output-stages.q1</code></p>
+</details>
+
+<a id="e2-q-ea10800bb"></a>
+<details>
+<summary>第 81 页 · 迁移 · 同一段声音用两种方式调制。记录乙中高频振荡的振幅基本不变，有的短时段波峰密集，有的疏。比较等长的两段乙记录，哪项判断有证据？</summary>
+
+<p>A. 波峰较密段在相同时长内完成的振荡更多，载波频率较高，符合调频<br>B. 振幅未显著改变，所以乙记录不可能携带声音信息<br>C. 只要听起来更响，高频载波的振幅和频率必定同时升高</p>
+<p>答案 A。调频用载波频率的改变表示信号变化；波峰疏密可以改变而振幅保持。</p>
+<p>题号 <code>physics.compare-amplitude-and-frequency-modulation-by-tracking-which-carrier-feature-encodes-information.index-s2-81-f5699-transfer</code></p>
+</details>
+
+<a id="e2-q-79eb977f4"></a>
+<details>
+<summary>第 81 页 · 迁移 · 两条持续存在的来波频率分别是f₁和f₂，强度在比较过程中保持不变。将接收电路的固有频率从f₁慢慢调到f₂。哪项观察最支持“调谐靠电谐振选频”？</summary>
+
+<p>A. 不管电路调到哪里，拿掉扬声器都不再听见声音<br>B. 电路对f₁的响应先出现峰值，调到f₂时对f₂的响应出现峰值<br>C. 把所有输出统一放大两倍后，任一个声音听起来都更响</p>
+<p>答案 B。每个来波分量都有与其频率对应的较强响应位置。响应峰随调谐位置而改变，可作为选频的证据。</p>
+<p>题号 <code>physics.diagnose-radio-reception-by-separating-tuning-demodulation-and-output-stages.index-s2-81-76fbd-transfer</code></p>
+</details>
+
+<a id="e2-q-d56c907b2"></a>
+<details>
+<summary>第 82 页 · 基础 · 装置已经能稳定量到希望的载波，但试听输出仍静音。还应先分段查什么？</summary>
+
+<p>A. 解调和后级输出是否工作，以及载波是否真的含所需信息<br>B. 必无任何电磁波到达，因此删去频率记录<br>C. 只要把接收机外壳旋转，文字会变成声音</p>
+<p>答案 A。天线和选频正确不自动保证解调或负载端有正常输出。</p>
+<p>题号 <code>physics.diagnose-radio-reception-by-separating-tuning-demodulation-and-output-stages.q2</code></p>
+</details>
+
+<a id="e2-q-8c056ab6e"></a>
+<details>
+<summary>第 82 页 · 迁移 · 某接收机已选到所需电台。A点能观察到受声音调制的高频电流，B点应接到音频放大部分。要判断A、B之间的电路是否完成了解调，应比较哪项记录？</summary>
+
+<p>A. B点是否再次出现相同的高频载波，完全不必比较原声音<br>B. 只核对接收机的电源指示灯是否发亮<br>C. B点信号是否还原出原声音的变化，能与已知测试声音对应</p>
+<p>答案 C。解调要取出音频信息。已选中载波或电源指示正常都不能单独证明声音信号已被还原。</p>
+<p>题号 <code>physics.diagnose-radio-reception-by-separating-tuning-demodulation-and-output-stages.index-s2-82-823a4-transfer</code></p>
+</details>
+
+<a id="e2-q-13ebdf6bd"></a>
+<details>
+<summary>第 92 页 · 基础 · 模拟光照报警器由感光件、比较器和发声件组成。哪一项首先把照度变化转成可读的电量？</summary>
+
+<p>A. 声响器，因为它最后动作<br>B. 感光敏感件及其读出电路<br>C. 外壳，因为它可保护其他部件</p>
+<p>答案 B。感光件提供电学响应，比较器和发声件分别处理信号与执行输出。</p>
+<p>题号 <code>physics.map-a-sensor-chain-from-the-physical-input-to-a-calibrated-electrical-output.q1</code></p>
+</details>
+
+<a id="e2-q-194860e8d"></a>
+<details>
+<summary>第 92 页 · 迁移 · 仿真自动门既记录状态，也可由控制侧决定是否开门。若只把门的开闭当作距离的连续测量值，会漏掉什么？</summary>
+
+<p>A. 门状态可无条件恢复所有原连续距离<br>B. 开闭是后续决策结果，原始距离信号和标定另需保存<br>C. 门打开总表示已经测到了精确温度</p>
+<p>答案 B。输出通常只有少数状态。同一状态可对应多个不同的传感输入。</p>
+<p>题号 <code>physics.map-a-sensor-chain-from-the-physical-input-to-a-calibrated-electrical-output.q4</code></p>
+</details>
 
 ## 选择性必修第三册
 

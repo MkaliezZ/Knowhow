@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "seven_subject_source_page_practice_and_original_lesson_filters",
+  "latest_verified_batch": "physics_chemistry_pe_and_ai_page_practice",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -21357,8 +21357,235 @@
       "content/textbooks/science-pep-hubei-grade3-lower-2024.md"
     ]
   },
+  "physics_chemistry_pe_and_ai_page_practice": {
+    "recorded_on": "2026-12-09",
+    "title": "物理索引首见页、化学溶解度曲线、四年级体育与人工智能专册逐课和术语选练",
+    "baseline_commit": "05ad50c25cf24a80aaeee2f3119234c029fa8688",
+    "catalog": {
+      "topics": 24136,
+      "questions": 130783,
+      "diagnostic_questions": 130767,
+      "diagnostic_topics": 24072,
+      "links": 33872,
+      "cross_subject_links": 5231,
+      "paired_diagnostic_topics": 22633,
+      "unpaired_diagnostic_topics": 1439
+    },
+    "changes": {
+      "topics": 20,
+      "questions": 131,
+      "diagnostic_questions": 131,
+      "diagnostic_topics": 20,
+      "links": 21,
+      "cross_subject_links": 1,
+      "paired_diagnostic_topics": 71,
+      "unpaired_diagnostic_topics": -51
+    },
+    "activities": 109,
+    "distinct_practice_questions": 218,
+    "unique_grade_selectors": 109,
+    "older_topics_first_paired": 51,
+    "subject_changes": {
+      "pe": {
+        "activities": 21,
+        "distinct_target_topics": 16,
+        "closed_existing": 7,
+        "new_topics": 7,
+        "new_questions": 38,
+        "reused_questions": 4,
+        "distinct_questions": 42,
+        "new_links": 7,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "shanghai-grade4-lesson-5": 10,
+          "shanghai-grade4-lesson-6": 11
+        }
+      },
+      "chemistry": {
+        "activities": 5,
+        "distinct_target_topics": 4,
+        "closed_existing": 0,
+        "new_topics": 4,
+        "new_questions": 10,
+        "reused_questions": 0,
+        "distinct_questions": 10,
+        "new_links": 4,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "nine-lower": 5
+        }
+      },
+      "physics": {
+        "activities": 15,
+        "distinct_target_topics": 13,
+        "closed_existing": 0,
+        "new_topics": 2,
+        "new_questions": 16,
+        "reused_questions": 14,
+        "distinct_questions": 30,
+        "new_links": 2,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "e2": 15
+        }
+      },
+      "it": {
+        "activities": 68,
+        "distinct_target_topics": 59,
+        "closed_existing": 44,
+        "new_topics": 7,
+        "new_questions": 67,
+        "reused_questions": 69,
+        "distinct_questions": 136,
+        "new_links": 8,
+        "cross_subject_links": 1,
+        "source_groups": {
+          "ai-glossary": 16,
+          "ai-guide": 52
+        }
+      }
+    },
+    "priority_nine": {
+      "topics": 8127,
+      "diagnostic_questions": 97151,
+      "with_page_reference": 8123,
+      "with_page_anchored_practice": 8122
+    },
+    "other_eight": {
+      "topics": 2441,
+      "diagnostic_questions": 6548,
+      "with_page_reference": 2050,
+      "with_page_anchored_practice": 1007
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 5,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 291,
+      "信息科技": 176,
+      "体育与健康": 444,
+      "艺术": 464,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 59,
+      "综合实践活动": 0
+    },
+    "source_and_classroom_notes": {
+      "物理": "选择性必修第二册28个索引词均有首见页定向题组。六册267个词中225个已配到首见页，剩12个已核同册目标、30个待核同册目标，全部在选择性必修第三册。",
+      "化学": "九下第40–42页的5项活动练习将温度与溶解度配成坐标点、区分表内记录与曲线估值、按纵轴刻度读趋势、比较同一温区的增量，实验操作另采课堂证据。",
+      "信息科技": "人工智能与智慧社会专册属于第四学段。30个原课名、16个术语共68项原页练习，覆盖59个不同知识点；25至30课是选修项目。模型操作与学生作品另留课堂证据。",
+      "体育与健康": "沪教五四四年级第五、六课覆盖印刷29–44页。21个具体活动各自绑定同页题对。原课名中4处同课同知识点跨页复用时会从已登记的多组题里抽取，单页练习可选具体活动。动作表现及体能变化需现场观察。"
+    },
+    "verification": {
+      "binary_sha256": "2d5a6568fe3cb43c7d7c4e16f439a12d8ea310b198d8d45723728d51b37ab0af",
+      "rust_tests": 189,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "material_hashes_verified": true,
+      "changed_standards": {
+        "pe": {
+          "rows": 10,
+          "topic_refs": 3,
+          "question_refs": 19
+        },
+        "chemistry": {
+          "rows": 3,
+          "topic_refs": 5,
+          "question_refs": 10
+        },
+        "physics": {
+          "rows": 7,
+          "topic_refs": 3,
+          "question_refs": 14
+        },
+        "it": {
+          "rows": 7,
+          "topic_refs": 7,
+          "question_refs": 59
+        }
+      },
+      "students": {
+        "http_requests": 1705,
+        "interrupted": 109,
+        "edges": 21,
+        "activities": 109,
+        "correct_grades": 436,
+        "incorrect_grades_with_feedback": 218,
+        "completed_corrected_retries": 109,
+        "resumed_after_restart": 109,
+        "browser_graded": 218,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 109,
+        "browser_history_resumed": 109,
+        "separate_platform_and_direct_url": 109,
+        "sole_direct_url": 0
+      },
+      "regressions": {
+        "http_requests": 69,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 130,
+        "completed_two_answer_sessions": 468,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 117,
+        "distinct_question_pairs": 113,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "original_lessons": {
+        "passed": true,
+        "original_entries": 48,
+        "focused_target_topics": 84,
+        "registered_target_pairs": 89,
+        "actual_answers": 378,
+        "http_requests": 727
+      },
+      "physics_previous_selections": 108,
+      "original_chemistry_candidates": {
+        "previous": 7,
+        "observed": 11,
+        "preserved": true
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 112
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/physics-senior-pep-index.md",
+      "content/textbooks/chemistry-junior-pep-nine-lower.md",
+      "content/textbooks/physical-education-five-four.md",
+      "content/textbooks/information-technology-ai-guide.md"
+    ]
+  },
   "next_focus": {
-    "subject": "九门优先学科登记 8,121 个知识点，其中 8,116 个可从同一原页完成基础题和迁移题。余下 5 个都在高中生物。其余八门普通学科还有 1,485 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
+    "subject": "九门优先学科登记 8,127 个知识点，其中 8,122 个可从同一原页完成基础题和迁移题。余下 5 个都在高中生物。其余八门普通学科还有 1,434 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

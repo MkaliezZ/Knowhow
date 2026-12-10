@@ -24107,6 +24107,157 @@
           ]
         }
       ]
+    },
+    {
+      "id": "chemistry.plot-solubility-points-from-one-solute-row",
+      "title": "把同一溶质的温度和溶解度配成坐标点",
+      "subject": "化学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第九单元 溶液",
+      "section": "物质的性质与应用 · 2.2.2 水和溶液",
+      "goal": "能在定温、定溶剂基准的表中找到指定物质的一组数据，在温度—溶解度图上定位，并检查曲线有没有串行。",
+      "explanation": "一条曲线记录一种溶质。沿该溶质所在行读数，每个数要与本列的温度配对；横坐标是温度，纵坐标是在该温度下每100 g水能溶解的最大质量。",
+      "source": "moe-chemistry-2025",
+      "aliases": [
+        "溶解度描点",
+        "温度和溶解度坐标",
+        "同一溶质的数据行"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "课题2 溶解度",
+          "chapter": "课题2 溶解度 · 第40页 · 用表9-1检查描点有没有串行",
+          "location": "印刷第 40 页 · 表9-1给出四种固体在各温度下的溶解度。探究第一步要求用温度作横轴、溶解度作纵轴，按同一物质的数据绘图。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/45.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.plot-solubility-points-from-one-solute-row.pep9-solubility-plot-basic",
+            "chemistry.plot-solubility-points-from-one-solute-row.pep9-solubility-plot-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate",
+      "title": "分清表中溶解度记录与曲线估读值",
+      "subject": "化学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第九单元 溶液",
+      "section": "物质的性质与应用 · 2.2.2 水和溶液",
+      "goal": "能用表中记录核对已测温度的数值，在曲线覆盖的温度区间估读未列出的值，说明所选数据支持的精度。",
+      "explanation": "表格保留给定测量点的记录位数；曲线便于观察变化，并估读相邻实测点之间的量。描得更细不会增加一次测量，两点的平均值也未必就是实际曲线中点的值。",
+      "source": "moe-chemistry-2025",
+      "aliases": [
+        "未测温度的估读",
+        "数据表与溶解度曲线",
+        "溶解度内插"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "课题2 溶解度",
+          "chapter": "课题2 溶解度 · 第41页 · 在相邻温度记录之间估读",
+          "location": "印刷第 41 页 · 本页探究第二步要求从所绘曲线查出25 ℃和85 ℃的溶解度；这两个温度没有列入上一页表9-1。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/46.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate.pep9-between-points-basic",
+            "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate.pep9-between-points-transfer"
+          ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "课题2 溶解度",
+          "chapter": "课题2 溶解度 · 第42页 · 为记录精度与整体趋势选择表或曲线",
+          "location": "印刷第 42 页 · “思考与讨论”比较数据表与曲线各自提供的信息，“方法导引”说明列表和作图都是对已有数据的处理。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/47.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate.pep9-table-or-curve-basic",
+            "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate.pep9-table-or-curve-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry.compare-solubility-changes-over-the-same-temperature-interval",
+      "title": "在相同温区比较两种固体的溶解度增量",
+      "subject": "化学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第九单元 溶液",
+      "section": "物质的性质与应用 · 2.2.2 水和溶液",
+      "goal": "能按同一起止温度读取两组溶解度，用终值减初值判断哪个物质的溶解度增加得更多。",
+      "explanation": "一条曲线在某温度的纵坐标表示当时的溶解度。同一温区内的增量要用两个端点的纵坐标相减；比较两个增量时，要固定温区和每100 g水的基准。",
+      "source": "moe-chemistry-2025",
+      "aliases": [
+        "温区与溶解度增量",
+        "溶解度变化幅度",
+        "比较升温影响"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "课题2 溶解度",
+          "chapter": "课题2 溶解度 · 第42页 · 在同一温区比较两种物质的增量",
+          "location": "印刷第 42 页 · 正文把在同一温度比较大小与比较温度改变的影响分别列出，并以若干固体说明随升温变化的差别。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/47.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.compare-solubility-changes-over-the-same-temperature-interval.pep9-same-interval-basic",
+            "chemistry.compare-solubility-changes-over-the-same-temperature-interval.pep9-same-interval-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry.read-solubility-trends-on-different-vertical-scales",
+      "title": "按各图纵轴刻度判断固体溶解度怎样随温度变化",
+      "subject": "化学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第九单元 溶液",
+      "section": "物质的性质与应用 · 2.2.2 水和溶液",
+      "goal": "能从各图分别判读随温度变化的方向和数量级，用下降曲线检验关于所有固体的断言。",
+      "explanation": "两张图即使横轴都表示温度，纵轴一格也可能代表不同的质量。先辨各自升降，再按各自刻度读数。一个随温度升高而下降的例子就能否定“所有固体都增大”。",
+      "source": "moe-chemistry-2025",
+      "aliases": [
+        "溶解度图的纵轴刻度",
+        "氢氧化钙溶解度趋势",
+        "检验升温规律"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "课题2 溶解度",
+          "chapter": "课题2 溶解度 · 第41页 · 用两幅图的纵轴检验升温规律",
+          "location": "印刷第 41 页 · 图9-11的氯化钠曲线缓慢上升，图9-12单列氢氧化钙，纵轴刻度远小于前图，曲线下降。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/46.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.read-solubility-trends-on-different-vertical-scales.pep9-axes-and-exception-basic",
+            "chemistry.read-solubility-trends-on-different-vertical-scales.pep9-axes-and-exception-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -28393,6 +28544,30 @@
       "unlocks": "chemistry.calculate-component-rejection-separately-from-water-recovery",
       "strength": "helpful",
       "reason": "分清比值的分子和分母，有助于分别解释产水浓度比与体积比。"
+    },
+    {
+      "prerequisite": "chemistry.use-solid-solubility-per-100-grams-of-solvent-to-find-an-upper-mass",
+      "unlocks": "chemistry.plot-solubility-points-from-one-solute-row",
+      "strength": "helpful",
+      "reason": "先理解每100 g水的溶解上限，才能给溶解度曲线的纵坐标配上正确数值。"
+    },
+    {
+      "prerequisite": "chemistry.plot-solubility-points-from-one-solute-row",
+      "unlocks": "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate",
+      "strength": "helpful",
+      "reason": "能把表列温度和溶解度正确描点后，才容易看出哪一个值来自点间的估读。"
+    },
+    {
+      "prerequisite": "chemistry.plot-solubility-points-from-one-solute-row",
+      "unlocks": "chemistry.compare-solubility-changes-over-the-same-temperature-interval",
+      "strength": "helpful",
+      "reason": "先从同一溶质的数据找准两个端点，才能在共同温区内比较增量。"
+    },
+    {
+      "prerequisite": "chemistry.compare-solubility-changes-over-the-same-temperature-interval",
+      "unlocks": "chemistry.read-solubility-trends-on-different-vertical-scales",
+      "strength": "helpful",
+      "reason": "已会从同一温区的端点求变化量，再换用不同纵轴刻度，仍能按实际质量判断升降及幅度。"
     }
   ],
   "questions": [
@@ -55324,6 +55499,1196 @@
       "correct": 2,
       "hint": "一个指标读浓度比，另一个读体积比。",
       "feedback": "进水和产水的浓度比相等，但水回收率分别为 60% 和 40%。"
+    },
+    {
+      "id": "chemistry.plot-solubility-points-from-one-solute-row.pep9-solubility-plot-basic",
+      "topic": "chemistry.plot-solubility-points-from-one-solute-row",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "摘录表给出了两种物质的数据。要把氯化钾在30 ℃的记录画到温度—溶解度图上，应标在哪个位置？",
+      "options": [
+        "横轴30 ℃，纵轴36.3 g",
+        "横轴30 ℃，纵轴37.0 g",
+        "横轴37.0 ℃，纵轴30 g"
+      ],
+      "correct": 1,
+      "hint": "沿氯化钾那一行找到30 ℃所在的列，再看坐标轴各表示什么。",
+      "feedback": "30 ℃列与氯化钾行的交叉处是37.0 g。36.3 g来自同温度的氯化钠；横轴记录温度。",
+      "figure": {
+        "width": 375,
+        "height": 95,
+        "caption": "表9-1数据摘录。数值均按每100 g水计。温度 / ℃、20、30、40。氯化钠 / g、36.0、36.3、36.6。氯化钾 / g、34.0、37.0、40.0。",
+        "marks": [
+          {
+            "type": "label",
+            "at": [
+              15,
+              26
+            ],
+            "text": "温度 / ℃"
+          },
+          {
+            "type": "label",
+            "at": [
+              170,
+              26
+            ],
+            "text": "20"
+          },
+          {
+            "type": "label",
+            "at": [
+              250,
+              26
+            ],
+            "text": "30"
+          },
+          {
+            "type": "label",
+            "at": [
+              330,
+              26
+            ],
+            "text": "40"
+          },
+          {
+            "type": "label",
+            "at": [
+              15,
+              56
+            ],
+            "text": "氯化钠 / g"
+          },
+          {
+            "type": "label",
+            "at": [
+              170,
+              56
+            ],
+            "text": "36.0"
+          },
+          {
+            "type": "label",
+            "at": [
+              250,
+              56
+            ],
+            "text": "36.3"
+          },
+          {
+            "type": "label",
+            "at": [
+              330,
+              56
+            ],
+            "text": "36.6"
+          },
+          {
+            "type": "label",
+            "at": [
+              15,
+              86
+            ],
+            "text": "氯化钾 / g"
+          },
+          {
+            "type": "label",
+            "at": [
+              170,
+              86
+            ],
+            "text": "34.0"
+          },
+          {
+            "type": "label",
+            "at": [
+              250,
+              86
+            ],
+            "text": "37.0"
+          },
+          {
+            "type": "label",
+            "at": [
+              330,
+              86
+            ],
+            "text": "40.0"
+          },
+          {
+            "type": "line",
+            "from": [
+              10,
+              34
+            ],
+            "to": [
+              365,
+              34
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chemistry.plot-solubility-points-from-one-solute-row.pep9-solubility-plot-transfer",
+      "topic": "chemistry.plot-solubility-points-from-one-solute-row",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "核对一张标作“氯化钾”的点图。原始记录为20、30、40 ℃时分别34.0、37.0、40.0 g。图上哪个点需要改，改到哪里？",
+      "options": [
+        "20 ℃处改为（20，37.0）",
+        "40 ℃处改为（40，34.0）",
+        "30 ℃处改为（30，37.0）"
+      ],
+      "correct": 2,
+      "hint": "先对齐温度，逐点核对，再决定应当移动哪个点。",
+      "feedback": "图上中间点画成（30，34.0），把上一温度的读数带进来了。另两个温度的点与原始记录相符。",
+      "figure": {
+        "width": 415,
+        "height": 234,
+        "caption": "待核对的学生点图。三个点从左到右为（20，34.0）、（30，34.0）、（40，40.0），均按每100 g水计。",
+        "marks": [
+          {
+            "type": "line",
+            "from": [
+              68,
+              42
+            ],
+            "to": [
+              68,
+              181
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              68,
+              181
+            ],
+            "to": [
+              359,
+              181
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              10,
+              22
+            ],
+            "text": "溶解度 / g"
+          },
+          {
+            "type": "label",
+            "at": [
+              265,
+              225
+            ],
+            "text": "温度 / ℃"
+          },
+          {
+            "type": "label",
+            "at": [
+              230,
+              22
+            ],
+            "text": "待核对的氯化钾图"
+          },
+          {
+            "type": "line",
+            "from": [
+              68,
+              181
+            ],
+            "to": [
+              68,
+              185
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              58,
+              201
+            ],
+            "text": "20"
+          },
+          {
+            "type": "line",
+            "from": [
+              214,
+              181
+            ],
+            "to": [
+              214,
+              185
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              204,
+              201
+            ],
+            "text": "30"
+          },
+          {
+            "type": "line",
+            "from": [
+              359,
+              181
+            ],
+            "to": [
+              359,
+              185
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              349,
+              201
+            ],
+            "text": "40"
+          },
+          {
+            "type": "line",
+            "from": [
+              64,
+              181
+            ],
+            "to": [
+              68,
+              181
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              20,
+              186
+            ],
+            "text": "32"
+          },
+          {
+            "type": "line",
+            "from": [
+              64,
+              146
+            ],
+            "to": [
+              68,
+              146
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              20,
+              151
+            ],
+            "text": "34"
+          },
+          {
+            "type": "line",
+            "from": [
+              64,
+              112
+            ],
+            "to": [
+              68,
+              112
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              20,
+              117
+            ],
+            "text": "36"
+          },
+          {
+            "type": "line",
+            "from": [
+              64,
+              77
+            ],
+            "to": [
+              68,
+              77
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              20,
+              82
+            ],
+            "text": "38"
+          },
+          {
+            "type": "line",
+            "from": [
+              64,
+              42
+            ],
+            "to": [
+              68,
+              42
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              20,
+              47
+            ],
+            "text": "40"
+          },
+          {
+            "type": "line",
+            "from": [
+              68,
+              146
+            ],
+            "to": [
+              214,
+              146
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              214,
+              146
+            ],
+            "to": [
+              359,
+              42
+            ]
+          },
+          {
+            "type": "dot",
+            "at": [
+              68,
+              146
+            ]
+          },
+          {
+            "type": "dot",
+            "at": [
+              214,
+              146
+            ]
+          },
+          {
+            "type": "dot",
+            "at": [
+              359,
+              42
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate.pep9-between-points-basic",
+      "topic": "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "根据图中的线段，怎样填写氯化钾在25 ℃时的溶解度和数据来源？",
+      "options": [
+        "约35.5 g，是从相邻两点间估出的",
+        "实测35.500 g，是原表中的第三个读数",
+        "约37.0 g，直接沿用离25 ℃较近的30 ℃读数"
+      ],
+      "correct": 0,
+      "hint": "沿25 ℃往上读到线段，再比较它与两端的实测点。",
+      "feedback": "25 ℃位于两端正中，这段近似线给出约35.5 g。表里记录的是20 ℃和30 ℃两个实测值，25 ℃的实际值仍需测量才能确定。",
+      "figure": {
+        "width": 415,
+        "height": 234,
+        "caption": "用表9-1中20 ℃的34.0 g和30 ℃的37.0 g两个点作局部直线近似。均按每100 g水计。",
+        "marks": [
+          {
+            "type": "line",
+            "from": [
+              68,
+              42
+            ],
+            "to": [
+              68,
+              181
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              68,
+              181
+            ],
+            "to": [
+              359,
+              181
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              10,
+              22
+            ],
+            "text": "溶解度 / g"
+          },
+          {
+            "type": "label",
+            "at": [
+              265,
+              225
+            ],
+            "text": "温度 / ℃"
+          },
+          {
+            "type": "label",
+            "at": [
+              230,
+              22
+            ],
+            "text": "氯化钾的局部估读"
+          },
+          {
+            "type": "line",
+            "from": [
+              68,
+              181
+            ],
+            "to": [
+              68,
+              185
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              58,
+              201
+            ],
+            "text": "20"
+          },
+          {
+            "type": "line",
+            "from": [
+              214,
+              181
+            ],
+            "to": [
+              214,
+              185
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              204,
+              201
+            ],
+            "text": "25"
+          },
+          {
+            "type": "line",
+            "from": [
+              359,
+              181
+            ],
+            "to": [
+              359,
+              185
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              349,
+              201
+            ],
+            "text": "30"
+          },
+          {
+            "type": "line",
+            "from": [
+              64,
+              181
+            ],
+            "to": [
+              68,
+              181
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              20,
+              186
+            ],
+            "text": "34"
+          },
+          {
+            "type": "line",
+            "from": [
+              64,
+              135
+            ],
+            "to": [
+              68,
+              135
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              20,
+              140
+            ],
+            "text": "35"
+          },
+          {
+            "type": "line",
+            "from": [
+              64,
+              88
+            ],
+            "to": [
+              68,
+              88
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              20,
+              93
+            ],
+            "text": "36"
+          },
+          {
+            "type": "line",
+            "from": [
+              64,
+              42
+            ],
+            "to": [
+              68,
+              42
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              20,
+              47
+            ],
+            "text": "37"
+          },
+          {
+            "type": "line",
+            "from": [
+              68,
+              181
+            ],
+            "to": [
+              359,
+              42
+            ]
+          },
+          {
+            "type": "dot",
+            "at": [
+              68,
+              181
+            ]
+          },
+          {
+            "type": "dot",
+            "at": [
+              359,
+              42
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate.pep9-between-points-transfer",
+      "topic": "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "氯化钾在80 ℃和90 ℃时的表列值分别为51.1 g和54.0 g。小组用这两点画局部直线，想给85 ℃的格子和110 ℃的格子补数。哪份记录最合适？",
+      "options": [
+        "85 ℃记为实测52.55 g，并以同一精度写出110 ℃值",
+        "85 ℃暂记估计约52.6 g；110 ℃在所给温区之外，应另找该温度附近的数据",
+        "85 ℃和110 ℃均可直接填54.0 g，因为这是表中较大的值"
+      ],
+      "correct": 1,
+      "hint": "判断目标温度在两点之间还是之外，再说明数值从哪里来。",
+      "feedback": "85 ℃在这两个点正中，直线近似给出52.55 g，保留一位小数可记为约52.6 g。两点没有给出90 ℃以上的变化规律，不能据此确认110 ℃的值。"
+    },
+    {
+      "id": "chemistry.read-solubility-trends-on-different-vertical-scales.pep9-axes-and-exception-basic",
+      "topic": "chemistry.read-solubility-trends-on-different-vertical-scales",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "同学说：“固体的溶解度都会随水温升高而增大。”根据这两种固体的图，应怎样修改这句话？",
+      "options": [
+        "保留原说，氢氧化钙一图的纵轴刻度太小，可以忽略",
+        "改为两种固体都不变，因为两幅图的横轴相同",
+        "改为不同固体的变化方向可以不同，氢氧化钙就是反例"
+      ],
+      "correct": 2,
+      "hint": "在每张图内从左向右看，再判断“都”是否成立。",
+      "feedback": "氯化钠在所示温区略增，氢氧化钙却随升温而减少。纵轴的数值小也能构成反例。这两个例子本身不能统计出有多少种物质遵循哪种趋势。",
+      "figure": {
+        "width": 422,
+        "height": 192,
+        "caption": "端点示意图，均按每100 g水计。氯化钠在0 ℃和100 ℃分别为35.7 g和39.8 g。氢氧化钙由原图估读，对应值分别约0.18 g和0.07 g。",
+        "marks": [
+          {
+            "type": "label",
+            "at": [
+              51,
+              23
+            ],
+            "text": "氯化钠"
+          },
+          {
+            "type": "line",
+            "from": [
+              68,
+              51
+            ],
+            "to": [
+              68,
+              160
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              68,
+              160
+            ],
+            "to": [
+              178,
+              160
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              64,
+              160
+            ],
+            "to": [
+              68,
+              160
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              28,
+              165
+            ],
+            "text": "0"
+          },
+          {
+            "type": "line",
+            "from": [
+              64,
+              106
+            ],
+            "to": [
+              68,
+              106
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              28,
+              111
+            ],
+            "text": "25"
+          },
+          {
+            "type": "line",
+            "from": [
+              64,
+              51
+            ],
+            "to": [
+              68,
+              51
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              28,
+              56
+            ],
+            "text": "50"
+          },
+          {
+            "type": "label",
+            "at": [
+              63,
+              181
+            ],
+            "text": "0"
+          },
+          {
+            "type": "label",
+            "at": [
+              166,
+              181
+            ],
+            "text": "100"
+          },
+          {
+            "type": "line",
+            "from": [
+              68,
+              82
+            ],
+            "to": [
+              178,
+              73
+            ]
+          },
+          {
+            "type": "dot",
+            "at": [
+              68,
+              82
+            ]
+          },
+          {
+            "type": "dot",
+            "at": [
+              178,
+              73
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              257,
+              23
+            ],
+            "text": "氢氧化钙"
+          },
+          {
+            "type": "line",
+            "from": [
+              274,
+              51
+            ],
+            "to": [
+              274,
+              160
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              274,
+              160
+            ],
+            "to": [
+              384,
+              160
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              270,
+              160
+            ],
+            "to": [
+              274,
+              160
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              234,
+              165
+            ],
+            "text": "0"
+          },
+          {
+            "type": "line",
+            "from": [
+              270,
+              106
+            ],
+            "to": [
+              274,
+              106
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              234,
+              111
+            ],
+            "text": "0.1"
+          },
+          {
+            "type": "line",
+            "from": [
+              270,
+              51
+            ],
+            "to": [
+              274,
+              51
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              234,
+              56
+            ],
+            "text": "0.2"
+          },
+          {
+            "type": "label",
+            "at": [
+              269,
+              181
+            ],
+            "text": "0"
+          },
+          {
+            "type": "label",
+            "at": [
+              372,
+              181
+            ],
+            "text": "100"
+          },
+          {
+            "type": "line",
+            "from": [
+              274,
+              62
+            ],
+            "to": [
+              384,
+              122
+            ]
+          },
+          {
+            "type": "dot",
+            "at": [
+              274,
+              62
+            ]
+          },
+          {
+            "type": "dot",
+            "at": [
+              384,
+              122
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chemistry.read-solubility-trends-on-different-vertical-scales.pep9-axes-and-exception-transfer",
+      "topic": "chemistry.read-solubility-trends-on-different-vertical-scales",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两幅新图纸的方格一样高。甲图纵轴每格5 g，某固体的曲线上升两格。乙图纵轴每格0.05 g，另一固体的曲线下降三格。两图覆盖同一温区，均按100 g水计。哪项比较有依据？",
+      "options": [
+        "甲增加10 g，乙减少0.15 g；甲的变化量绝对值较大",
+        "乙走过三格，多于甲的两格，因此乙的变化量绝对值较大",
+        "甲乙使用同一温区，所以它们变化的方向也相同"
+      ],
+      "correct": 0,
+      "hint": "分别用各图的每格数值乘格数，同时保留升降方向。",
+      "feedback": "甲的变化为＋2×5＝＋10 g，乙为−3×0.05＝−0.15 g。格数表示图上的距离，乘上各自的纵轴刻度后才能比较质量的变化。"
+    },
+    {
+      "id": "chemistry.compare-solubility-changes-over-the-same-temperature-interval.pep9-same-interval-basic",
+      "topic": "chemistry.compare-solubility-changes-over-the-same-temperature-interval",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "从20 ℃升到40 ℃，哪一种物质在每100 g水中的溶解度增加得更多？",
+      "options": [
+        "氯化钠，因为在20 ℃时它的溶解度较大",
+        "氯化钾，因为它增加6.0 g，而氯化钠增加0.6 g",
+        "两者相同，因为它们都升温20 ℃"
+      ],
+      "correct": 1,
+      "hint": "在同一物质的一行内，用40 ℃的数值减去20 ℃的数值。",
+      "feedback": "氯化钾由34.0 g升到40.0 g，氯化钠由36.0 g升到36.6 g。起点高低和同温区的增量是两个量。",
+      "figure": {
+        "width": 295,
+        "height": 95,
+        "caption": "从表9-1选出的端点。两种固体均按每100 g水计。温度 / ℃、20、40。氯化钠 / g、36.0、36.6。氯化钾 / g、34.0、40.0。",
+        "marks": [
+          {
+            "type": "label",
+            "at": [
+              15,
+              26
+            ],
+            "text": "温度 / ℃"
+          },
+          {
+            "type": "label",
+            "at": [
+              170,
+              26
+            ],
+            "text": "20"
+          },
+          {
+            "type": "label",
+            "at": [
+              250,
+              26
+            ],
+            "text": "40"
+          },
+          {
+            "type": "label",
+            "at": [
+              15,
+              56
+            ],
+            "text": "氯化钠 / g"
+          },
+          {
+            "type": "label",
+            "at": [
+              170,
+              56
+            ],
+            "text": "36.0"
+          },
+          {
+            "type": "label",
+            "at": [
+              250,
+              56
+            ],
+            "text": "36.6"
+          },
+          {
+            "type": "label",
+            "at": [
+              15,
+              86
+            ],
+            "text": "氯化钾 / g"
+          },
+          {
+            "type": "label",
+            "at": [
+              170,
+              86
+            ],
+            "text": "34.0"
+          },
+          {
+            "type": "label",
+            "at": [
+              250,
+              86
+            ],
+            "text": "40.0"
+          },
+          {
+            "type": "line",
+            "from": [
+              10,
+              34
+            ],
+            "to": [
+              285,
+              34
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chemistry.compare-solubility-changes-over-the-same-temperature-interval.pep9-same-interval-transfer",
+      "topic": "chemistry.compare-solubility-changes-over-the-same-temperature-interval",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "用这份记录回答“在20–40 ℃之间，哪种固体的溶解度增加更多”。哪位同学选用的数据和结论都对？",
+      "options": [
+        "小乔用甲20–60 ℃增加18 g、乙20–40 ℃增加12 g，选甲",
+        "小姜只比较40 ℃的25 g和22 g，选甲",
+        "小陈分别计算甲在20–40 ℃增加5 g、乙增加12 g，选乙"
+      ],
+      "correct": 2,
+      "hint": "两次相减是否用了相同的起点和终点？",
+      "feedback": "甲为25−20＝5 g，乙为22−10＝12 g。甲在40 ℃时仍较高，但乙在指定区间内增加得更多。",
+      "figure": {
+        "width": 375,
+        "height": 95,
+        "caption": "课堂模拟记录。每个数都表示该温度下每100 g水的溶解度。温度 / ℃、20、40、60。甲 / g、20、25、38。乙 / g、10、22、30。",
+        "marks": [
+          {
+            "type": "label",
+            "at": [
+              15,
+              26
+            ],
+            "text": "温度 / ℃"
+          },
+          {
+            "type": "label",
+            "at": [
+              170,
+              26
+            ],
+            "text": "20"
+          },
+          {
+            "type": "label",
+            "at": [
+              250,
+              26
+            ],
+            "text": "40"
+          },
+          {
+            "type": "label",
+            "at": [
+              330,
+              26
+            ],
+            "text": "60"
+          },
+          {
+            "type": "label",
+            "at": [
+              15,
+              56
+            ],
+            "text": "甲 / g"
+          },
+          {
+            "type": "label",
+            "at": [
+              170,
+              56
+            ],
+            "text": "20"
+          },
+          {
+            "type": "label",
+            "at": [
+              250,
+              56
+            ],
+            "text": "25"
+          },
+          {
+            "type": "label",
+            "at": [
+              330,
+              56
+            ],
+            "text": "38"
+          },
+          {
+            "type": "label",
+            "at": [
+              15,
+              86
+            ],
+            "text": "乙 / g"
+          },
+          {
+            "type": "label",
+            "at": [
+              170,
+              86
+            ],
+            "text": "10"
+          },
+          {
+            "type": "label",
+            "at": [
+              250,
+              86
+            ],
+            "text": "22"
+          },
+          {
+            "type": "label",
+            "at": [
+              330,
+              86
+            ],
+            "text": "30"
+          },
+          {
+            "type": "line",
+            "from": [
+              10,
+              34
+            ],
+            "to": [
+              365,
+              34
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate.pep9-table-or-curve-basic",
+      "topic": "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "报告要完成两件事：第一栏准确抄录80 ℃时氯化钾的表列值，第二栏展示整段温区内的变化趋势。记录表在80 ℃处写51.1 g，展示图的纵轴每10 g一格。应怎样选材料？",
+      "options": [
+        "第一栏按原表写51.1 g，第二栏给出带轴名、刻度和温区的曲线",
+        "第一栏从粗刻度图估成50 g，第二栏只报80 ℃的一个数",
+        "第一栏把51.1 g改成51.1000 g，第二栏只比较最后一个点"
+      ],
+      "correct": 0,
+      "hint": "哪种资料保留了记录的小数位，哪种资料能同时展示多个温度？",
+      "feedback": "原表保留该温度记录到的小数位。带刻度的曲线能同时呈现各温度的变化，单独一个点说明不了整段趋势。"
+    },
+    {
+      "id": "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate.pep9-table-or-curve-transfer",
+      "topic": "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "展板只保留一幅平滑趋势图，纵轴每格10 g。两份原始表在40 ℃处分别记为39.8 g和40.2 g，其他点相同。在这幅图上二者几乎重合。要确定当时表里究竟记的是哪个数，怎样核查？",
+      "options": [
+        "把显示器放大十倍，从曲线粗细就能恢复原记录",
+        "取两数平均40.0 g，把它当作当时的记录",
+        "调出当时的原始表或原始记录；展板可继续用来读整体趋势"
+      ],
+      "correct": 2,
+      "hint": "图上难以分辨的两个候选值，需要哪种资料才能区分？",
+      "feedback": "平滑和显示刻度会使不同记录看起来相同。只有可追溯的原始记录能确认当时填写的数值；趋势图仍可说明变化的大致方向。"
     }
   ]
 }

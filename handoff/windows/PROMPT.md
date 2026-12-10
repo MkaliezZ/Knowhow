@@ -1,5 +1,7 @@
 # 复制给 Windows Codex
 
+物理选择性必修第二册的 28 个索引词均已配齐首见页题组。化学九下第 40–42 页新增 5 项溶解度曲线练习。体育四年级第 5、6 课有 21 项史料和体能记录判读。信息科技人工智能专册的 30 课和 16 个术语共有 68 项原页练习。 [物理术语索引](../../content/textbooks/physics-senior-pep-index.md) · [化学九下](../../content/textbooks/chemistry-junior-pep-nine-lower.md) · [沪教五四体育](../../content/textbooks/physical-education-five-four.md) · [人工智能专册](../../content/textbooks/information-technology-ai-guide.md)
+
 外研英语四下新增看图仿写，用两句英语说明两种职业对同一件物品的贡献。高中数学新增从两组对边到三组对面的计数题。统编语文九上新增两项议论文细读，分别练习分清立论与驳论的证据，以及判断推理能支持多强的结论。 [英语四下第 13 页](../../content/textbooks/english-primary-fltrp-grade4-lower.md) · [数学选必三第 38 页](../../content/textbooks/math-senior-pep-a-selective-third-volume.md) · [语文九上第 41–42 页](../../content/textbooks/chinese-junior-pep-grade9-upper.md)
 
 高中生物新增 3 项果园与稻米结果表阅读。人教版《美术创意实践》16 课有 23 项原页活动。沪教三年级体育最后四课新增 29 项选练，人教／鄂教三年级科学上下册新增 33 项，含读植物日记、比较渗水记录和列全电路暗箱触点对。 [高中生物资料表](../../content/standards/biology.md) · [高中艺术](../../content/textbooks/arts-senior-pep-electives.md) · [三年级体育](../../content/textbooks/physical-education-five-four.md) · [小学科学分册](../../content/standards/science.md)
@@ -56,7 +58,7 @@
 
 更新逐科统计后，在仓库根目录运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`。它核对 23 个领域的总表、优先九科与其他八科的原页题组，以及语数英各学段的知识点、诊断题和直接关联课标的点数。
 
-九门优先学科登记 8,121 个知识点，其中 8,116 个可从同一原页完成基础题和迁移题。余下 5 个都在高中生物。其余八门普通学科还有 1,485 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,127 个知识点，其中 8,122 个可从同一原页完成基础题和迁移题。余下 5 个都在高中生物。其余八门普通学科还有 1,434 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
 《中外历史纲要（下）》的四个历史材料题组已分别核对教材背景和补充史料。罗塞塔石碑题可从铭文使用的文字和法令年代入手，罗马公民权题可对读敕令与纸草残本的年代，工人状况题可查恩格斯如何结合文献与走访，战后流离失所者题可用档案目录分开登记、迁居和返乡三类证据。四项已接入对应原页。 [大英博物馆展览指南](https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=23) · [吉森大学纸草收藏](https://www.uni-giessen.de/ub/de/ueber-uns/sam/papyri-ostraka-keilschrifttafeln/papyri) · [恩格斯致英国工人](https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch00.htm) · [阿罗尔森档案 DE ITS 3](https://collections.arolsen-archives.org/en/archive/3)
 

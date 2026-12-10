@@ -2631,7 +2631,14 @@
         "it.distinguish-automating-a-task-from-replacing-a-role.q1",
         "it.distinguish-automating-a-task-from-replacing-a-role.q2",
         "it.locate-a-scene-announcement-error-before-or-after-speech.q1",
-        "it.locate-a-scene-announcement-error-before-or-after-speech.q2"
+        "it.locate-a-scene-announcement-error-before-or-after-speech.q2",
+        "it.evaluate-ai-assistance-with-human-corrections.ai9-l01-p012-basic",
+        "it.test-temporal-continuity-in-generated-video.ai9-l15-p085-basic",
+        "it.check-generated-reasoning-against-task-constraints.ai9-l20-p111-basic",
+        "it.compare-service-simulations-under-matched-demand.ai9-l23-p127-basic",
+        "it.locate-a-scene-announcement-error-before-or-after-speech.ai9-l27-p151-basic",
+        "it.distinguish-automating-a-task-from-replacing-a-role.glossary-ai-assistant-basic",
+        "it.distinguish-automating-a-task-from-replacing-a-role.glossary-ai-assistant-transfer"
       ]
     },
     {
@@ -2687,7 +2694,20 @@
         "it.balance-exploration-and-use-of-a-learned-game-policy.q1",
         "it.balance-exploration-and-use-of-a-learned-game-policy.q2",
         "it.test-a-game-reward-rule-against-the-intended-goal.q1",
-        "it.test-a-game-reward-rule-against-the-intended-goal.q2"
+        "it.test-a-game-reward-rule-against-the-intended-goal.q2",
+        "it.propagate-features-through-a-small-network.ai9-l03-p025-basic",
+        "it.separate-ai-data-algorithm-compute.ai9-l04-p029-basic",
+        "it.build-a-token-vocabulary-by-merging-frequent-neighbors.ai9-l05-p039-basic",
+        "it.predict-a-next-token-from-context-specific-counts.ai9-l06-p044-basic",
+        "it.distinguish-token-identifiers-from-contextual-meaning.ai9-l07-p049-basic",
+        "it.combine-context-using-position-specific-attention-weights.ai9-l08-p054-basic",
+        "it.isolate-decoding-temperature-from-training-data-and-prompt.ai9-l09-p059-basic",
+        "it.isolate-decoding-temperature-from-training-data-and-prompt.ai9-l09-p059-transfer",
+        "it.trace-a-sliding-filter-to-extract-local-image-features.ai9-l10-p066-basic",
+        "it.distinguish-adversarial-image-training-from-diffusion-generation.ai9-l12-p075-basic",
+        "it.use-aligned-text-and-image-representations.ai9-l13-p078-basic",
+        "it.preserve-input-field-meaning-when-using-a-trained-model.ai9-l26-p142-basic",
+        "it.relate-pixel-inputs-and-class-scores-in-a-digit-network.ai9-l29-p162-basic"
       ]
     },
     {
@@ -2737,7 +2757,15 @@
         "it.balance-exploration-and-use-of-a-learned-game-policy.q1",
         "it.balance-exploration-and-use-of-a-learned-game-policy.q2",
         "it.test-a-game-reward-rule-against-the-intended-goal.q1",
-        "it.test-a-game-reward-rule-against-the-intended-goal.q2"
+        "it.test-a-game-reward-rule-against-the-intended-goal.q2",
+        "it.compare-candidate-tree-splits-on-labeled-training-cases.ai9-l16-p092-basic",
+        "it.infer-only-licensed-relations-in-a-knowledge-graph.ai9-l17-p097-basic",
+        "it.interpret-unlabeled-clusters-through-features-and-group-count.ai9-l19-p105-basic",
+        "it.reconstruct-a-game-position-from-an-ordered-move-log.ai9-l25-p136-basic",
+        "it.tell-search-rules-and-learning-apart.ai9-l25-p139-basic",
+        "it.separate-detecting-a-face-from-matching-an-enrolled-identity.ai9-l28-p155-basic",
+        "it.tell-search-rules-and-learning-apart.glossary-machine-learning-basic",
+        "it.tell-search-rules-and-learning-apart.glossary-machine-learning-transfer"
       ]
     },
     {
@@ -2748,7 +2776,8 @@
       ],
       "questions": [
         "it.compare-model-and-rule-on-held-out-cases.q1",
-        "it.compare-model-and-rule-on-held-out-cases.q2"
+        "it.compare-model-and-rule-on-held-out-cases.q2",
+        "it.compare-model-and-rule-on-held-out-cases.ai9-l26-p145-basic"
       ]
     },
     {
@@ -2768,7 +2797,8 @@
         "it.locate-a-scene-announcement-error-before-or-after-speech.q1",
         "it.locate-a-scene-announcement-error-before-or-after-speech.q2",
         "it.separate-detecting-a-face-from-matching-an-enrolled-identity.q1",
-        "it.separate-detecting-a-face-from-matching-an-enrolled-identity.q2"
+        "it.separate-detecting-a-face-from-matching-an-enrolled-identity.q2",
+        "it.audit-unequal-errors-and-provide-review.ai9-l24-p130-basic"
       ]
     },
     {
@@ -2785,7 +2815,9 @@
         "it.trace-the-handoff-from-research-to-service-trial.q1",
         "it.trace-the-handoff-from-research-to-service-trial.q2",
         "it.compare-service-simulations-under-matched-demand.q1",
-        "it.compare-service-simulations-under-matched-demand.q2"
+        "it.compare-service-simulations-under-matched-demand.q2",
+        "it.trace-dependencies-in-a-smart-service.ai9-l21-p116-basic",
+        "it.trace-the-handoff-from-research-to-service-trial.ai9-l22-p122-basic"
       ]
     },
     {
@@ -2877,7 +2909,14 @@
         "it.build-labeled-class-references-and-check-ambiguous-assignments",
         "it.interpret-unlabeled-clusters-through-features-and-group-count",
         "it.check-generated-reasoning-against-task-constraints",
-        "it.validate-a-linear-regression-on-new-numeric-records"
+        "it.validate-a-linear-regression-on-new-numeric-records",
+        "it.distinguish-known-targets-from-unlabeled-learning-signals",
+        "it.test-a-game-reward-rule-against-the-intended-goal",
+        "it.propagate-features-through-a-small-network",
+        "it.trace-learned-representations-from-local-cues-to-patterns",
+        "it.distinguish-generating-a-new-example-from-retrieving-a-stored-one",
+        "it.distinguish-prompted-denoising-from-restoring-a-unique-original",
+        "it.match-multimodal-input-evidence-and-output-to-a-task"
       ],
       "questions": [
         "it.evaluate-ai-assistance-with-human-corrections.q1",
@@ -2935,7 +2974,34 @@
         "it.check-generated-reasoning-against-task-constraints.q1",
         "it.check-generated-reasoning-against-task-constraints.q2",
         "it.validate-a-linear-regression-on-new-numeric-records.q1",
-        "it.validate-a-linear-regression-on-new-numeric-records.q2"
+        "it.validate-a-linear-regression-on-new-numeric-records.q2",
+        "it.evaluate-style-transfer-with-content-and-style-references.ai9-l11-p071-basic",
+        "it.build-labeled-class-references-and-check-ambiguous-assignments.glossary-classification-basic",
+        "it.build-labeled-class-references-and-check-ambiguous-assignments.glossary-classification-transfer",
+        "it.interpret-unlabeled-clusters-through-features-and-group-count.glossary-clustering-basic",
+        "it.interpret-unlabeled-clusters-through-features-and-group-count.glossary-clustering-transfer",
+        "it.validate-a-linear-regression-on-new-numeric-records.glossary-linear-regression-basic",
+        "it.validate-a-linear-regression-on-new-numeric-records.glossary-linear-regression-transfer",
+        "it.distinguish-known-targets-from-unlabeled-learning-signals.glossary-supervised-target-basic",
+        "it.distinguish-known-targets-from-unlabeled-learning-signals.glossary-supervised-target-transfer",
+        "it.distinguish-known-targets-from-unlabeled-learning-signals.glossary-unsupervised-structure-basic",
+        "it.distinguish-known-targets-from-unlabeled-learning-signals.glossary-unsupervised-structure-transfer",
+        "it.test-a-game-reward-rule-against-the-intended-goal.glossary-reward-basic",
+        "it.test-a-game-reward-rule-against-the-intended-goal.glossary-reward-transfer",
+        "it.propagate-features-through-a-small-network.glossary-network-basic",
+        "it.propagate-features-through-a-small-network.glossary-network-transfer",
+        "it.trace-learned-representations-from-local-cues-to-patterns.glossary-deep-features-basic",
+        "it.trace-learned-representations-from-local-cues-to-patterns.glossary-deep-features-transfer",
+        "it.infer-only-licensed-relations-in-a-knowledge-graph.glossary-knowledge-graph-basic",
+        "it.infer-only-licensed-relations-in-a-knowledge-graph.glossary-knowledge-graph-transfer",
+        "it.predict-a-next-token-from-context-specific-counts.glossary-language-context-basic",
+        "it.predict-a-next-token-from-context-specific-counts.glossary-language-context-transfer",
+        "it.distinguish-generating-a-new-example-from-retrieving-a-stored-one.glossary-generation-basic",
+        "it.distinguish-generating-a-new-example-from-retrieving-a-stored-one.glossary-generation-transfer",
+        "it.distinguish-prompted-denoising-from-restoring-a-unique-original.glossary-diffusion-basic",
+        "it.distinguish-prompted-denoising-from-restoring-a-unique-original.glossary-diffusion-transfer",
+        "it.match-multimodal-input-evidence-and-output-to-a-task.glossary-multimodal-task-basic",
+        "it.match-multimodal-input-evidence-and-output-to-a-task.glossary-multimodal-task-transfer"
       ]
     },
     {

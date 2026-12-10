@@ -4768,7 +4768,8 @@
         "physics.distinguish-electromagnetic-damping-and-driving-by-relative-motion-and-energy-flow",
         "physics.infer-eddy-current-heating-from-closed-local-paths-and-control-comparisons",
         "physics.predict-self-induction-polarity-when-current-rises-or-falls-and-compare-transients",
-        "physics.separate-mutual-induction-from-self-induction-using-two-isolated-coil-circuits"
+        "physics.separate-mutual-induction-from-self-induction-using-two-isolated-coil-circuits",
+        "physics.infer-inductance-in-henries-from-current-change-rate-and-self-induced-emf"
       ],
       "questions": [
         "physics.infer-eddy-current-heating-from-closed-local-paths-and-control-comparisons.q1",
@@ -4781,7 +4782,10 @@
         "physics.infer-eddy-current-heating-from-closed-local-paths-and-control-comparisons.q4",
         "physics.predict-self-induction-polarity-when-current-rises-or-falls-and-compare-transients.q2",
         "physics.predict-self-induction-polarity-when-current-rises-or-falls-and-compare-transients.q4",
-        "physics.separate-mutual-induction-from-self-induction-using-two-isolated-coil-circuits.q2"
+        "physics.separate-mutual-induction-from-self-induction-using-two-isolated-coil-circuits.q2",
+        "physics.infer-inductance-in-henries-from-current-change-rate-and-self-induced-emf.index-s2-43-9d3e4-basic",
+        "physics.infer-inductance-in-henries-from-current-change-rate-and-self-induced-emf.index-s2-43-9d3e4-transfer",
+        "physics.separate-mutual-induction-from-self-induction-using-two-isolated-coil-circuits.index-s2-40-200ba-transfer"
       ]
     },
     {
@@ -4811,7 +4815,8 @@
         "physics.read-alternating-versus-unidirectional-current-from-the-sign-of-a-time-trace.q3",
         "physics.read-alternating-versus-unidirectional-current-from-the-sign-of-a-time-trace.q4",
         "physics.distinguish-flux-extrema-from-induced-emf-peaks-in-a-rotating-coil.basic",
-        "physics.distinguish-flux-extrema-from-induced-emf-peaks-in-a-rotating-coil.transfer"
+        "physics.distinguish-flux-extrema-from-induced-emf-peaks-in-a-rotating-coil.transfer",
+        "physics.extract-period-peak-value-and-bias-from-an-oscilloscope-trace-with-axis-scales.index-s2-52-767ee-transfer"
       ]
     },
     {
@@ -4833,7 +4838,9 @@
         "physics.predict-transmission-line-heating-from-current-at-the-same-delivered-power.q1",
         "physics.predict-transmission-line-heating-from-current-at-the-same-delivered-power.q2",
         "physics.predict-transmission-line-heating-from-current-at-the-same-delivered-power.q3",
-        "physics.predict-transmission-line-heating-from-current-at-the-same-delivered-power.q4"
+        "physics.predict-transmission-line-heating-from-current-at-the-same-delivered-power.q4",
+        "physics.compare-ideal-transformer-voltage-ratio-and-current-ratio-with-a-defined-load.index-s2-58-0ea01-basic",
+        "physics.compare-ideal-transformer-voltage-ratio-and-current-ratio-with-a-defined-load.q3"
       ]
     },
     {
@@ -4855,13 +4862,16 @@
       "section": "选择性必修2 · 2.3.1 变化的场与电磁场理论（第 28 页）",
       "outcome": "用静态、均匀变化等不同情境辨认变化电场和变化磁场的联系。",
       "topics": [
-        "physics.distinguish-time-varying-field-coupling-from-static-electric-and-magnetic-fields"
+        "physics.distinguish-time-varying-field-coupling-from-static-electric-and-magnetic-fields",
+        "physics.relate-changing-electric-and-magnetic-fields-with-and-without-a-conducting-loop"
       ],
       "questions": [
         "physics.distinguish-time-varying-field-coupling-from-static-electric-and-magnetic-fields.q1",
         "physics.distinguish-time-varying-field-coupling-from-static-electric-and-magnetic-fields.q3",
         "physics.distinguish-time-varying-field-coupling-from-static-electric-and-magnetic-fields.q2",
-        "physics.distinguish-time-varying-field-coupling-from-static-electric-and-magnetic-fields.q4"
+        "physics.distinguish-time-varying-field-coupling-from-static-electric-and-magnetic-fields.q4",
+        "physics.relate-changing-electric-and-magnetic-fields-with-and-without-a-conducting-loop.index-b3-119-82453-basic",
+        "physics.relate-changing-electric-and-magnetic-fields-with-and-without-a-conducting-loop.index-s2-35-b02f9-transfer"
       ]
     },
     {
@@ -4885,7 +4895,8 @@
         "physics.diagnose-damped-lc-oscillations-from-waveform-envelope-and-energy-loss.q4",
         "physics.track-electric-and-magnetic-energy-exchange-in-an-ideal-lc-loop.q2",
         "physics.track-electric-and-magnetic-energy-exchange-in-an-ideal-lc-loop.q4",
-        "physics.track-electric-and-magnetic-energy-exchange-in-an-ideal-lc-loop.chapter-review-transfer"
+        "physics.track-electric-and-magnetic-energy-exchange-in-an-ideal-lc-loop.chapter-review-transfer",
+        "physics.track-electric-and-magnetic-energy-exchange-in-an-ideal-lc-loop.index-s2-72-d7acf-transfer"
       ]
     },
     {
@@ -4911,7 +4922,10 @@
         "physics.diagnose-radio-reception-by-separating-tuning-demodulation-and-output-stages.q2",
         "physics.diagnose-radio-reception-by-separating-tuning-demodulation-and-output-stages.q4",
         "physics.test-wave-predictions-with-reflection-or-standing-wave-patterns-and-source-controls.q2",
-        "physics.test-wave-predictions-with-reflection-or-standing-wave-patterns-and-source-controls.q4"
+        "physics.test-wave-predictions-with-reflection-or-standing-wave-patterns-and-source-controls.q4",
+        "physics.diagnose-radio-reception-by-separating-tuning-demodulation-and-output-stages.index-s2-81-76fbd-transfer",
+        "physics.diagnose-radio-reception-by-separating-tuning-demodulation-and-output-stages.index-s2-82-823a4-transfer",
+        "physics.compare-amplitude-and-frequency-modulation-by-tracking-which-carrier-feature-encodes-information.index-s2-81-f5699-transfer"
       ]
     },
     {
@@ -4958,7 +4972,8 @@
         "physics.infer-ntc-thermistor-temperature-trends-from-controlled-resistance-data",
         "physics.infer-photoresistor-divider-output-direction-from-its-placement-not-just-illumination",
         "physics.use-a-hall-sensor-to-detect-field-direction-and-check-reference-axis-and-zero",
-        "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output"
+        "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output",
+        "physics.map-a-sensor-chain-from-the-physical-input-to-a-calibrated-electrical-output"
       ],
       "questions": [
         "physics.infer-ntc-thermistor-temperature-trends-from-controlled-resistance-data.q1",
@@ -4975,7 +4990,9 @@
         "physics.use-a-hall-sensor-to-detect-field-direction-and-check-reference-axis-and-zero.q2",
         "physics.use-a-hall-sensor-to-detect-field-direction-and-check-reference-axis-and-zero.q4",
         "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output.research-e2-113-basic",
-        "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output.research-e2-113-transfer"
+        "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output.research-e2-113-transfer",
+        "physics.map-a-sensor-chain-from-the-physical-input-to-a-calibrated-electrical-output.q1",
+        "physics.map-a-sensor-chain-from-the-physical-input-to-a-calibrated-electrical-output.q4"
       ]
     },
     {

@@ -1,6 +1,6 @@
 # 人教版九年级下册化学逐页选练
 
-本册登记的 58 个知识点均有本册原页题组。59 个入口分布在 47 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 62 个知识点均有本册原页题组。64 个入口分布在 48 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。
 
@@ -59,6 +59,20 @@
 | [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/45.jpg) | 把固体溶解度换算成给定水量的最大溶质量 | 结合本页的溶解度、100g，按指定温度下每 100 g 溶剂的溶解度换算，分别求溶解量、剩余固体量与饱和液质量。 |
 | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/46.jpg) | 从溶解度曲线读交点并计算降温析晶量 | 结合本页的溶解度曲线、温度，用起止温度和未改变的水量读两次溶解上限，判断曲线交点的含义及何时没有晶体析出。 |
 | [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/48.jpg) | 用温度和气体分压解释给定气体的溶解变化 | 结合本页的气体、压强，用气体溶解性的常见温度及压强趋势解释给定记录，设计只改变其中一项的比较。 |
+
+### 探究与讨论：从表9-1到溶解度曲线
+
+在学习页选择「课题2 溶解度」下列出的具体第40–42页活动。第41页已有的交点与降温析晶练习仍可单独选择。
+
+| 印刷页和栏目 | 选练条目 | 学生要判断什么 |
+| --- | --- | --- |
+| [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/45.jpg) 表9-1 | 用表9-1检查描点有没有串行 | 从表9-1读同一行、同一列，把温度和每100 g水的溶解度配成一点，再逐点纠正一张学生图。 |
+| [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/46.jpg) 探究（2）应用溶解度曲线 | 在相邻温度记录之间估读 | 按相邻实测点估读25 ℃或85 ℃，说明采用的近似，以及给定温区以外还需要什么记录。 |
+| [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/46.jpg) 图9-11、图9-12 | 用两幅图的纵轴检验升温规律 | 两张图分别读升降和纵轴刻度，区分纸上的格数与溶解度实际变化量。 |
+| [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/47.jpg) 正文首段 | 在同一温区比较两种物质的增量 | 在同一起止温度相减，区别某时刻溶解度较大与一段温区内增量较大。 |
+| [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/47.jpg) 思考与讨论 | 为记录精度与整体趋势选择表或曲线 | 要查记录到一位小数的数值就核表，要看整段温区就看带刻度的曲线；被平滑图省略的细节需要回查原始记录。 |
+
+题内摘用表9-1的少量记录，另标课堂模拟数据及局部近似图。课堂上可让学生用自己的坐标纸分别标出实测点和估读点，并在组内说明选取该刻度的理由。独立作图与交流由教师观察。
 
 ## 课题3 溶质的质量分数
 

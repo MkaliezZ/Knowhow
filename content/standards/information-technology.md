@@ -9,10 +9,12 @@
 | 第一学段（1–2 年级） | 12 | 2 | 12 | 1 | 12 | 18 | 36 |
 | 第二学段（3–4 年级） | 15 | 2 | 12 | 1 | 12 | 58 | 167 |
 | 第三学段（5–6 年级） | 11 | 2 | 11 | 1 | 13 | 54 | 178 |
-| 第四学段（7–9 年级） | 19 | 3 | 13 | 1 | 15 | 104 | 225 |
-| **合计** | 57 | 9 | 48 | 4 | 52 | **234** | **606** |
+| 第四学段（7–9 年级） | 19 | 3 | 13 | 1 | 15 | 109 | 284 |
+| **合计** | 57 | 9 | 48 | 4 | 52 | **239** | **665** |
 
-本表按课标表 1–5 的“六三”学制学段列示。印刷第 13 页说明，3–8 年级单独开设课程，其他年级融入相关课程。“五四”学制的学段分配另有说明。库内年级字段提供教学建议。本表最后两列按知识点的建议年级统计课标直接引用，跨学段复习题计入其知识点的学段。234 个知识点共有 621 道诊断题，其中 606 道由课标条款直接引用，另 15 道可在知识点或教学指南中练习。实际操作、协作与持续行为另采课堂证据。
+本表按课标表 1–5 的“六三”学制学段列示。印刷第 13 页说明，3–8 年级单独开设课程，其他年级融入相关课程。“五四”学制的学段分配另有说明。库内年级字段提供教学建议。本表最后两列按知识点的建议年级统计课标直接引用，跨学段复习题计入其知识点的学段。239 个知识点共有 684 道诊断题，其中 665 道由课标条款直接引用，另 19 道可在知识点或教学指南中练习。实际操作、协作与持续行为另采课堂证据。
+
+人工智能专册的 30 课和 16 个术语可从原入口或具体任务选练。正文有 52 项活动，附录有 16 项，各配一组基础题和迁移题。可以比较不同温度下的续句分布，也可以检验棋盘或游戏画面改用粗网格后会丢掉哪些位置差别。第 25–30 课为选修项目。[专册原页与练习](../textbooks/information-technology-ai-guide.md)
 
 八年级《物联网实践与探索》六个单元、30 课现有 33 项原页选练。学生可以用公交站牌追踪数据的来路，按展柜的保存要求判断调节记录，也能用同一头牛在同一时段的记录比较产奶量。接线、实测及小组作品另在课堂观察。[八年级逐课选练](../textbooks/information-technology-grade8-guide.md)
 
@@ -46,7 +48,7 @@
 
 全国三至八年级六册指南共 184 课。2026 年 11 月 25 日更新版中，六年级 34 课，其他五册各 30 课。下列索引标出课次、页码、配套题和需观察的学生操作。[3年级](../textbooks/information-technology-grade3-guide.md) · [4年级](../textbooks/information-technology-grade4-guide.md) · [5年级](../textbooks/information-technology-grade5-guide.md) · [6年级](../textbooks/information-technology-grade6-guide.md) · [7年级](../textbooks/information-technology-grade7-guide.md) · [8年级](../textbooks/information-technology-grade8-guide.md) · [六册版本及六年级增补课件](../textbooks/information-technology-supplements.md) · [安徽省六年级地方指南](../textbooks/information-technology-grade6-anhui.md)
 
-第四学段另有《人工智能与智慧社会》人工智能专册，现行整册 180 个阅读页，6 单元 30 课，第六单元供选修。教师可在九年级使用、穿插进七八年级教学，也可用于地方单设的人工智能课程。专册 30 课及附录 16 个术语均已逐项核对。正文涉及 50 个不同知识点，含附录共 52 点，各有回查课文、题证和实作观察的入口。六个选修项目可按学情选用。[逐课与附录对照](../textbooks/information-technology-ai-guide.md) · [国家平台专册清单](https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/special_edu/thematic_course/25a05882-5bd6-15c4-41a0-1e120fdb1d2a/resources/list.json) · [适用说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/25a05882-5bd6-15c4-41a0-1e120fdb1d2a.t/zh-CN/1757900641065/transcode/image/1.jpg) · [专册模块说明](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/25a05882-5bd6-15c4-41a0-1e120fdb1d2a.t/zh-CN/1795595630232/transcode/image/2.jpg)
+第四学段另有《人工智能与智慧社会》人工智能专册，现行整册 180 个阅读页，6 单元 30 课，第六单元供选修。教师可在九年级使用、穿插进七八年级教学，也可用于地方单设的人工智能课程。专册 30 课及附录 16 个术语均已逐项核对。正文涉及 52 个不同知识点，含附录共 59 点，各有回查课文、题证和实作观察的入口。六个选修项目可按学情选用。[逐课与附录对照](../textbooks/information-technology-ai-guide.md) · [国家平台专册清单](https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/special_edu/thematic_course/25a05882-5bd6-15c4-41a0-1e120fdb1d2a/resources/list.json) · [适用说明](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/25a05882-5bd6-15c4-41a0-1e120fdb1d2a.t/zh-CN/1757900641065/transcode/image/1.jpg) · [专册模块说明](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/25a05882-5bd6-15c4-41a0-1e120fdb1d2a.t/zh-CN/1795595630232/transcode/image/2.jpg)
 
 ## 使用条款或知识点核查
 
