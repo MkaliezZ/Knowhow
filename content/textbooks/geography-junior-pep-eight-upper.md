@@ -1,6 +1,6 @@
 # 人教版八年级上册地理逐页选练
 
-本册 37 个在库知识点均有指定的基础题和迁移题，可从 37 个印刷页进入。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e916d49-8495-4606-9a97-672ba6489eb8&catalogType=tchMaterial&subCatalog=dzjc)
+本册 44 个在库知识点均有指定的基础题和迁移题。按知识点和去重题对计有 45 组练习，分布在 43 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e916d49-8495-4606-9a97-672ba6489eb8&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 51 页沿黄河追踪泥沙来源和淤积，第 68 页从南水北调图例区分工程与方案，实际输水量用题给受水口记录判断。第 83 页用灌溉遗产清单制作分类图，辨认图中空白所能支持的结论。
 
@@ -125,3 +125,20 @@
 | --- | --- | --- |
 | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/124.jpg) | 用前后与对照资料判断生态修复确有改善 | 根据分阶段的治理措施与成效，在题给同期参照点检验环境变化。 |
 | [第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/127.jpg) | 用地图、问卷和实测制定社区环境方案 | 从河道再自然化与绿色生活案例出发，核对题给社区调查的点位、时段与指标。 |
+
+## 第四章　中国的经济发展（原页专项）
+
+第四章从第85页开始，农业、工业、交通运输三节分别始于第86、93、101页。以下新增7个知识点，另把乡村多方式出行的比较接入已有的运输网络知识点。该版八上先前登记的37点均已配齐。规划图保留本版年份，运输费用、能耗等迁移数据依题内情境判断。
+
+| 原课 | 印刷页／平台图号 | 学习目标及可用证据 |
+| --- | --- | --- |
+| 第一节 农业 | [88／93](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/93.jpg) | 用产地与工艺资料解释地理标志产品的地域特色。思与学以五常大米、库尔勒香梨为例，区分命名、地域品质和认证。 |
+| 第一节 农业 | [92／97](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/97.jpg) | 分清设施调控的小环境与区域气候。活动图4.10标出棚内温湿度、光照传感器、遮阳卷帘、通风口等，要求从不同气候类型区比较需要调控的条件。 |
+| 第二节 工业 | [97／102](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/102.jpg) | 同时读工业增加值的省域设色和城市门槛点。图4.16的面色按省级增加值全国占比分级，城市点按2020年工业增加值在1000亿元以上标注；港澳台的资料缺失另有图注。 |
+| 第二节 工业 | [98／103](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/103.jpg) | 分清“东数西算”的数据流向与用电地点。本页“思与学”把东部数据需求与西南水能、西北风能和太阳能优势联系起来，明确传输的是数据。 |
+| 第二节 工业 | [99／104](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/104.jpg) | 用可比价产出和能耗强度判断总能耗。图4.17纵轴按吨标准煤计、横轴为年份，图注明确国内生产总值按2015年可比价格计算；读的是万元产出能耗。 |
+| 第三节 交通运输 | [102／107](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/107.jpg) | 按布局图图例分清首都放射线和纵横干线。图4.21题名标明中国高速公路布局方案（2013—2030年），图例分别列首都放射、南北纵向、东西横向三类。 |
+| 第三节 交通运输 | [105／110](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/110.jpg) | 按车型和通车年份累计已开通铁路里程。图4.25用黑、红两套线路分别表示普速和高速，标出站间里程与通车年份；原活动要求按时期统计普速开通里程。 |
+| 第三节 交通运输 | [108／113](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/113.jpg) | 按时间与费用分别排列含接驳的乡村出行方案。原活动让学生比较十八洞村到北京的自驾、汽车转火车和汽车转飞机三案，分别按总时间和总费用排序。 |
+
+判断一批产品能否使用该标志，须核实其产地和相应认证的适用范围。课页中的能耗强度按可比价国内生产总值计算；推算总能耗需同口径总产出。用第108页作答时，把教学示例与当天真实票价和班次分开；实际调研可由同学另外记录来源和查询时点。

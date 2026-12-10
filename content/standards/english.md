@@ -39,6 +39,8 @@
 
 六个知识点可从知识点详情返回课标原页，也可按课标、案例和具体任务选练。九年级 5 个入口覆盖国际合作简讯和探险日记，高中 13 个入口覆盖外交年表、公共保障、英语记忆报告和灾害报道。16 个入口关联课标题证，两项课堂任务的准备题分别服务于模拟采访和独立作品。两项课堂表现仍按观察记录评价。 [义教探险日记案例](https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=191) · [高中灾害报道案例](https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=168)
 
+人教八下学生用书的八个 Vocabulary in Use 栏目可按印刷页和原题编号选练。第 18 页区分 hurt、sore 和 pain 的句型，第 38 页辨认 how long、how soon 和 how often，第 58 页用感受者和引发感受的一方选择 -ed 或 -ing 形容词。9 项练习均有独立的基础题和迁移题。[八个单元词汇原页](../textbooks/english-junior-pep-grade8-lower.md#八个单元的-vocabulary-in-use)
+
 ## 从教材原页选择英语题组
 
 1,158 个在库英语知识点各有至少一个可按原页选择的基础、迁移题组。六上人教 PEP 本册 70 个登记点均有可点选的题组。 [六上原页选练](../textbooks/english-primary-pep-grade6-upper.md#本册知识点补充选练)

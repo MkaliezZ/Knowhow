@@ -144437,6 +144437,36 @@
             "english.choose-a-next-step-after-success-or-frustration-in-english.fltrp5-upper-p048-basic",
             "english.choose-a-next-step-after-success-or-frustration-in-english.fltrp5-upper-p048-transfer"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 1 Time to Relax",
+          "chapter": "Unit 1 · Vocabulary in Use · 课余活动动词搭配 · 2b · 第8页 · 按爱好对话选择下一步并分清 take up、give up 和 get over",
+          "location": "学生用书印刷第8页，国家平台原图第17张；Vocabulary in Use 2b。2b 以想尝试画画、担心学不会和继续练习的对话区分 take up、give up、get over 等表达，并按语境选用。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/17.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=467816b8-e76c-43fc-afc7-91638f97dba8&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.choose-a-next-step-after-success-or-frustration-in-english.pep8l-vocab-008-2b-basic",
+            "english.choose-a-next-step-after-success-or-frustration-in-english.pep8l-vocab-008-2b-transfer"
+          ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 1 Time to Relax",
+          "chapter": "Unit 1 · Vocabulary in Use · 课余活动动词搭配",
+          "location": "学生用书印刷第8页，国家平台原图第17张；Vocabulary in Use 2b。2b 以想尝试画画、担心学不会和继续练习的对话区分 take up、give up、get over 等表达，并按语境选用。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/17.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=467816b8-e76c-43fc-afc7-91638f97dba8&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.choose-a-next-step-after-success-or-frustration-in-english.pep8l-vocab-008-2b-basic",
+            "english.choose-a-next-step-after-success-or-frustration-in-english.pep8l-vocab-008-2b-transfer"
+          ]
         }
       ]
     },
@@ -485127,6 +485157,36 @@
       "correct": 0,
       "hint": "辨认 thanks 后面 but 引出的真实意思。",
       "feedback": "对方已经婉拒，主人可以接受这个选择，继续正常交流。",
+      "transfer": true
+    },
+    {
+      "id": "english.choose-a-next-step-after-success-or-frustration-in-english.pep8l-vocab-008-2b-basic",
+      "topic": "english.choose-a-next-step-after-success-or-frustration-in-english",
+      "type": "choice",
+      "prompt": "‘I want to take up skating, but I’m scared of falling.’ Which reply helps the speaker actually start?",
+      "options": [
+        "Try one easy step with the instructor and see how it feels.",
+        "Give up skating before you try the first step.",
+        "Tell everyone you have already won a skating race."
+      ],
+      "correct": 0,
+      "hint": "说话人想开始，也说出了顾虑。",
+      "feedback": "take up 是开始做；先在指导下试一步，能够回应眼前的担心。",
+      "transfer": false
+    },
+    {
+      "id": "english.choose-a-next-step-after-success-or-frustration-in-english.pep8l-vocab-008-2b-transfer",
+      "topic": "english.choose-a-next-step-after-success-or-frustration-in-english",
+      "type": "choice",
+      "prompt": "Rae practised one short tune yesterday. Today she says, ‘The ending went wrong. I should give up.’ Which reply offers a manageable way forward?",
+      "options": [
+        "You should tell the class the ending was perfect.",
+        "Pick a harder tune and never play this ending again.",
+        "Try the last two notes slowly, then play the ending again to check."
+      ],
+      "correct": 2,
+      "hint": "去找一个能再试、也能核对的具体动作。",
+      "feedback": "用小范围重试和复查回应受挫，保留了学习的下一步。",
       "transfer": true
     }
   ]

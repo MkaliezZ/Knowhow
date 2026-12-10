@@ -12,7 +12,7 @@
 
 ## 按原页补练
 
-本册登记 105 个知识点，其中 103 个在本版有同页基础题与迁移题。下面 9 个知识点可从原栏目或表内的学习任务进入。
+本册登记 112 个知识点，其中 110 个在本版有同页基础题与迁移题。下面 9 个知识点可从原栏目或表内的学习任务进入。
 
 | 教材栏目和印刷页 | 学习任务 |
 | --- | --- |
@@ -27,6 +27,24 @@
 | [听力原稿 · Unit 2 · 身体感受与初始报告 · 第96页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/105.jpg) | 读原稿区分主人招待与客人婉拒 |
 
 第67页用五个情节阶段梳理一则故事梗概。第96页可以读到主人招待点心和客人婉拒的完整话轮，此处按书面原稿作答。可回查的个人习惯目标与复盘记录、带比例尺地图与示意图的辨读两项仍待相应原页。
+
+## 八个单元的 Vocabulary in Use
+
+每个单元原有的词汇练习仍可从原栏目进入，表内另外列出 9 组按印刷页和原题编号区分的练习。两项仍待补页的八下知识点是可回查的习惯目标与复盘、地图比例尺和示意图的辨读。
+
+| 原页与原题 | 学习任务 |
+| --- | --- |
+| [Unit 1 Time to Relax · 第8页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/17.jpg) · 2b | 按爱好对话选择下一步并分清 take up、give up 和 get over |
+| [Unit 2 Stay Healthy · 第18页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/27.jpg) · 2b | 按句中位置选择 hurt、sore 或 pain |
+| [Unit 3 Growing Up · 第28页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/37.jpg) · 2b | 从情绪词的后缀与句中位置辨认状态或感受名称 |
+| [Unit 4 The Wonders of Nature · 第38页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/47.jpg) · 2b | 区分询问持续时间、距今间隔与频率 |
+| [Unit 5 Nature's Temper · 第48页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/57.jpg) · 2a | 在天气报道中区分 happen in 与 hit 后面的地点 |
+| [Unit 6 Crossing Cultures · 第58页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/67.jpg) · 2c | 找出谁有感受、谁引发感受再选 -ed 或 -ing |
+| [Unit 7 A Good Read · 第68页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/77.jpg) · 2a | 核对加后缀时变化的词干拼写 |
+| [Unit 8 Making a Difference · 第78页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/87.jpg) · 2a | 用英语释义和交叉字母核对填字答案 |
+| [Unit 8 Making a Difference · 第78页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/87.jpg) · 2b | 用形容词或名词说明志愿服务的属性和结果 |
+
+第 58 页练习从句中的人物和事件判断形容词词尾。人既可以感到困惑，也可能让别人困惑，要依据句中的角色作答。第 78 页的两项任务分别检查填字线索、志愿服务语境中的词形，用的是两组不同的题。
 
 ## Unit 1 Time to Relax
 
