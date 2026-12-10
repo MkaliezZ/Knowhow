@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "advanced_english_survey_civics_and_historical_sources",
+  "latest_verified_batch": "textbook_observations_power_resources_and_life_science",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -46618,8 +46618,735 @@
     ],
     "scope": "高中英语提高类课标、小学五四学制道法、数学调查方法开放读本、高中历史机构文献和人教小学六下英语公开样页。"
   },
+  "textbook_observations_power_resources_and_life_science": {
+    "baseline_commit": "9841c577ff3393b393fda9a44a46260bea990fc8",
+    "previous": {
+      "topics": 24448,
+      "questions": 132808,
+      "diagnostic_questions": 132792,
+      "diagnostic_topics": 24384,
+      "links": 34425,
+      "cross_subject_links": 5354,
+      "paired_diagnostic_topics": 23419,
+      "unpaired_diagnostic_topics": 965
+    },
+    "current": {
+      "topics": 24454,
+      "questions": 132825,
+      "diagnostic_questions": 132809,
+      "diagnostic_topics": 24390,
+      "links": 34436,
+      "cross_subject_links": 5358,
+      "paired_diagnostic_topics": 23425,
+      "unpaired_diagnostic_topics": 965
+    },
+    "delta": {
+      "topics": 6,
+      "questions": 17,
+      "diagnostic_questions": 17,
+      "diagnostic_topics": 6,
+      "links": 11,
+      "cross_subject_links": 4,
+      "paired_diagnostic_topics": 6,
+      "unpaired_diagnostic_topics": 0
+    },
+    "book_gaps_closed_by_subject": {
+      "英语": 2,
+      "物理": 0,
+      "地理": 0,
+      "生物": 2
+    },
+    "declared_question_text_corrections": [],
+    "verified_utc": "2026-12-10T22:56:55.110717+00:00",
+    "subjects": {
+      "english-selective2": {
+        "activities": 2,
+        "new_topics": 0,
+        "new_questions": 0,
+        "reused_questions": 4,
+        "new_links": 2,
+        "cross_subject_links": 2,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 2,
+        "source_groups": {
+          "pep-sel2-observations": 2
+        }
+      },
+      "physics": {
+        "activities": 5,
+        "new_topics": 2,
+        "new_questions": 6,
+        "reused_questions": 4,
+        "new_links": 2,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "pep9-2013": 5
+        }
+      },
+      "geography": {
+        "activities": 5,
+        "new_topics": 3,
+        "new_questions": 9,
+        "reused_questions": 1,
+        "new_links": 3,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "hunan-minerals": 5
+        }
+      },
+      "biology": {
+        "activities": 6,
+        "new_topics": 1,
+        "new_questions": 2,
+        "reused_questions": 10,
+        "new_links": 4,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 2,
+        "source_groups": {
+          "suke7l": 5,
+          "suke8l": 1
+        }
+      }
+    },
+    "independent_activities": 18,
+    "practice_question_ids": 36,
+    "distinct_source_pages": 13,
+    "source_files": 7,
+    "original_book_coverage": [
+      {
+        "subject": "英语",
+        "edition": "人教版高中英语（2019年版）",
+        "volume": "选择性必修第二册",
+        "registered_topics": 68,
+        "observation_only": 0,
+        "with_page_reference": 63,
+        "with_page_anchored_practice": 63,
+        "missing_practice_topic_ids": [
+          "english.daily-routines-compare-when-local-times-are-different",
+          "english.food-name-does-not-fix-ingredient-list",
+          "english.incident-timeline-integrate-alert-and-observation-sources",
+          "english.invention-brief-compare-prototypes-under-stated-constraints",
+          "english.map-scale-label-versus-unscaled-picture-in-english"
+        ]
+      },
+      {
+        "subject": "物理",
+        "edition": "人教版",
+        "volume": "九年级全一册",
+        "registered_topics": 16,
+        "observation_only": 0,
+        "with_page_reference": 15,
+        "with_page_anchored_practice": 15,
+        "missing_practice_topic_ids": [
+          "physics.induction-flux-change"
+        ]
+      },
+      {
+        "subject": "地理",
+        "edition": "湘教版（普通高中）",
+        "volume": "选择性必修3 资源、环境与国家安全",
+        "registered_topics": 12,
+        "observation_only": 0,
+        "with_page_reference": 12,
+        "with_page_anchored_practice": 10,
+        "missing_practice_topic_ids": [
+          "geography.battery-lithium-recycling-lead-time-and-primary-supply",
+          "geography.china-lithium-resource-types-belt-and-development-stage"
+        ]
+      },
+      {
+        "subject": "生物",
+        "edition": "苏科版（2022课标）",
+        "volume": "七年级下册",
+        "registered_topics": 8,
+        "observation_only": 0,
+        "with_page_reference": 8,
+        "with_page_anchored_practice": 5,
+        "missing_practice_topic_ids": [
+          "biology.conservation-recovery-evidence-across-generations",
+          "biology.habitat-fragmentation-corridor-outcomes",
+          "biology.microscope-estimate-size-from-scale-bar"
+        ]
+      },
+      {
+        "subject": "生物",
+        "edition": "苏科版（2022课标）",
+        "volume": "八年级下册",
+        "registered_topics": 2,
+        "observation_only": 0,
+        "with_page_reference": 2,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": [
+          "biology.genetic-technology-claim-evidence-scope"
+        ]
+      }
+    ],
+    "priority_nine": {
+      "topics": 8420,
+      "paired": 8418,
+      "diagnostic_questions": 98603
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1503,
+      "diagnostic_questions": 7138
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 543,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 311,
+        "unpaired_topic_volume_placements": 575
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 232,
+        "unpaired_topic_volume_placements": 1539
+      }
+    },
+    "sources": {
+      "https://jks-ai.bdfz.net/pdf/0d537335-d02c-4774-85e2-7554c86fea7e": {
+        "sha256": "8a2366ac1c9333cabd5ae42afd9da5e27509c4240717b790e6930409a5a00f6d",
+        "method": "full source file byte comparison",
+        "retrieved_from": "https://jks-ai.bdfz.net/pdf/0d537335-d02c-4774-85e2-7554c86fea7e",
+        "sampled_bytes": 22824212,
+        "matched_ranges": 1
+      },
+      "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E4%B9%9D%E5%B9%B4%E7%BA%A7%E5%85%A8%E4%B8%80%E5%86%8C.pdf": {
+        "sha256": "ba9c9f0f1a33771cdd3db5d7e253a0bf36cf3d2856f19beb036b40f08184d1bd",
+        "method": "three independent matching byte ranges",
+        "retrieved_from": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E4%B9%9D%E5%B9%B4%E7%BA%A7%E5%85%A8%E4%B8%80%E5%86%8C.pdf",
+        "sampled_bytes": 49152,
+        "matched_ranges": 3
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/283ad3a1-55a2-4f2f-a3ac-029819a23d1f.t/zh-CN/1754905529855/transcode/image/61.jpg": {
+        "sha256": "fd559f9f67ae5a2931d62524aefa0d472eaedd0977c6fd80561b203c4a944da7",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/283ad3a1-55a2-4f2f-a3ac-029819a23d1f.t/zh-CN/1754905529855/transcode/image/61.jpg",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/283ad3a1-55a2-4f2f-a3ac-029819a23d1f.t/zh-CN/1754905529855/transcode/image/63.jpg": {
+        "sha256": "fc1a65266791743384d722eabcf040cd08dd2e0ec6cbc85d07ea321188342326",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/283ad3a1-55a2-4f2f-a3ac-029819a23d1f.t/zh-CN/1754905529855/transcode/image/63.jpg",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/283ad3a1-55a2-4f2f-a3ac-029819a23d1f.t/zh-CN/1754905529855/transcode/image/64.jpg": {
+        "sha256": "366ed855d553a303f39fdd2ffdb5432d0428844b1c0f6789f27b46569175fa7c",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/283ad3a1-55a2-4f2f-a3ac-029819a23d1f.t/zh-CN/1754905529855/transcode/image/64.jpg",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://jks-ai.bdfz.net/pdf/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e": {
+        "sha256": "1060bac4565d9b3be649fa48197d9cb89f97d6e59e65098206bf18fb5dde7322",
+        "method": "full source file byte comparison",
+        "retrieved_from": "https://jks-ai.bdfz.net/pdf/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e",
+        "sampled_bytes": 78651067,
+        "matched_ranges": 1
+      },
+      "https://jks-ai.bdfz.net/pdf/b9417eff-2d0f-4590-ada8-1ec279c73e5e": {
+        "sha256": "7f82b317a9900f653499a5f7a0b6178725e5051859bf43c011af88c0f03a89e2",
+        "method": "full source file byte comparison",
+        "retrieved_from": "https://jks-ai.bdfz.net/pdf/b9417eff-2d0f-4590-ada8-1ec279c73e5e",
+        "sampled_bytes": 108660084,
+        "matched_ranges": 1
+      }
+    },
+    "verification": {
+      "release_sha256": "8696b8af06c608dfc810d3d1c40174c4cbd18ddf90121e57993a4d39a661371a",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 310,
+        "interrupted": 18,
+        "edges": 11,
+        "activities": 18,
+        "correct_grades": 72,
+        "incorrect_grades_with_feedback": 36,
+        "completed_corrected_retries": 18,
+        "resumed_after_restart": 18,
+        "browser_graded": 36,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 18,
+        "browser_history_resumed": 18,
+        "separate_platform_and_direct_url": 18,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 67,
+        "completed_two_answer_sessions": 168,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 42,
+        "distinct_question_pairs": 24,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 90,
+        "interrupted": 5,
+        "edges": 0,
+        "activities": 5,
+        "correct_grades": 20,
+        "incorrect_grades_with_feedback": 10,
+        "completed_corrected_retries": 5,
+        "resumed_after_restart": 5,
+        "browser_graded": 10,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 5,
+        "browser_history_resumed": 5,
+        "separate_platform_and_direct_url": 5,
+        "sole_direct_url": 0
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 7,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "地理",
+          "grade": 11,
+          "volumes": 6
+        },
+        {
+          "subject": "物理",
+          "grade": 9,
+          "volumes": 2
+        },
+        {
+          "subject": "生物",
+          "grade": 7,
+          "volumes": 7
+        },
+        {
+          "subject": "生物",
+          "grade": 8,
+          "volumes": 12
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        },
+        {
+          "subject": "英语",
+          "grade": 11,
+          "volumes": 18
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 13,
+      "relation_scope": {
+        "topics": 24454,
+        "links": 34436,
+        "same": 29078,
+        "cross": 5358,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1130,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4940,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 519,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 937,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 581,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 788,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1529,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1020,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 279,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "science.control-variables",
+              "unlocks": "english.technical-replication-note-distinguish-settings-and-observed-output",
+              "strength": "helpful",
+              "reason": "先用单变量比较确认哪些条件应固定，再从英文展示记录中分别标明被设置的条件和观察到的结果。"
+            },
+            "subjects": [
+              "科学",
+              "英语"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.summarize-a-main-claim-with-its-qualification",
+              "unlocks": "english.hedging-politeness-preserve-commitment-and-next-action",
+              "strength": "helpful",
+              "reason": "概括一项观察时先保留影响结论的限定，再用英语转述似乎成立和已经确认的不同证据程度。"
+            },
+            "subjects": [
+              "语文",
+              "英语"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.read-electricity-meter-differences-over-the-same-load-window",
+              "unlocks": "physics.convert-electricity-meter-revolutions-with-its-revolutions-per-kilowatt-hour-constant",
+              "strength": "helpful",
+              "reason": "先明确表计记录的是这段时间累计增加的电能，再用每千瓦时的转数把另一种表计读数换回该能量单位。"
+            },
+            "subjects": [
+              "物理",
+              "物理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.electric-energy-power-time",
+              "unlocks": "physics.estimate-battery-energy-from-nominal-voltage-and-ampere-hour-capacity",
+              "strength": "helpful",
+              "reason": "掌握功率与通电时间相乘得到电能，再将电压、电流和时间的乘积改写成标称电压乘以安时容量，核对瓦时单位。"
+            },
+            "subjects": [
+              "物理",
+              "物理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.bar-chart-axis-scale",
+              "unlocks": "geography.read-mineral-reserve-indicators-with-their-comparison-base-and-unit",
+              "strength": "helpful",
+              "reason": "读并列柱时，先把纵轴刻度和各矿种另标的计量倍率配对，再比较中外人均值。"
+            },
+            "subjects": [
+              "数学",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.read-mineral-reserve-indicators-with-their-comparison-base-and-unit",
+              "unlocks": "geography.distinguish-mineral-trade-value-and-share-on-a-dual-axis-chart",
+              "strength": "helpful",
+              "reason": "先为每个指标写明单位和比较基数，再分别用金额轴和占比轴判断2011年、2013年的走势。"
+            },
+            "subjects": [
+              "地理",
+              "地理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.china-mineral-reserves-production-and-transport-chain",
+              "unlocks": "geography.distinguish-ore-grade-and-contained-metal-from-recovered-output",
+              "strength": "helpful",
+              "reason": "先区分原料储量和实际产出，再用原矿品位估算所含金属量，并说明成品量另需回收数据。"
+            },
+            "subjects": [
+              "地理",
+              "地理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "biology.flowering-plant-organ-levels",
+              "unlocks": "biology.identify-terminal-and-lateral-buds-by-position-on-the-same-shoot",
+              "strength": "helpful",
+              "reason": "先找到同一枝上的茎和叶柄，再据枝条顶端或叶腋的位置辨认顶芽、侧芽。"
+            },
+            "subjects": [
+              "生物",
+              "生物"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "biology.identify-terminal-and-lateral-buds-by-position-on-the-same-shoot",
+              "unlocks": "biology.leaf-bud-maps-to-shoot",
+              "strength": "helpful",
+              "reason": "先用着生位置在枝上找到要观察的芽，再读叶芽的内部结构图，辨认幼叶和芽轴的发育去向。"
+            },
+            "subjects": [
+              "生物",
+              "生物"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "science.rare-animals-and-protection",
+              "unlocks": "biology.conservation-in-situ-ex-situ-complement",
+              "strength": "helpful",
+              "reason": "先从珍稀动物资料找出栖息地受损等威胁，再分辨具体保护措施是在原生境开展还是另地保存。"
+            },
+            "subjects": [
+              "科学",
+              "生物"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "biology.fossil-record-gaps-preservation-sampling",
+              "unlocks": "biology.human-evolution-evidence-updates",
+              "strength": "helpful",
+              "reason": "先认识不同环境保存和发现化石的机会有差别，再解释补充年代明确的标本时，旧演化图中的哪一段需要重审。"
+            },
+            "subjects": [
+              "生物",
+              "生物"
+            ],
+            "cross_subject": false
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "book_scope": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 18,
+        "wrong_grade_exclusions": 198,
+        "new_questions": 17,
+        "unchanged_questions": 19
+      },
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "system_edge_processes_at_check": 0,
+        "project_target": "F:\\Codex Workspace\\Knowhow\\target"
+      },
+      "unchanged_questions_replayed": 19,
+      "originals_kept": true,
+      "original_chapter_aliases": 24,
+      "compiled_question_types": {
+        "number": 6,
+        "choice": 30
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/standards/biology.md",
+      "content/standards/physics.md",
+      "content/textbooks/biology-suke-plants-conservation-and-evolution.md",
+      "content/textbooks/english-senior-pep-selective.md",
+      "content/textbooks/geography-senior-hunan-resource-security.md",
+      "content/textbooks/physics-junior-pep-nine-2013.md"
+    ],
+    "scope": "人教高中英语选必二及旧版人教九全物理第十八章、湘教高中地理选必三、苏科初中生物。"
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,414 个知识点，8,412 个已有同页基础和迁移题。九科按版本册次仍有 579 处待配，其他八科另有 963 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,420 个知识点，8,418 个已有同页基础和迁移题。九科按版本册次仍有 575 处待配，其他八科另有 963 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

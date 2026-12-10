@@ -180,6 +180,15 @@
 
 ## 选择性必修第二册
 
+### 观察条件与暂定结论
+
+从高中英语十一年级选择本册的两处原页，分别核对给定条件、实际观察和暂时解释。
+
+| 印刷页 | 选练 |
+| --- | --- |
+| [第 7 页](https://jks-ai.bdfz.net/pdf/0d537335-d02c-4774-85e2-7554c86fea7e#page=14) | 用观察记录区分给定设置和测得结果 |
+| [第 101 页](https://jks-ai.bdfz.net/pdf/0d537335-d02c-4774-85e2-7554c86fea7e#page=108) | 用 seem 保留实验结果解释的暂定语气 |
+
 原有89处栏目关联33个知识点及211道去重诊断题。加上第一单元9项、第二单元9项、第四单元10项原页选练，本册导读共117处。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978066.shtml)
 
 ### Unit 1 Science and Scientists

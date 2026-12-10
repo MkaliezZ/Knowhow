@@ -1,5 +1,7 @@
 # 初高中生物学
 
+苏科版七年级下册和八年级下册可选6项植物、保护与演化资料练习，其中顶芽与侧芽有可独立作答的原创枝条图。 [两册原页导读](../textbooks/biology-suke-plants-conservation-and-evolution.md)
+
 OpenStax AP 学生读本增加 6 项选练，覆盖显微图的放大和分辨力、群落相对丰度与物种分化等。三种物种计数的旧迁移题同时补全两组数据，便于单独判断物种数和均匀程度。 [逐页导读](../textbooks/biology-openstax-ap-source-practice.md)
 
 人教、北师大和浙科四册补齐 7 项生态与观察练习，可按原课比较种群数量与捕捞记录、样方数据、资源利用和濒危资料。 [四册逐页选练](../textbooks/biology-ecology-observation-page-practice.md)

@@ -1683,12 +1683,20 @@
         "physics.size-a-storage-energy-window-separately-from-output-power.q2",
         "physics.size-a-storage-energy-window-separately-from-output-power.q3",
         "physics.size-a-storage-energy-window-separately-from-output-power.q4",
-        "physics.electric-energy-power-time.pep-9-p93-transfer"
+        "physics.electric-energy-power-time.pep-9-p93-transfer",
+        "physics.read-electricity-meter-differences-over-the-same-load-window.r82-pep9-p88-transfer",
+        "physics.convert-electricity-meter-revolutions-with-its-revolutions-per-kilowatt-hour-constant.r82-pep9-p90-basic",
+        "physics.convert-electricity-meter-revolutions-with-its-revolutions-per-kilowatt-hour-constant.r82-pep9-p90-transfer",
+        "physics.estimate-battery-energy-from-nominal-voltage-and-ampere-hour-capacity.r82-pep9-p90-basic",
+        "physics.estimate-battery-energy-from-nominal-voltage-and-ampere-hour-capacity.r82-pep9-p90-transfer",
+        "physics.compare-rated-and-actual-power-using-the-device-terminal-values.r82-pep9-p97-transfer"
       ],
       "topics": [
         "physics.budget-the-simultaneous-load-in-a-rated-low-voltage-supply-model",
         "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+        "physics.convert-electricity-meter-revolutions-with-its-revolutions-per-kilowatt-hour-constant",
         "physics.electric-energy-power-time",
+        "physics.estimate-battery-energy-from-nominal-voltage-and-ampere-hour-capacity",
         "physics.estimate-negligible-and-material-energy-savings-from-duty-cycle-records",
         "physics.read-electricity-meter-differences-over-the-same-load-window",
         "physics.size-a-storage-energy-window-separately-from-output-power"
