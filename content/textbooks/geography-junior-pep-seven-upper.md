@@ -1,6 +1,6 @@
 # 人教版七年级上册地理原页选练
 
-本册已登记的 57 个知识点各有一个原页入口，对应六章的 45 个印刷页。每个入口先给一道基础题，再给一道迁移题。按学科选择地理、初中、七年级和人教版（2022年课标修订）七年级上册，即可用下表的知识点名称选练。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4d045a6b-46f3-42de-9c91-89bc443cbeff&catalogType=tchMaterial&subCatalog=tchMaterial)
+本册 65 个登记点均有本册原页题组。按印刷页去重，覆盖六章的 50 页。每个入口先给一道基础题，再给一道迁移题。按学科选择地理、初中、七年级和人教版（2022年课标修订）七年级上册，即可用下表的知识点名称选练。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4d045a6b-46f3-42de-9c91-89bc443cbeff&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 第二章新增三个读图问题。摊开橘子皮时，原有的形状与面积关系可能改变。地图上的一条粗线可以表示一条道路的位置，路宽则要查道路边界或测量记录。在连续升高的坡面上，两条相邻等高线可给中间点的海拔定界。每个问题都可从学习页查看相关知识点。
 
@@ -38,6 +38,25 @@
 | [印刷第 40 页](https://jks-ai.bdfz.net/pdf/4d045a6b-46f3-42de-9c91-89bc443cbeff#page=45) | 从多车位置和时间记录估计路况，并区分停车样本 | 从位置随时间的变化估计行车快慢，用题给的停车样本检查路况推断。 |
 | [印刷第 42 页](https://jks-ai.bdfz.net/pdf/4d045a6b-46f3-42de-9c91-89bc443cbeff#page=47) | 用校园图比较绿化位置的排水和通行 | 对照校园调查记录及方案图说明绿化位置；排水和通行条件取自题给例子。 |
 | [印刷第 42 页](https://jks-ai.bdfz.net/pdf/4d045a6b-46f3-42de-9c91-89bc443cbeff#page=47) | 用家乡道路变迁比较两套绿色出行与排水方案 | 以校园调查和方案图为方法示范，使用课堂另给的道路通行和积水记录比较方案。 |
+
+### 第二章三个小节和“美化校园”
+
+原书三节依次从第 28、32、37 页开始，“美化校园”从第 41 页开始。下列 10 项活动使用 9 个印刷页，各有一道基础题和一道迁移题。第 39 页的监测点状态与运河影像分别选练。学生可按原节名或表中活动选择。 [教材目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4d045a6b-46f3-42de-9c91-89bc443cbeff.t/zh-CN/1787023057042/transcode/image/4.jpg)
+
+| 印刷页 | 原栏目 | 可选的活动 | 读图依据 |
+| --- | --- | --- | --- |
+| [第 30 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4d045a6b-46f3-42de-9c91-89bc443cbeff.t/zh-CN/1787023057042/transcode/image/35.jpg) | 第一节 地图的阅读 | 用图例区分常年和时令水体 | 图2.7的右下栏把时令河、湖和常年河、湖分别列出。页面让学生读图例来识别地理事物。 |
+| [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4d045a6b-46f3-42de-9c91-89bc443cbeff.t/zh-CN/1787023057042/transcode/image/36.jpg) | 第一节 地图的阅读 | 用山东省图的线段比例尺量两城直线距离 | 图2.8标出济南、烟台及0至60千米的线段比例尺。活动明确要求量算两地的直线距离。 |
+| [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4d045a6b-46f3-42de-9c91-89bc443cbeff.t/zh-CN/1787023057042/transcode/image/38.jpg) | 第二节 地形图的判读 | 用实测高程绘制指定数值的等高线 | 图2.11、2.12对照标注高程的测绘点和绘成的等高线，正文说明连接50米点，并按例如10米的等高距绘制其余线。 |
+| [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4d045a6b-46f3-42de-9c91-89bc443cbeff.t/zh-CN/1787023057042/transcode/image/39.jpg) | 第二节 地形图的判读 | 分开读等深线的水深和海底坡度 | 页首明确以100米、200米说明等深线并指出疏密能反映海底坡度。下方图2.13另属陆地等高线活动。 |
+| [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4d045a6b-46f3-42de-9c91-89bc443cbeff.t/zh-CN/1787023057042/transcode/image/40.jpg) | 第二节 地形图的判读 | 从四周与中部的关系识别盆地 | 图2.14将地形景观、等高线和分层设色并列，盆地标注四周高、中间低，高原和山地另有各自的形态说明。 |
+| [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4d045a6b-46f3-42de-9c91-89bc443cbeff.t/zh-CN/1787023057042/transcode/image/41.jpg) | 第二节 地形图的判读 | 按图例给海拔分级设色 | 图2.15列出0、200、400、600、800、1000米等分级，要求依据高度表分层涂色并判断地形类型。 |
+| [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4d045a6b-46f3-42de-9c91-89bc443cbeff.t/zh-CN/1787023057042/transcode/image/44.jpg) | 第三节 地图的选择和应用 | 按监测图例区分停产、未超标和超标 | 图2.21为济南市环境监测管理电子地图，图注明确区分绿色未超标、灰色停产和红色超标。 |
+| [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4d045a6b-46f3-42de-9c91-89bc443cbeff.t/zh-CN/1787023057042/transcode/image/44.jpg) | 第三节 地图的选择和应用 | 用同一河段的两期影像判读可见变化 | 图2.22并列京杭运河扬州市槐泗镇段2014年和2019年影像，提示对比红线内的相同区域以观察生态治理成效。 |
+| [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4d045a6b-46f3-42de-9c91-89bc443cbeff.t/zh-CN/1787023057042/transcode/image/46.jpg) | 跨学科主题学习 美化校园 | 在校园平面图上把图上长宽换成实地绿地面积 | “美化校园”任务一要求从校园平面图读绿地分布，并根据比例尺估算花坛、草坪、树林等面积，表1没有给出现成的量测值。 |
+| [第 42 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4d045a6b-46f3-42de-9c91-89bc443cbeff.t/zh-CN/1787023057042/transcode/image/47.jpg) | 跨学科主题学习 美化校园 | 用适合的单位记录校园植物数量和分布 | 任务二的表2分别要求植物名称、种类、花期、数量或面积、分布。原书让学生分组调查、设计表格，表中没有本校样本数据。 |
+
+第 41、42 页提供空白调查表。练习中的图上尺寸、株数和覆盖面积均为题设。实地活动可提交标明比例尺与绿地边界的校园平面图、分地点的植物调查表，以及依据本校记录画出的修改方案。第 39 页的两期运河影像适合阅读可见的地表变化，水质指标另须同期测量。
 
 ## 第三章 陆地和海洋
 

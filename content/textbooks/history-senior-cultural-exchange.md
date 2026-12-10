@@ -1,6 +1,6 @@
 # 统编高中历史选择性必修3《文化交流与传播》逐页选练
 
-在历史中选择「统编版」和「选择性必修3 文化交流与传播」。本册 63 个已登记知识点各有一组基础题和迁移题，分布在 44 个印刷页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=dzjc)
+在历史中选择「统编版」和「选择性必修3 文化交流与传播」。本册 75 个登记点各有一组基础题和迁移题，共 150 道不同诊断题，分布在 49 个印刷页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=dzjc)
 
 六个单元、15 课及末尾的「信息革命与人类文化共享」活动课均有题组。第 2 页从社稷坛辨认礼制规定与实物，第 19 页追踪数字符号的传播，第 52 页辨别张骞所见与推测，第 75 页核对泛非会议代表与主张。 [目录上页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/4.jpg) · [目录下页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/5.jpg)
 
@@ -103,3 +103,22 @@
 | [第 94 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/99.jpg) | 用敦煌国际项目的馆藏号与数字记录连接分藏文物 | 从数字资源共享转到敦煌文物的分藏记录，用馆藏号连接条目。 |
 | [第 94 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/99.jpg) | 用旧报影像复核OCR文本和检索缺漏 | 从数字化的信息处理转查题给旧报扫描图，核验OCR和检索遗漏。 |
 | [第 95 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/100.jpg) | 用发布、可达和理解证据评估线上文化分享 | 根据活动课的共享案例，将发布、能够访问和理解分开取证。 |
+
+## 学校、馆藏与文化遗产的原页补充练习
+
+第 14 课、第 15 课和活动课新增 12 项原页练习。可以分辨就职演说与办学实践、馆藏约数与统计单位，也可以对照古迹调查要求和实际填报。博物馆参观、现场调查和课堂研究成果仍由师生据实际表现记录。
+
+| 印刷页 | 选练内容 |
+| --- | --- |
+| [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/86.jpg) | 按校名、大学部和组建区分近代高校沿革 |
+| [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/86.jpg) | 用就职演说和课程记录分别判断大学办学理念与实践 |
+| [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/87.jpg) | 用竹简与帛书的图片区分书写载体和制作方法 |
+| [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/88.jpg) | 从印刷书成本变化追问哪些读者真正看到书 |
+| [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/89.jpg) | 按日期、册件和约数读图书馆馆藏统计 |
+| [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/90.jpg) | 用创建者、地点和开放对象核对博物馆史中的“最早” |
+| [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/90.jpg) | 分开登记筹设、正式开馆和两馆组建 |
+| [第 86 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/91.jpg) | 用展览面向公众的活动与作品检验教育目标 |
+| [第 88 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/93.jpg) | 按清末古迹调查章程分开登记要求与完成记录 |
+| [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/94.jpg) | 分别记录列入世界遗产与列入濒危名录 |
+| [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/97.jpg) | 用连续状况记录检验文物保护中的开放利用 |
+| [第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/98.jpg) | 在信息技术时间线区分计算、联网和开放资源访问 |

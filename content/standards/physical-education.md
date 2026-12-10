@@ -1,5 +1,7 @@
 # 体育与健康课程标准对照
 
+沪教版五四学制《新兴体育类运动》教师用书有22项纸面练习，涵盖跳绳拍点、接力打卡、飞盘接应及同伴观察记录。[原页与分年级练习](../textbooks/physical-education-shanghai-emerging-sports.md)
+
 沪教版五四学制《田径类运动》教师用书现有27项书面观察，面向二至九年级。课堂可分别选用跑跳图像判读、裁判记录、运动会分工和训练日志。[分册页码与选练](../textbooks/physical-education-shanghai-athletics.md)
 
 义务教育对照使用《义务教育体育与健康课程标准日常修订版（2022年版2025年修订）》。校验使用的 PDF 有 144 页，印刷正文页比 PDF 页序小 3，文件 SHA-256 为 `f14e7fcef84698dbc53f46cbe8e5119f8853d65dda7cfa3b549c556b6f33be09`。青浦区凤溪中学公开转载同版；修订组已出版配套解读。[对照使用的 PDF](https://qn1-next.xuetangonline.com/17882549454821.pdf) · [凤溪中学转载页](https://fxzx.qpedu.cn/jhzx/kcjs/kcbz/511665.htm) · [修订组解读](https://xuanshu.hep.com.cn/front/h5Mobile/bookDetails?bookId=697a4253e119ac972922bef4)
@@ -57,7 +59,7 @@
 
 新增 66 个知识点、132 道诊断题及 76 条关联，其中 10 条跨学科。数学比例尺与地理等高线用于定向路线，物理接触条件用于轮滑复测，劳动交接与历史节庆考证用于舞龙，信息科技用于审查共享的观察片段。建议按四、六、九年级和项目单元检索。实作、体能测评、合作、赛事次数及实际锻炼由教师使用现场观察和真实记录核验。[专项课堂取证](../practice/physical-education.md#中华传统体育与新兴体育的专项取证)
 
-义务教育体育与健康有 795 项课标原页对照，直接引用 323 个不同知识点和 798 道不同的诊断题。义务教育学科收录 387 个知识点和 1,029 道诊断题。六类专项的总体栏和原书列举项目已对照。沪教版五四学制学生用书的一至八年级、分项目教师用书及华东师大版九年级可按版本和册次检索。[五四学制学生用书](../textbooks/physical-education-five-four.md) · [教师用书](../textbooks/physical-education-five-four-teachers.md)
+义务教育体育与健康有 795 项课标原页对照，直接引用 323 个不同知识点和 820 道不同的诊断题。义务教育学科收录 387 个知识点和 1,073 道诊断题。六类专项的总体栏和原书列举项目已对照。沪教版五四学制学生用书的一至八年级、分项目教师用书及华东师大版九年级可按版本和册次检索。[五四学制学生用书](../textbooks/physical-education-five-four.md) · [教师用书](../textbooks/physical-education-five-four-teachers.md)
 
 ## 普通高中必修必学
 

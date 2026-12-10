@@ -1432,6 +1432,36 @@
             "geography.map-scale.q1",
             "geography.map-scale.q2"
           ]
+        },
+        {
+          "name": "人教版（2022年课标修订）",
+          "volume": "七年级上册",
+          "unit": "第二章 地图",
+          "chapter": "第一节 地图的阅读 · 第31页 · 用山东省图的线段比例尺量两城直线距离",
+          "grade": 7,
+          "band": "初中",
+          "location": "学生书印刷第31页，国家平台第36图。图2.8标出济南、烟台及0至60千米的线段比例尺。活动明确要求量算两地的直线距离。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4d045a6b-46f3-42de-9c91-89bc443cbeff.t/zh-CN/1787023057042/transcode/image/36.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4d045a6b-46f3-42de-9c91-89bc443cbeff&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "geography.map-scale.pep7-map-p31-basic",
+            "geography.map-scale.pep7-map-p31-transfer"
+          ]
+        },
+        {
+          "name": "人教版（2022年课标修订）",
+          "volume": "七年级上册",
+          "unit": "第二章 地图",
+          "chapter": "第一节 地图的阅读",
+          "grade": 7,
+          "band": "初中",
+          "location": "学生书印刷第31页，国家平台第36图。图2.8标出济南、烟台及0至60千米的线段比例尺。活动明确要求量算两地的直线距离。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4d045a6b-46f3-42de-9c91-89bc443cbeff.t/zh-CN/1787023057042/transcode/image/36.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4d045a6b-46f3-42de-9c91-89bc443cbeff&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "geography.map-scale.pep7-map-p31-basic",
+            "geography.map-scale.pep7-map-p31-transfer"
+          ]
         }
       ]
     },
@@ -6568,6 +6598,33 @@
       "tolerance": 1e-06,
       "hint": "满载排水量表示此时排开水的质量；漂浮时将它与船货总质量相对应。",
       "feedback": "满载漂浮时，船货总质量等于排开水的质量。货物质量为24−14.5＝9.5 t。"
+    },
+    {
+      "id": "geography.map-scale.pep7-map-p31-basic",
+      "topic": "geography.map-scale",
+      "transfer": false,
+      "prompt": "山东省地图要求量算济南到烟台的直线距离，图边有一段标为0至60千米的线段。应怎样用图？",
+      "hint": "城市的位置靠定位点表示，题目指定了距离的种类。",
+      "feedback": "直线距离连接同一张图的两个位置点。用比例尺同图比较后才可换算实地距离。",
+      "type": "choice",
+      "options": [
+        "沿图上所有铁路迂回量取路程，再当作两城直线距离。",
+        "量两座城市定位点的直线间隔，再看它相当于多少段比例尺。",
+        "量“济南”和“烟台”两个文字标签之间最近的空白。"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "geography.map-scale.pep7-map-p31-transfer",
+      "topic": "geography.map-scale",
+      "transfer": true,
+      "prompt": "一幅练习地图与自己的线段比例尺一同缩印。缩印后，甲乙两点的直线间隔仍等于图上0至60千米线段的2.5倍。甲乙实际直线距离是多少千米？",
+      "hint": "按同一张缩印图上两段长度的比计算。",
+      "feedback": "两段按同一比例缩小，长度之比仍是2.5，实际距离为2.5×60＝150千米。",
+      "type": "number",
+      "value": 150,
+      "unit": "千米",
+      "tolerance": 1e-05
     }
   ]
 }
