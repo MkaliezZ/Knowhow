@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "junior_signed_numbers_math_references_and_senior_physics_electives",
+  "latest_verified_batch": "senior_geography_fieldwork_and_guangdong_drama",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -32152,8 +32152,731 @@
       ]
     }
   },
+  "senior_geography_fieldwork_and_guangdong_drama": {
+    "baseline_commit": "9f8ddfd6cffd6e7a60901d1a922394bc1dc4cbef",
+    "previous": {
+      "topics": 24384,
+      "questions": 132306,
+      "diagnostic_questions": 132290,
+      "diagnostic_topics": 24320,
+      "links": 34201,
+      "cross_subject_links": 5265,
+      "paired_diagnostic_topics": 23231,
+      "unpaired_diagnostic_topics": 1089
+    },
+    "current": {
+      "topics": 24386,
+      "questions": 132323,
+      "diagnostic_questions": 132307,
+      "diagnostic_topics": 24322,
+      "links": 34209,
+      "cross_subject_links": 5269,
+      "paired_diagnostic_topics": 23250,
+      "unpaired_diagnostic_topics": 1072
+    },
+    "delta": {
+      "topics": 2,
+      "questions": 17,
+      "diagnostic_questions": 17,
+      "diagnostic_topics": 2,
+      "links": 8,
+      "cross_subject_links": 4,
+      "paired_diagnostic_topics": 19,
+      "unpaired_diagnostic_topics": -17
+    },
+    "verified_utc": "2026-12-10T15:38:44.191949+00:00",
+    "subjects": {
+      "geography": {
+        "activities": 11,
+        "new_topics": 2,
+        "new_questions": 17,
+        "new_links": 4,
+        "cross_subject_links": 2,
+        "source_groups": {
+          "rgs-fieldwork": 6,
+          "moe-fieldwork": 5
+        }
+      },
+      "arts": {
+        "activities": 17,
+        "new_topics": 0,
+        "new_questions": 0,
+        "new_links": 4,
+        "cross_subject_links": 2,
+        "source_groups": {
+          "guangdong-drama": 17
+        }
+      }
+    },
+    "independent_activities": 28,
+    "practice_question_ids": 56,
+    "distinct_source_pages": 24,
+    "source_files": 3,
+    "original_book_coverage": [
+      {
+        "subject": "地理",
+        "edition": "教育部（高中地理教学装备行业标准配套活动）",
+        "volume": "普通高中地理教学装备配置标准（JY/T 0657—2025）",
+        "registered_topics": 5,
+        "observation_only": 0,
+        "with_page_reference": 5,
+        "with_page_anchored_practice": 5,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "地理",
+        "edition": "英国皇家地理学会（与英国地理学家协会）（选修拓展高中学生野外调查手册）",
+        "volume": "A Student Guide to the A Level Independent Investigation",
+        "registered_topics": 6,
+        "observation_only": 0,
+        "with_page_reference": 6,
+        "with_page_anchored_practice": 6,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "艺术",
+        "edition": "粤教版高中艺术",
+        "volume": "选择性必修4 戏剧创编与表演",
+        "registered_topics": 25,
+        "observation_only": 0,
+        "with_page_reference": 25,
+        "with_page_anchored_practice": 17,
+        "missing_practice_topic_ids": [
+          "arts.senior-compare-local-opera-versions-along-the-same-performance-dimensions",
+          "arts.senior-distinguish-an-opera-school-lineage-from-a-shared-role-type",
+          "arts.senior-infer-a-play-theme-from-recurring-actions-and-the-ending",
+          "arts.senior-infer-an-opera-role-from-converging-stage-cues",
+          "arts.senior-read-early-theatre-evidence-for-the-emergence-of-roles",
+          "arts.senior-shape-xiqu-spoken-phrases-with-stage-purpose",
+          "arts.senior-trace-a-stage-librettos-source-and-its-adaptation-date",
+          "arts.senior-use-stillness-as-an-expressive-part-of-modern-dance"
+        ]
+      }
+    ],
+    "priority_nine": {
+      "topics": 8352,
+      "paired": 8350,
+      "diagnostic_questions": 98148
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1396,
+      "diagnostic_questions": 7091
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 2,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 173,
+      "信息科技": 161,
+      "体育与健康": 328,
+      "艺术": 365,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 43,
+      "综合实践活动": 0
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 612,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 374,
+        "unpaired_topic_volume_placements": 834
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 238,
+        "unpaired_topic_volume_placements": 1684
+      }
+    },
+    "sources": {
+      "https://www.rgs.org/media/35cfbsat/rgs-ibg-guide-to-the-nea.pdf": {
+        "sha256": "e4266daa0f839c17d10a73269db201e81e2f42bf214858e1a2acec540811906f",
+        "method": "local full SHA-256 and matching live first, middle, and final byte ranges",
+        "retrieved_from": "https://www.rgs.org/media/35cfbsat/rgs-ibg-guide-to-the-nea.pdf",
+        "sampled_bytes": 12288,
+        "matched_ranges": [
+          [
+            0,
+            4095
+          ],
+          [
+            5216713,
+            5220808
+          ],
+          [
+            10429330,
+            10433425
+          ]
+        ]
+      },
+      "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE4%20%E6%88%8F%E5%89%A7%E5%88%9B%E7%BC%96%E4%B8%8E%E8%A1%A8%E6%BC%94.pdf": {
+        "sha256": "8e9376efe3ca3b4ad9e6b2653491442225f5b3d648a9bcf06b1b64086262b52f",
+        "method": "local full SHA-256 and matching live first, middle, and final byte ranges",
+        "retrieved_from": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE4%20%E6%88%8F%E5%89%A7%E5%88%9B%E7%BC%96%E4%B8%8E%E8%A1%A8%E6%BC%94.pdf",
+        "sampled_bytes": 12288,
+        "matched_ranges": [
+          [
+            0,
+            4095
+          ],
+          [
+            3425588,
+            3429683
+          ],
+          [
+            6847080,
+            6851175
+          ]
+        ]
+      },
+      "https://cms.hnbzw.com/Js/ueditor/net/upload/file/20250702/5.JY_T%200657%E2%80%942025%E3%80%8A%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%9C%B0%E7%90%86%E6%95%99%E5%AD%A6%E8%A3%85%E5%A4%87%E9%85%8D%E7%BD%AE%E6%A0%87%E5%87%86%E3%80%8B.pdf": {
+        "sha256": "e8556976085f70f0b27a5aa093ac487f30f7b9a6c6f4f45399bcaba52b4e6684",
+        "method": "full matching SHA-256",
+        "retrieved_from": "https://cms.hnbzw.com/Js/ueditor/net/upload/file/20250702/5.JY_T%200657%E2%80%942025%E3%80%8A%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%9C%B0%E7%90%86%E6%95%99%E5%AD%A6%E8%A3%85%E5%A4%87%E9%85%8D%E7%BD%AE%E6%A0%87%E5%87%86%E3%80%8B.pdf",
+        "sampled_bytes": 810431,
+        "matched_ranges": [
+          [
+            0,
+            810430
+          ]
+        ]
+      }
+    },
+    "verification": {
+      "release_sha256": "3ad04ca62b2eca5715fff8ebfa9852655e4952dcc7384fa1d3d6728de5737337",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 454,
+        "interrupted": 28,
+        "edges": 8,
+        "activities": 28,
+        "correct_grades": 112,
+        "incorrect_grades_with_feedback": 56,
+        "completed_corrected_retries": 28,
+        "resumed_after_restart": 28,
+        "browser_graded": 56,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 28,
+        "browser_history_resumed": 28,
+        "separate_platform_and_direct_url": 28,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 126,
+        "completed_two_answer_sessions": 364,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 91,
+        "distinct_question_pairs": 33,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 72,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 3,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "地理",
+          "grade": 12,
+          "volumes": 190
+        },
+        {
+          "subject": "艺术",
+          "grade": 10,
+          "volumes": 51
+        },
+        {
+          "subject": "艺术",
+          "grade": 11,
+          "volumes": 51
+        },
+        {
+          "subject": "艺术",
+          "grade": 12,
+          "volumes": 51
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 24,
+      "preserved_volume_selectors": 73,
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "system_edge_processes_at_check": 0,
+        "project_target": "F:\\Codex Workspace\\Knowhow\\target"
+      },
+      "cross_subject_relations_tested_bidirectionally_in_browser": 4,
+      "formal_books_and_grades": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 62,
+        "wrong_grade_exclusions": 274,
+        "new_geography_questions": 17,
+        "unchanged_geography_questions": 5,
+        "unchanged_arts_questions": 34,
+        "first_arts_topics_in_book": 17
+      },
+      "art_student_filters_by_grade": 51,
+      "original_question_bytes": {
+        "reused_arts": 34,
+        "reused_geography": 5,
+        "added_geography": 17,
+        "baseline": "9f8ddfd",
+        "comparison": "UTF-8 bytes of complete JSON object (existing file and git baseline, untouched line endings)",
+        "sha256": "600813f17b447409b71d6cd8b0e456f93cf54c3a6709ab0fffcbb951f687d816"
+      },
+      "independent_network_reader_checks": [
+        {
+          "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE4%20%E6%88%8F%E5%89%A7%E5%88%9B%E7%BC%96%E4%B8%8E%E8%A1%A8%E6%BC%94.pdf",
+          "role": "原书PDF",
+          "status": 206,
+          "final_url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE4%20%E6%88%8F%E5%89%A7%E5%88%9B%E7%BC%96%E4%B8%8E%E8%A1%A8%E6%BC%94.pdf",
+          "content_type": "application/octet-stream",
+          "content_range": "bytes 0-4095/6851176",
+          "bytes": 4096,
+          "matches_registered_prefix": true
+        },
+        {
+          "url": "https://github.com/TapXWorld/ChinaTextbook/blob/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE4%20%E6%88%8F%E5%89%A7%E5%88%9B%E7%BC%96%E4%B8%8E%E8%A1%A8%E6%BC%94.pdf",
+          "role": "资料介绍或阅读页",
+          "status": 200,
+          "final_url": "https://github.com/TapXWorld/ChinaTextbook/blob/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE4%20%E6%88%8F%E5%89%A7%E5%88%9B%E7%BC%96%E4%B8%8E%E8%A1%A8%E6%BC%94.pdf",
+          "content_type": "text/html; charset=utf-8",
+          "content_range": null,
+          "bytes": 4096,
+          "html": true
+        },
+        {
+          "url": "https://www.rgs.org/media/35cfbsat/rgs-ibg-guide-to-the-nea.pdf",
+          "role": "原书PDF",
+          "status": 206,
+          "final_url": "https://www.rgs.org/media/35cfbsat/rgs-ibg-guide-to-the-nea.pdf",
+          "content_type": "application/pdf",
+          "content_range": "bytes 0-4095/10433426",
+          "bytes": 4096,
+          "matches_registered_prefix": true
+        },
+        {
+          "url": "https://resources.eduqas.co.uk/pages/ResourceSingle.aspx?rIid=1065",
+          "role": "资料介绍或阅读页",
+          "status": 200,
+          "final_url": "https://resources.eduqas.co.uk/pages/ResourceSingle.aspx?rIid=1065",
+          "content_type": "text/html; charset=utf-8",
+          "content_range": null,
+          "bytes": 4096,
+          "html": true
+        },
+        {
+          "url": "https://cms.hnbzw.com/Js/ueditor/net/upload/file/20250702/5.JY_T%200657%E2%80%942025%E3%80%8A%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%9C%B0%E7%90%86%E6%95%99%E5%AD%A6%E8%A3%85%E5%A4%87%E9%85%8D%E7%BD%AE%E6%A0%87%E5%87%86%E3%80%8B.pdf",
+          "role": "原书PDF",
+          "status": 206,
+          "final_url": "https://cms.hnbzw.com/Js/ueditor/net/upload/file/20250702/5.JY_T%200657%E2%80%942025%E3%80%8A%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%9C%B0%E7%90%86%E6%95%99%E5%AD%A6%E8%A3%85%E5%A4%87%E9%85%8D%E7%BD%AE%E6%A0%87%E5%87%86%E3%80%8B.pdf",
+          "content_type": "application/pdf",
+          "content_range": "bytes 0-4095/810431",
+          "bytes": 4096,
+          "matches_registered_prefix": true
+        },
+        {
+          "url": "https://www.hnbzw.com/Docs/NewsHtml/GenerateFile/20250702/623c4c4d-69f5-484b-8b23-998a7d1d5517.html",
+          "role": "资料介绍或阅读页",
+          "status": 200,
+          "final_url": "https://www.hnbzw.com/Docs/NewsHtml/GenerateFile/20250702/623c4c4d-69f5-484b-8b23-998a7d1d5517.html",
+          "content_type": "text/html",
+          "content_range": null,
+          "bytes": 4096,
+          "html": true
+        }
+      ],
+      "source_methods": {
+        "local full SHA-256 and matching live first, middle, and final byte ranges": 2,
+        "full matching SHA-256": 1
+      },
+      "typed_inputs_with_success_and_error_on_edge": 1,
+      "browser_illustrated_questions": 0,
+      "browser_audio_playback": 1,
+      "relation_scope": {
+        "topics": 24386,
+        "links": 34209,
+        "same": 28940,
+        "cross": 5269,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1117,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4921,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 511,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 925,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 574,
+            "linked_subjects": [
+              "体育与健康",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 780,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1518,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 996,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 269,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "math.stat-allocate-stratified-sample-slots-with-a-minimum-and-a-fixed-budget",
+              "unlocks": "geography.urban-rural-survey-design-strata-and-response-record",
+              "strength": "helpful",
+              "reason": "先算清比例分配与给小层保留名额有何区别，再用城乡抽样框的层权重解释调查邀请数。"
+            },
+            "subjects": [
+              "数学",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.distinguish-isobath-depth-from-seafloor-steepness",
+              "unlocks": "geography.select-coast-type-or-bathymetric-map-by-the-claim",
+              "strength": "helpful",
+              "reason": "能读懂等深线表示的量，才能判断岸段类型图不提供离岸点水深，并为水下地势选图。"
+            },
+            "subjects": [
+              "地理",
+              "地理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "science.school-waste-sampling-category",
+              "unlocks": "geography.separate-river-section-observations-from-water-sample-indicators",
+              "strength": "helpful",
+              "reason": "比较废弃物调查先限定采样范围，再将相同的范围检查用于河段测量和单份水样，避免用一个站点代表整个流域。"
+            },
+            "subjects": [
+              "科学",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.separate-river-section-observations-from-water-sample-indicators",
+              "unlocks": "geography.field-report-question-method-results-limits-and-indexed-evidence",
+              "strength": "helpful",
+              "reason": "先认清河段记录与单份水样所能说明的事，写考察报告时才可把结论限定到相应站点、指标和时次。"
+            },
+            "subjects": [
+              "地理",
+              "地理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.compare-a-literary-scene-with-its-screen-adaptation",
+              "unlocks": "arts.senior-adapt-a-prose-narrators-knowledge-to-an-audience-onstage",
+              "strength": "helpful",
+              "reason": "先从文学片段与改编版本里辨认叙事变化，再用动作或台词让观众判断两个角色各掌握哪些消息。"
+            },
+            "subjects": [
+              "语文",
+              "艺术"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.separate-autobiographical-fiction-from-a-documented-author-life",
+              "unlocks": "arts.senior-choose-representative-lived-detail-for-a-play",
+              "strength": "helpful",
+              "reason": "分辨作者经历、叙事加工和可核实记录后，写小品时可标明细节出处并有目的地调整舞台动作。"
+            },
+            "subjects": [
+              "语文",
+              "艺术"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "arts.senior-select-an-observed-action-pattern-for-a-character-imitation",
+              "unlocks": "arts.senior-change-a-stage-tactic-when-an-obstacle-changes",
+              "strength": "helpful",
+              "reason": "先用重复观察辨明同一人物的行为模式，排练再根据对手的即时反应判断其表达方式怎样改变。"
+            },
+            "subjects": [
+              "艺术",
+              "艺术"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "arts.senior-recover-a-remembered-sensation-in-an-unpropped-scene",
+              "unlocks": "arts.senior-change-a-stage-tactic-when-an-obstacle-changes",
+              "strength": "helpful",
+              "reason": "假定环境中的触感和物件位置要能稳定复现，才能比较演员在同一情境里如何调整行动以回应搭档。"
+            },
+            "subjects": [
+              "艺术",
+              "艺术"
+            ],
+            "cross_subject": false
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/arts-guangdong-senior-drama-practice.md",
+      "content/textbooks/geography-senior-fieldwork-investigation.md"
+    ],
+    "scope": "高中地理补齐英国皇家地理学会调查资料6项，加入教育部高中教学装备标准的5项活动。粤教版高中艺术《戏剧创编与表演》17项，补齐17个在库点。现场调查与排演表现另行观察。",
+    "book_gaps_closed_by_subject": {
+      "地理": 6,
+      "艺术": 17
+    },
+    "page_evidence": {
+      "distinct_verified_references": 24,
+      "unprinted_file_pages": [
+        12,
+        39,
+        44,
+        46,
+        119,
+        123
+      ]
+    }
+  },
   "next_focus": {
-    "subject": "优先九科已登记 8,350 个知识点，8,348 个已有同页基础和迁移题，剩余 2 个均在高中生物。其他八科有 1,087 个待配。优先九科按版本、册次另有 840 处待配。继续核对教材实际版别和课内细分知识点，小语种后置。",
+    "subject": "优先九科已登记 8,352 个知识点，8,350 个已有同页基础和迁移题，剩余 2 个均在高中生物。其他八科有 1,070 个待配。优先九科按版本、册次另有 834 处待配。继续核对教材实际版别和课内细分知识点，小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
