@@ -10350,7 +10350,8 @@
         "math.prove-the-midpoint-quadrilateral-is-a-parallelogram-by-matching-triangle-midsegments.q1",
         "math.prove-the-midpoint-quadrilateral-is-a-parallelogram-by-matching-triangle-midsegments.q2",
         "math.prove-the-midpoint-quadrilateral-is-a-parallelogram-by-matching-triangle-midsegments.q3",
-        "math.prove-the-midpoint-quadrilateral-is-a-parallelogram-by-matching-triangle-midsegments.q4"
+        "math.prove-the-midpoint-quadrilateral-is-a-parallelogram-by-matching-triangle-midsegments.q4",
+        "math.prove-a-parallelogram-from-the-same-opposite-pair-being-parallel-and-equal.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10361,8 +10362,9 @@
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（4）四边形④ · 印刷第66页",
       "outcome": "用一条平行线上的点到另一条直线的垂线段度量两线间距。",
       "topics": [
-        "math.measure-the-distance-between-parallel-lines-with-a-common-perpendicular",
-        "math.compare-triangle-areas-with-base-segments-on-one-line-and-apices-on-a-parallel"
+        "math.compare-triangle-areas-by-sliding-the-apex-along-a-line-parallel-to-a-fixed-base",
+        "math.compare-triangle-areas-with-base-segments-on-one-line-and-apices-on-a-parallel",
+        "math.measure-the-distance-between-parallel-lines-with-a-common-perpendicular"
       ],
       "questions": [
         "math.measure-the-distance-between-parallel-lines-with-a-common-perpendicular.q2",
@@ -10373,7 +10375,9 @@
         "math.compare-triangle-areas-with-base-segments-on-one-line-and-apices-on-a-parallel.q1",
         "math.compare-triangle-areas-with-base-segments-on-one-line-and-apices-on-a-parallel.q2",
         "math.compare-triangle-areas-with-base-segments-on-one-line-and-apices-on-a-parallel.q3",
-        "math.compare-triangle-areas-with-base-segments-on-one-line-and-apices-on-a-parallel.q4"
+        "math.compare-triangle-areas-with-base-segments-on-one-line-and-apices-on-a-parallel.q4",
+        "math.compare-triangle-areas-by-sliding-the-apex-along-a-line-parallel-to-a-fixed-base.pep8l-quadrilateral-p66-basic",
+        "math.compare-triangle-areas-by-sliding-the-apex-along-a-line-parallel-to-a-fixed-base.pep8l-quadrilateral-p66-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10384,18 +10388,20 @@
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（4）四边形⑤ · 印刷第66页",
       "outcome": "论证矩形、菱形的性质及其判据，包括由三个直角或平行四边形对角线等长判矩形、由四边相等或平行四边形对角线垂直判菱形，说明正方形同时满足两类性质。",
       "topics": [
-        "math.derive-four-right-angles-from-a-single-right-angle-in-a-parallelogram",
         "math.certify-a-rectangle-from-three-right-angles-and-reject-incomplete-corner-checks",
-        "math.prove-and-use-equal-rectangle-diagonals-and-their-four-equal-half-lengths",
-        "math.prove-a-parallelogram-with-equal-diagonals-is-a-rectangle-with-sss",
-        "math.establish-a-rhombus-from-equal-adjacent-sides-in-a-parallelogram-or-four-equal-sides",
-        "math.prove-rhombus-diagonals-perpendicular-from-an-isosceles-triangle-median",
-        "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas",
-        "math.classify-a-shape-as-a-square-by-combining-rectangle-and-rhombus-conditions",
-        "math.use-rhombus-diagonals-to-bisect-their-endpoint-angles-with-correct-labels",
-        "math.construct-a-rhombus-from-two-full-diagonal-lengths-using-a-common-perpendicular-midpoint",
         "math.certify-a-square-from-bisecting-equal-perpendicular-diagonals-and-test-missing-conditions",
-        "math.partition-a-square-into-four-congruent-right-isosceles-triangles-with-two-diagonals"
+        "math.classify-a-shape-as-a-square-by-combining-rectangle-and-rhombus-conditions",
+        "math.compute-rhombus-area-from-full-diagonals-and-recover-missing-dimensions",
+        "math.construct-a-rhombus-from-two-full-diagonal-lengths-using-a-common-perpendicular-midpoint",
+        "math.derive-four-right-angles-from-a-single-right-angle-in-a-parallelogram",
+        "math.establish-a-rhombus-from-equal-adjacent-sides-in-a-parallelogram-or-four-equal-sides",
+        "math.partition-a-square-into-four-congruent-right-isosceles-triangles-with-two-diagonals",
+        "math.prove-a-parallelogram-with-equal-diagonals-is-a-rectangle-with-sss",
+        "math.prove-and-use-equal-rectangle-diagonals-and-their-four-equal-half-lengths",
+        "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas",
+        "math.prove-rhombus-diagonals-perpendicular-from-an-isosceles-triangle-median",
+        "math.use-rhombus-diagonals-to-bisect-their-endpoint-angles-with-correct-labels",
+        "math.use-two-strip-widths-as-altitudes-to-classify-their-overlap"
       ],
       "questions": [
         "math.derive-four-right-angles-from-a-single-right-angle-in-a-parallelogram.q1",
@@ -10439,7 +10445,12 @@
         "math.partition-a-square-into-four-congruent-right-isosceles-triangles-with-two-diagonals.q1",
         "math.partition-a-square-into-four-congruent-right-isosceles-triangles-with-two-diagonals.q2",
         "math.partition-a-square-into-four-congruent-right-isosceles-triangles-with-two-diagonals.q3",
-        "math.partition-a-square-into-four-congruent-right-isosceles-triangles-with-two-diagonals.q4"
+        "math.partition-a-square-into-four-congruent-right-isosceles-triangles-with-two-diagonals.q4",
+        "math.use-two-strip-widths-as-altitudes-to-classify-their-overlap.pep8l-quadrilateral-p75-basic",
+        "math.use-two-strip-widths-as-altitudes-to-classify-their-overlap.pep8l-quadrilateral-p75-transfer",
+        "math.certify-a-rectangle-from-three-right-angles-and-reject-incomplete-corner-checks.pep8l-quadrilateral-p79-basic",
+        "math.compute-rhombus-area-from-full-diagonals-and-recover-missing-dimensions.q1",
+        "math.compute-rhombus-area-from-full-diagonals-and-recover-missing-dimensions.pep8l-quadrilateral-p80-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14495,9 +14506,10 @@
       "section": "第四学段 · 图形与几何 · 图形的性质学业要求 · 印刷第70页",
       "outcome": "识别图形条件，利用基本事实、作图依据或定理说明结论。",
       "topics": [
-        "math.unique-perpendicular-through-given-point-in-plane",
         "math.prove-congruence-by-sss-from-three-matched-lengths",
-        "math.read-polygon-vertex-order-and-distinguish-adjacent-sides-from-diagonals"
+        "math.read-polygon-vertex-order-and-distinguish-adjacent-sides-from-diagonals",
+        "math.track-opposite-segment-directions-in-a-four-side-rectangular-rebound",
+        "math.unique-perpendicular-through-given-point-in-plane"
       ],
       "questions": [
         "math.unique-perpendicular-through-given-point-in-plane.q1",
@@ -14505,18 +14517,22 @@
         "math.prove-congruence-by-sss-from-three-matched-lengths.q1",
         "math.prove-congruence-by-sss-from-three-matched-lengths.q3",
         "math.read-polygon-vertex-order-and-distinguish-adjacent-sides-from-diagonals.q1",
-        "math.read-polygon-vertex-order-and-distinguish-adjacent-sides-from-diagonals.q3"
+        "math.read-polygon-vertex-order-and-distinguish-adjacent-sides-from-diagonals.q3",
+        "math.track-opposite-segment-directions-in-a-four-side-rectangular-rebound.pep8l-quadrilateral-p66-basic",
+        "math.track-opposite-segment-directions-in-a-four-side-rectangular-rebound.pep8l-quadrilateral-p66-transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
       "section": "第四学段 · 图形与几何 · 图形的变化学业要求 · 印刷第70–71页",
       "outcome": "追踪图形变化的对应点，说明保持不变或按比例改变的量。",
       "topics": [
-        "math.distinguish-axisymmetric-single-figure-from-reflected-pair",
+        "math.audit-an-equal-area-square-dissection-using-grid-steps-and-area-conservation",
         "math.detect-pure-translation-by-corresponding-coordinate-differences",
+        "math.distinguish-axisymmetric-single-figure-from-reflected-pair",
         "math.prove-that-acute-angle-side-quotients-stay-fixed-across-similar-right-triangles"
       ],
       "questions": [
@@ -14525,10 +14541,13 @@
         "math.detect-pure-translation-by-corresponding-coordinate-differences.q2",
         "math.detect-pure-translation-by-corresponding-coordinate-differences.q3",
         "math.prove-that-acute-angle-side-quotients-stay-fixed-across-similar-right-triangles.q1",
-        "math.prove-that-acute-angle-side-quotients-stay-fixed-across-similar-right-triangles.q3"
+        "math.prove-that-acute-angle-side-quotients-stay-fixed-across-similar-right-triangles.q3",
+        "math.audit-an-equal-area-square-dissection-using-grid-steps-and-area-conservation.pep8l-quadrilateral-p84-basic",
+        "math.audit-an-equal-area-square-dissection-using-grid-steps-and-area-conservation.q4"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -14950,6 +14969,7 @@
       "topics": [
         "math.count-triangles-from-two-point-rows-by-excluding-collinear-triples",
         "math.distinguish-axisymmetric-single-figure-from-reflected-pair",
+        "math.find-the-side-intersection-of-a-diagonally-folded-rectangle-from-equal-distances",
         "math.prove-congruence-by-sss-from-three-matched-lengths",
         "math.unique-perpendicular-through-given-point-in-plane"
       ],
@@ -14961,7 +14981,9 @@
         "math.distinguish-axisymmetric-single-figure-from-reflected-pair.q1",
         "math.distinguish-axisymmetric-single-figure-from-reflected-pair.q3",
         "math.count-triangles-from-two-point-rows-by-excluding-collinear-triples.pep8u-application-p4-basic",
-        "math.count-triangles-from-two-point-rows-by-excluding-collinear-triples.pep8u-application-p4-transfer"
+        "math.count-triangles-from-two-point-rows-by-excluding-collinear-triples.pep8u-application-p4-transfer",
+        "math.find-the-side-intersection-of-a-diagonally-folded-rectangle-from-equal-distances.pep8l-quadrilateral-p79-basic",
+        "math.find-the-side-intersection-of-a-diagonally-folded-rectangle-from-equal-distances.pep8l-quadrilateral-p79-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -21516,7 +21538,8 @@
         "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.openstax-paired-t-denominator",
         "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.openstax-recover-pairing",
         "math.elective-judge-a-normal-populations-variance-using-the-observed-spread-and-the-right-reference-scale.openstax-square-target-sd",
-        "math.elective-judge-a-normal-populations-variance-using-the-observed-spread-and-the-right-reference-scale.openstax-lower-variance-tail"
+        "math.elective-judge-a-normal-populations-variance-using-the-observed-spread-and-the-right-reference-scale.openstax-lower-variance-tail",
+        "math.elective-judge-a-normal-populations-variance-using-the-observed-spread-and-the-right-reference-scale.r77-nist-p36-variance-upper-transfer"
       ]
     },
     {
@@ -23237,7 +23260,9 @@
         "math.elective-use-the-magic-square-in-durers-melencolia-to-test-a-geometric-design.artmath-square-basic",
         "math.elective-use-the-magic-square-in-durers-melencolia-to-test-a-geometric-design.artmath-square-transfer",
         "math.elective-check-the-euler-characteristic-of-a-sphere-like-polyhedral-surface-under-edge-subdivision.artmath-solid-basic",
-        "math.elective-check-the-euler-characteristic-of-a-sphere-like-polyhedral-surface-under-edge-subdivision.artmath-solid-transfer"
+        "math.elective-check-the-euler-characteristic-of-a-sphere-like-polyhedral-surface-under-edge-subdivision.artmath-solid-transfer",
+        "math.elective-check-the-euler-characteristic-of-a-sphere-like-polyhedral-surface-under-edge-subdivision.q2",
+        "math.elective-check-the-euler-characteristic-of-a-sphere-like-polyhedral-surface-under-edge-subdivision.q3"
       ]
     },
     {

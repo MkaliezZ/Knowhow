@@ -184,6 +184,7 @@
 | [第39页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/44.jpg) | 语文园地二 · 用多处言行评价人物 | 辨明人物的心里话能证明什么、旁人能否知道 |
 | [第41页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/46.jpg) | 整本书阅读 · 漫步世界名著花园 | 区分名著导读中的情节介绍和署名评论 |
 | [第42页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/47.jpg) | 整本书阅读 · 漫步世界名著花园 | 把带页码的摘录与自己的随读感触分开 |
+| [第42页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/47.jpg) | 整本书阅读 · 漫步世界名著花园 | 按章节和页码留下能回读的全书线索 |
 
 《骑鹅旅行记（节选）》的题目据印刷第27、29、31、32页。第31页把春景与尼尔斯的心情并读，第32页可用他的内心活动辨清拦鹅的用意和意外升空的结果。第39页回读交流平台引用的人物念头，辨明故事中的旁人能知道什么。
 

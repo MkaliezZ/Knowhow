@@ -130,3 +130,14 @@
 | 4.2 余子式展开 | [印刷第 221 页 · 在同一次换行中同步追踪系数矩阵与替换列的矩阵，检查求解时的比值为何保持。](https://textbooks.math.gatech.edu/ila/ila.pdf#page=239) | 先检查系数行列式，再用克拉默法则替换对应列 |
 | 6.3 正交投影 | [印刷第 373 页 · 用原书关于过原点子空间的反射图核对投影、原像和像点，再将坐标原点平移到给定镜面上。](https://textbooks.math.gatech.edu/ila/ila.pdf#page=391) | 沿法向分量把空间点反射到不经过原点的平面另一侧 |
 | 6.4 正交向量组 | [印刷第 375 页 · 逐列检查长度和两两内积，用它们读出方阵的转置乘积以及能否从像向量恢复输入。](https://textbooks.math.gatech.edu/ila/ila.pdf#page=393) | 用列的单位长度与互相垂直核验正交矩阵 |
+
+## 四种选修拓展资料的原页证据
+
+以下活动面向高三选修，每项各有一道基础题和迁移题。
+
+| 资料 | 原页 | 可在这页练习的判断 |
+| --- | --- | --- |
+| Basic Analysis I | [印刷第 200 页](https://www.jirka.org/ra/realanal.pdf#page=200) | 把逐段中值点的导数面积加成端点差 |
+| forall x: Calgary · An Introduction to Formal Logic | [印刷第 286 页](https://forallx.openlogicproject.org/forallxyyc.pdf#page=296) | 逐条检查前提，区分相容与推不出 |
+| Alexander F. Ritter · Geometry of Surfaces | [印刷第 23 页](https://people.maths.ox.ac.uk/ritter/geometry-of-surfaces/ritter-geom-surf-67.pdf#page=23) | 按剖分逐项抵消新添的顶点、棱与面 |
+| NIST/SEMATECH e-Handbook of Statistical Methods | [PDF 第 36 页（无印刷页码）](https://www.itl.nist.gov/div898/handbook/toolaids/pff/prc.pdf#page=36) | 按备择方向比较方差之比与卡方临界值 |

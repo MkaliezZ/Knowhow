@@ -1,6 +1,6 @@
 # 人教版八年级下册数学逐页选练
 
-本册已登记的 295 个知识点对应 302 个选练入口，覆盖 153 个不同印刷页。每个入口含基础题和迁移题。学习页依次选择数学、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记的 299 个知识点对应 310 个选练入口，覆盖 159 个不同印刷页。每个入口含基础题和迁移题。学习页依次选择数学、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc)
 
 同一知识点在不同原页可以承担不同任务。例如第 109 页通过分段过程辨认临界点，第 131 页则核算过门槛后只有超出部分改价。第 194 页的体质调查还可以用来区分按规定等级统计与另设训练分组的两种目的。
 
@@ -98,6 +98,21 @@
 | [第 44 页](https://jks-ai.bdfz.net/pdf/e91a6f80-2a9a-4452-a47e-b9ec164156ff#page=51) | 用两块共高直角三角形列平方等式，消去高的平方先求底边方向的投影 | 三边面积公式的勾股推导 |
 | [第 44 页](https://jks-ai.bdfz.net/pdf/e91a6f80-2a9a-4452-a47e-b9ec164156ff#page=51) | 用参数 m 写出三个正整数，展开平方差证明它们符合勾股等式 | 用代数恒等式生成勾股数 |
 | [第 44 页](https://jks-ai.bdfz.net/pdf/e91a6f80-2a9a-4452-a47e-b9ec164156ff#page=51) | 由原材料总面积确定目标平方边长，再用方格跨度验候选斜边和拼图完整性 | 方格拼剪的等面积与边长验算 |
+
+## 第二十一章课内证明与测算
+
+第 61、66 页用平行线、等角和等距检验图形关系，第 75、79、80 页用纸带宽、折痕或完整对角线求尺寸，第 84 页检查剪拼是否保持面积。纸面题考查推理与测算，实际剪拼过程可由教师观察。
+
+| 印刷页与原栏目 | 学习任务 |
+| --- | --- |
+| [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/68.jpg) · 21.2 平行四边形 · 思考与图21.2-14 | 在同一组对边上同时核对平行和等长 |
+| [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/73.jpg) · 习题21.2 · 复习巩固第7题 | 在矩形桌面追踪两次反弹前后的方向 |
+| [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/73.jpg) · 习题21.2 · 复习巩固第9题 | 在平行线间移动顶点并比较同底三角形的面积 |
+| [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/82.jpg) · 21.3.2 菱形 · 练习第2题 | 用同一块交叠区域的两种高比较邻边 |
+| [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/86.jpg) · 习题21.3 · 复习巩固第2题 | 用两条垂线与平行长边判定矩形 |
+| [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/86.jpg) · 习题21.3 · 综合运用第8题 | 由对角折叠的等角求折后边与原对边的交点 |
+| [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/87.jpg) · 习题21.3 · 综合运用第11题 | 由菱形对角线求边长，再换底还原对应的高 |
+| [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/91.jpg) · 数学活动 · 活动2 剪拼正方形 | 以面积和覆盖条件复核两正方形的剪拼结果 |
 
 ## 第二十一章　四边形
 

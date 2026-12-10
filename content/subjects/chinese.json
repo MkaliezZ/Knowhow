@@ -71225,6 +71225,51 @@
             "chinese.whole-book-events-and-reading-notes.r69-5cd7e623-65-transfer"
           ],
           "band": "小学"
+        },
+        {
+          "volume": "六年级下册",
+          "unit": "第二单元",
+          "grade": 6,
+          "location": "印刷第42页（国家平台第47图）。原页分别提出摘录时标页码、关系复杂时画图，以及读完后梳理全书结构。题给故事笔记用章节、页码和前后事件支持回读。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/47.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=06422d77-21f1-45c3-b409-fa2947eee424&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.whole-book-events-and-reading-notes.pep6l2019-p42-whole-book-basic",
+            "chinese.whole-book-events-and-reading-notes.pep6l2019-p42-whole-book-transfer"
+          ],
+          "name": "统编语文（2019年审定教材）",
+          "chapter": "整本书阅读 · 漫步世界名著花园 · 第42页 · 按章节和页码留下能回读的全书线索",
+          "band": "小学"
+        },
+        {
+          "volume": "六年级下册",
+          "unit": "第二单元",
+          "grade": 6,
+          "location": "印刷第42页（国家平台第47图）。原页分别提出摘录时标页码、关系复杂时画图，以及读完后梳理全书结构。题给故事笔记用章节、页码和前后事件支持回读。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/47.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=06422d77-21f1-45c3-b409-fa2947eee424&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.whole-book-events-and-reading-notes.pep6l2019-p42-whole-book-basic",
+            "chinese.whole-book-events-and-reading-notes.pep6l2019-p42-whole-book-transfer"
+          ],
+          "name": "统编语文（2019年审定教材）",
+          "chapter": "整本书阅读 · 漫步世界名著花园",
+          "band": "小学"
+        },
+        {
+          "volume": "六年级下册",
+          "unit": "第二单元",
+          "grade": 6,
+          "location": "印刷第42页（国家平台第47图）。原页分别提出摘录时标页码、关系复杂时画图，以及读完后梳理全书结构。题给故事笔记用章节、页码和前后事件支持回读。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/47.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=06422d77-21f1-45c3-b409-fa2947eee424&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.whole-book-events-and-reading-notes.pep6l2019-p42-whole-book-basic",
+            "chinese.whole-book-events-and-reading-notes.pep6l2019-p42-whole-book-transfer"
+          ],
+          "name": "统编语文（义务教育教科书）",
+          "chapter": "快乐读书吧·漫步世界名著花园",
+          "band": "小学"
         }
       ]
     },
@@ -235709,6 +235754,12 @@
       "unlocks": "chinese.fiction-continue-setting",
       "strength": "helpful",
       "reason": "《看图讲故事》先据第3至第5格辨明谁离开、谁留在饭桌，再依据这一变动续编第6格。"
+    },
+    {
+      "prerequisite": "chinese.whole-book-events-and-reading-notes",
+      "unlocks": "chinese.build-a-character-reference-map-for-names-and-relationships",
+      "strength": "helpful",
+      "reason": "先用章节和页码保存前后事件的位置，再按同样的定位方法回查称呼及事件，判断人物图中哪些关系需要更新。"
     }
   ],
   "questions": [
@@ -541250,6 +541301,38 @@
         "孩子整晚都没离开过饭桌，爸爸从来没有去过门边"
       ],
       "correct": 0
+    },
+    {
+      "id": "chinese.whole-book-events-and-reading-notes.pep6l2019-p42-whole-book-basic",
+      "topic": "chinese.whole-book-events-and-reading-notes",
+      "type": "choice",
+      "prompt": "读一本长篇小说时，想在讨论时迅速找到主人公改变约定的两处关键情节。哪份读书笔记最容易用来回读？",
+      "options": [
+        "按抄写顺序只记下几句喜欢的话",
+        "写下全书字数和阅读用时",
+        "分别记下第3章第24页怎样定下约定、第8章第76页因何改约，并把两条记录连起来",
+        "只在封面内侧写“结局很有意思”"
+      ],
+      "correct": 2,
+      "hint": "先找可定位的记录，再看记录之间怎样连接。",
+      "feedback": "两处笔记各有章节、页码和具体行动，串起来能追查约定为何变化。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.whole-book-events-and-reading-notes.pep6l2019-p42-whole-book-transfer",
+      "topic": "chinese.whole-book-events-and-reading-notes",
+      "type": "choice",
+      "prompt": "虚构读书卡记录第2章第18页，同伴约定等雨停再过河。第5章第52页，人物听说下游桥断了。第7章第80页，人物领队改走坡道。要说明改道是否因为桥断了，应该怎样用笔记？",
+      "options": [
+        "回读第52页与第80页，看领队怎样把消息和改道决定连起来，再用第18页核对原约定",
+        "只读第18页，因为最早一条一定能解释全书",
+        "把三条照抄到同一页后按页码加总",
+        "先把“桥断必然导致改道”写成结论，不再查章节"
+      ],
+      "correct": 0,
+      "hint": "找记载消息与决定的页码，再查原来的安排。",
+      "feedback": "前后两页提供消息和决定的定位，回读能核实人物是否确因这个消息改道，并可对照前文计划。",
+      "transfer": true
     }
   ]
 }

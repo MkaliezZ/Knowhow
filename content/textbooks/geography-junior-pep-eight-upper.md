@@ -1,6 +1,6 @@
 # 人教版八年级上册地理逐页选练
 
-本册 44 个在库知识点均有指定的基础题和迁移题。按知识点和去重题对计有 45 组练习，分布在 43 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e916d49-8495-4606-9a97-672ba6489eb8&catalogType=tchMaterial&subCatalog=dzjc)
+本册 52 个在库知识点均有指定的基础题和迁移题。按知识点和去重题对计有 55 组练习，分布在 50 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e916d49-8495-4606-9a97-672ba6489eb8&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 51 页沿黄河追踪泥沙来源和淤积，第 68 页从南水北调图例区分工程与方案，实际输水量用题给受水口记录判断。第 83 页用灌溉遗产清单制作分类图，辨认图中空白所能支持的结论。
 
@@ -142,3 +142,22 @@
 | 第三节 交通运输 | [108／113](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/113.jpg) | 按时间与费用分别排列含接驳的乡村出行方案。原活动让学生比较十八洞村到北京的自驾、汽车转火车和汽车转飞机三案，分别按总时间和总费用排序。 |
 
 判断一批产品能否使用该标志，须核实其产地和相应认证的适用范围。课页中的能耗强度按可比价国内生产总值计算；推算总能耗需同口径总产出。用第108页作答时，把教学示例与当天真实票价和班次分开；实际调研可由同学另外记录来源和查询时点。
+
+## 第三章土地资源与水资源的图表和调查活动
+
+第58—69页的两节新增10组练习。三幅土地分布图和京津冀水资源图分别沿用原有的土地分布、水资源供需知识点。其余8组把页内可单独检验的任务列为新知识点。
+
+| 原课 | 印刷页／国家平台图号 | 可检验的任务 |
+|---|---:|---|
+| 第一节 土地资源 | [58／63](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/63.jpg) | 按样本范围解释人均土地面积排名。 |
+| 第一节 土地资源 | [59／64](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/64.jpg) | 读准土地利用构成图中整圆代表的面积。 |
+| 第一节 土地资源 | [60／65](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/65.jpg) | 从梯田剖面对照原坡面、田面与田埂。 |
+| 第一节 土地资源 | [61／66](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/66.jpg) | 从三幅分布图读出全国各地类的集中程度。 |
+| 第一节 土地资源 | [63／68](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/68.jpg) | 按资料时点区分已建国家公园、候选区和规划目标。 |
+| 第二节 水资源 | [65／70](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/70.jpg) | 区分水资源总量的年际变化和一年中的丰枯变化。 |
+| 第二节 水资源 | [65／70](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/70.jpg) | 以同年水量与人口占比比较人均水资源。 |
+| 第二节 水资源 | [67／72](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/72.jpg) | 用丰枯时序说明良渚水利工程的滞蓄和放水。 |
+| 第二节 水资源 | [69／74](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/74.jpg) | 辨认家庭节水调查中含义相反的“有”。 |
+| 第二节 水资源 | [69／74](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/74.jpg) | 用抄表量与计费条件复核家庭节水前后差异。 |
+
+第63页以2022年方案的目标与书中所列首批建成为时点，第65页的京津冀比重取自2020年。第67页依据本页良渚水利工程文字分析洪枯调节。第69页题内使用模拟记录，家庭实际节水效果需另核抄表量、计费时段和生活条件。
