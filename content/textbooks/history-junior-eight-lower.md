@@ -1,6 +1,6 @@
 # 统编版八年级下册历史逐页选练
 
-本册已登记的 106 个知识点对应 110 个选练入口，分布在 88 个不同印刷页。学习页选择历史、初中、八年级、统编版、八年级下册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial)
+本册已登记的 107 个知识点对应 113 个选练入口，分布在 89 个不同印刷页。学习页选择历史、初中、八年级、统编版、八年级下册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial)
 
 第 91 页的维和记录和第 104 页的护航记录分别配题，编年表时要核对两类任务的机构与出处。第 144、145 页的学史方法，可练习以基期解释指数，以及在同年并列材料时保留实际能确认的日期。
 
@@ -155,3 +155,13 @@
 | [第 148 页](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=153) | 用法令和农户记录理解取消农业税及农村公共服务变化 | 附录 · 中国近现代史大事年表（下） |
 
 教材链接按 PDF 文件页定位，比印刷页大 5 页。题目中的模拟记录和数值以各题说明为准。
+
+## 第 3 课的统计表、建设图与出厂照片
+
+第 19 页的表头把国家、年份、人均产量和单位放在一起；第 20 页的线路和工业项目符号各有含义；第 21 页的照片与史事记录了国产汽车下线。三项选练分别判断这三种材料能回答什么问题。
+
+| 印刷页 | 选练任务 |
+| --- | --- |
+| [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/24.jpg) | 分别读出各国人均数据对应的年份 |
+| [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/25.jpg) | 沿图例辨认铁路建设与工业项目分布 |
+| [第 21 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/26.jpg) | 把车辆下线的记录与全年产量分开 |

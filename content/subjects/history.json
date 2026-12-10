@@ -12955,6 +12955,36 @@
             "history.first-five-year-plan-projects-and-industrial-base.q1",
             "history.first-five-year-plan-projects-and-industrial-base.q3"
           ]
+        },
+        {
+          "name": "统编版",
+          "volume": "八年级下册",
+          "band": "初中",
+          "grade": 8,
+          "chapter": "第3课 社会主义制度建立 · 第20页 · 沿图例辨认铁路建设与工业项目分布",
+          "unit": "第3课 社会主义制度建立",
+          "location": "学生书印刷第20页，平台第25图。读地图要求定位主要工业成就及新建铁路、公路，结合图例区分线路和项目。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/25.jpg",
+          "diagnostic_questions": [
+            "history.first-five-year-plan-projects-and-industrial-base.pep8-lower-read-industrial-map",
+            "history.first-five-year-plan-projects-and-industrial-base.q4"
+          ]
+        },
+        {
+          "name": "统编版",
+          "volume": "八年级下册",
+          "band": "初中",
+          "grade": 8,
+          "chapter": "第3课 社会主义制度建立 · 第21页 · 把车辆下线的记录与全年产量分开",
+          "unit": "第3课 社会主义制度建立",
+          "location": "学生书印刷第21页，平台第26图。相关史事结合首批国产汽车出厂及现场照片说明汽车制造取得的阶段性进展。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/26.jpg",
+          "diagnostic_questions": [
+            "history.first-five-year-plan-projects-and-industrial-base.pep8-lower-output-event-and-capacity",
+            "history.first-five-year-plan-projects-and-industrial-base.q3"
+          ]
         }
       ]
     },
@@ -50680,6 +50710,40 @@
           ]
         }
       ]
+    },
+    {
+      "id": "history.compare-industrial-starting-points-using-the-years-in-each-table-heading",
+      "title": "从表头辨明工业起点比较的国家、年代与口径",
+      "subject": "历史",
+      "grade": 8,
+      "band": "初中",
+      "source": "moe-junior-history-2025",
+      "unit": "第一单元 中华人民共和国成立和社会主义制度建立",
+      "section": "第3课 社会主义制度建立",
+      "goal": "能保留各列对应的国家、年份和人均单位，判断异年统计表能支持哪一种历史比较。",
+      "explanation": "表中每一列可能取自不同年份。分别记录国家、统计年份和指标单位，再陈述表内差异。要比较同一年或解释一个国家怎样变化，还需补相应年份的可比材料。",
+      "aliases": [
+        "跨年截面比较",
+        "工业化起点统计表",
+        "历史表格年份"
+      ],
+      "editions": [
+        {
+          "name": "统编版",
+          "volume": "八年级下册",
+          "band": "初中",
+          "grade": 8,
+          "chapter": "第3课 社会主义制度建立 · 第19页 · 分别读出各国人均数据对应的年份",
+          "unit": "第3课 社会主义制度建立",
+          "location": "学生书印刷第19页，平台第24图。表格用中国1952年和印度、美国1950年的人均钢产量、发电量提供参照。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/24.jpg",
+          "diagnostic_questions": [
+            "history.compare-industrial-starting-points-using-the-years-in-each-table-heading.pep8-lower-compare-labeled-years",
+            "history.compare-industrial-starting-points-using-the-years-in-each-table-heading.pep8-lower-choose-comparable-year"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -62214,6 +62278,18 @@
       "unlocks": "history.distinguish-the-earliest-known-print-evidence-from-an-invention-date",
       "strength": "helpful",
       "reason": "先识别这份材料确实在宣传商品，再讨论它对商品宣传史可考年代的意义。"
+    },
+    {
+      "prerequisite": "history.compare-historical-output-totals-and-per-capita-indicators-using-population",
+      "unlocks": "history.compare-industrial-starting-points-using-the-years-in-each-table-heading",
+      "strength": "helpful",
+      "reason": "能辨清人均和总量的口径后，还须核对表头年份，才能准确比较不同地区的工业起点。"
+    },
+    {
+      "prerequisite": "history.compare-industrial-starting-points-using-the-years-in-each-table-heading",
+      "unlocks": "math.elective-estimate-an-economic-time-trend-with-comparable-year-and-price-bases",
+      "strength": "helpful",
+      "reason": "先在历史统计表中识别异年截面的局限，有助于在经济时间序列中核对年份、区间和统计基准。"
     }
   ],
   "questions": [
@@ -142164,6 +142240,66 @@
       "correct": 0,
       "hint": "把材料本身的身份和它在已知材料中的时间排序分开。",
       "feedback": "新发现可以移动最早已知年代，但不会仅凭年代先后改变原铜版的图案、文字及其能证明的当地做法。"
+    },
+    {
+      "id": "history.compare-industrial-starting-points-using-the-years-in-each-table-heading.pep8-lower-compare-labeled-years",
+      "topic": "history.compare-industrial-starting-points-using-the-years-in-each-table-heading",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "展板列出人均钢产量：中国（1952年）2.37千克，印度（1950年）4千克。哪一句与表头相符？",
+      "options": [
+        "1952年两国同时统计，印度人均钢产量为4千克。",
+        "所列年份不同，印度1950年的数值高于中国1952年的数值。",
+        "中国1950年至1952年的人均钢产量由4千克降到2.37千克。"
+      ],
+      "correct": 1,
+      "hint": "沿着每一个数字往上找，看清所属国家和年份。",
+      "feedback": "这张表比较的是两个国家各自所列年份的人均数值。中国1950年和印度1952年的数值都没有列出。"
+    },
+    {
+      "id": "history.compare-industrial-starting-points-using-the-years-in-each-table-heading.pep8-lower-choose-comparable-year",
+      "topic": "history.compare-industrial-starting-points-using-the-years-in-each-table-heading",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "研究小组有甲地1953年、乙地1956年两份人均年发电量资料，想比较两地1956年的情况。再找哪项资料最直接？",
+      "options": [
+        "甲地1956年用同一口径统计的人均年发电量",
+        "乙地1953年的发电厂照片和名称",
+        "甲地1956年新建了多少座工厂"
+      ],
+      "correct": 0,
+      "hint": "先定比较年份，再看指标和单位是否一致。",
+      "feedback": "已有乙地1956年的对应数据。补齐甲地同年同口径的人均数，才可作同年比较。"
+    },
+    {
+      "id": "history.first-five-year-plan-projects-and-industrial-base.pep8-lower-read-industrial-map",
+      "topic": "history.first-five-year-plan-projects-and-industrial-base",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一张“一五”建设成就图分别用线标出新建铁路、用点标出工业项目。要说明“一五”期间交通建设也有进展，应选哪条图上信息？",
+      "options": [
+        "几个工厂集中在东北",
+        "武汉位于长江边",
+        "宝成铁路和鹰厦铁路被标作新建线路"
+      ],
+      "correct": 2,
+      "hint": "看题目要解释哪类建设，再选择对应图例。",
+      "feedback": "新建铁路属于交通设施。工厂的分布能说明工业建设的空间特点，地名本身无法说明新建了什么。"
+    },
+    {
+      "id": "history.first-five-year-plan-projects-and-industrial-base.pep8-lower-output-event-and-capacity",
+      "topic": "history.first-five-year-plan-projects-and-industrial-base",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一张有日期的照片显示，1956年长春第一汽车制造厂的第一辆解放牌载货汽车下线。它直接支持哪项展签？",
+      "options": [
+        "这一年全国使用的汽车都已由国内制造",
+        "到这时，这家工厂已经造出解放牌载货汽车",
+        "照片记录了工厂这一年的汽车总产量"
+      ],
+      "correct": 1,
+      "hint": "先看镜头记录了一次事件，还是一整年的生产。",
+      "feedback": "照片和日期共同证明下线事件。全国汽车来源和工厂全年产量都需要范围更大的记录。"
     }
   ]
 }

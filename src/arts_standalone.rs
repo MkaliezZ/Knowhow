@@ -89,6 +89,7 @@ pub fn check(graph: &Catalog) -> Result<(usize, usize)> {
             module.module
         );
         let original = &graph.sources[source].url;
+        let standard_name = format!("普通高中{}课程标准（2017年版2020年修订）", module.course);
         ensure!(
             module.reference == format!("{original}#page={}", module.printed_pages[0] + 8),
             "incorrect original page for {}",
@@ -109,16 +110,29 @@ pub fn check(graph: &Catalog) -> Result<(usize, usize)> {
                     && !entry.evidence.trim().is_empty(),
                 "missing classroom evidence, source, or link for {id}"
             );
-            let [placement] = topic.editions.as_slice() else {
-                anyhow::bail!("expected one official placement for {id}");
-            };
-            let question_ids = graph.questions_for(id);
+            let mut standard_entries = topic.editions.iter().filter(|e| e.name == standard_name);
+            let placement = standard_entries
+                .next()
+                .ok_or_else(|| anyhow::anyhow!("missing standalone arts standard for {id}"))?;
             ensure!(
-                topic.unit == module.module
+                standard_entries.next().is_none()
+                    && topic.unit == module.module
                     && placement.volume == module.module
+                    && placement.band.as_deref() == Some("高中")
+                    && placement.grade_range == Some([10, 12])
                     && placement.reference.as_deref() == Some(&module.reference)
-                    && question_ids == placement.diagnostic_questions.as_slice()
-                    && question_ids.len() == 2,
+                    && placement.diagnostic_questions
+                        == [format!("{id}.basic"), format!("{id}.transfer")]
+                    && placement
+                        .diagnostic_questions
+                        .iter()
+                        .zip([false, true])
+                        .all(|(question_id, transfer)| graph
+                            .questions
+                            .get(question_id)
+                            .is_some_and(|q| q.topic == id
+                                && !q.preview
+                                && q.transfer == transfer)),
                 "missing module placement or question pair for {id}"
             );
         }
@@ -136,4 +150,37 @@ pub fn check(graph: &Catalog) -> Result<(usize, usize)> {
         "standalone arts topic missing from classroom guide"
     );
     Ok((total_modules, entries.len()))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn textbook_practice_can_share_a_topic_but_cannot_replace_its_standard() {
+        let mut graph = Catalog::embedded().unwrap();
+        let id = "arts.senior-music-separate-repeated-theme-from-changing-timbre";
+        let standard = "普通高中音乐课程标准（2017年版2020年修订）";
+        assert!(graph.topics[id].editions.iter().any(|e| e.name != standard));
+        assert_eq!(check(&graph).unwrap(), (24, 48));
+        let topic = graph.topics.get_mut(id).unwrap();
+        let index = topic
+            .editions
+            .iter()
+            .position(|e| e.name == standard)
+            .unwrap();
+        let original = topic.editions.remove(index);
+        assert!(check(&graph).is_err());
+        graph
+            .topics
+            .get_mut(id)
+            .unwrap()
+            .editions
+            .extend([original.clone(), original]);
+        assert!(check(&graph).is_err());
+        let entries = &mut graph.topics.get_mut(id).unwrap().editions;
+        entries.pop();
+        entries.last_mut().unwrap().diagnostic_questions.reverse();
+        assert!(check(&graph).is_err());
+    }
 }

@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,164 个知识点和发展目标，以及 131,129 道诊断题。33,910 条关系中有 5,231 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,139 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,295 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,108 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,168 个知识点和发展目标，以及 131,208 道诊断题。33,917 条关系中有 5,232 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,140 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,245 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,109 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+四科新增 74 项原页选练。八下历史有 3 项，分别读工业统计的年份、建设分布图和汽车出厂照片。高中信息科技《数据与数据结构》有 16 项，高中艺术《影视与数字媒体艺术实践》有 21 项。沪教体育教师用书《体能全一册》有 34 项，学生练习比较计划、路线和记录，教师在课堂另评动作与体能。 [八下历史](content/textbooks/history-junior-eight-lower.md) · [数据与数据结构](content/textbooks/information-technology-senior.md) · [影视与数字媒体艺术实践](content/textbooks/arts-senior-shanghai-digital-media-practice.md) · [体育教师用书《体能全一册》](content/textbooks/physical-education-five-four-teachers.md)
 
 四册高中教材新增 17 项原页选练。语文选择性必修上册用反例检验论点、辨别必要条件。数学选择性必修第三册第 53 页用停检规则计算拒收概率。沪科技物理必修第三册第 87、89 页可读配电图和能效标识，地理《资源、环境与国家安全》补入环境治理的原页材料。 [语文选择性必修上册](content/textbooks/chinese-senior-pep-selective-upper.md) · [数学选择性必修第三册](content/textbooks/math-senior-pep-a-selective-third-volume.md) · [沪科技物理必修第三册](content/textbooks/physics-senior-shanghai-science-required-third.md) · [地理资源、环境与国家安全](content/textbooks/geography-senior-pep-resource-security.md)
 

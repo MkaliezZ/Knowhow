@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "senior_chinese_page_activities_probability_household_energy_and_geographic_evidence",
+  "latest_verified_batch": "history_years_data_structures_media_arts_and_school_fitness",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -23138,8 +23138,366 @@
       ]
     }
   },
+  "history_years_data_structures_media_arts_and_school_fitness": {
+    "baseline_commit": "75c3c9af79eb703a0a35ed557c8dc41ed7a2b762",
+    "verified_utc": "2026-12-10T06:54:55.520694+00:00",
+    "previous": {
+      "topics": 24164,
+      "questions": 131145,
+      "diagnostic_questions": 131129,
+      "diagnostic_topics": 24100,
+      "links": 33910,
+      "cross_subject_links": 5231,
+      "paired_diagnostic_topics": 22802,
+      "unpaired_diagnostic_topics": 1298
+    },
+    "current": {
+      "topics": 24168,
+      "questions": 131224,
+      "diagnostic_questions": 131208,
+      "diagnostic_topics": 24104,
+      "links": 33917,
+      "cross_subject_links": 5232,
+      "paired_diagnostic_topics": 22856,
+      "unpaired_diagnostic_topics": 1248
+    },
+    "delta": {
+      "topics": 4,
+      "questions": 79,
+      "diagnostic_questions": 79,
+      "diagnostic_topics": 4,
+      "links": 7,
+      "cross_subject_links": 1,
+      "paired_diagnostic_topics": 54,
+      "unpaired_diagnostic_topics": -50
+    },
+    "subjects": {
+      "history": {
+        "activities": 3,
+        "closed_existing": 0,
+        "new_topics": 1,
+        "new_questions": 4,
+        "reused_questions": 2,
+        "new_links": 2,
+        "source_groups": {
+          "pep-grade8-lower": 3
+        }
+      },
+      "it": {
+        "activities": 16,
+        "closed_existing": 15,
+        "new_topics": 0,
+        "new_questions": 15,
+        "reused_questions": 17,
+        "new_links": 2,
+        "source_groups": {
+          "gd-data-structures": 16
+        }
+      },
+      "pe": {
+        "activities": 34,
+        "closed_existing": 24,
+        "new_topics": 0,
+        "new_questions": 34,
+        "reused_questions": 34,
+        "new_links": 0,
+        "source_groups": {
+          "shanghai-fitness-grade3": 5,
+          "shanghai-fitness-grade4": 7,
+          "shanghai-fitness-grade5": 10,
+          "shanghai-fitness-grade7": 3,
+          "shanghai-fitness-grade8": 5,
+          "shanghai-fitness-grade9": 4
+        }
+      },
+      "arts": {
+        "activities": 21,
+        "closed_existing": 11,
+        "new_topics": 3,
+        "new_questions": 26,
+        "reused_questions": 16,
+        "new_links": 3,
+        "source_groups": {
+          "shanghai-animation": 5,
+          "shanghai-computer-music": 4,
+          "shanghai-photography": 7,
+          "shanghai-short-film": 5
+        }
+      }
+    },
+    "independent_activities": 74,
+    "distinct_practice_questions": 148,
+    "separate_printed_pages": 68,
+    "older_topics_first_paired": 50,
+    "book_coverage": [
+      {
+        "volume": "统编版历史八年级下册",
+        "paired": 107,
+        "registered": 107,
+        "guide": "content/textbooks/history-junior-eight-lower.md"
+      },
+      {
+        "volume": "粤教高中信息技术选择性必修1《数据与数据结构》",
+        "paired": 15,
+        "registered": 15,
+        "guide": "content/textbooks/information-technology-senior.md"
+      },
+      {
+        "volume": "沪教高中艺术选择性必修5《影视与数字媒体艺术实践》",
+        "paired": 19,
+        "registered": 25,
+        "guide": "content/textbooks/arts-senior-shanghai-digital-media-practice.md"
+      },
+      {
+        "volume": "沪教五四体育与健康教师用书《体能全一册》",
+        "paired": 34,
+        "registered": 40,
+        "guide": "content/textbooks/physical-education-five-four-teachers.md"
+      }
+    ],
+    "priority_nine": {
+      "topics": 8143,
+      "paired": 8140,
+      "diagnostic_questions": 97314
+    },
+    "other_eight": {
+      "topics": 2457,
+      "paired": 1212,
+      "diagnostic_questions": 6826
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 3,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 253,
+      "信息科技": 161,
+      "体育与健康": 375,
+      "艺术": 413,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 43,
+      "综合实践活动": 0
+    },
+    "completion_scope": "八下历史的国家、年份与人均单位可从原统计表核对。高中信息技术15个在库点均已配齐本册题组。沪教高中艺术25个登记点中19个已配齐。体能教师用书40点中34个有原页题组，空白记录表和教案中的预计负荷分别保留出处，学生实测和作品另收证据。",
+    "verification": {
+      "release_sha256": "bb6e66eeac4c51aa39ec8b1b506c74902fd90c2c7504bb74d82b458149141eeb",
+      "rust_tests": 191,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "canonical_choice_keys_verified": 111521,
+      "historical_editions_preserved": 114314,
+      "material_hashes_verified": true,
+      "changed_standards": {
+        "history": {
+          "rows": 0,
+          "topic_refs": 0,
+          "question_refs": 0,
+          "added_evidence_sources": 0,
+          "complete_source_declarations": true
+        },
+        "it": {
+          "rows": 7,
+          "topic_refs": 0,
+          "question_refs": 15,
+          "added_evidence_sources": 0,
+          "complete_source_declarations": true
+        },
+        "pe": {
+          "rows": 34,
+          "topic_refs": 0,
+          "question_refs": 34,
+          "added_evidence_sources": 0,
+          "complete_source_declarations": true
+        },
+        "arts": {
+          "rows": 0,
+          "topic_refs": 0,
+          "question_refs": 0,
+          "added_evidence_sources": 0,
+          "complete_source_declarations": true
+        }
+      },
+      "students": {
+        "http_requests": 1170,
+        "interrupted": 74,
+        "edges": 7,
+        "activities": 74,
+        "correct_grades": 296,
+        "incorrect_grades_with_feedback": 148,
+        "completed_corrected_retries": 74,
+        "resumed_after_restart": 74,
+        "browser_graded": 148,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 74,
+        "browser_history_resumed": 74,
+        "separate_platform_and_direct_url": 74,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 134,
+        "completed_two_answer_sessions": 392,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 98,
+        "distinct_question_pairs": 78,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "older_lessons_browser": {
+        "http_requests": 72,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "old_volume_filters": 251,
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 112
+      },
+      "standalone_arts_evidence": {
+        "modules": 24,
+        "topics": 48,
+        "original_standard_pair_per_topic": true,
+        "textbook_pairs_checked_in_own_edition": true
+      },
+      "history_graph_and_arts_selectors": {
+        "passed": true,
+        "http_requests": 382
+      },
+      "original_lesson_selections": {
+        "history": {
+          "passed": true,
+          "original_entries": 0,
+          "focused_target_topics": 0,
+          "registered_target_pairs": 0,
+          "actual_answers": 0,
+          "http_requests": 1
+        },
+        "it": {
+          "passed": true,
+          "original_entries": 17,
+          "focused_target_topics": 18,
+          "registered_target_pairs": 18,
+          "actual_answers": 72,
+          "http_requests": 162
+        },
+        "arts": {
+          "passed": true,
+          "original_entries": 48,
+          "focused_target_topics": 63,
+          "registered_target_pairs": 63,
+          "actual_answers": 294,
+          "http_requests": 742
+        },
+        "pe": {
+          "passed": true,
+          "original_entries": 19,
+          "focused_target_topics": 61,
+          "registered_target_pairs": 61,
+          "actual_answers": 256,
+          "http_requests": 1220
+        }
+      },
+      "source_groups": [
+        "history/pep-grade8-lower",
+        "it/gd-data-structures",
+        "arts/shanghai-animation",
+        "arts/shanghai-computer-music",
+        "arts/shanghai-photography",
+        "arts/shanghai-short-film",
+        "pe/shanghai-fitness-grade3",
+        "pe/shanghai-fitness-grade4",
+        "pe/shanghai-fitness-grade5",
+        "pe/shanghai-fitness-grade7",
+        "pe/shanghai-fitness-grade8",
+        "pe/shanghai-fitness-grade9"
+      ]
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/history-junior-eight-lower.md",
+      "content/textbooks/information-technology-senior.md",
+      "content/textbooks/arts-senior-shanghai-digital-media-practice.md",
+      "content/textbooks/physical-education-five-four-teachers.md"
+    ],
+    "retained_book_gaps": {
+      "arts": [
+        {
+          "topic": "arts.senior-diagnose-a-note-lifecycle-on-a-digital-track",
+          "title": "用起止事件和乐器响应查数字音乐的延音"
+        },
+        {
+          "topic": "arts.senior-hear-a-local-timing-edit-without-assuming-a-tempo-change",
+          "title": "听辨局部音头调整与全段速度改变"
+        },
+        {
+          "topic": "arts.senior-choose-a-crossfade-for-audio-transition",
+          "title": "用交叉淡化修复剪接断点并保留音乐重音"
+        },
+        {
+          "topic": "arts.senior-control-apparent-speed-using-spacing-between-animation-frames",
+          "title": "用等时帧间距表现二维动画中的加速和收缓"
+        },
+        {
+          "topic": "arts.senior-maintain-or-reestablish-the-screen-direction-axis",
+          "title": "用轴线与过渡镜头维持微电影中人物方向关系"
+        },
+        {
+          "topic": "arts.senior-preserve-ambient-continuity-across-picture-edits",
+          "title": "用环境底声和声画错位点判断剪辑是否仍处于同一空间"
+        }
+      ],
+      "pe": [
+        {
+          "topic": "pe.weigh-routine-evidence-without-inferring-health-from-shape",
+          "title": "用多日饮食与活动记录判断生活习惯"
+        },
+        {
+          "topic": "pe.select-a-flexibility-check-for-the-target-area",
+          "title": "依活动部位选择柔韧性观察"
+        },
+        {
+          "topic": "pe.isolate-course-segments-in-speed-checks",
+          "title": "用分段标记分析直线速度变化"
+        },
+        {
+          "topic": "pe.audit-body-composition-claims-without-student-labeling",
+          "title": "依据健康习惯与可比资料评估身体成分主张"
+        },
+        {
+          "topic": "pe.test-acceleration-and-speed-on-separate-segments",
+          "title": "区分起动加速与较稳定移动时的速度"
+        },
+        {
+          "topic": "pe.record-pulse-under-matched-conditions-in-class",
+          "title": "在可比条件下读运动前后心率"
+        }
+      ]
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科已登记 8,142 个知识点，其中 8,139 个已配同页基础题和迁移题。高中生物还有 3 个待配。其他八门普通学科有 1,295 个待配。继续逐册核对教材中尚未独立登记的知识点、分册入口和课堂实践，小语种后置。",
+    "subject": "九门优先学科已登记 8,143 个知识点，其中 8,140 个已配同页基础题和迁移题。高中生物还有 3 个待配。其他八门普通学科有 1,245 个待配。继续逐册核对教材中尚未独立登记的知识点、分册入口和课堂实践，小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

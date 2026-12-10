@@ -1,5 +1,7 @@
 # 复制给 Windows Codex
 
+四科新增 74 项原页选练。八下历史有 3 项，分别读工业统计的年份、建设分布图和汽车出厂照片。高中信息科技《数据与数据结构》有 16 项，高中艺术《影视与数字媒体艺术实践》有 21 项。沪教体育教师用书《体能全一册》有 34 项，学生练习比较计划、路线和记录，教师在课堂另评动作与体能。 [八下历史](../../content/textbooks/history-junior-eight-lower.md) · [数据与数据结构](../../content/textbooks/information-technology-senior.md) · [影视与数字媒体艺术实践](../../content/textbooks/arts-senior-shanghai-digital-media-practice.md) · [体育教师用书《体能全一册》](../../content/textbooks/physical-education-five-four-teachers.md)
+
 四册高中教材新增 17 项原页选练。语文选择性必修上册用反例检验论点、辨别必要条件。数学选择性必修第三册第 53 页用停检规则计算拒收概率。沪科技物理必修第三册第 87、89 页可读配电图和能效标识，地理《资源、环境与国家安全》补入环境治理的原页材料。 [语文选择性必修上册](../../content/textbooks/chinese-senior-pep-selective-upper.md) · [数学选择性必修第三册](../../content/textbooks/math-senior-pep-a-selective-third-volume.md) · [沪科技物理必修第三册](../../content/textbooks/physics-senior-shanghai-science-required-third.md) · [地理资源、环境与国家安全](../../content/textbooks/geography-senior-pep-resource-security.md)
 
 四上英语新增 15 项选练，本册登记的 56 个知识点均已配齐基础与迁移题。一下语文新增 8 项，可读《静夜思》辨景物与感受。高中《艺术与文化（下册）》新增 20 项，粤教高中体育新增 25 项。艺术创作与运动表现可由教师结合现场观察和学生作品评价。 [四上英语](../../content/textbooks/english-primary-pep-grade4-upper.md) · [一下语文](../../content/textbooks/chinese-primary-pep-grade1-lower.md) · [高中艺术下册](../../content/textbooks/arts-senior-pep-culture-lower-practice.md) · [粤教高中体育](../../content/textbooks/physical-education-senior.md)
@@ -68,7 +70,7 @@
 
 更新逐科统计后，在仓库根目录运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`。它核对 23 个领域的总表、优先九科与其他八科的原页题组，以及语数英各学段的知识点、诊断题和直接关联课标的点数。
 
-九门优先学科登记 8,142 个知识点，其中 8,139 个可从同一原页完成基础题和迁移题。余下 3 个都在高中生物。其余八门普通学科还有 1,295 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,143 个知识点，其中 8,140 个可从同一原页完成基础题和迁移题。余下 3 个都在高中生物。其余八门普通学科还有 1,245 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
 《中外历史纲要（下）》的四个历史材料题组已分别核对教材背景和补充史料。罗塞塔石碑题可从铭文使用的文字和法令年代入手，罗马公民权题可对读敕令与纸草残本的年代，工人状况题可查恩格斯如何结合文献与走访，战后流离失所者题可用档案目录分开登记、迁居和返乡三类证据。四项已接入对应原页。 [大英博物馆展览指南](https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=23) · [吉森大学纸草收藏](https://www.uni-giessen.de/ub/de/ueber-uns/sam/papyri-ostraka-keilschrifttafeln/papyri) · [恩格斯致英国工人](https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch00.htm) · [阿罗尔森档案 DE ITS 3](https://collections.arolsen-archives.org/en/archive/3)
 

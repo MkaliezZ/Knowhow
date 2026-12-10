@@ -41,21 +41,21 @@
 
 ## 可用于知识点筛选的教材定位
 
-126 个高中信息科技知识点均可按教材章节筛选。其中 126 个已有至少一条正文或实践活动定位。共 234 条定位，包括 160 条正文或活动、74 条目录。普通选修国内同册的证据仍为出版社目录；其他国内册次和境外补充读本按实际书名、章节及对应学习阶段列示。
+126 个高中信息科技知识点均可按教材章节筛选。其中 126 个已有至少一条正文或实践活动定位。共 268 条定位，包括 194 条正文或活动、74 条目录。同一页题组可以按具体任务或原课名进入。普通选修国内同册的证据仍为出版社目录；其他国内册次和境外补充读本按实际书名、章节及对应学习阶段列示。
 
 | 模块 | 知识点 | 已有教材定位 | 正文定位 | 目录定位 |
 | --- | ---: | ---: | ---: | ---: |
 | 数据与计算 | 13 | 13 | 13 | 5 |
 | 信息系统与社会 | 13 | 13 | 16 | 10 |
-| 数据与数据结构 | 12 | 12 | 14 | 11 |
+| 数据与数据结构 | 12 | 12 | 39 | 11 |
 | 网络基础 | 15 | 15 | 17 | 8 |
 | 数据管理与分析 | 15 | 15 | 18 | 14 |
 | 人工智能初步 | 8 | 8 | 12 | 3 |
 | 三维设计与创意 | 11 | 11 | 13 | 6 |
 | 开源硬件项目设计 | 10 | 10 | 15 | 7 |
-| 算法初步 | 14 | 14 | 17 | 7 |
+| 算法初步 | 14 | 14 | 26 | 7 |
 | 移动应用设计 | 15 | 15 | 25 | 3 |
-| 合计 | 126 | 126 | 160 | 74 |
+| 合计 | 126 | 126 | 194 | 74 |
 
 | 教材版本或补充读本 | 定位数 |
 | --- | ---: |
@@ -71,6 +71,31 @@
 | 沪科教版普通高中信息技术 | 87 |
 | 浙教版普通高中信息技术 | 4 |
 | 清华大学出版社高中补充读本 | 2 |
-| 粤教版普通高中信息技术 | 81 |
+| 粤教版普通高中信息技术 | 115 |
 
 [逐点教材数据](../subjects/information-technology-senior.json)列有印刷页或在线教材小节。`reference` 定位原页，`reader` 进入整册或课程。未指定单一年级的历史教材和竞赛读本沿用知识点的建议年级筛选。正文条目标明教材直接演示的操作，原创迁移题另给业务条件或数字。
+
+## 粤教版选择性必修 1《数据与数据结构》逐页练习
+
+选择高中、高二、粤教版普通高中信息技术和《选择性必修1 数据与数据结构》。本册已登记的15个知识点均配有同页基础题和迁移题。下列16个活动共用32道不同的题。4个算法知识点的建议年级为高三，也可在高二本册按原课名或活动名练习。
+
+| 印刷页 | 原课 | 学习任务 |
+| --- | --- | --- |
+| [10](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/19.jpg) | 1.1.3 数据的价值和意义 | 判断持续更新的数据怎样支持多项服务 |
+| [13](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/22.jpg) | 1.2.2 分析数据之间的关系 | 从目标查询选取字段并确定记录的先后关系 |
+| [14](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/23.jpg) | 1.2.2 分析数据之间的关系 | 从唯一前驱与多向联系选择树或图 |
+| [21](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/30.jpg) | 1.3.2 数据类型 | 由字段含义确定取值范围和可用操作 |
+| [48](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/57.jpg) | 2.3.3 链表的基本操作 | 在前驱和后继之间插入并检查能否删除 |
+| [51](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/60.jpg) | 2.4.1 数组与链表 | 区分数组腾位和单链表定位的代价 |
+| [57](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/66.jpg) | 本章学业评价 | 按年份归并并保留同键记录 |
+| [57](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/66.jpg) | 本章学业评价 · 情境题 | 核验两个子序列有序以后再合并 |
+| [68](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/77.jpg) | 3.2.2 字符串的基本操作 | 按起点和长度取子串并修改指定位置 |
+| [78](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/87.jpg) | 3.3.3 队列的实现 | 在循环队列中回绕并区分空和满 |
+| [97](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/106.jpg) | 4.2.1 用抽象数据类型表示队列 | 在同一流程中分别追踪队头和栈顶 |
+| [101](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/110.jpg) | 4.3.3 二叉树的抽象数据类型 | 按二叉树约定区分左右孩子与共享节点 |
+| [103](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/112.jpg) | 4.3 用抽象数据类型表示二叉树 | 在中序与后序遍历中确定何时访问根 |
+| [112](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/121.jpg) | 5.1.1 迭代 | 先用两项旧值计算新项，再滚动更新 |
+| [117](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/126.jpg) | 5.2.2 二分查找 | 用闭区间更新二分查找的边界 |
+| [126](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/135.jpg) | 5.3.3 快速排序 | 排除已就位的基准并缩小两个子区间 |
+
+第57页的期刊归并保留同年的两本刊物；练习中另给同键左右段的先后约定，用以判断稳定性。按步骤判断题目结果能检验方法，程序运行及项目成品仍由课堂记录。
