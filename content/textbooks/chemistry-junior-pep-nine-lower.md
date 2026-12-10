@@ -1,6 +1,6 @@
 # 人教版九年级下册化学逐页选练
 
-本册登记的 62 个知识点均有本册原页题组。64 个入口分布在 48 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 70 个知识点均有本册原页题组。按题号去重，72 组基础题与迁移题分布在 54 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。
 
@@ -188,3 +188,18 @@
 | [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/121.jpg) | 用室温溶解性表筛选能区分候选离子的证据 | 结合本页的溶解性、盐，用给定小表查阳离子与阴离子的交叉项，预测哪个组合会沉淀，以及何时备选离子仍难以区分。 |
 
 国家平台书影的文件序号比本册印刷页码大 5。题干单列的数据和场景均按题给条件解释。
+
+## 材料标签、使用条件和能耗记录
+
+第106至111页和附录名词索引新增八项原页活动。合成材料产量采用同一时间和质量口径。练习还可按面料与里料质量合并纤维比例，区分灯具部件和使用时的供能，或沿循环图指出废弃物如何回到生产。光伏和织物计算使用题给练习数据。
+
+| 印刷页 | 选练内容 |
+| --- | --- |
+| [第106页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/111.jpg) | 区分合成材料产量对照、功能替代与环境影响 |
+| [第107页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/112.jpg) | 分别检验复合材料的轻量和抗弯主张 |
+| [第108页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/113.jpg) | 按资源、产品与废弃物的流向归类减废措施 |
+| [第109页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/114.jpg) | 用编号核对塑料树脂，并查当地是否接收 |
+| [第110页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/115.jpg) | 按层重合并服装面料、里料的纤维含量 |
+| [第111页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/116.jpg) | 区分灯具制造材料、定期补给与供能 |
+| [第111页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/116.jpg) | 按同一时段和面积比较光伏发电记录 |
+| [第117页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/122.jpg) | 用化学名词索引回到正文验证用词 |

@@ -2,11 +2,13 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,320 个知识点和发展目标，以及 131,941 道诊断题。34,111 条关系中有 5,246 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,284 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 2 个待配。其余八门普通学科另有 1,155 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,128 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,331 个知识点和发展目标，以及 132,007 道诊断题。34,125 条关系中有 5,249 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,295 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 2 个待配。其余八门普通学科另有 1,139 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,128 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
 
-四科五册新增34项原页选练、65道诊断题。八上数学可判断证明步骤和完全平方的缺项，九年级物理可沿接收链区分选台、恢复信号与播放。两册高中地理分别用油气进口来源图和校园调查辨认统计分母。高中英语选必二第41、44页补齐三项原有分词目标。 [人教八上数学](content/textbooks/math-junior-pep-eight-upper.md) · [人教九全物理](content/textbooks/physics-junior-pep-nine.md) · [人教高中英语选必二](content/textbooks/english-senior-pep-selective.md) · [中图高中地理《区域发展》](content/textbooks/geography-senior-regional-cooperation-and-school-surveys.md) · [人教高中地理《资源、环境与国家安全》](content/textbooks/geography-senior-regional-cooperation-and-school-surveys.md)
+三册九年级教材新增33项原页选练、66道诊断题。浙教九上科学有16个原先缺同页题组的知识点可选练，包括比较溶液鉴别记录和能源统计。统编九下语文可依据报信手势与出场顺序，说清观众比剧中人多知道什么。人教九下化学可用面料、里料各自的质量和百分比计算整件衣服的成分。 [浙教九上科学](content/textbooks/science-zhejiang-grade9-upper-practice.md) · [统编九下语文](content/textbooks/chinese-junior-pep-grade9-lower-2018.md) · [人教九下化学](content/textbooks/chemistry-junior-pep-nine-lower.md)
 
-上一批五册教材新增49项原页选练、98道诊断题。六下语文可读尼尔斯怎样拦鹅，七上数学可用分配律说明负数乘法符号、按给定尺制换算长度，七上历史第二单元可对读铭文、考古材料和历法记录。高中生物必修2第71–74页用九项活动读基因表达与性状资料，六下道德与法治可给文化交流照片写图注，并区分科技展品模型和实际应用的资料。 [统编七上历史](content/textbooks/history-junior.md) · [人教七上数学](content/textbooks/math-junior-pep-seven-upper.md) · [统编六下语文](content/textbooks/chinese-primary-pep-grade6-lower-2019.md) · [人教高中生物必修2](content/textbooks/biology-senior-pep-inheritance.md) · [统编六下道德与法治](content/textbooks/civics-grade6.md)
+上一批四科五册新增34项原页选练、65道诊断题。八上数学可判断证明步骤和完全平方的缺项，九年级物理可沿接收链区分选台、恢复信号与播放。两册高中地理分别用油气进口来源图和校园调查辨认统计分母。高中英语选必二第41、44页补齐三项原有分词目标。 [人教八上数学](content/textbooks/math-junior-pep-eight-upper.md) · [人教九全物理](content/textbooks/physics-junior-pep-nine.md) · [人教高中英语选必二](content/textbooks/english-senior-pep-selective.md) · [中图高中地理《区域发展》](content/textbooks/geography-senior-regional-cooperation-and-school-surveys.md) · [人教高中地理《资源、环境与国家安全》](content/textbooks/geography-senior-regional-cooperation-and-school-surveys.md)
+
+此前五册教材新增49项原页选练、98道诊断题。六下语文可读尼尔斯怎样拦鹅，七上数学可用分配律说明负数乘法符号、按给定尺制换算长度，七上历史第二单元可对读铭文、考古材料和历法记录。高中生物必修2第71–74页用九项活动读基因表达与性状资料，六下道德与法治可给文化交流照片写图注，并区分科技展品模型和实际应用的资料。 [统编七上历史](content/textbooks/history-junior.md) · [人教七上数学](content/textbooks/math-junior-pep-seven-upper.md) · [统编六下语文](content/textbooks/chinese-primary-pep-grade6-lower-2019.md) · [人教高中生物必修2](content/textbooks/biology-senior-pep-inheritance.md) · [统编六下道德与法治](content/textbooks/civics-grade6.md)
 
 此前六科八册可从64个入口选练。按同一本书、同一对题去重，新增58项独立活动，另有6项语文旧题可通过同一印本的旧名称选择。该批新增94道诊断题。苏教四上数学用战国各地的容量表比较同名单位，人教高中英语选必二可听辨短讲如何用一次演示支持观点。两册初中物理按教材图表选练，化学旧课标选修《化学与生活》比较统计范围与回收方法，浙教七下科学据图表和观察记录判断结论。 [统编高中语文必修下册](content/textbooks/chinese-senior-pep-required-lower.md) · [统编六下语文](content/textbooks/chinese-primary-pep-grade6-lower-2019.md) · [人教高中英语选必二](content/textbooks/english-senior-pep-selective.md) · [苏教四上数学](content/textbooks/math-primary-sujiao-four-upper-measures.md) · [人教八下物理（2012年审定）](content/textbooks/physics-junior-pep-eight-lower-2012.md) · [人教九年级全一册物理（2013年审定）](content/textbooks/physics-junior-pep-nine-2013.md) · [人教旧课标选修《化学与生活》](content/textbooks/chemistry-senior-pep-chemistry-and-life.md) · [浙教七下科学](content/textbooks/science-zhejiang-grade7-lower-practice.md)
 
@@ -210,7 +212,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 统编初中语文九年级上册（2024 年审定）核对印刷第 1–160 页。75 个入口覆盖 27 篇编号课文、诗歌朗诵与创作、议论文写作、小说阅读、两部整本书阅读及 8 首课外古诗词，关联第四学段 33 项课标要求、37 个知识点和 150 道独立编写的诊断题。初中已核对五册，共 462 个入口、110 个去重知识点和 924 道诊断题。[九年级上册逐项对照](content/textbooks/chinese-junior-pep-grade9-upper.md)
 
-统编初中语文九年级下册目前可按国家平台在架的 2018 年审定教材选练。已核对印刷第 1–148 页，24 篇编号课文及戏剧、写作、班史和名著导读等共 74 个入口，关联 2025 年修订课标第四学段 30 项要求。148 道题中，124 道为独立新编，24 道与修订九上共用题号。初中六册合计 536 个入口、127 个去重知识点和 1,048 道去重诊断题，其中九下修订本的逐页对照待正式书影。[九年级下册在架版对照](content/textbooks/chinese-junior-pep-grade9-lower-2018.md)
+统编初中语文九年级下册目前可按国家平台在架的 2018 年审定教材选练。已核对印刷第 1–148 页，24 篇编号课文及戏剧、写作、班史和名著导读等共 74 个原栏目，关联 2025 年修订课标第四学段 30 项要求。148 道题中，124 道为独立新编，24 道与修订九上共用题号。初中六册的原教材目录合计 536 个入口、127 个去重知识点和 1,048 道去重诊断题。九下在这些原栏目之外还有 9 项活动与 18 道题。九下修订本的逐页对照待正式书影。[九年级下册在架版对照](content/textbooks/chinese-junior-pep-grade9-lower-2018.md)
 
 普通高中语文 2025 年修订课标的 18 个学习任务群共 62 条编号学习目标与内容，均可按项选练，关联 63 个知识点与 126 道去重题。其中 41 项另用实读、调查、讨论、习作等成果取证。12 段学业质量描述和 10 条课程学习要求也已逐项登记。[高中语文对照与活动](content/practice/chinese-senior-standards.md)
 
