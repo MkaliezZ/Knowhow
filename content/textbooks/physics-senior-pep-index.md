@@ -2,7 +2,7 @@
 
 六册人教版高中物理教材（2017 年版课标）各有一页按音序分栏的术语索引，共 267 条。下表“首见页”沿用原书索引标注，点击页码可直接阅读正文。六份 PDF 的文件页序均为印刷页加 5。正文中的括注提供了 265 条英文。另外两条在表中注明原文情况。
 
-237 条词条已核实对应同册学习目标。225 条在首见页已有定向基础题和迁移题，另 12 条可按同册知识点学习，尚待为首见页配题。其余 30 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
+244 条词条已核实对应同册学习目标。242 条在首见页已有定向基础题和迁移题，另 2 条可按同册知识点学习，尚待为首见页配题。其余 23 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
 
 | 册次 | 原书索引印刷页 | 词条 | 已核同册知识目标 | 首见页已有该点题组 | 已有目标待补首见页题组 | 待确认同册目标 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,8 +11,8 @@
 | 必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) | 51 | 51 | 51 | 0 | 0 |
 | 选择性必修第一册 | [第 121 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126) | 49 | 49 | 49 | 0 | 0 |
 | 选择性必修第二册 | [第 115 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=120) | 28 | 28 | 28 | 0 | 0 |
-| 选择性必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141) | 60 | 30 | 18 | 12 | 30 |
-| **合计** |  | **267** | **237** | **225** | **12** | **30** |
+| 选择性必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141) | 60 | 37 | 35 | 2 | 23 |
+| **合计** |  | **267** | **244** | **242** | **2** | **23** |
 
 短词按原书单列的词形核对。必修第二册列“功率”。必修第三册把“电势能”“电势”“电势差”分别指向第 28、29、31 页。选择性必修第一册分别列“光导纤维”“偏振光”和“激光”。表中保留各自的完整词形。 [必修第二册索引](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111) · [必修第三册索引](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) · [选择性必修第一册索引](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126)
 
@@ -3023,27 +3023,29 @@
 
 索引印刷第 136 页，PDF 第 141 页。 [国家平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2109c25c-2e52-4da3-8ab3-18cbe632ec11&catalogType=tchMaterial&subCatalog=dzjc) · [本册原书索引](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141)
 
+本册 60 条中 35 条已配首见页题组。本次核对前四章 16 个首见页，点开下表的“基础”或“迁移”可查看对应的题目与解析。第 19 页先划定系统再选状态参量，第 33 页用不同尺度的观察联系单晶体和多晶体。
+
 | 术语 | 正文外文 | 首见页 | 同册对应学习目标 | 首见页定向题 |
 | --- | --- | ---: | --- | --- |
 | 半衰期 | half life | [第 111 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=116) | 用连续减半计算未衰变比例，区分总体半衰期与单个核的寿命 | 基础＋迁移 |
 | 比结合能 | specific binding energy | [第 117 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=122) | 待确认同册目标 | — |
 | 表面张力 | surface tension | [第 37 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=42) | 用自由表面趋于减小解释液滴形状和液膜拉力 | 基础＋迁移 |
-| 波粒二象性 | wave-particle duality | [第 77 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=82) | 用单次局部探测与多次统计条纹理解波粒证据并存 | 本页未见该点题组 |
+| 波粒二象性 | wave-particle duality | [第 77 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=82) | 把电磁波和光子证据放回各自的物理问题 | [基础](#e3-q-f80e17babb) · [迁移](#e3-q-b0a3692db1) |
 | 玻意耳定律 | Boyle’s law | [第 24 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=29) | 用稳态读数、回测与空白检查等温压强—体积实验 | 基础＋迁移 |
 | 布朗运动 | Brownian motion | [第 4 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=9) | 从悬浮颗粒轨迹区分布朗运动、分子运动和整体漂移 | 基础＋迁移 |
-| 查理定律 | Charles’ law | [第 27 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=32) | 分别按等压或等容条件读温度比例 | 本页未见该点题组 |
-| 单晶体 | monocrystal | [第 33 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=38) | 结合熔化曲线、材料结构和方向测量区分固体类别 | 本页未见该点题组 |
+| 查理定律 | Charles’ law | [第 27 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=32) | 按定量、定容条件选择压强与绝对温度的比例 | [基础](#e3-q-ace37fc19e) · [迁移](#e3-q-0570d26a60) |
+| 单晶体 | monocrystal | [第 33 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=38) | 由单个晶粒的方向性解释多晶材料的整体测量 | [基础](#e3-q-7fb6721168) · [迁移](#e3-q-b76ee1ff56) |
 | 德布罗意波 | de Broglie wave | [第 92 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=97) | 待确认同册目标 | — |
 | 电磁相互作用 | electromagnetic interaction | [第 115 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=120) | 待确认同册目标 | — |
 | 电子云 | electron cloud | [第 89 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=94) | 待确认同册目标 | — |
 | 定态 | stationary state | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 待确认同册目标 | — |
-| 多晶体 | polycrystal | [第 33 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=38) | 结合熔化曲线、材料结构和方向测量区分固体类别 | 本页未见该点题组 |
+| 多晶体 | polycrystal | [第 33 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=38) | 由单个晶粒的方向性解释多晶材料的整体测量 | [基础](#e3-q-7fb6721168) · [迁移](#e3-q-b76ee1ff56) |
 | 放射性 | radioactivity | [第 101 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=106) | 待确认同册目标 | — |
-| 分子动理论 | molecular kinetic theory | [第 6 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=11) | 待确认同册目标 | — |
+| 分子动理论 | molecular kinetic theory | [第 6 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=11) | 用分子模型说明可见微粒的折线记录 | [基础](#e3-q-40b5ade0d7) · [迁移](#e3-q-ae48972bbb) |
 | 盖-吕萨克定律 | Gay-Lussac’s law | [第 26 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=31) | 分别按等压或等容条件读温度比例 | 基础＋迁移 |
 | 各向同性 | isotropy | [第 32 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=37) | 结合熔化曲线、材料结构和方向测量区分固体类别 | 基础＋迁移 |
 | 各向异性 | anisotropy | [第 32 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=37) | 结合熔化曲线、材料结构和方向测量区分固体类别 | 基础＋迁移 |
-| 光电效应 | photoelectric effect | [第 71 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=76) | 区分入射频率和光强对光电效应的作用 | 本页未见该点题组 |
+| 光电效应 | photoelectric effect | [第 71 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=76) | 从受光锌板的电荷变化辨认光电子 | [基础](#e3-q-5cbc6a5bba) · [迁移](#e3-q-bd4b672ec0) |
 | 核反应 | nuclear reaction | [第 112 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=117) | 待确认同册目标 | — |
 | 核聚变 | nuclear fusion | [第 123 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=128) | 待确认同册目标 | — |
 | 核裂变 | nuclear fission | [第 119 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=124) | 待确认同册目标 | — |
@@ -3054,34 +3056,325 @@
 | 激发态 | excited state | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 待确认同册目标 | — |
 | 结合能 | binding energy | [第 117 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=122) | 待确认同册目标 | — |
 | 截止频率 | cutoff frequency | [第 72 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=77) | 区分入射频率和光强对光电效应的作用 | 基础＋迁移 |
-| 绝热过程 | adiabatic process | [第 47 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=52) | 待确认同册目标 | — |
+| 绝热过程 | adiabatic process | [第 47 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=52) | 比较绝热搅拌与电功怎样改变同一系统 | [基础](#e3-q-bdb339d55e) · [迁移](#e3-q-fad3f82c04) |
 | 开尔文 | kelvin | [第 21 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=26) | 区分摄氏与热力学温度的零点、温差和比值 | 基础＋迁移 |
-| 康普顿效应 | Compton effect | [第 76 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=81) | 待确认同册目标 | — |
+| 康普顿效应 | Compton effect | [第 76 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=81) | 从散射光谱的波长变化比较光子动量 | [基础](#e3-q-0f4993931f) · [迁移](#e3-q-5e1edb9be5) |
 | 扩散 | diffusion | [第 3 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=8) | 用无搅拌对照区分扩散和整体流动 | 基础＋迁移 |
 | 理想气体 | ideal gas | [第 29 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=34) | 把理想气体的两个状态配对，核对固定气量适用范围 | 基础＋迁移 |
 | 链式反应 | chain reaction | [第 120 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=125) | 待确认同册目标 | — |
 | 量子力学 | quantum mechanics | [第 95 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=100) | 待确认同册目标 | — |
 | 毛细现象 | capillarity | [第 38 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=43) | 结合润湿和液面弯曲判断毛细上升或下降 | 基础＋迁移 |
-| 内能 | internal energy | [第 15 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=20) | 区分温度、样品多少和内能总量 | 本页未见该点题组 |
+| 内能 | internal energy | [第 15 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=20) | 分清整体动能、分子热运动动能与分子势能 | [基础](#e3-q-cb0024330e) · [迁移](#e3-q-bffdcd45cf) |
 | 能级 | energy level | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 用固定谱线频率与亮度变化区分能级跃迁和总强度 | 本页未见该点题组 |
-| 平衡态 | equilibrium state | [第 20 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=25) | 待确认同册目标 | — |
+| 平衡态 | equilibrium state | [第 20 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=25) | 用多点多时刻的记录判断平衡态 | [基础](#e3-q-d5292e5ed1) · [迁移](#e3-q-305eef0a19) |
 | 强相互作用 | strong interaction | [第 116 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=121) | 待确认同册目标 | — |
-| 热力学第二定律 | second law of thermodynamics | [第 59 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=64) | 用热机循环区分能量账目与从单一热源取热全变功的限制 | 本页未见该点题组 |
-| 热力学第一定律 | first law of thermodynamics | [第 50 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=55) | 用固定符号逐段核查热力学第一定律的能量收支 | 本页未见该点题组 |
+| 热力学第二定律 | second law of thermodynamics | [第 59 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=64) | 判断传热方向与是否有外界作用 | [基础](#e3-q-a38f78d779) · [迁移](#e3-q-c56c39fba5) |
+| 热力学第一定律 | first law of thermodynamics | [第 50 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=55) | 按进入系统为正核算热与功 | [基础](#e3-q-065d555f2f) · [迁移](#e3-q-71a3b47734) |
 | 热力学温度 | thermodynamic temperature | [第 21 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=26) | 区分摄氏与热力学温度的零点、温差和比值 | 基础＋迁移 |
-| 热力学系统 | thermodynamic system | [第 19 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=24) | 待确认同册目标 | — |
+| 热力学系统 | thermodynamic system | [第 19 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=24) | 划定气样边界并选取描述状态的量 | [基础](#e3-q-2dcf268965) · [迁移](#e3-q-5be96e6fae) |
 | 热平衡 | thermal equilibrium | [第 20 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=25) | 按热接触和读数稳定条件判断温度计代表谁的温度 | 基础＋迁移 |
-| 热运动 | thermal motion | [第 4 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=9) | 用双向穿越的粒子计数区分热运动与扩散净量 | 本页未见该点题组 |
+| 热运动 | thermal motion | [第 4 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=9) | 从温度对照辨认分子热运动的间接证据 | [基础](#e3-q-80b24fd15d) · [迁移](#e3-q-859e199c11) |
 | 弱相互作用 | weak interaction | [第 116 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=121) | 待确认同册目标 | — |
 | 衰变 | decay | [第 108 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=113) | 用连续减半计算未衰变比例，区分总体半衰期与单个核的寿命 | 本页未见该点题组 |
 | 同位素 | isotope | [第 105 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=110) | 待确认同册目标 | — |
-| 统计规律 | statistical regularity | [第 10 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=15) | 待确认同册目标 | — |
-| 温标 | thermometric scale | [第 21 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=26) | 区分摄氏与热力学温度的零点、温差和比值 | 基础＋迁移 |
+| 统计规律 | statistical regularity | [第 10 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=15) | 用重复分槽记录区分统计规律和单次结果 | [基础](#e3-q-d1f19e0234) · [迁移](#e3-q-5d53c5a344) |
+| 温标 | thermometric scale | [第 21 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=26) | 为热胀液柱选择测温性质和刻度标定 | [基础](#e3-q-8bd063307e) · [迁移](#e3-q-1370c017ee) |
 | 温度 | temperature | [第 20 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=25) | 按热接触和读数稳定条件判断温度计代表谁的温度 | 基础＋迁移 |
 | 物质波 | matter wave | [第 92 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=97) | 待确认同册目标 | — |
-| 逸出功 | work function | [第 73 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=78) | 用光子能量扣除逸出功，判断光电子最大动能及阈值 | 本页未见该点题组 |
+| 逸出功 | work function | [第 73 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=78) | 用表列逸出功比较电子离开金属的最低能量 | [基础](#e3-q-58dc190b5d) · [迁移](#e3-q-6c53c32d4f) |
 | 阴极射线 | cathode ray | [第 78 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=83) | 待确认同册目标 | — |
 | 质量亏损 | mass deficit | [第 118 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=123) | 待确认同册目标 | — |
 | 质子 | proton | [第 104 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=109) | 待确认同册目标 | — |
 | 中子 | neutron | [第 104 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=109) | 待确认同册目标 | — |
-| 状态参量 | state parameter | [第 19 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=24) | 待确认同册目标 | — |
+| 状态参量 | state parameter | [第 19 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=24) | 划定气样边界并选取描述状态的量 | [基础](#e3-q-2dcf268965) · [迁移](#e3-q-5be96e6fae) |
+
+### 选择性必修第三册热学与光学首见页题目
+
+按教材页序排列。每页均有基础题和迁移题。
+
+<a id="e3-q-80b24fd15d"></a>
+<details>
+<summary>第 4 页 · 基础 · 显微镜拍到悬在液体中的小颗粒在原处附近不规则走动。拍下的是液体分子本身的轨迹吗？</summary>
+
+<p>A. 是，只要出现无规则运动就肯定直接看到全部液体分子<br>B. 一般不是，拍到的是受到分子撞击的悬浮颗粒<br>C. 是，轨迹上的每个点都等于一个溶剂分子的位置</p>
+<p>答案 B。可见粒子的运动能间接反映分子的作用，但不等于直接观测分子走过的路径。</p>
+<p>题号 <code>physics.distinguish-brownian-particle-motion-from-directly-observing-molecules-and-drift.q1</code></p>
+</details>
+
+<a id="e3-q-859e199c11"></a>
+<details>
+<summary>第 4 页 · 迁移 · 两份静置的水分别处于不同的稳定温度。相机在相同时间间隔内记录同样大小的悬浮微粒，较暖水样中的无规则位移通常更明显。哪项结论有依据？</summary>
+
+<p>A. 图像给出了每个水分子在两次拍摄间的完整轨迹<br>B. 这一差别间接反映较暖水样的分子热运动更剧烈<br>C. 冷热水中的所有微粒都沿同一条直线运动</p>
+<p>答案 B。微粒受到来自不同方向的分子撞击。排除整体流动、粒径和取样间隔差异后，布朗运动的变化可作为热运动随温度改变的间接证据。</p>
+<p>题号 <code>physics.distinguish-brownian-particle-motion-from-directly-observing-molecules-and-drift.index-s3-4-c3cd7-transfer</code></p>
+</details>
+
+<a id="e3-q-40b5ade0d7"></a>
+<details>
+<summary>第 6 页 · 基础 · 要用分子动理论解释热现象，一份模型说明应包含哪组三项？</summary>
+
+<p>A. 物体由可见颗粒组成，颗粒间没有相互作用，只有加热才运动<br>B. 大量分子组成物体，分子一直做无规则运动，分子之间有相互作用<br>C. 物体由大量分子组成，每个分子在每一时刻都沿同一方向以同一速率运动</p>
+<p>答案 B。分子动理论把这三个方面作为出发点。个别分子的运动具有偶然性，不能由整体表现给每个分子指定同一速度。</p>
+<p>题号 <code>physics.test-molecular-kinetic-assumptions-against-particle-observations.index-s3-6-509ec-basic</code></p>
+</details>
+
+<a id="e3-q-ae48972bbb"></a>
+<details>
+<summary>第 6 页 · 迁移 · 小组每隔1秒记下水中悬浮粉末的位置，用直线连成折线。学生认为两次记录之间水分子按这条直线运动。哪项修改最准确？</summary>
+
+<p>A. 记录点属于粉末，连线只连起采样位置，不能由此复原水分子的轨迹<br>B. 把直线画得更细，就得到了水分子的实际路径<br>C. 只需增加一个采样点，就能确定所有水分子在一秒内的轨迹</p>
+<p>答案 A。点标记的是悬浮颗粒的位置，间歇记录不能给出颗粒在两点间的完整路径，更不能当作水分子的直接轨迹。</p>
+<p>题号 <code>physics.test-molecular-kinetic-assumptions-against-particle-observations.index-s3-6-509ec-transfer</code></p>
+</details>
+
+<a id="e3-q-d1f19e0234"></a>
+<details>
+<summary>第 10 页 · 基础 · 固定伽尔顿板后连续投下许多小球，重复三轮都得到中间的几格较多、边格较少。能据此准确预告下一颗球落哪一格吗？</summary>
+
+<p>A. 下一颗必落在上一轮数量最多的槽<br>B. 三轮整体规律相似，说明三轮所有小球的位置一一相同<br>C. 只能说整体有分布规律，下一颗球仍可能落入不同的槽</p>
+<p>答案 C。统计规律描述许多随机事件的总体表现。中间槽较常见，不会把单个随机结果变成必然。</p>
+<p>题号 <code>physics.distinguish-single-random-outcomes-from-reproducible-ensemble-distributions.index-s3-10-791da-basic</code></p>
+</details>
+
+<a id="e3-q-5d53c5a344"></a>
+<details>
+<summary>第 10 页 · 迁移 · 甲、乙各将100颗球投入同一块板。按左、中、右三个区域合计，记录为19、61、20和23、58、19。哪项能从两轮数据得到？</summary>
+
+<p>A. 两轮中区都较多，具体计数可有波动<br>B. 两轮计数不同，说明不存在任何分布规律<br>C. 乙轮左边比甲轮多4颗，所以下一轮左边将恰好多4颗</p>
+<p>答案 A。两组各有超过一半落在中区，左右区都较少。有限样本计数会波动，这两轮没有给出固定增量或单球的必然结果。</p>
+<p>题号 <code>physics.distinguish-single-random-outcomes-from-reproducible-ensemble-distributions.index-s3-10-791da-transfer</code></p>
+</details>
+
+<a id="e3-q-cb0024330e"></a>
+<details>
+<summary>第 15 页 · 基础 · 同一密闭样品保持温度与物态不变，被小车载着在平直路上匀速通过。能否仅凭车速增大推断样品内能增大？</summary>
+
+<p>A. 能，任何物体整体动得快，分子温度必高<br>B. 能，整个物体质量会因平移而变大<br>C. 不能，整体平动动能与粒子内部热运动不同</p>
+<p>答案 C。整体动能可以与另一参照系的速度变化有关。给定内部状态未变，外部平移本身不意味着内能增大。</p>
+<p>题号 <code>physics.separate-average-particle-motion-from-total-internal-energy.q2</code></p>
+</details>
+
+<a id="e3-q-bffdcd45cf"></a>
+<details>
+<summary>第 15 页 · 迁移 · 对同一团物质的模型，甲、乙两状态的分子热运动动能总和相同。资料还给出乙的分子势能总和比甲大2 J。乙的内能相对甲怎样变化？</summary>
+
+<p>A. 相同，因为只要热运动动能总和相同，内能就一定相同<br>B. 小2 J，因为内能等于热运动动能减分子势能<br>C. 大2 J，因为内能还包括分子势能</p>
+<p>答案 C。内能是全部分子热运动动能和分子势能的总和。动能这一项相同，势能总和多2 J，内能就多2 J。</p>
+<p>题号 <code>physics.separate-average-particle-motion-from-total-internal-energy.index-s3-15-0b030-transfer</code></p>
+</details>
+
+<a id="e3-q-2dcf268965"></a>
+<details>
+<summary>第 19 页 · 基础 · 要研究容器中一团密闭气体所占空间的变化，哪组“系统与状态参量”选得恰当？</summary>
+
+<p>A. 这团气体是系统，它实际占据的体积是状态参量<br>B. 容器外的加热器是这团气体的系统，加热器的长度就是气体体积<br>C. 只要是房间里的器材，它们的总外形体积都等于气体体积</p>
+<p>答案 A。研究的是气体本身；描述其空间范围，应记录气样占据的体积。</p>
+<p>题号 <code>physics.select-a-thermodynamic-system-and-its-macroscopic-state-variables.index-s3-19-34ec9-basic</code></p>
+</details>
+
+<a id="e3-q-5be96e6fae"></a>
+<details>
+<summary>第 19 页 · 迁移 · 容器用挡板分为A、B两室。初始只研究A室气体，表中有A室体积、B室体积、整只容器容积三列。挡板尚未打开，哪列可直接填在所选系统的V栏？</summary>
+
+<p>A. 两室体积之和，因为同一个容器只能有一个热力学系统<br>B. A室气体实际占据的体积<br>C. B室体积，因为状态参量必须由系统之外的物体给出</p>
+<p>答案 B。对象是A室气体，状态参量须描述它。整只容器容积也包含B室，不能直接替代该气样的体积。</p>
+<p>题号 <code>physics.select-a-thermodynamic-system-and-its-macroscopic-state-variables.index-s3-19-34ec9-transfer</code></p>
+</details>
+
+<a id="e3-q-d5292e5ed1"></a>
+<details>
+<summary>第 20 页 · 基础 · 隔绝外界影响的容器中，甲探头已连续三次显示同一温度，乙探头的读数仍逐次升高。此时可把全系统记作平衡态吗？</summary>
+
+<p>A. 不能，至少一处的状态参量仍随时间改变<br>B. 可以，任一探头连续三次同温就足够<br>C. 可以，只要外界不再给容器加热便已达到平衡态</p>
+<p>答案 A。乙处温度还在改变，已经提供了系统未达到平衡态的证据。</p>
+<p>题号 <code>physics.test-thermodynamic-equilibrium-against-multiple-state-readings-over-time.index-s3-20-05a93-basic</code></p>
+</details>
+
+<a id="e3-q-305eef0a19"></a>
+<details>
+<summary>第 20 页 · 迁移 · 同学只抄下密闭箱左右两侧同一时刻相等的温度，就在报告中认定箱内气体处于平衡态。哪条补充记录最能检验这项判断？</summary>
+
+<p>A. 在没有外界扰动的后续时段，跟踪各处的温度和压强等状态参量是否持续稳定<br>B. 换用更醒目的颜色重新描一遍该时刻的两条温度记录<br>C. 只登记箱体的出厂批号，省去后续测量</p>
+<p>答案 A。平衡态要求宏观状态参量不再随时间改变。连续且覆盖相关位置与参量的观测，才能检验该判断。</p>
+<p>题号 <code>physics.test-thermodynamic-equilibrium-against-multiple-state-readings-over-time.index-s3-20-05a93-transfer</code></p>
+</details>
+
+<a id="e3-q-8bd063307e"></a>
+<details>
+<summary>第 21 页 · 基础 · 普通液体温度计放在暖水里，液柱由短变长。哪项主要机制合适？</summary>
+
+<p>A. 感温液体受热膨胀，细管中的液柱向上移动<br>B. 温度计凭空吸进杯中的水才上升<br>C. 玻璃刻度温标自动按尺寸数倍拉长<br>D. 本来装在管中的液体全变成空气</p>
+<p>答案 A。被加热的感温液体通常膨胀，狭长细管使小的体积变化较易通过高度读出。</p>
+<p>题号 <code>physics.explain-a-liquid-in-glass-thermometer-reading-by-thermal-expansion-and-calibration.q1</code></p>
+</details>
+
+<a id="e3-q-1370c017ee"></a>
+<details>
+<summary>第 21 页 · 迁移 · 新装的温度变化演示器只有一根未标度细管。要把某处的高度写成摄氏温度，至少还需什么？</summary>
+
+<p>A. 将液柱的毫米数直接写成摄氏度<br>B. 在任何高度只画出同一温度数字<br>C. 用已知温度条件建立液柱高度与温度的对应关系<br>D. 记录细管外壳颜色以决定温标</p>
+<p>答案 C。未标定时高度只能做相对变化的线索。需与已知温度对应后，刻度的数字才有意义。</p>
+<p>题号 <code>physics.explain-a-liquid-in-glass-thermometer-reading-by-thermal-expansion-and-calibration.q3</code></p>
+</details>
+
+<a id="e3-q-ace37fc19e"></a>
+<details>
+<summary>第 27 页 · 基础 · 封闭的刚性低压仿真容器内，理想气样由 300 K 升到 330 K。什么量可按 T 的比例变？</summary>
+
+<p>A. 体积，末值为初值 1.1 倍<br>B. 压强，末值为初值 1.1 倍<br>C. 压强固定，气量自动减少</p>
+<p>答案 B。体积保持且气量不变，p/T 保持。温度乘 1.1，压力也乘 1.1。</p>
+<p>题号 <code>physics.apply-constant-pressure-and-constant-volume-relations-only-with-kelvin-and-a-fixed-sample.q1</code></p>
+</details>
+
+<a id="e3-q-0570d26a60"></a>
+<details>
+<summary>第 27 页 · 迁移 · 加热资料只写了温度，却没写容器是否刚性、活塞是否移动。能选定 p/T 恒定关系吗？</summary>
+
+<p>A. 能，任何加热都必是等容<br>B. 能，温度一变所有物体的压强就不变<br>C. 不能，先核对体积与气量是否保持</p>
+<p>答案 C。等容关系需要定量且体积不变。仅知加热不足判断位移和边界。</p>
+<p>题号 <code>physics.apply-constant-pressure-and-constant-volume-relations-only-with-kelvin-and-a-fixed-sample.q3</code></p>
+</details>
+
+<a id="e3-q-7fb6721168"></a>
+<details>
+<summary>第 33 页 · 基础 · 一个宏观固体的几个方向导热值相近。可以由此直接证明其内部没有晶粒吗？</summary>
+
+<p>A. 不能，多晶晶粒取向较随机时整体可近似各向同性<br>B. 能，各向同性必排除任何有序结构<br>C. 能，方向有无差异只取决于外观颜色</p>
+<p>答案 A。相近的宏观响应可由很多取向的晶粒平均形成，并不等价于非晶。</p>
+<p>题号 <code>physics.use-structure-and-melting-and-directional-evidence-to-classify-solids.q2</code></p>
+</details>
+
+<a id="e3-q-b76ee1ff56"></a>
+<details>
+<summary>第 33 页 · 迁移 · 同一块单晶沿两条已知方向测相同性质，尺寸、温度和仪器口径匹配，结果持续不同。可支持什么？</summary>
+
+<p>A. 样品一定两边来自完全不同的化学元素<br>B. 任何晶体的所有性质在每个方向都必不同<br>C. 该性质在此样品具有方向依赖</p>
+<p>答案 C。受控方向对照支持各向异性，但不能无条件推广到所有性质。</p>
+<p>题号 <code>physics.use-structure-and-melting-and-directional-evidence-to-classify-solids.q3</code></p>
+</details>
+
+<a id="e3-q-bdb339d55e"></a>
+<details>
+<summary>第 47 页 · 基础 · 理想绝热容器装液体，外部机构搅动后液体温度升高。在选定边界没有温差换热的前提下，输入如何记？</summary>
+
+<p>A. 由外界对系统做功输入能量<br>B. 只要测得升温就必须有外界传入热量<br>C. 输入为零，因为绝热可禁止全部能量传递</p>
+<p>答案 A。绝热不禁止机械功。搅拌等作用能把机械能转入液体内部。</p>
+<p>题号 <code>physics.separate-work-heat-and-internal-energy-within-a-specified-thermodynamic-system.q1</code></p>
+</details>
+
+<a id="e3-q-fad3f82c04"></a>
+<details>
+<summary>第 47 页 · 迁移 · 把液体和内部的电阻丝或搅拌叶片都算入所研究的系统，边界隔热。两次从相同初态出发，一次外部电路输入电功，另一次由轴输入机械功，最后达到相同状态。依据焦耳实验，可以怎样比较？</summary>
+
+<p>A. 电阻丝发热，说明一定有热量从系统边界外穿入<br>B. 在上述条件下，两次外界输入的功相等<br>C. 轴做的功必较大，因为只有轴在运动</p>
+<p>答案 B。系统内部产生的热效应不等于热量穿过外边界。绝热时改变同一系统到同一终态，所需外功与具体做功方式无关。</p>
+<p>题号 <code>physics.separate-work-heat-and-internal-energy-within-a-specified-thermodynamic-system.index-s3-47-f91e9-transfer</code></p>
+</details>
+
+<a id="e3-q-065d555f2f"></a>
+<details>
+<summary>第 50 页 · 基础 · 设系统吸热和外界对系统做功为正。一段中系统吸热 160 J，并对外作功 100 J。不计其他能量变化，内能改变多少焦？</summary>
+
+<p>答案 60 焦。ΔU＝160−100＝+60 J。</p>
+<p>题号 <code>physics.combine-heat-and-work-with-a-consistent-sign-convention-in-a-multistep-process.q1</code></p>
+</details>
+
+<a id="e3-q-71a3b47734"></a>
+<details>
+<summary>第 50 页 · 迁移 · 两阶段先给系统入热 50 J 而无功，之后向外放热 10 J 并由外界给它做功 20 J。全程 ΔU 是多少？</summary>
+
+<p>A. +20 J<br>B. +80 J<br>C. +60 J</p>
+<p>答案 C。两段依次为 +50 J 和 −10＋20＝+10 J，合计 +60 J。</p>
+<p>题号 <code>physics.combine-heat-and-work-with-a-consistent-sign-convention-in-a-multistep-process.q4</code></p>
+</details>
+
+<a id="e3-q-a38f78d779"></a>
+<details>
+<summary>第 59 页 · 基础 · 一杯热水放在较冷房间自然降温。达到同温后，模型宣称房间热量会自发全回到原来一杯水。如何评价？</summary>
+
+<p>A. 能量守恒允许核算转移量，但自发传热方向并不支持这种完整反演<br>B. 只要总能量账户不变，就必然自然逆向恢复<br>C. 只要选择零温为约定，室温会自动变成负值</p>
+<p>答案 A。同温后没有使热自发集中回杯中的原温差，宏观传热有方向性。</p>
+<p>题号 <code>physics.distinguish-total-energy-conservation-from-the-direction-and-usefulness-of-heat-transfer.q2</code></p>
+</details>
+
+<a id="e3-q-c56c39fba5"></a>
+<details>
+<summary>第 59 页 · 迁移 · 两个温度不同的金属块只彼此接触，外界不作功也不参与换热。某记录称冷块少了5 J、热块多了5 J。若说这5 J是从冷块自发传给热块的，怎样核查？</summary>
+
+<p>A. 只要一方少5 J、另一方多5 J，任何传热方向都可自发发生<br>B. 记录违反守恒，因为两块的能量不可能一增一减<br>C. 能量增减总和为零，但所称的自发传热方向不符合热力学第二定律</p>
+<p>答案 C。两项变化在总量上相抵，但无其他作用时热量自发从高温流向低温。从冷块向热块传热须考查是否另有外界作用。</p>
+<p>题号 <code>physics.distinguish-total-energy-conservation-from-the-direction-and-usefulness-of-heat-transfer.index-s3-59-005b7-transfer</code></p>
+</details>
+
+<a id="e3-q-5cbc6a5bba"></a>
+<details>
+<summary>第 71 页 · 基础 · 一块带负电的锌板连着验电器。按教材演示，用紫外光照射后指针张角变小。与该观察相符的是哪项？</summary>
+
+<p>A. 锌板持续得到电子，所以负电量减少<br>B. 光把部分金属原子核带走了，逸出的是正电荷<br>C. 部分电子从锌板表面逸出，原有负电量减少</p>
+<p>答案 C。电子带负电。带负电的锌板失去部分电子，原有负电量减少，验电器张角可以减小。</p>
+<p>题号 <code>physics.infer-electron-emission-from-the-sign-and-change-of-a-light-exposed-metal-charge.index-s3-71-fb76f-basic</code></p>
+</details>
+
+<a id="e3-q-bd4b672ec0"></a>
+<details>
+<summary>第 71 页 · 迁移 · 甲组用同一块预先带负电的锌板记录两次等长时段，遮光时张角基本不变，照紫外光时明显变小。乙组说这两次读数已经量出光电子离开表面的最大速度。哪项评议有依据？</summary>
+
+<p>A. 对照支持照光后金属负电减少，张角记录本身没有给出逸出电子的速度<br>B. 张角变小的度数就是逸出电子每秒前进的米数<br>C. 只要照光前后张角不同，就能据此求每个光子的能量</p>
+<p>答案 A。验电器记录的是带电情况，结合已知初始电性可判断负电减少。题中没有测量电子的速度或动能。</p>
+<p>题号 <code>physics.infer-electron-emission-from-the-sign-and-change-of-a-light-exposed-metal-charge.index-s3-71-fb76f-transfer</code></p>
+</details>
+
+<a id="e3-q-58dc190b5d"></a>
+<details>
+<summary>第 73 页 · 基础 · 某金属的逸出功为3.20 eV。这里的3.20 eV表示什么？</summary>
+
+<p>A. 所有逸出电子都具有相同的3.20 eV动能<br>B. 电子脱离这种金属所需外界做功的最小值<br>C. 每秒必有3.20个电子离开金属</p>
+<p>答案 B。逸出功描述克服金属表面阻碍所需的最低能量；它并非电子的个数或逸出后的动能。</p>
+<p>题号 <code>physics.calculate-photoelectron-maximum-kinetic-energy-from-photon-energy-and-work-function.index-s3-73-4eff8-basic</code></p>
+</details>
+
+<a id="e3-q-6c53c32d4f"></a>
+<details>
+<summary>第 73 页 · 迁移 · 给出的逸出功为钾2.25 eV、钠2.29 eV。若两种金属表面各有一个电子可一次获得2.27 eV，仅比较逸出所需的最低能量，哪项成立？</summary>
+
+<p>A. 钾的门槛已达到，钠的还差0.02 eV<br>B. 两种都达到，因为2.27 eV介于两数之间<br>C. 只有钠达到，因为它的逸出功较大</p>
+<p>答案 A。2.27大于2.25，却小于2.29。比较只判定能量门槛，不能由此确定逸出电子的个数。</p>
+<p>题号 <code>physics.calculate-photoelectron-maximum-kinetic-energy-from-photon-energy-and-work-function.index-s3-73-4eff8-transfer</code></p>
+</details>
+
+<a id="e3-q-0f4993931f"></a>
+<details>
+<summary>第 76 页 · 基础 · 单一波长的X射线入射，测量散射辐射的波长。哪一份观测记录含有教材所说的康普顿效应的特征？</summary>
+
+<p>A. 除原波长成分外，还出现波长比入射波长更长的成分<br>B. 只测到光束改变传播方向，未比较其波长<br>C. 只记录到不同方向的强度变化，没有波长资料</p>
+<p>答案 A。仅有方向或强度变化可以说明散射。原波长之外还出现长波长成分，才给出了题中所要区分的证据。</p>
+<p>题号 <code>physics.interpret-a-longer-scattered-wavelength-as-photon-momentum-transfer.index-s3-76-92050-basic</code></p>
+</details>
+
+<a id="e3-q-5e1edb9be5"></a>
+<details>
+<summary>第 76 页 · 迁移 · 某个被散射的光子测得波长是入射时的1.25倍。按p＝h/λ比较动量的大小，散射后约是原来的多少？</summary>
+
+<p>A. 1.25倍<br>B. 0.80倍<br>C. 0.25倍</p>
+<p>答案 B。动量比为1/1.25＝0.80。这个光子的动量大小变小，与碰撞中向电子转移动量相符。</p>
+<p>题号 <code>physics.interpret-a-longer-scattered-wavelength-as-photon-momentum-transfer.index-s3-76-92050-transfer</code></p>
+</details>
+
+<a id="e3-q-f80e17babb"></a>
+<details>
+<summary>第 77 页 · 基础 · 教材并列介绍光的电磁波描述和光子的能量、动量。光电效应和康普顿效应在这段比较中主要提供哪一方面的证据？</summary>
+
+<p>A. 光在任何现象中只是一群经典小球<br>B. 电磁波描述可以独立说明所有光电子实验结果<br>C. 光与物质交换能量和动量时会显示粒子性</p>
+<p>答案 C。这两种效应促使人们用具有能量和动量的光子解释观测，同时光也表现波动性。</p>
+<p>题号 <code>physics.reconcile-localized-quantum-detections-with-a-reproducible-interference-pattern.index-s3-77-b7234-basic</code></p>
+</details>
+
+<a id="e3-q-b0a3692db1"></a>
+<details>
+<summary>第 77 页 · 迁移 · 展板甲写“光作为电磁波可描述波动现象”；乙写“单个光子与电子交换能量或动量”。有同学建议删去甲，理由是乙得到了光电与散射实验支持。怎样评议？</summary>
+
+<p>A. 应删去甲，因为支持光子的任何证据都会自动使波动观测失效<br>B. 两项都应删去，因为同一种光不能用于不同类型的实验<br>C. 应保留两项，因为光子证据补充了对光的认识，并不会取消已有的波动证据</p>
+<p>答案 C。波粒二象性要求解释两类表现；用光子说明能量、动量交换，并不等于把光当作经典小球或否定其波动性。</p>
+<p>题号 <code>physics.reconcile-localized-quantum-detections-with-a-reproducible-interference-pattern.index-s3-77-b7234-transfer</code></p>
+</details>

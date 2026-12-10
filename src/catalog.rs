@@ -3414,14 +3414,14 @@ mod tests {
                         && !entry.diagnostic_questions.is_empty()
                 }) {
                     let unit = entry.unit.as_deref().unwrap();
-                    let lesson: usize = unit
-                        .strip_prefix('第')
-                        .unwrap()
-                        .split_once('课')
-                        .unwrap()
-                        .0
-                        .parse()
-                        .unwrap();
+                    let lesson = [Some(unit), entry.chapter.as_deref()]
+                        .into_iter()
+                        .flatten()
+                        .find_map(|label| {
+                            let (number, _) = label.strip_prefix('第')?.split_once('课')?;
+                            number.parse::<usize>().ok()
+                        })
+                        .unwrap_or_else(|| panic!("{volume} {unit} 缺少编号课名"));
                     assert!(lessons.contains(&lesson), "{volume} {unit}");
                     let reference = entry.reference.as_deref().unwrap();
                     let anchor = if let Some((source, page)) = reference.split_once("#page=") {

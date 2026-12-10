@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "physics_chemistry_pe_and_ai_page_practice",
+  "latest_verified_batch": "biology_records_thermal_physics_primary_civics_and_structure_design",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -21584,8 +21584,325 @@
       "content/textbooks/information-technology-ai-guide.md"
     ]
   },
+  "biology_records_thermal_physics_primary_civics_and_structure_design": {
+    "recorded_on": "2026-12-09",
+    "title": "高中生物农业与食品资料、物理选必三热学与光学、小学道德与法治和技术设计结构单元",
+    "baseline_commit": "d45413b2f77212a7c7c75144d6959b64e751cf8f",
+    "catalog": {
+      "topics": 24144,
+      "questions": 130850,
+      "diagnostic_questions": 130834,
+      "diagnostic_topics": 24080,
+      "links": 33882,
+      "cross_subject_links": 5231,
+      "paired_diagnostic_topics": 22649,
+      "unpaired_diagnostic_topics": 1431
+    },
+    "changes": {
+      "topics": 8,
+      "questions": 67,
+      "diagnostic_questions": 67,
+      "diagnostic_topics": 8,
+      "links": 10,
+      "cross_subject_links": 0,
+      "paired_diagnostic_topics": 16,
+      "unpaired_diagnostic_topics": -8
+    },
+    "activities": 43,
+    "distinct_practice_questions": 86,
+    "unique_grade_selectors": 43,
+    "older_topics_first_paired": 8,
+    "subject_changes": {
+      "physics": {
+        "activities": 16,
+        "distinct_target_topics": 16,
+        "closed_existing": 0,
+        "new_topics": 6,
+        "new_questions": 20,
+        "reused_questions": 12,
+        "distinct_questions": 32,
+        "new_links": 6,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "e3": 16
+        },
+        "verified_source_files": 1,
+        "book_scopes_replayed": 129,
+        "original_book_scopes_preserved": 113,
+        "source_roles": {
+          "正式教材": 16
+        }
+      },
+      "biology": {
+        "activities": 6,
+        "distinct_target_topics": 2,
+        "closed_existing": 2,
+        "new_topics": 0,
+        "new_questions": 12,
+        "reused_questions": 0,
+        "distinct_questions": 12,
+        "new_links": 0,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "holstein": 1,
+          "iets": 1,
+          "maize": 1,
+          "quail": 1,
+          "usda": 1,
+          "yogurt": 1
+        },
+        "verified_source_files": 6,
+        "book_scopes_replayed": 12,
+        "original_book_scopes_preserved": 0,
+        "source_roles": {
+          "农业行业协会登记图例": 1,
+          "农业统计报告": 1,
+          "研究机构标准物质目录的认证值表": 1,
+          "法定登记原文中的食品配料清单": 1,
+          "会议论文中的登记资料统计": 1,
+          "历史食品标准成分表": 1
+        }
+      },
+      "civics": {
+        "activities": 6,
+        "distinct_target_topics": 5,
+        "closed_existing": 0,
+        "new_topics": 0,
+        "new_questions": 7,
+        "reused_questions": 5,
+        "distinct_questions": 12,
+        "new_links": 0,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "grade5-lower": 3,
+          "grade6-lower": 3
+        },
+        "verified_source_files": 2,
+        "book_scopes_replayed": 72,
+        "original_book_scopes_preserved": 66,
+        "source_roles": {
+          "正式教材": 6
+        }
+      },
+      "technology": {
+        "activities": 15,
+        "distinct_target_topics": 8,
+        "closed_existing": 6,
+        "new_topics": 2,
+        "new_questions": 28,
+        "reused_questions": 2,
+        "distinct_questions": 30,
+        "new_links": 4,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "pep-design2-structure": 15
+        },
+        "verified_source_files": 15,
+        "book_scopes_replayed": 32,
+        "original_book_scopes_preserved": 7,
+        "source_roles": {
+          "正式教材": 15
+        }
+      }
+    },
+    "priority_nine": {
+      "topics": 8133,
+      "diagnostic_questions": 97190,
+      "with_page_reference": 8131,
+      "with_page_anchored_practice": 8130
+    },
+    "other_eight": {
+      "topics": 2443,
+      "diagnostic_questions": 6576,
+      "with_page_reference": 2055,
+      "with_page_anchored_practice": 1015
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 3,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 291,
+      "信息科技": 176,
+      "体育与健康": 444,
+      "艺术": 464,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 53,
+      "综合实践活动": 0
+    },
+    "source_and_classroom_notes": {
+      "生物": "6组外部原页活动覆盖2个原有知识点。年度胚胎总数、登记的个体及其产量记录使用不同分母。食品成分、配料来源及认证数值分别按其原始字段判读。三项高中生物目标仍待同页题对。",
+      "物理": "选择性必修第三册的60个术语中35个已有首见页定向练习。六册共267词，242个已配至首见页，2个确认同册目标但首见页尚缺题组，23个仍待确认同册目标。",
+      "道德与法治": "五下与六下各3项，从6个原课名进入。六下原有3个本册题组缺口与五下2个已补齐。五下第91页为服务岗位提供证据，公共卫生公告读解还需有可核查的通知原页。",
+      "技术与工程": "人教版技术与设计2的第一章4节、11个编号小节及章末评价有15项具体练习。样机制作、加载试验和实物改进由教师在课堂取证。课标映射依据2020年修订版。"
+    },
+    "verification": {
+      "binary_sha256": "79e6b94192669cbd81cd0291a4daa72d8a3ffef8a9d746d70d3f00f32c704c8d",
+      "rust_tests": 189,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "material_hashes_verified": true,
+      "changed_standards": {
+        "physics": {
+          "rows": 6,
+          "topic_refs": 7,
+          "question_refs": 20
+        },
+        "biology": {
+          "rows": 3,
+          "topic_refs": 5,
+          "question_refs": 12
+        },
+        "civics": {
+          "rows": 5,
+          "topic_refs": 0,
+          "question_refs": 6
+        },
+        "technology": {
+          "rows": 7,
+          "topic_refs": 2,
+          "question_refs": 30
+        }
+      },
+      "students": {
+        "http_requests": 709,
+        "interrupted": 43,
+        "edges": 10,
+        "activities": 43,
+        "correct_grades": 172,
+        "incorrect_grades_with_feedback": 86,
+        "completed_corrected_retries": 43,
+        "resumed_after_restart": 43,
+        "browser_graded": 86,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 43,
+        "browser_history_resumed": 43,
+        "separate_platform_and_direct_url": 37,
+        "sole_direct_url": 6
+      },
+      "regressions": {
+        "http_requests": 69,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 112,
+        "completed_two_answer_sessions": 292,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 73,
+        "distinct_question_pairs": 51,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "original_lessons": {
+        "civics": {
+          "passed": true,
+          "original_entries": 6,
+          "focused_target_topics": 6,
+          "registered_target_pairs": 6,
+          "actual_answers": 46,
+          "http_requests": 77
+        },
+        "technology": {
+          "passed": true,
+          "original_entries": 13,
+          "focused_target_topics": 16,
+          "registered_target_pairs": 16,
+          "actual_answers": 64,
+          "http_requests": 216
+        },
+        "legacy_it_pe": {
+          "passed": true,
+          "original_entries": 48,
+          "focused_target_topics": 84,
+          "registered_target_pairs": 89,
+          "actual_answers": 378,
+          "http_requests": 943
+        }
+      },
+      "physics_previous_selections": 108,
+      "original_chemistry_candidates": {
+        "previous": 7,
+        "observed": 11,
+        "preserved": true
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 112
+      },
+      "previously_registered_volume_filters_preserved": 186,
+      "existing_edition_records_preserved": 113698,
+      "civics_two_online_pdfs_match_reviewed_files": true,
+      "prior_volumes": {
+        "baseline": "d45413b",
+        "preserved": true,
+        "old_filters": 186
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/standards/biology.md",
+      "content/textbooks/physics-senior-pep-select-third.md",
+      "content/textbooks/physics-senior-pep-index.md",
+      "content/textbooks/civics-grade5.md",
+      "content/textbooks/civics-grade6.md",
+      "content/textbooks/technology-engineering-pep-design-2.md"
+    ],
+    "next_reviewed_books": [
+      {
+        "subject": "艺术",
+        "edition": "人教版高中艺术",
+        "volume": "必修2 艺术与文化（上册）",
+        "existing_topics_missing_here": 27,
+        "also_missing_globally": 26,
+        "candidate_printed": 56,
+        "candidate_reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2a568732-9ba0-4b24-aa8b-1fa76418c8f2.t/zh-CN/1787291656925/transcode/image/63.jpg"
+      },
+      {
+        "subject": "体育与健康",
+        "edition": "华东师大版体育与健康（2026）",
+        "volume": "九年级全一册",
+        "existing_topics_missing_here": 26,
+        "also_missing_globally": 23,
+        "candidate_printed": 44,
+        "candidate_reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/13382452-80d9-4376-a7ee-d799113c0ba3.t/zh-CN/1787731619238/transcode/image/49.jpg"
+      },
+      {
+        "subject": "科学",
+        "edition": "浙江教育出版社《科学》（2022年版课程标准修订教材）",
+        "volume": "科学八年级下册",
+        "existing_topics_missing_here": 32,
+        "also_missing_globally": 30,
+        "candidate_printed": 97,
+        "candidate_reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3ab11e4b-e3eb-400f-997d-a21acfd15d40.t/zh-CN/1772437433096/transcode/image/104.jpg"
+      }
+    ]
+  },
   "next_focus": {
-    "subject": "九门优先学科登记 8,127 个知识点，其中 8,122 个可从同一原页完成基础题和迁移题。余下 5 个都在高中生物。其余八门普通学科还有 1,434 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
+    "subject": "九门优先学科登记 8,133 个知识点，其中 8,130 个可从同一原页完成基础题和迁移题。余下 3 个都在高中生物。其余八门普通学科还有 1,428 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
