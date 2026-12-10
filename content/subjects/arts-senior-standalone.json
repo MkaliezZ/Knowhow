@@ -485,6 +485,42 @@
             "arts.senior-music-distinguish-unison-from-part-overlap.basic",
             "arts.senior-music-distinguish-unison-from-part-overlap.transfer"
           ]
+        },
+        {
+          "name": "人教版高中艺术",
+          "volume": "选择性必修2 音乐情境表演",
+          "band": "高中",
+          "grade_range": [
+            10,
+            12
+          ],
+          "unit": "乡音乡情",
+          "chapter": "时代心声 · 第20页 · 给同一主题安排齐唱、独唱或分声部演唱",
+          "location": "印刷第20页（国家平台第27图）。以《金蛇狂舞》片段为材料，本页请学生试用齐唱、独唱、重唱、合唱等形式，比较热烈的音乐情绪如何表现。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/47cca428-80f3-4a7f-a0b1-bccacf0b1744.t/zh-CN/1787291656057/transcode/image/27.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=47cca428-80f3-4a7f-a0b1-bccacf0b1744&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "arts.senior-music-distinguish-unison-from-part-overlap.pep-ms-20-basic",
+            "arts.senior-music-distinguish-unison-from-part-overlap.pep-ms-20-transfer"
+          ]
+        },
+        {
+          "name": "人教版高中艺术",
+          "volume": "选择性必修2 音乐情境表演",
+          "band": "高中",
+          "grade_range": [
+            10,
+            12
+          ],
+          "unit": "乡音乡情",
+          "chapter": "时代心声",
+          "location": "印刷第20页（国家平台第27图）。以《金蛇狂舞》片段为材料，本页请学生试用齐唱、独唱、重唱、合唱等形式，比较热烈的音乐情绪如何表现。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/47cca428-80f3-4a7f-a0b1-bccacf0b1744.t/zh-CN/1787291656057/transcode/image/27.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=47cca428-80f3-4a7f-a0b1-bccacf0b1744&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "arts.senior-music-distinguish-unison-from-part-overlap.pep-ms-20-basic",
+            "arts.senior-music-distinguish-unison-from-part-overlap.pep-ms-20-transfer"
+          ]
         }
       ]
     },
@@ -4083,6 +4119,36 @@
       "transfer": true,
       "hint": "成品相似时还需要查哪些上游材料？",
       "feedback": "原镜头和处理记录能区分拍摄时已存在的色光与后来引入的色偏；单看红色成品不足以判断成因。"
+    },
+    {
+      "id": "arts.senior-music-distinguish-unison-from-part-overlap.pep-ms-20-basic",
+      "topic": "arts.senior-music-distinguish-unison-from-part-overlap",
+      "type": "choice",
+      "prompt": "第20页给同一段主题列出多种演唱方案。第一版十人同唱一条旋律；第二版同样十人，但五人保持旋律，另五人同时唱不同的答句。哪项比较有谱面依据？",
+      "options": [
+        "两版都一定是齐唱，因为总人数相同",
+        "第二版一定是轮唱，因为第二条旋律与第一条内容不同",
+        "第一版是齐唱；第二版出现可分别追踪的同时声部"
+      ],
+      "correct": 2,
+      "transfer": false,
+      "hint": "区分有多少人和同一时刻有多少条独立的旋律。",
+      "feedback": "同唱一条旋律可以有许多人。有另一条可辨的同时声部，织体便发生了变化。"
+    },
+    {
+      "id": "arts.senior-music-distinguish-unison-from-part-overlap.pep-ms-20-transfer",
+      "topic": "arts.senior-music-distinguish-unison-from-part-overlap",
+      "type": "choice",
+      "prompt": "要验证学生确实听到第二声部，而不是因合唱总体更响才说“更丰富”，哪种对照安排更有说明力？",
+      "options": [
+        "把双声部版总音量加倍，并换成另一个曲子",
+        "用相近播放音量放同一小节的齐唱版和双声部版，让听者指出两个声部同时出现的位置",
+        "只统计每组人数，再把人数多的一组称作复调"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "控制曲目、位置和整体音量后再比较声部。",
+      "feedback": "复听同一小节并标出同时可辨的两条线，才能把听觉判断同声部安排对应。"
     }
   ]
 }

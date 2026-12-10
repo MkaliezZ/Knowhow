@@ -2,7 +2,7 @@
 
 孙有中主编，外语教学与研究出版社出版。国家中小学智慧教育平台于 2026 年 3 月上架六三学制修订本，平台标记为根据 2022 年版课程标准修订。章节能力在本库按现行义教英语课标登记。正文六个单元从印刷第 2 页开始，附录从第 98 页开始。国家平台图号为印刷页加五。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=80a9d47b-a6c9-36c5-cd53-ba5ac343f971&catalogType=tchMaterial&subCatalog=tchMaterial) · [范围和顺序前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/5.jpg) · [后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/6.jpg?original=1)
 
-本册有 140 处正文与附录活动栏目，书后另有 445 处词项和动词练习及 287 处 A–Z 入口。全册关联 98 个知识点和 957 道唯一诊断题。首批配音共 24 段。
+本册有 140 处正文与附录活动栏目，书后另有 445 处词项和动词练习及 287 处 A–Z 入口。加入下列六个独立选练后，全册共有 878 个不同的单元／栏目选项、99 个知识点、969 道唯一诊断题和 32 段不同的配套录音。
 
 筛选英语、七年级、外研版初中英语（新教材）、七年级下册，即可选择单元或表内栏目。每栏都能练基础与迁移。成篇写作、真实对话和项目作品保留学生自己的过程记录。
 
@@ -190,3 +190,18 @@
 ## 原页核对范围
 
 第二单元体育视频项目以第 33 页的展示活动定位。第五单元语法用第 72 页的应用活动和第 127–129 页附录核对。国家平台第 49、121、148、154 页的图像地址返回 403，使用点读宝的公开页图补齐。比对了两处的封面，以及印刷第 48、50、120、122、147、149、152、153、155 页的内容、版式和页码。 [第 49 页](https://www.ai2book.com/diandu/book/45689?p=110372) · [第 121 页](https://www.ai2book.com/diandu/book/45689?p=110739) · [第 148 页](https://www.ai2book.com/diandu/book/45689?p=110777) · [第 154 页](https://www.ai2book.com/diandu/book/45689?p=110783) [录音脚本和来源](../audio/AUDIO-SOURCES.md#外研版初中英语七年级下册诊断录音)
+
+## 听调查、比较说话人和核对过去时
+
+六个独立练习覆盖六页。第10、11、42页各有两段原创录音，供学生先听，再换情境作答。保留原栏目选择，并可按下面的名称选择单项。
+
+| 印刷页 | 栏目中的选练 | 学生依据 |
+| --- | --- | --- |
+| [7](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/12.jpg) | 按叙述时间选规则与不规则过去式 | 练习6–7把动作放回上下文，要求在现在的习惯与已经结束的事件间转换。 |
+| [10](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/15.jpg) | 听调查分清做法、数据和结论 | 调查记录有 Instructions、Results 和 Conclusion 三栏，要求根据听到的步骤与数字解释本组答案。 |
+| [11](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/16.jpg) | 听同一件意外带来的两种反应 | 两名学生面对同一件误车事件有不同感受；听讲座记各人的例证，再说明自己如何看待一次不顺利的事。 |
+| [42](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/47.jpg?original=1) | 听异议并把两方意见写回正确栏 | 同一份餐食分别列两位说话人的意见；学习框要求留意见解不同时的提示语。 |
+| [43](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/48.jpg?original=1) | 用更正标记修复自己说错的一项事实 | Learning to learn 要求用 actually 或 in fact 引出事实修正；对话活动练习用正确事实回应。 |
+| [121](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45689/pages/page_121_pid_110739/page.jpg?v=1789708896) | 把同一过去动作改为疑问或否定 | 语法附录对比陈述与否定句，并给出用 did 提问的两个句子；实义动词在 did 后回到原形。 |
+
+第121页采用公开点读页中显示的原图。第148页分类词汇与第154、156页动词形式表仍可查阅；单个词项保留原有练习。本次听力与问答均为原创，学生的真实讨论和口头表达由课堂记录。

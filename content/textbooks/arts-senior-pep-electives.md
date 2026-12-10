@@ -58,7 +58,7 @@
 
 ## 选择性必修2 音乐情境表演
 
-本册主编林群。全书 98 个电子页，16 个编号课次关联 22 个知识点和 44 道诊断题。[国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=47cca428-80f3-4a7f-a0b1-bccacf0b1744&catalogType=tchMaterial&subCatalog=dzjc) · [印本目录](https://media.keben.app/f034b9ad1ea3b7f84999256d707d639facbf73b65131ba2851735f8eb2a59afc.pdf#page=6)
+本册主编林群。全书 98 个电子页，首轮16个编号课次关联22个知识点和44道诊断题。现有25个登记点，其中24个可从本册同一页进入基础和迁移选练，另有1个待补。26项活动中可试听原创乐句。[本册逐页活动与排练证据](arts-senior-pep-musical-scenarios.md)。[国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=47cca428-80f3-4a7f-a0b1-bccacf0b1744&catalogType=tchMaterial&subCatalog=dzjc) · [印本目录](https://media.keben.app/f034b9ad1ea3b7f84999256d707d639facbf73b65131ba2851735f8eb2a59afc.pdf#page=6)
 
 课堂取证可留下一段带排练标记的录音或演出片段，听学生解释怎样依据同伴的声部和乐句作出调整。
 

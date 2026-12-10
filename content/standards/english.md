@@ -1,5 +1,7 @@
 # 英语课标和教材的逐项核对
 
+外研七年级下册新增6项学生可选活动，其中3页配6段原创录音。学生能听调查的做法和结论、听人物怎样回应挫折、核对餐食安排被纠正的部分，还能从原页练习过去时及表达订正。人教PEP六下试教项目的7个候选目前保留出版社配套来源，新版学生书后续页仍待核对。[外研七下活动与来源](../textbooks/english-junior-fltrp-grade7-lower.md) · [人教PEP六下材料范围](../textbooks/english-primary-pep-grade6-lower.md)
+
 人教 PEP 三上、三下、四下和五下新增 47 项同页题组。三上已覆盖本册全部 45 个在库知识点。三下用鸡蛋、钟面与电话号码辨别数字的作用，读票面行号、座号的目标留待相符的原页。 [三上英语](../textbooks/english-primary-pep-grade3-upper.md) · [三下英语](../textbooks/english-primary-pep-grade3-lower.md) · [四下英语](../textbooks/english-primary-pep-grade4-lower.md) · [五下英语](../textbooks/english-primary-pep-grade5-lower.md)
 
 | 人教 PEP 分册 | 本次选练活动 | 已配本册原页题组／本册在库点 | 本册仍待配 |

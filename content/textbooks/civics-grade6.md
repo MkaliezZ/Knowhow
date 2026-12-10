@@ -46,3 +46,17 @@
 - 区分前方与后方的志愿服务记录。[第5课 应对自然灾害，印刷第 43 页](https://jks-ai.bdfz.net/pdf/4c7f4f5d-ff5a-47db-98be-92d38009172a#page=46)
 - 在遗迹导览方案中兼顾讲述和保护。[第6课 探访古代文明，印刷第 49 页](https://jks-ai.bdfz.net/pdf/4c7f4f5d-ff5a-47db-98be-92d38009172a#page=52)
 - 为国际公共服务记录写出合乎年代的图注。[第10课 我们爱和平，印刷第 80 页](https://jks-ai.bdfz.net/pdf/4c7f4f5d-ff5a-47db-98be-92d38009172a#page=83)
+
+## 六年级上册教材页内选练
+
+按页选择下表任务，可直接进入对应的一道基础题和一道迁移题。
+
+| 印刷页 | 所属课次 | 任务 |
+| --- | --- | --- |
+| [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/45.jpg) | 第8课 专门法律来保护 | 把儿童保护的工作目标与进展材料分开读 |
+| [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/57.jpg) | 第10课 用好法律 维护权利 | 用共享场地约定照顾不同使用者 |
+| [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/60.jpg) | 第10课 用好法律 维护权利 | 向可信任的大人说清需要的帮助 |
+| [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/60.jpg) | 第10课 用好法律 维护权利 | 把商品争议说成可核实的请求 |
+| [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/61.jpg) | 第10课 用好法律 维护权利 | 按亲眼所见写清证言的范围 |
+
+本册现有 16／18 个登记知识点可从同一原页完成题组。第 28 页是公民义务分类活动，第 40 页是保护规划的目标清单；按参与记录核查合作、在被要求保密时选择求助仍需更贴合这两项能力的本册材料。

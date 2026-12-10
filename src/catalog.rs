@@ -450,6 +450,18 @@ pub struct SubjectCoverage {
     pub with_page_anchored_practice: usize,
 }
 
+#[derive(Default, Serialize)]
+pub struct VolumeCoverage<'a> {
+    subject: &'a str,
+    edition: &'a str,
+    volume: &'a str,
+    registered_topics: usize,
+    observation_only: usize,
+    with_page_reference: usize,
+    with_page_anchored_practice: usize,
+    missing_practice_topic_ids: Vec<&'a str>,
+}
+
 pub fn normalize(text: &str) -> String {
     text.nfkc()
         .flat_map(char::to_lowercase)
@@ -1399,6 +1411,45 @@ impl Catalog {
             .filter(|edge| visible.contains(edge.unlocks.as_str()))
             .collect();
         (topics, connections)
+    }
+
+    pub fn volume_coverage(&self, subject: Option<&str>) -> Vec<VolumeCoverage<'_>> {
+        let mut volumes = BTreeMap::new();
+        for topic in self.topics.values() {
+            if subject.is_some_and(|name| name != topic.subject) {
+                continue;
+            }
+            // A topic can occur in several chapters or at several review grades in one volume.
+            let mut placements = BTreeMap::new();
+            for entry in &topic.editions {
+                let key = (entry.name.as_str(), entry.volume.as_str());
+                let (has_page, has_practice) = placements.entry(key).or_insert((false, false));
+                if entry.has_page_reference() {
+                    *has_page = true;
+                    *has_practice |= !entry.diagnostic_questions.is_empty();
+                }
+            }
+            for ((edition, volume), (has_page, has_practice)) in placements {
+                let subject = topic.subject.as_str();
+                let counts = volumes
+                    .entry((subject, edition, volume))
+                    .or_insert_with(|| VolumeCoverage {
+                        subject,
+                        edition,
+                        volume,
+                        ..VolumeCoverage::default()
+                    });
+                counts.registered_topics += 1;
+                counts.with_page_reference += usize::from(has_page);
+                counts.with_page_anchored_practice += usize::from(has_practice);
+                if topic.is_observation_only() {
+                    counts.observation_only += 1;
+                } else if !has_practice {
+                    counts.missing_practice_topic_ids.push(&topic.id);
+                }
+            }
+        }
+        volumes.into_values().collect()
     }
 
     pub fn coverage(&self) -> Coverage {
@@ -3466,7 +3517,12 @@ mod tests {
                         "{volume} {unit} 印刷第 {printed} 页"
                     );
                     assert_eq!(entry.grade, Some(grade));
-                    assert!(entry.location.contains(&format!("印刷第 {printed} 页")));
+                    let location: String = entry.location.split_whitespace().collect();
+                    assert!(
+                        location.contains(&format!("印刷第{printed}页")),
+                        "{volume} {unit} 页码说明与原图不符：{}",
+                        entry.location
+                    );
                     let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
                         panic!("{volume} {unit} 缺少基础题或迁移题");
                     };
@@ -3569,6 +3625,15 @@ mod tests {
         assert_eq!(physics.with_page_anchored_practice, 0);
 
         activity.reference = Some("https://example.org/book.pdf#page=9".into());
+        let mut other_edition = activity.clone();
+        other_edition.name = "再版本".into();
+        other_edition.diagnostic_questions.clear();
+        graph
+            .topics
+            .get_mut(id)
+            .unwrap()
+            .editions
+            .push(other_edition);
         graph
             .topics
             .get_mut(id)
@@ -3581,6 +3646,22 @@ mod tests {
             graph.coverage().subject_coverage["物理"].with_page_anchored_practice,
             1
         );
+        let rows = graph.volume_coverage(Some("物理"));
+        assert_eq!(rows.len(), 3);
+        assert!(
+            rows.iter()
+                .all(|r| r.registered_topics == 1 && r.with_page_reference == 1)
+        );
+        for row in rows {
+            if row.edition == "再版本" {
+                assert_eq!(row.with_page_anchored_practice, 0);
+                assert_eq!(row.missing_practice_topic_ids, [id]);
+            } else {
+                assert_eq!(row.with_page_anchored_practice, 1);
+                assert!(row.missing_practice_topic_ids.is_empty());
+            }
+        }
+        assert!(graph.volume_coverage(Some("数学")).is_empty());
     }
 
     #[test]

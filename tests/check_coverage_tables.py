@@ -51,6 +51,19 @@ def check_subject_totals(lines, report):
     check_counts({"合计": [cell.strip("*") for cell in total]}, {"合计": sums})
 
 
+def check_volume_table(lines, executable):
+    volumes = json.loads(subprocess.check_output(
+        [str(executable.resolve()), "coverage", "--by-volume"], cwd=ROOT
+    ))
+    expected = {}
+    for label in PRIORITY + OTHER:
+        subject = "思想政治" if label == "高中思想政治" else label
+        rows = [volume for volume in volumes if volume["subject"] == subject]
+        gaps = [len(row["missing_practice_topic_ids"]) for row in rows]
+        expected[label] = [len(rows), sum(count > 0 for count in gaps), sum(gaps)]
+    check_counts(table(lines, "| 学科 | 已登记版本与册次组合 |"), expected)
+
+
 def main(executable):
     report = json.loads(subprocess.check_output(
         [str(executable.resolve()), "coverage", "--enforce"], cwd=ROOT
@@ -58,6 +71,7 @@ def main(executable):
     coverage = report["subject_coverage"]
     lines = (ROOT / "content/standards/STATUS.md").read_text(encoding="utf-8").splitlines()
     check_subject_totals(lines, report)
+    check_volume_table(lines, executable)
     priority = {}
     for name in PRIORITY:
         counts = coverage[name]
@@ -105,7 +119,7 @@ def main(executable):
                        len(direct), coverage[name]["topics"]])
         values = [value for cell in stages[name] for value in cell.split("／")]
         check_counts({name: values}, {name: counts})
-    print("全科总表、九科与其他八科覆盖统计、语数英学段与课标题证均与当前数据一致。")
+    print("全科总表、十七科分册缺口、九科与其他八科覆盖统计、语数英学段与课标题证均与当前数据一致。")
 
 
 if __name__ == "__main__":

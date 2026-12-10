@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,168 个知识点和发展目标，以及 131,208 道诊断题。33,917 条关系中有 5,232 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,140 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,245 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,109 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,177 个知识点和发展目标，以及 131,271 道诊断题。33,929 条关系中有 5,233 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,144 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,221 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,109 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+四科新增 56 项原页选练。外研七下英语有 6 项，三处听力活动配有 6 段原创录音。四上、六上道德与法治有 9 项。苏教五上科学有 15 项，学生从实测条件和记录判断力与运动。高中艺术《音乐情境表演》有 26 项，可比较旋律、声部、唱词和舞台行动。 [外研七下英语](content/textbooks/english-junior-fltrp-grade7-lower.md) · [四上道德与法治](content/textbooks/civics-grade4.md) · [六上道德与法治](content/textbooks/civics-grade6.md) · [苏教五上科学](content/textbooks/science-sujiao-grade5-upper-practice.md) · [高中艺术《音乐情境表演》](content/textbooks/arts-senior-pep-musical-scenarios.md)
 
 四科新增 74 项原页选练。八下历史有 3 项，分别读工业统计的年份、建设分布图和汽车出厂照片。高中信息科技《数据与数据结构》有 16 项，高中艺术《影视与数字媒体艺术实践》有 21 项。沪教体育教师用书《体能全一册》有 34 项，学生练习比较计划、路线和记录，教师在课堂另评动作与体能。 [八下历史](content/textbooks/history-junior-eight-lower.md) · [数据与数据结构](content/textbooks/information-technology-senior.md) · [影视与数字媒体艺术实践](content/textbooks/arts-senior-shanghai-digital-media-practice.md) · [体育教师用书《体能全一册》](content/textbooks/physical-education-five-four-teachers.md)
 
@@ -286,7 +288,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 外研版初中英语七年级上册按国家平台 2026 年上架的六三学制修订本登记 145 处栏目。Starter、六个单元及附录可逐栏练基础题与迁移题，正文和附录活动关联 98 道唯一诊断题，含 50 道原创题、24 段配音。书后 331 个词项均可单独练基础题和迁移题，关联 655 道唯一诊断题，其中 266 道为原创。 [外研版七上逐页对照](content/textbooks/english-junior-fltrp-grade7-upper.md)
 
-外研版初中英语七年级下册登记 140 处教材栏目，另有 339 个词汇及专名入口、287 个 A–Z 入口、106 个不规则动词入口。全册关联 98 个知识点和 957 道唯一诊断题。公开页图经封面和相邻页比对后补入第 49、121、148、154 页。 [外研版七下逐页对照](content/textbooks/english-junior-fltrp-grade7-lower.md)
+外研版初中英语七年级下册登记 140 处教材栏目，另有 339 个词汇及专名入口、287 个 A–Z 入口、106 个不规则动词入口。新增6项独立选练后，全册关联99个知识点、969道唯一诊断题及32段原创录音。公开页图经封面和相邻页比对后补入第 49、121、148、154 页。 [外研版七下逐页对照](content/textbooks/english-junior-fltrp-grade7-lower.md)
 
 外研版初中英语八年级上册按国家平台 2026 年度六三学制教材登记 155 处栏目，含六个单元和书后附录，覆盖自我认识、人际关系、发明、数字生活、规则和灾害。新增 12 个知识点、76 道原创题和 24 段配音。附录 335 个单元词项、51 个专名及文化用词、106 个不规则动词均可单独做基础题和迁移题。不规则动词关联 212 道题，其中 7 道独立新编。全册关联 101 个知识点和 1,048 道唯一诊断题。 [外研版八上逐页对照](content/textbooks/english-junior-fltrp-grade8-upper.md)
 
@@ -385,12 +387,15 @@ Windows Codex 接手可从仓库根目录读取交接包，内含 Windows 运行
 ```sh
 cargo run --release --locked -- check
 cargo run --release --locked -- coverage --enforce
+cargo run --release --locked -- coverage --by-volume 数学
 cargo run --release --locked -- serve knowhow.sqlite 8799
 ```
 
 `coverage --enforce` 同时检查原有 11 科的规模门槛和全库的孤立知识点。任一学科有知识点缺少关系时，命令返回失败，完整 ID 列在 JSON 的 `isolated_topic_ids` 中。
 
 核对逐页出处时，在命令输出或 `GET /api/coverage` 的 `subject_coverage` 中选择学科。每科的 `with_edition` 是有版本记录的知识点数，`with_page_reference` 是其中能定位到具体页的知识点数。同一知识点有多个页码仍只计一次。用 `topics - with_page_reference` 可算出该科在库知识点还缺多少逐页出处。
+
+`coverage --by-volume` 按库中登记的学科、版本和册次列出结果，可在命令末尾加学科名。每册的 `registered_topics` 按知识点去重，`with_page_anchored_practice` 统计在该册同一原页记录上配有基础与迁移题的点。`missing_practice_topic_ids` 列出本册仍待配题的知识点，课堂观察目标另计入 `observation_only`。课标和配套资料按各自登记名称列出。同一知识点可关联多册，各册合计会重复计数。尚未录入的教材内容仍需对照原书核查。
 
 打开 `http://127.0.0.1:8799/` 使用学习界面。`GET /api/coverage` 给出当前覆盖统计和孤立知识点 ID（`isolated_topic_ids`），每科的 `linked_topics` 统计至少有一条先修或后续关系的知识点。`GET /api/topics` 支持按学科、年级、教材和单元检索。诊断会话保存在启动命令指定的本地数据库中。答题接口的 `next.type` 标明选择题、数值题或短文本题（`choice`、`number`、`text`）。短文本继续用同一个接口提交 `answer` 字符串，按题中要求输入词、短语或短句。专门检测大写的题保留大小写判分。`GET /api/practice/english-preparatory` 提供一至二年级可选听做活动的录音、打印图卡和教师观察判据。 [教师活动指南](content/practice/english-preparatory.md)
 

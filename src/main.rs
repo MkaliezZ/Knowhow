@@ -1059,6 +1059,21 @@ async fn main() -> Result<()> {
                 serde_json::to_string_pretty(&vocabulary::audit(&graph)?)?
             );
         }
+        [cmd, flag, subject @ ..]
+            if cmd == "coverage" && flag == "--by-volume" && subject.len() <= 1 =>
+        {
+            let subject = subject.first().map(String::as_str);
+            if let Some(name) = subject {
+                ensure!(
+                    graph.topics.values().any(|t| t.subject == name),
+                    "未知学科 {name}"
+                );
+            }
+            println!(
+                "{}",
+                serde_json::to_string_pretty(&graph.volume_coverage(subject))?
+            );
+        }
         [cmd, flags @ ..] if cmd == "coverage" && (flags.is_empty() || flags == ["--enforce"]) => {
             let coverage = graph.coverage();
             println!("{}", serde_json::to_string_pretty(&coverage)?);
@@ -1083,7 +1098,7 @@ async fn main() -> Result<()> {
         }
         _ => {
             bail!(
-                "用法：jenny-knowledge check | coverage [--enforce] | vocabulary | serve [数据库文件] [端口]"
+                "用法：jenny-knowledge check | coverage [--enforce | --by-volume [学科]] | vocabulary | serve [数据库文件] [端口]"
             )
         }
     }

@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "history_years_data_structures_media_arts_and_school_fitness",
+  "latest_verified_batch": "textbook_volume_coverage_civics_science_english_and_music",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -23496,8 +23496,422 @@
       ]
     }
   },
+  "textbook_volume_coverage_civics_science_english_and_music": {
+    "baseline_commit": "1c6e074e3c29c6cd4c240a65cd10182b79c47153",
+    "verified_utc": "2026-12-10T07:30:14.919942+00:00",
+    "previous": {
+      "topics": 24168,
+      "questions": 131224,
+      "diagnostic_questions": 131208,
+      "diagnostic_topics": 24104,
+      "links": 33917,
+      "cross_subject_links": 5232,
+      "paired_diagnostic_topics": 22856,
+      "unpaired_diagnostic_topics": 1248
+    },
+    "current": {
+      "topics": 24177,
+      "questions": 131287,
+      "diagnostic_questions": 131271,
+      "diagnostic_topics": 24113,
+      "links": 33929,
+      "cross_subject_links": 5233,
+      "paired_diagnostic_topics": 22889,
+      "unpaired_diagnostic_topics": 1224
+    },
+    "delta": {
+      "topics": 9,
+      "questions": 63,
+      "diagnostic_questions": 63,
+      "diagnostic_topics": 9,
+      "links": 12,
+      "cross_subject_links": 1,
+      "paired_diagnostic_topics": 33,
+      "unpaired_diagnostic_topics": -24
+    },
+    "subjects": {
+      "arts": {
+        "activities": 26,
+        "closed_existing": 15,
+        "new_topics": 2,
+        "new_questions": 19,
+        "reused_questions": 33,
+        "new_links": 3,
+        "source_groups": {
+          "pep-local-music": 9,
+          "pep-music-and-arts": 5,
+          "pep-musical-stage": 6,
+          "pep-xiqu": 6
+        }
+      },
+      "science": {
+        "activities": 15,
+        "closed_existing": 9,
+        "new_topics": 3,
+        "new_questions": 18,
+        "reused_questions": 12,
+        "new_links": 4,
+        "source_groups": {
+          "sujiao-grade5-upper": 15
+        }
+      },
+      "civics": {
+        "activities": 9,
+        "closed_existing": 0,
+        "new_topics": 3,
+        "new_questions": 14,
+        "reused_questions": 4,
+        "new_links": 4,
+        "source_groups": {
+          "grade4-upper": 4,
+          "grade6-upper": 5
+        }
+      },
+      "english": {
+        "activities": 6,
+        "closed_existing": 0,
+        "new_topics": 1,
+        "new_questions": 12,
+        "reused_questions": 0,
+        "new_links": 1,
+        "source_groups": {
+          "fltrp7l": 6
+        }
+      }
+    },
+    "independent_activities": 56,
+    "separate_printed_pages": 50,
+    "distinct_practice_questions": 112,
+    "older_topics_first_paired": 24,
+    "book_coverage": [
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "四年级上册",
+        "registered": 22,
+        "paired": 22,
+        "open_ids": [],
+        "guide": "content/textbooks/civics-grade4.md"
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "六年级上册",
+        "registered": 18,
+        "paired": 16,
+        "open_ids": [
+          "civics.document-cooperation-without-assigning-a-stereotype",
+          "civics.seek-protection-despite-secrecy-request"
+        ],
+        "guide": "content/textbooks/civics-grade6.md"
+      },
+      {
+        "subject": "科学",
+        "edition": "苏教版（2022课标）",
+        "volume": "五年级上册",
+        "registered": 17,
+        "paired": 14,
+        "open_ids": [
+          "science.land-water-heating-rate-model",
+          "science.solid-sink-float-equal-size-test",
+          "science.wheel-tread-grip-comparison"
+        ],
+        "guide": "content/textbooks/science-sujiao-grade5-upper-practice.md"
+      },
+      {
+        "subject": "艺术",
+        "edition": "人教版高中艺术",
+        "volume": "选择性必修2 音乐情境表演",
+        "registered": 25,
+        "paired": 24,
+        "open_ids": [
+          "arts.senior-trace-an-era-theme-through-vocal-role-changes"
+        ],
+        "guide": "content/textbooks/arts-senior-pep-musical-scenarios.md"
+      },
+      {
+        "subject": "英语",
+        "edition": "外研版初中英语（新教材）",
+        "volume": "七年级下册",
+        "registered": 99,
+        "paired": 99,
+        "open_ids": [],
+        "guide": "content/textbooks/english-junior-fltrp-grade7-lower.md"
+      }
+    ],
+    "priority_nine": {
+      "topics": 8147,
+      "paired": 8144,
+      "diagnostic_questions": 97340
+    },
+    "other_eight": {
+      "topics": 2462,
+      "paired": 1241,
+      "diagnostic_questions": 6863
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 3,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 244,
+      "信息科技": 161,
+      "体育与健康": 375,
+      "艺术": 398,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 43,
+      "综合实践活动": 0
+    },
+    "science_location_corrections": [
+      {
+        "topic": "science.balance-compare-identical-volume",
+        "source": "https://jks-ai.bdfz.net/pdf/fcff4585-d630-465c-a54b-b83687b4e0d5#page=49"
+      },
+      {
+        "topic": "science.solid-sink-float-equal-size-test",
+        "source": "https://jks-ai.bdfz.net/pdf/fcff4585-d630-465c-a54b-b83687b4e0d5#page=49"
+      },
+      {
+        "topic": "science.land-water-heating-rate-model",
+        "source": "https://jks-ai.bdfz.net/pdf/fcff4585-d630-465c-a54b-b83687b4e0d5#page=32"
+      },
+      {
+        "topic": "science.wheel-tread-grip-comparison",
+        "source": "https://jks-ai.bdfz.net/pdf/fcff4585-d630-465c-a54b-b83687b4e0d5#page=46"
+      }
+    ],
+    "english_listening_files": [
+      {
+        "file": "english-fltrp7l-survey-basic.wav",
+        "sha256": "b13efbca0d273756b6bdd8fa3ab79186bd7bc9b13b9bead8464b52fc34e57dd3"
+      },
+      {
+        "file": "english-fltrp7l-survey-transfer.wav",
+        "sha256": "4b1f9e1f6d689a6336916ae1842dad320f9db59223451b00a481cfaaea4a6c36"
+      },
+      {
+        "file": "english-fltrp7l-outlook-basic.wav",
+        "sha256": "dd8a4138de2a7db8b4e333bd356076e15127c0444ddefa49d383fd6062ca0383"
+      },
+      {
+        "file": "english-fltrp7l-outlook-transfer.wav",
+        "sha256": "873c4eec66c9f09f59f2f91859be34774ac21484e54595324a901a44dd46e724"
+      },
+      {
+        "file": "english-fltrp7l-meal-basic.wav",
+        "sha256": "6856699adb3573c2d2340d1a82e1aaaaf0cffa50a4cea63281374f5ba85da5bc"
+      },
+      {
+        "file": "english-fltrp7l-meal-transfer.wav",
+        "sha256": "fb56b53961a3c2ebf5cdbbd41a87679a35a54a16d25e225c4d32bb4b8fea5c14"
+      }
+    ],
+    "completion_scope": "逐册查询按已登记的学科、版本、册次和知识点去重，课标与配套资料也可按各自名称核对。全学段教材内容仍须逐册与原书对照。苏教科学五上第44页结果栏由学生填写。人教PEP新版六下七项试教项目保留配套来源。",
+    "verification": {
+      "rust_tests": 191,
+      "release_sha256": "13c378bf7a33a83902171692b12be84666b26672773e10013a4174d7b4f8b02c",
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "format": true,
+      "clippy": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "material_hashes_verified": true,
+      "live_source_urls_with_matching_sha256": 50,
+      "historical_editions_preserved": 114488,
+      "canonical_choice_keys_verified": 111584,
+      "students": {
+        "http_requests": 894,
+        "interrupted": 56,
+        "edges": 12,
+        "activities": 56,
+        "correct_grades": 224,
+        "incorrect_grades_with_feedback": 112,
+        "completed_corrected_retries": 56,
+        "resumed_after_restart": 56,
+        "browser_graded": 112,
+        "browser_audio_plays": 15,
+        "browser_incorrect": 56,
+        "browser_history_resumed": 56,
+        "separate_platform_and_direct_url": 56,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 88,
+        "completed_two_answer_sessions": 272,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 68,
+        "distinct_question_pairs": 60,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "original_lessons": {
+        "civics": {
+          "passed": true,
+          "original_entries": 0,
+          "focused_target_topics": 0,
+          "registered_target_pairs": 0,
+          "actual_answers": 0,
+          "http_requests": 1
+        },
+        "science": {
+          "passed": true,
+          "original_entries": 5,
+          "focused_target_topics": 14,
+          "registered_target_pairs": 15,
+          "actual_answers": 62,
+          "http_requests": 116
+        },
+        "arts": {
+          "passed": true,
+          "original_entries": 48,
+          "focused_target_topics": 78,
+          "registered_target_pairs": 78,
+          "actual_answers": 330,
+          "http_requests": 777
+        },
+        "english": {
+          "passed": true,
+          "original_entries": 6,
+          "focused_target_topics": 6,
+          "registered_target_pairs": 6,
+          "actual_answers": 28,
+          "http_requests": 836
+        }
+      },
+      "older_lessons_browser": {
+        "http_requests": 72,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 3,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "old_volume_filters": 1016,
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 112
+      },
+      "volume_coverage_cli": {
+        "edition_volume_groups": 1167,
+        "subjects_with_editions": 23,
+        "groups_with_missing_practice": 631,
+        "priority_nine": {
+          "subject_edition_volume_groups": 770,
+          "groups_with_missing_practice": 392,
+          "unpaired_topic_volume_placements": 972
+        },
+        "other_eight": {
+          "subject_edition_volume_groups": 325,
+          "groups_with_missing_practice": 239,
+          "unpaired_topic_volume_placements": 1833
+        },
+        "subject_filter": "数学",
+        "unknown_subject_rejected": true
+      }
+    },
+    "indexes": [
+      "README.md",
+      "content/standards/STATUS.md",
+      "content/textbooks/civics-grade4.md",
+      "content/textbooks/civics-grade6.md",
+      "content/textbooks/science-sujiao-grade5-upper-practice.md",
+      "content/textbooks/arts-senior-pep-musical-scenarios.md",
+      "content/textbooks/english-junior-fltrp-grade7-lower.md"
+    ],
+    "next_books_with_registered_gaps": [
+      {
+        "subject": "英语",
+        "edition": "人教版初中英语（新教材）",
+        "volume": "八年级上册",
+        "registered": 112,
+        "paired": 96,
+        "example_open_topic": "english.discourse-signal-contrast",
+        "guide": "content/textbooks/english-junior-pep-grade8-upper.md"
+      },
+      {
+        "subject": "数学",
+        "edition": "沪教版（五四学制，2022课标）",
+        "volume": "四年级上册",
+        "registered": 1,
+        "paired": 0,
+        "example_open_topic": "math.identify-an-operation-law-in-a-letter-equality",
+        "guide": "content/standards/math.md"
+      },
+      {
+        "subject": "语文",
+        "edition": "统编语文（义教修订教材）",
+        "volume": "九年级上册",
+        "registered": 50,
+        "paired": 47,
+        "example_open_topic": "chinese.classical-structural-zhi",
+        "guide": "content/textbooks/chinese-junior-pep-grade9-upper.md"
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "一年级下册",
+        "registered": 21,
+        "paired": 19,
+        "example_open_topic": "civics.adjust-to-a-change-in-a-school-routine",
+        "guide": "content/textbooks/civics-grade1.md"
+      },
+      {
+        "subject": "物理",
+        "edition": "粤教版（2017课标）",
+        "volume": "必修第一册",
+        "registered": 1,
+        "paired": 0,
+        "example_open_topic": "physics.infer-satellite-positioning-from-signal-travel-time-geometry-and-clock-offset",
+        "guide": "content/standards/physics-elective-page-practice.md",
+        "printed_page": 11,
+        "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/24.jpg",
+        "scope": "仅展示北斗扩大服务范围的三个年份。传播时间与接收机钟差仍需相应正文。"
+      },
+      {
+        "subject": "化学",
+        "edition": "苏教版（2017课标）",
+        "volume": "选择性必修1 化学反应原理",
+        "registered": 3,
+        "paired": 0,
+        "example_open_topic": "chemistry.assess-coating-defects-with-galvanic-series-and-exposed-area-evidence",
+        "guide": "content/textbooks/chemistry-senior-pep-reaction-principles.md",
+        "printed_page": 32,
+        "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d7df92bd-e849-42a7-a491-874cf9d0d038.t/zh-CN/1772437765358/transcode/image/39.jpg",
+        "scope": "交流讨论比较两种铁制品镀层破损后的腐蚀，可据原页设计选练。册外导读提供同目标索引。"
+      },
+      {
+        "subject": "地理",
+        "edition": "湘教版（普通高中）",
+        "volume": "选择性必修3 资源、环境与国家安全",
+        "registered": 5,
+        "paired": 0,
+        "example_open_topic": "geography.national-land-space-three-control-lines-and-conflicts",
+        "guide": "content/standards/geography.md",
+        "printed_page": 117,
+        "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/283ad3a1-55a2-4f2f-a3ac-029819a23d1f.t/zh-CN/1754905529855/transcode/image/125.jpg",
+        "scope": "正文逐项解释三条控制线。迁移题若使用叠加示意图，需注明图由题目给定。"
+      }
+    ]
+  },
   "next_focus": {
-    "subject": "九门优先学科已登记 8,143 个知识点，其中 8,140 个已配同页基础题和迁移题。高中生物还有 3 个待配。其他八门普通学科有 1,245 个待配。继续逐册核对教材中尚未独立登记的知识点、分册入口和课堂实践，小语种后置。",
+    "subject": "九门优先学科已登记 8,147 个知识点，其中 8,144 个已配同页基础题和迁移题，高中生物还有 3 个待配。其他八门普通学科有 1,221 个待配。用 coverage --by-volume 按版本和册次回查待配清单，并与教材目录和正文核对遗漏的知识点。小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

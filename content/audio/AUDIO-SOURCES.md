@@ -4129,3 +4129,16 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | `english-textbook-survey-transfer.wav` | When did Mister Green start growing food for the school? |
 | `english-textbook-restate-basic.wav` | A club wall is a page that visitors can read. Only club members can add notes to it. |
 | `english-textbook-restate-transfer.wav` | A photo helper suggests a possible label for a picture. The student chooses whether to use that label. |
+
+## 外研版七年级下册调查、经历与意见听辨
+
+原创英文脚本，使用 Microsoft Zira Desktop（en-US）离线合成。每段只对应一道诊断题。
+
+| 文件 | 原创听力文本 |
+| --- | --- |
+| [english-fltrp7l-survey-basic.wav](english-fltrp7l-survey-basic.wav) | We showed the same photo to twenty students. Twelve mentioned the bridge first. Eight mentioned the river first. People can notice different things in one photo. |
+| [english-fltrp7l-survey-transfer.wav](english-fltrp7l-survey-transfer.wav) | Ten students in our club listened to the same song. Seven noticed the beat first, and three noticed the words first. That was all we asked. |
+| [english-fltrp7l-outlook-basic.wav](english-fltrp7l-outlook-basic.wav) | The gallery was closed. Ana said that she was disappointed. Ben said, the light is still good, so I will stay and sketch the building. |
+| [english-fltrp7l-outlook-transfer.wav](english-fltrp7l-outlook-transfer.wav) | The rehearsal started late for both singers. June worried there would be no time for the last song. Leo used the wait to check the words on his card. |
+| [english-fltrp7l-meal-basic.wav](english-fltrp7l-meal-basic.wav) | Pat suggested adding carrots to the soup. Jo said, keep the soup, but I would add beans. Those were their two suggestions. |
+| [english-fltrp7l-meal-transfer.wav](english-fltrp7l-meal-transfer.wav) | Lin said, take the bread off our picnic list. Chris disagreed. He wanted to keep the bread and add fruit instead. |
