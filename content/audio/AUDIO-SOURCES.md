@@ -4151,3 +4151,14 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | --- | --- |
 | [english-pep8u-echo-basic.wav](english-pep8u-echo-basic.wav) | A: The art club meet-up is on Thursday at three. / B: Thursday? I thought you said Tuesday. / A: Thursday is right. Three o’clock, as before. |
 | [english-pep8u-echo-transfer.wav](english-pep8u-echo-transfer.wav) | B: We will rehearse in West Hall at four fifteen. / A: Did you say four fifty or four fifteen? / B: Four fifteen. A quarter past four. We are still in West Hall. |
+
+## 人教高中英语必修第三册 Unit 2
+
+四段原创录音用于听辨校园责任冲突和善意传递。Microsoft Zira Desktop 离线合成，A 的语速档为 −1、音高加3%，B 的语速档为0、音高降12%，不同说话人之间留0.20秒。
+
+| 文件 | 英语听力原稿 |
+| --- | --- |
+| [english-pep3-morals-p14-basic.wav](english-pep3-morals-p14-basic.wav) | A — I promised to show the new pupil around at three. / B — But students are still returning books at your desk. If you leave now, who will take them? |
+| [english-pep3-morals-p14-transfer.wav](english-pep3-morals-p14-transfer.wav) | A — I gave the visitors my word that I would guide them at noon. The choir needs me to lead rehearsal then, too. / B — Maybe Sam can cover rehearsal. Ask him first, before you tell the visitors you are free. |
+| [english-pep3-morals-p19-basic.wav](english-pep3-morals-p19-basic.wav) | A — Omar lent Marta a raincoat on Monday. She returned it on Tuesday and thanked him. Later she saw an art pupil struggling in the rain and helped him carry his drawings indoors. |
+| [english-pep3-morals-p19-transfer.wav](english-pep3-morals-p19-transfer.wav) | B — Jo lent Lena a folder for the exhibition. Lena returned it after lunch. Then another exhibitor ran out of paper, so Lena shared her spare sheets with him. |

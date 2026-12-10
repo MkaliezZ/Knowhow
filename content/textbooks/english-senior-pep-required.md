@@ -479,3 +479,21 @@
 | Irregular Verbs · 第 118 页read 的读音 | 用语法位置与读音核对 read 的三列形式。 | — | [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/125.jpg) |
 
 动词附录共 111 个原形，117 页 66 项、118 页 45 项。
+
+## 必修第三册 Unit 2 原页选练
+
+本单元正文从印刷第13页到第24页，配套 Workbook 从第67页到第72页。新选练补上正文第17、21页和 Workbook 第69、71页，现有入口合计可在这18页逐页找到至少一组基础、迁移题。第14页听两项责任的冲突，第19页追踪善意怎样传给下一位，四段录音均为原创英语材料。
+
+| 印刷页 | 独立练习 | 原页依据 |
+| --- | --- | --- |
+| [第14页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/21.jpg) | 听出两项责任为何冲突 | 听力表要求分别记录情境、两个选择及各自可能的后果。 |
+| [第15页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/22.jpg) | 用 if I were 说明设身处地的选择 | 同伴讨论要求设想自己处于故事人物的情境，用 if 与 would 说明会怎样做并给出理由。 |
+| [第15页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/22.jpg) | 区分自己已作的安排与设想中的选择 | 本页先问故事人物实际做了什么，继而要求学生设想自己面对同一两难时会怎样选择。 |
+| [第17页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/24.jpg) | 让传记结论经得起两项行动的检验 | 续读传记后，活动要求从事实与细节得出结论，并用人物实际行动解释她重视什么。 |
+| [第18页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/25.jpg) | 为句首 -ing 动作找对主语 | 本页把思考、感受等分词背景与主句人物配对，再用新场景描述行动。 |
+| [第19页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/26.jpg) | 从录音追踪下一位受益者 | 广播活动问 paying it forward 的含义，并要求按故事先后整理不同人物之间的帮助。 |
+| [第21页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/28.jpg) | 从故事摘要过渡到有依据的评价 | 本页从人物反应表转入寓言短评，要求分别简介故事、阐明寓意、表达评价，并用清单互评。 |
+| [第69页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/76.jpg) | 缩写从句时保留动作发出者 | 练习2要求把原因或时间从句改写为分词状语，核对动作和主句人物是否一致。 |
+| [第71页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/78.jpg) | 为助人故事选出由行动支撑的收尾 | 教材用故事规划表安排开头、事件发展和点明主旨的一两句结尾。 |
+
+第15页的设想句和第71页的助人故事也可作为原有初中知识点的高中教材练习。第21页只要求评一篇寓言，登记的“两篇寓言比较”仍待同册原页补证。海报成品、同伴讲述、整体短评和视频讨论由课堂另行取证。

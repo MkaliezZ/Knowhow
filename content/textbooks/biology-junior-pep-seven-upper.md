@@ -1,6 +1,6 @@
 # 人教版七年级上册生物学逐页选练
 
-本册已登记的 61 个知识点均有基础题、迁移题和可核对的印刷页，使用了 47 个不同书页。在学习页选择生物、初中、七年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记的 70 个知识点均有基础题、迁移题和可核对的印刷页，共使用 55 个不同印刷页。在学习页选择生物、初中、七年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc)
 
 画洋葱表皮细胞时，观察图上的标注要能在这次视野中找到。比较菜豆和玉米时，先在剖面上辨认胚，再数子叶。概括动物的共同特征时，还要用不同种类和生活阶段的记录检验说法。
 
@@ -111,3 +111,24 @@
 | [第 130 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=139) | 以双名法读出属名和完整种名 | 读学名的两部分，辨认属名并用完整学名比较物种。 |
 
 上表页码沿用教材印刷页，链接的同版 PDF 文件页比印刷页大 9。练习中引用的虚构样本、测量表或对照记录均在题目中交代。
+
+## 从植物图像到观察记录
+
+第一章第一节从第58页开始，第65页转入种子植物。第59–64页的六项练习依次比较水域、生态作用、苔藓与蕨类的可见结构和环境线索。接着读第70页的两张叶脉照片，再把这些观察用在植物分类和本地资源调查中。学生可选择下列具体页面独立练习，也可从教材原章进入。
+
+| 教材原页 | 可以练什么 | 本页提供的材料 |
+| --- | --- | --- |
+| [第59页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/68.jpg) | 按水域记录归档藻类图例，区分产地和颜色 | 图2-1介绍淡水藻类，图2-2列出海洋藻类；海洋一图中的材料有绿、褐和红等不同外观。 |
+| [第60页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/69.jpg) | 在水域关系图中分开食物来源和氧气来源 | 图2-3的两个分图分别说明光合作用制造有机物及向水体释放氧气。 |
+| [第61页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/70.jpg) | 按着生位置辨认苔藓孢蒴和假根 | 图2-5给葫芦藓的孢蒴和假根加注，旁栏引诗提出“苔花”指什么的问题。 |
+| [第62页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/71.jpg) | 统一单位比较样株高度，限定记录能说明的范围 | “观察·思考”要求测量并记录苔藓、蕨类植株的高度，另外观察形态和颜色。 |
+| [第63页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/72.jpg) | 区分蕨叶背的孢子囊群、孢子囊和孢子 | 图2-7为贯众叶背的孢子囊群，正文解释群含多个孢子囊、每囊含许多孢子。 |
+| [第64页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/73.jpg) | 用苔藓状况提出空气质量线索，区分观察和测量 | 拓展应用第2题由许多苔藓的薄叶和受有害气体影响的特点，提出查阅苔藓监测空气污染案例。 |
+| [第70页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/79.jpg) | 从叶脉线条的走向和连接辨认网状脉与平行脉 | “思维训练·比较”并列网纹草与银线鸟巢凤梨的叶片照片，要求比较叶脉差异。 |
+| [第123页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/132.jpg) | 逐步走检索表辨定给定生物的类群 | 观察活动把五种植物放入分支图；有种子、有花和果实的分支再比较叶脉及子叶。 |
+| [第124页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/133.jpg) | 为被子植物分类选取可比较的花、果实和种子记录 | 本页解释比较根、茎、叶、花、果实、种子的形态结构，指出花、果实、种子常是被子植物分类的重要依据。 |
+| [第131页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/140.jpg) | 将本地植物资源的分布、数量和利用记录分别取证 | “调查本地区的某种生物资源”区分种类、分布、数量、开发利用历史与现状，并要求注明调查的时间、地点、方法及结果。 |
+
+第62页要求学生实测植株，并未给出全班结果。书面题标明了模拟记录；课堂留存样株编号、单位及实际读数。第64页的苔藓状况是空气质量线索，污染物浓度用同期监测资料核对。第131页真实的本地调查还须提交日期、地点、方法、原始材料和带有依据的建议。
+
+义教生物学课标第12–13页对应植物类群和分类，第14页列出本地资源调查活动，第15页说明生态系统成分之间的关系。[分类与类群](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/69450681f4040/1766131329_9994_29441.pdf#page=15) · [分类学业要求](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/69450681f4040/1766131329_9994_29441.pdf#page=16) · [调查活动建议](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/69450681f4040/1766131329_9994_29441.pdf#page=17) · [生态系统](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/69450681f4040/1766131329_9994_29441.pdf#page=18)

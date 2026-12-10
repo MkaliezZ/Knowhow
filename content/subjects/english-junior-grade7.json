@@ -274101,6 +274101,36 @@
             "english.write-a-helping-story-with-action-and-change.shanghai54-g7-lower-lex-thankful-basic",
             "english.write-a-helping-story-with-action-and-change.shanghai54-g7-lower-lex-thankful-transfer"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "grade": 10,
+          "band": "高中",
+          "volume": "必修第三册",
+          "unit": "Workbook · Unit 2 Morals and Virtues",
+          "chapter": "Workbook · Unit 2 Morals and Virtues · Reading and Writing · 难忘乘车故事 · 第71页 · 为助人故事选出由行动支撑的收尾",
+          "location": "学生用书印刷第71页，国家平台第78图。教材用故事规划表安排开头、事件发展和点明主旨的一两句结尾。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bf54b36f-4c75-4c91-8b9c-53ce15e4f903&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/78.jpg",
+          "diagnostic_questions": [
+            "english.write-a-helping-story-with-action-and-change.pep3-morals-p71-basic",
+            "english.write-a-helping-story-with-action-and-change.pep3-morals-p71-transfer"
+          ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "grade": 10,
+          "band": "高中",
+          "volume": "必修第三册",
+          "unit": "Workbook · Unit 2 Morals and Virtues",
+          "chapter": "Workbook · Unit 2 Morals and Virtues · Reading and Writing · 难忘乘车故事",
+          "location": "学生用书印刷第71页，国家平台第78图。教材用故事规划表安排开头、事件发展和点明主旨的一两句结尾。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bf54b36f-4c75-4c91-8b9c-53ce15e4f903&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/78.jpg",
+          "diagnostic_questions": [
+            "english.write-a-helping-story-with-action-and-change.pep3-morals-p71-basic",
+            "english.write-a-helping-story-with-action-and-change.pep3-morals-p71-transfer"
+          ]
         }
       ]
     },
@@ -516262,6 +516292,36 @@
         "Write the title → display → glue the photo → wait for dry ink."
       ],
       "correct": 1
+    },
+    {
+      "id": "english.write-a-helping-story-with-action-and-change.pep3-morals-p71-basic",
+      "topic": "english.write-a-helping-story-with-action-and-change",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "Mai stopped to print large labels for a visitor who could not read the small ones. Choose the ending that shows what her help changed.",
+      "hint": "Choose a result that follows from printing large labels.",
+      "feedback": "The visitor used the labels to find the room. That outcome makes the purpose of the action visible.",
+      "options": [
+        "Mai had an important day, and many things happened.",
+        "With the new labels, the visitor found the right room without asking again.",
+        "The visitor immediately learnt every language in the building."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.write-a-helping-story-with-action-and-change.pep3-morals-p71-transfer",
+      "topic": "english.write-a-helping-story-with-action-and-change",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "A volunteer showed Noor a quiet entrance to the hall. At the final concert Noor used it on her own. Which ending gives the experience a clear point?",
+      "hint": "Use an established event to make the closing reflection specific.",
+      "feedback": "The ending ties an earlier action to a confirmed later change and explains its significance.",
+      "options": [
+        "That morning I had breakfast and looked at the weather before going to the hall.",
+        "Our hall is the most famous building in the world.",
+        "Looking back, I understood why showing Noor the entrance mattered. This time she could find her own way in."
+      ],
+      "correct": 2
     }
   ]
 }

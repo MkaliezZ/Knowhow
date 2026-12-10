@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "priority_textbook_motion_reading_operation_laws_chemistry_and_geography",
+  "latest_verified_batch": "school_textbooks_measurement_morals_plant_science_civics_transport",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -24265,8 +24265,677 @@
     ],
     "scope": "九上语文把三个新活动挂到原课次，沪教四上五种运算律分别定位。粤教物理的北斗资料可说明不同阶段的服务范围，湘教地理对国内锂成矿带和退役电池回收时滞仍需相应正文。这些分册计数只涵盖在库记录。"
   },
+  "school_textbooks_measurement_morals_plant_science_civics_transport": {
+    "baseline_commit": "3b2c7bd0466edd3030142897299443bb4f34fdcf",
+    "verified_utc": "2026-12-10T08:36:29.072787+00:00",
+    "previous": {
+      "topics": 24178,
+      "questions": 131341,
+      "diagnostic_questions": 131325,
+      "diagnostic_topics": 24114,
+      "links": 33933,
+      "cross_subject_links": 5234,
+      "paired_diagnostic_topics": 22890,
+      "unpaired_diagnostic_topics": 1224
+    },
+    "current": {
+      "topics": 24205,
+      "questions": 131452,
+      "diagnostic_questions": 131436,
+      "diagnostic_topics": 24141,
+      "links": 33969,
+      "cross_subject_links": 5235,
+      "paired_diagnostic_topics": 22945,
+      "unpaired_diagnostic_topics": 1196
+    },
+    "delta": {
+      "topics": 27,
+      "questions": 111,
+      "diagnostic_questions": 111,
+      "diagnostic_topics": 27,
+      "links": 36,
+      "cross_subject_links": 1,
+      "paired_diagnostic_topics": 55,
+      "unpaired_diagnostic_topics": -28
+    },
+    "subjects": {
+      "english": {
+        "activities": 9,
+        "closed_existing": 0,
+        "new_topics": 2,
+        "new_questions": 18,
+        "reused_questions": 0,
+        "new_links": 3,
+        "source_groups": {
+          "pep-required3": 9
+        }
+      },
+      "math": {
+        "activities": 8,
+        "closed_existing": 0,
+        "new_topics": 3,
+        "new_questions": 16,
+        "reused_questions": 0,
+        "new_links": 5,
+        "source_groups": {
+          "hebei4u": 8
+        }
+      },
+      "biology": {
+        "activities": 10,
+        "closed_existing": 0,
+        "new_topics": 9,
+        "new_questions": 20,
+        "reused_questions": 0,
+        "new_links": 10,
+        "source_groups": {
+          "pep7u": 10
+        }
+      },
+      "science": {
+        "activities": 34,
+        "closed_existing": 28,
+        "new_topics": 2,
+        "new_questions": 26,
+        "reused_questions": 42,
+        "new_links": 3,
+        "source_groups": {
+          "zhejiang-eight-upper": 34
+        }
+      },
+      "civics": {
+        "activities": 10,
+        "closed_existing": 0,
+        "new_topics": 4,
+        "new_questions": 17,
+        "reused_questions": 3,
+        "new_links": 7,
+        "source_groups": {
+          "1l": 4,
+          "2l": 1,
+          "2u": 2,
+          "3u": 3
+        }
+      },
+      "history": {
+        "activities": 7,
+        "closed_existing": 0,
+        "new_topics": 7,
+        "new_questions": 14,
+        "reused_questions": 0,
+        "new_links": 8,
+        "source_groups": {
+          "economy": 7
+        }
+      }
+    },
+    "independent_activities": 78,
+    "distinct_source_pages": 74,
+    "distinct_practice_questions": 156,
+    "original_book_coverage": [
+      {
+        "subject": "英语",
+        "edition": "人教版高中英语（2019年版）",
+        "volume": "必修第三册",
+        "registered_topics": 51,
+        "with_page_anchored_practice": 37,
+        "missing_practice_topic_ids": [
+          "english.allowance-ledger-distinguish-balance-from-flow",
+          "english.compare-two-fable-actions-and-lessons-using-evidence",
+          "english.contrastive-stress-correct-a-specific-information-slot",
+          "english.could-subject-distinguish-request-from-permission",
+          "english.counterargument-rebuttal-relevance",
+          "english.cultural-term-gloss-fit-reader-and-known-detail",
+          "english.culture-comparison-scope-and-respectful-clarification",
+          "english.festival-feature-compare-one-shared-dimension",
+          "english.graph-claim-qualifier",
+          "english.money-offer-read-fee-deposit-refund-and-cost-scenarios",
+          "english.paragraph-cohesive-reference",
+          "english.space-brief-separate-mission-goal-measurement-and-interpretation",
+          "english.story-resolve-conflict-from-two-perspectives",
+          "english.tradition-description-separate-story-and-practice"
+        ],
+        "activities": 9,
+        "guide": "content/textbooks/english-senior-pep-required.md"
+      },
+      {
+        "subject": "数学",
+        "edition": "冀教版（2022课标）",
+        "volume": "四年级上册",
+        "registered_topics": 4,
+        "with_page_anchored_practice": 4,
+        "missing_practice_topic_ids": [],
+        "activities": 8,
+        "guide": "content/standards/math.md"
+      },
+      {
+        "subject": "生物",
+        "edition": "人教版（2022课标）",
+        "volume": "七年级上册",
+        "registered_topics": 70,
+        "with_page_anchored_practice": 70,
+        "missing_practice_topic_ids": [],
+        "activities": 10,
+        "guide": "content/textbooks/biology-junior-pep-seven-upper.md"
+      },
+      {
+        "subject": "科学",
+        "edition": "浙江教育出版社《科学》（2022年版课程标准修订教材）",
+        "volume": "科学八年级上册",
+        "registered_topics": 33,
+        "with_page_anchored_practice": 32,
+        "missing_practice_topic_ids": [
+          "science.separate-water-composition-from-physical-form"
+        ],
+        "activities": 34,
+        "guide": "content/textbooks/science-zhejiang-grade8-upper-practice.md"
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "一年级下册",
+        "registered_topics": 23,
+        "with_page_anchored_practice": 22,
+        "missing_practice_topic_ids": [
+          "civics.adjust-to-a-change-in-a-school-routine"
+        ],
+        "activities": 4,
+        "guide": "content/textbooks/civics-grade1.md"
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "二年级下册",
+        "registered_topics": 18,
+        "with_page_anchored_practice": 17,
+        "missing_practice_topic_ids": [
+          "civics.separate-a-country-name-from-its-system"
+        ],
+        "activities": 1,
+        "guide": "content/textbooks/civics-grade2.md"
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "二年级上册",
+        "registered_topics": 17,
+        "with_page_anchored_practice": 17,
+        "missing_practice_topic_ids": [],
+        "activities": 2,
+        "guide": "content/textbooks/civics-grade2.md"
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "三年级上册",
+        "registered_topics": 22,
+        "with_page_anchored_practice": 22,
+        "missing_practice_topic_ids": [],
+        "activities": 3,
+        "guide": "content/textbooks/civics-grade3.md"
+      },
+      {
+        "subject": "历史",
+        "edition": "统编版",
+        "volume": "选择性必修2 经济与社会生活",
+        "registered_topics": 69,
+        "with_page_anchored_practice": 69,
+        "missing_practice_topic_ids": [],
+        "activities": 7,
+        "guide": "content/textbooks/history-senior-economic-and-social-life.md"
+      }
+    ],
+    "priority_nine": {
+      "topics": 8173,
+      "paired": 8170,
+      "diagnostic_questions": 97479
+    },
+    "other_eight": {
+      "topics": 2464,
+      "paired": 1271,
+      "diagnostic_questions": 6889
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 3,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 216,
+      "信息科技": 161,
+      "体育与健康": 375,
+      "艺术": 398,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 43,
+      "综合实践活动": 0
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1167,
+      "groups_with_missing_practice": 625,
+      "priority_nine": {
+        "subject_edition_volume_groups": 770,
+        "groups_with_missing_practice": 386,
+        "unpaired_topic_volume_placements": 944
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 239,
+        "unpaired_topic_volume_placements": 1803
+      }
+    },
+    "verification": {
+      "release_sha256": "33dda85afffd221141a00814a35927608b98a821ff952262bb030f6ca424eb90",
+      "rust_tests": 191,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "format": true,
+      "clippy": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "source_files_verified": 74,
+      "live_sources_with_matching_sha256": 74,
+      "students": {
+        "http_requests": 1279,
+        "interrupted": 78,
+        "edges": 36,
+        "activities": 78,
+        "correct_grades": 312,
+        "incorrect_grades_with_feedback": 156,
+        "completed_corrected_retries": 78,
+        "resumed_after_restart": 78,
+        "browser_graded": 156,
+        "browser_audio_plays": 4,
+        "browser_incorrect": 78,
+        "browser_history_resumed": 78,
+        "separate_platform_and_direct_url": 78,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 163,
+        "completed_two_answer_sessions": 468,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 117,
+        "distinct_question_pairs": 84,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "registered_english_audio": [
+        {
+          "file": "english-pep3-morals-p14-basic.wav",
+          "sha256": "2fde47c41ef860e798697f00a877e750bdde096ee453a3dc11e5f5b198182067"
+        },
+        {
+          "file": "english-pep3-morals-p14-transfer.wav",
+          "sha256": "a5ba3b0a6f30abf91162473afca78aa5e2890d181f070bb00be521991c43474e"
+        },
+        {
+          "file": "english-pep3-morals-p19-basic.wav",
+          "sha256": "8212f289e34cb46fbb199d236e135764e2619faaf5ee61e27ec3f4b6554cb986"
+        },
+        {
+          "file": "english-pep3-morals-p19-transfer.wav",
+          "sha256": "37826f47befdfca167f2680b3b7ca14edd729b7d9c989cc475a8737ec7ad98ae"
+        }
+      ],
+      "history_volume_source_test": "69 个登记点逐项检查基础和迁移题、题点归属及本册来源，接受同一教材编号的分页PDF和已核对版次的官方页图。",
+      "older_lessons_browser": {
+        "http_requests": 108,
+        "interrupted": 6,
+        "edges": 0,
+        "activities": 6,
+        "correct_grades": 24,
+        "incorrect_grades_with_feedback": 12,
+        "completed_corrected_retries": 6,
+        "resumed_after_restart": 6,
+        "browser_graded": 12,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 6,
+        "browser_history_resumed": 6,
+        "separate_platform_and_direct_url": 6,
+        "sole_direct_url": 0
+      },
+      "original_lesson_selections": {
+        "english": {
+          "passed": true,
+          "original_entries": 7,
+          "focused_target_topics": 7,
+          "registered_target_pairs": 7,
+          "actual_answers": 36,
+          "http_requests": 72
+        },
+        "math": {
+          "passed": true,
+          "original_entries": 3,
+          "focused_target_topics": 5,
+          "registered_target_pairs": 5,
+          "actual_answers": 22,
+          "http_requests": 116
+        },
+        "biology": {
+          "passed": true,
+          "original_entries": 2,
+          "focused_target_topics": 10,
+          "registered_target_pairs": 10,
+          "actual_answers": 56,
+          "http_requests": 207
+        },
+        "science": {
+          "passed": true,
+          "original_entries": 34,
+          "focused_target_topics": 62,
+          "registered_target_pairs": 62,
+          "actual_answers": 250,
+          "http_requests": 712
+        },
+        "civics": {
+          "passed": true,
+          "original_entries": 5,
+          "focused_target_topics": 9,
+          "registered_target_pairs": 9,
+          "actual_answers": 54,
+          "http_requests": 804
+        },
+        "history": {
+          "passed": true,
+          "original_entries": 2,
+          "focused_target_topics": 7,
+          "registered_target_pairs": 7,
+          "actual_answers": 44,
+          "http_requests": 874
+        }
+      },
+      "book_and_source_corrections_http": {
+        "passed": true,
+        "http_requests": 5
+      },
+      "checked_registry_rows": 1167
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/english-senior-pep-required.md",
+      "content/audio/AUDIO-SOURCES.md",
+      "content/standards/math.md",
+      "content/textbooks/biology-junior-pep-seven-upper.md",
+      "content/standards/biology.md",
+      "content/textbooks/science-zhejiang-grade8-upper-practice.md",
+      "content/textbooks/civics-grade1.md",
+      "content/textbooks/civics-grade2.md",
+      "content/textbooks/civics-grade3.md",
+      "content/textbooks/history-senior-economic-and-social-life.md"
+    ],
+    "corrected_existing_locations": [
+      {
+        "topic": "civics.adjust-to-a-change-in-a-school-routine",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "一年级下册",
+        "reference": "https://jks-ai.bdfz.net/pdf/1e04e52e-41df-4689-b12a-f3b7315a4243#page=7",
+        "location": "印刷第2–4页，第1课展示已实现的小目标、目标的作用以及个人和班级的新目标。临时改变活动地点、顺序的练习仍需核对其他材料。",
+        "reviewed_pages": [
+          {
+            "printed": 2,
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/7.jpg",
+            "sha256": "8af97ac3b88b75b49a92d0cda7a698364734ab102bfd36862aa1ac42ef70cf62"
+          },
+          {
+            "printed": 3,
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/8.jpg",
+            "sha256": "65b002361faae4888c436161a579427063c71eb9ec4f9f8a53cb44c29b4c287c"
+          },
+          {
+            "printed": 4,
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/9.jpg",
+            "sha256": "40e661a46c206f65d855a8621d7400096568d0c02b3b40f5889c8aaee0b53f3c"
+          }
+        ]
+      },
+      {
+        "topic": "civics.separate-a-country-name-from-its-system",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "二年级下册",
+        "reference": "https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=55",
+        "location": "印刷第50–51页，第14课用图文介绍人们共同的梦想。区分国家全称和制度的能力仍需核对其他材料。",
+        "reviewed_pages": [
+          {
+            "printed": 50,
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/55.jpg",
+            "sha256": "7bfa30108afcfbf0536834af85f287cf8ddf4ae486353a1ffb9fda54f84fa7da"
+          },
+          {
+            "printed": 51,
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/56.jpg",
+            "sha256": "a37c6b2d5d6fad7235bea50541b64d8580ea8294497dca7faae34fd7db590d52"
+          }
+        ]
+      }
+    ],
+    "next_textbook_evidence": [
+      {
+        "subject": "语文",
+        "edition": "统编语文（义教修订教材）",
+        "volume": "三年级下册",
+        "registered_topics": 65,
+        "with_page_anchored_practice": 61,
+        "items": [
+          {
+            "topic": "chinese.antonym-in-context",
+            "scope": "可接同页",
+            "printed": 110,
+            "file_page": 115,
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/115.jpg",
+            "observation": "词句段运用的故事题目并列人物及其相反的修饰词，能核对双方是否落在同一比较维度。"
+          },
+          {
+            "topic": "chinese.retell-character-voice",
+            "scope": "可接同页",
+            "printed": 110,
+            "file_page": 115,
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/115.jpg",
+            "observation": "同页另有直接引语与第三人称转述对照，随后要求重述两位人物的话。"
+          },
+          {
+            "topic": "chinese.preview-paragraphs-and-select-rereading",
+            "scope": "可接同页",
+            "printed": 48,
+            "file_page": 53,
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/53.jpg",
+            "observation": "课后图表按时代分阶段整理发展过程，与页面上有关取材和传播的说明相接。"
+          },
+          {
+            "topic": "chinese.simple-project-record-and-share",
+            "scope": "可接同页",
+            "printed": 49,
+            "file_page": 54,
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/54.jpg",
+            "observation": "活动提示要求小组交流、整理资料和商量展示形式，图文示例区分收集来的材料、已决定的展示形式与仍需补充的信息。"
+          }
+        ]
+      },
+      {
+        "subject": "物理",
+        "edition": "人教版",
+        "volume": "八年级上册",
+        "registered_topics": 13,
+        "with_page_anchored_practice": 0,
+        "items": [
+          {
+            "topic": "physics.light-ray-occlusion",
+            "scope": "可接同页",
+            "printed": 72,
+            "file_page": 77,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=77",
+            "observation": "练习配手影图并要求用光沿直线传播解释影子。"
+          },
+          {
+            "topic": "physics.light-reflection-angle",
+            "scope": "可接同页",
+            "printed": 74,
+            "file_page": 79,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=79",
+            "observation": "正文和图4.2-4以法线定义角度，说明两角相等、两线分居法线两侧。"
+          },
+          {
+            "topic": "physics.mirror-virtual-image",
+            "scope": "可接同页",
+            "printed": 78,
+            "file_page": 83,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=83",
+            "observation": "实验数据表、平面镜对称结论及图4.3-3解释虚像的反向延长线。"
+          },
+          {
+            "topic": "physics.refraction-air-water",
+            "scope": "可接同页",
+            "printed": 82,
+            "file_page": 87,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=87",
+            "observation": "正文说明从空气斜射入水时向法线偏折，且垂直入射时方向不变。"
+          },
+          {
+            "topic": "physics.convex-lens-image",
+            "scope": "可接同页",
+            "printed": 106,
+            "file_page": 111,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=111",
+            "observation": "章末学到了什么按物距大于、等于两倍焦距等列成像性质与应用。"
+          },
+          {
+            "topic": "physics.sound-vibration",
+            "scope": "可接同页",
+            "printed": 28,
+            "file_page": 33,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=33",
+            "observation": "正文、乐器图及振动记录解释声音由物体振动产生。"
+          },
+          {
+            "topic": "physics.sound-medium",
+            "scope": "可接同页",
+            "printed": 29,
+            "file_page": 34,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=34",
+            "observation": "正文说明气、液、固都可传声，真空不能传声；桌面实验比较传播途径。"
+          },
+          {
+            "topic": "physics.sound-reflection-delay",
+            "scope": "可接同页",
+            "printed": 31,
+            "file_page": 36,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=36",
+            "observation": "练习给出人朝山崖呼喊后听到回声的时间，按往返传播计算到崖距离。"
+          },
+          {
+            "topic": "physics.sound-pitch",
+            "scope": "可接同页",
+            "printed": 32,
+            "file_page": 37,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=37",
+            "observation": "对比钢尺不同伸出长度的振动快慢，引出频率决定音调。"
+          },
+          {
+            "topic": "physics.phase-change-melting",
+            "scope": "可接同页",
+            "printed": 55,
+            "file_page": 60,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=60",
+            "observation": "正文区分晶体和非晶体，配时间温度图解释晶体吸热时的熔化平台。"
+          },
+          {
+            "topic": "physics.evaporation-cooling",
+            "scope": "可接同页",
+            "printed": 61,
+            "file_page": 66,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=66",
+            "observation": "正文借汗液蒸发和刚离开水时变冷解释蒸发吸热。"
+          },
+          {
+            "topic": "physics.mass-per-volume",
+            "scope": "可接同页",
+            "printed": 114,
+            "file_page": 119,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=119",
+            "observation": "正文在密度表下定义质量与体积之比，说明密度数值对应单位体积的质量。"
+          },
+          {
+            "topic": "physics.boiling-pressure",
+            "scope": "暂留",
+            "printed": 60,
+            "file_page": 65,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=65",
+            "observation": "沸点表注明标准大气压；单一条件的表不能推断随气压增减的方向。"
+          }
+        ]
+      },
+      {
+        "subject": "化学",
+        "edition": "人教版（2003课标选修·历史教材）",
+        "volume": "选修6 实验化学",
+        "registered_topics": 6,
+        "with_page_anchored_practice": 0,
+        "items": [
+          {
+            "topic": "chemistry.translate-a-titration-result-into-total-acid-on-the-labelled-volume-basis-with-sample-dilution",
+            "scope": "可接同页",
+            "printed": 54,
+            "file_page": 59,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE6%20%E5%AE%9E%E9%AA%8C%E5%8C%96%E5%AD%A6.pdf#page=59",
+            "observation": "正文将总酸量规定为每升原食醋所含乙酸质量，并提示有些样品先稀释。"
+          },
+          {
+            "topic": "chemistry.separate-random-spread-and-directional-instrument-bias-in-repeated-chemical-measurements",
+            "scope": "可接同页",
+            "printed": 45,
+            "file_page": 50,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE6%20%E5%AE%9E%E9%AA%8C%E5%8C%96%E5%AD%A6.pdf#page=50",
+            "observation": "资料栏区分测定与真值的接近程度和多次重复值相互接近的程度。"
+          },
+          {
+            "topic": "chemistry.interpret-food-pigment-chromatogram-spots-with-a-common-origin-and-solvent-front",
+            "scope": "方法可迁移，须自给食品色素示意图",
+            "printed": 16,
+            "file_page": 21,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE6%20%E5%AE%9E%E9%AA%8C%E5%8C%96%E5%AD%A6.pdf#page=21",
+            "observation": "资料栏说明从原点到斑点中心、到溶剂前沿两段长度并计算比移率，同条件可比较。页上分离示例是金属离子。"
+          },
+          {
+            "topic": "chemistry.read-a-water-colorimetry-calibration-with-blank-interpolation-and-validated-range",
+            "scope": "暂留",
+            "printed": 48,
+            "file_page": 53,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE6%20%E5%AE%9E%E9%AA%8C%E5%8C%96%E5%AD%A6.pdf#page=53",
+            "observation": "正文比较标准色阶和待测样，资料栏介绍吸光度与浓度和光程；本页未确证完整的空白校正、校准点插值和有效区间。"
+          },
+          {
+            "topic": "chemistry.design-a-chemical-experiment-record-with-linked-sample-identities-raw-readings-and-stated-units",
+            "scope": "暂留",
+            "printed": 2,
+            "file_page": 7,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE6%20%E5%AE%9E%E9%AA%8C%E5%8C%96%E5%AD%A6.pdf#page=7",
+            "observation": "要求预先设计记录表，如实记录现象数据、事后分析误差；本页没有完整的样品标识与修改记录范例。"
+          },
+          {
+            "topic": "chemistry.evaluate-a-chemistry-field-report-with-source-traceability-and-separate-measured-estimated-and-stated-values",
+            "scope": "暂留",
+            "printed": 59,
+            "file_page": 64,
+            "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE6%20%E5%AE%9E%E9%AA%8C%E5%8C%96%E5%AD%A6.pdf#page=64",
+            "observation": "身边化学问题的探究要求先厘清概念、查找资料；没有区分实测、估算与转述三种证据的报告表。"
+          }
+        ]
+      }
+    ],
+    "scope": "高中英语必修第三册第二单元增加四段原创听力，小学数学核对冀教四上同一版次的度量衡专题。浙教八上科学的水组成仍待教材正文支持。道德与法治核对四册并修正两条旧定位；高中历史从交通运输资料辨认统计指标和预定时刻。书内统计限当前登记内容。"
+  },
   "next_focus": {
-    "subject": "九门优先学科已登记 8,148 个知识点，其中 8,145 个已配同页基础题和迁移题，高中生物还有 3 个待配。其他八门普通学科有 1,221 个待配。优先九科不同版本和册次内还有 951 处待配记录。继续核正文、附录和未登记的知识点，小语种后置。",
+    "subject": "九门优先学科已登记 8,173 个知识点，其中 8,170 个已配同页基础题和迁移题，高中生物还有 3 个待配。其他八门普通学科有 1,193 个待配。优先九科的不同版本与册次还有 944 处待配记录。继续核对教材正文、附录和未登记知识点，小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

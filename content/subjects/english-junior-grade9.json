@@ -658,6 +658,36 @@
             "english.second-conditional-hypothesis.appendix3-invite-basic",
             "english.second-conditional-hypothesis.q4"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "grade": 10,
+          "band": "高中",
+          "volume": "必修第三册",
+          "unit": "Unit 2 Morals and Virtues",
+          "chapter": "Listening and Speaking · Talk about moral dilemmas · 第15页 · 用 if I were 说明设身处地的选择",
+          "location": "学生用书印刷第15页，国家平台第22图。同伴讨论要求设想自己处于故事人物的情境，用 if 与 would 说明会怎样做并给出理由。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bf54b36f-4c75-4c91-8b9c-53ce15e4f903&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/22.jpg",
+          "diagnostic_questions": [
+            "english.second-conditional-hypothesis.pep3-morals-p15-basic",
+            "english.second-conditional-hypothesis.pep3-morals-p15-transfer"
+          ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "grade": 10,
+          "band": "高中",
+          "volume": "必修第三册",
+          "unit": "Unit 2 Morals and Virtues",
+          "chapter": "Listening and Speaking · Talk about moral dilemmas",
+          "location": "学生用书印刷第15页，国家平台第22图。同伴讨论要求设想自己处于故事人物的情境，用 if 与 would 说明会怎样做并给出理由。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bf54b36f-4c75-4c91-8b9c-53ce15e4f903&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/22.jpg",
+          "diagnostic_questions": [
+            "english.second-conditional-hypothesis.pep3-morals-p15-basic",
+            "english.second-conditional-hypothesis.pep3-morals-p15-transfer"
+          ]
         }
       ]
     },
@@ -104382,6 +104412,33 @@
       "correct": 0,
       "hint": "Look for a record of what actually happened.",
       "feedback": "The dated count is an observation. Hopes and aims alone cannot establish an outcome."
+    },
+    {
+      "id": "english.second-conditional-hypothesis.pep3-morals-p15-basic",
+      "topic": "english.second-conditional-hypothesis",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "班长要在两项冲突的安排之间做选择。你不是班长。哪句话用假设向他提出建议？",
+      "hint": "分清设想自己处于他的位置和回忆自己曾经的经历。",
+      "feedback": "If I were …, I would … 把角色和行动都放在设想中。",
+      "options": [
+        "When I was the class monitor, I asked a friend to cover the desk.",
+        "If I were the class monitor, I would ask a friend to cover the desk.",
+        "I am the class monitor, so I have already covered the desk."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.second-conditional-hypothesis.pep3-morals-p15-transfer",
+      "topic": "english.second-conditional-hypothesis",
+      "transfer": true,
+      "type": "text",
+      "prompt": "你是访客，想从图书管理员的角度给建议。用 be 的正式虚拟式补一句。If I ___ the librarian, I would keep a spare map for visitors.",
+      "hint": "这里在设想自己成为另一个人。",
+      "feedback": "If I were the librarian 并未说话者是管理员，would 引出设想的做法。",
+      "accepted": [
+        "were"
+      ]
     }
   ]
 }

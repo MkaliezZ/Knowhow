@@ -1,6 +1,6 @@
 # 统编版《经济与社会生活》逐页选练
 
-选择历史、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 62 个知识点都有本册基础题与迁移题，合计 62 条题组记录，分布在 46 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=dzjc)
+选择历史、高中、高二和本册后，可按章节或题组名称进入练习。原有 62 个知识点对应 62 条题组记录，分布在 46 个教材页面。本册最新统计见文末交通史资料研读。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 53 页以珠海早期取款机照片为起点，用网点分布和使用记录研究服务普及。第 65 页比较铺管、接户和持续供水的不同证据。第 30 页给出电子计算机发展背景，题中良品数为模拟数据。晶体管样机、商品化和集成电路发展可对读馆方年表。 [计算机历史博物馆半导体年表](https://www.computerhistory.org/siliconengine/timeline/)
 
@@ -145,3 +145,17 @@
 | [第 93 页](https://jks-ai.bdfz.net/pdf/183e709c-5a7f-44b9-a633-51eb0cd81f0b#page=98) | 从叙事中的先后走到有中间环节的历史解释 | 用活动课的因果分析方法解释题给医疗卫生材料中的中间环节。 |
 | [第 95 页](https://jks-ai.bdfz.net/pdf/183e709c-5a7f-44b9-a633-51eb0cd81f0b#page=100) | 把技术影响研究做成可复查、有范围说明的证据展 | 从活动课研究成果出发，交代证据出处、范围和复查方法。 |
 | [第 95 页](https://jks-ai.bdfz.net/pdf/183e709c-5a7f-44b9-a633-51eb0cd81f0b#page=100) | 用过程证据和对照组研究一项技术怎样改变社会生活 | 按活动课的问题设计说明材料选择、比较对象和中间环节。 |
+
+## 交通史资料研读
+
+| 印刷页 | 活动 | 原页材料 |
+| ---: | --- | --- |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/78.jpg) | 从交通线路的转移解释两座城市不同的发展轨迹 | 教材分别举出依运河兴起的清江浦和在铁路交会后发展的郑州，提示交通节点的位置会变化。 |
+| [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/79.jpg) | 用谁能寄信区分驿传、公众邮务与国家邮政的建制 | 正文并列主要供官府使用的驿站、民间通信机构、天津海关书信馆公开邮寄、大清邮政官局创办及邮票实物。 |
+| [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/80.jpg) | 区分历史统计中的年度汽车产量与年末保有量 | 正文在介绍汽车工业时并列一个年度的汽车产量与全国汽车保有量，图注另列两个不同年代的汽车。 |
+| [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/81.jpg) | 从公路里程曲线区分累计里程与一段时期的增量 | 图表用万千米表示1988—2024年中国高速公路里程，横轴以选定年份为刻度。 |
+| [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/82.jpg) | 用图例和资料截止日期限定高铁分布图的结论 | 中国高速铁路分布示意图标出主要高速铁路、城市和资料截至日期，旁文另叙国内外若干建设节点。 |
+| [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/84.jpg) | 用汉口公交调度表区分预定时刻、停靠时长与实际运行 | 史料阅读列出20世纪二三十年代汉口公共汽车各站车到、车开和停车时分，并与正文的城市时间观念相连。 |
+| [第 80 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/85.jpg) | 用不同日期区分青藏铁路的构想、勘测与全线通车 | 问题探究分别叙述1919年的构想、1958年后的论证与勘测、2006年全线开通。 |
+
+本册当前登记 69 个知识点，其中 69 个已配本册同页的基础题与迁移题。教材的调度表体现预定安排，学生可另找当时的到站记录检验执行情况。
