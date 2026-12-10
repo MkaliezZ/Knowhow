@@ -7096,11 +7096,12 @@
       "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（1）有理数④ · 印刷第54页",
       "outcome": "正确确定带符号数的加减乘除与乘方顺序，完成以三步以内为主的混合计算，并用运算律简算。",
       "topics": [
-        "math.signed-subtraction-add-opposite-of-subtrahend",
+        "math.derive-the-negative-product-sign-by-distributing-over-a-zero-sum",
+        "math.signed-addition-net",
+        "math.signed-mixed-orders-powers-and-left-association",
         "math.signed-product-magnitude-and-negative-factor-parity",
         "math.signed-quotient-inverse-and-zero-divisor-limit",
-        "math.signed-mixed-orders-powers-and-left-association",
-        "math.signed-addition-net"
+        "math.signed-subtraction-add-opposite-of-subtrahend"
       ],
       "questions": [
         "math.signed-subtraction-add-opposite-of-subtrahend.q1",
@@ -7112,10 +7113,17 @@
         "math.signed-mixed-orders-powers-and-left-association.q1",
         "math.signed-mixed-orders-powers-and-left-association.q3",
         "math.signed-addition-net.q5",
-        "math.signed-addition-net.q6"
+        "math.signed-addition-net.q6",
+        "math.signed-addition-net.pep7u-feature-p37-basic",
+        "math.signed-addition-net.pep7u-feature-p37-transfer",
+        "math.signed-subtraction-add-opposite-of-subtrahend.pep7u-feature-p37-basic",
+        "math.signed-subtraction-add-opposite-of-subtrahend.pep7u-feature-p37-transfer",
+        "math.derive-the-negative-product-sign-by-distributing-over-a-zero-sum.pep7u-feature-p50-basic",
+        "math.derive-the-negative-product-sign-by-distributing-over-a-zero-sum.pep7u-feature-p50-transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -7605,7 +7613,9 @@
         "math.compute-measurement-ratios-or-products-in-scientific-notation.q1",
         "math.compute-measurement-ratios-or-products-in-scientific-notation.q2",
         "math.compute-measurement-ratios-or-products-in-scientific-notation.q3",
-        "math.compute-measurement-ratios-or-products-in-scientific-notation.q4"
+        "math.compute-measurement-ratios-or-products-in-scientific-notation.q4",
+        "math.scientific-notation-normalized.pep7u-feature-p169-basic",
+        "math.scientific-notation-normalized.pep7u-feature-p169-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7904,7 +7914,9 @@
         "math.verify-polynomial-identity-with-coefficient-comparison-and-counterexample.q1",
         "math.verify-polynomial-identity-with-coefficient-comparison-and-counterexample.q2",
         "math.verify-polynomial-identity-with-coefficient-comparison-and-counterexample.q3",
-        "math.use-factorization-to-prove-integer-divisibility-without-enumeration.q4"
+        "math.use-factorization-to-prove-integer-divisibility-without-enumeration.q4",
+        "math.expression-identity-vs-agreement-at-one-value.pep7u-feature-p78-basic",
+        "math.expression-identity-vs-agreement-at-one-value.pep7u-feature-p78-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9230,9 +9242,10 @@
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（1）点、线、面、角⑥ · 印刷第63页",
       "outcome": "说明角的含义并比较大小，会求两个角的和或差，能在度、分、秒之间换算。",
       "topics": [
-        "math.angle-name-middle-letter-and-context-for-single-vertex",
+        "math.adjacent-angle-add-subtract-check-inner-ray",
         "math.angle-degrees-minutes-seconds-sixty-conversion",
-        "math.adjacent-angle-add-subtract-check-inner-ray"
+        "math.angle-name-middle-letter-and-context-for-single-vertex",
+        "math.choose-an-angular-instrument-by-measurement-range-and-precision"
       ],
       "questions": [
         "math.angle-name-middle-letter-and-context-for-single-vertex.q1",
@@ -9249,10 +9262,13 @@
         "math.adjacent-angle-add-subtract-check-inner-ray.q5",
         "math.adjacent-angle-add-subtract-check-inner-ray.q6",
         "math.adjacent-angle-add-subtract-check-inner-ray.q7",
-        "math.adjacent-angle-add-subtract-check-inner-ray.four-upper-basic"
+        "math.adjacent-angle-add-subtract-check-inner-ray.four-upper-basic",
+        "math.choose-an-angular-instrument-by-measurement-range-and-precision.pep7u-feature-p180-basic",
+        "math.choose-an-angular-instrument-by-measurement-range-and-precision.pep7u-feature-p180-transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -15105,17 +15121,21 @@
       "section": "第四学段 · 学业质量 · 表3 · 现实情境中的问题解决 · 印刷第82–83页",
       "outcome": "从科技或生活情境中抽象出模型，评估结论并说明适用条件。",
       "topics": [
+        "math.encode-a-single-melody-as-a-step-graph-with-rests",
         "math.linear-model-meeting-and-catching-up-same-clock",
-        "math.encode-a-single-melody-as-a-step-graph-with-rests"
+        "math.revise-a-mathematical-model-after-its-assumptions-fail"
       ],
       "questions": [
         "math.linear-model-meeting-and-catching-up-same-clock.q1",
         "math.linear-model-meeting-and-catching-up-same-clock.q3",
         "math.encode-a-single-melody-as-a-step-graph-with-rests.q1",
-        "math.encode-a-single-melody-as-a-step-graph-with-rests.q3"
+        "math.encode-a-single-melody-as-a-step-graph-with-rests.q3",
+        "math.revise-a-mathematical-model-after-its-assumptions-fail.pep7u-feature-p142-basic",
+        "math.revise-a-mathematical-model-after-its-assumptions-fail.pep7u-feature-p142-transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     }
   ],

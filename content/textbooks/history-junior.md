@@ -338,3 +338,21 @@
 | [第16页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/21.jpg) | 在良渚水利示意中区别人工设施与自然地形 |
 | [第17页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/22.jpg) | 把陶寺遗迹的发现与用途推断分别写入展签 |
 | [第19页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/24.jpg) | 说明治水形象怎样被后人记忆 |
+
+## 七上第二单元的原页练习
+
+第4至8课各有新增选练。第25页可以分别引用铭文的记时与《周易》材料的评价，第27页由妇好墓的姓名线索查到具体身份。第28页查地方职位的产生和继任办法，第31页练货币出土数量的比较。第33、36页分开战国事迹、后期汇编和对变法的评价，第37页为都江堰的不同作用寻找对应记录。第41、42页比较思想家的主张及其交流证据，第44页对读一次日食记录与历法规则。
+
+| 印刷页 | 活动 |
+| --- | --- |
+| [第23页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/28.jpg) | 分开实物清单与宫殿复原 |
+| [第25页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/30.jpg) | 把器物纪事与文本评价分别引用 |
+| [第27页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/32.jpg) | 把姓名与人物身份的证据分栏 |
+| [第28页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/33.jpg) | 比较再分封与直接委派 |
+| [第31页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/36.jpg) | 用货币记录判断交易线索的范围 |
+| [第33页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/38.jpg) | 分别登记事件年代和汇编年代 |
+| [第36页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/41.jpg) | 为变法的评价选择核验材料 |
+| [第37页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/42.jpg) | 给灌溉和防洪分别选择调查记录 |
+| [第41页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/46.jpg) | 在同一学派中区分两位思想家的着重点 |
+| [第42页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/47.jpg) | 从讲学、文本和回应辨认思想交流 |
+| [第44页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/49.jpg) | 分开天象原记录与历法规则 |

@@ -1157,17 +1157,11 @@ fn check_chinese_senior_pep_textbook(
                 "高中语文教材 {label} 缺分类、学习目标或观察记录"
             );
             check_chinese_reference_links(label, &lesson.learning_contents, &learning)?;
-            let scoped = placements
-                .remove(label.as_str())
-                .with_context(|| format!("高中语文教材 {label} 缺独立练习入口"))?;
-            ensure!(
-                scoped.len() == 1 && scoped[0].1.reader.as_deref() == Some(book.reader.as_str()),
-                "高中语文教材 {label} 的练习入口或教材链接不符"
-            );
+            let primary = take_chinese_lesson_placement(&mut placements, &book, row)?;
             check_chinese_practice_evidence(
                 graph,
                 row,
-                &scoped,
+                &[primary],
                 ChinesePracticeScope {
                     volume: &book.volume,
                     unit,
@@ -1213,6 +1207,58 @@ struct ChinesePageScope<'a> {
     image_offset: u16,
     band: &'a str,
     grades: std::ops::RangeInclusive<u8>,
+}
+
+fn take_chinese_lesson_placement<'a>(
+    placements: &mut ChinesePracticePlacements<'a>,
+    book: &ChineseTextbook,
+    row: &Requirement,
+) -> Result<(&'a Topic, &'a Edition)> {
+    let label = row.section.as_str();
+    let entries = placements
+        .remove(label)
+        .with_context(|| format!("语文教材 {label} 缺独立练习入口"))?;
+    let mut primary = None;
+    let mut aliases = BTreeSet::new();
+    for (topic, entry) in entries {
+        ensure!(
+            entry.reader.as_deref() == Some(book.reader.as_str()),
+            "语文教材 {label} 的教材链接不符"
+        );
+        let activity = book.page_activities.iter().find(|activity| {
+            activity.parent_section == label
+                && activity.topic == topic.id
+                && entry.reference.as_deref() == Some(activity.reference.as_str())
+                && entry.diagnostic_questions.as_slice() == activity.questions.as_slice()
+        });
+        let Some(activity) = activity else {
+            ensure!(
+                primary.replace((topic, entry)).is_none(),
+                "语文教材 {label} 有多个原课练习入口或存在未登记的页内活动"
+            );
+            continue;
+        };
+        let Some([(source_topic, source)]) =
+            placements.get(activity.section.as_str()).map(Vec::as_slice)
+        else {
+            anyhow::bail!("教材页内活动 {} 缺少唯一原页入口", activity.section);
+        };
+        ensure!(
+            aliases.insert(&activity.section)
+                && source_topic.id == topic.id
+                && source.reference == entry.reference
+                && source.diagnostic_questions == entry.diagnostic_questions
+                && source.reader == entry.reader
+                && source.location == entry.location
+                && source.unit == entry.unit
+                && source.grade == entry.grade
+                && source.grade_range == entry.grade_range
+                && source.band == entry.band,
+            "语文教材 {label} 的活动入口与原页 {} 不符",
+            activity.section
+        );
+    }
+    primary.with_context(|| format!("语文教材 {label} 缺原课题组"))
 }
 
 fn check_chinese_page_activities(
@@ -5856,17 +5902,11 @@ fn check_chinese_compulsory_pep_textbook_in_band(
                         .any(|section| core_learning.contains(section)),
                 "五四学制语文教材 {label} 缺第三学段学习内容关联"
             );
-            let scoped = placements
-                .remove(label.as_str())
-                .with_context(|| format!("义教语文教材 {label} 缺独立练习入口"))?;
-            ensure!(
-                scoped.len() == 1 && scoped[0].1.reader.as_deref() == Some(book.reader.as_str()),
-                "义教语文教材 {label} 的练习入口或教材链接不符"
-            );
+            let primary = take_chinese_lesson_placement(&mut placements, &book, row)?;
             check_chinese_practice_evidence(
                 graph,
                 row,
-                &scoped,
+                &[primary],
                 ChinesePracticeScope {
                     volume: &book.volume,
                     unit,

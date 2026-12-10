@@ -40,7 +40,7 @@
 
 ## 遗传与进化
 
-《生物有共同祖先的证据》一节还可按四张教材原页选练五项活动，包括近鸟龙化石、早期胚胎照片和蛋白质差异表。[本册第六章逐页导读](biology-senior-pep-inheritance.md)
+第四章第 2 节可按第 71–74 页选练九项活动，包括同株水毛茛的叶形、鸡细胞的表达记录和柳穿鱼花形的代际资料。《生物有共同祖先的证据》一节还可按四张教材原页选练五项活动，包括近鸟龙化石、早期胚胎照片和蛋白质差异表。[本册第六章逐页导读](biology-senior-pep-inheritance.md)
 
 在学习页选择高中、高一、生物、人教版和《必修2 遗传与进化》，再选具体活动。下表列出六章 18 节的 54 项活动，配有 108 道去重诊断题。其中 96 道复用现有题库，12 道为本册新增。“DNA 是主要的遗传物质”一节使用印刷第 61 页章小结，练习区分本代暂时变化与跨代传递的证据。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89f0368-11c8-4a21-a767-a9102c9ce872&catalogType=tchMaterial&subCatalog=dzjc)
 

@@ -1,6 +1,6 @@
 # 高中生物《遗传与进化》原页选练
 
-本册 67 个已登记知识点均有本册原页的基础题与迁移题。下列逐章索引和第六章专题共列出 15 项活动。学生可在学习页选「生物 → 高中 → 10 年级 → 人教版 → 必修2 遗传与进化」，按具体印刷页进入练习。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89f0368-11c8-4a21-a767-a9102c9ce872&catalogType=tchMaterial&subCatalog=dzjc)
+本册 76 个已登记知识点均有本册原页的基础题与迁移题。本页的逐章索引、第四章和第六章专题共列出 24 项活动。学生可在学习页选「生物 → 高中 → 10 年级 → 人教版 → 必修2 遗传与进化」，按具体印刷页进入练习。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89f0368-11c8-4a21-a767-a9102c9ce872&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 102 页将猫前肢、鲸鳍、蝙蝠翼和人上肢的骨骼并列。学生从肩部向末端配对骨骼，再解释功能差别。种群资料练习另外检查起始人数、繁殖贡献和统计分母。
 
@@ -27,6 +27,24 @@
 | 教材原页 | 知识点 | 练习内容 |
 | --- | --- | --- |
 | [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/82.jpg) | 区分遗传资料的存在、表达与性状三层证据 | 按柳穿鱼花的例子区分遗传信息、表达状态与可见性状，并判断题给档案支持哪一层推断。 |
+
+### 第2节 基因表达与性状的关系
+
+在第四章选择本节原课，可以看到之前的题组和下面九项活动；选择带页码的具体活动可单独练习。
+
+| 教材原页 | 活动 | 资料支持的判断 |
+| --- | --- | --- |
+| [第 71 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/80.jpg) | 同一株水毛茛的两种叶形 | 页首并列同一株水毛茛伸入水中和露在空气中的叶，请学生比较基因组成，并说明哪些因素可能与叶形有关。 |
+| [第 71 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/80.jpg) | 从成熟阶段解释皱粒外观 | 图4-9及正文将淀粉较少、成熟时失水和种子皱缩连在一起。辨认图上可见的外形，并与正文提供的成分证据分别记录。 |
+| [第 72 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/81.jpg) | 把同一份遗传信息与各类细胞的表达记录配对 | 鸡的三类细胞均检出了表列三种基因，各类细胞检出的相应mRNA不同；表中特别标明鸡红细胞有细胞核。 |
+| [第 72 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/81.jpg) | 按表头逐项读出发现和未发现 | 图表的说明将加号、减号分别定义为发现和未发现相应分子；同格三个加号对应表头列出的三个不同基因。 |
+| [第 72 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/81.jpg) | 比较共有的表达记录和局限于部分细胞的记录 | 正文对照多种细胞共有的基本生命活动与某类细胞特有的表达项目。练习采用原创小表，按表内细胞范围回答。 |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/82.jpg) | 分开记录两代花形及可计算的比例 | 柳穿鱼资料分开描述子一代与子二代的花形：子一代似植株A，子二代绝大部分似A、少部分似B，此处没有逐株计数。 |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/82.jpg) | 读同一基因型记录中的渐变毛色 | 小鼠资料记录了同一毛色位点基因型下从黄色到黑色的一系列过渡毛色。题目只使用已有毛色和类型记录。 |
+| [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/83.jpg) | 用两条证据解释身高的多基因与环境影响 | 正文以身高举例，分别说明多个基因都有作用、后天环境也对身高有影响。二者回答因素数目和因素种类两个不同的问题。 |
+| [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/83.jpg) | 辨认水稻与身高图中关系的两个方向 | 正文对照身高受多个基因影响和水稻同一种遗传因素与多项表现有关，并举出开花、生长、发育和产量等。 |
+
+数值练习给出完整的同代计数。教材第 73 页原文只有花形的相对多寡。题内细胞记录表和性状关系图均为原创；观察照片、图示和记录的课堂讨论可另行留存。
 
 ## 第5章 基因突变及其他变异
 

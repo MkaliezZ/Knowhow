@@ -1,5 +1,7 @@
 # 人教版六年级数学下册原页选练（2022 年审定）
 
+国家平台本册第65–66页可核对《自行车里的数学》的两项活动，两版名共用原有3个书面题组。按2022年版课标新修订的六下，眼下尚缺能证实同一课名与正文的官方单页。[本册第65页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/70.jpg) · [本册后记](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/120.jpg) · [出版社新教材系列介绍](https://www.pep.com.cn/xw/zt/hd/12/xjcjs/xx/202409/t20240920_1995566.html)
+
 学习页选择「数学 → 小学 → 6 年级 → 人教版（旧版）或人教版（2011课标）→ 六年级下册」。在单元中选带页码和知识点名称的条目，即可进入该页的基础题与迁移题。两个名称对应同一册书，共用 55 个知识点和 58 组活动，分布在 49 个不同的印刷页。 [国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e650f4c-e616-4699-ac0a-4911b22e2f2e&catalogType=tchMaterial&subCatalog=dzjc)
 
 封面标注 2022 年审定。后记说明本书在依据 2011 年版课程标准编写的 2014 年版教材基础上修订。平台第 7 张图为印刷第 2 页。查下表页码时，平台图号为印刷页加 5。 [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/1.jpg) · [目录上页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/5.jpg) · [目录下页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/6.jpg) · [后记](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/120.jpg)

@@ -77,3 +77,17 @@
 | [第39页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/44.jpg) | 第7课 未成年人需特殊保护 | 在儿童权利公约时间线上辨认不同事件。时间线分列1959年《儿童权利宣言》、1989年《儿童权利公约》获通过、1990年我国政府签署公约，以及2015年缔约国数量。 |
 
 第28页没有写出两位同学的民族或具体分工；迁移题另给两位参与者已确认的记录。第39页的缔约国数只对应教材所列年份。第40页是儿童保护规划目标，第57页是学生脱险后向班主任报告，两页均保留原位置供阅读。六上关于身体边界受侵害并被要求保密时继续求助的专项仍待对应页。
+
+## 六下文化交流与科技应用练习
+
+第7课用舞蹈、民居、节庆图注和用餐场景区分可见的事实、活动含义和参加者的实际需求。第8课用科学史与技术应用照片练习区分解释、历史记录和可比较的任务变化。
+
+| 印刷页 | 活动 |
+| --- | --- |
+| [第52页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c7f4f5d-ff5a-47db-98be-92d38009172a.t/zh-CN/1772437272997/transcode/image/55.jpg) | 用可查的场合说明舞蹈的意义 |
+| [第54页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c7f4f5d-ff5a-47db-98be-92d38009172a.t/zh-CN/1772437272997/transcode/image/57.jpg) | 在民居方案上写出环境依据 |
+| [第55页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c7f4f5d-ff5a-47db-98be-92d38009172a.t/zh-CN/1772437272997/transcode/image/58.jpg) | 给对外文化交流照片标出可确认的范围 |
+| [第57页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c7f4f5d-ff5a-47db-98be-92d38009172a.t/zh-CN/1772437272997/transcode/image/60.jpg) | 按用餐场合商量双方可接受的礼仪 |
+| [第58页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c7f4f5d-ff5a-47db-98be-92d38009172a.t/zh-CN/1772437272997/transcode/image/61.jpg) | 区分科学史故事中的解释和观察 |
+| [第60页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c7f4f5d-ff5a-47db-98be-92d38009172a.t/zh-CN/1772437272997/transcode/image/63.jpg) | 把模型图和历史使用记录分别放进年表 |
+| [第61页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c7f4f5d-ff5a-47db-98be-92d38009172a.t/zh-CN/1772437272997/transcode/image/64.jpg) | 用任务的变化说明技术应用的作用 |

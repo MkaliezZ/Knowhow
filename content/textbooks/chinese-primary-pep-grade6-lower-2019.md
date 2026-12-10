@@ -156,7 +156,7 @@
 
 ## 同印本的教材名称与课内选练
 
-学生端的“统编语文（义务教育教科书）”与“统编语文（2019年审定教材）”使用同一册2019年审定教材。旧名称中有4／5个登记点可选同页题组，正式名称下有42／42个。两个入口的数字不能相加。旧名称中的“跨章节追踪人物变化并记录出处”尚缺同页证据。第42页讲摘录标页，第26页梳理梗概中的事件，两者可分别练习。
+学生端的“统编语文（义务教育教科书）”与“统编语文（2019年审定教材）”使用同一册2019年审定教材。旧名称中有4／5个登记点可选同页题组，当时正式名称下有42／42个。两个入口的数字不能相加。旧名称中的“跨章节追踪人物变化并记录出处”尚缺同页证据。第42页讲摘录标页，第26页梳理梗概中的事件，两者可分别练习。
 
 | 印刷页 | 可选任务 | 本册题组情况 |
 | ---: | --- | --- |
@@ -166,3 +166,25 @@
 | [第7页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/12.jpg) | 比较京味词和日常说明的语气 | 本册新增活动、两道原创题 |
 
 第105页检查策划书中的分工和对彩排问题的调整。实际开展活动后的总结须根据实施记录另行评价。第55页的原词赏析和第7页的京味表达分别回到各自课文。
+
+## 第二单元的节选、讨论和读书笔记
+
+正式册名下原有42个登记点均有本册题组。第二单元这11项活动有22道新题，涉及7个新点和4个已有点；其中3个已有点首次在本册设题。本册共有52／52个登记点可从原页选练。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=06422d77-21f1-45c3-b409-fa2947eee424&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 印刷页 | 原栏目 | 可以独立作答的任务 |
+| ---: | --- | --- |
+| [第26页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/31.jpg) | 阅读5 · 鲁滨逊漂流记（节选） | 用片段中的处境线索判断它属于梗概的哪一阶段 |
+| [第27页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/32.jpg) | 阅读6 · 骑鹅旅行记（节选） | 用镜前的第二次观察修正对情节的预测 |
+| [第29页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/34.jpg) | 阅读6 · 骑鹅旅行记（节选） | 从猫放开男孩时的话判断它当时的态度 |
+| [第31页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/36.jpg) | 阅读6 · 骑鹅旅行记（节选） | 从明丽景物和相反的心情读出反衬 |
+| [第32页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/37.jpg) | 阅读6 · 骑鹅旅行记（节选） | 区分人物行动的本意和意外造成的结果 |
+| [第35页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/40.jpg) | 阅读7 · 汤姆·索亚历险记（节选） | 分开人物讲述的时刻和他回述的往事 |
+| [第37页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/42.jpg) | 口语交际 · 同读一本书 | 核对书中原句能为讨论中的哪一层意思作证 |
+| [第38页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/43.jpg) | 习作 · 写作品梗概 | 根据听者的问题补回梗概中缺失的关键转折 |
+| [第39页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/44.jpg) | 语文园地二 · 用多处言行评价人物 | 辨明人物的心里话能证明什么、旁人能否知道 |
+| [第41页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/46.jpg) | 整本书阅读 · 漫步世界名著花园 | 区分名著导读中的情节介绍和署名评论 |
+| [第42页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/47.jpg) | 整本书阅读 · 漫步世界名著花园 | 把带页码的摘录与自己的随读感触分开 |
+
+《骑鹅旅行记（节选）》的题目据印刷第27、29、31、32页。第31页把春景与尼尔斯的心情并读，第32页可用他的内心活动辨清拦鹅的用意和意外升空的结果。第39页回读交流平台引用的人物念头，辨明故事中的旁人能知道什么。
+
+第26、37、38、42页分别支持片段定位、有据讨论、修改梗概和标页摘录。旧册名下的跨章节阅读笔记仍需实际整本书的章节证据。讨论时是否倾听并回应他人、独立梗概能否写清主要事件，可结合发言和修改稿继续观察。

@@ -1,6 +1,6 @@
 # 人教版七年级上册数学逐页选练
 
-在数学的初中、七年级筛选器中选择「人教版（2022课标）」和「七年级上册」。本册 76 个在库知识点各有一组基础题与迁移题，分布在 66 个印刷页。每条记录都附国家平台单页书影。本版印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc)
+在数学的初中、七年级筛选器中选择「人教版（2022课标）」和「七年级上册」。本册 83 个在库知识点共有 87 组基础题与迁移题，分布在 74 个印刷页。每条记录都附国家平台单页书影。本版印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 104–106 页分别用电子表格检查代数式、用中心日期解释月历九格的和、用十进制展开证明数位和判据。第 168 页将圆柱侧面按指定绕行圈数展开，找出最短路线对应的终点。
 
@@ -17,9 +17,23 @@
 | 一元一次方程 | 5.1 方程（5 组）、5.2 解一元一次方程（3 组）、5.3 实际问题与一元一次方程（7 组） |
 | 几何图形初步 | 6.1 几何图形（8 组）、6.2 直线、射线、线段（8 组）、6.3 角（8 组） |
 
-两项综合实践均可选练。进位制题定位在第 64–65 页，运动场设计题定位在第 189–190 页。目录另列的 11 个阅读、探究、数学史和信息技术栏目中，允许偏差、电子表格、循环小数已有对应活动。下列八个栏目仍可补设专门题组。
+两项综合实践均可选练。进位制题定位在第 64–65 页，运动场设计题定位在第 189–190 页。目录另列的 11 个阅读、探究、数学史和信息技术栏目均已有专门活动。允许偏差、电子表格与循环小数的活动见相应章节，其余 8 个栏目共 11 组，列在下表。
 
-[负数的认识史（第 18 页）](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/25.jpg) · [古代正负术（第 37 页）](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/44.jpg) · [数系扩充与有理数乘法法则（第 50 页）](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/57.jpg) · [数字 1 与字母 X（第 78 页）](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/85.jpg) · [初步认识数学模型（第 142 页）](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/149.jpg) · [几何的起源（第 160 页）](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/167.jpg) · [长度的测量（第 168 页）](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/175.jpg) · [角的度量（第 180 页）](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/187.jpg)
+| 原栏目与印刷页 | 可练任务 | 本页依据 |
+| --- | --- | --- |
+| 图说数学史《漫漫长路识负数》[第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/25.jpg) | 按算筹的得失约定读正负 | 时间线在刘徽注释旁说明用赤、黑两色分别标记正、负，并用得失相反说明符号的用途。 |
+| 阅读与思考《我国古代的正负数加减运算法则——正负术》[第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/44.jpg) | 用异号相抵解释古法的加法 | 本页分别解释古代正负术的加、减部分；加法中异号按两数绝对值相减，结果取绝对值较大的加数的符号。 |
+| 阅读与思考《我国古代的正负数加减运算法则——正负术》[第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/44.jpg) | 分清正负术中从零加与从零减 | 同页把零与正负数相加、从零减去正负数分别写为现代算式，前后两段对应不同运算。 |
+| 探究与发现《从数系扩充看有理数乘法法则》[第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/57.jpg) | 由零和的两种展开求负数乘积 | 本页探究扩充数系时如何保持分配律，用一对相反数相加所得的零来约束0与负数、负数与负数的乘积。 |
+| 阅读与思考《数字1与字母X的对话》[第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/85.jpg) | 分别读出一般运算律与给定未知数的式子 | 数字与字母的对话用字母等式表示对任何两数都成立的交换律，又说明用字母表示实际问题中的未知数。 |
+| 阅读与思考《初步认识数学模型》[第 142 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/149.jpg) | 从模型的预测误差回查使用条件 | 本页的框图由实际问题到数学模型、求解、返回实际，并说明结合情境检验解以及改进模型。 |
+| 图说数学史《几何的起源》[第 160 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/167.jpg) | 由玉琮截面示意中的方形内圈核对直径 | 图说数学史将玉琮的截面描述为圆内切于正方形。练习用理想正方形和与四边相切的圆表示这种关系。 |
+| 阅读与思考《长度的测量》[第 168 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/175.jpg) | 对照两人的手长校准身体单位 | 阅读栏说明最初用手、指和两臂量长，并指出不同朝代的尺、寸对应的实长不同。题给的厘米数只作为本次校准。 |
+| 阅读与思考《长度的测量》[第 169 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/176.jpg) | 在纳米与米之间保留数量级 | 本页给出1 nm为十亿分之一米，并用天文学等距离说明不同尺度下的长度单位。 |
+| 阅读与思考《角的度量》[第 180 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/187.jpg) | 用一矩和半矩解释角的大小 | 角的度量栏目说明矩是校验直角的工具，并以一矩有半解释古代乐器上的135°角。 |
+| 阅读与思考《角的度量》[第 180 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/187.jpg) | 核对万能量角器的内外角量程及精度 | 页末列一种万能量角器：外角0°至320°、内角40°至130°，精度可达到2′；两类角的量程须分别核对。 |
+
+各活动允许按上表中的栏目原名或教材编号小节查找。人体单位换算及玉琮截面的尺寸以题中给定的校准值和理想图形为准。
 
 ## 第一章 有理数
 
