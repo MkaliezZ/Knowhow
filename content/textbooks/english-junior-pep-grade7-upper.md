@@ -10,6 +10,24 @@
 
 本册另可按以下教材活动选练：根据表头把邀请日期写成英文月份（第 68 页）。每项各有两道原创题。 [活动与原页](../standards/english.md#教材原页选练)
 
+## 按原页补练
+
+本册登记 56 个知识点，其中 55 个在本版有同页基础题与迁移题。下面 9 个知识点可从原栏目或表内的学习任务进入。
+
+| 教材栏目和印刷页 | 学习任务 |
+| --- | --- |
+| [预备单元一 · Section A 字母与对话听辨 · 第2页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/11.jpg) | 从书写样式配对大小写 |
+| [Section B · Complete the conversations and role-play · 第5页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/14.jpg) | 核对姓名的逐字母拼写 |
+| [预备单元二 · Section B 物品方位 · 第10页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/19.jpg) | 保留介词和参照物 |
+| [预备单元三 · Section A 农场场景 · 第13页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/22.jpg) | 从数量和远近选择指示词 |
+| [预备单元三 · Section A 农场场景 · 第13页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/22.jpg) | 写出农场标签中规则复数的词尾 |
+| [U1 · Section B · 阅读交友帖子 · 第24页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/33.jpg) | 从自我介绍追踪人称代词 |
+| [U2 · Pronunciation · /ɜː ə ʌ ɑː/ · 第29页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/38.jpg) | 听辨不同拼写中的相同重读元音 |
+| [U6 · Section A · 问与答日常作息 · 第62页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/71.jpg) | 把对方的日常作息转成第三人称报告 |
+| [U6 · Grammar Focus · what、what time、when · 第63页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/72.jpg) | 向不同主语询问日常作息 |
+
+第29页可播放两段已有录音，比较不同拼写的重读元音。第74页安排生日庆祝活动，第81页写生日祝福；应邀或婉拒仍待有相应对话的原页。
+
 ## Starter Unit 1 Hello!
 
 | 栏目 | 学习任务 | 课堂观察 | 教材原页 |
