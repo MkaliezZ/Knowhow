@@ -497,3 +497,23 @@
 | [第71页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/78.jpg) | 为助人故事选出由行动支撑的收尾 | 教材用故事规划表安排开头、事件发展和点明主旨的一两句结尾。 |
 
 第15页的设想句和第71页的助人故事也可作为原有初中知识点的高中教材练习。第21页只要求评一篇寓言，登记的“两篇寓言比较”仍待同册原页补证。海报成品、同伴讲述、整体短评和视频讨论由课堂另行取证。
+
+### 必修第三册的本册补充题组
+
+新增 11 项原页选练，将本册已登记知识点的同页题组覆盖从 37／51 提升到 48／51。4 项活动对应高中课标的 4 条直接条款。另有 7 项在本册复习原属义教课标的知识点。第 51 页共用两道已发布的配套重音听辨题。第 47 页的任务表用于说明应填哪些栏目，题内演示数据没有登记为真实任务结果。
+
+| 印刷页 | 选练内容 |
+| --- | --- |
+| [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/11.jpg) | 从同一篇节庆说明中比较庆祝活动 |
+| [第 8 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/15.jpg) | 给不熟悉那达慕的读者补一句说明 |
+| [第 8 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/15.jpg) | 标清日记亲历、朋友转述和历史说法 |
+| [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/38.jpg) | 复述地区文化见闻并用问题核实细节 |
+| [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/77.jpg) | 从乘车对话复述两人的考虑与商量结果 |
+| [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/47.jpg) | 从前文锁定 that dream 和 this 所指的事件 |
+| [第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/52.jpg) | 直接回应太空研究开支的反方理由 |
+| [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/54.jpg) | 分栏记录航天任务目标、结果和解释 |
+| [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/54.jpg) | 按任务表的范围和单位复核汇报结论 |
+| [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/58.jpg) | 从对白重音判断被更正的对象 |
+| [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/61.jpg) | 区分询问自己能否行动与请求对方行动 |
+
+尚待补齐的条目包括两个寓言的比较、日常记账和可退押金。复核见第 20–21 页的寓言与第 50、56 页的金钱情境。

@@ -1,6 +1,6 @@
 # 人教版小学艺术·美术教材对照
 
-已核 9 册、36 个单元、117 个课题或目录活动。128 处教材定位关联 69 个不同知识点、138 道不同诊断题。每处均有基础题和迁移题，同一题号跨课复用时计一次。
+已核 9 册、36 个单元、117 个课题或目录活动。128 处教材定位关联 69 个不同知识点、138 道不同诊断题。这些定位的知识点已有基础题和迁移题，同一题号跨课复用时计一次。学生活动能按本册页码选入哪些指定题组，见各册说明。
 
 本轮独立编写 45 个知识点、90 道题。教材对照以各册原书为依据。[人民教育出版社教材介绍](https://www.pep.com.cn/xw/zt/hd/12/xjcjs/xx/202409/t20240920_1995561.html)
 
@@ -57,7 +57,7 @@
 
 教育部2022年课标修订系列，人教社课程教材研究所编著，书名《艺术 造型·美术》。第5–6个PDF页为目录，正文PDF页比印刷页大7。末尾“温故知新”为全册小结。主编刘冬辉，本册主编李静。 [国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e07d6e6a-810f-463f-8c46-c7d2c8c3a87e&catalogType=tchMaterial&subCatalog=dzjc) · [整册 PDF](https://media.keben.app/dfe7c587deb1680e03986d4dc4b13eb852a005c1947b265998830ed444a44799.pdf)
 
-本册 4 个单元、16 个课题或目录活动，关联 16 个知识点和 32 道不同题。
+本册 4 个单元、16 个课题或目录活动。初次对照关联 16 个知识点与 32 道不同题。现可按页选择的题组见本册逐页选练。
 
 | 单元 | 课题或目录活动 | 印刷页与题组对应的课内任务 |
 | --- | --- | --- |
@@ -77,6 +77,35 @@
 | 寻找年味儿 | 窗头春意浓 | [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/45.jpg)　第38–39页比较地域剪纸样式，创作节气鲜明的窗花并用于生活。题组用场合、材料与用途解释窗花的作用。 |
 | 寻找年味儿 | 福叠绵绵意 | [第 40 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/47.jpg)　第40–41页在折纸上画半只蝴蝶，展开得到完整外形。题组检验折边及身体连接。<br>[第 40 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/47.jpg)　第41页在对折剪出的蝴蝶上增加镂空装饰，留下应保留的纹样。题组检验镂空后各部分是否相连。 |
 | 寻找年味儿 | 福气满满 | [第 42 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/49.jpg)　第42–45页观察福袋吉祥纹样、制挂件并讨论送给谁。题组以材料、用途和节日场合解释手工艺品。<br>[第 42 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/49.jpg)　第43页制福袋后检验里面能放什么。现有两题核查装饰是否遮住开口、是否仍能正常收放。 |
+
+### 二年级上册逐页选练
+
+四个单元的16课现在都可按原课名或具体学习目标选择。16个登记知识点对应20组不同的题，每组含基础、迁移各一题。全册合计26道原题、14道按本页新编的题。知识点沿用一、二年级的建议学习顺序，教材入口统一在二年级。第46页“温故知新”是全册回顾。
+
+| 单元与原课 | 学习目标与印刷页 | 课堂可留的证据 |
+| --- | --- | --- |
+| 身边的自然 · 树叶的“血管” | 根据叶脉的走向描述叶片 [第2页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/9.jpg) | 用放大镜观察后，由学生在自己的线描中指出相应位置。 |
+| 身边的自然 · 树叶的“血管” | 选取叶脉纹理并检查拓印效果 [第3页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/10.jpg) | 保留试印与改进后的印迹，对照叶片和纸上的纹理。 |
+| 身边的自然 · 拼摆的乐趣 | 顺着石子和贝壳的外形拼出动物 [第5页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/12.jpg) | 记录至少两次摆放，学生指出保留了哪一块材料的什么外形。 |
+| 身边的自然 · 与风做朋友 | 辨认风车叶片共用的转轴 [第7页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/14.jpg) | 实际转动用教师提供的成品或安全样件观察。记录转与不转时的状态。 |
+| 身边的自然 · 吹皱的水波 | 比较干湿不同的墨线 [第10页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/17.jpg) | 比较同一纸面的实际试笔，记录水分和笔迹。 |
+| 爱我家园 · 多样的窗 | 在花窗中分辨相连的窗格和透空处 [第14页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/21.jpg) | 举起自己的纸窗，检查窗格保留、连接和透景效果。 |
+| 爱我家园 · 独特的建筑 | 组合高低不同的形表现建筑轮廓 [第17页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/24.jpg) | 看拼摆草图和成品，比较主要部分的高低、大小和形状。 |
+| 爱我家园 · 校园小导游 | 借地标的位置读校园导游图 [第18页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/25.jpg) | 请同伴试读校园图，从校门沿线指到约定地点。 |
+| 爱我家园 · 回家路上 | 区分方向标与地点标 [第20页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/27.jpg) | 让同伴辨认自制标识，并听其说明图形的用途。 |
+| 爱我家园 · 回家路上 | 在回家线路图上补足转弯线索 [第21页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/28.jpg) | 用虚构的路线图互相试读，观察转弯处是否仍有歧义。 |
+| 我是小工匠 · 有序地缠绕 | 沿底形保持缠线的方向和次序 [第25页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/32.jpg) | 查看实际缠线样件，追踪一段线的走向与换色处。 |
+| 我是小工匠 · 声音的秘密 | 用点、线或色块标记声音的变化 [第28页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/35.jpg) | 另听课堂音乐后说明自己的图形约定，由同伴指出相应变化。 |
+| 我是小工匠 · 玩具的巧思 | 用七巧板的位置和朝向拼动物 [第29页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/36.jpg) | 观察学生改变一块板的位置前后的拼形，听其解释所表示的部位。 |
+| 我是小工匠 · 稳稳当当 | 用两边的位置检查平衡玩具 [第32页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/39.jpg) | 实物测试中每次移动一侧，再记录改变后倾向哪边。 |
+| 寻找年味儿 · 指尖撕撕乐 | 保留撕纸兔的识别特征 [第37页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/44.jpg) | 请一位同伴先猜动物，再指出使其认出的外形。 |
+| 寻找年味儿 · 窗头春意浓 | 用地点与可见造型介绍民间剪纸 [第39页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/46.jpg) | 展示时能指认一个图例及其地域，再用实物或作品说明自己的选择。 |
+| 寻找年味儿 · 福叠绵绵意 | 在折边上安排相连的蝴蝶身体 [第40页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/47.jpg) | 保留展开的作品检查两翼与身体的连接。 |
+| 寻找年味儿 · 福叠绵绵意 | 安排镂空使纸纹仍与蝶身相连 [第41页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/48.jpg) | 把完成的蝶形放到另一颜色的底纸上，观察哪些是透空、哪些仍连在主体上。 |
+| 寻找年味儿 · 福气满满 | 根据福袋的实物图和藏品说明读出祝愿 [第42页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/49.jpg) | 展示作品或实物照片，并区分藏品信息和自己选择的祝愿。 |
+| 寻找年味儿 · 福气满满 | 让装饰后的纸福袋仍能装取小物 [第43页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e07d6e6a-810f-463f-8c46-c7d2c8c3a87e.t/zh-CN/1787022981253/transcode/image/50.jpg) | 用与袋口大小合适的轻物实际试装、取出，保留装饰和修改记录。 |
+
+第3页有拓印任务，第28页才要求以点、线、面和色彩表现所听音乐。导游图用虚构路线核对图形位置。真实的听赏感受、折纸展开后的连接、作品使用效果由学生展示与教师观察记录。
 
 ## 二年级下册
 

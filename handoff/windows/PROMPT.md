@@ -1,8 +1,10 @@
 # 复制给 Windows Codex
 
-三册九年级教材新增33项原页选练、66道诊断题。浙教九上科学有16个原先缺同页题组的知识点可选练，包括比较溶液鉴别记录和能源统计。统编九下语文可依据报信手势与出场顺序，说清观众比剧中人多知道什么。人教九下化学可用面料、里料各自的质量和百分比计算整件衣服的成分。 [浙教九上科学](../../content/textbooks/science-zhejiang-grade9-upper-practice.md) · [统编九下语文](../../content/textbooks/chinese-junior-pep-grade9-lower-2018.md) · [人教九下化学](../../content/textbooks/chemistry-junior-pep-nine-lower.md)
+三册教材和一份概率拓展读物增加46项原页选练、64道新题。高中英语可从日记中分辨亲历与转述，七上数学可用整式解释拼图共边怎样改变周长。二上美术的四个单元都可从原课名进入，学生可先看图判断折边的位置，再展开自己的作品检查两翼是否相连。 [人教高中英语必修第三册](../../content/textbooks/english-senior-pep-required.md) · [人教七上数学（2012年审定本）](../../content/textbooks/math-junior-pep-seven-upper-2012.md) · [人教二上美术](../../content/textbooks/arts-primary-pep-visual.md)
 
-上一批四科五册新增34项原页选练、65道诊断题。八上数学可判断证明步骤和完全平方的缺项，九年级物理可沿接收链区分选台、恢复信号与播放。两册高中地理分别用油气进口来源图和校园调查辨认统计分母。高中英语选必二第41、44页补齐三项原有分词目标。 [人教八上数学](../../content/textbooks/math-junior-pep-eight-upper.md) · [人教九全物理](../../content/textbooks/physics-junior-pep-nine.md) · [人教高中英语选必二](../../content/textbooks/english-senior-pep-selective.md) · [中图高中地理《区域发展》](../../content/textbooks/geography-senior-regional-cooperation-and-school-surveys.md) · [人教高中地理《资源、环境与国家安全》](../../content/textbooks/geography-senior-regional-cooperation-and-school-surveys.md)
+上一批三册九年级教材新增33项原页选练、66道诊断题。浙教九上科学有16个原先缺同页题组的知识点可选练，包括比较溶液鉴别记录和能源统计。统编九下语文可依据报信手势与出场顺序，说清观众比剧中人多知道什么。人教九下化学可用面料、里料各自的质量和百分比计算整件衣服的成分。 [浙教九上科学](../../content/textbooks/science-zhejiang-grade9-upper-practice.md) · [统编九下语文](../../content/textbooks/chinese-junior-pep-grade9-lower-2018.md) · [人教九下化学](../../content/textbooks/chemistry-junior-pep-nine-lower.md)
+
+此前四科五册新增34项原页选练、65道诊断题。八上数学可判断证明步骤和完全平方的缺项，九年级物理可沿接收链区分选台、恢复信号与播放。两册高中地理分别用油气进口来源图和校园调查辨认统计分母。高中英语选必二第41、44页补齐三项原有分词目标。 [人教八上数学](../../content/textbooks/math-junior-pep-eight-upper.md) · [人教九全物理](../../content/textbooks/physics-junior-pep-nine.md) · [人教高中英语选必二](../../content/textbooks/english-senior-pep-selective.md) · [中图高中地理《区域发展》](../../content/textbooks/geography-senior-regional-cooperation-and-school-surveys.md) · [人教高中地理《资源、环境与国家安全》](../../content/textbooks/geography-senior-regional-cooperation-and-school-surveys.md)
 
 此前五册教材新增49项原页选练、98道诊断题。六下语文可读尼尔斯怎样拦鹅，七上数学可用分配律说明负数乘法符号、按给定尺制换算长度，七上历史第二单元可对读铭文、考古材料和历法记录。高中生物必修2第71–74页用九项活动读基因表达与性状资料，六下道德与法治可给文化交流照片写图注，并区分科技展品模型和实际应用的资料。 [统编七上历史](../../content/textbooks/history-junior.md) · [人教七上数学](../../content/textbooks/math-junior-pep-seven-upper.md) · [统编六下语文](../../content/textbooks/chinese-primary-pep-grade6-lower-2019.md) · [人教高中生物必修2](../../content/textbooks/biology-senior-pep-inheritance.md) · [统编六下道德与法治](../../content/textbooks/civics-grade6.md)
 
@@ -88,7 +90,7 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,297 个知识点，其中 8,295 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。其余八门普通学科还有 1,139 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,304 个知识点，其中 8,302 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。其余八门普通学科还有 1,123 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
 《中外历史纲要（下）》的四个历史材料题组已分别核对教材背景和补充史料。罗塞塔石碑题可从铭文使用的文字和法令年代入手，罗马公民权题可对读敕令与纸草残本的年代，工人状况题可查恩格斯如何结合文献与走访，战后流离失所者题可用档案目录分开登记、迁居和返乡三类证据。四项已接入对应原页。 [大英博物馆展览指南](https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=23) · [吉森大学纸草收藏](https://www.uni-giessen.de/ub/de/ueber-uns/sam/papyri-ostraka-keilschrifttafeln/papyri) · [恩格斯致英国工人](https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch00.htm) · [阿罗尔森档案 DE ITS 3](https://collections.arolsen-archives.org/en/archive/3)
 
