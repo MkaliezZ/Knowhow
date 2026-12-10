@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "required_english_algebra_and_primary_visual_arts",
+  "latest_verified_batch": "yilin_junior_english_ecology_and_yue_physics_motion",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -28539,8 +28539,922 @@
     "first_page_anchored_arts_topics": 16,
     "reused_questions": 28
   },
+  "yilin_junior_english_ecology_and_yue_physics_motion": {
+    "baseline_commit": "270d0e6664531c5037b086aa004c5e2806ea171d",
+    "previous": {
+      "topics": 24338,
+      "questions": 132087,
+      "diagnostic_questions": 132071,
+      "diagnostic_topics": 24274,
+      "links": 34134,
+      "cross_subject_links": 5249,
+      "paired_diagnostic_topics": 23149,
+      "unpaired_diagnostic_topics": 1125
+    },
+    "current": {
+      "topics": 24347,
+      "questions": 132135,
+      "diagnostic_questions": 132119,
+      "diagnostic_topics": 24283,
+      "links": 34145,
+      "cross_subject_links": 5249,
+      "paired_diagnostic_topics": 23158,
+      "unpaired_diagnostic_topics": 1125
+    },
+    "delta": {
+      "topics": 9,
+      "questions": 48,
+      "diagnostic_questions": 48,
+      "diagnostic_topics": 9,
+      "links": 11,
+      "cross_subject_links": 0,
+      "paired_diagnostic_topics": 9,
+      "unpaired_diagnostic_topics": 0
+    },
+    "verified_utc": "2026-12-10T14:00:03.888421+00:00",
+    "subjects": {
+      "english": {
+        "activities": 8,
+        "new_topics": 1,
+        "new_questions": 16,
+        "new_links": 1,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "grade8-upper": 4,
+          "grade8-lower": 3,
+          "grade7-lower": 1
+        }
+      },
+      "biology": {
+        "activities": 7,
+        "new_topics": 3,
+        "new_questions": 12,
+        "new_links": 3,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "pep-ecology-field-records": 7
+        }
+      },
+      "physics": {
+        "activities": 14,
+        "new_topics": 5,
+        "new_questions": 20,
+        "new_links": 7,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "yue-required-one-motion": 14
+        }
+      }
+    },
+    "independent_activities": 29,
+    "practice_question_ids": 58,
+    "distinct_source_pages": 26,
+    "source_files": 26,
+    "original_book_coverage": [
+      {
+        "subject": "英语",
+        "edition": "译林版初中英语（新教材）",
+        "volume": "七年级下册",
+        "registered_topics": 47,
+        "observation_only": 0,
+        "with_page_reference": 47,
+        "with_page_anchored_practice": 46,
+        "missing_practice_topic_ids": [
+          "english.modal-verb-past-correspondence-and-no-participle"
+        ]
+      },
+      {
+        "subject": "英语",
+        "edition": "译林版初中英语（新教材）",
+        "volume": "八年级下册",
+        "registered_topics": 36,
+        "observation_only": 0,
+        "with_page_reference": 36,
+        "with_page_anchored_practice": 36,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "英语",
+        "edition": "译林版初中英语（新教材）",
+        "volume": "八年级上册",
+        "registered_topics": 53,
+        "observation_only": 0,
+        "with_page_reference": 53,
+        "with_page_anchored_practice": 53,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "生物",
+        "edition": "人教版",
+        "volume": "选择性必修2 生物与环境",
+        "registered_topics": 81,
+        "observation_only": 0,
+        "with_page_reference": 81,
+        "with_page_anchored_practice": 81,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "物理",
+        "edition": "粤教版（2017课标）",
+        "volume": "必修第一册",
+        "registered_topics": 16,
+        "observation_only": 0,
+        "with_page_reference": 16,
+        "with_page_anchored_practice": 15,
+        "missing_practice_topic_ids": [
+          "physics.infer-satellite-positioning-from-signal-travel-time-geometry-and-clock-offset"
+        ]
+      }
+    ],
+    "priority_nine": {
+      "topics": 8313,
+      "paired": 8311,
+      "diagnostic_questions": 98030
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1343,
+      "diagnostic_questions": 7021
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 2,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 188,
+      "信息科技": 161,
+      "体育与健康": 349,
+      "艺术": 382,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 43,
+      "综合实践活动": 0
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1167,
+      "groups_with_missing_practice": 615,
+      "priority_nine": {
+        "subject_edition_volume_groups": 770,
+        "groups_with_missing_practice": 377,
+        "unpaired_topic_volume_placements": 861
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 238,
+        "unpaired_topic_volume_placements": 1730
+      }
+    },
+    "sources": {
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/114.jpg": {
+        "sha256": "eca43e6d77c1b0b5105f9a65534541595e24ec9ce9383ac78bf2ba4ced1c9b83",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/114.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/15.jpg": {
+        "sha256": "8b7df19c844babb0482a9d16e13a485b97210e5de372e27e73460c43642d02c2",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/15.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/42.jpg": {
+        "sha256": "a36e623fcacac5bd8832abd2a059c6e8f4eb0ad5cfe439c58196b73cb586464a",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/42.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/14.jpg": {
+        "sha256": "bb061786a2ccc651df65fd2cef504a5136bcb5a709c64d50de1b97099e6eab34",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/14.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/60.jpg": {
+        "sha256": "d1397f307ae940246ea06fbf0af10568bda1daa1452a08347ad7d789bba20f00",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/60.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/63.jpg": {
+        "sha256": "2aa76a30d0a8f76e6214eca8ec07322351d80149b01f0a20518460885976fdaf",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/63.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/105.jpg": {
+        "sha256": "7c0668e28d74a0cc330f46c0c6695e15aeab83b79bd2954e7fe068bf2d6a85e6",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/105.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/98.jpg": {
+        "sha256": "c76f2d28c18090c40c8234adf7265a914f79e784f60b63eeb4f2b4f5a8e96c7c",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/98.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/85.jpg": {
+        "sha256": "847c2a36ec133fb4526396ec2ce1aaf6b7f8d5a45b40c4b360ac2843be1fe91d",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/85.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/27.jpg": {
+        "sha256": "a717095a27c645d54dc6ad8d8a1869906528823334bdb354920004b0b2ac1cd6",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/27.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/41.jpg": {
+        "sha256": "17b8253c28c06ecaa7810b42a6a54a572250c79445490a424593798ce2394d23",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/41.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/116.jpg": {
+        "sha256": "09548869c651b0b31506e1480e2f72f826fb548331a7ec8f4346b66f94395dad",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/116.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/32.jpg": {
+        "sha256": "003846c58afe44f855e585a31879b1a5c6203e5b64cb8437abf7488a510c1dab",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/32.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/29.jpg": {
+        "sha256": "689a82be5285c45354035aca7fe9b3f6e608e8bd7a1dcac9170e845e3daf557f",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/29.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/30.jpg": {
+        "sha256": "84d95e3b038c8d2772e3cab6286b233985e3c981b7ab0aa5af4a64b2af9b5293",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/30.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/106.jpg": {
+        "sha256": "cd3b2bb6364999a91e9461b255853ce88dca4e391eb9e5afe871aaa3363c4779",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/106.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/33.jpg": {
+        "sha256": "f659c89277c0166f707289f7715f0828079fd4c83f22d80800826dec8c77e921",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/33.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/34.jpg": {
+        "sha256": "aa8f9d4d2be06bb0811086ee74c8907d7db01ef4e34c0aa90a8ade3ba8da5326",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/34.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/22.jpg": {
+        "sha256": "368c5225e5a0fa7173e92fa8dc891f0572fbc780e791269999fa5bc7daedf718",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/22.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/28.jpg": {
+        "sha256": "e01ed025d760c84473197ec0f35dbfe4426038955f5eeb55e902e1fe5a39b4e0",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/28.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/38.jpg": {
+        "sha256": "4e4985c78bdb05ce06ef3dd6cc382b8ec62a42feef6c2db6eb51032e6abc6e12",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/38.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/36.jpg": {
+        "sha256": "4f872b222eb8fec0127dbd8d0f21cd13235356bdf4838536f8235ebebb1b0568",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/36.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/35.jpg": {
+        "sha256": "b907d359a3a45cd8e405e615dfcde08d125aab20960c88f667317d80232169ff",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/35.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/37.jpg": {
+        "sha256": "d718c224132b223790c27d3274f48dab0bd8a7555319cc85853d44a18c2ff0ef",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/37.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/31.jpg": {
+        "sha256": "9d700d786299a8bd5349c35fa1fc9395e0926ece632c6220aba1e53dd4c0317c",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/31.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/39.jpg": {
+        "sha256": "1c05f707e48d4bdceac45af2fe12311be30488cafd51dc038323a54782e04905",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/39.jpg"
+      }
+    },
+    "verification": {
+      "release_sha256": "448f01d2f62007aa6c9b29089e084e788029dd26c30448da864d9ccd08528355",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 476,
+        "interrupted": 29,
+        "edges": 11,
+        "activities": 29,
+        "correct_grades": 116,
+        "incorrect_grades_with_feedback": 58,
+        "completed_corrected_retries": 29,
+        "resumed_after_restart": 29,
+        "browser_graded": 58,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 29,
+        "browser_history_resumed": 29,
+        "separate_platform_and_direct_url": 29,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 108,
+        "completed_two_answer_sessions": 284,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 71,
+        "distinct_question_pairs": 34,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 72,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 26,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "物理",
+          "grade": 10,
+          "volumes": 4
+        },
+        {
+          "subject": "生物",
+          "grade": 11,
+          "volumes": 80
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        },
+        {
+          "subject": "英语",
+          "grade": 7,
+          "volumes": 15
+        },
+        {
+          "subject": "英语",
+          "grade": 8,
+          "volumes": 14
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "printed_page_references_verified": 26,
+      "preserved_volume_selectors": 552,
+      "typed_inputs_with_success_and_error_on_edge": 13,
+      "browser_illustrated_questions": 2,
+      "browser_audio_playback": 1,
+      "relation_scope": {
+        "topics": 24347,
+        "links": 34145,
+        "same": 28896,
+        "cross": 5249,
+        "priority": [
+          {
+            "subject": "化学",
+            "same": 574,
+            "linked_subjects": [
+              "体育与健康",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1509,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 985,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4918,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 923,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 780,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "英语",
+            "same": 1117,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 505,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 263,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "math.uniform-speed-distance-time-roles",
+              "unlocks": "physics.scalars-speed",
+              "strength": "required",
+              "reason": "计算分段行程的平均速度前，需要掌握先取指定路程和与它相配的用时、再统一单位求商。"
+            },
+            "subjects": [
+              "数学",
+              "物理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "math.real-line-each-coordinate-has-unique-point",
+              "unlocks": "geography.relative-elevation-from-common-sea-level-datum",
+              "strength": "helpful",
+              "reason": "把负海拔和正海拔放到同一高度数轴上理解差值。"
+            },
+            "subjects": [
+              "数学",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.choose-original-and-secondary-citation",
+              "unlocks": "history.write-short-historical-argument-with-source-and-limits",
+              "strength": "helpful",
+              "reason": "区分转引和原始记录后，能给每条历史论据标明出处和可靠性边界。"
+            },
+            "subjects": [
+              "语文",
+              "历史"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "science.control-variables",
+              "unlocks": "biology.transpiration-flux",
+              "strength": "required",
+              "reason": "比较有叶与无叶装置时要维持其他影响条件一致。"
+            },
+            "subjects": [
+              "科学",
+              "生物"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "english.past-progressive-background",
+              "unlocks": "english.interpret-overlap-without-claiming-matched-starts-and-ends",
+              "strength": "helpful",
+              "reason": "能用过去进行时找出当时的活动后，可以进一步根据 while 核对时间重叠和句子省略的边界。"
+            },
+            "subjects": [
+              "英语",
+              "英语"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "biology.compare-canopy-light-and-understory-composition-after-disturbance",
+              "unlocks": "biology.contrast-a-mid-gradient-density-peak-with-a-continuing-decline",
+              "strength": "helpful",
+              "reason": "先区分林冠条件与林下物种记录，再把单一物种在多个林冠条件下的密度按顺序排列。"
+            },
+            "subjects": [
+              "生物",
+              "生物"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.scalars-speed",
+              "unlocks": "physics.interpret-a-speed-unit-without-assuming-an-hour-of-travel",
+              "reason": "先按实际路程和用时求平均速率，再判断一个写成千米每小时的读数是否可用于整段推算。",
+              "strength": "helpful"
+            },
+            "subjects": [
+              "物理",
+              "物理"
+            ],
+            "cross_subject": false
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/biology-senior-pep-organisms-environment.md",
+      "content/textbooks/biology-senior-pep.md",
+      "content/textbooks/english-junior-yilin-grade7.md",
+      "content/textbooks/english-junior-yilin-grade8.md",
+      "content/textbooks/physics-senior-guangdong-motion.md"
+    ],
+    "scope": "译林英语八上、八下补4个本册点，七下补情态问答。人教高中生物《生物与环境》核7页，四个同印本旧名与正式册使用同页同题。粤教高中物理必修一新增第三至五节的14项运动学练习。",
+    "closed_legacy_textbook_placements": 8,
+    "reused_questions": 10,
+    "same_print_legacy_choices": [
+      {
+        "topic": "biology.ecology-count-observation-effort-and-detection-probability",
+        "printed": 6,
+        "old": {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "选择性必修2 生物与环境",
+          "grade": 12,
+          "unit": "选修阅读 · 现实生活应用",
+          "chapter": "外来生物入侵与防控",
+          "location": "普通高中教科书·生物学选择性必修2 生物与环境，印刷第94页。外来物种入侵与本地生物多样性的关系。",
+          "reference": "https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=103",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc"
+        },
+        "new": {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "选择性必修2 生物与环境",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修阅读 · 现实生活应用",
+          "chapter": "外来生物入侵与防控",
+          "location": "学生用书印刷第6页（文件第15页）。本页的野外调查栏目说明，红外相机在动物经过时留下照片或视频，研究人员随后分析影像。题给照片数和相机工作时长为练习记录。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/15.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.ecology-count-observation-effort-and-detection-probability.pep-ecology-p6-basic",
+            "biology.ecology-count-observation-effort-and-detection-probability.q3"
+          ]
+        },
+        "formal_entry": {
+          "name": "人教版",
+          "volume": "选择性必修2 生物与环境",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 种群及其动态",
+          "chapter": "第1章 种群及其动态 · 第1节 种群的数量特征 · 第6页 · 从相机记录区分出现次数与动物个体数",
+          "location": "学生用书印刷第6页（文件第15页）。本页的野外调查栏目说明，红外相机在动物经过时留下照片或视频，研究人员随后分析影像。题给照片数和相机工作时长为练习记录。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/15.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.ecology-count-observation-effort-and-detection-probability.pep-ecology-p6-basic",
+            "biology.ecology-count-observation-effort-and-detection-probability.q3"
+          ]
+        },
+        "ids": [
+          "biology.ecology-count-observation-effort-and-detection-probability.pep-ecology-p6-basic",
+          "biology.ecology-count-observation-effort-and-detection-probability.q3"
+        ],
+        "source_activity": "第1章 种群及其动态 · 第1节 种群的数量特征 · 第6页 · 从相机记录区分出现次数与动物个体数",
+        "reason": "同一册的已登记高三跨册阅读专题共用正式高二教材本页的基础题与迁移题。旧的对读位置保留。"
+      },
+      {
+        "topic": "biology.ecology-trophic-position-omnivory-and-source-weight",
+        "printed": 51,
+        "old": {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "选择性必修2 生物与环境",
+          "grade": 12,
+          "unit": "选修阅读 · 职业规划前瞻",
+          "chapter": "海洋生物学",
+          "location": "普通高中教科书·生物学选择性必修2 生物与环境，印刷第51页。不同摄食路径构成食物网，同一种生物可处于不同营养位置。",
+          "reference": "https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=60",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc"
+        },
+        "new": {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "选择性必修2 生物与环境",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修阅读 · 职业规划前瞻",
+          "chapter": "海洋生物学",
+          "location": "学生用书印刷第51页（文件第60页）。图3-3自玉米起列蝗虫、蛙、蛇、鹰；邻段还说明鹰直接吃蛙时所处的营养级会改变。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/60.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.ecology-trophic-position-omnivory-and-source-weight.pep-ecology-p51-basic",
+            "biology.ecology-trophic-position-omnivory-and-source-weight.pep-ecology-p51-transfer"
+          ]
+        },
+        "formal_entry": {
+          "name": "人教版",
+          "volume": "选择性必修2 生物与环境",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章 生态系统及其稳定性",
+          "chapter": "第3章 生态系统及其稳定性 · 第1节 生态系统的结构 · 第51页 · 按鹰的实际食物重新数营养级",
+          "location": "学生用书印刷第51页（文件第60页）。图3-3自玉米起列蝗虫、蛙、蛇、鹰；邻段还说明鹰直接吃蛙时所处的营养级会改变。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/60.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.ecology-trophic-position-omnivory-and-source-weight.pep-ecology-p51-basic",
+            "biology.ecology-trophic-position-omnivory-and-source-weight.pep-ecology-p51-transfer"
+          ]
+        },
+        "ids": [
+          "biology.ecology-trophic-position-omnivory-and-source-weight.pep-ecology-p51-basic",
+          "biology.ecology-trophic-position-omnivory-and-source-weight.pep-ecology-p51-transfer"
+        ],
+        "source_activity": "第3章 生态系统及其稳定性 · 第1节 生态系统的结构 · 第51页 · 按鹰的实际食物重新数营养级",
+        "reason": "同一册的已登记高三跨册阅读专题共用正式高二教材本页的基础题与迁移题。旧的对读位置保留。"
+      },
+      {
+        "topic": "biology.ecology-resistance-resilience-separate-metrics",
+        "printed": 76,
+        "old": {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "选择性必修2 生物与环境",
+          "grade": 12,
+          "unit": "选修阅读 · 学业发展基础",
+          "chapter": "生态安全",
+          "location": "普通高中教科书·生物学选择性必修2 生物与环境，印刷第76页。不同生态系统的稳定性与受扰后的恢复。",
+          "reference": "https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=85",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc"
+        },
+        "new": {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "选择性必修2 生物与环境",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修阅读 · 学业发展基础",
+          "chapter": "生态安全",
+          "location": "学生用书印刷第76页（文件第85页）。正文比较受干扰后的恢复速度和时间，旁栏要求区分生态系统的抵抗力与恢复力。题中的两处草地指数和月份均为原创课堂数据。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/85.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.ecology-resistance-resilience-separate-metrics.pep-ecology-p76-basic",
+            "biology.ecology-resistance-resilience-separate-metrics.q3"
+          ]
+        },
+        "formal_entry": {
+          "name": "人教版",
+          "volume": "选择性必修2 生物与环境",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章 生态系统及其稳定性",
+          "chapter": "第3章 生态系统及其稳定性 · 第5节 生态系统的稳定性 · 第76页 · 在同一扰动下分别读取最大偏离和恢复用时",
+          "location": "学生用书印刷第76页（文件第85页）。正文比较受干扰后的恢复速度和时间，旁栏要求区分生态系统的抵抗力与恢复力。题中的两处草地指数和月份均为原创课堂数据。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/85.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.ecology-resistance-resilience-separate-metrics.pep-ecology-p76-basic",
+            "biology.ecology-resistance-resilience-separate-metrics.q3"
+          ]
+        },
+        "ids": [
+          "biology.ecology-resistance-resilience-separate-metrics.pep-ecology-p76-basic",
+          "biology.ecology-resistance-resilience-separate-metrics.q3"
+        ],
+        "source_activity": "第3章 生态系统及其稳定性 · 第5节 生态系统的稳定性 · 第76页 · 在同一扰动下分别读取最大偏离和恢复用时",
+        "reason": "同一册的已登记高三跨册阅读专题共用正式高二教材本页的基础题与迁移题。旧的对读位置保留。"
+      },
+      {
+        "topic": "biology.ecology-protected-area-corridor-connectivity-benefits-tradeoff",
+        "printed": 96,
+        "old": {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "选择性必修2 生物与环境",
+          "grade": 12,
+          "unit": "选修阅读 · 职业规划前瞻",
+          "chapter": "园艺与景观生态学",
+          "location": "普通高中教科书·生物学选择性必修2 生物与环境，印刷第88页。生态保护走廊的设计背景；题目另给通行与监测数据。",
+          "reference": "https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=97",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc"
+        },
+        "new": {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "选择性必修2 生物与环境",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修阅读 · 职业规划前瞻",
+          "chapter": "园艺与景观生态学",
+          "location": "学生用书印刷第96页（文件第105页）。拓展应用写明道路、农田等干扰把秦岭大熊猫分成若干局域种群，并提问连接分布区为何有利。原页没有给出建成后的动物通行次数。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/105.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.ecology-protected-area-corridor-connectivity-benefits-tradeoff.pep-ecology-p96-basic",
+            "biology.ecology-protected-area-corridor-connectivity-benefits-tradeoff.pep-ecology-p96-transfer"
+          ]
+        },
+        "formal_entry": {
+          "name": "人教版",
+          "volume": "选择性必修2 生物与环境",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第4章 人与环境",
+          "chapter": "第4章 人与环境 · 第2节 生物多样性及其保护 · 第96页 · 从秦岭分布区的分割区分连片规划与实测通行",
+          "location": "学生用书印刷第96页（文件第105页）。拓展应用写明道路、农田等干扰把秦岭大熊猫分成若干局域种群，并提问连接分布区为何有利。原页没有给出建成后的动物通行次数。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/105.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.ecology-protected-area-corridor-connectivity-benefits-tradeoff.pep-ecology-p96-basic",
+            "biology.ecology-protected-area-corridor-connectivity-benefits-tradeoff.pep-ecology-p96-transfer"
+          ]
+        },
+        "ids": [
+          "biology.ecology-protected-area-corridor-connectivity-benefits-tradeoff.pep-ecology-p96-basic",
+          "biology.ecology-protected-area-corridor-connectivity-benefits-tradeoff.pep-ecology-p96-transfer"
+        ],
+        "source_activity": "第4章 人与环境 · 第2节 生物多样性及其保护 · 第96页 · 从秦岭分布区的分割区分连片规划与实测通行",
+        "reason": "同一册的已登记高三跨册阅读专题共用正式高二教材本页的基础题与迁移题。旧的对读位置保留。"
+      }
+    ]
+  },
   "next_focus": {
-    "subject": "优先九科已登记 8,304 个知识点，8,302 个已有同页基础和迁移题，剩余 2 个均在高中生物。其他八科有 1,123 个待配。优先九科按版本、册次另有 869 处待配。继续核对教材实际版别和课内细分知识点，小语种后置。",
+    "subject": "优先九科已登记 8,313 个知识点，8,311 个已有同页基础和迁移题，剩余 2 个均在高中生物。其他八科有 1,123 个待配。优先九科按版本、册次另有 861 处待配。继续核对教材实际版别和课内细分知识点，小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

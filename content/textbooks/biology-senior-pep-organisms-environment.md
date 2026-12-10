@@ -1,6 +1,6 @@
 # 人教版《生物与环境》逐页选练
 
-选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 78 个知识点都有本册基础题与迁移题，合计 82 组、164 道不同的题，分布在 57 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
+选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 81 个知识点都有本册基础题与迁移题，合计 89 组、177 道不同的题，分布在 61 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 34 页分辨动物借活动时段调温与通过排泄节水的两条途径。第 107 页把矿区幼苗成活记录与下游水质监测分别用于判断复绿和隔离效果。
 
@@ -107,3 +107,21 @@
 | [第 105 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=114) | 用进出水负荷与运行时序评价人工湿地净化 | 从湿地恢复案例出发，核对题给进出水负荷及时段。 |
 | [第 107 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=116) | 用坡面、下游与建设进度交叉验证生态恢复工程 | 以矿区生态恢复为背景，对照题给施工和坡面、下游记录。 |
 | [第 107 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=116) | 用覆盖层和渗水对照检验矿区复绿与污染隔离 | 分别为植被恢复和隔离效果选择可重复、可比较的观测。 |
+
+## 种群调查、食物网与保护资料
+
+在高二正式册名中可通过原节名或下表页内活动练习。高三“人教版（高中选修跨册阅读）”沿用同一本书，其中四个专题可进入相同的基础题与迁移题。
+
+| 教材页 | 页内活动 | 读图与资料范围 |
+| --- | --- | --- |
+| [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/15.jpg) | 从相机记录区分出现次数与动物个体数 | 本页的野外调查栏目说明，红外相机在动物经过时留下照片或视频，研究人员随后分析影像。题给照片数和相机工作时长为练习记录。 |
+| [第 13 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/22.jpg) | 在同一郁闭度梯度上比较两种草本的密度走势 | 原表将三种草本的平均密度按六个林冠郁闭度排列。基础题抽取其中两个物种、三个组，保留原始数值和每平方米单位。 |
+| [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/60.jpg) | 按鹰的实际食物重新数营养级 | 图3-3自玉米起列蝗虫、蛙、蛇、鹰；邻段还说明鹰直接吃蛙时所处的营养级会改变。 |
+| [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/85.jpg) | 在同一扰动下分别读取最大偏离和恢复用时 | 正文比较受干扰后的恢复速度和时间，旁栏要求区分生态系统的抵抗力与恢复力。题中的两处草地指数和月份均为原创课堂数据。 |
+| [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/98.jpg) | 分开计算森林覆盖率的变化并判断林分组成 | 《塞罕坝今昔》分别记载建场前和2014年森林覆盖率，又在正文叙述多种树种及混交。两类资料可以分开核对。 |
+| [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/105.jpg) | 从秦岭分布区的分割区分连片规划与实测通行 | 拓展应用写明道路、农田等干扰把秦岭大熊猫分成若干局域种群，并提问连接分布区为何有利。原页没有给出建成后的动物通行次数。 |
+| [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/106.jpg) | 从白头叶猴的两次约数判断数量变化的范围 | 白头叶猴资料列出广西20世纪80年代初的约数及书中后期达到的数量级，未列逐年调查表或各保护措施单独贡献。 |
+
+高三“外来生物入侵与防控”可选第 6 页的调查记录，“海洋生物学”可选第 51 页的食物链，“生态安全”可选第 76 页的稳定性，“园艺与景观生态学”可选第 96 页的栖息地连通。照片与数量记录仅用于资料判断。实地调查还需学生保留时间、范围与观察记录。
+
+另三个专题仍待补齐。第 16 页没有同口径捕捞努力和年度存量资料；第 97 页没有用于评价设施的动物行为时长；农田养分题需同一边界的年度收支和区域条件。

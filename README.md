@@ -2,11 +2,13 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,338 个知识点和发展目标，以及 132,071 道诊断题。34,134 条关系中有 5,249 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,302 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 2 个待配。其余八门普通学科另有 1,123 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,128 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,347 个知识点和发展目标，以及 132,119 道诊断题。34,145 条关系中有 5,249 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,311 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 2 个待配。其余八门普通学科另有 1,123 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,128 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
 
-三册教材和一份概率拓展读物增加46项原页选练、64道新题。高中英语可从日记中分辨亲历与转述，七上数学可用整式解释拼图共边怎样改变周长。二上美术的四个单元都可从原课名进入，学生可先看图判断折边的位置，再展开自己的作品检查两翼是否相连。 [人教高中英语必修第三册](content/textbooks/english-senior-pep-required.md) · [人教七上数学（2012年审定本）](content/textbooks/math-junior-pep-seven-upper-2012.md) · [人教二上美术](content/textbooks/arts-primary-pep-visual.md)
+五册教材增加29项原页选练，使用58道不同的题，其中48道为新编。译林八上、八下英语都已配齐本册登记点。高中生物可从塞罕坝资料分别读出覆盖率与树种组成，粤教高一物理可用纸带两侧的点距估计某个时刻的速度。 [译林八上英语](content/textbooks/english-junior-yilin-grade8.md) · [人教生物学选必2《生物与环境》](content/textbooks/biology-senior-pep-organisms-environment.md) · [粤教高中物理必修第一册](content/textbooks/physics-senior-guangdong-motion.md)
 
-上一批三册九年级教材新增33项原页选练、66道诊断题。浙教九上科学有16个原先缺同页题组的知识点可选练，包括比较溶液鉴别记录和能源统计。统编九下语文可依据报信手势与出场顺序，说清观众比剧中人多知道什么。人教九下化学可用面料、里料各自的质量和百分比计算整件衣服的成分。 [浙教九上科学](content/textbooks/science-zhejiang-grade9-upper-practice.md) · [统编九下语文](content/textbooks/chinese-junior-pep-grade9-lower-2018.md) · [人教九下化学](content/textbooks/chemistry-junior-pep-nine-lower.md)
+上一批三册教材和一份概率拓展读物增加46项原页选练、64道新题。高中英语可从日记中分辨亲历与转述，七上数学可用整式解释拼图共边怎样改变周长。二上美术的四个单元都可从原课名进入，学生可先看图判断折边的位置，再展开自己的作品检查两翼是否相连。 [人教高中英语必修第三册](content/textbooks/english-senior-pep-required.md) · [人教七上数学（2012年审定本）](content/textbooks/math-junior-pep-seven-upper-2012.md) · [人教二上美术](content/textbooks/arts-primary-pep-visual.md)
+
+此前三册九年级教材新增33项原页选练、66道诊断题。浙教九上科学有16个原先缺同页题组的知识点可选练，包括比较溶液鉴别记录和能源统计。统编九下语文可依据报信手势与出场顺序，说清观众比剧中人多知道什么。人教九下化学可用面料、里料各自的质量和百分比计算整件衣服的成分。 [浙教九上科学](content/textbooks/science-zhejiang-grade9-upper-practice.md) · [统编九下语文](content/textbooks/chinese-junior-pep-grade9-lower-2018.md) · [人教九下化学](content/textbooks/chemistry-junior-pep-nine-lower.md)
 
 此前四科五册新增34项原页选练、65道诊断题。八上数学可判断证明步骤和完全平方的缺项，九年级物理可沿接收链区分选台、恢复信号与播放。两册高中地理分别用油气进口来源图和校园调查辨认统计分母。高中英语选必二第41、44页补齐三项原有分词目标。 [人教八上数学](content/textbooks/math-junior-pep-eight-upper.md) · [人教九全物理](content/textbooks/physics-junior-pep-nine.md) · [人教高中英语选必二](content/textbooks/english-senior-pep-selective.md) · [中图高中地理《区域发展》](content/textbooks/geography-senior-regional-cooperation-and-school-surveys.md) · [人教高中地理《资源、环境与国家安全》](content/textbooks/geography-senior-regional-cooperation-and-school-surveys.md)
 
@@ -302,7 +304,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 人教版初中英语七年级上、下册分别有 113 和 107 处可独立测评的栏目，覆盖听说、语音、语法、读写、项目和附录。两册合计关联 343 道去重诊断题，七下不规则动词表的 100 个词有对应题证。[七年级上册逐页对照](content/textbooks/english-junior-pep-grade7-upper.md) · [七年级下册逐页对照](content/textbooks/english-junior-pep-grade7-lower.md)
 
-译林版初中英语七年级上下册有 234 处可筛选栏目，覆盖 16 个单元、4 个项目、配套练习与附录。两册关联 312 道唯一诊断题，含 208 道新编题与 78 段原创配音。七下附录 101 个不规则动词均有题证。[译林版七年级逐页对照](content/textbooks/english-junior-yilin-grade7.md)
+译林版初中英语七年级上下册有 237 处可筛选栏目，覆盖 16 个单元、4 个项目、配套练习与附录。两册关联 314 道不同诊断题，另有 78 段原创配音。七下附录 101 个不规则动词均有题证。[译林版七年级逐页对照](content/textbooks/english-junior-yilin-grade7.md)
 
 外研版初中英语七年级上册按国家平台 2026 年上架的六三学制修订本登记 145 处栏目。Starter、六个单元及附录可逐栏练基础题与迁移题，正文和附录活动关联 98 道唯一诊断题，含 50 道原创题、24 段配音。书后 331 个词项均可单独练基础题和迁移题，关联 655 道唯一诊断题，其中 266 道为原创。 [外研版七上逐页对照](content/textbooks/english-junior-fltrp-grade7-upper.md)
 
@@ -356,7 +358,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 人教版初中英语九年级下册已按 2024 审定版公开书影核对五个单元正文。全册 248 个词项与专名、101 个不规则动词均可逐项练习。207 个 A–Z 入口与单元词表共用题目，两部选学戏剧有 13 个分幕或分场练习。全册现有 688 个入口，关联 74 个知识点和 894 道去重诊断题。 [九下印刷书影对照](content/textbooks/english-junior-pep-grade9-lower.md)
 
-译林版初中英语八年级上下册有 247 处可筛选栏目，覆盖 16 个单元、4 个项目、配套练习与附录。两册关联 320 道唯一题，含 216 道原创题和 46 段配音。两个附录的 101 个不规则动词已逐词匹配。[译林版八年级逐页对照](content/textbooks/english-junior-yilin-grade8.md)
+译林版初中英语八年级上下册有 264 处可筛选栏目，覆盖 16 个单元、4 个项目、配套练习与附录。两册关联 334 道不同诊断题，另有 46 段配音。两个附录的 101 个不规则动词已逐词匹配。[译林版八年级逐页对照](content/textbooks/english-junior-yilin-grade8.md)
 
 鲁教人教版五四学制英语八年级上册有 1,125 个选练入口，关联 90 个知识点和 1,294 道去重诊断题。第 109–117 页的 455 个词项均可逐项练习，其中 410 个能从第 118–126 页 A–Z 索引进入同一道基础题和迁移题，另有 45 个只列在单元词表的专名。[鲁教人教五四学制八上逐页对照](content/textbooks/english-junior-lujiao-54-grade8-upper.md)
 

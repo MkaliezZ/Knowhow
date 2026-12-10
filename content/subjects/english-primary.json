@@ -216584,6 +216584,51 @@
             "english.distinguish-english-future-predictions-from-observations.fltrp5-upper-wordlist-bright-basic",
             "english.distinguish-english-future-predictions-from-observations.fltrp5-upper-wordlist-bright-transfer"
           ]
+        },
+        {
+          "name": "译林版初中英语（新教材）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 8 Safe and sound",
+          "chapter": "Unit 8 Safe and sound · Integration · A1 阅读 · 第115页 · 核对报道中已发生的事与可能发展的影响",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/116.jpg",
+          "location": "译林版修订本印刷第115页，国家平台第116图。本页并列两则教材新闻。第二则用已发生的事件和 may 引导的可能影响来写不同证据状态。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec138881-112c-779f-2fdf-c744667107d3&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.distinguish-english-future-predictions-from-observations.yilin-grade8-upper-p115-basic",
+            "english.distinguish-english-future-predictions-from-observations.yilin-grade8-upper-p115-transfer"
+          ]
+        },
+        {
+          "name": "译林版初中英语（新教材）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 8 Safe and sound",
+          "chapter": "Integration · A1 阅读",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/116.jpg",
+          "location": "译林版修订本印刷第115页，国家平台第116图。本页并列两则教材新闻。第二则用已发生的事件和 may 引导的可能影响来写不同证据状态。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec138881-112c-779f-2fdf-c744667107d3&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.distinguish-english-future-predictions-from-observations.yilin-grade8-upper-p115-basic",
+            "english.distinguish-english-future-predictions-from-observations.yilin-grade8-upper-p115-transfer"
+          ]
+        },
+        {
+          "name": "译林版初中英语（新教材）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 8 Safe and sound",
+          "chapter": "Unit 8 Safe and sound · Integration · A1 阅读",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/116.jpg",
+          "location": "译林版修订本印刷第115页，国家平台第116图。本页并列两则教材新闻。第二则用已发生的事件和 may 引导的可能影响来写不同证据状态。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec138881-112c-779f-2fdf-c744667107d3&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.distinguish-english-future-predictions-from-observations.yilin-grade8-upper-p115-basic",
+            "english.distinguish-english-future-predictions-from-observations.yilin-grade8-upper-p115-transfer"
+          ]
         }
       ]
     },
@@ -484106,6 +484151,38 @@
       ],
       "correct": 0,
       "transfer": true
+    },
+    {
+      "id": "english.distinguish-english-future-predictions-from-observations.yilin-grade8-upper-p115-basic",
+      "topic": "english.distinguish-english-future-predictions-from-observations",
+      "prompt": "The second report says that fires hit parts of Australia and later uses may for effects on homes. Which summary keeps the difference?",
+      "hint": "关注叙述已经发生的动词，并圈出 may。",
+      "feedback": "文字把已发生的火灾与可能出现的进一步后果分开，不可用预测替代实测或见闻。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "All the predicted damage had already happened throughout Australia.",
+        "Fires had already hit some areas. Damage to many more homes was presented as possible.",
+        "The fires were only a possibility and had not reached any area."
+      ],
+      "correct": 1,
+      "textbook_only": true
+    },
+    {
+      "id": "english.distinguish-english-future-predictions-from-observations.yilin-grade8-upper-p115-transfer",
+      "topic": "english.distinguish-english-future-predictions-from-observations",
+      "prompt": "An exercise report says a stream reached the lower path at noon. It may cover the upper path by evening. Which headline is supported now?",
+      "hint": "把现在已经记录到的范围，与未来可能范围并排列出来。",
+      "feedback": "已报告的范围是下层路。上层路只是有可能稍后受影响。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Both paths were under water by noon.",
+        "The upper path cannot be affected at any time.",
+        "Water reached the lower path. The upper path could be affected later."
+      ],
+      "correct": 2,
+      "textbook_only": true
     }
   ]
 }

@@ -1,4 +1,4 @@
-# 粤教版高中物理必修第一册 · 位置与位移
+# 粤教版高中物理必修第一册 · 运动的描述
 
 学生在学习页选择高中物理、高一、粤教版（2017课标）、必修第一册，可从第二节的四个活动进入成对练习。以学生用书印刷页为准，本节电子图号比印刷页码大 13。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b10989ae-52a4-4b32-ad3f-0e8867744635&catalogType=tchMaterial&subCatalog=tchMaterial)
 
@@ -9,4 +9,27 @@
 | [13](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/26.jpg) | 按两个垂直方向确定终点与位移 | 练习第2题在东西、南北坐标轴上给出两段互相垂直的行程，要求比较路程与有向位移。 |
 | [13](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/26.jpg) | 比较整圈与半圈的端点 | 练习第3题以跑道图比较绕完整圈后路程与位移，鼓励学生先确认终点。 |
 
-本册已登记三个知识点，其中两个有本册的同页题组。第 11 页的北斗资料可用来比较各阶段的服务区域。解释传播时间、几何约束和接收机钟差仍需另核正文。
+第二节最初登记三个知识点，其中两个有本册的同页题组。第 11 页的北斗资料可用来比较各阶段的服务区域。解释传播时间、几何约束和接收机钟差仍需另核正文。
+
+## 第三至五节的速度测量与加速度
+
+第一章第三节《速度》、第四节《测量直线运动物体的瞬时速度》、第五节《加速度》从印刷第14至26页连续设14组练习。全册现有16个登记点，其中15个已配本册题组。卫星定位的信号传播、几何约束和钟差仍缺同页材料。学生从高一选择原节名或具体活动均可进入。 [书名和版次](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/3.jpg) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/12.jpg)
+
+| 原课与印刷页 | 练习目标 | 同页依据 |
+| --- | --- | --- |
+| 第三节 速度 [第14页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/27.jpg) | 读懂“每小时”而不误算实际路程 | 开头以短时行车与车速单位引出问题，正文用等时比位移、等位移比时间建立速度的比值定义。 |
+| 第三节 速度 [第15页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/28.jpg) | 从相同起止点和用时比较三条路径 | 图1-3-1三条路径同时从A到B并同时到达。正文分别用位移与路程说明平均速度、平均速率。 |
+| 第三节 速度 [第16页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/29.jpg) | 为车速表示数补足方向与符号 | 图1-3-4和正文说明车速表显示的是瞬时速率，不能显示运动方向。同页说明直线运动可用正负号表示方向。 |
+| 第三节 速度 [第17页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/30.jpg) | 把同一时刻的速度落在正确坐标上 | 图1-3-5、1-3-6把小车的时刻和速度成对表示。两辆车都向右，其中一辆速度—时间图线却向下倾斜。 |
+| 第三节 速度 [第18页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/31.jpg) | 用两个通过时刻核算一段路的平均速率 | 图1-3-7给出前后两个监控点，正文说明以区间长度和两个通过时刻计算平均车速，并将其与单点测速比较。 |
+| 第四节 测量直线运动物体的瞬时速度 [第19页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/32.jpg) | 把打点频率换成相邻点的时间尺度 | 两种打点计时器按相等时间打点，正文明确50 Hz时两点间隔0.02 s。题目只使用已给记录。 |
+| 第四节 测量直线运动物体的瞬时速度 [第20页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/33.jpg) | 在时间范围和刻度分辨力之间选择局部估计 | 图1-4-3在E两侧选择D、F，用平均速度近似E点的瞬时速度。正文也提示位移过小时相对测量误差会增大。 |
+| 第四节 测量直线运动物体的瞬时速度 [第21页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/34.jpg) | 分清原始打点与每隔一段时间选取的计数点 | 页上给出n个连续点对应n−1个间隔，又在斜面小车的纸带上每0.1 s标一个计数点。表头将点数与间隔数分列。 |
+| 第四节 测量直线运动物体的瞬时速度 [第22页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/35.jpg) | 把一次遮光时长配给沿运动方向的遮光宽度 | 数字计时器自光束被挡开始计时、恢复时截止。正文还区分通过两个光电门的另一种计时。 |
+| 第四节 测量直线运动物体的瞬时速度 [第23页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/36.jpg) | 在等时间纸带上划出近似匀速的区段 | 练习3给出带字母的纸带，要求依据点距区分匀速段和变速段。练习的距离数组另给。 |
+| 第四节 测量直线运动物体的瞬时速度 [第23页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/36.jpg) | 从目标点前后两段点距估算速度 | 练习5逐段列出纸带距离和50 Hz频率，要求估计各中间点的速度。两侧数据必须对应同一目标点。 |
+| 第五节 加速度 [第24页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/37.jpg) | 用速度变化量和用时比较变化快慢 | 讨论并列匀速飞行、启动和减速三种记录，提出速度大小、速度变化量和变化快慢可以有不同排序。正文用速度变化与用时的比定义加速度。 |
+| 第五节 加速度 [第25页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/38.jpg) | 用共同正方向解释上行或下行电梯的减速 | 本页图1-5-1把速度变化与加速度的方向对应起来，例题设向上为正，电梯正向上运行并减速到零。 |
+| 第五节 加速度 [第26页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/39.jpg) | 从电梯速度图的平段与斜段读取加速度 | 图1-5-2用两点的速度差与时间差比较斜率。图1-5-3的电梯速度图有加速、匀速和减速三段。 |
+
+学生可直接在纸上核对实验记录。对实际测量的评价还需观察打点记录是否清楚、两道光电门的计时范围是否选对，以及学生怎样记录测量条件。数值题会注明单位，迁移数据以题给条件为准。

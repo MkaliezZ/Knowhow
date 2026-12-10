@@ -6,15 +6,15 @@
 
 八年级下册 · [学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b33b5100-d1f9-427e-a9d6-03336612895a&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页 ISBN 978-7-5753-1020-8](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772166188152/transcode/image/3.jpg) · [目录左页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/5.jpg) · [目录右页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772166188152/transcode/image/6.jpg)
 
-在学习页选择英语、八年级、译林版初中英语（新教材）和相应册次，再选择具体栏目。同一能力可用于正文、复习和作品准备，合计按知识点和题号去重。
+在学习页选择英语、八年级、译林版初中英语（新教材）和相应册次，再选择具体栏目。同一能力可用于正文、复习和作品准备，栏目按同册可选的不同名称统计，原课名和具体选练名可进入同一题组。知识点和题号分别去重。
 
 | 册次 | 可独立筛选的栏目 | 关联知识点 | 唯一诊断题 |
 | --- | ---: | ---: | ---: |
-| 八年级上册 | 128 | 49 | 224 |
-| 八年级下册 | 119 | 34 | 202 |
-| 两册去重合计 | 247 | 72 | 320 |
+| 八年级上册 | 140 | 53 | 232 |
+| 八年级下册 | 124 | 36 | 208 |
+| 两册去重合计 | 264 | 76 | 334 |
 
-16 个单元、4 个项目与 48 个 Workbook 栏目均有基础题和迁移题。八上 8 个 Word power 栏目分别练习词缀或构词。新增 6 个知识点、216 道原创题和 46 段配音，其中 41 个栏目可抽到两类有声题。为 46 条现行课标要求补充题证，8 道题可直接输入词形或短句。学生的真实交流、成篇写作和作品评估按下表留课堂证据。一般词表目前有主题词、构词和部分专名诊断，仍需逐词核对。
+16 个单元、4 个项目与 48 个 Workbook 栏目均有基础题和迁移题。八上 8 个 Word power 栏目分别练习词缀或构词。首次逐册登记时新增 6 个知识点、216 道原创题和 46 段配音，其中 41 个栏目可抽到两类有声题。为 46 条现行课标要求补充题证，8 道题可直接输入词形或短句。学生的真实交流、成篇写作和作品评估按下表留课堂证据。一般词表目前有主题词、构词和部分专名诊断，仍需逐词核对。
 
 不定式和被动结构按义教课标附录的建议年级登记，同时保留译林版八年级教材的筛选入口。这样可按实际用书练习，在九年级按课标复习。原书材料保留页码与链接，题干、例子和听力脚本独立编写。
 
@@ -392,3 +392,17 @@
 ## 验收
 
 实际 Rust 服务完成 2,606 次符合预期的 HTTP 请求。全部 247 个栏目均可检索和作答。320 道不同题均实际判分，216 道新题逐题核对错因反馈。46 段录音核对 PCM 内容、有效字节区间和越界处理。从前置、后续两端查询 42 次，并核对两端课标来源与基础及迁移题。2 个旧版 SQLite 会话可在新版续答，2 个新会话通过重启续答。格式、69 项 Rust 测试、Clippy、课标检查与覆盖门槛均通过。
+
+## 原页补充选练
+
+八上成绩表分别比较用时与距离。安全单元区分发生时刻、进行状态和预测语气。八下用同一留言里的 he’s 和 visit 核对句法位置，并从线上参观对话复核截至当前的次数。
+
+| 册次 | 印刷页 | 选练内容 |
+| --- | --- | --- |
+| 八年级上册 | [第 13 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/14.jpg) | 在同一张成绩表里分别比较游泳用时和跳远距离 |
+| 八年级上册 | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/114.jpg) | 从 while 判断活动重叠及能确定的时刻 |
+| 八年级上册 | [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/116.jpg) | 在英文新闻里展开时间缩写并保留约数 |
+| 八年级上册 | [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/116.jpg) | 核对报道中已发生的事与可能发展的影响 |
+| 八年级下册 | [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/41.jpg) | 根据后接名词或分词还原两个 he’s |
+| 八年级下册 | [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/41.jpg) | 从同一留言读出 visit 的动作与名词用法 |
+| 八年级下册 | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/42.jpg) | 按 so far 核对线上参观是截至当前的记录 |
