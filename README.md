@@ -2,11 +2,13 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,205 个知识点和发展目标，以及 131,436 道诊断题。33,969 条关系中有 5,235 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,170 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,193 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,116 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,221 个知识点和发展目标，以及 131,516 道诊断题。33,990 条关系中有 5,236 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,186 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,193 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,116 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
 
-六科新增 78 项教材原页选练。高中英语必修三用9项活动练习听辨、人物传记和短评，冀教四上数学用8项活动比较尺制和量器。七上生物有10项图表判读，浙教八上科学有34项，28个原有科学知识点首次配齐同页题组。小学道德与法治四册补入10项，高中历史《经济与社会生活》补入7项交通史材料研读。 [人教高中英语必修三](content/textbooks/english-senior-pep-required.md) · [冀教四上数学](content/standards/math.md#冀教版四年级上册度量衡的故事) · [人教七上生物](content/textbooks/biology-junior-pep-seven-upper.md) · [浙教八上科学](content/textbooks/science-zhejiang-grade8-upper-practice.md) · [低年级道德与法治](content/textbooks/civics-grade1.md) · [高中历史《经济与社会生活》](content/textbooks/history-senior-economic-and-social-life.md)
+三册教材新增52项原页选练。统编语文三年级下册补入12项，原来缺本册题组的4个知识点均已配齐。人教八上物理2012年审定本新增31项，覆盖六章26个编号小节和第五章小结。人教历史选修6《实验化学》新增9项，学生可从教材数据判断平行测量的差异和计算结果。 [统编三下语文](content/textbooks/chinese-primary-pep-grade3-lower.md) · [人教八上物理2012年审定本](content/textbooks/physics-junior-pep-eight-upper-2012.md) · [人教历史选修6《实验化学》](content/textbooks/chemistry-senior-pep-experimental-chemistry.md)
 
-上一批六科新增31项教材原页选练。人教八上英语有 11 项，含辨认确认语气的两段原创录音。沪教四上数学用 5 项活动练习五种运算律，统编九上语文用 3 项活动细读文言文。粤教高中物理用 4 项活动区分位移与路程，苏教高中化学用 3 项活动分析析铜、腐蚀和反应速率，湘教高中地理用 5 项活动读矿区铁路图、碳排放资料和三条控制线。 [人教八上英语](content/textbooks/english-junior-pep-grade8-upper.md) · [沪教四上数学](content/standards/math.md) · [统编九上语文](content/textbooks/chinese-junior-pep-grade9-upper.md) · [苏教高中化学](content/textbooks/chemistry-senior-sujiao-reaction-principles.md) · [湘教高中地理](content/textbooks/geography-senior-hunan-resource-security.md) · [粤教高中物理](content/textbooks/physics-senior-guangdong-motion.md)
+上一批六科新增78项教材原页选练。高中英语必修三用9项活动练习听辨、人物传记和短评，冀教四上数学用8项活动比较尺制和量器。七上生物有10项图表判读，浙教八上科学有34项，28个原有科学知识点首次配齐同页题组。小学道德与法治四册补入10项，高中历史《经济与社会生活》补入7项交通史材料研读。 [人教高中英语必修三](content/textbooks/english-senior-pep-required.md) · [冀教四上数学](content/standards/math.md#冀教版四年级上册度量衡的故事) · [人教七上生物](content/textbooks/biology-junior-pep-seven-upper.md) · [浙教八上科学](content/textbooks/science-zhejiang-grade8-upper-practice.md) · [低年级道德与法治](content/textbooks/civics-grade1.md) · [高中历史《经济与社会生活》](content/textbooks/history-senior-economic-and-social-life.md)
+
+此前六科新增31项教材原页选练。人教八上英语有 11 项，含辨认确认语气的两段原创录音。沪教四上数学用 5 项活动练习五种运算律，统编九上语文用 3 项活动细读文言文。粤教高中物理用 4 项活动区分位移与路程，苏教高中化学用 3 项活动分析析铜、腐蚀和反应速率，湘教高中地理用 5 项活动读矿区铁路图、碳排放资料和三条控制线。 [人教八上英语](content/textbooks/english-junior-pep-grade8-upper.md) · [沪教四上数学](content/standards/math.md) · [统编九上语文](content/textbooks/chinese-junior-pep-grade9-upper.md) · [苏教高中化学](content/textbooks/chemistry-senior-sujiao-reaction-principles.md) · [湘教高中地理](content/textbooks/geography-senior-hunan-resource-security.md) · [粤教高中物理](content/textbooks/physics-senior-guangdong-motion.md)
 
 四科新增 56 项原页选练。外研七下英语有 6 项，三处听力活动配有 6 段原创录音。四上、六上道德与法治有 9 项。苏教五上科学有 15 项，学生从实测条件和记录判断力与运动。高中艺术《音乐情境表演》有 26 项，可比较旋律、声部、唱词和舞台行动。 [外研七下英语](content/textbooks/english-junior-fltrp-grade7-lower.md) · [四上道德与法治](content/textbooks/civics-grade4.md) · [六上道德与法治](content/textbooks/civics-grade6.md) · [苏教五上科学](content/textbooks/science-sujiao-grade5-upper-practice.md) · [高中艺术《音乐情境表演》](content/textbooks/arts-senior-pep-musical-scenarios.md)
 
@@ -78,7 +80,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 人教二下数学的 46 个在库点全部配齐本册原页题组，覆盖七个目录板块。高中地理《自然地理基础》的 49 个在库点也已配齐，含山区道路、同转角的自转路程、溶质淋溶和地图中时令水体的判读。 [二下数学](content/textbooks/math-primary-pep-two-lower.md) · [自然地理基础](content/textbooks/geography-senior-pep-physical-foundations.md)
 
-物理现有 655 个知识点，全部能从教材、课标或有页码的资料进入同页基础题和迁移题。高中选择性必修第一册的 64 个在库点均已配齐本册题组，含课题研究中的斜面摆。三个高中选修系列另外补齐 10 个在库点，手机发展与智能手机功能分两条课标要求选练。 [物理选择性必修第一册](content/textbooks/physics-senior-pep-select-first.md) · [高中物理选修课标原页](content/standards/physics-elective-page-practice.md)
+物理现有 664 个知识点，全部能从教材、课标或有页码的资料进入同页基础题和迁移题。高中选择性必修第一册的 67 个在库点均已配齐本册题组，含课题研究中的斜面摆。三个高中选修系列另外补齐 10 个在库点，手机发展与智能手机功能分两条课标要求选练。 [物理选择性必修第一册](content/textbooks/physics-senior-pep-select-first.md) · [高中物理选修课标原页](content/standards/physics-elective-page-practice.md)
 
 人教三上数学的 47 个、高中英语必修第一册的 60 个在库知识点均有本册原页基础题和迁移题。数学第 95–97 页接入航线里程、分数墙和同一路线的路段距离。英语第 8 页让学生换一种说法解释人物习惯，第 39 页区分课文明说、根据文字推断和读者自己的经验。 [三上数学](content/textbooks/math-primary-pep-three-upper.md) · [高中英语必修第一册](content/textbooks/english-senior-pep-required-first-activities.md)
 

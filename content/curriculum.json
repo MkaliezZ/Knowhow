@@ -258,6 +258,36 @@
             "physics.mass-per-volume.q1",
             "physics.mass-per-volume.q2"
           ]
+        },
+        {
+          "name": "人教版",
+          "grade": 8,
+          "band": "初中",
+          "volume": "八年级上册",
+          "unit": "质量与密度",
+          "chapter": "第2节 密度 · 第114页 · 以同一样品的质量体积之比判断密度",
+          "location": "2012年审定学生用书印刷第114页，PDF第119页。本页给出质量与体积之比及单位，并说明密度在数值上对应单位体积的质量。",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=119",
+          "diagnostic_questions": [
+            "physics.mass-per-volume.q1",
+            "physics.mass-per-volume.q4"
+          ]
+        },
+        {
+          "name": "人教版",
+          "grade": 8,
+          "band": "初中",
+          "volume": "八年级上册",
+          "unit": "质量与体积",
+          "chapter": "第2节 密度",
+          "location": "2012年审定学生用书印刷第114页，PDF第119页。本页给出质量与体积之比及单位，并说明密度在数值上对应单位体积的质量。",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=119",
+          "diagnostic_questions": [
+            "physics.mass-per-volume.q1",
+            "physics.mass-per-volume.q4"
+          ]
         }
       ]
     },
@@ -943,6 +973,21 @@
           "grade_range": [
             4,
             4
+          ]
+        },
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "三年级下册",
+          "band": "小学",
+          "grade": 3,
+          "unit": "第四单元",
+          "chapter": "语文园地四 · 看流程图介绍手工过程 · 第56页 · 用前后材料和动作为“抄”选择合适的意思",
+          "location": "学生书印刷第56页，国家平台第61图。造纸流程图列出五步，示例句描述用竹帘从纸浆中抄起一部分、成薄片后晾干。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/61.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e107655-5128-451f-84e5-d158725c537b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.context-clue.pep3l-p56-basic",
+            "chinese.context-clue.pep3l-p56-transfer"
           ]
         }
       ]
@@ -6304,6 +6349,36 @@
       "accepted": [
         "made"
       ]
+    },
+    {
+      "id": "chinese.context-clue.pep3l-p56-basic",
+      "topic": "chinese.context-clue",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "造纸的句子写“用竹帘捞起纸浆”这一动作，在流程图里写作“抄”。这里为什么不能讲成照着书再写一遍？",
+      "options": [
+        "手边是竹帘和纸浆，接下来要让纸浆在帘上成片。",
+        "因为凡是只有一个字的步骤都不表示动作。",
+        "因为造纸人从不看书也从不写字。"
+      ],
+      "correct": 0,
+      "hint": "看动作的工具、对象和下一步的结果。",
+      "feedback": "竹帘从纸浆中抄取一层，使它能形成薄片。上下文没有抄写文字的工具和对象。"
+    },
+    {
+      "id": "chinese.context-clue.pep3l-p56-transfer",
+      "topic": "chinese.context-clue",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "“她提着小网兜向水里一抄，一片落叶就进了网。”和“把诗抄在本上”相比，第一句的“抄”应怎样讲？",
+      "options": [
+        "照着原字写在纸上。",
+        "用网从水中捞取。",
+        "打开本子查找诗句。"
+      ],
+      "correct": 1,
+      "hint": "把工具和动作后得到的东西连起来看。",
+      "feedback": "网兜、落叶进网说明这里是捞取；诗和本子才提示书写。"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "school_textbooks_measurement_morals_plant_science_civics_transport",
+  "latest_verified_batch": "primary_reading_motion_optics_and_analytical_measurement",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -24934,8 +24934,589 @@
     ],
     "scope": "高中英语必修第三册第二单元增加四段原创听力，小学数学核对冀教四上同一版次的度量衡专题。浙教八上科学的水组成仍待教材正文支持。道德与法治核对四册并修正两条旧定位；高中历史从交通运输资料辨认统计指标和预定时刻。书内统计限当前登记内容。"
   },
+  "primary_reading_motion_optics_and_analytical_measurement": {
+    "baseline_commit": "541fd69659ce3b28fdf672d287dbc6738d53b65b",
+    "previous": {
+      "topics": 24205,
+      "questions": 131452,
+      "diagnostic_questions": 131436,
+      "diagnostic_topics": 24141,
+      "links": 33969,
+      "cross_subject_links": 5235,
+      "paired_diagnostic_topics": 22945,
+      "unpaired_diagnostic_topics": 1196
+    },
+    "current": {
+      "topics": 24221,
+      "questions": 131532,
+      "diagnostic_questions": 131516,
+      "diagnostic_topics": 24157,
+      "links": 33990,
+      "cross_subject_links": 5236,
+      "paired_diagnostic_topics": 22961,
+      "unpaired_diagnostic_topics": 1196
+    },
+    "delta": {
+      "topics": 16,
+      "questions": 80,
+      "diagnostic_questions": 80,
+      "diagnostic_topics": 16,
+      "links": 21,
+      "cross_subject_links": 1,
+      "paired_diagnostic_topics": 16,
+      "unpaired_diagnostic_topics": 0
+    },
+    "verified_utc": "2026-12-10T09:01:31.593406+00:00",
+    "subjects": {
+      "chinese": {
+        "activities": 12,
+        "new_topics": 5,
+        "new_questions": 24,
+        "reused_questions": 0,
+        "new_links": 5,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "grade3-lower": 12
+        }
+      },
+      "physics": {
+        "activities": 15,
+        "new_topics": 3,
+        "new_questions": 6,
+        "reused_questions": 24,
+        "new_links": 5,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "pep8u-2012": 15
+        }
+      },
+      "motion": {
+        "activities": 16,
+        "new_topics": 5,
+        "new_questions": 32,
+        "reused_questions": 0,
+        "new_links": 7,
+        "cross_subject_links": 1,
+        "source_groups": {
+          "pep8u-lessons": 16
+        }
+      },
+      "chem": {
+        "activities": 9,
+        "new_topics": 3,
+        "new_questions": 18,
+        "reused_questions": 0,
+        "new_links": 4,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "pep-elective6": 9
+        }
+      }
+    },
+    "independent_activities": 52,
+    "practice_question_ids": 104,
+    "distinct_source_pages": 49,
+    "source_files": 13,
+    "original_book_coverage": {
+      "语文": {
+        "edition": "统编语文（义教修订教材）",
+        "volume": "三年级下册",
+        "registered_topics": 73,
+        "with_page_anchored_practice": 73,
+        "missing_practice_topic_ids": []
+      },
+      "物理": {
+        "edition": "人教版",
+        "volume": "八年级上册",
+        "registered_topics": 32,
+        "with_page_anchored_practice": 31,
+        "missing_practice_topic_ids": [
+          "physics.boiling-pressure"
+        ]
+      },
+      "化学": {
+        "edition": "人教版（2003课标选修·历史教材）",
+        "volume": "选修6 实验化学",
+        "registered_topics": 12,
+        "with_page_anchored_practice": 9,
+        "missing_practice_topic_ids": [
+          "chemistry.design-a-chemical-experiment-record-with-linked-sample-identities-raw-readings-and-stated-units",
+          "chemistry.evaluate-a-chemistry-field-report-with-source-traceability-and-separate-measured-estimated-and-stated-values",
+          "chemistry.read-a-water-colorimetry-calibration-with-blank-interpolation-and-validated-range"
+        ]
+      }
+    },
+    "priority_nine": {
+      "topics": 8189,
+      "paired": 8186,
+      "diagnostic_questions": 97559
+    },
+    "other_eight": {
+      "topics": 2464,
+      "paired": 1271,
+      "diagnostic_questions": 6889
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 3,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 216,
+      "信息科技": 161,
+      "体育与健康": 375,
+      "艺术": 398,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 43,
+      "综合实践活动": 0
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1167,
+      "groups_with_missing_practice": 624,
+      "priority_nine": {
+        "subject_edition_volume_groups": 770,
+        "groups_with_missing_practice": 385,
+        "unpaired_topic_volume_placements": 925
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 239,
+        "unpaired_topic_volume_placements": 1803
+      }
+    },
+    "physics_2012_contents": {
+      "edition": "人教版八上，2012年审定",
+      "publisher_contents": "https://www.pep.com.cn/products/jc/czjks/201510/t20151026_1250694.shtml",
+      "lessons": [
+        {
+          "chapter": 1,
+          "section": 1,
+          "title": "第1节 长度和时间的测量",
+          "opening_page": 10,
+          "activity_pages": [
+            14
+          ]
+        },
+        {
+          "chapter": 1,
+          "section": 2,
+          "title": "第2节 运动的描述",
+          "opening_page": 16,
+          "activity_pages": [
+            17
+          ]
+        },
+        {
+          "chapter": 1,
+          "section": 3,
+          "title": "第3节 运动的快慢",
+          "opening_page": 19,
+          "activity_pages": [
+            20
+          ]
+        },
+        {
+          "chapter": 1,
+          "section": 4,
+          "title": "第4节 测量平均速度",
+          "opening_page": 23,
+          "activity_pages": [
+            23
+          ]
+        },
+        {
+          "chapter": 2,
+          "section": 1,
+          "title": "第1节 声音的产生与传播",
+          "opening_page": 27,
+          "activity_pages": [
+            28,
+            29,
+            31
+          ]
+        },
+        {
+          "chapter": 2,
+          "section": 2,
+          "title": "第2节 声音的特性",
+          "opening_page": 32,
+          "activity_pages": [
+            32
+          ]
+        },
+        {
+          "chapter": 2,
+          "section": 3,
+          "title": "第3节 声的利用",
+          "opening_page": 38,
+          "activity_pages": [
+            38
+          ]
+        },
+        {
+          "chapter": 2,
+          "section": 4,
+          "title": "第4节 噪声的危害和控制",
+          "opening_page": 42,
+          "activity_pages": [
+            44
+          ]
+        },
+        {
+          "chapter": 3,
+          "section": 1,
+          "title": "第1节 温度",
+          "opening_page": 47,
+          "activity_pages": [
+            49
+          ]
+        },
+        {
+          "chapter": 3,
+          "section": 2,
+          "title": "第2节 熔化和凝固",
+          "opening_page": 53,
+          "activity_pages": [
+            55
+          ]
+        },
+        {
+          "chapter": 3,
+          "section": 3,
+          "title": "第3节 汽化和液化",
+          "opening_page": 58,
+          "activity_pages": [
+            61
+          ]
+        },
+        {
+          "chapter": 3,
+          "section": 4,
+          "title": "第4节 升华和凝华",
+          "opening_page": 64,
+          "activity_pages": [
+            65
+          ]
+        },
+        {
+          "chapter": 4,
+          "section": 1,
+          "title": "第1节 光的直线传播",
+          "opening_page": 69,
+          "activity_pages": [
+            72
+          ]
+        },
+        {
+          "chapter": 4,
+          "section": 2,
+          "title": "第2节 光的反射",
+          "opening_page": 73,
+          "activity_pages": [
+            74,
+            76
+          ]
+        },
+        {
+          "chapter": 4,
+          "section": 3,
+          "title": "第3节 平面镜成像",
+          "opening_page": 77,
+          "activity_pages": [
+            78
+          ]
+        },
+        {
+          "chapter": 4,
+          "section": 4,
+          "title": "第4节 光的折射",
+          "opening_page": 81,
+          "activity_pages": [
+            82
+          ]
+        },
+        {
+          "chapter": 4,
+          "section": 5,
+          "title": "第5节 光的色散",
+          "opening_page": 85,
+          "activity_pages": [
+            85
+          ]
+        },
+        {
+          "chapter": 5,
+          "section": 1,
+          "title": "第1节 透镜",
+          "opening_page": 90,
+          "activity_pages": [
+            91
+          ]
+        },
+        {
+          "chapter": 5,
+          "section": 2,
+          "title": "第2节 生活中的透镜",
+          "opening_page": 94,
+          "activity_pages": [
+            95
+          ]
+        },
+        {
+          "chapter": 5,
+          "section": 3,
+          "title": "第3节 凸透镜成像的规律",
+          "opening_page": 97,
+          "activity_pages": [
+            99
+          ]
+        },
+        {
+          "chapter": 5,
+          "section": 4,
+          "title": "第4节 眼睛和眼镜",
+          "opening_page": 100,
+          "activity_pages": [
+            101
+          ]
+        },
+        {
+          "chapter": 5,
+          "section": 5,
+          "title": "第5节 显微镜和望远镜",
+          "opening_page": 103,
+          "activity_pages": [
+            103
+          ]
+        },
+        {
+          "chapter": 6,
+          "section": 1,
+          "title": "第1节 质量",
+          "opening_page": 108,
+          "activity_pages": [
+            109
+          ]
+        },
+        {
+          "chapter": 6,
+          "section": 2,
+          "title": "第2节 密度",
+          "opening_page": 113,
+          "activity_pages": [
+            114
+          ]
+        },
+        {
+          "chapter": 6,
+          "section": 3,
+          "title": "第3节 测量物质的密度",
+          "opening_page": 117,
+          "activity_pages": [
+            118
+          ]
+        },
+        {
+          "chapter": 6,
+          "section": 4,
+          "title": "第4节 密度与社会生活",
+          "opening_page": 120,
+          "activity_pages": [
+            121
+          ]
+        }
+      ],
+      "chapter_review_pages": [
+        106
+      ]
+    },
+    "sources": {
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/115.jpg": {
+        "sha256": "f2c3cb8196eab2507f2ce5b485f5e9085dcb66acd6002e237ddaade7450372f9",
+        "method": "whole file"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/53.jpg": {
+        "sha256": "60284fdc959aeb62125262ec4cd6bc369437169557644d4e9b8f8df913097940",
+        "method": "whole file"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/54.jpg": {
+        "sha256": "acb7d648a5d0b34d88afb17a411b225d38fe5d11026f0d2657415b70706761af",
+        "method": "whole file"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/49.jpg": {
+        "sha256": "03590c7b3a67595e033776861f709b032eb04d558b366947f06722681e661476",
+        "method": "whole file"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/50.jpg": {
+        "sha256": "aceed0832b73c290ab571878ae0158ec4d83ba6456fca6f524289fb0b0943ad8",
+        "method": "whole file"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/51.jpg": {
+        "sha256": "9c898b87f31f884451901f03284be9e6e075caf679bae12145cdf142d80b55a3",
+        "method": "whole file"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/55.jpg": {
+        "sha256": "2fa748b4ad13387cdaabb660a2efeda99d10c805503bae7e19df05a02188cddc",
+        "method": "whole file"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/56.jpg": {
+        "sha256": "1996e527a0ad26258cfdca8de07cb17c6ce8e841e1baeb89d76f86ac35481e98",
+        "method": "whole file"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/58.jpg": {
+        "sha256": "d5906ed27dfd5589185c8133b063cc3b2186a0c346b08d694d87feee1103ae81",
+        "method": "whole file"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/59.jpg": {
+        "sha256": "5f56d7d8727d11cc5cce8fe1eedd049ba0b3a131ddc2010339b021a18aa0cda7",
+        "method": "whole file"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/61.jpg": {
+        "sha256": "88f4ca2f8f726d0621ee376b951b427a25d4884eecad453d5327bd3c92d58383",
+        "method": "whole file"
+      },
+      "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf": {
+        "sha256": "0279bc50d53ee1f41f93ebfdcf82dbcc10a96bb5775c0ce54342652520cb15b7",
+        "method": "validated content ranges"
+      },
+      "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE6%20%E5%AE%9E%E9%AA%8C%E5%8C%96%E5%AD%A6.pdf": {
+        "sha256": "ce6307cf64639d63e37d3a3dc99e6b3a1d8d5a66482fb15d7f8554a2a04f1d29",
+        "method": "validated content ranges"
+      }
+    },
+    "verification": {
+      "release_sha256": "84d1776d420fab6e6a1b8fca7e8212fdc2071930a03c1e946b84416eba306641",
+      "rust_tests": 192,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 849,
+        "interrupted": 52,
+        "edges": 21,
+        "activities": 52,
+        "correct_grades": 208,
+        "incorrect_grades_with_feedback": 104,
+        "completed_corrected_retries": 52,
+        "resumed_after_restart": 52,
+        "browser_graded": 104,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 52,
+        "browser_history_resumed": 52,
+        "separate_platform_and_direct_url": 52,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 106,
+        "completed_two_answer_sessions": 324,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 81,
+        "distinct_question_pairs": 55,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 54,
+        "interrupted": 3,
+        "edges": 0,
+        "activities": 3,
+        "correct_grades": 12,
+        "incorrect_grades_with_feedback": 6,
+        "completed_corrected_retries": 3,
+        "resumed_after_restart": 3,
+        "browser_graded": 6,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 3,
+        "browser_history_resumed": 3,
+        "separate_platform_and_direct_url": 3,
+        "sole_direct_url": 0
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 13,
+      "printed_page_references_verified": 49,
+      "by_volume_cli_against_registry": {
+        "passed": true,
+        "all_registry_rows": 1167,
+        "exact_subject_filters": {
+          "物理": 32,
+          "化学": 41,
+          "语文": 59
+        }
+      },
+      "book_and_source_corrections_http": {
+        "passed": true,
+        "http_requests": 526
+      },
+      "original_lessons": {
+        "chinese": {
+          "passed": true,
+          "original_entries": 0,
+          "focused_target_topics": 0,
+          "registered_target_pairs": 0,
+          "actual_answers": 0,
+          "http_requests": 1
+        },
+        "physics": {
+          "passed": true,
+          "original_entries": 11,
+          "focused_target_topics": 15,
+          "registered_target_pairs": 15,
+          "actual_answers": 60,
+          "http_requests": 129
+        },
+        "motion": {
+          "passed": true,
+          "original_entries": 16,
+          "focused_target_topics": 16,
+          "registered_target_pairs": 16,
+          "actual_answers": 64,
+          "http_requests": 274
+        },
+        "chem": {
+          "passed": true,
+          "original_entries": 7,
+          "focused_target_topics": 18,
+          "registered_target_pairs": 18,
+          "actual_answers": 76,
+          "http_requests": 419
+        }
+      },
+      "old_volume_filters": 927,
+      "numeric_or_text_inputs_checked_both_ways": 12,
+      "browser_illustrated_question_displays": 9,
+      "registered_chinese_textbooks_checked": [
+        {
+          "file": "content/textbooks/chinese-primary-pep-grade3-lower.json",
+          "preserved_lessons": 104,
+          "registered_page_activities": 12,
+          "new_activity_answers": 12,
+          "old_lesson_answers": 104
+        }
+      ]
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/chinese-primary-pep-grade3-lower.md",
+      "content/textbooks/physics-junior-pep-eight-upper-2012.md",
+      "content/textbooks/chemistry-senior-pep-experimental-chemistry.md"
+    ],
+    "scope": "三下语文保留104个既有课文和栏目入口，并新增12项页内活动。早期人教物理八上26个编号小节都有题组；标准大气压沸点表不能单独支撑气压变化与沸点的关系。《实验化学》的纸面练习限定于教材能支持的数据和读图。"
+  },
   "next_focus": {
-    "subject": "九门优先学科已登记 8,173 个知识点，其中 8,170 个已配同页基础题和迁移题，高中生物还有 3 个待配。其他八门普通学科有 1,193 个待配。优先九科的不同版本与册次还有 944 处待配记录。继续核对教材正文、附录和未登记知识点，小语种后置。",
+    "subject": "优先九科已登记 8,189 个知识点，8,186 个已有同页基础和迁移题，剩余 3 个均在高中生物。其他八科有 1,193 个待配。优先九科按版本、册次另有 925 处待配。继续对照原册目录与正文寻找尚未入库的知识点，小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

@@ -3,7 +3,7 @@
 按国家中小学智慧教育平台现行在架书影核对。人民教育出版社出版，封面标明 2024 年审定，本次使用 2026 年 3 月上线的平台版本，核对印刷第 1–118 页，书影编号等于印刷页加 5。
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e107655-5128-451f-84e5-d158725c537b&catalogType=tchMaterial&subCatalog=dzjc) · [目录一](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/4.jpg) · [目录二](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/5.jpg) · [人教社教材解读](https://www.pep.com.cn/bks/xxyw/jzjd/202607/t20260728_2007233.shtml) · [义教语文 2025 年修订课标第二学段](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=12)
 
-本册有 104 个选练入口，覆盖 21 篇精读课文、6 篇略读课文、6 首可逐首选练的古诗、7 次习作、4 次口语交际及传统节日专题等。题组关联第二学段 33 项要求、59 个知识点和 194 道去重题。新增 33 个知识点和 194 道独立编写的诊断题。
+原有104个教材栏目保留课名和题号，覆盖21篇精读课文、6篇略读课文、6首可逐首选练的古诗、7次习作、4次口语交际及传统节日专题等。另有12项课内选练。104个原栏目与这12项活动共关联33项第二学段要求、71个知识点、218道去重题。识字、写字和词语表的逐项练习另列。
 
 第四单元的传统节日专题按筹备、资料整理和成果展示设练习。第七单元的习作让学生从资料表找事实，写完再检查准确性。实验记录、口语交流、整本书阅读和习作以课堂实作或学习档案取证。三张附表的查表入口保留按课回查、自查用字与核对搭配的练习。
 
@@ -169,3 +169,24 @@
 | 词语表 | [116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/121.jpg) · [117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/122.jpg) · [118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/123.jpg) | 271 个词均可做释义辨析和新语境选词。 |
 
 接口 `GET /api/practice/chinese-primary-pep-grade3-lower` 返回 `recognition_practice`、`writing_practice`、`word_practice` 和 `writing_observation`。诊断范围填写 `subject=语文`、`grade=3`、`band=小学`、`edition=统编语文（义教修订教材）`、`volume=三年级下册`，将条目的 `section` 传作 `scope.unit`，例如「多音 · 乘」「写字 · 桥」和「词语 · 温和」。
+
+## 第四单元和第八单元的课内选练
+
+第四单元原有的课文、古诗、专题活动与语文园地仍可按课名练习。下面十项进一步练习读注释、定向回读、讲解和整理资料。第八单元另有两项。原来65个登记点中，余下4个已补齐本册题组。再加入5个新点和从其他册复用的3个点，全册73个登记点均有同页基础题和迁移题。
+
+| 印刷页 | 课内栏目 | 学生判断什么 | 课堂可观察的表现 |
+| ---: | --- | --- | --- |
+| [第44页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/49.jpg) | 阅读12 · 元日 | 借注释认出诗里所换的物件。 | 指给同伴看哪条注释改变了你对诗句中物件的理解。 |
+| [第45页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/50.jpg) | 阅读12 · 九月九日忆山东兄弟 | 辨清诗人眼前的处境和遥想的家人。 | 把眼前和遥想的两处各画一格，向同伴指出诗中切换画面的提示。 |
+| [第46页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/51.jpg) | 中华传统节日 · 小组计划和记录 | 把小组想查的问题变成记录表头。 | 小组确定两个想了解的问题，试填一行记录，并根据试填修改表头。 |
+| [第48页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/53.jpg) | 阅读13 · 纸的发明 | 由时间框和问题选择应当回读的句子。 | 把同伴想查的问题写在便签上，指给他看能回答问题的句子并解释选择。 |
+| [第49页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/54.jpg) | 阅读13 · 整理节日资料和展示方案 | 用小组记录说明已有什么、还需补什么。 | 组员各带来一张真实材料卡，轮流说明从谁处得到、能用在哪一栏、还有哪处空缺。 |
+| [第50页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/55.jpg) | 阅读14 · 赵州桥 | 分开说明小桥洞设计的两项好处。 | 画两支箭头，分别从小桥洞连到一项好处，并给两条线各配一句解释。 |
+| [第51页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/56.jpg) | 阅读14 · 赵州桥 | 用游客看得到的栏板细节作导游提示。 | 同伴担任游客，对着图片指出导游所说的部位，再提一个与所见有关的问题。 |
+| [第53页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/58.jpg) | 阅读15 · 一幅名扬中外的画 | 从桥头的险情分清差点发生和实际发生。 | 同伴分别做“担心会怎样”和“最后怎样”两张字幕，再用表示转机的词连接。 |
+| [第54页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/59.jpg) | 中华传统节日 · 写过节情景与展示成果 | 把一次过节经历写成有关键动作的片段。 | 选自己经历的一件事写一段，请同伴圈出事情发生变化的地方。 |
+| [第56页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/61.jpg) | 语文园地四 · 看流程图介绍手工过程 | 用前后材料和动作为“抄”选择合适的意思。 | 指着流程图解释一个在这里有特别意义的动作词，再给同学一个日常用法作比较。 |
+| [第110页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/115.jpg) | 语文园地八 · 比较有反差的故事题目 | 让题目里的两种性格在同一方面形成反差。 | 自拟两个同一方面有反差的人物称谓，说说这样的搭配可能引出什么事情。 |
+| [第110页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e107655-5128-451f-84e5-d158725c537b.t/zh-CN/1772437266029/transcode/image/115.jpg) | 语文园地八 · 转述别人说的话 | 转述时把说话人和听话人指清楚。 | 换一位同学担任转述人，请原来说话和听话的同学分别确认自己在转述中是谁。 |
+
+纸笔题记录阅读判断与修改选择。实际调查、写作与讲解可用小组原始记录、修改前后的作品和听众反馈评价。

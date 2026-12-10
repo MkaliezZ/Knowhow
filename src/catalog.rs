@@ -1626,6 +1626,74 @@ mod tests {
     }
 
     #[test]
+    fn pep_2012_grade_eight_physics_pairs_all_numbered_lessons_with_this_editions_pages() {
+        let graph = Catalog::embedded().unwrap();
+        let book_pdf = "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf";
+        // One independently checked printed page per numbered lesson, in the publisher's order.
+        let lessons = [
+            ("机械运动", "第1节 长度和时间的测量", 14),
+            ("机械运动", "第2节 运动的描述", 17),
+            ("机械运动", "第3节 运动的快慢", 20),
+            ("机械运动", "第4节 测量平均速度", 23),
+            ("声现象", "第1节 声音的产生与传播", 28),
+            ("声现象", "第2节 声音的特性", 32),
+            ("声现象", "第3节 声的利用", 38),
+            ("声现象", "第4节 噪声的危害和控制", 44),
+            ("物态变化", "第1节 温度", 49),
+            ("物态变化", "第2节 熔化和凝固", 55),
+            ("物态变化", "第3节 汽化和液化", 61),
+            ("物态变化", "第4节 升华和凝华", 65),
+            ("光现象", "第1节 光的直线传播", 72),
+            ("光现象", "第2节 光的反射", 74),
+            ("光现象", "第3节 平面镜成像", 78),
+            ("光现象", "第4节 光的折射", 82),
+            ("光现象", "第5节 光的色散", 85),
+            ("透镜及其应用", "第1节 透镜", 91),
+            ("透镜及其应用", "第2节 生活中的透镜", 95),
+            ("透镜及其应用", "第3节 凸透镜成像的规律", 99),
+            ("透镜及其应用", "第4节 眼睛和眼镜", 101),
+            ("透镜及其应用", "第5节 显微镜和望远镜", 103),
+            ("质量与密度", "第1节 质量", 109),
+            ("质量与密度", "第2节 密度", 114),
+            ("质量与密度", "第3节 测量物质的密度", 118),
+            ("质量与密度", "第4节 密度与社会生活", 121),
+        ];
+        for (unit, lesson, printed) in lessons {
+            let reference = format!("{book_pdf}#page={}", printed + 5);
+            let activity_prefix = format!("{lesson} · ");
+            let found = graph
+                .topics
+                .values()
+                .filter(|t| t.subject == "物理")
+                .any(|t| {
+                    t.editions.iter().any(|e| {
+                        let [basic, transfer] = e.diagnostic_questions.as_slice() else {
+                            return false;
+                        };
+                        e.name == "人教版"
+                            && e.volume == "八年级上册"
+                            && e.grade == Some(8)
+                            && e.unit.as_deref() == Some(unit)
+                            && e.chapter
+                                .as_deref()
+                                .is_some_and(|c| c.starts_with(&activity_prefix))
+                            && e.reference.as_deref() == Some(reference.as_str())
+                            && !graph.questions[basic].preview
+                            && !graph.questions[basic].transfer
+                            && graph.questions[basic].topic == t.id
+                            && !graph.questions[transfer].preview
+                            && graph.questions[transfer].transfer
+                            && graph.questions[transfer].topic == t.id
+                    })
+                });
+            assert!(
+                found,
+                "2012年版 {unit} {lesson} 缺少印刷第{printed}页的独立题组"
+            );
+        }
+    }
+
+    #[test]
     fn completed_books_pair_every_registered_topic_with_its_own_page() {
         enum Pages {
             Pdf(&'static str),
