@@ -1719,6 +1719,36 @@
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6782eaa6-91c5-4dd7-925e-a8be66aff00e&catalogType=tchMaterial&subCatalog=dzjc",
           "unit": "第五单元 建造“植物工厂”",
           "chapter": "第17课 走进植物工厂"
+        },
+        {
+          "name": "华东师范大学出版社《科学》（2022年版课程标准修订教材）",
+          "volume": "科学七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第六章 阳光",
+          "chapter": "第一节 太阳辐射能 · 第174页 · 核对黑白玻璃管对照中哪些条件必须相同",
+          "location": "学生用书印刷第174页（国家平台第181图）。图6.1.5与栏目说明，两支相同玻璃管涂黑和白，管内水的初温相同，在同一光照下比较测得的升温。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/48fcaecd-0239-4f26-86e9-9c12572878e9.t/zh-CN/1739931762373/transcode/image/181.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=48fcaecd-0239-4f26-86e9-9c12572878e9&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "science.control-variables.ecnu7l-p174-basic",
+            "science.control-variables.ecnu7l-p174-transfer"
+          ]
+        },
+        {
+          "name": "华东师范大学出版社《科学》（2022年版课程标准修订教材）",
+          "volume": "科学七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第六章 阳光",
+          "chapter": "第一节 太阳辐射能",
+          "location": "学生用书印刷第174页（国家平台第181图）。图6.1.5与栏目说明，两支相同玻璃管涂黑和白，管内水的初温相同，在同一光照下比较测得的升温。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/48fcaecd-0239-4f26-86e9-9c12572878e9.t/zh-CN/1739931762373/transcode/image/181.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=48fcaecd-0239-4f26-86e9-9c12572878e9&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "science.control-variables.ecnu7l-p174-basic",
+            "science.control-variables.ecnu7l-p174-transfer"
+          ]
         }
       ]
     },
@@ -6625,6 +6655,36 @@
       "value": 150,
       "unit": "千米",
       "tolerance": 1e-05
+    },
+    {
+      "type": "choice",
+      "prompt": "参考图6.1.5的黑、白玻璃管。若要比较表面颜色与受照后水温变化的关系，哪份现成记录最适合？",
+      "options": [
+        "相同玻璃管、等量水、相同初温和光照时长，分别记录黑管和白管的温升。",
+        "黑管用半杯水，白管用一杯水，两管的升温差全归颜色。",
+        "两管初温和受照时长都不同，只比较最后水温。"
+      ],
+      "correct": 0,
+      "hint": "找出应改变的对象，再检查其余可能影响水温的条件。",
+      "feedback": "颜色是比较因素。相同水量、照明和起始条件使温升的比较更能反映涂层颜色的影响。",
+      "id": "science.control-variables.ecnu7l-p174-basic",
+      "topic": "science.control-variables",
+      "transfer": false
+    },
+    {
+      "type": "choice",
+      "prompt": "另一组比较黑纸和白纸包着的两只相同水杯。黑杯在窗前照10分钟，白杯只照5分钟。怎样补一份能检验原问题的记录？",
+      "options": [
+        "下次再把白杯移到阴影中，使两次差别更明显。",
+        "让两杯在相同光照和时长下、以相同水量和初温重作比较，保留原记录。",
+        "把黑杯原来10分钟的温升直接除以2，便等同实测5分钟。"
+      ],
+      "correct": 1,
+      "hint": "比较颜色时，额外改变受照时间会让原因难以区分。",
+      "feedback": "不能预先假定温升与时间严格成正比。使受照时间一致后得到一对新的可比记录。",
+      "id": "science.control-variables.ecnu7l-p174-transfer",
+      "topic": "science.control-variables",
+      "transfer": true
     }
   ]
 }

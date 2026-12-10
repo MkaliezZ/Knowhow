@@ -2,11 +2,13 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,366 个知识点和发展目标，以及 132,207 道诊断题。34,168 条关系中有 5,252 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,330 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 2 个待配。其余八门普通学科另有 1,102 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,139 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,381 个知识点和发展目标，以及 132,266 道诊断题。34,192 条关系包含 28,931 条学科内关系和 5,261 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,347 个在库知识点中，8,345 个已有同页基础题和迁移题。其余八门普通学科另有 1,087 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,139 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+语文、科学和道德与法治增加 36 项原页选练、59 道新题和 24 条知识关系，其中 9 条跨学科。九下语文练习辨别作者与小说中的叙述者，并用动作、台词改编原文。七下科学为 15 个在库知识点首次配齐同页题组。学生可以从数学的比值比较进入科学的密度数据处理，再联系物理的材料判别。六上道德与法治可按原课查读权利义务、法律咨询和宪法材料。 [九下语文](content/textbooks/chinese-junior-pep-grade9-lower-2018.md) · [七下科学](content/textbooks/science-ecnu-grade7-lower-practice.md) · [六上道德与法治](content/textbooks/civics-grade6.md#六上第一单元的规则咨询与宪法材料)
 
 历史、地理两册学生书和一册体育教师用书增加44项原页选练、88道新题。高中历史可比较大学就职演说与办学记录，七上地理可用校园平面图估算绿地面积。体育提供22组规则与课堂观察练习，其中21个在库知识点首次配齐同页题组。 [统编高中历史选必3](content/textbooks/history-senior-cultural-exchange.md) · [人教七上地理](content/textbooks/geography-junior-pep-seven-upper.md) · [沪教五四制新兴体育教师用书](content/textbooks/physical-education-shanghai-emerging-sports.md)
 
-上一批五册教材增加29项原页选练，使用58道不同的题，其中48道为新编。译林八上、八下英语都已配齐本册登记点。高中生物可从塞罕坝资料分别读出覆盖率与树种组成，粤教高一物理可用纸带两侧的点距估计某个时刻的速度。 [译林八上英语](content/textbooks/english-junior-yilin-grade8.md) · [人教生物学选必2《生物与环境》](content/textbooks/biology-senior-pep-organisms-environment.md) · [粤教高中物理必修第一册](content/textbooks/physics-senior-guangdong-motion.md)
+此前五册教材增加29项原页选练，使用58道不同的题，其中48道为新编。译林八上、八下英语都已配齐本册登记点。高中生物可从塞罕坝资料分别读出覆盖率与树种组成，粤教高一物理可用纸带两侧的点距估计某个时刻的速度。 [译林八上英语](content/textbooks/english-junior-yilin-grade8.md) · [人教生物学选必2《生物与环境》](content/textbooks/biology-senior-pep-organisms-environment.md) · [粤教高中物理必修第一册](content/textbooks/physics-senior-guangdong-motion.md)
 
 此前三册教材和一份概率拓展读物增加46项原页选练、64道新题。高中英语可从日记中分辨亲历与转述，七上数学可用整式解释拼图共边怎样改变周长。二上美术的四个单元都可从原课名进入，学生可先看图判断折边的位置，再展开自己的作品检查两翼是否相连。 [人教高中英语必修第三册](content/textbooks/english-senior-pep-required.md) · [人教七上数学（2012年审定本）](content/textbooks/math-junior-pep-seven-upper-2012.md) · [人教二上美术](content/textbooks/arts-primary-pep-visual.md)
 

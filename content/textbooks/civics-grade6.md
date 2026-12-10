@@ -63,7 +63,7 @@
 
 ## 六上第5至7课的权利、机构和儿童保护资料
 
-这三课的八项活动每项含一道基础题和一道迁移题。国家平台图序比印刷页大5。第28页把原有的民族交往与互助目标接到本册；另外七项是新登记的学习目标。六上现有24／25个登记点具备本册题组。 [国家平台修订版六上](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c6ce4c92-b125-48cb-9b5b-4d336f28f242&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/4.jpg)
+这三课的八项活动每项含一道基础题和一道迁移题。国家平台图序比印刷页大5。第28页把原有的民族交往与互助目标接到本册；另外七项是新登记的学习目标。这三课接入时，六上 25 个登记点中有 24 个具备本册题组。 [国家平台修订版六上](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c6ce4c92-b125-48cb-9b5b-4d336f28f242&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/4.jpg)
 
 | 印刷页 | 教材课次 | 学习任务与原页材料 |
 | ---: | --- | --- |
@@ -91,3 +91,21 @@
 | [第58页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c7f4f5d-ff5a-47db-98be-92d38009172a.t/zh-CN/1772437272997/transcode/image/61.jpg) | 区分科学史故事中的解释和观察 |
 | [第60页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c7f4f5d-ff5a-47db-98be-92d38009172a.t/zh-CN/1772437272997/transcode/image/63.jpg) | 把模型图和历史使用记录分别放进年表 |
 | [第61页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4c7f4f5d-ff5a-47db-98be-92d38009172a.t/zh-CN/1772437272997/transcode/image/64.jpg) | 用任务的变化说明技术应用的作用 |
+
+## 六上第一单元的规则、咨询与宪法材料
+
+第1至3课新增九项原页练习。合同、窗口和听证任务辨认不同记录能支持的信息。宪法学习使用教材的颁布日和纪念日资料以及树图示意。合同与咨询问题在课堂设定中完成，按教材材料评价读题与表达。
+
+| 印刷页 | 所属原课 | 选练 |
+| --- | --- | --- |
+| [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/8.jpg) | 第1课 法律是什么 | 分清自己的权利和共同活动中要履行的义务 |
+| [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/9.jpg) | 第1课 法律是什么 | 辨认校内纪律与法律规定各自从哪里查 |
+| [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/11.jpg) | 第1课 法律是什么 | 从示例合同核对谁交付、交什么和何时交付 |
+| [第 7 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/12.jpg) | 第1课 法律是什么 | 用窗口办事项说明行政机关做了什么 |
+| [第 8 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/13.jpg) | 第2课 法律作用大 | 从听证场景区分提出意见与最终决定 |
+| [第 11 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/16.jpg) | 第2课 法律作用大 | 把求助里的已知经过整理成一个可核查的问题 |
+| [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/17.jpg) | 第3课 宪法是根本法 | 在年表里分开宪法颁布与国家宪法日的设立 |
+| [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/19.jpg) | 第3课 宪法是根本法 | 读懂宪法树图所表达的依据关系 |
+| [第 16 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/21.jpg) | 第3课 宪法是根本法 | 先认清情境中的受保护对象，再连接条款 |
+
+本册登记 34 个知识点，33 个已配本册题组。身体边界受到侵害并被要求保密时怎样继续求助，仍需适合的本册材料。
