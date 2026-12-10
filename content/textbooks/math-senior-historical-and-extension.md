@@ -155,3 +155,12 @@
 | Principles of Economics 2e | [印刷第 889 页](https://assets.openstax.org/oscms-prodcms/media/documents/Economics2e-OP_s2jF42u.pdf#page=899) | 由支出关系求均衡与自主支出变动后的产出 |
 
 统计公报图1见2026年3月1日《人民日报》第5版，现价与不变价格的定义见第6版注[2]。两页均列入来源核对，分册的该项目继续待配。
+
+## 用调查方法回答不同问题
+
+高三选修可用 OpenStax《Introduction to Sociology 2e》核对三类材料各能回答的问题。第41页用一个个案整合档案、访谈和观察，第46页的表2.2比较这些方法的证据与局限。
+
+| 原书位置 | 练习任务 |
+| --- | --- |
+| [印刷第41页](https://assets.openstax.org/oscms-prodcms/media/documents/IntroductionToSociology2e-OP_tbTLqMj.pdf#page=49) | 用档案、访谈与直接观察核对同一个案 |
+| [印刷第46页](https://assets.openstax.org/oscms-prodcms/media/documents/IntroductionToSociology2e-OP_tbTLqMj.pdf#page=54) | 按资料能回答的问题分别解读自陈、现场行为与记录 |

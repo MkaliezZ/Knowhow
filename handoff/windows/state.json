@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "statistical_evidence_astronomy_and_biology_sources",
+  "latest_verified_batch": "advanced_english_survey_civics_and_historical_sources",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -45837,8 +45837,789 @@
     ],
     "scope": "人教七下数学统计活动、OpenStax 高中地理天文拓展、OpenStax 高中 AP 生物读本。"
   },
+  "advanced_english_survey_civics_and_historical_sources": {
+    "baseline_commit": "9b02da1aa948cf16a2cbe90bca65796af7c4a274",
+    "previous": {
+      "topics": 24448,
+      "questions": 132804,
+      "diagnostic_questions": 132788,
+      "diagnostic_topics": 24384,
+      "links": 34418,
+      "cross_subject_links": 5350,
+      "paired_diagnostic_topics": 23419,
+      "unpaired_diagnostic_topics": 965
+    },
+    "current": {
+      "topics": 24448,
+      "questions": 132808,
+      "diagnostic_questions": 132792,
+      "diagnostic_topics": 24384,
+      "links": 34425,
+      "cross_subject_links": 5354,
+      "paired_diagnostic_topics": 23419,
+      "unpaired_diagnostic_topics": 965
+    },
+    "delta": {
+      "topics": 0,
+      "questions": 4,
+      "diagnostic_questions": 4,
+      "diagnostic_topics": 0,
+      "links": 7,
+      "cross_subject_links": 4,
+      "paired_diagnostic_topics": 0,
+      "unpaired_diagnostic_topics": 0
+    },
+    "book_gaps_closed_by_subject": {
+      "英语": 13,
+      "数学": 1,
+      "道德与法治": 1,
+      "历史": 4
+    },
+    "declared_question_text_corrections": [],
+    "verified_utc": "2026-12-10T22:30:37.700737+00:00",
+    "subjects": {
+      "english-school-elective": {
+        "activities": 12,
+        "new_topics": 0,
+        "new_questions": 0,
+        "reused_questions": 24,
+        "new_links": 3,
+        "cross_subject_links": 2,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 12,
+        "source_groups": {
+          "grammar": 7,
+          "sound": 2,
+          "discourse": 3
+        }
+      },
+      "math": {
+        "activities": 2,
+        "new_topics": 0,
+        "new_questions": 1,
+        "reused_questions": 3,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 1,
+        "source_groups": {
+          "openstax-sociology2": 2
+        }
+      },
+      "civics": {
+        "activities": 1,
+        "new_topics": 0,
+        "new_questions": 1,
+        "reused_questions": 1,
+        "new_links": 0,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 1,
+        "source_groups": {
+          "54-four-lower-exhibition": 1
+        }
+      },
+      "history": {
+        "activities": 6,
+        "new_topics": 0,
+        "new_questions": 2,
+        "reused_questions": 10,
+        "new_links": 3,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 4,
+        "source_groups": {
+          "unesco-cultural-diversity": 2,
+          "unga-60-288": 1,
+          "ioc-indian-ocean": 2,
+          "nasa-eclipse-dating": 1
+        }
+      },
+      "english-primary": {
+        "activities": 1,
+        "new_topics": 0,
+        "new_questions": 0,
+        "reused_questions": 2,
+        "new_links": 0,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 1,
+        "source_groups": {
+          "pep6l-unit1-plan": 1
+        }
+      }
+    },
+    "independent_activities": 22,
+    "practice_question_ids": 44,
+    "distinct_source_pages": 13,
+    "source_files": 9,
+    "original_book_coverage": [
+      {
+        "subject": "英语",
+        "edition": "Knowhow 高中英语校本选修",
+        "volume": "提高类",
+        "registered_topics": 28,
+        "observation_only": 0,
+        "with_page_reference": 12,
+        "with_page_anchored_practice": 12,
+        "missing_practice_topic_ids": [
+          "english.achievement-portrait-explain-revision-and-distinguish-credit",
+          "english.compare-exhibition-layout-for-audience-and-evidence",
+          "english.cultural-allusion-explain-function-and-adapt-for-new-reader",
+          "english.editorial-review-audience-judgment-versus-evidence",
+          "english.formal-report-finding-recommendation-and-redundancy",
+          "english.hedging-politeness-preserve-commitment-and-next-action",
+          "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
+          "english.implicit-cohesion-infer-turn-without-explicit-connective",
+          "english.layout-type-hierarchy-disclosure-and-scan-order",
+          "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
+          "english.moderation-enter-repair-and-return-with-a-clear-speaker-role",
+          "english.news-report-link-claim-quote-and-verifiable-source",
+          "english.paraphrase-retain-claim",
+          "english.question-tag-auxiliary-polarity-and-reference",
+          "english.relative-clause-comma-scope",
+          "english.science-text-compare-rival-explanations-by-different-predictions"
+        ]
+      },
+      {
+        "subject": "数学",
+        "edition": "莱斯大学 OpenStax 开放教材 · 选修拓展",
+        "volume": "Introduction to Sociology 2e",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（五四学制）",
+        "volume": "四年级下册",
+        "registered_topics": 4,
+        "observation_only": 0,
+        "with_page_reference": 4,
+        "with_page_anchored_practice": 4,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "历史",
+        "edition": "联合国教科文组织政府间海洋学委员会（补充资料）",
+        "volume": "Indian Ocean Tsunami Warning and Mitigation System",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "历史",
+        "edition": "美国国家航空航天局（选修查考工具）",
+        "volume": "日食资料的年代记法",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "历史",
+        "edition": "联合国教科文组织（补充资料）",
+        "volume": "UNESCO Universal Declaration on Cultural Diversity",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "历史",
+        "edition": "联合国大会（补充资料）",
+        "volume": "第60/288号决议",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "英语",
+        "edition": "人教版 PEP（三年级起点·新教材）",
+        "volume": "六年级下册",
+        "registered_topics": 34,
+        "observation_only": 0,
+        "with_page_reference": 14,
+        "with_page_anchored_practice": 14,
+        "missing_practice_topic_ids": [
+          "english.club-poster-choose-readable-format-for-audience",
+          "english.comparison-adjective-than",
+          "english.cross-check-person-action-and-time-in-two-english-sources",
+          "english.event-host-give-cue-and-hand-over-clearly",
+          "english.festival-feature-compare-one-shared-dimension",
+          "english.graduation-reflect-on-one-skill-and-evidence",
+          "english.invention-explanation-problem-part-and-function",
+          "english.old-new-technology-compare-what-a-task-can-do",
+          "english.read-short-play-speaker-stage-directions-and-cue",
+          "english.revise-an-english-poster-sentence-and-recheck-the-source",
+          "english.story-resolve-conflict-from-two-perspectives",
+          "english.structure-a-short-english-talk-around-a-question-evidence-and-action",
+          "english.test-a-small-invention-compare-evidence-and-claim",
+          "english.then-now-compare-same-indicator-with-dated-records",
+          "english.timeline-past",
+          "english.track-known-questions-and-evidence-in-an-english-project",
+          "english.tradition-description-separate-story-and-practice",
+          "english.use-an-english-screen-rule-to-protect-personal-information",
+          "english.write-a-greeting-card-fit-occasion-and-reader",
+          "english.write-a-thank-you-mention-a-specific-action"
+        ]
+      }
+    ],
+    "priority_nine": {
+      "topics": 8414,
+      "paired": 8412,
+      "diagnostic_questions": 98586
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1503,
+      "diagnostic_questions": 7138
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 543,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 311,
+        "unpaired_topic_volume_placements": 579
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 232,
+        "unpaired_topic_volume_placements": 1539
+      }
+    },
+    "sources": {
+      "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf": {
+        "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0",
+        "method": "three independent matching byte ranges",
+        "retrieved_from": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf",
+        "sampled_bytes": 49152,
+        "matched_ranges": 3
+      },
+      "https://assets.openstax.org/oscms-prodcms/media/documents/IntroductionToSociology2e-OP_tbTLqMj.pdf": {
+        "sha256": "c4fa1cf65f2d0c34cc46679cc3f5d7b988d3db89e53f6cf5d3c3bf5a1e628b10",
+        "method": "three independent matching byte ranges",
+        "retrieved_from": "https://assets.openstax.org/oscms-prodcms/media/documents/IntroductionToSociology2e-OP_tbTLqMj.pdf",
+        "sampled_bytes": 49152,
+        "matched_ranges": 3
+      },
+      "https://jks-ai.bdfz.net/pdf/7c3e82d7-8c90-48ac-b0c0-17386be87d43": {
+        "sha256": "2aacac411e7e252cee63fecebb43eb41a0f117b847394b27e87abc16158eeb59",
+        "method": "full source file byte comparison",
+        "retrieved_from": "https://jks-ai.bdfz.net/pdf/7c3e82d7-8c90-48ac-b0c0-17386be87d43",
+        "sampled_bytes": 22887421,
+        "matched_ranges": 1
+      },
+      "https://digitallibrary.un.org/record/473051/files/A_57_226-ZH.pdf": {
+        "sha256": "3f653d97ba290ed7d4d70facf35fb0a56fc831f147fa42f315ae2e603ef886ba",
+        "method": "full source file byte comparison",
+        "retrieved_from": "https://digitallibrary.un.org/nanna/record/473051/files/A_57_226-ZH.pdf?withWatermark=0&withMetadata=0&registerDownload=1&version=1",
+        "sampled_bytes": 387517,
+        "matched_ranges": 1
+      },
+      "https://digitallibrary.un.org/record/582462/files/A_RES_60_288-ZH.pdf": {
+        "sha256": "57a201ac111f0720688a94573aaf5a01896fee6a3c15fb1d7fab5391c9707acf",
+        "method": "full source file byte comparison",
+        "retrieved_from": "https://digitallibrary.un.org/nanna/record/582462/files/A_RES_60_288-ZH.pdf?withWatermark=0&withMetadata=0&registerDownload=1&version=1",
+        "sampled_bytes": 300341,
+        "matched_ranges": 1
+      },
+      "https://www.weather.gov/media/itic-car/tsunami_awareness_materials/ptws_book/995_027_DOC_PTWS_book_withErrataEdits_FINAL_lowres.pdf": {
+        "sha256": "2147848227184738a3d5d7ba0ef5a315bf127644d26bebdc482c45731e3aff52",
+        "method": "three independent matching byte ranges",
+        "retrieved_from": "https://www.weather.gov/media/itic-car/tsunami_awareness_materials/ptws_book/995_027_DOC_PTWS_book_withErrataEdits_FINAL_lowres.pdf",
+        "sampled_bytes": 49152,
+        "matched_ranges": 3
+      },
+      "https://oceanexpert.org/downloadFile/60068": {
+        "sha256": "1306f7b77d94530d588d03c3b4caab29bbaab07d43cd6e31f1ea2087f35efbf4",
+        "method": "three independent matching byte ranges",
+        "retrieved_from": "https://oceanexpert.org/downloadFile/60068",
+        "sampled_bytes": 49152,
+        "matched_ranges": 3
+      },
+      "https://ntrs.nasa.gov/api/citations/20080040150/downloads/20080040150.pdf": {
+        "sha256": "5244a2450bb2be37be04b78d1b471808215e045fec16be5102d72cf87f97cd35",
+        "method": "three independent matching byte ranges",
+        "retrieved_from": "https://ntrs.nasa.gov/api/citations/20080040150/downloads/20080040150.pdf",
+        "sampled_bytes": 49152,
+        "matched_ranges": 3
+      },
+      "https://img.bim99.cn/img/10333/2026-11-21/10333_17952252408593.webp": {
+        "sha256": "24d2df6c91585838497b09dd1c64c1aaf5aac81e0b74c01b519af0b0424d3458",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://img.bim99.cn/img/10333/2026-11-21/10333_17952252408593.webp",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      }
+    },
+    "verification": {
+      "release_sha256": "54e38ccf68b518a637f0c1bad66a9fbd8fa690797a258b2e3a7223b183090b86",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 376,
+        "interrupted": 22,
+        "edges": 7,
+        "activities": 22,
+        "correct_grades": 88,
+        "incorrect_grades_with_feedback": 44,
+        "completed_corrected_retries": 22,
+        "resumed_after_restart": 22,
+        "browser_graded": 44,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 22,
+        "browser_history_resumed": 22,
+        "separate_platform_and_direct_url": 22,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 68,
+        "completed_two_answer_sessions": 160,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 40,
+        "distinct_question_pairs": 28,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 90,
+        "interrupted": 5,
+        "edges": 0,
+        "activities": 5,
+        "correct_grades": 20,
+        "incorrect_grades_with_feedback": 10,
+        "completed_corrected_retries": 5,
+        "resumed_after_restart": 5,
+        "browser_graded": 10,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 5,
+        "browser_history_resumed": 5,
+        "separate_platform_and_direct_url": 5,
+        "sole_direct_url": 0
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 9,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "历史",
+          "grade": 9,
+          "volumes": 10
+        },
+        {
+          "subject": "历史",
+          "grade": 12,
+          "volumes": 33
+        },
+        {
+          "subject": "数学",
+          "grade": 12,
+          "volumes": 79
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        },
+        {
+          "subject": "英语",
+          "grade": 6,
+          "volumes": 15
+        },
+        {
+          "subject": "英语",
+          "grade": 12,
+          "volumes": 16
+        },
+        {
+          "subject": "道德与法治",
+          "grade": 4,
+          "volumes": 4
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 13,
+      "relation_scope": {
+        "topics": 24448,
+        "links": 34425,
+        "same": 29071,
+        "cross": 5354,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1130,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4940,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 519,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 935,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 581,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 785,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1529,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1018,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 279,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "chinese.summarize-a-main-claim-with-its-qualification",
+              "unlocks": "english.formal-talk-signposting-separate-claim-example-and-return",
+              "strength": "helpful",
+              "reason": "先用语文概括保留结论的限定条件，再从英文演讲的提示词判断例子补充了什么、回扣时是否仍保留限定。"
+            },
+            "subjects": [
+              "语文",
+              "英语"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "arts.senior-visual-compare-shot-and-cut-for-image-claim",
+              "unlocks": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim",
+              "strength": "helpful",
+              "reason": "先分开镜头提供的观察和剪辑暗示，再核对英文字幕加入的频率或比较结论有没有对应的画面资料。"
+            },
+            "subjects": [
+              "艺术",
+              "英语"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "english.relative-clause-comma-scope",
+              "unlocks": "english.content-clause-distinguish-explaining-a-noun-from-modifying-it",
+              "strength": "helpful",
+              "reason": "在定语从句中先辨认哪些信息用来确定名词所指，再比较另一类从句怎样说明消息或观点的具体内容。"
+            },
+            "subjects": [
+              "英语",
+              "英语"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "history.everyday-life-historical-inquiry-and-ethical-sampling",
+              "unlocks": "math.elective-match-survey-collection-methods-to-observable-behavior-stated-reasons-and-records",
+              "strength": "helpful",
+              "reason": "社会生活变迁调查会把访谈回忆与同时期实物并列核对。将两类材料分别能回答什么的问题迁移到统计调查，可再区分现场行为、自陈理由和既有记录。"
+            },
+            "subjects": [
+              "历史",
+              "数学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "history.un-charter-1945-creation-and-postwar-purposes",
+              "unlocks": "history.un-2006-counter-terrorism-strategy-and-multilateral-governance",
+              "strength": "helpful",
+              "reason": "先从宪章辨清联合国的成立、宗旨与机构，再把大会决议同各成员的执行记录分开。"
+            },
+            "subjects": [
+              "历史",
+              "历史"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "history.sequence-evidence",
+              "unlocks": "history.indian-ocean-2004-tsunami-and-regional-warning-cooperation",
+              "strength": "helpful",
+              "reason": "先按来源给事件排序，再分辨印度洋临时预警服务、系统启动和正式运行职责交接的三个时点。"
+            },
+            "subjects": [
+              "历史",
+              "历史"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.number-line-orientation-origin-unit-scale",
+              "unlocks": "history.convert-era-year-ranges-and-bce-ce-without-year-zero",
+              "strength": "helpful",
+              "reason": "沿等距整数轴从天文年0定位相邻年份，改写公元前纪年后再核对两个年初之间的间隔。"
+            },
+            "subjects": [
+              "数学",
+              "历史"
+            ],
+            "cross_subject": true
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "book_scope": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 22,
+        "wrong_grade_exclusions": 242,
+        "new_questions": 4,
+        "unchanged_questions": 40
+      },
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "system_edge_processes_at_check": 0,
+        "project_target": "F:\\Codex Workspace\\Knowhow\\target"
+      },
+      "unchanged_questions_replayed": 40,
+      "originals_kept": true,
+      "original_chapter_aliases": 22,
+      "compiled_question_types": {
+        "choice": 42,
+        "number": 2
+      },
+      "reused_audio_playback": {
+        "english.contrastive-stress-correct-a-specific-information-slot.hear-colour-or-day": {
+          "file": "english-focus-colour-or-day.wav",
+          "question": "english.contrastive-stress-correct-a-specific-information-slot.hear-colour-or-day",
+          "sha256": "3a0a5247a298009346aa3a021267935d95ed4ea5ece494e705161c09979d8420",
+          "release_bytes": 294464,
+          "reference_duration": 6.6761904761904765,
+          "browser_seconds": 6.67619,
+          "completed": true
+        },
+        "english.contrastive-stress-correct-a-specific-information-slot.pep-selective-work-stress-transfer": {
+          "file": "english-pep-selective-work-stress-transfer.wav",
+          "question": "english.contrastive-stress-correct-a-specific-information-slot.pep-selective-work-stress-transfer",
+          "sha256": "bff81402f11a67208689b68e6451ba9621e9a37e3bfcaf98d204c9452e3b3d06",
+          "release_bytes": 252960,
+          "reference_duration": 5.735056689342404,
+          "browser_seconds": 5.735057,
+          "completed": true
+        }
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/civics-primary-five-four-grade4-lower-source-reading.md",
+      "content/textbooks/english-primary-pep-grade6-lower.md",
+      "content/textbooks/english-senior-school-elective-advanced-standard-practice.md",
+      "content/textbooks/history-institutional-sources-culture-cooperation-dates.md",
+      "content/textbooks/math-senior-historical-and-extension.md"
+    ],
+    "scope": "高中英语提高类课标、小学五四学制道法、数学调查方法开放读本、高中历史机构文献和人教小学六下英语公开样页。"
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,414 个知识点，8,412 个已有同页基础和迁移题。九科按版本册次仍有 598 处待配，其他八科另有 963 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,414 个知识点，8,412 个已有同页基础和迁移题。九科按版本册次仍有 579 处待配，其他八科另有 963 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

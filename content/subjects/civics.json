@@ -4179,6 +4179,36 @@
             "civics.connect-wartime-records-with-a-historical-role.q1",
             "civics.connect-wartime-records-with-a-historical-role.q2"
           ]
+        },
+        {
+          "name": "统编版道德与法治（五四学制）",
+          "volume": "四年级下册",
+          "grade": 4,
+          "unit": "第17课 中华民族一家亲",
+          "chapter": "第17课 中华民族一家亲 · 印刷第131页 · 用展览记录核对抗日英雄的材料出处",
+          "location": "第17课印刷第 131 页的对话提到在学校展览中了解不同民族抗日英雄的事迹。选练先判断这一条记录能支持什么说法，再比较题设展板与不同类型的史料。",
+          "reference": "https://jks-ai.bdfz.net/pdf/7c3e82d7-8c90-48ac-b0c0-17386be87d43#page=136",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7c3e82d7-8c90-48ac-b0c0-17386be87d43&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "小学",
+          "diagnostic_questions": [
+            "civics.connect-wartime-records-with-a-historical-role.four-lower-54-p131-basic",
+            "civics.connect-wartime-records-with-a-historical-role.q2"
+          ]
+        },
+        {
+          "name": "统编版道德与法治（五四学制）",
+          "volume": "四年级下册",
+          "grade": 4,
+          "unit": "第17课 中华民族一家亲",
+          "chapter": "第17课 中华民族一家亲",
+          "location": "第17课印刷第 131 页的对话提到在学校展览中了解不同民族抗日英雄的事迹。选练先判断这一条记录能支持什么说法，再比较题设展板与不同类型的史料。",
+          "reference": "https://jks-ai.bdfz.net/pdf/7c3e82d7-8c90-48ac-b0c0-17386be87d43#page=136",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7c3e82d7-8c90-48ac-b0c0-17386be87d43&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "小学",
+          "diagnostic_questions": [
+            "civics.connect-wartime-records-with-a-historical-role.four-lower-54-p131-basic",
+            "civics.connect-wartime-records-with-a-historical-role.q2"
+          ]
         }
       ]
     },
@@ -29579,6 +29609,21 @@
       "correct": 1,
       "hint": "把以前遇到的困难和这次学会的办法连起来。",
       "feedback": "从原先的问题和这次成功的具体办法，能看出小乐学会了什么。",
+      "transfer": false
+    },
+    {
+      "id": "civics.connect-wartime-records-with-a-historical-role.four-lower-54-p131-basic",
+      "topic": "civics.connect-wartime-records-with-a-historical-role",
+      "type": "choice",
+      "prompt": "教材第131页的学校图片展对话说，参观者看到了来自不同民族的抗日英雄事迹。用这一条展览记录给班级展板配说明，下面哪项最合适？",
+      "options": [
+        "展览介绍了来自不同民族的抗日英雄。",
+        "展览文字已经给出了每位参展人物的完整经历。",
+        "这段对话已经证明了一份历史号召的具体发布日期。"
+      ],
+      "correct": 0,
+      "hint": "核对这位参观者明确记录了什么。",
+      "feedback": "这条对话说明了展览介绍的群体和主题。个人详细经历和历史文件日期还需要独立出处。",
       "transfer": false
     }
   ]

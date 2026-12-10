@@ -1,5 +1,7 @@
 # 英语课标和教材的逐项核对
 
+高中英语校本选修提高类新增 12 项，可从语音、语篇或语法项目表进入，重音题沿用两段已登记录音。人教小学六下第 4 页新增一项计划表达，可从原对话栏目进入。 [高中提高类](../textbooks/english-senior-school-elective-advanced-standard-practice.md) · [小学英语六下](../textbooks/english-primary-pep-grade6-lower.md)
+
 人教版八下补入 9 项选练，现有 103／105 个在册点有同页题组。新版六下已核的样张到印刷第 7 页，剩余分册条目按版次留档。 [八下原页](../textbooks/english-junior-pep-grade8-lower.md) · [六下待核条目](../textbooks/english-primary-pep-grade6-lower.md)
 
 人教高中英语选择性必修第一、三册增加 20 项原页选练，补齐 15 个既有分册缺口。两项听辨题沿用已核对的录音。 [人教高中英语选择性必修第一、三册](../textbooks/english-senior-pep-selective.md)

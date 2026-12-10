@@ -1,5 +1,7 @@
 # 初高中历史
 
+高中历史补入 6 项机构原典和资料判读，涉及宣言条款的适用范围、印度洋预警协作、史料年代记法及国际会议文件。 [机构资料原页](../textbooks/history-institutional-sources-culture-cooperation-dates.md)
+
 历史新增四项补充资料选练，包括钢轨应用、国际通报文件、照片工作页与口述访谈指南。学生可区分资料中已经记录的事实、适用范围和需要继续调查的问题。 [历史补充资料原页](../textbooks/history-source-reading-steel-cooperation-and-records.md)
 
 七上第二单元第4至8课增加11项原页选练。学生可区分利簋铭文和传世文献能说明什么，从妇好墓的不同材料辨认身份，也可区分某次天象记录与用于安排时间的历法规则。 [第二单元逐页选练](../textbooks/history-junior.md#七上第二单元的原页练习)

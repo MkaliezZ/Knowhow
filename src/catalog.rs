@@ -4694,6 +4694,7 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         let mut pages = BTreeMap::new();
         let mut recordings = BTreeSet::new();
+        let mut planning_chapters = BTreeSet::new();
         let mut project = false;
         for topic in graph.topics.values() {
             for scope in &topic.editions {
@@ -4715,10 +4716,18 @@ mod tests {
                         .starts_with("Unit 1 Happy together · ")
                 );
                 let reference = scope.reference.as_deref().unwrap();
-                if let Some((page, _)) = scope.location.split_once(" 页 · ") {
-                    let page = page.strip_prefix("印刷第 ").unwrap().parse::<u8>().unwrap();
+                if let Some(printed) = scope.location.strip_prefix("印刷第 ") {
+                    let (page, description) = printed.split_once(" 页").unwrap();
+                    let page = page.parse::<u8>().unwrap();
                     assert!((2..=7).contains(&page));
                     assert!(reference.starts_with("https://img.bim99.cn/"));
+                    if topic.id == "english.be-going-to-plans" {
+                        assert_eq!(page, 4);
+                        assert!(description.starts_with('。'));
+                        assert!(planning_chapters.insert(scope.chapter.as_deref().unwrap()));
+                    } else {
+                        assert!(description.starts_with(" · "));
+                    }
                     *pages.entry(page).or_insert(0) += 1;
                 } else {
                     assert!(scope.location.ends_with("正式印刷页待核）"));
@@ -4729,6 +4738,10 @@ mod tests {
                 let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
                     panic!("expected two questions for {}", scope.location);
                 };
+                if topic.id == "english.be-going-to-plans" {
+                    assert_eq!(basic, "english.be-going-to-plans.q1");
+                    assert_eq!(transfer, "english.be-going-to-plans.q4");
+                }
                 for (id, transfer) in [(basic, false), (transfer, true)] {
                     let question = &graph.questions[id];
                     assert_eq!(question.topic, topic.id);
@@ -4742,7 +4755,14 @@ mod tests {
         }
         assert_eq!(
             pages,
-            BTreeMap::from([(2, 1), (3, 3), (4, 4), (5, 4), (6, 6), (7, 3)])
+            BTreeMap::from([(2, 1), (3, 3), (4, 6), (5, 4), (6, 6), (7, 3)])
+        );
+        assert_eq!(
+            planning_chapters,
+            BTreeSet::from([
+                "Unit 1 Happy together · A · Let’s talk",
+                "Unit 1 Happy together · A · Let’s talk · 第4页 · 读营地问句，用 be going to 表达计划",
+            ])
         );
         assert!(project);
         assert_eq!(recordings.len(), 14);
