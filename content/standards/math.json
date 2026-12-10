@@ -7475,6 +7475,7 @@
       "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（3）代数式① · 印刷第55页",
       "outcome": "从实际关系中识别字母所表示的数，理解含字母的式子如何表示同一类数量。",
       "topics": [
+        "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
         "math.form-quotient-from-a-variable-count-or-rate-with-units",
         "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors",
         "math.verbal-to-algebra-comparison-order-and-grouping"
@@ -7488,7 +7489,9 @@
         "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors.pep7u-2012-p057-basic",
         "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors.pep7u-2012-p057-transfer",
         "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors.pep7u-p070-basic",
-        "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors.pep7u-p070-transfer"
+        "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors.pep7u-p070-transfer",
+        "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities.pep8u-application-p145-basic",
+        "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities.pep8u-application-p145-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7989,23 +7992,24 @@
       "section": "第四学段 · 数与代数 · 内容要求 2. 方程与不等式（1）方程与方程组① · 印刷第55页",
       "outcome": "从实际的等量关系确定未知量并列方程，用试算估计解并以代入判断某值是否满足等式。",
       "topics": [
-        "math.equation-word-model-choose-unknown-and-translate-equality",
-        "math.equation-meaning-and-verification-by-substitution",
-        "math.estimate-linear-equation-solution-by-trial-values",
-        "math.linear-equation-one-variable-first-degree-after-simplify",
-        "math.linear-price-plan-break-even-at-equal-total",
-        "math.linear-transfer-between-groups-preserve-total",
-        "math.linear-profit-model-margin-based-on-cost",
-        "math.linear-pairing-model-allocate-input-to-matching-outputs",
-        "math.linear-work-total-with-rate-change-and-time-split",
-        "math.single-two-variable-equation-free-choice-and-partner",
         "math.derive-system-from-count-total-and-weighted-total",
-        "math.system-shared-unit-rates-from-two-batches",
-        "math.system-ratio-between-parts-versus-fraction-of-total",
-        "math.system-internal-transfer-preserve-total-and-update-parts",
-        "math.rate-pair-from-opposite-and-same-direction-laps",
+        "math.design-second-measurement-with-different-component-proportions",
+        "math.equation-meaning-and-verification-by-substitution",
+        "math.equation-word-model-choose-unknown-and-translate-equality",
+        "math.estimate-linear-equation-solution-by-trial-values",
+        "math.infer-a-fixed-planting-area-from-increments-in-yield-and-harvest",
         "math.inverse-system-design-scenario-with-plausible-units",
-        "math.design-second-measurement-with-different-component-proportions"
+        "math.linear-equation-one-variable-first-degree-after-simplify",
+        "math.linear-pairing-model-allocate-input-to-matching-outputs",
+        "math.linear-price-plan-break-even-at-equal-total",
+        "math.linear-profit-model-margin-based-on-cost",
+        "math.linear-transfer-between-groups-preserve-total",
+        "math.linear-work-total-with-rate-change-and-time-split",
+        "math.rate-pair-from-opposite-and-same-direction-laps",
+        "math.single-two-variable-equation-free-choice-and-partner",
+        "math.system-internal-transfer-preserve-total-and-update-parts",
+        "math.system-ratio-between-parts-versus-fraction-of-total",
+        "math.system-shared-unit-rates-from-two-batches"
       ],
       "questions": [
         "math.equation-word-model-choose-unknown-and-translate-equality.q1",
@@ -8055,7 +8059,9 @@
         "math.design-second-measurement-with-different-component-proportions.q1",
         "math.design-second-measurement-with-different-component-proportions.q2",
         "math.design-second-measurement-with-different-component-proportions.q3",
-        "math.design-second-measurement-with-different-component-proportions.q4"
+        "math.design-second-measurement-with-different-component-proportions.q4",
+        "math.infer-a-fixed-planting-area-from-increments-in-yield-and-harvest.pep8u-application-p169-basic",
+        "math.infer-a-fixed-planting-area-from-increments-in-yield-and-harvest.pep8u-application-p169-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8066,18 +8072,19 @@
       "section": "第四学段 · 数与代数 · 内容要求 2. 方程与不等式（1）方程与方程组② · 印刷第55页",
       "outcome": "按等式的性质解一元一次方程，并在允许值内求解能化为一次方程的分式方程。",
       "topics": [
-        "math.linear-balance",
+        "math.classify-rational-equations-by-an-unknown-in-an-original-denominator",
+        "math.clear-constant-denominators-multiply-every-equation-term",
         "math.clear-rational-equation-denominators-with-a-nonzero-common-multiple",
         "math.fraction-equation-extraneous",
-        "math.move-unknown-terms-both-sides-and-inspect-cancellation",
-        "math.clear-constant-denominators-multiply-every-equation-term",
-        "math.system-common-total-equate-overlapping-groups",
-        "math.classify-rational-equations-by-an-unknown-in-an-original-denominator",
+        "math.infer-two-filling-rates-from-equal-volume-stages-and-a-cross-section-ratio",
         "math.interpret-cleared-rational-equation-as-identity-or-contradiction-on-domain",
-        "math.model-unknown-individual-completion-time-from-shared-work-rates",
+        "math.linear-balance",
         "math.model-a-delayed-departure-with-distance-over-speed-and-time-offset",
+        "math.model-price-and-purchase-quantity-with-budget-and-nonzero-unit-price",
+        "math.model-unknown-individual-completion-time-from-shared-work-rates",
+        "math.move-unknown-terms-both-sides-and-inspect-cancellation",
         "math.recover-baseline-speed-from-equal-duration-with-distance-and-rate-changes",
-        "math.model-price-and-purchase-quantity-with-budget-and-nonzero-unit-price"
+        "math.system-common-total-equate-overlapping-groups"
       ],
       "questions": [
         "math.linear-balance.q4",
@@ -8128,7 +8135,11 @@
         "math.recover-baseline-speed-from-equal-duration-with-distance-and-rate-changes.q3",
         "math.recover-baseline-speed-from-equal-duration-with-distance-and-rate-changes.q4",
         "math.model-price-and-purchase-quantity-with-budget-and-nonzero-unit-price.q1",
-        "math.model-price-and-purchase-quantity-with-budget-and-nonzero-unit-price.q4"
+        "math.model-price-and-purchase-quantity-with-budget-and-nonzero-unit-price.q4",
+        "math.infer-two-filling-rates-from-equal-volume-stages-and-a-cross-section-ratio.pep8u-application-p169-basic",
+        "math.infer-two-filling-rates-from-equal-volume-stages-and-a-cross-section-ratio.pep8u-application-p169-transfer",
+        "math.model-a-delayed-departure-with-distance-over-speed-and-time-offset.pep8u-application-p169-basic",
+        "math.model-a-delayed-departure-with-distance-over-speed-and-time-offset.pep8u-application-p169-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14917,9 +14928,10 @@
       "section": "第四学段 · 学段目标 · 以作图和推理解释图形关系 · 印刷第14页",
       "outcome": "以作图和推理解释图形关系，依据题中材料给出计算、判断或理由。",
       "topics": [
-        "math.unique-perpendicular-through-given-point-in-plane",
+        "math.count-triangles-from-two-point-rows-by-excluding-collinear-triples",
+        "math.distinguish-axisymmetric-single-figure-from-reflected-pair",
         "math.prove-congruence-by-sss-from-three-matched-lengths",
-        "math.distinguish-axisymmetric-single-figure-from-reflected-pair"
+        "math.unique-perpendicular-through-given-point-in-plane"
       ],
       "questions": [
         "math.unique-perpendicular-through-given-point-in-plane.q1",
@@ -14927,10 +14939,13 @@
         "math.prove-congruence-by-sss-from-three-matched-lengths.q1",
         "math.prove-congruence-by-sss-from-three-matched-lengths.q3",
         "math.distinguish-axisymmetric-single-figure-from-reflected-pair.q1",
-        "math.distinguish-axisymmetric-single-figure-from-reflected-pair.q3"
+        "math.distinguish-axisymmetric-single-figure-from-reflected-pair.q3",
+        "math.count-triangles-from-two-point-rows-by-excluding-collinear-triples.pep8u-application-p4-basic",
+        "math.count-triangles-from-two-point-rows-by-excluding-collinear-triples.pep8u-application-p4-transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {

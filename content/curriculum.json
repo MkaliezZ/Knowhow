@@ -3106,6 +3106,20 @@
             "civics.verify-digital-message.q1",
             "civics.verify-digital-message.q2"
           ]
+        },
+        {
+          "name": "国家平台义务教育信息科技教学指南",
+          "volume": "七年级全一册 · 互联网应用与创新",
+          "location": "指南印刷第143页（平台图第144页）。第30课学习活动3要求核对附图帖子的消息来源。题目使用虚构的活动通知和照片。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/144.jpg",
+          "grade": 7,
+          "unit": "第六单元 共同守护互联网",
+          "chapter": "第30课 网络生态建设好 · 第143页 · 转发前核对原发布者、时间和适用地点",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=9f79d7fb-82f2-1c40-371b-60e5b62c13b6&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "civics.verify-digital-message.r70-it7-network-p143-basic",
+            "civics.verify-digital-message.r70-it7-network-p143-transfer"
+          ]
         }
       ]
     },
@@ -3882,6 +3896,12 @@
       "unlocks": "chinese.genre-rewrite-and-factual-boundary",
       "strength": "helpful",
       "reason": "核查材料离原事件有多远，写故事改编时可把有原文依据的行动与表演所补的台词分别标明。"
+    },
+    {
+      "prerequisite": "civics.verify-digital-message",
+      "unlocks": "it.trace-independent-confirmation-before-sharing-a-claim",
+      "strength": "helpful",
+      "reason": "先确定图片或通知的最早可查出处，再把同源转发归为一组，判断手上的几条记录到底有几份独立证据。"
     }
   ],
   "questions": [
@@ -6879,6 +6899,38 @@
       "hint": "先把两人的姓名分别与各自的日子相连。",
       "feedback": "两人都是反复进行的活动；日子不同，应分别用 walks 说明。",
       "transfer": true
+    },
+    {
+      "id": "civics.verify-digital-message.r70-it7-network-p143-basic",
+      "topic": "civics.verify-digital-message",
+      "prompt": "班群里出现一张写着“周五操场关闭”的图片，图片没有学校名和日期。准备更改班级活动前，先做什么？",
+      "hint": "选能同时核对发布者、时间和地点的做法。",
+      "feedback": "从实际负责这项安排的发布方核对原通知，可以确认适用时间和地点。",
+      "type": "choice",
+      "options": [
+        "问转发次数最多的同学",
+        "查看学校的原通知或向负责老师核实",
+        "看图片是不是清楚"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "civics.verify-digital-message.r70-it7-network-p143-transfer",
+      "topic": "civics.verify-digital-message",
+      "prompt": "三条帖子都用同一张积水照片，说今天学校门口封路。学校去年的网页有同一张照片。现在怎样判断？",
+      "hint": "把照片的拍摄时间和今天是否封路分开。",
+      "feedback": "重复使用旧照片未增加独立证据，学校当天的安排能直接回答当前问题。",
+      "type": "choice",
+      "options": [
+        "三个人都发了，可以转给家长",
+        "旧图已经证明今天开放",
+        "照片无法说明今天的情况，先向学校查当天出入口安排"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

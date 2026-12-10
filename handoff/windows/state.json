@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "chinese_seven_volumes_pep_grade7_english_and_canadian_field_maps",
+  "latest_verified_batch": "physics_electives_pep_grade8_math_qgis_civics_and_history_sources",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -35357,8 +35357,994 @@
       "地理": 6
     }
   },
+  "physics_electives_pep_grade8_math_qgis_civics_and_history_sources": {
+    "baseline_commit": "d126f7dffce611f696b9605ce88a4bffa2f86690",
+    "previous": {
+      "topics": 24386,
+      "questions": 132426,
+      "diagnostic_questions": 132410,
+      "diagnostic_topics": 24322,
+      "links": 34237,
+      "cross_subject_links": 5286,
+      "paired_diagnostic_topics": 23277,
+      "unpaired_diagnostic_topics": 1045
+    },
+    "current": {
+      "topics": 24389,
+      "questions": 132461,
+      "diagnostic_questions": 132445,
+      "diagnostic_topics": 24325,
+      "links": 34254,
+      "cross_subject_links": 5293,
+      "paired_diagnostic_topics": 23280,
+      "unpaired_diagnostic_topics": 1045
+    },
+    "delta": {
+      "topics": 3,
+      "questions": 35,
+      "diagnostic_questions": 35,
+      "diagnostic_topics": 3,
+      "links": 17,
+      "cross_subject_links": 7,
+      "paired_diagnostic_topics": 3,
+      "unpaired_diagnostic_topics": 0
+    },
+    "verified_utc": "2026-12-10T17:23:44.632598+00:00",
+    "subjects": {
+      "physics": {
+        "activities": 25,
+        "new_topics": 0,
+        "new_questions": 0,
+        "new_links": 5,
+        "cross_subject_links": 2,
+        "source_groups": {
+          "elective-1": 11,
+          "elective-2": 5,
+          "elective-3": 9
+        }
+      },
+      "math": {
+        "activities": 10,
+        "new_topics": 3,
+        "new_questions": 20,
+        "new_links": 5,
+        "cross_subject_links": 1,
+        "source_groups": {
+          "pep8u-applications": 10
+        }
+      },
+      "geography": {
+        "activities": 17,
+        "new_topics": 0,
+        "new_questions": 9,
+        "new_links": 4,
+        "cross_subject_links": 2,
+        "source_groups": {
+          "qgis-340-english": 17
+        }
+      },
+      "civics": {
+        "activities": 3,
+        "new_topics": 0,
+        "new_questions": 6,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "source_groups": {
+          "it7-network": 1,
+          "it3-groups": 1,
+          "math6-water": 1
+        }
+      },
+      "history": {
+        "activities": 4,
+        "new_topics": 0,
+        "new_questions": 0,
+        "new_links": 2,
+        "cross_subject_links": 1,
+        "source_groups": {
+          "steel": 1,
+          "public-cooperation": 1,
+          "photograph": 1,
+          "interview": 1
+        }
+      }
+    },
+    "independent_activities": 59,
+    "practice_question_ids": 118,
+    "distinct_source_pages": 36,
+    "source_files": 14,
+    "original_book_coverage": [
+      {
+        "subject": "物理",
+        "edition": "普通高中物理课程标准（2025年修订）",
+        "volume": "选修1 · 物理学与社会发展",
+        "registered_topics": 26,
+        "observation_only": 0,
+        "with_page_reference": 22,
+        "with_page_anchored_practice": 22,
+        "missing_practice_topic_ids": [
+          "physics.compare-civil-nuclear-energy-applications-by-useful-output-monitoring-and-system-boundaries",
+          "physics.evaluate-material-claims-by-controlling-length-scale-and-distinguishing-structure-from-cleanliness",
+          "physics.reason-about-mirror-symmetry-tests-in-weak-interactions-and-separate-theory-from-measurement",
+          "physics.use-system-rest-energy-to-balance-retained-and-emitted-energy-with-a-defined-boundary"
+        ]
+      },
+      {
+        "subject": "物理",
+        "edition": "普通高中物理课程标准（2025年修订）",
+        "volume": "选修2 · 物理学与技术应用",
+        "registered_topics": 25,
+        "observation_only": 0,
+        "with_page_reference": 18,
+        "with_page_anchored_practice": 18,
+        "missing_practice_topic_ids": [
+          "physics.compare-civil-nuclear-energy-applications-by-useful-output-monitoring-and-system-boundaries",
+          "physics.compare-fission-and-fusion-as-nuclear-transformations-and-track-civil-power-output",
+          "physics.distinguish-ionizing-radiation-imaging-from-therapy-by-purpose-and-evidence",
+          "physics.evaluate-civil-radioactive-waste-claims-by-waste-kind-monitoring-duration-and-evidence",
+          "physics.interpret-b-mode-ultrasound-by-round-trip-echo-time-and-interface-response",
+          "physics.interpret-x-ray-projection-contrast-as-transmitted-intensity-through-overlapping-materials",
+          "physics.separate-doppler-colour-overlay-from-b-mode-and-check-beam-direction"
+        ]
+      },
+      {
+        "subject": "物理",
+        "edition": "普通高中物理课程标准（2025年修订）",
+        "volume": "选修3 · 近代物理学初步",
+        "registered_topics": 21,
+        "observation_only": 0,
+        "with_page_reference": 15,
+        "with_page_anchored_practice": 15,
+        "missing_practice_topic_ids": [
+          "physics.compare-short-range-nuclear-binding-and-electric-repulsion-with-four-interaction-roles",
+          "physics.reason-about-mirror-symmetry-tests-in-weak-interactions-and-separate-theory-from-measurement",
+          "physics.separate-particle-accelerator-and-detector-roles-and-check-complementary-evidence",
+          "physics.use-antiparticle-quantum-numbers-and-conservation-to-interpret-annihilation",
+          "physics.use-mass-defect-and-per-nucleon-binding-energy-to-check-comparability",
+          "physics.use-system-rest-energy-to-balance-retained-and-emitted-energy-with-a-defined-boundary"
+        ]
+      },
+      {
+        "subject": "数学",
+        "edition": "人教版（2022课标）",
+        "volume": "八年级上册",
+        "registered_topics": 182,
+        "observation_only": 0,
+        "with_page_reference": 182,
+        "with_page_anchored_practice": 182,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "地理",
+        "edition": "QGIS 项目（地理信息技术操作手册）",
+        "volume": "QGIS Desktop 3.40 User Guide",
+        "registered_topics": 13,
+        "observation_only": 0,
+        "with_page_reference": 13,
+        "with_page_anchored_practice": 13,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "国家平台义务教育信息科技教学指南",
+        "volume": "三年级全一册 · 在线学习与生活",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "国家平台义务教育信息科技教学指南",
+        "volume": "七年级全一册 · 互联网应用与创新",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "人教版数学（2022课标）",
+        "volume": "六年级上册",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "历史",
+        "edition": "口述历史协会（选修方法读物）",
+        "volume": "口述史访谈指南",
+        "registered_topics": 2,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": [
+          "history.oral-tradition-variants-performance-context-and-transmission"
+        ]
+      },
+      {
+        "subject": "历史",
+        "edition": "美国国家档案馆（选修教学资料）",
+        "volume": "照片分析工作页",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "历史",
+        "edition": "世界卫生组织（补充资料）",
+        "volume": "International Health Regulations (2005)",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "历史",
+        "edition": "美国劳工统计局（补充资料）",
+        "volume": "Turbulence, Inequality, and Cheap Steel",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      }
+    ],
+    "priority_nine": {
+      "topics": 8355,
+      "paired": 8353,
+      "diagnostic_questions": 98284
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1423,
+      "diagnostic_questions": 7093
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 2,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 173,
+      "信息科技": 134,
+      "体育与健康": 328,
+      "艺术": 365,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 43,
+      "综合实践活动": 0
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 593,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 357,
+        "unpaired_topic_volume_placements": 727
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 236,
+        "unpaired_topic_volume_placements": 1657
+      }
+    },
+    "sources": {
+      "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762761470592.pdf": {
+        "sha256": "bd3df92fb779dbac6ce5bbc55dd4f5f0c9cecd45d34a14b99245739db88ab559",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762761470592.pdf",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/11.jpg": {
+        "sha256": "a1b11a03c742084bacf460974815e95aab9a334820881c8df8a9bcf4bc61021c",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/11.jpg",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/152.jpg": {
+        "sha256": "a59e6ceb14efde76788d14ce22a723a091dcfb986ce659b8eb068324a1f5ebec",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/152.jpg",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/158.jpg": {
+        "sha256": "f27ae7a2dfcd28ea3e7615a851acdfcfbcda23a4765dae623bc56108dcc7cc92",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/158.jpg",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/162.jpg": {
+        "sha256": "b058508cfe0bd0a5afc9b7a83310bed9fcfc882e1311eac08883c9a29e7712ba",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/162.jpg",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/176.jpg": {
+        "sha256": "c1f636fe285d2a82cbd12aef52001b47cd14291232fe041e88ff03c626d4a125",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/176.jpg",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://docs.qgis.org/3.40/pdf/en/QGIS-3.40-DesktopUserGuide-en.pdf": {
+        "sha256": "0a673f01cfa5935c23006586b3952e6fee3650e502b453f50af1444e9e30da0c",
+        "method": "three independent matching byte ranges",
+        "retrieved_from": "https://docs.qgis.org/3.40/pdf/en/QGIS-3.40-DesktopUserGuide-en.pdf",
+        "sampled_bytes": 49152,
+        "matched_ranges": 3
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/144.jpg": {
+        "sha256": "e7826e11ad8315017aa3c93728cb57d29e740995b954f1418a02658f94c146cc",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/144.jpg",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/100.jpg": {
+        "sha256": "25c118917be941c4c91c87f118d2ecfb3939eb3673d8f3bd70229257d03f1f74",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/100.jpg",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/108.jpg": {
+        "sha256": "3059cc2188269354a71eac11cfa3a4044e8a934b870f2b899b5a21a79d989ad4",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/108.jpg",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://www.bls.gov/osmr/research-papers/2005/pdf/ec050010.pdf": {
+        "sha256": "2bc5d7df0894acbdad42ea79db07307e5b557ae10eaf323468d79c6d78d24cfc",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://www.bls.gov/osmr/research-papers/2005/pdf/ec050010.pdf",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://apps.who.int/gb/bd/pdf_files/IHR_2022-en.pdf": {
+        "sha256": "976c4cdbb4d1080bb009916d61c5ae91fdbfb22fd13ace130d054481f9a22fd4",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://apps.who.int/gb/bd/pdf_files/IHR_2022-en.pdf",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://www.archives.gov/files/education/lessons/document-analysis/english/analyze-a-photograph-novice.pdf": {
+        "sha256": "3304563bc6138595f3fa184cf95cdbe5266b7d87a068c404d87e2af5f5566c50",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://www.archives.gov/files/education/lessons/document-analysis/english/analyze-a-photograph-novice.pdf",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      },
+      "https://oralhistory.org/wp-content/uploads/2025/12/2025-OHA-PrinciplesBP_Best-Practices.pdf": {
+        "sha256": "6c7af07689da5e791cb02420ab008deaf6e3f277837b222d7e087030a531a9d9",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://oralhistory.org/wp-content/uploads/2025/12/2025-OHA-PrinciplesBP_Best-Practices.pdf",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      }
+    },
+    "verification": {
+      "release_sha256": "6aa046afe609c0c8649a19839c3ba1f8e9daf1aebf7b93980fad4b89ea1644f4",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 987,
+        "interrupted": 59,
+        "edges": 17,
+        "activities": 59,
+        "correct_grades": 236,
+        "incorrect_grades_with_feedback": 118,
+        "completed_corrected_retries": 59,
+        "resumed_after_restart": 59,
+        "browser_graded": 118,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 59,
+        "browser_history_resumed": 59,
+        "separate_platform_and_direct_url": 59,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 148,
+        "completed_two_answer_sessions": 408,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 102,
+        "distinct_question_pairs": 64,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 72,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 14,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "历史",
+          "grade": 9,
+          "volumes": 10
+        },
+        {
+          "subject": "历史",
+          "grade": 12,
+          "volumes": 33
+        },
+        {
+          "subject": "地理",
+          "grade": 12,
+          "volumes": 190
+        },
+        {
+          "subject": "数学",
+          "grade": 8,
+          "volumes": 2
+        },
+        {
+          "subject": "物理",
+          "grade": 12,
+          "volumes": 17
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        },
+        {
+          "subject": "道德与法治",
+          "grade": 3,
+          "volumes": 3
+        },
+        {
+          "subject": "道德与法治",
+          "grade": 6,
+          "volumes": 4
+        },
+        {
+          "subject": "道德与法治",
+          "grade": 7,
+          "volumes": 3
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 36,
+      "preserved_volume_selectors": 319,
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "system_edge_processes_at_check": 0,
+        "project_target": "F:\\Codex Workspace\\Knowhow\\target"
+      },
+      "cross_subject_relations_tested_bidirectionally_in_browser": 7,
+      "formal_books_and_grades": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 59,
+        "wrong_grade_exclusions": 649,
+        "new_questions": 35,
+        "unchanged_questions": 83
+      },
+      "book_scope": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 59,
+        "wrong_grade_exclusions": 649,
+        "new_questions": 35,
+        "unchanged_questions": 83
+      },
+      "original_book_lookups": 37,
+      "unchanged_questions_replayed": 83,
+      "source_group_api_filters": 12,
+      "browser_figures_replayed": 7,
+      "compiled_question_types": {
+        "choice": 106,
+        "number": 12
+      },
+      "prior_volumes_preserved": true,
+      "source_probe_scope": "Publisher page references and locally verified originals.",
+      "source_methods": {
+        "matching prefix and file size": 13,
+        "three independent matching byte ranges": 1
+      },
+      "typed_inputs_with_success_and_error_on_edge": 12,
+      "browser_illustrated_questions": 12,
+      "browser_audio_playback": 1,
+      "relation_scope": {
+        "topics": 24389,
+        "links": 34254,
+        "same": 28961,
+        "cross": 5293,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1118,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4925,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 514,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 928,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 576,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 780,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1519,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1001,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 269,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "history.watt-steam-efficiency-and-industrial-adoption-records",
+              "unlocks": "physics.relate-steam-driven-machinery-to-factory-organization-with-multiple-historical-factors",
+              "strength": "helpful",
+              "reason": "先读实际采用记录和节约的资料，进一步把动力装置可提供的功能和工厂采用它的条件逐项区分。"
+            },
+            "subjects": [
+              "历史",
+              "物理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.trace-a-signal-from-encoding-through-a-carrier-to-a-receiver",
+              "unlocks": "it.senior-decode-binary-fields-with-a-shared-format",
+              "strength": "helpful",
+              "reason": "把载体的变化与原要传递的信息分清后，可在接收端按共同约定的字段解释位串。"
+            },
+            "subjects": [
+              "物理",
+              "信息科技"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.compare-acceleration-from-independent-measurements-in-one-dynamic-trial",
+              "unlocks": "physics.distinguish-raw-accelerometer-readings-from-orientation-inferences-and-dynamic-motion",
+              "strength": "helpful",
+              "reason": "对照不同仪器的读数和测量目的，再用静止与运动记录判断手机读值中有哪些成分。"
+            },
+            "subjects": [
+              "物理",
+              "物理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.reconcile-localized-quantum-detections-with-a-reproducible-interference-pattern",
+              "unlocks": "physics.relate-de-broglie-wavelength-to-momentum-and-choose-when-wave-effects-are-observable",
+              "strength": "helpful",
+              "reason": "先理解粒子单次探测与多次分布可以提供不同证据，随后依据给定动量和尺度判断波动效应能否被区分。"
+            },
+            "subjects": [
+              "物理",
+              "物理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.infer-refractive-index-from-a-sine-plot-and-diagnose-offset-errors",
+              "unlocks": "physics.use-refractive-index-contrast-to-explain-fiber-guiding-and-bend-induced-loss",
+              "strength": "helpful",
+              "reason": "从成对观测估计两种介质折射率后，用相对大小和入射条件解释给定光纤模型有无导光现象。"
+            },
+            "subjects": [
+              "物理",
+              "物理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.enumerate-three-dish-sets-once-before-testing-menu-constraints",
+              "unlocks": "math.count-triangles-from-two-point-rows-by-excluding-collinear-triples",
+              "strength": "helpful",
+              "reason": "先掌握同一组三件物品换序不重复计数，再把这条规则用于三顶点选择，并排除共线三点。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.triangle-name-opposite-side-and-angle-from-vertex",
+              "unlocks": "math.count-triangles-from-two-point-rows-by-excluding-collinear-triples",
+              "strength": "helpful",
+              "reason": "能从名称定位三个顶点，才能检查不同的排列是否仍是同一个三角形。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
+              "unlocks": "math.infer-a-fixed-planting-area-from-increments-in-yield-and-harvest",
+              "strength": "helpful",
+              "reason": "先区分总产量与每单位面积的产量，才能用两类增量反求两次测量共同的面积。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.cylinder-volume-base-area-times-height",
+              "unlocks": "math.infer-two-filling-rates-from-equal-volume-stages-and-a-cross-section-ratio",
+              "strength": "helpful",
+              "reason": "同一圆柱容器的两段相等高度对应相同体积；管口面积乘单位时间水柱前进长度可解释体积流量。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.scalars-speed",
+              "unlocks": "math.infer-two-filling-rates-from-equal-volume-stages-and-a-cross-section-ratio",
+              "strength": "helpful",
+              "reason": "同一时间内出水水柱的平均前进距离由平均线速度决定，只有说明两出口的平均线速度相同，才能直接用管口截面积之比求流量比。"
+            },
+            "subjects": [
+              "物理",
+              "数学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "math.respect-open-and-closed-endpoints-when-intersecting-intervals",
+              "unlocks": "geography.thematic-legend-classes-common-breaks-and-data-dates",
+              "strength": "helpful",
+              "reason": "先判断阈值是否纳入当前区间，再把两个时期的同一界值固定下来，防止边界区在不同图例中被重复或漏分。"
+            },
+            "subjects": [
+              "数学",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "math.identify-when-shortest-distance-is-not-least-travel-time",
+              "unlocks": "geography.route-query-mode-network-cost-and-verified-access",
+              "strength": "helpful",
+              "reason": "有向路网先按交通方式筛出可走的边，再依已选距离或时间代价比较候选路线。"
+            },
+            "subjects": [
+              "数学",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.geographic-data-lineage-with-source-time-location-and-coverage",
+              "unlocks": "geography.thematic-legend-classes-common-breaks-and-data-dates",
+              "strength": "helpful",
+              "reason": "先核对资料的时间范围和空间边界，再比较采用统一图例的两个时期，避免把覆盖变更解释成专题指标变化。"
+            },
+            "subjects": [
+              "地理",
+              "地理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.digitize-features-snap-shared-edges-and-check-topology",
+              "unlocks": "geography.route-query-mode-network-cost-and-verified-access",
+              "strength": "helpful",
+              "reason": "路线搜索使用连通的边；先保证应连接的同层路口和共用节点正确，再按允许方向比较可达路线。"
+            },
+            "subjects": [
+              "地理",
+              "地理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "civics.verify-digital-message",
+              "unlocks": "it.trace-independent-confirmation-before-sharing-a-claim",
+              "strength": "helpful",
+              "reason": "先确定图片或通知的最早可查出处，再把同源转发归为一组，判断手上的几条记录到底有几份独立证据。"
+            },
+            "subjects": [
+              "道德与法治",
+              "信息科技"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "math.compare-estimates-from-consistent-units-and-windows",
+              "unlocks": "history.steel-production-scale-and-infrastructure-demand",
+              "strength": "helpful",
+              "reason": "用相同年份和计量口径对照钢轨价格、产量和铁路需求，再根据建设者与供应商的记录判断这些变化怎样相互联系。"
+            },
+            "subjects": [
+              "数学",
+              "历史"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "history.historical-photograph-field-of-view-and-counting-bounds",
+              "unlocks": "history.historical-evidence-matrix-independence-and-disagreement",
+              "strength": "helpful",
+              "reason": "先给每张照片登记拍摄场地、视角和可见范围，再判断两幅画面是否构成独立证据，以及各自能支持同一判断的哪些部分。"
+            },
+            "subjects": [
+              "历史",
+              "历史"
+            ],
+            "cross_subject": false
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/standards/physics-elective-page-practice.md",
+      "content/textbooks/civics-cross-subject-primary-and-junior.md",
+      "content/textbooks/geography-senior-qgis-340-english.md",
+      "content/textbooks/history-source-reading-steel-cooperation-and-records.md",
+      "content/textbooks/math-junior-pep-eight-upper.md"
+    ],
+    "scope": "高中物理选修25项、人教八上数学10项、QGIS 3.40英文官方教学手册17项、道德与法治跨学科3项、历史补充资料4项。数学新登记3个细分点。",
+    "book_gaps_closed_by_subject": {
+      "物理": 25,
+      "数学": 0,
+      "地理": 13,
+      "道德与法治": 3,
+      "历史": 4
+    }
+  },
   "next_focus": {
-    "subject": "优先九科已登记 8,352 个知识点，8,350 个已有同页基础和迁移题，剩余 2 个均在高中生物。其他八科有 1,043 个待配。优先九科按版本、册次另有 772 处待配。继续核对教材实际版别和课内细分知识点，小语种后置。",
+    "subject": "优先九科已登记 8,355 个知识点，8,353 个已有同页基础和迁移题，剩余 2 个均在高中生物。其他八科有 1,043 个待配。优先九科按版本、册次另有 727 处待配。继续核对教材实际版别和课内细分知识点，小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

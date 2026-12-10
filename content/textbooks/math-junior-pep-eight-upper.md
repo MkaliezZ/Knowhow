@@ -1,6 +1,6 @@
 # 人教版八年级上册数学逐页选练
 
-按数学、初中、八年级、人教版（2022课标）、八年级上册选择本册。175 个知识点共有 176 组基础题与迁移题，分布在 114 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81264e9e-22bc-4289-8389-13b40433b5ba&catalogType=tchMaterial&subCatalog=dzjc)
+按数学、初中、八年级、人教版（2022课标）、八年级上册选择本册。182 个知识点共有 186 组基础题与迁移题，分布在 119 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81264e9e-22bc-4289-8389-13b40433b5ba&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 19 页的多边形活动可以分别练一次剖分的三角形块数和不同剖法数。第 26 页用补回缺口的方法求匀质薄板重心，第 56 页用公共边的端点对应关系区分镜像和半转。第 134 页从因式代值后的数卡顺序反推缺项。
 
@@ -19,6 +19,23 @@
 | 习题《习题17.2》[第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/139.jpg) | 把相邻整数的乘积作为整体辨认完全平方 | 第8题给4y²+my+9为完全平方，第9题由相邻正整数构造三项和，要求从若干等式归纳结论并证明。第7题是整除性，已有独立题。 |
 
 第 87 页的严格比较以折点在边的内部为条件。第 132 页反求缺项的活动保留第 131 页原有题组，两页可分别进入。
+
+## 从课后习题练数学建模与几何计数
+
+第 4 页从两排点中选取三点，须排除共线的组。第 145、151、155、169 页回到分式的实际应用。第 169 页比较两根水管时，题目给出管口平均线速度相同的条件，才能据面积比换算流量比。
+
+| 教材栏目与印刷页 | 可独立选练的任务 |
+| --- | --- |
+| [习题13.1 · 拓广探索第5题 · 第4页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/11.jpg) | 分两类不重复地数组成三角形的顶点 |
+| [习题18.1 · 综合运用第9题 · 第145页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/152.jpg) | 用各自的种植面积换算单产 |
+| [习题18.1 · 综合运用第10题 · 第145页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/152.jpg) | 把四块地的面积和写成平方再求宽 |
+| [习题18.2 · 综合运用第6题 · 第151页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/158.jpg) | 按实际播种面积比较花坛疏密 |
+| [习题18.2 · 综合运用第9题 · 第151页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/158.jpg) | 用两种原料的份数和分配成品质量 |
+| [18.3 练习 · 第2题 · 第155页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/162.jpg) | 将同一工程的两个日完成率相加 |
+| [18.3 练习 · 第3题 · 第155页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/162.jpg) | 按各自前一年计算两期增长率之差 |
+| [习题18.5 · 综合运用第6题 · 第169页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/176.jpg) | 说明流速假设后比较两段注水用时 |
+| [习题18.5 · 拓广探索第7题 · 第169页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/176.jpg) | 从总产与单产的两种增量反求面积 |
+| [习题18.5 · 拓广探索第8题 · 第169页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/176.jpg) | 用同程的用时差还原两组速度 |
 
 ## 第十三章 三角形
 

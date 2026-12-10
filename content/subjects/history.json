@@ -23493,6 +23493,20 @@
             "history.steel-production-scale-and-infrastructure-demand.q1",
             "history.steel-production-scale-and-infrastructure-demand.q3"
           ]
+        },
+        {
+          "name": "美国劳工统计局（补充资料）",
+          "grade": 9,
+          "volume": "Turbulence, Inequality, and Cheap Steel",
+          "chapter": "第375号研究报告 · 钢轨寿命与量产成本 · 第2页 · 用轨材耐用、需求记录和量产资料解释钢的应用",
+          "location": "第2节印刷第2页（PDF第4页）比较铁轨和钢轨的耐用程度，并谈到铁路需求、进口和生产改进。题目区分规模增长的记录与进一步说明铁路应用的资料。",
+          "reference": "https://www.bls.gov/osmr/research-papers/2005/pdf/ec050010.pdf#page=4",
+          "unit": "史料与研究方法",
+          "reader": "https://www.bls.gov/osmr/research-papers/2005/pdf/ec050010.pdf",
+          "diagnostic_questions": [
+            "history.steel-production-scale-and-infrastructure-demand.q1",
+            "history.steel-production-scale-and-infrastructure-demand.q3"
+          ]
         }
       ]
     },
@@ -27478,6 +27492,20 @@
           "location": "印刷第 104 页 · 原页以国际会议涉及健康和权益为合作背景。跨国卫生通报的依据见世卫组织条例。",
           "reference": "https://jks-ai.bdfz.net/pdf/b21d337a-5bd5-4753-a515-013eb789656c#page=109",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b21d337a-5bd5-4753-a515-013eb789656c&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "history.cross-border-public-health-cooperation-and-reporting-evidence.q1",
+            "history.cross-border-public-health-cooperation-and-reporting-evidence.q3"
+          ]
+        },
+        {
+          "name": "世界卫生组织（补充资料）",
+          "grade": 9,
+          "volume": "International Health Regulations (2005)",
+          "chapter": "第6条 通报 · 第8页 · 区分国际通报制度与实行记录",
+          "location": "2022年资料汇编的印刷第8页（PDF第8页）第6条说明通报安排。原创题目以历史资料阅读为范围，比较制度文件与能反映实行的记录。",
+          "reference": "https://apps.who.int/gb/bd/pdf_files/IHR_2022-en.pdf#page=8",
+          "unit": "史料与研究方法",
+          "reader": "https://apps.who.int/gb/bd/pdf_files/IHR_2022-en.pdf",
           "diagnostic_questions": [
             "history.cross-border-public-health-cooperation-and-reporting-evidence.q1",
             "history.cross-border-public-health-cooperation-and-reporting-evidence.q3"
@@ -47899,6 +47927,20 @@
             "history.oral-history-memory-time-anchors-and-personal-perspective.q1",
             "history.oral-history-memory-time-anchors-and-personal-perspective.q3"
           ]
+        },
+        {
+          "name": "口述历史协会（选修方法读物）",
+          "volume": "口述史访谈指南",
+          "grade": 12,
+          "unit": "史料研读",
+          "chapter": "准备、访谈和记录 · 第5页 · 用外部材料和追问核对回忆的日期",
+          "location": "指南第5页要求用追问澄清陈述。第3页建议在访谈前查人物和历史背景。题组用独立时间锚点帮助核查，同时保留原有讲述。",
+          "reference": "https://oralhistory.org/wp-content/uploads/2025/12/2025-OHA-PrinciplesBP_Best-Practices.pdf#page=5",
+          "reader": "https://oralhistory.org/best-practices/",
+          "diagnostic_questions": [
+            "history.oral-history-memory-time-anchors-and-personal-perspective.q1",
+            "history.oral-history-memory-time-anchors-and-personal-perspective.q3"
+          ]
         }
       ]
     },
@@ -47994,6 +48036,20 @@
           "diagnostic_questions": [
             "history.historical-photograph-field-of-view-and-counting-bounds.sources-frame-basic",
             "history.historical-photograph-field-of-view-and-counting-bounds.sources-frame-transfer"
+          ]
+        },
+        {
+          "name": "美国国家档案馆（选修教学资料）",
+          "volume": "照片分析工作页",
+          "grade": 12,
+          "unit": "史料研读",
+          "chapter": "观察拍摄内容与取景范围 · 第1页 · 从拍摄位置和画面内容限定人数判断",
+          "location": "工作页第1页要求辨认照片人物、物件及拍摄地点。题组迁移到所见范围和人数，使用题给的场景信息。",
+          "reference": "https://www.archives.gov/files/education/lessons/document-analysis/english/analyze-a-photograph-novice.pdf#page=1",
+          "reader": "https://www.archives.gov/education/lessons/worksheets/analyze-a-photograph-novice",
+          "diagnostic_questions": [
+            "history.historical-photograph-field-of-view-and-counting-bounds.q1",
+            "history.historical-photograph-field-of-view-and-counting-bounds.q3"
           ]
         }
       ]
@@ -64048,6 +64104,18 @@
       "unlocks": "history.separate-computing-network-connection-and-public-web-communication",
       "strength": "helpful",
       "reason": "能分开判断书籍载体与制作方法后，可以在数字材料中分别辨认设备、网络和公众服务。"
+    },
+    {
+      "prerequisite": "math.compare-estimates-from-consistent-units-and-windows",
+      "unlocks": "history.steel-production-scale-and-infrastructure-demand",
+      "strength": "helpful",
+      "reason": "用相同年份和计量口径对照钢轨价格、产量和铁路需求，再根据建设者与供应商的记录判断这些变化怎样相互联系。"
+    },
+    {
+      "prerequisite": "history.historical-photograph-field-of-view-and-counting-bounds",
+      "unlocks": "history.historical-evidence-matrix-independence-and-disagreement",
+      "strength": "helpful",
+      "reason": "先给每张照片登记拍摄场地、视角和可见范围，再判断两幅画面是否构成独立证据，以及各自能支持同一判断的哪些部分。"
     }
   ],
   "questions": [

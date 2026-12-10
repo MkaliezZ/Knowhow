@@ -551,6 +551,20 @@
             "civics.credit-collaboration-contribution.q1",
             "civics.credit-collaboration-contribution.q2"
           ]
+        },
+        {
+          "name": "国家平台义务教育信息科技教学指南",
+          "volume": "三年级全一册 · 在线学习与生活",
+          "location": "指南印刷第99页（平台图第100页）。任务分工表分列收集、制作和展示等工作。原创练习用已交付的成果核对谁做了哪一步。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/49a4c813-aff1-d54d-bb2a-159702e17437.t/zh-CN/1795595126539/transcode/image/100.jpg",
+          "grade": 3,
+          "unit": "第七单元 合作解决问题",
+          "chapter": "第24课 分组分派任务 · 第99页 · 按提交记录补全小组任务分工表",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=49a4c813-aff1-d54d-bb2a-159702e17437&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "civics.credit-collaboration-contribution.r70-it3-groups-p99-basic",
+            "civics.credit-collaboration-contribution.r70-it3-groups-p99-transfer"
+          ]
         }
       ]
     },
@@ -806,6 +820,20 @@
           "diagnostic_questions": [
             "civics.community-environment-habit-evaluation.q1",
             "civics.community-environment-habit-evaluation.q2"
+          ]
+        },
+        {
+          "name": "人教版数学（2022课标）",
+          "volume": "六年级上册",
+          "location": "数学六上印刷第103页（平台图第108页）。活动二区分水表的用量记录和问卷中的用水习惯。同册第102页使用人均口径，题组迁移到班级节水前后比较。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/108.jpg",
+          "grade": 6,
+          "unit": "水是生命之源",
+          "chapter": "水是生命之源 · 第103页 · 对照水表记录评估节水行动",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "civics.community-environment-habit-evaluation.r70-math6-water-p103-basic",
+            "civics.community-environment-habit-evaluation.r70-math6-water-p103-transfer"
           ]
         }
       ]
@@ -28417,6 +28445,70 @@
       ],
       "correct": 2,
       "type": "choice"
+    },
+    {
+      "id": "civics.credit-collaboration-contribution.r70-it3-groups-p99-basic",
+      "topic": "civics.credit-collaboration-contribution",
+      "prompt": "小组做读书卡。小岚找图片，小可写介绍，小程上台介绍。哪条记录把每个人做的事写清楚了？",
+      "hint": "找出同时写清找图、写稿和介绍的选项。",
+      "feedback": "按实际工作分别记录成员，准备和展示的贡献都能找到。",
+      "type": "choice",
+      "options": [
+        "小岚找图，小可写稿，小程展示",
+        "小程独立完成读书卡",
+        "三人都负责找图"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "civics.credit-collaboration-contribution.r70-it3-groups-p99-transfer",
+      "topic": "civics.credit-collaboration-contribution",
+      "prompt": "原计划小江找图片。最后一张图片由小田补找，小江仍找齐了前两张。小组总结应怎样写？",
+      "hint": "查实际做过的动作，保留接手前后两人的贡献。",
+      "feedback": "保留原先完成的部分与后来接手的部分，读者可以回查每项实际贡献。",
+      "type": "choice",
+      "options": [
+        "只写小江找到全部图片",
+        "写小江找前两张，小田补找最后一张",
+        "删去找图片一栏"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "civics.community-environment-habit-evaluation.r70-math6-water-p103-basic",
+      "topic": "civics.community-environment-habit-evaluation",
+      "prompt": "班里想知道把水龙头随手关紧以后是否用水更少。哪种记录最能直接回答用量变化？",
+      "hint": "找相同地点、活动时段和用途的实际用水量。",
+      "feedback": "前后水表差值表示实际用量。活动条件能互相比较，才能解释这项变化。",
+      "type": "choice",
+      "options": [
+        "只数宣传海报贴了几张",
+        "记录行动前后相同长度活动时段的水表差值，并核对人数和用途",
+        "问大家哪张海报画得更好"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "civics.community-environment-habit-evaluation.r70-math6-water-p103-transfer",
+      "topic": "civics.community-environment-habit-evaluation",
+      "prompt": "两次同样长的浇花活动，前一次20人共用40升，后一次12人共用30升。若比较每人平均用水，能得出什么？",
+      "hint": "每次的用水量除以当次实际人数，再看方向。",
+      "feedback": "40÷20=2，30÷12=2.5。参与人数变化使总量与人均量的变化方向不同。",
+      "type": "choice",
+      "options": [
+        "人均从2升降到1.5升",
+        "人均保持不变",
+        "总量少了，人均从2升增到2.5升"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }
