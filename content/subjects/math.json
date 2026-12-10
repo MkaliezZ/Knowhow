@@ -115784,6 +115784,54 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.rv-weight-terminal-branches-in-a-without-replacement-inspection-rule",
+      "title": "按停检规则合并不放回抽检的拒收路径",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "unit": "7.1 条件概率与全概率公式",
+      "section": "随机变量及其分布 · 条件概率与全概率公式",
+      "goal": "从两级不放回抽检的规则中分清立即停止和需要复检的情形，用两条互斥路径的概率计算最终决定的概率。",
+      "explanation": "若首件不合格即拒收，首件合格才复检，则拒收有两种记录：首件不合格，或首件合格而次件不合格。前者在第一步已经结束，后者须以首件合格的概率乘剩余产品中的不合格比例。把两条路径相加也能用两件均合格的补事件核对。",
+      "source": "moe-senior-math-2025",
+      "aliases": [
+        "不放回的两级抽检",
+        "提前停检的拒收概率"
+      ],
+      "editions": [
+        {
+          "name": "人教A版",
+          "volume": "选择性必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "7.1 条件概率与全概率公式",
+          "chapter": "习题7.1 · 第53页第7题 · 区分立即停检与复检后拒收",
+          "location": "印刷第53页，平台第58图。习题7.1综合运用第7题规定首件不合格即拒收，首件合格才取第二件。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ffaba6c3-497d-47b0-b91a-784f43625507.t/zh-CN/1787023175649/transcode/image/58.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ffaba6c3-497d-47b0-b91a-784f43625507&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.rv-weight-terminal-branches-in-a-without-replacement-inspection-rule.pep-s3-stopping-basic",
+            "math.rv-weight-terminal-branches-in-a-without-replacement-inspection-rule.pep-s3-stopping-transfer"
+          ]
+        },
+        {
+          "name": "人教A版",
+          "volume": "选择性必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "7.1 条件概率与全概率公式",
+          "chapter": "习题7.1",
+          "location": "印刷第53页，平台第58图。习题7.1综合运用第7题规定首件不合格即拒收，首件合格才取第二件。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ffaba6c3-497d-47b0-b91a-784f43625507.t/zh-CN/1787023175649/transcode/image/58.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ffaba6c3-497d-47b0-b91a-784f43625507&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.rv-weight-terminal-branches-in-a-without-replacement-inspection-rule.pep-s3-stopping-basic",
+            "math.rv-weight-terminal-branches-in-a-without-replacement-inspection-rule.pep-s3-stopping-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -148090,6 +148138,18 @@
       "unlocks": "math.maximize-travel-over-allowed-chainring-sprocket-pairs",
       "reason": "从每踏一圈的行程等于齿数比乘共同轮周长，才能解释相同踏数下为什么只须比较各候选齿数比。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.rv-apply-the-multiplication-rule-using-the-next-stage-probability-under-the-current-condition",
+      "unlocks": "math.rv-weight-terminal-branches-in-a-without-replacement-inspection-rule",
+      "strength": "helpful",
+      "reason": "复检拒收的路径必须先到达复检，再按余下产品的组成取第二步的条件概率。"
+    },
+    {
+      "prerequisite": "math.rv-weight-terminal-branches-in-a-without-replacement-inspection-rule",
+      "unlocks": "math.rv-build-a-probability-mass-table-by-merging-all-outcomes-with-the-same-numerical-image",
+      "strength": "helpful",
+      "reason": "把接收记为0、拒收记为1时，第一步和第二步停检的拒收记录都映成1；合并这些概率就能填写分布列中的同一项。"
     }
   ],
   "questions": [
@@ -457092,6 +457152,34 @@
       "correct": 0,
       "hint": "按甲、乙、丙分别写出前齿数除以后齿数，统一分母后比较。",
       "feedback": "甲、乙、丙的齿数比分别为9/4、5/2、8/3，通分为27/12、30/12、32/12。丙最大。54与16分属两条记录，不能拼成第四个候选。"
+    },
+    {
+      "id": "math.rv-weight-terminal-branches-in-a-without-replacement-inspection-rule.pep-s3-stopping-basic",
+      "topic": "math.rv-weight-terminal-branches-in-a-without-replacement-inspection-rule",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "盒里8枚校徽中，6枚的图案清晰，2枚模糊。每次都从盒里剩下的校徽中随机抽1枚。第一枚模糊就退回整盒，第一枚清晰才抽第二枚；第二枚模糊也退回，否则接收。哪一个算式给出退回整盒的概率？",
+      "options": [
+        "2/8 + 2/7",
+        "2/8 + (6/8) × (2/7)",
+        "(6/8) × (2/7)",
+        "2/8 + (6/8) × (2/8)"
+      ],
+      "correct": 1,
+      "hint": "如果第一枚模糊，还会抽第二枚吗？写出只有第二枚模糊时，头一枚必须满足什么条件。",
+      "feedback": "首枚模糊的概率是2/8。另一条退回路径须先抽到清晰的校徽（6/8），此时剩下7枚，其中2枚模糊。两条路径互斥，相加得到13/28。"
+    },
+    {
+      "id": "math.rv-weight-terminal-branches-in-a-without-replacement-inspection-rule.pep-s3-stopping-transfer",
+      "topic": "math.rv-weight-terminal-branches-in-a-without-replacement-inspection-rule",
+      "type": "number",
+      "transfer": true,
+      "prompt": "抽签游戏有9张外观相同的签，其中3张背面有星，其余空白。甲规则只抽1张，见星得分。乙规则首张见星立即得分并停止；首张空白才从剩下的签中再抽1张，第二张见星仍可得分。每次随机抽取且不放回。改用乙规则后，得分概率比甲规则提高了多少个百分点？",
+      "value": 25.0,
+      "tolerance": 1e-06,
+      "unit": "个百分点",
+      "hint": "两种规则中，首张就见星的机会相同。单独计算乙规则新增的那条得分路径。",
+      "feedback": "新增的得分路径是先抽到空白、再抽到星。第一步概率是6/9，接着的8张签中仍有3张有星。新增概率为(6/9)×(3/8)＝1/4，因此得分概率提高25个百分点。"
     }
   ]
 }

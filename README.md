@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,159 个知识点和发展目标，以及 131,102 道诊断题。33,903 条关系中有 5,231 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,134 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,295 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,108 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,164 个知识点和发展目标，以及 131,129 道诊断题。33,910 条关系中有 5,231 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,139 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,295 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,108 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+四册高中教材新增 17 项原页选练。语文选择性必修上册用反例检验论点、辨别必要条件。数学选择性必修第三册第 53 页用停检规则计算拒收概率。沪科技物理必修第三册第 87、89 页可读配电图和能效标识，地理《资源、环境与国家安全》补入环境治理的原页材料。 [语文选择性必修上册](content/textbooks/chinese-senior-pep-selective-upper.md) · [数学选择性必修第三册](content/textbooks/math-senior-pep-a-selective-third-volume.md) · [沪科技物理必修第三册](content/textbooks/physics-senior-shanghai-science-required-third.md) · [地理资源、环境与国家安全](content/textbooks/geography-senior-pep-resource-security.md)
 
 四上英语新增 15 项选练，本册登记的 56 个知识点均已配齐基础与迁移题。一下语文新增 8 项，可读《静夜思》辨景物与感受。高中《艺术与文化（下册）》新增 20 项，粤教高中体育新增 25 项。艺术创作与运动表现可由教师结合现场观察和学生作品评价。 [四上英语](content/textbooks/english-primary-pep-grade4-upper.md) · [一下语文](content/textbooks/chinese-primary-pep-grade1-lower.md) · [高中艺术下册](content/textbooks/arts-senior-pep-culture-lower-practice.md) · [粤教高中体育](content/textbooks/physical-education-senior.md)
 
@@ -32,7 +34,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 综合实践活动的 37 个在库点现均有原页题组，教师可按任务查看需要收集的作品与观察记录。信息科技六年级《过程与控制》接入 34 课，高中思想政治补入 41 个练习入口，高中生物新增食品生产用水和废弃物台账判读。 [综合实践原页](content/textbooks/integrated-practice-guidance-page-practice.md) · [六年级信息科技](content/textbooks/information-technology-grade6-guide.md) · [高中思想政治](content/standards/politics.md) · [生物环境记录](content/standards/biology.md#发酵食品生产的环境记录) 物理六册索引的 267 条术语已核对正文首见页。 [物理术语与题组](content/textbooks/physics-senior-pep-index.md)
 
-高中地理 644 个在库知识点现均有同页题组。高中物理六册补入 14 项册末练习，高中生物补入 6 项资料阅读。信息科技三、五年级各 30 课可按原课名或具体学习任务进入。 [物理册末练习](content/textbooks/physics-senior-pep.md#册末课题研究与学生实验) · [地理观测](content/textbooks/geography-senior-observation-and-map-reading.md) · [生物资料](content/standards/biology.md) · [信息科技三年级](content/textbooks/information-technology-grade3-guide.md) · [信息科技五年级](content/textbooks/information-technology-grade5-guide.md)
+地理 647 个在库知识点现均有同页题组。高中物理六册补入 14 项册末练习，高中生物补入 6 项资料阅读。信息科技三、五年级各 30 课可按原课名或具体学习任务进入。 [物理册末练习](content/textbooks/physics-senior-pep.md#册末课题研究与学生实验) · [地理观测](content/textbooks/geography-senior-observation-and-map-reading.md) · [生物资料](content/standards/biology.md) · [信息科技三年级](content/textbooks/information-technology-grade3-guide.md) · [信息科技五年级](content/textbooks/information-technology-grade5-guide.md)
 
 四年级信息科技可按现行教学指南《数据与编码》的 30 个编号课次选练。高中地理补齐了原有 13 个知识点的同页题组，涵盖自然地理、公共决策、巡天观测和地图判读。 [信息科技四年级](content/textbooks/information-technology-grade4-guide.md) · [自然地理与观测资料](content/textbooks/geography-senior-observation-and-map-reading.md) · [公共地理案例](content/textbooks/geography-senior-public-cases.md)
 
@@ -40,7 +42,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 小学科学一至六年级十二册的 191 课均可按原页选练，共 365 项课内活动。一、二年级另有 16 项单元回顾，列出需要教师观察或查看的学生作品。高中思想政治七册的 58 个编号课次已有原页练习，全套另含两项综合探究。 [小学科学分册索引](content/standards/science.md) · [高中思想政治七册](content/textbooks/politics-senior-pep.md) · [地理调查与资料判读](content/textbooks/geography-senior-surveys-and-environment.md)
 
-数学已有 2,473 个在库知识点可按原页选练。道德与法治新增 63 项初中单元和课后活动，语文九上当时新增 10 个议论文片段练习。地理三册历史选修可按节读图，另有 11 个知识点可从思想政治教材读国际经济材料。 [数学逐页索引](content/textbooks/math-senior-historical-and-extension.md) · [道德与法治六册](content/textbooks/civics-junior-unit-activities.md) · [语文九上](content/textbooks/chinese-junior-pep-grade9-upper.md#议论文写作的页内练习) · [地理逐页来源](content/textbooks/geography-senior-historical-electives.md)
+数学已有 2,474 个在库知识点可按原页选练。道德与法治新增 63 项初中单元和课后活动，语文九上当时新增 10 个议论文片段练习。地理三册历史选修可按节读图，另有 11 个知识点可从思想政治教材读国际经济材料。 [数学逐页索引](content/textbooks/math-senior-historical-and-extension.md) · [道德与法治六册](content/textbooks/civics-junior-unit-activities.md) · [语文九上](content/textbooks/chinese-junior-pep-grade9-upper.md#议论文写作的页内练习) · [地理逐页来源](content/textbooks/geography-senior-historical-electives.md)
 
 高中化学三个选修系列已有 92 个原页活动。地理《宇宙与地球》九节均可选练，数学历史选修《选修2-2》可按页练习求导、积分与做功，生物新增成品标签、校园调查和物种鉴定的资料题。 [化学](content/standards/chemistry-elective-series.md) · [地理](content/textbooks/geography-senior-historical-cosmos.md) · [数学](content/textbooks/math-senior-historical-and-extension.md) · [生物](content/textbooks/biology-senior-project-records.md)
 
@@ -68,13 +70,13 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 人教二下数学的 46 个在库点全部配齐本册原页题组，覆盖七个目录板块。高中地理《自然地理基础》的 49 个在库点也已配齐，含山区道路、同转角的自转路程、溶质淋溶和地图中时令水体的判读。 [二下数学](content/textbooks/math-primary-pep-two-lower.md) · [自然地理基础](content/textbooks/geography-senior-pep-physical-foundations.md)
 
-物理现有 654 个知识点，全部能从教材、课标或有页码的资料进入同页基础题和迁移题。高中选择性必修第一册的 64 个在库点均已配齐本册题组，含课题研究中的斜面摆。三个高中选修系列另外补齐 10 个在库点，手机发展与智能手机功能分两条课标要求选练。 [物理选择性必修第一册](content/textbooks/physics-senior-pep-select-first.md) · [高中物理选修课标原页](content/standards/physics-elective-page-practice.md)
+物理现有 655 个知识点，全部能从教材、课标或有页码的资料进入同页基础题和迁移题。高中选择性必修第一册的 64 个在库点均已配齐本册题组，含课题研究中的斜面摆。三个高中选修系列另外补齐 10 个在库点，手机发展与智能手机功能分两条课标要求选练。 [物理选择性必修第一册](content/textbooks/physics-senior-pep-select-first.md) · [高中物理选修课标原页](content/standards/physics-elective-page-practice.md)
 
 人教三上数学的 47 个、高中英语必修第一册的 60 个在库知识点均有本册原页基础题和迁移题。数学第 95–97 页接入航线里程、分数墙和同一路线的路段距离。英语第 8 页让学生换一种说法解释人物习惯，第 39 页区分课文明说、根据文字推断和读者自己的经验。 [三上数学](content/textbooks/math-primary-pep-three-upper.md) · [高中英语必修第一册](content/textbooks/english-senior-pep-required-first-activities.md)
 
 高中物理选择性必修第二册的 70 个、化学《物质结构与性质》的 67 个和生物《遗传与进化》的 64 个在库知识点均已配齐本册原页题组。三册新增 70 个选练入口、15 道诊断题和 8 条知识关联。 [物理选择性必修第二册](content/textbooks/physics-senior-pep-select-second.md) · [物质结构与性质](content/textbooks/chemistry-senior-pep-structure.md) · [遗传与进化](content/textbooks/biology-senior-pep-inheritance.md)
 
-五下数学的 52 个在库知识点、地理《资源、环境与国家安全》的 43 个在库知识点均有本册原页题组。五下数学新增互质、有限小数判定、同分子比较、兑水后成分记账、切面面积和剪角折盒六个知识点。地理新增用图表区分省域平均等级与田块质量，并关联到数学的加权比例。 [五下数学](content/textbooks/math-primary-pep-five-lower.md) · [地理《资源、环境与国家安全》](content/textbooks/geography-senior-pep-resource-security.md)
+此前逐册核查时，五下数学的 52 个在库知识点、地理《资源、环境与国家安全》的 43 个在库知识点均已配齐本册原页题组。五下数学新增互质、有限小数判定、同分子比较、兑水后成分记账、切面面积和剪角折盒六个知识点。地理新增用图表区分省域平均等级与田块质量，并关联到数学的加权比例。 [五下数学](content/textbooks/math-primary-pep-five-lower.md) · [地理《资源、环境与国家安全》](content/textbooks/geography-senior-pep-resource-security.md)
 
 九上英语的 125 个在库知识点、地理《区域发展》的 36 个和三下道德与法治的 22 个均有本册原页基础题与迁移题。高中语文必修上册在两个版本名称下共涉及 68 个不同知识点，两种入口均已配组。 [九上英语](content/textbooks/english-junior-pep-grade9-upper.md#补充原页选练) · [高中语文必修上册](content/textbooks/chinese-senior-pep-required-upper.md#补充原页选练) · [地理《区域发展》](content/textbooks/geography-senior-pep-regional-development.md#补充原页选练) · [三下道德与法治](content/textbooks/civics-grade3.md#补充原页选练)
 

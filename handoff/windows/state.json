@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "pep_fourth_grade_english_first_grade_chinese_culture_and_guangdong_pe",
+  "latest_verified_batch": "senior_chinese_page_activities_probability_household_energy_and_geographic_evidence",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -22811,8 +22811,335 @@
       "content/textbooks/physical-education-senior.md"
     ]
   },
+  "senior_chinese_page_activities_probability_household_energy_and_geographic_evidence": {
+    "baseline_commit": "8f6c8385d5056385c382d764edd6a425c7907fb2",
+    "verified_utc": "2026-12-10T06:39:51.101436+00:00",
+    "previous": {
+      "topics": 24159,
+      "questions": 131118,
+      "diagnostic_questions": 131102,
+      "diagnostic_topics": 24095,
+      "links": 33903,
+      "cross_subject_links": 5231,
+      "paired_diagnostic_topics": 22797,
+      "unpaired_diagnostic_topics": 1298
+    },
+    "current": {
+      "topics": 24164,
+      "questions": 131145,
+      "diagnostic_questions": 131129,
+      "diagnostic_topics": 24100,
+      "links": 33910,
+      "cross_subject_links": 5231,
+      "paired_diagnostic_topics": 22802,
+      "unpaired_diagnostic_topics": 1298
+    },
+    "delta": {
+      "topics": 5,
+      "questions": 27,
+      "diagnostic_questions": 27,
+      "diagnostic_topics": 5,
+      "links": 7,
+      "cross_subject_links": 0,
+      "paired_diagnostic_topics": 5,
+      "unpaired_diagnostic_topics": 0
+    },
+    "subjects": {
+      "math": {
+        "activities": 1,
+        "closed_existing": 0,
+        "new_topics": 1,
+        "new_questions": 2,
+        "reused_questions": 0,
+        "new_links": 2,
+        "source_groups": {
+          "pep-a-selective-third": 1
+        }
+      },
+      "physics": {
+        "activities": 3,
+        "closed_existing": 0,
+        "new_topics": 1,
+        "new_questions": 4,
+        "reused_questions": 2,
+        "new_links": 2,
+        "source_groups": {
+          "sh-physics-required3": 3
+        }
+      },
+      "chinese-senior": {
+        "activities": 7,
+        "closed_existing": 0,
+        "new_topics": 0,
+        "new_questions": 10,
+        "reused_questions": 4,
+        "new_links": 0,
+        "source_groups": {
+          "grade11-select-upper": 7
+        }
+      },
+      "geography": {
+        "activities": 6,
+        "closed_existing": 0,
+        "new_topics": 3,
+        "new_questions": 11,
+        "reused_questions": 1,
+        "new_links": 3,
+        "source_groups": {
+          "pep-resource-cooperation": 6
+        }
+      }
+    },
+    "independent_activities": 17,
+    "distinct_practice_questions": 34,
+    "separate_printed_pages": 15,
+    "older_topics_first_paired": 0,
+    "book_coverage": [
+      {
+        "volume": "统编高中语文选择性必修上册",
+        "paired": 45,
+        "registered": 45,
+        "guide": "content/textbooks/chinese-senior-pep-selective-upper.md"
+      },
+      {
+        "volume": "人教A版高中数学选择性必修第三册",
+        "paired": 161,
+        "registered": 161,
+        "guide": "content/textbooks/math-senior-pep-a-selective-third-volume.md"
+      },
+      {
+        "volume": "沪科技版高中物理必修第三册",
+        "paired": 3,
+        "registered": 3,
+        "guide": "content/textbooks/physics-senior-shanghai-science-required-third.md"
+      },
+      {
+        "volume": "人教版高中地理选择性必修3",
+        "paired": 46,
+        "registered": 46,
+        "guide": "content/textbooks/geography-senior-pep-resource-security.md"
+      }
+    ],
+    "priority_nine": {
+      "topics": 8142,
+      "paired": 8139,
+      "diagnostic_questions": 97310
+    },
+    "other_eight": {
+      "topics": 2454,
+      "paired": 1159,
+      "diagnostic_questions": 6751
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 3,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 253,
+      "信息科技": 176,
+      "体育与健康": 399,
+      "艺术": 424,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 43,
+      "综合实践活动": 0
+    },
+    "completion_scope": "分册数字按表中正式版名和册名的已登记知识点计算。高中语文两个版名共用一份书，7项活动各有两个入口。高中地理两个版名按原书归并后为46／47；第110页能验证履约指标，不能用作同季节同纬带的臭氧趋势证据。数学另有一个拓展应用从另一册名引用同一原书。",
+    "verification": {
+      "release_sha256": "af404ccda76c7abbf8ebe985d3fbd4c03209adbe4c9a8b81720b0132bc99e053",
+      "rust_tests": 190,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "canonical_choice_keys_verified": 111442,
+      "historical_editions_preserved": 114279,
+      "material_hashes_verified": true,
+      "changed_standards": {
+        "math": {
+          "rows": 1,
+          "topic_refs": 1,
+          "question_refs": 2,
+          "added_evidence_sources": 0,
+          "complete_source_declarations": true
+        },
+        "physics": {
+          "rows": 0,
+          "topic_refs": 0,
+          "question_refs": 0,
+          "added_evidence_sources": 0,
+          "complete_source_declarations": true
+        },
+        "chinese-senior": {
+          "rows": 0,
+          "topic_refs": 0,
+          "question_refs": 0,
+          "added_evidence_sources": 0,
+          "complete_source_declarations": true
+        },
+        "geography": {
+          "rows": 1,
+          "topic_refs": 0,
+          "question_refs": 1,
+          "added_evidence_sources": 0,
+          "complete_source_declarations": true
+        }
+      },
+      "students": {
+        "http_requests": 283,
+        "interrupted": 17,
+        "edges": 7,
+        "activities": 17,
+        "correct_grades": 68,
+        "incorrect_grades_with_feedback": 34,
+        "completed_corrected_retries": 17,
+        "resumed_after_restart": 17,
+        "browser_graded": 34,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 17,
+        "browser_history_resumed": 17,
+        "separate_platform_and_direct_url": 17,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 39,
+        "completed_two_answer_sessions": 104,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 26,
+        "distinct_question_pairs": 21,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "older_lessons_browser": {
+        "http_requests": 72,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 3,
+        "sole_direct_url": 1
+      },
+      "old_volume_filters": 420,
+      "formal_chinese_book_http": {
+        "passed": true,
+        "book_url": "/api/practice/chinese-senior-pep-selective-upper",
+        "unchanged_original_lessons": 72,
+        "original_directed_answers": 144,
+        "new_page_activities": 7,
+        "dual_edition_paths": 14,
+        "existing_ozone_observation_entry_unpaired_on_page_110": true,
+        "http_requests": 373
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 112
+      },
+      "formal_chinese_book_full_replay": {
+        "status": "passed",
+        "base": "8f6c838",
+        "old_formal_lessons_and_pairs": 72,
+        "new_formal_subactivities": 7,
+        "legacy_edition_pairs": 7,
+        "diagnoses": 86,
+        "correct_answers": 172,
+        "full_book_route_matches_catalog": true,
+        "requests": 351
+      },
+      "math_selective_third_source_check": {
+        "minimum_book_topics": 161,
+        "national_platform_resource": "ffaba6c3-497d-47b0-b91a-784f43625507",
+        "image_revision": "1787023175649",
+        "fixture_printed_page": 53,
+        "fixture_image_page": 58,
+        "supports_verified_pdf_and_same_revision_images": true
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/chinese-senior-pep-selective-upper.md",
+      "content/textbooks/math-senior-pep-a-selective-third-volume.md",
+      "content/textbooks/physics-senior-shanghai-science-required-third.md",
+      "content/textbooks/geography-senior-pep-resource-security.md"
+    ],
+    "same_physical_book_geography": {
+      "registered": 47,
+      "paired": 46,
+      "remaining_historical_topic": "geography.stratospheric-ozone-latitude-season-and-recovery-evidence"
+    },
+    "next_reviewed_books": [
+      {
+        "subject": "信息科技",
+        "edition": "粤教版普通高中信息技术",
+        "volume": "选择性必修1 数据与数据结构",
+        "registered_topics": 15,
+        "missing_in_this_volume": 15,
+        "also_missing_globally": 15,
+        "printed_page": 21,
+        "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac0519aa-efbd-4ce8-b054-4965ec070377.t/zh-CN/1688378223646/transcode/image/30.jpg",
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ac0519aa-efbd-4ce8-b054-4965ec070377&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "source_sha256": "76557886b241141ea7c056afa5b93c891c4fd6c43dbb75337ab869835781ece9",
+        "observation": "正文从数据值、数据元素之间的关系和允许的操作说明数据类型，用短整型的取值范围与算术运算举例。"
+      },
+      {
+        "subject": "体育与健康",
+        "edition": "沪教版体育与健康教师用书（五四学制）",
+        "volume": "体能全一册",
+        "registered_topics": 40,
+        "missing_in_this_volume": 40,
+        "also_missing_globally": 30,
+        "printed_page": 72,
+        "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8d1cff05-8f52-8521-ba8b-a2905a9d429f.t/zh-CN/1725451866137/transcode/image/79.jpg",
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=a64b67b0-2506-4d10-e054-3155a79653b9&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "source_sha256": "8845d8c051493d9ade3cb1c86e0403eb34ba16a1f0f19d622b2876dc65872920",
+        "observation": "教师用书的水平三章节提出四年级体能学期设计与学情分析。此页是教师设计依据，尚需按具体活动核对学生表现和测量条件。"
+      },
+      {
+        "subject": "艺术",
+        "edition": "沪教版高中艺术",
+        "volume": "选择性必修5 影视与数字媒体艺术实践",
+        "registered_topics": 16,
+        "missing_in_this_volume": 16,
+        "also_missing_globally": 15,
+        "printed_page": 30,
+        "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f6f87bd3-d3d7-45cd-bbad-6eb54a9aee21.t/zh-CN/1754968737126/transcode/image/35.jpg",
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f6f87bd3-d3d7-45cd-bbad-6eb54a9aee21&catalogType=tchMaterial&subCatalog=dzjc",
+        "source_sha256": "4d5dc422d927bd88572619f71ef4e4ee5edeb571b0209607bf66f3e880aa6dbe",
+        "observation": "摄影组照课文提出围绕一个主题、从多个角度取景并组织开头、发展与结尾。组照任务仍须对照后文实例；单幅图片不能验证整组作品。"
+      }
+    ],
+    "next_priority_history_page": {
+      "subject": "历史",
+      "edition": "统编版",
+      "volume": "八年级下册",
+      "printed_page": 19,
+      "reference": "https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=24",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial",
+      "archive_sha256": "25291c68632939976a0554c6f5739af8ae814ba4e1c5454186f7066c435247a5",
+      "observation": "钢产量、发电量表的表头分别标明中国1952年及印度、美国1950年，行内注明人均与单位。可据此检验跨年和人均口径对历史解释的限制。",
+      "existing_practice_to_check": [
+        "history.compare-historical-output-totals-and-per-capita-indicators-using-population",
+        "history.first-five-year-plan-projects-and-industrial-base"
+      ]
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科已登记 8,137 个知识点，其中 8,134 个已配同页基础题和迁移题。高中生物还有 3 个待配。其他八门普通学科有 1,295 个待配。继续逐册核对教材中尚未独立登记的知识点、分册入口和课堂实践，小语种后置。",
+    "subject": "九门优先学科已登记 8,142 个知识点，其中 8,139 个已配同页基础题和迁移题。高中生物还有 3 个待配。其他八门普通学科有 1,295 个待配。继续逐册核对教材中尚未独立登记的知识点、分册入口和课堂实践，小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

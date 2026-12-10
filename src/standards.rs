@@ -1187,12 +1187,96 @@ fn check_chinese_senior_pep_textbook(
         );
         registered += count;
     }
+    check_chinese_page_activities(
+        graph,
+        &book,
+        &mut placements,
+        ChinesePageScope {
+            resource: volume.resource,
+            revision: volume.revision,
+            image_offset: volume.page_offset,
+            band: "高中",
+            grades: 10..=12,
+        },
+    )?;
     ensure!(
         registered == book.lessons.len() && placements.is_empty(),
         "高中语文{}存在未核验的练习入口",
         volume.title
     );
     Ok(registered)
+}
+
+struct ChinesePageScope<'a> {
+    resource: &'a str,
+    revision: &'a str,
+    image_offset: u16,
+    band: &'a str,
+    grades: std::ops::RangeInclusive<u8>,
+}
+
+fn check_chinese_page_activities(
+    graph: &Catalog,
+    book: &ChineseTextbook,
+    placements: &mut ChinesePracticePlacements<'_>,
+    scope: ChinesePageScope<'_>,
+) -> Result<()> {
+    for activity in &book.page_activities {
+        let label = &activity.section;
+        let entries = placements
+            .remove(label.as_str())
+            .with_context(|| format!("教材页内活动 {label} 缺独立练习入口"))?;
+        let [(topic, entry)] = entries.as_slice() else {
+            anyhow::bail!("教材页内活动 {label} 应只对应一个知识点");
+        };
+        let page = activity.printed_page;
+        ensure!(
+            book.lessons
+                .iter()
+                .any(|lesson| lesson.unit == activity.unit
+                    && lesson.row.section == activity.parent_section
+                    && !activity.learning_contents.is_empty()
+                    && activity
+                        .learning_contents
+                        .iter()
+                        .all(|item| lesson.learning_contents.contains(item))
+                    && lesson
+                        .row
+                        .printed_pages
+                        .as_ref()
+                        .is_some_and(|pages| pages.contains(&page)))
+                && page.checked_add(scope.image_offset).is_some_and(|image| {
+                    chinese_pep_image_matches(
+                        Some(&activity.reference),
+                        scope.resource,
+                        scope.revision,
+                        image,
+                    )
+                })
+                && entry.reference.as_deref() == Some(activity.reference.as_str())
+                && entry.reader.as_deref() == Some(book.reader.as_str())
+                && entry.unit.as_deref() == Some(activity.unit.as_str())
+                && entry.band.as_deref() == Some(scope.band)
+                && entry
+                    .grade
+                    .is_some_and(|grade| scope.grades.contains(&grade))
+                && topic.subject == "语文"
+                && topic.id == activity.topic
+                && !activity.outcome.trim().is_empty()
+                && entry.diagnostic_questions == activity.questions
+                && activity
+                    .questions
+                    .iter()
+                    .zip([false, true])
+                    .all(|(id, transfer)| {
+                        graph.questions.get(id).is_some_and(|q| {
+                            q.topic == topic.id && !q.preview && q.transfer == transfer
+                        })
+                    }),
+            "教材页内活动 {label} 的栏目、印刷页或诊断题与原页入口不符"
+        );
+    }
+    Ok(())
 }
 
 fn chinese_pep_image_matches(
@@ -5807,59 +5891,18 @@ fn check_chinese_compulsory_pep_textbook_in_band(
         );
         registered += count;
     }
-    for activity in &book.page_activities {
-        let label = &activity.section;
-        let entries = placements
-            .remove(label.as_str())
-            .with_context(|| format!("教材页内活动 {label} 缺独立练习入口"))?;
-        let [(topic, entry)] = entries.as_slice() else {
-            anyhow::bail!("教材页内活动 {label} 应只对应一个知识点");
-        };
-        let page = activity.printed_page;
-        ensure!(
-            book.lessons
-                .iter()
-                .any(|lesson| lesson.unit == activity.unit
-                    && lesson.row.section == activity.parent_section
-                    && !activity.learning_contents.is_empty()
-                    && activity
-                        .learning_contents
-                        .iter()
-                        .all(|item| lesson.learning_contents.contains(item))
-                    && lesson
-                        .row
-                        .printed_pages
-                        .as_ref()
-                        .is_some_and(|pages| pages.contains(&page)))
-                && page.checked_add(volume.image_offset).is_some_and(|image| {
-                    chinese_pep_image_matches(
-                        Some(&activity.reference),
-                        volume.resource,
-                        volume.revision,
-                        image,
-                    )
-                })
-                && entry.reference.as_deref() == Some(activity.reference.as_str())
-                && entry.reader.as_deref() == Some(book.reader.as_str())
-                && entry.unit.as_deref() == Some(activity.unit.as_str())
-                && entry.band.as_deref() == Some(band)
-                && entry.grade == Some(volume.grade)
-                && topic.subject == "语文"
-                && topic.id == activity.topic
-                && !activity.outcome.trim().is_empty()
-                && entry.diagnostic_questions == activity.questions
-                && activity
-                    .questions
-                    .iter()
-                    .zip([false, true])
-                    .all(|(id, transfer)| {
-                        graph.questions.get(id).is_some_and(|q| {
-                            q.topic == topic.id && !q.preview && q.transfer == transfer
-                        })
-                    }),
-            "教材页内活动 {label} 的栏目、印刷页或诊断题与原页入口不符"
-        );
-    }
+    check_chinese_page_activities(
+        graph,
+        &book,
+        &mut placements,
+        ChinesePageScope {
+            resource: volume.resource,
+            revision: volume.revision,
+            image_offset: volume.image_offset,
+            band,
+            grades: volume.grade..=volume.grade,
+        },
+    )?;
     check_chinese_pep_appendices(graph, &book, volume, band, &mut placements)?;
     ensure!(
         registered == book.lessons.len() && placements.is_empty(),
@@ -8598,6 +8641,39 @@ mod tests {
                     .is_err_and(|error| error.to_string().contains("题证与练习入口不符"))
             );
         }
+    }
+
+    #[test]
+    fn senior_page_activities_require_the_parent_page_and_its_learning_content() {
+        let graph = Catalog::embedded().unwrap();
+        let book: serde_json::Value =
+            serde_json::from_str(CHINESE_SENIOR_PEP_SELECTIVE_UPPER).unwrap();
+        let check = |book: &serde_json::Value| {
+            check_chinese_senior_pep_textbook(
+                &graph,
+                &book.to_string(),
+                &CHINESE_SENIOR_SELECTIVE_UPPER,
+            )
+        };
+        assert_eq!(
+            check(&book).unwrap(),
+            book["lessons"].as_array().unwrap().len()
+        );
+        for (field, invalid) in [
+            ("parent_section", serde_json::json!("另一课")),
+            ("printed_page", serde_json::json!(1)),
+            ("learning_contents", serde_json::json!(["另一项学习内容"])),
+        ] {
+            let mut wrong = book.clone();
+            wrong["page_activities"][0][field] = invalid;
+            assert!(check(&wrong).is_err_and(|error| error.to_string().contains("与原页入口不符")));
+        }
+        let mut swapped = book.clone();
+        swapped["page_activities"][0]["questions"]
+            .as_array_mut()
+            .unwrap()
+            .reverse();
+        assert!(check(&swapped).is_err());
     }
 
     #[test]

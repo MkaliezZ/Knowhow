@@ -19943,6 +19943,21 @@
             "physics.audit-household-electricity-savings-with-matched-service-and-on-time.q1",
             "physics.audit-household-electricity-savings-with-matched-service-and-on-time.q3"
           ]
+        },
+        {
+          "name": "沪科技版（普通高中教科书）",
+          "grade": 11,
+          "volume": "必修第三册",
+          "unit": "第八节 家庭电路",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bf372980-5beb-4ca3-9e5c-5145029d6f7c&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "band": "高中",
+          "chapter": "第十章 第八节 家庭电路 · 第89页 · 按同等照明和开灯时段换算节电量",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf372980-5beb-4ca3-9e5c-5145029d6f7c.t/zh-CN/1787023693559/transcode/image/94.jpg",
+          "location": "学生书印刷第89页，平台第94图。问题与思考第2题要求在同样亮度和使用时长下估算更换照明设备后节约的电费。",
+          "diagnostic_questions": [
+            "physics.audit-household-electricity-savings-with-matched-service-and-on-time.sh-required3-lighting-energy-basic",
+            "physics.audit-household-electricity-savings-with-matched-service-and-on-time.q3"
+          ]
         }
       ]
     },
@@ -20878,6 +20893,21 @@
           "diagnostic_questions": [
             "physics.separate-power-load-screening-from-energy-use-and-overload-protection.q1",
             "physics.separate-power-load-screening-from-energy-use-and-overload-protection.q3"
+          ]
+        },
+        {
+          "name": "沪科技版（普通高中教科书）",
+          "grade": 11,
+          "volume": "必修第三册",
+          "unit": "第八节 家庭电路",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bf372980-5beb-4ca3-9e5c-5145029d6f7c&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "band": "高中",
+          "chapter": "第十章 第八节 家庭电路 · 第87页 · 从配电图分清支路负荷与总负荷",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf372980-5beb-4ca3-9e5c-5145029d6f7c.t/zh-CN/1787023693559/transcode/image/92.jpg",
+          "location": "学生书印刷第87页，平台第92图。图10-63和表10-5区分总线、各支路和各自的允许电流。",
+          "diagnostic_questions": [
+            "physics.separate-power-load-screening-from-energy-use-and-overload-protection.sh-required3-branch-current-basic",
+            "physics.separate-power-load-screening-from-energy-use-and-overload-protection.q4"
           ]
         }
       ]
@@ -34248,6 +34278,40 @@
       ],
       "unit": "光电效应",
       "section": "光电效应 · 依据散射谱中的长波成分判断光子动量变化"
+    },
+    {
+      "id": "physics.read-daily-label-energy-as-a-test-cycle-average",
+      "title": "从标签的24小时耗电量求平均功率",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "unit": "电能与能量守恒定律",
+      "section": "3.2.6 节约用电 · 能源与可持续发展",
+      "source": "moe-senior-physics-2025",
+      "goal": "读出标签给定的测量周期，把一个周期的耗电量换算成平均功率，并分清平均值、运转时的功率和实际一天的用电量。",
+      "explanation": "冰箱会随温度变化间歇工作。标签记录规定条件下一整个周期的电能。用这段电能除以整段时间得到平均功率。运转时的功率和家中一天的耗电量还需要其他记录。",
+      "aliases": [
+        "日耗电量",
+        "能效标签的测量周期",
+        "冰箱平均功率"
+      ],
+      "editions": [
+        {
+          "name": "沪科技版（普通高中教科书）",
+          "grade": 11,
+          "volume": "必修第三册",
+          "unit": "第八节 家庭电路",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bf372980-5beb-4ca3-9e5c-5145029d6f7c&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "band": "高中",
+          "chapter": "第十章 第八节 家庭电路 · 第89页 · 读懂冰箱标签上的每24小时耗电量",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf372980-5beb-4ca3-9e5c-5145029d6f7c.t/zh-CN/1787023693559/transcode/image/94.jpg",
+          "location": "学生书印刷第89页，平台第94图。图10-66并列标出能效等级、每24小时耗电量和两类储藏室容积。",
+          "diagnostic_questions": [
+            "physics.read-daily-label-energy-as-a-test-cycle-average.sh-required3-label-average-basic",
+            "physics.read-daily-label-energy-as-a-test-cycle-average.sh-required3-label-average-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -41156,6 +41220,18 @@
       "unlocks": "physics.interpret-a-longer-scattered-wavelength-as-photon-momentum-transfer",
       "strength": "helpful",
       "reason": "先区分单个光子的物理量与整束光的强度，再比较散射前后单个光子的动量。"
+    },
+    {
+      "prerequisite": "physics.electric-energy-power-time",
+      "unlocks": "physics.read-daily-label-energy-as-a-test-cycle-average",
+      "strength": "helpful",
+      "reason": "知道电能等于功率乘时间，才能把能效标签的周期电能换算为平均功率。"
+    },
+    {
+      "prerequisite": "physics.read-daily-label-energy-as-a-test-cycle-average",
+      "unlocks": "physics.audit-household-electricity-savings-with-matched-service-and-on-time",
+      "strength": "helpful",
+      "reason": "读清标签给定的测量周期后，可以在相同服务和使用时间下估算节电量。"
     }
   ],
   "questions": [
@@ -86575,6 +86651,60 @@
       "correct": 2,
       "hint": "区分某种现象适用的描述与否定其他现象的证据。",
       "feedback": "波粒二象性要求解释两类表现；用光子说明能量、动量交换，并不等于把光当作经典小球或否定其波动性。"
+    },
+    {
+      "id": "physics.separate-power-load-screening-from-energy-use-and-overload-protection.sh-required3-branch-current-basic",
+      "topic": "physics.separate-power-load-screening-from-energy-use-and-overload-protection",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一张模拟配电图有甲、乙两条并联支路。甲中两件设备同时工作的电流是 3 A 和 4 A，乙中只有一件设备，工作电流 2 A。哪组数据应分别与甲支路、总线的上限相比？",
+      "options": [
+        "甲 4 A、总线 7 A",
+        "甲 7 A、总线 9 A",
+        "甲 9 A、总线 9 A"
+      ],
+      "correct": 1,
+      "hint": "先在同一条支路内相加，再看哪些电流流过总线。",
+      "feedback": "甲支路共 3＋4＝7 A，总线还流过乙支路的 2 A，因此共 9 A。"
+    },
+    {
+      "id": "physics.audit-household-electricity-savings-with-matched-service-and-on-time.sh-required3-lighting-energy-basic",
+      "topic": "physics.audit-household-electricity-savings-with-matched-service-and-on-time",
+      "type": "number",
+      "transfer": false,
+      "prompt": "教室有 3 盏旧灯，每盏 36 W，换成亮度相同的每盏 12 W 的灯。每天开 5 小时，20 天共少用多少千瓦时？",
+      "value": 7.2,
+      "tolerance": 0.001,
+      "unit": "千瓦时",
+      "hint": "先求三盏灯合计少用的功率，再乘总开灯时数。",
+      "feedback": "三盏灯少用 72 W，工作 100 h，节电 7200 Wh，即 7.2 kWh。"
+    },
+    {
+      "id": "physics.read-daily-label-energy-as-a-test-cycle-average.sh-required3-label-average-basic",
+      "topic": "physics.read-daily-label-energy-as-a-test-cycle-average",
+      "type": "number",
+      "transfer": false,
+      "prompt": "某冰箱标签写着“耗电量 0.96 千瓦时／24小时”。按标签的测量条件，这24小时内的平均功率是多少瓦？",
+      "value": 40,
+      "tolerance": 0,
+      "unit": "瓦",
+      "hint": "先把 0.96 千瓦时换成瓦时，再除以一整天的小时数。",
+      "feedback": "0.96 kWh 是 960 Wh。除以 24 h 得 40 W，这是整个测量周期的平均值。"
+    },
+    {
+      "id": "physics.read-daily-label-energy-as-a-test-cycle-average.sh-required3-label-average-transfer",
+      "topic": "physics.read-daily-label-energy-as-a-test-cycle-average",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "另一台冰箱的标签写着 1.20 千瓦时／24小时。小川算出 50 瓦。为什么记录压缩机运转时的功率可能比 50 瓦大？",
+      "options": [
+        "标签数字表示一小时用电 1.20 千瓦时，不能换算平均功率",
+        "在家测得的任意一天都必须正好用 1.20 千瓦时",
+        "50 瓦是规定条件下整个周期的平均值，其中包括压缩机停歇的时间"
+      ],
+      "correct": 2,
+      "hint": "比较测量用的整段时间和压缩机运转的那一段。",
+      "feedback": "1.20 kWh 除以 24 h 得 0.05 kW。压缩机只在部分时段运转，所以运转时功率可以高于周期平均值。"
     }
   ]
 }

@@ -102,3 +102,19 @@
 | 古诗词诵读 · 春江花月夜 | [103–104](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3.t/zh-CN/1787023162971/transcode/image/108.jpg) | 追踪月、江与相望视点，理解时间和空间怎样连起。 | 诵读标出由景物到发问、由发问到离人的转折。 |
 | 古诗词诵读 · 将进酒 | [105](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3.t/zh-CN/1787023162971/transcode/image/110.jpg) | 沿感叹、劝饮和结尾分辨豪情、自信和忧愁。 | 给一段诵读的重音和停顿注明诗句依据。 |
 | 古诗词诵读 · 江城子·乙卯正月二十日夜记梦 | [106](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3.t/zh-CN/1787023162971/transcode/image/111.jpg) | 分清醒时追念、梦中相见与结尾回望。 | 朗读划分三层并分别回指一处时间与空间线索。 |
+
+## 写作材料与逻辑论证原页选练
+
+同一册书在目录中有“统编高中语文（2019年审定）”和“统编语文（普通高中）”两个名称。下列六个知识点原来都已有本册题组。此次补入七项具体任务，也可从旧册名的相应栏目进入。原有 72 个正式栏目继续保留各自的题号。
+
+| 原页 | 正式栏目 | 选练任务 |
+| --- | --- | --- |
+| [第 42 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3.t/zh-CN/1787023162971/transcode/image/47.jpg) | 第一单元写作指导 · 材料的积累与运用 | 区分信件所载和回忆作者怎样用信 |
+| [第 95 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3.t/zh-CN/1787023162971/transcode/image/100.jpg) | 第四单元活动一任务2 · 检查强加因果 | 检验把同时发生当作因果的断言 |
+| [第 95 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3.t/zh-CN/1787023162971/transcode/image/100.jpg) | 第四单元活动一任务2 · 辨析日常表达 | 找出同一层文学分类混用的两把尺子 |
+| [第 96 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3.t/zh-CN/1787023162971/transcode/image/101.jpg) | 第四单元活动二任务 · 核对前提和结论 | 比较否定后项与肯定后项所得的结论 |
+| [第 98 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3.t/zh-CN/1787023162971/transcode/image/103.jpg) | 第四单元活动三第1项 · 关注论证的隐含前提 | 前提受质疑后判断原结论还能否推出 |
+| [第 99 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3.t/zh-CN/1787023162971/transcode/image/104.jpg) | 第四单元活动三第3项 · 引入虚拟论敌 | 用反例限定听取意见能支持的判断 |
+| [第 100 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3.t/zh-CN/1787023162971/transcode/image/105.jpg) | 第四单元活动三任务2 · 班级辩论 | 辨清哪种事例能反驳必要条件 |
+
+第 96 页对照两种从条件推结论的方法，第 100 页要求将辩论中的事例与正反双方的主张对应。写成完整论证与现场辩论，可另看材料引证、反驳回应和口头表达。
