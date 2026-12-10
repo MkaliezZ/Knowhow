@@ -19439,9 +19439,175 @@
       "index": "content/textbooks/physics-senior-pep-index.md"
     }
   },
+  "music_books_physics_first_appearance_english_recovered_pages_and_enzyme_quality": {
+    "recorded_on": "2026-12-09",
+    "baseline_commit": "d37a271b0e271a841ece70679b4aeb8af9bfadd2",
+    "catalog": {
+      "topics": 24050,
+      "questions": 130215,
+      "diagnostic_questions": 130199,
+      "diagnostic_topics": 23986,
+      "links": 33768,
+      "cross_subject_links": 5224,
+      "paired_diagnostic_topics": 22303,
+      "unpaired_diagnostic_topics": 1683
+    },
+    "changes": {
+      "topics": 8,
+      "questions": 69,
+      "diagnostic_questions": 69,
+      "diagnostic_topics": 8,
+      "links": 8,
+      "cross_subject_links": 0,
+      "paired_diagnostic_topics": 73,
+      "unpaired_diagnostic_topics": -65
+    },
+    "activities": {
+      "生物": 2,
+      "物理": 22,
+      "艺术": 193,
+      "英语": 7
+    },
+    "distinct_activity_questions": 213,
+    "existing_topics_with_first_same_page_pair": {
+      "艺术": 64,
+      "生物": 1
+    },
+    "registry_coverage": {
+      "priority_total": 8102,
+      "priority_with_same_page_pair": 8089,
+      "unpaired_by_subject": {
+        "英语": 0,
+        "数学": 0,
+        "语文": 0,
+        "物理": 0,
+        "化学": 0,
+        "生物": 13,
+        "历史": 0,
+        "地理": 0,
+        "道德与法治": 0,
+        "科学": 337,
+        "信息科技": 256,
+        "体育与健康": 486,
+        "艺术": 485,
+        "思想政治": 0,
+        "劳动": 47,
+        "技术与工程": 59,
+        "综合实践活动": 0
+      }
+    },
+    "subject_notes": {
+      "英语": "按两份同版整册 PDF 确认四下五页、五下两页。五下相邻原页的两个延伸活动可继续选练。",
+      "物理": "必修一索引53个术语全部配到首次出现页，共36组69道去重题。六册267个术语中144个已有首见页题，62个已找到同册目标，61个待确认同册目标。",
+      "生物": "两项活动使用同一份市售酶成品的批号检验报告，分别判读纯度与相对活性。",
+      "艺术": "九册193处原登记对应64个知识点，180处可直接配题，12处需到正文续页，1处仅作背景，另有1项配谱活动。14段合成练习音型与原作听赏分列。"
+    },
+    "verification": {
+      "binary_sha256": "62f9d5c062bfaa783083fa05a2df64b174b45ba5bf5fddb6ca61eef6b45fec6d",
+      "rust_tests": 189,
+      "clippy": true,
+      "format": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "acyclic": true,
+      "new_activity_replay": {
+        "http_requests": 3474,
+        "interrupted": 224,
+        "edges": 8,
+        "activities": 224,
+        "correct_grades": 896,
+        "incorrect_grades_with_feedback": 448,
+        "completed_corrected_retries": 224,
+        "resumed_after_restart": 224,
+        "browser_graded": 448,
+        "browser_audio_plays": 56,
+        "browser_incorrect": 224,
+        "browser_history_resumed": 224,
+        "separate_platform_and_direct_url": 222,
+        "sole_direct_url": 2
+      },
+      "historical_activity_replay": {
+        "http_requests": 195,
+        "interrupted": 12,
+        "edges": 1,
+        "activities": 12,
+        "correct_grades": 48,
+        "incorrect_grades_with_feedback": 24,
+        "completed_corrected_retries": 12,
+        "resumed_after_restart": 12,
+        "browser_graded": 24,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 12,
+        "browser_history_resumed": 12,
+        "separate_platform_and_direct_url": 10,
+        "sole_direct_url": 2
+      },
+      "music_legacy_chapter_replay": {
+        "legacy_fully_solved": 168,
+        "exact_scopes_fully_solved": 193,
+        "total_http": 1693,
+        "legacy_answers": 396,
+        "selected_answers": 386
+      },
+      "music_unit_name_collision": {
+        "http_requests": 19,
+        "interrupted": 1,
+        "edges": 0,
+        "activities": 1,
+        "correct_grades": 4,
+        "incorrect_grades_with_feedback": 2,
+        "completed_corrected_retries": 1,
+        "resumed_after_restart": 1,
+        "browser_graded": 2,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 1,
+        "browser_history_resumed": 1,
+        "separate_platform_and_direct_url": 1,
+        "sole_direct_url": 0
+      },
+      "english_original_book_replay": {
+        "4": {
+          "book_entries": 325,
+          "unchanged_entries": 320,
+          "original_pdf_pages": [
+            3,
+            12,
+            26,
+            29,
+            57
+          ],
+          "sampled_page_entries": 5
+        },
+        "5": {
+          "book_entries": 92,
+          "unchanged_entries": 90,
+          "original_pdf_pages": [
+            23,
+            59
+          ],
+          "sampled_page_entries": 4
+        }
+      },
+      "representative_subject_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 91
+      }
+    },
+    "indexes": [
+      "content/textbooks/english-primary-fltrp-grade4-lower.md",
+      "content/textbooks/english-primary-fltrp-grade5-lower.md",
+      "content/textbooks/physics-senior-pep-index.md",
+      "content/textbooks/arts-primary-pep-music.md",
+      "content/standards/biology.md",
+      "content/standards/STATUS.md"
+    ]
+  },
   "next_focus": {
-    "subject": "九门优先学科登记 8,094 个知识点，其中 8,080 个可从同一原页完成基础题和迁移题。余下 14 个都在高中生物。其余八门普通学科还有 1,734 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
-    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
+    "subject": "九门优先学科登记 8,102 个知识点，其中 8,089 个可从同一原页完成基础题和迁移题。余下 13 个都在高中生物。其余八门普通学科还有 1,670 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
+    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 13 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
       "publisher_image_base": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image",

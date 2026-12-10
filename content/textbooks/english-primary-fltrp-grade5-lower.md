@@ -2,9 +2,9 @@
 
 外语教学与研究出版社，孙有中主编，三年级起点。教材图号为印刷页加 5。练习依据 2025 年修订义务教育英语课程标准编写。 [学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e4a649a-af6f-0905-9693-5c5c93548622&catalogType=tchMaterial&subCatalog=tchMaterial) · [国家平台版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/2e4a649a-af6f-0905-9693-5c5c93548622.json) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/6.jpg)
 
-六个教学单元有 72 个入口，补充活动有 12 个，三篇剧本有 6 个，共 90 个入口。已核对 88 个印刷原页，其中两个延伸入口依据相邻页的活动说明编写。关联 50 个知识点，每个入口均有基础题与迁移题，共 180 道原创题。13 个听辨栏目配有 26 段使用原创台词的合成录音。
+六个教学单元有 74 个入口，补充活动有 12 个，三篇剧本有 6 个，共 92 个入口。已核对 90 个印刷原页，其中两个延伸入口依据相邻页的活动说明编写。关联 52 个知识点，每个入口均有基础题与迁移题，共 184 道原创题。13 个听辨栏目配有 26 段使用原创台词的合成录音。
 
-印刷第 23 页和第 59 页在国家平台公开图源未能读取。两个延伸任务分别定位到已核对的第 22 页与第 58 页。第 94–100 页已逐项核对，共有 253 个入口。[词汇附录](#词汇附录)
+第 23、59 页可从同版整册 PDF 直接选练。第 22、58 页保留两项延伸任务。第 94–100 页已逐项核对，共有 253 个入口。[词汇附录](#词汇附录)
 
 在学习页选择英语、小学、五年级、外研版小学英语（三年级起点·新教材）和五年级下册，再选择具体栏目。用 `GET /api/practice/english-primary-fltrp-grade5-lower` 可取得题号、原页、现行课标与课堂取证建议。 [逐项题证](english-primary-fltrp-grade5-lower.json) · [录音台词](../audio/AUDIO-SOURCES.md#外研版小学英语五年级下册诊断录音)
 
@@ -39,6 +39,7 @@
 | [21](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/26.jpg) | Fuel up · 听榜样事例并提出一项行动 | 分别记下听到的帮助行动和说话者提出的可行办法。 |
 | [22](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/27.jpg) | Hit it big · 核对志愿者项目的时间和地点 | 先对照服务对象的需要，再查活动哪里、何时和由谁负责。 |
 | [22](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/27.jpg) | Hit it big 延伸 · 交接服务活动的实际完成情况 | 展示服务记录时说明做了什么，并单列尚待确认的事项。 |
+| [23](https://jks-ai.bdfz.net/pdf/2e4a649a-af6f-0905-9693-5c5c93548622#page=28) | Unit 2 You can make a difference · Hit it big · 向同学报告志愿经历与收获 | 依据自己的活动记录介绍做过的事，并用一句话说出感受或收获。 |
 | [24](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/29.jpg) | Check it · 复查助人叙事的行动和过去式 | 用已完成的报告检查动词形式，保留帮助的对象。 |
 | [25](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/30.jpg) | Let’s explore · 按组织用途核对帮助对象 | 用英语组织卡分清目标、服务对象和可以参与的办法。 |
 
@@ -90,6 +91,7 @@
 | [57](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/62.jpg) | Fuel up · 听寻路经过与安全提醒 | 根据录音分开走回入口的已知标记和未经验证的自然线索。 |
 | [58](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/63.jpg) | Hit it big · 写清问题和解决步骤 | 按时间和地点交代遇到的问题，再写出可核对的行动和结局。 |
 | [58](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/63.jpg) | Hit it big 延伸 · 按听众需要核对故事结局 | 同伴听完后能说出问题、关键办法和怎么知道它解决了。 |
+| [59](https://jks-ai.bdfz.net/pdf/2e4a649a-af6f-0905-9693-5c5c93548622#page=64) | Unit 5 Work it out · Hit it big · 给解决问题的故事配图并讲述 | 选出能表现问题及解决过程的图，用匹配的英语句子向同学讲述。 |
 | [60](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/65.jpg) | Check it · 把过去式与问题线索放在同一问答 | 在新的失物和解决问题场景核对过去式及疑问结构。 |
 | [61](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e4a649a-af6f-0905-9693-5c5c93548622.t/zh-CN/1772113323850/transcode/image/66.jpg) | Let’s explore · 读称重故事里的等效办法 | 先说明无法直接称重的困难，再用同一水线解释替代物的作用。 |
 

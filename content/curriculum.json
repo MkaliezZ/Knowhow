@@ -395,6 +395,21 @@
             "physics.acceleration-direction.q1",
             "physics.acceleration-direction.q2"
           ]
+        },
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=708256b6-6f06-4d14-89c7-4df16dfe3b81&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "第一章 运动的描述",
+          "chapter": "第一章 运动的描述 · 首见第27页 · 比较速度改变的方向及其快慢",
+          "location": "印刷第 27 页 · 用速度的变化量除以对应时间，比较同一方向速度变化的快慢。",
+          "reference": "https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=32",
+          "diagnostic_questions": [
+            "physics.acceleration-direction.q1",
+            "physics.acceleration-direction.q4"
+          ]
         }
       ]
     },
@@ -2836,6 +2851,21 @@
           "diagnostic_questions": [
             "physics.inertia.voice-1",
             "physics.inertia.voice-2"
+          ]
+        },
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=708256b6-6f06-4d14-89c7-4df16dfe3b81&catalogType=tchMaterial&subCatalog=dzjc",
+          "unit": "第四章 运动和力的关系",
+          "chapter": "第四章 运动和力的关系 · 首见第86页 · 以质量比较惯性大小",
+          "location": "印刷第 86 页 · 在质量与运动状态分别变化时，比较物体抵抗运动状态改变的能力。",
+          "reference": "https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=91",
+          "diagnostic_questions": [
+            "physics.inertia.index-b1-86-95c59-basic",
+            "physics.inertia.q4"
           ]
         }
       ],
@@ -6097,6 +6127,21 @@
       "correct": 1,
       "hint": "判断资料覆盖了谁，再核对结论声称了谁。",
       "feedback": "单个事件可以说明具体作用，推广到全市所有人需要不同范围和数量的证据。"
+    },
+    {
+      "id": "physics.inertia.index-b1-86-95c59-basic",
+      "topic": "physics.inertia",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "两只同样外形的小车，甲空载，乙装有固定的配重。比较两者改变原有运动状态的难易，哪一项符合惯性的含义？",
+      "options": [
+        "甲空载时不具备惯性",
+        "乙总质量较大，惯性也较大",
+        "哪个小车速度更大哪个就一定惯性更大"
+      ],
+      "correct": 1,
+      "hint": "把质量的作用与当前速度分开。",
+      "feedback": "质量衡量惯性。配重加入后参与运动的总质量增大，改变运动状态更困难。"
     }
   ]
 }

@@ -1706,10 +1706,10 @@ const FLTRP_PRIMARY_GRADE5_LOWER: EnglishTextbookVolume = EnglishTextbookVolume 
     reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e4a649a-af6f-0905-9693-5c5c93548622&catalogType=tchMaterial&subCatalog=tchMaterial",
     units: &[
         ("Unit 1 Growing up", (2, 13, 12)),
-        ("Unit 2 You can make a difference", (14, 25, 12)),
+        ("Unit 2 You can make a difference", (14, 25, 13)),
         ("Unit 3 We love reading", (26, 37, 12)),
         ("Unit 4 Back in time", (38, 49, 12)),
-        ("Unit 5 Work it out", (50, 61, 12)),
+        ("Unit 5 Work it out", (50, 61, 13)),
         ("Unit 6 Then and now", (62, 73, 12)),
         ("More activities", (76, 87, 12)),
         ("Plays", (88, 93, 6)),
@@ -1849,11 +1849,11 @@ const FLTRP_PRIMARY_GRADE4_LOWER: EnglishTextbookVolume = EnglishTextbookVolume 
     asset: FLTRP_GRADE_4_LOWER_ASSET,
     reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e7cf1b69-fa7b-19c5-6201-623f10c364b8&catalogType=tchMaterial&subCatalog=tchMaterial",
     units: &[
-        ("Unit 1 People at work", (2, 13, 10)),
+        ("Unit 1 People at work", (2, 13, 12)),
         ("Unit 2 How do you feel today?", (14, 25, 12)),
-        ("Unit 3 Everyone’s got talent!", (26, 37, 10)),
+        ("Unit 3 Everyone’s got talent!", (26, 37, 12)),
         ("Unit 4 Plant life", (38, 49, 14)),
-        ("Unit 5 School activities", (50, 61, 11)),
+        ("Unit 5 School activities", (50, 61, 12)),
         ("Unit 6 Cool clothes", (62, 73, 13)),
         ("Plays", (76, 81, 6)),
         ("附录词汇", (82, 85, 111)),
@@ -3324,9 +3324,21 @@ pub fn english_jijiao_grade8_upper(graph: &Catalog) -> Result<usize> {
 pub fn english_fltrp_primary_grade5_lower(graph: &Catalog) -> Result<usize> {
     let book = serde_json::from_str(ENGLISH_PRIMARY_FLTRP_GRADE5_LOWER)?;
     let volume = &FLTRP_PRIMARY_GRADE5_LOWER;
-    // The two unavailable photographs are never used as lesson references.
-    check_english_textbook_with_reference(graph, &book, volume, &[23, 59], |page, reference| {
-        matches_textbook_image(volume.asset, page + volume.image_offset, reference)
+    check_fltrp_textbook_with_school_pdf(graph, &book, volume, &[23, 59])
+}
+
+fn check_fltrp_textbook_with_school_pdf(
+    graph: &Catalog,
+    book: &EnglishTextbook,
+    volume: &EnglishTextbookVolume,
+    verified_pdf_pages: &[u16],
+) -> Result<usize> {
+    let (resource, _) = volume.asset.split_once(".t/").context("缺少教材资源编号")?;
+    check_english_textbook_with_reference(graph, book, volume, &[], |page, reference| {
+        let file_page = page + volume.image_offset;
+        matches_textbook_image(volume.asset, file_page, reference)
+            || (verified_pdf_pages.contains(&page)
+                && reference == format!("https://jks-ai.bdfz.net/pdf/{resource}#page={file_page}"))
     })
 }
 
@@ -3460,15 +3472,7 @@ pub fn english_fltrp_primary_grade4_upper(graph: &Catalog, vocabulary: &Audit) -
 pub fn english_fltrp_primary_grade4_lower(graph: &Catalog, vocabulary: &Audit) -> Result<usize> {
     let book = serde_json::from_str(ENGLISH_PRIMARY_FLTRP_GRADE4_LOWER)?;
     let volume = &FLTRP_PRIMARY_GRADE4_LOWER;
-    let count = check_english_textbook_with_reference(
-        graph,
-        &book,
-        volume,
-        &[3, 12, 26, 29, 57],
-        |page, reference| {
-            matches_textbook_image(volume.asset, page + volume.image_offset, reference)
-        },
-    )?;
+    let count = check_fltrp_textbook_with_school_pdf(graph, &book, volume, &[3, 12, 26, 29, 57])?;
     check_assessed_appendix_terms(
         &book,
         vocabulary,

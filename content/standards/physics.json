@@ -3049,7 +3049,8 @@
         "physics.verify-which-synchronous-orbits-actually-stay-above-the-same-ground-point",
         "physics.ticker-frequency-time-base-and-speed-scale",
         "physics.convert-one-way-light-sound-arrival-delays-to-a-radial-velocity",
-        "physics.read-equal-time-frame-gaps-to-identify-a-steady-motion-window"
+        "physics.read-equal-time-frame-gaps-to-identify-a-steady-motion-window",
+        "physics.locate-a-point-with-a-declared-axis-origin-direction-and-unit"
       ],
       "questions": [
         "physics.compare-signed-displacement-and-path-length-after-a-direction-change.q1",
@@ -3133,7 +3134,11 @@
         "physics.convert-one-way-light-sound-arrival-delays-to-a-radial-velocity.basic",
         "physics.convert-one-way-light-sound-arrival-delays-to-a-radial-velocity.transfer",
         "physics.read-equal-time-frame-gaps-to-identify-a-steady-motion-window.research-b1-117-basic",
-        "physics.read-equal-time-frame-gaps-to-identify-a-steady-motion-window.research-b1-117-transfer"
+        "physics.read-equal-time-frame-gaps-to-identify-a-steady-motion-window.research-b1-117-transfer",
+        "physics.locate-a-point-with-a-declared-axis-origin-direction-and-unit.index-b1-15-0e19a-basic",
+        "physics.locate-a-point-with-a-declared-axis-origin-direction-and-unit.index-b1-15-0e19a-transfer",
+        "physics.estimate-instantaneous-velocity-from-shrinking-centered-time-windows.index-b1-22-a7b2b-basic",
+        "physics.estimate-instantaneous-velocity-from-shrinking-centered-time-windows.index-b1-22-a7b2b-transfer"
       ]
     },
     {
@@ -3158,7 +3163,8 @@
         "physics.predict-relative-separation-after-both-objects-enter-the-same-free-fall-model.q1",
         "physics.predict-relative-separation-after-both-objects-enter-the-same-free-fall-model.q2",
         "physics.predict-relative-separation-after-both-objects-enter-the-same-free-fall-model.q3",
-        "physics.predict-relative-separation-after-both-objects-enter-the-same-free-fall-model.q4"
+        "physics.predict-relative-separation-after-both-objects-enter-the-same-free-fall-model.q4",
+        "physics.free-fall-model-conditions.index-b1-49-0fe7d-transfer"
       ]
     },
     {
@@ -3173,7 +3179,9 @@
         "physics.locate-tension-along-a-taut-string-and-check-when-equal-tension-is-valid",
         "physics.test-static-contact-by-comparing-required-friction-with-its-limit",
         "physics.use-a-mechanical-energy-limit-along-a-track-with-checked-contact-conditions",
-        "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions"
+        "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions",
+        "physics.identify-an-interaction-from-a-change-of-motion-or-shape",
+        "physics.trace-an-elastic-contact-force-to-the-deformation-of-the-object-exerting-it"
       ],
       "questions": [
         "physics.find-a-spring-constant-from-force-versus-extension-and-its-valid-range.q1",
@@ -3199,7 +3207,12 @@
         "physics.use-a-mechanical-energy-limit-along-a-track-with-checked-contact-conditions.q2",
         "physics.infer-apparent-weight-from-vertical-acceleration-with-the-correct-force-pair.q4",
         "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions.research-b1-120-basic",
-        "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions.research-b1-120-transfer"
+        "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions.research-b1-120-transfer",
+        "physics.identify-an-interaction-from-a-change-of-motion-or-shape.index-b1-56-bc273-basic",
+        "physics.identify-an-interaction-from-a-change-of-motion-or-shape.index-b1-56-bc273-transfer",
+        "physics.trace-an-elastic-contact-force-to-the-deformation-of-the-object-exerting-it.index-b1-59-c1de6-basic",
+        "physics.trace-an-elastic-contact-force-to-the-deformation-of-the-object-exerting-it.index-b1-59-c1de6-transfer",
+        "physics.find-a-spring-constant-from-force-versus-extension-and-its-valid-range.q3"
       ]
     },
     {
@@ -3213,7 +3226,8 @@
         "physics.choose-slope-aligned-axes-and-solve-acceleration-with-checked-friction-direction",
         "physics.design-a-force-resultant-test-with-the-same-reference-endpoint-and-vector-scale",
         "physics.infer-tensions-in-a-symmetric-hanging-assembly-and-test-angle-limits",
-        "physics.resolve-force-along-chosen-axes-and-check-components-recombine"
+        "physics.resolve-force-along-chosen-axes-and-check-components-recombine",
+        "physics.choose-arithmetic-or-vector-addition-by-the-physical-quantity"
       ],
       "questions": [
         "physics.design-a-force-resultant-test-with-the-same-reference-endpoint-and-vector-scale.q1",
@@ -3241,7 +3255,12 @@
         "physics.resolve-force-along-chosen-axes-and-check-components-recombine.q2",
         "physics.resolve-force-along-chosen-axes-and-check-components-recombine.q3",
         "physics.check-concurrent-force-equilibrium-by-two-independent-component-sums.chapter-review-transfer",
-        "physics.choose-a-system-boundary-to-separate-contact-forces-from-external-balance.required-one-physics-basic"
+        "physics.choose-a-system-boundary-to-separate-contact-forces-from-external-balance.required-one-physics-basic",
+        "physics.design-a-force-resultant-test-with-the-same-reference-endpoint-and-vector-scale.index-b1-72-ccd58-transfer",
+        "physics.choose-arithmetic-or-vector-addition-by-the-physical-quantity.index-b1-75-e889c-basic",
+        "physics.choose-arithmetic-or-vector-addition-by-the-physical-quantity.index-b1-75-e889c-transfer",
+        "physics.design-a-force-resultant-test-with-the-same-reference-endpoint-and-vector-scale.index-b1-73-d361a-basic",
+        "physics.design-a-force-resultant-test-with-the-same-reference-endpoint-and-vector-scale.index-b1-73-d361a-transfer"
       ]
     },
     {
@@ -3264,7 +3283,8 @@
         "physics.test-the-no-net-force-model-using-equal-time-positions-and-known-contact-forces",
         "physics.use-cumulative-net-work-to-check-intermediate-accessible-states-and-a-turning-point",
         "physics.verify-interaction-force-equality-with-matched-timestamps-and-axis-conventions",
-        "physics.vertical-scale-time-history-and-velocity-change"
+        "physics.vertical-scale-time-history-and-velocity-change",
+        "physics.distinguish-a-kinematic-description-from-a-dynamical-explanation"
       ],
       "questions": [
         "physics.design-independent-force-and-mass-controls-for-a-cart-acceleration-experiment.q1",
@@ -3324,7 +3344,9 @@
         "physics.vertical-scale-time-history-and-velocity-change.q1",
         "physics.vertical-scale-time-history-and-velocity-change.q2",
         "physics.solve-the-common-acceleration-and-contact-force-of-two-pushed-blocks.required-one-physics-basic",
-        "physics.solve-two-suspended-masses-with-a-shared-magnitude-of-acceleration.required-one-physics-basic"
+        "physics.solve-two-suspended-masses-with-a-shared-magnitude-of-acceleration.required-one-physics-basic",
+        "physics.distinguish-a-kinematic-description-from-a-dynamical-explanation.index-b1-82-46285-basic",
+        "physics.distinguish-a-kinematic-description-from-a-dynamical-explanation.index-b1-82-46285-transfer"
       ]
     },
     {
@@ -3345,7 +3367,9 @@
         "physics.derive-newtons-and-other-mechanical-units-from-the-quantity-equation.q2",
         "physics.derive-newtons-and-other-mechanical-units-from-the-quantity-equation.q3",
         "physics.linearize-inverse-mass-and-interpret-acceleration-plot-slopes-only-after-control.q2",
-        "physics.derive-newtons-and-other-mechanical-units-from-the-quantity-equation.chapter-review-transfer"
+        "physics.derive-newtons-and-other-mechanical-units-from-the-quantity-equation.chapter-review-transfer",
+        "physics.derive-newtons-and-other-mechanical-units-from-the-quantity-equation.index-b1-100-9d5aa-basic",
+        "physics.derive-newtons-and-other-mechanical-units-from-the-quantity-equation.index-b1-100-9d5aa-transfer"
       ]
     },
     {
@@ -6179,14 +6203,17 @@
       "outcome": "先说明为何分别选刻度尺、卡尺或螺旋测微器测长度和直径，检查零位，按同一规则读取并保留多处实测尺寸和相应的单位。",
       "topics": [
         "physics.propagate-a-wire-diameter-bias-through-area-and-resistivity",
-        "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions"
+        "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions",
+        "physics.retain-one-estimated-digit-when-reporting-and-converting-ruler-readings"
       ],
       "questions": [
         "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions.q1",
         "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions.q4",
         "physics.propagate-a-wire-diameter-bias-through-area-and-resistivity.q1",
         "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions.q2",
-        "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions.q3"
+        "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions.q3",
+        "physics.retain-one-estimated-digit-when-reporting-and-converting-ruler-readings.index-b1-124-02ad3-basic",
+        "physics.retain-one-estimated-digit-when-reporting-and-converting-ruler-readings.index-b1-124-02ad3-transfer"
       ]
     },
     {
@@ -6532,13 +6559,16 @@
       "outcome": "在给定实验和测量资料中，找出组间条件或刻度口径的差异，判断能否合并数据，并说明如何按可比条件重新分析。",
       "topics": [
         "physics.check-double-slit-wavelength-repeatability-with-screen-distance-and-measurement-origin-controls",
-        "physics.fit-pendulum-period-squared-to-effective-length-and-interpret-g-and-offset"
+        "physics.fit-pendulum-period-squared-to-effective-length-and-interpret-g-and-offset",
+        "physics.compute-a-signed-measurement-error-from-a-specified-true-value"
       ],
       "questions": [
         "physics.fit-pendulum-period-squared-to-effective-length-and-interpret-g-and-offset.q2",
         "physics.fit-pendulum-period-squared-to-effective-length-and-interpret-g-and-offset.q3",
         "physics.check-double-slit-wavelength-repeatability-with-screen-distance-and-measurement-origin-controls.q3",
-        "physics.check-double-slit-wavelength-repeatability-with-screen-distance-and-measurement-origin-controls.q4"
+        "physics.check-double-slit-wavelength-repeatability-with-screen-distance-and-measurement-origin-controls.q4",
+        "physics.compute-a-signed-measurement-error-from-a-specified-true-value.index-b1-123-0e094-basic",
+        "physics.compute-a-signed-measurement-error-from-a-specified-true-value.index-b1-123-0e094-transfer"
       ]
     },
     {

@@ -2,13 +2,23 @@
 
 孙有中主编，外语教学与研究出版社，三年级起点。国家中小学智慧教育平台于 2026 年 3 月 2 日上架此书，书影编号为印刷页加 5。 [国家平台阅读器](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e7cf1b69-fa7b-19c5-6201-623f10c364b8&catalogType=tchMaterial&subCatalog=tchMaterial) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/1.jpg) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/6.jpg)
 
-依据 2025 年修订义务教育英语课程标准第一级。已核对六个单元及三篇剧本中的 **73 个印刷页**和第 82–92 页词汇附录。共 **320 个选练入口、37 个关联知识点、20 项课标要求及 418 道原创诊断题**，配有 36 段听辨。111 个普通词项各有基础题和迁移题，分单元词表与 A–Z 共用题组。第 91 页的 10 个专名和第 92 页的 12 个剧本词项也可逐项练习。
+依据 2025 年修订义务教育英语课程标准第一级。已核对六个单元及三篇剧本中的 **78 个印刷页**和第 82–92 页词汇附录。共 **325 个选练入口、39 个关联知识点、20 项课标要求及 428 道原创诊断题**，配有 36 段听辨。111 个普通词项各有基础题和迁移题，分单元词表与 A–Z 共用题组。第 91 页的 10 个专名和第 92 页的 12 个剧本词项也可逐项练习。
 
-印刷第 3、12、26、29、57 页的公开图源返回 403，尚需同版原页核对。
+印刷第 3、12、26、29、57 页已核对同版整册 PDF 的可见页脚，并各配两道原创题。
 
 使用 `GET /api/practice/english-primary-fltrp-grade4-lower` 查看核对过的入口及原页，再用返回的 `edition`、`volume` 及 `lessons[].section` 发起册次内选练。
 
 第 46–47 页可选练两项活动，分别是读植物种植卡并核对比较条件（第 46 页）、从同一天的植物日记读出差异（第 47 页）。每项各有两道原创题。 [活动与原页](../standards/english.md#教材原页选练)
+
+## 整册 PDF 核回的原页
+
+| 印刷页 | 原页活动 | 诊断重点 |
+| --- | --- | --- |
+| [3](https://jks-ai.bdfz.net/pdf/e7cf1b69-fa7b-19c5-6201-623f10c364b8#page=8) | Unit 1 People at work · Get ready · 用地点标牌给职业配对 | 在社区地图上读懂英语地点标牌，把工作人员与相应地点配对。 |
+| [12](https://jks-ai.bdfz.net/pdf/e7cf1b69-fa7b-19c5-6201-623f10c364b8#page=17) | Unit 1 People at work · Wrap up · 根据工作线索回答职业问句 | 读游戏格中的人物或场所线索，用完整英语回答有关职业的问题。 |
+| [26](https://jks-ai.bdfz.net/pdf/e7cf1b69-fa7b-19c5-6201-623f10c364b8#page=31) | Unit 3 Everyone’s got talent! · Get ready · 用 can 介绍图中的本领 | 读懂动作图，用 can 加动词原形说出一个人会做什么。 |
+| [29](https://jks-ai.bdfz.net/pdf/e7cf1b69-fa7b-19c5-6201-623f10c364b8#page=34) | Unit 3 Everyone’s got talent! · Start up · 用进行时问答眼前的动作 | 用画面中的具体动作和人物回答进行时问句。 |
+| [57](https://jks-ai.bdfz.net/pdf/e7cf1b69-fa7b-19c5-6201-623f10c364b8#page=62) | Unit 5 School activities · Fuel up · 用 There is 和 There are 介绍家乡展台 | 根据展品名称和数量，为家乡展台写出准确的一句话。 |
 
 ## 分单元词表与 A–Z
 

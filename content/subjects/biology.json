@@ -23311,6 +23311,34 @@
           "chapter": "21 CFR 600.3 · purity and potency，2025年纸本",
           "location": "21 CFR 600.3 · purity and potency，2025年纸本 · PDF第3页 · 区分纯度与效力两个指标，用已给的质量表核对哪个指标有实测支持。",
           "reference": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol7/pdf/CFR-2025-title21-vol7-part600.pdf#page=3"
+        },
+        {
+          "grade": 11,
+          "band": "高中",
+          "name": "Sigma-Aldrich 成品批次证书（课堂补充阅读）",
+          "volume": "重组萤火虫荧光素酶 · SRE0045-1MG · 批号0000474198",
+          "unit": "第1页 批号与质量结果",
+          "reference": "https://www.sigmaaldrich.cn/certificates/sapfs/PROD/sap/certificate_pdfs/COFA/Q14/SRE0045-1MG0000474198.pdf#page=1",
+          "chapter": "按批号对齐荧光素酶的产品身份、纯度与功能读数",
+          "location": "证书第1页写明产品名、货号和批号。纯度结果98.7%，比活性结果为184（原表单位为十亿单位/毫克蛋白）。品名为厂商声明，本页未另列独立身份鉴定结果。",
+          "diagnostic_questions": [
+            "biology.biotech-produced-proteins-identity-purity-and-functional-specs.lot-product-fields-basic",
+            "biology.biotech-produced-proteins-identity-purity-and-functional-specs.lot-different-batch-transfer"
+          ]
+        },
+        {
+          "grade": 11,
+          "band": "高中",
+          "name": "Sigma-Aldrich 成品批次证书（课堂补充阅读）",
+          "volume": "重组萤火虫荧光素酶 · SRE0045-1MG · 批号0000474198",
+          "unit": "第1页 批号与质量结果",
+          "reference": "https://www.sigmaaldrich.cn/certificates/sapfs/PROD/sap/certificate_pdfs/COFA/Q14/SRE0045-1MG0000474198.pdf#page=1",
+          "chapter": "分清蛋白含量、纯度和按蛋白质量报告的活性",
+          "location": "证书第1页的蛋白含量为15%，纯度为98.7%，比活性分母为毫克蛋白。三行的对象和单位不同，规格栏给出的是判定界线。",
+          "diagnostic_questions": [
+            "biology.biotech-produced-proteins-identity-purity-and-functional-specs.q2",
+            "biology.biotech-produced-proteins-identity-purity-and-functional-specs.lot-denominator-transfer"
+          ]
         }
       ]
     },
@@ -72740,6 +72768,51 @@
       "correct": 2,
       "hint": "把评价延伸到物料离厂之后。",
       "feedback": "同样的回收声明可以对应不同距离、处理代价与最终用途。凭交接记录无法独自比较整体负担。"
+    },
+    {
+      "id": "biology.biotech-produced-proteins-identity-purity-and-functional-specs.lot-product-fields-basic",
+      "topic": "biology.biotech-produced-proteins-identity-purity-and-functional-specs",
+      "prompt": "质量证书针对货号SRE0045-1MG、批号0000474198。哪条摘要把品名、纯度和功能结果分别记对了？",
+      "hint": "先看批号，再沿每一行读到结果栏。",
+      "feedback": "98.7和184分别来自纯度和比活性结果栏。98.0和100是相应规格的下限，15%属于蛋白含量栏。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "品名标示重组萤火虫荧光素酶；纯度98.7%；比活性为1.84×10¹¹单位/毫克蛋白。",
+        "品名标示重组萤火虫荧光素酶；纯度15%；比活性为9.87×10¹⁰单位/毫克蛋白。",
+        "品名标示重组萤火虫荧光素酶；纯度98.0%；比活性为1.00×10¹¹单位/毫克蛋白。"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.biotech-produced-proteins-identity-purity-and-functional-specs.lot-different-batch-transfer",
+      "topic": "biology.biotech-produced-proteins-identity-purity-and-functional-specs",
+      "prompt": "另一份展签使用同一货号，但批号不同。它照录0000474198批次的98.7%和184（原表单位为十亿单位/毫克蛋白），并称为另一批的实测值。怎样修改可靠？",
+      "hint": "货号识别产品种类，批号限定这一组结果。",
+      "feedback": "可以转述所读批次的结果。同一货号不能证明不同批次具有相同实测值，产品声明也不等于独立鉴定。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "保留两个数，删去批号，这样就可代表该货号全部成品。",
+        "把两个数取平均，用同一个数描述另一批的纯度和比活性。",
+        "注明这些结果属于0000474198，另一批的结果要由能匹配该批的资料支持。"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.biotech-produced-proteins-identity-purity-and-functional-specs.lot-denominator-transfer",
+      "topic": "biology.biotech-produced-proteins-identity-purity-and-functional-specs",
+      "prompt": "原证书给出184（原表单位为十亿单位/毫克蛋白）。第二张模拟卡只写“每毫克成品的活性”，没有提供两者的换算。要比较两份成品的单位蛋白质量活性，能直接用这两栏吗？",
+      "hint": "逐字比较两个分母中“毫克”后面的对象。",
+      "feedback": "每毫克蛋白与每毫克成品是两种口径。纯度百分数也不能替代功能读数或成品中蛋白所占比例。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "能，只要两个单位都出现“毫克”，分母就相同。",
+        "还不能。须先明确每毫克指蛋白还是全部成品，并确认活性单位和比较口径一致。",
+        "能，只须把两张卡的纯度百分数相减。"
+      ],
+      "correct": 1
     }
   ]
 }

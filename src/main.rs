@@ -665,7 +665,7 @@ async fn main() -> Result<()> {
             );
             let words = &vocabulary.fltrp_primary_grade_4_lower_words;
             println!(
-                "外研版小学四下：{english_fltrp_primary_grade4_lower} 个入口通过原页、课标和双型题证核验，{} 个单元词项与专名有双型题证，{} 个 A–Z 定位共享题组，5 个正文印刷页待补",
+                "外研版小学四下：{english_fltrp_primary_grade4_lower} 个入口通过原页、课标和双型题证核验，{} 个单元词项与专名有双型题证，{} 个 A–Z 定位共享题组，5 个曾缺的正文页已由同版整册原件补齐",
                 words.words.with_pair, words.alphabetical_references,
             );
             println!(

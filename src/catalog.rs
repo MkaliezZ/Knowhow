@@ -5380,6 +5380,18 @@ mod tests {
     fn a_cycle_is_rejected_even_if_the_new_link_is_only_helpful() {
         let mut content: Content =
             serde_json::from_str(include_str!("../content/curriculum.json")).unwrap();
+        let endpoints = ["physics.displaced-volume", "physics.buoyancy"];
+        content
+            .topics
+            .retain(|topic| endpoints.contains(&topic.id.as_str()));
+        for topic in &mut content.topics {
+            topic.editions.clear();
+        }
+        content.questions.clear();
+        content
+            .links
+            .retain(|link| link.prerequisite == endpoints[0] && link.unlocks == endpoints[1]);
+        assert_eq!(content.links.len(), 1);
         content.links.push(Link {
             prerequisite: "physics.buoyancy".into(),
             unlocks: "physics.displaced-volume".into(),
