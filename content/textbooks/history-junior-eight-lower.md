@@ -1,8 +1,21 @@
 # 统编版八年级下册历史逐页选练
 
-本册已登记的 107 个知识点对应 113 个选练入口，分布在 89 个不同印刷页。学习页选择历史、初中、八年级、统编版、八年级下册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial)
+本册已登记的 111 个知识点对应 121 个选练入口，分布在 95 个不同印刷页。学习页选择历史、初中、八年级、统编版、八年级下册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial)
 
 第 91 页的维和记录和第 104 页的护航记录分别配题，编年表时要核对两类任务的机构与出处。第 144、145 页的学史方法，可练习以基期解释指数，以及在同年并列材料时保留实际能确认的日期。
+
+## 从图表与史料核对改革进程
+
+| 印刷页与原课 | 选练任务 | 材料 |
+| --- | --- | --- |
+| [第 10 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/15.jpg) · 第2课 巩固人民民主政权 | 在改革前的两组百分数下标出分母 | 土地改革 |
+| [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/41.jpg) · 第5课 艰辛探索与曲折发展 | 区分整顿措施的次序和同比回升 | 知识拓展 · 1975年全面整顿 |
+| [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/45.jpg) · 第6课 社会主义建设的巨大成就和先锋模范 | 用图例和年月复原自治区成立的顺序 | 读地图 · 民族区域自治示意图 |
+| [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/66.jpg) · 第9课 改革开放的起步 | 把试办、定名和批准设立分别落在时间线上 | 知识拓展 · “经济特区”一词的由来 |
+| [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/85.jpg) · 第12课 加快改革开放和社会主义现代化建设步伐 | 在政策地图上区分主要范围与参照享受的自治州 | 读地图 · 西部大开发示意图 |
+| [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/102.jpg) · 第15课 开始全面建设小康社会 | 核对免学杂费的年份以及不同资助对象 | 知识拓展 · “两免一补”政策 |
+| [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/102.jpg) · 第15课 开始全面建设小康社会 | 区别法定生效日和纪念物反映的地方感受 | 相关史事 · 告别田赋鼎 |
+| [第 103 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/108.jpg) · 第16课 夺取全面建设小康社会新胜利 | 带着现价和扶贫标准注记比较1978年与2012年 | 课后活动 · 第1题 |
 
 ## 第一单元　中华人民共和国成立和社会主义制度建立
 
