@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,420 个知识点，其中 8,418 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 575 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,430 个知识点，其中 8,428 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 575 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+九上数学、七下语文和九下化学新增 16 项原页选练。人教九上数学《二次函数》新增 7 项，可练按两段销量规则比较定价、依据球路所在分支选根。统编七下语文新增 6 项，涵盖写作中的印象转变、照片背景和《骆驼祥子》的圈点与读书笔记。人教九下化学新增 3 项，涵盖去除水分后重算组成、用化学式求元素质量分数和比较材料年产量。新增 10 个知识点、26 道题和 12 条关系，其中 3 条跨科。 [九上数学](../../content/textbooks/math-junior-pep-nine-upper.md) · [七下语文](../../content/textbooks/chinese-junior-pep-grade7-lower.md) · [九下化学](../../content/textbooks/chemistry-junior-pep-nine-lower.md)
 
 英语、物理、地理和生物补入 18 项原页选练。人教高中英语选必二增设 2 项，练习区分观察记录中的条件、结果和暂定解释。人教九年级物理《电功率》新增 5 项，湘教高中地理资源与安全单元补入 5 项矿产与临港资料判读。苏科初中生物两册新增 6 项观察图和资料题。四科新增 6 个知识点和 17 道题，补齐 4 处既有册次缺口，新增 7 条同科及 4 条跨科关系。 [高中英语观察记录](../../content/textbooks/english-senior-pep-selective.md#观察条件与暂定结论) · [九年级物理电功率](../../content/textbooks/physics-junior-pep-nine-2013.md) · [湘教高中地理资源与安全](../../content/textbooks/geography-senior-hunan-resource-security.md) · [苏科初中生物](../../content/textbooks/biology-suke-plants-conservation-and-evolution.md)
 

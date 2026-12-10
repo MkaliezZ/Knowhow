@@ -2,7 +2,7 @@
 
 2013 年审定本的九上包含概率初步。选练时可按平台中的「人教版（旧版）」查到全部 191 个本册在库点。 [旧版分章与索引](math-junior-pep-nine-upper-2013.md)
 
-本册已登记的 254 个知识点对应 256 个选练入口，分布在 130 个印刷页上。学生可以在数学中选择初中、九年级、人教版（2022课标）、九年级上册，再按章或具体页选择基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=937a48c1-de81-4cc6-91b2-617cd859de4b&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记的 260 个知识点对应 263 个选练入口，分布在 133 个印刷页上。学生可以在数学中选择初中、九年级、人教版（2022课标）、九年级上册，再按章或具体页选择基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=937a48c1-de81-4cc6-91b2-617cd859de4b&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 86 页可练习分母取绝对值后的图象，以及直线与双曲线是否相交。第 145 页分别用弦的中垂线恢复格点圆弧，用铁丝总长求改弯后扇形的面积。第 106、126 页的练习区分了有最小正转角的正多边形和没有最小正转角的无标记圆。
 
@@ -42,6 +42,20 @@
 | [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/35.jpg) | 利用首尾配对写出 1+2+…+n 并求可行的行数 | 用逐行多一个的总数量反推行数。 |
 | [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/35.jpg) | 用一个比例参数表示两个底边并核对各面的面积贡献 | 按底面长宽比例和固定高建立表面积方程。 |
 | [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/35.jpg) | 由两段垂直墙的边与一段平行边组成固定围长 | 靠墙只围三边时列面积方程。 |
+
+## 第二十六章的原题选练
+
+第52页的两种调价方向各有自己的销量规律，比较各段利润才能作出定价决定。第54页的球路图要先确定出手和接球位于顶点哪一侧，才能把两处高度换成水平距离。
+
+| 教材原页与栏目 | 基础与迁移任务 |
+| --- | --- |
+| [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/39.jpg) · 习题26.1 · 第1、2题 | 把第二轮变化量接在第一轮的结果上 |
+| [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/39.jpg) · 习题26.1 · 第3题 | 把圆盘与边框按各自面积计价 |
+| [第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/52.jpg) · 习题26.2 · 第9题 | 从作图线段的中垂线写出等距方程 |
+| [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/59.jpg) · 探究1 | 用两段不同的销量规则比较定价 |
+| [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/61.jpg) · 练习 · 第1题 | 按出手侧和接球侧选择水平坐标 |
+| [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/68.jpg) · 复习题26 · 第8题 | 在停车时刻前截取最后一段路程 |
+| [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/69.jpg) · 复习题26 · 第13题 | 由平方偏差和的最小值选择代表值 |
 
 ## 第二十六章 二次函数
 

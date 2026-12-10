@@ -8912,12 +8912,14 @@
       "section": "第四学段 · 数与代数 · 内容要求 3. 函数（3）二次函数① · 印刷第57页",
       "outcome": "分析实际面积等关系，说明两量同时变化时为何会得到二次函数。",
       "topics": [
-        "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule",
-        "math.derive-a-quadratic-model-for-a-uniform-width-border",
-        "math.model-three-sided-enclosures-with-a-wall-and-check-both-layouts",
-        "math.recognize-a-quadratic-function-after-simplifying-the-output-rule",
         "math.build-a-profit-parabola-from-unit-margin-and-linear-demand",
-        "math.derive-two-margin-widths-for-a-centered-similar-inset-from-an-area-ratio"
+        "math.derive-a-quadratic-model-for-a-uniform-width-border",
+        "math.derive-two-margin-widths-for-a-centered-similar-inset-from-an-area-ratio",
+        "math.model-three-sided-enclosures-with-a-wall-and-check-both-layouts",
+        "math.model-two-period-multiplicative-change-with-one-constant-rate",
+        "math.recognize-a-quadratic-function-after-simplifying-the-output-rule",
+        "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule",
+        "math.weight-an-inner-disk-and-its-border-at-different-unit-area-rates"
       ],
       "questions": [
         "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule.q1",
@@ -8936,7 +8938,11 @@
         "math.build-a-profit-parabola-from-unit-margin-and-linear-demand.q3",
         "math.build-a-profit-parabola-from-unit-margin-and-linear-demand.q4",
         "math.derive-two-margin-widths-for-a-centered-similar-inset-from-an-area-ratio.basic",
-        "math.derive-two-margin-widths-for-a-centered-similar-inset-from-an-area-ratio.transfer"
+        "math.derive-two-margin-widths-for-a-centered-similar-inset-from-an-area-ratio.transfer",
+        "math.model-two-period-multiplicative-change-with-one-constant-rate.q1",
+        "math.model-two-period-multiplicative-change-with-one-constant-rate.pep9u-quadratic-original-exercises-p32-transfer",
+        "math.weight-an-inner-disk-and-its-border-at-different-unit-area-rates.pep9u-quadratic-original-exercises-p32-basic",
+        "math.weight-an-inner-disk-and-its-border-at-different-unit-area-rates.pep9u-quadratic-original-exercises-p32-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9015,13 +9021,15 @@
       "section": "第四学段 · 数与代数 · 内容要求 3. 函数（3）二次函数③ · 印刷第57页",
       "outcome": "在可行范围内求二次函数的最大值或最小值以及对应输入，解释它在实际问题中的意义。",
       "topics": [
-        "math.quadratic-vertex",
-        "math.locate-peak-time-and-height-of-a-bounded-trajectory-model",
-        "math.optimize-a-three-sided-enclosure-with-an-additional-width-limit",
-        "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain",
-        "math.compare-nearest-feasible-integers-for-a-quadratic-optimum",
         "math.check-an-idealized-rectangular-load-against-both-sides-of-an-arch",
+        "math.compare-nearest-feasible-integers-for-a-quadratic-optimum",
+        "math.compare-optimal-integer-price-changes-under-different-upward-and-downward-demand-rates",
+        "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain",
+        "math.justify-the-mean-as-the-minimizer-of-squared-distance-to-repeated-observations",
+        "math.locate-peak-time-and-height-of-a-bounded-trajectory-model",
         "math.model-the-area-of-an-rotated-inner-square-from-complementary-offsets",
+        "math.optimize-a-three-sided-enclosure-with-an-additional-width-limit",
+        "math.quadratic-vertex",
         "math.stop-a-quadratic-distance-model-when-the-moving-object-comes-to-rest"
       ],
       "questions": [
@@ -9048,7 +9056,11 @@
         "math.model-the-area-of-an-rotated-inner-square-from-complementary-offsets.q3",
         "math.model-the-area-of-an-rotated-inner-square-from-complementary-offsets.q4",
         "math.stop-a-quadratic-distance-model-when-the-moving-object-comes-to-rest.basic",
-        "math.stop-a-quadratic-distance-model-when-the-moving-object-comes-to-rest.transfer"
+        "math.stop-a-quadratic-distance-model-when-the-moving-object-comes-to-rest.transfer",
+        "math.compare-optimal-integer-price-changes-under-different-upward-and-downward-demand-rates.pep9u-quadratic-original-exercises-p52-basic",
+        "math.compare-optimal-integer-price-changes-under-different-upward-and-downward-demand-rates.pep9u-quadratic-original-exercises-p52-transfer",
+        "math.justify-the-mean-as-the-minimizer-of-squared-distance-to-repeated-observations.pep9u-quadratic-original-exercises-p62-basic",
+        "math.justify-the-mean-as-the-minimizer-of-squared-distance-to-repeated-observations.pep9u-quadratic-original-exercises-p62-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14501,17 +14513,24 @@
       "section": "第四学段 · 数与代数 · 函数 · 二次函数学业要求 · 印刷第60页",
       "outcome": "用图象、顶点和开口结合情境判断二次函数的变化。",
       "topics": [
-        "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule",
-        "math.quadratic-vertex"
+        "math.quadratic-vertex",
+        "math.select-the-two-trajectory-branches-to-recover-horizontal-separation",
+        "math.stop-a-quadratic-distance-model-when-the-moving-object-comes-to-rest",
+        "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule"
       ],
       "questions": [
         "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule.q1",
         "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule.q3",
         "math.quadratic-vertex.q1",
-        "math.quadratic-vertex.q2"
+        "math.quadratic-vertex.q2",
+        "math.select-the-two-trajectory-branches-to-recover-horizontal-separation.pep9u-quadratic-original-exercises-p54-basic",
+        "math.select-the-two-trajectory-branches-to-recover-horizontal-separation.pep9u-quadratic-original-exercises-p54-transfer",
+        "math.stop-a-quadratic-distance-model-when-the-moving-object-comes-to-rest.basic",
+        "math.stop-a-quadratic-distance-model-when-the-moving-object-comes-to-rest.pep9u-quadratic-original-exercises-p61-transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {

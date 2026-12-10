@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,454 个知识点和发展目标，以及 132,809 道诊断题。34,436 条关系包含 29,078 条学科内关系和 5,358 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,420 个在库知识点中，8,418 个已有同页基础题和迁移题。其余八门普通学科另有 963 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,143 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,464 个知识点和发展目标，以及 132,835 道诊断题。34,448 条关系包含 29,087 条学科内关系和 5,361 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,430 个在库知识点中，8,428 个已有同页基础题和迁移题。其余八门普通学科另有 963 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,143 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+九上数学、七下语文和九下化学新增 16 项原页选练。人教九上数学《二次函数》新增 7 项，可练按两段销量规则比较定价、依据球路所在分支选根。统编七下语文新增 6 项，涵盖写作中的印象转变、照片背景和《骆驼祥子》的圈点与读书笔记。人教九下化学新增 3 项，涵盖去除水分后重算组成、用化学式求元素质量分数和比较材料年产量。新增 10 个知识点、26 道题和 12 条关系，其中 3 条跨科。 [九上数学](content/textbooks/math-junior-pep-nine-upper.md) · [七下语文](content/textbooks/chinese-junior-pep-grade7-lower.md) · [九下化学](content/textbooks/chemistry-junior-pep-nine-lower.md)
 
 英语、物理、地理和生物补入 18 项原页选练。人教高中英语选必二增设 2 项，练习区分观察记录中的条件、结果和暂定解释。人教九年级物理《电功率》新增 5 项，湘教高中地理资源与安全单元补入 5 项矿产与临港资料判读。苏科初中生物两册新增 6 项观察图和资料题。四科新增 6 个知识点和 17 道题，补齐 4 处既有册次缺口，新增 7 条同科及 4 条跨科关系。 [高中英语观察记录](content/textbooks/english-senior-pep-selective.md#观察条件与暂定结论) · [九年级物理电功率](content/textbooks/physics-junior-pep-nine-2013.md) · [湘教高中地理资源与安全](content/textbooks/geography-senior-hunan-resource-security.md) · [苏科初中生物](content/textbooks/biology-suke-plants-conservation-and-evolution.md)
 

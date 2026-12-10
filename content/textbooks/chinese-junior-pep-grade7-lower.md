@@ -3,7 +3,7 @@
 本册采用人民教育出版社六三学制、2024 年审定的修订教材，国家中小学智慧教育平台的数字资源于 2026 年 3 月 2 日更新。核对印刷第 1–175 页的课程内容，原页书影的编号为印刷页加 7。第 176 页起是后记、图片说明和出版页。
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6b3ec445-9f7b-430c-a246-fc1903ca38b2&catalogType=tchMaterial&subCatalog=dzjc) · [平台版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/6b3ec445-9f7b-430c-a246-fc1903ca38b2.json) · [审定封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/1.jpg) · [目录一](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/4.jpg) · [目录二](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/5.jpg) · [目录三](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/6.jpg) · [目录四](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/7.jpg) · [人教社修订解读](https://www.pep.com.cn/xw/zt/hd/12/zbtjc/202505/t20250507_1999894.html)
 
-全册共 103 个选练入口，覆盖 25 篇课文、5 个阅读综合实践和 5 次写作、2 项专题学习、科学探究单元、《骆驼祥子》和《钢铁是怎样炼成的》两项整本书阅读，以及 8 首课外古诗。关联义教语文 2025 年修订课标第四学段 33 项要求、32 个知识点和 206 道独立编写的诊断题。
+原编列有 103 个栏目入口，覆盖 25 篇课文、5 个阅读综合实践和 5 次写作、2 项专题学习、科学探究单元、《骆驼祥子》和《钢铁是怎样炼成的》两项整本书阅读，以及 8 首课外古诗。关联义教语文 2025 年修订课标第四学段 33 项要求、32 个知识点和 206 道独立编写的诊断题。
 
 55 个入口的题组用于学习准备。完整的访谈、写作、朗读、视频、读书笔记和科学探究成果按表中的观察项核验。本册新增 14 个知识点及同数的辅助先修关系，其中 10 条跨学科。
 
@@ -152,3 +152,18 @@
 | --- | --- | --- |
 | 我的语文生活一 · 正眼看招牌 | [55／62](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/62.jpg) | 把招牌语料归类并确定下次复查的重点 |
 | 活动探究 · 任务一 阅读与探讨 | [144／151](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/151.jpg) | 先浏览发现主线，再回读需要核实的细节 |
+
+## 第三单元写作与整本书阅读
+
+本册另有 9 项可按印刷页选择的练习。下表列出其中新补的 6 项，原栏目保留原有两题。第86页已有从人物特点选择典型细节的题组。
+
+| 教材栏目 | 印刷页／原图 | 学习任务 |
+| --- | --- | --- |
+| 写作 · 抓住细节 | [87／94](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/94.jpg) | 用改变印象的具体事件组织记人片段 |
+| 写作 · 抓住细节 | [88／95](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/95.jpg) | 结合拍摄背景把一张照片写成记事片段 |
+| 整本书阅读 · 骆驼祥子的圈点、批注和笔记 | [89／96](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/96.jpg) | 把署名书评与导读概述的情节分开转述 |
+| 整本书阅读 · 骆驼祥子的圈点、批注和笔记 | [90／97](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/97.jpg) | 用固定圈点符号找回疑问和重点 |
+| 整本书阅读 · 骆驼祥子的圈点、批注和笔记 | [91／98](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/98.jpg) | 区分概括作品要点的提要与记录自己看法的心得 |
+| 整本书阅读 · 骆驼祥子的圈点、批注和笔记 | [91／98](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/98.jpg) | 把对祥子的揣测写成可以回查原句的问题 |
+
+写作课可请学生交两份材料：一段能读出人物印象为何改变的作文，以及一张能说明拍摄背景的照片配文。整本书阅读可查学生在实书上使用的标记、指出原句的疑问批注，以及针对同一章节分别写的提要和心得。纸面选练用于准备这些作品。

@@ -2252,6 +2252,36 @@
             "chemistry.compute-an-element-mass-fraction-from-formula-mass-and-check-label-denominators.q1",
             "chemistry.compute-an-element-mass-fraction-from-formula-mass-and-check-label-denominators.q3"
           ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第十一单元 化学与社会",
+          "chapter": "课题1 化学与人体健康 · 第102页 · 用化学式中整份物质作为元素占比的分母",
+          "reference": "https://jks-ai.bdfz.net/pdf/1998204c-f017-4f49-9000-0ba0b93d2a4d#page=107",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "location": "印刷第 102 页（PDF 第 107 页）。印刷第102页第4题从化学式辨认元素并求质量分数。配题沿用其他化合物的例子，核对目标元素总相对质量和整个化合物的质量。",
+          "diagnostic_questions": [
+            "chemistry.compute-an-element-mass-fraction-from-formula-mass-and-check-label-denominators.q1",
+            "chemistry.compute-an-element-mass-fraction-from-formula-mass-and-check-label-denominators.q4"
+          ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第十一单元 化学与社会",
+          "chapter": "课题1 化学与人体健康",
+          "reference": "https://jks-ai.bdfz.net/pdf/1998204c-f017-4f49-9000-0ba0b93d2a4d#page=107",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "location": "印刷第 102 页（PDF 第 107 页）。印刷第102页第4题从化学式辨认元素并求质量分数。配题沿用其他化合物的例子，核对目标元素总相对质量和整个化合物的质量。",
+          "diagnostic_questions": [
+            "chemistry.compute-an-element-mass-fraction-from-formula-mass-and-check-label-denominators.q1",
+            "chemistry.compute-an-element-mass-fraction-from-formula-mass-and-check-label-denominators.q4"
+          ]
         }
       ]
     },
@@ -26153,6 +26183,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "chemistry.rebase-element-mass-fraction-after-accounting-for-water",
+      "title": "扣除水分后重新计算剩余部分的元素质量分数",
+      "goal": "给出样本整体质量、含水量和元素组成时，能扣除水中的目标元素质量，再用去水后的样本作为分母。",
+      "explanation": "整体组成图和去水后的组成图使用不同的总质量。移除的水含有氧和氢，剩余部分中氧的实际质量和作为分母的样本总质量都需要重新核算。",
+      "subject": "化学",
+      "grade": 9,
+      "band": "初中",
+      "source": "moe-chemistry-2025",
+      "unit": "第十一单元 化学与社会",
+      "section": "课题1 化学与人体健康",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第十一单元 化学与社会",
+          "chapter": "课题1 化学与人体健康 · 第94页 · 扣除水分再比较其余部分的元素含量",
+          "reference": "https://jks-ai.bdfz.net/pdf/1998204c-f017-4f49-9000-0ba0b93d2a4d#page=99",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "location": "印刷第 94 页（PDF 第 99 页）。图11-1与图旁问题先给整体元素组成，再问扣除水分后的元素含量。题组另给一份模拟组成表，分别核算扣除的元素质量和新的总质量。",
+          "diagnostic_questions": [
+            "chemistry.rebase-element-mass-fraction-after-accounting-for-water.r83-pep9l-p94-basic",
+            "chemistry.rebase-element-mass-fraction-after-accounting-for-water.r83-pep9l-p94-transfer"
+          ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第十一单元 化学与社会",
+          "chapter": "课题1 化学与人体健康",
+          "reference": "https://jks-ai.bdfz.net/pdf/1998204c-f017-4f49-9000-0ba0b93d2a4d#page=99",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "location": "印刷第 94 页（PDF 第 99 页）。图11-1与图旁问题先给整体元素组成，再问扣除水分后的元素含量。题组另给一份模拟组成表，分别核算扣除的元素质量和新的总质量。",
+          "diagnostic_questions": [
+            "chemistry.rebase-element-mass-fraction-after-accounting-for-water.r83-pep9l-p94-basic",
+            "chemistry.rebase-element-mass-fraction-after-accounting-for-water.r83-pep9l-p94-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry.compare-annual-material-output-with-a-matched-production-basis",
+      "title": "按相同年度和产出质量比较天然材料与合成材料的供应",
+      "goal": "能解释每年产量比较采用的时段、质量单位和原料范围，并说明等量供应的证据可以支持的判断。",
+      "explanation": "对齐年度和质量单位后才能比较产量。等质量的不同材料仍需要额外的性能和用途资料，才能判断能否在指定场景互换。",
+      "subject": "化学",
+      "grade": 9,
+      "band": "初中",
+      "source": "moe-chemistry-2025",
+      "unit": "第十一单元 化学与社会",
+      "section": "课题2 化学与可持续发展",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第十一单元 化学与社会",
+          "chapter": "课题2 化学与可持续发展 · 第106页 · 统一年度产量口径再比较材料供应",
+          "reference": "https://jks-ai.bdfz.net/pdf/1998204c-f017-4f49-9000-0ba0b93d2a4d#page=111",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "location": "印刷第 106 页（PDF 第 111 页）。图11-12用年度产量对照工厂产出与不同来源的纤维或橡胶。练习按同一时段换算题给产量，并用图中提供的信息限定比较结论。",
+          "diagnostic_questions": [
+            "chemistry.compare-annual-material-output-with-a-matched-production-basis.r83-pep9l-p106-basic",
+            "chemistry.compare-annual-material-output-with-a-matched-production-basis.r83-pep9l-p106-transfer"
+          ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第十一单元 化学与社会",
+          "chapter": "课题2 化学与可持续发展",
+          "reference": "https://jks-ai.bdfz.net/pdf/1998204c-f017-4f49-9000-0ba0b93d2a4d#page=111",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "location": "印刷第 106 页（PDF 第 111 页）。图11-12用年度产量对照工厂产出与不同来源的纤维或橡胶。练习按同一时段换算题给产量，并用图中提供的信息限定比较结论。",
+          "diagnostic_questions": [
+            "chemistry.compare-annual-material-output-with-a-matched-production-basis.r83-pep9l-p106-basic",
+            "chemistry.compare-annual-material-output-with-a-matched-production-basis.r83-pep9l-p106-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -30655,6 +30775,24 @@
       "unlocks": "chemistry.assess-a-chemistry-models-extrapolation-by-checking-validation-domain-and-independent-predictions",
       "strength": "helpful",
       "reason": "在水样仿真题中先检查未知信号是否落在已验证的校准段，再把同一判断用于比较其他介质的模型预测与独立记录。"
+    },
+    {
+      "prerequisite": "chemistry.compute-an-element-mass-fraction-from-formula-mass-and-check-label-denominators",
+      "unlocks": "chemistry.rebase-element-mass-fraction-after-accounting-for-water",
+      "strength": "helpful",
+      "reason": "先从已知物质组成求出水中氧的质量，再把移走的氧和水分别从分子、分母扣除，得到剩余部分的比例。"
+    },
+    {
+      "prerequisite": "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
+      "unlocks": "chemistry.compare-annual-material-output-with-a-matched-production-basis",
+      "strength": "helpful",
+      "reason": "先将给定产量按同一时间和规模化成单位量，再换算需要比较的年度材料产量。"
+    },
+    {
+      "prerequisite": "chemistry.link-polymer-structure-and-origin-to-relevant-material-tests",
+      "unlocks": "chemistry.compare-annual-material-output-with-a-matched-production-basis",
+      "strength": "helpful",
+      "reason": "先依据给定性能区分材料的实际用途，再用相同年度的产量评价不同来源可供应多少。"
     }
   ],
   "questions": [
@@ -59997,6 +60135,60 @@
       "correct": 1,
       "hint": "同时看恢复结果和链长度分布。",
       "feedback": "甲的性能随条件恢复，结构记录没有明显变化。乙的平均链长下降，恢复条件后性能差异还在，两类证据共同支持链降解。"
+    },
+    {
+      "id": "chemistry.rebase-element-mass-fraction-after-accounting-for-water.r83-pep9l-p94-basic",
+      "topic": "chemistry.rebase-element-mass-fraction-after-accounting-for-water",
+      "type": "number",
+      "prompt": "一份组成模型的样本总质量为90克，含水54克，总氧元素质量为57克。题设水中氧的质量分数为九分之八。扣除水后，剩余部分中氧的质量百分数是多少？填百分号前的数值。",
+      "value": 25,
+      "unit": "%",
+      "tolerance": 1e-06,
+      "hint": "先从总氧质量扣除水中的氧，再用扣除水后的总质量作分母。",
+      "feedback": "水中氧的质量为48克，剩余部分中氧为9克，总质量为36克。9除以36是25%。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.rebase-element-mass-fraction-after-accounting-for-water.r83-pep9l-p94-transfer",
+      "topic": "chemistry.rebase-element-mass-fraction-after-accounting-for-water",
+      "type": "choice",
+      "prompt": "样本总质量60克，水36克。整份样本含氧38克、碳9克、氮5克。按题设，水中的氧占水质量的九分之八，碳和氮都留在去水部分。去水后，仅在氧、碳、氮中，哪一种占剩余部分的比例最大？",
+      "options": [
+        "氧",
+        "碳",
+        "氮"
+      ],
+      "correct": 1,
+      "hint": "三个元素的剩余比例使用同一分母。水分移除时也移走一部分氧。",
+      "feedback": "扣除水中的32克氧后还剩6克氧。碳为9克，氮为5克。剩余部分的总质量相同，因此碳在三者中的占比最大。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.compare-annual-material-output-with-a-matched-production-basis.r83-pep9l-p106-basic",
+      "topic": "chemistry.compare-annual-material-output-with-a-matched-production-basis",
+      "type": "number",
+      "prompt": "一张课堂比较表写明，同一生长季里，12公顷试验田产出18吨原料。按题设各块地的单位面积产量相同，比较30吨同类原料时，应对应多少公顷试验田？",
+      "value": 20,
+      "unit": "公顷",
+      "tolerance": 1e-06,
+      "hint": "先算题设试验田每公顷的同期产量，再把目标产量换成面积。",
+      "feedback": "18除以12得到每公顷1.5吨。30除以1.5等于20公顷。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.compare-annual-material-output-with-a-matched-production-basis.r83-pep9l-p106-transfer",
+      "topic": "chemistry.compare-annual-material-output-with-a-matched-production-basis",
+      "type": "choice",
+      "prompt": "展板把某工厂的合成纤维年产量与棉田一年收获的纤维质量并列，两项吨数接近。依据这张表，可以写哪一条？",
+      "options": [
+        "两种材料的生产过程耗能相同。",
+        "两个来源的年度产出质量接近，选材时仍需材料性能。",
+        "两种材料在所有织物中都可互换。"
+      ],
+      "correct": 1,
+      "hint": "看表中对齐的两个量，再核查它是否提供耗能或材料性能。",
+      "feedback": "给定表只对齐年度产量和计量单位。是否适合替换还需要耐磨、弹性等与用途有关的资料。",
+      "transfer": true
     }
   ]
 }
