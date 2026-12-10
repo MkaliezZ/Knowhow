@@ -1,5 +1,7 @@
 # 复制给 Windows Codex
 
+高中物理必修第二册的 26 个索引词都能从首次出现页选练。二年级科学新增 20 项原页活动，体育与健康新增 18 项。七年级信息科技《互联网应用与创新》的 30 课现有 32 个原页题组，可以按原课名或具体任务进入。 [物理术语索引](../../content/textbooks/physics-senior-pep-index.md) · [二年级科学](../../content/standards/science.md) · [二年级体育](../../content/textbooks/physical-education-five-four.md) · [七年级信息科技](../../content/textbooks/information-technology-grade7-guide.md)
+
 小学科学新增 6 项一年级教材活动，含水流向低处和空气推动轻物的观察。高中生物新增两项公开检验资料阅读，分别核对目标信号与内部对照、阳性计数与背景。 [一年级科学原页](../../content/standards/science.md) · [高中生物原始报告](../../content/standards/biology.md)
 
 外研版小学英语四下、五下补齐此前缺的七个原页。高中物理必修第一册的 53 个索引词均可从首次出现页选练。九册小学音乐核过的 193 个原登记中，180 个直接配题，12 个定位到相应续页，另有一处保留作历史背景。高中生物增加两项成品检验报告判读。 [英语四下](../../content/textbooks/english-primary-fltrp-grade4-lower.md) · [英语五下](../../content/textbooks/english-primary-fltrp-grade5-lower.md) · [物理术语逐页索引](../../content/textbooks/physics-senior-pep-index.md) · [音乐九册导读](../../content/textbooks/arts-primary-pep-music.md) · [生物成品记录](../../content/standards/biology.md)
@@ -44,7 +46,7 @@
 
 更新逐科统计后，在仓库根目录运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`。它核对 23 个领域的总表、优先九科与其他八科的原页题组，以及语数英各学段的知识点、诊断题和直接关联课标的点数。
 
-九门优先学科登记 8,102 个知识点，其中 8,090 个可从同一原页完成基础题和迁移题。余下 12 个都在高中生物。其余八门普通学科还有 1,666 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,103 个知识点，其中 8,091 个可从同一原页完成基础题和迁移题。余下 12 个都在高中生物。其余八门普通学科还有 1,619 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
 《中外历史纲要（下）》的四个历史材料题组已分别核对教材背景和补充史料。罗塞塔石碑题可从铭文使用的文字和法令年代入手，罗马公民权题可对读敕令与纸草残本的年代，工人状况题可查恩格斯如何结合文献与走访，战后流离失所者题可用档案目录分开登记、迁居和返乡三类证据。四项已接入对应原页。 [大英博物馆展览指南](https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=23) · [吉森大学纸草收藏](https://www.uni-giessen.de/ub/de/ueber-uns/sam/papyri-ostraka-keilschrifttafeln/papyri) · [恩格斯致英国工人](https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch00.htm) · [阿罗尔森档案 DE ITS 3](https://collections.arolsen-archives.org/en/archive/3)
 

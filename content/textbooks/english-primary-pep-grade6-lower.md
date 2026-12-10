@@ -1,6 +1,6 @@
 # 人教版 PEP 小学英语六年级下册公开书影对照
 
-人民教育出版社、课程教材研究所编著。封面标记 2024 年审定，目录确认四个教学单元和总复习。公开书影可核对第一单元第 2–7 页，当前国家平台目录中检得的人教版六下为旧版。本册题目依据 2025 年修订义教英语课标设计，题干、情境和配音均由 Knowhow 独立编写。
+人民教育出版社、课程教材研究所编著。封面标记 2024 年审定，目录确认四个教学单元和总复习。公开书影可核对第一单元第 2–7 页。2026 年 12 月 9 日复查国家平台目录版本 493379552 的四份清单，按人教版（吴欣主编）、小学英语、六年级下册筛得一册，封面标记为 2013 年审定。新版第 8–13 页仍待取得可核对的书影。本册题目依据 2025 年修订义教英语课标设计，题干、情境和配音均由 Knowhow 独立编写。
 [新版封面](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252319780.webp) · [新版目录](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252335073.webp) · [公开书影](https://www.yeyulingfeng.com/a/1392731.html) · [国家平台目录版本清单](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json) · [国家平台旧版条目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1417c7bc-52d9-4c4d-92fd-796a92a6d275&catalogType=tchMaterial&subCatalog=dzjc)
 
 在学习页筛选「英语」「小学」「六年级」「人教版 PEP（三年级起点·新教材）」「六年级下册」，再选「Unit 1 Happy together」或具体栏目。本页共列 32 处入口，关联 20 个知识点、64 道唯一诊断题和 18 段录音。学生可在单元筛选中选择「Unit 1 Happy together · 配套项目」，逐项练习人物介绍、海报展示和反馈。 [录音文本](../audio/AUDIO-SOURCES.md#人教版-pep-六年级下册诊断录音)

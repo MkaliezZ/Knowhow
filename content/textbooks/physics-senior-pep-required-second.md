@@ -1,6 +1,6 @@
 # 人教版（2017课标）《物理必修第二册》逐页选练
 
-本册当前共有 71 个知识点、75 个原页题组，使用 146 道不同的诊断题。册末新增的 2 个题组见文末。
+本册共有 73 个知识点、86 个原页题组，使用 164 道不同的诊断题。26 个索引术语合用 21 个首见页活动和 40 道题。第 10 页可检验小球是否水平离轨，第 52 页可用两组测量核对同一个引力常量。 [按术语打开书页和题目](physics-senior-pep-index.md#必修第二册)
 
 选择物理、高中、高一和本册后，可按章节或题组名称进入练习。前期登记的 69 个知识点都有本册基础题与迁移题，合计 73 条题组记录，分布在 50 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=55baa3cc-156f-4358-8e28-bfa21a864450&catalogType=tchMaterial&subCatalog=dzjc)
 

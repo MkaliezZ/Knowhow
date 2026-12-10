@@ -8,6 +8,8 @@
 
 **读表：**「主活动」指已找到对应主要环节的基础与迁移题；「部分」指已有子目标或通用方法证据，还缺专用题。`知识点ID.题号后缀` 为完整题号；按原题号可以核查相应题目。实作列写应留存的作品、读数或观察记录，待学生实际完成后核验。
 
+同年级的其他版本还可以练习材料比较、模型拼接和植物记录，各活动使用的教材与页码见独立导读。[二年级多版本原页导读](science-primary-grade2-page-practice.md)
+
 ## 第一单元 了解天气
 
 [单元首页（第 1 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3908f76e-f017-4002-b675-3007005d3b9a&catalogType=tchMaterial&subCatalog=dzjc&page=6) · [单元回顾（第 13–15 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3908f76e-f017-4002-b675-3007005d3b9a&catalogType=tchMaterial&subCatalog=dzjc&page=18)。用第 1–3 课的天气现象、天气影响和自然日记题复习；提交一周天气记录、天气影响配对表和连续自然日记。

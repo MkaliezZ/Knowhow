@@ -2,17 +2,17 @@
 
 六册人教版高中物理教材（2017 年版课标）各有一页按音序分栏的术语索引，共 267 条。下表“首见页”沿用原书索引标注，点击页码可直接阅读正文。六份 PDF 的文件页序均为印刷页加 5。正文中的括注提供了 265 条英文。另外两条在表中注明原文情况。
 
-206 条词条已核实对应同册学习目标。144 条在首见页已有定向基础题和迁移题，另 62 条可按同册知识点学习，尚待为首见页配题。其余 61 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
+210 条词条已核实对应同册学习目标。157 条在首见页已有定向基础题和迁移题，另 53 条可按同册知识点学习，尚待为首见页配题。其余 57 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
 
 | 册次 | 原书索引印刷页 | 词条 | 已核同册知识目标 | 首见页已有该点题组 | 已有目标待补首见页题组 | 待确认同册目标 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 必修第一册 | [第 125 页](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=130) | 53 | 53 | 53 | 0 | 0 |
-| 必修第二册 | [第 106 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111) | 26 | 22 | 13 | 9 | 4 |
+| 必修第二册 | [第 106 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111) | 26 | 26 | 26 | 0 | 0 |
 | 必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) | 51 | 35 | 22 | 13 | 16 |
 | 选择性必修第一册 | [第 121 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126) | 49 | 45 | 23 | 22 | 4 |
 | 选择性必修第二册 | [第 115 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=120) | 28 | 21 | 15 | 6 | 7 |
 | 选择性必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141) | 60 | 30 | 18 | 12 | 30 |
-| **合计** |  | **267** | **206** | **144** | **62** | **61** |
+| **合计** |  | **267** | **210** | **157** | **53** | **57** |
 
 短词按原书单列的词形核对。必修第二册列“功率”。必修第三册把“电势能”“电势”“电势差”分别指向第 28、29、31 页。选择性必修第一册分别列“光导纤维”“偏振光”和“激光”。表中保留各自的完整词形。 [必修第二册索引](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111) · [必修第三册索引](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) · [选择性必修第一册索引](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126)
 
@@ -700,34 +700,395 @@
 
 索引印刷第 106 页，PDF 第 111 页。 [国家平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=55baa3cc-156f-4358-8e28-bfa21a864450&catalogType=tchMaterial&subCatalog=dzjc) · [本册原书索引](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111)
 
+本册 26 个术语对应 21 个首见页活动。第 23 页用短时间内的弧长求线速率，第 24 页用相应的转角求角速度。两个页码可分别打开原书，题目也可以单独打开。
+
 | 术语 | 正文外文 | 首见页 | 同册对应学习目标 | 首见页定向题 |
 | --- | --- | ---: | --- | --- |
-| 第二宇宙速度 | second cosmic velocity | [第 60 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=65) | 区分近地环绕速度、脱离地球和脱离太阳引力束缚 | 基础＋迁移 |
-| 第三宇宙速度 | third cosmic velocity | [第 60 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=65) | 区分近地环绕速度、脱离地球和脱离太阳引力束缚 | 基础＋迁移 |
-| 第一宇宙速度 | first cosmic velocity | [第 60 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=65) | 区分近地环绕速度、脱离地球和脱离太阳引力束缚 | 基础＋迁移 |
-| 动能 | kinetic energy | [第 85 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=90) | 用同一参考系的速率平方和质量比较动能 | 基础＋迁移 |
-| 动能定理 | theorem of kinetic energy | [第 85 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=90) | 用合力的总功解释动能变化 | 本页未见该点题组 |
-| 功率 | power | [第 76 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=81) | 由力与瞬时速度投影判断瞬时功率 | 本页未见该点题组 |
-| 机械能 | mechanical energy | [第 90 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=95) | 先选能量系统和两端状态，再写机械能守恒式 | 基础＋迁移 |
-| 机械能守恒定律 | law of conservation of mechanical energy | [第 92 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=97) | 先选能量系统和两端状态，再写机械能守恒式 | 本页未见该点题组 |
-| 角速度 | angular velocity | [第 24 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=29) | 统一转数、周期、角速度与线速度的计量 | 本页未见该点题组 |
-| 抛体运动 | projectile motion | [第 10 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=15) | 待确认同册目标 | — |
-| 抛物线 | parabola | [第 16 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=21) | 用下落量对水平距离平方的图推平抛初速 | 基础＋迁移 |
-| 平抛运动 | 本页仅为上位词“抛体运动”标注英文 projectile motion | [第 10 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=15) | 区分平抛的瞬时速度方向与从出发点量起的位移方向 | 本页未见该点题组 |
-| 切线 | tangent | [第 3 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=8) | 用空间轨迹的切线及经过顺序判断瞬时速度方向 | 基础＋迁移 |
-| 曲线运动 | curvilinear motion | [第 1 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=6) | 待确认同册目标 | — |
-| 弹性势能 | elastic potential energy | [第 82 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=87) | 用可恢复形变解释弹性势能的储存与释放 | 基础＋迁移 |
-| 万有引力定律 | law of universal gravitation | [第 52 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=57) | 用中心距的平方反比比较引力 | 基础＋迁移 |
-| 线速度 | linear velocity | [第 23 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=28) | 统一转数、周期、角速度与线速度的计量 | 本页未见该点题组 |
-| 向心加速度 | centripetal acceleration | [第 31 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=36) | 识别匀速圆周运动的向心加速度 | 本页未见该点题组 |
-| 向心力 | centripetal force | [第 27 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=32) | 在受力图上找谁提供径向合力 | 基础＋迁移 |
-| 引力常量 | gravitational constant | [第 52 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=57) | 待确认同册目标 | — |
-| 圆周运动 | circular motion | [第 22 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=27) | 待确认同册目标 | — |
-| 匀速圆周运动 | uniform circular motion | [第 24 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=29) | 识别匀速圆周运动的向心加速度 | 本页未见该点题组 |
-| 运动的分解 | resolution of motion | [第 8 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=13) | 在同一时间原点上合成两个方向的位置与速度 | 基础＋迁移 |
-| 运动的合成 | composition of motions | [第 8 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=13) | 在同一时间原点上合成两个方向的位置与速度 | 基础＋迁移 |
-| 重力势能 | gravitational potential energy | [第 80 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=85) | 先统一高度基准，再比较质量和高度改变的重力势能 | 本页未见该点题组 |
-| 周期 | period | [第 25 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=30) | 统一转数、周期、角速度与线速度的计量 | 基础＋迁移 |
+| 第二宇宙速度 | second cosmic velocity | [第 60 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=65) | 区分近地环绕速度、脱离地球和脱离太阳引力束缚 | [基础](#b2-q-96852cc38) · [迁移](#b2-q-a34176c4f) |
+| 第三宇宙速度 | third cosmic velocity | [第 60 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=65) | 区分近地环绕速度、脱离地球和脱离太阳引力束缚 | [基础](#b2-q-96852cc38) · [迁移](#b2-q-a34176c4f) |
+| 第一宇宙速度 | first cosmic velocity | [第 60 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=65) | 区分近地环绕速度、脱离地球和脱离太阳引力束缚 | [基础](#b2-q-96852cc38) · [迁移](#b2-q-a34176c4f) |
+| 动能 | kinetic energy | [第 85 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=90) | 用同一参考系的速率平方和质量比较动能 | [基础](#b2-q-bfaa56f2e) · [迁移](#b2-q-df4f47020) |
+| 动能定理 | theorem of kinetic energy | [第 85 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=90) | 用各力作功的代数和求动能改变量 | [基础](#b2-q-58090eaaf) · [迁移](#b2-q-61ca26431) |
+| 功率 | power | [第 76 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=81) | 用功和相应时间比较平均功率 | [基础](#b2-q-4ffa64922) · [迁移](#b2-q-66e4da419) |
+| 机械能 | mechanical energy | [第 90 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=95) | 先选能量系统和两端状态，再写机械能守恒式 | [基础](#b2-q-9c71cdc5b) · [迁移](#b2-q-a3dcb59d5) |
+| 机械能守恒定律 | law of conservation of mechanical energy | [第 92 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=97) | 审核摆动过程能否只记动能与势能的转化 | [基础](#b2-q-9c71cdc5b) · [迁移](#b2-q-d956816ac) |
+| 角速度 | angular velocity | [第 24 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=29) | 由单位时间转角检验圆周运动是否匀速 | [基础](#b2-q-3f0248de5) · [迁移](#b2-q-3104314b4) |
+| 抛体运动 | projectile motion | [第 10 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=15) | 判别平抛实验的起始条件并核对离轨方向 | [基础](#b2-q-450d9c0d7) · [迁移](#b2-q-4ef5316fb) |
+| 抛物线 | parabola | [第 16 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=21) | 用下落量对水平距离平方的图推平抛初速 | [基础](#b2-q-2d98be38b) · [迁移](#b2-q-dc7b138c5) |
+| 平抛运动 | 本页仅为上位词“抛体运动”标注英文 projectile motion | [第 10 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=15) | 判别平抛实验的起始条件并核对离轨方向 | [基础](#b2-q-450d9c0d7) · [迁移](#b2-q-4ef5316fb) |
+| 切线 | tangent | [第 3 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=8) | 用空间轨迹的切线及经过顺序判断瞬时速度方向 | [基础](#b2-q-403397532) · [迁移](#b2-q-fa898d377) |
+| 曲线运动 | curvilinear motion | [第 1 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=6) | 沿连续轨迹区分直线运动与曲线运动 | [基础](#b2-q-7fc878c59) · [迁移](#b2-q-f7a15c91e) |
+| 弹性势能 | elastic potential energy | [第 82 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=87) | 用可恢复形变解释弹性势能的储存与释放 | [基础](#b2-q-b81f523f8) · [迁移](#b2-q-a97f075ce) |
+| 万有引力定律 | law of universal gravitation | [第 52 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=57) | 用中心距的平方反比比较引力 | [基础](#b2-q-862859d87) · [迁移](#b2-q-b3f92d828) |
+| 线速度 | linear velocity | [第 23 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=28) | 由短圆弧及其经过方向确定线速度 | [基础](#b2-q-403397532) · [迁移](#b2-q-06fc75842) |
+| 向心加速度 | centripetal acceleration | [第 31 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=36) | 在圆周上不同位置标出向心加速度 | [基础](#b2-q-1838bdc14) · [迁移](#b2-q-025e4787f) |
+| 向心力 | centripetal force | [第 27 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=32) | 在受力图上找谁提供径向合力 | [基础](#b2-q-e34479665) · [迁移](#b2-q-ea23f99c1) |
+| 引力常量 | gravitational constant | [第 52 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=57) | 用两物体质量、中心距和引力校核同一个G | [基础](#b2-q-ef38ac219) · [迁移](#b2-q-c8b9b0e75) |
+| 圆周运动 | circular motion | [第 22 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=27) | 检查一段轨迹是否沿固定圆心的圆弧 | [基础](#b2-q-50a2be0e5) · [迁移](#b2-q-163ec9fbf) |
+| 匀速圆周运动 | uniform circular motion | [第 24 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=29) | 由单位时间转角检验圆周运动是否匀速 | [基础](#b2-q-3f0248de5) · [迁移](#b2-q-3104314b4) |
+| 运动的分解 | resolution of motion | [第 8 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=13) | 在同一时间原点上合成两个方向的位置与速度 | [基础](#b2-q-e7ce52983) · [迁移](#b2-q-56d79aadd) |
+| 运动的合成 | composition of motions | [第 8 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=13) | 在同一时间原点上合成两个方向的位置与速度 | [基础](#b2-q-e7ce52983) · [迁移](#b2-q-56d79aadd) |
+| 重力势能 | gravitational potential energy | [第 80 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=85) | 在同一高度基准下判断重力势能的增减 | [基础](#b2-q-1cee40cf5) · [迁移](#b2-q-3ca4be0be) |
+| 周期 | period | [第 25 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=30) | 统一转数、周期、角速度与线速度的计量 | [基础](#b2-q-e5678791d) · [迁移](#b2-q-93dad7ef7) |
+
+### 必修第二册题目
+
+以下 40 道题按首见页排序，点击题目可查看选项、答案和题库编号。
+
+<a id="b2-q-7fc878c59"></a>
+<details>
+<summary>第 1 页 · 基础 · 从看台拍摄篮球和升降指示灯。哪一段记录能直接判断被跟踪的点做曲线运动？</summary>
+
+<p>A. 指示灯沿一条竖直直线移动时灯光渐亮<br>B. 篮球中心留下连续的弯弧轨迹<br>C. 指示灯在同一条直线上先加快再减慢</p>
+<p>答案 B。篮球中心经过的空间位置沿弯弧排列。亮度和速率的变化本身不能说明路径弯曲。</p>
+<p>题号 <code>physics.classify-a-motion-by-its-observed-spatial-path-and-a-fixed-circle-center.index-b2-1-b8140-basic</code></p>
+</details>
+
+<a id="b2-q-f7a15c91e"></a>
+<details>
+<summary>第 1 页 · 迁移 · 在同一固定相机画面里，两辆模型车都先后通过标记A、B。有人只根据这两个标记判断两车都沿直线运动。补上哪项记录能直接推翻这个判断？</summary>
+
+<p>A. 两车从A到B用的时间不同<br>B. 其中一车在A、B之间沿一条平滑弯道行进，连续经过偏离直线AB的点<br>C. 其中一车离开A时灯光更亮</p>
+<p>答案 B。同样的起点和终点可以有不同路径。连续的中间位置记录直接显示这辆车经过了弯道。</p>
+<p>题号 <code>physics.classify-a-motion-by-its-observed-spatial-path-and-a-fixed-circle-center.index-b2-1-b8140-transfer</code></p>
+</details>
+
+<a id="b2-q-403397532"></a>
+<details>
+<summary>第 3、23 页 · 基础 · 平面轨迹某点的切线为水平。标记显示物体在该点附近从右向左通过。瞬时速度方向是什么？</summary>
+
+<p>A. 沿切线向右<br>B. 沿切线向左<br>C. 从该点指向坐标原点</p>
+<p>答案 B。同一水平切线有两个方向。由右向左经过时速度向左。</p>
+<p>题号 <code>physics.read-instantaneous-velocity-from-a-spatial-trajectory-tangent.q1</code></p>
+</details>
+
+<a id="b2-q-fa898d377"></a>
+<details>
+<summary>第 3 页 · 迁移 · 位置 A 到相隔很远的轨迹点 C 的连线向东北，A 附近的切线却近水平向东。问 A 的瞬时速度方向，应依据什么？</summary>
+
+<p>A. 用 A 到 C 的远距离连线替代局部方向<br>B. 用两点到原点的距离平均<br>C. A 附近切线并结合经过方向</p>
+<p>答案 C。局部方向由 A 处切线决定，远处割线描述较长一段的位移。</p>
+<p>题号 <code>physics.read-instantaneous-velocity-from-a-spatial-trajectory-tangent.q3</code></p>
+</details>
+
+<a id="b2-q-e7ce52983"></a>
+<details>
+<summary>第 8 页 · 基础 · 某跟踪数据在 1 s 时 x＝3 m，y＝2 m；2 s 时 x＝6 m，y＝5 m。可报告 1 s 的位置是哪组？</summary>
+
+<p>A. （3, 2）m<br>B. （3, 5）m<br>C. （6, 2）m</p>
+<p>答案 A。在 t＝1 s 读两轴分量，后时刻的 y 不能和早一刻 x 拼在一起。</p>
+<p>题号 <code>physics.combine-x-and-y-motion-using-the-same-time-origin-and-shared-event.q1</code></p>
+</details>
+
+<a id="b2-q-56d79aadd"></a>
+<details>
+<summary>第 8 页 · 迁移 · 两台相机同步误差未知。一份表用自己第一个采样点作为零，另一份用发射信号作为零。直接逐行合成有何风险？</summary>
+
+<p>A. 只会让全部物理距离按同一倍率缩小<br>B. 把不同时刻的投影拼成不存在的位置或速度<br>C. 不会影响轨迹，只要两表长度一样</p>
+<p>答案 B。两时标可能存在偏移。应先找到共同触发或标记，恢复同一时间后再配对。</p>
+<p>题号 <code>physics.combine-x-and-y-motion-using-the-same-time-origin-and-shared-event.q3</code></p>
+</details>
+
+<a id="b2-q-450d9c0d7"></a>
+<details>
+<summary>第 10 页 · 基础 · 要拍摄一段可按理想平抛处理的小球影像。哪一项同时给出了初速度与离轨后的受力条件？</summary>
+
+<p>A. 小球水平离开桌边，离开后可忽略空气阻力，只受重力<br>B. 小球斜向上离开桌边，之后只受重力<br>C. 小球水平离开桌边，之后还有推杆一直抵着它</p>
+<p>答案 A。只受重力的斜抛也属于抛体运动，而平抛还要求初速度水平。推杆持续作用会改变受力条件。</p>
+<p>题号 <code>physics.verify-horizontal-and-vertical-components-with-a-synchronized-drop-control.index-b2-10-24317-basic</code></p>
+</details>
+
+<a id="b2-q-4ef5316fb"></a>
+<details>
+<summary>第 10 页 · 迁移 · 滑道出口微微向上，组员只凭纸面图像宣称初始竖直速度为零。怎样复核？</summary>
+
+<p>A. 只在地面画一个圆再复测终点<br>B. 将摄像机横向旋转就自动证实初始条件<br>C. 核对出口方向，并分析刚离轨的相邻帧竖直变化</p>
+<p>答案 C。出口微仰可能给初速竖直分量。可检查轨道水平并用离轨数据验证。</p>
+<p>题号 <code>physics.verify-horizontal-and-vertical-components-with-a-synchronized-drop-control.q4</code></p>
+</details>
+
+<a id="b2-q-2d98be38b"></a>
+<details>
+<summary>第 16 页 · 基础 · 水平离轨后理想平抛，拟合 y 对 x² 的斜率为 1.25 m⁻¹，取 g＝10 m/s²。水平初速是多少米每秒？</summary>
+
+<p>答案 2 米每秒。v₀²＝10÷(2×1.25)＝4 (m/s)²，初速大小为 2 m/s。</p>
+<p>题号 <code>physics.infer-horizontal-launch-speed-by-fitting-vertical-drop-against-horizontal-distance-squared.q1</code></p>
+</details>
+
+<a id="b2-q-dc7b138c5"></a>
+<details>
+<summary>第 16 页 · 迁移 · 绘图用了落点的地面高度作纵坐标零点，而未用离轨处。仍认为轨迹应过图的坐标原点，哪项须检查？</summary>
+
+<p>A. 每个点是否标了一样的颜色<br>B. 只查仪器有没有自动连接折线<br>C. 纵轴是否记录从抛出点开始的向下位移</p>
+<p>答案 C。出发点才是模型位移零点。地面高度可能让图出现偏移，须先换算。</p>
+<p>题号 <code>physics.infer-horizontal-launch-speed-by-fitting-vertical-drop-against-horizontal-distance-squared.q3</code></p>
+</details>
+
+<a id="b2-q-50a2be0e5"></a>
+<details>
+<summary>第 22 页 · 基础 · 游乐场里一个标记随摩天轮外圈只转过四分之一圈。以地面为参照、以轮轴中心为圆心，这一段属于圆周运动吗？</summary>
+
+<p>A. 不属于，必须转完整整一圈<br>B. 不属于，必须先证明每一秒走得一样快<br>C. 属于，走过一段圆弧已经符合定义</p>
+<p>答案 C。标记沿固定半径的圆弧移动。定义不要求先转完一周，也不要求速率不变。</p>
+<p>题号 <code>physics.classify-a-motion-by-its-observed-spatial-path-and-a-fixed-circle-center.index-b2-22-04135-basic</code></p>
+</details>
+
+<a id="b2-q-163ec9fbf"></a>
+<details>
+<summary>第 22 页 · 迁移 · 小车先沿直道到达跑道弯道，再沿以O为圆心、半径不变的弧形轨道前进。观测表该怎样标注“绕O圆周运动”的区间？</summary>
+
+<p>A. 从直道起点开始全部标记，因为终点在圆弧上<br>B. 标记沿弧形轨道前进的那段<br>C. 必须等车返回直道起点才可标记任何一段</p>
+<p>答案 B。直道部分没有沿这个圆移动。弯道部分的轨迹已经是一段绕O的圆弧。</p>
+<p>题号 <code>physics.classify-a-motion-by-its-observed-spatial-path-and-a-fixed-circle-center.index-b2-22-04135-transfer</code></p>
+</details>
+
+<a id="b2-q-06fc75842"></a>
+<details>
+<summary>第 23 页 · 迁移 · 转盘边缘标记经过圆周最右端时正向上走。在它经过该点的很短一段时间内，沿圆弧走了0.012米，用时0.006秒。怎样估计该点的线速度？</summary>
+
+<p>A. 大小约2米每秒，方向沿切线向上<br>B. 大小约2米每秒，方向由标记向左指向圆心<br>C. 大小约0.5米每秒，方向沿半径向外</p>
+<p>答案 A。0.012÷0.006＝2。右端的切线竖直，标记向上通过，所以方向向上。</p>
+<p>题号 <code>physics.read-instantaneous-velocity-from-a-spatial-trajectory-tangent.index-b2-23-6747a-transfer</code></p>
+</details>
+
+<a id="b2-q-3f0248de5"></a>
+<details>
+<summary>第 24 页 · 基础 · 某样机 4 s 转了 3 周。角速度怎样表示？</summary>
+
+<p>A. 3/4 rad/s<br>B. 3π/2 rad/s<br>C. 8π/3 rad/s</p>
+<p>答案 B。6π 弧度除以 4 s 为 3π/2 rad/s，不能把转数直接当弧度。</p>
+<p>题号 <code>physics.convert-cycle-count-period-angular-speed-and-tangential-speed-consistently.q2</code></p>
+</details>
+
+<a id="b2-q-3104314b4"></a>
+<details>
+<summary>第 24 页 · 迁移 · 转盘上一点沿同一圆周匀速转动，每0.20秒都沿同一绕行方向转过0.40弧度。下列对它的运动描述哪项正确？</summary>
+
+<p>A. 角速度大小为2弧度每秒，所以线速度方向也始终相同<br>B. 角速度大小为2弧度每秒，线速率不变，线速度方向随位置改变<br>C. 角速度大小为0.5弧度每秒，每段转角相等说明小点没有移动</p>
+<p>答案 B。0.40÷0.20＝2。匀速圆周运动的“匀速”说的是速率不变，运动方向却沿各点的切线变化。</p>
+<p>题号 <code>physics.convert-cycle-count-period-angular-speed-and-tangential-speed-consistently.index-b2-24-920fa-transfer</code></p>
+</details>
+
+<a id="b2-q-e5678791d"></a>
+<details>
+<summary>第 25 页 · 基础 · 转盘每分钟 30 转，匀速运行。每转一周用多长时间？</summary>
+
+<p>A. 0.5 s<br>B. 30 s<br>C. 2 s</p>
+<p>答案 C。30÷60＝0.5 转每秒，完成一转需 2 s。</p>
+<p>题号 <code>physics.convert-cycle-count-period-angular-speed-and-tangential-speed-consistently.q1</code></p>
+</details>
+
+<a id="b2-q-93dad7ef7"></a>
+<details>
+<summary>第 25 页 · 迁移 · 一转轮直径 0.36 m，边缘角速度 5 rad/s。边缘一个点的速率是多少米每秒？</summary>
+
+<p>答案 0.9 米每秒。半径为 0.18 m，v＝5×0.18＝0.90 m/s。</p>
+<p>题号 <code>physics.convert-cycle-count-period-angular-speed-and-tangential-speed-consistently.q3</code></p>
+</details>
+
+<a id="b2-q-e34479665"></a>
+<details>
+<summary>第 27 页 · 基础 · 水平光滑台上小球拴绳做匀速圆周运动，绳指向圆心。水平受力图应画什么？</summary>
+
+<p>A. 绳张力加一支等大的全新向心力<br>B. 绳对球的张力，径向合力由它提供<br>C. 切向一支速度力和径向一支加速度力</p>
+<p>答案 B。绳的拉力就是这个模型的径向真实作用，不能把它和合力重复相加。</p>
+<p>题号 <code>physics.identify-which-real-forces-supply-the-required-inward-resultant.q1</code></p>
+</details>
+
+<a id="b2-q-ea23f99c1"></a>
+<details>
+<summary>第 27 页 · 迁移 · 把模型车质量和圆周半径保持，要求匀速率提升到两倍。若仍走同圆，需要的径向合力如何变？</summary>
+
+<p>A. 变为两倍<br>B. 保持不变，因为圆心未动<br>C. 变为四倍</p>
+<p>答案 C。F径＝mv²/r，v 翻倍给四倍径向合力。</p>
+<p>题号 <code>physics.identify-which-real-forces-supply-the-required-inward-resultant.q3</code></p>
+</details>
+
+<a id="b2-q-1838bdc14"></a>
+<details>
+<summary>第 31 页 · 基础 · 甲乙在同一圆的同一位置，以相同速率沿相反绕行方向通过。两者瞬时速度与向心加速度方向怎样？</summary>
+
+<p>A. 速度方向相同，加速度反向<br>B. 两速度反向，两加速度都指向同一个圆心<br>C. 速度和加速度都随绕行方向一起反向</p>
+<p>答案 B。速度沿各自切向，绕行反向使切向速度反号；同一位置向内的径向不改变。</p>
+<p>题号 <code>physics.circular-acceleration-direction.q3</code></p>
+</details>
+
+<a id="b2-q-025e4787f"></a>
+<details>
+<summary>第 31 页 · 迁移 · 一个模型沿圆的右端向上经过，接着还保持匀速率向圆的上端运动。向心加速度方向随这段行进如何变？</summary>
+
+<p>A. 由接近向左变为接近向下，始终指向圆心<br>B. 始终向左，因为初时已经选了正向<br>C. 总指向上端，因为物体下一步要到那里</p>
+<p>答案 A。物体位置变，连接圆心的径向也随之转动。加速度始终沿当时的向内径向。</p>
+<p>题号 <code>physics.circular-acceleration-direction.q4</code></p>
+</details>
+
+<a id="b2-q-ef38ac219"></a>
+<details>
+<summary>第 52 页 · 基础 · 实验把两只可视为质点的小球的质量记为m₁、m₂，中心距为r，引力大小为F。用这一组数据计算引力常量，应取哪一个式子？</summary>
+
+<p>A. Fm₁m₂/r²<br>B. Fr/(m₁＋m₂)<br>C. Fr²/(m₁m₂)</p>
+<p>答案 C。引力与质量乘积成正比、与中心距平方成反比，故G＝Fr²/(m₁m₂)。</p>
+<p>题号 <code>physics.gravitational-inverse-square.index-b2-52-89304-basic</code></p>
+</details>
+
+<a id="b2-q-862859d87"></a>
+<details>
+<summary>第 52 页 · 基础 · 同一颗行星对同一探测仪的引力，在中心距从 r 变成 2r 时如何改变？</summary>
+
+<p>A. 变为原来的一半<br>B. 变为原来的四分之一<br>C. 变为原来的两倍</p>
+<p>答案 B。中心距的平方变为四倍，引力大小变为四分之一。</p>
+<p>题号 <code>physics.gravitational-inverse-square.q1</code></p>
+</details>
+
+<a id="b2-q-c8b9b0e75"></a>
+<details>
+<summary>第 52 页 · 迁移 · 两组球之间的中心距相同。第二组的质量乘积是第一组的3倍，测到的引力也是第一组的3倍，测量误差可忽略。这两组记录支持哪项判断？</summary>
+
+<p>A. 换球后引力增大3倍，所以G本身也增大3倍<br>B. 只有引力一样大时，两组实验才可能得到同一个G<br>C. 用各组数据算出的G相同，同一个G能描述这两组作用</p>
+<p>答案 C。距离未变，力与质量乘积同时增大3倍，二者的比例不变。这是对同一G的两组检验。</p>
+<p>题号 <code>physics.gravitational-inverse-square.index-b2-52-89304-transfer</code></p>
+</details>
+
+<a id="b2-q-b3f92d828"></a>
+<details>
+<summary>第 52 页 · 迁移 · 某仪器在离行星中心 r 处受到 90 牛引力，质量不变，改到 3r 处后引力是多少？</summary>
+
+<p>答案 10.0 N。引力变为 1/9，90÷9＝10 牛。</p>
+<p>题号 <code>physics.gravitational-inverse-square.q2</code></p>
+</details>
+
+<a id="b2-q-96852cc38"></a>
+<details>
+<summary>第 60 页 · 基础 · 一个数字表示理想近地圆轨道的速度。它能直接作为“从地球出发离开地球引力束缚”的相同临界速度吗？</summary>
+
+<p>A. 不能，近地环绕和地球逃逸是不同任务<br>B. 能，任何圆轨道都已经逃离地球<br>C. 能，因为引力存在时环绕一定静止</p>
+<p>答案 A。近地圆轨道保持受引力束缚，逃逸所需条件不同。</p>
+<p>题号 <code>physics.distinguish-circular-orbit-speed-and-earth-and-solar-escape-conditions.q1</code></p>
+</details>
+
+<a id="b2-q-a34176c4f"></a>
+<details>
+<summary>第 60 页 · 迁移 · 讨论从地球附近达到太阳逃逸条件，抛出方向是否完全无关？</summary>
+
+<p>A. 完全无关，只比较仪器外壳质量<br>B. 并非无关，速度还需与地球公转速度作有向合成<br>C. 只有设定轨道高度为零才要看方向</p>
+<p>答案 B。探测器对太阳的速度包含地球公转的贡献，方向不同可改变合速度。</p>
+<p>题号 <code>physics.distinguish-circular-orbit-speed-and-earth-and-solar-escape-conditions.q3</code></p>
+</details>
+
+<a id="b2-q-4ffa64922"></a>
+<details>
+<summary>第 76 页 · 基础 · 小电机在 12 秒内做功 360 焦耳。平均功率多少瓦？</summary>
+
+<p>答案 30.0 瓦。360÷12＝30 瓦。</p>
+<p>题号 <code>physics.power-work-rate.q1</code></p>
+</details>
+
+<a id="b2-q-66e4da419"></a>
+<details>
+<summary>第 76 页 · 迁移 · 甲在 3 秒完成 72 J 的功，乙在 5 秒完成 100 J 的功。比较平均功率。</summary>
+
+<p>A. 乙更大，因为总功更高<br>B. 相同，因为两台都持续做功<br>C. 甲更大，各为 24 W 与 20 W</p>
+<p>答案 C。72÷3＝24 W，100÷5＝20 W，做功总量更大的乙平均速率反而较小。</p>
+<p>题号 <code>physics.power-work-rate.q4</code></p>
+</details>
+
+<a id="b2-q-1cee40cf5"></a>
+<details>
+<summary>第 80 页 · 基础 · 同地点，两块砝码质量不同。各自从同一水平线提高 20 cm，哪块重力势能增加更多？</summary>
+
+<p>A. 质量大的<br>B. 质量小的<br>C. 两块必一样，只因高度变化相同</p>
+<p>答案 A。高度变化相同，较重物体的重力较大，升高获得的重力势能更多。</p>
+<p>题号 <code>physics.select-a-common-reference-for-gravitational-potential-and-compare-mass-height.q2</code></p>
+</details>
+
+<a id="b2-q-3ca4be0be"></a>
+<details>
+<summary>第 80 页 · 迁移 · 甲把同一砝码从 0.2 m 提到 0.8 m；乙从 1.4 m 降到 1.0 m。两过程的势能变化方向如何？</summary>
+
+<p>A. 甲减少，乙增加<br>B. 两次都增加，因为乙终点仍更高<br>C. 甲增加，乙减少</p>
+<p>答案 C。甲的高度上升，乙的高度下降，同物体的两个变化方向相反。</p>
+<p>题号 <code>physics.select-a-common-reference-for-gravitational-potential-and-compare-mass-height.q4</code></p>
+</details>
+
+<a id="b2-q-b81f523f8"></a>
+<details>
+<summary>第 82 页 · 基础 · 同一根弹簧分别轻压 1 cm 和 3 cm，两次都远未超过允许范围。哪次按住时储存弹性势能更多？</summary>
+
+<p>A. 压 3 cm 的一次<br>B. 压 1 cm 的一次<br>C. 必一样，因为使用同一根弹簧</p>
+<p>答案 A。在可恢复范围，同弹簧形变较大时通常储存更多弹性势能。</p>
+<p>题号 <code>physics.reason-about-elastic-potential-energy-only-from-recoverable-deformation.q1</code></p>
+</details>
+
+<a id="b2-q-a97f075ce"></a>
+<details>
+<summary>第 82 页 · 迁移 · 手把软金属丝压出新形状，撤去外力后它保持弯折。能否把全部形变解释成可取回的弹性势能？</summary>
+
+<p>A. 能，所有形变能量都会完整变回运动<br>B. 能，只要金属曾受力，塑性也等效弹性<br>C. 不能，残余形变表明存在不可恢复的过程</p>
+<p>答案 C。永久弯折表示部分过程超出了可恢复弹性，不能假定全部输入都可如弹簧储能般回收。</p>
+<p>题号 <code>physics.reason-about-elastic-potential-energy-only-from-recoverable-deformation.q3</code></p>
+</details>
+
+<a id="b2-q-bfaa56f2e"></a>
+<details>
+<summary>第 85 页 · 基础 · 质量变为原来三倍、速率变为原来一半。动能为原来的多少？</summary>
+
+<p>A. 三分之二<br>B. 六倍<br>C. 四分之三</p>
+<p>答案 C。3×(1/2)²＝3/4。</p>
+<p>题号 <code>physics.compare-kinetic-energies-by-mass-and-speed-squared-in-the-same-frame.q1</code></p>
+</details>
+
+<a id="b2-q-58090eaaf"></a>
+<details>
+<summary>第 85 页 · 基础 · 物体向前滑动时，推力做了正功，阻力做了大小相等的负功。对此段运动能作什么判断？</summary>
+
+<p>A. 末动能等于初动能<br>B. 末动能一定变大<br>C. 末动能一定为零</p>
+<p>答案 A。总功为零，所以动能变化为零。</p>
+<p>题号 <code>physics.work-net-kinetic.q1</code></p>
+</details>
+
+<a id="b2-q-df4f47020"></a>
+<details>
+<summary>第 85 页 · 迁移 · 同一个人相对匀速车厢静止，相对地面向前运动。关于他的动能，哪项成立？</summary>
+
+<p>A. 可在车厢系为零，在地面系非零<br>B. 必须在任何参考系都为同一值<br>C. 地面系必为负，因为车向前</p>
+<p>答案 A。参考系改变时物体速率可变，所以所算动能也可变。</p>
+<p>题号 <code>physics.compare-kinetic-energies-by-mass-and-speed-squared-in-the-same-frame.q3</code></p>
+</details>
+
+<a id="b2-q-61ca26431"></a>
+<details>
+<summary>第 85 页 · 迁移 · 一辆玩具车初动能为 9 焦，某段位移中弹簧对它做功 11 焦，阻碍力做功 −5 焦，其余力总功为零。末动能是多少？</summary>
+
+<p>答案 15.0 J。总功 11−5＝6 焦，末动能为 9＋6＝15 焦。</p>
+<p>题号 <code>physics.work-net-kinetic.q2</code></p>
+</details>
+
+<a id="b2-q-9c71cdc5b"></a>
+<details>
+<summary>第 90、92 页 · 基础 · 分析小球和地球为系统的近地光滑下滑。同学既把重力势能减少量加给动能，又把重力当外部再加一次。哪里错了？</summary>
+
+<p>A. 必须两次都加，只有加上才可能守恒<br>B. 同一重力相互作用被重复记账<br>C. 应该删除小球所有动能量</p>
+<p>答案 B。将地球和小球纳入系统后，用重力势能表达。不能将同一重力功再当外输加一次。</p>
+<p>题号 <code>physics.choose-an-interaction-based-system-boundary-before-writing-mechanical-energy-conservation.q1</code></p>
+</details>
+
+<a id="b2-q-a3dcb59d5"></a>
+<details>
+<summary>第 90 页 · 迁移 · 同一摩擦路径中把粗糙轨道也选入系统。总能量可能守恒，是否说明被观察的机械能也守恒？</summary>
+
+<p>A. 说明，扩大边界使任何损耗都不发生<br>B. 说明，其他形式能量都可直接当机械能<br>C. 不说明，要单独计内能等形式，机械能可减少</p>
+<p>答案 C。轨道可得到内能，机械能不一定守恒。总体能量与机械部分要分别核对。</p>
+<p>题号 <code>physics.choose-an-interaction-based-system-boundary-before-writing-mechanical-energy-conservation.q3</code></p>
+</details>
+
+<a id="b2-q-d956816ac"></a>
+<details>
+<summary>第 92 页 · 迁移 · 两只相同的单摆都从相同高度由静止释放，细线保持绷紧。一只可忽略空气阻力，另一只损失了不可忽略的机械能。怎样比较两球到达最低点的速率？</summary>
+
+<p>A. 两球必定一样快，因为高度差相同就一定机械能守恒<br>B. 前者更大；后者的重力势能减少量只有一部分转为球的动能<br>C. 后者更大，因为空气阻力使重力势能额外增加</p>
+<p>答案 B。绳张力与切向运动垂直，不做功；重力势能减少量相同，但有阻力的系统损失机械能，故球到达最低点时动能较小。</p>
+<p>题号 <code>physics.choose-an-interaction-based-system-boundary-before-writing-mechanical-energy-conservation.index-b2-92-67941-transfer</code></p>
+</details>
 
 ## 必修第三册
 

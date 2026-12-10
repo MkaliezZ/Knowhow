@@ -19708,8 +19708,197 @@
       "content/standards/STATUS.md"
     ]
   },
+  "physics_volume_two_science_pe_grade_two_and_it_grade_seven": {
+    "recorded_on": "2026-12-09",
+    "baseline_commit": "aa66812b3b17d8c458edcf1a597f3eeea3fe85ed",
+    "catalog": {
+      "topics": 24063,
+      "questions": 130305,
+      "diagnostic_questions": 130289,
+      "diagnostic_topics": 23999,
+      "links": 33783,
+      "cross_subject_links": 5226,
+      "paired_diagnostic_topics": 22368,
+      "unpaired_diagnostic_topics": 1631
+    },
+    "changes": {
+      "topics": 13,
+      "questions": 81,
+      "diagnostic_questions": 81,
+      "diagnostic_topics": 13,
+      "links": 15,
+      "cross_subject_links": 2,
+      "paired_diagnostic_topics": 60,
+      "unpaired_diagnostic_topics": -47
+    },
+    "subjects": {
+      "physics": {
+        "activities": 11,
+        "distinct_target_topics": 10,
+        "closed_existing": 0,
+        "new_topics": 1,
+        "new_questions": 10,
+        "reused_questions": 12,
+        "distinct_questions": 22,
+        "new_links": 2,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "b2": 11
+        },
+        "append_sha256": "af1855d4534a421eff5e485c5f706759016a61b81f82eefab5a06380e466a66d"
+      },
+      "it": {
+        "activities": 32,
+        "distinct_target_topics": 32,
+        "closed_existing": 23,
+        "new_topics": 8,
+        "new_questions": 25,
+        "reused_questions": 39,
+        "distinct_questions": 64,
+        "new_links": 8,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "grade7-internet": 32
+        },
+        "append_sha256": "2f9a45e86bded4654c110f098cb0c87a006aaea6d60ee3374af995bbca1e86c7"
+      },
+      "science": {
+        "activities": 20,
+        "distinct_target_topics": 16,
+        "closed_existing": 14,
+        "new_topics": 2,
+        "new_questions": 21,
+        "reused_questions": 19,
+        "distinct_questions": 40,
+        "new_links": 2,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "daxiang-lower": 2,
+          "guangdong-upper": 3,
+          "jiaoke-lower": 5,
+          "jiaoke-upper": 2,
+          "pep-hubei-upper": 1,
+          "qingdao-upper": 2,
+          "sujiao-lower": 1,
+          "sujiao-upper": 2,
+          "xiangke-lower": 1,
+          "xiangke-upper": 1
+        },
+        "append_sha256": "7119ffdc38a817393c4ac0ac4e21847fa67d6b0cadebd10cf12b3724672ebef2"
+      },
+      "pe": {
+        "activities": 18,
+        "distinct_target_topics": 12,
+        "closed_existing": 10,
+        "new_topics": 2,
+        "new_questions": 25,
+        "reused_questions": 11,
+        "distinct_questions": 36,
+        "new_links": 3,
+        "cross_subject_links": 2,
+        "source_groups": {
+          "shanghai-grade2-lessons-4-5": 18
+        },
+        "append_sha256": "d7ec4eaad236a935832a2d26a763413bac744e6f6c7b56120b7123bf90cc601d"
+      }
+    },
+    "registry_coverage": {
+      "priority_topics": 8103,
+      "priority_with_page_anchored_practice": 8091,
+      "unpaired_by_subject": {
+        "英语": 0,
+        "数学": 0,
+        "语文": 0,
+        "物理": 0,
+        "化学": 0,
+        "生物": 12,
+        "历史": 0,
+        "地理": 0,
+        "道德与法治": 0,
+        "科学": 319,
+        "信息科技": 233,
+        "体育与健康": 476,
+        "艺术": 485,
+        "思想政治": 0,
+        "劳动": 47,
+        "技术与工程": 59,
+        "综合实践活动": 0
+      }
+    },
+    "subject_notes": {
+      "物理": "必修第二册26个索引词都已对应教材首次出现页，同册共用21组40道题。六册267个索引词中157个已配首见页，53个已对应同册学习目标，57个待确认同册目标。",
+      "科学": "二年级20个选练对应十册原件，补齐14个已有知识点。新增两个学习目标，区分模型骨片的形状匹配和根据化石线索推测外形。",
+      "体育与健康": "沪教五四二年级相邻两课配18个活动。读图与记录表用于判断，慢跑、跳绳与平衡的实际表现继续由教师观察。",
+      "信息科技": "七年级六个单元30课配32个不同的原页活动。第 9、19 课各有两组题，学生可按原课名或具体任务进入。"
+    },
+    "verification": {
+      "binary_sha256": "6b97b02309773850eae251d614f7c25c6e15352e01a92865d3eff159051249f9",
+      "rust_tests": 189,
+      "clippy": true,
+      "format": true,
+      "source_and_grade_changes_checked": 30,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "single_weak_component": true,
+      "isolated_topics": 0,
+      "acyclic": true,
+      "new_activity_replay": {
+        "http_requests": 1297,
+        "interrupted": 81,
+        "edges": 15,
+        "activities": 81,
+        "correct_grades": 324,
+        "incorrect_grades_with_feedback": 162,
+        "completed_corrected_retries": 81,
+        "resumed_after_restart": 81,
+        "browser_graded": 162,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 81,
+        "browser_history_resumed": 81,
+        "separate_platform_and_direct_url": 81,
+        "sole_direct_url": 0
+      },
+      "r38_compatibility": {
+        "http_requests": 70,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 2,
+        "sole_direct_url": 2
+      },
+      "information_technology_original_lesson_replay": {
+        "original_lesson_names": 30,
+        "retained_original_topic_memberships": 43,
+        "additional_topic_memberships": 8,
+        "exact_activities": 32,
+        "original_title_correct_answers": 102,
+        "exact_activity_correct_answers": 64,
+        "http_requests": 555
+      },
+      "representative_subject_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 91
+      }
+    },
+    "indexes": [
+      "content/textbooks/physics-senior-pep-index.md",
+      "content/standards/science.md",
+      "content/textbooks/physical-education-five-four.md",
+      "content/textbooks/information-technology-grade7-guide.md",
+      "content/standards/STATUS.md"
+    ]
+  },
   "next_focus": {
-    "subject": "九门优先学科登记 8,102 个知识点，其中 8,090 个可从同一原页完成基础题和迁移题。余下 12 个都在高中生物。其余八门普通学科还有 1,666 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
+    "subject": "九门优先学科登记 8,103 个知识点，其中 8,091 个可从同一原页完成基础题和迁移题。余下 12 个都在高中生物。其余八门普通学科还有 1,619 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
