@@ -143,3 +143,12 @@
 | 课外古诗 · 贾生 | [174](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/181.jpg) | 比较礼遇、追问的主题与写作落点，理解诗句怎样以末尾反转传达批评。 | 按前后两栏标看似求贤的材料、实际所问及其形成的反差。 |
 | 课外古诗 · 过松源晨炊漆公店（其五） | [175](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/182.jpg) | 从下岭的预想和重山阻隔的反差理解由旅行得出的感悟。 | 画行人眼前所见和之后遇见的变化，说明诗为何能启发对困难的理解。 |
 | 课外古诗 · 约客 | [175](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/182.jpg) | 结合雨、蛙声和闲敲棋子的微动作，体会等待中的安静和时长。 | 从听觉背景、屋中行动和夜深线索挑两处，读出安静等待的节奏。 |
+
+## 按原书重新定位的分册题组
+
+2024年审定的七下修订册由33/35补齐到35/35个已登记知识点。原先的出版社修订说明仍可用于查修订背景，任务一在学生书中有直接的浏览指导。专项题与原栏目固定题均可按原题号查看。
+
+| 原栏目 | 印刷页／文件页 | 选练目标 |
+| --- | --- | --- |
+| 我的语文生活一 · 正眼看招牌 | [55／62](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/62.jpg) | 把招牌语料归类并确定下次复查的重点 |
+| 活动探究 · 任务一 阅读与探讨 | [144／151](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/151.jpg) | 先浏览发现主线，再回读需要核实的细节 |

@@ -1,6 +1,6 @@
 # 人教版八年级下册数学逐页选练
 
-本册已登记的 289 个知识点对应 293 个选练入口，覆盖 146 个不同印刷页。每个入口含基础题和迁移题。学习页依次选择数学、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记的 295 个知识点对应 302 个选练入口，覆盖 153 个不同印刷页。每个入口含基础题和迁移题。学习页依次选择数学、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc)
 
 同一知识点在不同原页可以承担不同任务。例如第 109 页通过分段过程辨认临界点，第 131 页则核算过门槛后只有超出部分改价。第 194 页的体质调查还可以用来区分按规定等级统计与另设训练分组的两种目的。
 
@@ -273,6 +273,22 @@
 | [第 146 页](https://jks-ai.bdfz.net/pdf/e91a6f80-2a9a-4452-a47e-b9ec164156ff#page=153) | 为多声部记录选择唯一的函数输出 | 在同一时刻有多个音高时检验函数条件 |
 | [第 146 页](https://jks-ai.bdfz.net/pdf/e91a6f80-2a9a-4452-a47e-b9ec164156ff#page=153) | 把单声部旋律画成带休止缺口的阶梯图 | 用水平段分别表示音高和对应时长 |
 | [第 146 页](https://jks-ai.bdfz.net/pdf/e91a6f80-2a9a-4452-a47e-b9ec164156ff#page=153) | 用给定目标频率的相对误差比较不同音高的调准程度 | 比较自制乐器观测到的音准 |
+
+## 第二十四章课内练习与复习题
+
+第 155–157 页从频数表推回人数，比较用不同组宽估计阅读时长的依据。第 164 页处理并列评分和出勤率。第 166 页练习为统计公式选取记录，第 190–191 页分别比较两组波动、计算实际票均价。
+
+| 印刷页与原题 | 独立选练 |
+| --- | --- |
+| [第 155 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/162.jpg) · 24.1.1 平均数 · 第155页练习第3题 | 由一行人数和百分比补齐频数表 |
+| [第 156 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/163.jpg) · 例4 · 表24.1-5 | 辨别两次估计各有何依据 |
+| [第 157 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/164.jpg) · 24.1.1 平均数 · 第157页练习第3题 | 对同一组数据比较粗细两套分组 |
+| [第 157 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/164.jpg) · 24.1.2 中位数和众数 · 问题3 | 用有序记录判断个人是否超过半数 |
+| [第 164 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/171.jpg) · 习题24.1 · 综合运用第5题 | 有并列评分时各去一高一低 |
+| [第 164 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/171.jpg) · 习题24.1 · 综合运用第7题 | 按应到人数合并各组出勤率 |
+| [第 166 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/173.jpg) · 信息技术应用 · 利用统计软件求统计量 | 分开统计函数的输入范围和结果位置 |
+| [第 190 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/197.jpg) · 第二十四章 · 复习题24 · 复习巩固第1题第5小题 | 不同条数的两组用方差比较波动 |
+| [第 191 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/198.jpg) · 第二十四章 · 复习题24 · 综合运用第6题 | 分别给入座率与实售票均价选权重 |
 
 ## 第二十四章　数据的分析
 

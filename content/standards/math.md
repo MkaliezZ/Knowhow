@@ -54,7 +54,7 @@
 
 人教版九年级上册已配齐本册 254 个在库知识点的 256 个原页题组，含反比例函数的章末练习、残缺圆弧半径与扇形面积。 [九上数学逐页选练](../textbooks/math-junior-pep-nine-upper.md)
 
-人教版八年级下册现有 289 个知识点、293 个原页入口，涵盖二次根式、勾股定理、四边形、函数、一次函数、数据的分析及两个综合实践。 [八下数学逐页选练](../textbooks/math-junior-pep-eight-lower.md)
+人教版八年级下册现有 295 个知识点、302 个原页入口，涵盖二次根式、勾股定理、四边形、函数、一次函数、数据的分析及两个综合实践。 [八下数学逐页选练](../textbooks/math-junior-pep-eight-lower.md)
 
 本册第 105 页已接入六项函数图象练习，可从累计工作量图的平均效率转到物理的分段测速。 [八年级函数图象与机械运动](../textbooks/math-physics-grade-eight-motion.md)
 
@@ -256,3 +256,26 @@
 | [第11页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cec9d1c2-f4d0-4f73-a971-66f03259f894.t/zh-CN/1787023625884/transcode/image/16.jpg) | 把等量分倒换成升和毫升 | 实验用等量的100毫升水分次倒入量杯，得到1000毫升等于1升，并按物品填写单位。 |
 
 第3–4页的传说阅读和第12页的讲述、绘制连环画仍适合在课堂中开展。第11页量一升水的质量及收集包装净含量记录，需要另交实测或调查记录。
+
+## 高中选修数学与艺术
+
+在高三数学选择“高中数学选修 D · 数学与艺术”，再按资料与活动选练。14 项活动各有一道基础题和一道迁移题，覆盖美与数学、音乐中的数学和美术中的数学的 8 条课标要求。练习数据、两段合成录音和两张读图题均由本库编写。
+
+| 可选活动 | 阅读资料 | 原页与定位 |
+| --- | --- | --- |
+| 从一次替换推算边界总长 | 犹他州数学竞赛 · 2018 高中组题解 | [试卷 PDF 第 17 页 · 第 33 题的前四幅构造图](https://www.math.utah.edu/high-school-program/state_math_contest_past_exams/2018_senior_exam_and_solutions.pdf#page=17) |
+| 从边长缩放计算每轮新添面积 | 犹他州数学竞赛 · 2018 高中组题解 | [试卷 PDF 第 17 页 · 第 33 题的面积递推表](https://www.math.utah.edu/high-school-program/state_math_contest_past_exams/2018_senior_exam_and_solutions.pdf#page=17) |
+| 把快振动频率与响度起伏分开 | Dave Benson · Music: A Mathematical Offering | [印刷第 19 页 · 1.8 节 · 和差化积与波形图](https://homepages.abdn.ac.uk/d.j.benson/pages/html/music.pdf#page=33) |
+| 听两次调音后的拍速变化 | Dave Benson · Music: A Mathematical Offering | [印刷第 20 页 · 1.8 节 · 由两弦的差频辨认拍](https://homepages.abdn.ac.uk/d.j.benson/pages/html/music.pdf#page=34) |
+| 用音分叠加相邻音程 | Dave Benson · Music: A Mathematical Offering | [印刷第 158 页 · 5.4 节 · 频率比与音分的换算](https://homepages.abdn.ac.uk/d.j.benson/pages/html/music.pdf#page=172) |
+| 在同一起音上比较两种五度 | Dave Benson · Music: A Mathematical Offering | [印刷第 160 页 · 5.5 节 · 纯律音阶的比值与音分表](https://homepages.abdn.ac.uk/d.j.benson/pages/html/music.pdf#page=174) |
+| 从固定弦的波腹数识别谐波 | Dave Benson · Music: A Mathematical Offering | [印刷第 90 页 · 式 3.2.7 · 两端固定理想弦的空间振型](https://homepages.abdn.ac.uk/d.j.benson/pages/html/music.pdf#page=104) |
+| 由同向深度边的延长线定位灭点 | Frantz 与 Crannell · Vanishing Points and Looking at Art | [讲义第 3–1 页 · 图 1 · 同一族平行建筑边的像](https://www.math.miami.edu/~ltsai/pdfs/FrantzCrannell-Perspective-Lesson3.pdf#page=2) |
+| 在向下增长的屏幕纵轴上定位 | David J. Eck · Introduction to Computer Graphics 1.3.1 | [印刷第 15 页 · 2.1.2 节 · 坐标区间映射公式](https://math.hws.edu/eck/cs424/downloads/graphicsbook-1.3.1.pdf#page=27) |
+| 等比装入视口并计算留白 | David J. Eck · Introduction to Computer Graphics 1.3.1 | [印刷第 16 页 · 2.1.3 节 · 三个宽高比下的圆](https://math.hws.edu/eck/cs424/downloads/graphicsbook-1.3.1.pdf#page=28) |
+| 借行和回填幻方再检验对角线 | Heinz Klaus Strick · Albrecht Dürer | [讲义第 2 页 · 《忧郁 I》图版与四阶幻方说明](https://mathshistory.st-andrews.ac.uk/Strick/durer.pdf#page=2) |
+| 按每条棱的两个邻面核算顶点数 | Heinz Klaus Strick · Albrecht Dürer | [讲义第 2 页 · 丢勒多面体的两个三角形面和六个五边形面](https://mathshistory.st-andrews.ac.uk/Strick/durer.pdf#page=2) |
+| 按有向半音差辨别移调和倒影 | Robert Hutchinson · Music Theory for the 21st-Century Classroom（2025 年 9 月版） | [印刷第 479 页 · 34.1.1 节 · 音程方向与倒影](https://musictheory.pugetsound.edu/hw/MusicTheory-Sep-2025.pdf?curriculum=math#page=492) |
+| 把旋律的时间逆行同音高反射分开 | Robert Hutchinson · Music Theory for the 21st-Century Classroom（2025 年 9 月版） | [印刷第 128 页 · 11.2.7 节 · 逆行与原音序](https://musictheory.pugetsound.edu/hw/MusicTheory-Sep-2025.pdf?curriculum=math#page=141) |
+
+拍频录音连续呈现两组纯音，先听每秒约两次的响度起伏，再听约五次的起伏。旋律录音把四音动机与倒影前后对照，题面同时给出半音编号。固定弦和走廊的示意图附读图说明。雪花题分别计算边数、周长和新添面积，绘图题要求在横纵倍率不同的条件下求等比缩放与居中留白。

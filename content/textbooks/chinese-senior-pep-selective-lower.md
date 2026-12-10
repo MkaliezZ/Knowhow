@@ -112,3 +112,12 @@
 | 古诗词诵读 · 客至 | [116](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/121.jpg) | 联系开门、待客和邀邻动作理解情谊。 | 按诗中行动次序诵读，找出示意亲切的一处细节。 |
 | 古诗词诵读 · 登快阁 | [117](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/122.jpg) | 细读从公事暂了到远眺及归意的转换。 | 朗读分别标出登阁实际所见和结尾的心理愿景。 |
 | 古诗词诵读 · 临安春雨初霁 | [118](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/123.jpg) | 在写字、分茶、春雨等活动中看日常平静和身世感受之间的关系。 | 对读前后并说明感官景色与诗人处境的连接。 |
+
+## 按原书重新定位的分册题组
+
+旧目录登记的“统编语文（普通高中）”选择性必修下册由0/2到2/2，2019年审定正式册名下由52/52到53/53。两种册名共用本表两对题。作品、课次、分册编者与官方学生书相合；具体印刷页以下表的国家平台原图为准。
+
+| 原栏目 | 印刷页／文件页 | 选练目标 |
+| --- | --- | --- |
+| 第7课 · 学习提示 | [56／61](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/61.jpg) | 比较两篇散文怎样把地方生活写进作品 |
+| 第14课 · 天文学上的旷世之争 | [109／114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/114.jpg) | 从王充与葛洪的论证中分辨设问、观测和推断 |
