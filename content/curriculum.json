@@ -3313,6 +3313,21 @@
             "chinese.quiet-night.voice-1",
             "chinese.quiet-night.voice-2"
           ]
+        },
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "一年级下册",
+          "band": "小学",
+          "grade": 1,
+          "unit": "第四单元 阅读",
+          "chapter": "阅读7 · 静夜思 · 第39页 · 在诗里分清看见什么、想起什么",
+          "location": "学生书印刷第39页，平台第44图。李白诗中举头所望和低头所思各有明确对象。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/44.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b87e153f-a64c-451a-aa6c-6ed9ac7d6821&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.quiet-night.voice-1",
+            "chinese.quiet-night.pep1-lower-print-39-transfer"
+          ]
         }
       ],
       "explanation": "读到‘举头望明月，低头思故乡’时，可以跟着做一个小动作：先抬头，再低头。抬头时看到了月亮，低头时想起了远方的家。",
@@ -6217,6 +6232,21 @@
       "correct": 0,
       "hint": "看作者接下来把怎样的研究方式与面对竹子静想作比较。",
       "feedback": "例子的作用是对照内心思索和探察外物的方法，文中并未把结论推广成所有研究都只能用竹子。"
+    },
+    {
+      "id": "chinese.quiet-night.pep1-lower-print-39-transfer",
+      "topic": "chinese.quiet-night",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "读“举头望明月，低头思故乡”。给这两句诗画两幅小画，怎样画能看出哪里是想象？",
+      "options": [
+        "先画诗人回到故乡，再画他在家看月亮",
+        "先画眼前的月亮，再用想法泡泡画出故乡",
+        "两幅都只画月亮，画得一大一小"
+      ],
+      "correct": 1,
+      "hint": "“望”是眼睛看见，“思”是心里想起。",
+      "feedback": "诗人看到了月亮，心里想起了故乡。用不同画法可以把所见和所思分开。"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 使用国家中小学智慧教育平台在架书影，人民教育出版社出版，封面为 2024 年审定本。印刷页加 5 对应书影编号。本表覆盖印刷第 2–120 页，关联义务教育语文 2022 年版 2025 年修订课标第一学段。[国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b87e153f-a64c-451a-aa6c-6ed9ac7d6821&catalogType=tchMaterial&subCatalog=dzjc) · [目录一](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/4.jpg) · [目录二](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/5.jpg) · [目录三](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/6.jpg) · [课标原页](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=10)
 
-本册共 93 个选练入口，涵盖 8 课识字、20 课阅读、八个语文园地、快乐读书吧、两项拓展活动和三张附表。《池上》《小池》均有分篇题证。关联 54 个知识点和 124 道去重诊断题，其中新增 28 个知识点和 92 道原创题。较高年级也学习的形声字、同音字和通知写作沿用已有知识点，本册题组使用适合初学者的情境。
+本册原有 93 个选练入口，涵盖 8 课识字、20 课阅读、八个语文园地、快乐读书吧、两项拓展活动和三张附表。《池上》《小池》均有分篇题证。关联 54 个知识点和 124 道去重诊断题，其中新增 28 个知识点和 92 道原创题。较高年级也学习的形声字、同音字和通知写作沿用已有知识点，本册题组使用适合初学者的情境。
 
 朗读、书写、口语交际和实作均附观察项。三张附表另设 653 个逐项选练入口，共配 1,306 道独立编写的诊断题。每项各有一道基础题和一道迁移题。写字题在网上核对补入的字，田字格练习可按范字观察笔顺和占格。[机器可读索引](chinese-primary-pep-grade1-lower.json)
 
@@ -145,3 +145,20 @@
 | 常用偏旁名称表 | [120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/125.jpg) | 按偏旁名称或例字回查本册练习过的常用偏旁。 | 给新字中的偏旁标名并说明为什么它可能提示义类。 |
 
 识字表印刷第 114–116 页依次核对出 114、158、138 个新认读字。第 115 页另有「只 zhǐ、乐 yuè、得 děi、了 liǎo」四项多音复习，第 116 页另有「空 kòng、背 bēi、呀 yā、结 jiē、哪 na」五项。写字表第 117–119 页分别有 66、78、56 个练写字，第 120 页有 34 个偏旁。[识字表第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/120.jpg) · [识字表第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/121.jpg) · [偏旁名称表](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/125.jpg)
+
+## 原页定向选练
+
+原有 93 个课文、园地与附表栏目保留。本批另列 8 项原页选练，分布在 7 页，共用 16 道题。第 92 页可分别练习图文对应和动作词选择。
+
+| 印刷页 | 原栏目 | 学习任务 |
+| --- | --- | --- |
+| [第 13 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/18.jpg) | 语文园地一 · 请你帮个忙 | 听完请求再问清是哪一件 |
+| [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/39.jpg) | 语文园地三 · 音序索引 | 从音节旁的页码找到字典正文 |
+| [第 36 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/41.jpg) | 语文园地三 · 打电话 | 请接电话的人转给同学 |
+| [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/44.jpg) | 阅读7 · 静夜思 | 在诗里分清看见什么、想起什么 |
+| [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/90.jpg) | 阅读16 · 动物王国开大会 | 比一比第二次通知补了什么 |
+| [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/94.jpg) | 阅读16 · 动物王国开大会 | 用大家能照着做的通知核对细节 |
+| [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/97.jpg) | 阅读17 · 小猴子下山 | 对照图和句子找出文中所指 |
+| [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/97.jpg) | 阅读17 · 小猴子下山 | 看东西放在哪里，选捧、抱或扛 |
+
+原来只在本册缺题组的 5 个知识点中，3 个已配齐。另有两项需要其他材料。第 34 页给出了音序索引，如要练习按目的选择封面、目录或索引，还需要同时提供这些栏目。第 89 页给出通知，如要练习按校园标牌及其适用条件采取行动，还需要相应的标牌。朗读、转达电话和口头通知可在课堂中观察。 [分册活动及题号](chinese-primary-pep-grade1-lower.json)

@@ -56,7 +56,7 @@
 
 ## 必修2 艺术与文化（下册）
 
-本册 16 课关联 16 个知识点、32 道诊断题。[国家平台阅读原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c2bd5522-062c-45c1-b38c-422f26c3d44d&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://media.keben.app/ddfec0a7b4dd0eea0b29aa53235a803d45128eed59be7e0a7cf0888bacabf322.pdf#page=6)
+首轮按原课名关联 16 个知识点、32 道诊断题。现在本册另可按 20 个原页活动练习，涉及 18 个知识点、40 道不同诊断题。[下册逐页选练与课堂作品](arts-senior-pep-culture-lower-practice.md) · [国家平台阅读原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c2bd5522-062c-45c1-b38c-422f26c3d44d&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://media.keben.app/ddfec0a7b4dd0eea0b29aa53235a803d45128eed59be7e0a7cf0888bacabf322.pdf#page=6)
 
 | 单元 | 课次 | 印刷起页 | 可诊断的学习任务 |
 | --- | --- | ---: | --- |

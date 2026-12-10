@@ -2,7 +2,7 @@
 
 核对国家中小学智慧教育平台的新版学生用书。第 2–73 页为六个编号单元，含 A、B、C 栏目及拓展阅读。总复习见第 74–77 页，附录见第 78–87 页。国家平台图号比本册印刷页码多 5。
 
-六个单元登记 60 处，总复习 7 处，附录原有 13 处总览。80 处原有定位关联 24 个知识点和 173 道去重诊断题，其中 28 处听辨栏目均有关联录音。附录 1–4 增设 246 个分项入口，全册合计 326 处可检索入口。
+六个单元登记 60 处，总复习 7 处，附录原有 13 处总览。80 处原有定位关联 24 个知识点和 173 道去重诊断题，其中 28 处听辨栏目均有关联录音。附录 1–4 增设 246 个分项入口，当时登记的栏目和附录分项合计 326 处可检索入口。
 
 在学习页选择英语、四年级、人教版 PEP（三年级起点·新教材）和四年级上册，然后从单元栏选一个栏目。课堂任务可留学生本人朗读、即时交谈、成品和修改稿。
 
@@ -148,3 +148,27 @@
 共同任务先在图上列地点、人物和要做的事。给其中一人一条新增要求，再让两人说明哪项原安排仍有效。社区模型完成后，另请一位同学根据英文介绍指出具体设施和数量。
 
 用两张天气卡分别记录地点、此刻所见和第二天预报。给新消息时，观察学生能否说明受影响的活动和仍照常的安排。把两张季节明信片中的地点、天气和活动分别核对，再问哪句话是作者个人的看法。
+
+## 原页定向选练
+
+原有登记涉及 56 个不同知识点，其中 44 个在本册已有基础与迁移题。本次给其余 12 个知识点增加 15 项选练；其中辅音组合分在四处书页练习。19 个原课名入口也能找到同一批练习。两种进入方式合计只计 15 项。
+
+| 印刷页 | 栏目 | 选练内容 |
+| --- | --- | --- |
+| [第 6 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/11.jpg) | Unit 1 Helping at home · Unit 1 · A · Let's spell | 在词首和词尾找出 ch 的 /tʃ/。 |
+| [第 9 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/14.jpg) | Unit 1 Helping at home · Unit 1 · B · Read and write | 从留言找出能承担的家务。 |
+| [第 17 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/22.jpg) | Unit 2 My friends · Unit 2 · A · Let's learn | 把人的身高和头发的长短说清楚。 |
+| [第 18 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/23.jpg) | Unit 2 My friends · Unit 2 · A · Let's spell | 辨认熟词词首和词尾的 sh。 |
+| [第 29 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/34.jpg) | Unit 3 Places we live in · Unit 3 · A · Let's learn | 按社区示意图标签找候车地点。 |
+| [第 30 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/35.jpg) | Unit 3 Places we live in · Unit 3 · A · Let's spell | 听出 ck 的一个词尾辅音。使用本库两段诊断录音。 |
+| [第 40 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/45.jpg) | Unit 4 Helping in the community · Unit 4 · A · Let's talk | 描述职业时按紧接的起始音选 a 或 an。 |
+| [第 46 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/51.jpg) | Unit 4 Helping in the community · Unit 4 · C · Project · 准备与材料 | 听清平常职责和眼前动作。使用本库两段诊断录音。 |
+| [第 48 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/53.jpg) | Unit 4 Helping in the community · Unit 4 · C · Reading time | 看图辨认横穿道路的 cross。 |
+| [第 54 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/59.jpg) | Unit 5 The weather and us · Unit 5 · A · Let's spell | 按实际读音区分两组 th。使用本库两段诊断录音。 |
+| [第 57 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/62.jpg) | Unit 5 The weather and us · Unit 5 · B · Read and write | 回明信片时互换称呼、署名和收件地址。 |
+| [第 66 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/71.jpg) | Unit 6 Changing for the seasons · Unit 6 · A · Let's spell | 听辨 wh 熟词的两种开头。使用本库两段诊断录音。 |
+| [第 69 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/74.jpg) | Unit 6 Changing for the seasons · Unit 6 · B · Read and write | 对照季节短句辨事实和个人感受。 |
+| [第 77 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/82.jpg) | Revision Let’s help! · 总复习 · 听读辅音组合歌谣 | 复习歌谣里的 ch 和 sh 并听辨两音。使用本库两段诊断录音。 |
+| [第 83 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/88.jpg) | Appendices 附录 · 附录 3 · Vocabulary | 按第一个不同字母查词。 |
+
+第 29 页只用社区图识别公交候车地点，第 48 页用过街插图判断 cross 表达的移动方向。第 77 页把 ch 和 sh 放在一起比较，第 6、18 页则各自练一个辅音组合。词表排序和事实、感受两个原知识点分别建议三、六年级，这里的材料和选练均按四年级学生书安排。本人朗读、自由对话和书写明信片由教师结合课堂作品观察。
