@@ -12304,13 +12304,14 @@
       "section": "第四学段 · 统计与概率 · 内容要求 1. 抽样与数据分析（2） · 印刷第73页",
       "outcome": "经历确定调查目标、采集、整理、描述和分析数据的过程，并能用计算器处理较复杂的数据。",
       "topics": [
-        "math.survey-neutral-question-and-specified-reference-window",
-        "math.survey-audit-returned-records-duplicates-and-validity-rules",
         "math.audit-statistics-software-input-range-labels-and-counts",
-        "math.survey-response-interval-options-no-overlap-no-gaps",
         "math.draw-two-variable-points-while-preserving-each-observed-pair",
         "math.keep-distinct-data-views-when-summary-input-has-blanks-or-duplicates",
-        "math.normalize-repeat-attempts-to-a-common-observation-rule"
+        "math.normalize-repeat-attempts-to-a-common-observation-rule",
+        "math.recover-total-and-missing-category-from-linked-charts",
+        "math.survey-audit-returned-records-duplicates-and-validity-rules",
+        "math.survey-neutral-question-and-specified-reference-window",
+        "math.survey-response-interval-options-no-overlap-no-gaps"
       ],
       "questions": [
         "math.survey-neutral-question-and-specified-reference-window.q1",
@@ -12336,7 +12337,9 @@
         "math.normalize-repeat-attempts-to-a-common-observation-rule.q2",
         "math.normalize-repeat-attempts-to-a-common-observation-rule.q4",
         "math.audit-statistics-software-input-range-labels-and-counts.pep8l-statistics-p166-basic",
-        "math.audit-statistics-software-input-range-labels-and-counts.pep8l-statistics-p166-transfer"
+        "math.audit-statistics-software-input-range-labels-and-counts.pep8l-statistics-p166-transfer",
+        "math.recover-total-and-missing-category-from-linked-charts.q1",
+        "math.recover-total-and-missing-category-from-linked-charts.pep7l-statistical-evidence-p185-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12370,7 +12373,8 @@
         "math.compare-stacked-versus-side-by-side-bars-by-question.q1",
         "math.compare-stacked-versus-side-by-side-bars-by-question.q2",
         "math.compare-stacked-versus-side-by-side-bars-by-question.q3",
-        "math.compare-stacked-versus-side-by-side-bars-by-question.q4"
+        "math.compare-stacked-versus-side-by-side-bars-by-question.q4",
+        "math.compare-category-rates-using-each-group-denominator.pep7l-statistical-evidence-p175-basic"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12591,6 +12595,7 @@
         "math.choose-census-or-sample-by-cost-risk-and-purpose",
         "math.distinguish-group-midpoint-approximation-from-sampling-uncertainty",
         "math.estimate-population-spread-from-comparable-sample-variances",
+        "math.restore-the-full-frame-between-rounds-and-compare-sample-means-to-a-known-class-mean",
         "math.survey-define-population-observation-unit-and-target-window",
         "math.survey-estimate-population-count-with-sample-proportion"
       ],
@@ -12611,7 +12616,9 @@
         "math.survey-define-population-observation-unit-and-target-window.pep-eight-lower-p194-basic",
         "math.survey-define-population-observation-unit-and-target-window.pep-eight-lower-p194-transfer",
         "math.distinguish-group-midpoint-approximation-from-sampling-uncertainty.pep8l-statistics-p156-basic",
-        "math.distinguish-group-midpoint-approximation-from-sampling-uncertainty.pep8l-statistics-p156-transfer"
+        "math.distinguish-group-midpoint-approximation-from-sampling-uncertainty.pep8l-statistics-p156-transfer",
+        "math.restore-the-full-frame-between-rounds-and-compare-sample-means-to-a-known-class-mean.pep7l-statistical-evidence-p182-basic",
+        "math.restore-the-full-frame-between-rounds-and-compare-sample-means-to-a-known-class-mean.pep7l-statistical-evidence-p182-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12666,11 +12673,13 @@
       "section": "第四学段 · 统计与概率 · 内容要求 1. 抽样与数据分析（10） · 印刷第74页",
       "outcome": "解释分析结果，说明依据数据作出的判断和短期预测，交流结论的适用范围与不确定性。",
       "topics": [
-        "math.group-location-observations-only-with-a-comparable-time-window",
-        "math.estimate-from-trend-line-and-mark-prediction-range",
-        "math.trend-point-pattern-describes-association-not-cause",
+        "math.choose-the-smallest-inclusive-usage-limit-covering-a-target-sample-share-and-check-ties",
         "math.compare-a-live-data-summary-with-a-fixed-snapshot-cutoff",
-        "math.read-a-paired-scatterplot-when-lower-time-means-faster"
+        "math.estimate-from-trend-line-and-mark-prediction-range",
+        "math.find-the-first-observed-lead-change-in-paired-annual-series-and-bound-the-date",
+        "math.group-location-observations-only-with-a-comparable-time-window",
+        "math.read-a-paired-scatterplot-when-lower-time-means-faster",
+        "math.trend-point-pattern-describes-association-not-cause"
       ],
       "questions": [
         "math.group-location-observations-only-with-a-comparable-time-window.q1",
@@ -12686,7 +12695,11 @@
         "math.group-location-observations-only-with-a-comparable-time-window.q2",
         "math.compare-a-live-data-summary-with-a-fixed-snapshot-cutoff.q2",
         "math.read-a-paired-scatterplot-when-lower-time-means-faster.q3",
-        "math.read-a-paired-scatterplot-when-lower-time-means-faster.q4"
+        "math.read-a-paired-scatterplot-when-lower-time-means-faster.q4",
+        "math.find-the-first-observed-lead-change-in-paired-annual-series-and-bound-the-date.pep7l-statistical-evidence-p164-basic",
+        "math.find-the-first-observed-lead-change-in-paired-annual-series-and-bound-the-date.pep7l-statistical-evidence-p164-transfer",
+        "math.choose-the-smallest-inclusive-usage-limit-covering-a-target-sample-share-and-check-ties.pep7l-statistical-evidence-p186-basic",
+        "math.choose-the-smallest-inclusive-usage-limit-covering-a-target-sample-share-and-check-ties.pep7l-statistical-evidence-p186-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12697,10 +12710,11 @@
       "section": "第四学段 · 统计与概率 · 内容要求 1. 抽样与数据分析（11） · 印刷第74页",
       "outcome": "从表格、折线或趋势图中辨认随机观测的总体走势，并能解释局部波动。",
       "topics": [
-        "math.draw-trend-line-through-overall-pattern-not-every-dot",
-        "math.read-stabilization-with-fluctuation-in-a-cumulative-frequency-trace",
+        "math.align-different-unit-time-series-by-year-and-compare-only-within-series-changes",
         "math.compare-daylight-seasonal-amplitudes-on-matched-dates",
-        "math.daylight-compare-date-trend-versus-duration-frequency-distribution"
+        "math.daylight-compare-date-trend-versus-duration-frequency-distribution",
+        "math.draw-trend-line-through-overall-pattern-not-every-dot",
+        "math.read-stabilization-with-fluctuation-in-a-cumulative-frequency-trace"
       ],
       "questions": [
         "math.draw-trend-line-through-overall-pattern-not-every-dot.q1",
@@ -12715,7 +12729,9 @@
         "math.daylight-compare-date-trend-versus-duration-frequency-distribution.q1",
         "math.daylight-compare-date-trend-versus-duration-frequency-distribution.q2",
         "math.daylight-compare-date-trend-versus-duration-frequency-distribution.q3",
-        "math.daylight-compare-date-trend-versus-duration-frequency-distribution.q4"
+        "math.daylight-compare-date-trend-versus-duration-frequency-distribution.q4",
+        "math.align-different-unit-time-series-by-year-and-compare-only-within-series-changes.pep7l-statistical-evidence-p186-basic",
+        "math.align-different-unit-time-series-by-year-and-compare-only-within-series-changes.pep7l-statistical-evidence-p186-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",

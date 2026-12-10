@@ -1,6 +1,6 @@
 # 人教版七年级下册数学逐页选练
 
-本册 140 个在库知识点均有指定的基础题和迁移题，可从 91 个印刷页进入。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc)
+本册 147 个知识点对应 149 个选练入口，覆盖 98 个不同印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 57 页分别考查怎样否定“最小正实数”、怎样用不断变长的零段排除固定循环节。第 70 页由三角形面积找出两条坐标轴上的所有顶点，第 119 页根据两张账单反求阶梯单价。
 
@@ -136,6 +136,22 @@
 | [第 147 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/154.jpg) | 明确统计边界并合并互不重复的碳足迹项目 | 按时段汇总家庭活动的碳足迹。 |
 | [第 148 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/155.jpg) | 在活动规模变化时区分排放总量和单位强度 | 碳排放强度与排放指标。 |
 | [第 149 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/156.jpg) | 按可比基准量评估行动节省并区分预测与实测 | 实施行动方案并整理实践记录。 |
+
+## 第十二章的图表证据与抽样判断
+
+按年份比较两个量时，先看各列单位，再核对每个时点的记录。相邻年份的名次反转只能限定变化发生的时间范围。第182页的抽签活动要求每轮结束后恢复完整名单，第186页的用水限额则须把恰好达到限额的家庭也计入。以下题组配有学生练习用的模拟图表。
+
+| 印刷页与原题 | 学习任务 |
+| --- | --- |
+| [第 163 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/170.jpg) · 例2 · 表12.2-3与图12.2-4 | 沿同一年份比较两个数量，再比较年度差额 |
+| [第 164 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/171.jpg) · 练习第1题 · 风电与太阳能发电装机容量表 | 在逐年记录中找出首次领先并限定时间精度 |
+| [第 174 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/181.jpg) · 复习巩固第2题 · 全天气温折线图 | 将折线中间读数标为估计值 |
+| [第 175 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/182.jpg) · 复习巩固第3题 · 汽车与新能源汽车销量表 | 在总量与其中一类的表中选对比例分母 |
+| [第 175 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/182.jpg) · 综合运用第5题 · 两张收入构成扇形图 | 把两期比例放回各自总量再比较金额 |
+| [第 182 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/189.jpg) · 活动1 · 估计全班学生的平均身高 | 按相同抽签规则重复并核对各次样本均值 |
+| [第 185 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/192.jpg) · 复习巩固第5题 · 家务时间条形图与扇形图 | 由一类人数和占比还原总人数，再估计达到时长的人数 |
+| [第 186 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/193.jpg) · 复习巩固第7题 · 高铁营业里程与客运量 | 按同一时期比较异单位指标各自的变化方向 |
+| [第 186 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/193.jpg) · 综合运用第8题 · 家庭月均用水量抽样数据 | 用排序和并列值核对最低用水限额覆盖多少户 |
 
 ## 第十二章 数据的收集、整理与描述
 

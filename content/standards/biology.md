@@ -1,5 +1,7 @@
 # 初高中生物学
 
+OpenStax AP 学生读本增加 6 项选练，覆盖显微图的放大和分辨力、群落相对丰度与物种分化等。三种物种计数的旧迁移题同时补全两组数据，便于单独判断物种数和均匀程度。 [逐页导读](../textbooks/biology-openstax-ap-source-practice.md)
+
 人教、北师大和浙科四册补齐 7 项生态与观察练习，可按原课比较种群数量与捕捞记录、样方数据、资源利用和濒危资料。 [四册逐页选练](../textbooks/biology-ecology-observation-page-practice.md)
 
 高中项目资料已收录 17 个活动。新增 5 项分别依据教材的细胞发育图、食品标识和课堂辩论，原有 12 项含物种鉴定、批号流向和记录完整性。 [生物项目资料与观察题](../textbooks/biology-senior-project-records.md)

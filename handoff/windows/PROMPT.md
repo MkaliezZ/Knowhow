@@ -94,9 +94,11 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,410 个知识点，其中 8,408 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 612 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,414 个知识点，其中 8,412 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 598 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
-数学、道德与法治、英语和历史补入 24 项原页选练。人教八下数学《一次函数》补入 6 项，可从水费反推用量、结合折线图比较行程。统编道法一下第 2、3 课补入 8 项，练习按顺序查漏、说明差错和核对补救。人教九下英语按 2024 年审定本的公开书影补齐 8 个原页入口。高中历史从《新史学》和麦考莱英译《历史》各补一项史学方法选练。四科新增 6 个知识点、29 道原创题，补齐 10 处既有册次缺口，新增 7 条同科及 5 条跨科关系。 [八下一次函数](../../content/textbooks/math-junior-pep-eight-lower.md) · [统编道法一下](../../content/textbooks/civics-grade1.md) · [人教九下英语公开书影](../../content/textbooks/english-junior-pep-grade9-lower.md) · [高中历史原典](../../content/textbooks/history-historical-methods-in-original-texts.md)
+数学、地理和生物补入 25 项原页选练。人教七下数学第十二章增设 9 项，涉及比较年度变化、重复抽样和估计限额。高中地理用 OpenStax《Astronomy 2e》接入 10 项天文资料判读，高中生物用 OpenStax AP 配套读本接入 6 项显微图、群落与演化证据练习。三科新增 4 个知识点、24 道题，补齐 14 处既有册次缺口，新增 7 条同科及 6 条跨科关系。 [七下统计](../../content/textbooks/math-junior-pep-seven-lower.md) · [高中地理天文选读](../../content/textbooks/geography-senior-openstax-astronomy.md) · [高中生物 AP 选读](../../content/textbooks/biology-openstax-ap-source-practice.md)
+
+此前数学、道德与法治、英语和历史补入 24 项原页选练。人教八下数学《一次函数》补入 6 项，可从水费反推用量、结合折线图比较行程。统编道法一下第 2、3 课补入 8 项，练习按顺序查漏、说明差错和核对补救。人教九下英语按 2024 年审定本的公开书影补齐 8 个原页入口。高中历史从《新史学》和麦考莱英译《历史》各补一项史学方法选练。四科新增 6 个知识点、29 道原创题，补齐 10 处既有册次缺口，新增 7 条同科及 5 条跨科关系。 [八下一次函数](../../content/textbooks/math-junior-pep-eight-lower.md) · [统编道法一下](../../content/textbooks/civics-grade1.md) · [人教九下英语公开书影](../../content/textbooks/english-junior-pep-grade9-lower.md) · [高中历史原典](../../content/textbooks/history-historical-methods-in-original-texts.md)
 
 此前数学、英语、物理和化学补入 24 项原页选练。高三数学补齐 5 处拓展册次，可练两阶段抽样概率、科赫雪花、屏幕坐标、半音移调与倒影、支出乘数。人教八下英语增加 8 项，涉及健康信息册、英文数字和时间表达、海报阅读。人教高中物理选择性必修第三册新增 5 项，覆盖能级、电子云、物质波与量子力学等 8 个索引词。高中化学补齐 6 个拓展原页定位，涵盖限量反应物、等电子系列、比色校准、回收率、测量误差与外推。四科新增 5 个知识点、22 道原创题，补齐 11 处已登记册次缺口，新增 8 条同科及 5 条跨科关系。 [高三数学拓展](../../content/textbooks/math-senior-historical-and-extension.md) · [人教八下英语](../../content/textbooks/english-junior-pep-grade8-lower.md) · [高中物理索引](../../content/textbooks/physics-senior-pep-index.md) · [高中化学测量与计量](../../content/textbooks/chemistry-measurement-and-reactant-source-practice.md)
 
