@@ -1,6 +1,6 @@
 # 人教版高中物理选择性必修第三册原页选练
 
-本册共有 81 个知识点、95 个原页题组，覆盖 73 个印刷页，使用 179 道不同的诊断题。第 4 至 77 页中有 16 项可按术语首见页选练。
+本册共有 83 个知识点、100 个原页题组，覆盖 77 个印刷页，使用 187 道不同的诊断题。第 4 至 77 页中有 16 项可按术语首见页选练。
 
 前期核对的 72 个已登记知识点有 77 处原页题组，分布在 63 个印刷页，使用 149 道不同的基础题和迁移题。
 
@@ -148,3 +148,15 @@
 | [第 73 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=78) | 逸出功 | 用表列逸出功比较电子离开金属的最低能量 |
 | [第 76 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=81) | 康普顿效应 | 从散射光谱的波长变化比较光子动量 |
 | [第 77 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=82) | 波粒二象性 | 把电磁波和光子证据放回各自的物理问题 |
+
+## 第四章的术语首见页
+
+教材卷末索引在印刷第136页，索引指向术语第一次出现的正文。下列5组按正文页选练。定态、基态、激发态共用一组，德布罗意波和物质波共用另一组。[卷末索引与题目](physics-senior-pep-index.md)
+
+| 正文与书影 | 首见术语 | 练习 |
+|---|---|---|
+| [印刷87／第92图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/92.jpg) | 定态、基态、激发态 | 在定态中按能量区分基态和激发态 |
+| [印刷87／第92图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/92.jpg) | 能级 | 从允许能级的差比较发出光子的频率 |
+| [印刷89／第94图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/94.jpg) | 电子云 | 用电子云点密度比较等体积区域出现的可能性 |
+| [印刷92／第97图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/97.jpg) | 德布罗意波、物质波 | 用动量反比关系比较实物粒子的物质波波长 |
+| [印刷95／第100图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/100.jpg) | 量子力学 | 区分早期量子模型、量子力学与技术应用实例 |

@@ -141,3 +141,17 @@
 | forall x: Calgary · An Introduction to Formal Logic | [印刷第 286 页](https://forallx.openlogicproject.org/forallxyyc.pdf#page=296) | 逐条检查前提，区分相容与推不出 |
 | Alexander F. Ritter · Geometry of Surfaces | [印刷第 23 页](https://people.maths.ox.ac.uk/ritter/geometry-of-surfaces/ritter-geom-surf-67.pdf#page=23) | 按剖分逐项抵消新添的顶点、棱与面 |
 | NIST/SEMATECH e-Handbook of Statistical Methods | [PDF 第 36 页（无印刷页码）](https://www.itl.nist.gov/div898/handbook/toolaids/pff/prc.pdf#page=36) | 按备择方向比较方差之比与卡方临界值 |
+
+## 高三选修的抽样、图形、音高与支出模型
+
+以下活动面向高三选修，每项各有一道基础题和迁移题。
+
+| 资料 | 原页 | 可在这页练习的判断 |
+| --- | --- | --- |
+| Richard Arnold · STAT392 Sample Surveys | [印刷第 134 页](https://homepages.ecs.vuw.ac.nz/~rarnold/STAT392/SampleSurveysBook/_book/SampleSurveysBook.pdf#page=134) | 把整群入样与组内抽取的概率相乘 |
+| The Koch Snowflake | [PDF 电子第 2 页（无印刷页码）](https://nrich.maths.org/content/id/15136/The%20Koch%20Snowflake.pdf#page=2) | 比较一轮边界替换后的周长与新增面积 |
+| SVG 1.1（第2版） | [PDF 电子第 173 页（无印刷页码）](https://www.w3.org/TR/SVG11/REC-SVG11-20110816.pdf#page=173) | 把向北为正的图上距离换成屏幕行列 |
+| Music Theory for the 21st-Century Classroom | [印刷第 479 页](https://musictheory.pugetsound.edu/hw/MusicTheory-Sep-2025.pdf#page=492) | 用有向半音差辨别移调和倒影 |
+| Principles of Economics 2e | [印刷第 889 页](https://assets.openstax.org/oscms-prodcms/media/documents/Economics2e-OP_s2jF42u.pdf#page=899) | 由支出关系求均衡与自主支出变动后的产出 |
+
+统计公报图1见2026年3月1日《人民日报》第5版，现价与不变价格的定义见第6版注[2]。两页均列入来源核对，分册的该项目继续待配。

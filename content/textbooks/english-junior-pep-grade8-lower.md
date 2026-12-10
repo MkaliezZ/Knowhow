@@ -242,3 +242,20 @@
 题目按本册义项选用。学生用 ski 表达雪上滑行，用 coach 指运动教练，用 can 指金属罐。练习还覆盖本册的问候和用餐用词。应用题要求先在同一单位下计算景观用地面积或容器体积，再填写英文数值和单位。
 
 在学习页选择英语、八年级、人教版初中英语（新教材）和八年级下册。可按「单元词项 · coach」或「字母表 · coach」进入同一题组。接口 `GET /api/practice/english-junior-pep-grade8-lower-lexicon` 返回两个来源及作答所用的题号。
+
+## 健康宣传册和自然奇观的英文读写
+
+在8处已登记栏目下增设8组书面选练。第33页只读2a图中标签，其余听力活动继续使用原入口。宣传册的设计、海报汇报及口语表达可另从课堂作品判断。
+
+| 单元及原页 | 页内学习任务 |
+|---|---|
+| Unit 2 · [印刷20／原图29](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/29.jpg) | 按英文小标题分放原因、表现和行动。 |
+| Unit 4 · [印刷33／原图42](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/42.jpg) | 用 over 保留英语测量标签的严格下界。 |
+| Unit 4 · [印刷35／原图44](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/44.jpg) | 按 thousand 分组读写英文测量大数。 |
+| Unit 4 · [印刷36／原图45](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/45.jpg) | 按问题寻找日期和对应事件，再读相邻句核对。 |
+| Unit 4 · [印刷37／原图46](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/46.jpg) | 用 until 读准一段使用时间的终点。 |
+| Unit 4 · [印刷39／原图48](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/48.jpg) | 在景点宣传中区分可以做的活动与也许遇到的景象。 |
+| Unit 4 · [印刷40／原图49](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/49.jpg) | 把海报中具名地点和未列名的其他地点分开转述。 |
+| Unit 4 · [印刷86／原图95](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/95.jpg) | 在英文最高级中保留 hot 限定的比较组。 |
+
+健康宣传册给出具体建议，缺少用记录调整个人习惯计划的步骤。海深示意图提供纵向深度数值，缺少测量平面距离用的地图比例尺。这两项原有册次缺口继续保留。

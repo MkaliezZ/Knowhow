@@ -32365,6 +32365,36 @@
             "english.choose-skimming-scanning-or-close-reading-to-answer-a-goal.pep-required-one-basic",
             "english.choose-skimming-scanning-or-close-reading-to-answer-a-goal.q3"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 4 The Wonders of Nature",
+          "chapter": "Unit 4 · Section B 阅读 · 高山探索说明 · 1b · 第36页 · 按问题寻找日期和对应事件，再读相邻句核对",
+          "location": "印刷第 36 页（国家平台第 45 图）。第36页1b和Scanning方法框要求找年份、专名、数值；同一段写先到第二台阶和随后登顶，必须核对数字所关联的事件。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/45.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=467816b8-e76c-43fc-afc7-91638f97dba8&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.choose-skimming-scanning-or-close-reading-to-answer-a-goal.pep8l-source-p36-basic",
+            "english.choose-skimming-scanning-or-close-reading-to-answer-a-goal.q4"
+          ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 4 The Wonders of Nature",
+          "chapter": "Unit 4 · Section B 阅读 · 高山探索说明",
+          "location": "印刷第 36 页（国家平台第 45 图）。第36页1b和Scanning方法框要求找年份、专名、数值；同一段写先到第二台阶和随后登顶，必须核对数字所关联的事件。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/45.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=467816b8-e76c-43fc-afc7-91638f97dba8&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.choose-skimming-scanning-or-close-reading-to-answer-a-goal.pep8l-source-p36-basic",
+            "english.choose-skimming-scanning-or-close-reading-to-answer-a-goal.q4"
+          ]
         }
       ]
     },
@@ -105459,6 +105489,21 @@
       "hint": "分开记录已确定日期的动作和截至发稿时的累计进度。",
       "feedback": "明确过去的 Monday 用过去时，延伸到写稿时的数量用现在完成时。",
       "transfer": true
+    },
+    {
+      "id": "english.choose-skimming-scanning-or-close-reading-to-answer-a-goal.pep8l-source-p36-basic",
+      "topic": "english.choose-skimming-scanning-or-close-reading-to-answer-a-goal",
+      "type": "choice",
+      "prompt": "You need the year the team first reached the summit from the north. The paragraph also mentions the Second Step and its height. What should you do first?",
+      "options": [
+        "Scan for dates, then read the nearby words to check which date goes with reaching the summit.",
+        "Choose the largest number on the page, without checking its unit.",
+        "Read only the title and guess the year from the topic."
+      ],
+      "correct": 0,
+      "hint": "A number is useful only after you match it to the event in the question.",
+      "feedback": "The reading box recommends scanning for dates and names. Nearby words distinguish a date for one event from a height or a date for another event.",
+      "transfer": false
     }
   ]
 }

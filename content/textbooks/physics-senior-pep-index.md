@@ -2,7 +2,7 @@
 
 六册人教版高中物理教材（2017 年版课标）各有一页按音序分栏的术语索引，共 267 条。下表“首见页”沿用原书索引标注，点击页码可直接阅读正文。六份 PDF 的文件页序均为印刷页加 5。正文中的括注提供了 265 条英文。另外两条在表中注明原文情况。
 
-244 条词条已核实对应同册学习目标。242 条在首见页已有定向基础题和迁移题，另 2 条可按同册知识点学习，尚待为首见页配题。其余 23 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
+251 条词条已核实对应同册学习目标。250 条在首见页已有定向基础题和迁移题，另 1 条可按同册知识点学习，尚待为首见页配题。其余 16 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
 
 | 册次 | 原书索引印刷页 | 词条 | 已核同册知识目标 | 首见页已有该点题组 | 已有目标待补首见页题组 | 待确认同册目标 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,8 +11,8 @@
 | 必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) | 51 | 51 | 51 | 0 | 0 |
 | 选择性必修第一册 | [第 121 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126) | 49 | 49 | 49 | 0 | 0 |
 | 选择性必修第二册 | [第 115 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=120) | 28 | 28 | 28 | 0 | 0 |
-| 选择性必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141) | 60 | 37 | 35 | 2 | 23 |
-| **合计** |  | **267** | **244** | **242** | **2** | **23** |
+| 选择性必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141) | 60 | 44 | 43 | 1 | 16 |
+| **合计** |  | **267** | **251** | **250** | **1** | **16** |
 
 短词按原书单列的词形核对。必修第二册列“功率”。必修第三册把“电势能”“电势”“电势差”分别指向第 28、29、31 页。选择性必修第一册分别列“光导纤维”“偏振光”和“激光”。表中保留各自的完整词形。 [必修第二册索引](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111) · [必修第三册索引](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) · [选择性必修第一册索引](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126)
 
@@ -3023,7 +3023,7 @@
 
 索引印刷第 136 页，PDF 第 141 页。 [国家平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2109c25c-2e52-4da3-8ab3-18cbe632ec11&catalogType=tchMaterial&subCatalog=dzjc) · [本册原书索引](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141)
 
-本册 60 条中 35 条已配首见页题组。本次核对前四章 16 个首见页，点开下表的“基础”或“迁移”可查看对应的题目与解析。第 19 页先划定系统再选状态参量，第 33 页用不同尺度的观察联系单晶体和多晶体。
+本册 60 条中 43 条已配首见页题组。第87、89、92、95页增补5组题，涉及8个术语。前次核对前四章16个首见页，点开下表的“基础”或“迁移”可查看对应的题目与解析。第 19 页先划定系统再选状态参量，第 33 页用不同尺度的观察联系单晶体和多晶体。
 
 | 术语 | 正文外文 | 首见页 | 同册对应学习目标 | 首见页定向题 |
 | --- | --- | ---: | --- | --- |
@@ -3035,10 +3035,10 @@
 | 布朗运动 | Brownian motion | [第 4 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=9) | 从悬浮颗粒轨迹区分布朗运动、分子运动和整体漂移 | 基础＋迁移 |
 | 查理定律 | Charles’ law | [第 27 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=32) | 按定量、定容条件选择压强与绝对温度的比例 | [基础](#e3-q-ace37fc19e) · [迁移](#e3-q-0570d26a60) |
 | 单晶体 | monocrystal | [第 33 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=38) | 由单个晶粒的方向性解释多晶材料的整体测量 | [基础](#e3-q-7fb6721168) · [迁移](#e3-q-b76ee1ff56) |
-| 德布罗意波 | de Broglie wave | [第 92 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=97) | 待确认同册目标 | — |
+| 德布罗意波 | de Broglie wave | [第 92 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=97) | 用动量反比关系比较实物粒子的物质波波长 | [基础](#e3-r78-6a55b1a209cd) · [迁移](#e3-r78-11dc87110c81) |
 | 电磁相互作用 | electromagnetic interaction | [第 115 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=120) | 待确认同册目标 | — |
-| 电子云 | electron cloud | [第 89 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=94) | 待确认同册目标 | — |
-| 定态 | stationary state | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 待确认同册目标 | — |
+| 电子云 | electron cloud | [第 89 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=94) | 用电子云点密度比较等体积区域出现的可能性 | [基础](#e3-r78-91edd0490225) · [迁移](#e3-r78-b89dc45600a5) |
+| 定态 | stationary state | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 在定态中按能量区分基态和激发态 | [基础](#e3-r78-a5a35cf3910f) · [迁移](#e3-r78-54cecb2b5a33) |
 | 多晶体 | polycrystal | [第 33 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=38) | 由单个晶粒的方向性解释多晶材料的整体测量 | [基础](#e3-q-7fb6721168) · [迁移](#e3-q-b76ee1ff56) |
 | 放射性 | radioactivity | [第 101 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=106) | 待确认同册目标 | — |
 | 分子动理论 | molecular kinetic theory | [第 6 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=11) | 用分子模型说明可见微粒的折线记录 | [基础](#e3-q-40b5ade0d7) · [迁移](#e3-q-ae48972bbb) |
@@ -3052,8 +3052,8 @@
 | 核子 | nucleon | [第 105 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=110) | 待确认同册目标 | — |
 | 黑体 | black body | [第 67 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=72) | 用同一光谱坐标比较黑体升温后的峰位置与总辐射 | 基础＋迁移 |
 | 黑体辐射 | black body radiation | [第 67 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=72) | 用同一光谱坐标比较黑体升温后的峰位置与总辐射 | 基础＋迁移 |
-| 基态 | ground state | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 待确认同册目标 | — |
-| 激发态 | excited state | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 待确认同册目标 | — |
+| 基态 | ground state | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 在定态中按能量区分基态和激发态 | [基础](#e3-r78-a5a35cf3910f) · [迁移](#e3-r78-54cecb2b5a33) |
+| 激发态 | excited state | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 在定态中按能量区分基态和激发态 | [基础](#e3-r78-a5a35cf3910f) · [迁移](#e3-r78-54cecb2b5a33) |
 | 结合能 | binding energy | [第 117 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=122) | 待确认同册目标 | — |
 | 截止频率 | cutoff frequency | [第 72 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=77) | 区分入射频率和光强对光电效应的作用 | 基础＋迁移 |
 | 绝热过程 | adiabatic process | [第 47 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=52) | 比较绝热搅拌与电功怎样改变同一系统 | [基础](#e3-q-bdb339d55e) · [迁移](#e3-q-fad3f82c04) |
@@ -3062,10 +3062,10 @@
 | 扩散 | diffusion | [第 3 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=8) | 用无搅拌对照区分扩散和整体流动 | 基础＋迁移 |
 | 理想气体 | ideal gas | [第 29 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=34) | 把理想气体的两个状态配对，核对固定气量适用范围 | 基础＋迁移 |
 | 链式反应 | chain reaction | [第 120 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=125) | 待确认同册目标 | — |
-| 量子力学 | quantum mechanics | [第 95 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=100) | 待确认同册目标 | — |
+| 量子力学 | quantum mechanics | [第 95 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=100) | 区分早期量子模型、量子力学与技术应用实例 | [基础](#e3-r78-f3c96c698283) · [迁移](#e3-r78-40ceb1c6f0c0) |
 | 毛细现象 | capillarity | [第 38 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=43) | 结合润湿和液面弯曲判断毛细上升或下降 | 基础＋迁移 |
 | 内能 | internal energy | [第 15 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=20) | 分清整体动能、分子热运动动能与分子势能 | [基础](#e3-q-cb0024330e) · [迁移](#e3-q-bffdcd45cf) |
-| 能级 | energy level | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 用固定谱线频率与亮度变化区分能级跃迁和总强度 | 本页未见该点题组 |
+| 能级 | energy level | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 从允许能级的差比较发出光子的频率 | [基础](#e3-r78-7379940c802a) · [迁移](#e3-r78-f5a6714ede24) |
 | 平衡态 | equilibrium state | [第 20 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=25) | 用多点多时刻的记录判断平衡态 | [基础](#e3-q-d5292e5ed1) · [迁移](#e3-q-305eef0a19) |
 | 强相互作用 | strong interaction | [第 116 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=121) | 待确认同册目标 | — |
 | 热力学第二定律 | second law of thermodynamics | [第 59 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=64) | 判断传热方向与是否有外界作用 | [基础](#e3-q-a38f78d779) · [迁移](#e3-q-c56c39fba5) |
@@ -3080,7 +3080,7 @@
 | 统计规律 | statistical regularity | [第 10 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=15) | 用重复分槽记录区分统计规律和单次结果 | [基础](#e3-q-d1f19e0234) · [迁移](#e3-q-5d53c5a344) |
 | 温标 | thermometric scale | [第 21 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=26) | 为热胀液柱选择测温性质和刻度标定 | [基础](#e3-q-8bd063307e) · [迁移](#e3-q-1370c017ee) |
 | 温度 | temperature | [第 20 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=25) | 按热接触和读数稳定条件判断温度计代表谁的温度 | 基础＋迁移 |
-| 物质波 | matter wave | [第 92 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=97) | 待确认同册目标 | — |
+| 物质波 | matter wave | [第 92 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=97) | 用动量反比关系比较实物粒子的物质波波长 | [基础](#e3-r78-6a55b1a209cd) · [迁移](#e3-r78-11dc87110c81) |
 | 逸出功 | work function | [第 73 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=78) | 用表列逸出功比较电子离开金属的最低能量 | [基础](#e3-q-58dc190b5d) · [迁移](#e3-q-6c53c32d4f) |
 | 阴极射线 | cathode ray | [第 78 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=83) | 待确认同册目标 | — |
 | 质量亏损 | mass deficit | [第 118 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=123) | 待确认同册目标 | — |
@@ -3377,4 +3377,88 @@
 <p>A. 应删去甲，因为支持光子的任何证据都会自动使波动观测失效<br>B. 两项都应删去，因为同一种光不能用于不同类型的实验<br>C. 应保留两项，因为光子证据补充了对光的认识，并不会取消已有的波动证据</p>
 <p>答案 C。波粒二象性要求解释两类表现；用光子说明能量、动量交换，并不等于把光当作经典小球或否定其波动性。</p>
 <p>题号 <code>physics.reconcile-localized-quantum-detections-with-a-reproducible-interference-pattern.index-s3-77-b7234-transfer</code></p>
+</details>
+
+### 原子结构与波粒二象性的首见页题目
+
+同一对题可说明多个同页术语。第108页给出衰变概念，原知识点的总体半衰期与单核随机性在第111页另有选练。
+
+<a id="e3-r78-a5a35cf3910f"></a>
+
+<details>
+<summary>第 87 页 · 基础 · 在本页的氢原子模型中，n=1 和 n=2 都对应确定的能量，n=1 能量更低。怎样给 n=2 标注？</summary>
+<p>A. 它是激发态，也是这个模型的一种定态　B. 它是基态，因为凡是定态都属于基态　C. 它一定不是定态，因为它的能量高于 n=1</p>
+<p>答案 A。定态具有确定的能量。基态特指最低能量的状态；比基态能量高的束缚定态可以是激发态。</p>
+</details>
+
+<a id="e3-r78-54cecb2b5a33"></a>
+
+<details>
+<summary>第 87 页 · 迁移 · 教具把三个允许的束缚定态能量标成 −9、−4、−1 个能量单位，这三个就是模型的全部定态。下列注释正确的是哪一项？</summary>
+<p>A. −1 对应基态，因为它的绝对值最小　B. 三个都标了能量，所以三个都是基态　C. −9 对应基态，另两个对应激发态；负号不会颠倒从低到高的顺序</p>
+<p>答案 C。−9&lt;−4&lt;−1，最低者才对应基态。把所有定态都称为基态，会漏掉高能的激发态。</p>
+</details>
+
+<a id="e3-r78-7379940c802a"></a>
+
+<details>
+<summary>第 87 页 · 基础 · 模型中 A、B、C 三个能级的能量为0、2、5个单位。已知 B→A 和 C→B 都能各发出一个光子。哪一个光子的频率较高？</summary>
+<p>A. B→A，因为终点的能量最低　B. C→B，因为前后相差3个能量单位　C. 两者一样，因为都只跨一个相邻编号</p>
+<p>答案 B。C→B和B→A分别释放3和2个能量单位。h相同，因此前者的光子频率较高。</p>
+</details>
+
+<a id="e3-r78-f5a6714ede24"></a>
+
+<details>
+<summary>第 87 页 · 迁移 · 模型中的 A→C 能量差是 A→B 的两倍，均发出一个光子。选择正确关系。</summary>
+<p>A. A→C 的光子频率为 A→B 的两倍　B. A→C 频率只有一半，因为终点换了　C. 两个频率必相同，因为初始状态相同</p>
+<p>答案 A。E光子＝hf＝能量差，能量差加倍则频率加倍。</p>
+</details>
+
+<a id="e3-r78-91edd0490225"></a>
+
+<details>
+<summary>第 89 页 · 基础 · 在同一氢原子状态的电子云示意图中，取两个相同大小的小体积，甲内点更密、乙内点较稀。按图意应怎样说明？</summary>
+<p>A. 一个电子每次都会先穿过乙，再穿过甲　B. 甲同时装有许多个氢原子的电子，而乙只能有一个　C. 按此状态重复制备和探测，位置落在甲体积内的可能性较大</p>
+<p>答案 C。本图用点密度表示位置概率密度。等体积下较密区域的出现机会更大，点的排列没有标出一个电子实际走过的路线。</p>
+</details>
+
+<a id="e3-r78-b89dc45600a5"></a>
+
+<details>
+<summary>第 89 页 · 迁移 · 两组同学在同一状态下独立重复定位，得到形状相似的点云。有人把第二组的点按横坐标连成折线，当作一个电子的路线。怎样评价？</summary>
+<p>A. 两幅点云相似，所以每次探测一定落在相同的点　B. 重复定位能比较位置分布；把不同次的点按横坐标连线，不能还原单个电子的运动路径　C. 用更多直线段连接，路线就一定是真实轨迹</p>
+<p>答案 B。点云提供总体位置分布，单次位置仍有不确定性。两组分布接近不提供逐时跟踪的证据。</p>
+</details>
+
+<a id="e3-r78-6a55b1a209cd"></a>
+
+<details>
+<summary>第 92 页 · 基础 · 两个单粒子模型中的动量大小分别为 p 与 3p。后者的物质波波长变为多少？</summary>
+<p>A. 前者的三分之一　B. 前者三倍　C. 前者九分之一</p>
+<p>答案 A。波长与动量成反比，动量提高三倍时波长变为三分之一。</p>
+</details>
+
+<a id="e3-r78-11dc87110c81"></a>
+
+<details>
+<summary>第 92 页 · 迁移 · 模拟记录中，甲粒子的质量是乙的两倍，甲的速度大小是乙的一半，二者均在非相对论范围。关于它们的德布罗意波，哪项成立？</summary>
+<p>A. 甲较重，所以物质波波长必定减半　B. 乙较快，所以物质波波长必定加倍　C. 动量大小相同，因此物质波波长相同</p>
+<p>答案 C。在给定条件下 p=mv，甲、乙动量大小相同，因而对应的德布罗意波波长相同。</p>
+</details>
+
+<a id="e3-r78-f3c96c698283"></a>
+
+<details>
+<summary>第 95 页 · 基础 · 第95页把早期量子论、量子力学和原子钟列入科学与技术发展的叙述。哪一项把三者的层次说明白了？</summary>
+<p>A. 原子钟就是量子力学本身，早期模型只是钟的不同零件　B. 早期具体模型有成功也有局限；量子力学提供更统一的微观描述，原子钟是相关应用实例　C. 量子力学建立后，早期模型曾正确解释过的实验事实就不再成立</p>
+<p>答案 B。新理论解释并扩展早期模型取得成功的范围。具体装置体现某种应用，不等于整个理论。</p>
+</details>
+
+<a id="e3-r78-40ceb1c6f0c0"></a>
+
+<details>
+<summary>第 95 页 · 迁移 · 科学展把原子钟和激光器都列为量子力学的应用，并在年表上把原子钟列在前面。有人据此断言后来的激光器必须装上原子钟才能工作。要检验这个说法，应再找什么证据？</summary>
+<p>A. 激光器的工作原理和实际设计资料，查看它的结构是否需要原子钟　B. 把年表上的两个年份之差算得更精确　C. 只要它们都能用量子力学解释，就可以确定其中一个必须装入另一个</p>
+<p>答案 A。原子钟和激光器都可用量子力学解释。应用同一理论、发明时间有先后，均不能推出一种装置是另一种装置的必需部件。</p>
 </details>

@@ -13951,6 +13951,30 @@
       "unlocks": "english.check-a-crossword-answer-against-an-english-definition-and-crossing-letters",
       "strength": "helpful",
       "reason": "确定英文释义限定的对象后，再用格数和交叉字母排除意义相近、拼写位置不符的词。"
+    },
+    {
+      "prerequisite": "english.organize-learned-english-phrases-in-a-labelled-chart",
+      "unlocks": "english.sort-english-brochure-notes-under-cause-sign-or-action-headings",
+      "strength": "helpful",
+      "reason": "先按栏目汇集同类表达，读宣传册时再检查每条文字是在解释原因、描述体验还是提出行动。"
+    },
+    {
+      "prerequisite": "math.translate-inequality-verbal-ceilings-floors-and-strictly",
+      "unlocks": "english.distinguish-a-lower-bound-from-an-exact-depth-in-english",
+      "strength": "helpful",
+      "reason": "严格下界不含端点。知道这个数学关系，才能用 over 转述鲸旁的深度标签而不把它改写为等于某一数值。"
+    },
+    {
+      "prerequisite": "english.nature-measurement-label-reference-and-units-in-english",
+      "unlocks": "english.distinguish-a-lower-bound-from-an-exact-depth-in-english",
+      "strength": "helpful",
+      "reason": "先把深度标签与对象和单位对上，再区分有确数的深度和只给下界的深度。"
+    },
+    {
+      "prerequisite": "english.read-an-english-year-and-keep-it-distinct-from-a-count",
+      "unlocks": "english.write-large-english-measurements-in-thousands-with-placeholders",
+      "strength": "helpful",
+      "reason": "区分年份的成组读法与表示测量数量的基数后，才能按 thousand 的数位读写景观高度和面积。"
     }
   ],
   "questions": []
