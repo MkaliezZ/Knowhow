@@ -21867,6 +21867,20 @@
           "chapter": "细胞培养的含义",
           "location": "词条解释细胞在实验室环境中的生长。核查一个具体样本的来源时，应查阅相应身份记录。",
           "reference": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/cell-culture"
+        },
+        {
+          "name": "美国加州大学圣克鲁兹分校 ENCODE 档案（成品证书）",
+          "volume": "正常成人真皮成纤维细胞 · 批号 7071701.2",
+          "grade": 11,
+          "band": "高中",
+          "unit": "成品证书第1页 · 环境与表型资料",
+          "chapter": "读出证书中环境说明和样本特征各在哪一栏",
+          "location": "资料第 1 页。这张单页证书把质检环境列在描述区，在另一栏单独报告了成纤维细胞相关表型的观察结果。",
+          "reference": "https://genome.ucsc.edu/encode/protocols/cell/human/NHDF7071701.2_Gingeras_protocol.pdf#page=1",
+          "diagnostic_questions": [
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.certificate-environment-and-observation",
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.q3"
+          ]
         }
       ]
     },
@@ -22701,6 +22715,20 @@
           "chapter": "What exactly is N? · experimental units and observational units",
           "location": "What exactly is N? · experimental units and observational units · PDF第1页 · 把相同对象的多张图、重复读数及真正独立的实验单位分别计数。",
           "reference": "https://pdixon.stat.iastate.edu/stat571/readings/Lazic%202018%20Replication.pdf#page=1"
+        },
+        {
+          "name": "美国加州大学圣克鲁兹分校 ENCODE 档案（成品证书）",
+          "volume": "正常成人真皮成纤维细胞 · 批号 0060801.3",
+          "grade": 11,
+          "band": "高中",
+          "unit": "成品证书第1页 · 批号与历史记录",
+          "chapter": "从两个货号和一个批号辨认独立记录",
+          "location": "资料第 1 页。表头并列两种交付形式。批号栏只列0060801.3，同一张证书另列组织来源和两种形式对应的代次说明。",
+          "reference": "https://genome.ucsc.edu/ENCODE/protocols/cell/human/NHDF0060801.3_Gingeras_protocol.pdf#page=1",
+          "diagnostic_questions": [
+            "biology.biotech-cell-batch-passage-and-comparability-records.certificate-two-order-numbers",
+            "biology.biotech-cell-batch-passage-and-comparability-records.certificate-history-missing"
+          ]
         }
       ]
     },
@@ -23178,6 +23206,21 @@
           "chapter": "Data Quality Assessment: A Reviewer’s Guide · non-detects",
           "location": "Data Quality Assessment: A Reviewer’s Guide · non-detects · PDF第21页 · 解释已完成检测的检出界限，把低于该界限、未取样和确认不存在分别记录。",
           "reference": "https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=21"
+        },
+        {
+          "name": "中国农业大学等 · 已发表食品资料（课堂补充阅读）",
+          "volume": "刺梨汁与饮料的成品记录 · 2025",
+          "grade": 11,
+          "band": "高中",
+          "unit": "期刊第10页 · 刺梨成品图3",
+          "chapter": "把刺梨成品曲线同果实参照和空白对读",
+          "location": "资料第 10 页。图3A将刺梨果实阳性参照、蒸馏水空白和饮料样本分别标注。C2与果实参照曲线都上升，空白接近基线。",
+          "reference": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12896-024-00933-7/MediaObjects/12896_2024_933_Fig3_HTML.png",
+          "reader": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11748555/figure/Fig3/",
+          "diagnostic_questions": [
+            "biology.biotech-dna-identification-evidence-in-finished-records.fruit-compare-reference-and-blank",
+            "biology.biotech-dna-identification-evidence-in-finished-records.q4"
+          ]
         }
       ]
     },
@@ -23281,6 +23324,21 @@
           "chapter": "PCR Tests · What do the results mean?",
           "location": "PCR Tests · What do the results mean? · 面向已给的书面报告，辨认检测对象、阳性含义与判断个体状况所需的其他证据。",
           "reference": "https://medlineplus.gov/lab-tests/pcr-tests/"
+        },
+        {
+          "name": "中国农业大学等 · 已发表食品资料（课堂补充阅读）",
+          "volume": "刺梨汁与饮料的成品记录 · 2025",
+          "grade": 11,
+          "band": "高中",
+          "unit": "期刊第10页 · 刺梨成品图3",
+          "chapter": "区分刺梨成品图中的累积信号与原样含量",
+          "location": "资料第 10 页。在图3A中，横轴是检测记录的进程，纵轴是荧光。样本栏和已知参照出现信号，图的纵轴没有标出饮料原来的DNA质量。",
+          "reference": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12896-024-00933-7/MediaObjects/12896_2024_933_Fig3_HTML.png",
+          "reader": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11748555/figure/Fig3/",
+          "diagnostic_questions": [
+            "biology.biotech-amplification-concept-and-signal-limits.fruit-read-signal-axis",
+            "biology.biotech-amplification-concept-and-signal-limits.fruit-report-function-limit"
+          ]
         }
       ]
     },
@@ -73244,6 +73302,96 @@
       ],
       "correct": 2,
       "transfer": false
+    },
+    {
+      "id": "biology.biotech-medium-purpose-versus-evidence-of-identity.certificate-environment-and-observation",
+      "topic": "biology.biotech-medium-purpose-versus-evidence-of-identity",
+      "prompt": "批号7071701.2的证书中，一栏记载质检所用环境，另一栏报告该批样本的一项表型特征。哪种读法符合两栏的用途？",
+      "hint": "分别找出哪一栏在描述条件，哪一栏在报告这批样本的观察结果。",
+      "feedback": "质检环境属于记录背景。表型栏给出样本特征的独立线索，两栏还要通过批号对应到同一份材料。",
+      "type": "choice",
+      "options": [
+        "用环境栏说明资料形成时的条件，用表型栏核对这批样本实际记录过的特征。",
+        "只要知道环境名称，就能给同一环境中的每个样本认定身份。",
+        "表型栏是在列可供样本选择的环境，批号只表示表格的页数。"
+      ],
+      "correct": 0,
+      "transfer": false
+    },
+    {
+      "id": "biology.biotech-cell-batch-passage-and-comparability-records.certificate-two-order-numbers",
+      "topic": "biology.biotech-cell-batch-passage-and-comparability-records",
+      "prompt": "一张证书表头列出两个订货号，但批号栏只有0060801.3。整理资料时，哪项计数有原页支持？",
+      "hint": "订货号、批号和代次各自回答不同的问题。",
+      "feedback": "订货号帮助区分交付形式。要数独立批次，须核对批号及来源，不能按同一张证书上出现了几列来数。",
+      "type": "choice",
+      "options": [
+        "共有两个独立供体，因为订货号有两个。",
+        "两个订货号涉及不同交付形式，现有证书只列一个批号。",
+        "代次栏出现数字2，所以可以登记两批。"
+      ],
+      "correct": 1,
+      "transfer": false
+    },
+    {
+      "id": "biology.biotech-cell-batch-passage-and-comparability-records.certificate-history-missing",
+      "topic": "biology.biotech-cell-batch-passage-and-comparability-records",
+      "prompt": "甲组把该证书的两张截图记成两个批次。乙组另找到一张同名样本卡，代次数字相同，批号却被裁掉。合并前该怎么记录？",
+      "hint": "同一文件出现几次与独立取自几批是不同的问题。",
+      "feedback": "同一批的重复截图不会产生独立记录。新卡片只有相同名称与代次，仍无法判断它是否来自另一批、是否可以直接合并。",
+      "type": "choice",
+      "options": [
+        "三份电子文件各算一批，都有相似的标题就足够。",
+        "只留下代次数字，再据数字大小判断每份记录的来源。",
+        "同一证书的两张截图合为一条来源；第三张保留待核，补齐批号、来源和记录时点后再比较。"
+      ],
+      "correct": 2,
+      "transfer": true
+    },
+    {
+      "id": "biology.biotech-dna-identification-evidence-in-finished-records.fruit-compare-reference-and-blank",
+      "topic": "biology.biotech-dna-identification-evidence-in-finished-records",
+      "prompt": "期刊图3A中，C2饮料与果实参照的曲线都上升，空白保持在接近基线处。对这份已制成的记录可作哪项说明？",
+      "hint": "从图例中分别找出样品、已知参照和空白，并说明结论所针对的对象。",
+      "feedback": "已知参照和空白为解释这一次结果提供依据。这些记录没有量出样品的全部成分或整条DNA的完整程度。",
+      "type": "choice",
+      "options": [
+        "曲线颜色接近果实外皮颜色，足以鉴定全部成分。",
+        "C2的结果支持其中有被记录的目标DNA片段，图中还给出了参照和背景以便核对。",
+        "空白平坦，说明这种饮料必定只有纯DNA。"
+      ],
+      "correct": 1,
+      "transfer": false
+    },
+    {
+      "id": "biology.biotech-amplification-concept-and-signal-limits.fruit-read-signal-axis",
+      "topic": "biology.biotech-amplification-concept-and-signal-limits",
+      "prompt": "图3A纵轴标着荧光，曲线随检测进程上升。有人把终点数值直接写成“这瓶饮料原有的DNA质量”。哪条批注准确？",
+      "hint": "先读纵轴表示什么，再看图里有没有给起始量的换算信息。",
+      "feedback": "报告中的上升信号对应目标片段在检测进程中的累积。图示没有提供将终点荧光直接换成样品原有质量的依据。",
+      "type": "choice",
+      "options": [
+        "纵轴表示检测中积累的信号，终点值不能直接当作原饮料的DNA质量。",
+        "纵轴表示饮料的总重量，只需把图上数值换成克。",
+        "已知参照只要出现过，图上所有数值就自动变成起始片段的个数。"
+      ],
+      "correct": 0,
+      "transfer": false
+    },
+    {
+      "id": "biology.biotech-amplification-concept-and-signal-limits.fruit-report-function-limit",
+      "topic": "biology.biotech-amplification-concept-and-signal-limits",
+      "prompt": "一个同学在展板上写“C2的目标片段有信号，说明加工后的饮料仍保有它在果实中的生物功能”。怎样修改有据可查？",
+      "hint": "已给出的是片段信号，展板想下结论的是另一项性质。",
+      "feedback": "目标片段的读数可以支持其存在。图中的参照和空白没有提供关于成品生物功能的测量。",
+      "type": "choice",
+      "options": [
+        "保留原句，任何能被记录的片段必然保留所有生物功能。",
+        "看曲线颜色是否鲜艳，再据颜色决定功能强弱。",
+        "记录该图支持出现目标片段的信号。要说具体功能仍然存在，需要相应的功能资料。"
+      ],
+      "correct": 2,
+      "transfer": true
     }
   ]
 }

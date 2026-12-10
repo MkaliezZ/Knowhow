@@ -20122,8 +20122,215 @@
       "content/standards/STATUS.md"
     ]
   },
+  "physics_selective_one_biology_evidence_pe_and_labor_source_practice": {
+    "recorded_on": "2026-12-09",
+    "baseline_commit": "102248dae631eb2be15c73e19cc131a923e4b914",
+    "catalog": {
+      "topics": 24098,
+      "questions": 130516,
+      "diagnostic_questions": 130500,
+      "diagnostic_topics": 24034,
+      "links": 33828,
+      "cross_subject_links": 5228,
+      "paired_diagnostic_topics": 22487,
+      "unpaired_diagnostic_topics": 1547
+    },
+    "changes": {
+      "topics": 11,
+      "questions": 94,
+      "diagnostic_questions": 94,
+      "diagnostic_topics": 11,
+      "links": 16,
+      "cross_subject_links": 1,
+      "paired_diagnostic_topics": 71,
+      "unpaired_diagnostic_topics": -60
+    },
+    "subjects": {
+      "physics": {
+        "activities": 18,
+        "distinct_target_topics": 16,
+        "closed_existing": 0,
+        "new_topics": 2,
+        "new_questions": 24,
+        "reused_questions": 12,
+        "distinct_questions": 36,
+        "new_links": 4,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "e1": 18
+        },
+        "append_sha256": "8308abba4561f8d206109438346c84c0107f8fa3b37c8eda13dc3c94b3137c2b"
+      },
+      "labor": {
+        "activities": 52,
+        "distinct_target_topics": 52,
+        "closed_existing": 47,
+        "new_topics": 5,
+        "new_questions": 26,
+        "reused_questions": 78,
+        "distinct_questions": 104,
+        "new_links": 7,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "compulsory-1-2": 7,
+          "compulsory-3-4": 11,
+          "compulsory-5-6": 13,
+          "compulsory-7-9": 11,
+          "gaz": 4,
+          "plan": 6
+        },
+        "append_sha256": "f8a3bf1dd39708f1a6b1079b68aec581d3b19cd8f4433d0a9b0e4f2267864e7e"
+      },
+      "biology": {
+        "activities": 4,
+        "distinct_target_topics": 4,
+        "closed_existing": 4,
+        "new_topics": 0,
+        "new_questions": 6,
+        "reused_questions": 2,
+        "distinct_questions": 8,
+        "new_links": 0,
+        "cross_subject_links": 0,
+        "source_groups": {
+          "certificate-a": 1,
+          "certificate-b": 1,
+          "fruit-figure": 2
+        },
+        "append_sha256": "112f4602dd5e2c4e0ab70acd4dfc8c7d65f111615b1ad80d5a011a75f09e1ff2"
+      },
+      "pe": {
+        "activities": 23,
+        "distinct_target_topics": 14,
+        "closed_existing": 9,
+        "new_topics": 4,
+        "new_questions": 38,
+        "reused_questions": 8,
+        "distinct_questions": 46,
+        "new_links": 5,
+        "cross_subject_links": 1,
+        "source_groups": {
+          "shanghai-grade2-lesson-6": 6,
+          "shanghai-grade3-lessons-1-2": 17
+        },
+        "append_sha256": "f6484d87bb9bc022b88c1ab631e0e1f56c80b68cb6b7ee44ef7855f1cf5a4bce"
+      }
+    },
+    "priority_nine": {
+      "topics": 8115,
+      "diagnostic_questions": 97103,
+      "with_page_reference": 8111,
+      "with_page_anchored_practice": 8108
+    },
+    "other_eight": {
+      "topics": 2415,
+      "diagnostic_questions": 6329,
+      "with_page_reference": 2018,
+      "with_page_anchored_practice": 875
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 7,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 319,
+      "信息科技": 220,
+      "体育与健康": 457,
+      "艺术": 485,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 59,
+      "综合实践活动": 0
+    },
+    "physics_index": {
+      "book_terms": 49,
+      "index_unique_activities": 38,
+      "index_unique_questions": 74,
+      "index_totals_after": {
+        "all": 267,
+        "matched": 230,
+        "first_page": 212,
+        "other_page": 18,
+        "unconfirmed": 37
+      }
+    },
+    "subject_notes": {
+      "物理": "人教高中物理选择性必修第一册49个索引词现均可从首见页按指定题组作答。",
+      "生物": "四个资料判读活动使用已出具的样品质检证书和期刊结果图。高中生物有7个在库点仍待配同页题组。",
+      "体育与健康": "沪教版二年级第六课及三年级前两课增加23项原页练习。知识性判断和实际运动表现分别记录。",
+      "劳动": "小学至高中47个旧点和5个新点均可按原页选练。义教使用教育部2022原版课标，高中使用2025课程方案及2020年指导纲要公报原页。地方教材及线下劳动表现仍须核对。"
+    },
+    "verification": {
+      "binary_sha256": "a9d3c53365d6e1fcd56c3b4403fae6dc2beb3ef51c294c2aa1dc3ee17d0b47ed",
+      "rust_tests": 189,
+      "clippy": true,
+      "format": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "graph_acyclic": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "new_activity_replay": {
+        "http_requests": 1545,
+        "interrupted": 97,
+        "edges": 16,
+        "activities": 97,
+        "correct_grades": 388,
+        "incorrect_grades_with_feedback": 194,
+        "completed_corrected_retries": 97,
+        "resumed_after_restart": 97,
+        "browser_graded": 194,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 97,
+        "browser_history_resumed": 97,
+        "separate_platform_and_direct_url": 89,
+        "sole_direct_url": 8
+      },
+      "r40_regression": {
+        "http_requests": 72,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 3,
+        "sole_direct_url": 1
+      },
+      "sqlite_readback": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 117,
+        "completed_two_answer_sessions": 404,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 101,
+        "distinct_question_pairs": 101,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "representative_subject_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 91
+      }
+    },
+    "indexes": [
+      "content/textbooks/physics-senior-pep-index.md",
+      "content/standards/biology.md",
+      "content/textbooks/physical-education-five-four.md",
+      "content/textbooks/labor-page-practice.md",
+      "content/standards/STATUS.md"
+    ]
+  },
   "next_focus": {
-    "subject": "九门优先学科登记 8,113 个知识点，其中 8,102 个可从同一原页完成基础题和迁移题。余下 11 个都在高中生物。其余八门普通学科还有 1,596 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
+    "subject": "九门优先学科登记 8,115 个知识点，其中 8,108 个可从同一原页完成基础题和迁移题。余下 7 个都在高中生物。其余八门普通学科还有 1,540 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

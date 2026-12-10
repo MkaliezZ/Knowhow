@@ -2,7 +2,7 @@
 
 上海小学为一至五年级，初中为六至九年级。针对沪教版学生用书，选择“体育与健康”、教材版本“沪教版体育与健康（五四学制）”和相应册次，可按原课目筛选和诊断。六年级全一册的教材定位在初中。体育与健康课标按学习成果划分四个水平，知识点的课标水平另按学习要求登记。一个知识点可供不同册次学习和复习。[上海市教委学制通知](https://edu.sh.gov.cn/xxgk_zcfg_jcjy/20200514/0015-gw_2042015001.html) · [国家课程用书目录](https://www.moe.gov.cn/srcsite/A26/s8001/202408/W020250418502592948423.pdf#page=23) · [2025 年修订课标](https://qn1-next.xuetangonline.com/17882549454821.pdf#page=14)
 
-已逐一核对国家平台学生用书的八张目录和 48 个课目首页。以下为每册六课的印刷首页，平台页序比印刷页码大 5。知识点详情链接到所配课目的原页。八册的课目首页共登记 65 个知识点、84 条定位。二年级第一至五课另有 42 项具体原页选练。八册合计 73 个不同知识点、126 条教材定位。
+已逐一核对国家平台学生用书的八张目录和 48 个课目首页。以下为每册六课的印刷首页，平台页序比印刷页码大 5。知识点详情链接到所配课目的原页。八册的课目首页共登记 65 个知识点、84 条定位。二年级六课共有 48 项指向正文页的选练，三年级第一、二课另有 17 项。八册合计 78 个不同知识点、149 条教材定位。
 
 | 学段和册次 | 六课首页 | 课目首页定位数 | 教材来源 |
 | --- | --- | ---: | --- |
@@ -103,3 +103,53 @@
 | [第 40 页 · 区分会说慢跑要点与现场完成](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/45.jpg) | 本课自评分别列出知道跑步姿势与能正确慢跑，也分别列出知道和完成反应练习。 | 由教师观察一小段实际慢跑，记录已经做到的一项姿态线索和下一次要观察的地方。 |
 
 第 24、33 页为各课导入，第 28 页是坚持锻炼与体育精神的延伸阅读。目录中的课名和原有知识点入口保留。第 35 页的反应题只比较同起点的当次抓尺记录。第 39 页的普通单人跳只复用共同计时、计数这一环节，课内示例和计数成绩只反映当次课堂任务。这三项活动在原册都面向二年级。反应沿用建议三年级的知识点，静动态平衡和共同计时沿用建议四年级的知识点。第 39 页共同计时的题证对应课标水平二的活动信号规则，同页个人进步的题证对应水平一。两人同走可观察是否协调；本组没有按固定音乐拍点判定节奏的任务。
+
+## 二年级第六课与三年级第一、二课原页选练
+
+二年级第六课从印刷第 41 页开始。第 41 页提出种类、礼仪和学习益处三个问题，第 42–47 页各有一项选练。三年级第一、二课从第 1 页连到第 15 页，共 17 项选练。选择沪教版五四学制相应年级的全一册，在课名下选具体目标。两册的国家平台图号均比印刷页大 5。
+
+### 二年级 · 第6课 博大精深的中华武术
+
+本课共 6 项，每项各有一道基础题、一道迁移题。表中的建议年级是知识点可复用的教学年级，原册入口按本课的实际年级登记。 [教材目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/5.jpg) · [教材阅读器](https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=b5a8e8f4-30e8-f2b1-fac5-8578755886c1&catalogType=tchMaterial&subCatalog=tchMaterial)
+
+| 原页与活动 | 课内依据 | 知识点建议年级 | 课堂观察 |
+| --- | --- | ---: | --- |
+| [第 42 页 · 读出武术作为传统体育的来历](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/47.jpg) | 正文介绍武术由人们在长期生产生活中创造发展，并作为体育文化得到传承。 | 2 | 给虚构的校园体育展选择一句能介绍文化传承的说明；只使用读到的资料。 |
+| [第 43 页 · 从图注区分拳术名称和类别](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/48.jpg) | “多姿多彩的武术”以传统拳术和器械类作区分，图注举出太极拳、南拳等拳术。 | 2 | 用校园展览的文字图签分组，并说出一种分组依据。 |
+| [第 44 页 · 分清体育项目图签和文学故事](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/49.jpg) | 上半页是体育器械项目的配图，下方知识栏借《西游记》的金箍棒讲文学形象。 | 2 | 从两段短说明中分辨教材图签和虚构故事，不使用或模仿器械。 |
+| [第 45 页 · 区分看过的表演与自己的练习记录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/50.jpg) | 页面由春节晚会表演引出，要求在自己认识的器物图片下面打勾。 | 4 | 在虚构观看记录上写明节目和观看方式；只在真实练习发生时另记一次练习。 |
+| [第 46 页 · 说明抱拳礼在展示交流中的作用](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/51.jpg) | 页面把抱拳礼列在礼仪栏目，明确请学生讨论它的意义及可使用的场合。 | 2 | 在教师安排的问候环节观察是否尊重同伴；可用语言或情境卡回答。 |
+| [第 47 页 · 给“知道礼仪”和“实际问好”分别找证据](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/52.jpg) | 自评表将知道何时行礼和在课内、课外活动时主动问好分开。 | 2 | 在约定的开场或结束环节观察真实问候；口头说明和行动证据分别记录。 |
+
+### 三年级 · 第1课 参加适合自己的体育锻炼
+
+本课共 9 项，每项各有一道基础题、一道迁移题。表中的建议年级是知识点可复用的教学年级，原册入口按本课的实际年级登记。 [教材目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/5.jpg) · [教材阅读器](https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=c67232a7-ce98-d1d3-bbc6-b96f3c5a8414&catalogType=tchMaterial&subCatalog=tchMaterial)
+
+| 原页与活动 | 课内依据 | 知识点建议年级 | 课堂观察 |
+| --- | --- | ---: | --- |
+| [第 1 页 · 跑动中出现明显头晕时停下并报告](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/6.jpg) | 开篇故事写到乐乐未经准备就快跑，随后头晕、气喘并坐倒；页面提出应考虑身体情况。 | 4 | 使用虚构故事讨论向老师说清哪里不舒服。实际出现明显不适时立即停止活动并求助。 |
+| [第 2 页 · 从参加理由识别真正喜欢的项目](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/7.jpg) | 教材从游泳、跑步和足球举例，写出不同参与者喜欢各个项目的不同理由。 | 3 | 从本校可参加的活动中说出自己的偏好和一个理由，可以保留与同伴不同的选择。 |
+| [第 3 页 · 把个人练习目标与合适项目配对](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/8.jpg) | 页面举例说明锻炼内容应考虑自己的目前情况，图文分别说明上肢和下肢等练习目标。 | 3 | 用教师给定的活动卡说明选择理由，实际项目和难度由教师按个体情况安排。 |
+| [第 3 页 · 找出练习“持续活动”这一特征](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/8.jpg) | 正文列举持续一段时间的快走或慢跑，和针对不同部位力量的其他项目作区分。 | 3 | 按活动卡说明哪项强调持续参与；距离和时间由教师结合情况安排。 |
+| [第 4 页 · 从自己的记录选下一项练习](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/9.jpg) | 自学园地列出体质测试项目，请学生先看一份真实结果，再针对薄弱项目选择可坚持的内容。 | 3 | 用匿名或虚构项目表选一项短期练习；真实结果可由学生私下与教师讨论。 |
+| [第 5 页 · 依据本次的身体感受向老师提出调整](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/10.jpg) | 页面结合跑后气喘、明显不适的故事，提示锻炼时应关注当时的运动负荷。 | 4 | 用活动卡复述观察和安全选择；在实际课上遇到不适应停下报告。 |
+| [第 6 页 · 从能否连贯说话描述当次有氧活动感受](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/11.jpg) | “说话测试法”根据运动中能否较连贯地说话来粗略感受强度。书页另设运动感受记录表。 | 3 | 只解读虚构记录。常规活动中如有明显不适，立即停下报告；不组织学生为测极限而加量。 |
+| [第 6 页 · 把同伴亲口报告的感受记入对应项目](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/11.jpg) | 下半页让小组记录不同运动项目中的身体感受，再联系个人情况提出建议。 | 2 | 用教师给定的虚构记录填入对应栏。实际记录应尊重个人意愿，不要求公布健康信息。 |
+| [第 7 页 · 从自评区分喜欢、会选择与实际坚持](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/12.jpg) | 本课自评将了解自己喜爱的项目、依据体能水平选择内容、持续参加等表现分列。 | 3 | 根据一张计划和一周实际记录，分别给“选择”和“坚持”寻找证据。 |
+
+### 三年级 · 第2课 学会调节情绪
+
+本课共 8 项，每项各有一道基础题、一道迁移题。表中的建议年级是知识点可复用的教学年级，原册入口按本课的实际年级登记。 [教材目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/5.jpg) · [教材阅读器](https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=c67232a7-ce98-d1d3-bbc6-b96f3c5a8414&catalogType=tchMaterial&subCatalog=tchMaterial)
+
+| 原页与活动 | 课内依据 | 知识点建议年级 | 课堂观察 |
+| --- | --- | ---: | --- |
+| [第 8 页 · 队员意见不同时先停止指责再商量](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/13.jpg) | 开篇写到接力顺序意见不一致时用冲人发火的方式表达，影响同伴关系与合作。 | 4 | 用虚构接力名单轮流说明建议；教师可观察是否听完别人的意见并协商分工。 |
+| [第 9 页 · 分清情绪、表情和表达方式](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/14.jpg) | “情绪那些事”说明情绪可通过语言、动作、态度和声音等方式表现，同一件事不同人的反应可以不同。 | 3 | 从虚构故事中分别指出人物自己的感受和旁人能观察到的动作。 |
+| [第 10 页 · 从情境分辨害怕的提示和采取的行动](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/15.jpg) | 页面说明害怕有时会提醒人避开危险，也提出要用合适的方法表达情绪。 | 3 | 用情境卡说出人物报告的感受和在教师指导下可采取的安全选择。 |
+| [第 11 页 · 向可信的人表达难过或生气](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/16.jpg) | “合理宣泄”建议在悲伤、生气时向父母、老师或信任的同学倾诉。 | 2 | 用虚构困难练习一句说明感受和需要的请求，学生可选择不讲私人经历。 |
+| [第 12 页 · 按当前需要选择求助或转移注意](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/17.jpg) | 本页分开说明自我暗示、勇于求助和情绪转移等办法，举出向他人求助与听音乐等例子。 | 6 | 根据虚构情境选办法并说明选择理由；持续困扰可找可信成人支持。 |
+| [第 13 页 · 选择喜欢并适合自己的活动后观察感受](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/18.jpg) | 本页用伸展、跑步和打球等情境讨论运动与情绪调节。 | 6 | 只在常规教师安排下选择适宜的轻松活动，自愿报告活动前后感受。 |
+| [第 14 页 · 用观察小记分列事情、情绪和表达影响](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/19.jpg) | 观察表把发生日期、情绪类型、表达方式、是否合适、如何调节分别设栏。 | 3 | 使用虚构或自愿匿名的事件，填清实际观察和事后建议，分享前征得同意。 |
+| [第 15 页 · 用事例检验自己会不会选择情绪调节办法](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/c67232a7-ce98-d1d3-bbc6-b96f3c5a8414.t/zh-CN/1755146959013/transcode/image/20.jpg) | 课末将知道办法、交流表达方式、与同伴合作应用等自评项目分开。 | 6 | 选一张虚构情境卡，说明准备怎样处理并在事后回看是否有帮助。 |
+
+二年级第 42–44 页按教材明示的项目、类别和文体安排文化阅读。第 45 页只核对是否实际看过表演，第 46、47 页区分说得出礼仪和真实致意。三年级第 6 页的说话观察是对当次感受的粗略说明，不能换算心率或用来诊断。课堂无需追求力竭；出现明显不适应立即停止并告诉成人。第 8–15 页可使用虚构角色或自愿匿名的观察记录，避免替同伴判定没有说出的心情。 [国家卫生健康委儿童青少年身体活动强度分级](https://www.nhc.gov.cn/wjw/c100378/202412/f3f58b54fbeb4c87b14164fac898bf08/files/1736390749000_59785.pdf#page=30)

@@ -2,17 +2,17 @@
 
 六册人教版高中物理教材（2017 年版课标）各有一页按音序分栏的术语索引，共 267 条。下表“首见页”沿用原书索引标注，点击页码可直接阅读正文。六份 PDF 的文件页序均为印刷页加 5。正文中的括注提供了 265 条英文。另外两条在表中注明原文情况。
 
-226 条词条已核实对应同册学习目标。186 条在首见页已有定向基础题和迁移题，另 40 条可按同册知识点学习，尚待为首见页配题。其余 41 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
+230 条词条已核实对应同册学习目标。212 条在首见页已有定向基础题和迁移题，另 18 条可按同册知识点学习，尚待为首见页配题。其余 37 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
 
 | 册次 | 原书索引印刷页 | 词条 | 已核同册知识目标 | 首见页已有该点题组 | 已有目标待补首见页题组 | 待确认同册目标 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 必修第一册 | [第 125 页](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=130) | 53 | 53 | 53 | 0 | 0 |
 | 必修第二册 | [第 106 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111) | 26 | 26 | 26 | 0 | 0 |
 | 必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) | 51 | 51 | 51 | 0 | 0 |
-| 选择性必修第一册 | [第 121 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126) | 49 | 45 | 23 | 22 | 4 |
+| 选择性必修第一册 | [第 121 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126) | 49 | 49 | 49 | 0 | 0 |
 | 选择性必修第二册 | [第 115 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=120) | 28 | 21 | 15 | 6 | 7 |
 | 选择性必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141) | 60 | 30 | 18 | 12 | 30 |
-| **合计** |  | **267** | **226** | **186** | **40** | **41** |
+| **合计** |  | **267** | **230** | **212** | **18** | **37** |
 
 短词按原书单列的词形核对。必修第二册列“功率”。必修第三册把“电势能”“电势”“电势差”分别指向第 28、29、31 页。选择性必修第一册分别列“光导纤维”“偏振光”和“激光”。表中保留各自的完整词形。 [必修第二册索引](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111) · [必修第三册索引](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) · [选择性必修第一册索引](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126)
 
@@ -1868,57 +1868,720 @@
 
 索引印刷第 121 页，PDF 第 126 页。 [国家平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=346c3c04-1663-472c-849e-ff876dcf293f&catalogType=tchMaterial&subCatalog=dzjc) · [本册原书索引](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126)
 
+本册 49 个术语共用 38 个首见页活动。第 71 页以水波和挡板练习反射角，第 72 页分别用深浅水域和狭缝判断折射、衍射。三种现象各有一对基础题与迁移题。
+
 | 术语 | 正文外文 | 首见页 | 同册对应学习目标 | 首见页定向题 |
 | --- | --- | ---: | --- | --- |
-| 波 | wave | [第 62 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=67) | 按扰动到达次序解释远处质点的延迟起振 | 基础＋迁移 |
-| 波长 | wavelength | [第 68 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=73) | 按空间快照和定点时间记录分别读取波长、周期 | 基础＋迁移 |
-| 波峰 | wave crest | [第 64 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=69) | 待确认同册目标 | — |
-| 波谷 | wave trough | [第 64 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=69) | 待确认同册目标 | — |
-| 冲量 | impulse | [第 6 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=11) | 用合力—时间图的有向面积求冲量和动量改变 | 本页未见该点题组 |
-| 单摆 | simple pendulum | [第 46 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=51) | 用有效摆长和小角条件比较单摆周期 | 本页未见该点题组 |
-| 动量 | momentum | [第 4 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=9) | 先统一参考系和正方向，再求几个物体的总动量 | 基础＋迁移 |
-| 动量定理 | theorem of momentum | [第 7 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=12) | 用合力—时间图的有向面积求冲量和动量改变 | 基础＋迁移 |
-| 动量守恒定律 | law of conservation of momentum | [第 13 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=18) | 先划系统边界再应用动量守恒 | 基础＋迁移 |
-| 多普勒效应 | Doppler effect | [第 79 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=84) | 从反射波的频移推断沿探测线方向的运动分量 | 本页未见该点题组 |
-| 反冲 | recoil | [第 25 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=30) | 用反冲演示中的系统动量配对解释两部分反向运动 | 本页未见该点题组 |
-| 反射 | reflection | [第 71 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=76) | 用固定端与自由端的位移条件解释绳脉冲反射 | 本页未见该点题组 |
-| 非弹性碰撞 | inelastic collision | [第 22 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=27) | 用碰前后总动能与动量区分弹性和非弹性碰撞 | 基础＋迁移 |
-| 干涉 | interference | [第 77 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=82) | 用频率和相对相位稳定性判断是否有固定干涉图样 | 本页未见该点题组 |
-| 共振 | resonance | [第 56 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=61) | 分开自由振动频率、驱动频率和共振时振幅 | 基础＋迁移 |
-| 固有频率 | natural frequency | [第 54 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=59) | 分开自由振动频率、驱动频率和共振时振幅 | 本页未见该点题组 |
-| 光导纤维 | optical fiber | [第 93 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=98) | 用光纤芯层与包层的折射率条件解释导光和过弯损耗 | 基础＋迁移 |
-| 光密介质 | optically denser medium | [第 90 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=95) | 用介质顺序和入射角判断全反射 | 本页未见该点题组 |
-| 光疏介质 | optically thinner medium | [第 90 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=95) | 用介质顺序和入射角判断全反射 | 本页未见该点题组 |
-| 赫兹 | hertz | [第 37 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=42) | 待确认同册目标 | — |
-| 横波 | transverse wave | [第 64 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=69) | 比较质点振动方向与传播方向，区分横波和纵波 | 基础＋迁移 |
-| 回复力 | restoring force | [第 43 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=48) | 由回复力的方向和大小识别简谐运动模型 | 基础＋迁移 |
-| 激光 | laser | [第 111 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=116) | 分开检验激光的方向性、谱宽和相干性，并匹配用途 | 本页未见该点题组 |
-| 机械波 | mechanical wave | [第 65 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=70) | 区分介质质点振动与波形传播 | 本页未见该点题组 |
-| 机械振动 | mechanical vibration | [第 32 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=37) | 待确认同册目标 | — |
-| 简谐波 | simple harmonic wave | [第 67 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=72) | 用波形移动方向和局部坡度判断质点此刻怎样振动 | 基础＋迁移 |
-| 简谐运动 | simple harmonic motion | [第 35 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=40) | 用多周期图和对称性区分普通周期运动与简谐运动 | 本页未见该点题组 |
-| 介质 | medium | [第 65 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=70) | 区分介质质点振动与波形传播 | 本页未见该点题组 |
-| 临界角 | critical angle | [第 91 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=96) | 用临界角估两种介质折射率的比值并识别边界情形 | 本页未见该点题组 |
-| 内力 | internal force | [第 13 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=18) | 先划系统边界再应用动量守恒 | 基础＋迁移 |
-| 偏振光 | polarized light | [第 110 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=115) | 用偏振片旋转与对照辨认光的横向选择性 | 基础＋迁移 |
-| 频率 | frequency | [第 37 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=42) | 从时标与位移刻度分别读周期和振幅，再计算角频率 | 基础＋迁移 |
-| 平衡位置 | equilibrium position | [第 32 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=37) | 先用对称上下限找平衡位置，再读简谐振幅 | 本页未见该点题组 |
-| 全反射 | total reflection | [第 91 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=96) | 用介质顺序和入射角判断全反射 | 基础＋迁移 |
-| 受迫振动 | forced vibration | [第 55 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=60) | 由振幅包络和外界供能记录区分自由衰减与受迫振动 | 本页未见该点题组 |
-| 弹簧振子 | spring oscillator | [第 32 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=37) | 在可比的理想弹簧模型中比较质量和劲度对周期的影响 | 本页未见该点题组 |
-| 弹性碰撞 | elastic collision | [第 22 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=27) | 用碰前后总动能与动量区分弹性和非弹性碰撞 | 基础＋迁移 |
-| 外力 | external force | [第 13 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=18) | 先划系统边界再应用动量守恒 | 基础＋迁移 |
-| 系统 | system | [第 13 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=18) | 先划系统边界再应用动量守恒 | 基础＋迁移 |
-| 相位 | phase | [第 38 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=43) | 用相位和过中线方向辨认振动状态及下一个关键时刻 | 基础＋迁移 |
-| 相位差 | phase difference | [第 38 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=43) | 用频率和相对相位稳定性判断是否有固定干涉图样 | 本页未见该点题组 |
-| 衍射 | diffraction | [第 72 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=77) | 按开口宽度与波长比较衍射程度 | 本页未见该点题组 |
-| 折射 | refraction | [第 72 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=77) | 判断空气与水交界的折射偏折 | 本页未见该点题组 |
-| 折射定律 | refraction law | [第 86 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=91) | 认准界面法线和来光介质，再用折射定律计算 | 基础＋迁移 |
-| 折射率 | refractive index | [第 86 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=91) | 由入射角和折射角的正弦配对拟合，核对折射率和零点误差 | 本页未见该点题组 |
-| 振幅 | amplitude | [第 36 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=41) | 先用对称上下限找平衡位置，再读简谐振幅 | 本页未见该点题组 |
-| 周期 | period | [第 37 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=42) | 从时标与位移刻度分别读周期和振幅，再计算角频率 | 基础＋迁移 |
-| 纵波 | longitudinal wave | [第 64 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=69) | 比较质点振动方向与传播方向，区分横波和纵波 | 基础＋迁移 |
-| 阻尼振动 | damped vibration | [第 54 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=59) | 由振幅包络和外界供能记录区分自由衰减与受迫振动 | 基础＋迁移 |
+| 波 | wave | [第 62 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=67) | 按扰动到达次序解释远处质点的延迟起振 | [基础](#e1-q-55aad40c7) · [迁移](#e1-q-b1bba0d69) |
+| 波长 | wavelength | [第 68 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=73) | 按空间快照和定点时间记录分别读取波长、周期 | [基础](#e1-q-6abcd9fa0) · [迁移](#e1-q-9f6e77bb3) |
+| 波峰 | wave crest | [第 64 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=69) | 在横波的同一时刻找出波峰和波谷 | [基础](#e1-q-5c61113f7) · [迁移](#e1-q-fa5dfb0d7) |
+| 波谷 | wave trough | [第 64 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=69) | 在横波的同一时刻找出波峰和波谷 | [基础](#e1-q-5c61113f7) · [迁移](#e1-q-fa5dfb0d7) |
+| 冲量 | impulse | [第 6 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=11) | 按力的方向和作用时长比较冲量 | [基础](#e1-q-2e178616a) · [迁移](#e1-q-eab2241a8) |
+| 单摆 | simple pendulum | [第 46 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=51) | 检查实际摆能否近似为单摆 | [基础](#e1-q-721fa8fa9) · [迁移](#e1-q-253da902f) |
+| 动量 | momentum | [第 4 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=9) | 先统一参考系和正方向，再求几个物体的总动量 | [基础](#e1-q-017d87c57) · [迁移](#e1-q-14c439235) |
+| 动量定理 | theorem of momentum | [第 7 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=12) | 用合力—时间图的有向面积求冲量和动量改变 | [基础](#e1-q-2e178616a) · [迁移](#e1-q-8acf64e51) |
+| 动量守恒定律 | law of conservation of momentum | [第 13 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=18) | 先划系统边界再应用动量守恒 | [基础](#e1-q-855d0c159) · [迁移](#e1-q-530a0fbc4) |
+| 多普勒效应 | Doppler effect | [第 79 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=84) | 把波源频率和观察者收到的频率分开 | [基础](#e1-q-5b3d537cb) · [迁移](#e1-q-a0cdf0e24) |
+| 反冲 | recoil | [第 25 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=30) | 用初始总动量解释模型小车的反向运动 | [基础](#e1-q-fb64c364a) · [迁移](#e1-q-43af9d79e) |
+| 反射 | reflection | [第 71 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=76) | 用水波射线和挡板法线检验反射方向 | [基础](#e1-q-987ede032) · [迁移](#e1-q-06a6f810e) |
+| 非弹性碰撞 | inelastic collision | [第 22 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=27) | 用碰前后总动能与动量区分弹性和非弹性碰撞 | [基础](#e1-q-5416da77f) · [迁移](#e1-q-231fbdd73) |
+| 干涉 | interference | [第 77 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=82) | 从同源扬声器的强弱位置识别稳定干涉 | [基础](#e1-q-2dd9eea48) · [迁移](#e1-q-e8a07582a) |
+| 共振 | resonance | [第 56 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=61) | 分开自由振动频率、驱动频率和共振时振幅 | [基础](#e1-q-5de167841) · [迁移](#e1-q-a6ec7ef22) |
+| 固有频率 | natural frequency | [第 54 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=59) | 从自由释放记录辨认系统自身的振动频率 | [基础](#e1-q-779612179) · [迁移](#e1-q-3ae38f5c1) |
+| 光导纤维 | optical fiber | [第 93 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=98) | 用光纤芯层与包层的折射率条件解释导光和过弯损耗 | [基础](#e1-q-fdcb1bcd5) · [迁移](#e1-q-1080ac3e5) |
+| 光密介质 | optically denser medium | [第 90 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=95) | 按两侧折射率比较光密与光疏并判断偏折 | [基础](#e1-q-e04487fe4) · [迁移](#e1-q-0881796ab) |
+| 光疏介质 | optically thinner medium | [第 90 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=95) | 按两侧折射率比较光密与光疏并判断偏折 | [基础](#e1-q-e04487fe4) · [迁移](#e1-q-0881796ab) |
+| 赫兹 | hertz | [第 37 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=42) | 按完整振动次数用赫兹记录频率 | [基础](#e1-q-ca2b6a8d0) · [迁移](#e1-q-bb16dde74) |
+| 横波 | transverse wave | [第 64 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=69) | 比较质点振动方向与传播方向，区分横波和纵波 | [基础](#e1-q-42257e2ec) · [迁移](#e1-q-b2ddf017a) |
+| 回复力 | restoring force | [第 43 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=48) | 由回复力的方向和大小识别简谐运动模型 | [基础](#e1-q-eed4c26cd) · [迁移](#e1-q-ad106d69f) |
+| 激光 | laser | [第 111 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=116) | 用稳定相位关系辨别激光相干性的证据 | [基础](#e1-q-e2a03f751) · [迁移](#e1-q-784d02e45) |
+| 机械波 | mechanical wave | [第 65 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=70) | 用相邻质点的运动解释机械波在介质中传递什么 | [基础](#e1-q-be6834951) · [迁移](#e1-q-546096a97) |
+| 机械振动 | mechanical vibration | [第 32 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=37) | 在弹簧振子模型中找出系统和平衡位置 | [基础](#e1-q-820f6bd93) · [迁移](#e1-q-3d530e2a2) |
+| 简谐波 | simple harmonic wave | [第 67 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=72) | 用波形移动方向和局部坡度判断质点此刻怎样振动 | [基础](#e1-q-6102b0e1a) · [迁移](#e1-q-8b37515a0) |
+| 简谐运动 | simple harmonic motion | [第 35 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=40) | 用多周期图和对称性区分普通周期运动与简谐运动 | [基础](#e1-q-48116c4f2) · [迁移](#e1-q-d601b252b) |
+| 介质 | medium | [第 65 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=70) | 用相邻质点的运动解释机械波在介质中传递什么 | [基础](#e1-q-be6834951) · [迁移](#e1-q-546096a97) |
+| 临界角 | critical angle | [第 91 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=96) | 用临界角估两种介质折射率的比值并识别边界情形 | [基础](#e1-q-1122a02bb) · [迁移](#e1-q-8fcfa5d77) |
+| 内力 | internal force | [第 13 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=18) | 先划系统边界再应用动量守恒 | [基础](#e1-q-855d0c159) · [迁移](#e1-q-530a0fbc4) |
+| 偏振光 | polarized light | [第 110 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=115) | 用偏振片旋转与对照辨认光的横向选择性 | [基础](#e1-q-e92e1350e) · [迁移](#e1-q-41b350b9d) |
+| 频率 | frequency | [第 37 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=42) | 从时标与位移刻度分别读周期和振幅，再计算角频率 | [基础](#e1-q-4c9a724a8) · [迁移](#e1-q-4801c9070) |
+| 平衡位置 | equilibrium position | [第 32 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=37) | 在弹簧振子模型中找出系统和平衡位置 | [基础](#e1-q-820f6bd93) · [迁移](#e1-q-3d530e2a2) |
+| 全反射 | total reflection | [第 91 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=96) | 用介质顺序和入射角判断全反射 | [基础](#e1-q-db037aee3) · [迁移](#e1-q-35323e962) |
+| 受迫振动 | forced vibration | [第 55 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=60) | 用稳态记录辨认受迫振动的频率 | [基础](#e1-q-5de167841) · [迁移](#e1-q-87edeea26) |
+| 弹簧振子 | spring oscillator | [第 32 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=37) | 在弹簧振子模型中找出系统和平衡位置 | [基础](#e1-q-820f6bd93) · [迁移](#e1-q-3d530e2a2) |
+| 弹性碰撞 | elastic collision | [第 22 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=27) | 用碰前后总动能与动量区分弹性和非弹性碰撞 | [基础](#e1-q-5416da77f) · [迁移](#e1-q-231fbdd73) |
+| 外力 | external force | [第 13 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=18) | 先划系统边界再应用动量守恒 | [基础](#e1-q-855d0c159) · [迁移](#e1-q-530a0fbc4) |
+| 系统 | system | [第 13 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=18) | 先划系统边界再应用动量守恒 | [基础](#e1-q-855d0c159) · [迁移](#e1-q-530a0fbc4) |
+| 相位 | phase | [第 38 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=43) | 用相位和过中线方向辨认振动状态及下一个关键时刻 | [基础](#e1-q-ed5367bef) · [迁移](#e1-q-970652c28) |
+| 相位差 | phase difference | [第 38 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=43) | 用同频振动的初相位比较超前和落后 | [基础](#e1-q-ef877774a) · [迁移](#e1-q-6ea41d70b) |
+| 衍射 | diffraction | [第 72 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=77) | 以水波波长和狭缝宽度比较衍射范围 | [基础](#e1-q-98ee0ae68) · [迁移](#e1-q-db8ac9efe) |
+| 折射 | refraction | [第 72 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=77) | 根据波是否越过深浅交界辨认水波的折射 | [基础](#e1-q-c020f7223) · [迁移](#e1-q-12bdf4811) |
+| 折射定律 | refraction law | [第 86 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=91) | 认准界面法线和来光介质，再用折射定律计算 | [基础](#e1-q-114071c25) · [迁移](#e1-q-11f8fe36e) |
+| 折射率 | refractive index | [第 86 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=91) | 由入射角和折射角的正弦配对拟合，核对折射率和零点误差 | [基础](#e1-q-8ab5f61e0) · [迁移](#e1-q-6f274db11) |
+| 振幅 | amplitude | [第 36 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=41) | 从两端位置判断振幅及相对平衡点的位移 | [基础](#e1-q-40a6e2d04) · [迁移](#e1-q-8e066d68c) |
+| 周期 | period | [第 37 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=42) | 从时标与位移刻度分别读周期和振幅，再计算角频率 | [基础](#e1-q-4c9a724a8) · [迁移](#e1-q-4801c9070) |
+| 纵波 | longitudinal wave | [第 64 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=69) | 比较质点振动方向与传播方向，区分横波和纵波 | [基础](#e1-q-42257e2ec) · [迁移](#e1-q-b2ddf017a) |
+| 阻尼振动 | damped vibration | [第 54 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=59) | 由振幅包络和外界供能记录区分自由衰减与受迫振动 | [基础](#e1-q-246763670) · [迁移](#e1-q-82282ac5d) |
+
+### 选择性必修第一册题目
+
+以下 74 道题按正文首见页排序。展开题目可查看答案、解析和题号。
+
+<a id="e1-q-017d87c57"></a>
+<details>
+<summary>第 4 页 · 基础 · 规定向右为正。模型板上甲质量 3 kg、向右 2 m/s，乙质量 2 kg、向左 4 m/s。两件总动量的有向数值是多少？</summary>
+
+<p>答案 -2 千克·米每秒。+6 与 −8 相加为 −2，方向向左。</p>
+<p>题号 <code>physics.sum-signed-momenta-before-taking-a-system-magnitude.q1</code></p>
+</details>
+
+<a id="e1-q-14c439235"></a>
+<details>
+<summary>第 4 页 · 迁移 · 同一质量的滑块从向右 3 m/s 改为向左 3 m/s。给定向右为正。动量和动能有何变化？</summary>
+
+<p>A. 动量不变，动能反号<br>B. 两者都保持，因为速率相同<br>C. 动量反号，动能不变</p>
+<p>答案 C。动量跟随速度方向。动能取速率平方，所以保持为同一值。</p>
+<p>题号 <code>physics.sum-signed-momenta-before-taking-a-system-magnitude.q3</code></p>
+</details>
+
+<a id="e1-q-2e178616a"></a>
+<details>
+<summary>第 6、7 页 · 基础 · 同一物体先受 +6 N 恒合力 2 s，接着受 −4 N 恒合力 1 s。整段冲量的有向数值是多少？</summary>
+
+<p>答案 8 牛·秒。+12−4＝+8 N·s。</p>
+<p>题号 <code>physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation.q1</code></p>
+</details>
+
+<a id="e1-q-eab2241a8"></a>
+<details>
+<summary>第 6 页 · 迁移 · 两组低摩擦小车实验都从静止开始。甲受向右4 N恒合力0.50 s；乙受向左2 N恒合力1.0 s。怎样比较它们所得的冲量？</summary>
+
+<p>A. 大小相等，方向相反<br>B. 大小相等，方向相同<br>C. 甲的冲量大小是乙的2倍</p>
+<p>答案 A。甲、乙冲量的大小均为2 N·s；甲向右，乙向左。</p>
+<p>题号 <code>physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation.index-s1-6-20cce-transfer</code></p>
+</details>
+
+<a id="e1-q-8acf64e51"></a>
+<details>
+<summary>第 7 页 · 迁移 · 对单个滑块做净力实验：正、负两段的力—时间区域面积大小恰好相同。开始和结束时的动量怎么比？</summary>
+
+<p>A. 末动量必为零，不管初动量怎样<br>B. 相同，但中间时刻动量可能不同<br>C. 动量从起始到结束每一刻都不变</p>
+<p>答案 B。净冲量为零，所以末动量等于初动量。各分段冲量仍可不为零。</p>
+<p>题号 <code>physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation.q3</code></p>
+</details>
+
+<a id="e1-q-855d0c159"></a>
+<details>
+<summary>第 13 页 · 基础 · 在近似无摩擦轨道上，两滑车相撞。如果关注水平总动量，应怎样划系统？</summary>
+
+<p>A. 只取一辆，同时忽略另一辆给它的力<br>B. 把两辆滑车都包括在内<br>C. 随意划边界总能守恒</p>
+<p>答案 B。选两车后碰撞力是一对内力，外界水平冲量可忽略。</p>
+<p>题号 <code>physics.momentum-system-boundary.q1</code></p>
+</details>
+
+<a id="e1-q-530a0fbc4"></a>
+<details>
+<summary>第 13 页 · 迁移 · 两辆各 1 千克的车以相反方向运动，取东为正，速度分别为 4 和 −2 米每秒。碰撞前它们的总动量是多少？</summary>
+
+<p>答案 2.0 千克米每秒。4＋（−2）＝2，方向向东。</p>
+<p>题号 <code>physics.momentum-system-boundary.q2</code></p>
+</details>
+
+<a id="e1-q-5416da77f"></a>
+<details>
+<summary>第 22 页 · 基础 · 两个滑块碰后分开，测得总动量近似不变而总动能显著减小。最符合哪类？</summary>
+
+<p>A. 非弹性碰撞，分开不等于总动能守恒<br>B. 一定是弹性碰撞，因为发生了分离<br>C. 完全非弹性碰撞，因为任何损失都等于黏合</p>
+<p>答案 A。非弹性碰撞可有能量转化仍发生分离；完全非弹性时碰后共同运动。</p>
+<p>题号 <code>physics.classify-a-collision-by-relative-state-momentum-and-kinetic-energy.q1</code></p>
+</details>
+
+<a id="e1-q-231fbdd73"></a>
+<details>
+<summary>第 22 页 · 迁移 · 两轮短时碰撞的初始总动量相同，末总动量也相同。但其中一轮总动能下降。能用动量这一项证明两轮都是弹性的吗？</summary>
+
+<p>A. 可以，只检动量足以区分弹性<br>B. 不能，弹性还要求总动能保持<br>C. 可以，只要两车质量不同，所有碰撞都弹性</p>
+<p>答案 B。动量在短时隔离的两类碰撞中都可能守恒，因此要另检总动能。</p>
+<p>题号 <code>physics.classify-a-collision-by-relative-state-momentum-and-kinetic-energy.q3</code></p>
+</details>
+
+<a id="e1-q-fb64c364a"></a>
+<details>
+<summary>第 25 页 · 基础 · 隔离教具由静止分开。0.5 kg 小块向左 6 m/s，另一块为 1.5 kg。取向右为正，另一块速率为多少？</summary>
+
+<p>答案 2 米每秒。另一块动量 +3 kg·m/s，除以 1.5 kg 得 2 m/s。</p>
+<p>题号 <code>physics.use-an-isolated-recoil-model-to-pair-opposite-momentum-changes.q1</code></p>
+</details>
+
+<a id="e1-q-43af9d79e"></a>
+<details>
+<summary>第 25 页 · 迁移 · 模型小车与弹出的部件初始静止。一次测验只记了剩余车身的末动量，能否用这一个值推出整个初始系统不守恒？</summary>
+
+<p>A. 不能，要补上分离部件及可能的外冲量<br>B. 能，只要车身动量不为零，整个系统就不守恒<br>C. 能，即使离开的部件已有速度也应记为零</p>
+<p>答案 A。隔离情况下离开部分可能携带正好抵消的动量，须按一致系统核算。</p>
+<p>题号 <code>physics.use-an-isolated-recoil-model-to-pair-opposite-momentum-changes.q4</code></p>
+</details>
+
+<a id="e1-q-820f6bd93"></a>
+<details>
+<summary>第 32 页 · 基础 · 轻弹簧一端固定，另一端连着套在水平光滑杆上的小球。小球向左、向右往复运动。哪一位置是图中的平衡位置？</summary>
+
+<p>A. 每次运动中小球最靠右的位置<br>B. 弹簧既未伸长也未压缩且小球所受合力为零的位置<br>C. 每次运动中小球瞬间停下的任一位置</p>
+<p>答案 B。在该水平模型中，弹簧无形变时小球所受合力为零。两侧端点虽可瞬时速度为零，弹簧却有形变。</p>
+<p>题号 <code>physics.identify-a-mechanical-oscillator-and-its-equilibrium-from-an-experiment.index-s1-32-c5a28-basic</code></p>
+</details>
+
+<a id="e1-q-3d530e2a2"></a>
+<details>
+<summary>第 32 页 · 迁移 · 甲实验中，小球沿直轨持续向右。乙实验中，固定轻弹簧连着小球，小球被拉开释放后反复经过弹簧原长的位置。哪项报告准确指出振子和振动？</summary>
+
+<p>A. 甲中的轨道和小球构成弹簧振子，因为球在移动<br>B. 乙中的弹簧与小球构成振子，小球围绕平衡位置往复<br>C. 乙只有弹簧完全静止时才属于机械振动</p>
+<p>答案 B。乙的系统包含小球和弹簧。释放后小球反复返回平衡位置附近，符合机械振动的描述。</p>
+<p>题号 <code>physics.identify-a-mechanical-oscillator-and-its-equilibrium-from-an-experiment.index-s1-32-c5a28-transfer</code></p>
+</details>
+
+<a id="e1-q-48116c4f2"></a>
+<details>
+<summary>第 35 页 · 基础 · 一个软件每秒让点从左匀速到右再瞬间复位，图形每秒重复一次。能直接称为简谐运动吗？</summary>
+
+<p>A. 不能，锯齿重复有周期但位移与时间不是正弦型<br>B. 可以，任何按时重复都等于简谐<br>C. 可以，只因为有相同的最大位置</p>
+<p>答案 A。周期性是简谐的一项特征，但锯齿形的分段直线及突变不满足理想正弦描述。</p>
+<p>题号 <code>physics.distinguish-repeating-motion-from-a-validated-harmonic-sinusoidal-model.q1</code></p>
+</details>
+
+<a id="e1-q-d601b252b"></a>
+<details>
+<summary>第 35 页 · 迁移 · 一个位置曲线的拟合峰值接近，但每个实际周期在靠近最大位置时都出现长平台。怎样解读？</summary>
+
+<p>A. 只要峰值相同，平台必是理想简谐的特征<br>B. 理想正弦模型在这一段明显有系统残差，应检查限位或读数饱和<br>C. 它仍精确简谐，因为位置没有竖直跳变</p>
+<p>答案 B。理想正弦在极端附近光滑回转，但不会在最大位置长时保持。平台值得调查。</p>
+<p>题号 <code>physics.distinguish-repeating-motion-from-a-validated-harmonic-sinusoidal-model.q3</code></p>
+</details>
+
+<a id="e1-q-40a6e2d04"></a>
+<details>
+<summary>第 36 页 · 基础 · 位置传感器用固定原点记录，理想振动的最大坐标为 11 cm，最小为 3 cm。振幅多少厘米？</summary>
+
+<p>答案 4 厘米。中线为 7 cm，最远只偏离 4 cm。</p>
+<p>题号 <code>physics.find-the-equilibrium-midline-before-measuring-harmonic-displacement-amplitude.q1</code></p>
+</details>
+
+<a id="e1-q-8e066d68c"></a>
+<details>
+<summary>第 36 页 · 迁移 · 水平仿真的运动位于 x＝−8 cm 与 x＝2 cm 之间且近似对称。瞬间位置 0 cm 时，相对平衡位置的位移是多少？</summary>
+
+<p>A. +3 cm<br>B. 0 cm<br>C. −3 cm</p>
+<p>答案 A。平衡位置为 −3 cm，位移是 0−(−3)＝+3 cm。</p>
+<p>题号 <code>physics.find-the-equilibrium-midline-before-measuring-harmonic-displacement-amplitude.q3</code></p>
+</details>
+
+<a id="e1-q-ca2b6a8d0"></a>
+<details>
+<summary>第 37 页 · 基础 · 记录器在6秒内数到18次全振动。应给振动频率写上什么数值和单位？</summary>
+
+<p>A. 18 Hz<br>B. 3 Hz<br>C. 3 s</p>
+<p>答案 B。18次除以6秒等于每秒3次，即3 Hz。</p>
+<p>题号 <code>physics.recover-amplitude-period-and-angular-frequency-from-a-calibrated-vibration-graph.index-s1-37-bef7f-basic</code></p>
+</details>
+
+<a id="e1-q-4c9a724a8"></a>
+<details>
+<summary>第 37 页 · 基础 · 记录中某相邻峰、谷出现在 0.2 s 与 0.6 s，记录形状符合简谐。可估周期为多少？</summary>
+
+<p>A. 0.4 s<br>B. 0.2 s<br>C. 0.8 s</p>
+<p>答案 C。相邻峰谷间隔 0.4 s＝T/2，周期为 0.8 s。</p>
+<p>题号 <code>physics.recover-amplitude-period-and-angular-frequency-from-a-calibrated-vibration-graph.q1</code></p>
+</details>
+
+<a id="e1-q-bb16dde74"></a>
+<details>
+<summary>第 37 页 · 迁移 · 摄像机每次检测到振子通过平衡位置便记一条。它从向右过中点开始计时，8秒后恰好又向右过中点；不计起点，这段时间共记录32次通过。频率是多少？</summary>
+
+<p>A. 4 Hz<br>B. 2 Hz<br>C. 0.5 Hz</p>
+<p>答案 B。32次通过对应16次全振动。16除以8等于每秒2次，即2 Hz。</p>
+<p>题号 <code>physics.recover-amplitude-period-and-angular-frequency-from-a-calibrated-vibration-graph.index-s1-37-bef7f-transfer</code></p>
+</details>
+
+<a id="e1-q-4801c9070"></a>
+<details>
+<summary>第 37 页 · 迁移 · 同类两个理想振子的周期比为 1∶3。两者角频率的比是多少？</summary>
+
+<p>A. 3∶1<br>B. 1∶3<br>C. 1∶9</p>
+<p>答案 A。ω＝2π/T，常数相同，角频率之比为周期比的倒数。</p>
+<p>题号 <code>physics.recover-amplitude-period-and-angular-frequency-from-a-calibrated-vibration-graph.q3</code></p>
+</details>
+
+<a id="e1-q-ef877774a"></a>
+<details>
+<summary>第 38 页 · 基础 · 甲乙两个同频振子的相位分别为ωt＋π/2和ωt。用甲减乙，相位差是多少？</summary>
+
+<p>A. －π/2，甲落后乙<br>B. ωt，随时刻增大<br>C. π/2，甲超前乙</p>
+<p>答案 C。两项的ωt相消，甲的相位比乙大π/2。</p>
+<p>题号 <code>physics.read-harmonic-state-and-next-event-from-phase-in-a-displacement-time-trace.index-s1-38-402eb-basic</code></p>
+</details>
+
+<a id="e1-q-ed5367bef"></a>
+<details>
+<summary>第 38 页 · 基础 · 在振动位移—时间图上，P、Q 均经过 x＝0。P 处曲线向上，Q 处向下。运动状态相同吗？</summary>
+
+<p>A. 相同，因为都在平衡位置<br>B. 不同，两处速度方向相反<br>C. 相同，因为过零时速度必为零</p>
+<p>答案 B。位移图的斜率是速度。不同斜率号说明经过平衡位置的方向不同。</p>
+<p>题号 <code>physics.read-harmonic-state-and-next-event-from-phase-in-a-displacement-time-trace.q1</code></p>
+</details>
+
+<a id="e1-q-970652c28"></a>
+<details>
+<summary>第 38 页 · 迁移 · 某振子 x＝A cos(4πt)，t 以秒计。到下一次以相同速度方向经过同一位移状态的完整周期为多少秒？</summary>
+
+<p>答案 0.5 秒。T＝2π/(4π)＝0.5 s。</p>
+<p>题号 <code>physics.read-harmonic-state-and-next-event-from-phase-in-a-displacement-time-trace.q3</code></p>
+</details>
+
+<a id="e1-q-6ea41d70b"></a>
+<details>
+<summary>第 38 页 · 迁移 · 两个理想振动相差半个周期但振幅和角频率相同。甲在某时刻处于正振幅极端，乙当时在哪？</summary>
+
+<p>A. 同一正极端<br>B. 负振幅极端<br>C. 平衡位置且向正方向移动</p>
+<p>答案 B。余弦相位差 π 时位移反号，极端位置变为另一侧。</p>
+<p>题号 <code>physics.read-harmonic-state-and-next-event-from-phase-in-a-displacement-time-trace.q4</code></p>
+</details>
+
+<a id="e1-q-eed4c26cd"></a>
+<details>
+<summary>第 43 页 · 基础 · 某水平弹簧振子向右偏离平衡位置后被轻轻释放，取向右为正。刚释放的一刻回复力是什么符号？</summary>
+
+<p>A. 正<br>B. 负<br>C. 零</p>
+<p>答案 B。振子位于平衡位置右侧，回复力向左，所以符号为负。</p>
+<p>题号 <code>physics.simple-harmonic-restoring-force.q1</code></p>
+</details>
+
+<a id="e1-q-ad106d69f"></a>
+<details>
+<summary>第 43 页 · 迁移 · 弹簧振子做简谐运动，一次距平衡位置 2 厘米时回复力大小为 0.8 牛，另一次距离为 5 厘米。后一次回复力多大？</summary>
+
+<p>答案 2.0 N。位移大小是 2.5 倍，回复力大小为 0.8×2.5＝2 牛。</p>
+<p>题号 <code>physics.simple-harmonic-restoring-force.q2</code></p>
+</details>
+
+<a id="e1-q-721fa8fa9"></a>
+<details>
+<summary>第 46 页 · 基础 · 想用一根线和一个小球近似构成单摆。下面哪组条件最符合教材模型？</summary>
+
+<p>A. 线长不变，线质量可忽略，球的直径远小于线长，阻力可忽略<br>B. 线与球的质量相当，只要求两者颜色相同<br>C. 用能明显伸长的橡皮筋，只要求球能往返</p>
+<p>答案 A。单摆把球视作相对于线长很小的物体，以轻且不伸长的细线悬挂，并忽略阻力。</p>
+<p>题号 <code>physics.check-small-angle-pendulum-conditions-and-compare-period-by-length-and-gravity.index-s1-46-7df60-basic</code></p>
+</details>
+
+<a id="e1-q-253da902f"></a>
+<details>
+<summary>第 46 页 · 迁移 · 有人用悬线长20 cm、球直径12 cm的装置，声称“摆线很轻，因此已经满足单摆模型的全部条件”。哪项改进最直接针对记录中已有的问题？</summary>
+
+<p>A. 只把线涂成深色，因为重力由线的可见性决定<br>B. 改用相对线长小得多的球，再核查线长是否稳定和阻力大小<br>C. 仅让同一装置多摆几次，球的直径自然可以忽略</p>
+<p>答案 B。12 cm相对于20 cm不能轻易忽略，轻线只满足其中一个条件，需要另外核查尺寸、线长与阻力。</p>
+<p>题号 <code>physics.check-small-angle-pendulum-conditions-and-compare-period-by-length-and-gravity.index-s1-46-7df60-transfer</code></p>
+</details>
+
+<a id="e1-q-246763670"></a>
+<details>
+<summary>第 54 页 · 基础 · 弹簧振子被释放后，支架保持静止。相邻几次向右的最大位移依次为 4.0、3.4、2.9 cm，平衡位置没有移动。哪条判断有直接依据？</summary>
+
+<p>A. 振幅的包络逐渐降低，与机械能因阻尼而耗散相符。<br>B. 只要每次峰值变小，振子就没有再经过平衡位置。<br>C. 仅凭峰值高度可以读出每次振动的精确周期。</p>
+<p>答案 A。同一边相邻峰值逐次减小，显示振幅衰减。判断周期还需要相邻同相位事件的时间间隔。</p>
+<p>题号 <code>physics.free-damped-and-driven-oscillation-energy-audit.q1</code></p>
+</details>
+
+<a id="e1-q-779612179"></a>
+<details>
+<summary>第 54 页 · 基础 · 同一只理想弹簧振子自由释放后，在5秒内完成15次全振动。用这段记录估计它的固有频率为多少？</summary>
+
+<p>A. 15 Hz<br>B. 1/3 Hz<br>C. 3 Hz</p>
+<p>答案 C。自由振动的频率由系统自身性质决定，15次除以5秒等于3 Hz。</p>
+<p>题号 <code>physics.separate-free-frequency-from-steady-driven-frequency-and-resonance-amplitude.index-s1-54-5b0f4-basic</code></p>
+</details>
+
+<a id="e1-q-82282ac5d"></a>
+<details>
+<summary>第 54 页 · 迁移 · 两个相同振子都受到阻尼。甲由电机周期性驱动，振幅稳定；乙在同一时刻撤去驱动后振幅逐渐减小。关于甲的稳定阶段，哪一项可以解释观测？</summary>
+
+<p>A. 振幅稳定证明甲的阻尼一定已经消失。<br>B. 每周期外力输入的能量可以补偿耗散，振幅因而保持稳定。<br>C. 甲的总机械能每周期必然增加相同的量。</p>
+<p>答案 B。在稳定振动中，相邻周期对应状态的机械能相同，输入可以和耗散相抵。</p>
+<p>题号 <code>physics.free-damped-and-driven-oscillation-energy-audit.q2</code></p>
+</details>
+
+<a id="e1-q-3ae38f5c1"></a>
+<details>
+<summary>第 54 页 · 迁移 · 在同一地点对同一弹簧振子做两次自由释放，初始位移分别为1 cm、2 cm，均处在理想简谐范围。学生声称起始位移越大，固有频率一定越大。哪项判断有依据？</summary>
+
+<p>A. 两次频率一定相差2倍，因为位移初值相差2倍<br>B. 系统本身未变，在这些条件下两次固有频率相同<br>C. 第二次必没有固有频率，因为振幅改变了</p>
+<p>答案 B。该模型的自由振动频率由系统性质决定。仅改变简谐范围内的初始振幅不会改变固有频率。</p>
+<p>题号 <code>physics.separate-free-frequency-from-steady-driven-frequency-and-resonance-amplitude.index-s1-54-5b0f4-transfer</code></p>
+</details>
+
+<a id="e1-q-5de167841"></a>
+<details>
+<summary>第 55、56 页 · 基础 · 模型固有频率约 3 Hz，接受 2 Hz 规律驱动并已达稳态。弱阻尼、线性条件下该稳态通常以什么频率振动？</summary>
+
+<p>A. 2 Hz，跟随驱动频率<br>B. 3 Hz，由固有频率单独决定<br>C. 5 Hz，任何时候都等于两频率之和</p>
+<p>答案 A。在线性有阻尼模型中，短时自由成分衰减，稳定响应匹配外驱频率。</p>
+<p>题号 <code>physics.separate-free-frequency-from-steady-driven-frequency-and-resonance-amplitude.q1</code></p>
+</details>
+
+<a id="e1-q-87edeea26"></a>
+<details>
+<summary>第 55 页 · 迁移 · 同一电动机以4 Hz稳定驱动两个固有频率不同的振子。待过渡过程结束后，传感器同时记录两者的振动频率。哪项预期正确？</summary>
+
+<p>A. 两者都为4 Hz，振幅是否相等仍需测量<br>B. 两者仍各以自己的固有频率振动，驱动频率没有作用<br>C. 只要频率同为4 Hz，两者振幅也必相等</p>
+<p>答案 A。受迫振动进入稳态后频率跟随驱动力。频率相同不能单独确定振幅。</p>
+<p>题号 <code>physics.separate-free-frequency-from-steady-driven-frequency-and-resonance-amplitude.index-s1-55-e8223-transfer</code></p>
+</details>
+
+<a id="e1-q-a6ec7ef22"></a>
+<details>
+<summary>第 56 页 · 迁移 · 扫频组在每个设置改变后立刻抄下第一下最大摆幅。为何应加等待？</summary>
+
+<p>A. 等待会把外驱频率永久改为零<br>B. 刚换频时仍有瞬态，最终稳态幅度可不同<br>C. 第一下永远精确对应固有频率</p>
+<p>答案 B。初始自由成分与新驱动可叠加。比较共振曲线要让读数代表相近的稳态条件。</p>
+<p>题号 <code>physics.separate-free-frequency-from-steady-driven-frequency-and-resonance-amplitude.q3</code></p>
+</details>
+
+<a id="e1-q-55aad40c7"></a>
+<details>
+<summary>第 62 页 · 基础 · 同一路径两传感器到源的距离分别为 2 m 和 8 m。介质均匀、波前传播速度 3 m/s。两处首次开始响应相差多少秒？</summary>
+
+<p>答案 2 秒。(8−2)/3＝2 s。</p>
+<p>题号 <code>physics.predict-delayed-start-of-medium-particles-without-transporting-the-source-marker.q1</code></p>
+</details>
+
+<a id="e1-q-b1bba0d69"></a>
+<details>
+<summary>第 62 页 · 迁移 · 波从同一端发出，两个已对齐时钟的测点最先响应的时刻很稳定，但波峰到达时间有时较难识别。要估起振传播速度，优先看什么？</summary>
+
+<p>A. 只比两处振幅最高读数<br>B. 用同一定义的首次响应时差和对应距离差<br>C. 把同一测点的两个峰相加并当距离</p>
+<p>答案 B。统一首次响应判据可以隔开起振传播与波形细节的变化。</p>
+<p>题号 <code>physics.predict-delayed-start-of-medium-particles-without-transporting-the-source-marker.q3</code></p>
+</details>
+
+<a id="e1-q-5c61113f7"></a>
+<details>
+<summary>第 64 页 · 基础 · 同一瞬间，横向摆动的绳沿水平方向铺开。A是一个局部最高处，B是紧邻的局部最低处，C在平衡线。应把波峰与波谷分别标在哪里？</summary>
+
+<p>A. 波峰在B，波谷在A<br>B. 波峰在C，波谷在A<br>C. 波峰在A，波谷在B</p>
+<p>答案 C。横波起伏的局部最高处是波峰，局部最低处是波谷。</p>
+<p>题号 <code>physics.compare-spatial-wave-snapshots-and-single-point-time-series-with-their-own-scales.index-s1-64-e182b-basic</code></p>
+</details>
+
+<a id="e1-q-42257e2ec"></a>
+<details>
+<summary>第 64 页 · 基础 · 绳水平拉出，扰动沿绳向右前进，一枚标签只在自己的平衡位置上下运动。属哪种简化波型？</summary>
+
+<p>A. 纵波，因为绳总长度沿水平方向<br>B. 不是波，因为标签没有一路到右端<br>C. 横波，因为质点运动与波传播互相垂直</p>
+<p>答案 C。上下局部振动与向右传播垂直，符合横波模型。</p>
+<p>题号 <code>physics.distinguish-transverse-and-longitudinal-motion-by-local-displacement-and-propagation.q1</code></p>
+</details>
+
+<a id="e1-q-fa5dfb0d7"></a>
+<details>
+<summary>第 64 页 · 迁移 · 把绳上曾位于波峰的彩标作记号。稍后一张照片中，彩标在平衡线，右边另一处绳段成了局部最高处。怎样给这张新照片标波峰？</summary>
+
+<p>A. 仍只标在旧彩标，因为一旦成为波峰就不能改变<br>B. 标在此刻局部最高的绳段，旧彩标只是一个质点标记<br>C. 标在最低处，因为波正在向右传播</p>
+<p>答案 B。各质点可以上下振动，波峰是瞬时形状的位置。旧彩标经过平衡线时已不是该照片中的波峰。</p>
+<p>题号 <code>physics.compare-spatial-wave-snapshots-and-single-point-time-series-with-their-own-scales.index-s1-64-e182b-transfer</code></p>
+</details>
+
+<a id="e1-q-b2ddf017a"></a>
+<details>
+<summary>第 64 页 · 迁移 · 视频只提供波峰位置随时间向右变化。若暂不知介质标记怎么动，怎样确认横纵？</summary>
+
+<p>A. 另追踪选定介质点的位移方向并和传播方向比<br>B. 由波峰往右直接断定全部是纵波<br>C. 由波峰图画在纸上直接断定全部是横波</p>
+<p>答案 A。仅有传播方向不足以分类，还需独立观测局部位移。</p>
+<p>题号 <code>physics.distinguish-transverse-and-longitudinal-motion-by-local-displacement-and-propagation.q3</code></p>
+</details>
+
+<a id="e1-q-be6834951"></a>
+<details>
+<summary>第 65 页 · 基础 · 轻点平静水面，一片小纸屑随经过的水波上下浮动。这里承接相邻振动、让水波传播的介质是什么？</summary>
+
+<p>A. 产生扰动的笔尖<br>B. 水<br>C. 跟踪运动的小纸屑</p>
+<p>答案 B。水是传播振动的介质。笔尖产生扰动，纸屑用来观察局部运动。</p>
+<p>题号 <code>physics.predict-delayed-start-of-medium-particles-without-transporting-the-source-marker.index-s1-65-4cb9c-basic</code></p>
+</details>
+
+<a id="e1-q-546096a97"></a>
+<details>
+<summary>第 65 页 · 迁移 · 甲处标签一秒后回到原位置，乙处检出了稍晚到达的波动。两项记录能同时成立吗？</summary>
+
+<p>A. 能，局部质点可回原位而扰动仍向外传播<br>B. 不能，传播必须靠甲标签永远随波离开<br>C. 不能，甲回原位必瞬间消除所有外处扰动</p>
+<p>答案 A。局部位移恢复不阻断已经传给下一段的扰动。</p>
+<p>题号 <code>physics.predict-delayed-start-of-medium-particles-without-transporting-the-source-marker.q4</code></p>
+</details>
+
+<a id="e1-q-6102b0e1a"></a>
+<details>
+<summary>第 67 页 · 基础 · 右行绳波快照中，P 点附近的曲线从左向右上升。纯行波保持形状前进。P 处质点立即向上还是向下？</summary>
+
+<p>A. 向上，因为纸上空间坡度向上<br>B. 向右，因为波右行<br>C. 向下，因为稍左的较低形状随后移来</p>
+<p>答案 C。固定 P 取稍左处先前位移，较低则当地位移减小。</p>
+<p>题号 <code>physics.infer-instantaneous-particle-motion-from-a-traveling-wave-snapshot-and-direction.q1</code></p>
+</details>
+
+<a id="e1-q-8b37515a0"></a>
+<details>
+<summary>第 67 页 · 迁移 · 只看一张有斜段的横波快照，未给传播方向。能确定某质点此刻上下运动方向吗？</summary>
+
+<p>A. 一般不能，左行和右行可给相反时间变化<br>B. 总能，时间变化方向一定等于空间坡度方向<br>C. 总能，所给快照等于每个质点的速度报告</p>
+<p>答案 A。相同空间斜率在不同波行方向可对应不同瞬时速度。</p>
+<p>题号 <code>physics.infer-instantaneous-particle-motion-from-a-traveling-wave-snapshot-and-direction.q3</code></p>
+</details>
+
+<a id="e1-q-6abcd9fa0"></a>
+<details>
+<summary>第 68 页 · 基础 · 固定相机同时拍绳上的各点，横轴是米，得到相邻波峰间距 0.8 m。读出的是什么？</summary>
+
+<p>A. 周期<br>B. 波长<br>C. 只能是振幅</p>
+<p>答案 B。同一时刻的空间同相距离为波长。</p>
+<p>题号 <code>physics.compare-spatial-wave-snapshots-and-single-point-time-series-with-their-own-scales.q1</code></p>
+</details>
+
+<a id="e1-q-9f6e77bb3"></a>
+<details>
+<summary>第 68 页 · 迁移 · 同一稳定波的空间记录波长为 1.2 m，固定一点的记录相邻两波峰相隔 0.3 s。波速为多少米每秒？</summary>
+
+<p>答案 4 米每秒。v＝λ/T＝1.2/0.3＝4 m/s。</p>
+<p>题号 <code>physics.compare-spatial-wave-snapshots-and-single-point-time-series-with-their-own-scales.q3</code></p>
+</details>
+
+<a id="e1-q-987ede032"></a>
+<details>
+<summary>第 71 页 · 基础 · 从上方观察一列水波斜射到直挡板。入射方向与挡板法线夹30°。反射方向应怎样画？</summary>
+
+<p>A. 穿过挡板，在后方沿原传播方向<br>B. 沿挡板前进，与法线夹90°<br>C. 仍在原水域，在法线另一侧与法线夹30°</p>
+<p>答案 C。波遇挡板反射，入射线和反射线分居法线两侧，两角相等。</p>
+<p>题号 <code>physics.distinguish-a-reflected-water-wave-from-a-transmitted-refracted-wave-at-a-boundary.index-s1-71-aa8d0-basic</code></p>
+</details>
+
+<a id="e1-q-06a6f810e"></a>
+<details>
+<summary>第 71 页 · 迁移 · 图中入射水波的射线与直挡板的表面夹20°。学生在原水域里把反射射线画成与法线夹20°。这个角应改为多少？</summary>
+
+<p>A. 70°，反射角应等于与法线夹的入射角<br>B. 20°，表面与法线是同一个角度基准<br>C. 90°，反射水波总是沿挡板前进</p>
+<p>答案 A。入射角为90°－20°＝70°，因此反射角为70°。</p>
+<p>题号 <code>physics.distinguish-a-reflected-water-wave-from-a-transmitted-refracted-wave-at-a-boundary.index-s1-71-aa8d0-transfer</code></p>
+</details>
+
+<a id="e1-q-c020f7223"></a>
+<details>
+<summary>第 72 页 · 基础 · 平面水波从深水区斜向浅水区。观察到一束波越过直线交界面，并沿与原来不同的方向在浅水区传播。这束波发生了什么现象？</summary>
+
+<p>A. 折射<br>B. 只在深水区返回的反射<br>C. 穿过狭缝后展开的衍射</p>
+<p>答案 A。这一束波越过深浅水区交界面且改变方向，属于折射。</p>
+<p>题号 <code>physics.distinguish-a-reflected-water-wave-from-a-transmitted-refracted-wave-at-a-boundary.index-s1-72-67b49-basic</code></p>
+</details>
+
+<a id="e1-q-98ee0ae68"></a>
+<details>
+<summary>第 72 页 · 基础 · 水槽的两块挡板之间只留一个开口。想在开口后更容易看到圆弧状水波，应怎样调整？</summary>
+
+<p>A. 把开口调窄到接近波长<br>B. 令开口远大于波长<br>C. 把开口完全封住</p>
+<p>答案 A。开口尺寸接近波长时，波进入开口两侧几何阴影区的现象明显。</p>
+<p>题号 <code>physics.single-slit-diffraction-scale.q1</code></p>
+</details>
+
+<a id="e1-q-12bdf4811"></a>
+<details>
+<summary>第 72 页 · 迁移 · 深浅交界处同时记录到两束离开交界线的水波，甲仍在深水区，乙进入浅水区后偏折。要画折射示意图，哪种标注正确？</summary>
+
+<p>A. 在浅水区沿乙的传播方向画折射射线，甲另作反射记录<br>B. 把甲标作折射线，因为它与入射波在同一侧<br>C. 把两束离开交界线的波都标作折射线</p>
+<p>答案 A。甲返回入射侧，乙进入相邻水区。标记折射方向应沿进入浅水区的乙。</p>
+<p>题号 <code>physics.distinguish-a-reflected-water-wave-from-a-transmitted-refracted-wave-at-a-boundary.index-s1-72-67b49-transfer</code></p>
+</details>
+
+<a id="e1-q-db8ac9efe"></a>
+<details>
+<summary>第 72 页 · 迁移 · 水槽的缝宽保持4 cm。原来的水波波长约0.3 cm，更换波源后波长约4 cm。其他观察条件一致，哪次更容易看到水波传播到挡板后的侧方？</summary>
+
+<p>A. 波长约4 cm时，波长与缝宽相近<br>B. 波长约0.3 cm时，因为缝越显得宽，绕行越明显<br>C. 两次一定一样，因为缝宽相同</p>
+<p>答案 A。衍射明显程度与两种尺度相比有关。当波长接近缝宽时，侧方区域更易见到水波。</p>
+<p>题号 <code>physics.single-slit-diffraction-scale.index-s1-72-e687b-transfer</code></p>
+</details>
+
+<a id="e1-q-2dd9eea48"></a>
+<details>
+<summary>第 77 页 · 基础 · 两小波源共用周期驱动且保持相对相位稳定。观察到若干强弱区域位置稳定。哪种解释更合理？</summary>
+
+<p>A. 每个强弱点都必须有单独新波源<br>B. 只有当两源根本不同时工作才出现固定条带<br>C. 不同位置的传播路程让局部到达相位不同，并在时间上保持该关系</p>
+<p>答案 C。同频和稳定的源相位为固定空间相位差提供条件。</p>
+<p>题号 <code>physics.diagnose-why-two-mechanical-sources-do-or-do-not-form-stationary-interference.q2</code></p>
+</details>
+
+<a id="e1-q-e8a07582a"></a>
+<details>
+<summary>第 77 页 · 迁移 · 在耳机的一个测点近似观察到单一频率的噪声。要让该点叠加后的声音减弱，应让抵消声到达此处时具有怎样的状态？</summary>
+
+<p>A. 同频、振幅相近、相位相同<br>B. 同频、振幅相近、相位相反<br>C. 有任意频率和相位，只要打开第二个声源</p>
+<p>答案 B。同频、反相且振幅相近时，两列声波在该点可相互削弱。该结论针对所检验的位置。</p>
+<p>题号 <code>physics.diagnose-why-two-mechanical-sources-do-or-do-not-form-stationary-interference.index-s1-77-421b0-transfer</code></p>
+</details>
+
+<a id="e1-q-5b3d537cb"></a>
+<details>
+<summary>第 79 页 · 基础 · 蜂鸣器以不变频率发声。观察者从静止改为沿直线走向静止蜂鸣器，单位时间遇到的波峰个数有什么变化？</summary>
+
+<p>A. 减少，接收频率降低<br>B. 增多，接收频率提高<br>C. 不变，只要蜂鸣器没有改变发声频率</p>
+<p>答案 B。靠近声源时，单位时间遇到更多波峰。变化的是接收频率，声源本身仍按原频率振动。</p>
+<p>题号 <code>physics.explain-doppler-frequency-shifts-from-wavefront-spacing-and-receiver-crossing-rate.index-s1-79-e4b39-basic</code></p>
+</details>
+
+<a id="e1-q-a0cdf0e24"></a>
+<details>
+<summary>第 79 页 · 迁移 · 固定传感器发现信号大小减弱，但波峰通过的频率保持。仅凭记录能证明有多普勒频移吗？</summary>
+
+<p>A. 不能，振幅变化与频率变化不同<br>B. 能，只要越听越轻就一定频率降低<br>C. 能，振幅大小就是单位时间的波峰数</p>
+<p>答案 A。频移需要频率改变的证据。距离与遮挡可影响振幅而没有相应频移。</p>
+<p>题号 <code>physics.explain-doppler-frequency-shifts-from-wavefront-spacing-and-receiver-crossing-rate.q3</code></p>
+</details>
+
+<a id="e1-q-114071c25"></a>
+<details>
+<summary>第 86 页 · 基础 · 光线和界面夹角为 30°。实验图要填从法线起算的入射角，应填多少？</summary>
+
+<p>A. 30°<br>B. 60°<br>C. 120°</p>
+<p>答案 B。两锐角互余，入射角为 90°−30°＝60°。</p>
+<p>题号 <code>physics.identify-interface-normals-and-use-snell-ratios-with-the-right-incidence-order.q1</code></p>
+</details>
+
+<a id="e1-q-8ab5f61e0"></a>
+<details>
+<summary>第 86 页 · 基础 · 由空气入玻璃的拟合图以 sin r 为横轴、sin i 为纵轴。斜率为 1.52，空气 n 约 1。材料 n 约多少？</summary>
+
+<p>A. 1.52<br>B. 0.66<br>C. 2.31</p>
+<p>答案 A。sin i＝n玻璃×sin r，正确的斜率给 n玻璃。</p>
+<p>题号 <code>physics.infer-refractive-index-from-a-sine-plot-and-diagnose-offset-errors.q1</code></p>
+</details>
+
+<a id="e1-q-11f8fe36e"></a>
+<details>
+<summary>第 86 页 · 迁移 · 空气中的入射角对应 sin i＝0.6，透明块中的折射角对应 sin r＝0.4。空气折射率取 1，透明块折射率是多少？</summary>
+
+<p>A. 0.67<br>B. 0.24<br>C. 1.5</p>
+<p>答案 C。1×0.6＝n×0.4，故 n＝0.6/0.4＝1.5。</p>
+<p>题号 <code>physics.identify-interface-normals-and-use-snell-ratios-with-the-right-incidence-order.q3</code></p>
+</details>
+
+<a id="e1-q-6f274db11"></a>
+<details>
+<summary>第 86 页 · 迁移 · 小角时角度近似正比。用更宽的角度范围时，直接画 i 对 r 曲线不像直线。下一步先做什么？</summary>
+
+<p>A. 直接把每种角度算出不一样的材料名称<br>B. 先按折射式改画两个角的正弦，检查是否恢复近似直线<br>C. 强制把任意弯曲调成 45°直线</p>
+<p>答案 B。角与正弦近似只在小角范围较好。宽角下要按真正的正弦关系作图。</p>
+<p>题号 <code>physics.infer-refractive-index-from-a-sine-plot-and-diagnose-offset-errors.q3</code></p>
+</details>
+
+<a id="e1-q-e04487fe4"></a>
+<details>
+<summary>第 90 页 · 基础 · 材料甲、乙、丙的折射率依次为1.33、1.50、1.60。只比较乙和丙时，哪种介质是光疏介质？</summary>
+
+<p>A. 丙，因为它的折射率最大<br>B. 无法判断，必须知道两者的质量密度<br>C. 乙，因为1.50小于1.60</p>
+<p>答案 C。在乙、丙这组比较中乙折射率较小，所以乙是光疏介质。</p>
+<p>题号 <code>physics.optics-total-internal-reflection.index-s1-90-66da8-basic</code></p>
+</details>
+
+<a id="e1-q-0881796ab"></a>
+<details>
+<summary>第 90 页 · 迁移 · 同一块透明板乙的折射率为1.50。让光分别从折射率为1.33的甲、折射率为1.60的丙以相同非零入射角斜射入乙，两次均有折射光。哪种描述正确？</summary>
+
+<p>A. 两次都向法线偏折，因为乙总是光密介质<br>B. 两次都远离法线，因为入射角相同<br>C. 从甲入乙向法线偏折，从丙入乙远离法线</p>
+<p>答案 C。乙相对甲为光密，折射角小于入射角；乙相对丙为光疏，折射角大于入射角。</p>
+<p>题号 <code>physics.optics-total-internal-reflection.index-s1-90-66da8-transfer</code></p>
+</details>
+
+<a id="e1-q-1122a02bb"></a>
+<details>
+<summary>第 91 页 · 基础 · 用透明材料到空气的临界角测 n。在该临界角下测得正弦 0.625，空气 n 取 1。材料 n 约多少？</summary>
+
+<p>A. 0.625<br>B. 2.625<br>C. 1.6</p>
+<p>答案 C。0.625＝1/n，所以 n＝1.6。</p>
+<p>题号 <code>physics.invert-a-critical-angle-measurement-to-a-refractive-index-ratio.q1</code></p>
+</details>
+
+<a id="e1-q-db037aee3"></a>
+<details>
+<summary>第 91 页 · 基础 · 光从空气射向折射率更大的玻璃。即使把入射角增大到接近 90 度，能否在这个界面产生全反射？</summary>
+
+<p>A. 不能，入射介质的折射率较低<br>B. 能，取足够大入射角即可<br>C. 能，前提是光沿法线入射</p>
+<p>答案 A。空气到玻璃的方向不满足由高折射率射向低折射率的条件。</p>
+<p>题号 <code>physics.optics-total-internal-reflection.q1</code></p>
+</details>
+
+<a id="e1-q-8fcfa5d77"></a>
+<details>
+<summary>第 91 页 · 迁移 · 计算称某对介质的临界角正弦是 1.3。应先查什么？</summary>
+
+<p>A. 是否把高低折射率顺序反了，或无相应全反射条件<br>B. 把 1.3 直接当作角度 1.3° 即可<br>C. 把角度单位改成弧度就能取正弦 1.3</p>
+<p>答案 A。实际角的正弦不能超过 1，比值若大于 1 就不是这种临界条件。</p>
+<p>题号 <code>physics.invert-a-critical-angle-measurement-to-a-refractive-index-ratio.q3</code></p>
+</details>
+
+<a id="e1-q-35323e962"></a>
+<details>
+<summary>第 91 页 · 迁移 · 光从玻璃射向空气，这对介质的临界角为 42 度。光线与界面夹角为 40 度，是否发生全反射？</summary>
+
+<p>A. 发生，入射角为 50 度<br>B. 不发生，入射角为 40 度<br>C. 不发生，入射角为 42 度</p>
+<p>答案 A。界面与法线垂直，入射角为 90°−40°＝50°，大于临界角。</p>
+<p>题号 <code>physics.optics-total-internal-reflection.q2</code></p>
+</details>
+
+<a id="e1-q-fdcb1bcd5"></a>
+<details>
+<summary>第 93 页 · 基础 · 一束进入直光纤芯内的光线在两处芯—包界面反弹。模型只曾检验第一个碰点。要判断后段还能导光，需再核对什么？</summary>
+
+<p>A. 后段光在图上的颜色是否更深<br>B. 后续每个局部碰点的入射角与对应临界角<br>C. 只要第一次全反射，任何后续界面都会自动全反射</p>
+<p>答案 B。弯曲、界面形状或材料变化可能改变后续条件，须按各次会合点核对。</p>
+<p>题号 <code>physics.use-refractive-index-contrast-to-explain-fiber-guiding-and-bend-induced-loss.q1</code></p>
+</details>
+
+<a id="e1-q-1080ac3e5"></a>
+<details>
+<summary>第 93 页 · 迁移 · 有学生写“入射角超过临界角，是相对纤维长轴量的”。怎样校正？</summary>
+
+<p>A. 只要长轴越长，临界角就越大<br>B. 两个角总恒相等，写任一都准确<br>C. 角要从局部界面法线量起，不能沿长轴直接报</p>
+<p>答案 C。临界角和入射角均以被击中点的法线为参考。</p>
+<p>题号 <code>physics.use-refractive-index-contrast-to-explain-fiber-guiding-and-bend-induced-loss.q3</code></p>
+</details>
+
+<a id="e1-q-e92e1350e"></a>
+<details>
+<summary>第 110 页 · 基础 · 稳定灯光先穿第一偏振片，再穿第二片。只将两透振轴由平行转成垂直，理想透过强度如何？</summary>
+
+<p>A. 明显下降，理想情况下可趋零<br>B. 始终保持，因为光路长度未变<br>C. 必增大，偏振片垂直会增加光源功率</p>
+<p>答案 A。第一片选出方向，正交的第二片挡住这个方向，理想透射很小。</p>
+<p>题号 <code>physics.use-two-polarizers-and-rotation-controls-to-evidence-a-transverse-light-property.q1</code></p>
+</details>
+
+<a id="e1-q-41b350b9d"></a>
+<details>
+<summary>第 110 页 · 迁移 · 正交时相机仍见小亮度。要判断是否破坏偏振模型，先查哪些因素？</summary>
+
+<p>A. 直接把剩余亮度全算成折射率<br>B. 背景光、器件漏光和是否真正对准两轴<br>C. 由非零读数断定任何偏振都不存在</p>
+<p>答案 B。背景、光学片有限消光比或角误差都可留残余，需对照排查。</p>
+<p>题号 <code>physics.use-two-polarizers-and-rotation-controls-to-evidence-a-transverse-light-property.q3</code></p>
+</details>
+
+<a id="e1-q-e2a03f751"></a>
+<details>
+<summary>第 111 页 · 基础 · 两束弱光在屏上形成明暗条纹。同一装置连续观察时，条纹明暗位置稳定。这个观察最直接支持什么？</summary>
+
+<p>A. 光谱仪已测得绝对谱宽<br>B. 两束光在观察期间保持稳定的相对相位<br>C. 两束光传播时完全没有发散</p>
+<p>答案 B。稳定的干涉条纹是相干性的证据。谱宽和发散需要不同的测量。</p>
+<p>题号 <code>physics.link-laser-directionality-spectral-width-and-coherence-to-appropriate-evidence.select-one-page-basic</code></p>
+</details>
+
+<a id="e1-q-784d02e45"></a>
+<details>
+<summary>第 111 页 · 迁移 · 甲组只发现两束光的颜色相同；乙组还在同一观察时间内确认两束光频率相同、相位差保持不变。若要评价两束光之间的相干性，哪组证据更充分？</summary>
+
+<p>A. 乙组额外检验了相位差是否稳定<br>B. 甲组已经证明只要看起来同色就一定相干<br>C. 两组都必须先测光束总功率，否则无法讨论相干性</p>
+<p>答案 A。本页以相同频率和恒定相位差说明激光的相干性。颜色相同没有检验相位差是否稳定。</p>
+<p>题号 <code>physics.link-laser-directionality-spectral-width-and-coherence-to-appropriate-evidence.index-s1-111-5b361-transfer</code></p>
+</details>
 
 ## 选择性必修第二册
 
