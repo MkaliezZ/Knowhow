@@ -1,6 +1,6 @@
 # 人教版八年级上册物理选练 · 2012年审定本
 
-在学生页选择「物理／初中／八年级／人教版／八年级上册」，再选原课或下表的具体活动。本册依据2011年版课程标准编写，封面标有“教育部审定2012”，书号为9787107245008。六章共26个编号课节，现有30项课内选练。第五章小结另有1项，全册合计31项，每项各有一道基础题和一道迁移题。本册已登记32个知识点，31个已配同页题组。 [出版社书目](https://www.pep.com.cn/products/jc/czjks/201510/t20151026_1250823.shtml) · [出版社目录](https://www.pep.com.cn/products/jc/czjks/201510/t20151026_1250694.shtml) · [完整学生用书](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf)
+在学生页选择「物理／初中／八年级／人教版／八年级上册」，再选原课或下表的具体活动。本册依据2011年版课程标准编写，封面标有“教育部审定2012”，书号为9787107245008。六章共26个编号课节，现有31项课内选练。第五章小结另有1项，全册合计32项，每项各有一道基础题和一道迁移题。本册已登记33个知识点，32个已配同页题组。 [出版社书目](https://www.pep.com.cn/products/jc/czjks/201510/t20151026_1250823.shtml) · [出版社目录](https://www.pep.com.cn/products/jc/czjks/201510/t20151026_1250694.shtml) · [完整学生用书](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf)
 
 ## 第一章 机械运动
 
@@ -26,7 +26,7 @@
 | --- | ---: | --- |
 | 第1节 温度 | 47 | [第49页 · 选择量程并检查玻璃泡的位置](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=54) |
 | 第2节 熔化和凝固 | 53 | [第55页 · 解释持续受热时的熔化平台](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=60) |
-| 第3节 汽化和液化 | 58 | [第61页 · 判断蒸发时热从哪里来](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=66) |
+| 第3节 汽化和液化 | 58 | [第61页 · 判断蒸发时热从哪里来](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=66)、[第59页 · 从气泡变化和温度平台判别沸腾](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=64) |
 | 第4节 升华和凝华 | 64 | [第65页 · 按水的起始与终止状态区分凝华和凝固](https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=70) |
 
 ## 第四章 光现象

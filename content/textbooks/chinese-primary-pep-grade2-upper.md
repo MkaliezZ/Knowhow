@@ -154,3 +154,18 @@
 识字表印刷第 108–112 页逐页核对出 79、117、114、110 和 40 个新认读字，并单列 6、3、8、3 和 2 个多音复习项。482 个专项入口各配一道基础题与一道迁移题，共 964 道独立编写的诊断题。基础题从词中辨字音，迁移题换一句话选字或辨读音。课堂可让学生读出整词或整句，说明判断所依据的语境。[识字表第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/113.jpg) · [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/114.jpg) · [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/115.jpg) · [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/116.jpg) · [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/117.jpg)
 
 写字表印刷第 113–115 页分别有 73、111 和 66 个字，词语表印刷第 116–118 页分别有 67、109 和 60 个词。两张附表的 486 个专项入口各配一道基础题和一道迁移题，合计 972 道去重题，其中 968 道独立编写、4 道复用。线上写字题通过选字和新句补字检验用字，纸笔练习按范字核对笔顺、部件宽窄和占格。词语题先核对词义，再换一句话检验用法。
+
+## 五页课内选练
+
+原课题组仍可从原栏目进入。第106页分为讲述与画面的核对、依据前情续写两个活动。
+
+| 学生书栏目 | 印刷页 | 可检查的表现 |
+|---|---:|---|
+| 语文园地二 · 查字典 | [25](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/30.jpg) | 字形还在且不会读时，从部首找读音。 |
+| 语文园地三 · 句中停顿和句末语气 | [36](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/41.jpg) | 读出前后意思的分界并保持词语完整。 |
+| 语文园地三 · 小儿垂钓 | [37](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/42.jpg) | 用诗里的位置和动作为小儿垂钓配画。 |
+| 阅读10 · 葡萄沟 | [47](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/52.jpg) | 从上文列举的颜色读懂“五光十色”。 |
+| 语文园地八 · 看图讲故事 | [106](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/111.jpg) | 根据动作核对讲的是哪一幅图。 |
+| 语文园地八 · 看图讲故事 | [106](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/111.jpg) | 沿人物去向为连环画的空格续写。 |
+
+口语交际的听说配合和朗读停顿由教师现场另听，纸面题核对学生选择的依据。《葡萄沟》的活动按二年级原页和词例设题，沿用在库建议四年级的通用知识点。

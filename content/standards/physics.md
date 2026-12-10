@@ -109,3 +109,15 @@
 ## 人教八上物理2012年审定本
 
 2012年审定本按六章、26个编号小节核对，现有31项原页活动，32个本册登记点中有31个可选同页题组。机械运动部分区分参照物、速度单位与计时区间，光学部分核对穿过光心的光线、投影镜头和平面镜、显微镜和望远镜的中间像。密度实验使用同一份样品的质量差和体积。可从分册导读查每一节的教材页和练习入口。 [2012年审定本逐节导读](../textbooks/physics-junior-pep-eight-upper-2012.md)
+
+## 粤教版高中信息技术教材中的物理选练
+
+高一可从《必修2 信息系统与社会》读计算机硬件和数据通路，高二可从《选择性必修2 网络基础》读终端和通信指标。这两册采用广东教育出版社2019年第1版、2025年7月印本。每项包含一道基础题和一道迁移题。
+
+| 年级与印刷页 | 原书栏目 | 学习任务 |
+| --- | --- | --- |
+| 高一 · [第11页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/427544e3-c3cf-429d-a7c8-ec5b9870c60d.t/zh-CN/1754905524908/transcode/image/20.jpg) | 1.2 信息技术发展脉络与趋势 | 从元器件集成解释计算设备的小型化 |
+| 高一 · [第46页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/427544e3-c3cf-429d-a7c8-ec5b9870c60d.t/zh-CN/1754905524908/transcode/image/55.jpg) | 2.3 信息系统中的计算机和移动终端 | 按地址追踪取指、取数和结果写回 |
+| 高一 · [第47页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/427544e3-c3cf-429d-a7c8-ec5b9870c60d.t/zh-CN/1754905524908/transcode/image/56.jpg) | 2.3 信息系统中的计算机和移动终端 | 按部件作用核对输入、内外存与处理的分工 |
+| 高二 · [第45页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/73d77674-3313-490c-a1ab-b6c764000e0e.t/zh-CN/1754905524084/transcode/image/54.jpg) | 2.3 互联网接入技术 | 区分穿戴终端本地功能与联网交换 |
+| 高二 · [第45页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/73d77674-3313-490c-a1ab-b6c764000e0e.t/zh-CN/1754905524084/transcode/image/54.jpg) | 2.3 互联网接入技术 | 区别大文件传输速率、实时往返等待和接入范围 |

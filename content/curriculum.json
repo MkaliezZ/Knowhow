@@ -1034,6 +1034,36 @@
             "chinese.context-clue.pep3l-p56-basic",
             "chinese.context-clue.pep3l-p56-transfer"
           ]
+        },
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "二年级上册",
+          "grade": 2,
+          "band": "小学",
+          "unit": "第四单元 阅读",
+          "chapter": "阅读10 · 葡萄沟 · 第47页 · 从上文列举的颜色读懂“五光十色”",
+          "location": "印刷第 47 页（原图第 52 页）。同一印刷页先列葡萄的红、白、紫、淡绿，再概括为“五光十色”，旁批明确要求联系上文理解。题和迁移词例均按二年级阅读难度选用。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/52.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2ce8f153-7bff-4c97-b6db-9aac414fea19&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.context-clue.pep2u-p47-source-basic",
+            "chinese.context-clue.z-stage-03"
+          ]
+        },
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "二年级上册",
+          "grade": 2,
+          "band": "小学",
+          "unit": "第四单元 阅读",
+          "chapter": "阅读10 · 葡萄沟",
+          "location": "印刷第 47 页（原图第 52 页）。同一印刷页先列葡萄的红、白、紫、淡绿，再概括为“五光十色”，旁批明确要求联系上文理解。题和迁移词例均按二年级阅读难度选用。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/52.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2ce8f153-7bff-4c97-b6db-9aac414fea19&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.context-clue.pep2u-p47-source-basic",
+            "chinese.context-clue.z-stage-03"
+          ]
         }
       ]
     },
@@ -7141,6 +7171,21 @@
         "只要小说用第一人称，人物后来亲口讲出的理由也不能写进故事。"
       ],
       "correct": 0
+    },
+    {
+      "id": "chinese.context-clue.pep2u-p47-source-basic",
+      "topic": "chinese.context-clue",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "《葡萄沟》先说葡萄有红的、白的、紫的、淡绿的，接着说“五光十色”。从前面这些例子看，这里说的是葡萄怎样？",
+      "hint": "回看“五光十色”前面列出的词。",
+      "feedback": "前面列的都是颜色。“五光十色”在这里写葡萄颜色多、样子好看。",
+      "options": [
+        "每串恰好有十颗",
+        "有好多种颜色，很好看",
+        "在晚上会发出五种光"
+      ],
+      "correct": 1
     }
   ]
 }

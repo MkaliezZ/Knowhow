@@ -94,9 +94,11 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,383 个知识点，其中 8,381 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 661 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,387 个知识点，其中 8,385 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 642 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
-历史、道德与法治及艺术新增 29 项原页选练。统编八下历史增加 8 项，可据人口、土地、教育制度资料核对统计口径与时代范围。六上道德与法治增加 6 个知识点和相应原页题组，涉及学校与家庭协同保护、事实记录与司法统计，另补一项情绪与求助的科学跨科题组。粤教高中影视艺术 18 个在库点已有 14 个配齐本册题组。三科共新增 10 个知识点、32 道原创题和 17 条学习关系，其中 4 条跨科。 [统编八下历史](../../content/textbooks/history-junior-eight-lower.md) · [统编六年级道德与法治](../../content/textbooks/civics-grade6.md) · [粤教版影视艺术](../../content/textbooks/arts-senior-guangdong-film-page-practice.md)
+低年级语文、中学物理、历史与地理补入 33 项原页选练。2025 年修订义教语文课标印刷第 7 页支持低年级 5 个既有点，统编二上另增加 6 项教材活动。物理 7 项可从旧版初中教材和粤教高中信息技术的原页选练，涉及沸腾、动圈话筒、数据路径和通信服务。高中历史补充资料提供 10 项史料判读练习，涵盖比较案例、检验论断和修订解释。地理新增 5 项教材活动。四科共新增 4 个知识点、30 道原创题，补齐 19 处已有册次缺口，并增加 11 条同科和 6 条跨科关系。 [低年级语文课标补充](../../content/textbooks/chinese-first-stage-standard-original-page.md) · [中学物理原页索引](../../content/standards/physics.md) · [历史史料分析](../../content/textbooks/history-source-criticism-and-comparative-inquiry.md) · [地理教材索引](../../content/standards/geography.md)
+
+此前历史、道德与法治及艺术新增 29 项原页选练。统编八下历史增加 8 项，可据人口、土地、教育制度资料核对统计口径与时代范围。六上道德与法治增加 6 个知识点和相应原页题组，涉及学校与家庭协同保护、事实记录与司法统计，另补一项情绪与求助的科学跨科题组。粤教高中影视艺术 18 个在库点已有 14 个配齐本册题组。三科共新增 10 个知识点、32 道原创题和 17 条学习关系，其中 4 条跨科。 [统编八下历史](../../content/textbooks/history-junior-eight-lower.md) · [统编六年级道德与法治](../../content/textbooks/civics-grade6.md) · [粤教版影视艺术](../../content/textbooks/arts-senior-guangdong-film-page-practice.md)
 
 此前语文、数学、物理、化学和生物补入 43 项原页选练，共用 86 道题，其中 34 道新编。人教八下数学按第 24 章 7 张原页补入 4 个知识点，可练分组估算、方差和加权票均价。语文补齐 6 处已登记册次缺口。高中物理课标三个选修系列的 17 处已登记缺项均配齐题组。化学补齐旧版教材 4 处资料判读练习，生物补齐 7 处生态与观察练习。全批补齐 34 处已登记册次缺口，新增 12 条同科和 8 条跨科关系。 [统编七下语文](../../content/textbooks/chinese-junior-pep-grade7-lower.md) · [人教八下数学](../../content/textbooks/math-junior-pep-eight-lower.md) · [高中物理选修](../../content/standards/physics-elective-page-practice.md) · [化学旧版教材](../../content/textbooks/chemistry-pep-legacy-source-reading.md) · [生物生态观察](../../content/textbooks/biology-ecology-observation-page-practice.md)
 
