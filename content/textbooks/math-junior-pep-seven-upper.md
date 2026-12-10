@@ -1,19 +1,19 @@
 # 人教版七年级上册数学逐页选练
 
-在数学的初中、七年级筛选器中选择「人教版（2022课标）」和「七年级上册」。本册 83 个在库知识点共有 87 组基础题与迁移题，分布在 74 个印刷页。每条记录都附国家平台单页书影。本版印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc)
+在数学的初中、七年级筛选器中选择「人教版（2022课标）」和「七年级上册」。本册 89 个在库知识点共有 97 组基础题与迁移题，分布在 81 个印刷页。每条记录都附国家平台单页书影。本版印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 104–106 页分别用电子表格检查代数式、用中心日期解释月历九格的和、用十进制展开证明数位和判据。第 168 页将圆柱侧面按指定绕行圈数展开，找出最短路线对应的终点。
 
 ## 教材目录核对
 
-本版目录列出六章、15 个编号小节和两项综合实践。下表按实际题组所在的页段计数。1.1 的题组在本节末的「允许偏差」栏目；6.2 的第 168 页题取自该页上半页的圆柱侧面练习。 [目录第一面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/5.jpg) · [目录第二面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/6.jpg) · [目录第三面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/7.jpg)
+本版目录列出六章、15 个编号小节和两项综合实践。下表按实际题组所在的页段计数。1.1 从第 2 页的正负记号练到第 6 页的偏差和气温变化，另保留该页「允许偏差」阅读栏目的题组。6.2 的第 168 页题取自该页上半页的圆柱侧面练习。 [目录第一面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/5.jpg) · [目录第二面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/6.jpg) · [目录第三面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/7.jpg)
 
 | 章 | 已有本册题组的编号小节 |
 | --- | --- |
-| 有理数 | 1.1 正数和负数（1 组）、1.2 有理数及其大小比较（5 组） |
+| 有理数 | 1.1 正数和负数（7 组）、1.2 有理数及其大小比较（5 组） |
 | 有理数的运算 | 2.1 有理数的加法与减法（3 组）、2.2 有理数的乘法与除法（2 组）、2.3 有理数的乘方（5 组） |
-| 代数式 | 3.1 列代数式表示数量关系（2 组）、3.2 代数式的值（3 组） |
-| 整式的加减 | 4.1 整式（3 组）、4.2 整式的加法与减法（4 组） |
+| 代数式 | 3.1 列代数式表示数量关系（3 组）、3.2 代数式的值（3 组） |
+| 整式的加减 | 4.1 整式（4 组）、4.2 整式的加法与减法（6 组） |
 | 一元一次方程 | 5.1 方程（5 组）、5.2 解一元一次方程（3 组）、5.3 实际问题与一元一次方程（7 组） |
 | 几何图形初步 | 6.1 几何图形（8 组）、6.2 直线、射线、线段（8 组）、6.3 角（8 组） |
 
@@ -39,7 +39,13 @@
 
 | 印刷页 | 知识点 | 练习定位 |
 | --- | --- | --- |
+| [第 2 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/9.jpg) | 用约定的正方向记录相反的量 | 气温、经营盈亏和增减百分比等例子都用正负号区分方向相反的量，本页另说明正号可省略。 |
+| [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/10.jpg) | 在标称质量与实测质量之间读写带号偏差 | 例1给出基准质量及超出或不足的克数，并用正负号记偏差；此页支持由基准求偏差与由偏差复原实测量。 |
+| [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/11.jpg) | 分清海拔为零和体重变化为零 | 海平面高度示意及海拔资料与三名同学的体重变化同页出现，其中体重没有增减记为零。 |
+| [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/12.jpg) | 用零检验“不是正数”和“不是负数” | 练习以判断一个数不是正数或不是负数时能否立刻归入另一类，要求用正、负、零检验陈述。 |
 | [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/13.jpg) | 用带号偏差和目标值确定双向允许范围 | 用给定基准和带号偏差恢复实际值，检查允许区间的两个端点。 |
+| [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/13.jpg) | 用相对于平均值的偏差核对记录 | 本页列出七次测得的高度数据，要求先算平均值，再把高于和低于平均值的部分分别记成正负数。 |
+| [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/13.jpg) | 从起始温度合并两次带号变化 | 本节习题把一天的初始气温与后续的连续降温量分开给出，要求确定后来的气温。 |
 | [第 7 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/14.jpg) | 把整数和非整数有理数纳入同一个有理数集合 | 按能否写成两个整数的比解释整数和分数属于有理数。 |
 | [第 10 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/17.jpg) | 用原点、正方向和单位长度检验数轴刻度 | 先确定原点、正方向和单位长度，再定位各点。 |
 | [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/19.jpg) | 用关于原点的对应关系求相反数 | 读出关于原点对称的两个数，单独检查零。 |
@@ -72,6 +78,7 @@
 
 | 印刷页 | 知识点 | 练习定位 |
 | --- | --- | --- |
+| [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/77.jpg) | 从两个因子和单位解释同一个乘积式 | 原页同用一个带小数系数的字母乘积表示折后单价及长方形面积，要求从因子的含义解读所得量。 |
 | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/78.jpg) | 按语言中的运算顺序写出带括号的代数式 | 按语言中比较、加减和乘积的次序写式，必要时加括号。 |
 | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/81.jpg) | 用积不变判断反比例关系 | 用固定造雪总量下的日造雪量与天数检验乘积。 |
 | [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/86.jpg) | 按起点和每次等量变化写出过程中的数量 | 把起始数值及变化次数代入表示数量的式子。 |
@@ -85,8 +92,11 @@
 | [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/96.jpg) | 由字母所在位置和指数判断一个式子是不是整式 | 检查各字母出现的位置，辨别单项式和整式。 |
 | [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/97.jpg) | 分开识别单项式的带号系数与字母总次数 | 在字母与指数之外单独读出带符号的系数。 |
 | [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/99.jpg) | 按合并后仍存在的最高次项判断多项式次数 | 先合并会相互抵消的项，再确定实际保留的最高次数。 |
+| [第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/100.jpg) | 把带矩形凹口的面补成完整长方形 | 鲁班锁构件的投影图标出完整矩形的宽、高及边缘矩形缺口的宽、深，可由外框面积减缺口面积列式。 |
 | [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/103.jpg) | 区分一个值下相等和代数式对所有允许输入都相等 | 用分配律说明合并后的两个式子在允许的输入上恒等。 |
 | [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/103.jpg) | 按各字母的指数匹配同类项并合并系数 | 比较每个字母及其指数再合并系数。 |
+| [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/104.jpg) | 先合并抵消项再确定求值需要的输入 | 例2先合并同类项，再代入指定值。第一式的二次项抵消；第二式的一次项与平方项分别抵消，仍要保留乘积项中的字母。 |
+| [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/104.jpg) | 等时水位升降中合并每小时的变化 | 例3把两天各持续相同小时数的下降和上升分别记成含同一字母的项，再合并系数求总变化。 |
 | [第 100 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/107.jpg) | 分配负因数时逐项变号 | 括号前有负因数时，逐项记录新的系数和符号。 |
 | [第 101 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/108.jpg) | 减去一个多项式时对减数的每一项取相反数 | 在多项式相减时先为整个减数加括号，再逐项去括号。 |
 | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/111.jpg) | 把代数式写成引用相应单元格的计算公式 | 标出变量所在单元格，把系数、乘方和括号对应到公式，并用不同输入检查。 |

@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "chinese_creative_reading_junior_science_and_civic_law",
+  "latest_verified_batch": "junior_signed_numbers_math_references_and_senior_physics_electives",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -31382,8 +31382,778 @@
       "科学": 15
     }
   },
+  "junior_signed_numbers_math_references_and_senior_physics_electives": {
+    "baseline_commit": "38e73fdab46650896239ca69963ae4da0b25525e",
+    "previous": {
+      "topics": 24381,
+      "questions": 132282,
+      "diagnostic_questions": 132266,
+      "diagnostic_topics": 24317,
+      "links": 34192,
+      "cross_subject_links": 5261,
+      "paired_diagnostic_topics": 23228,
+      "unpaired_diagnostic_topics": 1089
+    },
+    "current": {
+      "topics": 24384,
+      "questions": 132306,
+      "diagnostic_questions": 132290,
+      "diagnostic_topics": 24320,
+      "links": 34201,
+      "cross_subject_links": 5265,
+      "paired_diagnostic_topics": 23231,
+      "unpaired_diagnostic_topics": 1089
+    },
+    "delta": {
+      "topics": 3,
+      "questions": 24,
+      "diagnostic_questions": 24,
+      "diagnostic_topics": 3,
+      "links": 9,
+      "cross_subject_links": 4,
+      "paired_diagnostic_topics": 3,
+      "unpaired_diagnostic_topics": 0
+    },
+    "verified_utc": "2026-12-10T15:20:10.663958+00:00",
+    "subjects": {
+      "math": {
+        "activities": 12,
+        "new_topics": 3,
+        "new_questions": 24,
+        "new_links": 4,
+        "cross_subject_links": 1,
+        "source_groups": {
+          "pep7u": 10,
+          "mental-reference": 1,
+          "working-with-ratios": 1
+        }
+      },
+      "physics": {
+        "activities": 19,
+        "new_topics": 0,
+        "new_questions": 0,
+        "new_links": 5,
+        "cross_subject_links": 3,
+        "source_groups": {
+          "elective-1": 9,
+          "elective-2": 8,
+          "elective-3": 2
+        }
+      }
+    },
+    "independent_activities": 31,
+    "practice_question_ids": 62,
+    "distinct_source_pages": 15,
+    "source_files": 11,
+    "original_book_coverage": [
+      {
+        "subject": "数学",
+        "edition": "《名师教案》口算补充材料",
+        "volume": "数学（第七册）",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "数学",
+        "edition": "人教版（2022课标）",
+        "volume": "七年级上册",
+        "registered_topics": 89,
+        "observation_only": 0,
+        "with_page_reference": 89,
+        "with_page_anchored_practice": 89,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "数学",
+        "edition": "Save My Exams（拓展读物）",
+        "volume": "Working with Ratios",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "物理",
+        "edition": "普通高中物理课程标准（2025年修订）",
+        "volume": "选修1 · 物理学与社会发展",
+        "registered_topics": 26,
+        "observation_only": 0,
+        "with_page_reference": 11,
+        "with_page_anchored_practice": 11,
+        "missing_practice_topic_ids": [
+          "physics.classify-primary-energy-and-carriers-by-origin-and-replenishment",
+          "physics.compare-civil-nuclear-energy-applications-by-useful-output-monitoring-and-system-boundaries",
+          "physics.compare-single-photon-energy-using-frequency-while-separating-beam-intensity",
+          "physics.compare-time-and-length-measurements-by-specifying-frames-and-events",
+          "physics.connect-transistor-switches-on-a-shared-chip-and-check-integration-tradeoffs",
+          "physics.distinguish-discrete-energy-exchange-in-plancks-model-from-a-continuous-temperature-scale",
+          "physics.distinguish-revisions-to-atomic-structure-and-energy-exchange-from-different-early-evidence",
+          "physics.evaluate-material-claims-by-controlling-length-scale-and-distinguishing-structure-from-cleanliness",
+          "physics.link-laser-directionality-spectral-width-and-coherence-to-appropriate-evidence",
+          "physics.reason-about-mirror-symmetry-tests-in-weak-interactions-and-separate-theory-from-measurement",
+          "physics.reconcile-localized-quantum-detections-with-a-reproducible-interference-pattern",
+          "physics.relate-de-broglie-wavelength-to-momentum-and-choose-when-wave-effects-are-observable",
+          "physics.relate-steam-driven-machinery-to-factory-organization-with-multiple-historical-factors",
+          "physics.use-refractive-index-contrast-to-explain-fiber-guiding-and-bend-induced-loss",
+          "physics.use-system-rest-energy-to-balance-retained-and-emitted-energy-with-a-defined-boundary"
+        ]
+      },
+      {
+        "subject": "物理",
+        "edition": "普通高中物理课程标准（2025年修订）",
+        "volume": "选修2 · 物理学与技术应用",
+        "registered_topics": 25,
+        "observation_only": 0,
+        "with_page_reference": 13,
+        "with_page_anchored_practice": 13,
+        "missing_practice_topic_ids": [
+          "physics.classify-primary-energy-and-carriers-by-origin-and-replenishment",
+          "physics.compare-civil-nuclear-energy-applications-by-useful-output-monitoring-and-system-boundaries",
+          "physics.compare-energy-supply-options-for-the-same-service-and-boundary",
+          "physics.compare-fission-and-fusion-as-nuclear-transformations-and-track-civil-power-output",
+          "physics.connect-transistor-switches-on-a-shared-chip-and-check-integration-tradeoffs",
+          "physics.distinguish-ionizing-radiation-imaging-from-therapy-by-purpose-and-evidence",
+          "physics.distinguish-raw-accelerometer-readings-from-orientation-inferences-and-dynamic-motion",
+          "physics.evaluate-civil-radioactive-waste-claims-by-waste-kind-monitoring-duration-and-evidence",
+          "physics.interpret-b-mode-ultrasound-by-round-trip-echo-time-and-interface-response",
+          "physics.interpret-x-ray-projection-contrast-as-transmitted-intensity-through-overlapping-materials",
+          "physics.separate-doppler-colour-overlay-from-b-mode-and-check-beam-direction",
+          "physics.trace-a-signal-from-encoding-through-a-carrier-to-a-receiver"
+        ]
+      },
+      {
+        "subject": "物理",
+        "edition": "普通高中物理课程标准（2025年修订）",
+        "volume": "选修3 · 近代物理学初步",
+        "registered_topics": 21,
+        "observation_only": 0,
+        "with_page_reference": 6,
+        "with_page_anchored_practice": 6,
+        "missing_practice_topic_ids": [
+          "physics.calculate-length-contraction-and-time-dilation-from-proper-quantities-and-gamma",
+          "physics.choose-a-particle-model-by-comparing-object-size-and-the-quantity-to-be-predicted",
+          "physics.combine-the-relativity-principle-and-invariant-light-speed-when-comparing-inertial-frames",
+          "physics.compare-short-range-nuclear-binding-and-electric-repulsion-with-four-interaction-roles",
+          "physics.compare-time-and-length-measurements-by-specifying-frames-and-events",
+          "physics.distinguish-composite-nucleons-and-elementary-leptons-by-level-of-structure-and-evidence",
+          "physics.distinguish-tested-unification-from-an-open-unified-theory-by-new-predictions",
+          "physics.evaluate-tests-of-relativistic-time-by-clock-transport-and-modern-precision",
+          "physics.reason-about-mirror-symmetry-tests-in-weak-interactions-and-separate-theory-from-measurement",
+          "physics.reconcile-localized-quantum-detections-with-a-reproducible-interference-pattern",
+          "physics.relate-de-broglie-wavelength-to-momentum-and-choose-when-wave-effects-are-observable",
+          "physics.separate-particle-accelerator-and-detector-roles-and-check-complementary-evidence",
+          "physics.use-antiparticle-quantum-numbers-and-conservation-to-interpret-annihilation",
+          "physics.use-mass-defect-and-per-nucleon-binding-energy-to-check-comparability",
+          "physics.use-system-rest-energy-to-balance-retained-and-emitted-energy-with-a-defined-boundary"
+        ]
+      }
+    ],
+    "priority_nine": {
+      "topics": 8350,
+      "paired": 8348,
+      "diagnostic_questions": 98131
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1379,
+      "diagnostic_questions": 7091
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 2,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 173,
+      "信息科技": 161,
+      "体育与健康": 328,
+      "艺术": 382,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 43,
+      "综合实践活动": 0
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1167,
+      "groups_with_missing_practice": 613,
+      "priority_nine": {
+        "subject_edition_volume_groups": 770,
+        "groups_with_missing_practice": 375,
+        "unpaired_topic_volume_placements": 840
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 238,
+        "unpaired_topic_volume_placements": 1701
+      }
+    },
+    "sources": {
+      "https://cdn.savemyexams.com/pdfs/-7BP50.pdf": {
+        "sha256": "78adec6d65f9be947a8f812bbc3eaf7fce0aec3c67ee6c9fa7ee4e7389693611",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://cdn.savemyexams.com/pdfs/-7BP50.pdf"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/10.jpg": {
+        "sha256": "a8a0a97987a47112695205fe4c2baf500536275447a26165743ce6bd82cf431a",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/10.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/12.jpg": {
+        "sha256": "d02f47d0c420304a35f494b3ece1f3b8706caa1febd868eb8c467b88c740af8d",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/12.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/77.jpg": {
+        "sha256": "4b95955cab4d952bff4341272052c054fb996eef5d7c545e12254231c8094bfd",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/77.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/100.jpg": {
+        "sha256": "89d76f2c6aecfe84aefbad162c46e78d61d429921807365df198a04d0960c2e2",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/100.jpg"
+      },
+      "https://ivantsoi.myds.me/web/schoolebook/pdf/007099.pdf": {
+        "sha256": "307a21aa927b702a14359ce1cf76009ec7570d3cdc16b1c14b2484d512e649da",
+        "method": "full matching SHA-256",
+        "retrieved_from": "https://ivantsoi.myds.me/web/schoolebook/pdf/007099.pdf",
+        "sampled_bytes": 903828
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/11.jpg": {
+        "sha256": "7f2076b64d0a357aae6866d2eb89984e96eb577ff1067cd6e5105f84f618f808",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/11.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/13.jpg": {
+        "sha256": "681a1539b2e1cede4db8830b341d2f85cab335cd5a5790d05bd4627c24ed8492",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/13.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/9.jpg": {
+        "sha256": "fb18b519d5958a05e85f508b6c9f42fb1bb4469a136de93b7866a86e76fb279f",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/9.jpg"
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/104.jpg": {
+        "sha256": "50bd7af3df0d6b9aaa5004fca21feda022e89032fbcb3f7ac535d72a63800893",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/104.jpg"
+      },
+      "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762761470592.pdf": {
+        "sha256": "bd3df92fb779dbac6ce5bbc55dd4f5f0c9cecd45d34a14b99245739db88ab559",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762761470592.pdf"
+      }
+    },
+    "verification": {
+      "release_sha256": "67e227f38d662aed01f436cd2a7a4cecbfcaa543836b00c8842029e1ef98e246",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 516,
+        "interrupted": 31,
+        "edges": 9,
+        "activities": 31,
+        "correct_grades": 124,
+        "incorrect_grades_with_feedback": 62,
+        "completed_corrected_retries": 31,
+        "resumed_after_restart": 31,
+        "browser_graded": 62,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 31,
+        "browser_history_resumed": 31,
+        "separate_platform_and_direct_url": 31,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 69,
+        "completed_two_answer_sessions": 196,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 49,
+        "distinct_question_pairs": 36,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 72,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 11,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "数学",
+          "grade": 2,
+          "volumes": 3
+        },
+        {
+          "subject": "数学",
+          "grade": 6,
+          "volumes": 6
+        },
+        {
+          "subject": "数学",
+          "grade": 7,
+          "volumes": 3
+        },
+        {
+          "subject": "物理",
+          "grade": 12,
+          "volumes": 17
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 15,
+      "preserved_volume_selectors": 198,
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "system_edge_processes_at_check": 0,
+        "project_target": "F:\\Codex Workspace\\Knowhow\\target"
+      },
+      "cross_subject_relations_tested_bidirectionally_in_browser": 4,
+      "formal_books_and_grades": {
+        "passed": true,
+        "new_math_questions": 24,
+        "reused_unchanged_physics_questions": 38,
+        "wrong_grade_exclusions": 62,
+        "http_requests": 200
+      },
+      "reader_link_network_probe": [
+        {
+          "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc",
+          "status": 403,
+          "final_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc",
+          "mime": "text/html; charset=utf-8",
+          "kind": "HTML",
+          "response_valid": false,
+          "checked_prefix_bytes": 6572
+        },
+        {
+          "url": "https://cdn.savemyexams.com/pdfs/-7BP50.pdf",
+          "status": 206,
+          "final_url": "https://cdn.savemyexams.com/pdfs/-7BP50.pdf",
+          "mime": "application/pdf",
+          "kind": "PDF",
+          "response_valid": true,
+          "checked_prefix_bytes": 3072
+        },
+        {
+          "url": "https://ivantsoi.myds.me/web/schoolebook/pdf/007099.pdf",
+          "status": 206,
+          "final_url": "https://ivantsoi.myds.me/web/schoolebook/pdf/007099.pdf",
+          "mime": "application/pdf",
+          "kind": "PDF",
+          "response_valid": true,
+          "checked_prefix_bytes": 3072
+        },
+        {
+          "url": "https://pmc.scnu.edu.cn/a/20251127/25.html",
+          "status": 206,
+          "final_url": "https://pmc.scnu.edu.cn/a/20251127/25.html",
+          "mime": "text/html",
+          "kind": "HTML",
+          "response_valid": true,
+          "checked_prefix_bytes": 3072
+        }
+      ],
+      "original_physics_browser_sections": 19,
+      "source_methods": {
+        "local full hash and matching content ETag": 10,
+        "full matching SHA-256": 1
+      },
+      "typed_inputs_with_success_and_error_on_edge": 7,
+      "browser_illustrated_questions": 0,
+      "browser_audio_playback": 1,
+      "relation_scope": {
+        "topics": 24384,
+        "links": 34201,
+        "same": 28936,
+        "cross": 5265,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1117,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4921,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 511,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 925,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 574,
+            "linked_subjects": [
+              "体育与健康",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 780,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1518,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 994,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 269,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "math.negative-quantity-baseline-and-sign-convention",
+              "unlocks": "math.distinguish-a-zero-level-reading-from-zero-change-over-an-interval",
+              "strength": "helpful",
+              "reason": "辨认记录采用的零基准后，才能区分处在基准与前后两次读数没有改变。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.negative-quantity-baseline-and-sign-convention",
+              "unlocks": "math.classify-nonpositive-and-nonnegative-numbers-including-zero",
+              "strength": "helpful",
+              "reason": "已能依相对零基准的方向识别正负，便可逐一检查否定正数或负数的分类边界。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.combine-like-terms-same-variables-and-exponents",
+              "unlocks": "math.determine-which-inputs-remain-after-terms-cancel-in-a-polynomial",
+              "strength": "helpful",
+              "reason": "合并同类项并求出总系数后，才能查明抵消项以外还留下了哪些字母。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.distinguish-a-zero-level-reading-from-zero-change-over-an-interval",
+              "unlocks": "geography.relative-elevation-from-common-sea-level-datum",
+              "strength": "helpful",
+              "reason": "海拔的零基准指平均海平面，两点海拔之差为零则指两处等高；先分清两种零，有助于解读相对高度。"
+            },
+            "subjects": [
+              "数学",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.apply-kepler-period-scaling-to-semimajor-axes-with-a-common-central-mass",
+              "unlocks": "physics.test-whether-the-same-gravity-model-explains-free-fall-and-the-moons-orbit",
+              "strength": "helpful",
+              "reason": "比较同一中心天体的轨道时，先固定周期和半长轴的测量口径，再用距离与向心加速度检验引力随距离的变化。"
+            },
+            "subjects": [
+              "物理",
+              "物理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.compare-two-functions-at-matching-inputs",
+              "unlocks": "physics.evaluate-solar-production-over-time-with-shading-efficiency-and-demand-alignment",
+              "strength": "helpful",
+              "reason": "在数学中沿同一时间轴逐时比较两条曲线，随后可检查光伏发电和实际需求在同一时段是否同时出现。"
+            },
+            "subjects": [
+              "数学",
+              "物理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.remote-sensing-energy-source-active-passive-and-cloud-limits",
+              "unlocks": "physics.trace-earth-observation-from-orbit-and-sensor-choice-to-ground-verified-products",
+              "strength": "helpful",
+              "reason": "分清传感器自行发射与接收外来辐射后，可以解释为什么某个传感器在云遮挡时缺少可判读的影像。"
+            },
+            "subjects": [
+              "地理",
+              "物理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.trace-earth-observation-from-orbit-and-sensor-choice-to-ground-verified-products",
+              "unlocks": "geography.disaster-remote-sensing-change-signal-and-ground-verification",
+              "strength": "helpful",
+              "reason": "确认轨道覆盖、波段和地面核验各自提供的证据后，用几期影像判断灾前灾后变化和仍需地面核对的位置。"
+            },
+            "subjects": [
+              "物理",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.select-material-tests-by-intended-function-and-identify-tradeoffs",
+              "unlocks": "physics.choose-a-functional-material-by-identifying-the-stimulus-and-response-pair",
+              "strength": "helpful",
+              "reason": "把测试指标与使用要求配对，再比较候选材料把受力或温度变化转换成所需响应的表现。"
+            },
+            "subjects": [
+              "物理",
+              "物理"
+            ],
+            "cross_subject": false
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/standards/math.md",
+      "content/standards/physics-elective-page-practice.md",
+      "content/textbooks/math-junior-pep-seven-upper.md"
+    ],
+    "scope": "人教七上数学10项，补充口算和比例读物各1项。高中物理三个选修系列19项，使用原有题库的模拟材料完成课标案例。数学册次缺口48→46，物理91→72。",
+    "book_gaps_closed_by_subject": {
+      "数学": 2,
+      "物理": 19
+    },
+    "page_evidence": {
+      "distinct_verified_references": 15,
+      "unprinted_file_pages": [
+        62
+      ]
+    }
+  },
   "next_focus": {
-    "subject": "优先九科已登记 8,347 个知识点，8,345 个已有同页基础和迁移题，剩余 2 个均在高中生物。其他八科有 1,087 个待配。优先九科按版本、册次另有 861 处待配。继续核对教材实际版别和课内细分知识点，小语种后置。",
+    "subject": "优先九科已登记 8,350 个知识点，8,348 个已有同页基础和迁移题，剩余 2 个均在高中生物。其他八科有 1,087 个待配。优先九科按版本、册次另有 840 处待配。继续核对教材实际版别和课内细分知识点，小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

@@ -4228,7 +4228,9 @@
         "math.integer-carry-borrow.q4",
         "math.mental-round-ten-compensate-add-subtract.one-lower-page-basic",
         "math.reverse-two-place-value-copy-errors-in-an-addition-total.basic",
-        "math.reverse-two-place-value-copy-errors-in-an-addition-total.transfer"
+        "math.reverse-two-place-value-copy-errors-in-an-addition-total.transfer",
+        "math.mental-round-ten-compensate-add-subtract.mental-reference-p062-basic",
+        "math.mental-round-ten-compensate-add-subtract.mental-reference-p062-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6204,7 +6206,9 @@
         "math.ratio-total-vs-difference-recover-unit.q3",
         "math.ratio-total-vs-difference-recover-unit.q4",
         "math.ratio-batch-limiting-material-and-feasible-scale.q3",
-        "math.ratio-batch-limiting-material-and-feasible-scale.q4"
+        "math.ratio-batch-limiting-material-and-feasible-scale.q4",
+        "math.ratio-total-vs-difference-recover-unit.working-with-ratios-p009-basic",
+        "math.ratio-total-vs-difference-recover-unit.working-with-ratios-p009-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7034,10 +7038,12 @@
       "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（1）有理数① · 印刷第54页",
       "outcome": "以同一基准用正数和负数表示具有相反意义的量，辨认有理数，在有单位和方向的数轴上定位并比较。",
       "topics": [
-        "math.signed-tolerance-around-target-and-accepted-range",
-        "math.rational-integers-fractions-and-zero",
+        "math.classify-nonpositive-and-nonnegative-numbers-including-zero",
+        "math.distinguish-a-zero-level-reading-from-zero-change-over-an-interval",
+        "math.integer-axis",
         "math.number-line-orientation-origin-unit-scale",
-        "math.integer-axis"
+        "math.rational-integers-fractions-and-zero",
+        "math.signed-tolerance-around-target-and-accepted-range"
       ],
       "questions": [
         "math.signed-tolerance-around-target-and-accepted-range.q1",
@@ -7047,10 +7053,15 @@
         "math.number-line-orientation-origin-unit-scale.q1",
         "math.number-line-orientation-origin-unit-scale.q3",
         "math.integer-axis.q3",
-        "math.integer-axis.q4"
+        "math.integer-axis.q4",
+        "math.distinguish-a-zero-level-reading-from-zero-change-over-an-interval.pep7u-p004-basic",
+        "math.distinguish-a-zero-level-reading-from-zero-change-over-an-interval.pep7u-p004-transfer",
+        "math.classify-nonpositive-and-nonnegative-numbers-including-zero.pep7u-p005-basic",
+        "math.classify-nonpositive-and-nonnegative-numbers-including-zero.pep7u-p005-transfer"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -7131,6 +7142,7 @@
       "outcome": "用带号数计算生活记录中的净变化、偏差、起点或终点，并解释结果。",
       "topics": [
         "math.derive-an-unknown-starting-value-by-working-back-from-a-signed-final-value",
+        "math.signed-addition-net",
         "math.signed-tolerance-around-target-and-accepted-range"
       ],
       "questions": [
@@ -7141,7 +7153,11 @@
         "math.signed-tolerance-around-target-and-accepted-range.q2",
         "math.signed-tolerance-around-target-and-accepted-range.q4",
         "math.derive-an-unknown-starting-value-by-working-back-from-a-signed-final-value.q2",
-        "math.derive-an-unknown-starting-value-by-working-back-from-a-signed-final-value.q4"
+        "math.derive-an-unknown-starting-value-by-working-back-from-a-signed-final-value.q4",
+        "math.signed-tolerance-around-target-and-accepted-range.pep7u-p003-basic",
+        "math.signed-tolerance-around-target-and-accepted-range.pep7u-p003-transfer",
+        "math.signed-addition-net.pep7u-p006-basic",
+        "math.signed-addition-net.pep7u-p006-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -7470,7 +7486,9 @@
         "math.form-quotient-from-a-variable-count-or-rate-with-units.q3",
         "math.verbal-to-algebra-comparison-order-and-grouping.q2",
         "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors.pep7u-2012-p057-basic",
-        "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors.pep7u-2012-p057-transfer"
+        "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors.pep7u-2012-p057-transfer",
+        "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors.pep7u-p070-basic",
+        "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors.pep7u-p070-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7647,22 +7665,23 @@
       "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（3）代数式⑤ · 印刷第55页",
       "outcome": "判别整式，借同类项和去括号化简加减式，分配展开乘积，多项式相乘限一次乘一次及一次乘二次。",
       "topics": [
-        "math.polynomial-membership-variable-in-denominator-or-power",
+        "math.brackets-negative-factor",
         "math.combine-like-terms-same-variables-and-exponents",
-        "math.subtract-polynomials-change-all-subtrahend-signs",
+        "math.determine-which-inputs-remain-after-terms-cancel-in-a-polynomial",
+        "math.distribute-a-signed-monomial-across-all-terms",
+        "math.divide-each-polynomial-term-by-the-same-nonzero-monomial",
+        "math.divide-monomials-by-coefficient-and-variable-factors",
         "math.expand-linear-by-linear-polynomial-with-all-four-pairs",
         "math.expand-linear-by-quadratic-by-distributing-two-term-rows",
-        "math.brackets-negative-factor",
         "math.expression-identity-vs-agreement-at-one-value",
-        "math.monomial-read-coefficient-and-total-degree",
-        "math.polynomial-degree-after-combine-and-constant-term",
-        "math.multiply-monomials-by-coefficients-and-matching-variable-bases",
-        "math.distribute-a-signed-monomial-across-all-terms",
+        "math.factor-monic-quadratic-by-pairing-integer-sum-and-product",
         "math.find-one-product-coefficient-by-matching-degree-pairs",
+        "math.monomial-read-coefficient-and-total-degree",
+        "math.multiply-monomials-by-coefficients-and-matching-variable-bases",
+        "math.polynomial-degree-after-combine-and-constant-term",
+        "math.polynomial-membership-variable-in-denominator-or-power",
         "math.predict-product-degree-and-leading-coefficient-before-expanding",
-        "math.divide-monomials-by-coefficient-and-variable-factors",
-        "math.divide-each-polynomial-term-by-the-same-nonzero-monomial",
-        "math.factor-monic-quadratic-by-pairing-integer-sum-and-product"
+        "math.subtract-polynomials-change-all-subtrahend-signs"
       ],
       "questions": [
         "math.polynomial-membership-variable-in-denominator-or-power.q1",
@@ -7718,7 +7737,11 @@
         "math.combine-like-terms-same-variables-and-exponents.pep7u-2012-p063-basic",
         "math.combine-like-terms-same-variables-and-exponents.pep7u-2012-p063-transfer",
         "math.brackets-negative-factor.pep7u-2012-p066-basic",
-        "math.brackets-negative-factor.pep7u-2012-p066-transfer"
+        "math.brackets-negative-factor.pep7u-2012-p066-transfer",
+        "math.determine-which-inputs-remain-after-terms-cancel-in-a-polynomial.pep7u-p097-basic",
+        "math.determine-which-inputs-remain-after-terms-cancel-in-a-polynomial.pep7u-p097-transfer",
+        "math.combine-like-terms-same-variables-and-exponents.pep7u-p097-basic",
+        "math.combine-like-terms-same-variables-and-exponents.pep7u-p097-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
