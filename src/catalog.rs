@@ -3714,6 +3714,7 @@ mod tests {
                 ..Filter::default()
             };
             let mut numbered = BTreeSet::new();
+            let mut lessons_with_page_practice = BTreeSet::new();
             for topic in graph.search(&filter) {
                 let questions = graph.questions_for(&topic.id);
                 for transfer in [false, true] {
@@ -3733,8 +3734,46 @@ mod tests {
                         numbered.insert(number.parse::<usize>().unwrap());
                     }
                 }
+                if edition == national && (3..=6).contains(&grade) {
+                    for activity in topic.editions.iter().filter(|e| {
+                        e.name == edition
+                            && e.volume == volume
+                            && e.has_page_reference()
+                            && !e.diagnostic_questions.is_empty()
+                    }) {
+                        let Some((lesson, _)) = activity
+                            .chapter
+                            .as_deref()
+                            .and_then(|title| title.split_once(" · "))
+                        else {
+                            continue;
+                        };
+                        let Some((number, _)) = lesson
+                            .strip_prefix('第')
+                            .and_then(|title| title.split_once("课 "))
+                        else {
+                            continue;
+                        };
+                        assert!(
+                            topic.editions.iter().any(|original| {
+                                original.name == edition
+                                    && original.volume == volume
+                                    && original.grades(topic.grade).contains(&grade)
+                                    && original.chapter.as_deref() == Some(lesson)
+                                    && original.reference == activity.reference
+                                    && original.diagnostic_questions
+                                        == activity.diagnostic_questions
+                            }),
+                            "{volume} {lesson}: 原课名应能选到同一原页和题组"
+                        );
+                        lessons_with_page_practice.insert(number.parse::<usize>().unwrap());
+                    }
+                }
             }
             assert_eq!(numbered, (1..=lessons).collect(), "{volume}");
+            if edition == national && (3..=6).contains(&grade) {
+                assert_eq!(lessons_with_page_practice, numbered, "{volume}");
+            }
         }
     }
 

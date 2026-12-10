@@ -22208,6 +22208,34 @@
           "location": "正文印刷第122页 · 养殖废水与蔬菜栽培案例呈现生产边界间物料去向及资源利用。",
           "reference": "https://jks-ai.bdfz.net/pdf/24545301-19c9-42a1-b617-51ef4e85a7b5#page=127",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=24545301-19c9-42a1-b617-51ef4e85a7b5&catalogType=tchMaterial&subCatalog=dzjc"
+        },
+        {
+          "name": "上市公司环境报告（生产与环境专题资料）",
+          "volume": "青岛啤酒2025环境、社会和公司治理报告",
+          "band": "高中",
+          "grade": 11,
+          "unit": "资源投入与废弃物",
+          "chapter": "第46页 · 把发酵食品用水的总量与单位产品耗水分开读",
+          "location": "印刷第46页的水资源表把用水总量和每千升产品的耗水列成两个指标。两者可评价该项投入，完整环境判断还要读取废物流与去向。",
+          "reference": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225036288.PDF#page=25",
+          "diagnostic_questions": [
+            "biology.biotech-production-contact-boundary-and-residual-impacts.environment-ledger-46-basic",
+            "biology.biotech-production-contact-boundary-and-residual-impacts.environment-ledger-46-transfer"
+          ]
+        },
+        {
+          "name": "上市公司环境报告（生产与环境专题资料）",
+          "volume": "青岛啤酒2025环境、社会和公司治理报告",
+          "band": "高中",
+          "grade": 11,
+          "unit": "资源投入与废弃物",
+          "chapter": "第49页 · 从废酒糟台账核对产生量、利用率与后续去向",
+          "location": "印刷第49页记录固体废物产生量与综合利用情况。产生、转移和最终去向分别需要证据；厂内利用率不能代替对运输和接收环节的核查。",
+          "reference": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225036288.PDF#page=26",
+          "diagnostic_questions": [
+            "biology.biotech-production-contact-boundary-and-residual-impacts.environment-ledger-49-basic",
+            "biology.biotech-production-contact-boundary-and-residual-impacts.environment-ledger-49-transfer"
+          ]
         }
       ]
     },
@@ -32654,6 +32682,12 @@
       "unlocks": "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence",
       "strength": "helpful",
       "reason": "先核对分母代表哪一组人及观察时段，再分辨研究所报的是治疗组的复发比例，还是样本检测的数据。"
+    },
+    {
+      "prerequisite": "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
+      "unlocks": "biology.biotech-production-contact-boundary-and-residual-impacts",
+      "strength": "helpful",
+      "reason": "先用同一产量单位计算水耗，再把单位用量与全年投入和残余去向放在一起评价。"
     }
   ],
   "questions": [
@@ -72646,6 +72680,66 @@
         "把两者平均成99.51%，当作另一次实测结果"
       ],
       "correct": 0
+    },
+    {
+      "id": "biology.biotech-production-contact-boundary-and-residual-impacts.environment-ledger-46-basic",
+      "topic": "biology.biotech-production-contact-boundary-and-residual-impacts",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "企业水资源表把2025年单位产品耗水列为2.88立方米/千升产量。怎样读这个量？",
+      "options": [
+        "按报告统计范围，平均每生产1千升产品耗水2.88立方米。",
+        "全年所有工厂合计耗水2.88立方米。",
+        "每生产1立方米产品就排放2.88立方米废水。"
+      ],
+      "correct": 0,
+      "hint": "分别写出分子、分母和指标名称。",
+      "feedback": "分子是用水体积，分母是产品产量。全年总量另列，排放还需要独立的水量记录。"
+    },
+    {
+      "id": "biology.biotech-production-contact-boundary-and-residual-impacts.environment-ledger-46-transfer",
+      "topic": "biology.biotech-production-contact-boundary-and-residual-impacts",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "模拟年表显示每千升成品的用水从3立方米降到2.8立方米，产量从100千升升到120千升。对“用水负担下降”应怎样说明？",
+      "options": [
+        "单位耗水下降，所以用水总量和废水污染一定都下降。",
+        "总量上升，说明单位耗水也一定上升。",
+        "单位产品耗水下降，但总用水由300立方米增至336立方米；废水影响还需排放资料。"
+      ],
+      "correct": 2,
+      "hint": "先将各年的单位耗水乘以当年成品量。",
+      "feedback": "两个用水指标分别描述强度和总量。废水负担还取决于排放量、污染物和去向。"
+    },
+    {
+      "id": "biology.biotech-production-contact-boundary-and-residual-impacts.environment-ledger-49-basic",
+      "topic": "biology.biotech-production-contact-boundary-and-residual-impacts",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "报告将2025年废酒糟列为128,218吨，同时报告一般工业固体废物得到综合利用。哪种写法符合这两条记录？",
+      "options": [
+        "既然综合利用，产生量一栏应改填零。",
+        "要保留酒糟产生量，并把后续利用情况写在另一栏。",
+        "128,218吨全部是进入环境的最终排放量。"
+      ],
+      "correct": 1,
+      "hint": "产生量表记录的是哪一步？",
+      "feedback": "酒糟产生后仍可被利用。产生量、利用率和最终排放量对应不同环节。"
+    },
+    {
+      "id": "biology.biotech-production-contact-boundary-and-residual-impacts.environment-ledger-49-transfer",
+      "topic": "biology.biotech-production-contact-boundary-and-residual-impacts",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "甲、乙两厂产出同量成品，都把台账中的酒糟交给回收方。若要判断哪条去向的整体环境负担较小，还应取得哪组资料？",
+      "options": [
+        "只比较两厂出厂交接单的行数。",
+        "将两厂回收物都当作没有产生，比较成品包装颜色。",
+        "两条路线的实际接收量、运输和处理投入、剩余物最终去向。"
+      ],
+      "correct": 2,
+      "hint": "把评价延伸到物料离厂之后。",
+      "feedback": "同样的回收声明可以对应不同距离、处理代价与最终用途。凭交接记录无法独自比较整体负担。"
     }
   ]
 }

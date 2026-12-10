@@ -1633,7 +1633,8 @@
         "it.adjust-a-model-parameter-using-labeled-training-errors.q1",
         "it.adjust-a-model-parameter-using-labeled-training-errors.q2",
         "it.recommendation-output-reflects-input-limits.it5-guide-l04-basic",
-        "it.test-a-ranked-result-against-weighted-criteria.it5-guide-l27-transfer"
+        "it.test-a-ranked-result-against-weighted-criteria.it5-guide-l27-transfer",
+        "it.adjust-a-model-parameter-using-labeled-training-errors.it6-guide-l33-transfer"
       ]
     },
     {
@@ -1653,7 +1654,18 @@
         "it.apply-a-transition-rule-to-the-current-state.q1",
         "it.apply-a-transition-rule-to-the-current-state.q2",
         "it.select-a-sensing-channel-for-a-classification-task.q1",
-        "it.select-a-sensing-channel-for-a-classification-task.q2"
+        "it.select-a-sensing-channel-for-a-classification-task.q2",
+        "it.locate-the-decision-in-manual-or-automatic-control.it6-guide-l01-basic",
+        "it.locate-the-decision-in-manual-or-automatic-control.it6-guide-l01-transfer",
+        "it.apply-a-transition-rule-to-the-current-state.it6-guide-l02-transfer",
+        "it.identify-signal-in-rule-action-out.it6-guide-l03-basic",
+        "it.identify-signal-in-rule-action-out.it6-guide-l03-transfer",
+        "it.apply-a-transition-rule-to-the-current-state.it6-guide-l21-basic",
+        "it.apply-a-transition-rule-to-the-current-state.it6-guide-l21-transfer",
+        "it.apply-a-transition-rule-to-the-current-state.it6-guide-l22-basic",
+        "it.apply-a-transition-rule-to-the-current-state.it6-guide-l22-transfer",
+        "it.apply-a-transition-rule-to-the-current-state.it6-guide-l24-basic",
+        "it.apply-a-transition-rule-to-the-current-state.it6-guide-l24-transfer"
       ]
     },
     {
@@ -1662,7 +1674,8 @@
       "topics": [
         "it.split-control-system-at-function-interfaces",
         "it.distinguish-speech-recognition-from-synthesis",
-        "it.verify-negation-and-conditions-in-machine-translation"
+        "it.verify-negation-and-conditions-in-machine-translation",
+        "it.trace-how-a-module-changes-a-whole-system-function"
       ],
       "questions": [
         "it.split-control-system-at-function-interfaces.q1",
@@ -1670,7 +1683,15 @@
         "it.distinguish-speech-recognition-from-synthesis.q1",
         "it.distinguish-speech-recognition-from-synthesis.q2",
         "it.verify-negation-and-conditions-in-machine-translation.q1",
-        "it.verify-negation-and-conditions-in-machine-translation.q2"
+        "it.verify-negation-and-conditions-in-machine-translation.q2",
+        "it.trace-how-a-module-changes-a-whole-system-function.it6-guide-l13-basic",
+        "it.trace-how-a-module-changes-a-whole-system-function.it6-guide-l13-transfer",
+        "it.split-control-system-at-function-interfaces.it6-guide-l14-basic",
+        "it.split-control-system-at-function-interfaces.it6-guide-l14-transfer",
+        "it.split-control-system-at-function-interfaces.it6-guide-l17-basic",
+        "it.split-control-system-at-function-interfaces.it6-guide-l17-transfer",
+        "it.split-control-system-at-function-interfaces.it6-guide-l20-basic",
+        "it.split-control-system-at-function-interfaces.it6-guide-l20-transfer"
       ]
     },
     {
@@ -1684,7 +1705,15 @@
         "it.recognize-feedback-by-remeasuring-result.q1",
         "it.recognize-feedback-by-remeasuring-result.q2",
         "it.improve-control-rule-with-response-log.q1",
-        "it.improve-control-rule-with-response-log.q2"
+        "it.improve-control-rule-with-response-log.q2",
+        "it.recognize-feedback-by-remeasuring-result.it6-guide-l10-basic",
+        "it.recognize-feedback-by-remeasuring-result.it6-guide-l11-transfer",
+        "it.improve-control-rule-with-response-log.it6-guide-l12-basic",
+        "it.improve-control-rule-with-response-log.it6-guide-l12-transfer",
+        "it.improve-control-rule-with-response-log.it6-guide-l18-basic",
+        "it.improve-control-rule-with-response-log.it6-guide-l18-transfer",
+        "it.recognize-feedback-by-remeasuring-result.it6-guide-l27-basic",
+        "it.recognize-feedback-by-remeasuring-result.it6-guide-l27-transfer"
       ]
     },
     {
@@ -1704,7 +1733,16 @@
         "it.combine-switch-conditions-and-or-not.q1",
         "it.combine-switch-conditions-and-or-not.q2",
         "it.map-a-measured-range-to-output-levels.q1",
-        "it.map-a-measured-range-to-output-levels.q2"
+        "it.map-a-measured-range-to-output-levels.q2",
+        "it.combine-switch-conditions-and-or-not.it6-guide-l06-basic",
+        "it.combine-switch-conditions-and-or-not.it6-guide-l06-transfer",
+        "it.combine-switch-conditions-and-or-not.it6-guide-l07-basic",
+        "it.combine-switch-conditions-and-or-not.it6-guide-l07-transfer",
+        "it.combine-switch-conditions-and-or-not.it6-guide-l08-transfer",
+        "it.map-a-measured-range-to-output-levels.it6-guide-l19-basic",
+        "it.combine-switch-conditions-and-or-not.it6-guide-l25-basic",
+        "it.combine-switch-conditions-and-or-not.it6-guide-l25-transfer",
+        "it.map-a-measured-range-to-output-levels.it6-guide-l26-transfer"
       ]
     },
     {
@@ -1735,7 +1773,10 @@
         "it.check-local-maintenance-and-recovery-options.q1",
         "it.check-local-maintenance-and-recovery-options.q2",
         "it.prioritize-a-stop-condition-in-a-simulation.q1",
-        "it.prioritize-a-stop-condition-in-a-simulation.q2"
+        "it.prioritize-a-stop-condition-in-a-simulation.q2",
+        "it.prioritize-a-stop-condition-in-a-simulation.it6-guide-l23-basic",
+        "it.prioritize-a-stop-condition-in-a-simulation.it6-guide-l23-transfer",
+        "it.prioritize-a-stop-condition-in-a-simulation.it6-guide-l29-transfer"
       ]
     },
     {
@@ -1838,7 +1879,9 @@
         "it.choose-sampling-to-answer-a-real-world-question.q1",
         "it.choose-sampling-to-answer-a-real-world-question.q2",
         "it.improve-control-rule-with-response-log.q1",
-        "it.improve-control-rule-with-response-log.q2"
+        "it.improve-control-rule-with-response-log.q2",
+        "it.choose-sampling-to-answer-a-real-world-question.it6-guide-l16-basic",
+        "it.choose-sampling-to-answer-a-real-world-question.it6-guide-l16-transfer"
       ]
     },
     {
@@ -2206,12 +2249,15 @@
       "outcome": "具有初步的数据保护能力，能照顾自己和他人的隐私，在日常操作中维护网络和数据安全。",
       "topics": [
         "it.inspect-the-shared-copy-for-unintended-personal-details",
-        "it.check-local-maintenance-and-recovery-options"
+        "it.check-local-maintenance-and-recovery-options",
+        "it.select-an-information-protection-rule-for-shared-equipment"
       ],
       "questions": [
         "it.inspect-the-shared-copy-for-unintended-personal-details.q1",
         "it.inspect-the-shared-copy-for-unintended-personal-details.q2",
-        "it.check-local-maintenance-and-recovery-options.q2"
+        "it.check-local-maintenance-and-recovery-options.q2",
+        "it.select-an-information-protection-rule-for-shared-equipment.it6-guide-l28-basic",
+        "it.select-an-information-protection-rule-for-shared-equipment.it6-guide-l28-transfer"
       ]
     },
     {

@@ -19297,8 +19297,150 @@
       "content/standards/STATUS.md"
     ]
   },
+  "integrated_practice_grade_six_controls_politics_and_environmental_records": {
+    "recorded_on": "2026-12-09",
+    "baseline_commit": "a15870379041671d209bc178651ca3939a7ce14a",
+    "catalog": {
+      "topics": 24042,
+      "questions": 130146,
+      "diagnostic_questions": 130130,
+      "diagnostic_topics": 23978,
+      "links": 33760,
+      "cross_subject_links": 5224,
+      "paired_diagnostic_topics": 22230,
+      "unpaired_diagnostic_topics": 1748
+    },
+    "changes": {
+      "topics": 2,
+      "questions": 97,
+      "diagnostic_questions": 97,
+      "diagnostic_topics": 2,
+      "links": 6,
+      "cross_subject_links": 3,
+      "paired_diagnostic_topics": 85,
+      "unpaired_diagnostic_topics": -83
+    },
+    "activities": {
+      "生物": 2,
+      "综合实践活动": 37,
+      "信息科技": 34,
+      "思想政治": 41
+    },
+    "source_groups": 38,
+    "distinct_activity_questions": 228,
+    "existing_topics_with_first_same_page_pair": {
+      "生物": 1,
+      "信息科技": 16,
+      "综合实践活动": 37,
+      "思想政治": 29
+    },
+    "registry_coverage": {
+      "priority_topics": 8094,
+      "priority_paired": 8080,
+      "unpaired_by_subject": {
+        "英语": 0,
+        "数学": 0,
+        "语文": 0,
+        "物理": 0,
+        "化学": 0,
+        "生物": 14,
+        "历史": 0,
+        "地理": 0,
+        "道德与法治": 0,
+        "科学": 337,
+        "信息科技": 256,
+        "体育与健康": 486,
+        "艺术": 549,
+        "思想政治": 0,
+        "劳动": 47,
+        "技术与工程": 59,
+        "综合实践活动": 0
+      }
+    },
+    "subject_notes": {
+      "生物": "按企业披露的用水与废弃物台账评价发酵食品的环境记录。",
+      "信息科技": "国家平台六年级九单元34课均有原课名和精确活动的同页题组。",
+      "综合实践活动": "37个登记点中34个核对指导纲要和附件，3个另对观测表、二年级设计量表和学校岗位记录。152项推荐主题保留原有课堂取证。",
+      "思想政治": "经济、法律、哲学分别使用教材、机构资料和选修读本，按实际采用的材料标注来源。"
+    },
+    "verification": {
+      "binary_sha256": "07a50270c864316d3d05205eab2237cd4a6b83dbbf3b2eaa3daa9b511e2d828e",
+      "rust_tests": 189,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "acyclic": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "activity_replay": {
+        "http_requests": 1873,
+        "interrupted": 114,
+        "edges": 6,
+        "activities": 114,
+        "correct_grades": 456,
+        "incorrect_grades_with_feedback": 228,
+        "completed_corrected_retries": 114,
+        "resumed_after_restart": 114,
+        "browser_graded": 228,
+        "browser_incorrect": 114,
+        "browser_history_resumed": 114,
+        "separate_platform_and_direct_url": 73,
+        "sole_direct_url": 41
+      },
+      "legacy_replay": {
+        "http_requests": 195,
+        "interrupted": 12,
+        "edges": 1,
+        "activities": 12,
+        "correct_grades": 48,
+        "incorrect_grades_with_feedback": 24,
+        "completed_corrected_retries": 12,
+        "resumed_after_restart": 12,
+        "browser_graded": 24,
+        "browser_incorrect": 12,
+        "browser_history_resumed": 12,
+        "separate_platform_and_direct_url": 10,
+        "sole_direct_url": 2
+      },
+      "integrated_activity_and_theme_replay": {
+        "official_activities": 37,
+        "theme_examples": 152,
+        "original_selectors_tested": 378,
+        "page_activity_grade_selectors": 114,
+        "requests": 1971,
+        "graded": 984,
+        "topics": 24042,
+        "executable_bytes": 1626783232
+      },
+      "information_technology_replay": {
+        "total_http": 519,
+        "diagnosis_sessions": 115,
+        "answered": 248,
+        "candidate_preservation": true
+      },
+      "representative_subject_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 91
+      }
+    },
+    "indexes": [
+      "content/textbooks/integrated-practice-guidance-page-practice.md",
+      "content/textbooks/information-technology-grade6-guide.md",
+      "content/standards/politics.md",
+      "content/standards/biology.md",
+      "content/standards/STATUS.md"
+    ],
+    "physics_textbook_index": {
+      "indexed_terms": 267,
+      "same_volume_learning_target": 191,
+      "first_page_with_targeted_basic_and_transfer": 105,
+      "terms_without_confirmed_same_volume_target": 76,
+      "index": "content/textbooks/physics-senior-pep-index.md"
+    }
+  },
   "next_focus": {
-    "subject": "九门优先学科登记 8,094 个知识点，其中 8,079 个可从同一原页完成基础题和迁移题。余下 15 个都在高中生物。其余八门普通学科还有 1,816 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
+    "subject": "九门优先学科登记 8,094 个知识点，其中 8,080 个可从同一原页完成基础题和迁移题。余下 14 个都在高中生物。其余八门普通学科还有 1,734 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 603 个在库知识点均有原页定位，九科剩余 8 个待补原页的知识点均在生物。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

@@ -82,3 +82,48 @@
 | 第32课 机器学习靠数据 | [137](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/138.jpg) | `it.distinguish-features-from-verified-training-labels` | 为练习卡定特征与类别，将经核实的标签写在每条记录旁边。请另一组找到一条矛盾标注并回查。 |
 | 第33课 机器学习有训练 | [140](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/141.jpg) | `it.adjust-a-model-parameter-using-labeled-training-errors`<br>`it.test-a-trained-classifier-on-unseen-and-out-of-scope-examples` | 用有标签的卡片比较两个候选参数的错分，再换未参加训练的卡片测试。将不属于已设类别的样例单独说明。 |
 | 第34课 争当安全小卫士 | [143](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/144.jpg) | `it.disclose-generated-content-and-verify-before-sharing` | 审看一份准备发布的智能工具辅助作品。注明生成和实拍内容，核查事实与素材分享范围，保存修改记录。 |
+
+## 按原页练习
+
+在学生页选“信息科技 → 小学 → 六年级 → 义务教育信息科技教学指南（国家平台）→ 六年级全一册 · 过程与控制”。选完整课名可查看本课知识点；选“课名 · 学习任务”可从对应原页练习基础题和迁移题。
+
+本册 9 个单元、34 个编号课次各有一组练习，共涉及 18 个知识点和 68 道不同的题。第 13 课可练习解释某个模块怎样影响整机的一项功能，第 28 课可练习区分保护信息、设备和人身的使用规范。第 31–34 课的出处为现行整册第九单元的正文。
+
+| 编号课名 | 原页学习任务 | 指南印刷页 |
+| --- | --- | ---: |
+| 第1课 设备控制处处在 | 从面板操作辨认是谁选择功能 | [第 12 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/13.jpg) |
+| 第2课 一分为二开与关 | 按当前状态推演下一次切换 | [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/18.jpg) |
+| 第3课 我是小小控制员 | 把路线观察、方向判断和推动区分开 | [第 20 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/21.jpg) |
+| 第4课 输入输出与计算 | 指出声控灯的输入、计算和输出 | [第 24 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/25.jpg) |
+| 第5课 连续变化的数据 | 把连续读数按阈值转换为开关结果 | [第 31 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/32.jpg) |
+| 第6课 开关量的真与假 | 对约定的开关状态取反 | [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/35.jpg) |
+| 第7课 开关量的与运算 | 检验两个开关条件是否同时满足 | [第 36 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/37.jpg) |
+| 第8课 开关量的或运算 | 以任一项为真判定逻辑或 | [第 40 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/41.jpg) |
+| 第9课 从人工到自动化 | 分清人工启动和随后自动控制的环节 | [第 46 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/47.jpg) |
+| 第10课 开环控制应用广 | 用输出有没有改变后续动作辨认开环 | [第 50 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/51.jpg) |
+| 第11课 通过反馈知效果 | 找出结果通过传感器返回并参与决策的环节 | [第 55 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/56.jpg) |
+| 第12课 闭环控制助稳定 | 对照设定值和连续温度记录检查调节 | [第 58 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/59.jpg) |
+| 第13课 控制系统有特点 | 从模块变化判断整套系统还能实现什么功能 | [第 65 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/66.jpg) |
+| 第14课 复杂系统可分解 | 按功能画出大系统和子系统的包含关系 | [第 67 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/68.jpg) |
+| 第15课 模块组装很灵活 | 在约定接口上连接并更换功能模块 | [第 70 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/71.jpg) |
+| 第16课 智能种植初探秘 | 按观测对象选用合适的传感数据 | [第 75 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/76.jpg) |
+| 第17课 设计我的种植园 | 把种植园子系统的测量、判断和动作接起来 | [第 78 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/79.jpg) |
+| 第18课 土壤湿度控制好 | 用湿度与执行状态记录检验喷灌控制 | [第 82 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/83.jpg) |
+| 第19课 光照温度要适宜 | 以光照阈值决定补光灯的输出 | [第 84 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/85.jpg) |
+| 第20课 找找电梯子系统 | 由电梯面板功能辨认所属子系统 | [第 90 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/91.jpg) |
+| 第21课 到达指定的楼层 | 按两个已登记的条件判断选层状态 | [第 94 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/95.jpg) |
+| 第22课 电梯门的开与关 | 按任一开门请求更新仿真状态 | [第 97 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/98.jpg) |
+| 第23课 如果超载电梯停 | 用载重卡检验超标时的停止优先条件 | [第 101 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/102.jpg) |
+| 第24课 自动熄灭转向灯 | 根据转动和回转记录更新指示灯状态 | [第 107 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/108.jpg) |
+| 第25课 安全带未系提醒 | 用取反关系解释安全带图标和提醒 | [第 110 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/111.jpg) |
+| 第26课 倒车防撞请注意 | 把模型距离区间对应到警报节奏 | [第 113 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/114.jpg) |
+| 第27课 定速巡航的控制 | 辨认持续测量并减小速度偏差的反馈 | [第 116 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/117.jpg) |
+| 第28课 使用系统讲安全 | 辨认设备使用规范中的信息保护措施 | [第 121 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/122.jpg) |
+| 第29课 避免故障保安全 | 确认保护信号出现时优先停止 | [第 125 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/126.jpg) |
+| 第30课 自主可控变强大 | 用研发和维护能力判断能否自主保障运行 | [第 128 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/129.jpg) |
+| 第31课 人与机器的感知 | 选择能捕捉分类特征的感知渠道 | [第 134 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/135.jpg) |
+| 第32课 机器学习靠数据 | 区分训练图片、观察特征与核对后的标签 | [第 139 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/140.jpg) |
+| 第33课 机器学习有训练 | 根据已知类别的错分选择要调整的特征权重 | [第 141 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/142.jpg) |
+| 第34课 争当安全小卫士 | 给智能工具辅助作品标明来源并核对内容 | [第 144 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/ea7eb390-04e7-bf88-21ea-899ad3ac0422.t/zh-CN/1795595468626/transcode/image/145.jpg) |
+
+例如，第 23 课的两道题检查学生能否解释超载保护优先和阈值边界。课堂另保存纸卡或仿真模型的输入、状态记录和学生的说明。第 33 课另保存调整分类参数前后的输出，供教师核对实际操作。

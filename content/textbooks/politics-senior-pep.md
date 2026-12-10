@@ -1,17 +1,17 @@
 # 普通高中思想政治七册学生用书原页选练
 
-七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。另外，《经济与社会》和《当代国际政治与经济》各有一项综合探究。以下 87 个入口各有一道基础题和一道迁移题。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
+七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。另外，《经济与社会》和《当代国际政治与经济》各有一项综合探究。以下 89 个入口各有一道基础题和一道迁移题。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
 
-本页按印刷页码编排。电子书文件页序比印刷页大 5，例如《法律与生活》印刷第 97 页对应文件第 102 页。课堂案例的设问和选项由本库编写。 [课标要求与题证](../standards/politics.md)
+本页按印刷页码编排。电子书文件页序比印刷页大 5，例如《法律与生活》印刷第 97 页对应文件第 102 页。课堂案例的设问和选项由本库编写。 [课标要求与题证](../standards/politics.md) · [财经、法律与哲学专题原页](politics-senior-source-readings.md)
 
 | 册次 | 编号课次 | 原页活动 |
 | --- | ---: | ---: |
 | [必修1 中国特色社会主义](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c7c07640-970b-4def-814a-0f77eba4a2d9&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 6 |
 | [必修2 经济与社会](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 11 |
-| [必修3 政治与法治](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=507cf8b4-327e-41ad-9f6d-babb59f5eef1&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 13 |
+| [必修3 政治与法治](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=507cf8b4-327e-41ad-9f6d-babb59f5eef1&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 |
 | [必修4 哲学与文化](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 10 |
 | [选择性必修1 当代国际政治与经济](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9cee6cbd-4ce9-43a2-b884-895dafd832af&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 |
-| [选择性必修2 法律与生活](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc) | 10 | 18 |
+| [选择性必修2 法律与生活](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc) | 10 | 19 |
 | [选择性必修3 逻辑与思维](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33a1cf09-b3e4-4874-95f4-25d38a5847c3&catalogType=tchMaterial&subCatalog=dzjc) | 13 | 15 |
 
 ## 必修1 中国特色社会主义
@@ -46,6 +46,7 @@
 | 课次或栏目 | 原页 | 练习所用的方法 |
 | --- | --- | --- |
 | 第一课 历史和人民的选择 | [第 2 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=7) | 在新中国成立专题中按日期和事件选择史料 |
+| 第一课 历史和人民的选择 | [第 2 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=7) | 依据照片图注定位开国大典中的历史瞬间 |
 | 第二课 中国共产党的先进性 | [第 16 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=21) | 对照组织宗旨的正式表述与服务群众的个案 |
 | 第三课 坚持和加强党的全面领导 | [第 31 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=36) | 依据主体与法定程序区分党的依法执政和行政机关履职 |
 | 第四课 人民民主专政的社会主义国家 | [第 43 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=48) | 按工作目的区分维护社会秩序与组织社会发展 |
@@ -114,6 +115,7 @@
 | 第十课 诉讼实现公平正义 | [第 90 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=95) | 区分法律援助的申请和案件的实体结果 |
 | 第十课 诉讼实现公平正义 | [第 90 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=95) | 从法律援助事例分析法律服务如何帮助当事人参与程序 |
 | 第十课 诉讼实现公平正义 | [第 93 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=98) | 按庭审流程区分事实调查、辩论和裁判 |
+| 第十课 诉讼实现公平正义 | [第 93 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=98) | 对照相关链接区分宣读起诉书和作出判决 |
 | 第十课 诉讼实现公平正义 | [第 97 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=102) | 核对行政机关对被诉行政行为承担的举证责任 |
 
 ## 选择性必修3 逻辑与思维
