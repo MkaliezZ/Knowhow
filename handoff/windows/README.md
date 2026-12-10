@@ -1,5 +1,13 @@
 # Windows Codex 开发交接
 
+## 无头 Edge 测试
+
+Windows 下的 Node 浏览器测试统一从 [Edge 启动器](../../tests/edge-smoke.mjs) 导入 `startEdge`。工作目录使用当前测试自己的目录，数据库、报告和截图写在浏览器 profile 外。把连接、导航和作答放入 `edge.untilExit(...)`，在 `finally` 中等待 `edge.close()`。
+
+Edge 在 Windows Job Object 内启动。测试正常结束、超过时限或测试进程被终止时，启动器会结束浏览器和子进程并回收本轮 profile。启动前会清理该测试目录下可确认已闲置的旧 profile。浏览器固定静音，听力测试仍可检查播放状态。默认时限为三分钟，每个测试可按需要传入 `timeoutMs`。
+
+在仓库根目录用 Node 和 Python 运行 `node --test tests/edge-smoke.test.mjs` 可检查正常收尾、超时、测试进程异常终止和静音标记。
+
 在 Windows 的 Codex 中打开 **Knowhow 公库根目录**，把 [接手提示词](PROMPT.md) 的正文作为第一条消息发送。[验收基线](state.json) 可供脚本读取。交接时的业务提交是 `63dec57a0cc8060066ee1540ba1a76c4c750ab60`，其后的提交增加本交接文档。开发前以远端 `main`、当前工作树和实际验收输出为准。
 
 [机器可读验收记录](state.json) 的 `latest_verified_batch` 指向最近一次通过 Windows 验收的开发批次，其中有题库总数、学生端实测和各科剩余缺口。按教材和年级查看当前内容，请从[课程覆盖进度](../../content/standards/STATUS.md)进入。
