@@ -163,3 +163,18 @@
 | 古诗词诵读 · 桂枝香·金陵怀古 | [156](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9085151a-b698-4b28-8c00-2c4aaf0c91ad.t/zh-CN/1772437700766/transcode/image/163.jpg) | 结合登临视角和六朝往事理解怀古词的反思。 | 诵读标出换片前后的所见与历史判断。 |
 | 古诗词诵读 · 念奴娇·过洞庭 | [157](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9085151a-b698-4b28-8c00-2c4aaf0c91ad.t/zh-CN/1772437700766/transcode/image/164.jpg) | 从湖面映影与词人自述的连接解释澄明的意蕴。 | 诵读后用一处景象和一处自述支持解释。 |
 | 古诗词诵读 · 游园（【皂罗袍】） | [158](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9085151a-b698-4b28-8c00-2c4aaf0c91ad.t/zh-CN/1772437700766/transcode/image/165.jpg) | 读出春景和荒败并置为何带来欣赏与惋惜交织。 | 以唱词和舞台选择说明杜丽娘心境的变化。 |
+
+## 同印本的教材名称与课内选练
+
+学生端的“统编语文（普通高中）”与“统编高中语文（2019年审定）”使用同一册2019年审定教材。旧名称中有6／6个登记点可选同页题组，正式名称下有60／60个。两个入口的数字不能相加。高中必修下册中的三个目标沿用高一学习入口，题库原有知识点的建议年级为高二。
+
+| 印刷页 | 可选任务 | 本册题组情况 |
+| ---: | --- | --- |
+| [第71页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9085151a-b698-4b28-8c00-2c4aaf0c91ad.t/zh-CN/1772437700766/transcode/image/78.jpg) | 辨明局部画面能支持的结论 | 原有题对，补旧名入口 |
+| [第71页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9085151a-b698-4b28-8c00-2c4aaf0c91ad.t/zh-CN/1772437700766/transcode/image/78.jpg) | 按受众时段选发布媒介 | 原有题对，补旧名入口 |
+| [第72页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9085151a-b698-4b28-8c00-2c4aaf0c91ad.t/zh-CN/1772437700766/transcode/image/79.jpg) | 回到负责发布的渠道核实消息 | 原有题对，补旧名入口 |
+| [第154页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9085151a-b698-4b28-8c00-2c4aaf0c91ad.t/zh-CN/1772437700766/transcode/image/161.jpg) | 引用时保留限定并交代出处 | 原有题对，补旧名入口 |
+| [第97页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9085151a-b698-4b28-8c00-2c4aaf0c91ad.t/zh-CN/1772437700766/transcode/image/104.jpg) | 从《祝福》区分叙述者听见的事与猜测 | 本册新增活动，复用两道原题 |
+| [第154页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9085151a-b698-4b28-8c00-2c4aaf0c91ad.t/zh-CN/1772437700766/transcode/image/161.jpg) | 为过于狭窄的亲身经历补充合适论据 | 本册新增活动、两道原创题 |
+
+第97页题对所据为《祝福》的叙述原文。第136页的写作指导可帮助理解叙述视角。第154页聚焦引文出处、适用条件及个人经验作论据的限度。

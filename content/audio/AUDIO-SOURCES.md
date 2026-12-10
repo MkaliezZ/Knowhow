@@ -4171,3 +4171,12 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | --- | --- |
 | [第18页基础](english-peps2-bridging-p18-basic.wav) | A — Good morning, listeners. We are back in our school radio studio. Where did your class go yesterday? B — We visited the museum gallery. Our school bus took us there after lunch. |
 | [第18页迁移](english-peps2-bridging-p18-transfer.wav) | A — Here at the welcome desk, may I see your registration card? B — Certainly. Is the library tour today? A — No, that is tomorrow. Pick up your badge here now, and meet us at the library in the morning. |
+
+## 人教版高中英语选择性必修第二册第一单元 · 科学馆短讲
+
+两段高中英语独白为项目原创。照印刷第7页的短报告活动编写，由 Microsoft Zira Desktop 以美式英语朗读。诊断分别要求记录讲者的观点、例证和结论。
+
+| 录音 | 英语稿 |
+| --- | --- |
+| [english-peps2-science-p7-basic.wav](english-peps2-science-p7-basic.wav) | My main point is that the size of a shadow can change. For example, our screen showed a larger shadow when the lamp was moved closer to the toy. So, back to the main point: the shadow changed size, but the toy itself did not grow. |
+| [english-peps2-science-p7-transfer.wav](english-peps2-science-p7-transfer.wav) | Today I want to show how a room can change what we hear. For instance, the same note echoed in the empty hall, but not in our small classroom. To return to my point, the note was the same; the room made it sound different. |

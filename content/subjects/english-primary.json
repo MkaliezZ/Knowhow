@@ -121302,6 +121302,51 @@
             "english.invention-explanation-problem-part-and-function.fltrp6-upper-wordlist-inventor-basic",
             "english.invention-explanation-problem-part-and-function.fltrp6-upper-wordlist-inventor-transfer"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第二册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "Unit 1 Science and Scientists",
+          "chapter": "Unit 1 Science and Scientists · Project · Think outside the box · 第11页 · 从创意产品介绍读出问题、部件和可观察的作用",
+          "location": "学生用书印刷第11页（文件第18页）。原页要求说明发明的用途和特别之处，并给出金鱼背鳍的虚构广告与使用者说法。原页允许辨认声称的作用，产品有效性仍须另有证据。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/18.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.invention-explanation-problem-part-and-function.pep-s2-u1-p11-basic",
+            "english.invention-explanation-problem-part-and-function.pep-s2-u1-p11-transfer"
+          ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第二册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "Unit 1 Science and Scientists",
+          "chapter": "Unit 1 Science and Scientists · Project · Think outside the box",
+          "location": "学生用书印刷第11页（文件第18页）。原页要求说明发明的用途和特别之处，并给出金鱼背鳍的虚构广告与使用者说法。原页允许辨认声称的作用，产品有效性仍须另有证据。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/18.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.invention-explanation-problem-part-and-function.pep-s2-u1-p11-basic",
+            "english.invention-explanation-problem-part-and-function.pep-s2-u1-p11-transfer"
+          ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第二册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "Unit 1 Science and Scientists",
+          "chapter": "Unit 1 Science and Scientists · Project · 换一种检验办法",
+          "location": "学生用书印刷第11页（文件第18页）。原页要求说明发明的用途和特别之处，并给出金鱼背鳍的虚构广告与使用者说法。原页允许辨认声称的作用，产品有效性仍须另有证据。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/18.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.invention-explanation-problem-part-and-function.pep-s2-u1-p11-basic",
+            "english.invention-explanation-problem-part-and-function.pep-s2-u1-p11-transfer"
+          ]
         }
       ]
     },
@@ -483821,6 +483866,36 @@
         "I’ll wait to book the bus until the lake walk is confirmed."
       ],
       "correct": 1
+    },
+    {
+      "id": "english.invention-explanation-problem-part-and-function.pep-s2-u1-p11-basic",
+      "topic": "english.invention-explanation-problem-part-and-function",
+      "type": "choice",
+      "prompt": "In a playful advert, a clip-on fin is meant to make a timid toy fish look bold. The demonstrator clips it on, and a pointed shape now rises above the toy. Which note separates the problem, the part and the observed effect?",
+      "options": [
+        "The toy looks timid; the clip-on fin adds a pointed shape above it.",
+        "The toy is too slow; a new motor makes it swim faster.",
+        "The fish became brave; watching it proved what it felt."
+      ],
+      "correct": 0,
+      "hint": "找出被装上去的部件，以及展示中确实看得到的改变。",
+      "feedback": "介绍把外形胆怯当作设计诉求。背鳍改变了轮廓，观察到外形不足以证明内心感受或速度。",
+      "transfer": false
+    },
+    {
+      "id": "english.invention-explanation-problem-part-and-function.pep-s2-u1-p11-transfer",
+      "topic": "english.invention-explanation-problem-part-and-function",
+      "type": "choice",
+      "prompt": "A book stand used to slide on a smooth desk. Its designer added a rubber strip. In one demonstration the stand stayed in place while a page was turned. Which exhibit note fits all three details?",
+      "options": [
+        "The page slipped; a metal clip can stop any book moving on every desk.",
+        "The stand slipped; the rubber strip helped it stay in place during this demonstration.",
+        "The stand was too low; a rubber strip made its pages easier to read."
+      ],
+      "correct": 1,
+      "hint": "依次核对滑动的是谁、加了哪个部件和这次展示的结果。",
+      "feedback": "第一项写清问题、部件和此次观察的范围，未把一次展示扩大成对所有桌面的保证。",
+      "transfer": true
     }
   ]
 }

@@ -640,6 +640,20 @@ mod tests {
             .unwrap()
     }
 
+    fn submit_incorrect(session: &mut Session, graph: &Catalog) {
+        let question = session.next(graph).unwrap();
+        let answer = match &question.key {
+            AnswerKey::Choice { options, correct } => {
+                options[(correct + 1) % options.len()].clone()
+            }
+            AnswerKey::Text { .. } => "无关答案".into(),
+            AnswerKey::Number {
+                value, tolerance, ..
+            } => (value + tolerance + 1.0).to_string(),
+        };
+        assert!(!submit(session, graph, &answer, false).correct);
+    }
+
     #[test]
     fn selected_letter_and_phonics_chapters_keep_their_own_questions_across_resume() {
         let graph = Catalog::embedded().unwrap();
@@ -832,18 +846,14 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         let mut session =
             Session::start(&graph, vec!["physics.buoyancy".into()], 12, None).unwrap();
-        for (answer, expected) in [
-            ("保持不变", false),
-            ("和装货前一样大", false),
-            ("２．７", true),
-            ("白球", true),
-            ("18", false),
-            ("与原来相同", false),
-        ] {
-            assert_eq!(
-                submit(&mut session, &graph, answer, false).correct,
-                expected
-            );
+        for _ in 0..2 {
+            submit_incorrect(&mut session, &graph);
+        }
+        for answer in ["２．７", "白球"] {
+            assert!(submit(&mut session, &graph, answer, false).correct);
+        }
+        for _ in 0..2 {
+            submit_incorrect(&mut session, &graph);
         }
         assert!(session.next(&graph).is_none());
         let report = session.report(&graph);
@@ -868,8 +878,9 @@ mod tests {
     fn short_budget_keeps_unseen_prerequisites_uncertain() {
         let graph = Catalog::embedded().unwrap();
         let mut session = Session::start(&graph, vec!["physics.buoyancy".into()], 2, None).unwrap();
-        submit(&mut session, &graph, "保持不变", false);
-        submit(&mut session, &graph, "和装货前一样大", false);
+        for _ in 0..2 {
+            submit_incorrect(&mut session, &graph);
+        }
         let report = session.report(&graph);
         assert!(report.roots.is_empty());
         assert_eq!(report.topics["physics.displaced-volume"], Mastery::Unseen);
@@ -885,16 +896,7 @@ mod tests {
         for topic in [science, science, math, math] {
             let question = session.next(&graph).unwrap();
             assert_eq!(question.topic, topic);
-            let incorrect = match &question.key {
-                AnswerKey::Choice { options, correct } => {
-                    options[(correct + 1) % options.len()].clone()
-                }
-                AnswerKey::Text { .. } => "无关答案".into(),
-                AnswerKey::Number {
-                    value, tolerance, ..
-                } => (value + tolerance + 1.0).to_string(),
-            };
-            assert!(!submit(&mut session, &graph, &incorrect, false).correct);
+            submit_incorrect(&mut session, &graph);
         }
         let report = session.report(&graph);
         assert_eq!(report.roots, [math]);

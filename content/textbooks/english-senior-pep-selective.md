@@ -165,7 +165,7 @@
 
 ## 选择性必修第二册
 
-原有89处栏目关联33个知识点及211道去重诊断题。加上下表的第二单元9项新选练，本册导读共98处。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978066.shtml)
+原有89处栏目关联33个知识点及211道去重诊断题。加上第一单元9项、第二单元9项原页选练，本册导读共107处。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978066.shtml)
 
 ### Unit 1 Science and Scientists
 
@@ -179,8 +179,28 @@
 | Using Language · 科学馆经历 | 听讲解记下展台的观察条件、实际结果和仍待验证的解释。 | 模拟展台讲解并用听者复述检查说明。 | [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/13.jpg) |
 | Using Language · 科学家与科学精神 | 比较人物的具体行动、困难和有证据的贡献。 | 写独立议论文，并给至少一个例证留出处。 | [第 8 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/15.jpg) |
 | Assessing Your Progress · 科学用词和表语 | 在报告语境中核对事实、解释和问项的词句。 | — | [第 10 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/17.jpg) |
-| Project · 换一种检验办法 | 提出能用不同结果区分两种解释的检验方案。 | 小组展示比较条件，请另一组复述如何区分解释。 | [第 11 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/18.jpg) |
+| Project · 换一种检验办法 | 讨论创意发明的用途，用产品介绍和观众说法辨认它声称的作用。 | 小组展示比较条件，请另一组复述如何区分解释。 | [第 11 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/18.jpg) |
 | Video Time · 探索的理由 | 从发言人所述例子核查理由，区分报道者表述。 | — | [第 12 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/19.jpg) |
+
+#### 第一单元页内选练
+
+本册已登记61个知识点，其中51个已有本册原页基础题和迁移题。正式目录中的第一单元正文在印刷第1–12页，Workbook 在第61–67页。文件页比印刷页大7。印刷第14页的谢蕾课文已属第二单元，第一单元的科学馆短讲在文件第14页、印刷第7页。 [教材目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/5.jpg)
+
+| 印刷页 | 可做的选练 | 原页活动与证据 |
+| --- | --- | --- |
+| [第7页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/14.jpg) | 听出短讲怎样从演示回到主张 | 第6项要求就一种现象作短报告。示例先点题，举出演示中发生的变化，再用总结句说明这个例子支持的观点。题内两段短讲为原创配音。 |
+| [第9页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/16.jpg) | 为科学精神的评价挑选能说明它的事例 | 写作第3至5项要求用科学家的具体故事说明个人品质，按段组织论证，并以同伴反馈修订独立写出的文章。 |
+| [第11页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/18.jpg) | 从创意产品介绍读出问题、部件和可观察的作用 | 原页要求说明发明的用途和特别之处，并给出金鱼背鳍的虚构广告与使用者说法。原页允许辨认声称的作用，产品有效性仍须另有证据。 |
+| [第61页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/68.jpg) | 读出哈勃人物短文中观测量的方向和范围 | 第3项写哈勃继续观察46个星系，归纳星系距离和退行速度的相联系变化。人物短文的观测叙述和比较句支撑对这两个量的阅读。 |
+| [第63页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/70.jpg) | 把已达纪录和报道中的未来计划分开转述 | 本页两则有日期的科技简讯分别写到已经达到的成绩和未来设想，第4项要求删去次要信息，为读者作简短转述。练习仅使用题内完整文字，课本音频缺词不用猜。 |
+| [第64页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/71.jpg) | 分清科技说明中的应用、试验与展望 | 文章用不同表达交代目前使用的功能、研究人员正在尝试的用途和预计将来的用途。读题只按给定文段判断作者承诺到哪一步。 |
+| [第65页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/72.jpg) | 把日常科技的现实用途和假想缺席写成一组 | 写作第4项让学生整理每日使用的技术及影响，并回答没有这项技术时生活会怎样。两题以题内已知的现状核对相应的假想条件。 |
+| [第66页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/73.jpg) | 按过去的参照时点读出画作名望已经发生的变化 | 作品小传先列展出、被盗、失而复得的时间，再用 by the time 和过去完成时说明作品在找回时已经广为人知。 |
+| [第67页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/74.jpg) | 从单向解释读到艺术与科学怎样互相帮助 | 短文先说明科学研究怎样服务达·芬奇的绘画，随后指出这种解释过于简单，又从绘画实验和科学画作说明两方面互相促进。 |
+
+第7页可以听两段原创英语短讲，跟随讲者从观点到例子、再回到结论。第11页的原项目名为 Think outside the box，第63页为科技新闻听读。软件保留旧栏目名称，另可按真实任务名称选择。第66页的人物材料给出作品和生平时间线，未提供修改稿。
+
+第9页的独立科学精神短文、同伴意见与修改稿，第11页的分工、创意产品展示和观众反馈，以及第65页的个人生活写作，都要由师生另存作品评价。第63页在纸面上可核对转述是否准确；教材原声听记要用学校相应听力资源。
 
 ### Unit 2 Bridging Cultures
 
@@ -265,9 +285,9 @@
 | --- | --- | --- | --- |
 | Using Words and Expressions | 用词族关系和例句澄清科学说明中的术语。 | — | [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/68.jpg) |
 | Using Structures | 通过表语从句交代说明、定义或开放问题。 | — | [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/69.jpg) |
-| Listening and Speaking · 比较现象 | 听实验条件与观察，再向同伴指出尚可检验的解释。 | — | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/70.jpg) |
+| Listening and Speaking · 比较现象 | 听两则科技新闻，为其他读者概括成就与未来计划。 | — | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/70.jpg) |
 | Reading and Writing · 人工智能的范围 | 把作者的论据、竞争解释与可观察结果分开。 | — | [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/71.jpg) |
-| Expanding Your World · 人物与作品 | 从叙述里的行动和修订记录评价人物贡献。 | — | [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/73.jpg) |
+| Expanding Your World · 人物与作品 | 区分画作的展出、失而复得、公众评价和人物早年经历。 | — | [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/73.jpg) |
 
 ### Workbook · Unit 2 Bridging Cultures
 
