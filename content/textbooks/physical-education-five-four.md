@@ -2,7 +2,7 @@
 
 上海小学为一至五年级，初中为六至九年级。针对沪教版学生用书，选择“体育与健康”、教材版本“沪教版体育与健康（五四学制）”和相应册次，可按原课目筛选和诊断。六年级全一册的教材定位在初中。体育与健康课标按学习成果划分四个水平，知识点的课标水平另按学习要求登记。一个知识点可供不同册次学习和复习。[上海市教委学制通知](https://edu.sh.gov.cn/xxgk_zcfg_jcjy/20200514/0015-gw_2042015001.html) · [国家课程用书目录](https://www.moe.gov.cn/srcsite/A26/s8001/202408/W020250418502592948423.pdf#page=23) · [2025 年修订课标](https://qn1-next.xuetangonline.com/17882549454821.pdf#page=14)
 
-已逐一核对国家平台学生用书的八张目录和 48 个课目首页。以下为每册六课的印刷首页，平台页序比印刷页码大 5。知识点详情链接到所配课目的原页。八册的课目首页共登记 65 个知识点、84 条定位。二年级第四、五课另设 18 项具体原页选练。八册合计 71 个不同知识点、102 条教材定位。
+已逐一核对国家平台学生用书的八张目录和 48 个课目首页。以下为每册六课的印刷首页，平台页序比印刷页码大 5。知识点详情链接到所配课目的原页。八册的课目首页共登记 65 个知识点、84 条定位。二年级第一至五课另有 42 项具体原页选练。八册合计 73 个不同知识点、126 条教材定位。
 
 | 学段和册次 | 六课首页 | 课目首页定位数 | 教材来源 |
 | --- | --- | ---: | --- |
@@ -18,6 +18,53 @@
 2026 年 12 月 2 日核查国家平台目录第 100–103 分片的 3,565 条记录时，找到了上述八册，沪教版九年级学生用书仍待原册核验。教师可在分册入口查找六至八年级和九年级的大单元设计。华东师大版九年级另有按原册核验的章节诊断。[国家平台目录第 101 分片](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_101.json) · [2026 年上海教材选用通知](https://edu.sh.gov.cn/xxgk2_zdgz_jcjy_04/20260810/339e915d906842caaf98736d562df96a.html) · [分项目教师用书](physical-education-five-four-teachers.md) · [华东师大版九年级](physical-education-ecnu-grade9.md)
 
 课标第 127–129 页说明健康教育、体育文化和体育精神的学习内容。运动安全与心理健康任务可用虚构情境或经同意的学习记录。中外赛事时间、奥运标志和体育交往资料可用正式记录复核。[课标原页](https://qn1-next.xuetangonline.com/17882549454821.pdf#page=130) · [课标与课堂取证](../practice/physical-education.md#五四学制学生用书的课堂取证) · [奥林匹克博物馆古代奥运资料](https://stillmed.olympics.com/media/Document%20Library/Museum/Visit/TOM-Schools/Teaching-Resources/Destination-Olympia/Destination-Olympia-EN.pdf) · [国际奥委会档案](https://library.olympics.com/Default/digitalCollection/DigitalCollectionAttachmentDownloadHandler.ashx?documentId=210691&parentDocumentId=208117&skipCopyright=true&skipWatermark=true#page=11) · [外交部乒乓球交流记录](https://www.mfa.gov.cn/web/ziliao_674904/historytoday_674971/200304/t20030410_7949028.shtml) · [中国公民健康素养释义](https://www.gov.cn/lianbo/bumen/202405/P020240530783730074981.pdf#page=32)
+
+## 二年级第一至三课原页选练
+
+上海教育出版社二年级全一册的第一至三课从印刷第 1 页连续到第 23 页。每页都有可选择的活动，第 9 页分别安排饮食故事和习惯自评。共 24 项，覆盖 13 个不同知识点；每项均有一道基础题、一道迁移题，合计 48 道不同的题。学习页选择「体育与健康」「小学」「二年级」「沪教版体育与健康（五四学制）」「二年级全一册」，再选课名下的具体目标。[目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/5.jpg) · [教材阅读器](https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=b5a8e8f4-30e8-f2b1-fac5-8578755886c1&catalogType=tchMaterial&subCatalog=tchMaterial)
+
+下表的建议年级指知识点在全库的教学年级。13 项活动对应一、二年级的水平一知识点，10 项借用三、四年级水平二知识点中原书已出现的要求，第 15 页借用五年级水平三“看清远处标志”的一项判断。24 项的册次入口均为二年级。实际生活习惯、日间户外参与、同伴交流等表现，由教师根据自愿分享的记录和课堂观察评价；成长和求助情境均可使用虚构人物。
+
+### 第1课 如何避免不良习惯
+
+| 原页与活动 | 本页可以判断什么 | 知识点建议年级 | 课堂取证 |
+| --- | --- | ---: | --- |
+| [第 1 页 · 从康康的故事找能改变的一件事](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/6.jpg) | 故事把经常通宵游戏、白天打瞌睡和后来共同制订计划放在先后顺序中。 | 2 | 用虚构人物的作息图说清准备先改哪件事，下一天怎样知道有没有做到。 |
+| [第 2 页 · 从作息线索解释为什么白天容易困](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/7.jpg) | 作息不规律的段落把休息不足同白天注意力不集中相联系。 | 3 | 用两张虚构日程卡说明，哪张给夜间休息留出了时间。 |
+| [第 3 页 · 从挑食图找被漏掉的食物](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/8.jpg) | 图中有把蔬菜挑出去以及挑食的餐盘；旁文谈长期常吃高油、高盐、高糖食品。 | 1 | 用食物图卡给同一餐增加一种原先缺少的类别。 |
+| [第 4 页 · 看清饮品里是否加了糖](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/9.jpg) | “经常喝碳酸饮料的危害”提示有些饮料含较多糖，会增加龋齿风险。 | 3 | 读两张虚构配料卡，只按写明的内容区分饮用水与加糖饮料。 |
+| [第 5 页 · 遇到困惑时说清感受和想要的帮助](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/10.jpg) | “学会倾诉”建议心情困扰或有难事时，可以向同学、老师或家人诉说并商量办法。 | 2 | 面对虚构的小烦恼，学生可选择一个愿意倾听的人和一句求助语。 |
+| [第 6 页 · 从一餐的图卡辨认不同食物类别](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/11.jpg) | 页面分别举出谷薯、果蔬、鱼肉蛋和奶豆等食物，讲解食物多样。 | 1 | 把虚构午餐的几张图卡按食物类别摆好，说明还可以补哪一类。 |
+| [第 7 页 · 用明确的话拒绝尝试吸烟](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/12.jpg) | “勇敢说不”讲明发现有人劝吸烟要明确拒绝，也要注意吸入二手烟。 | 3 | 用虚构对话练习说不，说明可以离开烟雾并找哪位成人帮助。 |
+| [第 8 页 · 把节假日作息画成能尝试的计划](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/13.jpg) | 页面要求据起居、用餐、阅读和运动等图示制作节假日一日作息表。 | 2 | 学生用图卡编一天的作息，指出哪一格是自己下一次准备尝试的行动。 |
+| [第 9 页 · 从早操故事中提出可实行的用餐调整](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/14.jpg) | 学习园地写到康康连续几天不吃早餐，早操时晕倒，要求说出健康饮食的重要性。 | 3 | 用虚构日程安排早餐；如有真实晕倒，按学校程序立即通知成人。 |
+| [第 9 页 · 让改习惯的自评有真实例子](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/14.jpg) | 自评把“我的智慧”和“我的行动”分开，行动栏提到制订作息表以及与家人做自我提醒。 | 2 | 看一份虚构的计划和一日完成记录，分别指出已计划和已做到的事。 |
+
+### 第2课 认识人体的奥秘
+
+| 原页与活动 | 本页可以判断什么 | 知识点建议年级 | 课堂取证 |
+| --- | --- | ---: | --- |
+| [第 10 页 · 理解每个人开始生长变化的时间有差别](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/15.jpg) | 第二课导入写到长高和体重变化，说明进入青春发育期的时间因人而异。 | 4 | 读虚构成长卡，用尊重的语言说明每人变化时间可以不同。 |
+| [第 11 页 · 在生长故事中为睡眠和活动留出时间](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/16.jpg) | 生长突增期一页并列饮食、充足休息及出现持续疼痛时就医等内容。 | 3 | 用虚构日程说明何时休息；学生可以用卡片表达不适，无需报告个人发育信息。 |
+| [第 12 页 · 从文字辨认青春期可能出现的变化](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/17.jpg) | 本页配图和文字用声音变化、体毛等举例说明第二性征。 | 4 | 按教材或虚构人物卡作答，不观察和比较在场同学的身体。 |
+| [第 13 页 · 遇到不愿意的身体接触时拒绝并求助](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/18.jpg) | “认识身体边界”讲尊重自己和他人的界限；对越过界限的行为可以拒绝并告诉老师或家长。 | 4 | 用玩偶或文字情境挑选拒绝和求助的话，不要求学生讲自己的经历。 |
+| [第 14 页 · 用行动例子说明尊重身体边界](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/19.jpg) | 本课自评单把“知道身体的变化”“尊重他人的身体边界”和“保护自己”分列。 | 4 | 用虚构情境演示如何先询问并接受拒绝，教师记录听到的表达。 |
+
+### 第3课 近视成因与预防
+
+| 原页与活动 | 本页可以判断什么 | 知识点建议年级 | 课堂取证 |
+| --- | --- | ---: | --- |
+| [第 15 页 · 区分看远处模糊与暂时能看清近处](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/20.jpg) | 第三课的对话对比乐乐看远处景物吃力、玩近处游戏时未察觉，以及去检查的经历。 | 5 | 根据虚构情境说出具体哪一项看不清、何时发生，实际异常由成人安排检查。 |
+| [第 16 页 · 从读写图找可调整的光线和距离](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/21.jpg) | 页中文字讲到室内光照、课桌椅和读写距离；图中有书凑到脸前的情景。 | 1 | 在教师安排下摆放书本和桌椅，检查光线是否适合、读写是否舒适。 |
+| [第 17 页 · 遇到反复视物模糊时及时告诉成人](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/22.jpg) | 页下方明确列出视物模糊等表现，应到正规医疗机构进行眼科检查。 | 2 | 用虚构故事说明如何向老师或家人报告，学生不用互测视力。 |
+| [第 18 页 · 从周末用眼图改掉边走边看屏幕的习惯](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/23.jpg) | 六格周末图画出了长时间用屏、边走边看、躺着看手机等具体情境。 | 2 | 用桌上的情境图选一个需要调整的习惯，讲明新的做法。 |
+| [第 19 页 · 把正规检查和自己选择眼镜分开](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/24.jpg) | 科学矫正视力一页介绍眼镜矫正，知识栏注明某些矫正方式的适用性需专业机构检查后确定。 | 4 | 用流程卡说明谁负责报告、谁陪同就诊、谁判断需要怎样处理。 |
+| [第 20 页 · 从四幅图选出合适的护眼行为](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/25.jpg) | “明辨风采”让学生从四图中辨认正确护眼方法，图中并列户外活动、眼保健操、伏案过近及躺着看屏幕。 | 2 | 观察一张情境图时说出可见的判断依据；眼保健操由学校按要求组织。 |
+| [第 21 页 · 按场地辨认能实际参加的日间户外活动](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/26.jpg) | 本页文字强调增加日间户外活动，配图给出散步、放风筝、跳绳和球类等多种例子。 | 1 | 结合学校安排选择场地适宜的一种日间户外活动，并由教师观察实际参与。 |
+| [第 22 页 · 在护眼成长表分开运动项目和实际时长](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/27.jpg) | 成长记录表分为星期、运动项目和运动时长，提供了一个填写例子。 | 2 | 用真实当天记录填写一行，或用明确标记的模拟记录练习读表。 |
+| [第 23 页 · 用一个实际例子填写护眼自评](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/28.jpg) | 自评分列知道近视防护知识和“我的行动”，包括经常参与户外活动、合理使用电子产品。 | 2 | 用一条真实或明确模拟的日程说明护眼行动，需要时回看一周记录。 |
+
+第 4 页的饮料题使用题面给出的配料表，区分是否加糖。第 9 页考查安排早餐，第 10–14 页用虚构人物认识发育时间差异、尊重界限和求助。第 15–23 页区分平时护眼、报告看不清和专业检查；度数、诊断和矫正方案由专业人员判断。[国家卫生健康委近视防控指南](https://www.nhc.gov.cn/jkj/c100063/201910/fe613e3fc48a4024929acca17de05038.shtml)
 
 ## 二年级第四、五课原页选练
 

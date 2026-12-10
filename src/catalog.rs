@@ -3734,7 +3734,7 @@ mod tests {
                         numbered.insert(number.parse::<usize>().unwrap());
                     }
                 }
-                if edition == national && (3..=7).contains(&grade) {
+                if edition == national && (3..=8).contains(&grade) {
                     for activity in topic.editions.iter().filter(|e| {
                         e.name == edition
                             && e.volume == volume
@@ -3771,7 +3771,7 @@ mod tests {
                 }
             }
             assert_eq!(numbered, (1..=lessons).collect(), "{volume}");
-            if edition == national && (3..=7).contains(&grade) {
+            if edition == national && (3..=8).contains(&grade) {
                 assert_eq!(lessons_with_page_practice, numbered, "{volume}");
             }
         }

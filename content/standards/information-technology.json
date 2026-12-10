@@ -2458,11 +2458,14 @@
       "section": "第四学段 · 物联网实践与探索 · 内容要求（1） · 印刷第37页",
       "outcome": "从身边的设备说清什么现场状态接入了网络，并分析服务如何随这些变化而改进。",
       "topics": [
-        "it.connected-object-versus-online-document"
+        "it.connected-object-versus-online-document",
+        "it.compare-sensor-sites-before-locating-a-change"
       ],
       "questions": [
         "it.connected-object-versus-online-document.q1",
-        "it.connected-object-versus-online-document.q2"
+        "it.connected-object-versus-online-document.q2",
+        "it.compare-sensor-sites-before-locating-a-change.it8-l04-p025-basic",
+        "it.compare-sensor-sites-before-locating-a-change.it8-l04-p025-transfer"
       ]
     },
     {
@@ -2474,7 +2477,10 @@
         "it.trace-a-passive-rfid-tag-reading",
         "it.distinguish-a-local-bluetooth-link-from-an-internet-uplink",
         "it.verify-the-time-of-an-api-reading",
-        "it.route-mqtt-messages-by-subscribed-topic"
+        "it.route-mqtt-messages-by-subscribed-topic",
+        "it.distinguish-a-measured-quantity-from-the-sensor-output",
+        "it.read-the-named-field-in-an-iot-data-response",
+        "it.distinguish-local-feedback-from-a-remote-notification"
       ],
       "questions": [
         "it.trace-sensor-gateway-display.q1",
@@ -2488,7 +2494,15 @@
         "it.verify-the-time-of-an-api-reading.q1",
         "it.verify-the-time-of-an-api-reading.q2",
         "it.route-mqtt-messages-by-subscribed-topic.q1",
-        "it.route-mqtt-messages-by-subscribed-topic.q2"
+        "it.route-mqtt-messages-by-subscribed-topic.q2",
+        "it.distinguish-a-measured-quantity-from-the-sensor-output.it8-l02-p016-basic",
+        "it.distinguish-a-measured-quantity-from-the-sensor-output.it8-l02-p016-transfer",
+        "it.read-the-named-field-in-an-iot-data-response.it8-l09-p045-basic",
+        "it.read-the-named-field-in-an-iot-data-response.it8-l09-p045-transfer",
+        "it.distinguish-local-feedback-from-a-remote-notification.it8-l13-p061-basic",
+        "it.distinguish-local-feedback-from-a-remote-notification.it8-l13-p061-transfer",
+        "it.trace-a-passive-rfid-tag-reading.it8-l24-p123-basic",
+        "it.trace-a-passive-rfid-tag-reading.it8-l24-p123-transfer"
       ]
     },
     {
@@ -2502,7 +2516,9 @@
         "it.verify-the-time-of-an-api-reading",
         "it.route-mqtt-messages-by-subscribed-topic",
         "it.aggregate-iot-readings-with-comparable-units-and-groups",
-        "it.infer-a-height-from-a-fixed-range-reference"
+        "it.infer-a-height-from-a-fixed-range-reference",
+        "it.separate-a-local-observation-from-a-dated-forecast",
+        "it.distinguish-a-data-file-snapshot-from-a-later-retrieval"
       ],
       "questions": [
         "it.verify-prototype-message-identity-time-and-unit.q1",
@@ -2520,7 +2536,14 @@
         "it.aggregate-iot-readings-with-comparable-units-and-groups.q1",
         "it.aggregate-iot-readings-with-comparable-units-and-groups.q2",
         "it.infer-a-height-from-a-fixed-range-reference.q1",
-        "it.infer-a-height-from-a-fixed-range-reference.q2"
+        "it.infer-a-height-from-a-fixed-range-reference.q2",
+        "it.verify-prototype-message-identity-time-and-unit.it8-l03-p022-transfer",
+        "it.separate-a-local-observation-from-a-dated-forecast.it8-l17-p081-basic",
+        "it.separate-a-local-observation-from-a-dated-forecast.it8-l17-p081-transfer",
+        "it.distinguish-a-data-file-snapshot-from-a-later-retrieval.it8-l18-p086-basic",
+        "it.distinguish-a-data-file-snapshot-from-a-later-retrieval.it8-l18-p086-transfer",
+        "it.aggregate-iot-readings-with-comparable-units-and-groups.it8-l24-p127-basic",
+        "it.aggregate-iot-readings-with-comparable-units-and-groups.it8-l24-p127-transfer"
       ]
     },
     {
@@ -2530,7 +2553,9 @@
         "it.trace-cloud-decision-and-actuator-verification",
         "it.recognize-feedback-by-remeasuring-result",
         "it.aggregate-iot-readings-with-comparable-units-and-groups",
-        "it.infer-a-height-from-a-fixed-range-reference"
+        "it.infer-a-height-from-a-fixed-range-reference",
+        "it.read-an-irrigation-decision-table-by-its-primary-condition",
+        "it.separate-a-monitoring-alert-from-a-confirmed-response"
       ],
       "questions": [
         "it.trace-cloud-decision-and-actuator-verification.q1",
@@ -2540,7 +2565,14 @@
         "it.aggregate-iot-readings-with-comparable-units-and-groups.q1",
         "it.aggregate-iot-readings-with-comparable-units-and-groups.q2",
         "it.infer-a-height-from-a-fixed-range-reference.q1",
-        "it.infer-a-height-from-a-fixed-range-reference.q2"
+        "it.infer-a-height-from-a-fixed-range-reference.q2",
+        "it.trace-cloud-decision-and-actuator-verification.it8-l05-p028-transfer",
+        "it.read-an-irrigation-decision-table-by-its-primary-condition.it8-l20-p096-basic",
+        "it.read-an-irrigation-decision-table-by-its-primary-condition.it8-l20-p096-transfer",
+        "it.trace-cloud-decision-and-actuator-verification.it8-l21-p108-basic",
+        "it.trace-cloud-decision-and-actuator-verification.it8-l21-p108-transfer",
+        "it.separate-a-monitoring-alert-from-a-confirmed-response.it8-l23-p117-basic",
+        "it.separate-a-monitoring-alert-from-a-confirmed-response.it8-l23-p117-transfer"
       ]
     },
     {
@@ -2548,24 +2580,32 @@
       "outcome": "识别联网设备长期记录怎样形成可关联到使用者的数字身份信息，能按目的减少采集和披露。",
       "topics": [
         "it.minimize-identifiable-device-traces",
-        "it.separate-view-and-control-permissions-on-iot-devices"
+        "it.separate-view-and-control-permissions-on-iot-devices",
+        "it.distinguish-a-device-identifier-from-a-users-record"
       ],
       "questions": [
         "it.minimize-identifiable-device-traces.q1",
         "it.minimize-identifiable-device-traces.q2",
         "it.separate-view-and-control-permissions-on-iot-devices.q1",
-        "it.separate-view-and-control-permissions-on-iot-devices.q2"
+        "it.separate-view-and-control-permissions-on-iot-devices.q2",
+        "it.separate-view-and-control-permissions-on-iot-devices.it8-l12-p057-basic",
+        "it.distinguish-a-device-identifier-from-a-users-record.it8-l26-p137-basic",
+        "it.distinguish-a-device-identifier-from-a-users-record.it8-l26-p137-transfer",
+        "it.minimize-identifiable-device-traces.it8-l28-p146-basic"
       ]
     },
     {
       "section": "第四学段 · 物联网实践与探索 · 内容要求（6） · 印刷第38页",
       "outcome": "从组件可替换、数据可解释与系统可接续运行的实例，说明掌握物联关键技术对社会重要服务的意义。",
       "topics": [
-        "it.validate-interoperable-iot-replacement"
+        "it.validate-interoperable-iot-replacement",
+        "it.assess-maintenance-dependencies-and-permission-to-replace-a-module"
       ],
       "questions": [
         "it.validate-interoperable-iot-replacement.q1",
-        "it.validate-interoperable-iot-replacement.q2"
+        "it.validate-interoperable-iot-replacement.q2",
+        "it.assess-maintenance-dependencies-and-permission-to-replace-a-module.it8-l29-p148-basic",
+        "it.assess-maintenance-dependencies-and-permission-to-replace-a-module.it8-l29-p148-transfer"
       ]
     },
     {

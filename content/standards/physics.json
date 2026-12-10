@@ -3734,7 +3734,9 @@
       "outcome": "对比摩擦和感应过程中电子的转移或重新分布，说明选定系统的净电荷如何变化。",
       "topics": [
         "physics.distinguish-charge-separation-by-induction-from-net-charging-through-ground",
-        "physics.track-electron-transfer-and-conserved-charge-across-an-isolated-pair"
+        "physics.track-electron-transfer-and-conserved-charge-across-an-isolated-pair",
+        "physics.record-electric-charge-with-a-sign-unit-and-an-integer-count-of-elementary-charges",
+        "physics.distinguish-mobile-electrons-from-positive-ions-in-a-solid-metal"
       ],
       "questions": [
         "physics.track-electron-transfer-and-conserved-charge-across-an-isolated-pair.q1",
@@ -3744,7 +3746,13 @@
         "physics.distinguish-charge-separation-by-induction-from-net-charging-through-ground.q2",
         "physics.distinguish-charge-separation-by-induction-from-net-charging-through-ground.q3",
         "physics.track-electron-transfer-and-conserved-charge-across-an-isolated-pair.q2",
-        "physics.track-electron-transfer-and-conserved-charge-across-an-isolated-pair.q3"
+        "physics.track-electron-transfer-and-conserved-charge-across-an-isolated-pair.q3",
+        "physics.record-electric-charge-with-a-sign-unit-and-an-integer-count-of-elementary-charges.index-b3-2-58834-basic",
+        "physics.record-electric-charge-with-a-sign-unit-and-an-integer-count-of-elementary-charges.index-b3-2-58834-transfer",
+        "physics.distinguish-mobile-electrons-from-positive-ions-in-a-solid-metal.index-b3-3-265c3-basic",
+        "physics.distinguish-mobile-electrons-from-positive-ions-in-a-solid-metal.index-b3-3-265c3-transfer",
+        "physics.record-electric-charge-with-a-sign-unit-and-an-integer-count-of-elementary-charges.index-b3-5-ebb5d-basic",
+        "physics.record-electric-charge-with-a-sign-unit-and-an-integer-count-of-elementary-charges.index-b3-5-ebb5d-transfer"
       ]
     },
     {
@@ -3778,7 +3786,8 @@
         "physics.electric-field-test-charge",
         "physics.electric-field-vector-superposition",
         "physics.read-field-line-tangents-density-and-uniqueness-within-a-model",
-        "physics.use-different-small-probes-to-check-for-source-field-perturbation"
+        "physics.use-different-small-probes-to-check-for-source-field-perturbation",
+        "physics.infer-electric-and-magnetic-fields-from-forces-between-separated-objects"
       ],
       "questions": [
         "physics.electric-field-test-charge.q1",
@@ -3798,7 +3807,11 @@
         "physics.read-field-line-tangents-density-and-uniqueness-within-a-model.q2",
         "physics.read-field-line-tangents-density-and-uniqueness-within-a-model.q3",
         "physics.use-different-small-probes-to-check-for-source-field-perturbation.q2",
-        "physics.use-different-small-probes-to-check-for-source-field-perturbation.q3"
+        "physics.use-different-small-probes-to-check-for-source-field-perturbation.q3",
+        "physics.infer-electric-and-magnetic-fields-from-forces-between-separated-objects.index-b3-11-45901-basic",
+        "physics.infer-electric-and-magnetic-fields-from-forces-between-separated-objects.index-b3-11-45901-transfer",
+        "physics.read-field-line-tangents-density-and-uniqueness-within-a-model.index-b3-14-41ca8-basic",
+        "physics.read-field-line-tangents-density-and-uniqueness-within-a-model.index-b3-14-41ca8-transfer"
       ]
     },
     {
@@ -3821,7 +3834,8 @@
         "physics.distinguish-interception-and-grounded-routing-in-a-lightning-protection-model.q3",
         "physics.distinguish-interception-and-grounded-routing-in-a-lightning-protection-model.q4",
         "physics.explain-electrostatic-shielding-by-conductor-equilibrium-and-cavity-conditions.q2",
-        "physics.explain-electrostatic-shielding-by-conductor-equilibrium-and-cavity-conditions.q3"
+        "physics.explain-electrostatic-shielding-by-conductor-equilibrium-and-cavity-conditions.q3",
+        "physics.explain-electrostatic-shielding-by-conductor-equilibrium-and-cavity-conditions.index-b3-18-5331c-transfer"
       ]
     },
     {
@@ -3890,7 +3904,8 @@
         "physics.predict-capacitor-changes-with-voltage-held-or-charge-isolated.q3",
         "physics.predict-capacitor-changes-with-voltage-held-or-charge-isolated.q4",
         "physics.separate-capacitance-from-stored-charge-when-interpreting-q-u-data.q2",
-        "physics.separate-capacitance-from-stored-charge-when-interpreting-q-u-data.q3"
+        "physics.separate-capacitance-from-stored-charge-when-interpreting-q-u-data.q3",
+        "physics.choose-a-capacitor-for-a-brief-discharge-from-a-stored-charge.index-b3-38-ee72d-transfer"
       ]
     },
     {
@@ -3983,7 +3998,9 @@
         "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data",
         "physics.relate-electromotive-force-to-energy-per-charge-and-the-loaded-circuit-equation",
         "physics.source-and-load-voltage-current-intersection",
-        "physics.distinguish-regulated-pack-output-from-cell-voltage-and-state-of-charge"
+        "physics.distinguish-regulated-pack-output-from-cell-voltage-and-state-of-charge",
+        "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window",
+        "physics.distinguish-steady-charge-distribution-from-carrier-motion-in-a-dc-circuit"
       ],
       "questions": [
         "physics.relate-electromotive-force-to-energy-per-charge-and-the-loaded-circuit-equation.q1",
@@ -4004,7 +4021,16 @@
         "physics.distinguish-regulated-pack-output-from-cell-voltage-and-state-of-charge.basic",
         "physics.distinguish-regulated-pack-output-from-cell-voltage-and-state-of-charge.transfer",
         "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.research-b3-133-basic",
-        "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.research-b3-133-transfer"
+        "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.research-b3-133-transfer",
+        "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window.q1",
+        "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window.q3",
+        "physics.explain-source-maintenance-of-potential-difference-by-energy-conversion.index-b3-54-b72a2-basic",
+        "physics.explain-source-maintenance-of-potential-difference-by-energy-conversion.index-b3-54-b72a2-transfer",
+        "physics.distinguish-steady-charge-distribution-from-carrier-motion-in-a-dc-circuit.index-b3-54-0180e-basic",
+        "physics.distinguish-steady-charge-distribution-from-carrier-motion-in-a-dc-circuit.index-b3-54-0180e-transfer",
+        "physics.explain-source-maintenance-of-potential-difference-by-energy-conversion.index-b3-83-6544b-basic",
+        "physics.explain-source-maintenance-of-potential-difference-by-energy-conversion.index-b3-83-6544b-transfer",
+        "physics.relate-electromotive-force-to-energy-per-charge-and-the-loaded-circuit-equation.index-b3-84-37efd-transfer"
       ]
     },
     {
@@ -4066,7 +4092,8 @@
       "outcome": "依据小磁针或铁屑的表现描述磁场与磁感线，用方向明确的载流导线比较给定处的磁感应强度。",
       "topics": [
         "physics.infer-magnetic-field-strength-from-a-perpendicular-wire-probe-under-controlled-product",
-        "physics.predict-the-field-circulation-around-a-straight-current-with-a-consistent-viewing-side"
+        "physics.predict-the-field-circulation-around-a-straight-current-with-a-consistent-viewing-side",
+        "physics.infer-electric-and-magnetic-fields-from-forces-between-separated-objects"
       ],
       "questions": [
         "physics.predict-the-field-circulation-around-a-straight-current-with-a-consistent-viewing-side.q1",
@@ -4077,7 +4104,9 @@
         "physics.infer-magnetic-field-strength-from-a-perpendicular-wire-probe-under-controlled-product.q3",
         "physics.predict-the-field-circulation-around-a-straight-current-with-a-consistent-viewing-side.q2",
         "physics.predict-the-field-circulation-around-a-straight-current-with-a-consistent-viewing-side.q3",
-        "physics.infer-magnetic-field-strength-from-a-perpendicular-wire-probe-under-controlled-product.chapter-review-transfer"
+        "physics.infer-magnetic-field-strength-from-a-perpendicular-wire-probe-under-controlled-product.chapter-review-transfer",
+        "physics.infer-electric-and-magnetic-fields-from-forces-between-separated-objects.index-b3-105-b5010-basic",
+        "physics.infer-electric-and-magnetic-fields-from-forces-between-separated-objects.index-b3-105-b5010-transfer"
       ]
     },
     {
@@ -4124,13 +4153,16 @@
       "section": "必修3 · 3.3.4 电磁波的实验证据及电磁场（印刷第19页）",
       "outcome": "设计发射与接收的对照，说明接收端能获得信号或能量，以及电磁波传播与物质介质的关系。",
       "topics": [
-        "physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link"
+        "physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link",
+        "physics.relate-changing-electric-and-magnetic-fields-with-and-without-a-conducting-loop"
       ],
       "questions": [
         "physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link.q1",
         "physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link.q2",
         "physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link.q3",
-        "physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link.q4"
+        "physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link.q4",
+        "physics.relate-changing-electric-and-magnetic-fields-with-and-without-a-conducting-loop.index-b3-119-82453-basic",
+        "physics.relate-changing-electric-and-magnetic-fields-with-and-without-a-conducting-loop.index-b3-119-82453-transfer"
       ]
     },
     {
@@ -4154,7 +4186,8 @@
       "outcome": "将光表征为电磁波，同时按频率比较单个光子的能量，从离散能级差解释谱线。",
       "topics": [
         "physics.compare-single-photon-energy-using-frequency-while-separating-beam-intensity",
-        "physics.distinguish-discrete-energy-level-jumps-from-continuous-signal-strength"
+        "physics.distinguish-discrete-energy-level-jumps-from-continuous-signal-strength",
+        "physics.compare-energy-quanta-using-frequency-and-count-whole-quanta"
       ],
       "questions": [
         "physics.compare-single-photon-energy-using-frequency-while-separating-beam-intensity.q1",
@@ -4166,7 +4199,9 @@
         "physics.distinguish-discrete-energy-level-jumps-from-continuous-signal-strength.q3",
         "physics.compare-single-photon-energy-using-frequency-while-separating-beam-intensity.q5",
         "physics.compare-single-photon-energy-using-frequency-while-separating-beam-intensity.q6",
-        "physics.distinguish-discrete-energy-level-jumps-from-continuous-signal-strength.chapter-review-transfer"
+        "physics.distinguish-discrete-energy-level-jumps-from-continuous-signal-strength.chapter-review-transfer",
+        "physics.compare-energy-quanta-using-frequency-and-count-whole-quanta.index-b3-125-3c584-basic",
+        "physics.compare-energy-quanta-using-frequency-and-count-whole-quanta.index-b3-125-3c584-transfer"
       ]
     },
     {

@@ -2,17 +2,17 @@
 
 六册人教版高中物理教材（2017 年版课标）各有一页按音序分栏的术语索引，共 267 条。下表“首见页”沿用原书索引标注，点击页码可直接阅读正文。六份 PDF 的文件页序均为印刷页加 5。正文中的括注提供了 265 条英文。另外两条在表中注明原文情况。
 
-210 条词条已核实对应同册学习目标。157 条在首见页已有定向基础题和迁移题，另 53 条可按同册知识点学习，尚待为首见页配题。其余 57 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
+226 条词条已核实对应同册学习目标。186 条在首见页已有定向基础题和迁移题，另 40 条可按同册知识点学习，尚待为首见页配题。其余 41 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
 
 | 册次 | 原书索引印刷页 | 词条 | 已核同册知识目标 | 首见页已有该点题组 | 已有目标待补首见页题组 | 待确认同册目标 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 必修第一册 | [第 125 页](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=130) | 53 | 53 | 53 | 0 | 0 |
 | 必修第二册 | [第 106 页](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111) | 26 | 26 | 26 | 0 | 0 |
-| 必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) | 51 | 35 | 22 | 13 | 16 |
+| 必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) | 51 | 51 | 51 | 0 | 0 |
 | 选择性必修第一册 | [第 121 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126) | 49 | 45 | 23 | 22 | 4 |
 | 选择性必修第二册 | [第 115 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=120) | 28 | 21 | 15 | 6 | 7 |
 | 选择性必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141) | 60 | 30 | 18 | 12 | 30 |
-| **合计** |  | **267** | **210** | **157** | **53** | **57** |
+| **合计** |  | **267** | **226** | **186** | **40** | **41** |
 
 短词按原书单列的词形核对。必修第二册列“功率”。必修第三册把“电势能”“电势”“电势差”分别指向第 28、29、31 页。选择性必修第一册分别列“光导纤维”“偏振光”和“激光”。表中保留各自的完整词形。 [必修第二册索引](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111) · [必修第三册索引](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) · [选择性必修第一册索引](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126)
 
@@ -1094,59 +1094,775 @@
 
 索引印刷第 136 页，PDF 第 141 页。 [国家平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dcd8cc6b-5380-4008-a2d0-a061f24d34dd&catalogType=tchMaterial&subCatalog=dzjc) · [本册原书索引](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141)
 
+本册 51 个术语共用 41 个首见页活动。第 5 页分别练习用元电荷计数和比较电子的比荷。第 84 页的欧姆定律题只用这页已写出的部分电路关系。
+
 | 术语 | 正文外文 | 首见页 | 同册对应学习目标 | 首见页定向题 |
 | --- | --- | ---: | --- | --- |
-| 安培定则 | Ampère rule | [第 106 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=111) | 待确认同册目标 | — |
-| 比荷 | specific charge | [第 5 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=10) | 待确认同册目标 | — |
-| 闭合电路 | closed circuit | [第 83 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=88) | 比较闭合电路的内耗、负载功率及能量交付比例 | 本页未见该点题组 |
-| 磁场 | magnetic field | [第 105 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=110) | 用多点小磁针读局部磁场方向并检验磁感线示意 | 本页未见该点题组 |
-| 磁感线 | magnetic induction line | [第 106 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=111) | 用多点小磁针读局部磁场方向并检验磁感线示意 | 基础＋迁移 |
-| 磁感应强度 | magnetic induction | [第 110 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=115) | 用垂直载流导线的受力比较磁感应强度 | 基础＋迁移 |
-| 磁通量 | magnetic flux | [第 111 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=116) | 用垂直投影面积计算匀强磁场的磁通 | 基础＋迁移 |
-| 等势面 | equipotential surface | [第 33 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=38) | 待确认同册目标 | — |
-| 点电荷 | point charge | [第 7 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=12) | 按尺寸、间距和电荷分布判断点电荷近似 | 基础＋迁移 |
-| 电场 | electric field | [第 11 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=16) | 用正试探电荷约定电场方向 | 本页未见该点题组 |
-| 电场强度 | electric field strength | [第 13 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=18) | 用正试探电荷约定电场方向 | 基础＋迁移 |
-| 电场线 | electric field line | [第 14 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=19) | 由电场线切向和相对疏密读场并检查交点 | 本页未见该点题组 |
-| 电磁波 | electromagnetic wave | [第 120 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=125) | 在真空中用相同波速对应电磁波的频率和波长 | 本页未见该点题组 |
-| 电磁场 | electromagnetic field | [第 119 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=124) | 待确认同册目标 | — |
-| 电磁感应 | electromagnetic induction | [第 115 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=120) | 用磁通变化解释感应电流 | 基础＋迁移 |
-| 电动势 | electromotive force | [第 84 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=89) | 从端电压—电流图的截距和负斜率求电动势、内阻 | 本页未见该点题组 |
-| 电功率 | electric power | [第 80 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=85) | 由电功率和使用时间求电能 | 本页未见该点题组 |
-| 电荷 | electric charge | [第 2 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=7) | 用已知电荷和排斥区分静电证据 | 基础＋迁移 |
-| 电荷量 | electric quantity | [第 2 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=7) | 从同一截面的净通过电荷量和时间窗求平均电流 | 本页未见该点题组 |
-| 电荷守恒定律 | law of conservation of charge | [第 4 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=9) | 用电子转移解释两物体起电并核对电荷总量 | 基础＋迁移 |
-| 电流 | electric current | [第 54 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=59) | 从同一截面的净通过电荷量和时间窗求平均电流 | 本页未见该点题组 |
-| 电容 | capacitance | [第 40 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=45) | 用电荷量—端电压关系区分电容与储存电荷 | 基础＋迁移 |
-| 电容器 | capacitor | [第 38 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=43) | 根据充电、储能和短时放电判断电容器的用途 | 本页未见该点题组 |
-| 电势 | electric potential | [第 29 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=34) | 用电荷符号和共同零点区分电势与电势能 | 本页未见该点题组 |
-| 电势差 | electric potential difference | [第 31 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=36) | 按端点顺序和共同参考核对有向电势差 | 基础＋迁移 |
-| 电势能 | electric potential energy | [第 28 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=33) | 用电荷符号和共同零点区分电势与电势能 | 基础＋迁移 |
-| 电压 | voltage | [第 31 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=36) | 按端点顺序和共同参考核对有向电势差 | 基础＋迁移 |
-| 电源 | power source | [第 54 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=59) | 从移动电荷所需能量解释电源怎样维持两端电压 | 本页未见该点题组 |
-| 电阻 | resistance | [第 57 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=62) | 待确认同册目标 | — |
-| 电阻率 | resistivity | [第 59 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=64) | 用电阻率定量计算材料和几何同时改变时的电阻 | 基础＋迁移 |
-| 负电荷 | negative charge | [第 2 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=7) | 用已知电荷和排斥区分静电证据 | 基础＋迁移 |
-| 感应电流 | induction current | [第 115 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=120) | 用磁通变化解释感应电流 | 基础＋迁移 |
-| 光子 | photon | [第 126 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=131) | 按频率比较单个光子的能量并区分光束总功率 | 基础＋迁移 |
-| 恒定电场 | steady electric field | [第 54 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=59) | 待确认同册目标 | — |
-| 恒定电流 | steady current | [第 54 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=59) | 待确认同册目标 | — |
-| 焦耳定律 | Joule’s law | [第 80 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=85) | 用 I²Rt 及相同观察条件比较电热 | 基础＋迁移 |
-| 静电场 | electrostatic field | [第 11 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=16) | 待确认同册目标 | — |
-| 静电感应 | electrostatic induction | [第 4 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=9) | 用接地通路和断开顺序判断感应后是否留下净电荷 | 基础＋迁移 |
-| 静电力 | electrostatic force | [第 6 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=11) | 用库仑定律判断点电荷间的力 | 基础＋迁移 |
-| 静电平衡 | electrostatic equilibrium | [第 18 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=23) | 待确认同册目标 | — |
-| 库仑定律 | Coulomb’s law | [第 6 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=11) | 用库仑定律判断点电荷间的力 | 基础＋迁移 |
-| 离子 | ion | [第 3 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=8) | 待确认同册目标 | — |
-| 摩擦起电 | electrification by friction | [第 2 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=7) | 用电子转移解释两物体起电并核对电荷总量 | 本页未见该点题组 |
-| 能级 | energy level | [第 126 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=131) | 用固定谱线频率与亮度变化区分能级跃迁和总强度 | 基础＋迁移 |
-| 能量守恒定律 | law of energy conservation | [第 93 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=98) | 待确认同册目标 | — |
-| 能量子 | energy quantum | [第 125 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=130) | 待确认同册目标 | — |
-| 欧姆定律 | Ohm’s law | [第 84 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=89) | 待确认同册目标 | — |
-| 普朗克常量 | Planck constant | [第 125 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=130) | 待确认同册目标 | — |
-| 元电荷 | elementary charge | [第 5 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=10) | 待确认同册目标 | — |
-| 正电荷 | positive charge | [第 2 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=7) | 用已知电荷和排斥区分静电证据 | 基础＋迁移 |
-| 自由电子 | free electron | [第 3 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=8) | 待确认同册目标 | — |
+| 安培定则 | Ampère rule | [第 106 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=111) | 从同一观察面用右手判断直线电流的磁场 | [基础](#b3-q-8dd4d1e79) · [迁移](#b3-q-ce6394ae9) |
+| 比荷 | specific charge | [第 5 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=10) | 以相同电荷量比较带电粒子的比荷大小 | [基础](#b3-q-7ec42a0e9) · [迁移](#b3-q-a5c38e8bd) |
+| 闭合电路 | closed circuit | [第 83 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=88) | 沿完整回路辨认内外电路和维持电流的作用 | [基础](#b3-q-006e11b5e) · [迁移](#b3-q-7a83db682) |
+| 磁场 | magnetic field | [第 105 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=110) | 识别磁体和电流间相互作用的中介 | [基础](#b3-q-53817123f) · [迁移](#b3-q-885f057ba) |
+| 磁感线 | magnetic induction line | [第 106 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=111) | 用多点小磁针读局部磁场方向并检验磁感线示意 | [基础](#b3-q-3fc11249e) · [迁移](#b3-q-b759a3279) |
+| 磁感应强度 | magnetic induction | [第 110 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=115) | 用垂直载流导线的受力比较磁感应强度 | [基础](#b3-q-4f14231e2) · [迁移](#b3-q-a32d17bf2) |
+| 磁通量 | magnetic flux | [第 111 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=116) | 用垂直投影面积计算匀强磁场的磁通 | [基础](#b3-q-79333d6aa) · [迁移](#b3-q-9fbebc3d6) |
+| 等势面 | equipotential surface | [第 33 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=38) | 由等势面判断电场方向和沿面移动时的功 | [基础](#b3-q-bc7de0bb8) · [迁移](#b3-q-476eeb3ab) |
+| 点电荷 | point charge | [第 7 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=12) | 按尺寸、间距和电荷分布判断点电荷近似 | [基础](#b3-q-0a3a2bb2f) · [迁移](#b3-q-1eaa5cd27) |
+| 电场 | electric field | [第 11 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=16) | 用静止源电荷产生的电场解释相隔电荷间的力 | [基础](#b3-q-5191743fd) · [迁移](#b3-q-65b6dcaaa) |
+| 电场强度 | electric field strength | [第 13 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=18) | 用正试探电荷约定电场方向 | [基础](#b3-q-7c7d7ef23) · [迁移](#b3-q-aaa3394d9) |
+| 电场线 | electric field line | [第 14 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=19) | 从点电荷场强图判断电场线箭头应朝哪边 | [基础](#b3-q-ec30d437d) · [迁移](#b3-q-23902bee1) |
+| 电磁波 | electromagnetic wave | [第 120 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=125) | 用有源、无源和隔离对照检验电磁波能量或信号的传递 | [基础](#b3-q-725f06674) · [迁移](#b3-q-1fe20dd5b) |
+| 电磁场 | electromagnetic field | [第 119 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=124) | 区分变化磁场产生的电场和导体中可测的电流 | [基础](#b3-q-c68c014da) · [迁移](#b3-q-7e7b64ba9) |
+| 电磁感应 | electromagnetic induction | [第 115 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=120) | 用磁通变化解释感应电流 | [基础](#b3-q-50bb4fe08) · [迁移](#b3-q-26831965e) |
+| 电动势 | electromotive force | [第 84 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=89) | 用每库仑电荷获得的能量比较电源电动势 | [基础](#b3-q-b89252e2e) · [迁移](#b3-q-9bc0950b3) |
+| 电功率 | electric power | [第 80 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=85) | 按完成电功的时间比较电功率 | [基础](#b3-q-5c801ea25) · [迁移](#b3-q-fd7c228ff) |
+| 电荷 | electric charge | [第 2 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=7) | 用已知电荷和排斥区分静电证据 | [基础](#b3-q-78e83fc64) · [迁移](#b3-q-764447152) |
+| 电荷量 | electric quantity | [第 2 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=7) | 记录摩擦带电物体的电性与电荷量 | [基础](#b3-q-36dcb371f) · [迁移](#b3-q-cfde450b5) |
+| 电荷守恒定律 | law of conservation of charge | [第 4 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=9) | 用电子转移解释两物体起电并核对电荷总量 | [基础](#b3-q-97dd9c414) · [迁移](#b3-q-1451587af) |
+| 电流 | electric current | [第 54 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=59) | 从一个横截面的净电荷记录求平均电流 | [基础](#b3-q-b3384681b) · [迁移](#b3-q-b7fd813cc) |
+| 电容 | capacitance | [第 40 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=45) | 用电荷量—端电压关系区分电容与储存电荷 | [基础](#b3-q-4bf5a8cad) · [迁移](#b3-q-c07f714b9) |
+| 电容器 | capacitor | [第 38 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=43) | 识别相互绝缘的极板并判断电容器何时放电 | [基础](#b3-q-d26df7bbc) · [迁移](#b3-q-7013bd658) |
+| 电势 | electric potential | [第 29 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=34) | 区分同一点的电势和不同试探电荷的电势能 | [基础](#b3-q-689b0aff6) · [迁移](#b3-q-c4bd8a949) |
+| 电势差 | electric potential difference | [第 31 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=36) | 按端点顺序和共同参考核对有向电势差 | [基础](#b3-q-42368bccd) · [迁移](#b3-q-c6afb82f6) |
+| 电势能 | electric potential energy | [第 28 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=33) | 用电荷符号和共同零点区分电势与电势能 | [基础](#b3-q-689b0aff6) · [迁移](#b3-q-c4bd8a949) |
+| 电压 | voltage | [第 31 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=36) | 按端点顺序和共同参考核对有向电势差 | [基础](#b3-q-42368bccd) · [迁移](#b3-q-c6afb82f6) |
+| 电源 | power source | [第 54 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=59) | 解释电源怎样使电荷持续流动 | [基础](#b3-q-94dab482f) · [迁移](#b3-q-bd72705f1) |
+| 电阻 | resistance | [第 57 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=62) | 从伏安图的轴和单位比较导体电阻 | [基础](#b3-q-674301330) · [迁移](#b3-q-fff181e5c) |
+| 电阻率 | resistivity | [第 59 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=64) | 用电阻率定量计算材料和几何同时改变时的电阻 | [基础](#b3-q-11e73893b) · [迁移](#b3-q-f156973e0) |
+| 负电荷 | negative charge | [第 2 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=7) | 用已知电荷和排斥区分静电证据 | [基础](#b3-q-78e83fc64) · [迁移](#b3-q-764447152) |
+| 感应电流 | induction current | [第 115 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=120) | 用磁通变化解释感应电流 | [基础](#b3-q-50bb4fe08) · [迁移](#b3-q-26831965e) |
+| 光子 | photon | [第 126 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=131) | 按频率比较单个光子的能量并区分光束总功率 | [基础](#b3-q-e1aa7a22e) · [迁移](#b3-q-608dadc0a) |
+| 恒定电场 | steady electric field | [第 54 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=59) | 从连续观测区分恒定电场和恒定电流 | [基础](#b3-q-1245b30e1) · [迁移](#b3-q-f39aa69fc) |
+| 恒定电流 | steady current | [第 54 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=59) | 从连续观测区分恒定电场和恒定电流 | [基础](#b3-q-1245b30e1) · [迁移](#b3-q-f39aa69fc) |
+| 焦耳定律 | Joule’s law | [第 80 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=85) | 用 I²Rt 及相同观察条件比较电热 | [基础](#b3-q-a701ee69c) · [迁移](#b3-q-5deaee0cf) |
+| 静电场 | electrostatic field | [第 11 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=16) | 用静止源电荷产生的电场解释相隔电荷间的力 | [基础](#b3-q-5191743fd) · [迁移](#b3-q-65b6dcaaa) |
+| 静电感应 | electrostatic induction | [第 4 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=9) | 用接地通路和断开顺序判断感应后是否留下净电荷 | [基础](#b3-q-847078fda) · [迁移](#b3-q-2168ec6e4) |
+| 静电力 | electrostatic force | [第 6 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=11) | 用库仑定律判断点电荷间的力 | [基础](#b3-q-87cab2778) · [迁移](#b3-q-27500d953) |
+| 静电平衡 | electrostatic equilibrium | [第 18 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=23) | 用内部合电场为零检验金属是否达到静电平衡 | [基础](#b3-q-12904276e) · [迁移](#b3-q-bffe22871) |
+| 库仑定律 | Coulomb’s law | [第 6 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=11) | 用库仑定律判断点电荷间的力 | [基础](#b3-q-87cab2778) · [迁移](#b3-q-27500d953) |
+| 离子 | ion | [第 3 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=8) | 区分金属中能穿行的电子和在原位附近振动的正离子 | [基础](#b3-q-1da3cec76) · [迁移](#b3-q-adfd906d9) |
+| 摩擦起电 | electrification by friction | [第 2 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=7) | 记录摩擦带电物体的电性与电荷量 | [基础](#b3-q-36dcb371f) · [迁移](#b3-q-cfde450b5) |
+| 能级 | energy level | [第 126 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=131) | 用固定谱线频率与亮度变化区分能级跃迁和总强度 | [基础](#b3-q-93d09c7b9) · [迁移](#b3-q-f5a6714ed) |
+| 能量守恒定律 | law of energy conservation | [第 93 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=98) | 用能量守恒和转化的方向性解释日常现象 | [基础](#b3-q-eb96bae64) · [迁移](#b3-q-5dd669c85) |
+| 能量子 | energy quantum | [第 125 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=130) | 用频率和普朗克常量判断能量子的大小和整数份数 | [基础](#b3-q-28714898e) · [迁移](#b3-q-b3764e603) |
+| 欧姆定律 | Ohm’s law | [第 84 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=89) | 在外部定值电阻上核对部分电路欧姆定律 | [基础](#b3-q-c81f63c97) · [迁移](#b3-q-6f4425e30) |
+| 普朗克常量 | Planck constant | [第 125 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=130) | 用频率和普朗克常量判断能量子的大小和整数份数 | [基础](#b3-q-28714898e) · [迁移](#b3-q-b3764e603) |
+| 元电荷 | elementary charge | [第 5 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=10) | 用元电荷的整数倍判断带电体的净电荷 | [基础](#b3-q-8af5fab2f) · [迁移](#b3-q-4b1137a75) |
+| 正电荷 | positive charge | [第 2 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=7) | 用已知电荷和排斥区分静电证据 | [基础](#b3-q-78e83fc64) · [迁移](#b3-q-764447152) |
+| 自由电子 | free electron | [第 3 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=8) | 区分金属中能穿行的电子和在原位附近振动的正离子 | [基础](#b3-q-1da3cec76) · [迁移](#b3-q-adfd906d9) |
+
+### 必修第三册题目
+
+以下 80 道题按正文首见页排序。展开题目可查看答案、解析和题号。
+
+<a id="b3-q-78e83fc64"></a>
+<details>
+<summary>第 2 页 · 基础 · 已知甲球带正电，与固定的乙球靠近时，轻悬甲明显后退。已排除风和碰撞。乙最可能怎样？</summary>
+
+<p>A. 带负电<br>B. 必不带任何净电荷<br>C. 带正电</p>
+<p>答案 C。已知甲为正，排斥支持乙也为正。</p>
+<p>题号 <code>physics.infer-static-charge-from-repulsion-with-a-known-test-object.q1</code></p>
+</details>
+
+<a id="b3-q-36dcb371f"></a>
+<details>
+<summary>第 2 页 · 基础 · 学生用摩擦过的两根棒做静电观察，已知甲带正电、乙带负电，两者所带电荷量的大小都是2 nC。应怎样记入表格？</summary>
+
+<p>A. 甲＋2 nC，乙－2 nC<br>B. 甲－2 nC，乙＋2 nC<br>C. 甲乙都记＋2 nC，正负与电性无关</p>
+<p>答案 A。两棒的电荷量大小相等，电性相反，甲取正值，乙取负值。</p>
+<p>题号 <code>physics.record-electric-charge-with-a-sign-unit-and-an-integer-count-of-elementary-charges.index-b3-2-58834-basic</code></p>
+</details>
+
+<a id="b3-q-764447152"></a>
+<details>
+<summary>第 2 页 · 迁移 · 用参考物检验三个小球，其中一只呈排斥，另两只都吸引。最稳妥的结论是什么？</summary>
+
+<p>A. 吸引的两只一定同号且和参考物异号<br>B. 排斥者与参考物同号，另两只仅凭吸引无法确定<br>C. 没有得到任何电荷的方向证据</p>
+<p>答案 B。已知参考物电性时，排斥能辨认同号。吸引也可能来自总体中性对象。</p>
+<p>题号 <code>physics.infer-static-charge-from-repulsion-with-a-known-test-object.q3</code></p>
+</details>
+
+<a id="b3-q-cfde450b5"></a>
+<details>
+<summary>第 2 页 · 迁移 · 同学的记录写着“摩擦后甲棒－3 nC，乙棒＋1 nC；乙棒带的电荷量大小更大”。应怎样改最后一句？</summary>
+
+<p>A. 甲棒所带电荷量的大小是乙棒的3倍，二者电性相反<br>B. 甲棒带正电，乙棒带负电，大小判断正确<br>C. 两棒都经过摩擦，所以都只能带同种电荷</p>
+<p>答案 A。甲带负电、乙带正电；电荷量大小分别为3 nC和1 nC。</p>
+<p>题号 <code>physics.record-electric-charge-with-a-sign-unit-and-an-integer-count-of-elementary-charges.index-b3-2-58834-transfer</code></p>
+</details>
+
+<a id="b3-q-1da3cec76"></a>
+<details>
+<summary>第 3 页 · 基础 · 给一段固态金属的微观图配标签，能在许多原子位置之间穿行的粒子是哪一种？</summary>
+
+<p>A. 排列成晶格的全部正离子<br>B. 围绕原子核运动的质子<br>C. 脱离原子束缚的自由电子</p>
+<p>答案 C。自由电子可在金属中移动，金属正离子在各自的平衡位置附近振动。</p>
+<p>题号 <code>physics.distinguish-mobile-electrons-from-positive-ions-in-a-solid-metal.index-b3-3-265c3-basic</code></p>
+</details>
+
+<a id="b3-q-adfd906d9"></a>
+<details>
+<summary>第 3 页 · 迁移 · 动画甲让正离子在平衡位置附近振动、电子可沿金属移动。动画乙让整排正离子持续走向导线一端来输运电荷。哪项修改符合固态金属模型？</summary>
+
+<p>A. 保留乙，让所有自由电子固定在同一金属离子上<br>B. 把两幅图的正离子都改为沿金属长距离运动<br>C. 保留甲，把乙中跨越多个晶格位置的载流粒子改为自由电子</p>
+<p>答案 C。在这一金属模型里，导电需要能自由移动的电荷。长距离输运来自自由电子，正离子只在平衡位置附近振动。</p>
+<p>题号 <code>physics.distinguish-mobile-electrons-from-positive-ions-in-a-solid-metal.index-b3-3-265c3-transfer</code></p>
+</details>
+
+<a id="b3-q-847078fda"></a>
+<details>
+<summary>第 4 页 · 基础 · 负电物靠近中性金属球，金属球没有接触其他物体。球远侧电子增多后，整球净电荷怎样？</summary>
+
+<p>A. 成为负电，因为一侧电子增多<br>B. 成为正电，因为电子会自行离开孤立球<br>C. 保持为零，靠近负电物的一侧电子减少</p>
+<p>答案 C。导体内电子重排，远侧增加的电子对应近侧减少，孤立球的总电荷不变。</p>
+<p>题号 <code>physics.distinguish-charge-separation-by-induction-from-net-charging-through-ground.q1</code></p>
+</details>
+
+<a id="b3-q-97dd9c414"></a>
+<details>
+<summary>第 4 页 · 基础 · 两块原本中性的绝缘样品在隔离条件下摩擦，甲取得一批电子。乙的净电荷怎样变化？</summary>
+
+<p>A. 也向负方向变化，甲乙总净电荷变负<br>B. 向正方向变化，甲乙总净电荷仍为零<br>C. 保持为零，因为原子核没有从乙迁走</p>
+<p>答案 B。乙失去带负电的电子而呈净正电。电子只在两样品之间转移，总电荷不变。</p>
+<p>题号 <code>physics.track-electron-transfer-and-conserved-charge-across-an-isolated-pair.q1</code></p>
+</details>
+
+<a id="b3-q-2168ec6e4"></a>
+<details>
+<summary>第 4 页 · 迁移 · 中性金属板受旁边带电件影响发生极化。把旁边带电件移远，金属板从头到尾保持孤立。应怎样复查末态？</summary>
+
+<p>A. 用净电荷测量检查近似为零，再观察原来的不均匀分布减弱<br>B. 只测原先近侧并把局部读数当总电荷<br>C. 把金属板拆成两块且不记录拆开的时刻</p>
+<p>答案 A。移走外场后，孤立金属板不保留通过接地获得的额外电荷。原来的极化分布随外场消失。</p>
+<p>题号 <code>physics.distinguish-charge-separation-by-induction-from-net-charging-through-ground.q3</code></p>
+</details>
+
+<a id="b3-q-1451587af"></a>
+<details>
+<summary>第 4 页 · 迁移 · 实验测得摩擦后两件样品净电荷相加偏离起始值，且一件一直夹在接地支架上。首要补查什么？</summary>
+
+<p>A. 据此判定摩擦能创造净电荷<br>B. 要求两个样品分开后的电荷各自与起始值相等<br>C. 核对电荷是否经支架与外界交换</p>
+<p>答案 C。仅取两个样品时，接地通路使系统可能交换电子。应先检查该通路和测量误差。</p>
+<p>题号 <code>physics.track-electron-transfer-and-conserved-charge-across-an-isolated-pair.q3</code></p>
+</details>
+
+<a id="b3-q-7ec42a0e9"></a>
+<details>
+<summary>第 5 页 · 基础 · 表中已给元电荷大小e和电子质量m。按本册的大小约定，哪一栏应填作电子比荷？</summary>
+
+<p>A. e/m，单位C/kg<br>B. e，单位C<br>C. m/e，单位kg/C</p>
+<p>答案 A。电子带电量的大小是e，除以电子质量后才得到比荷的大小。</p>
+<p>题号 <code>physics.distinguish-elementary-charge-from-the-electron-charge-to-mass-ratio.index-b3-5-1d769-basic</code></p>
+</details>
+
+<a id="b3-q-8af5fab2f"></a>
+<details>
+<summary>第 5 页 · 基础 · 把元电荷的大小记为正数e，一颗最初中性的微粒得到3个电子，微粒的净电荷是多少？</summary>
+
+<p>A. －3e<br>B. ＋3e<br>C. －e/3</p>
+<p>答案 A。每个电子带负电，电荷量为－e，三个电子总共贡献－3e。</p>
+<p>题号 <code>physics.record-electric-charge-with-a-sign-unit-and-an-integer-count-of-elementary-charges.index-b3-5-ebb5d-basic</code></p>
+</details>
+
+<a id="b3-q-a5c38e8bd"></a>
+<details>
+<summary>第 5 页 · 迁移 · 在一个粒子模型中，甲和乙都带一个元电荷大小的电荷。乙的质量是甲的4倍，电性与甲相反。只比较比荷的大小，乙是甲的多少？</summary>
+
+<p>A. 四分之一<br>B. 4倍<br>C. 两者相同</p>
+<p>答案 A。两者电荷量的绝对值相等，乙质量为甲的4倍，所以其比荷的大小是甲的四分之一。</p>
+<p>题号 <code>physics.distinguish-elementary-charge-from-the-electron-charge-to-mass-ratio.index-b3-5-1d769-transfer</code></p>
+</details>
+
+<a id="b3-q-4b1137a75"></a>
+<details>
+<summary>第 5 页 · 迁移 · 两颗最初中性的油滴分开带电。仪器报告甲为＋4e、乙为－2.5e，已知模型只允许转移完整电子。哪条记录需要复核？</summary>
+
+<p>A. 乙，因为2.5不是整数；甲可由失去4个电子形成<br>B. 甲，因为失去电子会使油滴带负电<br>C. 两条都可直接接受，油滴的净电荷可连续取任意值</p>
+<p>答案 A。甲的电荷量大小相当于4个元电荷。乙需要转移非整数个电子，不符合模型。</p>
+<p>题号 <code>physics.record-electric-charge-with-a-sign-unit-and-an-integer-count-of-elementary-charges.index-b3-5-ebb5d-transfer</code></p>
+</details>
+
+<a id="b3-q-87cab2778"></a>
+<details>
+<summary>第 6 页 · 基础 · 两个可视为点电荷的小球同在一条水平线上，左球带负电，右球带正电。左球所受静电力向哪里？</summary>
+
+<p>A. 沿连线向左<br>B. 沿连线向右<br>C. 垂直连线向上</p>
+<p>答案 B。异号电荷相吸，左球所受力指向右球。</p>
+<p>题号 <code>physics.coulomb-force-sign-distance.q1</code></p>
+</details>
+
+<a id="b3-q-27500d953"></a>
+<details>
+<summary>第 6 页 · 迁移 · 两个点电荷的电荷量不变，在固定间距时静电力大小为 48 毫牛。把间距增大至原来两倍，力的大小是多少？</summary>
+
+<p>答案 12.0 mN。间距平方乘 4，所以力的大小为 48÷4＝12 毫牛。</p>
+<p>题号 <code>physics.coulomb-force-sign-distance.q2</code></p>
+</details>
+
+<a id="b3-q-0a3a2bb2f"></a>
+<details>
+<summary>第 7 页 · 基础 · 两不规则带电件的最大尺寸约为 1 mm，间隔约 1 m，且总电荷都明显不为零。只估相互作用数量级时先选哪个模型？</summary>
+
+<p>A. 用总电荷近似为两个点源<br>B. 把每个物体视为跨越 1 m 的无限大平面<br>C. 因为形状不规则就必定不存在电力</p>
+<p>答案 A。间隔远大于尺寸且目标是数量级，点源模型可以先用，误差仍可按需求核对。</p>
+<p>题号 <code>physics.judge-when-the-point-charge-idealization-breaks-for-extended-conductors.q1</code></p>
+</details>
+
+<a id="b3-q-1eaa5cd27"></a>
+<details>
+<summary>第 7 页 · 迁移 · 中性导体靠近带电微粒出现吸引。将导体总电荷零直接代入点电荷公式得到零力。该比较提示什么？</summary>
+
+<p>A. 能被吸引就证明导体整体带与微粒相同的电荷<br>B. 中性总量一项不足以描述非均匀电场下的极化作用<br>C. 要把导体几何中心假定为带无限电荷的点</p>
+<p>答案 B。诱导出的两种符号电荷受到的力大小可不同。整体中性和合力非零可以同时成立。</p>
+<p>题号 <code>physics.judge-when-the-point-charge-idealization-breaks-for-extended-conductors.q3</code></p>
+</details>
+
+<a id="b3-q-5191743fd"></a>
+<details>
+<summary>第 11 页 · 基础 · 两带电小球保持静止且互不接触。按场的观点，甲是怎样对乙产生电力的？</summary>
+
+<p>A. 甲在周围产生静电场，放在其中的乙受到电场力<br>B. 只有甲乙直接接触后才可能传递电力<br>C. 静电场只存在于乙球的内部</p>
+<p>答案 A。静止的甲在周围产生电场，乙处在这一静电场中而受到力。</p>
+<p>题号 <code>physics.infer-electric-and-magnetic-fields-from-forces-between-separated-objects.index-b3-11-45901-basic</code></p>
+</details>
+
+<a id="b3-q-65b6dcaaa"></a>
+<details>
+<summary>第 11 页 · 迁移 · 甲球的电荷量和位置固定。先用很小的带电乙球探测甲周围一点，再把乙移远。对这个点还能怎样描述？</summary>
+
+<p>A. 乙一移走，甲就不能在该点产生电场<br>B. 甲仍固定，所以乙无论放在哪里都不可能受力<br>C. 甲仍产生静电场，移走乙只使此处失去原来的探测对象</p>
+<p>答案 C。场来自甲，乙的受力用于显示场的作用。移走乙不会消除固定源电荷甲产生的场。</p>
+<p>题号 <code>physics.infer-electric-and-magnetic-fields-from-forces-between-separated-objects.index-b3-11-45901-transfer</code></p>
+</details>
+
+<a id="b3-q-7c7d7ef23"></a>
+<details>
+<summary>第 13 页 · 基础 · 一粒负试探电荷在某处受到向东的电场力。该处电场方向怎样？</summary>
+
+<p>A. 向西<br>B. 向东<br>C. 仅因电荷为负就无法判断</p>
+<p>答案 A。负电荷受力与电场方向相反，所以电场向西。</p>
+<p>题号 <code>physics.electric-field-test-charge.q1</code></p>
+</details>
+
+<a id="b3-q-aaa3394d9"></a>
+<details>
+<summary>第 13 页 · 迁移 · 电荷量为 2 微库的正试探电荷在某点受 6 毫牛电场力。该点场强大小是多少牛每库？</summary>
+
+<p>答案 3000.0 N/C。6×10⁻³ 除以 2×10⁻⁶，得到 3000 牛每库。</p>
+<p>题号 <code>physics.electric-field-test-charge.q2</code></p>
+</details>
+
+<a id="b3-q-ec30d437d"></a>
+<details>
+<summary>第 14 页 · 基础 · 给孤立正点电荷的场画径向示意箭头。在电荷右边的一点，箭头应该怎样画？</summary>
+
+<p>A. 沿半径向左，指向正电荷<br>B. 竖直向上，与半径垂直<br>C. 沿半径向右，背离正电荷</p>
+<p>答案 C。正点电荷的电场在各处沿径向向外。其右侧的场强向右，示意箭头也向右。</p>
+<p>题号 <code>physics.read-field-line-tangents-density-and-uniqueness-within-a-model.index-b3-14-41ca8-basic</code></p>
+</details>
+
+<a id="b3-q-23902bee1"></a>
+<details>
+<summary>第 14 页 · 迁移 · 展示板原来画的是孤立正点电荷的电场，现在将源电荷换成等量负点电荷，其他条件不变。应如何修改各径向箭头？</summary>
+
+<p>A. 只反转图右侧的箭头，左侧保持原样<br>B. 保留方向，把所有箭头改成环绕电荷的圆<br>C. 把各箭头反向，让它们由四周指向负点电荷</p>
+<p>答案 C。负点电荷的场强沿径向指向电荷，原有向外箭头需要在每个位置反向。</p>
+<p>题号 <code>physics.read-field-line-tangents-density-and-uniqueness-within-a-model.index-b3-14-41ca8-transfer</code></p>
+</details>
+
+<a id="b3-q-12904276e"></a>
+<details>
+<summary>第 18 页 · 基础 · 静电平衡的一块无空腔金属内部若有持续非零电场，将出现什么矛盾？</summary>
+
+<p>A. 金属原子核会立即全部离开<br>B. 自由电子仍会受到驱动，系统就未达静电平衡<br>C. 导体中的电荷不能响应电场，反而不矛盾</p>
+<p>答案 B。可自由移动的电荷仍受电场力，持续非零场与静电平衡不一致。</p>
+<p>题号 <code>physics.explain-electrostatic-shielding-by-conductor-equilibrium-and-cavity-conditions.q1</code></p>
+</details>
+
+<a id="b3-q-bffe22871"></a>
+<details>
+<summary>第 18 页 · 迁移 · 一块实心金属置于静电场中。在金属内部的P点，外部固定电荷单独产生6 N/C、方向向东的电场。金属已达静电平衡，重新分布的电荷在P点贡献怎样的场？</summary>
+
+<p>A. 零，因为外加场已自动消失<br>B. 6 N/C，向东<br>C. 6 N/C，向西</p>
+<p>答案 C。平衡时金属内部合场为零。要抵消仍然存在的外加场，感应电荷的场须等大、反向。</p>
+<p>题号 <code>physics.explain-electrostatic-shielding-by-conductor-equilibrium-and-cavity-conditions.index-b3-18-5331c-transfer</code></p>
+</details>
+
+<a id="b3-q-689b0aff6"></a>
+<details>
+<summary>第 28、29 页 · 基础 · 同一点的电势为 +8 V，先放少量正电，再换同量负电且都不改变场。哪项保持一样？</summary>
+
+<p>A. 该点电势保持 +8 V<br>B. 两个粒子的电势能都为正<br>C. 两个粒子电势能相同，因为电势相同</p>
+<p>答案 A。电势由外场及零点决定。等量异号电荷在此点的势能形式上互为相反数。</p>
+<p>题号 <code>physics.compare-electric-potential-and-potential-energy-for-opposite-charges-and-reference-zero.q1</code></p>
+</details>
+
+<a id="b3-q-c4bd8a949"></a>
+<details>
+<summary>第 28、29 页 · 迁移 · 分析者把所有电势读数统一减去 12 V。用同一正试探电荷比较两点，哪项会保持？</summary>
+
+<p>A. 每点的电势读数<br>B. 由这两点求得的势能差<br>C. 每点势能的数值</p>
+<p>答案 B。前后两点的电势同时平移，相减抵消同一常数，电势能改变量不变。</p>
+<p>题号 <code>physics.compare-electric-potential-and-potential-energy-for-opposite-charges-and-reference-zero.q3</code></p>
+</details>
+
+<a id="b3-q-42368bccd"></a>
+<details>
+<summary>第 31 页 · 基础 · 同一记录中 φ_A＝8 V，φ_B＝2 V。若把注明的 U_AB 换成 U_BA，应写成什么？</summary>
+
+<p>A. +6 V<br>B. −6 V<br>C. +10 V</p>
+<p>答案 B。U_BA＝φ_B−φ_A＝2−8＝−6 V。</p>
+<p>题号 <code>physics.switch-potential-difference-order-and-check-shared-reference-in-data.q1</code></p>
+</details>
+
+<a id="b3-q-c6afb82f6"></a>
+<details>
+<summary>第 31 页 · 迁移 · A 在以外壳作零点的记录中为 5 V，B 在以电源负端作零点的另一记录中为 3 V。怎样得到 A 相对 B 的电势差？</summary>
+
+<p>A. 直接作 5−3，两个单位都相同即可<br>B. 两读数相加总正确<br>C. 先找两套参考点的差，再把两读数换到共同参考</p>
+<p>答案 C。必须知道两参考的相对电势并校核工况一致，否则不同的未知偏移量不能抵消。</p>
+<p>题号 <code>physics.switch-potential-difference-order-and-check-shared-reference-in-data.q3</code></p>
+</details>
+
+<a id="b3-q-bc7de0bb8"></a>
+<details>
+<summary>第 33 页 · 基础 · 三条竖直等势线由左向右依次为 12 V、8 V、4 V，局部图面反映全部场方向。电场向哪侧？</summary>
+
+<p>A. 从左向右，垂直于等势线<br>B. 从右向左，垂直于等势线<br>C. 沿中间等势线竖直向上</p>
+<p>答案 A。标值从左向右减小，电场沿水平法向指向低电势。</p>
+<p>题号 <code>physics.infer-field-direction-and-relative-strength-from-spaced-equipotential-contours.q1</code></p>
+</details>
+
+<a id="b3-q-476eeb3ab"></a>
+<details>
+<summary>第 33 页 · 迁移 · 沿一条弯曲等势线移动正小电荷，忽略其他力，只问电场力在该段的总功。其功如何？</summary>
+
+<p>A. 为零，因为两端电势相同且沿线切向无场分量<br>B. 大于零，因为走过了非零路程<br>C. 一定小于零，因为曲线上电场箭头弯曲</p>
+<p>答案 A。等势线上切向电势变化为零，静电力沿这段的功为零。</p>
+<p>题号 <code>physics.infer-field-direction-and-relative-strength-from-spaced-equipotential-contours.q4</code></p>
+</details>
+
+<a id="b3-q-d26df7bbc"></a>
+<details>
+<summary>第 38 页 · 基础 · 展台用低压电源给电容器充电，随后完全移开电源，再将电容器接到小灯上。小灯短时发光。这段时间输入小灯的电能来自哪里？</summary>
+
+<p>A. 空气在两极板间持续产生的净电荷<br>B. 先前充电时储存在电容器电场中的能量<br>C. 小灯在电源移开后自行生成的电能</p>
+<p>答案 B。充电时电源向电容器提供能量，放电时电容器通过外电路向灯供能。因此电源被移开后仍可短时发光。</p>
+<p>题号 <code>physics.choose-a-capacitor-for-a-brief-discharge-from-a-stored-charge.q1</code></p>
+</details>
+
+<a id="b3-q-7013bd658"></a>
+<details>
+<summary>第 38 页 · 迁移 · 两组模型都用相距很近的金属板。甲的两板用绝缘片隔开，乙另用一根金属线直接连通两板。都已断开电源，哪组能作为保留两板异号电荷的平行板电容器？</summary>
+
+<p>A. 乙；两板相通才符合极板之间的绝缘条件<br>B. 甲；乙的连线给两板电荷提供了中和通路<br>C. 两组都可以，只要板间距离足够近</p>
+<p>答案 B。甲的极板彼此绝缘。乙的极板直接相连，不能持续保持原来的板间电压和等量异号电荷。</p>
+<p>题号 <code>physics.choose-a-capacitor-for-a-brief-discharge-from-a-stored-charge.index-b3-38-ee72d-transfer</code></p>
+</details>
+
+<a id="b3-q-4bf5a8cad"></a>
+<details>
+<summary>第 40 页 · 基础 · 理想线性电容器加 5 V 时，一块板的电荷大小为 30 μC。电容多少微法？</summary>
+
+<p>答案 6 微法。C＝30 μC÷5 V＝6 μF。</p>
+<p>题号 <code>physics.separate-capacitance-from-stored-charge-when-interpreting-q-u-data.q1</code></p>
+</details>
+
+<a id="b3-q-c07f714b9"></a>
+<details>
+<summary>第 40 页 · 迁移 · 两板测得 +9 μC 和 −9 μC，端电压大小 3 V。求电容时该用哪个分子？</summary>
+
+<p>A. 0 μC<br>B. 18 μC<br>C. 9 μC</p>
+<p>答案 C。用其中任一板的绝对电荷量。两板总和为零不是公式里的 Q。</p>
+<p>题号 <code>physics.separate-capacitance-from-stored-charge-when-interpreting-q-u-data.q3</code></p>
+</details>
+
+<a id="b3-q-b3384681b"></a>
+<details>
+<summary>第 54 页 · 基础 · 同一截面的累计净电荷从第 2 秒的 3 C 增到第 6 秒的 5 C。这段平均电流多少安？</summary>
+
+<p>答案 0.5 安。(5−3)÷(6−2)＝0.5 A。</p>
+<p>题号 <code>physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window.q1</code></p>
+</details>
+
+<a id="b3-q-1245b30e1"></a>
+<details>
+<summary>第 54 页 · 基础 · 某稳定工作的直流导线模型中，同一位置的电场在各时刻相同。这个事实是否要求所有自由电子都静止？</summary>
+
+<p>A. 不要求，电荷流走后可由其他电荷补充，宏观分布仍然稳定<br>B. 要求，出现任何电子运动都一定改变该处的宏观电场<br>C. 要求，因为有电场的地方不能同时有电流</p>
+<p>答案 A。宏观电荷分布稳定可以维持不随时间改变的电场，自由电子仍可定向移动。</p>
+<p>题号 <code>physics.distinguish-steady-charge-distribution-from-carrier-motion-in-a-dc-circuit.index-b3-54-0180e-basic</code></p>
+</details>
+
+<a id="b3-q-94dab482f"></a>
+<details>
+<summary>第 54 页 · 基础 · 两个原来分别带正、负电荷的导体用细导线相连。要让电荷持续沿导线流动，电源在模型中起什么作用？</summary>
+
+<p>A. 把两端变为同一电势，让定向运动自行持续<br>B. 持续搬运电荷，补回两端流走的电荷以维持电势差<br>C. 让导线中所有电子先停止，再一次性移动全部电荷</p>
+<p>答案 B。电源持续分离、补充电荷，维持两端的电势差。只有原先的电荷重新分布时，电流不能长久维持。</p>
+<p>题号 <code>physics.explain-source-maintenance-of-potential-difference-by-energy-conversion.index-b3-54-b72a2-basic</code></p>
+</details>
+
+<a id="b3-q-b7fd813cc"></a>
+<details>
+<summary>第 54 页 · 迁移 · 模拟传感器对同一截面和同一正方向读出前一段净通过 +3 C，后一等长段 −3 C。整段的平均电流如何？</summary>
+
+<p>A. 为正，因为两段通过量大小应无条件相加<br>B. 为零，但每一段平均电流可以非零<br>C. 为负，因为最后一段的方向决定整个窗口</p>
+<p>答案 B。两段有向电荷抵消，整段的有向平均电流为零。</p>
+<p>题号 <code>physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window.q3</code></p>
+</details>
+
+<a id="b3-q-f39aa69fc"></a>
+<details>
+<summary>第 54 页 · 迁移 · 记录器甲在整个观测段报告0.20 A向右；乙每半秒在0.20 A向右和0.20 A向左之间切换。哪段可标作恒定电流？</summary>
+
+<p>A. 只有甲，乙虽大小不变但方向改变<br>B. 两段都可以，因为电流大小始终是0.20 A<br>C. 只有乙，因为两种方向轮换能使电荷分布稳定</p>
+<p>答案 A。甲的电流大小和方向均不变。乙只能说明大小不变，方向变了即不满足定义。</p>
+<p>题号 <code>physics.distinguish-steady-charge-distribution-from-carrier-motion-in-a-dc-circuit.index-b3-54-0180e-transfer</code></p>
+</details>
+
+<a id="b3-q-bd72705f1"></a>
+<details>
+<summary>第 54 页 · 迁移 · 模型甲把带异号电荷的两导体接通后任其重新分布；乙还用一个装置持续把电子从正端搬回负端。哪种现象能区分这两种模型？</summary>
+
+<p>A. 经过最初的过渡后，乙仍可维持电势差和电流，甲的电流会衰减<br>B. 只要接通瞬间有电流，两者都能一直保持它<br>C. 乙不断搬运电子，导线中的电荷就必定越积越多</p>
+<p>答案 A。乙不断补给两端，可以保持电荷分布和导线中的电流。甲最终趋于电势平衡。</p>
+<p>题号 <code>physics.explain-source-maintenance-of-potential-difference-by-energy-conversion.index-b3-54-b72a2-transfer</code></p>
+</details>
+
+<a id="b3-q-674301330"></a>
+<details>
+<summary>第 57 页 · 基础 · I 为纵轴、U 为横轴，某元件在测量区间是一条过原点的直线。直线斜率的物理意义是什么？</summary>
+
+<p>A. 电阻本身<br>B. 电阻的倒数<br>C. 电源内阻与元件电阻总和</p>
+<p>答案 B。I＝(1/R)U，以 I 为纵轴时斜率是 1/R。</p>
+<p>题号 <code>physics.read-a-current-voltage-curve-with-explicit-axes-to-separate-operating-resistance-and-linearity.q1</code></p>
+</details>
+
+<a id="b3-q-fff181e5c"></a>
+<details>
+<summary>第 57 页 · 迁移 · 一张伏安图的电压单位标为 V、电流标为 mA，某工作点读到 U＝2 V 和 I＝200 mA。哪项计算正确？</summary>
+
+<p>A. 电阻为 0.01 Ω，不必统一电流单位<br>B. 电阻为 10 Ω，先把电流换成 0.2 A<br>C. 电阻为 100 Ω，量纲全由横轴决定</p>
+<p>答案 B。2 V÷0.2 A＝10 Ω。图轴前缀会改变坐标表面上的数值比。</p>
+<p>题号 <code>physics.read-a-current-voltage-curve-with-explicit-axes-to-separate-operating-resistance-and-linearity.q4</code></p>
+</details>
+
+<a id="b3-q-11e73893b"></a>
+<details>
+<summary>第 59 页 · 基础 · 同温、同材料的两均匀圆线，乙长度是甲两倍、直径也两倍。乙的电阻是甲的多少？</summary>
+
+<p>A. 二分之一<br>B. 相同<br>C. 四倍</p>
+<p>答案 A。R＝ρL/S，长度倍率除以面积倍率得到 2÷4＝1/2。</p>
+<p>题号 <code>physics.use-resistivity-to-compare-wire-resistance-while-keeping-temperature-and-geometry-explicit.q1</code></p>
+</details>
+
+<a id="b3-q-f156973e0"></a>
+<details>
+<summary>第 59 页 · 迁移 · 某实验用细丝长 2 m，截面积 1×10⁻⁶ m²，在同一温度测得电阻 0.6 Ω。电阻率以 10⁻⁷ Ω·m 作单位是多少？</summary>
+
+<p>答案 3 10⁻⁷ 欧·米。0.6×10⁻⁶÷2＝3×10⁻⁷ Ω·m。</p>
+<p>题号 <code>physics.use-resistivity-to-compare-wire-resistance-while-keeping-temperature-and-geometry-explicit.q3</code></p>
+</details>
+
+<a id="b3-q-a701ee69c"></a>
+<details>
+<summary>第 80 页 · 基础 · 仿真中电阻 8 Ω、电流 0.5 A 均恒定，经过 12 s。产生多少焦热量？</summary>
+
+<p>答案 24 焦。0.5²×8×12＝24 J。</p>
+<p>题号 <code>physics.compare-resistive-heating-with-current-squared-and-a-controlled-duration.q1</code></p>
+</details>
+
+<a id="b3-q-5c801ea25"></a>
+<details>
+<summary>第 80 页 · 基础 · 一台低压教具工作段的平均功率为 24 W，该段持续 15 分钟。用去了多少瓦时？</summary>
+
+<p>答案 6 瓦时。15 分钟＝0.25 h，24×0.25＝6 Wh。</p>
+<p>题号 <code>physics.electric-energy-power-time.q3</code></p>
+</details>
+
+<a id="b3-q-5deaee0cf"></a>
+<details>
+<summary>第 80 页 · 迁移 · 想检查同电流下电阻值对产热的影响。两只电阻接法怎样更适合隔离电流？</summary>
+
+<p>A. 各接在不同有时调压的电源上直接比较<br>B. 并联就一定流过相同电流，无需检查阻值<br>C. 串联使两只电阻电流相同，并控制时长与散热</p>
+<p>答案 C。串联稳态电流相同。还需统一观察条件，温升、散热等数值才能对照。</p>
+<p>题号 <code>physics.compare-resistive-heating-with-current-squared-and-a-controlled-duration.q3</code></p>
+</details>
+
+<a id="b3-q-fd7c228ff"></a>
+<details>
+<summary>第 80 页 · 迁移 · 两盏灯每次都消耗相同电能。乙每次点亮时间更短。哪盏灯的平均功率更大？</summary>
+
+<p>A. 甲<br>B. 两盏必相同<br>C. 乙</p>
+<p>答案 C。耗电相同，用时越短功率越大。</p>
+<p>题号 <code>physics.electric-energy-power-time.q2</code></p>
+</details>
+
+<a id="b3-q-006e11b5e"></a>
+<details>
+<summary>第 83 页 · 基础 · 低压电池、灯和导线构成一个闭合回路。图区分内电路和外电路时，哪段属于内电路？</summary>
+
+<p>A. 电池内部从一极通向另一极的部分<br>B. 电池外面经过小灯的导线段<br>C. 灯丝与两侧导线组成的整段</p>
+<p>答案 A。用电器和导线属于外电路，电源内部是内电路。</p>
+<p>题号 <code>physics.explain-source-maintenance-of-potential-difference-by-energy-conversion.index-b3-83-6544b-basic</code></p>
+</details>
+
+<a id="b3-q-7a83db682"></a>
+<details>
+<summary>第 83 页 · 迁移 · 按正电荷运动方向追踪一周，课件已经把外电路箭头画成从电池正极经过灯到负极。内电路应怎样补画并说明？</summary>
+
+<p>A. 从正极到负极，由电源内的非静电力搬运<br>B. 从负极到正极，完全由电源内的静电力驱动<br>C. 从负极到正极，由电源内的非静电力搬运</p>
+<p>答案 C。在外电路正电荷沿电场由正极向负极，电源内部由非静电力将正电荷从负极送回正极。</p>
+<p>题号 <code>physics.explain-source-maintenance-of-potential-difference-by-energy-conversion.index-b3-83-6544b-transfer</code></p>
+</details>
+
+<a id="b3-q-c81f63c97"></a>
+<details>
+<summary>第 84 页 · 基础 · 一个 12 欧电阻两端加 6 伏电压，电流是多少？</summary>
+
+<p>答案 0.5 安。6÷12＝0.5 安。</p>
+<p>题号 <code>physics.ohm-test-fixed-resistor.q1</code></p>
+</details>
+
+<a id="b3-q-b89252e2e"></a>
+<details>
+<summary>第 84 页 · 基础 · 电动势虽带“力”字，但哪一种量能用同样单位表示？</summary>
+
+<p>A. 每千克作用的力，也就是牛每千克<br>B. 单位时间通过的电荷，也就是库仑每秒<br>C. 每库仑电荷对应的能量，也就是焦每库仑</p>
+<p>答案 C。电动势量纲是能量除电荷，和电势差同为伏；它不是力。</p>
+<p>题号 <code>physics.relate-electromotive-force-to-energy-per-charge-and-the-loaded-circuit-equation.q1</code></p>
+</details>
+
+<a id="b3-q-6f4425e30"></a>
+<details>
+<summary>第 84 页 · 迁移 · 保持电源电压不变，把固定电阻换成阻值为原来三倍的电阻。电流怎样？</summary>
+
+<p>A. 变为原来的三分之一<br>B. 变为原来的三倍<br>C. 保持不变</p>
+<p>答案 A。电阻变大到三倍，电流变为三分之一。</p>
+<p>题号 <code>physics.ohm-test-fixed-resistor.q2</code></p>
+</details>
+
+<a id="b3-q-9bc0950b3"></a>
+<details>
+<summary>第 84 页 · 迁移 · 在电源甲内部，非静电力移动2 C正电荷做功3 J；在电源乙内部，移动3 C正电荷做功6 J。哪个电源的电动势更大？</summary>
+
+<p>A. 甲，甲为2/3 V，乙为1/2 V<br>B. 两者相等，因为它们都移动正电荷<br>C. 乙，甲为1.5 V，乙为2 V</p>
+<p>答案 C。甲每库仑获得1.5 J，乙每库仑获得2 J。每库仑获得的能量更大，对应的电动势更大。</p>
+<p>题号 <code>physics.relate-electromotive-force-to-energy-per-charge-and-the-loaded-circuit-equation.index-b3-84-37efd-transfer</code></p>
+</details>
+
+<a id="b3-q-eb96bae64"></a>
+<details>
+<summary>第 93 页 · 基础 · 小车通过粗糙面后停止。有人说它一开始的动能在世界中完全消失了。怎样修改这句话？</summary>
+
+<p>A. 只要机械能下降，总能量也必须同量消失<br>B. 把小车、轨道和环境一起看，动能可转化为内能等形式<br>C. 停止证明原来运动没有动能</p>
+<p>答案 B。损失的是该机械运动所表现的能量，能量以其他形式留在相关物体和环境中。</p>
+<p>题号 <code>physics.distinguish-total-energy-conservation-from-the-direction-and-usefulness-of-heat-transfer.q1</code></p>
+</details>
+
+<a id="b3-q-5dd669c85"></a>
+<details>
+<summary>第 93 页 · 迁移 · 把手电筒关掉后，电池剩余能量与已散入环境的热有何区别？</summary>
+
+<p>A. 只有电池还有能量，热能不属于能量<br>B. 能量形式与可用条件不同，剩余储能较易再用于该电路<br>C. 环境中的热能会自然无损重新充满电池</p>
+<p>答案 B。散入环境的内能可计入总量，但不具备相同方式恢复为电池储能的条件。</p>
+<p>题号 <code>physics.distinguish-total-energy-conservation-from-the-direction-and-usefulness-of-heat-transfer.q4</code></p>
+</details>
+
+<a id="b3-q-53817123f"></a>
+<details>
+<summary>第 105 页 · 基础 · 通电导线能使旁边的小磁针偏转，二者互不接触。按场的观点，这一作用通过什么发生？</summary>
+
+<p>A. 磁针和导线之间必须存在的机械连接<br>B. 只能在磁针内部存在的静电场<br>C. 电流在周围产生的磁场</p>
+<p>答案 C。电流周围存在磁场，小磁针放入其中受到磁场的作用，因此发生偏转。</p>
+<p>题号 <code>physics.infer-electric-and-magnetic-fields-from-forces-between-separated-objects.index-b3-105-b5010-basic</code></p>
+</details>
+
+<a id="b3-q-885f057ba"></a>
+<details>
+<summary>第 105 页 · 迁移 · 把小磁针移开后，原导线中仍有恒定电流。有人认为原来放磁针处的磁场消失了。怎样检验并解释？</summary>
+
+<p>A. 磁场要依靠人的观察才产生，先闭眼就可检验<br>B. 可另放一枚小磁针观察；原导线的电流仍可在周围产生磁场<br>C. 只有先让磁针碰到导线，才会在两者之间出现磁场</p>
+<p>答案 B。电流是场源，移开探测磁针不消除电流的磁场。另一个磁体放入同一位置仍可显示场的作用。</p>
+<p>题号 <code>physics.infer-electric-and-magnetic-fields-from-forces-between-separated-objects.index-b3-105-b5010-transfer</code></p>
+</details>
+
+<a id="b3-q-3fc11249e"></a>
+<details>
+<summary>第 106 页 · 基础 · 小磁针在 P 点稳定，标出的 N 端朝左。按约定 P 点磁场方向如何记？</summary>
+
+<p>A. 向右<br>B. 只写有磁场但不可能定方向<br>C. 向左</p>
+<p>答案 C。稳定时磁针的 N 端指出当地合磁场方向。</p>
+<p>题号 <code>physics.map-a-magnetic-field-with-a-compass-and-distinguish-a-diagram-from-physical-lines.q1</code></p>
+</details>
+
+<a id="b3-q-8dd4d1e79"></a>
+<details>
+<summary>第 106 页 · 基础 · 一根直导线垂直纸面，常规电流朝观察者出纸面。从这面看，环绕磁场方向怎样？</summary>
+
+<p>A. 顺时针<br>B. 逆时针<br>C. 沿导线朝向观察者</p>
+<p>答案 B。按右手定则，向观察者的电流在此视角对应逆时针环绕。</p>
+<p>题号 <code>physics.predict-the-field-circulation-around-a-straight-current-with-a-consistent-viewing-side.q1</code></p>
+</details>
+
+<a id="b3-q-b759a3279"></a>
+<details>
+<summary>第 106 页 · 迁移 · 课前小磁针在桌上已有固定指向。把条形磁体放得很远，多数位置方向几乎不变。这能证明磁体完全没有场吗？</summary>
+
+<p>A. 能，只要指针没动就说明磁场严格为零<br>B. 不能，磁体作用可能小于环境场与装置分辨能力<br>C. 能，指南针只能感受近处风力</p>
+<p>答案 B。地磁等背景可能主导读数。无可辨偏转并不证明被测磁体没有磁场。</p>
+<p>题号 <code>physics.map-a-magnetic-field-with-a-compass-and-distinguish-a-diagram-from-physical-lines.q3</code></p>
+</details>
+
+<a id="b3-q-ce6394ae9"></a>
+<details>
+<summary>第 106 页 · 迁移 · 某模型画常规电流入纸面，却用金属电子的运动方向给拇指定向。算出的局部场将有何系统问题？</summary>
+
+<p>A. 只改变所有场的大小而不改变方向<br>B. 无问题，因为导体中两种箭头本来同向<br>C. 与所用右手定则对应的正确方向反向</p>
+<p>答案 C。金属电子漂移与常规电流逆向，以错误箭头套规则会反转预测。</p>
+<p>题号 <code>physics.predict-the-field-circulation-around-a-straight-current-with-a-consistent-viewing-side.q3</code></p>
+</details>
+
+<a id="b3-q-4f14231e2"></a>
+<details>
+<summary>第 110 页 · 基础 · 均匀场仿真里，长 0.4 m 的直段垂直放置，电流 2 A，磁力 0.08 N。磁感应强度为多少特斯拉？</summary>
+
+<p>答案 0.1 特斯拉。B＝0.08/(2×0.4)＝0.10 T。</p>
+<p>题号 <code>physics.infer-magnetic-field-strength-from-a-perpendicular-wire-probe-under-controlled-product.q1</code></p>
+</details>
+
+<a id="b3-q-a32d17bf2"></a>
+<details>
+<summary>第 110 页 · 迁移 · 同一位置将通电直段从垂直于磁场改为平行，磁力接近零。能说明磁场已经消失吗？</summary>
+
+<p>A. 能，只要导线有电流但力读零就一定没有磁场<br>B. 不能，平行时这种导线不能靠横向受力检出场<br>C. 能，因为转动导线必把磁源关闭</p>
+<p>答案 B。磁场可能保持不变。平行时磁力因方向关系变零。</p>
+<p>题号 <code>physics.infer-magnetic-field-strength-from-a-perpendicular-wire-probe-under-controlled-product.q3</code></p>
+</details>
+
+<a id="b3-q-79333d6aa"></a>
+<details>
+<summary>第 111 页 · 基础 · 一个平面线圈所在平面与匀强磁场方向平行，它的磁通量是多少？</summary>
+
+<p>A. 零<br>B. BS<br>C. 一半 BS</p>
+<p>答案 A。磁场与面积法线垂直，余弦为零，磁通量为零。</p>
+<p>题号 <code>physics.magnetic-flux-oriented-area.q1</code></p>
+</details>
+
+<a id="b3-q-9fbebc3d6"></a>
+<details>
+<summary>第 111 页 · 迁移 · 匀强磁场的大小为 0.4 特，沿法线正向垂直穿过面积 0.5 平方米的平面。穿过平面的磁通量是多少？</summary>
+
+<p>答案 0.2 Wb。Φ＝0.4×0.5＝0.2 韦伯。</p>
+<p>题号 <code>physics.magnetic-flux-oriented-area.q2</code></p>
+</details>
+
+<a id="b3-q-50bb4fe08"></a>
+<details>
+<summary>第 115 页 · 基础 · 把条形磁铁快速插入闭合线圈，检流计短暂偏转。停住后读数怎样？</summary>
+
+<p>A. 一直维持同样偏转<br>B. 回到零附近<br>C. 必永久增大</p>
+<p>答案 B。停止相对变化后磁通不变，感应电流消失。</p>
+<p>题号 <code>physics.induction-flux-change.q1</code></p>
+</details>
+
+<a id="b3-q-26831965e"></a>
+<details>
+<summary>第 115 页 · 迁移 · 磁铁和线圈固定在同一滑板上，一起在磁环境不变的空间平移。磁铁相对线圈位置不变。仅凭共同平移能产生持续感应电流吗？</summary>
+
+<p>A. 一定能<br>B. 移动越慢电流越大<br>C. 不能</p>
+<p>答案 C。只整体平移且磁通不变时，没有由此产生的持续感应电流。</p>
+<p>题号 <code>physics.induction-flux-change.q2</code></p>
+</details>
+
+<a id="b3-q-c68c014da"></a>
+<details>
+<summary>第 119 页 · 基础 · 在变化的磁场中撤走原先用于观察感应电流的闭合线圈。按麦克斯韦理论，对原区域应怎样判断？</summary>
+
+<p>A. 变化的磁场仍能产生电场，撤走线圈后没有原来的回路电流<br>B. 线圈撤走，变化磁场就不能产生电场<br>C. 只要磁场在变，已经撤走的线圈中仍有电流</p>
+<p>答案 A。感应电场可以存在于没有导线的空间。回路电流则需要有可移动电荷的导电路径。</p>
+<p>题号 <code>physics.relate-changing-electric-and-magnetic-fields-with-and-without-a-conducting-loop.index-b3-119-82453-basic</code></p>
+</details>
+
+<a id="b3-q-7e7b64ba9"></a>
+<details>
+<summary>第 119 页 · 迁移 · 一份展签只写“变化的磁场产生电场”，要补上麦克斯韦关于电磁场联系的另一方向，哪一句合适？</summary>
+
+<p>A. 变化的电场也能在周围空间产生磁场<br>B. 只要某处有恒定电场，它就一定使原地的电荷持续产生变化磁场<br>C. 一切磁场都只能由永磁体产生</p>
+<p>答案 A。变化的磁场产生电场，变化的电场也能产生磁场，这两种联系构成统一电磁场理论的一部分。</p>
+<p>题号 <code>physics.relate-changing-electric-and-magnetic-fields-with-and-without-a-conducting-loop.index-b3-119-82453-transfer</code></p>
+</details>
+
+<a id="b3-q-725f06674"></a>
+<details>
+<summary>第 120 页 · 基础 · 一台接收器在发射机开启时出现规律脉冲。哪项操作更能检查信号是否来自该发射源？</summary>
+
+<p>A. 让接收器无电，再将没有读数当作不存在任何信号<br>B. 把两个装置靠得更近但不记录源是否开<br>C. 让源按未事先告诉观察者的开关时序运行，核对接收脉冲与无源背景</p>
+<p>答案 C。无源对照加可比开关记录会减少独立背景巧合。</p>
+<p>题号 <code>physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link.q1</code></p>
+</details>
+
+<a id="b3-q-1fe20dd5b"></a>
+<details>
+<summary>第 120 页 · 迁移 · 接收信号在套上屏蔽罩后大幅减弱。想确认主要变化不是开关关掉或接线移位，还应该怎样记录？</summary>
+
+<p>A. 保留同源同摆位的有罩与无罩读数并核对电源<br>B. 只看罩子的金属颜色<br>C. 改变发射源输出同时比较两次并归因给罩子</p>
+<p>答案 A。罩与摆位、源功率可能同时改变。控制其余条件才能解释差异。</p>
+<p>题号 <code>physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link.q3</code></p>
+</details>
+
+<a id="b3-q-28714898e"></a>
+<details>
+<summary>第 125 页 · 基础 · 按普朗克假说，乙振子的频率是甲的2倍。若甲在该频率下的一份能量为ε，乙的一份能量是多少？</summary>
+
+<p>A. ε/2<br>B. 2ε<br>C. 与甲相同，都是ε</p>
+<p>答案 B。常量h不变，频率增大为2倍，每个能量子的大小也增大为2倍。</p>
+<p>题号 <code>physics.compare-energy-quanta-using-frequency-and-count-whole-quanta.index-b3-125-3c584-basic</code></p>
+</details>
+
+<a id="b3-q-b3764e603"></a>
+<details>
+<summary>第 125 页 · 迁移 · 甲频率为ν，乙为2ν。学生提议两者都取总能量3hν。按课本中能量可取最小份额整数倍的模型，哪一种允许这样记录？</summary>
+
+<p>A. 甲乙都可以，因为两者使用同一个普朗克常量<br>B. 仅乙可以，因为频率越高，允许的份额越小<br>C. 仅甲可以；甲为3份，乙需要1.5份</p>
+<p>答案 C。甲每份为hν，总量等于3个整份。乙每份为2hν，3hν不等于其整数倍。</p>
+<p>题号 <code>physics.compare-energy-quanta-using-frequency-and-count-whole-quanta.index-b3-125-3c584-transfer</code></p>
+</details>
+
+<a id="b3-q-e1aa7a22e"></a>
+<details>
+<summary>第 126 页 · 基础 · 甲束与乙束频率相同，单位时间同面积内探测到甲有较多光子。在理想探测且条件相同时，哪项可保留？</summary>
+
+<p>A. 甲的每个光子必更有能量，因为光子更多<br>B. 两束的单个光子能量相同，但该面积收到的总功率可不同<br>C. 同频光不允许出现光子数量不同</p>
+<p>答案 B。E＝hf 由频率决定。增加到达数量会增加能量累计而不提高每个光子的能量。</p>
+<p>题号 <code>physics.compare-single-photon-energy-using-frequency-while-separating-beam-intensity.q1</code></p>
+</details>
+
+<a id="b3-q-93d09c7b9"></a>
+<details>
+<summary>第 126 页 · 基础 · 理想三能级教具中，能量分别为 1、4、7 个单位。若允许 7→4 与 4→1 两种单光子跃迁，发出频率如何比较？</summary>
+
+<p>A. 前者更大，只比较初始能级 7 与 4<br>B. 后者更大，只比较末态的能级编号<br>C. 相同，因为两个能量差同为 3 个单位</p>
+<p>答案 C。能量差相同，同一常量 h 给相同的光子频率。</p>
+<p>题号 <code>physics.distinguish-discrete-energy-level-jumps-from-continuous-signal-strength.q1</code></p>
+</details>
+
+<a id="b3-q-608dadc0a"></a>
+<details>
+<summary>第 126 页 · 迁移 · 两束理想单色光，其中乙频率是甲的两倍，但在同一短时间窗到达的光子只有甲的一半。两束在该窗口的总能量怎样？</summary>
+
+<p>A. 乙的总量必为甲的两倍，只看频率<br>B. 乙的总量必为甲的一半，只看数目<br>C. 相同，因为单个两倍乘数量一半</p>
+<p>答案 C。乙每个光子的能量两倍而数目一半，在这个窗口的能量相同。</p>
+<p>题号 <code>physics.compare-single-photon-energy-using-frequency-while-separating-beam-intensity.q3</code></p>
+</details>
+
+<a id="b3-q-f5a6714ed"></a>
+<details>
+<summary>第 126 页 · 迁移 · 模型中的 A→C 能量差是 A→B 的两倍，均发出一个光子。选择正确关系。</summary>
+
+<p>A. A→C 的光子频率为 A→B 的两倍<br>B. A→C 频率只有一半，因为终点换了<br>C. 两个频率必相同，因为初始状态相同</p>
+<p>答案 A。E光子＝hf＝能量差，能量差加倍则频率加倍。</p>
+<p>题号 <code>physics.distinguish-discrete-energy-level-jumps-from-continuous-signal-strength.q3</code></p>
+</details>
 
 ## 选择性必修第一册
 
