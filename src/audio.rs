@@ -10,6 +10,8 @@ macro_rules! bundled_wavs {
 pub fn wav(name: &str) -> Option<&'static [u8]> {
     bundled_wavs!(
         name,
+        "english-pep-s4-whale-watch-counts-basic.wav",
+        "english-pep-s4-whale-watch-counts-transfer.wav",
         "english-peps2-science-p7-basic.wav",
         "english-peps2-science-p7-transfer.wav",
         "english-peps2-bridging-p18-basic.wav",

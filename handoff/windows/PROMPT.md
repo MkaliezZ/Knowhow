@@ -94,7 +94,7 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,352 个知识点，其中 8,350 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 834 个缺口。其余八门普通学科有 1,070 个在库点待配，其中艺术有 365 个，科学有 173 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,352 个知识点，其中 8,350 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 822 个缺口。其余八门普通学科有 1,043 个在库点待配，其中艺术有 365 个，科学有 173 个，信息科技有 134 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
 《中外历史纲要（下）》的四个历史材料题组已分别核对教材背景和补充史料。罗塞塔石碑题可从铭文使用的文字和法令年代入手，罗马公民权题可对读敕令与纸草残本的年代，工人状况题可查恩格斯如何结合文献与走访，战后流离失所者题可用档案目录分开登记、迁居和返乡三类证据。四项已接入对应原页。 [大英博物馆展览指南](https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=23) · [吉森大学纸草收藏](https://www.uni-giessen.de/ub/de/ueber-uns/sam/papyri-ostraka-keilschrifttafeln/papyri) · [恩格斯致英国工人](https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch00.htm) · [阿罗尔森档案 DE ITS 3](https://collections.arolsen-archives.org/en/archive/3)
 

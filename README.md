@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,386 个知识点和发展目标，以及 132,307 道诊断题。34,209 条关系包含 28,940 条学科内关系和 5,269 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,352 个在库知识点中，8,350 个已有同页基础题和迁移题。其余八门普通学科另有 1,070 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,139 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,386 个知识点和发展目标，以及 132,333 道诊断题。34,215 条关系包含 28,942 条学科内关系和 5,273 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,352 个在库知识点中，8,350 个已有同页基础题和迁移题。其余八门普通学科另有 1,043 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,139 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+高中英语和信息技术增加 39 项原页选练。人教英语选择性必修第四册新增 12 项，包含观察简报听辨和景观导览图。粤教《数据与计算》和沪科教《数据管理与分析》为 27 个在库知识点首次配齐同页题组，涉及编码、采样、数据表、可视化和备份还原记录。 [人教高中英语选必四](content/textbooks/english-senior-pep-selective.md) · [高中信息技术逐页选练](content/textbooks/information-technology-senior-data-practice.md) · [听辨录音出处](content/audio/AUDIO-SOURCES.md)
 
 高中地理和艺术增加 28 项原页选练。地理按调查原件练习配对资料、试填现场记录、读地图和设计调查路线，补齐 6 个分册缺口。艺术按粤教版《戏剧创编与表演》练习人物观察、台词、课本剧改编和戏曲判读，17 个在库点首次配齐同页题组。现场调查和实际排演可根据学生表现另行观察。 [地理调查原页](content/textbooks/geography-senior-fieldwork-investigation.md) · [戏剧创编与表演原页](content/textbooks/arts-guangdong-senior-drama-practice.md)
 

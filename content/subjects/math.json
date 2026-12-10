@@ -151666,6 +151666,12 @@
       "unlocks": "geography.relative-elevation-from-common-sea-level-datum",
       "strength": "helpful",
       "reason": "海拔的零基准指平均海平面，两点海拔之差为零则指两处等高；先分清两种零，有助于解读相对高度。"
+    },
+    {
+      "prerequisite": "math.compare-two-functions-at-matching-inputs",
+      "unlocks": "it.senior-bind-data-fields-and-records-to-visual-marks",
+      "strength": "helpful",
+      "reason": "沿同一时间轴比较两组函数值前，先确认图的横轴接受时间字段，并将每次真实观测和缺测状态绑定到正确的位置。"
     }
   ],
   "questions": [

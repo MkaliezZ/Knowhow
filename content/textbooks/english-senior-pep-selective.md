@@ -1,8 +1,8 @@
 # 人教版高中英语选择性必修四册逐页对照
 
-本表核对国家中小学智慧教育平台的人教版学生用书。每条保存印刷页码和原页链接，图片编号为印刷页加 7。诊断题按 2025 年修订版普通高中英语课标登记。
+本表核对国家中小学智慧教育平台的人教版学生用书。每条保存印刷页码和原页链接，图片编号为印刷页加 7。高三教材可复习义教阶段已有的学习点。课标直接题证按知识点所属学段登记。
 
-原有四册对照表合计 356 处，关联 77 个知识点、373 道去重诊断题。选必二另列第一、二、四单元共28项同页选练，四册导读共384处。每处有基础题与迁移题。动词附录逐册核对 114、121、124、129 个原形，合计 129 个不同动词。所缺词形与变体用新的语境题补齐。
+原有四册对照表合计 356 处，关联 77 个知识点、373 道去重诊断题。选必二第一、二、四单元另列 28 项同页选练，选必四另列 12 项。四册导读共 396 处。每处有基础题与迁移题。动词附录逐册核对 114、121、124、129 个原形，合计 129 个不同动词。所缺词形与变体用新的语境题补齐。
 
 学习页选择英语、人教版高中英语（2019年版）和册次。沿用已有年级定位，前三册在十一年级，第四册在十二年级。视频、口头表达、合作项目和独立成稿另按右栏留作品或观察记录。
 
@@ -516,6 +516,25 @@
 动词附录共 124 个原形，其中第 119 页 66 项、第 120 页 58 项。
 
 ## 选择性必修第四册
+
+本册 49 个登记点中，48 个可在本册进入基础与迁移题。下表的 12 项练习分别取自五个单元和第三单元 Workbook。第 31 页原书要求听出鲸类物种数，软件的两段原创英语录音另设调查数字，可分别核对物种、个体、时间或照片数。第 45、57 页的演讲和申请材料可先练习选证和修改，实际发言、简历及同伴评语另存。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f0829b2-fc05-479b-a51e-47f871598eba&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 单元与印刷页 | 可检验的任务 |
+| --- | --- |
+| [Unit 1 Science Fiction · 第3页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/10.jpg) | 把礼貌的问话与对方随后做的事一起读 |
+| [Unit 1 Science Fiction · 第10页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/17.jpg) | 从时间和情态线索分清待办事项与完成记录 |
+| [Unit 2 Iconic Attractions · 第17页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/24.jpg) | 辨认修饰名词的分词和补充宾语状态的分词 |
+| [Unit 2 Iconic Attractions · 第17页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/24.jpg) | 区别分词作表语的状态与交代主句背景的状语 |
+| [Unit 2 Iconic Attractions · 第23页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/30.jpg) | 用地点资料说明游客能在哪里看到什么 |
+| [Unit 3 Sea Exploration · 第29页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/36.jpg) | 判断名词后不定式中的动作由谁做、作用于谁 |
+| [Unit 3 Sea Exploration · 第31页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/38.jpg) | 听研究简报，区分物种数、个体数与观察时长 |
+| [Unit 4 Sharing · 第45页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/52.jpg) | 根据实例提出与观点一致的行动邀请 |
+| [Unit 5 Launching Your Career · 第53页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/60.jpg) | 用明确回指连接职业规划段落 |
+| [Unit 5 Launching Your Career · 第55页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/62.jpg) | 用内容从句区分观点和未决的是非问题 |
+| [Unit 5 Launching Your Career · 第57页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/64.jpg) | 按同伴的反馈把已证实的经历写回申请 |
+| [Workbook · Unit 3 Sea Exploration · 第76页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/83.jpg) | 区别行动目的与事后才发现的结果 |
+
+第二单元说明了一个澳大利亚原住民地名的来历。第三单元第 26–27 页还能把锡兰与现代国名斯里兰卡对应，但这两页以文字和人物插图呈现，缺少供核对制图年代和历史边界的地图。历史地图比较继续待配。
 
 89 处栏目，关联 36 个知识点和 223 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f0829b2-fc05-479b-a51e-47f871598eba&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978072.shtml)
 

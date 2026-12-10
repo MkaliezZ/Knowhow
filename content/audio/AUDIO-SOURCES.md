@@ -4180,3 +4180,10 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 | --- | --- |
 | [english-peps2-science-p7-basic.wav](english-peps2-science-p7-basic.wav) | My main point is that the size of a shadow can change. For example, our screen showed a larger shadow when the lamp was moved closer to the toy. So, back to the main point: the shadow changed size, but the toy itself did not grow. |
 | [english-peps2-science-p7-transfer.wav](english-peps2-science-p7-transfer.wav) | Today I want to show how a room can change what we hear. For instance, the same note echoed in the empty hall, but not in our small classroom. To return to my point, the note was the same; the room made it sound different. |
+
+## 人教高中英语选择性必修第四册的鲸类观察简报
+
+两段音频配合 Unit 3 第 31 页的数量听记任务，脚本使用虚构的观察数据，由 Microsoft Zira Desktop 朗读。基础听记个体、物种和小时，迁移听记同一批鲸新增照片后的物种数。 [原书第31页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/38.jpg)
+
+- [english-pep-s4-whale-watch-counts-basic.wav](english-pep-s4-whale-watch-counts-basic.wav)　This is our afternoon survey report. We watched six whales from the shore. The team identified two species in those six sightings. We stayed at the lookout for three hours.
+- [english-pep-s4-whale-watch-counts-transfer.wav](english-pep-s4-whale-watch-counts-transfer.wav)　Here is the final field note. Yesterday we photographed eight whales of three species. Today we added five more photographs of the same eight whales. We have no evidence of a fourth species.
