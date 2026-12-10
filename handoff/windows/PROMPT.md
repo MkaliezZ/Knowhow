@@ -1,5 +1,7 @@
 # 复制给 Windows Codex
 
+六下数学第 66 页可比较不同前后链轮配对的行程。四上、八上和八下语文新增 21 项原页活动，可从分册教材入口练句序、资料摘记和复述。六下科学新增 12 项，高中《工程设计基础》新增 11 项；这两册让 18 个原有知识点首次配齐同页题组。 [六下数学](../../content/textbooks/math-primary-pep-six-lower-2022-reviewed.md) · [四上语文](../../content/textbooks/chinese-primary-pep-grade4-upper.md) · [八上语文](../../content/textbooks/chinese-junior-pep-grade8-upper.md) · [八下语文](../../content/textbooks/chinese-junior-pep-grade8-lower.md) · [六下科学](../../content/textbooks/science-pep-hubei-grade6-lower-2019.md) · [工程设计基础](../../content/textbooks/technology-engineering-pep-engineering-design.md)
+
 人教 PEP 小学英语四册新增 47 项按页选练。三上已登记的 45 个点都有本册题组，三下把旧玩具部件再利用接入了对话理解图谱。浙教八下科学 20 个小节新增 44 项，九年级体育 9 课新增 27 项，高中艺术《艺术与文化（上）》16 课新增 30 项。 [三上英语](../../content/textbooks/english-primary-pep-grade3-upper.md) · [三下英语](../../content/textbooks/english-primary-pep-grade3-lower.md) · [四下英语](../../content/textbooks/english-primary-pep-grade4-lower.md) · [五下英语](../../content/textbooks/english-primary-pep-grade5-lower.md) · [八下科学](../../content/textbooks/science-zhejiang-grade8-lower.md) · [九年级体育](../../content/textbooks/physical-education-ecnu-grade9.md) · [高中艺术](../../content/textbooks/arts-senior-pep-culture-upper-practice.md)
 
 高中生物新增 6 项农业和食品原始资料判读，补齐 2 个知识点。高中物理选必三的热学和光学新增 16 项，六册索引现有 242 个术语可从首见页练习。道德与法治五、六年级下册各补 3 项。高中技术与工程《技术与设计 2》第一章有 15 项结构练习。 [生物资料判读](../../content/standards/biology.md) · [物理索引](../../content/textbooks/physics-senior-pep-index.md) · [五年级道法](../../content/textbooks/civics-grade5.md) · [六年级道法](../../content/textbooks/civics-grade6.md) · [技术与设计](../../content/standards/technology-engineering.md)
@@ -62,7 +64,7 @@
 
 更新逐科统计后，在仓库根目录运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`。它核对 23 个领域的总表、优先九科与其他八科的原页题组，以及语数英各学段的知识点、诊断题和直接关联课标的点数。
 
-九门优先学科登记 8,134 个知识点，其中 8,131 个可从同一原页完成基础题和迁移题。余下 3 个都在高中生物。其余八门普通学科还有 1,352 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,135 个知识点，其中 8,132 个可从同一原页完成基础题和迁移题。余下 3 个都在高中生物。其余八门普通学科还有 1,334 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
 《中外历史纲要（下）》的四个历史材料题组已分别核对教材背景和补充史料。罗塞塔石碑题可从铭文使用的文字和法令年代入手，罗马公民权题可对读敕令与纸草残本的年代，工人状况题可查恩格斯如何结合文献与走访，战后流离失所者题可用档案目录分开登记、迁居和返乡三类证据。四项已接入对应原页。 [大英博物馆展览指南](https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=23) · [吉森大学纸草收藏](https://www.uni-giessen.de/ub/de/ueber-uns/sam/papyri-ostraka-keilschrifttafeln/papyri) · [恩格斯致英国工人](https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch00.htm) · [阿罗尔森档案 DE ITS 3](https://collections.arolsen-archives.org/en/archive/3)
 

@@ -1,6 +1,6 @@
 # 人教版六年级数学下册原页选练（2022 年审定）
 
-学习页选择「数学 → 小学 → 6 年级 → 人教版（旧版）或人教版（2011课标）→ 六年级下册」。在单元中选带页码和知识点名称的条目，即可进入该页的基础题与迁移题。两个名称对应同一册书，共用 54 个知识点和 57 组活动，分布在 49 个不同的印刷页。 [国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e650f4c-e616-4699-ac0a-4911b22e2f2e&catalogType=tchMaterial&subCatalog=dzjc)
+学习页选择「数学 → 小学 → 6 年级 → 人教版（旧版）或人教版（2011课标）→ 六年级下册」。在单元中选带页码和知识点名称的条目，即可进入该页的基础题与迁移题。两个名称对应同一册书，共用 55 个知识点和 58 组活动，分布在 49 个不同的印刷页。 [国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e650f4c-e616-4699-ac0a-4911b22e2f2e&catalogType=tchMaterial&subCatalog=dzjc)
 
 封面标注 2022 年审定。后记说明本书在依据 2011 年版课程标准编写的 2014 年版教材基础上修订。平台第 7 张图为印刷第 2 页。查下表页码时，平台图号为印刷页加 5。 [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/1.jpg) · [目录上页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/5.jpg) · [目录下页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/6.jpg) · [后记](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/120.jpg)
 
@@ -11,7 +11,7 @@
 | 生活与百分数 | [15](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/20.jpg) | 3 |
 | 圆柱与圆锥 | [16](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/21.jpg) | 8 |
 | 比例 | [38](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/43.jpg) | 12 |
-| 自行车里的数学 | [65](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/70.jpg) | 2 |
+| 自行车里的数学 | [65](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/70.jpg) | 3 |
 | 数学广角——鸽巢问题 | [67](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/72.jpg) | 3 |
 | 整理和复习 | [71](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/76.jpg) | 19 |
 
@@ -79,6 +79,7 @@
 | ---: | --- | --- |
 | [65](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/70.jpg) | 用齿数比和车轮周长估算脚踏一圈的路程 | 从前后链轮齿数和车轮周长求理想条件下脚踏一圈的路程。 |
 | [66](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/71.jpg) | 区分可选齿轮组合数与不同传动比的个数 | 列出前后齿数组合，把传动比相等的组合归在一起。 |
+| [66](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/71.jpg) | 比较允许配对的齿数比，选出相同踏数下行程最远的一组 | 对照前后齿数表，在同车、同踏数条件下比较比值；给定三组测试记录时，只比较实际出现的配对。 |
 
 ## 数学广角——鸽巢问题
 

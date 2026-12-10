@@ -140,3 +140,17 @@
 | 课外古诗词 · 采桑子（轻舟短棹西湖好） | [163](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/170.jpg) | 从舟行、视觉与听觉的细微变化，理解西湖水面的清静与从容。 | 根据船的移动与水面动静画观察图，找一处提示心情的句子。 |
 | 课外古诗词 · 相见欢（金陵城上西楼） | [164](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/171.jpg) | 从夕照大江和登楼视野理解上下片由景入情的忧思。 | 给一处广景和一处问句分别做批注，说明为何能连起个人情怀与时局。 |
 | 课外古诗词 · 如梦令（常记溪亭日暮） | [164](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/171.jpg) | 用日暮、误入荷丛和惊动鸟群的次序理解回忆的活泼节奏。 | 用几个动作画时间线，找复沓处如何让场景变化骤然可感。 |
+
+## 页内选练
+
+在本册 100 个原有课文与栏目入口之外，增加 7 个定向活动。按下表打开对应的原课和印刷页即可作答。整本书笔记、课文改写和实际表达仍需用课堂作品与过程记录核对。
+
+| 印刷页 | 对应原课或栏目 | 练习目标 | 原页 |
+| ---: | --- | --- | --- |
+| 16 | 阅读6 · 国行公祭，为佑世界和平 | 区分可查证的城市消息与作者评价 | [教材原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/23.jpg) |
+| 19 | 新闻实作 · 选写特写、通讯或评论并讨论发布 | 根据读者要核实的证据选择发布媒介 | [教材原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/26.jpg) |
+| 56 | 写作 · 学写传记：时间线与材料互证 | 标明亲见、转述与材料出处 | [教材原图](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/63.jpg) |
+| 60 | 红星照耀中国任务一 · 依据纪实材料写小传 | 用不同时期的事件支撑人物认识 | [教材原图](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/67.jpg) |
+| 64 | 文言 · 答谢中书书 | 辨认分号分开的两组景象 | [教材原图](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/71.jpg) |
+| 103 | 写作 · 语言要连贯：通读与同伴校读 | 调整句序，使代词紧接所指事物 | [教材原图](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/110.jpg) |
+| 104 | 写作 · 语言要连贯：通读与同伴校读 | 说清过渡句接住什么、引向什么 | [教材原图](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/111.jpg) |

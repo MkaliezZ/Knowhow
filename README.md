@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,152 个知识点和发展目标，以及 130,969 道诊断题。33,892 条关系中有 5,231 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,131 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,352 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,108 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,155 个知识点和发展目标，以及 131,020 道诊断题。33,898 条关系中有 5,231 条跨学科，全部条目形成一个连通分量。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科中，8,132 个在库知识点可从同一条原页记录进入基础和迁移练习，尚有 3 个待配。其余八门普通学科另有 1,334 个在库点待配。全量开发按各学段正式课程及教材逐项对照。 历史 1,108 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+六下数学第 66 页可比较不同前后链轮配对的行程。四上、八上和八下语文新增 21 项原页活动，可从分册教材入口练句序、资料摘记和复述。六下科学新增 12 项，高中《工程设计基础》新增 11 项；这两册让 18 个原有知识点首次配齐同页题组。 [六下数学](content/textbooks/math-primary-pep-six-lower-2022-reviewed.md) · [四上语文](content/textbooks/chinese-primary-pep-grade4-upper.md) · [八上语文](content/textbooks/chinese-junior-pep-grade8-upper.md) · [八下语文](content/textbooks/chinese-junior-pep-grade8-lower.md) · [六下科学](content/textbooks/science-pep-hubei-grade6-lower-2019.md) · [工程设计基础](content/textbooks/technology-engineering-pep-engineering-design.md)
 
 人教 PEP 小学英语四册新增 47 项按页选练。三上已登记的 45 个点都有本册题组，三下把旧玩具部件再利用接入了对话理解图谱。浙教八下科学 20 个小节新增 44 项，九年级体育 9 课新增 27 项，高中艺术《艺术与文化（上）》16 课新增 30 项。 [三上英语](content/textbooks/english-primary-pep-grade3-upper.md) · [三下英语](content/textbooks/english-primary-pep-grade3-lower.md) · [四下英语](content/textbooks/english-primary-pep-grade4-lower.md) · [五下英语](content/textbooks/english-primary-pep-grade5-lower.md) · [八下科学](content/textbooks/science-zhejiang-grade8-lower.md) · [九年级体育](content/textbooks/physical-education-ecnu-grade9.md) · [高中艺术](content/textbooks/arts-senior-pep-culture-upper-practice.md)
 
@@ -36,7 +38,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 小学科学一至六年级十二册的 191 课均可按原页选练，共 365 项课内活动。一、二年级另有 16 项单元回顾，列出需要教师观察或查看的学生作品。高中思想政治七册的 58 个编号课次已有原页练习，全套另含两项综合探究。 [小学科学分册索引](content/standards/science.md) · [高中思想政治七册](content/textbooks/politics-senior-pep.md) · [地理调查与资料判读](content/textbooks/geography-senior-surveys-and-environment.md)
 
-数学已有 2,472 个在库知识点可按原页选练。道德与法治新增 63 项初中单元和课后活动，语文九上当时新增 10 个议论文片段练习。地理三册历史选修可按节读图，另有 11 个知识点可从思想政治教材读国际经济材料。 [数学逐页索引](content/textbooks/math-senior-historical-and-extension.md) · [道德与法治六册](content/textbooks/civics-junior-unit-activities.md) · [语文九上](content/textbooks/chinese-junior-pep-grade9-upper.md#议论文写作的页内练习) · [地理逐页来源](content/textbooks/geography-senior-historical-electives.md)
+数学已有 2,473 个在库知识点可按原页选练。道德与法治新增 63 项初中单元和课后活动，语文九上当时新增 10 个议论文片段练习。地理三册历史选修可按节读图，另有 11 个知识点可从思想政治教材读国际经济材料。 [数学逐页索引](content/textbooks/math-senior-historical-and-extension.md) · [道德与法治六册](content/textbooks/civics-junior-unit-activities.md) · [语文九上](content/textbooks/chinese-junior-pep-grade9-upper.md#议论文写作的页内练习) · [地理逐页来源](content/textbooks/geography-senior-historical-electives.md)
 
 高中化学三个选修系列已有 92 个原页活动。地理《宇宙与地球》九节均可选练，数学历史选修《选修2-2》可按页练习求导、积分与做功，生物新增成品标签、校园调查和物种鉴定的资料题。 [化学](content/standards/chemistry-elective-series.md) · [地理](content/textbooks/geography-senior-historical-cosmos.md) · [数学](content/textbooks/math-senior-historical-and-extension.md) · [生物](content/textbooks/biology-senior-project-records.md)
 
@@ -134,7 +136,7 @@ Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识
 
 统编小学语文一年级上册（2024 年审定）核对印刷第 2–110 页。入学活动、14 课拼音、8 篇识字课、10 篇阅读课文、语文园地和四张附表共 89 个选练入口，关联 54 个知识点和 118 道去重诊断题。其中 32 个知识点和 76 道题为原创。四张附表另有 445 个专项入口，覆盖 280 个新认读字、4 个多音复习项、100 个练写字、32 种笔画和 29 个偏旁，关联 890 道独立编写的诊断题。发音、书写和口语表现附课堂观察要求。[一年级上册逐项对照](content/textbooks/chinese-primary-pep-grade1-upper.md)
 
-统编小学语文一年级下册（2024 年审定）核对印刷第 2–120 页。8 课识字、20 课阅读、八个语文园地、两项拓展活动和三张附表等共 93 个选练入口，关联 54 个知识点和 124 道去重诊断题，其中新增 28 个知识点和 92 道原创题。一年级两册共 182 个栏目入口，关联 93 个去重知识点和 218 道去重诊断题。下册三张附表另有 653 个专项入口，覆盖 410 个新认读字、9 个多音复习项、200 个练写字和 34 个偏旁，配 1,306 道独立编写的诊断题。上下册附表合计 1,098 个专项入口和 2,196 道去重诊断题。[一年级下册逐项对照](content/textbooks/chinese-primary-pep-grade1-lower.md)
+统编小学语文一年级下册（2024 年审定）核对印刷第 2–120 页。8 课识字、20 课阅读、八个语文园地、两项拓展活动和三张附表等共 93 个选练入口，关联 54 个知识点和 124 道去重诊断题，其中新增 28 个知识点和 92 道原创题。一年级两册共 182 个栏目入口，关联 93 个去重知识点和 218 道去重诊断题。下册三张附表另有 653 个专项入口，覆盖 410 个新认读字、9 个多音复习项、200 个练写字和 34 个偏旁，配 1,306 道独立编写的诊断题。上下册附表合计 1,118 个专项入口和 2,196 道去重诊断题。[一年级下册逐项对照](content/textbooks/chinese-primary-pep-grade1-lower.md)
 
 统编小学语文二年级上册（2024 年审定）核对印刷第 1–118 页。23 课阅读、4 课识字、八个语文园地、两项拓展活动、快乐读书吧和三张附表等共 100 个选练入口，关联 65 个知识点和 146 道去重诊断题，其中新增 25 个知识点和 94 道原创题。读词语表、部首查字、看图说写和口语交际都有相应的课堂观察项。识字表另有 482 个专项入口，覆盖 460 个新认读字和 22 个多音复习项，配 964 道独立编写的诊断题。写字表的 250 个字和词语表的 236 个词均可逐项练习，合计 486 个专项入口、972 道去重诊断题，其中 968 道独立编写、4 道复用。三张附表合计 968 个专项入口和 1,936 道去重诊断题。[二年级上册逐项对照](content/textbooks/chinese-primary-pep-grade2-upper.md)
 

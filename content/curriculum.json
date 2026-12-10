@@ -2286,6 +2286,21 @@
             "chinese.claim-evidence.argument-writing-63-basic",
             "chinese.claim-evidence.argument-writing-63-transfer"
           ]
+        },
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "八年级下册",
+          "band": "初中",
+          "grade": 8,
+          "unit": "第四单元",
+          "chapter": "阅读15 · 应有格物致知精神 · 第96页 · 说明王阳明的例子支持哪项判断",
+          "location": "印刷第96页，平台第103图。旁批追问举王阳明例子的意图，正文先写静坐思竹再与实际观察、探察作比较。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/103.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8f907d12-14b5-44ba-b042-0ffbc46e085b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.claim-evidence.pep8l-p096-basic",
+            "chinese.claim-evidence.practice-02"
+          ]
         }
       ]
     },
@@ -6187,6 +6202,21 @@
       "hint": "took 是 take 的过去式。",
       "feedback": "Mike 回顾已经用在计划上的时间。接下来周日的活动是另一个时段。",
       "transfer": false
+    },
+    {
+      "id": "chinese.claim-evidence.pep8l-p096-basic",
+      "topic": "chinese.claim-evidence",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "丁肇中在演讲中讲到，王阳明只对着竹子思索，未能由此了解竹子。这个例子最直接支持哪项判断？",
+      "options": [
+        "研究竹子的性质不能只靠内心思索，还要实际探察。",
+        "竹子是所有科学研究唯一适用的对象。",
+        "只要坐着思考的时间足够久，就一定能发现性质。"
+      ],
+      "correct": 0,
+      "hint": "看作者接下来把怎样的研究方式与面对竹子静想作比较。",
+      "feedback": "例子的作用是对照内心思索和探察外物的方法，文中并未把结论推广成所有研究都只能用竹子。"
     }
   ]
 }

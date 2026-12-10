@@ -4,7 +4,7 @@
 
 核对范围为印刷第 **2–58 页**（PDF 共 62 页；平台阅读器页数比印刷页多 3，例如印刷第 2 页对应阅读器第 5 页）。目录的四个单元已核对；本文件逐课登记第一至四单元（印刷第 2–58 页），全册 14 课已登记。
 
-在学习页选择「科学 → 小学 → 6 年级 → 人教/鄂教版（2017课标） → 六年级下册」。选单元后，在课名下选择表中列出的活动，即可依次作答基础题和迁移题。第一列的活动链接可打开对应的教材印刷页。本册 14 课共有 23 个正文入口，使用 46 道不同的题。
+在学习页选择「科学 → 小学 → 6 年级 → 人教/鄂教版（2017课标） → 六年级下册」。选单元后，在课名下选择表中列出的活动，即可依次作答基础题和迁移题。第一列的活动链接可打开对应的教材印刷页。本册 14 课共有 35 个正文入口，使用 70 道不同的题。
 
 **读表：**「主活动」指已找到对应主要环节的基础与迁移题；「部分」指已有子目标或通用方法证据，还缺专用题。`知识点ID.题号后缀` 为完整题号；按原题号可以核查相应题目。实作列写应留存的作品、读数或观察记录，待学生实际完成后核验。
 
@@ -51,6 +51,27 @@
 | [第12课 认识飞行器](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=93aeceec-7684-462b-93d0-4dc12fd4c515&catalogType=tchMaterial&subCatalog=dzjc&page=52)（49–52）<br>[按航空器航天器和火箭区分飞行器与动力（第 52 页）](https://jks-ai.bdfz.net/pdf/93aeceec-7684-462b-93d0-4dc12fd4c515#page=55) | **主活动**：了解热气球、滑翔机、动力飞机、人造卫星、运载火箭和航天飞机等飞行器（第 49–50 页）；观察不同飞行器的动力（第 50 页）；了解飞机机翼和蜻蜓翅痣等仿生学案例（第 51 页）；区分航空器、航天器和火箭，认识浮力、升力和反冲力（第 52 页）。 | `science.flight-diagram-air-forces-identify`：`q1`、`q2`、`q3`、`q4`<br>`science.aircraft-types-and-lift-principles`：`z-pep-6b-flight-01`、`z-pep-6b-flight-02`、`z-pep-6b-flight-03`、`z-pep-6b-flight-04` | 按航空器、航天器和火箭给飞行器分类；画飞机机翼升力或火箭反冲示意；调查一种仿生飞行器设计；比较不同飞行器的动力。 | 飞行器资料须注明来源；模型和图片中的力要标清方向，不能把浮力、升力和反冲力混为一谈。 |
 | [第13课 制作“火箭”](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=93aeceec-7684-462b-93d0-4dc12fd4c515&catalogType=tchMaterial&subCatalog=dzjc&page=56)（53–55）<br>[由固定轨道气球演示读出气流与模型开始运动的相对方向（第 53 页）](https://jks-ai.bdfz.net/pdf/93aeceec-7684-462b-93d0-4dc12fd4c515#page=56) | **主活动**：做反冲小实验，思考是什么力量让物体动起来（第 53 页）；设计用压缩空气或水和空气反冲作动力的火箭并画设计图（第 54 页）；选择材料和工具制作纸火箭或水火箭（第 54 页）；竖直发射和改变角度测飞行高度（第 55 页）；改进头部和尾翼，举办发射比赛（第 55 页）。 | `science.air-release-direction-tethered-model`：`q1`、`q2`、`q3`、`q4`<br>`science.rocket-design-test-and-improve`：`z-pep-6b-rocket-01`、`z-pep-6b-rocket-02`、`z-pep-6b-rocket-03`、`z-pep-6b-rocket-04` | 做反冲实验并画力的方向；设计火箭并标注动力和结构；制作纸火箭或水火箭；测量发射高度和角度；针对不稳或不高改进后复测。 | 发射实验须在教师指导下现场核验；选择开阔场地，不能对准人或动物发射，水火箭压力不能超过安全范围。 |
 | [第14课 模拟探索：到火星上去](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=93aeceec-7684-462b-93d0-4dc12fd4c515&catalogType=tchMaterial&subCatalog=dzjc&page=59)（56–57）<br>[比较火星地球环境并设计有依据的定居方案（第 57 页）](https://jks-ai.bdfz.net/pdf/93aeceec-7684-462b-93d0-4dc12fd4c515#page=60) | **主活动**：查阅火星资料，比较火星和地球的温度、一天时长、地面、大气和水（第 56 页）；讨论在火星上看到的太阳和星空（第 56 页）；设计探测器安全着陆方案（第 57 页）；讨论在火星生存和改造环境的方法，制订火星定居计划（第 57 页）；了解天问一号（第 57 页）。 | `science.mars-signal-delay-round-trip`：`q1`、`q2`、`q3`、`q4`<br>`science.mars-environment-and-settlement-plan`：`z-pep-6b-mars-01`、`z-pep-6b-mars-02`、`z-pep-6b-mars-03`、`z-pep-6b-mars-04` | 制作火星与地球环境比较表；画探测器着陆减速方案；列出火星定居的氧气、水、食物和辐射防护需求；写火星定居计划并交流。 | 火星资料须注明来源和年份；定居方案要区分已有证据和科幻设想，不能把电影情节当作科学事实。 |
+
+## 原页资料选练
+
+从原课名可以进入该课已有练习，也可以直接选择下表中的活动。11 个印刷页对应 12 项练习，第 35 页可以分别练习影区位置和月面亮光的来源。
+
+| 课次与活动 | 教材原页 | 纸面判断与课堂记录 |
+| --- | --- | --- |
+| 第2课 动物对环境的适应 · 用两份计数分清亮暗和干湿的证据 | [第 7 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/10.jpg) | 记录中的数量是题设示例。学生自己的观察需要注明条件、日期和原始计数。 |
+| 第3课 保护生物与环境 · 给红树林保护建议选择复查指标 | [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/14.jpg) | 红树林案例提供保护背景。垃圾件数与鸟类记录要分开复查。 |
+| 第5课 地球的内部结构 · 区分风化产物形成和碎屑随后搬运 | [第 21 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/24.jpg) | 要主张物质已经搬运，应有能追踪位置变化的记录。 |
+| 第6课 地震 · 从岩层突然错动区分震源和远处的响应 | [第 23 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/26.jpg) | 模型中有先后响应，不提供真实地震的发生时间或损失预测。 |
+| 第6课 地震 · 把复原模型的实测范围与失传原物分开 | [第 25 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/28.jpg) | 测试记录只说明这件复原模型在给定条件下的表现。 |
+| 第8课 太阳、地球和月球 · 沿太阳光方向判别月食和日食的影区 | [第 35 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/38.jpg) | 直接用图或课堂模型读光路。观察日食不可直视太阳。 |
+| 第8课 太阳、地球和月球 · 用月面的照明变化判断月光来自哪里 | [第 35 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/38.jpg) | 直接用图或课堂模型读光路。观察日食不可直视太阳。 |
+| 第10课 认识星空 · 同时校对活动星图的日期、观测时刻和方位 | [第 42 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/45.jpg) | 实际观星须另留日期、时刻、方向和所见星群的记录。 |
+| 第11课 人类探索宇宙的历程 · 从载荷和结果区分望远镜、无人着陆和载人探险 | [第 45 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/48.jpg) | 区分望远镜图像、无人设备记录和载人档案。 |
+| 第11课 人类探索宇宙的历程 · 用航天档案辨认载人任务和无人采样 | [第 46 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/49.jpg) | 样品返回证明有取样活动；核对人员参与还需查阅载人记录。 |
+| 第12课 认识飞行器 · 分清飞行器借鉴的自然结构及验证效果的记录 | [第 51 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/54.jpg) | 模型外形能说明灵感来源。性能判断另需同条件的测试记录。 |
+| 第14课 模拟探索：到火星上去 · 根据观察范围选择环绕影像或地表巡视记录 | [第 57 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/60.jpg) | 比较任务适合的观测范围。图中给出的示意不能代替具体地表测量。 |
+
+原登记的 40 个知识点已有 31 个配到本册原页，新增活动星图和地动仪史料两个知识点后，本册共 42 个知识点，其中 33 个能按页选练。还有 9 个已登记点需要其他证据，例如火星双向通信的时间线、水星和金星的温度与大气记录，以及同一河弯两岸跨时期的照片。教材第 16 页的三张照片按河流上、中、下游比较，第 37 页的表格记录行星直径和日距。
 
 ## 实作核验记录
 

@@ -600,7 +600,9 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         let id = "chinese.compare-personification-metaphor.q1";
         let topic = graph.questions[id].topic.clone();
-        let mut fresh = Session::start(&graph, vec![topic], 2, None).unwrap();
+        let selected = BTreeMap::from([(topic.clone(), BTreeSet::from([id.to_owned()]))]);
+        let mut fresh =
+            Session::start_with_questions(&graph, vec![topic], 2, None, selected).unwrap();
         assert_eq!(fresh.next(&graph).unwrap().id, id);
         let mut saved = serde_json::to_value(&fresh).unwrap();
         saved.as_object_mut().unwrap().remove("presented_revision");

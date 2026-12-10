@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "primary_pep_english_zhejiang_science_ecnu_pe_and_senior_arts",
+  "latest_verified_batch": "bicycle_ratio_chinese_page_activities_sky_maps_and_engineering_design",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -22226,8 +22226,343 @@
       "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/71.jpg"
     }
   },
+  "bicycle_ratio_chinese_page_activities_sky_maps_and_engineering_design": {
+    "recorded_on": "2026-12-09",
+    "title": "六下数学链轮、四上八上八下语文、六下科学与高中工程设计基础",
+    "baseline_commit": "64698bc28616c1115410656b549470fb9197113c",
+    "catalog": {
+      "topics": 24155,
+      "questions": 131036,
+      "diagnostic_questions": 131020,
+      "diagnostic_topics": 24091,
+      "links": 33898,
+      "cross_subject_links": 5231,
+      "paired_diagnostic_topics": 22754,
+      "unpaired_diagnostic_topics": 1337
+    },
+    "changes": {
+      "topics": 3,
+      "questions": 51,
+      "diagnostic_questions": 51,
+      "diagnostic_topics": 3,
+      "links": 6,
+      "cross_subject_links": 0,
+      "paired_diagnostic_topics": 21,
+      "unpaired_diagnostic_topics": -18
+    },
+    "activities": 45,
+    "distinct_practice_questions": 90,
+    "grade_selectors_including_edition_alias": 46,
+    "older_topics_first_paired": 18,
+    "subjects": {
+      "math": {
+        "activities": 1,
+        "new_topics": 1,
+        "new_questions": 2,
+        "reused_questions": 0,
+        "closed_existing": 0,
+        "source_groups": {
+          "pep-grade6-lower": 1
+        }
+      },
+      "chinese-junior": {
+        "activities": 14,
+        "new_topics": 0,
+        "new_questions": 16,
+        "reused_questions": 12,
+        "closed_existing": 0,
+        "source_groups": {
+          "pep8l": 7,
+          "pep8u": 7
+        }
+      },
+      "chinese-primary": {
+        "activities": 7,
+        "new_topics": 0,
+        "new_questions": 9,
+        "reused_questions": 5,
+        "closed_existing": 0,
+        "source_groups": {
+          "grade4-upper": 7
+        }
+      },
+      "technology": {
+        "activities": 11,
+        "new_topics": 0,
+        "new_questions": 10,
+        "reused_questions": 12,
+        "closed_existing": 10,
+        "source_groups": {
+          "pep-engineering-management": 4,
+          "pep-engineering-model": 1,
+          "pep-engineering-overview": 2,
+          "pep-engineering-process": 4
+        }
+      },
+      "science": {
+        "activities": 12,
+        "new_topics": 2,
+        "new_questions": 14,
+        "reused_questions": 10,
+        "closed_existing": 8,
+        "source_groups": {
+          "pep-hubei-six-lower": 12
+        }
+      }
+    },
+    "priority_nine": {
+      "topics": 8135,
+      "diagnostic_questions": 97260,
+      "with_page_reference": 8133,
+      "with_page_anchored_practice": 8132
+    },
+    "other_eight": {
+      "topics": 2452,
+      "diagnostic_questions": 6692,
+      "with_page_reference": 2069,
+      "with_page_anchored_practice": 1118
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 3,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 253,
+      "信息科技": 176,
+      "体育与健康": 424,
+      "艺术": 438,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 43,
+      "综合实践活动": 0
+    },
+    "source_and_classroom_notes": {
+      "数学": "六下《自行车里的数学》印刷第66页新增1个目标、2道题和1条先修关系。同一原书的两个在库册名共用这组题目。",
+      "语文": "四上、八上、八下各增加7项正式页内活动，保留原有109、100、76条教材栏目。四上的封面目录索引和跨章回读仍待找到相符的本册原页。",
+      "科学": "六下原有40个登记点中31个配齐，增加按日期和朝向使用星图、区分地动仪复原模型证据两个目标，现为33／42。实际观测和操作需另收记录。",
+      "技术与工程": "工程设计基础10个原登记点已全部配齐，四章11项活动区分团队分工、设计交接、条件分支和工程质量记录。"
+    },
+    "verification": {
+      "binary_sha256": "1a19e13f7d7659b1dca09cb0e21d081926d7b2ed9fc3532cd558afed31aea391",
+      "rust_tests": 189,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "material_hashes_verified": true,
+      "historical_edition_prefixes_preserved": 114053,
+      "canonical_choice_keys_checked": 111336,
+      "changed_standards": {
+        "math": {
+          "rows": 1,
+          "topic_refs": 1,
+          "question_refs": 2
+        },
+        "chinese-junior": {
+          "rows": 0,
+          "topic_refs": 0,
+          "question_refs": 0
+        },
+        "chinese-primary": {
+          "rows": 0,
+          "topic_refs": 0,
+          "question_refs": 0
+        },
+        "technology": {
+          "rows": 5,
+          "topic_refs": 0,
+          "question_refs": 9
+        },
+        "science": {
+          "rows": 6,
+          "topic_refs": 1,
+          "question_refs": 11
+        }
+      },
+      "students": {
+        "http_requests": 727,
+        "interrupted": 45,
+        "edges": 6,
+        "activities": 45,
+        "correct_grades": 180,
+        "incorrect_grades_with_feedback": 90,
+        "completed_corrected_retries": 45,
+        "resumed_after_restart": 45,
+        "browser_graded": 90,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 45,
+        "browser_history_resumed": 45,
+        "separate_platform_and_direct_url": 45,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 80,
+        "completed_two_answer_sessions": 232,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 58,
+        "distinct_question_pairs": 49,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "old_student_regressions": {
+        "http_requests": 72,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "original_lesson_selections": {
+        "math": {
+          "passed": true,
+          "original_entries": 1,
+          "focused_target_topics": 1,
+          "registered_target_pairs": 1,
+          "actual_answers": 4,
+          "http_requests": 10
+        },
+        "chinese-primary": {
+          "passed": true,
+          "original_entries": 0,
+          "focused_target_topics": 0,
+          "registered_target_pairs": 0,
+          "actual_answers": 0,
+          "http_requests": 11
+        },
+        "chinese-junior": {
+          "passed": true,
+          "original_entries": 0,
+          "focused_target_topics": 0,
+          "registered_target_pairs": 0,
+          "actual_answers": 0,
+          "http_requests": 12
+        },
+        "technology": {
+          "passed": true,
+          "original_entries": 8,
+          "focused_target_topics": 11,
+          "registered_target_pairs": 11,
+          "actual_answers": 44,
+          "http_requests": 106
+        },
+        "science": {
+          "passed": true,
+          "original_entries": 9,
+          "focused_target_topics": 11,
+          "registered_target_pairs": 12,
+          "actual_answers": 84,
+          "http_requests": 242
+        }
+      },
+      "legacy_book_filters": 1254,
+      "formal_chinese_book_http": {
+        "passed": true,
+        "books": 3,
+        "appended_activities": 21,
+        "original_lesson_cases": 18,
+        "http_requests": 255
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 112
+      },
+      "unchanged_chinese_standard_grade_scopes": 22,
+      "chinese_original_entry_counts": {
+        "四年级上册": 109,
+        "八年级上册": 100,
+        "八年级下册": 76
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/chinese-primary-pep-grade4-upper.md",
+      "content/textbooks/chinese-junior-pep-grade8-upper.md",
+      "content/textbooks/chinese-junior-pep-grade8-lower.md",
+      "content/textbooks/math-primary-pep-six-lower-2022-reviewed.md",
+      "content/textbooks/science-pep-hubei-grade6-lower-2019.md",
+      "content/textbooks/technology-engineering-pep-engineering-design.md"
+    ],
+    "next_reviewed_books": [
+      {
+        "subject": "艺术",
+        "edition": "人教版高中艺术",
+        "volume": "必修2 艺术与文化（下册）",
+        "existing_topics_missing_here": 16,
+        "also_missing_globally": 14,
+        "candidate_printed": 55,
+        "candidate_reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2bd5522-062c-45c1-b38c-422f26c3d44d.t/zh-CN/1756191729470/transcode/image/62.jpg"
+      },
+      {
+        "subject": "体育与健康",
+        "edition": "粤教版高中体育与健康（2019）",
+        "volume": "必修全一册",
+        "existing_topics_missing_here": 29,
+        "also_missing_globally": 29,
+        "candidate_printed": 113,
+        "candidate_reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff95c2f5-7739-4713-ba7a-286a65d5fef8.t/zh-CN/1787023140714/transcode/image/120.jpg"
+      },
+      {
+        "subject": "英语",
+        "edition": "人教版 PEP（三年级起点·新教材）",
+        "volume": "四年级上册",
+        "existing_topics_missing_here": 12,
+        "also_missing_globally": 0,
+        "candidate_printed": 66,
+        "candidate_reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/71.jpg"
+      }
+    ],
+    "next_grade_one_chinese_pages": [
+      {
+        "printed": 39,
+        "chapter": "静夜思",
+        "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/44.jpg"
+      },
+      {
+        "printed": 34,
+        "chapter": "语文园地三·识字加油站",
+        "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/39.jpg"
+      },
+      {
+        "printed": 89,
+        "chapter": "动物王国开大会",
+        "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/94.jpg"
+      },
+      {
+        "printed": 92,
+        "chapter": "小猴子下山",
+        "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/97.jpg"
+      },
+      {
+        "printed": 13,
+        "chapter": "请你帮个忙",
+        "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/18.jpg"
+      },
+      {
+        "printed": 36,
+        "chapter": "打电话",
+        "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/41.jpg"
+      }
+    ]
+  },
   "next_focus": {
-    "subject": "九门优先学科登记 8,134 个知识点，其中 8,131 个可从同一原页完成基础题和迁移题。余下 3 个都在高中生物。其余八门普通学科还有 1,352 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
+    "subject": "九门优先学科登记 8,135 个知识点，其中 8,132 个可从同一原页完成基础题和迁移题。余下 3 个都在高中生物。其余八门普通学科还有 1,334 个在库点待配。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

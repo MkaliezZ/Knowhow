@@ -175,3 +175,19 @@
 词语表三页分别核对 81、90、49 个词。每个词有一道词义辨析基础题和一道原创情境迁移题，共 440 道。题目复用已有的查词、词义核对知识点。逐词选练返回所选词的两题，通用知识点诊断继续使用原来范围内的题组。[127 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/132.jpg) · [128 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/133.jpg) · [129 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/134.jpg)
 
 在该册教材筛选中选具体词语入口。例如选「词语 · 奇观」可发起两题诊断。接口调用可先从 `GET /api/practice/chinese-primary-pep-grade4-upper` 读取 `word_practice`，再在诊断的 `scope` 中设置教材版本、册次、年级和该词项的 `section`。每项还提供印刷页和对应原页书影。
+
+## 四上正文原页选练
+
+在本册选择下表所列的学习目标，可分别作答基础题、迁移题。原课文、口语交际及读书吧的原题仍按原栏目提供。按本册所有登记点逐一核对，现有 73／75 个知识点配有本册同页题对。
+
+| 原栏目 | 印刷页 | 本次学习目标 |
+| --- | --- | --- |
+| 阅读1 · 观潮 | [第 2 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/7.jpg) | 读清建筑名称的列举与两件事的分界 |
+| 口语交际 · 爱护眼睛，保护视力 | [第 43 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/48.jpg) | 用本班实际记录给讨论中的建议提供依据 |
+| 阅读13 · 普罗米修斯 | [第 53 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/58.jpg) | 保留推动故事结果的关键一环 |
+| 很久很久以前 | [第 59 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/64.jpg) | 用“神话里”讲述想象中的神农 |
+| 阅读17 · 长城 | [第 74 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/79.jpg) | 从远望长城的形状读出比喻的依据 |
+| 阅读17 · 为遗产制作资料卡 | [第 76 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/81.jpg) | 分开记录检索词、实际出处和自己的推断 |
+| 阅读21 · 一只窝囊的大老虎 | [第 97 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/102.jpg) | 用期待掌声的理由解释眼前的心情 |
+
+《观潮》可让同伴听读并指出词语列举与分句的停顿。《普罗米修斯》课末的起因、经过、结果复述要求，在新题中用同页燧人故事练习。第 59 页是神农神话的导读；跨章回读要另外取得同一部书中两处可核对的材料。第 76 页练习从实际使用的图书或网页找回原始信息，图书馆的搜索结果不承担词条索引的功能。

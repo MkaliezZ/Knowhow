@@ -115739,6 +115739,51 @@
       ],
       "goal": "把一个图形同各方向选出的无序边界对一一对应。迁移到空间时，先判断三组平面能否围出有界立体，再把各组选择数相乘。",
       "explanation": "平面中，两族直线方向不同，同族直线各不重合。从每族各取两条，一组选择就确定一个平行四边形，反过来也能由边找回这两对直线。空间中每族平面互相平行且各不重合；若从三个族各取一个平面总恰交于一点，各族选两面就围成一个有界且体积非零的平行六面体。组内选取不计顺序，组间用乘法。若不同族的平面两两相交，但交线全平行，就围不住这样的立体。"
+    },
+    {
+      "id": "math.maximize-travel-over-allowed-chainring-sprocket-pairs",
+      "title": "比较允许配对的齿数比，选出相同踏数下行程最远的一组",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "自行车里的数学",
+      "section": "自行车里的数学 · 从齿数组合中选择最大行程",
+      "goal": "从所有允许的前后齿数组合中比较比值，说明同一辆车踏相同圈数时哪组行程最远。",
+      "explanation": "同一辆车在无滑动的模型中，轮周长相同，踏数也相同时，行程随前齿数与后齿数的比值增大。若某些配对才允许，应将每对数据保留在同一条记录内，分别求比值再比较。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2011课标）",
+          "volume": "六年级下册",
+          "band": "小学",
+          "grade": 6,
+          "unit": "自行车里的数学",
+          "chapter": "自行车里的数学 · 第66页 · 比较允许配对的齿数比，选出行程最远的一组",
+          "location": "印刷第 66 页 · 活动2比较同一辆车脚踏相同圈数时各前后齿数组合的行程。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/71.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e650f4c-e616-4699-ac0a-4911b22e2f2e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.maximize-travel-over-allowed-chainring-sprocket-pairs.pep6l-gear-range-basic",
+            "math.maximize-travel-over-allowed-chainring-sprocket-pairs.pep6l-gear-range-transfer"
+          ]
+        },
+        {
+          "name": "人教版（旧版）",
+          "volume": "六年级下册",
+          "band": "小学",
+          "grade": 6,
+          "unit": "自行车里的数学",
+          "chapter": "自行车里的数学 · 第66页 · 比较允许配对的齿数比，选出行程最远的一组",
+          "location": "印刷第 66 页 · 活动2比较同一辆车脚踏相同圈数时各前后齿数组合的行程。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/71.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e650f4c-e616-4699-ac0a-4911b22e2f2e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.maximize-travel-over-allowed-chainring-sprocket-pairs.pep6l-gear-range-basic",
+            "math.maximize-travel-over-allowed-chainring-sprocket-pairs.pep6l-gear-range-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -148039,6 +148084,12 @@
       "unlocks": "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction",
       "strength": "helpful",
       "reason": "一种非退化图形须同时确定各个方向的边界；先定某个方向的边界并不改变其他方向可选的对数。"
+    },
+    {
+      "prerequisite": "math.combine-gear-tooth-ratio-and-wheel-circumference-to-model-travel-per-pedal-turn",
+      "unlocks": "math.maximize-travel-over-allowed-chainring-sprocket-pairs",
+      "reason": "从每踏一圈的行程等于齿数比乘共同轮周长，才能解释相同踏数下为什么只须比较各候选齿数比。",
+      "strength": "helpful"
     }
   ],
   "questions": [
@@ -457009,6 +457060,38 @@
       "value": 180.0,
       "tolerance": 0.0,
       "unit": "个"
+    },
+    {
+      "id": "math.maximize-travel-over-allowed-chainring-sprocket-pairs.pep6l-gear-range-basic",
+      "topic": "math.maximize-travel-over-allowed-chainring-sprocket-pairs",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "同一辆模型车在平地上无滑动，前链轮可选36齿或48齿，后链轮可选16齿、20齿或24齿，任意一对都能配合。脚踏圈数相同，哪一组走得最远？",
+      "options": [
+        "前36、后16",
+        "前48、后24",
+        "前48、后16",
+        "前36、后24"
+      ],
+      "correct": 2,
+      "hint": "同一辆车踏相同圈数，哪些量相同？分别想一想，只改变前盘或只改变后盘，齿数比会怎样变化。",
+      "feedback": "同样的轮周长和踏数下，前齿数除以后齿数越大，行程越大。所有组合都允许，取最大的前齿数48和最小的后齿数16，得到3。"
+    },
+    {
+      "id": "math.maximize-travel-over-allowed-chainring-sprocket-pairs.pep6l-gear-range-transfer",
+      "topic": "math.maximize-travel-over-allowed-chainring-sprocket-pairs",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "同一辆无滑动的模型车做三次测试。记录中的前、后齿数组合分别是甲（54，24）、乙（40，16）、丙（48，18）。三次都踏6圈。只比较这三次，哪次走得最远？",
+      "options": [
+        "丙，前后齿数比最大",
+        "甲，前齿数最大",
+        "乙，后齿数最小",
+        "甲和乙并列"
+      ],
+      "correct": 0,
+      "hint": "按甲、乙、丙分别写出前齿数除以后齿数，统一分母后比较。",
+      "feedback": "甲、乙、丙的齿数比分别为9/4、5/2、8/3，通分为27/12、30/12、32/12。丙最大。54与16分属两条记录，不能拼成第四个候选。"
     }
   ]
 }

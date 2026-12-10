@@ -115,3 +115,17 @@
 | 课外诵读 · 送友人 | [156](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/163.jpg) | 从远景、行人和挥别的组合读离情，辨认比喻与告别动作的相互作用。 | 给意象分别写可能指向的心情，结合送别场合说明理由。 |
 | 课外诵读 · 卜算子·黄州定慧院寓居作 | [157](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/164.jpg) | 把夜景、孤鸿和人物处境联系起来，说明寄托如何由意象形成。 | 对照独处的人和孤鸿的行动，各写一处能支持关联的细节。 |
 | 课外诵读 · 卜算子·咏梅 | [157](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/164.jpg) | 比较梅所处的环境与表现，以物象理解词中坚持的品格和情感。 | 对照上片的环境压力和下片的选择、余韵，试读并举证。 |
+
+## 页内选练
+
+在本册 76 个原有课文与栏目入口之外，增加 7 个定向活动。按下表打开对应的原课和印刷页即可作答。整本书笔记、课文改写和实际表达仍需用课堂作品与过程记录核对。
+
+| 印刷页 | 对应原课或栏目 | 练习目标 | 原页 |
+| ---: | --- | --- | --- |
+| 64 | 阅读9 · 桃花源记 | 从问答与邀请的前后关系补出施事者 | [教材原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/71.jpg) |
+| 64 | 阅读9 · 桃花源记 | 结合注释分清“妻子”和“绝境”的古义 | [教材原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/71.jpg) |
+| 64 | 阅读9 · 桃花源记 | 把“高尚士也”译成人物身份判断 | [教材原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/71.jpg) |
+| 96 | 阅读15 · 应有格物致知精神 | 说明王阳明的例子支持哪项判断 | [教材原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/103.jpg) |
+| 103 | 阅读16 · 我一生中的重要抉择 | 提取动宾主干，修正搭配 | [教材原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/110.jpg) |
+| 135 | 庄子 · 庄子与惠子游于濠梁之上 | 比较“鱼之乐”与“知之”中“之”的作用 | [教材原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/142.jpg) |
+| 145 | 阅读24 · 唐诗三首 | 给改写补充细节，同时保留原诗中的事件 | [教材原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/152.jpg) |
