@@ -1,6 +1,6 @@
 # 化学课程标准、教材和诊断题
 
-人教历史教材选修6《实验化学》的12个登记点中，9个已配本册原页题组。第16页的迁移练习用原创食用色素图，第45–47页分别处理测量偏离、读数末位和色阶区间，第54页核算原食醋总酸。 [实验化学逐页选练](../textbooks/chemistry-senior-pep-experimental-chemistry.md)
+人教历史教材选修6《实验化学》的12个登记点中，11个已配本册原页题组。第2页可用模拟记录补全样品与读数信息，第48页可用题给标准曲线判断水样指标。第16页的迁移练习用原创食用色素图，第45–47页分别处理测量偏离、读数末位和色阶区间，第54页核算原食醋总酸。 [实验化学逐页选练](../textbooks/chemistry-senior-pep-experimental-chemistry.md) · [原始记录和校准资料](../textbooks/chemistry-senior-luke-and-historical-material-practice.md)
 
 苏教版选择性必修1《化学反应原理》原有3个登记点已配齐本册题组。第28页用电子数核对析铜量，第32页比较镀锡铁和镀锌铁划痕，第41页依据浓度表区分区间平均与瞬时速率。 [苏教版原页选练](../textbooks/chemistry-senior-sujiao-reaction-principles.md)
 
@@ -16,7 +16,7 @@
 
 九下化学登记的 70 个知识点已全部配齐本册原页题组。第40–42页的5组练习围绕表9-1和两幅纵轴刻度不同的溶解度曲线，学生可以检查描点、估读未测温度并比较相同温区的增量。第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。 [九下化学逐页选练](../textbooks/chemistry-junior-pep-nine-lower.md)
 
-九年级与普通高中现有 462 个知识点、1,800 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
+九年级与普通高中现有 462 个知识点、1,801 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
 
 ## 九年级
 
@@ -80,7 +80,7 @@
 | 9 | 130 | 487 | 474 | 13 |
 | 10 | 113 | 448 | 438 | 10 |
 | 11 | 112 | 451 | 428 | 23 |
-| 12 | 107 | 414 | 393 | 21 |
+| 12 | 107 | 415 | 393 | 22 |
 
 ## 历史选修《化学与生活》
 

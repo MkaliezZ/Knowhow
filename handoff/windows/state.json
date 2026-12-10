@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "senior_english_selective4_and_data_management_practice",
+  "latest_verified_batch": "luke_chemistry_materials_and_webb_oceanography",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -33635,8 +33635,773 @@
       "信息科技": 27
     }
   },
+  "luke_chemistry_materials_and_webb_oceanography": {
+    "baseline_commit": "8a19c7b41266a2ca3fdae35e88073c8f8976a74c",
+    "previous": {
+      "topics": 24386,
+      "questions": 132349,
+      "diagnostic_questions": 132333,
+      "diagnostic_topics": 24322,
+      "links": 34215,
+      "cross_subject_links": 5273,
+      "paired_diagnostic_topics": 23277,
+      "unpaired_diagnostic_topics": 1045
+    },
+    "current": {
+      "topics": 24386,
+      "questions": 132366,
+      "diagnostic_questions": 132350,
+      "diagnostic_topics": 24322,
+      "links": 34225,
+      "cross_subject_links": 5279,
+      "paired_diagnostic_topics": 23277,
+      "unpaired_diagnostic_topics": 1045
+    },
+    "delta": {
+      "topics": 0,
+      "questions": 17,
+      "diagnostic_questions": 17,
+      "diagnostic_topics": 0,
+      "links": 10,
+      "cross_subject_links": 6,
+      "paired_diagnostic_topics": 0,
+      "unpaired_diagnostic_topics": 0
+    },
+    "verified_utc": "2026-12-10T16:22:56.289931+00:00",
+    "subjects": {
+      "chemistry": {
+        "activities": 8,
+        "new_topics": 0,
+        "new_questions": 1,
+        "new_links": 6,
+        "cross_subject_links": 4,
+        "source_groups": {
+          "lu-crystal": 2,
+          "lu-organic": 1,
+          "pep-exp": 2,
+          "pep-tech": 3
+        }
+      },
+      "geography": {
+        "activities": 10,
+        "new_topics": 0,
+        "new_questions": 16,
+        "new_links": 4,
+        "cross_subject_links": 2,
+        "source_groups": {
+          "webb-oceanography": 10
+        }
+      }
+    },
+    "independent_activities": 18,
+    "practice_question_ids": 36,
+    "distinct_source_pages": 18,
+    "source_files": 6,
+    "original_book_coverage": [
+      {
+        "subject": "化学",
+        "edition": "鲁科版（2017课标）",
+        "volume": "选择性必修2 物质结构与性质",
+        "registered_topics": 2,
+        "observation_only": 0,
+        "with_page_reference": 2,
+        "with_page_anchored_practice": 2,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "化学",
+        "edition": "鲁科版（2017课标）",
+        "volume": "选择性必修3 有机化学基础",
+        "registered_topics": 2,
+        "observation_only": 0,
+        "with_page_reference": 2,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": [
+          "chemistry.distinguish-free-reducing-end-availability-from-a-sugars-total-glucose-units-using-provided-structures"
+        ]
+      },
+      {
+        "subject": "化学",
+        "edition": "人教版（2003课标选修·历史教材）",
+        "volume": "选修6 实验化学",
+        "registered_topics": 12,
+        "observation_only": 0,
+        "with_page_reference": 12,
+        "with_page_anchored_practice": 11,
+        "missing_practice_topic_ids": [
+          "chemistry.evaluate-a-chemistry-field-report-with-source-traceability-and-separate-measured-estimated-and-stated-values"
+        ]
+      },
+      {
+        "subject": "化学",
+        "edition": "人教版（2003课标选修·历史教材）",
+        "volume": "选修2 化学与技术",
+        "registered_topics": 5,
+        "observation_only": 0,
+        "with_page_reference": 5,
+        "with_page_anchored_practice": 3,
+        "missing_practice_topic_ids": [
+          "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation",
+          "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams"
+        ]
+      },
+      {
+        "subject": "地理",
+        "edition": "罗杰威廉姆斯大学（大学开放教材补充）",
+        "volume": "Introduction to Oceanography",
+        "registered_topics": 8,
+        "observation_only": 0,
+        "with_page_reference": 8,
+        "with_page_anchored_practice": 8,
+        "missing_practice_topic_ids": []
+      }
+    ],
+    "priority_nine": {
+      "topics": 8352,
+      "paired": 8350,
+      "diagnostic_questions": 98189
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1423,
+      "diagnostic_questions": 7093
+    },
+    "unpaired_by_subject": {
+      "英语": 0,
+      "数学": 0,
+      "语文": 0,
+      "物理": 0,
+      "化学": 0,
+      "生物": 2,
+      "历史": 0,
+      "地理": 0,
+      "道德与法治": 0,
+      "科学": 173,
+      "信息科技": 134,
+      "体育与健康": 328,
+      "艺术": 365,
+      "思想政治": 0,
+      "劳动": 0,
+      "技术与工程": 43,
+      "综合实践活动": 0
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 608,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 372,
+        "unpaired_topic_volume_placements": 807
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 236,
+        "unpaired_topic_volume_placements": 1657
+      }
+    },
+    "sources": {
+      "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/944/4/Introduction-to-Oceanography-1561999325.pdf": {
+        "sha256": "79b1ce9c977d75506b789ddecd164e600fd7189721a1a4a9c770ebed25244020",
+        "method": "full archived PDF hash and matching live prefix with institutional catalogue link",
+        "retrieved_from": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/944/4/Introduction-to-Oceanography-1561999325.pdf",
+        "sampled_bytes": 1055736
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec8efb84-29a5-441c-bcd6-8603c7bfe004.t/zh-CN/1688378305863/transcode/image/136.jpg": {
+        "sha256": "61083ca93513b601ec558dc03b3ee038f4a7d90eea30934984fd0aebf6d4fdc6",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec8efb84-29a5-441c-bcd6-8603c7bfe004.t/zh-CN/1688378305863/transcode/image/136.jpg"
+      },
+      "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/150.jpg": {
+        "sha256": "876f7c7f7bfda4417a3aaa23f54898fe44b125d136859dabc248f6edef98b284",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/150.jpg"
+      },
+      "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE6%20%E5%AE%9E%E9%AA%8C%E5%8C%96%E5%AD%A6.pdf": {
+        "sha256": "ce6307cf64639d63e37d3a3dc99e6b3a1d8d5a66482fb15d7f8554a2a04f1d29",
+        "method": "local full hash and live prefix and size",
+        "retrieved_from": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE6%20%E5%AE%9E%E9%AA%8C%E5%8C%96%E5%AD%A6.pdf",
+        "sampled_bytes": 4096
+      },
+      "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE2%20%E5%8C%96%E5%AD%A6%E4%B8%8E%E6%8A%80%E6%9C%AF.pdf": {
+        "sha256": "f0d6fb30e1f3552349aa774e5d358e6311c2b8edf549ca056a4bb25c75e00b40",
+        "method": "local full hash and live prefix and size",
+        "retrieved_from": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE2%20%E5%8C%96%E5%AD%A6%E4%B8%8E%E6%8A%80%E6%9C%AF.pdf",
+        "sampled_bytes": 4096
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec8efb84-29a5-441c-bcd6-8603c7bfe004.t/zh-CN/1688378305863/transcode/image/68.jpg": {
+        "sha256": "fded2d2508d2cee9c24d711bcdf1ab86dc83cd2a1076cd5ac28276b8ea49c1b9",
+        "method": "local full hash and matching content ETag",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec8efb84-29a5-441c-bcd6-8603c7bfe004.t/zh-CN/1688378305863/transcode/image/68.jpg"
+      }
+    },
+    "verification": {
+      "release_sha256": "583a6825b5af3934e32457a476e411f1be4cdc3c01d905e4e99a505c7237dc61",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 316,
+        "interrupted": 18,
+        "edges": 10,
+        "activities": 18,
+        "correct_grades": 72,
+        "incorrect_grades_with_feedback": 36,
+        "completed_corrected_retries": 18,
+        "resumed_after_restart": 18,
+        "browser_graded": 36,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 18,
+        "browser_history_resumed": 18,
+        "separate_platform_and_direct_url": 18,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 65,
+        "completed_two_answer_sessions": 160,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 40,
+        "distinct_question_pairs": 23,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 72,
+        "interrupted": 4,
+        "edges": 0,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 6,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "化学",
+          "grade": 11,
+          "volumes": 6
+        },
+        {
+          "subject": "化学",
+          "grade": 12,
+          "volumes": 32
+        },
+        {
+          "subject": "地理",
+          "grade": 12,
+          "volumes": 190
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 18,
+      "preserved_volume_selectors": 49,
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "system_edge_processes_at_check": 0,
+        "project_target": "F:\\Codex Workspace\\Knowhow\\target"
+      },
+      "cross_subject_relations_tested_bidirectionally_in_browser": 6,
+      "formal_books_and_grades": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 18,
+        "wrong_grade_exclusions": 198,
+        "new_questions": 17,
+        "unchanged_questions": 19
+      },
+      "prior_question_bytes": {
+        "chemistry": 15,
+        "geography": 4,
+        "new_chemistry": 1,
+        "new_geography": 16,
+        "sha256": "1af2e30552e27883579bd65597a4bda982df77f8e9ee3b1145857681faf90d48"
+      },
+      "original_chapter_browser_lookups": 18,
+      "file_and_reader_network_checks": {
+        "pages": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec8efb84-29a5-441c-bcd6-8603c7bfe004.t/zh-CN/1688378305863/transcode/image/68.jpg",
+            "sha256": "fded2d2508d2cee9c24d711bcdf1ab86dc83cd2a1076cd5ac28276b8ea49c1b9",
+            "status": 206,
+            "type": "image/jpeg",
+            "prefix_bytes": 4096,
+            "prefix_matches": true
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec8efb84-29a5-441c-bcd6-8603c7bfe004.t/zh-CN/1688378305863/transcode/image/136.jpg",
+            "sha256": "61083ca93513b601ec558dc03b3ee038f4a7d90eea30934984fd0aebf6d4fdc6",
+            "status": 206,
+            "type": "image/jpeg",
+            "prefix_bytes": 4096,
+            "prefix_matches": true
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/150.jpg",
+            "sha256": "876f7c7f7bfda4417a3aaa23f54898fe44b125d136859dabc248f6edef98b284",
+            "status": 206,
+            "type": "image/jpeg",
+            "prefix_bytes": 4096,
+            "prefix_matches": true
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE6%20%E5%AE%9E%E9%AA%8C%E5%8C%96%E5%AD%A6.pdf",
+            "sha256": "ce6307cf64639d63e37d3a3dc99e6b3a1d8d5a66482fb15d7f8554a2a04f1d29",
+            "status": 206,
+            "type": "application/pdf",
+            "prefix_bytes": 4096,
+            "prefix_matches": true
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE2%20%E5%8C%96%E5%AD%A6%E4%B8%8E%E6%8A%80%E6%9C%AF.pdf",
+            "sha256": "f0d6fb30e1f3552349aa774e5d358e6311c2b8edf549ca056a4bb25c75e00b40",
+            "status": 206,
+            "type": "application/pdf",
+            "prefix_bytes": 4096,
+            "prefix_matches": true
+          },
+          {
+            "url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/944/4/Introduction-to-Oceanography-1561999325.pdf",
+            "sha256": "79b1ce9c977d75506b789ddecd164e600fd7189721a1a4a9c770ebed25244020",
+            "status": 200,
+            "type": "application/pdf",
+            "prefix_bytes": 4096,
+            "prefix_matches": true
+          }
+        ],
+        "readers": [
+          {
+            "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6049934b-48f5-480c-909e-4f7b36eb3436&catalogType=dzjc&subCatalog=dzjc",
+            "sha256": null,
+            "status": 403,
+            "type": "text/html; charset=utf-8",
+            "prefix_bytes": 4096,
+            "html": false
+          },
+          {
+            "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec8efb84-29a5-441c-bcd6-8603c7bfe004&catalogType=dzjc&subCatalog=dzjc",
+            "sha256": null,
+            "status": 403,
+            "type": "text/html; charset=utf-8",
+            "prefix_bytes": 4096,
+            "html": false
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/blob/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE2%20%E5%8C%96%E5%AD%A6%E4%B8%8E%E6%8A%80%E6%9C%AF.pdf",
+            "sha256": null,
+            "status": 200,
+            "type": "text/html; charset=utf-8",
+            "prefix_bytes": 4096,
+            "html": true
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/blob/main/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%882007%E5%B9%B4%E7%89%88/%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E9%80%89%E4%BF%AE6%20%E5%AE%9E%E9%AA%8C%E5%8C%96%E5%AD%A6.pdf",
+            "sha256": null,
+            "status": 200,
+            "type": "text/html; charset=utf-8",
+            "prefix_bytes": 4096,
+            "html": true
+          },
+          {
+            "url": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/944",
+            "sha256": null,
+            "status": 200,
+            "type": "text/html;charset=UTF-8",
+            "prefix_bytes": 4096,
+            "html": true
+          }
+        ]
+      },
+      "source_methods": {
+        "full archived PDF hash and matching live prefix with institutional catalogue link": 1,
+        "local full hash and matching content ETag": 3,
+        "local full hash and live prefix and size": 2
+      },
+      "typed_inputs_with_success_and_error_on_edge": 6,
+      "browser_illustrated_questions": 0,
+      "browser_audio_playback": 1,
+      "relation_scope": {
+        "topics": 24386,
+        "links": 34225,
+        "same": 28946,
+        "cross": 5279,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1117,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4921,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 511,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 925,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 576,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 780,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1518,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 998,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 269,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "science.match-density-mass-and-displaced-volume",
+              "unlocks": "chemistry.derive-crystal-density-from-the-unit-cell-inventory-and-converted-spatial-volume",
+              "strength": "helpful",
+              "reason": "从排水记录中练习把同一对象的质量与体积配对，再把晶胞的净质量和该晶胞的体积换算到一致单位。"
+            },
+            "subjects": [
+              "科学",
+              "化学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "math.scale-from-area-or-volume-matching-root",
+              "unlocks": "chemistry.derive-crystal-density-from-the-unit-cell-inventory-and-converted-spatial-volume",
+              "strength": "helpful",
+              "reason": "先判断立方体的体积随边长怎样缩放，再比较净质量相同、边长不同的理想晶胞的密度。"
+            },
+            "subjects": [
+              "数学",
+              "化学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "it.senior-retain-source-evidence-when-investigating-noisy-data",
+              "unlocks": "chemistry.design-a-chemical-experiment-record-with-linked-sample-identities-raw-readings-and-stated-units",
+              "strength": "helpful",
+              "reason": "保留异常读数的原值、标记和修改依据，随后可用样品标识、单位与时点回查化学记录。"
+            },
+            "subjects": [
+              "信息科技",
+              "化学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.select-material-tests-by-intended-function-and-identify-tradeoffs",
+              "unlocks": "chemistry.evaluate-a-material-performance-experiment-by-preregistering-targets-and-measuring-before-and-after-use",
+              "strength": "helpful",
+              "reason": "按材料使用目的选取物理性能指标，再预先写定判据，用不同使用时点的读数检查性能能维持多久。"
+            },
+            "subjects": [
+              "物理",
+              "化学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chemistry.compare-composite-material-components-by-matrix-load-transfer-and-reinforcement-direction",
+              "unlocks": "chemistry.evaluate-a-material-performance-experiment-by-preregistering-targets-and-measuring-before-and-after-use",
+              "strength": "helpful",
+              "reason": "理解增强体方向如何影响复合材料后，在验收中给出具体受力方向、测量条件和比较标准。"
+            },
+            "subjects": [
+              "化学",
+              "化学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "chemistry.count-nearest-opposite-ions-in-specified-cubic-structures-without-confusing-coordination-and-composition",
+              "unlocks": "chemistry.derive-crystal-density-from-the-unit-cell-inventory-and-converted-spatial-volume",
+              "strength": "helpful",
+              "reason": "先区分最近邻数和粒子组成，再按周期边界计入一个晶胞分摊得到的净粒子数，避免把邻居数代入质量。"
+            },
+            "subjects": [
+              "化学",
+              "化学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.uniform-speed-distance-time-roles",
+              "unlocks": "geography.magnetic-stripes-and-spreading-rate-by-ridge-flank",
+              "strength": "helpful",
+              "reason": "先判明速率中的距离和时间，再辨别洋脊到一侧同龄线的距离与两侧同龄线的总间距。"
+            },
+            "subjects": [
+              "数学",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "science.fossil-environment-evidence",
+              "unlocks": "geography.continental-drift-evidence-with-shelf-edge-and-matching-strata",
+              "strength": "helpful",
+              "reason": "先读化石与围岩共同记录的古环境，再把跨洋两侧化石分布和岩层序列作为相互独立的拼合检验。"
+            },
+            "subjects": [
+              "科学",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.select-coast-type-or-bathymetric-map-by-the-claim",
+              "unlocks": "geography.multibeam-bathymetry-echo-depth-versus-survey-coverage",
+              "strength": "helpful",
+              "reason": "选择海底地形图之后，再分清深度来自船载回波实测，还是海面测高的间接推算。"
+            },
+            "subjects": [
+              "地理",
+              "地理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.multibeam-bathymetry-echo-depth-versus-survey-coverage",
+              "unlocks": "geography.ocean-margin-active-passive-profiles-and-sediment-record",
+              "strength": "helpful",
+              "reason": "先确定海底深度和未测范围，再把海沟与陆缘剖面和俯冲证据对读，避免仅凭一个凹槽判断构造类型。"
+            },
+            "subjects": [
+              "地理",
+              "地理"
+            ],
+            "cross_subject": false
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/chemistry-senior-luke-and-historical-material-practice.md",
+      "content/textbooks/geography-senior-webb-oceanography.md"
+    ],
+    "scope": "鲁科版化学选择性必修的晶胞与高分子、历史人教选修的材料和资料判读8项。Webb《Introduction to Oceanography》作为高中地理拓展材料增加10项，涉及洋盆、海底地形、海水与河口过程。模拟练习的记录和实际现场观察分别核对。",
+    "book_gaps_closed_by_subject": {
+      "化学": 8,
+      "地理": 7
+    }
+  },
   "next_focus": {
-    "subject": "优先九科已登记 8,352 个知识点，8,350 个已有同页基础和迁移题，剩余 2 个均在高中生物。其他八科有 1,043 个待配。优先九科按版本、册次另有 822 处待配。继续核对教材实际版别和课内细分知识点，小语种后置。",
+    "subject": "优先九科已登记 8,352 个知识点，8,350 个已有同页基础和迁移题，剩余 2 个均在高中生物。其他八科有 1,043 个待配。优先九科按版本、册次另有 807 处待配。继续核对教材实际版别和课内细分知识点，小语种后置。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
