@@ -121,3 +121,15 @@
 | 高一 · [第47页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/427544e3-c3cf-429d-a7c8-ec5b9870c60d.t/zh-CN/1754905524908/transcode/image/56.jpg) | 2.3 信息系统中的计算机和移动终端 | 按部件作用核对输入、内外存与处理的分工 |
 | 高二 · [第45页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/73d77674-3313-490c-a1ab-b6c764000e0e.t/zh-CN/1754905524084/transcode/image/54.jpg) | 2.3 互联网接入技术 | 区分穿戴终端本地功能与联网交换 |
 | 高二 · [第45页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/73d77674-3313-490c-a1ab-b6c764000e0e.t/zh-CN/1754905524084/transcode/image/54.jpg) | 2.3 互联网接入技术 | 区别大文件传输速率、实时往返等待和接入范围 |
+
+## OpenStax《天文学》第二版选练
+
+天文相关选练可分别从本书相应图表进入。图中的观测、模型线和题设资料按各自含义解读。
+
+| 原页 | 选练 |
+| --- | --- |
+| [第 809 页](https://peachf.org/images/Science/AstronomyTextOpenStax.pdf#page=824) | 用连续近日点方向检验引力模型 |
+| [第 909 页](https://peachf.org/images/Science/AstronomyTextOpenStax.pdf#page=924) | 比较M87气体光谱与近区辐射图像 |
+| [第 826 页](https://peachf.org/images/Science/AstronomyTextOpenStax.pdf#page=841) | 用两个地点的波形记录检验并合预言 |
+| [第 1002 页](https://peachf.org/images/Science/AstronomyTextOpenStax.pdf#page=1017) | 用多波段谱形检查热辐射解释 |
+| [第 957 页](https://peachf.org/images/Science/AstronomyTextOpenStax.pdf#page=972) | 从星系外缘转速判断额外引力证据 |

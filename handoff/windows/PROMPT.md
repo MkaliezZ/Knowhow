@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,430 个知识点，其中 8,428 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 542 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,430 个知识点，其中 8,428 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 530 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+物理、地理和数学新增 18 项定向选练，配套 10 道原创题、3 条同科关系和 3 条跨科关系。《天文学》第二版的 8 项原页题用轨道、光谱、射电图像和引力波对照不同观测。OpenStax 高中《Physics》的 5 项原页题补充热机史、波包、成像和模型预测。两册资料补齐物理 9 处、地理 3 处已登记册次缺口。宾州州立大学 STAT 414 的 5 项数学选练可直达官网编号小节，按网页来源登记。 [物理天文学](../../content/standards/physics.md#openstax天文学第二版选练) · [地理天文学](../../content/standards/geography.md#openstax天文学第二版选练) · [高中物理原页](../../content/standards/physics-elective-page-practice.md) · [概率论原课小节](../../content/textbooks/math-senior-historical-and-extension.md)
 
 英语、生物、历史和地理补齐 33 处已登记册次缺口。人教八上英语新增聚会讨论，九下新增习俗与传说、直接引语两项读写练习。九下公开转录的 20 组原题接入经核对的同版书影。北师大八上生物补齐呼吸健康和鸟类发育两项，高中生物补入生态监测与地方选修资料，高中历史可用口述资料核对访问、署名和保存记录，地理可按联合国贸发会议报告区分贸易份额和金额。新增 16 项独立活动、14 道题、2 条同科关系和 3 条跨科关系。 [人教英语八上](../../content/textbooks/english-junior-pep-grade8-upper.md) · [人教英语九下](../../content/textbooks/english-junior-pep-grade9-lower.md) · [九下转录选练](../../content/textbooks/english-junior-pep-grade9-lower-sample.md) · [生物原页与课标](../../content/standards/biology.md#北师大八上与高中保护资料选练) · [口述历史](../../content/textbooks/history-source-reading-steel-cooperation-and-records.md) · [国际贸易统计](../../content/standards/geography.md#联合国贸发会议贸易统计资料)
 

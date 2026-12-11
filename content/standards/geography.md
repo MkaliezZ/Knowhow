@@ -177,3 +177,13 @@ Webb《海洋学导论》作为高三拓展读物，8 个登记点现均可在�
 ## 联合国贸发会议贸易统计资料
 
 《2025年国际贸易主要统计与趋势》有两项同页选练。第3页区分货物与服务贸易额及其增速。第24页读贸易伙伴的份额变化，练习用题设总额换算贸易金额，并判断图表能否支持有关实物量的结论。 [报告第3页](https://unctad.org/system/files/official-document/ditctab2026d1_en.pdf#page=13) · [报告第24页](https://unctad.org/system/files/official-document/ditctab2026d1_en.pdf#page=34)
+
+## OpenStax《天文学》第二版选练
+
+天文相关选练可分别从本书相应图表进入。图中的观测、模型线和题设资料按各自含义解读。
+
+| 原页 | 选练 |
+| --- | --- |
+| [第 862 页](https://peachf.org/images/Science/AstronomyTextOpenStax.pdf#page=877) | 对照模拟星流和星表观测 |
+| [第 220 页](https://peachf.org/images/Science/AstronomyTextOpenStax.pdf#page=235) | 从轨道示意与观察方向读共面信息 |
+| [第 191 页](https://peachf.org/images/Science/AstronomyTextOpenStax.pdf#page=206) | 用角分辨能力判断能否分开邻近光点 |

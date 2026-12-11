@@ -4,6 +4,20 @@
 
 本页新增的 43 项活动可从 22 个教材或专题入口进入，涉及 21 种书或资料。每项都能从同一页练一道基础题和一道迁移题。链接直接打开原页，表中使用印刷页码。另可选练下方历次登记的人教 A 版《选修2-2》、OpenStax《Calculus Volume 1》和佐治亚理工学院《Interactive Linear Algebra》。
 
+## STAT 414 的在线原课选练
+
+高三选修拓展使用宾夕法尼亚州立大学统计系开设的公开课。五个编号小节均可从原文直达，基础与迁移共用题库已有的十道题。课程按网页小节编排，五处均另记在网页原文覆盖项下。 [课程与授权说明](https://online.stat.psu.edu/stat414/)
+
+| 官方原课小节 | 学习任务 |
+| --- | --- |
+| [14.6 Uniform Distributions](https://online.stat.psu.edu/stat414/Lesson14#uniform-distributions) | 按支持区间裁剪观察窗口再算概率 |
+| [14.7 Uniform Properties](https://online.stat.psu.edu/stat414/Lesson14#uniform-properties) | 按端点中点与宽度核对换尺度后的期望和方差 |
+| [17.1 Two Discrete Random Variables](https://online.stat.psu.edu/stat414/Lesson17#two-discrete-random-variables) | 由边缘概率逐格核对联合表能否分解 |
+| [18.3 Understanding Rho](https://online.stat.psu.edu/stat414/Lesson18#understanding-rho) | 计算联合乘积的期望，再检查零协方差的反例 |
+| [21.2 Joint PDF of X and Y](https://online.stat.psu.edu/stat414/Lesson21#joint-pdf-of-x-and-y) | 用二维正态联合结构判断倾斜方向与零相关的含义 |
+
+第18.3节用例18.5说明零相关仍可能存在依赖；第21.2节的零相关与独立等价需要联合正态这个前提。
+
 ## 现行高中教材
 
 在沪教版必修第一册检验函数的定义域怎样影响可逆性。

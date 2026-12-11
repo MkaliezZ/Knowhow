@@ -121,3 +121,15 @@
 | [选修3 · 近代物理学初步 · 3.4.1 · 第41页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762761470592.pdf#page=44) | 从不同尺度的现象辨别基本相互作用的作用范围 | 本条涉及四种基本相互作用。题组从已知的现象和尺度出发，比较适用的模型。 |
 
 数学课用固定比值判断正比例，可迁移到给定声速下的回波测距。按单位量比较不同规模的记录，可用于区分总结合能和平均每核子的结合能。声波的周期和振幅、选择模型时的尺度条件、系统边界与动量守恒也分别连接到对应的物理活动。
+
+## OpenStax 高中《Physics》选修阅读
+
+五个活动按原书英文节名和章名进入，均安排在十二年级选练。《Physics》是 OpenStax 的高中开放教材，文件页比印刷页大 12。 [出版方书目](https://openstax.org/details/books/physics)
+
+| 原书印刷页 | 可以据此判断什么 |
+| --- | --- |
+| [第291页](https://assets.openstax.org/oscms-prodcms/media/documents/Physics_-_WEB.pdf#page=303) | 图9.5旁的正文比较早期蒸汽机的往复运动和瓦特机组的旋转输出。原页可以解释部分机器能怎样获得动力；题中的厂址变化另需交通、能源和工厂记录。 |
+| [第756页](https://assets.openstax.org/oscms-prodcms/media/documents/Physics_-_WEB.pdf#page=768) | 图22.15以前后独立的测量落点表示电子位置分布，深色区域有较大概率。同页说明位置与同方向动量的不确定关系；图上没有绘出动量分布。 |
+| [第782页](https://assets.openstax.org/oscms-prodcms/media/documents/Physics_-_WEB.pdf#page=794) | 图22.40说明成对信号的探测记录怎样参与形成影像。下方正文介绍电离作用可能影响组织并讨论其治疗用途。读题限于区分图像表示与作用目的。 |
+| [第809页](https://assets.openstax.org/oscms-prodcms/media/documents/Physics_-_WEB.pdf#page=821) | 前半页图23.16表示从光子产生电子和正电子，正文另述电子与正电子相遇可湮灭并释放光子。图中的两条轨迹不表示一次湮灭事件。 |
+| [第814页](https://assets.openstax.org/oscms-prodcms/media/documents/Physics_-_WEB.pdf#page=826) | 23.3节开头对比得到观测支持的电弱统一与待检验的进一步统一。正文先给出载体粒子和质量的预言，再记述1983年的观测。 |

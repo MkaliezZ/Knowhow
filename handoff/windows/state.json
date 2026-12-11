@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "current_english_volumes_field_ecology_history_archives_and_trade",
+  "latest_verified_batch": "openstax_astronomy_physics_and_penn_state_probability",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -48947,8 +48947,620 @@
     ],
     "scope": "人教初中英语、生物保护与发育观察、高中口述历史资料、UNCTAD 贸易统计。"
   },
+  "openstax_astronomy_physics_and_penn_state_probability": {
+    "baseline_commit": "ac9baee1238de7d9f5dde4b1ac7f5ad11c310432",
+    "previous": {
+      "topics": 24464,
+      "questions": 132865,
+      "diagnostic_questions": 132849,
+      "diagnostic_topics": 24400,
+      "links": 34453,
+      "cross_subject_links": 5364,
+      "paired_diagnostic_topics": 23435,
+      "unpaired_diagnostic_topics": 965
+    },
+    "current": {
+      "topics": 24464,
+      "questions": 132875,
+      "diagnostic_questions": 132859,
+      "diagnostic_topics": 24400,
+      "links": 34459,
+      "cross_subject_links": 5367,
+      "paired_diagnostic_topics": 23435,
+      "unpaired_diagnostic_topics": 965
+    },
+    "delta": {
+      "topics": 0,
+      "questions": 10,
+      "diagnostic_questions": 10,
+      "diagnostic_topics": 0,
+      "links": 6,
+      "cross_subject_links": 3,
+      "paired_diagnostic_topics": 0,
+      "unpaired_diagnostic_topics": 0
+    },
+    "book_gaps_closed_by_subject": {
+      "物理": 9,
+      "地理": 3,
+      "数学": 0
+    },
+    "declared_question_text_corrections": [],
+    "verified_utc": "2026-12-11T00:12:13.233395+00:00",
+    "subjects": {
+      "astronomy": {
+        "activities": 8,
+        "new_topics": 0,
+        "new_questions": 7,
+        "reused_questions": 9,
+        "new_links": 3,
+        "cross_subject_links": 2,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 7,
+        "source_groups": {
+          "physics-astro": 5,
+          "geography-astro": 3
+        }
+      },
+      "physics-openstax": {
+        "activities": 5,
+        "new_topics": 0,
+        "new_questions": 3,
+        "reused_questions": 7,
+        "new_links": 2,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 5,
+        "source_groups": {
+          "openstax-highschool-physics": 5
+        }
+      },
+      "math": {
+        "activities": 5,
+        "new_topics": 0,
+        "new_questions": 0,
+        "reused_questions": 10,
+        "new_links": 1,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "psu414": 5
+        }
+      }
+    },
+    "independent_activities": 18,
+    "previously_existing_activities_reexposed": 0,
+    "practice_question_ids": 36,
+    "distinct_source_pages": 18,
+    "source_files": 6,
+    "original_book_coverage": [
+      {
+        "subject": "地理",
+        "edition": "莱斯大学 OpenStax（大学开放教材补充）",
+        "volume": "Astronomy 2e",
+        "registered_topics": 12,
+        "observation_only": 0,
+        "with_page_reference": 12,
+        "with_page_anchored_practice": 12,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "物理",
+        "edition": "OpenStax 大学天文学（高中选修拓展读物）",
+        "volume": "Astronomy 2e",
+        "registered_topics": 4,
+        "observation_only": 0,
+        "with_page_reference": 4,
+        "with_page_anchored_practice": 4,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "物理",
+        "edition": "OpenStax 高中物理（选修拓展）",
+        "volume": "Physics",
+        "registered_topics": 5,
+        "observation_only": 0,
+        "with_page_reference": 5,
+        "with_page_anchored_practice": 5,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "数学",
+        "edition": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+        "volume": "STAT 414 · Introduction to Probability Theory",
+        "registered_topics": 5,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "math.elective-calculate-uniform-distribution-mean-and-variance-by-tracking-shifts-and-scales",
+          "math.elective-calculate-uniform-interval-probabilities-from-length-proportions-and-check-support",
+          "math.elective-compute-covariance-from-joint-values-and-separate-zero-covariance-from-independence",
+          "math.elective-interpret-bivariate-normal-parameters-as-centers-scales-and-tilt",
+          "math.elective-recover-marginal-distributions-from-a-joint-probability-table-and-check-independence-cell-by-cell"
+        ]
+      }
+    ],
+    "priority_nine": {
+      "topics": 8430,
+      "paired": 8428,
+      "diagnostic_questions": 98653
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1503,
+      "diagnostic_questions": 7138
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 535,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 303,
+        "unpaired_topic_volume_placements": 530
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 232,
+        "unpaired_topic_volume_placements": 1539
+      }
+    },
+    "sources": {
+      "https://peachf.org/images/Science/AstronomyTextOpenStax.pdf": {
+        "sha256": "6a9b0699dd8b3f7e3a0744b22d066b4cdd62d6130798b6869696915ed721154f",
+        "method": "three independent matching byte ranges",
+        "retrieved_from": "https://peachf.org/images/Science/AstronomyTextOpenStax.pdf",
+        "sampled_bytes": 49152,
+        "matched_ranges": 3
+      },
+      "https://assets.openstax.org/oscms-prodcms/media/documents/Physics_-_WEB.pdf": {
+        "sha256": "a3f75487411ef13d0270c65fc801ceff2b28e6b339afed9b407fe477f7e8453e",
+        "method": "three independent matching byte ranges",
+        "retrieved_from": "https://assets.openstax.org/oscms-prodcms/media/documents/Physics_-_WEB.pdf",
+        "sampled_bytes": 49152,
+        "matched_ranges": 3
+      },
+      "https://online.stat.psu.edu/stat414/Lesson14": {
+        "sha256": "54f82fe3b005134c624a46d0c385aac150701165eab7b12fa7fb249d4fe61a2c",
+        "method": "full HTML byte comparison via the Windows HTTPS client",
+        "retrieved_from": "https://online.stat.psu.edu/stat414/Lesson14",
+        "sampled_bytes": 165900,
+        "matched_ranges": 1
+      },
+      "https://online.stat.psu.edu/stat414/Lesson17": {
+        "sha256": "ccfcb2dd3c84e492d4a9f920adc76a2018d05b42a6aa5b266cb0b2bde1d5ed24",
+        "method": "full HTML byte comparison via the Windows HTTPS client",
+        "retrieved_from": "https://online.stat.psu.edu/stat414/Lesson17",
+        "sampled_bytes": 98905,
+        "matched_ranges": 1
+      },
+      "https://online.stat.psu.edu/stat414/Lesson18": {
+        "sha256": "fee05e3186546d7e148196778b4b041c59cd82840c577776a1f1e84fa248bffc",
+        "method": "full HTML byte comparison via the Windows HTTPS client",
+        "retrieved_from": "https://online.stat.psu.edu/stat414/Lesson18",
+        "sampled_bytes": 123231,
+        "matched_ranges": 1
+      },
+      "https://online.stat.psu.edu/stat414/Lesson21": {
+        "sha256": "c2d77bd680ef0aa2e2ce4bcad6c90bb5ecd58a94d0c61da0375e8cc6deb9c695",
+        "method": "full HTML byte comparison via the Windows HTTPS client",
+        "retrieved_from": "https://online.stat.psu.edu/stat414/Lesson21",
+        "sampled_bytes": 92167,
+        "matched_ranges": 1
+      }
+    },
+    "verification": {
+      "release_sha256": "58f1b9fd6f11798c8b7be68b795335a71c6a7be95bc6c30437828d7ffadf5b3d",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 306,
+        "interrupted": 18,
+        "edges": 6,
+        "activities": 18,
+        "correct_grades": 72,
+        "incorrect_grades_with_feedback": 36,
+        "completed_corrected_retries": 18,
+        "resumed_after_restart": 18,
+        "browser_graded": 36,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 18,
+        "browser_history_resumed": 18,
+        "separate_platform_and_direct_url": 18,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 101,
+        "completed_two_answer_sessions": 236,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 59,
+        "distinct_question_pairs": 24,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 90,
+        "interrupted": 5,
+        "edges": 0,
+        "activities": 5,
+        "correct_grades": 20,
+        "incorrect_grades_with_feedback": 10,
+        "completed_corrected_retries": 5,
+        "resumed_after_restart": 5,
+        "browser_graded": 10,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 5,
+        "browser_history_resumed": 5,
+        "separate_platform_and_direct_url": 5,
+        "sole_direct_url": 0
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 6,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "地理",
+          "grade": 12,
+          "volumes": 190
+        },
+        {
+          "subject": "数学",
+          "grade": 12,
+          "volumes": 79
+        },
+        {
+          "subject": "物理",
+          "grade": 12,
+          "volumes": 17
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 18,
+      "relation_scope": {
+        "topics": 24464,
+        "links": 34459,
+        "same": 29092,
+        "cross": 5367,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1130,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4945,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 522,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 939,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 583,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 789,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1530,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1020,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 279,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "geography.planet-orbit-structure-from-plan-and-edge-views",
+              "unlocks": "physics.match-curved-spacetime-predictions-to-clock-lensing-or-orbital-evidence",
+              "strength": "helpful",
+              "reason": "先用轨道方位和参考平面读行星运动，再区分同一行星在相邻多圈中近日点的方向变化。"
+            },
+            "subjects": [
+              "地理",
+              "物理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.compare-black-hole-evidence-from-orbits-surrounding-light-and-merger-waves",
+              "unlocks": "physics.distinguish-gravitating-mass-evidence-from-accelerated-expansion-evidence",
+              "strength": "helpful",
+              "reason": "先从中心附近的气体运动辨认集中引力质量的证据，再比较多个外缘半径的转速，检查还需要怎样的空间质量分布。"
+            },
+            "subjects": [
+              "物理",
+              "物理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.use-returned-frequency-shifts-to-infer-only-the-radial-motion-component",
+              "unlocks": "geography.milky-way-assembly-stellar-motion-and-chemical-traces",
+              "strength": "helpful",
+              "reason": "先把光谱位移读成视线方向运动，再结合天球位置和自行判断一组恒星是否可能属于同一星流。"
+            },
+            "subjects": [
+              "物理",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.record-electric-charge-with-a-sign-unit-and-an-integer-count-of-elementary-charges",
+              "unlocks": "physics.use-antiparticle-quantum-numbers-and-conservation-to-interpret-annihilation",
+              "strength": "helpful",
+              "reason": "先用带正负号的电荷记录核对等量异号电荷之和，再比较电子和正电子湮灭前后系统的总电荷。"
+            },
+            "subjects": [
+              "物理",
+              "物理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.use-new-measurements-to-validate-a-function-model-outside-its-fit-points",
+              "unlocks": "physics.distinguish-tested-unification-from-an-open-unified-theory-by-new-predictions",
+              "strength": "helpful",
+              "reason": "数学中用未参与拟合的数据检验模型；在电弱理论史料中，也先找观测前已经明确的预言，再与后来的独立观测比较。"
+            },
+            "subjects": [
+              "数学",
+              "物理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "math.paired-infer-the-correlation-sign-from-products-of-centered-paired-deviations",
+              "unlocks": "math.elective-compute-covariance-from-joint-values-and-separate-zero-covariance-from-independence",
+              "strength": "helpful",
+              "reason": "由成对离差乘积的正负过渡到按联合概率给各乘积加权，能解释协方差的符号以及不同格子贡献的相互抵消。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "book_scope": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 18,
+        "wrong_grade_exclusions": 198,
+        "new_questions": 10,
+        "unchanged_questions": 26
+      },
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r85-qa-run-20261210-160954-326381\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "unchanged_questions_replayed": 26,
+      "unchanged_audio_replayed": {},
+      "originals_kept": true,
+      "original_chapter_aliases": 34,
+      "compiled_question_types": {
+        "choice": 32,
+        "number": 4
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/standards/geography.md",
+      "content/standards/physics-elective-page-practice.md",
+      "content/standards/physics.md",
+      "content/textbooks/math-senior-historical-and-extension.md"
+    ],
+    "scope": "OpenStax 天文学与高中物理原页、宾州州立大学概率论官网小节。",
+    "official_html_sections": 5
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,430 个知识点，8,428 个已有同页基础和迁移题。九科按版本册次仍有 542 处待配，其他八科另有 963 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,430 个知识点，8,428 个已有同页基础和迁移题。九科按版本册次仍有 530 处待配，其他八科另有 963 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
