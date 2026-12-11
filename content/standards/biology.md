@@ -300,3 +300,9 @@ hCG 是一种人体激素。两页审评摘要都是课堂补充资料，供学�
 世界气象组织等机构的2022年版臭氧评估问答为高二提供了原始图例。第17问从印刷第54页开始，图 Q17-1 和本题所据的两条辐射说明都在下一页。
 
 - 比较两份观测记录，判明哪份测量更直接地回答温室效应问题。再给一份只有全球平均气温的生态报告补上相应证据。 横轴表示1750至2019年间辐射强迫的变化，单位为瓦每平方米。它不能直接给出地表紫外线强度。 [印刷第55页，PDF第60页](https://csl.noaa.gov/assessments/ozone/2022/downloads/twentyquestions.pdf#page=60)
+
+## 化石记录、性状频率与湿地模型
+
+- 八年级 · 许多柔软结构难以保存为化石。学生先判断这会影响哪些生物留在记录中，再比较上下层有化石、中间层样本稀少的情境，解释为何不能单凭这一层确定灭绝。 [原件印刷第15页，PDF第16页](https://humanorigins.si.edu/sites/default/files/231017_HallofHumanOrigins_EducatorGuide_updated2023.pdf#page=16)
+- 八年级 · 学生先判断稀少的性状能否为显性，再用一个题设中的作物留种例区分显隐性与在特定环境下留下后代的多少。原指南第3页提供概念说明，例中的作物资料由迁移题给出。 [原件印刷第3页，PDF第3页](https://teach.genetics.utah.edu/content/heredity/files/An-Inventory-of-My-Traits_teacher.pdf#page=3)
+- 高二 · 学生先用水流量解释为什么出水浓度降低不能直接证明污染物总量减少，再对照表2把去除百分率、单位面积年去除量和全湿地年去除量区分开。表中结果来自情景模型。 [原件印刷第14页，PDF第14页](https://journals.uvm.edu/jeed/article/305/galley/453/download/#page=14)

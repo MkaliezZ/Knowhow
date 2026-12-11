@@ -10185,6 +10185,21 @@
             "biology.dominance-is-not-prevalence-or-fitness.q1",
             "biology.dominance-is-not-prevalence-or-fitness.q3"
           ]
+        },
+        {
+          "name": "犹他大学遗传科学学习中心学校教案",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 8,
+          "band": "初中",
+          "unit": "机构配套案例",
+          "chapter": "性状调查教师指南 · 第3页 · 显性、常见与环境中的优势",
+          "location": "印刷第 3 页（PDF 第 3 页）。指南举出两种常见误解：一个性状在群体中常见并不说明它更有利；显性也不代表在群体中更常见。",
+          "reference": "https://teach.genetics.utah.edu/content/heredity/files/An-Inventory-of-My-Traits_teacher.pdf#page=3",
+          "reader": "https://teach.genetics.utah.edu/content/heredity/files/An-Inventory-of-My-Traits_teacher.pdf",
+          "diagnostic_questions": [
+            "biology.dominance-is-not-prevalence-or-fitness.q2",
+            "biology.dominance-is-not-prevalence-or-fitness.q3"
+          ]
         }
       ]
     },
@@ -10643,6 +10658,21 @@
           "diagnostic_questions": [
             "biology.fossil-record-gaps-preservation-sampling.q1",
             "biology.fossil-record-gaps-preservation-sampling.q3"
+          ]
+        },
+        {
+          "name": "史密森学会人类起源教育资源",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 8,
+          "band": "初中",
+          "unit": "机构配套案例",
+          "chapter": "人类起源馆教师指南 · 第15页 · 化石缺口允许哪些推断",
+          "location": "印刷第 15 页（PDF 第 16 页）。化石形成和保存需要一定条件。较难保存的结构会使可发现的化石记录偏向特定生物；一处岩层样本很少，也会限制对生物是否消失的判断。",
+          "reference": "https://humanorigins.si.edu/sites/default/files/231017_HallofHumanOrigins_EducatorGuide_updated2023.pdf#page=16",
+          "reader": "https://humanorigins.si.edu/evidence/human-fossils",
+          "diagnostic_questions": [
+            "biology.fossil-record-gaps-preservation-sampling.q2",
+            "biology.fossil-record-gaps-preservation-sampling.q4"
           ]
         }
       ]
@@ -24020,6 +24050,21 @@
           "diagnostic_questions": [
             "biology.ecology-constructed-wetland-inflow-residence-and-outflow-evidence.q1",
             "biology.ecology-constructed-wetland-inflow-residence-and-outflow-evidence.q3"
+          ]
+        },
+        {
+          "name": "研究者原始人工湿地案例",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "湿地研究表2 · 第14页 · 分清去除比例与单位面积年去除量",
+          "location": "印刷第 14 页（PDF 第 14 页）。研究者在入流水量相同的模型情景中比较湿地面积、停留时间和氮磷去除量。表2把去除百分率与每公顷每年的去除量分别列出。",
+          "reference": "https://journals.uvm.edu/jeed/article/305/galley/453/download/#page=14",
+          "reader": "https://journals.uvm.edu/jeed/article/id/305/",
+          "diagnostic_questions": [
+            "biology.ecology-constructed-wetland-inflow-residence-and-outflow-evidence.q2",
+            "biology.ecology-constructed-wetland-inflow-residence-and-outflow-evidence.table2-share-area-year-transfer"
           ]
         }
       ]
@@ -38048,6 +38093,18 @@
       "prerequisite": "geography.greenhouse-longwave-energy-imbalance-and-multi-year-evidence",
       "unlocks": "biology.ecology-greenhouse-warming-versus-ozone-ultraviolet-mechanisms",
       "reason": "先根据地表发出的长波判断热量收支，再分辨温室效应应核对红外交换、臭氧防护作用应核对紫外或臭氧观测。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "biology.separate-fossil-impressions-from-inferred-features-in-a-reconstruction",
+      "unlocks": "biology.fossil-record-gaps-preservation-sampling",
+      "reason": "从一个标本上缺少某结构，先区分没有留痕和生物没有该结构，再把同样的证据限制应用到一段岩层里未发现某类化石的情形。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-unit-rate-choice-by-division",
+      "unlocks": "biology.ecology-constructed-wetland-inflow-residence-and-outflow-evidence",
+      "reason": "先在面积不同的花坛中区分总粒数和每平方米粒数，再辨认湿地表格中的每公顷年去除量与全湿地年去除量。",
       "strength": "helpful"
     }
   ],
@@ -81718,6 +81775,22 @@
         "乙的校园出现次数较少，就能替代丙的全球风险评估"
       ],
       "correct": 0
+    },
+    {
+      "id": "biology.ecology-constructed-wetland-inflow-residence-and-outflow-evidence.table2-share-area-year-transfer",
+      "topic": "biology.ecology-constructed-wetland-inflow-residence-and-outflow-evidence",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "一份展板把湿地模型表2的两列并排展示。入流水量相同，面积减半后，总氮去除比例由36.4%变为23.4%；两列括号内都是10.4，单位是千克总氮／公顷／年。哪句话适合作为这两列的说明？",
+      "options": [
+        "每公顷每年的去除量相同，所以整片湿地的年去除总量也相同。",
+        "去除比例降低，每公顷每年的去除量相同；按表中数值换算，面积减半的情景每年去除的总量更小。",
+        "去除比例降低，说明每公顷每年的去除量也由36.4千克降到23.4千克。"
+      ],
+      "correct": 1,
+      "hint": "比较括号内外的单位，再想一想，求整片湿地的年总量还要乘哪个量。",
+      "feedback": "36.4%和23.4%是去除比例。10.4是单位面积年去除量；按表中给出的数值，它乘以各自面积才得到整片湿地的年去除总量。"
     }
   ]
 }

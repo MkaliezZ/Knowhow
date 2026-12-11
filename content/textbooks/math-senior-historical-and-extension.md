@@ -210,3 +210,7 @@
 ## 比较两个近频纯音的拍频和载频
 
 加州大学戴维斯分校《Physics 7C · General Physics》第 8.6 节同时给出频率差与算术平均值。由这两个量，学生可以分开判断响度每秒增强几次以及听到的音高接近哪个频率。页脚为 8.6.3，同页的和差化积推导也解释了慢包络的正、负峰都对应一次响度增强。[原书 PDF 第 138 页](https://downloads.libretexts.org/api/v1/download/phys-1991/pdf#page=138)
+
+## 从预测概率到分类阈值
+
+伯克利 Data 100 2023 年暑期课程第 19 讲的课件第 46 页并列给出概率公式和分类规则。先求模型分数为零时的概率，再对同一个预测值调整阈值，判断分类怎样改变。高三选修拓展的原讲义入口继续提供原题组。[第 19 讲课件第 46 页](https://docs.google.com/presentation/d/1T7GB3F9CHZQ8Rq__UPDh-AMFbrBHeKMvuMrXUv6rPYk/export/pdf#page=46)

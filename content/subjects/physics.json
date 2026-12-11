@@ -33636,6 +33636,21 @@
             "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface.r76-guangdong-b2-p47-basic",
             "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface.r76-guangdong-b2-p47-transfer"
           ]
+        },
+        {
+          "name": "沪科教版普通高中信息技术（跨学科）",
+          "volume": "选修 开源硬件项目设计",
+          "grade": 12,
+          "band": "高中",
+          "unit": "项目三 设计制作低头报警器——实现数据的输入、处理与输出",
+          "chapter": "项目三 · 印刷第35页 · 沿测距读数追踪接口并比较传输耗时",
+          "location": "印刷第35页（文件第42页）· 图2-10。数据经接口进入处理流程，结果送到串口监视器；旁栏说明通信速率。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a7c6605b-4247-4562-9506-7e30022b488e.t/zh-CN/1772437672806/transcode/image/42.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a7c6605b-4247-4562-9506-7e30022b488e&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface.q2",
+            "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface.q4"
+          ]
         }
       ]
     },
@@ -47482,6 +47497,12 @@
       "unlocks": "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence",
       "strength": "helpful",
       "reason": "先确定仪器能分辨的最小变化，再判断接近零的读数是否充分，并用独立磁响应核对转变。"
+    },
+    {
+      "prerequisite": "it.trace-sensor-gateway-display",
+      "unlocks": "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface",
+      "strength": "helpful",
+      "reason": "先沿传感、传输、显示三段追踪读数，再区分接口传输与程序运算，并用各段耗时判断应先比较哪一段。"
     }
   ],
   "questions": [

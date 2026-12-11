@@ -110158,6 +110158,21 @@
             "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold.isl-l2-basic",
             "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold.isl-l2-transfer"
           ]
+        },
+        {
+          "name": "加州大学伯克利分校公开教材 · 选修拓展",
+          "volume": "Principles and Techniques of Data Science · Summer 2023",
+          "grade": 12,
+          "band": "高中",
+          "unit": "19.1 Decision Boundaries 与 19.4 Changing the Classification Threshold",
+          "chapter": "第19讲 · 课件第46页 · 用阈值把预测概率转成类别",
+          "location": "课件第46页（PDF 文件第46页）· Thresholds。同页给出线性分数到sigmoid概率的公式；既有基础题取s=0，p=0.5。",
+          "reference": "https://docs.google.com/presentation/d/1T7GB3F9CHZQ8Rq__UPDh-AMFbrBHeKMvuMrXUv6rPYk/export/pdf#page=46",
+          "reader": "https://ds100.org/course-notes-su23/logistic_regression_2/logistic_reg_2.html#changing-the-classification-threshold",
+          "diagnostic_questions": [
+            "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold.q1",
+            "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold.q3"
+          ]
         }
       ]
     },
@@ -156606,6 +156621,12 @@
       "unlocks": "math.elective-separate-the-beat-rate-from-the-average-frequency-when-superposing-close-pure-tones",
       "strength": "helpful",
       "reason": "先能从振幅大小判断声音强弱，再根据两纯音叠加的振幅包络，辨认正峰与负峰都对应响度增强。"
+    },
+    {
+      "prerequisite": "math.stat-preselect-a-decision-threshold-and-report-uncertainty-when-a-sample-is-near-it",
+      "unlocks": "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold",
+      "strength": "helpful",
+      "reason": "先把阈值写成明确的判别规则，再比较同一模型概率在两道阈值下的分类结果。"
     }
   ],
   "questions": [
