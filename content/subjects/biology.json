@@ -15003,6 +15003,36 @@
             "biology.inheritance-linked-loci-parental-and-recombinant-classes.q1",
             "biology.inheritance-linked-loci-parental-and-recombinant-classes.q3"
           ]
+        },
+        {
+          "name": "OpenStax 高中 AP Biology 配套读本",
+          "volume": "高中 AP 学生读本（学科拓展）",
+          "grade": 10,
+          "band": "高中",
+          "unit": "13.1 Chromosomal Theory and Genetic Linkages · recombination",
+          "chapter": "13.1 Chromosomal Theory and Genetic Linkages · recombination · 第520页 · 以题给起始组合辨认亲本型和重组型",
+          "location": "印刷第 520 页（PDF第 529 页）· 2018年版。原页正文用AB/ab说明同源染色体上的起始组合，并把AB、ab与Ab、aB分为亲本型和非亲本型。",
+          "reference": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=529",
+          "reader": "https://openstax.org/details/books/biology-ap-courses",
+          "diagnostic_questions": [
+            "biology.inheritance-linked-loci-parental-and-recombinant-classes.q1",
+            "biology.inheritance-linked-loci-parental-and-recombinant-classes.q3"
+          ]
+        },
+        {
+          "name": "OpenStax 高中 AP Biology 配套读本",
+          "volume": "高中 AP 学生读本（学科拓展）",
+          "grade": 10,
+          "band": "高中",
+          "unit": "13.1 Chromosomal Theory and Genetic Linkages · recombination",
+          "chapter": "13.1 Chromosomal Theory and Genetic Linkages · recombination · 第521页 · 合并两类重组计数并限定接近50%的结论",
+          "location": "印刷第 521 页（PDF第 530 页）· 2018年版。图13.3并列不同染色体、同一染色体无互换及远距位点的简化模型，列四类后代与重组比例；图下注释说明远距同染色体情形也可呈近独立分配。",
+          "reference": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=530",
+          "reader": "https://openstax.org/details/books/biology-ap-courses",
+          "diagnostic_questions": [
+            "biology.inheritance-linked-loci-parental-and-recombinant-classes.q2",
+            "biology.inheritance-linked-loci-parental-and-recombinant-classes.q4"
+          ]
         }
       ]
     },
@@ -16106,6 +16136,21 @@
           "location": "印刷第 88 页 · 第 5 章第 2 节 · 用四个配子计数反推不分离发生的阶段",
           "reference": "https://jks-ai.bdfz.net/pdf/f89f0368-11c8-4a21-a767-a9102c9ce872#page=97",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89f0368-11c8-4a21-a767-a9102c9ce872&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.inheritance-meiotic-nondisjunction-from-gamete-pattern.q1",
+            "biology.inheritance-meiotic-nondisjunction-from-gamete-pattern.q3"
+          ]
+        },
+        {
+          "name": "OpenStax 高中 AP Biology 配套读本",
+          "volume": "高中 AP 学生读本（学科拓展）",
+          "grade": 10,
+          "band": "高中",
+          "unit": "13.2 Chromosomal Basis of Inherited Disorders · nondisjunction",
+          "chapter": "13.2 Chromosomal Basis of Inherited Disorders · nondisjunction · 第528页 · 比较两轮不分离的四配子结果与单个样本局限",
+          "location": "印刷第 528 页（PDF第 537 页）· 2018年版。图13.6把第一次和第二次分裂的不分离并列，标出n+1、n−1与n的四个结果；两种模型都可出现单个多一条的结果。",
+          "reference": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=537",
+          "reader": "https://openstax.org/details/books/biology-ap-courses",
           "diagnostic_questions": [
             "biology.inheritance-meiotic-nondisjunction-from-gamete-pattern.q1",
             "biology.inheritance-meiotic-nondisjunction-from-gamete-pattern.q3"
@@ -37830,6 +37875,12 @@
       "unlocks": "biology.distinguish-fern-sorus-sporangium-and-spore-in-a-leaf-image",
       "strength": "helpful",
       "reason": "先在照片中确定所数对象并逐一标记，再明确蕨叶照片数的是囊群这一层；局部囊群的标记数不能直接当作内部孢子总数。"
+    },
+    {
+      "prerequisite": "math.relative-frequency",
+      "unlocks": "biology.inheritance-linked-loci-parental-and-recombinant-classes",
+      "strength": "helpful",
+      "reason": "把已判定的两类重组观察数相加，再除以本次所有后代数，得到样本中的相对频率；该观察比例不能单独确定两位点的实际位置。"
     }
   ],
   "questions": [

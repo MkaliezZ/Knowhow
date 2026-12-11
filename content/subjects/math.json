@@ -113124,6 +113124,21 @@
             "math.elective-validate-a-population-multiplier-on-a-held-out-year.pep-population-model-p148-basic",
             "math.elective-validate-a-population-multiplier-on-a-held-out-year.q2"
           ]
+        },
+        {
+          "name": "国家统计局公报（黄石市统计局、国家统计局黄石调查队年鉴转载） · 选修拓展",
+          "volume": "黄石统计年鉴2025",
+          "grade": 12,
+          "chapter": "中华人民共和国2024年国民经济和社会发展统计公报 · 第2页 · 按全国人口还原基期并检查一步预测",
+          "unit": "一、综合（国家统计局2025年2月28日发布）",
+          "location": "印刷第2页（PDF第14页）。从年末人口和年度减少量还原前一期人口。迁移题用给定的第三年人数核对预测残差。",
+          "reference": "https://www.huangshi.gov.cn/sjfb/tjnj/202605/P020260513319723574907.pdf#page=14",
+          "band": "高中",
+          "diagnostic_questions": [
+            "math.elective-validate-a-population-multiplier-on-a-held-out-year.q1",
+            "math.elective-validate-a-population-multiplier-on-a-held-out-year.q2"
+          ],
+          "reader": "https://www.huangshi.gov.cn/sjfb/tjnj/202605/t20260513_1326965.html"
         }
       ]
     },
@@ -156076,6 +156091,12 @@
       "unlocks": "science.distinguish-useful-power-from-efficiency-on-a-common-task",
       "strength": "helpful",
       "reason": "先练习用总完成量除以用时，比较单位时间内完成的量。在同一提升任务中用这一步理解有用功率，再与能量利用比例区分。"
+    },
+    {
+      "prerequisite": "geography.population-change-births-deaths-and-net-migration",
+      "unlocks": "math.elective-validate-a-population-multiplier-on-a-held-out-year",
+      "strength": "helpful",
+      "reason": "先区分同一统计范围内的人口变化与范围变动，再用相同范围和口径的两次年末人口计算倍率。"
     }
   ],
   "questions": [

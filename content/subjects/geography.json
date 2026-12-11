@@ -30418,6 +30418,21 @@
             "geography.field-azimuth-true-magnetic-grid-north-and-back-bearing.bc2-263-basic",
             "geography.field-azimuth-true-magnetic-grid-north-and-back-bearing.q3"
           ]
+        },
+        {
+          "name": "印度英迪拉·甘地国立开放大学（选修拓展大学测量教材）",
+          "volume": "Surveying：Unit 3 Compass Surveying",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "Unit 3 · Compass Surveying · 印刷第48页 · 依据局部磁干扰复测罗盘，并在短线图上核对返程方位",
+          "location": "印刷第 48 页（PDF 第 8 页）。印刷48页上半页示图3.5记录方位；Traversing段定义前视与后视并给出相差180°，Local Attraction段说明附近钢铁结构等会干扰磁针。两题分别使用走廊与开阔处对照、近距离课堂地图的25°返程情境。 高三选修补充阅读；采用已登记的大学测量教材原件，仅读图和判断给定记录，不作为真实野外测量能力验收。本页不承担三种北向全部换算的证明。",
+          "reference": "https://egyankosh.ac.in/bitstream/123456789/29739/1/Unit-3.pdf#page=8",
+          "reader": "https://www.egyankosh.ac.in/handle/123456789/29739",
+          "diagnostic_questions": [
+            "geography.field-azimuth-true-magnetic-grid-north-and-back-bearing.q2",
+            "geography.field-azimuth-true-magnetic-grid-north-and-back-bearing.q4"
+          ]
         }
       ]
     },
@@ -45541,6 +45556,12 @@
       "unlocks": "geography.ifrc-cross-border-humanitarian-network-mandate-and-local-delivery",
       "strength": "helpful",
       "reason": "先分开组织的成员地域范围与负责事务，再读红会章程中各国红会的本地行动和联合会的人道协调；跨国范围不能推出有权承担所有公共职能。"
+    },
+    {
+      "prerequisite": "physics.distinguish-a-compass-reading-of-earths-field-from-a-local-disturbance",
+      "unlocks": "geography.field-azimuth-true-magnetic-grid-north-and-back-bearing",
+      "strength": "helpful",
+      "reason": "先用移开局部磁源或换位后的对照，判断指南针偏转能否代表当地地磁方向，再在地理方位记录中排查铁栏等近处干扰；本页基础题要求对同一目标在开阔位置复测。"
     }
   ],
   "questions": [

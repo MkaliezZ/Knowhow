@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,507 个知识点，其中 8,505 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 457 个缺口。其余八门普通学科有 960 个在库点待配，其中艺术有 341 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,507 个知识点，其中 8,505 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 453 个缺口。其余八门普通学科有 960 个在库点待配，其中艺术有 341 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+生物、地理和数学补配 5 组原页选练。高中生物从教材图表辨认原有与重新组合的性状记录，并读出配子图中的数量。高中地理根据罗盘资料核对返程方位和局部干扰。高中数学根据年鉴人口记录估计年度倍率，并用留出年份检查预测。5 组练习沿用 10 道题，补齐 4 处已登记的册次缺口，新增 3 条跨科先修关系。 [AP 生物学的遗传资料](../../content/textbooks/biology-openstax-ap-source-practice.md) · [罗盘测量](../../content/textbooks/geography-senior-fieldwork-investigation.md) · [统计年鉴的人口记录](../../content/textbooks/math-senior-historical-and-extension.md)
 
 英语、语文和物理补入 6 组正式教材原页练习。七上英语练在回帖中区分惯常做法与当年打算，以及读清购物对话的计价单位和合计。八下语文练保留采访材料中的限定和区分新闻短评的事实与评价。八上物理练读凝固曲线及根据记录时刻判断时间间隔。新增 2 个知识点、10 道诊断题和 5 条先修关系，其中 3 条跨科。 [人教七上生日回帖与购物原稿](../../content/textbooks/english-junior-pep-grade7-upper.md) · [人教八上凝固与沸腾图表](../../content/textbooks/physics-junior-pep-eight-upper-2012.md) · [统编八下《负责任地表达》](../../content/textbooks/chinese-junior-pep-grade8-lower.md)
 

@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "english_checkout_responsible_expression_and_state_change_charts",
+  "latest_verified_batch": "inheritance_compass_and_demographic_model_evidence",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -65551,9 +65551,545 @@
       "content/textbooks/physics-junior-pep-eight-upper-2012.md"
     ]
   },
+  "inheritance_compass_and_demographic_model_evidence": {
+    "baseline_commit": "cd9581d86d6012cb9ae05f031cf34ff46e668071",
+    "previous": {
+      "topics": 24541,
+      "questions": 133219,
+      "diagnostic_questions": 133203,
+      "diagnostic_topics": 24477,
+      "links": 34641,
+      "cross_subject_links": 5440,
+      "paired_diagnostic_topics": 23515,
+      "unpaired_diagnostic_topics": 962
+    },
+    "current": {
+      "topics": 24541,
+      "questions": 133219,
+      "diagnostic_questions": 133203,
+      "diagnostic_topics": 24477,
+      "links": 34644,
+      "cross_subject_links": 5443,
+      "paired_diagnostic_topics": 23515,
+      "unpaired_diagnostic_topics": 962
+    },
+    "activities": 5,
+    "new_independent_activities": 5,
+    "new_topics": 0,
+    "new_questions": 0,
+    "reused_questions": 10,
+    "new_links": 3,
+    "cross_subject_links": 3,
+    "delta": {
+      "topics": 0,
+      "diagnostic_questions": 0,
+      "links": 3,
+      "cross_subject_links": 3
+    },
+    "scope": "高中生物遗传图表、高中地理罗盘测量和高中数学用人口记录估计年度倍率。",
+    "verified_utc": "2026-12-11T11:26:23.431568+00:00",
+    "subjects": {
+      "biology": {
+        "selectable_entries": 3,
+        "new_independent_activities": 3,
+        "reused_existing_activities": 0,
+        "new_questions": 0,
+        "reused_questions": 6,
+        "new_topics": 0,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 2,
+        "original_chapter_aliases": 0,
+        "preserved_parent_scope_rows": 2,
+        "parent_selector_count": 2
+      },
+      "geography": {
+        "selectable_entries": 1,
+        "new_independent_activities": 1,
+        "reused_existing_activities": 0,
+        "new_questions": 0,
+        "reused_questions": 2,
+        "new_topics": 0,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 1,
+        "original_chapter_aliases": 0,
+        "preserved_parent_scope_rows": 1,
+        "parent_selector_count": 1
+      },
+      "math": {
+        "selectable_entries": 1,
+        "new_independent_activities": 1,
+        "reused_existing_activities": 0,
+        "new_questions": 0,
+        "reused_questions": 2,
+        "new_topics": 0,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 1,
+        "original_chapter_aliases": 0,
+        "preserved_parent_scope_rows": 1,
+        "parent_selector_count": 1
+      }
+    },
+    "original_book_coverage": [
+      {
+        "subject": "生物",
+        "edition": "OpenStax 高中 AP Biology 配套读本",
+        "volume": "高中 AP 学生读本（学科拓展）",
+        "registered_topics": 24,
+        "observation_only": 0,
+        "with_page_reference": 17,
+        "with_page_anchored_practice": 17,
+        "missing_practice_topic_ids": [
+          "biology.biotech-animal-cell-model-versus-whole-organism-scope",
+          "biology.cell-photosynthesis-net-gross-compensation-account",
+          "biology.cell-photosynthetic-pigment-absorption-and-action-spectra",
+          "biology.ecology-niche-potential-versus-realized-range",
+          "biology.inheritance-expression-quantity-versus-protein-functional-change",
+          "biology.regulation-fruit-ripening-indicators-and-matched-control",
+          "biology.regulation-photoperiod-night-interruption-and-flowering"
+        ]
+      },
+      {
+        "subject": "地理",
+        "edition": "印度英迪拉·甘地国立开放大学（选修拓展大学测量教材）",
+        "volume": "Surveying：Unit 3 Compass Surveying",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "数学",
+        "edition": "国家统计局公报（黄石市统计局、国家统计局黄石调查队年鉴转载） · 选修拓展",
+        "volume": "黄石统计年鉴2025",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      }
+    ],
+    "formal_books": [],
+    "standard_rows": [],
+    "priority_nine": {
+      "topics": 8507,
+      "paired": 8505,
+      "diagnostic_questions": 98991
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1506,
+      "diagnostic_questions": 7144
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 483,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 253,
+        "unpaired_topic_volume_placements": 453
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 230,
+        "unpaired_topic_volume_placements": 1520
+      }
+    },
+    "strict_book_gaps_closed": 4,
+    "sources": {
+      "https://egyankosh.ac.in/bitstream/123456789/29739/1/Unit-3.pdf": {
+        "sha256": "b7bcc9a1779cda6698457488590f9a3f09e0555c5650153058693a41176b3e8c",
+        "local_bytes": 470495,
+        "status": 200,
+        "full_file_match": true,
+        "current_full_body_download": true
+      }
+    },
+    "retained_pdf_object_identity": [
+      {
+        "suite": "biology",
+        "group": "ap-inheritance-figures",
+        "url": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf",
+        "sha256": "785a9b28336d28e1a41584164044cb96383e622e10d92d00f90ff5d535ca8fd0",
+        "bytes": 51067933,
+        "complete_local_body_rehashed": true,
+        "fresh_http": true,
+        "full_body_download_in_this_run": false,
+        "original_http_status_known": true,
+        "original_http_status": 200,
+        "original_http_checked_utc": "2026-12-11T00:47:42.183897+00:00",
+        "proof_strength": "current ETag literal equals retained full MD5; first/last exact bytes; prior recorded complete HTTP200",
+        "newly_fetched_body_bytes": 8192,
+        "current_head_status": 200,
+        "current_range_statuses": [
+          206,
+          206
+        ]
+      },
+      {
+        "suite": "math",
+        "group": "huangshi-yearbook",
+        "url": "https://www.huangshi.gov.cn/sjfb/tjnj/202605/P020260513319723574907.pdf",
+        "sha256": "8d172c39c048a11280bc43ee983d451fe006ea1ae6999f0dcbc69ee47f426441",
+        "bytes": 4697365,
+        "complete_local_body_rehashed": true,
+        "fresh_http": true,
+        "full_body_download_in_this_run": false,
+        "original_http_status_known": false,
+        "original_http_status": null,
+        "original_http_checked_utc": null,
+        "proof_strength": "retained complete PDF rehashed; current HEAD length/ETag and exact first/last bytes; unrequested middle bytes not freshly compared",
+        "newly_fetched_body_bytes": 8192,
+        "current_head_status": 200,
+        "current_range_statuses": [
+          206,
+          206
+        ]
+      }
+    ],
+    "verification": {
+      "release_sha256": "7db3b2b6701c3d8b4257807f226cd058a096022e8ee1ece8cd65cf1670d5c36a",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 92,
+        "interrupted": 5,
+        "edges": 3,
+        "activities": 5,
+        "correct_grades": 20,
+        "incorrect_grades_with_feedback": 10,
+        "completed_corrected_retries": 5,
+        "resumed_after_restart": 5,
+        "browser_graded": 10,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 5,
+        "browser_history_resumed": 5,
+        "separate_platform_and_direct_url": 5,
+        "sole_direct_url": 0
+      },
+      "source_files_verified": 1,
+      "catalogues_verified": 1,
+      "source_pages_verified": 5,
+      "source_activity_entries": 5,
+      "topic_edition_and_questions_preserved": true,
+      "old_selectors_checked": 50,
+      "old_default_pool_checks": 0,
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r107-qa-run-20261211-032447-978445\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "independent_post_exit_cleanup": {
+        "checked_at": "2026-12-11T03:27:20.634496-08:00",
+        "system_edge_count": 0,
+        "owned_r107_qa_runner_node_service_count": 0
+      },
+      "cross_subject_navigation": {
+        "passed": true,
+        "new_cross_subject_edges": 3,
+        "retained_compatibility_edges": 0,
+        "rows": [
+          {
+            "before": "math.relative-frequency",
+            "after": "biology.inheritance-linked-loci-parental-and-recombinant-classes",
+            "reason": "把已判定的两类重组观察数相加，再除以本次所有后代数，得到样本中的相对频率；该观察比例不能单独确定两位点的实际位置。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          },
+          {
+            "before": "physics.distinguish-a-compass-reading-of-earths-field-from-a-local-disturbance",
+            "after": "geography.field-azimuth-true-magnetic-grid-north-and-back-bearing",
+            "reason": "先用移开局部磁源或换位后的对照，判断指南针偏转能否代表当地地磁方向，再在地理方位记录中排查铁栏等近处干扰；本页基础题要求对同一目标在开阔位置复测。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          },
+          {
+            "before": "geography.population-change-births-deaths-and-net-migration",
+            "after": "math.elective-validate-a-population-multiplier-on-a-held-out-year",
+            "reason": "先区分同一统计范围内的人口变化与范围变动，再用相同范围和口径的两次年末人口计算倍率。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          }
+        ]
+      },
+      "relation_scope": {
+        "topics": 24541,
+        "links": 34644,
+        "same": 29201,
+        "cross": 5443,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1147,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4962,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 533,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 948,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 596,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 800,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1536,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1034,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 286,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "math.relative-frequency",
+              "unlocks": "biology.inheritance-linked-loci-parental-and-recombinant-classes",
+              "strength": "helpful",
+              "reason": "把已判定的两类重组观察数相加，再除以本次所有后代数，得到样本中的相对频率；该观察比例不能单独确定两位点的实际位置。"
+            },
+            "subjects": [
+              "数学",
+              "生物"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.distinguish-a-compass-reading-of-earths-field-from-a-local-disturbance",
+              "unlocks": "geography.field-azimuth-true-magnetic-grid-north-and-back-bearing",
+              "strength": "helpful",
+              "reason": "先用移开局部磁源或换位后的对照，判断指南针偏转能否代表当地地磁方向，再在地理方位记录中排查铁栏等近处干扰；本页基础题要求对同一目标在开阔位置复测。"
+            },
+            "subjects": [
+              "物理",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.population-change-births-deaths-and-net-migration",
+              "unlocks": "math.elective-validate-a-population-multiplier-on-a-held-out-year",
+              "strength": "helpful",
+              "reason": "先区分同一统计范围内的人口变化与范围变动，再用相同范围和口径的两次年末人口计算倍率。"
+            },
+            "subjects": [
+              "地理",
+              "数学"
+            ],
+            "cross_subject": true
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "unknown_grade_rejected": true
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/biology-openstax-ap-source-practice.md",
+      "content/textbooks/geography-senior-fieldwork-investigation.md",
+      "content/textbooks/math-senior-historical-and-extension.md"
+    ]
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,507 个知识点，8,505 个已有同页基础和迁移题。九科按版本册次仍有 457 处待配，其他八科另有 960 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
-    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
+    "subject": "优先九科登记 8,507 个知识点，8,505 个已有同页基础和迁移题。九科按版本册次仍有 453 处待配，其他八科另有 960 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
       "publisher_image_base": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7.t/zh-CN/1771057436239/transcode/image",
