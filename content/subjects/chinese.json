@@ -74405,6 +74405,21 @@
             "chinese.genre-rewrite-and-factual-boundary.r69-8b9c7052-157-transfer"
           ],
           "band": "初中"
+        },
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第六单元",
+          "chapter": "写作 · 负责任地表达：核实后再发布 · 第148页 · 删节采访引语时保留否定和说话者",
+          "location": "印刷第 148 页（国家平台第 155 图）。第148页说明新闻采访材料可以加工剪裁，但不得断章取义、隐瞒关键事实或移花接木。两题把删去否定和把问句拼作答句作为可核查的具体问题，完整原话均为课堂虚构。 纸笔检查剪裁前后的意义和发言归属；不冒充实际采访核实或公开发布成果。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/155.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8f907d12-14b5-44ba-b042-0ffbc46e085b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.genre-rewrite-and-factual-boundary.pep8l-r106-basic",
+            "chinese.genre-rewrite-and-factual-boundary.pep8l-r106-transfer"
+          ]
         }
       ]
     },
@@ -217029,6 +217044,21 @@
             "chinese.evaluate-an-editorial-with-evidence-and-stated-values.pep8-upper-015-01-basic",
             "chinese.evaluate-an-editorial-with-evidence-and-stated-values.pep8-upper-015-01-transfer"
           ]
+        },
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第六单元",
+          "chapter": "写作 · 负责任地表达：核实后再发布 · 第149页 · 在一分钟新闻短评中保留事实、理由与评价",
+          "location": "印刷第 149 页（国家平台第 156 图）。第149页写作实践一要求新闻短评交代出处、叙述简洁、评论客观，并把讲述控制在1分钟内。题目使用虚构校园消息及试讲时长，不要求对现实公共事件表态。 纸笔区分报道与评论，并依据给定试讲记录修订；完整写作、真实讲述和现场时限另行观察。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/156.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8f907d12-14b5-44ba-b042-0ffbc46e085b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.evaluate-an-editorial-with-evidence-and-stated-values.pep8l-r106-basic",
+            "chinese.evaluate-an-editorial-with-evidence-and-stated-values.pep8l-r106-transfer"
+          ]
         }
       ]
     },
@@ -237029,6 +237059,18 @@
       "unlocks": "chinese.classify-direct-and-indirect-material-relative-to-the-writer",
       "strength": "helpful",
       "reason": "史传阅读中分清说话者、编撰者与注释者，可迁移到作文素材单：分开作者本人经历、他人讲述和后来的解释，不把借用的事件写成自己在场。"
+    },
+    {
+      "prerequisite": "chinese.genre-rewrite-and-factual-boundary",
+      "unlocks": "chinese.evaluate-an-editorial-with-evidence-and-stated-values",
+      "strength": "helpful",
+      "reason": "先在剪裁中保留事实和说话者的原意，再把准确的事件概述作为新闻短评的依据，避免用失真的摘要支撑评价。"
+    },
+    {
+      "prerequisite": "math.time-units-minute-second-event-size",
+      "unlocks": "chinese.evaluate-an-editorial-with-evidence-and-stated-values",
+      "strength": "helpful",
+      "reason": "把教材一分钟讲述要求换成60秒，用虚构试讲记录计算删去重复细节后约51秒，再检验仍保留事实、评论理由与结束语；时间达标与评论完整分别检查。"
     }
   ],
   "questions": [
@@ -543459,6 +543501,70 @@
         "必须让三件事发生在三个不同日期；记录不足时可以另编日期和事件。"
       ],
       "correct": 1,
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "chinese.genre-rewrite-and-factual-boundary.pep8l-r106-basic",
+      "topic": "chinese.genre-rewrite-and-factual-boundary",
+      "prompt": "课堂虚构采访中，负责人说：“我们没有取消这次展览，只把开幕时间由周五推迟到周日。”按教材要求剪裁引语，哪种删节保留了原意？",
+      "type": "choice",
+      "options": [
+        "“我们……取消这次展览。”",
+        "“我们……把开幕时间由周五推迟到周日。”",
+        "“我们没有……把开幕时间由周五推迟到周日。”"
+      ],
+      "correct": 1,
+      "hint": "省略号标出删去的部分，却不能替被删掉的否定词继续表达意思。",
+      "feedback": "第二项保留开幕时间改变这一事实。第一项删掉“没有”，把未取消改成取消；第三项把“没有”错误地接到推迟时间上。删节后的句子仍须与完整原话的意思一致。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "chinese.genre-rewrite-and-factual-boundary.pep8l-r106-transfer",
+      "topic": "chinese.genre-rewrite-and-factual-boundary",
+      "prompt": "课堂虚构采访记录：记者问“能说这次已解决全部问题吗？”负责人答“不能这样说，我们还在检查。”剪成一条简讯，哪种写法保留说话者和原意？",
+      "type": "choice",
+      "options": [
+        "负责人表示还在检查，不能说问题已全部解决。",
+        "负责人宣布“已解决全部问题”，其中引号里的字在采访中出现过。",
+        "记者证实全部检查已经结束，负责人表示赞同。"
+      ],
+      "correct": 0,
+      "hint": "回到完整问答，区分记者提出的说法与负责人是否同意。",
+      "feedback": "问句提出一种待确认的说法，回答明确没有确认它。简讯可用间接转述压缩，但不能把记者的问题片段拼成负责人的肯定结论。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "chinese.evaluate-an-editorial-with-evidence-and-stated-values.pep8l-r106-basic",
+      "topic": "chinese.evaluate-an-editorial-with-evidence-and-stated-values",
+      "prompt": "为完成第149页“一分钟新闻短评”，同学使用课堂虚构校报材料：“本周图书角给书架加上分类标识。”哪段既交代新闻事实，又给出与事实相关的评论理由？",
+      "type": "choice",
+      "options": [
+        "本周安装标识，周一搬书，周二整理，周三拍照；这里再详细介绍每位同学的姓名。",
+        "这是一次最成功的改造，所有同学一定已经满意，新闻事实无需再说明。",
+        "校报报道书架增设了分类标识。我认为这有助于读者按类别找书，因为书架上能直接辨认不同书类。"
+      ],
+      "correct": 2,
+      "hint": "短评既要让听众知道评什么，也要听懂判断所据的理由。",
+      "feedback": "第三项把可回查的报道和自己的判断分开，并说明分类标识怎样与找书有关。第一项只有经过，第二项把没有提供的全体态度写成确定事实。实际使用效果仍可另作观察。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "chinese.evaluate-an-editorial-with-evidence-and-stated-values.pep8l-r106-transfer",
+      "topic": "chinese.evaluate-an-editorial-with-evidence-and-stated-values",
+      "prompt": "以下是虚构试讲记录：一篇新闻短评的来源和主要事实用14秒，相关评论及理由用28秒，重复已说过的细节用22秒，结束语用9秒。教材要求1分钟内讲完。哪种修订兼顾短评内容和时限？",
+      "type": "choice",
+      "options": [
+        "删去28秒的评论和理由；只要时间够短，就仍完成了新闻短评。",
+        "删去22秒的重复细节，保留事实、评论理由与结束语；估计51秒，再试讲确认。",
+        "原稿共有73秒，因此只把标题改为“一分钟”便可满足时限。"
+      ],
+      "correct": 1,
+      "hint": "1分钟是60秒；先找重复部分，再核对留下的内容是否仍有叙述和评论。",
+      "feedback": "14＋28＋9＝51秒，按给定记录在60秒内，且保留短评的事实、理由和收束。删评论虽会缩短时间，却变成只有报道；真实讲述还需再次计时，不能只靠纸面相加认定现场达标。",
       "transfer": true,
       "textbook_only": true
     }

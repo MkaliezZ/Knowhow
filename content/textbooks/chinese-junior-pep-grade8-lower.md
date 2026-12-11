@@ -145,3 +145,16 @@
 | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/54.jpg) | 用原文的约数和范围复述形成时间 |
 | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/56.jpg) | 从独立短段看出说明从岩石到证据的转折 |
 | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/56.jpg) | 分清待求证的陈述、提问和请求 |
+
+## 《负责任地表达》的两项页内选练
+
+两项选练沿用已有八年级知识点，共四道原创题。
+
+| 印刷页 / 国家平台图号 | 练习目标 |
+| --- | --- |
+| [148 / 155](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/155.jpg) | 删节采访引语时保留否定和说话者 |
+| [149 / 156](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/156.jpg) | 在一分钟新闻短评中保留事实、理由与评价 |
+
+第148页以完整的虚构采访问答检查删节是否保留否定和说话者。第149页用虚构试讲记录练习在一分钟内讲清事实、评价和理由。
+
+时长题给出的14、28、22、9秒是课堂设定，删去重复段后合计51秒。实际时长由试讲计时。本册有76个原课与栏目、18个页内活动，共94组去重选练。51个在库知识点全部配有同页选练，其中一个已有知识点首次配入本册。

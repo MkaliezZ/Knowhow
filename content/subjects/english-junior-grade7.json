@@ -287463,6 +287463,72 @@
         }
       ],
       "aliases": []
+    },
+    {
+      "id": "english.distinguish-a-usual-celebration-from-this-years-plan",
+      "title": "在英文庆祝回帖中区分通常的安排和今年的打算",
+      "subject": "英语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "Unit 7 Happy Birthday!",
+      "section": "语言技能 · 写作",
+      "goal": "读写回帖中的通常做法、原因和这次准备尝试的新安排。",
+      "explanation": "I usually … 介绍以往常做的事。用 This year, I want to … 引出当年的打算。介绍原因时可以用 because 把做法和理由连起来。",
+      "aliases": [
+        "生日回帖表达打算",
+        "用 usually 和 this year 标记时间范围"
+      ],
+      "source": "en-comp-2025",
+      "editions": [
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "Unit 7 Happy Birthday!",
+          "chapter": "U7 · Section B · 2b · 从通常安排写到今年的打算",
+          "location": "Unit 7 Happy Birthday!，印刷第73页 · Section B · 2b · 从通常安排写到今年的打算",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/82.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33f98190-ed21-f303-9657-d29d792f27a9&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.distinguish-a-usual-celebration-from-this-years-plan.pep7u-u7-p73-basic",
+            "english.distinguish-a-usual-celebration-from-this-years-plan.pep7u-u7-p73-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue",
+      "title": "在英文结账对话中把单价、单位和数量对齐",
+      "subject": "英语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "Unit 7 Happy Birthday!",
+      "section": "语言技能 · 阅读",
+      "goal": "根据 a kilo、a bottle 等表达把单价放回对应商品，再核对数量和合计。",
+      "explanation": "Six yuan a kilo 表示每千克的价格。先按物品配好价格和计价单位，再用购买的数量核对小计。固定价商品或已包含的物品按对话给出的条件处理。",
+      "aliases": [
+        "英文购物对话核账",
+        "英文单价和计价单位"
+      ],
+      "source": "en-comp-2025",
+      "editions": [
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "Unit 7 Happy Birthday!",
+          "chapter": "U7 · Listening Scripts · Section A 2a/2c · 对齐单价和购买数量",
+          "location": "Unit 7 Happy Birthday!，印刷第91页 · Listening Scripts · Section A 2a/2c · 对齐单价和购买数量",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/100.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33f98190-ed21-f303-9657-d29d792f27a9&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue.pep7u-u7-p91-basic",
+            "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue.pep7u-u7-p91-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -287477,6 +287543,18 @@
       "unlocks": "english.discourse-signal-contrast",
       "strength": "helpful",
       "reason": "先从两位同伴的自述中分清共同点和谁提到哪项差异，再用转折词追踪两方各自的主张。"
+    },
+    {
+      "prerequisite": "english.frequency-adverb-position",
+      "unlocks": "english.distinguish-a-usual-celebration-from-this-years-plan",
+      "strength": "helpful",
+      "reason": "先用 usually 准确表达常做的事，再在回帖中用 this year 和 want to 交代一次新的打算。"
+    },
+    {
+      "prerequisite": "math.price-quantity-total-cost-role",
+      "unlocks": "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue",
+      "strength": "helpful",
+      "reason": "先分清每份、购买份数和合计的数学角色，再将英语对话中的 a kilo、a bottle 及每一项数量放回对应商品，核对结账金额。"
     }
   ],
   "questions": [
@@ -516941,6 +517019,66 @@
       "hint": "The notice gives a contextual definition of the whole expression.",
       "feedback": "The two-word expression names an event in this notice. Its meaning cannot be recovered by treating open as a claim about a door.",
       "textbook_only": true
+    },
+    {
+      "id": "english.distinguish-a-usual-celebration-from-this-years-plan.pep7u-u7-p73-basic",
+      "topic": "english.distinguish-a-usual-celebration-from-this-years-plan",
+      "type": "choice",
+      "prompt": "Nina writes: “I usually make a card because I like drawing. But this year I want to plant some flowers.” 哪条概括保留了她的两种安排？",
+      "options": [
+        "She usually makes a card. This year she wants to plant flowers.",
+        "She usually plants flowers. This year she wants to make a card.",
+        "She has already planted flowers and made a card."
+      ],
+      "correct": 0,
+      "hint": "分别找出 usually 和 this year 修饰的做法。",
+      "feedback": "Usually 指通常做的事，this year 后面带 want to 的部分写的是今年的打算。",
+      "transfer": false
+    },
+    {
+      "id": "english.distinguish-a-usual-celebration-from-this-years-plan.pep7u-u7-p73-transfer",
+      "topic": "english.distinguish-a-usual-celebration-from-this-years-plan",
+      "type": "choice",
+      "prompt": "Kai usually plays football with friends on his birthday. He likes being outdoors. He wants to visit a science museum this year. 哪条回帖符合三条资料？",
+      "options": [
+        "This year I want to play football because I like science. I usually visit a museum.",
+        "I usually play football with friends because I like being outdoors. This year I want to visit a science museum.",
+        "I visit a science museum every year because I like being outdoors."
+      ],
+      "correct": 1,
+      "hint": "先保留常做的事及原因，再加今年的新安排。",
+      "feedback": "回帖应把和朋友踢球及喜欢户外作为原来的做法和原因，把参观博物馆作为今年的打算。",
+      "transfer": true
+    },
+    {
+      "id": "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue.pep7u-u7-p91-basic",
+      "topic": "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue",
+      "type": "choice",
+      "prompt": "A shop assistant says, “Rice is eight yuan a kilo. Juice is four yuan a bottle.” Mei takes three kilos of rice and two bottles of juice. 选一条正确的结账记录。",
+      "options": [
+        "Rice: 8 yuan a bag. Juice: 4 yuan a kilo. Total: 32 yuan.",
+        "Rice: 8 yuan a kilo. Juice: 4 yuan a bottle. Total: 12 yuan.",
+        "Rice: 8 yuan a kilo. Juice: 4 yuan a bottle. Total: 32 yuan."
+      ],
+      "correct": 2,
+      "hint": "先确定 a kilo 和 a bottle 各跟哪个物品。",
+      "feedback": "三千克米是 24 元，两瓶果汁是 8 元，合计 32 元。记录时也要保留不同商品的计价单位。",
+      "transfer": false
+    },
+    {
+      "id": "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue.pep7u-u7-p91-transfer",
+      "topic": "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue",
+      "type": "choice",
+      "prompt": "“The cake is sixty yuan with candles. Apples are seven yuan a kilo and milk is four yuan a bottle.” Kai takes the cake, three kilos of apples and two bottles of milk. 收银员说一共 90 元。Kai 可以怎样核对？",
+      "options": [
+        "The total should be eighty-nine yuan. The candles are included. Could we check it?",
+        "The total should be ninety yuan because the candles cost one yuan.",
+        "The total should be seventy-one yuan. We only need to add the three listed prices."
+      ],
+      "correct": 0,
+      "hint": "用对话中给出的计价单位和购买数量计算小计。",
+      "feedback": "蛋糕含蜡烛，按 60 元计；苹果 21 元、牛奶 8 元，题给合计应为 89 元，可以请对方一起核对。",
+      "transfer": true
     }
   ]
 }

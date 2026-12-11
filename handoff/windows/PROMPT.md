@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,505 个知识点，其中 8,503 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 457 个缺口。其余八门普通学科有 960 个在库点待配，其中艺术有 341 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,507 个知识点，其中 8,505 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 457 个缺口。其余八门普通学科有 960 个在库点待配，其中艺术有 341 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、语文和物理补入 6 组正式教材原页练习。七上英语练在回帖中区分惯常做法与当年打算，以及读清购物对话的计价单位和合计。八下语文练保留采访材料中的限定和区分新闻短评的事实与评价。八上物理练读凝固曲线及根据记录时刻判断时间间隔。新增 2 个知识点、10 道诊断题和 5 条先修关系，其中 3 条跨科。 [人教七上生日回帖与购物原稿](../../content/textbooks/english-junior-pep-grade7-upper.md) · [人教八上凝固与沸腾图表](../../content/textbooks/physics-junior-pep-eight-upper-2012.md) · [统编八下《负责任地表达》](../../content/textbooks/chinese-junior-pep-grade8-lower.md)
 
 数学、化学和历史补入 7 组正式教材原页练习。苏教四上数学练试商、商的首位和平均每天的产量。人教九上化学练用熔沸点推断物态，以及组合物性证据区分候选物质。统编七下历史练辨认复原示意与推测，并核对历法记载所支持的结论。新增 3 个知识点、12 道诊断题和 7 条先修关系，其中 3 条跨科。 [苏教四上两位数除法](../../content/textbooks/math-primary-sujiao-four-upper-measures.md) · [统编七下宋元科技](../../content/textbooks/history-junior.md) · [人教九上物性表](../../content/textbooks/chemistry-junior-pep-nine-upper.md)
 

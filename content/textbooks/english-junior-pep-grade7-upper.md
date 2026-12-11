@@ -195,3 +195,10 @@
 | Vocabulary A–Z · K–O | 把 look 开头的搭配当作整个词条，结合例句核对用途。 | — | [第 116 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/125.jpg) |
 | 词汇附录 · 小学已学词复用 | 查找较早学过的词，用语境、词性和读音核对。 | — | [第 119 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/128.jpg)–[第 125 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/134.jpg) |
 | 词汇附录 · 数词与日期 | 用基数、序数和日期词表核对活动安排的英文写法。 | — | [第 126 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/135.jpg)–[第 127 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/136.jpg) |
+
+## Unit 7 回帖与购物原稿
+
+| 原页 | 学习任务 | 原页材料 |
+| --- | --- | --- |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/82.jpg) | Section B · 2b · 从通常安排写到今年的打算 | 回帖模板先请学生写通常的庆祝做法及原因，再用今年的时间提示转入这次想尝试的活动。 |
+| [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/100.jpg) | Listening Scripts · Section A 2a/2c · 对齐单价和购买数量 | 听力原稿按商品分别给出蛋糕的定价及包含物、按千克卖的橙子和按瓶卖的酸奶，并报出结账总价。 |

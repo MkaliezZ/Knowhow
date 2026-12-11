@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "primary_division_chemistry_tables_and_song_yuan_evidence",
+  "latest_verified_batch": "english_checkout_responsible_expression_and_state_change_charts",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -64941,8 +64941,618 @@
       "content/textbooks/math-primary-sujiao-four-upper-measures.md"
     ]
   },
+  "english_checkout_responsible_expression_and_state_change_charts": {
+    "baseline_commit": "dfdd5cbf5c9c11ceb84676508c94b9d7a71e3e7d",
+    "previous": {
+      "topics": 24539,
+      "questions": 133209,
+      "diagnostic_questions": 133193,
+      "diagnostic_topics": 24475,
+      "links": 34636,
+      "cross_subject_links": 5437,
+      "paired_diagnostic_topics": 23513,
+      "unpaired_diagnostic_topics": 962
+    },
+    "current": {
+      "topics": 24541,
+      "questions": 133219,
+      "diagnostic_questions": 133203,
+      "diagnostic_topics": 24477,
+      "links": 34641,
+      "cross_subject_links": 5440,
+      "paired_diagnostic_topics": 23515,
+      "unpaired_diagnostic_topics": 962
+    },
+    "activities": 6,
+    "new_independent_activities": 6,
+    "new_topics": 2,
+    "new_questions": 10,
+    "reused_questions": 2,
+    "new_links": 5,
+    "cross_subject_links": 3,
+    "delta": {
+      "topics": 2,
+      "diagnostic_questions": 10,
+      "links": 5,
+      "cross_subject_links": 3
+    },
+    "scope": "七上英语回帖与购物原稿、八下语文负责任地表达、旧人教八上物态图表。",
+    "verified_utc": "2026-12-11T10:55:44.006969+00:00",
+    "subjects": {
+      "english": {
+        "selectable_entries": 2,
+        "new_independent_activities": 2,
+        "reused_existing_activities": 0,
+        "new_questions": 4,
+        "reused_questions": 0,
+        "new_topics": 2,
+        "new_links": 2,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 0,
+        "original_chapter_aliases": 0,
+        "preserved_parent_scope_rows": 0,
+        "parent_selector_count": 0
+      },
+      "physics": {
+        "selectable_entries": 2,
+        "new_independent_activities": 2,
+        "reused_existing_activities": 0,
+        "new_questions": 2,
+        "reused_questions": 2,
+        "new_topics": 0,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 0,
+        "original_chapter_aliases": 4,
+        "preserved_parent_scope_rows": 0,
+        "parent_selector_count": 3
+      },
+      "chinese": {
+        "selectable_entries": 2,
+        "new_independent_activities": 2,
+        "reused_existing_activities": 0,
+        "new_questions": 4,
+        "reused_questions": 0,
+        "new_topics": 0,
+        "new_links": 2,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 0,
+        "original_chapter_aliases": 0,
+        "preserved_parent_scope_rows": 1,
+        "parent_selector_count": 1
+      }
+    },
+    "original_book_coverage": [
+      {
+        "subject": "英语",
+        "edition": "人教版初中英语（新教材）",
+        "volume": "七年级上册",
+        "registered_topics": 58,
+        "observation_only": 0,
+        "with_page_reference": 57,
+        "with_page_anchored_practice": 57,
+        "missing_practice_topic_ids": [
+          "english.polite-invitation-decline"
+        ]
+      },
+      {
+        "subject": "物理",
+        "edition": "人教版",
+        "volume": "八年级上册",
+        "registered_topics": 35,
+        "observation_only": 0,
+        "with_page_reference": 34,
+        "with_page_anchored_practice": 34,
+        "missing_practice_topic_ids": [
+          "physics.boiling-pressure"
+        ]
+      },
+      {
+        "subject": "语文",
+        "edition": "统编语文（义教修订教材）",
+        "volume": "八年级下册",
+        "registered_topics": 51,
+        "observation_only": 0,
+        "with_page_reference": 51,
+        "with_page_anchored_practice": 51,
+        "missing_practice_topic_ids": []
+      }
+    ],
+    "formal_books": [
+      {
+        "suite": "chinese",
+        "file": "content/textbooks/chinese-junior-pep-grade8-lower.json",
+        "original_lessons": 76,
+        "original_lessons_unchanged": true,
+        "page_activities_before": 16,
+        "page_activities_after": 18,
+        "old_page_activity_objects_unchanged": true,
+        "projection_only": true
+      }
+    ],
+    "standard_rows": [],
+    "priority_nine": {
+      "topics": 8507,
+      "paired": 8505,
+      "diagnostic_questions": 98991
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1506,
+      "diagnostic_questions": 7144
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 485,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 255,
+        "unpaired_topic_volume_placements": 457
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 230,
+        "unpaired_topic_volume_placements": 1520
+      }
+    },
+    "strict_book_gaps_closed": 0,
+    "sources": {
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/100.jpg": {
+        "sha256": "34dc239c7cb4b733469ea56129022d7d9f3b71aef1a1a924c9f9623d3288fedc",
+        "local_bytes": 291665,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/82.jpg": {
+        "sha256": "5c30f80544d4bf1ae006e09cab1ce19199fc61328c811d5d919a5c45cf3b7b76",
+        "local_bytes": 500494,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/4.jpg": {
+        "sha256": "09c2471478cf8391ae09bab62d64cd5d5a4146c62334e288dc8351be8faf8203",
+        "local_bytes": 937479,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/5.jpg": {
+        "sha256": "6bb546e365704081fff89e5bccbc54149cb23139fc9a2202d86b74cbc343be1f",
+        "local_bytes": 612957,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/155.jpg": {
+        "sha256": "e6cc60567a94e81ad39ed971958e145d30820f1ab3926beb27a2734baba11e52",
+        "local_bytes": 964955,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/156.jpg": {
+        "sha256": "f33f0fb1436907b87c8563b667f6746ab3d993e4039b58fe614412a1b613de62",
+        "local_bytes": 678044,
+        "status": 200
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/3.jpg": {
+        "sha256": "bdcf5e39f4cbea5ebfafc12edaf1d3c5aa6fecd0522e374e52e93bc37514d970",
+        "local_bytes": 288727,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/157.jpg": {
+        "sha256": "2722467048078f41d1ac67395ab062e2aff8809458e94f024ca5bed9f3b6ff36",
+        "local_bytes": 406678,
+        "status": 200
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/1.jpg": {
+        "sha256": "98b3313fc2b7254a11510db07cb8764a026d2929c1da5db64744b62928a6f5b6",
+        "local_bytes": 1320137,
+        "status": 200
+      }
+    },
+    "retained_pdf_object_identity": [
+      {
+        "suite": "physics",
+        "group": "pep8u-phase-records",
+        "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+        "local_file": "evidence/pep8u-2012.pdf",
+        "sha256": "0279bc50d53ee1f41f93ebfdcf82dbcc10a96bb5775c0ce54342652520cb15b7",
+        "bytes": 14278364,
+        "complete_local_body_rehashed": true,
+        "full_body_download_in_this_run": false,
+        "original_provenance": "完整PDF沿R55留存；本轮独立整文件SHA、固定commit树LFS对象及HEAD身份均相同，未声称本轮重新抓取14MB正文。",
+        "prior_identity_started_utc": "2026-12-11T10:22:19.202701+00:00",
+        "prior_identity_captured_utc": "2026-12-11T10:22:23.823966+00:00",
+        "prior_receipt_sha256": "d7267dbbd371d3cc0cf6a4435305c5d22c4bcc402163b86af14eb15b25af5471",
+        "fresh_http": true,
+        "method": "fresh pinned repository tree and resolve HEAD; complete PDF bytes are retained, locally rehashed",
+        "started_utc": "2026-12-11T10:40:56.289632+00:00",
+        "retrieved_utc": "2026-12-11T10:41:00.973059+00:00",
+        "repository_commit": "c7953957a897fab909e6274347db0b518686a180",
+        "tree": {
+          "url": "https://huggingface.co/api/datasets/RainPPR/china-textbook/tree/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011",
+          "status": 200,
+          "sha256": "909b3aa61ff5e87297f5cbf1c67807efd31a856bef1b2c1c62e045307e54d629",
+          "exact_matched_entry": {
+            "type": "file",
+            "oid": "8cd6761f2c2b53968eea427baa39fdb5461f5e6a",
+            "size": 14278364,
+            "lfs": {
+              "oid": "0279bc50d53ee1f41f93ebfdcf82dbcc10a96bb5775c0ce54342652520cb15b7",
+              "size": 14278364,
+              "pointerSize": 133
+            },
+            "xetHash": "eebdbbc1b6e47dbcbd380e3ff7944594820fa83f3c22ad5b31234dabf05924b9",
+            "path": "初中物理/人教版2011/义务教育教科书·物理八年级上册.pdf"
+          }
+        },
+        "head": {
+          "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+          "status": 302,
+          "linked_etag": "\"0279bc50d53ee1f41f93ebfdcf82dbcc10a96bb5775c0ce54342652520cb15b7\"",
+          "linked_size": "14278364",
+          "repo_commit": "c7953957a897fab909e6274347db0b518686a180"
+        }
+      }
+    ],
+    "verification": {
+      "release_sha256": "e9c7e3d852f0dd5d24e4ccb0265048dcbe509d0f577523c693f50e37f114365f",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 111,
+        "interrupted": 6,
+        "edges": 5,
+        "activities": 6,
+        "correct_grades": 24,
+        "incorrect_grades_with_feedback": 12,
+        "completed_corrected_retries": 6,
+        "resumed_after_restart": 6,
+        "browser_graded": 12,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 6,
+        "browser_history_resumed": 6,
+        "separate_platform_and_direct_url": 6,
+        "sole_direct_url": 0
+      },
+      "source_files_verified": 9,
+      "catalogues_verified": 2,
+      "source_pages_verified": 6,
+      "source_activity_entries": 6,
+      "topic_edition_and_questions_preserved": true,
+      "old_selectors_checked": 312,
+      "old_default_pool_checks": 3,
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r106-qa-run-20261211-025357-515384\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "independent_post_exit_cleanup": {
+        "checked_at": "2026-12-11T02:57:31.956481-08:00",
+        "system_edge_count": 0,
+        "owned_r106_qa_runner_node_service_count": 0
+      },
+      "cross_subject_navigation": {
+        "passed": true,
+        "new_cross_subject_edges": 3,
+        "retained_compatibility_edges": 0,
+        "rows": [
+          {
+            "before": "math.price-quantity-total-cost-role",
+            "after": "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue",
+            "reason": "先分清每份、购买份数和合计的数学角色，再将英语对话中的 a kilo、a bottle 及每一项数量放回对应商品，核对结账金额。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          },
+          {
+            "before": "math.elapsed-time-clock",
+            "after": "physics.select-a-clock-or-video-timebase-and-compute-the-interval-between-the-same-events",
+            "reason": "先分清时刻和时长，用同一计时起点下的终时刻减初时刻；在测温表缺少一行时仍保留真实的时间差，不能按剩余行数压缩横轴。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          },
+          {
+            "before": "math.time-units-minute-second-event-size",
+            "after": "chinese.evaluate-an-editorial-with-evidence-and-stated-values",
+            "reason": "把教材一分钟讲述要求换成60秒，用虚构试讲记录计算删去重复细节后约51秒，再检验仍保留事实、评论理由与结束语；时间达标与评论完整分别检查。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          }
+        ]
+      },
+      "relation_scope": {
+        "topics": 24541,
+        "links": 34641,
+        "same": 29201,
+        "cross": 5440,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1147,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4962,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 533,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 948,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 596,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 800,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1536,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1034,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 286,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "english.frequency-adverb-position",
+              "unlocks": "english.distinguish-a-usual-celebration-from-this-years-plan",
+              "strength": "helpful",
+              "reason": "先用 usually 准确表达常做的事，再在回帖中用 this year 和 want to 交代一次新的打算。"
+            },
+            "subjects": [
+              "英语",
+              "英语"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.price-quantity-total-cost-role",
+              "unlocks": "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue",
+              "strength": "helpful",
+              "reason": "先分清每份、购买份数和合计的数学角色，再将英语对话中的 a kilo、a bottle 及每一项数量放回对应商品，核对结账金额。"
+            },
+            "subjects": [
+              "数学",
+              "英语"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "math.elapsed-time-clock",
+              "unlocks": "physics.select-a-clock-or-video-timebase-and-compute-the-interval-between-the-same-events",
+              "strength": "helpful",
+              "reason": "先分清时刻和时长，用同一计时起点下的终时刻减初时刻；在测温表缺少一行时仍保留真实的时间差，不能按剩余行数压缩横轴。"
+            },
+            "subjects": [
+              "数学",
+              "物理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.genre-rewrite-and-factual-boundary",
+              "unlocks": "chinese.evaluate-an-editorial-with-evidence-and-stated-values",
+              "strength": "helpful",
+              "reason": "先在剪裁中保留事实和说话者的原意，再把准确的事件概述作为新闻短评的依据，避免用失真的摘要支撑评价。"
+            },
+            "subjects": [
+              "语文",
+              "语文"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.time-units-minute-second-event-size",
+              "unlocks": "chinese.evaluate-an-editorial-with-evidence-and-stated-values",
+              "strength": "helpful",
+              "reason": "把教材一分钟讲述要求换成60秒，用虚构试讲记录计算删去重复细节后约51秒，再检验仍保留事实、评论理由与结束语；时间达标与评论完整分别检查。"
+            },
+            "subjects": [
+              "数学",
+              "语文"
+            ],
+            "cross_subject": true
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "unknown_grade_rejected": true
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/chinese-junior-pep-grade8-lower.md",
+      "content/textbooks/english-junior-pep-grade7-upper.md",
+      "content/textbooks/physics-junior-pep-eight-upper-2012.md"
+    ]
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,505 个知识点，8,503 个已有同页基础和迁移题。九科按版本册次仍有 457 处待配，其他八科另有 960 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,507 个知识点，8,505 个已有同页基础和迁移题。九科按版本册次仍有 457 处待配，其他八科另有 960 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
