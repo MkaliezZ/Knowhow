@@ -53,3 +53,12 @@ OpenStax、Rice University 出版的 2018 年 PDF 版，电子 ISBN 978-1-947172
 选修课可对读第1511页的图34.20和34.21，分别说明两个较早来处与后续分支的直接共同起点。基础题以发育图为依据，迁移题用纸卡检查来源记录是否连续。 [AP读本第1511页](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1520)
 
 用同源染色体的来源概念帮助读图，并从语文的引用查源练习迁移到同一来源的判读。
+
+## 吸光的证据边界与共存竞争
+
+| 印刷页 / PDF页 | 选练 |
+| --- | --- |
+| [342 / 351](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=351) | 吸光曲线能否说明完整叶片的产氧 |
+| [1628 / 1637](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1637) | 用单独记录与共同记录检验竞争的解释 |
+
+第342页从三种色素的吸收光谱读取相对吸光程度，另向学生询问需要哪类产氧资料才能检验结论。第1628页比较两组群体分别出现和共同出现时的曲线，判断哪些记录支持竞争解释。两项各复用一道基础题、新增一道迁移题。本册已有的吸收与作用光谱综合比较、潜在与实际生态位范围仍待配齐各自的资料。

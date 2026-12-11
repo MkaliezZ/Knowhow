@@ -3,6 +3,10 @@
     "math-iupac-ph-2025": {
       "label": "IUPAC《化学术语汇编》第五版 · pH",
       "url": "https://goldbook.iupac.org/terms/view/P04524/plain"
+    },
+    "math-pep-a42-historical-2008": {
+      "label": "人民教育出版社历史实验教科书 · 数学A版选修4-2《矩阵与变换》（2008年第3版，2019年第26次印刷）",
+      "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf"
     }
   },
   "topics": [
@@ -123263,6 +123267,153 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders",
+      "title": "检验两个二阶矩阵能否彼此恢复原向量",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 逆矩阵",
+      "section": "一 逆变换与逆矩阵",
+      "goal": "以矩阵相乘得到单位矩阵，验证逆变换并用它恢复给定像向量。",
+      "explanation": "A与B互为逆时，AB和BA都是单位矩阵。对于切变(x,y)→(x+ky,y)，逆变换是(x′,y′)→(x′−ky′,y′)。逆矩阵不等于逐个元素取倒数，一般也不等于转置。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "检验两个二阶矩阵能否彼此恢复原向量",
+        "第三讲 逆变换与逆矩阵",
+        "一 逆变换与逆矩阵"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "band": "高中",
+          "grade": 12,
+          "unit": "第三讲 逆变换与逆矩阵",
+          "chapter": "一 逆变换与逆矩阵 · 第45页 · 检验两个二阶矩阵能否彼此恢复原向量",
+          "location": "历史人教A版2008年12月第3版、2019年7月第26次印刷，印刷第45页（PDF文件第51页）。页中式④先给切变及逆切变的双向乘积，随后以BA=AB=E₂定义二阶逆矩阵。",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=51",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "diagnostic_questions": [
+            "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders.pep-a42-p45-basic",
+            "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders.pep-a42-p45-transfer"
+          ]
+        },
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "band": "高中",
+          "grade": 12,
+          "unit": "第三讲 逆变换与逆矩阵",
+          "chapter": "一 逆变换与逆矩阵",
+          "location": "历史人教A版2008年12月第3版、2019年7月第26次印刷，印刷第45页（PDF文件第51页）。页中式④先给切变及逆切变的双向乘积，随后以BA=AB=E₂定义二阶逆矩阵。",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=51",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "diagnostic_questions": [
+            "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders.pep-a42-p45-basic",
+            "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders.pep-a42-p45-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.reverse-the-factor-order-when-undoing-two-invertible-planar-maps",
+      "title": "按相反次序撤销两次可逆平面变换",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 逆矩阵",
+      "section": "一 逆变换与逆矩阵",
+      "goal": "按列向量约定区分正向复合与逆复合，先撤销最后一次作用再恢复前一步。",
+      "explanation": "若y=ABx，右侧B先作用，A后作用。恢复时先作A的逆，再作B的逆，所以x=B⁻¹A⁻¹y。顺序通常不能交换；具体坐标应代回原两步核验。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "按相反次序撤销两次可逆平面变换",
+        "第三讲 逆变换与逆矩阵",
+        "一 逆变换与逆矩阵"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "band": "高中",
+          "grade": 12,
+          "unit": "第三讲 逆变换与逆矩阵",
+          "chapter": "一 逆变换与逆矩阵 · 第49页 · 按相反次序撤销两次可逆平面变换",
+          "location": "历史人教A版2008年12月第3版、2019年7月第26次印刷，印刷第49页（PDF文件第55页）。图3.1-2和性质2给出(AB)⁻¹=B⁻¹A⁻¹，并分别核验两侧乘积为单位矩阵。",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=55",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "diagnostic_questions": [
+            "math.reverse-the-factor-order-when-undoing-two-invertible-planar-maps.pep-a42-p49-basic",
+            "math.reverse-the-factor-order-when-undoing-two-invertible-planar-maps.pep-a42-p49-transfer"
+          ]
+        },
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "band": "高中",
+          "grade": 12,
+          "unit": "第三讲 逆变换与逆矩阵",
+          "chapter": "一 逆变换与逆矩阵",
+          "location": "历史人教A版2008年12月第3版、2019年7月第26次印刷，印刷第49页（PDF文件第55页）。图3.1-2和性质2给出(AB)⁻¹=B⁻¹A⁻¹，并分别核验两侧乘积为单位矩阵。",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=55",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "diagnostic_questions": [
+            "math.reverse-the-factor-order-when-undoing-two-invertible-planar-maps.pep-a42-p49-basic",
+            "math.reverse-the-factor-order-when-undoing-two-invertible-planar-maps.pep-a42-p49-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse",
+      "title": "先判二阶行列式非零，再构造逆矩阵",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 逆矩阵",
+      "section": "二 二阶行列式与逆矩阵",
+      "goal": "对二阶矩阵计算ad−bc，排除零值后按有符号的伴随位置求逆并识别参数例外。",
+      "explanation": "对两行(a,b)、(c,d)的二阶矩阵，det A=ad−bc。只有它不为0时，逆矩阵的两行才是(d,−b)/(ad−bc)、(−c,a)/(ad−bc)。应先判分母非零，不能把参数使分母为0的情形带入公式。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "先判二阶行列式非零，再构造逆矩阵",
+        "第三讲 逆变换与逆矩阵",
+        "二 二阶行列式与逆矩阵"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "band": "高中",
+          "grade": 12,
+          "unit": "第三讲 逆变换与逆矩阵",
+          "chapter": "二 二阶行列式与逆矩阵 · 第53页 · 先判二阶行列式非零，再构造逆矩阵",
+          "location": "历史人教A版2008年12月第3版、2019年7月第26次印刷，印刷第53页（PDF文件第59页）。原页定义二阶行列式ad−bc，证明可逆必非零，并从非零条件构造两行(d,−b)/det A、(−c,a)/det A的逆矩阵。",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=59",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "diagnostic_questions": [
+            "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse.pep-a42-p53-basic",
+            "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse.pep-a42-p53-transfer"
+          ]
+        },
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "band": "高中",
+          "grade": 12,
+          "unit": "第三讲 逆变换与逆矩阵",
+          "chapter": "二 二阶行列式与逆矩阵",
+          "location": "历史人教A版2008年12月第3版、2019年7月第26次印刷，印刷第53页（PDF文件第59页）。原页定义二阶行列式ad−bc，证明可逆必非零，并从非零条件构造两行(d,−b)/det A、(−c,a)/det A的逆矩阵。",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=59",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "diagnostic_questions": [
+            "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse.pep-a42-p53-basic",
+            "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse.pep-a42-p53-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -156187,6 +156338,24 @@
       "unlocks": "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip",
       "reason": "先把原区域与增加或裁去的互不重叠条带分清，才不会把面积差误当成整个长方形面积。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order",
+      "unlocks": "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders",
+      "strength": "helpful",
+      "reason": "先能按行列配对求矩阵乘积，再检验候选逆矩阵与原矩阵相乘是否恢复单位矩阵。"
+    },
+    {
+      "prerequisite": "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders",
+      "unlocks": "math.reverse-the-factor-order-when-undoing-two-invertible-planar-maps",
+      "strength": "helpful",
+      "reason": "先理解逆矩阵能撤销一次变换，再按相反次序撤销两次复合并用乘积检验。"
+    },
+    {
+      "prerequisite": "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders",
+      "unlocks": "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse",
+      "strength": "helpful",
+      "reason": "先知道逆矩阵的单位乘积检验，再用二阶行列式判断公式何时可用并构造能通过检验的逆。"
     }
   ],
   "questions": [
@@ -472260,6 +472429,102 @@
       "correct": 1,
       "hint": "先把裁去纸条的28平方厘米和4厘米配对，再用原来的15厘米求原面积。",
       "feedback": "裁去条带的面积＝4×原宽，原宽为28÷4＝7厘米。原面积15×7＝105平方厘米；11×7＝77平方厘米是裁剪后面积。"
+    },
+    {
+      "type": "choice",
+      "prompt": "矩阵按行列出：A的两行是(1,3)、(0,1)。哪一个B使AB和BA都等于单位矩阵？",
+      "options": [
+        "B的两行是(1,3)、(0,1)。",
+        "B的两行是(1,−3)、(0,1)。",
+        "B的两行是(1,0)、(3,1)。"
+      ],
+      "correct": 1,
+      "hint": "按行与列分别相乘，留意第一行第二列能否抵消。",
+      "feedback": "B取(1,−3)、(0,1)时，两个乘法次序都得到对角元为1、其他元为0的单位矩阵。逐项照抄或转置都不能撤销这次切变。",
+      "id": "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders.pep-a42-p45-basic",
+      "topic": "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders",
+      "transfer": false,
+      "textbook_only": false
+    },
+    {
+      "type": "choice",
+      "prompt": "平面记录经过(x,y)→(x+3y,y)后得到像点(−1,2)。用逆变换恢复变换前的点坐标，应得到哪一项？",
+      "options": [
+        "(5,2)",
+        "(−1,6)",
+        "(−7,2)"
+      ],
+      "correct": 2,
+      "hint": "先保留纵坐标，再从像点横坐标减去3倍纵坐标。",
+      "feedback": "逆变换给出x=−1−3×2=−7，y=2；把(−7,2)代回正向规则，像点确为(−1,2)。",
+      "id": "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders.pep-a42-p45-transfer",
+      "topic": "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders",
+      "transfer": true,
+      "textbook_only": false
+    },
+    {
+      "type": "choice",
+      "prompt": "A、B都是可逆二阶矩阵，列向量的正向记录为y=ABx。哪条式子能恢复x？",
+      "options": [
+        "x=B⁻¹A⁻¹y",
+        "x=A⁻¹B⁻¹y对任何A、B都成立",
+        "x=ABy"
+      ],
+      "correct": 0,
+      "hint": "ABx中先作B、后作A；恢复时先撤销哪一步？",
+      "feedback": "先左乘A⁻¹撤销最后的A，再左乘B⁻¹，因此恢复矩阵为B⁻¹A⁻¹。一般不能交换逆因子的顺序。",
+      "id": "math.reverse-the-factor-order-when-undoing-two-invertible-planar-maps.pep-a42-p49-basic",
+      "topic": "math.reverse-the-factor-order-when-undoing-two-invertible-planar-maps",
+      "transfer": false,
+      "textbook_only": false
+    },
+    {
+      "type": "choice",
+      "prompt": "原创坐标流程先作(x,y)→(2x,y)，再作(u,v)→(u+v,v)，最终记录为(11,3)。正确的恢复过程是哪项？",
+      "options": [
+        "先把11除以2，再减去3，得到(2.5,3)。",
+        "先从11减去3，得到(8,3)；再把8除以2，得到(4,3)。",
+        "先把3除以2，再从11减去3，得到(8,1.5)。"
+      ],
+      "correct": 1,
+      "hint": "先撤销最后的横向切变，再撤销第一步横向伸缩。",
+      "feedback": "按逆序得到(11−3,3)=(8,3)，再恢复为(4,3)。正向核验：(4,3)→(8,3)→(11,3)。",
+      "id": "math.reverse-the-factor-order-when-undoing-two-invertible-planar-maps.pep-a42-p49-transfer",
+      "topic": "math.reverse-the-factor-order-when-undoing-two-invertible-planar-maps",
+      "transfer": true,
+      "textbook_only": false
+    },
+    {
+      "type": "choice",
+      "prompt": "A的两行是(2,5)、(1,3)。哪一项把行列式和逆矩阵都写对了？",
+      "options": [
+        "det A=11；A⁻¹的两行是(3/11,−5/11)、(−1/11,2/11)。",
+        "det A=1；A⁻¹的两行是(3,5)、(1,2)。",
+        "det A=1；A⁻¹的两行是(3,−5)、(−1,2)。"
+      ],
+      "correct": 2,
+      "hint": "先算2×3−5×1，再交换主对角元并改变另两项的符号。",
+      "feedback": "det A=6−5=1，故逆矩阵的两行是(3,−5)、(−1,2)。必须使用交叉乘积之差，非对角元也要变号。",
+      "id": "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse.pep-a42-p53-basic",
+      "topic": "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse",
+      "transfer": false,
+      "textbook_only": false
+    },
+    {
+      "type": "choice",
+      "prompt": "参数t是实数，A(t)的两行是(t,2)、(3,1)。关于它的逆矩阵，哪项判断正确？",
+      "options": [
+        "所有t都可逆，因为右下角始终为1。",
+        "t=6时不可逆；其余t可逆。",
+        "只有t=6时可逆。"
+      ],
+      "correct": 1,
+      "hint": "把可逆条件写成t×1−2×3不等于0。",
+      "feedback": "det A(t)=t−6。t=6使行列式为0，不能使用逆矩阵公式；其他实数t的行列式非零。",
+      "id": "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse.pep-a42-p53-transfer",
+      "topic": "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse",
+      "transfer": true,
+      "textbook_only": false
     }
   ]
 }

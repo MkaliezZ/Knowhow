@@ -21192,6 +21192,21 @@
             "biology.ecology-competition-from-resource-limitation-and-removal-evidence.q1",
             "biology.ecology-competition-from-resource-limitation-and-removal-evidence.q3"
           ]
+        },
+        {
+          "name": "OpenStax 高中 AP Biology 配套读本",
+          "volume": "高中 AP 学生读本（学科拓展）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "公开教材配套阅读",
+          "chapter": "36.6 · 第1628页 · 用单独记录与共同记录检验竞争的解释",
+          "location": "印刷第 1628 页（文件第 1637 页）· 图36.25。三张图分别记录两种群体单独出现及共同出现时的数量。题组只比较记录对竞争解释的支持。",
+          "reference": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1637",
+          "reader": "https://openstax.org/details/books/biology-ap-courses",
+          "diagnostic_questions": [
+            "biology.ecology-competition-from-resource-limitation-and-removal-evidence.q1",
+            "biology.ecology-competition-from-resource-limitation-and-removal-evidence.r113-ap-p1628-competition-records-transfer"
+          ]
         }
       ]
     },
@@ -31585,6 +31600,21 @@
           "diagnostic_questions": [
             "biology.compare-pigment-absorbance-at-matched-wavelengths.ap-p342-basic",
             "biology.compare-pigment-absorbance-at-matched-wavelengths.ap-p342-transfer"
+          ]
+        },
+        {
+          "name": "OpenStax 高中 AP Biology 配套读本",
+          "volume": "高中 AP 学生读本（学科拓展）",
+          "grade": 10,
+          "band": "高中",
+          "unit": "公开教材配套阅读",
+          "chapter": "8.2 · 第342页 · 吸光曲线能否说明完整叶片的产氧",
+          "location": "印刷第 342 页（文件第 351 页）· 图8.13(d)。图8.13(d)以波长为横轴呈现三种色素的不同吸收曲线，正文解释混合色素使吸收范围变宽，且讨论仪器测得的吸光。",
+          "reference": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=351",
+          "reader": "https://openstax.org/details/books/biology-ap-courses",
+          "diagnostic_questions": [
+            "biology.compare-pigment-absorbance-at-matched-wavelengths.ap-p342-basic",
+            "biology.compare-pigment-absorbance-at-matched-wavelengths.r113-ap-p342-absorbance-evidence-transfer"
           ]
         }
       ]
@@ -81497,6 +81527,38 @@
       "feedback": "追到后半段共同的起点，就得到这个受精卵。继续向前追时，才需要分别说明两个更早来源。",
       "topic": "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin",
       "textbook_only": true
+    },
+    {
+      "id": "biology.compare-pigment-absorbance-at-matched-wavelengths.r113-ap-p342-absorbance-evidence-transfer",
+      "topic": "biology.compare-pigment-absorbance-at-matched-wavelengths",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "读图8.13(d)。某组同学想把两种波长的“色素吸收较强”都写成“完整叶片在该波长下产氧更多”。哪条记录符合这页提供的证据？",
+      "options": [
+        "保留“某些色素在这些波长吸收相对较强”，另找相同波长下的叶片产氧记录再比较。",
+        "曲线高的一段给出了每片叶的产氧量，可直接抄入结果表。",
+        "色素相对吸收和整片叶子的产氧速率是同一份测量，只须重新标上单位。"
+      ],
+      "hint": "先分清图的纵轴和同学想写的指标。",
+      "correct": 0,
+      "feedback": "原图比较的是色素吸光程度。要比较完整叶片的产氧效果，需要单独的产氧速率资料，并以相同波长对齐。"
+    },
+    {
+      "id": "biology.ecology-competition-from-resource-limitation-and-removal-evidence.r113-ap-p1628-competition-records-transfer",
+      "topic": "biology.ecology-competition-from-resource-limitation-and-removal-evidence",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "图36.25比较了两种群体各自出现和共同出现的记录。两组在各自的单独记录里都增长，共同出现时其中一组后来下降。哪条报告能从同页的三张图说明竞争证据？",
+      "options": [
+        "在相同背景下，对照该组单独时增长与共同出现时减少，支持共同使用有限资源时可能出现竞争。",
+        "只看到两组出现在同一个图上，已经能知道它们都用了哪一种资源。",
+        "共同出现时其中一组下降，证明这一组在同样背景下单独出现也不能增长。"
+      ],
+      "hint": "跟踪同一组在单独出现和共同出现两种记录中的变化。",
+      "correct": 0,
+      "feedback": "不能只看两组是否共现。单独时能增长、共同出现时却下降，这种状态对照才是这页支持竞争解释的证据。"
     }
   ]
 }

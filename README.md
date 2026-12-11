@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,549 个知识点和发展目标，以及 133,242 道诊断题。34,669 条关系包含 29,215 条学科内关系和 5,454 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,515 个在库知识点中，8,514 个已有同页基础题和迁移题。其余八门普通学科另有 948 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,554 个知识点和发展目标，以及 133,255 道诊断题。34,677 条关系包含 29,220 条学科内关系和 5,457 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,520 个在库知识点中，8,519 个已有同页基础题和迁移题。其余八门普通学科另有 948 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+数学、道德与法治、物理和生物补配 8 组原页选练。数学依据人教A版历史教材练二阶逆矩阵的双向检验、逆的求法和复合的逆序。道法练区分通用表述与有日期的考察记录，以及按处境和求助记录评价选择。物理从语文原页比较两种模型对落日形状的预期，生物比较吸光图的证据边界与种间竞争记录。新增 5 个知识点、13 道诊断题和 8 条学习关系，其中 3 条跨学科。复用 3 道原题，补齐物理登记的 1 处跨科册次缺口。 [人教A版矩阵](content/textbooks/math-senior-pep-a-matrices-and-transformations.md) · [五上道法](content/textbooks/civics-grade5.md) · [六上道法](content/textbooks/civics-grade6.md) · [天体模型跨科选练](content/textbooks/physics-senior-pep-required-second.md#跨科选读--用落日形状检验天体模型) · [AP生物读图](content/textbooks/biology-openstax-ap-source-practice.md#吸光的证据边界与共存竞争)
 
 英语、语文、地理、历史补配 5 组原文选练。英语根据六上重阳节对话，把节日名称、农历日期和具体活动放入双语日历的不同栏位。语文从四上「梳理与交流」入手，让同伴凭批注找回疑问所指原句和后文线索。地理从欧盟原公报核对回收计量点与剔除量，并用世界银行原书审读购买力平价的使用范围。历史用中央研究院纪年工具的网页说明练习保留原纪年和核对地区改历约定。新增 5 道诊断题，复用 5 道已有题，补入 3 条图谱关系，其中 1 条跨学科。本轮核销已登记的原页题组缺口，地理 2 处、英语 1 处。 [六上英语](content/textbooks/english-primary-yilin-grade6-upper.md) · [四上语文](content/textbooks/chinese-primary-pep-grade4-upper.md) · [地理资料原件](content/textbooks/geography-senior-public-cases.md) · [历史纪年方法](content/textbooks/history-historical-methods-in-original-texts.md)
 

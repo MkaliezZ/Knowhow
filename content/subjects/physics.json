@@ -31565,6 +31565,21 @@
             "physics.compare-historical-sky-models-by-predictions-of-phases-and-retrograde-motion.q1",
             "physics.compare-historical-sky-models-by-predictions-of-phases-and-retrograde-motion.q4"
           ]
+        },
+        {
+          "name": "统编高中语文（跨学科）",
+          "volume": "选择性必修下册",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第14课 天文学上的旷世之争",
+          "chapter": "第四单元 · 第14课 · 第109页 · 用落日形状对照两种模型的预期",
+          "location": "印刷第 109 页（国家平台书影第 114 页）。课文记扬雄用水平面判断太阳的出没，并载葛洪比较盖天推论与实际落日形状。题组只检验这个古代中国模型对照；第110页用作理解浑天说仍有其他问题的相邻背景。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/114.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2de54e6d-1f82-4fdc-9f26-c94dfed9c5af&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.compare-historical-sky-models-by-predictions-of-phases-and-retrograde-motion.q1",
+            "physics.compare-historical-sky-models-by-predictions-of-phases-and-retrograde-motion.cross-reading-p109-sunset-transfer"
+          ]
         }
       ]
     },
@@ -47263,6 +47278,12 @@
       "unlocks": "physics.trace-a-generator-current-through-rings-and-brushes",
       "strength": "helpful",
       "reason": "先依据线圈与磁场的相对变化判断电源中能否产生感应电流，再沿铜环、电刷检查它能否输送到外部负载；把产生电流与输出通路接通区分开。"
+    },
+    {
+      "prerequisite": "chinese.review-research-claim-method-and-inference",
+      "unlocks": "physics.compare-historical-sky-models-by-predictions-of-phases-and-retrograde-motion",
+      "strength": "helpful",
+      "reason": "先能在科学史文章里区分观点、所用材料和推理，再能检查一种天体模型的预期与观察到的现象是否相合。"
     }
   ],
   "questions": [
@@ -96429,6 +96450,22 @@
       "correct": 1,
       "hint": "图20.5-5与下方大型发电机介绍采用了不同的转动部分。",
       "feedback": "教材同时列出转动线圈和转动磁极的发电结构，说明固定线圈并不排除感应电流。判断时要看线圈与磁场的相对变化；单看某部件相对地面是否运动不够。"
+    },
+    {
+      "id": "physics.compare-historical-sky-models-by-predictions-of-phases-and-retrograde-motion.cross-reading-p109-sunset-transfer",
+      "topic": "physics.compare-historical-sky-models-by-predictions-of-phases-and-retrograde-motion",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "第109页记载，葛洪用太阳将落下时的轮廓对照两种说法。课文记下的是像被横着分开的半圆；若太阳只在远处向北离开，文中另一种推论预期看见像被竖着分开的半圆。按照这段材料，哪项结论可以写进“模型和观测”对照表？",
+      "options": [
+        "原记载与“竖着分开”的预期不合，可用来质疑那条推论；其他主张还需要各自的证据。",
+        "只要看见横着分开的形状，就能从中算出各个行星的轨道。",
+        "两种说法都谈到半圆，因此观测不能用来比较它们。"
+      ],
+      "correct": 0,
+      "hint": "先对照两种预期的形状，再判断一次外形观察能检验哪项主张。",
+      "feedback": "横向与竖向是两种可比较的预期。这份记载与竖向的预期不合，足以质疑对应推论；其他天体运行主张还要用相应观测检验。"
     }
   ]
 }

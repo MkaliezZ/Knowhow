@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "calendar_fields_reading_annotations_original_statistics_and_chronology",
+  "latest_verified_batch": "inverse_matrices_civics_material_types_sunset_models_and_biology_evidence",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -67525,8 +67525,274 @@
       "qa_recovery": "单次 Edge 浏览器结果留存。核验脚本区分旧默认和同题兼容入口后，使用原库离线复核，并补跑剩余本机接口检查。"
     }
   },
+  "inverse_matrices_civics_material_types_sunset_models_and_biology_evidence": {
+    "baseline_commit": "0639785de940252d6afaf8fa446cc13254d8aaf9",
+    "previous": {
+      "topics": 24549,
+      "diagnostic_questions": 133242,
+      "links": 34669,
+      "cross_subject_links": 5454
+    },
+    "current": {
+      "topics": 24554,
+      "diagnostic_questions": 133255,
+      "links": 34677,
+      "cross_subject_links": 5457
+    },
+    "activities": 8,
+    "scope": "人教A版历史教材逆矩阵、五六上道德与法治、语文原页天体模型跨科选练和AP生物证据判读。",
+    "priority_nine": {
+      "topics": 8520,
+      "paired": 8519,
+      "diagnostic_questions": 99033
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1518,
+      "diagnostic_questions": 7154
+    },
+    "strict_book_gaps_closed": 1,
+    "strict_book_gaps_before": 1955,
+    "strict_book_gaps_after": 1954,
+    "closures_by_subject": {
+      "物理": 1
+    },
+    "volume_coverage": {
+      "priority_nine": 446,
+      "other_eight": 1508
+    },
+    "sources": {
+      "math": {
+        "proof": {
+          "freeze": "afb988f2d91a80cfb3845d56c8224d4e1ce82d9a66bd6113e13a1b66e88c559b",
+          "append": "138aed3a209d2c094ba1b759d4a1fd8d7b696c3fcb6d8565d1ce80ae67b0546d",
+          "verified": "55cfcc9cf7bed0e508d2a21183f7d31fd9ca34b5fab81543f73fc8bd4a9a1d4e",
+          "activities": 3,
+          "new_questions": 6,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=51",
+            "printed_page": 45,
+            "file_page": 51,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=55",
+            "printed_page": 49,
+            "file_page": 55,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=59",
+            "printed_page": 53,
+            "file_page": 59,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "人教A版（2003课标选修·历史教材）",
+            "volume": "选修4-2 矩阵与变换",
+            "registered_topics": 16,
+            "observation_only": 0,
+            "with_page_reference": 16,
+            "with_page_anchored_practice": 14,
+            "missing_practice_topic_ids": [
+              "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal",
+              "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map"
+            ]
+          }
+        ],
+        "new_links": 3,
+        "cross_subject_links": 0
+      },
+      "civics": {
+        "proof": {
+          "freeze": "965f27e56d97d5d898c99ad9769c93deb6b64c63d5018d5357dec49d59bc59e5",
+          "append": "49ea5bc69d13d520ed60ea4ca9bc433db723a335406a8edc64fb7d4402c2921f",
+          "verified": "426025319381bdf34c7c357c5a0cb852ab6eb29adaff2f98f740a9002d14e355",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f380546-7207-4ac7-b3e0-1f66dc9fd575.t/zh-CN/1787022989659/transcode/image/67.jpg",
+            "printed_page": 62,
+            "file_page": 67,
+            "sha256": "d5c92aee7bf333a15724eb722b973d467d1bc8a88e5a461d4c3c2d70d82b2a93"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/62.jpg",
+            "printed_page": 57,
+            "file_page": 62,
+            "sha256": "3a517a0746e8e4c68b5e7f1ac6efcdbec5688e5797ec90f602919943dd878518"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "道德与法治",
+            "edition": "统编版道德与法治（按2022年版课标修订）",
+            "volume": "五年级上册",
+            "registered_topics": 20,
+            "observation_only": 0,
+            "with_page_reference": 20,
+            "with_page_anchored_practice": 19,
+            "missing_practice_topic_ids": [
+              "civics.separate-guiding-institution-and-specific-plan"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "edition": "统编版道德与法治（按2022年版课标修订）",
+            "volume": "六年级上册",
+            "registered_topics": 42,
+            "observation_only": 0,
+            "with_page_reference": 42,
+            "with_page_anchored_practice": 41,
+            "missing_practice_topic_ids": [
+              "civics.seek-protection-despite-secrecy-request"
+            ]
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 2
+      },
+      "physics": {
+        "proof": {
+          "freeze": "5076f1a4b3059cae44dccf54b6b2a5aa06ff46e50e3fa3fa339fce9e5e3ce1fd",
+          "append": "4afe936ed4bba5abd0994650b786efbb0651145155fca0ad1092f60c11593995",
+          "verified": "7df494bc33dda97dc0f9b5db694b4a4682fd3db8be4378ca949b336d466f5dfe",
+          "activities": 1,
+          "new_questions": 1,
+          "reused_questions": 1,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/114.jpg",
+            "printed_page": 109,
+            "file_page": 114,
+            "sha256": "16bc5626b44063741d76d5b29feb4104dc553cced7848e8a95421133d725cd63"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "物理",
+            "edition": "统编高中语文（跨学科）",
+            "volume": "选择性必修下册",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "789264025153971d33c8ec928f33dea468675f800f68cf7d740387a17255ed95",
+          "append": "7d85a4cecf087d7d4911a75113b61dad0527907d20d844310eeac5e17007de39",
+          "verified": "9bf2f7ffaef9b4f3b9a2a1bb8217f007e5b42ca848d3d38d77f1ae1bce0afe17",
+          "activities": 2,
+          "new_questions": 2,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=351",
+            "printed_page": 342,
+            "file_page": 351,
+            "sha256": "785a9b28336d28e1a41584164044cb96383e622e10d92d00f90ff5d535ca8fd0"
+          },
+          {
+            "url": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1637",
+            "printed_page": 1628,
+            "file_page": 1637,
+            "sha256": "785a9b28336d28e1a41584164044cb96383e622e10d92d00f90ff5d535ca8fd0"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "OpenStax 高中 AP Biology 配套读本",
+            "volume": "高中 AP 学生读本（学科拓展）",
+            "registered_topics": 26,
+            "observation_only": 0,
+            "with_page_reference": 19,
+            "with_page_anchored_practice": 19,
+            "missing_practice_topic_ids": [
+              "biology.biotech-animal-cell-model-versus-whole-organism-scope",
+              "biology.cell-photosynthesis-net-gross-compensation-account",
+              "biology.cell-photosynthetic-pigment-absorption-and-action-spectra",
+              "biology.ecology-niche-potential-versus-realized-range",
+              "biology.inheritance-expression-quantity-versus-protein-functional-change",
+              "biology.regulation-fruit-ripening-indicators-and-matched-control",
+              "biology.regulation-photoperiod-night-interruption-and-flowering"
+            ]
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      }
+    },
+    "new_topics": 5,
+    "new_questions": 13,
+    "new_links": 8,
+    "cross_subject_links": 3,
+    "reused_questions": 3,
+    "question_types": {
+      "choice": 16
+    },
+    "retained_source_scope": "数学保留完整2008年第3版2019年第26次印刷PDF并与固定版本原对象校验。AP生物使用全文完整留存发布者PDF和已核的全本身份，本批分别复核印刷第342、1628页。",
+    "verification": {
+      "release_sha256": "84513eb9fe93d20a3d1ed6681d32e28cadff861dda12dfa883cd3e82f9aa1c50",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 155,
+        "interrupted": 8,
+        "edges": 8,
+        "activities": 8,
+        "correct_grades": 32,
+        "incorrect_grades_with_feedback": 16,
+        "completed_corrected_retries": 8,
+        "resumed_after_restart": 8,
+        "browser_graded": 16,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 8,
+        "browser_history_resumed": 8,
+        "separate_platform_and_direct_url": 8,
+        "sole_direct_url": 0
+      },
+      "sqlite_completed": 52,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r113-qa-run-20261211-072830-699693\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 8,
+      "cross_subject_browser_checks": 3,
+      "linked_components": 1,
+      "isolated_topics": 0
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,515 个知识点，8,514 个已有同页基础和迁移题。按版本和册次计，九科仍有 447 处待配，其余八科另有 948 个在库点待配。继续对照正式教材和课标核查漏登能力、同版题证与图谱关系。其余小语种最后补。",
+    "subject": "优先九科登记 8,520 个知识点，8,519 个已有同页基础和迁移题。按版本和册次计，九科仍有 446 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
