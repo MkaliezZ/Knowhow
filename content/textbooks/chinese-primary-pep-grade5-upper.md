@@ -178,3 +178,16 @@
 | [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/116.jpg) | 读完一本书后介绍一个具体片段 | 以可指出的书中情节、引文或内容来说明推荐的理由。 |
 | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/118.jpg) | 区分并列词语的顿号与分句之间的逗号 | 结合人名列举的顿号，区别并列词语与完整分句的停顿。 |
 | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/118.jpg) | 根据表达动作区分比喻和拟人 | 从把书比作其他事物的写话任务出发，说明喻体与本体的相似处。 |
+
+## 第五单元的事实、解释与说明方法
+
+练习分别检查说明文的来源性质、因果过程、表达方式与尺寸说明。课堂中的口头介绍和完整习作沿用原栏目取证。
+
+| 教材原页 | 可以练习的内容 |
+| --- | --- |
+| [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/71.jpg) | 辨认从传说转到事实说明的地方 |
+| [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/72.jpg) | 复述原因过程时保留中间变化 |
+| [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/74.jpg) | 转述建造设想时保留证据边界 |
+| [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/75.jpg) | 分清两个说明方法各解决什么问题 |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/78.jpg) | 分辨形象比喻与支持结论的事实 |
+| [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/79.jpg) | 从制作说明核对尺寸对应的部位 |

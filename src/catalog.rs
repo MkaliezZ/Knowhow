@@ -1821,7 +1821,7 @@ mod tests {
                 "历史",
                 "统编版",
                 "七年级下册",
-                Pdf("d5b610a4-f7ff-4212-9749-6bebac05ee0f"),
+                PdfOrImages("d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513"),
                 109,
             ),
             (

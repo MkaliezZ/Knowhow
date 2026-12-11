@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,503 个知识点和发展目标，以及 133,071 道诊断题。34,558 条关系包含 29,148 条学科内关系和 5,410 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,469 个在库知识点中，8,467 个已有同页基础题和迁移题。其余八门普通学科另有 962 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,145 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,512 个知识点和发展目标，以及 133,107 道诊断题。34,572 条关系包含 29,159 条学科内关系和 5,413 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,478 个在库知识点中，8,476 个已有同页基础题和迁移题。其余八门普通学科另有 962 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+语文、数学、历史和道德与法治新增 19 项原页选练，其中有 9 个新增知识点、36 道新编诊断题和 14 条先修关系，含 3 条跨科。学生比较说明文的事实与设想，练习用勾股关系复核边长，依据页内材料核对史料与时间，并辨认统计图的口径和图例。这些原页活动补充已登记章节的学习操作。 [五上语文说明文](content/textbooks/chinese-primary-pep-grade5-upper.md) · [八下数学勾股定理](content/textbooks/math-junior-pep-eight-lower.md) · [七下历史史料](content/textbooks/history-junior.md) · [五上道法资料读图](content/textbooks/civics-grade5.md)
 
 物理、生物、地理和化学新增 14 项选练，其中 12 项定位到教材或资料原页，2 项定位到发布方网页正文。补齐 5 处已登记册次缺口，新增 6 道诊断题和 5 条先修关系，其中 2 条跨科。学生读电路图和电流记录，用显微图标尺估计细胞大小，并核对岸滩剖面、捕获率、滑坡材料与累计排放的证据范围。 [九年级物理电路](content/textbooks/physics-junior-pep-nine-2013.md#第十七章的控制条件与电路证据选练) · [七下生物显微图](content/textbooks/biology-suke-plants-conservation-and-evolution.md#叶表皮与植物水分路径) · [地理原始资料](content/textbooks/geography-senior-surveys-and-environment.md#岸滩剖面捕获率坡体资料与累计排放) · [化学选读](content/textbooks/chemistry-pep-legacy-source-reading.md#电网储能与化学研究资料选读)
 

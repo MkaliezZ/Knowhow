@@ -2,12 +2,12 @@
 
 在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
 
-六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。701 项活动共使用 1,381 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。706 项活动共使用 1,391 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
 
 | 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 | 本册在库点 | 已配本册题组 | 待配知识点 |
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
 | [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 103 | 95 | 95 | 0 |
-| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 113 | 109 | 109 | 0 |
+| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 118 | 111 | 111 | 0 |
 | [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 112 | 110 | 110 | 0 |
 | [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 121 | 111 | 111 | 0 |
 | [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 118 | 113 | 113 | 0 |
@@ -124,7 +124,7 @@
 
 ### 七年级下册细分知识点
 
-本册 106 个在库知识点均可从本册书页进入基础题和迁移题，共 108 个活动。下表列出这次补齐的 58 项。第 127 页比较清代典籍的编排和查检用途，第 128 页以有时代与地点线索的画作讨论节日传承，第 130 页区分史传里的说话者、编撰者及现代释义。
+此前补齐下表58项时，本册106个在库知识点均已配题，共108个活动；后续新增范围见文首现状表及本页末尾的分章补充。第 127 页比较清代典籍的编排和查检用途，第 128 页以有时代与地点线索的画作讨论节日传承，第 130 页区分史传里的说话者、编撰者及现代释义。
 
 | 教材栏目 | 活动及印刷页 |
 | --- | --- |
@@ -372,3 +372,21 @@
 | [75 / 80](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=80) | 核对沉船发现总件数与已出水完整瓷器的范围 |
 
 宋元贸易伙伴名录能说明交往对象的范围。温州朔门古港的出土物连同码头遗迹支持港口功能判断。“南海一号”一页的两组数字分别统计已发现文物和其中已出水的完整瓷器，还原原船装载比例需要另外的证据。
+
+## 七年级下册第6课的五项材料阅读
+
+使用2024年审定、按2022年版课标修订的《义务教育教科书·中国历史》七年级下册。原课名「第6课 隋唐时期的中外文化交流」继续可选，以下明确任务另设入口；同一道题从原课与细分入口进入只计一次活动。
+
+| 印刷页 / 国家平台原图序号 | 学生任务 |
+| --- | --- |
+| [32 / 37](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/37.jpg) | 区分钱币名称与始铸时代 |
+| [33 / 38](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/38.jpg) | 按内容与方向整理唐和新罗的交往证据 |
+| [34 / 39](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/39.jpg) | 区分口述者与记录成书者 |
+| [34 / 39](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/39.jpg) | 按图例辨认路线地点并区分古今地名说明 |
+| [36 / 41](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/41.jpg) | 区分诗歌中的传闻与人物结局 |
+
+钱币图注区分名称、始铸时代和单枚实物年代；唐与新罗的材料分别支持使节、物产、文字与音乐往来的判断。《大唐西域记》的口述者与记录者需要分开注明，路线图的古今地名说明也不能直接当作唐代行政边界。阿倍仲麻吕一页同时给出遇难传闻、李白作诗与770年卒于长安的记载，可据此区分消息、文学反应和人物结局。模拟展签、采访和书信情景均在题面另行说明，不替代实物鉴定或实际采访成果。
+
+本批5项活动使用10道新题，新增2个细分知识点；本册由109个登记点均已配题增至111个均已配题，活动113→118。其余历史补充资料仍有13处册次待配，本批未宣称闭合这些缺口。
+
+版本核对采用国家平台当前新版目录接口与版本化原图，印刷页与原图序号相差5。旧目录接口下同一资源编号仍返回较早版资产，不能据此替换新版书影；新版原图5为空白，未用于本批任何活动，原图4的目录可核第6课的正式名称和起始页。

@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "ohm_transpiration_geographical_evidence_and_chemistry_reading",
+  "latest_verified_batch": "grade5_expository_data_tang_evidence_and_pythagorean_textbook_practice",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -56833,8 +56833,875 @@
     ],
     "scope": "九年级电路、七下植物显微图与蒸腾、地理原始资料和化学证据阅读。"
   },
+  "grade5_expository_data_tang_evidence_and_pythagorean_textbook_practice": {
+    "baseline_commit": "36aa72f2e16a084d95933d1080c3c79ac79542c2",
+    "previous": {
+      "topics": 24503,
+      "questions": 133087,
+      "diagnostic_questions": 133071,
+      "diagnostic_topics": 24439,
+      "links": 34558,
+      "cross_subject_links": 5410,
+      "paired_diagnostic_topics": 23475,
+      "unpaired_diagnostic_topics": 964
+    },
+    "current": {
+      "topics": 24512,
+      "questions": 133123,
+      "diagnostic_questions": 133107,
+      "diagnostic_topics": 24448,
+      "links": 34572,
+      "cross_subject_links": 5413,
+      "paired_diagnostic_topics": 23484,
+      "unpaired_diagnostic_topics": 964
+    },
+    "delta": {
+      "topics": 9,
+      "questions": 36,
+      "diagnostic_questions": 36,
+      "diagnostic_topics": 9,
+      "links": 14,
+      "cross_subject_links": 3,
+      "paired_diagnostic_topics": 9,
+      "unpaired_diagnostic_topics": 0
+    },
+    "book_gaps_closed_by_subject": {
+      "语文": 0,
+      "数学": 0,
+      "历史": 0,
+      "道德与法治": 0
+    },
+    "declared_question_text_corrections": [],
+    "verified_utc": "2026-12-11T04:35:03.207044+00:00",
+    "subjects": {
+      "chinese": {
+        "activities": 6,
+        "new_topics": 2,
+        "new_questions": 12,
+        "reused_questions": 0,
+        "new_links": 3,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "pep5-upper-expository": 6
+        }
+      },
+      "math": {
+        "activities": 4,
+        "new_topics": 2,
+        "new_questions": 7,
+        "reused_questions": 1,
+        "new_links": 4,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "pep8l-pythagoras-exercises": 4
+        }
+      },
+      "history": {
+        "activities": 5,
+        "new_topics": 2,
+        "new_questions": 10,
+        "reused_questions": 0,
+        "new_links": 4,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "pep-seven-lower-tang-exchange": 5
+        }
+      },
+      "civics": {
+        "activities": 4,
+        "new_topics": 3,
+        "new_questions": 7,
+        "reused_questions": 1,
+        "new_links": 3,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "pep-grade5-upper-achievements": 4
+        }
+      }
+    },
+    "independent_activities": 19,
+    "previously_existing_activities_reexposed": 0,
+    "practice_question_ids": 38,
+    "distinct_source_pages": 17,
+    "source_files": 17,
+    "original_book_coverage": [
+      {
+        "subject": "语文",
+        "edition": "统编语文（义教修订教材）",
+        "volume": "五年级上册",
+        "registered_topics": 55,
+        "observation_only": 0,
+        "with_page_reference": 55,
+        "with_page_anchored_practice": 55,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "数学",
+        "edition": "人教版（2022课标）",
+        "volume": "八年级下册",
+        "registered_topics": 303,
+        "observation_only": 0,
+        "with_page_reference": 303,
+        "with_page_anchored_practice": 303,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "历史",
+        "edition": "统编版",
+        "volume": "七年级下册",
+        "registered_topics": 111,
+        "observation_only": 0,
+        "with_page_reference": 111,
+        "with_page_anchored_practice": 111,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "五年级上册",
+        "registered_topics": 19,
+        "observation_only": 0,
+        "with_page_reference": 19,
+        "with_page_anchored_practice": 18,
+        "missing_practice_topic_ids": [
+          "civics.separate-guiding-institution-and-specific-plan"
+        ]
+      }
+    ],
+    "priority_nine": {
+      "topics": 8478,
+      "paired": 8476,
+      "diagnostic_questions": 98896
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1504,
+      "diagnostic_questions": 7143
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 500,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 270,
+        "unpaired_topic_volume_placements": 476
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 230,
+        "unpaired_topic_volume_placements": 1534
+      }
+    },
+    "official_html_sections": 0,
+    "strict_paged_activities": 19,
+    "sources": {
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/71.jpg": {
+        "sha256": "ddb6812c4e7b17cfd15cf867b67d64ba00968bb4d3befbdff3ab83571b58b6db",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/71.jpg",
+        "sampled_bytes": 789052,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/72.jpg": {
+        "sha256": "f9cdd95aeb404da482559a0fcc5ba710e64aa737fecd06de8ccea441aed71bde",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/72.jpg",
+        "sampled_bytes": 652421,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/74.jpg": {
+        "sha256": "f9ef6722550559999be7aef8ad69baeede93054657497b47a817e74458dd3229",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/74.jpg",
+        "sampled_bytes": 740129,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/75.jpg": {
+        "sha256": "933460a40c188367a28b35be945ff25c3303c47c1258120d06dc43073af63869",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/75.jpg",
+        "sampled_bytes": 564789,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/78.jpg": {
+        "sha256": "4133bb5ab37cba4046d8249398e60b23a0027bfd3e5180a1df88542441ef8334",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/78.jpg",
+        "sampled_bytes": 681858,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/79.jpg": {
+        "sha256": "639350d4a3df51524faa7ae8856fa9d494d38567f608219fd0fde75da2c58124",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/79.jpg",
+        "sampled_bytes": 745684,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/33.jpg": {
+        "sha256": "b33af560c98891b7e56a749a2ceef95d83f95a11b8989cf0b78e7bff7977c3e0",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/33.jpg",
+        "sampled_bytes": 609889,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/39.jpg": {
+        "sha256": "cb9cccfb1adcd0ad434005b101f0ed19789d70dce20ed7366472f8c9e6d3a123",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/39.jpg",
+        "sampled_bytes": 566649,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/50.jpg": {
+        "sha256": "dcbd18920e21df1db246306523da9889247068630ebf5861982b9958991dc201",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/50.jpg",
+        "sampled_bytes": 610102,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/37.jpg": {
+        "sha256": "fc721579be0e034c04ae49e326adf811ca3db80411b142e878b17d0061ddc31a",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/37.jpg",
+        "sampled_bytes": 749601,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/38.jpg": {
+        "sha256": "a1bb4df0bd2fb360cc481258735fc059a6976a16c90229aa4a87143a1eb46330",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/38.jpg",
+        "sampled_bytes": 750601,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/39.jpg": {
+        "sha256": "de5ed8ffbf3164edea83e8227f9431099cc3d76c736e793d0f9d02a99f72df6a",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/39.jpg",
+        "sampled_bytes": 615625,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/41.jpg": {
+        "sha256": "3f5963fcb4bb7a507e8a31b5b89fe7a741fa85e3999d503b6449fa74cce28ead",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/41.jpg",
+        "sampled_bytes": 348763,
+        "matched_ranges": 1
+      },
+      "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f380546-7207-4ac7-b3e0-1f66dc9fd575.t/zh-CN/1787022989659/transcode/image/68.jpg": {
+        "sha256": "62088fdf81191efc84041db21135676459300c2f6d0b17aaff3d16dc1de47466",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f380546-7207-4ac7-b3e0-1f66dc9fd575.t/zh-CN/1787022989659/transcode/image/68.jpg",
+        "sampled_bytes": 632593,
+        "matched_ranges": 1
+      },
+      "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f380546-7207-4ac7-b3e0-1f66dc9fd575.t/zh-CN/1787022989659/transcode/image/69.jpg": {
+        "sha256": "df3a48c3f5a055e8c34ea2f772cce5d7236afa44c9aa23f524faa9ccce331425",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f380546-7207-4ac7-b3e0-1f66dc9fd575.t/zh-CN/1787022989659/transcode/image/69.jpg",
+        "sampled_bytes": 747919,
+        "matched_ranges": 1
+      },
+      "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f380546-7207-4ac7-b3e0-1f66dc9fd575.t/zh-CN/1787022989659/transcode/image/72.jpg": {
+        "sha256": "19f3e7ac1d93d6dc11727b731c411ce5b53b1c1fdd7625f66d1722ae3b9bd6d6",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f380546-7207-4ac7-b3e0-1f66dc9fd575.t/zh-CN/1787022989659/transcode/image/72.jpg",
+        "sampled_bytes": 772133,
+        "matched_ranges": 1
+      },
+      "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f380546-7207-4ac7-b3e0-1f66dc9fd575.t/zh-CN/1787022989659/transcode/image/73.jpg": {
+        "sha256": "82e7a958eae53409693888938c6018fbdee7fd0b6cfa718d54db2b7ef172657c",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f380546-7207-4ac7-b3e0-1f66dc9fd575.t/zh-CN/1787022989659/transcode/image/73.jpg",
+        "sampled_bytes": 610332,
+        "matched_ranges": 1
+      }
+    },
+    "verification": {
+      "release_sha256": "05c2934ad7006f83382259360cc1183c00d476b0d1df4b81a4c1cdf2838a817c",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 326,
+        "interrupted": 19,
+        "edges": 14,
+        "activities": 19,
+        "correct_grades": 76,
+        "incorrect_grades_with_feedback": 38,
+        "completed_corrected_retries": 19,
+        "resumed_after_restart": 19,
+        "browser_graded": 38,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 19,
+        "browser_history_resumed": 19,
+        "separate_platform_and_direct_url": 19,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 74,
+        "completed_two_answer_sessions": 184,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 46,
+        "distinct_question_pairs": 32,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 216,
+        "interrupted": 12,
+        "edges": 0,
+        "activities": 12,
+        "correct_grades": 48,
+        "incorrect_grades_with_feedback": 24,
+        "completed_corrected_retries": 12,
+        "resumed_after_restart": 12,
+        "browser_graded": 24,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 12,
+        "browser_history_resumed": 12,
+        "separate_platform_and_direct_url": 11,
+        "sole_direct_url": 1
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 17,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "历史",
+          "grade": 7,
+          "volumes": 3
+        },
+        {
+          "subject": "数学",
+          "grade": 8,
+          "volumes": 2
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        },
+        {
+          "subject": "语文",
+          "grade": 5,
+          "volumes": 5
+        },
+        {
+          "subject": "道德与法治",
+          "grade": 5,
+          "volumes": 3
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 17,
+      "official_web_sections_verified": 0,
+      "relation_scope": {
+        "topics": 24512,
+        "links": 34572,
+        "same": 29159,
+        "cross": 5413,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1139,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4953,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 528,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 947,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 590,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 799,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1535,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1029,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 283,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "science.condensation-on-cold-surface",
+              "unlocks": "chinese.keep-an-intermediate-change-in-a-retold-causal-explanation",
+              "reason": "先用观察对比辨认水蒸气遇冷凝结，再检查科学说明的复述是否漏掉导致水滴出现的中间变化。",
+              "strength": "helpful"
+            },
+            "subjects": [
+              "科学",
+              "语文"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.chronological-connectors",
+              "unlocks": "chinese.keep-an-intermediate-change-in-a-retold-causal-explanation",
+              "reason": "先用顺序词串起事件，再在因果说明中确认哪一个中间变化不能删。",
+              "strength": "helpful"
+            },
+            "subjects": [
+              "语文",
+              "语文"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.preserve-qualifiers-when-restating-an-observation",
+              "unlocks": "chinese.keep-a-proposed-explanation-separate-from-reported-facts",
+              "reason": "练习保留原话的限定，再在转述说明文时保留表示推测或一种解释的语气。",
+              "strength": "helpful"
+            },
+            "subjects": [
+              "语文",
+              "语文"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.congruence-sufficient-correspondence",
+              "unlocks": "math.transfer-a-length-equality-from-congruent-right-isosceles-pairs-into-a-square-sum-proof",
+              "strength": "required",
+              "reason": "先匹配两组等边及它们的夹角，才能用全等把AE转为BD，避免把不对应的边硬代入勾股式。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.pythagoras-right",
+              "unlocks": "math.transfer-a-length-equality-from-congruent-right-isosceles-pairs-into-a-square-sum-proof",
+              "strength": "required",
+              "reason": "全等把AE转移为BD后，需在确为直角的ADB中写出平方和，再连接ACB的两条等长直角边。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.pythagoras-right",
+              "unlocks": "math.compute-a-triangular-tent-cover-from-sloping-width-and-selected-faces",
+              "strength": "required",
+              "reason": "斜面宽度须先由截面的半底和高计算，不能以竖直高度直接乘帐篷长度。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.triangle-area-origin",
+              "unlocks": "math.compute-a-triangular-tent-cover-from-sloping-width-and-selected-faces",
+              "strength": "required",
+              "reason": "明确端面底与垂直高后求每个三角端面面积，再按敞开或封闭条件决定计入几个。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "history.distinguish-a-rulers-first-year-from-the-first-year-of-an-era-name",
+              "unlocks": "history.distinguish-a-coin-name-from-its-first-issue-era",
+              "strength": "helpful",
+              "reason": "先辨认帝王、年号与纪年起点，再核对钱币图注中的武德始铸信息，避免由钱名“开元”直接推出始铸年号或单枚制造年份。"
+            },
+            "subjects": [
+              "历史",
+              "历史"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "history.jianzhen-and-japanese-envoys",
+              "unlocks": "history.compare-tang-silla-exchange-evidence-by-people-goods-and-culture",
+              "strength": "helpful",
+              "reason": "先用人员移动方向和所传内容整理唐日交流，再将同样的证据分类方法用于唐与新罗的使节、物产、文字和音乐往来。"
+            },
+            "subjects": [
+              "历史",
+              "历史"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "history.historical-map-date-legend-boundaries",
+              "unlocks": "history.xuanzang-route-and-records",
+              "strength": "helpful",
+              "reason": "先按图例区分旅程中的都城、重要地点和关隘，再把到访地点与口述、记录成书的资料形成过程连接起来，避免把文字整理者当作所有地点的亲历者。"
+            },
+            "subjects": [
+              "历史",
+              "历史"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.check-a-local-message-by-source-date-and-scope",
+              "unlocks": "history.tang-poetry-worlds-and-sources",
+              "strength": "helpful",
+              "reason": "先按消息出处、时间与范围核验传闻，再区分李白听闻遇难后作诗的反应与阿倍仲麻吕的实际结局；诗歌与消息各自回答不同证据问题。"
+            },
+            "subjects": [
+              "语文",
+              "历史"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "math.bar-chart-axis-scale",
+              "unlocks": "civics.read-public-statistical-bars-with-their-axis-origin-and-unit",
+              "strength": "helpful",
+              "reason": "先核对纵轴起点与刻度，再读公共统计柱图的总量；题图用同一组60和120的条件检查为何不能直接比较露出柱高的倍数。"
+            },
+            "subjects": [
+              "数学",
+              "道德与法治"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "civics.compare-output-and-foreign-trade-as-different-indicators",
+              "unlocks": "civics.separate-participant-counts-from-cooperation-document-counts",
+              "strength": "helpful",
+              "reason": "先分清生产总量与贸易总额回答的不同问题，再给合作材料里的国家数、组织数和文件份数保留各自对象。"
+            },
+            "subjects": [
+              "道德与法治",
+              "道德与法治"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "civics.separate-participant-counts-from-cooperation-document-counts",
+              "unlocks": "civics.limit-a-public-chart-claim-to-its-population-and-period",
+              "strength": "helpful",
+              "reason": "能把一个数量和其计数对象对应后，再把统计人群及所列年份一起带入结论，避免把范围有限的记录改成所有人的未来状况。"
+            },
+            "subjects": [
+              "道德与法治",
+              "道德与法治"
+            ],
+            "cross_subject": false
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "book_scope": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 19,
+        "wrong_grade_exclusions": 209,
+        "new_questions": 36,
+        "unchanged_questions": 2
+      },
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r95-qa-run-20261210-203228-086436\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "unchanged_questions_replayed": 2,
+      "unchanged_audio_replayed": {},
+      "originals_kept": true,
+      "original_chapter_aliases": 19,
+      "compiled_question_types": {
+        "choice": 34,
+        "number": 4
+      },
+      "independent_post_exit_cleanup": {
+        "checked_at": "2026-12-10T20:36:03.847498-08:00",
+        "system_edge_count": 0,
+        "owned_r95_qa_runner_node_service_count": 0,
+        "original_cleanup_system_edge_count": 0,
+        "target_edge_profiles": 0,
+        "owned_edge_profiles": 0
+      },
+      "publisher_section_replays": {},
+      "curriculum_stage_association": {
+        "canonical_existing_course_standard_templates": [
+          {
+            "topic": "chinese.keep-an-intermediate-change-in-a-retold-causal-explanation",
+            "entry": {
+              "name": "义务教育语文课程标准（2025年修订）",
+              "volume": "第三学段",
+              "grade_range": [
+                5,
+                6
+              ],
+              "band": "小学",
+              "unit": "阅读与鉴赏",
+              "chapter": "第三学段 · 阅读与鉴赏第3项",
+              "reader": "https://fxzx.qpedu.cn/jhzx/kcjs/kcbz/511663.htm",
+              "reference": "https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=15",
+              "location": "印刷第 12 页 · 第三学段学习要求",
+              "diagnostic_questions": [
+                "chinese.keep-an-intermediate-change-in-a-retold-causal-explanation.pep5u-expository-067-basic",
+                "chinese.keep-an-intermediate-change-in-a-retold-causal-explanation.pep5u-expository-067-transfer"
+              ]
+            }
+          },
+          {
+            "topic": "chinese.keep-a-proposed-explanation-separate-from-reported-facts",
+            "entry": {
+              "name": "义务教育语文课程标准（2025年修订）",
+              "volume": "第三学段",
+              "grade_range": [
+                5,
+                6
+              ],
+              "band": "小学",
+              "unit": "实用性阅读与交流",
+              "chapter": "第三学段 · 实用性阅读与交流第2项",
+              "reader": "https://fxzx.qpedu.cn/jhzx/kcjs/kcbz/511663.htm",
+              "reference": "https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=27",
+              "location": "印刷第 24 页 · 第三学段学习要求",
+              "diagnostic_questions": [
+                "chinese.keep-a-proposed-explanation-separate-from-reported-facts.pep5u-expository-069-basic",
+                "chinese.keep-a-proposed-explanation-separate-from-reported-facts.pep5u-expository-069-transfer"
+              ]
+            }
+          }
+        ],
+        "source_scope": "The two revised standard rows and corresponding range, pages and reader were verified against the committed curriculum mapping. At the time of this replay the school PDF returned HTTP 403; the existing citation is retained.",
+        "formal_textbook_page_activity_unchanged": true
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/chinese-primary-pep-grade5-upper.md",
+      "content/textbooks/civics-grade5.md",
+      "content/textbooks/history-junior.md",
+      "content/textbooks/math-junior-pep-eight-lower.md"
+    ],
+    "scope": "五上说明文、八下勾股定理、七下唐代史料和五上道法资料读图。"
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,469 个知识点，8,467 个已有同页基础和迁移题。九科按版本册次仍有 476 处待配，其他八科另有 962 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,478 个知识点，8,476 个已有同页基础和迁移题。九科按版本册次仍有 476 处待配，其他八科另有 962 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
