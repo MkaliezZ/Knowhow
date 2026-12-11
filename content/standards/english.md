@@ -1,5 +1,7 @@
 # 英语课标和教材的逐项核对
 
+人教九下第65页新增两组戏剧结尾选练，本册同页题组覆盖86／89个登记点。REB Senior Six 文学补充册第38、104页新增三组，覆盖4／5个登记点。 [九下书影与选练](../textbooks/english-junior-pep-grade9-lower.md) · [境外文学补充页](../textbooks/english-literature-reb-senior6.md)
+
 北师大版高中英语必修第二册第36–39、47页设有6组选练，可分别进入极地叙事、构词和单元自测。 [本册原页与题号](../textbooks/english-senior-bnu-required2.md)
 
 人教高中英语选择性必修第二册补入第 7、101 页选练，区分观察中的条件和结果，并理解 seem 如何保留暂定语气。 [本册观察条件与暂定结论](../textbooks/english-senior-pep-selective.md#观察条件与暂定结论)

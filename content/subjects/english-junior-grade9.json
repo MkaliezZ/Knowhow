@@ -11427,6 +11427,36 @@
             "english.compare-recollections-extract-shared-facts-and-check-disagreement.appendix3-exactly-basic",
             "english.compare-recollections-extract-shared-facts-and-check-disagreement.junior-lex-02"
           ]
+        },
+        {
+          "name": "卢旺达基础教育委员会英语文学（境外补充）",
+          "volume": "Literature in English, Student Book, Senior Six",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Unit 6 · Theatre of the Absurd",
+          "chapter": "Waiting for Godot · Allusion · 人物比较不同文本说法的对白 · 第104页 · 区分未提及、相反记录和单一熟悉版本",
+          "location": "印刷第104页（PDF第112页）。对白明确区分某些文本未提及一个细节、另一个文本报告不同细节，以及人物只熟悉一个版本的情况。练习使用原创档案情境核对共同事实、缺失与分歧，保留人物转述与被转述原件的区别。",
+          "reference": "https://elearning.reb.rw/pluginfile.php/86877/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S6-SB.pdf#page=112",
+          "reader": "https://elearning.reb.rw/pluginfile.php/86877/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S6-SB.pdf",
+          "diagnostic_questions": [
+            "english.compare-recollections-extract-shared-facts-and-check-disagreement.r91-reb-lit6-p104-basic",
+            "english.compare-recollections-extract-shared-facts-and-check-disagreement.r91-reb-lit6-p104-transfer"
+          ]
+        },
+        {
+          "name": "卢旺达基础教育委员会英语文学（境外补充）",
+          "volume": "Literature in English, Student Book, Senior Six",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Unit 6 · Theatre of the Absurd",
+          "chapter": "Waiting for Godot · Allusion",
+          "location": "印刷第104页（PDF第112页）。对白明确区分某些文本未提及一个细节、另一个文本报告不同细节，以及人物只熟悉一个版本的情况。练习使用原创档案情境核对共同事实、缺失与分歧，保留人物转述与被转述原件的区别。",
+          "reference": "https://elearning.reb.rw/pluginfile.php/86877/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S6-SB.pdf#page=112",
+          "reader": "https://elearning.reb.rw/pluginfile.php/86877/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S6-SB.pdf",
+          "diagnostic_questions": [
+            "english.compare-recollections-extract-shared-facts-and-check-disagreement.r91-reb-lit6-p104-basic",
+            "english.compare-recollections-extract-shared-facts-and-check-disagreement.r91-reb-lit6-p104-transfer"
+          ]
         }
       ]
     },
@@ -105728,6 +105758,36 @@
       ],
       "hint": "比较当天的过去时动作与 Months later 后的结果。",
       "feedback": "日志只确认队员在营地给样品编号。相同地层的判断来自几个月后的检测，文中也没有宣布北路恢复。",
+      "correct": 0
+    },
+    {
+      "id": "english.compare-recollections-extract-shared-facts-and-check-disagreement.r91-reb-lit6-p104-basic",
+      "topic": "english.compare-recollections-extract-shared-facts-and-check-disagreement",
+      "transfer": false,
+      "prompt": "同一天同一学校展览的两份英文记录写道：A “The hall opened at nine. A choir sang.” B “The hall opened at nine.” 哪项比较准确？",
+      "type": "choice",
+      "options": [
+        "B contradicts A by saying that no choir sang.",
+        "Both independently confirm the choir because they agree on the opening time.",
+        "Both record a nine o’clock opening. B does not tell us whether a choir sang."
+      ],
+      "hint": "缺少一项记录和明确否认这项事实是否相同？",
+      "feedback": "九点开门是共同信息。B未提合唱，既不是否认，也不能作为对合唱的独立印证。",
+      "correct": 2
+    },
+    {
+      "id": "english.compare-recollections-extract-shared-facts-and-check-disagreement.r91-reb-lit6-p104-transfer",
+      "topic": "english.compare-recollections-extract-shared-facts-and-check-disagreement",
+      "transfer": true,
+      "prompt": "For the same exhibition, Report A says the choir performed before lunch; Report B says after lunch. A summary omits the choir. Which note keeps the disagreement and gives a way to check it?",
+      "type": "choice",
+      "options": [
+        "The reports disagree on timing. The omission does not resolve this; check the dated running order and event log.",
+        "The summary proves there was no choir, so both reports can be discarded.",
+        "A is correct because it is the version our class has already read."
+      ],
+      "hint": "同一事件的时间冲突需要能定位日期与场次的材料，熟悉程度不能决定真伪。",
+      "feedback": "先保留前后午饭的冲突，再查看本场次的节目安排及实际记录。摘要不提此事不能替代核查。",
       "correct": 0
     }
   ]

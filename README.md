@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,495 个知识点和发展目标，以及 133,000 道诊断题。34,522 条关系包含 29,131 条学科内关系和 5,391 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,461 个在库知识点中，8,459 个已有同页基础题和迁移题。其余八门普通学科另有 963 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,145 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,495 个知识点和发展目标，以及 133,015 道诊断题。34,532 条关系包含 29,134 条学科内关系和 5,398 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,461 个在库知识点中，8,459 个已有同页基础题和迁移题。其余八门普通学科另有 963 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,145 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、化学和地理新增 17 项原件选练，补齐 9 处已登记册次缺口，新增 15 道诊断题和 10 条先修关系，其中 7 条跨科。九下英语在戏剧原页练习从双方话语查明如何达成和解。高中英语补充叙事视角和典故。数学比较漏答时全体比例可能的上下限，化学核对批次物料和根区养分收支，地理用原始资料辨认风暴水位、物候记录和沟蚀成因。 [九下英语剧本](content/textbooks/english-junior-pep-grade9-lower.md#选学戏剧结尾的和解与行动证据) · [高中英语文学](content/textbooks/english-literature-reb-senior6.md) · [统计调查漏答](content/standards/math.md#漏答时的全体比例范围) · [化学物料收支](content/standards/chemistry-elective-series.md#选修拓展资料的物料收支练习) · [地理证据判读](content/textbooks/geography-senior-surveys-and-environment.md#风暴水位物候和沟蚀的六项证据阅读)
 
 英语、物理、历史和生物新增 24 项教材原页选练、8 个知识点和 33 道诊断题，补齐 4 处已登记册次缺口。新增 18 条先修关系，其中 6 条跨科。英语读极地探险叙事，物理用手摇发电和磁带资料判断电流方向与信号，历史比较宋元海路、旅行记和实物证据。高中生物用课本资料检验神经调节、稳态与进化解释。 [北师大英语必修二](content/textbooks/english-senior-bnu-required2.md) · [九年级物理磁生电](content/textbooks/physics-junior-pep-nine.md#手摇发电机磁记录和动圈式话筒) · [七下历史对外交流](content/textbooks/history-junior.md#七年级下册第13课的五项史料阅读) · [北师大生物遗传与进化](content/textbooks/biology-senior-pep-inheritance.md#北师大版遗传与进化对读) · [浙科生物稳态与调节](content/textbooks/biology-senior-pep-homeostasis.md#浙科版稳态与调节对读)
 

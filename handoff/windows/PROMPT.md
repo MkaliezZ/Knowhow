@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,461 个知识点，其中 8,459 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 499 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,461 个知识点，其中 8,459 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 490 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、化学和地理新增 17 项原件选练，补齐 9 处已登记册次缺口，新增 15 道诊断题和 10 条先修关系，其中 7 条跨科。九下英语在戏剧原页练习从双方话语查明如何达成和解。高中英语补充叙事视角和典故。数学比较漏答时全体比例可能的上下限，化学核对批次物料和根区养分收支，地理用原始资料辨认风暴水位、物候记录和沟蚀成因。 [九下英语剧本](../../content/textbooks/english-junior-pep-grade9-lower.md#选学戏剧结尾的和解与行动证据) · [高中英语文学](../../content/textbooks/english-literature-reb-senior6.md) · [统计调查漏答](../../content/standards/math.md#漏答时的全体比例范围) · [化学物料收支](../../content/standards/chemistry-elective-series.md#选修拓展资料的物料收支练习) · [地理证据判读](../../content/textbooks/geography-senior-surveys-and-environment.md#风暴水位物候和沟蚀的六项证据阅读)
 
 英语、物理、历史和生物新增 24 项教材原页选练、8 个知识点和 33 道诊断题，补齐 4 处已登记册次缺口。新增 18 条先修关系，其中 6 条跨科。英语读极地探险叙事，物理用手摇发电和磁带资料判断电流方向与信号，历史比较宋元海路、旅行记和实物证据。高中生物用课本资料检验神经调节、稳态与进化解释。 [北师大英语必修二](../../content/textbooks/english-senior-bnu-required2.md) · [九年级物理磁生电](../../content/textbooks/physics-junior-pep-nine.md#手摇发电机磁记录和动圈式话筒) · [七下历史对外交流](../../content/textbooks/history-junior.md#七年级下册第13课的五项史料阅读) · [北师大生物遗传与进化](../../content/textbooks/biology-senior-pep-inheritance.md#北师大版遗传与进化对读) · [浙科生物稳态与调节](../../content/textbooks/biology-senior-pep-homeostasis.md#浙科版稳态与调节对读)
 

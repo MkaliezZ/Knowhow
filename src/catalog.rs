@@ -4884,6 +4884,7 @@ mod tests {
         let mut printed = 0;
         let mut supplemental = 0;
         let mut reused = 0;
+        let mut ending_activities = BTreeMap::new();
         for topic in graph.topics.values() {
             for scope in topic.editions.iter().filter(|scope| {
                 scope.name == "人教版初中英语（新教材）"
@@ -4901,6 +4902,39 @@ mod tests {
                     scope.reader.as_deref(),
                     Some("https://www.sohu.com/a/1090222739_122740674")
                 );
+                let reference = scope.reference.as_deref().unwrap();
+                assert!(reference.contains(".itc.cn/q_70/images01/20261020/"));
+                assert!(reference.ends_with(".jpeg"));
+                let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
+                    panic!("expected a question pair for {}", scope.location);
+                };
+                assert_eq!(graph.questions[basic].topic, topic.id);
+                assert_eq!(graph.questions[transfer].topic, topic.id);
+                assert!(!graph.questions[basic].transfer);
+                assert!(graph.questions[transfer].transfer);
+                let chapter = scope.chapter.as_deref().unwrap();
+                let ending = "Drama 1 The Nine-Coloured Deer · Act 3";
+                if let Some(description) = scope
+                    .location
+                    .strip_prefix("印刷第65页（独立书影文件第1页）。")
+                {
+                    assert!(!description.trim().is_empty());
+                    assert_eq!(
+                        reference,
+                        "https://q2.itc.cn/q_70/images01/20261020/a6ce4b70687449e2af8b92cf416904a0.jpeg"
+                    );
+                    let routes = ending_activities
+                        .entry((topic.id.as_str(), scope.diagnostic_questions.as_slice()))
+                        .or_insert_with(BTreeSet::new);
+                    assert!(
+                        chapter == ending
+                            || chapter.strip_prefix(ending).is_some_and(|label| {
+                                label.starts_with(" · ") && label.contains(" · 第65页 · ")
+                            })
+                    );
+                    assert!(routes.insert(chapter == ending));
+                    continue;
+                }
                 let (page, description) = scope
                     .location
                     .strip_prefix("印刷第 ")
@@ -4916,17 +4950,7 @@ mod tests {
                     printed += 1;
                 }
                 pages.insert(page);
-                let reference = scope.reference.as_deref().unwrap();
-                assert!(reference.contains(".itc.cn/q_70/images01/20261020/"));
-                assert!(reference.ends_with(".jpeg"));
-                let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
-                    panic!("expected a question pair for {}", scope.location);
-                };
-                assert_eq!(graph.questions[basic].topic, topic.id);
-                assert_eq!(graph.questions[transfer].topic, topic.id);
-                assert!(!graph.questions[basic].transfer);
-                assert!(graph.questions[transfer].transfer);
-                if let Some((play, rest)) = scope.chapter.as_deref().unwrap().split_once(" · ")
+                if let Some((play, rest)) = chapter.split_once(" · ")
                     && play.starts_with("Drama ")
                     && let Some((scene, _)) = rest.split_once(" · ")
                     && scene.starts_with("Act ")
@@ -4976,6 +5000,17 @@ mod tests {
             BTreeSet::from([24, 25, 35, 39, 45, 50, 73])
         );
         assert_eq!(reused, 106);
+        assert_eq!(
+            ending_activities
+                .keys()
+                .map(|(topic, _)| *topic)
+                .collect::<Vec<_>>(),
+            [
+                "english.check-story-action-against-a-promise",
+                "english.story-resolve-conflict-from-two-perspectives",
+            ]
+        );
+        assert!(ending_activities.values().all(|routes| routes.len() == 2));
     }
 
     #[test]

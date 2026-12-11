@@ -79,3 +79,20 @@
 | HJ 25.5—2018 污染地块风险管控与土壤修复效果评估技术导则 | [4 / 8](https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/trhj/201901/W020200410503176383211.pdf#page=8) | 从运输与接收记录核对外运土壤去向 |
 
 太湖论文的国控评价与太湖站观测采用不同布点。海洋公报只公布总体增速与通达地区，练习另给的货量、航程和等待时间均为模拟资料。土壤评估两册按归档版分别阅读，HJ 25.5—2018 使用题名带“试行”的原件。
+
+## 风暴水位、物候和沟蚀的六项证据阅读
+
+三份原登记的机构资料各新增两个精确选练入口，合计使用十二道不同题，其中五道新编、七道复用。三个知识点已有其他来源题组，本次补的是三处册次缺口。原栏目和原定位保留；新增题对也可从原栏目进入。
+
+| 原资料 | 印刷页 / PDF 文件页 | 学生任务 |
+| --- | --- | --- |
+| Defining Storm Surge, Storm Tide, and Inundation | [未印页号 / 1](https://slosh.nws.noaa.gov/etsurge/DefineAGL.pdf#page=1) | 把天文潮与风暴增水分开计算 |
+| Defining Storm Surge, Storm Tide, and Inundation | [未印页号 / 1](https://slosh.nws.noaa.gov/etsurge/DefineAGL.pdf#page=1) | 分清基准水位与离地淹水深度 |
+| Technical Documentation: Leaf and Bloom Dates | [3 / 3](https://www.epa.gov/sites/default/files/2021-03/documents/leaf-bloom-dates_td.pdf#page=3) | 辨别物候模型输出与花期原始记录 |
+| Technical Documentation: Leaf and Bloom Dates | [6 / 6](https://www.epa.gov/sites/default/files/2021-03/documents/leaf-bloom-dates_td.pdf#page=6) | 为开花提前保留可比条件与替代解释 |
+| Interpreting Indicators of Rangeland Health（第5版） | [39 / 53](https://www.blm.gov/sites/default/files/documents/files/Interpreting%20Indicators%20of%20Rangeland%20Health%20Technical%20Reference%201734-6%20version%205_0.pdf#page=53) | 核验细沟与坡脚堆积是否连通 |
+| Interpreting Indicators of Rangeland Health（第5版） | [48 / 62](https://www.blm.gov/sites/default/files/documents/files/Interpreting%20Indicators%20of%20Rangeland%20Health%20Technical%20Reference%201734-6%20version%205_0.pdf#page=62) | 按扰动与降雨时序比较沟蚀解释 |
+
+NWS两项都来自文件第1页，分别处理相对天文潮的增水和相对当地地面的水深。EPA采用2021年更新的技术文档；温度驱动的始花模型输出与现场始花记录分别注明，不能把换基准造成的数字平移写成气候趋势。草地手册采用2020年第5版，印刷页比PDF文件页少14页；其细沟与沟谷正文提供比较径流、地表覆盖和人为扰动的依据，题中三阶段记录明确标注为假想资料。
+
+本组是高三参考资料阅读和给定数据推理。课堂回答不代表完成野外测量、洪水风险评价或现场行动安排。

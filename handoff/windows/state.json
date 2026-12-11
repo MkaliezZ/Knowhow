@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "polar_narrative_induction_song_yuan_and_biology",
+  "latest_verified_batch": "english_perspectives_nonresponse_material_balance_and_field_evidence",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -53649,8 +53649,758 @@
     ],
     "scope": "高中英语极地探险、九年级物理磁生电、七下历史宋元对外交流与高中生物教材原页。"
   },
+  "english_perspectives_nonresponse_material_balance_and_field_evidence": {
+    "baseline_commit": "6f8ed2121b50ccbd569b22d7905faec050a1872e",
+    "previous": {
+      "topics": 24495,
+      "questions": 133016,
+      "diagnostic_questions": 133000,
+      "diagnostic_topics": 24431,
+      "links": 34522,
+      "cross_subject_links": 5391,
+      "paired_diagnostic_topics": 23466,
+      "unpaired_diagnostic_topics": 965
+    },
+    "current": {
+      "topics": 24495,
+      "questions": 133031,
+      "diagnostic_questions": 133015,
+      "diagnostic_topics": 24431,
+      "links": 34532,
+      "cross_subject_links": 5398,
+      "paired_diagnostic_topics": 23466,
+      "unpaired_diagnostic_topics": 965
+    },
+    "delta": {
+      "topics": 0,
+      "questions": 15,
+      "diagnostic_questions": 15,
+      "diagnostic_topics": 0,
+      "links": 10,
+      "cross_subject_links": 7,
+      "paired_diagnostic_topics": 0,
+      "unpaired_diagnostic_topics": 0
+    },
+    "book_gaps_closed_by_subject": {
+      "英语": 3,
+      "数学": 1,
+      "化学": 2,
+      "地理": 3
+    },
+    "declared_question_text_corrections": [],
+    "verified_utc": "2026-12-11T02:29:14.203075+00:00",
+    "subjects": {
+      "english": {
+        "activities": 5,
+        "new_topics": 0,
+        "new_questions": 6,
+        "reused_questions": 4,
+        "new_links": 3,
+        "cross_subject_links": 2,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 3,
+        "source_groups": {
+          "pep9l": 2,
+          "reb-lit6": 3
+        }
+      },
+      "math": {
+        "activities": 2,
+        "new_topics": 0,
+        "new_questions": 0,
+        "reused_questions": 4,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 1,
+        "source_groups": {
+          "curtin-survey-response-bounds": 2
+        }
+      },
+      "chemistry": {
+        "activities": 4,
+        "new_topics": 0,
+        "new_questions": 4,
+        "reused_questions": 4,
+        "new_links": 3,
+        "cross_subject_links": 2,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 2,
+        "source_groups": {
+          "noun-course-material-balance": 2,
+          "ifas-root-zone-nutrient-accounting": 2
+        }
+      },
+      "geography": {
+        "activities": 6,
+        "new_topics": 0,
+        "new_questions": 5,
+        "reused_questions": 7,
+        "new_links": 3,
+        "cross_subject_links": 2,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 3,
+        "source_groups": {
+          "nws-water-levels": 2,
+          "epa-phenology": 2,
+          "rangeland-indicators": 2
+        }
+      }
+    },
+    "independent_activities": 17,
+    "previously_existing_activities_reexposed": 0,
+    "practice_question_ids": 34,
+    "distinct_source_pages": 12,
+    "source_files": 8,
+    "original_book_coverage": [
+      {
+        "subject": "英语",
+        "edition": "人教版初中英语（新教材）",
+        "volume": "九年级下册",
+        "registered_topics": 89,
+        "observation_only": 0,
+        "with_page_reference": 86,
+        "with_page_anchored_practice": 86,
+        "missing_practice_topic_ids": [
+          "english.choose-skimming-scanning-or-close-reading-to-answer-a-goal",
+          "english.exhibit-caption-tell-object-from-replica",
+          "english.spoken-story-infer-next-event-from-clues-and-causal-chain"
+        ]
+      },
+      {
+        "subject": "英语",
+        "edition": "卢旺达基础教育委员会英语文学（境外补充）",
+        "volume": "Literature in English, Student Book, Senior Six",
+        "registered_topics": 5,
+        "observation_only": 0,
+        "with_page_reference": 5,
+        "with_page_anchored_practice": 4,
+        "missing_practice_topic_ids": [
+          "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim"
+        ]
+      },
+      {
+        "subject": "数学",
+        "edition": "科廷大学统计研究（拓展材料）",
+        "volume": "Survey nonresponse",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "化学",
+        "edition": "佛罗里达大学推广课程（选修拓展）",
+        "volume": "Nutrition of Florida Citrus Trees, 3rd Edition: Chapter 9. Irrigation Management to Improve Nutrient Uptake",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "化学",
+        "edition": "尼日利亚国立开放大学（选修拓展）",
+        "volume": "CHM415: Industrial Chemical Technology II",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "地理",
+        "edition": "美国环保署 / 美国国家物候网络（选修配套原始资料）",
+        "volume": "Technical Documentation: Leaf and Bloom Dates",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "地理",
+        "edition": "美国国家气象局 NWS（观测术语）",
+        "volume": "Defining Storm Surge, Storm Tide, and Inundation",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "地理",
+        "edition": "美国农业部自然资源保护局等（选修配套地表调查手册）",
+        "volume": "Interpreting Indicators of Rangeland Health（第5版）",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      }
+    ],
+    "priority_nine": {
+      "topics": 8461,
+      "paired": 8459,
+      "diagnostic_questions": 98809
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1503,
+      "diagnostic_questions": 7138
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 508,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 276,
+        "unpaired_topic_volume_placements": 490
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 232,
+        "unpaired_topic_volume_placements": 1539
+      }
+    },
+    "official_html_sections": 0,
+    "strict_paged_activities": 17,
+    "sources": {
+      "https://q2.itc.cn/q_70/images01/20261020/a6ce4b70687449e2af8b92cf416904a0.jpeg": {
+        "sha256": "3f6840b6e1e6daef04023eeaa24448ae1dcc5bc566048cc8405276049fd28f4e",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://q2.itc.cn/q_70/images01/20261020/a6ce4b70687449e2af8b92cf416904a0.jpeg",
+        "sampled_bytes": 550434,
+        "matched_ranges": 1
+      },
+      "https://elearning.reb.rw/pluginfile.php/86877/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S6-SB.pdf": {
+        "sha256": "66c2135a92fed3078d1cd4290e7eb944adaaca531e8e92c0a0dfdc7a750f9184",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://elearning.reb.rw/pluginfile.php/86877/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S6-SB.pdf",
+        "sampled_bytes": 3192440,
+        "matched_ranges": 1
+      },
+      "https://api.figshare.com/v2/file/download/62336965": {
+        "sha256": "542765071fbe97fc555a18e0ecb7c0620833cd58725ff543042f521f54279381",
+        "method": "complete independent curl GET and SHA-256 (Curtin archival file)",
+        "retrieved_from": "https://api.figshare.com/v2/file/download/62336965",
+        "sampled_bytes": 5632430,
+        "matched_ranges": 1
+      },
+      "https://ask.ifas.ufl.edu/publication/SS676.pdf": {
+        "sha256": "d54ad8a5359afb6f8e975b46474087da6a9192b9b21f85ca1cd8aa190122981d",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://ask.ifas.ufl.edu/publication/SS676.pdf",
+        "sampled_bytes": 692128,
+        "matched_ranges": 1
+      },
+      "https://nou.edu.ng/coursewarecontent/CHM415.pdf": {
+        "sha256": "c92f76126c73b33733d00abe54318c5dbd0ea45e25e719f6f8bf813b4429ef06",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://nou.edu.ng/coursewarecontent/CHM415.pdf",
+        "sampled_bytes": 990291,
+        "matched_ranges": 1
+      },
+      "https://www.epa.gov/sites/default/files/2021-03/documents/leaf-bloom-dates_td.pdf": {
+        "sha256": "19fcd169569de9e407ecc097ad93490026c17f5bf03307f8b63e3fa23386a00d",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://www.epa.gov/sites/default/files/2021-03/documents/leaf-bloom-dates_td.pdf",
+        "sampled_bytes": 148554,
+        "matched_ranges": 1
+      },
+      "https://slosh.nws.noaa.gov/etsurge/DefineAGL.pdf": {
+        "sha256": "ef7ba0a7bfe713915c4fb5a74ad3e04d0c5d4dbe5a22cf1f8d4a23f677db9dad",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://slosh.nws.noaa.gov/etsurge/DefineAGL.pdf",
+        "sampled_bytes": 163547,
+        "matched_ranges": 1
+      },
+      "https://www.blm.gov/sites/default/files/documents/files/Interpreting%20Indicators%20of%20Rangeland%20Health%20Technical%20Reference%201734-6%20version%205_0.pdf": {
+        "sha256": "217f9abf1d2f7a1f1a28e3230ef1870c2db3d171528092d441de5fcb7c815323",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://www.blm.gov/sites/default/files/documents/files/Interpreting%20Indicators%20of%20Rangeland%20Health%20Technical%20Reference%201734-6%20version%205_0.pdf",
+        "sampled_bytes": 11851215,
+        "matched_ranges": 1
+      }
+    },
+    "verification": {
+      "release_sha256": "7c47ac0e5a56c86fc4907820883d2d3736e8dec655d8db36f79bcfe4ccfb7c17",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 301,
+        "interrupted": 17,
+        "edges": 10,
+        "activities": 17,
+        "correct_grades": 68,
+        "incorrect_grades_with_feedback": 34,
+        "completed_corrected_retries": 17,
+        "resumed_after_restart": 17,
+        "browser_graded": 34,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 17,
+        "browser_history_resumed": 17,
+        "separate_platform_and_direct_url": 17,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 64,
+        "completed_two_answer_sessions": 148,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 37,
+        "distinct_question_pairs": 30,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 216,
+        "interrupted": 12,
+        "edges": 0,
+        "activities": 12,
+        "correct_grades": 48,
+        "incorrect_grades_with_feedback": 24,
+        "completed_corrected_retries": 12,
+        "resumed_after_restart": 12,
+        "browser_graded": 24,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 12,
+        "browser_history_resumed": 12,
+        "separate_platform_and_direct_url": 11,
+        "sole_direct_url": 1
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 8,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "化学",
+          "grade": 12,
+          "volumes": 32
+        },
+        {
+          "subject": "地理",
+          "grade": 12,
+          "volumes": 190
+        },
+        {
+          "subject": "数学",
+          "grade": 6,
+          "volumes": 6
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        },
+        {
+          "subject": "英语",
+          "grade": 9,
+          "volumes": 15
+        },
+        {
+          "subject": "英语",
+          "grade": 12,
+          "volumes": 16
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 12,
+      "official_web_sections_verified": 0,
+      "relation_scope": {
+        "topics": 24495,
+        "links": 34532,
+        "same": 29134,
+        "cross": 5398,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1135,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4949,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 523,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 946,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 590,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 796,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1532,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1027,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 281,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "chinese.narrative-perspective",
+              "unlocks": "english.fiction-limited-narrator-track-what-reader-can-verify",
+              "strength": "helpful",
+              "reason": "先用语文叙述角度辨认文本直接交代谁的想法，再在英语故事中分开人物推测和叙述者提供的内心信息，比较读者可知的范围。"
+            },
+            "subjects": [
+              "语文",
+              "英语"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.xin-qiji-yongyule-order-allusions-by-their-rhetorical-roles",
+              "unlocks": "english.cultural-allusion-explain-function-and-adapt-for-new-reader",
+              "strength": "helpful",
+              "reason": "先能把已知典故放回诗句并区分追慕、警示等作用，再给英语读者解释另一典故的来源与当前发言用意，避免只补背景而遗漏语境功能。"
+            },
+            "subjects": [
+              "语文",
+              "英语"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "english.check-story-action-against-a-promise",
+              "unlocks": "english.story-resolve-conflict-from-two-perspectives",
+              "strength": "helpful",
+              "reason": "先核对人物承诺与后续行动是否一致，再说明双方提出的和解条件是否得到具体行动回应，形成起因、变化与结果的复述。"
+            },
+            "subjects": [
+              "英语",
+              "英语"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.survey-nonresponse-bound-full-group-share",
+              "unlocks": "geography.student-survey-spatial-sampling-nonresponse-and-follow-up",
+              "strength": "helpful",
+              "reason": "先区分未答者可能造成的全体比例范围，再按年级或活动区检查校园调查中哪些组需要补访。"
+            },
+            "subjects": [
+              "数学",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "math.combine-unit-task-rates-by-shared-time",
+              "unlocks": "chemistry.compare-batch-and-continuous-process-records-using-operating-time-and-product-inventory",
+              "strength": "helpful",
+              "reason": "先把单位时段的产率与它实际作用的时间对应，再比较不同开工时间或有停顿的模拟流程。"
+            },
+            "subjects": [
+              "数学",
+              "化学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chemistry.compare-batch-and-continuous-process-records-using-operating-time-and-product-inventory",
+              "unlocks": "chemistry.check-nutrient-delivery-and-water-volume-together-in-a-simulated-irrigation-material-balance",
+              "strength": "helpful",
+              "reason": "先把进入、留存和送到边界外的量分开记，再用同一时段的水量和浓度核对根区收支。"
+            },
+            "subjects": [
+              "化学",
+              "化学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "biology.compare-total-and-daily-crop-water-use-across-growth-stages",
+              "unlocks": "chemistry.check-nutrient-delivery-and-water-volume-together-in-a-simulated-irrigation-material-balance",
+              "strength": "helpful",
+              "reason": "先把作物各发育段的总用水量与单位时间需水量分开，再统一时段和边界核算随水送入的养分。"
+            },
+            "subjects": [
+              "生物",
+              "化学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "math.negative-quantity-baseline-and-sign-convention",
+              "unlocks": "geography.storm-surge-astronomical-tide-and-inland-exposure",
+              "strength": "helpful",
+              "reason": "先按共同零基准解释带号高程，再把总水位减去当地地面高程，区分风暴增水与通常干燥地面上的淹水深度。"
+            },
+            "subjects": [
+              "数学",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.junior-climate-trend-baseline-and-spatial-coverage",
+              "unlocks": "geography.climate-warming-ecosystem-phenology-range-and-controls",
+              "strength": "helpful",
+              "reason": "先核气候偏差所用的时期基准，再把同一原则用于物候日期：统一更换基准只平移偏差，不改变年份间的日期差。"
+            },
+            "subjects": [
+              "地理",
+              "地理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "biology.ecology-land-degradation-surface-cover-runoff-and-recovery",
+              "unlocks": "geography.gully-development-competing-runoff-and-human-disturbance-explanations",
+              "strength": "helpful",
+              "reason": "先由覆盖、径流与泥沙的可比记录理解退化机制，再按草地手册把土壤易蚀性、道路排水与地表扰动列为沟蚀解释，检查时间与流路证据。"
+            },
+            "subjects": [
+              "生物",
+              "地理"
+            ],
+            "cross_subject": true
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "book_scope": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 17,
+        "wrong_grade_exclusions": 187,
+        "new_questions": 15,
+        "unchanged_questions": 19
+      },
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r91-qa-run-20261210-182644-022965\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "unchanged_questions_replayed": 19,
+      "unchanged_audio_replayed": {},
+      "originals_kept": true,
+      "original_chapter_aliases": 17,
+      "compiled_question_types": {
+        "number": 4,
+        "choice": 30
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/standards/chemistry-elective-series.md",
+      "content/standards/english.md",
+      "content/standards/math.md",
+      "content/textbooks/english-junior-pep-grade9-lower.md",
+      "content/textbooks/english-literature-reb-senior6.md",
+      "content/textbooks/geography-senior-surveys-and-environment.md"
+    ],
+    "scope": "九年级英语叙事与中学英语文学选读，数学漏答比例，化学物料收支和地理原始资料。"
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,461 个知识点，8,459 个已有同页基础和迁移题。九科按版本册次仍有 499 处待配，其他八科另有 963 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,461 个知识点，8,459 个已有同页基础和迁移题。九科按版本册次仍有 490 处待配，其他八科另有 963 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

@@ -110,3 +110,14 @@
 | 系列学业要求1 | [第 61 页](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=64) | 在互相竞争的原子模型间寻找可区分的观测 |
 | 系列学业要求2 | [第 61 页](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=64) | 用照片与力学数据陈述自修复材料的研究思路 |
 | 系列学业要求3 | [第 61 页](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=64) | 从论文结论回查原始测量并辨认独立验证 |
+
+## 选修拓展资料的物料收支练习
+
+工业课程第54页从流程边界区分进入、输出和存量变化。灌溉资料第7页用图8说明水穿过根区时可能带走可溶养分。题中的模拟条件用于练习读图和核算。
+
+| 资料原页 | 课内选练 |
+| --- | --- |
+| [尼日利亚国立开放大学《Industrial Chemical Technology II》第54页](https://nou.edu.ng/coursewarecontent/CHM415.pdf#page=54) | 按是否交付和是否留存读批次账 |
+| [尼日利亚国立开放大学《Industrial Chemical Technology II》第54页](https://nou.edu.ng/coursewarecontent/CHM415.pdf#page=54) | 区分全观察期与稳态运行时段 |
+| [佛罗里达大学推广资料《灌溉管理与养分吸收》第7页](https://ask.ifas.ufl.edu/publication/SS676.pdf#page=7) | 从根区可容纳的水量判断需补水深 |
+| [佛罗里达大学推广资料《灌溉管理与养分吸收》第7页](https://ask.ifas.ufl.edu/publication/SS676.pdf#page=7) | 读第8图推断排水带走养分的可能去向 |

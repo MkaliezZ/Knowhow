@@ -279,3 +279,9 @@
 | 把旋律的时间逆行同音高反射分开 | Robert Hutchinson · Music Theory for the 21st-Century Classroom（2025 年 9 月版） | [印刷第 128 页 · 11.2.7 节 · 逆行与原音序](https://musictheory.pugetsound.edu/hw/MusicTheory-Sep-2025.pdf?curriculum=math#page=141) |
 
 拍频录音连续呈现两组纯音，先听每秒约两次的响度起伏，再听约五次的起伏。旋律录音把四音动机与倒影前后对照，题面同时给出半音编号。固定弦和走廊的示意图附读图说明。雪花题分别计算边数、周长和新添面积，绘图题要求在横纵倍率不同的条件下求等比缩放与居中留白。
+
+## 漏答时的全体比例范围
+
+六年级可从两页统计拓展资料练习同一批调查对象的分母。小学题目的情境为原创课堂例子。第31页用于列举未答者全否与全是的两端，第32页用于固定全体调查对象并比较全体与回收者的比例。
+
+[印刷第31页](https://api.figshare.com/v2/file/download/62336965#page=41) · [印刷第32页](https://api.figshare.com/v2/file/download/62336965#page=42) · [科廷大学原始档案](https://curate.curtin.edu.au/articles/thesis/An_estimator_to_reduce_mail_survey_nonresponse_bias_in_estimates_of_recreational_catch_a_case_study_using_data_from_the_Panulirus_cygnus_fishery_of_Western_Australia/31455370)

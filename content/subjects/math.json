@@ -20046,6 +20046,66 @@
             "math.survey-nonresponse-bound-full-group-share.six-upper-basic",
             "math.survey-nonresponse-bound-full-group-share.q3"
           ]
+        },
+        {
+          "name": "科廷大学统计研究（拓展材料）",
+          "volume": "Survey nonresponse",
+          "grade": 6,
+          "band": "小学",
+          "chapter": "未答者与调查区间 · 第31页 · 先数已确认人数，再让未知答案取两端",
+          "unit": "二值回答的上下限",
+          "location": "印刷第 31 页（PDF文件第 41 页）。印刷第31页给出两端界限的构造，对未答者分别赋全否和全是。例题只用二值答案。",
+          "reader": "https://curate.curtin.edu.au/articles/thesis/An_estimator_to_reduce_mail_survey_nonresponse_bias_in_estimates_of_recreational_catch_a_case_study_using_data_from_the_Panulirus_cygnus_fishery_of_Western_Australia/31455370",
+          "reference": "https://api.figshare.com/v2/file/download/62336965#page=41",
+          "diagnostic_questions": [
+            "math.survey-nonresponse-bound-full-group-share.q2",
+            "math.survey-nonresponse-bound-full-group-share.q3"
+          ]
+        },
+        {
+          "name": "科廷大学统计研究（拓展材料）",
+          "volume": "Survey nonresponse",
+          "grade": 6,
+          "band": "小学",
+          "chapter": "未答者与调查区间",
+          "unit": "二值回答的上下限",
+          "location": "印刷第 31 页（PDF文件第 41 页）。印刷第31页给出两端界限的构造，对未答者分别赋全否和全是。例题只用二值答案。",
+          "reader": "https://curate.curtin.edu.au/articles/thesis/An_estimator_to_reduce_mail_survey_nonresponse_bias_in_estimates_of_recreational_catch_a_case_study_using_data_from_the_Panulirus_cygnus_fishery_of_Western_Australia/31455370",
+          "reference": "https://api.figshare.com/v2/file/download/62336965#page=41",
+          "diagnostic_questions": [
+            "math.survey-nonresponse-bound-full-group-share.q2",
+            "math.survey-nonresponse-bound-full-group-share.q3"
+          ]
+        },
+        {
+          "name": "科廷大学统计研究（拓展材料）",
+          "volume": "Survey nonresponse",
+          "grade": 6,
+          "band": "小学",
+          "chapter": "未答者与调查区间 · 第32页 · 保持全体分母并区分回收者与全体比例",
+          "unit": "二值回答的上下限",
+          "location": "印刷第 32 页（PDF文件第 42 页）。印刷第32页以问卷举例，分别比较回收者比例与针对所有受邀人的可能范围。题内改成班级调查。",
+          "reader": "https://curate.curtin.edu.au/articles/thesis/An_estimator_to_reduce_mail_survey_nonresponse_bias_in_estimates_of_recreational_catch_a_case_study_using_data_from_the_Panulirus_cygnus_fishery_of_Western_Australia/31455370",
+          "reference": "https://api.figshare.com/v2/file/download/62336965#page=42",
+          "diagnostic_questions": [
+            "math.survey-nonresponse-bound-full-group-share.q1",
+            "math.survey-nonresponse-bound-full-group-share.q4"
+          ]
+        },
+        {
+          "name": "科廷大学统计研究（拓展材料）",
+          "volume": "Survey nonresponse",
+          "grade": 6,
+          "band": "小学",
+          "chapter": "未答者与调查区间",
+          "unit": "二值回答的上下限",
+          "location": "印刷第 32 页（PDF文件第 42 页）。印刷第32页以问卷举例，分别比较回收者比例与针对所有受邀人的可能范围。题内改成班级调查。",
+          "reader": "https://curate.curtin.edu.au/articles/thesis/An_estimator_to_reduce_mail_survey_nonresponse_bias_in_estimates_of_recreational_catch_a_case_study_using_data_from_the_Panulirus_cygnus_fishery_of_Western_Australia/31455370",
+          "reference": "https://api.figshare.com/v2/file/download/62336965#page=42",
+          "diagnostic_questions": [
+            "math.survey-nonresponse-bound-full-group-share.q1",
+            "math.survey-nonresponse-bound-full-group-share.q4"
+          ]
         }
       ]
     },
@@ -155425,6 +155485,12 @@
       "unlocks": "math.compose-reflections-in-two-intersecting-lines-as-a-directed-double-angle-rotation",
       "strength": "helpful",
       "reason": "两条镜轴交点到各像的距离不变。核对所有射线转动同一个有向角，便可确定整个复合变换。"
+    },
+    {
+      "prerequisite": "math.survey-nonresponse-bound-full-group-share",
+      "unlocks": "geography.student-survey-spatial-sampling-nonresponse-and-follow-up",
+      "strength": "helpful",
+      "reason": "先区分未答者可能造成的全体比例范围，再按年级或活动区检查校园调查中哪些组需要补访。"
     }
   ],
   "questions": [
