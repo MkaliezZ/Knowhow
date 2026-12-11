@@ -136352,6 +136352,36 @@
             "english.holiday-names-versus-events-in-english-calendars.pep9-lower-source-u1-dates-basic",
             "english.holiday-names-versus-events-in-english-calendars.pep9-lower-source-u1-dates-transfer"
           ]
+        },
+        {
+          "name": "译林版小学英语（2024年审定）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "Unit 4 Getting together",
+          "chapter": "Unit 4 Getting together · Cartoon time · 第46页 · 将节名、日期与个人计划分栏",
+          "location": "印刷第 46 页（平台第 47 张图）· Cartoon time：区分节庆名称、农历日期、一般关爱行动和人物提出的具体计划；将同类信息放入英文日历相应栏目。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/32d2e60a-be5a-4c1c-92d6-8b99e00f6db3.t/zh-CN/1787282514003/transcode/image/47.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=32d2e60a-be5a-4c1c-92d6-8b99e00f6db3&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.holiday-names-versus-events-in-english-calendars.r112-yilin6u-p046-calendar-basic",
+            "english.holiday-names-versus-events-in-english-calendars.r112-yilin6u-p046-calendar-transfer"
+          ]
+        },
+        {
+          "name": "译林版小学英语（三年级起点·新教材）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "Unit 4 Getting together",
+          "chapter": "Unit 4 Getting together · Cartoon time · 第46页 · 将节名、日期与个人计划分栏",
+          "location": "印刷第 46 页（平台第 47 张图）· Cartoon time：区分节庆名称、农历日期、一般关爱行动和人物提出的具体计划；将同类信息放入英文日历相应栏目。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/32d2e60a-be5a-4c1c-92d6-8b99e00f6db3.t/zh-CN/1787282514003/transcode/image/47.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=32d2e60a-be5a-4c1c-92d6-8b99e00f6db3&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.holiday-names-versus-events-in-english-calendars.r112-yilin6u-p046-calendar-basic",
+            "english.holiday-names-versus-events-in-english-calendars.r112-yilin6u-p046-calendar-transfer"
+          ]
         }
       ]
     },
@@ -485784,6 +485814,39 @@
       "correct": 1,
       "hint": "共同署名的We包括两位作者；Kai介绍他们时用什么代词？",
       "feedback": "Kai用They指Ben和Lily，保留两位作者的活动。I会误记成Kai自己；We all会把没有参加的人也算进去。"
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.r112-yilin6u-p046-calendar-basic",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "Which item belongs under Festival name（节日名称）on an English calendar?",
+      "options": [
+        "a card for Grandpa",
+        "Double Ninth Festival",
+        "cook dinner",
+        "give a gift"
+      ],
+      "correct": 1,
+      "hint": "先判断这一栏要写节日叫什么，还是人们做什么。",
+      "feedback": "Double Ninth Festival 是节日名称；另外三项是物品或行动，应放在相应的活动或计划栏。"
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.r112-yilin6u-p046-calendar-transfer",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "给英文班级日历补一条记录。原页给出重阳节的农历日期；本次原创记录是“Lily will take a card to Grandma.” 哪条记录同时保留了节名、历法和 Lily 的具体计划？",
+      "options": [
+        "Festival: Double Ninth Festival. Date: September 9 every year. Plan: Lily takes a card to Grandma.",
+        "Festival: Double Ninth Festival. Date: lunar month 9, day 9. Plan: all families must cook dinner.",
+        "Festival: Double Ninth Festival. Date: lunar month 9, day 9. Plan: Lily takes a card to Grandma."
+      ],
+      "correct": 2,
+      "hint": "日期要保留所用历法；Lily 的这次计划不能改成所有家庭都必须做的事。",
+      "feedback": "第三条分别记录节名、农历九月初九和 Lily 送卡片的计划。农历日期不能直接写成每年固定公历9月9日，个别计划也不能扩成所有家庭的规定。"
     }
   ]
 }

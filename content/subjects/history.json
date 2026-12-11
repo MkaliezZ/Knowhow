@@ -47957,6 +47957,21 @@
             "history.convert-era-year-ranges-and-bce-ce-without-year-zero.sources-year-zero-basic",
             "history.convert-era-year-ranges-and-bce-ce-without-year-zero.sources-year-zero-transfer"
           ]
+        },
+        {
+          "name": "中央研究院（选修查考工具）",
+          "volume": "两千年中西历转换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "史学入门",
+          "chapter": "改历日期与换算说明 · 按地域和原纪年核对转换条件",
+          "location": "官方原网页「西曆改曆日期」说明与「檔案」说明中的纪年字段表；无印刷页、无PDF页。只练纪年背景、地区改历约定及原记录保留，不核跨公元前后的计算。页面中的「說明」按钮展开相应原节。",
+          "reference": "https://sinocal.sinica.edu.tw/#swDateHelp",
+          "reader": "https://sinocal.sinica.edu.tw/",
+          "diagnostic_questions": [
+            "history.convert-era-year-ranges-and-bce-ce-without-year-zero.q2",
+            "history.convert-era-year-ranges-and-bce-ce-without-year-zero.r112-calendar-context-transfer"
+          ]
         }
       ]
     },
@@ -148280,6 +148295,22 @@
       "correct": 1,
       "hint": "分别标明谱里明载的人、尚未确定的分支和现存刻本年代。",
       "feedback": "一条留居记载可以提供可核线索。要判断其他分支，还须了解谱例和外部记录的收录范围，并分别登记所记事件与重刊时间。"
+    },
+    {
+      "id": "history.convert-era-year-ranges-and-bce-ce-without-year-zero.r112-calendar-context-transfer",
+      "topic": "history.convert-era-year-ranges-and-bce-ce-without-year-zero",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课堂虚构资料：甲摘录明确按大英帝国当时的儒略历记下1710年的一个日期；乙是后人将同一天改写为格里高利历的记录，日期数字不同。按中研院工具的改历说明，整理时怎样做更合适？",
+      "options": [
+        "保留两种原记法及转换依据，核对适用历法和1752年9月14日这一地区改历设置，再判断是否同一天",
+        "两条日期数字不相同，已经证明是两件不同的事，不必再核历法",
+        "把两条记录都改成工具默认的1582年改历约定，并删除原始记法"
+      ],
+      "correct": 0,
+      "hint": "先核对当时地区采用的历法，再比较日期；工具默认设置不是每份历史文献都适用。",
+      "feedback": "该工具说明，大英帝国早于1752年9月14日的这类文献使用儒略历，转换时须采用相应改历设置。不同历法的数字可能表示同一天；题设明确乙为同日转写，不应删除原称或凭数字不同另造事件。"
     }
   ]
 }

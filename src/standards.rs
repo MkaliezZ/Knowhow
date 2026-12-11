@@ -1764,7 +1764,7 @@ const YILIN_PRIMARY_GRADE6_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
         ("Unit 1 Try your best", (8, 19, 17)),
         ("Unit 2 Honesty", (20, 31, 17)),
         ("Unit 3 Great people", (32, 43, 17)),
-        ("Unit 4 Getting together", (44, 55, 17)),
+        ("Unit 4 Getting together", (44, 55, 18)),
         ("Project 1 A better me", (56, 57, 4)),
         ("Unit 5 Keeping our city clean", (58, 69, 17)),
         ("Unit 6 Going green", (70, 81, 17)),

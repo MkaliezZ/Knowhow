@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "natural_lineage_solutions_baseline_records_and_loan_tables",
+  "latest_verified_batch": "calendar_fields_reading_annotations_original_statistics_and_chronology",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -67278,8 +67278,255 @@
       "isolated_topics": 0
     }
   },
+  "calendar_fields_reading_annotations_original_statistics_and_chronology": {
+    "baseline_commit": "252fe76c5cb926023a3a41397900436e070c35db",
+    "previous": {
+      "topics": 24549,
+      "diagnostic_questions": 133237,
+      "links": 34666,
+      "cross_subject_links": 5453
+    },
+    "current": {
+      "topics": 24549,
+      "diagnostic_questions": 133242,
+      "links": 34669,
+      "cross_subject_links": 5454
+    },
+    "scope": "六上英语节日日历、四上语文阅读批注、地理统计资料原件和历史纪年查考网页。",
+    "priority_nine": {
+      "topics": 8515,
+      "diagnostic_questions": 99020,
+      "paired": 8514
+    },
+    "other_eight": {
+      "topics": 2466,
+      "diagnostic_questions": 7154,
+      "paired": 1518
+    },
+    "strict_book_gaps_closed": 3,
+    "strict_book_gaps_before": 1958,
+    "strict_book_gaps_after": 1955,
+    "closures_by_subject": {
+      "英语": 1,
+      "地理": 2
+    },
+    "volume_coverage": {
+      "priority_nine": 447,
+      "other_eight": 1508
+    },
+    "activities": 5,
+    "new_topics": 0,
+    "new_questions": 5,
+    "reused_questions": 5,
+    "question_types": {
+      "choice": 10
+    },
+    "new_links": 3,
+    "cross_subject_links": 1,
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "9e8002b3315cf99f48c2aa6ab5659d76e450dc53c989de7f3899b81a6cd9e5eb",
+          "append": "1991f45f72fa086f1c1d2edb277a0f5cdf5de693098bbbe6837e13c3683b3d96",
+          "verified": "5654fcfdff03bdb68eefe8b826e8f650e60ed76e275a814064f620d5095626a4",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 1
+        },
+        "located_sources": [
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/32d2e60a-be5a-4c1c-92d6-8b99e00f6db3.t/zh-CN/1787282514003/transcode/image/47.jpg",
+            "printed_page": 46,
+            "file_page": 47,
+            "sha256": "68abc1b9d78f7b51ab00dfac112571694c9147c5d0bf76d6dbeca6c5b021355e"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "译林版小学英语（2024年审定）",
+            "volume": "六年级上册",
+            "registered_topics": 86,
+            "observation_only": 0,
+            "with_page_reference": 86,
+            "with_page_anchored_practice": 86,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "英语",
+            "edition": "译林版小学英语（三年级起点·新教材）",
+            "volume": "六年级上册",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "chinese": {
+        "proof": {
+          "freeze": "6d6fd65380380fc3b1aa9c9b3073d073f66dbdfcaba4e90f131461933dcf35bf",
+          "append": "1d59e98e94f16e3fedc7df104cc19d01a7dece91cf6d82549baa498bfa207dbc",
+          "verified": "374263d9225a8ee2ac3a86477e3359eaf9e12693501baa6e995b166cdfadca29",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "located_sources": [
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/110.jpg",
+            "printed_page": 105,
+            "file_page": 110,
+            "sha256": "1303032e19a4d0ee6a6fd7ca09246a082151d5c73134c9790743d4ed752b264b"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "语文",
+            "edition": "统编语文（义教修订教材）",
+            "volume": "四年级上册",
+            "registered_topics": 75,
+            "observation_only": 0,
+            "with_page_reference": 75,
+            "with_page_anchored_practice": 75,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 0
+      },
+      "history": {
+        "proof": {
+          "freeze": "3307dc8e846a51860fc7fe9099715be3f2268981dcb370641b2cbd1c5cfe7240",
+          "append": "d3eaf3fc9a7874ba750e18c3952214097f4dfe78a99a0d3e65950898c3c9383e",
+          "verified": "8122106804c17baf24e81976690b1561ecc977e113ea96549eec471e29d1488a",
+          "activities": 1,
+          "new_questions": 1,
+          "reused_questions": 1,
+          "closed_existing_book_gaps": 0
+        },
+        "located_sources": [
+          {
+            "url": "https://sinocal.sinica.edu.tw/#swDateHelp",
+            "printed_page": null,
+            "file_page": null,
+            "sha256": "7da28399ae90b5ad006585fec4aceaa4d712a32104487e5a908cde2d3992a8c3"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "历史",
+            "edition": "中央研究院（选修查考工具）",
+            "volume": "两千年中西历转换",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "history.convert-era-year-ranges-and-bce-ce-without-year-zero"
+            ]
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      },
+      "geography": {
+        "proof": {
+          "freeze": "14b952ea4fd4465885745122adac5a891b5acf7455dbc08dceac5e2d057daac8",
+          "append": "de94aba4d5b6cb20c8bb1fd97d6c69669653e6c5db4d286d48c250559a65bf6e",
+          "verified": "32c86b58c22e25f508fdae61df8258aa3b24933cb22fafe149d135a7b2671d23",
+          "activities": 2,
+          "new_questions": 0,
+          "reused_questions": 4,
+          "closed_existing_book_gaps": 2
+        },
+        "located_sources": [
+          {
+            "url": "https://www.legislation.gov.uk/eudn/2019/1004/pdfs/eudn_20191004_adopted_en.pdf?timeline=false#page=3",
+            "printed_page": 68,
+            "file_page": 3,
+            "sha256": "ad1f947fee48aded6f71078ae9e1fd5610b6f0dbbca1f4a20aea9064e4182a5a"
+          },
+          {
+            "url": "https://documents1.worldbank.org/curated/en/779381623349931051/pdf/Purchasing-Power-Parities-for-Policy-Making-A-Visual-Guide-to-Using-Data-from-the-International-Comparison-Program.pdf#page=15",
+            "printed_page": 4,
+            "file_page": 15,
+            "sha256": "4e768f97f45340fd368b5915b632da41dfb91a8432df9a74970879c7c4a03296"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "世界银行国际比较项目（选修配套统计口径原件）",
+            "volume": "PPPs for policy making：Uses and limitations of PPPs",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "欧盟委员会（选修配套原始资料）",
+            "volume": "实施决定 (EU) 2019/1004",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      }
+    },
+    "historical_source_access": "中研院原网页首次完整200已核。后次请求返回401；可用性以现场网络为准。按原网页活动登记。",
+    "verification": {
+      "release_sha256": "d8fe820ac9cb2f7c98db73f7516281995f21a2838647c6d9e7088df1afe806d1",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "old_selector_scopes": 164,
+      "students": {
+        "http_requests": 97,
+        "interrupted": 5,
+        "edges": 3,
+        "activities": 5,
+        "correct_grades": 20,
+        "incorrect_grades_with_feedback": 10,
+        "completed_corrected_retries": 5,
+        "resumed_after_restart": 5,
+        "browser_graded": 10,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 5,
+        "browser_history_resumed": 5,
+        "separate_platform_and_direct_url": 5,
+        "sole_direct_url": 0
+      },
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r112-qa-run-20261211-065749-315849\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "browser_scenarios": 12,
+      "sqlite_integrity_checked_sessions": 48,
+      "qa_recovery": "单次 Edge 浏览器结果留存。核验脚本区分旧默认和同题兼容入口后，使用原库离线复核，并补跑剩余本机接口检查。"
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,515 个知识点，8,514 个已有同页基础和迁移题。按版本和册次计，九科仍有 450 处待配，其余八科另有 948 个在库点待配。继续对照正式教材和课标检查漏登能力、不同版本的题证与跨学科关系；其余小语种最后补。",
+    "subject": "优先九科登记 8,515 个知识点，8,514 个已有同页基础和迁移题。按版本和册次计，九科仍有 447 处待配，其余八科另有 948 个在库点待配。继续对照正式教材和课标核查漏登能力、同版题证与图谱关系。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

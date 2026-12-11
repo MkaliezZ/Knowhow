@@ -71152,6 +71152,21 @@
             "chinese.annotation-question-with-textual-clue.pep7l-unit3-p91-basic",
             "chinese.annotation-question-with-textual-clue.pep7l-unit3-p91-transfer"
           ]
+        },
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "第七单元",
+          "chapter": "语文园地七 · 交流批注并复读 · 第105页 · 圈出疑问所指的原句，再写可回查的批注",
+          "location": "印刷第 105 页（国家平台书影第 110 页）。语文园地「梳理与交流」中，学生分享标画词句、写简短批语、复读与交换批注的方法。本组练习把疑问和对应原句配好，再补可回查的后文线索。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd7e623-5c38-4602-871a-3fba8a551db2.t/zh-CN/1787022983961/transcode/image/110.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5cd7e623-5c38-4602-871a-3fba8a551db2&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.annotation-question-with-textual-clue.r112-pep4-upper-p105-basic",
+            "chinese.annotation-question-with-textual-clue.r112-pep4-upper-p105-transfer"
+          ]
         }
       ]
     },
@@ -237162,6 +237177,12 @@
       "strength": "helpful",
       "reason": "先把观察标签对应到同一个样品，再借核对结果区分漏抄栏目和已经填错的内容。",
       "unlocks": "chinese.tell-missing-incomplete-and-incorrect-records-apart"
+    },
+    {
+      "prerequisite": "chinese.annotation-question-with-textual-clue",
+      "unlocks": "chinese.annotate-and-revisit-a-changing-interpretation",
+      "strength": "helpful",
+      "reason": "先把引起疑问的词句和问题写在一起，复读或交流后才能找到原处，用新的文本线索核对并修订批注。"
     }
   ],
   "questions": [
@@ -543718,6 +543739,38 @@
       "feedback": "丙原来写了作者，只是写错了。甲要查后补登记，乙要查后补作者，三种问题要分开整理。",
       "id": "chinese.tell-missing-incomplete-and-incorrect-records-apart.pep2l-p112-transfer",
       "topic": "chinese.tell-missing-incomplete-and-incorrect-records-apart"
+    },
+    {
+      "id": "chinese.annotation-question-with-textual-clue.r112-pep4-upper-p105-basic",
+      "topic": "chinese.annotation-question-with-textual-clue",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "四上第105页建议在原文上标画词句，也可以在空白处写批语。读到句子“小禾把纸船从水里捞出来，摆到另一端的石阶上”，想知道她为什么换地方。哪种批注让同伴最容易回查？",
+      "hint": "找出与“换地方”直接相关的动作，再提出具体的疑问。",
+      "options": [
+        "在页边只写“这里好奇怪”。",
+        "圈出“摆到另一端的石阶上”，在旁写“她为什么把纸船挪到这一端？”",
+        "在页边写“小禾一定不喜欢纸船”。"
+      ],
+      "correct": 1,
+      "feedback": "圈画给同伴标出了疑问发生的位置，短批语把还要查的原因说清楚。"
+    },
+    {
+      "id": "chinese.annotation-question-with-textual-clue.r112-pep4-upper-p105-transfer",
+      "topic": "chinese.annotation-question-with-textual-clue",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "同读一篇故事，甲在“车铃响过三遍”旁问“第三遍车铃之后，为什么路口的人忽然散开？”乙写道：“到下一段才知道，第三遍是提醒大家让出车道的信号。”在小组交流后，怎么补批注，回头最容易核对？",
+      "hint": "把原来的疑问与后文能够回答它的线索连起来。",
+      "options": [
+        "只写“乙同学的批注更好”，然后擦掉两处标记。",
+        "在“车铃响过三遍”旁写“车铃很好听”，把后面一段全部圈起来。",
+        "保留甲的疑问，并在旁注明“看下一段写到让出车道的句子，那里说明了第三遍车铃的用途”。"
+      ],
+      "correct": 2,
+      "feedback": "读者既能找到疑问所指的原句，也能回到后文验证它怎样得到解释。"
     }
   ]
 }
