@@ -1,6 +1,6 @@
 # 人教版七年级下册生物逐页选练
 
-本册登记的 67 个知识点均有本册原页题组。70 个入口分布在 53 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择生物、初中、7 年级、人教版（2022课标）和七年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=75de4cf4-9cd3-4e70-8844-cb40ad7c318e&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 72 个知识点均有本册原页题组。78 个入口分布在 57 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择生物、初中、7 年级、人教版（2022课标）和七年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=75de4cf4-9cd3-4e70-8844-cb40ad7c318e&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 100 页看肺泡与血管中的流动和交换，第 130 页再用人体模型检验哪些过程能呈现。呼吸运动模型还可通过封好接缝后复测，区分漏气和底膜移动的作用。
 
@@ -120,3 +120,20 @@
 | [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/135.jpg) | 用密封对照解释呼吸运动模型中的气球变化 | 指出底膜、内部气球和吸管分别模拟的结构，并用密封和漏气的对照辨别模型失效的原因。 |
 
 国家平台书影的文件序号比本册印刷页码大 5。题干单列的数据和场景均按题给条件解释。
+
+## 第二节「植株的生长」怎样读图、读表
+
+本节从第8页的黑麦根系起，到第15页的无土栽培止。在学习页选择「第二节 植株的生长」，可以按下表逐项选练；原先按第一章进入的根尖、叶芽及无机盐练习也可继续选择。
+
+| 书页和任务 | 原件依据 |
+| --- | --- |
+| [第 8 页，从黑麦的统计区分根的总表面积和吸水量](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/13.jpg) | 课文列举一株黑麦全部根与根毛的统计，指出所有根的总表面积约是茎、叶总表面积的130倍。该倍数描述同一植株的面积，本页没有给出吸水速率。 |
+| [第 10 页，从侧枝自己的顶端和侧面辨认芽位](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/15.jpg) | 栗枝图标出顶芽、侧芽；正文按芽在该枝的着生位置分类。原有题图即使把枝条画成斜向也能检验这一标准。 |
+| [第 10 页，把芽着生在哪里和后来发育成什么分开记录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/15.jpg) | 小资料区分叶芽、花芽和混合芽。图3-5与正文另按芽着生的位置区分顶芽、侧芽。把同一个芽按两个标准记录，可以保留两种信息。 |
+| [第 10 页，区别形成层的径向生长和枝条的伸长](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/15.jpg) | 正文把树干断面的年轮与茎加粗相联系，并指出形成层细胞的分裂和分化。示意图和题给宽度用于阅读已有断面记录。 |
+| [第 12 页，用已标明条件的玉米对照图区分现象和原因](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/17.jpg) | 图3-6并列正常、缺氮、缺磷三种已知条件。两类缺素植株都较矮，图注另给出叶色特点；仅凭一株矮小植株不能反推出唯一原因。 |
+| [第 13 页，分清无机盐需要量小与植物可以缺少它](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/18.jpg) | 教材举油菜为例：含硼无机盐需要量很小，缺少时可能影响结实；又用营养器官生长期和开花结果期说明需求随发育阶段而异。 |
+| [第 13 页，用表中的天数还原小麦各发育期的日均需水量](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/18.jpg) | 某地小麦返青期29天、需水635，拔节期23天、876，抽穗期20天、956，灌浆期31天、1192，需水总量均为立方米/公顷。原表的阶段总量与右侧图的日均值使用不同时间口径。 |
+| [第 14 页，从根尖局部照片区分可见结构和生长过程](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/19.jpg) | 原题呈现一幅染色、放大25倍的局部根尖照片，以长有根毛的部分和根的伸长为辨析对象。局部照片有助于识别成熟区，单帧图不能给出各区的伸长速度。 |
+
+一张根尖照片能帮助辨认结构，连续的生长变化还需要不同时点的观察。小麦表给的是某地的阶段性数据，用来比较总量和日均量，不能据此单独确定其他地区的灌溉安排。

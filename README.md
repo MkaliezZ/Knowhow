@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,473 个知识点和发展目标，以及 132,925 道诊断题。34,486 条关系包含 29,106 条学科内关系和 5,380 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,439 个在库知识点中，8,437 个已有同页基础题和迁移题。其余八门普通学科另有 963 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,143 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,487 个知识点和发展目标，以及 132,967 道诊断题。34,504 条关系包含 29,119 条学科内关系和 5,385 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,453 个在库知识点中，8,451 个已有同页基础题和迁移题。其余八门普通学科另有 963 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,143 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+数学、生物、地理和道德与法治从现行教材原页新增 25 项选练、14 个知识点和 42 道诊断题。新增 18 条先修关系，其中 5 条跨科。九上数学练旋转弦长、坐标面积和两次反射。七下生物读芽、根和小麦各阶段需水量。八下地理用原图辨认青藏地区的湿地形成、河源考察和保护范围。三下道法练核对误会、安排发言机会、开口准备和换位协商。 [九上数学旋转](content/textbooks/math-junior-pep-nine-upper.md#第二十八章习题中的旋转与面积) · [七下生物植株的生长](content/textbooks/biology-junior-pep-seven-lower.md#第二节植株的生长怎样读图读表) · [八下地理青藏地区](content/textbooks/geography-junior-pep-eight-lower.md#第十章两节的读图与资料推理) · [三下道法交往](content/textbooks/civics-grade3.md#三年级下册--倾听表达和换位)
 
 化学、语文、英语和地理新增 25 项选练、9 个知识点、32 道诊断题和 14 条先修关系。其中 8 条同科、6 条跨科。人教九上化学《元素》的 7 个新点分别取自组成图、元素符号、分类资料、周期表及课后题。语文与英语分别练习会议记录的核准、书评、会议记录和报告。地理增加太湖资料、江海运输和建设用地案例。补齐的 9 处册次缺口包括化学 1 处、语文 1 处、英语 3 处和地理 4 处。 [九上化学《元素》](content/textbooks/chemistry-junior-pep-nine-upper.md#第三单元课题3元素的组成图和符号题) · [高中化学补充读物](content/standards/chemistry.md#十二年级拓展相同电极两侧的浓度和电势差) · [语文会议记录](content/textbooks/chinese-senior-practical-writing.md) · [英语实用写作](content/textbooks/english-senior-dbe-formal-writing.md) · [地理原始资料](content/textbooks/geography-senior-surveys-and-environment.md#太湖江海运输与建设用地的证据判读)
 

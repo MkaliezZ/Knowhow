@@ -2,7 +2,7 @@
 
 2013 年审定本的九上包含概率初步。选练时可按平台中的「人教版（旧版）」查到全部 191 个本册在库点。 [旧版分章与索引](math-junior-pep-nine-upper-2013.md)
 
-本册已登记的 260 个知识点对应 263 个选练入口，分布在 133 个印刷页上。学生可以在数学中选择初中、九年级、人教版（2022课标）、九年级上册，再按章或具体页选择基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=937a48c1-de81-4cc6-91b2-617cd859de4b&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记的 264 个知识点对应 268 个选练入口，分布在 133 个印刷页上。学生可以在数学中选择初中、九年级、人教版（2022课标）、九年级上册，再按章或具体页选择基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=937a48c1-de81-4cc6-91b2-617cd859de4b&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 86 页可练习分母取绝对值后的图象，以及直线与双曲线是否相交。第 145 页分别用弦的中垂线恢复格点圆弧，用铁丝总长求改弯后扇形的面积。第 106、126 页的练习区分了有最小正转角的正多边形和没有最小正转角的无标记圆。
 
@@ -136,6 +136,18 @@
 | [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/96.jpg) | 从速度图解释累计路程图的陡缓、水平段和相接条件 | 由速度状态和各段累积路程核对两幅图。 |
 | [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/96.jpg) | 用对称起降速假设反推相邻站运行模型并检查是否可行 | 由总时长和分段路程反推起止阶段时间。 |
 | [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/96.jpg) | 用相同路线和站点核对估计距离并解释偏差 | 在报告里区分时刻表信息、额外资料与建模值。 |
+
+## 第二十八章习题中的旋转与面积
+
+第97页从旋转半径计算点移动前后的直线距离。第111页用轴上的整条对角线分割四边形，第112页则要按先后次序确定两次反射合成的转动。
+
+| 教材原页与题号 | 基础与迁移任务 |
+| --- | --- |
+| [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/103.jpg) · 习题28.1 · 第2题 | 由整图重合的最小正角检验给定转角 |
+| [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/104.jpg) · 习题28.1 · 第7题 | 由旋转半径求起点到像点的直线距离 |
+| [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/118.jpg) · 复习题28 · 第5题 | 沿坐标轴上的对角线分割面积 |
+| [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/118.jpg) · 复习题28 · 第7题 | 旋转复制邻边，再同向平移补出第四点 |
+| [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/119.jpg) · 复习题28 · 第11题 | 由两条相交轴的夹角和镜像顺序判定合成转动 |
 
 ## 第二十八章 旋转
 

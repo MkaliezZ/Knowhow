@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,439 个知识点，其中 8,437 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 503 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,453 个知识点，其中 8,451 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 503 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+数学、生物、地理和道德与法治从现行教材原页新增 25 项选练、14 个知识点和 42 道诊断题。新增 18 条先修关系，其中 5 条跨科。九上数学练旋转弦长、坐标面积和两次反射。七下生物读芽、根和小麦各阶段需水量。八下地理用原图辨认青藏地区的湿地形成、河源考察和保护范围。三下道法练核对误会、安排发言机会、开口准备和换位协商。 [九上数学旋转](../../content/textbooks/math-junior-pep-nine-upper.md#第二十八章习题中的旋转与面积) · [七下生物植株的生长](../../content/textbooks/biology-junior-pep-seven-lower.md#第二节植株的生长怎样读图读表) · [八下地理青藏地区](../../content/textbooks/geography-junior-pep-eight-lower.md#第十章两节的读图与资料推理) · [三下道法交往](../../content/textbooks/civics-grade3.md#三年级下册--倾听表达和换位)
 
 化学、语文、英语和地理新增 25 项选练、9 个知识点、32 道诊断题和 14 条先修关系。其中 8 条同科、6 条跨科。人教九上化学《元素》的 7 个新点分别取自组成图、元素符号、分类资料、周期表及课后题。语文与英语分别练习会议记录的核准、书评、会议记录和报告。地理增加太湖资料、江海运输和建设用地案例。补齐的 9 处册次缺口包括化学 1 处、语文 1 处、英语 3 处和地理 4 处。 [九上化学《元素》](../../content/textbooks/chemistry-junior-pep-nine-upper.md#第三单元课题3元素的组成图和符号题) · [高中化学补充读物](../../content/standards/chemistry.md#十二年级拓展相同电极两侧的浓度和电势差) · [语文会议记录](../../content/textbooks/chinese-senior-practical-writing.md) · [英语实用写作](../../content/textbooks/english-senior-dbe-formal-writing.md) · [地理原始资料](../../content/textbooks/geography-senior-surveys-and-environment.md#太湖江海运输与建设用地的证据判读)
 

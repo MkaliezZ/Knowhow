@@ -1,6 +1,6 @@
 # 人教版八年级下册地理逐页选练
 
-本册登记的 41 个知识点均有本册原页题组。41 个入口分布在 35 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择地理、初中、8 年级、人教版（2022年课标修订）和八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f02521c3-69db-4125-ab18-16e2232863ea&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 47 个知识点均有本册原页题组。49 组独立练习分布在 41 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择地理、初中、8 年级、人教版（2022年课标修订）和八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f02521c3-69db-4125-ab18-16e2232863ea&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 25 页用同年度人口和粮食产量占全国的比重估算相对人均产量。比较实际外销量时需另查调运、消费和库存数据。
 
@@ -76,3 +76,20 @@
 | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/110.jpg) | 用产销线路与进博会记录理解市场双向联系 | 从经济特区与开放格局的图文出发，按题内货物流向和展会资料区分进口、出口及后续实际交易。 |
 
 国家平台书影的文件序号比本册印刷页码大 5。题干单列的数据和场景均按题给条件解释。
+
+## 第十章两节的读图与资料推理
+
+第一节对照地形、气候、作物和光伏牧草资料。第二节从沼泽水分收支、河源考察档案及国家公园分区图读出有证据的结论。八项活动都可从相应的原节名进入。题中的对照田、谷盆、监测点等模拟资料均按题给条件解释。
+
+| 印刷页 | 课内图文 | 新增练习 |
+| --- | --- | --- |
+| [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/96.jpg) | 第一节 自然特征与农业 | 从宽谷和盆地解释高原内部的起伏 |
+| [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/97.jpg) | 第一节 自然特征与农业 | 对读近同纬度城市的气温与日照 |
+| [第 95 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/100.jpg) | 第一节 自然特征与农业 | 把谷地的日照、昼夜温差与谷粒积累相联系 |
+| [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/101.jpg) | 第一节 自然特征与农业 | 串联板下水分、牧草与除草维护 |
+| [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/103.jpg) | 第二节 “中华水塔”——三江源地区 | 把沼泽的水源与不易散失的原因分开 |
+| [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/104.jpg) | 第二节 “中华水塔”——三江源地区 | 分开考察判断、正式认定和河道变化 |
+| [第 100 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/105.jpg) | 第二节 “中华水塔”——三江源地区 | 对照地区外缘与三个园区的界线 |
+| [第 102 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/107.jpg) | 第二节 “中华水塔”——三江源地区 | 同时核对禁牧区生态和迁入点生活变化 |
+
+河源活动保留1952年、1978年的考察判断和1985年的综合认定。公园分区活动区分三江源地区范围与园区界线，邻近县城的距离只用来说明位置变化。

@@ -11166,14 +11166,17 @@
       "section": "第四学段 · 图形与几何 · 内容要求 2. 图形的变化（2）图形的旋转① · 印刷第68页",
       "outcome": "从实例认识旋转，说明对应点到中心等距、两条对应半径的夹角等于旋转角。",
       "topics": [
-        "math.specify-one-plane-rotation-by-center-direction-and-angle",
-        "math.validate-a-rotation-by-equal-radii-and-one-signed-angle",
         "math.classify-quadrilaterals-formed-by-half-turn-gluing-two-congruent-triangles",
-        "math.convert-clock-hand-time-to-an-oriented-rotation-angle",
-        "math.track-congruence-and-cyclic-vertex-order-under-a-rotation",
+        "math.compose-and-undo-rotations-by-signed-angles-at-a-shared-center",
+        "math.compose-reflections-in-two-intersecting-lines-as-a-directed-double-angle-rotation",
         "math.construct-a-rotated-polygon-with-one-ray-and-radius-for-each-vertex",
+        "math.convert-clock-hand-time-to-an-oriented-rotation-angle",
+        "math.identify-the-least-positive-rotation-of-a-finite-symmetric-pattern",
         "math.locate-a-rotation-center-from-intersecting-perpendicular-bisectors",
-        "math.compose-and-undo-rotations-by-signed-angles-at-a-shared-center"
+        "math.measure-the-straight-displacement-of-a-point-after-a-quarter-turn",
+        "math.specify-one-plane-rotation-by-center-direction-and-angle",
+        "math.track-congruence-and-cyclic-vertex-order-under-a-rotation",
+        "math.validate-a-rotation-by-equal-radii-and-one-signed-angle"
       ],
       "questions": [
         "math.specify-one-plane-rotation-by-center-direction-and-angle.q1",
@@ -11199,7 +11202,13 @@
         "math.locate-a-rotation-center-from-intersecting-perpendicular-bisectors.q3",
         "math.locate-a-rotation-center-from-intersecting-perpendicular-bisectors.q4",
         "math.compose-and-undo-rotations-by-signed-angles-at-a-shared-center.q2",
-        "math.compose-and-undo-rotations-by-signed-angles-at-a-shared-center.q3"
+        "math.compose-and-undo-rotations-by-signed-angles-at-a-shared-center.q3",
+        "math.identify-the-least-positive-rotation-of-a-finite-symmetric-pattern.q1",
+        "math.identify-the-least-positive-rotation-of-a-finite-symmetric-pattern.q4",
+        "math.measure-the-straight-displacement-of-a-point-after-a-quarter-turn.pep9u-rotation-exercise-steps-p97-basic",
+        "math.measure-the-straight-displacement-of-a-point-after-a-quarter-turn.pep9u-rotation-exercise-steps-p97-transfer",
+        "math.compose-reflections-in-two-intersecting-lines-as-a-directed-double-angle-rotation.pep9u-rotation-exercise-steps-p112-basic",
+        "math.compose-reflections-in-two-intersecting-lines-as-a-directed-double-angle-rotation.pep9u-rotation-exercise-steps-p112-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11210,16 +11219,17 @@
       "section": "第四学段 · 图形与几何 · 内容要求 2. 图形的变化（2）图形的旋转② · 印刷第68页",
       "outcome": "区分中心对称与中心对称图形，说明对称中心平分每对对应点间的连线。",
       "topics": [
-        "math.prove-the-half-turn-midpoint-characterization-for-a-pair-of-points",
-        "math.distinguish-a-centrally-symmetric-figure-from-a-pair-related-by-a-half-turn",
-        "math.reject-inconsistent-rotation-correspondences-even-when-radii-match",
-        "math.construct-a-centrally-symmetric-image-by-extending-through-the-center",
-        "math.verify-a-shared-half-turn-center-from-all-paired-midpoints",
-        "math.determine-whether-a-line-is-fixed-or-parallel-under-a-half-turn",
+        "math.choose-a-common-area-bisector-through-the-centers-of-two-pieces",
         "math.compute-origin-symmetric-coordinates-by-reversing-both-components",
+        "math.construct-a-centrally-symmetric-image-by-extending-through-the-center",
         "math.derive-a-half-turn-image-in-coordinates-around-a-nonorigin-center",
+        "math.determine-whether-a-line-is-fixed-or-parallel-under-a-half-turn",
+        "math.distinguish-a-centrally-symmetric-figure-from-a-pair-related-by-a-half-turn",
+        "math.prove-the-half-turn-midpoint-characterization-for-a-pair-of-points",
+        "math.reject-inconsistent-rotation-correspondences-even-when-radii-match",
+        "math.split-a-half-turn-coordinate-quadrilateral-into-triangles-on-its-axis-diagonal",
         "math.transform-a-linear-graph-by-substituting-the-coordinate-half-turn-rule",
-        "math.choose-a-common-area-bisector-through-the-centers-of-two-pieces"
+        "math.verify-a-shared-half-turn-center-from-all-paired-midpoints"
       ],
       "questions": [
         "math.prove-the-half-turn-midpoint-characterization-for-a-pair-of-points.q1",
@@ -11257,7 +11267,9 @@
         "math.choose-a-common-area-bisector-through-the-centers-of-two-pieces.q1",
         "math.choose-a-common-area-bisector-through-the-centers-of-two-pieces.q2",
         "math.choose-a-common-area-bisector-through-the-centers-of-two-pieces.q3",
-        "math.choose-a-common-area-bisector-through-the-centers-of-two-pieces.q4"
+        "math.choose-a-common-area-bisector-through-the-centers-of-two-pieces.q4",
+        "math.split-a-half-turn-coordinate-quadrilateral-into-triangles-on-its-axis-diagonal.pep9u-rotation-exercise-steps-p111-basic",
+        "math.split-a-half-turn-coordinate-quadrilateral-into-triangles-on-its-axis-diagonal.pep9u-rotation-exercise-steps-p111-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11359,12 +11371,13 @@
       "section": "第四学段 · 图形与几何 · 内容要求 2. 图形的变化（3）图形的平移③ · 印刷第68页",
       "outcome": "选择或组合轴对称、旋转和平移来设计图案。",
       "topics": [
-        "math.design-a-repeating-strip-by-translating-a-complete-transformed-unit",
-        "math.count-distinct-motif-copies-by-checking-overlap-after-rotation-and-reflection",
-        "math.choose-a-transformation-recipe-by-checking-the-handedness-of-a-design-motif",
         "math.build-a-rotational-pattern-by-repeating-an-asymmetric-motif-at-equal-angles",
+        "math.choose-a-transformation-recipe-by-checking-the-handedness-of-a-design-motif",
         "math.compare-the-order-of-a-reflection-and-a-translation-in-a-pattern-recipe",
-        "math.compose-reflections-in-perpendicular-axes-as-a-half-turn-about-their-intersection"
+        "math.compose-reflections-in-perpendicular-axes-as-a-half-turn-about-their-intersection",
+        "math.construct-a-rhombus-from-a-side-and-an-included-angle-by-rotation-and-translation",
+        "math.count-distinct-motif-copies-by-checking-overlap-after-rotation-and-reflection",
+        "math.design-a-repeating-strip-by-translating-a-complete-transformed-unit"
       ],
       "questions": [
         "math.design-a-repeating-strip-by-translating-a-complete-transformed-unit.q1",
@@ -11382,7 +11395,9 @@
         "math.choose-a-transformation-recipe-by-checking-the-handedness-of-a-design-motif.q2",
         "math.choose-a-transformation-recipe-by-checking-the-handedness-of-a-design-motif.q4",
         "math.compose-reflections-in-perpendicular-axes-as-a-half-turn-about-their-intersection.basic",
-        "math.compose-reflections-in-perpendicular-axes-as-a-half-turn-about-their-intersection.transfer"
+        "math.compose-reflections-in-perpendicular-axes-as-a-half-turn-about-their-intersection.transfer",
+        "math.construct-a-rhombus-from-a-side-and-an-included-angle-by-rotation-and-translation.pep9u-rotation-exercise-steps-p111-basic",
+        "math.construct-a-rhombus-from-a-side-and-an-included-angle-by-rotation-and-translation.pep9u-rotation-exercise-steps-p111-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
