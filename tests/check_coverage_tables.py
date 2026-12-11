@@ -3,6 +3,7 @@
 from collections import Counter
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 
@@ -64,6 +65,13 @@ def check_volume_table(lines, executable):
     check_counts(table(lines, "| 学科 | 已登记版本与册次组合 |"), expected)
 
 
+def check_summary_count(document, pattern, expected):
+    text = (ROOT / document).read_text(encoding="utf-8")
+    values = [int(value.replace(",", "")) for value in re.findall(pattern, text)]
+    if values != [expected]:
+        raise ValueError(f"{document} 的覆盖摘要计数为 {values}，应为 {expected}")
+
+
 def main(executable):
     report = json.loads(subprocess.check_output(
         [str(executable.resolve()), "coverage", "--enforce"], cwd=ROOT
@@ -90,6 +98,10 @@ def main(executable):
         paired = counts["with_page_anchored_practice"]
         other[name] = [topics, counts["with_page_reference"], paired, topics - paired]
     check_counts(table(lines, "| 学科 | 在库知识点 | 已有原页定位 |"), other)
+    other_pending = sum(counts[-1] for counts in other.values())
+    for document in ("README.md", "content/standards/STATUS.md", "handoff/windows/PROMPT.md"):
+        check_summary_count(document, r"其余八门普通学科(?:还|另)?有 ([\d,]+) 个在库点待配", other_pending)
+    check_summary_count("handoff/windows/PROMPT.md", r"其中艺术有 ([\d,]+) 个", other["艺术"][-1])
 
     stages = table(lines, "| 学科 | 小学知识点／诊断题 |")
     topic_stages = {}

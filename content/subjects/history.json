@@ -5903,6 +5903,21 @@
             "history.guo-shoujing-and-yuan-calendar.q1",
             "history.guo-shoujing-and-yuan-calendar.q3"
           ]
+        },
+        {
+          "name": "统编版",
+          "volume": "七年级下册",
+          "band": "初中",
+          "grade": 7,
+          "unit": "第14课 辽宋夏金元时期的科技与文化",
+          "chapter": "第14课 辽宋夏金元时期的科技与文化 · 第79页 · 把一年长度取值与完整历日规则分开",
+          "location": "印刷第 79 页（电子图第 84 页）。第79页郭守敬段载一年365.2425天、与现行公历取值几乎相同；直接支持限定数值比较的对象。不提供将两种历法逐日互换的规则，迁移题明确另设虚构历法。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/84.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "history.guo-shoujing-and-yuan-calendar.pep7l-r105-year-parameter-basic",
+            "history.guo-shoujing-and-yuan-calendar.pep7l-r105-year-parameter-transfer"
+          ]
         }
       ]
     },
@@ -6055,6 +6070,21 @@
           "diagnostic_questions": [
             "history.song-yuan-science-books-and-evidence.q1",
             "history.song-yuan-science-books-and-evidence.q3"
+          ]
+        },
+        {
+          "name": "统编版",
+          "volume": "七年级下册",
+          "band": "初中",
+          "grade": 7,
+          "unit": "第14课 辽宋夏金元时期的科技与文化",
+          "chapter": "第14课 辽宋夏金元时期的科技与文化 · 第77页 · 用模型标签和限定词辨别司南图示的证据",
+          "location": "印刷第 77 页（电子图第 82 页）。第77页右侧标“司南（复原模型）”，正文“可能”及图注“有观点认为”明确不确定性；下方“宋代持罗盘的立人陶俑”可区分器具原物与表现持器形象的古代实物。只做图注和证据性质判读，不教制作或试验。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/82.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "history.song-yuan-science-books-and-evidence.pep7l-r105-model-basic",
+            "history.song-yuan-science-books-and-evidence.pep7l-r105-model-transfer"
           ]
         }
       ]
@@ -66272,6 +66302,12 @@
       "unlocks": "history.reproducible-digital-history-query-corpus-and-coverage",
       "strength": "helpful",
       "reason": "先用版本和栏目说明两条方志记录是否可比，再记录数字查询用了哪些版本、字段和子库。"
+    },
+    {
+      "prerequisite": "chinese.retell-a-scientific-change-with-its-evidence-and-qualifiers",
+      "unlocks": "history.song-yuan-science-books-and-evidence",
+      "strength": "helpful",
+      "reason": "把科普阅读中保留“可能”和证据限制的能力迁移到第77页图注，保留“复原模型”“有观点认为”，不将复原解释写成已出土原物。"
     }
   ],
   "questions": [
@@ -148127,6 +148163,70 @@
       "hint": "在记录里区分当次筛选的子库和研究想讨论的全部材料。",
       "feedback": "开放子库只是资料来源之一。保存其名称、检索词、字段、筛选和查询日期，读者就能复做并判断结论适用于哪里。",
       "transfer": false
+    },
+    {
+      "id": "history.song-yuan-science-books-and-evidence.pep7l-r105-model-basic",
+      "topic": "history.song-yuan-science-books-and-evidence",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "教材第77页把司南图标为“复原模型”，正文用“可能”介绍其材料，图注用“有观点认为”介绍其形状。哪种读图笔记最符合这些提示？",
+      "options": [
+        "图片展示一种复原解释，不能据此把它写成先秦出土的完整原物。",
+        "图画得很具体，所以已排除了司南形状的其他解释。",
+        "只要图注介绍了用途，就可以把复原模型改称当时留下的实物。"
+      ],
+      "correct": 0,
+      "hint": "同时看图像性质的标签和表述确定程度的词。",
+      "feedback": "“复原模型”说明图示的性质，“可能”“有观点认为”保留解释的不确定性。模型可以帮助理解一种解释，不能因此变成出土原物或唯一已经证实的形状。"
+    },
+    {
+      "id": "history.song-yuan-science-books-and-evidence.pep7l-r105-model-transfer",
+      "topic": "history.song-yuan-science-books-and-evidence",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课堂虚构展签：甲图为“依据文献制作的古代仪器复原模型”，乙图为“出土的古代持器陶俑”。怎样写两图的证据说明更稳妥？",
+      "options": [
+        "甲图等于古代原物，乙图能证明所持仪器的测量精度。",
+        "甲图呈现一种复原方案；乙图保存持器形象，仪器的实际性能还需其他证据。",
+        "乙图是古代实物，因此甲图的一切复原细节也得到证实。"
+      ],
+      "correct": 1,
+      "hint": "古代陶俑、陶俑表现的器物和现代复原品不是同一种证据。",
+      "feedback": "应区分复原模型与古代实物，也要区分实物所表现的形象与仪器本身。持器陶俑能提供形象线索，但没有直接给出仪器的测量性能；虚构展签也未提供验证全部复原细节的资料。"
+    },
+    {
+      "id": "history.guo-shoujing-and-yuan-calendar.pep7l-r105-year-parameter-basic",
+      "topic": "history.guo-shoujing-and-yuan-calendar",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "教材第79页介绍郭守敬与《授时历》，说他测定的一年为365.2425天，与现行公历的取值几乎相同。仅据这句话，可以作出哪一项比较？",
+      "options": [
+        "两种历法每年开始的日期相同。",
+        "两种历法的月份安排和闰日规则完全相同。",
+        "文中比较的是一年长度的取值，不能由此断定全部历日规则相同。"
+      ],
+      "correct": 2,
+      "hint": "先找“取值”指向哪个量，再看材料有没有介绍其他规则。",
+      "feedback": "句中比较对象是一年长度的取值。年初如何确定、月份如何安排及怎样置闰是另外的规则，不能由这一项数值接近推出完全一致。这里按教材表述做材料判读，不把教材的数值直接当作今天的观测记录。"
+    },
+    {
+      "id": "history.guo-shoujing-and-yuan-calendar.pep7l-r105-year-parameter-transfer",
+      "topic": "history.guo-shoujing-and-yuan-calendar",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课堂虚构资料：甲历、乙历计算采用的平均年长均为365.25天。要判断甲历某年的“三月一日”是否与乙历某年的“第三月首日”是同一天，最需要补查什么？",
+      "options": [
+        "再确认两份资料都写了365.25这个数。",
+        "两历的纪年起点、年初和月份及置闰规则，并找可对照的具体日期。",
+        "把两种月名都改写成数字3，就可以确定同一天。"
+      ],
+      "correct": 1,
+      "hint": "一个平均值没有给出所有日期的编排办法。",
+      "feedback": "同一平均年长并不唯一决定日期编排。要比较具体一天，还需核对纪年、年初、月份及置闰规则，并有日期对照线索。题设是虚构课堂材料，不是为两种实际历法提供换算结果。"
     }
   ]
 }

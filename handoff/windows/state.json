@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "junior_chinese_plant_groups_and_family_stories",
+  "latest_verified_batch": "primary_division_chemistry_tables_and_song_yuan_evidence",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -64312,8 +64312,637 @@
       "content/textbooks/civics-grade1.md"
     ]
   },
+  "primary_division_chemistry_tables_and_song_yuan_evidence": {
+    "baseline_commit": "4f35f8d4a4954b2997dfcf5b2e2275bc6eaa61ea",
+    "previous": {
+      "topics": 24536,
+      "questions": 133197,
+      "diagnostic_questions": 133181,
+      "diagnostic_topics": 24472,
+      "links": 34629,
+      "cross_subject_links": 5434,
+      "paired_diagnostic_topics": 23510,
+      "unpaired_diagnostic_topics": 962
+    },
+    "current": {
+      "topics": 24539,
+      "questions": 133209,
+      "diagnostic_questions": 133193,
+      "diagnostic_topics": 24475,
+      "links": 34636,
+      "cross_subject_links": 5437,
+      "paired_diagnostic_topics": 23513,
+      "unpaired_diagnostic_topics": 962
+    },
+    "activities": 7,
+    "new_independent_activities": 7,
+    "new_topics": 3,
+    "new_questions": 12,
+    "reused_questions": 2,
+    "new_links": 7,
+    "cross_subject_links": 3,
+    "delta": {
+      "topics": 3,
+      "diagnostic_questions": 12,
+      "links": 7,
+      "cross_subject_links": 3
+    },
+    "scope": "苏教四上除法与平均产量、人教九上物性表、统编七下宋元科技史料。",
+    "verified_utc": "2026-12-11T10:25:16.732541+00:00",
+    "subjects": {
+      "math": {
+        "selectable_entries": 3,
+        "new_independent_activities": 3,
+        "reused_existing_activities": 0,
+        "new_questions": 4,
+        "reused_questions": 2,
+        "new_topics": 1,
+        "new_links": 3,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 0,
+        "original_chapter_aliases": 0,
+        "preserved_parent_scope_rows": 0,
+        "parent_selector_count": 0
+      },
+      "history": {
+        "selectable_entries": 2,
+        "new_independent_activities": 2,
+        "reused_existing_activities": 0,
+        "new_questions": 4,
+        "reused_questions": 0,
+        "new_topics": 0,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 0,
+        "original_chapter_aliases": 0,
+        "preserved_parent_scope_rows": 2,
+        "parent_selector_count": 1
+      },
+      "chemistry": {
+        "selectable_entries": 2,
+        "new_independent_activities": 2,
+        "reused_existing_activities": 0,
+        "new_questions": 4,
+        "reused_questions": 0,
+        "new_topics": 2,
+        "new_links": 3,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 0,
+        "original_chapter_aliases": 4,
+        "preserved_parent_scope_rows": 0,
+        "parent_selector_count": 2
+      }
+    },
+    "original_book_coverage": [
+      {
+        "subject": "数学",
+        "edition": "苏教版（2022课标）",
+        "volume": "四年级上册",
+        "registered_topics": 9,
+        "observation_only": 0,
+        "with_page_reference": 9,
+        "with_page_anchored_practice": 9,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "历史",
+        "edition": "统编版",
+        "volume": "七年级下册",
+        "registered_topics": 111,
+        "observation_only": 0,
+        "with_page_reference": 111,
+        "with_page_anchored_practice": 111,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "化学",
+        "edition": "人教版（2022课标）",
+        "volume": "九年级上册",
+        "registered_topics": 77,
+        "observation_only": 0,
+        "with_page_reference": 77,
+        "with_page_anchored_practice": 77,
+        "missing_practice_topic_ids": []
+      }
+    ],
+    "formal_books": [],
+    "standard_rows": [
+      {
+        "suite": "chemistry",
+        "file": "content/standards/chemistry.json",
+        "source": "moe-chemistry-2025",
+        "index": 9,
+        "section": "物质的性质与应用 · 2.3 认识物质性质的思路与方法（印刷第19页）",
+        "old_topics": 6,
+        "new_topics": 8,
+        "old_questions": 17,
+        "new_questions": 21,
+        "added_topics": [
+          "chemistry.infer-a-pure-substances-stable-phase-from-tabulated-transition-temperatures",
+          "chemistry.narrow-a-stated-substance-candidate-set-with-discriminating-physical-properties"
+        ],
+        "added_questions": [
+          "chemistry.infer-a-pure-substances-stable-phase-from-tabulated-transition-temperatures.r105-phase-basic",
+          "chemistry.infer-a-pure-substances-stable-phase-from-tabulated-transition-temperatures.r105-phase-transfer",
+          "chemistry.narrow-a-stated-substance-candidate-set-with-discriminating-physical-properties.r105-candidates-basic",
+          "chemistry.narrow-a-stated-substance-candidate-set-with-discriminating-physical-properties.r105-candidates-transfer"
+        ],
+        "all_old_references_preserved": true
+      }
+    ],
+    "priority_nine": {
+      "topics": 8505,
+      "paired": 8503,
+      "diagnostic_questions": 98981
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1506,
+      "diagnostic_questions": 7144
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 485,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 255,
+        "unpaired_topic_volume_placements": 457
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 230,
+        "unpaired_topic_volume_placements": 1520
+      }
+    },
+    "strict_book_gaps_closed": 0,
+    "sources": {
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/14.jpg": {
+        "sha256": "c65d8cab99224060715f0399cde13bed07d963e25e0cc2148b209ef89edb4abf",
+        "local_bytes": 547815,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/16.jpg": {
+        "sha256": "e94c60e3004bcf5a848bdf37fdfc92d27dc41cc7b2eda618976c8f344e1573e7",
+        "local_bytes": 516209,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/15.jpg": {
+        "sha256": "72be8b85b7e96221e62c28aff19854a75aa1281ded6270e2647352faf6e6ecb6",
+        "local_bytes": 549891,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/4.jpg": {
+        "sha256": "ffc512f8da4ee1da19206c351c02ff4ff22e8acf93538e8666c6f11e1eeb36eb",
+        "local_bytes": 283443,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/82.jpg": {
+        "sha256": "1d48ec60ff90b3bfba40a7586ac276b5386e0ab1ccc3843d015c91ebfff5dd85",
+        "local_bytes": 736988,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/7.jpg": {
+        "sha256": "cf559f5c70d50c447982da56e641e734b5deb6373efbb406d824140de2247324",
+        "local_bytes": 829666,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/84.jpg": {
+        "sha256": "d69baec4988843a2ff49c685ccbfec91cb08fe7cadb08139d155acd19993d5fd",
+        "local_bytes": 816149,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/3.jpg": {
+        "sha256": "23da696cda249042cdc775435607d0c44e50e5ee4db1c764e0aefe4bf091e716",
+        "local_bytes": 270845,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/19.jpg": {
+        "sha256": "533d440ed6f59bc6eb04d8136ce688ab9c6113f993f66c36c7d5a315203efb54",
+        "local_bytes": 615514,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/1.jpg": {
+        "sha256": "2e8ee0d5797ae6632db82c158cd45c255b3b5e874e54c453f38b17e020751877",
+        "local_bytes": 1088015,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/18.jpg": {
+        "sha256": "45f1e78f10d6bbb3d5bd05f15f7d8b5bdb8677c7a54c74a9373ba664571b535c",
+        "local_bytes": 652289,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/3.jpg": {
+        "sha256": "ea00ede5f8150bafd5b2737abf63c4d6a20bcf52dcfb8567aafb4a6d0240355f",
+        "local_bytes": 216352,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/20.jpg": {
+        "sha256": "77307ea7cd6066c5b32fcf18100e5e3d37a4de8737751a0e774c4b49776de213",
+        "local_bytes": 659619,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/4.jpg": {
+        "sha256": "c44a707f14f26d0d67b2ce5b4d469916318c7c1a7da262b0f3982103d6a0b87a",
+        "local_bytes": 450168,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/1.jpg": {
+        "sha256": "22d92342db87524db4286304654d91a130df42b2aede926d99298ce1983b9cbb",
+        "local_bytes": 1135500,
+        "status": 200
+      }
+    },
+    "verification": {
+      "release_sha256": "9b91645cd33bf62e5f0366dd737bad6f7be9e61f8b24f6f4744c1fede1b7a750",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 129,
+        "interrupted": 7,
+        "edges": 7,
+        "activities": 7,
+        "correct_grades": 28,
+        "incorrect_grades_with_feedback": 14,
+        "completed_corrected_retries": 7,
+        "resumed_after_restart": 7,
+        "browser_graded": 14,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 7,
+        "browser_history_resumed": 7,
+        "separate_platform_and_direct_url": 7,
+        "sole_direct_url": 0
+      },
+      "source_files_verified": 15,
+      "catalogues_verified": 3,
+      "source_pages_verified": 6,
+      "source_activity_entries": 7,
+      "topic_edition_and_questions_preserved": true,
+      "old_selectors_checked": 302,
+      "old_default_pool_checks": 3,
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r105-qa-run-20261211-022335-606430\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "independent_post_exit_cleanup": {
+        "checked_at": "2026-12-11T02:26:25.380732-08:00",
+        "system_edge_count": 0,
+        "owned_r105_qa_runner_node_service_count": 0
+      },
+      "cross_subject_navigation": {
+        "passed": true,
+        "new_cross_subject_edges": 3,
+        "retained_compatibility_edges": 0,
+        "rows": [
+          {
+            "before": "math.compare-average-daily-output-from-unequal-observation-days",
+            "after": "science.distinguish-useful-power-from-efficiency-on-a-common-task",
+            "reason": "先练习用总完成量除以用时，比较单位时间内完成的量。在同一提升任务中用这一步理解有用功率，再与能量利用比例区分。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          },
+          {
+            "before": "chinese.retell-a-scientific-change-with-its-evidence-and-qualifiers",
+            "after": "history.song-yuan-science-books-and-evidence",
+            "reason": "把科普阅读中保留“可能”和证据限制的能力迁移到第77页图注，保留“复原模型”“有观点认为”，不将复原解释写成已出土原物。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          },
+          {
+            "before": "math.two-sided-inequality-match-bounds-and-endpoint-inclusion",
+            "after": "chemistry.infer-a-pure-substances-stable-phase-from-tabulated-transition-temperatures",
+            "reason": "把熔点＜给定温度＜沸点拆成必须同时成立的两个大小关系；迁移题分别检查铁和铝的界限，避免只看一个端点。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          }
+        ]
+      },
+      "relation_scope": {
+        "topics": 24539,
+        "links": 34636,
+        "same": 29199,
+        "cross": 5437,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1146,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4962,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 532,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 948,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 596,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 800,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1536,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1034,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 286,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place",
+              "unlocks": "math.integer-division-trial-quotient-bounds",
+              "strength": "helpful",
+              "reason": "先根据被分的计数单位确定试商写在哪一位，再用真实除数乘回去检查那个数位试得是否合适。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.compare-average-daily-output-from-unequal-observation-days",
+              "unlocks": "math.compare-whole-window-and-active-time-rates-on-a-cumulative-output-graph",
+              "strength": "helpful",
+              "reason": "先掌握用累计产量除以观察时间求平均量。再在累计量图里辨认实际活动区间，可以看出改变统计时间怎样影响平均值。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.compare-average-daily-output-from-unequal-observation-days",
+              "unlocks": "science.distinguish-useful-power-from-efficiency-on-a-common-task",
+              "strength": "helpful",
+              "reason": "先练习用总完成量除以用时，比较单位时间内完成的量。在同一提升任务中用这一步理解有用功率，再与能量利用比例区分。"
+            },
+            "subjects": [
+              "数学",
+              "科学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.retell-a-scientific-change-with-its-evidence-and-qualifiers",
+              "unlocks": "history.song-yuan-science-books-and-evidence",
+              "strength": "helpful",
+              "reason": "把科普阅读中保留“可能”和证据限制的能力迁移到第77页图注，保留“复原模型”“有观点认为”，不将复原解释写成已出土原物。"
+            },
+            "subjects": [
+              "语文",
+              "历史"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chemistry.compare-tabulated-boiling-points-under-matching-pressure",
+              "unlocks": "chemistry.infer-a-pure-substances-stable-phase-from-tabulated-transition-temperatures",
+              "strength": "helpful",
+              "reason": "先核对表值与给定情境的压强和物质条件一致，再将温度与同一行的熔点、沸点比较。"
+            },
+            "subjects": [
+              "化学",
+              "化学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.two-sided-inequality-match-bounds-and-endpoint-inclusion",
+              "unlocks": "chemistry.infer-a-pure-substances-stable-phase-from-tabulated-transition-temperatures",
+              "strength": "helpful",
+              "reason": "把熔点＜给定温度＜沸点拆成必须同时成立的两个大小关系；迁移题分别检查铁和铝的界限，避免只看一个端点。"
+            },
+            "subjects": [
+              "数学",
+              "化学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chemistry.distinguish-a-physical-property-measurement-from-a-chemical-property-test",
+              "unlocks": "chemistry.narrow-a-stated-substance-candidate-set-with-discriminating-physical-properties",
+              "strength": "helpful",
+              "reason": "先识别颜色、通常物态和熔点属于物理性质，再比较候选的共同性质与有区分力的差异。"
+            },
+            "subjects": [
+              "化学",
+              "化学"
+            ],
+            "cross_subject": false
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "unknown_grade_rejected": true
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/chemistry-junior-pep-nine-upper.md",
+      "content/textbooks/history-junior.md",
+      "content/textbooks/math-primary-sujiao-four-upper-measures.md"
+    ]
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,502 个知识点，8,500 个已有同页基础和迁移题。九科按版本册次仍有 457 处待配，其他八科另有 960 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,505 个知识点，8,503 个已有同页基础和迁移题。九科按版本册次仍有 457 处待配，其他八科另有 960 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

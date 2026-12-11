@@ -10183,6 +10183,21 @@
             "math.integer-division-trial-quotient-bounds.pep-printed-78-basic",
             "math.integer-division-trial-quotient-bounds.pep-printed-78-transfer"
           ]
+        },
+        {
+          "name": "苏教版（2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "两、三位数除以两位数",
+          "chapter": "两、三位数除以两位数 · 第6页 · 用乘积与余数找出竖式里不合适的试商",
+          "location": "两、三位数除以两位数，印刷第 6 页 · 用乘积与余数找出竖式里不合适的试商",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/14.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07c75bda-7fff-4c4b-a271-9be638af37de&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "math.integer-division-trial-quotient-bounds.pep-printed-78-basic",
+            "math.integer-division-trial-quotient-bounds.pep-printed-78-transfer"
+          ]
         }
       ]
     },
@@ -104887,6 +104902,21 @@
             "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place.q1",
             "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place.q3"
           ]
+        },
+        {
+          "name": "苏教版（2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "两、三位数除以两位数",
+          "chapter": "两、三位数除以两位数 · 第8页 · 先看高位够不够分，再写商的首个非零数字",
+          "location": "两、三位数除以两位数，印刷第 8 页 · 先看高位够不够分，再写商的首个非零数字",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/16.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07c75bda-7fff-4c4b-a271-9be638af37de&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place.sujiao4u-p8-basic",
+            "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place.sujiao4u-p8-transfer"
+          ]
         }
       ]
     },
@@ -123104,6 +123134,39 @@
           "diagnostic_questions": [
             "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands.r101-basic",
             "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands.r101-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.compare-average-daily-output-from-unequal-observation-days",
+      "title": "先算平均每天的数量再比较不同时段的产量",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "unit": "数与代数",
+      "section": "数量关系 · 每日平均产量",
+      "source": "moe-math-2022",
+      "goal": "把每人的完成总数除以记录天数，再用同一种每天平均量比较记录。",
+      "explanation": "把每个记录的完成量除以对应天数，得到以件/天表示的平均量。要给这几段记录排序，就把每天平均量放在一起比较。",
+      "aliases": [
+        "每天平均产量",
+        "比较平均每天的完成量"
+      ],
+      "editions": [
+        {
+          "name": "苏教版（2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "两、三位数除以两位数",
+          "chapter": "两、三位数除以两位数 · 第7页 · 先算平均每天的数量再比较不同时段的产量",
+          "location": "两、三位数除以两位数，印刷第 7 页 · 先算平均每天的数量再比较不同时段的产量",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/15.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07c75bda-7fff-4c4b-a271-9be638af37de&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "math.compare-average-daily-output-from-unequal-observation-days.sujiao4u-p7-basic",
+            "math.compare-average-daily-output-from-unequal-observation-days.sujiao4u-p7-transfer"
           ]
         }
       ]
@@ -155995,6 +156058,24 @@
       "unlocks": "physics.convert-cycle-count-period-angular-speed-and-tangential-speed-consistently",
       "strength": "helpful",
       "reason": "钟表模型把每周所需时间分别换成每分钟转角，区分单个物体的转动与两个物体的位置差，为物理中按各自周期统一角速度单位作准备；不把两针的夹角直接当成任一针的角速度。"
+    },
+    {
+      "prerequisite": "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place",
+      "unlocks": "math.integer-division-trial-quotient-bounds",
+      "strength": "helpful",
+      "reason": "先根据被分的计数单位确定试商写在哪一位，再用真实除数乘回去检查那个数位试得是否合适。"
+    },
+    {
+      "prerequisite": "math.compare-average-daily-output-from-unequal-observation-days",
+      "unlocks": "math.compare-whole-window-and-active-time-rates-on-a-cumulative-output-graph",
+      "strength": "helpful",
+      "reason": "先掌握用累计产量除以观察时间求平均量。再在累计量图里辨认实际活动区间，可以看出改变统计时间怎样影响平均值。"
+    },
+    {
+      "prerequisite": "math.compare-average-daily-output-from-unequal-observation-days",
+      "unlocks": "science.distinguish-useful-power-from-efficiency-on-a-common-task",
+      "strength": "helpful",
+      "reason": "先练习用总完成量除以用时，比较单位时间内完成的量。在同一提升任务中用这一步理解有用功率，再与能量利用比例区分。"
     }
   ],
   "questions": [
@@ -471976,6 +472057,68 @@
       "feedback": "时针在240°＋10×0.5°＝245°，分针在60°。直接差为185°，较小夹角是360°−185°＝175°。不能忽略时针走过的5°，也不能把185°当小角。",
       "id": "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands.r101-transfer",
       "topic": "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands"
+    },
+    {
+      "id": "math.compare-average-daily-output-from-unequal-observation-days.sujiao4u-p7-basic",
+      "topic": "math.compare-average-daily-output-from-unequal-observation-days",
+      "prompt": "小方 7 天完成 84 片纸叶，小许 9 天完成 90 片。谁平均每天完成得多？",
+      "type": "choice",
+      "options": [
+        "小许，因为 90 比 84 多。",
+        "小方，因为 84 ÷ 7 = 12，90 ÷ 9 = 10。",
+        "两人一样，因为都连做了几天。"
+      ],
+      "correct": 1,
+      "hint": "分别用总片数除以各自的天数。",
+      "feedback": "小方平均每天完成 12 片，小许平均每天完成 10 片。比较时使用同一份每天平均量。",
+      "transfer": false
+    },
+    {
+      "id": "math.compare-average-daily-output-from-unequal-observation-days.sujiao4u-p7-transfer",
+      "topic": "math.compare-average-daily-output-from-unequal-observation-days",
+      "prompt": "甲 5 天完成 60 张卡片，乙 9 天完成 108 张，丙 6 天完成 84 张。按平均每天完成的数量怎样排？",
+      "type": "choice",
+      "options": [
+        "乙最多，丙第二，甲最少。",
+        "三个人每天完成的数量都一样。",
+        "丙最多，甲和乙一样。"
+      ],
+      "correct": 2,
+      "hint": "用三次除法求出每人的每天平均量。",
+      "feedback": "甲和乙都是平均每天 12 张，丙是 14 张。总张数多的人，记录时间也可能更长。",
+      "transfer": true
+    },
+    {
+      "id": "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place.sujiao4u-p8-basic",
+      "topic": "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place",
+      "prompt": "计算 168 ÷ 12 时，先把 1 个百和 6 个十看成 16 个十。用 16 个十除以 12，首个商 1 写在什么位置？",
+      "type": "choice",
+      "options": [
+        "百位，表示 1 个百。",
+        "十位，表示 1 个十。",
+        "个位，表示 1 个一。"
+      ],
+      "correct": 1,
+      "hint": "首个数字对应这一轮拿出来分的计数单位。",
+      "feedback": "开头分的是 16 个十，所以每份先得 1 个十，首个商写在十位。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place.sujiao4u-p8-transfer",
+      "topic": "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place",
+      "prompt": "分 318 张纸给 53 组。竖式先看前两位，发现 31 个十不够给每组分 1 个十。商的第一位非零数字写在哪里？",
+      "type": "choice",
+      "options": [
+        "写在百位，因为被除数是三位数。",
+        "仍写在十位，因为已经看过前两位。",
+        "写在个位，因为要把 318 个一一起分。"
+      ],
+      "correct": 2,
+      "hint": "前两位不够分出一个十时，再看个位。",
+      "feedback": "31 个十分不出每组 1 个十，需要把所有数换成几个一再分。首个非零数字在个位。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }
