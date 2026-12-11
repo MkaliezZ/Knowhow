@@ -9655,6 +9655,21 @@
             "civics.tell-a-family-story-from-a-specific-deed.g1-lower-9-basic",
             "civics.tell-a-family-story-from-a-specific-deed.g1-lower-9-transfer"
           ]
+        },
+        {
+          "name": "统编版道德与法治（按2022年版课标修订）",
+          "volume": "一年级下册",
+          "grade": 1,
+          "unit": "第9课 这是我的家",
+          "chapter": "第9课 这是我的家 · 第34页 · 标明家人转述，再讲家人具体做过的事",
+          "location": "印刷第 34 页 · 标明家人转述，再讲家人具体做过的事",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/39.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1e04e52e-41df-4689-b12a-f3b7315a4243&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "civics.tell-a-family-story-from-a-specific-deed.grade1-lower-p34-basic",
+            "civics.tell-a-family-story-from-a-specific-deed.grade1-lower-p34-transfer"
+          ],
+          "band": "小学"
         }
       ]
     },
@@ -17731,6 +17746,12 @@
       "unlocks": "civics.reuse-what-remains-before-taking-more",
       "strength": "helpful",
       "reason": "把科学中检查材料状态、下一次用途以及区分继续使用与回收的方法，迁移到纸张整理：保留能写的空白面，按本次需要取用，用尽后再按班级安排回收。"
+    },
+    {
+      "prerequisite": "chinese.compare-a-message-heard-from-others-to-what-was-observed",
+      "unlocks": "civics.tell-a-family-story-from-a-specific-deed",
+      "strength": "helpful",
+      "reason": "先分清亲眼看到的事情和别人讲述的事情。介绍家人的动作时，学生就能交代这件事是听家人讲的，或由自己看到。"
     }
   ],
   "questions": [
@@ -30879,6 +30900,38 @@
       "correct": 0,
       "hint": "先看这次用多少，再看哪些材料还有下一次用途。",
       "feedback": "按本次需要取2张，保留还能用的3张；已写满的废草稿本可按安排回收。数量和材料状态都是题给的虚构课堂资料。"
+    },
+    {
+      "id": "civics.tell-a-family-story-from-a-specific-deed.grade1-lower-p34-basic",
+      "topic": "civics.tell-a-family-story-from-a-specific-deed",
+      "prompt": "妈妈告诉小敏，她出生那天爸爸给姥姥打了电话。小敏怎样和同学介绍爸爸做过的事？",
+      "options": [
+        "听妈妈说，我出生那天，爸爸给姥姥打了电话。",
+        "我记得我出生那天，亲眼看见爸爸打电话。",
+        "爸爸总是很忙，这是我记得的故事。"
+      ],
+      "correct": 0,
+      "hint": "先找小敏从谁那里知道这件事。",
+      "feedback": "妈妈讲出了事情的来历。小敏可以说明是谁告诉自己的，再说爸爸做了什么。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "civics.tell-a-family-story-from-a-specific-deed.grade1-lower-p34-transfer",
+      "topic": "civics.tell-a-family-story-from-a-specific-deed",
+      "prompt": "舅舅说，你小时候的纸风车是姑姑做的。昨天你亲眼看见姑姑教弟弟折纸船。你怎样介绍姑姑的两件事？",
+      "options": [
+        "我亲眼看见姑姑给小时候的我做纸风车，也看到她教弟弟折纸船。",
+        "听舅舅说，姑姑做过我的纸风车。我昨天看见她教弟弟折纸船。",
+        "姑姑会折纸，所以我的纸风车一定是她做的。"
+      ],
+      "correct": 1,
+      "hint": "想一想两件事是怎样知道的。",
+      "feedback": "风车的事由舅舅讲述，折纸船的事由你观察。分别交代来历，同时说清了姑姑的两个动作。",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

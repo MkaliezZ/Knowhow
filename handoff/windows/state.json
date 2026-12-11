@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "senior_english_motion_and_geography_source_practice",
+  "latest_verified_batch": "junior_chinese_plant_groups_and_family_stories",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -63681,8 +63681,639 @@
     ],
     "scope": "高中英语选择性必修二练习册、粤教版高中物理匀变速直线运动与三份地理原件。"
   },
+  "junior_chinese_plant_groups_and_family_stories": {
+    "baseline_commit": "aab01ff3d936980d6b0618d29b4b145c1f02be19",
+    "previous": {
+      "topics": 24534,
+      "questions": 133191,
+      "diagnostic_questions": 133175,
+      "diagnostic_topics": 24470,
+      "links": 34624,
+      "cross_subject_links": 5431,
+      "paired_diagnostic_topics": 23508,
+      "unpaired_diagnostic_topics": 962
+    },
+    "current": {
+      "topics": 24536,
+      "questions": 133197,
+      "diagnostic_questions": 133181,
+      "diagnostic_topics": 24472,
+      "links": 34629,
+      "cross_subject_links": 5434,
+      "paired_diagnostic_topics": 23510,
+      "unpaired_diagnostic_topics": 962
+    },
+    "activities": 6,
+    "new_independent_activities": 6,
+    "new_topics": 2,
+    "new_questions": 6,
+    "reused_questions": 6,
+    "new_links": 5,
+    "cross_subject_links": 3,
+    "delta": {
+      "topics": 2,
+      "diagnostic_questions": 6,
+      "links": 5,
+      "cross_subject_links": 3
+    },
+    "scope": "七下语文写作选材、七下生物植物类群与一下道德与法治家庭表达。",
+    "verified_utc": "2026-12-11T09:49:35.965084+00:00",
+    "subjects": {
+      "biology": {
+        "selectable_entries": 3,
+        "new_independent_activities": 3,
+        "reused_existing_activities": 0,
+        "new_questions": 0,
+        "reused_questions": 6,
+        "new_topics": 0,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 0,
+        "original_chapter_aliases": 6,
+        "preserved_parent_scope_rows": 0,
+        "parent_selector_count": 3
+      },
+      "chinese": {
+        "selectable_entries": 2,
+        "new_independent_activities": 2,
+        "reused_existing_activities": 0,
+        "new_questions": 4,
+        "reused_questions": 0,
+        "new_topics": 2,
+        "new_links": 3,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 0,
+        "original_chapter_aliases": 0,
+        "preserved_parent_scope_rows": 1,
+        "parent_selector_count": 1
+      },
+      "civics": {
+        "selectable_entries": 1,
+        "new_independent_activities": 1,
+        "reused_existing_activities": 0,
+        "new_questions": 2,
+        "reused_questions": 0,
+        "new_topics": 0,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 0,
+        "original_chapter_aliases": 0,
+        "preserved_parent_scope_rows": 0,
+        "parent_selector_count": 0
+      }
+    },
+    "original_book_coverage": [
+      {
+        "subject": "生物",
+        "edition": "苏科版（2022课标）",
+        "volume": "七年级下册",
+        "registered_topics": 19,
+        "observation_only": 0,
+        "with_page_reference": 19,
+        "with_page_anchored_practice": 17,
+        "missing_practice_topic_ids": [
+          "biology.conservation-recovery-evidence-across-generations",
+          "biology.habitat-fragmentation-corridor-outcomes"
+        ]
+      },
+      {
+        "subject": "语文",
+        "edition": "统编语文（义教修订教材）",
+        "volume": "七年级下册",
+        "registered_topics": 43,
+        "observation_only": 0,
+        "with_page_reference": 43,
+        "with_page_anchored_practice": 43,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "一年级下册",
+        "registered_topics": 29,
+        "observation_only": 0,
+        "with_page_reference": 29,
+        "with_page_anchored_practice": 28,
+        "missing_practice_topic_ids": [
+          "civics.adjust-to-a-change-in-a-school-routine"
+        ]
+      }
+    ],
+    "formal_books": [
+      {
+        "suite": "chinese",
+        "file": "content/textbooks/chinese-junior-pep-grade7-lower.json",
+        "original_lessons": 103,
+        "original_lessons_unchanged": true,
+        "page_activities_before": 9,
+        "page_activities_after": 11,
+        "old_page_activity_objects_unchanged": true,
+        "original_parent_questions": [
+          {
+            "section": "写作 · 怎样选材",
+            "questions": [
+              "chinese.revise-a-draft-in-stages-with-a-peer-check.pep7-lower-115-01-basic",
+              "chinese.revise-a-draft-in-stages-with-a-peer-check.pep7-lower-115-01-transfer"
+            ],
+            "preserved": true
+          }
+        ],
+        "activities": [
+          {
+            "section": "写作 · 怎样选材 · 第115页 · 按写作者的亲历范围区分直接与间接材料",
+            "parent": "写作 · 怎样选材",
+            "printed": 115,
+            "ids": [
+              "chinese.classify-direct-and-indirect-material-relative-to-the-writer.pep7l-r104-basic",
+              "chinese.classify-direct-and-indirect-material-relative-to-the-writer.pep7l-r104-transfer"
+            ],
+            "learning_contents": [
+              "第四学段 · 表达与交流第4项"
+            ]
+          },
+          {
+            "section": "写作 · 怎样选材 · 第117页 · 给多人描写各选一件能显示不同特点的事",
+            "parent": "写作 · 怎样选材",
+            "printed": 117,
+            "ids": [
+              "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait.pep7l-r104-basic",
+              "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait.pep7l-r104-transfer"
+            ],
+            "learning_contents": [
+              "第四学段 · 表达与交流第5项"
+            ]
+          }
+        ],
+        "projected_sha256": "caf2161e78669b2b7474118cf85f78696a8c44c42feae1ee20fccf7d4ac6df30",
+        "projection_only": true
+      }
+    ],
+    "priority_nine": {
+      "topics": 8502,
+      "paired": 8500,
+      "diagnostic_questions": 98969
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1506,
+      "diagnostic_questions": 7144
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 485,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 255,
+        "unpaired_topic_volume_placements": 457
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 230,
+        "unpaired_topic_volume_placements": 1520
+      }
+    },
+    "strict_book_gaps_closed": 0,
+    "sources": {
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/15.jpg": {
+        "sha256": "d8890d960ddd2e44b3a18abe5d7412f7495174bae122dcf966df3f7dac1b0843",
+        "local_bytes": 741143,
+        "status": 200
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/16.jpg": {
+        "sha256": "027a508418b60de5a62d70626e837f99806fdd4c50071a591cc677806c26bdbf",
+        "local_bytes": 832236,
+        "status": 200
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/22.jpg": {
+        "sha256": "1843bdf89db38f2f6f9bb5d193e3453713c8b2a6fe5ce56bc4600f3bad037ad8",
+        "local_bytes": 768540,
+        "status": 200
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/3.jpg": {
+        "sha256": "62ef2a09c3546ce836a1928366eff7378bc933cddd568faa4f3d18cfa86ebb6c",
+        "local_bytes": 272979,
+        "status": 200
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/6.jpg": {
+        "sha256": "91adfd7e6764e2f289c84429b279502756b981ecd54757f6f59c107e83b37ab7",
+        "local_bytes": 578504,
+        "status": 200
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/1.jpg": {
+        "sha256": "997b936c1ab6c1a2ad56618dbf1c572243a014c0fba6c230fa7ce342c4fdc253",
+        "local_bytes": 1245018,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/122.jpg": {
+        "sha256": "fc010142cbcee56e6c562bf3a126f5ad74a61a0783d3e05ac6c68097d7fb7898",
+        "local_bytes": 688757,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/124.jpg": {
+        "sha256": "566e0085cbf3cde2cc51f35f4858ed9e8068c68cd82a60504d40d01085389b4c",
+        "local_bytes": 405470,
+        "status": 200
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/3.jpg": {
+        "sha256": "a620392187abdca4039814c180f292f41eacd47ad19d72f19ab83cf17b86e1c0",
+        "local_bytes": 299289,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/123.jpg": {
+        "sha256": "ddcf4732f576a5774ca5d678ad5e16693086e36cdafd6ede8e5484f1173d8038",
+        "local_bytes": 773830,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/39.jpg": {
+        "sha256": "5c3c590472185bacd1766747395dbda93294e5924095453edecc41c390f2475f",
+        "local_bytes": 698513,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/2.jpg": {
+        "sha256": "e3ab362f3ba637b448c6c28a9079b77f4398192d5075d2716f525cc25d1e7460",
+        "local_bytes": 255631,
+        "status": 200
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/1.jpg": {
+        "sha256": "97737bd9be151e18ef92e9fedb491310cf84c0f503aadca446ef99a0af3d4a57",
+        "local_bytes": 1206911,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/4.jpg": {
+        "sha256": "40738b7953eb1e0078ed45f109da74120b16f017ed240fe5d5a695d5771c2a72",
+        "local_bytes": 381182,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/1.jpg": {
+        "sha256": "0156b81d09074e836de89524a9ba455ce1010e29e96797fc802b7d501253f72c",
+        "local_bytes": 983103,
+        "status": 200
+      }
+    },
+    "verification": {
+      "release_sha256": "90150f35e2b1896d63e644dfeb7d4d142a4253859ff8a943f45629a8508d8404",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 110,
+        "interrupted": 6,
+        "edges": 5,
+        "activities": 6,
+        "correct_grades": 24,
+        "incorrect_grades_with_feedback": 12,
+        "completed_corrected_retries": 6,
+        "resumed_after_restart": 6,
+        "browser_graded": 12,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 6,
+        "browser_history_resumed": 6,
+        "separate_platform_and_direct_url": 6,
+        "sole_direct_url": 0
+      },
+      "source_files_verified": 15,
+      "catalogues_verified": 3,
+      "source_pages_verified": 6,
+      "topic_edition_and_questions_preserved": true,
+      "old_selectors_checked": 195,
+      "old_default_pool_checks": 1,
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r104-qa-run-20261211-014756-195514\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "independent_post_exit_cleanup": {
+        "checked_at": "2026-12-11T01:50:35.588069-08:00",
+        "system_edge_count": 0,
+        "owned_r104_qa_runner_node_service_count": 0
+      },
+      "cross_subject_navigation": {
+        "passed": true,
+        "new_cross_subject_edges": 3,
+        "retained_compatibility_edges": 0,
+        "rows": [
+          {
+            "before": "science.count-individuals-on-branch-photo",
+            "after": "biology.distinguish-fern-sorus-sporangium-and-spore-in-a-leaf-image",
+            "reason": "先在照片中确定所数对象并逐一标记，再明确蕨叶照片数的是囊群这一层；局部囊群的标记数不能直接当作内部孢子总数。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          },
+          {
+            "before": "history.separate-a-quoted-speaker-from-a-biographer-and-a-modern-gloss",
+            "after": "chinese.classify-direct-and-indirect-material-relative-to-the-writer",
+            "reason": "史传阅读中分清说话者、编撰者与注释者，可迁移到作文素材单：分开作者本人经历、他人讲述和后来的解释，不把借用的事件写成自己在场。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          },
+          {
+            "before": "chinese.compare-a-message-heard-from-others-to-what-was-observed",
+            "after": "civics.tell-a-family-story-from-a-specific-deed",
+            "reason": "先分清亲眼看到的事情和别人讲述的事情。介绍家人的动作时，学生就能交代这件事是听家人讲的，或由自己看到。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          }
+        ]
+      },
+      "relation_scope": {
+        "topics": 24536,
+        "links": 34629,
+        "same": 29195,
+        "cross": 5434,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1146,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4960,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 532,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 948,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 594,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 800,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1536,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1034,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 286,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "science.count-individuals-on-branch-photo",
+              "unlocks": "biology.distinguish-fern-sorus-sporangium-and-spore-in-a-leaf-image",
+              "strength": "helpful",
+              "reason": "先在照片中确定所数对象并逐一标记，再明确蕨叶照片数的是囊群这一层；局部囊群的标记数不能直接当作内部孢子总数。"
+            },
+            "subjects": [
+              "科学",
+              "生物"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.choose-original-and-secondary-citation",
+              "unlocks": "chinese.classify-direct-and-indirect-material-relative-to-the-writer",
+              "strength": "helpful",
+              "reason": "先认出记录者和转引链，再判断所写事件是否由作者本人亲历；保留两套分类的参照对象，避免把原始记录自动写成亲历见闻。"
+            },
+            "subjects": [
+              "语文",
+              "语文"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.read-personal-evaluation-against-described-behaviour",
+              "unlocks": "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait",
+              "strength": "helpful",
+              "reason": "先用实际行为支撑人物评价，再为多人短文各选一件能显示不同特点的事，避免给所有人重复相同赞语。"
+            },
+            "subjects": [
+              "语文",
+              "语文"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "history.separate-a-quoted-speaker-from-a-biographer-and-a-modern-gloss",
+              "unlocks": "chinese.classify-direct-and-indirect-material-relative-to-the-writer",
+              "strength": "helpful",
+              "reason": "史传阅读中分清说话者、编撰者与注释者，可迁移到作文素材单：分开作者本人经历、他人讲述和后来的解释，不把借用的事件写成自己在场。"
+            },
+            "subjects": [
+              "历史",
+              "语文"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.compare-a-message-heard-from-others-to-what-was-observed",
+              "unlocks": "civics.tell-a-family-story-from-a-specific-deed",
+              "strength": "helpful",
+              "reason": "先分清亲眼看到的事情和别人讲述的事情。介绍家人的动作时，学生就能交代这件事是听家人讲的，或由自己看到。"
+            },
+            "subjects": [
+              "语文",
+              "道德与法治"
+            ],
+            "cross_subject": true
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "unknown_grade_rejected": true
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/biology-suke-plants-conservation-and-evolution.md",
+      "content/textbooks/chinese-junior-pep-grade7-lower.md",
+      "content/textbooks/civics-grade1.md"
+    ]
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,500 个知识点，8,498 个已有同页基础和迁移题。九科按版本册次仍有 457 处待配，其他八科另有 960 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,502 个知识点，8,500 个已有同页基础和迁移题。九科按版本册次仍有 457 处待配，其他八科另有 960 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,534 个知识点和发展目标，以及 133,175 道诊断题。34,624 条关系包含 29,193 条学科内关系和 5,431 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,500 个在库知识点中，8,498 个已有同页基础题和迁移题。其余八门普通学科另有 962 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,536 个知识点和发展目标，以及 133,181 道诊断题。34,629 条关系包含 29,195 条学科内关系和 5,434 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,502 个在库知识点中，8,500 个已有同页基础题和迁移题。其余八门普通学科另有 962 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+语文、生物和道德与法治补入 6 组正式教材原页练习。七下语文练亲历与借用材料的区分，以及用不同事例介绍多人。七下生物练辨认蕨类结构和果皮包被。一下道德与法治练先交代家人转述，再讲家人具体做过的事。新增 2 个知识点、6 道诊断题和 5 条先修关系，其中 3 条跨科。 [苏科七下植物类群](content/textbooks/biology-suke-plants-conservation-and-evolution.md) · [统编七下《怎样选材》](content/textbooks/chinese-junior-pep-grade7-lower.md) · [统编一下《这是我的家》](content/textbooks/civics-grade1.md)
 
 高中英语、物理和地理开放 12 个原页练习入口，包含 10 项新活动和 2 项由原有资料入口进入的同页练习。英语练习找支持细节、理解分类表述和读取菜单信息。物理练习预测速度、读速度图和计算纸带加速度。地理补齐 3 处册次题组。全批新增 1 个知识点、6 道诊断题和 7 条先修关系，其中 4 条跨科。 [粤教版高中匀变速直线运动](content/textbooks/physics-senior-guangdong-motion.md) · [人教高中英语选择性必修二练习册](content/textbooks/english-senior-pep-selective.md) · [国际资料中的人类发展与海洋空间](content/textbooks/geography-senior-public-cases.md)
 

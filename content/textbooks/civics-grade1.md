@@ -64,6 +64,7 @@
 | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/10.jpg) | 把大目标拆成今天可以做的一步 | 学生交流把目标分细、坚持练习和制订计划的方法。 |
 | [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/25.jpg) | 意见不同时先听清伙伴在意什么 | 图中伙伴对游戏是否应重来有不同看法，页面让学生讨论怎样继续一起玩。 |
 | [第 21 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/26.jpg) | 看到伙伴一个人时怎样发出邀请 | 图片给出安慰、谦让和体谅的同伴交往情境，其中两名同学邀请站在一旁的伙伴一起玩。 |
+| [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1e04e52e-41df-4689-b12a-f3b7315a4243.t/zh-CN/1772437269017/transcode/image/39.jpg) | 标明家人转述，再讲家人具体做过的事 | 第9课开头的对话先交代听家人讲述，随后用爸爸打电话等具体动作介绍家人见到新生儿时的反应。两题让学生保留转述者，并用实际动作说明家人的做法。 |
 
 本册当前登记 23 个知识点，其中 22 个已配本册同页的基础题与迁移题。第 2–4 页可练个人和班级目标。遇到学校临时更换地点时怎样重新安排行动，仍需另核本册材料。
 

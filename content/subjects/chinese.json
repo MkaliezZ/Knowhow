@@ -231225,6 +231225,66 @@
           ]
         }
       ]
+    },
+    {
+      "id": "chinese.classify-direct-and-indirect-material-relative-to-the-writer",
+      "title": "按写作者的亲历范围区分直接与间接材料",
+      "subject": "语文",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第四单元",
+      "section": "写作 · 怎样选材",
+      "goal": "判断同一事件对亲历者和借用记录者的材料性质，保留本人经历与他人讲述的边界。",
+      "explanation": "直接材料和间接材料是相对于写作者及所写事件而言的。本人经历、观察和感受可以成为直接材料；通过书籍、录音、视频等取得的事件内容属于借用材料。记录本身是否原始，与写作者是否亲历这件事，是两个问题。",
+      "source": "zh-comp-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第四单元",
+          "chapter": "写作 · 怎样选材 · 第115页 · 按写作者的亲历范围区分直接与间接材料",
+          "location": "印刷第 115 页（国家平台第 122 图）。首段明确把本人接触的人事景及所思所想与从书籍、文章、音视频取得的材料分列。题目改变写作者身份来检验分类参照。 两题均为原创课堂材料判读，情景在题面给出；完整作文另作课堂观察。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/122.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6b3ec445-9f7b-430c-a246-fc1903ca38b2&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.classify-direct-and-indirect-material-relative-to-the-writer.pep7l-r104-basic",
+            "chinese.classify-direct-and-indirect-material-relative-to-the-writer.pep7l-r104-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait",
+      "title": "给多人描写各选一件能显示不同特点的事",
+      "subject": "语文",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第四单元",
+      "section": "写作 · 怎样选材",
+      "goal": "给多人短文中的每个人选择一个有根据的具体表现，用不同的行动形成各自的特点。",
+      "explanation": "多人描写可以给每个人安排一件事。选材时要分别看每个人做了什么、表现了怎样的特点，不能把同一段笼统赞语换几个名字。几人的行动可以发生在同一次共同活动中，只要叙写时分清各自的具体表现。",
+      "source": "zh-comp-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第四单元",
+          "chapter": "写作 · 怎样选材 · 第117页 · 给多人描写各选一件能显示不同特点的事",
+          "location": "印刷第 117 页（国家平台第 124 图）。写作实践二提示第2项明确多人各一件事并显示不同特点。第116页为同一练习题干起点；第117页本身含两题所依据的选材规则。 两题均为原创课堂材料判读，情景在题面给出；完整作文另作课堂观察。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/124.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6b3ec445-9f7b-430c-a246-fc1903ca38b2&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait.pep7l-r104-basic",
+            "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait.pep7l-r104-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -236951,6 +237011,24 @@
       "unlocks": "chinese.check-a-spoken-recommendation-by-pausing-and-restating",
       "reason": "先准备一个片段和推荐理由，听者才有两项明确的信息可以分别追问和复述。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.choose-original-and-secondary-citation",
+      "unlocks": "chinese.classify-direct-and-indirect-material-relative-to-the-writer",
+      "strength": "helpful",
+      "reason": "先认出记录者和转引链，再判断所写事件是否由作者本人亲历；保留两套分类的参照对象，避免把原始记录自动写成亲历见闻。"
+    },
+    {
+      "prerequisite": "chinese.read-personal-evaluation-against-described-behaviour",
+      "unlocks": "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait",
+      "strength": "helpful",
+      "reason": "先用实际行为支撑人物评价，再为多人短文各选一件能显示不同特点的事，避免给所有人重复相同赞语。"
+    },
+    {
+      "prerequisite": "history.separate-a-quoted-speaker-from-a-biographer-and-a-modern-gloss",
+      "unlocks": "chinese.classify-direct-and-indirect-material-relative-to-the-writer",
+      "strength": "helpful",
+      "reason": "史传阅读中分清说话者、编撰者与注释者，可迁移到作文素材单：分开作者本人经历、他人讲述和后来的解释，不把借用的事件写成自己在场。"
     }
   ],
   "questions": [
@@ -543319,6 +543397,70 @@
       "correct": 2,
       "hint": "试着用一句自己的话说出小乐为什么喜欢。",
       "feedback": "把遇风时互相帮助这件事说出来，再问一句，对方就能确认你听懂了。"
+    },
+    {
+      "id": "chinese.classify-direct-and-indirect-material-relative-to-the-writer.pep7l-r104-basic",
+      "topic": "chinese.classify-direct-and-indirect-material-relative-to-the-writer",
+      "prompt": "以下为写作练习设定：小安亲自参加了整理图书的活动，并写下当天的感受；小宁没有参加，只读了小安的日记。两人都要写那次整理图书的事。怎样区分这件事对两位写作者的材料性质？",
+      "hint": "先问写作者本人有没有经历所写的那件事。",
+      "feedback": "小安的活动经历和感受是本人的直接材料；小宁通过日记取得那次活动的信息，属于间接材料。分类所指的是整理图书的活动，不是后来读日记的行为。",
+      "type": "choice",
+      "options": [
+        "两人都看到了文字，所以整理图书的事对两人都是直接材料。",
+        "小安有亲历的直接材料；小宁借助日记取得间接材料。",
+        "小安事后才写日记，所以属于间接材料；小宁亲手翻日记，所以属于直接材料。"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "chinese.classify-direct-and-indirect-material-relative-to-the-writer.pep7l-r104-transfer",
+      "topic": "chinese.classify-direct-and-indirect-material-relative-to-the-writer",
+      "prompt": "以下为虚构写作情境：小林未到场观看一次读书展示，后来看到活动当天完整拍摄的现场录像，准备写那次展示。哪项素材标记准确？",
+      "hint": "录像是否在现场拍摄，与小林是否亲历展示，是两件事。",
+      "feedback": "即使录像是活动当时的原始记录，小林对展示事件的了解仍来自视频。素材单应保留视频来源，写作不能变成自己在场的见闻；间接材料也不等于不可信。",
+      "type": "choice",
+      "options": [
+        "视频属于间接材料，因此无论来源如何都应判为虚假。",
+        "视频是活动当天的原始记录，所以小林可写成自己在场的直接见闻。",
+        "这是通过视频取得的事件材料，应注明来源，不能写成自己亲历。"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait.pep7l-r104-basic",
+      "topic": "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait",
+      "prompt": "写作练习要介绍三位同学，每人选一件事，突出各自不同的特点。已有记录分别写到：甲从借阅记录找回了错架的书；乙把展板制作任务分步安排好；丙反复调整伴奏，让朗读和音乐配合。哪份提纲最符合这项任务？",
+      "hint": "为每个人配上一件具体的事，再看三个人的特点是否可辨。",
+      "feedback": "三条具体行动各有不同的作用，可以分别体现细心查找、组织安排和音乐配合。只换名字重复赞语，或只写一个人的多件事，都不符合本次多人选材的要求。",
+      "type": "choice",
+      "options": [
+        "分别用找书、安排任务、调整伴奏三件事，写出三人的不同表现。",
+        "给三人各写一段“他很优秀、大家都喜欢他”，不保留任何具体行动。",
+        "集中详写甲整理图书的三件事，乙和丙只列姓名。"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait.pep7l-r104-transfer",
+      "topic": "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait",
+      "prompt": "以下为虚构班级活动记录：同一次图书展上，甲查检索卡找回错架书；乙衔接好布置、介绍和收展的时间；丙调整配乐节奏配合朗读。要按“多人各一件事、各有不同特点”写成短文，怎样选材？",
+      "hint": "共同活动可以提供不同人物的不同表现，不必另编三个活动。",
+      "feedback": "三人的具体行动可以来自同一次图书展。分别写清找书、衔接时间、调整配乐，就能形成各自的一件事和不同特点；不能为了表面不同而编造经历。",
+      "type": "choice",
+      "options": [
+        "给每人重复写一遍图书展从开始到结束的全过程，人物动作无需区分。",
+        "从这一次图书展中，分别选取三人各自有记录支持的一项行动来写。",
+        "必须让三件事发生在三个不同日期；记录不足时可以另编日期和事件。"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

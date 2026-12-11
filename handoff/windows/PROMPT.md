@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,500 个知识点，其中 8,498 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 457 个缺口。其余八门普通学科有 962 个在库点待配，其中艺术有 343 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,502 个知识点，其中 8,500 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 457 个缺口。其余八门普通学科有 962 个在库点待配，其中艺术有 343 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+语文、生物和道德与法治补入 6 组正式教材原页练习。七下语文练亲历与借用材料的区分，以及用不同事例介绍多人。七下生物练辨认蕨类结构和果皮包被。一下道德与法治练先交代家人转述，再讲家人具体做过的事。新增 2 个知识点、6 道诊断题和 5 条先修关系，其中 3 条跨科。 [苏科七下植物类群](../../content/textbooks/biology-suke-plants-conservation-and-evolution.md) · [统编七下《怎样选材》](../../content/textbooks/chinese-junior-pep-grade7-lower.md) · [统编一下《这是我的家》](../../content/textbooks/civics-grade1.md)
 
 高中英语、物理和地理开放 12 个原页练习入口，包含 10 项新活动和 2 项由原有资料入口进入的同页练习。英语练习找支持细节、理解分类表述和读取菜单信息。物理练习预测速度、读速度图和计算纸带加速度。地理补齐 3 处册次题组。全批新增 1 个知识点、6 道诊断题和 7 条先修关系，其中 4 条跨科。 [粤教版高中匀变速直线运动](../../content/textbooks/physics-senior-guangdong-motion.md) · [人教高中英语选择性必修二练习册](../../content/textbooks/english-senior-pep-selective.md) · [国际资料中的人类发展与海洋空间](../../content/textbooks/geography-senior-public-cases.md)
 
