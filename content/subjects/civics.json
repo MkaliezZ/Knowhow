@@ -15665,6 +15665,36 @@
           ]
         }
       ]
+    },
+    {
+      "id": "civics.distinguish-education-participation-from-learning-outcomes",
+      "title": "用资料区分参加教育活动的人数和达到学习结果的人数",
+      "subject": "道德与法治",
+      "grade": 5,
+      "band": "小学",
+      "unit": "第二单元 建设社会主义新中国",
+      "section": "第6课 人民当家作主 · 活动园",
+      "source": "moe-civics-2025",
+      "goal": "能从教育资料核对时间、参与者和统计口径，在说明教育活动进展时保留结论范围。",
+      "explanation": "先看图注统计的是哪个时间段、什么人、什么行动。参加学习、完成学习和达到某一读写水平需要各自对应的记录。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "统编版道德与法治（按2022年版课标修订）",
+          "volume": "五年级上册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "建设社会主义新中国",
+          "chapter": "第6课 人民当家作主 · 第31页 · 把教育参加人数与学习结果分开",
+          "location": "印刷第 31 页，国家平台第 36 图。活动园右上图注以1949年至1960年的参学人数说明教育活动开展的规模。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f380546-7207-4ac7-b3e0-1f66dc9fd575.t/zh-CN/1787022989659/transcode/image/36.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f380546-7207-4ac7-b3e0-1f66dc9fd575&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "civics.distinguish-education-participation-from-learning-outcomes.pep5-upper-p31-basic",
+            "civics.distinguish-education-participation-from-learning-outcomes.pep5-upper-p31-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -17887,6 +17917,18 @@
       "unlocks": "civics.evaluate-a-help-seeking-choice-by-safety-not-bravery-labels",
       "strength": "helpful",
       "reason": "把英语事实卡中描述一次可见行动、限制对人的泛化评价的方法，迁移到安全案例复盘，避免从一次反应推成胆小标签。"
+    },
+    {
+      "prerequisite": "civics.compare-life-before-and-after-by-a-common-measure",
+      "unlocks": "civics.distinguish-education-participation-from-learning-outcomes",
+      "strength": "helpful",
+      "reason": "先按同类记录和同一时间范围说明生活变化，再查清教育材料上的数字统计的是参加还是结果。"
+    },
+    {
+      "prerequisite": "civics.distinguish-education-participation-from-learning-outcomes",
+      "unlocks": "history.qing-population-growth-and-land-per-person",
+      "strength": "helpful",
+      "reason": "先辨清参学记录统计的是哪些人，再读清代户籍材料，区分先前漏记居民的补登和实际人口增减。"
     }
   ],
   "questions": [
@@ -31157,6 +31199,36 @@
       "correct": 2,
       "hint": "用记录中的行动和当时条件说明看法，不用性格标签替代证据。",
       "feedback": "评价应依据这次可核对的行动及安全需要。离开不安全的接触并向可信老师求助，应在复盘中得到考虑，不能用有没有争辩作唯一标准。这里只讨论虚构的课内记录，不要求学生演练对抗。"
+    },
+    {
+      "id": "civics.distinguish-education-participation-from-learning-outcomes.pep5-upper-p31-basic",
+      "topic": "civics.distinguish-education-participation-from-learning-outcomes",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "读五年级上册第31页的扫盲图注。它列出的“1亿多人”在说明什么？",
+      "options": [
+        "1949年至1960年参加扫盲和各级业余学校学习的人数。",
+        "1949年全国已经会读写的总人数。",
+        "1960年从各级业余学校毕业的人数。"
+      ],
+      "correct": 0,
+      "hint": "找数字后面的动作，再看统计使用的起止年份。",
+      "feedback": "图注写的是一段时期内参加学习的规模。毕业人数和总体识字人数要查另一类记录。"
+    },
+    {
+      "id": "civics.distinguish-education-participation-from-learning-outcomes.pep5-upper-p31-transfer",
+      "topic": "civics.distinguish-education-participation-from-learning-outcomes",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "课堂假设：社区四周阅读活动有40名居民到场签到，其中26人完成了四次读写任务。宣传栏怎样写才与记录相符？",
+      "options": [
+        "全社区共有40位居民具备了基本读写能力。",
+        "本次活动有40人参加，其中26人完成了四次任务。",
+        "参加者都学会了独立读写，结业人数为40人。"
+      ],
+      "correct": 1,
+      "hint": "看签到表记录了多少人，再看任务记录能说明其中多少人的情况。",
+      "feedback": "签到表记参加者，任务表记完成情况。这两份记录可以说明活动的进展；了解整个社区的读写水平还需要覆盖相应人群的读写资料。"
     }
   ]
 }

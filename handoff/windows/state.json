@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "first_stage_chinese_reading_and_science_original_pages",
+  "latest_verified_batch": "complete_first_stage_supplement_and_read_original_cases",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -70280,8 +70280,357 @@
       "isolated_topics": 0
     }
   },
+  "complete_first_stage_supplement_and_read_original_cases": {
+    "baseline_commit": "dd67cfe9ce511140b7dbbfa933cd1376f6086442",
+    "previous": {
+      "topics": 24564,
+      "diagnostic_questions": 133309,
+      "links": 34720,
+      "cross_subject_links": 5477
+    },
+    "current": {
+      "topics": 24565,
+      "diagnostic_questions": 133326,
+      "links": 34730,
+      "cross_subject_links": 5482
+    },
+    "activities": 18,
+    "scope": "低年级语文教材原页、英语拓展与同版教材、数学还款与拍频、五年级道德与法治。",
+    "priority_nine": {
+      "topics": 8529,
+      "paired": 8528,
+      "diagnostic_questions": 99100
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 17,
+    "strict_book_gaps_before": 1892,
+    "strict_book_gaps_after": 1875,
+    "closures_by_subject": {
+      "英语": 5,
+      "语文": 10,
+      "数学": 2
+    },
+    "volume_coverage": {
+      "priority_nine": 367,
+      "other_eight": 1508
+    },
+    "sources": {
+      "chinese": {
+        "proof": {
+          "freeze": "c09b2145059ca39eb1097743fdb45c15d17a4ef567de018e01bef2dc26770c3b",
+          "append": "f51736c7d4c66d101ea03b577f8697a41f7d4d96f2a64f46bc93568dc7045929",
+          "verified": "43e5de8c38fe9cee60341ee6b641510927e9039b95519fc2e15b5b65b92790c7",
+          "activities": 10,
+          "new_questions": 10,
+          "reused_questions": 10,
+          "closed_existing_book_gaps": 10
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/41.jpg",
+            "printed_page": 36,
+            "file_page": 41,
+            "sha256": "c62182d6d68c018d0f8d736c4872bbdc018e7e7b6471f4a1a02127a5676518c7"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/22.jpg",
+            "printed_page": 17,
+            "file_page": 22,
+            "sha256": "769da5fe59709014f91601619873fc3072a637e59e8d19a181492e055414ffa6"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/49.jpg",
+            "printed_page": 44,
+            "file_page": 49,
+            "sha256": "18b24e304403af42f81b1248e4cc897a5b390d0c44e30af6b0f4893ac5e0fdc4"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/97.jpg",
+            "printed_page": 92,
+            "file_page": 97,
+            "sha256": "d5268d12da3fc276e8b76908b903bcb5472aa60b7b321367333d434ab23abebb"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/104.jpg",
+            "printed_page": 99,
+            "file_page": 104,
+            "sha256": "3b49fa716a058c5b62b1f2f1ee35c0485c03285f891f239535aa8c9ab75ed2ea"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/107.jpg",
+            "printed_page": 102,
+            "file_page": 107,
+            "sha256": "6cd108b7f1df278c57f699891f7b75bf5bb858cda9068dd933d0186929eea75f"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/94.jpg",
+            "printed_page": 89,
+            "file_page": 94,
+            "sha256": "f5aeefc61b69f459d62a5d8567700ca3c27f47a502b7f9dda727d69081cfd4f6"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/102.jpg",
+            "printed_page": 97,
+            "file_page": 102,
+            "sha256": "0c31000b1b8af745d52a03c92df3bdf41db990667489ec8c148ed0404034f4a1"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/21.jpg",
+            "printed_page": 16,
+            "file_page": 21,
+            "sha256": "addcef65ffbacfeb6d06565dbf515bd876d9e4d525208b77e1a1838bd7812268"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/85.jpg",
+            "printed_page": 80,
+            "file_page": 85,
+            "sha256": "b86446e1962c4adf85756468362415df035b6ff6d02ac73f71dcee1445570b3a"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "语文",
+            "edition": "Knowhow 义教语文课标补充",
+            "volume": "一至二年级",
+            "registered_topics": 25,
+            "observation_only": 0,
+            "with_page_reference": 25,
+            "with_page_anchored_practice": 25,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 2
+      },
+      "english": {
+        "proof": {
+          "freeze": "99159a0d2fa9cbd17ff752807aa350bbc9bb8a93f1ac673829745cc9c6dde4a0",
+          "append": "355fb2cabb3c2efcf9203ac3a011ae8e90f8fa3ef62ca8870cc5721e8cf737d8",
+          "verified": "882445664dddc74221469b44201802a9df99ecc04ea5386834b9c3396524952b",
+          "activities": 5,
+          "new_questions": 5,
+          "reused_questions": 5,
+          "closed_existing_book_gaps": 5
+        },
+        "printed_originals": [
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/63.jpg",
+            "printed_page": 56,
+            "file_page": 63,
+            "sha256": "e2c14ae3eb6cd46eff75e4a80d60e46cc3b0c014d4f9bbd9a29952ec3c5507f7"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/64.jpg",
+            "printed_page": 57,
+            "file_page": 64,
+            "sha256": "a6694e2e349e62b155845e2b1fef4f9032a6e533ce5f94cb82ecefcb5008e566"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/97.jpg",
+            "printed_page": 90,
+            "file_page": 97,
+            "sha256": "5c156df5cd9a14ffe0e5de38259b19b582b18931b88a99e5f38c1a1a16574c1e"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/63.jpg",
+            "printed_page": 56,
+            "file_page": 63,
+            "sha256": "2a040e7869c8f51350f923d84f5cf9556b19db6ccacb9a2bfc12b87256fac097"
+          },
+          {
+            "url": "https://ncert.nic.in/textbook/pdf/fepr101.pdf#page=14",
+            "printed_page": 14,
+            "file_page": 14,
+            "sha256": "256fda6b053cda4dbc836dcbd88e984d1f4d9f04849c8465129506cc2a162ddb"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "拓展类",
+            "registered_topics": 14,
+            "observation_only": 0,
+            "with_page_reference": 4,
+            "with_page_anchored_practice": 4,
+            "missing_practice_topic_ids": [
+              "english.contrastive-stress-correct-a-specific-information-slot",
+              "english.counterargument-rebuttal-relevance",
+              "english.editorial-review-audience-judgment-versus-evidence",
+              "english.formal-talk-signposting-separate-claim-example-and-return",
+              "english.metaphor-irony-effect-check-transfer-of-meaning-and-stance",
+              "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
+              "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim",
+              "english.music-video-consider-sound-image-and-caption-contributions",
+              "english.news-headline-lead-and-body-preserve-claim-strength",
+              "english.news-syndication-check-shared-wire-source-and-independent-confirmation"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "印度 NCERT 六年级英语补充教材",
+            "volume": "Poorvi · Grade 6",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "math": {
+        "proof": {
+          "freeze": "9e2d628c1fe9c78e5083ed5481633488e8b18997546d53ca8e4217969b4762d5",
+          "append": "621ecb7cd2feea06a032d45e2e723dccc37a996275e2721f440b10f541f8c511",
+          "verified": "40fc3e8dbb148c99691b0e6132c66ec3bc014c80220c28323ee65950bea9b048",
+          "activities": 2,
+          "new_questions": 0,
+          "reused_questions": 4,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [
+          {
+            "url": "https://archives.mountainscholar.org/digital/api/collection/p17393coll94/id/5187/download#page=2",
+            "file_page": 2,
+            "sha256": "bfafea2da92135ce579af3f2d2ff71ab4e12a622d6afe16ab962ff4acdb334f0"
+          }
+        ],
+        "original_folios": [
+          {
+            "url": "https://downloads.libretexts.org/api/v1/download/phys-1991/pdf#page=138",
+            "folio": "8.6.3",
+            "file_page": 138,
+            "sha256": "6006eb63916141d83088b42b09cfa7dbbe8cfc380b867a72389c5e442817c71c"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "加州大学戴维斯分校开放物理教材 · 选修拓展",
+            "volume": "Physics 7C · General Physics",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "数学",
+            "edition": "科罗拉多州立大学推广部公开教案 · 选修拓展",
+            "volume": "Long Term Loan Repayment Methods",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "civics": {
+        "proof": {
+          "freeze": "4412f2550cb07ad70db913dec902b2fe8a767cbd4250a1e9a1aa87bdeae49c18",
+          "append": "05d30b197ad2e0202510ec76eb4214f05a1408314e0b1599427c27e48047359f",
+          "verified": "15789747b6f7af33959cfa52e4385312fa6e3a8b6fe6dfb946178ea476becec9",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f380546-7207-4ac7-b3e0-1f66dc9fd575.t/zh-CN/1787022989659/transcode/image/36.jpg",
+            "printed_page": 31,
+            "file_page": 36,
+            "sha256": "e97bfe03f0693f3997b25a962a0a4248d386018a299ff0ca374befdf854e29c1"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "道德与法治",
+            "edition": "统编版道德与法治（按2022年版课标修订）",
+            "volume": "五年级上册",
+            "registered_topics": 21,
+            "observation_only": 0,
+            "with_page_reference": 21,
+            "with_page_anchored_practice": 20,
+            "missing_practice_topic_ids": [
+              "civics.separate-guiding-institution-and-specific-plan"
+            ]
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      }
+    },
+    "new_topics": 1,
+    "new_questions": 17,
+    "new_links": 10,
+    "cross_subject_links": 5,
+    "reused_questions": 19,
+    "question_types": {
+      "choice": 35,
+      "number": 1
+    },
+    "retained_source_scope": "语文在补充分组中使用现行人教学生用书原页。英语分记校本拓展与 NCERT 原册。数学记录 PDF 文件页和实际页脚，道德与法治采用同版国家平台原图。",
+    "verification": {
+      "release_sha256": "72b64c08596bc87d08f170d0a170678beec49bc6c9c0cff5776c5f54a9ca31fb",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 327,
+        "interrupted": 18,
+        "edges": 10,
+        "activities": 18,
+        "correct_grades": 72,
+        "incorrect_grades_with_feedback": 36,
+        "completed_corrected_retries": 18,
+        "resumed_after_restart": 18,
+        "browser_graded": 36,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 18,
+        "browser_history_resumed": 18,
+        "separate_platform_and_direct_url": 18,
+        "sole_direct_url": 0
+      },
+      "sqlite_completed": 180,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r122-qa-run-20261211-120146-399532\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 10,
+      "cross_subject_browser_checks": 5,
+      "linked_components": 1,
+      "isolated_topics": 0
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,528 个知识点，8,527 个已有同页基础和迁移题。按版本和册次计，九科仍有 384 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,529 个知识点，8,528 个已有同页基础和迁移题。按版本和册次计，九科仍有 367 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

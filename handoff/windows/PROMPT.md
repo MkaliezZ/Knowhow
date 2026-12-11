@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,528 个知识点，其中 8,527 个可从同一原页完成基础题和迁移题。余下 1 个在高中生物。按版本和册次核对，九科还有 384 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,529 个知识点，其中 8,528 个可从同一原页完成基础题和迁移题。余下 1 个在高中生物。按版本和册次核对，九科还有 367 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+语文、英语、数学、道德与法治增加 18 个选练入口。语文练标点、读图、观察写话、按顺序讲故事和整本书交流。英语在校本拓展中选用人教学生用书原页，练习读舞台提示、目击见闻和诗歌意象。印度 NCERT 六年级原册另有一项故事阅读。数学从原表区分等额本金与逐期利息，从原式区分拍频和载频。道德与法治用五年级上册活动园区分参加教育活动的人数、完成任务的人数和读写水平。新增 1 个知识点、17 道诊断题和 10 条图谱关系，其中 5 条跨学科。复用 19 道已有题。补齐已登记的 17 处册次题组缺口。 [低年级语文教材原页](../../content/textbooks/chinese-first-stage-standard-original-page.md#一至二年级补充练习) · [英语拓展与同版教材](../../content/standards/english.md) · [数学还款与拍频（1）](../../content/textbooks/math-publisher-web-selections.md) · [数学还款与拍频（2）](../../content/textbooks/math-senior-historical-and-extension.md) · [五年级道德与法治](../../content/textbooks/civics-grade5.md)
 
 语文、数学、生物、地理增加 14 个选练入口。小学语文从现行教材原页练拼音、词义、续写、留言、问答和协作记录。高三数学用固定弦的波腹与频率练习识别谐波。生物按臭氧评估原页，分开读取地表红外和太阳紫外的证据。地理用野外教师读本练习照片定位、采样许可与产地记录。新增 0 个知识点、10 道诊断题和 7 条图谱关系，其中 4 条跨学科。复用 18 道已有题。补齐已登记的 14 处册次题组缺口。 [小学语文原页选练](../../content/textbooks/chinese-first-stage-standard-original-page.md#一至二年级教材原页选练) · [数学原页与建模](../../content/textbooks/math-publisher-web-selections.md) · [数学原页与建模](../../content/textbooks/math-senior-historical-and-extension.md) · [生物环境资料](../../content/standards/biology.md) · [地理野外记录](../../content/textbooks/geography-senior-fieldwork-investigation.md)
 

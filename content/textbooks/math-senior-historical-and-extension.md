@@ -206,3 +206,7 @@
 | [剑桥课程第12页](https://undergroundmathematics.org/introducing-calculus/average-speed/download/average-speed.pdf#page=12) | 用同一对分段速率比较等路程和等用时的平均方法。 |
 | [NIST 原件 PDF 第340页](https://www.itl.nist.gov/div898/handbook/toolaids/pff/eda.pdf#page=340) | 用自由度区分标准 t 分布的均值与有限方差存在条件。 |
 | [NIST 原件 PDF 第347页](https://www.itl.nist.gov/div898/handbook/toolaids/pff/eda.pdf#page=347) | 根据标准正态变量的平方和确定自由度，用表中的标准差还原方差。 |
+
+## 比较两个近频纯音的拍频和载频
+
+加州大学戴维斯分校《Physics 7C · General Physics》第 8.6 节同时给出频率差与算术平均值。由这两个量，学生可以分开判断响度每秒增强几次以及听到的音高接近哪个频率。页脚为 8.6.3，同页的和差化积推导也解释了慢包络的正、负峰都对应一次响度增强。[原书 PDF 第 138 页](https://downloads.libretexts.org/api/v1/download/phys-1991/pdf#page=138)

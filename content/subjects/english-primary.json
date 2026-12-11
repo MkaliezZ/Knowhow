@@ -125658,6 +125658,21 @@
             "english.fable-infer-lesson-from-action-and-result.z-pe6-p036-basic",
             "english.fable-infer-lesson-from-action-and-result.z-pe6-p036-transfer"
           ]
+        },
+        {
+          "name": "印度 NCERT 六年级英语补充教材",
+          "volume": "Poorvi · Grade 6",
+          "unit": "Unit 1 Fables and Folk Tales",
+          "chapter": "Poorvi第14页 · 狐狸的称赞、乌鸦的动作与结果",
+          "grade": 6,
+          "band": "小学",
+          "location": "印刷第 14 页（PDF 第 14 页）。第3、4节诗写乌鸦因自负开口、嘴里的食物落下，狐狸点出奉承和骄傲。紧接着的逐节问题让学生核对开口的原因、失去的东西和结尾的领悟。",
+          "reference": "https://ncert.nic.in/textbook/pdf/fepr101.pdf#page=14",
+          "reader": "https://ncert.nic.in/textbook/pdf/fepr101.pdf#page=1",
+          "diagnostic_questions": [
+            "english.fable-infer-lesson-from-action-and-result.r122-ncert-poorvi-unit1-14-basic",
+            "english.fable-infer-lesson-from-action-and-result.q4"
+          ]
         }
       ]
     },
@@ -485987,6 +486002,22 @@
       "textbook_only": true,
       "hint": "菜单分别列出沙拉名称与可选的调味汁。",
       "feedback": "chicken salad 确定了所选菜品，四种可选调味汁并未指定其中哪一种。"
+    },
+    {
+      "id": "english.fable-infer-lesson-from-action-and-result.r122-ncert-poorvi-unit1-14-basic",
+      "topic": "english.fable-infer-lesson-from-action-and-result",
+      "prompt": "在《The Raven and the Fox》第3、4节里，狐狸看中了乌鸦嘴里的食物。哪项把乌鸦的行动、直接结果和结尾的提醒连在一起？",
+      "hint": "留意是谁开口、什么东西掉下，以及狐狸随后谈到什么。",
+      "feedback": "乌鸦得意地开口，食物随即落下；狐狸的话点出了轻信奉承和骄傲的后果。",
+      "type": "choice",
+      "transfer": false,
+      "options": [
+        "The Raven kept quiet and ate the food, so silence always wins.",
+        "The Fox dropped the food when it tried to sing, so friends should share.",
+        "Pleased by praise, the Raven opened its beak and lost the food. Praise can make someone act unwisely."
+      ],
+      "correct": 2,
+      "textbook_only": true
     }
   ]
 }

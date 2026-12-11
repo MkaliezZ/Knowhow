@@ -1171,3 +1171,16 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 四下第 3、12、26、29、57 页可按工作地点与职业问答、才能介绍、正在进行的动作和展台物品选练。五下第 23、59 页分别据活动记录报告志愿经历、选图讲述问题的经过。七页各配两道原创题，教材链接精确到同版整册 PDF 的文件页。 [四年级下册](../textbooks/english-primary-fltrp-grade4-lower.md) · [五年级下册](../textbooks/english-primary-fltrp-grade5-lower.md)
 
 基础类与实用类校本选练补入9个课标原页入口，18道题均沿用原题，定义听辨沿用两段已发布录音。基础类另有2个知识点采用 BBC Learning English 有明确页码的外部教学讲义，复用4道原题；另有5个校本选练分别采用国内英语学生用书原页，基础类现有14/17个、实用类2/9个知识点具备同页题组；高一至高三可选，原建议年级、旧单元和默认题池保留。[基础类与实用类原页选练](../textbooks/english-senior-school-elective-foundation-and-practical-standard-practice.md)
+
+## 高中英语校本拓展选读与六年级寓言
+
+高中在“Knowhow 高中英语校本选修”的“拓展类”选练。三项采用高一必修三，一项采用高二选择性必修三，本类别还有10个已登记知识点待配。
+
+- 裁缝店里的称呼、表情和态度。店员表面称呼亨利为绅士，舞台提示却写他压着怒气；店主看见钞票后的言行可与前文相对照。 [印刷第56页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/63.jpg)
+- 用舞台提示标出一句话的演法。写新场景的活动要求把人物感受变化写入台词和舞台提示，提示具体说明演员做什么或怎么说；复核提示的清晰性和用途。 [印刷第57页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/64.jpg)
+- 叙述者看见的事和他对来信的推想。同页第一人称亲述付钱和找零，推想姐夫看过信；并保留船长对姓氏的迟疑，不能把几种线索都写成亲见事实。 [印刷第90页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/97.jpg)
+- 用两组意象比较英语短诗的读法。本页先提示读者关注意象、情绪、语调，再提供三首诗；其中一首用不能飞的鸟和冰雪下贫瘠的田野写梦想破灭后的处境。 [印刷第56页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/63.jpg)
+
+印度 NCERT 六年级英语补充教材使用《Poorvi》2026–27重印本的第一单元原页。
+
+- 狐狸的称赞、乌鸦的动作与结果。第3、4节诗写乌鸦因自负开口、嘴里的食物落下，狐狸点出奉承和骄傲。紧接着的逐节问题让学生核对开口的原因、失去的东西和结尾的领悟。 [印刷第14页](https://ncert.nic.in/textbook/pdf/fepr101.pdf#page=14)

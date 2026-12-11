@@ -28,3 +28,20 @@
 | 阅读与鉴赏 | [二年级上册第47页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/52.jpg) | 用列举的颜色核对词义 |
 | 实用性阅读与交流 | [二年级上册第79页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/84.jpg) | 认清留言人与读者 |
 | 文学阅读与创意表达 | [二年级上册第93页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/98.jpg) | 沿屏幕里的新情节续写 |
+
+## 一至二年级补充练习
+
+本组覆盖原登记中剩余的十项。一、二年级各按对应册次选练。听指令、讲故事和朗读题可以用来判断纸面理解，课堂上另听学生独立完成实际表现。
+
+| 学习内容 | 教材原页 | 练习任务 |
+| --- | --- | --- |
+| 文学阅读与创意表达 | [一年级上册第16页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/21.jpg) | 从鹅、水和动作想象画面 |
+| 表达与交流 | [一年级上册第17页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/22.jpg) | 从指令找地点和后续动作 |
+| 阅读与鉴赏 | [一年级上册第99页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/104.jpg) | 在表示时间的词后安排停顿 |
+| 实用性阅读与交流 | [一年级下册第89页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/94.jpg) | 从最后一次通知核对行动 |
+| 阅读与鉴赏 | [一年级下册第92页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/97.jpg) | 把动作图与课文中的词对上 |
+| 表达与交流 | [二年级上册第36页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/41.jpg) | 给一句话里的两个小意思加逗号 |
+| 表达与交流 | [二年级上册第44页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/49.jpg) | 用一句话写石景中可见的细节 |
+| 阅读与鉴赏 | [二年级上册第97页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/102.jpg) | 默读时找出角色受到称赞的反应 |
+| 整本书阅读 | [二年级下册第80页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/85.jpg) | 和读过同一本书的同学交流一个片段 |
+| 表达与交流 | [二年级下册第102页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/107.jpg) | 顺着起因、经过和结果讲故事 |

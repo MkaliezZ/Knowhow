@@ -110045,6 +110045,21 @@
             "math.elective-separate-equal-principal-payments-from-interest-on-the-remaining-balance.q1",
             "math.elective-separate-equal-principal-payments-from-interest-on-the-remaining-balance.q3"
           ]
+        },
+        {
+          "name": "科罗拉多州立大学推广部公开教案 · 选修拓展",
+          "volume": "Long Term Loan Repayment Methods",
+          "band": "高中",
+          "grade": 12,
+          "unit": "Table 2 · Equal principal plan",
+          "chapter": "PDF 文件第 2 页（原件无印刷页码） · 按期初余额计算等额本金账单",
+          "location": "PDF 文件第 2 页（原件无印刷页码） · Table 2 · Equal principal plan。",
+          "reference": "https://archives.mountainscholar.org/digital/api/collection/p17393coll94/id/5187/download#page=2",
+          "reader": "https://extension.colostate.edu/resource/long-term-loan-repayment-methods/",
+          "diagnostic_questions": [
+            "math.elective-separate-equal-principal-payments-from-interest-on-the-remaining-balance.q1",
+            "math.elective-separate-equal-principal-payments-from-interest-on-the-remaining-balance.q3"
+          ]
         }
       ]
     },
@@ -110609,6 +110624,21 @@
           "diagnostic_questions": [
             "math.elective-separate-the-beat-rate-from-the-average-frequency-when-superposing-close-pure-tones.artmath-tuning-basic",
             "math.elective-separate-the-beat-rate-from-the-average-frequency-when-superposing-close-pure-tones.artmath-tuning-transfer"
+          ]
+        },
+        {
+          "name": "加州大学戴维斯分校开放物理教材 · 选修拓展",
+          "volume": "Physics 7C · General Physics",
+          "band": "高中",
+          "grade": 12,
+          "unit": "8.6 Beats · Beat Wave Equation",
+          "chapter": "PDF 文件第 138 页（原书页脚 8.6.3） · 从两纯音的差与平均值区分拍频和载频",
+          "location": "PDF 文件第 138 页（原书页脚 8.6.3） · 8.6 Beats · Equations 8.6.4–8.6.5。",
+          "reference": "https://downloads.libretexts.org/api/v1/download/phys-1991/pdf#page=138",
+          "reader": "https://phys.libretexts.org/Courses/University_of_California_Davis/UCD%3A_Physics_7C_-_General_Physics/8%3A_Waves/8.6%3A_Beats",
+          "diagnostic_questions": [
+            "math.elective-separate-the-beat-rate-from-the-average-frequency-when-superposing-close-pure-tones.q2",
+            "math.elective-separate-the-beat-rate-from-the-average-frequency-when-superposing-close-pure-tones.q3"
           ]
         }
       ]
@@ -156564,6 +156594,18 @@
       "unlocks": "math.elective-identify-standing-string-modes-from-nodes-and-frequencies",
       "strength": "helpful",
       "reason": "先能分辨空间快照中的波形与定点记录中的时间变化，再把弦上波腹数对应的谐波序号与频谱中的频率配对。"
+    },
+    {
+      "prerequisite": "math.distinguish-simple-interest-from-maturity-value-with-consistent-time-units",
+      "unlocks": "math.elective-separate-equal-principal-payments-from-interest-on-the-remaining-balance",
+      "strength": "helpful",
+      "reason": "先会用同一计息周期的本金与利率求出利息，再把每期起始余额作为本金，比较等额还本表中的利息与总付款。"
+    },
+    {
+      "prerequisite": "science.sound-loudness-amplitude",
+      "unlocks": "math.elective-separate-the-beat-rate-from-the-average-frequency-when-superposing-close-pure-tones",
+      "strength": "helpful",
+      "reason": "先能从振幅大小判断声音强弱，再根据两纯音叠加的振幅包络，辨认正峰与负峰都对应响度增强。"
     }
   ],
   "questions": [

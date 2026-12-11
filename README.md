@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,564 个知识点和发展目标，以及 133,309 道诊断题。34,720 条关系包含 29,243 条学科内关系和 5,477 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,528 个在库知识点中，8,527 个已有同页基础题和迁移题。其余八门普通学科另有 948 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,565 个知识点和发展目标，以及 133,326 道诊断题。34,730 条关系包含 29,248 条学科内关系和 5,482 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,529 个在库知识点中，8,528 个已有同页基础题和迁移题。其余八门普通学科另有 948 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+语文、英语、数学、道德与法治增加 18 个选练入口。语文练标点、读图、观察写话、按顺序讲故事和整本书交流。英语在校本拓展中选用人教学生用书原页，练习读舞台提示、目击见闻和诗歌意象。印度 NCERT 六年级原册另有一项故事阅读。数学从原表区分等额本金与逐期利息，从原式区分拍频和载频。道德与法治用五年级上册活动园区分参加教育活动的人数、完成任务的人数和读写水平。新增 1 个知识点、17 道诊断题和 10 条图谱关系，其中 5 条跨学科。复用 19 道已有题。补齐已登记的 17 处册次题组缺口。 [低年级语文教材原页](content/textbooks/chinese-first-stage-standard-original-page.md#一至二年级补充练习) · [英语拓展与同版教材](content/standards/english.md) · [数学还款与拍频（1）](content/textbooks/math-publisher-web-selections.md) · [数学还款与拍频（2）](content/textbooks/math-senior-historical-and-extension.md) · [五年级道德与法治](content/textbooks/civics-grade5.md)
 
 语文、数学、生物、地理增加 14 个选练入口。小学语文从现行教材原页练拼音、词义、续写、留言、问答和协作记录。高三数学用固定弦的波腹与频率练习识别谐波。生物按臭氧评估原页，分开读取地表红外和太阳紫外的证据。地理用野外教师读本练习照片定位、采样许可与产地记录。新增 0 个知识点、10 道诊断题和 7 条图谱关系，其中 4 条跨学科。复用 18 道已有题。补齐已登记的 14 处册次题组缺口。 [小学语文原页选练](content/textbooks/chinese-first-stage-standard-original-page.md#一至二年级教材原页选练) · [数学原页与建模](content/textbooks/math-publisher-web-selections.md) · [数学原页与建模](content/textbooks/math-senior-historical-and-extension.md) · [生物环境资料](content/standards/biology.md) · [地理野外记录](content/textbooks/geography-senior-fieldwork-investigation.md)
 

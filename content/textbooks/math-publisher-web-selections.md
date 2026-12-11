@@ -17,4 +17,4 @@ Math Is Fun是本资料的教育出版方。OpenStax是莱斯大学的开放教�
 
 高三选修拓展新增一个原教案HTML栏目选练，复用两道现有诊断题。[Long Term Loan Repayment Methods 的 Introduction 与 Table 2](https://extension.colostate.edu/resource/long-term-loan-repayment-methods/#Introduction)发表于2012年3月、复核于2025年8月。表中固定还本金与按未偿余额计算的利息分列；第一题用给定的小额课堂模型核算本金加利息，第二题辨认还本额固定为何不保证总支付额固定。题目数字是课堂模型，未当作原表数据。
 
-本栏目没有印刷页或PDF文件页，按出版机构的原HTML定位。它为已登记的同卷教案增加一个明确题对，严格分页覆盖仍是0/1，数学原有34处严格册次缺口保持不变；原“分期偿还长期贷款”入口及其六道默认题全部保留。这里只练给定条件下的算术和表格解读，不提供贷款选择或理财建议。
+原教案的表 2 列出八期的本金、利息和余额。文件第 2 页同时给出等额本金算法，能用同一笔账说明每期本金固定而总付款递减。原件未印页码。原网页和“分期偿还长期贷款”栏目继续可选。[2012 年 3 月修订本，PDF 第 2 页](https://archives.mountainscholar.org/digital/api/collection/p17393coll94/id/5187/download#page=2)
