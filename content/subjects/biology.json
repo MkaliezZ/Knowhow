@@ -22961,6 +22961,21 @@
             "biology.ecology-greenhouse-warming-versus-ozone-ultraviolet-mechanisms.q1",
             "biology.ecology-greenhouse-warming-versus-ozone-ultraviolet-mechanisms.q3"
           ]
+        },
+        {
+          "name": "世界气象组织与美国NOAA臭氧评估公众读本",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "第17问 · 第55页 · 给温室效应和臭氧防护选对应的观测证据",
+          "location": "印刷第 55 页（PDF 第 60 页）。图 Q17-1 的图注说明温室气体吸收地表释放的红外辐射。右下正文同时写出臭氧吸收太阳紫外辐射和地表红外辐射。",
+          "reference": "https://csl.noaa.gov/assessments/ozone/2022/downloads/twentyquestions.pdf#page=60",
+          "reader": "https://csl.noaa.gov/assessments/ozone/2022/downloads/twentyquestions.pdf",
+          "diagnostic_questions": [
+            "biology.ecology-greenhouse-warming-versus-ozone-ultraviolet-mechanisms.q1",
+            "biology.ecology-greenhouse-warming-versus-ozone-ultraviolet-mechanisms.q4"
+          ]
         }
       ]
     },
@@ -38028,6 +38043,12 @@
       "unlocks": "biology.regulation-photoperiod-night-interruption-and-flowering",
       "strength": "helpful",
       "reason": "先按品种资料认清连续暗期阈值及不同反应类型，再阅读另有直接资料的夜间中断题，避免把长夜反应当成全部植物通则；本页本身不提供中断结果。"
+    },
+    {
+      "prerequisite": "geography.greenhouse-longwave-energy-imbalance-and-multi-year-evidence",
+      "unlocks": "biology.ecology-greenhouse-warming-versus-ozone-ultraviolet-mechanisms",
+      "reason": "先根据地表发出的长波判断热量收支，再分辨温室效应应核对红外交换、臭氧防护作用应核对紫外或臭氧观测。",
+      "strength": "helpful"
     }
   ],
   "questions": [

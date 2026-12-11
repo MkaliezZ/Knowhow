@@ -112648,6 +112648,21 @@
             "math.elective-identify-standing-string-modes-from-nodes-and-frequencies.q1",
             "math.elective-identify-standing-string-modes-from-nodes-and-frequencies.q2"
           ]
+        },
+        {
+          "name": "莱斯大学 OpenStax 开放教材 · 选修拓展",
+          "volume": "University Physics Volume 1",
+          "band": "高中",
+          "grade": 12,
+          "unit": "16.6 Standing Waves and Resonance",
+          "chapter": "第16.6节 · 第786页 · 用波腹数与两组频谱峰辨认固定弦的谐波",
+          "location": "印刷第 786 页（PDF 文件第 798 页） · 用波腹数与两组频谱峰辨认固定弦的谐波。",
+          "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/university-physics-volume-1_-_WEB.pdf#page=798",
+          "reader": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance",
+          "diagnostic_questions": [
+            "math.elective-identify-standing-string-modes-from-nodes-and-frequencies.q1",
+            "math.elective-identify-standing-string-modes-from-nodes-and-frequencies.q2"
+          ]
         }
       ]
     },
@@ -156543,6 +156558,12 @@
       "unlocks": "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom",
       "strength": "helpful",
       "reason": "先区分标准差与方差的度量单位，再从分布表给定的标准差平方得到方差，并核对统计量存在的自由度条件。"
+    },
+    {
+      "prerequisite": "physics.compare-spatial-wave-snapshots-and-single-point-time-series-with-their-own-scales",
+      "unlocks": "math.elective-identify-standing-string-modes-from-nodes-and-frequencies",
+      "strength": "helpful",
+      "reason": "先能分辨空间快照中的波形与定点记录中的时间变化，再把弦上波腹数对应的谐波序号与频谱中的频率配对。"
     }
   ],
   "questions": [

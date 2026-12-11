@@ -1064,6 +1064,21 @@
             "chinese.context-clue.pep2u-p47-source-basic",
             "chinese.context-clue.z-stage-03"
           ]
+        },
+        {
+          "name": "Knowhow 义教语文课标补充",
+          "volume": "一至二年级",
+          "grade": 2,
+          "band": "小学",
+          "unit": "阅读与鉴赏",
+          "chapter": "阅读与鉴赏 · 二年级上册第47页 · 用列举的颜色核对词义",
+          "location": "统编语文二年级上册印刷第47页，国家平台第52图。正文先列四种葡萄颜色，随后用目标词概括。页边学习提示明确要求联系上文读懂这个词。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/52.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2ce8f153-7bff-4c97-b6db-9aac414fea19&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.context-clue.r121-stage1-p47-context-clue",
+            "chinese.context-clue.z-stage-03"
+          ]
         }
       ]
     },
@@ -7233,6 +7248,22 @@
       "feedback": "铃响以后门开、参观者进来，都是过去发生的动作，用一般过去时保持时间一致。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "chinese.context-clue.r121-stage1-p47-context-clue",
+      "topic": "chinese.context-clue",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "读《葡萄沟》第47页。哪一条线索最能帮助你弄懂“五光十色”在这里的意思？",
+      "options": [
+        "葡萄挂在绿叶下面。",
+        "前面逐样说出葡萄的几种颜色。",
+        "那里五月有杏子。"
+      ],
+      "correct": 1,
+      "hint": "看看这个词前面紧接着列了什么。",
+      "feedback": "前面的列举提供了具体颜色，用它可以判断这个词说的是颜色很多。"
     }
   ]
 }

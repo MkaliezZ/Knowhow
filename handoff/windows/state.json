@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "same_edition_english_math_chemistry_and_history_sources",
+  "latest_verified_batch": "first_stage_chinese_reading_and_science_original_pages",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -69980,8 +69980,308 @@
       }
     }
   },
+  "first_stage_chinese_reading_and_science_original_pages": {
+    "baseline_commit": "29b26a12654bab9cf133e7f17c998827dc5d3d3b",
+    "previous": {
+      "topics": 24564,
+      "diagnostic_questions": 133299,
+      "links": 34713,
+      "cross_subject_links": 5473
+    },
+    "current": {
+      "topics": 24564,
+      "diagnostic_questions": 133309,
+      "links": 34720,
+      "cross_subject_links": 5477
+    },
+    "activities": 14,
+    "scope": "小学语文原页选练、数学原页与建模、生物环境资料、地理野外记录。",
+    "priority_nine": {
+      "topics": 8528,
+      "paired": 8527,
+      "diagnostic_questions": 99083
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 14,
+    "strict_book_gaps_before": 1906,
+    "strict_book_gaps_after": 1892,
+    "closures_by_subject": {
+      "语文": 10,
+      "生物": 1,
+      "数学": 1,
+      "地理": 2
+    },
+    "volume_coverage": {
+      "priority_nine": 384,
+      "other_eight": 1508
+    },
+    "sources": {
+      "chinese": {
+        "proof": {
+          "freeze": "8fdb6098e6347db76d0324a0907f6d1b0ab0d2160a4efe78cf87725575abcbdb",
+          "append": "255397dd6248afd312c2fa4f4c82cac6f9d930a6f4f7079fe7a8adb0188915ac",
+          "verified": "7f5e16ad633512451bbe589b218864d7f24f7606592daef2a790c9b07ea205a6",
+          "activities": 10,
+          "new_questions": 10,
+          "reused_questions": 10,
+          "closed_existing_book_gaps": 10
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/52.jpg",
+            "printed_page": 47,
+            "file_page": 52,
+            "sha256": "4577783a7ff8b8a80ac5b613d408d934a993b99f6d707ce63a9034eb72bf876f"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/98.jpg",
+            "printed_page": 93,
+            "file_page": 98,
+            "sha256": "f067d15d5cac18e40dded0ada9692cd5c9f6ebbddc4945c92c9a90cc691fd6f9"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/86.jpg",
+            "printed_page": 81,
+            "file_page": 86,
+            "sha256": "58d485d9c443b1ec4eb7bf0245346977af7ee1fd16db2d58f0108bc7fb1417e8"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/37.jpg",
+            "printed_page": 32,
+            "file_page": 37,
+            "sha256": "832107c2e7ad2dcfa39ae4b48b57be913dded005e9f6cd0feddd383cceb78516"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c73b348-e8b6-47d6-84b0-6dbacbe28268.t/zh-CN/1787022982266/transcode/image/52.jpg",
+            "printed_page": 47,
+            "file_page": 52,
+            "sha256": "0d9080d8d02993c12d5673142c164c8a3ef83781f6a1cf50ec36928c1339bd5d"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/18.jpg",
+            "printed_page": 13,
+            "file_page": 18,
+            "sha256": "f3d9950c4322c66075fd3dd481968847da71a28a8862f496e1e224dccefcef90"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2ce8f153-7bff-4c97-b6db-9aac414fea19.t/zh-CN/1787022982823/transcode/image/84.jpg",
+            "printed_page": 79,
+            "file_page": 84,
+            "sha256": "38cebe8735880bde991707e5bf8cebd8297e1dfcd8796be2c17c716b2cfdd9de"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/72.jpg",
+            "printed_page": 67,
+            "file_page": 72,
+            "sha256": "5380a1b57649a9cc4be12d6eff28e943ba281404b72fc11d6f9e501558d18773"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/114.jpg",
+            "printed_page": 109,
+            "file_page": 114,
+            "sha256": "716c2f599277a5e7e200651903b3420b5f63f19c3018949a4cfd2a46fe58dee8"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/107.jpg",
+            "printed_page": 102,
+            "file_page": 107,
+            "sha256": "6cd108b7f1df278c57f699891f7b75bf5bb858cda9068dd933d0186929eea75f"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "语文",
+            "edition": "Knowhow 义教语文课标补充",
+            "volume": "一至二年级",
+            "registered_topics": 25,
+            "observation_only": 0,
+            "with_page_reference": 15,
+            "with_page_anchored_practice": 15,
+            "missing_practice_topic_ids": [
+              "chinese.comma-separate-two-small-thoughts",
+              "chinese.listen-what-where-action",
+              "chinese.observed-detail-in-one-sentence",
+              "chinese.picture-and-words-check",
+              "chinese.read-aloud-pause-meaning",
+              "chinese.retell-short-story-event-chain",
+              "chinese.sign-word-action",
+              "chinese.silent-read-locate-detail",
+              "chinese.verse-imagine-specific-scene",
+              "chinese.whole-book-introduce-one-part"
+            ]
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 2
+      },
+      "math": {
+        "proof": {
+          "freeze": "89d89c8b23ad0b3e5783438e391e430b0cdfec0a10ffdfc2cbf1dc34dc9b784e",
+          "append": "65ef2b06dbece232c8c960d2d4b39533a91338266b7cd72e47cfde9e3396e5a3",
+          "verified": "e1ac7371d9f948a964c68a56336f1ba5e28e5bc05b827e7659f3c3b9f04125cf",
+          "activities": 1,
+          "new_questions": 0,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://assets.openstax.org/oscms-prodcms/media/documents/university-physics-volume-1_-_WEB.pdf#page=798",
+            "printed_page": 786,
+            "file_page": 798,
+            "sha256": "93652b69c43197d10dc83438b813b5f7515e61e7ea4336da8636ff902cb4aba8"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "莱斯大学 OpenStax 开放教材 · 选修拓展",
+            "volume": "University Physics Volume 1",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "41f57ebb3d52df062fa4df969acc40dd26073a04b8fc28f670e4b4663ea39284",
+          "append": "07bf2ec948bed2990222e5f96ae55cdeef9198ddad70b6d149d163b80f57be55",
+          "verified": "9eb5b4b9f9fc8cc55b22f66d85246912b98a6f67be18764312975b34c5e86a88",
+          "activities": 1,
+          "new_questions": 0,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://csl.noaa.gov/assessments/ozone/2022/downloads/twentyquestions.pdf#page=60",
+            "printed_page": 55,
+            "file_page": 60,
+            "sha256": "56cbbfba8839018aa3719707ed86fdf7eda22f78a17effefe9ab627fe74b086f"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "世界气象组织与美国NOAA臭氧评估公众读本",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 1
+      },
+      "geography": {
+        "proof": {
+          "freeze": "eb80c297a5ef1bf386c1d4313217c5d87f841e1df74751fcdf0682aee4084993",
+          "append": "b8d012f97fc2fb62b046ff687979fdd419f2317012aa547fb3d7107405bf98ff",
+          "verified": "a432ceb7f98d41f768fe681d3e8b308128f4606444096555abc1c493e03f68de",
+          "activities": 2,
+          "new_questions": 0,
+          "reused_questions": 4,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://geology.teacherfriendlyguide.org/downloads/sc/tfggsc_11_fieldwork.pdf#page=13",
+            "printed_page": 353,
+            "file_page": 13,
+            "sha256": "15acbcfc5d1a9ed9f2beb1d93d0c060cf41115108459db0daa5a11b440a97814"
+          },
+          {
+            "url": "https://geology.teacherfriendlyguide.org/downloads/sc/tfggsc_11_fieldwork.pdf#page=14",
+            "printed_page": 354,
+            "file_page": 14,
+            "sha256": "15acbcfc5d1a9ed9f2beb1d93d0c060cf41115108459db0daa5a11b440a97814"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "美国古生物研究所（选修配套地学野外教学指导）",
+            "volume": "The Teacher-Friendly Guide to the Earth Science：Documentation and Specimen Collection",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 2,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 0
+      }
+    },
+    "new_topics": 0,
+    "new_questions": 10,
+    "new_links": 7,
+    "cross_subject_links": 4,
+    "reused_questions": 18,
+    "question_types": {
+      "choice": 27,
+      "number": 1
+    },
+    "retained_source_scope": "语文在第一学段课标补充分组内使用在架学生用书原页。数学、生物、地理引用发布方原件并区分印刷页和 PDF 文件页。",
+    "verification": {
+      "release_sha256": "0d76476b206d3ae0f1eb437ea4ccf0b048d8a0e9846bd21b524fc9fdf270151d",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 251,
+        "interrupted": 14,
+        "edges": 7,
+        "activities": 14,
+        "correct_grades": 56,
+        "incorrect_grades_with_feedback": 28,
+        "completed_corrected_retries": 14,
+        "resumed_after_restart": 14,
+        "browser_graded": 28,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 14,
+        "browser_history_resumed": 14,
+        "separate_platform_and_direct_url": 14,
+        "sole_direct_url": 0
+      },
+      "sqlite_completed": 116,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r121-qa-run-20261211-113805-105266\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 7,
+      "cross_subject_browser_checks": 4,
+      "linked_components": 1,
+      "isolated_topics": 0
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,528 个知识点，8,527 个已有同页基础和迁移题。按版本和册次计，九科仍有 398 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,528 个知识点，8,527 个已有同页基础和迁移题。按版本和册次计，九科仍有 384 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

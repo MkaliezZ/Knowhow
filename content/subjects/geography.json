@@ -30638,6 +30638,21 @@
             "geography.field-station-id-map-position-photo-and-field-book-link.fieldbook-station-basic",
             "geography.field-station-id-map-position-photo-and-field-book-link.fieldbook-station-transfer"
           ]
+        },
+        {
+          "name": "美国古生物研究所（选修配套地学野外教学指导）",
+          "volume": "The Teacher-Friendly Guide to the Earth Science：Documentation and Specimen Collection",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "Documentation and Specimen Collection · 第353页 · 用站号、地图和朝向找回照片",
+          "location": "印刷第 353 页（PDF 第 13 页）。原页要求把拍摄位置和方向记在地图上，用比例参照显示大小，并把照片标注与现场笔记、草图相互对应。",
+          "reference": "https://geology.teacherfriendlyguide.org/downloads/sc/tfggsc_11_fieldwork.pdf#page=13",
+          "reader": "https://geology.teacherfriendlyguide.org/index.php/fieldwork-gen-sc/fieldwork-documentation-gen",
+          "diagnostic_questions": [
+            "geography.field-station-id-map-position-photo-and-field-book-link.fieldbook-station-basic",
+            "geography.field-station-id-map-position-photo-and-field-book-link.fieldbook-station-transfer"
+          ]
         }
       ]
     },
@@ -31359,6 +31374,21 @@
           "diagnostic_questions": [
             "geography.field-materials-sampling-permission-coding-and-origin-trace.fieldbook-origin-basic",
             "geography.field-materials-sampling-permission-coding-and-origin-trace.fieldbook-origin-transfer"
+          ]
+        },
+        {
+          "name": "美国古生物研究所（选修配套地学野外教学指导）",
+          "volume": "The Teacher-Friendly Guide to the Earth Science：Documentation and Specimen Collection",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "Documentation and Specimen Collection · 第354页 · 依据许可及编号核对样品出处",
+          "location": "印刷第 354 页（PDF 第 14 页）。原页先要求确认采集许可，再用对应编号关联标本与地图位置；地上散落的岩块可能有多个来源。",
+          "reference": "https://geology.teacherfriendlyguide.org/downloads/sc/tfggsc_11_fieldwork.pdf#page=14",
+          "reader": "https://geology.teacherfriendlyguide.org/index.php/fieldwork-gen-sc/fieldwork-documentation-gen",
+          "diagnostic_questions": [
+            "geography.field-materials-sampling-permission-coding-and-origin-trace.q1",
+            "geography.field-materials-sampling-permission-coding-and-origin-trace.q4"
           ]
         }
       ]
@@ -45923,6 +45953,12 @@
       "unlocks": "geography.remote-sensing-spatial-spectral-temporal-resolution-tradeoffs",
       "strength": "helpful",
       "reason": "把科学课按预期变化选择刻度的做法用于遥感。先比较地物边缘的尺度与原生像元，再判断影像能否分出细节。"
+    },
+    {
+      "prerequisite": "geography.field-station-id-map-position-photo-and-field-book-link",
+      "unlocks": "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers",
+      "reason": "从站号、地图位置和镜头朝向找回同一视图，才能比较两组草图中的远近与坡面宽窄，并说明视点造成的差异。",
+      "strength": "helpful"
     }
   ],
   "questions": [
