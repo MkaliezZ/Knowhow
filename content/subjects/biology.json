@@ -11803,6 +11803,21 @@
             "biology.conservation-priority-endemism-threat-distinction.r74-bnu7p13-basic",
             "biology.conservation-priority-endemism-threat-distinction.q3"
           ]
+        },
+        {
+          "name": "世界自然保护联盟红色名录教育材料",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 8,
+          "band": "初中",
+          "unit": "机构配套案例",
+          "chapter": "Guidelines for Appropriate Uses of IUCN Red List Data v4 · Using the Categories and Criteria · 第4页 · 分开读分布范围、当地记录与风险等级",
+          "location": "印刷第 4 页（PDF 第 4 页）· 全球和局地状态可不同；评估尺度有限；风险不是保护优先次序的唯一因素；分布图显示已知范围但内部可存在和缺席；评估反映支撑数据采集时点。",
+          "reference": "https://nc.iucnredlist.org/redlist/content/attachment_files/Guidelines_for_Appropriate_Uses_of_IUCN_Red_List_Data_ver_4.pdf#page=4",
+          "reader": "https://nc.iucnredlist.org/redlist/content/attachment_files/Guidelines_for_Appropriate_Uses_of_IUCN_Red_List_Data_ver_4.pdf",
+          "diagnostic_questions": [
+            "biology.conservation-priority-endemism-threat-distinction.q2",
+            "biology.conservation-priority-endemism-threat-distinction.r117-iucn-data-scope-transfer"
+          ]
         }
       ]
     },
@@ -22718,6 +22733,21 @@
           "reference": "https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=85",
           "diagnostic_questions": [
             "biology.ecology-threshold-recovery-path-and-persistent-shift.q1",
+            "biology.ecology-threshold-recovery-path-and-persistent-shift.q3"
+          ]
+        },
+        {
+          "name": "生态研究者署名论文的大学开放存档",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "Catastrophic regime shifts in ecosystems · curves and hysteresis · 第650页 · 读恢复曲线，辨认往返阈值",
+          "location": "印刷第 650 页（PDF 第 4 页）· 同页景观模型与文字明确：恢复到原外部条件未必返回原状态，往返跨越的阈值不同；相同条件下状态与先前经历有关。",
+          "reference": "https://sciences.ucf.edu/biology/d4lab/wp-content/uploads/sites/23/2024/08/Scheffer-Carpenter-2003.pdf#page=4",
+          "reader": "https://sciences.ucf.edu/biology/d4lab/wp-content/uploads/sites/23/2024/08/Scheffer-Carpenter-2003.pdf",
+          "diagnostic_questions": [
+            "biology.ecology-threshold-recovery-path-and-persistent-shift.q2",
             "biology.ecology-threshold-recovery-path-and-persistent-shift.q3"
           ]
         }
@@ -81637,6 +81667,22 @@
       "hint": "分别把9和12与各自的11小时阈值比较，再检查C有没有由夜长决定的条件。",
       "feedback": "9<11，12>11，因此A与B满足条件的记录不同。日中性不表示总会开花；给定资料没有说明C的其他开花条件，不能仅由夜长作出肯定或否定判断。",
       "textbook_only": true
+    },
+    {
+      "id": "biology.conservation-priority-endemism-threat-distinction.r117-iucn-data-scope-transfer",
+      "topic": "biology.conservation-priority-endemism-threat-distinction",
+      "prompt": "课堂资料卡列出三份记录：甲是某鸟已知全球分布范围图；乙是在同一校园、按相同观察条件记录的出现次数；丙是注明评估年份和全球尺度的红色名录风险等级。哪种解释与各份资料的范围相符？",
+      "hint": "先区分分布在哪里、在一个地点见到多少次，以及在什么尺度评估风险。",
+      "feedback": "分布图说明已知范围，单点次数只支持该地点与条件下的记录，风险等级须连同评估尺度和年份读取。三种证据不能互相替代；分布图内也并非每一地点都有该鸟。",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "options": [
+        "甲说明已知分布范围，乙说明该校园的观察记录，丙说明指定尺度与年份的风险评估",
+        "甲覆盖的每一地点都有该鸟，因此不需要乙的现场记录",
+        "乙的校园出现次数较少，就能替代丙的全球风险评估"
+      ],
+      "correct": 0
     }
   ]
 }

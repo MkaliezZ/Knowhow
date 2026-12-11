@@ -29623,6 +29623,21 @@
             "geography.remote-sensing-spatial-spectral-temporal-resolution-tradeoffs.q1",
             "geography.remote-sensing-spatial-spectral-temporal-resolution-tradeoffs.q3"
           ]
+        },
+        {
+          "name": "欧洲哥白尼计划（专题原始资料）",
+          "volume": "Sentinel-2 mission",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "Sentinel-2 · 手册第51页 · 从波段、像元和重访判断影像用途",
+          "location": "印刷第 51 页（PDF 第 51 页）。2015 年手册第 51 页定义重访与地面像元并在图 18 标出 B4、B8 的波长和原生 10 米像元。基础题核三种信息，迁移题用题给同一区域的 20 米原生像元推理重采样后的可辨细节。",
+          "reference": "https://sentinels.copernicus.eu/documents/247904/685211/Sentinel-2_User_Handbook.pdf/8869acdf-fd84-43ec-ae8c-3e80a436a16c?t=1438278087000#page=51",
+          "diagnostic_questions": [
+            "geography.remote-sensing-spatial-spectral-temporal-resolution-tradeoffs.r117-esa-p51-basic",
+            "geography.remote-sensing-spatial-spectral-temporal-resolution-tradeoffs.q3"
+          ],
+          "reader": "https://sentiwiki.copernicus.eu/web/s2-mission"
         }
       ]
     },
@@ -29706,6 +29721,21 @@
             "geography.image-interpretation-tone-shape-texture-and-spatial-context.zhmap-s3-p104-basic",
             "geography.image-interpretation-tone-shape-texture-and-spatial-context.zhmap-s3-p104-transfer"
           ]
+        },
+        {
+          "name": "美国国家航空航天局（专题原始资料）",
+          "volume": "How to Interpret a Satellite Image",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "NASA 影像指南 · 结合纹理、边界和邻近地物检验判读",
+          "location": "原文第 2、3 项用图案与纹理、颜色组合和邻近地物分辨候选。配题对照地物所在位置、重复图样及遮挡，给出需要补证的判断。",
+          "reference": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-satellite-image/#hds-sidebar-nav-2",
+          "diagnostic_questions": [
+            "geography.image-interpretation-tone-shape-texture-and-spatial-context.q2",
+            "geography.image-interpretation-tone-shape-texture-and-spatial-context.q3"
+          ],
+          "reader": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-satellite-image/"
         }
       ]
     },
@@ -29759,6 +29789,21 @@
             "geography.multispectral-composites-and-red-near-infrared-evidence.q1",
             "geography.multispectral-composites-and-red-near-infrared-evidence.q3"
           ]
+        },
+        {
+          "name": "美国国家航空航天局（专题原始资料）",
+          "volume": "How to Interpret a False-Color Satellite Image",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "NASA 假彩色指南 · 从红光和近红外核对显示颜色",
+          "location": "原文说明显示通道可分配给近红外，并用波段组合解释植被和水体的色调。题组用原创反射值表在相同观测条件下识别较可能的植被像元。",
+          "reference": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/#hds-sidebar-nav-5",
+          "diagnostic_questions": [
+            "geography.multispectral-composites-and-red-near-infrared-evidence.q1",
+            "geography.multispectral-composites-and-red-near-infrared-evidence.q3"
+          ],
+          "reader": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/"
         }
       ]
     },
@@ -29808,6 +29853,20 @@
           "location": "印刷第 119 页 · 先看教材的舟曲两期影像如何对照。图莱里湖盆的日期、颜色与水面边界须另读 NASA 两期图像。",
           "reference": "https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=124",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q1",
+            "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q3"
+          ]
+        },
+        {
+          "name": "美国国家航空航天局（专题原始资料）",
+          "volume": "Tulare Lake Grows",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "NASA 图莱里湖 · 按两个拍摄日核对积水范围",
+          "location": "原载两期影像以同一湖盆为参照，2023 年 2 月 1 日为 Landsat 9，4 月 30 日为 Landsat 8，假彩色图中深蓝为水。题组先对齐日期和区域，再写出积水变化及所需补证。",
+          "reference": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/",
           "diagnostic_questions": [
             "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q1",
             "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q3"
@@ -45814,6 +45873,12 @@
       "unlocks": "geography.explain-raised-field-and-water-channel-functions-in-lowlands",
       "strength": "helpful",
       "reason": "把科学课沿连通路径追踪雨水去向的方法用于解释垛田间水道，区分提供排水通道与抬高种植地面的作用。"
+    },
+    {
+      "prerequisite": "science.scale-resolution-can-observe-change",
+      "unlocks": "geography.remote-sensing-spatial-spectral-temporal-resolution-tradeoffs",
+      "strength": "helpful",
+      "reason": "把科学课按预期变化选择刻度的做法用于遥感。先比较地物边缘的尺度与原生像元，再判断影像能否分出细节。"
     }
   ],
   "questions": [
@@ -111883,6 +111948,22 @@
       "correct": 0,
       "hint": "两张卡对种植地面说法相同，差别在水能否沿通道排出。",
       "feedback": "抬高种植地面与保持排水通道是两项不同条件。乙与教材说明的两类作用更相符；但实际排水能力还受水位、来水等影响。题目只评价虚构记录，不提供挖沟、筑田或防灾施工建议。"
+    },
+    {
+      "id": "geography.remote-sensing-spatial-spectral-temporal-resolution-tradeoffs.r117-esa-p51-basic",
+      "topic": "geography.remote-sensing-spatial-spectral-temporal-resolution-tradeoffs",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "某小组查 ESA 手册第 51 页，想用红光和近红外比较同一片植被。按该页图 18 和重访说明，哪项记录正确？",
+      "options": [
+        "选 B4 与 B8，原生像元都为 10 米，手册的双星配置重访为 5 天。",
+        "选 B2 与 B3，因为 490 和 560 是不同的像元尺寸，双星配置每天重访。",
+        "选 B4 与 B8。665 和 842 是重访间隔，10 米是近红外的波长。"
+      ],
+      "correct": 0,
+      "hint": "先区分图中的波长和原生像元尺寸，再到正文找重访间隔。",
+      "feedback": "B4 的中心波长约 665 纳米，B8 约 842 纳米。二者在该手册图中均为 10 米原生像元。5 天是手册给出的双星配置重访间隔。"
     }
   ]
 }

@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,527 个知识点，其中 8,526 个可从同一原页完成基础题和迁移题。余下 1 个在高中生物。按版本和册次核对，九科还有 436 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,527 个知识点，其中 8,526 个可从同一原页完成基础题和迁移题。余下 1 个在高中生物。按版本和册次核对，九科还有 424 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、地理、生物增加 15 个选练入口。高中英语配上八处基础类课标练习和一组实用听辨。地理用卫星手册判读波段与像元，并用 NASA 影像比较同一湖盆的积水。生物练习区分生态恢复阈值、局地稀少和受威胁风险。新增 0 个知识点、2 道诊断题和 1 条图谱关系，其中 1 条跨学科。复用 28 道已有题。补齐已登记的 12 处册次题组缺口。 [英语基础与实用类](../../content/textbooks/english-senior-school-elective-foundation-and-practical-standard-practice.md) · [地理卫星影像](../../content/textbooks/geography-senior-observation-and-map-reading.md#卫星传感器与同一区域的两期影像) · [生物生态资料](../../content/textbooks/biology-conservation-monitoring-page-practice.md)
 
 英语、历史、思想政治增加 13 个选练入口。高中英语提高类配齐九处原页练习。历史练习从字号检索追到人物出处，以及区分批阅、发抄和办理。思想政治练习区分价格信号与供货调整，并比较两种劳动生产率口径。新增 2 个知识点、8 道诊断题和 5 条图谱关系，其中 2 条跨学科。复用 18 道已有题。补齐已登记的 9 处册次题组缺口。 [英语提高类](../../content/textbooks/english-senior-school-elective-advanced-standard-practice.md) · [历史资料查考](../../content/textbooks/history-historical-methods-in-original-texts.md#传记资料库与清代文书查考) · [思想政治教材](../../content/textbooks/politics-senior-pep.md)
 

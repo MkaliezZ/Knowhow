@@ -25,3 +25,9 @@
 本批只关闭既有机构资料集合中的4处册次缺口，生物严格册次待配从113处降至109处；国内正课待配数不因这四项改变。同科把初二富营养化机制接到高二溶氧时空比较；跨科沿用原有地理坡度到生物土地退化的连接；科学覆盖/径流已有可达路径，不另加重复边。
 
 纸面答题不证明学生完成现场观察或环境治理。真实调查仍需学校另收记录范围、日期、位置、指标和长期复查证据；不从照片颜色或一次示范推定全年生态状态。
+
+## 用恢复曲线和红色名录辨认证据范围
+
+高二选读 Scheffer 与 Carpenter 的生态系统综述。先从图 2(c) 找到两个阈值，再读下一页 Box 2 的稳定性景观图。当外部条件回到先前的水平，模型中的系统可能仍处在另一个状态。基础题考察暂时滞后和持续变化两种解释，迁移题要求在外部条件相同时比较有不同扰动历史的记录。图展示模型，实际水体的恢复过程还需要连续观测。[图 2(c)，印刷第 649 页](https://sciences.ucf.edu/biology/d4lab/wp-content/uploads/sites/23/2024/08/Scheffer-Carpenter-2003.pdf#page=3) · [Box 2，印刷第 650 页](https://sciences.ucf.edu/biology/d4lab/wp-content/uploads/sites/23/2024/08/Scheffer-Carpenter-2003.pdf#page=4)
+
+初二选读 IUCN《红色名录数据使用指南》第 4.0 版。第 6 至 10 条解释了记录范围和评估尺度。分布图标明已知范围，其中各点的出现情况可能不同。迁移题给出三份课堂资料，学生要分别指出哪份能回答“在哪里有分布”“在这个校园看到几次”“全球风险如何评估”，并写清记录条件和评估年份。[指南第 4 页](https://nc.iucnredlist.org/redlist/content/attachment_files/Guidelines_for_Appropriate_Uses_of_IUCN_Red_List_Data_ver_4.pdf#page=4)

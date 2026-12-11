@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "english_elective_reading_history_archives_and_economic_data",
+  "latest_verified_batch": "english_foundation_geography_imagery_and_ecology_evidence",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -68608,8 +68608,339 @@
       "isolated_topics": 0
     }
   },
+  "english_foundation_geography_imagery_and_ecology_evidence": {
+    "baseline_commit": "408f3f7b5dd15640a37f615eb70d971ea4323989",
+    "previous": {
+      "topics": 24563,
+      "diagnostic_questions": 133281,
+      "links": 34698,
+      "cross_subject_links": 5464
+    },
+    "current": {
+      "topics": 24563,
+      "diagnostic_questions": 133283,
+      "links": 34699,
+      "cross_subject_links": 5465
+    },
+    "activities": 15,
+    "scope": "高中英语基础类和实用类选修、卫星遥感与两期洪水图像判读、高中生态恢复和初中物种受威胁等级判断。",
+    "priority_nine": {
+      "topics": 8527,
+      "paired": 8526,
+      "diagnostic_questions": 99057
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 12,
+    "strict_book_gaps_before": 1944,
+    "strict_book_gaps_after": 1932,
+    "closures_by_subject": {
+      "英语": 9,
+      "生物": 2,
+      "地理": 1
+    },
+    "volume_coverage": {
+      "priority_nine": 424,
+      "other_eight": 1508
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "67508ed390d287b8d69a481e1e880ab4603c574d413eb85a3ff4a64dd884f17c",
+          "append": "aae7ea2dc25f05e48a8137727e4fd6fa97a29db0f9669000e443b98b53f57551",
+          "verified": "99d1af43834d13f1d10ffac4f87207e9fe4a9b9b0cd0ddd720a5b66004e06092",
+          "activities": 9,
+          "new_questions": 0,
+          "reused_questions": 18,
+          "closed_existing_book_gaps": 9
+        },
+        "printed_originals": [
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=26",
+            "printed_page": 23,
+            "file_page": 26,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=36",
+            "printed_page": 33,
+            "file_page": 36,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=19",
+            "printed_page": 16,
+            "file_page": 19,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=40",
+            "printed_page": 37,
+            "file_page": 40,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=21",
+            "printed_page": 18,
+            "file_page": 21,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=35",
+            "printed_page": 32,
+            "file_page": 35,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=35",
+            "printed_page": 32,
+            "file_page": 35,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=35",
+            "printed_page": 32,
+            "file_page": 35,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=36",
+            "printed_page": 33,
+            "file_page": 36,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "基础类",
+            "registered_topics": 17,
+            "observation_only": 0,
+            "with_page_reference": 8,
+            "with_page_anchored_practice": 8,
+            "missing_practice_topic_ids": [
+              "english.advice-letter-respond-to-real-constraint-and-set-review",
+              "english.digraph-sh-ch-th",
+              "english.link-final-consonant-to-next-vowel",
+              "english.past-perfect-comparison-time",
+              "english.question-tag-auxiliary-polarity-and-reference",
+              "english.restrictive-relative-identification",
+              "english.sentence-pattern-identify-object-complement-and-obligatory-place",
+              "english.short-vowel-decoding",
+              "english.silent-e-vowel-pattern"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "实用类",
+            "registered_topics": 9,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": [
+              "english.career-application-match-requirements-and-transferable-evidence",
+              "english.journey-map-and-timetable-check-net-route-and-local-time",
+              "english.online-safety-read-sharing-permission-and-minimize-fields",
+              "english.science-text-compare-rival-explanations-by-different-predictions",
+              "english.technical-replication-note-distinguish-settings-and-observed-output",
+              "english.travel-genre-link-brochure-promise-to-itinerary-conditions",
+              "english.visitor-service-plan-accessible-substitute-and-confirm-booking",
+              "english.workplace-change-log-trace-version-owner-and-acknowledgment"
+            ]
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      },
+      "geography": {
+        "proof": {
+          "freeze": "bc6d9091a270aaced38db45385bf985b2bef19230dcca95d5880f72f96df6b59",
+          "append": "7ca24aeae6240b305df03fda61ce358bf5b662ee1686f4b8c7d159403eccc5fb",
+          "verified": "c63298acc5a998ffcd78ca80ffe3c21320fc5d595dd027052f7555ee898fce13",
+          "activities": 4,
+          "new_questions": 1,
+          "reused_questions": 7,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://sentinels.copernicus.eu/documents/247904/685211/Sentinel-2_User_Handbook.pdf/8869acdf-fd84-43ec-ae8c-3e80a436a16c?t=1438278087000#page=51",
+            "printed_page": 51,
+            "file_page": 51,
+            "sha256": "a57ed7fa07c768e0b86538e43a4b35547d806fff09dfa70be6d5cbea614c6c99"
+          }
+        ],
+        "original_web_sections": [
+          {
+            "url": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-satellite-image/#hds-sidebar-nav-2",
+            "sha256": "563533ca6295977fab27248946df8f11a0878990e163f1217fcf31b9848e234f"
+          },
+          {
+            "url": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/#hds-sidebar-nav-5",
+            "sha256": "0aabc5c3de45d0c2a424daba301b5f2655d9a8afdc85145c3062174cbeba9ecf"
+          },
+          {
+            "url": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/",
+            "sha256": "451b5e0d5d7acba24208990423e16849474c1f8358731c60a09ea8cc8773f35a"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "欧洲哥白尼计划（专题原始资料）",
+            "volume": "Sentinel-2 mission",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "美国国家航空航天局（专题原始资料）",
+            "volume": "How to Interpret a False-Color Satellite Image",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.multispectral-composites-and-red-near-infrared-evidence"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "美国国家航空航天局（专题原始资料）",
+            "volume": "How to Interpret a Satellite Image",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.image-interpretation-tone-shape-texture-and-spatial-context"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "美国国家航空航天局（专题原始资料）",
+            "volume": "Tulare Lake Grows",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.tulare-lake-landsat-date-match-and-flood-interpretation"
+            ]
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "1669a7635896e3d7347502bc03292f4f49a8e286b3854702c83ba86890c5f011",
+          "append": "568908d5a13ba1271a0348e5115789c79423c052350ae8724b7ab9c2c5422eb6",
+          "verified": "aa453cfc3422976ba6e541a15a3dc5c443f5a84e3a49c1a46379355955a0348b",
+          "activities": 2,
+          "new_questions": 1,
+          "reused_questions": 3,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://sciences.ucf.edu/biology/d4lab/wp-content/uploads/sites/23/2024/08/Scheffer-Carpenter-2003.pdf#page=4",
+            "printed_page": 650,
+            "file_page": 4,
+            "sha256": "da4c323c516b4a87d34ba412336fa63b76589b255471cc25b2c01defd5138ada"
+          },
+          {
+            "url": "https://nc.iucnredlist.org/redlist/content/attachment_files/Guidelines_for_Appropriate_Uses_of_IUCN_Red_List_Data_ver_4.pdf#page=4",
+            "printed_page": 4,
+            "file_page": 4,
+            "sha256": "45f5d1b9470d6f0e1fd15162db581eecb00713267718d6c25350529732d333a5"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "世界自然保护联盟红色名录教育材料",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "生态研究者署名论文的大学开放存档",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      }
+    },
+    "new_topics": 0,
+    "new_questions": 2,
+    "new_links": 1,
+    "cross_subject_links": 1,
+    "reused_questions": 28,
+    "question_types": {
+      "choice": 30
+    },
+    "retained_source_scope": "英语依据正式课标原件并使用已有原创录音。地理采用 ESA 完整手册印刷第 51 页及三处 NASA 原网页，网页入口按原章节登记。生物采用大学机构档案中的作者论文和 IUCN 正式指南原页。",
+    "verification": {
+      "release_sha256": "ed3a3424a1d70b0261c9244bcc8332b6c5d7baf8d18c99e42d4227c2de84215d",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 255,
+        "interrupted": 15,
+        "edges": 1,
+        "activities": 15,
+        "correct_grades": 60,
+        "incorrect_grades_with_feedback": 30,
+        "completed_corrected_retries": 15,
+        "resumed_after_restart": 15,
+        "browser_graded": 30,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 15,
+        "browser_history_resumed": 15,
+        "separate_platform_and_direct_url": 14,
+        "sole_direct_url": 1
+      },
+      "sqlite_completed": 100,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r117-qa-run-20261211-095325-631215\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 1,
+      "cross_subject_browser_checks": 1,
+      "linked_components": 1,
+      "isolated_topics": 0
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,527 个知识点，8,526 个已有同页基础和迁移题。按版本和册次计，九科仍有 436 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,527 个知识点，8,526 个已有同页基础和迁移题。按版本和册次计，九科仍有 424 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

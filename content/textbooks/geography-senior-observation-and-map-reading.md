@@ -42,3 +42,16 @@
 | 沿同一沟道断面比较先冲后淤 | 图5b给出二道沟同一沟道断面的五期测量。离线题图摘取2018和2020年的局部高程，可读出两次测量之间哪个位置净堆积。若要判定另一处坡脚堆积的来历，仍需追踪相连流路、检查物料并核对可能的弃土记录。 | [柯力玮等，2025，印刷第2771页／PDF第7页](https://www.ygxb.ac.cn/rc-pub/front/front-article/download/50119761/lowqualitypdf/Spatiotemporal%20analysis%20of%20gully%20three-dimensional%20morphological%20evolution%20in%20the%20northeast%20black%20soil%20region%20based%20on%20drone%20remote%20sensing.pdf#page=7) |
 
 两项野外研究的沟缘图例、断面位置和观测年份各按原论文读取。原文记录了切沟内的冲淤；两组断面均未直接示踪从某条微沟一直到另一处坡脚堆积带的物料。
+
+## 卫星传感器与同一区域的两期影像
+
+在高三地理按资料名选择下面的入口。先从传感器的参数判断资料用途，再结合图例、地物和实际拍摄日期说明观察结论。
+
+| 资料与位置 | 作答内容 |
+| --- | --- |
+| [ESA 手册第 51 页](https://sentinels.copernicus.eu/documents/247904/685211/Sentinel-2_User_Handbook.pdf/8869acdf-fd84-43ec-ae8c-3e80a436a16c?t=1438278087000#page=51) | 2015 年手册第 51 页定义重访与地面像元并在图 18 标出 B4、B8 的波长和原生 10 米像元。基础题核三种信息，迁移题用题给同一区域的 20 米原生像元推理重采样后的可辨细节。 |
+| [NASA 影像判读](https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-satellite-image/#hds-sidebar-nav-2) | 原文第 2、3 项用图案与纹理、颜色组合和邻近地物分辨候选。配题对照地物所在位置、重复图样及遮挡，给出需要补证的判断。 |
+| [NASA 假彩色判读](https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/#hds-sidebar-nav-5) | 原文说明显示通道可分配给近红外，并用波段组合解释植被和水体的色调。题组用原创反射值表在相同观测条件下识别较可能的植被像元。 |
+| [NASA 图莱里湖对照片](https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/) | 原载两期影像以同一湖盆为参照，2023 年 2 月 1 日为 Landsat 9，4 月 30 日为 Landsat 8，假彩色图中深蓝为水。题组先对齐日期和区域，再写出积水变化及所需补证。 |
+
+重访说明采用 2015 年手册的双星设计口径。前三项读数与最后一项的日期对照，分别用于判断仪器能够记录的范围和图像能够支持的结论。
