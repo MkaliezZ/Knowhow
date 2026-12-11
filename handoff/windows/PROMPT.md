@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,486 个知识点，其中 8,484 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 469 个缺口。其余八门普通学科有 962 个在库点待配，其中艺术有 343 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,489 个知识点，其中 8,487 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 468 个缺口。其余八门普通学科有 962 个在库点待配，其中艺术有 343 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、地理和物理新增 7 项原页选练，其中有 3 个新增知识点、9 道新编诊断题和 5 条先修关系，含 1 条跨科。学生练习围绕季节回答不同问题、核对耕地数据口径，并用指示灯、磁带与周期实例解释电磁现象。另有 1 个入口沿用已收录的同一原页和原题组。本轮补齐 1 处已登记册次缺口。 [译林四上季节与运动](../../content/textbooks/english-primary-yilin-grade4-upper.md) · [湘教高中耕地图表](../../content/textbooks/geography-senior-hunan-resource-security.md) · [人教九年级磁生电](../../content/textbooks/physics-junior-pep-nine-2013.md)
 
 数学、化学和历史新增 8 项原页选练，其中有 5 个新增知识点、12 道新编诊断题和 8 条先修关系，含 2 条跨科。学生练习更新统计量、从金属材料表核对参照和用途，并用写作指南复核引注与反证。本轮补齐 1 处已登记册次缺口。 [八下数学统计](../../content/textbooks/math-junior-pep-eight-lower.md) · [九下化学金属材料](../../content/textbooks/chemistry-junior-pep-nine-lower.md) · [历史写作与史料引注](../../content/textbooks/history-historical-methods-in-original-texts.md)
 

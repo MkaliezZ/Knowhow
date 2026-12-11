@@ -1641,7 +1641,7 @@ const YILIN_PRIMARY_GRADE4_UPPER: EnglishTextbookVolume = EnglishTextbookVolume 
         ("Project 1 My weekly plan", (40, 41, 2)),
         ("Unit 5 Different toys, same fun", (42, 49, 8)),
         ("Unit 6 Weather", (50, 57, 12)),
-        ("Unit 7 Seasons", (58, 65, 8)),
+        ("Unit 7 Seasons", (58, 65, 10)),
         ("Unit 8 What we wear", (66, 73, 10)),
         ("Project 2 A puppet show", (74, 75, 2)),
         ("Learning tips", (76, 77, 8)),
