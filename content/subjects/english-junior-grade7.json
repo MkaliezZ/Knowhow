@@ -287529,6 +287529,40 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.distinguish-letter-word-phrase-and-sentence-in-a-reading-map",
+      "title": "按具体用法区分英语字母、词、短语和完整句子",
+      "subject": "英语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "Unit 2 Learning English is fun!",
+      "section": "语言技能 · 阅读分类",
+      "goal": "把英文例子放入字母、词、短语和句子的阅读分类图，并解释一个词为何也可能构成完整指令。",
+      "explanation": "分类时看例子作为整体怎样使用。m 可以是单个字母，fox 是一个词，a small fox 是名词短语，The fox runs. 是陈述句。Wait! 虽只有一个词，也能向听者发出完整指令；词数本身不能决定表达是否成句。",
+      "aliases": [
+        "字母词短语句子分类",
+        "单词构成完整指令",
+        "阅读分类导图"
+      ],
+      "source": "en-comp-2025",
+      "editions": [
+        {
+          "name": "冀教版初中英语（2024年审定）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "Unit 2 Learning English is fun!",
+          "chapter": "Unit 2 Learning English is fun! · Lesson 2 · 第18–19页 · 按用法区分字母、词、短语和完整句子",
+          "location": "印刷第 18 页（电子图第 25 页）· Lesson 2 第2项语言单位分类图；同课印刷第19页（电子图第26页）说明单词也可构成完整指令，作为迁移题的补充依据。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/25.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9a302b3a-92a7-2713-ecb0-78438c05bf28&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.distinguish-letter-word-phrase-and-sentence-in-a-reading-map.jijiao7u-p18-map-basic",
+            "english.distinguish-letter-word-phrase-and-sentence-in-a-reading-map.jijiao7u-p19-utterance-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -287555,6 +287589,12 @@
       "unlocks": "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue",
       "strength": "helpful",
       "reason": "先分清每份、购买份数和合计的数学角色，再将英语对话中的 a kilo、a bottle 及每一项数量放回对应商品，核对结账金额。"
+    },
+    {
+      "prerequisite": "english.recognize-the-ordered-letters-that-build-a-word",
+      "unlocks": "english.distinguish-letter-word-phrase-and-sentence-in-a-reading-map",
+      "strength": "helpful",
+      "reason": "先辨认字母按顺序组成词，再把整条文字作为分类对象，区别词、名词短语与完整陈述或指令。"
     }
   ],
   "questions": [
@@ -517079,6 +517119,36 @@
       "hint": "用对话中给出的计价单位和购买数量计算小计。",
       "feedback": "蛋糕含蜡烛，按 60 元计；苹果 21 元、牛奶 8 元，题给合计应为 89 元，可以请对方一起核对。",
       "transfer": true
+    },
+    {
+      "id": "english.distinguish-letter-word-phrase-and-sentence-in-a-reading-map.jijiao7u-p18-map-basic",
+      "topic": "english.distinguish-letter-word-phrase-and-sentence-in-a-reading-map",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "阅读导图有 letter、word、phrase、sentence 四个分支。本题按整张卡片在例子中的用法归类，不拆出内部字母或单词。卡片依次写 m、fox、a small fox、The fox runs.。哪条归类最恰当？",
+      "options": [
+        "m—letter；fox—word；a small fox—phrase；The fox runs.—sentence。",
+        "m—word；fox—letter；a small fox—sentence；The fox runs.—phrase。",
+        "m—letter；fox—sentence；a small fox—word；The fox runs.—phrase。"
+      ],
+      "correct": 0,
+      "hint": "区分单个字母、一个词、命名事物的词组和完整陈述。",
+      "feedback": "m 在这里作为字母，fox 作为一个词；a small fox 是名词短语；The fox runs. 给出完整陈述。按整条表达的用法分类，不以其中含有多少字母代替判断。"
+    },
+    {
+      "id": "english.distinguish-letter-word-phrase-and-sentence-in-a-reading-map.jijiao7u-p19-utterance-transfer",
+      "topic": "english.distinguish-letter-word-phrase-and-sentence-in-a-reading-map",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "卡片甲写着对准备离开的同伴说的 “Wait!”；卡片乙只写 “a quiet room”。同伴说：“一个词不可能是句子，三个词一定是句子。” 怎样更正这一说法？",
+      "options": [
+        "同伴判断正确，只需数词数。",
+        "甲虽然只有一个词，却能构成完整指令；乙在这个例子中只是名词短语，不能仅凭词数判定。",
+        "甲和乙都只能归为一个字母。"
+      ],
+      "correct": 1,
+      "hint": "考虑文字在给定情境里的作用，而不是只有多少个词。",
+      "feedback": "Wait! 可以直接发出一条完整指令；a quiet room 在题给材料中只命名一处地方，是名词短语。分类依据是这里的用法，不能只数词数，也不是说一个词在所有情境中都只能归一类。"
     }
   ]
 }

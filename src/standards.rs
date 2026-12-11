@@ -2279,7 +2279,7 @@ const JIJIAO_GRADE7_UPPER: EnglishTextbookVolume = EnglishTextbookVolume {
     reader: "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9a302b3a-92a7-2713-ecb0-78438c05bf28&catalogType=tchMaterial&subCatalog=dzjc",
     units: &[
         ("Unit 1 New school, new beginning!", (1, 14, 16)),
-        ("Unit 2 Learning English is fun!", (15, 28, 17)),
+        ("Unit 2 Learning English is fun!", (15, 28, 18)),
         ("Unit 3 All about me", (29, 42, 19)),
         ("Unit 4 My family", (43, 56, 19)),
         ("Unit 5 Animal friends", (57, 70, 19)),

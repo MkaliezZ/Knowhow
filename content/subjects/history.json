@@ -49002,6 +49002,21 @@
             "history.genealogical-inclusion-rules-and-family-migration-records.q1",
             "history.genealogical-inclusion-rules-and-family-migration-records.q3"
           ]
+        },
+        {
+          "name": "苏洵《嘉祐集》（选修原典）",
+          "volume": "天一阁藏明嘉靖刻《重刊嘉祐集》卷十三",
+          "grade": 12,
+          "band": "高中",
+          "unit": "史料研读",
+          "chapter": "谱例与苏氏族谱 · 卷十三第1叶 · 从《谱例》识别披露的世次缺口并核对迁居线索",
+          "location": "卷十三第1叶《谱例》（PDF第 1 页）可读可追溯世代及缺失的世次。第2叶《苏氏族谱》（PDF第 2 页）补充一子留眉州的分支线索。",
+          "reference": "https://upload.wikimedia.org/wikipedia/commons/2/27/Tianyige-330000-1705-0005362_%E9%87%8D%E5%88%8A%E5%98%89%E7%A5%90%E9%9B%86%E5%8D%81%E4%BA%94%E5%8D%B7_%E5%AE%8B%E8%98%87%E6%B4%B5%E6%92%B0_%E6%98%8E%E5%98%89%E9%9D%96%E5%88%BB%E6%9C%AC.pdf#page=1",
+          "reader": "https://commons.wikimedia.org/wiki/File:Tianyige-330000-1705-0005362_%E9%87%8D%E5%88%8A%E5%98%89%E7%A5%90%E9%9B%86%E5%8D%81%E4%BA%94%E5%8D%B7_%E5%AE%8B%E8%98%87%E6%B4%B5%E6%92%B0_%E6%98%8E%E5%98%89%E9%9D%96%E5%88%BB%E6%9C%AC.pdf",
+          "diagnostic_questions": [
+            "history.genealogical-inclusion-rules-and-family-migration-records.tianyige13-folio01-basic",
+            "history.genealogical-inclusion-rules-and-family-migration-records.tianyige13-folio01-transfer"
+          ]
         }
       ]
     },
@@ -66308,6 +66323,12 @@
       "unlocks": "history.song-yuan-science-books-and-evidence",
       "strength": "helpful",
       "reason": "把科普阅读中保留“可能”和证据限制的能力迁移到第77页图注，保留“复原模型”“有观点认为”，不将复原解释写成已出土原物。"
+    },
+    {
+      "prerequisite": "chinese.choose-original-and-secondary-citation",
+      "unlocks": "history.genealogical-inclusion-rules-and-family-migration-records",
+      "strength": "helpful",
+      "reason": "先用语文的来源链区分书中所述旧事、后世重刊和现代摘引，再解释族谱中的迁居资料可以证明什么，以及该查哪些独立记录。"
     }
   ],
   "questions": [
@@ -148227,6 +148248,38 @@
       "correct": 1,
       "hint": "一个平均值没有给出所有日期的编排办法。",
       "feedback": "同一平均年长并不唯一决定日期编排。要比较具体一天，还需核对纪年、年初、月份及置闰规则，并有日期对照线索。题设是虚构课堂材料，不是为两种实际历法提供换算结果。"
+    },
+    {
+      "id": "history.genealogical-inclusion-rules-and-family-migration-records.tianyige13-folio01-basic",
+      "topic": "history.genealogical-inclusion-rules-and-family-migration-records",
+      "textbook_only": true,
+      "type": "choice",
+      "transfer": false,
+      "prompt": "明嘉靖刻本卷十三第1叶《谱例》记载，苏洵追溯到一个较早世代后，中间的世次无法接续，只知道家系自述的更早来处。编一张来源卡，怎样记录这个断点？",
+      "options": [
+        "把缺失的世次列为待考，保留已知的世代和书中提到的更早来处。",
+        "以更早的来处为依据，把缺失的每一代都补成确知。",
+        "因为世代接不上，应将已可追溯的世代全部删去。"
+      ],
+      "correct": 0,
+      "hint": "先区分已经连成的谱系、仅有来处线索和未能确定的世次。",
+      "feedback": "有更早来处的线索，仍可能缺少中间各代的记载。保留空缺并标明出处，有助于读者日后核对。"
+    },
+    {
+      "id": "history.genealogical-inclusion-rules-and-family-migration-records.tianyige13-folio01-transfer",
+      "topic": "history.genealogical-inclusion-rules-and-family-migration-records",
+      "textbook_only": true,
+      "type": "choice",
+      "transfer": true,
+      "prompt": "明嘉靖刻本卷十三第1叶《谱例》记载，苏洵追溯到一个较早世代后，中间的世次无法接续，只知道家系自述的更早来处。第2叶《苏氏族谱》又记有一子留在眉州。小组想判断是否还有其他分支留下，怎样处理资料？",
+      "options": [
+        "见到一个留下的名字，就把谱中没列出的所有分支都列成迁走。",
+        "记下族谱明载的一条线索，再查与所记事件年代接近、来源独立的地方记录，其他分支暂列待查。",
+        "既然原书是明朝重刊，直接把记载的留居年份写成明朝。"
+      ],
+      "correct": 1,
+      "hint": "分别标明谱里明载的人、尚未确定的分支和现存刻本年代。",
+      "feedback": "一条留居记载可以提供可核线索。要判断其他分支，还须了解谱例和外部记录的收录范围，并分别登记所记事件与重刊时间。"
     }
   ]
 }

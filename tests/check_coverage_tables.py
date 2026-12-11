@@ -111,6 +111,10 @@ def main(executable):
     check_summary_count(science_doc, r"([\d,]+) 个知识点可从同一原页选入基础题和迁移题", science["with_page_anchored_practice"])
     check_summary_count(status_doc, r"science\.md\)收录 ([\d,]+) 个知识点", science["topics"])
     check_summary_count(status_doc, r"science\.md\)收录 [\d,]+ 个知识点和 ([\d,]+) 道诊断题", science["diagnostic_questions"])
+    history = coverage["历史"]
+    history_doc = "content/standards/history.md"
+    check_summary_count(history_doc, r"历史已登记 ([\d,]+) 个知识点", history["topics"])
+    check_summary_count(history_doc, r"覆盖七至十二年级，共有 ([\d,]+) 道诊断题", history["diagnostic_questions"])
     civics = coverage["道德与法治"]
     check_summary_count(status_doc, r"义教道德与法治全部 ([\d,]+) 个在库知识点已有同页定向题组", civics["topics"])
     check_summary_count(status_doc, r"义教道德与法治全部 ([\d,]+) 个在库知识点已有同页定向题组", civics["with_page_anchored_practice"])

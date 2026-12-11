@@ -2,7 +2,7 @@
 
 国家中小学智慧教育平台书影由河北教育出版社出版，版权页标注 ISBN 978-7-5545-8767-6、2024 年 8 月第 1 版和第 1 次印刷。书影图号为印刷页码加 7。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9a302b3a-92a7-2713-ecb0-78438c05bf28&catalogType=tchMaterial&subCatalog=dzjc) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/1.jpg) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/3.jpg) · [目录第 1 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/5.jpg) · [目录第 2 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/6.jpg) · [目录第 3 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/7.jpg)
 
-第 1–2 单元已逐页核对印刷第 1–28 页。33 个选练入口关联 21 个已有知识点和 20 项 2025 年修订课标要求，配 66 道独立编写的诊断题，其中 16 道使用同样独立编写台词的合成语音。涉及需要实际交谈、朗读和写作的活动，另列课堂观察办法。 [课标题证](../standards/english.json) · [听辨台词](../audio/AUDIO-SOURCES.md#冀教版初中英语七年级上册2024-年审定)
+第 1–2 单元已逐页核对印刷第 1–28 页。34 个选练入口关联 22 个知识点和 20 项 2025 年修订课标要求，配 68 道独立编写的诊断题，其中 16 道使用同样独立编写台词的合成语音。涉及需要实际交谈、朗读和写作的活动，另列课堂观察办法。 [课标题证](../standards/english.json) · [听辨台词](../audio/AUDIO-SOURCES.md#冀教版初中英语七年级上册2024-年审定)
 
 使用 `GET /api/practice/english-junior-jijiao-grade7-upper` 获取原页、课标、题号和课堂取证建议。按「英语」「初中」「七年级」「冀教版初中英语（2024年审定）」「七年级上册」筛选，可将栏目完整名称传给 `unit` 选练。
 
@@ -12,7 +12,7 @@
 
 第 7–8 单元对照印刷第 85–112 页，新增 39 个选练入口、9 个知识点、78 道原创题和 14 段合成听辨。题目覆盖日期更正、基数词与序数词、同一日期不同地点的天气、国家资料字段、it 的回指与情境用法，以及海域命名和海陆比例。
 
-第 1–8 单元正文共 148 个入口、68 个知识点、37 项现行课标要求、296 道原创题和 68 段听辨。
+第 1–8 单元正文共 149 个入口、69 个知识点、37 项现行课标要求、298 道原创题和 68 段听辨。
 
 总复习对照第 113–128 页，新增 32 个入口和 64 道原创题，配 18 段合成听辨。语音附录对照第 129–130 页，20 项元音、28 项辅音或辅音组合及 21 组读音拼写规律各有基础题和迁移题，配 138 段合成听辨。
 
@@ -26,7 +26,7 @@
 
 第 161 页的物主代词练习以现行常用语法为准。its 可限定名词，也用于 of its own 等结构。 [剑桥英语语法的物主代词说明](https://dictionary.cambridge.org/uk/grammar/british-grammar/pronouns-possessive-my-mine-your-yours-etc)
 
-全册已核对第 1–169 页，1,718 个入口关联 263 个知识点、41 项现行课标要求、2,711 道唯一诊断题和 225 段听辨。本批 663 个入口复用现有知识点，新增 318 道原创题，并连接语文词义核对、数学读钟和读日历、历史节日历法。
+全册已核对第 1–169 页，1,719 个入口关联 264 个知识点、41 项现行课标要求、2,713 道唯一诊断题和 225 段听辨。本批 663 个入口复用现有知识点，新增 318 道原创题，并连接语文词义核对、数学读钟和读日历、历史节日历法。
 
 专名核对时保留南非三个首都的职能区分，以及 Big Ben 首先指大钟的用法。 [南非政府的首都说明](https://www.gov.za/about-sa/south-africas-provinces) · [英国议会的名称说明](https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/towers-of-parliament/) · [本册逐词页码](english-junior-jijiao-grade7-upper-vocabulary.json)
 
@@ -203,3 +203,11 @@
 | [167](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/174.jpg) | 语法，6 个练习分项。 |
 | [168](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/175.jpg) | 语法，6 个练习分项。 |
 | [169](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/176.jpg) | 语法，4 个练习分项。 |
+
+## Lesson 2：把语言例子放入分类图
+
+新增一项独立书面选练，主依据为[第18页第2项分类图](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/25.jpg)；[第19页的单词指令例子](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/26.jpg)单列为迁移判断的补充证据。题目使用原创卡片和同伴交流情境，按整条表达在当时的用法区分字母、词、短语和完整句子，避免只凭词数判断是否成句。
+
+学生可从专册目录或通用教材筛选进入。本册目录包含该课的原题和这项新增分类活动。课标对照使用表10三级词汇知识第1项中辨认词汇单位的要求。
+
+纸面判题不代替课堂表现。课堂上可让学生给一张自制词组卡补成陈述或指令，并说明卡片的用途怎样改变；保留改写前后两张卡和同伴说明。新增先修来自“字母按顺序组成词”，帮助学生先看清词，再作语言单位分类。
