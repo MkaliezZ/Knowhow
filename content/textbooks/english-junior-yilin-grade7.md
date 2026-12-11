@@ -385,3 +385,7 @@
 | 册次 | 印刷页 | 选练内容 |
 | --- | --- | --- |
 | 七年级下册 | [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/63.jpg) | 用主语和问答辨认请准许还是请帮忙 |
+
+### 七年级下册第 62 页的现在与过去能力
+
+两道原创选择题用动物记录练习表达现在能做什么，以及小时候能做什么。学生根据时间词选用 can、could 或对应的否定形式，再和同伴说出一个自己认识的动物的例子。 [第 62 页书影](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/63.jpg)

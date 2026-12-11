@@ -123017,6 +123017,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total",
+      "title": "把相邻两角的平分角相加，检验平分线间是否为直角",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "图形与几何",
+      "section": "图形的性质 · 角的关系",
+      "source": "moe-math-2022",
+      "goal": "在两角相邻且各自取内角平分线时，证明两平分线间的小角等于原两角和的一半；据此区分邻补角与一般相邻角。",
+      "explanation": "若OC位于不大于平角的角AOB内部，OD与OE分别是角AOC和COB的内角平分线，那么角DOE为两部分半角之和，即角AOB的一半。A、O、B共线且OA与OB反向时，该角为90°；若外侧两边不组成平角，不能仍断言两平分线垂直。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第六章 几何图形初步",
+          "chapter": "6.3 角 · 第177页 · 把相邻两角的平分角相加，检验平分线间是否为直角",
+          "location": "印刷第 177 页（国家平台文件序号 184）。第177页例4、图6.3-15给出A、O、B共线，OD与OE分别平分AOC、BOC，并用两个半角的和等于180°的一半推出90°。 基础题改用124°，迁移题明确把外侧总角改成150°，据此检验原结论所需的平角条件；均为自编课堂几何数据。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/184.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total.r101-basic",
+            "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total.r101-transfer"
+          ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第六章 几何图形初步",
+          "chapter": "6.3 角",
+          "location": "印刷第 177 页（国家平台文件序号 184）。第177页例4、图6.3-15给出A、O、B共线，OD与OE分别平分AOC、BOC，并用两个半角的和等于180°的一半推出90°。 基础题改用124°，迁移题明确把外侧总角改成150°，据此检验原结论所需的平角条件；均为自编课堂几何数据。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/184.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total.r101-basic",
+            "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total.r101-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands",
+      "title": "分别跟踪两根匀速指针的位置，再取钟面的较小夹角",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "图形与几何",
+      "section": "图形的性质 · 角的关系",
+      "source": "moe-math-2022",
+      "goal": "把时针在整点后的连续转动计入当前位置，分别计算两指针从十二点方向的转角，再在相差大于180°时选取另一侧的小角。",
+      "explanation": "理想分针每分钟转6°，时针每分钟转0.5°。h时m分时，先按30h+0.5m与6m确定两根指针的方位，取相差d，再比较d与360°−d。两指针之间的夹角不是任意一根指针独自扫过的角；过整点后的时针也不固定在整点刻度。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第六章 几何图形初步",
+          "chapter": "6.3 角 · 第178页 · 分别跟踪两根匀速指针的位置，再取钟面的较小夹角",
+          "location": "印刷第 178 页（国家平台文件序号 185）。第178页习题6.3第6题先问时针1小时、分针1分钟的转角，再问3时25分两指针所成的角。该页直接要求同时跟踪两个转速不同的指针。 使用题中明确的理想、连续、匀速钟表模型；3时20分和8时10分是原创题给时刻，不冒充教材原题数字。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/185.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands.r101-basic",
+            "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands.r101-transfer"
+          ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第六章 几何图形初步",
+          "chapter": "6.3 角",
+          "location": "印刷第 178 页（国家平台文件序号 185）。第178页习题6.3第6题先问时针1小时、分针1分钟的转角，再问3时25分两指针所成的角。该页直接要求同时跟踪两个转速不同的指针。 使用题中明确的理想、连续、匀速钟表模型；3时20分和8时10分是原创题给时刻，不冒充教材原题数字。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/185.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands.r101-basic",
+            "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands.r101-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -155881,6 +155971,30 @@
       "unlocks": "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end",
       "strength": "required",
       "reason": "方差必须以剩余记录的新平均数为中心求平方和，再除以剩余条数。"
+    },
+    {
+      "prerequisite": "math.angle-bisector-both-interior-and-two-equal-angles",
+      "unlocks": "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total",
+      "strength": "required",
+      "reason": "先识别两条射线各自平分的是哪个内角，才能把平分线间的夹角写成两个半角之和。"
+    },
+    {
+      "prerequisite": "math.complement-supplement-identify-by-total-not-position",
+      "unlocks": "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total",
+      "strength": "helpful",
+      "reason": "利用相邻两角合为平角的条件，把两个半角和固定为90°；迁移题撤掉该条件后不能沿用直角结论。"
+    },
+    {
+      "prerequisite": "math.use-a-half-or-full-turn-as-a-complement-to-a-directional-rotation",
+      "unlocks": "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands",
+      "strength": "helpful",
+      "reason": "先掌握半周180°与整周360°，才能在两指针位置差大于180°时用整周的剩余部分确定较小夹角。"
+    },
+    {
+      "prerequisite": "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands",
+      "unlocks": "physics.convert-cycle-count-period-angular-speed-and-tangential-speed-consistently",
+      "strength": "helpful",
+      "reason": "钟表模型把每周所需时间分别换成每分钟转角，区分单个物体的转动与两个物体的位置差，为物理中按各自周期统一角速度单位作准备；不把两针的夹角直接当成任一针的角速度。"
     }
   ],
   "questions": [
@@ -471806,6 +471920,62 @@
       "correct": 1,
       "hint": "0也是有效的借阅数量。按四条原记录分别判断与2的大小关系。",
       "feedback": "四条记录都有效，只有8大于2。离差总和为6−2−2−2＝0，表示偏离的量抵消，不表示超过均值的记录占50%。"
+    },
+    {
+      "transfer": false,
+      "type": "choice",
+      "prompt": "A、O、B在同一直线上，OA与OB方向相反；OC位于这个平角内部。OD、OE分别平分∠AOC和∠COB。已知∠AOC＝124°，∠DOE是多少？",
+      "options": [
+        "62°",
+        "28°",
+        "90°",
+        "124°"
+      ],
+      "correct": 2,
+      "hint": "另一个相邻角为180°−124°；所求角由两个半角组成。",
+      "feedback": "∠COB＝56°，所以∠DOE＝124°÷2＋56°÷2＝62°＋28°＝90°。关键是原来两角的和为180°。",
+      "id": "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total.r101-basic",
+      "topic": "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total"
+    },
+    {
+      "transfer": true,
+      "type": "number",
+      "prompt": "新的图中∠AOB＝150°，OC在这个角内部；OD平分∠AOC，OE平分∠COB。无论OC怎样在角内移动，∠DOE等于多少度？",
+      "value": 75.0,
+      "tolerance": 0.001,
+      "unit": "°",
+      "hint": "把两个半角相加，而不是沿用邻补角图中的直角结论。",
+      "feedback": "∠DOE＝(∠AOC＋∠COB)÷2＝150°÷2＝75°。OC的移动改变两部分，却不改变它们的总和；外侧总角不是180°，不能断言垂直。",
+      "id": "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total.r101-transfer",
+      "topic": "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total"
+    },
+    {
+      "transfer": false,
+      "type": "choice",
+      "prompt": "理想钟表的时针与分针都连续匀速转动，时针12小时转一周，分针60分钟转一周。3时20分，两根指针形成的较小夹角是多少？",
+      "options": [
+        "30°",
+        "20°",
+        "10°",
+        "120°"
+      ],
+      "correct": 1,
+      "hint": "分针在120°方向；时针已从3点刻度再前进10°。",
+      "feedback": "从十二点沿顺时针计，时针在90°＋20×0.5°＝100°，分针在20×6°＝120°；较小夹角是20°，不能把时针留在90°。",
+      "id": "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands.r101-basic",
+      "topic": "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands"
+    },
+    {
+      "transfer": true,
+      "type": "number",
+      "prompt": "另一只理想钟表的两针也连续匀速转动：时针12小时转一周，分针60分钟转一周。8时10分，两根指针形成的较小夹角是多少度？",
+      "value": 175.0,
+      "tolerance": 0.001,
+      "unit": "°",
+      "hint": "先算两针从十二点方向的顺时针位置差；若超过180°，要选另一侧的角。",
+      "feedback": "时针在240°＋10×0.5°＝245°，分针在60°。直接差为185°，较小夹角是360°−185°＝175°。不能忽略时针走过的5°，也不能把185°当小角。",
+      "id": "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands.r101-transfer",
+      "topic": "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands"
     }
   ]
 }

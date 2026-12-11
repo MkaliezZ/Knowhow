@@ -7479,6 +7479,36 @@
             "english.quantifier-some-any-offer.pep8-upper-reference-grammar-06-basic",
             "english.quantifier-some-any-offer.pep8-upper-reference-grammar-06-transfer"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "unit": "Unit 4 Eat Well",
+          "location": "印刷第77页（国家平台第86图）。第77页 Section A 1b 的对话用 any 问有没有饮品，再用 any 回答茶已没有。1c 用 some 描述早餐。练习把这两个句式用到核对杯中饮品和主动招待客人的情境。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/86.jpg",
+          "band": "初中",
+          "chapter": "Listening Scripts · Unit 4 · 第77页 · 听前读稿辨认有无饮品和主动提供",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f12c902-f141-4ae2-9dcb-e2c504a7783b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.quantifier-some-any-offer.pep7l-p77-any-basic",
+            "english.quantifier-some-any-offer.q2"
+          ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "unit": "Unit 4 Eat Well",
+          "location": "印刷第77页（国家平台第86图）。第77页 Section A 1b 的对话用 any 问有没有饮品，再用 any 回答茶已没有。1c 用 some 描述早餐。练习把这两个句式用到核对杯中饮品和主动招待客人的情境。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/86.jpg",
+          "band": "初中",
+          "chapter": "Listening Scripts · Unit 4 Eat Well",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f12c902-f141-4ae2-9dcb-e2c504a7783b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.quantifier-some-any-offer.pep7l-p77-any-basic",
+            "english.quantifier-some-any-offer.q2"
+          ]
         }
       ]
     },
@@ -516834,6 +516864,21 @@
       "hint": "把到岛、出发、回家分成不同字段，检查每个比较是否有两队的记录。",
       "feedback": "到岛这一行有周五和周六，A先到。B的回家时间缺失，单凭出发时间无法比较两队返程先后。",
       "correct": 2
+    },
+    {
+      "id": "english.quantifier-some-any-offer.pep7l-p77-any-basic",
+      "topic": "english.quantifier-some-any-offer",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "Nia checks her cup and finds no juice. Complete her reply. “There isn’t ___ juice in my cup.”",
+      "correct": 1,
+      "hint": "The reply describes having zero juice.",
+      "feedback": "Use any with the negative verb when you are saying that there is no juice.",
+      "options": [
+        "many",
+        "any",
+        "a few"
+      ]
     }
   ]
 }

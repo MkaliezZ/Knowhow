@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "conservation_gazetteers_and_primary_science",
+  "latest_verified_batch": "junior_english_angles_and_plant_life_cycle",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -61548,8 +61548,731 @@
     ],
     "scope": "九上化学质量守恒、高中历史地方志、旧课标三上科学。"
   },
+  "junior_english_angles_and_plant_life_cycle": {
+    "baseline_commit": "76cba2e477c2dc96cae0a7079cbad0f740f80200",
+    "previous": {
+      "topics": 24531,
+      "questions": 133177,
+      "diagnostic_questions": 133161,
+      "diagnostic_topics": 24467,
+      "links": 34610,
+      "cross_subject_links": 5424,
+      "paired_diagnostic_topics": 23503,
+      "unpaired_diagnostic_topics": 964
+    },
+    "current": {
+      "topics": 24533,
+      "questions": 133184,
+      "diagnostic_questions": 133168,
+      "diagnostic_topics": 24469,
+      "links": 34615,
+      "cross_subject_links": 5426,
+      "paired_diagnostic_topics": 23505,
+      "unpaired_diagnostic_topics": 964
+    },
+    "delta": {
+      "topics": 2,
+      "questions": 7,
+      "diagnostic_questions": 7,
+      "diagnostic_topics": 2,
+      "links": 5,
+      "cross_subject_links": 2,
+      "paired_diagnostic_topics": 2,
+      "unpaired_diagnostic_topics": 0
+    },
+    "book_gaps_closed_by_subject": {
+      "生物": 0,
+      "英语": 2,
+      "数学": 0
+    },
+    "declared_question_text_corrections": [],
+    "verified_utc": "2026-12-11T07:58:26.022163+00:00",
+    "subjects": {
+      "biology": {
+        "activities": 5,
+        "new_topics": 0,
+        "new_questions": 0,
+        "reused_questions": 10,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "suke7l-plant-life": 5
+        }
+      },
+      "english": {
+        "activities": 2,
+        "new_topics": 0,
+        "new_questions": 3,
+        "reused_questions": 1,
+        "new_links": 0,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 2,
+        "source_groups": {
+          "yilin-seven-lower-ability": 1,
+          "pep-seven-lower-menu-quantifiers": 1
+        }
+      },
+      "math": {
+        "activities": 2,
+        "new_topics": 2,
+        "new_questions": 4,
+        "reused_questions": 0,
+        "new_links": 4,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "pep7u-angles": 2
+        }
+      }
+    },
+    "independent_activities": 9,
+    "previously_existing_activities_reexposed": 0,
+    "practice_question_ids": 18,
+    "distinct_source_pages": 9,
+    "source_files": 20,
+    "original_book_coverage": [
+      {
+        "subject": "生物",
+        "edition": "苏科版（2022课标）",
+        "volume": "七年级下册",
+        "registered_topics": 16,
+        "observation_only": 0,
+        "with_page_reference": 16,
+        "with_page_anchored_practice": 14,
+        "missing_practice_topic_ids": [
+          "biology.conservation-recovery-evidence-across-generations",
+          "biology.habitat-fragmentation-corridor-outcomes"
+        ]
+      },
+      {
+        "subject": "英语",
+        "edition": "人教版初中英语（新教材）",
+        "volume": "七年级下册",
+        "registered_topics": 48,
+        "observation_only": 0,
+        "with_page_reference": 47,
+        "with_page_anchored_practice": 47,
+        "missing_practice_topic_ids": [
+          "english.english-sports-report-distinguish-attempts-hits-and-rate"
+        ]
+      },
+      {
+        "subject": "英语",
+        "edition": "译林版初中英语（新教材）",
+        "volume": "七年级下册",
+        "registered_topics": 47,
+        "observation_only": 0,
+        "with_page_reference": 47,
+        "with_page_anchored_practice": 47,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "数学",
+        "edition": "人教版（2022课标）",
+        "volume": "七年级上册",
+        "registered_topics": 91,
+        "observation_only": 0,
+        "with_page_reference": 91,
+        "with_page_anchored_practice": 91,
+        "missing_practice_topic_ids": []
+      }
+    ],
+    "priority_nine": {
+      "topics": 8499,
+      "paired": 8497,
+      "diagnostic_questions": 98957
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1504,
+      "diagnostic_questions": 7143
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 488,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 258,
+        "unpaired_topic_volume_placements": 460
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 230,
+        "unpaired_topic_volume_placements": 1526
+      }
+    },
+    "official_html_sections": 0,
+    "strict_paged_activities": 9,
+    "sources": {
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/104.jpg": {
+        "sha256": "d02652f200e1fab1bdf1556535f06c587e18041702865cd74c9b14c2f56c26a8",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/104.jpg",
+        "sampled_bytes": 656962,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/106.jpg": {
+        "sha256": "bf5e879734f4a57ae84b251423da108412411ada11c03711f94ef0f1b36e03df",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/106.jpg",
+        "sampled_bytes": 1058750,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/110.jpg": {
+        "sha256": "5bb872092b953dc5eb897b6c34b25d80327e15a2c6cac5f7485ff1c727735c1b",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/110.jpg",
+        "sampled_bytes": 603789,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/114.jpg": {
+        "sha256": "40b9802590a1c50975e726bf5610a19197f3d4c9bc55b4a24a0a75b4ce9d9018",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/114.jpg",
+        "sampled_bytes": 620074,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/116.jpg": {
+        "sha256": "52f722e216be94e3be294f083ef6e25ee3856ff9362a58597f30332264249368",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/116.jpg",
+        "sampled_bytes": 451753,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/1.jpg": {
+        "sha256": "997b936c1ab6c1a2ad56618dbf1c572243a014c0fba6c230fa7ce342c4fdc253",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/1.jpg",
+        "sampled_bytes": 1245018,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/3.jpg": {
+        "sha256": "62ef2a09c3546ce836a1928366eff7378bc933cddd568faa4f3d18cfa86ebb6c",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/3.jpg",
+        "sampled_bytes": 272979,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/7.jpg": {
+        "sha256": "c8c44421033377f4ac34bfd2d18f9e769ab7418b1e20dbbc347f8edcf799e09f",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/7.jpg",
+        "sampled_bytes": 488673,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/63.jpg": {
+        "sha256": "2aa76a30d0a8f76e6214eca8ec07322351d80149b01f0a20518460885976fdaf",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/63.jpg",
+        "sampled_bytes": 743324,
+        "matched_ranges": 1
+      },
+      "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/86.jpg": {
+        "sha256": "18611574474b9a4f4091d3bcbf2fbe297d386c6c361e92f8c40d08e745b427bc",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/86.jpg",
+        "sampled_bytes": 637494,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/1.jpg": {
+        "sha256": "9254f4160cb9e0e1682da553914f74082df84e9c7e278a4a2993489ef7b5d739",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/1.jpg",
+        "sampled_bytes": 1211720,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/3.jpg": {
+        "sha256": "aebba3a126b173b749050aa042086d70415ea497d2dac710c16bcfa5010e129e",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/3.jpg",
+        "sampled_bytes": 411676,
+        "matched_ranges": 1
+      },
+      "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/1.jpg": {
+        "sha256": "3b705ec902e3c6db08d2750893d9e0d378ec13669fb0578e27885148d80577a2",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/1.jpg",
+        "sampled_bytes": 1204608,
+        "matched_ranges": 1
+      },
+      "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/3.jpg": {
+        "sha256": "dd987ecbbbaf75e41e6ad5d42122a3cbdbb346f4da138ca5b618d9394b819306",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/3.jpg",
+        "sampled_bytes": 223051,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/184.jpg": {
+        "sha256": "fb272c06d08e92f6c02e02b05faaaa5b6578ea55bf792e0e298aca62961ef754",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/184.jpg",
+        "sampled_bytes": 549456,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/185.jpg": {
+        "sha256": "d7fbe75882eb85925b8843fb90914c50d23e96841561a1e319cd73d8dcf20896",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/185.jpg",
+        "sampled_bytes": 640610,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/1.jpg": {
+        "sha256": "aa2df977e799efd4ab947536b61d9a217089565d17940bf2095706b7ba8e8f89",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/1.jpg",
+        "sampled_bytes": 949723,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/2.jpg": {
+        "sha256": "236022a58e42b4fc4d7a3e56ba55c344688eb9a71d092ac49cb86223d7f51b13",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/2.jpg",
+        "sampled_bytes": 305046,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/3.jpg": {
+        "sha256": "8f6cab2245690a583e0eb4c40dcfc36aa11f2155b074e865c8e5d18018e6b301",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/3.jpg",
+        "sampled_bytes": 229432,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/7.jpg": {
+        "sha256": "5a93fb26b27190cb1720e9998335e3ff15a2a8fc3d1842b89c1db24bcde4fef1",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/7.jpg",
+        "sampled_bytes": 213388,
+        "matched_ranges": 1
+      }
+    },
+    "verification": {
+      "release_sha256": "19e8c2162fed89dfaac90714d0a5a7c5e8fe74a63b92ea7a33bafb8049ab4086",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 158,
+        "interrupted": 9,
+        "edges": 5,
+        "activities": 9,
+        "correct_grades": 36,
+        "incorrect_grades_with_feedback": 18,
+        "completed_corrected_retries": 9,
+        "resumed_after_restart": 9,
+        "browser_graded": 18,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 9,
+        "browser_history_resumed": 9,
+        "separate_platform_and_direct_url": 9,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 20,
+        "completed_two_answer_sessions": 52,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 13,
+        "distinct_question_pairs": 9,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {},
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 20,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "数学",
+          "grade": 7,
+          "volumes": 3
+        },
+        {
+          "subject": "生物",
+          "grade": 7,
+          "volumes": 7
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        },
+        {
+          "subject": "英语",
+          "grade": 7,
+          "volumes": 15
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 9,
+      "official_web_sections_verified": 0,
+      "relation_scope": {
+        "topics": 24533,
+        "links": 34615,
+        "same": 29189,
+        "cross": 5426,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1145,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4960,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 530,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 947,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 594,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 800,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1536,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1033,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 286,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "science.plant-life-sequence-dated-record",
+              "unlocks": "biology.germination-embryo-sequence",
+              "strength": "helpful",
+              "reason": "先按同一观察对象的前后状态排列植物发育记录，再沿萌发连续图识别幼根、幼芽及子叶的不同去向；图中没有日期时不由图间距推算经历天数。"
+            },
+            "subjects": [
+              "科学",
+              "生物"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "math.angle-bisector-both-interior-and-two-equal-angles",
+              "unlocks": "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total",
+              "strength": "required",
+              "reason": "先识别两条射线各自平分的是哪个内角，才能把平分线间的夹角写成两个半角之和。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.complement-supplement-identify-by-total-not-position",
+              "unlocks": "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total",
+              "strength": "helpful",
+              "reason": "利用相邻两角合为平角的条件，把两个半角和固定为90°；迁移题撤掉该条件后不能沿用直角结论。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.use-a-half-or-full-turn-as-a-complement-to-a-directional-rotation",
+              "unlocks": "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands",
+              "strength": "helpful",
+              "reason": "先掌握半周180°与整周360°，才能在两指针位置差大于180°时用整周的剩余部分确定较小夹角。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands",
+              "unlocks": "physics.convert-cycle-count-period-angular-speed-and-tangential-speed-consistently",
+              "strength": "helpful",
+              "reason": "钟表模型把每周所需时间分别换成每分钟转角，区分单个物体的转动与两个物体的位置差，为物理中按各自周期统一角速度单位作准备；不把两针的夹角直接当成任一针的角速度。"
+            },
+            "subjects": [
+              "数学",
+              "物理"
+            ],
+            "cross_subject": true
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "book_scope": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 9,
+        "wrong_grade_exclusions": 99,
+        "new_questions": 7,
+        "unchanged_questions": 11
+      },
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r101-qa-run-20261210-235650-541523\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "unchanged_questions_replayed": 11,
+      "unchanged_audio_replayed": {},
+      "originals_kept": true,
+      "original_chapter_aliases": 14,
+      "compiled_question_types": {
+        "choice": 16,
+        "number": 2
+      },
+      "independent_post_exit_cleanup": {
+        "checked_at": "2026-12-10T23:59:47.902990-08:00",
+        "system_edge_count": 0,
+        "owned_r101_qa_runner_node_service_count": 0,
+        "original_cleanup_system_edge_count": 0,
+        "target_edge_profiles": 0,
+        "owned_edge_profiles": 0
+      },
+      "publisher_section_replays": {},
+      "source_classes": {
+        "printed_page_image": 9
+      },
+      "cross_subject_navigation": {
+        "passed": true,
+        "new_cross_subject_edges": 2,
+        "retained_compatibility_edges": 0,
+        "rows": [
+          {
+            "before": "science.plant-life-sequence-dated-record",
+            "after": "biology.germination-embryo-sequence",
+            "reason": "先按同一观察对象的前后状态排列植物发育记录，再沿萌发连续图识别幼根、幼芽及子叶的不同去向；图中没有日期时不由图间距推算经历天数。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true,
+            "source_group": "biology/suke7l-plant-life",
+            "suite": "biology"
+          },
+          {
+            "before": "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands",
+            "after": "physics.convert-cycle-count-period-angular-speed-and-tangential-speed-consistently",
+            "reason": "钟表模型把每周所需时间分别换成每分钟转角，区分单个物体的转动与两个物体的位置差，为物理中按各自周期统一角速度单位作准备；不把两针的夹角直接当成任一针的角速度。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true,
+            "source_group": "math/pep7u-angles",
+            "suite": "math"
+          }
+        ]
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/biology-suke-plants-conservation-and-evolution.md",
+      "content/textbooks/english-junior-pep-grade7-lower.md",
+      "content/textbooks/english-junior-yilin-grade7.md",
+      "content/textbooks/math-junior-pep-seven-upper.md"
+    ],
+    "scope": "七下英语、七上数学角度与七下生物植物生命周期。"
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,497 个知识点，8,495 个已有同页基础和迁移题。九科按版本册次仍有 462 处待配，其他八科另有 962 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,499 个知识点，8,497 个已有同页基础和迁移题。九科按版本册次仍有 460 处待配，其他八科另有 962 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

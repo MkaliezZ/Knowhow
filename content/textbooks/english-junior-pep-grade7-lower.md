@@ -179,3 +179,7 @@
 印刷第 118 页有 58 个不规则动词，第 119 页有 42 个，两页共 100 个。99 个沿用义教课标附录中已核过过去式的题，可兼练过去分词。read 的新题用录音比较原形 /riːd/ 与过去式 /red/。同一栏目中已有的题号按基础和迁移轮换。
 
 [第 118 页不规则动词表](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/127.jpg) · [第 119 页不规则动词表](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/128.jpg) · [英语课标对照](../standards/english.md)
+
+### 第 77 页的饮品有无与招待用语
+
+先读 Unit 4 的听力原稿，发现询问有无饮品和回答没有时的 any。两道选练分别检查没有某种饮品的说法，以及递茶时用 some 发出邀请。 [第 77 页书影](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/86.jpg)
