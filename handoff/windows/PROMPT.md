@@ -96,6 +96,8 @@
 
 九门优先学科登记 8,499 个知识点，其中 8,497 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 460 个缺口。其余八门普通学科有 962 个在库点待配，其中艺术有 343 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
+人教版一年级下册美术补配 6 组原页练习，覆盖剪纸、压印、观察、刮画、选材与陶片拼合。新增 1 道诊断题和 2 条先修关系，其中 1 条跨科。高中数学《矩阵与变换》第 16 页图 1.3-2 的两处定位说明统一改为关于 x 轴的反射。 [人教一年级下册美术原页练习](../../content/textbooks/arts-primary-pep-visual.md)
+
 英语、数学和生物新增 9 项原页选练，新增 2 个知识点、7 道原创诊断题与 5 条先修关系，其中 2 条跨科。译林七下练习用 can 和 could 表达不同时间的能力，人教七下练习询问饮品有无与招待用语。七上数学增加邻补角平分线证明和钟面两针夹角。七下生物补入五项植物生命周期活动。 [七下植物生命周期](../../content/textbooks/biology-suke-plants-conservation-and-evolution.md) · [译林七下情态动词](../../content/textbooks/english-junior-yilin-grade7.md) · [人教七下饮品问答](../../content/textbooks/english-junior-pep-grade7-lower.md) · [七上角平分线与钟面](../../content/textbooks/math-junior-pep-seven-upper.md)
 
 化学、历史和科学新增 13 项原页选练，新增 2 个知识点、6 道原创诊断题与 8 条先修关系，其中 3 条跨科。九上化学用反应前后的质量账本和粒子图检查守恒。高中历史练习核对地方志版年、记录检索范围。小学科学补齐人教与鄂教旧课标合编三上 8 个在库目标的同册活动。 [九上化学质量守恒](../../content/textbooks/chemistry-junior-pep-nine-upper.md) · [地方志来源与检索](../../content/textbooks/history-institutional-sources-culture-cooperation-dates.md) · [三上科学原页选练](../../content/textbooks/science-pep-hubei-grade3-upper-legacy.md)
