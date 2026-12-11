@@ -314,3 +314,13 @@ mm 的语气词和计量缩写在书中各有独立条目，练习也分别出�
 | 印刷页 | 学习任务 | 教材依据 |
 | --- | --- | --- |
 | [第94页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/103.jpg) | 在家人筹备聚会的讨论中记录附条件的同意 | 第94页第二段完整对话中，Peter提出请朋友到新家，母亲同意但要求先清洁，请Peter扫地，自己清洁浴室。Peter接受。两人没有约定聚会钟点。 |
+
+## 原页选练补充：改写结尾时保留人物目标与已知条件
+
+以国家平台本册原图印刷第89页（文件第98图）为依据：印刷第89页同页呈现入冬前的准备、冬季已有的食物与柴火、另一人物缺少这些物品，并在第2题明确要求从冬天到来处写新的结尾。 两道既有原创题全文复用，检验续写是否保留前文目标和可用线索；不把选择题通过当作已写完教材要求的故事结尾。
+
+教材筛选可从「Unit 6 · Reading Plus · 准备与行动的寓言」进入，也可独选「Unit 6 · Reading Plus · 准备与行动的寓言 · 第89页 · 改写结尾时保留人物目标与已知条件」。原栏目已有知识点和题号、默认练习题池、词表及附录保持原样。
+
+本次使用既有知识点 `english.story-ending-keep-established-character-goal-and-object`，两道既有选择题全文复用。本册严格原页配对由 108/112 变为 108/112；这是已有词表覆盖之外的正文续写活动，未关闭旧册次缺口；家务轮值、按份数缩放食谱、学习证据反思及新旧技术比较四项仍保留。
+
+[打开原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/98.jpg) · [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5700edda-c4c1-11ea-29c4-8fe2c1ca7beb&catalogType=tchMaterial&subCatalog=dzjc)

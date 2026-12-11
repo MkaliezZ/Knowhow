@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "inverse_matrices_civics_material_types_sunset_models_and_biology_evidence",
+  "latest_verified_batch": "english_invitation_fable_endings_geography_disaster_and_storage_data",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -67791,8 +67791,240 @@
       "isolated_topics": 0
     }
   },
+  "english_invitation_fable_endings_geography_disaster_and_storage_data": {
+    "baseline_commit": "12dfab302e119ab021418054cb919de43fd527f8",
+    "previous": {
+      "topics": 24554,
+      "diagnostic_questions": 133255,
+      "links": 34677,
+      "cross_subject_links": 5457
+    },
+    "current": {
+      "topics": 24557,
+      "diagnostic_questions": 133263,
+      "links": 34685,
+      "cross_subject_links": 5460
+    },
+    "activities": 6,
+    "scope": "人教英语七上邀请和八上寓言结尾、人教八上灾情图与垛田、美国能源信息署储能报告及网页。",
+    "priority_nine": {
+      "topics": 8523,
+      "paired": 8522,
+      "diagnostic_questions": 99041
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1518,
+      "diagnostic_questions": 7154
+    },
+    "strict_book_gaps_closed": 1,
+    "strict_book_gaps_before": 1954,
+    "strict_book_gaps_after": 1953,
+    "closures_by_subject": {
+      "英语": 1
+    },
+    "volume_coverage": {
+      "priority_nine": 445,
+      "other_eight": 1508
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "0537e8e83fc6c79df0420eaf9df7447ee6261553ae75ddf116c29fe75ba06bd1",
+          "append": "a55e5447ca6b5517170ac824aff9a1557e62e021f515c62c5a7bca1f91afe106",
+          "verified": "96f8da33a9dd28d6a5cef628e8d786df9a9b57146e1241ab69c54830a6d7222c",
+          "activities": 2,
+          "new_questions": 1,
+          "reused_questions": 3,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/99.jpg",
+            "printed_page": 90,
+            "file_page": 99,
+            "sha256": "b79f0903371036969dfd5b32ba98791755cbbdac3440ce82e6146c186fc645bc"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/98.jpg",
+            "printed_page": 89,
+            "file_page": 98,
+            "sha256": "b573962934a8ae28996ea1f35a80df48439bd45f0b19d04b7753dafc4a71c978"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "人教版初中英语（新教材）",
+            "volume": "七年级上册",
+            "registered_topics": 58,
+            "observation_only": 0,
+            "with_page_reference": 58,
+            "with_page_anchored_practice": 58,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版初中英语（新教材）",
+            "volume": "八年级上册",
+            "registered_topics": 112,
+            "observation_only": 0,
+            "with_page_reference": 108,
+            "with_page_anchored_practice": 108,
+            "missing_practice_topic_ids": [
+              "english.chores-rotation-match-who-when",
+              "english.graduation-reflect-on-one-skill-and-evidence",
+              "english.old-new-technology-compare-what-a-task-can-do",
+              "english.recipe-scale-each-ingredient-by-same-factor"
+            ]
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 0
+      },
+      "geography": {
+        "proof": {
+          "freeze": "bedf0a6e53a1dea398b92a6928c7fb4b278dfc092df8b793a2659b658192f061",
+          "append": "d5ac96c4c4795cd6e52b9e1bb2bdb444f1dc6b3bae5de4c9fe0b9565fff7ab4f",
+          "verified": "defa47a983ed0f002d389041311762b4fc341647151a19f1bf7cee5fdc56ee4d",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/115.jpg",
+            "printed_page": 110,
+            "file_page": 115,
+            "sha256": "aa502d6065926833ce4d134b138dd151b8394ecfafa413bde8fbd91ab4d635bd"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/121.jpg",
+            "printed_page": 116,
+            "file_page": 121,
+            "sha256": "320968a8e8563675455f2f7ff5d476f3c08ad0b641143db90e3746bd1c51e2b3"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "人教版（2022年课标修订）",
+            "volume": "八年级上册",
+            "registered_topics": 54,
+            "observation_only": 0,
+            "with_page_reference": 54,
+            "with_page_anchored_practice": 54,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 2
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "7aa2301c4b32c68c2d1180f0c109607ba5c7b463344e93b079dac67dc1dd7c4a",
+          "append": "28209ab25e7050f3ed197db5a815fe6092d261effa5db689d168e0f2e82105f0",
+          "verified": "76cc77bc55ead09d5abd985b6f9899a7c095603c3345072dba290ada99b3c0f5",
+          "activities": 2,
+          "new_questions": 3,
+          "reused_questions": 1,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/pdf/battery_storage_2021.pdf#page=21",
+            "printed_page": 16,
+            "file_page": 21,
+            "sha256": "d049228e38ddd3c39826025dfa774fd800b94a7cfa1a321473ededee730ff5a6"
+          }
+        ],
+        "original_web_sections": [
+          {
+            "url": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+            "sha256": "865d7d5d53147de482a0eb589569f814f8d9dda855c7405676a15b7388362ed5"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "化学",
+            "edition": "美国能源信息署（选修拓展）",
+            "volume": "Batteries perform many different functions on the power grid",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration"
+            ]
+          },
+          {
+            "subject": "化学",
+            "edition": "美国能源信息署（选修拓展）",
+            "volume": "Battery Storage in the United States: An Update on Market Trends（2021）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      }
+    },
+    "new_topics": 3,
+    "new_questions": 8,
+    "new_links": 8,
+    "cross_subject_links": 3,
+    "reused_questions": 4,
+    "question_types": {
+      "choice": 11,
+      "number": 1
+    },
+    "retained_source_scope": "英语和地理使用当前正式教材原图；EIA报告全文由同一原件标识下三个连续公网字节段合成并核对。2018年EIA正文按原网页单列。",
+    "verification": {
+      "release_sha256": "69a8a18c5e5b81f2501a489b3982ee31dd17e1e26f8c9c03233581b608ef197f",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 122,
+        "interrupted": 6,
+        "edges": 8,
+        "activities": 6,
+        "correct_grades": 24,
+        "incorrect_grades_with_feedback": 12,
+        "completed_corrected_retries": 6,
+        "resumed_after_restart": 6,
+        "browser_graded": 12,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 6,
+        "browser_history_resumed": 6,
+        "separate_platform_and_direct_url": 5,
+        "sole_direct_url": 1
+      },
+      "sqlite_completed": 40,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r114-qa-run-20261211-080313-765774\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 8,
+      "cross_subject_browser_checks": 3,
+      "linked_components": 1,
+      "isolated_topics": 0
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,520 个知识点，8,519 个已有同页基础和迁移题。按版本和册次计，九科仍有 446 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,523 个知识点，8,522 个已有同页基础和迁移题。按版本和册次计，九科仍有 445 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

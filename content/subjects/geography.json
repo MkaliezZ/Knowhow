@@ -37298,6 +37298,72 @@
           ]
         }
       ]
+    },
+    {
+      "id": "geography.read-disaster-loss-panels-by-indicator-unit-and-axis-scale",
+      "title": "分指标、单位和刻度读取灾情双轴与分图",
+      "subject": "地理",
+      "grade": 8,
+      "band": "初中",
+      "unit": "地理统计资料判读",
+      "section": "灾情图的比较口径",
+      "goal": "按图例将死亡人数和经济损失对应到各自纵轴，比较不同灾种分图时重新核对单位、刻度和统计时段。",
+      "explanation": "灾情图可以同时画人数与经济损失，两者的单位不同，不能用柱的纸面高度直接比较。即使两个分图表示同一种损失，仍须分别按纵轴刻度读出数值，并确认统计时期和对象可比。图示损失也不能直接当作未来灾害发生概率。",
+      "source": "moe-junior-geography-2025",
+      "aliases": [
+        "灾情双轴读数",
+        "灾种分图的刻度"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022年课标修订）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第五章 建设美丽中国 · 第一节 自然灾害与防灾减灾",
+          "chapter": "第一节 自然灾害与防灾减灾 · 第110页 · 分指标、单位和刻度读取灾情双轴与分图",
+          "location": "印刷第 110 页，国家平台第115图。图5.1上下为洪水、地震，紫色图例为因灾死亡人数（左轴，人），蓝色为直接经济损失（右轴，亿美元）；两个面板刻度不同，图注时段1990—2019年。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/115.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e916d49-8495-4606-9a97-672ba6489eb8&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "geography.read-disaster-loss-panels-by-indicator-unit-and-axis-scale.r114-basic",
+            "geography.read-disaster-loss-panels-by-indicator-unit-and-axis-scale.r114-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography.explain-raised-field-and-water-channel-functions-in-lowlands",
+      "title": "分清低地垛田的种植地面与水道作用",
+      "subject": "地理",
+      "grade": 8,
+      "band": "初中",
+      "unit": "环境与农业利用",
+      "section": "低洼地的垛田景观",
+      "goal": "结合兴化垛田的图文，把堆起的种植地面与水道的排水泄洪作用分别说明，判断仅改变其中一项能否解释整个景观。",
+      "explanation": "在教材所述低洼湿润地区，垛田景观把相对高的种植地面与水道组合起来。水道为排水、泄洪提供通道，堆起的地面用于种植；两种作用互相配合，不能把水道理解成纯粹装饰，也不能由一张景观图保证任何洪水下都不受影响。",
+      "source": "moe-junior-geography-2025",
+      "aliases": [
+        "兴化垛田的水陆分工",
+        "垛田与水道互补"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022年课标修订）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第五章 建设美丽中国 · 第一节 自然灾害与防灾减灾",
+          "chapter": "第一节 自然灾害与防灾减灾 · 第116页 · 分清低地垛田的种植地面与水道作用",
+          "location": "印刷第 116 页，国家平台第121图。思与学“江苏兴化为什么要堆垛田”及图5.7：低洼湿润、湖沼背景下开挖水道增强排水泄洪，堆泥成垛用于种植；图上水道与田块相间。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/121.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e916d49-8495-4606-9a97-672ba6489eb8&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "geography.explain-raised-field-and-water-channel-functions-in-lowlands.r114-basic",
+            "geography.explain-raised-field-and-water-channel-functions-in-lowlands.r114-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -45724,6 +45790,30 @@
       "unlocks": "geography.irrigation-efficiency-range-and-equal-effective-water",
       "strength": "helpful",
       "reason": "先辨认百分数对应的整体，才能把有效水量看作取水量的一部分，并用60÷40%与60÷80%反求同需水条件的取水量。"
+    },
+    {
+      "prerequisite": "geography.climate-graph-months",
+      "unlocks": "geography.read-disaster-loss-panels-by-indicator-unit-and-axis-scale",
+      "strength": "helpful",
+      "reason": "把气候图中按图例分别读取温度和降水的经验迁移到灾情图，再核对不同灾种分图各自的刻度与时段。"
+    },
+    {
+      "prerequisite": "math.bar-chart-axis-scale",
+      "unlocks": "geography.read-disaster-loss-panels-by-indicator-unit-and-axis-scale",
+      "strength": "helpful",
+      "reason": "用柱顶格数乘每格单位量，把灾情分图先还原成同单位数值，避免把纸面柱高直接当作损失大小。"
+    },
+    {
+      "prerequisite": "geography.southern-china-rainfall-runoff-and-flood-safe-land-use",
+      "unlocks": "geography.explain-raised-field-and-water-channel-functions-in-lowlands",
+      "strength": "helpful",
+      "reason": "先理解南方低地的排水取决于地形与通道条件，再辨认垛田种植地面和水道各自承担的作用。"
+    },
+    {
+      "prerequisite": "science.rainfall-grass-drain-vs-concrete",
+      "unlocks": "geography.explain-raised-field-and-water-channel-functions-in-lowlands",
+      "strength": "helpful",
+      "reason": "把科学课沿连通路径追踪雨水去向的方法用于解释垛田间水道，区分提供排水通道与抬高种植地面的作用。"
     }
   ],
   "questions": [
@@ -111438,6 +111528,361 @@
       "correct": 0,
       "hint": "分别数不重复的基点和表中记录的行数，再核对末行与首行。",
       "feedback": "表中有15个不同基点，第16行重复第1行的名称和坐标，使依序连接回到起点。这个资料整理结果只说明声明所列环序，不表示其他有关方同意，也不作现实边界裁判。"
+    },
+    {
+      "id": "geography.read-disaster-loss-panels-by-indicator-unit-and-axis-scale.r114-basic",
+      "topic": "geography.read-disaster-loss-panels-by-indicator-unit-and-axis-scale",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "阅读第110页图5.1（1990—2019年）。有人把同一国家紫色柱和蓝色柱的纸面高度直接相比，称“较高柱代表的灾情数值一定更大”。哪条读图记录能纠正这种比较？",
+      "options": [
+        "先按图例分开死亡人数和直接经济损失，分别读以人和亿美元为单位的纵轴；两种量不能只比柱高。",
+        "两柱属于同一国家，所以它们的纵轴单位和刻度必然相同。",
+        "图注的1990—2019年可忽略，这些柱高就是未来一年发生灾害的概率。"
+      ],
+      "correct": 0,
+      "hint": "先核对两个颜色对应的指标和纵轴单位，再看统计时段。",
+      "feedback": "紫色对应因灾死亡人数，蓝色对应直接经济损失，分别用人和亿美元计量。柱高不能把两种量变成可直接比较的同一数值，图注时段也应保留；本题不要求从原图估读具体损失。"
+    },
+    {
+      "id": "geography.read-disaster-loss-panels-by-indicator-unit-and-axis-scale.r114-transfer",
+      "topic": "geography.read-disaster-loss-panels-by-indicator-unit-and-axis-scale",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "课堂模拟：两幅图统计同一时期、相同口径的直接经济损失，均从0起。甲图每格20亿元，柱顶到第3格；乙图每格50亿元，柱顶到第2格。正确的比较记录是？",
+      "options": [
+        "甲图柱较高，因此甲的实际损失较大。",
+        "两图单位都是亿元，因此只需比较格数，甲为3亿元、乙为2亿元。",
+        "分别读刻度得甲60亿元、乙100亿元；乙图柱较矮，但实际损失较大。"
+      ],
+      "correct": 2,
+      "hint": "每格代表多少亿元，要在两幅图里分别核对。",
+      "feedback": "甲为3×20＝60亿元，乙为2×50＝100亿元。共同单位与同一时期让数值可比，但不同刻度使纸面高度不能直接比较。数据完全虚构，不是教材中任何国家的真实损失。",
+      "figure": {
+        "caption": "课堂虚构资料：同一时期、同一经济损失口径。两图均从0开始，甲每格20亿元，乙每格50亿元；不是教材真实灾情的重绘。",
+        "width": 540,
+        "height": 205,
+        "marks": [
+          {
+            "type": "line",
+            "from": [
+              60,
+              35
+            ],
+            "to": [
+              60,
+              160
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              60,
+              160
+            ],
+            "to": [
+              240,
+              160
+            ]
+          },
+          {
+            "type": "rectangle",
+            "from": [
+              125,
+              70
+            ],
+            "to": [
+              175,
+              160
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              138,
+              184
+            ],
+            "text": "甲"
+          },
+          {
+            "type": "label",
+            "at": [
+              75,
+              24
+            ],
+            "text": "直接经济损失／亿元"
+          },
+          {
+            "type": "line",
+            "from": [
+              56,
+              160
+            ],
+            "to": [
+              60,
+              160
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              25,
+              164
+            ],
+            "text": "0"
+          },
+          {
+            "type": "line",
+            "from": [
+              56,
+              130
+            ],
+            "to": [
+              60,
+              130
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              25,
+              134
+            ],
+            "text": "20"
+          },
+          {
+            "type": "line",
+            "from": [
+              56,
+              100
+            ],
+            "to": [
+              60,
+              100
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              25,
+              104
+            ],
+            "text": "40"
+          },
+          {
+            "type": "line",
+            "from": [
+              56,
+              70
+            ],
+            "to": [
+              60,
+              70
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              25,
+              74
+            ],
+            "text": "60"
+          },
+          {
+            "type": "line",
+            "from": [
+              56,
+              40
+            ],
+            "to": [
+              60,
+              40
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              25,
+              44
+            ],
+            "text": "80"
+          },
+          {
+            "type": "line",
+            "from": [
+              310,
+              35
+            ],
+            "to": [
+              310,
+              160
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              310,
+              160
+            ],
+            "to": [
+              490,
+              160
+            ]
+          },
+          {
+            "type": "rectangle",
+            "from": [
+              375,
+              100
+            ],
+            "to": [
+              425,
+              160
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              388,
+              184
+            ],
+            "text": "乙"
+          },
+          {
+            "type": "label",
+            "at": [
+              325,
+              24
+            ],
+            "text": "直接经济损失／亿元"
+          },
+          {
+            "type": "line",
+            "from": [
+              306,
+              160
+            ],
+            "to": [
+              310,
+              160
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              275,
+              164
+            ],
+            "text": "0"
+          },
+          {
+            "type": "line",
+            "from": [
+              306,
+              130
+            ],
+            "to": [
+              310,
+              130
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              275,
+              134
+            ],
+            "text": "50"
+          },
+          {
+            "type": "line",
+            "from": [
+              306,
+              100
+            ],
+            "to": [
+              310,
+              100
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              275,
+              104
+            ],
+            "text": "100"
+          },
+          {
+            "type": "line",
+            "from": [
+              306,
+              70
+            ],
+            "to": [
+              310,
+              70
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              275,
+              74
+            ],
+            "text": "150"
+          },
+          {
+            "type": "line",
+            "from": [
+              306,
+              40
+            ],
+            "to": [
+              310,
+              40
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              275,
+              44
+            ],
+            "text": "200"
+          }
+        ]
+      }
+    },
+    {
+      "id": "geography.explain-raised-field-and-water-channel-functions-in-lowlands.r114-basic",
+      "topic": "geography.explain-raised-field-and-water-channel-functions-in-lowlands",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "第116页图文介绍江苏兴化地势低洼、湖沼较多，景观中垛田与水道相间。哪条解说同时对应图中两类要素及文字所说的用途？",
+      "options": [
+        "水道只是为了让照片好看，农业利用只需要抬高种植地面。",
+        "水道增强排水、泄洪能力，堆起的垛用于种植；两者一起回应低洼环境的利用需要。",
+        "既然堆出了垛田，就能断定当地从此不会受到任何洪水影响。"
+      ],
+      "correct": 1,
+      "hint": "把“水往哪里走”与“作物种在哪里”分开说明。",
+      "feedback": "教材把开挖水道的排水、泄洪作用和堆泥成垛后的种植用途分别说明。两者共同构成景观；文字和照片都不能保证任何条件下都不受洪水影响。"
+    },
+    {
+      "id": "geography.explain-raised-field-and-water-channel-functions-in-lowlands.r114-transfer",
+      "topic": "geography.explain-raised-field-and-water-channel-functions-in-lowlands",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "课堂虚构的低地景观记录有两张卡：甲“种植地面抬高，但相连水道被杂物堵住”；乙“种植地面抬高，水道保持连通”。仅按垛田图文中的两类作用，怎样评价更有依据？",
+      "options": [
+        "乙同时保留种植地面和排水通道两类条件；甲只抬高种植地面，不能据此认定排水作用也已具备。",
+        "甲、乙都有高出的种植地面，所以水道是否连通完全不影响所述作用。",
+        "乙的水道连通，足以保证现实中任何暴雨都不会造成损失。"
+      ],
+      "correct": 0,
+      "hint": "两张卡对种植地面说法相同，差别在水能否沿通道排出。",
+      "feedback": "抬高种植地面与保持排水通道是两项不同条件。乙与教材说明的两类作用更相符；但实际排水能力还受水位、来水等影响。题目只评价虚构记录，不提供挖沟、筑田或防灾施工建议。"
     }
   ]
 }

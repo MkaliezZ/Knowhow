@@ -23616,6 +23616,21 @@
             "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.q1",
             "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.q3"
           ]
+        },
+        {
+          "name": "美国能源信息署（选修拓展）",
+          "volume": "Batteries perform many different functions on the power grid",
+          "grade": 12,
+          "band": "高中",
+          "unit": "容量、功率与时长",
+          "chapter": "电网储能 · 从网页的功率、能量和时长说明核对两个条件",
+          "location": "EIA 2018年1月8日官方网页正文。查找额定功率、能量容量及两者与时长关系的相邻段落和项目列表。没有印刷页或PDF页。",
+          "reference": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+          "reader": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+          "diagnostic_questions": [
+            "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.q1",
+            "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r114-eia-2018-compare-two-limits-transfer"
+          ]
         }
       ]
     },
@@ -27779,6 +27794,39 @@
           "diagnostic_questions": [
             "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed.r111-matrix-basic",
             "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed.r111-matrix-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means",
+      "title": "区分电池逐台平均时长与容量均值之比",
+      "subject": "化学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "选修系列3 · 发展中的化学科学",
+      "section": "主题2 作为交叉学科的化学",
+      "goal": "在储能统计表里区分对每台时长做等权平均与按名牌功率加权的时长。",
+      "explanation": "逐台时长是该系统名牌能量除以名牌功率。把多台系统的名牌能量加总并除以总功率，等价于用各台名牌功率加权的时长平均。用两个容量均值相除也会得到相同的加权结果。旧报告使用铭牌数据，课堂题只解释样本表与计算口径。",
+      "source": "moe-senior-chemistry-2025",
+      "aliases": [
+        "名牌时长均值",
+        "按功率加权的持续时间"
+      ],
+      "editions": [
+        {
+          "name": "美国能源信息署（选修拓展）",
+          "volume": "Battery Storage in the United States: An Update on Market Trends（2021）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "额定功率、能量与持续时间",
+          "chapter": "储能成本的统计表 · 第16页 · 区分逐台平均时长和容量均值之比",
+          "location": "美国能源信息署2021年8月报告印刷第 16 页（原PDF文件第21页），表1和同页的名牌时长定义。历史样本用来核对统计口径，计算迁移使用题设纸面数据。",
+          "reference": "https://www.eia.gov/analysis/studies/electricity/batterystorage/pdf/battery_storage_2021.pdf#page=21",
+          "reader": "https://www.eia.gov/analysis/studies/electricity/batterystorage/",
+          "diagnostic_questions": [
+            "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means.r114-eia-2021-group-mean-basic",
+            "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means.r114-eia-2021-weighted-duration-transfer"
           ]
         }
       ]
@@ -32440,6 +32488,18 @@
       "unlocks": "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed",
       "strength": "helpful",
       "reason": "统计表中同时核对行名、列名的定位方法，帮助把每个溶解性结果绑定到指定溶质和溶剂，再沿同一行或列作比较。"
+    },
+    {
+      "prerequisite": "math.weighted-average-frequency",
+      "unlocks": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means",
+      "strength": "helpful",
+      "reason": "先会算等权和加权的平均数，再能解释按各台功率加权为何会改变储能系统的平均时长。"
+    },
+    {
+      "prerequisite": "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration",
+      "unlocks": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means",
+      "strength": "helpful",
+      "reason": "先能用同一台设备的能量与功率算时长，再能比较多台设备的等权和加权时长。"
     }
   ],
   "questions": [
@@ -62675,6 +62735,54 @@
       "correct": 1,
       "hint": "教材对含水的两种液体，另有一般命名约定。",
       "feedback": "含水的常见液体混合物一般把水称为溶剂，不能只按哪一份质量较大机械判断；溶质也可以来自液体。这是给定命名约定下的资料辨认。",
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r114-eia-2018-compare-two-limits-transfer",
+      "topic": "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration",
+      "type": "choice",
+      "prompt": "纸面情境需要持续 2.0 MW 供电 3.0 h，题中列数值均为对应条件下可用的整机值。甲可输出 1.8 MW，能交付 7.0 MWh；乙可输出 2.4 MW，能交付 5.4 MWh；丙可输出 2.1 MW，能交付 6.3 MWh。哪台同时符合两项要求？",
+      "options": [
+        "丙，输出不低于 2.0 MW，可用能量也不少于 6.0 MWh。",
+        "甲，电能数值较大便可补足本身达不到的瞬时功率。",
+        "乙，输出功率多出的部分可以免去所需的若干储能。"
+      ],
+      "correct": 0,
+      "hint": "用负荷乘时间得到所需能量，再用负荷与每台的持续输出上限比较。",
+      "feedback": "需要 2.0 × 3.0 = 6.0 MWh。甲的功率不足，乙的可用能量不足，丙同时满足两个条件。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means.r114-eia-2021-group-mean-basic",
+      "topic": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means",
+      "type": "choice",
+      "prompt": "印刷第16页表1中，“中时长”组所列的平均功率为6.4 MW，平均能量为6.6 MWh，平均时长为1.2 h。6.6除以6.4约为1.03。整理统计表时应怎样写？",
+      "options": [
+        "把原表的平均时长改写为1.03 h，因为原表只能用另外两行相除得到。",
+        "保留表列的1.2 h，并把1.03 h另记为平均能量除以平均功率。",
+        "将6.4 MW和6.6 MWh直接相加，作为平均时长。"
+      ],
+      "correct": 1,
+      "hint": "先看计算结果和原表各行统计的对象。",
+      "feedback": "逐台按能量与功率计算时长再平均，与直接用两个平均值相除可以得到不同结果。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means.r114-eia-2021-weighted-duration-transfer",
+      "topic": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means",
+      "type": "choice",
+      "prompt": "课堂另给两台设备。甲为1 MW、3 MWh，乙为3 MW、3 MWh。已知每台的名牌时长等于能量除以功率。比较“每台等权的平均时长”和“两台总能量除以总功率”，哪项正确？",
+      "options": [
+        "每台等权为1.5 h，合计比也为1.5 h。",
+        "每台等权为1.5 h，合计比为2 h。",
+        "每台等权为2 h，合计比为1.5 h，合计比相当于用各台的功率加权。"
+      ],
+      "correct": 2,
+      "hint": "分别计算1 MW和3 MW设备的时长，然后用两种口径算。",
+      "feedback": "两台时长分别为3 h和1 h，等权平均为2 h。合计比为6/4=1.5 h，可写为(1×3+3×1)/(1+3)，权重是各台功率。",
+      "transfer": true,
       "textbook_only": true
     }
   ]

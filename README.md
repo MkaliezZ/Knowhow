@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,554 个知识点和发展目标，以及 133,255 道诊断题。34,677 条关系包含 29,220 条学科内关系和 5,457 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,520 个在库知识点中，8,519 个已有同页基础题和迁移题。其余八门普通学科另有 948 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,557 个知识点和发展目标，以及 133,263 道诊断题。34,685 条关系包含 29,225 条学科内关系和 5,460 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,523 个在库知识点中，8,522 个已有同页基础题和迁移题。其余八门普通学科另有 948 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、地理和化学补配 6 组资料选练。英语练习确认邀请的日期与时刻，以及保留人物目标和已知条件改写寓言结尾。地理看清灾情图的指标和刻度，并联系水道与较高种植地解释垛田。化学用原网页核对储能的功率和能量，按原报告表格比较两种平均时长口径。新增 3 个知识点、8 道诊断题和 8 条图谱关系，其中 3 条跨学科。复用 4 道已有题，补齐英语已登记的 1 处原页题组缺口。 [七上英语](content/textbooks/english-junior-pep-grade7-upper.md) · [八上英语](content/textbooks/english-junior-pep-grade8-upper.md) · [八上地理](content/textbooks/geography-junior-pep-eight-upper.md) · [储能资料选练](content/textbooks/chemistry-pep-legacy-source-reading.md#储能功率可用能量和统计时长)
 
 数学、道德与法治、物理和生物补配 8 组原页选练。数学依据人教A版历史教材练二阶逆矩阵的双向检验、逆的求法和复合的逆序。道法练区分通用表述与有日期的考察记录，以及按处境和求助记录评价选择。物理从语文原页比较两种模型对落日形状的预期，生物比较吸光图的证据边界与种间竞争记录。新增 5 个知识点、13 道诊断题和 8 条学习关系，其中 3 条跨学科。复用 3 道原题，补齐物理登记的 1 处跨科册次缺口。 [人教A版矩阵](content/textbooks/math-senior-pep-a-matrices-and-transformations.md) · [五上道法](content/textbooks/civics-grade5.md) · [六上道法](content/textbooks/civics-grade6.md) · [天体模型跨科选练](content/textbooks/physics-senior-pep-required-second.md#跨科选读--用落日形状检验天体模型) · [AP生物读图](content/textbooks/biology-openstax-ap-source-practice.md#吸光的证据边界与共存竞争)
 

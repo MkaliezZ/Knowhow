@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,520 个知识点，其中 8,519 个可从同一原页完成基础题和迁移题。余下 1 个在高中生物。按版本和册次核对，九科还有 446 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,523 个知识点，其中 8,522 个可从同一原页完成基础题和迁移题。余下 1 个在高中生物。按版本和册次核对，九科还有 445 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、地理和化学补配 6 组资料选练。英语练习确认邀请的日期与时刻，以及保留人物目标和已知条件改写寓言结尾。地理看清灾情图的指标和刻度，并联系水道与较高种植地解释垛田。化学用原网页核对储能的功率和能量，按原报告表格比较两种平均时长口径。新增 3 个知识点、8 道诊断题和 8 条图谱关系，其中 3 条跨学科。复用 4 道已有题，补齐英语已登记的 1 处原页题组缺口。 [七上英语](../../content/textbooks/english-junior-pep-grade7-upper.md) · [八上英语](../../content/textbooks/english-junior-pep-grade8-upper.md) · [八上地理](../../content/textbooks/geography-junior-pep-eight-upper.md) · [储能资料选练](../../content/textbooks/chemistry-pep-legacy-source-reading.md#储能功率可用能量和统计时长)
 
 数学、道德与法治、物理和生物补配 8 组原页选练。数学依据人教A版历史教材练二阶逆矩阵的双向检验、逆的求法和复合的逆序。道法练区分通用表述与有日期的考察记录，以及按处境和求助记录评价选择。物理从语文原页比较两种模型对落日形状的预期，生物比较吸光图的证据边界与种间竞争记录。新增 5 个知识点、13 道诊断题和 8 条学习关系，其中 3 条跨学科。复用 3 道原题，补齐物理登记的 1 处跨科册次缺口。 [人教A版矩阵](../../content/textbooks/math-senior-pep-a-matrices-and-transformations.md) · [五上道法](../../content/textbooks/civics-grade5.md) · [六上道法](../../content/textbooks/civics-grade6.md) · [天体模型跨科选练](../../content/textbooks/physics-senior-pep-required-second.md#跨科选读--用落日形状检验天体模型) · [AP生物读图](../../content/textbooks/biology-openstax-ap-source-practice.md#吸光的证据边界与共存竞争)
 

@@ -17,3 +17,10 @@
 - [追溯原始测量并复核对照](https://guides.library.utoronto.ca/chm395/evaluate-sources)
 
 两项练习均链接到原发布方的网页正文。
+
+## 储能功率、可用能量和统计时长
+
+- [2018年美国能源信息署网页](https://www.eia.gov/todayinenergy/detail.php?id=34432)给出功率容量、能量容量和持续时间。学生从正文比较 MW 与 MWh，再用题给功率和可用能量判断能否达到两项要求。此处按原网页记录。
+- [2021年美国能源信息署报告第16页](https://www.eia.gov/analysis/studies/electricity/batterystorage/pdf/battery_storage_2021.pdf#page=21)表1列出历史数据中按时长划分的三个组。练习区分按设备等权求平均，与把各设备能量合计后除以功率合计。第16页是出版物原页，PDF文件第21页。
+
+两项使用纸面资料和题设条件。报告中的名牌参数统计用于比较口径，题内给出的可用输出和能量用于核对教学任务。数学的加权平均与化学的储能时长计算均可沿图谱进入本组。

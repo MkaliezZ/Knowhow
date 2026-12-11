@@ -202,3 +202,13 @@
 | --- | --- | --- |
 | [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/82.jpg) | Section B · 2b · 从通常安排写到今年的打算 | 回帖模板先请学生写通常的庆祝做法及原因，再用今年的时间提示转入这次想尝试的活动。 |
 | [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/100.jpg) | Listening Scripts · Section A 2a/2c · 对齐单价和购买数量 | 听力原稿按商品分别给出蛋糕的定价及包含物、按千克卖的橙子和按瓶卖的酸奶，并报出结账总价。 |
+
+## 原页选练补充：在接受邀请时确认活动日期与时刻
+
+以国家平台本册原图印刷第90页（文件第99图）为依据：印刷第90页 Unit 7 Section A 1b–1c Conversation 1 先区分两人的生日日期，再明确发出聚会邀请、追问时间、给出当晚六点并确认愿意参加。 本组静态阅读邀请及回应，不使用教材音频；基础题复用已有接受邀请题，迁移题为原创事件。只练确认可参加的安排，不宣称本页直接示范婉拒或改期。
+
+教材筛选可从「Listening Scripts · Unit 7 Happy Birthday!」进入，也可独选「Listening Scripts · Unit 7 Happy Birthday! · 第90页 · 在接受邀请时确认活动日期与时刻」。原栏目已有知识点和题号、默认练习题池、词表及附录保持原样。
+
+本次使用既有知识点 `english.polite-invitation-decline`，复用1题、新增1道教材专属选择题。本册严格原页配对由 57/58 变为 58/58；关闭原七上版册缺口1处，不代表新增全库首次配题。原页不直接示范婉拒或替代时间。
+
+[打开原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/99.jpg) · [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33f98190-ed21-f303-9657-d29d792f27a9&catalogType=tchMaterial&subCatalog=dzjc)
