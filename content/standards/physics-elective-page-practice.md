@@ -133,3 +133,14 @@
 | [第782页](https://assets.openstax.org/oscms-prodcms/media/documents/Physics_-_WEB.pdf#page=794) | 图22.40说明成对信号的探测记录怎样参与形成影像。下方正文介绍电离作用可能影响组织并讨论其治疗用途。读题限于区分图像表示与作用目的。 |
 | [第809页](https://assets.openstax.org/oscms-prodcms/media/documents/Physics_-_WEB.pdf#page=821) | 前半页图23.16表示从光子产生电子和正电子，正文另述电子与正电子相遇可湮灭并释放光子。图中的两条轨迹不表示一次湮灭事件。 |
 | [第814页](https://assets.openstax.org/oscms-prodcms/media/documents/Physics_-_WEB.pdf#page=826) | 23.3节开头对比得到观测支持的电弱统一与待检验的进一步统一。正文先给出载体粒子和质量的预言，再记述1983年的观测。 |
+
+## 回波、透射与断层资料
+
+按 OpenStax 《College Physics for AP Courses 2e》第 17.7 节与 NIBIB 成像说明补入四项选练。学生用课堂模型区分回波时间、强弱、图例和断层重建。
+
+| 材料页 | 可练任务 |
+| --- | --- |
+| [第 1 页](https://www.nibib.nih.gov/sites/default/files/2022-04/Fact-Sheet-Computed-Tomography.pdf#page=1) | 分清沿同一路径的透射记录和两层对象的深度 |
+| [第 1 页](https://www.nibib.nih.gov/sites/default/files/2022-04/Fact-Sheet-Computed-Tomography.pdf#page=1) | 从多角度记录重建切片并标明两张切片之间的空缺 |
+| [第 810 页](https://assets.openstax.org/oscms-prodcms/media/documents/college-physics-ap-courses-2e_-_WEB.pdf#page=828) | 把回波时刻和强弱分别读为距离线索与信号差异 |
+| [第 812 页](https://assets.openstax.org/oscms-prodcms/media/documents/college-physics-ap-courses-2e_-_WEB.pdf#page=830) | 读模拟彩色图例并将运动信息与灰度结构分开 |

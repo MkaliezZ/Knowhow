@@ -12,7 +12,7 @@
 
 ## 选择性必修第一册
 
-本册登记 41 个知识点，其中 37 个有本版同页题组。下表列出 8 组按原题编号定位的练习。
+本册登记 41 个知识点，其中 38 个有本版同页题组。下表列出 9 组可按印刷页找到的练习。
 
 | 原书印刷页与任务 | 可以练习的内容 |
 | --- | --- |
@@ -23,9 +23,10 @@
 | [Unit 3 Fascinating Parks · 第28页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/35.jpg) · 练习 1–2 | 在公园笔记里用句法和词的组成核对词义 |
 | [Unit 3 Fascinating Parks · 第33页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/40.jpg) · 练习 2–4 | 从分栏笔记选择有据可依的公园导览句 |
 | [Unit 4 Body Language · 第42页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/49.jpg) · 练习 3–4 | 根据会话线索推断未明说的意图 |
+| [Workbook · Unit 3 Fascinating Parks · 第78页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/85.jpg) · 练习 1 的旅行电邮 | 根据时间线索，读出正在度假和明天已安排的徒步 |
 | [Workbook · Unit 3 Fascinating Parks · 第79页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/86.jpg) · 练习 3–6 | 同一趟行程在短明信片和详写电邮之间取舍 |
 
-第42页可播放两段英语会话，听出邀请答复和间接请求。第79页给明信片挑选核心行程，再按笔记为电邮增补细节。初稿、口头表达和课堂展示可另留作品。地图比例尺、对话态度的前后变化、现在进行时表既定安排、学科偏好陈述四项仍待相应的同页证据。
+第42页可播放两段英语会话，听出邀请答复和间接请求。第79页给明信片挑选核心行程，再按笔记为电邮增补细节。初稿、口头表达和课堂展示可另留作品。地图比例尺、同一说话人前后的态度变化、学科偏好及课堂例子这三项仍待相应的同页证据。
 
 92 处栏目，关联 29 个知识点和 185 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec1adf40-7bf0-48a4-9902-89162f59277d&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202101/t20210112_1964126.shtml)
 

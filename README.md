@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,464 个知识点和发展目标，以及 132,859 道诊断题。34,459 条关系包含 29,092 条学科内关系和 5,367 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,430 个在库知识点中，8,428 个已有同页基础题和迁移题。其余八门普通学科另有 963 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,143 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,464 个知识点和发展目标，以及 132,864 道诊断题。34,463 条关系包含 29,095 条学科内关系和 5,368 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,430 个在库知识点中，8,428 个已有同页基础题和迁移题。其余八门普通学科另有 963 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,143 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+物理、化学和英语新增 10 项选练，配套 5 道原创题、3 条同科关系和 1 条跨科关系。物理用回波、透射和断层资料补齐 4 处，化学用校园实验室安全、生命周期和空气记录补齐 3 处。英语用人教版选择性必修第一册第 78 页的旅行电邮补齐 1 处，练习分辨已安排的活动和正在进行的活动。 [回波、透射与断层](content/standards/physics-elective-page-practice.md#回波透射与断层资料) · [化学安全与环境资料](content/standards/chemistry.md#高中选修资料实验室安全巡查与环境记录) · [英语旅行电邮](content/textbooks/english-senior-pep-selective.md#workbook--unit-3-fascinating-parks)
 
 物理、地理和数学新增 18 项定向选练，配套 10 道原创题、3 条同科关系和 3 条跨科关系。《天文学》第二版的 8 项原页题用轨道、光谱、射电图像和引力波对照不同观测。OpenStax 高中《Physics》的 5 项原页题补充热机史、波包、成像和模型预测。两册资料补齐物理 9 处、地理 3 处已登记册次缺口。宾州州立大学 STAT 414 的 5 项数学选练可直达官网编号小节，按网页来源登记。 [物理天文学](content/standards/physics.md#openstax天文学第二版选练) · [地理天文学](content/standards/geography.md#openstax天文学第二版选练) · [高中物理原页](content/standards/physics-elective-page-practice.md) · [概率论原课小节](content/textbooks/math-senior-historical-and-extension.md)
 

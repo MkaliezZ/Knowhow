@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "openstax_astronomy_physics_and_penn_state_probability",
+  "latest_verified_batch": "imaging_and_chemistry_source_reading",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -49559,8 +49559,612 @@
     "scope": "OpenStax 天文学与高中物理原页、宾州州立大学概率论官网小节。",
     "official_html_sections": 5
   },
+  "imaging_and_chemistry_source_reading": {
+    "baseline_commit": "1e05dabbc121a7f5cb0c1634e288ccc4a537b518",
+    "previous": {
+      "topics": 24464,
+      "questions": 132875,
+      "diagnostic_questions": 132859,
+      "diagnostic_topics": 24400,
+      "links": 34459,
+      "cross_subject_links": 5367,
+      "paired_diagnostic_topics": 23435,
+      "unpaired_diagnostic_topics": 965
+    },
+    "current": {
+      "topics": 24464,
+      "questions": 132880,
+      "diagnostic_questions": 132864,
+      "diagnostic_topics": 24400,
+      "links": 34463,
+      "cross_subject_links": 5368,
+      "paired_diagnostic_topics": 23435,
+      "unpaired_diagnostic_topics": 965
+    },
+    "delta": {
+      "topics": 0,
+      "questions": 5,
+      "diagnostic_questions": 5,
+      "diagnostic_topics": 0,
+      "links": 4,
+      "cross_subject_links": 1,
+      "paired_diagnostic_topics": 0,
+      "unpaired_diagnostic_topics": 0
+    },
+    "book_gaps_closed_by_subject": {
+      "物理": 4,
+      "化学": 3,
+      "英语": 1
+    },
+    "declared_question_text_corrections": [],
+    "verified_utc": "2026-12-11T00:30:24.926794+00:00",
+    "subjects": {
+      "physics-imaging": {
+        "activities": 4,
+        "new_topics": 0,
+        "new_questions": 2,
+        "reused_questions": 6,
+        "new_links": 0,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 4,
+        "source_groups": {
+          "nibib-scan": 2,
+          "openstax-echo": 2
+        }
+      },
+      "chemistry": {
+        "activities": 5,
+        "new_topics": 0,
+        "new_questions": 3,
+        "reused_questions": 7,
+        "new_links": 2,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 3,
+        "source_groups": {
+          "acs-school": 2,
+          "epa-air": 1,
+          "epa-life": 2
+        }
+      },
+      "english": {
+        "activities": 1,
+        "new_topics": 0,
+        "new_questions": 0,
+        "reused_questions": 2,
+        "new_links": 2,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 1,
+        "source_groups": {
+          "pep-selective1": 1
+        }
+      }
+    },
+    "independent_activities": 10,
+    "previously_existing_activities_reexposed": 0,
+    "practice_question_ids": 20,
+    "distinct_source_pages": 9,
+    "source_files": 6,
+    "original_book_coverage": [
+      {
+        "subject": "物理",
+        "edition": "NIBIB 成像原理（高中选修拓展资料）",
+        "volume": "Science Education",
+        "registered_topics": 2,
+        "observation_only": 0,
+        "with_page_reference": 2,
+        "with_page_anchored_practice": 2,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "物理",
+        "edition": "OpenStax 高中AP物理（选修拓展）",
+        "volume": "College Physics for AP Courses 2e",
+        "registered_topics": 2,
+        "observation_only": 0,
+        "with_page_reference": 2,
+        "with_page_anchored_practice": 2,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "化学",
+        "edition": "美国化学会中学教学资料（选修拓展）",
+        "volume": "ACS Guidelines and Recommendations for Teaching Middle and High School Chemistry",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "化学",
+        "edition": "美国环境保护署环境监测资料（选修拓展）",
+        "volume": "OSWER Technical Guide for Assessing and Mitigating the Vapor Intrusion Pathway from Subsurface Vapor Sources to Indoor Air",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "化学",
+        "edition": "美国环境保护署环境评价资料（选修拓展）",
+        "volume": "Life Cycle Assessment: Principles and Practice",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "英语",
+        "edition": "人教版高中英语（2019年版）",
+        "volume": "选择性必修第一册",
+        "registered_topics": 41,
+        "observation_only": 0,
+        "with_page_reference": 38,
+        "with_page_anchored_practice": 38,
+        "missing_practice_topic_ids": [
+          "english.conversation-attitude-change-compare-before-and-after-evidence",
+          "english.map-scale-label-versus-unscaled-picture-in-english",
+          "english.subject-opinion-main-reason-and-example"
+        ]
+      }
+    ],
+    "priority_nine": {
+      "topics": 8430,
+      "paired": 8428,
+      "diagnostic_questions": 98658
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1503,
+      "diagnostic_questions": 7138
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 530,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 298,
+        "unpaired_topic_volume_placements": 522
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 232,
+        "unpaired_topic_volume_placements": 1539
+      }
+    },
+    "sources": {
+      "https://www.nibib.nih.gov/sites/default/files/2022-04/Fact-Sheet-Computed-Tomography.pdf": {
+        "sha256": "be2be9694d00c5a5ce628f72dcf8e6cf7cdf0639d0d2464272dc2318ad84d037",
+        "method": "three independent matching byte ranges",
+        "retrieved_from": "https://www.nibib.nih.gov/sites/default/files/2022-04/Fact-Sheet-Computed-Tomography.pdf",
+        "sampled_bytes": 49152,
+        "matched_ranges": 3
+      },
+      "https://assets.openstax.org/oscms-prodcms/media/documents/college-physics-ap-courses-2e_-_WEB.pdf": {
+        "sha256": "de438d7a0ed13339340d3e6bb93346920ef146c99e1275e8c84ba476555943d7",
+        "method": "three independent matching byte ranges",
+        "retrieved_from": "https://assets.openstax.org/oscms-prodcms/media/documents/college-physics-ap-courses-2e_-_WEB.pdf",
+        "sampled_bytes": 49152,
+        "matched_ranges": 3
+      },
+      "https://schoolsafety.idaho.gov/wp-content/uploads/2025/11/acs-guidelines-and-recommendations-for-teaching-middle-and-high-school-chemistry.pdf": {
+        "sha256": "a5734455fc4aeee6400aca3095b860b84ec0d7ef2e5aaae41150a909dddddb4b",
+        "method": "three independent matching byte ranges",
+        "retrieved_from": "https://schoolsafety.idaho.gov/wp-content/uploads/2025/11/acs-guidelines-and-recommendations-for-teaching-middle-and-high-school-chemistry.pdf",
+        "sampled_bytes": 49152,
+        "matched_ranges": 3
+      },
+      "https://people.cs.uchicago.edu/~ftchong/290N-W10/EPAonLCA2006.pdf": {
+        "sha256": "d1b553169c8d5443b99dd328c20ca52b3588bd61e9695c296f0ed6400ea3328b",
+        "method": "full PDF byte comparison via Windows HTTPS client",
+        "retrieved_from": "https://people.cs.uchicago.edu/~ftchong/290N-W10/EPAonLCA2006.pdf",
+        "sampled_bytes": 1310707,
+        "matched_ranges": 1
+      },
+      "https://www.epa.gov/sites/default/files/2015-09/documents/oswer-vapor-intrusion-technical-guide-final.pdf": {
+        "sha256": "4ff5a591dccad5ad18559fe4ef34924c083d8cf92ea32d559af58e84ad9a1ae7",
+        "method": "three independent matching byte ranges",
+        "retrieved_from": "https://www.epa.gov/sites/default/files/2015-09/documents/oswer-vapor-intrusion-technical-guide-final.pdf",
+        "sampled_bytes": 49152,
+        "matched_ranges": 3
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/85.jpg": {
+        "sha256": "768dc59bb918c6b55ad0275e2331ceb01ec34575fdaf759ed10f990d345c3e35",
+        "method": "matching prefix and file size",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/85.jpg",
+        "sampled_bytes": 16384,
+        "matched_ranges": 1
+      }
+    },
+    "verification": {
+      "release_sha256": "7e232f1d0e7e218f28a6552a8f5d3ccc668a5bcf4d06ad177dbd62def168144f",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 177,
+        "interrupted": 10,
+        "edges": 4,
+        "activities": 10,
+        "correct_grades": 40,
+        "incorrect_grades_with_feedback": 20,
+        "completed_corrected_retries": 10,
+        "resumed_after_restart": 10,
+        "browser_graded": 20,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 10,
+        "browser_history_resumed": 10,
+        "separate_platform_and_direct_url": 10,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 54,
+        "completed_two_answer_sessions": 116,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 29,
+        "distinct_question_pairs": 16,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 90,
+        "interrupted": 5,
+        "edges": 0,
+        "activities": 5,
+        "correct_grades": 20,
+        "incorrect_grades_with_feedback": 10,
+        "completed_corrected_retries": 5,
+        "resumed_after_restart": 5,
+        "browser_graded": 10,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 5,
+        "browser_history_resumed": 5,
+        "separate_platform_and_direct_url": 5,
+        "sole_direct_url": 0
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 6,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "化学",
+          "grade": 12,
+          "volumes": 32
+        },
+        {
+          "subject": "物理",
+          "grade": 12,
+          "volumes": 17
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        },
+        {
+          "subject": "英语",
+          "grade": 11,
+          "volumes": 18
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 9,
+      "relation_scope": {
+        "topics": 24464,
+        "links": 34463,
+        "same": 29095,
+        "cross": 5368,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1132,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4945,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 522,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 939,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 584,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 789,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1530,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1020,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 279,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "chemistry.trace-laboratory-waste-labels-and-keep-unverified-streams-separate",
+              "unlocks": "chemistry.check-a-school-lab-floor-plan-for-accessible-emergency-equipment-and-compatible-storage",
+              "strength": "helpful",
+              "reason": "先用编号和标签区分身份已核与待核的物品，再对照图例与分区清单，找出应交教师复核的库存记录。"
+            },
+            "subjects": [
+              "化学",
+              "化学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.urban-heat-island",
+              "unlocks": "chemistry.separate-indoor-air-source-input-outdoor-background-and-removal-using-paired-sensor-records",
+              "strength": "helpful",
+              "reason": "比较城郊温度时先匹配观测时段；同样的对照要求有助于区分室内外浓度都在变化和只在室内观察到变化。"
+            },
+            "subjects": [
+              "地理",
+              "化学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "english.bare-time-noun-phrases-mark-duration-or-calendar-time",
+              "unlocks": "english.present-progressive-as-arranged-future-versus-current-action",
+              "strength": "helpful",
+              "reason": "先读出 tomorrow、明天几点等时间短语所指的日期，再判断同样的 be + -ing 形式是当前正在发生还是后来约定的事。"
+            },
+            "subjects": [
+              "英语",
+              "英语"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "english.present-progressive-as-arranged-future-versus-current-action",
+              "unlocks": "english.adapt-an-english-trip-account-between-a-postcard-and-a-detailed-email",
+              "strength": "helpful",
+              "reason": "把明天的安排与眼前经历区分开，再给明信片和电邮取舍已发生的游览和还未成行的计划。"
+            },
+            "subjects": [
+              "英语",
+              "英语"
+            ],
+            "cross_subject": false
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "book_scope": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 10,
+        "wrong_grade_exclusions": 110,
+        "new_questions": 5,
+        "unchanged_questions": 15
+      },
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r86-qa-run-20261210-162838-348932\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "unchanged_questions_replayed": 15,
+      "unchanged_audio_replayed": {},
+      "originals_kept": true,
+      "original_chapter_aliases": 24,
+      "compiled_question_types": {
+        "choice": 19,
+        "number": 1
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/standards/chemistry.md",
+      "content/standards/physics-elective-page-practice.md",
+      "content/textbooks/english-senior-pep-selective.md"
+    ],
+    "scope": "物理回波与成像、化学安全与环境资料，以及英语旅行电邮。"
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,430 个知识点，8,428 个已有同页基础和迁移题。九科按版本册次仍有 530 处待配，其他八科另有 963 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,430 个知识点，8,428 个已有同页基础和迁移题。九科按版本册次仍有 522 处待配，其他八科另有 963 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

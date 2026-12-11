@@ -20,7 +20,7 @@
 
 九下化学登记的 70 个知识点已全部配齐本册原页题组。第40–42页的5组练习围绕表9-1和两幅纵轴刻度不同的溶解度曲线，学生可以检查描点、估读未测温度并比较相同温区的增量。第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。 [九下化学逐页选练](../textbooks/chemistry-junior-pep-nine-lower.md)
 
-九年级与普通高中现有 464 个知识点、1,805 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
+九年级与普通高中现有 464 个知识点、1,808 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
 
 ## 九年级
 
@@ -89,3 +89,15 @@
 ## 历史选修《化学与生活》
 
 第四章的七个活动使用教材的排放数据、垃圾清运量与成分图、包装材料标记和回收讨论，训练学生按相同范围比指标、按实际产物读账。 [按原页选练](../textbooks/chemistry-senior-pep-chemistry-and-life.md)
+
+## 高中选修资料：实验室安全巡查与环境记录
+
+美国化学会用设备清单和空间要求说明学校实验室的安全条件，EPA 两份报告分别提供产品比较和空气观测记录的读法。本组安排在十二年级做资料判读。
+
+| 原页 | 可核对的证据 |
+| --- | --- |
+| [ACS 学校化学指南第 28 页](https://schoolsafety.idaho.gov/wp-content/uploads/2025/11/acs-guidelines-and-recommendations-for-teaching-middle-and-high-school-chemistry.pdf#page=28) | 本页列出洗眼器、普通水槽等设施，并要求通道畅通。题内平面图是课堂情境，真实空间是否畅通须另行查验。 |
+| [ACS 学校化学指南第 29 页](https://schoolsafety.idaho.gov/wp-content/uploads/2025/11/acs-guidelines-and-recommendations-for-teaching-middle-and-high-school-chemistry.pdf#page=29) | 本页要求存储容器与架子适合所存物品，储存地点有明确标识并限制人员进入。学生据清单辨认哪些记录能确认分区、哪些需要教师复查。 |
+| [EPA 生命周期评价第 11 页](https://people.cs.uchicago.edu/~ftchong/290N-W10/EPAonLCA2006.pdf#page=19) | 书中用交付相同饮料体积和达到相同隔热效果解释比较基准，并列出使用、维护、回收和废物管理阶段。题内饮料包装采用假设情境。 |
+| [EPA 生命周期评价第 17 页](https://people.cs.uchicago.edu/~ftchong/290N-W10/EPAonLCA2006.pdf#page=25) | 本页解释扩展比较边界：一套系统同时提供两种产出时，可把另一套补足到同等服务，或以有依据的实际替代估计避免的负担。正文举了热量抵消部分供暖需要的例子。 |
+| [EPA 环境监测指南第 98 页](https://www.epa.gov/sites/default/files/2015-09/documents/oswer-vapor-intrusion-technical-guide-final.pdf#page=120) | 本页说明室外背景与室内读数宜按可比方法和相应时段对照，也应留意室外来源、室内活动及设备情况。题中的数值是课堂示例，不能单凭同步变化分配各来源的贡献。 |
