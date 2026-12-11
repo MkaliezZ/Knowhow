@@ -33304,6 +33304,20 @@
             "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence.q1",
             "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence.q3"
           ]
+        },
+        {
+          "name": "美国能源部（高中选修拓展资料）",
+          "volume": "DOE Explains",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Superconductivity",
+          "chapter": "超导证据 · 核对电阻转变和磁响应",
+          "location": "能源部原网页描写临界温度以下的直流电阻和转变态的排磁证据。练习比较单次仪表读数与两类观测。",
+          "reference": "https://www.energy.gov/science/doe-explainssuperconductivity",
+          "diagnostic_questions": [
+            "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence.q1",
+            "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence.q4"
+          ]
         }
       ]
     },
@@ -35967,6 +35981,20 @@
             "physics.trace-household-energy-through-supplier-and-carrier.q1",
             "physics.trace-household-energy-through-supplier-and-carrier.q2"
           ]
+        },
+        {
+          "name": "美国能源信息署（高中选修拓展资料）",
+          "volume": "Energy Kids",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Sources of energy",
+          "chapter": "一次能源与终端购电 · 从当期资料追溯来源",
+          "location": "原网页区分原始能源与由其转化的电力。用题中的本月供电披露核算可再生份额，比较替换前后的能源记录。",
+          "reference": "https://www.eia.gov/kids/what-is-energy/sources-of-energy.php",
+          "diagnostic_questions": [
+            "physics.trace-household-energy-through-supplier-and-carrier.q1",
+            "physics.trace-household-energy-through-supplier-and-carrier.q2"
+          ]
         }
       ]
     },
@@ -36039,6 +36067,20 @@
           "chapter": "2.2 物理学与新能源 · 第38页 · 用当地负荷时段计算可以直接利用的发电量",
           "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762761470592.pdf#page=41",
           "reader": "https://pmc.scnu.edu.cn/a/20251127/25.html",
+          "diagnostic_questions": [
+            "physics.compare-renewable-supply-by-delivered-service-and-timing.q1",
+            "physics.compare-renewable-supply-by-delivered-service-and-timing.q2"
+          ]
+        },
+        {
+          "name": "美国能源信息署（高中选修拓展资料）",
+          "volume": "Energy Kids",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Sources of energy",
+          "chapter": "可再生能源 · 比较发电与需求窗口",
+          "location": "原网页用日照说明能源来源的可用时段。练习按题设的负荷和调节条件计算实际能替代的发电量。",
+          "reference": "https://www.eia.gov/kids/what-is-energy/sources-of-energy.php",
           "diagnostic_questions": [
             "physics.compare-renewable-supply-by-delivered-service-and-timing.q1",
             "physics.compare-renewable-supply-by-delivered-service-and-timing.q2"
@@ -47434,6 +47476,12 @@
       "unlocks": "physics.infer-average-foil-thickness-from-mass-density-and-area",
       "strength": "helpful",
       "reason": "把质量、密度、面积写在兼容的长度单位下，才能把推得的厚度换算成要求的毫米数。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence",
+      "strength": "helpful",
+      "reason": "先确定仪器能分辨的最小变化，再判断接近零的读数是否充分，并用独立磁响应核对转变。"
     }
   ],
   "questions": [

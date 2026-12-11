@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,564 个知识点和发展目标，以及 133,291 道诊断题。34,702 条关系包含 29,235 条学科内关系和 5,467 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,528 个在库知识点中，8,527 个已有同页基础题和迁移题。其余八门普通学科另有 948 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,564 个知识点和发展目标，以及 133,293 道诊断题。34,706 条关系包含 29,237 条学科内关系和 5,469 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,528 个在库知识点中，8,527 个已有同页基础题和迁移题。其余八门普通学科另有 948 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、语文、数学、物理增加 18 个选练入口。英语依据教材原页练读音、句法和旅行资料。语文练古文注释、作品比较、史实与叙述的区分、语料反例和论著研读。数学分开配对符号计数与尾部概率，练部门投入产出、音分、调查分母和分段平均速率。物理核对超导的测量证据，并从能源资料追溯家庭用电来源和各时段供给。新增 0 个知识点、2 道诊断题和 4 条图谱关系，其中 2 条跨学科。复用 34 道已有题。补齐已登记的 11 处册次题组缺口。 [英语校本基础与实用类](content/textbooks/english-senior-school-elective-foundation-and-practical-standard-practice.md) · [语文高中课标选练](content/textbooks/chinese-senior-practical-writing.md) · [数学统计与建模](content/textbooks/math-senior-historical-and-extension.md#从原资料复核统计和数学模型) · [物理补充选练](content/textbooks/physics-senior-pep-required-third.md#超导证据与能源来源补充选练)
 
 英语、语文、地理、数学增加 9 个选练入口。英语用两份 BBC 讲义练过去完成时与反意疑问句。高一语文增加访谈、语体转换、文学短评和会议纪要四组练习。地理阅读 RCEP 协定序言和原产地证明条款。数学用报告脚注区分核算状态，在给定模拟修订后重算两个年份的差额。新增 1 个知识点、8 道诊断题和 3 条图谱关系，其中 2 条跨学科。复用 10 道已有题。补齐已登记的 8 处册次题组缺口。 [英语基础与实用类](content/textbooks/english-senior-school-elective-foundation-and-practical-standard-practice.md) · [高中实用性读写](content/textbooks/chinese-senior-practical-writing.md) · [RCEP 协定选练](content/textbooks/geography-senior-regional-cooperation-and-school-surveys.md#从-rcep-协定序言到原产资格与证明) · [统计报告版本](content/textbooks/math-senior-pep-a-selective-third-volume.md#统计公报选练核对-gdp-数据版本)
 

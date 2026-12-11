@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "english_structure_chinese_required_rcep_and_statistical_revisions",
+  "latest_verified_batch": "senior_chinese_and_english_review_math_and_physics_sources",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -69221,8 +69221,398 @@
       }
     }
   },
+  "senior_chinese_and_english_review_math_and_physics_sources": {
+    "baseline_commit": "8e0cd451f262efec639f2a23d8fc26aa578d4b47",
+    "previous": {
+      "topics": 24564,
+      "diagnostic_questions": 133291,
+      "links": 34702,
+      "cross_subject_links": 5467
+    },
+    "current": {
+      "topics": 24564,
+      "diagnostic_questions": 133293,
+      "links": 34706,
+      "cross_subject_links": 5469
+    },
+    "activities": 18,
+    "scope": "高中校本英语基础与实用类、语文选择性必修和选修、高三数学统计与建模、高中物理超导及能源应用。",
+    "priority_nine": {
+      "topics": 8528,
+      "paired": 8527,
+      "diagnostic_questions": 99067
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 11,
+    "strict_book_gaps_before": 1924,
+    "strict_book_gaps_after": 1913,
+    "closures_by_subject": {
+      "英语": 5,
+      "语文": 5,
+      "数学": 1
+    },
+    "volume_coverage": {
+      "priority_nine": 405,
+      "other_eight": 1508
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "078dc8c9b9a1c1c1e1d6b15486a794c0f41248f7473c16181221573989d7a20b",
+          "append": "36c57fe01e08a2f9e7798aa9cf8561f404de03fe710dfb1b84f34d6d06b4f04a",
+          "verified": "717866bbb1846f267084f94ff4d4afd47091a0b4fc69e0630ec455c4d5a65431",
+          "activities": 5,
+          "new_questions": 0,
+          "reused_questions": 10,
+          "closed_existing_book_gaps": 5
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/117.jpg",
+            "printed_page": 110,
+            "file_page": 117,
+            "sha256": "b8bb251774b077943611a23c2ae84a76ae6def37e44b2f33f0538bd52d3f16ee"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/46.jpg",
+            "printed_page": 39,
+            "file_page": 46,
+            "sha256": "ed0f3e9a98fe1e7d8cdb2664fb5891912d61b46e56a7df89568671f237bd969b"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/90.jpg",
+            "printed_page": 83,
+            "file_page": 90,
+            "sha256": "ef586f632ddccdbd7bb5fdf4de05c71d6fc64203da3de3c428092d673536b1b4"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/11.jpg",
+            "printed_page": 6,
+            "file_page": 11,
+            "sha256": "a5c730395bf30135e4055a41ba1e5f4b6a5c41ea859ad542d4a6ed6519e6141e"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f7701cb-d16d-4b3e-c46d-06c3042dec5c.t/zh-CN/1787711148521/transcode/image/26.jpg",
+            "printed_page": 25,
+            "file_page": 26,
+            "sha256": "2705b50d06bfd4a38b55c2b253ef48ba3823218c46c1ffa61502352220305f0b"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "基础类",
+            "registered_topics": 17,
+            "observation_only": 0,
+            "with_page_reference": 14,
+            "with_page_anchored_practice": 14,
+            "missing_practice_topic_ids": [
+              "english.advice-letter-respond-to-real-constraint-and-set-review",
+              "english.digraph-sh-ch-th",
+              "english.sentence-pattern-identify-object-complement-and-obligatory-place"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "实用类",
+            "registered_topics": 9,
+            "observation_only": 0,
+            "with_page_reference": 2,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": [
+              "english.career-application-match-requirements-and-transferable-evidence",
+              "english.journey-map-and-timetable-check-net-route-and-local-time",
+              "english.online-safety-read-sharing-permission-and-minimize-fields",
+              "english.science-text-compare-rival-explanations-by-different-predictions",
+              "english.technical-replication-note-distinguish-settings-and-observed-output",
+              "english.visitor-service-plan-accessible-substitute-and-confirm-booking",
+              "english.workplace-change-log-trace-version-owner-and-acknowledgment"
+            ]
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      },
+      "chinese": {
+        "proof": {
+          "freeze": "28b540370171eef942bdc412205cdfdf6a8d6e56b877f4b258960c2e55ecf4a8",
+          "append": "44f49b36d02d1f368c7735b65025af11bfb96f03f2256f70585295053a61be78",
+          "verified": "bb0678011ed04c2a95e0cf0f026c808ab8676c5edb58a40ae42b396beb9ba1ed",
+          "activities": 5,
+          "new_questions": 1,
+          "reused_questions": 9,
+          "closed_existing_book_gaps": 5
+        },
+        "printed_originals": [
+          {
+            "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%AF%AD%E6%96%87%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762758227192.pdf#page=27",
+            "printed_page": 24,
+            "file_page": 27,
+            "sha256": "349b50186d42f85fd6e55612a9f4310a50f88e8b726df730d36b75c07e84c444"
+          },
+          {
+            "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%AF%AD%E6%96%87%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762758227192.pdf#page=40",
+            "printed_page": 37,
+            "file_page": 40,
+            "sha256": "349b50186d42f85fd6e55612a9f4310a50f88e8b726df730d36b75c07e84c444"
+          },
+          {
+            "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%AF%AD%E6%96%87%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762758227192.pdf#page=28",
+            "printed_page": 25,
+            "file_page": 28,
+            "sha256": "349b50186d42f85fd6e55612a9f4310a50f88e8b726df730d36b75c07e84c444"
+          },
+          {
+            "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%AF%AD%E6%96%87%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762758227192.pdf#page=32",
+            "printed_page": 29,
+            "file_page": 32,
+            "sha256": "349b50186d42f85fd6e55612a9f4310a50f88e8b726df730d36b75c07e84c444"
+          },
+          {
+            "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%AF%AD%E6%96%87%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762758227192.pdf#page=37",
+            "printed_page": 34,
+            "file_page": 37,
+            "sha256": "349b50186d42f85fd6e55612a9f4310a50f88e8b726df730d36b75c07e84c444"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "语文",
+            "edition": "Knowhow 高中语文课标补充",
+            "volume": "选修",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 2,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "语文",
+            "edition": "Knowhow 高中语文课标补充",
+            "volume": "选择性必修",
+            "registered_topics": 3,
+            "observation_only": 0,
+            "with_page_reference": 3,
+            "with_page_anchored_practice": 3,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 1
+      },
+      "math": {
+        "proof": {
+          "freeze": "9d5c1d192eab2d156552c0b0518ec0d0204a5d1afe0323d7b7f7b24fb1f339bc",
+          "append": "5289ec55590636e8b7c22d103e73c67a291e5e612068bb2e1a2295625c345f4c",
+          "verified": "ea27382bcf50297601673535fd454345d61834ea294e482f4d6345a8c46a330d",
+          "activities": 5,
+          "new_questions": 1,
+          "reused_questions": 9,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://www.itl.nist.gov/div898/software/dataplot/refman1/ch3/t_test.pdf#page=5",
+            "printed_page": 112,
+            "file_page": 5,
+            "sha256": "8c9097d9bdf4c73c2b1debb0fa195473871522c204a9c407afa54e315c7dc186"
+          }
+        ],
+        "original_web_sections": [
+          {
+            "url": "https://tudelft.roelofkoekoek.nl/teaching/linalg/matrices/applications.html",
+            "sha256": "9ce7dcc9e4eb750ee47de713fa24f2b043d08ff648fff1154bfcab3f9e103c7f"
+          },
+          {
+            "url": "https://web.uniarts.fi/akustiikka/index3cef.html?id=38&la=en#cent",
+            "sha256": "6f2473c6a83617963f50f88b088a65f929b4fba7a320eee658505ec440a47433"
+          },
+          {
+            "url": "https://www.statcan.gc.ca/en/customized-products-services/custom-surveys/questions-to-ask",
+            "sha256": "7f708ae2a6956f7201c03863a19a1188d0cdf45d06596150de7d56033c0ed02e"
+          },
+          {
+            "url": "https://undergroundmathematics.org/introducing-calculus/average-speed/averages",
+            "sha256": "8e39fcb0d4630e3f74cc58485f9ac0cd9aa179226566b78c4cde5a67f0350be4"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "代尔夫特理工大学公开课程 · 选修拓展",
+            "volume": "Roelof Koekoek · Linear Algebra",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows"
+            ]
+          },
+          {
+            "subject": "数学",
+            "edition": "剑桥高中数学教学项目 Underground Mathematics · 选修拓展",
+            "volume": "Introducing Calculus · Average speed",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time"
+            ]
+          },
+          {
+            "subject": "数学",
+            "edition": "加拿大统计局调查方法指南 · 选修拓展",
+            "volume": "Questions to ask about surveys",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design"
+            ]
+          },
+          {
+            "subject": "数学",
+            "edition": "美国国家标准与技术研究院公开统计手册 · 选修拓展",
+            "volume": "Dataplot Reference Manual · Volume 1",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "数学",
+            "edition": "赫尔辛基艺术大学西贝柳斯学院音乐声学教材 · 选修拓展",
+            "volume": "Basics of Acoustics",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "math.elective-compare-tunings-by-the-log-frequency-ratio-in-cents"
+            ]
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "physics": {
+        "proof": {
+          "freeze": "62855b79dd4af5ac0a5a58bd5faf3de72e8160147de650d1e87d655d8c0e9b74",
+          "append": "f91c7f6a80e43c8d7586aef19de4e4eb75a7fe7da2c056201d9320a70a21873e",
+          "verified": "7376fde70a5b0d808299bc1c7fddf6ae53bf8309bd5dcd586311ec6c01306b55",
+          "activities": 3,
+          "new_questions": 0,
+          "reused_questions": 6,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "original_web_sections": [
+          {
+            "url": "https://www.energy.gov/science/doe-explainssuperconductivity",
+            "sha256": "8a46f4ac0fd28777b82b2c2ee28892cdbe89e04fc692a3b594d9109cfdcbd2ae"
+          },
+          {
+            "url": "https://www.eia.gov/kids/what-is-energy/sources-of-energy.php",
+            "sha256": "307605efa538fa2279f67798769b363a84e3d8efb76152c002a038f566519e4e"
+          },
+          {
+            "url": "https://www.eia.gov/kids/what-is-energy/sources-of-energy.php",
+            "sha256": "307605efa538fa2279f67798769b363a84e3d8efb76152c002a038f566519e4e"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "物理",
+            "edition": "美国能源信息署（高中选修拓展资料）",
+            "volume": "Energy Kids",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "physics.compare-renewable-supply-by-delivered-service-and-timing",
+              "physics.trace-household-energy-through-supplier-and-carrier"
+            ]
+          },
+          {
+            "subject": "物理",
+            "edition": "美国能源部（高中选修拓展资料）",
+            "volume": "DOE Explains",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence"
+            ]
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 0
+      }
+    },
+    "new_topics": 0,
+    "new_questions": 2,
+    "new_links": 4,
+    "cross_subject_links": 2,
+    "reused_questions": 34,
+    "question_types": {
+      "choice": 33,
+      "number": 3
+    },
+    "retained_source_scope": "语文用2025年修订正式课标完整原件。英语在校本选修里使用经核实的现行出版社书影。数学按 NIST 手册印刷页标 3-112 复算双侧概率，并加入大学及统计机构的课程原网页。物理引用美国能源部和能源信息署的原网页。网页练习按相应章节登记。",
+    "verification": {
+      "release_sha256": "37cda3c4048080d6c4e0bd843184d787ce471c245b4f6d82f40e7b8595a08c67",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 327,
+        "interrupted": 18,
+        "edges": 4,
+        "activities": 18,
+        "correct_grades": 72,
+        "incorrect_grades_with_feedback": 36,
+        "completed_corrected_retries": 18,
+        "resumed_after_restart": 18,
+        "browser_graded": 36,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 18,
+        "browser_history_resumed": 18,
+        "separate_platform_and_direct_url": 12,
+        "sole_direct_url": 6
+      },
+      "sqlite_completed": 204,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r119-qa-run-20261211-105345-143786\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 4,
+      "cross_subject_browser_checks": 2,
+      "linked_components": 1,
+      "isolated_topics": 0
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,528 个知识点，8,527 个已有同页基础和迁移题。按版本和册次计，九科仍有 416 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,528 个知识点，8,527 个已有同页基础和迁移题。按版本和册次计，九科仍有 405 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

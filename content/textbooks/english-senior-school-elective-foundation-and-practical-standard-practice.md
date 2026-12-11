@@ -2,7 +2,7 @@
 
 在高中英语的高一、高二或高三选择“Knowhow 高中英语校本选修”，再选择“基础类”或“实用类”。课标第9页允许这两类课程在高中三年的任何学期选修。知识点原建议年级和原有单元入口保持不变，以下是面向高中学生的复习或实用选练。
 
-基础类登记17个知识点，其中10个已有同页基础与迁移题（8个据课标，2个据下列 BBC 讲义），7个仍待配；实用类登记9个知识点，本页1个已有同页题组，8个仍待配。下表9组课标选练共18道原题，另有4道原题用于 BBC 讲义。
+基础类登记17个知识点，其中14个已有同页基础与迁移题（8个据课标，2个据 BBC 讲义，4个据国内英语学生用书），3个仍待配；实用类登记9个知识点，其中2个已有同页题组，7个仍待配。下表9组课标选练共18道原题，另有4道原题用于 BBC 讲义。
 
 | 校本册次 | 课标印刷页与要求 | 选练 |
 | --- | --- | --- |
@@ -26,5 +26,17 @@
 - [在确认信息时配对助动词、肯否与主语](https://downloads.bbc.co.uk/learningenglish/towardsadvanced/unit_28/bbc_masterclass_28_question_tags.pdf#page=1)：页中说明附加问句用于询问或确认，并示范助动词、代词和肯否形式如何与陈述句配合。基础题检查复数主语，迁移题把情态动词用于核对训练安排。
 
 两组题均为既有原创；不要求观看视频，也不把外部讲义记作中国课程标准或国内出版社教材的正文。
+
+### 国内英语学生用书的校本选练
+
+五个选练沿用十道原题。拼读补习采用小学和初中原页，高中学生仍可在基础类中选练。连读题评的是书面词界标记，实际朗读另行评价。
+
+| 校本类别 | 来源与页码 | 选练内容 |
+|---|---|---|
+| 基础类 | [人教高中必修第一册第110页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/117.jpg) | 用关系代词指明要找的人或物 |
+| 基础类 | [人教高中必修第二册第39页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/46.jpg) | 标记词末辅音与下一个词首元音的连读 |
+| 实用类 | [人教高中选择性必修第二册第83页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/90.jpg) | 核对旅游宣传中的承诺和适用条件 |
+| 基础类 | [人教小学三年级下册第6页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/11.jpg) | 用 a 和 a-e 对比推断新词读音 |
+| 基础类 | [译林初中七年级上册第25页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f7701cb-d16d-4b3e-c46d-06c3042dec5c.t/zh-CN/1787711148521/transcode/image/26.jpg) | 按词中短元音给新词归类 |
 
 [高中英语导读](../standards/english.md) · [提高类原页选练](english-senior-school-elective-advanced-standard-practice.md)

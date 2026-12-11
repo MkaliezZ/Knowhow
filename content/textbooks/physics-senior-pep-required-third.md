@@ -255,3 +255,11 @@
 ## 册末补充练习
 
 - 从端电压—电流图的截距和负斜率求电动势、内阻。[教材第 133 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=138)
+
+## 超导证据与能源来源补充选练
+
+在高三物理按资料名选择三个网页练习。读超导材料的两类观测，再按家庭与村庄的虚构记录分别追溯电力来源及利用时段。
+
+- 超导证据 · 核对电阻转变和磁响应。能源部原网页描写临界温度以下的直流电阻和转变态的排磁证据。练习比较单次仪表读数与两类观测。 [资料原文](https://www.energy.gov/science/doe-explainssuperconductivity)
+- 可再生能源 · 比较发电与需求窗口。原网页用日照说明能源来源的可用时段。练习按题设的负荷和调节条件计算实际能替代的发电量。 [资料原文](https://www.eia.gov/kids/what-is-energy/sources-of-energy.php)
+- 一次能源与终端购电 · 从当期资料追溯来源。原网页区分原始能源与由其转化的电力。用题中的本月供电披露核算可再生份额，比较替换前后的能源记录。 [资料原文](https://www.eia.gov/kids/what-is-energy/sources-of-energy.php)

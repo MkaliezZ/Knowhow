@@ -109551,6 +109551,21 @@
             "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs.modelread-tail-basic",
             "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs.modelread-tail-transfer"
           ]
+        },
+        {
+          "name": "美国国家标准与技术研究院公开统计手册 · 选修拓展",
+          "volume": "Dataplot Reference Manual · Volume 1",
+          "grade": 12,
+          "band": "高中",
+          "unit": "SIGN TEST · Description 与 Two Sample Paired Sign Test",
+          "chapter": "配对符号检验 · 由非零差计数复算双侧概率",
+          "location": "原页标 3-112，PDF 第 5 页。读取程序中的有效对数和正负计数，再用独立等可能的题设复算两侧尾部。",
+          "reference": "https://www.itl.nist.gov/div898/software/dataplot/refman1/ch3/t_test.pdf#page=5",
+          "diagnostic_questions": [
+            "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs.q1",
+            "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs.r119-dataplot-two-sided-tail"
+          ],
+          "reader": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/signtest.htm"
         }
       ]
     },
@@ -109959,6 +109974,20 @@
             "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows.modelread-flow-basic",
             "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows.modelread-flow-transfer"
           ]
+        },
+        {
+          "name": "代尔夫特理工大学公开课程 · 选修拓展",
+          "volume": "Roelof Koekoek · Linear Algebra",
+          "grade": 12,
+          "band": "高中",
+          "unit": "The open Leontief input-output model in economics",
+          "chapter": "投入产出模型 · 从矩阵一行计算部门最终需求",
+          "location": "在大学课程原网页读出单位产出投入量，按供应部门累加中间需求，再用总产出减去这笔需求。",
+          "reference": "https://tudelft.roelofkoekoek.nl/teaching/linalg/matrices/applications.html",
+          "diagnostic_questions": [
+            "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows.q1",
+            "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows.modelread-flow-transfer"
+          ]
         }
       ]
     },
@@ -110152,6 +110181,20 @@
           "chapter": "选修 C 类 · 数学模型 · 费用、产出与等级模型 · 依据总路程与总用时选择平均速度",
           "location": "印刷第 2 页 · 第 3 节 · 相等路程的调和平均",
           "reference": "https://people.csail.mit.edu/ddeford/Crossroads_pdfs/Harmonic_Mean.pdf#page=2",
+          "diagnostic_questions": [
+            "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time.modelread-speed-basic",
+            "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time.modelread-speed-transfer"
+          ]
+        },
+        {
+          "name": "剑桥高中数学教学项目 Underground Mathematics · 选修拓展",
+          "volume": "Introducing Calculus · Average speed",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Averages · Equal distance 与 Equal time",
+          "chapter": "平均速率 · 用总路程和总用时区分等距与等时",
+          "location": "课程原网页分别用等距行程和等时行程推导平均速率。练习从同一对分段速度找两种权重的依据。",
+          "reference": "https://undergroundmathematics.org/introducing-calculus/average-speed/averages",
           "diagnostic_questions": [
             "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time.modelread-speed-basic",
             "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time.modelread-speed-transfer"
@@ -110377,6 +110420,20 @@
           "chapter": "第六章 统计 · 抽样中的系统误差 · 第152页 · 用分母、不答记录和调查对象限定报告结论",
           "location": "印刷第 152 页 · 核对计划访问和实际应答的分母，并辨认名录覆盖和选择性应答是否同时影响结果。",
           "reference": "https://jks-ai.bdfz.net/pdf/b9b57499-3594-4ae3-a33b-4c440739c28a#page=161",
+          "diagnostic_questions": [
+            "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.q1",
+            "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.bnu-survey-p152-transfer"
+          ]
+        },
+        {
+          "name": "加拿大统计局调查方法指南 · 选修拓展",
+          "volume": "Questions to ask about surveys",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Survey samples / Survey errors / Interpreting survey results",
+          "chapter": "调查读数 · 按有效作答者和抽样框限定百分比",
+          "location": "原网页依次审查应答率、调查对象和名录覆盖。练习从题给人数重建分母，并把结论限于有证据的作答者。",
+          "reference": "https://www.statcan.gc.ca/en/customized-products-services/custom-surveys/questions-to-ask",
           "diagnostic_questions": [
             "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.q1",
             "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.bnu-survey-p152-transfer"
@@ -112342,6 +112399,21 @@
             "math.elective-compare-tunings-by-the-log-frequency-ratio-in-cents.artmath-fifth-basic",
             "math.elective-compare-tunings-by-the-log-frequency-ratio-in-cents.artmath-fifth-transfer"
           ]
+        },
+        {
+          "name": "赫尔辛基艺术大学西贝柳斯学院音乐声学教材 · 选修拓展",
+          "volume": "Basics of Acoustics",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Hertz, cent and decibel",
+          "chapter": "音分与五度 · 用频率比比较不同起音",
+          "location": "原网页用同一频率比比较两个音区，用纯五度和十二平均律举例。练习按音分量化差异，检查整体移调的影响。",
+          "reference": "https://web.uniarts.fi/akustiikka/index3cef.html?id=38&la=en#cent",
+          "diagnostic_questions": [
+            "math.elective-compare-tunings-by-the-log-frequency-ratio-in-cents.q1",
+            "math.elective-compare-tunings-by-the-log-frequency-ratio-in-cents.q2"
+          ],
+          "reader": "https://web.uniarts.fi/akustiikka/index3cef.html?id=38&la=en"
         }
       ]
     },
@@ -156402,6 +156474,18 @@
       "unlocks": "geography.china-marine-economy-value-added-and-comparison-denominators",
       "strength": "helpful",
       "reason": "把核算状态、发布版本和金额单位随数值一起登记，再读取海洋经济公报的增加值、份额与增速口径。"
+    },
+    {
+      "prerequisite": "arts.count-semitones-to-distinguish-major-and-minor-seconds",
+      "unlocks": "math.elective-compare-tunings-by-the-log-frequency-ratio-in-cents",
+      "strength": "helpful",
+      "reason": "先在乐谱上数出半音步数，再按平均律每个半音的音分比较纯五度和平均律五度。"
+    },
+    {
+      "prerequisite": "math.compute-route-average-speed-with-time-weights-and-zero-speed-stops",
+      "unlocks": "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time",
+      "strength": "helpful",
+      "reason": "先用整段路程除以整段时间，再在每段行程距离相同的条件下把用时换成速率的倒数。"
     }
   ],
   "questions": [
@@ -472598,6 +472682,22 @@
       "prompt": "附表 1 列 2024 年 GDP 为 1348066.2 亿元、2025 年为 1401879.2 亿元。课堂模拟中，后一版把 2025 年的数据调低 1200 亿元，2024 年数值照旧。按这套更新后的数值，2025 年较 2024 年的表列金额多多少亿元？",
       "hint": "先从 2025 年初步核算值减去模拟调整额，再减去相同口径下的 2024 年值。",
       "feedback": "模拟更新后相差 1401879.2－1200－1348066.2＝52613 亿元。原表的差额为 53813 亿元。发布版本变动会改变表列差额。"
+    },
+    {
+      "id": "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs.r119-dataplot-two-sided-tail",
+      "topic": "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "手册的配对数据剔除零差后，11 对中有 2 个负差和 9 个正差。假定各非零差的符号独立且正负等可能。研究事先关注任意方向的变化，按精确二项分布，两侧同样极端的结果合计概率是多少？",
+      "options": [
+        "67/2048，只累加负差不超过 2 个的情况。",
+        "134/2048，合计负差不超过 2 或不小于 9 的情况。",
+        "2/11，直接用实际负差个数除以有效对数。"
+      ],
+      "correct": 1,
+      "hint": "在 11 对差中给每个符号分配正负等可能。列出负号为 0、1、2 的序列数，再计入对称的另一侧。",
+      "feedback": "单侧有 1＋11＋55＝67 个等可能序列，双侧有 134 个，分母为 2¹¹＝2048。精确双侧概率约为 0.0654，按 5% 门槛不能拒绝等可能假设。"
     }
   ]
 }

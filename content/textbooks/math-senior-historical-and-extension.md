@@ -186,3 +186,13 @@
 ## 用人口记录估计年度倍率
 
 [《黄石统计年鉴2025》第 2 页](https://www.huangshi.gov.cn/sjfb/tjnj/202605/P020260513319723574907.pdf#page=14)转载全国统计公报。用年末总量与比上年末的减少量还原上一年人口，计算同一范围内的一年倍率。迁移题给出另外一组人口记录，用留出的年份核对预测误差。
+
+## 从原资料复核统计和数学模型
+
+在高三数学选相应资料与章目。符号检验练习先剔除零差，再按双侧定义直接求和。手册的示例采用其印刷的临界值做法，本练习的结论采用题设中的精确双侧概率。
+
+- 配对符号检验 · 由非零差计数复算双侧概率。原页标 3-112，PDF 第 5 页。读取程序中的有效对数和正负计数，再用独立等可能的题设复算两侧尾部。 [资料原文](https://www.itl.nist.gov/div898/software/dataplot/refman1/ch3/t_test.pdf#page=5)
+- 投入产出模型 · 从矩阵一行计算部门最终需求。在大学课程原网页读出单位产出投入量，按供应部门累加中间需求，再用总产出减去这笔需求。 [资料原文](https://tudelft.roelofkoekoek.nl/teaching/linalg/matrices/applications.html)
+- 音分与五度 · 用频率比比较不同起音。原网页用同一频率比比较两个音区，用纯五度和十二平均律举例。练习按音分量化差异，检查整体移调的影响。 [资料原文](https://web.uniarts.fi/akustiikka/index3cef.html?id=38&la=en#cent)
+- 调查读数 · 按有效作答者和抽样框限定百分比。原网页依次审查应答率、调查对象和名录覆盖。练习从题给人数重建分母，并把结论限于有证据的作答者。 [资料原文](https://www.statcan.gc.ca/en/customized-products-services/custom-surveys/questions-to-ask)
+- 平均速率 · 用总路程和总用时区分等距与等时。课程原网页分别用等距行程和等时行程推导平均速率。练习从同一对分段速度找两种权重的依据。 [资料原文](https://undergroundmathematics.org/introducing-calculus/average-speed/averages)
