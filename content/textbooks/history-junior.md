@@ -2,12 +2,12 @@
 
 在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
 
-六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。696 项活动共使用 1,372 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。701 项活动共使用 1,381 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
 
 | 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 | 本册在库点 | 已配本册题组 | 待配知识点 |
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
 | [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 103 | 95 | 95 | 0 |
-| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 108 | 106 | 106 | 0 |
+| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 113 | 109 | 109 | 0 |
 | [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 112 | 110 | 110 | 0 |
 | [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 121 | 111 | 111 | 0 |
 | [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 118 | 113 | 113 | 0 |
@@ -358,3 +358,17 @@
 | [第41页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/46.jpg) | 在同一学派中区分两位思想家的着重点 |
 | [第42页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/47.jpg) | 从讲学、文本和回应辨认思想交流 |
 | [第44页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/49.jpg) | 分开天象原记录与历法规则 |
+
+## 七年级下册第13课的五项史料阅读
+
+在「第13课 辽宋夏金元时期的对外交流」下，可以分别选择下列五页。教材保留了所引旅行记录、不同主题的交通图、港口考古和沉船材料各自能够回答的问题。模拟名录与交易数字在题面另给。
+
+| 印刷页 / PDF 页 | 学生任务 |
+| --- | --- |
+| [71 / 76](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=76) | 区分旅行者所述城市与可推广的范围 |
+| [72 / 77](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=77) | 比较宋元交通图前先对齐主题与图例 |
+| [73 / 78](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=78) | 从交往对象数量判断联系范围 |
+| [74 / 79](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=79) | 用码头、瓷器与航运遗迹说明港口角色 |
+| [75 / 80](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=80) | 核对沉船发现总件数与已出水完整瓷器的范围 |
+
+宋元贸易伙伴名录能说明交往对象的范围。温州朔门古港的出土物连同码头遗迹支持港口功能判断。“南海一号”一页的两组数字分别统计已发现文物和其中已出水的完整瓷器，还原原船装载比例需要另外的证据。

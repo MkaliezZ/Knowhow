@@ -47165,6 +47165,36 @@
             "english.read-an-expedition-diary-with-problems-responses-and-limits.appendix5-recognize-a-supported-observation-and-a-future-expectation",
             "english.read-an-expedition-diary-with-problems-responses-and-limits.appendix5-ask-a-reporter-question-that-checks-the-remaining-gap"
           ]
+        },
+        {
+          "name": "北师大版高中英语（2019年版）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "Unit 5 Humans and Nature",
+          "chapter": "Lesson 3 Race to the Pole · Read and Explore · 第2题续文 · 第37页 · 区分路上实际完成的采集与后来得到的研究结论",
+          "location": "印刷第37页（电子第40图）。返程叙述写队员在受阻时仍收集、携带岩石，随后交代这些材料后来带来的地质发现；采集时刻与结论形成的时刻可从同页区分。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8c5c17e-8444-4b76-ba3a-5d6a9fce30e1.t/zh-CN/1787023703372/transcode/image/40.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f8c5c17e-8444-4b76-ba3a-5d6a9fce30e1&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.read-an-expedition-diary-with-problems-responses-and-limits.appendix5-identify-the-date-place-and-response-from-an-ice-sheet-note",
+            "english.read-an-expedition-diary-with-problems-responses-and-limits.bnu-r2-u5-p37-transfer"
+          ]
+        },
+        {
+          "name": "北师大版高中英语（2019年版）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "Unit 5 Humans and Nature",
+          "chapter": "Lesson 3 Race to the Pole",
+          "location": "印刷第37页（电子第40图）。返程叙述写队员在受阻时仍收集、携带岩石，随后交代这些材料后来带来的地质发现；采集时刻与结论形成的时刻可从同页区分。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8c5c17e-8444-4b76-ba3a-5d6a9fce30e1.t/zh-CN/1787023703372/transcode/image/40.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f8c5c17e-8444-4b76-ba3a-5d6a9fce30e1&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.read-an-expedition-diary-with-problems-responses-and-limits.appendix5-identify-the-date-place-and-response-from-an-ice-sheet-note",
+            "english.read-an-expedition-diary-with-problems-responses-and-limits.bnu-r2-u5-p37-transfer"
+          ]
         }
       ]
     },
@@ -105684,6 +105714,21 @@
       "hint": "A number is useful only after you match it to the event in the question.",
       "feedback": "The reading box recommends scanning for dates and names. Nearby words distinguish a date for one event from a height or a date for another event.",
       "transfer": false
+    },
+    {
+      "id": "english.read-an-expedition-diary-with-problems-responses-and-limits.bnu-r2-u5-p37-transfer",
+      "topic": "english.read-an-expedition-diary-with-problems-responses-and-limits",
+      "transfer": true,
+      "prompt": "虚构野外日志写道：“Ice covered the north path. We labelled the samples at camp. Months later, tests showed that two samples came from the same layer.” 哪句摘要保留了当天行动与后来才得到的证据？",
+      "type": "choice",
+      "options": [
+        "The team labelled samples in camp. Later tests linked two of them to one layer.",
+        "The team reached the north path and identified the layer that day.",
+        "The team stayed in camp because tests had already proved the samples identical."
+      ],
+      "hint": "比较当天的过去时动作与 Months later 后的结果。",
+      "feedback": "日志只确认队员在营地给样品编号。相同地层的判断来自几个月后的检测，文中也没有宣布北路恢复。",
+      "correct": 0
     }
   ]
 }

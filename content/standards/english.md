@@ -1,5 +1,7 @@
 # 英语课标和教材的逐项核对
 
+北师大版高中英语必修第二册第36–39、47页设有6组选练，可分别进入极地叙事、构词和单元自测。 [本册原页与题号](../textbooks/english-senior-bnu-required2.md)
+
 人教高中英语选择性必修第二册补入第 7、101 页选练，区分观察中的条件和结果，并理解 seem 如何保留暂定语气。 [本册观察条件与暂定结论](../textbooks/english-senior-pep-selective.md#观察条件与暂定结论)
 
 高中英语校本选修提高类新增 12 项，可从语音、语篇或语法项目表进入，重音题沿用两段已登记录音。人教小学六下第 4 页新增一项计划表达，可从原对话栏目进入。 [高中提高类](../textbooks/english-senior-school-elective-advanced-standard-practice.md) · [小学英语六下](../textbooks/english-primary-pep-grade6-lower.md)

@@ -78,7 +78,7 @@
 
 人教二下数学的 46 个在库点全部配齐本册原页题组，覆盖七个目录板块。高中地理《自然地理基础》的 49 个在库点也已配齐，含山区道路、同转角的自转路程、溶质淋溶和地图中时令水体的判读。 [二下数学](../../content/textbooks/math-primary-pep-two-lower.md) · [自然地理基础](../../content/textbooks/geography-senior-pep-physical-foundations.md)
 
-物理现有 664 个知识点，全部能从教材、课标或有页码的资料进入同页基础题和迁移题。高中选择性必修第一册的 67 个在库点均已配齐本册题组，含课题研究中的斜面摆。三个高中选修系列另外补齐 10 个在库点，手机发展与智能手机功能分两条课标要求选练。 [物理选择性必修第一册](../../content/textbooks/physics-senior-pep-select-first.md) · [高中物理选修课标原页](../../content/standards/physics-elective-page-practice.md)
+物理现有 685 个知识点，全部能从教材、课标或有页码的资料进入同页基础题和迁移题。高中选择性必修第一册的 67 个在库点均已配齐本册题组，含课题研究中的斜面摆。三个高中选修系列另外补齐 10 个在库点，手机发展与智能手机功能分两条课标要求选练。 [物理选择性必修第一册](../../content/textbooks/physics-senior-pep-select-first.md) · [高中物理选修课标原页](../../content/standards/physics-elective-page-practice.md)
 
 人教三上数学的 47 个、高中英语必修第一册的 60 个在库知识点均有本册原页基础题和迁移题。数学第 95–97 页接入航线里程、分数墙和同一路线的路段距离。英语第 8 页让学生换一种说法解释人物习惯，第 39 页区分课文明说、根据文字推断和读者自己的经验。 [三上数学](../../content/textbooks/math-primary-pep-three-upper.md) · [高中英语必修第一册](../../content/textbooks/english-senior-pep-required-first-activities.md)
 
@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,453 个知识点，其中 8,451 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 503 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,461 个知识点，其中 8,459 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 499 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、物理、历史和生物新增 24 项教材原页选练、8 个知识点和 33 道诊断题，补齐 4 处已登记册次缺口。新增 18 条先修关系，其中 6 条跨科。英语读极地探险叙事，物理用手摇发电和磁带资料判断电流方向与信号，历史比较宋元海路、旅行记和实物证据。高中生物用课本资料检验神经调节、稳态与进化解释。 [北师大英语必修二](../../content/textbooks/english-senior-bnu-required2.md) · [九年级物理磁生电](../../content/textbooks/physics-junior-pep-nine.md#手摇发电机磁记录和动圈式话筒) · [七下历史对外交流](../../content/textbooks/history-junior.md#七年级下册第13课的五项史料阅读) · [北师大生物遗传与进化](../../content/textbooks/biology-senior-pep-inheritance.md#北师大版遗传与进化对读) · [浙科生物稳态与调节](../../content/textbooks/biology-senior-pep-homeostasis.md#浙科版稳态与调节对读)
 
 数学、生物、地理和道德与法治从现行教材原页新增 25 项选练、14 个知识点和 42 道诊断题。新增 18 条先修关系，其中 5 条跨科。九上数学练旋转弦长、坐标面积和两次反射。七下生物读芽、根和小麦各阶段需水量。八下地理用原图辨认青藏地区的湿地形成、河源考察和保护范围。三下道法练核对误会、安排发言机会、开口准备和换位协商。 [九上数学旋转](../../content/textbooks/math-junior-pep-nine-upper.md#第二十八章习题中的旋转与面积) · [七下生物植株的生长](../../content/textbooks/biology-junior-pep-seven-lower.md#第二节植株的生长怎样读图读表) · [八下地理青藏地区](../../content/textbooks/geography-junior-pep-eight-lower.md#第十章两节的读图与资料推理) · [三下道法交往](../../content/textbooks/civics-grade3.md#三年级下册--倾听表达和换位)
 

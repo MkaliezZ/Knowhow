@@ -285346,6 +285346,36 @@
             "english.compare-school-accounts-by-shared-fields-and-scope.jijiao7-lower-schools-table-basic",
             "english.compare-school-accounts-by-shared-fields-and-scope.jijiao7-lower-schools-table-transfer"
           ]
+        },
+        {
+          "name": "北师大版高中英语（2019年版）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "Unit 5 Humans and Nature",
+          "chapter": "Lesson 3 Race to the Pole · Read and Explore · 第3题双栏表 · 第38页 · 按两队同一行程阶段填表后再比较",
+          "location": "印刷第38页（电子第41图）。第3题横向分Scott与Amundsen两队，纵向分出发前、去程、到达目的地、返程等。练习使用新记录来检验学习者能否按同一阶段比较。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8c5c17e-8444-4b76-ba3a-5d6a9fce30e1.t/zh-CN/1787023703372/transcode/image/41.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f8c5c17e-8444-4b76-ba3a-5d6a9fce30e1&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.compare-school-accounts-by-shared-fields-and-scope.bnu-r2-u5-p38-basic",
+            "english.compare-school-accounts-by-shared-fields-and-scope.bnu-r2-u5-p38-transfer"
+          ]
+        },
+        {
+          "name": "北师大版高中英语（2019年版）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "Unit 5 Humans and Nature",
+          "chapter": "Lesson 3 Race to the Pole",
+          "location": "印刷第38页（电子第41图）。第3题横向分Scott与Amundsen两队，纵向分出发前、去程、到达目的地、返程等。练习使用新记录来检验学习者能否按同一阶段比较。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f8c5c17e-8444-4b76-ba3a-5d6a9fce30e1.t/zh-CN/1787023703372/transcode/image/41.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f8c5c17e-8444-4b76-ba3a-5d6a9fce30e1&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.compare-school-accounts-by-shared-fields-and-scope.bnu-r2-u5-p38-basic",
+            "english.compare-school-accounts-by-shared-fields-and-scope.bnu-r2-u5-p38-transfer"
+          ]
         }
       ]
     },
@@ -516774,6 +516804,36 @@
       "correct": 2,
       "hint": "Keep the words spoken inside the quotation marks and place the speaker tag after them.",
       "feedback": "The guide says only “We have one clue”. The comma ends the quoted statement before the tag."
+    },
+    {
+      "id": "english.compare-school-accounts-by-shared-fields-and-scope.bnu-r2-u5-p38-basic",
+      "topic": "english.compare-school-accounts-by-shared-fields-and-scope",
+      "transfer": false,
+      "prompt": "两所学校分别发表本校队伍的英文行程卡：“Red: reached North Point on 8 May; returned to camp on 12 May.” “Blue: reached North Point on 9 May; returned to camp on 11 May.” 对照表里 Arrival at the destination 一行该怎么填？",
+      "type": "choice",
+      "options": [
+        "Red — 8 May；Blue — 11 May",
+        "Red — 8 May；Blue — 9 May",
+        "Red — 12 May；Blue — 11 May"
+      ],
+      "hint": "两栏比较的都是抵达 North Point 的日期。",
+      "feedback": "8日和9日对应到达目的地。12日和11日均是回到营地的日期，应放在返程记录中。",
+      "correct": 1
+    },
+    {
+      "id": "english.compare-school-accounts-by-shared-fields-and-scope.bnu-r2-u5-p38-transfer",
+      "topic": "english.compare-school-accounts-by-shared-fields-and-scope",
+      "transfer": true,
+      "prompt": "甲校本次行程报告说：“Team A reached the island on Friday and got home on Monday.” 乙校本次行程报告说：“Team B left on Thursday and reached the island on Saturday.” 哪项比较受两份记录同时支持？",
+      "type": "choice",
+      "options": [
+        "B finished its return first because it set out on Thursday.",
+        "B and A took the same time to get home because both reached the island.",
+        "A reached the island before B. The reports do not say which team got home first."
+      ],
+      "hint": "把到岛、出发、回家分成不同字段，检查每个比较是否有两队的记录。",
+      "feedback": "到岛这一行有周五和周六，A先到。B的回家时间缺失，单凭出发时间无法比较两队返程先后。",
+      "correct": 2
     }
   ]
 }

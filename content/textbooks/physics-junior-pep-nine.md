@@ -1,6 +1,6 @@
 # 人教版九年级全一册物理逐页选练
 
-本册登记的 74 个知识点均有本册原页题组。76 个入口分布在 63 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择物理、初中、9 年级、人教版（2022课标）和九年级全一册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 87 个知识点均有本册原页题组。89 组独立练习分布在 70 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择物理、初中、9 年级、人教版（2022课标）和九年级全一册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 106 页先检查开关切换时原支路端电压是否变化，再用干路电流找到新增支路的电流。
 
@@ -237,6 +237,22 @@
 | --- | --- | --- |
 | [第 168 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/175.jpg) | 用单一反向对照判断感应电流方向变化 | 结合本页的感应电流，在导体与磁场布置基本相同的情况下测试改变运动方向或磁场方向，使用指针瞬时偏转比较感应方向。 |
 | [第 168 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/175.jpg) | 用磁通变化解释感应电流 | 结合本页的感应电流、磁场，判断闭合电路中哪类线圈和磁体运动能产生感应电流。 |
+
+### 手摇发电机、磁记录和动圈式话筒
+
+先从两只方向相反的指示灯判断电流是否换向，再沿铜环、电刷和灯泡检查外接回路。磁带题用磁粉保留的信息解释录音和放音，话筒题沿膜片、线圈和磁体追踪电信号。
+
+| 印刷页 | 原页位置 | 选练内容 |
+| --- | --- | --- |
+| [第 169 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/176.jpg) | 图20.6-5 | 用反向并联的两个指示灯检验电流是否换向 |
+| [第 169 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/176.jpg) | 手摇发电机演示第2步 | 保持发电教具和负载相同，比较转速与灯泡亮度 |
+| [第 169 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/176.jpg) | 图20.6-6 | 沿铜环和电刷追踪发电机线圈到灯泡的回路 |
+| [第 170 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/177.jpg) | 磁记录与图20.6-8 | 按录音、保存和放音分清磁带中的信号转换 |
+| [第 170 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/177.jpg) | 图20.6-7 | 沿水流、水轮机与发电机追踪水电的能量变化 |
+| [第 171 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/178.jpg) | 练习第5题 | 按完整波形周期求交变电流换向次数 |
+| [第 171 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/178.jpg) | 图20.6-10 | 从动圈式话筒图追踪膜片、线圈和电信号 |
+
+练习第 5 题分开数周期与换向。按题设交流波形，每完整经过一个周期，方向改变两次。
 
 ## 电磁波的海洋
 

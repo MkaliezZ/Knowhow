@@ -103,3 +103,16 @@
 **为根的重力反应排出证据次序。** 用四张课堂示意卡作图。卡片分别描述横放前的幼根、横放后根冠细胞内淀粉体位置的变化、伸长区两侧生长差异和稍后的向下弯曲。给每张卡标注观察部位与先后，再画出一株始终竖放的参照幼根。 [教材第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec6ab12c-0b06-43a5-bf62-ee90b619f607.t/zh-CN/1787023133369/transcode/image/117.jpg)
 
 教师核阅学生作品。交一张时序图，区分直接看见的变化和对感受机制的推断，并写明只提供最后一张照片时，哪一步仍查不出来。
+
+## 浙科版《稳态与调节》对读
+
+选择「生物 → 高中 → 11 年级 → 浙科版 → 选择性必修1 稳态与调节」。下表按这册教材的印刷页排列。
+
+| 教材原页 | 学生可以判断的内容 |
+| --- | --- |
+| [第 22 页，用距离差和延迟差核算信号速度](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2.t/zh-CN/1787291654950/transcode/image/30.jpg) | 教材第22页的历史记录按两段路程之差和相应反应时间之差求平均传导速度，记载值为27.25米/秒。题内另给模型数值，两段延迟使用相同起算规则。 |
+| [第 64 页，联读传送途径、反应速度和作用时间](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2.t/zh-CN/1787291654950/transcode/image/72.jpg) | 表3-1把反射弧、体液运输同反应速度、作用范围和持续时间并列。面对一个记录，可以先查信号怎样到达目标，再解读快慢等线索。 |
+| [第 66 页，分开评价运动表现数据和长期健康主张](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2.t/zh-CN/1787291654950/transcode/image/74.jpg) | 本页讨论体育赛事中滥用激素类物质的风险，并提示甄别资料来源。成绩、身体内调节与长期健康属于不同的评价项目。练习只审读宣传中提供的证据。 |
+| [第 67 页，分开读取室温、皮肤温度和身体温度](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2.t/zh-CN/1787291654950/transcode/image/75.jpg) | 教材同图标明室内、身体、皮肤三种温度。室温从18℃升至28℃的阶段，皮肤温度随之上升，身体温度保持相对稳定。图线没有分别测量所有产热与散热渠道。 |
+
+2021年1月第1版，2026年7月第11次印刷。 [本册国家平台入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2&catalogType=tchMaterial&subCatalog=dzjc)
