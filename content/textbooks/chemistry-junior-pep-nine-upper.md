@@ -1,6 +1,6 @@
 # 人教版九年级上册化学逐页选练
 
-本册已登记的 73 个知识点均有基础题、迁移题和可核对的印刷页，使用了 57 个不同书页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
+本册已登记的 75 个知识点均有基础题、迁移题和可核对的印刷页，使用了 58 个不同书页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 辨认氧化物先看样品是不是一种化合物，再数元素种类。读相对原子质量时，要找出用于比较的质量基准。比较沸点时，先读表头注明的压强。
 
@@ -125,3 +125,15 @@
 | [76 页，从多个周期的分类记录辨认重复特点和例外](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/83.jpg) | 本页要求查元素周期表，比较各周期的开头、靠近尾部和结尾的元素类别。题目提供所比较行的元素与类别。 |
 | [77 页，分开读取离子符号前的个数和右上角的电荷](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/84.jpg) | 第6题并列原子符号及带前系数的离子符号，要求分项说明意义。练习只阅读符号，给定离子不涉及制取。 |
 | [77 页，逐式核查一组物质都含有哪种元素](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/84.jpg) | 第7题要求比较每组给出的化学式，找出共同元素，再核对其名称和符号等信息。这里用另一组日常物质的简式进行独立判断。 |
+
+## 质量守恒与化学方程式的三项补充选练
+
+第 116、118 页提供三项九年级选练。两项各新增一个知识点，粒子图活动沿用已有知识点和原题。
+
+| 原书页与栏目 | 可练的判断 | 证据范围 |
+| --- | --- | --- |
+| [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/123.jpg) · 课题1 质量守恒定律 | 由完整产物账本反求实际参加反应的质量 | 从题给账本分开登记投入量、实际参与量和剩余量，再用守恒关系回代核对。 |
+| [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/123.jpg) · 课题1 质量守恒定律 | 在反应粒子图中同时核对原子数量和分子身份 | 先看书上的粒子模型，再用 AA、BB、AB 等符号核对原子的重新组合。 |
+| [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/125.jpg) · 课题2 化学方程式 | 同时核对反应事实和原子守恒再接受化学方程式 | 先把式子中的物质与题给记录对上，再分元素清点式子两边的原子。 |
+
+可按上述原课名或具体活动名选择。数学“一元一次方程”连接到完整质量账本的列式与回代；化学“系统边界”连接到参与量核算，“原子数配平”连接到方程式的事实与计数双重核对。题组提供列式、读图与核对记录所需的数据。

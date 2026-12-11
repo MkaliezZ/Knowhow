@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,495 个知识点，其中 8,493 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 464 个缺口。其余八门普通学科有 962 个在库点待配，其中艺术有 343 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,497 个知识点，其中 8,495 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 462 个缺口。其余八门普通学科有 962 个在库点待配，其中艺术有 343 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+化学、历史和科学新增 13 项原页选练，新增 2 个知识点、6 道原创诊断题与 8 条先修关系，其中 3 条跨科。九上化学用反应前后的质量账本和粒子图检查守恒。高中历史练习核对地方志版年、记录检索范围。小学科学补齐人教与鄂教旧课标合编三上 8 个在库目标的同册活动。 [九上化学质量守恒](../../content/textbooks/chemistry-junior-pep-nine-upper.md) · [地方志来源与检索](../../content/textbooks/history-institutional-sources-culture-cooperation-dates.md) · [三上科学原页选练](../../content/textbooks/science-pep-hubei-grade3-upper-legacy.md)
 
 语文、生物和道德与法治新增 12 项原页选练，新增 6 个知识点、17 道原创诊断题和 8 条先修关系，其中 2 条跨科。二下语文练习分辨人物心情、依据见闻描述雨景、解释办法为何改变和复述推荐理由。二下道法用日常账单和课堂情境讨论珍惜资源。生物补齐 4 处机构资料定位，其中 3 处采用同一机构另行发布的正式 PDF。 [生物生态资料](../../content/textbooks/biology-conservation-monitoring-page-practice.md) · [二下道法自然与资源](../../content/textbooks/civics-grade2.md) · [二下语文阅读与口语](../../content/textbooks/chinese-primary-pep-grade2-lower.md)
 

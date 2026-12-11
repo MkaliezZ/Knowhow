@@ -32,3 +32,10 @@ NASA 目录第2页给出天文年与公元前纪年的对应方式，可据此�
 | 12 年级 · [Max Planck Institute for the History of Science · 官网原文小节](https://logart.mpiwg-berlin.mpg.de/#:~:text=Four%20types%20of%20data%20regarding%20Chinese%20local%20gazetteers) | 区分书目、目录和正文检索并记录可复做的条件。 |
 
 第 3 文件页是 2014 年的历史地名数据架构草图。第 16 页是 2007 年参与者对早期集成电路工作的回忆，练习中的两批良率数据由题目提供。海地材料出自美国国务院历史办公室已停止更新的外交史综述。牛津、美国国家公园管理局、历史办公室、互联网档案馆和马克斯·普朗克科学史研究所的五节按原网页核对，可从表中直达。
+
+## LoGaRT 地方志版本与检索记录
+
+马普科学史研究所 2020 年 11 月的专题资料第 71 号介绍了同一研究工具，并附古籍图样和检索实例。选练使用研究所专题页提供的中文 PDF。PDF 有两个文件页，页上标出的 71 是专题编号。 [研究所专题页](https://www.mpiwg-berlin.mpg.de/FS71/LoGaRT/CN)
+
+- 看首页图注，分开登记《浙江通志》的底本年代与现代手册出版时间。再用目录和正文核对书中事件的年代。 [PDF 文件第 1 页](https://www.mpiwg-berlin.mpg.de/sites/default/files/2020-11/FS71_LoGaRT_CHN.pdf#page=1)
+- 记录实际搜索的子库、关键词、字段和筛选条件。复做时核对双方是用书目、章节还是全文查找。 [PDF 文件第 2 页](https://www.mpiwg-berlin.mpg.de/sites/default/files/2020-11/FS71_LoGaRT_CHN.pdf#page=2)
