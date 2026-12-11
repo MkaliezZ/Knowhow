@@ -31618,6 +31618,40 @@
           ]
         }
       ]
+    },
+    {
+      "id": "biology.compare-long-night-short-night-and-day-neutral-flowering-from-reported-thresholds",
+      "title": "按给定临界夜长区分三类开花反应",
+      "subject": "生物",
+      "grade": 11,
+      "band": "高中",
+      "unit": "植物生命活动的调节",
+      "section": "环境因素与开花反应 · 临界夜长",
+      "goal": "能将给定夜长与品种阈值比较，区分短日（长夜）、长日（短夜）和日中性反应，并限定日中性资料能支持的结论。",
+      "explanation": "短日植物常需夜长超过一定阈值，长日植物常需夜长短于一定阈值；阈值应由具体资料给定。日中性是开花不由日长调控，不能等同于不受其他条件影响。此处只比较连续暗期，不推断夜间中断的效果。",
+      "source": "moe-senior-biology-2025",
+      "aliases": [
+        "临界夜长分类",
+        "长夜与短夜开花反应",
+        "日中性开花证据"
+      ],
+      "editions": [
+        {
+          "name": "OpenStax 高中 AP Biology 配套读本",
+          "volume": "高中 AP 学生读本（学科拓展）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "23 Plant Form and Physiology",
+          "chapter": "23.6 Plant Sensory Systems and Responses · 第983页 · 用给定临界夜长分类并比较开花记录",
+          "location": "印刷第 983 页（PDF 第 992 页）· 第23.6节图23.38下方光周期正文。原文区分夜长超过临界值、短于临界值与开花不由日长调控三类反应；题内10或11小时和记录均为另给教学模型，不是原书实测数据。本页不说明夜间短光中断的对照结果，不关闭原有中断目标。",
+          "reference": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=992",
+          "reader": "https://openstax.org/details/books/biology-ap-courses",
+          "diagnostic_questions": [
+            "biology.compare-long-night-short-night-and-day-neutral-flowering-from-reported-thresholds.ap-p983-classify-basic",
+            "biology.compare-long-night-short-night-and-day-neutral-flowering-from-reported-thresholds.ap-p983-threshold-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -37938,6 +37972,18 @@
       "unlocks": "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin",
       "strength": "helpful",
       "reason": "先根据来源记录辨别两个引文是否来自同一原件，再用发育图的箭头说明两个分支是否有一个共同的直接起点。"
+    },
+    {
+      "prerequisite": "math.translate-inequality-verbal-ceilings-floors-and-strictly",
+      "unlocks": "biology.compare-long-night-short-night-and-day-neutral-flowering-from-reported-thresholds",
+      "strength": "helpful",
+      "reason": "先准确读懂“长于”和“短于”的严格比较，再把9小时与12小时分别代入题给的11小时夜长阈值。"
+    },
+    {
+      "prerequisite": "biology.compare-long-night-short-night-and-day-neutral-flowering-from-reported-thresholds",
+      "unlocks": "biology.regulation-photoperiod-night-interruption-and-flowering",
+      "strength": "helpful",
+      "reason": "先按品种资料认清连续暗期阈值及不同反应类型，再阅读另有直接资料的夜间中断题，避免把长夜反应当成全部植物通则；本页本身不提供中断结果。"
     }
   ],
   "questions": [
@@ -81559,6 +81605,38 @@
       "hint": "跟踪同一组在单独出现和共同出现两种记录中的变化。",
       "correct": 0,
       "feedback": "不能只看两组是否共现。单独时能增长、共同出现时却下降，这种状态对照才是这页支持竞争解释的证据。"
+    },
+    {
+      "id": "biology.compare-long-night-short-night-and-day-neutral-flowering-from-reported-thresholds.ap-p983-classify-basic",
+      "type": "choice",
+      "transfer": false,
+      "topic": "biology.compare-long-night-short-night-and-day-neutral-flowering-from-reported-thresholds",
+      "prompt": "原书按夜长与开花反应区分短日（长夜）、长日（短夜）和日中性植物。下面是另给的教学虚构记录，其他条件适宜，夜间没有光照中断：甲在黑暗长于10小时才开花，乙在黑暗短于10小时才开花，丙的开花不由日长调控。哪一组分类与记录相符？",
+      "options": [
+        "甲为短日植物，乙为长日植物，丙为日中性植物。",
+        "甲为长日植物，乙为短日植物，丙为日中性植物。",
+        "甲、乙、丙都属于短日植物，只是开花日期不同。"
+      ],
+      "correct": 0,
+      "hint": "把短日对应较长夜、长日对应较短夜；日中性描述的是对日长的反应。",
+      "feedback": "甲需要较长夜，乙需要较短夜，丙的开花不由日长调控。10小时是本题给定阈值，不是三类植物共同的固定阈值。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.compare-long-night-short-night-and-day-neutral-flowering-from-reported-thresholds.ap-p983-threshold-transfer",
+      "type": "choice",
+      "transfer": true,
+      "topic": "biology.compare-long-night-short-night-and-day-neutral-flowering-from-reported-thresholds",
+      "prompt": "以下是两份教学用纸面记录，所列植物的其他条件均适宜，暗期连续且没有夜间中断。A品种的开花条件是暗期长于11小时，B品种是暗期短于11小时；C的开花不由日长调控。记录一的暗期为9小时，记录二为12小时。仅由这项差别，哪种比较成立？",
+      "options": [
+        "A在记录二满足给定夜长条件，B在记录一满足；仅凭这两个夜长不能判断C是否开花。",
+        "A和B都只在记录二满足条件，因为较长黑暗总能促进所有植物开花。",
+        "C一定在记录一开花，在记录二不开花，因为日中性就是只能在短夜开花。"
+      ],
+      "correct": 0,
+      "hint": "分别把9和12与各自的11小时阈值比较，再检查C有没有由夜长决定的条件。",
+      "feedback": "9<11，12>11，因此A与B满足条件的记录不同。日中性不表示总会开花；给定资料没有说明C的其他开花条件，不能仅由夜长作出肯定或否定判断。",
+      "textbook_only": true
     }
   ]
 }

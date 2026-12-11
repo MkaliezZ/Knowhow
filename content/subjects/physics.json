@@ -7162,6 +7162,21 @@
             "physics.convert-density-units-by-scaling-both-mass-and-cubed-length.q1",
             "physics.convert-density-units-by-scaling-both-mass-and-cubed-length.q3"
           ]
+        },
+        {
+          "name": "人教版",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第六章 质量与密度 · 第2节 密度",
+          "chapter": "第2节 密度 · 第114页 · 换算质量和立方长度单位",
+          "location": "印刷第 114 页（PDF第 119 页）。密度定义下方同时给出克每立方厘米和千克每立方米的换算等式。",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=119",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+          "diagnostic_questions": [
+            "physics.convert-density-units-by-scaling-both-mass-and-cubed-length.q1",
+            "physics.convert-density-units-by-scaling-both-mass-and-cubed-length.q3"
+          ]
         }
       ]
     },
@@ -7539,6 +7554,21 @@
           "diagnostic_questions": [
             "physics.predict-the-direction-of-density-change-from-volume-change-at-constant-mass.q1",
             "physics.predict-the-direction-of-density-change-from-volume-change-at-constant-mass.q3"
+          ]
+        },
+        {
+          "name": "人教版",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第六章 质量与密度 · 第4节 密度与社会生活",
+          "chapter": "第4节 密度与社会生活 · 第120页 · 用质量不变解释热胀和低温液态水的密度变化",
+          "location": "印刷第 120 页（PDF第 125 页）。同页说明固定质量气体热胀时密度变小，并比较水在 4 ℃上下的密度变化。",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=125",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+          "diagnostic_questions": [
+            "physics.predict-the-direction-of-density-change-from-volume-change-at-constant-mass.q1",
+            "physics.predict-the-direction-of-density-change-from-volume-change-at-constant-mass.r115-water-anomaly-transfer"
           ]
         }
       ]
@@ -39908,6 +39938,102 @@
           ]
         }
       ]
+    },
+    {
+      "id": "physics.read-density-tables-with-the-given-temperature-and-pressure",
+      "title": "核对密度表适用的温度和压强",
+      "subject": "物理",
+      "grade": 8,
+      "band": "初中",
+      "unit": "质量与密度",
+      "section": "1.2 物质的属性 · 物性表",
+      "source": "moe-physics-2025",
+      "goal": "读出液体表和气体表注明的温度、压强和单位，先把实测条件与参考条件对应起来。",
+      "explanation": "常温常压的液体表与 0 ℃、标准大气压的气体表各有给定条件。同一种气体在不同温度或压强下可能有不同密度。对照读数前先查两端的状态和单位，再用可比的读数作判断。",
+      "aliases": [
+        "密度表表头条件",
+        "气体密度的参考状态"
+      ],
+      "editions": [
+        {
+          "name": "人教版",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第六章 质量与密度 · 第2节 密度",
+          "chapter": "第2节 密度 · 第115页 · 核对密度表适用的温度和压强",
+          "location": "印刷第 115 页（PDF第 120 页）。本页液体表标明常温常压，气体表标明 0 ℃和标准大气压，空气行是 1.29 千克每立方米。",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=120",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+          "diagnostic_questions": [
+            "physics.read-density-tables-with-the-given-temperature-and-pressure.r115-basic",
+            "physics.read-density-tables-with-the-given-temperature-and-pressure.r115-transfer"
+          ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第六章 质量与密度 · 第2节 密度",
+          "chapter": "第2节 密度 · 第146页 · 核对密度表适用的温度和压强",
+          "location": "印刷第 146 页（PDF第 153 页）。表 6.2-2 和表 6.2-3 分别给出液体和气体的参考条件；气体表中空气行数值为 1.29 千克每立方米。",
+          "reference": "https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=153",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.read-density-tables-with-the-given-temperature-and-pressure.r115-basic",
+            "physics.read-density-tables-with-the-given-temperature-and-pressure.r115-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.infer-average-foil-thickness-from-mass-density-and-area",
+      "title": "用质量、密度和平面面积反推均匀铝箔厚度",
+      "subject": "物理",
+      "grade": 8,
+      "band": "初中",
+      "unit": "质量与密度",
+      "section": "1.2 物质的属性 · 密度应用",
+      "source": "moe-physics-2025",
+      "goal": "用称得的质量与已知材料密度求体积，再用体积和平面面积推算均匀薄片厚度。",
+      "explanation": "已知均匀薄片的材料密度 ρ，由质量 m 可得体积 V＝m÷ρ。片材近似平整时，平均厚度是 V÷S，其中 S 是薄片单面的平面面积。体积和面积应使用同一长度单位后再换算答案。",
+      "aliases": [
+        "由质量反求薄片厚度",
+        "铝箔厚度的间接测量"
+      ],
+      "editions": [
+        {
+          "name": "人教版",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第六章 质量与密度 · 第3节 测量物质的密度",
+          "chapter": "第3节 测量物质的密度 · 第119页 · 用质量、密度和平面面积反推均匀铝箔厚度",
+          "location": "印刷第 119 页（PDF第 124 页）。动手动脑学物理第 1 题问怎样用天平和尺推出均匀长方形铝箔的厚度。",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=124",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+          "diagnostic_questions": [
+            "physics.infer-average-foil-thickness-from-mass-density-and-area.r115-basic",
+            "physics.infer-average-foil-thickness-from-mass-density-and-area.r115-transfer"
+          ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第六章 质量与密度 · 第4节 密度的应用",
+          "chapter": "第4节 密度的应用 · 第156页 · 用质量、密度和平面面积反推均匀铝箔厚度",
+          "location": "印刷第 156 页（PDF第 163 页）。练习与应用第 3 题问怎样依据天平和尺推算长方形铝箔的厚度。",
+          "reference": "https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=163",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.infer-average-foil-thickness-from-mass-density-and-area.r115-basic",
+            "physics.infer-average-foil-thickness-from-mass-density-and-area.r115-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -47284,6 +47410,30 @@
       "unlocks": "physics.compare-historical-sky-models-by-predictions-of-phases-and-retrograde-motion",
       "strength": "helpful",
       "reason": "先能在科学史文章里区分观点、所用材料和推理，再能检查一种天体模型的预期与观察到的现象是否相合。"
+    },
+    {
+      "prerequisite": "physics.predict-the-direction-of-density-change-from-volume-change-at-constant-mass",
+      "unlocks": "physics.read-density-tables-with-the-given-temperature-and-pressure",
+      "strength": "helpful",
+      "reason": "由质量相同而体积可变推知同一种物质也能给出不同密度，阅读气体表时先核对温度和压强。"
+    },
+    {
+      "prerequisite": "physics.read-density-tables-with-the-given-temperature-and-pressure",
+      "unlocks": "physics.use-density-as-conditional-evidence-for-material-identity-and-test-voids-or-mixtures",
+      "strength": "helpful",
+      "reason": "先保证实测密度和参考密度在同等状态与单位下可比，再结合其他物性判断材料身份。"
+    },
+    {
+      "prerequisite": "math.cuboid-layered-volume",
+      "unlocks": "physics.infer-average-foil-thickness-from-mass-density-and-area",
+      "strength": "helpful",
+      "reason": "利用底面积乘高得到薄层体积的关系，给定体积与平面面积时反解厚度。"
+    },
+    {
+      "prerequisite": "physics.convert-density-units-by-scaling-both-mass-and-cubed-length",
+      "unlocks": "physics.infer-average-foil-thickness-from-mass-density-and-area",
+      "strength": "helpful",
+      "reason": "把质量、密度、面积写在兼容的长度单位下，才能把推得的厚度换算成要求的毫米数。"
     }
   ],
   "questions": [
@@ -96466,6 +96616,79 @@
       "correct": 0,
       "hint": "先对照两种预期的形状，再判断一次外形观察能检验哪项主张。",
       "feedback": "横向与竖向是两种可比较的预期。这份记载与竖向的预期不合，足以质疑对应推论；其他天体运行主张还要用相应观测检验。"
+    },
+    {
+      "id": "physics.read-density-tables-with-the-given-temperature-and-pressure.r115-basic",
+      "topic": "physics.read-density-tables-with-the-given-temperature-and-pressure",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "这页的气体密度表把空气列为 1.29 千克每立方米。抄录表值时，哪一项必须一起记录？",
+      "options": [
+        "0 ℃和标准大气压。",
+        "常温常压，不用记表中给出的具体气温。",
+        "只需记 0 ℃，压强与表值无关。"
+      ],
+      "correct": 0,
+      "hint": "看气体表标题括号里列出的两项条件。",
+      "feedback": "气体表给出 0 ℃和标准大气压。该页的液体表另外写明了常温常压。"
+    },
+    {
+      "id": "physics.read-density-tables-with-the-given-temperature-and-pressure.r115-transfer",
+      "topic": "physics.read-density-tables-with-the-given-temperature-and-pressure",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "小组在另一温度和气压下测得一个空气样品的密度，与教材表值不同。要核查“它一定不是空气”的判断，先做什么？",
+      "options": [
+        "只统一单位，数值不同便可断定种类不同。",
+        "同时核对温度、压强和单位，用同条件的读数或参考值比较。",
+        "覆盖原表的气压条件，只保留实测数值。"
+      ],
+      "correct": 1,
+      "hint": "数值对应一定状态。先让待比较的两项条件一致。",
+      "feedback": "温度或压强的变化会影响同一种气体的密度。把条件对齐以后，密度才能作为判断种类的一项证据。"
+    },
+    {
+      "id": "physics.infer-average-foil-thickness-from-mass-density-and-area.r115-basic",
+      "topic": "physics.infer-average-foil-thickness-from-mass-density-and-area",
+      "type": "number",
+      "transfer": false,
+      "value": 0.02,
+      "tolerance": 0.0001,
+      "unit": "毫米",
+      "prompt": "均匀铝箔的质量为 0.54 克，密度为 2.7 克每立方厘米，平面面积为 100 平方厘米。平均厚度是多少毫米？",
+      "hint": "先求体积，再用体积除以单面平面面积，最后把厘米换成毫米。",
+      "feedback": "体积为 0.54÷2.7＝0.2 立方厘米。厚度为 0.2÷100＝0.002 厘米，也就是 0.02 毫米。"
+    },
+    {
+      "id": "physics.infer-average-foil-thickness-from-mass-density-and-area.r115-transfer",
+      "topic": "physics.infer-average-foil-thickness-from-mass-density-and-area",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两张完全摊平的均匀铝箔材质和质量相同。第二张的平面面积是第一张的两倍。第二张厚度是第一张的多少？",
+      "options": [
+        "两倍，面积增大时厚度随之增大。",
+        "相同，两张铝箔质量相同。",
+        "一半，两张铝箔的体积相同，面积增为两倍。"
+      ],
+      "correct": 2,
+      "hint": "先由相同的密度和质量判断体积，再想厚度由哪个比值表示。",
+      "feedback": "相同的质量和密度给出同一体积。除以原来两倍的面积，厚度变为原来的一半。"
+    },
+    {
+      "id": "physics.predict-the-direction-of-density-change-from-volume-change-at-constant-mass.r115-water-anomaly-transfer",
+      "topic": "physics.predict-the-direction-of-density-change-from-volume-change-at-constant-mass",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "常压下，同一份水从 4 ℃冷却到 1 ℃，冷却前后均为液体，质量保持不变。按照这一页，怎样记录它的体积和密度？",
+      "options": [
+        "密度减小，体积增大。",
+        "密度增大，体积减小。",
+        "质量不变，所以密度和体积都不变。"
+      ],
+      "correct": 0,
+      "hint": "先看 4 ℃以下水的密度趋势，再固定公式中的质量。",
+      "feedback": "接近结冰但仍为液体时，水从 4 ℃继续冷却，密度下降。质量保持不变，体积必须相应增大。",
+      "textbook_only": true
     }
   ]
 }

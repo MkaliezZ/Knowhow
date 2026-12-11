@@ -229752,6 +229752,21 @@
             "chinese.distinguish-a-characters-unspoken-thought-from-an-observers-knowledge.pep6l2019-u2-p39-basic",
             "chinese.distinguish-a-characters-unspoken-thought-from-an-observers-knowledge.pep6l2019-u2-p39-transfer"
           ]
+        },
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "第四单元",
+          "chapter": "阅读12 · 穷人 · 第55页 · 区分人物心理与旁人已知",
+          "location": "印刷第 55 页（国家平台第 60 图）。本页用“想”和“沉思”呈现桑娜的心理，又以门突然打开叙述渔夫回来；随后才有明确说话引导的对话。心理被叙述出来，不等于丈夫已得知。 依据同页的心理引导词与进门先后判断叙述知情范围；迁移题为既有原创奖章情境，不声称它来自课文。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/60.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e3dc199-9c42-486b-bbee-7731bd0ee227&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.distinguish-a-characters-unspoken-thought-from-an-observers-knowledge.pep6u-p55-basic",
+            "chinese.distinguish-a-characters-unspoken-thought-from-an-observers-knowledge.pep6l2019-u2-p39-transfer"
+          ]
         }
       ],
       "aliases": []
@@ -231394,6 +231409,38 @@
           "diagnostic_questions": [
             "chinese.tell-missing-incomplete-and-incorrect-records-apart.pep2l-p112-basic",
             "chinese.tell-missing-incomplete-and-incorrect-records-apart.pep2l-p112-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chinese.expand-a-title-into-a-summary-with-text-supported-information",
+      "title": "围绕题目从正文补足文章的主要内容",
+      "subject": "语文",
+      "grade": 6,
+      "band": "小学",
+      "unit": "第七单元",
+      "section": "语文园地 · 梳理与交流",
+      "goal": "把题目作为阅读线索，回到正文补充主要对象、关键行动或必要结果；不只重复题目，也不凭题目猜测情节。",
+      "explanation": "题目有时提示人物、物品或一个结果。概括主要内容时，应从正文找出与题目有关的关键事实，再组织成简短、完整的话；正文没有的信息不能自行补造。",
+      "source": "zh-comp-2025",
+      "aliases": [
+        "围绕题目补充主要信息"
+      ],
+      "editions": [
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "第七单元",
+          "chapter": "园地七 · 梳理与交流 · 第107页 · 围绕题目用正文补足主要内容",
+          "location": "印刷第 107 页（国家平台第 112 图）。“梳理与交流”的概括方法图第一项明确要求围绕题目补充相关信息，另外分列事件起因经过结果与关键语句。原栏目两题只检探究过程和选择概括办法，未单独检验这一条题目扩展操作。 两道练习短文均为原创，只检查据正文补足题目所指主要内容；不声称风筝、旧伞是教材原文。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/112.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e3dc199-9c42-486b-bbee-7731bd0ee227&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.expand-a-title-into-a-summary-with-text-supported-information.pep6u-p107-basic",
+            "chinese.expand-a-title-into-a-summary-with-text-supported-information.pep6u-p107-transfer"
           ]
         }
       ]
@@ -237183,6 +237230,18 @@
       "unlocks": "chinese.annotate-and-revisit-a-changing-interpretation",
       "strength": "helpful",
       "reason": "先把引起疑问的词句和问题写在一起，复读或交流后才能找到原处，用新的文本线索核对并修订批注。"
+    },
+    {
+      "prerequisite": "chinese.punctuation-quotation",
+      "unlocks": "chinese.distinguish-a-characters-unspoken-thought-from-an-observers-knowledge",
+      "reason": "先按引导词分辨引语及转述，再辨明引号内是人物说出的话还是叙述呈现的心理，限定旁人所知。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.choose-main-idea-method-by-text-structure",
+      "unlocks": "chinese.expand-a-title-into-a-summary-with-text-supported-information",
+      "reason": "先识别文章怎样组织主要内容，再把题目作为线索，用正文中的关键事件或说明信息补足概括。",
+      "strength": "helpful"
     }
   ],
   "questions": [
@@ -543771,6 +543830,54 @@
       ],
       "correct": 2,
       "feedback": "读者既能找到疑问所指的原句，也能回到后文验证它怎样得到解释。"
+    },
+    {
+      "id": "chinese.distinguish-a-characters-unspoken-thought-from-an-observers-knowledge.pep6u-p55-basic",
+      "topic": "chinese.distinguish-a-characters-unspoken-thought-from-an-observers-knowledge",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "《穷人》第55页先用“她……想”引出一段带引号的心理活动，随后才写渔夫进门。哪条批注有依据？",
+      "options": [
+        "这段内容有引号，所以丈夫进门前已经听见了全部想法。",
+        "读者能知道她当时的担心，但不能据此认定丈夫已经听见。",
+        "只要丈夫后来回家，前面所有心理活动就都变成了两人的对话。"
+      ],
+      "correct": 1,
+      "hint": "同时核对引出这段话的词，以及渔夫回来的先后。",
+      "feedback": "“想”把这一段标为心理活动，渔夫随后才回来。叙述向读者呈现了她的内心，并不表示她已把这些话告诉丈夫。"
+    },
+    {
+      "id": "chinese.expand-a-title-into-a-summary-with-text-supported-information.pep6u-p107-basic",
+      "topic": "chinese.expand-a-title-into-a-summary-with-text-supported-information",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "以下是练习短文梗概，题为《修好的风筝》：小明发现风筝少了尾巴，补上一条长纸带，再试时风筝飞稳了。围绕题目补充信息，哪句更完整地概括了主要内容？",
+      "options": [
+        "风筝经过一次修理，题目说它修好了。",
+        "小明去了商店，买回一只从来没坏过的新风筝。",
+        "小明给缺少尾巴的风筝补上纸带，使它重新飞稳。"
+      ],
+      "correct": 2,
+      "hint": "题目提示了结果，再从正文补上谁、怎样做和发生了什么变化。",
+      "feedback": "正确选项用正文补全了人物、关键做法和结果；只重复题目缺少主要经过，买新风筝则不在材料中。",
+      "textbook_only": true
+    },
+    {
+      "id": "chinese.expand-a-title-into-a-summary-with-text-supported-information.pep6u-p107-transfer",
+      "topic": "chinese.expand-a-title-into-a-summary-with-text-supported-information",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "另一篇练习短文题为《一把旧伞》：雨天，小岚看到门卫把旧伞借给忘带伞的同学；门卫自己等雨小了才走。以题目作线索概括，哪句准确？",
+      "options": [
+        "门卫把旧伞借给忘带伞的同学，自己等雨小了才离开。",
+        "小岚修好了旧伞，还给门卫，帮助他早点回家。",
+        "旧伞年代久远，门卫一直把它当珍贵收藏品。"
+      ],
+      "correct": 0,
+      "hint": "物品出现在题目里，但与它有关的主要事件要从正文确认。",
+      "feedback": "材料写的是门卫把伞借给同学并推迟离开。修伞和收藏的说法都没有正文依据，不能只凭题目补出来。",
+      "textbook_only": true
     }
   ]
 }

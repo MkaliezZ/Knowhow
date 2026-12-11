@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "english_invitation_fable_endings_geography_disaster_and_storage_data",
+  "latest_verified_batch": "chinese_text_evidence_physics_density_and_source_reading",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -68023,8 +68023,315 @@
       "isolated_topics": 0
     }
   },
+  "chinese_text_evidence_physics_density_and_source_reading": {
+    "baseline_commit": "475d61a9cd37d52f39cfd00305167f7ea137a0e7",
+    "previous": {
+      "topics": 24557,
+      "diagnostic_questions": 133263,
+      "links": 34685,
+      "cross_subject_links": 5460
+    },
+    "current": {
+      "topics": 24561,
+      "diagnostic_questions": 133273,
+      "links": 34693,
+      "cross_subject_links": 5462
+    },
+    "activities": 9,
+    "scope": "统编六上人物心理与按题目概括，人教八上两版密度表和铝箔厚度，人教旧版密度单位与水温，OpenStax AP Biology 临界夜长。",
+    "priority_nine": {
+      "topics": 8527,
+      "paired": 8526,
+      "diagnostic_questions": 99051
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1518,
+      "diagnostic_questions": 7154
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1953,
+    "strict_book_gaps_after": 1953,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 445,
+      "other_eight": 1508
+    },
+    "sources": {
+      "chinese": {
+        "proof": {
+          "freeze": "53a91ed1ec8ddce619c895edb60552f6370fd0ddb0ad374061083cdb3f4cb731",
+          "append": "4ec276be89e75a3ef69674a3f5379f73e697b824b85eae922a6923b08377e4c8",
+          "verified": "91d4da503e2af8680ec57ede19659e14074b24421fe036652c3096f3f6cb01da",
+          "activities": 2,
+          "new_questions": 3,
+          "reused_questions": 1,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/60.jpg",
+            "printed_page": 55,
+            "file_page": 60,
+            "sha256": "65b31d6227c16af113058ccc584f1d98356e3a35499bbc17397f6d7ef4f5a33d"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/112.jpg",
+            "printed_page": 107,
+            "file_page": 112,
+            "sha256": "84e78aaecfbe3a23fcf463890454eefeb7f83c70269e74e901488ad290f6ddcf"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "语文",
+            "edition": "统编语文（义教修订教材）",
+            "volume": "六年级上册",
+            "registered_topics": 46,
+            "observation_only": 0,
+            "with_page_reference": 46,
+            "with_page_anchored_practice": 46,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 0
+      },
+      "physics": {
+        "proof": {
+          "freeze": "8d46eefd402c996b47e3bc414af710b8316d2c3f01cc4211aaf2f4a1d7c7f17c",
+          "append": "ff4e39498502d067bd367795a64f5f57085ea2a1a874c5000a9e771ea107eda0",
+          "verified": "d6f0eb712d7e5e7f8a64f15d775bcbfce2d79b0df5a5050f527b61b264d38db5",
+          "activities": 6,
+          "new_questions": 5,
+          "reused_questions": 3,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=119",
+            "printed_page": 114,
+            "file_page": 119,
+            "sha256": "0279bc50d53ee1f41f93ebfdcf82dbcc10a96bb5775c0ce54342652520cb15b7"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=120",
+            "printed_page": 115,
+            "file_page": 120,
+            "sha256": "0279bc50d53ee1f41f93ebfdcf82dbcc10a96bb5775c0ce54342652520cb15b7"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=124",
+            "printed_page": 119,
+            "file_page": 124,
+            "sha256": "0279bc50d53ee1f41f93ebfdcf82dbcc10a96bb5775c0ce54342652520cb15b7"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=125",
+            "printed_page": 120,
+            "file_page": 125,
+            "sha256": "0279bc50d53ee1f41f93ebfdcf82dbcc10a96bb5775c0ce54342652520cb15b7"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=153",
+            "printed_page": 146,
+            "file_page": 153,
+            "sha256": "1f6f8405e480209a157479615436ce6ff14d68d0cf2c7fc6f74ff754ed123819"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=163",
+            "printed_page": 156,
+            "file_page": 163,
+            "sha256": "1f6f8405e480209a157479615436ce6ff14d68d0cf2c7fc6f74ff754ed123819"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "物理",
+            "edition": "人教版",
+            "volume": "八年级上册",
+            "registered_topics": 39,
+            "observation_only": 0,
+            "with_page_reference": 38,
+            "with_page_anchored_practice": 38,
+            "missing_practice_topic_ids": [
+              "physics.boiling-pressure"
+            ]
+          },
+          {
+            "subject": "物理",
+            "edition": "人教版（2022课标）",
+            "volume": "八年级上册",
+            "registered_topics": 82,
+            "observation_only": 0,
+            "with_page_reference": 82,
+            "with_page_anchored_practice": 82,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "659058e6d64838eda0cb21bfe9056eee52218023f3789d9cf5ccb9eb34e645a7",
+          "append": "589720687c779653d820687cac8bc3ca1174d80fb36296ebd07696c617bb6f4f",
+          "verified": "723df205f9330ecacc88129d2d0038917c3bc9c0abd8ac4d63ee29b533cf7a2f",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=992",
+            "printed_page": 983,
+            "file_page": 992,
+            "sha256": "785a9b28336d28e1a41584164044cb96383e622e10d92d00f90ff5d535ca8fd0"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "OpenStax 高中 AP Biology 配套读本",
+            "volume": "高中 AP 学生读本（学科拓展）",
+            "registered_topics": 27,
+            "observation_only": 0,
+            "with_page_reference": 20,
+            "with_page_anchored_practice": 20,
+            "missing_practice_topic_ids": [
+              "biology.biotech-animal-cell-model-versus-whole-organism-scope",
+              "biology.cell-photosynthesis-net-gross-compensation-account",
+              "biology.cell-photosynthetic-pigment-absorption-and-action-spectra",
+              "biology.ecology-niche-potential-versus-realized-range",
+              "biology.inheritance-expression-quantity-versus-protein-functional-change",
+              "biology.regulation-fruit-ripening-indicators-and-matched-control",
+              "biology.regulation-photoperiod-night-interruption-and-flowering"
+            ]
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      }
+    },
+    "new_topics": 4,
+    "new_questions": 10,
+    "new_links": 8,
+    "cross_subject_links": 2,
+    "reused_questions": 4,
+    "question_types": {
+      "choice": 15,
+      "number": 3
+    },
+    "retained_source_scope": "语文使用国家平台修订六上正文原图。物理使用留存的2012年审定完整原件及2022课标版完整原件，重核页码、整件哈希与现代版镜像前缀。生物使用完整留存原书，复核原页与首尾公开范围收据。旧生物册次中断证据与全版本未配点分别保留。",
+    "verification": {
+      "release_sha256": "c8adc7b4a99f1924b026e6eac70e14ce627f4a1cb266b1bc248c98522378d2b9",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 168,
+        "interrupted": 9,
+        "edges": 8,
+        "activities": 9,
+        "correct_grades": 36,
+        "incorrect_grades_with_feedback": 18,
+        "completed_corrected_retries": 9,
+        "resumed_after_restart": 9,
+        "browser_graded": 18,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 9,
+        "browser_history_resumed": 9,
+        "separate_platform_and_direct_url": 9,
+        "sole_direct_url": 0
+      },
+      "sqlite_completed": 68,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r115-qa-run-20261211-083209-538024\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 8,
+      "cross_subject_browser_checks": 2,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "qa_recovery": {
+        "status": "passed",
+        "authorization": {
+          "go": true,
+          "release_sha256": "c8adc7b4a99f1924b026e6eac70e14ce627f4a1cb266b1bc248c98522378d2b9",
+          "no_edge": true,
+          "authority": "Root explicitly authorized exact frozen parent-fields old/new projection and final HTTP-only recovery",
+          "issued_utc": "2026-12-11T16:41:55.325926+00:00"
+        },
+        "kind": "offline unique-ID correction and HTTP-only tail",
+        "original_formal_attempt_failed": true,
+        "first_failure_log": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r115-student-qa.log",
+        "first_failure_line": "r115_special.py book_and_grades duplicate per-placement question count",
+        "original_successful_browser_result": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r115-qa-run-20261211-083209-538024\\edge-0000-result.json",
+        "original_browser_sha256": "17f419a95da0c1c6b3189e0b66da64c0669b4af750f84abecacbfc1a0802bcaa",
+        "original_browser_cases": 17,
+        "original_browser_graded": 34,
+        "browser_replayed": false,
+        "edge_jobs_total": 1,
+        "sqlite_original_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r115-qa-run-20261211-083209-538024",
+        "original_artifact_hash_receipt": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r115-recovery\\original-artifacts.json",
+        "offline_correction_receipt": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r115-recovery\\offline-count-correction.json",
+        "http_tail_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r115-http-tail-jkrf4_lf",
+        "http_tail_requests": 308,
+        "first_http_recovery_failed": true,
+        "first_http_recovery_log": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r115-recovery-first-http.log",
+        "first_http_recovery_failure": "formal textbook projection omitted frozen parent-fields-patch; now exact old/new applied",
+        "first_http_recovery_cleanup": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r115-http-first-post-exit.json",
+        "approved_parent_field_updates": [
+          {
+            "array": "lessons",
+            "section": "园地七 · 讲一次探索并比较概括方法",
+            "field": "learning_contents",
+            "old": [
+              "第三学段 · 表达与交流第1项",
+              "第三学段 · 表达与交流第2项",
+              "第三学段 · 梳理与探究第2项",
+              "第三学段 · 思辨性阅读与表达第3项"
+            ],
+            "new": [
+              "第三学段 · 表达与交流第1项",
+              "第三学段 · 表达与交流第2项",
+              "第三学段 · 梳理与探究第2项",
+              "第三学段 · 思辨性阅读与表达第3项",
+              "第三学段 · 阅读与鉴赏第4项"
+            ],
+            "index": 83,
+            "patch_file": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r115-chinese\\parent-fields-patch.json",
+            "patch_sha256": "b14b54757237778d7eb86fdfeb9a12071b24c97627ce02b27d93f29cd918b257"
+          }
+        ],
+        "http_only_repeated_before_failure_assertions": [
+          "parent exact scopes and grade gates",
+          "eight graph links from both endpoints"
+        ],
+        "remaining_assertions_completed": [
+          "unique question/source counts by suite",
+          "default question isolation",
+          "book API filters",
+          "formal Chinese registry",
+          "invalid scopes"
+        ],
+        "first_independent_cleanup": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r115-first-attempt-post-exit.json",
+        "recovery_log": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r115-recovery.log"
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,523 个知识点，8,522 个已有同页基础和迁移题。按版本和册次计，九科仍有 445 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,527 个知识点，8,526 个已有同页基础和迁移题。按版本和册次计，九科仍有 445 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
