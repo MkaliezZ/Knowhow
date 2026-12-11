@@ -115,3 +115,21 @@ NWS两项都来自文件第1页，分别处理相对天文潮的增水和相对�
 发改委报道采用2023年5月31日时点，区分离岸距离、海缆接入距离和水深；预计年均发电量另列，不能作为已经观测的年度实绩。应急管理部报告中的台风生成、登陆和局地影响各有范围，全国年降水均值也不能代替县域某一时段的资料。
 
 NOAA采用2021年11月的完整原版，题目只审核给定的样带编号及清理记录。UNCCD采用2021年第2版，印刷VI、VII页对应PDF文件第6、7页；三项指标的显著不利变化需要保留，修复中的反直觉遥感变化则需结合物种与过程记录核验。这里的课堂题不代表完成现场监测、修复验收或专业风险评价。
+
+
+## 岸滩剖面、捕获率、坡体资料与累计排放
+
+本组为高三补充资料阅读，四个精确原页入口沿用八道已有题，新增四个原栏目入口便于选练。四份都是原登记机构资料的同版PDF，不是中国学校学生教材。旧记录及已有题组全部保留。四项都是各自原登记资料版本首次配齐的原页选练；其中两对题此前已在其他版册成对使用，另两对是已有题的新组合。四项都不是新编题组，四个原栏目镜像也不另计活动。
+
+| 原资料与版本 | 印刷页 / PDF文件页 | 可评价的课堂范围 |
+| --- | --- | --- |
+| Northeast Coastal and Barrier Network Geomorphological Monitoring Protocol: Part II — Coastal Topography（NPS/NCBN/NRR—2024/2618，Part II — Coastal Topography，Version 2，January 2024） | [17 / 31](https://irma.nps.gov/DataStore/FileSource/Get/2301966?filename=NPS_NCBN_2DProtocol_v2_Jan2024_2301966.pdf#page=31) | 按潮位基准与坐标比例判读同一岸滩剖面 |
+| Guidelines for the Routine Collection of Capture Fishery Data（FAO Fisheries Technical Paper No. 382，Rome 1999，113个阿拉伯数字正文页；完整PDF122页） | [20 / 28](https://www.fao.org/4/x2465e/x2465e00.pdf#page=28) | 按可比船天换算渔获并保留资源判断条件 |
+| Landslide Types and Processes（USGS Fact Sheet 2004–3072，July 2004，4页原始事实单） | [未印页号 / 4](https://pubs.usgs.gov/fs/2004/3072/pdf/fs2004-3072.pdf#page=4) | 用降雨与排水资料区分坡体变化的候选原因 |
+| AR6 综合报告决策者摘要（IPCC AR6 Synthesis Report 2023，Summary for Policymakers，正式排印版本（42页PDF）） | [19 / 25](https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf#page=25) | 在同一时段和单位下比较累计排放 |
+
+NPS图10画的是岸滩剖面，提供潮位基准和横纵轴，不包含远海陆架坡折。题目据图检验水线与地形变化的区别，并把另给的纵向重绘情景作为迁移。FAO原页要求按渔具、季节和作业区核对捕获率口径；模拟船天与渔获不等于真实鱼类存量，也没有替代幼鱼栖息地调查。
+
+USGS四页事实单未印连续页号，入口明确为文件第4页；课堂只比较给定的降雨、排水与形变记录，不安排危险坡面观察或实际加固。IPCC采用2023年正式排印的综合报告决策者摘要，原页支持累计排放的概念；三年排放数字来自题目自带模拟表，不是中国地区实测值。
+
+四项均补原有资料册次的严格页内题组，四项国内正式教材的锂资源、铁路收益和臭氧序列缺口继续保留。数学单位量先修帮助比较不同船天的捕获率，地理比例尺先修帮助区分剖面真实高差与视觉坡度。

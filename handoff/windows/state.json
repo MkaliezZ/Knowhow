@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "politics_primary_moon_history_and_math_source_practice",
+  "latest_verified_batch": "ohm_transpiration_geographical_evidence_and_chemistry_reading",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -56100,8 +56100,741 @@
     ],
     "scope": "高中思想政治、小学月相模型、历史研究写作和数学选读。"
   },
+  "ohm_transpiration_geographical_evidence_and_chemistry_reading": {
+    "baseline_commit": "0a13fc92c67fc5ed9030ff681a7ddef6ccfc8a7b",
+    "previous": {
+      "topics": 24503,
+      "questions": 133081,
+      "diagnostic_questions": 133065,
+      "diagnostic_topics": 24439,
+      "links": 34553,
+      "cross_subject_links": 5408,
+      "paired_diagnostic_topics": 23475,
+      "unpaired_diagnostic_topics": 964
+    },
+    "current": {
+      "topics": 24503,
+      "questions": 133087,
+      "diagnostic_questions": 133071,
+      "diagnostic_topics": 24439,
+      "links": 34558,
+      "cross_subject_links": 5410,
+      "paired_diagnostic_topics": 23475,
+      "unpaired_diagnostic_topics": 964
+    },
+    "delta": {
+      "topics": 0,
+      "questions": 6,
+      "diagnostic_questions": 6,
+      "diagnostic_topics": 0,
+      "links": 5,
+      "cross_subject_links": 2,
+      "paired_diagnostic_topics": 0,
+      "unpaired_diagnostic_topics": 0
+    },
+    "book_gaps_closed_by_subject": {
+      "物理": 0,
+      "生物": 1,
+      "地理": 4,
+      "化学": 0
+    },
+    "declared_question_text_corrections": [],
+    "verified_utc": "2026-12-11T03:57:53.902322+00:00",
+    "subjects": {
+      "physics": {
+        "activities": 4,
+        "new_topics": 0,
+        "new_questions": 6,
+        "reused_questions": 2,
+        "new_links": 2,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "pep9-2013-ohm": 4
+        }
+      },
+      "biology": {
+        "activities": 4,
+        "new_topics": 0,
+        "new_questions": 0,
+        "reused_questions": 8,
+        "new_links": 1,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 1,
+        "source_groups": {
+          "suke7l-water-cycle": 4
+        }
+      },
+      "geography": {
+        "activities": 4,
+        "new_topics": 0,
+        "new_questions": 0,
+        "reused_questions": 8,
+        "new_links": 2,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 4,
+        "source_groups": {
+          "nps-coastal": 1,
+          "fao-cpue": 1,
+          "usgs-landslides": 1,
+          "ipcc-carbon": 1
+        }
+      },
+      "chemistry": {
+        "activities": 2,
+        "new_topics": 0,
+        "new_questions": 0,
+        "reused_questions": 4,
+        "new_links": 0,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "eia-storage": 1,
+          "toronto-methods": 1
+        }
+      }
+    },
+    "independent_activities": 14,
+    "previously_existing_activities_reexposed": 0,
+    "practice_question_ids": 28,
+    "distinct_source_pages": 13,
+    "source_files": 10,
+    "original_book_coverage": [
+      {
+        "subject": "物理",
+        "edition": "人教版",
+        "volume": "九年级全一册",
+        "registered_topics": 19,
+        "observation_only": 0,
+        "with_page_reference": 18,
+        "with_page_anchored_practice": 18,
+        "missing_practice_topic_ids": [
+          "physics.induction-flux-change"
+        ]
+      },
+      {
+        "subject": "生物",
+        "edition": "苏科版（2022课标）",
+        "volume": "七年级下册",
+        "registered_topics": 11,
+        "observation_only": 0,
+        "with_page_reference": 11,
+        "with_page_anchored_practice": 9,
+        "missing_practice_topic_ids": [
+          "biology.conservation-recovery-evidence-across-generations",
+          "biology.habitat-fragmentation-corridor-outcomes"
+        ]
+      },
+      {
+        "subject": "地理",
+        "edition": "联合国粮农组织 FAO（渔业统计指南）",
+        "volume": "Guidelines for the Routine Collection of Capture Fishery Data",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "地理",
+        "edition": "政府间气候变化专门委员会（选修配套原始资料）",
+        "volume": "AR6 综合报告决策者摘要",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "地理",
+        "edition": "美国国家公园管理局 NPS（监测方法）",
+        "volume": "Northeast Coastal and Barrier Network Geomorphological Monitoring Protocol: Part II — Coastal Topography",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "地理",
+        "edition": "美国地质调查局（专题原始资料）",
+        "volume": "Landslide Types and Processes",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "化学",
+        "edition": "美国能源信息署（选修拓展）",
+        "volume": "Batteries perform many different functions on the power grid",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration"
+        ]
+      },
+      {
+        "subject": "化学",
+        "edition": "多伦多大学化学研究阅读指南（选修拓展）",
+        "volume": "CHM395: Research Project in Chemistry",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication"
+        ]
+      }
+    ],
+    "priority_nine": {
+      "topics": 8469,
+      "paired": 8467,
+      "diagnostic_questions": 98860
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1504,
+      "diagnostic_questions": 7143
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 500,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 270,
+        "unpaired_topic_volume_placements": 476
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 230,
+        "unpaired_topic_volume_placements": 1534
+      }
+    },
+    "official_html_sections": 2,
+    "strict_paged_activities": 12,
+    "sources": {
+      "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E4%B9%9D%E5%B9%B4%E7%BA%A7%E5%85%A8%E4%B8%80%E5%86%8C.pdf": {
+        "sha256": "ba9c9f0f1a33771cdd3db5d7e253a0bf36cf3d2856f19beb036b40f08184d1bd",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://us.aws.cdn.hf.co/xet-bridge-us/6995417cdd43fa017f754fcb/50fe814c7c17e7e9d21d5ca3d851484f79c071acb026991514cf29418f3aaaca?response-content-type=application%2Fpdf&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27%2525E4%2525B9%252589%2525E5%25258A%2525A1%2525E6%252595%252599%2525E8%252582%2525B2%2525E6%252595%252599%2525E7%2525A7%252591%2525E4%2525B9%2525A6%2525C2%2525B7%2525E7%252589%2525A9%2525E7%252590%252586%2525E4%2525B9%25259D%2525E5%2525B9%2525B4%2525E7%2525BA%2525A7%2525E5%252585%2525A8%2525E4%2525B8%252580%2525E5%252586%25258C.pdf%3B+filename%3D%22%25E4%25B9%2589%25E5%258A%25A1%25E6%2595%2599%25E8%2582%25B2%25E6%2595%2599%25E7%25A7%2591%25E4%25B9%25A6%25C2%25B7%25E7%2589%25A9%25E7%2590%2586%25E4%25B9%259D%25E5%25B9%25B4%25E7%25BA%25A7%25E5%2585%25A8%25E4%25B8%2580%25E5%2586%258C.pdf%22%3B&user_id=public&xip=FqAxNgVUtm4&X-Xet-Cas-Uid=public&Expires=1796964344&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjk5NTQxN2NkZDQzZmEwMTdmNzU0ZmNiLzUwZmU4MTRjN2MxN2U3ZTlkMjFkNWNhM2Q4NTE0ODRmNzljMDcxYWNiMDI2OTkxNTE0Y2YyOTQxOGYzYWFhY2FcXD9yZXNwb25zZS1jb250ZW50LXR5cGU9YXBwbGljYXRpb24lMkZwZGYmcmVzcG9uc2UtY29udGVudC1kaXNwb3NpdGlvbj1pbmxpbmUlM0IrZmlsZW5hbWUlMkElM0RVVEYtOCUyNyUyNyUyNTI1RTQlMjUyNUI5JTI1MjU4OSUyNTI1RTUlMjUyNThBJTI1MjVBMSUyNTI1RTYlMjUyNTk1JTI1MjU5OSUyNTI1RTglMjUyNTgyJTI1MjVCMiUyNTI1RTYlMjUyNTk1JTI1MjU5OSUyNTI1RTclMjUyNUE3JTI1MjU5MSUyNTI1RTQlMjUyNUI5JTI1MjVBNiUyNTI1QzIlMjUyNUI3JTI1MjVFNyUyNTI1ODklMjUyNUE5JTI1MjVFNyUyNTI1OTAlMjUyNTg2JTI1MjVFNCUyNTI1QjklMjUyNTlEJTI1MjVFNSUyNTI1QjklMjUyNUI0JTI1MjVFNyUyNTI1QkElMjUyNUE3JTI1MjVFNSUyNTI1ODUlMjUyNUE4JTI1MjVFNCUyNTI1QjglMjUyNTgwJTI1MjVFNSUyNTI1ODYlMjUyNThDLnBkZiUzQitmaWxlbmFtZSUzRCUyMiUyNUU0JTI1QjklMjU4OSUyNUU1JTI1OEElMjVBMSUyNUU2JTI1OTUlMjU5OSUyNUU4JTI1ODIlMjVCMiUyNUU2JTI1OTUlMjU5OSUyNUU3JTI1QTclMjU5MSUyNUU0JTI1QjklMjVBNiUyNUMyJTI1QjclMjVFNyUyNTg5JTI1QTklMjVFNyUyNTkwJTI1ODYlMjVFNCUyNUI5JTI1OUQlMjVFNSUyNUI5JTI1QjQlMjVFNyUyNUJBJTI1QTclMjVFNSUyNTg1JTI1QTglMjVFNCUyNUI4JTI1ODAlMjVFNSUyNTg2JTI1OEMucGRmJTIyJTNCJnVzZXJfaWQ9cHVibGljJnhpcD1GcUF4TmdWVXRtNCZYLVhldC1DYXMtVWlkPXB1YmxpYyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRXBvY2hUaW1lIjoxNzk2OTY0MzQ0fX19XX0_&Signature=MEUCIBWkzXDOQi7bR0Q1oIABp5SGsNg-1FqemOYawq-57UxBAiEA4tyvY4CzH9-8-0s4PDuQy-3SYYkxoUxD-y8TYm65bdg_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+        "sampled_bytes": 25394810,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/148.jpg": {
+        "sha256": "615d53e569c0a0c2b0b9bc81dec5012646a4c3c540fb814f9bd564dba62ad1be",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/148.jpg",
+        "sampled_bytes": 846385,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/155.jpg": {
+        "sha256": "41dccb96f319a3575f6e2c8f193a86d604cd9809044685d1f14c6652e7175ba2",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/155.jpg",
+        "sampled_bytes": 713076,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/149.jpg": {
+        "sha256": "eb4673128c0f2fcfa0cf640135e9f632974f675d1a77d35690cb587acc2d590d",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/149.jpg",
+        "sampled_bytes": 965000,
+        "matched_ranges": 1
+      },
+      "https://www.fao.org/4/x2465e/x2465e00.pdf": {
+        "sha256": "acad82d4db2a49b30811a95fc2a61610e42be4b1e279fb49314c977ade5848df",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://www.fao.org/4/x2465e/x2465e00.pdf",
+        "sampled_bytes": 847256,
+        "matched_ranges": 1
+      },
+      "https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf": {
+        "sha256": "3e347d04913c8fcc180c10efec372681554f3d735a7f0b2e6c7d991ddbb29c11",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf",
+        "sampled_bytes": 5552060,
+        "matched_ranges": 1
+      },
+      "https://irma.nps.gov/DataStore/FileSource/Get/2301966?filename=NPS_NCBN_2DProtocol_v2_Jan2024_2301966.pdf": {
+        "sha256": "cfad32c0f3e5d3a727e37d75aac9a5543b7f813d170747338a55f77569689e51",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://irma.nps.gov/DataStore/FileSource/Get/2301966?filename=NPS_NCBN_2DProtocol_v2_Jan2024_2301966.pdf",
+        "sampled_bytes": 2991875,
+        "matched_ranges": 1
+      },
+      "https://pubs.usgs.gov/fs/2004/3072/pdf/fs2004-3072.pdf": {
+        "sha256": "2eb7400413109f50836b49b553b83847c0a9089427089d078ecef8152227e9a3",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://pubs.usgs.gov/fs/2004/3072/pdf/fs2004-3072.pdf",
+        "sampled_bytes": 1230349,
+        "matched_ranges": 1
+      },
+      "https://www.eia.gov/todayinEnergy/detail.php?id=34432": {
+        "sha256": "7ebe96083929a1bb486ba10269c1ac0f3ced8d1cd54f2108930ba9dc1de8764a",
+        "method": "independent complete publisher response and raw section SHA-256 comparison",
+        "retrieved_from": "https://www.eia.gov/todayinEnergy/detail.php?id=34432",
+        "sampled_bytes": 989,
+        "matched_ranges": 1
+      },
+      "https://guides.library.utoronto.ca/chm395/evaluate-sources": {
+        "sha256": "c071c9091a5dc0088cfd6ae60227f2190ff4a158f81ae1f9fc96388a527a0f6f",
+        "method": "independent complete publisher response and raw section SHA-256 comparison",
+        "retrieved_from": "https://guides.library.utoronto.ca/chm395/evaluate-sources",
+        "sampled_bytes": 1561,
+        "matched_ranges": 1
+      }
+    },
+    "verification": {
+      "release_sha256": "2e2c06e695cb0e6719fc4189aedda71a99c50f42817dd7870eb19c6d8128034e",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 245,
+        "interrupted": 14,
+        "edges": 5,
+        "activities": 14,
+        "correct_grades": 56,
+        "incorrect_grades_with_feedback": 28,
+        "completed_corrected_retries": 14,
+        "resumed_after_restart": 14,
+        "browser_graded": 28,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 14,
+        "browser_history_resumed": 14,
+        "separate_platform_and_direct_url": 12,
+        "sole_direct_url": 2
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 79,
+        "completed_two_answer_sessions": 172,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 43,
+        "distinct_question_pairs": 27,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 216,
+        "interrupted": 12,
+        "edges": 0,
+        "activities": 12,
+        "correct_grades": 48,
+        "incorrect_grades_with_feedback": 24,
+        "completed_corrected_retries": 12,
+        "resumed_after_restart": 12,
+        "browser_graded": 24,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 12,
+        "browser_history_resumed": 12,
+        "separate_platform_and_direct_url": 11,
+        "sole_direct_url": 1
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 10,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "化学",
+          "grade": 12,
+          "volumes": 32
+        },
+        {
+          "subject": "地理",
+          "grade": 12,
+          "volumes": 190
+        },
+        {
+          "subject": "物理",
+          "grade": 9,
+          "volumes": 2
+        },
+        {
+          "subject": "生物",
+          "grade": 7,
+          "volumes": 7
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 11,
+      "official_web_sections_verified": 2,
+      "relation_scope": {
+        "topics": 24503,
+        "links": 34558,
+        "same": 29148,
+        "cross": 5410,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1139,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4949,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 526,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 947,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 590,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 799,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1532,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1029,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 281,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "math.inverse-proportion-invariant-product",
+              "unlocks": "physics.build-two-fair-experiments-to-separate-voltage-and-resistance-from-current",
+              "strength": "helpful",
+              "reason": "先识别两列乘积是否保持不变，再把电流与电阻的乘积对应到实测受测端电压，解释为什么比较前必须恢复同一电压。"
+            },
+            "subjects": [
+              "数学",
+              "物理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.circuit-parallel-voltage",
+              "unlocks": "physics.balance-branch-currents-at-splitting-and-merging-junctions",
+              "strength": "helpful",
+              "reason": "先利用共同两端且电源稳定的条件确认未变支路电压不变，再分别算各支路电流并归属干路的增量。"
+            },
+            "subjects": [
+              "物理",
+              "物理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "biology.guard-cells-stoma-opening",
+              "unlocks": "biology.transpiration-upward-flow-and-cooling",
+              "strength": "helpful",
+              "reason": "先辨认保卫细胞如何改变气孔开口，再理解叶端失水变化如何影响输水和降温；这里只读同节概念图与题内条件。"
+            },
+            "subjects": [
+              "生物",
+              "生物"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.map-scale",
+              "unlocks": "geography.coastal-profile-tidal-datum-and-break-of-slope",
+              "strength": "helpful",
+              "reason": "先按比例尺从图上长度回到实际距离，再读岸滩剖面横纵两轴各自的单位和尺度，避免把纵向夸大后的视觉坡度当作地形变化。"
+            },
+            "subjects": [
+              "地理",
+              "地理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
+              "unlocks": "geography.marine-fisheries-catch-effort-habitat-and-replenishment",
+              "strength": "helpful",
+              "reason": "先把不同规模总体产出化成同一单位量，再把两期渔获分别除以对应船天；总渔获增多时，单位作业努力的渔获仍可能减少。"
+            },
+            "subjects": [
+              "数学",
+              "地理"
+            ],
+            "cross_subject": true
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "book_scope": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 14,
+        "wrong_grade_exclusions": 154,
+        "new_questions": 6,
+        "unchanged_questions": 22
+      },
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r94-qa-run-20261210-195546-704461\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "unchanged_questions_replayed": 22,
+      "unchanged_audio_replayed": {},
+      "originals_kept": true,
+      "original_chapter_aliases": 19,
+      "compiled_question_types": {
+        "choice": 25,
+        "number": 3
+      },
+      "independent_post_exit_cleanup": {
+        "checked_at": "2026-12-10T19:58:45.780224-08:00",
+        "system_edge_count": 0,
+        "owned_r94_qa_runner_node_service_count": 0,
+        "original_cleanup_system_edge_count": 0,
+        "target_edge_profiles": 0,
+        "owned_edge_profiles": 0
+      },
+      "publisher_section_replays": {
+        "https://www.eia.gov/todayinEnergy/detail.php?id=34432": {
+          "status": 200,
+          "full_file_match": false,
+          "matched_ranges": 1,
+          "sections": [
+            {
+              "reference": "https://www.eia.gov/todayinEnergy/detail.php?id=34432",
+              "local_start": 13372,
+              "remote_start": 13372,
+              "bytes": 989,
+              "sha256": "2d98e146f007aa02c809a82f1fe72f9c05c7535747947433fa892107ff0cc9e6"
+            }
+          ]
+        },
+        "https://guides.library.utoronto.ca/chm395/evaluate-sources": {
+          "status": 200,
+          "full_file_match": true,
+          "matched_ranges": 1,
+          "sections": [
+            {
+              "reference": "https://guides.library.utoronto.ca/chm395/evaluate-sources",
+              "local_start": 35923,
+              "remote_start": 35923,
+              "bytes": 1561,
+              "sha256": "9e5fd3b29ec0b37c793a8d2f454d119c8f1ad21c596717756bbc6a1370eeea61"
+            }
+          ]
+        }
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/biology-suke-plants-conservation-and-evolution.md",
+      "content/textbooks/chemistry-pep-legacy-source-reading.md",
+      "content/textbooks/geography-senior-surveys-and-environment.md",
+      "content/textbooks/physics-junior-pep-nine-2013.md"
+    ],
+    "scope": "九年级电路、七下植物显微图与蒸腾、地理原始资料和化学证据阅读。"
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,469 个知识点，8,467 个已有同页基础和迁移题。九科按版本册次仍有 481 处待配，其他八科另有 962 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,469 个知识点，8,467 个已有同页基础和迁移题。九科按版本册次仍有 476 处待配，其他八科另有 962 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
