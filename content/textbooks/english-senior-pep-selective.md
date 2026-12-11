@@ -764,3 +764,18 @@
 本册登记目标41→45，同页配组目标39→43；其中1个已有目标首次用于本册，3个为新目标。既有册次缺口关闭数为0，比较不同回忆与按求助信限制写建议的两个旧目标继续保留。第20–21页的生活改变自述不是求助信及针对其限制写建议的完整证据，未作替代闭合。
 
 转述题核对交际目的与否定范围；海报题审核标题、行动正文和署名的分工；措施评价题保留收益、不足及未记录成本。原题不被改写或替换。纸面题得分不等于已经调查环境、完成整篇报告、制作海报或实施了改善措施；本组没有新音频或听辨完成声明。
+
+### 第二册第三单元 Workbook：菜单、理由与准确转述
+
+本组依据人教版高中英语（2019年审定）选择性必修第二册 Unit 3 Food and Culture 的四个印刷页。国家平台书影与同版整册对照，印刷页到文件图号为 +7。四个纸面选练增加1个菜单选项归属目标，复用3个已有目标；8道题中6道原创、2道已有题原样使用。
+
+| 印刷页／文件图号 | 原栏目 | 选练操作 |
+| --- | --- | --- |
+| [77／84](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/84.jpg) | Workbook · Unit 3 Food and Culture · Listening and Speaking · 餐厅对话 | 把英文菜单的选项归到相应菜品和类别 |
+| [79／86](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/86.jpg) | Workbook · Unit 3 Food and Culture · Reading and Writing · 便利食品的评价 | 区分主张、理由与相关支持细节 |
+| [80／87](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/87.jpg) | Workbook · Unit 3 Food and Culture · Expanding Your World · 产地与餐桌 | 按上下文解释术语的整体含义 |
+| [81／88](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/88.jpg) | Workbook · Unit 3 Food and Culture · Expanding Your World · 产地与餐桌 | 转述分类关系时保留 all 与 not all 的方向和范围 |
+
+本册登记目标68→71，已有本册同页题组目标63→66。其中2个已有目标首次用于本册、1个目标为新增；另1个已有本册目标增加新页选练。既有册次缺口关闭数为0，原有5项仍保留。四个新页入口另有四条原栏目映射（对应三个栏目），映射不是额外活动，也不扩大教材页范围。
+
+第77页只练印刷菜单的栏目和附选项归属，不代替教材听力或点餐口语；第79页只检查主张、理由和细节的联系，不代替完整作文。第80页的术语解释与第81页的单向分类分别判读，后者只保留文章的分类观点。迁移题的菜单、博物馆通知及社团通知为原创材料，不冒充课本原文。既有初中目标用于高二教材选练时保留原来源和建议年级；本组未把它们的题目登记成高中课标直接证据。原课旧点和旧题不被替换。

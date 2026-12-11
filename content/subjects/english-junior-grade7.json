@@ -183318,6 +183318,36 @@
             "english.read-a-fixed-phrase-as-one-vocabulary-entry.pep8-lower-word-wake-up-basic",
             "english.read-a-fixed-phrase-as-one-vocabulary-entry.pep8-lower-word-wake-up-transfer"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第二册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "Unit 3 Food and Culture",
+          "chapter": "Workbook · Unit 3 Food and Culture · Expanding Your World · 产地与餐桌 · 第80页 · 按上下文解释术语的整体含义",
+          "location": "印刷第80页（国家平台文件第87图）。第80页 Expanding Your World《FARM-TO-TABLE》末段明确解释 slow food 的整体含义，排除按烹饪或进食速度作字面解释，并给出本地食材与传统烹饪方式的内涵。定义的关键部分完整位于本页。 基础题为该页定义的简短改述；迁移题的博物馆通知为原创情境，不声称教材包含 open studio。保留术语的整块含义，不把所有多词表达一概当作习语。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/87.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.read-a-fixed-phrase-as-one-vocabulary-entry.pep-s2-u3-p80-basic",
+            "english.read-a-fixed-phrase-as-one-vocabulary-entry.pep-s2-u3-p80-transfer"
+          ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第二册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "Unit 3 Food and Culture",
+          "chapter": "Workbook · Unit 3 Food and Culture · Expanding Your World · 产地与餐桌",
+          "location": "印刷第80页（国家平台文件第87图）。第80页 Expanding Your World《FARM-TO-TABLE》末段明确解释 slow food 的整体含义，排除按烹饪或进食速度作字面解释，并给出本地食材与传统烹饪方式的内涵。定义的关键部分完整位于本页。 基础题为该页定义的简短改述；迁移题的博物馆通知为原创情境，不声称教材包含 open studio。保留术语的整块含义，不把所有多词表达一概当作习语。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/87.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.read-a-fixed-phrase-as-one-vocabulary-entry.pep-s2-u3-p80-basic",
+            "english.read-a-fixed-phrase-as-one-vocabulary-entry.pep-s2-u3-p80-transfer"
+          ]
         }
       ],
       "aliases": []
@@ -516879,6 +516909,38 @@
         "any",
         "a few"
       ]
+    },
+    {
+      "id": "english.read-a-fixed-phrase-as-one-vocabulary-entry.pep-s2-u3-p80-basic",
+      "topic": "english.read-a-fixed-phrase-as-one-vocabulary-entry",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "A reading note explains the term “slow food”: it values local ingredients and traditional ways of preparing food; it does not mean that every meal must be cooked or eaten slowly. Which vocabulary note captures the term’s meaning here?",
+      "options": [
+        "slow food = any meal that takes a long time to finish",
+        "slow food = food that must cool down before it is served",
+        "slow food = a food tradition using local ingredients and established cooking methods"
+      ],
+      "correct": 2,
+      "hint": "Use the explanation of the whole term, rather than the everyday meaning of slow alone.",
+      "feedback": "The note explicitly rejects a speed-only meaning and defines the term through local ingredients and food traditions.",
+      "textbook_only": true
+    },
+    {
+      "id": "english.read-a-fixed-phrase-as-one-vocabulary-entry.pep-s2-u3-p80-transfer",
+      "topic": "english.read-a-fixed-phrase-as-one-vocabulary-entry",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "An original museum notice defines “open studio” as an event where visitors can watch artists working. A learner records it as “a room without a door”. Which revision uses the phrase as a complete vocabulary entry in this context?",
+      "options": [
+        "Keep only open and record the meaning not closed.",
+        "Record open studio together with the event meaning given in the notice.",
+        "Keep only studio and ignore the event described after it."
+      ],
+      "correct": 1,
+      "hint": "The notice gives a contextual definition of the whole expression.",
+      "feedback": "The two-word expression names an event in this notice. Its meaning cannot be recovered by treating open as a claim about a door.",
+      "textbook_only": true
     }
   ]
 }
