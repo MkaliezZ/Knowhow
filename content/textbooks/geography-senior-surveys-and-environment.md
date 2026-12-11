@@ -133,3 +133,20 @@ NPS图10画的是岸滩剖面，提供潮位基准和横纵轴，不包含远海
 USGS四页事实单未印连续页号，入口明确为文件第4页；课堂只比较给定的降雨、排水与形变记录，不安排危险坡面观察或实际加固。IPCC采用2023年正式排印的综合报告决策者摘要，原页支持累计排放的概念；三年排放数字来自题目自带模拟表，不是中国地区实测值。
 
 四项均补原有资料册次的严格页内题组，四项国内正式教材的锂资源、铁路收益和臭氧序列缺口继续保留。数学单位量先修帮助比较不同船天的捕获率，地理比例尺先修帮助区分剖面真实高差与视觉坡度。
+
+## 汇水路径、阶地、河口记录与统计方法的原页选练
+
+这组资料供高三专题阅读，包含公共机构出版物和作者研究论文。它们保留原目录名称，不改称国内正式中学教材。6个选择入口使用12道已有题；其中巴西利亚1项、综合指标2项与已发表的同版同页活动相同，只恢复旧目录名称下的选择路径。另外3项将既有目标接到已核的不同原资料。去重后，本批新增3个来源活动，补齐5处原登记册次；国内4处仍缺目标所需直接证据的教材放置继续保留。
+
+| 资料与印刷页 / PDF页 | 任务 | 入口性质 |
+| --- | --- | --- |
+| [WHO, Protecting surface water for health · 39 / 55](https://www.who.int/docs/default-source/food-safety/arsenic/9789241510554-eng.pdf#page=55) | 沿汇水路径与流量条件比较取水风险 | 既有题的新增来源活动 |
+| [OECD / European Commission Joint Research Centre, Handbook on Constructing Composite Indicators · 21 / 23](https://www.oecd.org/content/dam/oecd/en/publications/reports/2008/08/handbook-on-constructing-composite-indicators-methodology-and-user-guide_g1gh9301/9789264043466-en.pdf#page=23) | 说明权重并检验排序对权重的敏感性 | 同版原活动的旧名入口 |
+| [OECD / European Commission Joint Research Centre, Handbook on Constructing Composite Indicators · 27 / 29](https://www.oecd.org/content/dam/oecd/en/publications/reports/2008/08/handbook-on-constructing-composite-indicators-methodology-and-user-guide_g1gh9301/9789264043466-en.pdf#page=29) | 先统一单位与参照范围再合成指标 | 同版原活动的旧名入口 |
+| [Julia Bird and Stéphane Straub, The Brasília Experiment, World Bank Policy Research Working Paper 6964 · 2 / 4](https://documents1.worldbank.org/curated/en/543031468232762756/pdf/WPS6964.pdf#page=4) | 区分道路可达变化与全国增长的因果结论 | 同版原活动的旧名入口 |
+| [USGS Scientific Investigations Report 2010–5028, Processes of Terrace Formation on the Piedmont of the Santa Cruz River Valley · 24 / 30](https://pubs.usgs.gov/sir/2010/5028/pdf/SIR10-5028.pdf#page=30) | 由下切解释阶地相对位置并限制年代推断 | 既有题的新增来源活动 |
+| [Rosenau et al., Integrating High-Resolution Coastal Acidification Monitoring Data Across Seven United States Estuaries, Frontiers in Marine Science 8:679913 · 2 / 2](https://repository.library.noaa.gov/view/noaa/63371/noaa_63371_DS1.pdf#page=2) | 分开酸化方向与河口淡水和季节的影响 | 既有题的新增来源活动 |
+
+WHO的输运路径页用于审读虚构水库资料，不认证真实水源是否适饮。USGS阶地结论用于区分相对位置和年代证据，8米、15米属于题中的教学图。河口论文同时讨论CO₂吸收、淡水输入、温度与季节变化，题中pH数值不冒充该论文实测。指标手册的分项得分及权重也由课堂题给定。巴西利亚论文说明道路非随机布局造成的比较困难，不以单个新都建设替代对全部内陆地区的因果检验。
+
+原页链接指向完整PDF及文件页锚点；上游若强制下载，可按表中PDF页定位。原课栏目与精确任务入口共享各自原题，原栏目别名不另计活动。

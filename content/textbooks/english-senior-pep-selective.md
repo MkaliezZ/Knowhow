@@ -748,3 +748,19 @@
 | Irregular Verbs · read 的三列读音 | 对照原形、过去式和过去分词的实际读音。 | — | [第 118 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/125.jpg) |
 
 动词附录共 129 个原形，其中第 117 页 65 项、第 118 页 64 项。
+
+### 第三单元的转述、海报与措施评价选练
+
+本组为选择性必修第三册 Unit 3 Environmental Protection 增加5个定向活动，依据国家平台印刷第33、76、79页（文件第40、83、86页）。其中第76和79页属于同册 Workbook；它们与学生用书正文分别标注，未借用其他版次。新增3个独立操作目标，复用2个已有目标，10道选择题中8道原创、2道已有题原样复用。
+
+| 印刷页／文件页 | 原栏目 | 选练操作 |
+| --- | --- | --- |
+| [33／40](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/40.jpg) | Unit 3 Environmental Protection · Using Language · Write a report on an environmental issue | 区分已执行措施、有出处的计划与未定时间 |
+| [76／83](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/83.jpg) | Workbook · Unit 3 Environmental Protection · Using Structures | 按语境把请求和否定指令转成不定式 |
+| [76／83](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/83.jpg) | Workbook · Unit 3 Environmental Protection · Using Structures | 保留转述者、消息来源与暂定语气 |
+| [79／86](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/86.jpg) | Workbook · Unit 3 Environmental Protection · Reading and Writing | 把标题、行动正文和署名分开组织 |
+| [79／86](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/86.jpg) | Workbook · Unit 3 Environmental Protection · Reading and Writing | 用已有记录写出措施的收益、不足与待查项 |
+
+本册登记目标41→45，同页配组目标39→43；其中1个已有目标首次用于本册，3个为新目标。既有册次缺口关闭数为0，比较不同回忆与按求助信限制写建议的两个旧目标继续保留。第20–21页的生活改变自述不是求助信及针对其限制写建议的完整证据，未作替代闭合。
+
+转述题核对交际目的与否定范围；海报题审核标题、行动正文和署名的分工；措施评价题保留收益、不足及未记录成本。原题不被改写或替换。纸面题得分不等于已经调查环境、完成整篇报告、制作海报或实施了改善措施；本组没有新音频或听辨完成声明。

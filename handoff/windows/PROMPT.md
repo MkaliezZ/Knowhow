@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,478 个知识点，其中 8,476 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 476 个缺口。其余八门普通学科有 962 个在库点待配，其中艺术有 343 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,481 个知识点，其中 8,479 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 470 个缺口。其余八门普通学科有 962 个在库点待配，其中艺术有 343 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、地理和生物新增 10 项原页选练，其中有 3 个新增知识点、10 道新编诊断题和 9 条先修关系，含 3 条跨科。学生核对英语交流中的语境与说法，读取地理资料的指标、页内图表和比较条件，并用示意图解释植物细胞分化。另有 3 个入口沿用已收录的同一原页和原题组。本轮补齐 6 处已登记册次缺口。 [高中英语交流](../../content/textbooks/english-senior-pep-selective.md) · [小学英语数字用途](../../content/textbooks/english-primary-pep-grade3-lower.md) · [地理原始资料](../../content/textbooks/geography-senior-surveys-and-environment.md) · [高中生物植物细胞分化](../../content/textbooks/biology-senior-pep-molecules-cells.md)
 
 语文、数学、历史和道德与法治新增 19 项原页选练，其中有 9 个新增知识点、36 道新编诊断题和 14 条先修关系，含 3 条跨科。学生比较说明文的事实与设想，练习用勾股关系复核边长，依据页内材料核对史料与时间，并辨认统计图的口径和图例。这些原页活动补充已登记章节的学习操作。 [五上语文说明文](../../content/textbooks/chinese-primary-pep-grade5-upper.md) · [八下数学勾股定理](../../content/textbooks/math-junior-pep-eight-lower.md) · [七下历史史料](../../content/textbooks/history-junior.md) · [五上道法资料读图](../../content/textbooks/civics-grade5.md)
 

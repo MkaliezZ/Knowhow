@@ -35268,6 +35268,51 @@
             "english.number-label-or-quantity-in-context.pep3l-p072-basic",
             "english.number-label-or-quantity-in-context.pep3l-p072-transfer"
           ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "volume": "三年级下册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "Unit 6 Numbers in life",
+          "chapter": "Unit 6 · B · Let's learn · 第68页 · 按门牌和线路辨别编号，迁移核对数量栏",
+          "location": "学生用书印刷第68页（平台文件第73图）。印刷第68页Let’s learn并列16:00时刻、门牌17、红灯倒计时18、公交线路19与20元价格；这些是不同情境里的数字用途。本组基础题直接取门牌/线路的编号角色。迁移票卡为原创，附Row/Seat中文解释，只辨别编号与seats数量，不称原书有票号或已教两字段配位。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/73.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9eb54ff2-1c7b-4441-abff-c44b714a2302&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.number-label-or-quantity-in-context.r96-pep3l-p068-basic",
+            "english.number-label-or-quantity-in-context.r96-pep3l-p068-transfer"
+          ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "volume": "三年级下册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "Unit 6 Numbers in life",
+          "chapter": "Unit 6 · B · Let's learn",
+          "location": "学生用书印刷第68页（平台文件第73图）。印刷第68页Let’s learn并列16:00时刻、门牌17、红灯倒计时18、公交线路19与20元价格；这些是不同情境里的数字用途。本组基础题直接取门牌/线路的编号角色。迁移票卡为原创，附Row/Seat中文解释，只辨别编号与seats数量，不称原书有票号或已教两字段配位。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/73.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9eb54ff2-1c7b-4441-abff-c44b714a2302&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.number-label-or-quantity-in-context.r96-pep3l-p068-basic",
+            "english.number-label-or-quantity-in-context.r96-pep3l-p068-transfer"
+          ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "volume": "三年级下册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "Unit 6 Numbers in life",
+          "chapter": "B · Let's learn",
+          "location": "学生用书印刷第68页（平台文件第73图）。印刷第68页Let’s learn并列16:00时刻、门牌17、红灯倒计时18、公交线路19与20元价格；这些是不同情境里的数字用途。本组基础题直接取门牌/线路的编号角色。迁移票卡为原创，附Row/Seat中文解释，只辨别编号与seats数量，不称原书有票号或已教两字段配位。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/73.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9eb54ff2-1c7b-4441-abff-c44b714a2302&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.number-label-or-quantity-in-context.r96-pep3l-p068-basic",
+            "english.number-label-or-quantity-in-context.r96-pep3l-p068-transfer"
+          ]
         }
       ]
     },
@@ -485577,6 +485622,36 @@
       "hint": "区分发布规则这一动作与规则长期被遵守的结果。",
       "feedback": "贴出规则是承诺之后已经发生的行动。故事结束于此，不能据此证明未来每个人都遵守。",
       "correct": 0
+    },
+    {
+      "id": "english.number-label-or-quantity-in-context.r96-pep3l-p068-basic",
+      "topic": "english.number-label-or-quantity-in-context",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "看生活图里的两个标记：House seventeen（门牌17）和Bus nineteen（19路公交）。哪种理解正确？",
+      "options": [
+        "一共有17座房子和19辆公交车。",
+        "17是门牌编号，19是公交线路编号；这两个标记没有告诉我们总共有多少房子或车。",
+        "要买17张车票，付19元。"
+      ],
+      "correct": 1,
+      "hint": "先看数字跟着什么标记：门牌与公交线路是用来识别对象的。",
+      "feedback": "seventeen和nineteen分别读出17和19。这里数字标识门牌和线路，不是在统计房子、车辆或票的数量。"
+    },
+    {
+      "id": "english.number-label-or-quantity-in-context.r96-pep3l-p068-transfer",
+      "topic": "english.number-label-or-quantity-in-context",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "下面是老师原创的练习票卡，并非书中票样：Row（排号）two；Seat（座号）nineteen。旁边的场地图写twenty seats（二十个座位）。现在只登记“场地共有多少个座位”，应填哪一项？",
+      "options": [
+        "19个，因为Seat后面写nineteen。",
+        "2个，因为Row后面写two。",
+        "20个，因为twenty seats给出座位数量。"
+      ],
+      "correct": 2,
+      "hint": "Row和Seat的中文解释已经给出；找实际说明多少个座位的短语，不用票卡编号代替数量。",
+      "feedback": "twenty seats表示20个座位；票卡的two与nineteen是两个编号字段。此题只考编号与数量的用途，不要求把排号和座号配成位置，也不把Row、Seat算作本页已教词。"
     }
   ]
 }

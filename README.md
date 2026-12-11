@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,512 个知识点和发展目标，以及 133,107 道诊断题。34,572 条关系包含 29,159 条学科内关系和 5,413 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,478 个在库知识点中，8,476 个已有同页基础题和迁移题。其余八门普通学科另有 962 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,515 个知识点和发展目标，以及 133,117 道诊断题。34,581 条关系包含 29,165 条学科内关系和 5,416 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,481 个在库知识点中，8,479 个已有同页基础题和迁移题。其余八门普通学科另有 962 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、地理和生物新增 10 项原页选练，其中有 3 个新增知识点、10 道新编诊断题和 9 条先修关系，含 3 条跨科。学生核对英语交流中的语境与说法，读取地理资料的指标、页内图表和比较条件，并用示意图解释植物细胞分化。另有 3 个入口沿用已收录的同一原页和原题组。本轮补齐 6 处已登记册次缺口。 [高中英语交流](content/textbooks/english-senior-pep-selective.md) · [小学英语数字用途](content/textbooks/english-primary-pep-grade3-lower.md) · [地理原始资料](content/textbooks/geography-senior-surveys-and-environment.md) · [高中生物植物细胞分化](content/textbooks/biology-senior-pep-molecules-cells.md)
 
 语文、数学、历史和道德与法治新增 19 项原页选练，其中有 9 个新增知识点、36 道新编诊断题和 14 条先修关系，含 3 条跨科。学生比较说明文的事实与设想，练习用勾股关系复核边长，依据页内材料核对史料与时间，并辨认统计图的口径和图例。这些原页活动补充已登记章节的学习操作。 [五上语文说明文](content/textbooks/chinese-primary-pep-grade5-upper.md) · [八下数学勾股定理](content/textbooks/math-junior-pep-eight-lower.md) · [七下历史史料](content/textbooks/history-junior.md) · [五上道法资料读图](content/textbooks/civics-grade5.md)
 
