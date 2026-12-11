@@ -14029,6 +14029,36 @@
       "unlocks": "english.story-resolve-conflict-from-two-perspectives",
       "strength": "helpful",
       "reason": "先核对人物承诺与后续行动是否一致，再说明双方提出的和解条件是否得到具体行动回应，形成起因、变化与结果的复述。"
+    },
+    {
+      "prerequisite": "english.relative-fronted-preposition-fit-antecedent-and-verb",
+      "unlocks": "english.relative-partitive-keep-quantifier-and-antecedent-set",
+      "strength": "helpful",
+      "reason": "先把介词加关系词还原为普通表达并辨认人或物，再处理of whom或of which引出的部分数量，才能同时保留所属总体与数量范围。"
+    },
+    {
+      "prerequisite": "english.relative-clause-comma-scope",
+      "unlocks": "english.relative-partitive-keep-quantifier-and-antecedent-set",
+      "strength": "helpful",
+      "reason": "先区分逗号后的补充说明与限制对象的条件，再判断most of whom是在前述整个群体中说明多数，避免把先行词换成另一个群体。"
+    },
+    {
+      "prerequisite": "english.listen-to-repetition-pauses-and-speaker-self-repair",
+      "unlocks": "english.hold-a-speaking-turn-with-a-time-to-think-expression",
+      "strength": "helpful",
+      "reason": "能分开组织话语时的停顿和最后实际表态，才能把请求思考时间的补白用于保持话轮，并继续给出与原问题相符的回答。"
+    },
+    {
+      "prerequisite": "english.read-an-english-person-s-chronology-without-swapping-facts-and-judgements",
+      "unlocks": "english.revise-a-person-profile-against-its-content-checklist",
+      "strength": "helpful",
+      "reason": "先把人物事迹和作者评价分开，再依人物介绍检查表判断缺少的是具体经历、评价理由还是作者感受，补写时保留可核事实。"
+    },
+    {
+      "prerequisite": "chinese.revise-a-draft-in-stages-with-a-peer-check",
+      "unlocks": "english.revise-a-person-profile-against-its-content-checklist",
+      "strength": "helpful",
+      "reason": "先在语文互评中把同伴意见落实到初稿的具体缺项，再用英语人物介绍检查表逐项定位并补写，可避免仅增加笼统赞语。"
     }
   ],
   "questions": []

@@ -129,3 +129,19 @@
 | 103 | 阅读16 · 我一生中的重要抉择 | 提取动宾主干，修正搭配 | [教材原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/110.jpg) |
 | 135 | 庄子 · 庄子与惠子游于濠梁之上 | 比较“鱼之乐”与“知之”中“之”的作用 | [教材原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/142.jpg) |
 | 145 | 阅读24 · 唐诗三首 | 给改写补充细节，同时保留原诗中的事件 | [教材原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/152.jpg) |
+
+## 第二单元科普说明与语法选练
+
+从物候比较的基准、例外与数据表达读懂说明。从海沟材料、月球起源和岩层资料练习区分证据、过程与判断。“句子结构要完整”结合科学笔记练习补齐主语和宾语中心语。
+
+| 教材原页 | 可以练习的内容 |
+| --- | --- |
+| [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/38.jpg) | 写清花期相对哪个年份推迟 |
+| [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/39.jpg) | 读出通常关系、例外条件和例证各说什么 |
+| [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/40.jpg) | 分别说清形象化表达和数据比较的作用 |
+| [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/46.jpg) | 从海沟材料找能和课文原理解读对上的动作 |
+| [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/46.jpg) | 提取主干并修补缺少的主语或宾语中心语 |
+| [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/50.jpg) | 用引发物质离开的条件区分两种假说 |
+| [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/54.jpg) | 用原文的约数和范围复述形成时间 |
+| [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/56.jpg) | 从独立短段看出说明从岩石到证据的转折 |
+| [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/56.jpg) | 分清待求证的陈述、提问和请求 |

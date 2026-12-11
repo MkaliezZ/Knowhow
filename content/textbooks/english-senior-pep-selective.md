@@ -12,7 +12,28 @@
 
 ## 选择性必修第一册
 
-本册登记 41 个知识点，其中 38 个有本版同页题组。下表列出 9 组可按印刷页找到的练习。
+本册登记 46 个知识点，其中 43 个有本版同页题组。仍待核对的3个册次目标保留。
+
+### 第一单元的语法、接话与修订选练
+
+以下6组来自 Unit 1 People of Achievement。三个已有学习点用于标题、词族和所属关系，另单列部分数量从句、争取思考时间的话轮表达及按内容清单修改人物介绍。
+
+| 原书印刷页 | 原栏目 | 选练任务 |
+| --- | --- | --- |
+| [第2页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/9.jpg) | 新闻标题与导语 | 用导语中的已确认事实核对新闻标题 |
+| [第4页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/11.jpg) | Build up your vocabulary · 第2题 | 按句法位置选同根词的适当形式 |
+| [第5页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/12.jpg) | Discover useful structures · 第2题第3小题 | 把所属关系合并进补充说明 |
+| [第5页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/12.jpg) | Discover useful structures · 第1题第4句 | 保持部分数量关系从句的总体和范围 |
+| [第7页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/14.jpg) | 第5题 · Giving time to think | 在回答前请求短暂思考并继续原话题 |
+| [第9页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/16.jpg) | 第5题 · 同伴互评检查表 | 按检查表定位人物介绍缺项并补写 |
+
+第5页的部分数量从句需要先确认所指的群体，再保留数量词的范围。第7页以纸面对话判断补白与实际答案的作用，口语中的衔接效果由课堂对话观察。第9页按四项内容检查表选择有据的修订，完整人物介绍需交初稿、互评意见与改定稿。
+
+本次共12道题，其中10道原创、2道沿用既有题。新题的校园报道、志愿者、画作和人物片段均为练习情境。
+
+### 既有按题号选练
+
+下表列出原有9组可按印刷页找到的练习。
 
 | 原书印刷页与任务 | 可以练习的内容 |
 | --- | --- |

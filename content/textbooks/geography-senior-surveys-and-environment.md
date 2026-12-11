@@ -96,3 +96,22 @@
 NWS两项都来自文件第1页，分别处理相对天文潮的增水和相对当地地面的水深。EPA采用2021年更新的技术文档；温度驱动的始花模型输出与现场始花记录分别注明，不能把换基准造成的数字平移写成气候趋势。草地手册采用2020年第5版，印刷页比PDF文件页少14页；其细沟与沟谷正文提供比较径流、地表覆盖和人为扰动的依据，题中三阶段记录明确标注为假想资料。
 
 本组是高三参考资料阅读和给定数据推理。课堂回答不代表完成野外测量、洪水风险评价或现场行动安排。
+
+## 海上供电、年度灾情与环境监测的八项选练
+
+本组八个活动使用十六道不同题，十道新编、六道复用。四项来自两份官方PDF，补齐NOAA岸滩调查手册与UNCCD第二版指导文件的两处登记册次缺口；另四项读取国内机构网页，计作原栏目选练，保留其严格纸页缺口。所有原栏目及既有定位仍可使用。
+
+| 原资料 | 精确位置 | 学生任务 |
+| --- | --- | --- |
+| 海油观澜号 | [正文第二段（HTML，无纸页）](https://www.ndrc.gov.cn/fggz/jjyxtj/202305/t20230531_1366199.html) | 把装机容量与预计年电量分开 |
+| 海油观澜号 | [正文第二段（HTML，无纸页）](https://www.ndrc.gov.cn/fggz/jjyxtj/202305/t20230531_1366199.html) | 区分离岸区位与电力接入距离 |
+| 2025年全国自然灾害基本情况 | [三、台风生成和登陆个数偏多，秋台风频繁影响华南（HTML，无纸页）](https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml) | 辨别台风生成数、登陆数与区域影响 |
+| 2025年全国自然灾害基本情况 | [二、北方主汛期汛情灾情严重；四、全国高温日数多，南北方旱情阶段性区域性发展（HTML，无纸页）](https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml) | 给年平均降水与阶段性干旱注明范围 |
+| Marine Debris Monitoring and Assessment Project Shoreline Survey Guide | [印刷 8 / PDF 8](https://repository.library.noaa.gov/view/noaa/33282/noaa_33282_DS1.pdf#page=8) | 从完整岸段中辨认随机不重复的样带 |
+| Marine Debris Monitoring and Assessment Project Shoreline Survey Guide | [印刷 17 / PDF 17](https://repository.library.noaa.gov/view/noaa/33282/noaa_33282_DS1.pdf#page=17) | 把清理记录与后续岸滩存量连起来 |
+| SDG 15.3.1 Good Practice Guidance，第二版 | [印刷 VI / PDF 6](https://www.unccd.int/sites/default/files/documents/2021-09/UNCCD_GPG_SDG-Indicator-15.3.1_version2_2021.pdf#page=6) | 并列三个退化子指标审查相反信号 |
+| SDG 15.3.1 Good Practice Guidance，第二版 | [印刷 VII / PDF 7](https://www.unccd.int/sites/default/files/documents/2021-09/UNCCD_GPG_SDG-Indicator-15.3.1_version2_2021.pdf#page=7) | 用修复行为与物种记录复核遥感指标 |
+
+发改委报道采用2023年5月31日时点，区分离岸距离、海缆接入距离和水深；预计年均发电量另列，不能作为已经观测的年度实绩。应急管理部报告中的台风生成、登陆和局地影响各有范围，全国年降水均值也不能代替县域某一时段的资料。
+
+NOAA采用2021年11月的完整原版，题目只审核给定的样带编号及清理记录。UNCCD采用2021年第2版，印刷VI、VII页对应PDF文件第6、7页；三项指标的显著不利变化需要保留，修复中的反直觉遥感变化则需结合物种与过程记录核验。这里的课堂题不代表完成现场监测、修复验收或专业风险评价。

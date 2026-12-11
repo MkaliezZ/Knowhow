@@ -1,5 +1,7 @@
 # 英语课标和教材的逐项核对
 
+人教高中英语选择性必修第一册第一单元新增6组原页选练，涉及标题、同根词、所属及部分数量关系从句、思考时间表达和人物介绍修订。本册同页题组覆盖43／46个登记点，原有3个待配册次目标继续保留。 [第一单元原页与任务](../textbooks/english-senior-pep-selective.md#第一单元的语法接话与修订选练)
+
 人教九下第65页新增两组戏剧结尾选练，本册同页题组覆盖86／89个登记点。REB Senior Six 文学补充册第38、104页新增三组，覆盖4／5个登记点。 [九下书影与选练](../textbooks/english-junior-pep-grade9-lower.md) · [境外文学补充页](../textbooks/english-literature-reb-senior6.md)
 
 北师大版高中英语必修第二册第36–39、47页设有6组选练，可分别进入极地叙事、构词和单元自测。 [本册原页与题号](../textbooks/english-senior-bnu-required2.md)

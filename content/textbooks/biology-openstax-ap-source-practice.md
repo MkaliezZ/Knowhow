@@ -12,3 +12,26 @@ OpenStax、Rice University 出版的 2018 年 PDF 版，电子 ISBN 978-1-947172
 | [818](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=827) | 按骨骼位置与共同功能比较形态证据 | 第20.2节图20.7讨论鸟和蝙蝠的对应前肢骨。正文接着说明相似的飞行功能可以独立出现。题目分别核对功能和逐项排列各能支持的判断。 |
 | [1631](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1640) | 用群落数量表区分物种数和相对丰度 | 第36.6节把物种数和相对数量分别列作观察指标。在题设的群落计数中，先比较种类数和比例分布，再判断优势物种的身份。 |
 | [1700](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1709) | 按相同浓度单位比较相邻营养级 | 第37.2节图37.11把湖区多个营养级的浓度放在同一张图。练习使用另给课堂数据读出变化方向，并在相同计量基准下求倍数。 |
+
+## 植物光谱、种群与生理数据选练
+
+本组新增 8 项原页练习，覆盖本册 7 个原先未配题的已登记知识点，另增加 1 个吸收图读数细点。本册由 23 个登记点、7 个有题组，变为 24 个登记点、15 个有题组；这不是对全书全部小节的完整覆盖。国内教材的对应册次按各自原页另算。
+
+高一年级选植物光谱和种群统计；高二年级选信号整合、水盐收支和食物网浓度。既有英文原栏目与细分活动均可选择。
+
+| 印刷页 / PDF页 | 活动 | 原页支持和边界 |
+| --- | --- | --- |
+| [342 / 351](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=351) | 沿共同波长轴比较三种色素的吸收 | 图8.13以波长为横轴、吸光程度为纵轴，分别画出叶绿素a、b和β-胡萝卜素的曲线；正文说明多种色素可利用较宽波段。本活动只读吸收曲线，原有吸收与作用光谱综合目标继续待配。 |
+| [772 / 781](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=781) | 从随机结合模型求杂合个体的期望数 | 图19.2列出p²、2pq、q²；本页随图题给p=0.8、q=0.2和500株植物。基础题只计算模型期望，迁移题区分偏离基线和对原因的归属。 |
+| [781 / 790](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=790) | 区分短暂停留和向接收种群的实际贡献 | 本页Gene Flow段落将基因流界定为等位基因随个体或配子在种群间的流动，图19.6画个体在地点间移动。题内另给已确认进入接收种群的拷贝数，只作加权统计。 |
+| [784 / 793](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=793) | 把后代总数换成每个起始个体的贡献 | 正文把适合度同存活和繁殖联系起来，并用相对适合度比较不同基因型或表型对下一代基因库的贡献。习题中的个体数和后代数为另给的纸面例子。 |
+| [784 / 793](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=793) | 按新一代总数重新计算类型比例 | 正文强调不同类型对下一代贡献的相对大小。题目先以起始数量乘各自贡献，再用后代总数归一；两类型同型后代的简化规则在题干中给定，不作为实际种群普遍规律。 |
+| [1126 / 1135](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1135) | 按共同时间窗合计兴奋与抑制效应 | 图26.16把兴奋和抑制电位、时间和触发阈值画在同一图中，图注说明输入在轴丘合计。题目使用离散格数模型，不把简单线性相加当成所有神经元的精确规律。 |
+| [1395 / 1404](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1404) | 分开核对溶质量、液体体积和浓度 | 本页结合细胞示意图说明渗透条件，正文把水量变化和电解质流入流出分别讨论。题内只有一种溶质及简化体积单位；不由纸面算例推断个人健康或补液方式。本章开头明示主要内容属于AP课程范围以外的拓展。 |
+| [1700 / 1709](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1709) | 按时间和营养级区分两种浓度比较 | 图37.11是萨吉诺湾食物网的PCB资料：纵轴按干重表示浓度，横轴是15N富集这一营养级线索，并非年龄。题目只解释已有记录的比较层次和计量口径。 |
+
+所有题均为阅读或纸面模型。多项沿用原题；植物期望数依据本页随图题的给定参数，迁入贡献与信号格数是另给的课堂假设。学校若要求野外记录、样本测量或观察报告，仍须收取相应现场材料。
+
+吸收与作用光谱综合比较、光周期中断、成熟对照、潜在与实际生态位范围等旧目标继续待补。第1697页的生态系统生产力口径与光合补偿点不同，数值又有内部不一致，未用它关闭原项。第1394页明确说明渗透调节章有AP范围以外的内容，因此本组把它标作高中选修拓展。
+
+本文依据2018年PDF版，修订号 APB-2018-001(03/18)-BKB、电子ISBN 978-1-947172-41-8，PDF文件页比印刷页大9。OpenStax / Rice University，CC BY 4.0。[原书及版本信息](https://openstax.org/details/books/biology-ap-courses)。

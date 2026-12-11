@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,461 个知识点，其中 8,459 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 490 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,469 个知识点，其中 8,467 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 481 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、语文、生物和地理新增 31 项选练，其中 27 项使用原件书页，4 项使用机构原网页正文。补齐 9 处已登记册次缺口，新增 8 个知识点、45 道诊断题与 16 条先修关系，其中 6 条跨科。人教高中英语练语法、接话及互评修订，八下语文练科普说明与句子结构。生物册次缺口来自OpenStax AP拓展读本，地理用海滩调查与土地退化的原件补配。 [人教高中英语选必一](../../content/textbooks/english-senior-pep-selective.md#第一单元的语法接话与修订选练) · [八下语文科普与语法](../../content/textbooks/chinese-junior-pep-grade8-lower.md#第二单元科普说明与语法选练) · [AP生物原件选练](../../content/textbooks/biology-openstax-ap-source-practice.md#植物光谱种群与生理数据选练) · [地理原始资料](../../content/textbooks/geography-senior-surveys-and-environment.md#海上供电年度灾情与环境监测的八项选练)
 
 英语、数学、化学和地理新增 17 项原件选练，补齐 9 处已登记册次缺口，新增 15 道诊断题和 10 条先修关系，其中 7 条跨科。九下英语在戏剧原页练习从双方话语查明如何达成和解。高中英语补充叙事视角和典故。数学比较漏答时全体比例可能的上下限，化学核对批次物料和根区养分收支，地理用原始资料辨认风暴水位、物候记录和沟蚀成因。 [九下英语剧本](../../content/textbooks/english-junior-pep-grade9-lower.md#选学戏剧结尾的和解与行动证据) · [高中英语文学](../../content/textbooks/english-literature-reb-senior6.md) · [统计调查漏答](../../content/standards/math.md#漏答时的全体比例范围) · [化学物料收支](../../content/standards/chemistry-elective-series.md#选修拓展资料的物料收支练习) · [地理证据判读](../../content/textbooks/geography-senior-surveys-and-environment.md#风暴水位物候和沟蚀的六项证据阅读)
 
