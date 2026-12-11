@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "chinese_text_evidence_physics_density_and_source_reading",
+  "latest_verified_batch": "english_elective_reading_history_archives_and_economic_data",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -68330,8 +68330,286 @@
       }
     }
   },
+  "english_elective_reading_history_archives_and_economic_data": {
+    "baseline_commit": "386e6c29cd2f63830e1e44052b6151764c9c9377",
+    "previous": {
+      "topics": 24561,
+      "diagnostic_questions": 133273,
+      "links": 34693,
+      "cross_subject_links": 5462
+    },
+    "current": {
+      "topics": 24563,
+      "diagnostic_questions": 133281,
+      "links": 34698,
+      "cross_subject_links": 5464
+    },
+    "activities": 13,
+    "scope": "高中英语校本选修提高类九项课标练习、历史人物消歧和清代文书查考、思想政治必修2的供给调整与劳动生产率。",
+    "priority_nine": {
+      "topics": 8527,
+      "paired": 8526,
+      "diagnostic_questions": 99055
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 9,
+    "strict_book_gaps_before": 1953,
+    "strict_book_gaps_after": 1944,
+    "closures_by_subject": {
+      "英语": 9
+    },
+    "volume_coverage": {
+      "priority_nine": 436,
+      "other_eight": 1508
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "f83ddb49436f62980415a1e5ccaaaab007a3309b28d6b312749916c623dc1553",
+          "append": "9af878bfad44b362fa1d06147fa79ecb0d14245f4c531e984c9eaf482ff80d88",
+          "verified": "c2bae26445eae04956b9a7011340b84b0a78ba9cefd4e30845e3f4d0c4246f84",
+          "activities": 9,
+          "new_questions": 0,
+          "reused_questions": 18,
+          "closed_existing_book_gaps": 9
+        },
+        "printed_originals": [
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=27",
+            "printed_page": 24,
+            "file_page": 27,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=27",
+            "printed_page": 24,
+            "file_page": 27,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=37",
+            "printed_page": 34,
+            "file_page": 37,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=37",
+            "printed_page": 34,
+            "file_page": 37,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=38",
+            "printed_page": 35,
+            "file_page": 38,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=38",
+            "printed_page": 35,
+            "file_page": 38,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=32",
+            "printed_page": 29,
+            "file_page": 32,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=21",
+            "printed_page": 18,
+            "file_page": 21,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=38",
+            "printed_page": 35,
+            "file_page": 38,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "提高类",
+            "registered_topics": 28,
+            "observation_only": 0,
+            "with_page_reference": 21,
+            "with_page_anchored_practice": 21,
+            "missing_practice_topic_ids": [
+              "english.achievement-portrait-explain-revision-and-distinguish-credit",
+              "english.compare-exhibition-layout-for-audience-and-evidence",
+              "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
+              "english.news-report-link-claim-quote-and-verifiable-source",
+              "english.question-tag-auxiliary-polarity-and-reference",
+              "english.relative-clause-comma-scope",
+              "english.science-text-compare-rival-explanations-by-different-predictions"
+            ]
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 0
+      },
+      "history": {
+        "proof": {
+          "freeze": "7f82ad405b6fcad7c35b9fb2004e89371c0f88f8071eba7f3acae145cb7bef77",
+          "append": "9f4eae58668f9a2678ff88f7421b28c7397d31e87e4753951066ba3103fece0b",
+          "verified": "26d974498e749e6cea4c73ca851836483c718ecd32a26fa1622e76b4a5cf4214",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "original_web_sections": [
+          {
+            "url": "https://cbdb-project.github.io/cbdb-user-guide/chapter_3_cbdb_tools_for_analysis/#searching-the-database",
+            "sha256": "d723293d9c36ff00ed75705334b6f31efde67385ddd6492ae1750712b583885e"
+          },
+          {
+            "url": "https://archives.sinica.edu.tw/freePage/147/29",
+            "sha256": "5d29f4254a501c334419b33d6bdd7de7f290c0c17b50447c7bbe0dd17d8da0f0"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "历史",
+            "edition": "中国历代人物传记资料库（选修查考工具）",
+            "volume": "CBDB资料来源表",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "history.historical-name-variants-and-person-record-disambiguation"
+            ]
+          },
+          {
+            "subject": "历史",
+            "edition": "数位典藏与数位学习国家型科技计划（选修馆藏说明）",
+            "volume": "清代宫中档奏折及军机处档折件",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "history.document-drafts-issued-versions-and-implementation-records"
+            ]
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 1
+      },
+      "politics": {
+        "proof": {
+          "freeze": "612d62452c3786cc039cc94a9b7dc545277ac27836bc8132b75365d798bad952",
+          "append": "dfccdcb7d356d80478b60c3eca90c378618e77525be07c3cebf21c3544e44678",
+          "verified": "b440278c12d401943b57c25d97201b7a58237a3b4a2499f3cf195dca8ffb0d1f",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/25.jpg",
+            "printed_page": 20,
+            "file_page": 25,
+            "sha256": "26349388ffd29ae48cb99e91d2d52cc1038a890a14b2f74627e2a08a328c9843"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/53.jpg",
+            "printed_page": 48,
+            "file_page": 53,
+            "sha256": "b447400ab39a095002a13d149903711df7c69a7dc23b425cb5c3bad48c9ab1f4"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "思想政治",
+            "edition": "统编版普通高中思想政治",
+            "volume": "必修2 经济与社会",
+            "registered_topics": 25,
+            "observation_only": 0,
+            "with_page_reference": 25,
+            "with_page_anchored_practice": 13,
+            "missing_practice_topic_ids": [
+              "politics.compare-household-budget-shares",
+              "politics.compare-lifetime-cost-and-use",
+              "politics.compare-output-revenue-cost-and-profit",
+              "politics.compare-simulated-risk-liquidity-and-time",
+              "politics.distinguish-business-claim-and-credit-record",
+              "politics.inflation-price-basket",
+              "politics.match-financing-instrument-and-claim",
+              "politics.measure-employment-training-outcomes",
+              "politics.opportunity-cost",
+              "politics.read-money-functions-in-transactions",
+              "politics.read-public-revenue-and-expenditure",
+              "politics.separate-cashflow-and-accounting-result"
+            ]
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      }
+    },
+    "new_topics": 2,
+    "new_questions": 8,
+    "new_links": 5,
+    "cross_subject_links": 2,
+    "reused_questions": 18,
+    "question_types": {
+      "choice": 26
+    },
+    "retained_source_scope": "英语使用2025年修订正式课标原件，选练场景和题证沿用既有原创题。历史使用中国历代人物传记资料库用户指南和中央研究院档案馆原网页，补充阅读入口已验证。思想政治用人教正式教材的实际两页，源文件和册次核验收据随选包留存。",
+    "verification": {
+      "release_sha256": "fd549497ffe71a5a3a58517ea0a37bfe0f0e3668936e688ef6bed82215701c87",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 220,
+        "interrupted": 13,
+        "edges": 5,
+        "activities": 13,
+        "correct_grades": 52,
+        "incorrect_grades_with_feedback": 26,
+        "completed_corrected_retries": 13,
+        "resumed_after_restart": 13,
+        "browser_graded": 26,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 13,
+        "browser_history_resumed": 13,
+        "separate_platform_and_direct_url": 12,
+        "sole_direct_url": 1
+      },
+      "sqlite_completed": 76,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r116-qa-run-20261211-092018-532534\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 5,
+      "cross_subject_browser_checks": 2,
+      "linked_components": 1,
+      "isolated_topics": 0
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,527 个知识点，8,526 个已有同页基础和迁移题。按版本和册次计，九科仍有 445 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,527 个知识点，8,526 个已有同页基础和迁移题。按版本和册次计，九科仍有 436 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

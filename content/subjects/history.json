@@ -48015,6 +48015,21 @@
             "history.historical-name-variants-and-person-record-disambiguation.sources-names-basic",
             "history.historical-name-variants-and-person-record-disambiguation.sources-names-transfer"
           ]
+        },
+        {
+          "name": "中国历代人物传记资料库（选修查考工具）",
+          "volume": "CBDB资料来源表",
+          "grade": 12,
+          "band": "高中",
+          "unit": "史学入门",
+          "chapter": "查考工具选练 · CBDB 用户指南 · 从字号命中到人物身份核对",
+          "location": "资料来源表的配套用户指南。迁移题的人物、记录号和档案为自编材料，练用时地与来源标定候选。 项目用户指南第3章演示可用传统字形或拼音检索名、字、号，搜索结果可能包含多个人物；随后可查看别名、住址、官职和来源。",
+          "reference": "https://cbdb-project.github.io/cbdb-user-guide/chapter_3_cbdb_tools_for_analysis/#searching-the-database",
+          "diagnostic_questions": [
+            "history.historical-name-variants-and-person-record-disambiguation.r116-variants-basic",
+            "history.historical-name-variants-and-person-record-disambiguation.r116-variants-transfer"
+          ],
+          "reader": "https://cbdb-project.github.io/cbdb-user-guide/chapter_3_cbdb_tools_for_analysis/"
         }
       ]
     },
@@ -49074,6 +49089,20 @@
           "diagnostic_questions": [
             "history.document-drafts-issued-versions-and-implementation-records.sources-draft-basic",
             "history.document-drafts-issued-versions-and-implementation-records.sources-draft-transfer"
+          ]
+        },
+        {
+          "name": "数位典藏与数位学习国家型科技计划（选修馆藏说明）",
+          "volume": "清代宫中档奏折及军机处档折件",
+          "grade": 12,
+          "band": "高中",
+          "unit": "史料研读",
+          "chapter": "馆藏查考选练 · 清代档案名词 · 区分录副、发抄和办理",
+          "location": "馆藏说明的配套档案术语页。两道题只用自编记录辨别各环节与证据，办结由现场账册或回报另作核实。 档案馆术语原页区分御批后的原摺、照录批示的副摺和发抄给办理衙门的副本，另介绍硃批奏摺奉旨办竣后缴回的制度。",
+          "reference": "https://archives.sinica.edu.tw/freePage/147/29",
+          "diagnostic_questions": [
+            "history.document-drafts-issued-versions-and-implementation-records.r116-copy-basic",
+            "history.document-drafts-issued-versions-and-implementation-records.r116-dispatch-transfer"
           ]
         }
       ]
@@ -66344,6 +66373,12 @@
       "unlocks": "history.genealogical-inclusion-rules-and-family-migration-records",
       "strength": "helpful",
       "reason": "先用语文的来源链区分书中所述旧事、后世重刊和现代摘引，再解释族谱中的迁居资料可以证明什么，以及该查哪些独立记录。"
+    },
+    {
+      "prerequisite": "it.join-two-record-tables-with-an-unchanging-identifier",
+      "unlocks": "history.historical-name-variants-and-person-record-disambiguation",
+      "strength": "helpful",
+      "reason": "先用稳定记录编号关联同一人物条目的不同栏目，再以别名、时地和出处判断史料中的署名对应哪个人物。"
     }
   ],
   "questions": [
@@ -148311,6 +148346,70 @@
       "correct": 0,
       "hint": "先核对当时地区采用的历法，再比较日期；工具默认设置不是每份历史文献都适用。",
       "feedback": "该工具说明，大英帝国早于1752年9月14日的这类文献使用儒略历，转换时须采用相应改历设置。不同历法的数字可能表示同一天；题设明确乙为同日转写，不应删除原称或凭数字不同另造事件。"
+    },
+    {
+      "id": "history.historical-name-variants-and-person-record-disambiguation.r116-variants-basic",
+      "topic": "history.historical-name-variants-and-person-record-disambiguation",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一段题记称作者为“东坡”。根据 CBDB 用户指南，这个字号能怎样用于查考身份？",
+      "options": [
+        "将“东坡”用于姓名检索，再打开候选记录核对别名、时地和资料出处。",
+        "把按字号命中的第一条记录直接登记为作者。",
+        "先把所有含“东坡”两个字的记录合并成同一个人。"
+      ],
+      "correct": 0,
+      "hint": "指南的姓名检索可以匹配字号。一条字号也可能检索到多条记录。",
+      "feedback": "字号用于找到候选人物。确认身份要结合各记录的别名、活动时间地点与出处，再登记所选人物。"
+    },
+    {
+      "id": "history.historical-name-variants-and-person-record-disambiguation.r116-variants-transfer",
+      "topic": "history.historical-name-variants-and-person-record-disambiguation",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课堂模拟：某份 1120 年在甲地的书信署“怀远”。资料库有两条叫“怀远”的记录。A 号记该人物 1105 年已去世，B 号记该人物 1120 年正在甲地任职并列出可回查的书信目录。怎样写暂定索引？",
+      "options": [
+        "统一只写“怀远”，把两条记录合在一张人物卡上。",
+        "记录 B 号为待复核的候选，保存“怀远”这个署名，并回查书信目录和原件。",
+        "只记 A 号，因为数据库先显示了 A。"
+      ],
+      "correct": 1,
+      "hint": "比较书信的时间与地点，选择线索能对应且出处可回查的候选。",
+      "feedback": "B 号较符合当时的时地线索并提供可核对的资料。保留记录号、署名和来源可以让其他人复核这次归并。"
+    },
+    {
+      "id": "history.document-drafts-issued-versions-and-implementation-records.r116-copy-basic",
+      "topic": "history.document-drafts-issued-versions-and-implementation-records",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "档案目录标明一件文书是清代“录副”。按档案馆的名词说明，这提示它形成于哪个环节？",
+      "options": [
+        "官员进呈奏折之前，先登记为尚未呈递的讨论稿。",
+        "接受公文的一方已经办理完毕，为每处活动制作了回执。",
+        "奏折经批阅后，军机处照录原折的内容和批示以供发抄与存档。"
+      ],
+      "correct": 2,
+      "hint": "查“录副”定义中批阅和抄录各在什么阶段。",
+      "feedback": "“录副”对应批阅后的照录环节。这类记录能帮助查找写明的要求和发抄线索。"
+    },
+    {
+      "id": "history.document-drafts-issued-versions-and-implementation-records.r116-dispatch-transfer",
+      "topic": "history.document-drafts-issued-versions-and-implementation-records",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课堂模拟：一条录副上有批示，发抄簿把同一事项列给甲、乙两处。资料员只找到甲地的办理账。要判断乙地何时实际施行，应优先补查哪项？",
+      "options": [
+        "乙地该事项的接收或办理档，以及能显示实际执行日期的记录。",
+        "军机处同一录副的另一张影像，以复印次数确定施行日期。",
+        "甲地后来另一本无关事项的发抄目录。"
+      ],
+      "correct": 0,
+      "hint": "把上游的批示和发抄，与乙地留下的办理证据对应起来。",
+      "feedback": "录副和发抄簿可还原指令与传递对象。判断乙地实际施行的时间，需要用乙地的记录接上后一环。"
     }
   ]
 }
