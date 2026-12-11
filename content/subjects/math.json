@@ -110199,6 +110199,21 @@
             "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time.modelread-speed-basic",
             "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time.modelread-speed-transfer"
           ]
+        },
+        {
+          "name": "剑桥高中数学教学项目 Underground Mathematics · 选修拓展",
+          "volume": "Introducing Calculus · Average speed",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Averages · Equal distance 与 Equal time",
+          "chapter": "平均速率 · 第12页 · 比较等距调和平均和等时算术平均",
+          "location": "印刷第12页，PDF 第12页。原页对同一对分段速率分别按固定路程与固定时间推导平均公式。",
+          "reference": "https://undergroundmathematics.org/introducing-calculus/average-speed/download/average-speed.pdf#page=12",
+          "diagnostic_questions": [
+            "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time.modelread-speed-basic",
+            "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time.modelread-speed-transfer"
+          ],
+          "reader": "https://undergroundmathematics.org/introducing-calculus/average-speed/averages"
         }
       ]
     },
@@ -112347,6 +112362,36 @@
             "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-student-basic",
             "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-student-transfer"
           ]
+        },
+        {
+          "name": "美国国家标准与技术研究院公开统计手册 · 选修拓展",
+          "volume": "NIST/SEMATECH e-Handbook of Statistical Methods",
+          "grade": 12,
+          "band": "高中",
+          "unit": "1.3.6.6.4 t Distribution · Common Statistics",
+          "chapter": "t 分布 · PDF 第340页 · 由自由度判断均值与有限方差",
+          "location": "原件无印刷页码，PDF 第340页。读 Common Statistics 的均值与标准差两行，核对两个不同的自由度门槛。",
+          "reference": "https://www.itl.nist.gov/div898/handbook/toolaids/pff/eda.pdf#page=340",
+          "diagnostic_questions": [
+            "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-student-basic",
+            "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-student-transfer"
+          ],
+          "reader": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3664.htm"
+        },
+        {
+          "name": "美国国家标准与技术研究院公开统计手册 · 选修拓展",
+          "volume": "NIST/SEMATECH e-Handbook of Statistical Methods",
+          "grade": 12,
+          "band": "高中",
+          "unit": "1.3.6.6.6 Chi-Square Distribution · Common Statistics",
+          "chapter": "卡方分布 · PDF 第347页 · 从标准正态平方和读均值和方差",
+          "location": "原件无印刷页码，PDF 第347页。读 Common Statistics 的均值与标准差，再用自由度还原方差。",
+          "reference": "https://www.itl.nist.gov/div898/handbook/toolaids/pff/eda.pdf#page=347",
+          "diagnostic_questions": [
+            "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-chi-basic",
+            "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-chi-transfer"
+          ],
+          "reader": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3666.htm"
         }
       ]
     },
@@ -156486,6 +156531,18 @@
       "unlocks": "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time",
       "strength": "helpful",
       "reason": "先用整段路程除以整段时间，再在每段行程距离相同的条件下把用时换成速率的倒数。"
+    },
+    {
+      "prerequisite": "physics.align-timing-events-with-distance-markers-when-measuring-average-cart-speed",
+      "unlocks": "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time",
+      "strength": "helpful",
+      "reason": "先用同一过线事件标定相邻等长路段的起止时间，再将两段路程和用时分别合计，核对分段实测速率的调和平均。"
+    },
+    {
+      "prerequisite": "math.stat-interpret-standard-deviation-in-the-original-measurement-unit",
+      "unlocks": "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom",
+      "strength": "helpful",
+      "reason": "先区分标准差与方差的度量单位，再从分布表给定的标准差平方得到方差，并核对统计量存在的自由度条件。"
     }
   ],
   "questions": [

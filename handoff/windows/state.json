@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "senior_chinese_and_english_review_math_and_physics_sources",
+  "latest_verified_batch": "same_edition_english_math_chemistry_and_history_sources",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -69611,8 +69611,377 @@
       "isolated_topics": 0
     }
   },
+  "same_edition_english_math_chemistry_and_history_sources": {
+    "baseline_commit": "ffa8df0904e938237a88c166aaa71d65eaa56fc9",
+    "previous": {
+      "topics": 24564,
+      "diagnostic_questions": 133293,
+      "links": 34706,
+      "cross_subject_links": 5469
+    },
+    "current": {
+      "topics": 24564,
+      "diagnostic_questions": 133299,
+      "links": 34713,
+      "cross_subject_links": 5473
+    },
+    "activities": 11,
+    "scope": "初中大洋定位和高中菜单阅读、高三平均速率和分布数字特征、高三材料性能与储能数据、食品与健康数据判读、七下史料与城图、环境证据判读。",
+    "priority_nine": {
+      "topics": 8528,
+      "paired": 8527,
+      "diagnostic_questions": 99073
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 7,
+    "strict_book_gaps_before": 1913,
+    "strict_book_gaps_after": 1906,
+    "closures_by_subject": {
+      "数学": 2,
+      "生物": 1,
+      "英语": 2,
+      "化学": 1,
+      "地理": 1
+    },
+    "volume_coverage": {
+      "priority_nine": 398,
+      "other_eight": 1508
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "6c6de44639b9222bf150e334b26f9e7d4e7a7961337fd569dba0a61b441a4a11",
+          "append": "a3a18d6b336172081d4ac31caece4487d157a7445690b0aec7baa9bfaea19ecf",
+          "verified": "02e4a865b6893c42fd19ed58d63642353ee11c78504802876d26aa6aad5f3d6a",
+          "activities": 2,
+          "new_questions": 1,
+          "reused_questions": 3,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a302b3a-92a7-2713-ecb0-78438c05bf28.t/zh-CN/1737118199986/transcode/image/118.jpg",
+            "printed_page": 111,
+            "file_page": 118,
+            "sha256": "2019f0676417b22d4a447a83d8330597c89a054bb6616e5d8d6d92e8ce60cfed"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/84.jpg",
+            "printed_page": 77,
+            "file_page": 84,
+            "sha256": "b62af1d15910f6ea2a9a07933c8e7530d1895a7cd7d64588bd111da1b2d13a85"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "人教版高中英语（2019年版）",
+            "volume": "选择性必修第二册",
+            "registered_topics": 71,
+            "observation_only": 0,
+            "with_page_reference": 67,
+            "with_page_anchored_practice": 67,
+            "missing_practice_topic_ids": [
+              "english.daily-routines-compare-when-local-times-are-different",
+              "english.incident-timeline-integrate-alert-and-observation-sources",
+              "english.invention-brief-compare-prototypes-under-stated-constraints",
+              "english.map-scale-label-versus-unscaled-picture-in-english"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "冀教版初中英语（新教材）",
+            "volume": "七年级上册",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 0
+      },
+      "math": {
+        "proof": {
+          "freeze": "5b6387321c348a37483e87dceac1c8060dadbad9d8274e647e2bc7221c90e230",
+          "append": "9e41934eebaebaed2e410a118c366e0e22b2687fc44a3363b030246586a1769d",
+          "verified": "859e94f8e630a1d04301419b8f73b6d3f61e472f62a722bf3fb98bd0f71bc7c5",
+          "activities": 3,
+          "new_questions": 0,
+          "reused_questions": 6,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://undergroundmathematics.org/introducing-calculus/average-speed/download/average-speed.pdf#page=12",
+            "printed_page": 12,
+            "file_page": 12,
+            "sha256": "ade5d03e3505dd93d4ee6a0a698a558fc7cdfe059e88acf2b1371c1255c4a776"
+          }
+        ],
+        "unprinted_file_pages": [
+          {
+            "url": "https://www.itl.nist.gov/div898/handbook/toolaids/pff/eda.pdf#page=340",
+            "file_page": 340,
+            "sha256": "99d345ce0a2b0bb1dc533f0cb874e5bcf037f71165c1421db46f2758642ef0cc"
+          },
+          {
+            "url": "https://www.itl.nist.gov/div898/handbook/toolaids/pff/eda.pdf#page=347",
+            "file_page": 347,
+            "sha256": "99d345ce0a2b0bb1dc533f0cb874e5bcf037f71165c1421db46f2758642ef0cc"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "剑桥高中数学教学项目 Underground Mathematics · 选修拓展",
+            "volume": "Introducing Calculus · Average speed",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "数学",
+            "edition": "美国国家标准与技术研究院公开统计手册 · 选修拓展",
+            "volume": "NIST/SEMATECH e-Handbook of Statistical Methods",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 2,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "8328e3b05e9252d7d62f666ccc2f97206fad3afe0c8b6cec240aca3d36a051a4",
+          "append": "2b149b833169173a0a8f6fd5a767b8e1dcb1750cf803a063e5775cd32ec43bf6",
+          "verified": "08e4797a459817ad42ec2fd88be40ef06b6bfb414f70cdce9ed660d472365a4d",
+          "activities": 2,
+          "new_questions": 1,
+          "reused_questions": 3,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://qudev.phys.ethz.ch/static/website-2008-2015/content/courses/QSIT09/pdfs/Rowe2001.pdf#page=4",
+            "printed_page": 794,
+            "file_page": 4,
+            "sha256": "d5b535a40c984dc50f2494f5e618d6e1d120a47042671b0e2cd60ba042c68325"
+          },
+          {
+            "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/pdf/battery_storage_2021.pdf#page=39",
+            "printed_page": 34,
+            "file_page": 39,
+            "sha256": "d049228e38ddd3c39826025dfa774fd800b94a7cfa1a321473ededee730ff5a6"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "化学",
+            "edition": "材料研究论文（选修拓展）",
+            "volume": "Autonomic healing of polymer composites",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "化学",
+            "edition": "美国能源信息署（选修拓展）",
+            "volume": "Battery Storage in the United States: An Update on Market Trends (August 2021)",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 2
+      },
+      "biology": {
+        "proof": {
+          "freeze": "47e47dcb5c0760e94df7cb3cafbb3a76fb96ee9e41ff26575f83e59d72c6f99a",
+          "append": "00a43aed7e61afb1086d84d480daa9d1dccc8303fa0061d3eae74779831aac99",
+          "verified": "9a47d4fc6d3a1820c16da7d734a543616a377087fe648e061f050d3a1f29b9c3",
+          "activities": 1,
+          "new_questions": 0,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [
+          {
+            "url": "https://www.ars.usda.gov/ARSUserFiles/oc/aglab/projects/vitaminsMinerals/VitaminMineralChallenge.pdf#page=3",
+            "file_page": 3,
+            "sha256": "6ad20b73d1e7308dc774a40fb120f621613837e726acf7422471e43e6101d4d9"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "美国农业部农业研究局学生读数活动",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      },
+      "history": {
+        "proof": {
+          "freeze": "029cc4e1d4701bf43629be953ee1ef8d6677cd88b9f695899bf97461b2ed6eaf",
+          "append": "b1d43ff311c6dc1085bd4b4ce712a6acd0d1c976794eb0016c84fd929d247a45",
+          "verified": "06b04a06c3973f1e925e8626323f7db3a2cfd780ca3ca47cad930eb5dce16f33",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/125.jpg",
+            "printed_page": 120,
+            "file_page": 125,
+            "sha256": "a18aaaf2a0ee01ed05c796fac7f99a00efa90a2310b2ca2992316d70f3194dae"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/129.jpg",
+            "printed_page": 124,
+            "file_page": 129,
+            "sha256": "cf1aafb623f93ffdadebe9665f5cc8a7a55369f25e9ce1c293bd088484e016c9"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "历史",
+            "edition": "统编版",
+            "volume": "七年级下册",
+            "registered_topics": 111,
+            "observation_only": 0,
+            "with_page_reference": 111,
+            "with_page_anchored_practice": 111,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "geography": {
+        "proof": {
+          "freeze": "8d33ec7d944b70b93817dca782841b9a7a3ad3f3673e396c26020f9d06b52c33",
+          "append": "e91a039d350b2899eac2622292160ad0c3a72c2eb922cecaeea0cc7a3b4b16ba",
+          "verified": "b9d64ecd2da94e0695ebaa00bc54a9437e288b3ada7575dc5a1710641d964188",
+          "activities": 1,
+          "new_questions": 0,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://www.epa.gov/system/files/documents/2025-08/pm_2024.pdf#page=3",
+            "printed_page": 3,
+            "file_page": 3,
+            "sha256": "50d9bb5b8beb985b1b13cd80065b554ac0ba093a4d499229be4d24152901215b"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "美国环保署（选修配套原始资料）",
+            "volume": "Overview of Particulate Matter Air Quality in the United States",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      }
+    },
+    "new_topics": 0,
+    "new_questions": 6,
+    "new_links": 7,
+    "cross_subject_links": 4,
+    "reused_questions": 16,
+    "question_types": {
+      "choice": 16,
+      "number": 6
+    },
+    "retained_source_scope": "同版国家平台书影、原发布者 PDF 及论文同期扫描逐页定位。没有印刷页号的原件标明真实文件页。储能报告作为独立册次登记。",
+    "verification": {
+      "release_sha256": "7debf398bf70c9f2d689f0359bd81ffc50b8f95b6fa155029069dc535b3f618c",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 209,
+        "interrupted": 11,
+        "edges": 7,
+        "activities": 11,
+        "correct_grades": 44,
+        "incorrect_grades_with_feedback": 22,
+        "completed_corrected_retries": 11,
+        "resumed_after_restart": 11,
+        "browser_graded": 22,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 11,
+        "browser_history_resumed": 11,
+        "separate_platform_and_direct_url": 9,
+        "sole_direct_url": 2
+      },
+      "sqlite_completed": 96,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r120-qa-run-20261211-112128-438943\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 7,
+      "cross_subject_browser_checks": 4,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "qa_recovery": {
+        "prior_browser_launches": 0,
+        "formal_browser_launches": 1,
+        "prior_failure_scope": "foreign browser pre-dispatch overlap",
+        "evidence": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r120-recovery-evidence\\pre-browser-checkpoint.json"
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,528 个知识点，8,527 个已有同页基础和迁移题。按版本和册次计，九科仍有 405 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,528 个知识点，8,527 个已有同页基础和迁移题。按版本和册次计，九科仍有 398 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

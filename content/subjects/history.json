@@ -7562,6 +7562,21 @@
             "history.qing-population-growth-and-land-per-person.q1",
             "history.qing-population-growth-and-land-per-person.q3"
           ]
+        },
+        {
+          "name": "统编版",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第20课 明清时期社会经济的发展",
+          "chapter": "第20课 明清时期社会经济的发展 · 第120页 · 用隐匿人口重新入册的记载限定人口增长解释",
+          "location": "印刷第 120 页，国家平台第 125 图。印120上文说明征税办法调整后，部分原先未纳入记录的人口在记录中重新出现；本页支持登记数字变化的多种解释，不给出补登人数的实际数量。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/125.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "history.qing-population-growth-and-land-per-person.r120-registration-basic",
+            "history.qing-population-growth-and-land-per-person.r120-registration-transfer"
+          ]
         }
       ]
     },
@@ -7887,6 +7902,21 @@
           "diagnostic_questions": [
             "history.ming-beijing-urban-axis-and-functions.q1",
             "history.ming-beijing-urban-axis-and-functions.q3"
+          ]
+        },
+        {
+          "name": "统编版",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第21课 明清时期的科技与文化",
+          "chapter": "第21课 明清时期的科技与文化 · 第124页 · 对读营建图例与改名注记，分辨城建变化的证据",
+          "location": "印刷第 124 页，国家平台第 129 图。印124的明清北京城平面图分别标明初营建、明中期增建及清时期名称。图注明示广宁门在清道光年间改称广安门，能够区分改名证据与兴建范围。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/129.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "history.ming-beijing-urban-axis-and-functions.r120-building-label-basic",
+            "history.ming-beijing-urban-axis-and-functions.r120-building-label-transfer"
           ]
         }
       ]
@@ -66379,6 +66409,18 @@
       "unlocks": "history.historical-name-variants-and-person-record-disambiguation",
       "strength": "helpful",
       "reason": "先用稳定记录编号关联同一人物条目的不同栏目，再以别名、时地和出处判断史料中的署名对应哪个人物。"
+    },
+    {
+      "prerequisite": "geography.population-change-births-deaths-and-net-migration",
+      "unlocks": "history.qing-population-growth-and-land-per-person",
+      "strength": "helpful",
+      "reason": "把出生、死亡和迁移造成的实际人口变动与原住居民补登分别记录，再判断清代名册人数能说明什么。"
+    },
+    {
+      "prerequisite": "history.historical-map-date-legend-boundaries",
+      "unlocks": "history.ming-beijing-urban-axis-and-functions",
+      "strength": "helpful",
+      "reason": "先用图例和年代判断历史地图所表示的层次，再依据营建图例和更名注记分别解释北京城域和门名的变化。"
     }
   ],
   "questions": [
@@ -148410,6 +148452,70 @@
       "correct": 0,
       "hint": "把上游的批示和发抄，与乙地留下的办理证据对应起来。",
       "feedback": "录副和发抄簿可还原指令与传递对象。判断乙地实际施行的时间，需要用乙地的记录接上后一环。"
+    },
+    {
+      "id": "history.qing-population-growth-and-land-per-person.r120-registration-basic",
+      "topic": "history.qing-population-growth-and-land-per-person",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "教材第120页说赋役办法变化后，原先没有登记的部分人口重新出现在记录中。只看前后两次账册的总人数，为什么不能把增加数全部写成“这段时间新增的居民”？",
+      "options": [
+        "原来已在当地生活的人也可能在后一次才列入，登记增长与实际人口增长要分开核对。",
+        "后一次的人数一定全部是新生儿。",
+        "账册的数字有变化，就足以证明当地实际人口没有增长。"
+      ],
+      "correct": 0,
+      "hint": "想到“原先就在”和“后来才登记”能否指同一个人。",
+      "feedback": "补登会增加记录中的人数，但这些人并非都在两次登记之间出生或迁入。本页并未说实际人口没有增长，也没有给出新增记录中补登所占的比例。"
+    },
+    {
+      "id": "history.qing-population-growth-and-land-per-person.r120-registration-transfer",
+      "topic": "history.qing-population-growth-and-land-per-person",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "课堂虚构村册：前册记80人，后册记95人。逐户核对发现，后册中有10人前次已经住在村里，只是漏记。没有其他出生、死亡和迁移资料。哪条说明可由这些记录支持？",
+      "options": [
+        "全村实际人口一定净增15人。",
+        "后册多记15人，其中至少10人是前次漏记的既有居民；实际净变化尚不能确定。",
+        "全村实际人口一定净增5人，因为另外5人一定是新生儿。"
+      ],
+      "correct": 1,
+      "hint": "先算两册相差多少，再看资料具体解释了哪一部分。",
+      "feedback": "两册登记数相差15，已查出10名后册居民原先就在村内。其余变动以及两次是否还有其他漏记未知，因此不能从登记差直接得到实际人口净增长。"
+    },
+    {
+      "id": "history.ming-beijing-urban-axis-and-functions.r120-building-label-basic",
+      "topic": "history.ming-beijing-urban-axis-and-functions",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "第124页北京城平面图有“明中期增建”的图例，图注还说广宁门后来改称广安门。为展览写图说，哪条分别使用了这两种证据？",
+      "options": [
+        "仅据改名注记，便可认定当时另修了一座广安门。",
+        "有增建图例，便可把图中全部门名当成明中期的名称。",
+        "用增建图例辨认新增城域，用图注说明同一城门的名称变化；改名本身不能证明新建。"
+      ],
+      "correct": 2,
+      "hint": "一项说明空间范围，另一项说明名称与时间。",
+      "feedback": "营建图例用于识别有关时期新增的范围；改名注记说明同一城门曾有不同名称。若要认定另址新建，还须能证明位置或工程变化的材料。"
+    },
+    {
+      "id": "history.ming-beijing-urban-axis-and-functions.r120-building-label-transfer",
+      "topic": "history.ming-beijing-urban-axis-and-functions",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "课堂虚构城图：图例把东侧一片城域标作“乙期增建”。另有注记“西桥门在乙期改称安桥门”，两名标在同一门址。怎样整理乙期变化？",
+      "options": [
+        "东侧城域记为增建；西侧城门先记更名，不能因换名再多算一座新门。",
+        "东西两处都记为增建，因为图面出现了新的名称。",
+        "西门换名表明东侧标出的城域实际没有增建。"
+      ],
+      "correct": 0,
+      "hint": "分别找出“新出现的是空间”与“新出现的是名称”的证据。",
+      "feedback": "题设图例给出了东侧增建范围，注记只给出了西门名称变化。同址两个时期的名称不等于两座城门，二者应分别记载。"
     }
   ]
 }

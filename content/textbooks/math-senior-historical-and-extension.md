@@ -196,3 +196,13 @@
 - 音分与五度 · 用频率比比较不同起音。原网页用同一频率比比较两个音区，用纯五度和十二平均律举例。练习按音分量化差异，检查整体移调的影响。 [资料原文](https://web.uniarts.fi/akustiikka/index3cef.html?id=38&la=en#cent)
 - 调查读数 · 按有效作答者和抽样框限定百分比。原网页依次审查应答率、调查对象和名录覆盖。练习从题给人数重建分母，并把结论限于有证据的作答者。 [资料原文](https://www.statcan.gc.ca/en/customized-products-services/custom-surveys/questions-to-ask)
 - 平均速率 · 用总路程和总用时区分等距与等时。课程原网页分别用等距行程和等时行程推导平均速率。练习从同一对分段速度找两种权重的依据。 [资料原文](https://undergroundmathematics.org/introducing-calculus/average-speed/averages)
+
+## 平均速率与分布数字特征的原页选练
+
+高三选修可用下列原页完成基础题和迁移题。剑桥课程的打印版有独立页码。NIST 手册的两项练习分别用原发布方提供的 PDF 文件页定位。
+
+| 原页 | 学生练习 |
+| --- | --- |
+| [剑桥课程第12页](https://undergroundmathematics.org/introducing-calculus/average-speed/download/average-speed.pdf#page=12) | 用同一对分段速率比较等路程和等用时的平均方法。 |
+| [NIST 原件 PDF 第340页](https://www.itl.nist.gov/div898/handbook/toolaids/pff/eda.pdf#page=340) | 用自由度区分标准 t 分布的均值与有限方差存在条件。 |
+| [NIST 原件 PDF 第347页](https://www.itl.nist.gov/div898/handbook/toolaids/pff/eda.pdf#page=347) | 根据标准正态变量的平方和确定自由度，用表中的标准差还原方差。 |

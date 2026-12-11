@@ -2,12 +2,12 @@
 
 在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
 
-六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。708 项活动共使用 1,395 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。710 项活动共使用 1,399 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
 
 | 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 | 本册在库点 | 已配本册题组 | 待配知识点 |
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
 | [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 103 | 95 | 95 | 0 |
-| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 120 | 111 | 111 | 0 |
+| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 122 | 111 | 111 | 0 |
 | [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 112 | 110 | 110 | 0 |
 | [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 121 | 111 | 111 | 0 |
 | [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 118 | 113 | 113 | 0 |
@@ -405,3 +405,9 @@
 两项使用四道原创题，沿用两个已登记知识点。册内活动118→120，111个登记点仍为111个已配，本批不关闭其他版本的严格缺口；基线统计的历史补充资料缺口10处原样保留。先秦天象与历法、一行和郭守敬已有同科先修路径，继续沿用；语文保留证据限定词的能力可迁移到模型图注判读。
 
 正文直接指向新版国家平台书影，印刷77/79页分别为图82/84。封面标2024年审核，版权页确认书名、册别与出版社。旧接口同UUID返回的较早版目录仍单独留证，未用于绑定本次原页。
+
+## 七年级下册的名册与城图判读
+
+第20课第120页记载，征税办法调整后，原来漏记的一些居民出现在名册里。学生先解释登记数为何会变，再从题给村册辨认哪些人原本已经居住在当地。练习标明了现有记录能够解释的范围。[教材印刷第120页，平台第125图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/125.jpg)
+
+第21课第124页的北京城图用图例表示各期营建范围，用图注说明广宁门在清道光年间改称广安门。学生分别提取扩建和更名的证据，再将这一读图办法用于课堂模拟城图。[教材印刷第124页，平台第129图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/129.jpg)

@@ -11,3 +11,9 @@
 | 温室气体核算体系（选修拓展） · [第 67 页](https://ghgprotocol.org/sites/default/files/standards/ghg-protocol-revised.pdf#page=69) | 用服务量作分母比较排放强度 | 报告印刷第67页说明可按单位物理活动或经济产出表示排放强度。题组用给定记录计算单位量，再确认两个统计分母是否可比。 |
 | 美国环境保护署环境修复资料（选修拓展） · [第 1 页](https://www.epa.gov/sites/production/files/2020-06/documents/iss_cg_fs_eng.pdf#page=1) | 从总量与模拟浸出数据区分两类证据 | 读物第1页说明污染物移动性下降时，它仍可能留在原地。题组用虚拟土样和给定观测区分总量、可迁移部分及适用条件。 |
 | 教育部教育行业标准（高中教学装备） · [第 14 页](https://www.moe.gov.cn/srcsite/A06/s3732/202507/W020250701322477393561.pdf#page=22) | 从清单和图例核对学校化学设施的记录 | 教育部标准表1印刷第14页按用途列出储存柜、紧急喷淋和洗眼器。题目使用示意平面图，练习识别仍需教师现场核对的条目。 |
+
+### 材料性能与储能资料的读数选练
+
+White 等论文的首页并列机制示意图与断裂测试结果，选练比较两类证据，并区分报告的最大恢复比例与每个样品的表现。苏黎世联邦理工学院保存的文件第4页包含该论文首页。[原刊第794页](https://qudev.phys.ethz.ch/static/website-2008-2015/content/courses/QSIT09/pdfs/Rowe2001.pdf#page=4)
+
+美国能源信息署2021年储能报告的附录A分别说明功率、能量和持续时间。两道原题按题设可交付能量核对供电任务，数值题的单位为 h。2018年的原报道保留其网页选练入口。[2021年报告第34页](https://www.eia.gov/analysis/studies/electricity/batterystorage/pdf/battery_storage_2021.pdf#page=39)

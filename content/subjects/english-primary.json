@@ -86640,6 +86640,21 @@
             "english.food-name-does-not-fix-ingredient-list.current-book-p57-basic",
             "english.food-name-does-not-fix-ingredient-list.q3"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第二册",
+          "band": "高中",
+          "grade": 11,
+          "unit": "Unit 3 Food and Culture",
+          "chapter": "Workbook · Unit 3 Food and Culture · American steakhouse menu · 第77页 · 先看菜名，再核实可选调味汁",
+          "location": "印刷第 77 页（国家平台第 84 图） · 先看菜名，再核实可选调味汁。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/84.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.food-name-does-not-fix-ingredient-list.r120-salad-name-check-unselected-dressing",
+            "english.food-name-does-not-fix-ingredient-list.q3"
+          ]
         }
       ]
     },
@@ -485955,6 +485970,23 @@
       "correct": 2,
       "hint": "日期要保留所用历法；Lily 的这次计划不能改成所有家庭都必须做的事。",
       "feedback": "第三条分别记录节名、农历九月初九和 Lily 送卡片的计划。农历日期不能直接写成每年固定公历9月9日，个别计划也不能扩成所有家庭的规定。"
+    },
+    {
+      "type": "choice",
+      "prompt": "菜单允许同一份 chicken salad 选择四种调味汁。订单只写 chicken salad，能确认什么？",
+      "options": [
+        "选的是鸡肉沙拉，调味汁还需确认。",
+        "一定点了千岛酱。",
+        "一定点了海鲜沙拉。",
+        "四种调味汁已经全部选中。"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "id": "english.food-name-does-not-fix-ingredient-list.r120-salad-name-check-unselected-dressing",
+      "topic": "english.food-name-does-not-fix-ingredient-list",
+      "textbook_only": true,
+      "hint": "菜单分别列出沙拉名称与可选的调味汁。",
+      "feedback": "chicken salad 确定了所选菜品，四种可选调味汁并未指定其中哪一种。"
     }
   ]
 }
