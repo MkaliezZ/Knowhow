@@ -58,6 +58,7 @@
 | [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/60.jpg) | 第10课 用好法律 维护权利 | 向可信任的大人说清需要的帮助 |
 | [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/60.jpg) | 第10课 用好法律 维护权利 | 把商品争议说成可核实的请求 |
 | [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/61.jpg) | 第10课 用好法律 维护权利 | 按亲眼所见写清证言的范围 |
+| [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/61.jpg) | 第10课 用好法律 维护权利 | 用发票、照片和视频核对应记录的事实 |
 
 上表五项接入后，六上当时有16／18个登记点可从同一原页完成题组。
 

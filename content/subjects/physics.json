@@ -2117,6 +2117,36 @@
             "physics.induction-flux-change.q1",
             "physics.induction-flux-change.q2"
           ]
+        },
+        {
+          "name": "人教版",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第二十章 电与磁",
+          "chapter": "第5节 磁生电 · 第140页 · 比较转动线圈与转动磁极，辨别共同平移的证据限度",
+          "location": "印刷第 140 页（PDF第 147 页）· 2013年审定学生用书。图20.5-5和相邻正文并列线圈转动与磁极旋转两种发电结构，只作定性相对运动判断。",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E4%B9%9D%E5%B9%B4%E7%BA%A7%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=147",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E4%B9%9D%E5%B9%B4%E7%BA%A7%E5%85%A8%E4%B8%80%E5%86%8C.pdf",
+          "diagnostic_questions": [
+            "physics.induction-flux-change.r108-pep9-p140-generator-motion-basic",
+            "physics.induction-flux-change.q2"
+          ]
+        },
+        {
+          "name": "人教版",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第二十章 电与磁",
+          "chapter": "第5节 磁生电",
+          "location": "印刷第 140 页（PDF第 147 页）· 2013年审定学生用书。图20.5-5和相邻正文并列线圈转动与磁极旋转两种发电结构，只作定性相对运动判断。",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E4%B9%9D%E5%B9%B4%E7%BA%A7%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=147",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E4%B9%9D%E5%B9%B4%E7%BA%A7%E5%85%A8%E4%B8%80%E5%86%8C.pdf",
+          "diagnostic_questions": [
+            "physics.induction-flux-change.r108-pep9-p140-generator-motion-basic",
+            "physics.induction-flux-change.q2"
+          ]
         }
       ]
     },
@@ -47227,6 +47257,12 @@
       "unlocks": "physics.select-a-clock-or-video-timebase-and-compute-the-interval-between-the-same-events",
       "strength": "helpful",
       "reason": "先分清时刻和时长，用同一计时起点下的终时刻减初时刻；在测温表缺少一行时仍保留真实的时间差，不能按剩余行数压缩横轴。"
+    },
+    {
+      "prerequisite": "physics.induction-flux-change",
+      "unlocks": "physics.trace-a-generator-current-through-rings-and-brushes",
+      "strength": "helpful",
+      "reason": "先依据线圈与磁场的相对变化判断电源中能否产生感应电流，再沿铜环、电刷检查它能否输送到外部负载；把产生电流与输出通路接通区分开。"
     }
   ],
   "questions": [
@@ -96377,6 +96413,22 @@
       "correct": 1,
       "hint": "先求1.5−0.5，不要把相邻的表格行误当成相邻的原定记录时刻。",
       "feedback": "1.5−0.5＝1.0 min。缺少1.0 min处的记录，不能把两个已知时刻挪近，也不能将插入的估计温度冒充实际记录。"
+    },
+    {
+      "id": "physics.induction-flux-change.r108-pep9-p140-generator-motion-basic",
+      "topic": "physics.induction-flux-change",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "读人教九年级原书第140页：模型发电机让线圈在磁场中连续转动，大型发电机常让线圈不动而磁极旋转。两者的电路均按书中结构接通。哪项比较符合这两段资料？",
+      "options": [
+        "只有线圈自身转动才能产生感应电流；大型发电机中的固定线圈不可能发电。",
+        "线圈转动或磁极转动都可成为发电结构的一部分；应关注线圈与磁场的相对变化，不能只看线圈是否相对地面运动。",
+        "只要任何部件相对地面运动，不论线圈与磁场的关系怎样，都一定持续产生感应电流。"
+      ],
+      "correct": 1,
+      "hint": "图20.5-5与下方大型发电机介绍采用了不同的转动部分。",
+      "feedback": "教材同时列出转动线圈和转动磁极的发电结构，说明固定线圈并不排除感应电流。判断时要看线圈与磁场的相对变化；单看某部件相对地面是否运动不够。"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "inheritance_compass_and_demographic_model_evidence",
+  "latest_verified_batch": "pollination_evidence_records_and_junior_electromagnetism",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -66087,8 +66087,540 @@
       "content/textbooks/math-senior-historical-and-extension.md"
     ]
   },
+  "pollination_evidence_records_and_junior_electromagnetism": {
+    "baseline_commit": "e521336816dbd7fc8c092e097aa16566c7619e1e",
+    "previous": {
+      "topics": 24541,
+      "questions": 133219,
+      "diagnostic_questions": 133203,
+      "diagnostic_topics": 24477,
+      "links": 34644,
+      "cross_subject_links": 5443,
+      "paired_diagnostic_topics": 23515,
+      "unpaired_diagnostic_topics": 962
+    },
+    "current": {
+      "topics": 24542,
+      "questions": 133224,
+      "diagnostic_questions": 133208,
+      "diagnostic_topics": 24478,
+      "links": 34648,
+      "cross_subject_links": 5445,
+      "paired_diagnostic_topics": 23518,
+      "unpaired_diagnostic_topics": 960
+    },
+    "activities": 4,
+    "new_independent_activities": 4,
+    "new_topics": 1,
+    "new_questions": 5,
+    "reused_questions": 3,
+    "new_links": 4,
+    "cross_subject_links": 2,
+    "delta": {
+      "topics": 1,
+      "diagnostic_questions": 5,
+      "links": 4,
+      "cross_subject_links": 2
+    },
+    "scope": "浙教七下科学传粉与繁殖来源、统编六上道德与法治凭证判读和九年级物理电磁现象原页。",
+    "verified_utc": "2026-12-11T12:14:20.276282+00:00",
+    "subjects": {
+      "science": {
+        "selectable_entries": 2,
+        "new_independent_activities": 2,
+        "reused_existing_activities": 0,
+        "new_questions": 2,
+        "reused_questions": 2,
+        "new_topics": 0,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 2,
+        "original_chapter_aliases": 2,
+        "preserved_parent_scope_rows": 0,
+        "parent_selector_count": 1
+      },
+      "civics": {
+        "selectable_entries": 1,
+        "new_independent_activities": 1,
+        "reused_existing_activities": 0,
+        "new_questions": 2,
+        "reused_questions": 0,
+        "new_topics": 1,
+        "new_links": 2,
+        "cross_subject_links": 1,
+        "closed_existing_book_gaps": 0,
+        "original_chapter_aliases": 0,
+        "preserved_parent_scope_rows": 0,
+        "parent_selector_count": 0
+      },
+      "physics": {
+        "selectable_entries": 1,
+        "new_independent_activities": 1,
+        "reused_existing_activities": 0,
+        "new_questions": 1,
+        "reused_questions": 1,
+        "new_topics": 0,
+        "new_links": 1,
+        "cross_subject_links": 0,
+        "closed_existing_book_gaps": 1,
+        "original_chapter_aliases": 1,
+        "preserved_parent_scope_rows": 0,
+        "parent_selector_count": 1
+      }
+    },
+    "original_book_coverage": [
+      {
+        "subject": "科学",
+        "edition": "浙江教育出版社《科学》（2022年版课程标准修订教材）",
+        "volume": "科学七年级下册",
+        "registered_topics": 25,
+        "observation_only": 0,
+        "with_page_reference": 25,
+        "with_page_anchored_practice": 18,
+        "missing_practice_topic_ids": [
+          "science.junior-bud-to-shoot",
+          "science.junior-evaluate-seed-germination",
+          "science.junior-hazard-exposure",
+          "science.junior-microbe-life-image",
+          "science.junior-organ-system-scale",
+          "science.junior-read-microbe-figures",
+          "science.junior-single-cell-life-record"
+        ]
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "六年级上册",
+        "registered_topics": 41,
+        "observation_only": 0,
+        "with_page_reference": 41,
+        "with_page_anchored_practice": 40,
+        "missing_practice_topic_ids": [
+          "civics.seek-protection-despite-secrecy-request"
+        ]
+      },
+      {
+        "subject": "物理",
+        "edition": "人教版",
+        "volume": "九年级全一册",
+        "registered_topics": 22,
+        "observation_only": 0,
+        "with_page_reference": 22,
+        "with_page_anchored_practice": 22,
+        "missing_practice_topic_ids": []
+      }
+    ],
+    "formal_books": [],
+    "standard_rows": [],
+    "priority_nine": {
+      "topics": 8508,
+      "paired": 8506,
+      "diagnostic_questions": 98994
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1508,
+      "diagnostic_questions": 7146
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 482,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 252,
+        "unpaired_topic_volume_placements": 452
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 230,
+        "unpaired_topic_volume_placements": 1518
+      }
+    },
+    "strict_book_gaps_closed": 3,
+    "sources": {
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b96b7c9c-62ef-450e-8366-1a62f8a0d1ad.t/zh-CN/1772437432417/transcode/image/3.jpg": {
+        "sha256": "dc5270b0680536a3b2ab8134dced93d208e4d4c692f4775b54f89998c0b5e7fe",
+        "local_bytes": 391582,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b96b7c9c-62ef-450e-8366-1a62f8a0d1ad.t/zh-CN/1772437432417/transcode/image/31.jpg": {
+        "sha256": "59d08f67af5952528dd9386fe918d1dacd41f7ff8ecfb27235d8c096480bbab1",
+        "local_bytes": 598439,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b96b7c9c-62ef-450e-8366-1a62f8a0d1ad.t/zh-CN/1772437432417/transcode/image/38.jpg": {
+        "sha256": "0c652d69dcfed1fa100958be22149320d59d8d117df2f93b52d03e4b8694c359",
+        "local_bytes": 854727,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b96b7c9c-62ef-450e-8366-1a62f8a0d1ad.t/zh-CN/1772437432417/transcode/image/5.jpg": {
+        "sha256": "655e53c6c7a0055f1356d41cbe4d9512a34090e13963d48a980e5ec386f15c2c",
+        "local_bytes": 810539,
+        "status": 200
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/61.jpg": {
+        "sha256": "b985096d9ad03adf45d2409c3c95be1fce364353875bfb16d935a1a74c681b89",
+        "local_bytes": 644563,
+        "status": 200
+      }
+    },
+    "retained_pdf_object_identity": [
+      {
+        "suite": "physics",
+        "group": "pep9-generator-relative-motion",
+        "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E4%B9%9D%E5%B9%B4%E7%BA%A7%E5%85%A8%E4%B8%80%E5%86%8C.pdf",
+        "sha256": "ba9c9f0f1a33771cdd3db5d7e253a0bf36cf3d2856f19beb036b40f08184d1bd",
+        "complete_local_body_rehashed": true,
+        "full_body_download_in_this_run": false,
+        "tree_status": 200,
+        "head_status": 302
+      }
+    ],
+    "verification": {
+      "release_sha256": "e770bedb563165b123399ee5d6755e198ff37b10700100563fa90556b2aeb71a",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 78,
+        "interrupted": 4,
+        "edges": 4,
+        "activities": 4,
+        "correct_grades": 16,
+        "incorrect_grades_with_feedback": 8,
+        "completed_corrected_retries": 4,
+        "resumed_after_restart": 4,
+        "browser_graded": 8,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 4,
+        "browser_history_resumed": 4,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 0
+      },
+      "source_files_verified": 5,
+      "catalogues_verified": 2,
+      "source_pages_verified": 4,
+      "source_activity_entries": 4,
+      "topic_edition_and_questions_preserved": true,
+      "old_selectors_checked": 161,
+      "old_default_pool_checks": 2,
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r108-qa-run-20261211-041256-152396\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "independent_post_exit_cleanup": {
+        "checked_at": "2026-12-11T04:15:53.972316-08:00",
+        "system_edge_count": 0,
+        "owned_r108_qa_runner_node_service_count": 0
+      },
+      "cross_subject_navigation": {
+        "passed": true,
+        "new_cross_subject_edges": 2,
+        "retained_compatibility_edges": 0,
+        "rows": [
+          {
+            "before": "biology.flower-structure-reproduction-map",
+            "after": "science.junior-pollination-path",
+            "reason": "先在花的结构图中定位花药和柱头，再沿图1.3-2的花粉箭头核对起点与落点，判断是否属于同一朵花；迁移题进一步区分蜂停在花瓣与花粉到达柱头的证据。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          },
+          {
+            "before": "science.animal-food-trace-direct-evidence",
+            "after": "civics.match-a-receipt-or-record-to-the-fact-it-supports",
+            "reason": "先练用直接观察区分动物在场和取食，再判断照片或单据记录了什么，从证据范围限定事实陈述。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true
+          }
+        ]
+      },
+      "relation_scope": {
+        "topics": 24542,
+        "links": 34648,
+        "same": 29203,
+        "cross": 5445,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1147,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4962,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 533,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 949,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 596,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 800,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1536,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1034,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 287,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "biology.flower-structure-reproduction-map",
+              "unlocks": "science.junior-pollination-path",
+              "strength": "helpful",
+              "reason": "先在花的结构图中定位花药和柱头，再沿图1.3-2的花粉箭头核对起点与落点，判断是否属于同一朵花；迁移题进一步区分蜂停在花瓣与花粉到达柱头的证据。"
+            },
+            "subjects": [
+              "生物",
+              "科学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "civics.separate-witness-observation-from-inference",
+              "unlocks": "civics.match-a-receipt-or-record-to-the-fact-it-supports",
+              "strength": "helpful",
+              "reason": "先区分看见的细节与推测，再逐项说明一份凭证能支持哪些陈述。"
+            },
+            "subjects": [
+              "道德与法治",
+              "道德与法治"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "science.animal-food-trace-direct-evidence",
+              "unlocks": "civics.match-a-receipt-or-record-to-the-fact-it-supports",
+              "strength": "helpful",
+              "reason": "先练用直接观察区分动物在场和取食，再判断照片或单据记录了什么，从证据范围限定事实陈述。"
+            },
+            "subjects": [
+              "科学",
+              "道德与法治"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.induction-flux-change",
+              "unlocks": "physics.trace-a-generator-current-through-rings-and-brushes",
+              "strength": "helpful",
+              "reason": "先依据线圈与磁场的相对变化判断电源中能否产生感应电流，再沿铜环、电刷检查它能否输送到外部负载；把产生电流与输出通路接通区分开。"
+            },
+            "subjects": [
+              "物理",
+              "物理"
+            ],
+            "cross_subject": false
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "unknown_grade_rejected": true
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/standards/science.md",
+      "content/textbooks/civics-grade6.md",
+      "content/textbooks/physics-junior-pep-nine-2013.md",
+      "content/textbooks/science-zhejiang-grade7-lower-practice.md"
+    ]
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,507 个知识点，8,505 个已有同页基础和迁移题。九科按版本册次仍有 453 处待配，其他八科另有 960 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,508 个知识点，8,506 个已有同页基础和迁移题。九科按版本册次仍有 452 处待配，其他八科另有 958 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

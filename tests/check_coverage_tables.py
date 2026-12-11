@@ -102,6 +102,18 @@ def main(executable):
     for document in ("README.md", "content/standards/STATUS.md", "handoff/windows/PROMPT.md"):
         check_summary_count(document, r"其余八门普通学科(?:还|另)?有 ([\d,]+) 个在库点待配", other_pending)
     check_summary_count("handoff/windows/PROMPT.md", r"其中艺术有 ([\d,]+) 个", other["艺术"][-1])
+    check_summary_count("handoff/windows/PROMPT.md", r"科学有 ([\d,]+) 个", other["科学"][-1])
+    science = coverage["科学"]
+    science_doc = "content/standards/science.md"
+    status_doc = "content/standards/STATUS.md"
+    check_summary_count(science_doc, r"科学已登记 ([\d,]+) 个知识点", science["topics"])
+    check_summary_count(science_doc, r"覆盖小学一年级至初中九年级，共有 ([\d,]+) 道诊断题", science["diagnostic_questions"])
+    check_summary_count(science_doc, r"([\d,]+) 个知识点可从同一原页选入基础题和迁移题", science["with_page_anchored_practice"])
+    check_summary_count(status_doc, r"science\.md\)收录 ([\d,]+) 个知识点", science["topics"])
+    check_summary_count(status_doc, r"science\.md\)收录 [\d,]+ 个知识点和 ([\d,]+) 道诊断题", science["diagnostic_questions"])
+    civics = coverage["道德与法治"]
+    check_summary_count(status_doc, r"义教道德与法治全部 ([\d,]+) 个在库知识点已有同页定向题组", civics["topics"])
+    check_summary_count(status_doc, r"义教道德与法治全部 ([\d,]+) 个在库知识点已有同页定向题组", civics["with_page_anchored_practice"])
 
     stages = table(lines, "| 学科 | 小学知识点／诊断题 |")
     topic_stages = {}

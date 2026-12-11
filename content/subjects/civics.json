@@ -15566,6 +15566,39 @@
           ]
         }
       ]
+    },
+    {
+      "id": "civics.match-a-receipt-or-record-to-the-fact-it-supports",
+      "title": "用凭证核对一项具体事实",
+      "subject": "道德与法治",
+      "grade": 6,
+      "band": "小学",
+      "unit": "法治教育",
+      "section": "凭证与事实范围",
+      "goal": "能把凭证与可核对的事实对应，并指出仍需核查的环节。",
+      "explanation": "购物凭证可以反映交易的日期、金额等记录。照片和视频能记录特定时刻或特定角度可见的情况。将看得见的细节写清，再把缺少材料的环节留作核查。",
+      "source": "moe-civics-2025",
+      "aliases": [
+        "凭证支持的事实",
+        "照片和单据能说明什么"
+      ],
+      "editions": [
+        {
+          "name": "统编版道德与法治（按2022年版课标修订）",
+          "volume": "六年级上册",
+          "band": "小学",
+          "grade": 6,
+          "unit": "第10课 用好法律 维护权利",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/61.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c6ce4c92-b125-48cb-9b5b-4d336f28f242&catalogType=tchMaterial&subCatalog=dzjc",
+          "chapter": "第10课 用好法律 维护权利 · 第56页 · 用凭证核对一项具体事实",
+          "location": "学生书印刷第56页，国家平台第61图。活动园以发票、现场照片和监控等为例，练习核对给定材料能支持的事实。",
+          "diagnostic_questions": [
+            "civics.match-a-receipt-or-record-to-the-fact-it-supports.p56-basic",
+            "civics.match-a-receipt-or-record-to-the-fact-it-supports.p56-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -17752,6 +17785,18 @@
       "unlocks": "civics.tell-a-family-story-from-a-specific-deed",
       "strength": "helpful",
       "reason": "先分清亲眼看到的事情和别人讲述的事情。介绍家人的动作时，学生就能交代这件事是听家人讲的，或由自己看到。"
+    },
+    {
+      "prerequisite": "civics.separate-witness-observation-from-inference",
+      "unlocks": "civics.match-a-receipt-or-record-to-the-fact-it-supports",
+      "strength": "helpful",
+      "reason": "先区分看见的细节与推测，再逐项说明一份凭证能支持哪些陈述。"
+    },
+    {
+      "prerequisite": "science.animal-food-trace-direct-evidence",
+      "unlocks": "civics.match-a-receipt-or-record-to-the-fact-it-supports",
+      "strength": "helpful",
+      "reason": "先练用直接观察区分动物在场和取食，再判断照片或单据记录了什么，从证据范围限定事实陈述。"
     }
   ],
   "questions": [
@@ -30932,6 +30977,36 @@
       "type": "choice",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "civics.match-a-receipt-or-record-to-the-fact-it-supports.p56-basic",
+      "topic": "civics.match-a-receipt-or-record-to-the-fact-it-supports",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "小南在活动中心租用储物柜。收据写着6月12日交押金20元。他随后发现柜门上的号码牌开裂。只看这张收据，可以核对什么？",
+      "options": [
+        "交押金的日期和金额",
+        "号码牌开裂的时间",
+        "造成号码牌开裂的人"
+      ],
+      "correct": 0,
+      "hint": "找出收据直接记下的两项信息。",
+      "feedback": "收据直接记录了交押金的日期和金额。号码牌何时开裂、由谁造成，还需要其他材料。"
+    },
+    {
+      "id": "civics.match-a-receipt-or-record-to-the-fact-it-supports.p56-transfer",
+      "topic": "civics.match-a-receipt-or-record-to-the-fact-it-supports",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "小组发现活动道具盒有一道划痕。走廊视频只拍到安安13时10分提着盒子经过，13时18分拍的照片能看到划痕。哪份情况说明符合这两份材料？",
+      "options": [
+        "视频已经拍到安安划伤盒子。",
+        "13时10分视频拍到安安提盒经过，13时18分照片拍到划痕。划痕的原因待查。",
+        "照片能证明划痕是在13时10分出现的。"
+      ],
+      "correct": 1,
+      "hint": "分别写下视频和照片实际记录的动作或状态。",
+      "feedback": "视频支持谁在何时提盒经过，照片支持拍照时能看见划痕。根据这两条记录，可以把划痕原因留为待核实事项。"
     }
   ]
 }
