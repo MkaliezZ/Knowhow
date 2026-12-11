@@ -20771,6 +20771,21 @@
             "geography.south-china-sea-recent-baseline-documents-and-scope-of-dispute.marine-84-basic",
             "geography.south-china-sea-recent-baseline-documents-and-scope-of-dispute.q3"
           ]
+        },
+        {
+          "name": "中华人民共和国政府（政府声明）",
+          "volume": "关于黄岩岛领海基线的声明",
+          "grade": 12,
+          "band": "高中",
+          "unit": "基点与基线",
+          "chapter": "2024年11月10日 · 同文原载第14版 · 按声明坐标表区分不同基点与回到起点",
+          "location": "印刷第 14 版（《武汉晚报》2024年11月11日，PDF文件第1页）。版首新华社稿标明“声明全文如下”，同文刊载2024年11月10日政府声明，含15个不同基点及第16行重复首点。外交部原发布网页另存为阅读入口。仅评2024年11月10日声明所列基点、相邻连线与重复首点；不替代2016年声明、他方照会、公约分析或现实法律判断。",
+          "reference": "https://whwb.cjn.cn/resfile/2024-11-11/14/B2024-11-11A1401.pdf#page=1",
+          "reader": "https://www.mfa.gov.cn/ziliao_674904/1179_674909/202411/t20241110_11524120.shtml",
+          "diagnostic_questions": [
+            "geography.south-china-sea-recent-baseline-documents-and-scope-of-dispute.q2",
+            "geography.south-china-sea-recent-baseline-documents-and-scope-of-dispute.r111-coordinate-ring-transfer"
+          ]
         }
       ]
     },
@@ -111377,6 +111392,22 @@
       "hint": "分别数到第3个月和第4个月，再核查雨季及整个生长期间。",
       "feedback": "甲5—8月完成生长，高峰在7月；乙7—10月，高峰在9月且成熟月超出适温时段。判断农时应同时检查需水高峰和完整生长季。本题是虚构纸面模型，不是某一现实作物的建议。",
       "textbook_only": true
+    },
+    {
+      "id": "geography.south-china-sea-recent-baseline-documents-and-scope-of-dispute.r111-coordinate-ring-transfer",
+      "topic": "geography.south-china-sea-recent-baseline-documents-and-scope-of-dispute",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课堂按这份声明的坐标表制作资料图。第1行和第16行都写“黄岩岛1”，经纬度也相同；表前要求连接相邻基点。怎样整理最准确？",
+      "options": [
+        "记为15个不同基点，依表中顺序连接，第16行表示回到起点；图只表达该声明列出的连线。",
+        "记为16个不同基点，因为有16个行号；把同名同坐标的两行画在两个位置。",
+        "删除第16行后只连接到第15个基点，断言材料没有给出回到起点的线段。"
+      ],
+      "correct": 0,
+      "hint": "分别数不重复的基点和表中记录的行数，再核对末行与首行。",
+      "feedback": "表中有15个不同基点，第16行重复第1行的名称和坐标，使依序连接回到起点。这个资料整理结果只说明声明所列环序，不表示其他有关方同意，也不作现实边界裁判。"
     }
   ]
 }

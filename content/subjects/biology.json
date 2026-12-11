@@ -25651,6 +25651,21 @@
           "chapter": "克隆的单一起点",
           "location": "词条给出克隆和遗传相似性的含义，读图时可与同一细胞中的两个已知来源标识分别记录。",
           "reference": "https://www.genome.gov/genetics-glossary/Cloning"
+        },
+        {
+          "name": "OpenStax 高中 AP Biology 配套读本",
+          "volume": "高中 AP 学生读本（学科拓展）",
+          "band": "高中",
+          "grade": 11,
+          "unit": "第34章 动物的生殖与发育",
+          "chapter": "34.5 受精与早期发育 · 第1511页 · 从发育图追溯两个较早来源和一个直接起点",
+          "location": "印刷第 1511 页（PDF 第 1520 页）。图34.20和34.21比较合并之前的两个来源和最初分出的两个子细胞的直接起点。",
+          "reference": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1520",
+          "reader": "https://openstax.org/details/books/biology-ap-courses",
+          "diagnostic_questions": [
+            "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin.ap-p1511-direct-origin-basic",
+            "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin.q3"
+          ]
         }
       ]
     },
@@ -37881,6 +37896,18 @@
       "unlocks": "biology.inheritance-linked-loci-parental-and-recombinant-classes",
       "strength": "helpful",
       "reason": "把已判定的两类重组观察数相加，再除以本次所有后代数，得到样本中的相对频率；该观察比例不能单独确定两位点的实际位置。"
+    },
+    {
+      "prerequisite": "biology.inheritance-homologous-chromosomes-versus-sister-chromatids",
+      "unlocks": "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin",
+      "strength": "helpful",
+      "reason": "先在图上区分亲本来源与复制关系，再按同一条发育图分别追溯较早来源和直接共同起点。"
+    },
+    {
+      "prerequisite": "chinese.choose-original-and-secondary-citation",
+      "unlocks": "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin",
+      "strength": "helpful",
+      "reason": "先根据来源记录辨别两个引文是否来自同一原件，再用发育图的箭头说明两个分支是否有一个共同的直接起点。"
     }
   ],
   "questions": [
@@ -81454,6 +81481,22 @@
       "correct": 2,
       "hint": "先看报告是否在说同一种量。",
       "feedback": "报告把水流多少和出水清浊分别记载。混凝土径流最多，不等于它带走土壤最多；若要判断土壤流失量或持续恢复，还需相应资料。"
+    },
+    {
+      "id": "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin.ap-p1511-direct-origin-basic",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "图中，来自两个不同起点的生殖细胞形成一个受精卵，受精卵后来分成两个子细胞。哪句话描述的是这两个子细胞的直接共同起点？",
+      "options": [
+        "两个子细胞都是从这个受精卵分出来的。",
+        "两个子细胞各是原来一个生殖细胞直接独立变成的。",
+        "两个子细胞的外观相同，足以判断它们的起点。"
+      ],
+      "correct": 0,
+      "hint": "先沿后半段箭头回查，再看两条箭头共同经过哪个细胞。",
+      "feedback": "追到后半段共同的起点，就得到这个受精卵。继续向前追时，才需要分别说明两个更早来源。",
+      "topic": "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin",
+      "textbook_only": true
     }
   ]
 }

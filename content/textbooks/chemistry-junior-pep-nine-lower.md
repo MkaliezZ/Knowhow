@@ -1,6 +1,6 @@
 # 人教版九年级下册化学逐页选练
 
-本册登记的 76 个知识点均有本册原页题组。按题号去重，78 组基础题与迁移题分布在 58 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 77 个知识点均有本册原页题组。按题号去重，80 组基础题与迁移题分布在 59 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。
 
@@ -216,3 +216,14 @@
 | [第111页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/116.jpg) | 区分灯具制造材料、定期补给与供能 |
 | [第111页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/116.jpg) | 按同一时段和面积比较光伏发电记录 |
 | [第117页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/122.jpg) | 用化学名词索引回到正文验证用词 |
+
+## 溶液的形成：第31–32页两项资料选练
+
+本组只读教材已经报告的结果与命名说明。第31页的图、表和第32页的结论共同支持固定溶质或固定溶剂作比较；不把颜色深浅当作不同物质浓度的数值。
+
+| 原页 | 可独立练习的判断 | 边界 |
+| --- | --- | --- |
+| [第32页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/37.jpg) | 按行列核对溶质与溶剂的比较对象 | 沿行、列比较题给结果，不概括为对所有物质都更好的溶剂。 |
+| [第32页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/37.jpg) | 依据含水液体的一般约定标注溶剂 | 水作为溶剂是题目采用的常见含水体系一般约定，不能只按质量大小作判断。 |
+
+选择“课题1 溶液及其应用”或具体第32页活动。原第30页的基础与迁移题、原课默认题池都保留。新增一个交叉表知识点；另一项沿用溶质和溶剂的旧点及一道原基础题。数学的行列定位为读表提供先修，化学的溶质、溶剂角色辨认帮助保持比较对象一致。化学原10处补充资料册次缺口仍未关闭。答题只验证纸面判断，实际实验活动的安全与过程表现另由教师现场评价。

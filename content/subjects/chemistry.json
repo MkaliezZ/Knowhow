@@ -3893,6 +3893,21 @@
             "chemistry.identify-solute-and-solvent-from-a-stable-uniform-mixture.q1",
             "chemistry.identify-solute-and-solvent-from-a-stable-uniform-mixture.q3"
           ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "课题1 溶液及其应用",
+          "chapter": "课题1 溶液及其应用 · 第32页 · 依据含水液体的一般约定标注溶剂",
+          "location": "印刷第 32 页（平台第 37 张图）· 第32页末段指出溶质可来自固、液、气；两种液体互溶时说明数量规则及含水情形的一般约定。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/37.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.identify-solute-and-solvent-from-a-stable-uniform-mixture.q1",
+            "chemistry.identify-solute-and-solvent-from-a-stable-uniform-mixture.r111-water-solvent-transfer"
+          ]
         }
       ]
     },
@@ -27719,6 +27734,54 @@
       ],
       "goal": "先列明题目允许的物质候选，用相同条件下的性质记录逐项排除，区分共享外观与能在该范围内作出唯一判断的差异。",
       "explanation": "两种物质可能有相同的颜色和通常物态，这些共性不能单独区分它们。在题给候选及相同条件内，若某条性质记录只与一个候选相符，可以在这个范围内缩小判断。不能把有限候选表的结论推广到所有未知物质或混合物。"
+    },
+    {
+      "id": "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed",
+      "subject": "化学",
+      "band": "初中",
+      "grade": 9,
+      "unit": "第九单元 溶液",
+      "section": "物质的性质与应用 · 2.3 认识物质性质的思路与方法（印刷第19页）",
+      "source": "moe-chemistry-2025",
+      "title": "固定一种物质读溶质与溶剂的交叉结果表",
+      "goal": "在已经给定的定性结果表中，固定溶质比较溶剂，或固定溶剂比较溶质；结论只限题给材料与条件，不用两组不同对象的结果作单因素解释。",
+      "explanation": "每条溶解性记录同时关联一种溶质和一种溶剂。横向或纵向比较前，要说明哪一个对象保持相同。若两种溶剂对不同溶质各有不同表现，不能把某一条结果概括成对所有物质都更好。本活动只解读已有结果，不要求选择、取用或配制任何材料。",
+      "aliases": [
+        "溶质与溶剂交叉表",
+        "固定一项读溶解性结果"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "课题1 溶液及其应用",
+          "chapter": "课题1 溶液及其应用 · 第32页 · 按行列核对溶质与溶剂的比较对象",
+          "location": "印刷第 32 页（平台第 37 张图）· 第32页首段分别概括同一溶质在不同溶剂、不同溶质在同一溶剂中的溶解性差异；第31页图9-3提供四组对应现象。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/37.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed.r111-matrix-basic",
+            "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed.r111-matrix-transfer"
+          ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "课题1 溶液及其应用",
+          "chapter": "课题1 溶液及其应用",
+          "location": "印刷第 32 页（平台第 37 张图）· 第32页首段分别概括同一溶质在不同溶剂、不同溶质在同一溶剂中的溶解性差异；第31页图9-3提供四组对应现象。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/37.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed.r111-matrix-basic",
+            "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed.r111-matrix-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -32365,6 +32428,18 @@
       "unlocks": "chemistry.narrow-a-stated-substance-candidate-set-with-discriminating-physical-properties",
       "strength": "helpful",
       "reason": "先识别颜色、通常物态和熔点属于物理性质，再比较候选的共同性质与有区分力的差异。"
+    },
+    {
+      "prerequisite": "chemistry.identify-solute-and-solvent-from-a-stable-uniform-mixture",
+      "unlocks": "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed",
+      "strength": "helpful",
+      "reason": "先辨认一条记录中的溶质和溶剂，再沿同一溶质行或同一溶剂列比较，避免两种身份同时改变。"
+    },
+    {
+      "prerequisite": "math.read-count-table-intersection",
+      "unlocks": "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed",
+      "strength": "helpful",
+      "reason": "统计表中同时核对行名、列名的定位方法，帮助把每个溶解性结果绑定到指定溶质和溶剂，再沿同一行或列作比较。"
     }
   ],
   "questions": [
@@ -62427,6 +62502,180 @@
       "correct": 1,
       "hint": "检查哪一行符合记录，同时保留“只可能是这两种纯物质”的前提。",
       "feedback": "在给定候选与同条件的模型中，660 ℃与铝相符、与铁不符，因此选择铝。该结论不包含其他未知物质、混合物或未说明条件的记录。"
+    },
+    {
+      "id": "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed.r111-matrix-basic",
+      "topic": "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "只读教材已报告的结果，不进行实验：碘在水中几乎不溶，在汽油中可以溶解；高锰酸钾在水中可以溶解，在汽油中几乎不溶。哪一对记录能直接说明同一种物质在不同溶剂中的溶解性可能不同？",
+      "options": [
+        "碘在水中与碘在汽油中的记录",
+        "碘在水中与高锰酸钾在汽油中的记录",
+        "碘在汽油中与高锰酸钾在水中的记录"
+      ],
+      "correct": 0,
+      "hint": "先选定一种溶质，再比较它对应的两种溶剂。",
+      "feedback": "第一组保持溶质为碘，只改变所比较的溶剂身份。另两组同时换了溶质和溶剂，不能把差异单独归给其中一项。",
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed.r111-matrix-transfer",
+      "topic": "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "一张虚构课堂资料卡记录了相同条件下的定性结果：甲在溶剂A中可以溶解、在B中几乎不溶；乙在A中几乎不溶、在B中可以溶解。哪句归纳与这四条记录相符？",
+      "options": [
+        "A比B更能溶解所有物质",
+        "B比A更能溶解所有物质",
+        "在这份资料范围内，判断溶解性要同时注明溶质和溶剂，不能排出适用于所有物质的优劣顺序"
+      ],
+      "correct": 2,
+      "hint": "分别固定甲、乙，看两种溶剂的表现是否始终同向。",
+      "feedback": "甲和乙的结果方向不同。可以沿同一行比较两种溶剂，也可以沿同一列比较两种溶质；资料没有证明任何一种溶剂对所有物质都更好。",
+      "textbook_only": true,
+      "figure": {
+        "caption": "题设资料卡：甲在A中可以溶解、在B中几乎不溶；乙在A中几乎不溶、在B中可以溶解。",
+        "width": 500,
+        "height": 190,
+        "marks": [
+          {
+            "type": "rectangle",
+            "from": [
+              30,
+              30
+            ],
+            "to": [
+              470,
+              165
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              140,
+              30
+            ],
+            "to": [
+              140,
+              165
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              305,
+              30
+            ],
+            "to": [
+              305,
+              165
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              30,
+              75
+            ],
+            "to": [
+              470,
+              75
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              30,
+              120
+            ],
+            "to": [
+              470,
+              120
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              190,
+              60
+            ],
+            "text": "溶剂A"
+          },
+          {
+            "type": "label",
+            "at": [
+              355,
+              60
+            ],
+            "text": "溶剂B"
+          },
+          {
+            "type": "label",
+            "at": [
+              70,
+              105
+            ],
+            "text": "甲"
+          },
+          {
+            "type": "label",
+            "at": [
+              70,
+              150
+            ],
+            "text": "乙"
+          },
+          {
+            "type": "label",
+            "at": [
+              180,
+              105
+            ],
+            "text": "可以溶解"
+          },
+          {
+            "type": "label",
+            "at": [
+              340,
+              105
+            ],
+            "text": "几乎不溶"
+          },
+          {
+            "type": "label",
+            "at": [
+              180,
+              150
+            ],
+            "text": "几乎不溶"
+          },
+          {
+            "type": "label",
+            "at": [
+              340,
+              150
+            ],
+            "text": "可以溶解"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chemistry.identify-solute-and-solvent-from-a-stable-uniform-mixture.r111-water-solvent-transfer",
+      "topic": "chemistry.identify-solute-and-solvent-from-a-stable-uniform-mixture",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "一份纸面记录写着：水8 g与乙醇32 g形成均一的互溶液体。按教材对常见含水溶液的一般命名约定，怎样标注更合适？",
+      "options": [
+        "乙醇必为溶剂，因为它的质量较大",
+        "水一般标作溶剂，乙醇标作溶质",
+        "没有固体参加，所以不存在溶质"
+      ],
+      "correct": 1,
+      "hint": "教材对含水的两种液体，另有一般命名约定。",
+      "feedback": "含水的常见液体混合物一般把水称为溶剂，不能只按哪一份质量较大机械判断；溶质也可以来自液体。这是给定命名约定下的资料辨认。",
+      "textbook_only": true
     }
   ]
 }

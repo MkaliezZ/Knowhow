@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "perimeter_area_primary_reading_and_northern_geography",
+  "latest_verified_batch": "natural_lineage_solutions_baseline_records_and_loan_tables",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -67078,8 +67078,208 @@
       "isolated_topics": 0
     }
   },
+  "natural_lineage_solutions_baseline_records_and_loan_tables": {
+    "baseline_commit": "f280671cdb876fc3a47ef521fa76798911f76c12",
+    "previous": {
+      "topics": 24548,
+      "diagnostic_questions": 133232,
+      "links": 34662,
+      "cross_subject_links": 5451
+    },
+    "current": {
+      "topics": 24549,
+      "diagnostic_questions": 133237,
+      "links": 34666,
+      "cross_subject_links": 5453
+    },
+    "scope": "AP生物自然发育图、人教九下化学、政府声明原载版和科罗拉多州立大学推广网页。",
+    "priority_nine": {
+      "topics": 8515,
+      "paired": 8514,
+      "diagnostic_questions": 99015
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1518,
+      "diagnostic_questions": 7154
+    },
+    "strict_book_gaps_closed": 1,
+    "strict_book_gaps_before": 1959,
+    "strict_book_gaps_after": 1958,
+    "volume_coverage": {
+      "priority_nine": 450,
+      "other_eight": 1508
+    },
+    "activities": 5,
+    "new_topics": 1,
+    "new_questions": 5,
+    "reused_questions": 5,
+    "new_links": 4,
+    "cross_subject_links": 2,
+    "sources": {
+      "biology": {
+        "proof": {
+          "freeze": "17d930ad5127c01ac0c25fafd4d14e40e3dcef3b15b3cbcc7570986c627a9886",
+          "verified": "ce6273f1cc6d33a58c443503aea69a7820d1e075501067f0546d2e1600a26ab8",
+          "append": "b5c61f7d5cc8d807f1e6dfacee66ac392759280a8008fe84c05a3b8efe4e1ed6",
+          "activities": 1,
+          "new_questions": 1,
+          "reused_questions": 1,
+          "book_gaps_closed": 0
+        },
+        "original_pages": [
+          {
+            "url": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1520",
+            "pages": 1520,
+            "sha256": "785a9b28336d28e1a41584164044cb96383e622e10d92d00f90ff5d535ca8fd0"
+          }
+        ],
+        "supporting_pages": [],
+        "volume": {
+          "edition": "OpenStax 高中 AP Biology 配套读本",
+          "volume": "高中 AP 学生读本（学科拓展）",
+          "registered_topics": 25,
+          "with_page_anchored_practice": 18
+        },
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "8a465bed9822be49132b00a3723bd1f90ba9ee0b3165ffe83e9201dfaeeb5a28",
+          "verified": "506bc661fa7073b5f8a6655e68dcf243269464f828050b909bed2dcc1be15bd0",
+          "append": "55c6ed5caa6b54f343d5714a44a2e08844f3bad84d7b37b4582af2b23401381a",
+          "activities": 2,
+          "new_questions": 3,
+          "reused_questions": 1,
+          "book_gaps_closed": 0
+        },
+        "original_pages": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/37.jpg",
+            "pages": 37,
+            "sha256": "60a789cffe649c8514916615be37ebf84a2ee96de193c0488a61635594adadce"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/37.jpg",
+            "pages": 37,
+            "sha256": "60a789cffe649c8514916615be37ebf84a2ee96de193c0488a61635594adadce"
+          }
+        ],
+        "supporting_pages": [],
+        "volume": {
+          "edition": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "registered_topics": 77,
+          "with_page_anchored_practice": 77
+        },
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "geography": {
+        "proof": {
+          "freeze": "8854b98b61749274e07b50f71ee4409a214bbbbdd6e53684104f88b764371078",
+          "verified": "34723b83e983c265dd460bc721689d4d23e1a5f610c1423cd6241e5c025e7cef",
+          "append": "ed6c5683799bfc033a37ba575a000f1dafc7d9f5b0b3978cfb1fa820a0cc13d5",
+          "activities": 1,
+          "new_questions": 1,
+          "reused_questions": 1,
+          "book_gaps_closed": 1
+        },
+        "original_pages": [
+          {
+            "url": "https://whwb.cjn.cn/resfile/2024-11-11/14/B2024-11-11A1401.pdf#page=1",
+            "pages": 1,
+            "sha256": "325d3224196df7205f03495c2a46d5f0a17cc08a8eaaf0c5a466c15ea7333286"
+          }
+        ],
+        "supporting_pages": [],
+        "volume": {
+          "edition": "中华人民共和国政府（政府声明）",
+          "volume": "关于黄岩岛领海基线的声明",
+          "registered_topics": 1,
+          "with_page_anchored_practice": 1
+        },
+        "new_links": 0,
+        "cross_subject_links": 0
+      },
+      "math": {
+        "proof": {
+          "freeze": "f9a13b1baa0aec427f3891bf5487591cb79a5457408edd73aea144f3a99eca9d",
+          "verified": "3684fd57bc1ea3994bdea9bce31c4b64c21008db3e86876656bac95a0bed65c4",
+          "append": "f1b644269fd11587e280671154edac1c928ab2fda9895b43a5174df40f498ab5",
+          "activities": 1,
+          "new_questions": 0,
+          "reused_questions": 2,
+          "book_gaps_closed": 0
+        },
+        "original_pages": [],
+        "supporting_pages": [],
+        "volume": {
+          "edition": "科罗拉多州立大学推广部公开教案 · 选修拓展",
+          "volume": "Long Term Loan Repayment Methods",
+          "registered_topics": 1,
+          "with_page_anchored_practice": 0
+        },
+        "new_links": 0,
+        "cross_subject_links": 0,
+        "original_web_section": "https://extension.colostate.edu/resource/long-term-loan-repayment-methods/#Introduction"
+      }
+    },
+    "existing_biology_topics_with_first_original_page_pair": 1,
+    "question_types": {
+      "choice": 9,
+      "number": 1
+    },
+    "original_page_evidence": {
+      "primary_page_count": 3,
+      "named_public_web_sections": 1,
+      "ap_pdf_source": "留存整份正式PDF与本轮首尾两段公开对象身份相符。"
+    },
+    "verification": {
+      "release_sha256": "ee3cb2c96e031837ac749776e582034918356cf325f36e55d5817696f86910f1",
+      "local_release_profile": {
+        "opt_level": 1,
+        "codegen_units": 8,
+        "cargo_jobs": 1
+      },
+      "rust_tests": 193,
+      "coverage_enforced": true,
+      "format": true,
+      "clippy": true,
+      "coverage_tables": true,
+      "old_selector_scopes": 21,
+      "students": {
+        "http_requests": 96,
+        "interrupted": 5,
+        "edges": 4,
+        "activities": 5,
+        "correct_grades": 20,
+        "incorrect_grades_with_feedback": 10,
+        "completed_corrected_retries": 5,
+        "resumed_after_restart": 5,
+        "browser_graded": 10,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 5,
+        "browser_history_resumed": 5,
+        "separate_platform_and_direct_url": 5,
+        "sole_direct_url": 0
+      },
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r111-qa-run-20261211-061516-524350\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_connections": 2,
+      "linked_components": 1,
+      "isolated_topics": 0
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,514 个知识点，8,512 个已有同页基础和迁移题。按版本和册次计，九科仍有 451 处待配，其余八科另有 948 个在库点待配。继续对照正式教材和课标检查漏登能力、不同版本的题证与跨学科关系；其余小语种最后补。",
+    "subject": "优先九科登记 8,515 个知识点，8,514 个已有同页基础和迁移题。按版本和册次计，九科仍有 450 处待配，其余八科另有 948 个在库点待配。继续对照正式教材和课标检查漏登能力、不同版本的题证与跨学科关系；其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

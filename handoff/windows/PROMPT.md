@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,514 个知识点，其中 8,512 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 451 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,515 个知识点，其中 8,514 个可从同一原页完成基础题和迁移题。余下 1 个在高中生物。按版本和册次核对，九科还有 450 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+生物、化学、地理和数学补配 5 组资料选练。生物从自然发育图追溯细胞的直接共同起点，化学用九下原页与数据核对溶液判断。地理按公开声明的原载版读取基点环序，数学按推广机构原网页的表格计算每期本金。新增 1 个知识点、5 道诊断题和 4 条图谱关系，其中 2 条跨科。地理补齐 1 处已登记的原页题组。 [AP生物自然发育图](../../content/textbooks/biology-openstax-ap-source-practice.md) · [人教九下化学](../../content/textbooks/chemistry-junior-pep-nine-lower.md) · [声明原载版](../../content/textbooks/geography-senior-public-cases.md) · [等额本金表格](../../content/textbooks/math-publisher-web-selections.md)
 
 苏教四上数学、统编二下语文和人教八下地理补入 8 组原页选练。数学用靠墙图、增减条带和同周长图形区分周长与面积。语文从招牌读出收费对象，并区分记录中的遗漏、缺项和错记。地理比较黄土分布、灌溉用水和旱作措施。新增 5 个知识点、12 道诊断题和 8 条图谱关系，其中 3 条跨科。 [苏教四上数学](../../content/textbooks/math-primary-sujiao-four-upper-perimeter-area.md) · [统编二下语文](../../content/textbooks/chinese-primary-pep-grade2-lower.md#招牌说明与记录核对) · [人教八下地理](../../content/textbooks/geography-junior-pep-eight-lower.md)
 
