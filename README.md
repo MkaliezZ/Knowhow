@@ -2,7 +2,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,543 个知识点和发展目标，以及 133,220 道诊断题。34,654 条关系包含 29,206 条学科内关系和 5,448 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,509 个在库知识点中，8,507 个已有同页基础题和迁移题。其余八门普通学科另有 948 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,548 个知识点和发展目标，以及 133,232 道诊断题。34,662 条关系包含 29,211 条学科内关系和 5,451 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,514 个在库知识点中，8,512 个已有同页基础题和迁移题。其余八门普通学科另有 948 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,147 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 140 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+苏教四上数学、统编二下语文和人教八下地理补入 8 组原页选练。数学用靠墙图、增减条带和同周长图形区分周长与面积。语文从招牌读出收费对象，并区分记录中的遗漏、缺项和错记。地理比较黄土分布、灌溉用水和旱作措施。新增 5 个知识点、12 道诊断题和 8 条图谱关系，其中 3 条跨科。 [苏教四上数学](content/textbooks/math-primary-sujiao-four-upper-perimeter-area.md) · [统编二下语文](content/textbooks/chinese-primary-pep-grade2-lower.md#招牌说明与记录核对) · [人教八下地理](content/textbooks/geography-junior-pep-eight-lower.md)
 
 科学、英语和历史补配 12 组原页选练。浙教九上读反射、激素、体温、动物行为和自然选择资料，华东师大九上从滑轮、植物水路、呼吸和健康页面取证。冀教七上按英语字母、词、短语和句子做分类。历史对读《谱例》及《苏氏族谱》，区分已有世次记载和待核线索。新增 1 个知识点、12 道题及 6 条关系，其中 3 条跨科。两版九上科学和历史原典共补齐 11 处已登记缺口。 [浙教九上](content/textbooks/science-zhejiang-grade9-upper-practice.md) · [华东师大九上](content/textbooks/science-ecnu-grade9-upper-practice.md) · [冀教七上](content/textbooks/english-junior-jijiao-grade7-upper.md) · [历史选修原典](content/standards/history.md#高中选修史料的逐页活动)
 

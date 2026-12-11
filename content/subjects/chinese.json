@@ -231315,6 +231315,73 @@
           ]
         }
       ]
+    },
+    {
+      "id": "chinese.read-the-unit-named-in-a-short-price-notice",
+      "title": "读清招牌按谁收费",
+      "subject": "语文",
+      "grade": 2,
+      "band": "小学",
+      "unit": "第七单元 阅读",
+      "section": "阅读19 · 蜘蛛开店",
+      "goal": "从招牌或短告示确认费用按人、按件还是按整组计算，并解释同一数字在不同告示中指什么。",
+      "explanation": "招牌里的“每位顾客”指人。告示也可以按一件物品或一组收费。读到相同的钱数时，要把数字和相应的收费对象一起记下来。",
+      "aliases": [
+        "招牌收费对象",
+        "每位顾客付费"
+      ],
+      "source": "zh-comp-2025",
+      "editions": [
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "二年级下册",
+          "band": "小学",
+          "grade": 2,
+          "unit": "第七单元 阅读",
+          "chapter": "阅读19 · 蜘蛛开店 · 第88页 · 读清招牌按谁收费",
+          "location": "印刷第 88 页（电子图第 93 页）。第87页口罩店、第88页围巾店和袜子店均标价按顾客；织活的难度随顾客而变。第89页的原有复述、续编入口另有明确任务。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/93.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0f93b83e-b3c2-4a5d-8acd-ea460ab962d4&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.read-the-unit-named-in-a-short-price-notice.pep2l-p88-basic",
+            "chinese.read-the-unit-named-in-a-short-price-notice.pep2l-p88-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chinese.tell-missing-incomplete-and-incorrect-records-apart",
+      "title": "分清旧记录漏记、缺项和错记",
+      "subject": "语文",
+      "grade": 2,
+      "band": "小学",
+      "unit": "第八单元 阅读",
+      "section": "语文园地八 · 李时珍",
+      "goal": "根据文章的对照说明区分一项未登记、条目字段不完整和已有信息记错，再说明应补记或核实什么。",
+      "explanation": "核对时先看这一条记录有没有，再看已经填了哪几项，最后对照原件查已有信息。整条漏了要补登记，少一项要补字段，填错了要据实更正。",
+      "aliases": [
+        "资料漏记",
+        "记录缺项",
+        "表中误记"
+      ],
+      "source": "zh-comp-2025",
+      "editions": [
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "二年级下册",
+          "band": "小学",
+          "grade": 2,
+          "unit": "第八单元 阅读",
+          "chapter": "语文园地八 · 李时珍 · 第112页 · 分清旧记录漏记、缺项和错记",
+          "location": "印刷第 112 页（电子图第 117 页）。第112页分别写旧书漏记、只记名称未说明相关信息，以及某些性质或作用记错；随后写叙述人物以学习、走访和修改改善资料。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/117.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0f93b83e-b3c2-4a5d-8acd-ea460ab962d4&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chinese.tell-missing-incomplete-and-incorrect-records-apart.pep2l-p112-basic",
+            "chinese.tell-missing-incomplete-and-incorrect-records-apart.pep2l-p112-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -237071,6 +237138,30 @@
       "unlocks": "chinese.evaluate-an-editorial-with-evidence-and-stated-values",
       "strength": "helpful",
       "reason": "把教材一分钟讲述要求换成60秒，用虚构试讲记录计算删去重复细节后约51秒，再检验仍保留事实、评论理由与结束语；时间达标与评论完整分别检查。"
+    },
+    {
+      "prerequisite": "chinese.sign-word-action",
+      "strength": "helpful",
+      "reason": "先认识标牌里决定行动的关键词，再读出费用所指的是人、物品还是一组。",
+      "unlocks": "chinese.read-the-unit-named-in-a-short-price-notice"
+    },
+    {
+      "prerequisite": "math.equal-groups-multiplication",
+      "strength": "helpful",
+      "reason": "理解每组数量和组数后，可以说明为什么按人数收费与按组数收费须核对不同的对象。",
+      "unlocks": "chinese.read-the-unit-named-in-a-short-price-notice"
+    },
+    {
+      "prerequisite": "chinese.observed-detail-in-one-sentence",
+      "strength": "helpful",
+      "reason": "先会写一条具体看见的细节，再比较旧记录少了什么说明或哪里与可核资料不符。",
+      "unlocks": "chinese.tell-missing-incomplete-and-incorrect-records-apart"
+    },
+    {
+      "prerequisite": "science.bib-number-object-record-check",
+      "strength": "helpful",
+      "reason": "先把观察标签对应到同一个样品，再借核对结果区分漏抄栏目和已经填错的内容。",
+      "unlocks": "chinese.tell-missing-incomplete-and-incorrect-records-apart"
     }
   ],
   "questions": [
@@ -543567,6 +543658,66 @@
       "feedback": "14＋28＋9＝51秒，按给定记录在60秒内，且保留短评的事实、理由和收束。删评论虽会缩短时间，却变成只有报道；真实讲述还需再次计时，不能只靠纸面相加认定现场达标。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "transfer": false,
+      "prompt": "蜘蛛的招牌写明一位顾客付一元钱。哪张记录卡把收费对象写清楚了？",
+      "options": [
+        "按每位顾客记一元。",
+        "按编织的每一件物品记一元。",
+        "每织一天收一元。"
+      ],
+      "correct": 0,
+      "hint": "找一找招牌上说的是一位谁。",
+      "feedback": "告示把“一元”跟一位顾客连在一起。看清这个单位，再判断它适用于什么。",
+      "id": "chinese.read-the-unit-named-in-a-short-price-notice.pep2l-p88-basic",
+      "topic": "chinese.read-the-unit-named-in-a-short-price-notice"
+    },
+    {
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两个校园游艺摊位都写着“2元”。甲摊写“每人2元”，乙摊写“每组2元”。小乐和小言同在一个小组。怎样转述两张告示？",
+      "options": [
+        "两张告示写着同一个数，所以两处都按同一个对象收费。",
+        "甲写的是一组，乙写的是一个人。",
+        "甲按每个人收费，乙按整个小组收费。"
+      ],
+      "correct": 2,
+      "hint": "分别读清两个数字前面的“每人”和“每组”。",
+      "feedback": "甲的计费单位是人，乙的计费单位是组。转述时写出单位，同样的金额也能表达清楚。",
+      "id": "chinese.read-the-unit-named-in-a-short-price-notice.pep2l-p88-transfer",
+      "topic": "chinese.read-the-unit-named-in-a-short-price-notice"
+    },
+    {
+      "type": "choice",
+      "transfer": false,
+      "prompt": "课文提到，旧书里有些条目写了名称，却没写样子。怎样用一句话记录这个问题？",
+      "options": [
+        "这条记录把名称写错了。",
+        "这条记录已有名称，还少了外形说明。",
+        "这本书完全没有登记这一条。"
+      ],
+      "correct": 1,
+      "hint": "先看已经有什么，再看还缺什么。",
+      "feedback": "名称已经记下，样子还没写。把有的和缺的分别记下来，下一步知道要查什么。",
+      "id": "chinese.tell-missing-incomplete-and-incorrect-records-apart.pep2l-p112-basic",
+      "topic": "chinese.tell-missing-incomplete-and-incorrect-records-apart"
+    },
+    {
+      "type": "choice",
+      "transfer": true,
+      "prompt": "老师的三张图书核对卡写着：甲没有登记《小雨滴》；乙登记了书名，少了作者；丙把作者写成了另一个人。哪张卡对应“查明后更正已经写下的信息”？",
+      "options": [
+        "甲。",
+        "乙。",
+        "丙。"
+      ],
+      "correct": 2,
+      "hint": "看缺的是整条、其中一项，还是已经填写的内容有错。",
+      "feedback": "丙原来写了作者，只是写错了。甲要查后补登记，乙要查后补作者，三种问题要分开整理。",
+      "id": "chinese.tell-missing-incomplete-and-incorrect-records-apart.pep2l-p112-transfer",
+      "topic": "chinese.tell-missing-incomplete-and-incorrect-records-apart"
     }
   ]
 }

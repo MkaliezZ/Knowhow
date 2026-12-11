@@ -11750,6 +11750,21 @@
             "math.perimeter-area-separate-under-fixed-boundary.q1",
             "math.perimeter-area-separate-under-fixed-boundary.q2"
           ]
+        },
+        {
+          "name": "苏教版（2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "周长与面积的变化",
+          "chapter": "周长与面积的变化 · 第43页 · 给同一周长列不同长宽并分别比较面积",
+          "location": "学生书印刷第 43 页，国家平台第 51 图。画画比比明确在方格纸上画周长16厘米的长方形或正方形，算面积后比较；再用24厘米验证。复用题以同周长的5×3和4×4给出面积不同的具体例子。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/51.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07c75bda-7fff-4c4b-a271-9be638af37de&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "math.perimeter-area-separate-under-fixed-boundary.q1",
+            "math.perimeter-area-separate-under-fixed-boundary.q2"
+          ]
         }
       ]
     },
@@ -105000,6 +105015,21 @@
             "math.distinguish-which-edges-become-boundary-when-a-perimeter-has-a-gate-or-an-unused-wall.q1",
             "math.distinguish-which-edges-become-boundary-when-a-perimeter-has-a-gate-or-an-unused-wall.q3"
           ]
+        },
+        {
+          "name": "苏教版（2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "周长与面积",
+          "chapter": "整理与练习 · 第40页 · 认清靠墙的边，计算真正需要围住的长度",
+          "location": "学生书印刷第 40 页，国家平台第 48 图。第11题两幅图分别是一面靠墙和两面靠墙的围圈。纸面先标不用围的边，再求需要围的边；本组不借用其最优化要求。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/48.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07c75bda-7fff-4c4b-a271-9be638af37de&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "math.distinguish-which-edges-become-boundary-when-a-perimeter-has-a-gate-or-an-unused-wall.q1",
+            "math.distinguish-which-edges-become-boundary-when-a-perimeter-has-a-gate-or-an-unused-wall.q3"
+          ]
         }
       ]
     },
@@ -123182,6 +123212,39 @@
           "diagnostic_questions": [
             "math.compare-average-daily-output-from-unequal-observation-days.sujiao4u-p7-basic",
             "math.compare-average-daily-output-from-unequal-observation-days.sujiao4u-p7-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip",
+      "title": "用增加或裁去的条带面积反推长方形不变的边",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "unit": "周长与面积",
+      "section": "图形与几何 · 图形的认识与测量",
+      "source": "moe-math-2022",
+      "goal": "在只改变一个方向且另一边不变时，识别增减的长方形条带，以面积差除以改变的长度反推另一边。",
+      "explanation": "只把长方形的长增加或缩短一段、宽保持不变时，增减的部分是一个长方形条带。条带的两边是改变的长度和原来的宽，所以用条带面积除以改变的长度能求原宽，再用原长乘原宽核验原面积。若长和宽同时改变，不能直接套用这个条带关系。",
+      "aliases": [
+        "用面积差反推不变边",
+        "长方形扩长条带"
+      ],
+      "editions": [
+        {
+          "name": "苏教版（2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "周长与面积",
+          "chapter": "整理与练习 · 第41页 · 用新增条带的面积反推原长方形的宽",
+          "location": "学生书印刷第 41 页，国家平台第 49 图。第12题给原长20米、长增加5米和面积增加60平方米，要求先画图，再求宽和原面积。本组原创改数；迁移把增加条带改为裁去条带，明确只改变长、宽保持不变。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/49.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07c75bda-7fff-4c4b-a271-9be638af37de&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip.sujiao4u-p41-basic",
+            "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip.sujiao4u-p41-transfer"
           ]
         }
       ]
@@ -156097,6 +156160,18 @@
       "unlocks": "math.elective-validate-a-population-multiplier-on-a-held-out-year",
       "strength": "helpful",
       "reason": "先区分同一统计范围内的人口变化与范围变动，再用相同范围和口径的两次年末人口计算倍率。"
+    },
+    {
+      "prerequisite": "math.rectangle-area-unit-squares-rows-columns",
+      "unlocks": "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip",
+      "reason": "先理解长方形面积由两条垂直边相乘，再把同样的面积关系用在增加或裁去的条带，反推不变边。",
+      "strength": "required"
+    },
+    {
+      "prerequisite": "math.split-or-complete-a-composite-rectangular-region-to-account-for-all-its-area",
+      "unlocks": "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip",
+      "reason": "先把原区域与增加或裁去的互不重叠条带分清，才不会把面积差误当成整个长方形面积。",
+      "strength": "helpful"
     }
   ],
   "questions": [
@@ -472140,6 +472215,36 @@
       "feedback": "31 个十分不出每组 1 个十，需要把所有数换成几个一再分。首个非零数字在个位。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip.sujiao4u-p41-basic",
+      "topic": "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一块长方形纸板原来长18厘米。宽不变，只把长向一侧增加4厘米，面积增加32平方厘米。增加的长方形条带说明原来的宽是多少？",
+      "options": [
+        "8厘米，因为条带面积32除以增加的长度4等于8。",
+        "14厘米，因为原长18减去增加的4等于14。",
+        "32厘米，因为增加的面积就是原来的宽。"
+      ],
+      "correct": 0,
+      "hint": "增添的条带，一条边是4厘米，另一条边与原纸板的宽相同。",
+      "feedback": "4×原宽＝32，所以原宽是8厘米。18厘米是原纸板的长，不是新增条带的长。"
+    },
+    {
+      "id": "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip.sujiao4u-p41-transfer",
+      "topic": "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一张长15厘米的长方形卡纸，宽保持不变。沿长的方向缩短4厘米，裁去一条完整的长方形纸条，面积减少28平方厘米。原来卡纸的宽和面积应怎样记录？",
+      "options": [
+        "宽4厘米，原面积60平方厘米。",
+        "宽7厘米，原面积105平方厘米。",
+        "宽7厘米，原面积77平方厘米。"
+      ],
+      "correct": 1,
+      "hint": "先把裁去纸条的28平方厘米和4厘米配对，再用原来的15厘米求原面积。",
+      "feedback": "裁去条带的面积＝4×原宽，原宽为28÷4＝7厘米。原面积15×7＝105平方厘米；11×7＝77平方厘米是裁剪后面积。"
     }
   ]
 }

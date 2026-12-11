@@ -2,7 +2,7 @@
 
 使用国家中小学智慧教育平台在架书影，人民教育出版社出版，封面为 2024 年审定本。教材内容覆盖印刷第 1–122 页，书影编号为印刷页加 5。学习目标关联义务教育语文 2022 年版 2025 年修订课标第一学段。[国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0f93b83e-b3c2-4a5d-8acd-ea460ab962d4&catalogType=tchMaterial&subCatalog=dzjc) · [目录一](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/4.jpg) · [目录二](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/5.jpg) · [课标印刷第 7 页](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=10)
 
-本册 102 个选练入口包括 24 课阅读、4 课识字、八个语文园地、快乐读书吧及三张附表。两组古诗课的四首诗和寓言课的两则寓言均有分篇题组。全册关联 69 个知识点和 168 道去重诊断题，其中新增 25 个知识点和 118 道原创题。
+本册 102 个教材栏目包括 24 课阅读、4 课识字、八个语文园地、快乐读书吧及三张附表。两组古诗课的四首诗和寓言课的两则寓言均有分篇题组。全册关联 69 个知识点和 168 道去重诊断题，其中新增 25 个知识点和 118 道原创题。
 
 默读、朗读、写话、口语交际和图书借阅实践配有课堂观察项。识字表的 450 个新认读字和 15 个多音复习项都已可逐项选练。写字表的 250 个字和词语表的 240 个词也都可逐项选练。三张附表合计 955 个逐项入口和 1,910 道去重诊断题。[机器可读索引](chinese-primary-pep-grade2-lower.json)
 
@@ -195,3 +195,9 @@
 | [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/78.jpg) | 用所见所闻说出雨中的情景 |
 | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/83.jpg) | 读懂试过的办法为什么换了 |
 | [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/116.jpg) | 听漏时请求重说并复述理由 |
+
+## 招牌说明与记录核对
+
+本册有 8 项原页细分练习。新增两项分别从第88页和第112页进入，各有一组基础题和迁移题。原课入口继续提供复述、续编或人物资料练习。第88页用招牌读出收费对象，第112页区分整项遗漏、字段缺少和既有资料记错。 [《蜘蛛开店》第88页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/93.jpg) · [《李时珍》第112页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/117.jpg)
+
+课后可用原创校园摊位告示和图书登记卡再试一次。图谱连接原有的标牌阅读和观察描述，并可用数学的分组数量理解收费对象，用科学的标签与样品核对办法查缺项或错项。
