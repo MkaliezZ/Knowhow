@@ -20,7 +20,7 @@
 
 九下化学登记的 70 个知识点已全部配齐本册原页题组。第40–42页的5组练习围绕表9-1和两幅纵轴刻度不同的溶解度曲线，学生可以检查描点、估读未测温度并比较相同温区的增量。第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。 [九下化学逐页选练](../textbooks/chemistry-junior-pep-nine-lower.md)
 
-九年级与普通高中现有 464 个知识点、1,808 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
+九年级与普通高中现有 471 个知识点、1,823 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
 
 ## 九年级
 
@@ -101,3 +101,10 @@
 | [EPA 生命周期评价第 11 页](https://people.cs.uchicago.edu/~ftchong/290N-W10/EPAonLCA2006.pdf#page=19) | 书中用交付相同饮料体积和达到相同隔热效果解释比较基准，并列出使用、维护、回收和废物管理阶段。题内饮料包装采用假设情境。 |
 | [EPA 生命周期评价第 17 页](https://people.cs.uchicago.edu/~ftchong/290N-W10/EPAonLCA2006.pdf#page=25) | 本页解释扩展比较边界：一套系统同时提供两种产出时，可把另一套补足到同等服务，或以有依据的实际替代估计避免的负担。正文举了热量抵消部分供暖需要的例子。 |
 | [EPA 环境监测指南第 98 页](https://www.epa.gov/sites/default/files/2015-09/documents/oswer-vapor-intrusion-technical-guide-final.pdf#page=120) | 本页说明室外背景与室内读数宜按可比方法和相应时段对照，也应留意室外来源、室内活动及设备情况。题中的数值是课堂示例，不能单凭同步变化分配各来源的贡献。 |
+
+## 十二年级拓展：相同电极两侧的浓度和电势差
+
+OpenStax《Chemistry 2e》第17.4节例17.8先保持两侧电极相同，给出浓度不同时的电势，再给出达到平衡后的对照。这组题用于读取现成的模型数据。[原书第17.4节](https://openstax.org/books/chemistry-2e/pages/17-4-potential-free-energy-and-equilibrium)
+
+- 例17.8用同种电极和两侧不同的离子浓度得到正电势。交换两侧浓度与只交换读数端点是两种不同的纸面变化，题目给出了各自的条件。 [原书第 914 页](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/962/2/Chemistry2e-OP_TkF9Jl3.pdf#page=924)
+- 本页开头的自查题接续例17.8，给出平衡时两侧锌离子浓度同为0.30 mol/L、电势差0.000 V。本组只取上半页的模型结论。 [原书第 915 页](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/962/2/Chemistry2e-OP_TkF9Jl3.pdf#page=925)

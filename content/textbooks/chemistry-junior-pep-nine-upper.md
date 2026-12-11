@@ -1,6 +1,6 @@
 # 人教版九年级上册化学逐页选练
 
-本册已登记的 66 个知识点均有基础题、迁移题和可核对的印刷页，使用了 54 个不同书页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
+本册已登记的 73 个知识点均有基础题、迁移题和可核对的印刷页，使用了 57 个不同书页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 辨认氧化物先看样品是不是一种化合物，再数元素种类。读相对原子质量时，要找出用于比较的质量基准。比较沸点时，先读表头注明的压强。
 
@@ -111,3 +111,17 @@
 | [第 182 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=189) | 用访谈和同服务数据解释家用燃料为何变化 | 用家庭燃料调查中的时间、服务量和访谈资料比较使用变化。 |
 
 上表页码沿用教材印刷页，链接的同版 PDF 文件页比印刷页大 7。练习中引用的虚构样本、测量表或对照记录均在题目中交代。
+
+## 第三单元课题3「元素」的组成图和符号题
+
+本课从第72页的元素定义开始，第78页进入单元整理。第72页的质子数、第76页的周期表单元格和第77页的元素与单质已有原题。下列七项对应课内图表、资料卡片及课后题，每项均可在「课题3 元素」下单独选练。
+
+| 教材原页 | 可练的判断 |
+| --- | --- |
+| [73 页，按地壳质量分数读组成图和适用范围](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/80.jpg) | 图3-19标明质量分数，氧48.60%、硅26.30%。图中分母是地壳总质量，书页没有给出任何一块岩石的检验结果。 |
+| [73 页，区分组成物质的元素和构成物质的粒子](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/80.jpg) | 图3-20把组成物质的元素和构成物质的分子、原子、离子分别标出，水、铁和氯化钠分列在不同支线上。 |
+| [74 页，按大小写把连续字母拆成元素符号](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/81.jpg) | 表3-3按名称、规范符号和相对原子质量分栏。本页用 Cl、Ca、Cu 说明第一个字母相同的元素如何区别。 |
+| [75 页，用元素名称的偏旁作分类线索并核对例外](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/82.jpg) | 资料卡片列有金字旁、石字旁、气字头等命名线索，指出汞在通常状况下是液态金属。 |
+| [76 页，从多个周期的分类记录辨认重复特点和例外](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/83.jpg) | 本页要求查元素周期表，比较各周期的开头、靠近尾部和结尾的元素类别。题目提供所比较行的元素与类别。 |
+| [77 页，分开读取离子符号前的个数和右上角的电荷](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/84.jpg) | 第6题并列原子符号及带前系数的离子符号，要求分项说明意义。练习只阅读符号，给定离子不涉及制取。 |
+| [77 页，逐式核查一组物质都含有哪种元素](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/84.jpg) | 第7题要求比较每组给出的化学式，找出共同元素，再核对其名称和符号等信息。这里用另一组日常物质的简式进行独立判断。 |
