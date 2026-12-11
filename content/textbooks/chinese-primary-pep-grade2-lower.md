@@ -184,3 +184,14 @@
 写字题先用普通话读音和词语挑选正确字形，再在新句里独立补写一个汉字。反馈给出占格、部件或笔画观察提示。手写可先遮住范字，再对照书上的田字格检查长短和间距。词语题先用自己能理解的说明选词，再按新句中的线索选用相应的词，反馈列出完整句子并解释词义。这里的释义、例句与题目独立编写。
 
 从教材接口的 `writing_practice` 或 `word_practice` 取 `section`，按二年级下册选练。田字格练习可衔接按字形特点给「室、定」等字的卡片归类。完成「方向、上升」的用法练习后，可接到科学课，用同一地点的影子记录比较太阳位置随时间的变化。
+
+## 第五至八单元的阅读与口语选练
+
+四项原页活动配有八道原创诊断题。学生另外在课堂完成口头推荐，并请同伴复述听到的理由。
+
+| 教材原页 | 可以练习的内容 |
+| --- | --- |
+| [第 57 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/62.jpg) | 比较动作词前添上的意思 |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/78.jpg) | 用所见所闻说出雨中的情景 |
+| [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/83.jpg) | 读懂试过的办法为什么换了 |
+| [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/116.jpg) | 听漏时请求重说并复述理由 |

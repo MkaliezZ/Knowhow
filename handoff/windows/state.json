@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "seasons_cropland_and_magnetic_evidence_practice",
+  "latest_verified_batch": "grade_two_reading_civics_and_ecology_sources",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -59774,8 +59774,1046 @@
     ],
     "scope": "四上英语季节与运动、高中地理耕地图表和九年级物理磁生电。"
   },
+  "grade_two_reading_civics_and_ecology_sources": {
+    "baseline_commit": "5f1832c9585796418ea3fe3fc93cf096789fc76f",
+    "previous": {
+      "topics": 24523,
+      "questions": 133154,
+      "diagnostic_questions": 133138,
+      "diagnostic_topics": 24459,
+      "links": 34594,
+      "cross_subject_links": 5419,
+      "paired_diagnostic_topics": 23495,
+      "unpaired_diagnostic_topics": 964
+    },
+    "current": {
+      "topics": 24529,
+      "questions": 133171,
+      "diagnostic_questions": 133155,
+      "diagnostic_topics": 24465,
+      "links": 34602,
+      "cross_subject_links": 5421,
+      "paired_diagnostic_topics": 23501,
+      "unpaired_diagnostic_topics": 964
+    },
+    "delta": {
+      "topics": 6,
+      "questions": 17,
+      "diagnostic_questions": 17,
+      "diagnostic_topics": 6,
+      "links": 8,
+      "cross_subject_links": 2,
+      "paired_diagnostic_topics": 6,
+      "unpaired_diagnostic_topics": 0
+    },
+    "book_gaps_closed_by_subject": {
+      "生物": 4,
+      "道德与法治": 0,
+      "语文": 0
+    },
+    "declared_question_text_corrections": [],
+    "verified_utc": "2026-12-11T06:56:06.816228+00:00",
+    "subjects": {
+      "biology": {
+        "activities": 4,
+        "new_topics": 0,
+        "new_questions": 1,
+        "reused_questions": 7,
+        "new_links": 1,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 4,
+        "source_groups": {
+          "epa-nutrients-grade8": 1,
+          "epa-oxygen-grade11": 1,
+          "epa-acidrain-grade11": 1,
+          "nrcs-ground-cover-grade11": 1
+        }
+      },
+      "civics": {
+        "activities": 4,
+        "new_topics": 3,
+        "new_questions": 8,
+        "reused_questions": 0,
+        "new_links": 4,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "grade2-lower-nature": 4
+        }
+      },
+      "chinese": {
+        "activities": 4,
+        "new_topics": 3,
+        "new_questions": 8,
+        "reused_questions": 0,
+        "new_links": 3,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "pep2-lower-reading-and-speaking": 4
+        }
+      }
+    },
+    "independent_activities": 12,
+    "previously_existing_activities_reexposed": 0,
+    "practice_question_ids": 24,
+    "distinct_source_pages": 12,
+    "source_files": 18,
+    "original_book_coverage": [
+      {
+        "subject": "生物",
+        "edition": "美国环境保护署环境教育读本",
+        "volume": "公开配套资料（课堂应用）",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "生物",
+        "edition": "美国环境保护署环境教育案例",
+        "volume": "公开配套资料（课堂应用）",
+        "registered_topics": 2,
+        "observation_only": 0,
+        "with_page_reference": 2,
+        "with_page_anchored_practice": 2,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "生物",
+        "edition": "美国农业部自然资源保护局教学案例",
+        "volume": "公开配套资料（课堂应用）",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "道德与法治",
+        "edition": "统编版道德与法治（按2022年版课标修订）",
+        "volume": "二年级下册",
+        "registered_topics": 21,
+        "observation_only": 0,
+        "with_page_reference": 21,
+        "with_page_anchored_practice": 20,
+        "missing_practice_topic_ids": [
+          "civics.separate-a-country-name-from-its-system"
+        ]
+      },
+      {
+        "subject": "语文",
+        "edition": "统编语文（义教修订教材）",
+        "volume": "二年级下册",
+        "registered_topics": 75,
+        "observation_only": 0,
+        "with_page_reference": 75,
+        "with_page_anchored_practice": 75,
+        "missing_practice_topic_ids": []
+      }
+    ],
+    "priority_nine": {
+      "topics": 8495,
+      "paired": 8493,
+      "diagnostic_questions": 98944
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1504,
+      "diagnostic_questions": 7143
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 490,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 260,
+        "unpaired_topic_volume_placements": 464
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 230,
+        "unpaired_topic_volume_placements": 1534
+      }
+    },
+    "official_html_sections": 0,
+    "strict_paged_activities": 12,
+    "sources": {
+      "https://www.epa.gov/system/files/documents/2021-07/parameter-factsheet_nutrients.pdf": {
+        "sha256": "7ad7c01c3a6d7a3f78a6d1870cf45b2e77b60a2662e59530f9407690560df706",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://www.epa.gov/system/files/documents/2021-07/parameter-factsheet_nutrients.pdf",
+        "sampled_bytes": 1487512,
+        "matched_ranges": 1
+      },
+      "https://www.epa.gov/system/files/documents/2021-07/parameter-factsheet_do.pdf": {
+        "sha256": "a70320fc544806f46249ec28019373a522998b9077f05be0630ebd6f987f73f1",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://www.epa.gov/system/files/documents/2021-07/parameter-factsheet_do.pdf",
+        "sampled_bytes": 2038967,
+        "matched_ranges": 1
+      },
+      "https://www.epa.gov/sites/default/files/2017-03/documents/teachersguide.pdf": {
+        "sha256": "e65e45cd851bdbef03cf27f2fc8c16f8c5948952da4e9a6562c77f07f1682d29",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://www.epa.gov/sites/default/files/2017-03/documents/teachersguide.pdf",
+        "sampled_bytes": 4828375,
+        "matched_ranges": 1
+      },
+      "https://www.nrcs.usda.gov/sites/default/files/2022-10/2018_11_R9_Rainfall_Simulator_TX.pdf": {
+        "sha256": "44ea6e5d352507a899506f47cf6c8ab55ab7c678ce5d3b2ee831c042d95efa74",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://www.nrcs.usda.gov/sites/default/files/2022-10/2018_11_R9_Rainfall_Simulator_TX.pdf",
+        "sampled_bytes": 222412,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/28.jpg": {
+        "sha256": "9116af694cfd3a3b8d5fbe9efaa87a0701adc128d40b7a42410bdb9b423b0bc4",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/28.jpg",
+        "sampled_bytes": 530657,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/31.jpg": {
+        "sha256": "746be88a2dc8f2094fa2eeabf839bbae8ecf8af75384c4e49762ce714b551d98",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/31.jpg",
+        "sampled_bytes": 185429,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/32.jpg": {
+        "sha256": "4cdfa61dfe229b3b13d1e8a4fbf83056ef5260e8d786f1fef350a67878547dd9",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/32.jpg",
+        "sampled_bytes": 682129,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/35.jpg": {
+        "sha256": "eca33e0b18ede15acd5e7154ce69b01561c728bea95031ecc06fcb57fc022b99",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/35.jpg",
+        "sampled_bytes": 572487,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/1.jpg": {
+        "sha256": "8fd752e9400943cc3898b4231ef5a42f7775dbbf92cfc505e241c147b1193e89",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/1.jpg",
+        "sampled_bytes": 370574,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/2.jpg": {
+        "sha256": "ecf7959393a148fc44edef02f17287d8169c6ab33ac69d57739a9a5416e60d95",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/2.jpg",
+        "sampled_bytes": 256173,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/3.jpg": {
+        "sha256": "4dc49fb94b2deb26b698a3dc233ab4cc2af901959ce5dd0dbcd1d5f1a4b270ac",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/3.jpg",
+        "sampled_bytes": 287174,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/4.jpg": {
+        "sha256": "2ad35b573cb89801d2850fc522098e03de8109efa0e24b744b89e97f290b3435",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/4.jpg",
+        "sampled_bytes": 314521,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/5.jpg": {
+        "sha256": "6fde3317c246a8fc68837b225c3b26469fcf0a27fb6322ef1645b2f562c368de",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07.t/zh-CN/1772437269831/transcode/image/5.jpg",
+        "sampled_bytes": 299699,
+        "matched_ranges": 1
+      },
+      "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694507c3c22f1/1766131651_7953_76375.pdf": {
+        "sha256": "7faffd52862ee391b3754ab86cd340e9ad44a60d6a2afa87e61ef9b0a8ff9128",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694507c3c22f1/1766131651_7953_76375.pdf",
+        "sampled_bytes": 4259494,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/62.jpg": {
+        "sha256": "464f54397c0fc0271a94f7f4a07516ad42b2752614c9c0daa4c860b24cf8d029",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/62.jpg",
+        "sampled_bytes": 517187,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/78.jpg": {
+        "sha256": "d4dd4d400a854adb87a0642b917e912c32920a76f0e912a5757d9e7c5acfc091",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/78.jpg",
+        "sampled_bytes": 591502,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/83.jpg": {
+        "sha256": "11773ea485df958354ed6956959ff9a7dcba1796760d8bbaef66828d6310effa",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/83.jpg",
+        "sampled_bytes": 592061,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/116.jpg": {
+        "sha256": "447d0a2814ad79896e8463beeb6caacf16e07f6085cced0417d251d7af19395b",
+        "method": "independent complete HTTP GET and exact SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/116.jpg",
+        "sampled_bytes": 587428,
+        "matched_ranges": 1
+      }
+    },
+    "verification": {
+      "release_sha256": "7cf3b5affd7604ff15f6519c31908ef83dcd21eed8ed08660c7c7b836708ea1e",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 219,
+        "interrupted": 12,
+        "edges": 8,
+        "activities": 12,
+        "correct_grades": 48,
+        "incorrect_grades_with_feedback": 24,
+        "completed_corrected_retries": 12,
+        "resumed_after_restart": 12,
+        "browser_graded": 24,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 12,
+        "browser_history_resumed": 12,
+        "separate_platform_and_direct_url": 10,
+        "sole_direct_url": 2
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 76,
+        "completed_two_answer_sessions": 164,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 41,
+        "distinct_question_pairs": 26,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 216,
+        "interrupted": 12,
+        "edges": 0,
+        "activities": 12,
+        "correct_grades": 48,
+        "incorrect_grades_with_feedback": 24,
+        "completed_corrected_retries": 12,
+        "resumed_after_restart": 12,
+        "browser_graded": 24,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 12,
+        "browser_history_resumed": 12,
+        "separate_platform_and_direct_url": 11,
+        "sole_direct_url": 1
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 18,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "生物",
+          "grade": 8,
+          "volumes": 12
+        },
+        {
+          "subject": "生物",
+          "grade": 11,
+          "volumes": 83
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        },
+        {
+          "subject": "语文",
+          "grade": 2,
+          "volumes": 4
+        },
+        {
+          "subject": "道德与法治",
+          "grade": 2,
+          "volumes": 2
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 12,
+      "official_web_sections_verified": 0,
+      "relation_scope": {
+        "topics": 24529,
+        "links": 34602,
+        "same": 29181,
+        "cross": 5421,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1145,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4957,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 530,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 947,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 592,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 800,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1535,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1033,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 286,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "biology.nutrient-enrichment-dissolved-oxygen-chain",
+              "unlocks": "biology.ecology-nutrient-enrichment-algae-oxygen-and-feedback",
+              "strength": "helpful",
+              "reason": "先按营养增加、藻量变化和耗氧的顺序解释机制，再把同一机制放到不同水深与昼夜时段，检查一次表层读数为何不能代表整湖。"
+            },
+            "subjects": [
+              "生物",
+              "生物"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "civics.observe-flowers-without-damaging-them",
+              "unlocks": "civics.care-for-animals-by-their-needs-and-visit-rules",
+              "strength": "helpful",
+              "reason": "先懂得观察植物不损伤它，再迁移到动物：亲近和喜爱需要尊重照护安排、参观提示，而非任意接触或投喂。"
+            },
+            "subjects": [
+              "道德与法治",
+              "道德与法治"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "civics.save-water-by-matching-use-to-need",
+              "unlocks": "civics.match-water-waste-and-pollution-to-different-actions",
+              "strength": "helpful",
+              "reason": "先辨认水在哪里没有用上，再把这种浪费与垃圾进入水体的污染分开，给尚未解决的问题选对应办法。"
+            },
+            "subjects": [
+              "道德与法治",
+              "道德与法治"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "civics.save-water-by-matching-use-to-need",
+              "unlocks": "civics.distinguish-personal-water-actions-from-public-water-features",
+              "strength": "helpful",
+              "reason": "先找出自己日常用水可改变的动作，再读海绵城市标注，区分个人行动和公共设施，避免认为其中一种能完全代替另一种。"
+            },
+            "subjects": [
+              "道德与法治",
+              "道德与法治"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "science.reusable-package-label-evidence",
+              "unlocks": "civics.reuse-what-remains-before-taking-more",
+              "strength": "helpful",
+              "reason": "把科学中检查材料状态、下一次用途以及区分继续使用与回收的方法，迁移到纸张整理：保留能写的空白面，按本次需要取用，用尽后再按班级安排回收。"
+            },
+            "subjects": [
+              "科学",
+              "道德与法治"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "science.compare-weather-using-local-visible-signs",
+              "unlocks": "chinese.tell-a-rain-scene-with-heard-and-seen-details",
+              "reason": "先从记录中挑出雨滴、地面和声音的线索，再把同一次观察说成听众可以想象的情景。",
+              "strength": "helpful"
+            },
+            "subjects": [
+              "科学",
+              "语文"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.compare-everyday-actions-in-two-environments-from-an-information-text",
+              "unlocks": "chinese.trace-why-an-information-text-replaces-a-tried-solution",
+              "reason": "先找到文章交代的环境困难和对应做法，再沿转折和因果词看初次方案留下的问题为什么促成换法。",
+              "strength": "helpful"
+            },
+            "subjects": [
+              "语文",
+              "语文"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.recommend-a-story-using-one-scene-and-a-reason",
+              "unlocks": "chinese.check-a-spoken-recommendation-by-pausing-and-restating",
+              "reason": "先准备一个片段和推荐理由，听者才有两项明确的信息可以分别追问和复述。",
+              "strength": "helpful"
+            },
+            "subjects": [
+              "语文",
+              "语文"
+            ],
+            "cross_subject": false
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "book_scope": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 12,
+        "wrong_grade_exclusions": 132,
+        "new_questions": 17,
+        "unchanged_questions": 7
+      },
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r99-qa-run-20261210-224736-195026\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "unchanged_questions_replayed": 7,
+      "unchanged_audio_replayed": {},
+      "originals_kept": true,
+      "original_chapter_aliases": 17,
+      "compiled_question_types": {
+        "choice": 24
+      },
+      "independent_post_exit_cleanup": {
+        "checked_at": "2026-12-10T22:56:58.104895-08:00",
+        "system_edge_count": 0,
+        "owned_r99_qa_runner_node_service_count": 0,
+        "original_cleanup_system_edge_count": 0,
+        "target_edge_profiles": 0,
+        "owned_edge_profiles": 0
+      },
+      "publisher_section_replays": {},
+      "biology_publication_boundary": {
+        "institutional_collection_closures": 4,
+        "same_original_pdf": 1,
+        "different_formal_pdf_same_institution": 3,
+        "domestic_textbook_closures": 0,
+        "old_html_entries_retained": 3
+      },
+      "chinese2_lower_formal_inventory": {
+        "passed": true,
+        "api": "/api/practice/chinese-primary-pep-grade2-lower",
+        "old_lessons_preserved": 102,
+        "old_page_activities_preserved": 2,
+        "current_page_activities": 6,
+        "three_appendices_unchanged": {
+          "recognition_practice": {
+            "count": 465,
+            "sha256": "f1c79014a32290cc9509479a2e5fd80cf86328161ecfaf43475d470ec430cdcd"
+          },
+          "writing_practice": {
+            "count": 250,
+            "sha256": "e0241cb168c788ce45122165816600382361ce1ac9e2acac6ad589a1785dd346"
+          },
+          "word_practice": {
+            "count": 240,
+            "sha256": "eb3c88395f9442057dd33798bbf89aeebb589498ff812777d751f26b70d0fcd6"
+          }
+        },
+        "all_other_book_fields_unchanged": true,
+        "canonical_sessions": [
+          {
+            "kind": "old_lesson",
+            "section": "阅读11 · 寓言二则",
+            "topic": "chinese.link-a-fables-lesson-to-a-change-in-action-rather-than-just-the-ending",
+            "questions": [
+              "chinese.link-a-fables-lesson-to-a-change-in-action-rather-than-just-the-ending.pep2-lower-basic",
+              "chinese.link-a-fables-lesson-to-a-change-in-action-rather-than-just-the-ending.pep2-lower-transfer"
+            ],
+            "canonical_pair": true,
+            "row_topic_shape": "topics",
+            "declared_topics": [
+              "chinese.link-a-fables-lesson-to-a-change-in-action-rather-than-just-the-ending"
+            ],
+            "question_topics": [
+              "chinese.link-a-fables-lesson-to-a-change-in-action-rather-than-just-the-ending",
+              "chinese.link-a-fables-lesson-to-a-change-in-action-rather-than-just-the-ending"
+            ]
+          },
+          {
+            "kind": "old_lesson",
+            "section": "阅读15 · 雷雨",
+            "topic": "chinese.read-storm-scenes-in-an-before-during-after-table",
+            "questions": [
+              "chinese.read-storm-scenes-in-an-before-during-after-table.pep2-lower-basic",
+              "chinese.read-storm-scenes-in-an-before-during-after-table.pep2-lower-transfer"
+            ],
+            "canonical_pair": true,
+            "row_topic_shape": "topics",
+            "declared_topics": [
+              "chinese.read-storm-scenes-in-an-before-during-after-table"
+            ],
+            "question_topics": [
+              "chinese.read-storm-scenes-in-an-before-during-after-table",
+              "chinese.read-storm-scenes-in-an-before-during-after-table"
+            ]
+          },
+          {
+            "kind": "old_lesson",
+            "section": "阅读17 · 太空生活趣事多",
+            "topic": "chinese.compare-everyday-actions-in-two-environments-from-an-information-text",
+            "questions": [
+              "chinese.compare-everyday-actions-in-two-environments-from-an-information-text.pep2-lower-basic",
+              "chinese.compare-everyday-actions-in-two-environments-from-an-information-text.pep2-lower-transfer"
+            ],
+            "canonical_pair": true,
+            "row_topic_shape": "topics",
+            "declared_topics": [
+              "chinese.compare-everyday-actions-in-two-environments-from-an-information-text"
+            ],
+            "question_topics": [
+              "chinese.compare-everyday-actions-in-two-environments-from-an-information-text",
+              "chinese.compare-everyday-actions-in-two-environments-from-an-information-text"
+            ]
+          },
+          {
+            "kind": "old_lesson",
+            "section": "语文园地八 · 推荐一部动画片",
+            "topic": "chinese.recommend-a-story-using-one-scene-and-a-reason",
+            "questions": [
+              "chinese.recommend-a-story-using-one-scene-and-a-reason.pep2-lower-basic",
+              "chinese.recommend-a-story-using-one-scene-and-a-reason.pep2-lower-transfer"
+            ],
+            "canonical_pair": true,
+            "row_topic_shape": "topics",
+            "declared_topics": [
+              "chinese.recommend-a-story-using-one-scene-and-a-reason"
+            ],
+            "question_topics": [
+              "chinese.recommend-a-story-using-one-scene-and-a-reason",
+              "chinese.recommend-a-story-using-one-scene-and-a-reason"
+            ]
+          },
+          {
+            "kind": "new_page_activity",
+            "section": "阅读11 · 寓言二则 · 第57页 · 比较动作词前添上的意思",
+            "topic": "chinese.hear-what-an-action-modifier-changes-in-a-sentence",
+            "questions": [
+              "chinese.hear-what-an-action-modifier-changes-in-a-sentence.pep2l-page-057-basic",
+              "chinese.hear-what-an-action-modifier-changes-in-a-sentence.pep2l-page-057-transfer"
+            ],
+            "canonical_pair": true,
+            "row_topic_shape": "topic",
+            "declared_topics": [
+              "chinese.hear-what-an-action-modifier-changes-in-a-sentence"
+            ],
+            "question_topics": [
+              "chinese.hear-what-an-action-modifier-changes-in-a-sentence",
+              "chinese.hear-what-an-action-modifier-changes-in-a-sentence"
+            ]
+          },
+          {
+            "kind": "new_page_activity",
+            "section": "阅读15 · 雷雨 · 第73页 · 用所见所闻说出雨中的情景",
+            "topic": "chinese.tell-a-rain-scene-with-heard-and-seen-details",
+            "questions": [
+              "chinese.tell-a-rain-scene-with-heard-and-seen-details.pep2l-page-073-basic",
+              "chinese.tell-a-rain-scene-with-heard-and-seen-details.pep2l-page-073-transfer"
+            ],
+            "canonical_pair": true,
+            "row_topic_shape": "topic",
+            "declared_topics": [
+              "chinese.tell-a-rain-scene-with-heard-and-seen-details"
+            ],
+            "question_topics": [
+              "chinese.tell-a-rain-scene-with-heard-and-seen-details",
+              "chinese.tell-a-rain-scene-with-heard-and-seen-details"
+            ]
+          },
+          {
+            "kind": "new_page_activity",
+            "section": "阅读17 · 太空生活趣事多 · 第78页 · 读懂试过的办法为什么换了",
+            "topic": "chinese.trace-why-an-information-text-replaces-a-tried-solution",
+            "questions": [
+              "chinese.trace-why-an-information-text-replaces-a-tried-solution.pep2l-page-078-basic",
+              "chinese.trace-why-an-information-text-replaces-a-tried-solution.pep2l-page-078-transfer"
+            ],
+            "canonical_pair": true,
+            "row_topic_shape": "topic",
+            "declared_topics": [
+              "chinese.trace-why-an-information-text-replaces-a-tried-solution"
+            ],
+            "question_topics": [
+              "chinese.trace-why-an-information-text-replaces-a-tried-solution",
+              "chinese.trace-why-an-information-text-replaces-a-tried-solution"
+            ]
+          },
+          {
+            "kind": "new_page_activity",
+            "section": "语文园地八 · 推荐一部动画片 · 第111页 · 听漏时请求重说并复述理由",
+            "topic": "chinese.check-a-spoken-recommendation-by-pausing-and-restating",
+            "questions": [
+              "chinese.check-a-spoken-recommendation-by-pausing-and-restating.pep2l-page-111-basic",
+              "chinese.check-a-spoken-recommendation-by-pausing-and-restating.pep2l-page-111-transfer"
+            ],
+            "canonical_pair": true,
+            "row_topic_shape": "topic",
+            "declared_topics": [
+              "chinese.check-a-spoken-recommendation-by-pausing-and-restating"
+            ],
+            "question_topics": [
+              "chinese.check-a-spoken-recommendation-by-pausing-and-restating",
+              "chinese.check-a-spoken-recommendation-by-pausing-and-restating"
+            ]
+          }
+        ],
+        "exact_topic_selectors": [
+          {
+            "section": "阅读11 · 寓言二则",
+            "topic": "chinese.link-a-fables-lesson-to-a-change-in-action-rather-than-just-the-ending",
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/60.jpg"
+          },
+          {
+            "section": "阅读15 · 雷雨",
+            "topic": "chinese.read-storm-scenes-in-an-before-during-after-table",
+            "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/77.jpg"
+          },
+          {
+            "section": "阅读17 · 太空生活趣事多",
+            "topic": "chinese.compare-everyday-actions-in-two-environments-from-an-information-text",
+            "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/82.jpg"
+          },
+          {
+            "section": "语文园地八 · 推荐一部动画片",
+            "topic": "chinese.recommend-a-story-using-one-scene-and-a-reason",
+            "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/116.jpg"
+          },
+          {
+            "section": "阅读11 · 寓言二则 · 第57页 · 比较动作词前添上的意思",
+            "topic": "chinese.hear-what-an-action-modifier-changes-in-a-sentence",
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/62.jpg"
+          },
+          {
+            "section": "阅读15 · 雷雨 · 第73页 · 用所见所闻说出雨中的情景",
+            "topic": "chinese.tell-a-rain-scene-with-heard-and-seen-details",
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/78.jpg"
+          },
+          {
+            "section": "阅读17 · 太空生活趣事多 · 第78页 · 读懂试过的办法为什么换了",
+            "topic": "chinese.trace-why-an-information-text-replaces-a-tried-solution",
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/83.jpg"
+          },
+          {
+            "section": "语文园地八 · 推荐一部动画片 · 第111页 · 听漏时请求重说并复述理由",
+            "topic": "chinese.check-a-spoken-recommendation-by-pausing-and-restating",
+            "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0f93b83e-b3c2-4a5d-8acd-ea460ab962d4.t/zh-CN/1772437265301/transcode/image/116.jpg"
+          }
+        ],
+        "inventory_sha256": "b5cc8bbff08ddc338ef12c9ca8b6a2e21968c998659f0954e5b9ba005e286d03"
+      },
+      "retained_cross_subject_http": {
+        "passed": true,
+        "origin": "retained_baseline_compatibility",
+        "counts_as_new_edge": false,
+        "edge": {
+          "prerequisite": "science.pond-clouding-light-ecosystem-cause-check",
+          "unlocks": "biology.nutrient-enrichment-dissolved-oxygen-chain",
+          "strength": "helpful",
+          "reason": "要分开核对变浑、水下受光和其他同时变化。"
+        },
+        "visible_at_both_endpoints": [
+          true,
+          true
+        ]
+      },
+      "unprinted_pdf_visible_source": [
+        {
+          "printed": null,
+          "file_page": 1,
+          "page_basis": "pdf_file_page",
+          "visible_text": "美国农业部自然资源保护局教学案例 · 高中 · 公开配套资料（课堂应用） · PDF文件第 1 页（原件无印刷页码）。文件第1页记载草地、裸地和混凝土三种覆盖的观察，分别谈径流多少与水的清浊；未给定量测量表或长期追踪。 原件没有印刷页码，使用PDF文件第1页定位。不能把水清浊直接改写为泥沙质量，也不能由一次示范证明持续恢复。本项只读已完成报告，不给出示范的制作或执行步骤。",
+          "reference": "https://www.nrcs.usda.gov/sites/default/files/2022-10/2018_11_R9_Rainfall_Simulator_TX.pdf#page=1"
+        }
+      ],
+      "cross_subject_navigation": {
+        "passed": true,
+        "new_cross_subject_edges": 2,
+        "retained_cross_subject_compatibility": 1,
+        "each_subject_has_bidirectional_browser_navigation": true,
+        "rows": [
+          {
+            "before": "science.pond-clouding-light-ecosystem-cause-check",
+            "after": "biology.nutrient-enrichment-dissolved-oxygen-chain",
+            "reason": "要分开核对变浑、水下受光和其他同时变化。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true,
+            "source_group": "biology/epa-nutrients-grade8",
+            "subject_suite": "biology",
+            "origin": "retained_baseline_compatibility"
+          },
+          {
+            "before": "science.reusable-package-label-evidence",
+            "after": "civics.reuse-what-remains-before-taking-more",
+            "reason": "把科学中检查材料状态、下一次用途以及区分继续使用与回收的方法，迁移到纸张整理：保留能写的空白面，按本次需要取用，用尽后再按班级安排回收。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true,
+            "source_group": "civics/grade2-lower-nature",
+            "subject_suite": "civics",
+            "origin": "new_package"
+          },
+          {
+            "before": "science.compare-weather-using-local-visible-signs",
+            "after": "chinese.tell-a-rain-scene-with-heard-and-seen-details",
+            "reason": "先从记录中挑出雨滴、地面和声音的线索，再把同一次观察说成听众可以想象的情景。",
+            "relation": "有帮助的先修",
+            "backward": true,
+            "forward": true,
+            "source_group": "chinese/pep2-lower-reading-and-speaking",
+            "subject_suite": "chinese",
+            "origin": "new_package"
+          }
+        ]
+      },
+      "harness_recovery_http_tail_only": {
+        "retained_edge_cases": 41,
+        "retained_edge_graded_answers": 82,
+        "additional_edge_launches": 0,
+        "release_sha256": "7cf3b5affd7604ff15f6519c31908ef83dcd21eed8ed08660c7c7b836708ea1e",
+        "http_tail_requests": 438,
+        "initial_failure_sha256": "ff80e108bf7afdf48b662d9899a9cfddee22c98a0ed408e8d1b9592ebd87369c",
+        "retained_edge_sha256": "52c3b0f856b0d8732d0b2f37c45de1e01ee6b6fa10cf87fc7248ed073ae772f9"
+      },
+      "four_chinese_formal_lesson_content_mappings": 4
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/biology-conservation-monitoring-page-practice.md",
+      "content/textbooks/chinese-primary-pep-grade2-lower.md",
+      "content/textbooks/civics-grade2.md"
+    ],
+    "scope": "二下语文读写与口语、二下道法珍惜资源、高中生物生态资料阅读。"
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,489 个知识点，8,487 个已有同页基础和迁移题。九科按版本册次仍有 468 处待配，其他八科另有 962 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,495 个知识点，8,493 个已有同页基础和迁移题。九科按版本册次仍有 464 处待配，其他八科另有 962 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
