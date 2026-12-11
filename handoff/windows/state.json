@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "english_communication_geographic_sources_and_plant_differentiation",
+  "latest_verified_batch": "statistics_metals_and_historical_citation_practice",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -58500,8 +58500,647 @@
     ],
     "scope": "英语交际与应用阅读、地理原始资料和植物细胞分化。"
   },
+  "statistics_metals_and_historical_citation_practice": {
+    "baseline_commit": "21cf1df824a719a2c0196472c06a992bac325ae1",
+    "previous": {
+      "topics": 24515,
+      "questions": 133133,
+      "diagnostic_questions": 133117,
+      "diagnostic_topics": 24451,
+      "links": 34581,
+      "cross_subject_links": 5416,
+      "paired_diagnostic_topics": 23487,
+      "unpaired_diagnostic_topics": 964
+    },
+    "current": {
+      "topics": 24520,
+      "questions": 133145,
+      "diagnostic_questions": 133129,
+      "diagnostic_topics": 24456,
+      "links": 34589,
+      "cross_subject_links": 5418,
+      "paired_diagnostic_topics": 23492,
+      "unpaired_diagnostic_topics": 964
+    },
+    "delta": {
+      "topics": 5,
+      "questions": 12,
+      "diagnostic_questions": 12,
+      "diagnostic_topics": 5,
+      "links": 8,
+      "cross_subject_links": 2,
+      "paired_diagnostic_topics": 5,
+      "unpaired_diagnostic_topics": 0
+    },
+    "book_gaps_closed_by_subject": {
+      "数学": 0,
+      "化学": 0,
+      "历史": 1
+    },
+    "declared_question_text_corrections": [],
+    "verified_utc": "2026-12-11T05:39:09.077712+00:00",
+    "subjects": {
+      "math": {
+        "activities": 3,
+        "new_topics": 2,
+        "new_questions": 6,
+        "reused_questions": 0,
+        "new_links": 4,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "pep8l-statistics-updates": 3
+        }
+      },
+      "chemistry": {
+        "activities": 3,
+        "new_topics": 3,
+        "new_questions": 6,
+        "reused_questions": 0,
+        "new_links": 3,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "pep9-lower-metal-materials": 3
+        }
+      },
+      "history": {
+        "activities": 2,
+        "new_topics": 0,
+        "new_questions": 0,
+        "reused_questions": 4,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 1,
+        "source_groups": {
+          "concordia-guide": 2
+        }
+      }
+    },
+    "independent_activities": 8,
+    "previously_existing_activities_reexposed": 0,
+    "practice_question_ids": 16,
+    "distinct_source_pages": 7,
+    "source_files": 6,
+    "original_book_coverage": [
+      {
+        "subject": "数学",
+        "edition": "人教版（2022课标）",
+        "volume": "八年级下册",
+        "registered_topics": 305,
+        "observation_only": 0,
+        "with_page_reference": 305,
+        "with_page_anchored_practice": 305,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "化学",
+        "edition": "人教版（2022课标）",
+        "volume": "九年级下册",
+        "registered_topics": 76,
+        "observation_only": 0,
+        "with_page_reference": 76,
+        "with_page_anchored_practice": 76,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "历史",
+        "edition": "康科迪亚大学历史系（选修写作读物）",
+        "volume": "历史写作指南",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      }
+    ],
+    "priority_nine": {
+      "topics": 8486,
+      "paired": 8484,
+      "diagnostic_questions": 98918
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1504,
+      "diagnostic_questions": 7143
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 494,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 264,
+        "unpaired_topic_volume_placements": 469
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 230,
+        "unpaired_topic_volume_placements": 1534
+      }
+    },
+    "official_html_sections": 0,
+    "strict_paged_activities": 8,
+    "sources": {
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/182.jpg": {
+        "sha256": "b80b5dfa6cc0b8ab8a1e8e869bd44a0f904b20306dd9534b099f89dbdd648af4",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/182.jpg",
+        "sampled_bytes": 709228,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/197.jpg": {
+        "sha256": "2c281d6fdaa49d8fd2687599e338af6730022795a3a7020297559cd2355835fd",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/197.jpg",
+        "sampled_bytes": 717564,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/8.jpg": {
+        "sha256": "47c6d121a10e30ed29f0b190ec759a8f79b84959684c62d75c4b0237d11da00a",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/8.jpg",
+        "sampled_bytes": 480325,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/26.jpg": {
+        "sha256": "c9cfda0ec079896c6ce001dce7b9af67dfd77d715d21052e3cfb85edc7b93ca9",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/26.jpg",
+        "sampled_bytes": 714450,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/33.jpg": {
+        "sha256": "dda05a0ebd892112a7b1e0e5d2d422dddc7a2735157817945229552dd6ee56b2",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/33.jpg",
+        "sampled_bytes": 937476,
+        "matched_ranges": 1
+      },
+      "https://www.concordia.ca/content/dam/artsci/history/docs/History-Writing-Guide.pdf": {
+        "sha256": "83f64f85e55cb18d84c36e501e25852826306cf3fe4788df7f660b90d5ad4a83",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://www.concordia.ca/content/dam/artsci/history/docs/History-Writing-Guide.pdf",
+        "sampled_bytes": 241347,
+        "matched_ranges": 1
+      }
+    },
+    "verification": {
+      "release_sha256": "d62eafbd76633e65188ed46b3fbf410af420c69bd14b025297c46f6c28c0ce04",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 148,
+        "interrupted": 8,
+        "edges": 8,
+        "activities": 8,
+        "correct_grades": 32,
+        "incorrect_grades_with_feedback": 16,
+        "completed_corrected_retries": 8,
+        "resumed_after_restart": 8,
+        "browser_graded": 16,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 8,
+        "browser_history_resumed": 8,
+        "separate_platform_and_direct_url": 8,
+        "sole_direct_url": 0
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 53,
+        "completed_two_answer_sessions": 116,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 29,
+        "distinct_question_pairs": 21,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 216,
+        "interrupted": 12,
+        "edges": 0,
+        "activities": 12,
+        "correct_grades": 48,
+        "incorrect_grades_with_feedback": 24,
+        "completed_corrected_retries": 12,
+        "resumed_after_restart": 12,
+        "browser_graded": 24,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 12,
+        "browser_history_resumed": 12,
+        "separate_platform_and_direct_url": 11,
+        "sole_direct_url": 1
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 6,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "化学",
+          "grade": 9,
+          "volumes": 2
+        },
+        {
+          "subject": "历史",
+          "grade": 12,
+          "volumes": 33
+        },
+        {
+          "subject": "数学",
+          "grade": 8,
+          "volumes": 2
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 7,
+      "official_web_sections_verified": 0,
+      "relation_scope": {
+        "topics": 24520,
+        "links": 34589,
+        "same": 29171,
+        "cross": 5418,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1143,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4957,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 528,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 947,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 592,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 799,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1535,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1031,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 283,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "math.calculate-a-sum-of-squared-deviations-from-the-correct-center",
+              "unlocks": "math.update-centered-sum-of-squares-after-appending-one-observation",
+              "strength": "required",
+              "reason": "先会围绕一组数据自己的均值计算平方差和，才能比较新增一条记录前后的两个中心与平方和。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.interpret-signed-deviations-and-their-zero-sum",
+              "unlocks": "math.update-centered-sum-of-squares-after-appending-one-observation",
+              "strength": "helpful",
+              "reason": "原数据相对原均值的离差和为零，可解释加入原均值时新项离差为零、原平方和不变。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.remove-one-high-and-one-low-score-without-dropping-all-ties",
+              "unlocks": "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end",
+              "strength": "required",
+              "reason": "先按规则各删除一次最高分和最低分，才能确定新方差所使用的记录集合与条数。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.calculate-a-sum-of-squared-deviations-from-the-correct-center",
+              "unlocks": "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end",
+              "strength": "required",
+              "reason": "方差必须以剩余记录的新平均数为中心求平方和，再除以剩余条数。"
+            },
+            "subjects": [
+              "数学",
+              "数学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "chemistry.metal-conductivity-purposes",
+              "unlocks": "chemistry.keep-observed-metal-properties-and-reference-ratios-separate",
+              "strength": "helpful",
+              "reason": "了解导电性与用途，再按性质表中的共同参照比较导电性，结合密度判断取舍。"
+            },
+            "subjects": [
+              "化学",
+              "化学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.china-mineral-reserves-production-and-transport-chain",
+              "unlocks": "chemistry.compare-mineral-resource-options-with-stock-flow-and-recovery-records",
+              "strength": "helpful",
+              "reason": "先用地理区分资源存量和期间产量，再核对进入新用途的可用金属量。"
+            },
+            "subjects": [
+              "地理",
+              "化学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "chemistry.distinguish-waste-prevention-direct-reuse-and-material-recovery",
+              "unlocks": "chemistry.evaluate-metal-recovery-with-stream-purity-yield-and-contamination",
+              "strength": "helpful",
+              "reason": "先辨认材料确实进入哪一段回收，再用同一范围的质量记录区分回收率和纯度。"
+            },
+            "subjects": [
+              "化学",
+              "化学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "chinese.set-a-research-conclusion-beside-a-competing-explanation",
+              "unlocks": "history.historical-paper-footnotes-and-adverse-evidence-revision",
+              "strength": "helpful",
+              "reason": "先用反例和证据不足处限定语文研究报告的结论，再迁移到历史论文：保留同范围的矛盾记载，核验来源后收窄“全镇”或“整个地区”的断言，并在正文交代例外。"
+            },
+            "subjects": [
+              "语文",
+              "历史"
+            ],
+            "cross_subject": true
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "book_scope": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 8,
+        "wrong_grade_exclusions": 88,
+        "new_questions": 12,
+        "unchanged_questions": 4
+      },
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r97-qa-run-20261210-213709-708319\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "unchanged_questions_replayed": 4,
+      "unchanged_audio_replayed": {},
+      "originals_kept": true,
+      "original_chapter_aliases": 8,
+      "compiled_question_types": {
+        "choice": 15,
+        "number": 1
+      },
+      "independent_post_exit_cleanup": {
+        "checked_at": "2026-12-10T21:40:00.935201-08:00",
+        "system_edge_count": 0,
+        "owned_r97_qa_runner_node_service_count": 0,
+        "original_cleanup_system_edge_count": 0,
+        "target_edge_profiles": 0,
+        "owned_edge_profiles": 0
+      },
+      "publisher_section_replays": {},
+      "publisher_document_binding": {
+        "pdf_year": 2023,
+        "pdf_sha256": "83f64f85e55cb18d84c36e501e25852826306cf3fe4788df7f660b90d5ad4a83",
+        "pdf_url": "https://www.concordia.ca/content/dam/artsci/history/docs/History-Writing-Guide.pdf",
+        "registered_html_url": "https://www.concordia.ca/artsci/history/student-life/undergraduate-advising/writing-guide.html",
+        "limits": "The PDF is the institution-hosted 2023 publication; relevant wording matches the current official web guide. The whole web page is not claimed byte-identical to the PDF."
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/chemistry-junior-pep-nine-lower.md",
+      "content/textbooks/history-historical-methods-in-original-texts.md",
+      "content/textbooks/math-junior-pep-eight-lower.md"
+    ],
+    "scope": "八下数学统计、九下金属材料和历史写作指南。"
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,481 个知识点，8,479 个已有同页基础和迁移题。九科按版本册次仍有 470 处待配，其他八科另有 962 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,486 个知识点，8,484 个已有同页基础和迁移题。九科按版本册次仍有 469 处待配，其他八科另有 962 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

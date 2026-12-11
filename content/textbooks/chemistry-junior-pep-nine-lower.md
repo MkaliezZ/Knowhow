@@ -1,6 +1,6 @@
 # 人教版九年级下册化学逐页选练
 
-本册登记的 70 个知识点均有本册原页题组。按题号去重，72 组基础题与迁移题分布在 54 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 76 个知识点均有本册原页题组。按题号去重，78 组基础题与迁移题分布在 58 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。
 
@@ -8,6 +8,7 @@
 
 | 印刷页 | 知识点 | 练习内容 |
 | --- | --- | --- |
+| [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/8.jpg) | 把金属物性表中的相对数与有单位的实测值分开读 | 表8-1把导电性按同一条件下银为100表示。其余行另列密度、熔点以及相对于金刚石的硬度，比较基准和物理量各不相同。 |
 | [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/9.jpg) | 从材料性质解释导线内外层选材 | 结合本页的导电性、电线，把导电性和绝缘需求分别对应到不同材料。 |
 | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/10.jpg) | 按使用要求比较纯金属和合金的实测性能 | 结合本页的合金、硬度，用给定的质量、强度、导电和耐蚀资料选择金属材料，解释合金性质随组成和加工条件而变。 |
 | [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/11.jpg) | 按用途选择材料，并用两项可检验的性质说明取舍 | 结合本页的合金、用途，从用途提出两个性质要求，用给定资料选材并指出需再测的性能。 |
@@ -24,6 +25,7 @@
 
 | 印刷页 | 知识点 | 练习内容 |
 | --- | --- | --- |
+| [第 21 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/26.jpg) | 用储量、年产量和实际回收量分别解释金属资源保护 | 讨论任务分开查询稀土储量与生产量，正文还提出回收、合理开采及材料替代。 |
 | [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/22.jpg) | 沿铁元素去向解释炼铁中矿石质量和铁产量的区别 | 结合本页的铁矿石，由含铁物的组成和工艺记录估算理论铁量，说明氧和其他组分不计入产出的纯铁质量。 |
 | [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/25.jpg) | 从成对锈蚀记录识别水、氧及环境因素的作用 | 结合本页的生锈、水，用两组恰当的对照分别判断水和氧是否参与常见铁锈蚀，并区分促进作用和必要条件。 |
 | [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/25.jpg) | 解释防锈涂层隔绝了什么 | 结合本页的防锈、空气，结合水、氧气与表面保护比较铁材料的储存条件。 |
@@ -38,6 +40,7 @@
 
 | 印刷页 | 知识点 | 练习内容 |
 | --- | --- | --- |
+| [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/33.jpg) | 沿校园物品的去向区分源头减废、直接再用和材料回收 | 任务三分别列源头减量、直接/间接利用与绘制回收流程，要求按环境、社会、经济等角度交流。 |
 | [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/33.jpg) | 由物质流向、纯度和回收率评价校园回收方案 | 结合本页的回收、金属，把目标材料的回收量与混入物区分，按同一收集边界解释纯度和回收率的取舍。 |
 
 ## 课题1 溶液及其应用

@@ -12488,7 +12488,9 @@
         "math.compare-variance-across-unequal-counts-by-normalizing-squared-deviations",
         "math.compare-variation-around-the-mean-with-squared-error-around-a-target",
         "math.interpret-signed-deviations-and-their-zero-sum",
-        "math.pool-subgroup-variances-with-matched-counts-and-centers"
+        "math.pool-subgroup-variances-with-matched-counts-and-centers",
+        "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end",
+        "math.update-centered-sum-of-squares-after-appending-one-observation"
       ],
       "questions": [
         "math.calculate-a-sum-of-squared-deviations-from-the-correct-center.q1",
@@ -12515,7 +12517,13 @@
         "math.pool-subgroup-variances-with-matched-counts-and-centers.q1",
         "math.pool-subgroup-variances-with-matched-counts-and-centers.q4",
         "math.compare-variance-across-unequal-counts-by-normalizing-squared-deviations.pep8l-statistics-p190-basic",
-        "math.compare-variance-across-unequal-counts-by-normalizing-squared-deviations.pep8l-statistics-p190-transfer"
+        "math.compare-variance-across-unequal-counts-by-normalizing-squared-deviations.pep8l-statistics-p190-transfer",
+        "math.update-centered-sum-of-squares-after-appending-one-observation.r97-pep8l-p175-append-basic",
+        "math.update-centered-sum-of-squares-after-appending-one-observation.r97-pep8l-p175-append-transfer",
+        "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end.r97-pep8l-p175-trim-basic",
+        "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end.r97-pep8l-p175-trim-transfer",
+        "math.interpret-signed-deviations-and-their-zero-sum.r97-pep8l-p190-counterexample-basic",
+        "math.interpret-signed-deviations-and-their-zero-sum.r97-pep8l-p190-counterexample-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",

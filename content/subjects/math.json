@@ -45863,6 +45863,36 @@
             "math.interpret-signed-deviations-and-their-zero-sum.pep7u-p006-basic",
             "math.interpret-signed-deviations-and-their-zero-sum.pep7u-p006-transfer"
           ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二十四章 数据的分析",
+          "chapter": "复习题24 · 复习巩固第1题（3） · 第190页 · 用实际条数反驳均值两侧必各占一半",
+          "location": "国家教材委员会审核通过2024，同册印刷第190页（文件第197页）。本页复习题24第1题（3）要求判断大于和小于均值的数据是否各占50%，不成立时举反例。本活动复用离差和为零的已有知识点，将数值抵消与条数相等区分。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/197.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.interpret-signed-deviations-and-their-zero-sum.r97-pep8l-p190-counterexample-basic",
+            "math.interpret-signed-deviations-and-their-zero-sum.r97-pep8l-p190-counterexample-transfer"
+          ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二十四章 数据的分析",
+          "chapter": "复习题24 · 复习巩固第1题（3）",
+          "location": "国家教材委员会审核通过2024，同册印刷第190页（文件第197页）。本页复习题24第1题（3）要求判断大于和小于均值的数据是否各占50%，不成立时举反例。本活动复用离差和为零的已有知识点，将数值抵消与条数相等区分。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/197.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.interpret-signed-deviations-and-their-zero-sum.r97-pep8l-p190-counterexample-basic",
+            "math.interpret-signed-deviations-and-their-zero-sum.r97-pep8l-p190-counterexample-transfer"
+          ]
         }
       ]
     },
@@ -122897,6 +122927,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.update-centered-sum-of-squares-after-appending-one-observation",
+      "title": "添加一个数据后重新定中心，比较离差平方和",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第二十四章 数据的分析",
+      "section": "添加数据与离差平方和",
+      "source": "moe-math-2025",
+      "goal": "添加一条记录后先重算平均数，再比较离差平方和；辨认新增值等于原均值时平方和不变。",
+      "explanation": "新增记录会改变记录数，有时也改变中心。应围绕各自的均值计算添加前后的离差平方和，不能只给旧平方和加一项。加入原均值时中心不动，新项离差为零；加入其他值时，重算后的平方和增加。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二十四章 数据的分析",
+          "chapter": "习题24.2 · 拓广探索第5题 · 第175页 · 添加一条记录后重新比较离差平方和",
+          "location": "国家教材委员会审核通过2024，同册印刷第175页（文件第182页）。本页第5题明确先计算一组数据的离差平方和，再添加一个数据并比较，追问何时平方和不会变大。原创题保留重新求中心及新增值等于原均值的关键判断。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/182.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.update-centered-sum-of-squares-after-appending-one-observation.r97-pep8l-p175-append-basic",
+            "math.update-centered-sum-of-squares-after-appending-one-observation.r97-pep8l-p175-append-transfer"
+          ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二十四章 数据的分析",
+          "chapter": "习题24.2 · 拓广探索第5题",
+          "location": "国家教材委员会审核通过2024，同册印刷第175页（文件第182页）。本页第5题明确先计算一组数据的离差平方和，再添加一个数据并比较，追问何时平方和不会变大。原创题保留重新求中心及新增值等于原均值的关键判断。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/182.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.update-centered-sum-of-squares-after-appending-one-observation.r97-pep8l-p175-append-basic",
+            "math.update-centered-sum-of-squares-after-appending-one-observation.r97-pep8l-p175-append-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end",
+      "title": "去一高一低后按剩余记录重算均值和方差",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第二十四章 数据的分析",
+      "section": "修剪评分后的离散程度",
+      "source": "moe-math-2025",
+      "goal": "各删除一次最大值和最小值后，用剩余条数和新的平均数重算方差，解释评分处理前后所比较的记录集合。",
+      "explanation": "去掉两端评分后，剩余数据的均值未必与原均值相同。先按规定保留记录，再求其均值，以新均值为中心算平方差，并除以剩余记录数。本活动只检查纸面统计，不能据此证明评分制度必然公平。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二十四章 数据的分析",
+          "chapter": "习题24.2 · 综合运用第4题 · 第175页 · 去一高一低后重算中心与方差",
+          "location": "国家教材委员会审核通过2024，同册印刷第175页（文件第182页）。本页第4题要求在各去一个最高分和最低分的前后分别计算均值与方差。原创评分改为0—20分的课堂展示，考剩余记录的新中心和分母，不作真实比赛或制度公平评价。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/182.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end.r97-pep8l-p175-trim-basic",
+            "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end.r97-pep8l-p175-trim-transfer"
+          ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二十四章 数据的分析",
+          "chapter": "习题24.2 · 综合运用第4题",
+          "location": "国家教材委员会审核通过2024，同册印刷第175页（文件第182页）。本页第4题要求在各去一个最高分和最低分的前后分别计算均值与方差。原创评分改为0—20分的课堂展示，考剩余记录的新中心和分母，不作真实比赛或制度公平评价。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/182.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end.r97-pep8l-p175-trim-basic",
+            "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end.r97-pep8l-p175-trim-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -155737,6 +155857,30 @@
       "unlocks": "math.compute-a-triangular-tent-cover-from-sloping-width-and-selected-faces",
       "strength": "required",
       "reason": "明确端面底与垂直高后求每个三角端面面积，再按敞开或封闭条件决定计入几个。"
+    },
+    {
+      "prerequisite": "math.calculate-a-sum-of-squared-deviations-from-the-correct-center",
+      "unlocks": "math.update-centered-sum-of-squares-after-appending-one-observation",
+      "strength": "required",
+      "reason": "先会围绕一组数据自己的均值计算平方差和，才能比较新增一条记录前后的两个中心与平方和。"
+    },
+    {
+      "prerequisite": "math.interpret-signed-deviations-and-their-zero-sum",
+      "unlocks": "math.update-centered-sum-of-squares-after-appending-one-observation",
+      "strength": "helpful",
+      "reason": "原数据相对原均值的离差和为零，可解释加入原均值时新项离差为零、原平方和不变。"
+    },
+    {
+      "prerequisite": "math.remove-one-high-and-one-low-score-without-dropping-all-ties",
+      "unlocks": "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end",
+      "strength": "required",
+      "reason": "先按规则各删除一次最高分和最低分，才能确定新方差所使用的记录集合与条数。"
+    },
+    {
+      "prerequisite": "math.calculate-a-sum-of-squared-deviations-from-the-correct-center",
+      "unlocks": "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end",
+      "strength": "required",
+      "reason": "方差必须以剩余记录的新平均数为中心求平方和，再除以剩余条数。"
     }
   ],
   "questions": [
@@ -471575,6 +471719,93 @@
       "correct": 1,
       "hint": "先算外框三边的平方，BC应是BD与DC之和。",
       "feedback": "两块小三角形的直角在D，不是在A。AB²＝6²＋8²＝100，AC²＝6²＋5²＝61，BC²＝(8＋5)²＝169；100＋61≠169，故∠A不是直角。"
+    },
+    {
+      "id": "math.update-centered-sum-of-squares-after-appending-one-observation.r97-pep8l-p175-append-basic",
+      "topic": "math.update-centered-sum-of-squares-after-appending-one-observation",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "原记录是2、4、6，平均数为4，离差平方和为8。现在只添加一条记录，并按新记录重新求平均数和离差平方和。添加哪个数会使离差平方和仍为8？",
+      "options": [
+        "2",
+        "4",
+        "8"
+      ],
+      "correct": 1,
+      "hint": "加入原来的平均数，会不会改变中心？新记录本身的离差又是多少？",
+      "feedback": "添加4后，四条记录的平均数仍为4，平方和为(2−4)²＋0²＋(6−4)²＋0²＝8。添加其他数时必须先重算中心，不能只沿用旧均值。"
+    },
+    {
+      "id": "math.update-centered-sum-of-squares-after-appending-one-observation.r97-pep8l-p175-append-transfer",
+      "topic": "math.update-centered-sum-of-squares-after-appending-one-observation",
+      "type": "number",
+      "transfer": true,
+      "prompt": "某组记录原为2、4、6。随后添加记录8，得到2、4、6、8。围绕新平均数计算，这四条记录的离差平方和是多少？",
+      "value": 20,
+      "unit": "",
+      "tolerance": 1e-06,
+      "hint": "先求四个数的新平均数，再逐项平方后相加。",
+      "feedback": "新平均数为5，离差为−3、−1、1、3，平方和是9＋1＋1＋9＝20。若继续用旧均值4，会误算成24。"
+    },
+    {
+      "id": "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end.r97-pep8l-p175-trim-basic",
+      "topic": "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "课堂展示采用0—20分的评分。五个评分为1、3、5、7、14，原平均数为6。各去掉一个最高分和最低分后，按教材“平方差总和除以记录数”的定义，剩余评分的平均数和方差是哪组？",
+      "options": [
+        "平均数6，方差11/3",
+        "平均数5，方差8/5",
+        "平均数5，方差8/3"
+      ],
+      "correct": 2,
+      "hint": "先写剩余的三条评分，再用这三条评分自己的均值作中心。",
+      "feedback": "剩余3、5、7的均值为5，平方差总和为4＋0＋4＝8，方差为8/3。原来的均值6和条数5都不能直接沿用。"
+    },
+    {
+      "id": "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end.r97-pep8l-p175-trim-transfer",
+      "topic": "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "另一组0—20分评分为1、2、4、6、17。各去掉一个最高分和最低分后，记录员保留2、4、6，正确算出新均值4及平方差总和8，却把方差写成8/5。应怎样订正？",
+      "options": [
+        "改为8/3，因为方差的分母是剩余记录数3",
+        "改为8/2，因为去掉了两条评分",
+        "仍记8/5，因为最初共有五名评分者"
+      ],
+      "correct": 0,
+      "hint": "这里要描述哪一组评分的离散程度？分母应和平方差所用的记录集合相同。",
+      "feedback": "本题计算的是剩余三条评分的方差，故为8/3。最初五人的条数不是这组三条记录的分母，删去的条数2也不是分母。"
+    },
+    {
+      "id": "math.interpret-signed-deviations-and-their-zero-sum.r97-pep8l-p190-counterexample-basic",
+      "topic": "math.interpret-signed-deviations-and-their-zero-sum",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "有人说“一组数据中，大于平均数和小于平均数的数据各占一半”。用3、3、12这组数据检查，哪份反例记录正确？",
+      "options": [
+        "平均数6；两条小于6、一条大于6，所以该说法不总成立",
+        "平均数6；离差和为0，所以大于和小于6的条数相同",
+        "平均数3；两条等于均值，所以该说法对所有数据成立"
+      ],
+      "correct": 0,
+      "hint": "先算均值，再逐条数；离差相加为零说的是数值抵消，不是两侧条数相同。",
+      "feedback": "均值为6，低于均值的有两条，高于均值的有一条。离差−3、−3、6的和为0，但两侧条数不等，一个满足题设的反例即可否定“总各占一半”。"
+    },
+    {
+      "id": "math.interpret-signed-deviations-and-their-zero-sum.r97-pep8l-p190-counterexample-transfer",
+      "topic": "math.interpret-signed-deviations-and-their-zero-sum",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "四次借阅数量记录为0、0、0、8。小组算出平均数2，并说“正负离差互相抵消，因此超过平均数的记录必有两条”。哪项核对正确？",
+      "options": [
+        "正确；离差和为0就保证正负离差各有两条",
+        "不正确；只有一条超过2，其离差6与另外三条的离差−2、−2、−2相抵消",
+        "不正确；记录中的三个0应全部删去后再谈平均数"
+      ],
+      "correct": 1,
+      "hint": "0也是有效的借阅数量。按四条原记录分别判断与2的大小关系。",
+      "feedback": "四条记录都有效，只有8大于2。离差总和为6−2−2−2＝0，表示偏离的量抵消，不表示超过均值的记录占50%。"
     }
   ]
 }
