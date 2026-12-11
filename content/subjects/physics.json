@@ -34375,6 +34375,81 @@
             "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.elective-3-3-5-basic",
             "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.q3"
           ]
+        },
+        {
+          "name": "哈勃项目研究论文（高中选修拓展资料）",
+          "volume": "Riess 等 · 2019 年大麦哲伦云造父变星研究",
+          "grade": 12,
+          "band": "高中",
+          "unit": "膨胀率测量与几何校准",
+          "chapter": "5.3 Present Status · 第17页 · 近邻距离梯和早期宇宙推断",
+          "location": "第17页 · 对照观测、模型和共同标尺",
+          "reference": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2019/04/STScI-01EVSQTYM6WDN2SSWQ1VFS865S.pdf#page=17",
+          "reader": "https://science.nasa.gov/missions/hubble/mystery-of-the-universes-expansion-rate-widens-with-new-hubble-data/",
+          "diagnostic_questions": [
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.q1",
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.q3"
+          ]
+        },
+        {
+          "name": "哈勃项目研究论文（高中选修拓展资料）",
+          "volume": "Riess 等 · 2019 年大麦哲伦云造父变星研究",
+          "grade": 12,
+          "band": "高中",
+          "unit": "膨胀率测量与几何校准",
+          "chapter": "5.3 Present Status",
+          "location": "第17页 · 对照观测、模型和共同标尺",
+          "reference": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2019/04/STScI-01EVSQTYM6WDN2SSWQ1VFS865S.pdf#page=17",
+          "reader": "https://science.nasa.gov/missions/hubble/mystery-of-the-universes-expansion-rate-widens-with-new-hubble-data/",
+          "diagnostic_questions": [
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.q1",
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.q3"
+          ]
+        },
+        {
+          "name": "哈勃项目研究论文（高中选修拓展资料）",
+          "volume": "Riess 等 · 2019 年大麦哲伦云造父变星研究",
+          "grade": 12,
+          "band": "高中",
+          "unit": "膨胀率测量与几何校准",
+          "chapter": "5.3 Present Status · 第17页 · 逐项排除距离标尺",
+          "location": "第17页 · 解读几何标尺稳健性和共同输入",
+          "reference": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2019/04/STScI-01EVSQTYM6WDN2SSWQ1VFS865S.pdf#page=17",
+          "reader": "https://science.nasa.gov/missions/hubble/mystery-of-the-universes-expansion-rate-widens-with-new-hubble-data/",
+          "diagnostic_questions": [
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.riess-2019-p17-anchor-replay",
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.riess-2019-p17-linked-assumptions"
+          ]
+        },
+        {
+          "name": "NASA 天文学（高中选修拓展资料）",
+          "volume": "Hubble Science",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Hubble Constant and Tension",
+          "chapter": "宇宙学观测 · 官网正文 · 距离梯说明图与下方微波背景比较段",
+          "location": "官网正文 · 对照天体测距链与背景图样",
+          "reference": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/",
+          "reader": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/",
+          "diagnostic_questions": [
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.nasa-hubble-distance-ladder-chain",
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.nasa-hubble-distinct-evidence-paths"
+          ]
+        },
+        {
+          "name": "NASA 天文学（高中选修拓展资料）",
+          "volume": "Hubble Science",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Hubble Constant and Tension",
+          "chapter": "宇宙学观测",
+          "location": "官网正文 · 对照天体测距链与背景图样",
+          "reference": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/",
+          "reader": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/",
+          "diagnostic_questions": [
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.nasa-hubble-distance-ladder-chain",
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.nasa-hubble-distinct-evidence-paths"
+          ]
         }
       ]
     },
@@ -46353,6 +46428,12 @@
       "unlocks": "physics.distinguish-tested-unification-from-an-open-unified-theory-by-new-predictions",
       "strength": "helpful",
       "reason": "数学中用未参与拟合的数据检验模型；在电弱理论史料中，也先找观测前已经明确的预言，再与后来的独立观测比较。"
+    },
+    {
+      "prerequisite": "physics.infer-expansion-from-matching-spectral-lines-while-keeping-distinct-lines-of-evidence",
+      "unlocks": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+      "strength": "helpful",
+      "reason": "用谱线读出红移，能帮助识别距离梯一侧的观测量，再与微波背景模型推断对照。"
     }
   ],
   "questions": [
@@ -94705,6 +94786,66 @@
       "correct": 1,
       "hint": "图中的横坐标记录返回时间，峰高记录回波强度。两次有哪些相同？",
       "feedback": "起点和声速相同，返回时刻相同支持距离相同。峰高差只说明接收到的回波强弱有差别。"
+    },
+    {
+      "id": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.riess-2019-p17-anchor-replay",
+      "topic": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+      "type": "choice",
+      "prompt": "研究在组合三类几何标尺后，依次去掉其中一类重算膨胀率，估计的变化小于 0.7%。这一检查直接比较什么？",
+      "options": [
+        "每次保留和删去的标尺对同一估计的影响",
+        "不同宇宙时代之间经过的时间",
+        "天体发出的光和仪器刻度之间的距离"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "hint": "保持其余分析流程，改变的是哪一项输入？",
+      "feedback": "逐次删去一种标尺并重算，可以检查结果有多依赖某一类几何标尺。"
+    },
+    {
+      "id": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.riess-2019-p17-linked-assumptions",
+      "topic": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+      "type": "choice",
+      "prompt": "如果两组早期宇宙估计采用同一个早期宇宙尺度，即使观测资料不同，仍可能共享误差。要检验该尺度对结果的影响，应补充哪项比较？",
+      "options": [
+        "按发表日期将两组数字交换顺序",
+        "重列两组推断用到的共同尺度，并比较一条有独立标定的估计路径",
+        "只报告两组中心值的平均数"
+      ],
+      "correct": 1,
+      "transfer": true,
+      "hint": "检查两条估计链有什么共同输入。",
+      "feedback": "共同尺度的误差可能同时进入两项估计。把共同输入写明，并对照独立标定，有助于判断重复结果带来的新证据。"
+    },
+    {
+      "id": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.nasa-hubble-distance-ladder-chain",
+      "topic": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+      "type": "choice",
+      "prompt": "NASA 的距离梯图说明用近处天体的距离来校准造父变星，再借它们连接超新星。哪一项同时把天体、观测和用途配对正确？",
+      "options": [
+        "微波背景图样给造父变星逐颗测距",
+        "先看纸面星图面积，直接得到遥远星系的距离",
+        "造父变星提供中间的距离标尺，超新星把测距延伸到更远的星系"
+      ],
+      "correct": 2,
+      "transfer": false,
+      "hint": "按图中几级标尺先后排列。能测得更远的对象是哪一种？",
+      "feedback": "近端的校准传到造父变星，再传到在更远处仍能观测的超新星。"
+    },
+    {
+      "id": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.nasa-hubble-distinct-evidence-paths",
+      "topic": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+      "type": "choice",
+      "prompt": "同学把 NASA 页面中的距离梯与微波背景估计写成一句话。哪种写法最能帮助读者检查数据差异从哪里来？",
+      "options": [
+        "逐项列出看到的量、估计距离或膨胀率的环节和使用的模型，然后在同一单位下对照结果",
+        "只写两个数来自同一个望远镜",
+        "只列星系照片数量，省去两种估计的依据"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "hint": "网页介绍了两个来源。若要让别人重查比较，表中需要保存哪些信息？",
+      "feedback": "保留观测量、校准和模型，才能追溯两类数据如何形成同一参数的估计。"
     }
   ]
 }

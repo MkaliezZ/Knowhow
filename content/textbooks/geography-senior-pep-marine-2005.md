@@ -85,3 +85,20 @@
 第 82–83 页用于辨认基线与海域分层。讨论内水、毗连区、专属经济区和大陆架时，可分别查公约第 8、33、56、77、78 条。 [联合国《海洋法公约》原文目录](https://www.un.org/depts/los/convention_agreements/texts/unclos/UNCLOS-TOC.htm)
 
 第 84 页的照片、地名与文字反映教材出版时的内容。比较后来的公开表述时，学生应分别记下时间、发布方、所述行动和具体对象。中日两份外交材料分别描述各自涉及的活动。交存联合国的基线材料和照会可用来查提交方的立场。 [中国外交部 2025 年 5 月 4 日材料](https://www.mfa.gov.cn/web/wjdt_674879/sjxw_674887/202505/t20250504_11615424.shtml) · [日本外务省 2025 年 5 月 3 日材料](https://www.mofa.go.jp/press/release/pressite_000001_01228.html) · [联合国海洋法公报第 117 期](https://www.un.org/depts/los/doalos_publications/LOSBulletins/bulletinpdf/LosBulletin117EngWeb.pdf#page=24) · [菲律宾 2025 年 1 月照会](https://static.un.org/Depts/los/LEGISLATIONANDTREATIES/PDFFILES/DEPOSIT/communicationsredeposit/20250110PhlNvUnEn.pdf#page=1)
+
+## 联合国《海洋法公约》中文原文选练
+
+高三选修参考使用联合国条约科的中文认证副本。教材原课与公约原文分别保留入口。下表的页码均为认证副本的印刷页，电子文件比印刷页多四页。两个已登记知识点在公约版册各有四个可选活动。 [联合国中文公约全文](https://www.un.org/zh/documents/treaty/UNCLOS-1982)
+
+| 原文 | 印刷页 / PDF 页 | 练习目标 |
+| --- | --- | --- |
+| 第八条 内水 | [5 / 9](https://treaties.un.org/doc/publication/CTC/Ch_XXI_6_chinese_p.pdf#page=9) | 按基线分清向陆与向海的一面 |
+| 第三十三条 毗连区 | [14 / 18](https://treaties.un.org/doc/publication/CTC/Ch_XXI_6_chinese_p.pdf#page=18) | 对照量距起点与管制事项 |
+| 第五十五、五十六条 专属经济区的制度与权利 | [26 / 30](https://treaties.un.org/doc/publication/CTC/Ch_XXI_6_chinese_p.pdf#page=30) | 从资源用途读出主权权利的范围 |
+| 第五十七、五十八条 专属经济区的宽度和其他国家的权利 | [27 / 31](https://treaties.un.org/doc/publication/CTC/Ch_XXI_6_chinese_p.pdf#page=31) | 核对图例的二百海里上限和航行说明 |
+| 第一条 用语和范围 | [2 / 6](https://treaties.un.org/doc/publication/CTC/Ch_XXI_6_chinese_p.pdf#page=6) | 用空间位置和介质组成“区域”的图例 |
+| 第七十六条 大陆架的定义 | [39 / 43](https://treaties.un.org/doc/publication/CTC/Ch_XXI_6_chinese_p.pdf#page=43) | 比较自然地形边缘与公约大陆架的量距条件 |
+| 第七十八条 上覆水域和上空的法律地位 | [41 / 45](https://treaties.un.org/doc/publication/CTC/Ch_XXI_6_chinese_p.pdf#page=45) | 把大陆架权利与上覆水域分层标注 |
+| 第八十六、八十七条 公海规定的适用范围 | [44 / 48](https://treaties.un.org/doc/publication/CTC/Ch_XXI_6_chinese_p.pdf#page=48) | 用排除条件判读公海水域 |
+
+同一剖面可给水体与底部使用不同图例。举例采用题设给定的假想位置、基线和海域条件。第2–5条补充领海的宽度与正常基线，第135–137条补充上覆水域地位和“区域”的共同继承财产原则，这些阅读页单列。 [印刷第4页](https://treaties.un.org/doc/publication/CTC/Ch_XXI_6_chinese_p.pdf#page=8) · [印刷第63页](https://treaties.un.org/doc/publication/CTC/Ch_XXI_6_chinese_p.pdf#page=67) · [印刷第64页](https://treaties.un.org/doc/publication/CTC/Ch_XXI_6_chinese_p.pdf#page=68)

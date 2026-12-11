@@ -18,3 +18,17 @@
 海啸系统的机构回顾将2004年灾害、2005年开始的临时服务、2011年系统启动及2013年运行职责交接放在同一条时间线上。2025年会前文件说明国家和社区之间的传递环节，判断某社区实际收到通知或演练情况仍需该地记录。[印度洋政府间协调组](https://tsunami.ioc.unesco.org/en/iotwms)
 
 NASA 目录第2页给出天文年与公元前纪年的对应方式，可据此换算年份、比较相同月日之间的年差。中国历史年号与历日换算另需可靠历表。[NASA 纪年说明](https://eclipse.gsfc.nasa.gov/SEhelp/dates.html)
+
+## 从原件判断证据能说明什么
+
+| 年级与出处 | 能练习的判断 |
+| --- | --- |
+| 12 年级 · [复旦大学、哈佛大学中国历史地理信息系统项目组 · PDF 文件第 3 页（原图未标页码）](https://tgaz.fudan.edu.cn/tgaz/docs/TemporalGazetteer_Slides_20140501.pdf#page=3) | 分别记录驻地、隶属关系及各自的适用年代。 |
+| 11 年级 · [Computer History Museum · 访谈第 16 页](https://archive.computerhistory.org/resources/access/text/2013/05/102658200-05-01-acc.pdf#page=16) | 区分有一枚样品可用与整批合格率。 |
+| 9 年级 · [Oxford Radiocarbon Accelerator Unit · 官网原文小节](https://c14.arch.ox.ac.uk/dating.html#what) | 从木材样本的年代判断能否给建筑断代。 |
+| 7 年级 · [United States National Park Service · 官网原文小节](https://www.nps.gov/articles/000/how-do-archeologists-know-how-old-a-site-is.htm#cs_control_6688286) | 在未扰动地层比较先后，说明开坑为何改变判断。 |
+| 9 年级 · [United States Department of State, Office of the Historian · 官网原文小节](https://history.state.gov/milestones/1784-1800/haitian-rev#haitian-rev) | 把海地宣告独立与法、美先后承认分开。 |
+| 12 年级 · [Internet Archive Help Center · 官网原文小节](https://help.archive.org/help/using-the-wayback-machine/#post-1436:~:text=Not%20every%20date%20for%20every%20site%20archived) | 按实际抓取日期引用缺页和后一次保存的附件。 |
+| 12 年级 · [Max Planck Institute for the History of Science · 官网原文小节](https://logart.mpiwg-berlin.mpg.de/#:~:text=Four%20types%20of%20data%20regarding%20Chinese%20local%20gazetteers) | 区分书目、目录和正文检索并记录可复做的条件。 |
+
+第 3 文件页是 2014 年的历史地名数据架构草图。第 16 页是 2007 年参与者对早期集成电路工作的回忆，练习中的两批良率数据由题目提供。海地材料出自美国国务院历史办公室已停止更新的外交史综述。牛津、美国国家公园管理局、历史办公室、互联网档案馆和马克斯·普朗克科学史研究所的五节按原网页核对，可从表中直达。

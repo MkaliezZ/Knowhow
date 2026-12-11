@@ -144,3 +144,9 @@
 | [第 1 页](https://www.nibib.nih.gov/sites/default/files/2022-04/Fact-Sheet-Computed-Tomography.pdf#page=1) | 从多角度记录重建切片并标明两张切片之间的空缺 |
 | [第 810 页](https://assets.openstax.org/oscms-prodcms/media/documents/college-physics-ap-courses-2e_-_WEB.pdf#page=828) | 把回波时刻和强弱分别读为距离线索与信号差异 |
 | [第 812 页](https://assets.openstax.org/oscms-prodcms/media/documents/college-physics-ap-courses-2e_-_WEB.pdf#page=830) | 读模拟彩色图例并将运动信息与灰度结构分开 |
+
+## 膨胀率的观测与校准
+
+NASA 收录的 2019 年 3 月 18 日研究稿第 17 页并列近邻距离梯和基于早期宇宙观测的推断。两项练习分别核对观测和共同标尺，并读出逐项排除几何标尺的结果。历史研究的数值按当时条件解读。 [研究稿第 17 页](https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2019/04/STScI-01EVSQTYM6WDN2SSWQ1VFS865S.pdf#page=17)
+
+NASA 哈勃科学页面的距离梯图和微波背景段可用来追溯两条估计各自的输入。 [官网正文](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/)

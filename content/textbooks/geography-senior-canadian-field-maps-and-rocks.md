@@ -30,3 +30,18 @@
 | [8-E2·4／140](https://drive.usercontent.google.com/download?id=1wgHeDz8TPzRueYLjmLZQbqUf28aVi3wE&export=download#page=140) | 区分块图已有证据与尚有两解的地层延伸 | 印刷8-E2｜4让学生补全块图各面地层接触线，并明确指出第4、5图可能有多种答案；顶面可见的线条对地下构造约束有限。 |
 
 练习中的另外一幅简图、局部坡度、测量记录和假设条件均在题中说明。学生可据此判别同一北向、计算纵向夸大、比较岩层位置和证据强弱。实际使用罗盘、辨认现场样本和重复测量须由教师结合操作记录观察。
+
+## BCcampus 两版《Physical Geology》的岩石与矿物观察
+
+初版（2015）的三项活动讨论岩石结构、冻融和风化物搬运。第二版（2019）的三项活动读矿物硬度图、长石照片和萤石图解。下表采用 eCampusOntario 开放教材库收录的同版印刷 PDF，每版独立对页。题中的标本观察与对照均以给定记录为依据。 [初版原章](https://opentextbc.ca/geology/chapter/5-1-mechanical-weathering/) · [第二版原章](https://opentextbc.ca/physicalgeology2ed/chapter/2-6-mineral-properties/)
+
+| 版次 | 印刷页 / PDF 页 | 原书图文 | 学生活动 |
+| --- | --- | --- | --- |
+| 初版 | [123 / 134](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/402/1/Physical-Geology-1519769384._print.pdf#page=134) | 图5.3–5.4与正文 | 比较两种岩石中展开的裂隙方向 |
+| 初版 | [124 / 135](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/402/1/Physical-Geology-1519769384._print.pdf#page=135) | 图5.5–5.6 | 读连续冻融示意与坡脚岩屑照片 |
+| 初版 | [126 / 137](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/402/1/Physical-Geology-1519769384._print.pdf#page=137) | 练习5.1与剥蚀说明 | 分开原地破碎和风化产物的搬运 |
+| 第二版 | [56 / 73](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/713/4/Physical-Geology-2nd-Edition-1591817397._print.pdf#page=73) | 图2.6.3 莫氏硬度与实测硬度 | 用刻划次序检验把等级当倍数的说法 |
+| 第二版 | [59 / 76](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/713/4/Physical-Geology-2nd-Edition-1591817397._print.pdf#page=76) | 图2.6.5 长石解理和断口 | 对照薄片状解理与长石的两组解理面 |
+| 第二版 | [61 / 78](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/713/4/Physical-Geology-2nd-Edition-1591817397._print.pdf#page=78) | 图2.6.6 萤石晶面与解理面 | 用萤石图的标记区分生长表面与破裂表面 |
+
+实物观察可另记标本的观察面、比例和多次观察的一致性。风化照片能支持现场形态描述；冻融次数需要另有气温和裂隙水分记录。

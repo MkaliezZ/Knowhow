@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "imaging_and_chemistry_source_reading",
+  "latest_verified_batch": "geology_maritime_cosmology_historical_sources_and_ecology",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -50163,8 +50163,936 @@
     ],
     "scope": "物理回波与成像、化学安全与环境资料，以及英语旅行电邮。"
   },
+  "geology_maritime_cosmology_historical_sources_and_ecology": {
+    "baseline_commit": "d2b97cbd926393710eb1290e417acee751ab8476",
+    "previous": {
+      "topics": 24464,
+      "questions": 132880,
+      "diagnostic_questions": 132864,
+      "diagnostic_topics": 24400,
+      "links": 34463,
+      "cross_subject_links": 5368,
+      "paired_diagnostic_topics": 23435,
+      "unpaired_diagnostic_topics": 965
+    },
+    "current": {
+      "topics": 24464,
+      "questions": 132909,
+      "diagnostic_questions": 132893,
+      "diagnostic_topics": 24400,
+      "links": 34472,
+      "cross_subject_links": 5374,
+      "paired_diagnostic_topics": 23435,
+      "unpaired_diagnostic_topics": 965
+    },
+    "delta": {
+      "topics": 0,
+      "questions": 29,
+      "diagnostic_questions": 29,
+      "diagnostic_topics": 0,
+      "links": 9,
+      "cross_subject_links": 6,
+      "paired_diagnostic_topics": 0,
+      "unpaired_diagnostic_topics": 0
+    },
+    "book_gaps_closed_by_subject": {
+      "地理": 4,
+      "物理": 1,
+      "历史": 2,
+      "生物": 3
+    },
+    "declared_question_text_corrections": [],
+    "verified_utc": "2026-12-11T00:58:31.209135+00:00",
+    "subjects": {
+      "unclos": {
+        "activities": 8,
+        "new_topics": 0,
+        "new_questions": 11,
+        "reused_questions": 5,
+        "new_links": 2,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 2,
+        "source_groups": {
+          "unclos-certified-zh": 8
+        }
+      },
+      "geology": {
+        "activities": 6,
+        "new_topics": 0,
+        "new_questions": 5,
+        "reused_questions": 7,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 2,
+        "source_groups": {
+          "bc-geology-first": 3,
+          "bc-geology-second": 3
+        }
+      },
+      "physics": {
+        "activities": 3,
+        "new_topics": 0,
+        "new_questions": 4,
+        "reused_questions": 2,
+        "new_links": 1,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 1,
+        "source_groups": {
+          "riess2019-present-status": 2,
+          "nasa-hubble-distance-ladder": 1
+        }
+      },
+      "history": {
+        "activities": 7,
+        "new_topics": 0,
+        "new_questions": 2,
+        "reused_questions": 12,
+        "new_links": 2,
+        "cross_subject_links": 2,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 2,
+        "source_groups": {
+          "tgaz": 1,
+          "chm-micrologic": 1,
+          "oxford": 1,
+          "nps": 1,
+          "haiti": 1,
+          "wayback": 1,
+          "logart": 1
+        }
+      },
+      "biology": {
+        "activities": 6,
+        "new_topics": 0,
+        "new_questions": 7,
+        "reused_questions": 5,
+        "new_links": 3,
+        "cross_subject_links": 2,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 3,
+        "source_groups": {
+          "water": 3,
+          "cropland": 1,
+          "energy": 1,
+          "stream": 1
+        }
+      }
+    },
+    "independent_activities": 30,
+    "previously_existing_activities_reexposed": 0,
+    "practice_question_ids": 60,
+    "distinct_source_pages": 29,
+    "source_files": 16,
+    "original_book_coverage": [
+      {
+        "subject": "地理",
+        "edition": "联合国（国际公约原文）",
+        "volume": "联合国海洋法公约",
+        "registered_topics": 2,
+        "observation_only": 0,
+        "with_page_reference": 2,
+        "with_page_anchored_practice": 2,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "地理",
+        "edition": "BCcampus 开放教材（选修拓展大学教材）",
+        "volume": "Physical Geology",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "地理",
+        "edition": "BCcampus 开放教材（选修拓展大学教材）",
+        "volume": "Physical Geology, 2nd edition",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "物理",
+        "edition": "NASA 天文学（高中选修拓展资料）",
+        "volume": "Hubble Science",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties"
+        ]
+      },
+      {
+        "subject": "物理",
+        "edition": "哈勃项目研究论文（高中选修拓展资料）",
+        "volume": "Riess 等 · 2019 年大麦哲伦云造父变星研究",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "历史",
+        "edition": "计算机历史博物馆",
+        "volume": "半导体发展年表",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "历史",
+        "edition": "美国国务院历史办公室（补充资料）",
+        "volume": "The United States and the Haitian Revolution, 1791–1804",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "history.haitian-revolution-emancipation-and-independence"
+        ]
+      },
+      {
+        "subject": "历史",
+        "edition": "马克斯·普朗克科学史研究所（选修查考工具）",
+        "volume": "地方志研究工具 LoGaRT",
+        "registered_topics": 2,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "history.local-gazetteer-editions-and-retrospective-entry-dating",
+          "history.reproducible-digital-history-query-corpus-and-coverage"
+        ]
+      },
+      {
+        "subject": "历史",
+        "edition": "美国国家公园管理局（补充资料）",
+        "volume": "How do Archeologists know how old a site is?",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "history.archaeology-layer-context"
+        ]
+      },
+      {
+        "subject": "历史",
+        "edition": "牛津大学考古与艺术史研究实验室（补充资料）",
+        "volume": "Radiocarbon dating",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "history.radiocarbon-dating-material-and-date-interval"
+        ]
+      },
+      {
+        "subject": "历史",
+        "edition": "复旦大学、哈佛大学中国历史地理信息系统（选修查考工具）",
+        "volume": "时空地名查询辞典",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "历史",
+        "edition": "互联网档案馆（选修档案检索）",
+        "volume": "网页时光机使用手册",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "history.born-digital-history-web-captures-versions-and-missing-content"
+        ]
+      },
+      {
+        "subject": "生物",
+        "edition": "联合国粮农组织公开统计方法",
+        "volume": "公开配套资料（课堂应用）",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "生物",
+        "edition": "OpenStax 高中 AP Biology 配套读本",
+        "volume": "高中 AP 学生读本（学科拓展）",
+        "registered_topics": 23,
+        "observation_only": 0,
+        "with_page_reference": 7,
+        "with_page_anchored_practice": 7,
+        "missing_practice_topic_ids": [
+          "biology.biotech-animal-cell-model-versus-whole-organism-scope",
+          "biology.cell-photosynthesis-net-gross-compensation-account",
+          "biology.cell-photosynthetic-pigment-absorption-and-action-spectra",
+          "biology.ecology-bioaccumulation-versus-biomagnification-scale",
+          "biology.ecology-niche-potential-versus-realized-range",
+          "biology.evolution-gene-flow-weighted-mixture-and-boundary",
+          "biology.evolution-hardy-weinberg-baseline-versus-observed-genotypes",
+          "biology.evolution-selection-generation-weight-and-normalize",
+          "biology.evolution-selection-relative-reproductive-fitness-accounting",
+          "biology.inheritance-expression-quantity-versus-protein-functional-change",
+          "biology.inheritance-linked-loci-parental-and-recombinant-classes",
+          "biology.inheritance-meiotic-nondisjunction-from-gamete-pattern",
+          "biology.regulation-fruit-ripening-indicators-and-matched-control",
+          "biology.regulation-photoperiod-night-interruption-and-flowering",
+          "biology.regulation-salt-water-separate-inventory-and-concentration",
+          "biology.regulation-synaptic-summation-time-and-opposing-inputs"
+        ]
+      },
+      {
+        "subject": "生物",
+        "edition": "美国地质调查局水质资料教学案例",
+        "volume": "公开配套资料（课堂应用）",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "biology.ecology-watershed-load-flow-concentration-and-downstream-measurement"
+        ]
+      },
+      {
+        "subject": "生物",
+        "edition": "联合国统计司及粮农组织指标原件",
+        "volume": "公开配套资料（课堂应用）",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      }
+    ],
+    "priority_nine": {
+      "topics": 8430,
+      "paired": 8428,
+      "diagnostic_questions": 98687
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1503,
+      "diagnostic_questions": 7138
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 522,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 290,
+        "unpaired_topic_volume_placements": 512
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 232,
+        "unpaired_topic_volume_placements": 1539
+      }
+    },
+    "official_html_sections": 7,
+    "strict_paged_activities": 23,
+    "sources": {
+      "https://archive.computerhistory.org/resources/access/text/2013/05/102658200-05-01-acc.pdf": {
+        "sha256": "b6b320781748632d2bd4343f25fcb7497c7d15b660c4c78fe1d60343a79afae1",
+        "method": "complete HTTP GET and SHA-256",
+        "retrieved_from": "https://archive.computerhistory.org/resources/access/text/2013/05/102658200-05-01-acc.pdf",
+        "sampled_bytes": 114125,
+        "matched_ranges": 1
+      },
+      "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2019/04/STScI-01EVSQTYM6WDN2SSWQ1VFS865S.pdf": {
+        "sha256": "5bb12b88d2c8644ce8aefe0f950558aa30861d44cbbe896a977f45d8f4e74794",
+        "method": "complete HTTP GET and SHA-256",
+        "retrieved_from": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2019/04/STScI-01EVSQTYM6WDN2SSWQ1VFS865S.pdf",
+        "sampled_bytes": 504201,
+        "matched_ranges": 1
+      },
+      "https://c14.arch.ox.ac.uk/dating.html": {
+        "sha256": "e8de8de38018a0d1721daf10116d9bd004ff00a086c6d2851a28976f8d3a4d26",
+        "method": "complete HTTP GET and SHA-256",
+        "retrieved_from": "https://c14.arch.ox.ac.uk/dating.html",
+        "sampled_bytes": 7594,
+        "matched_ranges": 1
+      },
+      "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf": {
+        "sha256": "785a9b28336d28e1a41584164044cb96383e622e10d92d00f90ff5d535ca8fd0",
+        "method": "complete HTTP GET and SHA-256",
+        "retrieved_from": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf",
+        "sampled_bytes": 51067933,
+        "matched_ranges": 1
+      },
+      "https://files-faostat.fao.org/production/ESB/ESB_e.pdf": {
+        "sha256": "3a80c86780b2100f59e1e16990b8d138af243ac8831ed5d6cfe714311a1b7565",
+        "method": "complete HTTP GET and SHA-256",
+        "retrieved_from": "https://files-faostat.fao.org/production/ESB/ESB_e.pdf",
+        "sampled_bytes": 661996,
+        "matched_ranges": 1
+      },
+      "https://help.archive.org/help/using-the-wayback-machine/": {
+        "sha256": "b97ee8f893aa7cb65e5bb69a3e7f33ef22cc1f5637d4c25149b454bf57961450",
+        "method": "complete HTTP GET and SHA-256",
+        "retrieved_from": "https://help.archive.org/help/using-the-wayback-machine/",
+        "sampled_bytes": 54534,
+        "matched_ranges": 1
+      },
+      "https://history.state.gov/milestones/1784-1800/haitian-rev": {
+        "sha256": "a62bf28babc321abd5274353bc2571594068773cb4a753e0fdab08eb92ca65b1",
+        "method": "complete HTTP GET and SHA-256",
+        "retrieved_from": "https://history.state.gov/milestones/1784-1800/haitian-rev",
+        "sampled_bytes": 30682,
+        "matched_ranges": 1
+      },
+      "https://logart.mpiwg-berlin.mpg.de/": {
+        "sha256": "f7221877afbfbcda6db4cc76da63bd6b32ed44f0e776ddbbc8f862880ab22124",
+        "method": "complete HTTP GET and SHA-256",
+        "retrieved_from": "https://logart.mpiwg-berlin.mpg.de/",
+        "sampled_bytes": 11727,
+        "matched_ranges": 1
+      },
+      "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/402/1/Physical-Geology-1519769384._print.pdf": {
+        "sha256": "a1f24959ac04c6c687a88f4f99405ec81d14b8c602220189bff6bb17940fc17d",
+        "method": "SHA256 of complete independently streamed file",
+        "retrieved_from": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/402/1/Physical-Geology-1519769384._print.pdf",
+        "sampled_bytes": 225352380,
+        "matched_ranges": 1
+      },
+      "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/713/4/Physical-Geology-2nd-Edition-1591817397._print.pdf": {
+        "sha256": "37b5785f45edded023825c20108896c57d44aba0be88a59ba60e1b78d37661d8",
+        "method": "SHA256 of complete independently streamed file",
+        "retrieved_from": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/713/4/Physical-Geology-2nd-Edition-1591817397._print.pdf",
+        "sampled_bytes": 438113645,
+        "matched_ranges": 1
+      },
+      "https://pubs.usgs.gov/of/2007/1080/of-2007-1080/methods.html": {
+        "sha256": "287b0795ce5fa6418b7f20ac503ac35d528be3895c64b6e56ae21a2e6eeb693c",
+        "method": "complete HTTP GET with matching original HTML sections",
+        "retrieved_from": "https://pubs.usgs.gov/of/2007/1080/of-2007-1080/methods.html",
+        "sampled_bytes": 26486,
+        "matched_ranges": 1
+      },
+      "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/": {
+        "sha256": "07556b5f3371cd75be27259cd1dce6e75b34fd93129a75811fa3320ec6006e7d",
+        "method": "complete HTTP GET and SHA-256",
+        "retrieved_from": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/",
+        "sampled_bytes": 302618,
+        "matched_ranges": 1
+      },
+      "https://tgaz.fudan.edu.cn/tgaz/docs/TemporalGazetteer_Slides_20140501.pdf": {
+        "sha256": "63b007f82e3c9722184c67b87bb53e76b632fb1ed98954228745449ccce63b56",
+        "method": "complete HTTP GET and SHA-256",
+        "retrieved_from": "https://tgaz.fudan.edu.cn/tgaz/docs/TemporalGazetteer_Slides_20140501.pdf",
+        "sampled_bytes": 241708,
+        "matched_ranges": 1
+      },
+      "https://treaties.un.org/doc/publication/CTC/Ch_XXI_6_chinese_p.pdf": {
+        "sha256": "2193a22060470d15b21b190cf9591f6bd00085380b2b93bb23fcd2b1064297fe",
+        "method": "complete HTTP GET and SHA-256",
+        "retrieved_from": "https://treaties.un.org/doc/publication/CTC/Ch_XXI_6_chinese_p.pdf",
+        "sampled_bytes": 8764669,
+        "matched_ranges": 1
+      },
+      "https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-02.pdf": {
+        "sha256": "6105ec271189d41deb7761bcbc12a8de24a97c346b9b22be3523e93a1f56ca3a",
+        "method": "complete HTTP GET and SHA-256",
+        "retrieved_from": "https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-02.pdf",
+        "sampled_bytes": 279234,
+        "matched_ranges": 1
+      },
+      "https://www.nps.gov/articles/000/how-do-archeologists-know-how-old-a-site-is.htm": {
+        "sha256": "8ce80111d1b68dbef3097092de4b049589a68ec20cae3e1d45cae311529a8bb6",
+        "method": "complete HTTP GET and SHA-256",
+        "retrieved_from": "https://www.nps.gov/articles/000/how-do-archeologists-know-how-old-a-site-is.htm",
+        "sampled_bytes": 46867,
+        "matched_ranges": 1
+      }
+    },
+    "verification": {
+      "release_sha256": "43520d41b8d879f614274d7cb30d8eefb527f5a1b156007108231d8d77dc2dc3",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 524,
+        "interrupted": 30,
+        "edges": 9,
+        "activities": 30,
+        "correct_grades": 120,
+        "incorrect_grades_with_feedback": 60,
+        "completed_corrected_retries": 30,
+        "resumed_after_restart": 30,
+        "browser_graded": 60,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 30,
+        "browser_history_resumed": 30,
+        "separate_platform_and_direct_url": 29,
+        "sole_direct_url": 1
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 157,
+        "completed_two_answer_sessions": 344,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 86,
+        "distinct_question_pairs": 40,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 162,
+        "interrupted": 9,
+        "edges": 0,
+        "activities": 9,
+        "correct_grades": 36,
+        "incorrect_grades_with_feedback": 18,
+        "completed_corrected_retries": 9,
+        "resumed_after_restart": 9,
+        "browser_graded": 18,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 9,
+        "browser_history_resumed": 9,
+        "separate_platform_and_direct_url": 9,
+        "sole_direct_url": 0
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 16,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "历史",
+          "grade": 7,
+          "volumes": 3
+        },
+        {
+          "subject": "历史",
+          "grade": 9,
+          "volumes": 10
+        },
+        {
+          "subject": "历史",
+          "grade": 11,
+          "volumes": 4
+        },
+        {
+          "subject": "历史",
+          "grade": 12,
+          "volumes": 33
+        },
+        {
+          "subject": "地理",
+          "grade": 12,
+          "volumes": 190
+        },
+        {
+          "subject": "物理",
+          "grade": 12,
+          "volumes": 17
+        },
+        {
+          "subject": "生物",
+          "grade": 11,
+          "volumes": 83
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 22,
+      "official_web_sections_verified": 7,
+      "relation_scope": {
+        "topics": 24464,
+        "links": 34472,
+        "same": 29098,
+        "cross": 5374,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1132,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4945,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 522,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 940,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 584,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 790,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1530,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1021,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 279,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "math.translate-inequality-verbal-ceilings-floors-and-strictly",
+              "unlocks": "geography.unclos-coastal-water-strip-rules-from-baseline",
+              "strength": "helpful",
+              "reason": "将“不应超过”译成含等号的上界，能检查专属经济区宽度图例把二百海里误标为固定值或下限的错误。"
+            },
+            "subjects": [
+              "数学",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.unclos-coastal-water-strip-rules-from-baseline",
+              "unlocks": "geography.continental-shelf-high-seas-and-area-layered-regimes",
+              "strength": "helpful",
+              "reason": "先辨认领海、内水和专属经济区，再按第八十六条逐项排除水域类别，才能与同一位置的海床图层分别着色。"
+            },
+            "subjects": [
+              "地理",
+              "地理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "science.rock-freeze-thaw-crack-model",
+              "unlocks": "geography.differential-weathering-rock-properties-joints-and-landform",
+              "strength": "helpful",
+              "reason": "先在科学课的含水／无水裂缝模型中区分对照条件，再读野外坡面照片和冻融示意，能说明哪些是支持机制的观察、哪些仍需要时间记录。"
+            },
+            "subjects": [
+              "科学",
+              "地理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.infer-expansion-from-matching-spectral-lines-while-keeping-distinct-lines-of-evidence",
+              "unlocks": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+              "strength": "helpful",
+              "reason": "用谱线读出红移，能帮助识别距离梯一侧的观测量，再与微波背景模型推断对照。"
+            },
+            "subjects": [
+              "物理",
+              "物理"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.china-provincial-units-abbreviations-and-administrative-seats",
+              "unlocks": "history.historical-place-name-location-and-jurisdiction-continuity",
+              "strength": "helpful",
+              "reason": "先从政区图中把一处行政中心和整片辖区分开，再用地名架构分别登记驻地点、时段和辖属变化。"
+            },
+            "subjects": [
+              "地理",
+              "历史"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "it.trace-a-web-request-to-the-named-resource",
+              "unlocks": "history.born-digital-history-web-captures-versions-and-missing-content",
+              "strength": "helpful",
+              "reason": "先能从网址认出具体资源，再核实存档中的正文、图片或链接各自实际保存于哪一天。"
+            },
+            "subjects": [
+              "信息科技",
+              "历史"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "geography.test-whether-lower-irrigation-per-hectare-reduces-total-groundwater-withdrawal",
+              "unlocks": "biology.ecology-climate-water-scarcity-demand-flow-and-adaptation",
+              "strength": "helpful",
+              "reason": "先从每公顷取水量和种植面积还原同一时段的总取水，再判断它占可用淡水的份额。"
+            },
+            "subjects": [
+              "地理",
+              "生物"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "math.compare-unit-rate-choice-by-division",
+              "unlocks": "biology.ecology-field-energy-survey-sampling-and-time-normalization",
+              "strength": "helpful",
+              "reason": "比较单位量时要认清分子、分母表示什么；这能帮助辨别每平方米的干重和每平方米每年的能量。"
+            },
+            "subjects": [
+              "数学",
+              "生物"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "biology.ecology-watershed-load-flow-concentration-and-downstream-measurement",
+              "unlocks": "biology.ecology-agroecosystem-nutrient-budget-and-regional-limits",
+              "strength": "helpful",
+              "reason": "先辨认河流实际输送的物质量需要哪些水文记录，再判断农田投入与收获的结余能否直接解释入河量。"
+            },
+            "subjects": [
+              "生物",
+              "生物"
+            ],
+            "cross_subject": false
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "book_scope": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 30,
+        "wrong_grade_exclusions": 330,
+        "new_questions": 29,
+        "unchanged_questions": 31
+      },
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r87-qa-run-20261210-165529-824549\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "unchanged_questions_replayed": 31,
+      "unchanged_audio_replayed": {},
+      "originals_kept": true,
+      "original_chapter_aliases": 45,
+      "compiled_question_types": {
+        "choice": 56,
+        "number": 4
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/standards/biology.md",
+      "content/standards/physics-elective-page-practice.md",
+      "content/textbooks/geography-senior-canadian-field-maps-and-rocks.md",
+      "content/textbooks/geography-senior-pep-marine-2005.md",
+      "content/textbooks/history-institutional-sources-culture-cooperation-dates.md"
+    ],
+    "scope": "海洋与地质、天文观测、历史原始资料和生态数据。"
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,430 个知识点，8,428 个已有同页基础和迁移题。九科按版本册次仍有 522 处待配，其他八科另有 963 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,430 个知识点，8,428 个已有同页基础和迁移题。九科按版本册次仍有 512 处待配，其他八科另有 963 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

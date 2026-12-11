@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,430 个知识点，其中 8,428 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 522 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,430 个知识点，其中 8,428 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 512 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+地理、物理、历史和生物新增 30 项选练，配套 29 道原创题、3 条同科关系和 6 条跨科关系。30 项中有 23 项可从 PDF 原页启动，补齐地理 4 处、物理 1 处、历史 2 处和生物 3 处。其余 7 项可从机构官网原节启动。地理选练涉及海域分层、岩石风化和矿物鉴别。物理用距离梯和微波背景两条观测路径核对膨胀率。历史用时空地名辞典和馆藏访谈区分地点、年代及证据范围。生物将生态资料里的测量单位、统计口径和适用范围带入选练。 [海洋地理](../../content/textbooks/geography-senior-pep-marine-2005.md#联合国海洋法公约中文原文选练) · [岩石与矿物](../../content/textbooks/geography-senior-canadian-field-maps-and-rocks.md#bccampus-两版physical-geology的岩石与矿物观察) · [膨胀率的观测与校准](../../content/standards/physics-elective-page-practice.md#膨胀率的观测与校准) · [馆藏史料与检索原节](../../content/textbooks/history-institutional-sources-culture-cooperation-dates.md#从原件判断证据能说明什么) · [生态数据判读](../../content/standards/biology.md)
 
 物理、化学和英语新增 10 项选练，配套 5 道原创题、3 条同科关系和 1 条跨科关系。物理用回波、透射和断层资料补齐 4 处，化学用校园实验室安全、生命周期和空气记录补齐 3 处。英语用人教版选择性必修第一册第 78 页的旅行电邮补齐 1 处，练习分辨已安排的活动和正在进行的活动。 [回波、透射与断层](../../content/standards/physics-elective-page-practice.md#回波透射与断层资料) · [化学安全与环境资料](../../content/standards/chemistry.md#高中选修资料实验室安全巡查与环境记录) · [英语旅行电邮](../../content/textbooks/english-senior-pep-selective.md#workbook--unit-3-fascinating-parks)
 
