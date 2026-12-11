@@ -821,6 +821,36 @@
             "math.ratio-allocation.pep8u-application-p151-basic",
             "math.ratio-allocation.pep8u-application-p151-transfer"
           ]
+        },
+        {
+          "name": "Math Is Fun（拓展读物）",
+          "volume": "Ratios",
+          "grade": 6,
+          "band": "小学",
+          "unit": "Ratio Sharing",
+          "chapter": "Ratio Sharing · The 3-Step Method · 按总份数分配并界定额外数量",
+          "location": "出版方原网页「The 3-Step Method / Example: The Plaster Mix」，无印刷页号。出版方原文给出加总份数、求每份量、乘所求份数的三步，并用三项配比说明总量分配。基础题迁移到三色卡片；迁移题先对72张票分配，再处理不属于这72张的两张赠票。",
+          "reference": "https://www.mathsisfun.com/numbers/ratio-share.html",
+          "reader": "https://www.mathsisfun.com/numbers/ratio-share.html",
+          "diagnostic_questions": [
+            "math.ratio-allocation.q3",
+            "math.ratio-allocation.q4"
+          ]
+        },
+        {
+          "name": "Math Is Fun（拓展读物）",
+          "volume": "Ratios",
+          "grade": 6,
+          "band": "小学",
+          "unit": "Ratio Sharing",
+          "chapter": "比例分配",
+          "location": "出版方原网页「The 3-Step Method / Example: The Plaster Mix」，无印刷页号。出版方原文给出加总份数、求每份量、乘所求份数的三步，并用三项配比说明总量分配。基础题迁移到三色卡片；迁移题先对72张票分配，再处理不属于这72张的两张赠票。",
+          "reference": "https://www.mathsisfun.com/numbers/ratio-share.html",
+          "reader": "https://www.mathsisfun.com/numbers/ratio-share.html",
+          "diagnostic_questions": [
+            "math.ratio-allocation.q3",
+            "math.ratio-allocation.q4"
+          ]
         }
       ]
     },
@@ -112302,6 +112332,36 @@
             "math.elective-identify-standing-string-modes-from-nodes-and-frequencies.artmath-nodes-basic",
             "math.elective-identify-standing-string-modes-from-nodes-and-frequencies.artmath-nodes-transfer"
           ]
+        },
+        {
+          "name": "莱斯大学 OpenStax 开放教材 · 选修拓展",
+          "volume": "University Physics Volume 1",
+          "grade": 12,
+          "band": "高中",
+          "unit": "16.6 Standing Waves and Resonance",
+          "chapter": "16.6 Standing Waves and Resonance · Figure 16.29 · 用波节与频率共同确定谐波",
+          "location": "出版方原网页「16.6 Standing Waves and Resonance / Standing Waves」，无印刷页号。第16.6节Standing Waves原段及图16.29由固定两端条件说明L含整数个半波长，式16.15–16.16给出λ_n=2L/n、f_n=nv/(2L)。基础题按三个波腹算频率；迁移题把内部节点数与360、540Hz两个峰共同用于反推180Hz基频。",
+          "reference": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance#fs-id1165037074409",
+          "reader": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance",
+          "diagnostic_questions": [
+            "math.elective-identify-standing-string-modes-from-nodes-and-frequencies.q1",
+            "math.elective-identify-standing-string-modes-from-nodes-and-frequencies.q2"
+          ]
+        },
+        {
+          "name": "莱斯大学 OpenStax 开放教材 · 选修拓展",
+          "volume": "University Physics Volume 1",
+          "grade": 12,
+          "band": "高中",
+          "unit": "16.6 Standing Waves and Resonance",
+          "chapter": "第16章 Waves",
+          "location": "出版方原网页「16.6 Standing Waves and Resonance / Standing Waves」，无印刷页号。第16.6节Standing Waves原段及图16.29由固定两端条件说明L含整数个半波长，式16.15–16.16给出λ_n=2L/n、f_n=nv/(2L)。基础题按三个波腹算频率；迁移题把内部节点数与360、540Hz两个峰共同用于反推180Hz基频。",
+          "reference": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance#fs-id1165037074409",
+          "reader": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance",
+          "diagnostic_questions": [
+            "math.elective-identify-standing-string-modes-from-nodes-and-frequencies.q1",
+            "math.elective-identify-standing-string-modes-from-nodes-and-frequencies.q2"
+          ]
         }
       ]
     },
@@ -155491,6 +155551,18 @@
       "unlocks": "geography.student-survey-spatial-sampling-nonresponse-and-follow-up",
       "strength": "helpful",
       "reason": "先区分未答者可能造成的全体比例范围，再按年级或活动区检查校园调查中哪些组需要补访。"
+    },
+    {
+      "prerequisite": "physics.mechanical-wave-speed-wavelength",
+      "unlocks": "math.elective-identify-standing-string-modes-from-nodes-and-frequencies",
+      "strength": "helpful",
+      "reason": "先把波速、频率和波长对应起来，再将固定两端弦允许的波长2L/n代入，解释谐波为何是基频的整数倍。"
+    },
+    {
+      "prerequisite": "math.ratio-allocation",
+      "unlocks": "physics.trace-household-energy-through-supplier-and-carrier",
+      "strength": "helpful",
+      "reason": "按比例分摊前先界定同一整体，再把同期间交付电量按来源份额归属；额外数量和不同计量边界不能直接并入原整体。"
     }
   ],
   "questions": [

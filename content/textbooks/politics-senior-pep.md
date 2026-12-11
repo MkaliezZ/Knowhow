@@ -1,6 +1,6 @@
 # 普通高中思想政治七册学生用书原页选练
 
-七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。另外，《经济与社会》和《当代国际政治与经济》各有一项综合探究。以下 89 个入口各有一道基础题和一道迁移题。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
+七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。另外，《经济与社会》和《当代国际政治与经济》各有一项综合探究，《法律与生活》另补一项综合探究。以下 90 个入口各有一道基础题和一道迁移题。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
 
 本页按印刷页码编排。电子书文件页序比印刷页大 5，例如《法律与生活》印刷第 97 页对应文件第 102 页。课堂案例的设问和选项由本库编写。 [课标要求与题证](../standards/politics.md) · [财经、法律与哲学专题原页](politics-senior-source-readings.md)
 
@@ -11,7 +11,7 @@
 | [必修3 政治与法治](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=507cf8b4-327e-41ad-9f6d-babb59f5eef1&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 |
 | [必修4 哲学与文化](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 10 |
 | [选择性必修1 当代国际政治与经济](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9cee6cbd-4ce9-43a2-b884-895dafd832af&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 |
-| [选择性必修2 法律与生活](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc) | 10 | 19 |
+| [选择性必修2 法律与生活](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc) | 10 | 20 |
 | [选择性必修3 逻辑与思维](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33a1cf09-b3e4-4874-95f4-25d38a5847c3&catalogType=tchMaterial&subCatalog=dzjc) | 13 | 15 |
 
 ## 必修1 中国特色社会主义
@@ -117,6 +117,10 @@
 | 第十课 诉讼实现公平正义 | [第 93 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=98) | 按庭审流程区分事实调查、辩论和裁判 |
 | 第十课 诉讼实现公平正义 | [第 93 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=98) | 对照相关链接区分宣读起诉书和作出判决 |
 | 第十课 诉讼实现公平正义 | [第 97 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=102) | 核对行政机关对被诉行政行为承担的举证责任 |
+
+| 综合探究 感受司法公正 | [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199.t/zh-CN/1664451235049/transcode/image/104.jpg) | 用质证记录与裁判理由评析模拟庭审 |
+
+第99页原图为国家平台同册第104张书影，保留旧第88页登记与第十课入口。这里训练课堂庭审记录的证据与说理分析，沿用两道已有题；不要求学生处理真实诉讼，也不把教材引述条号当作当前法律适用意见。
 
 ## 选择性必修3 逻辑与思维
 

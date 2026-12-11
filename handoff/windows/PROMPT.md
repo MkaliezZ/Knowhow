@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,469 个知识点，其中 8,467 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 481 个缺口。其余八门普通学科有 963 个在库点待配，其中艺术有 343 个，科学有 161 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,469 个知识点，其中 8,467 个可从同一原页完成基础题和迁移题。余下 2 个都在高中生物。按版本和册次核对，九科还有 481 个缺口。其余八门普通学科有 962 个在库点待配，其中艺术有 343 个，科学有 160 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+高中思想政治、小学科学、数学和历史新增 10 项选练，其中 6 项定位到原件书页，4 项定位到发布方网页正文。补齐 5 处已登记册次缺口，新增 5 道诊断题和 5 条先修关系，其中 4 条跨科。学生用证据核对判决理由，用调查反馈评价公共服务，比较月相模型的可见亮部、分摊比例和弦驻波，并用历史写作指南检查脚注与反证。 [高中思想政治](../../content/textbooks/politics-senior-source-readings.md#公共服务反馈货币报告与2023年程序条文) · [四下科学月相模型](../../content/textbooks/science-pep-hubei-grade4-lower-2019.md#用日地月模型分辨可见亮部) · [历史写作指南](../../content/textbooks/history-historical-methods-in-original-texts.md#两份大学写作指南的高三选读)
 
 英语、语文、生物和地理新增 31 项选练，其中 27 项使用原件书页，4 项使用机构原网页正文。补齐 9 处已登记册次缺口，新增 8 个知识点、45 道诊断题与 16 条先修关系，其中 6 条跨科。人教高中英语练语法、接话及互评修订，八下语文练科普说明与句子结构。生物册次缺口来自OpenStax AP拓展读本，地理用海滩调查与土地退化的原件补配。 [人教高中英语选必一](../../content/textbooks/english-senior-pep-selective.md#第一单元的语法接话与修订选练) · [八下语文科普与语法](../../content/textbooks/chinese-junior-pep-grade8-lower.md#第二单元科普说明与语法选练) · [AP生物原件选练](../../content/textbooks/biology-openstax-ap-source-practice.md#植物光谱种群与生理数据选练) · [地理原始资料](../../content/textbooks/geography-senior-surveys-and-environment.md#海上供电年度灾情与环境监测的八项选练)
 

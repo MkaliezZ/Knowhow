@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "secondary_science_reading_biology_and_geography_source_practice",
+  "latest_verified_batch": "politics_primary_moon_history_and_math_source_practice",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -55294,8 +55294,814 @@
     ],
     "scope": "八下语文科普阅读、高中英语人物单元、AP生物选读与地理机构原始材料。"
   },
+  "politics_primary_moon_history_and_math_source_practice": {
+    "baseline_commit": "4a8d09a7bb9153f48782a1e5d9635ce527a340c1",
+    "previous": {
+      "topics": 24503,
+      "questions": 133076,
+      "diagnostic_questions": 133060,
+      "diagnostic_topics": 24439,
+      "links": 34548,
+      "cross_subject_links": 5404,
+      "paired_diagnostic_topics": 23474,
+      "unpaired_diagnostic_topics": 965
+    },
+    "current": {
+      "topics": 24503,
+      "questions": 133081,
+      "diagnostic_questions": 133065,
+      "diagnostic_topics": 24439,
+      "links": 34553,
+      "cross_subject_links": 5408,
+      "paired_diagnostic_topics": 23475,
+      "unpaired_diagnostic_topics": 964
+    },
+    "delta": {
+      "topics": 0,
+      "questions": 5,
+      "diagnostic_questions": 5,
+      "diagnostic_topics": 0,
+      "links": 5,
+      "cross_subject_links": 4,
+      "paired_diagnostic_topics": 1,
+      "unpaired_diagnostic_topics": -1
+    },
+    "book_gaps_closed_by_subject": {
+      "思想政治": 4,
+      "历史": 0,
+      "数学": 0,
+      "科学": 1
+    },
+    "declared_question_text_corrections": [],
+    "verified_utc": "2026-12-11T03:33:44.366512+00:00",
+    "subjects": {
+      "politics": {
+        "activities": 4,
+        "new_topics": 0,
+        "new_questions": 3,
+        "reused_questions": 5,
+        "new_links": 1,
+        "cross_subject_links": 1,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 4,
+        "source_groups": {
+          "pep-law-life": 1,
+          "civil-procedure-2023": 1,
+          "library-evaluation-2020": 1,
+          "pbc-report-2024q4": 1
+        }
+      },
+      "history": {
+        "activities": 2,
+        "new_topics": 0,
+        "new_questions": 0,
+        "reused_questions": 4,
+        "new_links": 0,
+        "cross_subject_links": 0,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "rutgers-writing": 1,
+          "concordia-writing": 1
+        }
+      },
+      "math": {
+        "activities": 2,
+        "new_topics": 0,
+        "new_questions": 0,
+        "reused_questions": 4,
+        "new_links": 2,
+        "cross_subject_links": 2,
+        "closed_existing": 0,
+        "closed_existing_book_gaps": 0,
+        "source_groups": {
+          "mathisfun-ratios": 1,
+          "openstax-standing-waves": 1
+        }
+      },
+      "science": {
+        "activities": 2,
+        "new_topics": 0,
+        "new_questions": 2,
+        "reused_questions": 2,
+        "new_links": 2,
+        "cross_subject_links": 1,
+        "closed_existing": 1,
+        "closed_existing_book_gaps": 1,
+        "source_groups": {
+          "pep-hubei-grade4-lower-moon": 2
+        }
+      }
+    },
+    "independent_activities": 10,
+    "previously_existing_activities_reexposed": 0,
+    "practice_question_ids": 20,
+    "distinct_source_pages": 9,
+    "source_files": 9,
+    "original_book_coverage": [
+      {
+        "subject": "思想政治",
+        "edition": "国家法律法规数据库（条文原文）",
+        "volume": "中华人民共和国民事诉讼法",
+        "registered_topics": 5,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": [
+          "politics.distinguish-civil-court-investigation-and-debate",
+          "politics.judge-reasoning-hears-contested-evidence",
+          "politics.read-civil-agency-submission-within-authority",
+          "politics.trace-harm-conduct-and-causation"
+        ]
+      },
+      {
+        "subject": "思想政治",
+        "edition": "文化和旅游部公开资料（专题补充）",
+        "volume": "公共图书馆评估指标 第2部分",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "思想政治",
+        "edition": "中国人民银行（专题阅读）",
+        "volume": "2024年第四季度中国货币政策执行报告",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 1,
+        "with_page_anchored_practice": 1,
+        "missing_practice_topic_ids": []
+      },
+      {
+        "subject": "思想政治",
+        "edition": "统编版普通高中思想政治",
+        "volume": "选择性必修2 法律与生活",
+        "registered_topics": 25,
+        "observation_only": 0,
+        "with_page_reference": 25,
+        "with_page_anchored_practice": 20,
+        "missing_practice_topic_ids": [
+          "politics.check-lawyer-conflict-and-client-confidentiality",
+          "politics.distinguish-lawyer-license-from-legal-qualification",
+          "politics.externality-cost-incidence",
+          "politics.read-civil-agency-submission-within-authority",
+          "politics.separate-judicial-appointment-from-court-organization"
+        ]
+      },
+      {
+        "subject": "历史",
+        "edition": "康科迪亚大学历史系（选修写作读物）",
+        "volume": "历史写作指南",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "history.historical-paper-footnotes-and-adverse-evidence-revision"
+        ]
+      },
+      {
+        "subject": "历史",
+        "edition": "罗格斯大学历史系（选修写作读物）",
+        "volume": "历史论文写作指南",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "history.historical-paper-footnotes-and-adverse-evidence-revision"
+        ]
+      },
+      {
+        "subject": "数学",
+        "edition": "Math Is Fun（拓展读物）",
+        "volume": "Ratios",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "math.ratio-allocation"
+        ]
+      },
+      {
+        "subject": "数学",
+        "edition": "莱斯大学 OpenStax 开放教材 · 选修拓展",
+        "volume": "University Physics Volume 1",
+        "registered_topics": 1,
+        "observation_only": 0,
+        "with_page_reference": 0,
+        "with_page_anchored_practice": 0,
+        "missing_practice_topic_ids": [
+          "math.elective-identify-standing-string-modes-from-nodes-and-frequencies"
+        ]
+      },
+      {
+        "subject": "科学",
+        "edition": "人教/鄂教版（2017课标）",
+        "volume": "四年级下册",
+        "registered_topics": 46,
+        "observation_only": 0,
+        "with_page_reference": 36,
+        "with_page_anchored_practice": 33,
+        "missing_practice_topic_ids": [
+          "science.air-flow-wind-indicator",
+          "science.animal-background-matching-paper-model",
+          "science.cloud-movement-fixed-landmark",
+          "science.habitat-conditions-use-evidence-not-guess",
+          "science.hazard-map-route-exposure",
+          "science.interval-rain-depth-after-a-gauge-reset",
+          "science.plant-wilt-recovery-evidence",
+          "science.rain-temperature-cloud-daytime-caution",
+          "science.seedling-bend-light-direction-control",
+          "science.silkworm-egg-hatching-observation",
+          "science.silkworm-rearing-conditions-and-hygiene",
+          "science.small-current-wind-tool-fan-vs-fluid",
+          "science.timer-defined-start-finish"
+        ]
+      }
+    ],
+    "priority_nine": {
+      "topics": 8469,
+      "paired": 8467,
+      "diagnostic_questions": 98854
+    },
+    "other_eight": {
+      "topics": 2466,
+      "paired": 1504,
+      "diagnostic_questions": 7143
+    },
+    "volume_coverage": {
+      "edition_volume_groups": 1168,
+      "groups_with_missing_practice": 504,
+      "priority_nine": {
+        "subject_edition_volume_groups": 771,
+        "groups_with_missing_practice": 274,
+        "unpaired_topic_volume_placements": 481
+      },
+      "other_eight": {
+        "subject_edition_volume_groups": 325,
+        "groups_with_missing_practice": 230,
+        "unpaired_topic_volume_placements": 1534
+      }
+    },
+    "official_html_sections": 4,
+    "strict_paged_activities": 6,
+    "sources": {
+      "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3087/site/attach/0/6f27fd7a9a154a968d5e97d64586570b.pdf": {
+        "sha256": "c292a3cc908c83fe4b63677e347b24755ab88ce22a26698e4405ee506650dc07",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3087/site/attach/0/6f27fd7a9a154a968d5e97d64586570b.pdf",
+        "sampled_bytes": 936451,
+        "matched_ranges": 1
+      },
+      "https://zwgk.mct.gov.cn/zfxxgkml/hybz/202012/W020200928518906968625.pdf": {
+        "sha256": "bfaa2ee8ab0accfe5a2ebbdd5fc088ccd03ebd274888fcdf004ac6a414f1d454",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://zwgk.mct.gov.cn/zfxxgkml/hybz/202012/W020200928518906968625.pdf",
+        "sampled_bytes": 3417022,
+        "matched_ranges": 1
+      },
+      "https://www.pbc.gov.cn/zhengcehuobisi/125207/125227/125957/5347949/ad0bc3efe0234fed8cc6260a134a6e95/2025022618190099812.pdf": {
+        "sha256": "1a642956b21b758c04ae002a2eda12e12d64a4c00ff7a2e39201e75e9ba73ea3",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125227/125957/5347949/ad0bc3efe0234fed8cc6260a134a6e95/2025022618190099812.pdf",
+        "sampled_bytes": 1270128,
+        "matched_ranges": 1
+      },
+      "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199.t/zh-CN/1664451235049/transcode/image/104.jpg": {
+        "sha256": "56a4ea2afaaaefc09c3923ce3cc38ce52a43baf0db2758c646ac0daa3214524f",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199.t/zh-CN/1664451235049/transcode/image/104.jpg",
+        "sampled_bytes": 410098,
+        "matched_ranges": 1
+      },
+      "https://www.concordia.ca/artsci/history/student-life/undergraduate-advising/writing-guide.html": {
+        "sha256": "6bfa90c9f630d6946ab9e86d1782fcdef91f5a561fe9f6fe30d2478bf6452835",
+        "method": "independent complete publisher response and raw section SHA-256 comparison",
+        "retrieved_from": "https://www.concordia.ca/artsci/history/student-life/undergraduate-advising/writing-guide.html",
+        "sampled_bytes": 33300,
+        "matched_ranges": 1
+      },
+      "https://history.rutgers.edu/academics/undergraduate/writing-historical-essays": {
+        "sha256": "a82718cfa9c689edee7b1404e0175f70668d9b8fcf71494d15af9f8e5e2e831a",
+        "method": "independent complete publisher response and raw section SHA-256 comparison",
+        "retrieved_from": "https://history.rutgers.edu/academics/undergraduate/writing-historical-essays",
+        "sampled_bytes": 14092,
+        "matched_ranges": 1
+      },
+      "https://www.mathsisfun.com/numbers/ratio-share.html": {
+        "sha256": "48a3879af1cf060228d68396dc17b67e58bef2621529ab4979c194fb5fb6662c",
+        "method": "independent complete publisher response and raw section SHA-256 comparison",
+        "retrieved_from": "https://www.mathsisfun.com/numbers/ratio-share.html",
+        "sampled_bytes": 2499,
+        "matched_ranges": 1
+      },
+      "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance": {
+        "sha256": "083f0d039aa86a9862dc446c8f27c5c63c473bdfef3529aef9d73e308ceef42c",
+        "method": "independent complete publisher response and raw section SHA-256 comparison",
+        "retrieved_from": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance",
+        "sampled_bytes": 77944,
+        "matched_ranges": 1
+      },
+      "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/00af1648-7893-427d-a8e2-ec26cd73da47.t/zh-CN/1772437175046/transcode/image/49.jpg": {
+        "sha256": "16b1efc7112a3bffd3cf699130b72ac32a9d1c404ffe663068fd80ec7818d39a",
+        "method": "complete independently streamed HTTP GET and SHA-256",
+        "retrieved_from": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/00af1648-7893-427d-a8e2-ec26cd73da47.t/zh-CN/1772437175046/transcode/image/49.jpg",
+        "sampled_bytes": 592526,
+        "matched_ranges": 1
+      }
+    },
+    "verification": {
+      "release_sha256": "bf60db0e25dda66b3d2eb12d1a2403edb8b99d1b50319e5876b914cb05e50f07",
+      "rust_tests": 193,
+      "format": true,
+      "clippy": true,
+      "coverage_enforced": true,
+      "coverage_tables": true,
+      "dag": true,
+      "weak_components": 1,
+      "isolated_topics": 0,
+      "students": {
+        "http_requests": 188,
+        "interrupted": 10,
+        "edges": 5,
+        "activities": 10,
+        "correct_grades": 40,
+        "incorrect_grades_with_feedback": 20,
+        "completed_corrected_retries": 10,
+        "resumed_after_restart": 10,
+        "browser_graded": 20,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 10,
+        "browser_history_resumed": 10,
+        "separate_platform_and_direct_url": 8,
+        "sole_direct_url": 2
+      },
+      "sqlite": {
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "learners": 71,
+        "completed_two_answer_sessions": 144,
+        "activities_with_correct_and_incorrect_sqlite_evidence": 36,
+        "distinct_question_pairs": 23,
+        "all_answers_and_feedback_match_canonical": true
+      },
+      "legacy_students": {
+        "http_requests": 216,
+        "interrupted": 12,
+        "edges": 0,
+        "activities": 12,
+        "correct_grades": 48,
+        "incorrect_grades_with_feedback": 24,
+        "completed_corrected_retries": 12,
+        "resumed_after_restart": 12,
+        "browser_graded": 24,
+        "browser_audio_plays": 2,
+        "browser_incorrect": 12,
+        "browser_history_resumed": 12,
+        "separate_platform_and_direct_url": 11,
+        "sole_direct_url": 1
+      },
+      "representative_api_requests": {
+        "nine": 47,
+        "other-live": 50,
+        "special": 133
+      },
+      "source_files_verified": 9,
+      "grade_filters": [
+        {
+          "subject": "体育与健康",
+          "grade": 6,
+          "volumes": 12
+        },
+        {
+          "subject": "历史",
+          "grade": 12,
+          "volumes": 33
+        },
+        {
+          "subject": "思想政治",
+          "grade": 10,
+          "volumes": 13
+        },
+        {
+          "subject": "思想政治",
+          "grade": 11,
+          "volumes": 18
+        },
+        {
+          "subject": "思想政治",
+          "grade": 12,
+          "volumes": 61
+        },
+        {
+          "subject": "数学",
+          "grade": 6,
+          "volumes": 6
+        },
+        {
+          "subject": "数学",
+          "grade": 12,
+          "volumes": 79
+        },
+        {
+          "subject": "科学",
+          "grade": 4,
+          "volumes": 8
+        },
+        {
+          "subject": "英语",
+          "grade": 0,
+          "volumes": 0
+        }
+      ],
+      "unknown_grades_rejected": true,
+      "page_references_verified": 5,
+      "official_web_sections_verified": 4,
+      "relation_scope": {
+        "topics": 24503,
+        "links": 34553,
+        "same": 29145,
+        "cross": 5408,
+        "priority": [
+          {
+            "subject": "英语",
+            "same": 1139,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "数学",
+            "same": 4949,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "技术与工程",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "语文",
+            "same": 526,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "西班牙语",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "物理",
+            "same": 946,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "日语",
+              "生物",
+              "科学",
+              "艺术",
+              "英语"
+            ]
+          },
+          {
+            "subject": "化学",
+            "same": 590,
+            "linked_subjects": [
+              "体育与健康",
+              "信息科技",
+              "历史",
+              "地理",
+              "技术与工程",
+              "数学",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          },
+          {
+            "subject": "生物",
+            "same": 798,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "劳动",
+              "化学",
+              "历史",
+              "地理",
+              "数学",
+              "日语",
+              "物理",
+              "科学",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "历史",
+            "same": 1532,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "地理",
+              "德语",
+              "思想政治",
+              "数学",
+              "日语",
+              "法语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "地理",
+            "same": 1028,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "化学",
+              "历史",
+              "思想政治",
+              "数学",
+              "日语",
+              "物理",
+              "生物",
+              "科学",
+              "艺术",
+              "英语",
+              "语文",
+              "道德与法治"
+            ]
+          },
+          {
+            "subject": "道德与法治",
+            "same": 281,
+            "linked_subjects": [
+              "体育与健康",
+              "俄语",
+              "信息科技",
+              "劳动",
+              "历史",
+              "地理",
+              "学前发展与幼小衔接",
+              "思想政治",
+              "数学",
+              "生物",
+              "科学",
+              "综合实践活动",
+              "艺术",
+              "英语",
+              "语文"
+            ]
+          }
+        ],
+        "worked_edges": [
+          {
+            "edge": {
+              "prerequisite": "math.sample-representativeness",
+              "unlocks": "politics.public-deliberation-feedback-cycle",
+              "strength": "helpful",
+              "reason": "先识别问卷发放渠道遗漏哪些人，再按公共图书馆评估标准核对不同读者的覆盖与两轮抽样可比性，避免把样本构成变化解释为服务改善。"
+            },
+            "subjects": [
+              "数学",
+              "思想政治"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "physics.mechanical-wave-speed-wavelength",
+              "unlocks": "math.elective-identify-standing-string-modes-from-nodes-and-frequencies",
+              "strength": "helpful",
+              "reason": "先把波速、频率和波长对应起来，再将固定两端弦允许的波长2L/n代入，解释谐波为何是基频的整数倍。"
+            },
+            "subjects": [
+              "物理",
+              "数学"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "math.ratio-allocation",
+              "unlocks": "physics.trace-household-energy-through-supplier-and-carrier",
+              "strength": "helpful",
+              "reason": "按比例分摊前先界定同一整体，再把同期间交付电量按来源份额归属；额外数量和不同计量边界不能直接并入原整体。"
+            },
+            "subjects": [
+              "数学",
+              "物理"
+            ],
+            "cross_subject": true
+          },
+          {
+            "edge": {
+              "prerequisite": "science.moon-shapes-and-lunar-dates",
+              "unlocks": "science.moon-phase-viewing-geometry",
+              "reason": "先按日期记录月相外观，再用日、地、月位置模型解释可见亮部的变化。",
+              "strength": "helpful"
+            },
+            "subjects": [
+              "科学",
+              "科学"
+            ],
+            "cross_subject": false
+          },
+          {
+            "edge": {
+              "prerequisite": "math.fraction-unit-compare-same-whole",
+              "unlocks": "science.moon-phase-viewing-geometry",
+              "reason": "先确定两个模型各自相等的整圆面积，再比较在两个站位看见的亮部比例。",
+              "strength": "helpful"
+            },
+            "subjects": [
+              "数学",
+              "科学"
+            ],
+            "cross_subject": true
+          }
+        ],
+        "confirmed_both_endpoints": true,
+        "application": "HTTP /api/topics/{id}/graph"
+      },
+      "book_scope": {
+        "passed": true,
+        "all_12_grades_checked_per_activity": true,
+        "explicit_grade_inclusions": 10,
+        "wrong_grade_exclusions": 110,
+        "new_questions": 5,
+        "unchanged_questions": 15
+      },
+      "edge_cleanup": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r93-qa-run-20261210-193151-883975\\edge-work",
+        "system_edge_processes_at_check": 9,
+        "windows_job_launches": 1
+      },
+      "unchanged_questions_replayed": 15,
+      "unchanged_audio_replayed": {},
+      "originals_kept": true,
+      "original_chapter_aliases": 11,
+      "compiled_question_types": {
+        "choice": 18,
+        "number": 2
+      },
+      "independent_post_exit_cleanup": {
+        "checked_at": "2026-12-10T19:37:28.018808-08:00",
+        "system_edge_count": 0,
+        "owned_r93_qa_runner_node_service_count": 0,
+        "original_cleanup_system_edge_count": 9,
+        "target_edge_profiles": 0,
+        "owned_edge_profiles": 0
+      },
+      "publisher_section_replays": {
+        "https://www.concordia.ca/artsci/history/student-life/undergraduate-advising/writing-guide.html": {
+          "status": 200,
+          "full_file_match": true,
+          "matched_ranges": 1,
+          "sections": [
+            {
+              "reference": "https://www.concordia.ca/artsci/history/student-life/undergraduate-advising/writing-guide.html#content_main_accordion_panel_1131912934",
+              "local_start": 74280,
+              "remote_start": 74280,
+              "bytes": 33300,
+              "sha256": "145a0adbd006e3fb8b89875e3a41bd0f92bca8c49c6355210c3f9682c6624043"
+            }
+          ]
+        },
+        "https://history.rutgers.edu/academics/undergraduate/writing-historical-essays": {
+          "status": 200,
+          "full_file_match": false,
+          "matched_ranges": 1,
+          "sections": [
+            {
+              "reference": "https://history.rutgers.edu/academics/undergraduate/writing-historical-essays",
+              "local_start": 43217,
+              "remote_start": 43217,
+              "bytes": 14092,
+              "sha256": "ca02cf161f882bd8f66987b316d0b73d218b7afca466ea1812983827d998ae26"
+            }
+          ]
+        },
+        "https://www.mathsisfun.com/numbers/ratio-share.html": {
+          "status": 200,
+          "full_file_match": true,
+          "matched_ranges": 1,
+          "sections": [
+            {
+              "reference": "https://www.mathsisfun.com/numbers/ratio-share.html",
+              "local_start": 4207,
+              "remote_start": 4207,
+              "bytes": 2499,
+              "sha256": "2c4301a9a97d0b134452a52b053bf6aa56701945d1cd6bc5256d990683f6a66c"
+            }
+          ]
+        },
+        "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance": {
+          "status": 200,
+          "full_file_match": true,
+          "matched_ranges": 1,
+          "sections": [
+            {
+              "reference": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance#fs-id1165037074409",
+              "local_start": 102053,
+              "remote_start": 102053,
+              "bytes": 77944,
+              "sha256": "0aafd9f4d658c60e206efaab69beb84fd06c5b07514a079ea7f93de553de0351"
+            }
+          ]
+        }
+      }
+    },
+    "indexes": [
+      "content/standards/STATUS.md",
+      "content/textbooks/history-historical-methods-in-original-texts.md",
+      "content/textbooks/math-publisher-web-selections.md",
+      "content/textbooks/math-senior-historical-and-extension.md",
+      "content/textbooks/politics-senior-pep.md",
+      "content/textbooks/politics-senior-source-readings.md",
+      "content/textbooks/science-pep-hubei-grade4-lower-2019.md"
+    ],
+    "scope": "高中思想政治、小学月相模型、历史研究写作和数学选读。"
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,469 个知识点，8,467 个已有同页基础和迁移题。九科按版本册次仍有 481 处待配，其他八科另有 963 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
+    "subject": "优先九科登记 8,469 个知识点，8,467 个已有同页基础和迁移题。九科按版本册次仍有 481 处待配，其他八科另有 962 个在库点待配。继续核对正式教材、课堂取证与跨学科关系，最后补其余小语种。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。地理 644 个在库知识点均有原页题组。九科余下 12 个待配题组的点均在高中生物，其中 7 个尚缺原页定位。按课程清单另核缺失内容和图谱关系。之后继续其他普通学科，其余小语种排最后。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

@@ -178,3 +178,7 @@
 | --- | --- |
 | [印刷第41页](https://assets.openstax.org/oscms-prodcms/media/documents/IntroductionToSociology2e-OP_tbTLqMj.pdf#page=49) | 用档案、访谈与直接观察核对同一个案 |
 | [印刷第46页](https://assets.openstax.org/oscms-prodcms/media/documents/IntroductionToSociology2e-OP_tbTLqMj.pdf#page=54) | 按资料能回答的问题分别解读自陈、现场行为与记录 |
+
+## OpenStax 固定弦谐波网页选练
+
+《University Physics Volume 1》第16.6节新增一个同原文栏目题对，复用两道既有题。图16.29与式16.15–16.16支持从波节、波腹和频谱核对谐波序号。该项按出版方网页栏目计数，严格分页缺口仍保留。 [选练范围与原文](math-publisher-web-selections.md)

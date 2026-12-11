@@ -1835,6 +1835,51 @@
           "grade": 4,
           "unit": "第四单元 地球 太阳 月球",
           "chapter": "第14课 月相的变化"
+        },
+        {
+          "name": "人教/鄂教版（2017课标）",
+          "volume": "四年级下册",
+          "band": "小学",
+          "grade": 4,
+          "unit": "第四单元 地球 太阳 月球",
+          "chapter": "第14课 月相的变化 · 第46页 · 保持受光方向，用站位解释可见亮部",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=00af1648-7893-427d-a8e2-ec26cd73da47&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/00af1648-7893-427d-a8e2-ec26cd73da47.t/zh-CN/1772437175046/transcode/image/49.jpg",
+          "location": "印刷第 46 页（国家平台第 49 图）。印刷第46页含按日期排列的月相照片及四站位模型。小球亮面始终朝向来光方向，不同站位记录可见亮部。",
+          "diagnostic_questions": [
+            "science.moon-phase-viewing-geometry.q1",
+            "science.moon-phase-viewing-geometry.q2"
+          ]
+        },
+        {
+          "name": "人教/鄂教版（2017课标）",
+          "volume": "四年级下册",
+          "band": "小学",
+          "grade": 4,
+          "unit": "第四单元 地球 太阳 月球",
+          "chapter": "第14课 月相的变化 · 第46页 · 用相同大小的可见圆面比较亮部比例",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=00af1648-7893-427d-a8e2-ec26cd73da47&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/00af1648-7893-427d-a8e2-ec26cd73da47.t/zh-CN/1772437175046/transcode/image/49.jpg",
+          "location": "印刷第 46 页（国家平台第 49 图）。印刷第46页含按日期排列的月相照片及四站位模型。小球亮面始终朝向来光方向，不同站位记录可见亮部。将可见圆面均分为若干份比较亮部比例是配套选练。",
+          "diagnostic_questions": [
+            "science.moon-phase-viewing-geometry.pep4l-moon-p46-01",
+            "science.moon-phase-viewing-geometry.pep4l-moon-p46-02"
+          ]
+        },
+        {
+          "name": "人教/鄂教版（2017课标）",
+          "volume": "四年级下册",
+          "band": "小学",
+          "grade": 4,
+          "unit": "第四单元 地球 太阳 月球",
+          "chapter": "第14课 月相的变化",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=00af1648-7893-427d-a8e2-ec26cd73da47&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/00af1648-7893-427d-a8e2-ec26cd73da47.t/zh-CN/1772437175046/transcode/image/49.jpg",
+          "location": "印刷第 46 页（国家平台第 49 图）。印刷第46页含按日期排列的月相照片及四站位模型。小球亮面始终朝向来光方向，不同站位记录可见亮部。",
+          "diagnostic_questions": [
+            "science.moon-phase-viewing-geometry.q1",
+            "science.moon-phase-viewing-geometry.q2"
+          ]
         }
       ]
     },
@@ -41380,6 +41425,18 @@
       "unlocks": "science.ocean-resources-and-shared-space",
       "strength": "helpful",
       "reason": "海洋资源的可再生性与补充时间有关；用这一分类可解释同一海图上的鱼类捕捞为何要按海域与季节管理。"
+    },
+    {
+      "prerequisite": "science.moon-shapes-and-lunar-dates",
+      "unlocks": "science.moon-phase-viewing-geometry",
+      "reason": "先按日期记录月相外观，再用日、地、月位置模型解释可见亮部的变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.fraction-unit-compare-same-whole",
+      "unlocks": "science.moon-phase-viewing-geometry",
+      "reason": "先确定两个模型各自相等的整圆面积，再比较在两个站位看见的亮部比例。",
+      "strength": "helpful"
     }
   ],
   "questions": [
@@ -91584,6 +91641,36 @@
       "correct": 1,
       "hint": "区分“能够更新”和“以任意速度更新”。",
       "feedback": "可再生资源的补充有条件、有时间尺度。读局部管理规则还须核对海域和日期。"
+    },
+    {
+      "prompt": "把相同大小的两个模拟月面各均分为 8 份。位置甲看见 2 份亮，位置乙看见 4 份亮。哪处看见的亮部约占圆面的一半？",
+      "options": [
+        "只有甲",
+        "只有乙",
+        "甲、乙都是"
+      ],
+      "correct": 1,
+      "feedback": "乙看见 4/8 亮，即 1/2。甲看见 2/8，即 1/4。两个圆面的面积相同。",
+      "id": "science.moon-phase-viewing-geometry.pep4l-moon-p46-01",
+      "topic": "science.moon-phase-viewing-geometry",
+      "transfer": false,
+      "type": "choice",
+      "hint": "先找到每幅圆面里亮部占几份。"
+    },
+    {
+      "prompt": "同一灯光下，甲从正对来光一侧看见模型小球几乎全亮，乙走到侧面后看见约一半亮。哪种解释符合模型？",
+      "options": [
+        "小球在乙移动时变成了半圆",
+        "乙走动后灯只能照到小球的四分之一",
+        "乙眼前的圆面中亮部占比变小，小球朝光的一侧依旧亮着"
+      ],
+      "correct": 2,
+      "feedback": "光仍照亮小球朝光的一侧。乙从侧面看时，眼前圆面中的未受光部分增多。",
+      "id": "science.moon-phase-viewing-geometry.pep4l-moon-p46-02",
+      "topic": "science.moon-phase-viewing-geometry",
+      "transfer": true,
+      "type": "choice",
+      "hint": "分别考虑整个球和观察者看到的圆面。"
     }
   ]
 }
