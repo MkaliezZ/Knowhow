@@ -123414,6 +123414,40 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.elective-recalculate-a-year-to-year-difference-after-a-statistical-release-revises-one-year",
+      "title": "在GDP统计表的核算数修订后重算两年差额",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "选修 C 类 · 数学模型",
+      "section": "时间与国内生产总值",
+      "goal": "按统计表脚注区分初步核算与最终核实，保留发布版本和单位，并重算有数据变更的年份差额。",
+      "explanation": "先记录同一张表的指标、年份和金额单位，并把初步核算、最终核实和历史修订分别标明。若后一版更改某个年份的值，把相关差额重新算一遍，并注明前后使用的发布版本。比较实际产出增速还要查价格口径。",
+      "source": "moe-senior-math-2025",
+      "aliases": [
+        "GDP初步核算数",
+        "GDP最终核实数",
+        "跨版本年度差额"
+      ],
+      "editions": [
+        {
+          "name": "中国人民银行金融稳定分析小组公开报告 · 选修拓展",
+          "volume": "中国金融稳定报告（2026）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "附表1 主要宏观经济指标",
+          "chapter": "印刷第 91 页 · 更新发布版本后重算差额",
+          "location": "报告印刷第 91 页（文件第 99 页）。阅读附表 1 的 GDP 行和两条脚注，再用给定的模拟修订量重算相邻两年差额。",
+          "reference": "https://image.cls.cn/admin/20261127/pdf/fpFtoUeNRSbp/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C%E5%8F%91%E5%B8%83%E3%80%8A%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E7%A8%B3%E5%AE%9A%E6%8A%A5%E5%91%8A%EF%BC%882026%EF%BC%89%E3%80%8B.pdf#page=99",
+          "reader": "https://fec.mofcom.gov.cn/article/zyfw/hybg/qtbg/202611/9684.html",
+          "diagnostic_questions": [
+            "math.elective-recalculate-a-year-to-year-difference-after-a-statistical-release-revises-one-year.r118-p91-basic",
+            "math.elective-recalculate-a-year-to-year-difference-after-a-statistical-release-revises-one-year.r118-p91-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -156356,6 +156390,18 @@
       "unlocks": "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse",
       "strength": "helpful",
       "reason": "先知道逆矩阵的单位乘积检验，再用二阶行列式判断公式何时可用并构造能通过检验的逆。"
+    },
+    {
+      "prerequisite": "math.elective-recalculate-a-year-to-year-difference-after-a-statistical-release-revises-one-year",
+      "unlocks": "math.elective-estimate-an-economic-time-trend-with-comparable-year-and-price-bases",
+      "strength": "helpful",
+      "reason": "先按发布版本核对各年金额及修订，再用同一套历史数值拟合趋势和比较残差。"
+    },
+    {
+      "prerequisite": "math.elective-recalculate-a-year-to-year-difference-after-a-statistical-release-revises-one-year",
+      "unlocks": "geography.china-marine-economy-value-added-and-comparison-denominators",
+      "strength": "helpful",
+      "reason": "把核算状态、发布版本和金额单位随数值一起登记，再读取海洋经济公报的增加值、份额与增速口径。"
     }
   ],
   "questions": [
@@ -472525,6 +472571,33 @@
       "topic": "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse",
       "transfer": true,
       "textbook_only": false
+    },
+    {
+      "id": "math.elective-recalculate-a-year-to-year-difference-after-a-statistical-release-revises-one-year.r118-p91-basic",
+      "topic": "math.elective-recalculate-a-year-to-year-difference-after-a-statistical-release-revises-one-year",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "按《2026 年中国金融稳定报告》附表 1 的注 1、注 2，以下哪一条能作为引用 2023 年和 2025 年 GDP 时的数据说明？",
+      "options": [
+        "本表 2023 年列最终核实数，属于说明中已系统修订的年份。2025 年列初步核算数。",
+        "两年都是初步核算数，因此可以与任何早期发布的表格直接拼接。",
+        "2023 年为初步核算数。2025 年已经最终核实，后续版本无需再检查。"
+      ],
+      "correct": 0,
+      "hint": "把注 1 的核算状态与注 2 的修订年份分别配到表头。",
+      "feedback": "表下注明 2021 至 2024 年为最终核实数，2025 年为初步核算数，2023 年及以往年度曾系统修订。"
+    },
+    {
+      "id": "math.elective-recalculate-a-year-to-year-difference-after-a-statistical-release-revises-one-year.r118-p91-transfer",
+      "topic": "math.elective-recalculate-a-year-to-year-difference-after-a-statistical-release-revises-one-year",
+      "type": "number",
+      "transfer": true,
+      "value": 52613.0,
+      "tolerance": 0.1,
+      "unit": "亿元",
+      "prompt": "附表 1 列 2024 年 GDP 为 1348066.2 亿元、2025 年为 1401879.2 亿元。课堂模拟中，后一版把 2025 年的数据调低 1200 亿元，2024 年数值照旧。按这套更新后的数值，2025 年较 2024 年的表列金额多多少亿元？",
+      "hint": "先从 2025 年初步核算值减去模拟调整额，再减去相同口径下的 2024 年值。",
+      "feedback": "模拟更新后相差 1401879.2－1200－1348066.2＝52613 亿元。原表的差额为 53813 亿元。发布版本变动会改变表列差额。"
     }
   ]
 }

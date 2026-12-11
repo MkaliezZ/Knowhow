@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,527 个知识点，其中 8,526 个可从同一原页完成基础题和迁移题。余下 1 个在高中生物。按版本和册次核对，九科还有 424 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,528 个知识点，其中 8,527 个可从同一原页完成基础题和迁移题。余下 1 个在高中生物。按版本和册次核对，九科还有 416 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、语文、地理、数学增加 9 个选练入口。英语用两份 BBC 讲义练过去完成时与反意疑问句。高一语文增加访谈、语体转换、文学短评和会议纪要四组练习。地理阅读 RCEP 协定序言和原产地证明条款。数学用报告脚注区分核算状态，在给定模拟修订后重算两个年份的差额。新增 1 个知识点、8 道诊断题和 3 条图谱关系，其中 2 条跨学科。复用 10 道已有题。补齐已登记的 8 处册次题组缺口。 [英语基础与实用类](../../content/textbooks/english-senior-school-elective-foundation-and-practical-standard-practice.md) · [高中实用性读写](../../content/textbooks/chinese-senior-practical-writing.md) · [RCEP 协定选练](../../content/textbooks/geography-senior-regional-cooperation-and-school-surveys.md#从-rcep-协定序言到原产资格与证明) · [统计报告版本](../../content/textbooks/math-senior-pep-a-selective-third-volume.md#统计公报选练核对-gdp-数据版本)
 
 英语、地理、生物增加 15 个选练入口。高中英语配上八处基础类课标练习和一组实用听辨。地理用卫星手册判读波段与像元，并用 NASA 影像比较同一湖盆的积水。生物练习区分生态恢复阈值、局地稀少和受威胁风险。新增 0 个知识点、2 道诊断题和 1 条图谱关系，其中 1 条跨学科。复用 28 道已有题。补齐已登记的 12 处册次题组缺口。 [英语基础与实用类](../../content/textbooks/english-senior-school-elective-foundation-and-practical-standard-practice.md) · [地理卫星影像](../../content/textbooks/geography-senior-observation-and-map-reading.md#卫星传感器与同一区域的两期影像) · [生物生态资料](../../content/textbooks/biology-conservation-monitoring-page-practice.md)
 

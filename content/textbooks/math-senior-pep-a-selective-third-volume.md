@@ -93,3 +93,9 @@
 | 部分中英文词汇索引 | [组合（combination）（147）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=152) · [贝叶斯公式（Bayes formula）（147）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=152) · [负相关（negative correlation）（147）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=152) |
 | 部分中英文词汇索引 | [超几何分布（hypergeometric distribution）（147）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=152) · [连续型随机变量（continuous random variable）（147）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=152) · [随机变量（random variable）（147）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=152) |
 | 部分中英文词汇索引 | [零假设（null hypothesis）（147）](https://jks-ai.bdfz.net/pdf/ffaba6c3-497d-47b0-b91a-784f43625507#page=152) |
+
+## 统计公报选练：核对 GDP 数据版本
+
+高三数学的选修拓展加入一组报告练习。先阅读附表 1 的 GDP 行和脚注，再在题设的模拟修订下重算相邻年份差额。附表保留各年份的核算状态，价格口径的比较另从统计公报查证。
+
+- 印刷第 91 页 · 更新发布版本后重算差额。报告印刷第 91 页（文件第 99 页）。阅读附表 1 的 GDP 行和两条脚注，再用给定的模拟修订量重算相邻两年差额。 [原页](https://image.cls.cn/admin/20261127/pdf/fpFtoUeNRSbp/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C%E5%8F%91%E5%B8%83%E3%80%8A%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E7%A8%B3%E5%AE%9A%E6%8A%A5%E5%91%8A%EF%BC%882026%EF%BC%89%E3%80%8B.pdf#page=99)

@@ -28156,6 +28156,21 @@
             "geography.china-trade-opening-rcep-origin-and-supply-chain-response.q1",
             "geography.china-trade-opening-rcep-origin-and-supply-chain-response.rcep-p52-transfer"
           ]
+        },
+        {
+          "name": "东盟秘书处（选修配套协定原件）",
+          "volume": "Regional Comprehensive Economic Partnership Agreement",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修7 政治地理",
+          "chapter": "第三章第 3.22 条 · 对照原产资格与凭证",
+          "location": "商务部门公布的同一协定分章英文本，第 20 文件页，原页标 3-20。按一般情形核查货物的原产资格与申请时的有效证明。",
+          "reference": "https://fta.mofcom.gov.cn/upload/agreementFiles/rcep/rceppdf/d3z_en.pdf#page=20",
+          "reader": "https://fta.mofcom.gov.cn/channel/rcep.shtml",
+          "diagnostic_questions": [
+            "geography.china-trade-opening-rcep-origin-and-supply-chain-response.q1",
+            "geography.china-trade-opening-rcep-origin-and-supply-chain-response.r118-rcep-322-transfer"
+          ]
         }
       ]
     },
@@ -28247,6 +28262,21 @@
           "reference": "https://jks-ai.bdfz.net/pdf/9cee6cbd-4ce9-43a2-b884-895dafd832af#page=103",
           "diagnostic_questions": [
             "geography.asean-regional-organization-rcep-agreement-and-wto-functions.world-economy-basic",
+            "geography.asean-regional-organization-rcep-agreement-and-wto-functions.q3"
+          ]
+        },
+        {
+          "name": "东盟秘书处（选修配套协定原件）",
+          "volume": "Regional Comprehensive Economic Partnership Agreement",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修7 政治地理",
+          "chapter": "协定序言 · 谈判背景、区域范围与多边规则",
+          "location": "英文本序言印刷第 1 页（文件第 5 页）。区分启动谈判背景、东盟区域范围和世贸组织规则。",
+          "reference": "https://fta.mofcom.gov.cn/upload/agreementFiles/rcep/rceppdf/xy_en.pdf#page=5",
+          "reader": "https://fta.mofcom.gov.cn/channel/rcep.shtml",
+          "diagnostic_questions": [
+            "geography.asean-regional-organization-rcep-agreement-and-wto-functions.r118-preamble-basic",
             "geography.asean-regional-organization-rcep-agreement-and-wto-functions.q3"
           ]
         }
@@ -111964,6 +111994,38 @@
       "correct": 0,
       "hint": "先区分图中的波长和原生像元尺寸，再到正文找重访间隔。",
       "feedback": "B4 的中心波长约 665 纳米，B8 约 842 纳米。二者在该手册图中均为 10 米原生像元。5 天是手册给出的双星配置重访间隔。"
+    },
+    {
+      "id": "geography.asean-regional-organization-rcep-agreement-and-wto-functions.r118-preamble-basic",
+      "topic": "geography.asean-regional-organization-rcep-agreement-and-wto-functions",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "RCEP 序言回顾 2012 年启动谈判的声明，提到印度，并另提到既有的世贸组织权利和义务。根据该页，给这段材料加什么说明最准确？",
+      "options": [
+        "可把谈判启动时提到的国家直接作为协定签署方名册。",
+        "序言交代区域协定的谈判和多边贸易背景。签署方身份可以另查协定签署页。",
+        "序言说明参加 RCEP 可以自动成为东盟成员。"
+      ],
+      "correct": 1,
+      "hint": "区分启动谈判时参与讨论的人、签署协定的各方和已有贸易组织。",
+      "feedback": "序言记录的是谈判背景和既有的世贸组织权利义务。签署与组织成员身份应分别核对。",
+      "textbook_only": true
+    },
+    {
+      "id": "geography.china-trade-opening-rcep-origin-and-supply-chain-response.r118-rcep-322-transfer",
+      "topic": "geography.china-trade-opening-rcep-origin-and-supply-chain-response",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "课堂模拟中，甲乙两家供应商都从成员方发货。甲的货物已按商品规则核定原产资格，且进口申报时持有效证明。乙只提供发运港单据。题设不属于免交证明的情形。依据第 3.22 条，哪一项判断成立？",
+      "options": [
+        "甲和乙的发运地点相同，因此提交的材料足以支持相同结论。",
+        "乙的运输单据比原产资格重要，应优先把乙列为已具备申请依据。",
+        "甲的材料支持其按一般规则申请。对乙还需查商品原产资格和证明。"
+      ],
+      "correct": 2,
+      "hint": "分别检查货物是否具备原产资格，以及进口商在申报时是否持有有效证明。",
+      "feedback": "第 3.22 条把优惠申请与原产资格及证明相联系。发货港口可以说明运输路线，不能单独证明货物符合原产条件。",
+      "textbook_only": true
     }
   ]
 }

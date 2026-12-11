@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "english_foundation_geography_imagery_and_ecology_evidence",
+  "latest_verified_batch": "english_structure_chinese_required_rcep_and_statistical_revisions",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -68939,8 +68939,290 @@
       "isolated_topics": 0
     }
   },
+  "english_structure_chinese_required_rcep_and_statistical_revisions": {
+    "baseline_commit": "35a80ee1bee5a8b11fa7aa41e36e819a2d72115e",
+    "previous": {
+      "topics": 24563,
+      "diagnostic_questions": 133283,
+      "links": 34699,
+      "cross_subject_links": 5465
+    },
+    "current": {
+      "topics": 24564,
+      "diagnostic_questions": 133291,
+      "links": 34702,
+      "cross_subject_links": 5467
+    },
+    "activities": 9,
+    "scope": "高中校本英语基础类、高一语文必修、政治地理协定读法和高三数学统计表修订。",
+    "priority_nine": {
+      "topics": 8528,
+      "paired": 8527,
+      "diagnostic_questions": 99065
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 8,
+    "strict_book_gaps_before": 1932,
+    "strict_book_gaps_after": 1924,
+    "closures_by_subject": {
+      "地理": 2,
+      "语文": 4,
+      "英语": 2
+    },
+    "volume_coverage": {
+      "priority_nine": 416,
+      "other_eight": 1508
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "2c49ecd13bb52f898b487caa2f89e488cfbcaca7dcd1a9e96bf1995de824927a",
+          "append": "2d7343a0adcbd4bbbf18a1c4871113a252ee6ba13519e6e1d2cf94d28d6ca41a",
+          "verified": "5d83c71c17623267bef8ac2a9436c52d6fde27f6ef9b95024d578cc3e41e8324",
+          "activities": 2,
+          "new_questions": 0,
+          "reused_questions": 4,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://downloads.bbc.co.uk/learningenglish/eiam/unit-1/190719_past_perfect.pdf#page=1",
+            "printed_page": 1,
+            "file_page": 1,
+            "sha256": "a6de5883f60b622cd7c87f63911c5f72ebd6802e8ad14546a8befa08ecd9e86e"
+          },
+          {
+            "url": "https://downloads.bbc.co.uk/learningenglish/towardsadvanced/unit_28/bbc_masterclass_28_question_tags.pdf#page=1",
+            "printed_page": 1,
+            "file_page": 1,
+            "sha256": "b31b01abedbeae2554579f320ee8a94af9e0cf3aad12367f5b5b5f9aacdc0b16"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "基础类",
+            "registered_topics": 17,
+            "observation_only": 0,
+            "with_page_reference": 10,
+            "with_page_anchored_practice": 10,
+            "missing_practice_topic_ids": [
+              "english.advice-letter-respond-to-real-constraint-and-set-review",
+              "english.digraph-sh-ch-th",
+              "english.link-final-consonant-to-next-vowel",
+              "english.restrictive-relative-identification",
+              "english.sentence-pattern-identify-object-complement-and-obligatory-place",
+              "english.short-vowel-decoding",
+              "english.silent-e-vowel-pattern"
+            ]
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      },
+      "chinese": {
+        "proof": {
+          "freeze": "2799a673bc565dd3ea26a99e8f29148bb9911762b8adac6b48fd5feb8cd2c08c",
+          "append": "3a9af8b6fe27e223180da85f85e21c30b09961dbaea988c998d77702725dae02",
+          "verified": "31f6eace86a11183bff5b0138051ae7a04d775442226453c3bbfb80d52f8a413",
+          "activities": 4,
+          "new_questions": 4,
+          "reused_questions": 4,
+          "closed_existing_book_gaps": 4
+        },
+        "printed_originals": [
+          {
+            "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%AF%AD%E6%96%87%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762758227192.pdf#page=18",
+            "printed_page": 15,
+            "file_page": 18,
+            "sha256": "349b50186d42f85fd6e55612a9f4310a50f88e8b726df730d36b75c07e84c444"
+          },
+          {
+            "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%AF%AD%E6%96%87%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762758227192.pdf#page=21",
+            "printed_page": 18,
+            "file_page": 21,
+            "sha256": "349b50186d42f85fd6e55612a9f4310a50f88e8b726df730d36b75c07e84c444"
+          },
+          {
+            "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%AF%AD%E6%96%87%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762758227192.pdf#page=23",
+            "printed_page": 20,
+            "file_page": 23,
+            "sha256": "349b50186d42f85fd6e55612a9f4310a50f88e8b726df730d36b75c07e84c444"
+          },
+          {
+            "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%AF%AD%E6%96%87%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762758227192.pdf#page=25",
+            "printed_page": 22,
+            "file_page": 25,
+            "sha256": "349b50186d42f85fd6e55612a9f4310a50f88e8b726df730d36b75c07e84c444"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "语文",
+            "edition": "Knowhow 高中语文课标补充",
+            "volume": "必修",
+            "registered_topics": 4,
+            "observation_only": 0,
+            "with_page_reference": 4,
+            "with_page_anchored_practice": 4,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 1
+      },
+      "geography": {
+        "proof": {
+          "freeze": "aeb9ce02165273426b58fa4bbf7bcfa4a9ba4ef343e6a3e195a084bffd000558",
+          "append": "2bed5da486e14b07edcc978fc5e699e0590124f5393c9b05a2d7207d63d0e26c",
+          "verified": "19786c86c57bc01c855ef7f57ea85b72548fe80f5ce6e6f7f3cf2e8fa382e9fa",
+          "activities": 2,
+          "new_questions": 2,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://fta.mofcom.gov.cn/upload/agreementFiles/rcep/rceppdf/xy_en.pdf#page=5",
+            "printed_page": 1,
+            "file_page": 5,
+            "sha256": "ef6890bccb4f2100d4071f67e5ebdedd8238fc5358f2ca70dd01c8921c014086"
+          },
+          {
+            "url": "https://fta.mofcom.gov.cn/upload/agreementFiles/rcep/rceppdf/d3z_en.pdf#page=20",
+            "printed_page": 20,
+            "file_page": 20,
+            "sha256": "2cae2efa01c1e934b7e7940c5232ddd377614e49ff9b2e3cee48e4fe9d0f0202"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "东盟秘书处（选修配套协定原件）",
+            "volume": "Regional Comprehensive Economic Partnership Agreement",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 2,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      },
+      "math": {
+        "proof": {
+          "freeze": "efe4479d6def1c1741d4adb66986682a5aba47465e64d6d77cabd03e8e36d2a4",
+          "append": "4c0e5dbfac50725c26dc398ce18f63c7e289830f3d87ece6dd6bbd1b4a7ef808",
+          "verified": "3f9dbe6513547c5a7c2fcc553377ea56481665e593cc852821af4079a1af2987",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://image.cls.cn/admin/20261127/pdf/fpFtoUeNRSbp/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C%E5%8F%91%E5%B8%83%E3%80%8A%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E7%A8%B3%E5%AE%9A%E6%8A%A5%E5%91%8A%EF%BC%882026%EF%BC%89%E3%80%8B.pdf#page=99",
+            "printed_page": 91,
+            "file_page": 99,
+            "sha256": "1548c0d9037f3e8a23abc754bd27f118372b5a704cf42fa6dd37929f684250d6"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "中国人民银行金融稳定分析小组公开报告 · 选修拓展",
+            "volume": "中国金融稳定报告（2026）",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 2,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": [
+              "math.elective-estimate-an-economic-time-trend-with-comparable-year-and-price-bases"
+            ]
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      }
+    },
+    "new_topics": 1,
+    "new_questions": 8,
+    "new_links": 3,
+    "cross_subject_links": 2,
+    "reused_questions": 10,
+    "question_types": {
+      "choice": 17,
+      "number": 1
+    },
+    "retained_source_scope": "英语使用两份明确印刷页码的 BBC 校本外部配套讲义。语文使用 2025 年修订课标原页。地理采用中国自由贸易区服务网公布的同一协定英文本。数学使用《2026 年中国金融稳定报告》完整公开原件，读印刷第 91 页的脚注和表列数。该页的价格口径缺口继续保留。",
+    "verification": {
+      "release_sha256": "a2a68aa4ed8327359e734eadd553484ab5eb3a73e1984b13e5dd7cb6193d4f1f",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 163,
+        "interrupted": 9,
+        "edges": 3,
+        "activities": 9,
+        "correct_grades": 36,
+        "incorrect_grades_with_feedback": 18,
+        "completed_corrected_retries": 9,
+        "resumed_after_restart": 9,
+        "browser_graded": 18,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 9,
+        "browser_history_resumed": 9,
+        "separate_platform_and_direct_url": 9,
+        "sole_direct_url": 0
+      },
+      "sqlite_completed": 96,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r118-qa-run-20261211-102601-860310\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 3,
+      "cross_subject_browser_checks": 2,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "qa_recovery": {
+        "status": "passed",
+        "mode": "saved Edge/HTTP/SQLite evidence plus only unfinished HTTP tail",
+        "initial_browser_launches": 1,
+        "recovery_browser_launches": 0,
+        "original_student_log": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r118-student-qa.log",
+        "original_student_log_sha256": "ba3bc3bbc19ec743e3109323977669b895b6e41049b63c597bf7d4047d4afd15",
+        "success_log": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r118-recovery.log",
+        "sqlite_receipt": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r118-sqlite-offline-recovery.json",
+        "http_tail_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r118-http-tail-20261211-103146",
+        "http_tail_requests": 484,
+        "http_tail_service_pids": [
+          87952
+        ],
+        "http_tail_service_pids_exited": true,
+        "original_artifacts_unchanged": true,
+        "initial_provisional_snapshot_not_final_acceptance": true
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,527 个知识点，8,526 个已有同页基础和迁移题。按版本和册次计，九科仍有 424 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,528 个知识点，8,527 个已有同页基础和迁移题。按版本和册次计，九科仍有 416 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

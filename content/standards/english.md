@@ -1170,4 +1170,4 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 
 四下第 3、12、26、29、57 页可按工作地点与职业问答、才能介绍、正在进行的动作和展台物品选练。五下第 23、59 页分别据活动记录报告志愿经历、选图讲述问题的经过。七页各配两道原创题，教材链接精确到同版整册 PDF 的文件页。 [四年级下册](../textbooks/english-primary-fltrp-grade4-lower.md) · [五年级下册](../textbooks/english-primary-fltrp-grade5-lower.md)
 
-基础类与实用类校本选练补入9个课标原页入口，18道题均沿用原题，定义听辨沿用两段已发布录音。基础类现有8/17个、实用类1/9个知识点具备同页题组；高一至高三可选，原建议年级、旧单元和默认题池保留。[基础类与实用类原页选练](../textbooks/english-senior-school-elective-foundation-and-practical-standard-practice.md)
+基础类与实用类校本选练补入9个课标原页入口，18道题均沿用原题，定义听辨沿用两段已发布录音。基础类另有2个知识点采用 BBC Learning English 有明确页码的外部教学讲义，复用4道原题；基础类现有10/17个、实用类1/9个知识点具备同页题组；高一至高三可选，原建议年级、旧单元和默认题池保留。[基础类与实用类原页选练](../textbooks/english-senior-school-elective-foundation-and-practical-standard-practice.md)
