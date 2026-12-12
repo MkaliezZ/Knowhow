@@ -16320,6 +16320,21 @@
             "english.invention-brief-compare-prototypes-under-stated-constraints.appendix3-thick-basic",
             "english.invention-brief-compare-prototypes-under-stated-constraints.junior-context-02"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第二册",
+          "band": "高中",
+          "unit": "Unit 1 Science and Scientists",
+          "chapter": "Unit 1 Science and Scientists · 印刷第11页 · 依双重要求选择纸质样品",
+          "location": "印刷第11页。印刷第11页 Unit 1 发明项目要求说明发明目的及用途，先讨论哪些理由能支持有用性，再制作并展示。下列纸架样品、重量和测时来自原创课堂简报。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/18.jpg",
+          "diagnostic_questions": [
+            "english.invention-brief-compare-prototypes-under-stated-constraints.r131-selective2-p11-source-basic",
+            "english.invention-brief-compare-prototypes-under-stated-constraints.q3"
+          ],
+          "grade": 11
         }
       ]
     },
@@ -106068,6 +106083,23 @@
       "type": "choice",
       "transfer": false,
       "textbook_only": true
+    },
+    {
+      "id": "english.invention-brief-compare-prototypes-under-stated-constraints.r131-selective2-p11-source-basic",
+      "topic": "english.invention-brief-compare-prototypes-under-stated-constraints",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "第11页要求先说明发明的用途。英语展台需要一个纸架，能托卡片至少2分钟，且自身不超过50克。A: 3 minutes, 45 g. B: 5 minutes, 65 g. Both were tested indoors. 哪句样品说明正确？",
+      "options": [
+        "B meets both requirements because it lasts longer.",
+        "A meets both requirements indoors. Neither test shows how the stands work outdoors.",
+        "A and B are equally light, and both are proven outdoors.",
+        "A is too light to hold the card for two minutes."
+      ],
+      "correct": 1,
+      "hint": "同时对照时长与重量的硬条件，再把未经测试的环境另外列出。",
+      "feedback": "A达到时长下限且没有超重。B虽然更久，却超过重量上限。室内记录不证明室外表现。"
     }
   ]
 }

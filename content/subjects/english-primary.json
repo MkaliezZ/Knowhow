@@ -116543,6 +116543,21 @@
             "english.allowance-ledger-distinguish-balance-from-flow.q1",
             "english.allowance-ledger-distinguish-balance-from-flow.q3"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "必修第三册",
+          "band": "高中",
+          "unit": "Unit 5 The Value of Money",
+          "chapter": "Unit 5 The Value of Money · 印刷第85页 · 区分账本的收入、支出和最后余额",
+          "location": "印刷第85页。印刷第85页 Unit 5 工作簿活动1的第一句直接并列 income 和 expenses，要求用语境理解收支平衡。下面的金额、余额和账本均是原创的教材迁移数据。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bf54b36f-4c75-4c91-8b9c-53ce15e4f903&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/92.jpg",
+          "diagnostic_questions": [
+            "english.allowance-ledger-distinguish-balance-from-flow.r131-required3-p85-source-basic",
+            "english.allowance-ledger-distinguish-balance-from-flow.q3"
+          ],
+          "grade": 10
         }
       ]
     },
@@ -486431,6 +486446,23 @@
       "correct": 2,
       "hint": "对照植物名称、观察日数和已记录的浇水条件。",
       "feedback": "第三项保留同种植物的同一天读数，也注明两个小组使用相同的浇水频率。能比较观察高度，不能由此确认哪种条件造成差异。"
+    },
+    {
+      "id": "english.allowance-ledger-distinguish-balance-from-flow.r131-required3-p85-source-basic",
+      "topic": "english.allowance-ledger-distinguish-balance-from-flow",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "第85页把 income 与 expenses 并列。班级采购小账本本周开始有30元，周中收到15元，买纸用8元、买笔用4元。哪一行区分了收款、支出和最后留下的钱？",
+      "options": [
+        "Income ¥30; expenses ¥15; ending balance ¥12.",
+        "Income ¥15; expenses ¥12; ending balance ¥33.",
+        "Income ¥45; expenses ¥8; ending balance ¥4.",
+        "Income ¥33; expenses ¥15; ending balance ¥12."
+      ],
+      "correct": 1,
+      "hint": "先分开期初的钱、新收到的钱与本周花的钱，再算本周末还剩多少。",
+      "feedback": "本周收入15元、支出12元。开始30元加收入再减支出，周末还有33元。"
     }
   ]
 }

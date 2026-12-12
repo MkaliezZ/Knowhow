@@ -104569,6 +104569,21 @@
             "english.layout-type-hierarchy-disclosure-and-scan-order.q1",
             "english.layout-type-hierarchy-disclosure-and-scan-order.q3"
           ]
+        },
+        {
+          "name": "南非基础教育部十二年级英语学习指导（境外补充）",
+          "volume": "Mind the Gap, English First Additional Language Paper 1, Grade 12",
+          "band": "高中",
+          "unit": "Section C · Visual literacy",
+          "chapter": "Section C · Visual literacy · 印刷第27页 · 让读者扫到活动标题和必要条件",
+          "location": "印刷第27页。南非教育部原指导印刷第27页 Activity 5 要求从广告的目标读者、较大字号及图文证据解释注意顺序。练习使用全新社区传单，不复制原广告。",
+          "reader": "https://www.education.gov.za/LinkClick.aspx?fileticket=1x6NYxCzAnQ%3D&forcedownload=true&mid=2502&portalid=0&tabid=670",
+          "reference": "https://www.education.gov.za/LinkClick.aspx?fileticket=1x6NYxCzAnQ%3D&forcedownload=true&mid=2502&portalid=0&tabid=670#page=45",
+          "diagnostic_questions": [
+            "english.layout-type-hierarchy-disclosure-and-scan-order.r131-dbe-p27-source-basic",
+            "english.layout-type-hierarchy-disclosure-and-scan-order.q4"
+          ],
+          "grade": 12
         }
       ]
     },
@@ -346447,6 +346462,23 @@
       "correct": 1,
       "hint": "先想 anchor 的哪种性质可用来描述建议，再把夸赞语和文件丢失的前情对照。",
       "feedback": "第一句借锚能固定的性质说明建议让人稳住。第二句的夸赞和糟糕时机形成反差，让读者判断为反讽。"
+    },
+    {
+      "id": "english.layout-type-hierarchy-disclosure-and-scan-order.r131-dbe-p27-source-basic",
+      "topic": "english.layout-type-hierarchy-disclosure-and-scan-order",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "社区图书交换传单用大字写 “FREE BOOK SWAP”，把 “Register by Thursday” 放在角落的小字里。怎样改动最能让想参加的人先看到活动，再顺利完成必要步骤？",
+      "options": [
+        "把报名条件删掉，让大标题更突出。",
+        "将两行原文字体都缩小，为活动照片留空间。",
+        "保留醒目的活动标题，并在标题下用可读的小标题列出报名截止日。",
+        "把报名截止日藏进二维码图像背景。"
+      ],
+      "correct": 2,
+      "hint": "大标题负责让读者识别活动，报名条件也要在下一步可见。",
+      "feedback": "标题仍方便扫描。正下方清楚写出截止日，让读者看见活动后能找到需要先完成的操作。"
     }
   ]
 }

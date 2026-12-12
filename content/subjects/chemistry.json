@@ -27953,6 +27953,66 @@
           ]
         }
       ]
+    },
+    {
+      "id": "chemistry.hold-temperature-and-solute-fixed-while-separating-solubility-from-capacity-as-water-amount-changes",
+      "title": "定温水量变化时区分溶解度与实际溶质量",
+      "subject": "化学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第九单元 溶液",
+      "section": "课题2 溶解度",
+      "source": "moe-chemistry-2025",
+      "goal": "比较同一温度、同一溶剂的两份记录，区分溶解度定义、总水量和能留在液相的溶质质量。",
+      "explanation": "同一种固体在给定温度和溶剂中的溶解度仍以100克溶剂为基准。水少了，同等条件下总的溶解上限会降低。未达上限的小量溶质仍可全在液相，超过上限的部分才可能从液相析出。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "unit": "课题2 溶解度",
+          "chapter": "课题2 溶解度 · 第44页 · 定温水量变化时区分溶解度与实际溶质量",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/49.jpg",
+          "grade": 9,
+          "band": "初中",
+          "location": "印刷第 44 页 · 九下印刷第44页课题小结给出固体溶解度的温度、溶剂量定义。本页练习第3题用定温水量减少比较哪些量能确定不变。",
+          "diagnostic_questions": [
+            "chemistry.hold-temperature-and-solute-fixed-while-separating-solubility-from-capacity-as-water-amount-changes.r131-basic",
+            "chemistry.hold-temperature-and-solute-fixed-while-separating-solubility-from-capacity-as-water-amount-changes.r131-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry.read-a-material-life-cycle-diagram-with-recovered-stream-and-final-residue-separately",
+      "title": "沿产品循环图分别记再用材料和最终处置量",
+      "subject": "化学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第十一单元 化学与社会",
+      "section": "课题2 化学与可持续发展",
+      "source": "moe-chemistry-2025",
+      "goal": "能按照生产、使用、回收流程为同一批材料记合格回流与最终处置，并检查循环箭头支持的结论范围。",
+      "explanation": "循环流程图说明资源、产品和废弃物之间有回流路径，但箭头本身不提供回流比例。有记录才能把已收集、已回到生产的合格材料、未回流的材料分别标记。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "unit": "课题2 化学与可持续发展",
+          "chapter": "课题2 化学与可持续发展 · 第108页 · 沿产品循环图分别记再用材料和最终处置量",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/113.jpg",
+          "grade": 9,
+          "band": "初中",
+          "location": "印刷第 108 页 · 九下印刷第108页图11-14将生产、使用和回收画为不同环节。题组以给定批次的物流记录检查循环箭头能支持哪些结论。",
+          "diagnostic_questions": [
+            "chemistry.read-a-material-life-cycle-diagram-with-recovered-stream-and-final-residue-separately.r131-basic",
+            "chemistry.read-a-material-life-cycle-diagram-with-recovered-stream-and-final-residue-separately.r131-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -32683,6 +32743,30 @@
       "unlocks": "chemistry.read-a-pure-metal-property-without-assigning-it-to-every-alloy",
       "strength": "helpful",
       "reason": "密度比较要求明确材料组成与比较条件。用这一条件核对同一材料家族中的金属与合金各自的数据。"
+    },
+    {
+      "prerequisite": "chemistry.use-solid-solubility-per-100-grams-of-solvent-to-find-an-upper-mass",
+      "unlocks": "chemistry.hold-temperature-and-solute-fixed-while-separating-solubility-from-capacity-as-water-amount-changes",
+      "strength": "helpful",
+      "reason": "先将每100克溶剂的限量换算到题给水量，再区分上限是否被超过。"
+    },
+    {
+      "prerequisite": "physics.track-the-mass-of-the-same-material-through-reshaping-or-phase-change-by-fixing-the-system-boundary",
+      "unlocks": "chemistry.hold-temperature-and-solute-fixed-while-separating-solubility-from-capacity-as-water-amount-changes",
+      "strength": "helpful",
+      "reason": "用体系边界区分进入空气的水、液相中的溶质与另行记录的固体，再理解定温水量变化。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-waste-prevention-direct-reuse-and-material-recovery",
+      "unlocks": "chemistry.read-a-material-life-cycle-diagram-with-recovered-stream-and-final-residue-separately",
+      "strength": "helpful",
+      "reason": "先找出材料是否进入再用、回收或另行处置，再在同一批次中标记实际流向和未完成部分。"
+    },
+    {
+      "prerequisite": "math.percent-original-price",
+      "unlocks": "chemistry.read-a-material-life-cycle-diagram-with-recovered-stream-and-final-residue-separately",
+      "strength": "helpful",
+      "reason": "为不同阶段的数量选同一批次的分母，才能比较已回流、待检及处置的比例。"
     }
   ],
   "questions": [
@@ -63047,6 +63131,66 @@
       "correct": 2,
       "hint": "同体积只统一了一个条件。比较质量还需要材料各自的密度，或者直接测得质量。",
       "feedback": "对于相同体积的标本片，密度不同可产生质量差。纯铝的记录只对应纯铝，合金栏的空白需要独立数据。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.hold-temperature-and-solute-fixed-while-separating-solubility-from-capacity-as-water-amount-changes.r131-basic",
+      "topic": "chemistry.hold-temperature-and-solute-fixed-while-separating-solubility-from-capacity-as-water-amount-changes",
+      "type": "choice",
+      "prompt": "定温资料中，同一种糖的两个样品都用水作溶剂。甲保有100克水，乙只保有50克水。哪项可以从定义直接判定？",
+      "options": [
+        "两份溶剂总量不同，所以同温每100克水对应的糖的溶解度必然不同。",
+        "每100克水对应的溶解度相同，乙全瓶能溶的糖质量上限较小。",
+        "水量减少会使两份资料的温度必然不同。"
+      ],
+      "correct": 1,
+      "hint": "分开比较每100克水的限量和整瓶的限量。",
+      "feedback": "定温溶解度使用相同的基准。乙的水量减半，其整瓶溶解上限也随之减半。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.hold-temperature-and-solute-fixed-while-separating-solubility-from-capacity-as-water-amount-changes.r131-transfer",
+      "topic": "chemistry.hold-temperature-and-solute-fixed-while-separating-solubility-from-capacity-as-water-amount-changes",
+      "type": "choice",
+      "prompt": "一份已读完的定温资料中，50克水最多可溶20克某安全模型物质。甲含10克，乙原为30克，水量后来都变为50克，体系已达平衡。怎样写？",
+      "options": [
+        "两个液相都保留全部原有溶质。",
+        "甲乙都只能留下10克在液相。",
+        "甲的10克可全部在液相，乙的液相最多有20克，多的部分单独记。"
+      ],
+      "correct": 2,
+      "hint": "把总溶质分别与给定水量的上限比较。",
+      "feedback": "两份每100克水的限量没有改变。按同一上限比较时甲未超过、乙超过。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.read-a-material-life-cycle-diagram-with-recovered-stream-and-final-residue-separately.r131-basic",
+      "topic": "chemistry.read-a-material-life-cycle-diagram-with-recovered-stream-and-final-residue-separately",
+      "type": "choice",
+      "prompt": "一张课本式流程图画出了资源、产品、废弃物，再由回收箭头返回资源。小组想在箭头上写“本批全部回到生产”。该先核哪项？",
+      "options": [
+        "核对本批已回到生产的合格量，并注明仍待处置的数量。",
+        "只确认箭头的颜色和宽度。",
+        "只加上仓库收到的总量，转到哪里不用记录。"
+      ],
+      "correct": 0,
+      "hint": "图上的箭头只能说明去向的可能性，具体数量要查批次记录。",
+      "feedback": "合格回流和未回流量需要分别记录。收集总量不等于已回到生产的材料量。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.read-a-material-life-cycle-diagram-with-recovered-stream-and-final-residue-separately.r131-transfer",
+      "topic": "chemistry.read-a-material-life-cycle-diagram-with-recovered-stream-and-final-residue-separately",
+      "type": "choice",
+      "prompt": "校园收集一批旧铝罐。记录写下100公斤到站，55公斤已作为合格材料交给再生厂复用，25公斤仍待检，20公斤须另行处置。现有记录至少应怎样登记？",
+      "options": [
+        "回流100公斤，待检和处置量合并成0。",
+        "确认回流55公斤，另列待检25公斤和处置20公斤。",
+        "回流80公斤，待检的都可直接算为已回流。"
+      ],
+      "correct": 1,
+      "hint": "问每一项目前处在流程图的哪一个阶段。",
+      "feedback": "给定同一批次，三项合计100公斤。待检并不等于已实现回流。",
       "transfer": true
     }
   ]

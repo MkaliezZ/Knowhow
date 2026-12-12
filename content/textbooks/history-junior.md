@@ -2,12 +2,12 @@
 
 在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
 
-六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。710 项活动共使用 1,399 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。714 项活动共使用 1,407 道不同的题，部分题目在不同册次或活动中复用。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
 
 | 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 | 本册在库点 | 已配本册题组 | 待配知识点 |
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
 | [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 103 | 95 | 95 | 0 |
-| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 122 | 111 | 111 | 0 |
+| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 126 | 115 | 115 | 0 |
 | [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 112 | 110 | 110 | 0 |
 | [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 121 | 111 | 111 | 0 |
 | [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 118 | 113 | 113 | 0 |
@@ -110,6 +110,18 @@
 | （一）如何读懂文献史料 | [在文献史料中提取主张并保留话语背景（第 130 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=135) |
 | （二）如何把握史事要素 | [用史事要素卡区分起因、经过、结果和影响（第 131 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=136) |
 | 附录 · 中国古代史大事年表（下） | [区分隋建国和隋统一全国（第 132 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=137) · [按时序区分蒙古统一、元建国与全国统一（第 133 页）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=138) |
+
+
+### 七年级下册四处材料判读
+
+目录对应2024年审定修订本。题组分别从集市注释、摹本、器物题注和书序进入。
+
+| 课次与印刷页 | 选练 |
+| --- | --- |
+| 第3课 “开元盛世”与唐朝经济的繁荣 · [第15页](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=20) | 用开市周期和交通位置辨认唐代草市 |
+| 第4课 安史之乱与唐朝衰亡 · [第23页](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=28) | 读《韩熙载夜宴图》摹本时区分场景与动机 |
+| 第9课 辽、西夏与北宋并立 · [第50页](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=55) | 用西夏铜币和敕牌图区分交易与政务证据 |
+| 第21课 明清时期的科技与文化 · [第122页](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=127) | 结合《天工开物》序言解释谷物与金玉的卷次 |
 
 ### 第12课的纸币与针铺广告
 

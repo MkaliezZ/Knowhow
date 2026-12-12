@@ -61,3 +61,8 @@
 ## 工作时段与定点噪声记录
 
 八上第8页说明噪声与听觉的联系。高中选修题组从定点栏目读出位置与时段，再核对个人记录是否覆盖整班。题中数字和职业场景均为模拟材料。 [八上第8页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/13.jpg) · [NIOSH 资料原文](https://www.cdc.gov/niosh/noise/prevent/understand.html)
+
+## 食品批次台账与健康资料公开
+
+- 教材“科学·技术·社会”栏目右栏讲到建立数据库与个人隐私、伦理问题。练习用虚构记录判断教学需求和所需数据范围。 [教材第86页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/95.jpg)
+- 教材同版第89页说明食品安全信息与监督，并提醒应按生产经营标准查看。批次可追溯义务和食品出厂记录字段由现行法规文本补充。混批和分装关系用纸面模型演练。 [教材第89页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/94.jpg) · [食品追溯原文](https://www.wxbh.gov.cn/doc/2026/06/05/4787005.shtml)

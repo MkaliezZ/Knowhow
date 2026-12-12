@@ -27209,6 +27209,21 @@
             "biology.biotech-health-data-purpose-limits-and-identification-risk.elective-17-basic",
             "biology.biotech-health-data-purpose-limits-and-identification-risk.page-reading-transfer"
           ]
+        },
+        {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "必修2 遗传与进化",
+          "grade": 12,
+          "band": "高中",
+          "chapter": "选修阅读 · 学业发展基础 · 第86页 · 按教学目的选择可公开的材料",
+          "unit": "选修阅读 · 学业发展基础",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89f0368-11c8-4a21-a767-a9102c9ce872&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/95.jpg",
+          "location": "教材印刷第86页。教材“科学·技术·社会”栏目右栏讲到建立数据库与个人隐私、伦理问题。练习用虚构记录判断教学需求和所需数据范围。",
+          "diagnostic_questions": [
+            "biology.biotech-health-data-purpose-limits-and-identification-risk.r131-page-basic",
+            "biology.biotech-health-data-purpose-limits-and-identification-risk.page-reading-transfer"
+          ]
         }
       ]
     },
@@ -28384,6 +28399,21 @@
           "reader": "https://www.fao.org/food-safety/food-control-systems/traceability---recalls/en",
           "diagnostic_questions": [
             "biology.elective-trace-food-lots-through-mixing-and-splitting.elective-10-basic",
+            "biology.elective-trace-food-lots-through-mixing-and-splitting.elective-10-transfer"
+          ]
+        },
+        {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "七年级下册",
+          "grade": 12,
+          "band": "高中",
+          "chapter": "选修阅读 · 职业规划前瞻 · 第89页 · 从分装标签回查来料批次",
+          "unit": "选修阅读 · 职业规划前瞻",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=75de4cf4-9cd3-4e70-8844-cb40ad7c318e&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/94.jpg",
+          "location": "教材印刷第89页。教材同版第89页说明食品安全信息与监督，并提醒应按生产经营标准查看。批次可追溯义务和食品出厂记录字段由现行法规文本补充。混批和分装关系用纸面模型演练。",
+          "diagnostic_questions": [
+            "biology.elective-trace-food-lots-through-mixing-and-splitting.r131-page-basic",
             "biology.elective-trace-food-lots-through-mixing-and-splitting.elective-10-transfer"
           ]
         }
@@ -38304,6 +38334,12 @@
       "unlocks": "biology.elective-distinguish-spot-noise-from-personal-exposure",
       "strength": "helpful",
       "reason": "先在数学中对齐统计时段和记录口径，再检验一次定点观察与个人整班记录是否能用于同一个比较。"
+    },
+    {
+      "prerequisite": "it.publish-page-with-portable-assets",
+      "unlocks": "biology.biotech-health-data-purpose-limits-and-identification-risk",
+      "strength": "helpful",
+      "reason": "发布前把资料用途和访问范围写明，再核对公开汇总是否包含足够识别个人的字段。"
     }
   ],
   "questions": [
@@ -82136,6 +82172,40 @@
       "correct": 0,
       "hint": "先区分哪个对象被记录，并核对记录时段是否覆盖要判断的范围。",
       "feedback": "短时定点记录缺两个房间的暴露及停留时长，只能描述被测的位置和时段。整班比较需要覆盖个人所在环境与时段的记录。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-health-data-purpose-limits-and-identification-risk.r131-page-basic",
+      "topic": "biology.biotech-health-data-purpose-limits-and-identification-risk",
+      "type": "choice",
+      "prompt": "教材指出共享健康数据库可能涉及个人隐私。课堂只需演示怎样把多条记录汇总成一张统计表，哪种材料最适合公开展示？",
+      "options": [
+        "发布带有真实个案标识的原表。",
+        "做一张模拟总体表说明汇总方式，示例无需涉及真实个人记录。",
+        "去掉姓名后，把能够唯一辨认个人的字段一并公开。",
+        "课堂演示须提供个人记录的完整历史。"
+      ],
+      "correct": 1,
+      "hint": "先写下教学要展示的东西，再看是否需要真实个人信息。",
+      "feedback": "教学目标是展示汇总方法，模拟数据已能演示。能识别个人的具体记录不属于这一教学需求。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.elective-trace-food-lots-through-mixing-and-splitting.r131-page-basic",
+      "topic": "biology.elective-trace-food-lots-through-mixing-and-splitting",
+      "type": "choice",
+      "prompt": "七下原页讨论食品安全信息。纸面台账显示原料甲和乙进入批次 M，M 分成 M1、M2。今天先复核 M2 的来料，哪份记录最有帮助？",
+      "options": [
+        "M2 的箱色和标签字体。",
+        "M2 从 M 分装的记录，以及原料甲和乙何时进入 M 的记录。",
+        "只写 M1 的送达时间。",
+        "只写出库当天所有箱子的总重量。"
+      ],
+      "correct": 1,
+      "hint": "先由成品向前一层找到混合批，再追到它的来料。",
+      "feedback": "M2 连接到 M，M 的混合记录再连接原料甲和乙。保留这两段对应关系才能向前回查来料。",
       "transfer": false,
       "textbook_only": true
     }

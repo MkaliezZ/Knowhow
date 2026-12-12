@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "approved_material_resources_and_classroom_reading",
+  "latest_verified_batch": "extend_chapter_reading_and_original_sources",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -74116,8 +74116,449 @@
       "isolated_topics": 0
     }
   },
+  "extend_chapter_reading_and_original_sources": {
+    "baseline_commit": "de81c05c10dfb4d00855049040728073fd7bed84",
+    "previous": {
+      "topics": 24567,
+      "diagnostic_questions": 133449,
+      "links": 34801,
+      "cross_subject_links": 5519
+    },
+    "current": {
+      "topics": 24578,
+      "diagnostic_questions": 133482,
+      "links": 34830,
+      "cross_subject_links": 5530
+    },
+    "activities": 22,
+    "scope": "英语、生物、地理、历史、物理、化学补入教材原页选练。",
+    "priority_nine": {
+      "topics": 8542,
+      "paired": 8542,
+      "diagnostic_questions": 99256
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 5,
+    "strict_book_gaps_before": 1739,
+    "strict_book_gaps_after": 1734,
+    "closures_by_subject": {
+      "英语": 3,
+      "生物": 2
+    },
+    "volume_coverage": {
+      "priority_nine": 226,
+      "other_eight": 1508
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "e6df9958adb2072041cb08e6778c30d1f8695f3d2016b32c4b39728f6451f2b8",
+          "append": "05519185aabe8dea97dc60399ee0b2ce16546d6edce0e21d32250b12a4863ccf",
+          "verified": "56c9f9749976b39f3d72de82438587b1dd9490213d2c1d5642a5b3e1a7dbd798",
+          "activities": 3,
+          "new_questions": 3,
+          "reused_questions": 3,
+          "closed_existing_book_gaps": 3
+        },
+        "printed_originals": [
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/92.jpg",
+            "printed_page": 85,
+            "file_page": 92,
+            "sha256": "4161ce738ec12afedc82aebaa79778f1de2c548d19b477f3963d82788e179846"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/18.jpg",
+            "printed_page": 11,
+            "file_page": 18,
+            "sha256": "6bcbc71828f41cce133ef6f1104a85b3d7e8f621663178a19c967b13e71222c6"
+          },
+          {
+            "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=1x6NYxCzAnQ%3D&forcedownload=true&mid=2502&portalid=0&tabid=670#page=45",
+            "printed_page": 27,
+            "file_page": 45,
+            "sha256": "d5c9f371a891e13432b9c70b0e44a0a8ef96b7fe9eaea4dcef3e513e92a1e4c3"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "人教版高中英语（2019年版）",
+            "volume": "必修第三册",
+            "registered_topics": 51,
+            "observation_only": 0,
+            "with_page_reference": 50,
+            "with_page_anchored_practice": 50,
+            "missing_practice_topic_ids": [
+              "english.money-offer-read-fee-deposit-refund-and-cost-scenarios"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版高中英语（2019年版）",
+            "volume": "选择性必修第二册",
+            "registered_topics": 71,
+            "observation_only": 0,
+            "with_page_reference": 70,
+            "with_page_anchored_practice": 70,
+            "missing_practice_topic_ids": [
+              "english.daily-routines-compare-when-local-times-are-different"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "南非基础教育部十二年级英语学习指导（境外补充）",
+            "volume": "Mind the Gap, English First Additional Language Paper 1, Grade 12",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 2
+      },
+      "biology": {
+        "proof": {
+          "freeze": "d0aae2dfcb38194bd3414218adbfc3cdaa8ca98e68c0ebf52893861a177476e7",
+          "append": "b54c37887ec3c7f4637c854c840180c726bbbc53b612c63e54d54df4059d570e",
+          "verified": "297955520c08b46eae7bc8021ff3aff48d7e6c870aeece172933e093fd6a2890",
+          "activities": 2,
+          "new_questions": 2,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/95.jpg",
+            "printed_page": 86,
+            "file_page": 95,
+            "sha256": "a385b6c67187b8220255a49b7a306d18f1cb150fe273e7ad433714dedc4c9018"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/94.jpg",
+            "printed_page": 89,
+            "file_page": 94,
+            "sha256": "f94cc986409355f17814f243312b448bf574f389a078bd1a4e43d1763d29faa5"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "人教版（高中选修跨册阅读）",
+            "volume": "七年级下册",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "人教版（高中选修跨册阅读）",
+            "volume": "必修2 遗传与进化",
+            "registered_topics": 3,
+            "observation_only": 0,
+            "with_page_reference": 3,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": [
+              "biology.biotech-food-safety-case-specific-comparator-and-endpoints",
+              "biology.elective-compare-local-varieties-across-common-gardens"
+            ]
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 1
+      },
+      "geography": {
+        "proof": {
+          "freeze": "33637430bb2b616624422c9d58443ac0511cfcbc9457ef36438ac046b868e61b",
+          "append": "d09c44907609a88d9be91e1b1c5bedce361d2e7f9d1b478e5107a2a4620248d0",
+          "verified": "829a5fda74033c3925d47180b7f2e766f23b9801c60e216cc59b382745547cea",
+          "activities": 7,
+          "new_questions": 8,
+          "reused_questions": 6,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/283ad3a1-55a2-4f2f-a3ac-029819a23d1f#page=10",
+            "printed_page": 2,
+            "file_page": 10,
+            "sha256": "796cbe1fae34545b256c4d2b89c77d7c9746d65acef51f75cfa469ed203fefac"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/283ad3a1-55a2-4f2f-a3ac-029819a23d1f#page=21",
+            "printed_page": 13,
+            "file_page": 21,
+            "sha256": "796cbe1fae34545b256c4d2b89c77d7c9746d65acef51f75cfa469ed203fefac"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/283ad3a1-55a2-4f2f-a3ac-029819a23d1f#page=48",
+            "printed_page": 40,
+            "file_page": 48,
+            "sha256": "796cbe1fae34545b256c4d2b89c77d7c9746d65acef51f75cfa469ed203fefac"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/283ad3a1-55a2-4f2f-a3ac-029819a23d1f#page=73",
+            "printed_page": 65,
+            "file_page": 73,
+            "sha256": "796cbe1fae34545b256c4d2b89c77d7c9746d65acef51f75cfa469ed203fefac"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/283ad3a1-55a2-4f2f-a3ac-029819a23d1f#page=85",
+            "printed_page": 77,
+            "file_page": 85,
+            "sha256": "796cbe1fae34545b256c4d2b89c77d7c9746d65acef51f75cfa469ed203fefac"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/283ad3a1-55a2-4f2f-a3ac-029819a23d1f#page=104",
+            "printed_page": 96,
+            "file_page": 104,
+            "sha256": "796cbe1fae34545b256c4d2b89c77d7c9746d65acef51f75cfa469ed203fefac"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/283ad3a1-55a2-4f2f-a3ac-029819a23d1f#page=111",
+            "printed_page": 103,
+            "file_page": 111,
+            "sha256": "796cbe1fae34545b256c4d2b89c77d7c9746d65acef51f75cfa469ed203fefac"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "湘教版（普通高中）",
+            "volume": "选择性必修3 资源、环境与国家安全",
+            "registered_topics": 20,
+            "observation_only": 0,
+            "with_page_reference": 20,
+            "with_page_anchored_practice": 20,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 5,
+        "cross_subject_links": 2
+      },
+      "history": {
+        "proof": {
+          "freeze": "370235fb6f17589ae5ef0813268dcdf8e26771f26212940e262e28d77ad97e0f",
+          "append": "e3da5a7aa84fdc2efe127f2c5705239091f900737125b255403f7d131ee2d3b8",
+          "verified": "4108af546532f0ef5a8c37e426a2c1d6ef7e97718a40ec2899f5b8376c86fa31",
+          "activities": 4,
+          "new_questions": 8,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=20",
+            "printed_page": 15,
+            "file_page": 20,
+            "sha256": "cb41f952e9fdd6796b3a122c4a41ce17d38b2d0a09689fa7d6870bdd7a44fb01"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=28",
+            "printed_page": 23,
+            "file_page": 28,
+            "sha256": "cb41f952e9fdd6796b3a122c4a41ce17d38b2d0a09689fa7d6870bdd7a44fb01"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=55",
+            "printed_page": 50,
+            "file_page": 55,
+            "sha256": "cb41f952e9fdd6796b3a122c4a41ce17d38b2d0a09689fa7d6870bdd7a44fb01"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=127",
+            "printed_page": 122,
+            "file_page": 127,
+            "sha256": "cb41f952e9fdd6796b3a122c4a41ce17d38b2d0a09689fa7d6870bdd7a44fb01"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "历史",
+            "edition": "统编版",
+            "volume": "七年级下册",
+            "registered_topics": 115,
+            "observation_only": 0,
+            "with_page_reference": 115,
+            "with_page_anchored_practice": 115,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 8,
+        "cross_subject_links": 2
+      },
+      "physics": {
+        "proof": {
+          "freeze": "8a46193978023e29bd52f6e464d38584c8a5e42fc22a84268d4510efac4764a0",
+          "append": "5f9d03f2eee74f6544632503d2c625846a28b74b5b95b5dd458c17dde04713c0",
+          "verified": "ec14da0e66ae7daa76e9fad608c862a1076183f3a42de18f37001b826e6b8d48",
+          "activities": 4,
+          "new_questions": 8,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=93",
+            "printed_page": 86,
+            "file_page": 93,
+            "sha256": "1f6f8405e480209a157479615436ce6ff14d68d0cf2c7fc6f74ff754ed123819"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=104",
+            "printed_page": 97,
+            "file_page": 104,
+            "sha256": "1f6f8405e480209a157479615436ce6ff14d68d0cf2c7fc6f74ff754ed123819"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=108",
+            "printed_page": 101,
+            "file_page": 108,
+            "sha256": "1f6f8405e480209a157479615436ce6ff14d68d0cf2c7fc6f74ff754ed123819"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=113",
+            "printed_page": 106,
+            "file_page": 113,
+            "sha256": "1f6f8405e480209a157479615436ce6ff14d68d0cf2c7fc6f74ff754ed123819"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "物理",
+            "edition": "人教版（2022课标）",
+            "volume": "八年级上册",
+            "registered_topics": 86,
+            "observation_only": 0,
+            "with_page_reference": 86,
+            "with_page_anchored_practice": 86,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 7,
+        "cross_subject_links": 2
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "ed0e05f115b7df3d318a3db5975f351976b42aebe55c848f586e37ca8d809318",
+          "append": "56ccd4b1bd6aa6bcc67b474f8c9e98adbb2bab5cfdc8df954d7dd466d7c642ef",
+          "verified": "7b715a17ef0401c16668a2d57e593b4d81f9161874dd75d8995d5ee498cb5c45",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/49.jpg",
+            "printed_page": 44,
+            "file_page": 49,
+            "sha256": "3772be30f83da545ade6a8b20fa77033aefbb053bd5338a00aca43d05797bd70"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/113.jpg",
+            "printed_page": 108,
+            "file_page": 113,
+            "sha256": "4cac019108b7953a1bbf41db9208d0231dd3c93a1971cc1c32a94d2e0909097f"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "化学",
+            "edition": "人教版（2022课标）",
+            "volume": "九年级下册",
+            "registered_topics": 80,
+            "observation_only": 0,
+            "with_page_reference": 80,
+            "with_page_anchored_practice": 80,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 2
+      }
+    },
+    "new_topics": 11,
+    "new_questions": 33,
+    "new_links": 29,
+    "cross_subject_links": 11,
+    "reused_questions": 11,
+    "question_types": {
+      "choice": 44
+    },
+    "retained_source_scope": "按印刷页核对教材、历史材料和公开资料原件。",
+    "verification": {
+      "release_sha256": "7bcb8504c5e5be462609b45044d1e8718717599e03f01ee3e7daea2f795cfc27",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 437,
+        "interrupted": 22,
+        "edges": 29,
+        "activities": 22,
+        "correct_grades": 88,
+        "incorrect_grades_with_feedback": 44,
+        "completed_corrected_retries": 22,
+        "resumed_after_restart": 22,
+        "browser_graded": 44,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 22,
+        "browser_history_resumed": 22,
+        "separate_platform_and_direct_url": 22,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 23,
+        "grades": 46,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "8925fc030cc944ebbfbea697460cefe610ba997735fa31bece448edc9402332e"
+      },
+      "sqlite_completed": 92,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r131-qa-run-20261212-101621-584668\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 29,
+      "cross_subject_browser_checks": 11,
+      "linked_components": 1,
+      "isolated_topics": 0
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,531 个知识点，8,531 个已有同页基础和迁移题。按版本和册次计，九科仍有 231 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,542 个知识点，8,542 个已有同页基础和迁移题。按版本和册次计，九科仍有 226 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

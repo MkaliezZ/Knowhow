@@ -1284,3 +1284,11 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 | 卢旺达教育委员会英语（境外补充） · English Senior Six Student Book (2019) | [印刷第6页](https://elearning.reb.rw/pluginfile.php/11977/mod_resource/content/2/English%20S6%20SB.pdf#page=20) | Unit 1 · Rwanda and the Region: Geology · 印刷第6页 · 按主持人指示处理插话并归还话轮 |
 | 卢旺达教育委员会英语（境外补充） · English Senior Six Student Book (2019) | [印刷第6页](https://elearning.reb.rw/pluginfile.php/11977/mod_resource/content/2/English%20S6%20SB.pdf#page=20) | Unit 1 · Rwanda and the Region: Geology · 印刷第6页 · 根据反方的新证据限定让步并继续比较 |
 | 卢旺达基础教育委员会英语文学（境外补充） · Literature in English, Student Book, Senior Five | [印刷第170页](https://elearning.reb.rw/pluginfile.php/86875/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S5-SB.pdf#page=178) | Language and tone in drama · 印刷第170页 · 用对话前情区分隐喻和反讽 |
+
+## 收支账本、发明样品和版面原页
+
+| 册次 | 教材原页 | 选练任务 |
+| --- | --- | --- |
+| 人教版高中英语（2019年版） · 必修第三册 | [印刷第85页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/92.jpg) | 区分账本的收入、支出和最后余额 |
+| 人教版高中英语（2019年版） · 选择性必修第二册 | [印刷第11页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/18.jpg) | 依双重要求选择纸质样品 |
+| 南非基础教育部十二年级英语学习指导（境外补充） · Mind the Gap, English First Additional Language Paper 1, Grade 12 | [印刷第27页](https://www.education.gov.za/LinkClick.aspx?fileticket=1x6NYxCzAnQ%3D&forcedownload=true&mid=2502&portalid=0&tabid=670#page=45) | 让读者扫到活动标题和必要条件 |
