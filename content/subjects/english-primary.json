@@ -114585,6 +114585,21 @@
             "english.map-scale-label-versus-unscaled-picture-in-english.fltrp6-upper-wordlist-square-kilometre-basic",
             "english.map-scale-label-versus-unscaled-picture-in-english.fltrp6-upper-wordlist-square-kilometre-transfer"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第一册",
+          "band": "高中",
+          "unit": "Unit 3 Fascinating Parks",
+          "chapter": "Unit 3 Fascinating Parks · 印刷第30页 · 区分公园路线图和距离比例",
+          "location": "印刷第30页，国家平台第37图。第30页活动3配有公园路线示意图，标出南门和水下长廊等站点，未给比例尺或图上距离单位。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec1adf40-7bf0-48a4-9902-89162f59277d&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/37.jpg",
+          "diagnostic_questions": [
+            "english.map-scale-label-versus-unscaled-picture-in-english.r128-s1-30-source-basic",
+            "english.map-scale-label-versus-unscaled-picture-in-english.q3"
+          ],
+          "grade": 11
         }
       ]
     },
@@ -118961,6 +118976,21 @@
             "english.exhibit-caption-tell-object-from-replica.pep-required-two-context-basic",
             "english.exhibit-caption-tell-object-from-replica.q3"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级下册",
+          "band": "初中",
+          "unit": "Unit 2 A Look into the Past",
+          "chapter": "Unit 2 A Look into the Past · 印刷第19页 · 给展出的复制件写清楚标签",
+          "location": "印刷第 19 页，2024 年审定本公开书影。第19页校内历史展品讲述示例标明所展示的是图片，并分开介绍原地点。练习迁移到标明复制件和原物的关系。",
+          "reader": "https://www.sohu.com/a/1090222739_122740674",
+          "reference": "https://q4.itc.cn/q_70/images01/20261020/38b733f605d04e86ba3fecfbd58d87c5.jpeg",
+          "diagnostic_questions": [
+            "english.exhibit-caption-tell-object-from-replica.r128-jun9-19-source-basic",
+            "english.exhibit-caption-tell-object-from-replica.q4"
+          ],
+          "grade": 9
         }
       ]
     },
@@ -486268,6 +486298,40 @@
       "correct": 1,
       "hint": "先把两个字母一起读，尤其留意 sh 与 ch 不能按同一组处理。",
       "feedback": "ship 和 shop 都以 /ʃ/ 开头。th 在不同单词中有两种常见读法。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.map-scale-label-versus-unscaled-picture-in-english.r128-s1-30-source-basic",
+      "topic": "english.map-scale-label-versus-unscaled-picture-in-english",
+      "prompt": "课本公园图标出了 South Gate of South Park 和 Underwater Corridor 等地点，图上没有比例尺。哪句英文图注可以从图上核对？",
+      "options": [
+        "The map marks places along the route.",
+        "One centimetre on this map is one kilometre.",
+        "The path from the gate is exactly two kilometres long.",
+        "Every space between the stops stands for the same distance."
+      ],
+      "correct": 0,
+      "hint": "先找地名，再找比例尺。两种标记分别能回答什么？",
+      "feedback": "图上的地名能帮助找路线和沿途地点。把图上长度换成实地距离还需要另有比例尺或距离标注。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.exhibit-caption-tell-object-from-replica.r128-jun9-19-source-basic",
+      "topic": "english.exhibit-caption-tell-object-from-replica",
+      "prompt": "第19页用 This is a picture of… 提醒观众当前展示的是图片。校展这次摆的是同学制作的古桥模型。哪句图注清楚说明了观众看到的是什么？",
+      "options": [
+        "This is our model of the old bridge.",
+        "This is the original bridge from the site.",
+        "This bridge model was built before the original bridge.",
+        "This is a picture of the model; no model is on display."
+      ],
+      "correct": 0,
+      "hint": "先确认眼前展示的是模型、图片，还是原物，再找英文提示词。",
+      "feedback": "Our model 标明眼前的展品是同学制作的模型，of the old bridge 说明模型再现的是古桥。",
       "type": "choice",
       "transfer": false,
       "textbook_only": true

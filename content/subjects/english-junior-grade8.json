@@ -36264,6 +36264,21 @@
             "english.conversation-attitude-change-compare-before-and-after-evidence.junior-context-03",
             "english.conversation-attitude-change-compare-before-and-after-evidence.appendix3-refuse-transfer"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第一册",
+          "band": "高中",
+          "unit": "Unit 4 Body Language",
+          "chapter": "Unit 4 Body Language · 印刷第42页 · 用前后话语支持态度判断",
+          "location": "印刷第42页，国家平台第49图。第42页活动3–4要求依据口语回应和对话线索推断说话者态度与信心。前后变化题采用原创排练对话。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec1adf40-7bf0-48a4-9902-89162f59277d&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/49.jpg",
+          "diagnostic_questions": [
+            "english.conversation-attitude-change-compare-before-and-after-evidence.r128-s1-42-source-basic",
+            "english.conversation-attitude-change-compare-before-and-after-evidence.q3"
+          ],
+          "grade": 11
         }
       ]
     },
@@ -204935,6 +204950,23 @@
       "correct": 0,
       "hint": "分开阅读“听到”“看到”“随后到”三个记录。相对时点不能自己变成某个钟点。",
       "feedback": "先标出最初的声音提示，再记录核到的现场细节和后续时间关系。原文未给精确钟点。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.conversation-attitude-change-compare-before-and-after-evidence.r128-s1-42-source-basic",
+      "topic": "english.conversation-attitude-change-compare-before-and-after-evidence",
+      "prompt": "第42页要求从对话线索推断说话者态度。用同样办法听一段排练：Nora 起初说 “I’m not sure I can do this.”；排练后她说 “I’d like to try it again.”。同伴最后说 “Good for you!”。哪项最能支持 Nora 态度的变化？",
+      "options": [
+        "只抄同伴最后一句，判断 Nora 一开始就非常自信。",
+        "只抄第一句，断定 Nora 最后仍然拒绝排练。",
+        "同时对照 Nora 排练前后的两句，她从不确定变为愿意再试。",
+        "把三句都当成 Nora 的发言，推断同伴一直很担心。"
+      ],
+      "correct": 2,
+      "hint": "找到同一人自己说的前后两句，留意每句话是谁说的。",
+      "feedback": "前一句直接显示 Nora 的犹豫，后一句显示她愿意再试。同伴的鼓励可以作为补充语境。",
       "type": "choice",
       "transfer": false,
       "textbook_only": true

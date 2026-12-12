@@ -230,3 +230,8 @@
 ## 测量、投影与调查证据
 
 - 同刊原文《The golden ratio and aesthetics》第5页讨论从大量可选长度中挑取接近黄金比的风险，并列举艺术判断。选练用事先定好的测量部位和误差区间检查相容性。 [印刷第5页](https://plus.maths.org/old-files/issue22/features/golden/2pdf/index.html/op.pdf#page=5)
+
+## STAT 415 院系原节选练
+
+- 课程原节先定义理论原点矩和样本原点矩，再说明如何把二者相等来估未知参数。 [3.2 Method of Moments](https://online.stat.psu.edu/stat415/Lesson03#method-of-moments)
+- 课程原节给出独立样本似然的定义，并把同一组实测值分别代入两个候选模型。 [4.1 The Basic Idea](https://online.stat.psu.edu/stat415/Lesson04#the-basic-idea)

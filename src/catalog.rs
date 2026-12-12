@@ -5023,10 +5023,10 @@ mod tests {
             ])
         );
         assert_eq!(printed, 134);
-        assert_eq!(supplemental, 17);
+        assert_eq!(supplemental, 18);
         assert_eq!(
             supplemental_pages,
-            BTreeSet::from([24, 25, 35, 39, 45, 46, 50, 73])
+            BTreeSet::from([19, 24, 25, 35, 39, 45, 46, 50, 73])
         );
         assert_eq!(reused, 106);
         assert_eq!(

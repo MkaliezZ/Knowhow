@@ -243,3 +243,8 @@
 ## 光伏发电、储能和负荷时段
 
 Energy Kids 高中阅读单《Distributed Energy》把用电侧的发电与储能放在同一系统里，并列举光伏加电池的供电方式。题组用题给交付量核算夜间或放学后的需求。 [PDF 文件第 1 页（原件无印刷页码）](https://www.eia.gov/kids/for-teachers/lesson-plans/pdfs/sec%20distributed%20energy.pdf#page=1)
+
+
+## 超导的两类观测证据
+
+美国能源部科学办公室的概念读物可与杰斐逊实验室公开展板对读。用电阻曲线和排磁观测判断材料是否经历超导转变。 [PDF文件第1页（原件无印刷页码）](https://www.jlab.org/sites/default/files/magnet-group/training-presentations/superconductivity.pdf#page=1)

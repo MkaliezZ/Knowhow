@@ -63,3 +63,9 @@
 ## 用公开资料完成教材调查与维权活动
 
 - 将宝鸡市2020年公共服务通告用于五年级下册第12课的讨论练习。 [五年级下册第12课阅读角 · 印刷第91页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0d10d30-4837-452d-9221-599f230d237e.t/zh-CN/1688979606618/transcode/image/94.jpg) · [宝鸡市人民政府公告原文](https://www.baoji.gov.cn/col9816/col9818/col9872/col9879/202009/t20200928_327058.html)
+
+## 课内活动及原件选练
+
+- 把第62页的指导地位表述同第74页的共同愿景、课堂故事会放到各自的资料栏。 [五年级上册第13课活动园 · 印刷第74页](https://jks-ai.bdfz.net/pdf/5f380546-7207-4ac7-b3e0-1f66dc9fd575#page=79) · [五年级上册印刷第62页同册原文](https://jks-ai.bdfz.net/pdf/5f380546-7207-4ac7-b3e0-1f66dc9fd575#page=67)
+- 从六年级上册安全求助案例过渡到受保密压力时向可信成人继续求助。 [六年级上册第10课活动园 · 印刷第57页](https://jks-ai.bdfz.net/pdf/c6ce4c92-b125-48cb-9b5b-4d336f28f242#page=62) · [广州市教育局公开保护资料](https://jyj.gz.gov.cn/gkmlpt/content/9/9503/post_9503162.html)
+- 读二年级下册出现的国家全称，对照宪法第一条的国家性质说明。 [二年级下册第11课原文 · 印刷第40页](https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=45) · [外交部刊载的宪法第一条](https://www.fmprc.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/qtzt/twwt/stflgf/202206/t20220606_10698959.html)

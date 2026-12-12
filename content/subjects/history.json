@@ -48105,6 +48105,21 @@
             "history.historical-name-variants-and-person-record-disambiguation.r116-variants-transfer"
           ],
           "reader": "https://cbdb-project.github.io/cbdb-user-guide/chapter_3_cbdb_tools_for_analysis/"
+        },
+        {
+          "name": "中国历代人物传记资料库（选修查考工具）",
+          "volume": "CBDB资料来源表",
+          "band": "高中",
+          "grade": 12,
+          "unit": "查考工具选练 · CBDB 研究论文",
+          "chapter": "查考工具选练 · CBDB 研究论文 · 印刷第269页 · 用任职地点和其他记录核对同名人物",
+          "location": "印刷第269页（PDF 第22页）。CBDB 项目研究者在原刊第269页用人物唯一标识和任职地点说明如何发现同名异人，同文第270页补充亲属与交往网络可为比对提供线索。原刊讨论数据库研究方法，两道课内资料卡使用教学设例。",
+          "reader": "https://input.cbdb.fas.harvard.edu/cbdbapi/index.html",
+          "reference": "https://reference-global.com/download/article/10.25517/jhnr.v5i1.123.pdf#page=22",
+          "diagnostic_questions": [
+            "history.historical-name-variants-and-person-record-disambiguation.q2",
+            "history.historical-name-variants-and-person-record-disambiguation.r128-cbdb-person-record-transfer"
+          ]
         }
       ]
     },
@@ -49177,6 +49192,21 @@
           "reference": "https://archives.sinica.edu.tw/freePage/147/29",
           "diagnostic_questions": [
             "history.document-drafts-issued-versions-and-implementation-records.r116-copy-basic",
+            "history.document-drafts-issued-versions-and-implementation-records.r116-dispatch-transfer"
+          ]
+        },
+        {
+          "name": "数位典藏与数位学习国家型科技计划（选修馆藏说明）",
+          "volume": "清代宫中档奏折及军机处档折件",
+          "band": "高中",
+          "grade": 12,
+          "unit": "馆藏查考选练 · 奏折与录副原档",
+          "chapter": "馆藏查考选练 · 奏折与录副原档 · 印刷第52页 · 区分具奏日期、朱批日期和办理记录",
+          "location": "印刷第52页（PDF 第3页）。国立故宫博物院原刊印刷第52—53页在同一页文件并列原档图7和录副图8，题注分别载具奏及朱批日期。同刊下一页讨论两个日期的分别著录。迁移题中的执行记录为教学设例。",
+          "reader": "https://qingarchives.npm.edu.tw/index.php?act=Landing%2Finformation",
+          "reference": "https://www.npm.edu.tw/NewChineseArtDownload.ashx?bid=3347#page=3",
+          "diagnostic_questions": [
+            "history.document-drafts-issued-versions-and-implementation-records.r128-qing-record-copies-basic",
             "history.document-drafts-issued-versions-and-implementation-records.r116-dispatch-transfer"
           ]
         }
@@ -66471,6 +66501,12 @@
       "prerequisite": "history.civil-war-union-victory-and-constitutional-abolition",
       "unlocks": "history.haitian-revolution-emancipation-and-independence",
       "reason": "把宪法废奴与军事、政治结果分别登记后，可比较海地的自由诉求、独立宣告和外部承认。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "history.historical-name-variants-and-person-record-disambiguation",
+      "unlocks": "history.document-drafts-issued-versions-and-implementation-records",
+      "reason": "先用人名、任职地点和日期区分人物记录，再判断两件文书是否对应同一奏事及不同的档案流转环节。",
       "strength": "helpful"
     }
   ],
@@ -148612,6 +148648,38 @@
       "correct": 1,
       "hint": "先确认谁作出了宣告，再分开宣告和其后其他国家的决定。",
       "feedback": "宣言支持判断宣告者表达的目标。外部承认是其他行为主体的决定，要用相关文书另核。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "history.historical-name-variants-and-person-record-disambiguation.r128-cbdb-person-record-transfer",
+      "topic": "history.historical-name-variants-and-person-record-disambiguation",
+      "prompt": "课堂模拟：人物库把明代两条同名记载暂分为 A、B 两号。书信署名与两号同名，落款称写信人当时在乙州主持某项事务。A 在同年于甲县任职，B 有同年在乙州任职的地方志条目。怎样做较稳妥？",
+      "options": [
+        "先合并为一个人，因为信和两条记录的名字相同。",
+        "暂记 B 更符合，回查地方志原页和书信来源，并用任职时间、交往等线索检验。",
+        "确定作者是 A，因为 A 号排在 B 号前面。"
+      ],
+      "correct": 1,
+      "hint": "对照“同年、同地、身份”三项，再问可以回去检查哪份原记录。",
+      "feedback": "同名先保留为候选，乙州任职可支持暂拟归属。来源和其他线索还能帮助查清是否存在真正的同名或记载错误。",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "history.document-drafts-issued-versions-and-implementation-records.r128-qing-record-copies-basic",
+      "topic": "history.document-drafts-issued-versions-and-implementation-records",
+      "prompt": "同一件奏事的两张故宫档案图版，一张原折题注为八月十六日，一张录副题注为九月十六日并说明是朱批日期。索引怎样写？",
+      "options": [
+        "只留较晚的日期，并记作具奏日。",
+        "按各自题注分别保留具奏日、朱批日，并注明档件类别。",
+        "两个日期不同，这两张图必定记录了两件无关的事。"
+      ],
+      "correct": 1,
+      "hint": "请先读题注里的“朱批日期”四个字，再给日期加栏名。",
+      "feedback": "两条日期标明不同的档案环节。并列著录使读者能回查原折和录副各自的内容。",
       "type": "choice",
       "transfer": false,
       "textbook_only": true

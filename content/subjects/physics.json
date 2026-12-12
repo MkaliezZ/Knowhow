@@ -33333,6 +33333,21 @@
             "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence.q1",
             "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence.q4"
           ]
+        },
+        {
+          "name": "美国能源部（高中选修拓展资料）",
+          "volume": "DOE Explains",
+          "band": "高中",
+          "grade": 12,
+          "unit": "Superconductivity",
+          "chapter": "Materials Science · PDF第1页 · 对照电阻转变与磁响应",
+          "location": "PDF文件第1页（原件无印刷页码） · 对照电阻转变与磁响应。",
+          "reference": "https://www.jlab.org/sites/default/files/magnet-group/training-presentations/superconductivity.pdf#page=1",
+          "reader": "https://www.energy.gov/science/doe-explainssuperconductivity",
+          "diagnostic_questions": [
+            "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence.r128-two-measurements",
+            "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence.q4"
+          ]
         }
       ]
     },
@@ -33733,6 +33748,21 @@
           "diagnostic_questions": [
             "physics.infer-satellite-positioning-from-signal-travel-time-geometry-and-clock-offset.elective-2-4-4-basic",
             "physics.infer-satellite-positioning-from-signal-travel-time-geometry-and-clock-offset.q3"
+          ]
+        },
+        {
+          "name": "粤教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "位置 位移",
+          "chapter": "第一章 运动的描述 · 北斗卫星导航系统 · 第12页 · 多个距离约束与记时条件",
+          "location": "印刷第12页，国家平台第25图。图1-2-8和正文介绍空间星座、地面控制与用户终端，终端由接收信号求自身位置。关联中科院科普的传播用时和接收端钟差，并用公开高中课堂练习的平面圆解释距离约束。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b10989ae-52a4-4b32-ad3f-0e8867744635&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/25.jpg",
+          "diagnostic_questions": [
+            "physics.infer-satellite-positioning-from-signal-travel-time-geometry-and-clock-offset.r128-guangdong-signals-clock-reference",
+            "physics.infer-satellite-positioning-from-signal-travel-time-geometry-and-clock-offset.q4"
           ]
         }
       ]
@@ -47614,6 +47644,12 @@
       "unlocks": "physics.compare-renewable-supply-by-delivered-service-and-timing",
       "strength": "helpful",
       "reason": "先为两种供能方案统一服务需求和交付边界，再核对发电时段与负荷的重合及储能实际交付量。"
+    },
+    {
+      "prerequisite": "math.recognize-the-circle-as-an-exact-distance-locus",
+      "unlocks": "physics.infer-satellite-positioning-from-signal-travel-time-geometry-and-clock-offset",
+      "strength": "helpful",
+      "reason": "先把等距点识别为一个圆，再在平面模型中叠合多个圆寻找符合全部距离的候选点。"
     }
   ],
   "questions": [
@@ -96949,6 +96985,38 @@
       "transfer": true,
       "type": "choice",
       "textbook_only": true
+    },
+    {
+      "id": "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence.r128-two-measurements",
+      "topic": "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence",
+      "prompt": "参照杰斐逊实验室展板，一份课堂记录显示某材料在低温下读到 0.00 Ω。补哪项证据最接近展板区分超导态的依据？",
+      "options": [
+        "将同一个 0.00 Ω 抄到第二种表格",
+        "在降温过程记录阻值是否突变，并查看跨过同一转变区时的内部磁响应是否改变",
+        "只看低温时附近有没有能吸住铁的物体"
+      ],
+      "correct": 1,
+      "hint": "分别找跨温区的电阻变化和材料内部对外磁场的响应。",
+      "feedback": "展板分别列出阻值突然下降和转变时排斥磁场的历史观测。单次读数还要考虑仪表分辨力。",
+      "transfer": false,
+      "type": "choice",
+      "textbook_only": true
+    },
+    {
+      "id": "physics.infer-satellite-positioning-from-signal-travel-time-geometry-and-clock-offset.r128-guangdong-signals-clock-reference",
+      "topic": "physics.infer-satellite-positioning-from-signal-travel-time-geometry-and-clock-offset",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "图1-2-8显示终端接收多个卫星的广播。同学在纸面模型里用每段信号的传播时间比较两个距离约束，假设发出时刻正确、接收端时钟统一偏快。依这些读数估出的两段距离会怎样？",
+      "options": [
+        "两段都偏大，因同一只接收端时钟让两次读出的用时都变长",
+        "一段偏大一段偏小，只因它们来自不同的信号源",
+        "两段都不变，接收端时钟只影响显示的钟点"
+      ],
+      "correct": 0,
+      "hint": "逐段比较用“接收时刻减发出时刻”算出的用时，注意两次都读同一只偏快的钟。",
+      "feedback": "在这个简化模型中，同一个偏快的接收端时钟把两次记录的用时都加长。因此用时乘同一传播速度得到的两项距离约束都偏大。"
     }
   ]
 }

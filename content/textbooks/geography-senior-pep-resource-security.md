@@ -83,3 +83,7 @@
 | [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f07377f5-2ced-4d59-a59d-fe3b37800ead.t/zh-CN/1787023155925/transcode/image/117.jpg) | 按“未来地球计划”的三个研究方向选择证据。自学窗把环境变化的事实及机制、环境与人类发展的联系、社会转型所需知识分作三个研究方向。 | 页内材料是研究框架。回答真实地区的机制、影响或方案效果，仍需取得相应地区的实际资料。 |
 
 第 107 页平台图的水库照片区域留白，框内案例和下方正文可读。该页练习取材于案例文字。第 110 页的“50%以上”以发展中国家的累计淘汰总量为分母。选这一页可以练习解释履约份额。要判断平流层臭氧随时间的变化，应选同一纬带、同一季节的多年观测记录。原“用同纬度同季节序列核验平流层臭氧变化”知识点保留其国内观测报告和论文入口。[平流层臭氧观测资料和练习](geography-senior-surveys-and-environment.md)
+
+## 原页与观测材料对读
+
+- 人教版第110页“中国在行动”用《蒙特利尔议定书》举例说明削减消耗臭氧层物质所采取的行动。课堂同时读 NASA 南半球同季观测图，练习区分行动记录与效果证据。 [印刷第110页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f07377f5-2ced-4d59-a59d-fe3b37800ead.t/zh-CN/1787023155925/transcode/image/115.jpg) · [NASA 同季面积观测](https://ozonewatch.gsfc.nasa.gov/meteorology/figures/ozone/to3area_0907-1013_toms%2Bomi%2Bomps.pdf#page=1)

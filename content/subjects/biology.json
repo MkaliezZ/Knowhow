@@ -23863,6 +23863,21 @@
             "biology.ecology-protection-baseline-reference-different-goals.elective-15-basic",
             "biology.ecology-protection-baseline-reference-different-goals.elective-15-transfer"
           ]
+        },
+        {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "八年级下册",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修阅读 · 职业规划前瞻",
+          "chapter": "本地受胁物种保护 · 印刷第94页 · 为珙桐野外更新选择监测指标",
+          "location": "印刷第94页，国家平台第99图。八下印刷第94页复习与提高以珙桐引出繁殖和原生境保护。教案例给出假想监测计划，分别核对野外幼苗持续存活与参照生境。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/99.jpg",
+          "diagnostic_questions": [
+            "biology.ecology-protection-baseline-reference-different-goals.r128-original-basic",
+            "biology.ecology-protection-baseline-reference-different-goals.cmp-monitoring-transfer"
+          ]
         }
       ]
     },
@@ -28048,6 +28063,21 @@
           "chapter": "学校应急救护设施、培训与演练",
           "location": "学校应急救护设施、培训与演练。",
           "reference": "https://www.moe.gov.cn/srcsite/A17/moe_943/moe_946/202105/t20210527_533884.html"
+        },
+        {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "八年级上册",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修阅读 · 现实生活应用",
+          "chapter": "急救措施 · 印刷第53页 · 在模拟演练中核对地点和时间",
+          "location": "印刷第53页，国家平台第58图。八上印刷第53页图4-31展示呼救者报出具体地点的通话。题目只练习虚拟校内演练中的接应和记录，用复述确认地点和记录传达时间。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5a29010d-b2f0-4bf0-9e05-e311168cd929&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/58.jpg",
+          "diagnostic_questions": [
+            "biology.elective-verify-campus-emergency-drill-handoff.r128-original-basic",
+            "biology.elective-verify-campus-emergency-drill-handoff.elective-02-transfer"
+          ]
         }
       ]
     },
@@ -28552,6 +28582,21 @@
           "band": "高中",
           "diagnostic_questions": [
             "biology.elective-reconcile-campus-species-observations-and-names.elective-22-basic",
+            "biology.elective-reconcile-campus-species-observations-and-names.page-reading-transfer"
+          ]
+        },
+        {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "七年级上册",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修阅读 · 学业发展基础",
+          "chapter": "校园动植物分类 · 印刷第130页 · 把调查记录和物种名录分开",
+          "location": "印刷第130页，国家平台第139图。七上印刷第130页说明同种不同名、同名不同种的情形，介绍统一学名，并要求调查如实记录。课堂练习保留每笔观察的照片和地点，再核对物种名称。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/139.jpg",
+          "diagnostic_questions": [
+            "biology.elective-reconcile-campus-species-observations-and-names.r128-original-basic",
             "biology.elective-reconcile-campus-species-observations-and-names.page-reading-transfer"
           ]
         }
@@ -38205,6 +38250,24 @@
       "unlocks": "biology.conservation-recovery-evidence-across-generations",
       "strength": "helpful",
       "reason": "先核实廊道是否出现跨栖息地通行，再比较不同年份的幼体与成体记录，判断连通改善是否伴随野外种群恢复。"
+    },
+    {
+      "prerequisite": "science.biodiversity-classification-and-naming",
+      "unlocks": "biology.elective-reconcile-campus-species-observations-and-names",
+      "strength": "helpful",
+      "reason": "先用多项可复查特征和统一学名辨认生物，再在校园调查中分别整理原观察记录、名称修订和确认的物种名录。"
+    },
+    {
+      "prerequisite": "chinese.relay-a-notice-with-the-listener-and-all-current-details",
+      "unlocks": "biology.elective-verify-campus-emergency-drill-handoff",
+      "strength": "helpful",
+      "reason": "先把通知中的地点与要求按接收者复述准确，再用复述和时间记录判断模拟接应交接是否完成。"
+    },
+    {
+      "prerequisite": "biology.conservation-recovery-evidence-across-generations",
+      "unlocks": "biology.ecology-protection-baseline-reference-different-goals",
+      "strength": "helpful",
+      "reason": "先区分野外后代和人工繁育总量，再围绕珙桐原生境的更新目标设计同范围、跨年份的参照观测。"
     }
   ],
   "questions": [
@@ -81938,6 +82001,54 @@
       "correct": 2,
       "hint": "先看哪些指标来自野外，再想判断持续变化需要几年、是否可比较。",
       "feedback": "分年记录成体、幼体和栖息地能同时检验种群延续和生境变化。采用相同范围有助于解释年际差异。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.elective-reconcile-campus-species-observations-and-names.r128-original-basic",
+      "topic": "biology.elective-reconcile-campus-species-observations-and-names",
+      "type": "choice",
+      "prompt": "本页说明同一种生物可能有不同俗名。校园两个小组分别用地方名和规范名登记了树木。照片、日期和树号都能查询。合写当天物种名录时先做什么？",
+      "options": [
+        "按名称拼写统计，写成两个物种",
+        "先用照片和树号核对记录，再把确认的名称统一到同一物种条目",
+        "保留一张照片，把其余调查记录删掉"
+      ],
+      "correct": 1,
+      "hint": "先看观察记录能否互相核对，再决定物种名录需要增加多少个条目。",
+      "feedback": "可复核的观察记录要保留。身份核对后，同一物种对应同一个名录条目，原先的名称仍可追溯。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.elective-verify-campus-emergency-drill-handoff.r128-original-basic",
+      "topic": "biology.elective-verify-campus-emergency-drill-handoff",
+      "type": "choice",
+      "prompt": "看完第53页呼救图，同学排练校内模拟情景。甲在10:03说出“东门进，二楼排练厅”。为了查明接应员收到的地点是否正确，观察员应记下哪项？",
+      "options": [
+        "乙在10:04复述“东门进，二楼排练厅”，甲当场确认",
+        "器材在10:04清点完毕",
+        "10:03时校门口已经有两名观察员"
+      ],
+      "correct": 0,
+      "hint": "选一条既能核对传达的内容，也能知道何时收到的记录。",
+      "feedback": "复述可以直接核对接到的地点，时间可用于检查信息何时到达。器材情况和人数需要另记。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.ecology-protection-baseline-reference-different-goals.r128-original-basic",
+      "topic": "biology.ecology-protection-baseline-reference-different-goals",
+      "type": "choice",
+      "prompt": "教材第94页讨论珙桐就地保护。假想项目希望确认原生境中珙桐能持续自然更新。哪组记录最适合用作持续评估？",
+      "options": [
+        "只记苗圃新领的花盆总数",
+        "连续多年在同一范围记野外幼苗出现和存活，并在相似参照地用相同方法记录",
+        "只拍保护区开设当日的一张入口照片"
+      ],
+      "correct": 1,
+      "hint": "找能反映野外后代出现、存活和年际变化的资料。",
+      "feedback": "多个年份的野外幼苗记录与可比参照可用来判断自然更新是否持续，并帮助辨别整体年景对记录的影响。",
       "transfer": false,
       "textbook_only": true
     }

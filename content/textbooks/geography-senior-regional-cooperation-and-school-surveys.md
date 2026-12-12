@@ -47,3 +47,7 @@
 
 - 协定序言 · 谈判背景、区域范围与多边规则。英文本序言印刷第 1 页（文件第 5 页）。区分启动谈判背景、东盟区域范围和世贸组织规则。 [原页](https://fta.mofcom.gov.cn/upload/agreementFiles/rcep/rceppdf/xy_en.pdf#page=5)
 - 第三章第 3.22 条 · 对照原产资格与凭证。商务部门公布的同一协定分章英文本，第 20 文件页，原页标 3-20。按一般情形核查货物的原产资格与申请时的有效证明。 [原页](https://fta.mofcom.gov.cn/upload/agreementFiles/rcep/rceppdf/d3z_en.pdf#page=20)
+
+## 原页与观测材料对读
+
+- 中图版第111页列出中老铁路，并用中欧班列、跨境管道和科伦坡港等案例讨论设施联通。练习对读中老铁路冷链的公开实例，判断村镇把通道便利转化为本地机会还需要哪些条件。 [印刷第111页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1ae1e6d8-00ea-483b-90af-8719d2ffb826.t/zh-CN/1772440077519/transcode/image/115.jpg) · [中老铁路冷链案例](https://tradeinservices.mofcom.gov.cn/article/hyly/ysfw/202612/202097.html)

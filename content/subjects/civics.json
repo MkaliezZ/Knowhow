@@ -2762,6 +2762,21 @@
             "civics.separate-a-country-name-from-its-system.q1",
             "civics.separate-a-country-name-from-its-system.q2"
           ]
+        },
+        {
+          "name": "统编版道德与法治（按2022年版课标修订）",
+          "volume": "二年级下册",
+          "band": "小学",
+          "grade": 2,
+          "unit": "第11课 少年当自强 · 国家全称选练",
+          "chapter": "第11课 少年当自强 · 国家全称选练 · 印刷第40页 · 分开填写国家全称与国家性质",
+          "location": "印刷第40页（PDF 第45页）。第40页在讲述自强不息的材料中写出国家全称。国家性质来自外交部刊载的宪法第一条。两道题采用两张资料卡做简短归类。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://jks-ai.bdfz.net/pdf/9d7e48c5-1d0c-4bad-99b6-d30f6f6d5d07#page=45",
+          "diagnostic_questions": [
+            "civics.separate-a-country-name-from-its-system.r128-grade2-name-and-government-basic",
+            "civics.separate-a-country-name-from-its-system.q2"
+          ]
         }
       ]
     },
@@ -4954,6 +4969,21 @@
             "civics.seek-protection-despite-secrecy-request.q1",
             "civics.seek-protection-despite-secrecy-request.q2"
           ]
+        },
+        {
+          "name": "统编版道德与法治（按2022年版课标修订）",
+          "volume": "六年级上册",
+          "band": "小学",
+          "grade": 6,
+          "unit": "第10课 用好法律维护权利 · 安全求助选练",
+          "chapter": "第10课 用好法律维护权利 · 安全求助选练 · 印刷第57页 · 遇到不安全和要求保密时，把求助说明白",
+          "location": "印刷第57页（PDF 第62页）。第57页案例的人物身处危险时受到要求保持沉默的威胁，脱险后找到班主任，学校进一步求助。案例之后的课堂迁移换成无细节的身体边界情境，配教育部门公开保护资料。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c6ce4c92-b125-48cb-9b5b-4d336f28f242&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://jks-ai.bdfz.net/pdf/c6ce4c92-b125-48cb-9b5b-4d336f28f242#page=62",
+          "diagnostic_questions": [
+            "civics.seek-protection-despite-secrecy-request.r128-grade6-protected-disclosure-basic",
+            "civics.seek-protection-despite-secrecy-request.q2"
+          ]
         }
       ]
     },
@@ -6000,6 +6030,21 @@
           "band": "初中",
           "diagnostic_questions": [
             "civics.separate-guiding-institution-and-specific-plan.q1",
+            "civics.separate-guiding-institution-and-specific-plan.q2"
+          ]
+        },
+        {
+          "name": "统编版道德与法治（按2022年版课标修订）",
+          "volume": "五年级上册",
+          "band": "小学",
+          "grade": 5,
+          "unit": "第13课 开启新征程 · 资料归类选练",
+          "chapter": "第13课 开启新征程 · 资料归类选练 · 印刷第74页 · 区分指导地位、共同愿景和一场故事会",
+          "location": "印刷第74页（PDF 第79页）。第74页既说明实现中国梦的共同愿景，又布置一次团结奋斗主题故事会。与同册第62页确立指导地位的表述对读，练习把三个层次分开。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f380546-7207-4ac7-b3e0-1f66dc9fd575&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://jks-ai.bdfz.net/pdf/5f380546-7207-4ac7-b3e0-1f66dc9fd575#page=79",
+          "diagnostic_questions": [
+            "civics.separate-guiding-institution-and-specific-plan.r128-grade5-ideas-and-action-basic",
             "civics.separate-guiding-institution-and-specific-plan.q2"
           ]
         }
@@ -17955,6 +18000,12 @@
       "prerequisite": "chinese.relay-a-notice-with-the-listener-and-all-current-details",
       "unlocks": "civics.public-health-notice-and-usable-services",
       "reason": "先按新的听者准确转述通知中的时间和对象，再把仍可办理的服务和紧急预约的限制说明清楚。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.formal-notice-required-fields",
+      "unlocks": "civics.separate-guiding-institution-and-specific-plan",
+      "reason": "先从活动通知读出具体参与人和时间，再对照教材，把一次活动与共同愿景和指导地位分别归类。",
       "strength": "helpful"
     }
   ],
@@ -31269,6 +31320,54 @@
       "correct": 0,
       "hint": "先找到是什么单位的通知，再找同一段里仍继续的服务。",
       "feedback": "第一项同时写清了地点、调整了什么、哪种方式仍可用，也留下了时间条件。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "civics.separate-guiding-institution-and-specific-plan.r128-grade5-ideas-and-action-basic",
+      "topic": "civics.separate-guiding-institution-and-specific-plan",
+      "prompt": "五年级上册第62页讲到党的指导思想，第74页说明各方团结努力的共同愿景，还提出开展一次班级故事会。资料卡怎样归类最清楚？",
+      "options": [
+        "把指导地位、共同愿景和特定活动分别记在三个栏里。",
+        "把举行故事会记作整个国家的指导制度，其他两条删掉。",
+        "把三句话都当成故事会当日的通知。"
+      ],
+      "correct": 0,
+      "hint": "先问一句话在说明长期依据、大家追求的目标，还是一次活动的做法。",
+      "feedback": "三条分别在讲指导地位、愿景和一项课堂安排。分栏以后能按问题查回各自的材料。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "civics.seek-protection-despite-secrecy-request.r128-grade6-protected-disclosure-basic",
+      "topic": "civics.seek-protection-despite-secrecy-request",
+      "prompt": "六年级教材第57页的学生遇到危险时被威胁不要出声。她到了安全处以后做了什么？",
+      "options": [
+        "把要求不要出声当成必须长久保守的秘密，只告诉同龄伙伴。",
+        "自己返回不安全的地方，查清完整经过再报告。",
+        "找到班主任说明经过，由能提供保护的成年人继续处理。"
+      ],
+      "correct": 2,
+      "hint": "分开仍在危险中和已经到安全处这两个阶段。",
+      "feedback": "她脱险后向班主任说明情况，学校进一步求助。遇到危险时先保障自己，脱险后可以告诉能够提供保护的成年人。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "civics.separate-a-country-name-from-its-system.r128-grade2-name-and-government-basic",
+      "topic": "civics.separate-a-country-name-from-its-system",
+      "prompt": "课文第40页写出了我国的全称。老师又从宪法第一条摘出“社会主义国家”几个字。哪张词条放进“我国的全称”这一格？",
+      "options": [
+        "中华人民共和国",
+        "社会主义国家",
+        "宪法第一条"
+      ],
+      "correct": 0,
+      "hint": "这一格要填我国叫什么。",
+      "feedback": "中华人民共和国是我国的全称。另一张词条可用来说明国家性质。",
       "type": "choice",
       "transfer": false,
       "textbook_only": true

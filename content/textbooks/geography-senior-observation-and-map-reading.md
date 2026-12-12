@@ -59,3 +59,7 @@
 ## 把天气预报和实测对齐
 
 英国地理学会的工作表让学生提前约定观测时间，将预报与实测按同一变量放到同一组坐标上。练习把晚霞谚语改成可记录的降雨预测，再核对同一地点、同一24小时统计时段和同一单位的数据。 [PDF 第1页](https://geography.org.uk/wp-content/uploads/2024/01/How-accurate-is-the-weather-forecast.pdf#page=1)
+
+## 原页与观测材料对读
+
+- NASA 南半球臭氧洞面积原图固定9月7日至10月13日，以平方千米表示面积。随图原数据给出2019和2020的季节平均值，并标明缺测符号。 [观测原图第1页](https://ozonewatch.gsfc.nasa.gov/meteorology/figures/ozone/to3area_0907-1013_toms%2Bomi%2Bomps.pdf#page=1)

@@ -44,3 +44,7 @@
 | 第二节 匀变速直线运动的规律 [第38页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/51.jpg) | 用速度图的有向面积比较位移与路程 | 图2-2-4的折线分处时间轴两侧。下半页图2-2-5把矩形面积与位移对应，讨论题借图2-2-6将关系推广到梯形。 |
 | 第二节 匀变速直线运动的规律 [第39页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/52.jpg) | 选用不含时间的速度—位移公式并判断符号 | 式2.2.3从两个含时间的式子消去时间，得到速度平方之差。基础题算第一次停止前的位移，迁移题判断仅有平方结果时能否确定方向。 |
 | 第三节 测量匀变速直线运动的加速度 [第42页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/55.jpg) | 在等时间采样条件下由相邻位移差估计加速度 | 图2-3-1标出相邻两个等时段。式2.3.1把相邻段位移差除以共同时间间隔的平方，适合检查何时能用同一个时间间隔。 |
+
+## 北斗定位中的距离约束
+
+第12页给出空间星座、地面控制、用户终端和多颗卫星间的示意关系。跨页选练用纸面距离圆、传播用时与统一记时条件解释终端的位置判断。 [粤教教材第12页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b10989ae-52a4-4b32-ad3f-0e8867744635.t/zh-CN/1787023689585/transcode/image/25.jpg) · [中国科学院科普原文](https://idea.cas.cn/xyx/xyx_lxzwpx/xyx_2020/info/2020/520660.html) · [公务机构发布的高中练习第2页](https://www.gps.gov/sites/default/files/2025-07/NSTA_GPS_Positioning_Exercise_Instructions.pdf#page=2)

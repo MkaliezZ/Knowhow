@@ -14235,6 +14235,21 @@
             "geography.china-laos-railway-access-local-value-and-balances.regional-development-original-basic",
             "geography.china-laos-railway-access-local-value-and-balances.q3"
           ]
+        },
+        {
+          "name": "中图版（普通高中）",
+          "volume": "选择性必修2 区域发展",
+          "band": "高中",
+          "grade": 11,
+          "unit": "区域合作",
+          "chapter": "第四节 “一带一路”倡议与国际合作 · 印刷第111页 · 检验跨境通道带来的沿线机会",
+          "location": "印刷第111页，国家平台第115图。中图版第111页列出中老铁路，并用中欧班列、跨境管道和科伦坡港等案例讨论设施联通。练习对读中老铁路冷链的公开实例，判断村镇把通道便利转化为本地机会还需要哪些条件。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1ae1e6d8-00ea-483b-90af-8719d2ffb826&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1ae1e6d8-00ea-483b-90af-8719d2ffb826.t/zh-CN/1772440077519/transcode/image/115.jpg",
+          "diagnostic_questions": [
+            "geography.china-laos-railway-access-local-value-and-balances.r128-sino-regional-cooperation-basic",
+            "geography.china-laos-railway-access-local-value-and-balances.q3"
+          ]
         }
       ]
     },
@@ -22524,6 +22539,36 @@
           "diagnostic_questions": [
             "geography.stratospheric-ozone-latitude-season-and-recovery-evidence.antarctic-september-p5-basic",
             "geography.stratospheric-ozone-latitude-season-and-recovery-evidence.q4"
+          ]
+        },
+        {
+          "name": "人教版（普通高中教科书）",
+          "volume": "普通高中教科书·地理选择性必修3 资源、环境与国家安全",
+          "band": "高中",
+          "grade": 12,
+          "unit": "第四章 保障国家安全的资源、环境战略与行动",
+          "chapter": "中国在行动 · 印刷第110页 · 用同季观测评价臭氧治理进展",
+          "location": "印刷第110页，国家平台第115图。人教版第110页“中国在行动”用《蒙特利尔议定书》举例说明削减消耗臭氧层物质所采取的行动。课堂同时读 NASA 南半球同季观测图，练习区分行动记录与效果证据。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f07377f5-2ced-4d59-a59d-fe3b37800ead&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f07377f5-2ced-4d59-a59d-fe3b37800ead.t/zh-CN/1787023155925/transcode/image/115.jpg",
+          "diagnostic_questions": [
+            "geography.stratospheric-ozone-latitude-season-and-recovery-evidence.r128-pep-resource-security-basic",
+            "geography.stratospheric-ozone-latitude-season-and-recovery-evidence.q4"
+          ]
+        },
+        {
+          "name": "NASA 戈达德中心（选修配套原始资料）",
+          "volume": "Ozone Watch 南极臭氧观测",
+          "band": "高中",
+          "grade": 12,
+          "unit": "环境保护专题资料",
+          "chapter": "南半球9月7日至10月13日面积序列 · PDF 第1页 · 按同一季节读臭氧洞面积年际差异",
+          "location": "原件无印刷页码，PDF文件第1页。NASA 南半球臭氧洞面积原图固定9月7日至10月13日，以平方千米表示面积。随图原数据给出2019和2020的季节平均值，并标明缺测符号。",
+          "reader": "https://ozonewatch.gsfc.nasa.gov/meteorology/",
+          "reference": "https://ozonewatch.gsfc.nasa.gov/meteorology/figures/ozone/to3area_0907-1013_toms%2Bomi%2Bomps.pdf#page=1",
+          "diagnostic_questions": [
+            "geography.stratospheric-ozone-latitude-season-and-recovery-evidence.r128-nasa-antarctic-area-basic",
+            "geography.stratospheric-ozone-latitude-season-and-recovery-evidence.q3"
           ]
         }
       ]
@@ -46022,6 +46067,12 @@
       "unlocks": "geography.local-weather-proverb-conditions-verification-and-errors",
       "reason": "先核对预警时间、降雨时段与记录的对应，再比较自定天气征兆的次日预报和实测。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.polar-sea-ice-season-matched-months-and-record-length",
+      "unlocks": "geography.stratospheric-ozone-latitude-season-and-recovery-evidence",
+      "strength": "helpful",
+      "reason": "先在海冰记录中用相同月份和足够长的序列排除季节差异，再把这一判据用于南极臭氧面积和柱总量。"
     }
   ],
   "questions": [
@@ -112155,6 +112206,57 @@
       "correct": 1,
       "hint": "核对每条记录的地点、时段、降雨指标和单位。",
       "feedback": "同一日期可能对应两个不同的24小时窗口。将地点、统计时段和单位对齐，才能对照同一场降雨的预报和实测。"
+    },
+    {
+      "id": "geography.stratospheric-ozone-latitude-season-and-recovery-evidence.r128-pep-resource-security-basic",
+      "topic": "geography.stratospheric-ozone-latitude-season-and-recovery-evidence",
+      "type": "choice",
+      "prompt": "教材第110页举例说明中国履行《蒙特利尔议定书》、淘汰消耗臭氧层物质的行动。研究小组还要判断南极臭氧层是否出现长期恢复，最需要补看哪项资料？",
+      "options": [
+        "历次国际会议的参会人数。",
+        "南极同纬带、同季节观测的多年臭氧记录，口径相同时再比较长期走势。",
+        "某城市一个下午测得的近地面臭氧浓度。",
+        "两幅取自同一年但月份不同的南极图。"
+      ],
+      "correct": 1,
+      "hint": "分别找能说明治理行动和实际观测结果的资料，注意比较范围是否一致。",
+      "feedback": "教材案例说明控制措施。检验南极长期变化需要同纬带、同季节的多年观测。地面读数、会议统计或两个不同月份不能直接充当这组证据。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.stratospheric-ozone-latitude-season-and-recovery-evidence.r128-nasa-antarctic-area-basic",
+      "topic": "geography.stratospheric-ozone-latitude-season-and-recovery-evidence",
+      "type": "choice",
+      "prompt": "NASA 南半球同一季节序列显示，臭氧洞平均面积2019年为9.34百万平方千米，2020年为23.54百万平方千米。哪一项最适合写进读图记录？",
+      "options": [
+        "2020年平流层臭氧的柱总量增至23.54 DU。",
+        "两年数值一增一减，所以可以停止查阅后续年份。",
+        "同季的平均面积在这两年间增大，长期趋势仍要对照更多同口径年份和观测条件。",
+        "没有1995年有效记录，计算多年变化时应当把1995年面积记为零。"
+      ],
+      "correct": 2,
+      "hint": "先核对纵轴单位和观测日期，再区分两年变化、长期趋势和缺测。",
+      "feedback": "两项数值都是同一窗口内的面积平均值。它们能说明年际差异。评估长期恢复还需同口径多年资料，并保留缺测状态。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.china-laos-railway-access-local-value-and-balances.r128-sino-regional-cooperation-basic",
+      "topic": "geography.china-laos-railway-access-local-value-and-balances",
+      "type": "choice",
+      "prompt": "教材第111页列举不同的跨境运输设施。延伸材料记载，一批冷链水果经中老铁路和磨憨口岸进入市场。要调查线路附近的产区是否也能利用这条通道，最需要查哪项情况？",
+      "options": [
+        "铁路全长在地图上占多少厘米。",
+        "开通报道发布后得到多少次转载。",
+        "邻近产区到货运站的接驳时间、冷库容量、通关等待和实际发货记录。",
+        "列车上一批进口水果的包装颜色。"
+      ],
+      "correct": 2,
+      "hint": "把产区、集货、冷链和货运站连在一条链上，再找本地实际出货的凭据。",
+      "feedback": "交通线路只是机会的一环。接驳、仓储和通关会影响货物能否赶上班列，实际发货及收益记录才可进一步检验产区获得的机会。",
+      "transfer": false,
+      "textbook_only": true
     }
   ]
 }

@@ -1258,3 +1258,17 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 | 人教版初中英语（九下公开样本） · 九年级下册 | [印刷第50页](https://q0.itc.cn/q_70/images01/20261020/40ac42f30d19499a938dad8f2ce161ed.jpeg) | Unit 5 · Project 4 · 核对纪念册素材的公开范围与出处 · 同版印刷第50页 |
 | 人教版初中英语（九下公开样本） · 九年级下册 | [印刷第8页](https://q2.itc.cn/q_70/images01/20261020/6a02b8cafaed4bc69a59787d55a034b1.jpeg) | Unit 1 · Vocabulary in Use · 节日常用词和搭配 · 同版印刷第8页 |
 | 人教版初中英语（九下公开样本） · 九年级下册 | [印刷第17页](https://q4.itc.cn/q_70/images01/20261020/f9fdc7294cbd4fb8a426d246481f3b19.jpeg) | Unit 2 · Section B 1c–1d · 选能追踪考古段落问题的关键词 · 同版印刷第17页 |
+
+## 英语学生用书原页与校本选修
+
+按册次和印刷原页进入选练。校本选修标明回用的高中教材阅读、展讯及写作任务。
+
+| 册次 | 教材原页 | 选练任务 |
+| --- | --- | --- |
+| Knowhow 高中英语校本选修 · 实用类 | [印刷第3页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/10.jpg) | 科技英语 · 印刷第3页 · 辨别科学简报中尚不足以区分解释的记录 |
+| Knowhow 高中英语校本选修 · 提高类 | [印刷第2页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/9.jpg) | 提高3 论证、创作与跨文化沟通 · 印刷第2页 · 用不同预测区分两种解释 |
+| 人教版高中英语（2019年版） · 选择性必修第三册 | [印刷第44页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/51.jpg) | Unit 4 Adversity and Courage · 印刷第44页 · 从回忆与日记中找共同支持的事实 |
+| Knowhow 高中英语校本选修 · 提高类 | [印刷第9页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/16.jpg) | 提高2 正式语篇、修辞与多模态 · 印刷第9页 · 按访客要办的事比对展讯版式 |
+| 人教版高中英语（2019年版） · 选择性必修第一册 | [印刷第30页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/37.jpg) | Unit 3 Fascinating Parks · 印刷第30页 · 区分公园路线图和距离比例 |
+| 人教版高中英语（2019年版） · 选择性必修第一册 | [印刷第42页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/49.jpg) | Unit 4 Body Language · 印刷第42页 · 用前后话语支持态度判断 |
+| 人教版初中英语（新教材） · 九年级下册 | [印刷第19页](https://q4.itc.cn/q_70/images01/20261020/38b733f605d04e86ba3fecfbd58d87c5.jpeg) | Unit 2 A Look into the Past · 印刷第19页 · 给展出的复制件写清楚标签 |

@@ -60,3 +60,8 @@
 - 在考古地层与相对年代中，练习用切穿关系核对回填物的位置。 [美国国家公园管理局文化史学生工作页 · 印刷第20页](https://www.nps.gov/common/uploads/teachers/lessonplans/MOCA%202-Cultural-History.pdf#page=6) · [NPS 原网页的前提说明](https://www.nps.gov/articles/000/how-do-archeologists-know-how-old-a-site-is.htm)
 - 用木炭样品和地层事件区分测年结果、年代区间与建筑结论。 [牛津大学作者原稿 · PDF 第1页](https://ora.ox.ac.uk/objects/uuid%3A2b59ff95-c0a0-4503-93ec-a87f422bad8e/files/mbf1d99264f8b4cca38fc8704fb0d269d#page=1) · [牛津实验室测年结果说明](https://c14.arch.ox.ac.uk/explanation.php)
 - 对读宣言的馆藏刊本与历史办公室专题，分清争取自由、宣告独立和外部承认。 [美国国会图书馆藏 1805 年旧作的 2013 年刊本 · 印刷第264页](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/80/42/2019668042/2019668042.pdf#page=323) · [美国国务院历史办公室事件专题](https://history.state.gov/milestones/1784-1800/haitian-rev)
+
+## 新增原件与史料判断练习
+
+- 读 CBDB 同名分析的原刊页，练习比较地点、时段和关系记录。 [CBDB 项目研究者原刊论文 · 印刷第269页](https://reference-global.com/download/article/10.25517/jhnr.v5i1.123.pdf#page=22) · [CBDB 原刊印刷第270页](https://reference-global.com/download/article/10.25517/jhnr.v5i1.123.pdf#page=23) · [CBDB 字段说明](https://input.cbdb.fas.harvard.edu/cbdbapi/index.html)
+- 对读故宫原档及录副图版，练习标记流转环节和实际办理证据。 [国立故宫博物院档案图7、图8 · 印刷第52页](https://www.npm.edu.tw/NewChineseArtDownload.ashx?bid=3347#page=3) · [到原刊下一跨页查两种日期的说明](https://www.npm.edu.tw/NewChineseArtDownload.ashx?bid=3347#page=4) · [国立故宫博物院档案类别说明](https://qingarchives.npm.edu.tw/index.php?act=Landing%2Finformation)

@@ -11457,6 +11457,21 @@
             "english.compare-recollections-extract-shared-facts-and-check-disagreement.r91-reb-lit6-p104-basic",
             "english.compare-recollections-extract-shared-facts-and-check-disagreement.r91-reb-lit6-p104-transfer"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第三册",
+          "band": "高中",
+          "unit": "Unit 4 Adversity and Courage",
+          "chapter": "Unit 4 Adversity and Courage · 印刷第44页 · 从回忆与日记中找共同支持的事实",
+          "location": "印刷第44页，国家平台第51图。第44页将当事人的回忆与 Lionel Greenstreet 的日记并置，学生可以核对食物选择有限这一共同信息。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=671e59b0-608f-49c6-8f23-e076decf27e2&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/51.jpg",
+          "diagnostic_questions": [
+            "english.compare-recollections-extract-shared-facts-and-check-disagreement.r128-s3-44-source-basic",
+            "english.compare-recollections-extract-shared-facts-and-check-disagreement.q3"
+          ],
+          "grade": 11
         }
       ]
     },
@@ -106033,6 +106048,23 @@
       "correct": 1,
       "hint": "先定目标：这一次要知道全文包括哪些主题。",
       "feedback": "略读先建立全文结构。若稍后要找一句同义表达，可以寻读定位后再细看上下句。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.compare-recollections-extract-shared-facts-and-check-disagreement.r128-s3-44-source-basic",
+      "topic": "english.compare-recollections-extract-shared-facts-and-check-disagreement",
+      "prompt": "第44页的回忆写到食物很有限，叙述者想办法变换做法。所引日记也抱怨常吃鱼和海兽肉。给两份记录共用的简短图注，哪一句有两份证据支持？",
+      "options": [
+        "日记作者做出了新菜式，叙述者只负责记菜单。",
+        "每天都有新鲜果蔬，大家一致喜欢每天的菜单。",
+        "那段时间食物种类有限，两份记录分别写到了这件事。",
+        "两份记录都能确认每一天的具体菜单和每个人的感受。"
+      ],
+      "correct": 2,
+      "hint": "把两份记录的共同内容圈出来，再把各自补充的做法与感受分开。",
+      "feedback": "食物选择有限能在两处找到支持。变换做法和记录下的抱怨分别属于各自叙述。",
       "type": "choice",
       "transfer": false,
       "textbook_only": true

@@ -72521,6 +72521,39 @@
             "english.science-text-compare-rival-explanations-by-different-predictions.selective-usage-15",
             "english.science-text-compare-rival-explanations-by-different-predictions.senior-appendix2-selective-millimetre-transfer"
           ]
+        },
+        {
+          "name": "Knowhow 高中英语校本选修",
+          "volume": "提高类",
+          "band": "高中",
+          "unit": "提高3 论证、创作与跨文化沟通",
+          "chapter": "提高3 论证、创作与跨文化沟通 · 印刷第2页 · 用不同预测区分两种解释",
+          "location": "印刷第2页，国家平台第9图。高中英语选择性必修第二册第2页阅读段落提出两种对同一现象的解释。原创纸样情境练习用不同预测判别证据。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/9.jpg",
+          "diagnostic_questions": [
+            "english.science-text-compare-rival-explanations-by-different-predictions.r128-s2-2-source-basic",
+            "english.science-text-compare-rival-explanations-by-different-predictions.q3"
+          ],
+          "grade": 12
+        },
+        {
+          "name": "Knowhow 高中英语校本选修",
+          "volume": "实用类",
+          "band": "高中",
+          "unit": "科技英语",
+          "chapter": "科技英语 · 印刷第3页 · 辨别科学简报中尚不足以区分解释的记录",
+          "location": "印刷第3页，国家平台第10图。高中英语选择性必修第二册第3页活动3按调查步骤整理不同解释、观察和结论；原创计时记录用于检查同一数据能否区分两种解释。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "english.science-text-compare-rival-explanations-by-different-predictions.r128-s2-3-source-basic",
+            "english.science-text-compare-rival-explanations-by-different-predictions.q4"
+          ],
+          "grade_range": [
+            10,
+            12
+          ]
         }
       ]
     },
@@ -83598,6 +83631,21 @@
             "english.compare-exhibition-layout-for-audience-and-evidence.senior-appendix2-selective-conventional-basic",
             "english.compare-exhibition-layout-for-audience-and-evidence.selective-context-18"
           ]
+        },
+        {
+          "name": "Knowhow 高中英语校本选修",
+          "volume": "提高类",
+          "band": "高中",
+          "unit": "提高2 正式语篇、修辞与多模态",
+          "chapter": "提高2 正式语篇、修辞与多模态 · 印刷第9页 · 按访客要办的事比对展讯版式",
+          "location": "印刷第9页，国家平台第16图。高中英语选择性必修第三册第9页用分栏展讯呈现亮点和参观安排，写作活动另外列出社团通知所需信息。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=671e59b0-608f-49c6-8f23-e076decf27e2&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/16.jpg",
+          "diagnostic_questions": [
+            "english.compare-exhibition-layout-for-audience-and-evidence.r128-s3-9-source-basic",
+            "english.compare-exhibition-layout-for-audience-and-evidence.q4"
+          ],
+          "grade": 12
         }
       ]
     },
@@ -346214,6 +346262,57 @@
       "correct": 2,
       "hint": "找出对方的时间条件，然后给一个做得到、过后看得见结果的安排。",
       "feedback": "周六试行满足周末条件，周日回顾可以据同学的记录讨论是否继续。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.compare-exhibition-layout-for-audience-and-evidence.r128-s3-9-source-basic",
+      "topic": "english.compare-exhibition-layout-for-audience-and-evidence",
+      "prompt": "第9页分列展览亮点和参观时间，另一份小组通知模板提示集合地点、携带物品和交通方式。访客想先核对展览看什么，再确认几点可进场。版式怎样安排最方便？",
+      "options": [
+        "把开放时间藏进最后一张无图注的图片。",
+        "陈列主题和代表展品用一栏，开放时间用另一栏，两栏都加清楚的小标题。",
+        "把社团成员要带什么放在标题里，并省略参观时间。",
+        "仅用一张大图，图片说明和参观安排另由口头补充。"
+      ],
+      "correct": 1,
+      "hint": "先把访客要找的两类信息列出来，再判断可以用哪两个清楚的栏目。",
+      "feedback": "并列栏目让访客分别找到展品信息和时间。集合、携带物品和交通则取决于通知的面向人群。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.science-text-compare-rival-explanations-by-different-predictions.r128-s2-2-source-basic",
+      "topic": "english.science-text-compare-rival-explanations-by-different-predictions",
+      "prompt": "第2页的科学阅读先提出两种竞争性解释。练习中，两则报告解释为什么窗边的同类纸样更快干。甲说光照是原因，乙说气流是原因。哪项观察结果更有区分力？",
+      "options": [
+        "确认两份报告都写的是纸样。",
+        "复查当天确实做过这项课堂观察。",
+        "同时增加光照和气流，并看到纸样干得更快。",
+        "在同样光照下比较两个气流条件，并发现气流较强处的纸样更快干。"
+      ],
+      "correct": 3,
+      "hint": "找一种甲乙会作出不同预测的比较方式。其他相关条件应可比。",
+      "feedback": "两处光照相同，变化的是气流。若气流较强的纸样干得更快，就能用该结果比较甲乙的预测。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.science-text-compare-rival-explanations-by-different-predictions.r128-s2-3-source-basic",
+      "topic": "english.science-text-compare-rival-explanations-by-different-predictions",
+      "prompt": "第3页的表格把待比较的解释、观察记录和结论分开。两则实验室简报都解释为什么计时表记录偏长：甲认为开始信号传得迟，乙认为结束按钮按得迟。现有表格只有每轮总时长。给读者补哪条说明最合适？",
+      "options": [
+        "总时长偏长，已经证实两份简报各自的原因。",
+        "总时长说明有偏差；还要分列开始和结束的实际时点，才能比较两种解释。",
+        "把表格标题改成 Clock Problem 即可区分两种解释。",
+        "读数较长，所以应删除没有获胜的那份简报。"
+      ],
+      "correct": 1,
+      "hint": "问自己哪一列可以分开记录两个解释各自指向的时点。",
+      "feedback": "两个解释都可能产生总时长偏长这一现象。可分别查验的起止时点才可能表明偏差来自何处。",
       "type": "choice",
       "transfer": false,
       "textbook_only": true
