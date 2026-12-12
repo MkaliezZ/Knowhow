@@ -10519,6 +10519,21 @@
             "biology.genetic-technology-claim-evidence-scope.q1",
             "biology.genetic-technology-claim-evidence-scope.q3"
           ]
+        },
+        {
+          "name": "苏科版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "八年级下册",
+          "chapter": "基因与性状 · 第77页 · 用作物记录区分技术类别、观察性状和产量",
+          "location": "印刷第 77 页，国家平台第 84 图。从第77页的讨论与萝卜、油菜的例子分别核对资料类别、已记录的性状和环境产出。题目使用虚构表格，只读证据。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b9417eff-2d0f-4590-ada8-1ec279c73e5e.t/zh-CN/1772437398050/transcode/image/84.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b9417eff-2d0f-4590-ada8-1ec279c73e5e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.genetic-technology-claim-evidence-scope.r147-basic",
+            "biology.genetic-technology-claim-evidence-scope.r147-transfer"
+          ]
         }
       ]
     },
@@ -26806,6 +26821,21 @@
             "biology.biotech-crop-trait-effect-environment-and-field-comparison.book-crop-basic",
             "biology.biotech-crop-trait-effect-environment-and-field-comparison.book-crop-transfer"
           ]
+        },
+        {
+          "name": "《核农学报》作者原始区试研究",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "甘肃省马铃薯区试品种产量性状和环境鉴别力评价分析 · 摘要及不同试验点比较 · 第1265页 · 按同一试点和年份口径核对品系产量",
+          "location": "印刷第 1265 页，PDF 文件第 4 页。原论文第1265页表4报告两个年份合并的小区平均产量。先读同试点列的品系值，再核对汇总平均的适用范围。",
+          "reference": "https://www.hnxb.org.cn/CN/PDF/10.11869/j.issn.100-8551.2022.06.1262#page=4",
+          "reader": "https://www.hnxb.org.cn/CN/10.11869/j.issn.100-8551.2022.06.1262",
+          "diagnostic_questions": [
+            "biology.biotech-crop-trait-effect-environment-and-field-comparison.r147-basic",
+            "biology.biotech-crop-trait-effect-environment-and-field-comparison.r147-transfer"
+          ]
         }
       ]
     },
@@ -27688,6 +27718,21 @@
             "biology.biotech-biological-weapons-convention-peaceful-purpose-and-responsibility.q2",
             "biology.biotech-biological-weapons-convention-peaceful-purpose-and-responsibility.q3"
           ]
+        },
+        {
+          "name": "联合国国际法视听图书馆原始资料",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "《禁止生物武器公约》· 宗旨、条约文本与历史部分 · 第4页 · 用官方导读核对和平合作与公共责任",
+          "location": "印刷第 4 页，PDF 文件第 4 页。联合国国际法视听图书馆作者导读第4页区分和平目的的科学合作与防止违禁的公共责任。只核对解释材料的引文身份和政策原则。",
+          "reference": "https://legal.un.org/avl/pdf/ha/cpdpsbbtwd/cpdpsbbtwd_e.pdf#page=4",
+          "reader": "https://legal.un.org/avl/ha/cpdpsbbtwd/cpdpsbbtwd.html",
+          "diagnostic_questions": [
+            "biology.biotech-biological-weapons-convention-peaceful-purpose-and-responsibility.r147-basic",
+            "biology.biotech-biological-weapons-convention-peaceful-purpose-and-responsibility.r147-transfer"
+          ]
         }
       ]
     },
@@ -28426,6 +28471,21 @@
           "diagnostic_questions": [
             "biology.elective-verify-campus-emergency-drill-handoff.r128-original-basic",
             "biology.elective-verify-campus-emergency-drill-handoff.elective-02-transfer"
+          ]
+        },
+        {
+          "name": "教育部与中国红十字会总会（高中选修专题资料）",
+          "volume": "关于进一步推进学校应急救护工作的通知",
+          "grade": 12,
+          "band": "高中",
+          "unit": "急救措施",
+          "chapter": "学校应急救护设施、培训与演练 · 第3页 · 用模拟记录辨认口令、复述确认与器材到位",
+          "location": "印刷第 3 页，PDF 文件第 3 页。同文号通知第3页列出器材建设与培训演练。真实性核对使用模拟演练卡，检查单独记录发出、确认、到位的证据。",
+          "reference": "https://jyj.gz.gov.cn/attachment/7/7338/7338083/7618868.pdf#page=3",
+          "reader": "https://www.moe.gov.cn/srcsite/A17/moe_943/moe_946/202105/t20210527_533884.html",
+          "diagnostic_questions": [
+            "biology.elective-verify-campus-emergency-drill-handoff.r147-basic",
+            "biology.elective-verify-campus-emergency-drill-handoff.r147-transfer"
           ]
         }
       ]
@@ -39586,6 +39646,36 @@
       "unlocks": "biology.evolution-tree-shared-node-versus-tip",
       "strength": "helpful",
       "reason": "将示意模型的解释建立在图示证据本身，从图的连接关系读取结论，再识别模型没有提供的事实。"
+    },
+    {
+      "prerequisite": "biology.variation-environment-genetics",
+      "unlocks": "biology.genetic-technology-claim-evidence-scope",
+      "strength": "helpful",
+      "reason": "先辨认环境会影响已记录的性状，再分开核验资料类别、性状观察和产量记录。"
+    },
+    {
+      "prerequisite": "math.compare-observed-associations-within-matched-conditions",
+      "unlocks": "biology.genetic-technology-claim-evidence-scope",
+      "strength": "helpful",
+      "reason": "将相同条件下的比较用于阅读作物材料，分别对齐颜色观察和产量统计的基准。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "biology.biotech-crop-trait-effect-environment-and-field-comparison",
+      "strength": "helpful",
+      "reason": "先核对数据表的列标题、单位与两年汇总的含义，再把同试点差异写成可复算的文字。"
+    },
+    {
+      "prerequisite": "math.stat-select-a-data-source-by-matching-its-unit-scope-and-observation-window",
+      "unlocks": "biology.elective-verify-campus-emergency-drill-handoff",
+      "strength": "helpful",
+      "reason": "辨认两张表中各个时间戳实际对应的事件，再用相同事件类型核对或比较，用缺项标注无法判断的部分。"
+    },
+    {
+      "prerequisite": "history.grotius-1625-legal-arguments-and-state-treaty-commitments",
+      "unlocks": "biology.biotech-biological-weapons-convention-peaceful-purpose-and-responsibility",
+      "strength": "helpful",
+      "reason": "沿用史料阅读中把法理解释和国家间条约承诺分别标注的做法。"
     }
   ],
   "questions": [
@@ -84190,6 +84280,142 @@
       "correct": 2,
       "hint": "把区域名单、具体地点的出现记录和未取得记录三个情况分开。",
       "feedback": "已有照片支持湿地的出现记录。另一处缺少资料，县志无法替那处校园给出观测结果。"
+    },
+    {
+      "id": "biology.genetic-technology-claim-evidence-scope.r147-basic",
+      "topic": "biology.genetic-technology-claim-evidence-scope",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "某展板的纸面记录分三栏。第一栏标注资料所述技术的类别，第二栏附相同光照条件下甲作物的颜色照片，第三栏注明“未测产量”。哪项可以据此写入说明？",
+      "options": [
+        "技术名称表明甲在所有环境中都同色",
+        "照片可说明记录条件下的颜色，产量仍无测量证据",
+        "有颜色照片就能确认技术类别与增产",
+        "以未测作为产量为零的证据"
+      ],
+      "correct": 1,
+      "hint": "依次核对类别说明、实际看到的性状和测量记录。",
+      "feedback": "类别来自资料说明，照片支持给定条件下的颜色。关于产量的判断需要对应的测量资料。"
+    },
+    {
+      "id": "biology.genetic-technology-claim-evidence-scope.r147-transfer",
+      "topic": "biology.genetic-technology-claim-evidence-scope",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "读完本页关于油菜与环境的资料，某组拿到一张同品种的记录表。两地的颜色记录一致，但甲地报告整块地总产量，乙地只报告每平方米产量。怎样核查“两个地点产量一样”？",
+      "options": [
+        "颜色相同便足以判断产量相同",
+        "先把两个数直接相减",
+        "先核对统计面积和时段并换为相同面积口径，再比较已报告产量",
+        "采用较大的数字作为两地共同结果"
+      ],
+      "correct": 2,
+      "hint": "分清颜色记录和产量记录。比较数值前先核面积和时段。",
+      "feedback": "颜色和产量是两个指标。只有相同统计范围与单位的产量资料才适合直接比较。"
+    },
+    {
+      "id": "biology.biotech-crop-trait-effect-environment-and-field-comparison.r147-basic",
+      "topic": "biology.biotech-crop-trait-effect-environment-and-field-comparison",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "论文表4中，试点 WY 的 G5 和对照 G10 小区平均产量分别为72.61和62.92千克，试点 YC 分别为60.38和64.36千克。按这两列比较，哪条结论成立？",
+      "options": [
+        "G5在两地都比G10高",
+        "G5在WY高于G10，在YC低于G10",
+        "G5在WY低于G10，在YC高于G10",
+        "只凭四个数就能评价所有地点"
+      ],
+      "correct": 1,
+      "hint": "把两个品系的值分别放回同一试点的那一列。",
+      "feedback": "在WY，72.61大于62.92。在YC，60.38小于64.36。该结论覆盖表中这两列。"
+    },
+    {
+      "id": "biology.biotech-crop-trait-effect-environment-and-field-comparison.r147-transfer",
+      "topic": "biology.biotech-crop-trait-effect-environment-and-field-comparison",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "表4给出两年合并的小区平均产量。报道据此写“G5在WY的每一年都比对照G10产量高”。核查这句话时，哪项资料最直接？",
+      "options": [
+        "该试点各年份中两个品系按同一口径分别记录的产量",
+        "另一个试点的两年合并平均数",
+        "所有试点中只列最高产量的清单",
+        "用两年平均数替代两份年度记录"
+      ],
+      "correct": 0,
+      "hint": "每一年都成立，需要逐年核对。",
+      "feedback": "两年平均值可以比较合并后的结果。逐年判断要查看同试点各年度、同口径的品系和对照记录。"
+    },
+    {
+      "id": "biology.elective-verify-campus-emergency-drill-handoff.r147-basic",
+      "topic": "biology.elective-verify-campus-emergency-drill-handoff",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "模拟演练记录表填写了“09:10发出位置口令”“09:12器材到位”。要说明接收者准确听到位置，最直接补哪项记录？",
+      "options": [
+        "接收者复述的位置与原口令相符及其时间",
+        "登记两次器材到位",
+        "保存口令发出者的签名即可",
+        "记录另一天器材库的检查日期"
+      ],
+      "correct": 0,
+      "hint": "把发出、接收确认、器材到位分别登记。",
+      "feedback": "器材到位和口令发出是不同阶段。接收者复述正确地点可直接支撑信息接收确认。"
+    },
+    {
+      "id": "biology.elective-verify-campus-emergency-drill-handoff.r147-transfer",
+      "topic": "biology.elective-verify-campus-emergency-drill-handoff",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "虚构演练甲记录显示10:01发出口令、10:02准确复述、10:05人员到位。乙只记录10:01发出口令与10:04人员到位。哪项表述适合写进评估？",
+      "options": [
+        "乙确认信息只用了1分钟",
+        "乙到位比甲快，确认口令也必定更快",
+        "两场的到位时间可分别读出，乙的确认时间仍缺记录",
+        "乙缺确认时间，可把它补成与甲相同"
+      ],
+      "correct": 2,
+      "hint": "逐项对照两张表，区别真实或模拟已列的记录和缺项。",
+      "feedback": "可比较两场已记录的到位时间。没有乙的复述时间便不能比较两场的信息确认耗时。"
+    },
+    {
+      "id": "biology.biotech-biological-weapons-convention-peaceful-purpose-and-responsibility.r147-basic",
+      "topic": "biology.biotech-biological-weapons-convention-peaceful-purpose-and-responsibility",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "课堂材料包含官方作者导读的一段说明。“和平目的合作”和“防止公约所禁止的活动”应怎样列在展板上？",
+      "options": [
+        "和平目的合作可以代替一切公共责任",
+        "和平目的支持合作，防止违禁是同时要落实的责任",
+        "只要把活动名称改成合作就能判定符合宗旨",
+        "两句话是同一件具体历史事件的时间记录"
+      ],
+      "correct": 1,
+      "hint": "从同一页分别找合作的目的与公共责任。",
+      "feedback": "官方导读分别解释合作原则与落实责任。展板可以并列呈现两者，并注明是导读的解释。"
+    },
+    {
+      "id": "biology.biotech-biological-weapons-convention-peaceful-purpose-and-responsibility.r147-transfer",
+      "topic": "biology.biotech-biological-weapons-convention-peaceful-purpose-and-responsibility",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "两个同学写展板。甲注明“联合国图书馆作者导读解释了和平目的合作”，乙把导读的一句概括标成“条约逐字原文”。怎样处理？",
+      "options": [
+        "把甲乙两条合并称作条约附件",
+        "把网站域名改成普通转载地址",
+        "把作者概括与条约条文分别标注，逐字引用前回到正式条约文本核对",
+        "只删除作者姓名，其余保持为条约原文"
+      ],
+      "correct": 2,
+      "hint": "区分作者解释与生效文书载有的原文。",
+      "feedback": "官方署名导读是解释材料。条约的逐字引文应来自正式条约原文并保留其页和条款出处。"
     }
   ]
 }

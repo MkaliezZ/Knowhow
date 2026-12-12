@@ -73,10 +73,14 @@
 
 ## 八年级下册化石与演化示意图
 
-本册共登记 5 个点，其中 4 个有可定位的基础题与迁移题。以下三项沿用已有题组。第 77 页的原登记活动继续待配。
+本册共登记 5 个点，均有可定位的基础题与迁移题。以下三项沿用已有题组。
 
 | 印刷页 / 电子图页 | 练习 | 原页证据 |
 | --- | --- | --- |
 | [107 / 114](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b9417eff-2d0f-4590-ada8-1ec279c73e5e.t/zh-CN/1772437398050/transcode/image/114.jpg) | 根据同一地层剖面判断相对先后 | 图21-4在一个剖面画出多层化石。沿用两道相对时间题，检验有未扰动条件和缺少可比层序的差异。 |
 | [108 / 115](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b9417eff-2d0f-4590-ada8-1ec279c73e5e.t/zh-CN/1772437398050/transcode/image/115.jpg) | 从孔子鸟和种子蕨图分开标本与复原 | 图21-5和21-6分别提供原标本照片和右侧复原。题面使用虚拟展签，限制颜色等推定信息的证据边界。 |
 | [111 / 118](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b9417eff-2d0f-4590-ada8-1ec279c73e5e.t/zh-CN/1772437398050/transcode/image/118.jpg) | 根据共同分支读亲缘关系 | 图21-7与同页文字用分支示意亲缘关系。配题用甲、乙、丙示意节点，只比较图中共同节点。脚注和空白框不用于单独定名。 |
+
+## 八年级下册性状和环境证据
+
+第 77 页已配基础题和迁移题。从第77页的讨论与萝卜、油菜的例子分别核对资料类别、已记录的性状和环境产出。题目使用虚构表格，只读证据。 [国家平台印刷第77页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b9417eff-2d0f-4590-ada8-1ec279c73e5e.t/zh-CN/1772437398050/transcode/image/84.jpg) · [册内原登记页](https://jks-ai.bdfz.net/pdf/b9417eff-2d0f-4590-ada8-1ec279c73e5e#page=84)

@@ -184,3 +184,11 @@
 | Dialogue Partners：China | 中湄联合评估原节 · 分开汛期例行记录与旱季研究资料 | [印刷第 5 页，PDF 第 15 页](https://www.mrcmekong.org/?document_id=01ULUAGOE26AOY5YEG7FEZWMWYZYDER6TH&download_document=1&name=Joint-Observation-and-Evaluation-of-the-Emergency-Water-Supplement-from-China-to-the-Mekong-River.pdf#page=15) |
 | 2023 Mekong State of the Basin Report | 流域状况报告 · 比较例行共享的月份覆盖 | [印刷第 331 页，PDF 第 331 页](https://www.mrcmekong.org/?document_id=01YJPZCU5Z52GW2IBACZCYVFLPVHD4GF4T&download_document=1&name=State-of+the+Basin+Report+2023#page=331) |
 | International Cloud Atlas · Volume I（1975修订版） | 国际云图纸本原节 · 读积云云底与抑制上升的稳定层 | [印刷第 48 页，PDF 第 72 页](https://cloudatlas.wmo.int/docs/wmo_407_en-v1.pdf#page=72) |
+
+## 湖盆影像、漂移预报与溶解氧
+
+| 册次 | 选练活动 | 原页 |
+| --- | --- | --- |
+| Tulare Lake Subbasin · March 2024 Final Staff Report | 加州报告图4-3 · 对齐湖盆范围并复核图版的日期说明 | [PDF 第 184 页](https://www.waterboards.ca.gov/water_issues/programs/sgma/docs/tulare-lake/202403-tulare-lake-pbh-final-staff-report.pdf#page=184) |
+| Field Guide to NOAA’s Oil Trajectory Maps | NOAA 轨迹图手册 · 识别预测时间与不确定边界 | [PDF 第 1 页](https://response.restoration.noaa.gov/sites/default/files/TrajectoryFieldGuide.pdf?#page=1) |
+| Simulation of Flow and Eutrophication in the Central Salem River, New Jersey | USGS Salem River 图16 · 在同一时刻对读实测线与模拟线 | [印刷第 39 页，PDF 第 51 页](https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=51) |

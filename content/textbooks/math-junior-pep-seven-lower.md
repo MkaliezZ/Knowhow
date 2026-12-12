@@ -1,6 +1,6 @@
 # 人教版七年级下册数学逐页选练
 
-本册 152 个知识点对应 154 个选练入口，覆盖 103 个不同印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc)
+本册 158 个知识点对应 161 个选练入口，覆盖 106 个不同印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 57 页分别考查怎样否定“最小正实数”、怎样用不断变长的零段排除固定循环节。第 70 页由三角形面积找出两条坐标轴上的所有顶点，第 119 页根据两张账单反求阶梯单价。
 
@@ -146,6 +146,20 @@
 | [第 147 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/154.jpg) | 明确统计边界并合并互不重复的碳足迹项目 | 按时段汇总家庭活动的碳足迹。 |
 | [第 148 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/155.jpg) | 在活动规模变化时区分排放总量和单位强度 | 碳排放强度与排放指标。 |
 | [第 149 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/156.jpg) | 按可比基准量评估行动节省并区分预测与实测 | 实施行动方案并整理实践记录。 |
+
+## 调查证据与数据比较补练
+
+| 印刷页 | 教材原题 | 练习任务 |
+| --- | --- | --- |
+| [第 174 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/181.jpg) | 习题12.2 · 复习巩固第1题 · 核对样本容量与条形图合计 | 用互斥分类的合计核对样本分母后再按比例推算 |
+| [第 175 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/182.jpg) | 习题12.2 · 复习巩固第4题第3问 · 合计跨两个完整组的跳绳记录 | 沿组界合计两段跳绳人数并核对范围是否含端点 |
+| [第 182 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/189.jpg) | 数学活动 · 活动2 谁的反应快 · 由落尺距离的均值比较 | 用同样零点条件下的平均落尺距离比较反应快慢 |
+| [第 184 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/191.jpg) | 小结 · 回顾与思考第3题 · 区分等机会规则和一轮抽样构成 | 区分同等抽中机会和某一次随机样本必然构成均衡 |
+| [第 184 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/191.jpg) | 复习题12 · 复习巩固第1题 · 识别未满足前提的比较问题 | 调查比较题先核实受访者拥有可用的比较对象 |
+| [第 187 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/194.jpg) | 复习题12 · 拓广探索第11题 · 分开记录阅读爱好与同时间窗的阅读量 | 用两种可比记录分别调查阅读爱好和阅读量 |
+| [第 189 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/196.jpg) | 综合与实践 白昼时长规律的探究 · 活动一 · 由日出差和间隔天数求日均变化 | 用始末时刻和间隔日数求平均每日变化并保留记录边界 |
+
+第174页第1题将样本容量写为150，图中四类的标注相加为180。作答先指出这处不一致，再练习用已核实的有效总数估计。保留平台原页上的两组标注。
 
 ## 第十二章的图表证据与抽样判断
 

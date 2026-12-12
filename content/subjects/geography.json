@@ -20312,6 +20312,21 @@
             "geography.marine-oil-pollution-exposure-path-and-protection-priority.q1",
             "geography.marine-oil-pollution-exposure-path-and-protection-priority.q3"
           ]
+        },
+        {
+          "name": "美国国家海洋和大气管理局 NOAA（轨迹图读图手册）",
+          "volume": "Field Guide to NOAA’s Oil Trajectory Maps",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修2 海洋地理",
+          "chapter": "NOAA 轨迹图手册 · 识别预测时间与不确定边界",
+          "reader": "https://response.restoration.noaa.gov/sites/default/files/TrajectoryFieldGuide.pdf?",
+          "location": "原件无印刷页码。NOAA 正式手册 PDF 文件第1页分别说明制图时刻、预测有效时刻和不确定边界，第2页给出示例图。练习只识别图例与预测的证据范围。",
+          "reference": "https://response.restoration.noaa.gov/sites/default/files/TrajectoryFieldGuide.pdf?#page=1",
+          "diagnostic_questions": [
+            "geography.marine-oil-pollution-exposure-path-and-protection-priority.r147-noaa-oil-guide-alt-basic",
+            "geography.marine-oil-pollution-exposure-path-and-protection-priority.q3"
+          ]
         }
       ]
     },
@@ -22848,6 +22863,21 @@
           "diagnostic_questions": [
             "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.q1",
             "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.q4"
+          ]
+        },
+        {
+          "name": "美国地质调查局（科学调查报告）",
+          "volume": "Simulation of Flow and Eutrophication in the Central Salem River, New Jersey",
+          "grade": 12,
+          "band": "高中",
+          "unit": "环境保护专题资料",
+          "chapter": "USGS Salem River 图16 · 在同一时刻对读实测线与模拟线",
+          "reader": "https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf",
+          "location": "USGS 科学调查报告2022–5047印刷第39页、PDF文件第51页图16列2008年局部河段溶解氧浓度。图例分别标出模拟、观察与参考标准，纵轴为毫克每升。",
+          "reference": "https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=51",
+          "diagnostic_questions": [
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r147-usgs-nj-salem-basic",
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.q3"
           ]
         }
       ]
@@ -30664,6 +30694,21 @@
           "diagnostic_questions": [
             "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q1",
             "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q3"
+          ]
+        },
+        {
+          "name": "加州水资源委员会（听证会最终报告）",
+          "volume": "Tulare Lake Subbasin · March 2024 Final Staff Report",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "加州报告图4-3 · 对齐湖盆范围并复核图版的日期说明",
+          "reader": "https://www.waterboards.ca.gov/water_issues/programs/sgma/docs/tulare-lake/202403-tulare-lake-pbh-final-staff-report.pdf",
+          "location": "原件无印刷页码。完整报告PDF文件第184页，正式图4-3重刊 NASA 图莱里湖盆两期影像。报告图版采用上下排版，题注沿用旧版的左右叫法。练习结合原图按同一范围和日期核验。传感器和配色说明见 NASA 原文，精确面积另需地理数据。",
+          "reference": "https://www.waterboards.ca.gov/water_issues/programs/sgma/docs/tulare-lake/202403-tulare-lake-pbh-final-staff-report.pdf#page=184",
+          "diagnostic_questions": [
+            "geography.tulare-lake-landsat-date-match-and-flood-interpretation.r147-tulare-ca-final-www-basic",
+            "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q4"
           ]
         }
       ]
@@ -47744,6 +47789,42 @@
       "unlocks": "geography.field-cloud-observation-shape-sequence-and-weather-evidence",
       "strength": "helpful",
       "reason": "先知道空气可以整体上升并参与对流，再区分起始对流和后来阻碍云顶继续上升的稳定层。"
+    },
+    {
+      "prerequisite": "geography.co-register-terrain-geology-and-imagery-for-landscape-check",
+      "unlocks": "geography.tulare-lake-landsat-date-match-and-flood-interpretation",
+      "strength": "helpful",
+      "reason": "沿用识别共同空间地标的办法，核实两期影像覆盖同一湖盆，再比较变化。"
+    },
+    {
+      "prerequisite": "history.historical-photograph-field-of-view-and-counting-bounds",
+      "unlocks": "geography.tulare-lake-landsat-date-match-and-flood-interpretation",
+      "strength": "helpful",
+      "reason": "用照片的取景范围限定可见对象，也要用原图来核对后来图版移动的照片位置。"
+    },
+    {
+      "prerequisite": "geography.local-ocean-current-transport-and-coastal-decisions",
+      "unlocks": "geography.marine-oil-pollution-exposure-path-and-protection-priority",
+      "strength": "helpful",
+      "reason": "把风流变化按时段记录，再解释沿岸预测范围如何随新观测更新。"
+    },
+    {
+      "prerequisite": "math.survey-define-population-observation-unit-and-target-window",
+      "unlocks": "geography.marine-oil-pollution-exposure-path-and-protection-priority",
+      "strength": "helpful",
+      "reason": "先界定证据的有效时段，再分别填写图的制作时间和图内预测的目标时间。"
+    },
+    {
+      "prerequisite": "geography.surface-water-sampling-site-time-and-mixing-design",
+      "unlocks": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "strength": "helpful",
+      "reason": "按同一站位、同一时刻与相同深度核对水质资料，再把连续模拟线与可比实测资料放在一起。"
+    },
+    {
+      "prerequisite": "math.paired-compute-and-interpret-signed-vertical-residuals-using-the-same-explanatory-coordinate",
+      "unlocks": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "strength": "helpful",
+      "reason": "用相同横坐标比较两种纵轴数值，将数学余差读法迁移到同一时刻的溶解氧模型核验。"
     }
   ],
   "questions": [
@@ -115282,6 +115363,54 @@
       "prompt": "《国际云图》说明积云的垂直发展受云底与稳定层之间的距离影响。课堂剖面中，甲、乙的云底同高，甲的稳定层离云底明显更近。其他条件相同，哪项判断符合纸本原节？",
       "hint": "把云底到稳定层之间的高度差标在剖面上。",
       "feedback": "稳定层能减弱上升运动。云底同高时，稳定层更接近云底会压缩可继续向上的高度空间。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.tulare-lake-landsat-date-match-and-flood-interpretation.r147-tulare-ca-final-www-basic",
+      "topic": "geography.tulare-lake-landsat-date-match-and-flood-interpretation",
+      "type": "choice",
+      "options": [
+        "认为顶部一定代表最新日期，无需核对。",
+        "对照 NASA 各日期的原图，再以共同的田块边界核对位置。",
+        "用重刊图大小判断哪个日期降水最多。"
+      ],
+      "correct": 1,
+      "prompt": "报告图4-3把同一湖盆的两个日期做成上下两图，说明仍写成左右。怎样核对哪幅是4月30日的影像？",
+      "hint": "把页面排版与照片的拍摄日期分开检查。",
+      "feedback": "重刊的照片位置会改变。原图日期和两幅图的共同地标可以复核相同范围内的对照。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.marine-oil-pollution-exposure-path-and-protection-priority.r147-noaa-oil-guide-alt-basic",
+      "topic": "geography.marine-oil-pollution-exposure-path-and-protection-priority",
+      "type": "choice",
+      "options": [
+        "边界范围是15时的预测信息，是否观察到污染还要查对应记录。",
+        "9时制作的图已经证明当天15时边界以内全部受污染。",
+        "边界是9时实测污染范围，应用时可以略去所有时刻。"
+      ],
+      "correct": 0,
+      "prompt": "一份课堂模拟轨迹图的制作时刻是9时，预测有效时刻是15时，图例还有不确定边界。哪项可以写进读图记录？",
+      "hint": "先区分图何时做出，以及它描述的是哪一时刻的预测。",
+      "feedback": "制作时刻和预测有效时刻对应不同事件。不确定边界表示其他可能位置，不能代替实测范围。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r147-usgs-nj-salem-basic",
+      "topic": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "type": "choice",
+      "options": [
+        "同一图上最高和最低两个模拟值。",
+        "某个实测值与图中的参考标准。",
+        "该时刻的实测值与同一图幅中同一时刻的模拟值。"
+      ],
+      "correct": 2,
+      "prompt": "USGS 图16同时画了实测线、模拟线和参考标准。要检查模型对某个已观测时刻的误差，应比较哪两项？",
+      "hint": "先按图例选实测和模拟，再沿同一时刻的横坐标读纵轴。",
+      "feedback": "参考标准用于另外的比较。模型在该时刻的误差取决于同地点同一时刻的模拟值与实测值。",
       "transfer": false,
       "textbook_only": true
     }

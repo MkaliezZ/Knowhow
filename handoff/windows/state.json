@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_science_biology_geography_practice_and_chinese_prerequisites",
+  "latest_verified_batch": "extend_math_biology_geography_and_primary_language_paths",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -80454,8 +80454,472 @@
       }
     }
   },
+  "extend_math_biology_geography_and_primary_language_paths": {
+    "baseline_commit": "b50d9e834cff1d9250327ccb86f99a92b85c92e3",
+    "previous": {
+      "topics": 24753,
+      "diagnostic_questions": 133946,
+      "links": 35366,
+      "cross_subject_links": 5778
+    },
+    "current": {
+      "topics": 24759,
+      "diagnostic_questions": 133970,
+      "links": 35456,
+      "cross_subject_links": 5792
+    },
+    "activities": 14,
+    "scope": "数学、生物与地理增补原页练习，英语和语文补学科内路径。",
+    "priority_nine": {
+      "topics": 8723,
+      "paired": 8723,
+      "diagnostic_questions": 99739
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7163
+    },
+    "strict_book_gaps_closed": 4,
+    "strict_book_gaps_before": 1649,
+    "strict_book_gaps_after": 1645,
+    "closures_by_subject": {
+      "生物": 4
+    },
+    "volume_coverage": {
+      "priority_nine": 155,
+      "other_eight": 1490
+    },
+    "sources": {
+      "math": {
+        "proof": {
+          "freeze": "6eee55b704f4c6712ac3a9ac422c7ec86ad1617b6a84288084cec6b77cc36818",
+          "append": "6c6657a1fd519da16224905243a6bb98afe890cb5ac94b613c193a683cffbeff",
+          "verified": "d12e6e9d0a0a68e9640fc21c9151bd3d0599e355e651634bc5127039469bb477",
+          "activities": 7,
+          "new_questions": 13,
+          "reused_questions": 1,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/181.jpg",
+            "printed_page": 174,
+            "file_page": 181,
+            "sha256": "2460c86476b840377f0ff95c35ecea76850901a1c4ed9fcde42d74ad226a0b06"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/182.jpg",
+            "printed_page": 175,
+            "file_page": 182,
+            "sha256": "a3bb7fe4527e62813cd73d8f3b71a4a100cb2e481940d6e0a1d98fa94920ffd2"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/189.jpg",
+            "printed_page": 182,
+            "file_page": 189,
+            "sha256": "aeb6bcd59cd0bdfb74d3655c0864141963d87948c7965a90ad8ef9cbfcfd34c9"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/191.jpg",
+            "printed_page": 184,
+            "file_page": 191,
+            "sha256": "53c1cfda5c4ef25ebfaf485bf1ff254fa0303f6be5fd8061bff9dd7dd50fab93"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/191.jpg",
+            "printed_page": 184,
+            "file_page": 191,
+            "sha256": "53c1cfda5c4ef25ebfaf485bf1ff254fa0303f6be5fd8061bff9dd7dd50fab93"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/194.jpg",
+            "printed_page": 187,
+            "file_page": 194,
+            "sha256": "a3a215f159ca7dc04d306d203f4b4325e9a9419341be4020be9508631d374fbf"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/196.jpg",
+            "printed_page": 189,
+            "file_page": 196,
+            "sha256": "30a44e8cca5e71fe3ddb1bb3a4923d48600db2eba9f39b5dd1a5a64b649eb792"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "人教版（2022课标）",
+            "volume": "七年级下册",
+            "registered_topics": 158,
+            "observation_only": 0,
+            "with_page_reference": 158,
+            "with_page_anchored_practice": 158,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 13,
+        "cross_subject_links": 7
+      },
+      "biology": {
+        "proof": {
+          "freeze": "4462e0dd2af3f6832ea6f16657732230dc3484bbef9b3d6e198d40706e7498f5",
+          "append": "cece25445a165f8f334266e694878a2390d33458ac25e7409ecf153f28005497",
+          "verified": "486f6dba4ae545a9b77d4188e63d57d19379a482f8a570459d8a05cea36ff3be",
+          "activities": 4,
+          "new_questions": 8,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 4
+        },
+        "printed_originals": [
+          {
+            "url": "https://www.hnxb.org.cn/CN/PDF/10.11869/j.issn.100-8551.2022.06.1262#page=4",
+            "printed_page": 1265,
+            "file_page": 4,
+            "sha256": "c5758f96b8da860b7682eb852c36e5be39440b387742aa7509462d7098329000"
+          },
+          {
+            "url": "https://jyj.gz.gov.cn/attachment/7/7338/7338083/7618868.pdf#page=3",
+            "printed_page": 3,
+            "file_page": 3,
+            "sha256": "32bd584bdfb45d040267b91543b86dc587a0bfa352b1dc09979f82ef933c7c01"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b9417eff-2d0f-4590-ada8-1ec279c73e5e.t/zh-CN/1772437398050/transcode/image/84.jpg",
+            "printed_page": 77,
+            "file_page": 84,
+            "sha256": "b901696756201a92f2a56e506af4ad9f898c548e1bdefc22e83009827ec50796"
+          },
+          {
+            "url": "https://legal.un.org/avl/pdf/ha/cpdpsbbtwd/cpdpsbbtwd_e.pdf#page=4",
+            "printed_page": 4,
+            "file_page": 4,
+            "sha256": "d2adaaa2f0a9365ca3edf4d13279262d1d3e180acec6ae43f811065c6855c45c"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "《核农学报》作者原始区试研究",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "教育部与中国红十字会总会（高中选修专题资料）",
+            "volume": "关于进一步推进学校应急救护工作的通知",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "联合国国际法视听图书馆原始资料",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "苏科版（2022课标）",
+            "volume": "八年级下册",
+            "registered_topics": 5,
+            "observation_only": 0,
+            "with_page_reference": 5,
+            "with_page_anchored_practice": 5,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 5,
+        "cross_subject_links": 4
+      },
+      "geography": {
+        "proof": {
+          "freeze": "cf0cfc35d11d53f35b33af7a010aab48a492d7d3c2567c900fa0fda6c30d1eca",
+          "append": "b4843540aeb1a4cbc52247dfecdb9d4ec39aa69ac758e96be3ea3f322231265f",
+          "verified": "b8af10749775fcb1a0b9c8fae1b67dd937bbab5fa03ff8c21821a019f86175d6",
+          "activities": 3,
+          "new_questions": 3,
+          "reused_questions": 3,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=51",
+            "printed_page": 39,
+            "file_page": 51,
+            "sha256": "7bc45cad7f8d5f5b70449db8450129a09fd9beb3ca72f539be496e601770ea0f"
+          }
+        ],
+        "unprinted_file_pages": [
+          {
+            "url": "https://response.restoration.noaa.gov/sites/default/files/TrajectoryFieldGuide.pdf?#page=1",
+            "file_page": 1,
+            "sha256": "c923fe5b219ae72af12cfa7dddb3ea50a1b8151c823abc879d1028c61656d4b8"
+          },
+          {
+            "url": "https://www.waterboards.ca.gov/water_issues/programs/sgma/docs/tulare-lake/202403-tulare-lake-pbh-final-staff-report.pdf#page=184",
+            "file_page": 184,
+            "sha256": "4b1c44aeb8c632cde7e310473aefccbed856d2f88bcf3407be61b092e8e59d79"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "加州水资源委员会（听证会最终报告）",
+            "volume": "Tulare Lake Subbasin · March 2024 Final Staff Report",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "美国国家海洋和大气管理局 NOAA（轨迹图读图手册）",
+            "volume": "Field Guide to NOAA’s Oil Trajectory Maps",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "美国地质调查局（科学调查报告）",
+            "volume": "Simulation of Flow and Eutrophication in the Central Salem River, New Jersey",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 6,
+        "cross_subject_links": 3
+      },
+      "english": {
+        "proof": {
+          "freeze": "0576949f1ea424a2fa4d69ca2599a9ee441618447649904b35e0a195fead4a1d",
+          "append": "8992fac13348bded4f8e5fcb16a8264ecd969f5e074ec7f9922ce169b1122da3",
+          "verified": "d72924f55940c1ab724aec521aabfe8ffdb356c522416664a63da80019e609c7",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 40,
+        "cross_subject_links": 0
+      },
+      "chinese": {
+        "proof": {
+          "freeze": "d8d295c63e457acc30f850e0f516d2d8f55b4d40c4ba8a796fb53b39277b52e6",
+          "append": "962ccdd0a27386291f084971bd81d48d3d961f60d811b46b638f382c012050f4",
+          "verified": "9740fbad42ddcb4f0d021efc0eb098ceb7c7aa7ebe867a989173a14c5e749375",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 26,
+        "cross_subject_links": 0
+      }
+    },
+    "new_topics": 6,
+    "new_questions": 24,
+    "new_links": 90,
+    "cross_subject_links": 14,
+    "reused_questions": 4,
+    "question_types": {
+      "choice": 28
+    },
+    "retained_source_scope": "教材版次和页序以核读的目录与原页为准，机构原件按实际页定位。学科内关系按已有知识点的课程位置和技能过渡核对。",
+    "verification": {
+      "release_sha256": "aeaed01ecbbfd116f19b6bdab7db497a5a404633d085b4086e882dee87ace21a",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 284,
+        "interrupted": 14,
+        "edges": 24,
+        "activities": 14,
+        "correct_grades": 56,
+        "incorrect_grades_with_feedback": 28,
+        "completed_corrected_retries": 14,
+        "resumed_after_restart": 14,
+        "browser_graded": 28,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 14,
+        "browser_history_resumed": 14,
+        "separate_platform_and_direct_url": 14,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 15,
+        "grades": 30,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "b63dd24625423dd85f7fa39f6403732b438b2d20a1b93c706d9a0d8592c7775b"
+      },
+      "sqlite_completed": 60,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r147-qa-run-20261212-152424-913391\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 90,
+      "cross_subject_browser_checks": 14,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "language_graph_browser_checks": 6,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    },
+    "language_within_subject_graph": {
+      "english": {
+        "baseline": "b50d9e834cff1d9250327ccb86f99a92b85c92e3",
+        "status": "passed_graph_only",
+        "acyclic": true,
+        "connected": true,
+        "unchanged_topics": true,
+        "unchanged_questions": true,
+        "unchanged_editions": true,
+        "prior_edges_preserved": true,
+        "new_within_subject_links": 40,
+        "newly_connected": [
+          "english.advise-safe-actions-with-should-and-should-not",
+          "english.anchor-relative-trip-days-to-diary-date",
+          "english.attribute-a-traditional-food-origin-story-and-state-its-limits-in-english",
+          "english.choose-a-shared-way-to-communicate-in-an-english-group",
+          "english.compare-local-season-and-activity-at-a-shared-date",
+          "english.compare-music-features-and-personal-feeling",
+          "english.compare-school-journeys-by-route-and-barrier",
+          "english.compare-two-attempts-in-an-english-fable",
+          "english.connect-a-role-model-to-an-action-and-a-reason",
+          "english.count-a-small-collection-with-one-number-per-object",
+          "english.distinguish-what-plants-need-and-give",
+          "english.energy-use-record-compare-like-for-like",
+          "english.hear-a-show-order-and-match-speaker-language-and-act",
+          "english.hear-an-english-table-request-and-pass-the-right-utensil",
+          "english.make-an-english-resource-saving-plan-with-checkable-actions",
+          "english.make-an-english-shopping-plan-that-fits-needs-and-budget",
+          "english.match-a-clothing-design-to-a-user-need",
+          "english.match-a-cultural-activity-to-its-stated-clue",
+          "english.match-athletics-rank-with-event-count-and-grade",
+          "english.organize-an-english-visual-map-by-purpose-and-source",
+          "english.read-a-clock-description-with-a-shadow-evidence-limit",
+          "english.read-a-life-cycle-sequence-from-an-english-caption",
+          "english.read-a-parallel-daily-schedule-by-person-and-period",
+          "english.read-an-accessible-communication-choice-in-a-class-story",
+          "english.read-an-animal-observation-card-with-a-time-limited-claim",
+          "english.read-an-english-sports-faq-and-find-a-play-condition",
+          "english.read-an-english-ticket-list-for-a-session-and-total-charge",
+          "english.read-and-check-counts-eleven-to-twenty",
+          "english.read-celsius-and-fahrenheit-labels-in-english",
+          "english.read-crosswalk-and-light-instructions-together",
+          "english.read-currency-labels-with-unit-and-country",
+          "english.read-english-festival-dates-on-two-calendars",
+          "english.read-sports-results-with-event-and-team",
+          "english.record-an-english-oral-history-interview-with-source-and-permission",
+          "english.report-an-animal-feature-with-evidence-about-one-individual",
+          "english.tell-daily-routine-by-period",
+          "english.trace-an-english-clothing-material-to-its-origin",
+          "english.use-craft-description-with-symbolic-meaning-and-its-source",
+          "english.use-time-and-purpose-to-summarize-an-astronauts-routine",
+          "english.write-a-short-english-diary-with-a-decision-and-an-outcome"
+        ],
+        "already_registered": [],
+        "newly_linked_by_grade": {
+          "5": 4,
+          "7": 5,
+          "6": 14,
+          "4": 8,
+          "3": 9
+        },
+        "same_subject_links": 40
+      },
+      "chinese": {
+        "baseline": "b50d9e834cff1d9250327ccb86f99a92b85c92e3",
+        "status": "passed_graph_only",
+        "acyclic": true,
+        "connected": true,
+        "unchanged_topics": true,
+        "unchanged_questions": true,
+        "unchanged_editions": true,
+        "prior_edges_preserved": true,
+        "new_within_subject_links": 26,
+        "newly_connected": [
+          "chinese.check-whether-a-story-actions-direction-matches-its-goal",
+          "chinese.compare-a-natures-sound-description-to-actual-sound-signals",
+          "chinese.compare-before-and-after-scenes-using-matching-observations",
+          "chinese.compare-plant-states-by-the-same-visible-feature",
+          "chinese.compare-poems-by-festival-action-and-feeling",
+          "chinese.connect-two-sensory-descriptions-to-the-same-season-scene",
+          "chinese.describe-quick-changes-by-tracking-one-feature-at-a-time",
+          "chinese.distinguish-observation-and-conjecture-in-notes",
+          "chinese.judge-a-traits-use-by-comparing-two-situations",
+          "chinese.link-an-invention-timeline-to-a-problem-of-each-material",
+          "chinese.organize-a-landscape-paragraph-around-one-viewing-route",
+          "chinese.reconstruct-a-brief-movement-using-observed-action-order",
+          "chinese.replace-a-vague-adjective-with-two-observed-details",
+          "chinese.retell-a-story-with-voice-and-a-listening-goal",
+          "chinese.select-a-visible-scene-detail-to-support-an-artwork-caption",
+          "chinese.separate-a-small-local-problem-from-an-opinion-and-propose-a-check",
+          "chinese.separate-an-object-from-its-picture-or-reflection",
+          "chinese.separate-one-lucky-outcome-from-a-reliable-plan",
+          "chinese.separate-still-and-moving-details-in-a-nature-sketch",
+          "chinese.turn-a-plant-observation-card-into-an-introduction",
+          "chinese.use-a-repeated-season-structure-to-compare-the-same-place",
+          "chinese.use-two-visible-details-to-introduce-a-shared-school-scene",
+          "chinese.write-a-diary-entry-that-keeps-what-you-saw-and-how-you-felt-distinct",
+          "chinese.write-a-small-test-with-observations-separated-from-explanation",
+          "chinese.write-an-animal-profile-with-checked-source-details",
+          "chinese.writing-posture-hand-and-paper"
+        ],
+        "already_registered": [],
+        "newly_linked_by_grade": {
+          "3": 24,
+          "1": 2
+        },
+        "same_subject_links": 26
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,717 个知识点，8,717 个已有同页基础和迁移题。按版本和册次计，九科仍有 159 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,723 个知识点，8,723 个已有同页基础和迁移题。按版本和册次计，九科仍有 155 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
