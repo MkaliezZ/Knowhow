@@ -14287,6 +14287,24 @@
       "unlocks": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim",
       "reason": "用可回看的画面和声音固定证据所在的时点，再核对英文字幕是否把一小段过度推广。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.weekly-log-use-frequency-with-stated-window",
+      "unlocks": "english.comparative-survey-report-preserve-group-base",
+      "strength": "helpful",
+      "reason": "先把英语运动记录的活动时间和次数说清，再区分小组报告的受访人数、偏好人数和活动频率。"
+    },
+    {
+      "prerequisite": "english.event-retell-distinguish-after-from-because",
+      "unlocks": "english.classify-listening-claims-as-supported-contradicted-or-not-given",
+      "strength": "helpful",
+      "reason": "先回到原话找事件及其明确依据，再判断一个叙述得到支持、遇到直接反证，还是缺信息。"
+    },
+    {
+      "prerequisite": "chinese.choose-original-and-secondary-citation",
+      "unlocks": "english.classify-listening-claims-as-supported-contradicted-or-not-given",
+      "strength": "helpful",
+      "reason": "先在语文学习用原始记录核对转述，再用所给英语听力文本找能直接支持或反驳说法的句子。"
     }
   ],
   "questions": []

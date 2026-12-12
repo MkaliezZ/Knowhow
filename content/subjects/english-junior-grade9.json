@@ -59191,6 +59191,39 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.classify-listening-claims-as-supported-contradicted-or-not-given",
+      "title": "从英语听力记录区分原话支持、反证和未提及",
+      "subject": "英语",
+      "grade": 9,
+      "band": "初中",
+      "unit": "听说与证据",
+      "section": "听力信息核验",
+      "source": "en-comp-2025",
+      "aliases": [
+        "T/F/NG 录音证据判断",
+        "区分原话矛盾和未提及"
+      ],
+      "goal": "针对同一说法找到英文记录中的对应信息，区分原话支持、提供反证和未提供相关信息。",
+      "explanation": "先核对说法和记录是否谈到同一个人、行动或时间。找到相符的原话可以判真，直接冲突可判假；没有相关信息时保留未提及。",
+      "editions": [
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "Unit 5 Open to New Beginnings",
+          "chapter": "Unit 5 · Section A 1b · 听力记录证据判断",
+          "location": "印刷第 42 页，2024 年审定本公开书影。活动 1b 要求听第一段对话后选 T、F 或 NG。听力原稿第 79 页可核对两位同学认为适应学校有难度、活动中的具体人物与行动，以及对话没有说明谁发出生日邀请。练习提供另外编写的对话记录，可逐句核对。",
+          "reference": "https://q4.itc.cn/q_70/images01/20261020/4940d1087f3541fe85f32950b9a3df7f.jpeg",
+          "reader": "https://www.sohu.com/a/1090222739_122740674",
+          "diagnostic_questions": [
+            "english.classify-listening-claims-as-supported-contradicted-or-not-given.pep9-lower-p042-basic",
+            "english.classify-listening-claims-as-supported-contradicted-or-not-given.pep9-lower-p042-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [],
@@ -106100,6 +106133,38 @@
       "correct": 1,
       "hint": "同时对照时长与重量的硬条件，再把未经测试的环境另外列出。",
       "feedback": "A达到时长下限且没有超重。B虽然更久，却超过重量上限。室内记录不证明室外表现。"
+    },
+    {
+      "id": "english.classify-listening-claims-as-supported-contradicted-or-not-given.pep9-lower-p042-basic",
+      "topic": "english.classify-listening-claims-as-supported-contradicted-or-not-given",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "读这段原创访谈记录。“We finished the model on Tuesday. Priya brought the paint.” 判断 “They finished the model on Thursday.”",
+      "options": [
+        "F（原话与判断相矛盾）",
+        "NG（原话未提及）",
+        "T（原话支持）"
+      ],
+      "correct": 0,
+      "hint": "比一比记录和判断所说的是同一件事的哪一天。",
+      "feedback": "记录明确说星期二完成，和判断里的星期四冲突，所以用 F。",
+      "textbook_only": true
+    },
+    {
+      "id": "english.classify-listening-claims-as-supported-contradicted-or-not-given.pep9-lower-p042-transfer",
+      "topic": "english.classify-listening-claims-as-supported-contradicted-or-not-given",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "读这段原创采访记录。“The museum visit was on Saturday. Mia took notes inside.” 有两项说法：① The visit was on Friday. ② The students travelled by bus. 按这段记录，两项依次如何判断？",
+      "options": [
+        "NG、F",
+        "F、F",
+        "F、NG"
+      ],
+      "correct": 2,
+      "hint": "分别寻找两项说法对应的原话。一项有冲突的时间，另一项没有相应字段。",
+      "feedback": "日期明说是星期六，星期五与记录冲突。记录没有讲交通方式，不能否定学生坐公交。",
+      "textbook_only": true
     }
   ]
 }

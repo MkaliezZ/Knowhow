@@ -85,3 +85,27 @@
 | NOAA 海岸洪涝教学原节的市政府存档 | Understand coastal stormwater flooding · PDF文件第2页 · 对齐海侧高水位和流域来水时刻 | 文件第2页说明流域来水与沿海高水位能够叠加。文件第6页说明海侧高水位可能妨碍排水。两题用模拟时间记录区分峰值是否同步与影响程度。 | [PDF 文件第 2 页](https://www.hollyhillfl.org/DocumentCenter/View/296/Noaa---Understanding-Stormwater-Inundation---September-18-2025#page=2) |
 | 国际法院判决原页的联合国法学材料影印 | 案件范围与共同提交争议 · 印刷第557页 · 从特别协定辨认双方提交的争议范围 | 影印保留原判例汇编第557页。特别协定说明双方请求法院分庭处理的范围。练习比较共同提交争议文书与后续判决各能证明什么。 | [印刷第 557 页，PDF 文件第 221 页](https://legal.un.org/avl/studymaterials/rcil-africa/2016/book1_3.pdf#page=221) |
 | NOAA Ocean Exploration《Multibeam Sonar》事实单 | Seafloor Mapping · 印刷第1页 · 从多束回波覆盖判读海底图的空白 | 事实单印刷第1页对比单束与多束覆盖，第2页补充地图分辨率。练习用虚构测线考察覆盖范围和插值图所能支持的判断。 | [印刷第 1 页，PDF 文件第 1 页](https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/multibeam-sonar-fact-sheet.pdf#page=1) |
+
+## 历史河界公约原页选练
+
+练习依据历史文书和课堂模拟材料。选练时按册次与章节查找。
+
+| 册次 | 选练活动 | 档案原页 |
+| --- | --- | --- |
+| Chamizal National Memorial：Convention of 1884 | 1884年公约第一、二条 · 印刷第1012页 · 区分调查原河槽与制图当前河道 | [印刷第 1012 页／PDF 文件第 2 页](https://www.govinfo.gov/content/pkg/STATUTE-24/pdf/STATUTE-24-Pg1011.pdf#page=2) |
+| Chamizal Convention Text in English | 1963年查米萨尔公约第7至9条 · 印刷第190页 · 分开查界线决定和后续设施维护 | [印刷第 190 页／PDF 文件第 202 页](https://treaties.un.org/doc/Publication/UNTS/Volume%20505/v505.pdf#page=202) |
+
+## 机构原节选练
+
+使用机构发布的网页题名和正文栏目定位。每项配有基础题和迁移题。
+
+| 资料 | 选练活动 | 机构原文 |
+| --- | --- | --- |
+| 2025年全国自然灾害基本情况 | 二、北方主汛期与三、华南秋季 · 按灾种和时间记录多阶段影响 | [正文原文](https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml) |
+| 2025年全国自然灾害基本情况 | 二、西南地质灾害起数和损失 · 区分地质灾害发生与损失的统计单位 | [正文原文](https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml) |
+| 京津冀及周边地区再现重污染 | 问题四 · 已述污染过程与后续预报 · 给站点过程区分已述时段和预测时段 | [正文原文](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html) |
+| 京津冀及周边地区再现重污染 | 问题二 · 交通量、排放估计与在线监测 · 分别读活动水平、排放证据和环境监测 | [正文原文](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html) |
+| 2025年第四季度和1—12月全国地表水环境质量状况 | 总体情况图1与重点湖（库） · 用同一监测单位核对跨期比例 | [正文原文](https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml) |
+| International Cloud Atlas：Cumulus | 积云补充说明 · 垂直发展与日变化 · 按下垫面和时段比较积云序列 | [正文原文](https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html) |
+| Ground-level Ozone Basics | How does ground-level ozone form? · 区分前体活动记录与臭氧受体观测 | [正文原文](https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics) |
+| 预报锥图使用说明 | Definition of the NHC Track Forecast Cone · 核对中心路径锥的历史误差与风雨产品 | [正文原文](https://www.nhc.noaa.gov/aboutcone.shtml) |

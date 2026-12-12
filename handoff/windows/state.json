@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_math_chinese_biology_and_civics_textbook_practice",
+  "latest_verified_batch": "extend_registered_biology_geography_and_english_sources",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -76246,8 +76246,473 @@
       }
     }
   },
+  "extend_registered_biology_geography_and_english_sources": {
+    "baseline_commit": "c20931c4760a0cb64a4d36e80f5e6bc0f4dfbdf1",
+    "previous": {
+      "topics": 24624,
+      "diagnostic_questions": 133601,
+      "links": 34938,
+      "cross_subject_links": 5584
+    },
+    "current": {
+      "topics": 24625,
+      "diagnostic_questions": 133626,
+      "links": 34968,
+      "cross_subject_links": 5601
+    },
+    "activities": 19,
+    "scope": "生物、地理、英语增补原材料选练。",
+    "priority_nine": {
+      "topics": 8589,
+      "paired": 8589,
+      "diagnostic_questions": 99400
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 9,
+    "strict_book_gaps_before": 1712,
+    "strict_book_gaps_after": 1703,
+    "closures_by_subject": {
+      "地理": 2,
+      "生物": 7
+    },
+    "volume_coverage": {
+      "priority_nine": 195,
+      "other_eight": 1508
+    },
+    "sources": {
+      "biology": {
+        "proof": {
+          "freeze": "dad2d1b644126f392a168f5e317abb972d76f82337a7fcc7070ab70f38de5077",
+          "append": "b9ba872d896b4d43f4e845309abb6dca22bf8c4bcf06f8fc4dda7d3b092945dc",
+          "verified": "8f21d5f1a30511dcdf483a0beb8465dae1aa301c140bc287c164bc158de87ed8",
+          "activities": 7,
+          "new_questions": 3,
+          "reused_questions": 10,
+          "closed_existing_book_gaps": 7
+        },
+        "printed_originals": [
+          {
+            "url": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1706",
+            "printed_page": 1697,
+            "file_page": 1706,
+            "sha256": "785a9b28336d28e1a41584164044cb96383e622e10d92d00f90ff5d535ca8fd0"
+          },
+          {
+            "url": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=992",
+            "printed_page": 983,
+            "file_page": 992,
+            "sha256": "785a9b28336d28e1a41584164044cb96383e622e10d92d00f90ff5d535ca8fd0"
+          },
+          {
+            "url": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=351",
+            "printed_page": 342,
+            "file_page": 351,
+            "sha256": "785a9b28336d28e1a41584164044cb96383e622e10d92d00f90ff5d535ca8fd0"
+          },
+          {
+            "url": "https://assets.openstax.org/oscms-prodcms/media/documents/IntroductoryStatistics-OP.pdf#page=617",
+            "printed_page": 611,
+            "file_page": 617,
+            "sha256": "8bd20cdcd376a153580d35e1acfce7bf23f29f39bdd69cc42ba0330bfe07c676"
+          },
+          {
+            "url": "https://irbackend.uict.ac.ug/server/api/core/bitstreams/ebecbf63-7c8e-43c8-b21f-01428fb282f4/content#page=30",
+            "printed_page": 18,
+            "file_page": 30,
+            "sha256": "61633f5dd4ba61b15aaa606ed5e6641cabf4522b29b2cfc85ce39bcef84b5a21"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/106.jpg",
+            "printed_page": 97,
+            "file_page": 106,
+            "sha256": "cd3b2bb6364999a91e9461b255853ce88dca4e391eb9e5afe871aaa3363c4779"
+          },
+          {
+            "url": "https://rr-europe.woah.org/app/uploads/2024/08/en_csatvol1_2024.pdf#page=360",
+            "printed_page": 338,
+            "file_page": 360,
+            "sha256": "3b05535dcad2b9a5646779c3275bd6ae66085b30ecea42e02a65e494c6353a90"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "OpenStax 统计学读本（选修配套）",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "OpenStax 统计学配套例题",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "OpenStax 高中 AP Biology 配套读本",
+            "volume": "高中 AP 学生读本（学科拓展）",
+            "registered_topics": 27,
+            "observation_only": 0,
+            "with_page_reference": 24,
+            "with_page_anchored_practice": 24,
+            "missing_practice_topic_ids": [
+              "biology.biotech-animal-cell-model-versus-whole-organism-scope",
+              "biology.inheritance-expression-quantity-versus-protein-functional-change",
+              "biology.regulation-fruit-ripening-indicators-and-matched-control"
+            ]
+          },
+          {
+            "subject": "生物",
+            "edition": "世界动物卫生组织（高中选修专题资料）",
+            "volume": "动物福利导论",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "人教版（高中选修跨册阅读）",
+            "volume": "选择性必修2 生物与环境",
+            "registered_topics": 7,
+            "observation_only": 0,
+            "with_page_reference": 7,
+            "with_page_anchored_practice": 7,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 7,
+        "cross_subject_links": 6
+      },
+      "geography": {
+        "proof": {
+          "freeze": "51b05df1f542cb294657f7bf1114b64e420841217c980a9012d7cbbb478a6e91",
+          "append": "0ba7643e5a3608ac17ecb6c804dde6df28a557419597142ba28a115a54751100",
+          "verified": "d604cfdcf9858e33c7a4dded8db8e432cdd0c4ba6b9b061ea357838b327f9bc8",
+          "activities": 10,
+          "new_questions": 20,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20505/v505.pdf#page=202",
+            "printed_page": 190,
+            "file_page": 202,
+            "sha256": "48fa1375a5615f72e5f1a66b1eba4b38865254d152a8702ab0c2c7031bc25219"
+          },
+          {
+            "url": "https://www.govinfo.gov/content/pkg/STATUTE-24/pdf/STATUTE-24-Pg1011.pdf#page=2",
+            "printed_page": 1012,
+            "file_page": 2,
+            "sha256": "c8b201b68cf3db89bf8224342ca6cd84cc5346b66ecd7c40aac10bf64b7afb4e"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [
+          {
+            "url": "https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics",
+            "sha256": "46ae3e9088e95e9498bb70881176ae9332252537f977a5f076e6025fab21ee33"
+          },
+          {
+            "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+            "sha256": "42865f30a33153befd04f13e83527d5045310a56458ac00968534b67684b2d77"
+          },
+          {
+            "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+            "sha256": "d1b667d285697c2f222ed18e46b7b9a83ee89b9d2b3c30f4ee1dd0afbc2bb4d3"
+          },
+          {
+            "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+            "sha256": "d1b667d285697c2f222ed18e46b7b9a83ee89b9d2b3c30f4ee1dd0afbc2bb4d3"
+          },
+          {
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml",
+            "sha256": "9fc32447611fb9e794f763cfe6a3abb6c457db7ae8f38a4e98bf2b4bd8cb1135"
+          },
+          {
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml",
+            "sha256": "9fc32447611fb9e794f763cfe6a3abb6c457db7ae8f38a4e98bf2b4bd8cb1135"
+          },
+          {
+            "url": "https://www.nhc.noaa.gov/aboutcone.shtml",
+            "sha256": "4726ed9f795cf62f8e67b24a7ee445c5381b0bf43fe9f2f965a7724a3b06c8de"
+          },
+          {
+            "url": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+            "sha256": "f75372da78b6e05eefe8c1c0bc24d5e8db687b78d9818bd983559a358ea86a2b"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "世界气象组织（选修拓展国际观测图谱）",
+            "volume": "International Cloud Atlas：Cumulus",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.field-cloud-observation-shape-sequence-and-weather-evidence"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "应急管理部（专题原始资料）",
+            "volume": "2025年全国自然灾害基本情况",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.china-seasonal-hazard-regions-coast-north-and-river-basins",
+              "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "生态环境部、中国气象局等专家（选修配套原始资料）",
+            "volume": "京津冀及周边地区再现重污染",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.china-winter-regional-smog-process-emissions-weather-and-transport",
+              "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "生态环境部（选修配套原始资料）",
+            "volume": "2025年第四季度和1—12月全国地表水环境质量状况",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.china-surface-water-monitoring-groups-denominators-and-sites"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "美国国家公园管理局（选修配套条约原件）",
+            "volume": "Chamizal Convention Text in English",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "美国国家公园管理局（选修配套条约原件）",
+            "volume": "Chamizal National Memorial：Convention of 1884",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "美国国家飓风中心（专题原始资料）",
+            "volume": "预报锥图使用说明",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.typhoon-track-envelope-and-hazard-footprints"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "美国环保署（选修配套原始资料）",
+            "volume": "Ground-level Ozone Basics",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.ground-ozone-photochemistry-downwind-and-health-exposure"
+            ]
+          }
+        ],
+        "new_links": 20,
+        "cross_subject_links": 10
+      },
+      "english": {
+        "proof": {
+          "freeze": "cf87976834bb87a3884fbab659b2ef15ebccb70e18a132fa7bdbfe3e3b3718c6",
+          "append": "aef0604878cf8e411ce56c3f666a1cc1e87a362314c2701cb6b218c401f19942",
+          "verified": "d8f0978df1714f6f2f438c31eadda344c74f4110fc46ebb68dc8842cc2826748",
+          "activities": 2,
+          "new_questions": 2,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://q4.itc.cn/q_70/images01/20261020/4940d1087f3541fe85f32950b9a3df7f.jpeg",
+            "printed_page": 42,
+            "file_page": 1,
+            "sha256": "d9d86e9ae6948075c0879d2ca97d671b5b21cc793e0c303ff8036738703c8fa7"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/33.jpg",
+            "printed_page": 24,
+            "file_page": 33,
+            "sha256": "0ea169407a6f5fbff4aa3c8d9e157d587d46beb0ac30c61db074a627998c7cd3"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "人教版初中英语（新教材）",
+            "volume": "七年级下册",
+            "registered_topics": 49,
+            "observation_only": 0,
+            "with_page_reference": 48,
+            "with_page_anchored_practice": 48,
+            "missing_practice_topic_ids": [
+              "english.english-sports-report-distinguish-attempts-hits-and-rate"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版初中英语（新教材）",
+            "volume": "九年级下册",
+            "registered_topics": 90,
+            "observation_only": 0,
+            "with_page_reference": 89,
+            "with_page_anchored_practice": 89,
+            "missing_practice_topic_ids": [
+              "english.spoken-story-infer-next-event-from-clues-and-causal-chain"
+            ]
+          }
+        ],
+        "new_links": 3,
+        "cross_subject_links": 1
+      }
+    },
+    "new_topics": 1,
+    "new_questions": 25,
+    "new_links": 30,
+    "cross_subject_links": 17,
+    "reused_questions": 12,
+    "question_types": {
+      "number": 3,
+      "choice": 35
+    },
+    "retained_source_scope": "用同版印刷页、无印刷页码的原件文件页或官方网页原节复核。",
+    "verification": {
+      "release_sha256": "e3c9ff192c1b7a495a698e520f6bbbf6da79e4e98f0b318ae79d5a9f50f504bc",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 397,
+        "interrupted": 19,
+        "edges": 30,
+        "activities": 19,
+        "correct_grades": 76,
+        "incorrect_grades_with_feedback": 38,
+        "completed_corrected_retries": 19,
+        "resumed_after_restart": 19,
+        "browser_graded": 38,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 19,
+        "browser_history_resumed": 19,
+        "separate_platform_and_direct_url": 5,
+        "sole_direct_url": 14
+      },
+      "browser_run_totals": {
+        "cases": 32,
+        "grades": 64,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "9bcd7983bbd0fcd3f0c0395058c4c22c72afa24abcc953712de5a2f945dc9932"
+      },
+      "sqlite_completed": 128,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r137-qa-run-20261212-122238-451372\\edge-work",
+        "system_edge_processes_at_check": 9,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 30,
+      "cross_subject_browser_checks": 17,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 3,
+        "previous_attempts": [
+          {
+            "release_sha256": "05d99daed69f7929ff9f913b92dabd9a960924944f953b03c3a7407213466ac8",
+            "edge_jobs": 1,
+            "failure": "The browser fixture omitted the CSS selector already verified against the official HTML container.",
+            "archived_log": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r137-recovery-first\\r137-student-qa.log",
+            "log_sha256": "bfb54a6b23a4399a89b7498e26cc51f551987c95ab974a380f7cf63b8ba4cd6c",
+            "cleanup": {
+              "owned_edge_count": 0,
+              "system_edge_count": 0,
+              "owned_profile_dirs": [],
+              "target_edge_profile_dirs": [],
+              "receipt_sha256": "75648a4fba6e86829b5bd8a119e90a847119fb82df3d9994a5c1e815ea360c47",
+              "archived_receipt": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r137-recovery-first\\r137-post-qa-cleanup.json"
+            }
+          },
+          {
+            "release_sha256": "05d99daed69f7929ff9f913b92dabd9a960924944f953b03c3a7407213466ac8",
+            "edge_jobs": 1,
+            "browser_cases_passed": 32,
+            "failure": "The English grade-nine book regression caught a source label that did not identify the 2024 approved book scan.",
+            "archived_log": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r137-pre-location-revision\\r137-student-qa.log",
+            "tests_log": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r137-pre-location-revision\\r137-tests.log",
+            "cleanup": {
+              "owned_edge_count": 0,
+              "system_edge_count": 0,
+              "owned_profile_dirs": [],
+              "target_edge_profile_dirs": [],
+              "receipt_sha256": "250f2e040a798156a8f38957c1eb0aefb145a601b871df490f57cdda5fc125ff",
+              "archived_receipt": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r137-pre-location-revision\\r137-post-qa-cleanup.json"
+            }
+          }
+        ]
+      },
+      "catalog_regression_fixture": {
+        "file": "src/catalog.rs",
+        "production_code_preserved": true
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,588 个知识点，8,588 个已有同页基础和迁移题。按版本和册次计，九科仍有 204 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,589 个知识点，8,589 个已有同页基础和迁移题。按版本和册次计，九科仍有 195 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

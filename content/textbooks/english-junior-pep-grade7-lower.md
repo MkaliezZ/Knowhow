@@ -10,7 +10,7 @@
 
 ## 按原页补练
 
-本册登记 48 个知识点，其中 46 个在本版有同页基础题与迁移题。下面 7 个知识点可从原栏目或表内的学习任务进入。
+本册登记 49 个知识点，其中 48 个在本版有同页基础题与迁移题。下面 8 个知识点可从原栏目或表内的学习任务进入。
 
 | 教材栏目和印刷页 | 学习任务 |
 | --- | --- |
@@ -19,10 +19,11 @@
 | [U2 · Section B · 阅读求助和建议来信 · 第14页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/23.jpg) | 从家规分清先做的事与开始的条件 |
 | [U3 · Grammar Focus · 物主代词与频率 · 第21页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/30.jpg) | 核对运动问句的主语、助动词和动词 |
 | [U3 · Section B · 读表并写自己的锻炼习惯 · 第23页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/32.jpg) | 按一周记录介绍常做的运动 |
+| [U3 · Project · 运动调查报告 · 比较偏好时说明各组人数 · 第24页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/33.jpg) | 比较小组运动偏好时写清样本人数 |
 | [U7 · Grammar Focus · 一般过去时和 did 问答 · 第53页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/62.jpg) | 用过去时间提示组织已经发生的活动 |
 | [U7 · Section B · 阅读出游日记 · 第54页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/63.jpg) | 分开游记里的事情先后和作者感受 |
 
-第24页的运动调查记录项目、理由和频率。比较尝试次数、命中与成功率仍待有完整训练记录的原页。第27、29、32页涵盖点餐、询问和招待，辨选 some 与 any 仍待一页能呈现相应语境的材料。
+第24页的运动调查记录项目、理由和频率。比较小组报告时，可用样本人数说明选择人数与比例分别反映什么。比较尝试次数、命中与成功率仍待有完整训练记录的原页。第27、29、32页涵盖点餐、询问和招待，辨选 some 与 any 仍待一页能呈现相应语境的材料。
 
 ## Unit 1 Animal Friends
 
