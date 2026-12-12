@@ -1,6 +1,6 @@
 # 人教版九年级上册化学逐页选练
 
-本册已登记的 84 个知识点均有同页基础题与迁移题，共 85 个原页活动，分布在 64 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
+本册已登记的 84 个知识点均有同页基础题与迁移题，共 87 个原页活动，分布在 64 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 辨认氧化物先看样品是不是一种化合物，再数元素种类。读相对原子质量时，要找出用于比较的质量基准。比较沸点时，先读表头注明的压强。
 
@@ -155,3 +155,10 @@
 | [第12页表1-1](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/19.jpg) | 在给定候选范围内用物性差异缩小判断 | 仅在明示的纯物质候选及同条件资料内判断。资料卡是原创纸面任务，不是实测样品证书，也不把有限候选的匹配推广到所有物质。 |
 
 可以按“课题1 物质的变化和性质”、带第一单元名称的原课入口或具体活动名选题。数学的双边不等式帮助核对温度是否同时位于两个界限之内；化学的比较条件和性质分类为两项读表判断提供先修。这里只验收纸面资料判断，不把答题结果记为实际测量或实验的完成证据。
+
+## 课堂数据的单位、分母与证据
+
+| 印刷页 | 练习 | 所据内容 |
+| --- | --- | --- |
+| [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/75.jpg) | 第68页 · 表3-2 · 统一粒子质量所用的量和单位 | 表3-2把质子和中子质量用千克表示，电子一栏以质子质量为比较基准；同页正文另给相对原子质量的碳-12基准。 |
+| [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/105.jpg) | 第98页 · 表4-2 · 区分原子个数比、元素质量比与整份质量分数 | 表4-2把化学式和组成元素的固定原子个数比放在一起。练习另给课堂用相对原子质量，检查表中的计数结果能支持哪种比值。 |

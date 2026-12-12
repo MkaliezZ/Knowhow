@@ -78566,6 +78566,21 @@
             "english.sentence-stress-shows-correction.q1",
             "english.sentence-stress-shows-correction.q3"
           ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "volume": "五年级下册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "Appendix 5 Pronunciation",
+          "chapter": "附录5 · 印刷第91页 · 从方块标记读出重音并更正一项信息",
+          "location": "印刷第 91 页（PDF文件第 97 页）。读重音方块示范，再把标记用到更正物品颜色的独立情境。",
+          "reference": "https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=97",
+          "reader": "https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf",
+          "diagnostic_questions": [
+            "english.sentence-stress-shows-correction.pep5-lower-2024-p091-stress-marks-basic",
+            "english.sentence-stress-shows-correction.q3"
+          ]
         }
       ]
     },
@@ -486495,6 +486510,23 @@
       "correct": 1,
       "hint": "先看米数标在什么方向，再用相同单位比较两个数。",
       "feedback": "3,800减200得3,600米，比较的是深度。图上的横向间距没有给出可换算的实地距离。"
+    },
+    {
+      "id": "english.sentence-stress-shows-correction.pep5-lower-2024-p091-stress-marks-basic",
+      "topic": "english.sentence-stress-shows-correction",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "五下附录第91页用大小方块标出词语和句子的重音。对照图中第三行和第四行，整句开头新增的 He has 应怎样读？",
+      "options": [
+        "He 和 has 相对轻读，后面三个词保留重读标记。",
+        "只把 He 和 has 重读，后面的三个词都改轻读。",
+        "在 He 和 has 后各停一次，其余词同样重读。",
+        "He 和 has 合成一个重读，句子其他词没有重读标记。"
+      ],
+      "correct": 0,
+      "hint": "把第四行的两个小方块和后面的三个大方块分别对回同一行的词。",
+      "feedback": "第四行开头两个小方块对应 He 和 has，后面三个大方块承接上一行的三个词。换个对话，要根据正要更正的信息选择强调的位置。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 人教版高中物理必修第三册逐页选练
 
-本册共有 100 个知识点、120 个原页题组，使用 223 道不同的诊断题。51 个索引术语对应 41 个首见页活动和 80 道不同的题。第 18 页判断静电平衡时，须把外加场与金属中感应电荷的场相加。第 119 页撤去闭合线圈后，还能分别判断感应电场与回路电流的情况。 [按术语打开书页和题目](physics-senior-pep-index.md#必修第三册)
+本册共有 104 个知识点、124 个原页题组，使用 231 道不同的诊断题。51 个索引术语对应 41 个首见页活动和 80 道不同的题。第 18 页判断静电平衡时，须把外加场与金属中感应电荷的场相加。第 119 页撤去闭合线圈后，还能分别判断感应电场与回路电流的情况。 [按术语打开书页和题目](physics-senior-pep-index.md#必修第三册)
 
 在物理的高中、高二教材筛选器选择本册。前期核对的 92 个在库知识点均已配齐基础题与迁移题，共有 96 条活动记录，分布在 64 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dcd8cc6b-5380-4008-a2d0-a061f24d34dd&catalogType=tchMaterial&subCatalog=dzjc)
 
@@ -263,3 +263,14 @@
 - 超导证据 · 核对电阻转变和磁响应。能源部原网页描写临界温度以下的直流电阻和转变态的排磁证据。练习比较单次仪表读数与两类观测。 [资料原文](https://www.energy.gov/science/doe-explainssuperconductivity)
 - 可再生能源 · 比较发电与需求窗口。原网页用日照说明能源来源的可用时段。练习按题设的负荷和调节条件计算实际能替代的发电量。 [资料原文](https://www.eia.gov/kids/what-is-energy/sources-of-energy.php)
 - 一次能源与终端购电 · 从当期资料追溯来源。原网页区分原始能源与由其转化的电力。用题中的本月供电披露核算可再生份额，比较替换前后的能源记录。 [资料原文](https://www.eia.gov/kids/what-is-energy/sources-of-energy.php)
+
+## 能源利用中的功率和有效能量补练
+
+在物理高中、高二教材筛选中选择能源与可持续发展的原题活动。
+
+| 印刷页 | 原栏目 | 练习任务 |
+| --- | --- | --- |
+| [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dcd8cc6b-5380-4008-a2d0-a061f24d34dd.t/zh-CN/1787023185024/transcode/image/103.jpg) | 能源与可持续发展 · STSE 汽车和能源 · 核对多级功率的分母 | 按能量边界选功率分母并区分部件效率与整车效率 |
+| [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dcd8cc6b-5380-4008-a2d0-a061f24d34dd.t/zh-CN/1787023185024/transcode/image/104.jpg) | 能源与可持续发展 · 练习与应用第4题 · 从过流体积推求风电功率 | 用空气质量流量和每千克动能计算模型风电输出 |
+| [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dcd8cc6b-5380-4008-a2d0-a061f24d34dd.t/zh-CN/1787023185024/transcode/image/104.jpg) | 能源与可持续发展 · 练习与应用第5题 · 用有效日照时长累计可用热量 | 用辐照、集热面积和有效日照时长核算可用热量 |
+| [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dcd8cc6b-5380-4008-a2d0-a061f24d34dd.t/zh-CN/1787023185024/transcode/image/104.jpg) | 能源与可持续发展 · 练习与应用第6题 · 由水位落差与流量算模型出力 | 用落差与流量算水电功率并在同一时窗同用电量比较 |

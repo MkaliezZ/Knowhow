@@ -6,7 +6,7 @@ Knowhow is a curriculum knowledge base for Jenny, covering preschool through upp
 
 ## Current coverage
 
-The latest update adds 14 textbook and original-source practice entries in mathematics, biology, and geography. It includes 6 new knowledge points, 24 new diagnostic questions, and 90 graph links, including 14 across subjects. The update also adds 40 English and 26 Chinese within-subject prerequisite links. It adds paired questions to 4 registered placements with a verified page reference.
+The latest update adds 19 textbook and original-source practice entries in English, physics, chemistry, biology, and history. It includes 12 new knowledge points, 32 new diagnostic questions, and 35 graph links, including 18 across subjects. It adds paired questions to 2 registered placements with a verified page reference.
 
 The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
 

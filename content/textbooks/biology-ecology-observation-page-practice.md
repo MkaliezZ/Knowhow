@@ -1,6 +1,6 @@
 # 生物学教材中的生态数据与观察记录
 
-在人教高中、北师大高中、北师大七上和浙科高中四册学生书中，以下七处原页可进入基础题和迁移题。人教高中两项沿用已有的高三选修跨册阅读入口。书目归属按国家智慧教育平台登记，链接的页码按同一分册的整本 PDF 标注。
+下表汇总人教高中、北师大高中、北师大七上和浙科高中四册学生书早期配对的七处原页，后续增补在分册核对后列出。人教高中两项沿用已有的高三选修跨册阅读入口。书目归属按国家智慧教育平台登记，链接的页码按同一分册的整本 PDF 标注。
 
 | 版册 | 学习活动 | 印刷页／PDF页 | 原页材料与题目范围 |
 | --- | --- | --- | --- |
@@ -28,3 +28,18 @@
 ## 北师大高中第122页的回用账
 
 本册两个登记知识点均已配齐本册原页基础题与迁移题。第122页图4-24用于辨认记录中的物料去向和回用。本练习另给抽象台账，学生先区分内部回用与出界记录，再标明待核的外部影响。 [印刷第122页／国家平台第127图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/24545301-19c9-42a1-b617-51ef4e85a7b5.t/zh-CN/1787023664394/transcode/image/127.jpg)
+
+## 北师大高中叶片结构与群落数据
+
+《选择性必修2 生物与环境》现有 6 个在库点，6 个有同册原页基础题与迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=24545301-19c9-42a1-b617-51ef4e85a7b5&catalogType=tchMaterial&subCatalog=dzjc)
+
+| 印刷页 | 学习活动 | 原页材料与题目范围 |
+| --- | --- | --- |
+| [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/24545301-19c9-42a1-b617-51ef4e85a7b5.t/zh-CN/1787023664394/transcode/image/22.jpg) | 在相同倍率下比较水生和旱生叶的剖面结构 | 只看图1-21和1-22的既有显微照片，依据同倍率、气腔与表层形态判断图面证据。 |
+| [第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/24545301-19c9-42a1-b617-51ef4e85a7b5.t/zh-CN/1787023664394/transcode/image/23.jpg) | 把叶厚、叶面积和气孔记录分开读 | 只读第18页锦鸡儿属的既有比较表。按列名、单位和观察对象分别核对叶部特征。 |
+| [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/24545301-19c9-42a1-b617-51ef4e85a7b5.t/zh-CN/1787023664394/transcode/image/46.jpg) | 用相对数量计算并比较辛普森指数 | 仅使用页首的辛普森指数定义和算例。题面使用虚拟植物计数，按同一种公式比较样本。 |
+| [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/24545301-19c9-42a1-b617-51ef4e85a7b5.t/zh-CN/1787023664394/transcode/image/49.jpg) | 按同一指标核对草原多样性记录的变化方向 | 只用第44页表格中已报告的分组、均匀度和辛普森指数。按指定组的顺序读数并限定结论范围。 |
+
+## 缅因湾食物网上的两条路径
+
+NOAA 的原教学图收录为《The Ocean Incubator Network Learning Toolkit》第 8 章的图 1。沿从食物指向取食者的箭头，直接和经磷虾两条路径把鲱鱼分别放在第二级和第三级。食谱份额另需数据。 [NOAA 原教学图](https://cdn.oceanservice.noaa.gov/oceanserviceprod/education/marine-ecosystem-modeling-vr/ocean-food-webs/fig3-partialffood-web-diagram.png) · [重刊第 240 页／整册 PDF 第 258 页](https://iris.unito.it/retrieve/df7b6edd-7c07-4057-b4fd-b2095e3ed7db/OIN%20Learning%20Toolkit.pdf#page=258) · [NOAA 教学入口](https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs)

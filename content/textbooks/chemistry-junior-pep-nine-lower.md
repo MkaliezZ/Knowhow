@@ -1,6 +1,6 @@
 # 人教版九年级下册化学逐页选练
 
-本册登记的 82 个知识点均有本册原页题组。按题号去重，85 组基础题与迁移题分布在 63 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 82 个知识点均有本册原页题组。按题号去重，87 组基础题与迁移题分布在 63 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。
 
@@ -242,3 +242,10 @@
 | --- | --- | --- |
 | [第 44 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/49.jpg) | 定温水量变化时区分溶解度与实际溶质量 | 九下印刷第44页课题小结给出固体溶解度的温度、溶剂量定义。本页练习第3题用定温水量减少比较哪些量能确定不变。 |
 | [第 108 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/113.jpg) | 沿产品循环图分别记再用材料和最终处置量 | 九下印刷第108页图11-14将生产、使用和回收画为不同环节。题组以给定批次的物流记录检查循环箭头能支持哪些结论。 |
+
+## 课堂数据的单位、分母与证据
+
+| 印刷页 | 练习 | 所据内容 |
+| --- | --- | --- |
+| [第 95 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/100.jpg) | 第95页 · 表11-1 · 量值换算时保留年龄与时间口径 | 表11-1标题规定年龄范围和按日口径，数值栏以毫克计。页面正文还用质量分数描述元素在人体中的含量。题目仅比较模拟记录的量和单位。 |
+| [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/111.jpg) | 第106页 · 表11-2 · 分开记录材料类型、应用举例与样品数据 | 表11-2分列塑料、合成橡胶和合成纤维的主要性能、常见类型及应用举例。题目对照课堂记录，判断可归于具体样品的性能证据。 |

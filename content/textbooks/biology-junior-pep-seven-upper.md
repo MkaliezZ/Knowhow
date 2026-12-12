@@ -1,6 +1,6 @@
 # 人教版七年级上册生物学逐页选练
 
-本册已登记的 72 个知识点均有基础题、迁移题和可核对的印刷页，共使用 57 个不同印刷页。在学习页选择生物、初中、七年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记的 73 个知识点均有基础题、迁移题和可核对的印刷页，共使用 58 个不同印刷页。在学习页选择生物、初中、七年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc)
 
 画洋葱表皮细胞时，观察图上的标注要能在这次视野中找到。比较菜豆和玉米时，先在剖面上辨认胚，再数子叶。概括动物的共同特征时，还要用不同种类和生活阶段的记录检验说法。
 
@@ -47,6 +47,7 @@
 | [第 48 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=57) | 用有对照的影像记录检验草履虫的趋性 | 比较两侧条件及草履虫位置随时间的已有记录，限定趋性解释。 |
 | [第 49 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=58) | 由独立生命活动识别单细胞生物 | 从草履虫的结构与功能看一个细胞怎样完成多项生命活动。 |
 | [第 49 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=58) | 依据连续影像辨认草履虫的结构分工 | 从草履虫图辨认食物泡和伸缩泡，在题给的连续影像中追踪其功能。 |
+| [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/64.jpg) | 用整体照片和显微图识别叶与叶肉细胞 | 第55页并列白牡丹整体外观与100倍叶肉细胞图。沿图注对应观察对象与层次。 |
 
 ## 细胞模型
 

@@ -1,6 +1,6 @@
 # 统编高中历史选择性必修3《文化交流与传播》逐页选练
 
-在历史中选择「统编版」和「选择性必修3 文化交流与传播」。本册 75 个登记点各有一组基础题和迁移题，共 150 道不同诊断题，分布在 49 个印刷页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=dzjc)
+在历史中选择「统编版」和「选择性必修3 文化交流与传播」。本册 79 个登记点各有一组基础题和迁移题，共 158 道不同诊断题，分布在 50 个印刷页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=dzjc)
 
 六个单元、15 课及末尾的「信息革命与人类文化共享」活动课均有题组。第 2 页从社稷坛辨认礼制规定与实物，第 19 页追踪数字符号的传播，第 52 页辨别张骞所见与推测，第 75 页核对泛非会议代表与主张。 [目录上页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/4.jpg) · [目录下页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/5.jpg)
 
@@ -122,3 +122,14 @@
 | [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/94.jpg) | 分别记录列入世界遗产与列入濒危名录 |
 | [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/97.jpg) | 用连续状况记录检验文物保护中的开放利用 |
 | [第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/98.jpg) | 在信息技术时间线区分计算、联网和开放资源访问 |
+
+## 年代证据、遗产调查与研究报告补练
+
+在历史高中、高三教材筛选中选择文化的传承与保护或本册活动课。
+
+| 印刷页 | 原栏目 | 练习任务 |
+| --- | --- | --- |
+| [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/92.jpg) | 第15课 · 庞贝图注 · 以世纪范围和同年口径估计两事件间隔 | 从庞贝世纪记载和毁城年份推得有边界的年差 |
+| [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/97.jpg) | 第15课 · 学习拓展 · 用列入当时的证据解释濒危缘由 | 按列入时间和对应威胁证据解释遗产何以进入濒危名录 |
+| [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/101.jpg) | 活动课 · 步骤四 · 为共享研究问题选择可回查的取证路线 | 在小组历史研究计划中按不同判断安排观察与访谈 |
+| [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.t/zh-CN/1787023149365/transcode/image/101.jpg) | 活动课 · 步骤五 · 把同伴质疑变成具体的报告修订 | 依据专题论坛质疑和可核材料修订研究报告的原句 |

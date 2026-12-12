@@ -40950,6 +40950,126 @@
           ]
         }
       ]
+    },
+    {
+      "id": "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency",
+      "title": "按能量边界选功率分母并区分部件效率与整车效率",
+      "grade": 11,
+      "band": "高中",
+      "subject": "物理",
+      "unit": "能源与可持续发展",
+      "section": "能源与可持续发展",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "goal": "根据流程图分开燃料输入、发动机入口、机械输出和驱动轮功率，用指定边界的输入和输出求效率。",
+      "explanation": "不同设备阶段能比较不同的输出和输入。发动机阶段用发动机入口功率与轴上机械输出，整车用燃料总输入与到达驱动轮的功率。计算时要沿完整路径核对两层损耗。",
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "能源与可持续发展",
+          "chapter": "能源与可持续发展 · STSE 汽车和能源 · 核对多级功率的分母",
+          "location": "印刷第 98 页 · STSE「汽车和能源」分别给70千瓦燃料输入、69千瓦进入发动机、约17千瓦用于做功及9千瓦到驱动轮。课文按9除以70估计整车总效率。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dcd8cc6b-5380-4008-a2d0-a061f24d34dd.t/zh-CN/1787023185024/transcode/image/103.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dcd8cc6b-5380-4008-a2d0-a061f24d34dd&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency.r148-p098-basic",
+            "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency.r148-p098-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency",
+      "title": "用空气质量流量和每千克动能计算模型风电输出",
+      "grade": 11,
+      "band": "高中",
+      "subject": "物理",
+      "unit": "能源与可持续发展",
+      "section": "能源与可持续发展",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "goal": "把有效截面积与风速换为每秒过流质量，与单位质量动能及转化比例相乘求模型电功率。",
+      "explanation": "在均匀风的题设模型中，空气每秒通过的体积等于截面积乘风速。用密度得到质量流量，乘单位质量动能和电能转化率得到输出。其他量固定时风速出现三次，须保留效率与工况的计算条件。",
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "能源与可持续发展",
+          "chapter": "能源与可持续发展 · 练习与应用第4题 · 从过流体积推求风电功率",
+          "location": "印刷第 99 页 · 练习与应用第4题给风速14 m/s、空气密度1.3 kg/m³、有效截面400 m²、转化比例20%，明确要求计算发电功率。第96页另述当地风电和风车田。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dcd8cc6b-5380-4008-a2d0-a061f24d34dd.t/zh-CN/1787023185024/transcode/image/104.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dcd8cc6b-5380-4008-a2d0-a061f24d34dd&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency.r148-p099-basic",
+            "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency.r148-p099-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency",
+      "title": "用辐照、集热面积和有效日照时长核算可用热量",
+      "grade": 11,
+      "band": "高中",
+      "subject": "物理",
+      "unit": "能源与可持续发展",
+      "section": "能源与可持续发展",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "goal": "分清单位面积辐照功率、设备接收功率和一定时段累计得到的热量，结合热利用比率估计产出。",
+      "explanation": "辐照功率密度乘集热面积得到入射功率。以题给的等效直射时长转换为累计能量，再乘吸收转换比例算能成为水内能的部分。",
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "能源与可持续发展",
+          "chapter": "能源与可持续发展 · 练习与应用第5题 · 用有效日照时长累计可用热量",
+          "location": "印刷第 99 页 · 练习与应用第5题及图12.4-7用太阳能热水器给每平方米700瓦、2平方米、4小时等效直射与40%利用率，求一天转成水内能的量。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dcd8cc6b-5380-4008-a2d0-a061f24d34dd.t/zh-CN/1787023185024/transcode/image/104.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dcd8cc6b-5380-4008-a2d0-a061f24d34dd&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency.r148-p099-basic",
+            "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency.r148-p099-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window",
+      "title": "用落差与流量算水电功率并在同一时窗同用电量比较",
+      "grade": 11,
+      "band": "高中",
+      "subject": "物理",
+      "unit": "能源与可持续发展",
+      "section": "能源与可持续发展",
+      "source": "moe-senior-physics-2025",
+      "aliases": [],
+      "goal": "先用单位时间通过的水量和水位落差求理想势能下降率，再用转化比例与明确用电时窗比对供能规模。",
+      "explanation": "体积流量乘密度得到每秒水的质量；单位质量势能差为重力加速度乘水位落差。功率乘同一段时长可得到能量后再与用户需求比较。",
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "能源与可持续发展",
+          "chapter": "能源与可持续发展 · 练习与应用第6题 · 由水位落差与流量算模型出力",
+          "location": "印刷第 99 页 · 练习与应用第6题给平均落差约100米、用于发电的流量和90%转化率，先估算功率，再用家庭用电调查估算供给规模。题中日用电量为原创数据。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dcd8cc6b-5380-4008-a2d0-a061f24d34dd.t/zh-CN/1787023185024/transcode/image/104.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dcd8cc6b-5380-4008-a2d0-a061f24d34dd&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window.r148-p099-basic",
+            "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window.r148-p099-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -48728,6 +48848,54 @@
       "unlocks": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
       "strength": "helpful",
       "reason": "使用明确的误差范围和判断口径描述推断结果，避免把两个中心值直接当作最终结论。"
+    },
+    {
+      "prerequisite": "physics.compute-heat-engine-efficiency-for-the-same-system-and-load",
+      "unlocks": "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency",
+      "strength": "helpful",
+      "reason": "掌握同工况内有效机械功与燃料能量的比例后，再分辨阶段输入和整车总输入。"
+    },
+    {
+      "prerequisite": "math.proportion-equal-ratios-find-missing-term",
+      "unlocks": "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency",
+      "strength": "helpful",
+      "reason": "先把作为整体的输入量和作为部分的输出量配对，再计算各段比例。"
+    },
+    {
+      "prerequisite": "physics.compare-kinetic-energies-by-mass-and-speed-squared-in-the-same-frame",
+      "unlocks": "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency",
+      "strength": "helpful",
+      "reason": "先把每千克空气的动能写为速率平方关系，再加入每秒空气质量的速度因素。"
+    },
+    {
+      "prerequisite": "math.compute-measurement-ratios-or-products-in-scientific-notation",
+      "unlocks": "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency",
+      "strength": "helpful",
+      "reason": "能规范多个带有数量级和单位的因子相乘，有助于核对大功率结果的瓦与千瓦。"
+    },
+    {
+      "prerequisite": "physics.distinguish-photovoltaic-output-and-solar-thermal-output-by-energy-path",
+      "unlocks": "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency",
+      "strength": "helpful",
+      "reason": "先辨明教材设备把太阳能用于水的内能，再按热的输出端追踪可利用份额。"
+    },
+    {
+      "prerequisite": "geography.solar-irradiance-local-energy-budget",
+      "unlocks": "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency",
+      "strength": "helpful",
+      "reason": "把地方辐照资源与设备输出分开有助于物理模型用面积、有效时段和利用率核算实际得到的热。"
+    },
+    {
+      "prerequisite": "physics.select-a-common-reference-for-gravitational-potential-and-compare-mass-height",
+      "unlocks": "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window",
+      "strength": "helpful",
+      "reason": "用共同高度基准判断每千克水减少的势能，再乘上每秒流过的质量。"
+    },
+    {
+      "prerequisite": "math.linear-work-total-with-rate-change-and-time-split",
+      "unlocks": "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window",
+      "strength": "helpful",
+      "reason": "先在实际工作的时段乘率得到总量，再与共同时间窗的需求比对。"
     }
   ],
   "questions": [
@@ -98864,6 +99032,134 @@
       "topic": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
       "textbook_only": true,
       "transfer": true
+    },
+    {
+      "id": "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency.r148-p098-basic",
+      "topic": "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "教材的汽车功率账给燃料输入约70 kW，发动机入口69 kW，发动机用于做功约17 kW，到驱动轮9 kW。计算燃料到驱动轮的整车效率，选哪一式？",
+      "options": [
+        "9÷70，约13%。",
+        "17÷69，约25%。",
+        "9÷17，约53%。"
+      ],
+      "correct": 0,
+      "hint": "从燃料总输入开始，跟到到达驱动轮的最后一栏。",
+      "feedback": "整车边界以燃料总输入70 kW为分母，到轮9 kW为分子。17/69和9/17对应不同局部阶段。"
+    },
+    {
+      "id": "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency.r148-p098-transfer",
+      "topic": "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "教具用80 W输入驱动装置。前级后只剩60 W到达马达，马达输出36 W，传动末端得到30 W。报告既要写前级之后的马达效率，也要写总输入到末端的效率。选哪组？",
+      "options": [
+        "马达37.5%，全程60%。",
+        "马达75%，全程50%。",
+        "马达60%，全程37.5%。"
+      ],
+      "correct": 2,
+      "hint": "把马达的60 W入口和整套装置80 W的入口分开。",
+      "feedback": "马达效率36/60=60%，全程效率30/80=37.5%，分母随边界不同。"
+    },
+    {
+      "id": "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency.r148-p099-basic",
+      "topic": "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "教材给风速14 m/s、密度1.3 kg/m³、有效截面400 m²，20%的通过风动能转成电能。按题设均匀风模型，输出的电功率近似为多少？",
+      "options": [
+        "14.3 kW。",
+        "143 kW。",
+        "714 kW。"
+      ],
+      "correct": 1,
+      "hint": "先求每秒通过的空气质量ρAv，再乘每千克空气的动能v²/2和20%。",
+      "feedback": "ρAv=7280 kg/s，每千克动能98 J/kg。输出0.20×7280×98=142688 W，约143 kW。"
+    },
+    {
+      "id": "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency.r148-p099-transfer",
+      "topic": "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "理想对照中密度、有效截面和转化比例都不变，均匀风速从5 m/s加到10 m/s。按同一个课本模型，电功率为原来的几倍？",
+      "options": [
+        "2倍。",
+        "4倍。",
+        "8倍。"
+      ],
+      "correct": 2,
+      "hint": "风速翻倍时，每秒通过的质量和每千克动能各变了多少？",
+      "feedback": "质量流量翻倍，每千克动能变为原来的四倍，相乘是八倍。结论使用题设的固定效率。"
+    },
+    {
+      "id": "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency.r148-p099-basic",
+      "topic": "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "教材给辐照700 W/m²，集热面积2 m²，等效照射4 h，40%的入射能量成为水的内能。可用热量约是多少？",
+      "options": [
+        "560 W。",
+        "5.6 kWh。",
+        "2.24 kWh。"
+      ],
+      "correct": 2,
+      "hint": "先得总入射功率，再乘4小时得到能量，最后乘40%。",
+      "feedback": "700×2×4×0.4=2240 Wh，即2.24 kWh，约8.06 MJ。"
+    },
+    {
+      "id": "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency.r148-p099-transfer",
+      "topic": "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "同一3 m²装置、利用比例均为25%。甲处等效750 W/m²照3 h，乙处等效500 W/m²照5 h。哪项比较甲和乙这两天的可用热量正确？",
+      "options": [
+        "乙约1.88 kWh，高于甲约1.69 kWh。",
+        "甲日照功率密度大，热量必定更高。",
+        "甲乙相同，因为面积和效率一样。"
+      ],
+      "correct": 0,
+      "hint": "分别合计功率密度乘等效小时数，再乘共同的面积和利用比例。",
+      "feedback": "甲为750×3×3×0.25 Wh，约1.69 kWh；乙约1.88 kWh。瞬时辐照高不保证整日可用热量更多。"
+    },
+    {
+      "id": "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window.r148-p099-basic",
+      "topic": "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "按教材条件，水位落差100 m，流量1.0×10⁴ m³/s，水密度1000 kg/m³，g取10 m/s²，90%的机械能减少量转为电能。模型给的发电功率是多少？",
+      "options": [
+        "9×10⁶ W。",
+        "9×10⁹ W。",
+        "1×10¹⁰ W。"
+      ],
+      "correct": 1,
+      "hint": "把立方米每秒换成千克每秒，再算每千克水的势能下降和可利用份额。",
+      "feedback": "每秒水的质量为10⁷ kg，单位质量下降约10³ J/kg，取90%得9×10⁹ W。"
+    },
+    {
+      "id": "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window.r148-p099-transfer",
+      "topic": "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "另一水电站在题设一天内以3 MW运行8 h，其余时段不发电。若每个服务片区只比较全天电量，需6 MWh/日，最多满足多少个这样的片区？",
+      "options": [
+        "不超过半个。",
+        "12个。",
+        "4个。"
+      ],
+      "correct": 2,
+      "hint": "用实际运行时间而非24小时求一天发电量，再除以每片区的日用电量。",
+      "feedback": "3 MW×8 h=24 MWh，按全天能量估计可覆盖4个片区。"
     }
   ]
 }
