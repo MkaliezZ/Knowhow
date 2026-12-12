@@ -121,3 +121,15 @@
 | 钓鱼岛是中国的固有领土 | 国务院新闻办2012年白皮书 · 分开作者、载体和日期 | [印刷第 2 页，PDF 文件第 1 页](https://paper.people.com.cn/rmrbhwb/page/2012-09/26/02/hwbcjsy926b.pdf#page=1) |
 | 关于在南海的领土主权和海洋权益的声明 | 2016年7月12日声明 · 识别引证文件与发文立场 | [报社著录头版，PDF 文件第 1 页](https://paper.people.com.cn/rmrbhwb/page/2016-07/13/01/rmrbhwb2016071301.pdf#page=1) |
 | 中华人民共和国生态环境法典 | 第183、185条 · 分开保存运行记录与公开说明 | [印刷第 22 页，PDF 文件第 22 页](https://www.tid.gov.hk/en/tradecircular/files/2026/ci2482026a.pdf#page=22) |
+
+## 原图、统计口径与地理图层选练
+
+按资料册次和活动名进入学习页，每项配基础题和迁移题。原页涵盖图例、统计口径和同题政府资料。PDF文件页按实标记。
+
+| 册次 | 选练活动 | 原页 |
+| --- | --- | --- |
+| How to Interpret a Satellite Image | Image scale and patterns · 用宽景定位、局部辨形 | [原件无印刷页码，PDF 文件第 4 页](https://www.fe-lexikon.info/material/didaktik/how_to_interpret_a_satellite_image.pdf#page=4) |
+| South Africa at a glance | Government / Capitals · 区分政府层级和城市首都职能 | [印刷第 2 页，PDF 文件第 2 页](https://www.gcis.gov.za/sites/default/files/02%20South%20Africa%20at%20a%20Glance%202021-22.pdf#page=2) |
+| Coral Reef Watch 学习教程 | 2019–2020教程原图 · 对读每日温度和滚动热量 | [印刷第 8 页，PDF 文件第 24 页](https://nesptropical.edu.au/wp-content/uploads/2021/07/NESP-TWQ-Project-4.2-Volume-2-Final-Report-UPDATED.pdf#page=24) |
+| 预报锥图使用说明 | 2026 常规路径锥距离表 · 对齐预报时长和海域 | [原件无印刷页码，PDF 文件第 8 页](https://prod-west-nhc.woc.noaa.gov/pdf/2026NHCNewProductsAndServices.pdf#page=8) |
+| Asia Power Index：Methodology | 2026 Methodology · 分辨分项数值和汇总权重 | [印刷第 25 页，PDF 文件第 27 页](https://power.lowyinstitute.org/downloads/lowy-institute-2026-asia-power-index-key-findings-report.pdf#page=27) |

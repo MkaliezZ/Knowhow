@@ -1,6 +1,6 @@
 # 人教版九年级上册化学逐页选练
 
-本册已登记的 79 个知识点均有基础题、迁移题和可核对的印刷页，使用了 60 个不同书页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
+本册已登记的 81 个知识点均有同页基础题与迁移题，共 82 个原页活动，分布在 62 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 辨认氧化物先看样品是不是一种化合物，再数元素种类。读相对原子质量时，要找出用于比较的质量基准。比较沸点时，先读表头注明的压强。
 
@@ -45,8 +45,10 @@
 
 | 教材原页 | 知识点 | 练习所据的内容 |
 | --- | --- | --- |
+| [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/63.jpg) | 用扩散图说明颜色范围变化并限制浓度结论 | 图3-1用先后状态展示有颜色区域由局部扩大，正文用微观粒子活动解释扩散。 |
 | [第 57 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=64) | 用扩散对照区分自发粒子运动和液体整体流动 | 由物质扩散的证据考察微粒运动，并排除题给的液体整体流动。 |
 | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/66.jpg) | 用等质量同种物质的体积比较分子平均间距 | 原页将同种物质等质量的固态、液态和气态体积与分子间隔联系起来。 |
+| [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/67.jpg) | 区分模型中的原子总数、分子种类和物质类别 | 只读页上部图3-5的分子模型，对照每组球的连接及其中的原子种类。课堂题用抽象记号表示颗粒。 |
 | [第 61 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=68) | 用粒子图跟踪物态变化及反应中分子的身份 | 对照物态变化和化学变化的粒子图，判断原有分子的身份是否改变。 |
 | [第 65 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=72) | 用核内计数和电荷补全原子结构图 | 根据原子核和核外各部分粒子的电荷与数目补全结构图。 |
 | [第 67 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=74) | 根据得失电子判断离子电荷 | 比较原子与离子的质子数和电子数，判断电荷的符号与大小。 |

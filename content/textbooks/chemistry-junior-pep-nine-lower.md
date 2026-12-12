@@ -1,6 +1,6 @@
 # 人教版九年级下册化学逐页选练
 
-本册登记的 81 个知识点均有本册原页题组。按题号去重，84 组基础题与迁移题分布在 62 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 82 个知识点均有本册原页题组。按题号去重，85 组基础题与迁移题分布在 63 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。
 
@@ -75,6 +75,7 @@
 | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/46.jpg) 图9-11、图9-12 | 用两幅图的纵轴检验升温规律 | 两张图分别读升降和纵轴刻度，区分纸上的格数与溶解度实际变化量。 |
 | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/47.jpg) 正文首段 | 在同一温区比较两种物质的增量 | 在同一起止温度相减，区别某时刻溶解度较大与一段温区内增量较大。 |
 | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/47.jpg) 思考与讨论 | 为记录精度与整体趋势选择表或曲线 | 要查记录到一位小数的数值就核表，要看整段温区就看带刻度的曲线；被平滑图省略的细节需要回查原始记录。 |
+| [第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/50.jpg) | 用相邻表列数据限制盐样完全溶解所需温度 | 课后第4题列出氯化钠在五个温度下的溶解度，适合判断固定水量下不同表列温度的溶解上限。 |
 
 题内摘用表9-1的少量记录，另标课堂模拟数据及局部近似图。课堂上可让学生用自己的坐标纸分别标出实测点和估读点，并在组内说明选取该刻度的理由。独立作图与交流由教师观察。
 

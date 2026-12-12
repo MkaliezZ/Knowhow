@@ -1,6 +1,6 @@
 # 人教版高中化学必修第二册原页选练
 
-本册 75 个已登记知识点有 81 处原页题组，分布在 66 个印刷页，使用 155 道不同的基础题和迁移题。
+本册 77 个已登记知识点有 83 处原页题组，分布在 68 个印刷页，使用 159 道不同的基础题和迁移题。
 
 在学习页选择「化学 → 高中 → 10 年级 → 人教版（2017课标） → 必修第二册」，再选择表中的活动。印刷页加 5 即为书影图序。 [国家中小学智慧教育平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07f7d663-a867-4eb6-ad39-03b55dbd4a65&catalogType=tchMaterial&subCatalog=dzjc)
 
@@ -33,10 +33,12 @@
 | [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/38.jpg) | 用量热模型估算反应热并核对每份反应口径 | 根据温度变化辨认系统与环境之间的能量传递，再按给定模型的质量和反应份数换算。 |
 | [第 33 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=38) | 分清断键吸能、成键放能与反应净热效应 | 分清断键吸能、成键放能与反应净热效应 |
 | [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/39.jpg) | 从反应能量图分开读净能量变化和跨越的能垒 | 读出反应物与生成物能量之差，再用另给的曲线判断抵达峰值所需的能量。 |
+| [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/40.jpg) | 按不同阶段的输入基准核算有用能量 | 正文把能量释放和随后利用列成两个不同阶段。只用题给的教学能量表分别核对两个阶段的输入与有效输出。 |
 | [第 37 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=42) | 由电极上的氧化和还原判断原电池极性与电子方向 | 由电极上的氧化和还原判断原电池极性与电子方向 |
 | [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/42.jpg) | 在原电池图中分开追踪外电路电子和电解质中的离子 | 在电池图中分开追踪金属导体中的电子与电解质中的离子。 |
 | [第 39 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=44) | 按实际负载下的电量记录比较化学电源的有效输出 | 按实际负载下的电量记录比较化学电源的有效输出 |
 | [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/45.jpg) | 沿输入与输出分辨电池、燃料电池和光伏的能量链 | 沿能源装置图的输入、输出箭头区分能量转化，指出哪些步骤需要外部持续供给。 |
+| [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/46.jpg) | 固定共同终态后比较两种初始结构的能量差 | 练习第4题给出石墨转成金刚石伴随吸能，让学生比较等量碳在不同结构时的相对能量。 |
 | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/47.jpg) | 按配平系数换算同一反应中不同物质的速率 | 统一浓度、时间和计量口径，再按同一反应的方程式系数换算不同物质的速率。 |
 | [第 43 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=48) | 用指定物质的浓度变化和时间窗求平均反应速率 | 用指定物质的浓度变化和时间窗求平均反应速率 |
 | [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/49.jpg) | 用速率曲线和对照辨认催化剂在反应中的作用 | 对照相同条件下有无催化剂的记录，区分达到某个进度的时间与最终反应量。 |

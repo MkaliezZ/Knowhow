@@ -1,6 +1,6 @@
 # 统编九年级上册历史逐页选练
 
-本册登记的 113 个知识点均可从教材原页进入基础题与迁移题。下表收录本次补入的 79 个入口，涉及 65 个印刷页。学习页依次选择历史、初中、九年级、统编版、九年级上册，再按课或具体页选择。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial)
+本册登记的 117 个知识点均可从教材原页进入基础题与迁移题。逐课表和补充选练可分别按纸书页定位。学习页依次选择历史、初中、九年级、统编版、九年级上册，再按课或具体页选择。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial)
 
 第 34 页从罗马帝国分裂讲到西罗马灭亡，第 47 页从东罗马继续存在讲起，两处题组分别检验。第 109 页的工业产量和第 112 页的童工劳动条件也使用不同的题组。第 4 页教材提供化石材料，碳十四测年方法属于题中给出的拓展情境。
 
@@ -194,3 +194,13 @@
 | [第 124 页](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=129) | 从同时期的跨地区事件中检验能否建立历史联系 | 把同一时期的现象并列，再找出能指明人员、物品或技术如何传递的材料，说明联系的机制。 |
 
 PDF 文件页比印刷页码大 5。课内史事与原页材料按上表定位。题中另外给出的合同、统计、图像或假设案例用于检验迁移判断。
+
+## 原页史料补充选练
+
+| 教材原页与课次 | 选练目标 | 原页证据 |
+| --- | --- | --- |
+| [第 12 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/17.jpg) · 第2课 古代两河流域 | 区分闰月调整季节与六十进位记录时间的用途 | 本页并列介绍按月相分月、置闰月调整不同周期的差距，以及六十进制在计数中的使用。 |
+| [第 16 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/21.jpg) · 第3课 古代埃及 | 用“抄本”图注记录古代铭文的传递链 | 书上把一张图注明为古代埃及象形文字铭文抄本，正文同时列举文字刻写和书写在不同载体上的情况。 |
+| [第 19 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/24.jpg) · 第4课 古代印度 | 按位置和重复组合记录尚未释读的印章符号 | 原页说明印章版面可观察到上方符号、下方不同图形，也说明这些符号仍未获可靠释读。 |
+| [第 42 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/47.jpg) · 第7课 法兰克王国和西欧封建制度 | 区分庄园法庭文书所列收费条件与实际判决 | 庄园材料按是否已诉诸判决列出不同费用，用来理解庄园法庭的管理职能及查阅实际案件的必要性。 |
+| [第 111 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/116.jpg) · 第20课 马克思主义的诞生 | 按各自基期和范围比较经济危机中的三组降幅 | 关于1825年英国经济危机的材料并列棉花消耗量、棉布价格和部分地区纺织工人工资的变化。 |
