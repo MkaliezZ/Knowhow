@@ -1,6 +1,6 @@
 # 人教版八年级下册生物学逐页选练
 
-在生物的初中、八年级教材筛选器选择本册。本册 61 个在库知识点均已配齐基础题与迁移题，共有 61 条活动记录，分布在 49 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84&catalogType=tchMaterial&subCatalog=dzjc)
+在生物的初中、八年级教材筛选器选择本册。本册 62 个在库知识点均已配齐基础题与迁移题，共有 62 条活动记录，分布在 49 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 58 页对照胡氏耀龙化石与复原图，分别核查保存的痕迹与推定的外观。第 94 页据珙桐种子可能较晚萌发的材料，分清截至观察日已萌发、确认死亡和尚未确定的个体。
 
@@ -59,6 +59,7 @@
 | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/79.jpg) | 用新发现修正人类演化示意图的范围 | 结合新发现改变原有解释的例子，分开列出观察事实和研究观点。 |
 | [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/84.jpg) | 在可比调查范围内统计物种丰富度 | 先对齐清单的范围、日期和物种名称，再比较记录到的物种数。 |
 | [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/84.jpg) | 按比较对象区分生物多样性的三个层次 | 逐项判断题给的差异发生在物种内部、物种之间还是生态系统之间。 |
+| [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/84.jpg) | 按名录版本区分条目增长与野外物种变化 | 只读《我国的物种多样性》表、名录年份及收录字段。新版数据和分类变更是练习的虚拟记录。 |
 | [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/85.jpg) | 联系本地品系差异和长期环境变化理解种内保护 | 用地方品种资料解释种内差异，区分保存一个样本和保存多个来源。 |
 | [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/87.jpg) | 用分支及多源证据理解物种分化 | 将题给的分支、形态和地理证据组合起来，检查物种分化解释的根据。 |
 | [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/89.jpg) | 区分分布有限、当地稀少和受威胁指标 | 将分布范围、当地数量与威胁因素分别记录，避免用单一地点作整体推断。 |

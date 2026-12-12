@@ -19671,6 +19671,21 @@
             "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.q1",
             "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.q3"
           ]
+        },
+        {
+          "name": "美国国家海洋和大气管理局 NOAA（航次正式报告）",
+          "volume": "Windows to the Deep 2019 · EX1903 第二航段报告",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Multibeam Sonar",
+          "chapter": "NOAA 航次原页 · 从地形候选区到有限样区观察",
+          "reader": "https://repository.library.noaa.gov/view/noaa/22906",
+          "location": "NOAA EX1903 第二航段正式报告第35页记先完成多波束地形测绘，再用两次遥控潜器下潜核查目标区，并用影像补充生境证据。与技术页图注同属2019航次，分别保留两件正式材料的身份。",
+          "reference": "https://repository.library.noaa.gov/view/noaa/22906/noaa_22906_DS1.pdf#page=35",
+          "diagnostic_questions": [
+            "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r143-noaa-ocean-2019-leg2-basic",
+            "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.q4"
+          ]
         }
       ]
     },
@@ -22379,6 +22394,21 @@
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
             "geography.earthquake-early-warning-after-origin-versus-long-term-hazard.q1",
+            "geography.earthquake-early-warning-after-origin-versus-long-term-hazard.q3"
+          ]
+        },
+        {
+          "name": "美国地质调查局（ShakeAlert 正式报告）",
+          "volume": "ShakeAlert · USGS Circular 1561",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "USGS 预警流程原图 · 分开检测、发送与当地震动",
+          "reader": "https://pubs.usgs.gov/publication/cir1561",
+          "location": "USGS Circular 1561 印刷第10页图6显示系统检测已经开始的地震，再估计震动并由技术合作方推送。文件第16页另列服务目录入口。该练习使用报告中的页码，已登记动态服务页的原册次仍开放。",
+          "reference": "https://pubs.usgs.gov/circ/1561/cir1561.pdf#page=18",
+          "diagnostic_questions": [
+            "geography.earthquake-early-warning-after-origin-versus-long-term-hazard.r143-usgs-shakealert-cirreport-basic",
             "geography.earthquake-early-warning-after-origin-versus-long-term-hazard.q3"
           ]
         }
@@ -30680,6 +30710,21 @@
           "diagnostic_questions": [
             "geography.gnss-signal-flight-time-pseudorange-and-receiver-clock.q1",
             "geography.gnss-signal-flight-time-pseudorange-and-receiver-clock.q3"
+          ]
+        },
+        {
+          "name": "欧洲空间局（专题原始资料）",
+          "volume": "Navipedia · Code Based Positioning",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "ESA 伪距原节 · 核对独立记录与未知量",
+          "reader": "https://gssc.esa.int/navipedia/index.php/Code_Based_Positioning_%28SPS%29",
+          "location": "ESA TM-23/1 第6.1节印刷第139页与同一组三位作者在 Navipedia 上发表的原节并排核对，均把三维坐标和接收机钟差列为四个未知量。课堂题只比较模拟观测记录的证据质量。",
+          "reference": "https://gssc.esa.int/navipedia/GNSS_Book/ESA_GNSS-Book_TM-23_Vol_I.pdf#page=151",
+          "diagnostic_questions": [
+            "geography.gnss-signal-flight-time-pseudorange-and-receiver-clock.r143-esa-gnss-book-basic",
+            "geography.gnss-signal-flight-time-pseudorange-and-receiver-clock.q4"
           ]
         }
       ]
@@ -47528,6 +47573,42 @@
       "unlocks": "geography.distinguish-seasonal-soil-salt-rise-from-rainfall-leaching",
       "strength": "helpful",
       "reason": "先理解溶剂蒸发会浓缩溶液并可能留下溶质，再解释土表水分散失时的盐分积累。"
+    },
+    {
+      "prerequisite": "geography.map-georeferencing-with-distributed-controls-and-holdout-checks",
+      "unlocks": "geography.gnss-signal-flight-time-pseudorange-and-receiver-clock",
+      "strength": "helpful",
+      "reason": "先知道一组集中或重复的定位控制不能替代独立观测，再阅读伪距记录的来源与空间分布。"
+    },
+    {
+      "prerequisite": "math.three-variable-system-build-three-comparable-constraints",
+      "unlocks": "geography.gnss-signal-flight-time-pseudorange-and-receiver-clock",
+      "strength": "helpful",
+      "reason": "先把未知量与可分别提供约束的观测区分开，再理解接收机钟差为何使未知量比三维坐标多一个。"
+    },
+    {
+      "prerequisite": "geography.global-hazard-belts-earthquake-and-tropical-cyclone-maps",
+      "unlocks": "geography.earthquake-early-warning-after-origin-versus-long-term-hazard",
+      "strength": "helpful",
+      "reason": "先识别危险带地图所描述的多年空间分布，再与单次地震触发的发报时间比较。"
+    },
+    {
+      "prerequisite": "physics.align-time-origin-and-reference-events-before-comparing-two-motion-records",
+      "unlocks": "geography.earthquake-early-warning-after-origin-versus-long-term-hazard",
+      "strength": "helpful",
+      "reason": "先用同一计时基点标记事件，再区分起震、系统检测、信息发送和某地强震动的先后。"
+    },
+    {
+      "prerequisite": "geography.select-coast-type-or-bathymetric-map-by-the-claim",
+      "unlocks": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+      "strength": "helpful",
+      "reason": "先区分水深地形图与其他图层能回答的问题，再决定有哪些目标需要潜器影像补证。"
+    },
+    {
+      "prerequisite": "biology.ecology-community-membership-versus-habitat-factors",
+      "unlocks": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+      "strength": "helpful",
+      "reason": "先区分群落组成与生境条件，才能解释潜器记录了哪些生物而地形图只标出候选观察环境。"
     }
   ],
   "questions": [
@@ -114940,6 +115021,54 @@
       "hint": "案例中不同季节可能天然出现返盐或淋盐。",
       "feedback": "对齐季节和层位可减少观测口径差异。同期对照有助于检查变化是不是该地区普遍的季节过程。",
       "transfer": true
+    },
+    {
+      "id": "geography.gnss-signal-flight-time-pseudorange-and-receiver-clock.r143-esa-gnss-book-basic",
+      "topic": "geography.gnss-signal-flight-time-pseudorange-and-receiver-clock",
+      "type": "choice",
+      "options": [
+        "补充一项来自其他可用卫星的独立观测，并核对记录所用的时刻。",
+        "将重复行改用不同单位，就可以算作另一项观测。",
+        "删去接收机钟差这一列，原表便自动满足原节的观测要求。"
+      ],
+      "correct": 0,
+      "prompt": "ESA 原节列出三项位置分量与一个接收机钟差。课堂模拟表有四行，其中两行是同一颗卫星同一时刻的同一条伪距被重复抄录。现有表还缺什么？",
+      "hint": "先数独立来源，再对照表格行数。",
+      "feedback": "重复抄录同一观测不会提供新约束。原节讨论的四项未知量需要相应的独立观测，还应检查候选观测的几何条件。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.earthquake-early-warning-after-origin-versus-long-term-hazard.r143-usgs-shakealert-cirreport-basic",
+      "topic": "geography.earthquake-early-warning-after-origin-versus-long-term-hazard",
+      "type": "choice",
+      "options": [
+        "推送、估计、起震、传感器收到信号。",
+        "起震、传感器收到信号、估计、推送。",
+        "传感器收到信号、起震、推送、估计。"
+      ],
+      "correct": 1,
+      "prompt": "从 USGS 圆刊图6抄录四张卡片：地震已经开始、传感器收到信号、系统估计震动、合作方推送信息。四张卡片按什么顺序贴在时间轴上？",
+      "hint": "先找能产生传感器信号的事件。",
+      "feedback": "图中预警链从已经开始的地震出发，经历检测、估计和推送。某地何时迎来强震动还须用该地的时间记录。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r143-noaa-ocean-2019-leg2-basic",
+      "topic": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+      "type": "choice",
+      "options": [
+        "影像能确认整幅地形图所覆盖区域的生物组成。",
+        "地形高低可直接识别每一处生物样本。",
+        "地形图用于圈出候选地貌，潜器影像记录有限下潜范围内可见的生物。"
+      ],
+      "correct": 2,
+      "prompt": "NOAA 正式航次报告把地形图上的候选隆起和两次潜器下潜的影像放在同一结果条目。写学习记录时，哪种表述符合这两类证据的范围？",
+      "hint": "对比测绘覆盖范围和潜器到达的观察范围。",
+      "feedback": "两种记录的观察尺度不同。局部潜器影像可补充生境证据，写结论时应保留它的覆盖边界。",
+      "transfer": false,
+      "textbook_only": true
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 人教版七年级上册生物学逐页选练
 
-本册已登记的 70 个知识点均有基础题、迁移题和可核对的印刷页，共使用 55 个不同印刷页。在学习页选择生物、初中、七年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记的 71 个知识点均有基础题、迁移题和可核对的印刷页，共使用 56 个不同印刷页。在学习页选择生物、初中、七年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc)
 
 画洋葱表皮细胞时，观察图上的标注要能在这次视野中找到。比较菜豆和玉米时，先在剖面上辨认胚，再数子叶。概括动物的共同特征时，还要用不同种类和生活阶段的记录检验说法。
 
@@ -63,6 +63,8 @@
 | [第 67 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=76) | 以花粉与种子的作用解释种子植物的陆地繁殖 | 据种子的保护、营养与传播作用解释对陆地环境的适应，花粉的资料由题目补充。 |
 | [第 67 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=76) | 从胚中数子叶，区别子叶与胚乳 | 在菜豆和玉米的剖面图上辨认胚，按胚的结构比较子叶数。 |
 | [第 68 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=77) | 以果实包被关系区分裸子植物和被子植物 | 根据种子外面是否有果皮包被判断裸子植物或被子植物。 |
+| [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/78.jpg) | 从包被的位置辨认红豆杉图中的种子 | 只读图2-12的红豆杉图注，核对红色肉质结构和种子露出的位置。另给原生结构记录用于比较。 |
+| [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/79.jpg) | 分开记录果实外形线索与实际散布 | 只读页侧蒲公英、苍耳和鬼针草的果实外形实例。练习的到达记录来自题给照片卡。 |
 
 ## 动物的类群
 

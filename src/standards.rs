@@ -1303,9 +1303,14 @@ fn check_chinese_page_activities(
                 && entry.reader.as_deref() == Some(book.reader.as_str())
                 && entry.unit.as_deref() == Some(activity.unit.as_str())
                 && entry.band.as_deref() == Some(scope.band)
-                && entry
+                && (entry
                     .grade
                     .is_some_and(|grade| scope.grades.contains(&grade))
+                    || entry.grade_range.is_some_and(|[first, last]| {
+                        first <= last
+                            && scope.grades.contains(&first)
+                            && scope.grades.contains(&last)
+                    }))
                 && topic.subject == "语文"
                 && topic.id == activity.topic
                 && !activity.outcome.trim().is_empty()

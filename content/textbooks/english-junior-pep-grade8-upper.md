@@ -309,7 +309,7 @@ mm 的语气词和计量缩写在书中各有独立条目，练习也分别出�
 
 ## 补齐既有目标的教材原页
 
-下表逐项列出纸面选练的来源。目前该册已有同页题组的知识点为 108/112。
+下表记录此前核验的一项纸面选练来源。
 
 | 印刷页 | 学习任务 | 教材依据 |
 | --- | --- | --- |
@@ -321,6 +321,22 @@ mm 的语气词和计量缩写在书中各有独立条目，练习也分别出�
 
 教材筛选可从「Unit 6 · Reading Plus · 准备与行动的寓言」进入，也可独选「Unit 6 · Reading Plus · 准备与行动的寓言 · 第89页 · 改写结尾时保留人物目标与已知条件」。原栏目已有知识点和题号、默认练习题池、词表及附录保持原样。
 
-本次使用既有知识点 `english.story-ending-keep-established-character-goal-and-object`，两道既有选择题全文复用。本册严格原页配对由 108/112 变为 108/112；这是已有词表覆盖之外的正文续写活动，未关闭旧册次缺口；家务轮值、按份数缩放食谱、学习证据反思及新旧技术比较四项仍保留。
+本次使用既有知识点 `english.story-ending-keep-established-character-goal-and-object`，两道既有选择题全文复用。这项正文续写加入了同一知识点的教材练习入口。
 
 [打开原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/98.jpg) · [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5700edda-c4c1-11ea-29c4-8fe2c1ca7beb&catalogType=tchMaterial&subCatalog=dzjc)
+
+## Unit 6–7 原页选练补充
+
+本册现登记 118 个知识点，118 个有本版原页基础题与迁移题。选练按八年级上册的栏目进入。
+
+| 印刷页 | 栏目 | 学习任务 |
+| --- | --- | --- |
+| [第 52 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/61.jpg) | Unit 6 · Section A 1b–1d · 按说话人配对职业和准备行动 | 按说话人核对职业愿望与明确提出的准备行动 |
+| [第 54 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/63.jpg) | Unit 6 · Section A 2b–2c · 分开他人期待和本人未定的选择 | 从英语对话区分家人期待与本人还未确定的职业选择 |
+| [第 57 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/66.jpg) | Unit 6 · Section B 1c · 给同主题文章的各段匹配主要写作作用 | 给同一主题下的英文段落辨认定义、举例、解释和建议 |
+| [第 60 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/69.jpg) | Unit 6 · Project 4a–4c · 让计划行动回应材料中找到的原因 | 让英文校园计划中的解决行动回应查到的原因 |
+| [第 67 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/76.jpg) | Unit 7 · Section B 1d · 用访谈依据限制未来判断的范围 | 从英语未来访谈推断观点时保留原话范围 |
+| [第 70 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/79.jpg) | Unit 7 · Project 4b–4d · 从图像细节核对能否读出预测 | 比较未来图景的细节是否足以让同伴读出预测 |
+
+第52页可听 [人教社1c原声](https://www.pep.com.cn/yyszptzy/8s02Unit6SectionA1c.mp3)，也可读 [第98页原稿](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/107.jpg) 与 [第99页原稿](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/108.jpg)。
+第54页可听 [人教社2a原声](https://www.pep.com.cn/yyszptzy/8s05Unit6SectionA2a.mp3) 或读 [第99页对话](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/108.jpg)。

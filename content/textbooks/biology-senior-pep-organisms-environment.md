@@ -1,6 +1,6 @@
 # 人教版《生物与环境》逐页选练
 
-选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 86 个知识点都有本册基础题与迁移题，合计 94 组、187 道不同的题，分布在 65 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
+选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 88 个知识点都有本册基础题与迁移题，合计 96 组、191 道不同的题，分布在 65 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 34 页分辨动物借活动时段调温与通过排泄节水的两条途径。第 107 页把矿区幼苗成活记录与下游水质监测分别用于判断复绿和隔离效果。
 
@@ -16,6 +16,7 @@
 | [第 4 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=13) | 用繁殖系统与年龄范围解释性别比的意义 | 联系繁殖年龄和配偶关系说明性别比例的含义。 |
 | [第 5 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=14) | 用随机样方、边界规则和分层权重减少密度偏差 | 从样方调查读取抽样位置与计数边界。 |
 | [第 6 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=15) | 用调查努力和检出机会解释记录数变化 | 由直接观察和间接记录的差异解释检出概率。 |
+| [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/15.jpg) | 用同一总体分母合并人口年龄图的两侧条形 | 只读拓展应用第2题两幅年龄结构图及横轴说明。例题百分数和人口总数均为虚拟资料。 |
 | [第 9 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=18) | 用S形曲线区分种群数量、净增长量和人均增长 | 区分S形增长中的现有数量和单位时间增加量。 |
 | [第 9 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=18) | 用相邻倍数检验种群的短期指数增长 | 第 1 章第 2 节 · 按相邻年份的数量检验增长倍数 |
 | [第 10 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=19) | 用资源变化与数量滞后解释容量不是历史最高数 | 用资源和空间条件解释环境容纳量变化。 |
@@ -36,6 +37,7 @@
 | [第 24 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=33) | 按双方收益和独立生活记录区分两类互利关系 | 教材比较两类互利关系。先分别找双方受益的记录，再查两者能否独立生活。共同出现的频率只能回答相伴情况。 |
 | [第 25 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=34) | 对读单独和共存地区的鸟类觅食范围 | 对读一种鸟单独出现和两种鸟共存时的觅食地点。题给区域若有不同的林型，还需在可利用生境相近时再比较。 |
 | [第 26 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=35) | 用剖面图与平面样点区分群落的空间层次 | 第 2 章第 1 节 · 在剖面与平面资料中读群落结构 |
+| [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/35.jpg) | 统计森林鸟类层次记录时区分常用层与重叠 | 只读正文的森林鸟类可同时利用几个层次并有经常活动层的例子。题内名单和出现次数为模拟记录。 |
 | [第 27 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=36) | 用分布与耐受对照推断潜在范围和现实范围 | 以生态位为背景，对读题给耐受与实际分布。 |
 | [第 27 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=36) | 用资源、时段和生境证据描述物种生态位 | 按空间、资源和活动时段描述生态位。 |
 | [第 27 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=36) | 用同季跨年的记录区分群落季节变化与演替 | 候鸟在某季反复出现可作为季节变化的证据。要判断群落持续替代，需用相同季节、跨多个年份的记录。 |

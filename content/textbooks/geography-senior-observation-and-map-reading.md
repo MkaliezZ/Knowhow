@@ -161,3 +161,11 @@
 | 册次 | 选练活动 | 原页 |
 | --- | --- | --- |
 | Ocean acidification 教育资源 | NOAA 原图 · 碳酸根与形成贝壳的条件 | [印刷第48页，PDF 第49页](https://repository.library.noaa.gov/view/noaa/70998/noaa_70998_DS1.pdf#page=49) |
+
+## 定位、预警与海底调查原页
+
+| 册次 | 选练活动 | 原页 |
+| --- | --- | --- |
+| Navipedia · Code Based Positioning | ESA 伪距原节 · 核对独立记录与未知量 | [印刷第 139 页，PDF 第 151 页](https://gssc.esa.int/navipedia/GNSS_Book/ESA_GNSS-Book_TM-23_Vol_I.pdf#page=151) |
+| ShakeAlert · USGS Circular 1561 | USGS 预警流程原图 · 分开检测、发送与当地震动 | [印刷第 10 页，PDF 第 18 页](https://pubs.usgs.gov/circ/1561/cir1561.pdf#page=18) |
+| Windows to the Deep 2019 · EX1903 第二航段报告 | NOAA 航次原页 · 从地形候选区到有限样区观察 | [印刷第 35 页，PDF 第 35 页](https://repository.library.noaa.gov/view/noaa/22906/noaa_22906_DS1.pdf#page=35) |
