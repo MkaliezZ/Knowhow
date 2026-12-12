@@ -141548,6 +141548,21 @@
             "english.large-number-scale-in-english-records.jijiao7-upper-grammar-cardinal-year-basic",
             "english.large-number-scale-in-english-records.jijiao7-upper-grammar-cardinal-year-transfer"
           ]
+        },
+        {
+          "name": "Knowhow 义教英语课标补充",
+          "volume": "七至九年级",
+          "band": "初中",
+          "unit": "英语数量与数据",
+          "chapter": "英语数量与数据 · 七年级下册第11页 · 把百万、千和个位段对齐",
+          "location": "译林版初中英语（新教材）七年级下册印刷第11页，国家平台第12图。基数词页给出千、万及百万数量的分组和读法，可以用同一数重建各段。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/12.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e87a217b-7e40-4ac1-9531-e6e6fb6cddf3&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.large-number-scale-in-english-records.r124-original-page-basic",
+            "english.large-number-scale-in-english-records.yilin7-cardinal-transfer"
+          ],
+          "grade": 7
         }
       ]
     },
@@ -141847,6 +141862,21 @@
             "english.written-ordinal-rank-and-sequence.jijiao7-upper-grammar-ordinal-rank-basic",
             "english.written-ordinal-rank-and-sequence.jijiao7-upper-grammar-ordinal-rank-transfer"
           ]
+        },
+        {
+          "name": "Knowhow 义教英语课标补充",
+          "volume": "七至九年级",
+          "band": "初中",
+          "unit": "英语数量与数据",
+          "chapter": "英语数量与数据 · 七年级下册第12页 · 把书面序数和先后对上",
+          "location": "译林版初中英语（新教材）七年级下册印刷第12页，国家平台第13图。原页把 twenty-second、日期、年级和先后排序分别用作序数例子。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/13.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e87a217b-7e40-4ac1-9531-e6e6fb6cddf3&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.written-ordinal-rank-and-sequence.r124-original-page-basic",
+            "english.written-ordinal-rank-and-sequence.yilin7-ordinal-transfer"
+          ],
+          "grade": 7
         }
       ]
     },
@@ -149237,6 +149267,21 @@
             "english.definite-article-shared-reference-in-context.appendix3-another-basic",
             "english.definite-article-shared-reference-in-context.appendix3-another-transfer"
           ]
+        },
+        {
+          "name": "Knowhow 义教英语课标补充",
+          "volume": "七至九年级",
+          "band": "初中",
+          "unit": "英语语法校对",
+          "chapter": "英语语法校对 · 七年级下册第35页 · 同一座花园的两次提及",
+          "location": "译林版初中英语（新教材）七年级下册印刷第35页，国家平台第36图。规则框把第一次提到和第二次指回已明确的对象分开，原文以某个广场及该广场演示。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/36.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e87a217b-7e40-4ac1-9531-e6e6fb6cddf3&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.definite-article-shared-reference-in-context.r124-original-page-basic",
+            "english.definite-article-shared-reference-in-context.yilin7-article-transfer"
+          ],
+          "grade": 7
         }
       ]
     },
@@ -517258,6 +517303,54 @@
       "correct": 1,
       "hint": "Use the date and time of your friend’s party, not the date of your own birthday.",
       "feedback": "The invitation is for 20 May at five. This reply accepts it and keeps both details unchanged."
+    },
+    {
+      "id": "english.definite-article-shared-reference-in-context.r124-original-page-basic",
+      "topic": "english.definite-article-shared-reference-in-context",
+      "prompt": "从第35页区分首次介绍和指回原对象。先说学校旁有一座花园，下一句说那座花园有三张长椅。“There is ___ garden next to the school. ___ garden has three benches.”",
+      "hint": "第二句里的地点已经在第一句介绍过。",
+      "feedback": "garden 的开头是辅音，第一次用 a；第二次用 the 指回同一座花园。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "options": [
+        "a; The",
+        "the; A",
+        "an; The"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.large-number-scale-in-english-records.r124-original-page-basic",
+      "topic": "english.large-number-scale-in-english-records",
+      "prompt": "第11页用分组读大数。对 6,425,000 来说，哪种分组说明正确？",
+      "hint": "从右往左每三位为一组，最右组是 000。",
+      "feedback": "6 在 million 组，425 在 thousand 组，最右组为零。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "options": [
+        "million 组是 6，thousand 组是 000，个位组是 425",
+        "million 组是 425，thousand 组是 6，个位组是 000",
+        "million 组是 6，thousand 组是 425，个位组是 000"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r124-original-page-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "prompt": "第12页把 22nd 写作 twenty-second。任务卡写的是第21、22和23轮，哪个缩写应填在中间？",
+      "hint": "twenty-second 的最后一个词是 second。",
+      "feedback": "22nd 位于 21st 与 23rd 之间，表示第二十二轮。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "options": [
+        "22nd",
+        "22th",
+        "22st"
+      ],
+      "correct": 0
     }
   ]
 }

@@ -21518,6 +21518,21 @@
             "chemistry.read-oscillating-reaction-time-series-with-period-amplitude-and-instrument-resolution.q1",
             "chemistry.read-oscillating-reaction-time-series-with-period-amplitude-and-instrument-resolution.q3"
           ]
+        },
+        {
+          "name": "科学研究论文（选修拓展）",
+          "volume": "Design of non-autonomous pH oscillators and the existence of chemical beat phenomenon in a neutralization reaction",
+          "band": "高中",
+          "grade": 12,
+          "unit": "周期和振幅",
+          "chapter": "实验结果 · 第4页 · 由相邻峰读周期并比较起伏大小",
+          "location": "印刷第 4 页（PDF 文件第 4 页） · 由相邻峰读周期并比较起伏大小。",
+          "reference": "https://www.nature.com/articles/s41598-021-90301-8.pdf#page=4",
+          "reader": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8155044/",
+          "diagnostic_questions": [
+            "chemistry.read-oscillating-reaction-time-series-with-period-amplitude-and-instrument-resolution.q1",
+            "chemistry.read-oscillating-reaction-time-series-with-period-amplitude-and-instrument-resolution.q4"
+          ]
         }
       ]
     },
@@ -23790,6 +23805,21 @@
           "diagnostic_questions": [
             "chemistry.reason-about-thermal-scale-up-with-different-growth-of-transfer-area-and-material-volume.q1",
             "chemistry.reason-about-thermal-scale-up-with-different-growth-of-transfer-area-and-material-volume.q3"
+          ]
+        },
+        {
+          "name": "Wiley 工程手册（选修拓展）",
+          "volume": "Pharmaceutical Manufacturing Handbook: Production and Processes",
+          "band": "高中",
+          "grade": 12,
+          "unit": "几何相似放大",
+          "chapter": "实验容器与量热 · 第147页 · 比较相似模型的面积、体积及其比值",
+          "location": "印刷第 147 页（PDF 文件第 163 页） · 比较相似模型的面积、体积及其比值。",
+          "reference": "https://www.uv.mx/personal/izcamacho/files/2012/02/Pharmaceutical-Manufacturing-Handbook-Production-and-Processes-Wiley-2008.pdf#page=163",
+          "reader": "https://onlinelibrary.wiley.com/doi/book/10.1002/9780470259818",
+          "diagnostic_questions": [
+            "chemistry.reason-about-thermal-scale-up-with-different-growth-of-transfer-area-and-material-volume.q1",
+            "chemistry.reason-about-thermal-scale-up-with-different-growth-of-transfer-area-and-material-volume.r124-similar-model-area-volume-ratio"
           ]
         }
       ]
@@ -32542,6 +32572,24 @@
       "unlocks": "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration",
       "strength": "helpful",
       "reason": "先会把输出功率上限和可用电量分开，再在题设的持续供电任务中分别比较所需功率与能量。"
+    },
+    {
+      "prerequisite": "physics.separate-amplitude-and-period-when-reading-two-calibrated-sound-waveforms",
+      "unlocks": "chemistry.read-oscillating-reaction-time-series-with-period-amplitude-and-instrument-resolution",
+      "strength": "helpful",
+      "reason": "在有横纵坐标的声波图上分别读取周期与振幅，再把同一读图方法用于判断 pH 时间记录的峰间隔和起伏。"
+    },
+    {
+      "prerequisite": "chemistry.read-instantaneous-reaction-rate-from-a-concentration-tangent-and-separate-it-from-a-secant",
+      "unlocks": "chemistry.read-oscillating-reaction-time-series-with-period-amplitude-and-instrument-resolution",
+      "strength": "helpful",
+      "reason": "先在浓度时间曲线上区分横向时间差、纵向读数差和斜率，再从 pH 时间序列分别找峰间隔和峰谷差。"
+    },
+    {
+      "prerequisite": "math.space-derive-sphere-area-and-volume-outputs-from-radius-and-diameter",
+      "unlocks": "chemistry.reason-about-thermal-scale-up-with-different-growth-of-transfer-area-and-material-volume",
+      "strength": "helpful",
+      "reason": "先由球的面积和体积公式看出半径的二次方与三次方，再把两种尺度关系用于比较相似模型的面积体积比。"
     }
   ],
   "questions": [
@@ -62843,6 +62891,22 @@
       "topic": "chemistry.separate-crack-closure-from-recovered-load-bearing-in-a-self-healing-material-study",
       "textbook_only": true,
       "hint": "先找原文所说的性能，再比较“最高”与“每个样品”的含义。"
+    },
+    {
+      "id": "chemistry.reason-about-thermal-scale-up-with-different-growth-of-transfer-area-and-material-volume.r124-similar-model-area-volume-ratio",
+      "topic": "chemistry.reason-about-thermal-scale-up-with-different-growth-of-transfer-area-and-material-volume",
+      "prompt": "两个纸面模型的形状完全相似。模型乙的每条对应长度都是模型甲的 3 倍。模型乙的表面积与体积之比 A/V 是模型甲的多少倍？",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "3 倍",
+        "1 倍",
+        "1/3 倍"
+      ],
+      "correct": 2,
+      "hint": "先分别求面积和体积的倍率，再比较两个倍率。",
+      "feedback": "面积和体积分别按 3² 与 3³ 放大，A/V 的倍率为 9/27，即 1/3。",
+      "textbook_only": true
     }
   ]
 }

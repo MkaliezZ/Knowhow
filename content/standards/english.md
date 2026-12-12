@@ -1170,11 +1170,11 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 
 四下第 3、12、26、29、57 页可按工作地点与职业问答、才能介绍、正在进行的动作和展台物品选练。五下第 23、59 页分别据活动记录报告志愿经历、选图讲述问题的经过。七页各配两道原创题，教材链接精确到同版整册 PDF 的文件页。 [四年级下册](../textbooks/english-primary-fltrp-grade4-lower.md) · [五年级下册](../textbooks/english-primary-fltrp-grade5-lower.md)
 
-基础类与实用类校本选练补入9个课标原页入口，18道题均沿用原题，定义听辨沿用两段已发布录音。基础类另有2个知识点采用 BBC Learning English 有明确页码的外部教学讲义，复用4道原题；另有5个校本选练分别采用国内英语学生用书原页，基础类现有14/17个、实用类2/9个知识点具备同页题组；高一至高三可选，原建议年级、旧单元和默认题池保留。[基础类与实用类原页选练](../textbooks/english-senior-school-elective-foundation-and-practical-standard-practice.md)
+基础类与实用类校本选练补入9个课标原页入口，18道题均沿用原题，定义听辨沿用两段已发布录音。基础类另有2个知识点采用 BBC Learning English 有明确页码的外部教学讲义，复用4道原题；另有5个校本选练分别采用国内英语学生用书原页，基础类现有16/17个、实用类4/9个知识点具备同页题组；高一至高三可选，原建议年级、旧单元和默认题池保留。[基础类与实用类原页选练](../textbooks/english-senior-school-elective-foundation-and-practical-standard-practice.md)
 
 ## 高中英语校本拓展选读与六年级寓言
 
-高中在“Knowhow 高中英语校本选修”的“拓展类”选练。三项采用高一必修三，一项采用高二选择性必修三，本类别还有10个已登记知识点待配。
+高中在“Knowhow 高中英语校本选修”的“拓展类”选练。三项采用高一必修三，一项采用高二选择性必修三，本类别还有8个已登记知识点待配。
 
 - 裁缝店里的称呼、表情和态度。店员表面称呼亨利为绅士，舞台提示却写他压着怒气；店主看见钞票后的言行可与前文相对照。 [印刷第56页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/63.jpg)
 - 用舞台提示标出一句话的演法。写新场景的活动要求把人物感受变化写入台词和舞台提示，提示具体说明演员做什么或怎么说；复核提示的清晰性和用途。 [印刷第57页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/64.jpg)
@@ -1184,3 +1184,24 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 印度 NCERT 六年级英语补充教材使用《Poorvi》2026–27重印本的第一单元原页。
 
 - 狐狸的称赞、乌鸦的动作与结果。第3、4节诗写乌鸦因自负开口、嘴里的食物落下，狐狸点出奉承和骄傲。紧接着的逐节问题让学生核对开口的原因、失去的东西和结尾的领悟。 [印刷第14页](https://ncert.nic.in/textbook/pdf/fepr101.pdf#page=14)
+
+## 义教课标补充与高中校本原页选练
+
+义教在“Knowhow 义教英语课标补充”选择学段；高中在“Knowhow 高中英语校本选修”选择基础类、实用类或拓展类。表内页码采用学生用书印刷页。
+
+| 年级与选练册次 | 学生用书原页 | 练习任务 |
+| --- | --- | --- |
+| 6年级 · 五至六年级 | [译林版小学英语（三年级起点，2014年第二版）六年级下册第59页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b63b996-3f8c-439a-bb0c-3f127c9507af.t/zh-CN/1772437816996/transcode/image/62.jpg) | 给国家、城市和描述词分类 |
+| 7年级 · 七至九年级 | [译林版初中英语（新教材）七年级下册第11页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/12.jpg) | 把百万、千和个位段对齐 |
+| 7年级 · 七至九年级 | [译林版初中英语（新教材）七年级下册第12页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/13.jpg) | 把书面序数和先后对上 |
+| 7年级 · 七至九年级 | [译林版初中英语（新教材）七年级下册第35页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/36.jpg) | 同一座花园的两次提及 |
+| 8年级 · 七至九年级 | [译林版初中英语（新教材）八年级上册第84页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/85.jpg) | 在 play 句型里找宾语 |
+| 8年级 · 七至九年级 | [译林版初中英语（新教材）八年级下册第56页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/57.jpg) | 用过去形式说临时的义务 |
+| 9年级 · 七至九年级 | [人教版初中英语（新教材）九年级上册第69页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/78.jpg) | 区分技能短语和感受状态 |
+| 9年级 · 七至九年级 | [人教版初中英语（新教材）九年级上册第127页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/136.jpg) | 在过去分词一栏核对 burn |
+| 10年级 · 基础类 | [人教版高中英语（2019年版）必修第一册第6页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/13.jpg) | 用 quiet 判断宾语补足语 |
+| 10年级 · 基础类 | [人教版高中英语（2019年版）必修第一册第18页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/25.jpg) | 给时间受限的同学写一条可实行建议 |
+| 10年级 · 拓展类 | [人教版高中英语（2019年版）必修第一册第54页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/61.jpg) | 在摘要里保留暂时统计的范围 |
+| 10年级 · 实用类 | [人教版高中英语（2019年版）必修第二册第32页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/39.jpg) | 报读书活动只提供所需资料 |
+| 11年级 · 拓展类 | [人教版高中英语（2019年版）选择性必修第二册第20页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/27.jpg) | 用同一问题的证据回应费用质疑 |
+| 12年级 · 实用类 | [人教版高中英语（2019年版）选择性必修第四册第57页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/64.jpg) | 用对口经历回应岗位要求 |

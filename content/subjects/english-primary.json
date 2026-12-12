@@ -135226,6 +135226,21 @@
             "english.place-names-and-demonyms-by-role.yilin6-lower-word-u7-taipei-basic",
             "english.place-names-and-demonyms-by-role.yilin6-lower-word-u7-taipei-transfer"
           ]
+        },
+        {
+          "name": "Knowhow 义教英语课标补充",
+          "volume": "五至六年级",
+          "band": "小学",
+          "unit": "英文地名和称谓",
+          "chapter": "英文地名和称谓 · 六年级下册第59页 · 给国家、城市和描述词分类",
+          "location": "译林版小学英语（三年级起点，2014年第二版）六年级下册印刷第59页，国家平台第62图。同一原段区分国家 Australia、城市 Sydney 和 Australian 修饰 football 的用法。练习可比较地名和描述词的句中位置。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b63b996-3f8c-439a-bb0c-3f127c9507af.t/zh-CN/1772437816996/transcode/image/62.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2b63b996-3f8c-439a-bb0c-3f127c9507af&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.place-names-and-demonyms-by-role.r124-original-page-basic",
+            "english.place-names-and-demonyms-by-role.yilin6-lower-u6-nr-transfer"
+          ],
+          "grade": 6
         }
       ]
     },
@@ -486018,6 +486033,22 @@
       ],
       "correct": 2,
       "textbook_only": true
+    },
+    {
+      "id": "english.place-names-and-demonyms-by-role.r124-original-page-basic",
+      "topic": "english.place-names-and-demonyms-by-role",
+      "prompt": "第59页把 Australia、Sydney 和 Australian football 放在同一课。下列哪项给三个词分对了类？",
+      "hint": "看哪个词直接修饰 football，另两个分别是哪一级地点。",
+      "feedback": "Australia 是国家名，Sydney 是城市名，Australian 在此修饰 football。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "options": [
+        "Australia 是城市，Sydney 是国家，Australian 修饰项目",
+        "Australia 是国家，Sydney 是城市，Australian 修饰项目",
+        "Australia 修饰项目，Sydney 是国家，Australian 是城市"
+      ],
+      "correct": 1
     }
   ]
 }

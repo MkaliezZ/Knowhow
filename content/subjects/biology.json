@@ -28281,6 +28281,21 @@
             "biology.elective-trace-food-lots-through-mixing-and-splitting.elective-10-basic",
             "biology.elective-trace-food-lots-through-mixing-and-splitting.page-reading-transfer"
           ]
+        },
+        {
+          "name": "联合国粮食及农业组织（高中选修专题资料）",
+          "volume": "食品可追溯性与召回",
+          "grade": 12,
+          "unit": "食品安全与检疫",
+          "chapter": "食品可追溯性指南 · 第9页 · 批号与分装去向",
+          "location": "印刷第 9 页（PDF 第 20 页）。原页要求重组或分装的食品重新编号，把新的产品编号与原始投入相连，而且保留批号和进出货单据。",
+          "reference": "https://www.fao.org/4/i7665en/i7665en.pdf#page=20",
+          "band": "高中",
+          "reader": "https://www.fao.org/food-safety/food-control-systems/traceability---recalls/en",
+          "diagnostic_questions": [
+            "biology.elective-trace-food-lots-through-mixing-and-splitting.elective-10-basic",
+            "biology.elective-trace-food-lots-through-mixing-and-splitting.elective-10-transfer"
+          ]
         }
       ]
     },
@@ -38105,6 +38120,12 @@
       "prerequisite": "math.compare-unit-rate-choice-by-division",
       "unlocks": "biology.ecology-constructed-wetland-inflow-residence-and-outflow-evidence",
       "reason": "先在面积不同的花坛中区分总粒数和每平方米粒数，再辨认湿地表格中的每公顷年去除量与全湿地年去除量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.crossborder-waste-transfer-risk-traceability-and-destination",
+      "unlocks": "biology.elective-trace-food-lots-through-mixing-and-splitting",
+      "reason": "先核对货物流向中的签收地点和实际接收记录，再用产品批号把每处分装品与它所用的原料批次逐一对应。",
       "strength": "helpful"
     }
   ],

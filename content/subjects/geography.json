@@ -27462,6 +27462,21 @@
             "geography.potential-to-capability-with-chain-bottlenecks-and-substitution.q1",
             "geography.potential-to-capability-with-chain-bottlenecks-and-substitution.q5"
           ]
+        },
+        {
+          "name": "eCampusOntario 开放教材（选修拓展大学教材）",
+          "volume": "Fundamentals of Operations Management",
+          "grade": 12,
+          "unit": "选修7 政治地理",
+          "chapter": "第4章 产能规划 · 4.9 · 第117页 · 产能改变后重找瓶颈",
+          "location": "印刷第 117 页（PDF 第 133 页）。原页按相同的480分钟班次换算串行三段各自的处理上限，分别得到160、48和96件。末段虽能处理96件，因前一环节最多送来48件，整线也只能交付48件。",
+          "reference": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2312/2/Fundamentals-of-Operations-Management-1724770083.pdf#page=133",
+          "band": "高中",
+          "reader": "https://ecampusontario.pressbooks.pub/fundamentalsopsmgmt/chapter/4-9-the-bottleneck-phenomenon-and-its-impact-on-process-capacity/",
+          "diagnostic_questions": [
+            "geography.potential-to-capability-with-chain-bottlenecks-and-substitution.q1",
+            "geography.potential-to-capability-with-chain-bottlenecks-and-substitution.q5"
+          ]
         }
       ]
     },
@@ -27717,6 +27732,21 @@
             "geography.capability-improvement-prioritize-link-investment-and-outcomes.q4"
           ],
           "reader": "https://www.undp.org/publications/measuring-capacity"
+        },
+        {
+          "name": "eCampusOntario 开放教材（选修拓展大学教材）",
+          "volume": "Fundamentals of Operations Management",
+          "grade": 12,
+          "unit": "选修7 政治地理",
+          "chapter": "第4章 产能规划 · 4.9 · 第117页 · 预算有限时比较可交付量",
+          "location": "印刷第 117 页（PDF 第 133 页）。原页用160、48和96件的同一班次说明整线只能交付48件，并明确指出向非瓶颈环节投入资源可能不增加全线能力。",
+          "reference": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2312/2/Fundamentals-of-Operations-Management-1724770083.pdf#page=133",
+          "band": "高中",
+          "reader": "https://ecampusontario.pressbooks.pub/fundamentalsopsmgmt/chapter/4-9-the-bottleneck-phenomenon-and-its-impact-on-process-capacity/",
+          "diagnostic_questions": [
+            "geography.capability-improvement-prioritize-link-investment-and-outcomes.bom-p117-basic",
+            "geography.capability-improvement-prioritize-link-investment-and-outcomes.q3"
+          ]
         }
       ]
     },
@@ -45958,6 +45988,18 @@
       "prerequisite": "geography.field-station-id-map-position-photo-and-field-book-link",
       "unlocks": "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers",
       "reason": "从站号、地图位置和镜头朝向找回同一视图，才能比较两组草图中的远近与坡面宽窄，并说明视点造成的差异。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.urban-congestion-bottleneck-and-modal-interventions",
+      "unlocks": "geography.capability-improvement-prioritize-link-investment-and-outcomes",
+      "reason": "先按同一时段定位路网中持续排队的窄口，再比较提高不同串联环节后，哪项投资能增加整个系统的交付量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "history.textile-process-capacity-matching-and-factory-output",
+      "unlocks": "geography.potential-to-capability-with-chain-bottlenecks-and-substitution",
+      "reason": "先看工业革命时纺纱提速为何未必增加成布产量，再用相同时间单位的产能表判断扩建后供应链的限制环节。",
       "strength": "helpful"
     }
   ],

@@ -68,3 +68,7 @@ OECD 与欧盟委员会联合研究中心的方法手册用于比较指标。开
 | PPPs for policy making：Uses and limitations of PPPs | [印刷4／PDF15](https://documents1.worldbank.org/curated/en/779381623349931051/pdf/Purchasing-Power-Parities-for-Policy-Making-A-Visual-Guide-to-Using-Data-from-the-International-Comparison-Program.pdf#page=15)；[旧栏目](https://www.worldbank.org/en/brief/2021/05/18/vc-uses) | 依据价格口径与使用限制审读跨国比较。 |
 
 第一项用2019年原始决定，不作当前法规查询或企业处置建议；原公报L163/68的拒收与预处理剔除规则用于题给同批次示例，不能推成所有非目标材料均须剔除。第二项为世界银行2021年同一指南的网页章节与纸本：印4／PDF15含框1续项和价格口径正文，不能用仅含框首页的印3替代。本次保留此前印3旧入口，另接入准确续页；这不是两个同页别名重复计活动。课堂题只评指标与论证范围，不能替代现实综合实力评估。两点已有适当同科及跨科先修，本次不重复添边。
+
+## eCampusOntario 开放教材第4章的串联产能练习
+
+原页把各工序换算到同一个班次，用最小产能确定交付上限。练习分别要求在加工提速后重找瓶颈，以及在预算只够改一个环节时比较整线交付量。题设中的供应链和预算是课堂情境。 [印刷第117页，PDF第133页](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2312/2/Fundamentals-of-Operations-Management-1724770083.pdf#page=133)

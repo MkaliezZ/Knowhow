@@ -44806,6 +44806,21 @@
             "english.irregular-verb-variants-by-inflection-slot.pep-required-two-focus-basic",
             "english.irregular-verb-variants-by-inflection-slot.z-appendix3-smell"
           ]
+        },
+        {
+          "name": "Knowhow 义教英语课标补充",
+          "volume": "七至九年级",
+          "band": "初中",
+          "unit": "英语动词词形核对",
+          "chapter": "英语动词词形核对 · 九年级上册第127页 · 在过去分词一栏核对 burn",
+          "location": "人教版初中英语（新教材）九年级上册印刷第127页，国家平台第136图。不规则动词三列表列词根、过去式及过去分词，burn 和 dream 的不同拼写并列在同一栏。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/136.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&contentType=assets_document&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.irregular-verb-variants-by-inflection-slot.r124-original-page-basic",
+            "english.irregular-verb-variants-by-inflection-slot.z-appendix3-dream"
+          ],
+          "grade": 9
         }
       ]
     },
@@ -45353,6 +45368,21 @@
             "english.nonfinite-ing-ed-recognize-role-in-context.pep9-upper-read-ing-and-ed-music-descriptions-in-context-basic",
             "english.nonfinite-ing-ed-recognize-role-in-context.pep9-upper-read-ing-and-ed-music-descriptions-in-context-transfer"
           ]
+        },
+        {
+          "name": "Knowhow 义教英语课标补充",
+          "volume": "七至九年级",
+          "band": "初中",
+          "unit": "英语语法校对",
+          "chapter": "英语语法校对 · 九年级上册第69页 · 区分技能短语和感受状态",
+          "location": "人教版初中英语（新教材）九年级上册印刷第69页，国家平台第78图。音乐故事中 playing the guitar 在 good at 后说技能，stressed 在 am 后描写状态。可用句法环境说明两种结尾的工作。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/78.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&contentType=assets_document&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.nonfinite-ing-ed-recognize-role-in-context.r124-original-page-basic",
+            "english.nonfinite-ing-ed-recognize-role-in-context.pep9-upper-read-ing-and-ed-music-descriptions-in-context-transfer"
+          ],
+          "grade": 9
         }
       ]
     },
@@ -105837,6 +105867,38 @@
       "hint": "同一事件的时间冲突需要能定位日期与场次的材料，熟悉程度不能决定真伪。",
       "feedback": "先保留前后午饭的冲突，再查看本场次的节目安排及实际记录。摘要不提此事不能替代核查。",
       "correct": 0
+    },
+    {
+      "id": "english.irregular-verb-variants-by-inflection-slot.r124-original-page-basic",
+      "topic": "english.irregular-verb-variants-by-inflection-slot",
+      "prompt": "按第127页的动词三列表，给 “The toast has ___.” 填过去分词。哪项列出的两种写法都能用？",
+      "hint": "have 或 has 后面要看过去分词一栏。",
+      "feedback": "burnt 和 burned 在表中都列为 burn 的过去分词。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "options": [
+        "burn / burning",
+        "burnt / burned",
+        "burn / burned"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.nonfinite-ing-ed-recognize-role-in-context.r124-original-page-basic",
+      "topic": "english.nonfinite-ing-ed-recognize-role-in-context",
+      "prompt": "第69页的音乐故事用 good at playing the guitar 和 am stressed。两个带后缀的词各做什么？",
+      "hint": "比较 at 后和 am 后的上下文。",
+      "feedback": "at 后的 playing 短语表示一项技能；am 后的 stressed 说明人的感受。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "options": [
+        "两处都说明动作正在进行",
+        "playing 短语说明擅长的事，stressed 描写当时状态",
+        "playing 是过去式，stressed 说明演奏了什么"
+      ],
+      "correct": 1
     }
   ]
 }

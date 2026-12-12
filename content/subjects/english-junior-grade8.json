@@ -110301,6 +110301,21 @@
             "english.modal-verb-past-correspondence-and-no-participle.lujiao54-g9-verb-will-basic",
             "english.modal-verb-past-correspondence-and-no-participle.lujiao54-g9-verb-will-transfer"
           ]
+        },
+        {
+          "name": "Knowhow 义教英语课标补充",
+          "volume": "七至九年级",
+          "band": "初中",
+          "unit": "英语动词词形核对",
+          "chapter": "英语动词词形核对 · 八年级下册第56页 · 用过去形式说临时的义务",
+          "location": "译林版初中英语（新教材）八年级下册印刷第56页，国家平台第57图。课内规则与例文同时列 must、have to、had to 以及 didn’t have to。可判断历史叙事中的义务和否定语气。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/57.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b33b5100-d1f9-427e-a9d6-03336612895a&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.modal-verb-past-correspondence-and-no-participle.r124-original-page-basic",
+            "english.modal-verb-past-correspondence-and-no-participle.yilin8-must-have-transfer"
+          ],
+          "grade": 8
         }
       ]
     },
@@ -111414,6 +111429,21 @@
             "english.simple-sentence-core-and-verb-complements.pep8-upper-reference-grammar-39-basic",
             "english.simple-sentence-core-and-verb-complements.pep8-upper-reference-grammar-39-transfer"
           ]
+        },
+        {
+          "name": "Knowhow 义教英语课标补充",
+          "volume": "七至九年级",
+          "band": "初中",
+          "unit": "英语语法校对",
+          "chapter": "英语语法校对 · 八年级上册第84页 · 在 play 句型里找宾语",
+          "location": "译林版初中英语（新教材）八年级上册印刷第84页，国家平台第85图。句型页分别列 SV、SVO 和 S+V+P，另有 play 作及物/不及物动词的成对例子。可按谓语判断需要的成分。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/85.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec138881-112c-779f-2fdf-c744667107d3&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.simple-sentence-core-and-verb-complements.r124-original-page-basic",
+            "english.simple-sentence-core-and-verb-complements.yilin8-sentence-core-transfer"
+          ],
+          "grade": 8
         }
       ]
     },
@@ -204720,6 +204750,38 @@
       "correct": 1,
       "hint": "Check today’s ability and the earlier note separately.",
       "feedback": "Can goes with now. Couldn’t reports the earlier lack of ability."
+    },
+    {
+      "id": "english.modal-verb-past-correspondence-and-no-participle.r124-original-page-basic",
+      "topic": "english.modal-verb-past-correspondence-and-no-participle",
+      "prompt": "参照第56页。昨天修桥，去镇上的人不得不绕行。“Yesterday, we ___ take the long road to town.”",
+      "hint": "先确定是过去时间，再确定绕行是否有必要。",
+      "feedback": "had to 表达过去某时必须做某事。did not have to 表示当时没有这种必要。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "options": [
+        "had to",
+        "must not",
+        "did not have to"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.simple-sentence-core-and-verb-complements.r124-original-page-basic",
+      "topic": "english.simple-sentence-core-and-verb-complements",
+      "prompt": "按第84页的句型表分析 “The girls are playing basketball in the schoolyard.” 哪一项把动作的对象和地点分对了？",
+      "hint": "先问她们在打什么，再问她们在哪儿打。",
+      "feedback": "basketball 回答 playing 的对象；地点短语交代这个动作发生在哪里。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "options": [
+        "basketball 是主语，in the schoolyard 是宾语",
+        "basketball 是地点，in the schoolyard 是宾语",
+        "basketball 是宾语，in the schoolyard 交代地点"
+      ],
+      "correct": 2
     }
   ]
 }

@@ -17,3 +17,9 @@
 White 等论文的首页并列机制示意图与断裂测试结果，选练比较两类证据，并区分报告的最大恢复比例与每个样品的表现。苏黎世联邦理工学院保存的文件第4页包含该论文首页。[原刊第794页](https://qudev.phys.ethz.ch/static/website-2008-2015/content/courses/QSIT09/pdfs/Rowe2001.pdf#page=4)
 
 美国能源信息署2021年储能报告的附录A分别说明功率、能量和持续时间。两道原题按题设可交付能量核对供电任务，数值题的单位为 h。2018年的原报道保留其网页选练入口。[2021年报告第34页](https://www.eia.gov/analysis/studies/electricity/batterystorage/pdf/battery_storage_2021.pdf#page=39)
+
+### 振荡曲线与相似模型的读数选练
+
+振荡论文的图2展示 pH 随时间变化的曲线。先从横坐标比较相邻峰的间隔，再从纵坐标分别报告起伏大小。[论文第4页，图2](https://www.nature.com/articles/s41598-021-90301-8.pdf#page=4)
+
+Wiley 手册第147页给出几何相似模型的面积和体积各自随长度变化的规律。选练用面积、体积的倍率推导两者比值的变化。[手册印刷第147页](https://www.uv.mx/personal/izcamacho/files/2012/02/Pharmaceutical-Manufacturing-Handbook-Production-and-Processes-Wiley-2008.pdf#page=163)

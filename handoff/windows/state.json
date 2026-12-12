@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "complete_compulsory_chinese_supplement_and_science_source_reading",
+  "latest_verified_batch": "english_framework_and_applied_science_original_pages",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -71022,8 +71022,412 @@
       }
     }
   },
+  "english_framework_and_applied_science_original_pages": {
+    "baseline_commit": "4447c579e2c54a22552819abf604abf0c7c8eead",
+    "previous": {
+      "topics": 24565,
+      "diagnostic_questions": 133344,
+      "links": 34737,
+      "cross_subject_links": 5485
+    },
+    "current": {
+      "topics": 24565,
+      "diagnostic_questions": 133359,
+      "links": 34745,
+      "cross_subject_links": 5491
+    },
+    "activities": 19,
+    "scope": "英语课标补充与校本选练、化学曲线与几何模型、地理产业运作手册、生物与食品批次追溯。",
+    "priority_nine": {
+      "topics": 8529,
+      "paired": 8528,
+      "diagnostic_questions": 99133
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 19,
+    "strict_book_gaps_before": 1853,
+    "strict_book_gaps_after": 1834,
+    "closures_by_subject": {
+      "英语": 14,
+      "地理": 2,
+      "生物": 1,
+      "化学": 2
+    },
+    "volume_coverage": {
+      "priority_nine": 326,
+      "other_eight": 1508
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "efa5bd65166221b5547a3b19124ea3e51d0698a22320402478fa60c894448026",
+          "append": "5568179d0f9fa81c75ad8b737716ffdb83de788109b2f4872cd9723e8bf3b25a",
+          "verified": "0c4b1c93a71b400f84c67293c6f61fbd42d4df32fbe0f7aac5ec80dde48304c6",
+          "activities": 14,
+          "new_questions": 14,
+          "reused_questions": 14,
+          "closed_existing_book_gaps": 14
+        },
+        "printed_originals": [
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/36.jpg",
+            "printed_page": 35,
+            "file_page": 36,
+            "sha256": "38eaa13335fce70adc28cdc1dcb6c7ceb2f299d4c5fec29f7359b9675c4db691"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/136.jpg",
+            "printed_page": 127,
+            "file_page": 136,
+            "sha256": "34ca4f21c5eb6337628ffb6a460be65d2462c8288107d52734295bb1c8ceb2d7"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/12.jpg",
+            "printed_page": 11,
+            "file_page": 12,
+            "sha256": "ea82d991387cb76978c18f2baace1d21b7d65be53e4d265fbd95e6aa8bf2dd25"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/57.jpg",
+            "printed_page": 56,
+            "file_page": 57,
+            "sha256": "c3f676086ee07c6a554e9fec0abe693627618c5f8439a5ff625d573d40eaadf0"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/78.jpg",
+            "printed_page": 69,
+            "file_page": 78,
+            "sha256": "4486dd9df19038cdbc6c0a08285fc3b5d14a7d59d9b80f7d7e293b7cb666fe60"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/85.jpg",
+            "printed_page": 84,
+            "file_page": 85,
+            "sha256": "08195b08bd16dd92ba689e864a01ded23ec521a79403c7567d30c4e3dd7dadc8"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cccf4bf4-cb37-41a2-a4fa-25d3ade47437.t/zh-CN/1772764770858/transcode/image/13.jpg",
+            "printed_page": 12,
+            "file_page": 13,
+            "sha256": "d0819669041ea87a060d8f26a34a0ef92b3cbdcc2beaf2abdf89b2f891181b76"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2b63b996-3f8c-439a-bb0c-3f127c9507af.t/zh-CN/1772437816996/transcode/image/62.jpg",
+            "printed_page": 59,
+            "file_page": 62,
+            "sha256": "53181f0a26af326005a063d96a6ce0d5f20f30d0ce0dfdd380000615471bc9c5"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/25.jpg",
+            "printed_page": 18,
+            "file_page": 25,
+            "sha256": "e6b50077953809733af5d26e00c25a251b20c13c3f4da4c362ae528ae99da6f2"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/13.jpg",
+            "printed_page": 6,
+            "file_page": 13,
+            "sha256": "0be8433bff90d8d63a35360e3cfd57d77390ca6687aa50dd0f39492851617a90"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/64.jpg",
+            "printed_page": 57,
+            "file_page": 64,
+            "sha256": "134bb9730809778314ce84f2c67e7dfc9c9e0f38ae43cb066a0b71434975f592"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/39.jpg",
+            "printed_page": 32,
+            "file_page": 39,
+            "sha256": "f6107fbb097563a3360437a4d7b2045cc3074994a8601d2441702cf463d9505c"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/27.jpg",
+            "printed_page": 20,
+            "file_page": 27,
+            "sha256": "894c2d2719a2eebcb735cbb39ba2922c2caac5c27867ed5211a234545cf9c022"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/61.jpg",
+            "printed_page": 54,
+            "file_page": 61,
+            "sha256": "442ce661d0563622f03b6b2437210cc12159371b35a283a7ad767b141356e9a7"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "Knowhow 义教英语课标补充",
+            "volume": "七至九年级",
+            "registered_topics": 12,
+            "observation_only": 0,
+            "with_page_reference": 7,
+            "with_page_anchored_practice": 7,
+            "missing_practice_topic_ids": [
+              "english.atlas-index-english-place-scope-and-aliases",
+              "english.institutional-abbreviation-first-mention-and-source",
+              "english.irregular-verb-forms-in-three-positions",
+              "english.short-written-forms-and-contractions-in-context",
+              "english.word-compounds-and-same-form-conversion"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "Knowhow 义教英语课标补充",
+            "volume": "五至六年级",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": [
+              "english.holiday-names-versus-events-in-english-calendars"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "基础类",
+            "registered_topics": 17,
+            "observation_only": 0,
+            "with_page_reference": 16,
+            "with_page_anchored_practice": 16,
+            "missing_practice_topic_ids": [
+              "english.digraph-sh-ch-th"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "实用类",
+            "registered_topics": 9,
+            "observation_only": 0,
+            "with_page_reference": 4,
+            "with_page_anchored_practice": 4,
+            "missing_practice_topic_ids": [
+              "english.journey-map-and-timetable-check-net-route-and-local-time",
+              "english.science-text-compare-rival-explanations-by-different-predictions",
+              "english.technical-replication-note-distinguish-settings-and-observed-output",
+              "english.visitor-service-plan-accessible-substitute-and-confirm-booking",
+              "english.workplace-change-log-trace-version-owner-and-acknowledgment"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "拓展类",
+            "registered_topics": 14,
+            "observation_only": 0,
+            "with_page_reference": 6,
+            "with_page_anchored_practice": 6,
+            "missing_practice_topic_ids": [
+              "english.contrastive-stress-correct-a-specific-information-slot",
+              "english.editorial-review-audience-judgment-versus-evidence",
+              "english.formal-talk-signposting-separate-claim-example-and-return",
+              "english.metaphor-irony-effect-check-transfer-of-meaning-and-stance",
+              "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
+              "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim",
+              "english.music-video-consider-sound-image-and-caption-contributions",
+              "english.news-syndication-check-shared-wire-source-and-independent-confirmation"
+            ]
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 2
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "c254d52a6c377c9970e586ac2fbb173ec85ee81ce2956bf5aa5d3c2591e060ed",
+          "append": "1470d9105c8d0e1a33f2ca30043732b45cd41f479f31135ebe167c75869850b7",
+          "verified": "e231d408921dadcbfe2a25a2ee802887bb5280e9779df1e87fdc7f74e8553299",
+          "activities": 2,
+          "new_questions": 1,
+          "reused_questions": 3,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://www.nature.com/articles/s41598-021-90301-8.pdf#page=4",
+            "printed_page": 4,
+            "file_page": 4,
+            "sha256": "edc0dde265178cfb33b5fcee697503b907ac73fbd49ec9ea996797828178d3a8"
+          },
+          {
+            "url": "https://www.uv.mx/personal/izcamacho/files/2012/02/Pharmaceutical-Manufacturing-Handbook-Production-and-Processes-Wiley-2008.pdf#page=163",
+            "printed_page": 147,
+            "file_page": 163,
+            "sha256": "d6077a5c9ecafab832008c8a8937a6620102ca18df56c06a74382fff19bccd5f"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "化学",
+            "edition": "Wiley 工程手册（选修拓展）",
+            "volume": "Pharmaceutical Manufacturing Handbook: Production and Processes",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "化学",
+            "edition": "科学研究论文（选修拓展）",
+            "volume": "Design of non-autonomous pH oscillators and the existence of chemical beat phenomenon in a neutralization reaction",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 3,
+        "cross_subject_links": 2
+      },
+      "geography": {
+        "proof": {
+          "freeze": "fd608e2c350521a3ec0b0b9b1a599dbef2e46f3648509bdc8655968f1a5c2c99",
+          "append": "e537ad10f2f1ce474eaff648e0b1e35cc9150b6c4050c8acdae355ab0ec31f45",
+          "verified": "e2a95a0747fc7a29e9febd0d674682d1e225fd83e1fccb77165c82a86296143f",
+          "activities": 2,
+          "new_questions": 0,
+          "reused_questions": 4,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2312/2/Fundamentals-of-Operations-Management-1724770083.pdf#page=133",
+            "printed_page": 117,
+            "file_page": 133,
+            "sha256": "a326632af168fbc9ec398c5317790327f2192b6e36dcb946ce65d4a1ef44a607"
+          },
+          {
+            "url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2312/2/Fundamentals-of-Operations-Management-1724770083.pdf#page=133",
+            "printed_page": 117,
+            "file_page": 133,
+            "sha256": "a326632af168fbc9ec398c5317790327f2192b6e36dcb946ce65d4a1ef44a607"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "eCampusOntario 开放教材（选修拓展大学教材）",
+            "volume": "Fundamentals of Operations Management",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 2,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "0f7a88b72bc1eac253abc223f737ce24e563dc9fa29cffda0d007792d79790a0",
+          "append": "e2ea9d3990d6e29846630162e7a3ac27f4d926c5ffd833e39e3bd9df6551c8b9",
+          "verified": "3cd45a1901f36e7c5aea1f93205034116b5c588df81605c0b1de3dbdf97a5831",
+          "activities": 1,
+          "new_questions": 0,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://www.fao.org/4/i7665en/i7665en.pdf#page=20",
+            "printed_page": 9,
+            "file_page": 20,
+            "sha256": "a9833eb4c6243a6b8f2d148da5da110f76bd69fbe7b3fae6cfd7cd05a22a7c43"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "联合国粮食及农业组织（高中选修专题资料）",
+            "volume": "食品可追溯性与召回",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 1
+      }
+    },
+    "new_topics": 0,
+    "new_questions": 15,
+    "new_links": 8,
+    "cross_subject_links": 6,
+    "reused_questions": 23,
+    "question_types": {
+      "choice": 36,
+      "number": 2
+    },
+    "retained_source_scope": "英语按国家平台教材书影定位。其余选练按原始 PDF 印刷页与电子文件页双重定位。",
+    "verification": {
+      "release_sha256": "bb0754811c7540b8805003cd1f994ba9ef419f15d772b938c1ce4e0221b07d29",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 347,
+        "interrupted": 19,
+        "edges": 8,
+        "activities": 19,
+        "correct_grades": 76,
+        "incorrect_grades_with_feedback": 38,
+        "completed_corrected_retries": 19,
+        "resumed_after_restart": 19,
+        "browser_graded": 38,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 19,
+        "browser_history_resumed": 19,
+        "separate_platform_and_direct_url": 19,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 108,
+        "grades": 216,
+        "reused_media_playback_events": 16,
+        "proof_sha256": "d7e0593becbe072faf17841e9ceb48ce592ec5d35d4ad390d0285292e212e5e4"
+      },
+      "sqlite_completed": 432,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r124-qa-run-20261211-213150-277620\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 8,
+      "cross_subject_browser_checks": 6,
+      "linked_components": 1,
+      "isolated_topics": 0
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,529 个知识点，8,528 个已有同页基础和迁移题。按版本和册次计，九科仍有 345 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,529 个知识点，8,528 个已有同页基础和迁移题。按版本和册次计，九科仍有 326 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

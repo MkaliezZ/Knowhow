@@ -306,3 +306,7 @@ hCG 是一种人体激素。两页审评摘要都是课堂补充资料，供学�
 - 八年级 · 许多柔软结构难以保存为化石。学生先判断这会影响哪些生物留在记录中，再比较上下层有化石、中间层样本稀少的情境，解释为何不能单凭这一层确定灭绝。 [原件印刷第15页，PDF第16页](https://humanorigins.si.edu/sites/default/files/231017_HallofHumanOrigins_EducatorGuide_updated2023.pdf#page=16)
 - 八年级 · 学生先判断稀少的性状能否为显性，再用一个题设中的作物留种例区分显隐性与在特定环境下留下后代的多少。原指南第3页提供概念说明，例中的作物资料由迁移题给出。 [原件印刷第3页，PDF第3页](https://teach.genetics.utah.edu/content/heredity/files/An-Inventory-of-My-Traits_teacher.pdf#page=3)
 - 高二 · 学生先用水流量解释为什么出水浓度降低不能直接证明污染物总量减少，再对照表2把去除百分率、单位面积年去除量和全湿地年去除量区分开。表中结果来自情景模型。 [原件印刷第14页，PDF第14页](https://journals.uvm.edu/jeed/article/305/galley/453/download/#page=14)
+
+## 食品批号与分装去向
+
+联合国粮食及农业组织的《食品可追溯性指南》用产品编号、原料记录和出入货单据串起食品去向。先按批号查餐盒的收货点，再沿模拟配餐记录把原料 A、预制批次 M 和两个成品批号对应起来。 [印刷第9页，PDF第20页](https://www.fao.org/4/i7665en/i7665en.pdf#page=20)
