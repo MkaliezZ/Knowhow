@@ -112914,6 +112914,21 @@
             "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map.q1",
             "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map.ila-p146-transfer"
           ]
+        },
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第一讲 线性变换与二阶矩阵",
+          "chapter": "二阶矩阵与平面向量的乘法 · 第13页 · 用矩阵和位移区分反射与平移",
+          "location": "印刷第13页例2给出关于y轴的二阶反射矩阵。紧接的习题1询问非零平移能否写成二阶矩阵乘向量。练习据此把平面反射和平移分别表示，以两点距离检验组合。",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=19",
+          "diagnostic_questions": [
+            "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map.r129-basic",
+            "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map.ila-p146-transfer"
+          ]
         }
       ]
     },
@@ -156846,6 +156861,12 @@
       "unlocks": "math.elective-test-a-designed-golden-division-against-independent-measurement-bounds",
       "strength": "helpful",
       "reason": "先明确每次测量所用的基准和分母，再把两段长度的不确定度同时带入长短比的检验。"
+    },
+    {
+      "prerequisite": "math.distinguish-axis-reflections-by-the-coordinate-kept-fixed",
+      "unlocks": "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map",
+      "strength": "helpful",
+      "reason": "先核对反射保留的坐标和翻转的分量，再加入所有点共享的位移。通过相减后的坐标比较反射前后的长度。"
     }
   ],
   "questions": [
@@ -473188,6 +473209,23 @@
       "correct": 0,
       "hint": "对每一个候选参数，都问同一份记录的三项结果出现的联合概率。",
       "feedback": "结果已经观察到，用相同的两次中和一次不中分辨候选参数。独立条件允许把三次观察的概率相乘。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map.r129-basic",
+      "topic": "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map",
+      "type": "choice",
+      "prompt": "一张平面图的每一点先关于纵轴反射，再一起向右移3格、向上移1格。怎样写出原点的像和两点间的距离变化？",
+      "options": [
+        "原点仍在原处，距离不变。",
+        "原点变为(3,1)，两点间距离不变。",
+        "原点变为(−3,1)，两点间距离不变。",
+        "原点变为(3,1)，任意两点的距离加4。"
+      ],
+      "correct": 1,
+      "hint": "先用反射矩阵处理坐标，再给每个像点加同一个位移向量。",
+      "feedback": "反射固定原点，再加(3,1)。两点之差中的常量项相消，轴反射只改变一个分量的符号，距离保持。",
       "transfer": false,
       "textbook_only": true
     }

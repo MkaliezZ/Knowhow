@@ -26263,6 +26263,21 @@
           "chapter": "可观察性状的含义",
           "location": "表型词条解释可观察性状及其影响因素。术语卡能支持词义识别，实际性状需要独立的观察资料。",
           "reference": "https://www.genome.gov/genetics-glossary/Phenotype"
+        },
+        {
+          "name": "教育部生物学课程标准（概念索引）",
+          "volume": "高中选择性必修3",
+          "grade": 11,
+          "band": "高中",
+          "unit": "概念5.1.2 · 术语索引",
+          "chapter": "第29页 · 区分术语概念图和观察证据",
+          "location": "印刷第29页概念5.1.2用于查词汇归属。练习使用抽象角色卡和纸板模型，区分概念定义与支持实际结论的观察记录。",
+          "reader": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf",
+          "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=32",
+          "diagnostic_questions": [
+            "biology.biotech-molecular-tool-role-not-equivalent-to-evidence.r129-basic",
+            "biology.biotech-molecular-tool-role-not-equivalent-to-evidence.r129-transfer"
+          ]
         }
       ]
     },
@@ -82050,6 +82065,40 @@
       "hint": "找能反映野外后代出现、存活和年际变化的资料。",
       "feedback": "多个年份的野外幼苗记录与可比参照可用来判断自然更新是否持续，并帮助辨别整体年景对记录的影响。",
       "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-molecular-tool-role-not-equivalent-to-evidence.r129-basic",
+      "topic": "biology.biotech-molecular-tool-role-not-equivalent-to-evidence",
+      "type": "choice",
+      "prompt": "课堂概念图给三个框分别标上“切分”“连接”“承载”，图下没有任何观察记录。根据这张图，可以确认什么？",
+      "options": [
+        "图已经证实一次实际结果。",
+        "三个框的顺序证明结果一定出现。",
+        "图说明三个术语在模型中各指哪类作用。",
+        "名称越多，实际结果就越可靠。"
+      ],
+      "correct": 2,
+      "hint": "想一想，哪些内容是图上标明的，哪些还需要另外的记录？",
+      "feedback": "词汇框用于解释各个角色，不会由此产生结果记录。验证一个观察性结论，需要相关的独立证据。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-molecular-tool-role-not-equivalent-to-evidence.r129-transfer",
+      "topic": "biology.biotech-molecular-tool-role-not-equivalent-to-evidence",
+      "type": "choice",
+      "prompt": "学生制作纸板科普模型。甲组提交了角色说明图。乙组给同一模型另附标明日期和观察项的记录表。若要核对“演示中纸板标记的位置确实改变了”，最先看什么？",
+      "options": [
+        "只看角色图中的箭头方向。",
+        "看记录表中演示前后同一标记的位置，并核对记录指向同一演示。",
+        "用角色说明的字数判断变化是否发生。",
+        "只按表格排版整齐程度判断。"
+      ],
+      "correct": 1,
+      "hint": "按同一对象、同一演示前后找对应观察。",
+      "feedback": "位置变化是观察主张。日期、对象和对应位置能让读者判断记录是否支持它，角色图负责解释术语。",
+      "transfer": true,
       "textbook_only": true
     }
   ]

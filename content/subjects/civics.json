@@ -3015,6 +3015,21 @@
             "civics.adjust-to-a-change-in-a-school-routine.q1",
             "civics.adjust-to-a-change-in-a-school-routine.q2"
           ]
+        },
+        {
+          "name": "统编版道德与法治（按2022年版课标修订）",
+          "volume": "一年级下册",
+          "grade": 1,
+          "band": "小学",
+          "unit": "第2课 做事要仔细",
+          "chapter": "第2课 做事要仔细 · 第8页 · 用小清单核对变更后的安排",
+          "location": "印刷第8页列出小提示、互相提醒、小清单。题目用新编的校园通知，把原页三种检查办法迁移到地点或顺序改变的情境。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1e04e52e-41df-4689-b12a-f3b7315a4243&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://jks-ai.bdfz.net/pdf/1e04e52e-41df-4689-b12a-f3b7315a4243#page=13",
+          "diagnostic_questions": [
+            "civics.adjust-to-a-change-in-a-school-routine.r129-basic",
+            "civics.adjust-to-a-change-in-a-school-routine.q2"
+          ]
         }
       ]
     },
@@ -31369,6 +31384,23 @@
       "hint": "这一格要填我国叫什么。",
       "feedback": "中华人民共和国是我国的全称。另一张词条可用来说明国家性质。",
       "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "civics.adjust-to-a-change-in-a-school-routine.r129-basic",
+      "topic": "civics.adjust-to-a-change-in-a-school-routine",
+      "type": "choice",
+      "prompt": "今天先在图书角集合，再一起去教室。昨天写的小清单顺序相反。老师已经说清今天的安排，你怎么做？",
+      "options": [
+        "把今天的两个地点按新顺序写在小清单上，再提醒同伴。",
+        "照昨天的清单先去教室，找不到人再问。",
+        "只把“集合”圈起来，地点和顺序都不用核对。",
+        "等大家走散，再跟最近的人走。"
+      ],
+      "correct": 0,
+      "hint": "用小清单记录新顺序，再用提醒帮同伴核对。",
+      "feedback": "记下新的第一站和第二站，再把变化告诉伙伴。小清单和提醒都要以已经确认的安排为准。",
       "transfer": false,
       "textbook_only": true
     }

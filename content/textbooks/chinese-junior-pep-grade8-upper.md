@@ -154,3 +154,7 @@
 | 64 | 文言 · 答谢中书书 | 辨认分号分开的两组景象 | [教材原图](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/71.jpg) |
 | 103 | 写作 · 语言要连贯：通读与同伴校读 | 调整句序，使代词紧接所指事物 | [教材原图](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/110.jpg) |
 | 104 | 写作 · 语言要连贯：通读与同伴校读 | 说清过渡句接住什么、引向什么 | [教材原图](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/111.jpg) |
+
+## 第60页的路线图册
+
+地图上的地点标记、事件和说明页使用同一编号。图注交代事件以及图像自身的时间、出处和视角，读者可据此判断每一件材料能说明什么。配有两道原创选练。 [教材第60页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/67.jpg)

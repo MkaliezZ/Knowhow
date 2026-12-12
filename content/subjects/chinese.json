@@ -232119,6 +232119,39 @@
           ]
         }
       ]
+    },
+    {
+      "id": "chinese.link-an-event-map-marker-to-a-caption-with-image-provenance",
+      "title": "把路线图上的事件地点与图像说明对应起来",
+      "subject": "语文",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第二单元",
+      "section": "任务2 制作路线图册",
+      "goal": "让读者按一个地图标记找到相关事件与图像说明，并分辨图像内容、时间、出处及能支持的陈述。",
+      "explanation": "为路线图上的每个事件地点使用一致的编号。说明页沿用该编号，把事件发生时间和每件图像的制作或拍摄时间分开写，带上出处和视角。地点不一致的材料需要另配标记。",
+      "source": "zh-comp-2025",
+      "aliases": [
+        "路线图册",
+        "地图标记与图注"
+      ],
+      "editions": [
+        {
+          "name": "统编语文（义教修订教材）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二单元",
+          "chapter": "红星照耀中国任务二 · 第60页 · 把路线图上的事件地点与图像说明对应起来",
+          "location": "印刷第60页任务2要求先在路线图标注事件发生地，再根据地图标注搜集相关历史照片或美术作品并撰写说明。两道原创题用模拟图册检查地点、事件、图像出处的对应。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4f64356a-8df7-4579-9400-e32c9a7f6718&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/67.jpg",
+          "diagnostic_questions": [
+            "chinese.link-an-event-map-marker-to-a-caption-with-image-provenance.r129-basic",
+            "chinese.link-an-event-map-marker-to-a-caption-with-image-provenance.r129-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -237995,6 +238028,18 @@
       "unlocks": "chinese.match-caption-table-and-scope",
       "strength": "helpful",
       "reason": "先读图中的数值、单位和尺度，再把图注提到的对象与测量时点对应到资料表的正确栏目。"
+    },
+    {
+      "prerequisite": "chinese.turn-map-symbols-and-notes-into-listener-directions",
+      "unlocks": "chinese.link-an-event-map-marker-to-a-caption-with-image-provenance",
+      "strength": "helpful",
+      "reason": "从地图符号找出读者能复述的位置，再给同一位置的图注沿用编号，让读者按地图查到事件说明。"
+    },
+    {
+      "prerequisite": "history.historical-image-content-production-and-use",
+      "unlocks": "chinese.link-an-event-map-marker-to-a-caption-with-image-provenance",
+      "strength": "helpful",
+      "reason": "先区分历史图像的画面内容、制作时间和材料用途，再为路线图册编写对应已有出处的说明。"
     }
   ],
   "questions": [
@@ -545287,6 +545332,38 @@
       "correct": 2,
       "hint": "把对方想读的内容和一本书中的具体片段连起来。",
       "feedback": "介绍基本信息和实在的理由，让对方知道哪一段符合自己的阅读兴趣。"
+    },
+    {
+      "id": "chinese.link-an-event-map-marker-to-a-caption-with-image-provenance.r129-basic",
+      "topic": "chinese.link-an-event-map-marker-to-a-caption-with-image-provenance",
+      "type": "choice",
+      "prompt": "小组做一册路线图册。地图在乙镇标了“会合”，另有甲地的老照片和一幅后来画的乙镇会合场景。乙镇的说明页应该怎样安排？",
+      "options": [
+        "选甲地照片放在乙镇说明页，只写“会合旧照”。",
+        "把两件图像按大小排版，不标对应地点。",
+        "把乙镇标记与乙镇的画对应，在图注写事件名称并说明是后来绘制；甲地照片另按出处使用。",
+        "将乙镇画题作“会合当天实拍”，让读者立刻看懂。"
+      ],
+      "correct": 2,
+      "hint": "地图点位和说明页要指向同一事件。图注还要交代图像怎样形成。",
+      "feedback": "乙镇是地图上的会合标记。后画的场景可用来说明事件对应内容，但图注需写出它是后绘，不能称为现场照片。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.link-an-event-map-marker-to-a-caption-with-image-provenance.r129-transfer",
+      "topic": "chinese.link-an-event-map-marker-to-a-caption-with-image-provenance",
+      "type": "choice",
+      "prompt": "校史步行图在教学楼西门标出“旧阅览室”。手头有同一地点近年拍的现状照，还有一张档案注明为旧阅览室内部的旧照。怎样标注才能让读者来回核对？",
+      "options": [
+        "在两条图注中用同一个西门编号，分别写现状拍摄时间和旧照档案出处，注明一张在室外、一张在室内。",
+        "两张图都写“旧阅览室开放时的照片”，地点一样就不必区分。",
+        "只为现状照标年代，旧照放在唯一没有说明的一页。",
+        "按版面空隙把旧照改配到地图的另一幢楼。"
+      ],
+      "correct": 0,
+      "hint": "同一地图编号可以指向同一地点的多份材料。逐张保留材料时间、出处和视角。",
+      "feedback": "相同地图编号帮助从图找点。照片的时间、出处和内外视角决定各自能说明哪些信息。",
+      "transfer": true
     }
   ]
 }
