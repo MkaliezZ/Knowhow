@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 8,631 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 175 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 8,641 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 167 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、物理、生物、地理增加 21 个选练入口。英语在人教七下第八单元练习叙事听辨、角色阅读和短剧改写。物理在人教八下练习分辨压强界面，从浮力反求密度与支持力，并逐级分析能量和杠杆。生物从原页练习解读性状记录、分类线索和数据比较，并补配册次题组。地理对照机构原件判断观测范围、图表口径与文书归属。新增 10 个知识点、30 道诊断题和 43 条图谱关系，其中 21 条跨学科。复用 12 道已有题。补齐已登记的 8 处册次题组缺口。 [英语原页选练](../../content/textbooks/english-junior-pep-grade7-lower.md) · [物理原页选练](../../content/textbooks/physics-junior-pep-eight-lower.md) · [生物原页选练（1）](../../content/textbooks/biology-openstax-ap-source-practice.md) · [生物原页选练（2）](../../content/standards/biology.md) · [生物原页选练（3）](../../content/textbooks/biology-senior-pep-molecules-cells.md) · [生物原页选练（4）](../../content/textbooks/biology-senior-pep-inheritance.md) · [生物原页选练（5）](../../content/textbooks/biology-senior-project-records.md) · [地理原页选练](../../content/textbooks/geography-senior-observation-and-map-reading.md)
 
 英语、数学、生物、地理增加 20 个选练入口。英语从七下 Reading Plus 原页增补读写和资料判读选练。数学从人教五上原页练习连续旋转、斜轴对称和随机规则。生物回查原件，按同页题组补配原有册次缺口。地理据机构原件核对图表、调查条件及证据范围。新增 10 个知识点、28 道诊断题和 32 条图谱关系，其中 17 条跨学科。复用 12 道已有题。补齐已登记的 10 处册次题组缺口。 [英语原页选练](../../content/textbooks/english-junior-pep-grade7-lower.md) · [数学原页选练](../../content/textbooks/math-primary-pep-five-upper.md) · [生物原页选练（1）](../../content/textbooks/biology-openstax-ap-source-practice.md) · [生物原页选练（2）](../../content/standards/biology.md) · [地理原页选练](../../content/textbooks/geography-senior-observation-and-map-reading.md)
 

@@ -66,3 +66,7 @@
 
 - 教材“科学·技术·社会”栏目右栏讲到建立数据库与个人隐私、伦理问题。练习用虚构记录判断教学需求和所需数据范围。 [教材第86页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/95.jpg)
 - 教材同版第89页说明食品安全信息与监督，并提醒应按生产经营标准查看。批次可追溯义务和食品出厂记录字段由现行法规文本补充。混批和分装关系用纸面模型演练。 [教材第89页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/94.jpg) · [食品追溯原文](https://www.wxbh.gov.cn/doc/2026/06/05/4787005.shtml)
+
+## 校园检索表与分类记录版本
+
+在高三「学业发展基础」选择「校园动植物分类 · 检索表的互斥分支与可追溯记录」。使用给定的校园植物照片和分类卡，检查每条检索分支是否明确并保留分类依据和版本。 [课标印刷第49页／PDF文件第52页](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=52)

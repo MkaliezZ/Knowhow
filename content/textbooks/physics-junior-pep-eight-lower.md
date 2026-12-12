@@ -1,6 +1,6 @@
 # 人教版八年级下册物理逐页选练
 
-选择物理、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。全册 69 个在库知识点各配一题基础题和一题迁移题，共涉及 61 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc)
+选择物理、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。全册 75 个在库知识点各配一题基础题和一题迁移题，共涉及 67 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 31 页比较滚动支承、油膜与气垫的减摩方式。第 50 页从模型水位比较挡板两侧压强，第 78 页根据最小可辨间距计算密度计标度杆面积上限。第 90 页由牵引输出功率反求力，第 120 页用有用功和总功记录检验负载与效率的关系。
 
@@ -104,3 +104,14 @@
 | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/125.jpg) | 用相同提升高度下的额外功检验负载与滑轮组效率的关系 | 比较不同负载时总功减去有用功的数值，再判断能否采用额外功近似固定的解释。 |
 
 平台书影序号等于印刷页码加 5。练习所用的新数值与模型条件在题面给出。
+
+## 压强、浮力与机械能综合选练
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/67.jpg) | 把容器内底压强和容器对桌面的压强分别列式 | 第4题分别问水对杯底与水杯对桌面的压强。第6题继续比较同一瓶水正立和倒立时这两个界面。 |
+| [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/76.jpg) | 用漂浮体的浸入比例反求液体密度 | 例题第2问先以漂浮平衡得到所排液体的质量，再用塑料块总量的90%确定排液体积。 |
+| [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/77.jpg) | 在两个等重物体完全浸没时比较液体与固体密度之比 | 第2题先分别控制物体材质或液体，再比较同重铝块和铜块分别浸没在两种液体中的浮力。 |
+| [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/81.jpg) | 用重力和浮力求浸没物体所受的底部支持力 | 第3题以同一固体先下沉，再静止在盛有盐水的容器底部为两段状态，末问底部的支持力。 |
+| [第 100 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/105.jpg) | 用初动能和机械能损失判断球的反弹高度 | 第3题要求解释球在某种向下抛掷方式下反弹高于原抛出位置的条件。 |
+| [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/115.jpg) | 逐级追踪组合杠杆的输入、输出力和对应力臂 | 第4题以指甲剪示意图为例指出同一工具含有省力和费力两种杠杆，要求分别辨认。 |

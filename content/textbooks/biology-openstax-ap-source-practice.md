@@ -89,9 +89,15 @@ OpenStax、Rice University 出版的 2018 年 PDF 版，电子 ISBN 978-1-947172
 
 ## 细胞层级与果实成熟证据
 
-高中 AP 学生读本现有 27 个登记知识点，其中 26 个配齐原页基础题与迁移题。
+细胞层级与果实成熟活动入库后，本册 27 个登记知识点中有 26 个配齐原页基础题与迁移题。
 
 | 印刷页 / PDF文件页 | 活动 | 读页重点 |
 | --- | --- | --- |
 | [27 / 36](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=36) | 对照细胞到整体的观察层级 | 图1.16对照细胞、组织、器官和个体，题目检查所读记录的观察层级。 |
 | [987 / 996](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=996) | 按多个已有指标判断自然成熟的证据 | 第23.6节说明成熟可伴随多种变化，题目用已有颜色与硬度记录检查多指标证据。 |
+
+## 用现有记录区分蛋白质含量与功能
+
+高中 AP 学生读本的 27 个登记知识点均已配齐本册原页基础题与迁移题。
+
+第16.6节区分已有记录中的蛋白质含量、功能和持续时间。两道练习沿用虚拟数据表，学生可以练习选择进一步判断所需的那一列。 [印刷第657页／PDF文件第666页](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=666)

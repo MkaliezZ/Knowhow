@@ -10,7 +10,7 @@
 
 ## 按原页补练
 
-本册登记 54 个知识点，其中 53 个在本版有同页基础题与迁移题。下表列出 13 项按原页补练。
+本册登记 59 个知识点，其中 58 个在本版有同页基础题与迁移题。下表列出 18 项按原页补练。
 
 | 教材栏目和印刷页 | 学习任务 |
 | --- | --- |
@@ -27,6 +27,11 @@
 | [U3 · Reading Plus 1 · 按开头、分类分论点和结尾提取提纲 · 第67页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/76.jpg) | 从英文运动说明中提取开头、分类分论点和结尾 |
 | [U4 · Reading Plus 1–2 · 保留饮食反驳中的条件或范围 · 第68页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/77.jpg) | 用英文材料的限定条件改写笼统的饮食说法 |
 | [U5 · Reading Plus 1 · 用地点和现场活动线索归属视频台词 · 第69页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/78.jpg) | 从英文旅行视频文字稿的地点与活动推断一句话是谁说的 |
+| [U8 · Section A 1b · 按听到的故事事件顺序复述 · 第58页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/67.jpg) | 按听到的事件顺序核对英语故事复述 |
+| [U8 · Section A 2c · 用原叙述核对人物当众说法 · 第60页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/69.jpg) | 从英文叙述区分人物的公开说法和亲眼所见 |
+| [U8 · Section B 1d · 对照不同人物评价同一对象的理由 · 第63页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/72.jpg) | 用英文故事台词辨别不同人物评价同一对象的依据 |
+| [U8 · Project 3b · 按地点和角色出入改写分场提纲 · 第64页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/73.jpg) | 把英文故事改成写清地点、角色和动作的分场提纲 |
+| [U8 · Reading Plus 1 · 按场次追踪角色的要求如何加码 · 第73页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/82.jpg) | 在英文短剧中追踪一名角色的要求如何随场次变化 |
 
 第24页的运动调查记录项目、理由和频率。比较小组报告时，可用样本人数说明选择人数与比例分别反映什么。比较尝试次数、命中与成功率仍待有完整训练记录的原页。第27、29、32页涵盖点餐、询问和招待，辨选 some 与 any 仍待一页能呈现相应语境的材料。
 

@@ -144,3 +144,14 @@
 | Geology Fieldtrip：Teaching Toolkit Assessment Case Study | Design of the assessments · 联查笔记、地图和海报 | [原件无印刷页码，PDF 文件第 3 页](https://web.archive.org/web/20260611165917id_/https://www.imperial.ac.uk/media/imperial-college/staff/education-development-unit/public/Engineering-Case-Study---Geology-Fieldtrip---Full.pdf#page=3) |
 | 第二次碳循环状况报告 | Inland Waters · 区分碳通量去向与统计范围 | [印刷第 569 页，PDF 文件第 2 页](https://web.archive.org/web/20250630184821id_/https://carbon2018.globalchange.gov/downloads/SOCCR2_Ch14_Inland_Waters.pdf#page=2) |
 | Marine Energy Resource Assessment and Characterization | Technical Power Potential · 对读海洋能源图例和区域合计 | [印刷第 2 页，PDF 文件第 2 页](https://www.energy.gov/sites/default/files/2021-05/7-chrismatthews-marineenergyresources.pdf#page=2) |
+
+## 地貌判读与原资料索引选练
+
+按资料册次和活动名进入学习页，每项配基础题和迁移题。练习从同一原资料定位图、文字和著录信息，每项提供基础题和迁移题。
+
+| 册次 | 选练活动 | 原页 |
+| --- | --- | --- |
+| Planet Earth：Rivers, Lakes, and Landscapes | Terraces · 旧洪泛面和下切的先后 | [印刷第 143 页，PDF 文件第 155 页](https://web.archive.org/web/20260208011652id_/https://pressbooks.openeducationalberta.ca/planetearth/open/download?type=pdf#page=155) |
+| FAST 脉冲星巡天 | FAST 银道面巡天 · 从信号类型与时段评估观测 | [原件无印刷页码，PDF 文件第 1 页](https://www.raa-journal.org/issues/all/2025/v25n1/MiniVolume/202502/P020250224569152245547.pdf#page=1) |
+| New Maps from Old Photos：Measuring Coastal Erosion | Figure 1 · 对齐历史斜拍比例与重叠范围 | [印刷第 40 页，PDF 文件第 3 页](https://web.archive.org/web/20260904180814id_/https://bioone.org/journals/journal-of-coastal-research/volume-33/issue-1/JCOASTRES-D-16-00095.1/New-Techniques-to-Measure-Cliff-Change-from-Historical-Oblique-Aerial/10.2112/JCOASTRES-D-16-00095.1.pdf#page=3) |
+| 菲律宾就黄岩岛附近基线向联合国提交的照会 | Note No. 6-2025 · 核对照会编号、发文方和收存机构 | [原件无印刷页码，PDF 文件第 1 页](https://web.archive.org/web/20260117080107id_/https://www.un.org/Depts/los/LEGISLATIONANDTREATIES/PDFFILES/DEPOSIT/communicationsredeposit/20250110PhlNvUnEn.pdf#page=1) |

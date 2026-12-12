@@ -88,7 +88,12 @@
 
 | 教材原页 | 学生可以判断的内容 |
 | --- | --- |
+| [第83页，从自然变异结果推断链长与功能](https://jks-ai.bdfz.net/pdf/6979e325-aba2-4576-8ff6-db6a475f5321#page=88) | 原页区分自然变异在不同层级留下的结果。沿用两道抽象符号题，分别判断链长和还需要的功能证据。 |
 | [第 136 页，从岛屿与大陆的相似性辨别所回答的问题](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6979e325-aba2-4576-8ff6-db6a475f5321.t/zh-CN/1787023662927/transcode/image/141.jpg) | 达尔文考察时发现加拉帕戈斯群岛有特有物种，又同周围大陆的一些物种相似，由此对物种不变提出质疑。亲缘假说还需其他独立证据。 |
 | [第 137 页，用先前的可遗传差异检验环境选择的解释](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6979e325-aba2-4576-8ff6-db6a475f5321.t/zh-CN/1787023662927/transcode/image/142.jpg) | 图6-23把过度繁殖、生存斗争、遗传变异与适者生存配图；正文说明种内原有差异会影响特定环境下的竞争。题内的先后记录是另给的课堂例子。 |
 
 2019年8月第1版，2026年7月第10次印刷。 [本册国家平台入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6979e325-aba2-4576-8ff6-db6a475f5321&catalogType=tchMaterial&subCatalog=dzjc)
+
+## 高三跨册阅读的叶形与地方品种记录
+
+在「生物 → 高中 → 12 年级 → 人教版（高中选修跨册阅读）→ 必修2 遗传与进化」选择「地方特色动植物研究 · 从水毛茛叶形到两地品种记录」。教材举水毛茛的叶形和环境关系。两道选练用同株叶形记录和两地品种表检验各自能支持的判断。 [印刷第74页／国家平台第83图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/83.jpg)
