@@ -1,6 +1,6 @@
 # 人教版九年级上册化学逐页选练
 
-本册已登记的 83 个知识点均有同页基础题与迁移题，共 84 个原页活动，分布在 64 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
+本册已登记的 84 个知识点均有同页基础题与迁移题，共 85 个原页活动，分布在 64 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 辨认氧化物先看样品是不是一种化合物，再数元素种类。读相对原子质量时，要找出用于比较的质量基准。比较沸点时，先读表头注明的压强。
 
@@ -57,6 +57,7 @@
 | [第 68 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=75) | 核对我国化学家贡献中的研究对象、成果和用途 | 对照张青莲研究事例，准确区分测定的对象、数据和用途。 |
 | [第 68 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=75) | 把相对原子质量读作以碳-12原子质量的十二分之一为基准的比值 | 用同单位质量相除，区分一个原子的质量和相对原子质量。 |
 | [第 72 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=79) | 用质子数识别元素 | 从质子数与元素身份的对应关系解读原子序数。 |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/80.jpg) | 合并岩样时先加同一元素质量和样本总质量 | 图3-19以地壳总质量为基数显示不同元素的质量份额。练习另给明确重量和质量分数的虚拟岩样。 |
 | [第 76 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=83) | 按周期表单元格核对符号、原子序数和相对原子质量 | 按周期表单元格中的字段区分元素符号、原子序数和相对原子质量。 |
 | [第 77 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=84) | 区分样品含某元素和样品含该元素的单质 | 用元素组成的语言描述物质，再检验资料是否已经证明含有相应的单质。 |
 | [第 80 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=87) | 比较原子模型能解释哪些证据，以及为何需要修订 | 根据原子结构探索的历史区分旧模型能解释的现象与要求修订的新证据。 |

@@ -149,4 +149,4 @@
 
 NASA 收录的 2019 年 3 月 18 日研究稿第 17 页并列近邻距离梯和基于早期宇宙观测的推断。两项练习分别核对观测和共同标尺，并读出逐项排除几何标尺的结果。历史研究的数值按当时条件解读。 [研究稿第 17 页](https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2019/04/STScI-01EVSQTYM6WDN2SSWQ1VFS865S.pdf#page=17)
 
-NASA 哈勃科学页面的距离梯图和微波背景段可用来追溯两条估计各自的输入。 [官网正文](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/)
+NASA 哈勃科学页面的距离梯原图已有正式题组。出版方把同一图提供为无印刷页码的单页 PDF。先从图读出造父变星与超新星的校准关系，再用同次发布所解释的微波背景推断比较模拟结果。题中区间为课堂数据。 [哈勃科学正文](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/) · [官方原图 PDF 第 1 页](https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2016/06/STScI-01EVVGWYP7GDXX26Y43C4GP7XN.jpg/jcr%3Acontent/renditions/STScI-01EVVGWXHGVXSNCBNFEG1R60CE.pdf#page=1) · [NASA 同次发布](https://science.nasa.gov/missions/hubble/nasas-hubble-finds-universe-is-expanding-faster-than-expected/)

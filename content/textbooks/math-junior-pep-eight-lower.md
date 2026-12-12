@@ -1,8 +1,18 @@
 # 人教版八年级下册数学逐页选练
 
-本册已登记的 305 个知识点对应 323 个选练入口，覆盖 163 个不同印刷页。每个入口含基础题和迁移题。学习页依次选择数学、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记的 310 个知识点对应 328 个选练入口，覆盖 165 个不同印刷页。每个入口含基础题和迁移题。学习页依次选择数学、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc)
 
 同一知识点在不同原页可以承担不同任务。例如第 109 页通过分段过程辨认临界点，第 131 页则核算过门槛后只有超出部分改价。第 194 页的体质调查还可以用来区分按规定等级统计与另设训练分组的两种目的。
+
+## 一次函数、音乐时标和数据判读的原题补练
+
+| 印刷页 | 教材原题 | 练习任务 |
+| --- | --- | --- |
+| [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/139.jpg) | 第二十三章 一次函数 · 第132页探究1 · 三种费用取最低与无效交点 | 核对两两交点是否真正改变三种方案中的最低费用 |
+| [第 142 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/149.jpg) | 第二十三章 一次函数 · 第142页拓广探索第10题 · 保持供需时核对一吨换路的净成本 | 通过保留四地供需的成对换路计算净运费差 |
+| [第 146 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/153.jpg) | 综合与实践 音乐与数学 · 第146页活动二任务3 · 对齐旋律图的时间坐标 | 统一时间原点和时间单位后比较两张旋律图 |
+| [第 174 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/181.jpg) | 第二十四章 数据的分析 · 第174页练习第1题 · 按投篮次数合成总体命中率 | 用每组实际尝试次数合成总体命中率 |
+| [第 181 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/188.jpg) | 第二十四章 数据的分析 · 第181页综合运用第4题 · 用箱线图端点检查全员排序说法 | 用两组箱线图的最大最小值检验“每个都更大” |
 
 ## 第十九章　二次根式
 

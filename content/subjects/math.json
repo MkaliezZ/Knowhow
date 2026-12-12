@@ -124606,6 +124606,156 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans",
+      "title": "核对两两交点是否真正改变三种方案中的最低费用",
+      "grade": 8,
+      "band": "初中",
+      "subject": "数学",
+      "unit": "第二十三章 一次函数",
+      "section": "23.4 一次函数的应用",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "比较三种费用在同一用量下的实际最低值，识别哪对相交方案只有相等、并非并列最低，并保留整数条件与并列情形。",
+      "explanation": "在费率门槛和候选交点处分段，每段对同一用量同时比较三项。两项相等时还要检查第三项是否更低。仅有实际最低方案改变的交点才是推荐界限。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二十三章 一次函数",
+          "chapter": "第二十三章 一次函数 · 第132页探究1 · 三种费用取最低与无效交点",
+          "location": "印刷第132页探究1列表给出 A、B 两种分段年卡和 C 种不限次年卡，要求比较三种费用；第133页续要求分情况选择最省方案。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/139.jpg",
+          "diagnostic_questions": [
+            "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans.r144-pep8-p132-basic",
+            "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans.r144-pep8-p132-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan",
+      "title": "通过保留四地供需的成对换路计算净运费差",
+      "grade": 8,
+      "band": "初中",
+      "subject": "数学",
+      "unit": "第二十三章 一次函数",
+      "section": "一次函数 · 拓广探索",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "在两供给点、两需求点各自总量不变时，把一个单位的线路变化写成两增两减，判断总费用的变化及何时所有方案同价。",
+      "explanation": "增加 A 到 C 一单位时，A 到 D 要减一单位，B 到 C 也要减一单位，B 到 D 同时增一单位。净差为两条新增路径的单位价之和减去两条减少路径的单位价之和。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二十三章 一次函数",
+          "chapter": "第二十三章 一次函数 · 第142页拓广探索第10题 · 保持供需时核对一吨换路的净成本",
+          "location": "印刷第142页拓广探索第10题列出两城供给、两乡需求及四条线路的单位费用，要调运使总运费最少。这里从邻近两个可行方案的差额切入检验成本方向。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/149.jpg",
+          "diagnostic_questions": [
+            "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan.r144-pep8-p142-basic",
+            "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan.r144-pep8-p142-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.align-two-melody-time-axes-by-changing-origin-and-time-unit",
+      "title": "统一时间原点和时间单位后比较两张旋律图",
+      "grade": 8,
+      "band": "初中",
+      "subject": "数学",
+      "unit": "综合与实践 音乐与数学",
+      "section": "音乐与数学 · 活动二",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "从相同音符次序的两张图识别时间原点偏移或单位缩放，按统一拍速换算后比较起音点和时长。",
+      "explanation": "要比较同一段旋律，先把每张图的第一声作为计时原点，再把拍数等单位折算成统一时间单位，同时保留各音之间的时间间隔。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "综合与实践 音乐与数学",
+          "chapter": "综合与实践 音乐与数学 · 第146页活动二任务3 · 对齐旋律图的时间坐标",
+          "location": "印刷第146页活动二任务3要求比较同伴所绘旋律曲线是否一致并说明原因；第145页任务2指定起止点、音高及音符对应时长。练习对齐图的时标再判断。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/153.jpg",
+          "diagnostic_questions": [
+            "math.align-two-melody-time-axes-by-changing-origin-and-time-unit.r144-pep8-p146-basic",
+            "math.align-two-melody-time-axes-by-changing-origin-and-time-unit.r144-pep8-p146-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.pool-sports-hit-rates-with-the-actual-number-of-attempts-as-weights",
+      "title": "用每组实际尝试次数合成总体命中率",
+      "grade": 8,
+      "band": "初中",
+      "subject": "数学",
+      "unit": "第二十四章 数据的分析",
+      "section": "方差 · 练习",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "从分组命中数和尝试次数求合计命中率，检验何时可直接平均各组率，避免对不等分母给相同权重。",
+      "explanation": "总体命中率等于各组命中数之和除以各组尝试数之和。每组尝试次数相同时可以直接平均各组率。尝试次数不同时，简单平均未必等于总体率，计算时用实际尝试次数作权重。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二十四章 数据的分析",
+          "chapter": "第二十四章 数据的分析 · 第174页练习第1题 · 按投篮次数合成总体命中率",
+          "location": "印刷第174页练习第1题列出两名运动员每人10组、每组10次的命中数，原任务比较稳定性。本项由同页明确等分母的计数表设计聚合命中率变式，再迁移到不等分母。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/181.jpg",
+          "diagnostic_questions": [
+            "math.pool-sports-hit-rates-with-the-actual-number-of-attempts-as-weights.r144-pep8-p174-basic",
+            "math.pool-sports-hit-rates-with-the-actual-number-of-attempts-as-weights.r144-pep8-p174-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.test-an-all-members-ordering-claim-using-two-boxplot-extremes",
+      "title": "用两组箱线图的最大最小值检验“每个都更大”",
+      "grade": 8,
+      "band": "初中",
+      "subject": "数学",
+      "unit": "第二十四章 数据的分析",
+      "section": "四分位数 · 综合运用",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "在同一单位的两组箱线图中区分中位数较高和任一记录都高于另一组，用上、下端点核实或反驳无交叉排序。",
+      "explanation": "中位数仅描述处于中间的水平。要断定乙组每个数据都大于甲组每个数据，乙的实际最小值必须严格大于甲的实际最大值；反方向的端点就能给出一个反例。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二十四章 数据的分析",
+          "chapter": "第二十四章 数据的分析 · 第181页综合运用第4题 · 用箱线图端点检查全员排序说法",
+          "location": "印刷第181页综合运用第4题列出八年级两个班的身高列表，要求利用四分位数与箱线图比较差异。本题用同任务类型检查组间数据端点与中心比较能各自支持什么。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/188.jpg",
+          "diagnostic_questions": [
+            "math.test-an-all-members-ordering-claim-using-two-boxplot-extremes.r144-pep8-p181-basic",
+            "math.test-an-all-members-ordering-claim-using-two-boxplot-extremes.r144-pep8-p181-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -157950,6 +158100,66 @@
       "unlocks": "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total",
       "strength": "helpful",
       "reason": "地理评价中应区分经济总量与按人口归一的指标。类似地，读贸易表要同时保留总额背景与比重所用的分母。"
+    },
+    {
+      "prerequisite": "math.compare-two-part-cost-plans-with-fixed-charge",
+      "unlocks": "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans",
+      "strength": "helpful",
+      "reason": "先能用同一个用量代入两项费用，再把第三项加入比较并审查每个交点。"
+    },
+    {
+      "prerequisite": "civics.support-a-single-school-proposal-with-specific-evidence",
+      "unlocks": "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans",
+      "strength": "helpful",
+      "reason": "提出选择前先用相同使用要求检验证据，帮助检验便宜方案的结论适用于什么用量。"
+    },
+    {
+      "prerequisite": "math.eliminate-fixed-totals-in-a-two-by-two-transport-cost-model",
+      "unlocks": "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan",
+      "strength": "helpful",
+      "reason": "先由固定供需写出四路运量的联动，再以一次平衡交换分离总价的变化。"
+    },
+    {
+      "prerequisite": "geography.china-transport-network-passenger-freight-cost-and-connection",
+      "unlocks": "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan",
+      "strength": "helpful",
+      "reason": "将不同线路和同一批货物的运输费用同时考虑，有助于解释为什么只换一条线路不能判断总运费。"
+    },
+    {
+      "prerequisite": "math.place-a-rhythmic-sequence-on-an-elapsed-beat-axis",
+      "unlocks": "math.align-two-melody-time-axes-by-changing-origin-and-time-unit",
+      "strength": "helpful",
+      "reason": "先能由乐谱确定音符时刻，再把两张图统一到同一起点和同一时间单位。"
+    },
+    {
+      "prerequisite": "arts.scale-note-durations-with-a-fixed-pulse",
+      "unlocks": "math.align-two-melody-time-axes-by-changing-origin-and-time-unit",
+      "strength": "helpful",
+      "reason": "音乐中的拍点和时值区别帮助确定绘图时是改变时标，还是把原本的音符拉长。"
+    },
+    {
+      "prerequisite": "math.weighted-average-frequency",
+      "unlocks": "math.pool-sports-hit-rates-with-the-actual-number-of-attempts-as-weights",
+      "strength": "helpful",
+      "reason": "先用各条记录的数量作权重，再在尝试次数不同的情况下比较总体命中率和各组率的简单平均。"
+    },
+    {
+      "prerequisite": "english.english-sports-report-distinguish-attempts-hits-and-rate",
+      "unlocks": "math.pool-sports-hit-rates-with-the-actual-number-of-attempts-as-weights",
+      "strength": "helpful",
+      "reason": "体育简报中先区分 attempts 与 successful shots，再跨行汇总两项计数作为整体命中率的分母和分子。"
+    },
+    {
+      "prerequisite": "math.compare-boxplots-for-center-spread-and-asymmetry-on-a-shared-axis",
+      "unlocks": "math.test-an-all-members-ordering-claim-using-two-boxplot-extremes",
+      "strength": "helpful",
+      "reason": "先认识箱、中位线和端点各表示哪类统计量，再选出能检验全称比较的两个端点。"
+    },
+    {
+      "prerequisite": "chinese.align-multiple-source-claims-before-drawing-a-conclusion",
+      "unlocks": "math.test-an-all-members-ordering-claim-using-two-boxplot-extremes",
+      "strength": "helpful",
+      "reason": "阅读材料时保留量的对象和范围，能帮助区分“组的中位数较高”与“组内每个人都较高”。"
     }
   ],
   "questions": [
@@ -475140,6 +475350,166 @@
       "correct": 0,
       "hint": "分别算一期的比例，再核对图上单位与变化的解释。",
       "feedback": "两次科技类数量分别是80和90本，占比分别是40%和25%。总数增长增加了比例的分母，图中件数与百分比要标清。"
+    },
+    {
+      "id": "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans.r144-pep8-p132-basic",
+      "topic": "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "三份练习费用是 A＝x＋20、B＝2x＋10、C＝24，x 是非负整数次数。A、B 在10次时都要30元。10次时哪项推荐成立？",
+      "options": [
+        "A、B 并列且最低。",
+        "C 为24元，低于 A、B 的共同费用30元。",
+        "只知道 A、B 相等，第三项与推荐无关。"
+      ],
+      "correct": 1,
+      "hint": "交点只回答两项相等。再计算同一个横坐标的第三项。",
+      "feedback": "C 为24元。A 与 B 的交点不改变10次时的实际最低方案。"
+    },
+    {
+      "id": "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans.r144-pep8-p132-transfer",
+      "topic": "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "另一表为 A＝2x＋8、B＝x＋14、C＝22，x 为非负整数。已知两两相等可能出现在6、7、8次。哪份最低费用表正确？",
+      "options": [
+        "0—5次 A；6次 A、B并列；7次 B；8次 B、C并列；9次及以上 C。",
+        "0—6次 A；7次 A、C并列；8次及以上 C，B从不最低。",
+        "0—7次 B；8次 B、C并列；9次及以上 A。"
+      ],
+      "correct": 0,
+      "hint": "先同时比较6、7、8次的三项，再看两端。",
+      "feedback": "6次为20、20、22；7次为22、21、22；8次为24、22、22。A、C 的相等点被 B 的更低费用遮住。"
+    },
+    {
+      "id": "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan.r144-pep8-p142-basic",
+      "topic": "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "每吨费用为 A→C 4元、A→D 7元、B→C 3元、B→D 4元。一项可行调整使 A→C 与 B→D 各增1吨，另两条各减1吨。运费怎样变？",
+      "options": [
+        "少3元。",
+        "多2元。",
+        "少2元。"
+      ],
+      "correct": 2,
+      "hint": "算两条新增线路的总单价，减去两条减少线路的总单价。",
+      "feedback": "增加4＋4元，减少7＋3元，净变化是－2元。"
+    },
+    {
+      "id": "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan.r144-pep8-p142-transfer",
+      "topic": "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "A、B各供应5吨与7吨，C、D各需6吨。运价为 A→C 8元、A→D 3元、B→C 7元、B→D 2元（每吨）。只按这四项运量收费。A→C 的整吨量可以在0至5之间。哪项成立？",
+      "options": [
+        "A→C 一定越少越便宜，因为8元是最高单价。",
+        "A→C 每增1吨时四条路线合计变化为零，因此所有可行方案运费相同。",
+        "A→C 必须等于3才能保持两处供给之和不变。"
+      ],
+      "correct": 1,
+      "hint": "比较成对交换的净差，而不是单独盯最贵的一条线路。",
+      "feedback": "净差为8＋2－3－7＝0。各点供需在每次交换中都保持，所有可行整吨方案同价。"
+    },
+    {
+      "id": "math.align-two-melody-time-axes-by-changing-origin-and-time-unit.r144-pep8-p146-basic",
+      "topic": "math.align-two-melody-time-axes-by-changing-origin-and-time-unit",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "同一乐句的三个边界时刻，甲以秒记为0、1、3，乙以秒记为4、5、7。音高顺序一致。怎样比较两图的音符时长？",
+      "options": [
+        "把乙的时间坐标各减4，边界就与甲一致。",
+        "把乙的时间坐标各除4，边界就与甲一致。",
+        "乙第一声标在4秒，因此每个音都比甲长4秒。"
+      ],
+      "correct": 0,
+      "hint": "只改变计时零点时，两个相邻读数的差会改变吗？",
+      "feedback": "乙各减4得到0、1、3。时长仍依次为1秒与2秒。"
+    },
+    {
+      "id": "math.align-two-melody-time-axes-by-changing-origin-and-time-unit.r144-pep8-p146-transfer",
+      "topic": "math.align-two-melody-time-axes-by-changing-origin-and-time-unit",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "两图音高完全相同。甲从0秒起，边界记作0、1、2.5秒。乙从第10拍起，边界标为10、12、15拍，拍速为每分钟120拍。哪项换算可核对两图是否表示同段时长？",
+      "options": [
+        "乙的原数乘2，可直接与甲比较。",
+        "乙先减10，每拍按0.5秒折算，得到0、1、2.5秒。",
+        "乙既写拍数就与秒数没有可比关系。"
+      ],
+      "correct": 1,
+      "hint": "先消去起点差，再把每拍折算成秒。",
+      "feedback": "120拍每分钟，每拍0.5秒。乙的相对拍数0、2、5对应0、1、2.5秒。"
+    },
+    {
+      "id": "math.pool-sports-hit-rates-with-the-actual-number-of-attempts-as-weights.r144-pep8-p174-basic",
+      "topic": "math.pool-sports-hit-rates-with-the-actual-number-of-attempts-as-weights",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "同一运动员两组各投10次，分别命中7次和8次。把两组合起来，总体命中率是多少？",
+      "options": [
+        "15%。",
+        "70%。",
+        "75%。"
+      ],
+      "correct": 2,
+      "hint": "先把两组的总命中数和总投篮数分别加起来。",
+      "feedback": "合计命中15次、投20次，总体命中率是75%。"
+    },
+    {
+      "id": "math.pool-sports-hit-rates-with-the-actual-number-of-attempts-as-weights.r144-pep8-p174-transfer",
+      "topic": "math.pool-sports-hit-rates-with-the-actual-number-of-attempts-as-weights",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "另一份练习表中，第一组投5次进5次，第二组投15次进9次。合并整体命中率是多少？",
+      "options": [
+        "70%。",
+        "80%。",
+        "93.3%。"
+      ],
+      "correct": 0,
+      "hint": "总共投了几次，总共投进了几次？两组大小是否相等？",
+      "feedback": "合计进14次、投20次，是70%。80%是100%与60%的直接平均，并未计入不同的尝试次数。"
+    },
+    {
+      "id": "math.test-an-all-members-ordering-claim-using-two-boxplot-extremes.r144-pep8-p181-basic",
+      "topic": "math.test-an-all-members-ordering-claim-using-two-boxplot-extremes",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "箱线图读到甲组中位数170、最大值182；乙组中位数173、最小值160（单位相同）。能否说乙组每个值都比甲组每个值大？",
+      "options": [
+        "能，因为173比170大。",
+        "不能。甲组最大值182大于乙组最小值160，已经给出反例。",
+        "不能判断，因为只有中位数可用于比较任何两组。"
+      ],
+      "correct": 1,
+      "hint": "用两组实际出现的端点来检验“每个”。",
+      "feedback": "182来自甲，160来自乙。虽然乙的中位数较大，仍不能得到全员排序。"
+    },
+    {
+      "id": "math.test-an-all-members-ordering-claim-using-two-boxplot-extremes.r144-pep8-p181-transfer",
+      "topic": "math.test-an-all-members-ordering-claim-using-two-boxplot-extremes",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "原表摘要按最小值、Q1、中位数、Q3、最大值依次给出：第一组152、158、163、168、174；第二组160、165、170、176、181。哪条可以从这些端点和中位数确定？",
+      "options": [
+        "第二组每个记录都大于第一组每个记录。",
+        "两组记录里160到174之间的每一个整数都实际出现。",
+        "第二组的中位数更大，但第一组的174大于第二组的160。"
+      ],
+      "correct": 2,
+      "hint": "端点能证明至少有某个值出现，无法证明中间所有数都出现。",
+      "feedback": "170大于163。两组实际端点174和160直接反驳全称排序，也不能推出范围内每个整数都有记录。"
     }
   ]
 }

@@ -35023,6 +35023,21 @@
             "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.r130-original-publication-basic",
             "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.q4"
           ]
+        },
+        {
+          "name": "NASA 天文学（高中选修拓展资料）",
+          "volume": "Hubble Science",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Hubble Constant and Tension",
+          "chapter": "宇宙学观测 · NASA 距离梯图及同次发布说明 · PDF 文件第 1 页（原件无印刷页码） · 借同版距离梯图与发布说明比较膨胀率输入和误差",
+          "location": "PDF 文件第 1 页（原件无印刷页码） · NASA 正文中的 2016 年距离梯图有出版方同资产 PDF。左侧是银河系内视差标尺，中间使用同时包含两类距离指标的星系，右侧将远处超新星的距离与红移配合。同次官方发布另述背景辐射和宇宙模型预测。",
+          "reference": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2016/06/STScI-01EVVGWYP7GDXX26Y43C4GP7XN.jpg/jcr%3Acontent/renditions/STScI-01EVVGWXHGVXSNCBNFEG1R60CE.pdf#page=1",
+          "reader": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/",
+          "diagnostic_questions": [
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.nasa-distance-ladder-file1-basic",
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.nasa-distance-ladder-file1-transfer"
+          ]
         }
       ]
     },
@@ -40787,6 +40802,151 @@
           "diagnostic_questions": [
             "physics.follow-the-output-force-from-one-lever-to-the-input-of-a-second-lever.r141-pep-eight-p110-basic",
             "physics.follow-the-output-force-from-one-lever-to-the-input-of-a-second-lever.r141-pep-eight-p110-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.test-a-planetary-model-with-residuals-relative-to-observational-precision",
+      "subject": "物理",
+      "title": "把轨道预测偏差与观测精度放在同一尺度核验",
+      "grade": 10,
+      "band": "高中",
+      "unit": "行星的运动",
+      "section": "第七章 万有引力与宇宙航行第 1 节 · 开普勒的观测与模型",
+      "source": "moe-senior-physics-2025",
+      "goal": "用同单位的角度比较预测和观测，并说明重复超出误差时如何继续检验。",
+      "explanation": "先核对时刻、角度单位、观测误差和计算输入。多个独立观测的偏差在相似轨道位置重复出现并超过典型测量误差时，旧模型需要检查。可以固定候选模型，然后比较它们对未参与拟合的观测给出的预测。",
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "行星的运动",
+          "chapter": "第七章 万有引力与宇宙航行第 1 节 · 开普勒的观测与模型 · 印刷第 48 页 · 把轨道预测偏差与观测精度放在同一尺度核验",
+          "location": "印刷第 48 页 · 开普勒史料保留圆轨道计算与第谷观测之间的角度偏差。相邻印刷第47页给出观测精度的背景。",
+          "reference": "https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=53",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=55baa3cc-156f-4358-8e28-bfa21a864450&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.test-a-planetary-model-with-residuals-relative-to-observational-precision.pep-r2-p48-basic",
+            "physics.test-a-planetary-model-with-residuals-relative-to-observational-precision.pep-r2-p48-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.trace-a-distance-scale-error-through-a-circular-orbit-mass-estimate",
+      "subject": "物理",
+      "title": "用半径的三次方追踪轨道称量中的距离偏差",
+      "grade": 10,
+      "band": "高中",
+      "unit": "万有引力理论的成就",
+      "section": "第七章 万有引力与宇宙航行第 3 节 · 计算天体质量",
+      "source": "moe-senior-physics-2025",
+      "goal": "在同一个中心天体模型中区分真实轨道半径差异与测距尺度误差。",
+      "explanation": "用一致单位将圆轨道半径与周期代入 M＝4π²r³/(GT²)。不同轨道的 r 和 T 一起变化。同一轨道的周期读数保持原值，而距离尺度偏高时，质量估计会被距离尺度的三次方放大。",
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "万有引力理论的成就",
+          "chapter": "第七章 万有引力与宇宙航行第 3 节 · 计算天体质量 · 印刷第 56 页 · 用半径的三次方追踪轨道称量中的距离偏差",
+          "location": "印刷第 56 页 · 计算天体质量一节给出圆轨道质量估计式，思考栏要求换用不同卫星或行星数据比较结果。",
+          "reference": "https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=61",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=55baa3cc-156f-4358-8e28-bfa21a864450&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.trace-a-distance-scale-error-through-a-circular-orbit-mass-estimate.pep-r2-p56-basic",
+            "physics.trace-a-distance-scale-error-through-a-circular-orbit-mass-estimate.pep-r2-p56-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.identify-which-angular-speed-is-fixed-when-comparing-circular-motion",
+      "subject": "物理",
+      "title": "用角速度是否固定解释圆周速度的两种比较",
+      "grade": 10,
+      "band": "高中",
+      "unit": "宇宙航行",
+      "section": "第七章 万有引力与宇宙航行第 4 节 · 练习与应用第 1 题",
+      "source": "moe-senior-physics-2025",
+      "goal": "比较半径变化时先判断转动装置的角速度已给定，还是轨道角速度须由引力约束。",
+      "explanation": "匀速圆周运动都满足 v＝ωr。同一转盘上固定点具有相同角速度。围绕同一中心天体的理想圆轨道速度满足 v²r＝GM，因此选择更大半径的轨道时，角速度随之调整。",
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "宇宙航行",
+          "chapter": "第七章 万有引力与宇宙航行第 4 节 · 练习与应用第 1 题 · 印刷第 64 页 · 用角速度是否固定解释圆周速度的两种比较",
+          "location": "印刷第 64 页 · 题目并列 v＝ωr 与同一中心天体的圆轨道速度关系，要求找出两个半径推论采用的条件。",
+          "reference": "https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=69",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=55baa3cc-156f-4358-8e28-bfa21a864450&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.identify-which-angular-speed-is-fixed-when-comparing-circular-motion.pep-r2-p64-basic",
+            "physics.identify-which-angular-speed-is-fixed-when-comparing-circular-motion.pep-r2-p64-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.estimate-mean-planet-density-from-a-near-surface-circular-period",
+      "subject": "物理",
+      "title": "用近表面圆轨道周期比较行星的平均密度",
+      "grade": 10,
+      "band": "高中",
+      "unit": "万有引力与宇宙航行",
+      "section": "第七章 万有引力与宇宙航行 · 复习与提高 B 组第 2 题",
+      "source": "moe-senior-physics-2025",
+      "goal": "把球体平均密度代入圆轨道周期，并判断半径能何时消去。",
+      "explanation": "近表面圆轨道用同一个 R 近似表示行星半径与轨道半径。把 M＝4πρR³/3 代入 T²＝4π²R³/(GM)，得到 ρT²＝3π/G。若轨道明显高于表面，要保留轨道半径 r 和行星半径 R，为密度估计加入 (r/R)³。",
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "万有引力与宇宙航行",
+          "chapter": "第七章 万有引力与宇宙航行 · 复习与提高 B 组第 2 题 · 印刷第 71 页 · 用近表面圆轨道周期比较行星的平均密度",
+          "location": "印刷第 71 页 · 复习题以近行星表面的卫星为例，让学生把平均密度与圆轨道周期写在同一恒量关系中。",
+          "reference": "https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=76",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=55baa3cc-156f-4358-8e28-bfa21a864450&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.estimate-mean-planet-density-from-a-near-surface-circular-period.pep-r2-p71-basic",
+            "physics.estimate-mean-planet-density-from-a-near-surface-circular-period.pep-r2-p71-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.calculate-the-time-between-planetary-oppositions-from-relative-orbital-turns",
+      "subject": "物理",
+      "title": "用相对转数计算地外行星的相邻冲日间隔",
+      "grade": 10,
+      "band": "高中",
+      "unit": "万有引力与宇宙航行",
+      "section": "第七章 万有引力与宇宙航行 · 复习与提高 B 组第 6 题",
+      "source": "moe-senior-physics-2025",
+      "goal": "先用各自行星的公转周期转成相对转数，再求地球追上一整圈所需时间。",
+      "explanation": "在同向、近圆、共面模型中，同一位置关系复现意味着地球相对外行星多转一圈。两者每年的转数是各自周期的倒数。相邻冲日间隔是这两个转数差的倒数。",
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "万有引力与宇宙航行",
+          "chapter": "第七章 万有引力与宇宙航行 · 复习与提高 B 组第 6 题 · 印刷第 72 页 · 用相对转数计算地外行星的相邻冲日间隔",
+          "location": "印刷第 72 页 · 复习题给出地球与各地外行星的轨道半径表，并要求从冲日几何关系计算相邻冲日的时间间隔。",
+          "reference": "https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=77",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=55baa3cc-156f-4358-8e28-bfa21a864450&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.calculate-the-time-between-planetary-oppositions-from-relative-orbital-turns.pep-r2-p72-basic",
+            "physics.calculate-the-time-between-planetary-oppositions-from-relative-orbital-turns.pep-r2-p72-transfer"
           ]
         }
       ]
@@ -48496,6 +48656,78 @@
       "unlocks": "physics.follow-the-output-force-from-one-lever-to-the-input-of-a-second-lever",
       "strength": "helpful",
       "reason": "从实物中分部件定位支点和施力点，避免误把两个支点当作同一支点。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "physics.test-a-planetary-model-with-residuals-relative-to-observational-precision",
+      "strength": "helpful",
+      "reason": "先分别检查仪器读数、重复波动和可校正步骤，再判断轨道预测持续不符的意义。"
+    },
+    {
+      "prerequisite": "math.compare-instrument-tuning-errors-under-a-given-relative-tolerance",
+      "unlocks": "physics.test-a-planetary-model-with-residuals-relative-to-observational-precision",
+      "strength": "helpful",
+      "reason": "把预测偏差和观测误差写成可比较的尺度，明确超过多少才有理由继续审查。"
+    },
+    {
+      "prerequisite": "physics.infer-a-central-body-mass-from-an-observed-nearly-circular-orbit",
+      "unlocks": "physics.trace-a-distance-scale-error-through-a-circular-orbit-mass-estimate",
+      "strength": "helpful",
+      "reason": "先从近圆轨道的周期和半径构造质量估计式，再单独检查测距误差如何传入。"
+    },
+    {
+      "prerequisite": "math.rewrite-positive-base-rational-powers-as-roots-and-integer-powers",
+      "unlocks": "physics.trace-a-distance-scale-error-through-a-circular-orbit-mass-estimate",
+      "strength": "helpful",
+      "reason": "把轨道半径的倍率和周期的倍率分别取幂，才能比较两条记录推得的质量。"
+    },
+    {
+      "prerequisite": "physics.circular-orbit-speed-period",
+      "unlocks": "physics.identify-which-angular-speed-is-fixed-when-comparing-circular-motion",
+      "strength": "helpful",
+      "reason": "用同一中心天体的圆轨道速度和周期关系，找出改变轨道半径时不再固定的量。"
+    },
+    {
+      "prerequisite": "math.inverse-proportion-invariant-product",
+      "unlocks": "physics.identify-which-angular-speed-is-fixed-when-comparing-circular-motion",
+      "strength": "helpful",
+      "reason": "把固定中心质量下的 v²r 看成不变乘积，判断半径与速度平方的变化方向。"
+    },
+    {
+      "prerequisite": "physics.infer-a-central-body-mass-from-an-observed-nearly-circular-orbit",
+      "unlocks": "physics.estimate-mean-planet-density-from-a-near-surface-circular-period",
+      "strength": "helpful",
+      "reason": "先理解利用同一轨道中心距和周期估算质量，再把该质量与独立的行星体积相联系。"
+    },
+    {
+      "prerequisite": "math.space-derive-sphere-area-and-volume-outputs-from-radius-and-diameter",
+      "unlocks": "physics.estimate-mean-planet-density-from-a-near-surface-circular-period",
+      "strength": "helpful",
+      "reason": "用半径计算球体体积，避免把卫星的轨道半径直接套作行星自身半径。"
+    },
+    {
+      "prerequisite": "physics.apply-kepler-period-scaling-to-semimajor-axes-with-a-common-central-mass",
+      "unlocks": "physics.calculate-the-time-between-planetary-oppositions-from-relative-orbital-turns",
+      "strength": "helpful",
+      "reason": "先用同一中心天体的周期尺度关系由轨道半径估公转周期，再把周期转换成相对转数。"
+    },
+    {
+      "prerequisite": "math.trig-rotate-project-and-shift-from-angular-speed",
+      "unlocks": "physics.calculate-the-time-between-planetary-oppositions-from-relative-orbital-turns",
+      "strength": "helpful",
+      "reason": "从每单位时间累计的角度判断两条转动相位何时再次相合。"
+    },
+    {
+      "prerequisite": "physics.test-a-planetary-model-with-residuals-relative-to-observational-precision",
+      "unlocks": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+      "strength": "helpful",
+      "reason": "把轨道观测中先比较偏差与测量精度的办法用于两条宇宙膨胀率估计。"
+    },
+    {
+      "prerequisite": "math.stat-preselect-a-decision-threshold-and-report-uncertainty-when-a-sample-is-near-it",
+      "unlocks": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+      "strength": "helpful",
+      "reason": "使用明确的误差范围和判断口径描述推断结果，避免把两个中心值直接当作最终结论。"
     }
   ],
   "questions": [
@@ -98455,6 +98687,182 @@
       "feedback": "第一级输出力为5×8÷2＝20 N。第二级输出力为20×1.5÷3＝10 N。",
       "id": "physics.follow-the-output-force-from-one-lever-to-the-input-of-a-second-lever.r141-pep-eight-p110-transfer",
       "topic": "physics.follow-the-output-force-from-one-lever-to-the-input-of-a-second-lever",
+      "transfer": true
+    },
+    {
+      "type": "choice",
+      "prompt": "按教材的证据思路，一组旧观测的典型误差约为2角分。圆轨道模型在同类轨道位置多次比观测偏大约8角分，时间标记已经复核。哪种判断恰当？",
+      "options": [
+        "8角分的重复偏差值得进一步检查模型假设，同时核对仪器和计算。",
+        "2角分是每次预测与观测之差，8角分全部来自随机读数。",
+        "圆轨道更规则，应把观测都替换成预测。"
+      ],
+      "correct": 0,
+      "hint": "比较偏差和典型误差，还要检查偏差是否在类似位置复现。",
+      "feedback": "8角分大于典型观测误差，且偏差在类似位置重复出现。证据足以支持继续检验，具体原因仍需核对。",
+      "id": "physics.test-a-planetary-model-with-residuals-relative-to-observational-precision.pep-r2-p48-basic",
+      "topic": "physics.test-a-planetary-model-with-residuals-relative-to-observational-precision"
+    },
+    {
+      "type": "choice",
+      "prompt": "圆模型和椭圆模型都用前三次观测拟合。另有四次观测未参与拟合，典型误差约2角分。应采用哪种检验？",
+      "options": [
+        "把四次新观测加入拟合后，就用训练误差判定哪个模型肯定正确。",
+        "先固定两模型的参数，分别预测这四次角位置，再比较偏差与误差范围。",
+        "只比较两种轨道图的长度，看哪一张图更接近圆。"
+      ],
+      "correct": 1,
+      "hint": "留出同一批数据作为两模型的独立检验对象。",
+      "feedback": "对未用于调参的时刻做同口径预测，可以检验已拟合模型是否能解释新观测。",
+      "id": "physics.test-a-planetary-model-with-residuals-relative-to-observational-precision.pep-r2-p48-transfer",
+      "topic": "physics.test-a-planetary-model-with-residuals-relative-to-observational-precision",
+      "transfer": true
+    },
+    {
+      "type": "choice",
+      "prompt": "课堂轨道表中，探测体甲离中心的距离是乙的4倍，周期为乙的8倍。用同一套单位和教材质量式，它们能否给出相同中心质量？",
+      "options": [
+        "不能，甲估出的质量为乙的4倍。",
+        "可以，4³与8²均为64，两个倍率正好抵消。",
+        "不能，甲估出的质量为乙的64倍。"
+      ],
+      "correct": 1,
+      "hint": "对半径倍率取三次方，对周期倍率取二次方。",
+      "feedback": "两条轨道的 r³/T² 相同，其余因子也相同，因此由圆轨道模型反推的质量一致。",
+      "id": "physics.trace-a-distance-scale-error-through-a-circular-orbit-mass-estimate.pep-r2-p56-basic",
+      "topic": "physics.trace-a-distance-scale-error-through-a-circular-orbit-mass-estimate"
+    },
+    {
+      "type": "choice",
+      "prompt": "同一条轨道的半径因标尺换算误写成原来的1.10倍，周期记录无误。质量估计与正确值相比怎样变化？",
+      "options": [
+        "变成1.10倍。",
+        "变成1.21倍。",
+        "变成1.331倍。"
+      ],
+      "correct": 2,
+      "hint": "只改质量式里含轨道半径的因子。",
+      "feedback": "周期未变化，质量估计随半径误差放大到1.10³＝1.331倍。",
+      "id": "physics.trace-a-distance-scale-error-through-a-circular-orbit-mass-estimate.pep-r2-p56-transfer",
+      "topic": "physics.trace-a-distance-scale-error-through-a-circular-orbit-mass-estimate",
+      "transfer": true
+    },
+    {
+      "type": "choice",
+      "prompt": "转盘上两个点随盘一起匀速转动，乙到轴心的距离是甲的2倍。同时比较同一行星的两个自然圆轨道，外轨半径为内轨的2倍。哪项说明正确？",
+      "options": [
+        "转盘乙更慢，外轨也更慢。",
+        "转盘乙更快，外轨同样更快，因为两处角速度都固定。",
+        "转盘乙速度更大，外轨速度更小，只有转盘上的比较固定了角速度。"
+      ],
+      "correct": 2,
+      "hint": "分别判断两种情况下是否有条件让角速度保持相同。",
+      "feedback": "刚性转盘上各点角速度相同。自然圆轨道上，中心天体给定后 v²r 保持同一数值。",
+      "id": "physics.identify-which-angular-speed-is-fixed-when-comparing-circular-motion.pep-r2-p64-basic",
+      "topic": "physics.identify-which-angular-speed-is-fixed-when-comparing-circular-motion"
+    },
+    {
+      "type": "choice",
+      "prompt": "在模拟中把同一中心天体的圆轨道半径增为4倍。由引力条件应得到怎样的线速度和角速度？",
+      "options": [
+        "线速度为原来的1/2，角速度为原来的1/8。",
+        "线速度为原来的4倍，角速度不变。",
+        "线速度为原来的1/4，角速度为原来的1/16。"
+      ],
+      "correct": 0,
+      "hint": "先由 v²r 不变比较线速度，再用 ω＝v/r。",
+      "feedback": "半径增为4倍使速度平方减为1/4。把减半后的线速度除以增到4倍的半径，角速度为1/8。",
+      "id": "physics.identify-which-angular-speed-is-fixed-when-comparing-circular-motion.pep-r2-p64-transfer",
+      "topic": "physics.identify-which-angular-speed-is-fixed-when-comparing-circular-motion",
+      "transfer": true
+    },
+    {
+      "type": "choice",
+      "prompt": "两个球形行星各有一颗极近表面的圆轨道卫星。甲星卫星的周期是乙星的2倍。在教材近似条件下，甲星的平均密度是乙星的多少？",
+      "options": [
+        "1/4。",
+        "1/2。",
+        "4倍。"
+      ],
+      "correct": 0,
+      "hint": "同一常数对应的是平均密度乘周期的平方。",
+      "feedback": "周期增至2倍时，周期平方增至4倍。密度在其余条件相同的近表面模型中降为1/4。",
+      "id": "physics.estimate-mean-planet-density-from-a-near-surface-circular-period.pep-r2-p71-basic",
+      "topic": "physics.estimate-mean-planet-density-from-a-near-surface-circular-period"
+    },
+    {
+      "type": "choice",
+      "prompt": "对同一球形行星，一颗卫星轨道半径为行星半径的2倍。若仍用近表面式 ρ＝3π/(GT²)，会把该行星的平均密度估成多少？",
+      "options": [
+        "等于真实密度，因为观测到了准确的周期。",
+        "真实密度的1/8，因为把轨道半径与行星半径混为同一个量。",
+        "真实密度的8倍，因为高处的同一卫星速度更小。"
+      ],
+      "correct": 1,
+      "hint": "使用观测周期推质量时的半径来自轨道，计算行星体积时的半径来自天体。",
+      "feedback": "按观测轨道应得到 ρ＝3π(r/R)³/(GT²)。漏掉 (r/R)³＝8 会使近地近似结果成为实值的1/8。",
+      "id": "physics.estimate-mean-planet-density-from-a-near-surface-circular-period.pep-r2-p71-transfer",
+      "topic": "physics.estimate-mean-planet-density-from-a-near-surface-circular-period",
+      "transfer": true
+    },
+    {
+      "type": "choice",
+      "prompt": "课堂简化模型里，地球公转周期为1年，某地外行星公转周期为2年，两者同向绕日。若此刻冲日，下次冲日约过多久？",
+      "options": [
+        "半年。",
+        "1年。",
+        "2年。"
+      ],
+      "correct": 2,
+      "hint": "地球每年转一圈，外行星每年转半圈，相对它要补一整圈。",
+      "feedback": "二者相对转数为每年半圈。相对完成一整圈需要2年。",
+      "id": "physics.calculate-the-time-between-planetary-oppositions-from-relative-orbital-turns.pep-r2-p72-basic",
+      "topic": "physics.calculate-the-time-between-planetary-oppositions-from-relative-orbital-turns"
+    },
+    {
+      "type": "choice",
+      "prompt": "以1年为地球周期，甲、乙两颗外行星的周期分别为3年与5年。按同向近圆模型，哪颗外行星的两次相邻冲日间隔更短？",
+      "options": [
+        "乙更短，地球每年相对乙多转4/5圈，相对甲只多转2/3圈。",
+        "甲更短，公转周期小的行星一定更快再次冲日。",
+        "两者一样，地球公转周期都取1年。"
+      ],
+      "correct": 0,
+      "hint": "分别用地球每年的转数减去甲和乙各自每年的转数。",
+      "feedback": "地球相对乙追赶得更快，需要的间隔是5/4年。地球相对甲追一圈需3/2年。",
+      "id": "physics.calculate-the-time-between-planetary-oppositions-from-relative-orbital-turns.pep-r2-p72-transfer",
+      "topic": "physics.calculate-the-time-between-planetary-oppositions-from-relative-orbital-turns",
+      "transfer": true
+    },
+    {
+      "type": "choice",
+      "prompt": "NASA 距离梯图中，哪些星系帮助把视差确定的造父变星标尺接到更远距离使用的 Ia 型超新星标尺上？",
+      "options": [
+        "处在中间的星系，其中同时有造父变星和 Ia 型超新星。",
+        "图最右侧只标出超新星的星系，它们把微波背景直接换算成视差。",
+        "图最左侧的太阳，它以光速代替了一切距离标尺。"
+      ],
+      "correct": 0,
+      "hint": "沿图从左向右找到同一个星系同时标出的两类距离指标。",
+      "feedback": "两类指标出现在同一批中间星系中，便可把已校准的造父变星距离用于确定 Ia 型超新星的标尺。",
+      "id": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.nasa-distance-ladder-file1-basic",
+      "topic": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "prompt": "根据 NASA 在同次发布中对距离梯和背景辐射两条路线的说明，课堂模拟给出同单位参数。距离梯区间为[71，75]，基于某模型的背景辐射区间为[67，69]，两区间的置信口径相同。该怎样写报告？",
+      "options": [
+        "两区间没有交集，足以确定某一种新粒子的存在。",
+        "注明在给定模型和误差口径下两区间分离，再复核距离标尺的校准与背景辐射所用模型。",
+        "两个结果用相同单位，可以取中点平均并删去校准记录。"
+      ],
+      "correct": 1,
+      "hint": "指出区间的关系，也把两条路径中各自依赖的条件分开保留。",
+      "feedback": "区间分离描述了题设条件下的差异。成因判断仍需要检验校准、不确定度和背景辐射推断所依赖的模型。",
+      "id": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.nasa-distance-ladder-file1-transfer",
+      "topic": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+      "textbook_only": true,
       "transfer": true
     }
   ]

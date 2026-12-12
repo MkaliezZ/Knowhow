@@ -10,3 +10,11 @@
 | [美国国家标准与技术研究院《工程统计手册》第5章 PDF 第 352 页](https://www.itl.nist.gov/div898/handbook/toolaids/pff/pri.pdf#page=352) | 用独立记录复核超出校准范围的预测 | 第5.5.9.9.8节区分区间内估计和外推，要求另外收集真实测量作确认。题目另给校准区间和两种介质的模拟记录。 |
 | [库珀联盟提供的 OpenStax《Chemistry 2e》节选 PDF印刷第 326 页](https://moodle.cooper.edu/pluginfile.php/72435/mod_resource/content/15/Chemistry2e-OpenStax-reduced-size.pdf#page=286) | 按核电荷和半径口径解释等电子系列 | 第6.5节用具有相同电子数的离子展示核电荷与离子尺度的关系，并区分共价半径和离子半径。练习用于检查混表比较口径。 |
 | [库珀联盟提供的 OpenStax《Chemistry 2e》节选 PDF印刷第 203 页](https://moodle.cooper.edu/pluginfile.php/72435/mod_resource/content/15/Chemistry2e-OpenStax-reduced-size.pdf#page=213) | 按所需份数判断哪类材料先用尽 | 第4.4节图4.13用三明治配料表示先耗尽的一项，正文将现有份额与计量需求配对。练习只用抽象符号和题给数量。 |
+
+## 材料台账和摩尔换算的纸面判读
+
+| 年级与资料 | 活动 | 读取的字段 |
+| --- | --- | --- |
+| 12 年级 · [美国环境保护署（固体废物统计）印刷第4页](https://www.epa.gov/sites/default/files/2020-11/documents/2018_ff_fact_sheet.pdf#page=4) | 按固废统计表脚注区分缺测值与可忽略量 | EPA 2018 年事实表表1按材料和去向分栏，脚注分别定义破折号与可忽略值。练习另给台账用于纸面核算。 |
+| 12 年级 · [美国地质调查局（矿产统计）印刷第40页](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=44) | 分开读取旧废铝在回收来源和表观消费中的比例 | 只读 USGS 2026 年版报告铝章的 Recycling 段和表观消费栏，数字用于分母核对。 |
+| 10 年级 · [国际计量局（单位定义配套资料）印刷第3页](https://www.bipm.org/documents/20126/41489679/SI-App2-mole.pdf#page=3) | 保留物质的量换算粒子数时的相对不确定度 | 只读国际计量局附件第4节引言关于 N＝nNₐ 及精确常数的说明。题内数据是书面换算示例。 |

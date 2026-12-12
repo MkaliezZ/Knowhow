@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_verified_chinese_english_biology_and_geography_page_practice",
+  "latest_verified_batch": "extend_verified_mathematics_physics_chemistry_and_history_page_practice",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -79196,8 +79196,409 @@
       }
     }
   },
+  "extend_verified_mathematics_physics_chemistry_and_history_page_practice": {
+    "baseline_commit": "13fd374f2f7b2409ae4029817d0643fb21aa57c6",
+    "previous": {
+      "topics": 24715,
+      "diagnostic_questions": 133858,
+      "links": 35221,
+      "cross_subject_links": 5727
+    },
+    "current": {
+      "topics": 24736,
+      "diagnostic_questions": 133902,
+      "links": 35265,
+      "cross_subject_links": 5749
+    },
+    "activities": 22,
+    "scope": "数学、物理、化学、历史增补原页选练。",
+    "priority_nine": {
+      "topics": 8700,
+      "paired": 8700,
+      "diagnostic_questions": 99676
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 1,
+    "strict_book_gaps_before": 1672,
+    "strict_book_gaps_after": 1671,
+    "closures_by_subject": {
+      "物理": 1
+    },
+    "volume_coverage": {
+      "priority_nine": 163,
+      "other_eight": 1508
+    },
+    "sources": {
+      "math": {
+        "proof": {
+          "freeze": "a64077756845e390bec6c5bd4c5f00d2922f497a33012c35f45fc3e865a264df",
+          "append": "c3ee3bc05ccbd700f2aa8621847294ec0ffebaea537292d80c7ddea92d0e2136",
+          "verified": "5eac7b1425c35ddd8d0a3f14303d04cf57b89898f2195882ce3d6c8017a1a3da",
+          "activities": 5,
+          "new_questions": 10,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/139.jpg",
+            "printed_page": 132,
+            "file_page": 139,
+            "sha256": "f0850b7643c1cc595cf39dfac781f74284a33e458eaa9f8ba326e9bc0dbcf5a1"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/149.jpg",
+            "printed_page": 142,
+            "file_page": 149,
+            "sha256": "e31a015f777c96382cc7a0c87e0dd3594626a775bff2b35614cd06e40d3df58b"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/153.jpg",
+            "printed_page": 146,
+            "file_page": 153,
+            "sha256": "658dc7f52c407d376431688c8f8d13456e01f0d3dc41ea5bab1339272201969f"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/181.jpg",
+            "printed_page": 174,
+            "file_page": 181,
+            "sha256": "fb3f652f0a892242aacda7b73cb26da68220d08f6e3ca2e8aee405ef4859bf81"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/188.jpg",
+            "printed_page": 181,
+            "file_page": 188,
+            "sha256": "a4e4e66b7b1c3d65ea30bf2d226cd058746e561b69d2dc096817ed168d1a8c11"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "人教版（2022课标）",
+            "volume": "八年级下册",
+            "registered_topics": 310,
+            "observation_only": 0,
+            "with_page_reference": 310,
+            "with_page_anchored_practice": 310,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 10,
+        "cross_subject_links": 5
+      },
+      "physics": {
+        "proof": {
+          "freeze": "af66800d4eda87c85a5562da2992ebcc875286aaf8778532224c361828efa198",
+          "append": "bd885952beebf75f1e232a70881eba8ba97fef539b7491d550484cb44ecd8ad6",
+          "verified": "395e232878d9c9198ac07c76bf607236a717b04aeb839989273754109e899882",
+          "activities": 6,
+          "new_questions": 12,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=53",
+            "printed_page": 48,
+            "file_page": 53,
+            "sha256": "367414e1cffd74c8f9a4d3ceac666f675a2b005f31c558449ebbef4f70183d8e"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=61",
+            "printed_page": 56,
+            "file_page": 61,
+            "sha256": "367414e1cffd74c8f9a4d3ceac666f675a2b005f31c558449ebbef4f70183d8e"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=69",
+            "printed_page": 64,
+            "file_page": 69,
+            "sha256": "367414e1cffd74c8f9a4d3ceac666f675a2b005f31c558449ebbef4f70183d8e"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=76",
+            "printed_page": 71,
+            "file_page": 76,
+            "sha256": "367414e1cffd74c8f9a4d3ceac666f675a2b005f31c558449ebbef4f70183d8e"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=77",
+            "printed_page": 72,
+            "file_page": 77,
+            "sha256": "367414e1cffd74c8f9a4d3ceac666f675a2b005f31c558449ebbef4f70183d8e"
+          }
+        ],
+        "unprinted_file_pages": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2016/06/STScI-01EVVGWYP7GDXX26Y43C4GP7XN.jpg/jcr%3Acontent/renditions/STScI-01EVVGWXHGVXSNCBNFEG1R60CE.pdf#page=1",
+            "file_page": 1,
+            "sha256": "7b54944c715c390210d547fb1cb8b6c0069c6844ce9b4cebffe1d884de3a29a9"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "物理",
+            "edition": "NASA 天文学（高中选修拓展资料）",
+            "volume": "Hubble Science",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "物理",
+            "edition": "人教版（2017课标）",
+            "volume": "必修第二册",
+            "registered_topics": 78,
+            "observation_only": 0,
+            "with_page_reference": 78,
+            "with_page_anchored_practice": 78,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 12,
+        "cross_subject_links": 6
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "5c3e6274ca2a6284e080cc684370f4ab5fd818f462c308fd1bb569fedc9a540e",
+          "append": "13827fcb8aeda412b124380d4d528e44cf21140f74930958cada9d3f2ec4034c",
+          "verified": "6b5ed5d9d6fa95dba8f772709360647cd85ff2d40d724039093931dd0990b2de",
+          "activities": 5,
+          "new_questions": 10,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://www.bipm.org/documents/20126/41489679/SI-App2-mole.pdf#page=3",
+            "printed_page": 3,
+            "file_page": 3,
+            "sha256": "b8210b04513c49c7311db85128d9ca548f82f41e5d242dad0007369bbaa61a55"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/80.jpg",
+            "printed_page": 73,
+            "file_page": 80,
+            "sha256": "7ceda54c89e90b906b674999e969e39dba4710bff312de3f744452232eb5198a"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/107.jpg",
+            "printed_page": 102,
+            "file_page": 107,
+            "sha256": "253a46887dcb50aec7ff360830ed1408a787c3a73b0f21d0c0e7dca3b8e93d0f"
+          },
+          {
+            "url": "https://www.epa.gov/sites/default/files/2020-11/documents/2018_ff_fact_sheet.pdf#page=4",
+            "printed_page": 4,
+            "file_page": 4,
+            "sha256": "94f6dde3c23054319c89fde6b19e8230d150a0b5e45088a9aace4a1fd5cdcd75"
+          },
+          {
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=44",
+            "printed_page": 40,
+            "file_page": 44,
+            "sha256": "5a97a6a0991941b9f583c0402c6ab6fae30b48a175cdaea6666ea43e504f93bc"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "化学",
+            "edition": "人教版（2017课标）",
+            "volume": "必修第一册",
+            "registered_topics": 72,
+            "observation_only": 0,
+            "with_page_reference": 72,
+            "with_page_anchored_practice": 72,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "化学",
+            "edition": "人教版（2022课标）",
+            "volume": "九年级上册",
+            "registered_topics": 84,
+            "observation_only": 0,
+            "with_page_reference": 84,
+            "with_page_anchored_practice": 84,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "化学",
+            "edition": "国际计量局（单位定义配套资料）",
+            "volume": "SI Brochure Appendix 2 · Mise en pratique for the mole（2025第二版）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "化学",
+            "edition": "美国地质调查局（矿产统计）",
+            "volume": "Mineral Commodity Summaries 2026 · Version 1.2",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "化学",
+            "edition": "美国环境保护署（固体废物统计）",
+            "volume": "Advancing Sustainable Materials Management · 2018 Fact Sheet",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 10,
+        "cross_subject_links": 5
+      },
+      "history": {
+        "proof": {
+          "freeze": "094bb925ae42b3501f7724f336386b5cf86c33360381377a23777bc0d9e12a99",
+          "append": "e942788d5c3998634a09f8809b5ece170493d87dc893494d65a16180682a3198",
+          "verified": "18fa0cbacbd8262253413cfdd84e84b1d623b43dfeba328be50e3925ab2c2b26",
+          "activities": 6,
+          "new_questions": 12,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b21d337a-5bd5-4753-a515-013eb789656c.t/zh-CN/1772437411374/transcode/image/108.jpg",
+            "printed_page": 103,
+            "file_page": 108,
+            "sha256": "fde298090c63931474187140ec930f4b5f3a855c6164645af915de062047e20b"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b21d337a-5bd5-4753-a515-013eb789656c.t/zh-CN/1772437411374/transcode/image/28.jpg",
+            "printed_page": 23,
+            "file_page": 28,
+            "sha256": "727813b3d5cdc6ad53231bf65cf908a809cabd535f6d8eb879a53368ce680d3b"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b21d337a-5bd5-4753-a515-013eb789656c.t/zh-CN/1772437411374/transcode/image/32.jpg",
+            "printed_page": 27,
+            "file_page": 32,
+            "sha256": "32c63241d6672d2c6df6da3bf745bc44001622aa1f74a4e78687467806bf7d07"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b21d337a-5bd5-4753-a515-013eb789656c.t/zh-CN/1772437411374/transcode/image/37.jpg",
+            "printed_page": 32,
+            "file_page": 37,
+            "sha256": "2b9411d46b7dd739373231e44b0f350751c4453c0e6266ee3c87b0fd9fa77773"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b21d337a-5bd5-4753-a515-013eb789656c.t/zh-CN/1772437411374/transcode/image/12.jpg",
+            "printed_page": 7,
+            "file_page": 12,
+            "sha256": "67c94721b43484021e97c21bac82162c7c1fcf68d6c0b4b8dc65d1fe26d0b4e7"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b21d337a-5bd5-4753-a515-013eb789656c.t/zh-CN/1772437411374/transcode/image/101.jpg",
+            "printed_page": 96,
+            "file_page": 101,
+            "sha256": "58b08cd7b49a2e02e05fdae1a7c7a51cfaeece66f6c70a80521255678a1ce184"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "历史",
+            "edition": "统编版（2018年审定）",
+            "volume": "九年级下册",
+            "registered_topics": 135,
+            "observation_only": 0,
+            "with_page_reference": 135,
+            "with_page_anchored_practice": 135,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 12,
+        "cross_subject_links": 6
+      }
+    },
+    "new_topics": 21,
+    "new_questions": 44,
+    "new_links": 44,
+    "cross_subject_links": 22,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 44
+    },
+    "retained_source_scope": "对照教材同版原页和机构原始报告核定可选活动。",
+    "verification": {
+      "release_sha256": "42084c383ba5def5bde71dbd9922438d50c36cc6679cb2050c6e275dfb6cbe13",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 475,
+        "interrupted": 22,
+        "edges": 44,
+        "activities": 22,
+        "correct_grades": 88,
+        "incorrect_grades_with_feedback": 44,
+        "completed_corrected_retries": 22,
+        "resumed_after_restart": 22,
+        "browser_graded": 44,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 22,
+        "browser_history_resumed": 22,
+        "separate_platform_and_direct_url": 22,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 50,
+        "grades": 100,
+        "reused_media_playback_events": 0,
+        "proof_sha256": "8193a69c7357ee6853513b2e04b0f7a73f8e2cfc6ec1a2be73dd2a168a846e42"
+      },
+      "sqlite_completed": 200,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r144-qa-run-20261212-144135-352987\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 44,
+      "cross_subject_browser_checks": 22,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      },
+      "catalog_regression_fixture": {
+        "file": "src/catalog.rs",
+        "production_code_preserved": true
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,679 个知识点，8,679 个已有同页基础和迁移题。按版本和册次计，九科仍有 164 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,700 个知识点，8,700 个已有同页基础和迁移题。按版本和册次计，九科仍有 163 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

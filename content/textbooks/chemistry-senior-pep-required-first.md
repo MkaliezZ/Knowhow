@@ -1,6 +1,6 @@
 # 人教版高中化学必修第一册逐页选练
 
-在化学的高中、高一教材筛选器选择本册。本册 71 个在库知识点均已配齐基础题与迁移题，共有 79 条活动记录，分布在 65 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5cd19072-e40d-4a73-8580-7b7ada5d4005&catalogType=tchMaterial&subCatalog=dzjc)
+在化学的高中、高一教材筛选器选择本册。本册 72 个在库知识点均已配齐基础题与迁移题，共有 80 条活动记录，分布在 66 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5cd19072-e40d-4a73-8580-7b7ada5d4005&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 80 页将合金牌号的成分要求逐项与样品检测区间比较。第 127 页由本册图例区分“难”与“—”，再判断现有资料能否确认沉淀组成。
 
@@ -139,6 +139,7 @@
 | [第 97 页](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=102) | 用同位素组成解释相对原子质量为什么常见小数 | 第四章 物质结构 元素周期律 · 第一节 原子结构与元素周期表 · 用同位素组成解释相对原子质量为什么常见小数 |
 | [第 97 页](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=102) | 用稳定同位素标记追踪化学转化中的原子来源 | 根据同位素属于同一元素的关系，用题给稳定标记资料追踪原子来源。 |
 | [第 100 页](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=105) | 用最外层结构及可比记录理解碱金属的相似性和递变 | 结合最外层结构与题给的同条件记录，比较同族元素的共性和递变。 |
+| [第 102 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/107.jpg) | 统一表列密度单位并保留物态与测定条件 | 只读表4-3的密度、物态和括号内温度栏，练习只做计量换算或核对已有标注。 |
 | [第 104 页](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=109) | 从卤素置换证据比较卤素单质的得电子能力 | 比较给定模型中的电子得失与产物鉴别证据，说明卤素氧化性比较的适用条件。 |
 
 ## 第二节 元素周期律

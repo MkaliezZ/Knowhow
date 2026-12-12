@@ -2,7 +2,7 @@
 
 在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
 
-六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。按同册、知识点、原页地址和题对去重，共 719 项活动，使用 1,417 道不同的题。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。按同册、知识点、原页地址和题对去重，共 725 项活动，使用 1,429 道不同的题。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
 
 | 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 | 本册在库点 | 已配本册题组 | 待配知识点 |
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
@@ -11,7 +11,7 @@
 | [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 112 | 110 | 110 | 0 |
 | [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 121 | 111 | 111 | 0 |
 | [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 123 | 117 | 117 | 0 |
-| [九年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=b21d337a-5bd5-4753-a515-013eb789656c&contentType=assets_document&subCatalog=tchMaterial) | 23 | 0 | 109–110 | 134 | 129 | 129 | 0 |
+| [九年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=b21d337a-5bd5-4753-a515-013eb789656c&contentType=assets_document&subCatalog=tchMaterial) | 23 | 0 | 109–110 | 140 | 135 | 135 | 0 |
 
 八下的土地改革统计、五个自治区的成立年月和改革开放以来的居民生活图表，还可按原课与具体材料选择。[八下按印刷页选练](history-junior-eight-lower.md#从图表与史料核对改革进程)
 
@@ -302,6 +302,8 @@
 | 附录 · 世界历史大事年表（上） | [用分期年表定位古埃及统一、王朝和外来统治（第 126 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=131) · [用800年和843年材料区分查理加冕与帝国分割（第 127 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=132) · [分别阅读《独立宣言》的建国主张、政治原则和实际适用（第 128 页）](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=133) |
 
 ## 九年级下册
+
+第 7 页追踪技术传承，第 23 和 27 页分别核查人口论据及卫生设施范围，第 32 页区分科学发现与授奖，第 96 和 103 页核对贸易案例和网民比例。 [九下逐页选练](history-junior-nine-lower.md)
 
 | 教材栏目 | 活动与印刷页 |
 | --- | --- |
