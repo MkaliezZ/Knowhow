@@ -1,6 +1,6 @@
 # 人教版八年级下册生物学逐页选练
 
-在生物的初中、八年级教材筛选器选择本册。本册 62 个在库知识点均已配齐基础题与迁移题，共有 62 条活动记录，分布在 49 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84&catalogType=tchMaterial&subCatalog=dzjc)
+在生物的初中、八年级教材筛选器选择本册。本册 63 个在库知识点均已配齐基础题与迁移题，共有 63 条活动记录，分布在 50 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 58 页对照胡氏耀龙化石与复原图，分别核查保存的痕迹与推定的外观。第 94 页据珙桐种子可能较晚萌发的材料，分清截至观察日已萌发、确认死亡和尚未确定的个体。
 
@@ -62,6 +62,7 @@
 | [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/84.jpg) | 按名录版本区分条目增长与野外物种变化 | 只读《我国的物种多样性》表、名录年份及收录字段。新版数据和分类变更是练习的虚拟记录。 |
 | [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/85.jpg) | 联系本地品系差异和长期环境变化理解种内保护 | 用地方品种资料解释种内差异，区分保存一个样本和保存多个来源。 |
 | [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/87.jpg) | 用分支及多源证据理解物种分化 | 将题给的分支、形态和地理证据组合起来，检查物种分化解释的根据。 |
+| [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/88.jpg) | 分清高海拔见到的植物与整个分布上限 | 只读原页首段的青藏高原生长实例，题内调查卡为模拟记录。国家图页首段可见，配套归档中另有花朵照片，本活动不引用该照片。 |
 | [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/89.jpg) | 区分分布有限、当地稀少和受威胁指标 | 将分布范围、当地数量与威胁因素分别记录，避免用单一地点作整体推断。 |
 | [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/90.jpg) | 从来源、扩张和影响证据区分外来与入侵 | 根据题给来源、扩张记录和生态影响，核对支撑外来入侵判断的证据。 |
 | [第 86 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/91.jpg) | 用我国珍稀动植物实例核对物种与生境记录 | 依据国家公园与迁地保护实例，核对教材提到的动物及相应的生境资料。 |

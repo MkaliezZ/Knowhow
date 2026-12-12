@@ -1,6 +1,6 @@
 # 人教版《生物与环境》逐页选练
 
-选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 88 个知识点都有本册基础题与迁移题，合计 96 组、191 道不同的题，分布在 65 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
+选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 90 个知识点都有本册基础题与迁移题，合计 98 组、195 道不同的题，分布在 66 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 34 页分辨动物借活动时段调温与通过排泄节水的两条途径。第 107 页把矿区幼苗成活记录与下游水质监测分别用于判断复绿和隔离效果。
 
@@ -100,6 +100,7 @@
 | [第 86 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=95) | 用流量乘浓度解释水污染负荷与稀释 | 由水污染的背景转入题给浓度与流量，核算负荷。 |
 | [第 86 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=95) | 用覆盖度和径流数据区分土地退化机制 | 对照土地退化现象与题给植被和径流数据。 |
 | [第 87 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=96) | 用基线、可比参照和复测检验校园环保行动 | 以校园环保行动为例检查行动前后和参照地记录。 |
+| [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/98.jpg) | 比较森林覆盖量时先核对统计边界和总面积 | 只读《塞罕坝今昔》用同一区域历史资料报告覆盖率变化的句段。题中两块区域的面积均为虚拟数据。 |
 | [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/100.jpg) | 分别核对红树林滩涂利用和鸟类巢址的记录 | 该页的红树林资料分别描述潮间带生物的栖息和繁衍、水鸟营巢，以及林带对海岸的防护作用。 |
 | [第 92 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=101) | 用直接利用、生态服务和潜在价值解释保护目标 | 第 4 章第 2 节 · 按保护目标选择能反映生态服务的指标 |
 | [第 94 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=103) | 按遗传代表性和生境风险评价迁地与野外恢复案例 | 结合就地和易地保护，检验种群代表性及恢复地风险。 |
@@ -114,6 +115,7 @@
 | [第 105 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=114) | 用进出水负荷与运行时序评价人工湿地净化 | 从湿地恢复案例出发，核对题给进出水负荷及时段。 |
 | [第 107 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=116) | 用坡面、下游与建设进度交叉验证生态恢复工程 | 以矿区生态恢复为背景，对照题给施工和坡面、下游记录。 |
 | [第 107 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=116) | 用覆盖层和渗水对照检验矿区复绿与污染隔离 | 分别为植被恢复和隔离效果选择可重复、可比较的观测。 |
+| [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/119.jpg) | 读陆地固碳资料中的森林份额和排放抵消比例 | 仅使用原页“定量评估”栏目所列研究结果。按各百分数的分母解释记录，计算题另给模拟数值。 |
 
 ## 种群调查、食物网与保护资料
 

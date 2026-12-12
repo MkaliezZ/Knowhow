@@ -169,3 +169,10 @@
 | Navipedia · Code Based Positioning | ESA 伪距原节 · 核对独立记录与未知量 | [印刷第 139 页，PDF 第 151 页](https://gssc.esa.int/navipedia/GNSS_Book/ESA_GNSS-Book_TM-23_Vol_I.pdf#page=151) |
 | ShakeAlert · USGS Circular 1561 | USGS 预警流程原图 · 分开检测、发送与当地震动 | [印刷第 10 页，PDF 第 18 页](https://pubs.usgs.gov/circ/1561/cir1561.pdf#page=18) |
 | Windows to the Deep 2019 · EX1903 第二航段报告 | NOAA 航次原页 · 从地形候选区到有限样区观察 | [印刷第 35 页，PDF 第 35 页](https://repository.library.noaa.gov/view/noaa/22906/noaa_22906_DS1.pdf#page=35) |
+
+## 多波束与巡天的原始图表
+
+| 册次 | 选练活动 | 原页 |
+| --- | --- | --- |
+| Ocean Exploration | NOAA 多波束原图 · 区分水深底图与水体回波 | [印刷第 10 页，PDF 第 10 页](https://repository.library.noaa.gov/view/noaa/22914/noaa_22914_DS1.pdf#page=10) |
+| Rubin 101 | 鲁宾天文台原表 · 区分单帧覆盖和角采样 | [印刷第 8 页，PDF 第 8 页](https://web.archive.org/web/20261102213629id_/https://docushare.lsstcorp.org/docushare/dsweb/Get/Document-5462#page=8) |

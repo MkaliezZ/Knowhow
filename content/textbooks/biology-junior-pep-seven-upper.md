@@ -1,6 +1,6 @@
 # 人教版七年级上册生物学逐页选练
 
-本册已登记的 71 个知识点均有基础题、迁移题和可核对的印刷页，共使用 56 个不同印刷页。在学习页选择生物、初中、七年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记的 72 个知识点均有基础题、迁移题和可核对的印刷页，共使用 57 个不同印刷页。在学习页选择生物、初中、七年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc)
 
 画洋葱表皮细胞时，观察图上的标注要能在这次视野中找到。比较菜豆和玉米时，先在剖面上辨认胚，再数子叶。概括动物的共同特征时，还要用不同种类和生活阶段的记录检验说法。
 
@@ -40,6 +40,7 @@
 | [第 35 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=44) | 用染色体图示追踪普通体细胞分裂 | 按普通体细胞分裂图的先后次序，解释染色体如何分到两个子细胞。 |
 | [第 38 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=47) | 从稳定的结构和功能变化识别细胞分化 | 通过细胞形态、功能出现稳定差异的证据判断分化。 |
 | [第 39 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=48) | 依据主要功能辨认典型动物组织 | 把动物组织的细胞特点与其主要功能相匹配。 |
+| [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/50.jpg) | 用胃壁图把靠近内腔的组织和外层位置对应起来 | 只读胃壁结构示意图中黏膜、肌层和外层的已有标注。练习读取位置与功能证据。 |
 | [第 42 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=51) | 依据组成与任务区分动物的器官和系统 | 将多个组织构成的器官与多个器官协同的系统区分开。 |
 | [第 43 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=52) | 从根茎叶花果实种子辨识开花植物结构层次 | 把开花植物营养器官和生殖器官放回细胞、组织、器官的层次中。 |
 | [第 44 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=53) | 从植株材料的任务辨认植物组织 | 用幼根、叶片等材料中各部分的功能辨认组织。 |

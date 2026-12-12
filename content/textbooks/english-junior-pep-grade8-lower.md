@@ -12,7 +12,7 @@
 
 ## 按原页补练
 
-本册登记 123 个知识点，均有本版原页的基础题与迁移题。下表列出 15 项原页补练。
+本册登记 128 个知识点，均有本版原页的基础题与迁移题。下表列出 20 项原页补练。
 
 | 教材栏目和印刷页 | 学习任务 |
 | --- | --- |
@@ -31,6 +31,11 @@
 | [Unit 7 · Section B 1b · 从文本追踪人物亲属关系 · 第66页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/75.jpg) | 用故事人物的关系线索判断亲属称谓 |
 | [Unit 7 · Project 4b · 分读书日志的原句、摘要和个人评价 · 第70页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/79.jpg) | 在英文读书日志中分栏登记引语、摘要和评价 |
 | [Unit 8 · Section B 1b · 辨认演讲开头方式和行动邀请 · 第76页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/85.jpg) | 在英语演讲里辨认开头方式和行动邀请 |
+| [Unit 3 · Section B 1e · 用故事习语替换短语并保留感情色彩 · 第27页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/36.jpg) | 用故事里的英语习语替换普通短语并保留感情色彩 |
+| [Unit 3 · Project 4a–4d · 匿名转述并保留解决问题的限制 · 第30页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/39.jpg) | 用英语匿名转述班级烦恼并保留有助于解决的限制 |
+| [Unit 4 · Section B 1d · 按材料修正年份和行动的错配 · 第37页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/46.jpg) | 用英语篇章证据修正年份和里程碑行动的错配 |
+| [Unit 3 · Reading Plus 1 · 给导图保留作用时段 · 第85页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/94.jpg) | 填写英语说明文导图时保留作用发生的时段 |
+| [Unit 4 · Reading Plus 正文 · 用冷沙漠例子核对气候特征 · 第86页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/95.jpg) | 从英语说明文的冷沙漠例子区分共同特征和常见印象 |
 
 第67页用五个情节阶段梳理一则故事梗概。第96页可以读到主人招待点心和客人婉拒的完整话轮，此处按书面原稿作答。可回查的个人习惯目标与复盘记录、带比例尺地图与示意图的辨读两项仍待相应原页。
 

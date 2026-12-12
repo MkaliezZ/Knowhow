@@ -17061,6 +17061,21 @@
             "geography.sky-survey-field-of-view-resolution-and-repeated-coverage.q2",
             "geography.sky-survey-field-of-view-resolution-and-repeated-coverage.q4"
           ]
+        },
+        {
+          "name": "鲁宾天文台（仪器资料）",
+          "volume": "Rubin 101",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Key Numbers",
+          "chapter": "鲁宾天文台原表 · 区分单帧覆盖和角采样",
+          "reader": "https://rubinobservatory.org/for-scientists/rubin-101/key-numbers",
+          "location": "Rubin Key Numbers 原网页直接引用的 LSST 论文出版稿在第8页列表1。表中的约9.6平方度视场、每像素约0.2角秒和32亿像素均可与同站原节核对。题目用模拟图像检查采样与实际成像。",
+          "reference": "https://web.archive.org/web/20261102213629id_/https://docushare.lsstcorp.org/docushare/dsweb/Get/Document-5462#page=8",
+          "diagnostic_questions": [
+            "geography.sky-survey-field-of-view-resolution-and-repeated-coverage.r145-rubin-overview-exact-basic",
+            "geography.sky-survey-field-of-view-resolution-and-repeated-coverage.q4"
+          ]
         }
       ]
     },
@@ -19604,6 +19619,21 @@
           "reader": "https://oceanexplorer.noaa.gov/lesson/seafloor-mapping-3d-multibeam-sonar/",
           "diagnostic_questions": [
             "geography.multibeam-bathymetry-echo-depth-versus-survey-coverage.q2",
+            "geography.multibeam-bathymetry-echo-depth-versus-survey-coverage.q3"
+          ]
+        },
+        {
+          "name": "美国国家海洋和大气管理局 NOAA（技术资料）",
+          "volume": "Ocean Exploration",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Multibeam Sonar",
+          "chapter": "NOAA 多波束原图 · 区分水深底图与水体回波",
+          "reader": "https://oceanexplorer.noaa.gov/technology/sonar-multibeam/",
+          "location": "NOAA Ocean Exploration 技术页同一原图收录于 EX-17-02 测绘报告第10页图3。原图把海底水深表面与水体中的强回波叠加显示，图注标明垂向放大。练习只判断图层和观测范围。",
+          "reference": "https://repository.library.noaa.gov/view/noaa/22914/noaa_22914_DS1.pdf#page=10",
+          "diagnostic_questions": [
+            "geography.multibeam-bathymetry-echo-depth-versus-survey-coverage.r145-noaa-vailulu-cruise-mapping-basic",
             "geography.multibeam-bathymetry-echo-depth-versus-survey-coverage.q3"
           ]
         }
@@ -47609,6 +47639,30 @@
       "unlocks": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
       "strength": "helpful",
       "reason": "先区分群落组成与生境条件，才能解释潜器记录了哪些生物而地形图只标出候选观察环境。"
+    },
+    {
+      "prerequisite": "geography.remote-sensing-spatial-spectral-temporal-resolution-tradeoffs",
+      "unlocks": "geography.multibeam-bathymetry-echo-depth-versus-survey-coverage",
+      "strength": "helpful",
+      "reason": "先区分数据覆盖、采样和图像细节，再识别多波束图中的连续表达与实测范围。"
+    },
+    {
+      "prerequisite": "physics.test-echo-separation-using-round-trip-travel-time",
+      "unlocks": "geography.multibeam-bathymetry-echo-depth-versus-survey-coverage",
+      "strength": "helpful",
+      "reason": "先知道回波的往返时间和返回信号来自不同界面，再读海底深度面与水体回波叠加的原图。"
+    },
+    {
+      "prerequisite": "geography.choose-map-layer-scale-for-task",
+      "unlocks": "geography.sky-survey-field-of-view-resolution-and-repeated-coverage",
+      "strength": "helpful",
+      "reason": "先知道地图的覆盖范围和单位格子的细节尺度服务于不同任务，再分别阅读天空面积与像素采样。"
+    },
+    {
+      "prerequisite": "math.angle-degrees-minutes-seconds-sixty-conversion",
+      "unlocks": "geography.sky-survey-field-of-view-resolution-and-repeated-coverage",
+      "strength": "helpful",
+      "reason": "先按角度进制换算角分和角秒，再理解角秒每像素是线性角尺度，与以平方度计的天空覆盖不同。"
     }
   ],
   "questions": [
@@ -115067,6 +115121,38 @@
       "prompt": "NOAA 正式航次报告把地形图上的候选隆起和两次潜器下潜的影像放在同一结果条目。写学习记录时，哪种表述符合这两类证据的范围？",
       "hint": "对比测绘覆盖范围和潜器到达的观察范围。",
       "feedback": "两种记录的观察尺度不同。局部潜器影像可补充生境证据，写结论时应保留它的覆盖边界。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.multibeam-bathymetry-echo-depth-versus-survey-coverage.r145-noaa-vailulu-cruise-mapping-basic",
+      "topic": "geography.multibeam-bathymetry-echo-depth-versus-survey-coverage",
+      "type": "choice",
+      "options": [
+        "有颜色的每个水体回波都对应一处新的海底深度。",
+        "底面的色带表示海床深度，水体上方的回波是叠加的另一层证据。",
+        "凭透视图的表观高度即可读取地形的真实坡度。"
+      ],
+      "correct": 1,
+      "prompt": "NOAA 多波束原图把海底水深面和一片水体回波叠在一起，图注另标有垂向放大。写读图记录时，哪项最符合这两层数据？",
+      "hint": "先找色标服务的量，再辨认图注说哪一层叠在底面上。",
+      "feedback": "深度表面与水体回波都来自多波束观测。图中的垂向放大会改变表观看到的坡度，应该保留层别和尺度说明。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.sky-survey-field-of-view-resolution-and-repeated-coverage.r145-rubin-overview-exact-basic",
+      "topic": "geography.sky-survey-field-of-view-resolution-and-repeated-coverage",
+      "type": "choice",
+      "options": [
+        "两张照片各自的点像宽度和大气成像条件。",
+        "把平方度视场除以当天的日期。",
+        "只抄录两次完全相同的相机总像素。"
+      ],
+      "correct": 0,
+      "prompt": "鲁宾天文台原表的像素采样约为0.2角秒/像素。两张模拟照片使用同一相机和相同采样，第二张照片中的点像明显更宽。补记哪项最有助于解释差异？",
+      "hint": "采样刻度相同，比较图像里的点在多少像素上展开。",
+      "feedback": "像素对应的角度和实际点像宽度是不同的量。成像条件变化时，同一相机也可能得到清晰度不同的图像。",
       "transfer": false,
       "textbook_only": true
     }

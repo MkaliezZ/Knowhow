@@ -14569,6 +14569,66 @@
       "unlocks": "english.match-a-future-scene-drawing-to-the-prediction-its-visible-details-support",
       "strength": "helpful",
       "reason": "从画面可见细节选题注依据的办法，可以迁移到未来图景项目中用具体设施与动作支持英文预测。"
+    },
+    {
+      "prerequisite": "english.understand-a-familiar-english-idiom-from-two-contexts",
+      "unlocks": "english.replace-a-story-paraphrase-with-an-idiom-that-preserves-emotional-polarity",
+      "strength": "helpful",
+      "reason": "先用语境分开习语义与字面义，再在改写句里检查选用的习语保留了原句的感受。"
+    },
+    {
+      "prerequisite": "chinese.compare-a-narrative-words-sense-and-emotional-register-in-context",
+      "unlocks": "english.replace-a-story-paraphrase-with-an-idiom-that-preserves-emotional-polarity",
+      "strength": "helpful",
+      "reason": "用叙事上下文核对词语带出的情感语调，可以迁移到英语改写时的习语选择。"
+    },
+    {
+      "prerequisite": "english.collect-icebreaker-preferences-with-consent-and-evidence",
+      "unlocks": "english.share-an-anonymous-classroom-problem-without-removing-its-actionable-detail",
+      "strength": "helpful",
+      "reason": "先检查从同伴谈话里哪些内容可以转述，再练习匿名纸条中什么条件仍需保留。"
+    },
+    {
+      "prerequisite": "civics.online-incident-privacy",
+      "unlocks": "english.share-an-anonymous-classroom-problem-without-removing-its-actionable-detail",
+      "strength": "helpful",
+      "reason": "道法活动要求按处理问题的必要性控制披露范围，可迁移到向班级转述匿名问题的筛选。"
+    },
+    {
+      "prerequisite": "english.separate-a-craft-invention-legend-from-dated-evidence",
+      "unlocks": "english.correct-a-milestone-claim-by-rematching-its-year-and-action",
+      "strength": "helpful",
+      "reason": "从英语资料先给已有年代证据的行动配时间，再回查不同段落中年份和里程碑细节的对应。"
+    },
+    {
+      "prerequisite": "history.sequence-evidence",
+      "unlocks": "english.correct-a-milestone-claim-by-rematching-its-year-and-action",
+      "strength": "helpful",
+      "reason": "按同期证据定位事件先后能帮助英语阅读把相关但发生在不同年份的行动分开。"
+    },
+    {
+      "prerequisite": "english.gist-evidence-across-sentences",
+      "unlocks": "english.preserve-effect-time-markers-when-completing-an-explanatory-mind-map",
+      "strength": "helpful",
+      "reason": "先确认多个细节同属一条主要信息，再用各句时间提示组织这个分支内部的不同阶段。"
+    },
+    {
+      "prerequisite": "biology.animal-development-project-timeline-record",
+      "unlocks": "english.preserve-effect-time-markers-when-completing-an-explanatory-mind-map",
+      "strength": "helpful",
+      "reason": "生物阶段日志把可观察的变化放回它发生的时段，能支持填写英语说明材料中的时间分支。"
+    },
+    {
+      "prerequisite": "english.examples-introduced-by-such-as-do-not-close-category",
+      "unlocks": "english.use-a-cold-desert-example-to-separate-a-defining-feature-from-a-typical-one",
+      "strength": "helpful",
+      "reason": "在读懂例子只是类别成员之后，可进一步用反例核对某特征是否对全部成员都成立。"
+    },
+    {
+      "prerequisite": "geography.climate-type-rainfall-and-temperature-regimes",
+      "unlocks": "english.use-a-cold-desert-example-to-separate-a-defining-feature-from-a-typical-one",
+      "strength": "helpful",
+      "reason": "地理辨认气候时同时看冷暖和干湿，帮助读懂英语文章用干燥划分沙漠、再说明温度可以不同。"
     }
   ],
   "questions": []

@@ -87,7 +87,7 @@
 
 ## 九年级下册
 
-国家平台在列过渡本。本册 7 课，共 7 项原页活动。原先缺课次入口的是第一课、第三课、第四课、第七课。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845ceea7-36c6-4db8-b032-998193173585&catalogType=tchMaterial&subCatalog=dzjc) · [教材目录](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=4)
+国家平台在列过渡本。基础索引覆盖本册 7 课，每课各一项原页活动。原先缺课次入口的是第一课、第三课、第四课、第七课。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845ceea7-36c6-4db8-b032-998193173585&catalogType=tchMaterial&subCatalog=dzjc) · [教材目录](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=4)
 
 | 课次 | 起页 | 活动对应原页 | 题组 |
 | --- | ---: | --- | --- |
@@ -133,3 +133,15 @@
 | 八年级下册 | 第四单元 走近国家机构 · 单元思考与行动 · 实践活动 · 第100页 · 按调查问题配对公开资料和访谈记录 | [印刷第 100 页／国家平台文件第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/107.jpg) |
 
 课内练习还用到历史中的记录分期、语文中的通知与调查报告、数学中的经过时间。
+
+## 九年级下册原页补充选练
+
+以下五项选练来自本册正式书影。每项有一道基础题和一道迁移题。实际的访谈、协作和成果检查可依据课内活动记录完成。
+
+| 印刷页 | 知识点 | 原页依据 |
+| --- | --- | --- |
+| [第 7 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/12.jpg) | 用共同条件讨论不同文化来源的演出提案 | 校庆节目讨论中，同学提出多种文化背景的舞蹈，也分别说明练习经历、兴趣和排练便利。原活动要求说明选择理由并了解其他文化表现形式。 |
+| [第 25 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/30.jpg) | 从正式说明核对志愿角色和自己能提供的支持 | 原页讨论在地公益或跨地服务的参与方式，提出语言与实际可达条件。题目采用虚构校内服务说明，练习逐项对照角色、要求与可获得支持。 |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/78.jpg) | 把日常工作、入职条件和个人体验分开记录 | 职业访谈原页为多位受访者提供同样的三类记录栏，分别问职业特点、入职能力和从业体验。 |
+| [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/81.jpg) | 用前后任务记录辨认工具接手的环节和人工责任 | 原活动用技术变化引出职业任务与能力的调整。题组采用虚构的工作记录，比较采用工具前后的分工。 |
+| [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/90.jpg) | 从未来学习目标倒推近期可验证的行动 | 原页让学生描绘毕业三年后的学习与生活。题组把一项想象中的学习成果转成可以复查的近期尝试。 |
