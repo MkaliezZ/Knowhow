@@ -582,7 +582,7 @@
 
 ## 选择性必修第四册
 
-本册 49 个登记点中，48 个可在本册进入基础与迁移题。下表的 12 项练习分别取自五个单元和第三单元 Workbook。第 31 页原书要求听出鲸类物种数，软件的两段原创英语录音另设调查数字，可分别核对物种、个体、时间或照片数。第 45、57 页的演讲和申请材料可先练习选证和修改，实际发言、简历及同伴评语另存。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f0829b2-fc05-479b-a51e-47f871598eba&catalogType=tchMaterial&subCatalog=dzjc)
+本册 52 个登记点中，52 个可在本册进入基础与迁移题。下表的 15 项练习分别取自五个单元和第三单元 Workbook。第 31 页原书要求听出鲸类物种数，软件的两段原创英语录音另设调查数字，可分别核对物种、个体、时间或照片数。第 45、57 页的演讲和申请材料可先练习选证和修改，实际发言、简历及同伴评语另存。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f0829b2-fc05-479b-a51e-47f871598eba&catalogType=tchMaterial&subCatalog=dzjc)
 
 | 单元与印刷页 | 可检验的任务 |
 | --- | --- |
@@ -591,15 +591,18 @@
 | [Unit 2 Iconic Attractions · 第17页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/24.jpg) | 辨认修饰名词的分词和补充宾语状态的分词 |
 | [Unit 2 Iconic Attractions · 第17页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/24.jpg) | 区别分词作表语的状态与交代主句背景的状语 |
 | [Unit 2 Iconic Attractions · 第23页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/30.jpg) | 用地点资料说明游客能在哪里看到什么 |
+| [Unit 3 Sea Exploration · 第28页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/35.jpg) | 用类别与日期核对英语航海纪录 |
 | [Unit 3 Sea Exploration · 第29页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/36.jpg) | 判断名词后不定式中的动作由谁做、作用于谁 |
 | [Unit 3 Sea Exploration · 第31页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/38.jpg) | 听研究简报，区分物种数、个体数与观察时长 |
+| [Unit 3 Sea Exploration · 第33页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/40.jpg) | 从英语统计图分清过阈值的次数和总量 |
 | [Unit 4 Sharing · 第45页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/52.jpg) | 根据实例提出与观点一致的行动邀请 |
+| [Unit 5 Launching Your Career · 第51页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/58.jpg) | 从英语职业测评区分兴趣建议和实际岗位要求 |
 | [Unit 5 Launching Your Career · 第53页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/60.jpg) | 用明确回指连接职业规划段落 |
 | [Unit 5 Launching Your Career · 第55页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/62.jpg) | 用内容从句区分观点和未决的是非问题 |
 | [Unit 5 Launching Your Career · 第57页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/64.jpg) | 按同伴的反馈把已证实的经历写回申请 |
 | [Workbook · Unit 3 Sea Exploration · 第76页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/83.jpg) | 区别行动目的与事后才发现的结果 |
 
-第二单元说明了一个澳大利亚原住民地名的来历。第三单元第 26–27 页还能把锡兰与现代国名斯里兰卡对应，但这两页以文字和人物插图呈现，缺少供核对制图年代和历史边界的地图。历史地图比较继续待配。
+第二单元说明了一个澳大利亚原住民地名的来历。第三单元第 26–27 页提供锡兰与斯里兰卡的名称对照。相关迁移题结合 1970 年与 2024 年的地图核对名称、位置和省界记录。 [古今地图及来源](../standards/english.md#义教地名深度剖面与古今地图)
 
 89 处栏目，关联 36 个知识点和 223 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f0829b2-fc05-479b-a51e-47f871598eba&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/5.jpg) · [人教社配套资源](https://www.pep.com.cn/products/dzyxn/gz/yy/202207/t20220705_1978072.shtml)
 

@@ -74,3 +74,14 @@
 | 湄公河委员会 ·《1995 年湄公河协定》 | 1995年协定第5—8条 · 印刷第7页 · 按枯雨季和用水类型选择协调规则 | 干流枯雨季、流域内用水与跨流域调水的适用条件不同，结合相邻页核对各类协调程序。 | [印刷第 7 页／PDF 第 17 页](https://www.mrcmekong.org/wp-content/uploads/2024/08/MRC-1995-Agreement-n-procedures.pdf#page=17) |
 | WMO ·《2024 年全球水资源状况》 | River discharge · 印刷第8页 · 按本地历史基线比较河流异常 | 用同一基准期分别判断不同河流的偏丰与偏枯，再查该页列出的区域差异。 | [印刷第 8 页／PDF 第 22 页](https://agua.org.mx/wp-content/uploads/2025/09/State-of-Global-Water-Resources-report-2024.pdf#page=22) |
 | Carleton SERC · 航片地质制图学生图册 | Surficial Geologic Mapping and Interpretation · 文件第3页 · 图3 · 用图 1 和图 3 核对同图区的航片与地形底图 | 图 3 的地形底图与图 1 的航片覆盖同一区域。两题用模拟对照检查位置对应以及植被遮蔽造成的限制。 | [PDF 文件第 3 页图 3](https://cdn.serc.carleton.edu/files/teachearth/activities/student_figures_aerial_photo_mapping_exercise.pdf#page=3) |
+
+## 太湖公报、海岸排水与原始文书
+
+在高三按下表的资料册次选练。原件没有印刷页码时，使用 PDF 文件页。多波束教学事实单另列册次。
+
+| 资料 | 学习页活动 | 读页内容 | 原件 |
+| --- | --- | --- | --- |
+| 江苏生态环境状况新闻发布会及其发布的年度公报 | 二、水环境质量与四、自然生态环境质量 · 印刷第9页 · 区分全湖水质类别与湖湾生态证据 | 太湖流域一节列全湖年度水质类别、理化指标变化和重点断面统计。全湖年度类别不能替代逐湖湾、生物群落或植被的观测。 | [印刷第 9 页，PDF 文件第 11 页](https://sthjt.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=20d44b6a7f0f4026b70bf729f8e1add8.pdf#page=11) |
+| NOAA 海岸洪涝教学原节的市政府存档 | Understand coastal stormwater flooding · PDF文件第2页 · 对齐海侧高水位和流域来水时刻 | 文件第2页说明流域来水与沿海高水位能够叠加。文件第6页说明海侧高水位可能妨碍排水。两题用模拟时间记录区分峰值是否同步与影响程度。 | [PDF 文件第 2 页](https://www.hollyhillfl.org/DocumentCenter/View/296/Noaa---Understanding-Stormwater-Inundation---September-18-2025#page=2) |
+| 国际法院判决原页的联合国法学材料影印 | 案件范围与共同提交争议 · 印刷第557页 · 从特别协定辨认双方提交的争议范围 | 影印保留原判例汇编第557页。特别协定说明双方请求法院分庭处理的范围。练习比较共同提交争议文书与后续判决各能证明什么。 | [印刷第 557 页，PDF 文件第 221 页](https://legal.un.org/avl/studymaterials/rcil-africa/2016/book1_3.pdf#page=221) |
+| NOAA Ocean Exploration《Multibeam Sonar》事实单 | Seafloor Mapping · 印刷第1页 · 从多束回波覆盖判读海底图的空白 | 事实单印刷第1页对比单束与多束覆盖，第2页补充地图分辨率。练习用虚构测线考察覆盖范围和插值图所能支持的判断。 | [印刷第 1 页，PDF 文件第 1 页](https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/multibeam-sonar-fact-sheet.pdf#page=1) |

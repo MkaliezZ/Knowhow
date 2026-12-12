@@ -1,6 +1,6 @@
 # 人教版九年级下册化学逐页选练
 
-本册登记的 80 个知识点均有本册原页题组。按题号去重，83 组基础题与迁移题分布在 62 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 81 个知识点均有本册原页题组。按题号去重，84 组基础题与迁移题分布在 62 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。
 
@@ -86,6 +86,12 @@
 | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/53.jpg) | 用溶质质量守恒求加水稀释量 | 结合本页的稀释、溶质，在不发生反应和损失的水溶液中记清稀释前后溶质质量不变，量出所需的加水质量。 |
 | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/54.jpg) | 将同种溶质的两份溶液按各自质量加权合并 | 结合本页的溶质质量、溶液，从两份溶液的质量和浓度求合并后的质量分数，识别浓度简单平均何时才适用。 |
 | [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/55.jpg) | 先求溶液中的实际反应物再计算生成物质量 | 结合本页的质量分数、反应，把溶液总质量转换成有效溶质质量，再按给定已配平的质量比计算，核对过量与无反应成分。 |
+
+## 第九单元 · 复习与提高
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/58.jpg) | 从溶解度交点比较饱和质量分数并核对样品状态 | 章末第6题给两条溶解度曲线，从交点条件追问两份溶液的溶质质量分数是否必然相等。 |
 
 ## 实验活动6 一定溶质质量分数的氯化钠溶液的配制
 

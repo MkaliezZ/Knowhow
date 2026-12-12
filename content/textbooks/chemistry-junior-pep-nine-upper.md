@@ -1,6 +1,6 @@
 # 人教版九年级上册化学逐页选练
 
-本册已登记的 77 个知识点均有基础题、迁移题和可核对的印刷页，使用了 58 个不同书页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
+本册已登记的 79 个知识点均有基础题、迁移题和可核对的印刷页，使用了 60 个不同书页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 辨认氧化物先看样品是不是一种化合物，再数元素种类。读相对原子质量时，要找出用于比较的质量基准。比较沸点时，先读表头注明的压强。
 
@@ -46,6 +46,7 @@
 | 教材原页 | 知识点 | 练习所据的内容 |
 | --- | --- | --- |
 | [第 57 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=64) | 用扩散对照区分自发粒子运动和液体整体流动 | 由物质扩散的证据考察微粒运动，并排除题给的液体整体流动。 |
+| [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/66.jpg) | 用等质量同种物质的体积比较分子平均间距 | 原页将同种物质等质量的固态、液态和气态体积与分子间隔联系起来。 |
 | [第 61 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=68) | 用粒子图跟踪物态变化及反应中分子的身份 | 对照物态变化和化学变化的粒子图，判断原有分子的身份是否改变。 |
 | [第 65 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=72) | 用核内计数和电荷补全原子结构图 | 根据原子核和核外各部分粒子的电荷与数目补全结构图。 |
 | [第 67 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=74) | 根据得失电子判断离子电荷 | 比较原子与离子的质子数和电子数，判断电荷的符号与大小。 |
@@ -71,6 +72,7 @@
 | [第 94 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=101) | 用分解与形成的独立记录检验水的组成结论 | 对照水分解的粒子示意与水组成的结论，综合题给的另一条生成证据。 |
 | [第 94 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=101) | 按纯净物、两种元素和含氧三个条件识别氧化物 | 先辨别样品是否为化合物，再由元素种类判断能否归入氧化物。 |
 | [第 97 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=104) | 区分化学式下标和前面的系数 | 比较符号前后的数字，区分粒子个数和一个分子内部的原子个数。 |
+| [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/105.jpg) | 用同一元素顺序比较不同批次模型的组成比 | 表4-2将不同化合物的写法与组成元素的固定原子个数比并列，适合从模型计数反向核对组成。 |
 | [第 100 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=107) | 按已知化合价求化学式中的最简整数比 | 从各元素化合价与电中性求最简整数比，并回代核对。 |
 | [第 101 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=108) | 从化学式各元素个数计算相对分子质量 | 数清每种元素的原子个数，用相对原子质量求和。 |
 | [第 102 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=109) | 用化学式计算指定元素质量分数并核对标签分母 | 先确定化学式中目标元素的总相对质量，再核对质量分数的分母。 |

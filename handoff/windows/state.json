@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_verified_math_biology_and_language_or_map_sources",
+  "latest_verified_batch": "extend_core_reading_and_correct_historical_source",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -75570,8 +75570,346 @@
       }
     }
   },
+  "extend_core_reading_and_correct_historical_source": {
+    "baseline_commit": "e81d4e447e6853a2fc59109957ede29c06dadfaf",
+    "previous": {
+      "topics": 24605,
+      "diagnostic_questions": 133560,
+      "links": 34893,
+      "cross_subject_links": 5560
+    },
+    "current": {
+      "topics": 24611,
+      "diagnostic_questions": 133574,
+      "links": 34909,
+      "cross_subject_links": 5570
+    },
+    "activities": 11,
+    "scope": "历史、化学、地理、英语增补和校对原页选练。",
+    "priority_nine": {
+      "topics": 8575,
+      "paired": 8575,
+      "diagnostic_questions": 99348
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 3,
+    "strict_book_gaps_before": 1717,
+    "strict_book_gaps_after": 1714,
+    "closures_by_subject": {
+      "地理": 3
+    },
+    "volume_coverage": {
+      "priority_nine": 206,
+      "other_eight": 1508
+    },
+    "sources": {
+      "history": {
+        "proof": {
+          "freeze": "31fd5f95b8ee8a9b761788818b94f1d7cd2f0eef2d2786dff28b3720594da190",
+          "append": "2080eca5a96c1d2f9d171f387b4d9f66c06bb303cc6f8fb73139f0caf55fb5e5",
+          "verified": "752852f2150dfc23fd18a10f08d8a7f3d74ded6e172f1fc79f22cb590e3552e5",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/113.jpg",
+            "printed_page": 106,
+            "file_page": 113,
+            "sha256": "ade219264d39dfd3d34880664ffcdbf5ad62d33836e600e1da5c898b02ce04eb"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "历史",
+            "edition": "统编版",
+            "volume": "中外历史纲要（下）",
+            "registered_topics": 144,
+            "observation_only": 0,
+            "with_page_reference": 144,
+            "with_page_anchored_practice": 144,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "edffd706dc5ee3a30a305564dbadc4c4538af59f9925c70b2acad6309b5321f2",
+          "append": "63c2b77b5d6088833ee63f30183fa6dc3a3024f08876bdbb42b8b4fc0d5bcfc9",
+          "verified": "d54ae4fe3f612b14dfa967de92bcfe5969bc56b6bf0eded39f5ca3899cc2014c",
+          "activities": 3,
+          "new_questions": 6,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/58.jpg",
+            "printed_page": 53,
+            "file_page": 58,
+            "sha256": "9bc7bfd0edde415f265980c80aa64f243a8528584ccf57c4bdca299b8e4e14a2"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/66.jpg",
+            "printed_page": 59,
+            "file_page": 66,
+            "sha256": "efa32a0474587c99e8f72489a873332135e9f6149ca438c095afc872f8705d70"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/105.jpg",
+            "printed_page": 98,
+            "file_page": 105,
+            "sha256": "737910cc216d58422df8b5bfe8840d5467767b43bdc1f3d555d52c352503a1f7"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "化学",
+            "edition": "人教版（2022课标）",
+            "volume": "九年级上册",
+            "registered_topics": 79,
+            "observation_only": 0,
+            "with_page_reference": 79,
+            "with_page_anchored_practice": 79,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "化学",
+            "edition": "人教版（2022课标）",
+            "volume": "九年级下册",
+            "registered_topics": 81,
+            "observation_only": 0,
+            "with_page_reference": 81,
+            "with_page_anchored_practice": 81,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 6,
+        "cross_subject_links": 3
+      },
+      "geography": {
+        "proof": {
+          "freeze": "3979a9f0f47fadbd7ea449d610c42d5e89ea9f9f4dfb415aca26287d875324cb",
+          "append": "5a70d07acdd1a42b87a406bb514ab4cf539540a888a13c62c02bacf64d8e298a",
+          "verified": "974828a4c76b6f7467d4cec0e822fd61b723ceddbf8350bfaca4e3625b1cf714",
+          "activities": 4,
+          "new_questions": 0,
+          "reused_questions": 8,
+          "closed_existing_book_gaps": 3
+        },
+        "printed_originals": [
+          {
+            "url": "https://legal.un.org/avl/studymaterials/rcil-africa/2016/book1_3.pdf#page=221",
+            "printed_page": 557,
+            "file_page": 221,
+            "sha256": "9b1f419aedaac0ba38d8a05eaa861abb33e9dac148cb74ec378a44bc0a28a6de"
+          },
+          {
+            "url": "https://sthjt.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=20d44b6a7f0f4026b70bf729f8e1add8.pdf#page=11",
+            "printed_page": 9,
+            "file_page": 11,
+            "sha256": "9798585295afe584d920a4b878adffb2271a08050c7106c8b1ae4678f49422b2"
+          },
+          {
+            "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/multibeam-sonar-fact-sheet.pdf#page=1",
+            "printed_page": 1,
+            "file_page": 1,
+            "sha256": "327cde10ccf5d016bb2f6c5bf74c1662427e78a4bdd06925c9037d763c432d35"
+          }
+        ],
+        "unprinted_file_pages": [
+          {
+            "url": "https://www.hollyhillfl.org/DocumentCenter/View/296/Noaa---Understanding-Stormwater-Inundation---September-18-2025#page=2",
+            "file_page": 2,
+            "sha256": "d02d27ff25327edddc422f3bc00cc03a34c8085a6147a5de4476ac11da85a983"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "国际法院（选修配套判决原件）",
+            "volume": "Frontier Dispute (Burkina Faso/Republic of Mali)，1986年12月22日分庭判决",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "江苏省人民政府、江苏省生态环境厅（选修配套原始资料）",
+            "volume": "2025年江苏省生态环境状况新闻发布会",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "美国国家海洋和大气管理局 NOAA（技术资料）",
+            "volume": "Multibeam Sonar（海洋探索事实单）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "美国国家海洋和大气管理局（专题原始资料）",
+            "volume": "海岸区复合洪涝教学资料",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 3,
+        "cross_subject_links": 3
+      },
+      "english": {
+        "proof": {
+          "freeze": "eff3af86ab869d693edb7ca6164b2d7142a7d44fa3eea28c5c1627e7db9a725d",
+          "append": "ca9f0a4fbbd2052994f52cf3d1e82d781c3c5f003c67891ed11eb00ac5e5bc51",
+          "verified": "1b33c20e289e38c02c72b09a3f38dc60a66d1764f00d0184408bf5860b69266f",
+          "activities": 3,
+          "new_questions": 6,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/35.jpg",
+            "printed_page": 28,
+            "file_page": 35,
+            "sha256": "47f17d25271674d894ea2bb9869eba058e19c57da7c3fd5d462a321474b5680a"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/40.jpg",
+            "printed_page": 33,
+            "file_page": 40,
+            "sha256": "c8ea28cd93f1b319a0f7030033d59f9fb640067cc1dd916e08cc2c2c8457a906"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/58.jpg",
+            "printed_page": 51,
+            "file_page": 58,
+            "sha256": "dbda40be4a4f492254a23246325c75a7c7a5d911c3068725d24cfd526f3b44c9"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "人教版高中英语（2019年版）",
+            "volume": "选择性必修第四册",
+            "registered_topics": 52,
+            "observation_only": 0,
+            "with_page_reference": 52,
+            "with_page_anchored_practice": 52,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 7,
+        "cross_subject_links": 4
+      }
+    },
+    "new_topics": 6,
+    "new_questions": 14,
+    "new_links": 16,
+    "cross_subject_links": 10,
+    "reused_questions": 8,
+    "question_types": {
+      "choice": 22
+    },
+    "retained_source_scope": "按同版教材和可回查的公开原始材料核对。",
+    "verification": {
+      "release_sha256": "f2d5680c7595a930e16d4f5407f3752ac7babc0491b6a05d84adbb01ca8403e9",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 226,
+        "interrupted": 11,
+        "edges": 16,
+        "activities": 11,
+        "correct_grades": 44,
+        "incorrect_grades_with_feedback": 22,
+        "completed_corrected_retries": 11,
+        "resumed_after_restart": 11,
+        "browser_graded": 22,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 11,
+        "browser_history_resumed": 11,
+        "separate_platform_and_direct_url": 11,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 16,
+        "grades": 32,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "19ac753119baa44c9880b6a8cbd9bb1715d68a445c73cab84674799eb31e25a9"
+      },
+      "sqlite_completed": 64,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r135-qa-run-20261212-113729-953543\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 16,
+      "cross_subject_browser_checks": 10,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 3,
+        "first_attempt_failure": "missing archived original-location correction mapping in test receipts",
+        "first_attempt_release_sha256": "f2d5680c7595a930e16d4f5407f3752ac7babc0491b6a05d84adbb01ca8403e9",
+        "first_attempt_cleanup": "2026-12-12T11:29:35.373827-08:00",
+        "second_attempt_failure": "expected corrected source reference for the preserved default pool",
+        "second_attempt_cleanup": "2026-12-12T11:35:20.533755-08:00"
+      }
+    },
+    "corrected_existing_sources": [
+      {
+        "topic": "history.un-charter-1945-vote-design-procedure-and-substance",
+        "previous_reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/114.jpg",
+        "reference": "https://legal.un.org/repertory/art27/english/rep_supp3_vol2_art27.pdf#page=2",
+        "selector_kept": "第17课 第二次世界大战与战后国际秩序的形成 · 第107页 · 用1945年《联合国宪章》表决条款比较程序与实质事项",
+        "question_ids": [
+          "history.un-charter-1945-vote-design-procedure-and-substance.q1",
+          "history.un-charter-1945-vote-design-procedure-and-substance.q3"
+        ]
+      }
+    ]
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,569 个知识点，8,569 个已有同页基础和迁移题。按版本和册次计，九科仍有 209 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,575 个知识点，8,575 个已有同页基础和迁移题。按版本和册次计，九科仍有 206 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

@@ -138,7 +138,8 @@
 | [第 103 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/110.jpg) | 用就业统计口径与军费资料辨别德国战前经济恢复的解释 | 区分经济危机、军费扩张和劳动力统计，说明题给就业数字能回答什么。 |
 | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/112.jpg) | 用租借援助的协议、装运和接收记录解释反法西斯合作 | 从反法西斯同盟形成与共同承诺进入，另用装运、接收记录判断物资是否送到。 |
 | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/113.jpg) | 用占领区地图和管制文件解释1945年德国的分区与共管 | 从战后秩序的安排出发，另用占领区地图区分各区管理和共同决定。 |
-| [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/114.jpg) | 用1945年《联合国宪章》表决条款比较程序与实质事项 | 从联合国安理会的职责与决策原则出发，再用宪章条款判定不同议题的程序。 |
+| [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/113.jpg) | 按生效时间对照安理会表决条文 | 分别给联合国成立日期、原条和修订生效时间配上相应材料。 |
+| [第 107 页背景](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/114.jpg) · [联合国原条文对照](https://legal.un.org/repertory/art27/english/rep_supp3_vol2_art27.pdf#page=2) | 用1945年《联合国宪章》表决条款比较程序与实质事项 | 原有题组依据修订前的条文。汇编第69页同时列出修订生效后的版本。 |
 | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/115.jpg) | 用战后救助登记追查流离失所者的身份、返乡与安置 | 本页说明大战对欧洲社会的损害；用战后流离失所者登记档案另查救助、迁居和返乡的先后。 |
 
 ## 第八单元 20世纪下半叶世界的新变化

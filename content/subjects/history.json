@@ -38505,12 +38505,27 @@
           "grade": 10,
           "unit": "第七单元 两次世界大战、十月革命与国际秩序的演变",
           "chapter": "第17课 第二次世界大战与战后国际秩序的形成 · 第107页 · 用1945年《联合国宪章》表决条款比较程序与实质事项",
-          "location": "印刷第 107 页 · 从联合国安理会的职责与决策原则出发，再用宪章条款判定不同议题的程序。",
-          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/114.jpg",
+          "location": "教材印刷第107页的延伸阅读。表决条文见联合国《联合国机关惯例汇编》增编第3号卷二印刷第69页。教材第106页呈现1965年修订生效后的条文。",
+          "reference": "https://legal.un.org/repertory/art27/english/rep_supp3_vol2_art27.pdf#page=2",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
             "history.un-charter-1945-vote-design-procedure-and-substance.q1",
             "history.un-charter-1945-vote-design-procedure-and-substance.q3"
+          ]
+        },
+        {
+          "name": "统编版",
+          "volume": "中外历史纲要（下）",
+          "band": "高中",
+          "grade": 10,
+          "unit": "第七单元 两次世界大战、十月革命与国际秩序的演变",
+          "chapter": "第17课 第二次世界大战与战后国际秩序的形成 · 第106页 · 按生效时间对照安理会表决条文",
+          "location": "印刷第 106 页 · 结合课内成立日期、旁栏摘录和联合国条文修订对照，分开记录规则生效时间。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/113.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "history.un-charter-1945-vote-design-procedure-and-substance.r135-version-evidence-basic",
+            "history.un-charter-1945-vote-design-procedure-and-substance.r135-version-evidence-transfer"
           ]
         }
       ]
@@ -149402,6 +149417,38 @@
       "hint": "各材料形成于什么阶段，指向哪个范围？",
       "feedback": "会议资料、宪章和地方决议的证明对象分别是提议、制度和个案。",
       "transfer": true
+    },
+    {
+      "id": "history.un-charter-1945-vote-design-procedure-and-substance.r135-version-evidence-basic",
+      "topic": "history.un-charter-1945-vote-design-procedure-and-substance",
+      "textbook_only": true,
+      "type": "choice",
+      "transfer": false,
+      "prompt": "教材第106页的正文写明联合国在1945年成立。旁栏摘录的《宪章》写着15席和程序事项需9票。联合国法律司的修订对照显示该版本从1965年生效。怎样给这两条材料编目录？",
+      "options": [
+        "两条都写为1945年有效，因为它们排在同一页。",
+        "正文记在1945年成立条目，旁栏投票规则记在1965年修订生效条目。",
+        "把成立日期改成1965年，这样两条材料日期相同。"
+      ],
+      "correct": 1,
+      "hint": "成立时间和所引条文开始适用的时间是两个不同的字段。",
+      "feedback": "目录分别记录1945年成立与1965年修订生效，能回查教材两处材料和官方原条。"
+    },
+    {
+      "id": "history.un-charter-1945-vote-design-procedure-and-substance.r135-version-evidence-transfer",
+      "topic": "history.un-charter-1945-vote-design-procedure-and-substance",
+      "textbook_only": true,
+      "type": "choice",
+      "transfer": true,
+      "prompt": "为一件模拟档案补图注。档案卡注明“1962年，理事会11席”，展签误用课本旁栏的15席和9票。资料员怎样纠正最合适？",
+      "options": [
+        "因为档案卡比修订生效早，查修订前原条并用那个时段的席位和票数给展签补注。",
+        "把档案改写为1965年，这样可沿用展签数字。",
+        "只保留九票，删去日期和席位，两个时段就能用一样的解说。"
+      ],
+      "correct": 0,
+      "hint": "先比较档案日期与修订开始生效的日期，再找当时适用的原条。",
+      "feedback": "1962年早于修订生效时间。原条记录11席和七票。年代、席位和门槛须用同版本的材料。"
     }
   ]
 }
