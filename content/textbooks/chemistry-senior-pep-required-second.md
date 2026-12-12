@@ -1,6 +1,6 @@
 # 人教版高中化学必修第二册原页选练
 
-本册 77 个已登记知识点有 83 处原页题组，分布在 68 个印刷页，使用 159 道不同的基础题和迁移题。
+本册 79 个已登记知识点有 85 处原页题组，分布在 69 个印刷页，使用 163 道不同的基础题和迁移题。
 
 在学习页选择「化学 → 高中 → 10 年级 → 人教版（2017课标） → 必修第二册」，再选择表中的活动。印刷页加 5 即为书影图序。 [国家中小学智慧教育平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07f7d663-a867-4eb6-ad39-03b55dbd4a65&catalogType=tchMaterial&subCatalog=dzjc)
 
@@ -21,6 +21,7 @@
 | [第 17 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=22) | 沿监测记录区分氮氧化物来源、价态转化与二次污染 | 沿监测记录区分氮氧化物来源、价态转化与二次污染 |
 | [第 21 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=26) | 用组成与性能区分硅单质、二氧化硅及硅酸盐材料 | 用组成与性能区分硅单质、二氧化硅及硅酸盐材料 |
 | [第 23 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=28) | 按任务条件比较玻璃、陶瓷、水泥及新型无机非金属材料 | 按任务条件比较玻璃、陶瓷、水泥及新型无机非金属材料 |
+| [第 24 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/29.jpg) | 用原图放大倍数估测碳纳米管的实际直径 | 只读图5-30说明的碳纳米管电子显微照片和放大倍数。图上线段长度及印刷变化为题设。 |
 | [第 26 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=31) | 按硫的物质类别与价态读含硫物质的转化图 | 用类别和硫价态核查含硫物质的变化 |
 | [第 29 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=34) | 用离子去向核验粗盐中杂质离子的沉淀分离 | 追踪粗盐杂质与滤液中剩余离子 |
 | [第 30 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=35) | 用前后价态、空白和产物鉴别验收含硫转化记录 | 用样品编号和产物证据判定硫价态变化 |
@@ -62,6 +63,7 @@
 | [第 68 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=73) | 沿乙烯双键追踪加成前后的两个连接位置 | 沿乙烯双键追踪加成前后的两个连接位置 |
 | [第 69 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=74) | 由乙烯单体写聚乙烯重复结构并区分链端 | 由乙烯单体写聚乙烯重复结构并区分链端 |
 | [第 72 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=77) | 区分合成高分子与制品成形的证据 | 区分合成高分子与制品成形的证据 |
+| [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/77.jpg) | 按塑料性能表筛选材料并标明待核属性 | 只读表7-1中聚乙烯、聚氯乙烯和聚苯乙烯的性能栏，不选正文工艺内容。 |
 | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/79.jpg) | 比较天然和合成高分子材料的结构线索及使用性能 | 根据重复结构和性能资料比较天然与合成高分子，分开材料来源和结构类别。 |
 | [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/82.jpg) | 依据易挥发与易燃两类信息选择有机用品的保存位置 | 结合乙醇的易挥发和易燃性质，阅读假想用品标签并选择相符的存放位置。 |
 | [第 79 页](https://jks-ai.bdfz.net/pdf/07f7d663-a867-4eb6-ad39-03b55dbd4a65#page=84) | 识别乙醇羟基并追踪其氧化中的两碳骨架 | 识别乙醇羟基并追踪其氧化中的两碳骨架 |

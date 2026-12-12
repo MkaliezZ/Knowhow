@@ -155,3 +155,9 @@
 | FAST 脉冲星巡天 | FAST 银道面巡天 · 从信号类型与时段评估观测 | [原件无印刷页码，PDF 文件第 1 页](https://www.raa-journal.org/issues/all/2025/v25n1/MiniVolume/202502/P020250224569152245547.pdf#page=1) |
 | New Maps from Old Photos：Measuring Coastal Erosion | Figure 1 · 对齐历史斜拍比例与重叠范围 | [印刷第 40 页，PDF 文件第 3 页](https://web.archive.org/web/20260904180814id_/https://bioone.org/journals/journal-of-coastal-research/volume-33/issue-1/JCOASTRES-D-16-00095.1/New-Techniques-to-Measure-Cliff-Change-from-Historical-Oblique-Aerial/10.2112/JCOASTRES-D-16-00095.1.pdf#page=3) |
 | 菲律宾就黄岩岛附近基线向联合国提交的照会 | Note No. 6-2025 · 核对照会编号、发文方和收存机构 | [原件无印刷页码，PDF 文件第 1 页](https://web.archive.org/web/20260117080107id_/https://www.un.org/Depts/los/LEGISLATIONANDTREATIES/PDFFILES/DEPOSIT/communicationsredeposit/20250110PhlNvUnEn.pdf#page=1) |
+
+## 海洋酸化原图选练
+
+| 册次 | 选练活动 | 原页 |
+| --- | --- | --- |
+| Ocean acidification 教育资源 | NOAA 原图 · 碳酸根与形成贝壳的条件 | [印刷第48页，PDF 第49页](https://repository.library.noaa.gov/view/noaa/70998/noaa_70998_DS1.pdf#page=49) |

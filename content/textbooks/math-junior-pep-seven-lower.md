@@ -1,8 +1,18 @@
 # 人教版七年级下册数学逐页选练
 
-本册 147 个知识点对应 149 个选练入口，覆盖 98 个不同印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc)
+本册 152 个知识点对应 154 个选练入口，覆盖 103 个不同印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 57 页分别考查怎样否定“最小正实数”、怎样用不断变长的零段排除固定循环节。第 70 页由三角形面积找出两条坐标轴上的所有顶点，第 119 页根据两张账单反求阶梯单价。
+
+## 二元一次方程组与数据判读的原题补练
+
+| 印刷页 | 教材原题 | 练习任务 |
+| --- | --- | --- |
+| [第 100 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/107.jpg) | 第十章 二元一次方程组 · 第100页习题第11题 · 按台数和时长建产量模型 | 用台数乘作业时间统一两批记录的系数 |
+| [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/112.jpg) | 第十章 二元一次方程组 · 第105页习题10.3第5题 · 按两个方向建立等宽通道模型 | 用同一个通道宽度建立横、纵两方向的长度关系 |
+| [第 157 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/164.jpg) | 第十二章 数据的收集、整理与描述 · 第157页练习第3题 · 设计可比较的重复测量 | 为同一对象的典型水平设计可比较的重复测量 |
+| [第 165 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/172.jpg) | 第十二章 数据的收集、整理与描述 · 第165页问题1 · 从原始数值比较达到人数的区间 | 在排序后的原始记录中找出容纳指定人数的最窄区间 |
+| [第 177 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/184.jpg) | 第十二章 数据的收集、整理与描述 · 第177页拓广探索第9题 · 说明绝对量与占比走势 | 分别描述绝对量与占比走势并解释分母的作用 |
 
 ## 第七章 相交线与平行线
 

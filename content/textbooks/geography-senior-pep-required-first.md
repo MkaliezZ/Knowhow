@@ -1,6 +1,6 @@
 # 人教版高中地理必修第一册逐页选练
 
-本册 60 个在库知识点均有同一原页下的基础题和迁移题，可从 49 个印刷页进入。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c&catalogType=tchMaterial&subCatalog=dzjc)
+本册 63 个在库知识点均有同一原页下的基础题和迁移题，可从 52 个印刷页进入。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 49 页的水体更新周期用来比较周转快慢。第 118 页的预警图标注了水位站和查询时间，两张整点快照之间的峰值仍需连续记录。
 
@@ -51,6 +51,7 @@
 | --- | --- | --- |
 | [第 67 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=72) | 用岩性和过程线索区分喀斯特、风沙与海岸地貌 | 第四章 地貌 · 第一节 常见地貌类型 · 用岩性和过程线索区分喀斯特、风沙与海岸地貌 |
 | [第 69 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=74) | 用横剖面和沉积证据辨认河流侵蚀与沉积地貌 | 第四章 地貌 · 第一节 常见地貌类型 · 用横剖面和沉积证据辨认河流侵蚀与沉积地貌 |
+| [第 75 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=80) | 从红柳沙包的交替纹层读季节沉积 | 第一节 常见地貌类型 · 从红柳沙包的交替纹层读季节沉积 |
 | [第 76 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=81) | 按从整体到局部的顺序记录地貌剖面 | 第四章 地貌 · 第二节 地貌的观察 · 按从整体到局部的顺序记录地貌剖面 |
 | [第 80 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=85) | 用坡度、地下排水和生计资料分析喀斯特山区发展方案 | 第四章 地貌 · 问题研究 如何提升我国西南喀斯特峰丛山地的经济发展水平 · 用坡度、地下排水和生计资料分析喀斯特山区发展方案 |
 
@@ -58,11 +59,13 @@
 
 | 印刷页 | 知识点 | 学习任务 |
 | --- | --- | --- |
+| [第 83 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=88) | 用同一地点的光照差异解释森林成层 | 第一节 植被 · 用同一地点的光照差异解释森林成层 |
 | [第 84 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=89) | 用植被外貌和水热资料识别主要植被类型 | 第五章 植被与土壤 · 第一节 植被 · 用植被外貌和水热资料识别主要植被类型 |
 | [第 86 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=91) | 评估红树林缓浪服务的条件和局限 | 根据红树林的潮间带特征，再用题给林带内外的浪高资料考察缓浪效果及限制条件。 |
 | [第 89 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=94) | 用入渗和保水的成对证据判断土壤管理效果 | 从土壤质地、透水与保水的区别出发，检验题给成对土样能否比较。 |
 | [第 89 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=94) | 用手感初判土壤质地并核对层位 | 第五章 植被与土壤 · 第二节 土壤 · 用手感初判土壤质地并核对层位 |
 | [第 91 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=96) | 用土壤剖面解释主要成土因素如何共同作用 | 第五章 植被与土壤 · 第二节 土壤 · 用土壤剖面解释主要成土因素如何共同作用 |
+| [第 94 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=99) | 从旱雨季记录辨认表土返盐和淋盐 | 第二节 土壤 · 从旱雨季记录辨认表土返盐和淋盐 |
 | [第 97 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=102) | 用城市暴雨过程线评价透水与调蓄设计 | 第五章 植被与土壤 · 问题研究 如何让城市不再“看海” · 用城市暴雨过程线评价透水与调蓄设计 |
 
 ## 第六章 自然灾害

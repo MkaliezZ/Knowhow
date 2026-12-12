@@ -604,6 +604,21 @@
             "chemistry.choose-a-substance-design-by-matching-properties-to-several-use-constraints.q1",
             "chemistry.choose-a-substance-design-by-matching-properties-to-several-use-constraints.q3"
           ]
+        },
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第七章 有机化合物 · 第二节 乙烯与有机高分子材料",
+          "chapter": "第七章 有机化合物 · 第72页 · 按塑料性能表筛选材料并标明待核属性",
+          "location": "教材印刷第 72 页（文件第 77 页）。只读表7-1中聚乙烯、聚氯乙烯和聚苯乙烯的性能栏，不选正文工艺内容。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/77.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07f7d663-a867-4eb6-ad39-03b55dbd4a65&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.choose-a-substance-design-by-matching-properties-to-several-use-constraints.r142-basic",
+            "chemistry.choose-a-substance-design-by-matching-properties-to-several-use-constraints.r142-transfer"
+          ]
         }
       ]
     },
@@ -28313,6 +28328,126 @@
           ]
         }
       ]
+    },
+    {
+      "id": "chemistry.use-an-air-quality-index-band-and-separate-the-leading-pollutant",
+      "title": "用AQI分级表区分等级和首要污染物",
+      "subject": "化学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第二单元 空气和氧气",
+      "section": "课题1 我们周围的空气",
+      "goal": "在给定AQI日报中分别读取指数、类别和首要污染物，核对整数区间端点。",
+      "explanation": "同一类别覆盖一个指数范围；接近的两个读数可能跨过分界。不同日期指数相同，日报里的首要污染物仍可能不同。",
+      "source": "moe-chemistry-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第二单元 空气和氧气 · 课题1 我们周围的空气",
+          "chapter": "空气和氧气 · 第36页 · 用AQI分级表区分等级和首要污染物",
+          "location": "教材印刷第 36 页（文件第 43 页）。只读表2-1的AQI级别区间和图2-9所列日报字段。练习采用模拟日报。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/43.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.use-an-air-quality-index-band-and-separate-the-leading-pollutant.r142-basic",
+            "chemistry.use-an-air-quality-index-band-and-separate-the-leading-pollutant.r142-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry.close-an-atmospheric-carbon-ledger-at-a-declared-boundary",
+      "title": "只计穿过大气边界的碳流并统一质量口径",
+      "subject": "化学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第六单元 碳和碳的氧化物",
+      "section": "课题2 碳的氧化物",
+      "goal": "在给定循环图明确大气库边界，用带方向的碳量计算净变化，并统一吨碳与吨二氧化碳。",
+      "explanation": "循环图的箭头表示碳从一个库到另一个库。净变化只合计穿过指定边界的流量，同一时间段的数据先统一为同一质量口径。",
+      "source": "moe-chemistry-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第六单元 碳和碳的氧化物 · 课题2 碳的氧化物",
+          "chapter": "碳和碳的氧化物 · 第139页 · 只计穿过大气边界的碳流并统一质量口径",
+          "location": "教材印刷第 139 页（文件第 146 页）。只读图6-15的部分碳循环及其箭头。课堂收支为虚拟数据，使用封闭账目。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/146.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.close-an-atmospheric-carbon-ledger-at-a-declared-boundary.r142-basic",
+            "chemistry.close-an-atmospheric-carbon-ledger-at-a-declared-boundary.r142-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry.check-separately-bounded-chemical-predictions-against-folio-measurements",
+      "title": "逐项核对化学预测的数值界限和组成",
+      "subject": "化学",
+      "grade": 10,
+      "band": "高中",
+      "unit": "第四章 物质结构 元素周期律",
+      "section": "第二节 元素周期律",
+      "goal": "对同一原页的预测表分别检查绝对差、严格上限及化学式类型。",
+      "explanation": "用预测时约定的准则逐项核对实测。数值容差、严格上限和化学式的组成模式是不同的判据，资料不足的项目单列。",
+      "source": "moe-chemistry-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第四章 物质结构 元素周期律 · 第二节 元素周期律",
+          "chapter": "第二节 元素周期律 · 第111页 · 逐项核对化学预测的数值界限和组成",
+          "location": "教材印刷第 111 页（文件第 116 页）。只读右栏科学史话中门捷列夫预测与锗的测得性质表，练习另给核对规则。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/116.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5cd19072-e40d-4a73-8580-7b7ada5d4005&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.check-separately-bounded-chemical-predictions-against-folio-measurements.r142-basic",
+            "chemistry.check-separately-bounded-chemical-predictions-against-folio-measurements.r142-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry.recover-a-nanotube-diameter-from-a-printed-image-and-rescale-the-magnification",
+      "title": "用原图放大倍数估测碳纳米管的实际直径",
+      "subject": "化学",
+      "grade": 10,
+      "band": "高中",
+      "unit": "第五章 化工生产中的重要非金属元素",
+      "section": "第三节 无机非金属材料",
+      "goal": "用图中长度除以对应放大倍数，核对重排版后的图上长度和有效比例。",
+      "explanation": "图注的线性倍数对应一份具体版面的长度。把该图等比例放大时，测得长度和有效放大倍数同向变化，实际直径保持不变。",
+      "source": "moe-chemistry-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第五章 化工生产中的重要非金属元素 · 第三节 无机非金属材料",
+          "chapter": "第五章 化工生产中的重要非金属元素 · 第24页 · 用原图放大倍数估测碳纳米管的实际直径",
+          "location": "教材印刷第 24 页（文件第 29 页）。只读图5-30说明的碳纳米管电子显微照片和放大倍数。图上线段长度及印刷变化为题设。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/29.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07f7d663-a867-4eb6-ad39-03b55dbd4a65&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.recover-a-nanotube-diameter-from-a-printed-image-and-rescale-the-magnification.r142-basic",
+            "chemistry.recover-a-nanotube-diameter-from-a-printed-image-and-rescale-the-magnification.r142-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -33187,6 +33322,66 @@
       "unlocks": "chemistry.compare-same-element-state-energies-by-referencing-an-identical-final-state",
       "strength": "helpful",
       "reason": "先保持体系边界和能量统计口径一致，再比较两个起态到同一终态的能量变化。"
+    },
+    {
+      "prerequisite": "chemistry.interpret-school-air-sensor-data-with-colocation-time-and-pollutant-scope",
+      "unlocks": "chemistry.use-an-air-quality-index-band-and-separate-the-leading-pollutant",
+      "strength": "helpful",
+      "reason": "已知单一监测量的范围，再核对日报指数与首要污染物分别能回答什么。"
+    },
+    {
+      "prerequisite": "math.allocate-boundary-scores-to-exclusive-bar-chart-intervals",
+      "unlocks": "chemistry.use-an-air-quality-index-band-and-separate-the-leading-pollutant",
+      "strength": "helpful",
+      "reason": "使用唯一归组的规则，判断50和51分别归属哪一个指数区间。"
+    },
+    {
+      "prerequisite": "chemistry.trace-carbon-and-oxygen-through-photosynthesis-respiration-and-combustion",
+      "unlocks": "chemistry.close-an-atmospheric-carbon-ledger-at-a-declared-boundary",
+      "strength": "helpful",
+      "reason": "先从循环图辨认含碳物质的变化方向，再把方向转化为穿过大气边界的增减。"
+    },
+    {
+      "prerequisite": "geography.rainforest-carbon-stock-versus-net-uptake",
+      "unlocks": "chemistry.close-an-atmospheric-carbon-ledger-at-a-declared-boundary",
+      "strength": "helpful",
+      "reason": "用存量和时段净变化的区别检查大气碳账中的流入、流出。"
+    },
+    {
+      "prerequisite": "chemistry.predict-an-unfamiliar-main-group-elements-properties-and-list-separate-testable-expectations",
+      "unlocks": "chemistry.check-separately-bounded-chemical-predictions-against-folio-measurements",
+      "strength": "helpful",
+      "reason": "把周期表提出的各项预测逐条转成可与实测对照的判据。"
+    },
+    {
+      "prerequisite": "math.propagate-independent-intervals-through-a-difference-with-endpoint-attainment",
+      "unlocks": "chemistry.check-separately-bounded-chemical-predictions-against-folio-measurements",
+      "strength": "helpful",
+      "reason": "实际数值只有区间时，以区间端点核对严格上限或允许差。"
+    },
+    {
+      "prerequisite": "chemistry.connect-carbon-allotrope-structure-to-property-evidence-and-intended-use",
+      "unlocks": "chemistry.recover-a-nanotube-diameter-from-a-printed-image-and-rescale-the-magnification",
+      "strength": "helpful",
+      "reason": "先区分碳材料的结构特征，再读取照片上对应的直径线段，而非把整图宽度当成管径。"
+    },
+    {
+      "prerequisite": "math.bound-a-similarity-based-measurement-using-positive-input-intervals",
+      "unlocks": "chemistry.recover-a-nanotube-diameter-from-a-printed-image-and-rescale-the-magnification",
+      "strength": "helpful",
+      "reason": "用线性图上长度与比例的对应，解释重印照片的倍数变化和测量范围。"
+    },
+    {
+      "prerequisite": "chemistry.choose-a-substance-design-by-matching-properties-to-several-use-constraints",
+      "unlocks": "chemistry.assess-alloy-grade-evidence-with-multiple-composition-limits",
+      "strength": "helpful",
+      "reason": "把塑料表逐列核对用途要求的经验迁移到合金证书的多限值与缺项判断。"
+    },
+    {
+      "prerequisite": "math.test-inequality-solution-and-distinguish-from-whole-set",
+      "unlocks": "chemistry.choose-a-substance-design-by-matching-properties-to-several-use-constraints",
+      "strength": "helpful",
+      "reason": "核对每个候选是否符合全部条件，保留缺记录导致的未判定结果。"
     }
   ],
   "questions": [
@@ -63912,6 +64107,168 @@
       "id": "chemistry.compare-same-element-state-energies-by-referencing-an-identical-final-state.r139-transfer",
       "topic": "chemistry.compare-same-element-state-energies-by-referencing-an-identical-final-state",
       "transfer": true
+    },
+    {
+      "id": "chemistry.use-an-air-quality-index-band-and-separate-the-leading-pollutant.r142-basic",
+      "topic": "chemistry.use-an-air-quality-index-band-and-separate-the-leading-pollutant",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "按本页分级表，两个模拟日报的空气质量指数分别为50和51。应该怎样记录？",
+      "options": [
+        "两天都记为优",
+        "50记为优，51记为良",
+        "50记为良，51记为优",
+        "两天都记为良"
+      ],
+      "correct": 1,
+      "hint": "逐个核对表中0至50以及51至100两个整数范围。",
+      "feedback": "50是第一个范围的最后一个整数，51是第二个范围的第一个整数。"
+    },
+    {
+      "id": "chemistry.use-an-air-quality-index-band-and-separate-the-leading-pollutant.r142-transfer",
+      "topic": "chemistry.use-an-air-quality-index-band-and-separate-the-leading-pollutant",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两份日报的AQI都为86。甲的首要污染物栏为臭氧，乙为细颗粒物。只据这两份日报可以确认什么？",
+      "options": [
+        "两份日报的空气质量都为良，首要污染物栏不同",
+        "两份日报中臭氧浓度一定相同",
+        "两份日报中每种污染物的浓度都相同",
+        "首要污染物不同，所以空气质量类别一定不同"
+      ],
+      "correct": 0,
+      "hint": "分开读指数列和首要污染物列。",
+      "feedback": "86均落在51至100。相同的指数和类别没有给出各污染物浓度相等的证据。"
+    },
+    {
+      "id": "chemistry.close-an-atmospheric-carbon-ledger-at-a-declared-boundary.r142-basic",
+      "topic": "chemistry.close-an-atmospheric-carbon-ledger-at-a-declared-boundary",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "题给同一年的碳账以大气为边界。流入大气18吨碳，移出大气12吨碳，另有植物向土壤转移5吨碳。已列全边界流量时，大气中的碳净变化是多少？",
+      "options": [
+        "增加11吨碳",
+        "减少6吨碳",
+        "增加6吨碳",
+        "增加1吨碳"
+      ],
+      "correct": 2,
+      "hint": "先圈大气库，再找哪些箭头穿过边界。",
+      "feedback": "大气净变化等于18减12，增加6吨碳。植物向土壤的5吨碳属于边界外转移。"
+    },
+    {
+      "id": "chemistry.close-an-atmospheric-carbon-ledger-at-a-declared-boundary.r142-transfer",
+      "topic": "chemistry.close-an-atmospheric-carbon-ledger-at-a-declared-boundary",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一份虚拟大气碳账写流入44吨二氧化碳、流出12吨碳。题设44吨二氧化碳含12吨碳，并已列全同一时段的边界流量。应怎样记大气中的碳净变化？",
+      "options": [
+        "增加32吨碳",
+        "净变化为0吨碳",
+        "增加44吨碳",
+        "因为两栏单位不同，现有数据永远无法合并"
+      ],
+      "correct": 1,
+      "hint": "把两个量都换成所含的碳质量再相减。",
+      "feedback": "流入和流出都为12吨碳。大气库净变化为0，但两条碳流都存在。"
+    },
+    {
+      "id": "chemistry.check-separately-bounded-chemical-predictions-against-folio-measurements.r142-basic",
+      "topic": "chemistry.check-separately-bounded-chemical-predictions-against-folio-measurements",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "据原页锗的比较表，相对原子质量为预测72、实测72.6，密度为预测5.50、实测5.32 g/cm³。课堂先约定相对原子质量允许差≤0.5，密度允许差≤0.20 g/cm³。哪一项符合各自的规则？",
+      "options": [
+        "只有相对原子质量",
+        "两项均符合",
+        "只有密度",
+        "两项均不符合"
+      ],
+      "correct": 2,
+      "hint": "用各自的单位和门槛检查0.6及0.18这两个差值。",
+      "feedback": "相对原子质量的差0.6超过0.5；密度差0.18 g/cm³在0.20 g/cm³以内。"
+    },
+    {
+      "id": "chemistry.check-separately-bounded-chemical-predictions-against-folio-measurements.r142-transfer",
+      "topic": "chemistry.check-separately-bounded-chemical-predictions-against-folio-measurements",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "模拟档案预测未知元素M的氯化物为MCl₄且沸点低于100 ℃。后续记录给出化学式MCl₄，沸点只记作98–102 ℃。对两条预测怎样核对？",
+      "options": [
+        "式样符合，沸点区间跨过上限，暂不能确认",
+        "两项都符合，因为98 ℃低于100 ℃",
+        "两项都不符合，因为102 ℃高于100 ℃",
+        "化学式符合就可以确认沸点预测"
+      ],
+      "correct": 0,
+      "hint": "把化学式的元素计数和沸点区间分别核对。",
+      "feedback": "组成记录与MCl₄一致。沸点可能落在100 ℃两侧，现有区间仍不足以确认严格上限。"
+    },
+    {
+      "id": "chemistry.recover-a-nanotube-diameter-from-a-printed-image-and-rescale-the-magnification.r142-basic",
+      "topic": "chemistry.recover-a-nanotube-diameter-from-a-printed-image-and-rescale-the-magnification",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "图5-30标注放大30万倍。假设同大小印刷图中的一条直径线段长3.0 cm，按1 cm＝10,000,000 nm换算，实际直径约为多少？",
+      "options": [
+        "10 nm",
+        "100 nm",
+        "1000 nm",
+        "30万 nm"
+      ],
+      "correct": 1,
+      "hint": "先用图上长度除以线性放大倍数，再改用纳米。",
+      "feedback": "3.0 cm除以300,000得0.00001 cm，换成100 nm。"
+    },
+    {
+      "id": "chemistry.recover-a-nanotube-diameter-from-a-printed-image-and-rescale-the-magnification.r142-transfer",
+      "topic": "chemistry.recover-a-nanotube-diameter-from-a-printed-image-and-rescale-the-magnification",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "另一份讲义把同一照片的长和宽都扩大到原来的2倍，还保留原来“放大30万倍”的旧图注。该印刷版如何改标后仍能用图上直径估测同一碳纳米管的实际大小？",
+      "options": [
+        "改为放大15万倍",
+        "维持放大30万倍",
+        "改为放大60万倍",
+        "改为放大120万倍"
+      ],
+      "correct": 2,
+      "hint": "区分线性尺寸的两倍和图像面积的四倍。",
+      "feedback": "图上线段统一加倍，有效线性倍数为60万。线段和倍数都乘2后实际尺寸保持原估计值。"
+    },
+    {
+      "id": "chemistry.choose-a-substance-design-by-matching-properties-to-several-use-constraints.r142-basic",
+      "topic": "chemistry.choose-a-substance-design-by-matching-properties-to-several-use-constraints",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "本页表7-1为PE、PVC、PS三种材料均列出绝缘性好。展示卡还要求表中已有明确的耐寒记载。仅从这三行，应优先在“已有两项证据”的栏目填哪一项？",
+      "options": [
+        "只有PE",
+        "只有PVC",
+        "只有PS",
+        "三个都已有两项明确证据"
+      ],
+      "correct": 0,
+      "hint": "两项要求都要在同一材料的性能栏找到。",
+      "feedback": "PE所在行同时明确提到绝缘性和耐寒。另两行也支持绝缘性，但没有同样的耐寒记录。",
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.choose-a-substance-design-by-matching-properties-to-several-use-constraints.r142-transfer",
+      "topic": "chemistry.choose-a-substance-design-by-matching-properties-to-several-use-constraints",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "学校展示窗比较两张模拟样片记录。甲的透光性和低温处理后的外观都合格。乙的透光性合格，未给低温后的外观记录。表格怎样填写更准确？",
+      "options": [
+        "甲乙都满足两项",
+        "甲满足两项，乙的第二项待确认",
+        "只有乙满足两项",
+        "乙在低温后一定不合格"
+      ],
+      "correct": 1,
+      "hint": "未填的一格和已测不合格的一格是两种状态。",
+      "feedback": "甲的两项有现成记录。乙的第一项合格，第二项缺测，暂不能作整体判断。",
+      "textbook_only": true
     }
   ]
 }

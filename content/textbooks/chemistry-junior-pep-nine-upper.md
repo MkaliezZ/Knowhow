@@ -1,6 +1,6 @@
 # 人教版九年级上册化学逐页选练
 
-本册已登记的 81 个知识点均有同页基础题与迁移题，共 82 个原页活动，分布在 62 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
+本册已登记的 83 个知识点均有同页基础题与迁移题，共 84 个原页活动，分布在 64 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 辨认氧化物先看样品是不是一种化合物，再数元素种类。读相对原子质量时，要找出用于比较的质量基准。比较沸点时，先读表头注明的压强。
 
@@ -32,6 +32,7 @@
 | [第 31 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=38) | 用选择性去除后的气体体积变化估计空气的氧气比例 | 由封闭气体的前后体积解释目标部分所占比例，并检查比较条件。 |
 | [第 32 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=39) | 依据成分区分纯净物和混合物 | 根据空气成分说明混合物的含义，迁移到澄清溶液和纯气体的分类。 |
 | [第 33 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=40) | 用具体性质解释空气中的氮气和稀有气体为何有不同用途 | 把氮气和稀有气体的不同用途与相应物质的性质配对。 |
+| [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/43.jpg) | 用AQI分级表区分等级和首要污染物 | 只读表2-1的AQI级别区间和图2-9所列日报字段。练习采用模拟日报。 |
 | [第 41 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=48) | 用物质的角色判断氧气助燃与燃料燃烧 | 对照氧化现象与氧气的作用，区分提供氧化条件的物质与燃料。 |
 | [第 41 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=48) | 从氧化产物和反应条件分辨氧化现象 | 从教材概括比较快慢不同的氧化现象，把现象、条件与产物证据分开。 |
 | [第 44 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=51) | 从给定反应式追踪制取氧气时氧元素的来源 | 在给出的反应表示中追踪氧元素去向，用原子守恒核对来源。 |
@@ -97,6 +98,7 @@
 | [第 129 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=136) | 用结构和性能证据解释不同碳单质的用途 | 将金刚石、石墨等材料的结构、性质与实际用途相互核对。 |
 | [第 136 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=143) | 按化学式、形成条件与检验范围分辨两种碳的氧化物 | 比较两种碳氧化物的组成，用题给资料辨别相应物质及证据范围。 |
 | [第 138 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=145) | 用对照分开二氧化碳检测和溶液性质变化的证据 | 区分识别气体的证据与水溶液性质改变的证据，解释对照记录。 |
+| [第 139 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/146.jpg) | 只计穿过大气边界的碳流并统一质量口径 | 只读图6-15的部分碳循环及其箭头。课堂收支为虚拟数据，使用封闭账目。 |
 | [第 141 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=148) | 沿光合作用、呼吸和燃烧追踪碳与氧在不同形态间转移 | 在碳循环示意图中追踪元素的转移，区分物质变化与元素去向。 |
 | [第 148 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=155) | 用反应物来源、气体鉴别和系统边界评价二氧化碳制取记录 | 把确认气体身份与确认收集状态的证据分开，再核对记录的体系边界。 |
 | [第 148 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=155) | 用分点取样和独立性质对照核验二氧化碳实验记录 | 在题给记录中区分取自不同位置的样品，用独立的性质证据核对判断。 |

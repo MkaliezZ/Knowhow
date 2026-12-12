@@ -1,6 +1,6 @@
 # 统编版《经济与社会生活》逐页选练
 
-选择历史、高中、高二和本册后，可按章节或题组名称进入练习。原有 62 个知识点对应 62 条题组记录，分布在 46 个教材页面。本册最新统计见文末交通史资料研读。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=dzjc)
+选择历史、高中、高二和本册后，可按章节或题组名称进入练习。本册现登记 75 个知识点，均已配齐本册同一原页的基础题和迁移题，分布在 56 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 53 页以珠海早期取款机照片为起点，用网点分布和使用记录研究服务普及。第 65 页比较铺管、接户和持续供水的不同证据。第 30 页给出电子计算机发展背景，题中良品数为模拟数据。晶体管样机、商品化和集成电路发展可对读馆方年表。 [计算机历史博物馆半导体年表](https://www.computerhistory.org/siliconengine/timeline/)
 
@@ -158,4 +158,15 @@
 | [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/84.jpg) | 用汉口公交调度表区分预定时刻、停靠时长与实际运行 | 史料阅读列出20世纪二三十年代汉口公共汽车各站车到、车开和停车时分，并与正文的城市时间观念相连。 |
 | [第 80 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/85.jpg) | 用不同日期区分青藏铁路的构想、勘测与全线通车 | 问题探究分别叙述1919年的构想、1958年后的论证与勘测、2006年全线开通。 |
 
-本册当前登记 69 个知识点，其中 69 个已配本册同页的基础题与迁移题。教材的调度表体现预定安排，学生可另找当时的到站记录检验执行情况。
+教材的调度表体现预定安排，学生可另找当时的到站记录检验执行情况。
+
+## 商业史与居住史的原页证据练习
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/46.jpg) | 从古代房屋契约区分计价单位、实物给付和见证程序 | 探究栏分列买方及卖方陈述、按同一计价单位列出的布与床、房屋状况，并记载了见证与登记。 |
+| [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/48.jpg) | 用图例区分接受投资总量和投资来源构成 | 1914年资本输出示意图在接收地标记外国投资总额，旁边用同一组来源色块标示不同来源的构成。 |
+| [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/51.jpg) | 对照年份脚注和缺项再解释历史贸易份额变化 | 份额表主行标为1870年和1913年。德国早期一格注明采用1872年数据，俄国早期一格用横线，英国两格为22%和15%。 |
+| [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/54.jpg) | 用数据表注与实体口径限定长期工业产量比较 | 产量表在同一国家栏按年份分列原油和钢，表注解释星号代表原始数据，其余处理到小数后一位。个别栏头用括注列出不同时期的国家名称。 |
+| [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/65.jpg) | 用民居平面示意和复原图区分空间用途与推断 | 同页一图为两河流域民居复原，一图为古埃及民居平面示意。后者标注起居、厨房、谷物贮藏与家畜等不同空间。 |
+| [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/68.jpg) | 用道路、住宅与商店记录检验郊区商业形成的解释 | 课首把战后美国道路与汽车变化、人口向郊区迁居和商家开设购物中心放在同一历史叙述，并给出一个购物中心照片。 |

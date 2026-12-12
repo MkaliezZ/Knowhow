@@ -1,6 +1,6 @@
 # 人教版高中化学必修第一册逐页选练
 
-在化学的高中、高一教材筛选器选择本册。本册 70 个在库知识点均已配齐基础题与迁移题，共有 78 条活动记录，分布在 65 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5cd19072-e40d-4a73-8580-7b7ada5d4005&catalogType=tchMaterial&subCatalog=dzjc)
+在化学的高中、高一教材筛选器选择本册。本册 71 个在库知识点均已配齐基础题与迁移题，共有 79 条活动记录，分布在 65 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5cd19072-e40d-4a73-8580-7b7ada5d4005&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 80 页将合金牌号的成分要求逐项与样品检测区间比较。第 127 页由本册图例区分“难”与“—”，再判断现有资料能否确认沉淀组成。
 
@@ -148,6 +148,7 @@
 | [第 109 页](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=114) | 用给定证据比较同周期元素的金属性与非金属性 | 第四章 物质结构 元素周期律 · 第二节 元素周期律 · 用给定证据比较同周期元素的金属性与非金属性 |
 | [第 110 页](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=115) | 用同周期或同主族条件解释原子半径的递变 | 第四章 物质结构 元素周期律 · 第二节 元素周期律 · 用同周期或同主族条件解释原子半径的递变 |
 | [第 111 页](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=116) | 用周期表位置预测陌生主族元素的性质并设计核验 | 从周期表中的位置提出性质预测，再分开列出题给资料中支持或否定预测的证据。 |
+| [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/116.jpg) | 逐项核对化学预测的数值界限和组成 | 只读右栏科学史话中门捷列夫预测与锗的测得性质表，练习另给核对规则。 |
 
 ## 第三节 化学键
 

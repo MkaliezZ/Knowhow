@@ -122,6 +122,11 @@
 
 | 册次 | 原页选练活动 | 依据页 |
 | --- | --- | --- |
+| 八年级上册 | 第三课 共建网络美好家园 · 探究与分享 · 从结果记录核验网络建言 | [印刷第 18 页／国家平台文件第 25 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/25.jpg) |
+| 八年级上册 | 第三课 共建网络美好家园 · 探究与分享 · 按问题筛选信息并保留不同观点 | [印刷第 20 页／国家平台文件第 27 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/27.jpg) |
+| 八年级上册 | 第四课 遵守社会规则 · 相关链接 · 等候线怎样保护正在办理的人 | [印刷第 28 页／国家平台文件第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/35.jpg) |
+| 八年级上册 | 第四课 遵守社会规则 · 探究与分享 · 分辨自我约束与外部提醒 | [印刷第 30 页／国家平台文件第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/37.jpg) |
+| 八年级上册 | 第四课 遵守社会规则 · 探究与分享 · 从具体问题拟参观须知 | [印刷第 31 页／国家平台文件第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/38.jpg) |
 | 八年级上册 | 第四课 遵守社会规则 · 第32页 · 按施行日期核对规则版本与判断依据 | [印刷第 32 页／国家平台文件第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/39.jpg) |
 | 八年级下册 | 第五课 我国的政治制度 · 第56页 · 按议题整理会前意见并标出待查事实 | [印刷第 56 页／国家平台文件第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/63.jpg) |
 | 八年级下册 | 第九课 国家行政机关 · 第79页 · 分别核对办事用时和到场次数 | [印刷第 79 页／国家平台文件第 86 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/86.jpg) |

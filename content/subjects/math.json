@@ -124456,6 +124456,156 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs",
+      "title": "用台数乘作业时间统一两批记录的系数",
+      "grade": 7,
+      "band": "初中",
+      "subject": "数学",
+      "unit": "第十章 二元一次方程组",
+      "section": "二元一次方程组",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "当同类设备在两次记录中的工作时长不同，先按台数和时长得到各类总台时，再建立关于每台每小时产量的方程组。",
+      "explanation": "设 x 和 y 是两类设备各自每台每小时的产量。某次记录中某类的总产量是设备台数乘以共同工作时长再乘对应的单位产量。不同批次需要分别计算系数。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第十章 二元一次方程组",
+          "chapter": "第十章 二元一次方程组 · 第100页习题第11题 · 按台数和时长建产量模型",
+          "location": "印刷第100页习题第11题给出两种收割机的台数、两批分别为2小时与5小时的作业记录及各批总面积，要求反求两种设备每台每小时的作业量。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/107.jpg",
+          "diagnostic_questions": [
+            "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs.r142-pep7-p100-basic",
+            "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs.r142-pep7-p100-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions",
+      "title": "用同一个通道宽度建立横、纵两方向的长度关系",
+      "grade": 7,
+      "band": "初中",
+      "subject": "数学",
+      "unit": "第十章 二元一次方程组",
+      "section": "实际问题与二元一次方程组",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "从规则分区图分别数每个方向重复的地块边与通道条数，用同一宽度未知量和已知边长比联立。",
+      "explanation": "横向总长由横向排开的地块边长和竖通道的宽组成。纵向总长用纵向地块边长和横通道的宽组成。如果通道等宽，应在两式用相同的未知数表示。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第十章 二元一次方程组",
+          "chapter": "第十章 二元一次方程组 · 第105页习题10.3第5题 · 按两个方向建立等宽通道模型",
+          "location": "印刷第105页习题10.3综合运用第5题给出长方形场地、内部横纵通道与六块全等草坪，要求借单块草坪的两边比反求通道宽度。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/112.jpg",
+          "diagnostic_questions": [
+            "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions.r142-pep7-p105-basic",
+            "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions.r142-pep7-p105-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions",
+      "title": "为同一对象的典型水平设计可比较的重复测量",
+      "grade": 7,
+      "band": "初中",
+      "subject": "数学",
+      "unit": "第十二章 数据的收集、整理与描述",
+      "section": "统计调查",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "分清要描述的是同一对象在何种状态下的典型水平，采用同一计量时段、单位和条件重复记录，避免用一次或不同状态混合的结果代替。",
+      "explanation": "先写明对象和要描述的条件，再按相同计量方法重复。得到的多次读数可以一起描述波动，并在题意允许时以平均数概括同类读数。条件不同的数据要标明或分组。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第十二章 数据的收集、整理与描述",
+          "chapter": "第十二章 数据的收集、整理与描述 · 第157页练习第3题 · 设计可比较的重复测量",
+          "location": "印刷第157页上方练习第3题请学生测量每分钟的脉搏，判断一次记录能否代表一般情况，并设计更可靠的测量方案。原页例子涉及重复测量行为，本题用计时和流量模型练操作。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/164.jpg",
+          "diagnostic_questions": [
+            "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions.r142-pep7-p157-basic",
+            "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions.r142-pep7-p157-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.find-a-narrowest-observed-value-interval-covering-a-required-count",
+      "title": "在排序后的原始记录中找出容纳指定人数的最窄区间",
+      "grade": 7,
+      "band": "初中",
+      "subject": "数学",
+      "unit": "第十二章 数据的收集、整理与描述",
+      "section": "12.2.2 直方图",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "把连续型样本原值排序，依次比较能容纳目标人数的连续段的两端差，找出最小宽度并核对闭端点。",
+      "explanation": "在排序数据中，包含 m 个观测值的区间总能容下至少一段连续的 m 个观测值。枚举每段的最大值与最小值之差，最小差给出可达到的最窄宽度。相等的原值仍代表不同观察项。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第十二章 数据的收集、整理与描述",
+          "chapter": "第十二章 数据的收集、整理与描述 · 第165页问题1 · 从原始数值比较达到人数的区间",
+          "location": "印刷第165页“问题1”列出表12.2-4的63个原始身高数据，要从中选出身高相近的40人，并提出选择哪个范围。题组用小样本比较达到指定人数的最窄双侧区间，是从该问题引出的可核验变式。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/172.jpg",
+          "diagnostic_questions": [
+            "math.find-a-narrowest-observed-value-interval-covering-a-required-count.r142-pep7-p165-basic",
+            "math.find-a-narrowest-observed-value-interval-covering-a-required-count.r142-pep7-p165-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total",
+      "title": "分别描述绝对量与占比走势并解释分母的作用",
+      "grade": 7,
+      "band": "初中",
+      "subject": "数学",
+      "unit": "第十二章 数据的收集、整理与描述",
+      "section": "12.2 用统计图描述数据",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "按年度跟踪类别绝对量和它占当年总量的比例，判断两者可能反向变化，并用总量的变化解释。",
+      "explanation": "占比由类别数除以同一期总数得到。当类别数量增加但总数增加得更快，类别占比可以下降。需要说明趋势时，可将两项放在时间对齐但各自注明单位的图里。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第十二章 数据的收集、整理与描述",
+          "chapter": "第十二章 数据的收集、整理与描述 · 第177页拓广探索第9题 · 说明绝对量与占比走势",
+          "location": "印刷第177页拓广探索第9题给出连续年份的高新技术产品出口额和它占同期货物出口总额的百分比，要求画出能说明发展趋势的统计图。表中存在出口额上升同时占比下降的观察区段。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/184.jpg",
+          "diagnostic_questions": [
+            "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total.r142-pep7-p177-basic",
+            "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total.r142-pep7-p177-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -157740,6 +157890,66 @@
       "unlocks": "math.check-whether-a-previous-random-draw-changes-the-next-conditions",
       "strength": "helpful",
       "reason": "在做公平对照时逐项说明什么条件保持一样，在随机记录里也先核对物品和规则有无变化。"
+    },
+    {
+      "prerequisite": "math.system-shared-unit-rates-from-two-batches",
+      "unlocks": "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs",
+      "strength": "helpful",
+      "reason": "先统一两批方程中的单位量，再把每批每类设备的数量和工作时间换成对应系数。"
+    },
+    {
+      "prerequisite": "labor.measure-one-change-after-trialling-a-new-process",
+      "unlocks": "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs",
+      "strength": "helpful",
+      "reason": "劳动记录先对齐设备的有效工作时间和产出，再将可比较的两次组合记录用于单位产量的反推。"
+    },
+    {
+      "prerequisite": "math.ratio-allocation",
+      "unlocks": "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions",
+      "strength": "helpful",
+      "reason": "用同一个比例因子表示边长之比，再与两个方向的总长和通道套数联立。"
+    },
+    {
+      "prerequisite": "labor.design-usable-space-and-pack-for-a-real-itinerary",
+      "unlocks": "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions",
+      "strength": "helpful",
+      "reason": "规划公共区域时先区分占用与通行区域，再检查两方向的总尺寸和通道宽是否满足图纸。"
+    },
+    {
+      "prerequisite": "math.survey-define-population-observation-unit-and-target-window",
+      "unlocks": "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions",
+      "strength": "helpful",
+      "reason": "先界定一次观测及所指时段，再决定哪些同对象的记录能并在一起概括。"
+    },
+    {
+      "prerequisite": "science.repeated-trials-unusual-reading",
+      "unlocks": "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions",
+      "strength": "helpful",
+      "reason": "科学实验的同条件复测和异常标记，能帮助判断哪些读数有资格进入数学汇总。"
+    },
+    {
+      "prerequisite": "math.histogram-bin-assign-boundaries-exactly-once",
+      "unlocks": "math.find-a-narrowest-observed-value-interval-covering-a-required-count",
+      "strength": "helpful",
+      "reason": "先明确样本值与区间边界的对应，再在原值排序中比较达到目标记录数的双侧范围。"
+    },
+    {
+      "prerequisite": "it.sort-whole-records-and-average-a-range",
+      "unlocks": "math.find-a-narrowest-observed-value-interval-covering-a-required-count",
+      "strength": "helpful",
+      "reason": "排序时保留整条记录且不合并相等的观测，可以逐段数清最窄区间包含的测量项。"
+    },
+    {
+      "prerequisite": "math.statistics-context-scope-bounded-claim",
+      "unlocks": "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total",
+      "strength": "helpful",
+      "reason": "先检查出现在图表中的对象和单位，再说明同一类别的数量与同期所占比例为何方向不同。"
+    },
+    {
+      "prerequisite": "geography.development-cooperation-indicators-total-and-per-person",
+      "unlocks": "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total",
+      "strength": "helpful",
+      "reason": "地理评价中应区分经济总量与按人口归一的指标。类似地，读贸易表要同时保留总额背景与比重所用的分母。"
     }
   ],
   "questions": [
@@ -474770,6 +474980,166 @@
       "id": "math.check-whether-a-previous-random-draw-changes-the-next-conditions.r140-pep-five-p106-transfer",
       "topic": "math.check-whether-a-previous-random-draw-changes-the-next-conditions",
       "transfer": true
+    },
+    {
+      "id": "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs.r142-pep7-p100-basic",
+      "topic": "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "2台甲设备和3台乙设备各工作4小时，一共生产68件。设甲、乙设备每台每小时产量分别为 x 件、y 件。哪个方程符合记录？",
+      "options": [
+        "8x＋12y＝68。",
+        "2x＋3y＝68。",
+        "4x＋4y＝68。"
+      ],
+      "correct": 0,
+      "hint": "每一类都要把台数和每台的工作时间相乘。",
+      "feedback": "甲设备合计8台时，乙设备合计12台时。把各类的台时乘它的单位产量再合计。"
+    },
+    {
+      "id": "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs.r142-pep7-p100-transfer",
+      "topic": "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "演示设备在两次工作中速度不变。2台甲设备与1台乙设备各工作3小时得30份；1台甲设备与2台乙设备各工作5小时得40份。甲、乙每台每小时各做多少份？",
+      "options": [
+        "甲每小时2份，乙每小时4份。",
+        "甲每小时4份，乙每小时2份。",
+        "甲每小时5份，乙每小时2份。"
+      ],
+      "correct": 1,
+      "hint": "先将第一批换成6台时和3台时，第二批换成5台时和10台时。",
+      "feedback": "用6x＋3y＝30，5x＋10y＝40联立，得到 x＝4、y＝2。两批分别得到30与40份。"
+    },
+    {
+      "id": "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions.r142-pep7-p105-basic",
+      "topic": "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "场地铺有3列、2行同样的长方形草坪。每两列间、每两行间有一道宽 d 米的通道，外缘无通道。若一块草坪横向长 x 米，场地横向总长怎样表示？",
+      "options": [
+        "3x＋3d。",
+        "2x＋d。",
+        "3x＋2d。"
+      ],
+      "correct": 2,
+      "hint": "入口两边并不都加通道。数三列之间有几条。",
+      "feedback": "三列草坪提供3x。相邻列之间有两道竖通道，它们沿横向各占 d 米。"
+    },
+    {
+      "id": "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions.r142-pep7-p105-transfer",
+      "topic": "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "一块场地横向14米、纵向16米，放2列3行全同的长方形花圃。只在相邻行列间留等宽通道。花圃的横向边与纵向边之比为3∶2。通道宽多少？",
+      "options": [
+        "1米。",
+        "2米。",
+        "4米。"
+      ],
+      "correct": 1,
+      "hint": "以3k和2k表示花圃的两边，比较横向一条通道与纵向两条通道。",
+      "feedback": "设通道宽 d 米，则6k＋d＝14、6k＋2d＝16。两式相减得 d＝2，代回可得 k＝2。"
+    },
+    {
+      "id": "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions.r142-pep7-p157-basic",
+      "topic": "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "想知道同一个演示水槽在同一开度下通常一分钟流出多少水。哪种测量方案更符合目标？",
+      "options": [
+        "在该开度测一次，永远用这一读数。",
+        "保持开度和开始水位一致，重复几次，每次计时一分钟并记录水量。",
+        "一次测1分钟、一次测2分钟，不换算就直接比较两次水量。"
+      ],
+      "correct": 1,
+      "hint": "先明确要描述的状态与计量时段，再想怎样减少单次波动的影响。",
+      "feedback": "在同类状态下多测几次并保留每次结果，可以描述这一分钟流量的通常水平与波动。"
+    },
+    {
+      "id": "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions.r142-pep7-p157-transfer",
+      "topic": "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "想估计同一小车在同一斜坡上行完固定路程的通常用时。记录有原斜坡3次，15、17、16秒；调整坡度后另测9秒。怎样汇报？",
+      "options": [
+        "用最快的9秒代表原斜坡通常用时。",
+        "把四次不分条件全部平均，并把结果标作原斜坡。",
+        "原斜坡的3次均值是16秒，9秒另列为调整坡度后的结果。"
+      ],
+      "correct": 2,
+      "hint": "先把测量条件相同的时间放在一组。",
+      "feedback": "原斜坡三次的均值是(15＋17＋16)÷3＝16秒。9秒的坡度不同，应另作记录。"
+    },
+    {
+      "id": "math.find-a-narrowest-observed-value-interval-covering-a-required-count.r142-pep7-p165-basic",
+      "topic": "math.find-a-narrowest-observed-value-interval-covering-a-required-count",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "某组按从小到大记录7个长度：150、152、153、156、157、158、165（厘米）。要找至少含3条记录的最窄闭区间，应选哪个？",
+      "options": [
+        "[150，153]。",
+        "[153，157]。",
+        "[156，158]。"
+      ],
+      "correct": 2,
+      "hint": "依次取相邻3条记录，比较每段末值与首值的差。",
+      "feedback": "相邻3条的宽度依次为3、4、4、2、8厘米，最小为2厘米，对应[156，158]。"
+    },
+    {
+      "id": "math.find-a-narrowest-observed-value-interval-covering-a-required-count.r142-pep7-p165-transfer",
+      "topic": "math.find-a-narrowest-observed-value-interval-covering-a-required-count",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "样本大小为8，排序为149、150、150、154、155、155、156、161（厘米）。要覆盖至少4条记录。最窄闭区间是哪一个？",
+      "options": [
+        "[154，156]。",
+        "[150，154]。",
+        "[155，156]。"
+      ],
+      "correct": 0,
+      "hint": "重复值是另一次记录。宽度最小以前，要先数清达到4条没有。",
+      "feedback": "[154，156]包含154、155、155、156四条。其它连续4条的范围至少宽5厘米，因此所选区间最窄。"
+    },
+    {
+      "id": "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total.r142-pep7-p177-basic",
+      "topic": "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "去年的公共课共借道具200件，其中科学角借80件。今年共借300件，其中科学角借90件。怎样说明变化？",
+      "options": [
+        "科学角借得更多，但是所占比例从40%降至30%。",
+        "科学角借得更多，因此所占比例必然升高。",
+        "科学角所占比例变少，因此借用件数也减少。"
+      ],
+      "correct": 0,
+      "hint": "分别看科学角的件数和它占当年总件数的比例。",
+      "feedback": "从80件增到90件。80÷200＝40%，90÷300＝30%，两种指标的方向不同。"
+    },
+    {
+      "id": "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total.r142-pep7-p177-transfer",
+      "topic": "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "两学期校园小站收进的旧书从200本变为360本，其中科技类从80本变为90本。编辑要写两幅共享学期刻度的小图的图注。哪条图注有依据？",
+      "options": [
+        "科技类由80本增至90本，总数也增加，其比例由40%降到25%，应分别标“本”与“%”。",
+        "科技类比例减少15个百分点，表示少收了15本科技书。",
+        "同类图的两个纵轴单位都写成“本”，因为它们都是收书结果。"
+      ],
+      "correct": 0,
+      "hint": "分别算一期的比例，再核对图上单位与变化的解释。",
+      "feedback": "两次科技类数量分别是80和90本，占比分别是40%和25%。总数增长增加了比例的分母，图中件数与百分比要标清。"
     }
   ]
 }
