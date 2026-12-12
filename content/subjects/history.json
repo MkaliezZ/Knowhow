@@ -1347,6 +1347,21 @@
             "history.archaeology-layer-context.q2",
             "history.archaeology-layer-context.q3"
           ]
+        },
+        {
+          "name": "美国国家公园管理局（补充资料）",
+          "volume": "How do Archeologists know how old a site is?",
+          "band": "初中",
+          "grade": 7,
+          "unit": "史料与研究方法",
+          "chapter": "史料与研究方法 · 印刷第20页 · 从未扰动地层比较先后，再判读回填土",
+          "location": "印刷第20页（PDF 第6页）。NPS《Cultural History》学生工作页用自然累积说明叠压关系。原网页 Relative Dating 一节同时限定出土环境未经扰动。基础题比较完整地层；迁移题比较后挖沟的回填与原层。",
+          "reader": "https://www.nps.gov/articles/000/how-do-archeologists-know-how-old-a-site-is.htm#cs_control_6688286",
+          "reference": "https://www.nps.gov/common/uploads/teachers/lessonplans/MOCA%202-Cultural-History.pdf#page=6",
+          "diagnostic_questions": [
+            "history.archaeology-layer-context.q1",
+            "history.archaeology-layer-context.r127-nps-superposition-transfer"
+          ]
         }
       ]
     },
@@ -18079,6 +18094,21 @@
             "history.radiocarbon-dating-material-and-date-interval.q1",
             "history.radiocarbon-dating-material-and-date-interval.q3"
           ]
+        },
+        {
+          "name": "牛津大学考古与艺术史研究实验室（补充资料）",
+          "volume": "Radiocarbon dating",
+          "band": "初中",
+          "grade": 9,
+          "unit": "史料与研究方法",
+          "chapter": "史料与研究方法 · PDF 第1页 · 用样品与事件的关系解释测年范围",
+          "location": "原件无印刷页码，PDF 第1页。牛津作者原稿首页讨论有机样品及样品与考古事件的对应。实验室服务说明另列校正和情境解释；题中时间范围为教学设例。",
+          "reader": "https://c14.arch.ox.ac.uk/dating.html",
+          "reference": "https://ora.ox.ac.uk/objects/uuid%3A2b59ff95-c0a0-4503-93ec-a87f422bad8e/files/mbf1d99264f8b4cca38fc8704fb0d269d#page=1",
+          "diagnostic_questions": [
+            "history.radiocarbon-dating-material-and-date-interval.q1",
+            "history.radiocarbon-dating-material-and-date-interval.r127-oxford-calibration-transfer"
+          ]
         }
       ]
     },
@@ -22904,6 +22934,21 @@
           "location": "官方网页原节 The United States and the Haitian Revolution, 1791–1804。历史办公室这篇已停止更新的外交史综述写到1791年的起义、法国政府结束奴隶制的承诺、1804年宣告独立，以及法国1825年、美国1862年承认海地。材料中的外交承认和建国是不同事件。",
           "diagnostic_questions": [
             "history.haitian-revolution-emancipation-and-independence.q2",
+            "history.haitian-revolution-emancipation-and-independence.milestones-recognition-transfer"
+          ]
+        },
+        {
+          "name": "美国国务院历史办公室（补充资料）",
+          "volume": "The United States and the Haitian Revolution, 1791–1804",
+          "band": "初中",
+          "grade": 9,
+          "unit": "史料与研究方法",
+          "chapter": "史料与研究方法 · 印刷第264页 · 区分争取自由、宣告独立和他国承认",
+          "location": "印刷第264页（PDF 第323页）。2013 年校订本重印 Marcus Rainsford 1805 年旧作所载 1804 年宣告的英译节选，回顾长期争取自由并作出自由与独立的誓言。美国国务院历史办公室专题另列法国革命期间争取废奴和此后各国承认的节点。",
+          "reader": "https://history.state.gov/milestones/1784-1800/haitian-rev",
+          "reference": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/80/42/2019668042/2019668042.pdf#page=323",
+          "diagnostic_questions": [
+            "history.haitian-revolution-emancipation-and-independence.r127-haiti-declaration-basic",
             "history.haitian-revolution-emancipation-and-independence.milestones-recognition-transfer"
           ]
         }
@@ -66421,6 +66466,12 @@
       "unlocks": "history.ming-beijing-urban-axis-and-functions",
       "strength": "helpful",
       "reason": "先用图例和年代判断历史地图所表示的层次，再依据营建图例和更名注记分别解释北京城域和门名的变化。"
+    },
+    {
+      "prerequisite": "history.civil-war-union-victory-and-constitutional-abolition",
+      "unlocks": "history.haitian-revolution-emancipation-and-independence",
+      "reason": "把宪法废奴与军事、政治结果分别登记后，可比较海地的自由诉求、独立宣告和外部承认。",
+      "strength": "helpful"
     }
   ],
   "questions": [
@@ -148516,6 +148567,54 @@
       "correct": 0,
       "hint": "分别找出“新出现的是空间”与“新出现的是名称”的证据。",
       "feedback": "题设图例给出了东侧增建范围，注记只给出了西门名称变化。同址两个时期的名称不等于两座城门，二者应分别记载。"
+    },
+    {
+      "id": "history.archaeology-layer-context.r127-nps-superposition-transfer",
+      "topic": "history.archaeology-layer-context",
+      "prompt": "同一遗址的原剖面有甲、乙两层，甲原本在乙下。后来挖了一条沟，切穿甲、乙又填平。深处的遗物 X 来自沟的填土，Y 来自未扰动的乙层。同学说“X 更深，肯定比 Y 早”。哪项记录更可靠？",
+      "options": [
+        "同一遗址只能按深度排序，X 必比 Y 早。",
+        "沟切穿甲、乙，填土晚于被切地层。X 可能是后来进入的旧物，先分开记录物件年代和填土年代。",
+        "沟开得更深，说明甲、乙也都是后来堆成的。"
+      ],
+      "correct": 1,
+      "hint": "先看沟切穿什么，再问遗物来自原层还是沟的填土。",
+      "feedback": "切穿关系说明沟及其填土晚于原有地层。回填可混入旧物，不能仅凭 X 的深度推定它的制作年代。",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "history.radiocarbon-dating-material-and-date-interval.r127-oxford-calibration-transfer",
+      "topic": "history.radiocarbon-dating-material-and-date-interval",
+      "prompt": "假设同一处遗址的焚烧层，短生植物种子测得公元 980—1030 年的校正范围。一根用于后期维修的旧木梁测出一个更早的范围。给焚烧层写展签时，哪条说明合适？",
+      "options": [
+        "把 980 和 1030 的中点当成建筑完工的确切年份。",
+        "用木梁的较早范围替代种子结果，因为年代越早越可靠。",
+        "把种子范围标为与焚烧层相关的证据，另核种子的出土位置，并保留校正范围。木梁不能直接确定这次焚烧时间。"
+      ],
+      "correct": 2,
+      "hint": "同一处遗址可能有不同事件，先看样品与哪个事件有明确联系。",
+      "feedback": "种子与焚烧层的对应给出解释的条件，结果仍是校正区间。维修梁的样品日期和另一事件需要分开。",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "history.haitian-revolution-emancipation-and-independence.r127-haiti-declaration-basic",
+      "topic": "history.haitian-revolution-emancipation-and-independence",
+      "prompt": "读 保存在 Marcus Rainsford 旧作中的 1804 年海地独立宣言英译。宣言回顾长期争取自由，并郑重宣告独立。用这份材料做资料卡，哪项与证据最相符？",
+      "options": [
+        "它能证明所有国家在1804年同时承认海地。",
+        "它能说明作出自由与独立宣告的人怎样表述革命目标。各国的承认时间要查别的记录。",
+        "它是法国政府的废奴法令，全文只规定劳动条件。"
+      ],
+      "correct": 1,
+      "hint": "先确认谁作出了宣告，再分开宣告和其后其他国家的决定。",
+      "feedback": "宣言支持判断宣告者表达的目标。外部承认是其他行为主体的决定，要用相关文书另核。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
     }
   ]
 }

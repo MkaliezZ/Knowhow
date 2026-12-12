@@ -54,3 +54,9 @@
 | [清代档案名词中的录副和发抄](https://archives.sinica.edu.tw/freePage/147/29) | 馆藏说明的配套档案术语页。两道题只用自编记录辨别各环节与证据，办结由现场账册或回报另作核实。 |
 
 按人物编号查找同一条目内的各项资料，再以时地与出处判断是否对应。读清代文书时，把录副、发抄和接收办理按时间连起来。两组都从网页进入，印刷原页的待配台账仍单列。
+
+## 原件选练补充
+
+- 在考古地层与相对年代中，练习用切穿关系核对回填物的位置。 [美国国家公园管理局文化史学生工作页 · 印刷第20页](https://www.nps.gov/common/uploads/teachers/lessonplans/MOCA%202-Cultural-History.pdf#page=6) · [NPS 原网页的前提说明](https://www.nps.gov/articles/000/how-do-archeologists-know-how-old-a-site-is.htm)
+- 用木炭样品和地层事件区分测年结果、年代区间与建筑结论。 [牛津大学作者原稿 · PDF 第1页](https://ora.ox.ac.uk/objects/uuid%3A2b59ff95-c0a0-4503-93ec-a87f422bad8e/files/mbf1d99264f8b4cca38fc8704fb0d269d#page=1) · [牛津实验室测年结果说明](https://c14.arch.ox.ac.uk/explanation.php)
+- 对读宣言的馆藏刊本与历史办公室专题，分清争取自由、宣告独立和外部承认。 [美国国会图书馆藏 1805 年旧作的 2013 年刊本 · 印刷第264页](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/80/42/2019668042/2019668042.pdf#page=323) · [美国国务院历史办公室事件专题](https://history.state.gov/milestones/1784-1800/haitian-rev)

@@ -4881,7 +4881,7 @@ mod tests {
             }
         }
         assert_eq!(scopes.len(), 106);
-        assert_eq!(printed_aliases.len(), 20);
+        assert_eq!(printed_aliases.len(), 28);
         assert_eq!(
             printed_practice,
             BTreeSet::from([("english.author-purpose-evidence", "27")])
@@ -5023,10 +5023,10 @@ mod tests {
             ])
         );
         assert_eq!(printed, 134);
-        assert_eq!(supplemental, 16);
+        assert_eq!(supplemental, 17);
         assert_eq!(
             supplemental_pages,
-            BTreeSet::from([24, 25, 35, 39, 45, 50, 73])
+            BTreeSet::from([24, 25, 35, 39, 45, 46, 50, 73])
         );
         assert_eq!(reused, 106);
         assert_eq!(

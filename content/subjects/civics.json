@@ -5004,6 +5004,21 @@
             "civics.public-health-notice-and-usable-services.q1",
             "civics.public-health-notice-and-usable-services.q2"
           ]
+        },
+        {
+          "name": "统编版道德与法治（国家平台在列过渡册）",
+          "volume": "五年级下册",
+          "band": "小学",
+          "grade": 5,
+          "unit": "第12课 富起来到强起来",
+          "chapter": "第12课 富起来到强起来 · 印刷第91页 · 读防疫时期的办事通知，核对仍可使用的服务",
+          "location": "印刷第91页（第94张原图）。第91页阅读角要求结合经历说一说2020年防疫时期国家、社会和个人作出的努力，第33页活动园另要求调查。调查选用宝鸡市人社服务分中心2020年2月3日通告原件，练习在当时的限制下读出对象、时段和可用服务。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b0d10d30-4837-452d-9221-599f230d237e&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0d10d30-4837-452d-9221-599f230d237e.t/zh-CN/1688979606618/transcode/image/94.jpg",
+          "diagnostic_questions": [
+            "civics.public-health-notice-and-usable-services.r127-grade5-public-notice-basic",
+            "civics.public-health-notice-and-usable-services.q2"
+          ]
         }
       ]
     },
@@ -17929,6 +17944,18 @@
       "unlocks": "history.qing-population-growth-and-land-per-person",
       "strength": "helpful",
       "reason": "先辨清参学记录统计的是哪些人，再读清代户籍材料，区分先前漏记居民的补登和实际人口增减。"
+    },
+    {
+      "prerequisite": "chinese.formal-notice-required-fields",
+      "unlocks": "civics.public-health-notice-and-usable-services",
+      "reason": "先找通知的适用对象、时段和事项，再对照临时停办与仍开放的服务为居民写清可行动的方式。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.relay-a-notice-with-the-listener-and-all-current-details",
+      "unlocks": "civics.public-health-notice-and-usable-services",
+      "reason": "先按新的听者准确转述通知中的时间和对象，再把仍可办理的服务和紧急预约的限制说明清楚。",
+      "strength": "helpful"
     }
   ],
   "questions": [
@@ -31229,6 +31256,22 @@
       "correct": 1,
       "hint": "看签到表记录了多少人，再看任务记录能说明其中多少人的情况。",
       "feedback": "签到表记参加者，任务表记完成情况。这两份记录可以说明活动的进展；了解整个社区的读写水平还需要覆盖相应人群的读写资料。"
+    },
+    {
+      "id": "civics.public-health-notice-and-usable-services.r127-grade5-public-notice-basic",
+      "topic": "civics.public-health-notice-and-usable-services",
+      "prompt": "五年级教材让同学调查社会怎样应对一次流行病。调查材料是宝鸡市人社服务分中心2020年2月3日发布的通告。通告暂停一般现场办理，电话咨询与网上服务继续，紧急事项可电话预约。调查表该怎样写？",
+      "options": [
+        "该分中心暂停一般现场办理。电话咨询和网上服务继续，紧急事项可先电话预约。适用当时的暂停期间。",
+        "从2月3日起，全国各地的公共服务全部停办。",
+        "通知一发布，分中心从当天就全面恢复现场办理。"
+      ],
+      "correct": 0,
+      "hint": "先找到是什么单位的通知，再找同一段里仍继续的服务。",
+      "feedback": "第一项同时写清了地点、调整了什么、哪种方式仍可用，也留下了时间条件。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
     }
   ]
 }

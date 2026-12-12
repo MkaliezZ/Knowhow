@@ -1021,6 +1021,21 @@
             "physics.boiling-pressure.q1",
             "physics.boiling-pressure.q2"
           ]
+        },
+        {
+          "name": "人教版",
+          "volume": "八年级上册",
+          "band": "初中",
+          "grade": 8,
+          "unit": "物态变化",
+          "chapter": "第三章 · 汽化和液化 · 第60页 · 给沸点表补全气压条件",
+          "location": "印刷第 60 页（PDF 文件第 65 页） · 给沸点表补全气压条件。",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=65",
+          "reader": "https://www.pep.com.cn/products/jc/czjks/201510/t20151026_1250823.shtml",
+          "diagnostic_questions": [
+            "physics.boiling-pressure.r127-legacy-table-pressure-scope",
+            "physics.boiling-pressure.q4"
+          ]
         }
       ]
     },
@@ -36145,6 +36160,21 @@
             "physics.compare-renewable-supply-by-delivered-service-and-timing.q1",
             "physics.compare-renewable-supply-by-delivered-service-and-timing.q2"
           ]
+        },
+        {
+          "name": "美国能源信息署（高中选修拓展资料）",
+          "volume": "Energy Kids",
+          "band": "高中",
+          "grade": 12,
+          "unit": "Sources of energy",
+          "chapter": "Sources of energy · PDF 第1页 · 对齐发电时段和负荷时段",
+          "location": "PDF 文件第 1 页（原件无印刷页码） · 对齐发电时段和负荷时段。",
+          "reference": "https://www.eia.gov/kids/for-teachers/lesson-plans/pdfs/sec%20distributed%20energy.pdf#page=1",
+          "reader": "https://www.eia.gov/kids/for-teachers/lesson-plans/secondary.php",
+          "diagnostic_questions": [
+            "physics.compare-renewable-supply-by-delivered-service-and-timing.q1",
+            "physics.compare-renewable-supply-by-delivered-service-and-timing.r127-delivered-service-with-buffer-storage"
+          ]
         }
       ]
     },
@@ -47572,6 +47602,18 @@
       "unlocks": "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface",
       "strength": "helpful",
       "reason": "先区分按位置找到的元素及其存值，再在处理器和存储器的读写模型中分开记录访问位置与被传送的数值。"
+    },
+    {
+      "prerequisite": "science.compare-boiling-plateaus-at-different-pressures",
+      "unlocks": "physics.boiling-pressure",
+      "strength": "helpful",
+      "reason": "先从同种水在不同压力下的温度平台识读沸点，再查物性表列明的气压条件并决定能否直接应用表值。"
+    },
+    {
+      "prerequisite": "physics.compare-energy-supply-options-for-the-same-service-and-boundary",
+      "unlocks": "physics.compare-renewable-supply-by-delivered-service-and-timing",
+      "strength": "helpful",
+      "reason": "先为两种供能方案统一服务需求和交付边界，再核对发电时段与负荷的重合及储能实际交付量。"
     }
   ],
   "questions": [
@@ -96874,6 +96916,38 @@
       "hint": "第一步找要写入的数值，第二步找实际读出的数值。",
       "feedback": "两次传送的数据依次是写入的 28 和读出的 73。120 与 304 是访问的位置。",
       "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.boiling-pressure.r127-legacy-table-pressure-scope",
+      "topic": "physics.boiling-pressure",
+      "prompt": "人教版八年级上册沸点表写明采用标准大气压。同学在另一地得到同一种纯水的沸腾温度低于表值。比较前最先核对什么？",
+      "options": [
+        "记录时的液面上方气压是否与表中条件相同",
+        "只核对取了多少毫升水",
+        "只核对表中温度的数字有没有小数"
+      ],
+      "correct": 0,
+      "hint": "留意表题括号里的适用条件。",
+      "feedback": "标准大气压是表值适用的条件。同一种液体在不同环境气压下沸点可变，比较应先记录当时气压。",
+      "transfer": false,
+      "type": "choice",
+      "textbook_only": true
+    },
+    {
+      "id": "physics.compare-renewable-supply-by-delivered-service-and-timing.r127-delivered-service-with-buffer-storage",
+      "topic": "physics.compare-renewable-supply-by-delivered-service-and-timing",
+      "prompt": "学校仅在放学后用照明。当天光伏在白天输出 12 kWh，电池记录显示能在放学后向灯交付 7 kWh；期间没有新的光伏输出。若当晚照明需 10 kWh，还要由备用供电交付多少？",
+      "options": [
+        "0 kWh，因为白天发电超过了照明总需求",
+        "3 kWh，因为放学后只能交付 7 kWh",
+        "7 kWh，因为电池记录必定等于备用供电量"
+      ],
+      "correct": 1,
+      "hint": "统一比较的是放学后实际送到灯的电能。",
+      "feedback": "放学后的 10 kWh 需求中，电池已能交付 7 kWh，剩余 3 kWh 由备用供电。白天发电的总量不能当作当晚可用量。",
+      "transfer": true,
+      "type": "choice",
       "textbook_only": true
     }
   ]

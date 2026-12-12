@@ -226,3 +226,7 @@
 《中国金融稳定报告（2026）》附表1可用于估计GDP金额的年度趋势。正文图1-8明确给出可比价同比增速，既可按百分点比较，也能核对正增速放慢的含义。两个入口共用同一原登记知识点。[附表1，第91页](https://image.cls.cn/admin/20261127/pdf/fpFtoUeNRSbp/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C%E5%8F%91%E5%B8%83%E3%80%8A%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E7%A8%B3%E5%AE%9A%E6%8A%A5%E5%91%8A%EF%BC%882026%EF%BC%89%E3%80%8B.pdf#page=99) · [图1-8，第6页](https://image.cls.cn/admin/20261127/pdf/fpFtoUeNRSbp/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C%E5%8F%91%E5%B8%83%E3%80%8A%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E7%A8%B3%E5%AE%9A%E6%8A%A5%E5%91%8A%EF%BC%882026%EF%BC%89%E3%80%8B.pdf#page=14)
 
 宾州州立大学2026年春季 STAT 414 的任课教师 Sam Baugh 公开了分章讲义。第5章第4–5页用区间宽度解释均匀分布的方差与概率；第6章第2、6、13页依次支持联合表的边缘概率、协方差及二元正态的相关与平移。页码均为教师分章PDF中的实印页码，原院系在线章目继续可选。[教师课程页](https://samjbaugh.com/stat414)
+
+## 测量、投影与调查证据
+
+- 同刊原文《The golden ratio and aesthetics》第5页讨论从大量可选长度中挑取接近黄金比的风险，并列举艺术判断。选练用事先定好的测量部位和误差区间检查相容性。 [印刷第5页](https://plus.maths.org/old-files/issue22/features/golden/2pdf/index.html/op.pdf#page=5)

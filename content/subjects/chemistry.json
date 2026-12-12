@@ -23408,6 +23408,21 @@
             "chemistry.interpret-a-chemical-imaging-map-by-separating-spatial-resolution-from-signal-specificity.q1",
             "chemistry.interpret-a-chemical-imaging-map-by-separating-spatial-resolution-from-signal-specificity.q3"
           ]
+        },
+        {
+          "name": "牛津仪器显微光谱学习资料（选修拓展）",
+          "volume": "Raman Knowledge Base",
+          "band": "高中",
+          "grade": 12,
+          "unit": "空间分辨率与光谱识别",
+          "chapter": "拉曼成像 · PDF 文件第6页 · 区分光谱识别和空间分辨力",
+          "location": "PDF 文件第 6 页（原件无印刷页码） · 区分光谱识别和空间分辨力。",
+          "reference": "https://raman.oxinst.com/assets/uploads/raman/materials/WITec-AppNote-Topographic-Confocal-Raman-Microscopy-Archaeology.small.pdf#page=6",
+          "reader": "https://raman.oxinst.com/applications/archaeology-and-the-arts",
+          "diagnostic_questions": [
+            "chemistry.interpret-a-chemical-imaging-map-by-separating-spatial-resolution-from-signal-specificity.r127-fresco-two-nearby-specks",
+            "chemistry.interpret-a-chemical-imaging-map-by-separating-spatial-resolution-from-signal-specificity.q4"
+          ]
         }
       ]
     },
@@ -32617,6 +32632,12 @@
       "unlocks": "chemistry.compare-catalyst-activity-with-product-selectivity-lifetime-and-a-matched-amount-basis",
       "strength": "helpful",
       "reason": "先按单位写清比值的分子和分母，再把反应量换算为每克催化剂每分钟的数值。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "chemistry.interpret-a-chemical-imaging-map-by-separating-spatial-resolution-from-signal-specificity",
+      "strength": "helpful",
+      "reason": "先区分仪器本身的分辨限与测量操作问题，再判断化学成像中表观重合的位置和需要补查的成分信息。"
     }
   ],
   "questions": [
@@ -62933,6 +62954,22 @@
       "correct": 2,
       "hint": "先分别求面积和体积的倍率，再比较两个倍率。",
       "feedback": "面积和体积分别按 3² 与 3³ 放大，A/V 的倍率为 9/27，即 1/3。",
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.interpret-a-chemical-imaging-map-by-separating-spatial-resolution-from-signal-specificity.r127-fresco-two-nearby-specks",
+      "topic": "chemistry.interpret-a-chemical-imaging-map-by-separating-spatial-resolution-from-signal-specificity",
+      "prompt": "原件文件第6页一边展示局部成像，一边列出对应的拉曼光谱。课堂采样记录中，两个不同颜料微区间距约0.3 μm，仪器对这份图的可分辨间距约0.45 μm。两微区在图上表现为一个亮区，怎样解释？",
+      "options": [
+        "一个亮区已经证明只有一个微区",
+        "该图可能分不开两微区，还应查对应光谱是否支持成分区别",
+        "图上的任何颜色都能单独说明成分和微区数量"
+      ],
+      "correct": 1,
+      "hint": "分别问能否区分两个位置、能否区分两种成分。",
+      "feedback": "间距小于可分辨间距时，两来源可能在图上一并出现。成分判断需要核对相应的光谱证据。",
+      "transfer": false,
+      "type": "choice",
       "textbook_only": true
     }
   ]

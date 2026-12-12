@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "priority_coursework_and_applied_evidence",
+  "latest_verified_batch": "expand_school_reading_and_original_evidence_practice",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -72304,8 +72304,567 @@
       }
     }
   },
+  "expand_school_reading_and_original_evidence_practice": {
+    "baseline_commit": "7a9d4914813dee8bb5937c635c49e2b60c8306f0",
+    "previous": {
+      "topics": 24565,
+      "diagnostic_questions": 133389,
+      "links": 34763,
+      "cross_subject_links": 5499
+    },
+    "current": {
+      "topics": 24565,
+      "diagnostic_questions": 133405,
+      "links": 34775,
+      "cross_subject_links": 5506
+    },
+    "activities": 24,
+    "scope": "英语、数学、物理、化学、生物、历史、道德与法治增补原页选练。",
+    "priority_nine": {
+      "topics": 8529,
+      "paired": 8528,
+      "diagnostic_questions": 99179
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 24,
+    "strict_book_gaps_before": 1798,
+    "strict_book_gaps_after": 1774,
+    "closures_by_subject": {
+      "历史": 3,
+      "生物": 2,
+      "英语": 14,
+      "化学": 1,
+      "数学": 1,
+      "物理": 2,
+      "道德与法治": 1
+    },
+    "volume_coverage": {
+      "priority_nine": 266,
+      "other_eight": 1508
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "395ea2fafd27e383b7fa83985c0597ebf495271db73b7b4ed5b4bea604391244",
+          "append": "dbff5a501c75e20b3a6befbdf0fc69d85cd98fd653c6821b90f3d5843be33e69",
+          "verified": "26a5c9fa4d04c10d1294141d3552893f784644fceede23275ef22ea5f58d7164",
+          "activities": 14,
+          "new_questions": 6,
+          "reused_questions": 22,
+          "closed_existing_book_gaps": 14
+        },
+        "printed_originals": [
+          {
+            "url": "https://q0.itc.cn/q_70/images01/20261020/c75946f89c044b6db6404f45109bd90d.jpeg",
+            "printed_page": 47,
+            "file_page": 1,
+            "sha256": "0654009bd725b26db37eb5eb1ee5f3c555744c3c896efb5fef490ff87f64e1be"
+          },
+          {
+            "url": "https://q4.itc.cn/q_70/images01/20261020/6e633291d8c24202a0d5648745ba505a.jpeg",
+            "printed_page": 39,
+            "file_page": 1,
+            "sha256": "98b85aae4c444b06e7694265be7ca52c8f204ca86323a3481831769a404e6f3c"
+          },
+          {
+            "url": "https://q4.itc.cn/q_70/images01/20261020/d1447afe211940ae9f5dfa1b86c77af9.jpeg",
+            "printed_page": 16,
+            "file_page": 1,
+            "sha256": "1cdc2f51b5191a2fc756630908e7b7b8cb309aa94524d8c26bca07400e4ad82c"
+          },
+          {
+            "url": "https://q0.itc.cn/q_70/images01/20261020/ab28a9c7c48d47f4af83c820ecbe0bcf.jpeg",
+            "printed_page": 20,
+            "file_page": 1,
+            "sha256": "0d5536d65ce9a6664465395e7b59eaf5f70a7105e20ae53aad68960c5e4ce06d"
+          },
+          {
+            "url": "https://q2.itc.cn/q_70/images01/20261020/afb8549d3dfc42c6a720c946b6ea5746.jpeg",
+            "printed_page": 85,
+            "file_page": 1,
+            "sha256": "7ebe84b3ef3655571c4cfef3978aa05682019f6bd1aeffb4bf73da37efc0dd96"
+          },
+          {
+            "url": "https://q0.itc.cn/q_70/images01/20261020/40ac42f30d19499a938dad8f2ce161ed.jpeg",
+            "printed_page": 50,
+            "file_page": 1,
+            "sha256": "48a4f63e89619bae8527f2b1c77e67465cbab19048497cefe47c51ec93f070a2"
+          },
+          {
+            "url": "https://q2.itc.cn/q_70/images01/20261020/6a02b8cafaed4bc69a59787d55a034b1.jpeg",
+            "printed_page": 8,
+            "file_page": 1,
+            "sha256": "9e5fa6a56ba47d992b058f7f993e038aaf3e4469ccf390e95201cb3774299ae3"
+          },
+          {
+            "url": "https://q4.itc.cn/q_70/images01/20261020/f9fdc7294cbd4fb8a426d246481f3b19.jpeg",
+            "printed_page": 17,
+            "file_page": 1,
+            "sha256": "5f7b011ab1b68969f99bd319e301f34235ab1aeb0fc5b3a47231047c98b9d624"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/73.jpg",
+            "printed_page": 68,
+            "file_page": 73,
+            "sha256": "6ac7526b93ceddf46e74447d569a23056078159065c36a7b957df58a8b5dbb90"
+          },
+          {
+            "url": "https://q1.itc.cn/q_70/images01/20261020/ddee95df653f4ba3a5f3ab28a6208529.jpeg",
+            "printed_page": 46,
+            "file_page": 1,
+            "sha256": "de2833249c2c4921831ac66ab1ed5e0570ffb90d719a717e233af7f164c24dae"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/28.jpg",
+            "printed_page": 21,
+            "file_page": 28,
+            "sha256": "7f0fa6681cfe27a15727084f525ffb91852066f37492ae9143eca3215c79cb15"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/63.jpg",
+            "printed_page": 56,
+            "file_page": 63,
+            "sha256": "170ef75608320272bd2d25282553a506574199823c217d5fc7bfdacf46af357d"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/27.jpg",
+            "printed_page": 20,
+            "file_page": 27,
+            "sha256": "7c62b45c502ee1d9d2c720079c0252aec492a942f9990ab55536a07e845cf864"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/68.jpg",
+            "printed_page": 59,
+            "file_page": 68,
+            "sha256": "69a2e89a362e9ff72123d19a2510559b81a9166cca9489c8dc2ee39684e4559d"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "基础类",
+            "registered_topics": 17,
+            "observation_only": 0,
+            "with_page_reference": 17,
+            "with_page_anchored_practice": 17,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版 PEP（三年级起点·新教材）",
+            "volume": "三年级下册",
+            "registered_topics": 66,
+            "observation_only": 0,
+            "with_page_reference": 66,
+            "with_page_anchored_practice": 66,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版初中英语（九下公开样本）",
+            "volume": "九年级下册",
+            "registered_topics": 31,
+            "observation_only": 0,
+            "with_page_reference": 29,
+            "with_page_anchored_practice": 29,
+            "missing_practice_topic_ids": [
+              "english.definite-article-shared-reference-in-context",
+              "english.short-written-forms-and-contractions-in-context"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版初中英语（新教材）",
+            "volume": "九年级下册",
+            "registered_topics": 89,
+            "observation_only": 0,
+            "with_page_reference": 87,
+            "with_page_anchored_practice": 87,
+            "missing_practice_topic_ids": [
+              "english.exhibit-caption-tell-object-from-replica",
+              "english.spoken-story-infer-next-event-from-clues-and-causal-chain"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版高中英语（2019年版）",
+            "volume": "必修第三册",
+            "registered_topics": 51,
+            "observation_only": 0,
+            "with_page_reference": 49,
+            "with_page_anchored_practice": 49,
+            "missing_practice_topic_ids": [
+              "english.allowance-ledger-distinguish-balance-from-flow",
+              "english.money-offer-read-fee-deposit-refund-and-cost-scenarios"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版高中英语（2019年版）",
+            "volume": "选择性必修第三册",
+            "registered_topics": 45,
+            "observation_only": 0,
+            "with_page_reference": 44,
+            "with_page_anchored_practice": 44,
+            "missing_practice_topic_ids": [
+              "english.compare-recollections-extract-shared-facts-and-check-disagreement"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版高中英语（2019年版）",
+            "volume": "选择性必修第二册",
+            "registered_topics": 71,
+            "observation_only": 0,
+            "with_page_reference": 68,
+            "with_page_anchored_practice": 68,
+            "missing_practice_topic_ids": [
+              "english.daily-routines-compare-when-local-times-are-different",
+              "english.invention-brief-compare-prototypes-under-stated-constraints",
+              "english.map-scale-label-versus-unscaled-picture-in-english"
+            ]
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 2
+      },
+      "math": {
+        "proof": {
+          "freeze": "9a1a1520055f71deb25ed320658a851b2a2375d3f4ea1a387cd2b124deb018a0",
+          "append": "b665661b005f3ad6bc8c82476028521273869d34e1919c7bb314450a4fc6ae98",
+          "verified": "bfd6e6e43ba59d58e5160489c4a8694747021264780677ebac71074934077708",
+          "activities": 1,
+          "new_questions": 1,
+          "reused_questions": 1,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://plus.maths.org/old-files/issue22/features/golden/2pdf/index.html/op.pdf#page=5",
+            "printed_page": 5,
+            "file_page": 5,
+            "sha256": "2807cc895d8cf7b9553b3981180c841a99a69d44004cc47600d2cfb95c46c284"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "剑桥大学 Plus 数学专题 · 选修拓展",
+            "volume": "Myths of maths: The golden ratio",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 1
+      },
+      "physics": {
+        "proof": {
+          "freeze": "b0cc11a10203c60ac9f914ac4408d1fc7b0fe79b83361f93168e5b7443844856",
+          "append": "0744c778433827af74edcfec37b95f71ecc2751e5923ecab1e2c3a44fa6da1af",
+          "verified": "b889d55733565c04b5434363b2a80de0ebbc73e2bcb15be64e7c1c40a40a7a60",
+          "activities": 2,
+          "new_questions": 2,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=65",
+            "printed_page": 60,
+            "file_page": 65,
+            "sha256": "0279bc50d53ee1f41f93ebfdcf82dbcc10a96bb5775c0ce54342652520cb15b7"
+          }
+        ],
+        "unprinted_file_pages": [
+          {
+            "url": "https://www.eia.gov/kids/for-teachers/lesson-plans/pdfs/sec%20distributed%20energy.pdf#page=1",
+            "file_page": 1,
+            "sha256": "cb2b92de6d0f26df1a88b2ec1d4a56995dc82b39911f326bd598153e56910ab8"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "物理",
+            "edition": "人教版",
+            "volume": "八年级上册",
+            "registered_topics": 39,
+            "observation_only": 0,
+            "with_page_reference": 39,
+            "with_page_anchored_practice": 39,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "物理",
+            "edition": "美国能源信息署（高中选修拓展资料）",
+            "volume": "Energy Kids",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 2,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "2184226fad8346e1fe0d6c6e19e52b89ddb0deedf45644cd4966bd27f8b4c1be",
+          "append": "d81b034bc9eb1e97340e46c0b6c4539901d20246a9933f71a0b83cbbe2926d04",
+          "verified": "6e57d7bec38f6fd923938da450bda031db53fd6b07daf7b34228df15a01151b0",
+          "activities": 1,
+          "new_questions": 1,
+          "reused_questions": 1,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [
+          {
+            "url": "https://raman.oxinst.com/assets/uploads/raman/materials/WITec-AppNote-Topographic-Confocal-Raman-Microscopy-Archaeology.small.pdf#page=6",
+            "file_page": 6,
+            "sha256": "cb469d11e9eb6d5132f52580e5aca9f69eca448a3a2a972b0a1a75bad9ef7001"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "化学",
+            "edition": "牛津仪器显微光谱学习资料（选修拓展）",
+            "volume": "Raman Knowledge Base",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "2733a541807397571aabe650b28ab2a93791aac5f2781c568ed96adbbdf3ca18",
+          "append": "1a2732b8c3a82a72e0b506bd764a152d9fabad713278025e22b2f4335562f2ff",
+          "verified": "b773c30e528c2720d274ac3ca9c6dd53cd024f0426ba6273cc52eed4c2ace157",
+          "activities": 2,
+          "new_questions": 2,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/97.jpg",
+            "printed_page": 90,
+            "file_page": 97,
+            "sha256": "91a381ae50a045736184d85cf20fdd6ec50b354b7bd48061b6f2783aefc0f84b"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/97.jpg",
+            "printed_page": 90,
+            "file_page": 97,
+            "sha256": "91a381ae50a045736184d85cf20fdd6ec50b354b7bd48061b6f2783aefc0f84b"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "苏科版（2022课标）",
+            "volume": "七年级下册",
+            "registered_topics": 19,
+            "observation_only": 0,
+            "with_page_reference": 19,
+            "with_page_anchored_practice": 19,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 0
+      },
+      "history": {
+        "proof": {
+          "freeze": "8ec98c51f118f4d89689f75ef906ee418299f3f88fa1245c4a513ab8edceae7f",
+          "append": "4c5f6a0171a90231ea3b28a2e4e309cff8a7422282524cc5dcd9648896d23b77",
+          "verified": "6a04bd451511729fc30f4f388a8fa589a187cdd8e9abea6bd3d77f2d158e2aa6",
+          "activities": 3,
+          "new_questions": 3,
+          "reused_questions": 3,
+          "closed_existing_book_gaps": 3
+        },
+        "printed_originals": [
+          {
+            "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/MOCA%202-Cultural-History.pdf#page=6",
+            "printed_page": 20,
+            "file_page": 6,
+            "sha256": "8a4fb5fd3209242599f754fa7e54eafe2906892f5fb03e773588db353c9786a1"
+          },
+          {
+            "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/80/42/2019668042/2019668042.pdf#page=323",
+            "printed_page": 264,
+            "file_page": 323,
+            "sha256": "33fd2533a019f7d860aa3c36d74da06b65ec13733d72b4715dcaf67020788918"
+          }
+        ],
+        "unprinted_file_pages": [
+          {
+            "url": "https://ora.ox.ac.uk/objects/uuid%3A2b59ff95-c0a0-4503-93ec-a87f422bad8e/files/mbf1d99264f8b4cca38fc8704fb0d269d#page=1",
+            "file_page": 1,
+            "sha256": "a0a773b029ad81dbd65a51dc6adafbadb71360aeeb321bb90cd1d2b35ca82326"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "历史",
+            "edition": "牛津大学考古与艺术史研究实验室（补充资料）",
+            "volume": "Radiocarbon dating",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "历史",
+            "edition": "美国国务院历史办公室（补充资料）",
+            "volume": "The United States and the Haitian Revolution, 1791–1804",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "历史",
+            "edition": "美国国家公园管理局（补充资料）",
+            "volume": "How do Archeologists know how old a site is?",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 0
+      },
+      "civics": {
+        "proof": {
+          "freeze": "76d9940718dd840cab0890e9e67e2fa3eb83b73e756334644bd700afdc639969",
+          "append": "c9ac95691fdd479af45b158d35490cd5d0d9efd194387b859bfd71f0a777bb1d",
+          "verified": "9474860055db19e84a0216a8cc8eae10c723fe3480ee21fe873920b733ea04ea",
+          "activities": 1,
+          "new_questions": 1,
+          "reused_questions": 1,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0d10d30-4837-452d-9221-599f230d237e.t/zh-CN/1688979606618/transcode/image/94.jpg",
+            "printed_page": 91,
+            "file_page": 94,
+            "sha256": "a363e91800c459286273fcb21d4b0ad85987461e2e6e542cf607562d131ff6d6"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "道德与法治",
+            "edition": "统编版道德与法治（国家平台在列过渡册）",
+            "volume": "五年级下册",
+            "registered_topics": 22,
+            "observation_only": 0,
+            "with_page_reference": 22,
+            "with_page_anchored_practice": 22,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 2
+      }
+    },
+    "new_topics": 0,
+    "new_questions": 16,
+    "new_links": 12,
+    "cross_subject_links": 7,
+    "reused_questions": 32,
+    "question_types": {
+      "choice": 48
+    },
+    "retained_source_scope": "各册依据学生用书书影或原始资料的实际定位复核。",
+    "verification": {
+      "release_sha256": "b0b4f1489f4e2749e4a4111a5b299ead5ac390671112a7947df0ce80732a3491",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 437,
+        "interrupted": 24,
+        "edges": 12,
+        "activities": 24,
+        "correct_grades": 96,
+        "incorrect_grades_with_feedback": 48,
+        "completed_corrected_retries": 24,
+        "resumed_after_restart": 24,
+        "browser_graded": 48,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 24,
+        "browser_history_resumed": 24,
+        "separate_platform_and_direct_url": 24,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 50,
+        "grades": 100,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "79b0817dac6951138b8ff12d34639eacb4db6b6958ee69c98420402bf8404377"
+      },
+      "sqlite_completed": 200,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r127-qa-run-20261212-051431-776236\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 12,
+      "cross_subject_browser_checks": 7,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "catalog_regression_fixture": {
+        "file": "src/catalog.rs",
+        "production_code_preserved": true
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,529 个知识点，8,528 个已有同页基础和迁移题。按版本和册次计，九科仍有 290 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,529 个知识点，8,528 个已有同页基础和迁移题。按版本和册次计，九科仍有 266 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

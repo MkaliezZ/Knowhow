@@ -46453,6 +46453,21 @@
             "english.incident-timeline-integrate-alert-and-observation-sources.pep-required-one-basic",
             "english.incident-timeline-integrate-alert-and-observation-sources.q3"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第二册",
+          "band": "高中",
+          "unit": "Unit 5 First Aid",
+          "chapter": "Unit 5 First Aid · 印刷第56页 · 用见闻和相对时点重建事件线",
+          "location": "印刷第56页，国家平台第63图。第56页叙事按听到提示、走到桌旁看到情况和后续到场安排顺序；练习仅判断证据类型和时间。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/63.jpg",
+          "diagnostic_questions": [
+            "english.incident-timeline-integrate-alert-and-observation-sources.r127-source-basic",
+            "english.incident-timeline-integrate-alert-and-observation-sources.q3"
+          ],
+          "grade": 11
         }
       ]
     },
@@ -204903,6 +204918,23 @@
       "correct": 0,
       "hint": "先看两个独立词能否合成，再看 waste 在两句话里的位置。",
       "feedback": "greenhouse 把两个词合在一起。waste 的拼写保持一致，在材料中分别指废弃物和浪费这个动作。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.incident-timeline-integrate-alert-and-observation-sources.r127-source-basic",
+      "topic": "english.incident-timeline-integrate-alert-and-observation-sources",
+      "prompt": "报道先写用餐者听见呼喊，接着写他走到另一张桌旁看见情况，后文用“十分钟后”交代车到。摘记哪一句分清了原声提示与亲眼观察？",
+      "options": [
+        "听见呼喊 → 过去看见现场情况 → 后文记车随后到，三项都可按原文顺序记录。",
+        "先看见现场全貌，随后有人喊，车到时间只能填晚上十点。",
+        "只要听到呼喊，就可以确定是何人和具体经过。",
+        "后文写的是十分钟后，足以填入三项各自的绝对钟点。"
+      ],
+      "correct": 0,
+      "hint": "分开阅读“听到”“看到”“随后到”三个记录。相对时点不能自己变成某个钟点。",
+      "feedback": "先标出最初的声音提示，再记录核到的现场细节和后续时间关系。原文未给精确钟点。",
       "type": "choice",
       "transfer": false,
       "textbook_only": true

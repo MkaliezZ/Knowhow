@@ -6153,6 +6153,24 @@
             "english.digraph-sh-ch-th.pep4-upper-ch-sh-listening-basic",
             "english.digraph-sh-ch-th.pep4-upper-ch-sh-listening-transfer"
           ]
+        },
+        {
+          "name": "Knowhow 高中英语校本选修",
+          "volume": "基础类",
+          "band": "高中",
+          "unit": "补弱 · 语音和拼读",
+          "chapter": "补弱 · 语音和拼读 · 印刷第59页 · 高中补弱：用七下发音原表对照辅音组合",
+          "location": "人教版初中英语七年级下册印刷第59页，国家平台第68图。七年级下册第59页发音表汇列 ch、sh 与 th 的例词和两类 th 读音，供高中选修补弱回用。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f12c902-f141-4ae2-9dcb-e2c504a7783b&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/68.jpg",
+          "diagnostic_questions": [
+            "english.digraph-sh-ch-th.r127-source-basic",
+            "english.digraph-sh-ch-th.q4"
+          ],
+          "grade_range": [
+            10,
+            12
+          ]
         }
       ]
     },
@@ -57053,6 +57071,21 @@
             "english.number-words-seat-row-check.pep4-lower-lex-fifty-basic",
             "english.number-words-seat-row-check.pep4-lower-lex-fifty-transfer"
           ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "volume": "三年级下册",
+          "band": "小学",
+          "unit": "Unit 6 Numbers in life",
+          "chapter": "Unit 6 Numbers in life · 印刷第68页 · 先查同一排再看座号",
+          "location": "印刷第68页，国家平台第73图。第68页图卡用数词标示线路、门牌、时刻与报价。用原创剧场票继续练两个编号的用途。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9eb54ff2-1c7b-4441-abff-c44b714a2302&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/73.jpg",
+          "diagnostic_questions": [
+            "english.number-words-seat-row-check.r127-source-basic",
+            "english.number-words-seat-row-check.q4"
+          ],
+          "grade": 3
         }
       ]
     },
@@ -486201,6 +486234,40 @@
       "correct": 0,
       "hint": "把能观察和记录的动作及时间写进表里。",
       "feedback": "计划和实际时间可以逐项对照。记录时长也有助于回看是否按计划完成。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.number-words-seat-row-check.r127-source-basic",
+      "topic": "english.number-words-seat-row-check",
+      "prompt": "原页的公交线路编号用英文数词表示。换到学校剧场，一张票写 “Row four, Seat nine.”。你要去哪里？",
+      "options": [
+        "第四排第九号座位",
+        "第九排第四号座位",
+        "第四排有九个座位",
+        "第四排要找九张票"
+      ],
+      "correct": 0,
+      "hint": "先看数词前的词。Row 是排，Seat 在票上标座号。",
+      "feedback": "four 说是哪一排，nine 说这排的哪个座位。票上这两个数是位置标记。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.digraph-sh-ch-th.r127-source-basic",
+      "topic": "english.digraph-sh-ch-th",
+      "prompt": "七下发音对照表把几个常见辅音组合分别示范。准备朗读时，哪两词的词首都属于 sh 这一组？",
+      "options": [
+        "chair 和 cheese",
+        "ship 和 shop",
+        "throw 和 then",
+        "phone 和 photo"
+      ],
+      "correct": 1,
+      "hint": "先把两个字母一起读，尤其留意 sh 与 ch 不能按同一组处理。",
+      "feedback": "ship 和 shop 都以 /ʃ/ 开头。th 在不同单词中有两种常见读法。",
       "type": "choice",
       "transfer": false,
       "textbook_only": true

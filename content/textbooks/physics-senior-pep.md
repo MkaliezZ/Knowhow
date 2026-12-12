@@ -239,3 +239,7 @@
 ## 电力来源与家庭用能账
 
 美国能源信息署的 Energy Kids 教学单列出一次能源及其转化得到的电力，并要求计算各来源占总量的比例。物理高三选练把这种读法用于给定时段的购电披露，并检查比较两种灶具还需要哪些记录。 [PDF 文件第 1 页（原件无印刷页码）](https://www.eia.gov/kids/for-teachers/lesson-plans/pdfs/Energy_Pie_int.pdf#page=1)
+
+## 光伏发电、储能和负荷时段
+
+Energy Kids 高中阅读单《Distributed Energy》把用电侧的发电与储能放在同一系统里，并列举光伏加电池的供电方式。题组用题给交付量核算夜间或放学后的需求。 [PDF 文件第 1 页（原件无印刷页码）](https://www.eia.gov/kids/for-teachers/lesson-plans/pdfs/sec%20distributed%20energy.pdf#page=1)

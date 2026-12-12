@@ -1237,3 +1237,24 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 | 人教版高中英语（2019年版） · 选择性必修第一册 | [选择性必修第一册印刷第56页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/63.jpg) | 农业观点、理由和实际例子 |
 | Knowhow 高中英语校本选修 · 实用类 | [选择性必修第二册印刷第7页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/14.jpg) | 用英语分开实验条件、动作和观察 |
 | 人教版初中英语（九下公开样本） · 九年级下册 | [九年级下册印刷第27页](https://q0.itc.cn/q_70/images01/20261020/41f951edda7c401e95e64c36671420e1.jpeg) | 用篇章证据判断书法参观记的写作目的 |
+
+## 英语新版学生用书原页选练
+
+九年级下册公开样本的同版书影入口保留原有转录栏目和题组。其他册次新增的练习按各自册次、单元选择。高中拼读补弱采用标明出处的初中发音原表。
+
+| 册次 | 教材原页 | 选练任务 |
+| --- | --- | --- |
+| 人教版高中英语（2019年版） · 选择性必修第二册 | [印刷第56页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/63.jpg) | Unit 5 First Aid · 印刷第56页 · 用见闻和相对时点重建事件线 |
+| Knowhow 高中英语校本选修 · 基础类 | [印刷第59页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/68.jpg) | 补弱 · 语音和拼读 · 印刷第59页 · 高中补弱：用七下发音原表对照辅音组合 |
+| 人教版高中英语（2019年版） · 选择性必修第三册 | [印刷第20页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/27.jpg) | Unit 2 Healthy Lifestyle · 印刷第20页 · 读来信限制后写一项可回顾的建议 |
+| 人教版 PEP（三年级起点·新教材） · 三年级下册 | [印刷第68页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/73.jpg) | Unit 6 Numbers in life · 印刷第68页 · 先查同一排再看座号 |
+| 人教版高中英语（2019年版） · 必修第三册 | [印刷第21页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/28.jpg) | Unit 2 Morals and Virtues · 印刷第21页 · 按反应和后果比较两则寓言 |
+| 人教版初中英语（新教材） · 九年级下册 | [印刷第46页](https://q1.itc.cn/q_70/images01/20261020/ddee95df653f4ba3a5f3ab28a6208529.jpeg) | Unit 5 Open to New Beginnings · 印刷第46页 · 先快速读毕业演讲再核对具体问题 |
+| 人教版初中英语（九下公开样本） · 九年级下册 | [印刷第47页](https://q0.itc.cn/q_70/images01/20261020/c75946f89c044b6db6404f45109bd90d.jpeg) | Unit 5 · Section B 阅读整理 · 用材料说明表达意图 · 同版印刷第47页 |
+| 人教版初中英语（九下公开样本） · 九年级下册 | [印刷第39页](https://q4.itc.cn/q_70/images01/20261020/6e633291d8c24202a0d5648745ba505a.jpeg) | Unit 4 · Writing · 写合理的环保请求 · 同版印刷第39页 |
+| 人教版初中英语（九下公开样本） · 九年级下册 | [印刷第16页](https://q4.itc.cn/q_70/images01/20261020/d1447afe211940ae9f5dfa1b86c77af9.jpeg) | Unit 2 · Section B 阅读 · 资料与考古解释 · 同版印刷第16页 |
+| 人教版初中英语（九下公开样本） · 九年级下册 | [印刷第20页](https://q0.itc.cn/q_70/images01/20261020/ab28a9c7c48d47f4af83c820ecbe0bcf.jpeg) | Unit 2 · Project 4b–4d · 标明历史展示的复原部分和已有资料 · 同版印刷第20页 |
+| 人教版初中英语（九下公开样本） · 九年级下册 | [印刷第85页](https://q2.itc.cn/q_70/images01/20261020/afb8549d3dfc42c6a720c946b6ea5746.jpeg) | 附录样本 · 合成词与词缀 · 同版印刷第85页 |
+| 人教版初中英语（九下公开样本） · 九年级下册 | [印刷第50页](https://q0.itc.cn/q_70/images01/20261020/40ac42f30d19499a938dad8f2ce161ed.jpeg) | Unit 5 · Project 4 · 核对纪念册素材的公开范围与出处 · 同版印刷第50页 |
+| 人教版初中英语（九下公开样本） · 九年级下册 | [印刷第8页](https://q2.itc.cn/q_70/images01/20261020/6a02b8cafaed4bc69a59787d55a034b1.jpeg) | Unit 1 · Vocabulary in Use · 节日常用词和搭配 · 同版印刷第8页 |
+| 人教版初中英语（九下公开样本） · 九年级下册 | [印刷第17页](https://q4.itc.cn/q_70/images01/20261020/f9fdc7294cbd4fb8a426d246481f3b19.jpeg) | Unit 2 · Section B 1c–1d · 选能追踪考古段落问题的关键词 · 同版印刷第17页 |

@@ -8598,6 +8598,21 @@
             10,
             12
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第三册",
+          "band": "高中",
+          "unit": "Unit 2 Healthy Lifestyle",
+          "chapter": "Unit 2 Healthy Lifestyle · 印刷第20页 · 读来信限制后写一项可回顾的建议",
+          "location": "印刷第20页，国家平台第27图。第20页两封来信供提取原先的困难、改变、替代活动与实际感受。练习据这些要素回信。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=671e59b0-608f-49c6-8f23-e076decf27e2&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/27.jpg",
+          "diagnostic_questions": [
+            "english.advice-letter-respond-to-real-constraint-and-set-review.r127-source-basic",
+            "english.advice-letter-respond-to-real-constraint-and-set-review.q3"
+          ],
+          "grade": 11
         }
       ]
     },
@@ -346182,6 +346197,23 @@
       "correct": 0,
       "hint": "把文章开头、作品故事和结尾连在一起看，再找能概括这几处的写作目的。",
       "feedback": "第一项同时使用文章结构和结尾体会作证据。场景本身无法说明作者要卖票或讲笔顺。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.advice-letter-respond-to-real-constraint-and-set-review.r127-source-basic",
+      "topic": "english.advice-letter-respond-to-real-constraint-and-set-review",
+      "prompt": "第20页写到有同学想减少和朋友一起在线打游戏，后来用另一种休闲活动替代。如果另一位同学的同伴只在周末有空，哪条回复有可行的安排和回顾方式？",
+      "options": [
+        "请从明天起每天和朋友练一小时，以后无需回顾。",
+        "叫朋友替你把所有休闲活动决定好，周末再无条件执行。",
+        "周六和朋友共选一种方便的线下活动，周日记下你是否愿意下周继续。",
+        "先保证每个周末安排都奏效，再决定何时见朋友。"
+      ],
+      "correct": 2,
+      "hint": "找出对方的时间条件，然后给一个做得到、过后看得见结果的安排。",
+      "feedback": "周六试行满足周末条件，周日回顾可以据同学的记录讨论是否继续。",
       "type": "choice",
       "transfer": false,
       "textbook_only": true

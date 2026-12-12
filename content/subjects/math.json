@@ -113067,6 +113067,21 @@
             "math.elective-test-a-designed-golden-division-against-independent-measurement-bounds.q1",
             "math.elective-test-a-designed-golden-division-against-independent-measurement-bounds.r31-pearson-measurement-p8-transfer"
           ]
+        },
+        {
+          "name": "剑桥大学 Plus 数学专题 · 选修拓展",
+          "volume": "Myths of maths: The golden ratio",
+          "band": "高中",
+          "unit": "建筑、艺术品测量与黄金矩形",
+          "grade": 12,
+          "chapter": "建筑、艺术品测量与黄金矩形 · 第5页 · 核对量取部位与黄金比相容性",
+          "location": "同刊原文《The golden ratio and aesthetics》第5页讨论从大量可选长度中挑取接近黄金比的风险，并列举艺术判断。选练用事先定好的测量部位和误差区间检查相容性。 印刷第5页，PDF第5页。",
+          "reader": "https://plus.maths.org/golden-ratio-and-aesthetics",
+          "reference": "https://plus.maths.org/old-files/issue22/features/golden/2pdf/index.html/op.pdf#page=5",
+          "diagnostic_questions": [
+            "math.elective-test-a-designed-golden-division-against-independent-measurement-bounds.r127-original-basic",
+            "math.elective-test-a-designed-golden-division-against-independent-measurement-bounds.q2"
+          ]
         }
       ]
     },
@@ -156795,6 +156810,12 @@
       "unlocks": "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns",
       "strength": "helpful",
       "reason": "先会用非零向量的数量积判别垂直，再把样本的两列中心化数据视为向量，核对正规方程中的交叉项能否消去。"
+    },
+    {
+      "prerequisite": "physics.state-the-reference-denominator-when-reporting-relative-measurement-error",
+      "unlocks": "math.elective-test-a-designed-golden-division-against-independent-measurement-bounds",
+      "strength": "helpful",
+      "reason": "先明确每次测量所用的基准和分母，再把两段长度的不确定度同时带入长短比的检验。"
     }
   ],
   "questions": [
@@ -473087,6 +473108,23 @@
       "hint": "每一项同比都与上年同季比较；再区分金额、百分比和百分点。",
       "feedback": "5.4%减4.5%是0.9个百分点。两项增速分别比较不同季度与各自上年同季，不能由此推出两季度之间的金额差。",
       "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "math.elective-test-a-designed-golden-division-against-independent-measurement-bounds.r127-original-basic",
+      "topic": "math.elective-test-a-designed-golden-division-against-independent-measurement-bounds",
+      "type": "choice",
+      "prompt": "同一幅木版的长短比有许多取法。小组在测量前指定版心边界，得到真比例可能落在 1.57 到 1.63 之间。另有人从几十组线段中挑出比值 1.618 的一组。如何写核验结果？",
+      "options": [
+        "版心测量区间包含 1.618，可写相容。要判断设计者是否有意使用黄金比，还应寻找独立设计证据。",
+        "只要挑得一组等于 1.618 的线段，就可写整幅木版用了黄金比。",
+        "测量区间内包含多个数，所以可以确定黄金比不在其中。",
+        "把照片里的所有线段比取平均，就能判断设计者的意图。"
+      ],
+      "correct": 0,
+      "hint": "先区分预先选定的测量和事后挑选，再判断测量能支持多强的结论。",
+      "feedback": "区间包含目标比值，表示数据与它相容。对设计意图的判断还需要独立材料，事后选中一个近似值的证明力有限。",
+      "transfer": false,
       "textbook_only": true
     }
   ]

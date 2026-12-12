@@ -9050,6 +9050,21 @@
             "biology.habitat-fragmentation-corridor-outcomes.q1",
             "biology.habitat-fragmentation-corridor-outcomes.q3"
           ]
+        },
+        {
+          "name": "苏科版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "七年级下册",
+          "chapter": "保护生物多样性的措施 · 第90页 · 比较生态廊道的连接效果",
+          "location": "印刷第90页，国家平台第97图。第3题把生态廊道列为大熊猫栖息地保护措施。给定课堂地图和跨区记录，判断原本隔离的斑块是否重新连通。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/97.jpg",
+          "diagnostic_questions": [
+            "biology.habitat-fragmentation-corridor-outcomes.r127-suke-conservation-basic",
+            "biology.habitat-fragmentation-corridor-outcomes.q3"
+          ]
         }
       ]
     },
@@ -11709,6 +11724,21 @@
           "diagnostic_questions": [
             "biology.conservation-recovery-evidence-across-generations.cmp-monitoring-basic",
             "biology.conservation-recovery-evidence-across-generations.cmp-monitoring-transfer"
+          ]
+        },
+        {
+          "name": "苏科版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "七年级下册",
+          "chapter": "保护生物多样性的措施 · 第90页 · 评价野外种群恢复和生境变化",
+          "location": "印刷第90页，国家平台第97图。第3题报告大熊猫和朱鹮的野外种群增加，并列出栖息地恢复与保护区措施。第89页另有野外与人工繁育合计数字。题内比较资料为课堂示例。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/97.jpg",
+          "diagnostic_questions": [
+            "biology.conservation-recovery-evidence-across-generations.r127-suke-conservation-basic",
+            "biology.conservation-recovery-evidence-across-generations.q3"
           ]
         }
       ]
@@ -38169,6 +38199,12 @@
       "unlocks": "biology.ecology-niche-potential-versus-realized-range",
       "reason": "先核对共存和单独记录是否足以支持竞争，再检验野外物种为何没有占满盐度适宜的水域。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "biology.habitat-fragmentation-corridor-outcomes",
+      "unlocks": "biology.conservation-recovery-evidence-across-generations",
+      "strength": "helpful",
+      "reason": "先核实廊道是否出现跨栖息地通行，再比较不同年份的幼体与成体记录，判断连通改善是否伴随野外种群恢复。"
     }
   ],
   "questions": [
@@ -81870,6 +81906,40 @@
       "correct": 1,
       "hint": "分别考虑单独存在时能在哪些条件下生长，以及与其他生物共存时实际出现在哪里。",
       "feedback": "图中的单独记录和共存记录说明相互作用能改变实际表现。要解释野外分布为何比盐度耐受范围窄，还要用当地的可比记录检验竞争这一解释。"
+    },
+    {
+      "id": "biology.habitat-fragmentation-corridor-outcomes.r127-suke-conservation-basic",
+      "topic": "biology.habitat-fragmentation-corridor-outcomes",
+      "type": "choice",
+      "prompt": "教材列出在大熊猫栖息地建设生态廊道的措施。两片竹林过去被道路隔开。学生要比较廊道启用前后，哪项资料最直接帮助他们判断两片竹林是否出现实际连通？",
+      "options": [
+        "道路两侧安装了相同颜色的标志。",
+        "分别记录启用前后个体通过廊道，从一片竹林到达另一片竹林的次数和方向。",
+        "繁育中心增加了两间观察室。",
+        "调查员统计竹林入口宣传牌的总数。"
+      ],
+      "correct": 1,
+      "hint": "找出能把两个斑块和同一只动物的移动连起来的记录。",
+      "feedback": "跨区记录把移动的起点、路径和终点联系起来。它可用于比较启用前后的实际通行，宣传或设施数量不能替代。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.conservation-recovery-evidence-across-generations.r127-suke-conservation-basic",
+      "topic": "biology.conservation-recovery-evidence-across-generations",
+      "type": "choice",
+      "prompt": "教材记载，通过栖息地保护等措施，部分珍稀动物的野外数量增加。小组要继续判断一处保护区里的野外种群能否稳定恢复，最合适的后续资料是什么？",
+      "options": [
+        "只查保护区开放第一天的总访客数。",
+        "把野外记录和人工繁育记录合成一个数，从此只跟踪总数。",
+        "连续多年分别记录野外成体、幼体和可用栖息地，在各年沿用同样的观测范围。",
+        "只记录每年新增多少块宣传牌。"
+      ],
+      "correct": 2,
+      "hint": "先看哪些指标来自野外，再想判断持续变化需要几年、是否可比较。",
+      "feedback": "分年记录成体、幼体和栖息地能同时检验种群延续和生境变化。采用相同范围有助于解释年际差异。",
+      "transfer": false,
+      "textbook_only": true
     }
   ]
 }

@@ -27,3 +27,7 @@ Wiley 手册第147页给出几何相似模型的面积和体积各自随长度�
 ## 用可比的基准读取催化性能
 
 ChemCatChem 综述第8页分别说明活性、选择性和稳定性。选练按相同的质量和时间口径计算初始速率，并判断还需要哪些数据来比较长期性能。 [论文第8页第2.5.3节](https://tore.tuhh.de/dspace-cris-server/api/core/bitstreams/7af8a39b-eaa5-4ad1-92c1-1ff98b5421a6/content#page=8)
+
+## 拉曼图像的空间边界与成分证据
+
+牛津仪器的壁画技术注释把局部拉曼图与对应的谱线并列，说明图上最小可分辨区域受仪器限制。选练先查两个微区能否分开，再查是否有针对相同区域、能区分该组分的独立证据。 [PDF 文件第 6 页（原件无印刷页码）](https://raman.oxinst.com/assets/uploads/raman/materials/WITec-AppNote-Topographic-Confocal-Raman-Microscopy-Archaeology.small.pdf#page=6)
