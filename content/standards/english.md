@@ -1292,3 +1292,13 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 | 人教版高中英语（2019年版） · 必修第三册 | [印刷第85页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/92.jpg) | 区分账本的收入、支出和最后余额 |
 | 人教版高中英语（2019年版） · 选择性必修第二册 | [印刷第11页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/18.jpg) | 依双重要求选择纸质样品 |
 | 南非基础教育部十二年级英语学习指导（境外补充） · Mind the Gap, English First Additional Language Paper 1, Grade 12 | [印刷第27页](https://www.education.gov.za/LinkClick.aspx?fileticket=1x6NYxCzAnQ%3D&forcedownload=true&mid=2502&portalid=0&tabid=670#page=45) | 让读者扫到活动标题和必要条件 |
+
+## 义教地名、深度剖面与古今地图
+
+| 册次 | 教材原页 | 选练任务 |
+| --- | --- | --- |
+| Knowhow 义教英语课标补充 · 七至九年级 | [印刷第131页](https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=134) | 按事物类别与国名缩写标注英文地图 |
+| 人教版初中英语（新教材） · 八年级下册 | [印刷第33页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/42.jpg) | 按海底剖面标注比较深度与横距 |
+| 人教版高中英语（2019年版） · 选择性必修第四册 | [印刷第27页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/34.jpg) | 核对锡兰与斯里兰卡的地名和地图时点 |
+
+选必四第 26–27 页提供古今名称对照。迁移题使用 [1970 年地图](https://www.loc.gov/item/73691924/)、[2024 年地图](https://www.europarl.europa.eu/RegData/etudes/BRIE/2024/762394/EPRS_BRI%282024%29762394_EN.pdf#page=2) 核对岛屿位置与省界证据。

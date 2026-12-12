@@ -121,3 +121,11 @@
 | --- | --- | --- |
 | 第7课 · 学习提示 | [56／61](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/61.jpg) | 比较两篇散文怎样把地方生活写进作品 |
 | 第14课 · 天文学上的旷世之争 | [109／114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/114.jpg) | 从王充与葛洪的论证中分辨设问、观测和推断 |
+
+## 教材原页选练
+
+| 课内入口 | 印刷页 | 选练目标 |
+| --- | --- | --- |
+| 第一单元任务四 · 编古典诗词鉴赏集 | [20](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/25.jpg) | 按统一分类编诗词鉴赏集 |
+| 第二单元写作指导 · 语言的锤炼 | [70](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/75.jpg) | 比较自我解释改变后反复保持的情绪 |
+| 第14课 · 学习提示 | [112](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/117.jpg) | 用史料核对科学史文章的因果概括 |

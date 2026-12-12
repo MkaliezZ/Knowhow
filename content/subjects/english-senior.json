@@ -50548,6 +50548,21 @@
             "english.historical-map-names-match-date-boundary-and-modern-reference.fltrp-senior-selective2-lex-union-basic",
             "english.historical-map-names-match-date-boundary-and-modern-reference.fltrp-senior-selective2-lex-union-transfer"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第四册",
+          "band": "高中",
+          "grade": 12,
+          "unit": "Unit 3 Sea Exploration",
+          "chapter": "Unit 3 · Reading and Thinking · 活动4 · 核对锡兰与斯里兰卡的地名和地图时点",
+          "location": "印刷第26–27页，课文括注 Ceylon 的现代名称，续页活动4要求据文核对。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/34.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f0829b2-fc05-479b-a51e-47f871598eba&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.historical-map-names-match-date-boundary-and-modern-reference.r132-pep-selective4-p26-p27-ceylon-basic",
+            "english.historical-map-names-match-date-boundary-and-modern-reference.r132-pep-selective4-p26-p27-ceylon-transfer"
+          ]
         }
       ]
     },
@@ -346479,6 +346494,40 @@
       "correct": 2,
       "hint": "大标题负责让读者识别活动，报名条件也要在下一步可见。",
       "feedback": "标题仍方便扫描。正下方清楚写出截止日，让读者看见活动后能找到需要先完成的操作。"
+    },
+    {
+      "id": "english.historical-map-names-match-date-boundary-and-modern-reference.r132-pep-selective4-p26-p27-ceylon-basic",
+      "topic": "english.historical-map-names-match-date-boundary-and-modern-reference",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "选必四第26页在一段古代海上贸易介绍中给出 Ceylon；第27页要求核对该地的现代国名。博物馆索引要同时保留原称和现代查找词。哪条记录合适？",
+      "options": [
+        "Historical name: Ceylon. Modern country: India.",
+        "Historical name: Sri Lanka. Modern country: Ceylon.",
+        "Historical name: Ceylon. Modern country: Sri Lanka.",
+        "Historical name: Ceylon. Modern country: Indian Ocean."
+      ],
+      "correct": 2,
+      "hint": "找第26页紧跟在 Ceylon 后的括号，看 now 后面是哪一项。",
+      "feedback": "课文给出 Ceylon 对应今名 Sri Lanka。印度洋是水域，属于另一类索引。"
+    },
+    {
+      "id": "english.historical-map-names-match-date-boundary-and-modern-reference.r132-pep-selective4-p26-p27-ceylon-transfer",
+      "topic": "english.historical-map-names-match-date-boundary-and-modern-reference",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "给两份地图写英文说明。美国国会图书馆1970年地图标 Ceylon，并画有省界。欧洲议会研究服务处2024年地图标 Sri Lanka。两图的岛都在印度东南，Colombo 都在西岸；2024年图未画斯里兰卡省界。哪句符合资料？",
+      "options": [
+        "The names point to the same island, and its provinces have always had the same borders.",
+        "The different names prove the maps show different islands.",
+        "Sri Lanka was the name on the old map and Ceylon is its current name.",
+        "The two names point to the same island. The maps do not show whether its provincial boundaries changed."
+      ],
+      "correct": 3,
+      "hint": "按地图年代核对名称，再用岛形、印度和 Colombo 的相对位置确定两图所指。",
+      "feedback": "两份资料可按年代互相索引。因为2024年图没有省界，要比较省界需另找可与1970年图对照的边界图。"
     }
   ]
 }

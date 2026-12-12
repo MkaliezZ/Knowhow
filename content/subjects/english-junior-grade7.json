@@ -149028,6 +149028,21 @@
             "english.atlas-index-english-place-scope-and-aliases.z-appendix3-atlantic",
             "english.atlas-index-english-place-scope-and-aliases.z-appendix3-indian-ocean"
           ]
+        },
+        {
+          "name": "Knowhow 义教英语课标补充",
+          "volume": "七至九年级",
+          "band": "初中",
+          "grade": 7,
+          "unit": "英文地图索引",
+          "chapter": "附录 3 · 部分地理名称及相关信息 · 按事物类别与国名缩写标注英文地图",
+          "location": "义务教育英语课程标准日常修订版（2022年版2025年修订）印刷第130–131页，「部分地理名称及相关信息」。",
+          "reference": "https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=134",
+          "reader": "https://dfl.aku.edu.cn/info/1565/10170.htm",
+          "diagnostic_questions": [
+            "english.atlas-index-english-place-scope-and-aliases.r132-en-comp-2025-p131-atlas-basic",
+            "english.atlas-index-english-place-scope-and-aliases.z-appendix3-usa"
+          ]
         }
       ]
     },
@@ -517430,6 +517445,23 @@
       "type": "choice",
       "transfer": false,
       "textbook_only": true
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r132-en-comp-2025-p131-atlas-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "按义教英语课标第131页为英文地图补全两个字段。海洋标注指大西洋，国家索引写的是 UK。哪行把两项都写对了？",
+      "options": [
+        "Ocean: The Atlantic Ocean. Country: The United Kingdom.",
+        "Ocean: The Indian Ocean. Country: The United Kingdom.",
+        "Ocean: The Atlantic Ocean. Country: England.",
+        "Ocean: The Pacific Ocean. Country: The United States of America."
+      ],
+      "correct": 0,
+      "hint": "先核对大洋名，再找到括号里写 UK 的国名词条。",
+      "feedback": "The Atlantic Ocean 对应大西洋；课标第131页在 The United Kingdom 下列出缩写 UK。"
     }
   ]
 }

@@ -40,7 +40,7 @@
 
 一下数学的 49 个已登记知识点均已配齐本册题组，覆盖认识平面图形、数与运算、购物活动和复习。 [逐页选练](../textbooks/math-primary-pep-one-lower.md)
 
-五上数学的 56 个已登记知识点已配齐本册题组，含密铺专题、复习与关联和书后植树问题。 [逐页选练](../textbooks/math-primary-pep-five-upper.md)
+五上数学的 57 个已登记知识点已配齐本册题组，含密铺专题、复习与关联和书后植树问题。 [逐页选练](../textbooks/math-primary-pep-five-upper.md)
 
 三下数学 54 个已登记知识点已配齐本册题组。全册七个单元、复习与关联，以及书后的数学广角都有原页入口。 [逐页选练](../textbooks/math-primary-pep-three-lower.md)
 

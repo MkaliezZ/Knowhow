@@ -1,6 +1,6 @@
 # 人教版七年级上册数学逐页选练
 
-在数学的初中、七年级筛选器中选择「人教版（2022课标）」和「七年级上册」。本册 91 个在库知识点共有 99 组基础题与迁移题，分布在 83 个印刷页。每条记录都附国家平台单页书影。本版印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc)
+在数学的初中、七年级筛选器中选择「人教版（2022课标）」和「七年级上册」。本册 94 个在库知识点共有 102 组基础题与迁移题，分布在 86 个印刷页。每条记录都附国家平台单页书影。本版印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 104–106 页分别用电子表格检查代数式、用中心日期解释月历九格的和、用十进制展开证明数位和判据。第 168 页将圆柱侧面按指定绕行圈数展开，找出最短路线对应的终点。
 
@@ -14,7 +14,7 @@
 | 有理数的运算 | 2.1 有理数的加法与减法（3 组）、2.2 有理数的乘法与除法（2 组）、2.3 有理数的乘方（5 组） |
 | 代数式 | 3.1 列代数式表示数量关系（3 组）、3.2 代数式的值（3 组） |
 | 整式的加减 | 4.1 整式（4 组）、4.2 整式的加法与减法（6 组） |
-| 一元一次方程 | 5.1 方程（5 组）、5.2 解一元一次方程（3 组）、5.3 实际问题与一元一次方程（7 组） |
+| 一元一次方程 | 5.1 方程（5 组）、5.2 解一元一次方程（3 组）、5.3 实际问题与一元一次方程（9 组） |
 | 几何图形初步 | 6.1 几何图形（8 组）、6.2 直线、射线、线段（8 组）、6.3 角（10 组） |
 
 两项综合实践均可选练。进位制题定位在第 64–65 页，运动场设计题定位在第 189–190 页。目录另列的 11 个阅读、探究、数学史和信息技术栏目均已有专门活动。允许偏差、电子表格与循环小数的活动见相应章节，其余 8 个栏目共 11 组，列在下表。
@@ -123,7 +123,9 @@
 | [第 135 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/142.jpg) | 用成本作利润率的基准，列方程反求售价或成本 | 以成本为分母核对利润率，区分售价差额和比率。 |
 | [第 136 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/143.jpg) | 按事先给定的计分和并列规则排出名次 | 读取球赛积分表。练习的同分排序依题中另给的规则。 |
 | [第 137 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/144.jpg) | 用单位、整数限制和题意检验方程解是否可用 | 由胜场数的限制检验代数解能否解释原问题。 |
+| [第 138 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/145.jpg) | 用两行活动记录找出每次的共同用时 | 据同一小组每次活动时长相同的[题干条件](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/144.jpg)，比较一项次数不变的两行。 |
 | [第 139 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/146.jpg) | 列一元一次方程求两种收费方案总价相等时的用量 | 比较两种空调的固定费用与逐年费用，求两方案交点。 |
+| [第 141 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/148.jpg) | 固定销售总额时用剩余价格比例反求销量 | 总销售额固定，按新旧单价的比例反求销量变化。 |
 
 ## 第六章 几何图形初步
 
@@ -153,6 +155,7 @@
 | [第 176 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/183.jpg) | 从同一总量中减去相等的角来证明剩余角相等 | 将余角或补角写成从同一总度数中减去一个角，再比较。 |
 | [第 176 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/183.jpg) | 按两个角的度数和识别互余或互补 | 核对两角和为直角还是平角，判断互余或互补。 |
 | [第 179 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/186.jpg) | 从参照点量指定起始方向的偏角和距离 | 从题给基准方向量角，再用距离定位。 |
+| [第 183 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/190.jpg) | 沿等间隔的圆周点连线，检查图案何时闭合 | 按固定间隔依次连接顶点，观察是否在经过所有顶点前闭合。 |
 
 ## 综合与实践 设计学校田径运动会比赛场地
 

@@ -123835,6 +123835,126 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes",
+      "title": "用比例与零点差转换温度读数",
+      "subject": "数学",
+      "grade": 5,
+      "band": "小学",
+      "unit": "用字母表示数和数量关系",
+      "section": "拓展提升 · 第8题",
+      "source": "moe-math-2025",
+      "goal": "能将由固定倍率与零点差构成的对应关系用作正向和反向换算，并区分读数换算和温差换算。",
+      "explanation": "从摄氏读数变为华氏读数，先乘1.8再加32。反向先减32再除以1.8。两个读数相减时相同的32抵消，所以温差只按同一倍率换算。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "五年级上册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "用字母表示数和数量关系",
+          "chapter": "用字母表示数和数量关系 · 第71页 · 用比例与零点差转换温度读数",
+          "location": "印刷第 71 页 · 原页给出华氏温度等于摄氏温度乘1.8再加32，要求用字母表达并由华氏值反求摄氏值。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/76.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes.r132-basic",
+            "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes.r132-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count",
+      "title": "用两行活动记录找出每次的共同用时",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第五章 一元一次方程",
+      "section": "课外小组活动总时长表",
+      "source": "moe-math-2025",
+      "goal": "核对每次时长采用同一口径，在两行总量中找出同次数项并相减，先确定变化项目的一单位贡献。",
+      "explanation": "若同一项目每次时长固定，且两行这一项目的次数也相同，相减会消去它对两行总时长的相同贡献。相差多次时，再把形成的总时长差除以对应的次数差。若两个项目的次数都变，便不能把总差全部给某一项。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第五章 一元一次方程",
+          "chapter": "第五章 一元一次方程 · 第138页 · 用两行活动记录找出每次的共同用时",
+          "location": "印刷第 138 页 · 原页表中给出两个年级的两组次数和总时长。一类活动的次数同为3，另一类仅相差1，可做差先断定后一类活动每次用时。使用各组每次用时跨年级一致的题设。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/145.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count.r132-basic",
+            "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count.r132-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.recover-sales-count-after-a-price-change-while-holding-total-revenue-fixed",
+      "title": "固定销售总额时用剩余价格比例反求销量",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第五章 一元一次方程",
+      "section": "综合运用 · 第10题",
+      "source": "moe-math-2025",
+      "goal": "先确认销售额等于单价乘销量，并在总额不变的条件下从价格剩余比例反推出新旧销量之比。",
+      "explanation": "原价乘原销量等于新价乘新销量。新价若是原价的75%，新销量就是原销量的1÷0.75倍。增加百分比以原销量为基准。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第五章 一元一次方程",
+          "chapter": "第五章 一元一次方程 · 第141页 · 固定销售总额时用剩余价格比例反求销量",
+          "location": "印刷第 141 页 · 原页第10题给出降价20%和总销售额不变，要求求销量相对原来增加的百分比。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/148.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.recover-sales-count-after-a-price-change-while-holding-total-revenue-fixed.r132-basic",
+            "math.recover-sales-count-after-a-price-change-while-holding-total-revenue-fixed.r132-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing",
+      "title": "沿等间隔的圆周点连线，检查图案何时闭合",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第六章 几何图形初步",
+      "section": "数学活动 · 活动2",
+      "source": "moe-math-2025",
+      "goal": "给圆上等分点依顺序编号，跟踪每一步跨过的点，检查是否回到起点并经过全部顶点。",
+      "explanation": "每次隔过一个点意味着沿同一方向前进两个位置，超过末尾时从开头继续。五个点时，从1出发依次到3、5、2、4再回到1。六个点时，1、3、5先闭合，未经过2、4、6，需要再连另一条线。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第六章 几何图形初步",
+          "chapter": "第六章 几何图形初步 · 第183页 · 沿等间隔的圆周点连线，检查图案何时闭合",
+          "location": "印刷第 183 页 · 原页活动2把一周分成5个72°的角，连接圆上隔一个的位置画五角星，另问用类似办法怎样画六角星。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/190.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing.r132-basic",
+            "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing.r132-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -156867,6 +156987,48 @@
       "unlocks": "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map",
       "strength": "helpful",
       "reason": "先核对反射保留的坐标和翻转的分量，再加入所有点共享的位移。通过相减后的坐标比较反射前后的长度。"
+    },
+    {
+      "prerequisite": "math.formula-assign-values-and-check-units",
+      "unlocks": "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes",
+      "strength": "helpful",
+      "reason": "先给字母代入题目所指的温标读数，再区分单次带单位的读数和两次读数的差。"
+    },
+    {
+      "prerequisite": "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes",
+      "unlocks": "physics.convert-between-celsius-and-kelvin-without-shifting-temperature-differences",
+      "strength": "helpful",
+      "reason": "从华氏换算中理解零点差在做差时抵消，再迁移到摄氏和开尔文的读数、温差与温度比。"
+    },
+    {
+      "prerequisite": "math.linear-equation-one-variable-first-degree-after-simplify",
+      "unlocks": "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count",
+      "strength": "helpful",
+      "reason": "先识别从两行记录相减后只含变化项目一次时长的等式，再用次数差求出单位时长。"
+    },
+    {
+      "prerequisite": "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count",
+      "unlocks": "physics.centripetal-acceleration-scaling",
+      "strength": "helpful",
+      "reason": "先学会选另一项目的次数相同的两行活动记录，再迁移到半径或速度有一项保持不变的物理比较。"
+    },
+    {
+      "prerequisite": "math.percent-original-price",
+      "unlocks": "math.recover-sales-count-after-a-price-change-while-holding-total-revenue-fixed",
+      "strength": "helpful",
+      "reason": "价格与销量的百分数各自以哪个原量为整体，决定所用倍率及其乘积。"
+    },
+    {
+      "prerequisite": "math.use-a-half-or-full-turn-as-a-complement-to-a-directional-rotation",
+      "unlocks": "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing",
+      "strength": "helpful",
+      "reason": "先依据一周360°理解等分角度，再跟踪每一步跨过的编号并在整周后接续。"
+    },
+    {
+      "prerequisite": "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing",
+      "unlocks": "math.identify-the-least-positive-rotation-of-a-finite-symmetric-pattern",
+      "strength": "helpful",
+      "reason": "星形图先由连续连线和闭合规则生成，再检验转过一个或多个等分角后整张图是否重合。"
     }
   ],
   "questions": [
@@ -473228,6 +473390,126 @@
       "feedback": "反射固定原点，再加(3,1)。两点之差中的常量项相消，轴反射只改变一个分量的符号，距离保持。",
       "transfer": false,
       "textbook_only": true
+    },
+    {
+      "id": "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes.r132-basic",
+      "topic": "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes",
+      "type": "choice",
+      "prompt": "一张天气卡写着68 ℉。按教材的换算关系，摄氏温度是多少？",
+      "options": [
+        "20 ℃，先算68−32，再除以1.8。",
+        "约37.8 ℃，直接把68除以1.8。",
+        "约55.6 ℃，先加32再除以1.8。"
+      ],
+      "correct": 0,
+      "hint": "倒推时按与原式相反的顺序撤销两步。",
+      "feedback": "从68中去掉固定的32，再除以1.8，得到20。",
+      "transfer": false
+    },
+    {
+      "id": "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes.r132-transfer",
+      "topic": "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes",
+      "type": "choice",
+      "prompt": "教室早上为16 ℃，下午为21 ℃。如果分别把这两个温度写成华氏温度，华氏读数增加了多少？",
+      "options": [
+        "增加41 ℉，把摄氏温差乘1.8再加32。",
+        "增加9 ℉，两个换算式相减时32抵消。",
+        "仍增加5 ℉，因为只是换了单位名称。"
+      ],
+      "correct": 1,
+      "hint": "先想两个华氏读数里面是否都加了同一个32。",
+      "feedback": "华氏温差是1.8×(21−16)＝9 ℉，固定零点差不重复计入。",
+      "transfer": true
+    },
+    {
+      "id": "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count.r132-basic",
+      "topic": "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count",
+      "type": "choice",
+      "prompt": "周一书法4次、绘本3次，共17格时间。周二书法3次、绘本3次，共15格。各活动每次用时在两天相同。书法每次用几格？",
+      "options": [
+        "2格，因为绘本次数不变而书法恰好多1次。",
+        "5格，因为将周二的总时间15除以3。",
+        "不能确定，因为总时间用了两个活动名字。"
+      ],
+      "correct": 0,
+      "hint": "先找两天次数一样的那一类。",
+      "feedback": "绘本贡献在相减时抵消。多的1次书法对应17−15＝2格。",
+      "transfer": false
+    },
+    {
+      "id": "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count.r132-transfer",
+      "topic": "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count",
+      "type": "choice",
+      "prompt": "甲组唱歌3次、手工2次，总24格。乙组唱歌5次、手工2次，总32格。丙组唱歌5次、手工3次，总38格。各类每次用时相同。哪两行能直接看出唱歌每次用时？",
+      "options": [
+        "用甲和丙，直接用总时间差除以唱歌次数差。",
+        "用乙和丙，因为手工增加了1次。",
+        "用甲和乙，手工次数相同，唱歌每次(32−24)÷(5−3)＝4格。"
+      ],
+      "correct": 2,
+      "hint": "需要找另一类活动次数保持不变的两行。",
+      "feedback": "甲乙比较中，手工贡献相同。甲丙同时改变两种次数，不能把全部差额给唱歌。",
+      "transfer": true
+    },
+    {
+      "id": "math.recover-sales-count-after-a-price-change-while-holding-total-revenue-fixed.r132-basic",
+      "topic": "math.recover-sales-count-after-a-price-change-while-holding-total-revenue-fixed",
+      "type": "choice",
+      "prompt": "义卖书签的单价比原来低25%。只比较销售总额，如果目标仍是原来的总额，销量应为原来的多少倍？",
+      "options": [
+        "0.75倍，因为单价和销量一起减少。",
+        "1.25倍，因为把降价幅度直接加回销量。",
+        "4/3倍，因为原销售额相同，新销量要除以相对单价0.75。"
+      ],
+      "correct": 2,
+      "hint": "把原单价和原销量都视为1，保持它们的乘积。",
+      "feedback": "单价变为0.75倍，成交件数变为1÷0.75＝4/3倍。",
+      "transfer": false
+    },
+    {
+      "id": "math.recover-sales-count-after-a-price-change-while-holding-total-revenue-fixed.r132-transfer",
+      "topic": "math.recover-sales-count-after-a-price-change-while-holding-total-revenue-fixed",
+      "type": "choice",
+      "prompt": "标价调整为原来的80%，成交件数也比原来多20%。新销售总额与原来相比怎样？",
+      "options": [
+        "新总额是原来的96%。",
+        "两项各变20%，新总额与原来恰好相等。",
+        "新总额是原来的104%。"
+      ],
+      "correct": 0,
+      "hint": "分别写出新单价与新销量的倍率，然后相乘。",
+      "feedback": "0.8×1.2＝0.96。单价与销量的变化都按各自原有的整体计算，涨跌同百分数不会让乘积不变。",
+      "transfer": true
+    },
+    {
+      "id": "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing.r132-basic",
+      "topic": "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing",
+      "type": "choice",
+      "prompt": "圆上有5个按顺时针编号的等分点。从1号开始，每次跳过一个点去连下一个点。哪条是第一次回到起点前的顺序？",
+      "options": [
+        "1→2→3→4→5→1。",
+        "1→3→5→2→4→1。",
+        "1→3→5→1。"
+      ],
+      "correct": 1,
+      "hint": "从5号往后数时，先越过1号到2号。",
+      "feedback": "按编号每次走两格，绕过5时从1继续数。回到起点前正好经过所有五个点。",
+      "transfer": false
+    },
+    {
+      "id": "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing.r132-transfer",
+      "topic": "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing",
+      "type": "choice",
+      "prompt": "换成圆上的6个等分点，仍从1号开始每次跳过一个点。为什么不能照五点的方式只从一个点出发就连到全部？",
+      "options": [
+        "1→3→5→1 已经闭合，偶数号还未经过，要另起一条。",
+        "6个点让每步都变成走一格。",
+        "1→3→5→2→4→6→1，所以已经全经过。"
+      ],
+      "correct": 0,
+      "hint": "从5号先越过6号，就回到了哪个点？",
+      "feedback": "固定走两格时先闭合在奇数号站点。另一组三点可用同一规则另画。",
+      "transfer": true
     }
   ]
 }

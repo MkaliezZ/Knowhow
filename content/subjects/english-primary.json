@@ -114630,6 +114630,21 @@
             "english.map-scale-label-versus-unscaled-picture-in-english.q3"
           ],
           "grade": 11
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "八年级下册",
+          "band": "初中",
+          "grade": 8,
+          "unit": "Unit 4 The Wonders of Nature",
+          "chapter": "Unit 4 · Section A · 活动 2a · OCEAN DEPTHS · 按海底剖面标注比较深度与横距",
+          "location": "印刷第33页活动2a，按 OCEAN DEPTHS 剖面示意的米制深度标注读图。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/42.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=467816b8-e76c-43fc-afc7-91638f97dba8&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.map-scale-label-versus-unscaled-picture-in-english.r132-pep-eight-lower-p33-depth-basic",
+            "english.map-scale-label-versus-unscaled-picture-in-english.q4"
+          ]
         }
       ]
     },
@@ -486463,6 +486478,23 @@
       "correct": 1,
       "hint": "先分开期初的钱、新收到的钱与本周花的钱，再算本周末还剩多少。",
       "feedback": "本周收入15元、支出12元。开始30元加收入再减支出，周末还有33元。"
+    },
+    {
+      "id": "english.map-scale-label-versus-unscaled-picture-in-english.r132-pep-eight-lower-p33-depth-basic",
+      "topic": "english.map-scale-label-versus-unscaled-picture-in-english",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "根据八下第33页 OCEAN DEPTHS，A 标200 m，C 标3,800 m，右侧单位 metres 表示深度。图没有给横向比例尺。哪句读图结论有依据？",
+      "options": [
+        "C is 3,600 metres farther away horizontally than A.",
+        "C is 3,600 metres deeper than A. The picture gives no horizontal distance between them.",
+        "Each centimetre across the picture stands for 200 metres.",
+        "The picture gives no depth for either A or C."
+      ],
+      "correct": 1,
+      "hint": "先看米数标在什么方向，再用相同单位比较两个数。",
+      "feedback": "3,800减200得3,600米，比较的是深度。图上的横向间距没有给出可换算的实地距离。"
     }
   ]
 }

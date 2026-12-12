@@ -1,6 +1,6 @@
 # 人教版小学数学五年级上册逐页选练
 
-在数学中选择「人教版（2022课标）」和「五年级上册」。56 个已登记知识点各配一组基础题和迁移题，分布在 45 个印刷页。点击表中的页码可以打开国家平台的教材原页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc)
+在数学中选择「人教版（2022课标）」和「五年级上册」。57 个已登记知识点各配一组基础题和迁移题，分布在 46 个印刷页。点击表中的页码可以打开国家平台的教材原页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc)
 
 从第 19 页的车费规则练习分段计费，在第 76 页用边长解释公顷，第 91 页用内部和边界格点检验面积。第 95–97 页的「有趣的密铺」把剪移、拼接和检验连在一起。书后「数学广角」把直路两端的栽法与绕池一圈的栽法放在相邻两页，可对比段数相同而标记数不同的原因。 [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/5.jpg) · [直路植树](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/121.jpg) · [环形植树](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/122.jpg)
 
@@ -62,6 +62,7 @@
 | [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/63.jpg) | 给字母代入正确的数量并带着单位解释结果 | 在路程和面积公式中代入带单位的值，为所得数写清实际含义。 |
 | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/64.jpg) | 给等式两边做同样的合法运算保持平衡 | 利用等式两端同时变化的例子，判断哪一步保持相等。 |
 | [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/73.jpg) | 用同一个字母连接相邻整数和奇偶数的结构 | 利用百数表中相邻格相差一或十的结构，用同一字母表示其他格；迁移到相邻整数。 |
+| [第 71 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/76.jpg) | 用比例与零点差转换温度读数 | 按温标关系正向换算和反求读数，并比较温差。 |
 
 ## 多边形的面积
 
