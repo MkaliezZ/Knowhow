@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 8,621 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 185 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 8,631 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 175 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、生物、地理增加 20 个选练入口。英语从七下 Reading Plus 原页增补读写和资料判读选练。数学从人教五上原页练习连续旋转、斜轴对称和随机规则。生物回查原件，按同页题组补配原有册次缺口。地理据机构原件核对图表、调查条件及证据范围。新增 10 个知识点、28 道诊断题和 32 条图谱关系，其中 17 条跨学科。复用 12 道已有题。补齐已登记的 10 处册次题组缺口。 [英语原页选练](../../content/textbooks/english-junior-pep-grade7-lower.md) · [数学原页选练](../../content/textbooks/math-primary-pep-five-upper.md) · [生物原页选练（1）](../../content/textbooks/biology-openstax-ap-source-practice.md) · [生物原页选练（2）](../../content/standards/biology.md) · [地理原页选练](../../content/textbooks/geography-senior-observation-and-map-reading.md)
 
 语文、化学、历史、地理增加 24 个选练入口。语文从统编三下原页练习想象、复述、解释人物行为、提出建议和评价情节。化学从正式教材原页练习读微粒图、能量及组成数据，检查结论的证据范围。历史从九上原页核对古历用途、铭文传递、印章观察、法庭文书及危机数据。地理对照原始材料的真实页码，逐项核实图表、观测与方法。新增 17 个知识点、46 道诊断题和 46 条图谱关系，其中 23 条跨学科。复用 2 道已有题。补齐已登记的 5 处册次题组缺口。 [语文原页选练](../../content/textbooks/chinese-primary-pep-grade3-lower.md) · [化学原页选练（1）](../../content/textbooks/chemistry-junior-pep-nine-upper.md) · [化学原页选练（2）](../../content/textbooks/chemistry-junior-pep-nine-lower.md) · [化学原页选练（3）](../../content/textbooks/chemistry-senior-pep-required-first.md) · [化学原页选练（4）](../../content/textbooks/chemistry-senior-pep-required-second.md) · [化学原页选练（5）](../../content/standards/chemistry.md) · [历史原页选练（1）](../../content/textbooks/history-junior-nine-upper.md) · [历史原页选练（2）](../../content/textbooks/history-junior.md) · [地理原页选练](../../content/textbooks/geography-senior-observation-and-map-reading.md)
 

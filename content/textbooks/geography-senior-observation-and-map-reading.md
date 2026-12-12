@@ -133,3 +133,14 @@
 | Coral Reef Watch 学习教程 | 2019–2020教程原图 · 对读每日温度和滚动热量 | [印刷第 8 页，PDF 文件第 24 页](https://nesptropical.edu.au/wp-content/uploads/2021/07/NESP-TWQ-Project-4.2-Volume-2-Final-Report-UPDATED.pdf#page=24) |
 | 预报锥图使用说明 | 2026 常规路径锥距离表 · 对齐预报时长和海域 | [原件无印刷页码，PDF 文件第 8 页](https://prod-west-nhc.woc.noaa.gov/pdf/2026NHCNewProductsAndServices.pdf#page=8) |
 | Asia Power Index：Methodology | 2026 Methodology · 分辨分项数值和汇总权重 | [印刷第 25 页，PDF 文件第 27 页](https://power.lowyinstitute.org/downloads/lowy-institute-2026-asia-power-index-key-findings-report.pdf#page=27) |
+
+## 地理资料原页选练
+
+按资料册次和活动名进入学习页，每项配基础题和迁移题。读取已核实的协议、课程案例、碳通量原报告和技术潜力图。
+
+| 册次 | 选练活动 | 原页 |
+| --- | --- | --- |
+| Hydrosphere 学生观察指南 | Using pH Paper · 复核三次读数的离散程度 | [印刷第 7 页，PDF 文件第 7 页](https://web.archive.org/web/20250228235013id_/https://www.globe.gov/documents/11865/42e3b8fe-847c-429a-a105-d18691d99e32#page=7) |
+| Geology Fieldtrip：Teaching Toolkit Assessment Case Study | Design of the assessments · 联查笔记、地图和海报 | [原件无印刷页码，PDF 文件第 3 页](https://web.archive.org/web/20260611165917id_/https://www.imperial.ac.uk/media/imperial-college/staff/education-development-unit/public/Engineering-Case-Study---Geology-Fieldtrip---Full.pdf#page=3) |
+| 第二次碳循环状况报告 | Inland Waters · 区分碳通量去向与统计范围 | [印刷第 569 页，PDF 文件第 2 页](https://web.archive.org/web/20250630184821id_/https://carbon2018.globalchange.gov/downloads/SOCCR2_Ch14_Inland_Waters.pdf#page=2) |
+| Marine Energy Resource Assessment and Characterization | Technical Power Potential · 对读海洋能源图例和区域合计 | [印刷第 2 页，PDF 文件第 2 页](https://www.energy.gov/sites/default/files/2021-05/7-chrismatthews-marineenergyresources.pdf#page=2) |

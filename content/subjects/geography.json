@@ -19449,6 +19449,21 @@
             "geography.marine-renewable-wave-tide-resource-demand-and-site-fit.q1",
             "geography.marine-renewable-wave-tide-resource-demand-and-site-fit.q3"
           ]
+        },
+        {
+          "name": "美国能源部 DOE（能源基础资料）",
+          "volume": "Marine Energy Resource Assessment and Characterization",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Marine Energy Resource Assessment",
+          "chapter": "Technical Power Potential · 对读海洋能源图例和区域合计",
+          "reader": "https://www.energy.gov/cmei/water/marine-energy-resource-assessment-and-characterization",
+          "reference": "https://www.energy.gov/sites/default/files/2021-05/7-chrismatthews-marineenergyresources.pdf#page=2",
+          "location": "美国能源部页面上的技术潜力图与该部发布的国家实验室材料印刷第2页为同一图，页面所链报告的印刷罗马页码 vii 也收录同图。课堂使用源图的资源图例、年度单位和分区口径。",
+          "diagnostic_questions": [
+            "geography.marine-renewable-wave-tide-resource-demand-and-site-fit.r140-doe-2021-presentation-basic",
+            "geography.marine-renewable-wave-tide-resource-demand-and-site-fit.r140-doe-2021-presentation-transfer"
+          ]
         }
       ]
     },
@@ -22607,6 +22622,21 @@
             "geography.catchment-carbon-land-water-and-sediment-transfers.q2",
             "geography.catchment-carbon-land-water-and-sediment-transfers.q3"
           ]
+        },
+        {
+          "name": "美国地质调查局 / 美国全球变化研究计划（选修配套原始资料）",
+          "volume": "第二次碳循环状况报告",
+          "grade": 12,
+          "band": "高中",
+          "unit": "环境保护专题资料",
+          "chapter": "Inland Waters · 区分碳通量去向与统计范围",
+          "reader": "https://www.usgs.gov/publications/inland-waters",
+          "reference": "https://web.archive.org/web/20250630184821id_/https://carbon2018.globalchange.gov/downloads/SOCCR2_Ch14_Inland_Waters.pdf#page=2",
+          "location": "美国全球变化研究计划2018年报告第14章原网址完整存档，印刷第569页 Key Findings 1 给出三类碳通量的数量、单位和地域范围。",
+          "diagnostic_questions": [
+            "geography.catchment-carbon-land-water-and-sediment-transfers.r140-socr2-ch14-wayback-basic",
+            "geography.catchment-carbon-land-water-and-sediment-transfers.r140-socr2-ch14-wayback-transfer"
+          ]
         }
       ]
     },
@@ -23448,6 +23478,21 @@
           "diagnostic_questions": [
             "geography.school-water-ph-and-turbidity-demonstration-limits.r138-globe-transparency-nasa-basic",
             "geography.school-water-ph-and-turbidity-demonstration-limits.r138-globe-transparency-nasa-transfer"
+          ]
+        },
+        {
+          "name": "GLOBE 国际教育计划（选修配套原始资料）",
+          "volume": "Hydrosphere 学生观察指南",
+          "grade": 12,
+          "band": "高中",
+          "unit": "环境保护专题资料",
+          "chapter": "Using pH Paper · 复核三次读数的离散程度",
+          "reader": "https://www.globe.gov/documents/11865/42e3b8fe-847c-429a-a105-d18691d99e32#page=7",
+          "reference": "https://web.archive.org/web/20250228235013id_/https://www.globe.gov/documents/11865/42e3b8fe-847c-429a-a105-d18691d99e32#page=7",
+          "location": "GLOBE 2014《pH Protocol》原网址的完整存档，印刷第7页给出三次记录分别与均值比较的判据。练习只使用教师提供的模拟数据。",
+          "diagnostic_questions": [
+            "geography.school-water-ph-and-turbidity-demonstration-limits.r140-globe-2014-original-wayback-basic",
+            "geography.school-water-ph-and-turbidity-demonstration-limits.r140-globe-2014-original-wayback-transfer"
           ]
         }
       ]
@@ -33116,6 +33161,21 @@
           "diagnostic_questions": [
             "geography.field-presentation-claim-evidence-counterexample-and-replicable-handoff.rgs-p123-basic",
             "geography.field-presentation-claim-evidence-counterexample-and-replicable-handoff.rgs-p123-transfer"
+          ]
+        },
+        {
+          "name": "伦敦帝国理工学院（选修配套大学野外课程案例）",
+          "volume": "Geology Fieldtrip：Teaching Toolkit Assessment Case Study",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "Design of the assessments · 联查笔记、地图和海报",
+          "reader": "https://www.imperial.ac.uk/media/imperial-college/staff/education-development-unit/public/Engineering-Case-Study---Geology-Fieldtrip---Full-1.pdf#page=2",
+          "reference": "https://web.archive.org/web/20260611165917id_/https://www.imperial.ac.uk/media/imperial-college/staff/education-development-unit/public/Engineering-Case-Study---Geology-Fieldtrip---Full.pdf#page=3",
+          "location": "帝国理工学院案例目录直接链接的完整版原件存档，原件无印刷页码。PDF文件第3页区分个人笔记、野外地图和小组海报陈述。练习使用匿名模拟课堂记录。",
+          "diagnostic_questions": [
+            "geography.field-presentation-claim-evidence-counterexample-and-replicable-handoff.r140-imperial-geology-wayback-basic",
+            "geography.field-presentation-claim-evidence-counterexample-and-replicable-handoff.r140-imperial-geology-wayback-transfer"
           ]
         }
       ]
@@ -47159,6 +47219,54 @@
       "unlocks": "geography.national-capability-dimensions-resources-institutions-and-connectivity",
       "strength": "helpful",
       "reason": "先理解加权汇总中各分项对结果的贡献，再区分固定的分项数据与可调整的汇总权重。"
+    },
+    {
+      "prerequisite": "geography.field-station-id-map-position-photo-and-field-book-link",
+      "unlocks": "geography.school-water-ph-and-turbidity-demonstration-limits",
+      "strength": "helpful",
+      "reason": "先按样本与观察者编号保存原记录，再能回到同一份资料计算差异。"
+    },
+    {
+      "prerequisite": "math.weighted-average-frequency",
+      "unlocks": "geography.school-water-ph-and-turbidity-demonstration-limits",
+      "strength": "helpful",
+      "reason": "先求三次同权观察的平均数，再逐个比较每条记录与均值的距离。"
+    },
+    {
+      "prerequisite": "geography.geologic-map-strike-dip-contacts-and-structure-evidence",
+      "unlocks": "geography.field-presentation-claim-evidence-counterexample-and-replicable-handoff",
+      "strength": "helpful",
+      "reason": "先知道地图符号和记录点观测怎样支撑地质解释，再决定汇报要保留哪些原始证据。"
+    },
+    {
+      "prerequisite": "chinese.choose-evidence-and-media-for-a-science-sharing-event",
+      "unlocks": "geography.field-presentation-claim-evidence-counterexample-and-replicable-handoff",
+      "strength": "helpful",
+      "reason": "根据听众的核查任务选择口头说明、海报和原始记录的分工。"
+    },
+    {
+      "prerequisite": "geography.global-ocean-land-water-return-budget-by-connected-boxes",
+      "unlocks": "geography.catchment-carbon-land-water-and-sediment-transfers",
+      "strength": "helpful",
+      "reason": "先按各子系统之间的连线记录流量，再把空气、沿岸和湖库沉积标成三类去向。"
+    },
+    {
+      "prerequisite": "math.stat-select-a-data-source-by-matching-its-unit-scope-and-observation-window",
+      "unlocks": "geography.catchment-carbon-land-water-and-sediment-transfers",
+      "strength": "helpful",
+      "reason": "核对用来比较的数有相同的地域范围、年度口径与单位，才可解释它们的比例和大小。"
+    },
+    {
+      "prerequisite": "geography.china-energy-security-regional-mix-and-quality-of-supply",
+      "unlocks": "geography.marine-renewable-wave-tide-resource-demand-and-site-fit",
+      "strength": "helpful",
+      "reason": "先将区域资源结构和实际供给分开，再按窗口和用途比较图上不同地区的技术潜力。"
+    },
+    {
+      "prerequisite": "physics.electric-energy-power-time",
+      "unlocks": "geography.marine-renewable-wave-tide-resource-demand-and-site-fit",
+      "strength": "helpful",
+      "reason": "先辨认年度电量单位与瞬时功率单位，再读技术潜力量纲。"
     }
   ],
   "questions": [
@@ -114271,6 +114379,134 @@
       "correct": 0,
       "hint": "确认第二次计算中到底变动了什么、保留了什么。",
       "feedback": "在分项值固定的条件下，排序变动反映汇总规则的影响。保留两组权重便于读者复算。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.school-water-ph-and-turbidity-demonstration-limits.r140-globe-2014-original-wayback-basic",
+      "topic": "geography.school-water-ph-and-turbidity-demonstration-limits",
+      "type": "choice",
+      "prompt": "教师给出的三条模拟 pH 读数是6、6、9，均值为7。GLOBE 第7页要求逐条核对离均值不超过1。应怎样记录？",
+      "options": [
+        "把均值7作为本组唯一数据，原三条读数无需保留。",
+        "保留三条记录，标出读数9超出允许差，按规则登记需要复核。",
+        "把读数9直接改成7，使原记录符合要求。"
+      ],
+      "correct": 1,
+      "hint": "依次比较每个读数与7的距离。",
+      "feedback": "9离均值2个单位，超过规则允许的1个单位。三条原记录仍可用于核查差异。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.school-water-ph-and-turbidity-demonstration-limits.r140-globe-2014-original-wayback-transfer",
+      "topic": "geography.school-water-ph-and-turbidity-demonstration-limits",
+      "type": "choice",
+      "prompt": "模拟甲组读数为6、7、8，乙组为5、7、9。两组均值相同。依照原页判据，哪一项结论有完整依据？",
+      "options": [
+        "两组均值一致，三次读数都满足判据。",
+        "甲组和乙组分别只留下位于均值的那条，均应通过。",
+        "甲组各次都在允许差内，乙组至少有一条超出，保留原读数并记录复核。"
+      ],
+      "correct": 2,
+      "hint": "检查边界上的1个单位与超出边界的2个单位。",
+      "feedback": "甲组最大差是1，乙组最大差是2。均值相同的两组，其读数的离散程度仍可能不同。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.field-presentation-claim-evidence-counterexample-and-replicable-handoff.r140-imperial-geology-wayback-basic",
+      "topic": "geography.field-presentation-claim-evidence-counterexample-and-replicable-handoff",
+      "type": "choice",
+      "prompt": "帝国理工学院案例把野外笔记、地图和口头展示都列入评价。学生在课堂模拟汇报中要说明为何把两处不同岩层的交界画在某段。怎样组织材料？",
+      "options": [
+        "海报给出画线判断，地图标出对应段及观察点，笔记列点号和观察依据。",
+        "海报只留下最后线条，地图的观察点用口头描述代替，笔记无需留存。",
+        "在笔记里只抄结论，把原图的线和图例另用一段通用定义替换。"
+      ],
+      "correct": 0,
+      "hint": "听众需要先找到位置，再回读支持画线的那条现场观察。",
+      "feedback": "海报传达结论，地图给出空间对应，笔记保存判断所依据的原始观察。点号可以连起这三层。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.field-presentation-claim-evidence-counterexample-and-replicable-handoff.r140-imperial-geology-wayback-transfer",
+      "topic": "geography.field-presentation-claim-evidence-counterexample-and-replicable-handoff",
+      "type": "choice",
+      "prompt": "两个小组的模拟海报把同一处边界画在不同位置。一组有带点号的原笔记，另一组只保留了完成后的地图。怎样让班级主持人继续核查分歧？",
+      "options": [
+        "只看两张海报的版面整洁程度，选出更可信的一张。",
+        "先将地图和保留的点号对齐，指出何处有记录可支持，并标出另一处仍需补证的差异。",
+        "两张图的折中线就是正确位置，可以移除原有点号。"
+      ],
+      "correct": 1,
+      "hint": "先区分图上判断与可以回查的现场证据。",
+      "feedback": "地图位置有助于找到要比对的段落，带点号的笔记提供已有依据。缺少现场依据的画线仍可保留为待核假设。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.catchment-carbon-land-water-and-sediment-transfers.r140-socr2-ch14-wayback-basic",
+      "topic": "geography.catchment-carbon-land-water-and-sediment-transfers",
+      "type": "choice",
+      "prompt": "同一条结论给出美国本土相连各州及阿拉斯加内陆水体的三类年度碳通量。其中数值最大的一项应画到哪一格？",
+      "options": [
+        "沿海格，表示通过河口向外输出。",
+        "湖库沉积物格，表示埋藏在水底。",
+        "空气格，表示碳以二氧化碳形式从水面释放。"
+      ],
+      "correct": 2,
+      "hint": "先在第一条结果中对准相同地区，再比较三个通量的数值。",
+      "feedback": "这一范围估计的水面逸气量为每年110.1太克碳，是所列三类去向中最大的。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.catchment-carbon-land-water-and-sediment-transfers.r140-socr2-ch14-wayback-transfer",
+      "topic": "geography.catchment-carbon-land-water-and-sediment-transfers",
+      "type": "choice",
+      "prompt": "同页两条结论分别给出一组地区的湖库埋藏量和整个北美内陆水体的总碳通量。要画“湖库埋藏所占份额”，怎样选分母？",
+      "options": [
+        "选与埋藏量同一地区、同一年度口径的总通量，再写清单位和定义。",
+        "使用整份资料中最大的通量，保证两项都已经用相同单位。",
+        "把湖库埋藏的数值直接当成百分比，免去地区选择。"
+      ],
+      "correct": 0,
+      "hint": "即便两个量都有每年的单位，分子与分母也必须对应同一地域。",
+      "feedback": "份额要求分子属于同一范围的分母。混用不同地区会把覆盖范围差异带入比值。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.marine-renewable-wave-tide-resource-demand-and-site-fit.r140-doe-2021-presentation-basic",
+      "topic": "geography.marine-renewable-wave-tide-resource-demand-and-site-fit",
+      "type": "choice",
+      "prompt": "DOE 技术潜力图为资源类型和区域合计使用不同的标记。要读“波能与潮流能各在什么区域出现”，图上先对照哪部分？",
+      "options": [
+        "只按圆环大小推断每种资源类型。",
+        "先按图例对上波能和潮流能各自颜色，再在区域标记中找相应颜色。",
+        "把区域总数当成两种资源共同的单项值。"
+      ],
+      "correct": 1,
+      "hint": "同一圆环的图例颜色和总数具有不同作用。",
+      "feedback": "颜色用来区分不同资源，圆环中标注的总量对应图示定义的区域。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.marine-renewable-wave-tide-resource-demand-and-site-fit.r140-doe-2021-presentation-transfer",
+      "topic": "geography.marine-renewable-wave-tide-resource-demand-and-site-fit",
+      "type": "choice",
+      "prompt": "同图标出美国50州的技术潜力合计，以及美国本土相连各州的技术潜力小计。课堂表格要写一个全国合计。怎样处理两个数？",
+      "options": [
+        "把两数相加，先保留两地名称即可。",
+        "用小计替代合计，并把图中的计量单位改成瞬时功率。",
+        "全国栏用50州的合计，另列相连各州的小计并写清两者具有包含关系。"
+      ],
+      "correct": 2,
+      "hint": "先看小计的地区有没有已经包含在合计范围内。",
+      "feedback": "相连各州已经属于50州统计范围。小计可单列比较，重复相加会把同一区域计入两次。",
       "transfer": true,
       "textbook_only": true
     }

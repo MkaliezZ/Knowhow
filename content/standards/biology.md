@@ -326,3 +326,12 @@ hCG 是一种人体激素。两页审评摘要都是课堂补充资料，供学�
 | 识别纳入规则留下的样本空白 | 从抽样偏差回到题给的纸卡记录，核对哪些类别进不了样本。 | [OpenStax 商业统计二版印刷第18页](https://irbackend.uict.ac.ug/server/api/core/bitstreams/ebecbf63-7c8e-43c8-b21f-01428fb282f4/content#page=30) |
 | 比较观察频数和预期频数 | 用题给比例换算期望值，再判断多批记录能够支持的结论。 | [OpenStax 统计学印刷第611页](https://assets.openstax.org/oscms-prodcms/media/documents/IntroductoryStatistics-OP.pdf#page=617) |
 | 用动物行为观察评价设施 | 第7.1.4条区分动物记录、资源条件和管理记录。另可按人教版原图和题给通行记录选练。 | [世界动物卫生组织2024版印刷第338页](https://rr-europe.woah.org/app/uploads/2024/08/en_csatvol1_2024.pdf#page=360) · [人教版印刷第97页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/106.jpg) |
+
+## 用调查原件和现有记录比较证据
+
+| 课堂选练 | 分析范围 | 原件 |
+| --- | --- | --- |
+| 作息的日型与天数 | 读工作日和休息日的入睡、醒来字段，再用虚拟日记按日型和天数计算。 | [NCHS 2017–2018 问卷印刷第1页](https://wwwn.cdc.gov/nchs/data/nhanes/public/2017/questionnaires/SLQ_J.pdf#page=1) |
+| 替代、减少与优化 | 用已存动物录像的课堂案例比较三项原则。 | [欧盟原公报第 L 276/39 页](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2010:276:0033:0079:EN:PDF#page=7) |
+| 平等与成果分享 | 以第10条和第15条为依据，比较匿名校园问卷的参与条件。 | [UNESCO 原件 PDF 文件第9页](https://s3.amazonaws.com/berkley-center/051019UNESCOUniversalDeclarationBioethicsHumanRights.pdf#page=9) |
+| 内陆水体碳收支 | 核对图14.1的外来碳、释放、输出与沉积，再读题给收支表。 | [《Inland Waters》印刷第570页](https://gyamishrestha.wordpress.com/wp-content/uploads/2025/07/soccr2_2018_full_report.pdf#page=580) |

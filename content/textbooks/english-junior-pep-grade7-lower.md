@@ -2,7 +2,7 @@
 
 核对国家中小学智慧教育平台上的人民教育出版社学生用书。八个正式单元为印刷第 1–64 页。Reading Plus 为第 65–73 页，听力原稿为第 74–82 页。平台图片序号比印刷页码多 9。
 
-107 处栏目关联 40 个不同知识点与 219 道去重诊断题。49 处栏目两类题均可播放录音，33 处还列有教师观察方法。各单元涵盖课内听说、语音、语法、读写、项目与 Reading Plus。印刷第 55、70、83 页使用国家平台阅读器定位，按原书页码查看。
+下方逐页对照表的 107 处栏目关联 40 个不同知识点与 219 道去重诊断题。49 处栏目两类题均可播放录音，33 处还列有教师观察方法。各单元涵盖课内听说、语音、语法、读写、项目与 Reading Plus。印刷第 55、70、83 页使用国家平台阅读器定位，按原书页码查看。
 
 选择英语、七年级、人教版初中英语（新教材）和七年级下册，可用下表中的栏目名开始范围测评。每个栏目至少有一道基础题与一道迁移题。口头交谈、成篇写作、项目作品和逐音朗读继续依据学生本人完成的任务取证。
 
@@ -10,7 +10,7 @@
 
 ## 按原页补练
 
-本册登记 49 个知识点，其中 48 个在本版有同页基础题与迁移题。下面 8 个知识点可从原栏目或表内的学习任务进入。
+本册登记 54 个知识点，其中 53 个在本版有同页基础题与迁移题。下表列出 13 项按原页补练。
 
 | 教材栏目和印刷页 | 学习任务 |
 | --- | --- |
@@ -22,6 +22,11 @@
 | [U3 · Project · 运动调查报告 · 比较偏好时说明各组人数 · 第24页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/33.jpg) | 比较小组运动偏好时写清样本人数 |
 | [U7 · Grammar Focus · 一般过去时和 did 问答 · 第53页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/62.jpg) | 用过去时间提示组织已经发生的活动 |
 | [U7 · Section B · 阅读出游日记 · 第54页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/63.jpg) | 分开游记里的事情先后和作者感受 |
+| [U1 · Reading Plus 1 · 按身体构造与能力填写动物导图 · 第65页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/74.jpg) | 把英文动物介绍中的身体构造与能力放进不同导图分支 |
+| [U2 · Reading Plus 1–2 · 根据特有规则判断场所并说明用途 · 第66页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/75.jpg) | 用有区分度的英文规则判断告示属于哪个场所 |
+| [U3 · Reading Plus 1 · 按开头、分类分论点和结尾提取提纲 · 第67页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/76.jpg) | 从英文运动说明中提取开头、分类分论点和结尾 |
+| [U4 · Reading Plus 1–2 · 保留饮食反驳中的条件或范围 · 第68页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/77.jpg) | 用英文材料的限定条件改写笼统的饮食说法 |
+| [U5 · Reading Plus 1 · 用地点和现场活动线索归属视频台词 · 第69页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/78.jpg) | 从英文旅行视频文字稿的地点与活动推断一句话是谁说的 |
 
 第24页的运动调查记录项目、理由和频率。比较小组报告时，可用样本人数说明选择人数与比例分别反映什么。比较尝试次数、命中与成功率仍待有完整训练记录的原页。第27、29、32页涵盖点餐、询问和招待，辨选 some 与 any 仍待一页能呈现相应语境的材料。
 

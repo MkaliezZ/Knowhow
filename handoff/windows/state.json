@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_chinese_chemistry_history_and_geography_original_sources",
+  "latest_verified_batch": "extend_verified_priority_textbook_placements",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -77542,8 +77542,420 @@
       }
     }
   },
+  "extend_verified_priority_textbook_placements": {
+    "baseline_commit": "9f9b5aaab4f41dc9032b7245b8cfee41dd5d95b4",
+    "previous": {
+      "topics": 24657,
+      "diagnostic_questions": 133714,
+      "links": 35057,
+      "cross_subject_links": 5644
+    },
+    "current": {
+      "topics": 24667,
+      "diagnostic_questions": 133742,
+      "links": 35089,
+      "cross_subject_links": 5661
+    },
+    "activities": 20,
+    "scope": "英语、数学、生物、地理增补原页选练。",
+    "priority_nine": {
+      "topics": 8631,
+      "paired": 8631,
+      "diagnostic_questions": 99516
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 10,
+    "strict_book_gaps_before": 1693,
+    "strict_book_gaps_after": 1683,
+    "closures_by_subject": {
+      "地理": 4,
+      "生物": 6
+    },
+    "volume_coverage": {
+      "priority_nine": 175,
+      "other_eight": 1508
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "c179b3994d62cc6769687923c0dab87c43bf6a02c3ea395774ef2762e3b3229f",
+          "append": "b2426d29c799c9cd2503a9ca5eeea6994120e919846ceff045f77006b754d7ac",
+          "verified": "933d88e8f387c46b7dc48b731ed60b88a2e421f8eafcdbeea1472fa76d4d0612",
+          "activities": 5,
+          "new_questions": 10,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/74.jpg",
+            "printed_page": 65,
+            "file_page": 74,
+            "sha256": "3d821359126ff0ab0f778c0aa1bde16d4f6246ca65827118faf62396c3aa90d8"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/75.jpg",
+            "printed_page": 66,
+            "file_page": 75,
+            "sha256": "cace4d046bb71223902c2a4257236f801ea99b7ecc8a6b0dfeb8e6cca868bc7c"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/76.jpg",
+            "printed_page": 67,
+            "file_page": 76,
+            "sha256": "2e9988bfedcbb9ea6eefbcb22f8a2bac3b4e7247cae7b3b24dc40cc756dee953"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/77.jpg",
+            "printed_page": 68,
+            "file_page": 77,
+            "sha256": "b2ed8fe0f144e68f0f7c9debc5d9bfc7cf5a64801166029b6426ab9f7a8ea2d0"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/78.jpg",
+            "printed_page": 69,
+            "file_page": 78,
+            "sha256": "c503b7df04d65a2aa21c4afcbdfd5b6badecd4e7f8d6c4012bbfcba8df944db9"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "人教版初中英语（新教材）",
+            "volume": "七年级下册",
+            "registered_topics": 54,
+            "observation_only": 0,
+            "with_page_reference": 53,
+            "with_page_anchored_practice": 53,
+            "missing_practice_topic_ids": [
+              "english.english-sports-report-distinguish-attempts-hits-and-rate"
+            ]
+          }
+        ],
+        "new_links": 10,
+        "cross_subject_links": 5
+      },
+      "math": {
+        "proof": {
+          "freeze": "d2e35976e2729820d644946824362c782028f56cfc859801befcf88750a7d40c",
+          "append": "9f9e6f022d54fcd762b82bc8ee49e5ef43765185e9b8924c03429a87a3302365",
+          "verified": "f4ea5223d9501b1d16b6d869e383c21aa37663388a3786ca0c47f9fb15370f2d",
+          "activities": 5,
+          "new_questions": 10,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/108.jpg",
+            "printed_page": 103,
+            "file_page": 108,
+            "sha256": "77a32a3dbb2f23118792787c4f9535ec0cbe58876364e40d0015047282436610"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/109.jpg",
+            "printed_page": 104,
+            "file_page": 109,
+            "sha256": "1027224e721a0d6082b86fc93abeb1c1ca4ab667e997be4479e13bebf9e38336"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/111.jpg",
+            "printed_page": 106,
+            "file_page": 111,
+            "sha256": "3a099f7f1e00a9e832bf1c771e41b2cd8b19ffc9495a9db8c231a892e8f6d778"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/58.jpg",
+            "printed_page": 53,
+            "file_page": 58,
+            "sha256": "933e7e5c3a560b4dcc80fe899baf7653952ba21cbc01d75f6a0e2963a5332c17"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/59.jpg",
+            "printed_page": 54,
+            "file_page": 59,
+            "sha256": "8e1049bc906d5f1b4f6f3186f283ddcac3bf015b5c5dc6530741ac4812cc8efd"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "人教版（2022课标）",
+            "volume": "五年级上册",
+            "registered_topics": 75,
+            "observation_only": 0,
+            "with_page_reference": 75,
+            "with_page_anchored_practice": 75,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 10,
+        "cross_subject_links": 5
+      },
+      "biology": {
+        "proof": {
+          "freeze": "d20b4e72282c942f6927aeddcb0dde18fe08828b6070869c802609408f7734b8",
+          "append": "96fb05664dcd0297dc5f358f8bb21370822db96914f8262412cdda8aff0910f5",
+          "verified": "93896ab4f99cca009ddf550790198decc618929619c50e11237049a6764f34a8",
+          "activities": 6,
+          "new_questions": 0,
+          "reused_questions": 12,
+          "closed_existing_book_gaps": 6
+        },
+        "printed_originals": [
+          {
+            "url": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=996",
+            "printed_page": 987,
+            "file_page": 996,
+            "sha256": "785a9b28336d28e1a41584164044cb96383e622e10d92d00f90ff5d535ca8fd0"
+          },
+          {
+            "url": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=36",
+            "printed_page": 27,
+            "file_page": 36,
+            "sha256": "785a9b28336d28e1a41584164044cb96383e622e10d92d00f90ff5d535ca8fd0"
+          },
+          {
+            "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2010:276:0033:0079:EN:PDF#page=7",
+            "printed_page": 39,
+            "file_page": 7,
+            "sha256": "2dc82d25affe7a700bd22b73d3af5cb01fe31dc3af672655a58fe844f8c35de6"
+          },
+          {
+            "url": "https://gyamishrestha.wordpress.com/wp-content/uploads/2025/07/soccr2_2018_full_report.pdf#page=580",
+            "printed_page": 570,
+            "file_page": 580,
+            "sha256": "98f102cd3661e80b95afa0c1448fd23d3b7c0fe5f68543b37feeed435b6da6fe"
+          },
+          {
+            "url": "https://wwwn.cdc.gov/nchs/data/nhanes/public/2017/questionnaires/SLQ_J.pdf#page=1",
+            "printed_page": 1,
+            "file_page": 1,
+            "sha256": "ef7cb3ff1f9a81031e75425fc5d062341cc6d41fceded62439c0b68f26991e15"
+          }
+        ],
+        "unprinted_file_pages": [
+          {
+            "url": "https://s3.amazonaws.com/berkley-center/051019UNESCOUniversalDeclarationBioethicsHumanRights.pdf#page=9",
+            "file_page": 9,
+            "sha256": "2687e3155be0b1a951a155d977086d6ee419a77ff4e96e13f2fd885cdad9003c"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "OpenStax 高中 AP Biology 配套读本",
+            "volume": "高中 AP 学生读本（学科拓展）",
+            "registered_topics": 27,
+            "observation_only": 0,
+            "with_page_reference": 26,
+            "with_page_anchored_practice": 26,
+            "missing_practice_topic_ids": [
+              "biology.inheritance-expression-quantity-versus-protein-functional-change"
+            ]
+          },
+          {
+            "subject": "生物",
+            "edition": "欧盟公开动物福利法规原文（伦理课案例）",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "美国国家卫生统计中心（高中选修专题资料）",
+            "volume": "国家健康与营养调查2017—2018年睡眠问卷",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "美国地质调查局碳收支案例",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "联合国教科文组织生命伦理原始资料",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": [
+              "biology.biotech-assisted-reproduction-ethics-consent-and-welfare"
+            ]
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 3
+      },
+      "geography": {
+        "proof": {
+          "freeze": "e26bea0e97484f3127038e39f6bd1d01eddb136d19c5e98a904bcaf2c9e3850a",
+          "append": "537af78d1eb61f7617a4aeef09beaee1c3294bf18250fd889a15f12f28165d8f",
+          "verified": "bac286065cf970073ea1c7f04875b0b450a817f168c5c973ef1cfab1e80aa2ec",
+          "activities": 4,
+          "new_questions": 8,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 4
+        },
+        "printed_originals": [
+          {
+            "url": "https://www.energy.gov/sites/default/files/2021-05/7-chrismatthews-marineenergyresources.pdf#page=2",
+            "printed_page": 2,
+            "file_page": 2,
+            "sha256": "2b91e61214b7b13074f49491c3b1489d5d5dfaa2e856dacb613f9086d44aa53b"
+          },
+          {
+            "url": "https://web.archive.org/web/20250228235013id_/https://www.globe.gov/documents/11865/42e3b8fe-847c-429a-a105-d18691d99e32#page=7",
+            "printed_page": 7,
+            "file_page": 7,
+            "sha256": "a259997414c8d47969ae925646f1d5bb26a67311a7d0188c089a82b33b6b8de3"
+          },
+          {
+            "url": "https://web.archive.org/web/20250630184821id_/https://carbon2018.globalchange.gov/downloads/SOCCR2_Ch14_Inland_Waters.pdf#page=2",
+            "printed_page": 569,
+            "file_page": 2,
+            "sha256": "dca0164f39b0e161fc26c37c6c465ef70d7e1e3c8708acb87cd9648e11482e2a"
+          }
+        ],
+        "unprinted_file_pages": [
+          {
+            "url": "https://web.archive.org/web/20260611165917id_/https://www.imperial.ac.uk/media/imperial-college/staff/education-development-unit/public/Engineering-Case-Study---Geology-Fieldtrip---Full.pdf#page=3",
+            "file_page": 3,
+            "sha256": "1b7e1656d0f95c5cedd6262474e8ccc39237fb067564961ad4aed8a759191845"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "GLOBE 国际教育计划（选修配套原始资料）",
+            "volume": "Hydrosphere 学生观察指南",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "伦敦帝国理工学院（选修配套大学野外课程案例）",
+            "volume": "Geology Fieldtrip：Teaching Toolkit Assessment Case Study",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "美国地质调查局 / 美国全球变化研究计划（选修配套原始资料）",
+            "volume": "第二次碳循环状况报告",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "美国能源部 DOE（能源基础资料）",
+            "volume": "Marine Energy Resource Assessment and Characterization",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 8,
+        "cross_subject_links": 4
+      }
+    },
+    "new_topics": 10,
+    "new_questions": 28,
+    "new_links": 32,
+    "cross_subject_links": 17,
+    "reused_questions": 12,
+    "question_types": {
+      "choice": 40
+    },
+    "retained_source_scope": "以正式教材同版原图和已核对的机构原件为证据。",
+    "verification": {
+      "release_sha256": "8f29bbae1f7f65931388fe059be48c43702270bfd4dd34dd8d248b9ab17efbf8",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 417,
+        "interrupted": 20,
+        "edges": 32,
+        "activities": 20,
+        "correct_grades": 80,
+        "incorrect_grades_with_feedback": 40,
+        "completed_corrected_retries": 20,
+        "resumed_after_restart": 20,
+        "browser_graded": 40,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 20,
+        "browser_history_resumed": 20,
+        "separate_platform_and_direct_url": 14,
+        "sole_direct_url": 6
+      },
+      "browser_run_totals": {
+        "cases": 25,
+        "grades": 50,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "ca8a914a85bcac9a2d3388d918892f2a57bfa961c6c936b404719a4cd5c8f35c"
+      },
+      "sqlite_completed": 100,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r140-qa-run-20261212-132605-789397\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 32,
+      "cross_subject_browser_checks": 17,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,621 个知识点，8,621 个已有同页基础和迁移题。按版本和册次计，九科仍有 185 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,631 个知识点，8,631 个已有同页基础和迁移题。按版本和册次计，九科仍有 175 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

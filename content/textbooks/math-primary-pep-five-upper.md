@@ -1,6 +1,6 @@
 # 人教版小学数学五年级上册逐页选练
 
-在数学中选择「人教版（2022课标）」和「五年级上册」。70 个已登记知识点配有基础题和迁移题，分布在 59 个印刷页。点击表中的页码可以打开国家平台的教材原页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc)
+在数学中选择「人教版（2022课标）」和「五年级上册」。75 个已登记知识点配有基础题和迁移题，分布在 62 个印刷页。点击表中的页码可以打开国家平台的教材原页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc)
 
 从第 19 页的车费规则练习分段计费，在第 76 页用边长解释公顷，第 91 页用内部和边界格点检验面积。第 95–97 页的「有趣的密铺」把剪移、拼接和检验连在一起。书后「数学广角」把直路两端的栽法与绕池一圈的栽法放在相邻两页，可对比段数相同而标记数不同的原因。 [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/5.jpg) · [直路植树](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/121.jpg) · [环形植树](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/122.jpg)
 
@@ -133,3 +133,13 @@
 | [第 48 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/53.jpg) | 用标记角追踪卡片先旋转再平移的过程 | 例8先匹配拼图中的四张卡片，再说明一号卡片绕右下角顺时针转90度后作平移，二号卡片则只需平移。 |
 | [第 82 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/87.jpg) | 沿与底边平行的线移动顶点时核对三角形面积 | 第6题给两条平行虚线和一组共底三角形，要求找等面积的三角形，并画出一个与 ABC 面积相等的三角形。 |
 | [第 93 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/98.jpg) | 用作业宽度和实际行进路程求长条覆盖面积 | 练习十八第3题给播种机作业宽度、每小时行驶路程和工作时间，问可播种面积，并要求用公顷表示。 |
+
+## 追踪转动与检验随机规则
+
+| 教材印刷页 | 知识点 | 从原页怎样进入练习 |
+| --- | --- | --- |
+| [第 53 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/58.jpg) | 用同一片彩色叶片核对风车两次转动的方向与合成结果 | 练习十第3题给出三幅绕同一点转动的风车，红叶依次在右下、右上、左上，轮廓在三幅图中相同。 |
+| [第 54 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/59.jpg) | 用连线的中点和方向核对斜轴两侧的对应格点 | 练习十第6题给两幅斜向虚线图，一条虚线从左下走向右上，另一条从左上走向右下。每幅折线上都有点落在虚线上。 |
+| [第 103 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/108.jpg) | 按机会的大小关系和并列条件反推卡片张数 | 练习十九第8题用十张数字卡，要求数字1机会最大、5最小，3与7机会相同，学生须同时满足总数和三项比较。 |
+| [第 104 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/109.jpg) | 把两个骰子的有序点数分组检验两方机会是否相同 | 掷一掷使用两种颜色的骰子，给出按点数和分配两方胜负的规则，再让学生列点数组合并设计公平规则。 |
+| [第 106 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/111.jpg) | 先核对试验条件是否改变，再判断上次结果怎样影响下次 | 练习二十第4题第1小题要求检验一次硬币结果是否能决定下一次硬币结果。 |
