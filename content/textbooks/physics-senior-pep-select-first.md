@@ -1,6 +1,6 @@
 # 高中物理选择性必修第一册原页选练
 
-本册共有 67 个知识点、87 个原页题组，使用 162 道不同的诊断题。49 个索引词在首见页都有基础和迁移两题，对应 38 个活动、74 道不同的题。第 37 页把全振动次数换算成赫兹，第 54 页从自由释放记录求固有频率，第 55 页用稳定驱动记录辨认受迫振动的频率。 [按术语打开书页和题目](physics-senior-pep-index.md#选择性必修第一册)
+本册共有 71 个知识点、91 个原页题组，使用 170 道不同的诊断题。49 个索引词在首见页都有基础和迁移两题，对应 38 个活动、74 道不同的题。第 37 页把全振动次数换算成赫兹，第 54 页从自由释放记录求固有频率，第 55 页用稳定驱动记录辨认受迫振动的频率。 [按术语打开书页和题目](physics-senior-pep-index.md#选择性必修第一册)
 
 前期核对的 64 个已登记知识点均有本册原页基础题和迁移题。下表列出本轮补上的 23 个入口，涉及 17 个印刷页。在学习页选择「物理 → 高中 → 11 年级 → 人教版（2017课标） → 选择性必修第一册」，然后选择页码和知识点。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=346c3c04-1663-472c-849e-ff876dcf293f&catalogType=tchMaterial&subCatalog=dzjc)
 
@@ -20,6 +20,7 @@
 | 印刷页 | 知识点 | 练习内容 |
 | --- | --- | --- |
 | [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/40.jpg) | 用多周期图和对称性区分普通周期运动与简谐运动 | 把振动记录与正弦曲线比较，检查曲线在各位置的形状是否符合简谐模型。 |
+| [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/46.jpg) | 在同一时间窗数完整周期，求乐音的频率比 | 教材同页用矩形框截取 do 的10个完整周期，在相同时间窗数 sol 的完整周期，并给出一组音阶频率和比值。 |
 | [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/61.jpg) | 用同一扫频条件核查阻尼对共振峰的影响 | 确认横坐标是驱动频率，比较响应曲线。练习另给阻尼不同而驱动条件相同的两组数据。 |
 
 ## 第三章 机械波
@@ -27,11 +28,13 @@
 | 印刷页 | 知识点 | 练习内容 |
 | --- | --- | --- |
 | [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/70.jpg) | 区分介质质点振动与波形传播 | 追踪介质中的一个标记和传开的扰动，再用题给的波长与频率求波速。 |
+| [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/74.jpg) | 用额外条件限制两张周期波形图的传播位移 | 图3.2-5对照相隔0.5秒的正弦波形。题设周期大于间隔后，教材分别按向左和向右配对波峰并求速率。 |
 | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/76.jpg) | 用固定端与自由端的位移条件解释绳脉冲反射 | 从水面障碍物的反射现象转到练习的绳端模型，按端点可动条件判断位移脉冲。 |
 | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/76.jpg) | 用往返时间和界面回波理解 B 超怎样形成图像 | 用回声去程加返程解释时间记录。练习另给课堂水槽模拟图，将时差换算为界面距离。 |
 | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/81.jpg) | 用频率和相对相位稳定性判断是否有固定干涉图样 | 用两列波的叠加及稳定的相对相位，判断增强区和减弱区是否固定。 |
 | [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/86.jpg) | 从反射波的频移推断沿探测线方向的运动分量 | 从反射声波的频率变化分析沿声束的相对运动，区分径向分量与总速率。 |
 | [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/86.jpg) | 用声束方向和色标区分彩超的运动信息与灰度结构 | 用反射声波的频移说明沿声束方向的运动分量，再在模拟流动图上核对题给色标。 |
+| [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/88.jpg) | 用两列分波稍后的位移判断完全重合处质点向哪运动 | 图3-6画出大小相同、方向相反的两列波在相遇某刻全部抵消。原书追问此刻以后两个质点的运动方向。 |
 
 ## 第四章 光
 
@@ -41,6 +44,7 @@
 | [第 86 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/91.jpg) | 反向换光源后沿原折射路径复查对应的入射线 | 在同一界面交换光源和观察端，保留几何路径，逐条反向标出箭头。 |
 | [第 86 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/91.jpg) | 由入射角和折射角的正弦配对拟合，核对折射率和零点误差 | 把入射角、折射角换成相应的正弦，用坐标轴的顺序解释直线斜率。 |
 | [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/96.jpg) | 用临界角估两种介质折射率的比值并识别边界情形 | 在折射光沿界面传播的临界情形写出两侧折射率的关系，先核实入射介质。 |
+| [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/97.jpg) | 用临界折射方向确定水下观察的视域圆锥 | 图4.2-3与例题以空气侧入射角趋近90°为极限，得到水中视线相对于法线的最大角及视域圆锥顶角。 |
 | [第 102 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/107.jpg) | 用不同屏距和残差复核波长，区分随机读纹和距离零偏 | 在目镜和光屏距离的记录中区分测量量，利用两种屏距的题给数据复核条纹间距。 |
 | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/110.jpg) | 从中央亮斑、细条纹和包络区分单缝衍射与双缝叠加图样 | 观察单缝衍射的中央亮带和两旁亮纹，再同练习给出的细间距条纹比较。 |
 | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/346c3c04-1663-472c-849e-ff876dcf293f.t/zh-CN/1787023184532/transcode/image/110.jpg) | 从第一暗纹的位置比较单缝中央亮斑宽度及分辨条件 | 在单缝条纹示意图上找中央亮带两侧的第一暗纹，再比较宽度。 |

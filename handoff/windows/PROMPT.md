@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 8,589 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 195 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 8,604 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 190 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+数学、物理、地理、英语增加 22 个选练入口。数学从人教五上原页练习估算范围、反推计费重量、复合图形运动以及面积判断。物理根据教材原页练习比较光路和波形，以及按同一时段核对振动频率。地理回查机构原件及页码，核对原始观测与文献证据。英语根据人教八下原页练习邮件、换组汇报、原著与改编、人物关系、读书日志和演讲。新增 15 个知识点、42 道诊断题和 43 条图谱关系，其中 20 条跨学科。复用 2 道已有题。补齐已登记的 5 处册次题组缺口。 [数学原页选练](../../content/textbooks/math-primary-pep-five-upper.md) · [物理原页选练（1）](../../content/textbooks/physics-junior-pep-eight-upper.md) · [物理原页选练（2）](../../content/textbooks/physics-senior-pep-select-first.md) · [物理原页选练（3）](../../content/standards/physics.md) · [地理原页选练](../../content/textbooks/geography-senior-observation-and-map-reading.md) · [英语原页选练](../../content/textbooks/english-junior-pep-grade8-lower.md)
 
 生物、地理、英语增加 19 个选练入口。生物从生态教材、动物福利报告和统计教材原页判断观察证据及统计结论的边界。地理用可回查的条约原页及机构原材料核对边界条款和地理观测。英语按原页练习核对报告的比较基数，以及区分反证与材料未涉及的陈述。新增 1 个知识点、25 道诊断题和 30 条图谱关系，其中 17 条跨学科。复用 12 道已有题。补齐已登记的 9 处册次题组缺口。 [生物原页选练（1）](../../content/textbooks/biology-openstax-ap-source-practice.md) · [生物原页选练（2）](../../content/textbooks/biology-senior-pep-organisms-environment.md) · [生物原页选练（3）](../../content/standards/biology.md) · [地理原页选练](../../content/textbooks/geography-senior-observation-and-map-reading.md) · [英语原页选练（1）](../../content/textbooks/english-junior-pep-grade7-lower.md) · [英语原页选练（2）](../../content/textbooks/english-junior-pep-grade9-lower.md)
 

@@ -12,7 +12,7 @@
 
 ## 按原页补练
 
-本册登记 112 个知识点，其中 110 个在本版有同页基础题与迁移题。下面 9 个知识点可从原栏目或表内的学习任务进入。
+本册登记 123 个知识点，均有本版原页的基础题与迁移题。下表列出 15 项原页补练。
 
 | 教材栏目和印刷页 | 学习任务 |
 | --- | --- |
@@ -25,6 +25,12 @@
 | [Unit 7 · Section B 阅读整理 · 小说梗概和情节图 · 第67页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/76.jpg) | 从早先出现的线索解释后段结果 |
 | [Unit 8 · Project 与 Reflecting · 策划一个志愿小组 · 第80页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/89.jpg) | 同时核对志愿岗位的本领和时段 |
 | [听力原稿 · Unit 2 · 身体感受与初始报告 · 第96页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/105.jpg) | 读原稿区分主人招待与客人婉拒 |
+| [Unit 6 · Writing 3a、3c · 核对邮件收件人与主题 · 第59页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/68.jpg) | 根据英文邮件字段确定回信人、收件人与主题 |
+| [Unit 6 · Project 4a–4c · 换组后归属调查发现 · 第60页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/69.jpg) | 换组交流后用英语转述发现并保留来源 |
+| [Unit 7 · Section A 3a · 区分读原著和看电影 · 第64页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/73.jpg) | 从英语对话核对谁读过原著、谁看过改编 |
+| [Unit 7 · Section B 1b · 从文本追踪人物亲属关系 · 第66页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/75.jpg) | 用故事人物的关系线索判断亲属称谓 |
+| [Unit 7 · Project 4b · 分读书日志的原句、摘要和个人评价 · 第70页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/79.jpg) | 在英文读书日志中分栏登记引语、摘要和评价 |
+| [Unit 8 · Section B 1b · 辨认演讲开头方式和行动邀请 · 第76页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/85.jpg) | 在英语演讲里辨认开头方式和行动邀请 |
 
 第67页用五个情节阶段梳理一则故事梗概。第96页可以读到主人招待点心和客人婉拒的完整话轮，此处按书面原稿作答。可回查的个人习惯目标与复盘记录、带比例尺地图与示意图的辨读两项仍待相应原页。
 

@@ -109,3 +109,15 @@
 | International Cloud Atlas：Cumulus | 积云补充说明 · 垂直发展与日变化 · 按下垫面和时段比较积云序列 | [正文原文](https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html) |
 | Ground-level Ozone Basics | How does ground-level ozone form? · 区分前体活动记录与臭氧受体观测 | [正文原文](https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics) |
 | 预报锥图使用说明 | Definition of the NHC Track Forecast Cone · 核对中心路径锥的历史误差与风雨产品 | [正文原文](https://www.nhc.noaa.gov/aboutcone.shtml) |
+
+## 来源查核与现场记录补充选练
+
+按资料册次和活动名进入学习页，每项配基础题和迁移题。新闻原载版与文件发布日分别记录。
+
+| 册次 | 选练活动 | 原页 |
+| --- | --- | --- |
+| Water Transparency Protocol | Transparency Tube · 读管长上限和重复观察 | [印刷第 7 页，PDF 文件第 7 页](https://mynasadata.larc.nasa.gov/sites/default/files/2019-04/Water%20Transparency%20Protocol.pdf#page=7) |
+| Field Ethics and Sampling Checklist | Figure 1 原始清单贴纸 · 保存材料编号和归档依据 | [印刷第 18 页，PDF 文件第 3 页](https://rock.geosociety.org/net/gsatoday/groundwork/G559GW/GSATG559GW.pdf#page=3) |
+| 钓鱼岛是中国的固有领土 | 国务院新闻办2012年白皮书 · 分开作者、载体和日期 | [印刷第 2 页，PDF 文件第 1 页](https://paper.people.com.cn/rmrbhwb/page/2012-09/26/02/hwbcjsy926b.pdf#page=1) |
+| 关于在南海的领土主权和海洋权益的声明 | 2016年7月12日声明 · 识别引证文件与发文立场 | [报社著录头版，PDF 文件第 1 页](https://paper.people.com.cn/rmrbhwb/page/2016-07/13/01/rmrbhwb2016071301.pdf#page=1) |
+| 中华人民共和国生态环境法典 | 第183、185条 · 分开保存运行记录与公开说明 | [印刷第 22 页，PDF 文件第 22 页](https://www.tid.gov.hk/en/tradecircular/files/2026/ci2482026a.pdf#page=22) |

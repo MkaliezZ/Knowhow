@@ -1,6 +1,6 @@
 # 人教版小学数学五年级上册逐页选练
 
-在数学中选择「人教版（2022课标）」和「五年级上册」。65 个已登记知识点各配一组基础题和迁移题，分布在 54 个印刷页。点击表中的页码可以打开国家平台的教材原页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc)
+在数学中选择「人教版（2022课标）」和「五年级上册」。70 个已登记知识点配有基础题和迁移题，分布在 59 个印刷页。点击表中的页码可以打开国家平台的教材原页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc)
 
 从第 19 页的车费规则练习分段计费，在第 76 页用边长解释公顷，第 91 页用内部和边界格点检验面积。第 95–97 页的「有趣的密铺」把剪移、拼接和检验连在一起。书后「数学广角」把直路两端的栽法与绕池一圈的栽法放在相邻两页，可对比段数相同而标记数不同的原因。 [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/5.jpg) · [直路植树](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/121.jpg) · [环形植树](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/122.jpg)
 
@@ -123,3 +123,13 @@
 | [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/43.jpg) | 从报价表看清基准币种和一次换算的数量 | 练习中第8题的报价表按1美元、1欧元与100日元分别列项，活动要求双向转换并按题意保留小数。 |
 | [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/75.jpg) | 从拼桌的每次增量列式，再检查座位要求能否达到 | 练习第6题以1、2、3张桌子的座位数作相邻记录，要求写下一般关系，并由给定人数倒推出桌数。 |
 | [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/117.jpg) | 把全年降水量换成月均值并读清统计范围 | 练习第二十一第3题给某地年平均降水量，要求求出每月平均量，并保留一位小数。 |
+
+## 综合运算与图形应用
+
+| 教材印刷页 | 知识点 | 从原页怎样进入练习 |
+| --- | --- | --- |
+| [第 18 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/23.jpg) | 用总价上下界判断余钱能否买指定商品 | 例7把已买物品的单价和用量整理成表，分别按同方向估大、估小，得到总价的上下范围，再逐个判断两种鸡蛋价格。 |
+| [第 34 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/39.jpg) | 从进一计价的账单反推实际重量范围 | 第10题从已付费用倒查最多多少千克。费表固定首重，超出部分每0.5千克为一个计费单位，不足一个单位也按一个计。 |
+| [第 48 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/53.jpg) | 用标记角追踪卡片先旋转再平移的过程 | 例8先匹配拼图中的四张卡片，再说明一号卡片绕右下角顺时针转90度后作平移，二号卡片则只需平移。 |
+| [第 82 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/87.jpg) | 沿与底边平行的线移动顶点时核对三角形面积 | 第6题给两条平行虚线和一组共底三角形，要求找等面积的三角形，并画出一个与 ABC 面积相等的三角形。 |
+| [第 93 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/98.jpg) | 用作业宽度和实际行进路程求长条覆盖面积 | 练习十八第3题给播种机作业宽度、每小时行驶路程和工作时间，问可播种面积，并要求用公顷表示。 |

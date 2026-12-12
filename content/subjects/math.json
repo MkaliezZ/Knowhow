@@ -10711,6 +10711,21 @@
             "math.relative-budget-estimate-bound-safe.q1",
             "math.relative-budget-estimate-bound-safe.q2"
           ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "五年级上册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "小数乘法",
+          "chapter": "小数乘法 · 第18页 · 用总价上下界判断余钱能否买指定商品",
+          "location": "印刷第 18 页 · 例7把已买物品的单价和用量整理成表，分别按同方向估大、估小，得到总价的上下范围，再逐个判断两种鸡蛋价格。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/23.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.relative-budget-estimate-bound-safe.r138-pep-five-p18-basic",
+            "math.relative-budget-estimate-bound-safe.r138-pep-five-p18-transfer"
+          ]
         }
       ]
     },
@@ -124180,6 +124195,122 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.infer-a-parcel-weight-interval-from-a-round-up-charge",
+      "subject": "数学",
+      "title": "从进一计价的账单反推实际重量范围",
+      "grade": 5,
+      "band": "小学",
+      "unit": "小数除法",
+      "section": "第10题 · 快递计费",
+      "source": "moe-math-2025",
+      "goal": "扣除首重费用，算出整数个续重单位，用相邻两个计费端点确定实际重量范围。",
+      "explanation": "账单显示的续重单位是进一后的数量。若付了第三个单位，实际超重超过第二个单位所允许的上限，同时至多到第三个单位的上限。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "五年级上册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "小数除法",
+          "chapter": "小数除法 · 第34页 · 从进一计价的账单反推实际重量范围",
+          "location": "印刷第 34 页 · 第10题从已付费用倒查最多多少千克。费表固定首重，超出部分每0.5千克为一个计费单位，不足一个单位也按一个计。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/39.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.infer-a-parcel-weight-interval-from-a-round-up-charge.r138-pep-five-p34-basic",
+            "math.infer-a-parcel-weight-interval-from-a-round-up-charge.r138-pep-five-p34-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.compose-a-quarter-turn-and-a-translation-by-tracking-a-marked-corner",
+      "subject": "数学",
+      "title": "用标记角追踪卡片先旋转再平移的过程",
+      "grade": 5,
+      "band": "小学",
+      "unit": "图形的运动",
+      "section": "例 8 · 拼卡片",
+      "source": "moe-math-2025",
+      "goal": "找出一处可辨认的标记和旋转中心，先核对标记转动后的方向，再把整张卡片移到目标位置。",
+      "explanation": "围绕中心转动时，先看标记相对中心的新方向。平移时，中心和卡片其他标记移动同样的格数，旋转后形成的朝向保持不变。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "五年级上册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "图形的运动",
+          "chapter": "图形的运动 · 第48页 · 用标记角追踪卡片先旋转再平移的过程",
+          "location": "印刷第 48 页 · 例8先匹配拼图中的四张卡片，再说明一号卡片绕右下角顺时针转90度后作平移，二号卡片则只需平移。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/53.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.compose-a-quarter-turn-and-a-translation-by-tracking-a-marked-corner.r138-pep-five-p48-basic",
+            "math.compose-a-quarter-turn-and-a-translation-by-tracking-a-marked-corner.r138-pep-five-p48-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line",
+      "subject": "数学",
+      "title": "沿与底边平行的线移动顶点时核对三角形面积",
+      "grade": 5,
+      "band": "小学",
+      "unit": "多边形的面积",
+      "section": "第6题 · 两条平行线之间的三角形",
+      "source": "moe-math-2025",
+      "goal": "在图中固定共同底边，比较各顶点到其所在直线的垂直距离，再判断面积是否保持。",
+      "explanation": "当两个三角形共用一条底边，另一顶点到这条底边所在直线的垂直距离相同，它们的面积相等。顶点沿平行线移动可以改变斜边形状，同时保持高。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "五年级上册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "多边形的面积",
+          "chapter": "多边形的面积 · 第82页 · 沿与底边平行的线移动顶点时核对三角形面积",
+          "location": "印刷第 82 页 · 第6题给两条平行虚线和一组共底三角形，要求找等面积的三角形，并画出一个与 ABC 面积相等的三角形。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/87.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line.r138-pep-five-p82-basic",
+            "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line.r138-pep-five-p82-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.compute-a-strip-area-from-effective-width-speed-and-time",
+      "subject": "数学",
+      "title": "用作业宽度和实际行进路程求长条覆盖面积",
+      "grade": 5,
+      "band": "小学",
+      "unit": "多边形的面积",
+      "section": "练习十八第3题 · 播种机覆盖",
+      "source": "moe-math-2025",
+      "goal": "把速度和实际作业时间换成覆盖路程，用相同长度单位与作业宽度相乘，将面积转成要求的单位。",
+      "explanation": "路线连续、条带互不重叠时，面积用有效宽度乘实际作业路程。需要先排除停机和转场时间，统一长度单位，再换算得到的面积。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "五年级上册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "多边形的面积",
+          "chapter": "多边形的面积 · 第93页 · 用作业宽度和实际行进路程求长条覆盖面积",
+          "location": "印刷第 93 页 · 练习十八第3题给播种机作业宽度、每小时行驶路程和工作时间，问可播种面积，并要求用公顷表示。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/98.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.compute-a-strip-area-from-effective-width-speed-and-time.r138-pep-five-p93-basic",
+            "math.compute-a-strip-area-from-effective-width-speed-and-time.r138-pep-five-p93-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -157350,6 +157481,60 @@
       "unlocks": "geography.identify-usable-land-as-the-whole-in-a-land-use-composition",
       "strength": "helpful",
       "reason": "先区分地图上画出的地块总量和实际纳入的用地，再迁移到根据图题判断构成图的整圆面积。"
+    },
+    {
+      "prerequisite": "math.charge-only-the-excess-distance-in-whole-fare-units",
+      "unlocks": "math.infer-a-parcel-weight-interval-from-a-round-up-charge",
+      "strength": "helpful",
+      "reason": "先会从实际超出量判定计费整档，再倒着从账单找落入该档的实际用量。"
+    },
+    {
+      "prerequisite": "civics.keep-purchase-evidence-and-describe-a-problem-to-the-shop",
+      "unlocks": "math.infer-a-parcel-weight-interval-from-a-round-up-charge",
+      "strength": "helpful",
+      "reason": "读凭证时先区分付费栏与测量栏，再用费表解释账单能说明的重量范围。"
+    },
+    {
+      "prerequisite": "math.rotate-on-grid-center-direction-quarter-turn",
+      "unlocks": "math.compose-a-quarter-turn-and-a-translation-by-tracking-a-marked-corner",
+      "strength": "helpful",
+      "reason": "给定中心后，用四分之一周把标记转到确定的一侧。"
+    },
+    {
+      "prerequisite": "math.translation-vector-grid",
+      "unlocks": "math.compose-a-quarter-turn-and-a-translation-by-tracking-a-marked-corner",
+      "strength": "helpful",
+      "reason": "第二步把整张卡片的所有点移相同格数，保持已经转好的朝向。"
+    },
+    {
+      "prerequisite": "arts.place-joints-on-a-paper-figure-for-a-readable-action",
+      "unlocks": "math.compose-a-quarter-turn-and-a-translation-by-tracking-a-marked-corner",
+      "strength": "helpful",
+      "reason": "把纸板手臂的转轴和可辨认末端迁移到卡片转角与标记的记录。"
+    },
+    {
+      "prerequisite": "math.triangle-area-origin",
+      "unlocks": "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line",
+      "strength": "helpful",
+      "reason": "根据同一条底和对应高计算面积，再用两个量都保持来解释为什么图形变了而面积相等。"
+    },
+    {
+      "prerequisite": "math.uniform-speed-distance-time-roles",
+      "unlocks": "math.compute-a-strip-area-from-effective-width-speed-and-time",
+      "strength": "helpful",
+      "reason": "先用速度乘实际工作时长求被覆盖的路线长度。"
+    },
+    {
+      "prerequisite": "math.convert-between-hectares-square-kilometres-and-square-metres",
+      "unlocks": "math.compute-a-strip-area-from-effective-width-speed-and-time",
+      "strength": "helpful",
+      "reason": "将面积从平方米换成公顷时用一公顷等于一万平方米。"
+    },
+    {
+      "prerequisite": "labor.keep-a-comparable-garden-or-poultry-work-log",
+      "unlocks": "math.compute-a-strip-area-from-effective-width-speed-and-time",
+      "strength": "helpful",
+      "reason": "先用劳动记录分开播种、调转和停机时间，再选出可以计入覆盖的时段。"
     }
   ],
   "questions": [
@@ -474081,6 +474266,155 @@
       "correct": 1,
       "hint": "先找整块地面积和水池、步道共同占用的面积。重叠区域只从草地扣一次。",
       "feedback": "整块地面积为288平方米，内部设施合计占24＋16－8＝32平方米，草地剩256平方米。"
+    },
+    {
+      "type": "choice",
+      "prompt": "义卖摊先买两卷每卷19.8元的胶带和0.7千克每千克23.6元的彩泥。共有70元，还想买一包6元的纸杯。选哪项能用向上估算确认钱够？",
+      "options": [
+        "把已买两样估成2×20＋1×24＝64元，再加6元，一共不超过70元。",
+        "把两样估成2×19＋0.5×23＝49.5元，直接说一定够。",
+        "只把70和6相比，70比6大，一定够。"
+      ],
+      "correct": 0,
+      "hint": "先找已买物品总价的上界，再把纸杯加进去。",
+      "feedback": "两项的单价和用量都没有被低估，已买物品至多64元。纸杯加入后至多70元，预算够用。",
+      "id": "math.relative-budget-estimate-bound-safe.r138-pep-five-p18-basic",
+      "topic": "math.relative-budget-estimate-bound-safe",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "prompt": "一次活动的用品总价已证实大于58元、小于64元。还有一件12元的工具，总预算72元。怎样下结论？",
+      "options": [
+        "一定够，因为58加12等于70。",
+        "一定不够，因为64加12等于76。",
+        "现有范围横跨72元，先确认用品总价是否不超过60元。"
+      ],
+      "correct": 2,
+      "hint": "上下界能否把可能的总成本都放在预算的一侧？",
+      "feedback": "总成本大于70元、小于76元，可能在72元任一侧。只有用品总价不超过60元时才够。",
+      "id": "math.relative-budget-estimate-bound-safe.r138-pep-five-p18-transfer",
+      "topic": "math.relative-budget-estimate-bound-safe",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "prompt": "课堂模拟费表规定首重不超过1千克收12元。超过部分每0.5千克收3元，不足0.5千克也收3元。收据显示21元，且没有其他费用。包裹重量在哪个范围内？",
+      "options": [
+        "超过2千克、不超过2.5千克。",
+        "从2千克到2.5千克，且2千克也可能。",
+        "一定恰好是2.5千克。"
+      ],
+      "correct": 0,
+      "hint": "先算续重费用能换来几个0.5千克。刚好2千克时收几个续重单位？",
+      "feedback": "续重费用为9元，对应三个单位。2千克只需要两个续重单位，第三个单位对应超过2千克且不超过2.5千克。",
+      "id": "math.infer-a-parcel-weight-interval-from-a-round-up-charge.r138-pep-five-p34-basic",
+      "topic": "math.infer-a-parcel-weight-interval-from-a-round-up-charge",
+      "transfer": false
+    },
+    {
+      "type": "choice",
+      "prompt": "模拟超重计费表按每0.5千克进一。两个寄件记录用同一费表，且都只收“首重＋续重”。小齐和小孟的总额相同，小齐的包裹实际重2.4千克，落在超过2千克、不超过2.5千克的一档。账单能确定小孟包裹的什么？",
+      "options": [
+        "一定重2.4千克。",
+        "落在超过2千克、不超过2.5千克的一档，精确重量还要称。",
+        "至少2.5千克，最高3千克。"
+      ],
+      "correct": 1,
+      "hint": "想想一个收费档内是否允许几个不同的实际重量。",
+      "feedback": "按题意同额对应同一续重档，收费把这一档的重量合并结算。只有重新称重才能得出具体重量。",
+      "id": "math.infer-a-parcel-weight-interval-from-a-round-up-charge.r138-pep-five-p34-transfer",
+      "topic": "math.infer-a-parcel-weight-interval-from-a-round-up-charge",
+      "transfer": true
+    },
+    {
+      "type": "choice",
+      "prompt": "卡片上的蓝点原在转轴右边2格。卡片先绕转轴顺时针转90°，再整体向右平移3格。蓝点相对移过后的转轴在什么地方？",
+      "options": [
+        "右边5格。",
+        "左边2格。",
+        "下方2格。"
+      ],
+      "correct": 2,
+      "hint": "先看顺时针四分之一圈将右边转到哪边，再比较两点是否同移。",
+      "feedback": "转后蓝点在转轴下方2格。平移把蓝点和转轴同时右移3格，相对位置仍是下方2格。",
+      "id": "math.compose-a-quarter-turn-and-a-translation-by-tracking-a-marked-corner.r138-pep-five-p48-basic",
+      "topic": "math.compose-a-quarter-turn-and-a-translation-by-tracking-a-marked-corner",
+      "transfer": false
+    },
+    {
+      "type": "choice",
+      "prompt": "在方格上把一张带箭头的小卡片移动到目标框。开始时箭头朝上，目标要求向左。目标还要求卡片的黑角落在标有 X 的方格点。哪种方法同时满足两个要求？",
+      "options": [
+        "先逆时针转90°使箭头朝左，再找黑角到 X 的位移并把卡片整体平移。",
+        "只把黑角平移到 X，箭头会自己改为朝左。",
+        "先把黑角移到 X，再围绕原来的卡片中心转动，黑角必定停在 X。"
+      ],
+      "correct": 0,
+      "hint": "用箭头核对方向，用黑角核对位置。两步完成后再各查一次。",
+      "feedback": "逆时针四分之一圈把向上的箭头转为向左；平移让黑角到 X，同时保持箭头方向。",
+      "id": "math.compose-a-quarter-turn-and-a-translation-by-tracking-a-marked-corner.r138-pep-five-p48-transfer",
+      "topic": "math.compose-a-quarter-turn-and-a-translation-by-tracking-a-marked-corner",
+      "transfer": true
+    },
+    {
+      "type": "choice",
+      "prompt": "三角形 ABC 以水平线段 BC 为底，BC 长8厘米。点 A 到底边所在直线的垂直距离为5厘米。点 D 与点 A 在底边上方同一条水平线上。三角形 DBC 面积是多少？",
+      "options": [
+        "40平方厘米。",
+        "20平方厘米。",
+        "要先量出 BD，无法判断。"
+      ],
+      "correct": 1,
+      "hint": "用共同的 BC 作底，沿同一条平行线移动顶点时高是多少？",
+      "feedback": "D 与 A 到底线的垂直距离同为5厘米。面积为8×5÷2＝20平方厘米。",
+      "id": "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line.r138-pep-five-p82-basic",
+      "topic": "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line",
+      "transfer": false
+    },
+    {
+      "type": "choice",
+      "prompt": "三幅海报三角形共用同一条水平底边。蓝色顶点在底线上方6厘米，橙色顶点在底线下方6厘米，红色顶点在底线上方9厘米。哪一对面积相等？",
+      "options": [
+        "蓝色和橙色。",
+        "蓝色和红色。",
+        "橙色和红色。"
+      ],
+      "correct": 0,
+      "hint": "比较每个顶点到底线的垂直距离，顶点在底线两侧也可以离底一样远。",
+      "feedback": "蓝色和橙色使用同一条底边，垂直距离同为6厘米，因此面积相等。红色的高是9厘米。",
+      "id": "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line.r138-pep-five-p82-transfer",
+      "topic": "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line",
+      "transfer": true
+    },
+    {
+      "type": "number",
+      "prompt": "学校模拟播种机有效播种宽度3米，每小时作业4千米，连续作业2小时，所有播种带互不重叠。覆盖多少公顷？",
+      "value": 2.4,
+      "tolerance": 0.0001,
+      "unit": "公顷",
+      "hint": "先求行进米数，再乘作业宽度，最后把平方米换成公顷。",
+      "feedback": "4千米每小时作业2小时，路程8千米即8000米。面积3×8000＝24000平方米，合2.4公顷。",
+      "id": "math.compute-a-strip-area-from-effective-width-speed-and-time.r138-pep-five-p93-basic",
+      "topic": "math.compute-a-strip-area-from-effective-width-speed-and-time",
+      "transfer": false
+    },
+    {
+      "type": "choice",
+      "prompt": "场地记录显示播种机行进3小时，其中0.5小时用于调头和转场，这段没有播种。有效播种宽度为2.5米，播种速度每小时3千米，各条带互不重叠。哪项算式能求公顷数？",
+      "options": [
+        "2.5×3000×(3－0.5)÷10000。",
+        "2.5×3000×3÷10000。",
+        "2.5×3×(3－0.5)÷10000。"
+      ],
+      "correct": 0,
+      "hint": "找实际播种时间，并把每小时的千米数改成米。",
+      "feedback": "播种时间为2.5小时，实际播种距离为7500米。用宽度乘距离得18750平方米，再除10000得1.875公顷。",
+      "id": "math.compute-a-strip-area-from-effective-width-speed-and-time.r138-pep-five-p93-transfer",
+      "topic": "math.compute-a-strip-area-from-effective-width-speed-and-time",
+      "transfer": true
     }
   ]
 }

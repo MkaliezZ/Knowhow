@@ -14305,6 +14305,78 @@
       "unlocks": "english.classify-listening-claims-as-supported-contradicted-or-not-given",
       "strength": "helpful",
       "reason": "先在语文学习用原始记录核对转述，再用所给英语听力文本找能直接支持或反驳说法的句子。"
+    },
+    {
+      "prerequisite": "english.postcard-reply-switch-addressee-signature-and-delivery-address",
+      "unlocks": "english.read-english-email-header-and-reply-to-the-original-sender",
+      "strength": "helpful",
+      "reason": "先在明信片中按发件人的视角改称呼，再把同一方向核对用到邮件的 From 和 To 字段。"
+    },
+    {
+      "prerequisite": "it.review-own-digital-message-before-sharing",
+      "unlocks": "english.read-english-email-header-and-reply-to-the-original-sender",
+      "strength": "helpful",
+      "reason": "核对数字消息送达对象的方法可以用来检查英文回信的收件地址、正文称呼和目的。"
+    },
+    {
+      "prerequisite": "english.retell-a-statement-with-speaker-time-and-pronoun-reference",
+      "unlocks": "english.relay-another-groups-culture-finding-with-their-scope",
+      "strength": "helpful",
+      "reason": "先找清发言者和转述后的代词，再在换组交流中交代哪一组和哪一次记录。"
+    },
+    {
+      "prerequisite": "chinese.relay-a-notice-with-the-listener-and-all-current-details",
+      "unlocks": "english.relay-another-groups-culture-finding-with-their-scope",
+      "strength": "helpful",
+      "reason": "在语文转述中按新听者调整人称并保留要点，能帮助英语换组汇报保留来源组和发生场合。"
+    },
+    {
+      "prerequisite": "english.book-report-separate-premise-evidence-and-reader-recommendation",
+      "unlocks": "english.distinguish-reading-the-book-from-watching-its-film-in-a-conversation",
+      "strength": "helpful",
+      "reason": "先区分作品内容和读者的表述，再判断说话人接触的是原著、电影或尚未执行的阅读计划。"
+    },
+    {
+      "prerequisite": "chinese.compare-a-literary-scene-with-its-screen-adaptation",
+      "unlocks": "english.distinguish-reading-the-book-from-watching-its-film-in-a-conversation",
+      "strength": "helpful",
+      "reason": "文学阅读与影视改编提供不同材料来源。先辨清两种作品，再在英语会话中核对每人的观看或阅读经历。"
+    },
+    {
+      "prerequisite": "english.inferring-pronoun-reference",
+      "unlocks": "english.family-tree-describe-relation-through-one-person",
+      "strength": "helpful",
+      "reason": "先确认 her、his 具体指哪一个人，再沿叙事中的两个亲属称呼解释人物如何相连。"
+    },
+    {
+      "prerequisite": "chinese.build-a-character-reference-map-for-names-and-relationships",
+      "unlocks": "english.family-tree-describe-relation-through-one-person",
+      "strength": "helpful",
+      "reason": "先从语文阅读的人物称呼与原文凭据画关系线，再用同一方法识别英语故事的亲属称谓。"
+    },
+    {
+      "prerequisite": "english.book-report-separate-premise-evidence-and-reader-recommendation",
+      "unlocks": "english.keep-an-exact-book-quotation-separate-from-summary-and-opinion",
+      "strength": "helpful",
+      "reason": "先学会把书中情节和阅读判断分开，再把原文引语、摘要和个人评价放进明确的日志栏位。"
+    },
+    {
+      "prerequisite": "chinese.punctuation-quotation",
+      "unlocks": "english.keep-an-exact-book-quotation-separate-from-summary-and-opinion",
+      "strength": "helpful",
+      "reason": "把语文中区分直接引语和转述的辨读方法用于英语读书日志，并逐字核对标作引文的内容。"
+    },
+    {
+      "prerequisite": "english.volunteer-speech-claim-evidence-and-next-step",
+      "unlocks": "english.classify-a-speech-opening-hook-and-identify-the-call-to-action",
+      "strength": "helpful",
+      "reason": "先看清整篇演讲的观点、理由和下一步，再细判开场如何引出话题及结尾何处请听众行动。"
+    },
+    {
+      "prerequisite": "chinese.structure-a-public-speech-for-one-hearable-main-claim",
+      "unlocks": "english.classify-a-speech-opening-hook-and-identify-the-call-to-action",
+      "strength": "helpful",
+      "reason": "在语文演讲中按听众需要组织主张后，可用同一听众视角判断英语演讲开头和具体行动邀请的功能。"
     }
   ],
   "questions": []

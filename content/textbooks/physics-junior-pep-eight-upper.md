@@ -1,6 +1,6 @@
 # 人教版八年级上册物理逐页选练
 
-本册已登记 89 个知识点，均有同页基础题和迁移题。全册共 92 个选练入口。学习页选择物理、初中、八年级、人教版（2022课标）、八年级上册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记 91 个知识点，均有同页基础题和迁移题。全册共 94 个选练入口。学习页选择物理、初中、八年级、人教版（2022课标）、八年级上册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 36 页用回声往返时间估算墙距，第 47 页用圜丘的反射解释为什么有时只觉得声音更响。第 128 页的镜片问题要先统一焦距的长度单位，再核对度数的符号。
 
@@ -71,6 +71,7 @@
 | 印刷页 | 知识点 | 练习所据的内容 |
 | --- | --- | --- |
 | [第 90 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=97) | 用光的直线传播解释影子 | 用直线光路解释不透明物挡光后影子的位置。 |
+| [第 92 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/99.jpg) | 在同一接收时刻用光年距离比较发光早晚 | 科学世界给出大麦哲伦云约16万光年与仙女星系约250万光年的书中距离，并询问今天接收到的光何时发出。 |
 | [第 93 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=100) | 用从光源到物体再到眼睛的光路解释为什么看得见 | 把入射光与物体反射入眼的路径连起来。 |
 | [第 94 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=101) | 沿法线折动观察屏，检验入射光与反射光是否共面 | 结合可折动光屏观察两条光线与法线的平面。 |
 | [第 95 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=102) | 固定入射方向时用转动的法线判断反射光朝哪里偏 | 镜面转动后重新画法线，用对应角确定新的反射方向。 |
@@ -85,6 +86,7 @@
 | [第 107 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=114) | 用不同色光偏折不同解释白光经棱镜分成色带 | 从棱镜展开的色带辨认复色光与各色光的不同偏折。 |
 | [第 108 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=115) | 用三色光在白屏上的重叠区域判断加色效果 | 用红绿蓝色光的组合解释白屏重叠处的颜色。 |
 | [第 110 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/117.jpg) | 固定两种色光亮度，预测屏幕单通道调节的效果 | 教材的办公软件练习以三路满档构成白色为起点，先把蓝光亮度降为零，再固定红光并改变蓝光亮度，观察屏幕区域。 |
+| [第 111 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/118.jpg) | 根据介质均匀条件区分内部弯曲与边界折射 | 章末图4-1比较盐水内部不均匀和趋于均匀时的光迹。练习比较纸面记录中的内部路径和清晰界面。 |
 
 ## 第五章　透镜及其应用
 
