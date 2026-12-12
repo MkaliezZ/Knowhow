@@ -21817,6 +21817,21 @@
             "geography.global-river-basin-water-anomalies-and-seasonal-disaster-patterns.q1",
             "geography.global-river-basin-water-anomalies-and-seasonal-disaster-patterns.q3"
           ]
+        },
+        {
+          "name": "世界气象组织（专题原始资料）",
+          "volume": "全球水资源报告发布资料",
+          "grade": 12,
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "River discharge · 印刷第8页 · 按本地历史基线比较河流异常",
+          "location": "印刷第8页（文件第22页）。印刷第8页列出1991–2020基准及亚马孙、赞比西低流量和尼日尔所在西非洪涝地区。第10页图表给出偏丰、偏枯、正常与未覆盖区。",
+          "reference": "https://agua.org.mx/wp-content/uploads/2025/09/State-of-Global-Water-Resources-report-2024.pdf#page=22",
+          "reader": "https://public.wmo.int/news/media-centre/from-drought-deluge-wmo-report-highlights-increasingly-erratic-water-cycle",
+          "diagnostic_questions": [
+            "geography.global-river-basin-water-anomalies-and-seasonal-disaster-patterns.q1",
+            "geography.global-river-basin-water-anomalies-and-seasonal-disaster-patterns.q4"
+          ],
+          "band": "高中"
         }
       ]
     },
@@ -28149,6 +28164,21 @@
             "geography.cooperation-friction-coexist-and-contingent-prospects.q1",
             "geography.cooperation-friction-coexist-and-contingent-prospects.q3"
           ]
+        },
+        {
+          "name": "湄公河委员会（选修配套协定原件）",
+          "volume": "1995 Agreement on the Cooperation for the Sustainable Development of the Mekong River Basin",
+          "grade": 12,
+          "unit": "选修7 政治地理",
+          "chapter": "1995年协定第5—8条 · 印刷第7页 · 按枯雨季和用水类型选择协调规则",
+          "location": "印刷第7页（文件第17页）。第7页把干流枯雨季、流域内用水和跨流域调水分开，分别规定通报、事前协商或具体协议，并规定枯季最低自然流量。两侧页面给出适用原则和责任。",
+          "reference": "https://www.mrcmekong.org/wp-content/uploads/2024/08/MRC-1995-Agreement-n-procedures.pdf#page=17",
+          "reader": "https://www.mrcmekong.org/wp-content/uploads/2024/08/MRC-1995-Agreement-n-procedures.pdf#page=16",
+          "diagnostic_questions": [
+            "geography.cooperation-friction-coexist-and-contingent-prospects.q1",
+            "geography.cooperation-friction-coexist-and-contingent-prospects.q3"
+          ],
+          "band": "高中"
         }
       ]
     },
@@ -29009,6 +29039,21 @@
             "geography.coordinate-reference-with-axis-units-assignment-and-transform.q2",
             "geography.coordinate-reference-with-axis-units-assignment-and-transform.qgis340-zh-p115-transfer"
           ]
+        },
+        {
+          "name": "互联网工程任务组（专题原始资料）",
+          "volume": "RFC 7946 · GeoJSON",
+          "grade": 12,
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "3.1.1 Position · 印刷第7页 · 先核轴序，再确认参考系和量纲",
+          "location": "印刷第7页（文件第7页）。印刷第7页 §3.1.1 明列位置数组首两项的顺序，第12页 §4 明列 WGS84 和经纬度单位。",
+          "reference": "https://mirror.math.princeton.edu/pub/RFCs/rfc7946.txt.pdf#page=7",
+          "reader": "https://www.rfc-editor.org/rfc/rfc7946.txt",
+          "diagnostic_questions": [
+            "geography.coordinate-reference-with-axis-units-assignment-and-transform.q1",
+            "geography.coordinate-reference-with-axis-units-assignment-and-transform.q3"
+          ],
+          "band": "高中"
         }
       ]
     },
@@ -31136,6 +31181,21 @@
             "geography.co-register-terrain-geology-and-imagery-for-landscape-check.fieldcheck-relief-basic",
             "geography.co-register-terrain-geology-and-imagery-for-landscape-check.fieldcheck-relief-transfer"
           ]
+        },
+        {
+          "name": "Carleton College 科学教育资源中心（选修拓展大学实习课活动原文）",
+          "volume": "Surficial Geologic Mapping and Interpretation from Aerial Photography and Stratigraphic Unit Descriptions",
+          "grade": 12,
+          "unit": "选修9 地理野外实习",
+          "chapter": "Surficial Geologic Mapping and Interpretation · 文件第3页 · 图3 · 用图 1 和图 3 核对同图区的航片与地形底图",
+          "location": "原件无印刷页码，PDF文件第3页，原件图3。文件第3页图3是带等高线、构造数据、北箭头和比例尺的地形底图；图1为同一区域的1:12 000航片，图2补充斜视地形。公开指引要求对照并将航片判出的接触线转绘到地形底图。",
+          "reference": "https://cdn.serc.carleton.edu/files/teachearth/activities/student_figures_aerial_photo_mapping_exercise.pdf#page=3",
+          "reader": "https://serc.carleton.edu/teachearth/activities/251450.html",
+          "diagnostic_questions": [
+            "geography.co-register-terrain-geology-and-imagery-for-landscape-check.fieldcheck-relief-basic",
+            "geography.co-register-terrain-geology-and-imagery-for-landscape-check.fieldcheck-relief-transfer"
+          ],
+          "band": "高中"
         }
       ]
     },
@@ -46469,6 +46529,18 @@
       "unlocks": "geography.read-aqi-from-maximum-individual-index-and-track-which-component-changed",
       "strength": "helpful",
       "reason": "同一组数的均值与最大值回答不同问题，用并列记录说明最大值何时可以被一项指标改变。"
+    },
+    {
+      "prerequisite": "politics.compare-procedures-of-international-consultation",
+      "unlocks": "geography.cooperation-friction-coexist-and-contingent-prospects",
+      "strength": "helpful",
+      "reason": "先识别国际协商的议程、约定及复核机制，再在条文中比较通报、事前协商与具体协议适用的情境。"
+    },
+    {
+      "prerequisite": "math.local-map-frame-origin-orientation-and-units",
+      "unlocks": "geography.co-register-terrain-geology-and-imagery-for-landscape-check",
+      "strength": "helpful",
+      "reason": "比较同一范围的航片与地形底图时，先用比例、单位、方向和固定点建立对照。"
     }
   ],
   "questions": [

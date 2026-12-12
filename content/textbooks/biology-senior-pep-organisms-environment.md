@@ -1,6 +1,6 @@
 # 人教版《生物与环境》逐页选练
 
-选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 81 个知识点都有本册基础题与迁移题，合计 89 组、177 道不同的题，分布在 61 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
+选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 84 个知识点都有本册基础题与迁移题，合计 92 组、183 道不同的题，分布在 64 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 34 页分辨动物借活动时段调温与通过排泄节水的两条途径。第 107 页把矿区幼苗成活记录与下游水质监测分别用于判断复绿和隔离效果。
 
@@ -40,6 +40,7 @@
 | [第 27 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=36) | 用资源、时段和生境证据描述物种生态位 | 按空间、资源和活动时段描述生态位。 |
 | [第 27 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=36) | 用同季跨年的记录区分群落季节变化与演替 | 候鸟在某季反复出现可作为季节变化的证据。要判断群落持续替代，需用相同季节、跨多个年份的记录。 |
 | [第 28 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=37) | 区分水层重合和食物重合两类生态位证据 | 同一水层与同一种食物是两项观察。比较鱼类食物清单后，还应查共同食物的供应和利用情况，才能讨论竞争程度。 |
+| [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/38.jpg) | 同一总物种数下比较乔木、灌木和草本的记录 | 原页弃耕农田观察表列出不同年份的乔木、灌木、草本物种数以及总数。第4年与第15年的总数相同，灌木和草本两栏有变化。 |
 | [第 30 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=39) | 以相同采样量和识别尺度比较土壤动物丰富度 | 核对调查土壤动物的取样量和分类口径。 |
 | [第 33 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=42) | 按水的收支解释荒漠植物的不同适应 | 从荒漠群落的植物性状解释水分获取与保存。 |
 | [第 33 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=42) | 从当地参照群落判断草地恢复目标 | 三江源讨论以退化草原为例。题给参照地可按当地水热、历史植被与草本覆盖比较，一张退化后的照片不足以确定恢复目标。 |
@@ -52,6 +53,7 @@
 | [第 36 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=45) | 分清森林观察记录的是花粉传递还是果实散布 | 两份森林资料分别涉及花、鲜艳果实和翅果。花粉到达花部与果实离开母株是不同阶段，果实外观只能提示可能的散布方式。 |
 | [第 37 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=46) | 在湿地范围内登记水陆生物与环境条件 | 图 2-10 和正文中的湿地跨越水陆交界。按调查边界整理区内各类生物，将水深另列为环境条件。 |
 | [第 37 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=46) | 农田管理变化与优势植物的长期记录 | 拓展应用讨论人工管理对农田的影响。题给多年资料可检验优势植物如何变化，单年出现树苗不足以确定远期群落。 |
+| [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/47.jpg) | 按不同年份间隔比较演替记录中的年均物种数变化 | 喀拉喀托火山岛例子用1909、1919、1934年三次记录展示动物种数变化，两段时间间隔分别为10和15年。 |
 | [第 41 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=50) | 用土壤、种源和扰动遗留物辨认演替起点 | 第 2 章第 3 节 · 根据干扰后保留的条件辨认演替起点 |
 | [第 41 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=50) | 用长期记录和同条件地块复核群落替代顺序 | 用演替阶段对照题给长期记录和同条件地块。 |
 | [第 42 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=51) | 用干扰和人类行动解释演替路径及终点可变 | 比较人类活动前后的演替方向与速度。 |
@@ -94,6 +96,7 @@
 | [第 86 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=95) | 用流量乘浓度解释水污染负荷与稀释 | 由水污染的背景转入题给浓度与流量，核算负荷。 |
 | [第 86 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=95) | 用覆盖度和径流数据区分土地退化机制 | 对照土地退化现象与题给植被和径流数据。 |
 | [第 87 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=96) | 用基线、可比参照和复测检验校园环保行动 | 以校园环保行动为例检查行动前后和参照地记录。 |
+| [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/100.jpg) | 分别核对红树林滩涂利用和鸟类巢址的记录 | 该页的红树林资料分别描述潮间带生物的栖息和繁衍、水鸟营巢，以及林带对海岸的防护作用。 |
 | [第 92 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=101) | 用直接利用、生态服务和潜在价值解释保护目标 | 第 4 章第 2 节 · 按保护目标选择能反映生态服务的指标 |
 | [第 94 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=103) | 按遗传代表性和生境风险评价迁地与野外恢复案例 | 结合就地和易地保护，检验种群代表性及恢复地风险。 |
 | [第 94 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=103) | 用保护区边界与种群迁移证据评价生境连通 | 以就地保护为背景核对迁移记录及斑块边界。 |

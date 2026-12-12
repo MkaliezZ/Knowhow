@@ -4881,7 +4881,7 @@ mod tests {
             }
         }
         assert_eq!(scopes.len(), 106);
-        assert_eq!(printed_aliases.len(), 28);
+        assert_eq!(printed_aliases.len(), 30);
         assert_eq!(
             printed_practice,
             BTreeSet::from([("english.author-purpose-evidence", "27")])

@@ -1,6 +1,6 @@
 # 人教版小学数学五年级上册逐页选练
 
-在数学中选择「人教版（2022课标）」和「五年级上册」。57 个已登记知识点各配一组基础题和迁移题，分布在 46 个印刷页。点击表中的页码可以打开国家平台的教材原页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc)
+在数学中选择「人教版（2022课标）」和「五年级上册」。61 个已登记知识点各配一组基础题和迁移题，分布在 50 个印刷页。点击表中的页码可以打开国家平台的教材原页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc)
 
 从第 19 页的车费规则练习分段计费，在第 76 页用边长解释公顷，第 91 页用内部和边界格点检验面积。第 95–97 页的「有趣的密铺」把剪移、拼接和检验连在一起。书后「数学广角」把直路两端的栽法与绕池一圈的栽法放在相邻两页，可对比段数相同而标记数不同的原因。 [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/5.jpg) · [直路植树](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/121.jpg) · [环形植树](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/122.jpg)
 
@@ -110,3 +110,12 @@
 | --- | --- | --- |
 | [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/121.jpg) | 根据是否包含两端区分标记数和间隔数 | 比较两端都栽与两端都不栽的直线路段，用间隔数检验树的棵数。 |
 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/122.jpg) | 沿闭合路线按等间距布点时只数一次起点 | 把环形路线沿一个标记展开，重合复原时扣掉重复的首尾点。 |
+
+## 在购物、拼桌和降水资料中检验列式条件
+
+| 教材印刷页 | 选练入口 | 原页依据 |
+| --- | --- | --- |
+| [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/27.jpg) | 比较地面面积与整砖总面积，再核对能否整排 | 练习四第6题给房间的长、宽与一块正方形地砖的边长，要求按忽略损耗的条件判断给定数量能否覆盖。 |
+| [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/43.jpg) | 从报价表看清基准币种和一次换算的数量 | 练习中第8题的报价表按1美元、1欧元与100日元分别列项，活动要求双向转换并按题意保留小数。 |
+| [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/75.jpg) | 从拼桌的每次增量列式，再检查座位要求能否达到 | 练习第6题以1、2、3张桌子的座位数作相邻记录，要求写下一般关系，并由给定人数倒推出桌数。 |
+| [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/117.jpg) | 把全年降水量换成月均值并读清统计范围 | 练习第二十一第3题给某地年平均降水量，要求求出每月平均量，并保留一位小数。 |

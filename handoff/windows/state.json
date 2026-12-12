@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_english_history_physics_and_geography_evidence",
+  "latest_verified_batch": "extend_verified_math_biology_and_language_or_map_sources",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -75207,8 +75207,371 @@
       "isolated_topics": 0
     }
   },
+  "extend_verified_math_biology_and_language_or_map_sources": {
+    "baseline_commit": "128cb4df392c9d6d4826cacf74e07ba7732f687a",
+    "previous": {
+      "topics": 24599,
+      "diagnostic_questions": 133542,
+      "links": 34877,
+      "cross_subject_links": 5552
+    },
+    "current": {
+      "topics": 24605,
+      "diagnostic_questions": 133560,
+      "links": 34893,
+      "cross_subject_links": 5560
+    },
+    "activities": 15,
+    "scope": "数学、生物、地理、英语增补原页选练。",
+    "priority_nine": {
+      "topics": 8569,
+      "paired": 8569,
+      "diagnostic_questions": 99334
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 8,
+    "strict_book_gaps_before": 1725,
+    "strict_book_gaps_after": 1717,
+    "closures_by_subject": {
+      "英语": 4,
+      "地理": 4
+    },
+    "volume_coverage": {
+      "priority_nine": 209,
+      "other_eight": 1508
+    },
+    "sources": {
+      "math": {
+        "proof": {
+          "freeze": "688293356d740b745e651bc0d7c4d4049c5a7772fb0c0f7b5e8f1aeeb0dda632",
+          "append": "831462b1be72b631714755f0670e969e3d9f97763de6f8f16b472db0804de07d",
+          "verified": "3beadde8c145f30d8bd4fd952fa7805b3c11bfa91819b111970a2f878acf3117",
+          "activities": 4,
+          "new_questions": 8,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/27.jpg",
+            "printed_page": 22,
+            "file_page": 27,
+            "sha256": "1a8bf104e49a364d948b16310dd6a4d2dfd609f03ec638f191737b13040d8246"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/43.jpg",
+            "printed_page": 38,
+            "file_page": 43,
+            "sha256": "157f4b20515fa8db2d49d8cd42e3a930b64bca3a7cc0b449c8af6d77c374874f"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/75.jpg",
+            "printed_page": 70,
+            "file_page": 75,
+            "sha256": "a3f8581946a05973d9abdbf3c57b6329273433d7dcf529a4bf0756df435bddae"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/117.jpg",
+            "printed_page": 112,
+            "file_page": 117,
+            "sha256": "7478318f5aad85a39adf2daf5f6a3d5bf4c253ef15daaf82d535272494de0a9a"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "人教版（2022课标）",
+            "volume": "五年级上册",
+            "registered_topics": 61,
+            "observation_only": 0,
+            "with_page_reference": 61,
+            "with_page_anchored_practice": 61,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 6,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "afb7ed8ae2972abd47ad110567e86bd8965872857e07da892604608c7a36d8cb",
+          "append": "d3e9d293cf7789c9da8b3e3a6017f1ec4cd8de1fa9781ad7f1337e996b293c11",
+          "verified": "2c3d2c6ff436b21cea0e65249008ac88a9110e61559c75ca4a723f3476c4aa08",
+          "activities": 3,
+          "new_questions": 6,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/38.jpg",
+            "printed_page": 29,
+            "file_page": 38,
+            "sha256": "4c959bfcb85cf03312faa8637e317b95ea632432e31058ad46bf1a860fa59011"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/47.jpg",
+            "printed_page": 38,
+            "file_page": 47,
+            "sha256": "646f333cea93728ba09062e3a2b32328cd714b2f345be4837d3a8d6fe132f2e9"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/100.jpg",
+            "printed_page": 91,
+            "file_page": 100,
+            "sha256": "1b60e2500935933da32ae51f7803b994f6a6cf06e9c542304426f3fd194a380d"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "人教版",
+            "volume": "选择性必修2 生物与环境",
+            "registered_topics": 84,
+            "observation_only": 0,
+            "with_page_reference": 84,
+            "with_page_anchored_practice": 84,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 6,
+        "cross_subject_links": 3
+      },
+      "geography": {
+        "proof": {
+          "freeze": "39b4e94244649e83ba349d657dd207d9e42d3996e6bff34d34b78a61bc1d578c",
+          "append": "933a2d8bd93cca75a7ee7b4ffc31fc425534394c470d4d7367a76aefcef50865",
+          "verified": "5d782d534be3a5d4936337b31e38ab25d0752ca3adef1e25ad0c3304c486ddba",
+          "activities": 4,
+          "new_questions": 0,
+          "reused_questions": 8,
+          "closed_existing_book_gaps": 4
+        },
+        "printed_originals": [
+          {
+            "url": "https://www.mrcmekong.org/wp-content/uploads/2024/08/MRC-1995-Agreement-n-procedures.pdf#page=17",
+            "printed_page": 7,
+            "file_page": 17,
+            "sha256": "52114b3561aa7d6ef8242b6748e0f80f046813ed0e36696d2354dbfdffeeec86"
+          },
+          {
+            "url": "https://mirror.math.princeton.edu/pub/RFCs/rfc7946.txt.pdf#page=7",
+            "printed_page": 7,
+            "file_page": 7,
+            "sha256": "05493e2b538ec84a31ab28c331dbebdc976c07a4a7b942a3f9f7e1b853bf8a59"
+          },
+          {
+            "url": "https://agua.org.mx/wp-content/uploads/2025/09/State-of-Global-Water-Resources-report-2024.pdf#page=22",
+            "printed_page": 8,
+            "file_page": 22,
+            "sha256": "8e241da917b4473db89bb042be0a6c44353774efba24228f8a5e8086dd3c065f"
+          }
+        ],
+        "unprinted_file_pages": [
+          {
+            "url": "https://cdn.serc.carleton.edu/files/teachearth/activities/student_figures_aerial_photo_mapping_exercise.pdf#page=3",
+            "file_page": 3,
+            "sha256": "390fcc87bcd1794811ef9aac5ce9c403800fe971e8518d1e3bd86dcf99566d9e"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "Carleton College 科学教育资源中心（选修拓展大学实习课活动原文）",
+            "volume": "Surficial Geologic Mapping and Interpretation from Aerial Photography and Stratigraphic Unit Descriptions",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "世界气象组织（专题原始资料）",
+            "volume": "全球水资源报告发布资料",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "互联网工程任务组（专题原始资料）",
+            "volume": "RFC 7946 · GeoJSON",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "湄公河委员会（选修配套协定原件）",
+            "volume": "1995 Agreement on the Cooperation for the Sustainable Development of the Mekong River Basin",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 2
+      },
+      "english": {
+        "proof": {
+          "freeze": "ea54b5eda915cf44eb6da19aca8fface6beb6879160ac70b7ede2f925b77414d",
+          "append": "9063753d7b3315b0cc7ce61b64ab53cdab69d342a053d141e045cdefb64de918",
+          "verified": "af7407ddafcce6b90cb2800ce04779c381951b1a9e367d74e07c62a084401805",
+          "activities": 4,
+          "new_questions": 4,
+          "reused_questions": 4,
+          "closed_existing_book_gaps": 4
+        },
+        "printed_originals": [
+          {
+            "url": "https://q5.itc.cn/q_70/images01/20261020/c053a49b1d384c28b51f3267a87aeb14.jpeg",
+            "printed_page": 83,
+            "file_page": 1,
+            "sha256": "54b3f865466a5aa8b48f6cdbabe23c7a9e66a505a5b9c715d211fbc552f64b26"
+          },
+          {
+            "url": "https://q1.itc.cn/q_70/images01/20261020/225c3de53c304ce18a5f266af0f173e2.jpeg",
+            "printed_page": 87,
+            "file_page": 1,
+            "sha256": "1de693dc449039f227e20c4b6cf700df74bfef59dc090cbaec785435e24bbf03"
+          },
+          {
+            "url": "https://elearning.reb.rw/pluginfile.php/86877/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S6-SB.pdf#page=156",
+            "printed_page": 148,
+            "file_page": 156,
+            "sha256": "66c2135a92fed3078d1cd4290e7eb944adaaca531e8e92c0a0dfdc7a750f9184"
+          },
+          {
+            "url": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=12",
+            "printed_page": 9,
+            "file_page": 12,
+            "sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "实用类",
+            "registered_topics": 9,
+            "observation_only": 0,
+            "with_page_reference": 9,
+            "with_page_anchored_practice": 9,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版初中英语（九下公开样本）",
+            "volume": "九年级下册",
+            "registered_topics": 31,
+            "observation_only": 0,
+            "with_page_reference": 31,
+            "with_page_anchored_practice": 31,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "英语",
+            "edition": "卢旺达基础教育委员会英语文学（境外补充）",
+            "volume": "Literature in English, Student Book, Senior Six",
+            "registered_topics": 5,
+            "observation_only": 0,
+            "with_page_reference": 5,
+            "with_page_anchored_practice": 5,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 2
+      }
+    },
+    "new_topics": 6,
+    "new_questions": 18,
+    "new_links": 16,
+    "cross_subject_links": 8,
+    "reused_questions": 12,
+    "question_types": {
+      "choice": 30
+    },
+    "retained_source_scope": "按已核实的印刷页和可回查的材料编制题组。",
+    "verification": {
+      "release_sha256": "22e71df19f325f65024d10bdddf07c4978e95367223389e41b7bf49eb271c7d9",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 294,
+        "interrupted": 15,
+        "edges": 16,
+        "activities": 15,
+        "correct_grades": 60,
+        "incorrect_grades_with_feedback": 30,
+        "completed_corrected_retries": 15,
+        "resumed_after_restart": 15,
+        "browser_graded": 30,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 15,
+        "browser_history_resumed": 15,
+        "separate_platform_and_direct_url": 15,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 22,
+        "grades": 44,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "432b53966cfb8cab0cae16a22115cff61c03e44fc6db71d9f9558f713f163760"
+      },
+      "sqlite_completed": 88,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r134-qa-run-20261212-111537-934119\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 16,
+      "cross_subject_browser_checks": 8,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 2,
+        "first_attempt_failure": "unprinted PDF visible location label",
+        "first_attempt_release_sha256": "55f6dc785863f13a07001772fda4c21bba73dc121596886eedd450af2c7229cc",
+        "first_attempt_cleanup": "2026-12-12T11:05:34.532048-08:00"
+      },
+      "catalog_regression_fixture": {
+        "file": "src/catalog.rs",
+        "production_code_preserved": true
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,563 个知识点，8,563 个已有同页基础和迁移题。按版本和册次计，九科仍有 217 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,569 个知识点，8,569 个已有同页基础和迁移题。按版本和册次计，九科仍有 209 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

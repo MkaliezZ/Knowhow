@@ -104574,6 +104574,21 @@
             "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim.r133-ad-base",
             "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim.r133-ad-transfer"
           ]
+        },
+        {
+          "name": "卢旺达基础教育委员会英语文学（境外补充）",
+          "volume": "Literature in English, Student Book, Senior Six",
+          "band": "高中",
+          "unit": "Unit 7 · Drama",
+          "chapter": "Unit 7 · Radio and Television Dramas · 短片声画证据与字幕断言",
+          "location": "印刷第148页。同一本卢旺达教育委员会 S6 文学课本印刷第140页与144页辨认声音如何塑造人物、情绪和听者推断。第147–149页明示视频分析任务，要求区分影像效果、情节和主要信息，并说明影像可经处理。商业广告、同景裁切及字幕说法由原创课堂迁移材料提供。",
+          "reference": "https://elearning.reb.rw/pluginfile.php/86877/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S6-SB.pdf#page=156",
+          "reader": "https://elearning.reb.rw/pluginfile.php/86877/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S6-SB.pdf",
+          "diagnostic_questions": [
+            "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim.r134-reb-multimodal-base",
+            "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim.r134-reb-multimodal-transfer"
+          ],
+          "grade": 12
         }
       ]
     },
@@ -107874,6 +107889,24 @@
           "diagnostic_questions": [
             "english.workplace-change-log-trace-version-owner-and-acknowledgment.q1",
             "english.workplace-change-log-trace-version-owner-and-acknowledgment.dbe-p94-limit-adoption-to-its-item"
+          ]
+        },
+        {
+          "name": "Knowhow 高中英语校本选修",
+          "volume": "实用类",
+          "band": "高中",
+          "unit": "职场英语",
+          "chapter": "校本实用类 · 职场英语 · 核对批准版本、生效日和签收记录",
+          "location": "印刷第9页。2025 修订高中英语课标印刷第9页列校本实用类职场英语，印刷第24页提供正式应用语篇的能力参照。诺森比亚大学官方控制表区分作者、批准者、版本和日期；公开文件控制流程的签收步骤把收件确认和在用批准版本分开。题中场景、名字和数值均为原创。",
+          "reference": "https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=12",
+          "reader": "https://dfl.aku.edu.cn/info/1565/10089.htm",
+          "diagnostic_questions": [
+            "english.workplace-change-log-trace-version-owner-and-acknowledgment.r134-workplace-record-base",
+            "english.workplace-change-log-trace-version-owner-and-acknowledgment.r134-workplace-record-transfer"
+          ],
+          "grade_range": [
+            10,
+            12
           ]
         }
       ]
@@ -346840,6 +346873,74 @@
       "feedback": "运营记录与通讯稿来自不同来源，且时间和班次都对得上。另一地点的旧照片不支持这一班次。",
       "textbook_only": true,
       "transfer": true
+    },
+    {
+      "id": "english.workplace-change-log-trace-version-owner-and-acknowledgment.r134-workplace-record-base",
+      "topic": "english.workplace-change-log-trace-version-owner-and-acknowledgment",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "一条仓库说明显示 V2.1 已由负责人批准，4 月 8 日生效。V2.2 上传较晚，状态仍是 Draft。今天是 4 月 9 日，应告诉同事按哪个版本工作？",
+      "options": [
+        "Use V2.2 because it is the newest upload.",
+        "Use V2.1. V2.2 is still a draft.",
+        "Use both versions as full replacement instructions.",
+        "Wait for a receipt before checking who approved either version."
+      ],
+      "correct": 1,
+      "hint": "先查有权限的批准和生效时间，再比较文件上传时间。",
+      "feedback": "4 月 9 日 V2.1 已生效。V2.2 较新，但没有批准记录。"
+    },
+    {
+      "id": "english.workplace-change-log-trace-version-owner-and-acknowledgment.r134-workplace-record-transfer",
+      "topic": "english.workplace-change-log-trace-version-owner-and-acknowledgment",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "4 月 9 日，负责人只批准 V2.2 更换讲座地点，4 月 10 日生效，旧开场时间不变。前台只回复已收到 V2.1。现在是 4 月 11 日，怎样写英语交接？",
+      "options": [
+        "V2.2 changes the venue only. The opening time is unchanged. Please ask the front desk to confirm receipt of V2.2.",
+        "V2.2 changes both the venue and the opening time. The front desk has received it.",
+        "The front desk approved V2.2 by acknowledging V2.1.",
+        "Keep the old venue because receipt of V2.2 still needs checking."
+      ],
+      "correct": 0,
+      "hint": "把负责人批准的变更、目前采用的版本和前台的签收状态分别核对。",
+      "feedback": "地点已按批准范围生效，时间不变。收到前版的记录不能证明前台收到 V2.2。"
+    },
+    {
+      "id": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim.r134-reb-multimodal-base",
+      "topic": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "电影片段给很普通的空走廊配了紧张音乐。仅看这一段，哪项说明保留了音乐和画面的证据边界？",
+      "options": [
+        "The music proves that a dangerous event happened there.",
+        "The shot shows an empty corridor, while the music can make it feel tense.",
+        "The picture identifies the notes in the soundtrack.",
+        "The director’s soundtrack proves what was outside the picture."
+      ],
+      "correct": 1,
+      "hint": "区分画面确实出现的对象和配乐引出的感受。",
+      "feedback": "镜头让人看见空走廊。紧张感由声音加强，镜头和配乐无法确认危险事件。"
+    },
+    {
+      "id": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim.r134-reb-multimodal-transfer",
+      "topic": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "一条英语展览短片裁到队伍最密的一段，配欢快音乐，字幕写 “Every time slot was full.” 镜头只有周一 10 点的一小段。哪种修改适合用于发布事实？",
+      "options": [
+        "Keep the broad claim because the music is cheerful.",
+        "Use a closer crop and write “Always full”.",
+        "Label the time shown, and check booking records before making a claim about all the other slots.",
+        "Remove the filming date so viewers can decide how often it was full."
+      ],
+      "correct": 2,
+      "hint": "问每一部分素材能证明哪段范围，再核对字幕覆盖的范围。",
+      "feedback": "镜头只表现一个时段的一部分。各时段是否满额需要逐一核对记录。"
     }
   ]
 }

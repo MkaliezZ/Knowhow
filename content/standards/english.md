@@ -1315,3 +1315,14 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 | 实用类 · 旅游英语 | [印刷第 9 页](https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=12) | 确认无障碍参观条件和预约范围 |
 
 旅游英语采用 Heritage Malta 无障碍说明作补充，新闻阅读采用半岛媒体学院调查新闻手册作补充。
+
+## 职场文件、声画证据与九下附录
+
+| 册次 | 原页 | 学习内容 |
+| --- | --- | --- |
+| 实用类 | [印刷第 9 页](https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=12) | 用英语工作记录核对最新版本、批准范围和收到确认 |
+| Literature in English, Student Book, Senior Six | [印刷第 148 页](https://elearning.reb.rw/pluginfile.php/86877/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S6-SB.pdf#page=156) | 分析英语短片剪辑、音乐和图注怎样合成暗示 |
+| 九年级下册 | [印刷第 83 页](https://q5.itc.cn/q_70/images01/20261020/c053a49b1d384c28b51f3267a87aeb14.jpeg) | 用英文冠词区分初次提到与已明确的事物 |
+| 九年级下册 | [印刷第 87 页](https://q1.itc.cn/q_70/images01/20261020/225c3de53c304ce18a5f266af0f173e2.jpeg) | 根据语法和资料栏位还原英文简写 |
+
+九下附录两条以人教社 2024 年审定版公开实物书影核对既有转录；学习入口继续使用同一基础题与迁移题。

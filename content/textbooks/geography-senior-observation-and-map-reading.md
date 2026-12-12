@@ -63,3 +63,14 @@
 ## 原页与观测材料对读
 
 - NASA 南半球臭氧洞面积原图固定9月7日至10月13日，以平方千米表示面积。随图原数据给出2019和2020的季节平均值，并标明缺测符号。 [观测原图第1页](https://ozonewatch.gsfc.nasa.gov/meteorology/figures/ozone/to3area_0907-1013_toms%2Bomi%2Bomps.pdf#page=1)
+
+## 坐标、航片与流域资料
+
+在高三按下表中的资料册次选练。纸面只印图号的 SERC 图册使用文件页定位。
+
+| 资料 | 学习页活动 | 读页内容 | 原件 |
+| --- | --- | --- | --- |
+| IETF · RFC 7946《GeoJSON》 | 3.1.1 Position · 印刷第7页 · 先核轴序，再确认参考系和量纲 | 第 7 页交代位置数组的轴序，第 12 页给出经纬度单位和参考系。题目用示例坐标检查图层错位。 | [印刷第 7 页／PDF 第 7 页](https://mirror.math.princeton.edu/pub/RFCs/rfc7946.txt.pdf#page=7) |
+| 湄公河委员会 ·《1995 年湄公河协定》 | 1995年协定第5—8条 · 印刷第7页 · 按枯雨季和用水类型选择协调规则 | 干流枯雨季、流域内用水与跨流域调水的适用条件不同，结合相邻页核对各类协调程序。 | [印刷第 7 页／PDF 第 17 页](https://www.mrcmekong.org/wp-content/uploads/2024/08/MRC-1995-Agreement-n-procedures.pdf#page=17) |
+| WMO ·《2024 年全球水资源状况》 | River discharge · 印刷第8页 · 按本地历史基线比较河流异常 | 用同一基准期分别判断不同河流的偏丰与偏枯，再查该页列出的区域差异。 | [印刷第 8 页／PDF 第 22 页](https://agua.org.mx/wp-content/uploads/2025/09/State-of-Global-Water-Resources-report-2024.pdf#page=22) |
+| Carleton SERC · 航片地质制图学生图册 | Surficial Geologic Mapping and Interpretation · 文件第3页 · 图3 · 用图 1 和图 3 核对同图区的航片与地形底图 | 图 3 的地形底图与图 1 的航片覆盖同一区域。两题用模拟对照检查位置对应以及植被遮蔽造成的限制。 | [PDF 文件第 3 页图 3](https://cdn.serc.carleton.edu/files/teachearth/activities/student_figures_aerial_photo_mapping_exercise.pdf#page=3) |

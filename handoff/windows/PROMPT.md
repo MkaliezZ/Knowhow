@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 8,563 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 217 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 8,569 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 209 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+数学、生物、地理、英语增加 15 个选练入口。数学从人教五上原页核对铺设的面积与尺寸、报价换算、拼桌规律和月平均量。生物从课内原始图表中比较植物类群统计、观察间隔和湿地的观察证据。地理从可回查的印刷资料练习读地图、比较观测范围和解释跨区域材料。英语按已经核验的课标与原书资料补齐具体教材和校本选练入口。新增 6 个知识点、18 道诊断题和 16 条图谱关系，其中 8 条跨学科。复用 12 道已有题。补齐已登记的 8 处册次题组缺口。 [数学原页选练](../../content/textbooks/math-primary-pep-five-upper.md) · [生物原页选练](../../content/textbooks/biology-senior-pep-organisms-environment.md) · [地理原页选练](../../content/textbooks/geography-senior-observation-and-map-reading.md) · [英语原页选练](../../content/standards/english.md)
 
 英语、历史、物理、地理增加 17 个选练入口。英语从现行高中课标和原始语料出发，练习辨读语篇目的、媒介信息和实际出行资料。历史从教材印刷页出发，练习定位史料所支持的判断和记录边界。物理用原页图示和课堂情境练习声音记录、物态变化和屏幕颜色。地理从同册原页核对滨海水文、城市雨水过程、保护区影响和环境指标。新增 10 个知识点、34 道诊断题和 25 条图谱关系，其中 14 条跨学科。复用 0 道已有题。补齐已登记的 6 处册次题组缺口。 [英语原页选练](../../content/standards/english.md) · [历史原页选练](../../content/textbooks/history-senior-outline-lower.md) · [物理原页选练](../../content/textbooks/physics-junior-pep-eight-upper.md) · [地理原页选练](../../content/textbooks/geography-senior-hunan-resource-security.md)
 
