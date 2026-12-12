@@ -23,3 +23,7 @@ White 等论文的首页并列机制示意图与断裂测试结果，选练比�
 振荡论文的图2展示 pH 随时间变化的曲线。先从横坐标比较相邻峰的间隔，再从纵坐标分别报告起伏大小。[论文第4页，图2](https://www.nature.com/articles/s41598-021-90301-8.pdf#page=4)
 
 Wiley 手册第147页给出几何相似模型的面积和体积各自随长度变化的规律。选练用面积、体积的倍率推导两者比值的变化。[手册印刷第147页](https://www.uv.mx/personal/izcamacho/files/2012/02/Pharmaceutical-Manufacturing-Handbook-Production-and-Processes-Wiley-2008.pdf#page=163)
+
+## 用可比的基准读取催化性能
+
+ChemCatChem 综述第8页分别说明活性、选择性和稳定性。选练按相同的质量和时间口径计算初始速率，并判断还需要哪些数据来比较长期性能。 [论文第8页第2.5.3节](https://tore.tuhh.de/dspace-cris-server/api/core/bitstreams/7af8a39b-eaa5-4ad1-92c1-1ff98b5421a6/content#page=8)

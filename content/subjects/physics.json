@@ -33756,6 +33756,21 @@
             "physics.compare-ai-hardware-for-a-fixed-task-using-latency-energy-and-memory-traffic.elective-2-4-5-basic",
             "physics.compare-ai-hardware-for-a-fixed-task-using-latency-energy-and-memory-traffic.q3"
           ]
+        },
+        {
+          "name": "沪科教版普通高中信息技术（跨学科）",
+          "volume": "选择性必修4 人工智能初步",
+          "band": "高中",
+          "grade": 11,
+          "unit": "项目二 探秘智能车",
+          "chapter": "第一单元 走进人工智能的世界 · 第 16 页 · 辨认适合并行的任务，比较单次响应时间",
+          "location": "印刷第 16 页（文件第 23 页） · 辨认适合并行的任务，比较单次响应时间。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/752f8cd6-ca7e-402a-8f86-8c2186914b37.t/zh-CN/1772437674397/transcode/image/23.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=752f8cd6-ca7e-402a-8f86-8c2186914b37&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "physics.compare-ai-hardware-for-a-fixed-task-using-latency-energy-and-memory-traffic.r125-shanghai-ai-p16-parallel-workload",
+            "physics.compare-ai-hardware-for-a-fixed-task-using-latency-energy-and-memory-traffic.q4"
+          ]
         }
       ]
     },
@@ -47503,6 +47518,18 @@
       "unlocks": "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface",
       "strength": "helpful",
       "reason": "先沿传感、传输、显示三段追踪读数，再区分接口传输与程序运算，并用各段耗时判断应先比较哪一段。"
+    },
+    {
+      "prerequisite": "physics.evaluate-an-information-network-claim-by-separating-throughput-latency-and-coverage",
+      "unlocks": "physics.compare-ai-hardware-for-a-fixed-task-using-latency-energy-and-memory-traffic",
+      "strength": "helpful",
+      "reason": "沿用信息网络中分别读单次延时和单位时间处理量的方法，按人工智能任务的响应要求选择比较指标。"
+    },
+    {
+      "prerequisite": "math.combine-unit-task-rates-by-shared-time",
+      "unlocks": "physics.compare-ai-hardware-for-a-fixed-task-using-latency-energy-and-memory-traffic",
+      "strength": "helpful",
+      "reason": "先用共同时段合并并行完成的工作量，再分开比较每秒处理张数和每张图片的等待时间。"
     }
   ],
   "questions": [
@@ -96758,6 +96785,22 @@
       "hint": "先看 4 ℃以下水的密度趋势，再固定公式中的质量。",
       "feedback": "接近结冰但仍为液体时，水从 4 ℃继续冷却，密度下降。质量保持不变，体积必须相应增大。",
       "textbook_only": true
+    },
+    {
+      "id": "physics.compare-ai-hardware-for-a-fixed-task-using-latency-energy-and-memory-traffic.r125-shanghai-ai-p16-parallel-workload",
+      "topic": "physics.compare-ai-hardware-for-a-fixed-task-using-latency-energy-and-memory-traffic",
+      "prompt": "沪科教版《人工智能初步》第16页用哪项任务特征解释多核 GPU 在书中所举的训练任务上有优势？",
+      "type": "choice",
+      "options": [
+        "其中有大量可同时进行的矩阵运算",
+        "其中每个步骤都必须等上一步完全结束",
+        "全部训练数据可以用一条计算结果代替"
+      ],
+      "correct": 0,
+      "transfer": false,
+      "textbook_only": true,
+      "hint": "看正文把哪一种计算任务和 GPU 的多核结构联系在一起。",
+      "feedback": "书中的训练示例包含大量可并行处理的矩阵运算，因此能利用 GPU 的多核结构。"
     }
   ]
 }

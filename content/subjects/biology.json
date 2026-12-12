@@ -28355,6 +28355,21 @@
             "biology.elective-distinguish-spot-noise-from-personal-exposure.elective-11-basic",
             "biology.elective-distinguish-spot-noise-from-personal-exposure.page-reading-transfer"
           ]
+        },
+        {
+          "name": "美国国家职业安全与健康研究所（高中选修专题资料）",
+          "volume": "工作场所噪声暴露",
+          "grade": 12,
+          "unit": "职业病与防控",
+          "chapter": "职业性听力损失预防指南 · 第15页 · 定点读数与个人整班暴露",
+          "location": "印刷第 15 页（PDF 第 29 页）。原页两图分别示范在工作区测量声级，以及佩戴个人剂量计，在耳旁记录正常班次内不同时段的声音。",
+          "reference": "https://www.cdc.gov/niosh/docs/96-110/pdfs/96-110.pdf#page=29",
+          "band": "高中",
+          "reader": "https://www.cdc.gov/niosh/noise/prevent/understand.html",
+          "diagnostic_questions": [
+            "biology.elective-distinguish-spot-noise-from-personal-exposure.elective-11-basic",
+            "biology.elective-distinguish-spot-noise-from-personal-exposure.elective-11-transfer"
+          ]
         }
       ]
     },
@@ -38126,6 +38141,12 @@
       "prerequisite": "geography.crossborder-waste-transfer-risk-traceability-and-destination",
       "unlocks": "biology.elective-trace-food-lots-through-mixing-and-splitting",
       "reason": "先核对货物流向中的签收地点和实际接收记录，再用产品批号把每处分装品与它所用的原料批次逐一对应。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.compare-sound-level-readings-with-the-same-distance-settings-and-background",
+      "unlocks": "biology.elective-distinguish-spot-noise-from-personal-exposure",
+      "reason": "先控制距离与背景才能把两个点的声级放在同一口径下比较，再判断定点声级能否代表工作人员全班接触的声音。",
       "strength": "helpful"
     }
   ],

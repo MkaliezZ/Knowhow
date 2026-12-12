@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科登记 8,529 个知识点，其中 8,528 个可从同一原页完成基础题和迁移题。余下 1 个在高中生物。按版本和册次核对，九科还有 326 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科登记 8,529 个知识点，其中 8,528 个可从同一原页完成基础题和迁移题。余下 1 个在高中生物。按版本和册次核对，九科还有 303 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、物理、化学、生物增加 23 个选练入口。英语按现行教材原页加入语言结构、资料解读和课堂表达练习。数学从原始资料提取数据和条件，再检验结论。物理从学生用书原页核对现象和证据。化学依据原始资料读图表并核对推断。生物依据职业安全原件，区分工作区域的声级读数和个人全班次的噪声记录。新增 0 个知识点、19 道诊断题和 13 条图谱关系，其中 6 条跨学科。复用 27 道已有题。补齐已登记的 23 处册次题组缺口。 [英语教材原页补充](../../content/standards/english.md) · [数学原始资料选练](../../content/textbooks/math-senior-historical-and-extension.md) · [物理原始资料选练](../../content/textbooks/information-technology-senior.md) · [化学原始资料选练](../../content/textbooks/chemistry-senior-structural-and-evidence-practice.md) · [生物噪声测量选练](../../content/standards/biology.md)
 
 英语、化学、地理、生物增加 19 个选练入口。英语使用现行学生用书原页，练习数字与词形、句式、建议和申请信、网络隐私及报道证据。化学从论文图例核对周期与起伏，从 Wiley 手册核对相似容器的面积和体积关系。地理按开放教材的运作管理原页，练习容量与预算约束。生物依据联合国粮农组织手册，练习用来货、分装和出货记录核对食品批次。新增 0 个知识点、15 道诊断题和 8 条图谱关系，其中 6 条跨学科。复用 23 道已有题。补齐已登记的 19 处册次题组缺口。 [英语课标补充与校本选练](../../content/standards/english.md#义教课标补充与高中校本原页选练) · [化学曲线与几何模型](../../content/textbooks/chemistry-senior-structural-and-evidence-practice.md) · [地理产业运作手册](../../content/textbooks/geography-senior-public-cases.md) · [生物与食品批次追溯](../../content/standards/biology.md)
 

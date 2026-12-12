@@ -111134,6 +111134,21 @@
             "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.modelread-orthogonal-basic",
             "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.modelread-orthogonal-transfer"
           ]
+        },
+        {
+          "name": "加州大学伯克利分校公开教材 · 选修拓展",
+          "volume": "Probability for Data Science · Prob 140",
+          "grade": 12,
+          "band": "高中",
+          "unit": "25.4 Multiple Regression · Ordinary Least Squares",
+          "chapter": "PDF 文件第1页（原件无印刷页码） · Fall 2018 Final Exam Reference Sheet · 正交解释列的回归斜率",
+          "location": "PDF 文件第1页（原件无印刷页码） · 该学期教师公式表同时给出中心化的线性预测式、协方差矩阵与多元最小二乘正规式。两列中心化内积为零时正规矩阵为对角阵；交叉项非零时须同时处理两个系数。",
+          "reader": "https://data140.org/fa18/textbook/chapters/Chapter_25/04_Multiple_Regression#ordinary-least-squares",
+          "reference": "https://data140.org/fa18/assets/final_reference_fa18.pdf#page=1",
+          "diagnostic_questions": [
+            "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.q1",
+            "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.q3"
+          ]
         }
       ]
     },
@@ -112832,6 +112847,21 @@
             "math.elective-use-the-magic-square-in-durers-melencolia-to-test-a-geometric-design.artmath-square-basic",
             "math.elective-use-the-magic-square-in-durers-melencolia-to-test-a-geometric-design.artmath-square-transfer"
           ]
+        },
+        {
+          "name": "克利夫兰艺术博物馆藏品原件 · 选修拓展",
+          "volume": "Albrecht Dürer · Melencolia I（1514）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "藏品 1926.211",
+          "chapter": "PDF 文件第1页（馆方著录第157页，原版画页未印页码） · 藏品1926.211 · 核对四阶幻方的行和与对角线",
+          "location": "PDF 文件第1页（馆方著录第157页，原版画页未印页码） · 馆刊封面重印同一编号的原作，右上墙面为四阶方阵。由1至16的总和求每行等和，并检验行、列以外仍需满足的两条对角线。",
+          "reader": "https://www.clevelandart.org/art/108501",
+          "reference": "https://archive.org/download/sim_bulletin-of-the-cleveland-museum-of-art_1926-07_13_7/sim_bulletin-of-the-cleveland-museum-of-art_1926-07_13_7.pdf#page=1",
+          "diagnostic_questions": [
+            "math.elective-use-the-magic-square-in-durers-melencolia-to-test-a-geometric-design.q1",
+            "math.elective-use-the-magic-square-in-durers-melencolia-to-test-a-geometric-design.q2"
+          ]
         }
       ]
     },
@@ -113302,6 +113332,21 @@
           "diagnostic_questions": [
             "math.elective-estimate-an-economic-time-trend-with-comparable-year-and-price-bases.pep-regression-p120-basic",
             "math.elective-estimate-an-economic-time-trend-with-comparable-year-and-price-bases.q2"
+          ]
+        },
+        {
+          "name": "国家统计局统计公报（人民日报刊载） · 选修拓展",
+          "volume": "中华人民共和国2025年国民经济和社会发展统计公报",
+          "grade": 12,
+          "band": "高中",
+          "unit": "国内生产总值与统计口径注[2]",
+          "chapter": "印刷第5版（PDF 文件第1页） · 图1 · 按坐标轴区分总量趋势和增速",
+          "location": "印刷第5版（PDF 文件第1页） · 国家统计局统计公报图1给出逐年总量柱与增速折线。基础题计算三年总量线性趋势；迁移题核对相同的增速与增长中的总量可以同时出现。",
+          "reader": "https://paper.people.com.cn/rmrb/pc/content/202603/01/content_30142828.html",
+          "reference": "https://paper.people.com.cn/rmrb/pc/attachement/202603/01/a207a843-b3f2-4a29-8f87-c4b6639daee1.pdf#page=1",
+          "diagnostic_questions": [
+            "math.elective-estimate-an-economic-time-trend-with-comparable-year-and-price-bases.q1",
+            "math.elective-estimate-an-economic-time-trend-with-comparable-year-and-price-bases.rmrb-2025-chart1-transfer"
           ]
         }
       ]
@@ -156627,6 +156672,24 @@
       "unlocks": "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold",
       "strength": "helpful",
       "reason": "先把阈值写成明确的判别规则，再比较同一模型概率在两道阈值下的分类结果。"
+    },
+    {
+      "prerequisite": "geography.read-disaster-loss-panels-by-indicator-unit-and-axis-scale",
+      "unlocks": "math.elective-estimate-an-economic-time-trend-with-comparable-year-and-price-bases",
+      "strength": "helpful",
+      "reason": "先按单位和刻度分别读取双轴图，再把总量的趋势斜率与同比增速区分开。"
+    },
+    {
+      "prerequisite": "math.seq-sum-an-inclusive-block-of-arithmetic-terms-with-its-actual-first-last-and-count",
+      "unlocks": "math.elective-use-the-magic-square-in-durers-melencolia-to-test-a-geometric-design",
+      "strength": "helpful",
+      "reason": "先正确计算从1到16所有整数之和，再用四个等行和把总数分配到每一行。"
+    },
+    {
+      "prerequisite": "math.vector-recover-vector-angle-from-normalized-dot-product",
+      "unlocks": "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns",
+      "strength": "helpful",
+      "reason": "先会用非零向量的数量积判别垂直，再把样本的两列中心化数据视为向量，核对正规方程中的交叉项能否消去。"
     }
   ],
   "questions": [
@@ -472839,6 +472902,23 @@
       "correct": 1,
       "hint": "在 11 对差中给每个符号分配正负等可能。列出负号为 0、1、2 的序列数，再计入对称的另一侧。",
       "feedback": "单侧有 1＋11＋55＝67 个等可能序列，双侧有 134 个，分母为 2¹¹＝2048。精确双侧概率约为 0.0654，按 5% 门槛不能拒绝等可能假设。"
+    },
+    {
+      "id": "math.elective-estimate-an-economic-time-trend-with-comparable-year-and-price-bases.rmrb-2025-chart1-transfer",
+      "topic": "math.elective-estimate-an-economic-time-trend-with-comparable-year-and-price-bases",
+      "prompt": "公报图1中，2024、2025年的增长速度折线都标着5.0%，而2025年的国内生产总值柱比2024年高。怎样解释这两处读数？",
+      "type": "choice",
+      "options": [
+        "折线相平，说明两年的国内生产总值相同",
+        "柱读的是以亿元计的总量，折线读的是相对上一年的增长速度；相同的增速可以对应不同的总量",
+        "两年的增速都是5.0%，所以总量增加了5亿元",
+        "总量柱上升，说明按百分比计的增长速度一定也上升"
+      ],
+      "correct": 1,
+      "hint": "先辨认两个纵轴分别使用亿元还是百分比。",
+      "feedback": "柱表示年度总量，折线表示相对上一年的增速。即使两年公布的增速相同，总量仍可继续上升。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

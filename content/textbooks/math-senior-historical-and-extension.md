@@ -214,3 +214,9 @@
 ## 从预测概率到分类阈值
 
 伯克利 Data 100 2023 年暑期课程第 19 讲的课件第 46 页并列给出概率公式和分类规则。先求模型分数为零时的概率，再对同一个预测值调整阈值，判断分类怎样改变。高三选修拓展的原讲义入口继续提供原题组。[第 19 讲课件第 46 页](https://docs.google.com/presentation/d/1T7GB3F9CHZQ8Rq__UPDh-AMFbrBHeKMvuMrXUv6rPYk/export/pdf#page=46)
+
+## 从公报、版画和回归公式读取数学证据
+
+- 国家统计局2025年统计公报的图1刊在2026年3月1日《人民日报》第5版。三年总量可以计算每年的趋势斜率，增速折线则按百分比读取。 [原页](https://paper.people.com.cn/rmrb/pc/attachement/202603/01/a207a843-b3f2-4a29-8f87-c4b6639daee1.pdf#page=1)
+- 克利夫兰艺术博物馆1926年7月馆刊重印了丢勒的《忧郁I》。图像所在的PDF文件第1页未印页码，馆方著录为第157页。用1至16的总和推求四阶幻方的行和，再判断行、列之外还要检查哪两条线。 [原页](https://archive.org/download/sim_bulletin-of-the-cleveland-museum-of-art_1926-07_13_7/sim_bulletin-of-the-cleveland-museum-of-art_1926-07_13_7.pdf#page=1)
+- 伯克利2018年秋季 Prob 140 期末公式表给出中心化线性预测及其矩阵表达式。比较两列正交和非正交时的正规方程，判断斜率能否分开估算。教师原件为一页PDF，未印页码。 [原页](https://data140.org/fa18/assets/final_reference_fa18.pdf#page=1)

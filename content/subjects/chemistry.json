@@ -23261,6 +23261,21 @@
             "chemistry.compare-catalyst-activity-with-product-selectivity-lifetime-and-a-matched-amount-basis.q1",
             "chemistry.compare-catalyst-activity-with-product-selectivity-lifetime-and-a-matched-amount-basis.q3"
           ]
+        },
+        {
+          "name": "ChemCatChem 综述（选修拓展）",
+          "volume": "Engineering Catalysts at the Multiscale: Past, Present, and Future of Catalyst Manufacturing and Shaping Processes",
+          "band": "高中",
+          "grade": 12,
+          "unit": "活性、选择性和稳定性",
+          "chapter": "催化剂性能 · 第 8 页 · 按相同用量和时段比较催化活性，核对稳定性证据",
+          "location": "印刷第 8 页（文件第 8 页） · 按相同用量和时段比较催化活性，核对稳定性证据。",
+          "reference": "https://tore.tuhh.de/dspace-cris-server/api/core/bitstreams/7af8a39b-eaa5-4ad1-92c1-1ff98b5421a6/content#page=8",
+          "reader": "https://doi.org/10.1002/cctc.202501109",
+          "diagnostic_questions": [
+            "chemistry.compare-catalyst-activity-with-product-selectivity-lifetime-and-a-matched-amount-basis.q1",
+            "chemistry.compare-catalyst-activity-with-product-selectivity-lifetime-and-a-matched-amount-basis.q3"
+          ]
         }
       ]
     },
@@ -32590,6 +32605,18 @@
       "unlocks": "chemistry.reason-about-thermal-scale-up-with-different-growth-of-transfer-area-and-material-volume",
       "strength": "helpful",
       "reason": "先由球的面积和体积公式看出半径的二次方与三次方，再把两种尺度关系用于比较相似模型的面积体积比。"
+    },
+    {
+      "prerequisite": "chemistry.read-instantaneous-reaction-rate-from-a-concentration-tangent-and-separate-it-from-a-secant",
+      "unlocks": "chemistry.compare-catalyst-activity-with-product-selectivity-lifetime-and-a-matched-amount-basis",
+      "strength": "helpful",
+      "reason": "先从明确的时间位置或时间段读取反应速率，再按统一的质量基准比较初始活性并把长期性能另作判断。"
+    },
+    {
+      "prerequisite": "math.form-quotient-from-a-variable-count-or-rate-with-units",
+      "unlocks": "chemistry.compare-catalyst-activity-with-product-selectivity-lifetime-and-a-matched-amount-basis",
+      "strength": "helpful",
+      "reason": "先按单位写清比值的分子和分母，再把反应量换算为每克催化剂每分钟的数值。"
     }
   ],
   "questions": [

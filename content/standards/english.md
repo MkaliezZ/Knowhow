@@ -1174,7 +1174,7 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 
 ## 高中英语校本拓展选读与六年级寓言
 
-高中在“Knowhow 高中英语校本选修”的“拓展类”选练。三项采用高一必修三，一项采用高二选择性必修三，本类别还有8个已登记知识点待配。
+高中在“Knowhow 高中英语校本选修”的“拓展类”选练。三项采用高一必修三，一项采用高二选择性必修三，随后补入三项阅读与表达选练，拓展类还有5个已登记知识点待配。
 
 - 裁缝店里的称呼、表情和态度。店员表面称呼亨利为绅士，舞台提示却写他压着怒气；店主看见钞票后的言行可与前文相对照。 [印刷第56页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/63.jpg)
 - 用舞台提示标出一句话的演法。写新场景的活动要求把人物感受变化写入台词和舞台提示，提示具体说明演员做什么或怎么说；复核提示的清晰性和用途。 [印刷第57页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/64.jpg)
@@ -1205,3 +1205,27 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 | 10年级 · 实用类 | [人教版高中英语（2019年版）必修第二册第32页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/39.jpg) | 报读书活动只提供所需资料 |
 | 11年级 · 拓展类 | [人教版高中英语（2019年版）选择性必修第二册第20页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/27.jpg) | 用同一问题的证据回应费用质疑 |
 | 12年级 · 实用类 | [人教版高中英语（2019年版）选择性必修第四册第57页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/64.jpg) | 用对口经历回应岗位要求 |
+
+## 英语教材与课标补充原页选练
+
+义教课标补充在对应学段选练。高中在校本选修选择提高类或拓展类。初中在对应的人教版册次选择单元。
+
+| 选练册次 | 教材原页 | 学习任务 |
+| --- | --- | --- |
+| 拓展类 | [人教版高中英语（2019年版）选择性必修第二册第7页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/14.jpg) | 从演示回到专题短讲的主张 |
+| 提高类 | [人教版高中英语（2019年版）必修第二册第8页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/15.jpg) | 给报道事实与引语各留出处 |
+| 七至九年级 | [外研版初中英语（新教材）九年级上册第87页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/93.jpg) | 辨认合成词和同形转类 |
+| 七至九年级 | [人教版初中英语（新教材）八年级下册第138页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/147.jpg) | 按三列表核对 eat |
+| 八年级下册 | [人教版初中英语（新教材）八年级下册第20页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/29.jpg) | 把提示写成可打勾的行动 |
+| 八年级上册 | [人教版初中英语（新教材）八年级上册第20页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/29.jpg) | 把家务任务和执行频率对上 |
+| 八年级上册 | [人教版初中英语（新教材）八年级上册第50页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/59.jpg) | 把食谱的不同计量按同一倍数放大 |
+| 八年级上册 | [人教版初中英语（新教材）八年级上册第90页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/99.jpg) | 把传播节目与双向交流分开比较 |
+| 拓展类 | [人教版高中英语（2019年版）选择性必修第四册第43页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/50.jpg) | 用重读更正活动时间 |
+| 提高类 | [人教版高中英语（2019年版）必修第一册第40页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/47.jpg) | 按助动词与肯否核对体育问句 |
+| 七至九年级 | [译林版初中英语（新教材）八年级下册第40页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/41.jpg) | 用后面的词还原两个 he’s |
+| 拓展类 | [外研版高中英语（2019年审查通过）选择性必修第一册第48页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/55.jpg) | 承认胜负有意义并检验参赛安排 |
+| 提高类 | [外研版高中英语（2019年审查通过）选择性必修第一册第6页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3d289ec-97ba-40f4-b068-1bd6a2405b11.t/zh-CN/1787023192761/transcode/image/13.jpg) | 用逗号保留通知的适用范围 |
+| 七至九年级 | [沪教版初中英语（五四学制·新教材）八年级上册第122页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dbfcba4a-fe4e-1693-0c18-cabaccfe81cb.t/zh-CN/1787711148393/transcode/image/129.jpg) | 把全称和来源对上 |
+| 五至六年级 | [冀教版小学英语（2024年审定）六年级上册第58页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/eb52c514-7835-407a-93b4-78bc2b0300e3.t/zh-CN/1786457893268/transcode/image/64.jpg) | 把节日名称、日期和活动分栏 |
+| 提高类 | [人教版高中英语（2019年版）选择性必修第一册第3页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/10.jpg) | 保留方法修订和团队贡献 |
+| 提高类 | [外研版高中英语（2019年审查通过）选择性必修第四册第35页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/43.jpg) | 用馆藏线索说明文化交流 |
