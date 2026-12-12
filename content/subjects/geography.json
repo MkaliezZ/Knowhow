@@ -28569,6 +28569,21 @@
             "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting.q5",
             "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting.q3"
           ]
+        },
+        {
+          "name": "湄公河委员会（流域状况报告）",
+          "volume": "2023 Mekong State of the Basin Report",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修7 政治地理",
+          "chapter": "流域状况报告 · 比较例行共享的月份覆盖",
+          "reader": "https://www.mrcmekong.org/?document_id=01YJPZCU5Z52GW2IBACZCYVFLPVHD4GF4T&download_document=1&name=State-of+the+Basin+Report+2023",
+          "location": "湄委会《2023 Mekong State of the Basin Report》印刷第331页记录，两处的例行共享从此前6—10月扩展至全年。第七章同时说明上游水文资料有助于监测和预报。行文依据此报告本身，作为独立来源。",
+          "reference": "https://www.mrcmekong.org/?document_id=01YJPZCU5Z52GW2IBACZCYVFLPVHD4GF4T&download_document=1&name=State-of+the+Basin+Report+2023#page=331",
+          "diagnostic_questions": [
+            "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting.r146-mrc-final-basin-report-basic",
+            "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting.q3"
+          ]
         }
       ]
     },
@@ -28644,6 +28659,21 @@
             "geography.cooperation-friction-coexist-and-contingent-prospects.q3"
           ],
           "band": "高中"
+        },
+        {
+          "name": "湄公河委员会（选修配套流域机构资料）",
+          "volume": "Dialogue Partners：China",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修7 政治地理",
+          "chapter": "中湄联合评估原节 · 分开汛期例行记录与旱季研究资料",
+          "reader": "https://www.mrcmekong.org/dialogue-partners/",
+          "location": "2016年中湄联合评估印刷第5页第3.2节及脚注说明，联合评估另交换研究所需的水位和流量，例行交换的范围是6—10月。湄委会对话伙伴网页的 China 段和2016年年报对应这份联合研究。学校练习只区分时间、记录种类和证据能支持的结论。",
+          "reference": "https://www.mrcmekong.org/?document_id=01ULUAGOE26AOY5YEG7FEZWMWYZYDER6TH&download_document=1&name=Joint-Observation-and-Evaluation-of-the-Emergency-Water-Supplement-from-China-to-the-Mekong-River.pdf#page=15",
+          "diagnostic_questions": [
+            "geography.cooperation-friction-coexist-and-contingent-prospects.r146-mrc-joint-2016-full-basic",
+            "geography.cooperation-friction-coexist-and-contingent-prospects.q4"
+          ]
         }
       ]
     },
@@ -32896,6 +32926,21 @@
           "location": "WMO 原节说明稳定层可限制垂直发展，陆地积云日变化通常更明显，沿岸要区分受海陆风影响的白天与夜间。题目只用课堂图示或已有模拟观察。",
           "diagnostic_questions": [
             "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-basic",
+            "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-transfer"
+          ]
+        },
+        {
+          "name": "世界气象组织（国际云图手册）",
+          "volume": "International Cloud Atlas · Volume I（1975修订版）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "国际云图纸本原节 · 读积云云底与抑制上升的稳定层",
+          "reader": "https://cloudatlas.wmo.int/docs/wmo_407_en-v1.pdf",
+          "location": "世界气象组织 WMO-No.407《International Cloud Atlas》1975年修订纸本第一卷印刷第48页属于积云补充说明。页中联系云底、稳定层与垂直发展，也分开陆地、海面和沿岸的日变化背景。本活动使用该纸本原页。",
+          "reference": "https://cloudatlas.wmo.int/docs/wmo_407_en-v1.pdf#page=72",
+          "diagnostic_questions": [
+            "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r146-wmo-original-volume1-basic",
             "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-transfer"
           ]
         }
@@ -47663,6 +47708,42 @@
       "unlocks": "geography.sky-survey-field-of-view-resolution-and-repeated-coverage",
       "strength": "helpful",
       "reason": "先按角度进制换算角分和角秒，再理解角秒每像素是线性角尺度，与以平方度计的天空覆盖不同。"
+    },
+    {
+      "prerequisite": "geography.basin-allocation-upstream-downstream-seasonal-water-account",
+      "unlocks": "geography.cooperation-friction-coexist-and-contingent-prospects",
+      "strength": "helpful",
+      "reason": "沿用分时段整理流域资料的办法，把例行汛期观测和单独补取的旱季记录分到正确的时间栏。"
+    },
+    {
+      "prerequisite": "history.authentic-document-and-claim-relevance-audit",
+      "unlocks": "geography.cooperation-friction-coexist-and-contingent-prospects",
+      "strength": "helpful",
+      "reason": "检查真实报告能支持哪一项主张，把一次联合研究具备的资料与全年例行制度的证据分开。"
+    },
+    {
+      "prerequisite": "geography.global-river-basin-water-anomalies-and-seasonal-disaster-patterns",
+      "unlocks": "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting",
+      "strength": "helpful",
+      "reason": "先按月份和流域比较旱涝资料可见的时段，再识别季节观测延长到全年后保留的新时段。"
+    },
+    {
+      "prerequisite": "math.survey-define-population-observation-unit-and-target-window",
+      "unlocks": "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting",
+      "strength": "helpful",
+      "reason": "用目标时间窗界定可比较的观测，把按时段缺少的记录和实际观测到的数值区分开。"
+    },
+    {
+      "prerequisite": "geography.thermal-circulation-same-height-pressure-and-sea-breeze",
+      "unlocks": "geography.field-cloud-observation-shape-sequence-and-weather-evidence",
+      "strength": "helpful",
+      "reason": "先用海陆受热差异识别不同下垫面背景，再保留同一地点的时序并核对积云形态变化。"
+    },
+    {
+      "prerequisite": "physics.distinguish-three-heat-transfer-mechanisms-by-the-presence-of-matter-and-bulk-motion",
+      "unlocks": "geography.field-cloud-observation-shape-sequence-and-weather-evidence",
+      "strength": "helpful",
+      "reason": "先知道空气可以整体上升并参与对流，再区分起始对流和后来阻碍云顶继续上升的稳定层。"
     }
   ],
   "questions": [
@@ -115153,6 +115234,54 @@
       "prompt": "鲁宾天文台原表的像素采样约为0.2角秒/像素。两张模拟照片使用同一相机和相同采样，第二张照片中的点像明显更宽。补记哪项最有助于解释差异？",
       "hint": "采样刻度相同，比较图像里的点在多少像素上展开。",
       "feedback": "像素对应的角度和实际点像宽度是不同的量。成像条件变化时，同一相机也可能得到清晰度不同的图像。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.cooperation-friction-coexist-and-contingent-prospects.r146-mrc-joint-2016-full-basic",
+      "topic": "geography.cooperation-friction-coexist-and-contingent-prospects",
+      "type": "choice",
+      "options": [
+        "把研究期间另行交换的水位与流量单列，并另记当时例行交换的季节。",
+        "把所有用于本次研究的数据标成已经按全年例行交换。",
+        "只记汛期时间，把旱季研究记录填成零。"
+      ],
+      "correct": 0,
+      "prompt": "2016年联合评估第3.2节记载研究需要水位和流量，脚注另说明例行交换集中于汛期。学校资料表怎样记录才保留原文的区分？",
+      "hint": "先辨认材料分别在说研究取数，还是常规供数。",
+      "feedback": "报告区分了特定联合研究所需的资料与当时常规交流的时间窗口。需要分别记录两者，才能比较后来的制度变化。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting.r146-mrc-final-basin-report-basic",
+      "topic": "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting",
+      "type": "choice",
+      "options": [
+        "扩大了6—10月以外的月份覆盖，其中包括1—5月和11—12月。",
+        "只新增了6月和10月，其余月份沿用原来的记录范围。",
+        "新增的月份说明这些月份的原实测值都为零。"
+      ],
+      "correct": 0,
+      "prompt": "流域报告把原例行共享窗口写作6—10月，之后扩到全年。若只比较日历月份，哪一项对窗口变化的描述准确？",
+      "hint": "数清原先包含的月份，并检查全年还多了哪些月份。",
+      "feedback": "6—10月合计五个月。新增的七个月是1—5月及11—12月；窗口说明不能替代任何月份的实测值。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r146-wmo-original-volume1-basic",
+      "topic": "geography.field-cloud-observation-shape-sequence-and-weather-evidence",
+      "type": "choice",
+      "options": [
+        "甲处云体可向上发展的高度通常更小。",
+        "两个云底同高，两块积云的云顶就必须同高。",
+        "甲处稳定层更近，说明云底的高度也必定更低。"
+      ],
+      "correct": 0,
+      "prompt": "《国际云图》说明积云的垂直发展受云底与稳定层之间的距离影响。课堂剖面中，甲、乙的云底同高，甲的稳定层离云底明显更近。其他条件相同，哪项判断符合纸本原节？",
+      "hint": "把云底到稳定层之间的高度差标在剖面上。",
+      "feedback": "稳定层能减弱上升运动。云底同高时，稳定层更接近云底会压缩可继续向上的高度空间。",
       "transfer": false,
       "textbook_only": true
     }

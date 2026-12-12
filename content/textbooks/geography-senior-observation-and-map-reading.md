@@ -176,3 +176,11 @@
 | --- | --- | --- |
 | Ocean Exploration | NOAA 多波束原图 · 区分水深底图与水体回波 | [印刷第 10 页，PDF 第 10 页](https://repository.library.noaa.gov/view/noaa/22914/noaa_22914_DS1.pdf#page=10) |
 | Rubin 101 | 鲁宾天文台原表 · 区分单帧覆盖和角采样 | [印刷第 8 页，PDF 第 8 页](https://web.archive.org/web/20261102213629id_/https://docushare.lsstcorp.org/docushare/dsweb/Get/Document-5462#page=8) |
+
+## 流域观测与积云原页
+
+| 册次 | 选练活动 | 原页 |
+| --- | --- | --- |
+| Dialogue Partners：China | 中湄联合评估原节 · 分开汛期例行记录与旱季研究资料 | [印刷第 5 页，PDF 第 15 页](https://www.mrcmekong.org/?document_id=01ULUAGOE26AOY5YEG7FEZWMWYZYDER6TH&download_document=1&name=Joint-Observation-and-Evaluation-of-the-Emergency-Water-Supplement-from-China-to-the-Mekong-River.pdf#page=15) |
+| 2023 Mekong State of the Basin Report | 流域状况报告 · 比较例行共享的月份覆盖 | [印刷第 331 页，PDF 第 331 页](https://www.mrcmekong.org/?document_id=01YJPZCU5Z52GW2IBACZCYVFLPVHD4GF4T&download_document=1&name=State-of+the+Basin+Report+2023#page=331) |
+| International Cloud Atlas · Volume I（1975修订版） | 国际云图纸本原节 · 读积云云底与抑制上升的稳定层 | [印刷第 48 页，PDF 第 72 页](https://cloudatlas.wmo.int/docs/wmo_407_en-v1.pdf#page=72) |

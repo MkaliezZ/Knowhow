@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 8,714 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 160 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 8,717 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 159 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+生物、地理、科学增加 27 个选练入口。生物复核教材图表与统计活动，地理比对流域联合评估与云图原件，科学补入人教／鄂教版四年级上册已核页的活动。新增 3 个知识点、14 道诊断题和 67 条图谱关系，其中 12 条跨学科。复用 40 道已有题。补齐已登记的 19 处册次题组缺口。 语文一年级和二年级新增 48 条先修关系，44 个已有知识点由此接入学科内学习路径。 [生物原页选练（1）](../../content/standards/biology.md) · [生物原页选练（2）](../../content/textbooks/biology-suke-plants-conservation-and-evolution.md) · [地理原页选练](../../content/textbooks/geography-senior-observation-and-map-reading.md) · [科学原页选练](../../content/textbooks/science-pep-hubei-grade4-upper-legacy.md)
 
 道德与法治、英语、生物、地理增加 17 个选练入口。道德与法治从统编九下原页练习比较节目提案、核对服务条件、整理职业访谈与复查学习行动。英语从人教八下原页练习核对转述限制、年份顺序和图示中的时段及共同特征。生物依据教材图表和同版配套原件练习核对观察条件、份额和条件分母。地理查验多波束测绘原图和鲁宾天文台引用的出版表格。新增 14 个知识点、30 道诊断题和 34 条图谱关系，其中 17 条跨学科。复用 4 道已有题。补齐已登记的 3 处册次题组缺口。 [道德与法治原页选练](../../content/textbooks/civics-junior.md) · [英语原页选练](../../content/textbooks/english-junior-pep-grade8-lower.md) · [生物原页选练（1）](../../content/textbooks/biology-junior-pep-seven-upper.md) · [生物原页选练（2）](../../content/textbooks/biology-junior-pep-eight-lower.md) · [生物原页选练（3）](../../content/textbooks/biology-senior-pep-organisms-environment.md) · [生物原页选练（4）](../../content/standards/biology.md) · [地理原页选练](../../content/textbooks/geography-senior-observation-and-map-reading.md)
 
