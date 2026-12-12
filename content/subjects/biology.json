@@ -20905,6 +20905,19 @@
             "biology.ecology-population-time-series-replicates-and-sampling-aperture.q1",
             "biology.ecology-population-time-series-replicates-and-sampling-aperture.q3"
           ]
+        },
+        {
+          "name": "研究者关于独立重复的统计教学文献",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "What exactly is N? · experimental units and observational units · 区分独立单位与重复读数",
+          "location": "印刷第 2 页（PDF文件第 2 页）· 正文页首概括观测次数与独立对象数的区别。只读给定的照片、对象或时间序列记录。",
+          "reference": "https://journals.plos.org/plosbiology/article/file?id=10.1371%2Fjournal.pbio.2005282&type=printable#page=2",
+          "diagnostic_questions": [
+            "biology.ecology-population-time-series-replicates-and-sampling-aperture.r136-lazic-p02-basic",
+            "biology.ecology-population-time-series-replicates-and-sampling-aperture.q3"
+          ]
         }
       ]
     },
@@ -22295,6 +22308,19 @@
           "location": "印刷第 65 页 · 阅读分解者作用的探究，按题给已有数据区分落叶失重的来源。",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc",
           "reference": "https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=74",
+          "diagnostic_questions": [
+            "biology.ecology-decomposition-mass-loss-versus-physical-export.q1",
+            "biology.ecology-decomposition-mass-loss-versus-physical-export.q3"
+          ]
+        },
+        {
+          "name": "研究者公开的溪流生态原始研究",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "Litter Breakdown · decomposition processes，正文引言 · 落叶失重的不同途径",
+          "location": "印刷第 2 页（PDF文件第 2 页）· 引言讨论溪流落叶质量减少的多种来源。用给定资料辨认溶解物与碎片外流、分解这几条路径。",
+          "reference": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0130801&type=printable#page=2",
           "diagnostic_questions": [
             "biology.ecology-decomposition-mass-loss-versus-physical-export.q1",
             "biology.ecology-decomposition-mass-loss-versus-physical-export.q3"
@@ -32026,6 +32052,72 @@
           ]
         }
       ]
+    },
+    {
+      "id": "biology.compare-fixed-solar-energy-by-depth-across-marine-waters",
+      "title": "按水深比较近海与远洋图中固定太阳能的量",
+      "subject": "生物",
+      "grade": 11,
+      "band": "高中",
+      "unit": "第3章 生态系统及其稳定性 · 第1节 生态系统的结构",
+      "section": "第1节 生态系统的结构 · 拓展应用",
+      "goal": "按横轴对齐水深，沿纵轴的能量、体积和时间单位比较所示速率，并说清峰位或局部读数所支持的结论。",
+      "explanation": "曲线显示不同水深处单位体积、单位时间固定的太阳能。峰对应该曲线的最高点及其深度，整个水柱的总量还要知道各水层的速率和体积。",
+      "source": "moe-senior-biology-2025",
+      "aliases": [
+        "生产者固定的太阳能随水深变化",
+        "近岸与远洋太阳能固定曲线"
+      ],
+      "editions": [
+        {
+          "name": "人教版",
+          "volume": "选择性必修2 生物与环境",
+          "band": "高中",
+          "grade": 11,
+          "unit": "第3章 生态系统及其稳定性 · 第1节 生态系统的结构",
+          "chapter": "第1节 生态系统的结构 · 拓展应用 · 第52页",
+          "location": "教材印刷第 52 页（PDF文件第 61 页）· 右下“拓展应用”双曲线。近海峰浅于远洋峰，纵轴为单位体积、单位时间固定的太阳能。只判读图轴、比较给定深度或峰位。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/61.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.compare-fixed-solar-energy-by-depth-across-marine-waters.pep-p52-basic",
+            "biology.compare-fixed-solar-energy-by-depth-across-marine-waters.pep-p52-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology.distinguish-observed-understory-richness-from-canopy-density",
+      "title": "区分林下物种丰富度记录与乔木密度的归因",
+      "subject": "生物",
+      "grade": 11,
+      "band": "高中",
+      "unit": "第3章 生态系统及其稳定性 · 第5节 生态系统的稳定性",
+      "section": "第5节 生态系统的稳定性 · 思考·讨论",
+      "goal": "从既有样地资料分别读取乔木每公顷株数、林下各层物种数以及只有方向的信息，并限制对差异原因的判断。",
+      "explanation": "单个地点的两档记录可说明密度与林下种数同时发生差异。根据资料是否报告了具体种数，决定可否计算减少量。归因还要核对林龄、坡向等共同变化条件。",
+      "source": "moe-senior-biology-2025",
+      "aliases": [
+        "桉树密度和林下物种丰富度",
+        "林冠密度与灌木草本记录"
+      ],
+      "editions": [
+        {
+          "name": "人教版",
+          "volume": "选择性必修2 生物与环境",
+          "band": "高中",
+          "grade": 11,
+          "unit": "第3章 生态系统及其稳定性 · 第5节 生态系统的稳定性",
+          "chapter": "第5节 生态系统的稳定性 · 思考·讨论 · 第77页",
+          "location": "教材印刷第 77 页（PDF文件第 86 页）· 上部左栏既有样地记录。只阅读两档桉树密度、已报告的灌木物种数和林下两层种数变化方向，保留原页观察范围。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/86.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.distinguish-observed-understory-richness-from-canopy-density.pep-p77-basic",
+            "biology.distinguish-observed-understory-richness-from-canopy-density.pep-p77-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -38466,6 +38558,42 @@
       "unlocks": "geography.mangrove-service-limits-and-protection-evidence",
       "strength": "helpful",
       "reason": "在区分栖息地利用与海岸防护证据后，再用潮位、林带结构和浪高比较防护作用。"
+    },
+    {
+      "prerequisite": "biology.ecosystem-energy-flow-versus-material-cycle",
+      "unlocks": "biology.compare-fixed-solar-energy-by-depth-across-marine-waters",
+      "strength": "helpful",
+      "reason": "先找能量进入生态系统的环节，再用深度曲线了解单位体积的能量输入。"
+    },
+    {
+      "prerequisite": "biology.species-richness-count-and-sampling-effort",
+      "unlocks": "biology.distinguish-observed-understory-richness-from-canopy-density",
+      "strength": "helpful",
+      "reason": "从物种丰富度的计数出发，限制对林下记录的比较与归因。"
+    },
+    {
+      "prerequisite": "geography.yellow-river-sediment-source-transfer-and-lower-course",
+      "unlocks": "biology.ecology-decomposition-mass-loss-versus-physical-export",
+      "strength": "helpful",
+      "reason": "从水流搬运固体颗粒的现象理解落叶碎片可被带出本地记录范围。"
+    },
+    {
+      "prerequisite": "math.survey-define-population-observation-unit-and-target-window",
+      "unlocks": "biology.ecology-population-time-series-replicates-and-sampling-aperture",
+      "strength": "helpful",
+      "reason": "用同一观察单位的定义分别数记录与独立观察对象。"
+    },
+    {
+      "prerequisite": "math.function-monotonic-order",
+      "unlocks": "biology.compare-fixed-solar-energy-by-depth-across-marine-waters",
+      "strength": "helpful",
+      "reason": "沿同一曲线比较水深先后和纵轴变化，再用相同水深比较两条曲线。"
+    },
+    {
+      "prerequisite": "math.read-a-paired-scatterplot-when-lower-time-means-faster",
+      "unlocks": "biology.distinguish-observed-understory-richness-from-canopy-density",
+      "strength": "helpful",
+      "reason": "从成对数据的坐标与含义出发，区分资料描述的差异和它能支持的解释。"
     }
   ],
   "questions": [
@@ -82423,6 +82551,82 @@
       "correct": 2,
       "hint": "先找两组所处环境和观察机会有何不同。",
       "feedback": "潮位和位置影响小鱼是否容易被看到。对齐条件后才更适合比较，两份已有记录仍应保留各自的观测信息。",
+      "transfer": true
+    },
+    {
+      "id": "biology.ecology-population-time-series-replicates-and-sampling-aperture.r136-lazic-p02-basic",
+      "topic": "biology.ecology-population-time-series-replicates-and-sampling-aperture",
+      "type": "choice",
+      "prompt": "同一处学校林地的同一棵树在一天内有四张存档照片。把“四张照片”写成“四棵独立观察树”，哪项修订更准确？",
+      "options": [
+        "写四棵独立观察树，因为文件有四个。",
+        "写一棵观察树、四张同一对象的照片。",
+        "省去单位，只写四个记录。"
+      ],
+      "correct": 1,
+      "hint": "先说明数的是照片，还是照片中的独立对象。",
+      "feedback": "同一对象留下多条记录时，分别报告记录条数和对象数。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.compare-fixed-solar-energy-by-depth-across-marine-waters.pep-p52-basic",
+      "topic": "biology.compare-fixed-solar-energy-by-depth-across-marine-waters",
+      "type": "choice",
+      "prompt": "教材第52页的曲线图以水深为横轴，以单位体积、单位时间内生产者固定的太阳能为纵轴。在约10米水深处，近海曲线高于远洋曲线。该读数直接支持什么？",
+      "options": [
+        "在所示10米水深处，近海单位体积、单位时间固定的太阳能较多。",
+        "在所示10米水深处，近海生产者的个体总数更多。",
+        "近海在图中所有水深固定的太阳能都较多。"
+      ],
+      "correct": 0,
+      "hint": "定位同一横坐标，再用纵轴的量和单位描述结果。",
+      "feedback": "同一深度可比较图中量的高低。个体总数还需要独立的个数资料。",
+      "transfer": false
+    },
+    {
+      "id": "biology.compare-fixed-solar-energy-by-depth-across-marine-waters.pep-p52-transfer",
+      "topic": "biology.compare-fixed-solar-energy-by-depth-across-marine-waters",
+      "type": "choice",
+      "prompt": "同学从教材第52页读出远洋曲线在所示水深范围内的峰位置深于近海曲线。另一位同学据此比较两个海域整个水柱每天固定的太阳能总量。应怎样审阅这个结论？",
+      "options": [
+        "峰出现得更深就足以说明每天固定的总量更大。",
+        "用两个峰深度相减，差值就是总量的差。",
+        "保留峰位深浅的描述，另用各深度的实际读数和对应水层体积估算总量。"
+      ],
+      "correct": 2,
+      "hint": "比较峰的位置和汇总整个水柱需要的资料一样吗？",
+      "feedback": "峰的位置说明局部速率最高的深度。估算整体总量还需要各层速率与覆盖体积。",
+      "transfer": true
+    },
+    {
+      "id": "biology.distinguish-observed-understory-richness-from-canopy-density.pep-p77-basic",
+      "topic": "biology.distinguish-observed-understory-richness-from-canopy-density",
+      "type": "choice",
+      "prompt": "教材第77页报告了某地两档桉树密度的林下记录。750株/公顷时灌木层有17种，1 000株/公顷时灌木层与草本层的种数均较少，后者的具体种数没有列出。哪条图注有原页数据支持？",
+      "options": [
+        "较高密度的记录中两个林下层的种数均较少，资料未给出各少多少。",
+        "两档样地的灌木个体数分别是17株和0株。",
+        "两个林下层的种数都下降了17种。"
+      ],
+      "correct": 0,
+      "hint": "分别圈出乔木密度、林下种数和原页没有给出的数据。",
+      "feedback": "17是较低密度下灌木层的物种数。高密度组仅报告两个层的种数减少。",
+      "transfer": false
+    },
+    {
+      "id": "biology.distinguish-observed-understory-richness-from-canopy-density.pep-p77-transfer",
+      "topic": "biology.distinguish-observed-understory-richness-from-canopy-density",
+      "type": "choice",
+      "prompt": "另一份现成的人工林档案中，较密的一片林下记录到11种植物，较疏的一片记录到16种。两处林龄和坡向也不同。编辑如何概括这份记录？",
+      "options": [
+        "凭这两条记录把密度写成两片林下种数不同的唯一原因。",
+        "报告两处的种数与密度差异，并说明林龄和坡向也不同。",
+        "推出各地的林下植物只要树木密度增加就会变少。"
+      ],
+      "correct": 1,
+      "hint": "哪些属性与密度一起发生了变化？这两条档案来自哪里？",
+      "feedback": "这份档案支持描述两处的差异。归因还需要能够区分密度和其他环境条件的证据。",
       "transfer": true
     }
   ]

@@ -1,6 +1,6 @@
 # 人教版《生物与环境》逐页选练
 
-选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 84 个知识点都有本册基础题与迁移题，合计 92 组、183 道不同的题，分布在 64 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
+选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 86 个知识点都有本册基础题与迁移题，合计 94 组、187 道不同的题，分布在 65 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 34 页分辨动物借活动时段调温与通过排泄节水的两条途径。第 107 页把矿区幼苗成活记录与下游水质监测分别用于判断复绿和隔离效果。
 
@@ -67,6 +67,7 @@
 | [第 49 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=58) | 用边界识别生态系统的库、输入、输出和内部传递 | 第 3 章第 1 节 · 在指定边界内区分环境与生物之间的物质转移 |
 | [第 51 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=60) | 沿具体食物路径判定杂食生物的营养级 | 沿每条取食路径分别判断营养级。 |
 | [第 52 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=61) | 沿食物网对比直接、间接作用与相反路径 | 在食物网中分别跟踪直接和间接影响。 |
+| [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/61.jpg) | 按水深比较近海与远洋图中固定太阳能的量 | 对读近海与远洋曲线，按同一水深比较单位体积、单位时间固定的太阳能。 |
 | [第 54 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=63) | 用呼吸扣除解释初级生产的总量与净量 | 从能量固定量中扣除生产者自身呼吸消耗。 |
 | [第 55 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=64) | 用取食与碎屑路径解释没有进入下一营养级的能量 | 由同化、呼吸与分解路径解释能量去向。 |
 | [第 55 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=64) | 用摄入、同化和呼吸分解消费者能量收支 | 第 3 章第 2 节 · 从能量图分开摄入、同化与生产 |
@@ -82,6 +83,7 @@
 | [第 75 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=84) | 用多物种功能贡献判断生态补偿是否存在 | 对照物种组成和自我调节能力，用题给功能数据检验补偿。 |
 | [第 75 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=84) | 用最大偏离和回归时间分别评价抵抗力与恢复力 | 第 3 章第 5 节 · 分别比较偏离幅度与恢复时间 |
 | [第 76 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=85) | 用干扰梯度和返程数据检验生态恢复的阈值线索 | 对照抵抗与恢复的过程，用题给梯度检验恢复阈值。 |
+| [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/86.jpg) | 区分林下物种丰富度记录与乔木密度的归因 | 对照桉树密度与林下两层的物种记录，区分已有计数和只有变化方向的资料。 |
 | [第 78 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=87) | 用生态缸模型区分边界的物质封闭与能量开放 | 标出生态缸的物质和能量边界。 |
 
 ## 第4章 人与环境
@@ -128,6 +130,15 @@
 高三“外来生物入侵与防控”可选第 6 页的调查记录，“海洋生物学”可选第 51 页的食物链，“生态安全”可选第 76 页的稳定性，“园艺与景观生态学”可选第 96 页的栖息地连通。照片与数量记录仅用于资料判断。实地调查还需学生保留时间、范围与观察记录。
 
 另三个专题仍待补齐。第 16 页没有同口径捕捞努力和年度存量资料；第 97 页没有用于评价设施的动物行为时长；农田养分题需同一边界的年度收支和区域条件。
+
+### 阅读研究原件
+
+以下两组可从本册对应知识点进入，也可选各自的公开配套资料册次。
+
+| 主题 | 阅读任务 | 原件 |
+| --- | --- | --- |
+| 溪流落叶质量变化 | 根据已有观察，辨认落叶失重的不同去向。 | [期刊印刷第 2 页](https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0130801&type=printable#page=2) |
+| 照片、读数和独立对象 | 按资料说明分别统计记录和独立对象，解释重复读数能支持什么。 | [期刊印刷第 2 页](https://journals.plos.org/plosbiology/article/file?id=10.1371%2Fjournal.pbio.2005282&type=printable#page=2) |
 
 ## 高中选修跨册阅读
 

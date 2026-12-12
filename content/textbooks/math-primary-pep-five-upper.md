@@ -1,6 +1,6 @@
 # 人教版小学数学五年级上册逐页选练
 
-在数学中选择「人教版（2022课标）」和「五年级上册」。61 个已登记知识点各配一组基础题和迁移题，分布在 50 个印刷页。点击表中的页码可以打开国家平台的教材原页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc)
+在数学中选择「人教版（2022课标）」和「五年级上册」。65 个已登记知识点各配一组基础题和迁移题，分布在 54 个印刷页。点击表中的页码可以打开国家平台的教材原页。印刷第 1 页对应电子书第 6 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc)
 
 从第 19 页的车费规则练习分段计费，在第 76 页用边长解释公顷，第 91 页用内部和边界格点检验面积。第 95–97 页的「有趣的密铺」把剪移、拼接和检验连在一起。书后「数学广角」把直路两端的栽法与绕池一圈的栽法放在相邻两页，可对比段数相同而标记数不同的原因。 [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/5.jpg) · [直路植树](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/121.jpg) · [环形植树](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/122.jpg)
 
@@ -12,6 +12,8 @@
 | [第 1 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/6.jpg) | 沿相邻的整面查积木是否连成一个组合体 | 依照摆组合体时相邻方块的连接要求，检查是否只在棱或顶点处接触。 |
 | [第 2 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/7.jpg) | 判断只看一面时能否唯一确定立体物体 | 对照同一方向所见相同的几种摆法，解释缺少另一方向视图时的歧义。 |
 | [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/8.jpg) | 用占位和各方向最高层数共同限制积木摆法 | 用俯视确定占位，再用正、侧视图限制各排各列能堆的层数。 |
+| [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/9.jpg) | 用长方体实际尺寸画组合体的投影 | 练习一第2题把一个正方体与一个较长的长方体叠放，再将三个图形和前面、上面、左面三个观察方向匹配。原图在前面与左面保留同一高度，两个方向显示的水平长度不同。 |
+| [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/10.jpg) | 从一张正面图找最少方块并检验隐藏深度 | 练习一第8题给同样小正方体组合的正面图。课本画出3块的一种搭法，并接着询问4块、5块、6块、7块及更多时的摆法。 |
 | [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/11.jpg) | 用最高堆和观察方向解释同一排积木的两个轮廓 | 根据俯视格中的层数，沿观察方向留下每列可见的最高层。 |
 
 ## 小数乘法
@@ -61,6 +63,7 @@
 | [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/63.jpg) | 在同一个算式里给同一字母始终代入同一个数 | 将正方形边长代入面积公式，同一个字母在各处取同一个值。 |
 | [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/63.jpg) | 给字母代入正确的数量并带着单位解释结果 | 在路程和面积公式中代入带单位的值，为所得数写清实际含义。 |
 | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/64.jpg) | 给等式两边做同样的合法运算保持平衡 | 利用等式两端同时变化的例子，判断哪一步保持相等。 |
+| [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/72.jpg) | 由图号找棋子行数，再用补齐的长方形计数 | 第5题展示黑白棋点阵的前三图。第一图有2行3列，第二图有3行4列。黑棋每行依次添1枚，白棋组成同量的另一半。题目要求写出第15图、第n图的黑棋数和总数，并用发现推算自然数和。 |
 | [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/73.jpg) | 用同一个字母连接相邻整数和奇偶数的结构 | 利用百数表中相邻格相差一或十的结构，用同一字母表示其他格；迁移到相邻整数。 |
 | [第 71 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/76.jpg) | 用比例与零点差转换温度读数 | 按温标关系正向换算和反求读数，并比较温差。 |
 
@@ -76,6 +79,7 @@
 | [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/88.jpg) | 用两个相同梯形拼成平行四边形解释面积公式 | 拼两个一样的梯形，标出新底与原来两底的关系，算回一个梯形的面积。 |
 | [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/89.jpg) | 用上下底的和与高判断两种梯形面积是否相同 | 从梯形截面的面积计算，分别改变两底的分配或高度来比较结果。 |
 | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/92.jpg) | 把组合图形拆成可计算的面积 | 对照组合图形的分割线，先分成已会计算的图形，再核查公共边和有无重叠。 |
+| [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/94.jpg) | 先算整块梯形，再扣掉内部不计入的区域 | 练习十七第3题给整块梯形地、内部的长方形水池和相应长度，要求算剩余草地面积。原页同时交代了梯形的两条底与垂直高。 |
 | [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/96.jpg) | 分开数内部格点和边界格点核验面积 | 对单位方格中的无孔简单格点多边形，把边界格点含顶点计一次，再与内部格点数合用并以割补核验。 |
 
 ## 有趣的密铺

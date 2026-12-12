@@ -124060,6 +124060,126 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.project-a-cube-and-a-long-rectangular-block-with-correct-width",
+      "title": "用长方体实际尺寸画组合体的投影",
+      "subject": "数学",
+      "grade": 5,
+      "band": "小学",
+      "unit": "观察简单组合体",
+      "section": "观察简单组合体 · 练习一第2题",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "沿指定观察方向分别确定轮廓的宽和高，区分实物部件数、单位尺寸与投影轮廓。",
+      "explanation": "先给较长的长方体的长边标方向，再把正方体放在约定的半边。正面可同时看到横向长度和叠放高度，左面沿长边看只保留前后深度和高度。用单位方格量轮廓时，数出的是所见尺寸。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "五年级上册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "观察简单组合体",
+          "chapter": "观察简单组合体 · 第4页 · 用长方体实际尺寸画组合体的投影",
+          "location": "印刷第 4 页 · 练习一第2题把一个正方体与一个较长的长方体叠放，再将三个图形和前面、上面、左面三个观察方向匹配。原图在前面与左面保留同一高度，两个方向显示的水平长度不同。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=dzjc&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/9.jpg",
+          "diagnostic_questions": [
+            "math.project-a-cube-and-a-long-rectangular-block-with-correct-width.r136-g5-base",
+            "math.project-a-cube-and-a-long-rectangular-block-with-correct-width.r136-g5-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette",
+      "title": "从一张正面图找最少方块并检验隐藏深度",
+      "subject": "数学",
+      "grade": 5,
+      "band": "小学",
+      "unit": "观察简单组合体",
+      "section": "观察简单组合体 · 练习一第8题",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "以可见方格的占用给出方块数下界，再用沿视线增添遮挡块说明单个正面图可以对应多种总数。",
+      "explanation": "一个占用的正面小格需要至少一块方块见证。沿着已有底层方块的正后方接一排方块，可以保持正面轮廓和接面连通。只限定正面图时，可在允许的深度内比较总数量。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "五年级上册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "观察简单组合体",
+          "chapter": "观察简单组合体 · 第5页 · 从一张正面图找最少方块并检验隐藏深度",
+          "location": "印刷第 5 页 · 练习一第8题给同样小正方体组合的正面图。课本画出3块的一种搭法，并接着询问4块、5块、6块、7块及更多时的摆法。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=dzjc&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette.r136-g5-base",
+            "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette.r136-g5-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array",
+      "title": "由图号找棋子行数，再用补齐的长方形计数",
+      "subject": "数学",
+      "grade": 5,
+      "band": "小学",
+      "unit": "用字母表示数和数量关系",
+      "section": "用字母表示数和数量关系 · 第5题",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "根据图号和起始图确定实际行数，利用两半等量的矩形计算一半棋子数。",
+      "explanation": "先把图号和实际行数列成对应记录。设实际有r行，则有r+1列。黑白两半每行配对，矩形总数r×(r+1)，一半为r×(r+1)÷2。两个数都要按实际行数代入。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "五年级上册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "用字母表示数和数量关系",
+          "chapter": "用字母表示数和数量关系 · 第67页 · 由图号找棋子行数，再用补齐的长方形计数",
+          "location": "印刷第 67 页 · 第5题展示黑白棋点阵的前三图。第一图有2行3列，第二图有3行4列。黑棋每行依次添1枚，白棋组成同量的另一半。题目要求写出第15图、第n图的黑棋数和总数，并用发现推算自然数和。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=dzjc&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/72.jpg",
+          "diagnostic_questions": [
+            "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array.r136-g5-base",
+            "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array.r136-g5-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region",
+      "title": "先算整块梯形，再扣掉内部不计入的区域",
+      "subject": "数学",
+      "grade": 5,
+      "band": "小学",
+      "unit": "多边形的面积",
+      "section": "多边形的面积 · 练习十七第3题",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "goal": "用同一平面内的整块梯形和内含区域面积求剩余面积，遇到两块扣除面积重叠时核对交叠只扣一次。",
+      "explanation": "外边界的面积表示整块都计入时的总量，内部设施要从这个整体中扣除。所有面积换成同一单位。若有两块设施交叠，可先找两块合在一起所占的面积，再从总量扣除。",
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "五年级上册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "多边形的面积",
+          "chapter": "多边形的面积 · 第89页 · 先算整块梯形，再扣掉内部不计入的区域",
+          "location": "印刷第 89 页 · 练习十七第3题给整块梯形地、内部的长方形水池和相应长度，要求算剩余草地面积。原页同时交代了梯形的两条底与垂直高。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=dzjc&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/94.jpg",
+          "diagnostic_questions": [
+            "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region.r136-g5-base",
+            "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region.r136-g5-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -157170,6 +157290,66 @@
       "unlocks": "geography.climate-graph-months",
       "strength": "helpful",
       "reason": "会把年总量换算为月均值，再借气候图读取逐月实测资料，比较哪几个月集中。"
+    },
+    {
+      "prerequisite": "math.recognize-object-view-front-top-side",
+      "unlocks": "math.project-a-cube-and-a-long-rectangular-block-with-correct-width",
+      "strength": "helpful",
+      "reason": "用正、上、左三种观察方向建立轮廓，再分别按两种几何零件的实长核对每一格可见跨度。"
+    },
+    {
+      "prerequisite": "arts.apply-front-or-side-view-for-art-objects",
+      "unlocks": "math.project-a-cube-and-a-long-rectangular-block-with-correct-width",
+      "strength": "helpful",
+      "reason": "用美术观察中同一物体换视角的轮廓变化解释为什么长边从一面可见，从另一面缩为端面。"
+    },
+    {
+      "prerequisite": "math.infer-view-ambiguity-request-second-view",
+      "unlocks": "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette",
+      "strength": "helpful",
+      "reason": "先承认可能有方块沿视线被挡住，再求每个可见格都需要见证的最小数量。"
+    },
+    {
+      "prerequisite": "science.leaf-arrangement-light-access",
+      "unlocks": "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette",
+      "strength": "helpful",
+      "reason": "把同一方向下前层遮住后层的现象迁移到积木观察，解释沿视线改变布局的可见结果。"
+    },
+    {
+      "prerequisite": "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette",
+      "unlocks": "math.maximize-cube-count-under-feasible-view-constraints",
+      "strength": "helpful",
+      "reason": "理解正面图只限制每列可见最高层后，再用新增的深度和侧视信息为每个位置建立上限。"
+    },
+    {
+      "prerequisite": "math.rectangle-area-unit-squares-rows-columns",
+      "unlocks": "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array",
+      "strength": "helpful",
+      "reason": "把整个棋盘按行和列计数，再利用黑白两半等量获得其中一半的数量。"
+    },
+    {
+      "prerequisite": "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array",
+      "unlocks": "math.translate-an-increasing-row-stack-into-a-triangular-total-model",
+      "strength": "helpful",
+      "reason": "先用可见的棋盘两半说明倒序配对再除以2，之后可把同一结构写作代数式并由总数反求行数。"
+    },
+    {
+      "prerequisite": "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array",
+      "unlocks": "it.trace-branch-and-loop-exit",
+      "strength": "helpful",
+      "reason": "用棋盘的图号与实际行列区分起始偏移，可迁移到追踪计数循环的起始编号和最后一次输出。"
+    },
+    {
+      "prerequisite": "math.trapezoid-area-two-congruent-copies",
+      "unlocks": "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region",
+      "strength": "helpful",
+      "reason": "先用上下底与垂直高计算整块梯形面积，再按图中水池的矩形尺寸扣除用地。"
+    },
+    {
+      "prerequisite": "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region",
+      "unlocks": "geography.identify-usable-land-as-the-whole-in-a-land-use-composition",
+      "strength": "helpful",
+      "reason": "先区分地图上画出的地块总量和实际纳入的用地，再迁移到根据图题判断构成图的整圆面积。"
     }
   ],
   "questions": [
@@ -473773,6 +473953,134 @@
       "correct": 1,
       "hint": "对于全年月均值，两地都用一样的年总量除以12。",
       "feedback": "两个年总量相同，该年的月平均相同。各月份的多少仍由实测序列决定。"
+    },
+    {
+      "id": "math.project-a-cube-and-a-long-rectangular-block-with-correct-width.r136-g5-base",
+      "topic": "math.project-a-cube-and-a-long-rectangular-block-with-correct-width",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一根长方体木条长2格、深1格、高1格，左右横放。左半边平放一块边长1格的小方块，恰好对齐木条的边。从正面和左面只画外轮廓。哪一组正确？",
+      "options": [
+        "正面左列高2格、右列高1格；左面是一列高2格。",
+        "正面和左面都是一列高2格。",
+        "正面两列各高2格；左面一列高1格。",
+        "正面左列高1格、右列高2格；左面一列高2格。"
+      ],
+      "correct": 0,
+      "hint": "从前面保留左右宽，从左面保留前后深。两个方向都量实际叠放高度。",
+      "feedback": "木条的正面宽2格，左端面宽1格。上方方块只盖住左半段，正面左高右低，左面总高2格。"
+    },
+    {
+      "id": "math.project-a-cube-and-a-long-rectangular-block-with-correct-width.r136-g5-transfer",
+      "topic": "math.project-a-cube-and-a-long-rectangular-block-with-correct-width",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "甲模型底层用一根2格长的木条，乙模型用两块同大的小方块并排替换底层木条。两者都在左半边另叠一块同样的小方块。只画从前、上、左看到的外轮廓，哪项成立？",
+      "options": [
+        "甲的顶部轮廓宽1格，乙的上面宽2格。",
+        "甲前面高2格，乙把两块相邻底块算在一起后高3格。",
+        "三张外轮廓可以完全相同。若要分辨木条和两块底块，要另看接缝或原零件。",
+        "三张外轮廓相同时，实际零件数必相同。"
+      ],
+      "correct": 2,
+      "hint": "先看底层实际占用的空间和叠放位置，再判断接缝是否画在外轮廓内。",
+      "feedback": "替换保持了底层尺寸和上层位置，因此三个方向的外轮廓相同。底层的分件形式还需观察接缝或原零件。"
+    },
+    {
+      "id": "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette.r136-g5-base",
+      "topic": "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "用3个相同小正方体搭积木，正面轮廓左列高2格、右列高1格，底层两块都着地。再接一块时，哪种做法保持原正面轮廓？",
+      "options": [
+        "盖在左列顶部。",
+        "接在右下方块正后方，底面齐平。",
+        "接到左下方块的正左边，底面齐平。",
+        "盖在右下方块顶部。"
+      ],
+      "correct": 1,
+      "hint": "把新增方块投到正面，看它落在已画出的方格里还是轮廓外。",
+      "feedback": "加在右下方块正后方时，正面所见宽和高保持原样。积木现在有4块。"
+    },
+    {
+      "id": "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette.r136-g5-transfer",
+      "topic": "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一个积木模型的正面轮廓在底层有连续3格，只有第一列再向上1格。题目对向后伸出的深度没有规定，小方块通过整面相接。哪项可以确定？",
+      "options": [
+        "至少4块，且仅凭正面图无法给出最多块数。",
+        "至少6块，因为每一层都必须排满3格。",
+        "恰好4块，每个正面格固定对应一块。",
+        "最多4块，因为模型的总数等于正面可见格数。"
+      ],
+      "correct": 0,
+      "hint": "先给每个已占的正面格配一块，再沿某个已占底格的正后方尝试继续接块。",
+      "feedback": "4个可见格各需至少一块，直接搭一层厚可达到4块。沿底层已占格的后方接出更长的一排，正面轮廓仍相同。"
+    },
+    {
+      "id": "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array.r136-g5-base",
+      "topic": "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一组棋盘中，第1图是2行3列，第2图是3行4列，之后每多一图增加一行一列。每幅图黑白棋子各占一半。第4图有多少枚黑棋？",
+      "options": [
+        "4×5÷2＝10枚。",
+        "5×6＝30枚。",
+        "5×6÷2＝15枚。",
+        "4×6÷2＝12枚。"
+      ],
+      "correct": 2,
+      "hint": "先写出第4图有几行几列，再算黑棋所占的份数。",
+      "feedback": "第1图已经有2行，第4图是5行6列。矩形共30枚，黑棋占一半，为15枚。"
+    },
+    {
+      "id": "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array.r136-g5-transfer",
+      "topic": "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "另一个点阵画册从较大的图开始编号。第1图是3行4列，第2图是4行5列，之后仍一幅一幅增加一行一列，每图黑棋和白棋各占一半。第6图怎样算黑棋数？",
+      "options": [
+        "6×7÷2＝21枚。",
+        "8×9÷2＝36枚。",
+        "7×8÷2＝28枚。",
+        "8×9＝72枚。"
+      ],
+      "correct": 1,
+      "hint": "新画册的第1图有3行。按新增图数推实际行数，再决定每行棋子数。",
+      "feedback": "从第1到第6图经历5次增加，得到8行9列。全图72枚，两半等量，黑棋是36枚。"
+    },
+    {
+      "id": "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region.r136-g5-base",
+      "topic": "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一个社区的梯形场地，上下两条平行边长度分别是12米、20米，两边间的垂直距离是10米。内部有一个长6米、宽4米的矩形花坛，剩下铺草。草地有多大？",
+      "options": [
+        "160平方米。",
+        "136平方米。",
+        "296平方米。",
+        "112平方米。"
+      ],
+      "correct": 1,
+      "hint": "给整块梯形和花坛各列一个面积算式，然后确定哪部分还没有铺草。",
+      "feedback": "整块梯形面积为(12＋20)×10÷2＝160平方米，花坛占24平方米，草地还有136平方米。"
+    },
+    {
+      "id": "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region.r136-g5-transfer",
+      "topic": "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一块梯形草地的上下底是18米、30米，高12米。设计图中水池占24平方米，步道占16平方米。二者覆盖范围都在同一块地内，并有8平方米重叠。实际剩余可铺草的地方有多大？",
+      "options": [
+        "248平方米。",
+        "256平方米。",
+        "264平方米。",
+        "288平方米。"
+      ],
+      "correct": 1,
+      "hint": "先找整块地面积和水池、步道共同占用的面积。重叠区域只从草地扣一次。",
+      "feedback": "整块地面积为288平方米，内部设施合计占24＋16－8＝32平方米，草地剩256平方米。"
     }
   ]
 }

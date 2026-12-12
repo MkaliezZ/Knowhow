@@ -129,3 +129,6 @@
 | 第一单元任务四 · 编古典诗词鉴赏集 | [20](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/25.jpg) | 按统一分类编诗词鉴赏集 |
 | 第二单元写作指导 · 语言的锤炼 | [70](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/75.jpg) | 比较自我解释改变后反复保持的情绪 |
 | 第14课 · 学习提示 | [112](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/117.jpg) | 用史料核对科学史文章的因果概括 |
+| 第三单元任务二第2项 · 以不同形式展示章法 | [89](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/94.jpg) | 用段落关系给古代散文的章法图加注 |
+| 第三单元写作指导 · 说真话，抒真情 | [90](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/95.jpg) | 按写作体裁处理真实经历和合理虚构 |
+| 第四单元任务三第2项 · 修订读书报告 | [114](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/119.jpg) | 用材料的证明作用决定读书报告的增删 |

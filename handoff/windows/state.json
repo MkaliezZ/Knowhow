@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_core_reading_and_correct_historical_source",
+  "latest_verified_batch": "extend_math_chinese_biology_and_civics_textbook_practice",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -75908,8 +75908,346 @@
       }
     ]
   },
+  "extend_math_chinese_biology_and_civics_textbook_practice": {
+    "baseline_commit": "311caa25e7361739e73c90bbbc1b9fc2269377cd",
+    "previous": {
+      "topics": 24611,
+      "diagnostic_questions": 133574,
+      "links": 34909,
+      "cross_subject_links": 5570
+    },
+    "current": {
+      "topics": 24624,
+      "diagnostic_questions": 133601,
+      "links": 34938,
+      "cross_subject_links": 5584
+    },
+    "activities": 15,
+    "scope": "数学、语文、生物、道德与法治增补原页选练。",
+    "priority_nine": {
+      "topics": 8588,
+      "paired": 8588,
+      "diagnostic_questions": 99375
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 2,
+    "strict_book_gaps_before": 1714,
+    "strict_book_gaps_after": 1712,
+    "closures_by_subject": {
+      "生物": 2
+    },
+    "volume_coverage": {
+      "priority_nine": 204,
+      "other_eight": 1508
+    },
+    "sources": {
+      "math": {
+        "proof": {
+          "freeze": "e753fdaac7b620be7a36bd43ca3e43a50bc48dd1be49d0b06559778121c571c4",
+          "append": "4b2340e36fb935345afe6f0a140edf162e6a94ac9401ebdd51ab30cdd6af84c4",
+          "verified": "d53c5b2311458420c02f9fe8ae7e04fa0a8b7523d8cfafdcdbb0b0f76199a281",
+          "activities": 4,
+          "new_questions": 8,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/9.jpg",
+            "printed_page": 4,
+            "file_page": 9,
+            "sha256": "4731ed90f3d1c5e119bc7e0408fa20b10cf39e49c3c8d9c07ee138ec3b8aeb10"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/10.jpg",
+            "printed_page": 5,
+            "file_page": 10,
+            "sha256": "c8e964d038e10ac31f49b749f6944f9b527b11bb2f8104a26addf4c3e24251e5"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/72.jpg",
+            "printed_page": 67,
+            "file_page": 72,
+            "sha256": "152f90b8cdcc2e4b8b0f7a570010c34009a50b55affcd6570586b62df89efd1b"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/94.jpg",
+            "printed_page": 89,
+            "file_page": 94,
+            "sha256": "2ef69cbd0535df043eecadd68bec6ceaceaf86c462f8dcd808d80bb03de75214"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "人教版（2022课标）",
+            "volume": "五年级上册",
+            "registered_topics": 65,
+            "observation_only": 0,
+            "with_page_reference": 65,
+            "with_page_anchored_practice": 65,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 10,
+        "cross_subject_links": 4
+      },
+      "chinese": {
+        "proof": {
+          "freeze": "bf563306bdc5fbf89a4f1424302bd2b1f9811cbfa26e20345413560b2d2b3c7b",
+          "append": "22c7b63207abdc08390436d3104d974f67f878a0d56bd85ebc14bcaa247d266a",
+          "verified": "5c7f34014434b12ca72e6a20f7c1a2592652bfec9f1e1ebcf72aba771dbe6c7f",
+          "activities": 3,
+          "new_questions": 6,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/119.jpg",
+            "printed_page": 114,
+            "file_page": 119,
+            "sha256": "9854478d9cef42a646dddf2d726ab9f060366bd2e6a2d76636702ef49605c99c"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/94.jpg",
+            "printed_page": 89,
+            "file_page": 94,
+            "sha256": "92d74fca60bfa760897af9c8a9d801c72776ba4dc4112dca705243777395d93b"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/95.jpg",
+            "printed_page": 90,
+            "file_page": 95,
+            "sha256": "8179bd9ef702051df908834574d37e46e517ddeb8f8794adc701dfa4867e9ca8"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "语文",
+            "edition": "统编高中语文（2019年审定）",
+            "volume": "选择性必修下册",
+            "registered_topics": 59,
+            "observation_only": 0,
+            "with_page_reference": 59,
+            "with_page_anchored_practice": 59,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 5,
+        "cross_subject_links": 2
+      },
+      "biology": {
+        "proof": {
+          "freeze": "6ac567e7c8e3a8c44ef0def3d2a27bc376236e741bc98d09bef029bca32fd7be",
+          "append": "9537417b0f15541efc40e3a363609fa889a3e80cfb333b0fd2db191adb965a00",
+          "verified": "cfedc06ea818f45913ab42d7110ede467a4e7abf8ce3590c900d9ed8c74fa3d5",
+          "activities": 4,
+          "new_questions": 5,
+          "reused_questions": 3,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/61.jpg",
+            "printed_page": 52,
+            "file_page": 61,
+            "sha256": "3056c7d0ab4fbcc3b4bf1005b1a58fffbbe55349e7c7759c9d5c490eb67fc6e9"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/86.jpg",
+            "printed_page": 77,
+            "file_page": 86,
+            "sha256": "42e3f27e5d5f91de7bab105487240d3a669b2eb4fe76cebfaa07b2b3a3725f34"
+          },
+          {
+            "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371%2Fjournal.pbio.2005282&type=printable#page=2",
+            "printed_page": 2,
+            "file_page": 2,
+            "sha256": "cc3be1d14dd1059d36d0d3f4c108f76e74b1a9dde41b16307bb6833b1d631b07"
+          },
+          {
+            "url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0130801&type=printable#page=2",
+            "printed_page": 2,
+            "file_page": 2,
+            "sha256": "485448de7e9b265edd9e2515fb708d07fe56e322922a44dd3880e33168d76438"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "人教版",
+            "volume": "选择性必修2 生物与环境",
+            "registered_topics": 86,
+            "observation_only": 0,
+            "with_page_reference": 86,
+            "with_page_anchored_practice": 86,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "研究者公开的溪流生态原始研究",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "研究者关于独立重复的统计教学文献",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 3,
+            "observation_only": 0,
+            "with_page_reference": 3,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": [
+              "biology.biotech-cell-batch-passage-and-comparability-records",
+              "biology.biotech-readout-normalization-positive-negative-and-replication"
+            ]
+          }
+        ],
+        "new_links": 6,
+        "cross_subject_links": 4
+      },
+      "civics": {
+        "proof": {
+          "freeze": "7ad8d9f6453d3fdf2e44d05bd38d70a6ab09c5c700db5760bf2202e5bf584cd7",
+          "append": "8124b3fa2e447b55e5bf444bf656e20a9ddf7b31c8dbaa726955e10c613708a5",
+          "verified": "afe17e9490ac57dfa19cbb7325a262d8da9fc73acbaf008600c15d93ff065186",
+          "activities": 4,
+          "new_questions": 8,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/63.jpg",
+            "printed_page": 56,
+            "file_page": 63,
+            "sha256": "50ce218601a966af64464bde278886fbea4303f2cd6573a06eca199056b0b550"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/86.jpg",
+            "printed_page": 79,
+            "file_page": 86,
+            "sha256": "025ea90893992f0f2a65c25164a1bf31484c12e55a4855c4748aec2a2f8ac8eb"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/107.jpg",
+            "printed_page": 100,
+            "file_page": 107,
+            "sha256": "aca2622cc71a5bd1c5508214d36baa6d5347c8c0a75db37c42f4cc644f9ff2e2"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/39.jpg",
+            "printed_page": 32,
+            "file_page": 39,
+            "sha256": "8bb3997f6d233e8d7d36a9b161760fecac3c078547d05eaf49dca10efde92cc2"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "道德与法治",
+            "edition": "统编版道德与法治（按2022年版课标修订）",
+            "volume": "八年级上册",
+            "registered_topics": 15,
+            "observation_only": 0,
+            "with_page_reference": 15,
+            "with_page_anchored_practice": 15,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "道德与法治",
+            "edition": "统编版道德与法治（按2022年版课标修订）",
+            "volume": "八年级下册",
+            "registered_topics": 31,
+            "observation_only": 0,
+            "with_page_reference": 31,
+            "with_page_anchored_practice": 31,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 8,
+        "cross_subject_links": 4
+      }
+    },
+    "new_topics": 13,
+    "new_questions": 27,
+    "new_links": 29,
+    "cross_subject_links": 14,
+    "reused_questions": 3,
+    "question_types": {
+      "choice": 30
+    },
+    "retained_source_scope": "按同版教材或明确页码的原材料核对。",
+    "verification": {
+      "release_sha256": "ec463b2573f34b3fb85be047f019ca6c3564c574654ee12a1c0af14755d5ed87",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 318,
+        "interrupted": 15,
+        "edges": 29,
+        "activities": 15,
+        "correct_grades": 60,
+        "incorrect_grades_with_feedback": 30,
+        "completed_corrected_retries": 15,
+        "resumed_after_restart": 15,
+        "browser_graded": 30,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 15,
+        "browser_history_resumed": 15,
+        "separate_platform_and_direct_url": 13,
+        "sole_direct_url": 2
+      },
+      "browser_run_totals": {
+        "cases": 29,
+        "grades": 58,
+        "reused_media_playback_events": 0,
+        "proof_sha256": "5bfecaaa4eaa9e6bf6039e3ebe857abf9da4e5e87e636f3cbf41359f1729e0a3"
+      },
+      "sqlite_completed": 116,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r136-qa-run-20261212-115115-679213\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 29,
+      "cross_subject_browser_checks": 14,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,575 个知识点，8,575 个已有同页基础和迁移题。按版本和册次计，九科仍有 206 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,588 个知识点，8,588 个已有同页基础和迁移题。按版本和册次计，九科仍有 204 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
