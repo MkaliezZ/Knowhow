@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "add_source_exact_concept_and_evidence_practice",
+  "latest_verified_batch": "approved_material_resources_and_classroom_reading",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -73674,8 +73674,450 @@
       "isolated_topics": 0
     }
   },
+  "approved_material_resources_and_classroom_reading": {
+    "baseline_commit": "b42dcc2952fead33aff9610d5cc733b6bfc10943",
+    "previous": {
+      "topics": 24566,
+      "diagnostic_questions": 133433,
+      "links": 34789,
+      "cross_subject_links": 5513
+    },
+    "current": {
+      "topics": 24567,
+      "diagnostic_questions": 133449,
+      "links": 34801,
+      "cross_subject_links": 5519
+    },
+    "activities": 15,
+    "scope": "英语、物理、化学、生物、地理、历史增补原页和资料选练。",
+    "priority_nine": {
+      "topics": 8531,
+      "paired": 8531,
+      "diagnostic_questions": 99223
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 12,
+    "strict_book_gaps_before": 1751,
+    "strict_book_gaps_after": 1739,
+    "closures_by_subject": {
+      "英语": 7,
+      "历史": 2,
+      "地理": 2,
+      "生物": 1
+    },
+    "volume_coverage": {
+      "priority_nine": 231,
+      "other_eight": 1508
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "5358545e2be486bccd2c2cd7b5b799a2ae9de242b06d65290018e5bb297570b8",
+          "append": "64662dde4392478b42dd41edb558c5d84e38bb50cbb8ebe57c5acfdf9a1666af",
+          "verified": "d0c64d5edfa528ea2456d2084cb5a5ae2c3ae69b316c8bfce0b00c8c90596420",
+          "activities": 7,
+          "new_questions": 7,
+          "reused_questions": 7,
+          "closed_existing_book_gaps": 7
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/52.jpg",
+            "printed_page": 45,
+            "file_page": 52,
+            "sha256": "e6e2eb46b40b82996cab384f4e4b429833751848960e4e7076eb4d33a96e79a7"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/67.jpg",
+            "printed_page": 58,
+            "file_page": 67,
+            "sha256": "e14c387d2647414ba0e6441b9ac960756883cbcab4e0745040ac7321f94ec310"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/74.jpg",
+            "printed_page": 69,
+            "file_page": 74,
+            "sha256": "252fbf38ccacaa33f6bcff880d9b530b5abdaf05e82abf18d3f26f2b44ed450f"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/54.jpg",
+            "printed_page": 47,
+            "file_page": 54,
+            "sha256": "d4a9b8e22a8dbb6b0b822444cf3a631ff9c87484c210a05a663fb988ff13f032"
+          },
+          {
+            "url": "https://elearning.reb.rw/pluginfile.php/11977/mod_resource/content/2/English%20S6%20SB.pdf#page=20",
+            "printed_page": 6,
+            "file_page": 20,
+            "sha256": "164fdf990eead5fd4c43b5da3f531166ba63ab07848df9b3520a609b30e6b8d0"
+          },
+          {
+            "url": "https://elearning.reb.rw/pluginfile.php/11977/mod_resource/content/2/English%20S6%20SB.pdf#page=20",
+            "printed_page": 6,
+            "file_page": 20,
+            "sha256": "164fdf990eead5fd4c43b5da3f531166ba63ab07848df9b3520a609b30e6b8d0"
+          },
+          {
+            "url": "https://elearning.reb.rw/pluginfile.php/86875/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S5-SB.pdf#page=178",
+            "printed_page": 170,
+            "file_page": 178,
+            "sha256": "d3ce9a5e52ef5f9e06f4999396ef1ff1b4809b551e71fe92565df5052345be39"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "实用类",
+            "registered_topics": 9,
+            "observation_only": 0,
+            "with_page_reference": 7,
+            "with_page_anchored_practice": 7,
+            "missing_practice_topic_ids": [
+              "english.visitor-service-plan-accessible-substitute-and-confirm-booking",
+              "english.workplace-change-log-trace-version-owner-and-acknowledgment"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版 PEP（三年级起点·新教材）",
+            "volume": "四年级下册",
+            "registered_topics": 67,
+            "observation_only": 0,
+            "with_page_reference": 67,
+            "with_page_anchored_practice": 67,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版初中英语（新教材）",
+            "volume": "八年级上册",
+            "registered_topics": 112,
+            "observation_only": 0,
+            "with_page_reference": 112,
+            "with_page_anchored_practice": 112,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版高中英语（2019年版）",
+            "volume": "选择性必修第二册",
+            "registered_topics": 71,
+            "observation_only": 0,
+            "with_page_reference": 69,
+            "with_page_anchored_practice": 69,
+            "missing_practice_topic_ids": [
+              "english.daily-routines-compare-when-local-times-are-different",
+              "english.invention-brief-compare-prototypes-under-stated-constraints"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "卢旺达基础教育委员会英语文学（境外补充）",
+            "volume": "Literature in English, Student Book, Senior Five",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "英语",
+            "edition": "卢旺达教育委员会英语（境外补充）",
+            "volume": "English Senior Six Student Book (2019)",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 2,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "physics": {
+        "proof": {
+          "freeze": "91db3a1fd2b0c2516a349a6fec70c69264d44b4032ef985234fcddcd427f2776",
+          "append": "aacf9f9f91e0f24e17b8196ef2708db58cf564c9d9bbe2d085c22974caf1c407",
+          "verified": "aeeae2050ec6ed4c7ae0497efff85c9b723c54ba4e4411b6b69bd6ec8ffb8b15",
+          "activities": 2,
+          "new_questions": 2,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2022/05/STScI-01G3BRDQACGQ2MY6083X8QXPK1.pdf#page=54",
+            "printed_page": 54,
+            "file_page": 54,
+            "sha256": "1554e96b4e3f5a6ccc331eaede4c91d62ae46b2bbcae5096df2130b011764382"
+          },
+          {
+            "url": "https://docs.nlr.gov/docs/fy22osti/81698.pdf#page=11",
+            "printed_page": 2,
+            "file_page": 11,
+            "sha256": "9997593000dd1f49d4b3dd4bfaf6aea0b52b4c783f8c527f10854b8bfd348359"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "物理",
+            "edition": "哈勃任务档案（SH0ES团队预印本）",
+            "volume": "A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km s⁻¹ Mpc⁻¹ Uncertainty",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "物理",
+            "edition": "美国国家可再生能源实验室（高中选修资料）",
+            "volume": "Renewable Portfolio Standard Assessment for Alaska’s Railbelt",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 3,
+        "cross_subject_links": 1
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "c695ab39b3cd28c7753d147025cd26ce42e3d530b6a4118e565d732bb87a0458",
+          "append": "2ac668840ae6458a1c0eeed5ff902ef83cf2ea723d37ad50e4fcdec1a7a7033f",
+          "verified": "09c7c84551446b6ac5870510cb4a3ca736a013199fad33b9857f46f8564a5a33",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/12.jpg",
+            "printed_page": 7,
+            "file_page": 12,
+            "sha256": "fe74139f1e50a1f38137270a34948043a4637d6f3ab08e80b79920f8cfcc6b04"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "化学",
+            "edition": "人教版（2022课标）",
+            "volume": "九年级下册",
+            "registered_topics": 78,
+            "observation_only": 0,
+            "with_page_reference": 78,
+            "with_page_anchored_practice": 78,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "d66bcd8922246ad32a9b82dce67091748aa355061fea0cda93def9bb9dd79673",
+          "append": "0e259e1cfc73eaf2e70357fa9661a1dc0673867f1501e394a31df5ecc3226702",
+          "verified": "c44d539dff109e2987519718f9ce1816f4b22d1527ecf3cbcbf3a5a4eda9a67b",
+          "activities": 1,
+          "new_questions": 1,
+          "reused_questions": 1,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/13.jpg",
+            "printed_page": 8,
+            "file_page": 13,
+            "sha256": "f703b8b45a724afa636b2e5b3611e400e36447c146c0efd0645f5ffcd64e7dbf"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "人教版（高中选修跨册阅读）",
+            "volume": "八年级上册",
+            "registered_topics": 3,
+            "observation_only": 0,
+            "with_page_reference": 3,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": [
+              "biology.elective-immunization-record-eligible-denominator"
+            ]
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 1
+      },
+      "geography": {
+        "proof": {
+          "freeze": "a347612ea7738912bd7e19501c0467933f4e0fe8678680138a0c6ec46db3730e",
+          "append": "b890cf32bdfc387cfdc690bc6ed8032931f3fe801d4a759648877d8774fa091e",
+          "verified": "66ae4813cadbefafa117c58901a17c7514843a7c8caa07a72da2a1d3f750e573",
+          "activities": 2,
+          "new_questions": 2,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/283ad3a1-55a2-4f2f-a3ac-029819a23d1f#page=60",
+            "printed_page": 52,
+            "file_page": 60,
+            "sha256": "796cbe1fae34545b256c4d2b89c77d7c9746d65acef51f75cfa469ed203fefac"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/283ad3a1-55a2-4f2f-a3ac-029819a23d1f#page=65",
+            "printed_page": 57,
+            "file_page": 65,
+            "sha256": "796cbe1fae34545b256c4d2b89c77d7c9746d65acef51f75cfa469ed203fefac"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "湘教版（普通高中）",
+            "volume": "选择性必修3 资源、环境与国家安全",
+            "registered_topics": 14,
+            "observation_only": 0,
+            "with_page_reference": 14,
+            "with_page_anchored_practice": 14,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "history": {
+        "proof": {
+          "freeze": "ba2d79f6521179e128f660827f294a729b160f1ec4e508fc451a38d169794b4f",
+          "append": "90ba29a4288dffcc1eb081caf25757803485a988896c57434a5ddd0cfa079b0b",
+          "verified": "ad81337c61f82e92734e45792b9f9ff55c496a0282697ffff14771f783c2bc82",
+          "activities": 2,
+          "new_questions": 2,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://s3-us-west-1.amazonaws.com/ptab-filings%2FIPR2015-01453%2F2014#page=4",
+            "printed_page": 4,
+            "file_page": 4,
+            "sha256": "6018b84fb1ec0d3ad8511d6d31374349313b680d498a9075fcf98b649971e35c"
+          },
+          {
+            "url": "https://www.cnbksy.com/public/common/pdf/xwb.pdf#page=5",
+            "printed_page": 5,
+            "file_page": 5,
+            "sha256": "cd74861ba4b2e46ea3866946d5398f01908a6a7d0da9955d49c38f968dce1b95"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "历史",
+            "edition": "上海图书馆（补充资料）",
+            "volume": "全国报刊索引",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "历史",
+            "edition": "互联网档案馆（选修档案检索）",
+            "volume": "网页时光机使用手册",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      }
+    },
+    "new_topics": 1,
+    "new_questions": 16,
+    "new_links": 12,
+    "cross_subject_links": 6,
+    "reused_questions": 14,
+    "question_types": {
+      "choice": 30
+    },
+    "retained_source_scope": "逐项核对同版教材印刷页和配套原始资料。",
+    "verification": {
+      "release_sha256": "e691bdbe55736ef671cb4fb6be3a32abddc55b8ed78943dd8b4adbe4112100a2",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 289,
+        "interrupted": 15,
+        "edges": 12,
+        "activities": 15,
+        "correct_grades": 60,
+        "incorrect_grades_with_feedback": 30,
+        "completed_corrected_retries": 15,
+        "resumed_after_restart": 15,
+        "browser_graded": 30,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 15,
+        "browser_history_resumed": 15,
+        "separate_platform_and_direct_url": 15,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 20,
+        "grades": 40,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "20c2d9bacf6674e0a8d0bbc0f5bbdee29946497d5756f0e16cecfe66c40ce80c"
+      },
+      "sqlite_completed": 80,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r130-qa-run-20261212-095840-122616\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 12,
+      "cross_subject_browser_checks": 6,
+      "linked_components": 1,
+      "isolated_topics": 0
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,530 个知识点，8,530 个已有同页基础和迁移题。按版本和册次计，九科仍有 243 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,531 个知识点，8,531 个已有同页基础和迁移题。按版本和册次计，九科仍有 231 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

@@ -28460,6 +28460,21 @@
             "biology.elective-distinguish-spot-noise-from-personal-exposure.elective-11-basic",
             "biology.elective-distinguish-spot-noise-from-personal-exposure.elective-11-transfer"
           ]
+        },
+        {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "八年级上册",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修阅读 · 职业规划前瞻",
+          "chapter": "职业病与防控 · 第8页 · 区分一次定点读数和整班记录",
+          "location": "八年级上册印刷第8页“耳和听觉”介绍噪声和长期处于噪声环境的影响。配套公开资料区分工作场所的定点读数和人员全班记录。练习用模拟记录理解两者证据范围。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5a29010d-b2f0-4bf0-9e05-e311168cd929&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/13.jpg",
+          "diagnostic_questions": [
+            "biology.elective-distinguish-spot-noise-from-personal-exposure.r130-basic",
+            "biology.elective-distinguish-spot-noise-from-personal-exposure.elective-11-transfer"
+          ]
         }
       ]
     },
@@ -38283,6 +38298,12 @@
       "unlocks": "biology.ecology-protection-baseline-reference-different-goals",
       "strength": "helpful",
       "reason": "先区分野外后代和人工繁育总量，再围绕珙桐原生境的更新目标设计同范围、跨年份的参照观测。"
+    },
+    {
+      "prerequisite": "math.compare-estimates-from-consistent-units-and-windows",
+      "unlocks": "biology.elective-distinguish-spot-noise-from-personal-exposure",
+      "strength": "helpful",
+      "reason": "先在数学中对齐统计时段和记录口径，再检验一次定点观察与个人整班记录是否能用于同一个比较。"
     }
   ],
   "questions": [
@@ -82099,6 +82120,23 @@
       "hint": "按同一对象、同一演示前后找对应观察。",
       "feedback": "位置变化是观察主张。日期、对象和对应位置能让读者判断记录是否支持它，角色图负责解释术语。",
       "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.elective-distinguish-spot-noise-from-personal-exposure.r130-basic",
+      "topic": "biology.elective-distinguish-spot-noise-from-personal-exposure",
+      "type": "choice",
+      "prompt": "教材比较了持续处在噪声环境与突然受到很强声音的情形。展馆记录在机器旁定点测了10分钟，工作人员整班要在两个房间轮换。哪项判断符合这份记录的范围？",
+      "options": [
+        "定点读数说明被测时间和地点的声音状况，比较两人的整班记录还需相应的地点和时长。",
+        "把设备旁10分钟的读数仿照每人相同时间复制，便是每人的整班记录。",
+        "定点读数能说明工作人员过去每个班次的全部暴露。",
+        "只要知道每人经过哪个房间，从不需要核对停留时间。"
+      ],
+      "correct": 0,
+      "hint": "先区分哪个对象被记录，并核对记录时段是否覆盖要判断的范围。",
+      "feedback": "短时定点记录缺两个房间的暴露及停留时长，只能描述被测的位置和时段。整班比较需要覆盖个人所在环境与时段的记录。",
+      "transfer": false,
       "textbook_only": true
     }
   ]

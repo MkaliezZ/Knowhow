@@ -57,3 +57,7 @@
 | 活动所在的栏目 | 来源位置 | 知识点 |
 | --- | --- | --- |
 | 外观相近的弄蝶 | [论文印刷第 14812 页 · 摘要比较成蝶外观、幼虫特征和取食植物。练习图卡为课堂模拟，仅据可见与已给证据评价分类。](https://dnabarcoding101.org/files/references/Butterflies.pdf#page=1) | 用已有简化图核查外观一致和单一来源的不同强度 |
+
+## 工作时段与定点噪声记录
+
+八上第8页说明噪声与听觉的联系。高中选修题组从定点栏目读出位置与时段，再核对个人记录是否覆盖整班。题中数字和职业场景均为模拟材料。 [八上第8页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/13.jpg) · [NIOSH 资料原文](https://www.cdc.gov/niosh/noise/prevent/understand.html)

@@ -15003,6 +15003,21 @@
             "geography.china-lithium-resource-types-belt-and-development-stage.resource-security-basic",
             "geography.china-lithium-resource-types-belt-and-development-stage.q3"
           ]
+        },
+        {
+          "name": "湘教版（普通高中）",
+          "volume": "选择性必修3 资源、环境与国家安全",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第三节 矿产资源与国家安全",
+          "chapter": "第三节 矿产资源与国家安全 · 第57页 · 按勘查、加工和供应区分产业环节",
+          "location": "印刷第57页。教材的矿产名录把锂列为金属矿产，活动要求调查上、中、下游。中国地质调查局另提供找矿记录，区分资源发现和当年已供货。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=283ad3a1-55a2-4f2f-a3ac-029819a23d1f&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://jks-ai.bdfz.net/pdf/283ad3a1-55a2-4f2f-a3ac-029819a23d1f#page=65",
+          "diagnostic_questions": [
+            "geography.china-lithium-resource-types-belt-and-development-stage.r130-publisher-page-basic",
+            "geography.china-lithium-resource-types-belt-and-development-stage.q3"
+          ]
         }
       ]
     },
@@ -15055,6 +15070,21 @@
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f07377f5-2ced-4d59-a59d-fe3b37800ead&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
             "geography.battery-lithium-recycling-lead-time-and-primary-supply.resource-security-basic",
+            "geography.battery-lithium-recycling-lead-time-and-primary-supply.q3"
+          ]
+        },
+        {
+          "name": "湘教版（普通高中）",
+          "volume": "选择性必修3 资源、环境与国家安全",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第三节 矿产资源与国家安全",
+          "chapter": "第三节 矿产资源与国家安全 · 第52页 · 分清回收材料来源与实际供应",
+          "location": "印刷第52页。教材用旧手机引出材料回收。IEA原报告第64文件页区分制造边角料和报废车辆的电池回收来源及时间。把材料入用、退役和合格供给区分开。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=283ad3a1-55a2-4f2f-a3ac-029819a23d1f&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://jks-ai.bdfz.net/pdf/283ad3a1-55a2-4f2f-a3ac-029819a23d1f#page=60",
+          "diagnostic_questions": [
+            "geography.battery-lithium-recycling-lead-time-and-primary-supply.r130-publisher-page-basic",
             "geography.battery-lithium-recycling-lead-time-and-primary-supply.q3"
           ]
         }
@@ -46073,6 +46103,18 @@
       "unlocks": "geography.stratospheric-ozone-latitude-season-and-recovery-evidence",
       "strength": "helpful",
       "reason": "先在海冰记录中用相同月份和足够长的序列排除季节差异，再把这一判据用于南极臭氧面积和柱总量。"
+    },
+    {
+      "prerequisite": "math.percent-successive-changes-update-base",
+      "unlocks": "geography.battery-lithium-recycling-lead-time-and-primary-supply",
+      "strength": "helpful",
+      "reason": "依次核对退役、收集和合格产出各自的分母，可防止把一个阶段的总量当作下一阶段已经实现的供应。"
+    },
+    {
+      "prerequisite": "geography.distinguish-ore-grade-and-contained-metal-from-recovered-output",
+      "unlocks": "geography.china-lithium-resource-types-belt-and-development-stage",
+      "strength": "helpful",
+      "reason": "先把地质资源、组分含量与观测到的产出分开，再读成矿带和项目阶段，避免把发现范围直接折算成供应。"
     }
   ],
   "questions": [
@@ -112257,6 +112299,40 @@
       "feedback": "交通线路只是机会的一环。接驳、仓储和通关会影响货物能否赶上班列，实际发货及收益记录才可进一步检验产区获得的机会。",
       "transfer": false,
       "textbook_only": true
+    },
+    {
+      "id": "geography.battery-lithium-recycling-lead-time-and-primary-supply.r130-publisher-page-basic",
+      "type": "choice",
+      "topic": "geography.battery-lithium-recycling-lead-time-and-primary-supply",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "课堂资料把可回收材料分成当期生产边角料和使用几年后退役的电池。若今年新装电池变多，短期回收产量为什么不能按新装量立刻上调？",
+      "options": [
+        "新装电池要经过使用和退役才可能进入回收，眼下应按实际收集的来源和合格产出估算。",
+        "产品一装入设备，就同时成为当期回收原料。",
+        "退役材料、制造边角料和再生产品可直接相加求产量。",
+        "只算有多少辆车新装电池，无需核对退役批次。"
+      ],
+      "correct": 0,
+      "hint": "按来源分别核对材料何时可以实际进入回收环节。",
+      "feedback": "新投入使用的电池留在使用环节。它们何时退役、是否收集以及实际合格产出决定何时能补充供应。"
+    },
+    {
+      "id": "geography.china-lithium-resource-types-belt-and-development-stage.r130-publisher-page-basic",
+      "type": "choice",
+      "topic": "geography.china-lithium-resource-types-belt-and-development-stage",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "根据教材矿产名录，锂属于金属矿产。地质调查又报告某硬岩成矿带新增发现。要完成教材的上中下游探究，怎样在报告里使用这两条资料？",
+      "options": [
+        "从矿产名录直接读出每座矿的今年产量。",
+        "把成矿带全长写成已开采矿山的面积。",
+        "记录锂的资源类别和发现范围，再单列各地项目阶段和实际供应数据。",
+        "把储量、炼制量和消费者购买量相加归为资源量。"
+      ],
+      "correct": 2,
+      "hint": "名录和勘查资料先回答种类与发现位置，再找能证明实际开发阶段的记录。",
+      "feedback": "资源类别与地质发现用于定位上游。材料如何进入加工与消费，要分阶段核对投产及真实供应记录。"
     }
   ]
 }

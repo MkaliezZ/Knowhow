@@ -77493,6 +77493,21 @@
             "english.farm-observation-chart-keep-conditions.textbook-plantdiary-basic",
             "english.farm-observation-chart-keep-conditions.textbook-plantdiary-transfer"
           ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "volume": "四年级下册",
+          "band": "小学",
+          "unit": "Unit 6 From farm to table",
+          "chapter": "Unit 6 From farm to table · 印刷第69页 · 用英语记录同种植物的时间和浇水条件",
+          "location": "印刷第69页阅读材料把播种季节、每周浇水和采摘季节分别写清。练习接续这一记录方式，在原创卡片上明确相同的观察天数和已知条件。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=18b54350-f833-4b5c-a1b9-ebbf02cf4545&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/74.jpg",
+          "diagnostic_questions": [
+            "english.farm-observation-chart-keep-conditions.r130-p4-69-source-basic",
+            "english.farm-observation-chart-keep-conditions.q3"
+          ],
+          "grade": 4
         }
       ]
     },
@@ -114600,6 +114615,21 @@
             "english.map-scale-label-versus-unscaled-picture-in-english.q3"
           ],
           "grade": 11
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第二册",
+          "band": "高中",
+          "unit": "Unit 4 Journey Across a Vast Land",
+          "chapter": "Unit 4 Journey Across a Vast Land · 印刷第45页 · 核对旅程示意图给出的地名与距离",
+          "location": "印刷第45页活动2要求在加拿大地图上标出旅行路线，地图列城市和水域名称，未给比例尺或交通时长。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/52.jpg",
+          "diagnostic_questions": [
+            "english.map-scale-label-versus-unscaled-picture-in-english.r130-s2-45-source-basic",
+            "english.map-scale-label-versus-unscaled-picture-in-english.q3"
+          ],
+          "grade": 11
         }
       ]
     },
@@ -122776,6 +122806,21 @@
             "english.graduation-reflect-on-one-skill-and-evidence.q1",
             "english.graduation-reflect-on-one-skill-and-evidence.pep9lower-source-p50-transfer"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "八年级上册",
+          "band": "初中",
+          "unit": "Unit 6 Plan for Yourself",
+          "chapter": "Unit 6 Plan for Yourself · 印刷第58页 · 为英语反思写出证据和下一步",
+          "location": "印刷第58页依次给出最初数学考试失利、老师帮助练习和期末A。题目把前后记录写成英语反思，并补一项可执行的下一步。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5700edda-c4c1-11ea-29c4-8fe2c1ca7beb&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/67.jpg",
+          "diagnostic_questions": [
+            "english.graduation-reflect-on-one-skill-and-evidence.r130-jun8s-58-source-basic",
+            "english.graduation-reflect-on-one-skill-and-evidence.q4"
+          ],
+          "grade": 8
         }
       ]
     },
@@ -486335,6 +486380,57 @@
       "type": "choice",
       "transfer": false,
       "textbook_only": true
+    },
+    {
+      "id": "english.map-scale-label-versus-unscaled-picture-in-english.r130-s2-45-source-basic",
+      "topic": "english.map-scale-label-versus-unscaled-picture-in-english",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "第45页给出带城市名称的加拿大简图，让学生画出旅程路线。图上没有比例尺。只据这幅图，哪句英文路线说明准确？",
+      "options": [
+        "The map marks Montreal and Halifax, but it gives no scale for measuring the route.",
+        "One centimetre on the map means 50 kilometres.",
+        "The two cities are a one-hour train ride apart.",
+        "Every space between the marked cities stands for the same distance."
+      ],
+      "correct": 0,
+      "hint": "先看图上是否标了距离单位或比例尺，再核对选项。",
+      "feedback": "城市标注可以帮助找位置和画路线。图上没有把图距换为实地距离的依据。"
+    },
+    {
+      "id": "english.graduation-reflect-on-one-skill-and-evidence.r130-jun8s-58-source-basic",
+      "topic": "english.graduation-reflect-on-one-skill-and-evidence",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "第58页的人物起初数学考试失利，跟老师练习后在期末得到A。哪条英文反思既保留了前后证据，又加上了具体下一步？",
+      "options": [
+        "I got better, so I will never need to practise again.",
+        "I failed the first exam and got an A in the final. Next week I will review the questions I still miss.",
+        "I got an A before my teacher helped me.",
+        "My teacher got an A, so everyone improved."
+      ],
+      "correct": 1,
+      "hint": "找原页给出的两次考试结果，再看下一步是否说明要做什么。",
+      "feedback": "原页交代从初次失利到期末A。第二项保留先后结果，并给出课文以外的具体复盘行动。"
+    },
+    {
+      "id": "english.farm-observation-chart-keep-conditions.r130-p4-69-source-basic",
+      "topic": "english.farm-observation-chart-keep-conditions",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "第69页的家庭小菜园记录写到春天种番茄、每周浇水和夏天采摘。两组同学想比较两盆番茄长了多少，哪两条记录可以先按同样的天数直接比较？",
+      "options": [
+        "A: tomato, Day 8, 9 cm; B: carrot, Day 8, 6 cm.",
+        "A: tomato, Day 8, 9 cm; B: tomato, Day 3, 6 cm.",
+        "A: tomato, Day 8, 9 cm; B: tomato, Day 8, 6 cm. Both were watered each week.",
+        "A: tomato, 9 cm; B: tomato, 6 cm. No one recorded the days."
+      ],
+      "correct": 2,
+      "hint": "对照植物名称、观察日数和已记录的浇水条件。",
+      "feedback": "第三项保留同种植物的同一天读数，也注明两个小组使用相同的浇水频率。能比较观察高度，不能由此确认哪种条件造成差异。"
     }
   ]
 }

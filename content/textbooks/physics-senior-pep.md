@@ -248,3 +248,8 @@ Energy Kids 高中阅读单《Distributed Energy》把用电侧的发电与储�
 ## 超导的两类观测证据
 
 美国能源部科学办公室的概念读物可与杰斐逊实验室公开展板对读。用电阻曲线和排磁观测判断材料是否经历超导转变。 [PDF文件第1页（原件无印刷页码）](https://www.jlab.org/sites/default/files/magnet-group/training-presentations/superconductivity.pdf#page=1)
+
+## 能源转换与宇宙学观测资料选练
+
+- NASA 任务发布页所附 SH0ES 团队预印本印刷第54页给出近邻测距的基线估计及含系统项的不确定度，并与依赖模型的 Planck 结果对照。同一节讨论合并测距资料时的共同依赖。 [7.4 State of the Hubble Tension第54页](https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2022/05/STScI-01G3BRDQACGQ2MY6083X8QXPK1.pdf#page=54)
+- NREL 报告印刷第2页框1并列风、潮汐和地热的资源与转换形式。能源信息署指南是框注来源，教材入口指向实际出版这份报告的 NREL。 [Text Box 1 · Definitions of Types of Renewable Energy第2页](https://docs.nlr.gov/docs/fy22osti/81698.pdf#page=11)

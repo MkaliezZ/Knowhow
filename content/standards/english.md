@@ -1272,3 +1272,15 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 | 人教版高中英语（2019年版） · 选择性必修第一册 | [印刷第30页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/37.jpg) | Unit 3 Fascinating Parks · 印刷第30页 · 区分公园路线图和距离比例 |
 | 人教版高中英语（2019年版） · 选择性必修第一册 | [印刷第42页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/49.jpg) | Unit 4 Body Language · 印刷第42页 · 用前后话语支持态度判断 |
 | 人教版初中英语（新教材） · 九年级下册 | [印刷第19页](https://q4.itc.cn/q_70/images01/20261020/38b733f605d04e86ba3fecfbd58d87c5.jpeg) | Unit 2 A Look into the Past · 印刷第19页 · 给展出的复制件写清楚标签 |
+
+## 英语原页补充选练
+
+| 册次 | 教材原页 | 选练任务 |
+| --- | --- | --- |
+| 人教版高中英语（2019年版） · 选择性必修第二册 | [印刷第45页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/52.jpg) | Unit 4 Journey Across a Vast Land · 印刷第45页 · 核对旅程示意图给出的地名与距离 |
+| 人教版初中英语（新教材） · 八年级上册 | [印刷第58页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/67.jpg) | Unit 6 Plan for Yourself · 印刷第58页 · 为英语反思写出证据和下一步 |
+| 人教版 PEP（三年级起点·新教材） · 四年级下册 | [印刷第69页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/74.jpg) | Unit 6 From farm to table · 印刷第69页 · 用英语记录同种植物的时间和浇水条件 |
+| Knowhow 高中英语校本选修 · 实用类 | [印刷第47页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/54.jpg) | 旅游英语 · 印刷第47页 · 为跨地行程分开记录路线和预计时长 |
+| 卢旺达教育委员会英语（境外补充） · English Senior Six Student Book (2019) | [印刷第6页](https://elearning.reb.rw/pluginfile.php/11977/mod_resource/content/2/English%20S6%20SB.pdf#page=20) | Unit 1 · Rwanda and the Region: Geology · 印刷第6页 · 按主持人指示处理插话并归还话轮 |
+| 卢旺达教育委员会英语（境外补充） · English Senior Six Student Book (2019) | [印刷第6页](https://elearning.reb.rw/pluginfile.php/11977/mod_resource/content/2/English%20S6%20SB.pdf#page=20) | Unit 1 · Rwanda and the Region: Geology · 印刷第6页 · 根据反方的新证据限定让步并继续比较 |
+| 卢旺达基础教育委员会英语文学（境外补充） · Literature in English, Student Book, Senior Five | [印刷第170页](https://elearning.reb.rw/pluginfile.php/86875/mod_resource/content/1/GENERAL%20EDU-Literature%20in%20english-S5-SB.pdf#page=178) | Language and tone in drama · 印刷第170页 · 用对话前情区分隐喻和反讽 |

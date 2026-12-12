@@ -33177,6 +33177,21 @@
             "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints.q1",
             "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints.q3"
           ]
+        },
+        {
+          "name": "美国国家可再生能源实验室（高中选修资料）",
+          "volume": "Renewable Portfolio Standard Assessment for Alaska’s Railbelt",
+          "band": "高中",
+          "grade": 12,
+          "unit": "Text Box 1 · Definitions of Types of Renewable Energy",
+          "chapter": "Text Box 1 · Definitions of Types of Renewable Energy · 第2页 · 为直接供热或发电选择相应的资源证据",
+          "location": "印刷第 2 页 · NREL 报告印刷第2页框1并列风、潮汐和地热的资源与转换形式。能源信息署指南是框注来源，教材入口指向实际出版这份报告的 NREL。",
+          "reader": "https://docs.nlr.gov/docs/fy22osti/81698.pdf",
+          "reference": "https://docs.nlr.gov/docs/fy22osti/81698.pdf#page=11",
+          "diagnostic_questions": [
+            "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints.r130-original-publication-basic",
+            "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints.q3"
+          ]
         }
       ]
     },
@@ -34992,6 +35007,21 @@
           "diagnostic_questions": [
             "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.nasa-hubble-distance-ladder-chain",
             "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.nasa-hubble-distinct-evidence-paths"
+          ]
+        },
+        {
+          "name": "哈勃任务档案（SH0ES团队预印本）",
+          "volume": "A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km s⁻¹ Mpc⁻¹ Uncertainty",
+          "band": "高中",
+          "grade": 12,
+          "unit": "7.4 State of the Hubble Tension",
+          "chapter": "7.4 State of the Hubble Tension · 第54页 · 辨认两种膨胀率估计各自的输入与假设",
+          "location": "印刷第 54 页 · NASA 任务发布页所附 SH0ES 团队预印本印刷第54页给出近邻测距的基线估计及含系统项的不确定度，并与依赖模型的 Planck 结果对照。同一节讨论合并测距资料时的共同依赖。",
+          "reader": "https://science.nasa.gov/missions/hubble/hubble-reaches-new-milestone-in-mystery-of-universes-expansion-rate/",
+          "reference": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2022/05/STScI-01G3BRDQACGQ2MY6083X8QXPK1.pdf#page=54",
+          "diagnostic_questions": [
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.r130-original-publication-basic",
+            "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.q4"
           ]
         }
       ]
@@ -47650,6 +47680,24 @@
       "unlocks": "physics.infer-satellite-positioning-from-signal-travel-time-geometry-and-clock-offset",
       "strength": "helpful",
       "reason": "先把等距点识别为一个圆，再在平面模型中叠合多个圆寻找符合全部距离的候选点。"
+    },
+    {
+      "prerequisite": "math.bound-a-height-estimate-from-the-angle-and-distance-intervals-of-a-trig-model",
+      "unlocks": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+      "strength": "helpful",
+      "reason": "从测角和测距范围推到估计结果的数学例子出发，给两条宇宙参数估计分别记录输入误差及传播后不确定度。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+      "strength": "helpful",
+      "reason": "先区分读数波动和需要另行追溯的系统偏差，再判断替换合理标定后参数差为何可能变化。"
+    },
+    {
+      "prerequisite": "physics.compare-energy-supply-options-for-the-same-service-and-boundary",
+      "unlocks": "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints",
+      "strength": "helpful",
+      "reason": "先明确同一用能任务的输出形式和交付时段，再核对可用的风、潮汐或地热能量链。"
     }
   ],
   "questions": [
@@ -97017,6 +97065,38 @@
       "correct": 0,
       "hint": "逐段比较用“接收时刻减发出时刻”算出的用时，注意两次都读同一只偏快的钟。",
       "feedback": "在这个简化模型中，同一个偏快的接收端时钟把两次记录的用时都加长。因此用时乘同一传播速度得到的两项距离约束都偏大。"
+    },
+    {
+      "id": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties.r130-original-publication-basic",
+      "topic": "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "阅读论文第54页汇报：近邻测距团队给出估计与包含系统项的不确定度，并与 Planck 背景观测经模型得到的结果比较。怎样记在证据表里？",
+      "options": [
+        "只记两个中心值，删掉模型和不确定度。",
+        "分开注明近邻测距及其标定、背景观测所依赖的模型，再保留各自报告的不确定度。",
+        "把两组都标成同一批天体距离的独立实测。"
+      ],
+      "correct": 1,
+      "hint": "需要能根据记录追溯每一项估计从哪类观测、哪套假设得到。",
+      "feedback": "近邻距离估计和背景推断各有输入和模型。论文给出含系统项的误差，两条记录仍保留各自的测量路径。"
+    },
+    {
+      "id": "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints.r130-original-publication-basic",
+      "topic": "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "地区拟获得冬季房屋用热。已有近地风记录、潮汐周期和能够供应热水的地热调查，电力系统记录尚不全。参照报告框1，先核哪一项可回答直接供热是否合适？",
+      "options": [
+        "核对地热供水的温度、可供时段与所需热负荷是否吻合。",
+        "只核对潮汐周期，周期稳定就等于能直接交付热水。",
+        "取海岸最强一次风速，直接当成住宅获得的热量。"
+      ],
+      "correct": 0,
+      "hint": "先辨明服务输出需要热还是电，再把已有资源条件与需求相对照。",
+      "feedback": "报告区分风、潮汐的运动能量与地热可提供的热。直接供暖应核对取热条件与需求时段。"
     }
   ]
 }

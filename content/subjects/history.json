@@ -49975,6 +49975,21 @@
             "history.born-digital-history-web-captures-versions-and-missing-content.q2",
             "history.born-digital-history-web-captures-versions-and-missing-content.sources-capture-transfer"
           ]
+        },
+        {
+          "name": "互联网档案馆（选修档案检索）",
+          "volume": "网页时光机使用手册",
+          "band": "高中",
+          "grade": 12,
+          "unit": "史料研读选练 · 网页时光机旧版FAQ",
+          "chapter": "史料研读选练 · 网页时光机旧版FAQ · 印刷第4页 · 分别记录主页、链接页和图像的抓取时间",
+          "location": "印刷第4页（PDF 第4页）。案卷保存馆方2016年公开 FAQ 的网页打印件，原页页脚保留4/5。第3—4页用同站首页和新闻子页的不同抓取日期说明回放可能跨日期，也说明正文抓取时间无法替代图像的时间。现行馆方帮助页仍解释就近捕获和无存档时的回退。",
+          "reader": "https://help.archive.org/help/using-the-wayback-machine/",
+          "reference": "https://s3-us-west-1.amazonaws.com/ptab-filings%2FIPR2015-01453%2F2014#page=4",
+          "diagnostic_questions": [
+            "history.born-digital-history-web-captures-versions-and-missing-content.r130-internet-archive-legal-faq-2016-basic",
+            "history.born-digital-history-web-captures-versions-and-missing-content.sources-capture-transfer"
+          ]
         }
       ]
     },
@@ -50645,6 +50660,21 @@
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c1becbb7-300c-4ded-9310-f4444788b998&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
             "history.republican-era-newspapers-circulation-and-everyday-reading.q1",
+            "history.republican-era-newspapers-circulation-and-everyday-reading.q3"
+          ]
+        },
+        {
+          "name": "上海图书馆（补充资料）",
+          "volume": "全国报刊索引",
+          "band": "初中",
+          "grade": 8,
+          "unit": "史料与研究方法选练 · 《新闻报》本埠附刊",
+          "chapter": "史料与研究方法选练 · 《新闻报》本埠附刊 · 印刷第5页 · 根据附送方式和发行范围解释广告读者",
+          "location": "印刷第5页（PDF 第5页）。上海图书馆《全国报刊索引》图册印刷第5页在PDF第5页左侧，说明本埠附刊主要刊广告，随主报附送且在上海本埠流通。右侧印刷第6页并列英文说明和原《新闻报附张》报头图版。练习检查能从发行办法推断的接触范围，迁移到家庭订阅和公共传阅。",
+          "reader": "https://z.library.sh.cn/next/resource/databases/1138",
+          "reference": "https://www.cnbksy.com/public/common/pdf/xwb.pdf#page=5",
+          "diagnostic_questions": [
+            "history.republican-era-newspapers-circulation-and-everyday-reading.r130-shanghai-library-sin-wan-pao-local-supplement-basic",
             "history.republican-era-newspapers-circulation-and-everyday-reading.q3"
           ]
         }
@@ -66507,6 +66537,18 @@
       "prerequisite": "history.historical-name-variants-and-person-record-disambiguation",
       "unlocks": "history.document-drafts-issued-versions-and-implementation-records",
       "reason": "先用人名、任职地点和日期区分人物记录，再判断两件文书是否对应同一奏事及不同的档案流转环节。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "it.distinguish-search-index-from-live-page",
+      "unlocks": "history.born-digital-history-web-captures-versions-and-missing-content",
+      "reason": "先分清搜索索引的记录时点和当前页面内容，再按各自时间戳核对旧网页回放中的链接与图片。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "history.distinguish-the-earliest-known-print-evidence-from-an-invention-date",
+      "unlocks": "history.republican-era-newspapers-circulation-and-everyday-reading",
+      "reason": "先判断现存广告可以证明的时间和版面，再核对报纸的附送办法及发行范围，以免从现存一页外推全部读者。",
       "strength": "helpful"
     }
   ],
@@ -148680,6 +148722,39 @@
       "correct": 1,
       "hint": "请先读题注里的“朱批日期”四个字，再给日期加栏名。",
       "feedback": "两条日期标明不同的档案环节。并列著录使读者能回查原折和录副各自的内容。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "history.born-digital-history-web-captures-versions-and-missing-content.r130-internet-archive-legal-faq-2016-basic",
+      "topic": "history.born-digital-history-web-captures-versions-and-missing-content",
+      "prompt": "课堂模拟：展览首页是8月4日的存档，从中打开详情的存档地址显示8月15日。8月4日的详情页没有找到。记录表怎么填？",
+      "options": [
+        "把两页都填成8月4日，首页链接能证明详情当日的内容。",
+        "分开记录首页的8月4日和详情的8月15日，说明暂未找到8月4日详情存档。",
+        "只留8月15日，并把它记作网站最早上线日。"
+      ],
+      "correct": 1,
+      "hint": "按实际打开的存档地址逐页读时间戳。",
+      "feedback": "链接成功只说明后一次回放可见该详情。两个时间戳分别标明两次存档，早一时点的详情仍待其他证据核对。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "history.republican-era-newspapers-circulation-and-everyday-reading.r130-shanghai-library-sin-wan-pao-local-supplement-basic",
+      "topic": "history.republican-era-newspapers-circulation-and-everyday-reading",
+      "prompt": "上海图书馆《新闻报》图册记载，本埠附刊广告居多，在上海随主报附送。读到一则附刊广告，可以直接支持哪项判断？",
+      "options": [
+        "附刊广告随主报在本埠接触到读者。实际读到多少人还需发行、阅读和传阅记录。",
+        "这则广告实际覆盖全国各地，不需要查发行范围。",
+        "主报的每一位订户都看过这则广告。",
+        "只要数出广告条数，就能得到相应商品的购买人数。"
+      ],
+      "correct": 0,
+      "hint": "分别看广告刊登在哪里、附刊怎样到达读者，以及读者是否实际看到。",
+      "feedback": "版面及发行方式能说明广告在本埠传播的渠道。个人有没有读到或购买要有额外记录。",
       "type": "choice",
       "transfer": false,
       "textbook_only": true

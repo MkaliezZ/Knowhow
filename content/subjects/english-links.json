@@ -14197,6 +14197,18 @@
       "unlocks": "english.science-text-compare-rival-explanations-by-different-predictions",
       "strength": "helpful",
       "reason": "先用条件不同的第二组测量识别两项影响，再读英语科学简报，判断哪条观察对竞争性解释有区分力。"
+    },
+    {
+      "prerequisite": "chinese.choose-a-rebuttal-target-by-reconstructing-the-other-argument",
+      "unlocks": "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
+      "strength": "helpful",
+      "reason": "先把对方的结论、理由和所用证据分别说清，再用英语承认材料支持的部分并说明比较仍受哪些条件限制。"
+    },
+    {
+      "prerequisite": "english.moderation-enter-repair-and-return-with-a-clear-speaker-role",
+      "unlocks": "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
+      "strength": "helpful",
+      "reason": "在主持人划定的发言顺序内先澄清对方理由，再用完整话轮比较双方已经证实和仍需核对的结果。"
     }
   ],
   "questions": []

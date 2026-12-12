@@ -27920,6 +27920,39 @@
           ]
         }
       ]
+    },
+    {
+      "id": "chemistry.read-a-pure-metal-property-without-assigning-it-to-every-alloy",
+      "title": "把金属数据表的密度值留给对应材料",
+      "subject": "化学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第8单元 金属和金属材料",
+      "section": "物质的性质与应用 · 2.2.3 金属与金属矿物",
+      "goal": "记录物性数字所指的具体材料，读到同一材料家族的另一成员时查证对应数据。",
+      "explanation": "把材料的组成、性质值和测量条件记在同一条记录中。纯金属的密度只指该物质；合金的成分和密度需要另查。比较等体积的两件材料，可对照其密度，或直接取得两件材料的质量。",
+      "source": "moe-chemistry-2025",
+      "aliases": [
+        "金属与合金的密度记录",
+        "物性数据的适用对象"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "课题1 金属材料",
+          "chapter": "课题1 金属材料 · 第7页 · 把金属数据表的密度值留给对应材料",
+          "location": "印刷第 7 页 · 人教九下印刷第7页将钛和钛合金并列介绍，但4.5 g/cm³明确标为钛的密度。题组核对数据指代和材料组成，迁移到日常材料记录。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/12.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.read-a-pure-metal-property-without-assigning-it-to-every-alloy.r130-basic",
+            "chemistry.read-a-pure-metal-property-without-assigning-it-to-every-alloy.r130-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -32638,6 +32671,18 @@
       "unlocks": "chemistry.interpret-a-chemical-imaging-map-by-separating-spatial-resolution-from-signal-specificity",
       "strength": "helpful",
       "reason": "先区分仪器本身的分辨限与测量操作问题，再判断化学成像中表观重合的位置和需要补查的成分信息。"
+    },
+    {
+      "prerequisite": "chemistry.keep-observed-metal-properties-and-reference-ratios-separate",
+      "unlocks": "chemistry.read-a-pure-metal-property-without-assigning-it-to-every-alloy",
+      "strength": "helpful",
+      "reason": "先分辨金属物性表所记录的测量量及单位，再检查表中的一行到底对应纯金属还是某种指定合金。"
+    },
+    {
+      "prerequisite": "physics.use-density-as-conditional-evidence-for-material-identity-and-test-voids-or-mixtures",
+      "unlocks": "chemistry.read-a-pure-metal-property-without-assigning-it-to-every-alloy",
+      "strength": "helpful",
+      "reason": "密度比较要求明确材料组成与比较条件。用这一条件核对同一材料家族中的金属与合金各自的数据。"
     }
   ],
   "questions": [
@@ -62971,6 +63016,38 @@
       "transfer": false,
       "type": "choice",
       "textbook_only": true
+    },
+    {
+      "id": "chemistry.read-a-pure-metal-property-without-assigning-it-to-every-alloy.r130-basic",
+      "topic": "chemistry.read-a-pure-metal-property-without-assigning-it-to-every-alloy",
+      "type": "choice",
+      "prompt": "教材把钛和钛合金放在一起介绍。在“钛的密度仅为4.5 g/cm³”这条括注旁制作材料卡，怎样登记才准确？",
+      "options": [
+        "钛：4.5 g/cm³。各钛合金的数值另查对应组成和数据。",
+        "所有钛合金：4.5 g/cm³。钛本身的数据缺失。",
+        "钛与其各种合金：每一种的密度都是4.5 g/cm³。",
+        "钛和钛合金的密度都未给出。"
+      ],
+      "correct": 0,
+      "hint": "先找数字前明确指向的是哪一种材料。",
+      "feedback": "括注把数据指给钛本身。合金由特定成分组成，教材同段的用途描述无法给出每一种合金的密度。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.read-a-pure-metal-property-without-assigning-it-to-every-alloy.r130-transfer",
+      "topic": "chemistry.read-a-pure-metal-property-without-assigning-it-to-every-alloy",
+      "type": "choice",
+      "prompt": "材料册把一行写成“纯铝：2.7 g/cm³”，另列两种铝合金，密度栏留空。两种合金都做成相同体积的标本片。要比较哪片较轻，怎样补全记录？",
+      "options": [
+        "两片都填2.7 g/cm³，相同体积就一定同样重。",
+        "用纯铝的数值当作两片质量，不再看单位。",
+        "取得两种合金各自的密度或直接比较两片质量，再使用相同体积的条件。",
+        "只比较合金名称的长短，名称相同的一定等重。"
+      ],
+      "correct": 2,
+      "hint": "同体积只统一了一个条件。比较质量还需要材料各自的密度，或者直接测得质量。",
+      "feedback": "对于相同体积的标本片，密度不同可产生质量差。纯铝的记录只对应纯铝，合金栏的空白需要独立数据。",
+      "transfer": true
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 人教版九年级下册化学逐页选练
 
-本册登记的 77 个知识点均有本册原页题组。按题号去重，80 组基础题与迁移题分布在 59 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 78 个知识点均有本册原页题组。按题号去重，81 组基础题与迁移题分布在 60 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。
 
@@ -12,6 +12,7 @@
 | [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/9.jpg) | 从材料性质解释导线内外层选材 | 结合本页的导电性、电线，把导电性和绝缘需求分别对应到不同材料。 |
 | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/10.jpg) | 按使用要求比较纯金属和合金的实测性能 | 结合本页的合金、硬度，用给定的质量、强度、导电和耐蚀资料选择金属材料，解释合金性质随组成和加工条件而变。 |
 | [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/11.jpg) | 按用途选择材料，并用两项可检验的性质说明取舍 | 结合本页的合金、用途，从用途提出两个性质要求，用给定资料选材并指出需再测的性能。 |
+| [第 7 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/12.jpg) | 把金属数据表的密度值留给对应材料 | 从原页并列的钛与钛合金中确定密度数据对应的材料，比较同体积标本时核对各自的密度或质量。 |
 
 ## 课题2 金属的化学性质
 

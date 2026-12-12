@@ -65,3 +65,8 @@
 
 - 读 CBDB 同名分析的原刊页，练习比较地点、时段和关系记录。 [CBDB 项目研究者原刊论文 · 印刷第269页](https://reference-global.com/download/article/10.25517/jhnr.v5i1.123.pdf#page=22) · [CBDB 原刊印刷第270页](https://reference-global.com/download/article/10.25517/jhnr.v5i1.123.pdf#page=23) · [CBDB 字段说明](https://input.cbdb.fas.harvard.edu/cbdbapi/index.html)
 - 对读故宫原档及录副图版，练习标记流转环节和实际办理证据。 [国立故宫博物院档案图7、图8 · 印刷第52页](https://www.npm.edu.tw/NewChineseArtDownload.ashx?bid=3347#page=3) · [到原刊下一跨页查两种日期的说明](https://www.npm.edu.tw/NewChineseArtDownload.ashx?bid=3347#page=4) · [国立故宫博物院档案类别说明](https://qingarchives.npm.edu.tw/index.php?act=Landing%2Finformation)
+
+## 从报刊版面和旧网页查考传播记录
+
+- 读互联网档案馆旧版 FAQ 公共案卷留存件，按各自的时间戳引用主页、链接和图像。 [互联网档案馆旧版使用说明，公开案卷保存 · 印刷第4页](https://s3-us-west-1.amazonaws.com/ptab-filings%2FIPR2015-01453%2F2014#page=4) · [旧版 FAQ 印刷第3页](https://s3-us-west-1.amazonaws.com/ptab-filings%2FIPR2015-01453%2F2014#page=3) · [馆方现行帮助页](https://help.archive.org/help/using-the-wayback-machine/)
+- 用上海图书馆出版的《新闻报》册页核对附刊的广告、附送和流通范围，再判断读者接触报刊还需要哪些记录。 [《全国报刊索引》馆方图册《新闻报》 · 印刷第5页](https://www.cnbksy.com/public/common/pdf/xwb.pdf#page=5)
