@@ -1,6 +1,6 @@
 # 人教版八年级上册物理逐页选练
 
-本册已登记 86 个知识点，均有同页基础题和迁移题。表中新增两个密度选练入口，全册共 89 个选练入口。学习页选择物理、初中、八年级、人教版（2022课标）、八年级上册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记 89 个知识点，均有同页基础题和迁移题。全册共 92 个选练入口。学习页选择物理、初中、八年级、人教版（2022课标）、八年级上册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 36 页用回声往返时间估算墙距，第 47 页用圜丘的反射解释为什么有时只觉得声音更响。第 128 页的镜片问题要先统一焦距的长度单位，再核对度数的符号。
 
@@ -34,6 +34,7 @@
 | 印刷页 | 知识点 | 练习所据的内容 |
 | --- | --- | --- |
 | [第 32 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=39) | 用振动解释发声 | 把振动的现象和同时发出的声音对应起来。 |
+| [第 33 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/40.jpg) | 沿沟槽、唱针和发声体追踪录音重放 | 教材用早期机械唱片的沟槽照片、唱片转动和唱针随沟槽振动的说明，连接静态形状与声音重放。 |
 | [第 34 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=41) | 判断哪些情形需要传声介质 | 比较空气和桌面传声，在真空情境中检查传播条件。 |
 | [第 36 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=43) | 用回声往返时间估算距离 | 由发声和接收回声之间的往返时间求单程距离。 |
 | [第 38 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=45) | 用振动频率判断音调 | 把相同时间内的振动次数与音调高低对应。 |
@@ -83,6 +84,7 @@
 | [第 105 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=112) | 追踪水中光线出水后的反向延长线解释视深变浅 | 从出水后的光路反向追迹，说明观察位置和真实位置的不同。 |
 | [第 107 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=114) | 用不同色光偏折不同解释白光经棱镜分成色带 | 从棱镜展开的色带辨认复色光与各色光的不同偏折。 |
 | [第 108 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=115) | 用三色光在白屏上的重叠区域判断加色效果 | 用红绿蓝色光的组合解释白屏重叠处的颜色。 |
+| [第 110 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/117.jpg) | 固定两种色光亮度，预测屏幕单通道调节的效果 | 教材的办公软件练习以三路满档构成白色为起点，先把蓝光亮度降为零，再固定红光并改变蓝光亮度，观察屏幕区域。 |
 
 ## 第五章　透镜及其应用
 
@@ -132,6 +134,7 @@
 
 | 印刷页 | 知识点 | 练习依据 |
 | --- | --- | --- |
+| [第 85 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/92.jpg) | 按材料所在阶段识别打印模型中的熔化与凝固 | 章末复习图用固态输入、流出材料和冷却成形展示同一种材料的两个物态转变。 |
 | [第 86 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=93) | 用相邻读数核对沸腾记录中的孤立低值 | 印刷第86页复习与提高给出沸腾前后的表格，特意安排一个偏离稳定读数的记录，要求判断依据和所测沸点。 |
 | [第 97 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=104) | 逐次作法线解释尾灯把光送回入射方向一侧 | 印刷第97页图4.2-8以两面互相垂直的镜面表示自行车尾灯的一种反光原理，要求画出反射线。 |
 | [第 101 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=108) | 从扩展可见范围和改变照明光束区分两种曲面镜用途 | 印刷第101页科学世界并列路口凸面镜和车灯凹面反光装置，正文分别说明扩大视野和获得近似平行光。 |

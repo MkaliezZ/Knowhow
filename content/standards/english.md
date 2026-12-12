@@ -1302,3 +1302,16 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 | 人教版高中英语（2019年版） · 选择性必修第四册 | [印刷第27页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f0829b2-fc05-479b-a51e-47f871598eba.t/zh-CN/1787023202816/transcode/image/34.jpg) | 核对锡兰与斯里兰卡的地名和地图时点 |
 
 选必四第 26–27 页提供古今名称对照。迁移题使用 [1970 年地图](https://www.loc.gov/item/73691924/)、[2024 年地图](https://www.europarl.europa.eu/RegData/etudes/BRIE/2024/762394/EPRS_BRI%282024%29762394_EN.pdf#page=2) 核对岛屿位置与省界证据。
+
+## 高中英语校本选修原页
+
+| 校本类别 | 现行课标原页 | 选练任务 |
+| --- | --- | --- |
+| 拓展类 · 英语报刊阅读 | [印刷第 24 页](https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=27) | 核对社论与书评里的主张和证据 |
+| 拓展类 · 英语文学赏析 | [印刷第 24 页](https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=27) | 结合上下文解释比喻和反讽 |
+| 拓展类 · 英语影视欣赏 | [印刷第 34 页](https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=37) | 分开听看记录声音、画面和字幕 |
+| 拓展类 · 英语影视欣赏 | [印刷第 34 页](https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=37) | 按镜头、音乐和图注核对广告主张 |
+| 拓展类 · 英语报刊阅读 | [印刷第 9 页](https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=12) | 识别同稿转载与独立补证 |
+| 实用类 · 旅游英语 | [印刷第 9 页](https://dfl.aku.edu.cn/__local/7/7E/8F/0D793808E59C18DC89FA5F169D6_3803EAF5_3CB621.pdf#page=12) | 确认无障碍参观条件和预约范围 |
+
+旅游英语采用 Heritage Malta 无障碍说明作补充，新闻阅读采用半岛媒体学院调查新闻手册作补充。

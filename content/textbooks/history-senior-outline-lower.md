@@ -1,6 +1,6 @@
 # 统编高中历史必修《中外历史纲要（下）》逐页选练
 
-在历史中选择「统编版」和「中外历史纲要（下）」。本册 140 个已登记知识点各有基础题和迁移题，可从表中 108 个印刷页选练。印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=dzjc)
+在历史中选择「统编版」和「中外历史纲要（下）」。本册 144 个已登记知识点各有基础题和迁移题，可从表中 108 个印刷页选练。印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=dzjc)
 
 九个单元的 23 课、最后的活动课和附录都可选练。第 21 页从城市特许状辨认权利的适用条件，第 37 页用航海协定区分约定分成和实际到账，第 38 页区分复原船的纪念航行与它所纪念的航程。附录第 150–160 页每页都有对应练习，可对齐中外事件，比较年月、时段和约数，并回到其他材料检验因果。 [目录上页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/4.jpg) · [目录中页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/5.jpg) · [目录下页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/6.jpg)
 
@@ -200,3 +200,12 @@
 | [第 158 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/165.jpg) | 用逐年独立记录理解“非洲年”及去殖民化进程 | 用1960年的独立记录与1962年的阿尔及利亚对照，辨认不同步的去殖民化进程。 |
 | [第 159 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/166.jpg) | 用加入世界贸易组织文件区分批准与正式成为成员 | 在世界贸易组织成立与中国正式加入两条记录之间，分清组织成立和成员加入。 |
 | [第 160 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/167.jpg) | 读懂年表共用的年份栏，保留同年事件先后待查 | 从2016年同一行辨认杭州峰会与英国脱欧公投，再判断只知年份时能否排出月日先后。 |
+
+## 原页材料判读
+
+| 教材印刷页 | 选练 | 怎样从原页进入练习 |
+| --- | --- | --- |
+| [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/24.jpg) | 用“三种人”图和城市材料判断身份图式的适用范围 | 把图中祈祷、作战和劳作三类角色与同页的手工业者、商人材料对读，判断图式覆盖哪些人。 |
+| [第 23 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/30.jpg) | 对读巴格达市场记述与地图，区分货物产地、集散地点和经手人 | 将“学思之窗”的市场记述与商路图配对，分别写出商品从何处来、在哪个市场集散、有哪些运输环节待核。 |
+| [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/94.jpg) | 对读一战华工墓铭与名册，标出纪念材料能证明的范围 | 把华工墓铭的纪念表达与可回查的登记材料分开，再判断能否用一个墓地推说全体华工。 |
+| [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/114.jpg) | 区分旧金山会议的托管主张、宪章条文与各地落实 | 比较中国代表团的托管主张、宪章第76条的共同目标与各地落实所需的证据。 |
