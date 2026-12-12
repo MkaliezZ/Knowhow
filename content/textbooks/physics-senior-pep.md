@@ -235,3 +235,7 @@
 | 选择性必修第二册 | [114](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=119) | 用如实配对的温度—电阻数据识别负温度系数热敏电阻 |
 | 选择性必修第三册 | [132](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=137) | 在烧水的能量账中分清直接散失与水向外散热 |
 | 选择性必修第三册 | [135](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=140) | 用水的有效吸热量和耗气量比较热水器效率 |
+
+## 电力来源与家庭用能账
+
+美国能源信息署的 Energy Kids 教学单列出一次能源及其转化得到的电力，并要求计算各来源占总量的比例。物理高三选练把这种读法用于给定时段的购电披露，并检查比较两种灶具还需要哪些记录。 [PDF 文件第 1 页（原件无印刷页码）](https://www.eia.gov/kids/for-teachers/lesson-plans/pdfs/Energy_Pie_int.pdf#page=1)

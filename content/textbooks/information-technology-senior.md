@@ -107,3 +107,7 @@
 ## 并行运算与一次任务的等待时间
 
 沪科教版《人工智能初步》第16页用可并行的矩阵运算说明处理器与任务的关系。物理高二跨学科选练先辨认可并行的任务，再用同模型的题给数据区分整体处理量与一次响应时间。 [本册印刷第16页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/752f8cd6-ca7e-402a-8f86-8c2186914b37.t/zh-CN/1772437674397/transcode/image/23.jpg)
+
+## GCSE 计算机系统中的存储器读写
+
+英国国家计算教育中心手册第9页的自测题说明存储器数据寄存器的作用。物理高三选练要求在纸面模型里追踪两次读写，分别找访问的位置和传送的数值。 [印刷第 9 页](https://static.teachcomputing.org/CS_Accelerator_handbook.pdf#page=9)

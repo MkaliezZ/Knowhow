@@ -55,3 +55,7 @@
 | [NASA 图莱里湖对照片](https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/) | 原载两期影像以同一湖盆为参照，2023 年 2 月 1 日为 Landsat 9，4 月 30 日为 Landsat 8，假彩色图中深蓝为水。题组先对齐日期和区域，再写出积水变化及所需补证。 |
 
 重访说明采用 2015 年手册的双星设计口径。前三项读数与最后一项的日期对照，分别用于判断仪器能够记录的范围和图像能够支持的结论。
+
+## 把天气预报和实测对齐
+
+英国地理学会的工作表让学生提前约定观测时间，将预报与实测按同一变量放到同一组坐标上。练习把晚霞谚语改成可记录的降雨预测，再核对同一地点、同一24小时统计时段和同一单位的数据。 [PDF 第1页](https://geography.org.uk/wp-content/uploads/2024/01/How-accurate-is-the-weather-forecast.pdf#page=1)

@@ -220,3 +220,9 @@
 - 国家统计局2025年统计公报的图1刊在2026年3月1日《人民日报》第5版。三年总量可以计算每年的趋势斜率，增速折线则按百分比读取。 [原页](https://paper.people.com.cn/rmrb/pc/attachement/202603/01/a207a843-b3f2-4a29-8f87-c4b6639daee1.pdf#page=1)
 - 克利夫兰艺术博物馆1926年7月馆刊重印了丢勒的《忧郁I》。图像所在的PDF文件第1页未印页码，馆方著录为第157页。用1至16的总和推求四阶幻方的行和，再判断行、列之外还要检查哪两条线。 [原页](https://archive.org/download/sim_bulletin-of-the-cleveland-museum-of-art_1926-07_13_7/sim_bulletin-of-the-cleveland-museum-of-art_1926-07_13_7.pdf#page=1)
 - 伯克利2018年秋季 Prob 140 期末公式表给出中心化线性预测及其矩阵表达式。比较两列正交和非正交时的正规方程，判断斜率能否分开估算。教师原件为一页PDF，未印页码。 [原页](https://data140.org/fa18/assets/final_reference_fa18.pdf#page=1)
+
+## 核对经济指标口径与概率模型
+
+《中国金融稳定报告（2026）》附表1可用于估计GDP金额的年度趋势。正文图1-8明确给出可比价同比增速，既可按百分点比较，也能核对正增速放慢的含义。两个入口共用同一原登记知识点。[附表1，第91页](https://image.cls.cn/admin/20261127/pdf/fpFtoUeNRSbp/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C%E5%8F%91%E5%B8%83%E3%80%8A%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E7%A8%B3%E5%AE%9A%E6%8A%A5%E5%91%8A%EF%BC%882026%EF%BC%89%E3%80%8B.pdf#page=99) · [图1-8，第6页](https://image.cls.cn/admin/20261127/pdf/fpFtoUeNRSbp/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C%E5%8F%91%E5%B8%83%E3%80%8A%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E7%A8%B3%E5%AE%9A%E6%8A%A5%E5%91%8A%EF%BC%882026%EF%BC%89%E3%80%8B.pdf#page=14)
+
+宾州州立大学2026年春季 STAT 414 的任课教师 Sam Baugh 公开了分章讲义。第5章第4–5页用区间宽度解释均匀分布的方差与概率；第6章第2、6、13页依次支持联合表的边缘概率、协方差及二元正态的相关与平移。页码均为教师分章PDF中的实印页码，原院系在线章目继续可选。[教师课程页](https://samjbaugh.com/stat414)

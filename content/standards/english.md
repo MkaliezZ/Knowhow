@@ -1229,3 +1229,11 @@ Rust 格式、69 项测试、Clippy、课标题证和覆盖门槛通过。3,640 
 | 五至六年级 | [冀教版小学英语（2024年审定）六年级上册第58页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/eb52c514-7835-407a-93b4-78bc2b0300e3.t/zh-CN/1786457893268/transcode/image/64.jpg) | 把节日名称、日期和活动分栏 |
 | 提高类 | [人教版高中英语（2019年版）选择性必修第一册第3页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/10.jpg) | 保留方法修订和团队贡献 |
 | 提高类 | [外研版高中英语（2019年审查通过）选择性必修第四册第35页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec94b647-8ff5-427f-a1a1-8e8bae07013f.t/zh-CN/1787023700465/transcode/image/43.jpg) | 用馆藏线索说明文化交流 |
+
+## 九年级书影与高中英语选练
+
+| 选练入口 | 原页 | 练习任务 |
+| --- | --- | --- |
+| 人教版高中英语（2019年版） · 选择性必修第一册 | [选择性必修第一册印刷第56页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/63.jpg) | 农业观点、理由和实际例子 |
+| Knowhow 高中英语校本选修 · 实用类 | [选择性必修第二册印刷第7页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/14.jpg) | 用英语分开实验条件、动作和观察 |
+| 人教版初中英语（九下公开样本） · 九年级下册 | [九年级下册印刷第27页](https://q0.itc.cn/q_70/images01/20261020/41f951edda7c401e95e64c36671420e1.jpeg) | 用篇章证据判断书法参观记的写作目的 |

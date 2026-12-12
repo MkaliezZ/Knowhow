@@ -2764,6 +2764,21 @@
             "english.author-purpose-evidence.q1",
             "english.author-purpose-evidence.q4"
           ]
+        },
+        {
+          "name": "人教版初中英语（九下公开样本）",
+          "volume": "九年级下册",
+          "band": "初中",
+          "unit": "Unit 3 A Taste of Art",
+          "chapter": "Unit 3 A Taste of Art · 印刷第27页 · 用篇章证据判断书法参观记的写作目的",
+          "location": "2024年审定本公开书影印刷第27页。公开书影第27页活动1c第3问要求判断作者目的，旁栏列出三种写作目的，篇末讨论书法的艺术价值。",
+          "reader": "https://www.sohu.com/a/1090222739_122740674",
+          "reference": "https://q0.itc.cn/q_70/images01/20261020/41f951edda7c401e95e64c36671420e1.jpeg",
+          "diagnostic_questions": [
+            "english.author-purpose-evidence.r126-source-basic",
+            "english.author-purpose-evidence.pep9-lower-source-u3-purpose-transfer"
+          ],
+          "grade": 9
         }
       ]
     },
@@ -112839,6 +112854,24 @@
           "diagnostic_questions": [
             "english.technical-replication-note-distinguish-settings-and-observed-output.q1",
             "english.technical-replication-note-distinguish-settings-and-observed-output.q3"
+          ]
+        },
+        {
+          "name": "Knowhow 高中英语校本选修",
+          "volume": "实用类",
+          "band": "高中",
+          "unit": "科技英语",
+          "chapter": "科技英语 · 印刷第7页 · 用英语分开实验条件、动作和观察",
+          "location": "人教版高中英语选择性必修第二册印刷第7页，国家平台第14图。选择性必修第二册第7页活动7用展馆科学演示的示例区分混合物设置、施压条件与可观察的变化。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/14.jpg",
+          "diagnostic_questions": [
+            "english.technical-replication-note-distinguish-settings-and-observed-output.r126-source-basic",
+            "english.technical-replication-note-distinguish-settings-and-observed-output.q3"
+          ],
+          "grade_range": [
+            10,
+            12
           ]
         }
       ]
@@ -346115,6 +346148,40 @@
       "correct": 2,
       "hint": "两个代价或收益是否都能回到同一份场次记录？",
       "feedback": "记录已经显示参与人数和练习时长两方面的变化，双方可以据此比较方案。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.technical-replication-note-distinguish-settings-and-observed-output.r126-source-basic",
+      "topic": "english.technical-replication-note-distinguish-settings-and-observed-output",
+      "prompt": "科学博物馆展示一种混合物的变化。哪一句可以分别填入英文记录的 Condition 和 Observation 两栏？",
+      "options": [
+        "Condition: The change occurred. Observation: The pressure was applied.",
+        "Condition: The audience was impressed. Observation: It is an unusual material.",
+        "Condition: Pressure was applied to the prepared mixture. Observation: It became harder under pressure.",
+        "Condition: The mixture can always be made hard. Observation: The demonstration proved it."
+      ],
+      "correct": 2,
+      "hint": "问自己哪一栏交代操作者做了什么，哪一栏可由观察者直接记录。",
+      "feedback": "施压是操作条件，材料在施压时变硬是观察结果。感想和推测需要另列。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.author-purpose-evidence.r126-source-basic",
+      "topic": "english.author-purpose-evidence",
+      "prompt": "书法参观记从生活里的书法写到《兰亭序》，结尾谈到书法的艺术价值。以下哪组最能说明作者的写作目的？",
+      "options": [
+        "目的主要是帮助读者认识书法这种艺术。全文用生活例子、作品故事和结尾的体会加以说明。",
+        "目的主要是要求读者购票。只要文中出现博物馆，就可确认它是在卖票。",
+        "目的主要是教授每一笔的写法。提到临摹就说明全文在现场示范笔顺。",
+        "目的主要是给观众安排参观时间。提到一次参观就等同于列时刻表。"
+      ],
+      "correct": 0,
+      "hint": "把文章开头、作品故事和结尾连在一起看，再找能概括这几处的写作目的。",
+      "feedback": "第一项同时使用文章结构和结尾体会作证据。场景本身无法说明作者要卖票或讲笔顺。",
       "type": "choice",
       "transfer": false,
       "textbook_only": true

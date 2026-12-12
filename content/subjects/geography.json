@@ -32160,6 +32160,21 @@
             "geography.local-weather-proverb-conditions-verification-and-errors.hko-dry-solstice-gbt44956-p2-basic",
             "geography.local-weather-proverb-conditions-verification-and-errors.q3"
           ]
+        },
+        {
+          "name": "英国地理协会（选修配套学校观测教案）",
+          "volume": "Fieldwork：How accurate is the weather forecast?",
+          "grade": 12,
+          "unit": "选修9 地理野外实习",
+          "chapter": "天气预报有多准 · PDF 第1页 · 对齐次日降雨的观测时段",
+          "location": "原件无印刷页码，PDF 第 1 页。工作表要求提前约定测量时间，把同类预报值和现场记录放到同一张图上，并注明操作或仪器误差。雨量筒记录对应的24小时区间有明确起止。",
+          "reference": "https://geography.org.uk/wp-content/uploads/2024/01/How-accurate-is-the-weather-forecast.pdf#page=1",
+          "band": "高中",
+          "reader": "https://geography.org.uk/wp-content/uploads/2024/01/How-accurate-is-the-weather-forecast.pdf",
+          "diagnostic_questions": [
+            "geography.local-weather-proverb-conditions-verification-and-errors.q1",
+            "geography.local-weather-proverb-conditions-verification-and-errors.ga-file1-matched-window-transfer"
+          ]
         }
       ]
     },
@@ -46000,6 +46015,12 @@
       "prerequisite": "history.textile-process-capacity-matching-and-factory-output",
       "unlocks": "geography.potential-to-capability-with-chain-bottlenecks-and-substitution",
       "reason": "先看工业革命时纺纱提速为何未必增加成布产量，再用相同时间单位的产能表判断扩建后供应链的限制环节。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.rainfall-warning-threshold-validation-and-lead-time",
+      "unlocks": "geography.local-weather-proverb-conditions-verification-and-errors",
+      "reason": "先核对预警时间、降雨时段与记录的对应，再比较自定天气征兆的次日预报和实测。",
       "strength": "helpful"
     }
   ],
@@ -112118,6 +112139,22 @@
       "hint": "分别检查货物是否具备原产资格，以及进口商在申报时是否持有有效证明。",
       "feedback": "第 3.22 条把优惠申请与原产资格及证明相联系。发货港口可以说明运输路线，不能单独证明货物符合原产条件。",
       "textbook_only": true
+    },
+    {
+      "id": "geography.local-weather-proverb-conditions-verification-and-errors.ga-file1-matched-window-transfer",
+      "topic": "geography.local-weather-proverb-conditions-verification-and-errors",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "小组用“昨晚见晚霞”预测次日降雨。雨量筒每天下午四点读取过去24小时的积水深度，下载的网页却按零时到零时汇总另一个乡镇的降雨。比较预报与实测前，应怎样整理资料？",
+      "options": [
+        "只把网页和学校雨量的日期改成相同，保留不同地点和统计时段",
+        "查找与学校位置相符的预报，将预测雨量和观测雨量换算到相同的24小时区间与单位，再逐日比较",
+        "保留学校记录中下雨的日子，再用全月预报均值核对"
+      ],
+      "correct": 1,
+      "hint": "核对每条记录的地点、时段、降雨指标和单位。",
+      "feedback": "同一日期可能对应两个不同的24小时窗口。将地点、统计时段和单位对齐，才能对照同一场降雨的预报和实测。"
     }
   ]
 }

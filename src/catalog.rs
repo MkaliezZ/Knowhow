@@ -4782,6 +4782,7 @@ mod tests {
         let mut scopes = BTreeMap::new();
         let mut recordings = BTreeSet::new();
         let mut printed_aliases = BTreeSet::new();
+        let mut printed_practice = BTreeSet::new();
         let mut new_pairs = 0;
         for topic in graph.topics.values() {
             for scope in &topic.editions {
@@ -4791,9 +4792,33 @@ mod tests {
                 }
                 assert_eq!(scope.grade, Some(9));
                 assert_eq!(scope.band.as_deref(), Some("初中"));
-                assert_eq!(scope.reader.as_deref(), Some(sample));
                 let chapter = scope.chapter.as_deref().unwrap();
                 let reference = scope.reference.as_deref().unwrap();
+                if scope.reader.as_deref() == Some("https://www.sohu.com/a/1090222739_122740674") {
+                    let (_, locator) = chapter.split_once(" · 印刷第").unwrap();
+                    let (page, _) = locator.split_once("页 · ").unwrap();
+                    let printed_location = format!("印刷第 {page} 页");
+                    let original = topic.editions.iter().find(|entry| {
+                        entry.name == "人教版初中英语（新教材）"
+                            && entry.volume == scope.volume
+                            && entry.grade == scope.grade
+                            && entry.reference.as_deref() == Some(reference)
+                            && entry.location.starts_with(&printed_location)
+                    });
+                    let original = original.expect("选练须对应同一正式书页");
+                    let [basic, transfer] = scope.diagnostic_questions.as_slice() else {
+                        panic!("expected two original-page questions for {chapter}");
+                    };
+                    assert_ne!(original.diagnostic_questions.first(), Some(basic));
+                    assert_eq!(original.diagnostic_questions.get(1), Some(transfer));
+                    assert!(!graph.questions[basic].transfer);
+                    assert!(graph.questions[basic].textbook_only);
+                    assert!(graph.questions[transfer].transfer);
+                    assert!(scope.has_page_reference());
+                    assert!(printed_practice.insert((topic.id.as_str(), page)));
+                    continue;
+                }
+                assert_eq!(scope.reader.as_deref(), Some(sample));
                 let Some(anchor) = reference.strip_prefix(sample) else {
                     let (original_chapter, printed_page) =
                         chapter.rsplit_once(" · 同版印刷第").unwrap();
@@ -4857,6 +4882,10 @@ mod tests {
         }
         assert_eq!(scopes.len(), 106);
         assert_eq!(printed_aliases.len(), 20);
+        assert_eq!(
+            printed_practice,
+            BTreeSet::from([("english.author-purpose-evidence", "27")])
+        );
         assert!(
             printed_aliases
                 .iter()

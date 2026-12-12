@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_priority_textbook_and_reference_practice",
+  "latest_verified_batch": "priority_coursework_and_applied_evidence",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -71894,8 +71894,418 @@
       "isolated_topics": 0
     }
   },
+  "priority_coursework_and_applied_evidence": {
+    "baseline_commit": "e9f02de3ba9acef2b83809b9c83f04d4d21477ec",
+    "previous": {
+      "topics": 24565,
+      "diagnostic_questions": 133378,
+      "links": 34758,
+      "cross_subject_links": 5497
+    },
+    "current": {
+      "topics": 24565,
+      "diagnostic_questions": 133389,
+      "links": 34763,
+      "cross_subject_links": 5499
+    },
+    "activities": 14,
+    "scope": "英语、数学、物理、生物、地理增补原页选练。",
+    "priority_nine": {
+      "topics": 8529,
+      "paired": 8528,
+      "diagnostic_questions": 99163
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7158
+    },
+    "strict_book_gaps_closed": 13,
+    "strict_book_gaps_before": 1811,
+    "strict_book_gaps_after": 1798,
+    "closures_by_subject": {
+      "数学": 6,
+      "英语": 3,
+      "地理": 1,
+      "生物": 1,
+      "物理": 2
+    },
+    "volume_coverage": {
+      "priority_nine": 290,
+      "other_eight": 1508
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "57486781abd21c4fec0aba98aae3a26f11d29b58d140e7d2523ad1fcc1c728ed",
+          "append": "1fea90604a8979534610ad67e89d161e391f647c88b4ed4fb60e7f09eb735afa",
+          "verified": "17b724ad3790b0f4bde72d494451c2fe673c4ec5c3e85fd8908549a1008ad586",
+          "activities": 3,
+          "new_questions": 3,
+          "reused_questions": 3,
+          "closed_existing_book_gaps": 3
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/63.jpg",
+            "printed_page": 56,
+            "file_page": 63,
+            "sha256": "531318e98bcce9a421839f64c96b328afd2169ba0ca6d85a76c7607b40665046"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/14.jpg",
+            "printed_page": 7,
+            "file_page": 14,
+            "sha256": "7ceaff26a7fa7f94672d1c04933306414852091ba31d5af959a03591a3bc34e0"
+          },
+          {
+            "url": "https://q0.itc.cn/q_70/images01/20261020/41f951edda7c401e95e64c36671420e1.jpeg",
+            "printed_page": 27,
+            "file_page": 1,
+            "sha256": "523ffb8cadb4104a837ccd2b460be9e6e86b966b3e35e0416a55815a68173620"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "Knowhow 高中英语校本选修",
+            "volume": "实用类",
+            "registered_topics": 9,
+            "observation_only": 0,
+            "with_page_reference": 5,
+            "with_page_anchored_practice": 5,
+            "missing_practice_topic_ids": [
+              "english.journey-map-and-timetable-check-net-route-and-local-time",
+              "english.science-text-compare-rival-explanations-by-different-predictions",
+              "english.visitor-service-plan-accessible-substitute-and-confirm-booking",
+              "english.workplace-change-log-trace-version-owner-and-acknowledgment"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版初中英语（九下公开样本）",
+            "volume": "九年级下册",
+            "registered_topics": 31,
+            "observation_only": 0,
+            "with_page_reference": 21,
+            "with_page_anchored_practice": 21,
+            "missing_practice_topic_ids": [
+              "english.adapt-a-real-event-for-reader-purpose-and-evidence",
+              "english.adapt-two-environmental-texts-to-a-local-condition",
+              "english.archaeology-description-compare-hypotheses-and-needed-evidence",
+              "english.definite-article-shared-reference-in-context",
+              "english.explain-what-an-interactive-history-display-models-and-documents",
+              "english.infer-derived-word-by-root-prefix-and-local-evidence",
+              "english.publish-a-school-memory-with-permission-and-a-source",
+              "english.read-a-fixed-phrase-as-one-vocabulary-entry",
+              "english.selective-notes-citation-for-biography-or-artifact-report",
+              "english.short-written-forms-and-contractions-in-context"
+            ]
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版高中英语（2019年版）",
+            "volume": "选择性必修第一册",
+            "registered_topics": 46,
+            "observation_only": 0,
+            "with_page_reference": 44,
+            "with_page_anchored_practice": 44,
+            "missing_practice_topic_ids": [
+              "english.conversation-attitude-change-compare-before-and-after-evidence",
+              "english.map-scale-label-versus-unscaled-picture-in-english"
+            ]
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 1
+      },
+      "math": {
+        "proof": {
+          "freeze": "dd4a43859f81281395e6c9c318ec5514ff3f24ae337091d77e02f946768071b3",
+          "append": "3b5037efde8f1adc560c372841cd11e16d943eb5af91310ceb663b6092ad6a3a",
+          "verified": "6fc0a6c33a3484327e37470d15d4c1acf05cf422e65a0ffe0dce66390e15cd8a",
+          "activities": 7,
+          "new_questions": 4,
+          "reused_questions": 10,
+          "closed_existing_book_gaps": 6
+        },
+        "printed_originals": [
+          {
+            "url": "https://image.cls.cn/admin/20261127/pdf/fpFtoUeNRSbp/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C%E5%8F%91%E5%B8%83%E3%80%8A%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E7%A8%B3%E5%AE%9A%E6%8A%A5%E5%91%8A%EF%BC%882026%EF%BC%89%E3%80%8B.pdf#page=99",
+            "printed_page": 91,
+            "file_page": 99,
+            "sha256": "1548c0d9037f3e8a23abc754bd27f118372b5a704cf42fa6dd37929f684250d6"
+          },
+          {
+            "url": "https://image.cls.cn/admin/20261127/pdf/fpFtoUeNRSbp/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C%E5%8F%91%E5%B8%83%E3%80%8A%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E7%A8%B3%E5%AE%9A%E6%8A%A5%E5%91%8A%EF%BC%882026%EF%BC%89%E3%80%8B.pdf#page=14",
+            "printed_page": 6,
+            "file_page": 14,
+            "sha256": "1548c0d9037f3e8a23abc754bd27f118372b5a704cf42fa6dd37929f684250d6"
+          },
+          {
+            "url": "https://samjbaugh.com/files/classes/414S26/chapters/chapter5.pdf#page=5",
+            "printed_page": 5,
+            "file_page": 5,
+            "sha256": "e65ad527f3ea48e3b5088590f710aec65935fbab91ed687bb2485b864e1c82ad"
+          },
+          {
+            "url": "https://samjbaugh.com/files/classes/414S26/chapters/chapter5.pdf#page=4",
+            "printed_page": 4,
+            "file_page": 4,
+            "sha256": "e65ad527f3ea48e3b5088590f710aec65935fbab91ed687bb2485b864e1c82ad"
+          },
+          {
+            "url": "https://samjbaugh.com/files/classes/414S26/chapters/chapter6.pdf#page=2",
+            "printed_page": 2,
+            "file_page": 2,
+            "sha256": "b32cb50d566bb8193002691337170003893277d5175940f427f68a2e3d57400e"
+          },
+          {
+            "url": "https://samjbaugh.com/files/classes/414S26/chapters/chapter6.pdf#page=6",
+            "printed_page": 6,
+            "file_page": 6,
+            "sha256": "b32cb50d566bb8193002691337170003893277d5175940f427f68a2e3d57400e"
+          },
+          {
+            "url": "https://samjbaugh.com/files/classes/414S26/chapters/chapter6.pdf#page=13",
+            "printed_page": 13,
+            "file_page": 13,
+            "sha256": "b32cb50d566bb8193002691337170003893277d5175940f427f68a2e3d57400e"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "中国人民银行金融稳定分析小组公开报告 · 选修拓展",
+            "volume": "中国金融稳定报告（2026）",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 2,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "数学",
+            "edition": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+            "volume": "STAT 414 · Introduction to Probability Theory",
+            "registered_topics": 5,
+            "observation_only": 0,
+            "with_page_reference": 5,
+            "with_page_anchored_practice": 5,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      },
+      "physics": {
+        "proof": {
+          "freeze": "93eabb4c26edcff6041a687cfba8e4b3b90a8df489d43e439ece51cd04e817e4",
+          "append": "ef2301285713e80bd2f6a2d8bcfaad39733553144069e9ffd536106e5d83429e",
+          "verified": "fa870b20637b36dda9db11afdd968c72ce3f52f0a6e6e7539cd185ea4b69d8e8",
+          "activities": 2,
+          "new_questions": 2,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://static.teachcomputing.org/CS_Accelerator_handbook.pdf#page=9",
+            "printed_page": 9,
+            "file_page": 9,
+            "sha256": "e3247afc144e94699ac838edbd77c145a83e0ed41333df48196434e62311dc0b"
+          }
+        ],
+        "unprinted_file_pages": [
+          {
+            "url": "https://www.eia.gov/kids/for-teachers/lesson-plans/pdfs/Energy_Pie_int.pdf#page=1",
+            "file_page": 1,
+            "sha256": "20f23a60b61a3f88c6f0955d62bb8899d557d390c46a61284842daac11096690"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "物理",
+            "edition": "美国能源信息署（高中选修拓展资料）",
+            "volume": "Energy Kids",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": [
+              "physics.compare-renewable-supply-by-delivered-service-and-timing"
+            ]
+          },
+          {
+            "subject": "物理",
+            "edition": "英国国家计算教育中心（GCSE教师课程资源）",
+            "volume": "GCSE Computer Science",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "4bc765f9c857d57fbb6b575d2a05e7658b65d3f01a61eca5b9d3d935c9d9bd93",
+          "append": "f0b227dbeb196ba4d296054966ab2980ff063de3242b98c6d16fc50e7dd783f1",
+          "verified": "140e834dae2b0d15a490226119e2fc3dbf4a1424e7a356ba54c696d15ff80198",
+          "activities": 1,
+          "new_questions": 1,
+          "reused_questions": 1,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1637",
+            "printed_page": 1628,
+            "file_page": 1637,
+            "sha256": "785a9b28336d28e1a41584164044cb96383e622e10d92d00f90ff5d535ca8fd0"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "OpenStax 高中 AP Biology 配套读本",
+            "volume": "高中 AP 学生读本（学科拓展）",
+            "registered_topics": 27,
+            "observation_only": 0,
+            "with_page_reference": 21,
+            "with_page_anchored_practice": 21,
+            "missing_practice_topic_ids": [
+              "biology.biotech-animal-cell-model-versus-whole-organism-scope",
+              "biology.cell-photosynthesis-net-gross-compensation-account",
+              "biology.cell-photosynthetic-pigment-absorption-and-action-spectra",
+              "biology.inheritance-expression-quantity-versus-protein-functional-change",
+              "biology.regulation-fruit-ripening-indicators-and-matched-control",
+              "biology.regulation-photoperiod-night-interruption-and-flowering"
+            ]
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 0
+      },
+      "geography": {
+        "proof": {
+          "freeze": "b13ebf8720f389bddfc784a6aead45efbf11b53e10c4286371ab128ed3be881c",
+          "append": "41023d5f28ad3537044cb8dcddd6587caaa23f3f226a094bd91ef7b20d6c4322",
+          "verified": "2e6ca1e3b2e8400fd62abf221225404e1ae1a4e45444bdb599c688af4fe2dda8",
+          "activities": 1,
+          "new_questions": 1,
+          "reused_questions": 1,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [
+          {
+            "url": "https://geography.org.uk/wp-content/uploads/2024/01/How-accurate-is-the-weather-forecast.pdf#page=1",
+            "file_page": 1,
+            "sha256": "0aa137ff5bd761e34fedf19ccad38cecfed5bb0e3f3b3d814e6545121bddf24d"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "英国地理协会（选修配套学校观测教案）",
+            "volume": "Fieldwork：How accurate is the weather forecast?",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 0
+      }
+    },
+    "new_topics": 0,
+    "new_questions": 11,
+    "new_links": 5,
+    "cross_subject_links": 2,
+    "reused_questions": 17,
+    "question_types": {
+      "choice": 23,
+      "number": 5
+    },
+    "retained_source_scope": "各册依据学生用书书影或原始资料的实际定位复核。",
+    "verification": {
+      "release_sha256": "26ce11607d7b8de764faf295a8f7b1b271409cbaffc58a8730d419681a32ef6d",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 254,
+        "interrupted": 14,
+        "edges": 5,
+        "activities": 14,
+        "correct_grades": 56,
+        "incorrect_grades_with_feedback": 28,
+        "completed_corrected_retries": 14,
+        "resumed_after_restart": 14,
+        "browser_graded": 28,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 14,
+        "browser_history_resumed": 14,
+        "separate_platform_and_direct_url": 14,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 32,
+        "grades": 64,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "a2dcca2d13f8582115764e5e8f5f33528136bc34ec8275ed9281c1c2faef9340"
+      },
+      "sqlite_completed": 128,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r126-qa-run-20261212-022042-739297\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 5,
+      "cross_subject_browser_checks": 2,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "qa_recovery": {
+        "status": "passed",
+        "mode": "same-SHA browser and HTTP receipts with exact catalog chapter pool and unfinished HTTP assertions",
+        "initial_browser_launches": 1,
+        "recovery_browser_launches": 0,
+        "original_log_sha256": "0ae79f68b7b827cafabfe1cd6f863298175d29457d4a24a9ad2090eb26498d69",
+        "corrected_sqlite_verifier_sha256": "a6e48fa3f564143203291ae3f21d6dd2283bf472c6f3144cf798dfc38ebc68c7",
+        "original_artifacts_unchanged": true
+      },
+      "catalog_regression_fixture": {
+        "file": "src/catalog.rs",
+        "production_code_preserved": true
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,529 个知识点，8,528 个已有同页基础和迁移题。按版本和册次计，九科仍有 303 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,529 个知识点，8,528 个已有同页基础和迁移题。按版本和册次计，九科仍有 290 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

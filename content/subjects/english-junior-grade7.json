@@ -19186,6 +19186,21 @@
             "english.subject-opinion-main-reason-and-example.junior-context-01",
             "english.subject-opinion-main-reason-and-example.appendix3-physics-transfer"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第一册",
+          "band": "高中",
+          "unit": "Unit 5 Working the Land",
+          "chapter": "Unit 5 Working the Land · 印刷第56页 · 农业观点、理由和实际例子",
+          "location": "人教版高中英语选择性必修第一册印刷第56页，国家平台第63图。第56页第6问要求用理由回应目标能否达到；下方表把段落要点和轮作等细节分列。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec1adf40-7bf0-48a4-9902-89162f59277d&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec1adf40-7bf0-48a4-9902-89162f59277d.t/zh-CN/1787023200163/transcode/image/63.jpg",
+          "diagnostic_questions": [
+            "english.subject-opinion-main-reason-and-example.r126-source-basic",
+            "english.subject-opinion-main-reason-and-example.q3"
+          ],
+          "grade": 11
         }
       ]
     },
@@ -517351,6 +517366,23 @@
         "22st"
       ],
       "correct": 0
+    },
+    {
+      "id": "english.subject-opinion-main-reason-and-example.r126-source-basic",
+      "topic": "english.subject-opinion-main-reason-and-example",
+      "prompt": "读到两段资料，一段说明轮换作物有助维护土壤，另一段讨论食物需求。哪项最合适作课堂短评的开头？",
+      "options": [
+        "“Every farm should change immediately.” 后面重复这句观点。",
+        "“Our school garden could try rotating crops to look after the soil. For example, we could grow beans after wheat in one bed.”",
+        "“Some people grow beans and some people grow wheat.” 到此为止。",
+        "“One garden grew beans, so every farm can now meet the world’s demand.”"
+      ],
+      "correct": 1,
+      "hint": "先找可以讨论的具体主张，再检查例子有没有说明主张所用的理由。",
+      "feedback": "第二项提出校内试做，交代土壤理由，又举出一个轮换例。结论的范围与证据相称。",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
     }
   ]
 }

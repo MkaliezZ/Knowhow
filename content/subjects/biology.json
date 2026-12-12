@@ -21206,6 +21206,21 @@
             "biology.ecology-niche-potential-versus-realized-range.q1",
             "biology.ecology-niche-potential-versus-realized-range.q3"
           ]
+        },
+        {
+          "name": "OpenStax 高中 AP Biology 配套读本",
+          "volume": "高中 AP 学生读本（学科拓展）",
+          "grade": 11,
+          "unit": "公开教材配套阅读",
+          "chapter": "36.6 · 第1628页 · 用单独和共存记录解释实际分布限制",
+          "location": "印刷第 1628 页（PDF 第 1637 页）。图36.25比较两种生物单独存在及共存时的数量。单独记录均能增长，共存记录中其中一种数量下降。正文另说明两种生物可能通过使用不同资源或不同区域减少直接竞争。",
+          "reference": "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/APBiology-LR.pdf#page=1637",
+          "band": "高中",
+          "reader": "https://openstax.org/books/biology-ap-courses/pages/36-6-community-ecology",
+          "diagnostic_questions": [
+            "biology.ecology-niche-potential-versus-realized-range.q1",
+            "biology.ecology-niche-potential-versus-realized-range.ap-p1628-distribution-transfer"
+          ]
         }
       ]
     },
@@ -38147,6 +38162,12 @@
       "prerequisite": "physics.compare-sound-level-readings-with-the-same-distance-settings-and-background",
       "unlocks": "biology.elective-distinguish-spot-noise-from-personal-exposure",
       "reason": "先控制距离与背景才能把两个点的声级放在同一口径下比较，再判断定点声级能否代表工作人员全班接触的声音。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "biology.ecology-competition-from-resource-limitation-and-removal-evidence",
+      "unlocks": "biology.ecology-niche-potential-versus-realized-range",
+      "reason": "先核对共存和单独记录是否足以支持竞争，再检验野外物种为何没有占满盐度适宜的水域。",
       "strength": "helpful"
     }
   ],
@@ -81833,6 +81854,22 @@
       "correct": 1,
       "hint": "比较括号内外的单位，再想一想，求整片湿地的年总量还要乘哪个量。",
       "feedback": "36.4%和23.4%是去除比例。10.4是单位面积年去除量；按表中给出的数值，它乘以各自面积才得到整片湿地的年去除总量。"
+    },
+    {
+      "id": "biology.ecology-niche-potential-versus-realized-range.ap-p1628-distribution-transfer",
+      "topic": "biology.ecology-niche-potential-versus-realized-range",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "图36.25中，两种生物在各自单独的记录里都能增长，共存时其中一种数量下降。野外调查发现一种水生植物在较宽盐度内能生长，却只占据部分合适的水域。怎样用图中的对照帮助提出可核验的解释？",
+      "options": [
+        "认为图中所示的种间竞争已证明这株植物只会出现在现有地点",
+        "把种间竞争列为候选解释，继续比较盐度相近、竞争者情况不同的水域",
+        "依据植物在各盐度下的生长记录，把整个耐受区间填成现有分布"
+      ],
+      "correct": 1,
+      "hint": "分别考虑单独存在时能在哪些条件下生长，以及与其他生物共存时实际出现在哪里。",
+      "feedback": "图中的单独记录和共存记录说明相互作用能改变实际表现。要解释野外分布为何比盐度耐受范围窄，还要用当地的可比记录检验竞争这一解释。"
     }
   ]
 }

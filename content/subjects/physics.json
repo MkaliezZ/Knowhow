@@ -33651,6 +33651,21 @@
             "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface.q2",
             "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface.q4"
           ]
+        },
+        {
+          "name": "英国国家计算教育中心（GCSE教师课程资源）",
+          "volume": "GCSE Computer Science",
+          "band": "高中",
+          "grade": 12,
+          "unit": "Lessons 2, 4, 5",
+          "chapter": "Computer systems · 第9页 · 追踪读写中的数据和地址",
+          "location": "印刷第 9 页 · 追踪读写中的数据和地址。",
+          "reference": "https://static.teachcomputing.org/CS_Accelerator_handbook.pdf#page=9",
+          "reader": "https://teachcomputing.org/curriculum/key-stage-4/computer-systems",
+          "diagnostic_questions": [
+            "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface.r126-ncce-p9-value-in-transfer",
+            "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface.r126-ncce-p9-compare-write-and-read"
+          ]
         }
       ]
     },
@@ -36021,6 +36036,21 @@
           "chapter": "一次能源与终端购电 · 从当期资料追溯来源",
           "location": "原网页区分原始能源与由其转化的电力。用题中的本月供电披露核算可再生份额，比较替换前后的能源记录。",
           "reference": "https://www.eia.gov/kids/what-is-energy/sources-of-energy.php",
+          "diagnostic_questions": [
+            "physics.trace-household-energy-through-supplier-and-carrier.q1",
+            "physics.trace-household-energy-through-supplier-and-carrier.q2"
+          ]
+        },
+        {
+          "name": "美国能源信息署（高中选修拓展资料）",
+          "volume": "Energy Kids",
+          "band": "高中",
+          "grade": 12,
+          "unit": "Sources of energy",
+          "chapter": "What is energy? · PDF 第1页 · 用供电来源口径核算购电",
+          "location": "PDF 文件第 1 页（原件无印刷页码） · 用供电来源口径核算购电。",
+          "reference": "https://www.eia.gov/kids/for-teachers/lesson-plans/pdfs/Energy_Pie_int.pdf#page=1",
+          "reader": "https://www.eia.gov/kids/for-teachers/lesson-plans/intermediate.php",
           "diagnostic_questions": [
             "physics.trace-household-energy-through-supplier-and-carrier.q1",
             "physics.trace-household-energy-through-supplier-and-carrier.q2"
@@ -47530,6 +47560,18 @@
       "unlocks": "physics.compare-ai-hardware-for-a-fixed-task-using-latency-energy-and-memory-traffic",
       "strength": "helpful",
       "reason": "先用共同时段合并并行完成的工作量，再分开比较每秒处理张数和每张图片的等待时间。"
+    },
+    {
+      "prerequisite": "physics.balance-energy-input-output-and-storage-over-a-chosen-interval",
+      "unlocks": "physics.trace-household-energy-through-supplier-and-carrier",
+      "strength": "helpful",
+      "reason": "先为能量账明确系统边界和记录时段，再把家庭用电量同一个结算时段的供电构成合起来计算。"
+    },
+    {
+      "prerequisite": "it.senior-compare-array-and-linked-list-access-and-insertion-costs",
+      "unlocks": "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface",
+      "strength": "helpful",
+      "reason": "先区分按位置找到的元素及其存值，再在处理器和存储器的读写模型中分开记录访问位置与被传送的数值。"
     }
   ],
   "questions": [
@@ -96801,6 +96843,38 @@
       "textbook_only": true,
       "hint": "看正文把哪一种计算任务和 GPU 的多核结构联系在一起。",
       "feedback": "书中的训练示例包含大量可并行处理的矩阵运算，因此能利用 GPU 的多核结构。"
+    },
+    {
+      "id": "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface.r126-ncce-p9-value-in-transfer",
+      "topic": "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface",
+      "prompt": "按英国国家计算教育中心手册第9页的计算机模型，存储器数据寄存器（MDR）在 CPU 与存储器交换信息时负责暂存什么？",
+      "type": "choice",
+      "options": [
+        "正在传送的数据",
+        "要访问的存储位置编号",
+        "程序文件的名称及目录"
+      ],
+      "correct": 0,
+      "hint": "手册把被传送的内容和存放内容的位置分开。",
+      "feedback": "MDR 暂存写入存储器或从存储器读出的数据。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface.r126-ncce-p9-compare-write-and-read",
+      "topic": "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface",
+      "prompt": "纸面模型先将数值 28 写入地址 120，随后从地址 304 读出数值 73。两步都经过同一个 MDR。它按先后次序暂存哪两个数？",
+      "type": "choice",
+      "options": [
+        "120 和 304",
+        "28 和 304",
+        "28 和 73"
+      ],
+      "correct": 2,
+      "hint": "第一步找要写入的数值，第二步找实际读出的数值。",
+      "feedback": "两次传送的数据依次是写入的 28 和读出的 73。120 与 304 是访问的位置。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }
