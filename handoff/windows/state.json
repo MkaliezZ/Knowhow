@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_river_material_and_ecology_evidence_practice",
+  "latest_verified_batch": "civics_cross_subject_learning_routes",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -89179,6 +89179,92 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "civics_cross_subject_learning_routes": {
+    "baseline_commit": "7ac760a3e9114536084f07f629311763d720b29a",
+    "previous": {
+      "topics": 25017,
+      "diagnostic_questions": 134728,
+      "links": 36654,
+      "cross_subject_links": 6137
+    },
+    "current": {
+      "topics": 25017,
+      "diagnostic_questions": 134728,
+      "links": 36658,
+      "cross_subject_links": 6141
+    },
+    "activities": 0,
+    "scope": "义教道德与法治同数学、生物、历史、地理的跨学科学习关系。",
+    "priority_nine": {
+      "topics": 8981,
+      "paired": 8981,
+      "diagnostic_questions": 100321
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1551,
+      "diagnostic_questions": 7339
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1491,
+    "strict_book_gaps_after": 1491,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 128,
+      "other_eight": 1363
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 4,
+    "cross_subject_links": 4,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "math.multiple-bar-chart-legend-group-compare",
+        "unlocks": "civics.limit-a-public-chart-claim-to-its-population-and-period",
+        "strength": "helpful",
+        "reason": "先从同轴柱形图的图例核对所比较的组别，再用公开资料的群体和统计年份限定结论。"
+      },
+      {
+        "prerequisite": "civics.check-product-labels-against-a-specific-buying-need",
+        "unlocks": "biology.food-label-nutrient-per-portion",
+        "strength": "helpful",
+        "reason": "购买时先找标签上与需要有关的项目和计量口径，再按实际食用份量换算每百克的营养数值。"
+      },
+      {
+        "prerequisite": "civics.distinguish-founding-from-representative-institutions",
+        "unlocks": "history.first-npc-and-constitution-of-1954",
+        "strength": "helpful",
+        "reason": "先区分1949年的建国记录和1954年的制度材料，再结合一届全国人大记录与宪法核对人民代表大会制度。"
+      },
+      {
+        "prerequisite": "civics.test-a-housing-design-against-local-conditions",
+        "unlocks": "geography.asia-regional-housing-environment-and-cultural-choices",
+        "strength": "helpful",
+        "reason": "先用材料、气候和地形解释一种民居设计，再比较不同地区面对类似条件时的不同做法。"
+      }
+    ],
+    "verification": {
+      "release_sha256": "42818584bd9af1ad50c8e8f2c840e68fbdd7419b2eab7cb5cdfef3e49c30c2d2",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 4,
+      "cross_subject_browser_checks": 4,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 4,
+        "proof_sha256": "66dcf97a44b335c806be9c97ac9a81578e6b7829fcb78fab2bec38cc0ebbbabf"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {
