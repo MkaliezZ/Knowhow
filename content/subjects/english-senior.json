@@ -61555,6 +61555,21 @@
             "english.money-offer-read-fee-deposit-refund-and-cost-scenarios.required-usage-01",
             "english.money-offer-read-fee-deposit-refund-and-cost-scenarios.senior-appendix2-per-transfer"
           ]
+        },
+        {
+          "name": "美国 D’Iberville 市政公开应用文 · 英语拓展",
+          "volume": "Venue Rental Agreement · 2026-07",
+          "grade": 10,
+          "band": "高中",
+          "unit": "Venue Rental Agreement",
+          "chapter": "Rental and Deposit Returns · 核对预付、退还和最终费用",
+          "location": "印刷第 1 页（PDF 第 1 页）。D’Iberville 市的场地租用协议首页把租金、安全押金和清洁押金分项写出，并在退押金条款中说明应检查损坏与清洁状态。",
+          "reference": "https://diberville.ms.us/wp-content/uploads/2026/07/New-Venue-Rental-Agreement-007.pdf#page=1",
+          "reader": "https://diberville.ms.us/departments/parks-recreation/",
+          "diagnostic_questions": [
+            "english.money-offer-read-fee-deposit-refund-and-cost-scenarios.r175-basic",
+            "english.money-offer-read-fee-deposit-refund-and-cost-scenarios.r175-transfer"
+          ]
         }
       ]
     },
@@ -347485,6 +347500,40 @@
       "correct": 3,
       "hint": "读清计划总量、期间平均值和逐月数据的三种说法。",
       "feedback": "估计月均约 800 公里来自约 4,800 公里除以六个月。逐月分段尚未设定，不能改报为每月固定值。"
+    },
+    {
+      "id": "english.money-offer-read-fee-deposit-refund-and-cost-scenarios.r175-basic",
+      "topic": "english.money-offer-read-fee-deposit-refund-and-cost-scenarios",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "模拟活动室写道 “To book, pay an £80 rental fee and a £40 security deposit. We return the deposit if the room is undamaged.” 若场地无损坏并已退回押金，哪项核对正确？",
+      "options": [
+        "Pay £80 when booking. The final cost is £40.",
+        "Pay £120 when booking. The final cost is £120.",
+        "Pay £40 when booking. The final cost is £80.",
+        "Pay £120 when booking. After the refund, the final cost is £80."
+      ],
+      "correct": 3,
+      "hint": "把订场时付出的两笔钱先相加，再核对退回的是 rental fee 还是 security deposit。",
+      "feedback": "订场时先付80＋40＝120英镑。满足条件后退回40英镑的押金，最终费用为80英镑。"
+    },
+    {
+      "id": "english.money-offer-read-fee-deposit-refund-and-cost-scenarios.r175-transfer",
+      "topic": "english.money-offer-read-fee-deposit-refund-and-cost-scenarios",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "模拟排练室写道 “Before use, pay a £96 room fee, a £30 key deposit, and a £24 cleaning deposit. We return the key deposit in full if you bring back the key by noon. We return the cleaning deposit in full if you leave the room clean. If a condition is not met, we keep the corresponding deposit.” 社团中午前归还钥匙，但房内留有垃圾。哪句核算正确？",
+      "options": [
+        "The club paid £150 before use, received £30 back and spent £120 in the end.",
+        "The club paid £150 before use, received £54 back and spent £96 in the end.",
+        "The club paid £120 before use, received £24 back and spent £96 in the end.",
+        "The club paid £150 before use, received £24 back and spent £126 in the end."
+      ],
+      "correct": 0,
+      "hint": "先找两笔押金各自的归还条件。把两条归还条件分别与现场记录核对。",
+      "feedback": "使用前付96＋30＋24＝150英镑。钥匙押金满足条件，退30英镑。清洁押金未满足条件，最终费用是120英镑。"
     }
   ]
 }

@@ -32099,6 +32099,21 @@
             "english.english-sports-report-distinguish-attempts-hits-and-rate.pep-required-one-basic",
             "english.english-sports-report-distinguish-attempts-hits-and-rate.q3"
           ]
+        },
+        {
+          "name": "路易斯安那州立大学体育部公开赛事资料 · 英语拓展",
+          "volume": "LSU–Georgia Official Basketball Box Score · 2013-03-08",
+          "grade": 7,
+          "band": "初中",
+          "unit": "SEC Women’s Basketball Tournament · Quarterfinal",
+          "chapter": "Game Totals · 读罚球次数与成功率",
+          "location": "印刷第 1 页（PDF 第 1 页）。路易斯安那州立大学体育部公开的女子篮球赛事统计表用 FG–FGA 和 FT–FTA 分列投篮、罚球的命中与尝试次数，并在分项小计中列出百分比。",
+          "reference": "https://static.lsusports.net/pdf9/1593085.pdf#page=1",
+          "reader": "https://static.lsusports.net/assets/docs/wb/13stats/teamstat.htm",
+          "diagnostic_questions": [
+            "english.english-sports-report-distinguish-attempts-hits-and-rate.r175-basic",
+            "english.english-sports-report-distinguish-attempts-hits-and-rate.r175-transfer"
+          ]
         }
       ]
     },
@@ -518127,6 +518142,40 @@
       "correct": 2,
       "hint": "对照 First 与 The next unit，逐一检查处理对象是否放在了正确的环节。",
       "feedback": "原记录中筛网先去掉碎胶带，下一台装置才把纸纤维和水分开。改写需同时保留两个对象和先后顺序。"
+    },
+    {
+      "id": "english.english-sports-report-distinguish-attempts-hits-and-rate.r175-basic",
+      "topic": "english.english-sports-report-distinguish-attempts-hits-and-rate",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "训练记录用 FT–FTA 表示罚球命中次数与尝试次数，并列出 Jay 9–15、Mina 8–10。哪句英文简报与记录一致？",
+      "options": [
+        "Mina made more free throws and had the higher success rate.",
+        "Jay made one more free throw, but Mina had the higher success rate.",
+        "Jay's success rate was 90% and Mina's was 80%.",
+        "Jay attempted fewer free throws, so Mina had the higher success rate."
+      ],
+      "correct": 1,
+      "hint": "FT–FTA 左边是投中的次数，右边是尝试次数。计算成功率时，每个人都用自己的尝试次数作分母。",
+      "feedback": "Jay 命中9次，Mina 命中8次。Jay 的成功率为9÷15＝60%，Mina 为8÷10＝80%。Jay 命中数较多，Mina 的比例较高。"
+    },
+    {
+      "id": "english.english-sports-report-distinguish-attempts-hits-and-rate.r175-transfer",
+      "topic": "english.english-sports-report-distinguish-attempts-hits-and-rate",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "编辑看到这条记录 “Lena made six of ten free throws. She then tried five more free throws and made four of them.” 哪句新简报正确汇总了两次记录？",
+      "options": [
+        "Lena made 10 of 10 shots, for a 100% success rate.",
+        "Lena made 11 of 15 shots, for a success rate of about 73%.",
+        "Lena made 10 of 15 shots, for a success rate of about 67%.",
+        "Lena made 4 of 5 shots in total, for an 80% success rate."
+      ],
+      "correct": 2,
+      "hint": "用 five more 确定分母新增多少，用 made four of them 确定分子新增多少。",
+      "feedback": "合计尝试10＋5＝15次，命中6＋4＝10次，命中率10÷15约为67%。4÷5只对应后五次。"
     }
   ]
 }

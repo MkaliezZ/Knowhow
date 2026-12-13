@@ -226,3 +226,28 @@ NOAA 海洋服务署登记原文点名 GNOME 轨迹模型。选用同机构 Offi
 本资料是生态环境部和水利部环应急〔2020〕5号文件的同正文分页转载。正文经排版规范化后与生态环境部公开文本逐字符一致。原发布入口继续提供文号与完整正文。 分页转载原件无印刷页码。PDF文件第2页含第四、第五条及第六条开头，记录异常通报以及联合监测的断面、时间、频次、指标、方法和共享要求。
 
 [生态环境部原始发布](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202001/t20200121_760665.html) · [同文 PDF 转载目录](https://www.ezhihuan.net/view-2000002-1582295421587529728.html)
+
+## 用沙漠蝗公报区分观测与预报
+
+进入「地理 → 高中 → 十二年级」，选择版本与册次，在指定活动完成基础题和迁移题。
+
+| 版本与册次 | 学习任务 | 固定页 |
+| --- | --- | --- |
+| 联合国粮食及农业组织（沙漠蝗监测公报） · Desert Locust Bulletin No. 501 | 为虫群观测、作物受损报告与预报分别标记 | [印刷第 6 页](https://reliefweb.int/attachments/6324a5a3-fa7e-3a8e-9c70-4f71f3cb0c9d/DL501e.pdf#page=6) |
+
+粮农组织沙漠蝗信息服务编发第 501 期公报，2020 年 7 月 3 日 发布，汇总同年 6 月情况。此次使用联合国人道主义事务协调厅 ReliefWeb 公开存档的完整原期。 印刷第 6 页（文件第 6 页）分列尼泊尔的情况和预报。情况栏记录若干地点发现成虫群，未有显著作物受损报告。预报栏另外给出可能的后续移动方向。
+
+[粮农组织同系列公报目录](https://www.fao.org/locust-watch/information/en)
+
+
+## 从校外活动指南读取应急与通信分工
+
+进入「地理 → 高中 → 十二年级」，选择版本与册次，在指定活动完成基础题和迁移题。
+
+| 版本与册次 | 学习任务 | 固定页 |
+| --- | --- | --- |
+| 英国教育部（选修配套学校实习指引） · Health and safety on educational visits | 核对应急计划的职责和通信记录 | [PDF 文件第 6 页](https://www.stceciliascatholicprimaryschool.co.uk/attachments/download.asp?file=546&type=pdf#page=6) |
+
+英国教育部网页由学校保存的同节分页复本。目标节的两段与英国教育部原网页一致，页脚标有原文网址。教育部的原发布载体是网页。 PDF文件第6页。原件无印刷页码，学校复本的页脚显示6/7。读出紧急响应、日常通信及带队人熟悉计划三项要求。
+
+[英国教育部发布的应急段落](https://www.gov.uk/government/publications/health-and-safety-on-educational-visits/health-and-safety-on-educational-visits#knowing-what-to-do-in-an-emergency)

@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "mathematics_cross_subject_evidence_routes",
+  "latest_verified_batch": "extend_source_evidence_reading_across_priority_subjects",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -89955,8 +89955,291 @@
       "isolated_topics": 0
     }
   },
+  "extend_source_evidence_reading_across_priority_subjects": {
+    "baseline_commit": "5d5f34ebc0033a57ac6ad83f50cd9fbff1ebd9c6",
+    "previous": {
+      "topics": 25025,
+      "diagnostic_questions": 134754,
+      "links": 36692,
+      "cross_subject_links": 6162
+    },
+    "current": {
+      "topics": 25025,
+      "diagnostic_questions": 134766,
+      "links": 36702,
+      "cross_subject_links": 6167
+    },
+    "activities": 7,
+    "scope": "英文运动统计、英文场地租借、沙漠蝗监测公报、校外活动分工、史学写作原页、生物表达与分化。",
+    "priority_nine": {
+      "topics": 8989,
+      "paired": 8989,
+      "diagnostic_questions": 100359
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1551,
+      "diagnostic_questions": 7339
+    },
+    "strict_book_gaps_closed": 3,
+    "strict_book_gaps_before": 1487,
+    "strict_book_gaps_after": 1484,
+    "closures_by_subject": {
+      "生物": 2,
+      "地理": 1
+    },
+    "volume_coverage": {
+      "priority_nine": 121,
+      "other_eight": 1363
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "2b843951f453912c1cb810091ceab84b1576fbd0f9c6084b7734a6000c4c1ef0",
+          "append": "4fb9891b6b6d448386535183d5312f2bccbde3e3e4d4ed5df6307d7b0527e651",
+          "verified": "18730502f11f3737f603a7bb632412912874dda9ec20f640e7d4fd286fdab7c3",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://diberville.ms.us/wp-content/uploads/2026/07/New-Venue-Rental-Agreement-007.pdf#page=1",
+            "printed_page": 1,
+            "file_page": 1,
+            "sha256": "aef02a8c7ec7426e6a65fb7481c7477af5a2032f2d449e2ced592271775af5d0"
+          },
+          {
+            "url": "https://static.lsusports.net/pdf9/1593085.pdf#page=1",
+            "printed_page": 1,
+            "file_page": 1,
+            "sha256": "dda9adb7bb5e0ad99d02d3b687b39bfe2cff12c45742bdbe2e40f313a18609a0"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "美国 D’Iberville 市政公开应用文 · 英语拓展",
+            "volume": "Venue Rental Agreement · 2026-07",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "英语",
+            "edition": "路易斯安那州立大学体育部公开赛事资料 · 英语拓展",
+            "volume": "LSU–Georgia Official Basketball Box Score · 2013-03-08",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 2
+      },
+      "geography": {
+        "proof": {
+          "freeze": "0e0a62a98359b59ee8bd4c316d6f772714b76dcba9b9b8f860756f2a466e2133",
+          "append": "28b530819f0cd1f68001b972eb2b6db0e0c44a01a911d1f5f8ef72efa9b1ef14",
+          "verified": "1b1ca92bc34c4b71f5312165d9586f5690de8d7921e32b6950cd91c281be652d",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://reliefweb.int/attachments/6324a5a3-fa7e-3a8e-9c70-4f71f3cb0c9d/DL501e.pdf#page=6",
+            "printed_page": 6,
+            "file_page": 6,
+            "sha256": "453844e234f414a2e8942f9444f2b063886ce93d73d68f37fb885fd11677d2c2"
+          }
+        ],
+        "unprinted_file_pages": [
+          {
+            "url": "https://www.stceciliascatholicprimaryschool.co.uk/attachments/download.asp?file=546&type=pdf#page=6",
+            "file_page": 6,
+            "sha256": "972d8481ed5feedbbc6de2bfb2dbea64175b31de8d21ca1c2ae7bd64f3808413"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "联合国粮食及农业组织（沙漠蝗监测公报）",
+            "volume": "Desert Locust Bulletin No. 501",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "英国教育部（选修配套学校实习指引）",
+            "volume": "Health and safety on educational visits",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 2
+      },
+      "history": {
+        "proof": {
+          "freeze": "a6fdf700a315f4b7d24e5f79d76774cdb32f1e699a5efa649413049be321682a",
+          "append": "8c7c4f59902fa8469a1f80fda9c41351e54934bca90d0540bf4fc5c3046dd84f",
+          "verified": "f0c64fae2b6b305b4dc056a72652be179976070990f2a98df4237814d08f76d2",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://faculty.etsu.edu/fritzs/picts/Rael_Reading%2C%20Writing%2C%20Researching%20History.pdf#page=17",
+            "printed_page": 17,
+            "file_page": 17,
+            "sha256": "d8d4c016102e69135d053720578ddbe724f11c6c961f6729cf9c3b6d0ea5d049"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "历史",
+            "edition": "高中历史选修 · 史料与方法",
+            "volume": "帕特里克·雷尔 · Reading, Writing, and Researching for History",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "3c58ba4e585dda3ad120422f98aa9e186ecec92a19d49744269599c64d5d1264",
+          "append": "8477842a6eefcdae4098d1568ec0d61a3df150e7f266cd4e81f87aa7fe90c5aa",
+          "verified": "db915e5d5d9c4449c5c415f1a88b04705e240510d4d2ec6c18c7ad1caaa1e6f4",
+          "activities": 2,
+          "new_questions": 2,
+          "reused_questions": 2,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=47",
+            "printed_page": 44,
+            "file_page": 47,
+            "sha256": "f5924aedf3b776a8031f159c90893384a876891f261d8eb00a5b8b7840199cbf"
+          },
+          {
+            "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=49",
+            "printed_page": 46,
+            "file_page": 49,
+            "sha256": "f5924aedf3b776a8031f159c90893384a876891f261d8eb00a5b8b7840199cbf"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "教育部生物学课程标准（地方选修模块建议）",
+            "volume": "学业发展基础",
+            "registered_topics": 8,
+            "observation_only": 0,
+            "with_page_reference": 8,
+            "with_page_anchored_practice": 6,
+            "missing_practice_topic_ids": [
+              "biology.biotech-plant-regeneration-complete-plant-and-continuity",
+              "biology.regulation-cortical-language-task-dissociation-and-scope"
+            ]
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      }
+    },
+    "new_topics": 0,
+    "new_questions": 12,
+    "new_links": 10,
+    "cross_subject_links": 5,
+    "reused_questions": 2,
+    "question_types": {
+      "choice": 14
+    },
+    "retained_source_scope": "逐项按已核教材、课标或机构原件的具体页码核对，并保留原章节查看方式。",
+    "verification": {
+      "release_sha256": "a81ec3062fa6e8a36d0f6a452840c51c0884791dde964e66c674b0e2db78a132",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 144,
+        "interrupted": 7,
+        "edges": 10,
+        "activities": 7,
+        "correct_grades": 28,
+        "incorrect_grades_with_feedback": 14,
+        "completed_corrected_retries": 7,
+        "resumed_after_restart": 7,
+        "browser_graded": 14,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 7,
+        "browser_history_resumed": 7,
+        "separate_platform_and_direct_url": 5,
+        "sole_direct_url": 2
+      },
+      "browser_run_totals": {
+        "cases": 10,
+        "grades": 20,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "ad58831623ed146ac9e4b588758955ea2c87fc36c08a8eb21e849ca96f7a707d"
+      },
+      "sqlite_completed": 40,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r176-qa-run-20261212-233515-891076\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 10,
+      "cross_subject_browser_checks": 5,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 5,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,989 个知识点，8,989 个已有同页基础和迁移题。按版本和册次计，九科仍有 124 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,989 个知识点，8,989 个已有同页基础和迁移题。按版本和册次计，九科仍有 121 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

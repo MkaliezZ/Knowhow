@@ -48879,6 +48879,21 @@
             "history.historical-paper-footnotes-and-adverse-evidence-revision.sources-footnote-basic",
             "history.historical-paper-footnotes-and-adverse-evidence-revision.sources-footnote-transfer"
           ]
+        },
+        {
+          "name": "高中历史选修 · 史料与方法",
+          "volume": "帕特里克·雷尔 · Reading, Writing, and Researching for History",
+          "grade": 12,
+          "band": "高中",
+          "unit": "史学入门 · 1.7",
+          "chapter": "史学入门 · 1.7 · 第17页 · 把一手证据注在相符的论断后",
+          "location": "印刷第 17 页（PDF 文件第 17 页）。原页讨论选择有论据支持的段落，并用页码和段次说明一手材料的适用位置。",
+          "reference": "https://faculty.etsu.edu/fritzs/picts/Rael_Reading%2C%20Writing%2C%20Researching%20History.pdf#page=17",
+          "reader": "https://faculty.etsu.edu/fritzs/picts/Rael_Reading%2C%20Writing%2C%20Researching%20History.pdf",
+          "diagnostic_questions": [
+            "history.historical-paper-footnotes-and-adverse-evidence-revision.r175-rael-p17-place-source-note-basic",
+            "history.historical-paper-footnotes-and-adverse-evidence-revision.r175-rael-p17-place-source-note-transfer"
+          ]
         }
       ]
     },
@@ -68799,6 +68814,18 @@
       "unlocks": "history.hundred-days-school-reform-authorization-and-institutional-continuity",
       "strength": "helpful",
       "reason": "从八上大学堂的停办、复校和分支沿革出发，到高中用开办文书和后续任职记录核验制度连续。"
+    },
+    {
+      "prerequisite": "history.distinguish-past-event-evidence-and-reconstructed-account",
+      "unlocks": "history.historical-paper-footnotes-and-adverse-evidence-revision",
+      "strength": "helpful",
+      "reason": "先区分同一时代留下的原始记载与后来写出的历史叙述，再找原记载能支持二手叙述中的哪一条论断。"
+    },
+    {
+      "prerequisite": "chinese.build-a-research-evidence-file-with-quotes-and-interviews",
+      "unlocks": "history.historical-paper-footnotes-and-adverse-evidence-revision",
+      "strength": "helpful",
+      "reason": "把资料卡上的具体来源、位置和所支持的引文一起移到历史论文的注释，允许同学沿资料卡回查。"
     }
   ],
   "questions": [
@@ -152487,6 +152514,40 @@
       "correct": 2,
       "hint": "看本部和原师范馆分别对应哪一条机构沿革。",
       "feedback": "改名对应大学堂本部，师范馆的发展另有沿革。把两条路径分开有助于准确核对。"
+    },
+    {
+      "id": "history.historical-paper-footnotes-and-adverse-evidence-revision.r175-rael-p17-place-source-note-basic",
+      "topic": "history.historical-paper-footnotes-and-adverse-evidence-revision",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "课堂资料卡中，虚构的《南汊渡口值簿》影印本第8页第2条记载北岸在3月3日开设晨渡，没有说明缘由。习作第12页第1段说新规使所有渡口增加班次，第2段说南汊北岸在3月3日开设了晨渡。哪条注释方案最合适？",
+      "options": [
+        "注在第1段后，引用影印本第8页，并以此证明所有渡口受新规影响。",
+        "注在第2段相关句后，注明所用影印本第8页第2条。记录能核对渡口和开设日期。",
+        "注在第2段相关句后，写“渡口资料”。同一个地点的记录可用同一条注释。",
+        "写明影印本第8页第2条，只放在篇末书目。读者可自行判断第12页哪一句引用了它。"
+      ],
+      "correct": 1,
+      "hint": "先判断这条记录支持哪一段的具体说法，再核对读者能否找到原条。",
+      "feedback": "值簿可核对南汊北岸及3月3日的开设事项。把注释贴到对应论断，并写明影印本与原条位置，便于同时复查论据和用法。"
+    },
+    {
+      "id": "history.historical-paper-footnotes-and-adverse-evidence-revision.r175-rael-p17-place-source-note-transfer",
+      "topic": "history.historical-paper-footnotes-and-adverse-evidence-revision",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "一篇虚构的地方史习作第17页第2段写道，“西阅览室6月11日开放，东阅览室也因同一通知在当天恢复”。现存《馆务日志》影印本第9页第3条只记西室当日开放，并说明东室当天仍待修。哪种修订最能让读者回查论证？",
+      "options": [
+        "保留整句，把脚注加在句末并列出完整来源。出处完整便能支持两个分句。",
+        "删去西室和东室的具体记录，只说馆内陆续开放，脚注仍放在原位置。",
+        "写西室6月11日开放，东室当天仍待修。在对应句后注明日志影印本第9页第3条，把东室重开日期和通知的作用列为待核证。",
+        "删去东室当天仍待修的记载，保留同日开放，并把东室的依据移入参考书目。"
+      ],
+      "correct": 2,
+      "hint": "把同一句中的日期、东室状态及通知的作用分开核对，再决定脚注紧跟哪些内容。",
+      "feedback": "该条记录同时支持西室的开放日期和东室当天的待修状态。东室重开日期与通知的作用需要其他记录。修订正文后把精确来源附到可以由该条史料支持的说法。"
     }
   ]
 }

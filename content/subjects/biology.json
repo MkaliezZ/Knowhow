@@ -14447,6 +14447,20 @@
             "biology.cell-differentiation-selective-expression-evidence.q1",
             "biology.cell-differentiation-selective-expression-evidence.q4"
           ]
+        },
+        {
+          "name": "教育部生物学课程标准（地方选修模块建议）",
+          "volume": "学业发展基础",
+          "grade": 12,
+          "band": "高中",
+          "unit": "学业发展基础",
+          "chapter": "细胞与分子生物学 · 印刷第44页 · 同株植物两类细胞的表达记录",
+          "location": "印刷第 44 页（PDF 第 47 页）。本模块列出基因表达调控，以及DNA、RNA和蛋白质的功能分工。本活动用课堂虚构的植物细胞记录辨认选择性表达，练习中的符号和细胞类型由题目给出。",
+          "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=47",
+          "diagnostic_questions": [
+            "biology.cell-differentiation-selective-expression-evidence.q1",
+            "biology.cell-differentiation-selective-expression-evidence.study-foundations-p44-concept-transfer"
+          ]
         }
       ]
     },
@@ -26204,6 +26218,20 @@
           "diagnostic_questions": [
             "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence.elective-19-basic",
             "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence.observation-page-121-transfer"
+          ]
+        },
+        {
+          "name": "教育部生物学课程标准（地方选修模块建议）",
+          "volume": "学业发展基础",
+          "grade": 12,
+          "band": "高中",
+          "unit": "学业发展基础",
+          "chapter": "干细胞与应用 · 印刷第46页 · 分别标注自我更新与分化的证据",
+          "location": "印刷第 46 页（PDF 第 49 页）。课标用自我复制和分化为其他功能细胞说明干细胞的基本特征。活动用文字表示虚构的后代关系，分别判断两种性质各有什么记录支持。",
+          "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=49",
+          "diagnostic_questions": [
+            "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence.q2",
+            "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence.study-foundations-p46-concept-transfer"
           ]
         }
       ]
@@ -87241,6 +87269,38 @@
       "feedback": "甲河第二天可能对总量贡献较大。只有流量不能确定该时段的输送量，应先补核浓度依据并说明不确定性。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "biology.cell-differentiation-selective-expression-evidence.study-foundations-p44-concept-transfer",
+      "topic": "biology.cell-differentiation-selective-expression-evidence",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "植物图册的两栏资料来自同株植物的两类有核细胞。两栏都标有甲和乙两个基因；甲对应的RNA仅在叶细胞栏有记录，乙对应的RNA在两栏均有记录。依据这张虚构资料卡，哪条图注合适？",
+      "options": [
+        "叶细胞有甲和乙，另一类细胞只有乙，所以两类细胞含有的基因不同。",
+        "两类细胞保存着相同的这两个基因，但已记录到的对应RNA组合有差异。",
+        "两栏都有乙对应的RNA，说明两类细胞中每个基因的表达量都相同。"
+      ],
+      "correct": 1,
+      "hint": "分别读“细胞中有哪些基因”和“各栏记录到哪些RNA”。",
+      "feedback": "两栏在基因这一列一致，差异出现在对应RNA的记录中。资料只列了两个基因，没有比较所有基因或测量表达量。"
+    },
+    {
+      "id": "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence.study-foundations-p46-concept-transfer",
+      "topic": "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课堂示意图中，起点是已标明的甲类干细胞。沿同一支向后读，连续两次都有后代保留甲类干细胞的状态；另一支只标有一种功能明确的成熟细胞乙。哪条图注最符合图中两条线索？",
+      "options": [
+        "只要乙的功能明确，两条支路都能作为出现新细胞类型的证据。",
+        "甲类后代一再出现，说明由它产生的成熟细胞涵盖所有类型。",
+        "保留甲状态的支路支持自我更新，乙支路支持分化为乙类；其他成熟类型在本图中没有记录。"
+      ],
+      "correct": 2,
+      "hint": "一条支路标的是原有状态延续，另一条标的是后代出现了什么功能。",
+      "feedback": "连续保留甲类干细胞状态和产生乙类功能细胞，为两种性质分别提供线索。仅观察到乙不能推出还能形成哪些其他类型。"
     }
   ]
 }

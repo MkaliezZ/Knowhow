@@ -16633,6 +16633,30 @@
       "unlocks": "biology.digestive-tract-versus-glands",
       "strength": "helpful",
       "reason": "参观记录中逐段标注经过的对象及装置的作用，可迁移到消化示意图，分别画食物经过的主通路和消化液进入的支路。"
+    },
+    {
+      "prerequisite": "english.hear-a-survey-distinguish-procedure-results-and-conclusion",
+      "unlocks": "english.english-sports-report-distinguish-attempts-hits-and-rate",
+      "strength": "helpful",
+      "reason": "从报告中先定位实际记录的数字和对象，再核对评论所说的是命中总数还是同组中的成功比例。"
+    },
+    {
+      "prerequisite": "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role",
+      "unlocks": "english.english-sports-report-distinguish-attempts-hits-and-rate",
+      "strength": "helpful",
+      "reason": "把命中数当作同一球员尝试总数的子集，能够检查英语简报是否把两名球员的列混在一起，再复算成功率。"
+    },
+    {
+      "prerequisite": "english.read-shopping-offers-with-eligibility-and-final-payment",
+      "unlocks": "english.money-offer-read-fee-deposit-refund-and-cost-scenarios",
+      "strength": "helpful",
+      "reason": "阅读优惠时先核对条件再取金额。阅读租借通知时用同样步骤判断哪一笔押金会退，分别列出先付和最终支出。"
+    },
+    {
+      "prerequisite": "civics.match-contract-fields-to-specified-promises-and-delivery",
+      "unlocks": "english.money-offer-read-fee-deposit-refund-and-cost-scenarios",
+      "strength": "helpful",
+      "reason": "先用合同字段定位由谁支付、何时支付及合意条件，再在英语租借说明里核对费用和可退押金。"
     }
   ],
   "questions": []

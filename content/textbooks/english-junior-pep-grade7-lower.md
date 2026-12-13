@@ -195,3 +195,7 @@
 ### 第 77 页的饮品有无与招待用语
 
 先读 Unit 4 的听力原稿，发现询问有无饮品和回答没有时的 any。两道选练分别检查没有某种饮品的说法，以及递茶时用 some 发出邀请。 [第 77 页书影](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/86.jpg)
+
+## 运动数据英语拓展
+
+选择「英语 → 初中 → 七年级 → 路易斯安那州立大学体育部公开赛事资料 · 英语拓展 → LSU–Georgia Official Basketball Box Score · 2013-03-08」，从官方篮球统计表的英文字段练习区分投中的次数、尝试次数与成功率。练习采用另写的模拟数据。人教七下同册仍待可核对的训练记录原页。 [印刷第 1 页](https://static.lsusports.net/pdf9/1593085.pdf#page=1)

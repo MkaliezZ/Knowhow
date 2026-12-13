@@ -74,3 +74,7 @@
 ## 从中西历转换表区别默认日期和原记录
 
 中央研究院的工具原表也保留在国立台湾大学论文中。批次表把年、月、日与换算结果分列。若原材料只记到年或月，需要先保留其精度，分别标明工具给出的年首或月首。遇到其他国家的历日，回到原记录的地区和历法核对改历日期。 [原表印刷第 14 页／论文 PDF 第 27 页](https://tdr.lib.ntu.edu.tw/bitstream/123456789/8225/1/U0001-1308202008191400.pdf#page=27) · [改历选项印刷第 13 页／论文 PDF 第 26 页](https://tdr.lib.ntu.edu.tw/bitstream/123456789/8225/1/U0001-1308202008191400.pdf#page=26) · [中央研究院工具](https://sinocal.sinica.edu.tw/)
+
+## 把一手证据注在相符的论断后
+
+在高三历史依次选择「高中历史选修 · 史料与方法」、帕特里克·雷尔的写作指南和第17页选练。原页要求找出一手材料可以支持的二手文献段落，同时说明理由和页码段次。题目使用虚构资料，先选脚注位置，再核对一个句子中的几项主张。 [《Reading, Writing, and Researching for History》印刷第 17 页](https://faculty.etsu.edu/fritzs/picts/Rael_Reading%2C%20Writing%2C%20Researching%20History.pdf#page=17)

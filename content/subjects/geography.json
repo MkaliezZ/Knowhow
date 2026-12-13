@@ -21780,6 +21780,21 @@
             "geography.migratory-insect-crop-damage-area-and-verification.q1",
             "geography.migratory-insect-crop-damage-area-and-verification.q3"
           ]
+        },
+        {
+          "name": "联合国粮食及农业组织（沙漠蝗监测公报）",
+          "volume": "Desert Locust Bulletin No. 501",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "尼泊尔 · 印刷第6页 · 为虫群观测、作物受损报告与预报分别标记",
+          "location": "粮农组织沙漠蝗信息服务编发第 501 期公报，2020 年 7 月 3 日 发布，汇总同年 6 月情况。此次使用联合国人道主义事务协调厅 ReliefWeb 公开存档的完整原期。 印刷第 6 页（文件第 6 页）分列尼泊尔的情况和预报。情况栏记录若干地点发现成虫群，未有显著作物受损报告。预报栏另外给出可能的后续移动方向。",
+          "reference": "https://reliefweb.int/attachments/6324a5a3-fa7e-3a8e-9c70-4f71f3cb0c9d/DL501e.pdf#page=6",
+          "reader": "https://www.fao.org/locust-watch/information/en",
+          "diagnostic_questions": [
+            "geography.migratory-insect-crop-damage-area-and-verification.fao-desert-locust-bulletin-501-p6-r175-basic",
+            "geography.migratory-insect-crop-damage-area-and-verification.fao-desert-locust-bulletin-501-p6-r175-transfer"
+          ]
         }
       ]
     },
@@ -31393,6 +31408,21 @@
           "diagnostic_questions": [
             "geography.field-visit-safety-briefing-stop-criteria-and-backup.fieldcheck-stop-basic",
             "geography.field-visit-safety-briefing-stop-criteria-and-backup.fieldcheck-stop-transfer"
+          ]
+        },
+        {
+          "name": "英国教育部（选修配套学校实习指引）",
+          "volume": "Health and safety on educational visits",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "Knowing what to do in an emergency · 文件第6页 · 核对应急计划的职责和通信记录",
+          "location": "英国教育部网页由学校保存的同节分页复本。目标节的两段与英国教育部原网页一致，页脚标有原文网址。教育部的原发布载体是网页。 PDF文件第6页。原件无印刷页码，学校复本的页脚显示6/7。读出紧急响应、日常通信及带队人熟悉计划三项要求。",
+          "reference": "https://www.stceciliascatholicprimaryschool.co.uk/attachments/download.asp?file=546&type=pdf#page=6",
+          "reader": "https://www.gov.uk/government/publications/health-and-safety-on-educational-visits/health-and-safety-on-educational-visits",
+          "diagnostic_questions": [
+            "geography.field-visit-safety-briefing-stop-criteria-and-backup.dfe-educational-visits-emergency-plans-r176-basic",
+            "geography.field-visit-safety-briefing-stop-criteria-and-backup.dfe-educational-visits-emergency-plans-r176-transfer"
           ]
         }
       ]
@@ -49421,6 +49451,30 @@
       "unlocks": "geography.regional-environment-management-joint-monitoring-and-corrective-loop",
       "strength": "helpful",
       "reason": "先能核对 pH 测量的方法、量程和校准，再判断两个断面检测记录的差异是否支持比较水质变化。"
+    },
+    {
+      "prerequisite": "geography.weather-forecast-window-symbols-and-wind-direction",
+      "unlocks": "geography.migratory-insect-crop-damage-area-and-verification",
+      "strength": "helpful",
+      "reason": "先按地点和有效时段读预报，再给虫群公报中的既有观察与可能移动范围使用不同图例。"
+    },
+    {
+      "prerequisite": "english.separate-an-english-forecast-from-its-assumptions-and-test",
+      "unlocks": "geography.migratory-insect-crop-damage-area-and-verification",
+      "strength": "helpful",
+      "reason": "先从英语读出已报告情况、证据的限定词与可能发生的变化，再把对应句子写进公报地图的三个证据字段。"
+    },
+    {
+      "prerequisite": "geography.field-visit-safety-briefing-stop-criteria-and-backup",
+      "unlocks": "geography.field-station-id-map-position-photo-and-field-book-link",
+      "strength": "helpful",
+      "reason": "已有通信安排后，把约定的联络点编号和位置写入地图及记录，便于把报到条目对应到同一地点。"
+    },
+    {
+      "prerequisite": "civics.public-responsibility-from-records",
+      "unlocks": "geography.field-visit-safety-briefing-stop-criteria-and-backup",
+      "strength": "helpful",
+      "reason": "先依据记录区分相关人员的职责、行动与结果，再查校外活动的分工表是否写清带队人应熟悉的计划和每次报到的状态。"
     }
   ],
   "questions": [
@@ -118189,6 +118243,70 @@
       "correct": 1,
       "hint": "时间已经对齐，还要检查哪一项检测条件是否一致？",
       "feedback": "第五条要求统一监测指标与分析方法。先保留原始记录，同批两处水样使用同一种校准方法复测，才能减少方法差异对断面对照的干扰。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.migratory-insect-crop-damage-area-and-verification.fao-desert-locust-bulletin-501-p6-r175-basic",
+      "topic": "geography.migratory-insect-crop-damage-area-and-verification",
+      "type": "choice",
+      "prompt": "粮农组织第 501 期沙漠蝗公报把尼泊尔的情况和预报分开。情况栏写到若干地点观察到成虫群，同时写明未报告显著的作物损伤。怎样将这条作物信息录入课内台账？",
+      "options": [
+        "虫群观察照录，损伤栏填作物损失已核实为零。",
+        "虫群观察照录，损伤栏用虫群到达地点填实际损伤范围。",
+        "虫群观察照录，损伤栏写明当期未收到显著作物受损报告。"
+      ],
+      "correct": 2,
+      "hint": "留意原文是说报告记录到什么，还是给出了精确的受损面积。",
+      "feedback": "情况栏可以保留虫群观测与当期损伤报告的表述。要确认实际受损程度，需要另查相应的田间记录。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.migratory-insect-crop-damage-area-and-verification.fao-desert-locust-bulletin-501-p6-r175-transfer",
+      "topic": "geography.migratory-insect-crop-damage-area-and-verification",
+      "type": "choice",
+      "prompt": "课堂沿用原公报分栏方法。周二记录甲区发现虫群，乙区尚未提交田间损伤记录，另有预报说周三虫群可能到达乙区。哪套图例和日期标签能让读者复核这三条信息？",
+      "options": [
+        "甲区和乙区都标周二观察；乙区损伤栏直接引用周三预报。",
+        "甲区标周二观察；乙区标损伤资料待报，并另标周三可能到达的预报。",
+        "甲区标周二损伤；乙区填周二零损伤，并标周三观察到虫群。"
+      ],
+      "correct": 1,
+      "hint": "逐条分清观察、损伤记录的状态和预报实际对应的日期。",
+      "feedback": "观察点和预报范围取自不同证据与日期。乙区缺少损伤记录时保留待报，后续有观察再补入相应日期。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.field-visit-safety-briefing-stop-criteria-and-backup.dfe-educational-visits-emergency-plans-r176-basic",
+      "topic": "geography.field-visit-safety-briefing-stop-criteria-and-backup",
+      "type": "choice",
+      "prompt": "阅读英国教育部校外活动指南的应急一节。某班把计划内容按“发生事件时的处理”“平时的联络”两栏摘记。哪项归档和分工与这节一致？",
+      "options": [
+        "离校期间发生事件时的处理归日常通信，约定报到归路线安排，带队人只核对当天观察表。",
+        "两项内容都归应急响应，约定报到归活动结束汇总，带队人只保留一份签到表。",
+        "离校期间发生事件时的处理归应急响应，约定报到与联络归日常通信，带队人熟悉相关计划。"
+      ],
+      "correct": 2,
+      "hint": "看原文怎样区分 incident 和 routine communications。",
+      "feedback": "应急响应计划写事件发生时如何处理，通信计划写常规联络。指南还提到带队人应熟悉计划。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.field-visit-safety-briefing-stop-criteria-and-backup.dfe-educational-visits-emergency-plans-r176-transfer",
+      "topic": "geography.field-visit-safety-briefing-stop-criteria-and-backup",
+      "type": "choice",
+      "prompt": "用指南中的日常通信一栏核对一张虚构的实习报到表。表上写“乙组计划14:10报到，约定联系人为带队教师”，实际时间和收到状态都空白。哪项归档让下一位读表同学能复核？",
+      "options": [
+        "删除计划时间，标为未报到，因为空白单元格已经说明了结果。",
+        "保留计划时间和联系人，实际记录标为待核，取得实录后再补。",
+        "把14:10填进实际时间并标已收到，因为计划写明了这两个字段。"
+      ],
+      "correct": 1,
+      "hint": "分开看约定和已经留下的通信记录。",
+      "feedback": "表中已有约定，但实际报到时间与接收状态尚无记录。标为待核，保留原来的联络安排。",
       "transfer": true,
       "textbook_only": true
     }

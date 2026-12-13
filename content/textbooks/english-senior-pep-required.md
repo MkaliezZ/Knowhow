@@ -528,3 +528,7 @@
 | [57](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/64.jpg) | Reading for Writing 2 · 归类剧本的语言成分 | 在英语戏剧中分清旁白、台词和演员指令 |
 
 第50页的失物新闻和第55–57页的账单、钞票、找零、延后结账各有明确语境。第85页及其后 Workbook 更侧重收支、词语、剧本事件和金钱话题，没有同一个报价里可核对的费用、暂付押金与退款条件。
+
+## 场地租借英语拓展
+
+选择「英语 → 高中 → 十年级 → 美国 D’Iberville 市政公开应用文 · 英语拓展 → Venue Rental Agreement · 2026-07」，从租借协议的栏目练习英语费用与退还条件。练习采用另写的模拟条款。人教必修三同册的押金条款原页仍待核对。 [印刷第 1 页](https://diberville.ms.us/wp-content/uploads/2026/07/New-Venue-Rental-Agreement-007.pdf#page=1)
