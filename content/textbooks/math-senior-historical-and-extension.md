@@ -2,7 +2,7 @@
 
 人教A版历史选修4-2原页练习另列，涵盖平面变换、矩阵复合、逆矩阵与二阶矩阵的特征向量应用。 [矩阵与变换](math-senior-pep-a-matrices-and-transformations.md)
 
-本页新增的 43 项活动可从 22 个教材或专题入口进入，涉及 21 种书或资料。每项都能从同一页练一道基础题和一道迁移题。链接直接打开原页，表中使用印刷页码。另可选练下方历次登记的人教 A 版《选修2-2》、OpenStax《Calculus Volume 1》和佐治亚理工学院《Interactive Linear Algebra》。
+本页新增的 44 项活动可从 23 个教材或专题入口进入，涉及 22 种书或资料。每项都能从同一页练一道基础题和一道迁移题。链接直接打开原页，表中使用印刷页码。另可选练下方历次登记的人教 A 版《选修2-2》、OpenStax《Calculus Volume 1》和佐治亚理工学院《Interactive Linear Algebra》。
 
 ## STAT 414 的在线原课选练
 
@@ -63,6 +63,7 @@
 
 | 册次或资料 | 原页 | 学习任务 |
 | --- | --- | --- |
+| GVSU Libraries《Active Calculus · Single Variable》第2版 | [第391页](https://activecalculus.org/wp-content/uploads/2025/08/acs2e-8-7-25.pdf#page=411) | 用线密度积分累计质量和关于原点的一阶矩，换原点后复算同一质心坐标。 |
 | OpenStax《Calculus Volume 2》 | [第 379 页](https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-2_-_WEB.pdf#page=387) | 用任意误差带检验数列从某一项起始终接近极限。给定误差后，检查从某一项起的所有项。 |
 | OpenStax《Calculus Volume 2》 | [第 381 页](https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-2_-_WEB.pdf#page=389) | 核对数列极限四则运算需要的有限极限和非零分母。分母的极限为零时，先考察通项再作判断。 |
 | OpenStax《Calculus Volume 2》 | [第 387 页](https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-2_-_WEB.pdf#page=395) | 同时用单调性和相应方向的界判断数列收敛。把递增与上界、递减与下界分别配对。 |
@@ -88,6 +89,8 @@
 | Nick Rissman《Cycling Through Polyrhythms》 | [第 66 页](https://journals.ou.edu/jmtp/article/download/692/1533/1523#page=2) | 用共同时间分格求节奏叠加中的重合时刻。先找共同的最小分格，再标出两声部同时起音的位置。 |
 | 国际棋联《Arbiters’ Manual》2022 年 10 月版 | [第 152 页](https://arbiters.fide.com/wp-content/uploads/Publications/Manual/ARBManual2022_1st_October.pdf#page=165) | 用轮转配对编排单循环赛并核对轮空。从奇数队单循环的配对表识别轮空并核查总场次。 |
 | 世界田联《Track and Field Facilities Manual》2019 年版 | [第 39 页](https://worldathletics.org/download/download?filename=7d39b677-8043-45f4-89f4-6c8814023057.pdf&urlslug=Track+and+Field+Facilities+Manual+2019+Edition+-+Chapters+1-3#page=37) | 把转弯弧长差与并道斜线路程合并计算起点补偿。用题内模拟路线求弯道与汇合直段的总距离差。 |
+
+《Active Calculus · Single Variable》第2版起用 [第391页](https://activecalculus.org/wp-content/uploads/2025/08/acs2e-8-7-25.pdf#page=411) 的连续质量分布公式和[第392页](https://activecalculus.org/wp-content/uploads/2025/08/acs2e-8-7-25.pdf#page=412) 的活动续题。内布拉斯加大学《Coordinated Calculus》仍按 [官网第6.4节](https://mathbooks.unl.edu/Calculus/sec-6-4-mass.html) 定位，暂未核得同版分页。
 
 《Calculus Volume 3》的螺旋线题使用第 688 页习题 93 给出的参数式核对螺距。最值题取第 450 页圆盘示例，同时检查内部与圆周。第 264 页表中坐标与半径的写法有出入，第 449 页例 4.40(a) 列出的边界结果还需与内部取值比较。 [螺旋线习题](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=696) · [圆盘示例](https://assets.openstax.org/oscms-prodcms/media/documents/CalculusVolume3-OP.pdf#page=458)
 

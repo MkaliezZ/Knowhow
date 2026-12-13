@@ -22381,6 +22381,21 @@
             "geography.tibetan-plateau-tingri-fault-basin-and-exposure-evidence.q1",
             "geography.tibetan-plateau-tingri-fault-basin-and-exposure-evidence.q3"
           ]
+        },
+        {
+          "name": "中国地质科学院地质力学研究所（专题原始资料）",
+          "volume": "西藏定日地震科学调查",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "现场地表破裂调查 · 印刷第1041页 · 对读尼辖错段破裂迹线、位移方向和现场照片",
+          "location": "原登记为中国地质科学院地质力学研究所对定日地震的初步现场报道。调查成员吴坤罡及合作团队的《地震地质》论文，DOI 10.3969/j.issn.0253-4967.20250066，记录该调查后续对尼辖错段影像与实地证据的比对。原报道入口继续保留。 印刷第 1041 页（文件第 7 页）含图 4 和影像与现场的比对。配读印刷第 1040 页图 3 与第 1042 页图 5，区分区域形变、局部错动和南端需核实的次生变形。",
+          "reference": "https://www.dzdz.ac.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=12209#page=7",
+          "reader": "https://www.dzdz.ac.cn/CN/Y2026/V48/I4/1035",
+          "diagnostic_questions": [
+            "geography.tibetan-plateau-tingri-fault-basin-and-exposure-evidence.tingri-nixia-map-and-field-evidence-r172-basic",
+            "geography.tibetan-plateau-tingri-fault-basin-and-exposure-evidence.tingri-nixia-map-and-field-evidence-r172-transfer"
+          ]
         }
       ]
     },
@@ -49367,6 +49382,18 @@
       "unlocks": "geography.marine-oil-pollution-exposure-path-and-protection-priority",
       "strength": "helpful",
       "reason": "先会用多次同类预报与实际发生频率对照，再判断训练示例中容纳轨迹的不确定范围能提供怎样的证据。"
+    },
+    {
+      "prerequisite": "geography.disaster-remote-sensing-change-signal-and-ground-verification",
+      "unlocks": "geography.tibetan-plateau-tingri-fault-basin-and-exposure-evidence",
+      "strength": "helpful",
+      "reason": "先会在变化图上圈出待核图斑，再用同位置陡坎和标志物的实际错动检验卫星识别的主破裂与次生变形。"
+    },
+    {
+      "prerequisite": "math.vector-scale-and-combine-cartesian-vector-components",
+      "unlocks": "geography.tibetan-plateau-tingri-fault-basin-and-exposure-evidence",
+      "strength": "helpful",
+      "reason": "先用东西、南北有符号的位移分量描述运动方向，再比较断裂两侧，区分横向伸展和沿断裂的水平错动。"
     }
   ],
   "questions": [
@@ -118071,6 +118098,38 @@
       "correct": 1,
       "hint": "给每一处分别写出岸段类型、敏感期与所在的预测范围。",
       "feedback": "叠加不同预测范围与受体图层，可以分别说明潜在生态暴露和最佳预测下的接触。两个地点的实况均须另核。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.tibetan-plateau-tingri-fault-basin-and-exposure-evidence.tingri-nixia-map-and-field-evidence-r172-basic",
+      "topic": "geography.tibetan-plateau-tingri-fault-basin-and-exposure-evidence",
+      "type": "choice",
+      "prompt": "定日论文图 4 用箭头表示尼辖错段地表的水平位移。论文还在图 5 展示了被错开的砾石印记与草地。把地图和这些现场照片对到同一段，能直接支持哪项判断？",
+      "options": [
+        "几个照片点足以给出整条断裂各地点相同的位移量。",
+        "图中的水平位移箭头已经给出每处房屋地基的上下落差。",
+        "该破裂段除两侧横向分开，还有沿断裂方向的相对水平错动。"
+      ],
+      "correct": 2,
+      "hint": "先读箭头的分量，再看被错开的地表标志保存的是哪种运动线索。",
+      "feedback": "两类证据共同支持该段存在沿断裂方向的水平错动。图 4 表达水平位移，现场照片提供拍摄点的地表证据。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.tibetan-plateau-tingri-fault-basin-and-exposure-evidence.tingri-nixia-map-and-field-evidence-r172-transfer",
+      "topic": "geography.tibetan-plateau-tingri-fault-basin-and-exposure-evidence",
+      "type": "choice",
+      "prompt": "课堂模拟核查沿用论文的图像与现场对照方法。某图的北段影像线与现场陡坎连续对应。南端另有一条影像变化线，现场只记录到与主线分开的浅沟和小鼓包。此时应怎样标图？",
+      "options": [
+        "把北段和南端都标成已经确认的次生变化，按影像明暗重画。",
+        "按现有证据标出北段得到核验的破裂线，把南端变化单列为待核并保留现场记录。",
+        "把北段和南端一起标成已核验主破裂，另附两处照片。"
+      ],
+      "correct": 1,
+      "hint": "给北段和南端各写出能相互印证的证据，再决定它们使用哪一个图例。",
+      "feedback": "北段的图像和现场位置能互证。南端图斑的地表现象仍需判别，分层标注能保留不确定性与后续复查位置。",
       "transfer": true,
       "textbook_only": true
     }

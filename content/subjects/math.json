@@ -111132,6 +111132,21 @@
             "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass.modelread-mass-basic",
             "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass.modelread-mass-transfer"
           ]
+        },
+        {
+          "name": "大峡谷州立大学公开微积分教材 · 选修拓展",
+          "volume": "Active Calculus · Single Variable（第2版）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "6.3 Density, Mass, and Center of Mass",
+          "chapter": "6.3 · 连续质量分布 · 用一阶矩和总质量计算质心",
+          "location": "印刷第 391 页（PDF 第 411 页）。印刷第391页从小段质量与按位置加权的黎曼和构造两个定积分，框内用位置加权积分除以总质量。活动6.3.4在此页开始，续页要求比较质心与中点并计算准确位置。",
+          "reference": "https://activecalculus.org/wp-content/uploads/2025/08/acs2e-8-7-25.pdf#page=411",
+          "reader": "https://scholarworks.gvsu.edu/books/34/",
+          "diagnostic_questions": [
+            "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass.r171-active-calculus-basic",
+            "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass.r171-active-calculus-transfer"
+          ]
         }
       ]
     },
@@ -160715,6 +160730,18 @@
       "unlocks": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales",
       "strength": "helpful",
       "reason": "先用同一星点样本改变组数，观察无标签分组如何依赖设定，再用可比较的特征尺度计算距离和更新聚类中心。"
+    },
+    {
+      "prerequisite": "math.svec-distinguish-changing-the-origin-from-changing-the-components-of-a-displacement",
+      "unlocks": "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass",
+      "strength": "helpful",
+      "reason": "先把位置坐标统一减去新原点的旧坐标，再对各小段的新坐标按质量加权，可复算同一质心在新坐标系中的值。"
+    },
+    {
+      "prerequisite": "physics.test-center-of-gravity-with-two-suspensions",
+      "unlocks": "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass",
+      "strength": "helpful",
+      "reason": "悬挂观察可以检验载荷分布如何影响重心。对细杆把各处的质量与位置分别计入两个积分，就可算出并检查重心偏向。"
     }
   ],
   "questions": [
@@ -479738,6 +479765,40 @@
       "correct": 1,
       "hint": "分别检查三条线段的两端是否夹着19 ℃，升温和降温都要检查。",
       "feedback": "第一段和第二段均在各自的时间中点达到19 ℃，即9:00和11:30。最后一段到终点16:00才达到19 ℃。"
+    },
+    {
+      "id": "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass.r171-active-calculus-basic",
+      "topic": "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一根细杆从 x＝1 cm 延伸到 x＝3 cm。若 x 以厘米计，线密度为 ρ(x)＝2x g/cm。下列哪个式子及结果给出质心的 x 坐标？",
+      "options": [
+        "两端点坐标的平均值，2 cm。",
+        "用 ∫₁³ 2x² dx 除以 ∫₁³ 2x dx，得到 13/6 cm。",
+        "用 ∫₁³ 2x dx 除以杆长，得到 4 cm。",
+        "用 ∫₁³ 2x dx 除以 ∫₁³ 2x² dx，得到 6/13 cm。"
+      ],
+      "correct": 1,
+      "hint": "在同一 x 区间上，分母累计小段质量，分子累计小段质量乘相应坐标。",
+      "feedback": "总质量为 8 g，一阶矩为 52/3 g·cm。比值为 13/6 cm，大于区间中点 2 cm，与右端较密相符。"
+    },
+    {
+      "id": "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass.r171-active-calculus-transfer",
+      "topic": "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "一根未移动的细杆总质量为 12 g。以旧原点计，一阶矩为 45 g·cm。现在把原点移到原来 x＝2 cm 的位置，正方向和单位照旧。以新原点计的一阶矩和质心坐标分别是多少？",
+      "options": [
+        "45 g·cm 和 15/4 cm。",
+        "69 g·cm 和 23/4 cm。",
+        "21 g·cm 和 7/4 cm。",
+        "21 g·cm 和 15/4 cm。"
+      ],
+      "correct": 2,
+      "hint": "新位置是旧位置减去 2 cm。把这一变化计入每小段的一阶矩，然后再除以不变的总质量。",
+      "feedback": "每小段的位置减 2 cm，因此一阶矩减少 2×12＝24 g·cm，得到 21 g·cm。质心新坐标为 21/12＝7/4 cm，与旧坐标相差 2 cm。"
     }
   ]
 }

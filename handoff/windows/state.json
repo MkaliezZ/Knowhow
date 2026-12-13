@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "civics_cross_subject_learning_routes",
+  "latest_verified_batch": "extend_study_interpretation_mass_and_seismic_evidence",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -89267,8 +89267,214 @@
       "isolated_topics": 0
     }
   },
+  "extend_study_interpretation_mass_and_seismic_evidence": {
+    "baseline_commit": "80515db9c3ead472f02e243816dccd706f145a94",
+    "previous": {
+      "topics": 25017,
+      "diagnostic_questions": 134728,
+      "links": 36658,
+      "cross_subject_links": 6141
+    },
+    "current": {
+      "topics": 25017,
+      "diagnostic_questions": 134734,
+      "links": 36664,
+      "cross_subject_links": 6144
+    },
+    "activities": 3,
+    "scope": "细杆质心原页、临床研究摘要阅读、定日地震原页。",
+    "priority_nine": {
+      "topics": 8981,
+      "paired": 8981,
+      "diagnostic_questions": 100327
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1551,
+      "diagnostic_questions": 7339
+    },
+    "strict_book_gaps_closed": 2,
+    "strict_book_gaps_before": 1491,
+    "strict_book_gaps_after": 1489,
+    "closures_by_subject": {
+      "地理": 1,
+      "生物": 1
+    },
+    "volume_coverage": {
+      "priority_nine": 126,
+      "other_eight": 1363
+    },
+    "sources": {
+      "math": {
+        "proof": {
+          "freeze": "320604b839ee18c38b495f73f5c9c093ee0e0de308a06950ee50e2a9585336a3",
+          "append": "2b9cffc835c66f503185c38deb2f05adb2fdaf7ee8d3165c97013f823b9c3533",
+          "verified": "70580293f53dcdfce22a96ea5d66e28e2d1a58c2cad1f6a7866b75a4636d31ae",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://activecalculus.org/wp-content/uploads/2025/08/acs2e-8-7-25.pdf#page=411",
+            "printed_page": 391,
+            "file_page": 411,
+            "sha256": "686b0f905e84c611da69b37d28ee2d7ba222ff6fc965cac2b7624d8e1f73a110"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "大峡谷州立大学公开微积分教材 · 选修拓展",
+            "volume": "Active Calculus · Single Variable（第2版）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "734704e989ecd87e2728aaf38d7f43b730568e1a4782863025217f9b107f0444",
+          "append": "a6b4607f7380c206b5058c99775fece4449eb12c1ac1eaeba73a88ba38d63174",
+          "verified": "5f7ba1323fd544ea5fe4b1f0184a38de890246cd22cc5fdc73bc3e5a6805af68",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [
+          {
+            "url": "https://www.nhlbi.nih.gov/sites/default/files/media/docs/cholesterol-in-adults.pdf#page=72",
+            "folio": "A–8",
+            "file_page": 72,
+            "sha256": "0bad3e3c0eab8d51e6947f464fe11340f842dcb0520d30fe3448448a75f6f727"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "美国国立卫生研究院心肺血液研究所（高中选修专题资料）",
+            "volume": "临床研究如何开展",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "geography": {
+        "proof": {
+          "freeze": "d2a1a57402db5703dea1d8935532f6c409284071025b0e8c4dbc3d07827c5998",
+          "append": "a00b6b31296cfd4c35668c5b22eb8babe616abebe3c819a0ac13829de7c16196",
+          "verified": "fe9f8de42dac8812e6ae53df5b607f1ac43174efe10683a1fcc8768aa0d80bca",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://www.dzdz.ac.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=12209#page=7",
+            "printed_page": 1041,
+            "file_page": 7,
+            "sha256": "28cf5e600c6d3644ff96ec2adac85c0a558e435d8eae78877da5ada670983eb8"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "中国地质科学院地质力学研究所（专题原始资料）",
+            "volume": "西藏定日地震科学调查",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      }
+    },
+    "new_topics": 0,
+    "new_questions": 6,
+    "new_links": 6,
+    "cross_subject_links": 3,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 6
+    },
+    "retained_source_scope": "课内活动对应国家平台同版原页，机构专题按固定原件和登记专题来源验收。",
+    "verification": {
+      "release_sha256": "42abcc78ed08a6be3e11382c2454d723480614ab1a98791d10dd16e5bd65abe0",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 67,
+        "interrupted": 3,
+        "edges": 6,
+        "activities": 3,
+        "correct_grades": 12,
+        "incorrect_grades_with_feedback": 6,
+        "completed_corrected_retries": 3,
+        "resumed_after_restart": 3,
+        "browser_graded": 6,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 3,
+        "browser_history_resumed": 3,
+        "separate_platform_and_direct_url": 3,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 3,
+        "grades": 6,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 0,
+        "proof_sha256": "8ae30ca07bcff9ec49049d68f0e323df387d3f7f0a3eabc0e91be64d832e0525"
+      },
+      "sqlite_completed": 12,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r172-qa-run-20261212-223223-139411\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 6,
+      "cross_subject_browser_checks": 3,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 3,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,981 个知识点，8,981 个已有同页基础和迁移题。按版本和册次计，九科仍有 128 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,981 个知识点，8,981 个已有同页基础和迁移题。按版本和册次计，九科仍有 126 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

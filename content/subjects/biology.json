@@ -28896,6 +28896,21 @@
             "biology.elective-read-registered-study-endpoint-and-comparator.bio-homeo-basic",
             "biology.elective-read-registered-study-endpoint-and-comparator.elective-08-transfer"
           ]
+        },
+        {
+          "name": "美国国立卫生研究院心肺血液研究所（高中选修专题资料）",
+          "volume": "临床研究如何开展",
+          "grade": 12,
+          "band": "高中",
+          "unit": "生物制药",
+          "chapter": "随机分组与对照在比较干预效果中的作用 · 附录A第A–8页 · 核对原分组和预先登记指标",
+          "location": "美国国立心肺血液研究所的研究质量工具链接到该报告。表 A–1（印刷第 A–8 页，PDF文件第72页）检查两组起点、预先指定指标和按原组报告的情况。本题读虚构研究摘要，核查结论所依据的指标、时间窗和分组。",
+          "reference": "https://www.nhlbi.nih.gov/sites/default/files/media/docs/cholesterol-in-adults.pdf#page=72",
+          "reader": "https://www.nhlbi.nih.gov/health-topics/management-blood-cholesterol-in-adults",
+          "diagnostic_questions": [
+            "biology.elective-read-registered-study-endpoint-and-comparator.r172-nhlbi-a8-basic",
+            "biology.elective-read-registered-study-endpoint-and-comparator.r172-nhlbi-a8-transfer"
+          ]
         }
       ]
     },
@@ -41222,6 +41237,18 @@
       "unlocks": "biology.ecology-agroecosystem-nutrient-budget-and-regional-limits",
       "strength": "helpful",
       "reason": "用相反方向的投入与收获移出计算当前账面差额，再按统一面积比较农田。"
+    },
+    {
+      "prerequisite": "biology.regulation-fruit-ripening-indicators-and-matched-control",
+      "unlocks": "biology.elective-read-registered-study-endpoint-and-comparator",
+      "strength": "helpful",
+      "reason": "沿用同指标、同时间窗读两组记录的办法，再核对摘要的主要指标是否在分析前指定。"
+    },
+    {
+      "prerequisite": "math.data-missing-excluded-valid-denominator",
+      "unlocks": "biology.elective-read-registered-study-endpoint-and-comparator",
+      "strength": "helpful",
+      "reason": "读到一组改善比例时，先区分原分组人数、记录完整的人数和缺失人数，再检查摘要实际采用的分母。"
     }
   ],
   "questions": [
@@ -87121,6 +87148,38 @@
       "correct": 0,
       "hint": "先做投入和收获移出的差额，再用各自产生记录的面积作分母。",
       "feedback": "甲的所列差额12千克，乙20千克。分别除以2和5后，甲的单位面积差额较大。其他移出和流失量尚缺。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.elective-read-registered-study-endpoint-and-comparator.r172-nhlbi-a8-basic",
+      "topic": "biology.elective-read-registered-study-endpoint-and-comparator",
+      "type": "choice",
+      "prompt": "一份虚构双组研究在开始分析前写明“比较第8周达到预定标准的比例”。正文表列了两组第8周的结果，另有分析后才挑出的年龄小组，在第4周出现更大的差异。课堂报告怎样写？",
+      "options": [
+        "用差异更大的第4周年龄小组结果代替原主要指标。",
+        "把第4周小组的结果和第8周全组的结果合并，视为同一时间的比较。",
+        "用预定的第8周全组比较回答原问题，另把第4周年龄小组的结果注明为探索性发现。"
+      ],
+      "correct": 2,
+      "hint": "核对分析前的计划、比较对象和报告时点。",
+      "feedback": "预先指定的第8周指标对应原研究问题。分析后发现的小组差异可以列出，但需说明其探索性及与原计划的差别。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.elective-read-registered-study-endpoint-and-comparator.r172-nhlbi-a8-transfer",
+      "topic": "biology.elective-read-registered-study-endpoint-and-comparator",
+      "type": "choice",
+      "prompt": "同一份虚构研究的登记页写明按原分组比较同一结局。公告改按参与者后来实际选择的组别重新分组，只给出新分组的比例。若要检查公告能否回答原登记的问题，先补哪项？",
+      "options": [
+        "把后来选择的组别直接当作最初分组，原登记的比较对象无需核查。",
+        "补查按最初分组列出的参与人数、缺失结局记录和该指标的两组结果，再注明公告另用了新的分组。",
+        "只把公告里人数较多的一组列出来，因为它的结果代表两组。"
+      ],
+      "correct": 1,
+      "hint": "比较对象由原问题的分组定义决定。",
+      "feedback": "公告的分组改变了比较对象。应先核对原分组及结局记录，再解释新分组回答的是哪个问题。",
       "transfer": true,
       "textbook_only": true
     }
