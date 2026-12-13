@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_fraction_percentage_and_force_measurement_practice",
+  "latest_verified_batch": "extend_watershed_monitoring_and_load_evidence",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -89676,8 +89676,177 @@
       }
     }
   },
+  "extend_watershed_monitoring_and_load_evidence": {
+    "baseline_commit": "4a68da1df56a0bb1274d520b487d4e20f2b6ecc9",
+    "previous": {
+      "topics": 25025,
+      "diagnostic_questions": 134750,
+      "links": 36680,
+      "cross_subject_links": 6152
+    },
+    "current": {
+      "topics": 25025,
+      "diagnostic_questions": 134754,
+      "links": 36684,
+      "cross_subject_links": 6154
+    },
+    "activities": 2,
+    "scope": "流域联防联控原页、流量与水质读数。",
+    "priority_nine": {
+      "topics": 8989,
+      "paired": 8989,
+      "diagnostic_questions": 100347
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1551,
+      "diagnostic_questions": 7339
+    },
+    "strict_book_gaps_closed": 2,
+    "strict_book_gaps_before": 1489,
+    "strict_book_gaps_after": 1487,
+    "closures_by_subject": {
+      "地理": 1,
+      "生物": 1
+    },
+    "volume_coverage": {
+      "priority_nine": 124,
+      "other_eight": 1363
+    },
+    "sources": {
+      "geography": {
+        "proof": {
+          "freeze": "0f32d2d303719e288a6f985df36c895f670367911bfe03bd86201e101e4158cd",
+          "append": "57a0d6b67841c700642c6b35161e18c54dd03afb8e0bb298a02d24c3874d1932",
+          "verified": "096a766aaf352fbeef73f6026077444065572cb2339c50a81a9ce148ce7fd96f",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [
+          {
+            "url": "https://rx1.obs.cidc-rp-2000.joint.cmecloud.cn/userfiles/fileupload/202210/1582295421927268352.pdf#page=2",
+            "file_page": 2,
+            "sha256": "a72e172f64b3240295bd3ca547e40c186f7e7dbdfe712e5d0306d159cb028b0f"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "生态环境部、水利部（选修配套原始资料）",
+            "volume": "关于建立跨省流域上下游突发水污染事件联防联控机制的指导意见",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "34ee07c2e8a0a10e22afd787b3bba57802235f491d97a47778cbd9ff58654a85",
+          "append": "416d54e511d58ee40bde7fecfbe8ba01bcd2464c095e7b0f8132b8de1030576e",
+          "verified": "85fb6651a9d4378324bfd6462e7c83fcbeb915e5d4ea143d88810b3f123ab903",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://pubs.usgs.gov/of/2017/1120/ofr20171120.pdf#page=20",
+            "printed_page": 10,
+            "file_page": 20,
+            "sha256": "2a68876d1c15b985856790b7be0b8334b336812bfa5877426d396220c4918cb9"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "美国地质调查局水质资料教学案例",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      }
+    },
+    "new_topics": 0,
+    "new_questions": 4,
+    "new_links": 4,
+    "cross_subject_links": 2,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 4
+    },
+    "retained_source_scope": "按政府公文同正文分页载体及同机构水质监测报告的原始页验收。",
+    "verification": {
+      "release_sha256": "75deeec084e88b7e3a36f8fe5c8491819a6598d0df014b859e74b1f2d59aafd4",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 45,
+        "interrupted": 2,
+        "edges": 4,
+        "activities": 2,
+        "correct_grades": 8,
+        "incorrect_grades_with_feedback": 4,
+        "completed_corrected_retries": 2,
+        "resumed_after_restart": 2,
+        "browser_graded": 4,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 2,
+        "browser_history_resumed": 2,
+        "separate_platform_and_direct_url": 2,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 2,
+        "grades": 4,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 0,
+        "proof_sha256": "d249c0dd407a51861fe62181f0e5fd9853088773c966ed07cb26541d2e662084"
+      },
+      "sqlite_completed": 8,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r174-qa-run-20261212-230638-102140\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 4,
+      "cross_subject_browser_checks": 2,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 2,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,989 个知识点，8,989 个已有同页基础和迁移题。按版本和册次计，九科仍有 126 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,989 个知识点，8,989 个已有同页基础和迁移题。按版本和册次计，九科仍有 124 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

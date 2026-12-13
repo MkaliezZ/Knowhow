@@ -25159,6 +25159,21 @@
             "geography.regional-environment-management-joint-monitoring-and-corrective-loop.q1",
             "geography.regional-environment-management-joint-monitoring-and-corrective-loop.q3"
           ]
+        },
+        {
+          "name": "生态环境部、水利部（选修配套原始资料）",
+          "volume": "关于建立跨省流域上下游突发水污染事件联防联控机制的指导意见",
+          "grade": 12,
+          "band": "高中",
+          "unit": "环境保护专题资料",
+          "chapter": "强化信息通报、实施联合监测、协同污染处置 · 文件第2页 · 从异常通报到跨省联合监测",
+          "location": "本资料是生态环境部和水利部环应急〔2020〕5号文件的同正文分页转载。正文经排版规范化后与生态环境部公开文本逐字符一致。原发布入口继续提供文号与完整正文。 分页转载原件无印刷页码。PDF文件第2页含第四、第五条及第六条开头，记录异常通报以及联合监测的断面、时间、频次、指标、方法和共享要求。",
+          "reference": "https://rx1.obs.cidc-rp-2000.joint.cmecloud.cn/userfiles/fileupload/202210/1582295421927268352.pdf#page=2",
+          "reader": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202001/t20200121_760665.html",
+          "diagnostic_questions": [
+            "geography.regional-environment-management-joint-monitoring-and-corrective-loop.mee-mwr-cross-basin-joint-records-r174-basic",
+            "geography.regional-environment-management-joint-monitoring-and-corrective-loop.mee-mwr-cross-basin-joint-records-r174-transfer"
+          ]
         }
       ]
     },
@@ -49394,6 +49409,18 @@
       "unlocks": "geography.tibetan-plateau-tingri-fault-basin-and-exposure-evidence",
       "strength": "helpful",
       "reason": "先用东西、南北有符号的位移分量描述运动方向，再比较断裂两侧，区分横向伸展和沿断裂的水平错动。"
+    },
+    {
+      "prerequisite": "geography.field-pilot-calibration-roles-and-synchronized-log",
+      "unlocks": "geography.regional-environment-management-joint-monitoring-and-corrective-loop",
+      "strength": "helpful",
+      "reason": "先用同步台账记录不同小组的时间和方法，再设计上下游共同使用的采样断面、频次和异常回查记录。"
+    },
+    {
+      "prerequisite": "chemistry.choose-and-validate-a-ph-measurement-method-from-resolution-range-and-calibration",
+      "unlocks": "geography.regional-environment-management-joint-monitoring-and-corrective-loop",
+      "strength": "helpful",
+      "reason": "先能核对 pH 测量的方法、量程和校准，再判断两个断面检测记录的差异是否支持比较水质变化。"
     }
   ],
   "questions": [
@@ -118130,6 +118157,38 @@
       "correct": 1,
       "hint": "给北段和南端各写出能相互印证的证据，再决定它们使用哪一个图例。",
       "feedback": "北段的图像和现场位置能互证。南端图斑的地表现象仍需判别，分层标注能保留不确定性与后续复查位置。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.regional-environment-management-joint-monitoring-and-corrective-loop.mee-mwr-cross-basin-joint-records-r174-basic",
+      "topic": "geography.regional-environment-management-joint-monitoring-and-corrective-loop",
+      "type": "choice",
+      "prompt": "根据指导意见第四条，一次课堂模拟中首先发现水质异常的是下游市，现有证据只显示异常可能涉及相邻的上游市。给联测工作表写哪条情况说明最合适？",
+      "options": [
+        "先等下游确认一个污染来源，再向相邻上游对应部门及本省报告。",
+        "先向两个辖区报告上游已被确认是污染来源，补上调查日期即可。",
+        "保留已知断面、时刻和异常情况，及时向相邻上游对应部门及本省报告，并注明来源待核。"
+      ],
+      "correct": 2,
+      "hint": "先区分第四条要求通报异常的条件和最终确认来源所需的证据。",
+      "feedback": "该文件规定，下游出现可能涉及跨省的水质异常时也要向相邻上游通报并报告省级部门。记录应把已知异常和仍待调查的来源分开。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.regional-environment-management-joint-monitoring-and-corrective-loop.mee-mwr-cross-basin-joint-records-r174-transfer",
+      "topic": "geography.regional-environment-management-joint-monitoring-and-corrective-loop",
+      "type": "choice",
+      "prompt": "两组同学模拟联合监测，在同一时刻按约定采到上下游水样。甲组使用已校准的 pH 仪，乙组用分辨率较低的试纸。乙组读数较高。哪一步最能检验这次差异能否作为断面差异的证据？",
+      "options": [
+        "只复测乙组的一处样品，再和甲组不同方法的旧读数比较。",
+        "保留原始读数，再对同批两处水样都用同一种经校准的方法复测，查差异是否仍然出现。",
+        "把试纸读数补成与仪器相同的小数位，直接作跨断面比较。"
+      ],
+      "correct": 1,
+      "hint": "时间已经对齐，还要检查哪一项检测条件是否一致？",
+      "feedback": "第五条要求统一监测指标与分析方法。先保留原始记录，同批两处水样使用同一种校准方法复测，才能减少方法差异对断面对照的干扰。",
       "transfer": true,
       "textbook_only": true
     }

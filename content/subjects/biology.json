@@ -23559,6 +23559,21 @@
             "biology.ecology-watershed-load-flow-concentration-and-downstream-measurement.q1",
             "biology.ecology-watershed-load-flow-concentration-and-downstream-measurement.q4"
           ]
+        },
+        {
+          "name": "美国地质调查局水质资料教学案例",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "Methods Used to Estimate Nutrient Fluxes · 印刷第10页 · 按相同时段配对流量和浓度",
+          "location": "美国地质调查局 2021 年全国水质网络方法报告印刷第10页回引了 2007 年密西西比河流域负荷报告，说明按日配对传感器浓度和流量，并处理缺测记录。本题使用虚构监测记录，核对同一时段的浓度、流量和缺测时段。",
+          "reference": "https://pubs.usgs.gov/of/2017/1120/ofr20171120.pdf#page=20",
+          "reader": "https://pubs.usgs.gov/publication/ofr20171120",
+          "diagnostic_questions": [
+            "biology.ecology-watershed-load-flow-concentration-and-downstream-measurement.r174-usgs-p10-basic",
+            "biology.ecology-watershed-load-flow-concentration-and-downstream-measurement.r174-usgs-p10-transfer"
+          ]
         }
       ]
     },
@@ -41249,6 +41264,18 @@
       "unlocks": "biology.elective-read-registered-study-endpoint-and-comparator",
       "strength": "helpful",
       "reason": "读到一组改善比例时，先区分原分组人数、记录完整的人数和缺失人数，再检查摘要实际采用的分母。"
+    },
+    {
+      "prerequisite": "biology.vegetation-water-cycle-runoff-evidence",
+      "unlocks": "biology.ecology-watershed-load-flow-concentration-and-downstream-measurement",
+      "strength": "helpful",
+      "reason": "先从雨后记录判断径流随时间的变化，再匹配同一时段的流量与浓度来核对物质输送量。"
+    },
+    {
+      "prerequisite": "math.line-chart-between-observations-unknown",
+      "unlocks": "biology.ecology-watershed-load-flow-concentration-and-downstream-measurement",
+      "strength": "helpful",
+      "reason": "将河流浓度记录的缺口保留为未测，先核对流量时序与浓度采样日是否匹配，再估计总量。"
     }
   ],
   "questions": [
@@ -87180,6 +87207,38 @@
       "correct": 1,
       "hint": "比较对象由原问题的分组定义决定。",
       "feedback": "公告的分组改变了比较对象。应先核对原分组及结局记录，再解释新分组回答的是哪个问题。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.ecology-watershed-load-flow-concentration-and-downstream-measurement.r174-usgs-p10-basic",
+      "topic": "biology.ecology-watershed-load-flow-concentration-and-downstream-measurement",
+      "type": "choice",
+      "prompt": "同一监测点有两个等长的时段。第一个时段的平均浓度为2毫克每升，流量为3升每秒。第二个时段的平均浓度为4毫克每升，流量为1升每秒。若每个时段长T秒，并按各时段均值作近似，应怎样估计两段合计的输送量？",
+      "options": [
+        "先把两段的浓度与流量分别取平均，再乘总时间，得12T毫克。",
+        "只用平均浓度乘总时间，得6T毫克。",
+        "分别用同一时段的浓度乘流量和持续时间，再相加，得10T毫克。"
+      ],
+      "correct": 2,
+      "hint": "先在同一时段配对两个量，再把两个时段的结果相加。",
+      "feedback": "第一段的估计是2×3×T，第二段是4×1×T，合计10T毫克。先各自取平均会把两个不同时段的流量与浓度混用。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.ecology-watershed-load-flow-concentration-and-downstream-measurement.r174-usgs-p10-transfer",
+      "topic": "biology.ecology-watershed-load-flow-concentration-and-downstream-measurement",
+      "type": "choice",
+      "prompt": "两次河流水质调查都计算了第一天和第三天的输送量。甲河第二天水位明显上升，留下了高流量记录，但当天浓度传感器停测。乙河三天均有成对记录。想根据这批资料比较两河三天的总输送量，怎样写最合适？",
+      "options": [
+        "把甲河第一天浓度复制给第二天，因为它们在同一监测点。",
+        "单列甲河第二天的浓度缺测和高流量，补核该时段的可比浓度或经验证的估计后，再比较完整的三天。",
+        "将甲河第二天浓度写成零，直接与乙河三日总量比较。"
+      ],
+      "correct": 1,
+      "hint": "先检查影响总量的各时段是否同时有浓度和流量。",
+      "feedback": "甲河第二天可能对总量贡献较大。只有流量不能确定该时段的输送量，应先补核浓度依据并说明不确定性。",
       "transfer": true,
       "textbook_only": true
     }
