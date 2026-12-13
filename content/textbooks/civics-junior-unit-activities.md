@@ -108,3 +108,23 @@
 | 第六课 我的毕业季 · 拓展空间 | 用如实记录和协作改进说明实事求是与敬业 | 根据质量反馈与改进记录说明劳动者的敬业精神 | [第 79 页](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=84) |
 | 第七课 从这里出发 · 拓展空间 | 根据职业职责、个人经验和反馈调整生涯计划 | 把想象中的未来生活转成可以试做和调整的安排 | [第 85 页](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=90) |
 | 第七课 从这里出发 · 拓展空间 | 以参与者的责任、行动和公共结果解释担当 | 从关于少年责任的阅读材料落到适龄、可检查的公共行动 | [第 90 页](https://jks-ai.bdfz.net/pdf/845ceea7-36c6-4db8-b032-998193173585#page=95) |
+
+### 九年级下册第二单元的图表与合作资料
+
+本册登记的 31 个知识点中，31 个配有本版题组，共有 38 项去重原页活动。
+
+第三课和第四课补充的 11 项练习逐页对应教材材料。题面另给的会议、统计和项目档案用于迁移练习。
+
+| 原课 | 印刷页／国家平台图号 | 学习任务 |
+| --- | --- | --- |
+| 第三课 与世界紧相连 | [29／34](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/34.jpg) | 转述建设合作数据时保留截止日期、单位和约数 |
+| 第三课 与世界紧相连 | [31／36](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/36.jpg) | 沿会议资料对照倡议日期、议题和目标 |
+| 第三课 与世界紧相连 | [33／38](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/38.jpg) | 把新闻交流中的几个‘多’分成可核查指标 |
+| 第三课 与世界紧相连 | [34／39](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/39.jpg) | 分别用活动记录与机构文书核对节庆交流 |
+| 第三课 与世界紧相连 | [35／40](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/40.jpg) | 分开计算国内线路构成与世界高铁份额 |
+| 第三课 与世界紧相连 | [38／43](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/43.jpg) | 用现场记录区分公共设施与实际礼让行为 |
+| 第四课 与世界共发展 | [41／46](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/46.jpg) | 对齐年份分别读取四张发展指标图 |
+| 第四课 与世界共发展 | [43／48](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/48.jpg) | 区分增速回落和总量下降 |
+| 第四课 与世界共发展 | [44／49](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/49.jpg) | 从商品标签提出问题并标明样本范围 |
+| 第四课 与世界共发展 | [48／53](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/53.jpg) | 区分获奖消息、起草记录与标准发布状态 |
+| 第四课 与世界共发展 | [50／55](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845ceea7-36c6-4db8-b032-998193173585.t/zh-CN/1772437482687/transcode/image/55.jpg) | 把合作成果信息图拆成文件、参会、投资和贸易栏 |

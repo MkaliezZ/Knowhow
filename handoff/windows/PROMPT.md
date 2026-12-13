@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,329 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 848 个在库点待配，其中艺术有 290 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,359 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 848 个在库点待配，其中艺术有 290 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+道德与法治、数学、生物增加 30 个选练入口。九下道德与法治从第三、四课原页核对图表、合作记录和发布材料。四上数学按原页练加乘模型的口径、容量、成本与往返时间。七上生物用藻类与植物原页判读栖息记录、生活阶段和图文证据。新增 30 个知识点、60 道诊断题和 47 条图谱关系，其中 17 条跨学科。 [九下道法世界舞台上的中国](../../content/textbooks/civics-junior.md) · [人教四上加法模型和乘法模型](../../content/textbooks/math-primary-pep-four-upper.md) · [人教七上藻类与植物](../../content/textbooks/biology-junior-pep-seven-upper.md)
 
 英语、化学、地理、科学增加 37 个选练入口。四下英语从家庭规则主题原页练读图、分场合表达和核对规则。九上化学按原页练读数、观察时点和报告复核。高中地理从大气运动原页判读压差、风向、降水和双轴图。三上科学补齐磁铁外观、建筑材料和模型设计复测的 7 个同册原页题组。新增 30 个知识点、74 道诊断题和 51 条图谱关系，其中 18 条跨学科。补齐已登记的 7 处册次题组缺口。 [四下英语 Family rules](../../content/textbooks/english-primary-pep-grade4-lower.md) · [九上化学观察和记录](../../content/textbooks/chemistry-junior-pep-nine-upper.md) · [人教高中地理大气的运动](../../content/textbooks/geography-senior-pep-physical-foundations.md) · [人教鄂教现行版三上科学](../../content/textbooks/science-pep-hubei-grade3-upper-2024.md)
 

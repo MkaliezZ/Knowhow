@@ -1,6 +1,6 @@
 # 人教版七年级上册生物学逐页选练
 
-本册已登记的 73 个知识点均有基础题、迁移题和可核对的印刷页，共使用 58 个不同印刷页。在学习页选择生物、初中、七年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记的 83 个知识点均有基础题、迁移题和可核对的印刷页，共使用 62 个不同印刷页。在学习页选择生物、初中、七年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc)
 
 画洋葱表皮细胞时，观察图上的标注要能在这次视野中找到。比较菜豆和玉米时，先在剖面上辨认胚，再数子叶。概括动物的共同特征时，还要用不同种类和生活阶段的记录检验说法。
 
@@ -140,3 +140,20 @@
 ## 显微图比例换算的博物馆选练
 
 Exploratorium 显微成像站的练习页给出红细胞标尺算例和团藻图的标尺。先求图上长度比，再用该图的标尺换算实际尺寸。 [练习原稿 PDF文件第1页](https://msvenn.weebly.com/uploads/1/1/9/3/11932384/whats_the_size--online_link_wkst.pdf#page=1) · [原课案入口](https://annex.exploratorium.edu/imaging_station/activities/classroom/size/ca_size.html)
+
+## 藻类与植物的栖息和分类记录
+
+十项题组来自第二单元第一章和章后“生物学与文学”栏目。题目使用自拟照片卡、记录表、结构图说明和文字片段。
+
+| 印刷页 | 选练活动 | 原页依据 |
+| --- | --- | --- |
+| [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/67.jpg) | 分清绿膜第一次被看见的时间和它的来处 | 课题开篇的讨论从鱼缸中后来可见的细丝或绿膜引出藻类由何而来的提问。 |
+| [第 59 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/68.jpg) | 用编号区分藻类照片视图数和记录的样本数 | 第59页分组展示不同水域的藻类图例，并分别为每张图片标出对象。 |
+| [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/69.jpg) | 明确藻类资料里的数目指细胞还是完整个体 | 第60页指出单细胞藻类可由一个细胞完成生命活动，也描述多细胞藻类的整体结构。 |
+| [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/70.jpg) | 区分苔藓附着的位置与它从哪里取得资源 | 第61页呈现长在树干上的苔藓，并说明阴湿环境和简单的附着结构。 |
+| [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/72.jpg) | 区分蕨类器官没拍进照片与植株没有这个器官 | 第63页说明蕨类有根、茎、叶分化；上一页展示地上叶并说明许多蕨类的茎位于地下。 |
+| [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/73.jpg) | 用苔藓记录分别比较出现的格数和覆盖面积 | 第64页以苔藓外观和生存情况说明指示植物可以提供环境线索，需要核对具体记录才能使用。 |
+| [第 65 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/74.jpg) | 根据果皮与种皮记录区分粮食颗粒的俗称和结构名称 | 第65页材料栏对玉米、小麦颗粒的习惯称呼作了说明：果皮和种皮贴合，完整颗粒属于果实。 |
+| [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/77.jpg) | 按果实打开前的包被关系判断种子是否裸露 | 第68页以果皮包被关系区分两类种子植物，并引导把种子与其外部结构对照观察。 |
+| [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/80.jpg) | 用分栖息地的现成记录解释种子植物与不结种子植物共存 | 第71页拓展应用以种子具有优势为背景，提出不结种子的植物为什么仍然存在。 |
+| [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/81.jpg) | 把文学描写中的可见植物线索与比拟分开登记 | 第72页生物学与文学栏目对照多种借植物写景抒情的作品，说明观察也能为创作提供材料。 |

@@ -1,6 +1,6 @@
 # 人教版四年级上册数学原页选练
 
-本册有 57 个可以按原页选练的知识点，共 59 个题组、118 道不同的基础题与迁移题，分布在 50 个印刷页。目录列出的七个编号单元、两项独立活动，以及书后的星号选学专题均有入口。
+本册有 66 个可以按原页选练的知识点，共 68 个题组、136 道不同的基础题与迁移题，分布在 57 个印刷页。目录列出的七个编号单元、两项独立活动，以及书后的星号选学专题均有入口。
 
 在学习页选择「数学 → 小学 → 4 年级 → 人教版（2022课标） → 四年级上册」，再选择表中的活动。印刷页加 5 即为书影图序。 [国家中小学智慧教育平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc)
 
@@ -61,6 +61,22 @@
 | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/68.jpg) | 在两步实际问题中先求第二步要用的量 | 分别用总价差与每件差价核对省下的钱，给中间量写单位。 |
 | [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/72.jpg) | 按单位时间的路程建立速度时间路程关系 | 用同一时间单位表示速度和用时，再计算路程。 |
 | [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/73.jpg) | 按总路程和所选时间范围求分段行程的平均速率 | 从里程记录求一段路程，说明所用的时间是否包括途中停留。 |
+
+### 家用与校园活动中的数量关系
+
+九项练习从教材的借阅表、选购方案、乘车记录和行程图出发。题目给出独立的新数据，检查数量关系、预算边界以及合计或比较的依据。
+
+| 教材栏目 | 印刷页／国家平台图号 | 学习任务 |
+| --- | --- | --- |
+| 例1 · 借阅表的一条记录更正 | [58／63](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/63.jpg) | 更正交叉表一格时同步更新两侧分量和全表人数 |
+| 例2 · 三本不同书的买法记录 | [59／64](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/64.jpg) | 去除顺序不同的同组三本，再数预算内的买法 |
+| 例2 · 用全价减去一本反推预算边界 | [60／65](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/65.jpg) | 用四本书总价反推必须省下的最低金额 |
+| 练习十二 · 第4题 · 两套车辆方案 | [61／66](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/66.jpg) | 先核对满座条件再用两套车辆方案计算缺项 |
+| 例4 · 做一做 · 从实付和共省倒推原单价 | [63／68](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/68.jpg) | 先把折后总价补回原总价，再还原每份原价 |
+| 练习十三 · 第3题 · 两种套餐与固定份数 | [64／69](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/69.jpg) | 保持总份数不变，用每换一份的差价列全套餐买法 |
+| 练习十三 · 第7题 · 门票计价界线 | [65／70](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/70.jpg) | 按成人和儿童构成判断团体票从什么时候更便宜 |
+| 例5 · 用共同参照比较三人快慢 | [66／71](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/71.jpg) | 用共同参照把两个直接的快慢比较连成顺序 |
+| 练习十四 · 第4题 · 原路返回与用时变化 | [69／74](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/74.jpg) | 原路返回时保持单程距离不变，再推回程速度 |
 
 ## 平行四边形和梯形
 
