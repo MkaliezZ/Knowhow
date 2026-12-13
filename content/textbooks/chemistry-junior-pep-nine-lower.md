@@ -1,6 +1,6 @@
 # 人教版九年级下册化学逐页选练
 
-本册登记的 101 个知识点均有本册原页题组。按题号去重，106 组基础题与迁移题分布在 77 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 111 个知识点均有本册原页题组。按题号去重，116 组基础题与迁移题分布在 85 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。
 
@@ -301,3 +301,21 @@
 | 数学 · 利用固定总量先消去一个变量再建模 | 化学 · 用蒸发和复溶记录分开核算已溶与留存固体 | 一个固定总量可以拆成两项互补记录，便于用已溶变化回算同一容器的残余固体。 |
 | 物理 · 区分测量误差、读数波动和可纠正的操作错误 | 化学 · 用记录精度判断两份质量分数能否区分 | 认识仪器分辨力与重复测量波动可以限制所能区分的差异，避免给同一溶液标出虚假的精确度。 |
 | 数学 · 判断百分数所对照的整体 | 化学 · 先统一干物质称量口径再比较表观产率 | 先读清率的参照原料量，再判断两份出料记录是否处在可比较的称量口径。 |
+
+## 第十单元酸碱盐原页选练
+
+从初中化学九下选择本节。题内使用虚构读数、匿名粒子图例及表格，练习从记录判断哪些结果有证据。
+本节增加十个独立原页入口，涉及 pH 记录、离子示意、证据栏和溶解性表。四处外部延伸读物待配项仍在覆盖账本。
+
+| 印刷页／国家平台图号 | 选练活动 | 原页依据 |
+| --- | --- | --- |
+| [62／67](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/67.jpg) | 用读数范围判断酸、碱或中性是否能确认 | 图10-3将酸性、中性与碱性的范围画在同一 pH 尺度上；资料卡片说明不同仪器的精度有差别。 |
+| [63／68](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/68.jpg) | 按样品类别使用酸雨阈值 | 本页的环境说明用低于 pH 5.6 判断酸雨。相邻图同时给出其他种类物质的 pH，使对象范围可核查。 |
+| [65／70](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/70.jpg) | 用相邻时点的 pH 记录区分下降、持平与未测 | 第5题按时刻列雨水样品的 pH，并含相邻同值，要求将表写成时间曲线后分析变化。 |
+| [70／75](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/75.jpg) | 先核图的覆盖范围，再用有符号的离子计数复核净电荷 | 图10-12把溶液中两类带电粒子分开标注，并给出同一整体的粒子示意。 |
+| [74／79](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/79.jpg) | 逐栏核对变化前后仍保留的粒子标签 | 图10-16在同一反应的前后保留两类带标签的离子，并将新出现的水分子单独画出。 |
+| [81／86](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/86.jpg) | 用现象和符号两栏核查物质变化记录 | 本页的观察表将现象和化学方程式分列，式子中的沉淀符号和观察栏记录来自不同表达。 |
+| [86／91](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/91.jpg) | 在物质关系图中识别同一产物对应的多条来路 | 单元整理图把多类反应物沿不同箭头连到可部分相同的产物，体现箭头方向与类别。 |
+| [88／93](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/93.jpg) | 取两张颜色对照卡的交集并保留未分开的候选 | 复习第3题表同时保留多种参照的显色结果，同一列颜色可由不同参照给出，颜色需要逐项对照。 |
+| [89／94](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/94.jpg) | 用横向跨度核对 pH 曲线的局部变化 | 复习第5题图把多个有标记的 pH 读数画在同一横轴，图上各段 pH 变化的陡缓不同。 |
+| [116／121](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/121.jpg) | 按表注区分溶解性记号与组合状态 | 附录Ⅰ表以阳离子和阴离子交叉排列，题注分别解释溶、微、难、挥及横杠记号，并在题名限定室温。 |

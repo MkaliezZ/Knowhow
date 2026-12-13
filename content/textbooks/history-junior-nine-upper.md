@@ -1,6 +1,6 @@
 # 统编九年级上册历史逐页选练
 
-本册登记的 117 个知识点均可从教材原页进入基础题与迁移题。逐课表和补充选练可分别按纸书页定位。学习页依次选择历史、初中、九年级、统编版、九年级上册，再按课或具体页选择。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial)
+本册登记的 128 个知识点均可从教材原页进入基础题与迁移题。逐课表和补充选练可分别按纸书页定位。学习页依次选择历史、初中、九年级、统编版、九年级上册，再按课或具体页选择。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial)
 
 第 34 页从罗马帝国分裂讲到西罗马灭亡，第 47 页从东罗马继续存在讲起，两处题组分别检验。第 109 页的工业产量和第 112 页的童工劳动条件也使用不同的题组。第 4 页教材提供化石材料，碳十四测年方法属于题中给出的拓展情境。
 
@@ -204,3 +204,21 @@ PDF 文件页比印刷页码大 5。课内史事与原页材料按上表定位�
 | [第 19 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/24.jpg) · 第4课 古代印度 | 按位置和重复组合记录尚未释读的印章符号 | 原页说明印章版面可观察到上方符号、下方不同图形，也说明这些符号仍未获可靠释读。 |
 | [第 42 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/47.jpg) · 第7课 法兰克王国和西欧封建制度 | 区分庄园法庭文书所列收费条件与实际判决 | 庄园材料按是否已诉诸判决列出不同费用，用来理解庄园法庭的管理职能及查阅实际案件的必要性。 |
 | [第 111 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/116.jpg) · 第20课 马克思主义的诞生 | 按各自基期和范围比较经济危机中的三组降幅 | 关于1825年英国经济危机的材料并列棉花消耗量、棉布价格和部分地区纺织工人工资的变化。 |
+
+## 古代希腊和罗马的证据读法
+
+第5课和第6课新增 11 个原页选练。每项有基础题和迁移题。题中另给的名册、地图和收支记录均为课堂材料。
+
+| 原课及印刷页 | 练习任务 |
+| --- | --- |
+| 第5课 古代希腊 · [第 24 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/29.jpg) | 议决、再议与实际执行。 |
+| 第5课 古代希腊 · [第 25 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/30.jpg) | 沿岸标记和内陆范围。 |
+| 第5课 古代希腊 · [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/31.jpg) | 出席津贴和实际参会。 |
+| 第5课 古代希腊 · [第 27 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/32.jpg) | 地图界线的年份与变化。 |
+| 第5课 古代希腊 · [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/33.jpg) | 雕塑表现与竞赛规则证据。 |
+| 第5课 古代希腊 · [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/34.jpg) | 戏剧题材和公开演出场合。 |
+| 第6课 古代罗马 · [第 30 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/35.jpg) | 建城传说与遗址年代。 |
+| 第6课 古代罗马 · [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/36.jpg) | 职官名录和实际权限。 |
+| 第6课 古代罗马 · [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/37.jpg) | 称号沿用与实际权力变化。 |
+| 第6课 古代罗马 · [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/38.jpg) | 到访记载与使者身份。 |
+| 第6课 古代罗马 · [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/40.jpg) | 节庆天数与公共开支证据。 |

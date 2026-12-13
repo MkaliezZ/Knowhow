@@ -126,3 +126,5 @@ OpenStax《Chemistry 2e》第17.4节例17.8先保持两侧电极相同，给出�
 
 - 例17.8用同种电极和两侧不同的离子浓度得到正电势。交换两侧浓度与只交换读数端点是两种不同的纸面变化，题目给出了各自的条件。 [原书第 914 页](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/962/2/Chemistry2e-OP_TkF9Jl3.pdf#page=924)
 - 本页开头的自查题接续例17.8，给出平衡时两侧锌离子浓度同为0.30 mol/L、电势差0.000 V。本组只取上半页的模型结论。 [原书第 915 页](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/962/2/Chemistry2e-OP_TkF9Jl3.pdf#page=925)
+
+[九下第十单元酸碱盐原页选练](../textbooks/chemistry-junior-pep-nine-lower.md#第十单元酸碱盐原页选练)
