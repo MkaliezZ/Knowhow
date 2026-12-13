@@ -3951,6 +3951,14 @@ mod tests {
             };
             let mut numbered = BTreeSet::new();
             let mut lessons_with_page_practice = BTreeSet::new();
+            let lesson_filter = |unit: &str| Filter {
+                subject: Some("信息科技".into()),
+                edition: Some(edition.into()),
+                volume: Some(volume.into()),
+                grade: Some(grade),
+                unit: Some(unit.into()),
+                ..Filter::default()
+            };
             for topic in graph.search(&filter) {
                 let questions = graph.questions_for(&topic.id);
                 for transfer in [false, true] {
@@ -3977,11 +3985,10 @@ mod tests {
                             && e.has_page_reference()
                             && !e.diagnostic_questions.is_empty()
                     }) {
-                        let Some((lesson, _)) = activity
-                            .chapter
-                            .as_deref()
-                            .and_then(|title| title.split_once(" · "))
-                        else {
+                        let Some(chapter) = activity.chapter.as_deref() else {
+                            continue;
+                        };
+                        let Some((lesson, _)) = chapter.split_once(" · ") else {
                             continue;
                         };
                         let Some((number, _)) = lesson
@@ -3990,19 +3997,35 @@ mod tests {
                         else {
                             continue;
                         };
-                        assert!(
-                            topic.editions.iter().any(|original| {
-                                original.name == edition
-                                    && original.volume == volume
-                                    && original.grades(topic.grade).contains(&grade)
-                                    && original.chapter.as_deref() == Some(lesson)
-                                    && original.reference == activity.reference
-                                    && original.diagnostic_questions
-                                        == activity.diagnostic_questions
-                            }),
-                            "{volume} {lesson}: 原课名应能选到同一原页和题组"
-                        );
-                        lessons_with_page_practice.insert(number.parse::<usize>().unwrap());
+                        let original_alias = topic.editions.iter().any(|original| {
+                            filter.matches_edition(topic, original)
+                                && original.chapter.as_deref() == Some(lesson)
+                                && original.reference == activity.reference
+                                && original.diagnostic_questions == activity.diagnostic_questions
+                        });
+                        if original_alias {
+                            lessons_with_page_practice.insert(number.parse::<usize>().unwrap());
+                        } else {
+                            assert_eq!(activity.diagnostic_questions.len(), 2, "{chapter}");
+                            for (id, transfer) in
+                                activity.diagnostic_questions.iter().zip([false, true])
+                            {
+                                let question = &graph.questions[id];
+                                assert!(
+                                    question.textbook_only
+                                        && !question.preview
+                                        && question.transfer == transfer,
+                                    "{chapter} {id}"
+                                );
+                            }
+                            assert!(
+                                graph
+                                    .search(&lesson_filter(chapter))
+                                    .iter()
+                                    .any(|item| item.id == topic.id),
+                                "{volume} {chapter}: 专题原页应能在其精确入口选到"
+                            );
+                        }
                     }
                 }
             }

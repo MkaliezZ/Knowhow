@@ -4246,6 +4246,21 @@
           "unit": "第六单元 共同守护互联网",
           "chapter": "第27课 个人信息防泄露",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=9f79d7fb-82f2-1c40-371b-60e5b62c13b6&catalogType=tchMaterial&subCatalog=tchMaterial"
+        },
+        {
+          "name": "义务教育信息科技教学指南（国家平台）",
+          "volume": "七年级全一册 · 互联网应用与创新",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第六单元 共同守护互联网",
+          "chapter": "第27课 个人信息防泄露 · 第130页 · 分别检查设置、旧文件和共享副本",
+          "location": "教学指南印刷第 130 页（平台阅读第 131 页）。图27.4说明分享的原图可能带出拍摄时间和地点等信息。练习用虚构的设置和文件记录，把访问权限、已保存信息和共享结果分别核对。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=9f79d7fb-82f2-1c40-371b-60e5b62c13b6&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/131.jpg",
+          "diagnostic_questions": [
+            "it.senior-check-mobile-privacy-across-permission-storage-and-export.ykt7-p130-basic",
+            "it.senior-check-mobile-privacy-across-permission-storage-and-export.ykt7-p130-transfer"
+          ]
         }
       ]
     },
@@ -6602,6 +6617,12 @@
       "unlocks": "it.senior-validate-a-discovered-association-before-using-it-for-decisions",
       "reason": "先用相同观测时段核对两处采样范围，再在小稿和大稿各层分别比较成功率，并用共同的稿件构成复核总体排序。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.match-contract-fields-to-specified-promises-and-delivery",
+      "unlocks": "it.senior-check-mobile-privacy-across-permission-storage-and-export",
+      "strength": "helpful",
+      "reason": "先用题设约定找出公开副本的交付条件，再用接收方拿到的文件逐项核对可见属性。"
     }
   ],
   "questions": [
@@ -10566,6 +10587,40 @@
         "分类、分类"
       ],
       "correct": 1
+    },
+    {
+      "id": "it.senior-check-mobile-privacy-across-permission-storage-and-export.ykt7-p130-basic",
+      "topic": "it.senior-check-mobile-privacy-across-permission-storage-and-export",
+      "type": "choice",
+      "prompt": "小组记录里显示，展览应用已停止读取新位置，旧照片的属性栏仍有地点，分享副本尚未检查。哪句报告最准确？",
+      "options": [
+        "设置关闭后，旧照片和所有副本都已自动失去地点信息",
+        "旧照片仍含地点；共享副本是否带出地点要另查",
+        "把照片标题换掉，地点就一定消失了",
+        "只要预览看不见地点，就能由预览确认所有属性"
+      ],
+      "correct": 1,
+      "hint": "设置、旧文件属性和发出的副本是三项不同的证据。",
+      "feedback": "设置只能说明题设中的后续读取限制。旧照片的属性仍明确记录地点，还要读取实际分享副本才能判断对外可见内容。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "it.senior-check-mobile-privacy-across-permission-storage-and-export.ykt7-p130-transfer",
+      "topic": "it.senior-check-mobile-privacy-across-permission-storage-and-export",
+      "type": "choice",
+      "prompt": "模拟班级展要求公开照片看得清展品，同时不带出个人拍摄位置。两份候选导出图看起来一样。甲的接收方文件属性仍有地点；乙的接收方文件属性无地点，另确认画面和文件名也未暴露地点。哪项判断有依据？",
+      "options": [
+        "甲乙都符合，因为两张预览图一样",
+        "甲符合，因为先前已关闭位置读取",
+        "乙符合已核对的发布要求；原图与甲仍应按原范围保管",
+        "两张新副本都可以证明原照片里已经没有地点"
+      ],
+      "correct": 2,
+      "hint": "用接收方拿到的文件判断该副本的公开范围。",
+      "feedback": "乙核对了接收方实际文件的属性、画面及名称。甲和原图的可见范围是另一项需要单独管理的记录。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

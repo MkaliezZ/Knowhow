@@ -67,3 +67,16 @@
 | 第28课 数字版权要保护 | [第133页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/134.jpg) · [课件](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e63bd1f8-b290-87c4-645d-d70e90eeec9b.t/zh-CN/1795599970542/transcode/image/2.jpg)<br>选练 [第134页 · 区分试看时长、内容和画质限制](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/135.jpg) | `it.credit-the-maker-within-the-agreed-sharing-scope`、`it.match-media-clues-and-review-rights`<br>按明确的使用说明核对能否重用素材，区分相似提示与权利结论。 | 给自己的作品加署名并保存过程稿，读两份教学素材的授权说明后决定如何展示。技术标记识别与法规文本的查证另看学生记录。 |
 | 第29课 企业责任勇担当 | [第137页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/138.jpg) · [课件](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/17cae2ff-7939-03f0-f5ac-5bb5b10087bf.t/zh-CN/1795599985704/transcode/image/2.jpg)<br>选练 [第138页 · 把平台能纠正的收集行为写清楚](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/139.jpg) | `it.distinguish-provider-remediation-from-user-prevention`<br>判断平台的纠正、通知与复核措施能处理哪些后果。 | 用模拟平台事件分别列出运营方与使用者能做的事，并写出谁能验证纠正结果。网络安全对社会的影响以有来源案例口述补证。 |
 | 第30课 网络生态建设好 | [第141页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/142.jpg) · [课件](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a190da2-4937-e707-b728-ae7d65c24714.t/zh-CN/1795600003353/transcode/image/2.jpg)<br>选练 [第143页 · 转发前核实消息是否有独立依据](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/144.jpg) | `it.respond-to-a-harmful-post-without-amplifying-it`、`it.trace-independent-confirmation-before-sharing-a-claim`<br>选取减少伤害的回应，辨别多次转发是否只有同一消息源。 | 用虚构帖子制作传播图，核查相互独立的来源，设计停止扩散、保存必要记录和向校内渠道求助的方式。教师检查能否在新案例中解释选择。 |
+
+## 成片、身份与发布记录
+
+六个练习使用虚构作品、账号和公开展示记录，涵盖剪辑、授权、身份和导出副本的核对。按印刷页选择题组。
+
+| 印刷页 | 原课 | 练习 |
+| --- | --- | --- |
+| [116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/117.jpg) | 第24课 在线交流新气象 | 用独立记录核对编辑权限的身份声明 |
+| [124](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/125.jpg) | 第26课 创意展示我家乡 | 剪辑并复查接缝两端的信息 |
+| [129](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/130.jpg) | 第27课 个人信息防泄露 | 对照记录核对联系途径的归属和状态 |
+| [130](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/131.jpg) | 第27课 个人信息防泄露 | 分别检查设置、旧文件和共享副本 |
+| [133](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/134.jpg) | 第28课 数字版权要保护 | 逐件核对作者、出处和展示范围 |
+| [135](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/136.jpg) | 第28课 数字版权要保护 | 把相似提示交给来源和使用条件复核 |

@@ -26182,8 +26182,8 @@
           "grade": 11,
           "unit": "选择性必修3 生物技术与工程",
           "chapter": "干细胞",
-          "location": "正文印刷第47页 · 把细胞的增殖与产生不同分化后代分别列作证据。",
-          "reference": "https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=56",
+          "location": "正文印刷第46页（PDF第55页）。第46页把自我更新与分化潜能并列，并用造血干细胞和不同后代细胞说明分化。题面用虚构的后代记录分别检验两种性质。",
+          "reference": "https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=55",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d12ff6b6-b6cd-444a-9749-4642aa350482&catalogType=tchMaterial&subCatalog=dzjc"
         },
         {
@@ -26232,6 +26232,21 @@
           "diagnostic_questions": [
             "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence.q2",
             "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence.study-foundations-p46-concept-transfer"
+          ]
+        },
+        {
+          "name": "人教版",
+          "volume": "选择性必修3 生物技术与工程",
+          "grade": 11,
+          "unit": "选择性必修3 生物技术与工程",
+          "chapter": "第2章 细胞工程 · 第2节 动物细胞工程 · 印刷第46页 · 分别证实自我更新和分化",
+          "location": "正文印刷第46页（PDF第55页）。第46页把自我更新与分化潜能并列，并用造血干细胞和不同后代细胞说明分化。题面用虚构的后代记录分别检验两种性质。",
+          "reference": "https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=55",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d12ff6b6-b6cd-444a-9749-4642aa350482&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "高中",
+          "diagnostic_questions": [
+            "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence.pep-selective3-p46-basic",
+            "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence.pep-selective3-p46-transfer"
           ]
         }
       ]
@@ -26371,8 +26386,8 @@
           "grade": 11,
           "unit": "选择性必修3 生物技术与工程",
           "chapter": "抗体的应用",
-          "location": "正文印刷第51页 · 比较用于诊断检测与用于治疗的目的和判断尺度。",
-          "reference": "https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=60",
+          "location": "正文印刷第50页（PDF第59页）。第50页的单克隆抗体应用栏目同时列举诊断用途与治疗用途。配题用明确标作虚构的材料比较样本分类结果和随访结局，资料仅用于课堂证据判读。",
+          "reference": "https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=59",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d12ff6b6-b6cd-444a-9749-4642aa350482&catalogType=tchMaterial&subCatalog=dzjc"
         },
         {
@@ -26401,6 +26416,21 @@
           "diagnostic_questions": [
             "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence.q2",
             "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence.herceptin-endpoint-transfer"
+          ]
+        },
+        {
+          "name": "人教版",
+          "volume": "选择性必修3 生物技术与工程",
+          "grade": 11,
+          "unit": "选择性必修3 生物技术与工程",
+          "chapter": "第2章 细胞工程 · 第2节 动物细胞工程 · 印刷第50页 · 分开检测结果与治疗研究结果",
+          "location": "正文印刷第50页（PDF第59页）。第50页的单克隆抗体应用栏目同时列举诊断用途与治疗用途。配题用明确标作虚构的材料比较样本分类结果和随访结局，资料仅用于课堂证据判读。",
+          "reference": "https://jks-ai.bdfz.net/pdf/d12ff6b6-b6cd-444a-9749-4642aa350482#page=59",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d12ff6b6-b6cd-444a-9749-4642aa350482&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "高中",
+          "diagnostic_questions": [
+            "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence.pep-selective3-p50-basic",
+            "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence.pep-selective3-p50-transfer"
           ]
         }
       ]
@@ -41304,6 +41334,18 @@
       "unlocks": "biology.ecology-watershed-load-flow-concentration-and-downstream-measurement",
       "strength": "helpful",
       "reason": "将河流浓度记录的缺口保留为未测，先核对流量时序与浓度采样日是否匹配，再估计总量。"
+    },
+    {
+      "prerequisite": "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence",
+      "unlocks": "biology.ethics-committee-participant-rights-and-independent-voices",
+      "strength": "helpful",
+      "reason": "先分清细胞观察能支持哪些主张，再判断独立审查为何还要核查受试者权益和证据限制。"
+    },
+    {
+      "prerequisite": "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence",
+      "unlocks": "biology.biotech-responsible-science-communication-audience-and-uncertainty",
+      "strength": "helpful",
+      "reason": "先分清诊断样本和治疗结局的证据来源，再把给公众的结论限定在已核验的对象、时段和作用范围。"
     }
   ],
   "questions": [
@@ -87301,6 +87343,70 @@
       "correct": 2,
       "hint": "一条支路标的是原有状态延续，另一条标的是后代出现了什么功能。",
       "feedback": "连续保留甲类干细胞状态和产生乙类功能细胞，为两种性质分别提供线索。仅观察到乙不能推出还能形成哪些其他类型。"
+    },
+    {
+      "id": "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence.pep-selective3-p46-basic",
+      "topic": "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "第46页用自我更新和分化潜能描述干细胞。阅读自编档案：图甲只跟踪了起始的甲型，几代后仍能找到甲型后代；图乙另有起源相同、功能各不相同的乙型与丙型后代。哪条旁注最好？",
+      "options": [
+        "图甲支持自我更新，图乙补充分化的证据",
+        "图甲支持所有后代都已分化，图乙只支持数量增加",
+        "图甲和图乙同样只能说明后代数量在增加"
+      ],
+      "correct": 0,
+      "hint": "分别找仍保有起始状态与出现不同功能状态的记录。",
+      "feedback": "图甲记录后代保持起始状态，支持自我更新。图乙提供来自同一来源且分化成不同类型的记录。"
+    },
+    {
+      "id": "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence.pep-selective3-p46-transfer",
+      "topic": "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "一个虚构展板只记录某起始细胞群的细胞数连续三期增加，还展示最后一张功能照片，但从未把图中个体连回起始来源。要区分自我更新与分化潜能，哪份补充记录最有用？",
+      "options": [
+        "再补一张写有细胞总数的图",
+        "记录同一来源各期后代的状态，区分仍保有起始状态者与已有不同功能的后代",
+        "只写展板最后所用的细胞名称"
+      ],
+      "correct": 1,
+      "hint": "哪份资料同时解释了后代从哪里来、状态怎样改变？",
+      "feedback": "总数和单张照片的信息有限。来源一致的多时点记录能分别显示起始状态保留和不同功能后代出现。"
+    },
+    {
+      "id": "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence.pep-selective3-p50-basic",
+      "topic": "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "第50页列举抗体产品在诊断与治疗中的不同用途。自编资料卡甲只记录一款检测试剂把已知为两类的模拟样本各归入哪类。它直接回答什么？",
+      "options": [
+        "相关产品用在个人身上会怎样改变其病程",
+        "该试剂在这组已知类别的样本中怎样区分两类",
+        "该试剂用于长期随访时会发生哪些不良结果"
+      ],
+      "correct": 1,
+      "hint": "先分清这张记录观察的是样本分组，还是随访中人的变化。",
+      "feedback": "资料卡甲给的是已知类别样本的分类结果，可评价这批样本的检测表现。"
+    },
+    {
+      "id": "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence.pep-selective3-p50-transfer",
+      "topic": "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "读两份虚构摘要。资料甲给已知类别样本的分类结果。资料乙记录两个研究组在同一随访期内是否达到预先规定的改善标准，也分别报告不良事件。哪条归类符合资料？",
+      "options": [
+        "两份都属于治疗结局证据，因为都有两类或两组",
+        "样本数量较多的一份可以替代另一份",
+        "甲提供检测表现，乙提供研究中的治疗结局证据，各自回答不同问题"
+      ],
+      "correct": 2,
+      "hint": "分别找资料报告的对象、观察指标和时段。",
+      "feedback": "甲记录样本的分类。乙记录两组人的随访结局和不良事件，支持评价这一研究的结局与限制。"
     }
   ]
 }
