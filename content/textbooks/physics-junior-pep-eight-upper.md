@@ -1,6 +1,6 @@
 # 人教版八年级上册物理逐页选练
 
-本册已登记 100 个知识点，均有同页基础题和迁移题。全册共 103 个选练入口。学习页选择物理、初中、八年级、人教版（2022课标）、八年级上册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记 110 个知识点，均有同页基础题和迁移题。全册共 113 个选练入口。学习页选择物理、初中、八年级、人教版（2022课标）、八年级上册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 36 页用回声往返时间估算墙距，第 47 页用圜丘的反射解释为什么有时只觉得声音更响。第 128 页的镜片问题要先统一焦距的长度单位，再核对度数的符号。
 
@@ -157,3 +157,20 @@
 | [第 97 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=104) | 逐次作法线解释尾灯把光送回入射方向一侧 | 印刷第97页图4.2-8以两面互相垂直的镜面表示自行车尾灯的一种反光原理，要求画出反射线。 |
 | [第 101 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=108) | 从扩展可见范围和改变照明光束区分两种曲面镜用途 | 印刷第101页科学世界并列路口凸面镜和车灯凹面反光装置，正文分别说明扩大视野和获得近似平行光。 |
 | [第 106 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=113) | 将同一幅水景里的倒影和水下物体分别追到入眼光线 | 印刷第106页练习第3题提出同一视野中看到水面云影和水中鱼的现象，分别解释两条入眼光路。 |
+
+## 质量与密度的读表、校核和估算
+
+用课本原页核对质量单位、秤的量程、重复读数、体积刻度和密度数据。题中模型和读数供纸笔选练使用。选择物理、八年级、本册和下表的页内任务。
+
+| 教材栏目 | 印刷页／国家平台图号 | 选练活动 | 原页依据 |
+| --- | --- | --- | --- |
+| 第1节 质量 | [139／146](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/146.jpg) | 先统一质量单位，再核对纸面估计值 | 本节以物质的多少引入质量，页末列出千克、吨、克和毫克等单位及其关系。 |
+| 第1节 质量 | [141／148](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/148.jpg) | 区分秤显示的净质量和秤面承受的总质量 | 该页给出不同秤的用途，并说明称量是器具可称量的最大质量，所称质量不得超过该上限。 |
+| 第1节 质量 | [143／150](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/150.jpg) | 用已知质量核对重复一致的称量读数 | 科学世界回顾实物曾作质量单位标准，也指出标准实物本身会变化。页内还区分称量前的校准和正式读数。 |
+| 第2节 密度 | [144／151](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/151.jpg) | 选同种材料的不同体积来检验质量比例 | 第2节从同体积的两种柱体起问，探究转而比较同种材料的不同体积，并要求各组质量和体积对应。 |
+| 第2节 密度 | [148／155](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/155.jpg) | 用给定误差范围判断质量体积表中的不一致记录 | 第1题给出多组质量与体积记录，要求描点并判断总体关系。各行数据比值存在很小的量读差异。 |
+| 第3节 测量液体和固体的密度 | [151／158](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/158.jpg) | 用预计最高液位与最小分度一起选量筒 | 练习第1题在读数图以外，还指定大概体积并给两种最大量程与分度不同的量筒，要求解释选择。 |
+| 第4节 密度的应用 | [152／159](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/159.jpg) | 用材料密度范围给间接质量估计取上下限 | 本节首段用已知几何尺寸的整块材料说明如何从体积和查表密度估算质量。 |
+| 第4节 密度的应用 | [153／160](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/160.jpg) | 由质量、密度和给定厚度估算能覆盖的面积 | 原页金箔例题由材料质量与表中密度求体积，再用已给定的薄层厚度推算可覆盖面积。 |
+| 第4节 密度的应用 | [156／163](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/163.jpg) | 按质量和空间的较紧上限求最少整批次数 | 练习第1题把总体积、材料密度与每车载质量相连，要求确定需要的整数次数。 |
+| 复习与提高 | [158／165](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/165.jpg) | 用相同液面基准配对两个质量差求固体密度 | 复习第9题给出液面回到同一标线的前后记录，分别取两次容器质量差与两次样品质量差，并询问窄处标线的意义。 |

@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 25,426 个知识点和发展目标，以及 135,989 道诊断题。37,651 条关系包含 31,084 条学科内关系和 6,567 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 9,380 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 4,711 个另有直接的跨学科关系。其余八门普通学科另有 835 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,240 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 25,448 个知识点和发展目标，以及 136,068 道诊断题。37,691 条关系包含 31,108 条学科内关系和 6,583 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 9,402 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 4,729 个另有直接的跨学科关系。其余八门普通学科另有 835 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,240 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、物理、数学、科学增加 40 个选练入口。高中英语从展览、访谈和画作资料练定位并判断证据。八上物理新增质量、密度和量筒排水读图。北师大九上数学从树状图、频率记录和分岔路线练概率。二下科学补齐 8 处已登记同册原页练习。新增 22 个知识点、79 道诊断题和 40 条图谱关系，其中 16 条跨学科。补齐已登记的 8 处册次题组缺口。 [高中英语 Unit 1 Art](content/textbooks/english-senior-pep-selective.md) · [八上物理质量与密度](content/textbooks/physics-junior-pep-eight-upper.md) · [北师大九上概率](content/textbooks/math-junior-bnu-nine-upper-probability.md) · [人教鄂教二下科学](content/textbooks/science-pep-hubei-grade2-lower-2024.md)
 
 语文、历史、艺术、体育与健康增加 41 个选练入口。五上语文从读书主题原页练注释回查、叙事先后、版本辨识和分段表达。高中历史对读货币图、税务文书、制度条款和实行资料。小学四上美术补齐 11 个同册原页题组。沪教八年级体育补齐 9 个同册原页题组，练习观赛记录、团队合作和资料比较。新增 21 个知识点、77 道诊断题和 35 条图谱关系，其中 10 条跨学科。补齐已登记的 20 处册次题组缺口。 [五上语文读书单元](content/textbooks/chinese-primary-pep-grade5-upper.md) · [高中历史货币与赋税制度](content/textbooks/history-senior-governance-selective-first.md) · [人教四上艺术美术](content/textbooks/arts-primary-pep-visual.md) · [沪教五四制体育八年级](content/textbooks/physical-education-shanghai-grade8-original-pages.md)
 

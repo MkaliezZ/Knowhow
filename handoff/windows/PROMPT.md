@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,380 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 835 个在库点待配，其中艺术有 281 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,402 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 835 个在库点待配，其中艺术有 281 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、物理、数学、科学增加 40 个选练入口。高中英语从展览、访谈和画作资料练定位并判断证据。八上物理新增质量、密度和量筒排水读图。北师大九上数学从树状图、频率记录和分岔路线练概率。二下科学补齐 8 处已登记同册原页练习。新增 22 个知识点、79 道诊断题和 40 条图谱关系，其中 16 条跨学科。补齐已登记的 8 处册次题组缺口。 [高中英语 Unit 1 Art](../../content/textbooks/english-senior-pep-selective.md) · [八上物理质量与密度](../../content/textbooks/physics-junior-pep-eight-upper.md) · [北师大九上概率](../../content/textbooks/math-junior-bnu-nine-upper-probability.md) · [人教鄂教二下科学](../../content/textbooks/science-pep-hubei-grade2-lower-2024.md)
 
 语文、历史、艺术、体育与健康增加 41 个选练入口。五上语文从读书主题原页练注释回查、叙事先后、版本辨识和分段表达。高中历史对读货币图、税务文书、制度条款和实行资料。小学四上美术补齐 11 个同册原页题组。沪教八年级体育补齐 9 个同册原页题组，练习观赛记录、团队合作和资料比较。新增 21 个知识点、77 道诊断题和 35 条图谱关系，其中 10 条跨学科。补齐已登记的 20 处册次题组缺口。 [五上语文读书单元](../../content/textbooks/chinese-primary-pep-grade5-upper.md) · [高中历史货币与赋税制度](../../content/textbooks/history-senior-governance-selective-first.md) · [人教四上艺术美术](../../content/textbooks/arts-primary-pep-visual.md) · [沪教五四制体育八年级](../../content/textbooks/physical-education-shanghai-grade8-original-pages.md)
 

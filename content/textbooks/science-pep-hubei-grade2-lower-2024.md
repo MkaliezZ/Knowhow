@@ -58,6 +58,21 @@
 | [第11课 不断发展的人工产品](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3908f76e-f017-4002-b675-3007005d3b9a&catalogType=tchMaterial&subCatalog=dzjc&page=63)（58–61）<br>[用同一任务比较人工产品的进步（第 59 页）](https://jks-ai.bdfz.net/pdf/3908f76e-f017-4002-b675-3007005d3b9a#page=64) | **主活动**：比较削笔工具、通信方式和测量工具的发展，说明人工产品在速度、准确性、方便和安全方面的进步（第 58–61 页）。 | `science.direct-length-common-end`：`q1`、`q2`、`q3`、`q4`<br>`science.everyday-product-development-and-progress`：`z-pep-2b-product-01`、`z-pep-2b-product-02`、`z-pep-2b-product-03`、`z-pep-2b-product-04` | 用不同削笔工具完成同一任务，记录时间、安全和方便程度；把烽火台、驿站、电话、手机按信息传递方式排序；比较直尺、卷尺、激光测量仪适合的场景。 | 工具使用须在教师监督下进行，注意刀刃安全；判断进步要基于同一任务的实际记录，不只看广告或新旧。 |
 | [第12课 我们的创意](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3908f76e-f017-4002-b675-3007005d3b9a&catalogType=tchMaterial&subCatalog=dzjc&page=67)（62–65）<br>[从使用者实际动作找出需要改善的日常产品（第 63 页）](https://jks-ai.bdfz.net/pdf/3908f76e-f017-4002-b675-3007005d3b9a#page=68)<br>[用加一加减一减组一组提出并画出创意（第 64 页）](https://jks-ai.bdfz.net/pdf/3908f76e-f017-4002-b675-3007005d3b9a#page=69) | **主活动**：用加一加、减一减、组一组分析身边物品的发明方法，针对使用困难提出结构或功能改进，画出创意产品并讨论能否实现（第 62–65 页）。 | `science.design-criteria-vs-constraints`：`q1`、`q2`、`q3`、`q4`<br>`science.low-grade-sketch-test-revise`：`z-2025-01`、`z-2025-02`<br>`science.use-object-access-different-users`：`q1`、`q3`、`q4`<br>`science.invention-methods-and-idea-sketch`：`z-pep-2b-idea-01`、`z-pep-2b-idea-02`、`z-pep-2b-idea-03`、`z-pep-2b-idea-04`、`z-pep-2b-idea-05` | 观察多色笔、多功能刀等物品，判断发明方法；访谈使用者，找出书包、水杯等的一处不便，画带名称、结构、功能和改动处的设计图，说明实现条件。 | 创意和设计图须由学生作品与口述核验；改进要针对实际使用困难，不能只换颜色或堆功能。 |
 
+## 已登记知识点的原页选练
+
+本次在四个单元按原书具体页码补齐 8 组基础与迁移题，仍可按原课名进入原有题目。书面练习使用题中给出的观察、图卡和试用记录。
+
+| 课名 | 选练活动 | 教材印刷页 |
+| --- | --- | --- |
+| 第1课 各种各样的天气 | 用同一图例分开记预报和实况 | [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3908f76e-f017-4002-b675-3007005d3b9a.t/zh-CN/1772437173628/transcode/image/9.jpg) |
+| 第3课 自然日记 | 按日期和植物身份读连续变化 | [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3908f76e-f017-4002-b675-3007005d3b9a.t/zh-CN/1772437173628/transcode/image/17.jpg) |
+| 第4课 太阳升起来了 | 用同一地点的图卡分时记天空 | [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3908f76e-f017-4002-b675-3007005d3b9a.t/zh-CN/1772437173628/transcode/image/25.jpg) |
+| 第6课 春夏秋冬 | 按同一棵树的枝叶记录说变化 | [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3908f76e-f017-4002-b675-3007005d3b9a.t/zh-CN/1772437173628/transcode/image/31.jpg) |
+| 第7课 蚂蚁 | 分清原处观察和受干扰后的动作 | [第 33 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3908f76e-f017-4002-b675-3007005d3b9a.t/zh-CN/1772437173628/transcode/image/38.jpg) |
+| 第10课 离不开的自然世界 | 从人造物追查原料，并读懂少用新料 | [第 55 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3908f76e-f017-4002-b675-3007005d3b9a.t/zh-CN/1772437173628/transcode/image/60.jpg) |
+| 第12课 我们的创意 | 在创意图旁分开写效果和限制 | [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3908f76e-f017-4002-b675-3007005d3b9a.t/zh-CN/1772437173628/transcode/image/69.jpg) |
+| 第12课 我们的创意 | 画出改哪一处，再读改前改后记录 | [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3908f76e-f017-4002-b675-3007005d3b9a.t/zh-CN/1772437173628/transcode/image/69.jpg) |
+
 ## 实作核验记录
 
 | 课次、日期及资料来源 | 学生实际做了什么 | 原图、读数或作品 | 同伴或教师核对 | 仍待查证 |

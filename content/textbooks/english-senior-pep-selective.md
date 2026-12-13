@@ -460,6 +460,21 @@
 | Project · 艺术家访谈 | 围绕作品与实际创作经历准备可核实的问题。 | 轮流扮访谈者和创作者，让听众复述证据。 | [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/18.jpg) |
 | Video Time · 画卷中的场景 | 区分画卷细节、讲解者解释和可用来核对的材料。 | 以画中一处和讲解一处分别支持自己的说明。 | [第 12 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/19.jpg) |
 
+#### 艺术史阅读和展览信息选练
+
+8 组基础与迁移题按印刷页定位。题面提供作答所需的模拟展览、访谈和资料。
+
+| 印刷页／国家平台图号 | 课本栏目 | 学习任务 |
+| --- | --- | --- |
+| [2／9](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/9.jpg) | Reading and Thinking · 一项变化与一项延续 | 在英语艺术史短文中同时记录风格变化与题材延续 |
+| [3／10](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/10.jpg) | Reading and Thinking · 同一流派内的取样与例外 | 用英语保留同一艺术流派中的个人取向和例外 |
+| [4／11](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/11.jpg) | Learning About Language · 练习3 · 近义词核对语境 | 用事实、可行预期和实际做法区分 actual、realistic、practical |
+| [7／14](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/14.jpg) | Using Language · 练习5 · 艺术讲解分栏 | 把英文艺术讲解中的评价安排在能支撑它的观察之后 |
+| [8／15](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/15.jpg) | Using Language · 展览公告 · 最迟入场与离馆 | 合并最迟入场、闭馆时间和参观所需时长 |
+| [9／16](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/16.jpg) | Using Language · 练习2–4 · 按原文复核年龄计费条件 | 在英文票价转写中用年龄临界例子核对费率 |
+| [11／18](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/18.jpg) | Project · Do a talk show about an artist · 创作者生卒与制作日期 | 为艺术访谈区分署名中的生卒年与作品制作年 |
+| [12／19](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/19.jpg) | Video Time · 印刷图表 · 画卷位置与叙事时序 | 解读英文长卷注释时区分画面顺序和事件时序 |
+
 ### Unit 2 Healthy Lifestyle
 
 | 栏目 | 诊断对应的学习任务 | 课堂取证 | 原页 |
@@ -528,6 +543,15 @@
 | Listening and Speaking · 艺术的目的 | 听策展、作者或观众看法，用例子说明立场。 | — | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/70.jpg) |
 | Reading and Writing · 作品与创作经历 | 按有来源的作品和活动支持关于创作者的陈述。 | — | [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/71.jpg) |
 | Expanding Your World · 雕塑与观看 | 结合展出位置与作品实际特征讨论可证的解释。 | — | [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/73.jpg) |
+
+#### 画面与资料的核验选练
+
+2 组基础与迁移题按印刷页定位。题面提供作答所需的模拟展览、访谈和资料。
+
+| 印刷页／国家平台图号 | 课本栏目 | 学习任务 |
+| --- | --- | --- |
+| [64／71](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/71.jpg) | Reading and Writing · 画中景象与真实地点相互核对 | 用英语分开画中地貌细节和真实地点的证据 |
+| [65／72](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/671e59b0-608f-49c6-8f23-e076decf27e2.t/zh-CN/1787023202131/transcode/image/72.jpg) | Reading and Writing · 练习1 · 从给定答案倒查问句范围 | 从给定的英语答案倒推问句的对象及信息槽 |
 
 ### Workbook · Unit 2 Healthy Lifestyle
 

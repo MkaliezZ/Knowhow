@@ -24,6 +24,8 @@
 
 北师大版高中数学必修第一册第八章有 9 项建模选练，涵盖七桥模型、等距车厢相遇、车列过线判断和人口队列预测。 [数学建模原页选练](../textbooks/math-senior-bnu-first-volume-modeling.md)
 
+北师大版九上《概率的进一步认识》有 12 组原页选练，覆盖树状图和结果表、频率估计及不同深度的分岔。 [九上概率原页选练](../textbooks/math-junior-bnu-nine-upper-probability.md)
+
 北师大版数学七年级下册第三章有 12 项概率选练，覆盖事件判断、频率估计、等可能计数和章末游戏推理。 [概率初步原页选练](../textbooks/math-junior-bnu-seven-lower-probability.md)
 
 四下数学的两个版本名现可选同一套 56 个知识点、64 组原页练习。第 16 页用三个方向的视图还原积木，第 75 页从逐轮小数得分排累计名次，两份无页码附页可分别练对折和平移。 [四下数学逐页选练](../textbooks/math-primary-pep-four-lower-2022-reviewed.md)
