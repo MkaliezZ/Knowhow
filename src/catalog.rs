@@ -2760,7 +2760,9 @@ mod tests {
                     let number: usize = number.parse().unwrap();
                     let file_page: u16 = source_page.parse().unwrap();
                     let page = file_page.checked_sub(offset).unwrap();
-                    assert!(page > 0 && entry.location.starts_with(&format!("印刷第 {page} 页")));
+                    let approved_placement = entry.location.strip_prefix("2024 年审核通过 · ");
+                    let location = approved_placement.unwrap_or(&entry.location);
+                    assert!(page > 0 && location.starts_with(&format!("印刷第 {page} 页")));
                     assert!(
                         entry
                             .reader
@@ -2774,15 +2776,32 @@ mod tests {
                         let q = &graph.questions[id];
                         assert_eq!(q.topic, topic.id);
                         assert!(!q.preview && q.transfer == role);
+                        if approved_placement.is_some() {
+                            assert!(
+                                q.textbook_only,
+                                "{volume} {lesson} 补配题仅应出现在指定原页入口"
+                            );
+                        }
                     }
                     assert!(
-                        topic.editions.iter().any(|old| old.name == entry.name
-                            && old.volume == volume
-                            && old.grade == Some(grade)
-                            && old.chapter.as_deref() == Some(lesson)
-                            && old.diagnostic_questions.contains(basic)
-                            && old.diagnostic_questions.contains(transfer)),
-                        "{volume} {lesson} 课名入口未接入对应题组"
+                        topic.editions.iter().any(|old| {
+                            if old.name != entry.name
+                                || old.volume != volume
+                                || old.grade != Some(grade)
+                            {
+                                return false;
+                            }
+                            if approved_placement.is_some() {
+                                return old.unit == entry.unit
+                                    && old.chapter != entry.chapter
+                                    && !old.diagnostic_questions.contains(basic)
+                                    && !old.diagnostic_questions.contains(transfer);
+                            }
+                            old.chapter.as_deref() == Some(lesson)
+                                && old.diagnostic_questions.contains(basic)
+                                && old.diagnostic_questions.contains(transfer)
+                        }),
+                        "{volume} {lesson} 缺少对应的原有课名或单元入口"
                     );
                     numbered_lessons.insert(number);
                 }

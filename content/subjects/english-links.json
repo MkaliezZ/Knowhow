@@ -16057,6 +16057,180 @@
       "unlocks": "english.pep-starting-line-g2l-link-a-peer-and-play-activity-to-the-story-weekday",
       "strength": "helpful",
       "reason": "语文课表先定位星期再辨认栏目活动，英语周故事沿用先找星期再核对当日活动。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1l-answer-a-where-question-with-the-given-position",
+      "unlocks": "english.pep-starting-line-g2l-bind-a-when-answer-to-the-asked-daily-routine",
+      "strength": "helpful",
+      "reason": "能听出 Where 问地点后，用 When 识别时刻问句，并把短答交还给先前问的活动。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-bind-a-playtime-activity-to-the-time-spoken",
+      "unlocks": "english.pep-starting-line-g2l-bind-a-when-answer-to-the-asked-daily-routine",
+      "strength": "helpful",
+      "reason": "先能把明确说出的钟面时刻与活动对应，再把只含时刻的答语归给上一个问题。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-identify-play-actions-from-spoken-phrases",
+      "unlocks": "english.pep-starting-line-g2l-distinguish-breakfast-lunch-and-dinner-in-a-routine-phrase",
+      "strength": "helpful",
+      "reason": "从动词与对象组合辨认游戏项目后，用同一办法听出 eat 后指哪一餐。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-act-out-a-play-command-in-class",
+      "unlocks": "english.pep-starting-line-g2l-match-go-home-and-go-to-school-to-different-routine-actions",
+      "strength": "helpful",
+      "reason": "听完整活动口令才开始模仿，到了日常场景进一步区分上学和回家。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-bind-a-when-answer-to-the-asked-daily-routine",
+      "unlocks": "english.pep-starting-line-g2l-place-a-heard-daily-time-in-the-person-and-routine-survey-cell",
+      "strength": "helpful",
+      "reason": "先确认 When 问的是哪项作息，再填写正确的活动列和回答者行。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-record-an-ability-answer-in-the-person-and-activity-cell",
+      "unlocks": "english.pep-starting-line-g2l-place-a-heard-daily-time-in-the-person-and-routine-survey-cell",
+      "strength": "helpful",
+      "reason": "先按人和活动记录能否完成，作息调查表把同一个交叉格改为记录时刻。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-bind-a-playtime-activity-to-the-time-spoken",
+      "unlocks": "english.pep-starting-line-g2l-retell-a-role-card-as-a-first-person-daily-schedule",
+      "strength": "helpful",
+      "reason": "先能把活动和时刻配对，再从扮演角色的一张作息卡说出成对的信息。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-bind-a-when-answer-to-the-asked-daily-routine",
+      "unlocks": "english.pep-starting-line-g2l-retell-a-role-card-as-a-first-person-daily-schedule",
+      "strength": "helpful",
+      "reason": "先能补出短答所省的活动，到角色练习中再用 I 加完整活动表达时刻。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-place-a-heard-daily-time-in-the-person-and-routine-survey-cell",
+      "unlocks": "english.pep-starting-line-g2l-retell-a-role-card-as-a-first-person-daily-schedule",
+      "strength": "helpful",
+      "reason": "调查表中人名与活动格配对后，扮演时把指定角色的一格说成第一人称。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-restore-an-initial-letter-in-an-a-to-d-word",
+      "unlocks": "english.pep-starting-line-g2l-pick-q-through-u-letter-case-to-fit-a-picture-word",
+      "strength": "helpful",
+      "reason": "在熟悉的 A–D 图词中练过大小写取舍后，扩展到 Q–U 范围的同类补写。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2u-connect-heard-known-word-to-a-lowercase-initial",
+      "unlocks": "english.pep-starting-line-g2l-pick-q-through-u-letter-case-to-fit-a-picture-word",
+      "strength": "helpful",
+      "reason": "先把完整图词与听到的词首相连，再由图、读音和残词选择小写字母。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-distinguish-breakfast-lunch-and-dinner-in-a-routine-phrase",
+      "unlocks": "english.pep-starting-line-g2l-restore-an-occluded-routine-photo-using-an-audio-clue",
+      "strength": "helpful",
+      "reason": "能把不同饭餐词对到完整图后，再用只露出部分场景的照片核对听到的日常活动。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-match-go-home-and-go-to-school-to-different-routine-actions",
+      "unlocks": "english.pep-starting-line-g2l-restore-an-occluded-routine-photo-using-an-audio-clue",
+      "strength": "helpful",
+      "reason": "会区分上学与回家的口令后，再用不同门口和人物动作恢复复习照片。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-check-an-activity-picture-against-two-clues",
+      "unlocks": "english.pep-starting-line-g2l-restore-an-occluded-routine-photo-using-an-audio-clue",
+      "strength": "helpful",
+      "reason": "复习时同时看图听词的办法，可以转用到日常生活照片的遮挡部分。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-update-a-story-character-s-record-with-a-shown-ability",
+      "unlocks": "english.pep-starting-line-g2l-attribute-a-routine-answer-to-the-character-who-actually-speaks",
+      "strength": "helpful",
+      "reason": "按故事人物保存本领记录以后，再注意新出现的答话者会改变记录归属。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-attribute-a-routine-answer-to-the-character-who-actually-speaks",
+      "unlocks": "english.pep-starting-line-g2l-use-a-match-between-routine-time-and-now-to-interpret-a-story-turn",
+      "strength": "helpful",
+      "reason": "先弄清是谁说出固定作息，再把这个活动的时刻和当前报时比较。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-retell-a-role-card-as-a-first-person-daily-schedule",
+      "unlocks": "english.pep-starting-line-g2l-use-a-match-between-routine-time-and-now-to-interpret-a-story-turn",
+      "strength": "helpful",
+      "reason": "先读懂活动与约定时刻的一格，再判断故事中的现在是不是这一时刻。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-retell-a-role-card-as-a-first-person-daily-schedule",
+      "unlocks": "english.pep-starting-line-g2l-use-a-weekday-time-and-action-together-in-a-routine-grid",
+      "strength": "helpful",
+      "reason": "把成对的活动与钟点读准后，将相同的两个字段带进按星期划分的周表。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-place-a-heard-daily-time-in-the-person-and-routine-survey-cell",
+      "unlocks": "english.pep-starting-line-g2l-use-a-weekday-time-and-action-together-in-a-routine-grid",
+      "strength": "helpful",
+      "reason": "作息表定位人物与活动的交叉格；周计划再用星期列保存时刻和活动。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-link-a-peer-and-play-activity-to-the-story-weekday",
+      "unlocks": "english.pep-starting-line-g2l-use-a-weekday-time-and-action-together-in-a-routine-grid",
+      "strength": "helpful",
+      "reason": "先在故事中把活动记到正确的那一天，再在周表同格核对时刻与活动。"
+    },
+    {
+      "prerequisite": "chinese.compare-as-you-read-a-question-and-its-answer",
+      "unlocks": "english.pep-starting-line-g2l-bind-a-when-answer-to-the-asked-daily-routine",
+      "strength": "helpful",
+      "reason": "沿用从短问句找出答语对应内容的办法，把英语短时刻归到前一句询问的活动。"
+    },
+    {
+      "prerequisite": "chinese.picture-and-words-check",
+      "unlocks": "english.pep-starting-line-g2l-distinguish-breakfast-lunch-and-dinner-in-a-routine-phrase",
+      "strength": "helpful",
+      "reason": "语文用词与图互证，英语用饭餐词说明相似的吃饭插图各表示哪一餐。"
+    },
+    {
+      "prerequisite": "chinese.read-and-follow-a-kept-order-in-a-spoken-task",
+      "unlocks": "english.pep-starting-line-g2l-match-go-home-and-go-to-school-to-different-routine-actions",
+      "strength": "helpful",
+      "reason": "先听全口令，再按后半句的目的地选择上学或回家的动作。"
+    },
+    {
+      "prerequisite": "math.read-count-table-intersection",
+      "unlocks": "english.pep-starting-line-g2l-place-a-heard-daily-time-in-the-person-and-routine-survey-cell",
+      "strength": "helpful",
+      "reason": "沿用数学先定行列的方法，把作息时刻写进正确的人名与活动交叉格。"
+    },
+    {
+      "prerequisite": "math.translate-an-analog-clock-reading-to-a-two-digit-minute-display",
+      "unlocks": "english.pep-starting-line-g2l-retell-a-role-card-as-a-first-person-daily-schedule",
+      "strength": "helpful",
+      "reason": "按数学的时分记录方法核对角色卡里的钟面，然后把它放入英语作息句。"
+    },
+    {
+      "prerequisite": "chinese.pinyin-capitals-and-alphabet-order",
+      "unlocks": "english.pep-starting-line-g2l-pick-q-through-u-letter-case-to-fit-a-picture-word",
+      "strength": "helpful",
+      "reason": "从辨认拼音字母的大小写形态过渡到在英语图词中选对应的小写字母。"
+    },
+    {
+      "prerequisite": "chinese.read-a-character-s-speech-with-a-role-and-a-cue",
+      "unlocks": "english.pep-starting-line-g2l-attribute-a-routine-answer-to-the-character-who-actually-speaks",
+      "strength": "helpful",
+      "reason": "沿用分角色读对话时的说话人线索，检查英语故事中新角色何时接过答话。"
+    },
+    {
+      "prerequisite": "math.clock-count-five-minutes-from-twelve",
+      "unlocks": "english.pep-starting-line-g2l-use-a-match-between-routine-time-and-now-to-interpret-a-story-turn",
+      "strength": "helpful",
+      "reason": "先辨清接近的两个钟面时刻，再判断报时是否精确等于故事里约定的时刻。"
+    },
+    {
+      "prerequisite": "chinese.read-a-timetable-by-day-and-lesson",
+      "unlocks": "english.pep-starting-line-g2l-use-a-weekday-time-and-action-together-in-a-routine-grid",
+      "strength": "helpful",
+      "reason": "用课表里先定位星期再读同格内容的方法，查找英语周表所列的时刻及活动。"
     }
   ],
   "questions": []

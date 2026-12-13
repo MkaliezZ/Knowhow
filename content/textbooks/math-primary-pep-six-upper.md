@@ -1,19 +1,23 @@
 # 人教版数学六年级上册原页选练
 
-本册 49 个已登记知识点有 50 个可按原页选择的题组，定位到 38 个不同印刷页，共使用 98 道不同的基础题与迁移题。
+本册 57 个已登记知识点有 58 个可按原页选择的题组，定位到 46 个不同印刷页，共使用 114 道不同的基础题与迁移题。
 
 在学习页选择「数学 → 小学 → 6 年级 → 人教版（2022课标） → 六年级上册」，再按活动标题选择知识点。下表的印刷页比书影图序小 5。 [国家中小学智慧教育平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 50 页用两次不同方向的对折找回圆心。第 86 页只使用题给年利率与计息期限。第 97 页让学生实际数一数同分达标的人数。
+
+第 40 页把环道上一圈作为速度和路程的共同单位，第 60 页为方格估算定上下界，第 110 页用各组人数核对全体支持率。
 
 ## 确定位置
 
 | 教材原页 | 知识点 | 学生练习 |
 | --- | --- | --- |
 | [第 1 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/6.jpg) | 用自然数数对在方格图上同时标明列和行 | 对照座位的列和行写数对，交换两数后重新定位。 |
+| [第 2 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/7.jpg) | 固定数对中的一项圈定一行或一列，再求交点 | 说出只固定行号或列号时有哪些可能，再合并两条定位要求。 |
 | [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/9.jpg) | 在格图上分别用横、纵每格长度换算实际距离 | 先分横向和纵向记录方格中的移动，再按模型给定的每格长度换算。 |
 | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/10.jpg) | 从参照点量指定起始方向的偏角和距离 | 确定参照点、起始方向和偏角，配上距离给出唯一位置。 |
 | [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/14.jpg) | 在路线图的每处转折重新确定参照点及返程方向 | 每转一次弯就换一次参照点，返程按相反次序写方向与距离。 |
+| [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/19.jpg) | 按小方格的对角线长度换算斜向步数 | 先将距离换成对角格数，再按偏向同时更新横坐标和纵坐标。 |
 
 ## 分数乘法
 
@@ -34,8 +38,10 @@
 | [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/41.jpg) | 把除以非零分数变成乘它的倒数并乘回校验 | 用乘除互逆解释除以非零分数，最后乘回去验算。 |
 | [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/42.jpg) | 按除数与一的关系预判正数相除后商的大小 | 比较正数除以不同分数后的商，再解释它与原数的大小关系。 |
 | [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/42.jpg) | 用单位小段解释分数相除 | 从一段已知长度和每份分数长度，判断能分出几份，按乘法回查。 |
+| [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/43.jpg) | 把相同的分数乘除链合成一个倍率来比较结果 | 将同一串乘除化成共同倍率，检验不同起始值的倍数关系。 |
 | [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/44.jpg) | 先算单独工作的那一段，再用共同效率求剩下时间 | 先从单位总量中扣除已经完成的部分，再求两队共同作业的剩余时间。 |
 | [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/44.jpg) | 把各自同一时间内完成的份额相加 | 把整段栈道看作一个任务，用两队各自每天的进度求合作进度。 |
+| [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/45.jpg) | 已知两人的单圈时间，用每分钟圈数求环道相遇或套圈时间 | 把一圈当作单位，分别用每分钟圈数的和与差求首次相遇或首次追上时间。 |
 | [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/48.jpg) | 已知对应部分及其分数，用除法找回原整体 | 由一个齿轮的齿数及相应分数反求另一个齿轮的齿数。 |
 
 ## 生活中的负数
@@ -59,8 +65,11 @@
 | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/64.jpg) | 分别计算半圆弧和半圆片的一整圈边界 | 描出半圆窗框的边界，分清沿弧的一段和横跨两端的直径。 |
 | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/64.jpg) | 把紧绕整齐圆罐的绳长拆成直段和四段圆弧 | 在同径圆罐相切排成矩形时，分清外圈绳的平直部分与四角弯曲部分。 |
 | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/64.jpg) | 用直径与可用的最短宽度判断一个圆能否放下 | 从正方形纸片剪出尽可能大的圆，再把方法迁移到较短边受限的纸板。 |
+| [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/65.jpg) | 数整格和边界格给圆面积定上下界 | 以整格计下界，补上边界格计上界，再从两界之间取粗估。 |
 | [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/66.jpg) | 用扇形重排解释圆面积公式 | 把等分扇形交错拼排，分别认出近似长方形的长和高。 |
 | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/68.jpg) | 从外圆面积扣掉内圆面积求同心圆环面积 | 分别计算内圆和外圆的面积，将中间的空心部分扣掉。 |
+| [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/70.jpg) | 用共同直径算圆内方与圆外方的面积关系 | 找出内正方形对角线和外正方形边长的共同长度，再按三角形拼分面积。 |
+| [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/72.jpg) | 平移完全在圆片内的同大圆孔后核对剩余面积 | 检查圆孔是否完全位于外圆内，再用外圆面积扣孔面积比较。 |
 
 ## 体育中的数学
 
@@ -100,6 +109,7 @@
 | 教材原页 | 知识点 | 学生练习 |
 | --- | --- | --- |
 | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/111.jpg) | 把除以非零分数变成乘它的倒数并乘回校验 | 从学期末整理的乘除法关系回查分数除法的结果。 |
+| [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/115.jpg) | 用各组人数算方案的总支持率并核对门槛 | 将各组支持百分比还原成人数，比较方案的全体门槛和分组条件。 |
 
 ## 课堂实作
 

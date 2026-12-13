@@ -1,6 +1,6 @@
 # 人教版《生物与环境》逐页选练
 
-选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 95 个知识点都有本册基础题与迁移题，合计 103 组、205 道不同的题，分布在 71 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
+选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 102 个知识点都有本册基础题与迁移题，合计 110 组、219 道不同的题，分布在 78 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 34 页分辨动物借活动时段调温与通过排泄节水的两条途径。第 107 页把矿区幼苗成活记录与下游水质监测分别用于判断复绿和隔离效果。
 
@@ -128,6 +128,21 @@
 | [第 102 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/111.jpg) | 沿桑基鱼塘的定向关系核对一个环节中断后的直接影响 | 桑基鱼塘图把桑叶、蚕沙和塘泥依次接入不同生产环节，适合沿明确箭头辨认哪条关系立即受影响。 |
 | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/115.jpg) | 逐阶段核对湖泊治理所针对的问题与改善证据 | 筼筜湖案例先述减排而水质仍较差，再述补水、调水和景观治理等不同时段，可区分多目标和阶段证据。 |
 | [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/118.jpg) | 分别用通行和水质记录验收河流恢复的两个目标 | 莱茵河拓展应用分别指出水质恶化和洄游受阻，要求列举治理需要解决的问题。纸面任务分别为两类结果选验收指标。 |
+
+
+## 野外记录与生态解释的证据
+
+七项纸面选练从真实教材页出发，核对待鉴定样本、间作分层、治理复查、局地取食、草场恢复、蜂舞信号和减产解释。题组的比较记录为课堂模拟数据。
+
+| 教材页 | 学习活动 | 原页证据 |
+| --- | --- | --- |
+| [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/40.jpg) | 用待鉴定样本限定已观察的类群数 | 本页要求将不能判定名称的样本单列并保留特征，再据记录统计类群丰富度。题组用模拟记录练习分类未完成时的计数边界。 |
+| [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/41.jpg) | 分地上与地下测量核对间作的分层利用 | 本页从板栗与茶树的高矮、根深及受光位置解释立体农业。题组要求分开检查地上受光与地下根层的证据。 |
+| [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/52.jpg) | 分开核对治理实施面积与植被恢复面积 | 本页同时陈列治理工程的累计实施面积和退耕前后影像。题组分别核对活动登记、同范围恢复观测及参照地点。 |
+| [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/62.jpg) | 用局地取食记录区分迁移效应与总数量效应 | 本页讲述黄石案例中马鹿取食地点改变，并指出气候等其它解释。题组比较模拟区域计数、局地访问和幼树受食记录。 |
+| [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/67.jpg) | 用本期产出与下季牧草恢复判断放牧负荷 | 本页说明草场放养过少和过多都会影响能量利用或持续生产。题组借助虚构的多时段资料分别判断当期收获和牧草恢复。 |
+| [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/77.jpg) | 按已校准的蜂舞信号限定能推断的距离 | 本页用圆圈与摆尾两种舞型讨论蜜源位置线索。题组考查给了哪类参照就支持哪一层信息，并用虚构记录判断能否作数值推断。 |
+| [第 88 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/97.jpg) | 识别农作物减产论证中被替换的测量指标 | 本页的思维训练把气体对人和作物的直接影响，与透光变化可能间接影响收获并列。题组用假设资料检查两个指标能否互相替代。 |
 
 
 ## 种群调查、食物网与保护资料
