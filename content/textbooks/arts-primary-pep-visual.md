@@ -30,6 +30,28 @@
 | 我的祖国 | 山河新貌 | [第 42 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/49.jpg)　第42–43页观察建设题材作品，再用拓印和添画表现景物。两题用物体肌理和印痕控制诊断其中的拓印步骤。 |
 | 我的祖国 | 星辰大海 | [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/51.jpg)　第44–45页先按步骤折纸飞机，再制作、装饰自己的飞行器模型。题组核对中线两侧的翼缘与成对部件，诊断折纸造型。 |
 
+### 一年级上册逐页选练
+
+本节补齐 15 处同册原页题组，每组包含基础题和迁移题。共 30 题，其中 9 题为本册新增。学习页可在原有课名下选择，也可直接选细分到活动的具体印刷页。下列链接按可观察的练习内容定位。
+
+| 活动 | 教材印刷页 | 练习依据 |
+| --- | --- | --- |
+| 在字形里画出熟悉的事物 | [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/10.jpg) | 印刷第3页的学生作品把名字的笔画和日常事物合在一起，活动要求用点、线、面和色彩把名字变成图画。 |
+| 用鸡冠、长尾和条纹辨认生肖 | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/12.jpg) | 印刷第5页对照公鸡与虎的照片和画作，并要求试画自己的生肖，保留动物最容易辨认的部位。 |
+| 找出重复的龙纹并把它用到新画 | [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/16.jpg) | 印刷第9页展示陶瓷、雕塑和皮影中的龙，并提示寻找龙身一再出现的小图形。 |
+| 从龙灯照片和图注说出节庆用途 | [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/16.jpg) | 印刷第9页下方三个图文例子展示龙舟、舞龙和龙灯会，把龙造型与人们参加的节日活动相联系。 |
+| 根据水中墨迹再比较毛笔的干湿 | [第 10 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/17.jpg) | 印刷第10页展示墨在水中扩散形成的弯曲墨迹，并安排观察、用毛笔摹写和画曲线。题组把这项观察迁移到同纸试笔。 |
+| 看揉、搓、压的示意选择泥形 | [第 13 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/20.jpg) | 印刷第13页逐图展示揉团、压扁、搓条，并有泥塑月兔和赏月等例子，给不同泥形提供具体参照。 |
+| 把树叶纹理印到纸上并检查印痕 | [第 16 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/23.jpg) | 印刷第16页展示树叶沾色转印、清楚的叶脉印痕，以及重复印制和添画的用途。 |
+| 找出纸蚕需要留空的活动部分 | [第 20 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/27.jpg) | 印刷第20页展示纸蚕在手推拉时中段能隆起的放大图，活动要求找出做错的地方并解释怎样能动。 |
+| 让半颗心贴着折边，展开成为完整图形 | [第 22 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/29.jpg) | 印刷第22页图示用半个心形贴着折边剪出完整的心，并在展开后的图里标出中线与留下的正、负形。 |
+| 把小动作按先后排成手翻动画 | [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/35.jpg) | 印刷第28页用几幅兔子动作和相邻的龟兔小图表示连续变化，并安排制作手翻书、边翻边配音。 |
+| 用一根纸条或泥条卷出连续螺旋 | [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/38.jpg) | 印刷第31页并列彩泥、彩纸和废纸的蜗牛造型。泥条步骤从直条的一端卷起，再把连续卷出的壳接到身体上。 |
+| 让变形书签仍然能夹住书页 | [第 32 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/39.jpg) | 印刷第32页用心形变化做孙悟空书签，展示装饰完成后夹在书角上的样子。 |
+| 用不同轮廓的树叶拼出动物部位 | [第 27 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/34.jpg) | 印刷第27页要求用形状各异的树叶拼出乌龟和兔子，并展示长叶作兔耳、宽叶作龟背等成品。 |
+| 为奖章挑选和人物事迹相连的主图 | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/48.jpg) | 印刷第41页并置勋章图形标注、稻田里的人物作品和学生制作勋章的活动，供观察部件并为自己的奖章选图。 |
+| 以纸飞机中线为准核对左右翼 | [第 44 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9fc97a52-631f-483b-9709-348b0276bb69.t/zh-CN/1787022980681/transcode/image/51.jpg) | 印刷第44页纸飞机折叠步骤从对折留下中线开始，再沿中线折出左右对应的部件。页内成品可用来核对两翼。 |
+
 ## 一年级下册
 
 教育部2022年课标修订系列，人教社课程教材研究所编著，书名《艺术 造型·美术》。第5–6个PDF页为目录，正文PDF页比印刷页大7。末尾“温故知新”为全册小结。主编刘冬辉，本册主编钟洁。 [国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2970ce3-f7f2-46f9-8795-d76b01272157&catalogType=tchMaterial&subCatalog=dzjc) · [整册 PDF](https://media.keben.app/097c99e2afe32385e3118bfc4d9cb6014035f4b26dc7faa52bb8c0a8c658651f.pdf)

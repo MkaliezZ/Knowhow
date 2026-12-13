@@ -1,6 +1,6 @@
 # 普通高中思想政治七册学生用书原页选练
 
-七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。另外，《经济与社会》和《当代国际政治与经济》各有一项综合探究，《法律与生活》另补一项综合探究。以下 100 个入口各有一道基础题和一道迁移题。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
+七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。另外，《经济与社会》和《当代国际政治与经济》各有一项综合探究，《法律与生活》另补一项综合探究。以下 110 个入口各有一道基础题和一道迁移题。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
 
 本页按印刷页码编排。电子书文件页序比印刷页大 5，例如《法律与生活》印刷第 97 页对应文件第 102 页。课堂案例的设问和选项由本库编写。 [课标要求与题证](../standards/politics.md) · [财经、法律与哲学专题原页](politics-senior-source-readings.md)
 
@@ -9,7 +9,7 @@
 | [必修1 中国特色社会主义](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c7c07640-970b-4def-814a-0f77eba4a2d9&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 6 |
 | [必修2 经济与社会](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 11 |
 | [必修3 政治与法治](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=507cf8b4-327e-41ad-9f6d-babb59f5eef1&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 |
-| [必修4 哲学与文化](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 10 |
+| [必修4 哲学与文化](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 20 |
 | [选择性必修1 当代国际政治与经济](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9cee6cbd-4ce9-43a2-b884-895dafd832af&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 |
 | [选择性必修2 法律与生活](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc) | 10 | 20 |
 | [选择性必修3 逻辑与思维](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33a1cf09-b3e4-4874-95f4-25d38a5847c3&catalogType=tchMaterial&subCatalog=dzjc) | 13 | 25 |
@@ -76,6 +76,25 @@
 | 第七课 继承发展中华优秀传统文化 | [第 99 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=104) | 辨认传统文化中得到延续的内容与新的呈现形式 |
 | 第八课 学习借鉴外来文化的有益成果 | [第 105 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=110) | 从不同奥运会徽的文化印记迁移到跨文化解读 |
 | 第九课 发展中国特色社会主义文化 | [第 116 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=121) | 从具体作品与读者反应查证文化作品的作用 |
+
+### 第一单元读图、论证和史料出处选练
+
+高二主册入口按课次选题。两条已登记的高三支撑页入口使用同一本教材的第 13、18 页。
+
+| 原页位置 | 课次 | 学习任务 |
+| --- | --- | --- |
+| [印刷第 3 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=8) | 第一课 时代精神的精华 | 把使人惊奇的现象改写成可继续查证的问题 |
+| [印刷第 6 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=11) | 第一课 时代精神的精华 | 把行动方案与指导它的基本看法配对 |
+| [印刷第 8 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=13) | 第一课 时代精神的精华 | 分别判断所问的是世界本原还是能否认识现实 |
+| [印刷第 13 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=18) | 第一课 时代精神的精华 | 从《关于费尔巴哈的提纲》识别实践观点的变革 |
+| [印刷第 18 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=23) | 第二课 探究世界的本质 | 分辨水本原说与原子论的解释对象和证据身份 |
+| [印刷第 22 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=27) | 第二课 探究世界的本质 | 把由规律提出的预测与检验预测的观察记录分开 |
+| [印刷第 29 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=34) | 第三课 把握世界的规律 | 用中间环节的记录检验一条间接联系 |
+| [印刷第 33 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=38) | 第三课 把握世界的规律 | 区分渐变记录与按什么判据改判类别 |
+| [印刷第 39 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=44) | 第三课 把握世界的规律 | 按可比指标同时写出个案的共同点和差别 |
+| [印刷第 43 页](https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=48) | 第三课 把握世界的规律 | 针对同一问法背后的不同实际困难选择回应 |
+
+通过国家平台定位时，按文件页选到印刷页加 5 的位置。 [本册官方阅读目录](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=dzjc)
 
 ## 选择性必修1 当代国际政治与经济
 

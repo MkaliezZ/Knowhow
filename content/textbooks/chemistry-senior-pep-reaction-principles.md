@@ -1,6 +1,6 @@
 # 人教版高中化学选择性必修 1《化学反应原理》逐页选练
 
-在化学、高中、人教版（2017课标）中选择本册。全册 89 个在库点均有本册原页题组，共登记 98 条带原页和指定基础、迁移题的记录。此前的逐页核对补齐原有的 33 个本册缺项，另增 3 个细分点。“按电离数据和可反应羧基数比较有机酸”沿用原登记的高三年级，其余新增入口在高二年级。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3502fe81-b23e-4f68-aa3d-7921e7932ec9&catalogType=tchMaterial&subCatalog=dzjc)
+在化学、高中、人教版（2017课标）中选择本册。全册 99 个在库点均有本册原页题组，共登记 108 条带原页和指定基础、迁移题的记录。此前的逐页核对补齐原有的 33 个本册缺项，另增 3 个细分点。“按电离数据和可反应羧基数比较有机酸”沿用原登记的高三年级，其余新增入口在高二年级。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3502fe81-b23e-4f68-aa3d-7921e7932ec9&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 24 页脚注明确给出的是时间段内的平均速率。第 31 页的练习曲线用来对照温度与比表面积；瞬时速率题另给切线数据。第 108 页提供阴极铜离子得电子析铜的依据，电荷常数与电流效率由迁移题给出。第 68、90、98 页分别新增指示剂变色区间、指示沉淀的析出阈值、同时受比能量和比功率约束的电池质量。
 
@@ -17,6 +17,23 @@
 | [第 15 页](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=20) | 用盖斯定律组合反应式并逐项消去相同物态的粒子 | 第一章 化学反应的热效应 · 第二节 反应热的计算 · 用盖斯定律组合反应式并逐项消去相同物态的粒子 |
 | [第 17 页](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=22) | 判断给出的焓变数据能否唯一确定目标焓变 | 第一章 化学反应的热效应 · 第二节 反应热的计算 · 判断给出的焓变数据能否唯一确定目标焓变 |
 | [第 20 页](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=25) | 随热化学方程式的倍乘和反向改写焓变 | 第一章 化学反应的热效应 · 整理与提升 · 反向并倍乘热化学方程式时换算焓变 |
+
+## 化学反应的热效应图表选练
+
+选择化学、高中、高二与本册。练习使用抽象状态图和纸面数据，分别核对体系边界、焓变符号、比较口径与两路记录是否相容。
+
+| 教材栏目 | 印刷页／国家平台图号 | 选练活动 | 原页依据 |
+| --- | --- | --- | --- |
+| 第一节 反应热 | [4／9](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/9.jpg) | 从整体与局部的能量记录反推内部传递量 | 正文引入反应热之前先区分体系和环境，图1-2标出两者的范围。 |
+| 第一节 反应热 | [7／12](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/12.jpg) | 更换纵轴零点后仍按终态减初态读焓变 | 图1-4用初态、终态两条水平线及带符号的焓差对照吸热和放热。 |
+| 第一节 反应热 | [9／14](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/14.jpg) | 产品量相同而物态不同时，用状态差修正焓变 | 图1-6把同一物质的固态、液态和气态用不同焓水平标出，正文据此解释产物物态改变时反应热会变。 |
+| 第一节 反应热 | [10／15](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/15.jpg) | 换算到同一产品基准后核对两份摩尔焓变记录 | 资料卡片说明每摩尔反应采用方程写出的计量口径，方程中一个产品的计量数也可用作另一种报告基准。 |
+| 第一节 反应热 | [11／16](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/16.jpg) | 先把不同摩尔质量的能量记录换到每克再比较 | 科学阅读栏以物质储存能量为例，用按物质的量写明的焓变表示理论能量记录。 |
+| 第二节 反应热的计算 | [14／19](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/19.jpg) | 先核对完整始态与终态，再判断两条路径能否等效 | 盖斯定律先强调始态与终态条件，随后用同一起点和同一山顶的路径比喻说明这一限制。 |
+| 第二节 反应热的计算 | [15／20](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/20.jpg) | 用误差上界复核直达记录和分段记录是否相容 | 图1-7及旁文将同一初态和终态的一步路径与分段路径并列，并用已知分段焓变核对总变化。 |
+| 第二节 反应热的计算 | [18／23](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/23.jpg) | 按实际转变量核算纸面模型的热量 | 例题先把给定质量换成物质的量，再把本次全部发生转变的量与每摩尔热效应相乘。 |
+| 整理与提升 | [20／25](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/25.jpg) | 核对压力和功的种类，判断热量记录能否直接表示焓变 | 整理图区分体系内能、外界能量转化以及用焓变表征的热效应，第一节正文为这种等同列出前提。 |
+| 复习与提高 | [21／26](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/26.jpg) | 用带号净变化反推一项缺失的断键能量 | 复习第2题给出净焓变和部分键能，要求沿断键总投入减成键总释放的关系求缺失项。 |
 
 ## 第二章 化学反应速率与化学平衡
 
