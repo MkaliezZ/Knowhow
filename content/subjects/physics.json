@@ -48896,6 +48896,48 @@
       "unlocks": "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window",
       "strength": "helpful",
       "reason": "先在实际工作的时段乘率得到总量，再与共同时间窗的需求比对。"
+    },
+    {
+      "prerequisite": "physics.distinguish-fixed-and-moving-pulleys-by-which-center-travels",
+      "unlocks": "physics.compare-how-simple-machines-change-a-repeated-work-process",
+      "strength": "helpful",
+      "reason": "先从图中确认哪只轮的轴随载荷移动，再给不同搬运装置使用同一抬升任务，比较施力方向、移动距离和操作方式。"
+    },
+    {
+      "prerequisite": "physics.design-a-single-variable-evaporation-comparison-and-normalize-loss-by-time",
+      "unlocks": "physics.evaporation-cooling",
+      "strength": "helpful",
+      "reason": "先用同一时长和相近起始条件判断哪组液体蒸发得较快，再对照温度记录解释表面降温的差异。"
+    },
+    {
+      "prerequisite": "physics.calibrate-video-coordinates-and-compare-projectile-fit-residuals",
+      "unlocks": "physics.bound-a-drag-speed-fit-by-the-object-and-observed-speed-range",
+      "strength": "helpful",
+      "reason": "先检查运动散点的标定单位和拟合偏差，再在阻力图上标出物体和实际观测速率范围，说明近似关系适用到哪里。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "physics.state-the-reference-denominator-when-reporting-relative-measurement-error",
+      "strength": "helpful",
+      "reason": "先从多次测量分清读数差、分辨率和可纠正的偏差，再按题定参考值作分母写相对误差，并注明采用的约定。"
+    },
+    {
+      "prerequisite": "physics.distinguish-a-compass-reading-of-earths-field-from-a-local-disturbance",
+      "unlocks": "physics.relate-compass-navigation-to-local-magnetic-field-and-compare-historical-evidence-levels",
+      "strength": "helpful",
+      "reason": "先比较同一地点有无局部磁源时的指南针指向，再结合史料说明哪项观察可用来判断导航条件。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions",
+      "strength": "helpful",
+      "reason": "先识别测量记录里的固定偏移，再按测量对象选量程和分辨率合适的量具，用题给的有向零读数修正结果。"
+    },
+    {
+      "prerequisite": "physics.relate-molar-mass-and-avogadro-counts-in-a-sample-with-explicit-units",
+      "unlocks": "physics.compare-two-ideal-gas-states-with-the-same-amount-and-check-leaks-or-model-limits",
+      "strength": "helpful",
+      "reason": "先按样品质量和摩尔质量核对物质的量，再检查两个气体状态的量是否保持一致，选择可用固定气量关系的记录。"
     }
   ],
   "questions": [

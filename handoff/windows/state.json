@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_english_physics_chemistry_biology_and_history_source_practice",
+  "latest_verified_batch": "extend_legacy_science_practice_and_within_subject_graphs",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -81311,6 +81311,626 @@
         "file": "src/catalog.rs",
         "production_code_preserved": true
       }
+    }
+  },
+  "extend_legacy_science_practice_and_within_subject_graphs": {
+    "baseline_commit": "aa139a34a77a2003e06ea21eabf54394ac18069c",
+    "previous": {
+      "topics": 24771,
+      "diagnostic_questions": 134002,
+      "links": 35491,
+      "cross_subject_links": 5810
+    },
+    "current": {
+      "topics": 24771,
+      "diagnostic_questions": 134006,
+      "links": 35585,
+      "cross_subject_links": 5817
+    },
+    "activities": 8,
+    "scope": "科学按同版原页补习题，八科补学科内先修关系。",
+    "priority_nine": {
+      "topics": 8735,
+      "paired": 8735,
+      "diagnostic_questions": 99771
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1520,
+      "diagnostic_questions": 7167
+    },
+    "strict_book_gaps_closed": 8,
+    "strict_book_gaps_before": 1643,
+    "strict_book_gaps_after": 1635,
+    "closures_by_subject": {
+      "科学": 8
+    },
+    "volume_coverage": {
+      "priority_nine": 153,
+      "other_eight": 1482
+    },
+    "sources": {
+      "science": {
+        "proof": {
+          "freeze": "e11ed0a55cb2369d311f1ff5aab7ffa23ad901d41eb45e1e17f4534b282cbae8",
+          "append": "39aa0de12ce41dc031ed4ead7823182793da4b3dddc7d513a93e7cb2d37f4ea9",
+          "verified": "e7d72a52202b1d0b10db25d41083d6576a9e8e6da37444a42c9f891ca3676b4e",
+          "activities": 8,
+          "new_questions": 4,
+          "reused_questions": 12,
+          "closed_existing_book_gaps": 8
+        },
+        "printed_originals": [
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=11",
+            "printed_page": 8,
+            "file_page": 11,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=19",
+            "printed_page": 16,
+            "file_page": 19,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=22",
+            "printed_page": 19,
+            "file_page": 22,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=26",
+            "printed_page": 23,
+            "file_page": 26,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=26",
+            "printed_page": 23,
+            "file_page": 26,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=31",
+            "printed_page": 28,
+            "file_page": 31,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=31",
+            "printed_page": 28,
+            "file_page": 31,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=40",
+            "printed_page": 37,
+            "file_page": 40,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "科学",
+            "edition": "人教/鄂教版（2017课标）",
+            "volume": "六年级上册",
+            "registered_topics": 21,
+            "observation_only": 0,
+            "with_page_reference": 21,
+            "with_page_anchored_practice": 8,
+            "missing_practice_topic_ids": [
+              "science.connected-water-cycle-route",
+              "science.dew-frost-observation-phase-evidence",
+              "science.ecosystem-model-inputs-borders",
+              "science.evaporation-wet-dry-thermometer-comparison",
+              "science.feedback-check-target-level-loop",
+              "science.fruit-browning-vs-lighting-evidence",
+              "science.leak-rate-water-conservation-model",
+              "science.photosynthetic-leaf-gas-from-evidence",
+              "science.rechargeable-renewable-process",
+              "science.rust-marks-vs-surface-debris",
+              "science.school-waste-sampling-category",
+              "science.small-current-wind-tool-fan-vs-fluid",
+              "science.volume-saltwater-freshwater-subsets"
+            ]
+          }
+        ],
+        "new_links": 13,
+        "cross_subject_links": 7
+      },
+      "english": {
+        "proof": {
+          "freeze": "c2d6db53e23c204644d84725d2e0ed39fe742af8eba5a7854da6632badf9c71d",
+          "append": "e32e1b1d7014435bf7f2ff19537f981b52daa177fed2ed4de6fc6c6a203ff9ce",
+          "verified": "0275b67e0bf8b7a19232a0b05b88e74d2fc06b43531321dcfe2e1b2b3ce0959b",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 26,
+        "cross_subject_links": 0
+      },
+      "math": {
+        "proof": {
+          "freeze": "bc43b6c6d149a256be3e3127c8e4cc4b7e7685f206ba8380845d434db653a45b",
+          "append": "d5fe49e0fcf34028f665be8c03a44c08efa346ad4a361bfe9581965ca2411936",
+          "verified": "77355b8f0826bb67651806624d988e538a2000efd28dd7a675a8d38aa5e9e14e",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 5,
+        "cross_subject_links": 0
+      },
+      "physics": {
+        "proof": {
+          "freeze": "b5a0f54f6f63c96a1220200a848a15d55c98c40d0f161d6220ea24af72bb5574",
+          "append": "a120e820fab85b4588eb009e00221041138eb357c4b1a75b162edc96696ef89e",
+          "verified": "7e6459946698654e351197d97f0f81db18dc7954a52db1abe1a78133530ef5ec",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 7,
+        "cross_subject_links": 0
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "cd2422059ae2313e22d6e8a98d001844fd853434623cb2782d658458a0e40e2c",
+          "append": "70c0aece0fc40fb3ecd088ce5b97de46624a1d4cd1b938052e158ea448908bc6",
+          "verified": "6b9d85da45cb1c3a0a83601801e8ab93c4c430af214f72597e7f98f9ae9f4d1c",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 9,
+        "cross_subject_links": 0
+      },
+      "biology": {
+        "proof": {
+          "freeze": "96bade8553bd2fe711ad032806989ef424d62773df9825822e6143edabe36c37",
+          "append": "268179c48c161deef8f1d091dbcf06b3fc6953e79dedf44990599146320b5f36",
+          "verified": "c82ef1729d1ecc725197b6071175a6904c120b00878091dcff0477023120deea",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 5,
+        "cross_subject_links": 0
+      },
+      "history": {
+        "proof": {
+          "freeze": "35f534f69d4e4e622b5b8a055fb73ab144eff8ec1cdd9d6a9939191b7ac6cd7e",
+          "append": "54d5da343e978a726eb9686e4d5710b70ecdcf4df240d8a6bbdd906a6e5ee6d2",
+          "verified": "c51df024f6a326ba3acf170c8d35b060163f9412aefd61e7d9fb949053f02c5f",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 5,
+        "cross_subject_links": 0
+      },
+      "geography": {
+        "proof": {
+          "freeze": "4c4b16fee998c54510aea2893fdfbcde9bf3932a841d5eb5675b7febd75825d3",
+          "append": "3f41d0b63726a1ba5e63fc71ac3c5d70ca9d80c84b081f0f1d0c5eaf286b3e35",
+          "verified": "4d5af55e7b8d6a4b3e4e31f60761d7873e67825d992dd895472f8917175c9797",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 6,
+        "cross_subject_links": 0
+      },
+      "civics": {
+        "proof": {
+          "freeze": "36966c6b4c93379c653c98842422290f27bef98ae6e3052d41f8ab0c92467c3f",
+          "append": "545a9fec3a1610815725d5b9826d317ec2e87e7c7284757458ead1d749a32ac7",
+          "verified": "0859634f8409907ad7b73cf6c341c6c7ef1439e8ecaae39e5f1670bd05129776",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 18,
+        "cross_subject_links": 0
+      }
+    },
+    "new_topics": 0,
+    "new_questions": 4,
+    "new_links": 94,
+    "cross_subject_links": 7,
+    "reused_questions": 12,
+    "question_types": {
+      "choice": 16
+    },
+    "retained_source_scope": "旧课标六上根据完整固定存档和独立课程目录核对，学科内关系按两端已有课程位置、目标和先后核对。",
+    "verification": {
+      "release_sha256": "764e89032c7d1d53c9ed23ca412503392f2d288ae15ba14a2560c46495a94b5f",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 152,
+        "interrupted": 8,
+        "edges": 13,
+        "activities": 8,
+        "correct_grades": 32,
+        "incorrect_grades_with_feedback": 16,
+        "completed_corrected_retries": 8,
+        "resumed_after_restart": 8,
+        "browser_graded": 16,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 8,
+        "browser_history_resumed": 8,
+        "separate_platform_and_direct_url": 8,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 9,
+        "grades": 18,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "851cdcefba006f7a5af04ecaf858b34d6ab71b3adc59a92d3555545c410a192a"
+      },
+      "sqlite_completed": 36,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r149-qa-run-20261212-160533-704846\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 94,
+      "cross_subject_browser_checks": 7,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 8,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    },
+    "within_subject_graph": {
+      "status": "passed",
+      "baseline": "aa139a34a77a2003e06ea21eabf54394ac18069c",
+      "existing_topics_questions_sources_preserved": true,
+      "prior_edges_preserved": true,
+      "prerequisite_order_valid": true,
+      "graph_connected": true,
+      "cross_subject_count_unchanged": true,
+      "added_links": 81,
+      "topics_gaining_same_subject_path": 83,
+      "subjects": {
+        "english": {
+          "subject": "英语",
+          "new_same_subject_links": 26,
+          "newly_linked": [
+            "english.animal-interaction-map-each-direction-of-evidence",
+            "english.apply-clockwise-cardinal-order-with-a-labelled-start",
+            "english.body-feature-and-function-from-an-english-clue",
+            "english.classify-entertainment-by-performance-evidence",
+            "english.compare-a-health-practice-by-description-and-speaker",
+            "english.compare-historical-route-network-and-planned-trip",
+            "english.compare-proportion-and-order-in-a-deep-time-model",
+            "english.describe-a-food-variation-with-origin-and-observation",
+            "english.explain-a-neighbourhood-compromise-with-two-actions-and-a-result",
+            "english.explain-a-river-city-relationship-from-english-evidence",
+            "english.family-name-and-given-name-check-fields-and-order",
+            "english.hear-a-sports-goal-and-a-supportive-reply",
+            "english.hear-and-match-calendar-question-to-day-date-or-preference",
+            "english.keep-book-title-author-character-and-reader-view-distinct",
+            "english.match-an-animal-threat-to-a-supported-conservation-action",
+            "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue",
+            "english.museum-guide-compare-theme-place-and-a-supported-stop",
+            "english.organize-a-safety-leaflet-by-condition-and-audience",
+            "english.read-food-memories-with-a-specific-sensory-clue",
+            "english.read-world-surface-share-and-keep-the-denominator",
+            "english.recommend-class-monitor-with-a-duty-and-checkable-action",
+            "english.respond-to-a-friendship-post-with-a-feasible-optional-step",
+            "english.track-neighbourhood-change-between-report-and-plan",
+            "english.use-club-survey-score-with-ties-and-choice",
+            "english.use-friendship-actions-as-evidence-without-assuming-shared-interests",
+            "english.write-a-nature-protection-note-from-observed-evidence"
+          ],
+          "pending_within_subject": [
+            "english.adulthood-rule-and-readiness",
+            "english.align-spoken-english-directions-with-a-map-and-access-conditions",
+            "english.appearance-claim-and-self-report",
+            "english.ask-how-long-how-soon-or-how-often-for-the-needed-answer",
+            "english.astronomy-observation-and-inference-in-english",
+            "english.attribute-an-art-opinion-and-its-evidence-in-english",
+            "english.bookshop-change-causal-evidence",
+            "english.build-a-sourced-health-poster-around-a-specific-action",
+            "english.build-an-english-festival-encyclopaedia-entry-from-sourced-fields",
+            "english.cite-visible-and-attributed-evidence-in-an-english-artwork-guide",
+            "english.compare-an-english-condition-with-a-stated-reason",
+            "english.compare-art-form-and-production-claims-from-english-descriptions",
+            "english.compare-building-proposals-by-use-and-site-constraints",
+            "english.compare-country-geographies-at-the-same-scale-in-english",
+            "english.compare-money-forms-by-exchange-and-storage-constraint",
+            "english.compare-natural-mystery-claims-by-source-and-test",
+            "english.compare-portions-and-explain-a-choice-from-an-english-food-label",
+            "english.compare-training-progress-with-a-consistent-measure",
+            "english.cross-community-cooperation-role-attribution",
+            "english.cultural-symbol-and-caption-evidence",
+            "english.degree-too-enough-threshold",
+            "english.design-a-neutral-english-questionnaire-with-a-clear-time-window",
+            "english.distinguish-a-force-and-gravity-in-an-english-observation",
+            "english.distinguish-an-english-tradition-account-from-dated-evidence",
+            "english.ecosystem-recovery-compare-baseline-and-outcomes",
+            "english.exhibition-notice-keep-event-access-and-object-claims-separate",
+            "english.explain-a-seasonal-practice-from-local-observations",
+            "english.explain-national-security-in-english-public-service-scenarios",
+            "english.explain-terrace-water-and-slope-constraints-in-english",
+            "english.explain-water-control-through-a-process-chain",
+            "english.explain-what-an-interactive-history-display-models-and-documents",
+            "english.explain-when-a-source-was-written-before-interpreting-its-call",
+            "english.farm-report-normalize-area-and-read-environmental-conditions",
+            "english.fiction-foreshadowing-and-setting-constraints",
+            "english.field-journal",
+            "english.hear-a-nature-guide-separate-measurement-from-opinion",
+            "english.hear-a-volunteer-appeal-and-check-the-requested-role",
+            "english.historical-memory-and-source-voice",
+            "english.identify-a-change-to-english-practice-and-check-it-in-a-matched-task",
+            "english.identify-which-detail-an-english-adverbial-adds-and-where-it-applies",
+            "english.infer-next-programme-topic-from-an-english-rhetorical-introduction",
+            "english.interpret-local-sorting-instructions-and-reduction",
+            "english.interpret-online-safety-notice-by-sender-and-sharing-scope",
+            "english.interpret-the-scope-and-review-process-of-an-english-public-rule",
+            "english.irony-expectation-and-narrator",
+            "english.label-celestial-objects-by-english-name-and-class",
+            "english.match-an-english-chart-type-to-its-communicative-purpose",
+            "english.match-an-english-online-rule-to-the-information-at-risk",
+            "english.natural-evidence",
+            "english.nature-inspired-design-feature-function-evidence",
+            "english.qualify-an-english-environmental-claim-with-matched-boundaries",
+            "english.quantity-subject-agreement-and-head",
+            "english.rail-english-compare-door-to-door-journey-time",
+            "english.read-a-chinese-script-exhibit-separate-sign-style-and-attribution",
+            "english.read-an-archaeology-speech-separate-findings-from-explanations",
+            "english.read-an-english-clock-time-and-keep-the-part-of-day",
+            "english.read-an-english-fraction-and-mixed-number",
+            "english.read-an-english-percentage-with-its-reference-group",
+            "english.read-an-english-savings-record-separate-deposit-interest-and-balance",
+            "english.read-celsius-and-minus-sign-in-an-english-weather-record",
+            "english.read-english-compound-names-alongside-chemical-formulas",
+            "english.read-english-sayings-by-advice-context-and-limit",
+            "english.read-shopping-offers-with-eligibility-and-final-payment",
+            "english.report-a-site-measurement-and-relative-width-in-english",
+            "english.resolve-a-nature-common-name-with-species-region-and-date",
+            "english.respond-to-an-english-request-with-a-clear-refusal-and-possible-alternative",
+            "english.self-management-comparable-log",
+            "english.separate-an-english-forecast-from-its-assumptions-and-test",
+            "english.separate-invention-and-discovery-in-an-english-timeline",
+            "english.separate-recognition-and-later-milestones-in-diplomatic-timelines",
+            "english.separate-text-statement-supported-inference-and-reader-experience",
+            "english.setback-evidence",
+            "english.short-verse-form-check-line-pattern-voice-and-image",
+            "english.sport-scene",
+            "english.survival-design-claim-and-constrained-evidence",
+            "english.test-demand-and-viability-in-an-english-student-venture-pitch",
+            "english.tourism-compromise",
+            "english.trace-a-digital-product-complaint-to-a-checkable-next-step",
+            "english.trace-what-a-young-craftsperson-changed-and-what-was-kept",
+            "english.translation-choice-and-reception-source-boundary",
+            "english.weigh-a-materials-useful-service-and-environmental-cost",
+            "english.wellness-entry-compare-habit-evidence-and-a-reviewable-change",
+            "english.write-a-specific-english-thank-you-for-a-received-action"
+          ],
+          "by_grade": {
+            "7": 26
+          },
+          "freeze_sha256": "c2d6db53e23c204644d84725d2e0ed39fe742af8eba5a7854da6632badf9c71d"
+        },
+        "math": {
+          "subject": "数学",
+          "new_same_subject_links": 5,
+          "newly_linked": [
+            "math.identify-exclusive-partners-from-complementary-attendance-records",
+            "math.infer-a-solstice-from-comparable-noon-shadow-records",
+            "math.preserve-a-three-strut-frame-under-pinned-corners",
+            "math.track-opposite-segment-directions-in-a-four-side-rectangular-rebound",
+            "math.translate-between-single-foot-advances-and-paired-steps-in-a-labeled-diagram"
+          ],
+          "pending_within_subject": [],
+          "by_grade": {
+            "6": 1,
+            "3": 1,
+            "4": 1,
+            "8": 1,
+            "2": 1
+          },
+          "freeze_sha256": "bc43b6c6d149a256be3e3127c8e4cc4b7e7685f206ba8380845d434db653a45b"
+        },
+        "physics": {
+          "subject": "物理",
+          "new_same_subject_links": 7,
+          "newly_linked": [
+            "physics.bound-a-drag-speed-fit-by-the-object-and-observed-speed-range",
+            "physics.compare-how-simple-machines-change-a-repeated-work-process",
+            "physics.evaporation-cooling",
+            "physics.relate-compass-navigation-to-local-magnetic-field-and-compare-historical-evidence-levels",
+            "physics.relate-molar-mass-and-avogadro-counts-in-a-sample-with-explicit-units",
+            "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions",
+            "physics.state-the-reference-denominator-when-reporting-relative-measurement-error"
+          ],
+          "pending_within_subject": [],
+          "by_grade": {
+            "10": 2,
+            "8": 2,
+            "11": 2,
+            "12": 1
+          },
+          "freeze_sha256": "b5a0f54f6f63c96a1220200a848a15d55c98c40d0f161d6220ea24af72bb5574"
+        },
+        "chemistry": {
+          "subject": "化学",
+          "new_same_subject_links": 9,
+          "newly_linked": [
+            "chemistry.combine-garment-fabric-content-only-with-mass-weights",
+            "chemistry.compare-emission-indicators-at-a-common-distance",
+            "chemistry.compare-freshwater-availability-and-use-with-a-shared-place-and-time-window",
+            "chemistry.compare-mineral-resource-options-with-stock-flow-and-recovery-records",
+            "chemistry.compare-photovoltaic-installations-by-matched-output-period-and-area",
+            "chemistry.explain-nanomaterial-surface-to-volume-effects-with-fixed-total-material-and-aggregation-limitations",
+            "chemistry.identify-fossil-fuel-origin-and-renewability-with-the-replenishment-timescale",
+            "chemistry.recognize-liquid-crystal-orientational-order-without-assuming-fixed-crystal-positions",
+            "chemistry.use-a-chemistry-term-index-to-verify-a-reference-in-context",
+            "chemistry.use-chinese-element-name-radicals-as-limited-category-clues",
+            "chemistry.use-paired-diffusion-observations-to-infer-motion-without-confounding-flow"
+          ],
+          "pending_within_subject": [],
+          "by_grade": {
+            "9": 8,
+            "12": 2,
+            "11": 1
+          },
+          "freeze_sha256": "cd2422059ae2313e22d6e8a98d001844fd853434623cb2782d658458a0e40e2c"
+        },
+        "biology": {
+          "subject": "生物",
+          "new_same_subject_links": 5,
+          "newly_linked": [
+            "biology.acid-deposition-seedling-model-reading",
+            "biology.ecology-greenhouse-warming-versus-ozone-ultraviolet-mechanisms",
+            "biology.ecology-mark-resight-bias-direction-and-closed-assumption",
+            "biology.fish-body-fin-and-trunk-function",
+            "biology.relate-waters-specific-heat-to-buffered-temperature-change"
+          ],
+          "pending_within_subject": [],
+          "by_grade": {
+            "8": 1,
+            "11": 2,
+            "7": 1,
+            "10": 1
+          },
+          "freeze_sha256": "96bade8553bd2fe711ad032806989ef424d62773df9825822e6143edabe36c37"
+        },
+        "history": {
+          "subject": "历史",
+          "new_same_subject_links": 5,
+          "newly_linked": [
+            "history.identify-the-referent-of-a-translated-historical-name-before-merging-records",
+            "history.preserve-library-count-dates-units-and-approximation",
+            "history.read-a-local-thickness-measurement-in-a-pottery-description",
+            "history.separate-money-use-evidence-from-market-size-estimates",
+            "history.zu-chongzhi-pi-bounds"
+          ],
+          "pending_within_subject": [],
+          "by_grade": {
+            "9": 1,
+            "11": 1,
+            "7": 3
+          },
+          "freeze_sha256": "35f534f69d4e4e622b5b8a055fb73ab144eff8ec1cdd9d6a9939191b7ac6cd7e"
+        },
+        "geography": {
+          "subject": "地理",
+          "new_same_subject_links": 6,
+          "newly_linked": [
+            "geography.explain-seasonal-storage-and-release-in-the-liangzhu-water-system",
+            "geography.identify-usable-land-as-the-whole-in-a-land-use-composition",
+            "geography.irrigation-efficiency-range-and-equal-effective-water",
+            "geography.recover-total-energy-from-constant-price-gdp-intensity",
+            "geography.sum-only-opened-rail-segments-by-service-and-cutoff",
+            "geography.trace-water-and-grazing-links-in-plateau-photovoltaic-pasture"
+          ],
+          "pending_within_subject": [],
+          "by_grade": {
+            "8": 6
+          },
+          "freeze_sha256": "4c4b16fee998c54510aea2893fdfbcde9bf3932a841d5eb5675b7febd75825d3"
+        },
+        "civics": {
+          "subject": "道德与法治",
+          "new_same_subject_links": 18,
+          "newly_linked": [
+            "civics.ask-a-clear-question-with-relevant-facts-in-a-consultation",
+            "civics.compare-reform-evidence-with-modernization-goals",
+            "civics.distinguish-a-republican-institution-from-a-change-in-custom",
+            "civics.distinguish-rural-contracting-from-special-economic-zones",
+            "civics.distinguish-writing-medium-and-reproduction",
+            "civics.document-whom-a-public-service-helped",
+            "civics.improve-a-labor-skill-through-practice-and-checks",
+            "civics.label-the-place-and-event-in-a-cultural-exchange-photo",
+            "civics.match-contract-fields-to-specified-promises-and-delivery",
+            "civics.match-peoples-army-names-to-periods",
+            "civics.read-artifacts-with-time-and-place",
+            "civics.read-public-statistical-bars-with-their-axis-origin-and-unit",
+            "civics.read-what-an-industrial-first-actually-achieved",
+            "civics.responsible-digital-citation",
+            "civics.revise-an-idea-using-observations",
+            "civics.separate-guiding-institution-and-specific-plan",
+            "civics.separate-the-date-of-a-constitution-from-the-date-a-commemoration-was-established",
+            "civics.turn-a-campus-observation-into-a-feasible-improvement"
+          ],
+          "pending_within_subject": [],
+          "by_grade": {
+            "6": 5,
+            "5": 9,
+            "3": 3,
+            "7": 1
+          },
+          "freeze_sha256": "36966c6b4c93379c653c98842422290f27bef98ae6e3052d41f8ab0c92467c3f"
+        }
+      },
+      "already_registered": [],
+      "formally_frozen": true,
+      "checked_utc": "2026-12-12T23:59:57.798213+00:00"
     }
   },
   "next_focus": {

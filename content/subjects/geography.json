@@ -47825,6 +47825,42 @@
       "unlocks": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
       "strength": "helpful",
       "reason": "用相同横坐标比较两种纵轴数值，将数学余差读法迁移到同一时刻的溶解氧模型核验。"
+    },
+    {
+      "prerequisite": "geography.china-water-resources-total-seasonal-and-per-person-balance",
+      "unlocks": "geography.explain-seasonal-storage-and-release-in-the-liangzhu-water-system",
+      "strength": "helpful",
+      "reason": "先在水资源图里区分丰水与枯水时段，再沿良渚地图追踪山前来水、低地蓄水和枯季放水的作用。"
+    },
+    {
+      "prerequisite": "geography.global-land-water-area-from-equal-area-samples",
+      "unlocks": "geography.identify-usable-land-as-the-whole-in-a-land-use-composition",
+      "strength": "helpful",
+      "reason": "先确认海陆面积统计的整体和面积单位，再从土地利用构成图的标题找出各扇区共同采用的可利用土地总量。"
+    },
+    {
+      "prerequisite": "geography.test-whether-lower-irrigation-per-hectare-reduces-total-groundwater-withdrawal",
+      "unlocks": "geography.irrigation-efficiency-range-and-equal-effective-water",
+      "strength": "helpful",
+      "reason": "先在纸面记录里分清每公顷取水和全部取水，再用灌溉效率范围核对相同取水量与相同有效水量两种比较。"
+    },
+    {
+      "prerequisite": "geography.population-density-denominator",
+      "unlocks": "geography.recover-total-energy-from-constant-price-gdp-intensity",
+      "strength": "helpful",
+      "reason": "先用人口、面积和每单位面积人数核对单位量与总量，再把能耗强度和同口径可比价产出相乘，核对量纲及统计范围。"
+    },
+    {
+      "prerequisite": "geography.china-transport-network-passenger-freight-cost-and-connection",
+      "unlocks": "geography.sum-only-opened-rail-segments-by-service-and-cutoff",
+      "strength": "helpful",
+      "reason": "先在铁路图上根据图例认出线路类别，再按通车年份从一张历程图选出截至某年已开通的路段，分类累计里程。"
+    },
+    {
+      "prerequisite": "geography.northwest-oasis-pastoral-water-and-land-use",
+      "unlocks": "geography.trace-water-and-grazing-links-in-plateau-photovoltaic-pasture",
+      "strength": "helpful",
+      "reason": "先用水分和用地记录理解牧草利用的条件，再用题设的电站资料核对地表水分、牧草维护与放牧方式之间的联系。"
     }
   ],
   "questions": [

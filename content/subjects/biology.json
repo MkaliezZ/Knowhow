@@ -39913,6 +39913,36 @@
       "unlocks": "biology.ecology-trophic-position-omnivory-and-source-weight",
       "strength": "helpful",
       "reason": "逐步核对当前节点可以走向哪一个后续节点，区分两条终点相同但步数不同的路径。"
+    },
+    {
+      "prerequisite": "biology.fish-body-fin-and-trunk-function",
+      "unlocks": "biology.adaptation-feature-evidence-by-habitat",
+      "strength": "helpful",
+      "reason": "先从鱼体的运动记录区分推进、平衡和转向的结构证据，再把这些观察同具体水域条件对应，解释结构怎样帮助鱼在该环境活动。"
+    },
+    {
+      "prerequisite": "biology.germination-oxygen-water-temperature",
+      "unlocks": "biology.acid-deposition-seedling-model-reading",
+      "strength": "helpful",
+      "reason": "先在种子环境资料中配对保持相同的条件和被比较的条件，再读已有的酸度及幼苗观察记录，限制结论适用的范围。"
+    },
+    {
+      "prerequisite": "biology.cell-free-and-bound-water-functional-comparison",
+      "unlocks": "biology.relate-waters-specific-heat-to-buffered-temperature-change",
+      "strength": "helpful",
+      "reason": "先区分记录中能参与交换的水和与其他成分结合的水，再在同质量、同热交换的模型里比较含水样品的温度变化。"
+    },
+    {
+      "prerequisite": "biology.ecology-carbon-cycle-reservoirs-flux-and-boundaries",
+      "unlocks": "biology.ecology-greenhouse-warming-versus-ozone-ultraviolet-mechanisms",
+      "strength": "helpful",
+      "reason": "先从碳循环图区分向大气输入的碳和被储存的碳，再将与大气成分有关的资料分别放入红外传热图和紫外屏蔽图检验。"
+    },
+    {
+      "prerequisite": "biology.ecology-count-observation-effort-and-detection-probability",
+      "unlocks": "biology.ecology-mark-resight-bias-direction-and-closed-assumption",
+      "strength": "helpful",
+      "reason": "先核对两次调查的观测努力和检出机会，再用纸面标记重见记录推断观察机会或标记保留变化会怎样影响估计。"
     }
   ],
   "questions": [

@@ -33700,6 +33700,60 @@
       "unlocks": "chemistry.link-polymer-structure-and-origin-to-relevant-material-tests",
       "strength": "helpful",
       "reason": "从密度筛选只能得到有条件的材料证据，同样要区分表中类别线索与样品已测性质。"
+    },
+    {
+      "prerequisite": "chemistry.compute-an-element-mass-fraction-from-formula-mass-and-check-label-denominators",
+      "unlocks": "chemistry.combine-garment-fabric-content-only-with-mass-weights",
+      "strength": "helpful",
+      "reason": "先确认质量分数中的分母是哪份材料的总质量，再分别求面料与里料中的纤维质量，最后合并同一件衣服的总量。"
+    },
+    {
+      "prerequisite": "chemistry.compare-freshwater-availability-and-use-with-a-shared-place-and-time-window",
+      "unlocks": "chemistry.compare-desalination-and-seawater-mineral-recovery-using-stream-specific-mass-balances",
+      "strength": "helpful",
+      "reason": "先区分淡水资源总量、可用量和统计时窗，再从给定流程图分清供水一侧和含矿物流一侧各自报告的量。"
+    },
+    {
+      "prerequisite": "chemistry.evaluate-metal-recovery-with-stream-purity-yield-and-contamination",
+      "unlocks": "chemistry.compare-mineral-resource-options-with-stock-flow-and-recovery-records",
+      "strength": "helpful",
+      "reason": "先根据成品纯度和回收记录确认回到使用环节的金属质量，再把这项期间回收量与同期产量及资源存量分别对照。"
+    },
+    {
+      "prerequisite": "chemistry.identify-fossil-fuel-origin-and-renewability-with-the-replenishment-timescale",
+      "unlocks": "chemistry.compare-photovoltaic-installations-by-matched-output-period-and-area",
+      "strength": "helpful",
+      "reason": "先用补给时标判断能源资源的来源和属性，再把资源描述与光伏装置的实测输出分开，按同一面积和时间比较输出。"
+    },
+    {
+      "prerequisite": "chemistry.use-chinese-element-name-radicals-as-limited-category-clues",
+      "unlocks": "chemistry.use-a-chemistry-term-index-to-verify-a-reference-in-context",
+      "strength": "helpful",
+      "reason": "先把元素名的偏旁当作检索和分类线索，再通过名词索引返回正文，查表核对类别和例外。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-visible-spread-and-quantitative-concentration-in-a-diffusion-image-series",
+      "unlocks": "chemistry.use-paired-diffusion-observations-to-infer-motion-without-confounding-flow",
+      "strength": "helpful",
+      "reason": "先从连续图片记录颜色扩展的时间和范围，再核对静置与流动条件，判断哪组记录能用于解释粒子的无规则运动。"
+    },
+    {
+      "prerequisite": "chemistry.differentiate-crystalline-and-amorphous-solids-with-long-range-order-and-diffraction-evidence",
+      "unlocks": "chemistry.recognize-liquid-crystal-orientational-order-without-assuming-fixed-crystal-positions",
+      "strength": "helpful",
+      "reason": "先辨认晶体结构图里位置的规则重复，再比对液晶图中分子朝向的规律和材料仍可流动的证据。"
+    },
+    {
+      "prerequisite": "chemistry.compare-fuels-by-useful-energy-not-equal-fuel-mass-alone",
+      "unlocks": "chemistry.compare-emission-indicators-at-a-common-distance",
+      "strength": "helpful",
+      "reason": "先用相同有用热量对齐燃料比较的分母，再把车辆数据对齐到同一里程，分别核对每种排放指标。"
+    },
+    {
+      "prerequisite": "chemistry.separate-concentration-temperature-and-surface-area-effects-in-rate-data",
+      "unlocks": "chemistry.explain-nanomaterial-surface-to-volume-effects-with-fixed-total-material-and-aggregation-limitations",
+      "strength": "helpful",
+      "reason": "先比较只改变接触面积的数据，再用固定总体积的等形颗粒图解释面积随粒径的变化，并核对团聚时实际可接触的表面。"
     }
   ],
   "questions": [

@@ -158433,6 +158433,36 @@
       "unlocks": "math.compute-an-average-daily-shift-in-a-clock-time-without-inferring-every-day",
       "strength": "helpful",
       "reason": "同一地点和时钟标准的观察记录可作为计算日均日出变动的依据，不同时段的观测不能直接混算。"
+    },
+    {
+      "prerequisite": "math.equal-groups-multiplication",
+      "unlocks": "math.translate-between-single-foot-advances-and-paired-steps-in-a-labeled-diagram",
+      "strength": "helpful",
+      "reason": "先把每组的个数和共有几组分清，再按图中每一步含两跬的约定，对同一段路用两种单位计数。"
+    },
+    {
+      "prerequisite": "math.infer-a-solstice-from-comparable-noon-shadow-records",
+      "unlocks": "math.draw-line-chart-by-time-and-point-value",
+      "strength": "helpful",
+      "reason": "先按同地、同杆和同一观测时刻筛出可比的影长记录，再把日期和影长分别放到坐标轴上描出测量点。"
+    },
+    {
+      "prerequisite": "math.triangle-classify-by-side-equalities",
+      "unlocks": "math.preserve-a-three-strut-frame-under-pinned-corners",
+      "strength": "helpful",
+      "reason": "先分别量出三角形的边长并辨认哪几条边一样长，再让铰接框每条杆的长度保持固定，观察三边框和四边框能否改变形状。"
+    },
+    {
+      "prerequisite": "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total",
+      "unlocks": "math.identify-exclusive-partners-from-complementary-attendance-records",
+      "strength": "helpful",
+      "reason": "先用行列把同一批记录对应到正确的人和场次，再逐场比较两人的出席情况，按每组恰好到一人的条件排除配对。"
+    },
+    {
+      "prerequisite": "math.derive-equal-boundary-angles-from-straightened-reflection-route",
+      "unlocks": "math.track-opposite-segment-directions-in-a-four-side-rectangular-rebound",
+      "strength": "helpful",
+      "reason": "先在一面边界把折线路径展开，读清同一个反弹点的等角关系，再沿矩形各边追踪角度，检验相对两段路径是否平行。"
     }
   ],
   "questions": [

@@ -96,6 +96,8 @@
 
 九门优先学科已登记的 8,735 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 153 个缺口。其余八门普通学科有 948 个在库点待配，其中艺术有 341 个，科学有 148 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
+科学增加 8 个选练入口。小学科学按人教／鄂教版六年级上册的已核页练习观察、读图和证据判读。新增 4 道诊断题和 94 条图谱关系，其中 7 条跨学科。复用 12 道已有题。补齐已登记的 8 处册次题组缺口。 英语、数学、物理、化学、生物、历史、地理和道德与法治补入 81 条学科内先修关系，83 个已有知识点由此接入学科内学习路径。 [科学六年级上册原页](../../content/textbooks/science-pep-hubei-grade6-upper-legacy.md)
+
 英语、物理、化学、生物、历史增加 19 个选练入口。英语核对小学五下附录的重音标记与句意。物理取高中教材原页辨认能量、功率和效率资料。化学用原页的观察或记录辨别资料能支持的结论。生物按教材图表和原始资料核对证据范围。历史从教材原页练习资料年代、保护证据与报告修订。新增 12 个知识点、32 道诊断题和 35 条图谱关系，其中 18 条跨学科。复用 6 道已有题。补齐已登记的 2 处册次题组缺口。 [英语原页选练](../../content/textbooks/english-primary-pep-grade5-lower.md) · [物理原页选练](../../content/textbooks/physics-senior-pep-required-third.md) · [化学原页选练（1）](../../content/textbooks/chemistry-junior-pep-nine-upper.md) · [化学原页选练（2）](../../content/textbooks/chemistry-junior-pep-nine-lower.md) · [化学原页选练（3）](../../content/standards/chemistry.md) · [生物原页选练（1）](../../content/standards/biology.md) · [生物原页选练（2）](../../content/textbooks/biology-junior-pep-seven-upper.md) · [生物原页选练（3）](../../content/textbooks/biology-ecology-observation-page-practice.md) · [历史原页选练](../../content/textbooks/history-senior-cultural-exchange.md)
 
 数学、生物、地理增加 14 个选练入口。数学核对人教七下的数据字段、分母与抽样条件。生物与地理增加来自同版教材及机构原件的资料判读。新增 6 个知识点、24 道诊断题和 90 条图谱关系，其中 14 条跨学科。复用 4 道已有题。补齐已登记的 4 处册次题组缺口。 英语新增 40 条、语文新增 26 条学科内先修关系，共为 66 个已有知识点补入学科内学习路径。 [数学原页选练](../../content/textbooks/math-junior-pep-seven-lower.md) · [生物原页选练（1）](../../content/standards/biology.md) · [生物原页选练（2）](../../content/textbooks/biology-suke-plants-conservation-and-evolution.md) · [地理原页选练](../../content/textbooks/geography-senior-observation-and-map-reading.md)
