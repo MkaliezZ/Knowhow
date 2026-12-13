@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_observation_cultures_growing_and_material_evidence",
+  "latest_verified_batch": "connect_history_archives_maps_and_evidence_across_subjects",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -103209,6 +103209,211 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "connect_history_archives_maps_and_evidence_across_subjects": {
+    "baseline_commit": "6e42222702c1ce934b19c43be5daba8c938d1ea7",
+    "previous": {
+      "topics": 25547,
+      "diagnostic_questions": 136376,
+      "links": 37883,
+      "cross_subject_links": 6664
+    },
+    "current": {
+      "topics": 25547,
+      "diagnostic_questions": 136376,
+      "links": 37906,
+      "cross_subject_links": 6687
+    },
+    "activities": 0,
+    "scope": "历史与地理、语文、信息科技、数学、道德与法治和艺术的先修关系。",
+    "priority_nine": {
+      "topics": 9493,
+      "paired": 9493,
+      "diagnostic_questions": 101457
+    },
+    "other_eight": {
+      "topics": 2486,
+      "paired": 1695,
+      "diagnostic_questions": 7851
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1209,
+    "strict_book_gaps_after": 1209,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 107,
+      "other_eight": 1102
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 23,
+    "cross_subject_links": 23,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "geography.classify-highway-corridors-by-capital-radial-and-cross-country-legend",
+        "unlocks": "history.read-the-dated-network-and-legend-of-a-rail-map",
+        "strength": "helpful",
+        "reason": "读交通图先依图例区分干线类别，再核对图上线路与节点各指什么以及资料截止日，限定对高铁路网的判断。"
+      },
+      {
+        "prerequisite": "geography.sum-only-opened-rail-segments-by-service-and-cutoff",
+        "unlocks": "history.historical-highway-mileage-stock-and-period-growth",
+        "strength": "helpful",
+        "reason": "按通车年份累计铁路里程时固定截止点。读公路里程曲线也先确定两端时点的已通里程，再以两端差和所跨年数比较增量。"
+      },
+      {
+        "prerequisite": "geography.separate-port-transit-tonnage-from-local-processing-and-employment",
+        "unlocks": "history.route-change-and-relative-fortunes-of-transport-towns",
+        "strength": "helpful",
+        "reason": "先用货流、加工和就业资料区分中转经过与本地产业。解释交通改线后的两城差异时，同样用客货通过记录和本地商业资料分别检验。"
+      },
+      {
+        "prerequisite": "geography.plate-boundaries-earthquake-volcano-patterns-evidence",
+        "unlocks": "history.read-overlapping-settlement-patterns-without-turning-them-into-borders",
+        "strength": "helpful",
+        "reason": "先在地理图上分开事件分布符号与边界线，再用历史图例把相邻或交叠的聚落纹样和史料明确标记的政权边界分开。"
+      },
+      {
+        "prerequisite": "history.identify-shared-modern-jurisdictions-without-merging-ancient-places",
+        "unlocks": "geography.local-place-name-history-layers-and-assigned-confidence",
+        "strength": "helpful",
+        "reason": "先分别记下古地位置与今天的行政归属，再为家乡地名绘制分期图层，用各年代资料限定地点对应的可信程度。"
+      },
+      {
+        "prerequisite": "geography.settlement-urban-rural-land-use-multiple-indicators",
+        "unlocks": "history.song-street-scene-check-storefront-placement-with-text",
+        "strength": "helpful",
+        "reason": "地理用不同用地与服务线索核对聚落功能。读宋代街市图时，先标出临街或临水店面，再用文字独立复核观察到的空间位置。"
+      },
+      {
+        "prerequisite": "chinese.mark-sourced-facts-and-imagined-details-in-a-historical-retelling",
+        "unlocks": "history.separate-the-warring-states-from-the-compilation-date-of-its-sources",
+        "strength": "helpful",
+        "reason": "讲历史故事时先把材料实录和补写的对白分别标注。再读后代编成的战国史料时，把对白所叙时点和文本成书时点分别记下，并寻找同期出处。"
+      },
+      {
+        "prerequisite": "it.join-two-record-tables-with-an-unchanging-identifier",
+        "unlocks": "history.connect-tomb-owner-names-and-historical-roles-to-different-records",
+        "strength": "helpful",
+        "reason": "先用稳定字段逐条匹配两份表，再把墓主姓名、身份及各自出处逐项对应，检查同一姓名能否由两类记录可靠地对读。"
+      },
+      {
+        "prerequisite": "it.turn-text-evidence-into-labeled-relations",
+        "unlocks": "history.follow-the-direction-and-sample-limits-of-a-surname-table",
+        "strength": "helpful",
+        "reason": "把文本中的关系写成带方向的记录并回指来源。阅读改姓表时先认原姓和新姓所在的两列，再限定表中样例能说明的范围。"
+      },
+      {
+        "prerequisite": "chinese.distinguish-planned-tested-and-in-use-technology-in-reporting",
+        "unlocks": "history.date-a-railway-proposal-survey-and-opening-separately",
+        "strength": "helpful",
+        "reason": "在科技报道中分清计划、测试和投用各有哪种证据，再给青藏铁路的提出、勘测、通车逐项归入相应的原始记录和年份。"
+      },
+      {
+        "prerequisite": "it.senior-retain-source-evidence-when-investigating-noisy-data",
+        "unlocks": "history.archive-av-timecodes-master-derivatives-and-transcript-gaps",
+        "strength": "helpful",
+        "reason": "检查异常数据时保存采集记录和原值。处理历史录音录像转写也保存母本，把疑听与缺文留在可用时码回核的转写本中。"
+      },
+      {
+        "prerequisite": "math.convert-amounts-by-checking-which-currency-and-batch-size-a-rate-quotes",
+        "unlocks": "history.check-silver-dollar-and-tael-units-before-comparing-treaty-indemnities",
+        "strength": "helpful",
+        "reason": "先辨认报价表的基准币种与计价份数。比较历史赔款要先核对同期折算依据，再确认两栏同记本金或同记实际支付额。"
+      },
+      {
+        "prerequisite": "math.derive-an-unknown-starting-value-by-working-back-from-a-signed-final-value",
+        "unlocks": "history.yuan-grain-transport-sea-canal-transfer-and-capital-receipts",
+        "strength": "helpful",
+        "reason": "数学题按各次变动前后的数值核对增减。对读漕粮账册时同样沿交接次序找出所问区段的首尾数量，别把转仓前的差额算到内河航段。"
+      },
+      {
+        "prerequisite": "math.statistics-context-scope-bounded-claim",
+        "unlocks": "history.compare-song-yuan-trading-partner-counts-without-inferring-trade-value",
+        "strength": "helpful",
+        "reason": "先按标题、时间和记录对象判断统计图能回答什么，再把商贸伙伴计数用于比较交往范围。贸易金额需要另查有价格或金额的记录。"
+      },
+      {
+        "prerequisite": "chinese.check-a-quantified-claim-against-time-indicator-and-scope",
+        "unlocks": "history.poverty-alleviation-outcome-and-threshold-interpretation",
+        "strength": "helpful",
+        "reason": "先从文本表头找回指标、时间和对象，再核对历史统计中人口、县和村三类数量分别支持哪一项结论，并保留原统计标准。"
+      },
+      {
+        "prerequisite": "it.identify-recorded-data-in-a-familiar-system",
+        "unlocks": "history.keep-households-and-people-distinct-in-migration-records",
+        "strength": "helpful",
+        "reason": "先说清一项设备记录实际在数什么、单位是什么，再分别标出迁徙簿册的户数和人数，检查哪些记录可以合并。"
+      },
+      {
+        "prerequisite": "chinese.check-that-a-quotation-supports-the-claim-it-is-used-for",
+        "unlocks": "history.compare-legal-praise-and-enforcement-records-in-a-reform",
+        "strength": "helpful",
+        "reason": "核对引文是在评价、转述还是报告一项事实。读对变法的总体评价时，另找能对应某项规定和实施地点的实际记录来检验。"
+      },
+      {
+        "prerequisite": "civics.separate-moot-court-claims-evidence-and-findings",
+        "unlocks": "history.hammurabi-conditional-laws-and-status",
+        "strength": "helpful",
+        "reason": "模拟庭审中分别记录提出的主张、提交的证据和已作的裁决。读古代法典时也将条文规定与能证明某个案件如何裁判执行的独立材料分别登记。"
+      },
+      {
+        "prerequisite": "chinese.identify-a-local-exception-that-limits-a-general-explanation",
+        "unlocks": "history.test-residence-and-witness-conditions-in-lincoln-town-charter",
+        "strength": "helpful",
+        "reason": "从语文说明段中标出一般关系和局部例外，再把特许状的居住期限、有效异议与证明条件逐项列出，检查具体情形是否满足。"
+      },
+      {
+        "prerequisite": "it.senior-use-platform-evidence-to-revise-a-learning-plan",
+        "unlocks": "history.distinguish-a-museum-education-plan-from-visitor-learning-evidence",
+        "strength": "helpful",
+        "reason": "先区分平台排出的学习任务和能说明学生实际学到什么的记录。评估博物馆活动时，也把展览教育安排与访客作品中的学习证据分开。"
+      },
+      {
+        "prerequisite": "history.separate-what-a-prehistoric-painting-shows-from-claims-about-its-makers",
+        "unlocks": "arts.senior-visual-separate-description-from-interpretation",
+        "strength": "helpful",
+        "reason": "先为史前图像列出确实可见的对象和仍需补证的解释，再把这一读图顺序用于艺术赏析，为对形式和意义的判断分别注明依据。"
+      },
+      {
+        "prerequisite": "civics.distinguish-law-adoption-and-promulgation",
+        "unlocks": "history.institutional-reform-and-civil-code-milestones",
+        "strength": "helpful",
+        "reason": "先为表决通过和主席令公布分别寻找会议与公文证据，再读民法典时间线，为通过、公布、施行各核对记录所写的动作和日期。"
+      },
+      {
+        "prerequisite": "arts.senior-visual-trace-process-through-craft-material",
+        "unlocks": "history.distinguish-a-books-writing-material-from-its-production-method",
+        "strength": "helpful",
+        "reason": "从传统工艺物件的材料与留下的加工痕迹分辨制作环节，再读竹简和帛书的图片把载体和有痕迹支撑的书写或装联工序分别描述。"
+      }
+    ],
+    "history_graph_coverage": {
+      "history_topics": 1250,
+      "history_cross_before": 621,
+      "history_cross_after": 644
+    },
+    "verification": {
+      "release_sha256": "884786dd06d79919cba11b7dc756a93e1e00aaa921967204958c2d29b293ef83",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 23,
+      "cross_subject_browser_checks": 23,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 23,
+        "proof_sha256": "4d5b805201887f3951990c9f8fe02655713bad51af922bcfc55b05c15124e82d"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {

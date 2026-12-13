@@ -96,6 +96,8 @@
 
 九门优先学科已登记的 9,493 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 791 个在库点待配，其中艺术有 273 个，科学有 115 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
+历史图谱新增 23 条跨学科先修关系。能直接连接其他学科的历史知识点从 621 增至 644，历史在库点共 1,250 个。二十三个已有原页或专题题组的历史知识点首次获得跨科关联，涵盖地图路线、档案纪年、统计口径、制度文本和图像证据。 [历史跨科练习](../../content/standards/history.md#从地图档案与图像连接其他学科)
+
 语文、英语、道德与法治、化学增加 40 个选练入口。三上语文从观察记录练区分看见的动作、证据来源和习作修改。高一英语从多元文化单元及练习册读街景、旅行日志、调查和告示。七上道法从原页分辨家庭责任、师生互动、友谊和集体合作。高中化学从金属材料原页核对物性、成分和多项报告证据。新增 40 个知识点、80 道诊断题和 60 条图谱关系，其中 20 条跨学科。 [三上语文观察与习作](../../content/textbooks/chinese-primary-pep-grade3-upper.md) · [高一英语多元文化](../../content/textbooks/english-senior-pep-required.md) · [七上道法成长的时空](../../content/textbooks/civics-grade7-upper.md) · [高中化学金属材料](../../content/textbooks/chemistry-senior-pep-required-first.md)
 
 数学、地理、生物、信息科技增加 39 个选练入口。北师大九上从相似原页练线性比例、位似和两次通视测高。高中地理从人口原页判读密度、迁移方向与统计口径。高中生物从生态系统原页检查能量、物质和观测尺度的证据。高中信息技术补齐 7 处同册原页题组，练读取共享、离线与记录状态。新增 23 个知识点、76 道诊断题和 42 条图谱关系，其中 16 条跨学科。补齐已登记的 7 处册次题组缺口。 [北师大九上图形的相似](../../content/textbooks/math-junior-bnu-nine-upper-similarity.md) · [人教地理必修第二册人口](../../content/textbooks/geography-senior-pep-required-second.md) · [人教高中生物与环境](../../content/textbooks/biology-senior-pep-organisms-environment.md) · [高中信息技术网络基础](../../content/textbooks/information-technology-senior.md)
