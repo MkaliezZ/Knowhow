@@ -185,7 +185,7 @@
 
 ## 必修第二册
 
-本册 53 个在库点均已配齐本册原页基础题和迁移题。 [补充原页选练与知识关联](english-senior-pep-required-second-activities.md)
+本册 66 个在库点均已配齐本册原页基础题和迁移题。 [补充原页选练与知识关联](english-senior-pep-required-second-activities.md)
 
 84 处栏目关联 29 个知识点、189 道去重诊断题。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=144425f4-87a0-4a3a-82b7-ea7be112856c&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/5.jpg) · [人教社配套录音说明](https://www.pep.com.cn/products/dzyxn/gz/yy/202101/t20210112_1964123.shtml)
 
@@ -249,6 +249,26 @@
 | Assessing Your Progress · 地点表达和分词 | 校对同词根的形容词和分词，明确它限定的对象或状态。 | — | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/53.jpg) |
 | Project · 介绍地方传统 | 选择可对比的具体做法、时期和当事人的解释制作海报。 | 另一组为海报中的一个文化判断核对来源和适用场合。 | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/54.jpg) |
 | Video Time · 伦敦历史场所 | 用历史地标的位置、经历的时期和当前功能核对叙述。 | 将画面所见地标和旁白提供的时间分别记录。 | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/55.jpg) |
+
+#### 第四单元原页选练
+
+从原页练遗址口语证据、地图和时间轴、感官描写、展板与图文推荐。采用独立编写的情境和题目。听说栏的练习使用短对话记录。
+
+| 原书栏目 | 对应学习任务 | 印刷原页 |
+| --- | --- | --- |
+| Look and discuss | 从遗产照片提出可以查证的历史问题 | [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/44.jpg) |
+| Listening and Speaking | 从遗址口语记录区分明确反驳和未提及 | [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/45.jpg) |
+| Reading and Thinking · 读地图 | 对读英语历史地图与正文，分别核对地点和年代 | [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/47.jpg) |
+| Reading and Thinking · 时间轴 | 在英文时间轴中分写史事和随后可查的变化 | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/48.jpg) |
+| Discovering Useful Structures | 从 have 或 get 加宾语和过去分词判断安排者与执行者 | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/49.jpg) |
+| Listening and Talking | 用参观记录的预期差说明说话人的反应 | [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/50.jpg) |
+| Reading for Writing · 多感官描写 | 把英文地点描写的感官细节放回对应地点 | [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/51.jpg) |
+| Reading for Writing · 结尾拟稿 | 让英文地点描写的结尾回扣前文已写的形象 | [第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/52.jpg) |
+| Project · 地方传统展板 | 在英语传统展板上标清资料记录和现场演示 | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/54.jpg) |
+| Workbook · Using Words and Expressions | 从上下文区分英语地名记录里的 country 和 county | [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/86.jpg) |
+| Workbook · Reading and Writing · 旅行卡片 | 从英文旅行卡片区分相似感受和历史出处 | [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/89.jpg) |
+| Workbook · Reading and Writing · 图文推荐 | 让英文古城推荐中的路线与配图图例一致 | [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/90.jpg) |
+| Workbook · Expanding Your World | 在英文家传物件介绍中保留故事的讲述范围 | [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/91.jpg) |
 
 ### Unit 5 Music
 

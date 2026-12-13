@@ -1,6 +1,6 @@
 # 人教版八年级下册地理逐页选练
 
-本册登记的 56 个知识点均有本册原页题组。59 组独立练习分布在 49 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择地理、初中、8 年级、人教版（2022年课标修订）和八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f02521c3-69db-4125-ab18-16e2232863ea&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 65 个知识点均有本册原页题组。68 组独立练习分布在 58 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择地理、初中、8 年级、人教版（2022年课标修订）和八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f02521c3-69db-4125-ab18-16e2232863ea&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 25 页用同年度人口和粮食产量占全国的比重估算相对人均产量。比较实际外销量时需另查调运、消费和库存数据。
 
@@ -49,6 +49,24 @@
 | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/79.jpg) | 用跨海客货和产业项目资料分析两岸交流 | 结合本页的两岸、贸易，把具体的人员、货物和生产服务联系放回海峡两岸的空间，理解合作怎样产生实际作用。 |
 | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/81.jpg) | 用地图与地方记录核验家乡地名的由来和变化 | 结合本页的家乡、资料，按地点和年代整理地名线索，用地方志、档案和口述记录交叉检验。 |
 | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/81.jpg) | 用家乡走访比较不同居民对同一地点的理解 | 结合本页的家乡，按统一路线记录自然和人文线索，分类整理不同住户对家乡用地及变化的意见。 |
+
+### 南方地区的地貌、地图与材料比较
+
+用教材图文核对地貌形态、农产品、地形比例尺、两期城市点图、乡村记录和分布图的观察范围。
+
+| 印刷页 | 选练知识点 | 原页证据 |
+| --- | --- | --- |
+| [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/54.jpg) | 用岩性和形态区分喀斯特地貌与丹霞地貌 | 图8.2和紧邻说明对照可溶性岩层的石林、溶洞与红色碎屑岩发育的崖壁。 |
+| [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/57.jpg) | 分列油料、糖料和水果的用途及种植地区 | 油菜、甘蔗和香蕉三张配图分别标注用途类别或果品类别，并列出种植地例子。 |
+| [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/59.jpg) | 按地图比例尺区分直线距离与河道里程 | 图8.10使用分段图示比例尺和河湖符号，图8.11是京杭运河杭州段实景。 |
+| [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/64.jpg) | 对齐1985年和2020年城市分布图的分级再比较 | 图8.20为2020年城市分布，上一页图8.19提供1985年地图，两图以人口区间给城市分级。 |
+| [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/65.jpg) | 用分期记录区分乡村生态修复和旅游业变化 | 图8.22旁的余村案例依次描述资源开采阶段、生态修复与旅游发展的转变。 |
+| [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/69.jpg) | 按图注区分民俗内容与跨地流传范围 | 图8.27把粤剧、醒狮和早茶作为例子，分别说明表现特征与流传地区。 |
+| [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/70.jpg) | 区分开发用地、建筑占地与楼面面积 | 第65页活动对照建设高层建筑与填海得到城市用地的两种地面条件。 |
+| [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/76.jpg) | 在一张地图分别读等温线和降水色阶 | 图8.40把年平均气温与年降水量放在同一地图，并用不同的图例和单位标记。 |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/78.jpg) | 核对台湾岛农矿产品图的图例和标记范围 | 图8.46用不同符号表示主要农矿产品，并配有逐项图例，图旁文字另述西部平原的作物。 |
+
+城市分布的两期比较同时用到[上一页1985年图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/63.jpg)。
 
 ## 第九章 西北地区
 
