@@ -68,6 +68,28 @@
 
 第六课的三组题分别检查产权归属、收入依据和市场运行。国家机构题要求按文书、作出行为的机关和法定职权判断。国家主席公布法律的练习对应宪法第八十条，中央军委的两种关系对应第九十三、九十四条，法院与检察院的区分对应第一百二十八、一百三十四条。 [宪法全文](https://www.mfa.gov.cn/ziliao_674904/zt_674979/dnzt_674981/qtzt/twwt/stflgf/202206/t20220606_10698959.html)
 
+### 八年级下册第四单元 走近国家机构原页补练
+
+八年级下册共登记 43 个知识点，配有 44 组选练，其中可按本版印刷页定位 45 页。
+
+本组覆盖第七至第十二课的 12 个页内任务，每组各有一题基础题和一题迁移题。题设的办件、案情和数量用于课堂讨论。
+
+| 原课 | 印刷页／国家平台图号 | 可核查的内容 |
+| --- | --- | --- |
+| 第七课 国家权力机关 | [69／76](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/76.jpg) | 用会议名称和工作报告区分人大及其常委会。第69页写明全国人大常委会的常设机关地位和报告工作关系，并配全国人大会议审议常委会工作报告的图。 |
+| 第七课 国家权力机关 | [70／77](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/77.jpg) | 在立法征求意见表中分别核对人数、条数和时段。第70页用中国人大网的法律草案征求意见表并列草案名称、起止日期、参与人数和意见条数。题组围绕两类计数与同一草案的时窗。 |
+| 第八课 中华人民共和国主席 | [74／81](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/81.jpg) | 读选举程序图区分提名、正式候选人与选举。第74页“相关链接”以流程图显示国家主席、副主席的选举程序。题组读流程节点、参与主体与各阶段文件。 |
+| 第八课 中华人民共和国主席 | [76／83](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/83.jpg) | 按外事记录辨别接见使节与依据决定批准协定。第76页列举国家主席的外事权和授予荣誉权。题组专练国事活动记录与以全国人大常委会决定为依据的条约活动。 |
+| 第九课 国家行政机关 | [77／84](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/84.jpg) | 用分工说明把办事需求与政府部门职权配对。第77页列举办理号牌、申请专利、办理食品经营许可，并提示政府各部门按职权服务。题组使用虚构的职责目录比较办事需求。 |
+| 第九课 国家行政机关 | [81／88](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/88.jpg) | 分开检验行政职权依据和具体办理证据。第81页将权力清单、执法事例和部门联动信息并列，强调依法行政。题组在课堂例案中区分权限、流程和已经办理的证据。 |
+| 第九课 国家行政机关 | [82／89](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/89.jpg) | 用政民互动材料追踪受理、反馈和办理结果。第82页“启思导行”要求阅读政民互动资料、分析政府履责并撰写短文。题组用合成记录练习区分接件、回复和结果。 |
+| 第十课 中央军事委员会 | [86／93](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/93.jpg) | 用公开命令与活动图注核对军委主席负责制的证据。第86页在“生活观察”并列一项公开命令的签署说明与配图，并写明中央军事委员会实行主席负责制。题组只检验签发主体和证据范围。 |
+| 第十一课 国家监察机关 | [90／97](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/97.jpg) | 从是否行使公权力辨认监察对象。第90页“探究与分享”列举政府、司法和基层群众性自治组织中承担相关公务与管理职责的人员，要求查阅监察法。 |
+| 第十一课 国家监察机关 | [91／98](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/98.jpg) | 用动作记录区分监督、调查与处置。第91页“生活观察”并列督促登记流程、某公职人员接受调查及一项处理记录，要求辨认三类监察职责。 |
+| 第十二课 国家司法机关 | [95／102](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/102.jpg) | 依据案件主体和诉求区分刑事、行政与民事诉讼。第95页“探究与分享”列举公诉、请求撤销行政处罚、个人与经营者之间的争议三类材料。题组只识别题设诉讼类型。 |
+| 第十二课 国家司法机关 | [98／105](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f1db2a19-2513-4626-8e6c-275cf549bdf2.t/zh-CN/1772437483452/transcode/image/105.jpg) | 在关系图中区分检察权独立、人大监督和上级领导。第98页列举检察机关依法独立行使检察权、人大监督和检察系统内部领导，并安排判断相应的课堂观点。 |
+
+
 ## 九年级上册
 
 按 2022 年版课标修订。本册 10 课，共 10 项原页活动。原先缺课次入口的是第三课、第八课。 [国家平台阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=03d41525-a373-4286-92c3-3f2d7cbe3b79&catalogType=tchMaterial&subCatalog=dzjc) · [教材目录](https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=4)

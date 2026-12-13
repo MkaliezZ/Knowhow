@@ -16657,6 +16657,102 @@
       "unlocks": "english.money-offer-read-fee-deposit-refund-and-cost-scenarios",
       "strength": "helpful",
       "reason": "先用合同字段定位由谁支付、何时支付及合意条件，再在英语租借说明里核对费用和可退押金。"
+    },
+    {
+      "prerequisite": "english.picture-caption-matching",
+      "unlocks": "english.describe-a-weather-photo-without-inventing-time-or-place",
+      "strength": "helpful",
+      "reason": "先用图注定位图中的对象和动作，再检查照片本身不能支持的时地信息。"
+    },
+    {
+      "prerequisite": "chinese.match-caption-table-and-scope",
+      "unlocks": "english.describe-a-weather-photo-without-inventing-time-or-place",
+      "strength": "helpful",
+      "reason": "先把图注能覆盖的观察范围圈定，再用英语为可见细节和待核背景分栏。"
+    },
+    {
+      "prerequisite": "english.describe-a-weather-photo-without-inventing-time-or-place",
+      "unlocks": "english.preserve-probability-when-reporting-an-inferred-interview-setting",
+      "strength": "helpful",
+      "reason": "先在照片介绍中保留地点未知，再用 probably 表述采访背景支持的地点推测。"
+    },
+    {
+      "prerequisite": "english.inferring-pronoun-reference",
+      "unlocks": "english.restore-who-did-what-when-two-families-say-we",
+      "strength": "helpful",
+      "reason": "先用上下文确定代词指代，再在问答换人时分别确定两处 we 的成员。"
+    },
+    {
+      "prerequisite": "english.past-progressive-background",
+      "unlocks": "english.express-overlap-or-a-point-event-with-while-and-when",
+      "strength": "helpful",
+      "reason": "先从过去进行时找出正在进行的背景，再区分背景与点事件或第二段同期背景。"
+    },
+    {
+      "prerequisite": "english.while-link-two-simultaneous-actions-in-a-scene",
+      "unlocks": "english.express-overlap-or-a-point-event-with-while-and-when",
+      "strength": "helpful",
+      "reason": "用已会的两动作重叠关系迁移到过去时段，并辨明其中一个动作何时应写成点事件。"
+    },
+    {
+      "prerequisite": "english.animal-profile-choose-purpose-and-supported-fact",
+      "unlocks": "english.revise-an-opening-paragraph-prediction-using-later-reading-evidence",
+      "strength": "helpful",
+      "reason": "先从候选材料找能支持判断的句子，再用后续事件复核阅读前的预测。"
+    },
+    {
+      "prerequisite": "chinese.summarize-a-whole-book-through-its-main-turns",
+      "unlocks": "english.revise-an-opening-paragraph-prediction-using-later-reading-evidence",
+      "strength": "helpful",
+      "reason": "从主线转折回查证据的方法可用于英语故事，用新出现的具体事件调整开头判断。"
+    },
+    {
+      "prerequisite": "english.revise-an-opening-paragraph-prediction-using-later-reading-evidence",
+      "unlocks": "english.repair-only-the-unsupported-field-in-a-story-statement",
+      "strength": "helpful",
+      "reason": "先发现后文中哪一条证据改变原判断，再只修正英文陈述中与它不符的字段。"
+    },
+    {
+      "prerequisite": "english.frame-an-english-event-with-happen-in-or-hit-a-place",
+      "unlocks": "english.read-warn-others-to-as-reported-advice-not-completed-action",
+      "strength": "helpful",
+      "reason": "先通过动词后的成分定位所说的对象，再按 warn 的宾语和不定式拆出提醒对象与内容。"
+    },
+    {
+      "prerequisite": "english.express-overlap-or-a-point-event-with-while-and-when",
+      "unlocks": "english.place-a-completed-event-before-a-by-the-time-reference",
+      "strength": "helpful",
+      "reason": "先分辨时点与进行区间，再以 by the time 的时点判断另一项在此前是否已经完成。"
+    },
+    {
+      "prerequisite": "english.restore-who-did-what-when-two-families-say-we",
+      "unlocks": "english.revise-a-chain-story-so-the-narrator-and-participants-stay-clear",
+      "strength": "helpful",
+      "reason": "先确定每段对话的说话人范围，再回看接龙换人是否意外改变故事里的 I。"
+    },
+    {
+      "prerequisite": "chinese.summarize-a-whole-book-through-its-main-turns",
+      "unlocks": "english.revise-a-chain-story-so-the-narrator-and-participants-stay-clear",
+      "strength": "helpful",
+      "reason": "整段读回分工合作的故事，对照前段的主要事件和人物身份修正接续。"
+    },
+    {
+      "prerequisite": "geography.weather-forecast-window-symbols-and-wind-direction",
+      "unlocks": "english.distinguish-weather-readings-from-forecasts-and-design-uses-in-a-summary",
+      "strength": "helpful",
+      "reason": "先识别气象记录中的观测及预报信息，再用英语摘要准确归类仪器读数和后续分析。"
+    },
+    {
+      "prerequisite": "english.preserve-probability-when-reporting-an-inferred-interview-setting",
+      "unlocks": "english.distinguish-weather-readings-from-forecasts-and-design-uses-in-a-summary",
+      "strength": "helpful",
+      "reason": "先把实录与依据有限的推测分开，再在英文说明文中区分直接测量和基于资料制作的预报。"
+    },
+    {
+      "prerequisite": "english.distinguish-weather-readings-from-forecasts-and-design-uses-in-a-summary",
+      "unlocks": "english.justify-an-english-view-about-a-job-with-a-reading-detail",
+      "strength": "helpful",
+      "reason": "先从说明文提取可核细节与未定结论，再用相关的事实支持自己的评价。"
     }
   ],
   "questions": []

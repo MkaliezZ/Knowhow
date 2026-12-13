@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,021 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 114 个缺口。其余八门普通学科有 873 个在库点待配，其中艺术有 307 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,054 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 114 个缺口。其余八门普通学科有 873 个在库点待配，其中艺术有 307 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、道德与法治、物理增加 43 个选练入口。八下英语结合自然主题原页练图文、时序和采访表达。高一统计从教材原页读样本、抽样办法、分布和数字特征。八下道德与法治从原课查公开文件、岗位职责及课堂记录。高中物理从波和光的原页练两类波图、界面法线、条纹采样和偏振通道。新增 33 个知识点、70 道诊断题和 53 条图谱关系，其中 17 条跨学科。 [八下英语自然主题](../../content/textbooks/english-junior-pep-grade8-lower.md) · [北师大版高中统计](../../content/standards/math.md) · [八下道法国家机构](../../content/textbooks/civics-junior.md) · [高中物理波与光](../../content/textbooks/physics-senior-pep-select-first.md)
 
 历史、生物、科学增加 18 个选练入口。八下历史对照教材照片、图文和文件，核查交通、社会生活与公共服务的证据。生物按公开原件核对成品说明、重复观察和低于报告限的记录。小学科学对照同版原页，练观察比较、分类及运行记录。新增 7 个知识点、36 道诊断题和 16 条图谱关系，其中 8 条跨学科。补齐已登记的 11 处册次题组缺口。 [新版八下历史第五单元](../../content/textbooks/history-junior-eight-lower.md) · [生物资料原页](../../content/textbooks/biology-senior-project-records.md) · [人教鄂教旧六上科学](../../content/textbooks/science-pep-hubei-grade6-upper-legacy.md)
 

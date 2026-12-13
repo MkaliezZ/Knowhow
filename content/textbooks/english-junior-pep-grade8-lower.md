@@ -12,7 +12,7 @@
 
 ## 按原页补练
 
-本册登记 128 个知识点，均有本版原页的基础题与迁移题。下表列出 20 项原页补练。
+本册登记 139 个知识点，均有本版原页的基础题与迁移题。下表列出 20 项原页补练。
 
 | 教材栏目和印刷页 | 学习任务 |
 | --- | --- |
@@ -139,6 +139,24 @@
 | Unit 5 · Writing · 写恶劣天气中的经历 | 按时间和来源组织事情，并保留材料已有的不确定性。 | 先独立写成一篇或一封完整作品，再请同伴用本页要求给出具体反馈并修改。 | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/58.jpg) |
 | Unit 5 · Project 与 Reflecting · 接龙讲遇到的变化 | 保留过去背景及先后顺序，按条件和新消息接续。 | 依据原页完成可展示作品，留存资料来源、分工与一项能够复核的学习证据。 | [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/59.jpg) |
 | Unit 5 · Reading Plus · 读风暴观察者的工作 | 找观察资料的来源与时段，再转述记录中能证实的信息。 | — | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/96.jpg)–[第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/98.jpg) |
+
+### 第五单元的英文证据阅读与叙述练习
+
+下列练习从图文和采访进入故事记述练习，再用阅读材料核对观测、推测和评价。题干与情境由 Knowhow 单独编写。
+
+| 教材栏目 | 对应学习任务 | 印刷原页 |
+| --- | --- | --- |
+| Look and share 1–3 | 用英语分开照片所见和待核时地 | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/50.jpg) |
+| Section A 2b · 采访地点 | 转述采访场景时保留 probably 的推测程度 | [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/52.jpg) |
+| Section A 3a–3b · 对话人物 | 转述两方经历时按说话人还原 we 的范围 | [第 44 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/53.jpg) |
+| Grammar Focus 4b–4c · 过去重叠 | 按过去动作的重叠或瞬间发生连接分句 | [第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/54.jpg) |
+| Section B 1b · 先预测再核对 | 用后文证据修订对故事开头的英文预测 | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/55.jpg) |
+| Section B 1d · 修正不符的字段 | 对照英语故事修正陈述中错误的那一项 | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/56.jpg) |
+| Vocabulary in Use 2c · warn 的搭配 | 从 warn someone to do 识别获告知的人与建议动作 | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/57.jpg) |
+| Writing 3a–3b · 到达之前与之后 | 按 by the time 与 already 判断叙述中的完成界点 | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/58.jpg) |
+| Project 4b–4c · 接龙视角 | 改英文接龙故事时固定叙述人并核对代词 | [第 50 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/59.jpg) |
+| Reading Plus 1 · 观测与应用 | 写英文摘要时分开实测量与数据应用 | [第 88 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/97.jpg) |
+| Reading Plus 2.1 · 有依据的观点 | 用阅读里的具体细节支持对职业的英语评价 | [第 89 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/98.jpg) |
 
 ## Unit 6 Crossing Cultures
 
