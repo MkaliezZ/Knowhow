@@ -1,6 +1,6 @@
 # 统编高中历史选择性必修 1《国家制度与社会治理》逐页选练
 
-在历史的高中、高二教材筛选器选择本册。本册 66 个在库知识点均已配齐基础题与迁移题，共有 66 条活动记录，分布在 51 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=dzjc)
+在历史的高中、高二教材筛选器选择本册。本册 72 个在库知识点均已配齐基础题与迁移题。原有 66 项活动覆盖 51 个印刷页，另增第六单元的六项史料练习。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 18 页可以确认第一届全国人大第一次会议通过宪法。第 81 页可核对新中国初期外交和万隆会议，日内瓦会议的两个议题另查外交部档案。第 87 页比较诗文释义与出土钱币，第 103 页用义田收支与领取记录核实受助范围。 [外交部档案馆会议资料](https://dag.fmprc.gov.cn/chn/bjcp/201303/t20130319_736247.htm)
 
@@ -109,3 +109,18 @@
 | [第 112 页](https://jks-ai.bdfz.net/pdf/7786158e-01d7-4544-a358-5759664c78ea#page=117) | 按共同治理目标比较不同地区的机构分工及反馈 | 把共同治理任务固定下来，用题给跨地区材料比较谁决策、谁执行和谁反馈。 |
 | [第 112 页](https://jks-ai.bdfz.net/pdf/7786158e-01d7-4544-a358-5759664c78ea#page=117) | 按相同辖界重算两期历史统计 | 结合活动课的疆域与治理问题，把题给两期统计先重算到同一辖界。 |
 | [第 112 页](https://jks-ai.bdfz.net/pdf/7786158e-01d7-4544-a358-5759664c78ea#page=117) | 用先秦论说、制度文本和地方档案检验大一统治理的不同证据 | 以活动课的大一统问题为线索，对照论说、制度文本及执行记录的证明范围。 |
+
+## 第六单元原页补练
+
+从户籍和救济材料辨认登记身份及优先对象，再用程序、服务分工和保险数据核对历史解释。新增各项同时从原课名及页内活动进入。
+
+| 印刷页 / 国家平台图号 | 对应原课 | 练习 |
+| --- | --- | --- |
+| [100 / 105](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/105.jpg) | 第17课 中国古代的户籍制度与社会治理 | 用东晋土断材料区分户籍类别变化与再次迁移 |
+| [104 / 109](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/109.jpg) | 第17课 中国古代的户籍制度与社会治理 | 从古代救济史料中的“先”辨认优先顺序与对象范围 |
+| [105 / 110](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/110.jpg) | 第18课 世界主要国家的基层治理与社会保障 | 从《雅典政制》辨认村社登记、资格票决与申诉 |
+| [106 / 111](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/111.jpg) | 第18课 世界主要国家的基层治理与社会保障 | 用英国白皮书辨认政府设定服务标准与服务单位实际交付 |
+| [108 / 113](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/113.jpg) | 第18课 世界主要国家的基层治理与社会保障 | 从社保险种统计区分分项人数与不重复的总人数 |
+| [109 / 114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/114.jpg) | 第18课 世界主要国家的基层治理与社会保障 | 用资金、指导和日常决定权区分不同社区治理模式 |
+
+情境和数表为原创课堂材料。篇章所列制度和统计用于史料辨读。

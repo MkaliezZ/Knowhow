@@ -1,5 +1,7 @@
 # 化学课程标准、教材和诊断题
 
+人教九上第五单元新增七组质量守恒与方程式选练。第 116 页追查元素可能来自哪一项输入，第 118 页检验质量账本能否采用同一比例，第 122 页补时间记录后才比较平均快慢。 [九上教材原页](../textbooks/chemistry-junior-pep-nine-upper.md#第五单元的守恒与方程式记录)
+
 高中化学拓展资料的六项原页选练覆盖比色校准、重复测量、回收率、外推、离子半径和限量反应物。各组可在对应资料的册次下练习。 [原页与入口](../textbooks/chemistry-measurement-and-reactant-source-practice.md)
 
 此前高中化学补齐 7 项原页选练，涵盖等电子离子、双糖结构、材料耐候性、校园废物调查、排放强度、模拟浸出证据与实验室清单判读。课本与拓展资料分别保留原册定位。 [结构与证据原页选练](../textbooks/chemistry-senior-structural-and-evidence-practice.md)

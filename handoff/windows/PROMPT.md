@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 8,902 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 143 个缺口。其余八门普通学科有 920 个在库点待配，其中艺术有 330 个，科学有 131 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 8,915 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 143 个缺口。其余八门普通学科有 920 个在库点待配，其中艺术有 330 个，科学有 131 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+化学、历史、科学增加 19 个选练入口。九上化学补守恒证据与定量推理，高中历史补户籍、社会保障与基层治理。科学用旧版三上原页配基础题与迁移题。新增 13 个知识点、38 道诊断题和 43 条图谱关系，其中 18 条跨学科。补齐已登记的 6 处册次题组缺口。 [人教九上化学](../../content/textbooks/chemistry-junior-pep-nine-upper.md) · [统编高中历史国家制度与社会治理](../../content/textbooks/history-senior-governance-selective-first.md) · [人教鄂教版科学三上旧册](../../content/textbooks/science-pep-hubei-grade3-upper-legacy.md)
 
 英语、数学、地理、科学增加 29 个选练入口。二下英语补天气听辨，八上数学补三角形、全等与论证，八下地理补西北地区图表。科学从旧版三上原页补齐 8 处已登记的册次题组。新增 21 个知识点、58 道诊断题和 57 条图谱关系，其中 21 条跨学科。 [二下英语 Weather](../../content/textbooks/english-primary-pep-starting-line-grade2-lower.md) · [人教八上数学](../../content/textbooks/math-junior-pep-eight-upper.md) · [人教八下西北地区](../../content/textbooks/geography-junior-pep-eight-lower.md) · [人教鄂教版科学三上旧册](../../content/textbooks/science-pep-hubei-grade3-upper-legacy.md)
 

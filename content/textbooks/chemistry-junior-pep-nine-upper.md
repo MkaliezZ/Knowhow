@@ -1,6 +1,6 @@
 # 人教版九年级上册化学逐页选练
 
-本册已登记的 88 个知识点均有同页基础题与迁移题，共 91 个原页活动，分布在 68 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
+本册已登记的 95 个知识点均有同页基础题与迁移题，共 98 个原页活动，分布在 73 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 辨认氧化物先看样品是不是一种化合物，再数元素种类。读相对原子质量时，要找出用于比较的质量基准。比较沸点时，先读表头注明的压强。
 
@@ -91,6 +91,21 @@
 | [第 118 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=125) | 用系数与相对质量把粒子数比换成反应质量比 | 由配平系数读粒子数比，结合相对质量再求参加反应的质量比。 |
 | [第 119 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=126) | 按原子数配平反应式 | 逐种清点元素的原子总数，检验式前系数与式内下标的不同作用。 |
 | [第 126 页](https://jks-ai.bdfz.net/pdf/8c419b19-b3a9-4dbf-a8b4-546b7d337528#page=133) | 用速率、持续时间和需求对照评价供氧模型 | 根据题给的速率曲线、记录时长和使用需求评估模型的供给表现。 |
+
+### 第五单元的守恒与方程式记录
+
+七项纸面练习先查守恒证据和元素来源，再读方程式中的物质、条件与数量关系，最后用独立的时间和原始记录复核结论。题内标签、数值和记录由题目给出。
+
+| 印刷页 | 原栏目 | 学习活动 |
+| --- | --- | --- |
+| [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/122.jpg) | 课题1 质量守恒定律 | 从相同总质量的记录判断有无生成新物质的证据 |
+| [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/123.jpg) | 课题1 质量守恒定律 | 排查其他输入来源再判断某元素是否来自样品 |
+| [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/124.jpg) | 课题2 化学方程式 | 分开摘录方程式中的物质与条件标注 |
+| [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/125.jpg) | 课题2 化学方程式 | 用统一缩放倍数复核反应质量账本 |
+| [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/127.jpg) | 课题2 化学方程式 | 同时核对两项已知库存能支持的产出上限 |
+| [第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/129.jpg) | 课题2 化学方程式 | 补上时间记录再比较同一方程式对应的反应快慢 |
+| [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/130.jpg) | 第五单元 化学反应的定量关系 · 整理与提升 | 按观察、方程式和数量三层定位最早的记录错位 |
+
 
 ## 碳和碳的氧化物
 

@@ -6,7 +6,7 @@
 
 [原电子书](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf) · [固定版本留存记录](https://github.com/TapXWorld/ChinaTextbook/blob/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf) · [课程目录](https://fz.ahnu.edu.cn/__local/9/E9/C1/99A8B82703A094F77345131B838_4A3937B8_D6177.pdf?e=.pdf#page=33) · [2022课标修订册](science-pep-hubei-grade3-upper-2024.md)
 
-在学习页选择「科学」「小学」「三年级」「人教/鄂教版（2017课标）」「三年级上册」。选择具体活动可做两道题，选择原课可查看同课各项学习目标。本册已登记 27 个知识点，其中 16 个现已配齐本册原页题组。首批 16 道题沿用原题，本次另添 16 道原页基础题和迁移题。
+在学习页选择「科学」「小学」「三年级」「人教/鄂教版（2017课标）」「三年级上册」。选择具体活动可做两道题，选择原课可查看同课各项学习目标。本册已登记 27 个知识点，其中 22 个现已配齐本册原页题组。
 
 | 原课 | 独立活动 | 印刷 / PDF页 | 使用范围 |
 | --- | --- | --- | --- |
@@ -21,7 +21,9 @@
 
 两条学科内关系把溶解现象接到快慢与总量的比较，把闭合回路连接到供电模型的适用范围。一条跨学科关系把时分秒换算用在呼吸记录的时间窗对齐上。
 
-另有 11 个已登记的知识点仍需核对具体页。其中包括隐蔽端子检测、材料防水和支撑范围。
+尚有 5 个已登记的知识点待核对同册原页，涉及可更换连接、筛孔与粒径、肠道表面积、牙齿形状及防水记录。
+
+本批选练读取已有颜色记录、通断表、烟尘场景图和结构观察卡。第 56 页比较配重位置，第 58 页顺着观察卡定位松动接头。
 
 ## 补充选练
 
@@ -35,3 +37,9 @@
 | 第14课 保护呼吸器官 | 在给定仪器表上分辨呼出气体总量与呼吸频率 | [48 / 51](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=51) | 原页并列回看呼吸次数和测量的肺活量，并把肺活量写作一次尽力呼出的气体总量。 |
 | 第16课 建筑中的结构 | 比较结构形状对承重的影响 | [57 / 60](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=60) | 原页在同一支承条件下比较不同柱形，并并排对照平面与拱形的承载实验。 |
 | 第17课 设计制作建筑模型 | 用简图和注释交代原型部件的位置与连接关系 | [59 / 62](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=62) | 学生按材料画下建筑模型设计，下一页按照设计图制作并向同学说明优缺点。 |
+| 第2课 食物的营养 | 用已知阳性和空白现象核对食物成分检测证据 | [7 / 10](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=10) | 原页把油迹和遇碘后的颜色变化分别列作不同成分的观察线索。题目提供现成记录，加入已知样本和空白记录用来比较。 |
+| 第10课 电路出了什么故障 | 用端点的成对检测推断暗盒中哪些端子导通 | [34 / 37](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=37) | 原页照片和插图明确展示低压课堂检测器的两个测试端并用它核查设备故障。选练使用现成的端点测试表推断哪些端点互通。 |
+| 第14课 保护呼吸器官 | 根据环境线索选择减少烟雾和粉尘吸入的做法 | [49 / 52](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=52) | 原页图文把降尘、不抽烟等做法列为保护呼吸器官的日常情境。两道题只判读纸面记录中的来源和位置。 |
+| 第15课 建筑中的材料 | 按能否弯成所需形状为制作用途选材料 | [53 / 56](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=56) | 原页把容易成形列为按用途选材时可利用的性能。同册印刷第57页的平面和拱形纸样图可对照同类材料的不同形状。选练给出模拟材料的成形记录。 |
+| 第16课 建筑中的结构 | 用重量集中位置相对支撑范围的变化比较倾倒可能性 | [56 / 59](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=59) | 原页图比较同样纸筒在相同位置受扰时把重物固定在上端或下端的倾倒差异。第62页回顾另总结降低重心更稳定。 |
+| 第16课 建筑中的结构 | 从松动和断口判断结构需要加固的连接位置 | [58 / 61](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=61) | 原页介绍利用两个构件凹凸部位相结合来加固物件。选练通过给出的连接处示意图和承重记录区分接头松动与杆件弯折。 |
