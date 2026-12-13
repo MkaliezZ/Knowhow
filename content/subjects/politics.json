@@ -4015,6 +4015,21 @@
             "politics.distinguish-business-claim-and-credit-record.reader-credit-4-basic",
             "politics.distinguish-business-claim-and-credit-record.reader-credit-4-transfer"
           ]
+        },
+        {
+          "name": "统编版普通高中思想政治",
+          "volume": "必修2 经济与社会",
+          "band": "高中",
+          "grade": 10,
+          "unit": "第二课我国的社会主义市场经济体制",
+          "chapter": "综合探究 构建高水平社会主义市场经济体制 · 印刷第28页 · 用履约与公开记录核查企业诚信",
+          "location": "印刷第 28 页（平台第 33 图）。原页给出个体经营者的征信报告节选，将信贷、公共记录和逾期账户分栏。纸面案例把自我陈述、同一主体的履约记录和有权机构记录分开判读。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/33.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.distinguish-business-claim-and-credit-record.pep-b2-r200-p28-basic",
+            "politics.distinguish-business-claim-and-credit-record.pep-b2-r200-p28-transfer"
+          ]
         }
       ]
     },
@@ -7009,6 +7024,18 @@
       "unlocks": "politics.test-relevant-similarity-before-extending-an-analogy",
       "strength": "helpful",
       "reason": "把统计中外部范围相同、内部特征不同的反例用于检查类比要依赖哪些真正相关的条件。"
+    },
+    {
+      "prerequisite": "politics.opportunity-cost",
+      "unlocks": "politics.market-price-and-public-coordination",
+      "strength": "helpful",
+      "reason": "先用资源上限解释为什么选择某一用途会减少另一个用途的可用投入。读资源改配的案例时再查决定者和触发记录，区分经营者响应价格与公共部门实施的措施。"
+    },
+    {
+      "prerequisite": "civics.match-contract-fields-to-specified-promises-and-delivery",
+      "unlocks": "politics.distinguish-business-claim-and-credit-record",
+      "strength": "helpful",
+      "reason": "先按合同编号、交付时间与实际签收核对同一笔交易。读企业宣传与信用资料时沿用主体和时间的核对，再区分履约记录以及有权机构公开的记录。"
     }
   ],
   "questions": [
@@ -11690,6 +11717,40 @@
       "correct": 1,
       "hint": "相同极值对内部如何分布能说明多少？",
       "feedback": "相同范围允许多种内部排列，至少要再对照内部数据。"
+    },
+    {
+      "id": "politics.distinguish-business-claim-and-credit-record.pep-b2-r200-p28-basic",
+      "topic": "politics.distinguish-business-claim-and-credit-record",
+      "type": "choice",
+      "prompt": "阅读原页的示例征信节选。经营者说“我从来没有逾期”。哪一栏能直接核对这个说法是否与报告记录一致？",
+      "options": [
+        "他准备申请的新贷款用途",
+        "信贷记录中发生过逾期的账户数",
+        "他对自身信用的口头评价",
+        "报告上未结清账户的总数"
+      ],
+      "correct": 1,
+      "hint": "报告分别列账户总数、未结清数和发生过逾期的账户数。",
+      "feedback": "信贷记录里的逾期账户项可用来核对说法。未结清本身不等于逾期，口头评价也不是交易记录。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "politics.distinguish-business-claim-and-credit-record.pep-b2-r200-p28-transfer",
+      "topic": "politics.distinguish-business-claim-and-credit-record",
+      "type": "choice",
+      "prompt": "模拟学校采购资料中，甲公司的广告说“每次都准时交付”。有同一合同编号的买方签收单显示约定周二、实际周三。有权机构还公开过同名乙公司的另一条记录。哪句评语最扎实？",
+      "options": [
+        "先用本合同的交付记录核对甲公司的宣称，乙公司的记录另列",
+        "用乙公司的公开记录给甲公司定信用结论",
+        "以甲公司的广告作为它每次准时的证明",
+        "签收单已经足以对甲公司的所有交易作结论"
+      ],
+      "correct": 0,
+      "hint": "核对主体与合同是否相同，再选择记录能说明的范围。",
+      "feedback": "同一合同的约定时间与签收时间能核对这一次履约。乙公司的公开记录涉及另一主体，不能说明甲公司的情况。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

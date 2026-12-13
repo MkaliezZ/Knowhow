@@ -1,6 +1,6 @@
 # 人教版七年级上册数学逐页选练
 
-在数学的初中、七年级筛选器中选择「人教版（2022课标）」和「七年级上册」。本册 102 个在库知识点共有 110 组基础题与迁移题，分布在 94 个印刷页。每条记录都附国家平台单页书影。本版印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc)
+在数学的初中、七年级筛选器中选择「人教版（2022课标）」和「七年级上册」。本册 111 个在库知识点共有 119 组基础题与迁移题，分布在 102 个印刷页。每条记录都附国家平台单页书影。本版印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 104–106 页分别用电子表格检查代数式、用中心日期解释月历九格的和、用十进制展开证明数位和判据。第 168 页将圆柱侧面按指定绕行圈数展开，找出最短路线对应的终点。
 
@@ -166,6 +166,22 @@
 | [第 176 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/183.jpg) | 按两个角的度数和识别互余或互补 | 核对两角和为直角还是平角，判断互余或互补。 |
 | [第 179 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/186.jpg) | 从参照点量指定起始方向的偏角和距离 | 从题给基准方向量角，再用距离定位。 |
 | [第 183 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/190.jpg) | 沿等间隔的圆周点连线，检查图案何时闭合 | 按固定间隔依次连接顶点，观察是否在经过所有顶点前闭合。 |
+
+### 观察轮廓、测量与几何推理
+
+九项练习对应第六章的观察图、操作图、复习题和数学史材料。题目给出练习所需的补充量值，从第六章可进入原页题组。
+
+| 教材栏目 | 印刷页／国家平台图号 | 学习任务 |
+| --- | --- | --- |
+| 6.1 几何图形 · 表面与观察轮廓 | [152／159](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/159.jpg) | 用反例区分立体表面的面与观察所得的轮廓 |
+| 6.1 几何图形 · 练习2 · 线段平移的覆盖带 | [157／164](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/164.jpg) | 用垂直移动量计算线段平移扫过的面积 |
+| 6.1 几何图形 · 习题5 · 正方形绕轴 | [158／165](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/165.jpg) | 用到转轴的最远距离推断圆柱半径与正视宽 |
+| 6.1 几何图形 · 习题11 · 带图案的展开图 | [159／166](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/166.jpg) | 折叠带图案的展开图时按同一端核对边上的记号 |
+| 图说数学史 · 古巴比伦泥版 | [161／168](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/168.jpg) | 先读六十进位的小数位，再比较对角线近似值 |
+| 6.2 直线、射线、线段 · 习题4 · 连续取中点 | [167／174](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/174.jpg) | 按两次取中点的先后反推整段长度和位置 |
+| 6.2 直线、射线、线段 · 习题10 · 交点计数 | [168／175](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/175.jpg) | 数直线的不同交点前检查平行和共点 |
+| 复习题6 · 第8题 · 从三个方向识别圆柱 | [187／194](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/194.jpg) | 用出现圆形的视图确认圆柱轴向和沿轴长度 |
+| 复习题6 · 第12题 · 从公园图换参照点 | [188／195](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/195.jpg) | 交换地图上的起点与目标后反读方位 |
 
 ## 综合与实践 设计学校田径运动会比赛场地
 

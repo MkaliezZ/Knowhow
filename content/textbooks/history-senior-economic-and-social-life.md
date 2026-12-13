@@ -1,6 +1,6 @@
 # 统编版《经济与社会生活》逐页选练
 
-选择历史、高中、高二和本册后，可按章节或题组名称进入练习。本册现登记 75 个知识点，均已配齐本册同一原页的基础题和迁移题，分布在 56 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=dzjc)
+选择历史、高中、高二和本册后，可按章节或题组名称进入练习。本册现登记 85 个知识点，均已配齐本册同一原页的基础题和迁移题，分布在 59 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 53 页以珠海早期取款机照片为起点，用网点分布和使用记录研究服务普及。第 65 页比较铺管、接户和持续供水的不同证据。第 30 页给出电子计算机发展背景，题中良品数为模拟数据。晶体管样机、商品化和集成电路发展可对读馆方年表。 [计算机历史博物馆半导体年表](https://www.computerhistory.org/siliconengine/timeline/)
 
@@ -170,3 +170,20 @@
 | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/54.jpg) | 用数据表注与实体口径限定长期工业产量比较 | 产量表在同一国家栏按年份分列原油和钢，表注解释星号代表原始数据，其余处理到小数后一位。个别栏头用括注列出不同时期的国家名称。 |
 | [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/65.jpg) | 用民居平面示意和复原图区分空间用途与推断 | 同页一图为两河流域民居复原，一图为古埃及民居平面示意。后者标注起居、厨房、谷物贮藏与家畜等不同空间。 |
 | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/68.jpg) | 用道路、住宅与商店记录检验郊区商业形成的解释 | 课首把战后美国道路与汽车变化、人口向郊区迁居和商家开设购物中心放在同一历史叙述，并给出一个购物中心照片。 |
+
+## 村落与城市化证据选练
+
+选择高二和本册后，可按下表中的活动名选练。题目分别练习城与村落的遗址互证、历史地图的年代分层、图表统计范围及市政记录。
+
+| 印刷页 | 选练入口 | 原页依据 |
+| --- | --- | --- |
+| [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/61.jpg) | 分辨耶莫遗址房屋与后世上古居住叙述的证据用途 | 历史纵横记述耶莫房间里的炉灶与地窖，史料阅读并列《周易》《墨子》对早期居住变化的叙述。 |
+| [第 57 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/62.jpg) | 用事件先后检验汉口从港口到专业街市的解释 | 汉口镇栏先叙明成化年间汉水改道、商民与商船集聚，后叙明末商业规模，清嘉庆、道光年间专业街肆进一步发展。 |
+| [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/63.jpg) | 用石家河城内外分布区分空间邻近与同期交换 | 石家河城遗址栏写到城内有不同功能的建筑遗迹，城外有密集分布的50余处村落文化遗址。 |
+| [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/64.jpg) | 按年代图层辨认古典时代雅典常住区和后增城墙 | 雅典城市平面示意图分别标注古典时代居民常住区及罗马元首哈德良时期所加的城墙。 |
+| [第 61 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/66.jpg) | 用罗马租房广告与履约记录区分公开招租和实际出租 | 史料阅读收录罗马时代写在公寓墙上的招租广告，包括起租日期、房屋类别和洽谈联络人。 |
+| [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/67.jpg) | 区分艾希比尔村落的多视角复原与独立证据 | 教材展示艾希比尔村落的配置图、外观图和俯瞰图，正文把面对广场的房间用作集会场所作为可能解释。 |
+| [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/69.jpg) | 用图中年份和地理范围限定城镇化比例判断 | 世界城镇化趋势图以城镇人口占世界总人口的比例为指标，2015年标为53.92%。下方文字记述2011年中国城镇人口超过全国人口一半。 |
+| [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/70.jpg) | 用社区地址和服务项目分辨设施数量与服务种类 | 居住条件段落写到二战后社区从慈善救济扩展到教育、医疗、娱乐和绿化等服务，另举多功能购物中心以及文化体育场馆。 |
+| [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/71.jpg) | 用年份、统计范围与单位区分道路里程和拥堵时长 | 纽约交通照片的说明举出美国1950与2000年的城市公路里程，以及2011年美国的单位车辆平均年拥堵时长。 |
+| [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.t/zh-CN/1787023148858/transcode/image/72.jpg) | 用巴黎街道改造与住户去向资料区分市政建设和居住结果 | 巴黎材料描述连接车站与商业中心的新道路、人行道、照明、排水和住宅增长，属于对城市建设及其观感的描述。 |

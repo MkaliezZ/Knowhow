@@ -2156,6 +2156,21 @@
             "politics.opportunity-cost.q1",
             "politics.opportunity-cost.q2"
           ]
+        },
+        {
+          "name": "统编版普通高中思想政治",
+          "volume": "必修2 经济与社会",
+          "band": "高中",
+          "grade": 10,
+          "unit": "第一单元 生产资料所有制与经济体制",
+          "chapter": "第二课 我国的社会主义市场经济体制 · 印刷第15页 · 识别选择的机会成本",
+          "location": "印刷第 15 页（平台第 20 图）。正文用给定资源总量说明某种产品增加投入时，留给其他产品的投入会减少。题内补充可行方案和顺序，读出取舍中放弃的收益。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/20.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.opportunity-cost.pep-b2-r200-p15-basic",
+            "politics.opportunity-cost.pep-b2-r200-p15-transfer"
+          ]
         }
       ]
     },
@@ -7264,6 +7279,40 @@
       "correct": 1,
       "hint": "看看这个词前面紧接着列了什么。",
       "feedback": "前面的列举提供了具体颜色，用它可以判断这个词说的是颜色很多。"
+    },
+    {
+      "id": "politics.opportunity-cost.pep-b2-r200-p15-basic",
+      "topic": "politics.opportunity-cost",
+      "type": "choice",
+      "prompt": "按原页固定投入的思路看一张模拟计划表：同一批材料只能选一个完整用途。选桥梁模型可完成一次演示，选房屋模型可完成一次竞赛展示。小组原本更看重竞赛展示，但最后选桥梁模型。表中这次选择放弃了什么可行收益？",
+      "options": [
+        "完成一次桥梁模型演示",
+        "模型所占的全部材料重量",
+        "下个月可能买到的另一批材料",
+        "完成一次房屋模型竞赛展示"
+      ],
+      "correct": 3,
+      "hint": "只找同一批材料本来还可以实现的收益。",
+      "feedback": "材料总量固定，两个用途不能兼做。选了桥梁模型后，放弃的是可用同一批材料完成的房屋模型竞赛展示。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "politics.opportunity-cost.pep-b2-r200-p15-transfer",
+      "topic": "politics.opportunity-cost",
+      "type": "choice",
+      "prompt": "课堂给四个纸面方案，最多用8张纸。插画展用8张，评价9分；导览图用6张，评价7分；宣传卡用4张，评价5分；模型用10张，评价11分。方案都按完整交付计，且只在这四个方案中选一个。选插画展时，放弃的最佳可行方案是什么？",
+      "options": [
+        "宣传卡",
+        "插画展",
+        "导览图",
+        "模型"
+      ],
+      "correct": 2,
+      "hint": "先用材料上限排除无法完成的方案，再比较其余未选方案。",
+      "feedback": "模型超过上限，插画展已经选定。未选的两种可行方案里，导览图的评价高于宣传卡。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

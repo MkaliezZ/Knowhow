@@ -173,6 +173,21 @@
 | 第九课 积极奉献社会 | 本页列举志愿讲解、环境服务等活动，并分别讨论社会贡献与能力成长。 | [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/86.jpg) |
 | 第九课 积极奉献社会 | 本页把增强本领与承担社会服务联系起来，提供先学习再应用的学习目标。 | [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/88.jpg) |
 
+## 七年级下册第四单元原页选练
+
+对照七年级下册第四单元印刷页，练习用正式材料区分文件类型、立法阶段、记录范围和预防措施。迁移题使用课堂虚构资料。
+
+| 教材课次 | 选练重点 | 印刷原页 |
+| --- | --- | --- |
+| 第九课 法律为我们护航 | 第76页的领域卡片留出生态文明栏，并要求查找法律、写明推荐理由。题组按题给发布记录和条文内容说明选择依据。 | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2.t/zh-CN/1772437481885/transcode/image/83.jpg) |
+| 第九课 法律为我们护航 | 第77页的体系图列法律部门，旁边文字另述宪法、法律、行政法规与地方性法规。两种栏目采用不同归类依据。 | [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2.t/zh-CN/1772437481885/transcode/image/84.jpg) |
+| 第九课 法律为我们护航 | 第78页以相关链接分列制定、修改和通过等不同立法动作。题组用虚构文献目录核对动作和被改动对象。 | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2.t/zh-CN/1772437481885/transcode/image/85.jpg) |
+| 第九课 法律为我们护航 | 第81页列举涉及乡村发展、基本医疗服务和中小企业经营环境的法律目的。题组区分文本里的目标与事后能检查的记录。 | [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2.t/zh-CN/1772437481885/transcode/image/88.jpg) |
+| 第九课 法律为我们护航 | 第82页有两项实践，分别查年度工作计划和新通过的法律。题组要求用发布记录区分阶段，再填写可回查的条文。 | [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2.t/zh-CN/1772437481885/transcode/image/89.jpg) |
+| 第十课 走近民法典 | 第86页配有隐藏部分姓名、电话号码和地址的电子运单。题组使用虚构的课堂演示数据核对展示范围。 | [第 86 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2.t/zh-CN/1772437481885/transcode/image/93.jpg) |
+| 第十课 走近民法典 | 第89页的生活观察写到误转账及法院依据交易记录作出判决。课堂题只检查给定记录能证实的事件和范围。 | [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2.t/zh-CN/1772437481885/transcode/image/96.jpg) |
+| 第十一课 远离违法犯罪 | 第102页的启思导行给出行为、原因和措施三栏。课堂用非暴力、虚构的校内事例，练记录和复查措施效果。 | [第 102 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e1a2a9e-1e62-451f-a52e-ef99cb4e8bf2.t/zh-CN/1772437481885/transcode/image/109.jpg) |
+
 ## 九年级下册原页补充选练
 
 以下五项选练来自本册正式书影。每项有一道基础题和一道迁移题。实际的访谈、协作和成果检查可依据课内活动记录完成。
