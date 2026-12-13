@@ -517,3 +517,14 @@
 | [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/61.jpg) | 区分询问自己能否行动与请求对方行动 |
 
 尚待补齐的条目包括两个寓言的比较、日常记账和可退押金。复核见第 20–21 页的寓言与第 50、56 页的金钱情境。
+
+## 同版原页补练
+
+各练习含基础题和迁移题。题内情境为独立编写，课本原页用于核对活动要求。
+
+| 印刷页 | 活动 | 练习 |
+| --- | --- | --- |
+| [55](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/62.jpg) | Viewing and Talking 1–3 · 按事件顺序复述 | 用顺序表达把电影情节复述给没看过的人 |
+| [57](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/64.jpg) | Reading for Writing 2 · 归类剧本的语言成分 | 在英语戏剧中分清旁白、台词和演员指令 |
+
+第50页的失物新闻和第55–57页的账单、钞票、找零、延后结账各有明确语境。第85页及其后 Workbook 更侧重收支、词语、剧本事件和金钱话题，没有同一个报价里可核对的费用、暂付押金与退款条件。

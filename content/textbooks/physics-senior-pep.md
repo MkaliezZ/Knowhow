@@ -253,3 +253,7 @@ Energy Kids 高中阅读单《Distributed Energy》把用电侧的发电与储�
 
 - NASA 任务发布页所附 SH0ES 团队预印本印刷第54页给出近邻测距的基线估计及含系统项的不确定度，并与依赖模型的 Planck 结果对照。同一节讨论合并测距资料时的共同依赖。 [7.4 State of the Hubble Tension第54页](https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2022/05/STScI-01G3BRDQACGQ2MY6083X8QXPK1.pdf#page=54)
 - NREL 报告印刷第2页框1并列风、潮汐和地热的资源与转换形式。能源信息署指南是框注来源，教材入口指向实际出版这份报告的 NREL。 [Text Box 1 · Definitions of Types of Renewable Energy第2页](https://docs.nlr.gov/docs/fy22osti/81698.pdf#page=11)
+
+## 美国能源信息署潮流机原图
+
+早期美国能源信息署的《Ocean Energy》页面保留同一潮流机图。图中的水流带动叶轮，正文以风机对照这次能量转换。初步评估潮流场地可对比实际水流记录和潮汐时刻。地热直接用热与发电另见本指南的三类能源资料。 [早期能源信息署原稿 PDF文件第1页](https://ei.lehigh.edu/learners/energy/readings/tidal.pdf#page=1) · [现行潮汐发电原入口](https://www.eia.gov/energyexplained/hydropower/tidal-power.php) · [美国内政部重刊印刷第 13 页](https://www.energy.gov/sites/prod/files/2013/07/f2/OceanEnergyMMS.pdf#page=14)

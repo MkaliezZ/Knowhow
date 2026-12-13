@@ -33192,6 +33192,21 @@
             "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints.r130-original-publication-basic",
             "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints.q3"
           ]
+        },
+        {
+          "name": "美国能源信息署（高中选修拓展资料）",
+          "volume": "Energy Explained",
+          "grade": 12,
+          "band": "高中",
+          "unit": "潮汐发电",
+          "chapter": "Hydropower · Tidal Energy · PDF文件第1页 · 从水流箭头辨认潮流发电的输入",
+          "location": "原件无印刷页码，PDF文件第1页。保存的美国能源信息署早期 Energy Kids 页面有与现行 Tidal power 同一幅潮流机图。图片和该页潮汐正文对应水流、叶轮和发电。两题只比较潮汐与风的运动介质和场地记录。",
+          "reference": "https://ei.lehigh.edu/learners/energy/readings/tidal.pdf#page=1",
+          "reader": "https://www.eia.gov/energyexplained/hydropower/tidal-power.php",
+          "diagnostic_questions": [
+            "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints.r151-basic",
+            "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints.r151-transfer"
+          ]
         }
       ]
     },
@@ -48938,6 +48953,18 @@
       "unlocks": "physics.compare-two-ideal-gas-states-with-the-same-amount-and-check-leaks-or-model-limits",
       "strength": "helpful",
       "reason": "先按样品质量和摩尔质量核对物质的量，再检查两个气体状态的量是否保持一致，选择可用固定气量关系的记录。"
+    },
+    {
+      "prerequisite": "physics.compare-energy-pathways-in-a-model-water-turbine-or-generator",
+      "unlocks": "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints",
+      "reason": "先按水轮模型追踪流动的水怎样把能量交给转动的装置，再在潮流图中辨认水下叶轮和与风机相同的转换环节。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.waves-tides-currents-and-harbour-time-windows",
+      "unlocks": "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints",
+      "reason": "先区分潮时记录与指定地点的水流方向、时段和强弱，再判断潮流机的水流输入在哪些时段有实际观测支持。",
+      "strength": "helpful"
     }
   ],
   "questions": [
@@ -99202,6 +99229,40 @@
       "correct": 2,
       "hint": "用实际运行时间而非24小时求一天发电量，再除以每片区的日用电量。",
       "feedback": "3 MW×8 h=24 MWh，按全天能量估计可覆盖4个片区。"
+    },
+    {
+      "id": "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints.r151-basic",
+      "topic": "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "《Tidal Energy》图中“Current”箭头穿过水下叶轮，正文把潮流机与风机类比。这两个模型中哪条能量链对应图和文字？",
+      "options": [
+        "水面高度不变，所以图示叶轮直接产生热",
+        "空气和水都先受热变为蒸汽，再推动各自叶轮",
+        "流动的海水把能量传给水下叶轮再带动发电机；风机对应的是流动空气带动叶轮",
+        "水下叶轮的转动只能由发电机耗电产生"
+      ],
+      "correct": 2,
+      "hint": "先沿 Current 标出的水流方向找叶轮，再找另一种模型的运动介质。",
+      "feedback": "潮流装置与风机都让流体的运动带动叶轮旋转，再由发电机转换。前者由流动海水驱动，后者由流动空气驱动。"
+    },
+    {
+      "id": "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints.r151-transfer",
+      "topic": "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "两处海湾材料均有涨退时刻表。甲还有多日实测，显示拟比较时段常有明显水流；乙只知道时刻，水流强弱未测。按图中潮流装置的原理，怎样写初步判断？",
+      "options": [
+        "两地只要潮汐时刻可预测，就可写相同的发电功率",
+        "甲的水流实测更能用于初步比较，乙还需测看水流的强弱和时段",
+        "查不到乙的水流数据，便可认定乙任何时候都无潮流",
+        "图上画出的水下叶轮可以直接证明两地都能供热"
+      ],
+      "correct": 1,
+      "hint": "图中推动叶轮的是水流。涨退时刻和流动强度需要不同记录。",
+      "feedback": "海流实测能为叶轮的输入条件提供证据，涨退时刻说明周期。这里还不能给出两地实际发电功率。"
     }
   ]
 }

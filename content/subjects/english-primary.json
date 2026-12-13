@@ -124324,6 +124324,21 @@
             "english.read-short-play-speaker-stage-directions-and-cue.pep9-lower-hear-a-cue-and-time-the-next-actors-line-basic",
             "english.read-short-play-speaker-stage-directions-and-cue.pep9-lower-hear-a-cue-and-time-the-next-actors-line-transfer"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "必修第三册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "Unit 5 The Value of Money",
+          "chapter": "Unit 5 The Value of Money · Reading for Writing 2 · 归类剧本的语言成分",
+          "location": "印刷第 57 页 · 第57页活动2要求从所读剧本各找出人物名、叙述、舞台说明和台词的实例，讨论这些内容怎么写；第56页给剧本文字的角色名和括号动作。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/64.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bf54b36f-4c75-4c91-8b9c-53ce15e4f903&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.read-short-play-speaker-stage-directions-and-cue.r150-required3-p57-basic",
+            "english.read-short-play-speaker-stage-directions-and-cue.r150-required3-p57-transfer"
+          ]
         }
       ]
     },
@@ -486527,6 +486542,40 @@
       "correct": 0,
       "hint": "把第四行的两个小方块和后面的三个大方块分别对回同一行的词。",
       "feedback": "第四行开头两个小方块对应 He 和 has，后面三个大方块承接上一行的三个词。换个对话，要根据正要更正的信息选择强调的位置。"
+    },
+    {
+      "id": "english.read-short-play-speaker-stage-directions-and-cue.r150-required3-p57-basic",
+      "topic": "english.read-short-play-speaker-stage-directions-and-cue",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "排练稿写 “Narrator: The shop is about to close. Sam (turns the sign): We have five minutes.” Sam 应说什么并做什么？",
+      "options": [
+        "Sam says “The shop is about to close” and closes the door.",
+        "Sam turns the sign and says “We have five minutes.”",
+        "Sam says “turns the sign” and leaves.",
+        "Sam says both printed sentences and does not move."
+      ],
+      "correct": 1,
+      "hint": "看说话人标签与放在括号中的表演提示。",
+      "feedback": "Sam 名后的括号交代动作，冒号后才是他要说的话；关店的句子归旁白。"
+    },
+    {
+      "id": "english.read-short-play-speaker-stage-directions-and-cue.r150-required3-p57-transfer",
+      "topic": "english.read-short-play-speaker-stage-directions-and-cue",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "排练发现演员把动作公开念成了 “Lifts the empty envelope.” 编辑者要保持 Sara 的唯一台词 “It is empty.” 并把抬信封写成指令，哪项最清楚？",
+      "options": [
+        "Sara: Lifts the empty envelope. It is empty.",
+        "Narrator (Sara): Lifts the empty envelope and says it.",
+        "Sara: “It is empty, lifts envelope.”",
+        "Sara (lifts the empty envelope): It is empty."
+      ],
+      "correct": 3,
+      "hint": "要让演员一眼分清动作提示与要朗读的内容。",
+      "feedback": "第四项把抬信封放进括号，明确台词只包含 Sara 的实际话语。"
     }
   ]
 }

@@ -48092,6 +48092,21 @@
             "history.convert-era-year-ranges-and-bce-ce-without-year-zero.r148-p087-basic",
             "history.convert-era-year-ranges-and-bce-ce-without-year-zero.sources-year-zero-transfer"
           ]
+        },
+        {
+          "name": "中央研究院（选修查考工具）",
+          "volume": "两千年中西历转换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "史学入门",
+          "chapter": "改历日期与换算说明 · 第14页 · 按中研院原表解释月首和年首",
+          "location": "印刷第 14 页（论文 PDF 第 27 页），图2.3.3是中研院原工具的批次转换示例。对照印刷第 13 页（PDF 第 26 页）图2.3.1中的改历选项与地区。两题练原输入范围和换算设置。",
+          "reference": "https://tdr.lib.ntu.edu.tw/bitstream/123456789/8225/1/U0001-1308202008191400.pdf#page=27",
+          "reader": "https://sinocal.sinica.edu.tw/",
+          "diagnostic_questions": [
+            "history.convert-era-year-ranges-and-bce-ce-without-year-zero.r151-basic",
+            "history.convert-era-year-ranges-and-bce-ce-without-year-zero.r151-transfer"
+          ]
         }
       ]
     },
@@ -67809,6 +67824,18 @@
       "unlocks": "history.preserve-library-count-dates-units-and-approximation",
       "strength": "helpful",
       "reason": "先从历史图表找年份、单位和统计口径，再按日期和册件单位读取馆藏约数，保留原资料的数字精度。"
+    },
+    {
+      "prerequisite": "history.disambiguate-a-sexagenary-year-with-a-dated-reference-and-a-time-window",
+      "unlocks": "history.convert-era-year-ranges-and-bce-ce-without-year-zero",
+      "reason": "在多个可能纪年中先固定原文日期所用的地域、年号和范围，再检验换算工具将空月日放到首日的默认做法。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.calendar-month-end-and-leap-year-rule",
+      "unlocks": "history.convert-era-year-ranges-and-bce-ce-without-year-zero",
+      "reason": "先弄清页表使用的历法、月份和各月日期边界，再区分工具标出的月首与原记载能够支持的事件日期。",
+      "strength": "helpful"
     }
   ],
   "questions": [
@@ -150921,6 +150948,40 @@
       "correct": 1,
       "hint": "先查两份证据说的是第一回还是后来动作，再看质疑应改变哪个范围。",
       "feedback": "两份记录支持不同历史事件。把首发和重发分别定位，既回应质疑也保留能核对的依据。"
+    },
+    {
+      "id": "history.convert-era-year-ranges-and-bce-ce-without-year-zero.r151-basic",
+      "topic": "history.convert-era-year-ranges-and-bce-ce-without-year-zero",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "图2.3.3里第1行和第6行都写“康熙三年四月”，第1行明写初五，第6行的日字段空着。校史摘录只记“康熙三年四月”。按图说明，怎样登记？",
+      "options": [
+        "写1664年4月30日，因为这个日期出现次数多",
+        "记原文到月，注明1664年4月26日是工具为该月给出的首日，用来标记这一范围的开始",
+        "写当地恰好在1664年4月26日发生了事件",
+        "把这一条按清朝的最后一个月登记"
+      ],
+      "correct": 1,
+      "hint": "比较第1行和第6行的日字段与输出日期。",
+      "feedback": "第6行只输入到月，转换表输出1664年4月26日。这里是所给记录范围内的月首，原文没有明确事件日。"
+    },
+    {
+      "id": "history.convert-era-year-ranges-and-bce-ce-without-year-zero.r151-transfer",
+      "topic": "history.convert-era-year-ranges-and-bce-ce-without-year-zero",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "另一条传统纪年资料只记“康熙三年”，同事想用图2.3.3的1664年1月28日当作事件日，又准备把新的英国档案日期也沿用图2.3.1中的改历默认选项。怎样修正这份整理？",
+      "options": [
+        "把两个结果均标作已确定的事件日",
+        "删除原始纪年，让两个日期写法一样",
+        "保留“康熙三年”，把1664年1月28日标为表中的年首，并按英国档案的时间和所用历法回查改历设置",
+        "把公元0年写入原件，两个日期便可互相转换"
+      ],
+      "correct": 2,
+      "hint": "图2.3.3的第7行缺了月日；图2.3.1的改历日期旁标有适用地区。",
+      "feedback": "年首是工具在月日空缺时采用的默认起点。新资料应记录其原纪日、适用历法和地域，再决定改历设置。"
     }
   ]
 }

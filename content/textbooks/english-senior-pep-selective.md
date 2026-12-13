@@ -786,3 +786,14 @@
 ### 先看菜名，再核实可选调味汁
 
 Workbook 的菜单把沙拉名称和调味汁选项分栏。题目考查能从菜单确定什么、点餐时还需确认什么。 [选择性必修第二册第77页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/84.jpg)
+
+## 同版原页补练
+
+各练习含基础题和迁移题。题内情境为独立编写，课本原页用于核对活动要求。
+
+| 印刷页 | 活动 | 练习 |
+| --- | --- | --- |
+| [43](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/50.jpg) | Using Language 4 · 自然结束旅途交谈 | 在英语旅途交谈中自然收尾并回应告别 |
+| [85](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/92.jpg) | Workbook Reading and Writing 2 · 同维度比较明代与现在的旅游 | 按同一维度比较历史与今天的旅行记载 |
+
+第39页旅程只有到达多伦多的当地时刻和分段时间；第44–45页旅行地点接续，第47页给里程、历时和装备。第83页是房型与观景条件，第84–88页有行程访谈、不同地点的经历与时代比较。没有可换算的同一事件两地当地时刻或时差信息。

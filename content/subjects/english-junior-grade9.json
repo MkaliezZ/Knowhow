@@ -57344,6 +57344,21 @@
             "english.write-a-specific-english-thank-you-for-a-received-action.shanghai54-grade9-lower-2013-thank-you-email-basic",
             "english.write-a-specific-english-thank-you-for-a-received-action.shanghai54-grade9-lower-2013-thank-you-email-transfer"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "Unit 5 Open to New Beginnings",
+          "chapter": "Unit 5 Open to New Beginnings · Vocabulary in Use 2c · 感谢信写出帮助和收获",
+          "location": "印刷第 48 页，2024 年审定本公开书影。第48页 2c 用给老师的感谢信把具体帮助与学习改变连起来，并要求另写一封感谢信。",
+          "reference": "https://q6.itc.cn/q_70/images01/20261020/347702a290764c4b89e9176c40445370.jpeg",
+          "reader": "https://www.sohu.com/a/1090222739_122740674",
+          "diagnostic_questions": [
+            "english.write-a-specific-english-thank-you-for-a-received-action.r150-nine-p48-basic",
+            "english.write-a-specific-english-thank-you-for-a-received-action.r150-nine-p48-transfer"
+          ]
         }
       ]
     },
@@ -59221,6 +59236,36 @@
           "diagnostic_questions": [
             "english.classify-listening-claims-as-supported-contradicted-or-not-given.pep9-lower-p042-basic",
             "english.classify-listening-claims-as-supported-contradicted-or-not-given.pep9-lower-p042-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.graduation-speech-sort-ceremonial-functions-by-section",
+      "title": "按表达作用整理英语毕业演讲的开场、主体和结束",
+      "grade": 9,
+      "band": "初中",
+      "subject": "英语",
+      "source": "en-comp-2025",
+      "unit": "Open to New Beginnings",
+      "section": "语言理解与运用",
+      "aliases": [],
+      "goal": "把问候、给听众的建议和结束祝愿归入演讲的相应部分。",
+      "explanation": "先问这句话在对听众做什么。开场可欢迎听众与祝贺，主体逐点给出建议，结束可承接愿望或作告别。同一段出现相近词语时，按表达目的归位。",
+      "editions": [
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "Unit 5 Open to New Beginnings",
+          "chapter": "Unit 5 Open to New Beginnings · Section B 1c · 按发言作用补全三部分图",
+          "location": "印刷第 47 页，2024 年审定本公开书影。第47页 1c 给开场、主体、结束三个位置的结构图，要求重读毕业演讲并填相应信息；第46页给完整开场和三个主体建议的正文。",
+          "reference": "https://q0.itc.cn/q_70/images01/20261020/c75946f89c044b6db6404f45109bd90d.jpeg",
+          "reader": "https://www.sohu.com/a/1090222739_122740674",
+          "diagnostic_questions": [
+            "english.graduation-speech-sort-ceremonial-functions-by-section.r150-nine-p47-basic",
+            "english.graduation-speech-sort-ceremonial-functions-by-section.r150-nine-p47-transfer"
           ]
         }
       ]
@@ -106165,6 +106210,74 @@
       "hint": "分别寻找两项说法对应的原话。一项有冲突的时间，另一项没有相应字段。",
       "feedback": "日期明说是星期六，星期五与记录冲突。记录没有讲交通方式，不能否定学生坐公交。",
       "textbook_only": true
+    },
+    {
+      "id": "english.graduation-speech-sort-ceremonial-functions-by-section.r150-nine-p47-basic",
+      "topic": "english.graduation-speech-sort-ceremonial-functions-by-section",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "毕业演讲提纲的三栏是 Opening、Main points、Closing。句子 “When the work seems hard, ask someone to show you one step.” 放在哪一栏最合适？",
+      "options": [
+        "Opening · welcoming guests",
+        "Closing · wishing graduates well",
+        "Main points · advice for a challenge",
+        "Opening · naming people in the room"
+      ],
+      "correct": 2,
+      "hint": "句子给遇到困难的听众一个做法。",
+      "feedback": "这是用来应对具体困难的一条建议，属于主体要点。"
+    },
+    {
+      "id": "english.graduation-speech-sort-ceremonial-functions-by-section.r150-nine-p47-transfer",
+      "topic": "english.graduation-speech-sort-ceremonial-functions-by-section",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "稿件开头已经欢迎师生，主体已经说了三项建议。哪一句能结束发言并把祝愿交给听众？",
+      "options": [
+        "Thank you for listening. I hope the next year brings you chances to learn.",
+        "Good morning, everyone. Welcome to our school.",
+        "My second suggestion is to make time for practice.",
+        "Let me tell you four more things about the school."
+      ],
+      "correct": 0,
+      "hint": "看此处是否完成告别并留下祝愿。",
+      "feedback": "这句感谢听众并给出未来祝愿，适合结束已完成的发言。"
+    },
+    {
+      "id": "english.write-a-specific-english-thank-you-for-a-received-action.r150-nine-p48-basic",
+      "topic": "english.write-a-specific-english-thank-you-for-a-received-action",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "给指导过你的老师写毕业感谢信。事实卡写 “Ms Gao showed me how to divide a long reading into sections. I finished it without getting lost.” 哪句保留了帮助和结果？",
+      "options": [
+        "You were the best teacher at our school.",
+        "Thank you for reading every page for me.",
+        "Thank you for helping my classmates with their speeches.",
+        "Thank you for showing me how to divide a long reading into sections. After that I could follow it on my own."
+      ],
+      "correct": 3,
+      "hint": "字句应保留老师做过的事与学生实际收获。",
+      "feedback": "把帮助与后续独立阅读连起来，可让收信人确认你感谢哪件事和它带来的改变。"
+    },
+    {
+      "id": "english.write-a-specific-english-thank-you-for-a-received-action.r150-nine-p48-transfer",
+      "topic": "english.write-a-specific-english-thank-you-for-a-received-action",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "同学写 “Thanks for everything. Now all my classmates get full marks.” 已确认的记录只有 “Mr He helped me set a weekly revision plan. I started finishing my review on time.” 怎样改更合适？",
+      "options": [
+        "Thank you for making our whole class score perfectly.",
+        "Thank you for helping me set a weekly revision plan. It helped me finish my review on time.",
+        "I hope you can give everyone a plan next year.",
+        "I did not need a revision plan, but thanks."
+      ],
+      "correct": 1,
+      "hint": "把感谢对象做过的事和自己确实观察到的结果都写进去。",
+      "feedback": "第二句保留原记录的帮助和个人收获，没有扩大到全班成绩。"
     }
   ]
 }
