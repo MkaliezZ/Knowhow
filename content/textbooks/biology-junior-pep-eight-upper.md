@@ -1,6 +1,6 @@
 # 人教版八年级上册生物学逐页选练
 
-本册登记的 61 个知识点均可从原页进入基础题和迁移题。下表列出 53 个印刷页上的 63 个练习入口。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5a29010d-b2f0-4bf0-9e05-e311168cd929&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 70 个知识点均可从原页进入基础题和迁移题。下表列出 62 个印刷页上的 72 个练习入口。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5a29010d-b2f0-4bf0-9e05-e311168cd929&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 8 页把当面说话与听回放时的传声路径画在同一张图上。第 19 页用原始照片核对抓尺读数，固定所读边缘后再比较记录。第 102、104 页分别练习判断河流的调节限度与解释水华观测。
 
@@ -60,13 +60,19 @@
 | [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/84.jpg) | 按受益与资源关系区分捕食、竞争与合作 | 根据实例中谁获得何种资源区分生物间关系。 |
 | [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/85.jpg) | 用结构或行为证据说明生物如何适应生境 | 用环境条件和可观察性状解释适应，同时指出证据边界。 |
 | [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/86.jpg) | 用匹配地点比较植被改变局地温湿的作用 | 对照同一时段的地点与仪器记录，判断植被可能怎样影响近地温湿度。 |
+| [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/87.jpg) | 把传粉作用和摄食关系分开追踪 | 拓展应用第1题用牛、三叶草、土蜂、田鼠和猫讨论间接联系，材料同时给出传粉与摄食。 |
 | [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/88.jpg) | 用边界、组成和相互作用辨认生态系统 | 确定研究边界，说明生物成分与非生物环境怎样相互联系。 |
 | [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/90.jpg) | 按实际物质来源识别生态系统功能角色 | 依据有机物的实际来源辨认生产者、消费者与分解者。 |
 | [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/90.jpg) | 用分解者解释物质返回环境 | 从枯落物的分解追踪物质怎样重新进入环境。 |
 | [第 86 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/91.jpg) | 按取食关系画食物链 | 按箭头从食物指向取食者，检查食物链是否从生产者开始。 |
 | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/92.jpg) | 用食物网的替代路径分析间接变化 | 从食物网中追踪替代通路，说明一种生物变化的间接影响。 |
 | [第 88 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/93.jpg) | 用两张图分开追踪能量流动与物质循环 | 把能量的输入与传递、物质在生物和环境间的循环分别画出。 |
+| [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/94.jpg) | 用同一时段的能量资料检验数量推断 | 拓展应用第1题从能量流动角度讨论食肉动物数量一般少于食草动物的现象。题中的计数和能量数值为假设记录。 |
+| [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/95.jpg) | 以海平面为零点估算生物圈的上下跨度 | 生物圈范围正文以海平面为同一个参考面，说明向上和向下各约10千米。 |
+| [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/96.jpg) | 用深海生物记录分开出现证据和分布推断 | 图5-7旁用高山兀鹫和一次深海狮子鱼影像说明例证，文字给出狮子鱼的观测深度。 |
+| [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/97.jpg) | 用同口径资料比较森林和草原的水土保持 | 图5-8和图5-9分别概括森林、草原的常见条件，并说明两类系统都能保持水土。 |
 | [第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/98.jpg) | 从生态条件和服务证据辨别常见系统类型 | 按生境条件与服务记录识别湿地、淡水等生态系统。 |
+| [第 94 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/99.jpg) | 按活动功能标出动物使用的不同栖息地 | 分析讨论栏给出鹭在河里取食且在河边树上筑巢，以及部分水生动物上岸产卵等案例。 |
 | [第 95 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/100.jpg) | 用物质和迁移线索把局部生态系统放回生物圈 | 追踪水、空气和迁徙生物如何连接不同生态系统。 |
 | [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/101.jpg) | 用系统图核验生物再生生命保障模型 | 把“月宫一号”的物质循环和外部输入分开，在模型图上检查遗漏的环节。 |
 | [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/103.jpg) | 用生态瓶模型权衡光照、组成与观察条件 | 对照生态瓶的组成和光照条件，判断哪些影响可以比较。 |
@@ -80,9 +86,12 @@
 | [第 102 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/107.jpg) | 用时间序列判断生态系统调节及其限度 | 根据河流受干扰和恢复的记录判断调节能力及限度。 |
 | [第 103 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/108.jpg) | 用前后与上下游配对分析人类活动的影响 | 从河流污染治理实例出发，比较前后时段及不同河段的记录。 |
 | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/109.jpg) | 读给定记录解释水体富营养化的因果链 | 将本页水华图与题给营养盐、藻量和溶解氧记录配对，分辨观察事实与推断。 |
+| [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/110.jpg) | 按防护林的服务目标选择观察指标 | 页下“三北”防护林照片与说明提出造林后森林生态系统服务功能有何变化的证据问题。 |
 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/112.jpg) | 用对照和酸度记录解读酸性降水的模拟影响 | 用相同观察条件解读给定模拟降水记录，比较酸度和生物反应。 |
 | [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/114.jpg) | 用同时间基准区分减排和增汇的作用 | 对齐时段、范围和单位，分别识别减少排放和增加吸收。 |
+| [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/115.jpg) | 用相同观察努力解释动物目击数变化 | 节首用长江江豚目击事例引出维护河流生态安全；练习另外提供虚构时长和目击次数，未引用真实数量。 |
 | [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/116.jpg) | 按补给、承载和生态服务评价利用强度 | 用生态系统提供的资源和服务，与各方案的补给及需求对照。 |
 | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/118.jpg) | 按栖息地连接和迁移资料评价廊道 | 以流域保护为背景，在题给的栖息地与迁移图上检验廊道是否连通。 |
 | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/118.jpg) | 用流域联系确定山地、田地和水域的保护重点 | 从流域保护材料出发，把上游、坡地和下游的变化联系起来。 |
 | [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/119.jpg) | 用基线、参照与多项指标评价生态修复 | 用治理区前后的参照点、植被与其他指标评价修复证据。 |
+| [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/121.jpg) | 按相同服务次数比较生活用品的资源负担 | 练习与应用比较不同日常用品选项，其中包括购物袋；新题改用虚构次数与资源分值做纸面比较。 |

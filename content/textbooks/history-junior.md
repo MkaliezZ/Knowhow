@@ -2,14 +2,14 @@
 
 在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
 
-六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。按同册、知识点、原页地址和题对去重，共 731 项活动，使用 1,441 道不同的题。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。按同册、知识点、原页地址和题对去重，共 749 项活动，使用 1,477 道不同的题。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
 
 | 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 | 本册在库点 | 已配本册题组 | 待配知识点 |
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
-| [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 103 | 95 | 95 | 0 |
+| [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 114 | 106 | 106 | 0 |
 | [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 126 | 115 | 115 | 0 |
 | [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 118 | 116 | 116 | 0 |
-| [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 121 | 111 | 111 | 0 |
+| [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 128 | 118 | 118 | 0 |
 | [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 123 | 117 | 117 | 0 |
 | [九年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=b21d337a-5bd5-4753-a515-013eb789656c&contentType=assets_document&subCatalog=tchMaterial) | 23 | 0 | 109–110 | 140 | 135 | 135 | 0 |
 
@@ -438,3 +438,21 @@
 第20课第120页记载，征税办法调整后，原来漏记的一些居民出现在名册里。学生先解释登记数为何会变，再从题给村册辨认哪些人原本已经居住在当地。练习标明了现有记录能够解释的范围。[教材印刷第120页，平台第125图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/125.jpg)
 
 第21课第124页的北京城图用图例表示各期营建范围，用图注说明广宁门在清道光年间改称广安门。学生分别提取扩建和更名的证据，再将这一读图办法用于课堂模拟城图。[教材印刷第124页，平台第129图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/129.jpg)
+
+## 七年级上册第四单元的时间线、地图与史料
+
+这 11 个活动覆盖第四单元导语及第 16–20 课。每项包含一题基础题和一题迁移题。题面另给的展签、名册和地方案例用于练习史料判断。
+
+| 教材位置 | 印刷页／国家平台图号 | 学习任务 |
+| --- | --- | --- |
+| 第四单元 三国两晋南北朝时期：政权分立与民族交融 | [91／96](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/96.jpg) | 核对等距事件图中的实际年代间隔 |
+| 第16课 三国鼎立 | [94／99](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/99.jpg) | 分别记录古地图地点和今地行政归属 |
+| 第16课 三国鼎立 | [95／100](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/100.jpg) | 按史料采用的建国事件解释两种年份 |
+| 第17课 西晋的短暂统一和北方各族的内迁 | [98／103](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/103.jpg) | 用印文核验一项授予身份的史实 |
+| 第17课 西晋的短暂统一和北方各族的内迁 | [100／105](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/105.jpg) | 给内迁记录的户数和人数分别注明口径 |
+| 第17课 西晋的短暂统一和北方各族的内迁 | [101／106](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/106.jpg) | 区分分布纹样相邻与政权边界 |
+| 第18课 东晋南朝政治和江南地区开发 | [102／107](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/107.jpg) | 区分现代展陈的分组与古代证据 |
+| 第18课 东晋南朝政治和江南地区开发 | [106／111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/111.jpg) | 用共同观察项目比较两部史书里的江南 |
+| 第19课 北朝政治和北方民族大交融 | [111／116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/116.jpg) | 借图中坐具理解生活交流并注明摹本来源 |
+| 第19课 北朝政治和北方民族大交融 | [112／117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/117.jpg) | 沿表头辨认改姓方向及样例范围 |
+| 第20课 三国两晋南北朝时期的科技与文化 | [114／119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/119.jpg) | 沿算筹表读数位并识别空位 |

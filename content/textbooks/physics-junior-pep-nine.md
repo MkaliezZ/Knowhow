@@ -1,6 +1,6 @@
 # 人教版九年级全一册物理逐页选练
 
-本册登记的 95 个知识点均有本册原页题组。97 组独立练习分布在 78 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择物理、初中、9 年级、人教版（2022课标）和九年级全一册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 105 个知识点均有本册原页题组。107 组独立练习分布在 88 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择物理、初中、9 年级、人教版（2022课标）和九年级全一册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 106 页先检查开关切换时原支路端电压是否变化，再用干路电流找到新增支路的电流。
 
@@ -335,3 +335,20 @@
 | [第183页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/190.jpg) | 逐段检查中继是否能补足直视路径 |
 | [第184页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/191.jpg) | 分开相对地面不动和覆盖范围 |
 | [第185页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/192.jpg) | 说清光沿弯曲路径传播的类比范围 |
+
+## 用图表和记录判断九年级热学证据
+
+先对齐温度、质量和观察时段，再分别判断内能、机械能与能量去向。
+
+| 印刷页 | 教材依据 | 学习活动 |
+| --- | --- | --- |
+| [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/11.jpg) | 表13.1-1分别列水和冰的比热容。 | 按物态选择比热容数据并预测温升 |
+| [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/12.jpg) | 图13.1-4用海边和沙漠的昼夜温差比较不同材料吸放热后的变化。 | 用同热量对照解释水的热缓冲作用 |
+| [第 7 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/14.jpg) | 练习与应用比较两种液体达到不同沸点前的吸热。 | 比较不同升温终点时先按实际温升归一 |
+| [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/16.jpg) | 图13.2-3和图13.2-4对比混合前后的可见差异。 | 分清扩散后的宏观均匀和分子继续运动 |
+| [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/21.jpg) | 空中足球示例把整体速度、高度与内部分子状态分开。 | 分别判断物体的机械能与内能变化 |
+| [第 16 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/23.jpg) | 图13.3-5并列外界向气体做功与气体向外做功。 | 按同一气体系统合计方向相反的两段功 |
+| [第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/25.jpg) | 原页用接触面积和悬挂记录核查单独的大气压解释。 | 用压力上限检验大气压的单独解释 |
+| [第 21 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/28.jpg) | 图14.1-2列出能量形式，邻文以光合作用为例。 | 给光合作用的能量和物质分别标箭头 |
+| [第 23 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/30.jpg) | 科学世界以伦福德的比热容测量讨论对热本质的认识。 | 用比热容复测检验摩擦温升的一种解释 |
+| [第 24 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/31.jpg) | 图14.1-5把风、太阳辐射、储能和照明放在一个装置示意图中。 | 给风光照明的双输入、储能和输出配平 |

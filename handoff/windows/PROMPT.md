@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,117 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 114 个缺口。其余八门普通学科有 870 个在库点待配，其中艺术有 307 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,158 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 114 个缺口。其余八门普通学科有 870 个在库点待配，其中艺术有 307 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+语文、生物、物理、历史、思想政治增加 51 个选练入口。高中语文从史传、史论原页练称谓、叙事证据、论证和人物短评。八上生物从生态系统原页练观察范围、比较条件和证据归类。九年级物理从热学原页读温度记录、能量变化和解释范围。七上历史按政区图、年代和材料出处练习证据归纳。高中思想政治从逻辑与思维原页练演绎、归纳和类比。新增 51 个知识点、102 道诊断题和 88 条图谱关系，其中 36 条跨学科。 [高中语文史传与史论](../../content/textbooks/chinese-senior-pep-selective-middle.md) · [八上生物生态系统](../../content/textbooks/biology-junior-pep-eight-upper.md) · [九年级物理热学](../../content/textbooks/physics-junior-pep-nine.md) · [七上历史原页](../../content/standards/history.md) · [高中思想政治逻辑与思维](../../content/textbooks/politics-senior-pep.md)
 
 数学、英语、化学、地理增加 41 个选练入口。高一数学从建模活动原页练网络、队列、抽样分类和最优值。高中英语从第四单元原页练看图定位、史事线索、访学记录和地点描写。高中化学按原页核对光谱读数、结构表示和材料证据。八下地理从南方地区原页对读地形、两期城市图与区域材料。新增 39 个知识点、80 道诊断题和 73 条图谱关系，其中 29 条跨学科。 [北师大版高中数学建模](../../content/standards/math.md) · [高中英语历史与传统](../../content/textbooks/english-senior-pep-required.md) · [高中化学物质结构](../../content/textbooks/chemistry-senior-pep-structure.md) · [八下地理南方地区](../../content/textbooks/geography-junior-pep-eight-lower.md)
 

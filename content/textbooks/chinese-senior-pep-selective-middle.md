@@ -4,7 +4,7 @@
 
 第一单元按现行书影登记。第4课为《深刻理解“两个结合”的重大意义》，第5课收录《修辞立其诚》和《人应当坚持正义》。[第4课原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/28.jpg)
 
-共 69 个选练入口，覆盖四个单元、22 篇课文、4 首附录诗词和研习活动。关联 38 个知识点、76 道去重诊断题，其中新增 21 个知识点、独立编写 44 道题。每个入口各有基础题和迁移题。古代汉语特殊句式利用已有知识点另编本册专项题。[机器可读索引](chinese-senior-pep-selective-middle.json)
+逐课表保留 69 个原有入口，覆盖四个单元、22 篇课文、4 首附录诗词和研习活动。关联 38 个知识点、76 道去重诊断题，其中新增 21 个知识点、独立编写 44 道题。每个入口各有基础题和迁移题。古代汉语特殊句式利用已有知识点另编本册专项题。[机器可读索引](chinese-senior-pep-selective-middle.json)
 
 教材入口适用高中 10–12 年级检索，知识点保留建议年级。链接指向各入口的首个书影页。诵读、合作批注、辩论、编辑与写作等课堂任务用真实作品和可观察的表现核查。
 
@@ -101,3 +101,23 @@
 | 古诗词诵读 · 李凭箜篌引 | [128](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/133.jpg) | 区分跨感官意象和所想象的听者反应如何写音乐。 | 朗读记录对应的视听表达和相关诗句。 |
 | 古诗词诵读 · 锦瑟 | [129](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/134.jpg) | 用典故、弦柱、回望等反复出现的线索检验一种读法。 | 诵读后用具体诗句解释哪项看法与何种证据相合。 |
 | 古诗词诵读 · 书愤 | [130](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/135.jpg) | 对照早年记忆、当下处境与结尾用典，理解陆游的感慨。 | 读出段落的情绪变化并给每次转折标注文本证据。 |
+
+## 第三单元史传与史论原页补练
+
+教材逐课表保留 69 个原有栏目，本册现有 12 项页内活动。知识图谱登记 50 个本版知识点，其中 50 个配有原页诊断题。
+
+第三单元新增 11 项原页选练，每项含一题基础题和一题迁移题。新编的历史类比材料均在题面标出。
+
+| 原课 | 印刷页／平台图号 | 练习内容 |
+| --- | --- | --- |
+| 第9课 · 屈原列传 | [82／87](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/87.jpg) | 给传记中的嵌套引语标明传话者和被归话者。 |
+| 第9课 · 屈原列传 | [85／90](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/90.jpg) | 沿史家篇末所读所见追踪判断变化。 |
+| 第9课 · 学习提示 | [86／91](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/91.jpg) | 用并列短语检验同形古今词的解释。 |
+| 第10课 · 苏武传 | [87／92](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/92.jpg) | 读使节叙事时分开先行动作、回礼目的与结果。 |
+| 第10课 · 苏武传 | [88／93](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/93.jpg) | 据搭配辨认同一文言动词的派遣、发动和泄露义。 |
+| 第10课 · 苏武传 | [89／94](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/94.jpg) | 从短反问找出人物直接质疑的前提。 |
+| 第10课 · 学习提示 | [92／97](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/97.jpg) | 区分意动的评价关系与使动的作用关系。 |
+| 第11课 · 过秦论 | [94／99](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/99.jpg) | 按并列人名组的动作读出铺陈分工。 |
+| 第11课 · 过秦论 | [95／100](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/100.jpg) | 从同条件异结果的对照中找出尚待解释处。 |
+| 第11课 · 五代史伶官传序 | [97／102](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/102.jpg) | 用限定注释复查史论的高度概括。 |
+| 第三单元任务三第1项 · 从史家视角写人物短评 | [99／104](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/104.jpg) | 仿史家写人物短评时标清拟写口吻和文本依据。 |

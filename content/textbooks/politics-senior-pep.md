@@ -1,6 +1,6 @@
 # 普通高中思想政治七册学生用书原页选练
 
-七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。另外，《经济与社会》和《当代国际政治与经济》各有一项综合探究，《法律与生活》另补一项综合探究。以下 90 个入口各有一道基础题和一道迁移题。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
+七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。另外，《经济与社会》和《当代国际政治与经济》各有一项综合探究，《法律与生活》另补一项综合探究。以下 100 个入口各有一道基础题和一道迁移题。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
 
 本页按印刷页码编排。电子书文件页序比印刷页大 5，例如《法律与生活》印刷第 97 页对应文件第 102 页。课堂案例的设问和选项由本库编写。 [课标要求与题证](../standards/politics.md) · [财经、法律与哲学专题原页](politics-senior-source-readings.md)
 
@@ -12,7 +12,7 @@
 | [必修4 哲学与文化](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 10 |
 | [选择性必修1 当代国际政治与经济](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9cee6cbd-4ce9-43a2-b884-895dafd832af&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 |
 | [选择性必修2 法律与生活](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc) | 10 | 20 |
-| [选择性必修3 逻辑与思维](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33a1cf09-b3e4-4874-95f4-25d38a5847c3&catalogType=tchMaterial&subCatalog=dzjc) | 13 | 15 |
+| [选择性必修3 逻辑与思维](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33a1cf09-b3e4-4874-95f4-25d38a5847c3&catalogType=tchMaterial&subCatalog=dzjc) | 13 | 25 |
 
 ## 必修1 中国特色社会主义
 
@@ -141,6 +141,23 @@
 | 第十一课 创新思维要善于联想 | [第 97 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=102) | 从创新思维的实践基础设计新方案的检验办法 |
 | 第十二课 创新思维要多路探索 | [第 107 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=112) | 依候选方案和筛选标准区分发散与聚合思维 |
 | 第十三课 创新思维要力求超前 | [第 116 页](https://jks-ai.bdfz.net/pdf/33a1cf09-b3e4-4874-95f4-25d38a5847c3#page=121) | 写明预测的前提并在条件变化后复核预判 |
+
+### 演绎、归纳和类比的原页专项
+
+第六课按判断范围检查推理。第七课分别核对归纳对象是否查全、类比特征能否支持结论。
+
+| 原页 | 练习 | 原页证据 |
+| --- | --- | --- |
+| [印刷第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33a1cf09-b3e4-4874-95f4-25d38a5847c3.t/zh-CN/1787023158015/transcode/image/51.jpg) | 换质时保留主项与量项并换入矛盾谓项 | 原页把换质分成保留主项、保留量项、改变肯否与换入矛盾谓项。 |
+| [印刷第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33a1cf09-b3e4-4874-95f4-25d38a5847c3.t/zh-CN/1787023158015/transcode/image/53.jpg) | 换位时检查原来未周延的项是否被扩大 | 原页以原谓项与结论主项的范围为例区分特称换位和全称逆推。 |
+| [印刷第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33a1cf09-b3e4-4874-95f4-25d38a5847c3.t/zh-CN/1787023158015/transcode/image/54.jpg) | 从三段论结论逆找大项、小项和中项 | 原页从结论的主项与谓项确定小项、大项，并找在两条前提中出现的中项。 |
+| [印刷第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33a1cf09-b3e4-4874-95f4-25d38a5847c3.t/zh-CN/1787023158015/transcode/image/55.jpg) | 用中项的两个可能子集检验三段论 | 原页对照中项在两个前提中的范围，说明联系到同一类别的不同部分无法连接结论两项。 |
+| [印刷第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33a1cf09-b3e4-4874-95f4-25d38a5847c3.t/zh-CN/1787023158015/transcode/image/57.jpg) | 合取判断时核对分项是否属于同一对象和时段 | 原页用各分项成立支持合取，并用已经成立的合取推出其中各项。 |
+| [印刷第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33a1cf09-b3e4-4874-95f4-25d38a5847c3.t/zh-CN/1787023158015/transcode/image/58.jpg) | 用相容选项排除部分可能性并保留其余 | 原页分别解释对相容选项的排除与确认其中一项时的结论范围。 |
+| [印刷第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33a1cf09-b3e4-4874-95f4-25d38a5847c3.t/zh-CN/1787023158015/transcode/image/59.jpg) | 先核对恰选一项的规则再作排除 | 原页把不相容选言的确认、排除与各选项不能同时成立联系起来。 |
+| [印刷第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33a1cf09-b3e4-4874-95f4-25d38a5847c3.t/zh-CN/1787023158015/transcode/image/60.jpg) | 按充分条件检验确认前项和排除后项的推论 | 原页举例区分充分条件下可保真的推理与把后项反推前项的错误。 |
+| [印刷第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33a1cf09-b3e4-4874-95f4-25d38a5847c3.t/zh-CN/1787023158015/transcode/image/67.jpg) | 核对有限总体是否查全再形成全称结论 | 原页把完全归纳的可靠性具体到个别判断真实且总体成员没有遗漏。 |
+| [印刷第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33a1cf09-b3e4-4874-95f4-25d38a5847c3.t/zh-CN/1787023158015/transcode/image/70.jpg) | 先核对相似特征是否与类比结论有关 | 原页用表面相似造成错误分类的事例，说明类比结论仍须核实相关属性。 |
 
 ## 经济与社会：时间差与劳动生产率
 
