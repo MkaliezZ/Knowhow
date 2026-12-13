@@ -169,6 +169,26 @@
 | 长大以后 | 设计小名师 | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/49.jpg)　第42–43页辨认职业装备，查看服装设计图并为喜欢的职业设计工作服。两题说明一个局部如何服务工作。 |
 | 长大以后 | 伙伴同成长 | [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/51.jpg)　第44–45页和伙伴预测职业，用自制道具和服饰展示并记录活动。题组兼查表演中辨认道具与佩戴后能否行动。 |
 
+### 二年级下册逐页选练
+
+本节补齐 13 处同册原页题组，每组包含基础题和迁移题。共 26 题，其中 26 题为本册新增。学习页可在原有课名下选择，也可直接选细分到活动的具体印刷页。下列链接按可观察的练习内容定位。
+
+| 活动 | 教材印刷页 | 练习依据 |
+| --- | --- | --- |
+| 看动作和道具比较画中的儿童游戏 | [第 2 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/9.jpg) | 第2页展示《儿童游戏》和画面局部，引导从动作、器物与儿童之间的位置关系指认熟悉的游戏。 |
+| 看花叶轮廓怎样拼成新形象 | [第 7 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/14.jpg) | 第7页用照片并列植物拼摆作品与拼摆步骤，长叶沿斜向舒展，圆形材料在中心附近组织花形。 |
+| 按观察先后画出草莓和其他植物的变化 | [第 8 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/15.jpg) | 第8页“活动三”用折页和连续小图记录黄瓜、草莓和小麦，草莓折页逐格标出种子、发芽、长叶、开花、结果和成熟。 |
+| 让纸偶和布景一起讲清故事 | [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/18.jpg) | 第11页要求添加场景，用纸偶表演同一故事，并展示井边、山间、街道和住宅等纸偶与布景配合的作品。 |
+| 保留最容易认出动物的几处线条 | [第 15 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/22.jpg) | 第15页把瓢虫、蜻蜓和章鱼从照片或写生画逐步化为线图，比较两侧成对的形状和向外展开的触手。 |
+| 把皮毛或鳞片的纹理画成有方向的点线 | [第 16 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/23.jpg) | 第16页并列动物体表照片、点线描绘与《野兔》作品，要求用点和线表现皮毛的肌理。 |
+| 从小鱼不同阶段提取看得见的配色 | [第 19 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/26.jpg) | 第19页把幼鱼、成长中的小鱼与成熟的小鱼并列，结合色相环观察不同阶段身体线纹与颜色的变化。 |
+| 保留手印的形状，只添用得上的线和点 | [第 24 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/31.jpg) | 第24页用手印添细节的步骤和范画展示：可从掌形与分开的指印找到脸、头饰或装饰的位置。 |
+| 用转印试样选出合适的海洋生物纹理 | [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/38.jpg) | 第31页说明凹凸表面的印制工具可以留下不同肌理，活动比较多种工具在海洋生物图上的转印效果。 |
+| 按凹线和高面解释版画上的留白 | [第 33 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/40.jpg) | 第33页小马示范逐图列出浅凹线、版面上色与成品。印成后可在有色马身中辨认未着色的细线。 |
+| 从手的动作和拿着的工具读懂工作 | [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/46.jpg) | 第39页放大《清明上河图》中的人物动作，并演示用拼贴组合头、手、工具和衣着来表现职业。 |
+| 按要表现的形状选择纸或泥的造型方法 | [第 41 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/48.jpg) | 第41页并列纸做的立体场景与泥材作品，提醒按纸和泥的特征选择折、团、压、捏等造型方法。 |
+| 说清服装设计中的一处细节怎样帮助工作 | [第 43 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5b42fbe0-a48e-4d6f-901a-ba7f8c884124.t/zh-CN/1772437260953/transcode/image/50.jpg) | 第43页将工作服拆成领口、上衣和裤子等局部，又展示带有功能标记的学生设计，引导观察材料与设计思路。 |
+
 ## 三年级上册
 
 人民教育出版社、课程教材研究所编著。国家平台标明按2022年版课程标准修订；平台及所引整件PDF的目录均在电子第5、6页，正文图号与PDF页均比印刷页大7。 [国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0597a198-6cde-47cc-8495-2e1e463db9c4&catalogType=tchMaterial&subCatalog=dzjc) · [整册 PDF](https://media.keben.app/0a12c39725f84d435a6ad31e680a9848d11ac1da36901ec1ee5d8e58e6c915d1.pdf)

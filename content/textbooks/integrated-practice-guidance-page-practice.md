@@ -95,3 +95,55 @@
 | 5 | 给无雨、缺测和有雨的记录分配不同标记 | [移动观测指南 · 数据录入表，PDF 第 17 页](https://media.cocorahs.org/docs/CoCoRaHS_MobileApp_User_Guide.pdf#page=17) | 检查学生自己的记录表是否保留了日期、单位、零值和缺测的原因。 |
 | 2 | 给帽子草图画出它要起作用的部分 | [科学二年级上册课堂表现性评价量表，PDF 第 9 页](https://yun.sxedu.org/player/nfs/download/data1/2024/9/21/20/57/admin/b08e5bdcfb469a74936540723478cee6.pdf#page=9) | 让学生展示第一张草图、试戴反馈和修改处，听本人解释希望解决的使用问题。 |
 | 5 | 在班级图书角值岗时记录并报告异常 | [2022—2023学年度第一学期工作计划，PDF 第 36 页](https://www.yantai.gov.cn/cms_files/jcms1/web1/site/attach/0/dc6204b22c4d4cdbbfd0a92a445286dc.pdf#page=36) | 用模拟书单和实物观察学生能否复点、如实写明差异，并向负责岗位说明待查事项。 |
+
+## 原登记版其余四个册次的原页诊断
+
+从实际年级进入“中小学综合实践活动课程指导纲要（2017年）”，选择下列对应册次。已配在同一正式原页的题组保留原题号，创意草图新增纸面情境。下列页码是《指导纲要》正文的印刷页码。
+
+### 一至二年级
+
+| 活动 | 正文页 |
+| --- | --- |
+| 画出让同伴认准归还格的提示卡 | [第 9 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=9) |
+| 把两处差别改写成可查的问题 | [第 8 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=8) |
+| 记录标志的用途 | [第 3 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=3) |
+| 先向对方确认需要什么帮助 | [第 8 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=8) |
+
+### 小学阶段
+
+| 活动 | 正文页 |
+| --- | --- |
+| 在草图上标出可替换展签的夹位 | [第 9 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=9) |
+| 把两处差别改写成可查的问题 | [第 8 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=8) |
+| 试用物品标签或数字示意图 | [第 4 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=4) |
+| 把排队现象变成观察问题 | [第 4 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=4) |
+| 把共用材料交给下一组 | [第 4 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=4) |
+| 记录标志的用途 | [第 3 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=3) |
+| 先向对方确认需要什么帮助 | [第 8 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=8) |
+
+### 七至九年级
+
+| 活动 | 正文页 |
+| --- | --- |
+| 以本人实际完成的步骤作体验总结 | [第 9 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=9) |
+| 按同一使用要求复核改版 | [第 9 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=9) |
+| 选出能显示作品修改过程的档案材料 | [第 15 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=15) |
+| 用图表和记录回应计数口径问题 | [第 14 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=14) |
+| 修订含糊的时间范围后再调查 | [第 14 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=14) |
+| 定位分类盒或登记页的故障 | [第 5 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=5) |
+| 比较通行记录并交代缺少的时段 | [第 4 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=4) |
+| 按使用者需要改一处指引 | [第 4 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=4) |
+| 用看见的行动说明岗位价值 | [第 4 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=4) |
+| 用过程材料修正在展示中说得过满的话 | [第 14 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=14) |
+| 把指引失效的原因交给下一班 | [第 14 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=14) |
+
+### 十至十二年级
+
+| 活动 | 正文页 |
+| --- | --- |
+| 把上一班的交接遗漏变成下次行动 | [第 9 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=9) |
+| 用多种证据核对个人贡献 | [第 15 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=15) |
+| 核验两种信息渠道都可用 | [第 5 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=5) |
+| 检查封闭入口对人数解释的影响 | [第 5 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=5) |
+| 追踪一个服务周期内的反馈 | [第 5 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=5) |
+| 用岗位事实讨论职业选择 | [第 5 页](https://oss.zjer.cn/330000/gv_tmp/space_uploads/editor/2017/10/26/15090217762868.pdf#page=5) |

@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 25,560 个知识点和发展目标，以及 136,486 道诊断题。37,937 条关系包含 31,232 条学科内关系和 6,705 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 9,506 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 4,847 个另有直接的跨学科关系。其余八门普通学科另有 781 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,250 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 25,573 个知识点和发展目标，以及 136,554 道诊断题。37,964 条关系包含 31,247 条学科内关系和 6,717 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 9,519 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 4,854 个另有直接的跨学科关系。其余八门普通学科另有 772 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,250 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+地理、英语、艺术、综合实践活动增加 60 个选练入口。高中地理对照原页核查环境要素的关系、坡面收支与区域尺度。七下英语从饮食和菜单原页提取数量、选项与点餐条件。人教小学美术补齐二下册次题组，用作品和原页观察核对造型与表达。综合实践活动从正式纲要补齐其余学段的原页题组，练核对调研记录、设计与成果。新增 13 个知识点、68 道诊断题和 27 条图谱关系，其中 12 条跨学科。补齐已登记的 41 处册次题组缺口。 [高中地理自然环境的整体性与差异性](content/textbooks/geography-senior-pep-physical-foundations.md) · [人教七下英语饮食与菜单](content/textbooks/english-junior-pep-grade7-lower.md) · [小学二下美术原页选练](content/textbooks/arts-primary-pep-visual.md) · [综合实践活动课程指导纲要](content/textbooks/integrated-practice-guidance-page-practice.md)
 
 数学、物理、艺术、综合实践活动增加 55 个选练入口。北师大九上对照原页练二次函数图象、测点模型、方程与取值限制。九年级物理从原页检查电路图、支路状态和读数。高中艺术通过作品和模型的原页核对补齐同册题组。小学综合实践活动从正式纲要的原页练核对活动记录与作品证据。新增 13 个知识点、110 道诊断题和 31 条图谱关系，其中 18 条跨学科。补齐已登记的 33 处册次题组缺口。 [北师大九上二次函数](content/textbooks/math-junior-bnu-nine-upper-quadratic.md) · [九年级物理电流和电路](content/textbooks/physics-junior-pep-nine.md) · [高中艺术与科学](content/textbooks/arts-senior-pep.md) · [小学综合实践活动](content/textbooks/integrated-practice-guidance-page-practice.md)
 

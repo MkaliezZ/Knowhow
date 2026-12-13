@@ -1,6 +1,6 @@
 # 高中地理选择性必修1《自然地理基础》原页选练
 
-本册 76 个已登记知识点均有本册原页基础题和迁移题。前面的表列出已有的 9 处选练入口，包括把已有的北极星定位、地转偏向、水量平衡和黄土证据四个知识点接入本册。其余小节和问题研究可在[高中地理逐节选练](geography-senior-pep.md)查看。 在学习页选择「地理 → 高中 → 11 年级 → 人教版（普通高中） → 选择性必修1 自然地理基础」，再按具体页码和知识点练习。 [国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=373d48bd-c1b4-4edd-b148-628713692ba3&catalogType=tchMaterial&subCatalog=dzjc)
+本册 81 个已登记知识点均有本册原页基础题和迁移题。前面的表列出已有的 9 处选练入口，包括把已有的北极星定位、地转偏向、水量平衡和黄土证据四个知识点接入本册。其余小节和问题研究可在[高中地理逐节选练](geography-senior-pep.md)查看。 在学习页选择「地理 → 高中 → 11 年级 → 人教版（普通高中） → 选择性必修1 自然地理基础」，再按具体页码和知识点练习。 [国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=373d48bd-c1b4-4edd-b148-628713692ba3&catalogType=tchMaterial&subCatalog=dzjc)
 
 平台图页比印刷页大 5。题目中的人物、数值和调查记录由题库另给。
 
@@ -131,3 +131,21 @@
 | 用卑尔根气候图的双轴分开读气温和降水 | 用赤道海岛的温度、降水和区位资料检验气候标签 | 先把温度和降水作为两项独立指标读准，再用同地域的两项资料核对赤道海岛是否符合典型气候描述。 |
 | 用同一圆形底面积沿高叠起解释圆柱体积 | 用湖面面积和平均深度解释湖泊的蓄水量差异 | 从底面积与垂直高度相乘的体积关系出发，在湖盆应用中把局部最深点换成覆盖完整湖面的平均水深。 |
 | 用每百克营养值和实际份量换算食物所含的量 | 读月径流比率时用各河本站的年径流总量作分母 | 把不等总量下用各自整体乘占比的做法迁移到水文站记录，用各站年量还原同一个月的实际水量。 |
+
+## 第五章的系统关系与空间尺度选练
+
+第五章的十组新增原页选练涵盖自然环境的整体功能、坡面物质收支、演变阶段、区域和局部尺度。
+地区名称来自教材，题面另给可比较的模拟记录。 [本章目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/5.jpg)
+
+| 印刷页／国家平台图号 | 教材栏目 | 选练任务 |
+| --- | --- | --- |
+| [80／85](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/85.jpg) | 第一节 自然环境的整体性 · 图5.2 | 用具体交换过程解释一个方向的箭头 |
+| [81／86](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/86.jpg) | 第一节 自然环境的整体性 · 自然环境的整体功能 | 区别共同生产的证据与相对稳定的证据 |
+| [82／87](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/87.jpg) | 第一节 自然环境的整体性 · 坡面土壤厚度的稳定性 | 把土层厚度相对稳定读成补给与流失相抵 |
+| [83／88](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/88.jpg) | 第一节 自然环境的整体性 · 图5.3 | 区分景观阶段先后与每阶段持续时间 |
+| [84／89](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/89.jpg) | 第一节 自然环境的整体性 · 东北森林变化案例 | 核查林地变化、径流与土壤线索是否来自可比地点和年份 |
+| [85／90](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/90.jpg) | 第一节 自然环境的整体性 · 图5.5 | 沿系统图分清最先发生的变化与后续分支 |
+| [86／91](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/91.jpg) | 第二节 自然环境的地域差异性 · 地域差异 | 在大致同纬的剖面上比较海岸至内陆的水分差别 |
+| [87／92](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/92.jpg) | 第二节 自然环境的地域差异性 · 图5.7 | 用全球自然带图的图例和近似匹配剖面核对纬向分异 |
+| [89／94](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/94.jpg) | 第二节 自然环境的地域差异性 · 图5.12 | 在同一高度对比两坡并从各自山麓起读带谱 |
+| [90／95](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/95.jpg) | 第二节 自然环境的地域差异性 · 草原上的盐碱地 | 用邻近样地的微地形区别局部盐斑与广域自然带 |

@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,506 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 781 个在库点待配，其中艺术有 263 个，科学有 115 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,519 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 772 个在库点待配，其中艺术有 254 个，科学有 115 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+地理、英语、艺术、综合实践活动增加 60 个选练入口。高中地理对照原页核查环境要素的关系、坡面收支与区域尺度。七下英语从饮食和菜单原页提取数量、选项与点餐条件。人教小学美术补齐二下册次题组，用作品和原页观察核对造型与表达。综合实践活动从正式纲要补齐其余学段的原页题组，练核对调研记录、设计与成果。新增 13 个知识点、68 道诊断题和 27 条图谱关系，其中 12 条跨学科。补齐已登记的 41 处册次题组缺口。 [高中地理自然环境的整体性与差异性](../../content/textbooks/geography-senior-pep-physical-foundations.md) · [人教七下英语饮食与菜单](../../content/textbooks/english-junior-pep-grade7-lower.md) · [小学二下美术原页选练](../../content/textbooks/arts-primary-pep-visual.md) · [综合实践活动课程指导纲要](../../content/textbooks/integrated-practice-guidance-page-practice.md)
 
 数学、物理、艺术、综合实践活动增加 55 个选练入口。北师大九上对照原页练二次函数图象、测点模型、方程与取值限制。九年级物理从原页检查电路图、支路状态和读数。高中艺术通过作品和模型的原页核对补齐同册题组。小学综合实践活动从正式纲要的原页练核对活动记录与作品证据。新增 13 个知识点、110 道诊断题和 31 条图谱关系，其中 18 条跨学科。补齐已登记的 33 处册次题组缺口。 [北师大九上二次函数](../../content/textbooks/math-junior-bnu-nine-upper-quadratic.md) · [九年级物理电流和电路](../../content/textbooks/physics-junior-pep-nine.md) · [高中艺术与科学](../../content/textbooks/arts-senior-pep.md) · [小学综合实践活动](../../content/textbooks/integrated-practice-guidance-page-practice.md)
 

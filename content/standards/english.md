@@ -1,5 +1,7 @@
 # 英语课标和教材的逐项核对
 
+人教版七下 Unit 4 新增 9 组原页阅读。学生根据英文餐食记录、订单、菜单和图例核对人员、份量、费用及材料来源。 [七下书面阅读选练](../textbooks/english-junior-pep-grade7-lower.md#unit-4-菜单与食物短文选练)
+
 人教高中英语选择性必修第一册第一单元新增6组原页选练，涉及标题、同根词、所属及部分数量关系从句、思考时间表达和人物介绍修订。本册同页题组覆盖43／46个登记点，原有3个待配册次目标继续保留。 [第一单元原页与任务](../textbooks/english-senior-pep-selective.md#第一单元的语法接话与修订选练)
 
 人教九下第65页新增两组戏剧结尾选练，本册同页题组覆盖86／89个登记点。REB Senior Six 文学补充册第38、104页新增三组，覆盖4／5个登记点。 [九下书影与选练](../textbooks/english-junior-pep-grade9-lower.md) · [境外文学补充页](../textbooks/english-literature-reb-senior6.md)

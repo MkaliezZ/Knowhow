@@ -10,7 +10,7 @@
 
 ## 按原页补练
 
-本册登记 60 个知识点，其中 59 个在本版有同页基础题与迁移题。下表列出 19 项按原页补练。
+本册登记的 69 个知识点均有本版同页基础题和迁移题。下表列出 19 项按原页补练。
 
 | 教材栏目和印刷页 | 学习任务 |
 | --- | --- |
@@ -34,7 +34,7 @@
 | [U8 · Project 3b · 按地点和角色出入改写分场提纲 · 第64页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/73.jpg) | 把英文故事改成写清地点、角色和动作的分场提纲 |
 | [U8 · Reading Plus 1 · 按场次追踪角色的要求如何加码 · 第73页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/82.jpg) | 在英文短剧中追踪一名角色的要求如何随场次变化 |
 
-第24页的运动调查记录项目、理由和频率。比较小组报告时，可用样本人数说明选择人数与比例分别反映什么。第24页现配简报选练。基础题核对参训频次和命中率各自需要的记录，迁移题用给定的原创训练表比较命中数和比例。 [印刷第 24 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/33.jpg)第27、29、32页涵盖点餐、询问和招待，辨选 some 与 any 仍待一页能呈现相应语境的材料。
+第24页的运动调查记录项目、理由和频率。比较小组报告时，可用样本人数说明选择人数与比例分别反映什么。第24页现配简报选练。基础题核对参训频次和命中率各自需要的记录，迁移题用给定的原创训练表比较命中数和比例。 [印刷第 24 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/33.jpg)第77页听力原稿已有辨选 some 与 any 的原页练习，区分询问有无、说明用完和主动提供。
 
 ## Unit 1 Animal Friends
 
@@ -99,6 +99,22 @@
 | U4 · Section B · 写饮食记录 | 写出记录的数量或频率，用恰当量词表达剩余量。 | 根据实际或模拟的一日食物记录写说明，核对份量、食物类别和用量。 | [第 31 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/40.jpg) |
 | U4 · Project · 设计菜单 | 在菜单中标清饮食类别、提供方式和可点的份量。 | 小组用一张原创菜单互相点餐，核对菜单描述能否避免混淆份量和数量。 | [第 32 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/41.jpg) |
 | U4 · Reading Plus · 食物说法与膳食图示 | 用图示的类别和份量检查饮食说法的适用范围。 | — | [第 68 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/77.jpg) |
+
+## Unit 4 菜单与食物短文选练
+
+选择英语、初中、七年级与本册，再按下表活动名选练。对话、菜单、图例和餐食记录均为题内资料。
+
+| 栏目 | 印刷页／国家平台图号 | 选练活动 | 原页依据 |
+| --- | --- | --- | --- |
+| Opening page | [25／34](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/34.jpg) | 用英文餐盘卡区分菜名、餐次和饮品栏 | 单元开篇用食物图片和观察提示引出餐食选择。练习把给定的食物及菜单表头读作不同层次的信息。 |
+| Section A 1a–1d | [26／35](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/35.jpg) | 分清一餐实际记录和通常吃什么 | 1a 将食物名称与图对应，1d 用 usually 和三种餐次询问日常饮食。练习以独立英文记录对齐餐次与常见频率。 |
+| Section A 2a | [27／36](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/36.jpg) | 用英文对话区分提议、备选和已经同意的菜品 | 2a 印有点餐对话，逐轮出现提议、二选一以及应答。练习只读另一份原创对话，区分提及和决定。 |
+| Section A 2b–2d | [28／37](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/37.jpg) | 在不同人和食品饮品之间核对英文订单 | 2b 按每位说话者填写选择，2d 将 Food 与 Drink 分栏。练习用原创姓名及补记核对两种分类口径。 |
+| Grammar Focus | [29／38](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/38.jpg) | 从书面订单核对单位、份数和未确认的量 | 本页的语法表区分食物名词及点餐结构，并以词组练习表达份量。题用独立店铺卡说明固定单位和需要再确认的选择。 |
+| Section B 1b–1c | [30／39](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/39.jpg) | 读英文短文时配对分段主旨和直接细节 | Section B 的饮食文章分段介绍不同习惯，阅读题要求从正文查回相应内容。练习使用虚构社团日记，不评价真实营养效果。 |
+| Section B 2a–2b | [31／40](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/40.jpg) | 把两列饮食记录写成保留缺失信息的英文留言 | 本页要求根据个人饮食记录写简短说明。题给原创表格转写任务，区分空栏、明确未带和确已带到。 |
+| Project | [32／41](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/41.jpg) | 读英文套餐的包含项目、份量和另付价格 | 项目页把菜单条目组织为栏目，并要求根据给定场景设计和读用菜单。题给原创菜单卡明确价目和套餐范围。 |
+| Reading Plus | [68／77](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/77.jpg) | 按英文图例分清类名、例项与图外项目 | Reading Plus 把英文食物说法与食品类别图并列。练习只读取原创展板的示例和类标，不给出营养建议。 |
 
 ## Unit 5 Here and Now
 
