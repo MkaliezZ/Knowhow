@@ -126870,6 +126870,156 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.construct-a-rectangle-from-two-given-lengths-by-transferring-them-onto-perpendicular-rays",
+      "title": "把给定的长宽截在直角两臂上，再补出第四个顶点",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "平行四边形和梯形",
+      "section": "平行四边形和梯形 · 给定两条邻边完成长方形",
+      "goal": "先确定直角，把两条指定长度分别移到它的两臂，再用垂线确定余下的顶点。",
+      "explanation": "长与宽共用一个顶点，两条边垂直。定下它们的两个远端后，各过一个远端作所在边的垂线，交点就是第四个顶点。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "平行四边形和梯形",
+          "chapter": "画长方形 · 例5 · 给定两条邻边完成长方形",
+          "location": "印刷第 75 页（国家平台第 80 图）。例5以给出的两条线段为长和宽，分图演示先画直角、用圆规截取两邻边、分别过端点作垂线。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/80.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.construct-a-rectangle-from-two-given-lengths-by-transferring-them-onto-perpendicular-rays.r185-quad-basic",
+            "math.construct-a-rectangle-from-two-given-lengths-by-transferring-them-onto-perpendicular-rays.r185-quad-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.classify-right-and-isosceles-trapezoids-by-their-legs-and-base-angles",
+      "title": "先确认梯形的底和腰，再辨认直角梯形与等腰梯形",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "平行四边形和梯形",
+      "section": "平行四边形和梯形 · 由腰和角辨认特殊梯形",
+      "goal": "先找唯一一组平行对边作为两底，再依据两腰是否等长或是否出现直角辨认特殊梯形。旋转图形后仍按这些条件判断。",
+      "explanation": "本册把只有一组对边平行的四边形叫作梯形。另一组边是腰；两腰等长得到等腰梯形，有一个直角得到直角梯形。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "平行四边形和梯形",
+          "chapter": "认识梯形 · 定义与例7 · 由腰和角辨认特殊梯形",
+          "location": "印刷第 80 页（国家平台第 85 图）。上半页标明梯形的上底、下底、两腰；例7用角与边两种不同依据命名直角梯形、等腰梯形。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/85.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.classify-right-and-isosceles-trapezoids-by-their-legs-and-base-angles.r185-quad-basic",
+            "math.classify-right-and-isosceles-trapezoids-by-their-legs-and-base-angles.r185-quad-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.split-a-parallelogram-into-two-trapezoids-by-choosing-the-endpoints-of-a-cut",
+      "title": "选择切线的两个端点，让平行四边形分成两个梯形",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "平行四边形和梯形",
+      "section": "平行四边形和梯形 · 一刀分出两个梯形",
+      "goal": "把切线的两个端点放在一组对边内部，分别检查留下的平行边和切线的方向。",
+      "explanation": "沿线剪开后，两块都保留了原平行底边的一段。切线若还平行于另一组边，得到的是两个平行四边形；若不平行于那组边，两个新四边形就各有且只有一组对边平行。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "平行四边形和梯形",
+          "chapter": "练习十六 · 第3题 · 一刀分出两个梯形",
+          "location": "印刷第 82 页（国家平台第 87 图）。第3题明确要求在平行四边形纸上剪一刀，使两块都成为梯形，另让学生从梯形中剪出平行四边形。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/87.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.split-a-parallelogram-into-two-trapezoids-by-choosing-the-endpoints-of-a-cut.r185-quad-basic",
+            "math.split-a-parallelogram-into-two-trapezoids-by-choosing-the-endpoints-of-a-cut.r185-quad-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.distinguish-possible-from-necessary-quadrilaterals-when-one-side-is-hidden",
+      "title": "从露出的边判断哪些四边形仍可能成立",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "平行四边形和梯形",
+      "section": "平行四边形和梯形 · 部分图形被遮住时检查可能的补法",
+      "goal": "用看得见的边确定已经满足的平行关系，再比较两种可能的补图，分清可能与一定。",
+      "explanation": "上、下两边的方向能确定时，平行关系不会因左侧被挡住而改变。另一组对边是否平行，要看被挡住的那一边；给出两种符合已知条件的补法，就能说明结论尚不唯一。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "平行四边形和梯形",
+          "chapter": "练习十六 · 第4题 · 部分图形被遮住时检查可能的补法",
+          "location": "印刷第 82 页（国家平台第 87 图）。第4题用正方形纸遮住四边形的一部分，露出上下两条水平边的一段和右斜边，询问原图可能是什么四边形。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/87.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.distinguish-possible-from-necessary-quadrilaterals-when-one-side-is-hidden.r185-quad-basic",
+            "math.distinguish-possible-from-necessary-quadrilaterals-when-one-side-is-hidden.r185-quad-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.track-a-sliding-top-vertex-through-triangle-trapezoid-and-parallelogram-cases",
+      "title": "在点子图上移动一个顶点，找出图形改变类别的位置",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "平行四边形和梯形",
+      "section": "平行四边形和梯形 · 移动顶点经过图形分类的边界",
+      "goal": "保持下底和上底左端不动，令上底右端沿平行方向移动，按边是否重合及两组对边的方向区分三角形、梯形与平行四边形。",
+      "explanation": "动点与上底左端重合时上底长度为零。动点向右移动后上下两边平行且同向排列；两底长度相等时两腰走向相同，其他正长度位置两腰走向不同。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "平行四边形和梯形",
+          "chapter": "练习十七 · 第5题 · 移动顶点经过图形分类的边界",
+          "location": "印刷第 86 页（国家平台第 91 图）。第5题点子图让顶点A沿水平方向右移，保留底边和左侧边，要求指出图形在连续几幅图中怎样变化。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/91.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.track-a-sliding-top-vertex-through-triangle-trapezoid-and-parallelogram-cases.r185-quad-basic",
+            "math.track-a-sliding-top-vertex-through-triangle-trapezoid-and-parallelogram-cases.r185-quad-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -161150,6 +161300,42 @@
       "unlocks": "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region",
       "strength": "helpful",
       "reason": "先区分内圆、外圆和它们的面积差，再用单侧的路宽重建未知半径，为围内总面积或铺路面积选式。"
+    },
+    {
+      "prerequisite": "math.set-square-perpendicular-through-point",
+      "unlocks": "math.construct-a-rectangle-from-two-given-lengths-by-transferring-them-onto-perpendicular-rays",
+      "strength": "helpful",
+      "reason": "会过指定端点作垂线后，才能让长和宽的两条对边在正确方向相交，以确定长方形的第四个顶点。"
+    },
+    {
+      "prerequisite": "math.construct-a-rectangle-from-two-given-lengths-by-transferring-them-onto-perpendicular-rays",
+      "unlocks": "labor.assemble-and-check-a-model-against-a-drawing",
+      "strength": "helpful",
+      "reason": "按图准备长方形模型底板时，除照抄长和宽外还要核对共同的直角与远端的定位，使孔位或部件可以对准。"
+    },
+    {
+      "prerequisite": "math.quadrilateral-classes-by-parallel-pairs",
+      "unlocks": "math.classify-right-and-isosceles-trapezoids-by-their-legs-and-base-angles",
+      "strength": "helpful",
+      "reason": "先认出梯形唯一的一组平行底边，才能把量腰长与检直角分别用于特殊梯形的命名。"
+    },
+    {
+      "prerequisite": "math.parallelogram-opposite-edge-directions",
+      "unlocks": "math.split-a-parallelogram-into-two-trapezoids-by-choosing-the-endpoints-of-a-cut",
+      "strength": "helpful",
+      "reason": "先辨明原纸片哪两组对边平行，再检查切线改变了哪一组方向、哪一组仍被两块保留。"
+    },
+    {
+      "prerequisite": "math.quadrilateral-classes-by-parallel-pairs",
+      "unlocks": "math.distinguish-possible-from-necessary-quadrilaterals-when-one-side-is-hidden",
+      "strength": "helpful",
+      "reason": "根据平行对边的组数判断类别，才能说清楚同样的露出部分为什么允许两种不同的补图。"
+    },
+    {
+      "prerequisite": "math.parallelogram-opposite-edge-directions",
+      "unlocks": "math.track-a-sliding-top-vertex-through-triangle-trapezoid-and-parallelogram-cases",
+      "strength": "helpful",
+      "reason": "先会在点子图核查两边的走向，再追踪一个顶点水平移动到哪一格时，第二组对边也开始平行。"
     }
   ],
   "questions": [
@@ -480495,6 +480681,330 @@
       "correct": 1,
       "hint": "从外边界沿半径向内走2米就到水景边缘。",
       "feedback": "外半径9米，内半径9−2＝7米。只铺环带，应从外圆面积扣去内圆面积。"
+    },
+    {
+      "id": "math.construct-a-rectangle-from-two-given-lengths-by-transferring-them-onto-perpendicular-rays.r185-quad-basic",
+      "topic": "math.construct-a-rectangle-from-two-given-lengths-by-transferring-them-onto-perpendicular-rays",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "要按两段纸样给出的长度画一个长6厘米、宽4厘米的长方形。已画出一个直角。下一步怎样做才能把长和宽都定下来？",
+      "options": [
+        "在同一条直角边上依次量6厘米和4厘米",
+        "从直角顶点出发，在一条边上量6厘米，在另一条边上量4厘米",
+        "只量一条长6厘米的对角线",
+        "从两条边上各自任意选一点，只要两点相距4厘米"
+      ],
+      "correct": 1,
+      "hint": "看哪两条边在长方形内共用这个直角顶点。",
+      "feedback": "长和宽是相邻边。两段都从直角顶点出发，并分别落在直角的两条射线上。"
+    },
+    {
+      "id": "math.construct-a-rectangle-from-two-given-lengths-by-transferring-them-onto-perpendicular-rays.r185-quad-transfer",
+      "topic": "math.construct-a-rectangle-from-two-given-lengths-by-transferring-them-onto-perpendicular-rays",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "AB和AD已按要求画好，互相垂直，长分别为7厘米和3厘米，顶点顺序是A、B、C、D。用哪两条辅助线的交点确定C？",
+      "options": [
+        "在B处作AD的垂线，在D处作AB的垂线",
+        "从B和D分别连到A",
+        "画AB与AD的中点连线",
+        "在B处作AB的垂线，在D处作AD的垂线"
+      ],
+      "correct": 3,
+      "hint": "BC与AB相邻，DC与AD相邻。这两处角应有什么共同特点？",
+      "feedback": "在B处垂直于AB的线决定BC的方向，在D处垂直于AD的线决定DC的方向；两线相交确定C。"
+    },
+    {
+      "id": "math.classify-right-and-isosceles-trapezoids-by-their-legs-and-base-angles.r185-quad-basic",
+      "topic": "math.classify-right-and-isosceles-trapezoids-by-their-legs-and-base-angles",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一个梯形侧放在纸上，只有左、右两边互相平行。要验证它是等腰梯形，应当量哪两边并检查是否同长？",
+      "options": [
+        "左边与右边",
+        "一条平行边和任意一条相邻边",
+        "上边与下边，也就是两条不平行的边",
+        "两条对角线，量出后相加"
+      ],
+      "correct": 2,
+      "hint": "侧放只改变纸面方向，不改变哪些是底、哪些是腰。",
+      "feedback": "左、右平行边是底。上、下两条不平行的边才是腰，两腰相等就是等腰梯形。"
+    },
+    {
+      "id": "math.classify-right-and-isosceles-trapezoids-by-their-legs-and-base-angles.r185-quad-transfer",
+      "topic": "math.classify-right-and-isosceles-trapezoids-by-their-legs-and-base-angles",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "甲、乙两张纸都已经确认是梯形。甲的一条腰与一条底互相垂直；乙的两腰都长5厘米。现有记录能确定哪项？",
+      "options": [
+        "甲是直角梯形，乙是等腰梯形",
+        "甲和乙都是等腰梯形",
+        "甲是等腰梯形，乙是直角梯形",
+        "必须让上底水平，才能给这两个梯形命名"
+      ],
+      "correct": 0,
+      "hint": "甲提供的是角的条件，乙提供的是边长的条件。",
+      "feedback": "甲的腰与底形成直角，满足直角梯形的定义。乙的两腰等长，满足等腰梯形的定义。"
+    },
+    {
+      "id": "math.split-a-parallelogram-into-two-trapezoids-by-choosing-the-endpoints-of-a-cut.r185-quad-basic",
+      "topic": "math.split-a-parallelogram-into-two-trapezoids-by-choosing-the-endpoints-of-a-cut",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一张长方形纸上下两边水平。在上边、下边的内部各选一点连成直线并剪开。哪种选点方法能得到两个各有且只有一组对边平行的梯形？纸宽8厘米。",
+      "options": [
+        "两点都离各自左端2厘米",
+        "上点离左端2厘米，下点离左端5厘米",
+        "两点都离各自左端5厘米",
+        "两点都取各自底边的中点"
+      ],
+      "correct": 1,
+      "hint": "剪后两块仍保留上下底。检查切口是否还跟长方形的左右两边平行。",
+      "feedback": "两个端点离左端的距离不同，切口倾斜，与竖直的左右边不平行；两块都只留下一组平行对边。"
+    },
+    {
+      "id": "math.split-a-parallelogram-into-two-trapezoids-by-choosing-the-endpoints-of-a-cut.r185-quad-transfer",
+      "topic": "math.split-a-parallelogram-into-two-trapezoids-by-choosing-the-endpoints-of-a-cut",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一张斜平行四边形纸，上底和下底各长10厘米。从上底左端沿上底量3厘米，从下底左端沿下底也量3厘米，连接这两点剪开。若目标是两个梯形，哪项修改有效？",
+      "options": [
+        "保留两个点，因为斜平行四边形只要一剪就成两个梯形",
+        "把上下两个点都改为离左端5厘米",
+        "只把下底的点改为离左端6厘米，保持上底的点不动",
+        "把上下两个点一起向右移1厘米"
+      ],
+      "correct": 2,
+      "hint": "沿两条平行底边等量移动两个端点，相当于把原来的左侧边整体平移。",
+      "feedback": "都量3厘米时，切线平行于原左侧边。只改一个端点，切线就与原侧边不同方向，各块只剩上下边互相平行。"
+    },
+    {
+      "id": "math.distinguish-possible-from-necessary-quadrilaterals-when-one-side-is-hidden.r185-quad-basic",
+      "topic": "math.distinguish-possible-from-necessary-quadrilaterals-when-one-side-is-hidden",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一张纸遮住了四边形左侧。露出的上、下边确定平行，右边斜着连接它们。纸下可以补一条与右边平行的左边，也可以补一条不平行的左边，且两种补法都围成四边形。哪项正确？",
+      "options": [
+        "原图一定是平行四边形",
+        "原图一定是梯形",
+        "原图不可能有平行对边",
+        "两种补法分别可得到平行四边形和梯形"
+      ],
+      "correct": 3,
+      "hint": "分别数两种补法所得的平行对边组数。",
+      "feedback": "两种补法都保留平行的上下边。左、右边若平行，就有两组平行对边；若不平行，就只有一组。",
+      "figure": {
+        "caption": "左方标有“遮挡区”的方框遮住原图；右侧露出两条已知平行的边和一条斜边。",
+        "width": 326,
+        "height": 132,
+        "marks": [
+          {
+            "type": "rectangle",
+            "from": [
+              16,
+              14
+            ],
+            "to": [
+              139,
+              110
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              47,
+              66
+            ],
+            "text": "遮挡区"
+          },
+          {
+            "type": "line",
+            "from": [
+              139,
+              29
+            ],
+            "to": [
+              282,
+              29
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              282,
+              29
+            ],
+            "to": [
+              252,
+              95
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              252,
+              95
+            ],
+            "to": [
+              139,
+              95
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "math.distinguish-possible-from-necessary-quadrilaterals-when-one-side-is-hidden.r185-quad-transfer",
+      "topic": "math.distinguish-possible-from-necessary-quadrilaterals-when-one-side-is-hidden",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "遮挡图中，上下边已知平行，小方猜原图一定是平行四边形。揭开纸后，补充哪一条记录可以排除小方的猜想、确定原图是梯形？",
+      "options": [
+        "左边与右边的延长线会相交",
+        "两条已知平行边所在的直线间有距离",
+        "图形有四条边",
+        "右边的长度是4厘米"
+      ],
+      "correct": 0,
+      "hint": "已有一组平行对边，排除平行四边形只需检查另一组。",
+      "feedback": "左、右两边的延长线相交，说明它们不平行。结合已知的上下边平行，恰有一组对边平行。"
+    },
+    {
+      "id": "math.track-a-sliding-top-vertex-through-triangle-trapezoid-and-parallelogram-cases.r185-quad-basic",
+      "topic": "math.track-a-sliding-top-vertex-through-triangle-trapezoid-and-parallelogram-cases",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "下底从左到右长6格。上方有一个固定点，动点从这里向右沿水平线移动作上底的右端，下底两端分别与上底相应的一端相连。刚开始两个上端点重合；移动后上底长2格。两次图形依次是什么？",
+      "options": [
+        "梯形、平行四边形",
+        "三角形、梯形",
+        "三角形、三角形",
+        "平行四边形、梯形"
+      ],
+      "correct": 1,
+      "hint": "起初上端只有一个点；展开后检查上、下两边是否已经等长。",
+      "feedback": "两上端重合时只有三个不同顶点。上底长2格时上下底平行而不等长，两侧边不平行，得到梯形。"
+    },
+    {
+      "id": "math.track-a-sliding-top-vertex-through-triangle-trapezoid-and-parallelogram-cases.r185-quad-transfer",
+      "topic": "math.track-a-sliding-top-vertex-through-triangle-trapezoid-and-parallelogram-cases",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "下底长5格，上底左端固定在下底上方，动点从上底左端向右移动，始终保持两底平行。上底长度依次为4格、5格、6格。哪一次形成平行四边形？",
+      "options": [
+        "只有4格时",
+        "5格与6格时",
+        "只有5格时",
+        "三个位置都是"
+      ],
+      "correct": 2,
+      "hint": "比较上下两条边由各自左端到右端的位移。",
+      "feedback": "上底长5格时，两个右端都由相应左端向右平移5格，左右两腰同向平行。4格、6格的两腰方向均不同。",
+      "figure": {
+        "caption": "下底为五格。上方三个小刻度表示从固定上端向右量四、五、六格后的动点位置。",
+        "width": 326,
+        "height": 132,
+        "marks": [
+          {
+            "type": "line",
+            "from": [
+              40,
+              98
+            ],
+            "to": [
+              140,
+              98
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              40,
+              98
+            ],
+            "to": [
+              56,
+              36
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              56,
+              36
+            ],
+            "to": [
+              181,
+              36
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              136,
+              31
+            ],
+            "to": [
+              136,
+              41
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              156,
+              31
+            ],
+            "to": [
+              156,
+              41
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              176,
+              31
+            ],
+            "to": [
+              176,
+              41
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              131,
+              58
+            ],
+            "text": "4"
+          },
+          {
+            "type": "label",
+            "at": [
+              151,
+              58
+            ],
+            "text": "5"
+          },
+          {
+            "type": "label",
+            "at": [
+              171,
+              58
+            ],
+            "text": "6"
+          },
+          {
+            "type": "label",
+            "at": [
+              184,
+              101
+            ],
+            "text": "下底5格"
+          }
+        ]
+      }
     }
   ]
 }

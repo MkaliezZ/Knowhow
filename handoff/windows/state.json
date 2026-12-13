@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "finish_arts_culture_and_national_grade7_and_extend_mathematics_biology",
+  "latest_verified_batch": "extend_primary_math_junior_chemistry_geography_and_biology_graph",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -92774,8 +92774,321 @@
       }
     }
   },
+  "extend_primary_math_junior_chemistry_geography_and_biology_graph": {
+    "baseline_commit": "cb98ce74842e1c0c33dec5291048a2f3112bafc4",
+    "previous": {
+      "topics": 25035,
+      "diagnostic_questions": 134964,
+      "links": 36853,
+      "cross_subject_links": 6195
+    },
+    "current": {
+      "topics": 25050,
+      "diagnostic_questions": 134996,
+      "links": 36890,
+      "cross_subject_links": 6218
+    },
+    "activities": 16,
+    "scope": "人教四上数学图形练习、人教八上地理资源、人教九下化学原页、高中生物跨册与图谱。",
+    "priority_nine": {
+      "topics": 9014,
+      "paired": 9014,
+      "diagnostic_questions": 100417
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1593,
+      "diagnostic_questions": 7511
+    },
+    "strict_book_gaps_closed": 1,
+    "strict_book_gaps_before": 1395,
+    "strict_book_gaps_after": 1394,
+    "closures_by_subject": {
+      "生物": 1
+    },
+    "volume_coverage": {
+      "priority_nine": 117,
+      "other_eight": 1277
+    },
+    "sources": {
+      "math": {
+        "proof": {
+          "freeze": "61b773779a32beb4ff015c03aff103da6e96f03020d85c593c94f1def566138a",
+          "append": "5290447ad54171585037475fe4e77abdbded9125601ab5cc6fc1757b4088c2a3",
+          "verified": "a81ff658a1104ff4b77afb2dc30153b01a14c963bc10fe11f6fdf98b9cf640d2",
+          "activities": 5,
+          "new_questions": 10,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/80.jpg",
+            "printed_page": 75,
+            "file_page": 80,
+            "sha256": "b5c59ab3ee6feade1d62b5e9feaa14ee50baa8904671657efe1e87c1cd73a24c"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/85.jpg",
+            "printed_page": 80,
+            "file_page": 85,
+            "sha256": "7d9295ba8b84961151d19e8df9c2725c7c8b8966dcdec84c1b85618a9df7fc02"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/87.jpg",
+            "printed_page": 82,
+            "file_page": 87,
+            "sha256": "cfa0067c8b40070f851c1cf74a948337141e3aa19eeb5a46e208abede0f057a0"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/87.jpg",
+            "printed_page": 82,
+            "file_page": 87,
+            "sha256": "cfa0067c8b40070f851c1cf74a948337141e3aa19eeb5a46e208abede0f057a0"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/91.jpg",
+            "printed_page": 86,
+            "file_page": 91,
+            "sha256": "7f097f4898eeb23188cebf67ec31804a9ad2a2c4c389fd4908c580a1decc3e31"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "人教版（2022课标）",
+            "volume": "四年级上册",
+            "registered_topics": 57,
+            "observation_only": 0,
+            "with_page_reference": 57,
+            "with_page_anchored_practice": 57,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 6,
+        "cross_subject_links": 1
+      },
+      "geography": {
+        "proof": {
+          "freeze": "8fcd762a4f38da214d2ea45ff5829ef8b61591e7e4e1584a2d8a44521a5fa375",
+          "append": "a5384c791efa193f4cd1be3f795b32a3220fec25b3f9bda766d1599ab2077594",
+          "verified": "d23600fa7cdef9ad6621dabeee6aad322d9edb1f662d348912c3cff49b5c1bee",
+          "activities": 6,
+          "new_questions": 12,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/78.jpg",
+            "printed_page": 73,
+            "file_page": 78,
+            "sha256": "1747c877b99297347802997dae62d227ca4106182f5fd767cb0e6c8bd10cb951"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/79.jpg",
+            "printed_page": 74,
+            "file_page": 79,
+            "sha256": "bdb4fa03ff94e30d2e4f62cb51098abb57a71ed7083d0c480c0790747d21ac13"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/80.jpg",
+            "printed_page": 75,
+            "file_page": 80,
+            "sha256": "a309b5193709390f4c0cd1221dc768c75a0e6655138a1fa13cd961462634a2cd"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/83.jpg",
+            "printed_page": 78,
+            "file_page": 83,
+            "sha256": "22f52621ecc0d5ab3b5ef9f68a571262c71bf73cd58c3fb401dacb6f13c0d626"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/85.jpg",
+            "printed_page": 80,
+            "file_page": 85,
+            "sha256": "e1f10549d9fca5d92bfc56abeb9d0366c713f68b9e0a4aa3f3589bd025fff19c"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/86.jpg",
+            "printed_page": 81,
+            "file_page": 86,
+            "sha256": "cb662aa13f2114af96c59e802beb292f840c61d44bfa0b21c86c937da455fa83"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "人教版（2022年课标修订）",
+            "volume": "八年级上册",
+            "registered_topics": 67,
+            "observation_only": 0,
+            "with_page_reference": 67,
+            "with_page_anchored_practice": 67,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 14,
+        "cross_subject_links": 9
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "1c7a3df06cc7328de3691e3f68d08632e1d7ef65897f8b26bf79419d2d1a2bbb",
+          "append": "ec5d769d8527ddde810029b89bb30a5bb9bea553c47856c8fabf070f6da5fa3d",
+          "verified": "68a7f8a46f11c62fb7c5e97ab2d2984a8827b306cffa6a517766575ab4fea166",
+          "activities": 4,
+          "new_questions": 8,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/19.jpg",
+            "printed_page": 14,
+            "file_page": 19,
+            "sha256": "95cce21140fd39e884067df34dbbfd2f974a568770ba9d871a901cc725c84663"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/27.jpg",
+            "printed_page": 22,
+            "file_page": 27,
+            "sha256": "71e8aabd629d999db2581a016d4fc7956ab694ac3f8b3008b2469327666346cc"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/31.jpg",
+            "printed_page": 26,
+            "file_page": 31,
+            "sha256": "7b6f2fabb4f02c69c190bd81ca098654893683e7a79ae238eaa50c74d9af6986"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/41.jpg",
+            "printed_page": 36,
+            "file_page": 41,
+            "sha256": "21b2009090b67edf7fe63137ff004c38ecfe3c656c47b73e314013c081cb8f5c"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "化学",
+            "edition": "人教版（2022课标）",
+            "volume": "九年级下册",
+            "registered_topics": 93,
+            "observation_only": 0,
+            "with_page_reference": 93,
+            "with_page_anchored_practice": 93,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 8,
+        "cross_subject_links": 4
+      },
+      "biology": {
+        "proof": {
+          "freeze": "dc5ed5dd3459f33ab442dbdb0a3d6a0571715e1a0add3db6becd99255a20b8d2",
+          "append": "e8be2fd91ebf0ff65f451f97808bc15eaa086663df5cd9418150f7707826ee92",
+          "verified": "8e84dea991101a7021f03d69075f237f55f7641e1c8e3833321dfc174fa4896f",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/53.jpg",
+            "printed_page": 48,
+            "file_page": 53,
+            "sha256": "d401889ce4ad3b95e285b2b9d0e56ee0a6bd60b7cbe13629dd26f62894ad529b"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "人教版（高中选修跨册阅读）",
+            "volume": "八年级上册",
+            "registered_topics": 3,
+            "observation_only": 0,
+            "with_page_reference": 3,
+            "with_page_anchored_practice": 3,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 9,
+        "cross_subject_links": 9
+      }
+    },
+    "new_topics": 15,
+    "new_questions": 32,
+    "new_links": 37,
+    "cross_subject_links": 23,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 32
+    },
+    "retained_source_scope": "按同版教材与教学指南的可核印刷页验收。",
+    "verification": {
+      "release_sha256": "56bfe00835f3756d1752fc44d5febb655a31fd74a20b8a60983692bd35930b3c",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 328,
+        "interrupted": 16,
+        "edges": 37,
+        "activities": 16,
+        "correct_grades": 64,
+        "incorrect_grades_with_feedback": 32,
+        "completed_corrected_retries": 16,
+        "resumed_after_restart": 16,
+        "browser_graded": 32,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 16,
+        "browser_history_resumed": 16,
+        "separate_platform_and_direct_url": 16,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 16,
+        "grades": 32,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 0,
+        "proof_sha256": "9e8f01d10b3d877f8c47d988cf60d2ab78e786ae72abab71c0a8dcae22af0515"
+      },
+      "sqlite_completed": 64,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r185-qa-run-20261213-022805-175606\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 37,
+      "cross_subject_browser_checks": 23,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 14,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,999 个知识点，8,999 个已有同页基础和迁移题。按版本和册次计，九科仍有 118 处待配，其余八科另有 875 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 9,014 个知识点，9,014 个已有同页基础和迁移题。按版本和册次计，九科仍有 117 处待配，其余八科另有 875 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

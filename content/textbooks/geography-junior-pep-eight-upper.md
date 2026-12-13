@@ -1,6 +1,6 @@
 # 人教版八年级上册地理逐页选练
 
-本册 61 个在库知识点均有指定的基础题和迁移题。按知识点和去重题对计有 64 组练习，分布在 58 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e916d49-8495-4606-9a97-672ba6489eb8&catalogType=tchMaterial&subCatalog=dzjc)
+本册 67 个在库知识点均有指定的基础题和迁移题。新增的矿产与海洋资源活动见本页末尾。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e916d49-8495-4606-9a97-672ba6489eb8&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 51 页沿黄河追踪泥沙来源和淤积，第 68 页从南水北调图例区分工程与方案，实际输水量用题给受水口记录判断。第 83 页用灌溉遗产清单制作分类图，辨认图中空白所能支持的结论。
 
@@ -188,3 +188,16 @@
 | [37／42](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/42.jpg) | 图2.13 中国气候类型的分布 | 用温度带与干湿两个图层缩小气候判断范围 |
 | [40／45](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/45.jpg) | 图2.17 神农架山地植被的垂直差异（南坡） | 按坡向和高程读取植被带示意图的适用范围 |
 | [41／46](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/46.jpg) | 表2.3 中国四个城市的基本资料 | 按比较目标选城市对并注明仍未配齐的条件 |
+
+## 第三章矿产资源与海洋资源读图
+
+本组在矿产资源与海洋资源原节新增六个学习目标，每组配一题基础题和一题迁移题。原书图件与课堂模拟数值分别标明。
+
+| 原节 | 印刷页／国家平台图号 | 可检验的任务 |
+| --- | --- | --- |
+| 第三节 矿产资源 | [73／78](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/78.jpg) | 用分年原料口径解释钢铁原料份额变化。图3.19并列三年炼钢原料构成，并另列钢产量。“为什么说废钢铁不‘废’”说明再利用的用途。题组区分构成分母、产品产量和原料绝对用量。 |
+| 第三节 矿产资源 | [74／79](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/79.jpg) | 用进口构成和共用通道区分来源与路线。图3.20是我国2020年主要石油进口来源构成，活动要求结合世界地图辨认运输方式与经过海域。练习使用自编通道和占比核查共用路线。 |
+| 第四节 海洋资源 | [75／80](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/80.jpg) | 用堆叠柱读取捕捞、养殖和年均总量。图3.22以堆叠柱比较不同时段的海洋捕捞和海水养殖年均产量。题组读柱的分段高度和时间口径；模拟数字另给。 |
+| 第四节 海洋资源 | [78／83](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/83.jpg) | 对读港口吞吐量与同年世界位次。图3.25将上海港、鹿特丹港年吞吐量折线与所示年份的世界位次并列。题组按同年度分别读取实物量和相对排序。 |
+| 第四节 海洋资源 | [80／85](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/85.jpg) | 从下渗和水的密度读懂岛屿淡水区。图3.27用降雨、渗透箭头和咸淡分区示意人工岛的淡水补给。题组用纸面示意比较方向、密度和补给变化。 |
+| 第四节 海洋资源 | [81／86](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/86.jpg) | 按养殖与消费两个方向比较海水养殖观点。第80至81页的课堂讨论以消费保障和环保优先两个方向归类观点，图3.28供比较。本题用原创观点卡练习。 |

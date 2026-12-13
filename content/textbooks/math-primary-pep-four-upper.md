@@ -1,6 +1,6 @@
 # 人教版四年级上册数学原页选练
 
-本册 52 个已登记知识点有 54 处原页题组，分布在 46 个印刷页，使用 108 道不同的基础题和迁移题。目录列出的七个编号单元、两项独立活动，以及书后的星号选学专题均有入口。
+本册有 57 个可以按原页选练的知识点，共 59 个题组、118 道不同的基础题与迁移题，分布在 50 个印刷页。目录列出的七个编号单元、两项独立活动，以及书后的星号选学专题均有入口。
 
 在学习页选择「数学 → 小学 → 4 年级 → 人教版（2022课标） → 四年级上册」，再选择表中的活动。印刷页加 5 即为书影图序。 [国家中小学智慧教育平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc)
 
@@ -71,9 +71,14 @@
 | [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/78.jpg) | 在同一个点连向直线的各线段中找到垂直短线 | 从同一点连到直线的不同位置，比较斜线段与垂线段。 |
 | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/79.jpg) | 给任意选定的底找对应的垂直高 | 从两平行线间的垂直距离出发，在题给的平行四边形上选择与指定底相对应的高。 |
 | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/79.jpg) | 用不同位置的垂直线段检验两条平行线间距相等 | 沿垂直于两条平行线的方向作多次测量，再比较距离。 |
+| [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/80.jpg) | 把给定的长宽截在直角两臂上，再补出第四个顶点 | 先确定直角，把两条指定长度分别移到它的两臂，再用垂线确定余下的顶点。 |
 | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/83.jpg) | 在方格图上用对边走向辨认平行四边形 | 沿四边形的边分别找两组对边，检查各组方向。 |
+| [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/85.jpg) | 先确认梯形的底和腰，再辨认直角梯形与等腰梯形 | 先找唯一一组平行对边作为两底，再依据两腰是否等长或是否出现直角辨认特殊梯形。旋转图形后仍按这些条件判断。 |
 | [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/86.jpg) | 根据平行对边有几组区分梯形和平行四边形 | 逐组检查对边，按有一组或两组平行对边给图形归类。 |
+| [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/87.jpg) | 选择切线的两个端点，让平行四边形分成两个梯形 | 把切线的两个端点放在一组对边内部，分别检查留下的平行边和切线的方向。 |
+| [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/87.jpg) | 从露出的边判断哪些四边形仍可能成立 | 用看得见的边确定已经满足的平行关系，再比较两种可能的补图，分清可能与一定。 |
 | [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/89.jpg) | 沿纸带追线来辨别普通纸环与莫比乌斯带 | 通过追踪纸带表面和边界说明半扭转接合带来的变化。 |
+| [第 86 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/91.jpg) | 在点子图上移动一个顶点，找出图形改变类别的位置 | 保持下底和上底左端不动，令上底右端沿平行方向移动，按边是否重合及两组对边的方向区分三角形、梯形与平行四边形。 |
 
 ## 条形统计图
 

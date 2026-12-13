@@ -28774,6 +28774,21 @@
           "chapter": "目标人群分母和接种登记分子",
           "location": "目标人群分母和接种登记分子。",
           "reference": "https://www.who.int/teams/immunization-vaccines-and-biologicals/immunization-analysis-and-insights/global-monitoring/immunization-coverage/administrative-method"
+        },
+        {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "八年级上册",
+          "grade": 12,
+          "unit": "选修阅读 · 现实生活应用",
+          "chapter": "传染病与防控 · 印刷第48页 · 按同一年龄组与条目核对登记覆盖率",
+          "location": "印刷第48页（平台第53图）。图4-29的免疫程序表把适用条目与年龄栏分开。题面另给虚构人群登记、完成数和时点，练习同口径覆盖率和资料比较。比例数据与统计范围来自题设。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/53.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5a29010d-b2f0-4bf0-9e05-e311168cd929&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "高中",
+          "diagnostic_questions": [
+            "biology.elective-immunization-record-eligible-denominator.pep-bio8u-crossread-p48-basic",
+            "biology.elective-immunization-record-eligible-denominator.pep-bio8u-crossread-p48-transfer"
+          ]
         }
       ]
     },
@@ -41367,6 +41382,60 @@
       "unlocks": "biology.biotech-plant-regeneration-complete-plant-and-continuity",
       "strength": "helpful",
       "reason": "先分辨局部组织修复与新个体出现，再核查同一编号的植株是否形成且继续生长。"
+    },
+    {
+      "prerequisite": "math.similar-scale-area",
+      "unlocks": "biology.cell-structure-model-fidelity-and-limitations",
+      "strength": "helpful",
+      "reason": "先用两个长度核对模型是否按同一倍率缩放，并用倍率平方检验面积。再用细胞结构示意核对哪些相对大小来自比例、哪些位置来自功能证据。"
+    },
+    {
+      "prerequisite": "math.weighted-proportions-pool-parts-and-denominators",
+      "unlocks": "biology.elective-immunization-record-eligible-denominator",
+      "strength": "helpful",
+      "reason": "合并登记表时先把同一资格和时段内的完成人数、总人数分别累加，再计算合并覆盖率。"
+    },
+    {
+      "prerequisite": "geography.landform-field-order-scale-and-profile",
+      "unlocks": "biology.ecology-vertical-stratification-and-horizontal-mosaic-sampling",
+      "strength": "helpful",
+      "reason": "先确定地形图中剖面的高度轴和地面调查的空间轴，再用森林资料分别标注同一点上下各层和地表样点之间的群落差异。"
+    },
+    {
+      "prerequisite": "geography.soil-profile-horizon-evidence-and-forming-factors",
+      "unlocks": "biology.ecology-primary-secondary-succession-starting-materials",
+      "strength": "helpful",
+      "reason": "先在土壤剖面记录中确认是否仍有已形成的土层，再结合剩余植物和种源判读扰动后的演替从何种条件开始。"
+    },
+    {
+      "prerequisite": "geography.china-local-environment-survey-sampling-and-action-evidence",
+      "unlocks": "biology.ecology-soil-fauna-richness-effort-and-method-comparison",
+      "strength": "helpful",
+      "reason": "先明确社区调查的取样位置和范围，再统一两组土壤资料的样本量与分类层次，核对丰富度差异能否独立于调查做法。"
+    },
+    {
+      "prerequisite": "geography.rainforest-carbon-plot-sampling-and-area-weighting",
+      "unlocks": "biology.ecology-field-energy-survey-sampling-and-time-normalization",
+      "strength": "helpful",
+      "reason": "先把样地读数换到可比的面积再汇总森林类型。进入能量调查后，还要核对两处记录所覆盖的时间单位，再计算单位面积和时长上的结果。"
+    },
+    {
+      "prerequisite": "geography.distinguish-mapped-panda-habitat-from-potential-habitat-and-observations",
+      "unlocks": "biology.ecology-niche-potential-versus-realized-range",
+      "strength": "helpful",
+      "reason": "先分开地图中适合的生境与实际个体记录，再用耐受和分布的两类资料说明潜在范围与已观察到的现实范围。"
+    },
+    {
+      "prerequisite": "geography.choose-a-natural-reference-site-to-assess-human-disturbance",
+      "unlocks": "biology.ecology-succession-trajectory-human-actions-and-endpoint",
+      "strength": "helpful",
+      "reason": "先选择环境相近而扰动程度不同的可比地点，再比较各时期的群落记录，判断人为作用使演替路径出现了哪些差别。"
+    },
+    {
+      "prerequisite": "math.variance-scale-measure",
+      "unlocks": "biology.ecology-population-time-series-replicates-and-sampling-aperture",
+      "strength": "helpful",
+      "reason": "先看同一口径下的平均值和各次记录的离散程度，再核对生态模拟是否有多条独立的时间序列和一致的观察时间窗。"
     }
   ],
   "questions": [
@@ -87460,6 +87529,38 @@
       "correct": 2,
       "hint": "分开报告完整个体、局部观察和漏记，并给生长结论留出观察时段。",
       "feedback": "编号甲有先后两次记录。乙只支持出现新叶，丙缺后期记录，应保留未知。"
+    },
+    {
+      "id": "biology.elective-immunization-record-eligible-denominator.pep-bio8u-crossread-p48-basic",
+      "topic": "biology.elective-immunization-record-eligible-denominator",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "第48页图4-29中的程序表把适用条目按年龄栏分开。虚构统计卡只研究“年龄组甲、条目X、9月30日”。此组符合设定条件的有150人，其中120人有已完成记录。当天另有来自各组的到访者146人。计算该组记录覆盖率的分母是多少？",
+      "options": [
+        "146，因为这是当天来访登记数",
+        "150，因为这是同一年龄组、条目和时点的目标人数",
+        "120，因为这是其中已有完成记录的人数"
+      ],
+      "correct": 1,
+      "hint": "分母应包括目标组内的已完成者和未完成者。",
+      "feedback": "应以同一设定范围的150人为分母。146是来自不同组的到访人数，120是题设范围内已完成的人数。"
+    },
+    {
+      "id": "biology.elective-immunization-record-eligible-denominator.pep-bio8u-crossread-p48-transfer",
+      "topic": "biology.elective-immunization-record-eligible-denominator",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "两处用虚构登记数据制作覆盖率图。甲使用同一时点年龄组甲的条目X；乙的分母同时包含年龄组甲和乙，分子只统计年龄组甲的条目X。要比较两地这同一年龄组、同一条目，先应怎样处理乙表？",
+      "options": [
+        "按甲的口径重算分母，只纳入同一时点、符合该条目条件的年龄组甲人员",
+        "保留乙表的混合分母，改报同一天的到访总人数",
+        "合并两个年龄组的已完成数，以甲地的分母计算乙地覆盖率"
+      ],
+      "correct": 0,
+      "hint": "先核对人数来自哪个集合，再核对条目和记录时点。",
+      "feedback": "两地的分子与分母都应对应同一个年龄组、同一条目和同一时点。这能让覆盖率比较有相同口径。"
     }
   ]
 }

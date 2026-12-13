@@ -1,6 +1,6 @@
 # 人教版九年级下册化学逐页选练
 
-本册登记的 89 个知识点均有本册原页题组。按题号去重，94 组基础题与迁移题分布在 70 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 93 个知识点均有本册原页题组。按题号去重，98 组基础题与迁移题分布在 74 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。
 
@@ -266,3 +266,12 @@
 | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/92.jpg) | 整理栏目要求按物质种数及元素种数补全分类框图。 | 按物质种数和元素种数两层校验分类树 |
 | [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/117.jpg) | 第十一单元整理图从资源连到材料和能源，并以不同例子说明二者的用途。 | 用资源流程图分开核查材料去向和运行能源来源 |
 | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/118.jpg) | 复习与提高第2题把多种生活与生产情境并列，询问在哪些过程发生化学变化。 | 沿连续过程逐段核对是否形成新物质 |
+
+## 活动性、金属回收和溶液粒子的原页选练
+
+| 印刷页 | 原书图文 | 学习活动 |
+| --- | --- | --- |
+| [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/19.jpg) | 方法导引的箭头把依据、预测和验证分开。 | 把金属活动性预测与验证记录分栏 |
+| [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/27.jpg) | 调查栏分列废金属品种、回收情况和回收价值。 | 用实际入库质量和单价比较废金属回收价值 |
+| [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/31.jpg) | 流程图同时呈现厂外进料、装置间返回箭头和出厂物料。 | 在流程图上分清返回物流和厂外新投入 |
+| [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/41.jpg) | 原页第5题要求分别填写氯化钠与蔗糖在水溶液中的粒子。 | 从给定粒子模型区分溶解后的离子和分子 |
