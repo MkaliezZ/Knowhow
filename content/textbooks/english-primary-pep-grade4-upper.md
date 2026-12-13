@@ -172,3 +172,25 @@
 | [第 83 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/88.jpg) | Appendices 附录 · 附录 3 · Vocabulary | 按第一个不同字母查词。 |
 
 第 29 页只用社区图识别公交候车地点，第 48 页用过街插图判断 cross 表达的移动方向。第 77 页把 ch 和 sh 放在一起比较，第 6、18 页则各自练一个辅音组合。词表排序和事实、感受两个原知识点分别建议三、六年级，这里的材料和选练均按四年级学生书安排。本人朗读、自由对话和书写明信片由教师结合课堂作品观察。
+
+## Unit 3 Places we live in · 读图、指向与社区说明
+
+新增 13 组教材原页选练，每组含一道基础题和一道迁移题。本版册在公库底稿有 56 个登记知识点、56 个同版配对；本次新增后分别为 69 和 69。
+
+题目使用所列教材栏目和另给的课堂情境。练习从图和话里确认对象、地点、活动与顺序，再用英语改写图注、模型说明与视频日记记录。
+
+| 印刷页 | 教材栏目 | 学习任务 |
+| --- | --- | --- |
+| [第 27 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/32.jpg) | Look and think | 分清英文看图问句要答地点还是活动 |
+| [第 28 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/33.jpg) | A · Let's talk | 在英文社区对话中找出动作发生的 there 指哪里 |
+| [第 28 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/33.jpg) | A · 对话续说 | 用 also 接着介绍设施并保留已说的信息 |
+| [第 29 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/34.jpg) | A · Let's learn | 辨认社区图中地名引线的指向及其使用范围 |
+| [第 29 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/34.jpg) | A · 图中对话 | 区分英文对话中的当前站点和提议去看的地点 |
+| [第 31 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/36.jpg) | B · Let's talk | 分清用 This is 介绍眼前场所与用 There are 说明里面有什么 |
+| [第 32 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/37.jpg) | B · 社区活动图 | 分清英语句子报告常做的事还是提示可以做的事 |
+| [第 33 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/38.jpg) | B · Read and write | 从两句英语材料串起活动地与更大的所在地点 |
+| [第 33 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/38.jpg) | B · 语篇回指 | 用 English 短文前句找出 them 指哪些已提到的物品 |
+| [第 34 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/39.jpg) | C · Project 草图 | 把社区草图上的计划设施写成方案说明 |
+| [第 35 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/40.jpg) | C · Project 模型讲解 | 逐项核对英文模型解说里的物件和数量 |
+| [第 36 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/41.jpg) | Reading time · 视频日记起始 | 沿视频日记说话人分辨来自哪里和现住哪里 |
+| [第 37 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/42.jpg) | Reading time · 视频时间码 | 按视频片段时间码排列英语图注并保存未知时刻 |

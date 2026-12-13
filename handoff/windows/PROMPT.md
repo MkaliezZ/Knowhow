@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,688 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 722 个在库点待配，其中艺术有 234 个，科学有 105 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,725 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 717 个在库点待配，其中艺术有 234 个，科学有 100 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、物理、科学增加 45 个选练入口。四上英语结合地点图标和社区记录辨认地点、设施与活动。四上数学练读条形统计图的刻度、图例和比较范围。高中物理补齐十个术语的首见页题组，六册索引中的 267 个词条均可按页练习。浙教九上科学从能源记录和化石材料练习判断证据。新增 37 个知识点、90 道诊断题和 54 条图谱关系，其中 14 条跨学科。补齐已登记的 7 处册次题组缺口。 [人教英语四上社区读图](../../content/textbooks/english-primary-pep-grade4-upper.md) · [人教数学四上条形统计图](../../content/textbooks/math-primary-pep-four-upper.md) · [高中物理六册术语索引](../../content/textbooks/physics-senior-pep-index.md) · [浙教科学九上](../../content/textbooks/science-zhejiang-grade9-upper-original-pages.md)
 
 英语、语文、生物、信息科技增加 43 个选练入口。七上英语从社团招募材料辨认能力、要求和承诺。一下语文练看图识字、姓氏字形与字谜。八下生物从化石图示与野外记录读多样性和保护证据。高中信息技术补齐粤教《数据管理与分析》八处原页题组。新增 35 个知识点、86 道诊断题和 51 条图谱关系，其中 14 条跨学科。补齐已登记的 8 处册次题组缺口。 [人教英语七上社团活动](../../content/textbooks/english-junior-pep-grade7-upper.md) · [统编语文一下识字](../../content/textbooks/chinese-primary-pep-grade1-lower.md) · [人教八下生物多样性](../../content/textbooks/biology-junior-pep-eight-lower.md) · [粤教高中数据管理与分析](../../content/textbooks/information-technology-senior.md)
 

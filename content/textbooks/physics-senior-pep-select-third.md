@@ -1,6 +1,6 @@
 # 人教版高中物理选择性必修第三册原页选练
 
-本册共有 83 个知识点、100 个原页题组，覆盖 77 个印刷页，使用 187 道不同的诊断题。第 4 至 77 页中有 16 项可按术语首见页选练。
+本册共有 102 个知识点、120 个原页题组，覆盖 87 个印刷页，使用 227 道不同的诊断题。第 4 至 77 页中有 16 项可按术语首见页选练。
 
 前期核对的 72 个已登记知识点有 77 处原页题组，分布在 63 个印刷页，使用 149 道不同的基础题和迁移题。
 
@@ -178,3 +178,21 @@
 | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/109.jpg) | 用核电荷和核质量区分两类核内粒子的作用。 |
 | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/110.jpg) | 用质子数给同位素归类。 |
 | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/113.jpg) | 区分单个标记改变和总体减半。 |
+
+## 从对象和图例辨认物理过程
+
+同一张图里的箭头可能表示时间先后、作用方向或因果联系。先读图例，再判断它支持哪一句说明。十组题均使用自编的示例和纸面记录。
+例如，两张图卡上总量较大的一张，平均到每个核子的量也可能更小。[对照六册物理术语和练习](physics-senior-pep-index.md#选择性必修第三册)
+
+| 印刷页 | 对应练习 |
+| --- | --- |
+| [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/117.jpg) | 用前后记录区分核组成变化和电离。 |
+| [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/120.jpg) | 区分质子间的静电斥力与合力。 |
+| [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/121.jpg) | 按核子种类和作用范围检验解释。 |
+| [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/121.jpg) | 按过程辨认弱相互作用的证据。 |
+| [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/122.jpg) | 按能级图起点和终点读结合能。 |
+| [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/122.jpg) | 用每个核子的平均量比较两张图卡。 |
+| [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/123.jpg) | 核对质量差两端的粒子清单。 |
+| [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/124.jpg) | 沿时间箭头辨认较重核分开的图示。 |
+| [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/125.jpg) | 用因果箭头辨别事件之间的代际联系。 |
+| [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/128.jpg) | 按结构层次区分轻核结合和分子形成。 |

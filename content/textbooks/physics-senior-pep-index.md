@@ -2,7 +2,7 @@
 
 六册人教版高中物理教材（2017 年版课标）各有一页按音序分栏的术语索引，共 267 条。下表“首见页”沿用原书索引标注，点击页码可直接阅读正文。六份 PDF 的文件页序均为印刷页加 5。正文中的括注提供了 265 条英文。另外两条在表中注明原文情况。
 
-257 条词条已核实对应同册学习目标，均在首见页配有定向基础题和迁移题。其余 10 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
+267 个索引词均已对应同册学习目标，可在教材首见页完成基础题和迁移题。表中页码沿用教材索引所列的正文讲解页。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
 
 | 册次 | 原书索引印刷页 | 词条 | 已核同册知识目标 | 首见页已有该点题组 | 已有目标待补首见页题组 | 待确认同册目标 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,8 +11,8 @@
 | 必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) | 51 | 51 | 51 | 0 | 0 |
 | 选择性必修第一册 | [第 121 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126) | 49 | 49 | 49 | 0 | 0 |
 | 选择性必修第二册 | [第 115 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=120) | 28 | 28 | 28 | 0 | 0 |
-| 选择性必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141) | 60 | 50 | 50 | 0 | 10 |
-| **合计** |  | **267** | **257** | **257** | **0** | **10** |
+| 选择性必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141) | 60 | 60 | 60 | 0 | 0 |
+| **合计** |  | **267** | **267** | **267** | **0** | **0** |
 
 短词按原书单列的词形核对。必修第二册列“功率”。必修第三册把“电势能”“电势”“电势差”分别指向第 28、29、31 页。选择性必修第一册分别列“光导纤维”“偏振光”和“激光”。表中保留各自的完整词形。 [必修第二册索引](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111) · [必修第三册索引](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) · [选择性必修第一册索引](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126)
 
@@ -3028,7 +3028,7 @@
 | 术语 | 正文外文 | 首见页 | 同册对应学习目标 | 首见页定向题 |
 | --- | --- | ---: | --- | --- |
 | 半衰期 | half life | [第 111 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=116) | 用连续减半计算未衰变比例，区分总体半衰期与单个核的寿命 | 基础＋迁移 |
-| 比结合能 | specific binding energy | [第 117 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=122) | 待确认同册目标 | — |
+| 比结合能 | specific binding energy | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/122.jpg) | 用每个核子的平均量比较两张图卡 | [基础](#r226-normalize-binding-energy-by-the-number-of-nucleons-basic) · [迁移](#r226-normalize-binding-energy-by-the-number-of-nucleons-transfer) |
 | 表面张力 | surface tension | [第 37 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=42) | 用自由表面趋于减小解释液滴形状和液膜拉力 | 基础＋迁移 |
 | 波粒二象性 | wave-particle duality | [第 77 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=82) | 把电磁波和光子证据放回各自的物理问题 | [基础](#e3-q-f80e17babb) · [迁移](#e3-q-b0a3692db1) |
 | 玻意耳定律 | Boyle’s law | [第 24 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=29) | 用稳态读数、回测与空白检查等温压强—体积实验 | 基础＋迁移 |
@@ -3036,7 +3036,7 @@
 | 查理定律 | Charles’ law | [第 27 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=32) | 按定量、定容条件选择压强与绝对温度的比例 | [基础](#e3-q-ace37fc19e) · [迁移](#e3-q-0570d26a60) |
 | 单晶体 | monocrystal | [第 33 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=38) | 由单个晶粒的方向性解释多晶材料的整体测量 | [基础](#e3-q-7fb6721168) · [迁移](#e3-q-b76ee1ff56) |
 | 德布罗意波 | de Broglie wave | [第 92 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=97) | 用动量反比关系比较实物粒子的物质波波长 | [基础](#e3-r78-6a55b1a209cd) · [迁移](#e3-r78-11dc87110c81) |
-| 电磁相互作用 | electromagnetic interaction | [第 115 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=120) | 待确认同册目标 | — |
+| 电磁相互作用 | electromagnetic interaction | [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/120.jpg) | 区分质子间的静电斥力与合力 | [基础](#r226-separate-electric-repulsion-from-net-force-in-a-proton-pair-basic) · [迁移](#r226-separate-electric-repulsion-from-net-force-in-a-proton-pair-transfer) |
 | 电子云 | electron cloud | [第 89 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=94) | 用电子云点密度比较等体积区域出现的可能性 | [基础](#e3-r78-91edd0490225) · [迁移](#e3-r78-b89dc45600a5) |
 | 定态 | stationary state | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 在定态中按能量区分基态和激发态 | [基础](#e3-r78-a5a35cf3910f) · [迁移](#e3-r78-54cecb2b5a33) |
 | 多晶体 | polycrystal | [第 33 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=38) | 由单个晶粒的方向性解释多晶材料的整体测量 | [基础](#e3-q-7fb6721168) · [迁移](#e3-q-b76ee1ff56) |
@@ -3046,35 +3046,35 @@
 | 各向同性 | isotropy | [第 32 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=37) | 结合熔化曲线、材料结构和方向测量区分固体类别 | 基础＋迁移 |
 | 各向异性 | anisotropy | [第 32 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=37) | 结合熔化曲线、材料结构和方向测量区分固体类别 | 基础＋迁移 |
 | 光电效应 | photoelectric effect | [第 71 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=76) | 从受光锌板的电荷变化辨认光电子 | [基础](#e3-q-5cbc6a5bba) · [迁移](#e3-q-bd4b672ec0) |
-| 核反应 | nuclear reaction | [第 112 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=117) | 待确认同册目标 | — |
-| 核聚变 | nuclear fusion | [第 123 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=128) | 待确认同册目标 | — |
-| 核裂变 | nuclear fission | [第 119 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=124) | 待确认同册目标 | — |
+| 核反应 | nuclear reaction | [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/117.jpg) | 用前后记录区分核组成变化和电离 | [基础](#r226-distinguish-nuclear-change-from-ionization-in-before-after-cards-basic) · [迁移](#r226-distinguish-nuclear-change-from-ionization-in-before-after-cards-transfer) |
+| 核聚变 | nuclear fusion | [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/128.jpg) | 按结构层次区分轻核结合和分子形成 | [基础](#r226-separate-light-nucleus-combination-from-molecule-formation-basic) · [迁移](#r226-separate-light-nucleus-combination-from-molecule-formation-transfer) |
+| 核裂变 | nuclear fission | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/124.jpg) | 沿时间箭头辨认较重核分开的图示 | [基础](#r226-read-the-time-direction-in-a-nuclear-splitting-diagram-basic) · [迁移](#r226-read-the-time-direction-in-a-nuclear-splitting-diagram-transfer) |
 | 核子 | nucleon | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/110.jpg) | 用质子数给同位素归类 | [基础](#r221-group-isotopes-by-proton-count-and-use-mass-number-for-nucleons-basic) · [迁移](#r221-group-isotopes-by-proton-count-and-use-mass-number-for-nucleons-transfer) |
 | 黑体 | black body | [第 67 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=72) | 用同一光谱坐标比较黑体升温后的峰位置与总辐射 | 基础＋迁移 |
 | 黑体辐射 | black body radiation | [第 67 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=72) | 用同一光谱坐标比较黑体升温后的峰位置与总辐射 | 基础＋迁移 |
 | 基态 | ground state | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 在定态中按能量区分基态和激发态 | [基础](#e3-r78-a5a35cf3910f) · [迁移](#e3-r78-54cecb2b5a33) |
 | 激发态 | excited state | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 在定态中按能量区分基态和激发态 | [基础](#e3-r78-a5a35cf3910f) · [迁移](#e3-r78-54cecb2b5a33) |
-| 结合能 | binding energy | [第 117 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=122) | 待确认同册目标 | — |
+| 结合能 | binding energy | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/122.jpg) | 按能级图起点和终点读结合能 | [基础](#r226-read-binding-energy-from-reversed-endpoint-diagrams-basic) · [迁移](#r226-read-binding-energy-from-reversed-endpoint-diagrams-transfer) |
 | 截止频率 | cutoff frequency | [第 72 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=77) | 区分入射频率和光强对光电效应的作用 | 基础＋迁移 |
 | 绝热过程 | adiabatic process | [第 47 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=52) | 比较绝热搅拌与电功怎样改变同一系统 | [基础](#e3-q-bdb339d55e) · [迁移](#e3-q-fad3f82c04) |
 | 开尔文 | kelvin | [第 21 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=26) | 区分摄氏与热力学温度的零点、温差和比值 | 基础＋迁移 |
 | 康普顿效应 | Compton effect | [第 76 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=81) | 从散射光谱的波长变化比较光子动量 | [基础](#e3-q-0f4993931f) · [迁移](#e3-q-5e1edb9be5) |
 | 扩散 | diffusion | [第 3 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=8) | 用无搅拌对照区分扩散和整体流动 | 基础＋迁移 |
 | 理想气体 | ideal gas | [第 29 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=34) | 把理想气体的两个状态配对，核对固定气量适用范围 | 基础＋迁移 |
-| 链式反应 | chain reaction | [第 120 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=125) | 待确认同册目标 | — |
+| 链式反应 | chain reaction | [第 120 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/125.jpg) | 用因果箭头辨别事件之间的代际联系 | [基础](#r226-distinguish-causal-generations-from-an-ordered-event-list-basic) · [迁移](#r226-distinguish-causal-generations-from-an-ordered-event-list-transfer) |
 | 量子力学 | quantum mechanics | [第 95 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=100) | 区分早期量子模型、量子力学与技术应用实例 | [基础](#e3-r78-f3c96c698283) · [迁移](#e3-r78-40ceb1c6f0c0) |
 | 毛细现象 | capillarity | [第 38 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=43) | 结合润湿和液面弯曲判断毛细上升或下降 | 基础＋迁移 |
 | 内能 | internal energy | [第 15 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=20) | 分清整体动能、分子热运动动能与分子势能 | [基础](#e3-q-cb0024330e) · [迁移](#e3-q-bffdcd45cf) |
 | 能级 | energy level | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 从允许能级的差比较发出光子的频率 | [基础](#e3-r78-7379940c802a) · [迁移](#e3-r78-f5a6714ede24) |
 | 平衡态 | equilibrium state | [第 20 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=25) | 用多点多时刻的记录判断平衡态 | [基础](#e3-q-d5292e5ed1) · [迁移](#e3-q-305eef0a19) |
-| 强相互作用 | strong interaction | [第 116 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=121) | 待确认同册目标 | — |
+| 强相互作用 | strong interaction | [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/121.jpg) | 按核子种类和作用范围检验解释 | [基础](#r226-use-pair-types-and-range-to-test-an-electric-only-binding-model-basic) · [迁移](#r226-use-pair-types-and-range-to-test-an-electric-only-binding-model-transfer) |
 | 热力学第二定律 | second law of thermodynamics | [第 59 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=64) | 判断传热方向与是否有外界作用 | [基础](#e3-q-a38f78d779) · [迁移](#e3-q-c56c39fba5) |
 | 热力学第一定律 | first law of thermodynamics | [第 50 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=55) | 按进入系统为正核算热与功 | [基础](#e3-q-065d555f2f) · [迁移](#e3-q-71a3b47734) |
 | 热力学温度 | thermodynamic temperature | [第 21 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=26) | 区分摄氏与热力学温度的零点、温差和比值 | 基础＋迁移 |
 | 热力学系统 | thermodynamic system | [第 19 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=24) | 划定气样边界并选取描述状态的量 | [基础](#e3-q-2dcf268965) · [迁移](#e3-q-5be96e6fae) |
 | 热平衡 | thermal equilibrium | [第 20 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=25) | 按热接触和读数稳定条件判断温度计代表谁的温度 | 基础＋迁移 |
 | 热运动 | thermal motion | [第 4 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=9) | 从温度对照辨认分子热运动的间接证据 | [基础](#e3-q-80b24fd15d) · [迁移](#e3-q-859e199c11) |
-| 弱相互作用 | weak interaction | [第 116 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=121) | 待确认同册目标 | — |
+| 弱相互作用 | weak interaction | [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/121.jpg) | 按过程辨认弱相互作用的证据 | [基础](#r226-match-beta-decay-to-a-particle-conversion-rather-than-binding-basic) · [迁移](#r226-match-beta-decay-to-a-particle-conversion-rather-than-binding-transfer) |
 | 衰变 | decay | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/113.jpg) | 区分单个标记改变和总体减半 | [基础](#r221-attach-decay-first-page-practice-basic) · [迁移](#r221-attach-decay-first-page-practice-transfer) |
 | 同位素 | isotope | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/110.jpg) | 用质子数给同位素归类 | [基础](#r221-group-isotopes-by-proton-count-and-use-mass-number-for-nucleons-basic) · [迁移](#r221-group-isotopes-by-proton-count-and-use-mass-number-for-nucleons-transfer) |
 | 统计规律 | statistical regularity | [第 10 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=15) | 用重复分槽记录区分统计规律和单次结果 | [基础](#e3-q-d1f19e0234) · [迁移](#e3-q-5d53c5a344) |
@@ -3083,7 +3083,7 @@
 | 物质波 | matter wave | [第 92 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=97) | 用动量反比关系比较实物粒子的物质波波长 | [基础](#e3-r78-6a55b1a209cd) · [迁移](#e3-r78-11dc87110c81) |
 | 逸出功 | work function | [第 73 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=78) | 用表列逸出功比较电子离开金属的最低能量 | [基础](#e3-q-58dc190b5d) · [迁移](#e3-q-6c53c32d4f) |
 | 阴极射线 | cathode ray | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/83.jpg) | 区分荧光位置和射线的性质 | [基础](#r221-read-cathode-ray-evidence-by-separating-glow-and-path-basic) · [迁移](#r221-read-cathode-ray-evidence-by-separating-glow-and-path-transfer) |
-| 质量亏损 | mass deficit | [第 118 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=123) | 待确认同册目标 | — |
+| 质量亏损 | mass deficit | [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/123.jpg) | 核对质量差两端的粒子清单 | [基础](#r226-check-that-the-mass-comparison-uses-the-same-particle-inventory-basic) · [迁移](#r226-check-that-the-mass-comparison-uses-the-same-particle-inventory-transfer) |
 | 质子 | proton | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/109.jpg) | 用核电荷和核质量区分两类核内粒子的作用 | [基础](#r221-distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger-basic) · [迁移](#r221-distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger-transfer) |
 | 中子 | neutron | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/109.jpg) | 用核电荷和核质量区分两类核内粒子的作用 | [基础](#r221-distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger-basic) · [迁移](#r221-distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger-transfer) |
 | 状态参量 | state parameter | [第 19 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=24) | 划定气样边界并选取描述状态的量 | [基础](#e3-q-2dcf268965) · [迁移](#e3-q-5be96e6fae) |
@@ -3622,5 +3622,327 @@
 **答案** 20
 
 80先变40，再变20。每次减半的基数是当时仍为甲的数量。
+
+</details>
+
+### 第三册相互作用和原子核概念题组
+
+#### 第 112 页 · 用前后记录区分核组成变化和电离
+
+<a id="r226-distinguish-nuclear-change-from-ionization-in-before-after-cards-basic"></a>
+<details>
+<summary>基础题 · 一张卡片只写着原子失去一个核外电子，核内组成不变。可以直接判定什么？</summary>
+
+- 质子数少一
+- 发生了电离
+- 中子数少一
+- 质量数少一
+
+**答案** 发生了电离
+
+失去核外电子后原子带正电，质子数和中子数都不变。卡片记录的是电离。
+
+</details>
+
+<a id="r226-distinguish-nuclear-change-from-ionization-in-before-after-cards-transfer"></a>
+<details>
+<summary>迁移题 · 甲卡只写体系总电荷守恒，乙卡还列出了发生变化的核种及各自数量。哪种判断有依据？</summary>
+
+- 甲卡已经能确认核种改变
+- 乙卡可用来核查核的组成是否改变
+- 甲卡排除了核反应
+- 两张卡都能直接算出持续时间
+
+**答案** 乙卡可用来核查核的组成是否改变
+
+同一条总电荷守恒规律适用于多种过程。比较核种和数量才能核查核组成的变化。
+
+</details>
+
+#### 第 115 页 · 区分质子间的静电斥力与合力
+
+<a id="r226-separate-electric-repulsion-from-net-force-in-a-proton-pair-basic"></a>
+<details>
+<summary>基础题 · 只考虑两个静止质子之间的静电作用。两者怎样相互作用？</summary>
+
+- 相互排斥
+- 相互吸引
+- 较重的一方受力
+- 完全没有作用
+
+**答案** 相互排斥
+
+两个质子都带正电，彼此的静电力为斥力。
+
+</details>
+
+<a id="r226-separate-electric-repulsion-from-net-force-in-a-proton-pair-transfer"></a>
+<details>
+<summary>迁移题 · 一幅简图只画出了同号质子间的静电力箭头。为什么不能用这幅图直接确定核内某个质子的加速度方向？</summary>
+
+- 静电力没有方向
+- 质子在核内不带电
+- 还缺少其他作用力的信息
+- 同号电荷只在图上排斥
+
+**答案** 还缺少其他作用力的信息
+
+加速度取决于合力。单独画出的静电分力不能代表核内质子受到的全部作用。
+
+</details>
+
+#### 第 116 页 · 按核子种类和作用范围检验解释
+
+<a id="r226-use-pair-types-and-range-to-test-an-electric-only-binding-model-basic"></a>
+<details>
+<summary>基础题 · 图中有中子和质子相互束缚的例子。只用异号电荷相吸来解释，首先遇到什么问题？</summary>
+
+- 质子没有质量
+- 中子一定带负电
+- 中子不带净电荷
+- 两种核子都不带电
+
+**答案** 中子不带净电荷
+
+中子电中性，质子带正电，不能把它们的束缚直接归为一对异号点电荷的吸引。
+
+</details>
+
+<a id="r226-use-pair-types-and-range-to-test-an-electric-only-binding-model-transfer"></a>
+<details>
+<summary>迁移题 · 资料甲描述核子在原子核尺度上的短程吸引，乙描述行星在相距很远时依然彼此吸引。怎样解释合适？</summary>
+
+- 两者都用核力解释
+- 甲可讨论强相互作用在核子间的表现，乙考察引力
+- 甲是引力，乙是核力
+- 只看吸引二字就能确定同一种作用
+
+**答案** 甲可讨论强相互作用在核子间的表现，乙考察引力
+
+核子间的核力是强相互作用的表现，显著作用范围很短。行星间的远距离吸引主要由引力解释。
+
+</details>
+
+#### 第 116 页 · 按过程辨认弱相互作用的证据
+
+<a id="r226-match-beta-decay-to-a-particle-conversion-rather-than-binding-basic"></a>
+<details>
+<summary>基础题 · 哪条课堂记录直接涉及弱相互作用的典型过程？</summary>
+
+- 行星环绕太阳
+- 两同号静电荷排斥
+- 磁针转向
+- β⁻衰变中中子转变为质子并伴随其他粒子产生
+
+**答案** β⁻衰变中中子转变为质子并伴随其他粒子产生
+
+β⁻衰变涉及弱相互作用。引力和电磁作用能解释另三条记录中的主要现象。
+
+</details>
+
+<a id="r226-match-beta-decay-to-a-particle-conversion-rather-than-binding-transfer"></a>
+<details>
+<summary>迁移题 · 笔记把“核子能结合”和“β衰变时核子种类改变”都归为弱相互作用，理由是二者发生地点相同。怎样修订？</summary>
+
+- 保留原结论
+- 两个过程全改为引力
+- 分别标为核力的束缚作用和弱相互作用引起的转变
+- 只按发生时间长短归类
+
+**答案** 分别标为核力的束缚作用和弱相互作用引起的转变
+
+核子结合与核子种类转变是不同问题。前者讨论核力，后者在β衰变中涉及弱相互作用。
+
+</details>
+
+#### 第 117 页 · 按能级图起点和终点读结合能
+
+<a id="r226-read-binding-energy-from-reversed-endpoint-diagrams-basic"></a>
+<details>
+<summary>基础题 · 图上同一组核子的分离态在高处，结合态在低处。把结合态变为完全分离态至少需要什么？</summary>
+
+- 释放两态的能量差
+- 吸收两态的能量差
+- 能量保持为零
+- 仅凭图的宽度决定
+
+**答案** 吸收两态的能量差
+
+分离态能量较高。两态能量之差对应把核完全拆成自由核子所需的最小能量。
+
+</details>
+
+<a id="r226-read-binding-energy-from-reversed-endpoint-diagrams-transfer"></a>
+<details>
+<summary>迁移题 · 模型图中分离态标为 9 格，结合态标为 3 格。把两条线都上移 2 格后，从分离态到结合态的能量变化怎样？</summary>
+
+- 释放 6 格
+- 吸收 6 格
+- 释放 8 格
+- 释放 11 格
+
+**答案** 释放 6 格
+
+平移后从 11 格降到 5 格，仍释放 6 格。共同改变零点不会改变两态的能量差。
+
+</details>
+
+#### 第 117 页 · 用每个核子的平均量比较两张图卡
+
+<a id="r226-normalize-binding-energy-by-the-number-of-nucleons-basic"></a>
+<details>
+<summary>基础题 · 一张虚构图卡把总结合能画作 24 格，对应 6 个核子。比结合能是多少？</summary>
+
+- 24 格每核子
+- 6 格每核子
+- 4 格每核子
+- 144 格每核子
+
+**答案** 4 格每核子
+
+24÷6＝4。平均到每个核子的结合能是 4 格。
+
+</details>
+
+<a id="r226-normalize-binding-energy-by-the-number-of-nucleons-transfer"></a>
+<details>
+<summary>迁移题 · 甲卡有 5 个核子、总结合能 25 格，乙卡有 8 个核子、总结合能 32 格。哪句读图结论正确？</summary>
+
+- 甲的总量和平均量都大
+- 乙的总量和平均量都大
+- 两者平均量相同
+- 乙的总量大，甲的比结合能大
+
+**答案** 乙的总量大，甲的比结合能大
+
+甲平均为 5 格，乙平均为 4 格。乙的总量虽大，按每个核子比较时顺序却反过来。
+
+</details>
+
+#### 第 118 页 · 核对质量差两端的粒子清单
+
+<a id="r226-check-that-the-mass-comparison-uses-the-same-particle-inventory-basic"></a>
+<details>
+<summary>基础题 · 用同一组核子研究质量亏损，应该从哪个量中减去结合后原子核的质量？</summary>
+
+- 这些自由核子的质量之和
+- 其中一个质子的质量
+- 中性原子的质量
+- 全部核外电子的质量
+
+**答案** 这些自由核子的质量之和
+
+按同一种核子组成比较，自由核子总质量减去结合后核质量，得到质量亏损。
+
+</details>
+
+<a id="r226-check-that-the-mass-comparison-uses-the-same-particle-inventory-transfer"></a>
+<details>
+<summary>迁移题 · 记录甲给出自由核子的总质量，记录乙给出带有核外电子的中性原子质量。若目标是直接比较核质量，应怎样处理？</summary>
+
+- 直接用乙减甲
+- 忽略电子且宣称结果精确
+- 把乙换成对应的裸核质量，再用甲减去该值
+- 把质量数作为实测质量
+
+**答案** 把乙换成对应的裸核质量，再用甲减去该值
+
+甲不含电子。把乙换成同一核种的裸核质量，就能对齐粒子清单，避免把核外电子的贡献混入结果。
+
+</details>
+
+#### 第 119 页 · 沿时间箭头辨认较重核分开的图示
+
+<a id="r226-read-the-time-direction-in-a-nuclear-splitting-diagram-basic"></a>
+<details>
+<summary>基础题 · 示意图从左到右，一枚较重的核变成两枚中等质量的核。图中主要变化属于哪类？</summary>
+
+- 电子转移
+- 核裂变
+- 分子解离
+- 物态变化
+
+**答案** 核裂变
+
+较重核分成质量较小的核，这是核裂变的图示特征。
+
+</details>
+
+<a id="r226-read-the-time-direction-in-a-nuclear-splitting-diagram-transfer"></a>
+<details>
+<summary>迁移题 · 图册左侧画两枚中等质量的核，右侧画一枚较重核，时间箭头从右指向左。怎样写图注？</summary>
+
+- 从左到右是实际过程
+- 只有位置平移
+- 图示必为聚变
+- 从右向左读，较重核发生裂变
+
+**答案** 从右向左读，较重核发生裂变
+
+图的右侧是初态。从较重的核读到两个较轻的核，正确图注应按时间顺序写出分裂。
+
+</details>
+
+#### 第 120 页 · 用因果箭头辨别事件之间的代际联系
+
+<a id="r226-distinguish-causal-generations-from-an-ordered-event-list-basic"></a>
+<details>
+<summary>基础题 · 关于链式反应的纸面记录，哪一项比事件发生的先后顺序多给出了一种必要信息？</summary>
+
+- 纸张颜色
+- 图例字号
+- 前一代事件引发后一代的证据
+- 每行的序号
+
+**答案** 前一代事件引发后一代的证据
+
+代际联系需要前一代事件对后一代有因果作用。时间顺序本身不能证明这种联系。
+
+</details>
+
+<a id="r226-distinguish-causal-generations-from-an-ordered-event-list-transfer"></a>
+<details>
+<summary>迁移题 · 展板把多次相互独立的事件按日期排列，又用箭头表示“日期较晚”。有人据此认为展板证明了链式反应。怎样评价？</summary>
+
+- 证据不足，图例只表示先后
+- 正确，只要箭头足够多
+- 正确，事件的日期都不同
+- 正确，图上出现了相同的符号
+
+**答案** 证据不足，图例只表示先后
+
+日期箭头只编码时间顺序。各事件独立，图中没有一代引发下一代的依据。
+
+</details>
+
+#### 第 123 页 · 按结构层次区分轻核结合和分子形成
+
+<a id="r226-separate-light-nucleus-combination-from-molecule-formation-basic"></a>
+<details>
+<summary>基础题 · 两张卡片都写“结合”。哪张卡片描述核聚变？</summary>
+
+- 两滴水合成一滴
+- 轻原子核结合成较重的核
+- 两个原子形成分子
+- 两束光在同一区域重叠
+
+**答案** 轻原子核结合成较重的核
+
+聚变发生在原子核层次。分子形成时原子之间的结合不能当作原子核合并。
+
+</details>
+
+<a id="r226-separate-light-nucleus-combination-from-molecule-formation-transfer"></a>
+<details>
+<summary>迁移题 · 展板上两枚轻核的图标指向一枚较重核，旁边还标出一枚小粒子。有人因末态不只一个图标就否认聚变。怎样评价？</summary>
+
+- 正确，只能有一个图标
+- 正确，图标数量必与质量相等
+- 应只看图标颜色
+- 应追踪轻核是否结合成较重核，不能只数图标
+
+**答案** 应追踪轻核是否结合成较重核，不能只数图标
+
+判断聚变要看轻核能否结合成较重核。图中还可以标出伴随产生的粒子，末态图标总数不能单独决定反应类别。
 
 </details>

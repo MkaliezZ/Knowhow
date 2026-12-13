@@ -1,6 +1,6 @@
 # 人教版四年级上册数学原页选练
 
-本册有 66 个可以按原页选练的知识点，共 68 个题组、136 道不同的基础题与迁移题，分布在 57 个印刷页。目录列出的七个编号单元、两项独立活动，以及书后的星号选学专题均有入口。
+本册有 80 个可以按原页选练的知识点，共 82 个题组、164 道不同的基础题与迁移题，分布在 67 个印刷页。目录列出的七个编号单元、两项独立活动，以及书后的星号选学专题均有入口。
 
 在学习页选择「数学 → 小学 → 4 年级 → 人教版（2022课标） → 四年级上册」，再选择表中的活动。印刷页加 5 即为书影图序。 [国家中小学智慧教育平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc)
 
@@ -167,3 +167,24 @@ flowchart TD
 | [78](https://www.bairenciai.org/UpLoadFile/Files/2020/1/2/1548282607e4111fe-6.pdf#page=82) | 用除数乘回试商判断应该调高还是调低 | 先用整十数估商，再把实际除数乘回来，检查试商过大还是仍可加一。 |
 | [90](https://www.bairenciai.org/UpLoadFile/Files/2020/1/2/1548282607e4111fe-6.pdf#page=94) | 把被除数和除数同时乘除同一非零数以保持商 | 用乘法或除法同时改变被除数和除数，再把商乘回原除数检验。 |
 | [90](https://www.bairenciai.org/UpLoadFile/Files/2020/1/2/1548282607e4111fe-6.pdf#page=94) | 同倍缩小除数和被除数后把余数换回原单位 | 比较把两个数同时缩小后的余数和原题余数，将商与余数代回原式。 |
+
+## 第六单元条形统计图原页选练
+
+第六单元第88至101页新增十四组基础题和迁移题。试题用新编统计表和柱形记录，练习核对原始数据、刻度、类别、调查范围与分组结论。按四年级上册选择“第六单元条形统计图原页选练”。
+
+| 印刷页／国家平台图号 | 原栏目 | 选练任务 |
+| --- | --- | --- |
+| [88／93](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/93.jpg) | 单式条形统计图 | 天气图中把零天和漏记的一天分清 |
+| [89／94](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/94.jpg) | 单式条形统计图 | 列全并列最高的类别，再合计这些柱的数量 |
+| [90／95](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/95.jpg) | 单式条形统计图 | 在固定格数内选能准确落在整格上的刻度 |
+| [91／96](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/96.jpg) | 单式条形统计图 | 区分两个班的实测总量与全年级的条件估计 |
+| [92／97](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/97.jpg) | 单式条形统计图 | 图表总数碰巧对上时，还要核对每人的一次记录 |
+| [93／98](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/98.jpg) | 单式条形统计图 | 最高的一根柱和两天合计最多是两种问法 |
+| [94／99](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/99.jpg) | 单式条形统计图 | 横条不到下一个标数时，先读细刻度再报数 |
+| [95／100](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/100.jpg) | 单式条形统计图 | 记录天数不一样时，用各自的整月记录比天气份额 |
+| [96／101](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/101.jpg) | 复式条形统计图 | 合并两张统计图时按类别标签对齐，不照柱位硬并 |
+| [97／102](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/102.jpg) | 复式条形统计图 | 复式图中分开找总人数最多与两组差得最多的项目 |
+| [98／103](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/103.jpg) | 复式条形统计图 | 已知一对柱的总数时补出缺的一根 |
+| [99／104](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/104.jpg) | 复式条形统计图 | 两个社区人数不一样，先统一到每百人再比较量 |
+| [100／105](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/105.jpg) | 复式条形统计图 | 门槛落在分组内部时，先写最低与最高可能人数 |
+| [101／106](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/106.jpg) | 条形统计图 · 整理和练习 | 按月累计后，再判断两个系列何时第一次换领先 |
