@@ -99,3 +99,31 @@
 | 9 | [145／152](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/152.jpg) | 对照参与者条件、分工与展示约定 |
 
 实地展示的完成情况与器械、场地和人员条件由授课教师现场核验。
+
+## 游泳与滑冰原页选练
+
+上海教育出版社《体育与健康教师用书·游泳·滑冰（全一册）》2024 年 8 月出版，2026 年 1 月重印。该册原有 24 个待配点，本轮为 19 个补齐同册原页题组，余下 5 个仍待补。选练检验课堂观察表、档案时点、分段标签、图例和裁判证据。 [国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=bc72eaa6-9cc6-a5a7-d1f2-57a65d1ddbe0&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/3.jpg)
+
+| 年级 | 印刷页／国家平台图号 | 纸面选练 |
+| --- | --- | --- |
+| 4 | [38／45](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/45.jpg) | 对照泳道号和完成栏 |
+| 4 | [38／45](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/45.jpg) | 给课堂影像的片段标签查漏 |
+| 4 | [56／63](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/63.jpg) | 分记课堂观察与信号 |
+| 4 | [62／69](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/69.jpg) | 按课堂公开标记核对赛段 |
+| 4 | [76／83](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/83.jpg) | 分栏记录方向、平衡与交接 |
+| 4 | [80／87](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/87.jpg) | 区分四类已标注的画面 |
+| 6 | [88／95](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/95.jpg) | 复核同场泳道与边线时点 |
+| 6 | [88／95](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/95.jpg) | 按已标注片段区分手臂、腿部和呼吸 |
+| 6 | [107／114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/114.jpg) | 比较同口径的短程与配合栏 |
+| 6 | [112／119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/119.jpg) | 用纸面路线标签区分直道与弯道 |
+| 6 | [113／120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/120.jpg) | 按路段与事件代码写裁判记录 |
+| 6 | [129／136](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/136.jpg) | 比较分段记录的项目与条件 |
+| 9 | [185／192](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/192.jpg) | 按场次与时标核查比赛记分 |
+| 9 | [189／196](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/196.jpg) | 以同弯段记录复核控制表现 |
+| 9 | [189／196](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/196.jpg) | 用起跑、直道和弯道标签核对片段 |
+| 9 | [192／199](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/199.jpg) | 从记录中区分持续、协调和恢复 |
+| 9 | [193／200](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/200.jpg) | 按场次串起裁判的三张记录 |
+| 9 | [193／200](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/200.jpg) | 审查多栏标注能否支持同段配合 |
+| 9 | [227／234](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15d4d458-1048-0d70-82d9-d1ac65b7733a.t/zh-CN/1772437065882/transcode/image/234.jpg) | 用已有图例复核传接线路和接应编号 |
+
+练习使用虚构观察表、纸图和赛事档案。水平四速度滑冰沿用项目的九年级筛选，原书大单元标题为六至八年级。
