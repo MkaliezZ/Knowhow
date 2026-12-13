@@ -1,6 +1,6 @@
 # 人教版八年级下册物理逐页选练
 
-选择物理、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。全册 83 个在库知识点各配一题基础题和一题迁移题，共涉及 75 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc)
+选择物理、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。全册 91 个在库知识点各配一题基础题和一题迁移题，共涉及 83 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 31 页比较滚动支承、油膜与气垫的减摩方式。第 50 页从模型水位比较挡板两侧压强，第 78 页根据最小可辨间距计算密度计标度杆面积上限。第 90 页由牵引输出功率反求力，第 120 页用有用功和总功记录检验负载与效率的关系。
 
@@ -130,3 +130,18 @@
 | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/124.jpg) | 例题把目标物所得机械功作为分子，把输入端做功作为分母。 | 从机械效率目标反推允许的总功 |
 | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/126.jpg) | 表格第 3 题对照两位同学以各自器材得到的 G、h、F、s 记录。 | 从机械效率表区分已见差异和单因素解释 |
 | [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/128.jpg) | 图 12–8 第 9 题给两帧凸轮示意，圆轮半径不变，弹簧侧力和力臂互相补偿。 | 用力臂变化补偿弹簧拉力变化 |
+
+## 从原页比较压强与浮力
+
+八组题用原创模型和数据训练压强限值、对照实验、压差与浮力记录的判读。原页图片保留国家平台链接。
+
+| 印刷页 | 原书图文 | 学习活动 |
+| --- | --- | --- |
+| [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/49.jpg) | 练习第5题给出履带的接地长度和宽度，要求计算车辆对地面的压强。 | 从压强上限反求支承宽度并核对载荷分配 |
+| [第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/50.jpg) | 图 9.2–1 和旁文将同一侧孔处的射程变化与液面下降联系起来。 | 固定侧孔和落点高度，用水流距离比较液面变化 |
+| [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/53.jpg) | 原页潜水器情境的例题先估计脚背的面积，再依次用 p＝ρgh 和 F＝pS。 | 从深度和受压面积的取值范围估算压力 |
+| [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/56.jpg) | 原页练习第2题用隔板上的同一膜片，要求分别检验液体深度和密度的影响。 | 用隔板膜片判断压差方向并从平衡水位求比值 |
+| [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/60.jpg) | 原页并列半球拉力的估算问题与屋顶内外的空气作用。 | 用压强差和开口投影估计分离力 |
+| [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/63.jpg) | 图 9.4–6 给出简易活塞式抽水机结构。展示交流要求用制成的模型抽水并比较运行。 | 用完整行程和用时分别评价模型抽水量 |
+| [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/65.jpg) | 图 9.5–3 表示机翼上下两侧相反方向的压力，教材将升力由压强差解释。 | 把模型分区的两侧压差换成有方向的合力 |
+| [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/71.jpg) | 原书实验第1步强调逐次增加浸入部分的体积，观察浮力读数。 | 用浮力读数的上升段和平台定位完全浸没 |

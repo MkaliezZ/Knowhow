@@ -19871,6 +19871,36 @@
             "geography.china-floating-offshore-wind-supported-use-and-delivered-output.r92-ndrc-floating-wind-2-basic",
             "geography.china-floating-offshore-wind-supported-use-and-delivered-output.q4"
           ]
+        },
+        {
+          "name": "国务院国有资产监督管理委员会（工程案例）",
+          "volume": "海油观澜号",
+          "grade": 12,
+          "band": "高中",
+          "unit": "我国首座深远海浮式风电平台完成海上安装",
+          "chapter": "深远海浮式风电 · 印刷第3页 · 从海缆安装记录判断工程进度和适用海况",
+          "location": "上海交通大学船舶与海洋工程装备协同创新中心《每周参考》2023 年 5 月 1–8 日一期，印刷第 3 页。周报转载光明网 5 月 6 日对中国海油消息的报道，与国资委转发的安装阶段资料核对。两处共同记录 5 千米动态海缆、安装已完成且将投产，以及 7.25 兆瓦装机与预计年均 2200 万千瓦时。国资委原网页仍可从原入口访问。",
+          "reference": "https://csioe.sjtu.edu.cn/Upload/Files/2023-05-08-03-20-28-561561.pdf#page=3",
+          "reader": "https://csioe.sjtu.edu.cn/Upload/Files/2023-05-08-03-20-28-561561.pdf",
+          "diagnostic_questions": [
+            "geography.china-floating-offshore-wind-supported-use-and-delivered-output.sjtu-guanlan-install-r168-basic",
+            "geography.china-floating-offshore-wind-supported-use-and-delivered-output.sjtu-guanlan-install-r168-transfer"
+          ]
+        },
+        {
+          "name": "国家发展和改革委员会（工程案例）",
+          "volume": "海油观澜号",
+          "grade": 12,
+          "band": "高中",
+          "unit": "海上浮式机组并网投产",
+          "chapter": "深远海浮式风电 · 印刷第3页 · 用并网接入图核对供电范围和分时缺口",
+          "location": "上海交通大学船舶与海洋工程装备协同创新中心《每周参考》2023 年 5 月 22–29 日一期，印刷第 3 页接续第 2 页。周报注明来自海上清洁能源资讯 5 月 22 日的报道，其起句说明中国海油发布消息。与发改委转发的同一并网阶段核对，保留发改委原网页入口。课堂另读该周报记录的风电、气电一体化供电。",
+          "reference": "https://csioe.sjtu.edu.cn/Upload/Files/2023-05-29-07-23-13-432717.pdf#page=3",
+          "reader": "https://csioe.sjtu.edu.cn/Upload/Files/2023-05-29-07-23-13-432717.pdf",
+          "diagnostic_questions": [
+            "geography.china-floating-offshore-wind-supported-use-and-delivered-output.sjtu-guanlan-grid-r168-basic",
+            "geography.china-floating-offshore-wind-supported-use-and-delivered-output.sjtu-guanlan-grid-r168-transfer"
+          ]
         }
       ]
     },
@@ -49205,6 +49235,30 @@
       "unlocks": "geography.earthquake-early-warning-after-origin-versus-long-term-hazard",
       "strength": "helpful",
       "reason": "先会计算带号的差，再以各站较强震动开始时刻减去消息送达时刻，解释结果为零或为负的含义。"
+    },
+    {
+      "prerequisite": "geography.select-coast-type-or-bathymetric-map-by-the-claim",
+      "unlocks": "geography.china-floating-offshore-wind-supported-use-and-delivered-output",
+      "strength": "helpful",
+      "reason": "先根据问题选水深图并定位海上设施，再核对浮式平台和油田设施之间的动态海缆是否走过题设允许的水深范围。"
+    },
+    {
+      "prerequisite": "physics.compare-buoyancy-using-density-and-displaced-volume-ratios",
+      "unlocks": "geography.china-floating-offshore-wind-supported-use-and-delivered-output",
+      "strength": "helpful",
+      "reason": "先会用排水体积说明浮体如何获得支撑，再区分浮式基础、随浮体运动的连接段和固定式底部支撑。"
+    },
+    {
+      "prerequisite": "geography.power-hourly-matching-annual-output-and-shortfall",
+      "unlocks": "geography.china-floating-offshore-wind-supported-use-and-delivered-output",
+      "strength": "helpful",
+      "reason": "先看同时间段供电量和用电量是否匹配，再用海油观澜号的风电、气电并网案例判断何时仍需其他电源。"
+    },
+    {
+      "prerequisite": "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency",
+      "unlocks": "geography.china-floating-offshore-wind-supported-use-and-delivered-output",
+      "strength": "helpful",
+      "reason": "先理解风况会改变输出功率，再把不同供电阶段的实测功率与持续时间对应起来，用实际记录检验油田负荷。"
     }
   ],
   "questions": [
@@ -117717,6 +117771,70 @@
       "correct": 2,
       "hint": "分别用当地较强震动的可能开始时刻减去第 12 秒。",
       "feedback": "东站的差值是 0–3 秒，西站是 −4 到 −1 秒。记录只能说明这次地震与两个站点的时间关系。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.china-floating-offshore-wind-supported-use-and-delivered-output.sjtu-guanlan-install-r168-basic",
+      "topic": "geography.china-floating-offshore-wind-supported-use-and-delivered-output",
+      "type": "choice",
+      "prompt": "海油观澜号 5 月 6 日的安装消息写到动态海缆敷设完成、已经具备并网输电条件。给课堂工程进度表只选一条当日记录，哪条的证据范围合适？",
+      "options": [
+        "平台当天已经记录到全年供电量。",
+        "海缆在当天证明未来每年发电量都相同。",
+        "海上安装完成，可进入并网环节。"
+      ],
+      "correct": 2,
+      "hint": "找出原页用完成时表述的工作，再区分后面的投产和预计年量。",
+      "feedback": "当天能够确认的是安装完成与并网条件。要确认并网时点及供电实际值，需要之后的记录。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.china-floating-offshore-wind-supported-use-and-delivered-output.sjtu-guanlan-install-r168-transfer",
+      "topic": "geography.china-floating-offshore-wind-supported-use-and-delivered-output",
+      "type": "choice",
+      "prompt": "一张课堂模拟水深图上，甲址水浅，底质已证实适合固定基础；乙址水深超过题设固定基础的适用范围，具备系泊条件，附近有海上负荷。两址都需检查电缆。根据原页里浮式平台和动态海缆的分工，给乙址的哪项复核最切合？",
+      "options": [
+        "检查乙址的浮式与系泊条件，并查浮体偏移时连接海缆能否继续承担供电。",
+        "只调查乙址风速，忽略浮体和受电设施之间的电缆。",
+        "把甲址固定方案原样移到乙址，根据水深较大直接判可行。"
+      ],
+      "correct": 0,
+      "hint": "给出与浮体运动有关、固定方案不能直接代用的一个复核项目。",
+      "feedback": "浮式方案拓展了深水选址，仍需分别复核系泊和电气接入，不能从水深或风速一项推出整体可行。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.china-floating-offshore-wind-supported-use-and-delivered-output.sjtu-guanlan-grid-r168-basic",
+      "topic": "geography.china-floating-offshore-wind-supported-use-and-delivered-output",
+      "type": "choice",
+      "prompt": "并网资料写到风电所发电量用于油田群生产，同时写到风机与油田群原有燃料电站进入同一供电系统。哪种图例能同时表达这两件事？",
+      "options": [
+        "沿岸居民区和油田群都由同一浮式机组直接供电。",
+        "画风机独自承担全部负荷，并从图上删去原有燃料电站。",
+        "把风力机和燃料电站都连到油田群电网，并标明风电供向该油田群。"
+      ],
+      "correct": 2,
+      "hint": "看两种电源的去向，以及报道有没有给出它们各自承担的负荷比例。",
+      "feedback": "可画同一油田电网中的风电和燃料电站。风电用途指这一电量给谁用，未给每时刻风电能覆盖的份额。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.china-floating-offshore-wind-supported-use-and-delivered-output.sjtu-guanlan-grid-r168-transfer",
+      "topic": "geography.china-floating-offshore-wind-supported-use-and-delivered-output",
+      "type": "choice",
+      "prompt": "用课堂虚构数据模拟海上油田群的两个等长时段。每段负荷需 6 兆瓦时，风电先后交付 8 和 4 兆瓦时。题设两段之间不能储电。哪项判断符合分时供电记录？",
+      "options": [
+        "两段合起来缺 2 兆瓦时，因为前一段风电超过负荷。",
+        "两段合计的风电和负荷电量相同，第二段肯定无需其他电源。",
+        "第一段有 2 兆瓦时余量，第二段仍有 2 兆瓦时缺口。"
+      ],
+      "correct": 2,
+      "hint": "逐段比较电量，并保留题设中电能不能跨段储存的条件。",
+      "feedback": "两段总量都为 12 兆瓦时，但第一段多出 2、第二段少 2。无储电条件下两段差额不能相互补偿。",
       "transfer": true,
       "textbook_only": true
     }

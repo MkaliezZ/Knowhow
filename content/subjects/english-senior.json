@@ -158244,6 +158244,66 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.read-a-travel-report-distinguish-arrival-time-from-scope-of-duration",
+      "title": "从英语旅行记分清到达时刻、分段历时和全程历时",
+      "subject": "英语",
+      "grade": 11,
+      "band": "高中",
+      "source": "en-senior-2025",
+      "unit": "Unit 4 Journey Across a Vast Land",
+      "section": "语言技能 · 书面理解与表达",
+      "goal": "用 at、until、through 和 took 等时间表达，分开当地到达时刻、一段用时和整条路线历时。",
+      "explanation": "先圈出地名与时间表达，再给每个时间量配上对应的动作或区间。at 9:30 表示时钟读数，took four days 表示一段时间。看到 through the night 可以保留经过夜间的事实，精确小时数还需起止时间。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第二册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "Unit 4 Journey Across a Vast Land",
+          "chapter": "Unit 4 Journey Across a Vast Land · Reading and Thinking · 加拿大铁路旅行 · 第39页 · 区分到达时刻与两种历时范围",
+          "location": "印刷第 39 页（国家平台第 46 图）。印刷第39页先写从温尼伯继续乘车过夜，后写次晨9:30抵达多伦多，最后用总括句明确温哥华至多伦多的全程为四天。第4题也要求辨认表示时间终点的连接语。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/46.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.read-a-travel-report-distinguish-arrival-time-from-scope-of-duration.basic",
+            "english.read-a-travel-report-distinguish-arrival-time-from-scope-of-duration.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.write-a-journey-estimate-with-approximate-total-and-time-window",
+      "title": "用英语说明旅行总里程和历时支持的平均估计",
+      "subject": "英语",
+      "grade": 11,
+      "band": "高中",
+      "source": "en-senior-2025",
+      "unit": "Unit 4 Journey Across a Vast Land",
+      "section": "语言技能 · 书面理解与表达",
+      "goal": "从英语路线说明取总距离和预计历时，写出保留近似程度与平均口径的短句。",
+      "explanation": "把近似总距离除以计划月数可得每月平均的估计，并使用 on average、about 等提示。想说每个月都达到了某数，仍需当月具体记录。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第二册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "Unit 4 Journey Across a Vast Land",
+          "chapter": "Unit 4 Journey Across a Vast Land · Project · 设计长线旅行 · 第47页 · 保留里程近似值和估计范围",
+          "location": "印刷第 47 页（国家平台第 54 图）。印刷第47页要求查路线及旅程历时。南美骑行示例以八个月写计划历时，总里程用 almost 修饰约一万公里，并列路线起止地与装备，未给逐月里程。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/54.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.write-a-journey-estimate-with-approximate-total-and-time-window.basic",
+            "english.write-a-journey-estimate-with-approximate-total-and-time-window.transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -347361,6 +347421,70 @@
       "correct": 0,
       "hint": "把共同的方式和数量资料有没有给出分开。",
       "feedback": "两段都支持徒步探访；有无具体距离是证据范围的差别，不能据此比较谁走得更远。"
+    },
+    {
+      "id": "english.read-a-travel-report-distinguish-arrival-time-from-scope-of-duration.basic",
+      "topic": "english.read-a-travel-report-distinguish-arrival-time-from-scope-of-duration",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "旅行记写道 “We rode through the night after leaving Alder. We reached Birch at 8:20 a.m. The whole trip from Cedar to Birch took three days.” 哪一份英文摘要保留了三种时间信息的范围？",
+      "options": [
+        "Alder to Birch took three days and Cedar to Birch took only one night.",
+        "We left Cedar at 8:20 a.m. and stayed at Birch for three days.",
+        "We travelled at night after Alder, reached Birch at 8:20 a.m., and took three days from Cedar to Birch.",
+        "We arrived at Alder one night after reaching Birch at 8:20 a.m."
+      ],
+      "correct": 2,
+      "hint": "将夜间、时刻和三天分别对应段落中的动作及起止地点。",
+      "feedback": "夜间描述 Alder 离开后的路段，8:20 是 Birch 的到达时刻，三天对应 Cedar 至 Birch 的全程。"
+    },
+    {
+      "id": "english.read-a-travel-report-distinguish-arrival-time-from-scope-of-duration.transfer",
+      "topic": "english.read-a-travel-report-distinguish-arrival-time-from-scope-of-duration",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "日记写道 “The route from Oakhill to Lakeport took five days. From Quarry, we were on the train for seven hours. We reached Lakeport at 6:40 p.m.” 编辑应留下哪一句核验意见？",
+      "options": [
+        "Write “five days” beside the Quarry–Lakeport segment and omit the arrival time.",
+        "Keep 6:40 p.m. as the Lakeport arrival time and seven hours as the described train segment. The five days cover Oakhill to Lakeport.",
+        "Rewrite the arrival time as 6:40 a.m. because it describes the last day.",
+        "From the arrival clock time alone, report five full days plus seven more hours."
+      ],
+      "correct": 1,
+      "hint": "比较各数字对应的起止地点。叙述中的一段可能已经包含在全程内。",
+      "feedback": "6:40 p.m. 是抵达时刻，七小时对应从 Quarry 开始的乘车段，五天对应 Oakhill 到 Lakeport，无需把七小时再加到五天上。"
+    },
+    {
+      "id": "english.write-a-journey-estimate-with-approximate-total-and-time-window.basic",
+      "topic": "english.write-a-journey-estimate-with-approximate-total-and-time-window",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一份英语路线卡写 “Distance: almost 2,400 km. Planned duration: four months.” 哪句是合适的英文行程简报？",
+      "options": [
+        "The plan is for just under 2,400 km in total, or about 600 km per month on average.",
+        "The plan records 2,400 km in each of the four months.",
+        "The team has already completed exactly 600 km in every month.",
+        "The plan gives the same exact distance for each week."
+      ],
+      "correct": 0,
+      "hint": "保持接近的总量，并标出由总量和月数得到的平均。",
+      "feedback": "总距离接近 2,400 公里，除以四个月可估计平均每月约 600 公里。单月行程还需另查。"
+    },
+    {
+      "id": "english.write-a-journey-estimate-with-approximate-total-and-time-window.transfer",
+      "topic": "english.write-a-journey-estimate-with-approximate-total-and-time-window",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "报告草稿写 “Every month, we will cycle exactly 800 km.” 已确认的路线卡写 “Distance: about 4,800 km. Planned duration: six months. Monthly segments: not yet set.” 怎样改写？",
+      "options": [
+        "We will cycle 800 km in the first month and 4,800 km in every later month.",
+        "The monthly distances are all confirmed at 800 km.",
+        "The journey will take exactly 4,800 hours over six months.",
+        "The planned route is about 4,800 km in six months, around 800 km per month on average. The monthly distances are still to be set."
+      ],
+      "correct": 3,
+      "hint": "读清计划总量、期间平均值和逐月数据的三种说法。",
+      "feedback": "估计月均约 800 公里来自约 4,800 公里除以六个月。逐月分段尚未设定，不能改报为每月固定值。"
     }
   ]
 }

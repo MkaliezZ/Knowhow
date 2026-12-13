@@ -16591,6 +16591,30 @@
       "unlocks": "chinese.translate-dramatic-intention-into-performable-stage-directions",
       "strength": "helpful",
       "reason": "听出角色改变主意的缘由后，把后续可能的行动改写成演员能执行的走位或动作提示。"
+    },
+    {
+      "prerequisite": "english.read-travel-discourse-markers-as-contrast-reason-or-addition",
+      "unlocks": "english.read-a-travel-report-distinguish-arrival-time-from-scope-of-duration",
+      "strength": "helpful",
+      "reason": "先按连接语读出时间终点和总括句的功能，再给旅行记里的时刻和各段历时分别标注作用。"
+    },
+    {
+      "prerequisite": "math.reconcile-segment-running-times-and-station-dwells-in-a-timetable",
+      "unlocks": "english.read-a-travel-report-distinguish-arrival-time-from-scope-of-duration",
+      "strength": "helpful",
+      "reason": "已有按前后站时刻划分运行与停留的办法可帮助读英语游记，先判清当地时刻、分段历时和全程历时各指哪个范围。"
+    },
+    {
+      "prerequisite": "english.graph-claim-qualifier",
+      "unlocks": "english.write-a-journey-estimate-with-approximate-total-and-time-window",
+      "strength": "helpful",
+      "reason": "先检查英文资料的范围和单位，再把里程近似值与计划历时准确写进路线摘要。"
+    },
+    {
+      "prerequisite": "math.compare-whole-window-and-active-time-rates-on-a-cumulative-output-graph",
+      "unlocks": "english.write-a-journey-estimate-with-approximate-total-and-time-window",
+      "strength": "helpful",
+      "reason": "借助用总量按全时段求平均的计算，说明路线月均估计使用的六个月范围并标明单月数据还要另查。"
     }
   ],
   "questions": []

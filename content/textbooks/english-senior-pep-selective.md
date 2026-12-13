@@ -309,6 +309,15 @@
 | Project · 设计长线旅行 | 根据示例的起止地、预计时长、里程和装备要求讨论路线与准备。 | 请另一组用路线卡核对两个换乘条件。 | [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/54.jpg) |
 | Video Time · 魁北克见闻 | 比较旅行者初印象和之后看到的实际材料。 | — | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/55.jpg) |
 
+#### 旅行时刻、历时和里程选练
+
+| 印刷页 | 原课栏目 | 选练内容 |
+| --- | --- | --- |
+| [第39页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/46.jpg) | Reading and Thinking · 加拿大铁路旅行 | 从英语旅行记分清到达时刻、分段历时和全程历时。 |
+| [第47页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/54.jpg) | Project · 设计长线旅行 | 用英语说明旅行总里程和历时支持的平均估计。 |
+
+课文依据到站时刻、分段经历与全程叙述划分时间范围。长线旅行项目依据近似总里程和计划月数说明月均估计。各项有一道基础题和一道迁移题。跨地点的时差换算仍待能明确两地当地时刻或时间差的原页。
+
 #### 第四单元和 Workbook 的同页选练
 
 第四单元正文为印刷第37–48页，Workbook 为第82–88页。下列10项采用8处正文或练习册书页，每项各含基础和迁移一题。三项分词语法沿用原有迁移题，其余17题为原创。原课栏目仍可选择。

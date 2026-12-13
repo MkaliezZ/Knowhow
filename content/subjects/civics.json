@@ -16419,6 +16419,21 @@
             "civics.preserve-display-condition-and-sample-boundaries-while-shopping.g4u-p67-basic",
             "civics.preserve-display-condition-and-sample-boundaries-while-shopping.g4u-p67-transfer"
           ]
+        },
+        {
+          "name": "统编版道德与法治（按2022年版课标修订）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "第四单元 做文明的消费者",
+          "chapter": "第10课 购物有学问 · 购物讲文明 · 印刷第 67 页 · 按标签归还试用样品",
+          "location": "印刷第 67 页 · 购物讲文明 · 按展示提示归位并说明理由",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0b4fc66-7de6-4e81-b965-7cc6f34a48be.t/zh-CN/1787022989082/transcode/image/72.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0b4fc66-7de6-4e81-b965-7cc6f34a48be&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "civics.preserve-display-condition-and-sample-boundaries-while-shopping.r168-p67-return-basic",
+            "civics.preserve-display-condition-and-sample-boundaries-while-shopping.r168-p67-return-transfer"
+          ]
         }
       ]
     }
@@ -19021,6 +19036,12 @@
       "unlocks": "civics.preserve-display-condition-and-sample-boundaries-while-shopping",
       "strength": "helpful",
       "reason": "把按标识归位以便后来者取用的办法，迁移到公共陈列中保留样品位置和可试用状态。"
+    },
+    {
+      "prerequisite": "civics.shared-space-rules",
+      "unlocks": "civics.preserve-display-condition-and-sample-boundaries-while-shopping",
+      "strength": "helpful",
+      "reason": "先理解公共规则为共同使用保留条件，再用同一个理由解释试用样品应按提示归位，方便后来的顾客。"
     }
   ],
   "questions": [
@@ -33081,6 +33102,38 @@
       "correct": 3,
       "hint": "没有可试用标识时，先确认方式。",
       "feedback": "工作人员可以说明有没有样品或演示办法。先问再试，能同时保留商品原状和他人的选择机会。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "civics.preserve-display-condition-and-sample-boundaries-while-shopping.r168-p67-return-basic",
+      "topic": "civics.preserve-display-condition-and-sample-boundaries-while-shopping",
+      "type": "choice",
+      "prompt": "文具店的展示桌上，两支样笔分别放在“细笔”和“粗笔”的格子里。小芸都试过了。怎样做能让下一位顾客按标签找到对应的样笔？",
+      "options": [
+        "把两支样笔放进同一格，方便一次拿起。",
+        "把细样笔放在粗笔的格子里，排得更整齐。",
+        "把两支样笔放回各自标签对应的格子。"
+      ],
+      "correct": 2,
+      "hint": "下一位顾客会先看哪一个提示？",
+      "feedback": "标签和样笔对得上，别人才能按自己的需要找到样笔。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "civics.preserve-display-condition-and-sample-boundaries-while-shopping.r168-p67-return-transfer",
+      "topic": "civics.preserve-display-condition-and-sample-boundaries-while-shopping",
+      "type": "choice",
+      "prompt": "小杰试过展台上的一副耳罩，发现归还位置的编号已经掉了，旁边还有封好的商品。他看不准哪一格属于这副耳罩。怎样做更合适？",
+      "options": [
+        "拆开旁边一盒商品比较，找到相似的就把样品放进去。",
+        "请工作人员核对样品该归还哪一格，把封好的商品保持原样。",
+        "把样品塞进离手最近的商品格，等下一位顾客自己辨认。"
+      ],
+      "correct": 1,
+      "hint": "归位需要哪个提示？看不清时可以请谁核对？",
+      "feedback": "工作人员可以核对展示位置。归位时保留柜上的分类，也保留待售商品的包装。",
       "transfer": true,
       "textbook_only": true
     }

@@ -32,6 +32,11 @@
 | 65 | [把同类商品标签的同一栏和单位对齐再比较](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0b4fc66-7de6-4e81-b965-7cc6f34a48be.t/zh-CN/1787022989082/transcode/image/70.jpg) | 观察记录表要求归集同类商品共有的信息，并说明哪些栏值得关注及理由。 |
 | 67 | [看懂可试样品的提示，保持货架可供后来者使用](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0b4fc66-7de6-4e81-b965-7cc6f34a48be.t/zh-CN/1787022989082/transcode/image/72.jpg) | 购物图示用轻放、试用后归位与保持原包装比较应怎样对待共用陈列和待售货品。 |
 
+
+### 试用样品后的归位
+
+四上第 10 课“购物讲文明”讨论了试用后未归位和随意拆封等行为。新增的第 67 页选练让学生按标签归还样品，并在找不到正确位置时向工作人员询问。选练可回到同学科的公共规则知识点，解释为什么要为后来的顾客保留可用的陈列。 [教材印刷第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0b4fc66-7de6-4e81-b965-7cc6f34a48be.t/zh-CN/1787022989082/transcode/image/72.jpg)
+
 ## 四年级下册
 
 统编版道德与法治（国家平台在列过渡册）。目录列出 12 课，在此版本名称下已接入 19 个活动。印刷页加 5 对应 PDF 页序。 [国家平台在列版本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a&catalogType=tchMaterial&subCatalog=dzjc) · [目录1](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=5) · [目录2](https://jks-ai.bdfz.net/pdf/2e9e59bd-c983-46e2-ad5d-4840ea0a0f5a#page=6)
