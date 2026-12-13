@@ -1,6 +1,6 @@
 # 人教版七年级上册生物学逐页选练
 
-本册已登记的 83 个知识点均有基础题、迁移题和可核对的印刷页，共使用 62 个不同印刷页。在学习页选择生物、初中、七年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记的 93 个知识点均有本册印刷原页题组，每组含一题基础题和一题迁移题。在学习页选择生物、初中、七年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=405270eb-9f00-4bba-b0f6-da863340625f&catalogType=tchMaterial&subCatalog=dzjc)
 
 画洋葱表皮细胞时，观察图上的标注要能在这次视野中找到。比较菜豆和玉米时，先在剖面上辨认胚，再数子叶。概括动物的共同特征时，还要用不同种类和生活阶段的记录检验说法。
 
@@ -84,6 +84,23 @@
 | [第 92 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=101) | 区分鸟的气囊通气与肺的气体交换 | 用鸟的呼吸系统示意图区分储气、通气和发生气体交换的部位。 |
 | [第 95 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=104) | 从哺乳动物牙齿形状推断取食分工 | 比较牙齿结构与切断、撕裂和研磨食物的分工。 |
 | [第 96 页](https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=105) | 用反例和生活阶段检验关于所有动物的概括 | 根据样本与反例区分关于部分、绝大多数和所有动物的说法。 |
+
+### 动物形态与分类证据补充练习
+
+同册增加 10 组纸面判读练习，读取形态图、分类依据和成组记录。表中页码为印刷页，国家平台图序大 9。
+
+| 印刷页 | 知识点 | 练习依据 |
+| --- | --- | --- |
+| [第 75 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/84.jpg) | 用教材举例核对昆虫与节肢动物的包含关系 | 第75页以蝗虫及其分节附肢说明昆虫属于节肢动物，同时另列蜘蛛、虾和蟹等节肢动物。 |
+| [第 76 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/85.jpg) | 区分海洋生境和棘皮动物的体表证据 | 第76页把软体动物和棘皮动物分列，并并排给出蜗牛、海星图，正文同时说明棘皮动物的海洋生境和体表特征。 |
+| [第 79 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/88.jpg) | 沿鱼骨中轴辨认脊椎骨，区别外表分节线索 | 第79页鲫鱼骨骼图标出位于身体中轴的脊柱，并引导观察构成脊柱的一节节脊椎骨。 |
+| [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/89.jpg) | 把淡水鱼的栖息水层与食物记录分开比较 | 第80页并列鲢鱼、鳙鱼、草鱼、青鱼图注，分别描述水层或活动位置和常见食物。 |
+| [第 81 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/90.jpg) | 对照眼睛位置与贴底的一侧解释比目鱼图 | 第81页比目鱼图注明确区分成年后两眼集中于一侧以及无眼的一侧朝向海底。 |
+| [第 84 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/93.jpg) | 借有无鳞片的反例区分鱼类的常见特征与分类依据 | 第84页先用图解分列体形、体表、呼吸器官和运动方式，接着以黄鳝属于鱼类的无鳞实例检查判断。 |
+| [第 85 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/94.jpg) | 用青蛙前后肢的位置和形状解释不同运动任务 | 第85页青蛙形态图给前肢和后肢分别标注，并要求比较两者的形态和可能承担的功能。 |
+| [第 87 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/96.jpg) | 把蜥蜴的颈部活动和体表保水分别连到形态证据 | 第87页在草蜥图旁分别说明蜥蜴的颈使头能转动，以及干燥体表的角质鳞片对保护和减少水分蒸发的作用。 |
+| [第 91 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/100.jpg) | 联读鸟的胸骨、胸肌与翼图解释拍翼 | 第91页并列鸟的外形、翼和羽毛、胸肌与骨骼图，提示把胸骨的突起和连接的胸肌合起来解释。 |
+| [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/405270eb-9f00-4bba-b0f6-da863340625f.t/zh-CN/1787023040239/transcode/image/101.jpg) | 用同一时段的体温和环境记录区分恒温与变温 | 第92页分别说明鸟的体温相对恒定，鱼、两栖和爬行动物的体温随环境温度改变。 |
 
 ## 微生物
 

@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,519 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 743 个在库点待配，其中艺术有 244 个，科学有 115 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,537 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 739 个在库点待配，其中艺术有 244 个，科学有 111 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、生物、思想政治、科学增加 41 个选练入口。高中英语对照正文和书后练习，核对保护故事、图文倡议和调查结论。七上生物按体表、附肢、形态和生境资料识读动物类群。高中思想政治读取供给结构、产业衔接、收入来源和社会保障记录。武汉版七下科学补齐 10 处同册题组，并比较塑料用途与废弃记录。新增 29 个知识点、82 道诊断题和 51 条图谱关系，其中 18 条跨学科。补齐已登记的 10 处册次题组缺口。 [人教高中英语野生动物保护](../../content/textbooks/english-senior-pep-required.md) · [人教七上生物动物类群](../../content/textbooks/biology-junior-pep-seven-upper.md) · [高中思想政治经济与社会](../../content/textbooks/politics-senior-economy-records.md) · [武汉版七下科学](../../content/textbooks/science-wuhan-grade7-lower-original-pages.md)
 
 数学、艺术、体育与健康增加 49 个选练入口。九上数学按新版原页练习整理式子、估根、读判别式及筛选实际根。高中艺术补齐 18 处同册题组，核对曲调、音色、唱词和舞台表达。沪教五四体育补齐 19 处同册纸面题组，用虚构记录和图例读运动表现。新增 98 道诊断题和 14 条图谱关系，其中 9 条跨学科。补齐已登记的 37 处册次题组缺口。 [北师大九上一元二次方程](../../content/textbooks/math-junior-bnu-nine-upper-equations.md) · [粤教高中音乐情境表演](../../content/textbooks/arts-senior-guangdong.md) · [沪教五四游泳与滑冰教师用书](../../content/textbooks/physical-education-five-four-teachers.md)
 

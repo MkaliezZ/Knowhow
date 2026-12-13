@@ -174155,6 +174155,21 @@
             "english.revise-an-english-poster-sentence-and-recheck-the-source.fltrp6-upper-p035-basic",
             "english.revise-an-english-poster-sentence-and-recheck-the-source.fltrp6-upper-p035-transfer"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "Unit 2 Wildlife Protection",
+          "chapter": "Unit 2 Wildlife Protection · Reading for Writing · 第21页 · 互评返查事实",
+          "location": "印刷第 21 页（国家平台第 28 图）。任务4从资料卡组织事实与行动，任务5让同伴分别核对事实支持、表达的行动与图片效果。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/28.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=144425f4-87a0-4a3a-82b7-ea7be112856c&contentType=assets_document&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.revise-an-english-poster-sentence-and-recheck-the-source.pep-b2-wildlife-p21-basic",
+            "english.revise-an-english-poster-sentence-and-recheck-the-source.pep-b2-wildlife-p21-transfer"
+          ]
         }
       ]
     },
@@ -233594,6 +233609,12 @@
       "unlocks": "english.match-season-questions-to-conditions-or-actions",
       "strength": "helpful",
       "reason": "会用It is或It’s描述状态，才能将状态答语与They加动作的活动答语准确配对。"
+    },
+    {
+      "prerequisite": "chinese.keep-an-environmental-conclusion-within-the-evidence",
+      "unlocks": "english.revise-an-english-poster-sentence-and-recheck-the-source",
+      "strength": "helpful",
+      "reason": "语文材料判断要保留对象、地点和条件。英文海报互评沿相同证据字段收窄数量和范围。"
     }
   ],
   "questions": [
@@ -492691,6 +492712,40 @@
       "correct": 3,
       "hint": "周五说的 tomorrow 是周六。区分提出时间和活动完成时间。",
       "feedback": "周五发生的是提出周六下棋的安排。该格没有提供比赛经过或结果。"
+    },
+    {
+      "id": "english.revise-an-english-poster-sentence-and-recheck-the-source.pep-b2-wildlife-p21-basic",
+      "topic": "english.revise-an-english-poster-sentence-and-recheck-the-source",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "资料卡：“Four swifts were recorded near the east gate on Tuesday.” 草稿：“Swifts gather at every gate every day.” 哪条互评建议最切合问题？",
+      "options": [
+        "Make the heading larger.",
+        "Remove the photo to make room for the slogan.",
+        "Change every day to every week.",
+        "Write that four swifts were recorded near the east gate on Tuesday."
+      ],
+      "correct": 3,
+      "hint": "将草稿和资料卡逐项对照，再改写原句。",
+      "feedback": "可核记录只有周二东门附近四只，改文应恢复地点、日期和记录强度。",
+      "textbook_only": true
+    },
+    {
+      "id": "english.revise-an-english-poster-sentence-and-recheck-the-source.pep-b2-wildlife-p21-transfer",
+      "topic": "english.revise-an-english-poster-sentence-and-recheck-the-source",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "新资料卡：“The team checked two school roofs. It found signs of nesting on one roof.” 海报写：“Half of all city roofs have nests.” 怎样修改能同时保留发现并避免夸大？",
+      "options": [
+        "The team found signs of nesting on one of the two school roofs it checked.",
+        "Half of all roofs in the city have nests.",
+        "The team confirmed permanent nests on both roofs.",
+        "The city has exactly one school with a nest."
+      ],
+      "correct": 0,
+      "hint": "分清观察范围、证据强度和公布的结论。",
+      "feedback": "限定为 checked two school roofs，并忠实保留 signs of nesting。有限样本和迹象不足以证明全市比例或长期存在。",
+      "textbook_only": true
     }
   ]
 }

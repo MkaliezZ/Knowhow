@@ -219,6 +219,19 @@
 | Project · 规划动物救助站 | 将观察到的需求同材料和服务安排对齐，明确需专业人员处理的环节。 | 用来源明确的资料规划岗位和资源，说明排序理由。 | [第 23 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/30.jpg) |
 | Video Time · 动物照护的实际证据 | 先作可检验的预测，再用实际画面与说明核对照护过程。 | 记录一条能从教材画面确认的信息和仍需核实的一项说明。 | [第 24 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/31.jpg) |
 
+#### 数字口径、证据推知与海报互评选练
+
+6 组活动各有基础、迁移题。教材选页为书面训练提供任务依据，题中的英语材料与数值由练习给定。
+
+| 印刷页／平台图号 | 原书栏目 | 学习任务 |
+| --- | --- | --- |
+| [14／21](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/21.jpg) | Listening and Speaking | 读出英语海报数字的对象、时间范围和上限 |
+| [16／23](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/23.jpg) | Reading and Thinking | 在英语保护简报中同时保留恢复与剩余风险 |
+| [17／24](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/24.jpg) | Reading and Thinking | 给英语阅读结论标明明示、推知或暂缺证据 |
+| [20／27](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/27.jpg) | Reading for Writing | 从英语海报称呼与行动要求推定预期读者 |
+| [21／28](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/28.jpg) | Reading for Writing | 用海报互评清单把英语断言收回到资料支持的范围 |
+| [23／30](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/30.jpg) | Project | 区分英文机构简报的现况数和累计服务数 |
+
 ### Unit 3 The Internet
 
 | 栏目 | 诊断对应任务 | 课堂取证 | 来源 |
@@ -302,6 +315,17 @@
 | Using Structures | 检查进行时被动的形式并保留动作当前进度。 | — | [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/76.jpg) |
 | Reading and Writing · 麋鹿保护 | 从材料辨认种群、环境与保护行动受到何种证据支持。 | 用新资料写一段保护说明，明确记录的地区和时间。 | [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/77.jpg) |
 | Expanding Your World · 城市野生动物 | 把市区动物活动的观察地点、出行方式和条件记录下来。 | — | [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/79.jpg) |
+
+#### 迁移时间线、英语求助信与报道判断选练
+
+4 组活动各有基础、迁移题。教材选页为书面训练提供任务依据，题中的英语材料与数值由练习给定。
+
+| 印刷页／平台图号 | 原书栏目 | 学习任务 |
+| --- | --- | --- |
+| [68／75](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/75.jpg) | Using Words and Expressions | 区分英语倡议演讲中自己承诺的行动与请别人采取的行动 |
+| [70／77](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/77.jpg) | Reading and Writing | 用英语时间线记录迁移事件的年份、起点、终点和数量 |
+| [71／78](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/78.jpg) | Reading and Writing | 在英语求助信中把已知问题与收信人可提供的协助连起来 |
+| [72／79](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/79.jpg) | Expanding Your World | 识别英语科普报道中已观察结果与提议中的预期效果 |
 
 ### Workbook · Unit 3 The Internet
 

@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 25,573 个知识点和发展目标，以及 136,652 道诊断题。37,997 条关系包含 31,252 条学科内关系和 6,745 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 9,519 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 4,878 个另有直接的跨学科关系。其余八门普通学科另有 743 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,250 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 25,602 个知识点和发展目标，以及 136,734 道诊断题。38,048 条关系包含 31,285 条学科内关系和 6,763 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 9,537 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 4,890 个另有直接的跨学科关系。其余八门普通学科另有 739 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,250 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、生物、思想政治、科学增加 41 个选练入口。高中英语对照正文和书后练习，核对保护故事、图文倡议和调查结论。七上生物按体表、附肢、形态和生境资料识读动物类群。高中思想政治读取供给结构、产业衔接、收入来源和社会保障记录。武汉版七下科学补齐 10 处同册题组，并比较塑料用途与废弃记录。新增 29 个知识点、82 道诊断题和 51 条图谱关系，其中 18 条跨学科。补齐已登记的 10 处册次题组缺口。 [人教高中英语野生动物保护](content/textbooks/english-senior-pep-required.md) · [人教七上生物动物类群](content/textbooks/biology-junior-pep-seven-upper.md) · [高中思想政治经济与社会](content/textbooks/politics-senior-economy-records.md) · [武汉版七下科学](content/textbooks/science-wuhan-grade7-lower-original-pages.md)
 
 数学、艺术、体育与健康增加 49 个选练入口。九上数学按新版原页练习整理式子、估根、读判别式及筛选实际根。高中艺术补齐 18 处同册题组，核对曲调、音色、唱词和舞台表达。沪教五四体育补齐 19 处同册纸面题组，用虚构记录和图例读运动表现。新增 98 道诊断题和 14 条图谱关系，其中 9 条跨学科。补齐已登记的 37 处册次题组缺口。 [北师大九上一元二次方程](content/textbooks/math-junior-bnu-nine-upper-equations.md) · [粤教高中音乐情境表演](content/textbooks/arts-senior-guangdong.md) · [沪教五四游泳与滑冰教师用书](content/textbooks/physical-education-five-four-teachers.md)
 
