@@ -1,6 +1,6 @@
 # 人教版九年级上册化学逐页选练
 
-本册已登记的 95 个知识点均有同页基础题与迁移题，共 98 个原页活动，分布在 73 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
+本册已登记的 105 个知识点均有同页基础题与迁移题，共 108 个原页活动，分布在 78 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 辨认氧化物先看样品是不是一种化合物，再数元素种类。读相对原子质量时，要找出用于比较的质量基准。比较沸点时，先读表头注明的压强。
 
@@ -186,3 +186,20 @@
 | [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/89.jpg) | 分别核对海洋覆盖率和海水储量份额的分母 | 正文约71%的地表被海洋覆盖，图4-1另以地球总水储量划分海水、陆地咸水和淡水。 |
 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/138.jpg) | 从结构图的开口与连通辨认碳笼、碳管和碳片 | 图6-4至图6-6分别给出足球状分子、圆管状结构与单层片状结构的示意。题目只据形状和连接分类。 |
 | [第 173 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/180.jpg) | 用储量和年产量估算静态年限并标明假设 | 表7-3给出同一年各能源的储量和年产量，图7-23要求以年表示估算。迁移题采用虚构记录。 |
+
+## 第一单元的观察时间、读数与证据
+
+题组对应人教九年级上册第一单元。每项采用原创课堂资料，练习图文阅读、测量记录与证据判断。
+
+| 印刷页 | 活动名称 | 原页依据 |
+| --- | --- | --- |
+| [第 8 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/15.jpg) | 用最后未见与首次看见的时间限定现象开始的区间 | 课题开页把观察和记录并列，图1-1用可见现象提示记录物质状态。 |
+| [第 10 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/17.jpg) | 在前后物质记录中区分未核身份与未发现新物质 | 第10页的实验记录把变化前的物质、观察现象、变化后的物质及有无新物质各设一栏。 |
+| [第 11 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/18.jpg) | 用同一观察条件区分画面颜色变化和样品颜色变化 | 图1-5把观察到的颜色变化和其他现象作为判断线索，正文另从物质变化与测得性质加以区分。 |
+| [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/19.jpg) | 用温度记录的范围判断能否越过物性表的熔点 | 表1-1在给定压强下分列颜色、熔点与沸点。 |
+| [第 13 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/20.jpg) | 用物质身份判断难以恢复原形的变化 | 第13页的课题小结按有没有新物质区分物理变化和化学变化，并列出两种性质的定义。 |
+| [第 17 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/24.jpg) | 用两次体积读数的基准核对净变化量 | 图1-15用带刻度量具说明体积读数。本项使用两次已有记录和给定的仪器比对结果。 |
+| [第 21 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/28.jpg) | 先写两种解释各自会出现什么，再选能区分它们的现成记录 | 第21页的走进科学探究板块先介绍观察和实验等证据来源，以及如何由证据经推理得出结论。 |
+| [第 23 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/30.jpg) | 保留修订痕迹并从原始记录复算报告 | 第23页报告格式把日期、观察记录与分析结论等内容分开，也要求系统记录变化阶段。 |
+| [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/33.jpg) | 为整理报告的每个问题配对对应类型的证据 | 单元整理图分别列出问题和假设、证据、结论，分析与推理把证据连到结论。 |
+| [第 27 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/34.jpg) | 保留不合预期的观察并用复核记录决定是否计入统计 | 复习题给出与学生预期不一致的观察，让学生辨认可接受的报告、解释和向教师求证方式。 |

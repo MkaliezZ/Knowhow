@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,299 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 848 个在库点待配，其中艺术有 290 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,329 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 848 个在库点待配，其中艺术有 290 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、化学、地理、科学增加 37 个选练入口。四下英语从家庭规则主题原页练读图、分场合表达和核对规则。九上化学按原页练读数、观察时点和报告复核。高中地理从大气运动原页判读压差、风向、降水和双轴图。三上科学补齐磁铁外观、建筑材料和模型设计复测的 7 个同册原页题组。新增 30 个知识点、74 道诊断题和 51 条图谱关系，其中 18 条跨学科。补齐已登记的 7 处册次题组缺口。 [四下英语 Family rules](../../content/textbooks/english-primary-pep-grade4-lower.md) · [九上化学观察和记录](../../content/textbooks/chemistry-junior-pep-nine-upper.md) · [人教高中地理大气的运动](../../content/textbooks/geography-senior-pep-physical-foundations.md) · [人教鄂教现行版三上科学](../../content/textbooks/science-pep-hubei-grade3-upper-2024.md)
 
 英语图谱新增 17 条跨学科先修关系。能直接连接其他学科的英语知识点从 785 增至 802，英语在库点共 1,353 个。十七个已有原页选练的英语知识点首次获得跨科关联，涉及语文 4 项、历史 3 项、地理 2 项、信息科技 5 项和科学 3 项。 [英语跨科练习](../../content/standards/english.md#从原页英语选练连接其他学科)
 

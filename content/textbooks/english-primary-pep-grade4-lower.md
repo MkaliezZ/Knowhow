@@ -38,6 +38,23 @@
 | C · Project · Make family rules | [第 23 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/28.jpg) | 给自己的家庭写一条所有人能确认且可执行的规则。 |
 | C · Reading time | [第 24 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/29.jpg)—[第 25 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/30.jpg) | 读故事里的冲突和回应，然后选择能解决具体问题的约定。 |
 
+### Unit 2 原页选练
+
+10 项练习以印刷插图、规则表和项目页为依据。每项含基础题和迁移题，题面给出作答所需的情境与文字。
+
+| 栏目 | 印刷页／国家平台图号 | 学习任务 |
+| --- | --- | --- |
+| 开篇 · Look and think / 印刷歌谣 | [15／20](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/20.jpg) | 把英文家庭约定和它照顾到的人联系起来 |
+| A · Let's talk · 图中提醒与现场证据 | [16／21](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/21.jpg) | 从印刷对话分清家庭规则和引发本次提醒的观察 |
+| A · Let's learn / Look, choose and say | [17／22](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/22.jpg) | 把自述的英语家庭约定改为给同伴的提示 |
+| B · Let's talk · 对话中的未答问题 | [19／24](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/24.jpg) | 收到家中提醒后核对原来的地点问题有没有答上 |
+| B · Look, match and say · 房间图与动作图 | [20／25](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/25.jpg) | 分别看房间线索和人物动作再合成英文图注 |
+| B · Read and write · 找明 This rule 所指 | [21／26](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/26.jpg) | 读两条理由时用 This rule 找回它对应的英文行动 |
+| C · Project · Think and talk in pairs | [22／27](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/27.jpg) | 按说话人记录对同一条家庭规则的不同看法 |
+| C · Project · Self-check | [23／28](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/28.jpg) | 用同伴复述核对家庭约定介绍有没有讲清原因 |
+| C · Reading time · 三格中重复的答语 | [24／29](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/29.jpg) | 用插图核对反复出现的英语答语在每一格指什么 |
+| C · Reading time · 结尾说到明天 | [25／30](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/30.jpg) | 复述漫画结尾时分清已经发生的事和明天的提议 |
+
 ## Unit 3 Time for school
 
 | 栏目 | 印刷页 | 诊断或课堂准备任务 |
