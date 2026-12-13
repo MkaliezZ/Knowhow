@@ -6,7 +6,7 @@ Knowhow is a curriculum knowledge base for Jenny, covering preschool through upp
 
 ## Current coverage
 
-The latest update adds 43 textbook and original-source practice entries in English, mathematics, biology, and science. It includes 25 new knowledge points, 86 new diagnostic questions, and 77 graph links, including 29 across subjects. Grade 2 English adds 20 original synthetic audio clips for My Day and weekly routines. It adds paired questions to 18 registered placements with a verified page reference.
+The latest update adds 22 textbook and original-source practice entries in English, mathematics, biology, and science. It includes 14 new knowledge points, 44 new diagnostic questions, and 47 graph links, including 18 across subjects. Grade 2 English adds 12 original synthetic audio clips for My Week. It adds paired questions to 5 registered placements with a verified page reference.
 
 The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
 

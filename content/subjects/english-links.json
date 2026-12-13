@@ -16231,6 +16231,114 @@
       "unlocks": "english.pep-starting-line-g2l-use-a-weekday-time-and-action-together-in-a-routine-grid",
       "strength": "helpful",
       "reason": "用课表里先定位星期再读同格内容的方法，查找英语周表所列的时刻及活动。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-choose-a-play-activity-from-the-described-weather-card",
+      "unlocks": "english.pep-starting-line-g2l-check-the-current-day-before-reusing-an-activity-suggestion",
+      "strength": "helpful",
+      "reason": "先针对已听到的条件选游戏，再在同一问句重新确认星期以后更新原先建议。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-bind-a-when-answer-to-the-asked-daily-routine",
+      "unlocks": "english.pep-starting-line-g2l-check-the-current-day-before-reusing-an-activity-suggestion",
+      "strength": "helpful",
+      "reason": "把短时刻答语还给问话里的活动后，再用同样办法识别改用 What day 问出的新安排。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-link-a-peer-and-play-activity-to-the-story-weekday",
+      "unlocks": "english.pep-starting-line-g2l-match-a-heard-weekday-to-its-printed-short-label",
+      "strength": "helpful",
+      "reason": "在故事里听过整读的星期词，再据短标签表把同一个词认成印刷简称。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-match-a-heard-weekday-to-its-printed-short-label",
+      "unlocks": "english.pep-starting-line-g2l-place-a-heard-weekday-between-its-neighbors-in-a-repeating-row",
+      "strength": "helpful",
+      "reason": "先把听到的星期词转回卡面上的缩写，再检验该卡是否同时挨着左右两天。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-link-a-peer-and-play-activity-to-the-story-weekday",
+      "unlocks": "english.pep-starting-line-g2l-place-a-heard-weekday-between-its-neighbors-in-a-repeating-row",
+      "strength": "helpful",
+      "reason": "能给逐日故事建立星期顺序后，再检查其中缺失的一天是不是与两邻居都相接。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-pick-q-through-u-letter-case-to-fit-a-picture-word",
+      "unlocks": "english.pep-starting-line-g2l-put-a-v-through-z-sound-at-the-correct-place-in-a-picture-word",
+      "strength": "helpful",
+      "reason": "掌握小写首字母补写后，把找空位的方法扩展到 V 到 Z 的词首与词尾。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-restore-an-initial-letter-in-an-a-to-d-word",
+      "unlocks": "english.pep-starting-line-g2l-put-a-v-through-z-sound-at-the-correct-place-in-a-picture-word",
+      "strength": "helpful",
+      "reason": "先用图和声音检查缺的首字母，再用相同线索确定某些图词应在词尾补字母。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-distinguish-a-weather-opportunity-from-the-activity-done",
+      "unlocks": "english.pep-starting-line-g2l-use-beginning-and-ending-feeling-words-to-track-a-story-change",
+      "strength": "helpful",
+      "reason": "听故事时先区分不同情节中的状态，再比较留下来的开头和结尾两个感受词。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-use-a-match-between-routine-time-and-now-to-interpret-a-story-turn",
+      "unlocks": "english.pep-starting-line-g2l-use-beginning-and-ending-feeling-words-to-track-a-story-change",
+      "strength": "helpful",
+      "reason": "先能从相邻对白确认是什么线索引起行动，再把事情和感受对应到开头、结尾两个场景。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-link-a-peer-and-play-activity-to-the-story-weekday",
+      "unlocks": "english.pep-starting-line-g2l-resolve-a-story-ending-group-reference-across-several-scenes",
+      "strength": "helpful",
+      "reason": "先整理每天遇见的不同同伴，再识别故事结尾把这些人一起称作哪个群组。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-attribute-a-routine-answer-to-the-character-who-actually-speaks",
+      "unlocks": "english.pep-starting-line-g2l-resolve-a-story-ending-group-reference-across-several-scenes",
+      "strength": "helpful",
+      "reason": "从按场景跟踪实际出现的人，过渡到在结尾汇集前面几个场景的来访者。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-use-beginning-and-ending-feeling-words-to-track-a-story-change",
+      "unlocks": "english.pep-starting-line-g2l-resolve-a-story-ending-group-reference-across-several-scenes",
+      "strength": "helpful",
+      "reason": "对照首尾知道结尾已经聚会，再回头核对末格所说的来客逐一出现在哪里。"
+    },
+    {
+      "prerequisite": "chinese.compare-as-you-read-a-question-and-its-answer",
+      "unlocks": "english.pep-starting-line-g2l-check-the-current-day-before-reusing-an-activity-suggestion",
+      "strength": "helpful",
+      "reason": "把最近一轮答语接给最近的提问，已换了时间语境就选该轮新的活动建议。"
+    },
+    {
+      "prerequisite": "chinese.read-a-timetable-by-day-and-lesson",
+      "unlocks": "english.pep-starting-line-g2l-match-a-heard-weekday-to-its-printed-short-label",
+      "strength": "helpful",
+      "reason": "沿用看课表时定位星期栏的经验，把英语听到的整词落实到日历的短标签。"
+    },
+    {
+      "prerequisite": "math.repeating-pattern-smallest-whole-block",
+      "unlocks": "english.pep-starting-line-g2l-place-a-heard-weekday-between-its-neighbors-in-a-repeating-row",
+      "strength": "helpful",
+      "reason": "从可反复排列的数学小组转为重复的一周，靠相邻位置验证候选星期。"
+    },
+    {
+      "prerequisite": "chinese.pinyin-capitals-and-alphabet-order",
+      "unlocks": "english.pep-starting-line-g2l-put-a-v-through-z-sound-at-the-correct-place-in-a-picture-word",
+      "strength": "helpful",
+      "reason": "先利用拼音学习中会辨大小写的字形经验，再根据英语普通词条的空格补写小写。"
+    },
+    {
+      "prerequisite": "chinese.put-a-feeling-into-a-short-sentence-with-an-event",
+      "unlocks": "english.pep-starting-line-g2l-use-beginning-and-ending-feeling-words-to-track-a-story-change",
+      "strength": "helpful",
+      "reason": "用语文的事件与心情配对办法分别核对英语故事首尾发生的事及角色感受。"
+    },
+    {
+      "prerequisite": "chinese.keep-pronoun-reference-with-the-speaker",
+      "unlocks": "english.pep-starting-line-g2l-resolve-a-story-ending-group-reference-across-several-scenes",
+      "strength": "helpful",
+      "reason": "将根据上下文追查汉语所指的办法迁移到跨场景的英语复数群体称呼。"
     }
   ],
   "questions": []

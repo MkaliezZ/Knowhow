@@ -11754,6 +11754,21 @@
             "biology.protected-species-observation-and-reporting.q1",
             "biology.protected-species-observation-and-reporting.q3"
           ]
+        },
+        {
+          "name": "福建省林业局保护名录查询说明",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 8,
+          "band": "初中",
+          "unit": "机构配套案例",
+          "chapter": "国家一级、二级、地方重点保护名录的查询入口 · 按名录的对象和发布范围核对查询入口",
+          "location": "机构官方原文章节。福建省林业局2023年问答分别列出国家和福建省的野生动物名录，以及国家野生植物名录，并指明森林保护栏目。题给材料用于练习选择查询途径和保留出处。",
+          "reader": "https://lyj.fujian.gov.cn/gzcy/tzxx/cjwt_12380/202310/t20231016_6273847.htm",
+          "reference": "https://lyj.fujian.gov.cn/gzcy/tzxx/cjwt_12380/202310/t20231016_6273847.htm#detailCont",
+          "diagnostic_questions": [
+            "biology.protected-species-observation-and-reporting.r158-fujian-forestry-basic",
+            "biology.protected-species-observation-and-reporting.r158-fujian-forestry-transfer"
+          ]
         }
       ]
     },
@@ -25897,6 +25912,21 @@
             "biology.biotech-plant-derived-products-tissue-versus-compound-identity.q1",
             "biology.biotech-plant-derived-products-tissue-versus-compound-identity.carrot-edible-sample-transfer"
           ]
+        },
+        {
+          "name": "美国农业部公开食物成分资料",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "FoodData Central Foundation Foods Documentation · nutrient values and portion weights · 从每百克标示比较整份可食材料的成分量",
+          "location": "原件无印刷页码，PDF 文件第17页 · Weights。美国农业部同名打印版的 Weights 节以可食部分作为份量和每百克成分值的基准，给出从标准质量换算到每份的方法。题给质量与成分值为模拟数据。",
+          "reader": "https://fdc.nal.usda.gov/Foundation_Foods_Documentation/",
+          "reference": "https://fdc.nal.usda.gov/docs/Foundation_Foods_Documentation_Apr2024.pdf#page=17",
+          "diagnostic_questions": [
+            "biology.biotech-plant-derived-products-tissue-versus-compound-identity.r158-foundation-basic",
+            "biology.biotech-plant-derived-products-tissue-versus-compound-identity.r158-foundation-transfer"
+          ]
         }
       ]
     },
@@ -27579,6 +27609,21 @@
             "biology.biotech-health-data-purpose-limits-and-identification-risk.r131-page-basic",
             "biology.biotech-health-data-purpose-limits-and-identification-risk.page-reading-transfer"
           ]
+        },
+        {
+          "name": "美国国家人类基因组研究所（高中选修专题资料）",
+          "volume": "基因组学中的隐私",
+          "grade": 12,
+          "band": "高中",
+          "unit": "生物信息学与人类基因组",
+          "chapter": "个体识别、数据使用和保护研究参与者 · 按展示目的选字段并检查身份推断风险",
+          "location": "机构官方原文章节。NHGRI 的 Privacy in Research 讨论数据共享的价值，以及对可能关联到个人的信息应实行访问控制。两题为虚构课堂选择，只判断教学目的需要展示哪些字段。",
+          "reader": "https://www.genome.gov/about-genomics/policy-issues/Privacy",
+          "reference": "https://www.genome.gov/about-genomics/policy-issues/Privacy#c-14770e67-2605-46e4-a8db-4221290137d8",
+          "diagnostic_questions": [
+            "biology.biotech-health-data-purpose-limits-and-identification-risk.r158-nhgri-privacy-basic",
+            "biology.biotech-health-data-purpose-limits-and-identification-risk.r158-nhgri-privacy-transfer"
+          ]
         }
       ]
     },
@@ -29124,6 +29169,21 @@
           "diagnostic_questions": [
             "biology.elective-reconcile-campus-species-observations-and-names.r128-original-basic",
             "biology.elective-reconcile-campus-species-observations-and-names.page-reading-transfer"
+          ]
+        },
+        {
+          "name": "全球生物多样性信息网络（高中选修专题资料）",
+          "volume": "物种出现记录说明",
+          "grade": 12,
+          "band": "高中",
+          "unit": "校园动植物分类",
+          "chapter": "证据、分类对象、地点与日期 · 按日期和地点保留观察，按分类名汇总物种",
+          "location": "机构官方原文章节。GBIF 的 Occurrence Data 导言说明记录包含物种出现的证据，并关联地点和通常指定的日期。同一物种可以对应多条观察记录。",
+          "reader": "https://ipt.gbif.org/manual/en/ipt/latest/occurrence-data",
+          "reference": "https://ipt.gbif.org/manual/en/ipt/latest/occurrence-data#introduction",
+          "diagnostic_questions": [
+            "biology.elective-reconcile-campus-species-observations-and-names.r158-gbif-occurrence-basic",
+            "biology.elective-reconcile-campus-species-observations-and-names.r158-gbif-occurrence-transfer"
           ]
         }
       ]
@@ -40525,6 +40585,54 @@
       "unlocks": "biology.spot-an-endpoint-switch-in-an-environmental-yield-argument",
       "strength": "helpful",
       "reason": "先说明论据在检验什么，再查它是否解释同一题目并考虑替代解释。"
+    },
+    {
+      "prerequisite": "biology.taxonomic-rank-nested-and-species",
+      "unlocks": "biology.protected-species-observation-and-reporting",
+      "strength": "helpful",
+      "reason": "先核对查询对象的种名和分类范围，再定位名录中的相应条目。"
+    },
+    {
+      "prerequisite": "chinese.verify-attribution-and-correction-in-a-public-statement",
+      "unlocks": "biology.protected-species-observation-and-reporting",
+      "strength": "helpful",
+      "reason": "把公开表达的出处检查用于区分名录原始发布、转发内容及其版本。"
+    },
+    {
+      "prerequisite": "biology.food-label-nutrient-per-portion",
+      "unlocks": "biology.biotech-plant-derived-products-tissue-versus-compound-identity",
+      "strength": "helpful",
+      "reason": "把每百克标签的换算迁移到先扣除不可食部分的样品。"
+    },
+    {
+      "prerequisite": "math.compare-unit-rate-choice-by-division",
+      "unlocks": "biology.biotech-plant-derived-products-tissue-versus-compound-identity",
+      "strength": "helpful",
+      "reason": "先把比较量单位统一，再区分单位质量含量与不同可食份量的总量。"
+    },
+    {
+      "prerequisite": "biology.species-richness-count-and-sampling-effort",
+      "unlocks": "biology.elective-reconcile-campus-species-observations-and-names",
+      "strength": "helpful",
+      "reason": "把已确认物种数与重复观察记录数分开，保留调查范围与识别条件。"
+    },
+    {
+      "prerequisite": "geography.coordinate-reference-with-axis-units-assignment-and-transform",
+      "unlocks": "biology.elective-reconcile-campus-species-observations-and-names",
+      "strength": "helpful",
+      "reason": "把位置参照和单位的核对迁移到校园点位图，保留不同记录的原有精度。"
+    },
+    {
+      "prerequisite": "biology.keep-unclassifiable-observation-reports-in-the-audit-denominator",
+      "unlocks": "biology.biotech-health-data-purpose-limits-and-identification-risk",
+      "strength": "helpful",
+      "reason": "汇总课堂记录时保留能核对分母的组规模，再选择适合公开的统计量。"
+    },
+    {
+      "prerequisite": "chinese.verify-a-student-interview-before-releasing-a-news-quote",
+      "unlocks": "biology.biotech-health-data-purpose-limits-and-identification-risk",
+      "strength": "helpful",
+      "reason": "复用公开发布前核对用途和信息范围的步骤，区分个人反馈与面向全校的汇总。"
     }
   ],
   "questions": [
@@ -85897,6 +86005,134 @@
       "hint": "检验某一步时，可先找其它已知因素更相近且直接测了该步的记录。",
       "feedback": "成对资料让用水等条件更可比，同时提供受光和单位面积产量，能更有针对性地评价光照解释。",
       "transfer": true
+    },
+    {
+      "id": "biology.protected-species-observation-and-reporting.r158-fujian-forestry-basic",
+      "topic": "biology.protected-species-observation-and-reporting",
+      "type": "choice",
+      "prompt": "学校在整理福建省地方重点保护野生动物的课堂资料。手边有一张鸟的照片，还未查名录。按福建省林业局这份查询说明，应从哪个名录入口核对地方资料？",
+      "options": [
+        "国家重点保护野生植物名录",
+        "福建省重点保护野生动物名录",
+        "国家重点保护野生动物名录即可代替省级名录"
+      ],
+      "correct": 1,
+      "hint": "先看资料对象是动物还是植物，再看需要核对国家还是福建省的记录。",
+      "feedback": "题目要查福建省地方重点保护的动物，说明中对应的查询对象是福建省重点保护野生动物名录。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.protected-species-observation-and-reporting.r158-fujian-forestry-transfer",
+      "topic": "biology.protected-species-observation-and-reporting",
+      "type": "choice",
+      "prompt": "两组同学记录了同一种模拟鸟。甲组保留了观察照片和日期，再找到一份有发布机关、发布日期和适用范围的正式名录。乙组找到一张没有出处的转发截图。交课堂查询报告时哪种写法能让他人复查？",
+      "options": [
+        "引用乙组图片，省去发布信息和照片，用截图代替查询过程",
+        "只写这类鸟很少见，就把它记入任一份保护名录",
+        "用甲组的正式发布资料，记录版本、适用范围与查询日期，并保留原始观察"
+      ],
+      "correct": 2,
+      "hint": "复查时需要找得到原始观察，也需要找得到查过的是哪个范围、哪一版名录。",
+      "feedback": "带版本和查询日期的原始发布记录可供核对。观察照片保存了观察依据，保护范围另按所用正式名录核实。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-plant-derived-products-tissue-versus-compound-identity.r158-foundation-basic",
+      "topic": "biology.biotech-plant-derived-products-tissue-versus-compound-identity",
+      "type": "choice",
+      "prompt": "一份模拟果样连核重220克，去掉20克果核后可食部分每100克含某成分3.5克。按 USDA 文档给出的每份换算方法，这份可食果样含该成分多少克？",
+      "options": [
+        "7.0克",
+        "7.7克",
+        "3.5克"
+      ],
+      "correct": 0,
+      "hint": "先扣去果核，用可食重量除以100，再乘每100克的标示值。",
+      "feedback": "可食部分是200克，即两份100克，整份含该成分7.0克。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-plant-derived-products-tissue-versus-compound-identity.r158-foundation-transfer",
+      "topic": "biology.biotech-plant-derived-products-tissue-versus-compound-identity",
+      "type": "choice",
+      "prompt": "模拟记录：甲购入300克，其中15%不可食，可食部分每100克含目标成分4克。乙购入250克，其中20%不可食，可食部分每100克含目标成分5克。哪句结论符合标准换算？",
+      "options": [
+        "乙每100克较高，因此整份一定比甲多",
+        "乙每100克较高，甲的整份可食部分为10.2克成分，乙为10.0克",
+        "应直接比较购入质量乘标示值，因为不可食部分也计入指标"
+      ],
+      "correct": 1,
+      "hint": "分别计算可食重量和每份成分量，再比较两栏。",
+      "feedback": "甲可食255克，含10.2克；乙可食200克，含10.0克。每100克的数值和整份总量可以给出不同的排序。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.elective-reconcile-campus-species-observations-and-names.r158-gbif-occurrence-basic",
+      "topic": "biology.elective-reconcile-campus-species-observations-and-names",
+      "type": "choice",
+      "prompt": "校园小组把五月三日和五月十八日在同一角落拍到的两次独立观察都鉴定为同一种植物，原始日期和照片可以核对。还有一张只确定到属的照片。哪种整理同时符合观察记录与物种名录的用途？",
+      "options": [
+        "把两次观察合并成一条，只保留其中的日期，并将未判定照片另当成一个种",
+        "把三个拍摄记录都登记为三个已确认物种",
+        "保留两次已定种观察，在名录只统计一个已确认种，未定种照片单列等待判定"
+      ],
+      "correct": 2,
+      "hint": "观察表按可以复查的证据登记，物种名录按确认的分类名统计。",
+      "feedback": "地点和日期支持两次独立发生记录。它们同属一个已确认种，尚未判定的照片还不能增加已确认种数。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.elective-reconcile-campus-species-observations-and-names.r158-gbif-occurrence-transfer",
+      "topic": "biology.elective-reconcile-campus-species-observations-and-names",
+      "type": "choice",
+      "prompt": "两组找到同一模拟物种的旧记录：甲只有“西校区”与日期，乙有日期和能定位到十米范围的坐标。学生要画精确点位图，同时保留所有可核对的记录。怎样处理？",
+      "options": [
+        "两条都保留原始地点精度，精确点位图只采用达到要求的乙记录，让甲留作校区尺度记录",
+        "把甲放在西校区中心，给它和乙相同的点位精度",
+        "只存乙的记录并据此认定甲当天没有观察到该物种"
+      ],
+      "correct": 0,
+      "hint": "把记录能说明出现的区域，与画图需要的位置精度分开看。",
+      "feedback": "校区级记录仍能说明物种在该区域出现，其位置精度不足以定到具体点。乙满足精确点位图的要求。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-health-data-purpose-limits-and-identification-risk.r158-nhgri-privacy-basic",
+      "topic": "biology.biotech-health-data-purpose-limits-and-identification-risk",
+      "type": "choice",
+      "prompt": "课堂公开展示只需要比较两组模拟性状记录的比例。原明细表含记录编号、个体标记和分组。哪一种展示能完成比较，同时公开较少的个人资料？",
+      "options": [
+        "公开每人的标签和完整明细，让读者自行计算比例",
+        "公开符合展示规模要求的各组人数与比例，原明细由负责教学的人保管",
+        "隐藏组名和人数，但留每条明细的记录编号"
+      ],
+      "correct": 1,
+      "hint": "先确定比较比例需要哪些字段，再决定每条记录的资料是否要公开。",
+      "feedback": "各组人数和比例已能支持课堂比较。明细中的个体标记与这一公开展示的目的无关。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-health-data-purpose-limits-and-identification-risk.r158-nhgri-privacy-transfer",
+      "topic": "biology.biotech-health-data-purpose-limits-and-identification-risk",
+      "type": "choice",
+      "prompt": "教师需分别给学生反馈模拟调查记录，校刊只需要刊出总体发现。明细已经去掉姓名，但小组编号和仅一人有记录的观察日期放在一起仍可能指向个人。两种用途怎样分别满足？",
+      "options": [
+        "两种用途都公开无姓名的明细，因此每个组合字段都可以保留",
+        "两种用途都只保留总体比例，教师凭总体比例判断个人的作答细节",
+        "个人反馈按需要在受限渠道交给本人，校刊只刊足以说明总体发现的汇总量并检查稀少组合"
+      ],
+      "correct": 2,
+      "hint": "受限反馈和公开展示所需的数据粒度不同。删掉姓名后，也应检查组合字段。",
+      "feedback": "私下反馈可以保留本人所需信息，公开报告只给总体结果，并减少有可能暴露个体的记录组合。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

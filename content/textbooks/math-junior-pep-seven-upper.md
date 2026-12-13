@@ -1,8 +1,10 @@
 # 人教版七年级上册数学逐页选练
 
-在数学的初中、七年级筛选器中选择「人教版（2022课标）」和「七年级上册」。本册 94 个在库知识点共有 102 组基础题与迁移题，分布在 86 个印刷页。每条记录都附国家平台单页书影。本版印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc)
+在数学的初中、七年级筛选器中选择「人教版（2022课标）」和「七年级上册」。本册 102 个在库知识点共有 110 组基础题与迁移题，分布在 94 个印刷页。每条记录都附国家平台单页书影。本版印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 104–106 页分别用电子表格检查代数式、用中心日期解释月历九格的和、用十进制展开证明数位和判据。第 168 页将圆柱侧面按指定绕行圈数展开，找出最短路线对应的终点。
+
+第 33 页从两个坐标求数轴上的距离，第 83 页按共用边数小棒，第 123–124 页分别从共同标准的偏差与阶段月均量的变化建立方程。
 
 ## 教材目录核对
 
@@ -11,10 +13,10 @@
 | 章 | 已有本册题组的编号小节 |
 | --- | --- |
 | 有理数 | 1.1 正数和负数（7 组）、1.2 有理数及其大小比较（5 组） |
-| 有理数的运算 | 2.1 有理数的加法与减法（3 组）、2.2 有理数的乘法与除法（2 组）、2.3 有理数的乘方（5 组） |
-| 代数式 | 3.1 列代数式表示数量关系（3 组）、3.2 代数式的值（3 组） |
+| 有理数的运算 | 2.1 有理数的加法与减法（4 组）、2.2 有理数的乘法与除法（3 组）、2.3 有理数的乘方（5 组） |
+| 代数式 | 3.1 列代数式表示数量关系（5 组）、3.2 代数式的值（4 组） |
 | 整式的加减 | 4.1 整式（4 组）、4.2 整式的加法与减法（6 组） |
-| 一元一次方程 | 5.1 方程（5 组）、5.2 解一元一次方程（3 组）、5.3 实际问题与一元一次方程（9 组） |
+| 一元一次方程 | 5.1 方程（5 组）、5.2 解一元一次方程（5 组）、5.3 实际问题与一元一次方程（9 组） |
 | 几何图形初步 | 6.1 几何图形（8 组）、6.2 直线、射线、线段（8 组）、6.3 角（10 组） |
 
 两项综合实践均可选练。进位制题定位在第 64–65 页，运动场设计题定位在第 189–190 页。目录另列的 11 个阅读、探究、数学史和信息技术栏目均已有专门活动。允许偏差、电子表格与循环小数的活动见相应章节，其余 8 个栏目共 11 组，列在下表。
@@ -59,8 +61,10 @@
 | [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/33.jpg) | 用反向量的抵消求有理数之和 | 把相反方向的移动记为带号数，先抵消再合并。 |
 | [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/33.jpg) | 由最终位置和多次带号变化反求起点 | 在数轴上表示带号位移，再由终点按相反次序反推起点。 |
 | [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/38.jpg) | 把减去有理数改写成加上减数的相反数 | 把减法转成加法，确认改变符号的是减数。 |
+| [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/40.jpg) | 用带号坐标差的绝对值算数轴上两点的距离 | 从有向坐标差求两点间的距离，反向计算时仍应得到同一结果。 |
 | [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/47.jpg) | 按负因数的个数与绝对值确定乘积 | 分开处理乘积的符号和绝对值。 |
 | [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/51.jpg) | 按逆乘法判断有理数商的符号和零限制 | 借倒数把除法改写为乘法，先检查除数。 |
+| [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/56.jpg) | 按原数符号判断乘一个正因数后数值的增减 | 区分在数轴上越走越远和数值变大，检查正因数小于或大于一的情形。 |
 | [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/58.jpg) | 把正整数指数读成相同因数的个数 | 标明相同因数、因数个数和指数。 |
 | [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/59.jpg) | 区分负底数乘方和乘方外的负号 | 对比负数本身作底数与负号在乘方外的写法。 |
 | [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/60.jpg) | 对包含乘方和负号的混合算式辨认完整运算顺序 | 在混合算式上标出括号、乘方及其余运算的先后。 |
@@ -80,10 +84,14 @@
 | --- | --- | --- |
 | [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/77.jpg) | 从两个因子和单位解释同一个乘积式 | 原页同用一个带小数系数的字母乘积表示折后单价及长方形面积，要求从因子的含义解读所得量。 |
 | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/78.jpg) | 按语言中的运算顺序写出带括号的代数式 | 按语言中比较、加减和乘积的次序写式，必要时加括号。 |
+| [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/79.jpg) | 同一路程提速时用前后两个时间相减求节省量 | 保持路线长度不变，为原来和提速后的用时分别写式，再算时间差。 |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/80.jpg) | 分别匹配两块地的面积和单产再合计产量 | 让每个面积只乘它对应的单位面积产量，在两块地合并时保留正确分母。 |
 | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/81.jpg) | 用积不变判断反比例关系 | 用固定造雪总量下的日造雪量与天数检验乘积。 |
 | [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/86.jpg) | 按起点和每次等量变化写出过程中的数量 | 把起始数值及变化次数代入表示数量的式子。 |
 | [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/87.jpg) | 给代数式代入负数或分数时保留运算结构 | 把带符号的数作为一个整体代入，再按原运算次序计算。 |
 | [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/88.jpg) | 把两段等半径半圆弯道合成一整圆周长 | 从跑道示意图分出直道，把两段相同半径的半圆合并计算。 |
+| [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/89.jpg) | 用内外半径和同一管长求空心圆管的材料体积 | 把实心外柱扣去整段同轴的空腔，再把题给尺寸代入。 |
+| [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/90.jpg) | 用第一个三角形和公共边数成列拼图的所需小棒 | 把第一幅的用棒数与每增加一个三角形的增量分开，再由小棒数反推可拼数量。 |
 
 ## 第四章 整式的加减
 
@@ -114,6 +122,8 @@
 | [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/122.jpg) | 从化简后的未知数个数和最高次数识别一元一次方程 | 在化简后辨认未知数个数、最高次数和系数。 |
 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/124.jpg) | 同解变形求一元一次方程 | 对照等式变形后代回原式检验的步骤。 |
 | [第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/129.jpg) | 同减两侧的未知项并检查消去后的关系 | 在等式两边减去相同的未知项，再合并同类项。 |
+| [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/130.jpg) | 已知高低两项各离共同标准多远和比值，反推该标准 | 把高出和低于共同标准写成带相反号的两段，再用给定比值列式。 |
+| [第 124 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/131.jpg) | 用时段长度和月均量的变化反推基准期月均量 | 分别把两个时段的月均量乘各自月数，再用合计量列式反推基准。 |
 | [第 128 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/135.jpg) | 用非零公倍数乘方程两边的所有项 | 把非零公倍数乘到等式两边的每一项。 |
 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/138.jpg) | 用共同计时起点列出相遇或追及的等量关系 | 核对先出发的时间差及两人行程结束的共同事件。 |
 | [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/139.jpg) | 用十的幂对齐循环尾部，再作差将循环小数写成分数 | 按循环节长度放大，让两个小数的循环尾部对齐后相减。 |

@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 24,884 个知识点和发展目标，以及 134,324 道诊断题。36,226 条关系包含 30,271 条学科内关系和 5,955 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,848 个在库知识点均已有同页基础题和迁移题。其余八门普通学科另有 922 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,179 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 24,898 个知识点和发展目标，以及 134,368 道诊断题。36,273 条关系包含 30,300 条学科内关系和 5,973 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 8,862 个在库知识点均已有同页基础题和迁移题。其余八门普通学科另有 920 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,179 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、生物、科学增加 22 个选练入口。英语补二下 My Week，数学补七上有理数、代数式和方程。科学补五上 4 项原页题组，生物补 1 项机构 PDF 与 3 项官方网页原节题组。新增 14 个知识点、44 道诊断题和 47 条图谱关系，其中 18 条跨学科。补齐已登记的 5 处册次题组缺口。 [二年级下册英语 My Week](content/textbooks/english-primary-pep-starting-line-grade2-lower.md) · [人教数学七年级上册](content/textbooks/math-junior-pep-seven-upper.md) · [生物课程与原始资料](content/standards/biology.md) · [人教鄂教版科学五年级上册](content/textbooks/science-pep-hubei-grade5-upper-2024.md)
 
 英语、数学、生物、科学增加 43 个选练入口。英语增补二下 My Day 听辨，数学补六上原页，生物补《生物与环境》的图文题。科学补齐一年级上下册共 18 处原页题组。新增 25 个知识点、86 道诊断题和 77 条图谱关系，其中 29 条跨学科。补齐已登记的 18 处册次题组缺口。 [二年级下册英语 My Day](content/textbooks/english-primary-pep-starting-line-grade2-lower.md) · [人教数学六年级上册](content/textbooks/math-primary-pep-six-upper.md) · [人教版《生物与环境》](content/textbooks/biology-senior-pep-organisms-environment.md) · [人教鄂教版科学一年级上册](content/textbooks/science-pep-hubei-grade1-upper-2024.md) · [人教鄂教版科学一年级下册](content/textbooks/science-pep-hubei-grade1-lower-2024.md)
 

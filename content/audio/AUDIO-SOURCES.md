@@ -4203,3 +4203,7 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 ## 人教一年级起点英语二年级下册 My Day 和周日程听辨
 
 20 段 `english-starting-line-g2l-day-*.wav` 使用 Knowhow 原创脚本，通过 Windows SAPI 通用英语语音 Microsoft Zira Desktop 直接写出单声道、16,000 Hz、16 位 PCM WAV。每段对应一道听辨题。
+
+## 人教一年级起点英语二年级下册 My Week 星期与故事听辨
+
+12 段 `english-starting-line-g2l-week-*.wav` 使用 Knowhow 原创脚本，通过 Windows SAPI 通用英语语音 Microsoft Zira Desktop 直接写出单声道、16,000 Hz、16 位 PCM WAV。每段对应一道听辨题。

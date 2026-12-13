@@ -48965,6 +48965,12 @@
       "unlocks": "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints",
       "reason": "先区分潮时记录与指定地点的水流方向、时段和强弱，再判断潮流机的水流输入在哪些时段有实际观测支持。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.refraction-light-bending",
+      "unlocks": "physics.refraction-air-water",
+      "strength": "helpful",
+      "reason": "先从水面处的光路折线识别折射，再用入射角、折射角和法线定量描述方向。"
     }
   ],
   "questions": [
