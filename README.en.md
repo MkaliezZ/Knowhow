@@ -6,11 +6,11 @@ Knowhow is a curriculum knowledge base for Jenny, covering preschool through upp
 
 ## Current coverage
 
-The catalog has 25,025 knowledge points and developmental goals, 134,766 diagnostic questions, and 36,702 links across 23 domains. Of those links, 6,167 connect different subjects. The nine priority subjects have 121 registered topic and volume placements still awaiting paired questions.
+The catalog has 25,028 knowledge points and developmental goals, 134,772 diagnostic questions, and 36,708 links across 23 domains. Of those links, 6,170 connect different subjects. The nine priority subjects have 121 registered topic and volume placements still awaiting paired questions.
 
-The latest update adds 7 textbook and original-source practice entries in English, geography, history, and biology. It includes 12 new diagnostic questions, and 10 graph links, including 5 across subjects. It adds paired questions to 3 registered placements with a verified page reference.
+The latest update adds 3 textbook and original-source practice entries in Chinese language. It includes 3 new knowledge points, 6 new diagnostic questions, and 6 graph links, including 3 across subjects.
 
-All 8,989 cataloged points in the nine priority subjects have a link within their subject, and 4,325 also have a direct cross-subject link. The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
+All 8,992 cataloged points in the nine priority subjects have a link within their subject, and 4,328 also have a direct cross-subject link. The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
 
 ## Run locally
 

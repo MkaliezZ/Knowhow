@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 8,989 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 121 个缺口。其余八门普通学科有 917 个在库点待配，其中艺术有 330 个，科学有 128 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 8,992 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 121 个缺口。其余八门普通学科有 917 个在库点待配，其中艺术有 330 个，科学有 128 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+语文增加 3 个选练入口。六上第七单元从原页练文言指代、为开放结尾补证据和结合科幻对话判断称谓含义。新增 3 个知识点、6 道诊断题和 6 条图谱关系，其中 3 条跨学科。 [统编六上第七单元](../../content/textbooks/chinese-primary-pep-grade6-upper.md)
 
 英语、地理、历史、生物增加 7 个选练入口。英语从机构原件核对统计字段和场地租借条款。地理从粮农组织公报区分观测与预报，并从英国校外活动指南核对应急与通信分工。历史从史学写作指南练习把证据放在可支持的论断后。生物从课标模块原页区分基因表达、细胞自我更新和分化证据。新增 12 道诊断题和 10 条图谱关系，其中 5 条跨学科。补齐已登记的 3 处册次题组缺口。 [英文运动统计](../../content/textbooks/english-junior-pep-grade7-lower.md#运动数据英语拓展) · [英文场地租借](../../content/textbooks/english-senior-pep-required.md#场地租借英语拓展) · [沙漠蝗监测公报](../../content/textbooks/geography-senior-surveys-and-environment.md#用沙漠蝗公报区分观测与预报) · [校外活动分工](../../content/textbooks/geography-senior-surveys-and-environment.md#从校外活动指南读取应急与通信分工) · [史学写作原页](../../content/textbooks/history-historical-methods-in-original-texts.md#把一手证据注在相符的论断后) · [生物表达与分化](../../content/standards/biology.md#学业发展基础的表达记录与细胞分化选练)
 

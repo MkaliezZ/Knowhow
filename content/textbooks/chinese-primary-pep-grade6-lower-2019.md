@@ -4,7 +4,7 @@
 
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=06422d77-21f1-45c3-b409-fa2947eee424&catalogType=tchMaterial&subCatalog=dzjc) · [平台版本信息](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/06422d77-21f1-45c3-b409-fa2947eee424.json) · [封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/1.jpg) · [目录一](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/4.jpg) · [目录二](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/06422d77-21f1-45c3-b409-fa2947eee424.t/zh-CN/1772437268359/transcode/image/5.jpg)
 
-人民教育出版社的修订解读已经说明《曹冲称象》调整为文言并移到六年级。修订本中该篇的具体册次和原页待查，本册修订后的完整目录与附表也待核对。[人教社修订解读](https://www.pep.com.cn/bks/xxyw/jzjd/202505/W020250531414714349226.pdf#page=2)
+人教社修订解读说明《曹冲称象》改为文言文。六三学制修订版六年级上册第七单元第20课「文言文二则」收录该篇，位于印刷第 99 页（国家平台第 104 图）。六下修订本的完整目录与附表待核。 [六上第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/104.jpg) · [人教社修订解读](https://www.pep.com.cn/bks/xxyw/jzjd/202505/W020250531414714349226.pdf#page=2)
 
 全册 100 个栏目入口，覆盖 17 篇编号课文、10 篇古诗词诵读、毕业综合性学习，以及两张附表的查表练习。关联第三学段 42 项课标要求、38 个知识点和 200 道独立编写的栏目题。另写 22 道可按新增知识点选练的题。两张附表另设 282 个字词专项入口，每项配一道基础题和一道迁移题。
 
