@@ -1,10 +1,27 @@
 # 人教版九年级全一册物理逐页选练
 
-本册登记的 105 个知识点均有本册原页题组。107 组独立练习分布在 88 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择物理、初中、9 年级、人教版（2022课标）和九年级全一册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 115 个知识点均有本册原页题组，共有 117 组独立练习。每个入口都有一题基础题和一题迁移题。学习页依次选择物理、初中、9 年级、人教版（2022课标）和九年级全一册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 106 页先检查开关切换时原支路端电压是否变化，再用干路电流找到新增支路的电流。
 
 第 75–76 页按接点和表笔极性比较电压，第 90 页用分段电压定位串联断路，第 108 页从实验记录反查控制电压。
+
+## 第十五章 电流和电路 · 电路图与测量记录补充练习
+
+同册增加 10 组纸面判读题，覆盖连接图、电流表测量和成组电流记录。表中采用印刷页，国家平台图序大 7。
+
+| 印刷页 | 知识点 | 练习依据 |
+| --- | --- | --- |
+| [第 45 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/52.jpg) | 用单只指示灯的亮与不亮判断电流方向证据 | 第45页图15.2-4并列发光二极管正向发光和反向不发光的两个状态，正文明确它的单向导电性。 |
+| [第 47 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/54.jpg) | 把实物图转为电路符号时保留端点连接 | 第47页图15.2-6将常见元件和符号配对，图15.2-7把同一开关、电池和灯泡的实物图转成电路图。 |
+| [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/56.jpg) | 从剖面图中区分导电通路和外壳轮廓 | 第49页图15.2-11标出手电筒的按键、灯、电池和塑料壳，练习要求沿剖面寻找按下开关后的通路。 |
+| [第 50 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/57.jpg) | 改变图形布局后按端点判断串联和并联 | 第50页图15.3-1和图15.3-2分别把两灯的串联、并联与其符号图配对，并区分干路和支路。 |
+| [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/59.jpg) | 区分同时亮灭的现象和串并联结构证据 | 第52页练习第1题追问路灯同时亮灭是否足以判断串并联，图15.3-7给出总开关控制两条并联支路的图。 |
+| [第 53 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/60.jpg) | 用四种状态检验两个条件是否同时必需 | 第53页练习第6题同时描述天黑、声响两个触发条件，指出白天即使有声音也不会亮灯，把两个检测环节分别表示为开关。 |
+| [第 55 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/62.jpg) | 统一安、毫安和微安后再比较电流区间 | 第55页电流单位栏给出毫安与微安的十进换算，表15.4-1用区间列出若干设备的常见电流。 |
+| [第 59 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/66.jpg) | 沿所在路径标注电流表读到的是干路还是哪条支路 | 第59页图15.4-12并列多张表在并联回路不同位置的图，要求判断有效读数属于电路的哪一部分。 |
+| [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/68.jpg) | 按器件配置逐行核对串联各处电流是否相等 | 第61页表格按小灯泡规格分行，列A、B、C三点电流。正文要求换另一组不同规格灯泡后重复记录。 |
+| [第 63 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/70.jpg) | 用同组支路与干路读数的差值核对允许误差 | 第63页表格并列两组不同规格时的三处电流，第一组给出0.14、0.20和0.34 A。练习要求用两组数据检验所推的关系是否一致。 |
 
 ## 热量 比热容
 

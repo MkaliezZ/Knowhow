@@ -79,7 +79,7 @@
 
 ## 必修3 艺术与科学
 
-本册 16 课关联 16 个知识点、32 道诊断题。[国家平台阅读原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dc9a724c-cf01-4d01-a8d8-144546516844&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://media.keben.app/1e678200270f9134b6f5fe6047b96d1be49024a7ad2c26cedb0a1e80b5db3cd1.pdf#page=6)
+本册 16 课关联 16 个知识点。原有 32 道诊断题可按原课进入，另为 16 处正文原页各配一组基础和迁移题。[国家平台阅读原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dc9a724c-cf01-4d01-a8d8-144546516844&catalogType=tchMaterial&subCatalog=dzjc) · [原书目录](https://media.keben.app/1e678200270f9134b6f5fe6047b96d1be49024a7ad2c26cedb0a1e80b5db3cd1.pdf#page=6)
 
 | 单元 | 课次 | 印刷起页 | 可诊断的学习任务 |
 | --- | --- | ---: | --- |
@@ -99,6 +99,29 @@
 | 艺术与科学的融合发展 | 新的艺术表演方式 | [85](https://media.keben.app/1e678200270f9134b6f5fe6047b96d1be49024a7ad2c26cedb0a1e80b5db3cd1.pdf#page=92) | 用可复演的提示对齐舞蹈动作和投影变化 |
 | 艺术与科学的融合发展 | 虚拟技术与艺术 | [91](https://media.keben.app/1e678200270f9134b6f5fe6047b96d1be49024a7ad2c26cedb0a1e80b5db3cd1.pdf#page=98) | 在可自由转头的虚拟场景里引导观众找到关键事件 |
 | 艺术与科学的融合发展 | 人工智能与艺术 | [97](https://media.keben.app/1e678200270f9134b6f5fe6047b96d1be49024a7ad2c26cedb0a1e80b5db3cd1.pdf#page=104) | 按表达目的品评人工智能生成的艺术变体 |
+
+## 艺术与科学的原页证据选练
+
+四个单元的十六课均可从原页另选一组基础和迁移题。选择艺术、高中和本册，按活动名进入。题目给出原创作品描述、音轨或观展记录。
+
+| 原课 | 印刷页／平台图号 | 选练活动 | 原页依据 |
+| --- | --- | --- | --- |
+| 艺术中的科学密码 | [5／12](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/12.jpg) | 用两组建筑退深线复核街景的消失点 | 本页将单点、两点及三点透视的线图并排，并以卡耶博特的街景讨论画中远近。题用另给的街景线条记录。 |
+| 艺术中的科学幻想 | [8／15](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/15.jpg) | 用镜头选择区分真实参考与科幻想象 | 本页从早期登月科幻的拟人画面和另一部作品中接近实拍的月面引入科学幻想。练习对照原创镜头表中的参考和想象。 |
+| 艺术中的科技之光 | [14／21](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/21.jpg) | 按混响尾音和可辨字记录比较舞台方案 | 本页比较音乐厅在中频的混响时长并解释声源停止后的衰减。题给原创试听记录，独立判读延续感和对白辨识。 |
+| 艺术活动的心理科学 | [20／27](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/27.jpg) | 用同样缺口和不同朝向复核视觉补全 | 本页示意三组缺口线条使读者看到并未实际画出的外形，并配海报图讨论知觉完形。题用原创的徽章版本记录。 |
+| 橡皮泥几何 | [28／35](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/35.jpg) | 在连续变形记录区分凹槽和贯穿孔 | 本页用整块泥塑的可变形状和不同孔数说明变与不变。新题使用剖面文字记录辨析盲凹与贯穿。 |
+| 分形的魅力 | [34／41](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/41.jpg) | 在图案的两次缩放中核对局部与整体结构 | 本页用罗马花椰菜等照片介绍在不同尺度观察局部与整体。新题用另给的图案长度和分枝规则核对观察可及的层级。 |
+| 逻辑怪圈 | [41／48](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/48.jpg) | 沿标明空间关系的边检查一圈图形是否自洽 | 本课用不可能图形把局部可理解与整体矛盾相连。练习用原创板块和轨道标记做可回查的闭环检查。 |
+| 美丽化学 | [48／55](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/55.jpg) | 按结构连接与图例分别核对分子造型 | 本课的分子造型图引出结构信息在视觉表现中的作用。题只使用匿名节点与连接证据，比较展签能否区分化学结构与造型配色。 |
+| 艺术家与科学家 | [56／63](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/63.jpg) | 用手稿对图确认观察方法转入造型的方向 | 本页并排达·芬奇的生物学和工业设计手稿，以及徐光启书法，用作品类别帮助核对跨领域证据。题给独立的虚构展档。 |
+| 科学丰富艺术创意 | [62／69](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/69.jpg) | 用雕塑两个视角核查缩短效果和关节连接 | 本页用米开朗基罗的同一雕塑的两种视图成组展示人物动态和结构。题以给定视角的原创模型卡检验遮挡、缩短及连续连接。 |
+| 艺术活动促进科学创造 | [70／77](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/77.jpg) | 把同一对象的绘画差异变成可检验的问题 | 本页成组展示伽利略绘制的月面记录，并讨论观察和绘画的联系。题目移用这种对照方法，核对同一对象的可观察差别。 |
+| 艺术、科学与生命 | [76／83](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/83.jpg) | 把声音作品的观众印象和量化记录分别写清 | 本课讨论艺术与植物等自然对象。题只审读提供的虚构观众反馈和记录标签，避免从形容词或展签推断生长变化。 |
+| 新的艺术创作方式 | [83／90](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/90.jpg) | 逐轨标注编辑的是音符记录还是现场录音 | 本页区分 MIDI 乐谱或键盘输入与录成波形文件。练习用独立音轨资料分别核对开始拍、音符时值和录音选段。 |
+| 新的艺术表演方式 | [87／94](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/94.jpg) | 用排演事件日志判断肢体和画面为何错位 | 本页用双人表演的投影和多媒体舞蹈《红》示意动作与画面变化。题内给出演员动作和画面事件的原创排演记录。 |
+| 虚拟技术与艺术 | [91／98](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/98.jpg) | 用不同初始朝向的记录核对虚拟作品提示 | 本页将虚拟现实的空间、视域与交互联系起来，并以早期设备和头盔图引出体验者观看位置。题给独立的方向和事件记录。 |
+| 人工智能与艺术 | [97／104](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc9a724c-cf01-4d01-a8d8-144546516844.t/zh-CN/1787023139021/transcode/image/104.jpg) | 用可见构图和留痕审核生成变体的选择 | 本课把人工智能用于艺术创作和表现，并联系作品观赏。题给图像变体特征和人工编辑记录，按题设表达目标逐项审核。 |
 
 ## 《艺术与生活》的原页选练
 
