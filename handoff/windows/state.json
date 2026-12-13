@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_digital_english_and_geography_and_pair_biology_statistics",
+  "latest_verified_batch": "connect_biology_observation_to_four_other_subjects",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -98203,6 +98203,175 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "connect_biology_observation_to_four_other_subjects": {
+    "baseline_commit": "1976189f567ba66674110e93974948892d9f7605",
+    "previous": {
+      "topics": 25308,
+      "diagnostic_questions": 135686,
+      "links": 37402,
+      "cross_subject_links": 6445
+    },
+    "current": {
+      "topics": 25308,
+      "diagnostic_questions": 135686,
+      "links": 37419,
+      "cross_subject_links": 6462
+    },
+    "activities": 0,
+    "scope": "生物与地理、数学、科学和物理的先修关系。",
+    "priority_nine": {
+      "topics": 9262,
+      "paired": 9262,
+      "diagnostic_questions": 100957
+    },
+    "other_eight": {
+      "topics": 2478,
+      "paired": 1629,
+      "diagnostic_questions": 7661
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1319,
+    "strict_book_gaps_after": 1319,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 107,
+      "other_eight": 1212
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 17,
+    "cross_subject_links": 17,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "geography.read-forest-layering-from-local-light-gradients",
+        "unlocks": "biology.compare-canopy-light-and-understory-composition-after-disturbance",
+        "strength": "helpful",
+        "reason": "先比较同一林地不同高度或位置的光照，并把空间差异单独记下。读林隙资料时据此把光照变化和林下草本记录对应，再检查同季节证据能否支持这一解释。"
+      },
+      {
+        "prerequisite": "geography.vegetation-physiognomy-water-heat-and-disturbance",
+        "unlocks": "biology.recognize-dominant-plant-growth-forms-in-grasslands-and-forests",
+        "strength": "helpful",
+        "reason": "先读连续树冠、优势草本和零星乔木等植被外貌，区别局部照片与样地信息。判断草原和森林时，把样地尺度的优势生活型作为分类证据。"
+      },
+      {
+        "prerequisite": "biology.elective-distinguish-harvest-from-stock-and-effort",
+        "unlocks": "geography.marine-fisheries-catch-effort-habitat-and-replenishment",
+        "strength": "helpful",
+        "reason": "先把捕获量、作业努力量和资源存量分开，避免把渔获变化直接写成资源恢复。读不同年份的渔业资料时先算每船日渔获，再结合幼鱼栖息地资料限定结论。"
+      },
+      {
+        "prerequisite": "biology.ecology-nutrient-enrichment-algae-oxygen-and-feedback",
+        "unlocks": "geography.coastal-nutrient-input-bloom-hypoxia-and-catchment-control",
+        "strength": "helpful",
+        "reason": "先从营养输入、藻量和底层氧的先后顺序判断哪条机制与记录相容。读近海来水资料时沿同一证据链补看海水交换，解释入海营养量下降后低氧为何可能滞后。"
+      },
+      {
+        "prerequisite": "geography.loess-slope-gully-restoration-by-runoff-evidence",
+        "unlocks": "biology.watershed-integrated-conservation-priorities",
+        "strength": "helpful",
+        "reason": "先沿坡面、沟口和下游区分泥沙来源、拦截位置和观测点。对照综合保护图时用同一路线说明坡面保土、河岸缓冲和下游监测各对应哪一环节。"
+      },
+      {
+        "prerequisite": "biology.ecology-protected-area-corridor-connectivity-benefits-tradeoff",
+        "unlocks": "geography.giant-panda-park-cross-region-corridor-evidence",
+        "strength": "helpful",
+        "reason": "先区分图上画出的连通线与个体实际通行的记录。看到跨区域廊道的监测汇总时，沿用通行证据的口径，并用同期对照判断记录增量能支持的范围。"
+      },
+      {
+        "prerequisite": "science.junior-crop-carbon-balance",
+        "unlocks": "biology.ecology-primary-production-gpp-npp-and-carbon-uptake",
+        "strength": "helpful",
+        "reason": "先对同一时段的记录分别读取生产者形成量和自身消耗量，再求差额。读初级生产账时用同一做法区分总量与净量，并检查呼吸数据的时间单位。"
+      },
+      {
+        "prerequisite": "science.junior-ecosystem-energy-disturbance",
+        "unlocks": "biology.ecology-food-web-perturbation-path-sign-and-mixed-impact",
+        "strength": "helpful",
+        "reason": "先从鹰更换猎物的记录辨认一条可核的食物网路径。读扰动后的混合结果时再找其他路径和中间消费者记录，避免由两个端点同步变化直接推出级联机制。"
+      },
+      {
+        "prerequisite": "biology.separate-local-plant-distribution-abundance-and-use-records",
+        "unlocks": "geography.record-plant-count-and-patch-area-as-different-survey-measures",
+        "strength": "helpful",
+        "reason": "先给地点图、逐株清点和地方利用资料分别归类。读校园调查表时延用位置与量值分列的做法，再核对数量和面积的记录单位能否用于复访比较。"
+      },
+      {
+        "prerequisite": "biology.read-annual-wood-increments-as-stem-thickening",
+        "unlocks": "math.recover-ring-width-from-outer-and-inner-disk-areas",
+        "strength": "helpful",
+        "reason": "先在同一树干横断面上沿相同半径方向读一圈新木质部的增量。把这个增量抽象为圆环宽时，用外半径减内半径，并让两半径对应同一圆心。"
+      },
+      {
+        "prerequisite": "math.locate-maximal-intervals-of-monotonicity-on-a-connected-graph",
+        "unlocks": "biology.contrast-a-mid-gradient-density-peak-with-a-continuing-decline",
+        "strength": "helpful",
+        "reason": "先按横坐标顺序区别上升段、下降段和共同转折点。读固定郁闭度下的样方密度时逐档比较，只报告给定梯度中有无先增后减，保留未观测区间的边界。"
+      },
+      {
+        "prerequisite": "biology.interpret-moss-air-quality-signs-without-estimating-pollutant-levels",
+        "unlocks": "geography.air-pollution-inversion-ventilation-and-source-test",
+        "strength": "helpful",
+        "reason": "先用苔藓差异提出线索，把日照和干湿与污染监测分列。读城市污染浓度时再把排放、风与逆温记录分列，避免把同一次变化直接归给其中一项。"
+      },
+      {
+        "prerequisite": "biology.inverted-microscope-slide-motion",
+        "unlocks": "physics.compare-the-intermediate-images-in-a-microscope-and-a-refracting-telescope",
+        "strength": "helpful",
+        "reason": "先用镜下目标与玻片的反向位移检验倒像关系。读两组透镜的光路图时沿物镜到中间实像再到目镜追踪，说明这种方向关系发生在哪个成像环节。"
+      },
+      {
+        "prerequisite": "science.food-chain-direction-and-decomposers",
+        "unlocks": "biology.food-chain",
+        "strength": "helpful",
+        "reason": "先从食物指向取食者读出传递方向。把多个纸面取食关系写成食物链时，用相同箭头约定逐段检查起点和受体是否对应。"
+      },
+      {
+        "prerequisite": "math.stat-plan-a-follow-up-comparison-with-aligned-baselines-and-reporting-limits",
+        "unlocks": "biology.ecology-threshold-recovery-path-and-persistent-shift",
+        "strength": "helpful",
+        "reason": "先按相同时间窗与指标对齐干预前后的观察基线。读恢复轨迹时把出发条件与返程条件对齐，再比较同一外界水平是否仍出现不同状态。"
+      },
+      {
+        "prerequisite": "biology.distinguish-algal-food-and-oxygen-paths-in-an-aquatic-diagram",
+        "unlocks": "science.junior-food-energy-path",
+        "strength": "helpful",
+        "reason": "先在水域图中分别给食物路径和氧气交换标注来源与去向。读叶到人体的模型时沿用分线记录，区别碳原子随物质通过的路线和有机物携带的化学能。"
+      },
+      {
+        "prerequisite": "math.compare-daylight-seasonal-amplitudes-on-matched-dates",
+        "unlocks": "biology.read-understory-light-windows-from-leaf-out-and-leaf-fall",
+        "strength": "helpful",
+        "reason": "先检查不同时序是否覆盖可比较的季节，再对读同一日期的白昼长度。比较林下草本活动时按相同季节标出乔木展叶前后，并核对林下实际光照记录。"
+      }
+    ],
+    "biology_graph_coverage": {
+      "biology_topics": 676,
+      "biology_cross_before": 358,
+      "biology_cross_after": 375
+    },
+    "verification": {
+      "release_sha256": "600b7baa60136d432d8c483b1ef88515463253cbfdb92271606167c41fc2eae4",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 17,
+      "cross_subject_browser_checks": 17,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 17,
+        "proof_sha256": "1290753cbeb2f2714ad88b7103d63ab5582d1ac7227c88f446f97c2dda211941"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {
