@@ -1,6 +1,6 @@
 # 人教版七年级下册生物逐页选练
 
-本册登记的 72 个知识点均有本册原页题组。78 个入口分布在 57 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择生物、初中、7 年级、人教版（2022课标）和七年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=75de4cf4-9cd3-4e70-8844-cb40ad7c318e&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 80 个知识点均有本册原页题组。86 个入口分布在 63 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择生物、初中、7 年级、人教版（2022课标）和七年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=75de4cf4-9cd3-4e70-8844-cb40ad7c318e&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 100 页看肺泡与血管中的流动和交换，第 130 页再用人体模型检验哪些过程能呈现。呼吸运动模型还可通过封好接缝后复测，区分漏气和底膜移动的作用。
 
@@ -41,6 +41,22 @@
 | [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/49.jpg) | 从雨后记录分析植被对径流和水循环的影响 | 结合本页的植被、水循环，把植被截留、土壤下渗、地表径流和蒸腾放到同一水循环示意，并指出对照条件。 |
 | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/51.jpg) | 用物质流向解释植物参与碳氧平衡 | 结合本页的碳氧平衡、二氧化碳，在给定图中追踪碳由空气进入有机物再返回的路径，并联系条件与氧气净变化。 |
 | [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/57.jpg) | 用统一时点和指标记录栽培项目的生长 | 结合本页的栽培、记录，根据栽培问题选择测量指标，固定同组测量规则，区分零、缺测和不能比较的数据。 |
+
+## 植物图表中的观察范围和水量记录
+
+八组题从花的结构图、叶片横切图、统计表与水循环图选读。题目用虚构记录练习理解局部视野、森林覆盖率、用水口径和森林碳储量。
+
+| 教材页 | 原书图文 | 学习活动 |
+| --- | --- | --- |
+| [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/25.jpg) | 练习与应用的花结构关系图 | 按连线含义区分花的组成和花果发育关系 |
+| [第 25 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/30.jpg) | 图3-15 叶片的结构 | 用叶片全图确定局部横切视野能说明什么 |
+| [第 27 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/32.jpg) | 图3-17 水的吸收、运输和散失示意图 | 把植物吸收的水分别计入外流和体内水量变化 |
+| [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/33.jpg) | 科学·技术·社会 · 节水农业 | 分开比较植物产出的单位用水与区域总用水 |
+| [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/41.jpg) | 练习与应用 · 树体增加与土壤质量对照 | 用植物和土壤的干质量记录限制增重来源判断 |
+| [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/49.jpg) | 森林覆盖率变化图及调查时段 | 按调查时段读取森林覆盖率变化 |
+| [第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/50.jpg) | 图3-22 植物在自然界中的部分作用示意图 | 沿水循环图找出多个水汽来源并辨认份额缺证 |
+| [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/52.jpg) | 分析·讨论 · 碳中和 | 在森林碳记录中区分期末储量和期间增加量 |
+
 
 ## 综合实践项目 栽培一种植物，探究所需的环境条件
 
