@@ -6,7 +6,7 @@
 
 [原电子书](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf) · [固定版本留存记录](https://github.com/TapXWorld/ChinaTextbook/blob/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf) · [课程目录](https://fz.ahnu.edu.cn/__local/9/E9/C1/99A8B82703A094F77345131B838_4A3937B8_D6177.pdf?e=.pdf#page=33) · [2022课标修订册](science-pep-hubei-grade3-upper-2024.md)
 
-在学习页选择「科学」「小学」「三年级」「人教/鄂教版（2017课标）」「三年级上册」。选择具体活动可做两道题，选择原课可查看同课各项学习目标。本册已登记 27 个知识点，其中 8 个现已配齐本册原页题组。16 道题均复用原题。
+在学习页选择「科学」「小学」「三年级」「人教/鄂教版（2017课标）」「三年级上册」。选择具体活动可做两道题，选择原课可查看同课各项学习目标。本册已登记 27 个知识点，其中 16 个现已配齐本册原页题组。首批 16 道题沿用原题，本次另添 16 道原页基础题和迁移题。
 
 | 原课 | 独立活动 | 印刷 / PDF页 | 使用范围 |
 | --- | --- | --- | --- |
@@ -21,4 +21,17 @@
 
 两条学科内关系把溶解现象接到快慢与总量的比较，把闭合回路连接到供电模型的适用范围。一条跨学科关系把时分秒换算用在呼吸记录的时间窗对齐上。
 
-另外 19 个在库知识点仍待核对，例如隐蔽端子检测、带活动底膜的呼吸模型和建筑结构的稳定性对照。课堂可记录学生如何连接、观察、说明和合作。
+另有 11 个已登记的知识点仍需核对具体页。其中包括隐蔽端子检测、材料防水和支撑范围。
+
+## 补充选练
+
+| 原课 | 选练任务 | 印刷 / PDF 页 | 原页依据 |
+| --- | --- | --- | --- |
+| 第3课 食物的消化 | 区分把食物分成小块与把复杂物质转成可吸收成分 | [11 / 14](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=14) | 消化器官功能图明确标注口腔把食物磨碎，并要求另查食物在各器官发生的变化。 |
+| 第7课 把它们分离 | 用两步验证分开不溶颗粒与可溶物的方案 | [23 / 26](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=26) | 原页图依次呈现加水溶盐、用漏斗分开沙粒和从滤液取回盐。 |
+| 第8课 手电筒的秘密 | 用连接关系判断不同布线图是否代表同一低压电路 | [28 / 31](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=31) | 小灯泡和电池的剖视图标出触点，课文要求画下小灯泡亮或不亮的不同连接方法。 |
+| 第13课 呼吸器官 | 用瓶内气球和可移动膜解释吸气和呼气的相反变化 | [46 / 49](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=49) | 原页以瓶、气球和可移动底膜作模型，比较拉动与放松底膜的相反变化。 |
+| 第13课 呼吸器官 | 沿肺、血液和身体组织的示意图追踪氧的运送 | [46 / 49](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=49) | 同页说明吸入的氧在肺泡与血管相接处进入血液，随后随血液到达身体各部位。 |
+| 第14课 保护呼吸器官 | 在给定仪器表上分辨呼出气体总量与呼吸频率 | [48 / 51](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=51) | 原页并列回看呼吸次数和测量的肺活量，并把肺活量写作一次尽力呼出的气体总量。 |
+| 第16课 建筑中的结构 | 比较结构形状对承重的影响 | [57 / 60](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=60) | 原页在同一支承条件下比较不同柱形，并并排对照平面与拱形的承载实验。 |
+| 第17课 设计制作建筑模型 | 用简图和注释交代原型部件的位置与连接关系 | [59 / 62](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=62) | 学生按材料画下建筑模型设计，下一页按照设计图制作并向同学说明优缺点。 |

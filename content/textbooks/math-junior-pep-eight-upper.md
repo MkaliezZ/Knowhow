@@ -1,8 +1,10 @@
 # 人教版八年级上册数学逐页选练
 
-按数学、初中、八年级、人教版（2022课标）、八年级上册选择本册。182 个知识点共有 186 组基础题与迁移题，分布在 119 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81264e9e-22bc-4289-8389-13b40433b5ba&catalogType=tchMaterial&subCatalog=dzjc)
+按数学、初中、八年级、人教版（2022课标）、八年级上册选择本册。190 个知识点共有 194 组基础题与迁移题，分布在 122 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81264e9e-22bc-4289-8389-13b40433b5ba&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 19 页的多边形活动可以分别练一次剖分的三角形块数和不同剖法数。第 26 页用补回缺口的方法求匀质薄板重心，第 56 页用公共边的端点对应关系区分镜像和半转。第 134 页从因式代值后的数卡顺序反推缺项。
+
+第 21 页要把两次三边不等式加起来再消去公共段，第 43 页由相同的直线路程比较垂距，第 60 页用中线和半边先证明小三角形全等。
 
 ## 阅读、探究与习题选练
 
@@ -45,6 +47,7 @@
 | [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/10.jpg) | 用两腰的公共顶点定位等腰三角形的顶角与底边 | 由相等的两腰定位底边、顶角和底角。 |
 | [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/13.jpg) | 同时由已知两边的和与差求第三边的严格范围 | 三边不等式及第三边取值。 |
 | [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/13.jpg) | 用最短两边之和检验能否成三角形 | 两点间线段最短与三边不等式的严格性。 |
+| [第 6 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/13.jpg) | 已知等腰三角形的周长和一边时分别检查底与腰 | 把给定的一边分别当底边和腰长，逐一检验所得三边是否能围合。 |
 | [第 7 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/14.jpg) | 从指定顶点到对边中点识别并作三角形中线 | 从顶点到对边中点的中线。 |
 | [第 7 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/14.jpg) | 用固定三边的刚性解释铰接四边形为何需要斜撑 | 三角形的稳定性和结构应用。 |
 | [第 8 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/15.jpg) | 向对边所在直线作高并识别钝角时的外部垂足 | 画锐角、直角和钝角三角形的高。 |
@@ -53,11 +56,14 @@
 | [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/19.jpg) | 过顶点作对边平行线把三个内角拼成平角 | 过顶点作对边平行线证明内角和。 |
 | [第 13 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/20.jpg) | 用内角和结合等量关系求角并检验三个数值可行性 | 运用三角形内角和确定角度。 |
 | [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/21.jpg) | 用两个锐角互余识别直角三角形并求未知角 | 直角三角形的两个锐角及反向判定。 |
+| [第 14 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/21.jpg) | 用对顶角及其余角比较交叉图中的两个锐角 | 认出交点的两对对顶射线，再从两个直角三角形分别取余角。 |
 | [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/22.jpg) | 用外角定理联系不相邻的两个内角 | 三角形外角的构成及与不相邻内角的关系。 |
 | [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/24.jpg) | 把往返方位换成同一观测点出发的射线，再求测量三角形的内角 | 将以正北为零、顺时针计量的方位转成三角形内角，并核对第三个角。 |
+| [第 17 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/24.jpg) | 遇到外角平分线时分清被平分的角和延长线形成的角 | 先求外角的一半，再把另一组三角形的外角写成两个不相邻内角的和。 |
 | [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/26.jpg) | 从空间等长杆骨架中清点由三根杆首尾闭合的等边三角形 | 根据实际的顶点连杆关系计数，区分共享的三角形与外露的面。 |
 | [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/26.jpg) | 固定一条边，按贴着它的三角形分类清点凸多边形的不同剖法 | 对顶点已标记的凸多边形，区分三角形块数与完整剖法数，用一个固定边分类避免重数。 |
 | [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/26.jpg) | 由同点引出的 n−3 条合法对角线得到 n−2 个互不重叠三角形，并合计角和 | 从同一顶点作互不相交的对角线，数三角形块数；再与本页的不同剖法数比较。 |
+| [第 21 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/28.jpg) | 将两次三边不等式相加并消去公共线段 | 把同一段的两个不同写法统一，再严谨比较经过不同转折点的两条折线路径。 |
 | [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/29.jpg) | 把五角星各尖角与中央五边形联系起来，求五个尖角的和 | 对由凸五边形隔点连线得到的五角星，把五个小三角形底角和换算成中央五边形的外角和。 |
 | [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/29.jpg) | 用两个顶角的半角关系推导两条内角平分线的交角 | 利用两顶角平分线与内角和推导交角。 |
 
@@ -79,6 +85,7 @@
 | [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/36.jpg) | 用保持长度和角度的叠合判断两个三角形是否全等 | 从图形叠合认识全等。 |
 | [第 30 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/37.jpg) | 按全等式的顶点顺序读写对应顶点、边和角 | 全等式顶点顺序和对应关系。 |
 | [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/38.jpg) | 由全等的对应边角求未知量并在相应线段上合并 | 从对应边角相等求有关量。 |
+| [第 31 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/38.jpg) | 从全等角中扣掉实际重叠的角验证剩余角相等 | 先从全等对应关系找两个较大的等角，再按射线位置明确真正共有的那部分。 |
 | [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/40.jpg) | 由中点、交线和公共边提取全等证明缺少的条件 | 寻找共同线段和角来判定全等。 |
 | [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/41.jpg) | 按对应位置挑选能判定三角形全等的条件 | 检查边角边中的夹角及边边角的不足。 |
 | [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/42.jpg) | 用两对等角和它们的夹边判定三角形全等 | 两角及其夹边分别相等。 |
@@ -90,14 +97,17 @@
 | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/48.jpg) | 在已知夹角或两个底角时选择合适的尺规构造顺序 | 复制已知边和角进行尺规作图。 |
 | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/49.jpg) | 核实两个直角后用斜边和一条直角边判定全等 | 斜边与一条直角边判定全等。 |
 | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/49.jpg) | 用垂线与斜边圆弧交点构造指定的直角三角形 | 直角三角形判定 · 已知直角边与斜边的尺规迁移。 |
+| [第 43 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/50.jpg) | 由等长的直线路程及中点条件核对两处离线距离 | 把速度乘用时得到斜边长度，结合中点给出的等长直角边，用全等证明垂距一致。 |
 | [第 45 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/52.jpg) | 从全等关系推出对应的中线或高相等 | 从全等推出对应附加线段相等。 |
 | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/53.jpg) | 拖动动态几何图检验全等猜想时保持所给条件 | 通过动态几何拖动探究全等条件。 |
+| [第 46 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/53.jpg) | 用平行条件和对顶角把一个中点传给另一条线段 | 结合一对已知相等线段、一个平行角和一对对顶角，用全等得到另一对等长线段。 |
 | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/55.jpg) | 从要证的边或角反找可用三角形并核对前提与结论 | 用三角形全等证明目标边或角相等。 |
 | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/56.jpg) | 用两边等距截点和同半径交弧作角平分线 | 先用同一圆弧截角的两边，再用等半径交弧确定角内的一点。 |
 | [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/57.jpg) | 由角平分线上的点推出到角两边的垂直距离相等 | 从角平分线上的点分别向两边作垂线，用全等三角形证明两条垂线段等长。 |
 | [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/58.jpg) | 用到三边等距说明三条内角平分线共点 | 证明三条内角平分线共点。 |
 | [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/58.jpg) | 由角内一点到两边等距反推它位于角平分线 | 角内到两边等距的点在角平分线上。 |
 | [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/63.jpg) | 拼合全等三角形时按底边端点是否互换识别对称关系 | 对贴在公共底边两侧的两个全等三角形，依据给定的端点对应关系判断镜面对称或半转对称。 |
+| [第 60 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/67.jpg) | 用两边和一条对应中线先证半个三角形全等 | 把中点给出的半边和中线作为小三角形的两条已知边，再把小三角形的对应角带回整图。 |
 
 ## 第十五章 轴对称
 

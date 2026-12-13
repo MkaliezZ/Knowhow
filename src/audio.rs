@@ -10,6 +10,18 @@ macro_rules! bundled_wavs {
 pub fn wav(name: &str) -> Option<&'static [u8]> {
     bundled_wavs!(
         name,
+        "english-starting-line-g2l-weather-01-basic.wav",
+        "english-starting-line-g2l-weather-01-transfer.wav",
+        "english-starting-line-g2l-weather-02-basic.wav",
+        "english-starting-line-g2l-weather-02-transfer.wav",
+        "english-starting-line-g2l-weather-03-basic.wav",
+        "english-starting-line-g2l-weather-03-transfer.wav",
+        "english-starting-line-g2l-weather-04-basic.wav",
+        "english-starting-line-g2l-weather-04-transfer.wav",
+        "english-starting-line-g2l-weather-05-basic.wav",
+        "english-starting-line-g2l-weather-05-transfer.wav",
+        "english-starting-line-g2l-weather-06-basic.wav",
+        "english-starting-line-g2l-weather-06-transfer.wav",
         "english-starting-line-g2l-week-01-basic.wav",
         "english-starting-line-g2l-week-01-transfer.wav",
         "english-starting-line-g2l-week-02-basic.wav",

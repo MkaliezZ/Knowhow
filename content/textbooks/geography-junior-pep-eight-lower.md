@@ -1,6 +1,6 @@
 # 人教版八年级下册地理逐页选练
 
-本册登记的 49 个知识点均有本册原页题组。52 组独立练习分布在 43 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择地理、初中、8 年级、人教版（2022年课标修订）和八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f02521c3-69db-4125-ab18-16e2232863ea&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 56 个知识点均有本册原页题组。59 组独立练习分布在 49 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择地理、初中、8 年级、人教版（2022年课标修订）和八年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f02521c3-69db-4125-ab18-16e2232863ea&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 25 页用同年度人口和粮食产量占全国的比重估算相对人均产量。比较实际外销量时需另查调运、消费和库存数据。
 
@@ -59,6 +59,21 @@
 | [第 84 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/89.jpg) | 沿塔里木流域追踪山地补水与下游用水 | 结合本页的塔里木，从流域图追踪山地、绿洲、荒漠之间的水流和取水，判断下游的季节性水量约束。 |
 | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/92.jpg) | 用两地供需和共享基础设施解释区域协作 | 结合本页的西气东输、东部，把需求、供给、交换线路和两地共同承担的成本列在一张表中，比较协作安排。 |
 | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/92.jpg) | 用塔里木天然气案例分析气源、管道与用地约束 | 结合本页的西气东输、油气，在天然气产地、输送干线和消费市场之间追踪供应环节，比较线路各段的区域条件。 |
+
+### 西北地区的地图、照片与剖面
+
+新题组涵盖地形色阶、照片定位、草场记录、灌溉水源、坎儿井和绿洲城镇。末项用原书案例的避让措施练习比较动物通行记录。练习数值及活动示意由题目另给。
+
+| 印刷页 | 原书图文 | 练习内容 |
+| --- | --- | --- |
+| [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/83.jpg) | 图9.1 西北地区的地形 | 沿读图线辨认西北地形中的山地和盆地 |
+| [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/85.jpg) | 图9.4 西北地区的不同景观 | 用地形和降水图复核西北景观照片的候选地点 |
+| [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/86.jpg) | 图9.6 锡林郭勒草原与图9.7 天山牧场 | 从草场照片提出假设并用统一样方核查 |
+| [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/87.jpg) | 图9.9 西北地区灌溉农业区的分布 | 按图注给两类灌溉区选取对应的补给记录 |
+| [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/88.jpg) | 图9.11 坎儿井剖面示意 | 沿坎儿井剖面图判断地下输水方向 |
+| [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/90.jpg) | 图9.14 塔里木盆地城镇的分布 | 叠读绿洲和城镇图检验盆地边缘聚落带 |
+| [第 88 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f02521c3-69db-4125-ab18-16e2232863ea.t/zh-CN/1772437431300/transcode/image/93.jpg) | 活动·认识西气东输工程建设中的生态环境保护 | 对照工程避让记录与动物通行资料 |
+
 
 ## 第十章 青藏地区
 

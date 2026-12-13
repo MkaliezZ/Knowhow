@@ -16339,6 +16339,120 @@
       "unlocks": "english.pep-starting-line-g2l-resolve-a-story-ending-group-reference-across-several-scenes",
       "strength": "helpful",
       "reason": "将根据上下文追查汉语所指的办法迁移到跨场景的英语复数群体称呼。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-bind-a-when-answer-to-the-asked-daily-routine",
+      "unlocks": "english.pep-starting-line-g2l-put-a-short-weather-reply-with-the-place-asked-about",
+      "strength": "helpful",
+      "reason": "把不重复活动的时间短答接回刚才的问句，随后用同一办法找出不重复地名的天气答语所指的地方。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1l-answer-a-where-question-with-the-given-position",
+      "unlocks": "english.pep-starting-line-g2l-put-a-short-weather-reply-with-the-place-asked-about",
+      "strength": "helpful",
+      "reason": "先会听出地点短语，再用问句里的地点短语给未再提地名的天气回答定位。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-distinguish-breakfast-lunch-and-dinner-in-a-routine-phrase",
+      "unlocks": "english.pep-starting-line-g2l-choose-a-weather-word-rather-than-an-object-label-for-a-symbol",
+      "strength": "helpful",
+      "reason": "从一组都与吃饭有关的词里分辨具体词义，再从天气场景中的词确定哪一个用来给天气符号命名。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-choose-a-weather-word-rather-than-an-object-label-for-a-symbol",
+      "unlocks": "english.pep-starting-line-g2l-change-only-the-weather-marks-on-a-matching-scene",
+      "strength": "helpful",
+      "reason": "先会区分天气标签与背景物品标签，再听新天气词而只重画应改的天气线索。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-restore-an-occluded-routine-photo-using-an-audio-clue",
+      "unlocks": "english.pep-starting-line-g2l-change-only-the-weather-marks-on-a-matching-scene",
+      "strength": "helpful",
+      "reason": "已能用露出的画面和声音复原一处内容，再在固定背景上只改听到的天气那一处。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-keep-can-and-cannot-with-the-asked-play-activity",
+      "unlocks": "english.pep-starting-line-g2l-record-the-weather-guess-the-actor-confirms",
+      "strength": "helpful",
+      "reason": "从把否定或肯定对应回被问的活动，过渡到把 No 或 Yes 接回表演游戏中的每一个具体天气猜测。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-put-a-short-weather-reply-with-the-place-asked-about",
+      "unlocks": "english.pep-starting-line-g2l-record-the-weather-guess-the-actor-confirms",
+      "strength": "helpful",
+      "reason": "先把一句短回复接回前一个问句，再区分连续两次天气猜测中哪一条被下一句确认。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-attribute-a-routine-answer-to-the-character-who-actually-speaks",
+      "unlocks": "english.pep-starting-line-g2l-keep-opposite-weather-preferences-with-the-speakers-who-expressed-them",
+      "strength": "helpful",
+      "reason": "先辨认真正开口的角色，再按角色保存相同天气词旁两种不同的喜好。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-use-beginning-and-ending-feeling-words-to-track-a-story-change",
+      "unlocks": "english.pep-starting-line-g2l-keep-opposite-weather-preferences-with-the-speakers-who-expressed-them",
+      "strength": "helpful",
+      "reason": "在故事中用感受词记录角色态度后，进一步保留两位角色对同一件事各自的态度。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-distinguish-a-weather-opportunity-from-the-activity-done",
+      "unlocks": "english.pep-starting-line-g2l-keep-wind-when-a-new-weather-sentence-updates-the-sky",
+      "strength": "helpful",
+      "reason": "知道天气信息和行动结果要分别记录，再把天气本身拆成天空状况与风两项逐条更新。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-check-the-current-day-before-reusing-an-activity-suggestion",
+      "unlocks": "english.pep-starting-line-g2l-keep-wind-when-a-new-weather-sentence-updates-the-sky",
+      "strength": "helpful",
+      "reason": "听到跨日信息时会更新原建议，再比较同一天接二连三的天气提示中哪些信息该更新。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-change-only-the-weather-marks-on-a-matching-scene",
+      "unlocks": "english.pep-starting-line-g2l-keep-wind-when-a-new-weather-sentence-updates-the-sky",
+      "strength": "helpful",
+      "reason": "先习惯在画面中只替换被点名的一项天气线索，再按天空和风分栏处理两句话。"
+    },
+    {
+      "prerequisite": "chinese.compare-as-you-read-a-question-and-its-answer",
+      "unlocks": "english.pep-starting-line-g2l-put-a-short-weather-reply-with-the-place-asked-about",
+      "strength": "helpful",
+      "reason": "用先定位所问的地方再读答语的办法，解释英语问答省略了哪一个地名。"
+    },
+    {
+      "prerequisite": "science.compare-weather-using-local-visible-signs",
+      "unlocks": "english.pep-starting-line-g2l-put-a-short-weather-reply-with-the-place-asked-about",
+      "strength": "helpful",
+      "reason": "科学课按观测地点保存云雨风线索，帮助理解远处的天气报告不能填进本地一格。"
+    },
+    {
+      "prerequisite": "science.weather-phenomena-symbols-and-week-record",
+      "unlocks": "english.pep-starting-line-g2l-choose-a-weather-word-rather-than-an-object-label-for-a-symbol",
+      "strength": "helpful",
+      "reason": "先在科学天气表认识符号代表的现象，再用英文标签记录该现象，不把伞的物品图填进天气列。"
+    },
+    {
+      "prerequisite": "chinese.picture-and-words-check",
+      "unlocks": "english.pep-starting-line-g2l-change-only-the-weather-marks-on-a-matching-scene",
+      "strength": "helpful",
+      "reason": "沿用图文互证，听到新的天气词就检查图中确实改变了对应线索。"
+    },
+    {
+      "prerequisite": "chinese.read-and-follow-a-kept-order-in-a-spoken-task",
+      "unlocks": "english.pep-starting-line-g2l-record-the-weather-guess-the-actor-confirms",
+      "strength": "helpful",
+      "reason": "先按听到的顺序保存每组猜测和答复，再根据肯定答复确认该组内容。"
+    },
+    {
+      "prerequisite": "chinese.put-a-feeling-into-a-short-sentence-with-an-event",
+      "unlocks": "english.pep-starting-line-g2l-keep-opposite-weather-preferences-with-the-speakers-who-expressed-them",
+      "strength": "helpful",
+      "reason": "在语文用同一场景中的感受词解释个人反应，再分别记录两位角色对同一场雨的态度。"
+    },
+    {
+      "prerequisite": "science.compare-weather-using-local-visible-signs",
+      "unlocks": "english.pep-starting-line-g2l-keep-wind-when-a-new-weather-sentence-updates-the-sky",
+      "strength": "helpful",
+      "reason": "科学记录需要用不同线索判断天空状况和风，帮助把两条英语天气话分别填到对应栏目。"
     }
   ],
   "questions": []

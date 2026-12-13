@@ -1,5 +1,7 @@
 # 数学课标、教材与诊断题
 
+人教八年级上册三角形与全等两章补入 8 项，现有 190 个知识点、194 组题、122 个不同印刷页。学生可依次练三边条件、角度关系和由小三角形回推整图的全等。 [八上数学原页清单](../textbooks/math-junior-pep-eight-upper.md)
+
 人教八年级上册印刷第 4、145、151、155、169 页新增 10 项活动。练习涵盖排除共线点后计数、由产量增量反推固定面积、分段注水和按面积比较播种密度。本册 182 个登记点均已配齐题组。 [八上数学原页清单](../textbooks/math-junior-pep-eight-upper.md)
 
 人教 2012 年版七上《整式的加减》有 14 个原页活动，含去括号、等时顺逆流、整批起购价和两位数换位的检验。达特茅斯概率原书印刷第 135 页另有九年级拓展选练，可比较“先等可能选盒”与“混合物品后抽取”。 [旧版七上逐页选练](../textbooks/math-junior-pep-seven-upper-2012.md) · [概率原书第 135 页](https://chance.dartmouth.edu/teaching_aids/books_articles/probabilityccc_book/book.pdf#page=145)
