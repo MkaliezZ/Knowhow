@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "original_biology_evidence_practice",
+  "latest_verified_batch": "mathematics_modeling_cross_subject_links",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -88179,6 +88179,92 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "mathematics_modeling_cross_subject_links": {
+    "baseline_commit": "8f2947b45c1d54d4d6567902b4f98175f9e5aa34",
+    "previous": {
+      "topics": 24994,
+      "diagnostic_questions": 134660,
+      "links": 36581,
+      "cross_subject_links": 6100
+    },
+    "current": {
+      "topics": 24994,
+      "diagnostic_questions": 134660,
+      "links": 36585,
+      "cross_subject_links": 6104
+    },
+    "activities": 0,
+    "scope": "高中数学统计与建模同地理、物理和信息科技的跨学科联系。",
+    "priority_nine": {
+      "topics": 8958,
+      "paired": 8958,
+      "diagnostic_questions": 100253
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1551,
+      "diagnostic_questions": 7339
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1501,
+    "strict_book_gaps_after": 1501,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 138,
+      "other_eight": 1363
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 4,
+    "cross_subject_links": 4,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "geography.industrial-agglomeration-linkages-and-shared-costs",
+        "unlocks": "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows",
+        "strength": "helpful",
+        "reason": "先沿工业集聚中的企业购销链辨认原料提供方与使用方，再用投入产出矩阵区分各部门的中间消耗和面向外部的最终需求。"
+      },
+      {
+        "prerequisite": "geography.audit-survey-returns-and-valid-item-responses-before-mapping-results",
+        "unlocks": "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design",
+        "strength": "helpful",
+        "reason": "先分清发出、交回与单题有效的问卷数，再在统计结论中交代实际分母和未作答情况，用抽样范围限定能描述的人群。"
+      },
+      {
+        "prerequisite": "physics.linearize-inverse-mass-and-interpret-acceleration-plot-slopes-only-after-control",
+        "unlocks": "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed",
+        "strength": "helpful",
+        "reason": "先在净力固定时解释加速度图的斜率，再在双自变量模型中固定另一变量解释回归系数，并核对数据范围。"
+      },
+      {
+        "prerequisite": "it.interpret-unlabeled-clusters-through-features-and-group-count",
+        "unlocks": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales",
+        "strength": "helpful",
+        "reason": "先用同一星点样本改变组数，观察无标签分组如何依赖设定，再用可比较的特征尺度计算距离和更新聚类中心。"
+      }
+    ],
+    "verification": {
+      "release_sha256": "408be3844fc39bed2531c668cd1247fc7813827fe4d34934a0429edbb7eea0b9",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 4,
+      "cross_subject_browser_checks": 4,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 4,
+        "proof_sha256": "55f46f5411d7b006652481bfa1f938520bf0faa2013fdb05cb4c2904b0a320f8"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {

@@ -160691,6 +160691,30 @@
       "unlocks": "math.stat-estimate-a-percentile-from-binned-cumulative-frequencies-by-local-interpolation",
       "strength": "helpful",
       "reason": "先在时间折线的局部线段按区间比例估计，再把局部比例的办法迁移到累计频数分组。"
+    },
+    {
+      "prerequisite": "geography.industrial-agglomeration-linkages-and-shared-costs",
+      "unlocks": "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows",
+      "strength": "helpful",
+      "reason": "先沿工业集聚中的企业购销链辨认原料提供方与使用方，再用投入产出矩阵区分各部门的中间消耗和面向外部的最终需求。"
+    },
+    {
+      "prerequisite": "geography.audit-survey-returns-and-valid-item-responses-before-mapping-results",
+      "unlocks": "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design",
+      "strength": "helpful",
+      "reason": "先分清发出、交回与单题有效的问卷数，再在统计结论中交代实际分母和未作答情况，用抽样范围限定能描述的人群。"
+    },
+    {
+      "prerequisite": "physics.linearize-inverse-mass-and-interpret-acceleration-plot-slopes-only-after-control",
+      "unlocks": "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed",
+      "strength": "helpful",
+      "reason": "先在净力固定时解释加速度图的斜率，再在双自变量模型中固定另一变量解释回归系数，并核对数据范围。"
+    },
+    {
+      "prerequisite": "it.interpret-unlabeled-clusters-through-features-and-group-count",
+      "unlocks": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales",
+      "strength": "helpful",
+      "reason": "先用同一星点样本改变组数，观察无标签分组如何依赖设定，再用可比较的特征尺度计算距离和更新聚类中心。"
     }
   ],
   "questions": [

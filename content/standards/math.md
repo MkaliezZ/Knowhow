@@ -287,3 +287,14 @@
 六年级可从两页统计拓展资料练习同一批调查对象的分母。小学题目的情境为原创课堂例子。第31页用于列举未答者全否与全是的两端，第32页用于固定全体调查对象并比较全体与回收者的比例。
 
 [印刷第31页](https://api.figshare.com/v2/file/download/62336965#page=41) · [印刷第32页](https://api.figshare.com/v2/file/download/62336965#page=42) · [科廷大学原始档案](https://curate.curtin.edu.au/articles/thesis/An_estimator_to_reduce_mail_survey_nonresponse_bias_in_estimates_of_recreational_catch_a_case_study_using_data_from_the_Panulirus_cygnus_fishery_of_Western_Australia/31455370)
+
+## 高中统计与建模中的跨学科关系
+
+在高中数学的统计与建模选修中，关系图可以从先修点或数学选练点进入。两端题组均已登记原页。
+
+| 先修知识点 | 数学知识点 | 复习时核对什么 |
+| --- | --- | --- |
+| [用投入产出链判断工业集聚收益与新增代价](https://jks-ai.bdfz.net/pdf/8452d2cf-1a23-4656-84b9-26616cbd2eff#page=72) | [用行列含义写出总产出、内部消耗和最终需求的关系](https://www.pcc.edu/staff/damien-adams1/wp-content/uploads/sites/341/2024/05/HansKevin_Leontief.pdf#page=7) | 先沿工业集聚中的企业购销链辨认原料提供方与使用方，再用投入产出矩阵区分各部门的中间消耗和面向外部的最终需求。 |
+| [核清回收问卷与单题有效作答的人数](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f07377f5-2ced-4d59-a59d-fe3b37800ead.t/zh-CN/1787023155925/transcode/image/119.jpg) | [用分母、不答记录和调查对象限定报告结论](https://jks-ai.bdfz.net/pdf/b9b57499-3594-4ae3-a33b-4c440739c28a#page=161) | 先分清发出、交回与单题有效的问卷数，再在统计结论中交代实际分母和未作答情况，用抽样范围限定能描述的人群。 |
+| [用 a 对 1/m 的图检验反比并解释斜率单位](https://jks-ai.bdfz.net/pdf/708256b6-6f06-4d14-89c7-4df16dfe3b81#page=96) | [解释双自变量回归系数时固定另一变量并检查数据范围](https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=87) | 先在净力固定时解释加速度图的斜率，再在双自变量模型中固定另一变量解释回归系数，并核对数据范围。 |
+| [按所选特征和组数解释无标签聚类](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/25a05882-5bd6-15c4-41a0-1e120fdb1d2a.t/zh-CN/1795595630232/transcode/image/106.jpg) | [用距离分配样本并用组均值更新聚类中心](https://trevorhastie.github.io/ISLR/ISLR%20Seventh%20Printing.pdf#page=403) | 先用同一星点样本改变组数，观察无标签分组如何依赖设定，再用可比较的特征尺度计算距离和更新聚类中心。 |

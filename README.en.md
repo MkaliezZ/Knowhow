@@ -6,7 +6,7 @@ Knowhow is a curriculum knowledge base for Jenny, covering preschool through upp
 
 ## Current coverage
 
-The latest update adds 2 textbook and original-source practice entries in biology. It includes 4 new diagnostic questions and 4 graph links, including 2 across subjects. It adds paired questions to 2 registered placements with a verified page reference.
+The latest update adds four links to upper-secondary mathematics. Geography provides context for input–output models and survey denominators. Physics connects controlled comparisons to multiple regression. Information technology connects exploratory grouping to cluster centroids. [Mathematics study guide](content/standards/math.md#高中统计与建模中的跨学科关系)
 
 The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
 
