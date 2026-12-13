@@ -51745,6 +51745,108 @@
       "unlocks": "physics.distinguish-invisible-radiation-evidence-from-an-untested-dark-spot",
       "strength": "helpful",
       "reason": "按相同开始和结束时刻对齐双列记录，各自计算增量后再比较温升。"
+    },
+    {
+      "prerequisite": "physics.bound-the-visible-field-through-an-opening-from-a-fixed-eye-point",
+      "unlocks": "arts.senior-test-sightlines-through-overlapping-tunnel-book-layers",
+      "strength": "helpful",
+      "reason": "先在固定眼点画出开口两侧的视线，再用同样的边界方法检查隧道书三层镂空从同一位置显露哪些内容。"
+    },
+    {
+      "prerequisite": "physics.distinguish-surface-reflection-from-refraction-of-submerged-object-in-one-view",
+      "unlocks": "arts.senior-test-exhibition-sightlines-and-reflections-at-visitor-height",
+      "strength": "helpful",
+      "reason": "先区分界面反出的光和从界面另一侧进入眼睛的光，再检查玻璃展面中的反光和展品各自沿哪条视线进入眼睛。"
+    },
+    {
+      "prerequisite": "physics.separate-image-formation-by-a-projector-lens-from-redirection-by-a-plane-mirror",
+      "unlocks": "arts.senior-align-dance-and-projection-with-a-rehearsable-trigger",
+      "strength": "helpful",
+      "reason": "先分别找形成投影图样的镜头和改变出光方向的环节，再复核排练中哪些调整影响画面及其落点。"
+    },
+    {
+      "prerequisite": "physics.resolve-a-mechanical-stopwatch-reading-from-both-dials",
+      "unlocks": "math.align-two-melody-time-axes-by-changing-origin-and-time-unit",
+      "strength": "helpful",
+      "reason": "把机械秒表的整分和剩余秒数合成一个连续时间读数，再统一两条旋律记录的时间单位和起点。"
+    },
+    {
+      "prerequisite": "math.ratio-order-normalize-units-simplify",
+      "unlocks": "physics.infer-one-small-length-from-several-identical-parts-without-counting-gaps",
+      "strength": "helpful",
+      "reason": "先把总长度和记录单位统一，再按照“总长度比相同件数”折算单件长度并从总距排除空隙。"
+    },
+    {
+      "prerequisite": "physics.distinguish-below-audible-and-above-audible-sound-from-sound-that-is-simply-weak",
+      "unlocks": "math.compare-an-octave-as-a-frequency-ratio",
+      "strength": "helpful",
+      "reason": "先把声波频率同响度区分开，再用两项频率的比值核对是否相差八度。"
+    },
+    {
+      "prerequisite": "math.group-location-observations-only-with-a-comparable-time-window",
+      "unlocks": "physics.compute-power-over-a-stated-window-including-pauses",
+      "strength": "helpful",
+      "reason": "先明确观测起止时间和统计口径，再把同一个工作窗中做功和停顿的时段一起计入平均功率的分母。"
+    },
+    {
+      "prerequisite": "physics.explain-a-liquid-in-glass-thermometer-reading-by-thermal-expansion-and-calibration",
+      "unlocks": "chemistry.choose-and-validate-a-ph-measurement-method-from-resolution-range-and-calibration",
+      "strength": "helpful",
+      "reason": "温度计的尺度需要已知参考点；进入化学测量后继续核对测量工具的标定、量程与读数分辨能力。"
+    },
+    {
+      "prerequisite": "physics.estimate-battery-energy-from-nominal-voltage-and-ampere-hour-capacity",
+      "unlocks": "chemistry.size-cell-mass-by-both-specific-energy-and-specific-power",
+      "strength": "helpful",
+      "reason": "先把电压和安时量换算成可比较的储能，再分别用待满足的总能量与功率约束反推电池用量。"
+    },
+    {
+      "prerequisite": "physics.calibrate-a-steelyard-with-zero-and-known-loads",
+      "unlocks": "chemistry.read-a-water-colorimetry-calibration-with-blank-interpolation-and-validated-range",
+      "strength": "helpful",
+      "reason": "从空载点和已知量标定建立读数关系，再在比色资料中分别核查空白、标准点和可内插范围。"
+    },
+    {
+      "prerequisite": "science.match-density-mass-and-displaced-volume",
+      "unlocks": "physics.avoid-bubble-water-uptake-and-incomplete-immersion-bias-in-an-irregular-solid-density-measurement",
+      "strength": "helpful",
+      "reason": "先把同一样品的质量与排液体积配成一组，再核查气泡、吸水或没完全浸没会怎样改变体积证据。"
+    },
+    {
+      "prerequisite": "science.infer-local-field-direction-from-compass-records",
+      "unlocks": "physics.isolate-current-caused-compass-deflection-with-off-and-reversed-controls",
+      "strength": "helpful",
+      "reason": "先用小磁针方位记录表示局部磁场方向，再用通断和电流反向两组对照解释偏转记录。"
+    },
+    {
+      "prerequisite": "it.verify-prototype-message-identity-time-and-unit",
+      "unlocks": "physics.preserve-original-observations-when-recomputing-derived-results",
+      "strength": "helpful",
+      "reason": "先保存观测的来源、时间和单位，让复算产生的派生记录还能准确对应同一份未覆盖的原始读数。"
+    },
+    {
+      "prerequisite": "physics.trace-diaphragm-and-coil-motion-to-the-electrical-signal-in-a-dynamic-microphone",
+      "unlocks": "it.senior-size-uncompressed-audio-from-sample-frames-and-bit-depth",
+      "strength": "helpful",
+      "reason": "沿动圈话筒找到声音转成连续电信号的环节，再用同一段声音的时间长度确定数字采样帧数。"
+    },
+    {
+      "prerequisite": "physics.compute-gravity-work-from-height-change-and-explain-path-independence",
+      "unlocks": "geography.compare-tidal-flat-accretion-and-rising-water-level-at-a-common-datum",
+      "strength": "helpful",
+      "reason": "先从使用共同参考零点的两次高度读数求竖直变化，再用一致的高程基准比较滩面和水面的升幅。"
+    },
+    {
+      "prerequisite": "geography.use-satellite-observations-to-discriminate-between-astronomical-claims",
+      "unlocks": "physics.choose-when-a-newtonian-model-is-a-sufficient-approximation",
+      "strength": "helpful",
+      "reason": "从观测能否区分两种天体模型出发，再核查更精确的测量是否要求放宽牛顿近似的使用条件。"
+    },
+    {
+      "prerequisite": "chinese.choose-original-and-secondary-citation",
+      "unlocks": "physics.recover-paper-tape-intervals-by-counting-gaps-not-marks",
+      "strength": "helpful",
+      "reason": "先核对原始记录与后来的解释材料，再回到纸带原始点迹核查复述中的点数和实际计时间隔。"
     }
   ],
   "questions": [
