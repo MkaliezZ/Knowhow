@@ -1,6 +1,6 @@
 # 人教版七年级下册地理逐页选练
 
-本册登记的 40 个知识点均可从原页进入基础题和迁移题。下表列出 38 个印刷页上的 41 个练习入口。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 51 个知识点均有本册印刷原页题组，每组含一题基础题和一题迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 54 页对读西伯利亚的地形、资源和交通分布，解释路线选择。第 64 页从干旱区灌溉出发，分别核算给定情境下的单位面积取水和总取水。
 
@@ -69,3 +69,21 @@
 | [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/117.jpg) | 用冰的位置与流向判断海平面影响 | 从极地海陆与冰层资料出发，按题给位置区分陆冰入海和浮冰变化。 |
 | [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/121.jpg) | 用相同季节比较两极海冰的变化 | 对照同一季节的记录判断海冰面积变化，注明所选时段。 |
 | [第 117 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/122.jpg) | 设计可比较的极地观测与环境保护方案 | 结合极地环境与保护要求，核对观测方案的季节、尺度和干扰。 |
+
+## 美洲国家与极地的图表、时间和尺度补充选练
+
+同册补充 11 组练习，按空间范围、统计单位和时间辨认原图和题给资料的用途。表中采用印刷页，国家平台图序大 5。
+
+| 印刷页 | 知识点 | 练习依据 |
+| --- | --- | --- |
+| [第 91 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/96.jpg) | 区分移民街区的实例与全国人口统计 | 第91页正文用人口与移民资料介绍美国，并用图10.2的旧金山唐人街照片呈现一处街区实例。 |
+| [第 94 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/99.jpg) | 从农场专门化材料分开比较劳动效率与单位面积产出 | 第94页思与学栏说明专门化大农场的规模与机械化优势，并区分劳动和物力投入。 |
+| [第 95 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/100.jpg) | 把玉米带材料分别配到生长、机械化和市场 | 第95页的活动将玉米带的形成条件分成适合生长、机械化程度高和市场广阔三个分支。 |
+| [第 97 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/102.jpg) | 先核人均与年份，再判断资源消耗总量 | 第97页图10.8分项比较2020年美国与世界人均石油、天然气、用电和用水量。 |
+| [第 100 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/105.jpg) | 把文化来源地和今日活动地画在地图上 | 第100页图10.11以巴西狂欢节、足球和桑巴舞为例，区分文化的来处与在巴西的具体表现。 |
+| [第 101 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/106.jpg) | 用巴西农矿产品时间轴辨认主导活动的先后 | 第101页图10.12按世纪列出巴西早期不同农矿产品的生产活动，包括木材、采矿和咖啡。 |
+| [第 103 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/108.jpg) | 用标明年份的巴西大豆分布资料判断产区扩展 | 第103页图10.16给出2020年巴西大豆主产区，活动文字另说明较早时期种植集中在南部。 |
+| [第 104 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/109.jpg) | 给雨林的涵养水源、保土和供给作用分别找指标 | 第104页图10.17分别列亚马孙雨林的涵养水源、保护土壤、生境和资源供给等效益。 |
+| [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/116.jpg) | 把极地的年降水量和原有冰雪覆盖分别记录 | 第111页用年降水量和冰封状况描述极地，并用气温、降水和风速等各自的指标比较南北两极。 |
+| [第 113 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/118.jpg) | 按极地对照表分开填写纬度范围、海陆格局和气候 | 第113页表11.1用纬度和范围、海陆分布、气候、代表性动物四种项目组织两极的对比。 |
+| [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/119.jpg) | 按极地问题选冰层测厚资料或分层历史记录 | 第114页图11.5分别用冰层厚度的反射测量和冰芯记录解释两类极地科考问题。 |

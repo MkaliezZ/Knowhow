@@ -106,7 +106,7 @@
 
 ## 选择性必修4 戏剧创编与表演
 
-本册主编郝戎。全书 98 个电子页，16 个编号课次关联 16 个知识点和 32 道诊断题。[国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d2ce0a2b-d0b0-4019-952a-6b5470dd5e34&catalogType=tchMaterial&subCatalog=dzjc) · [印本目录](https://media.keben.app/cc6733525df67322a3bf14eb8503db2026f20ef8b7b90c1da2bc4d334fb132eb.pdf#page=6)
+本册主编郝戎。全书 98 个电子页，16 个编号课次关联 16 个知识点。保留原有 32 道诊断题，另为每课增设两道原页选练。[国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d2ce0a2b-d0b0-4019-952a-6b5470dd5e34&catalogType=tchMaterial&subCatalog=dzjc) · [印本目录](https://media.keben.app/cc6733525df67322a3bf14eb8503db2026f20ef8b7b90c1da2bc4d334fb132eb.pdf#page=6)
 
 课堂取证可保留标注角色目标和舞台提示的排练本，用同场复排检验台词、行动及换场的修改。
 
@@ -128,6 +128,29 @@
 | 经典诞生与创演 | [73 · 经典剧本的研读](https://media.keben.app/cc6733525df67322a3bf14eb8503db2026f20ef8b7b90c1da2bc4d334fb132eb.pdf#page=80) | 印刷第73—77页再读剧本，以“鲁贵说鬼”片段核对人物、事件和动作目的。两题要求把角色转述与当场可验证的舞台事实分开记录。 |
 | 经典诞生与创演 | [78 · 戏剧片段的排演](https://media.keben.app/cc6733525df67322a3bf14eb8503db2026f20ef8b7b90c1da2bc4d334fb132eb.pdf#page=85) | 印刷第79—82页重排经典片段，特别分析鲁贵拉拢不成后怎样改变手段影响四凤。两题检验目标不变时改换策略，以及怎样从动作验证策略差别。 |
 | 经典诞生与创演 | [83 · 舞台的综合魅力](https://media.keben.app/cc6733525df67322a3bf14eb8503db2026f20ef8b7b90c1da2bc4d334fb132eb.pdf#page=90) | 印刷第83—86页组建剧组，明确各部门职责，并从连排、彩排走到正式演出。两题检查新版调度的交接验收和部门共用人员的时段冲突。 |
+
+## 戏剧创编与表演的原页选练
+
+四个单元的十六课均可从原页另选一组基础和迁移题。选择艺术、高中和本册，按活动名进入。题目使用自编情节、分镜与排演记录，练习从动作和台词判断人物意图。
+
+| 原课 | 印刷页／平台图号 | 选练活动 | 原页依据 |
+| --- | --- | --- | --- |
+| 戏剧源起 | [2／9](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/9.jpg) | 在庆典记录中找出扮演者和观看者 | 原页讨论重现生活场景时表演者与欣赏者的分化。 |
+| 创作规律 | [9／16](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/16.jpg) | 让共同规则使双方不得不改变行动 | 原页把游戏规则视为情境，讨论角色怎样判断和适应对方的反应。 |
+| 表演素质 | [14／21](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/21.jpg) | 用复述证明演员仍在处理角色信息 | 原页在干扰阅读后要求复述所读内容，以检验持续注意。 |
+| 创作方法 | [17／24](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/24.jpg) | 让开场物件交代人物正处于什么情境 | 原页指出规定情境与组织戏剧动作是塑造人物的方法。 |
+| 表演特性 | [27／34](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/34.jpg) | 让拟人角色的动作保留物品的特征 | 原页从物品外形和基本属性出发设计拟人化表现。 |
+| 戏剧台词 | [32／39](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/39.jpg) | 用听者回写检查快口台词的语节 | 原页要求快口吐字清楚，借语节与轻重传达层次。 |
+| 戏剧形体 | [37／44](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/44.jpg) | 校对镜像分镜里的方向、距离与情绪 | 原页双人镜像练习强调造型对应与情感传达。 |
+| 表演空间 | [40／47](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/47.jpg) | 按观众所在方向核查关键物件能否被看见 | 原页比较伸出式与环形舞台的观众分布。 |
+| 选择生活中的素材 | [47／54](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/54.jpg) | 用多次通话记录区分人物习惯和环境反应 | 原页用不同人物打电话时的生活细节训练观察。 |
+| 创编中的仔细推敲 | [54／61](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/61.jpg) | 从校园见闻中提取可表演的选择 | 原页借校园生活题板组织经历与创作素材。 |
+| 课本剧的改编妙想 | [59／66](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/66.jpg) | 把叙述者知道的事放进观众能读懂的情节 | 原页用改编表归纳事件、人物、道具与空间。 |
+| 排演中的精雕细琢 | [62／69](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/69.jpg) | 结合情节变化检验排演本写出的主题 | 原页把提炼主题、梳理情节和分析人物并列为排演准备。 |
+| 剧本的诞生过程 | [69／76](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/76.jpg) | 核对作者经历、创作说明与剧本之间的联系 | 原页将剧作家的生活观察与时代背景联系起来讨论创作。 |
+| 经典剧本的研读 | [75／82](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/82.jpg) | 把动作提示和人物声称的往事分栏记录 | 原页剧本片段中既有当场动作提示，也有人物讲述的往事。 |
+| 戏剧片段的排演 | [81／88](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/88.jpg) | 从对方反应判断角色何时改换手段 | 原页分析角色在原有手段失效后怎样改变戏剧动作。 |
+| 舞台的综合魅力 | [84／91](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d2ce0a2b-d0b0-4019-952a-6b5470dd5e34.t/zh-CN/1787023137477/transcode/image/91.jpg) | 让部门职责在连排记录里相互对应 | 原页安排填写剧组职责表并在连排时检查不同片段的衔接。 |
 
 ## 选择性必修5 影视与数字媒体艺术实践
 

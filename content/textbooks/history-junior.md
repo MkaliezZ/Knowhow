@@ -2,15 +2,15 @@
 
 在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
 
-六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。按同册、知识点、原页地址和题对去重，共 769 项活动，使用 1,517 道不同的题。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。按同册、知识点、原页地址和题对去重，共 792 项活动，使用 1,563 道不同的题。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
 
 | 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 | 本册在库点 | 已配本册题组 | 待配知识点 |
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
-| [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 114 | 106 | 106 | 0 |
+| [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 126 | 118 | 118 | 0 |
 | [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 136 | 125 | 125 | 0 |
 | [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 118 | 116 | 116 | 0 |
 | [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 138 | 128 | 128 | 0 |
-| [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 123 | 117 | 117 | 0 |
+| [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 134 | 128 | 128 | 0 |
 | [九年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=b21d337a-5bd5-4753-a515-013eb789656c&contentType=assets_document&subCatalog=tchMaterial) | 23 | 0 | 109–110 | 140 | 135 | 135 | 0 |
 
 八下的土地改革统计、五个自治区的成立年月和改革开放以来的居民生活图表，还可按原课与具体材料选择。[八下按印刷页选练](history-junior-eight-lower.md#从图表与史料核对改革进程)
@@ -475,3 +475,22 @@
 | 第20课 三国两晋南北朝时期的科技与文化 | [114／119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/119.jpg) | 沿算筹表读数位并识别空位 |
 
 [八下交通图、科技文化史料和校史调查选练](history-junior-eight-lower.md#交通图科技文化史料和校史调查选练)
+
+## 七年级上册第三单元的秦汉地图、时间线与史料
+
+本单元补充 12 组基础与迁移题，区分时间线的年份与图上间距、器物原件与图像解释、历史地图中的古今符号以及史料的适用范围。国家平台图序比纸书印刷页大 5。
+
+| 印刷页 | 知识点 | 练习依据 |
+| --- | --- | --- |
+| [第 51 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/56.jpg) | 用秦汉年表标出的年份核对时间间隔 | 第51页单元导入列出西汉建立、张骞第一次出使西域、东汉建立、黄巾起义的年份，图上标记说明事件顺序。 |
+| [第 57 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/62.jpg) | 把兵马俑个体的可见特征和俑坑范围分开取证 | 第57页知识拓展并列秦始皇陵外景、两件有单独标注的陶俑照片以及俑坑和出土遗物的发掘说明。 |
+| [第 63 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/68.jpg) | 把西汉瓦当题字的寓意与实际结果分开 | 第63页课首展示两块题有“汉并天下”和“与天久长”的西汉瓦当，区分建筑构件和文字寓意。 |
+| [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/70.jpg) | 对照《汉书》的恢复记述与手工业实物 | 第65页材料研读引《汉书·景帝纪》叙述汉初休养与后续社会状况。同页的西汉漆器和陶仓图分别提供工艺和器物线索。 |
+| [第 66 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/71.jpg) | 从马王堆汉墓的多类遗物提取对应证据 | 第66页知识拓展同时交代马王堆墓葬身份和漆器、丝织品、帛画及简帛文献，并展示素纱单衣和帛画图。 |
+| [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/73.jpg) | 用刺史材料区分巡察记录和地方直接施政 | 第68页相关史事介绍十三州部和刺史代表朝廷巡视、监察的职责，正文并列其他中央管理地方的措施。 |
+| [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/76.jpg) | 按西汉形势图图例区分驻所符号和不同年代的边界线 | 第71页西汉形势图分别标注郡级驻所、当时政权边界和今国界，并给出若干古地名与今天位置的对照。 |
+| [第 72 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/77.jpg) | 用察举制材料辨认推荐、考察与授官三个环节 | 第72页知识拓展先谈西汉早期的地方推荐，再说明汉武帝时期制度化的推荐、考察与授官。 |
+| [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/82.jpg) | 从击鼓说唱俑辨认可见姿态和待核的演出内容 | 第77页课后活动以四川出土的东汉击鼓说唱俑为对象，要求查阅资料写解说词。 |
+| [第 78 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/83.jpg) | 把玉门关遗址的地点证据和出使图像的叙事分开 | 第78页并列玉门关遗址照片、位置说明和张骞出使西域的敦煌壁画图像，正文另给出发时点。 |
+| [第 85 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/90.jpg) | 把造纸想象图和出土纸张分别标为两类证据 | 第85页的造纸图在图注中明确标为想象图，正文另讨论纸在书写和典籍流传中的作用。 |
+| [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/94.jpg) | 从汉赋与乐府诗的题材区分文学证据的用途 | 第89页知识拓展介绍汉赋题材和写法，并区分乐府创建的歌辞与搜集整理的民间歌辞。 |

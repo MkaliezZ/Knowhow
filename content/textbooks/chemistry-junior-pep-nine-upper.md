@@ -1,6 +1,6 @@
 # 人教版九年级上册化学逐页选练
 
-本册已登记的 105 个知识点均有同页基础题与迁移题，共 108 个原页活动，分布在 78 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
+本册已登记的 117 个知识点均有同页基础题与迁移题，共 120 个原页活动，分布在 86 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 辨认氧化物先看样品是不是一种化合物，再数元素种类。读相对原子质量时，要找出用于比较的质量基准。比较沸点时，先读表头注明的压强。
 
@@ -203,3 +203,22 @@
 | [第 23 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/30.jpg) | 保留修订痕迹并从原始记录复算报告 | 第23页报告格式把日期、观察记录与分析结论等内容分开，也要求系统记录变化阶段。 |
 | [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/33.jpg) | 为整理报告的每个问题配对对应类型的证据 | 单元整理图分别列出问题和假设、证据、结论，分析与推理把证据连到结论。 |
 | [第 27 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/34.jpg) | 保留不合预期的观察并用复核记录决定是否计入统计 | 复习题给出与学生预期不一致的观察，让学生辨认可接受的报告、解释和向教师求证方式。 |
+
+## 第四单元自然界的水原页选练
+
+第四单元新增十二组基础题和迁移题。题内资料用虚构水量账本、指标和粒子式，练习对齐分母和记录范围，再比较粒子类型、化学式及元素质量比。款目可在九年级上册选择“第四单元自然界的水原页选练”。
+
+| 印刷页／国家平台图号 | 原栏目 | 选练任务 |
+| --- | --- | --- |
+| [83／90](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/90.jpg) | 课题1 水资源及其利用 | 补齐人口后再从人均水量判断总量 |
+| [84／91](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/91.jpg) | 课题1 水资源及其利用 | 统一区域边界后读调配前后水量账本 |
+| [85／92](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/92.jpg) | 课题1 水资源及其利用 | 水质记录各有指标，只报告各自支持的变化 |
+| [90／97](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/97.jpg) | 课题1 水资源及其利用 | 把节水提示与能核实效果的纸面记录对应 |
+| [95／102](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/102.jpg) | 课题2 水的组成 | 在元素集合相同的粒子图里数清物质种类 |
+| [97／104](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/104.jpg) | 课题3 物质组成的表示 | 核对单质的化学式应写元素符号还是分子下标 |
+| [98／105](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/105.jpg) | 课题3 物质组成的表示 | 辨认相同最简原子比能确定什么、还缺什么 |
+| [99／106](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/106.jpg) | 课题3 物质组成的表示 | 用具体化合物从多价表中确定所用的价 |
+| [102／109](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/109.jpg) | 课题3 物质组成的表示 | 展开括号组后再按元素核对相对质量 |
+| [104／111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/111.jpg) | 第四单元 整理与提升 | 给化学式说明分别标宏观、微观、定性与定量 |
+| [105／112](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/112.jpg) | 第四单元 整理与提升 | 同时用元素种数与原子总数筛选分子式 |
+| [106／113](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/113.jpg) | 第四单元 整理与提升 | 等质量样品先用元素质量比分配份额，再比较 |
