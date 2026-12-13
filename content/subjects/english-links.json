@@ -16579,6 +16579,18 @@
       "unlocks": "english.pep-starting-line-g2l-explain-a-story-refusal-using-earlier-work-and-choices",
       "strength": "helpful",
       "reason": "语文用前一件事为后一个事件找原因，英语可沿用来找角色拒绝后续加入的前文依据。"
+    },
+    {
+      "prerequisite": "english.drama-track-audience-knowledge-and-character-knowledge",
+      "unlocks": "english.spoken-story-infer-next-event-from-clues-and-causal-chain",
+      "strength": "helpful",
+      "reason": "先确认是谁听到悬赏以及听到前已经答应了什么，再用信息变化解释该角色接下来可能做的事。"
+    },
+    {
+      "prerequisite": "english.spoken-story-infer-next-event-from-clues-and-causal-chain",
+      "unlocks": "chinese.translate-dramatic-intention-into-performable-stage-directions",
+      "strength": "helpful",
+      "reason": "听出角色改变主意的缘由后，把后续可能的行动改写成演员能执行的走位或动作提示。"
     }
   ],
   "questions": []

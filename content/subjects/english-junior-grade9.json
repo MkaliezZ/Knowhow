@@ -41514,6 +41514,21 @@
             "english.spoken-story-infer-next-event-from-clues-and-causal-chain.jijiao9-upper-review-arts-listen-character-choice-basic",
             "english.spoken-story-infer-next-event-from-clues-and-causal-chain.jijiao9-upper-review-arts-listen-character-choice-transfer"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "Drama 1 The Nine-Coloured Deer",
+          "chapter": "Drama 1 · Act 2 Scenes 2–3 · 听出台词改变决定的线索并推测下一步",
+          "location": "印刷第 62 页 · 2024 年审定本公开书影。按第二场的悬赏和男子选择，推测第三场的带路行动。",
+          "reference": "https://q1.itc.cn/q_70/images01/20261020/fb05d6bd66c84bc29586ce9d0c68431a.jpeg",
+          "reader": "https://www.sohu.com/a/1090222739_122740674",
+          "diagnostic_questions": [
+            "english.spoken-story-infer-next-event-from-clues-and-causal-chain.r165-nine-p62-basic",
+            "english.spoken-story-infer-next-event-from-clues-and-causal-chain.r165-nine-p62-transfer"
+          ]
         }
       ]
     },
@@ -106278,6 +106293,42 @@
       "correct": 1,
       "hint": "把感谢对象做过的事和自己确实观察到的结果都写进去。",
       "feedback": "第二句保留原记录的帮助和个人收获，没有扩大到全班成绩。"
+    },
+    {
+      "id": "english.spoken-story-infer-next-event-from-clues-and-causal-chain.r165-nine-p62-basic",
+      "topic": "english.spoken-story-infer-next-event-from-clues-and-causal-chain",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "听录音。哪条消息让 Nia 转向小组重新商量展示时间？",
+      "options": [
+        "The mural was still covered on Friday.",
+        "Groups ready today could stay on stage longer.",
+        "The group had already shown the mural yesterday.",
+        "The manager said that Friday's show was cancelled."
+      ],
+      "correct": 1,
+      "hint": "先听原约定，再听 Then 后新增的安排。",
+      "feedback": "管理员说今天准备好的小组可以有更长的舞台时间。这条新消息促使 Nia 向同伴询问能否提前展示。",
+      "audio": "english-pep9-lower-deer-listen-basic.wav"
+    },
+    {
+      "id": "english.spoken-story-infer-next-event-from-clues-and-causal-chain.r165-nine-p62-transfer",
+      "topic": "english.spoken-story-infer-next-event-from-clues-and-causal-chain",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "听录音。故事停在 Ravi 拿起模型走向侧门时。哪项后续得到现有线索支持？",
+      "options": [
+        "Ravi may meet his teacher there and try to enter with the teacher.",
+        "Ravi has already delivered the model through the locked door.",
+        "Ravi must take the model back because no teacher can meet him.",
+        "Ravi can use the door alone as soon as he reaches it."
+      ],
+      "correct": 0,
+      "hint": "听到哪位老师能帮忙？进入侧门还有什么条件？",
+      "feedback": "侧门须有老师陪同，科学老师提出在门旁会合。Ravi 可能照此做，是否成功送达仍要听后续。",
+      "audio": "english-pep9-lower-deer-listen-transfer.wav"
     }
   ]
 }

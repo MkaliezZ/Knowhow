@@ -19731,6 +19731,21 @@
             "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r143-noaa-ocean-2019-leg2-basic",
             "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.q4"
           ]
+        },
+        {
+          "name": "美国国家海洋和大气管理局 NOAA（科考案例）",
+          "volume": "Ocean Exploration",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Multibeam Sonar",
+          "chapter": "Seafloor Mapping · 印刷第 1 页 · 按覆盖尺度安排测绘、潜器影像和取样",
+          "location": "NOAA Ocean Exploration《Multibeam Sonar》印刷第 1 页比较同一组海山的卫星测高图与多波束图，正文把区域测绘安排在潜器影像和样品采集之前。第 2 页与已登记技术页采用相同的测绘范围和分辨率说明。",
+          "reference": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/multibeam-sonar-fact-sheet.pdf#page=1",
+          "reader": "https://oceanexplorer.noaa.gov/lesson/seafloor-mapping-3d-multibeam-sonar/",
+          "diagnostic_questions": [
+            "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.noaa-ocean-exploration-multibeam-r165-basic",
+            "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.noaa-ocean-exploration-multibeam-r165-transfer"
+          ]
         }
       ]
     },
@@ -22485,6 +22500,21 @@
           "diagnostic_questions": [
             "geography.earthquake-early-warning-after-origin-versus-long-term-hazard.r143-usgs-shakealert-cirreport-basic",
             "geography.earthquake-early-warning-after-origin-versus-long-term-hazard.q3"
+          ]
+        },
+        {
+          "name": "美国地质调查局（专题原始资料）",
+          "volume": "ShakeAlert",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "Earthquake early warning · PDF 第 1 页 · 从传感器和推送记录核对当地的预警提前量",
+          "location": "USGS Fact Sheet 2023–3033 原件无印刷页码，PDF 文件第 1 页图 1 标出 P 波、S 波、处理中心和推送合作方，并指向已登记服务所链接的 ShakeAlert 项目。",
+          "reference": "https://pubs.usgs.gov/fs/2023/3033/fs20233033.pdf#page=1",
+          "reader": "https://pubs.usgs.gov/publication/fs20233033",
+          "diagnostic_questions": [
+            "geography.earthquake-early-warning-after-origin-versus-long-term-hazard.usgs-shakealert-factsheet-r165-basic",
+            "geography.earthquake-early-warning-after-origin-versus-long-term-hazard.usgs-shakealert-factsheet-r165-transfer"
           ]
         }
       ]
@@ -49151,6 +49181,30 @@
       "unlocks": "geography.choose-city-pairs-to-assess-one-climate-factor-with-remaining-differences-noted",
       "strength": "helpful",
       "reason": "在科学对比实验中只主动改变一个因素，转到城市资料时尽量靠近其它条件，同时说明无法控制的差异。"
+    },
+    {
+      "prerequisite": "geography.surface-water-sampling-site-time-and-mixing-design",
+      "unlocks": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+      "strength": "helpful",
+      "reason": "先按目标和对照区设计水样站点，再用相同的选点原则安排海底近景调查，并注明每条潜器路线能代表的范围。"
+    },
+    {
+      "prerequisite": "physics.separate-using-an-echo-to-infer-an-object-from-using-sound-to-transfer-energy",
+      "unlocks": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+      "strength": "helpful",
+      "reason": "先分辨声回波可以提供哪些信息，再用回波构成地形证据，并把需要近底影像或样品回答的问题单独列出。"
+    },
+    {
+      "prerequisite": "geography.earthquake-magnitude-intensity-and-site-evidence",
+      "unlocks": "geography.earthquake-early-warning-after-origin-versus-long-term-hazard",
+      "strength": "helpful",
+      "reason": "先区分一次地震的震级和不同地点的震动记录，再按各站实际震动起点分别核对消息有没有提前。"
+    },
+    {
+      "prerequisite": "math.signed-subtraction-add-opposite-of-subtrahend",
+      "unlocks": "geography.earthquake-early-warning-after-origin-versus-long-term-hazard",
+      "strength": "helpful",
+      "reason": "先会计算带号的差，再以各站较强震动开始时刻减去消息送达时刻，解释结果为零或为负的含义。"
     }
   ],
   "questions": [
@@ -117601,6 +117655,70 @@
       "feedback": "甲乙的沿海和内陆对比分明，纬度海拔近似；山脉等未说明条件仍可能影响，报告中应留作待查。",
       "transfer": true,
       "type": "choice"
+    },
+    {
+      "id": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.noaa-ocean-exploration-multibeam-r165-basic",
+      "topic": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+      "type": "choice",
+      "prompt": "NOAA 事实页并列同一组海山的卫星测高图和多波束测绘图。两图都显示山体，只有后者清楚画出相邻山脊。哪条记录忠实于这两幅图？",
+      "options": [
+        "卫星测高图中没有画出细山脊，说明调查海域没有山脊。",
+        "多波束图有更多细节，可以凭颜色确定每个坡面的岩石成分。",
+        "在这组海山的两幅图中，多波束图提供了更细的地形线索。"
+      ],
+      "correct": 2,
+      "hint": "先比较同一地物的地形细节，再检查记录有没有把图外证据写进去。",
+      "feedback": "两图覆盖的是同一组海山，细节差异可以比较。岩石成分需要另有影像或样品等证据。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.noaa-ocean-exploration-multibeam-r165-transfer",
+      "topic": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+      "type": "choice",
+      "prompt": "某班用多波束图分出三条平行海山山脊。地图提示每条都有陡坡和缓坡，研究问题是同一类可见附着生物在陡坡和缓坡的出现情况是否不同。虚构调查最多有六段等长潜器路线。怎样安排能在三条山脊内都形成可比较的记录？",
+      "options": [
+        "选一条山脊的陡坡拍摄，再用其余两条山脊的地形颜色补出附着生物数量。",
+        "每条山脊各设一段陡坡和一段缓坡路线，统一可见范围和记录方法。",
+        "把六段路线全部放在图上颜色最亮的一条山脊，随后报告三条山脊结果。"
+      ],
+      "correct": 1,
+      "hint": "逐条查看山脊有没有同时留下两种坡度的影像证据。",
+      "feedback": "每条山脊各有陡坡与缓坡记录，可以在山脊内部对照。统一观察方法，结论限于实际观测的路线。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.earthquake-early-warning-after-origin-versus-long-term-hazard.usgs-shakealert-factsheet-r165-basic",
+      "topic": "geography.earthquake-early-warning-after-origin-versus-long-term-hazard",
+      "type": "choice",
+      "prompt": "图 1 把传感器、处理中心和推送合作方列成三环。一份课堂日志只记下传感器检测到首达波的时刻，缺少合作方推送和本地震动记录。哪句可以写进报告？",
+      "options": [
+        "已经收到传感器记录，因此当地至少提前十秒收到消息。",
+        "只有等当地强震动开始，台站才可能检测到首达波。",
+        "地震已开始，台站已有检测记录。当地有没有提前收到消息还需补查。"
+      ],
+      "correct": 2,
+      "hint": "找出日志真的记录了哪一环，再看本地提前量还需要哪些时刻。",
+      "feedback": "台站检测说明有已发生地震的观测；预警提前量还需要该地消息送达和明显震动开始的时间。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.earthquake-early-warning-after-origin-versus-long-term-hazard.usgs-shakealert-factsheet-r165-transfer",
+      "topic": "geography.earthquake-early-warning-after-origin-versus-long-term-hazard",
+      "type": "choice",
+      "prompt": "以一次虚构地震的起震时刻为第 0 秒。东站手机消息第 12 秒到，录像只允许把较强震动开始定在第 12–15 秒；西站消息也于第 12 秒到，记录把较强震动开始定在第 8–11 秒。哪项结论可由记录推出？",
+      "options": [
+        "两站收到消息的时间相同，因此当地预警时间相同。",
+        "东站可确定得到至少 3 秒预警，西站可确定得到 1 秒预警。",
+        "东站可能同时收到或最多提前 3 秒；西站的消息晚于较强震动开始。"
+      ],
+      "correct": 2,
+      "hint": "分别用当地较强震动的可能开始时刻减去第 12 秒。",
+      "feedback": "东站的差值是 0–3 秒，西站是 −4 到 −1 秒。记录只能说明这次地震与两个站点的时间关系。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

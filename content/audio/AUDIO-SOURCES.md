@@ -4215,3 +4215,11 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 ## 人教一年级起点英语二年级下册 Seasons 四季听辨
 
 14 段 `english-starting-line-g2l-seasons-*.wav` 使用 Knowhow 原创脚本，通过 Windows SAPI 通用英语语音 Microsoft Zira Desktop 直接写出单声道、16,000 Hz、16 位 PCM WAV。每段对应一道听辨题。
+
+## 人教初中英语九年级下册戏剧情节推断
+
+这两段英语听力为 Knowhow 独立编写，使用 Windows SAPI 的 Microsoft Zira Desktop 通用语音直接生成。文件采用单声道 16 kHz、16 位 PCM。
+
+- `english-pep9-lower-deer-listen-basic.wav` Nia agreed to keep the new mural covered until Friday. Then the show manager said that any group ready today could have a longer time on stage. Nia turned to her group and asked if they could show the mural a day early.
+
+- `english-pep9-lower-deer-listen-transfer.wav` Ravi promised to deliver the club model by four, but the side door was locked. Students could use that door only if a teacher was with them. His science teacher called and offered to meet him by the door. Ravi picked up the model and walked towards it.

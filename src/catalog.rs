@@ -5030,6 +5030,7 @@ mod tests {
                 (("Drama 1", "Act 2 Scene 1"), 61),
                 (("Drama 1", "Act 2 Scene 2"), 62),
                 (("Drama 1", "Act 2 Scene 3"), 62),
+                (("Drama 1", "Act 2 Scenes 2–3"), 62),
                 (("Drama 1", "Act 3"), 63),
                 (("Drama 2", "Act 1 Scene 1"), 66),
                 (("Drama 2", "Act 1 Scene 2"), 66),
@@ -5041,7 +5042,7 @@ mod tests {
                 (("Drama 2", "Act 3 Scene 2"), 72),
             ])
         );
-        assert_eq!(printed, 134);
+        assert_eq!(printed, 135);
         assert_eq!(supplemental, 21);
         assert_eq!(
             supplemental_pages,

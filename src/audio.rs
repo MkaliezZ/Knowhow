@@ -5161,6 +5161,8 @@ pub fn wav(name: &str) -> Option<&'static [u8]> {
         "english-junior-instructions-02.wav",
         "english-listen-map-01.wav",
         "english-listen-map-02.wav",
+        "english-pep9-lower-deer-listen-basic.wav",
+        "english-pep9-lower-deer-listen-transfer.wav",
         "english-oral-story-chain-01.wav",
         "english-oral-story-chain-02.wav",
         "english-pep7-lower-check-unchanged-spelling-and-changed-read-vowel-basic.wav",

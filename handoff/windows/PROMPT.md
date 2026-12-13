@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 8,958 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 143 个缺口。其余八门普通学科有 917 个在库点待配，其中艺术有 330 个，科学有 128 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 8,958 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 140 个缺口。其余八门普通学科有 917 个在库点待配，其中艺术有 330 个，科学有 128 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、地理、科学增加 12 个选练入口。英语从九下戏剧原页练习听出人物决定改变的原因，地理对照机构原件解释地震预警和海底测绘证据，科学在旧版一上原书补配观察、材料和工具题组。新增 24 道诊断题和 23 条图谱关系，其中 12 条跨学科。补齐已登记的 12 处册次题组缺口。 [九下英语戏剧听辨](../../content/textbooks/english-junior-pep-grade9-lower.md) · [高中地理原始资料](../../content/textbooks/geography-senior-surveys-and-environment.md) · [旧版一上科学](../../content/textbooks/science-pep-hubei-grade1-upper-legacy.md)
 
 物理、地理、科学增加 19 个选练入口。物理补八下机械和能量的证据读法，地理补现行原页图表判读，科学核对旧版二上原书题组。新增 15 个知识点、38 道诊断题和 45 条图谱关系，其中 20 条跨学科。补齐已登记的 4 处册次题组缺口。 [人教八下物理](../../content/textbooks/physics-junior-pep-eight-lower.md) · [人教八上地理](../../content/textbooks/geography-junior-pep-eight-upper.md) · [人教鄂教版科学旧版二上](../../content/textbooks/science-pep-hubei-grade2-upper-legacy.md)
 
