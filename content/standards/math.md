@@ -16,6 +16,8 @@
 
 苏教四上《度量衡的故事》原页第89–93页有6项选练。学生按计量对象给古单位分类，读战国同名量器表，并在换算历代尺长时保留近似值。 [苏教四上原页选练](../textbooks/math-primary-sujiao-four-upper-measures.md)
 
+北师大版高中数学必修第二册第二章“平面向量及其应用”有 10 组原页选练，包含向量运算、基底与坐标、数量积及解三角形。 [平面向量原页选练](../textbooks/math-senior-bnu-second-volume-plane-vectors.md)
+
 北师大版高中数学必修第一册的第六章有 12 项高一统计选练，依次练调查抽样、频率分布与数据的数字特征。 [统计原页选练](../textbooks/math-senior-bnu-first-volume-statistics.md)
 
 人教A版历史选修4-2《矩阵与变换》本册28个已登记点中，27个已有原页双题，涵盖平面变换、复合、逆矩阵和特征向量。三维偏置平面反射新增[独立期刊原页练习](../textbooks/math-senior-historical-and-extension.md#空间偏置平面反射与均匀分布上界)，旧册待配记录保留。 [矩阵与变换原页选练](../textbooks/math-senior-pep-a-matrices-and-transformations.md)

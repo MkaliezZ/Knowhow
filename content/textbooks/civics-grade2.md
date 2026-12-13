@@ -91,3 +91,23 @@
 原件为国家平台同一册修订教材，官方封面可见2024审核标识；正文按平台版本1772437269831核对，印刷页加5为图序。可见版权页未填写出版年月和印次，不按下载日期推定。2025修订课标印刷第19页的自然保护要求、第20页的勤俭要求用于对应题证，并不增加本册活动计数。
 
 本组不减少旧册次缺口。二下的“国名与国家制度”仍无对应教材说明；全科其余四处仍待合适原页，全部旧定位保持。
+
+## 二年级上册第二单元班级生活原页选练
+
+第二单元新增十一组原页选练。每组含基础题与迁移题，按道德与法治、小学、二年级上册筛选，选择“第二单元班级生活原页选练”。题面使用虚构班级的纸卡、记录或短对话。
+
+按同册登记知识点核对，已配同版基础与迁移题为 17 个，加入本批后为 28 个。
+
+| 印刷页／国家平台图号 | 原课 | 选练活动 |
+| --- | --- | --- |
+| [18／23](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6.t/zh-CN/1787022987818/transcode/image/23.jpg) | 第5课 这是我们班 | 先说清两条意见，再找能一起做的事 |
+| [19／24](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6.t/zh-CN/1787022987818/transcode/image/24.jpg) | 第5课 这是我们班 | 用大家看得懂的一个信号一起开始 |
+| [20／25](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6.t/zh-CN/1787022987818/transcode/image/25.jpg) | 第5课 这是我们班 | 接着伙伴做过的一部分把事情做完整 |
+| [22／27](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6.t/zh-CN/1787022987818/transcode/image/27.jpg) | 第6课 班级生活有规则 | 把看到的事和班级约定的时间、地点对准 |
+| [23／28](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6.t/zh-CN/1787022987818/transcode/image/28.jpg) | 第6课 班级生活有规则 | 把小组的提议和全班已经定下的约定分开 |
+| [24／29](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6.t/zh-CN/1787022987818/transcode/image/29.jpg) | 第6课 班级生活有规则 | 试读班级规则卡，找出还没说明的情况 |
+| [26／31](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6.t/zh-CN/1787022987818/transcode/image/31.jpg) | 第7课 我是班级值日生 | 把值日分工和同伴随口托办的事分开 |
+| [27／32](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6.t/zh-CN/1787022987818/transcode/image/32.jpg) | 第7课 我是班级值日生 | 没有看清先保留待核栏，再补齐值日记录 |
+| [28／33](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6.t/zh-CN/1787022987818/transcode/image/33.jpg) | 第7课 我是班级值日生 | 夸值日同学时说出做了什么、帮助了谁 |
+| [30／35](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6.t/zh-CN/1787022987818/transcode/image/35.jpg) | 第8课 我为班级作贡献 | 从几个人的小行动找到班级共同变化 |
+| [32／37](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cfdc0cbb-d23a-4b1d-ab28-a4d59b991dc6.t/zh-CN/1787022987818/transcode/image/37.jpg) | 第8课 我为班级作贡献 | 喜欢的岗位已满时，用自己的长处另找合适分工 |

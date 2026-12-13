@@ -12,7 +12,7 @@
 
 ## 按原页补练
 
-本册登记 139 个知识点，均有本版原页的基础题与迁移题。下表列出 20 项原页补练。
+本册登记 149 个知识点，均有本版原页的基础题与迁移题。下表列出 20 项原页补练。
 
 | 教材栏目和印刷页 | 学习任务 |
 | --- | --- |
@@ -288,3 +288,20 @@
 | Unit 4 · [印刷86／原图95](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/95.jpg) | 在英文最高级中保留 hot 限定的比较组。 |
 
 健康宣传册给出具体建议，缺少用记录调整个人习惯计划的步骤。海深示意图提供纵向深度数值，缺少测量平面距离用的地图比例尺。这两项原有册次缺口继续保留。
+
+## Unit 2 Stay Healthy · 对话、故事和资料册
+
+这十组练习各含一道基础题和一道迁移题。读对话时把原因记在说话人名下，读故事时核对实际发生的事，改写时保留人物关系和资料范围。
+
+| 印刷页 | 栏目 | 练习 |
+| --- | --- | --- |
+| [第 11 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/20.jpg) | Look and share | 用英语区分照片所见与心情推测 |
+| [第 12 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/21.jpg) | Section A · 对话信息表 | 将英语自述的情况和原因填回同一人名下 |
+| [第 13 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/22.jpg) | Section A · 轮换问答 | 分清英语对话中谁在求建议、谁在回应 |
+| [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/23.jpg) | Section A · 追问细节 | 按英语对话中缺少的信息选择追问 |
+| [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/24.jpg) | Grammar Focus · 反身代词 | 用 by 加反身代词说明谁独立完成了任务 |
+| [第 16 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/25.jpg) | Section B · 故事阅读 | 辨认英语故事中被打断的打算 |
+| [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/26.jpg) | Section B · Summary | 压缩英文故事时保留困境、关键行动和结果 |
+| [第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/27.jpg) | Vocabulary in Use · 构词 | 从英语形容词词尾 -less 读出缺少的事物 |
+| [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/28.jpg) | Writing · 笔记改成对话 | 把第三人称英文记录改写成当事人的回答 |
+| [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/29.jpg) | Project · 资料册展示 | 用英语资料卡回答研究问题并保留证据范围 |

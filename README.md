@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 25,662 个知识点和发展目标，以及 136,904 道诊断题。38,155 条关系包含 31,348 条学科内关系和 6,807 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 9,597 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 4,936 个另有直接的跨学科关系。其余八门普通学科另有 739 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,261 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 25,683 个知识点和发展目标，以及 136,986 道诊断题。38,196 条关系包含 31,378 条学科内关系和 6,818 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 9,618 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 4,945 个另有直接的跨学科关系。其余八门普通学科另有 733 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,261 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、科学、道德与法治增加 41 个选练入口。八下英语从原页练对话追问、故事摘要和第一人称改写。高中数学补入北师大版必修第二册平面向量的十组原页选练。武汉版九上科学补齐十个已登记的同册题组。二上道德与法治练习分辨提议和班级约定、记录值日和交接。新增 21 个知识点、82 道诊断题和 41 条图谱关系，其中 11 条跨学科。补齐已登记的 10 处册次题组缺口。 [人教八下英语对话与叙事](content/textbooks/english-junior-pep-grade8-lower.md) · [北师大高中数学平面向量](content/textbooks/math-senior-bnu-second-volume-plane-vectors.md) · [武汉版九上科学](content/textbooks/science-wuhan-grade9-upper-original-pages.md) · [统编二上道德与法治班级生活](content/textbooks/civics-grade2.md)
 
 数学、生物、物理、语文增加 42 个选练入口。九上数学对照原页练习性质、判定与正方形内嵌图形。七下生物用给定图示和记录读植物结构、物质变化和环境证据。高中物理读取原子模型、光谱和核素记录，补充七个术语的首见页题组。七下语文核对反复的作用、叙述层次和简明改写。新增 29 个知识点、84 道诊断题和 42 条图谱关系，其中 11 条跨学科。 [北师大九上特殊平行四边形](content/textbooks/math-junior-bnu-nine-upper-quadrilaterals.md) · [人教七下生物图示与记录](content/textbooks/biology-junior-pep-seven-lower.md) · [高中物理原子结构研究证据](content/textbooks/physics-senior-pep-select-third.md) · [统编七下语文读物写法](content/textbooks/chinese-junior-pep-grade7-lower.md)
 
