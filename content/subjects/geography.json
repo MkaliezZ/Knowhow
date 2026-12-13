@@ -16955,6 +16955,21 @@
             "geography.astronomy-wavelength-instrument-and-observable-signal.q1",
             "geography.astronomy-wavelength-instrument-and-observable-signal.r141-fast-raa-cn-original-transfer"
           ]
+        },
+        {
+          "name": "美国国家航空航天局 NASA（仪器资料）",
+          "volume": "Hubble vs. Webb",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Hubble vs. Webb · 观测波段",
+          "chapter": "文件第55页 · 用原图核对望远镜波段重叠",
+          "location": "原件无印刷页码，NASA Glenn PDF 文件第55页右下为原登记 NASA Hubble vs. Webb 页面同图，保留紫外、可见光和红外波段，以及哈勃 90—2,500 nm、韦布 600—28,500 nm 的图中标注。数值按图示范围用于课程比较。",
+          "reader": "https://ntrs.nasa.gov/api/citations/20250004992/downloads/NASA%20Glenn%20Contributions%20to%20HST%202025%20Final.pdf",
+          "reference": "https://ntrs.nasa.gov/api/citations/20250004992/downloads/NASA%20Glenn%20Contributions%20to%20HST%202025%20Final.pdf#page=55",
+          "diagnostic_questions": [
+            "geography.astronomy-wavelength-instrument-and-observable-signal.r153-nasa-glenn-comparison-basic",
+            "geography.astronomy-wavelength-instrument-and-observable-signal.r153-nasa-glenn-comparison-transfer"
+          ]
         }
       ]
     },
@@ -24159,6 +24174,21 @@
             "geography.ground-ozone-photochemistry-downwind-and-health-exposure.r137-epa-ozone-basic",
             "geography.ground-ozone-photochemistry-downwind-and-health-exposure.r137-epa-ozone-transfer"
           ]
+        },
+        {
+          "name": "美国环保署（选修配套原始资料）",
+          "volume": "Ground-level Ozone Basics",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Ground-level Ozone Basics · 形成与输送",
+          "chapter": "文件第4页 · 区分光化学形成与下风输送",
+          "location": "原件无印刷页码。EPA 发布的会议资料 PDF 文件第4页保留原登记网页的近地臭氧形成原图裁切与因子标注，左侧另外标明可远距离输送。只判读模拟站记录及证据范围。",
+          "reader": "https://www.epa.gov/system/files/documents/2023-11/0820am_hameed.pdf",
+          "reference": "https://www.epa.gov/system/files/documents/2023-11/0820am_hameed.pdf#page=4",
+          "diagnostic_questions": [
+            "geography.ground-ozone-photochemistry-downwind-and-health-exposure.r137-epa-ozone-basic",
+            "geography.ground-ozone-photochemistry-downwind-and-health-exposure.r137-epa-ozone-transfer"
+          ]
         }
       ]
     },
@@ -31280,6 +31310,21 @@
             "geography.field-pilot-calibration-roles-and-synchronized-log.rgs-p46-basic",
             "geography.field-pilot-calibration-roles-and-synchronized-log.rgs-p46-transfer"
           ]
+        },
+        {
+          "name": "英国 Field Studies Council（选修配套国外中学野外实习指导）",
+          "volume": "Geography Fieldwork 14–16：Central Business District",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Central Business District · Environmental quality",
+          "chapter": "文件第4页 · 用同一环境样例对齐评分",
+          "location": "原件无印刷页码，PDF 文件第4页以 1—5 或 −5—+5 为例，并说明观察者之间须对齐评分。课内用同一张虚构街段卡核对评分。",
+          "reader": "https://cdn.field-studies-council.org/Education/14-16%20Geography%20-%20Central%20Business%20District.pdf",
+          "reference": "https://cdn.field-studies-council.org/Education/14-16%20Geography%20-%20Central%20Business%20District.pdf#page=4",
+          "diagnostic_questions": [
+            "geography.field-pilot-calibration-roles-and-synchronized-log.r153-fsc-cbd-book-basic",
+            "geography.field-pilot-calibration-roles-and-synchronized-log.pilot-p4-transfer"
+          ]
         }
       ]
     },
@@ -33245,6 +33290,21 @@
           "reference": "https://wsdot.wa.gov/sites/default/files/2021-10/Bike-Ped-Count-Guidebook.pdf#page=23",
           "diagnostic_questions": [
             "geography.urban-rural-field-diary-flow-rates-and-observation-interview-reconciliation.fieldcheck-pattern-basic",
+            "geography.urban-rural-field-diary-flow-rates-and-observation-interview-reconciliation.fieldcheck-pattern-transfer"
+          ]
+        },
+        {
+          "name": "英国 Field Studies Council（选修配套国外中学野外实习指导）",
+          "volume": "Geography Fieldwork 14–16：Central Business District",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Central Business District · Quantitative and qualitative evidence",
+          "chapter": "文件第6页 · 合读同一街段记录与访谈",
+          "location": "原件无印刷页码，PDF 文件第6页并列等距样带、记录位置、问卷和跨日期的同地点比较。题面只用虚构街段编号和简匿名记录。",
+          "reader": "https://cdn.field-studies-council.org/Education/14-16%20Geography%20-%20Central%20Business%20District.pdf",
+          "reference": "https://cdn.field-studies-council.org/Education/14-16%20Geography%20-%20Central%20Business%20District.pdf#page=6",
+          "diagnostic_questions": [
+            "geography.urban-rural-field-diary-flow-rates-and-observation-interview-reconciliation.r153-fsc-cbd-book-basic",
             "geography.urban-rural-field-diary-flow-rates-and-observation-interview-reconciliation.fieldcheck-pattern-transfer"
           ]
         }
@@ -47861,6 +47921,54 @@
       "unlocks": "geography.trace-water-and-grazing-links-in-plateau-photovoltaic-pasture",
       "strength": "helpful",
       "reason": "先用水分和用地记录理解牧草利用的条件，再用题设的电站资料核对地表水分、牧草维护与放牧方式之间的联系。"
+    },
+    {
+      "prerequisite": "geography.gnss-field-waypoint-format-quality-repeat-and-import",
+      "unlocks": "geography.field-pilot-calibration-roles-and-synchronized-log",
+      "strength": "helpful",
+      "reason": "把同一点重复记录时统一字段的经验迁移到环境评分表，先对齐记录格式和同一街段的证据口径。"
+    },
+    {
+      "prerequisite": "math.compare-histogram-shapes-only-after-aligning-bins-and-scale",
+      "unlocks": "geography.field-pilot-calibration-roles-and-synchronized-log",
+      "strength": "helpful",
+      "reason": "用统计图比较前先统一组距、单位和尺度的要求，理解环境调查两套评分数字为何需要共同的等级实例。"
+    },
+    {
+      "prerequisite": "geography.thematic-legend-classes-common-breaks-and-data-dates",
+      "unlocks": "geography.urban-rural-field-diary-flow-rates-and-observation-interview-reconciliation",
+      "strength": "helpful",
+      "reason": "先保留图表的时段与数据日期，再把某街段的现场计数同受访者谈及的时段对齐。"
+    },
+    {
+      "prerequisite": "chinese.keep-interview-questions-comparable-with-neutral-followups",
+      "unlocks": "geography.urban-rural-field-diary-flow-rates-and-observation-interview-reconciliation",
+      "strength": "helpful",
+      "reason": "使用统一问题获得能横向比较的访谈记录，区分可和现场数量对读的内容与个人感受。"
+    },
+    {
+      "prerequisite": "geography.remote-sensing-energy-source-active-passive-and-cloud-limits",
+      "unlocks": "geography.astronomy-wavelength-instrument-and-observable-signal",
+      "strength": "helpful",
+      "reason": "先分辨自然发出或反射的信号与仪器的探测范围，再按给定光波判断哪件仪器能记录。"
+    },
+    {
+      "prerequisite": "math.ratio-order-normalize-units-simplify",
+      "unlocks": "geography.astronomy-wavelength-instrument-and-observable-signal",
+      "strength": "helpful",
+      "reason": "先把任务卡的微米和图例的纳米统一，再比较两个仪器的数值区间。"
+    },
+    {
+      "prerequisite": "geography.china-winter-regional-smog-process-emissions-weather-and-transport",
+      "unlocks": "geography.ground-ozone-photochemistry-downwind-and-health-exposure",
+      "strength": "helpful",
+      "reason": "用多站时序和风场核验区域输送的做法，检查相邻站不同时间的臭氧记录还能否用输送解释。"
+    },
+    {
+      "prerequisite": "chemistry.separate-indoor-air-source-input-outdoor-background-and-removal-using-paired-sensor-records",
+      "unlocks": "geography.ground-ozone-photochemistry-downwind-and-health-exposure",
+      "strength": "helpful",
+      "reason": "沿用配对传感器记录区分背景与本地来源的方法，用上风和下风的分时记录复核形成与输送两种解释。"
     }
   ],
   "questions": [
@@ -115448,6 +115556,74 @@
       "hint": "先按图例选实测和模拟，再沿同一时刻的横坐标读纵轴。",
       "feedback": "参考标准用于另外的比较。模型在该时刻的误差取决于同地点同一时刻的模拟值与实测值。",
       "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.field-pilot-calibration-roles-and-synchronized-log.r153-fsc-cbd-book-basic",
+      "topic": "geography.field-pilot-calibration-roles-and-synchronized-log",
+      "type": "choice",
+      "options": [
+        "只把两组最高分都写成 5，再照原样汇总。",
+        "各组保留自己的尺度，把同一数字直接当成同等级。",
+        "选定一种尺度和各等级的例子，先让两组各自给同一张街段卡评分，再核对产生差异的条目。",
+        "先给两个不同街段评分，用两组分差估计评分口径差别。"
+      ],
+      "correct": 2,
+      "prompt": "FSC 的市中心资料第4页给出两种环境质量评分尺度。甲组用 1 至 5 分，乙组用 −5 至 +5 分，试评的是同一街段。正式汇总前，哪项做法能检查两组是否用同一标准？",
+      "hint": "同一个样例什么时候有比较作用？先看每个数字代表的等级。",
+      "feedback": "共用同一尺度和等级例子后，让不同观察者给同一样例评分，才能把评分口径差异与街段差别分开。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.urban-rural-field-diary-flow-rates-and-observation-interview-reconciliation.r153-fsc-cbd-book-basic",
+      "topic": "geography.urban-rural-field-diary-flow-rates-and-observation-interview-reconciliation",
+      "type": "choice",
+      "options": [
+        "把访谈中的全部意见合成全城区客流结论。",
+        "为每张记录卡标街段和时段，为每份访谈标所谈街段与时段，先并排展示可对照的内容。",
+        "把访谈日期设成记录当天，即使受访者说的是上周。",
+        "只把观察和访谈同时写在一列，删去各自来源和记录条件。"
+      ],
+      "correct": 1,
+      "prompt": "FSC 的市中心资料第6页把定点环境记录和问卷放在同一章。虚构街段 B 的记录卡要与两份匿名访谈对读，哪种标注能保留证据的适用范围？",
+      "hint": "把每份资料所回答的地点和时间范围画成两个框。",
+      "feedback": "量化记录与访谈可以互相核对。先分别保留街段、时段和出处，才能认出哪些资料回答的是同一个问题。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.astronomy-wavelength-instrument-and-observable-signal.r153-nasa-glenn-comparison-basic",
+      "topic": "geography.astronomy-wavelength-instrument-and-observable-signal",
+      "type": "choice",
+      "options": [
+        "1,000 nm 两台都覆盖；10,000 nm 只在韦布的图示范围内。",
+        "1,000 nm 只在哈勃范围内；10,000 nm 只在韦布范围内。",
+        "两个波长都在两台望远镜范围内。",
+        "1,000 nm 只在韦布范围内；10,000 nm 只在哈勃范围内。"
+      ],
+      "correct": 0,
+      "prompt": "NASA 同版波段图标示哈勃 90—2,500 nm、韦布 600—28,500 nm。课堂观测卡给出 1,000 nm 和 10,000 nm，按图示范围，哪些望远镜覆盖这两个波长？",
+      "hint": "分别用两个波长去核对两台望远镜。先找两条标注范围重叠的部分。",
+      "feedback": "1,000 nm 落在 600—2,500 nm 的重叠范围，10,000 nm 大于哈勃图示上限但仍在韦布图示范围内。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.astronomy-wavelength-instrument-and-observable-signal.r153-nasa-glenn-comparison-transfer",
+      "topic": "geography.astronomy-wavelength-instrument-and-observable-signal",
+      "type": "choice",
+      "options": [
+        "哈勃查两张卡，因为它覆盖所有较短和较长波长。",
+        "韦布查两张卡，因为红外仪器能记录所有更短的波长。",
+        "把甲给韦布，把乙给哈勃，并标注它们各自使用的波段。",
+        "把甲给哈勃，把乙给韦布，并保存两份观测的波段信息以便比较。"
+      ],
+      "correct": 3,
+      "prompt": "课堂资料给出同一片尘埃云的两个可辨信号候选，甲为 0.35 μm，乙为 8 μm。目标是比较给定的短波与较长红外记录。按 NASA 原图和 1 μm＝1,000 nm，怎样分配两张观测卡？",
+      "hint": "先把 0.35 μm 和 8 μm 换成纳米，再与原图读到的区间逐个比较。",
+      "feedback": "350 nm 落在哈勃的图示区间，低于韦布图示范围；8,000 nm 落在韦布图示区间，高于哈勃图示范围。写明波段便于解释两份观测可能呈现不同信号。",
+      "transfer": true,
       "textbook_only": true
     }
   ]

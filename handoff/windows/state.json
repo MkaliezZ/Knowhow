@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_zhejiang_junior_science_and_language_paths",
+  "latest_verified_batch": "extend_historical_matrix_geography_and_language_paths",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -83039,8 +83039,629 @@
       "checked_utc": "2026-12-13T00:40:31.941765+00:00"
     }
   },
+  "extend_historical_matrix_geography_and_language_paths": {
+    "baseline_commit": "8b40a04c3e1eef92232c80cf7264791299a2b54c",
+    "previous": {
+      "topics": 24775,
+      "diagnostic_questions": 134032,
+      "links": 35803,
+      "cross_subject_links": 5863
+    },
+    "current": {
+      "topics": 24787,
+      "diagnostic_questions": 134060,
+      "links": 35983,
+      "cross_subject_links": 5870
+    },
+    "activities": 16,
+    "scope": "数学、地理补原页练习，语文和英语补同科图谱。",
+    "priority_nine": {
+      "topics": 8751,
+      "paired": 8751,
+      "diagnostic_questions": 99815
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1531,
+      "diagnostic_questions": 7177
+    },
+    "strict_book_gaps_closed": 4,
+    "strict_book_gaps_before": 1595,
+    "strict_book_gaps_after": 1591,
+    "closures_by_subject": {
+      "地理": 4
+    },
+    "volume_coverage": {
+      "priority_nine": 147,
+      "other_eight": 1444
+    },
+    "sources": {
+      "math": {
+        "proof": {
+          "freeze": "c1cc0d5b3a244d2d3013c61bddaf5fe18a86f426c926a178736b8e28aba64d6a",
+          "append": "75dc3c08997b974a886d8e738ff99f5db40ded44d4b2c57beb368b31273faca4",
+          "verified": "b26aac60d58e534aa6ea1c87a7843a637df68824ee0574a2fbcf6b44ddb7e68f",
+          "activities": 12,
+          "new_questions": 24,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=70",
+            "printed_page": 64,
+            "file_page": 70,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=72",
+            "printed_page": 66,
+            "file_page": 72,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=75",
+            "printed_page": 69,
+            "file_page": 75,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=76",
+            "printed_page": 70,
+            "file_page": 76,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=77",
+            "printed_page": 71,
+            "file_page": 77,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=78",
+            "printed_page": 72,
+            "file_page": 78,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=79",
+            "printed_page": 73,
+            "file_page": 79,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=81",
+            "printed_page": 75,
+            "file_page": 81,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=62",
+            "printed_page": 56,
+            "file_page": 62,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=65",
+            "printed_page": 59,
+            "file_page": 65,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=66",
+            "printed_page": 60,
+            "file_page": 66,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=68",
+            "printed_page": 62,
+            "file_page": 68,
+            "sha256": "4407f72a1e62cfb449ee5ce55c6196951d10680b00aaf39644f58da9d196de8d"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "人教A版（2003课标选修·历史教材）",
+            "volume": "选修4-2 矩阵与变换",
+            "registered_topics": 28,
+            "observation_only": 0,
+            "with_page_reference": 28,
+            "with_page_anchored_practice": 27,
+            "missing_practice_topic_ids": [
+              "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal"
+            ]
+          }
+        ],
+        "new_links": 18,
+        "cross_subject_links": 3
+      },
+      "geography": {
+        "proof": {
+          "freeze": "c2eb8bc473bf355f9f71db88f188a9bff6f28f2ddca6ca8a20deeeec34e8d2c7",
+          "append": "544f8627766b5c3366d483b1ededed8db6eb3be397f8d7d67a8cc2af27c3fe5f",
+          "verified": "cfa6545a6b17df19db1ba9107c3fb48ad7c8d78c698580e967ba325159c00313",
+          "activities": 4,
+          "new_questions": 4,
+          "reused_questions": 4,
+          "closed_existing_book_gaps": 4
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [
+          {
+            "url": "https://www.epa.gov/system/files/documents/2023-11/0820am_hameed.pdf#page=4",
+            "file_page": 4,
+            "sha256": "1f99323bd3cd61cce9fd9f334c2d8faaa70cd3a644a58e4672f5166ee64cbaca"
+          },
+          {
+            "url": "https://cdn.field-studies-council.org/Education/14-16%20Geography%20-%20Central%20Business%20District.pdf#page=4",
+            "file_page": 4,
+            "sha256": "06efdac3d58734bc46c77d0e54401e1641e44e09df6e55b2fe24f4b8e0ddc8cc"
+          },
+          {
+            "url": "https://cdn.field-studies-council.org/Education/14-16%20Geography%20-%20Central%20Business%20District.pdf#page=6",
+            "file_page": 6,
+            "sha256": "06efdac3d58734bc46c77d0e54401e1641e44e09df6e55b2fe24f4b8e0ddc8cc"
+          },
+          {
+            "url": "https://ntrs.nasa.gov/api/citations/20250004992/downloads/NASA%20Glenn%20Contributions%20to%20HST%202025%20Final.pdf#page=55",
+            "file_page": 55,
+            "sha256": "7d50952045f87d0e484fafcd1a4e96baeb5eac8cb0e4adb06b2f7ae679474da6"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "美国国家航空航天局 NASA（仪器资料）",
+            "volume": "Hubble vs. Webb",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "美国环保署（选修配套原始资料）",
+            "volume": "Ground-level Ozone Basics",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "英国 Field Studies Council（选修配套国外中学野外实习指导）",
+            "volume": "Geography Fieldwork 14–16：Central Business District",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 2,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 8,
+        "cross_subject_links": 4
+      },
+      "chinese": {
+        "proof": {
+          "freeze": "a214f8f426d40dc555b51a47b5d5cd96fd65c79db9975036b29b2cd0d929d6ec",
+          "append": "b5071ddae622d5570a53b3f44bd47ee8457ce3f6c8f0f5ac495ca051e87f6498",
+          "verified": "07490ffa5e01d28f2b06a02754028238a2f84b800a11ffbda8fbf55e80a0e84e",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 114,
+        "cross_subject_links": 0
+      },
+      "english": {
+        "proof": {
+          "freeze": "4c5d7cab4ab1e7cfc4bbd4291e1e7447a435083a5a2e58b8a87c53f77b97f37f",
+          "append": "858a9c0e6eec1041a534c0f2c71728429f90821f694ad9bd3a7b3424d70853df",
+          "verified": "73460f642bc876aeaf113730d52d0fbcd1cc6afa12779245d61595540a900b69",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 40,
+        "cross_subject_links": 0
+      }
+    },
+    "new_topics": 12,
+    "new_questions": 28,
+    "new_links": 180,
+    "cross_subject_links": 7,
+    "reused_questions": 4,
+    "question_types": {
+      "number": 6,
+      "choice": 26
+    },
+    "retained_source_scope": "以原书版权、固定文件页和原件重刊证据核对练习。语言图谱逐个核对端点和可选题组。",
+    "verification": {
+      "release_sha256": "3d9ffb9ec208f0904e57854446a14aefac2ad86fc98965e0e6fe91353ed17fdf",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 307,
+        "interrupted": 16,
+        "edges": 26,
+        "activities": 16,
+        "correct_grades": 64,
+        "incorrect_grades_with_feedback": 32,
+        "completed_corrected_retries": 16,
+        "resumed_after_restart": 16,
+        "browser_graded": 32,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 16,
+        "browser_history_resumed": 16,
+        "separate_platform_and_direct_url": 16,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 23,
+        "grades": 46,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "3ef3fe7486b7b390cc635bf66969fc1e1d31300d02a8a2fa7a08367970a13ae3"
+      },
+      "sqlite_completed": 92,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r153-qa-run-20261212-170433-306775\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 180,
+      "cross_subject_browser_checks": 7,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 2,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    },
+    "within_subject_graph": {
+      "baseline": "8b40a04c3e1eef92232c80cf7264791299a2b54c",
+      "status": "passed",
+      "graph_connected": true,
+      "prior_edges_preserved": true,
+      "prerequisite_order_valid": true,
+      "existing_topics_questions_sources_preserved": true,
+      "cross_subject_count_unchanged": true,
+      "added_links": 154,
+      "topics_gaining_same_subject_path": 153,
+      "subjects": {
+        "chinese": {
+          "subject": "语文",
+          "within_subject_gains": 114,
+          "new_same_subject_links": 114,
+          "earlier_proposed_links": 0,
+          "file_hashes": {
+            "r153-chinese-grade-nine-graph-scout\\append.json": "b718835bb1aaa5237294db56990bf6d6ee0d27156a987ff6683d4ba5832bb7ee",
+            "r154-chinese-grade-ten-graph-scout\\append.json": "3d4505c1333f6b880d82eb28adf107eca435248ff8d4bdf76c84b1fabf9bb19a",
+            "r155-chinese-grade-eleven-graph-scout\\append.json": "bedf483640810eea90a412362b8e572c1cefe4246f0e7625f32d1e088caff127",
+            "r155-chinese-grade-twelve-graph-scout\\append.json": "3c65aad5a627dd3e7cf67a4b8fa5e0bf7727581bb3137a53b3bcdb0e6114840f"
+          },
+          "newly_linked": [
+            "chinese.analects-ritual-and-reciprocity-apply-different-questions",
+            "chinese.assemble-a-class-history-with-checkable-and-shareable-evidence",
+            "chinese.bai-juyi-map-feeling-language-sound-and-meaning",
+            "chinese.bai-juyi-pipa-connect-musical-turns-with-two-life-stories",
+            "chinese.ban-gu-su-wu-track-missions-and-changing-testimony",
+            "chinese.changsha-turn-a-river-panorama-into-a-generational-question",
+            "chinese.check-an-ironic-word-against-the-acts-it-seems-to-praise",
+            "chinese.check-matched-time-and-scope-before-claiming-contradiction",
+            "chinese.cite-a-specific-opera-performance-to-explain-one-expressive-choice",
+            "chinese.compare-a-novels-satire-across-episodes-and-its-social-setting",
+            "chinese.compare-a-recent-work-with-its-conflicting-reviews",
+            "chinese.compare-two-viewing-positions-in-a-small-literary-scene",
+            "chinese.connect-a-landscape-paintings-composition-to-its-evoked-mood",
+            "chinese.cppcc-opening-organize-history-agenda-and-outlook",
+            "chinese.david-copperfield-adult-narrator-and-child-labour",
+            "chinese.design-a-language-use-inquiry-with-context-coding",
+            "chinese.distinguish-refuting-a-thesis-and-proving-by-contradiction",
+            "chinese.dou-e-distinguish-testimony-song-and-stage-convention",
+            "chinese.du-fu-dongting-scale-the-lake-boat-and-distant-conflict",
+            "chinese.du-fu-shu-xiang-tie-place-memory-to-unfinished-service",
+            "chinese.earth-edge-use-verbal-repetition-to-shape-free-verse-force",
+            "chinese.engels-letter-distinguish-an-economic-basis-from-one-way-causation",
+            "chinese.explain-a-complex-process-for-a-reader-to-reconstruct",
+            "chinese.explain-a-material-to-claim-connection-and-check-exceptions",
+            "chinese.explain-a-value-priority-with-an-analogy-and-explicit-limits",
+            "chinese.fuyi-follow-verb-substitutions-in-a-work-chant",
+            "chinese.gao-shi-yan-ge-xing-read-frontline-and-camp-contrast",
+            "chinese.goethe-mignon-refrain-link-landscape-and-address",
+            "chinese.gudu-autumn-explain-how-ordinary-details-support-the-keynote",
+            "chinese.gui-youguang-room-repairs-and-family-memory",
+            "chinese.hamlet-duel-scene-track-disparate-knowledge",
+            "chinese.hongkong-handover-feature-build-timeplace-counterpoint",
+            "chinese.ibsen-doll-house-read-final-sound-through-changing-dialogue",
+            "chinese.infer-atmosphere-from-sparse-visual-and-sensory-detail",
+            "chinese.jia-pingwa-qinqiang-connect-vocal-style-audience-and-local-life",
+            "chinese.jia-yi-contrast-qin-conquest-with-post-unification-rule",
+            "chinese.jiang-kui-yangzhou-slow-read-ruins-through-earlier-literary-memory",
+            "chinese.lao-she-teahouse-read-social-conflicts-in-one-public-room",
+            "chinese.laozi-eight-chapters-compare-flexibility-with-self-restraint",
+            "chinese.li-bai-qiang-jin-jiu-contrast-urgency-confidence-and-sorrow",
+            "chinese.li-bai-shu-road-refrain-expands-from-terrain-to-risk",
+            "chinese.li-he-konghou-distinguish-sound-imagery-and-imagined-listeners",
+            "chinese.li-mi-petition-reconcile-specific-duties-with-time",
+            "chinese.li-qingzhao-shengshengman-compare-repeated-sounds-with-autumn-details",
+            "chinese.li-si-remonstrance-test-exclusion-by-historical-examples",
+            "chinese.li-yu-yumeiren-contrast-recurring-seasons-with-personal-change",
+            "chinese.liang-sicheng-build-architectural-grammar-from-parts",
+            "chinese.liji-datong-distinguish-ideals-and-social-provisions",
+            "chinese.liu-kezhuang-he-xinlang-distinguish-critical-warning-from-recruitment-call",
+            "chinese.liu-yong-wanghaichao-organize-city-by-river-market-and-lake",
+            "chinese.liu-zongyuan-transfer-tree-care-analogy-with-boundaries",
+            "chinese.locate-an-emotional-turn-between-groups-of-poetic-lines",
+            "chinese.lotus-pond-separate-moonlight-leaves-and-the-walkers-mood",
+            "chinese.lu-you-shufen-contrast-earlier-resolve-with-present-aging",
+            "chinese.mao-correct-ideas-distinguish-two-movements-between-practice-and-knowledge",
+            "chinese.mao-dun-landscape-scenes-test-what-human-action-adds",
+            "chinese.mao-preface-trace-feeling-across-poetry-song-and-gesture",
+            "chinese.marquez-macondo-link-insomnia-to-collective-memory",
+            "chinese.marx-peoples-paper-speech-link-contradictions-to-an-audience",
+            "chinese.mencius-build-haoran-qi-by-repeated-just-action",
+            "chinese.microfiction-build-a-small-scene-with-an-earned-turn",
+            "chinese.ouyang-xiu-contrast-prosperity-with-decline-to-test-causation",
+            "chinese.plant-and-check-a-fair-detail-in-a-short-short-story",
+            "chinese.qu-yuan-biography-distinguish-event-and-evaluation",
+            "chinese.read-a-collective-voice-through-the-changing-images-of-a-lyric",
+            "chinese.read-a-translated-novels-character-across-chapters-and-contexts",
+            "chinese.reason-from-options-only-after-checking-exhaustiveness",
+            "chinese.revise-a-short-play-with-a-script-based-rehearsal-and-audience-log",
+            "chinese.revise-a-short-poem-using-images-and-lines-from-an-experience",
+            "chinese.riceplanting-read-paced-work-and-family-coordination",
+            "chinese.sagan-cosmos-narration-keep-scale-and-evidence-visible",
+            "chinese.separate-artistic-omission-from-unsupported-invention",
+            "chinese.shen-congwen-border-town-connect-festival-space-and-unspoken-feeling",
+            "chinese.shift-from-a-present-vantage-to-a-past-figure-in-historical-verse",
+            "chinese.sima-qian-hongmen-separate-what-guests-know",
+            "chinese.skylark-compare-visible-analogies-for-an-unseen-voice",
+            "chinese.su-shi-jiangchengzi-separate-waking-thought-dream-and-return",
+            "chinese.su-shi-test-competing-explanations-of-stone-bell-sounds",
+            "chinese.su-xun-six-states-distinguish-direct-and-indirect-pressure",
+            "chinese.sun-li-lotus-marsh-connect-dialogue-and-changing-agency",
+            "chinese.tang-xianzu-garden-song-juxtapose-flower-and-neglect",
+            "chinese.tao-yuanming-garden-home-near-and-far-images",
+            "chinese.test-a-draft-topic-against-the-actual-writing-prompt",
+            "chinese.thunderstorm-disclosure-reframes-earlier-dialogue",
+            "chinese.trace-changing-separation-through-paired-images-in-verse",
+            "chinese.trace-shifting-judgments-against-unchanged-event-facts",
+            "chinese.track-how-a-recurring-stage-prop-connects-separate-character-stories",
+            "chinese.transtromer-tree-sky-read-projected-motion-and-pause",
+            "chinese.tu-youyou-distinguish-lead-validation-and-public-claim",
+            "chinese.two-integrations-speech-follow-conditions-outcomes-and-context",
+            "chinese.use-a-remembered-scene-to-interpret-a-relationship-now",
+            "chinese.verify-an-online-claim-at-its-origin-before-sharing-it",
+            "chinese.wang-anshi-guizhixiang-use-jinling-view-to-question-the-past",
+            "chinese.wang-anshi-reply-tests-labels-against-actions",
+            "chinese.wang-bo-tengwang-shift-from-panorama-to-personal-turn",
+            "chinese.wang-shifu-duanzhenghao-read-stage-farewell-in-autumn-colour",
+            "chinese.wang-wei-mountain-evening-read-hidden-actions-through-sound",
+            "chinese.wang-yucheng-read-bamboo-tower-through-changing-sound-scenes",
+            "chinese.water-margin-lin-chong-snow-connects-place-and-evidence",
+            "chinese.wei-zheng-ten-reflections-turn-risks-into-reminders",
+            "chinese.wen-tingyun-pusaman-infer-quiet-feeling-from-dressing-actions",
+            "chinese.xia-yan-bonded-workers-link-a-day-to-reported-institutions",
+            "chinese.xiangtu-compare-ritual-and-formal-procedure-through-a-case",
+            "chinese.xin-qiji-yongyule-order-allusions-by-their-rhetorical-roles",
+            "chinese.xin-qiji-yuanxi-focus-from-festival-crowd-to-a-single-figure",
+            "chinese.xin-qiji-zaokou-read-river-direction-and-final-limits",
+            "chinese.xu-zhimo-cambridge-match-refrain-and-rising-falling-sound",
+            "chinese.yang-chengwu-memoir-connect-local-observation-and-historical-span",
+            "chinese.yao-nai-track-mountain-route-and-sunrise-observation",
+            "chinese.zhang-ruoxu-spring-river-connect-moonlit-time-and-separated-viewpoints",
+            "chinese.zhang-xiaoxiang-dongting-reflection-and-inner-clarity",
+            "chinese.zheng-xie-distinguish-observed-conceived-and-drawn-bamboo",
+            "chinese.zhou-bangyan-sumuzhe-link-observed-lotus-to-dream-home",
+            "chinese.zuozhuan-zhu-disentangle-alliance-interests"
+          ],
+          "pending_within_subject": [],
+          "grades": [
+            {
+              "grade": 1,
+              "total": 81,
+              "within": 81
+            },
+            {
+              "grade": 2,
+              "total": 82,
+              "within": 82
+            },
+            {
+              "grade": 3,
+              "total": 82,
+              "within": 82
+            },
+            {
+              "grade": 4,
+              "total": 72,
+              "within": 72
+            },
+            {
+              "grade": 5,
+              "total": 46,
+              "within": 46
+            },
+            {
+              "grade": 6,
+              "total": 55,
+              "within": 55
+            },
+            {
+              "grade": 7,
+              "total": 51,
+              "within": 51
+            },
+            {
+              "grade": 8,
+              "total": 58,
+              "within": 58
+            },
+            {
+              "grade": 9,
+              "total": 66,
+              "within": 66
+            },
+            {
+              "grade": 10,
+              "total": 88,
+              "within": 88
+            },
+            {
+              "grade": 11,
+              "total": 117,
+              "within": 117
+            },
+            {
+              "grade": 12,
+              "total": 60,
+              "within": 60
+            }
+          ],
+          "freeze_sha256": "a214f8f426d40dc555b51a47b5d5cd96fd65c79db9975036b29b2cd0d929d6ec"
+        },
+        "english": {
+          "subject": "英语",
+          "within_subject_gains": 39,
+          "new_same_subject_links": 40,
+          "earlier_proposed_links": 0,
+          "file_hashes": {
+            "r153-english-scout\\prepared\\append.json": "ede7cdc6eef09fb9f7dcb32e393e11492cebf3375b0e9761e62dcb7fc859cf4b",
+            "r153-english-high-school-graph-scout\\grade10\\append.json": "7461ddf96c15f74a9772c2313634272eef9a6d78cc63bc9d8ae2d5d1a31ef679",
+            "r153-english-high-school-graph-scout\\grade11\\append.json": "b68a91a11e7a2cc7e5aa31526f8f2e0665b39e954b88d992c4e1ef6ec98829b8",
+            "r153-english-union-scout\\prepared\\grade12\\append.json": "005d21fe669c8a24e0fcd0b2821507bac27570a6ebe51b38332998de4f862dc9"
+          },
+          "newly_linked": [
+            "english.adulthood-rule-and-readiness",
+            "english.align-spoken-english-directions-with-a-map-and-access-conditions",
+            "english.appearance-claim-and-self-report",
+            "english.astronomy-observation-and-inference-in-english",
+            "english.bookshop-change-causal-evidence",
+            "english.cite-visible-and-attributed-evidence-in-an-english-artwork-guide",
+            "english.compare-country-geographies-at-the-same-scale-in-english",
+            "english.compare-natural-mystery-claims-by-source-and-test",
+            "english.compare-portions-and-explain-a-choice-from-an-english-food-label",
+            "english.cross-community-cooperation-role-attribution",
+            "english.cultural-symbol-and-caption-evidence",
+            "english.ecosystem-recovery-compare-baseline-and-outcomes",
+            "english.exhibition-notice-keep-event-access-and-object-claims-separate",
+            "english.explain-national-security-in-english-public-service-scenarios",
+            "english.explain-terrace-water-and-slope-constraints-in-english",
+            "english.farm-report-normalize-area-and-read-environmental-conditions",
+            "english.fiction-foreshadowing-and-setting-constraints",
+            "english.field-journal",
+            "english.historical-memory-and-source-voice",
+            "english.interpret-the-scope-and-review-process-of-an-english-public-rule",
+            "english.irony-expectation-and-narrator",
+            "english.natural-evidence",
+            "english.nature-inspired-design-feature-function-evidence",
+            "english.qualify-an-english-environmental-claim-with-matched-boundaries",
+            "english.quantity-subject-agreement-and-head",
+            "english.resolve-a-nature-common-name-with-species-region-and-date",
+            "english.respond-to-an-english-request-with-a-clear-refusal-and-possible-alternative",
+            "english.self-management-comparable-log",
+            "english.separate-an-english-forecast-from-its-assumptions-and-test",
+            "english.separate-recognition-and-later-milestones-in-diplomatic-timelines",
+            "english.separate-text-statement-supported-inference-and-reader-experience",
+            "english.setback-evidence",
+            "english.short-verse-form-check-line-pattern-voice-and-image",
+            "english.sport-scene",
+            "english.survival-design-claim-and-constrained-evidence",
+            "english.test-demand-and-viability-in-an-english-student-venture-pitch",
+            "english.tourism-compromise",
+            "english.translation-choice-and-reception-source-boundary",
+            "english.wellness-entry-compare-habit-evidence-and-a-reviewable-change"
+          ],
+          "pending_within_subject": [],
+          "grades": [
+            {
+              "grade": 3,
+              "total": 99,
+              "within": 99
+            },
+            {
+              "grade": 4,
+              "total": 101,
+              "within": 101
+            },
+            {
+              "grade": 5,
+              "total": 120,
+              "within": 120
+            },
+            {
+              "grade": 6,
+              "total": 132,
+              "within": 132
+            },
+            {
+              "grade": 7,
+              "total": 193,
+              "within": 193
+            },
+            {
+              "grade": 8,
+              "total": 186,
+              "within": 186
+            },
+            {
+              "grade": 9,
+              "total": 134,
+              "within": 134
+            },
+            {
+              "grade": 10,
+              "total": 101,
+              "within": 101
+            },
+            {
+              "grade": 11,
+              "total": 116,
+              "within": 116
+            },
+            {
+              "grade": 12,
+              "total": 35,
+              "within": 35
+            }
+          ],
+          "freeze_sha256": "4c5d7cab4ab1e7cfc4bbd4291e1e7447a435083a5a2e58b8a87c53f77b97f37f"
+        }
+      },
+      "formally_frozen": true,
+      "checked_utc": "2026-12-13T00:57:15.233190+00:00"
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,739 个知识点，8,739 个已有同页基础和迁移题。按版本和册次计，九科仍有 151 处待配，其余八科另有 937 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,751 个知识点，8,751 个已有同页基础和迁移题。按版本和册次计，九科仍有 147 处待配，其余八科另有 937 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

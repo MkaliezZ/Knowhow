@@ -192,3 +192,12 @@
 | Tulare Lake Subbasin · March 2024 Final Staff Report | 加州报告图4-3 · 对齐湖盆范围并复核图版的日期说明 | [PDF 第 184 页](https://www.waterboards.ca.gov/water_issues/programs/sgma/docs/tulare-lake/202403-tulare-lake-pbh-final-staff-report.pdf#page=184) |
 | Field Guide to NOAA’s Oil Trajectory Maps | NOAA 轨迹图手册 · 识别预测时间与不确定边界 | [PDF 第 1 页](https://response.restoration.noaa.gov/sites/default/files/TrajectoryFieldGuide.pdf?#page=1) |
 | Simulation of Flow and Eutrophication in the Central Salem River, New Jersey | USGS Salem River 图16 · 在同一时刻对读实测线与模拟线 | [印刷第 39 页，PDF 第 51 页](https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=51) |
+
+## 市中心调查记录、望远镜波段与近地臭氧
+
+| 册次 | 纸面选练 | 机构发布原件 |
+| --- | --- | --- |
+| Geography Fieldwork 14–16：Central Business District | 用同一环境样例对齐评分 | [PDF 文件第 4 页](https://cdn.field-studies-council.org/Education/14-16%20Geography%20-%20Central%20Business%20District.pdf#page=4) |
+| Geography Fieldwork 14–16：Central Business District | 合读同一街段记录与访谈 | [PDF 文件第 6 页](https://cdn.field-studies-council.org/Education/14-16%20Geography%20-%20Central%20Business%20District.pdf#page=6) |
+| Hubble vs. Webb | 用原图核对望远镜波段重叠 | [PDF 文件第 55 页](https://ntrs.nasa.gov/api/citations/20250004992/downloads/NASA%20Glenn%20Contributions%20to%20HST%202025%20Final.pdf#page=55) |
+| Ground-level Ozone Basics | 区分光化学形成与下风输送 | [PDF 文件第 4 页](https://www.epa.gov/system/files/documents/2023-11/0820am_hameed.pdf#page=4) |

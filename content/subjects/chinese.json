@@ -239841,6 +239841,690 @@
       "unlocks": "chinese.write-an-inventory-entry-from-local-heritage-evidence",
       "strength": "helpful",
       "reason": "先为一条遗产介绍写明可追溯的出处，再把实地观察、地方档案和口述资料分别写入登记表，明确哪些信息还需核对。"
+    },
+    {
+      "prerequisite": "chinese.poetry-imagery-supported-emotion",
+      "unlocks": "chinese.locate-an-emotional-turn-between-groups-of-poetic-lines",
+      "strength": "helpful",
+      "reason": "先在一组诗句中从意象和语气说明感受，再并排概括相邻两组诗句，在它们的承接处核对景物、对象和语气何时转向。"
+    },
+    {
+      "prerequisite": "chinese.compare-two-lyric-images-that-express-a-shared-relationship",
+      "unlocks": "chinese.trace-changing-separation-through-paired-images-in-verse",
+      "strength": "helpful",
+      "reason": "先在两组抒情物象中写清条件、观察者及对象的关系，再把同一首诗的两端逐次配对，说明亲人、地点和时间怎样让阻隔的含义改变。"
+    },
+    {
+      "prerequisite": "chinese.compose-a-childrens-verse-around-an-unexpected-image",
+      "unlocks": "chinese.revise-a-short-poem-using-images-and-lines-from-an-experience",
+      "strength": "helpful",
+      "reason": "先从一次亲历的动作或物件选一个能让读者想象的画面，再朗读原稿和改稿，对照分行和停顿怎样保留或加强同一种感受。"
+    },
+    {
+      "prerequisite": "chinese.choose-an-observation-angle-with-checkable-details",
+      "unlocks": "chinese.infer-atmosphere-from-sparse-visual-and-sensory-detail",
+      "strength": "helpful",
+      "reason": "先从观察位置核对哪几个轮廓、声音或动作能够看见听见，再用所写形象的远近、大小和疏密解释场景给人的感受。"
+    },
+    {
+      "prerequisite": "chinese.distinguish-the-memorable-relationship-from-the-remembered-event",
+      "unlocks": "chinese.use-a-remembered-scene-to-interpret-a-relationship-now",
+      "strength": "helpful",
+      "reason": "先从回忆中区分事情是否如愿和人物怎样相处，再把儿时与当前的同一称呼、动作和景物放在一起，说明关系变在哪里。"
+    },
+    {
+      "prerequisite": "chinese.trace-earlier-signals-after-a-late-story-reveal",
+      "unlocks": "chinese.plant-and-check-a-fair-detail-in-a-short-short-story",
+      "strength": "helpful",
+      "reason": "先依据结尾回找前文确实写过的线索，再为短篇布置与人物选择有关的细节，请试读者记录何时意外、回读后能指出哪处伏笔。"
+    },
+    {
+      "prerequisite": "chinese.whole-book-track-theme-across-chapters",
+      "unlocks": "chinese.read-a-translated-novels-character-across-chapters-and-contexts",
+      "strength": "helpful",
+      "reason": "先用多个章节中人物面对相近处境的不同选择核对整体判断，再将所用译本与具体章页写齐，并分开作品里的选择和译注提供的解释。"
+    },
+    {
+      "prerequisite": "chinese.claim-evidence",
+      "unlocks": "chinese.explain-a-material-to-claim-connection-and-check-exceptions",
+      "strength": "helpful",
+      "reason": "先核对材料是否直接支持主张，再写出从事实到论点所需的条件，查同一范围内有没有反例，以及现有材料能否排除别的解释。"
+    },
+    {
+      "prerequisite": "chinese.infer-affection-behind-mock-complaints-from-actions-and-context",
+      "unlocks": "chinese.check-an-ironic-word-against-the-acts-it-seems-to-praise",
+      "strength": "helpful",
+      "reason": "先把看似埋怨的话同照料等行动相对照，学习用上下文判断真实态度，再把反讽中的表面褒词放回它所评价的行动，指出反差怎样表达批评。"
+    },
+    {
+      "prerequisite": "chinese.verify-attribution-and-correction-in-a-public-statement",
+      "unlocks": "chinese.verify-an-online-claim-at-its-origin-before-sharing-it",
+      "strength": "helpful",
+      "reason": "先分清已核实的事实、评语和未知事项，再沿转述找到最接近事件的原发布者和日期，回查证据、补记限制以及允许分享的范围。"
+    },
+    {
+      "prerequisite": "chinese.explain-social-concern-through-narrated-details-in-verse",
+      "unlocks": "chinese.shift-from-a-present-vantage-to-a-past-figure-in-historical-verse",
+      "strength": "helpful",
+      "reason": "先辨认叙事诗的位置、人物处境和表达关切的细节，再标出怀古篇章从眼前地点转向哪段往事，说明旧事怎样参与作者的评价。"
+    },
+    {
+      "prerequisite": "chinese.trace-changing-separation-through-paired-images-in-verse",
+      "unlocks": "chinese.read-a-collective-voice-through-the-changing-images-of-a-lyric",
+      "strength": "helpful",
+      "reason": "先按顺序说明成对物象联系着谁、发生在何时，再追踪一首诗中的呼告对象和新旧意象，核对何处把个人经验写成共同感受。"
+    },
+    {
+      "prerequisite": "chinese.narrative-perspective",
+      "unlocks": "chinese.compare-two-viewing-positions-in-a-small-literary-scene",
+      "strength": "helpful",
+      "reason": "先根据叙述位置判断谁能够知道哪件事，再分别标出小诗中两位观看者望向何处，解释视角交换使读者新看到什么。"
+    },
+    {
+      "prerequisite": "chinese.read-personal-evaluation-against-described-behaviour",
+      "unlocks": "chinese.trace-shifting-judgments-against-unchanged-event-facts",
+      "strength": "helpful",
+      "reason": "先拿可见行为核对对人物的评价，再把同一事件的事实固定下来，逐次标出身份消息怎样改变评断，从前后反差说明讽刺效果。"
+    },
+    {
+      "prerequisite": "chinese.extract-a-bounded-argument-from-a-figurative-contrast",
+      "unlocks": "chinese.test-a-draft-topic-against-the-actual-writing-prompt",
+      "strength": "helpful",
+      "reason": "先辨认材料的比喻能够支持到什么范围，再对照题眼和限制检查自己的立意是否回答原题，并找能把角度写实的材料。"
+    },
+    {
+      "prerequisite": "chinese.turn-verified-biographical-records-into-a-personal-timeline",
+      "unlocks": "chinese.assemble-a-class-history-with-checkable-and-shareable-evidence",
+      "strength": "helpful",
+      "reason": "先给经历保留发生时间、记述时间和来源，再把这套方法用于多人班史，使正文、图注和索引相互对应，公开前核对材料授权。"
+    },
+    {
+      "prerequisite": "chinese.unpack-a-parallel-classical-example-into-its-argument",
+      "unlocks": "chinese.explain-a-value-priority-with-an-analogy-and-explicit-limits",
+      "strength": "helpful",
+      "reason": "先从古文中找两组事例共有的理由，再用现实例子对应其中相冲的目标与取舍条件，写出这个类比能说明的范围。"
+    },
+    {
+      "prerequisite": "chinese.trace-recurring-laughter-and-its-target-in-a-social-satire",
+      "unlocks": "chinese.compare-a-novels-satire-across-episodes-and-its-social-setting",
+      "strength": "helpful",
+      "reason": "先给小说反复出现的笑声标清发出者、对象和所处场面，再比较多章言行与待遇的反差，用相应时代的制度资料核对解释。"
+    },
+    {
+      "prerequisite": "chinese.infer-atmosphere-from-sparse-visual-and-sensory-detail",
+      "unlocks": "chinese.connect-a-landscape-paintings-composition-to-its-evoked-mood",
+      "strength": "helpful",
+      "reason": "先学会用文字所留的轮廓、远近和空处解释氛围，再转向山水画，用视线重心、疏密和墨色说明画面的处理怎样引起相应感受。"
+    },
+    {
+      "prerequisite": "chinese.expand-a-short-source-without-changing-its-main-line",
+      "unlocks": "chinese.separate-artistic-omission-from-unsupported-invention",
+      "strength": "helpful",
+      "reason": "先从扩写对照中辨认哪些细节能由前后文支撑，再根据留白周围的语言、画面或声音线索比较几种可能的补读，保留仍不能确定的部分。"
+    },
+    {
+      "prerequisite": "chinese.separate-script-interpretation-from-observed-stage-performance-in-a-review",
+      "unlocks": "chinese.revise-a-short-play-with-a-script-based-rehearsal-and-audience-log",
+      "strength": "helpful",
+      "reason": "先在两栏分别写下剧本理解和试演实况，再根据观众是否看懂人物目标或转折修订一处动作、停顿或声音，并用下一次试演复核。"
+    },
+    {
+      "prerequisite": "chinese.trace-a-dramatic-misunderstanding-through-two-referents-of-one-word",
+      "unlocks": "chinese.track-how-a-recurring-stage-prop-connects-separate-character-stories",
+      "strength": "helpful",
+      "reason": "先分清《枣儿》中两个角色说同一词时各指谁或什么，再按道具每次出现记录谁拿着它、说到哪段往事，说明物件怎样连接两人的故事。"
+    },
+    {
+      "prerequisite": "chinese.translate-dramatic-intention-into-performable-stage-directions",
+      "unlocks": "chinese.cite-a-specific-opera-performance-to-explain-one-expressive-choice",
+      "strength": "helpful",
+      "reason": "先把人物意图落实为舞台上能观察的动作和停顿，再在有版本和场次记录的戏曲片段里指出某一可见可听的表演选择及其叙事作用。"
+    },
+    {
+      "prerequisite": "chinese.exposition-structure-relationship",
+      "unlocks": "chinese.explain-a-complex-process-for-a-reader-to-reconstruct",
+      "strength": "helpful",
+      "reason": "先辨认说明材料按空间、流程或逻辑怎样组织，再给复杂过程补概图、依赖步骤和一个贯穿的实例，请读者据此复述或重建过程。"
+    },
+    {
+      "prerequisite": "chinese.fact-opinion-language-evidence",
+      "unlocks": "chinese.qu-yuan-biography-distinguish-event-and-evaluation",
+      "strength": "helpful",
+      "reason": "先分开材料能够核对的叙述和作者作出的评价，再对读《屈原列传》中交代作品由来的事件与史家评语，指出两者分别提供的证据。"
+    },
+    {
+      "prerequisite": "chinese.explain-a-value-priority-with-an-analogy-and-explicit-limits",
+      "unlocks": "chinese.wei-zheng-ten-reflections-turn-risks-into-reminders",
+      "strength": "helpful",
+      "reason": "先把类比中的对象、关系和适用范围列出，再解释根与源的比拟怎样引出自省，并把文中的具体诱因与对应提醒逐条配对。"
+    },
+    {
+      "prerequisite": "chinese.explain-a-material-to-claim-connection-and-check-exceptions",
+      "unlocks": "chinese.su-xun-six-states-distinguish-direct-and-indirect-pressure",
+      "strength": "helpful",
+      "reason": "先检验一个似乎不符合总判断的例子及其条件，再回到《六国论》区分直接赂秦和因失援承压两条论证路线，核对各国材料支持哪一条。"
+    },
+    {
+      "prerequisite": "chinese.claim-evidence",
+      "unlocks": "chinese.wang-anshi-reply-tests-labels-against-actions",
+      "strength": "helpful",
+      "reason": "先把评论写出的主张同它所据的事实对应，再用回信中说明的职责、行为和目的逐项核对指责。执行情况仍需另有可查材料。"
+    },
+    {
+      "prerequisite": "chinese.use-a-remembered-scene-to-interpret-a-relationship-now",
+      "unlocks": "chinese.gui-youguang-room-repairs-and-family-memory",
+      "strength": "helpful",
+      "reason": "先给关系中的现在所见和过去所忆分别标时，再沿房屋修整及庭树等细节定位片段，解释不同时刻的小室怎样承载家人记忆。"
+    },
+    {
+      "prerequisite": "chinese.poem-scene-spatial-imagination",
+      "unlocks": "chinese.tao-yuanming-garden-home-near-and-far-images",
+      "strength": "helpful",
+      "reason": "先用诗句里的位置、动静和感觉画出观察场景，再把院落、远村和声响放在同一层次图里，联系前后的羁束与归来解释田园感受。"
+    },
+    {
+      "prerequisite": "chinese.choose-still-or-moving-details-for-a-place-in-time",
+      "unlocks": "chinese.wang-wei-mountain-evening-read-hidden-actions-through-sound",
+      "strength": "helpful",
+      "reason": "先按观察时点选出可听可见的静景和动作，再看《山居秋暝》怎样由竹声和莲叶的动势提示画面以外的人物活动。"
+    },
+    {
+      "prerequisite": "chinese.locate-an-emotional-turn-between-groups-of-poetic-lines",
+      "unlocks": "chinese.changsha-turn-a-river-panorama-into-a-generational-question",
+      "strength": "helpful",
+      "reason": "先比较相邻诗句群的景物、语气和过渡，再沿《沁园春·长沙》的观察距离、发问和回忆找转折，核对结尾的共同动作怎样回应前文。"
+    },
+    {
+      "prerequisite": "chinese.explain-a-poems-repeated-images-through-its-context",
+      "unlocks": "chinese.earth-edge-use-verbal-repetition-to-shape-free-verse-force",
+      "strength": "helpful",
+      "reason": "先按不同段落的语境说明重复怎样推进感受，再读自由诗中反复出现的动作、感叹和句式，核对它们如何形成朗读节奏。"
+    },
+    {
+      "prerequisite": "chinese.poetry-imagery-supported-emotion",
+      "unlocks": "chinese.skylark-compare-visible-analogies-for-an-unseen-voice",
+      "strength": "helpful",
+      "reason": "先用一组意象和语气支持对诗中感受的推断，再分别写出《致云雀》的各个比拟呈现了歌声的哪一侧面，以及哪些形象补充了看不清的部分。"
+    },
+    {
+      "prerequisite": "chinese.qin-wuyi-trace-refrain-from-sharing-to-moving-together",
+      "unlocks": "chinese.fuyi-follow-verb-substitutions-in-a-work-chant",
+      "strength": "helpful",
+      "reason": "先把《无衣》复沓中保留和替换的词分列，再按《芣苢》各章变换的动作词还原采集、拢聚和携带等劳动进展。"
+    },
+    {
+      "prerequisite": "chinese.fuyi-follow-verb-substitutions-in-a-work-chant",
+      "unlocks": "chinese.riceplanting-read-paced-work-and-family-coordination",
+      "strength": "helpful",
+      "reason": "先沿诗歌中的动作词追踪一项劳动的进展，再在《插秧歌》中标清不同人物的动作、雨势与对答，解释他们怎样在同一场景中接续。"
+    },
+    {
+      "prerequisite": "chinese.infer-atmosphere-from-sparse-visual-and-sensory-detail",
+      "unlocks": "chinese.gudu-autumn-explain-how-ordinary-details-support-the-keynote",
+      "strength": "helpful",
+      "reason": "先从少量轮廓和感官线索解释场景氛围，再回到《故都的秋》核对日常物件、声色和南北对照怎样支持全篇的感情。"
+    },
+    {
+      "prerequisite": "chinese.track-feeling-turns-through-a-scenes-changing-details",
+      "unlocks": "chinese.lotus-pond-separate-moonlight-leaves-and-the-walkers-mood",
+      "strength": "helpful",
+      "reason": "先把人物行动、场景细节和感受分开记在事件线上，再沿散文的去路和归途对应荷叶、光影、声息及感受，找出变化发生的位置。"
+    },
+    {
+      "prerequisite": "chinese.revise-a-request-after-identifying-a-listeners-concern",
+      "unlocks": "chinese.zuozhuan-zhu-disentangle-alliance-interests",
+      "strength": "helpful",
+      "reason": "先从对方的实际顾虑判断应该补什么证据，再读游说中明确针对秦国的利害，分清过去的许诺和对将来的推断。"
+    },
+    {
+      "prerequisite": "chinese.reconstruct-a-choice-from-narrative-constraints",
+      "unlocks": "chinese.sima-qian-hongmen-separate-what-guests-know",
+      "strength": "helpful",
+      "reason": "先用人物当时可获得的条件重建选择，再给宴会前后每条消息标记说出者、接收者和时点，说明各人的所知怎样解释后来的言行。"
+    },
+    {
+      "prerequisite": "chinese.translate-dramatic-intention-into-performable-stage-directions",
+      "unlocks": "chinese.dou-e-distinguish-testimony-song-and-stage-convention",
+      "strength": "helpful",
+      "reason": "先把人物意图接到观众能看见的动作和听见的语气，再区分《窦娥冤》中的陈说、唱词和舞台象征各供给观众什么线索。"
+    },
+    {
+      "prerequisite": "chinese.track-a-narrators-access-and-its-effect-on-a-fictions-reveal",
+      "unlocks": "chinese.thunderstorm-disclosure-reframes-earlier-dialogue",
+      "strength": "helpful",
+      "reason": "先按作品何时让人物和读者知道关键信息解释揭晓，再用《雷雨》认出身份前后的称呼、问答和动作核对同一段往事为何改了意味。"
+    },
+    {
+      "prerequisite": "chinese.drama-speech-action-audience-knowledge",
+      "unlocks": "chinese.hamlet-duel-scene-track-disparate-knowledge",
+      "strength": "helpful",
+      "reason": "先分别登记一场戏里观众与不同角色已知道的话和行动，再用这张表核对节选中公开比试的表面规则、人物理解与观众预期所形成的信息差。"
+    },
+    {
+      "prerequisite": "chinese.distinguish-planned-tested-and-in-use-technology-in-reporting",
+      "unlocks": "chinese.tu-youyou-distinguish-lead-validation-and-public-claim",
+      "strength": "helpful",
+      "reason": "先区分旧记录提供的线索、后续核查所支持的结果和可公开陈述的判断，再按证据在文章叙事中出现的时序标记研究历程中的不同阶段。"
+    },
+    {
+      "prerequisite": "chinese.nalai-test-an-analogy-by-matching-choices-and-reasons",
+      "unlocks": "chinese.liang-sicheng-build-architectural-grammar-from-parts",
+      "strength": "helpful",
+      "reason": "先把类比中的对象及关系逐项配对并核对适用范围，再将建筑文法具体还原为构件、组合层级和整体功能，比较不同外观何以有相近组织原则。"
+    },
+    {
+      "prerequisite": "chinese.engels-graveside-speech-distinguish-achievements-and-tribute",
+      "unlocks": "chinese.marx-peoples-paper-speech-link-contradictions-to-an-audience",
+      "strength": "helpful",
+      "reason": "先在一篇讲话中辨清所列事例、评价语和场合，再把另一篇演说并置的技术例证与社会判断分别放回发言面对的听众，解释反差的表达作用。"
+    },
+    {
+      "prerequisite": "chinese.explain-how-setting-creates-a-constraint-on-a-story-choice",
+      "unlocks": "chinese.water-margin-lin-chong-snow-connects-place-and-evidence",
+      "strength": "helpful",
+      "reason": "先指出环境改变人物的哪项可选行动，再沿风雪里的路线标出停留地点、后来的发现及其依据，说明景物描写怎样推动故事转折。"
+    },
+    {
+      "prerequisite": "chinese.explain-contrast-between-a-bright-scene-and-a-characters-mood",
+      "unlocks": "chinese.tang-xianzu-garden-song-juxtapose-flower-and-neglect",
+      "strength": "helpful",
+      "reason": "先分别找写景和写人物心情的依据，再在《游园》画出繁花与荒败相邻的两组词句，沿设问、寻景和语气解释怜惜怎样从赏景中产生。"
+    },
+    {
+      "prerequisite": "chinese.literary-comment-from-form-and-effect",
+      "unlocks": "chinese.compare-a-recent-work-with-its-conflicting-reviews",
+      "strength": "helpful",
+      "reason": "先把一次阅读评价落到具体写法及其效果，再并列两份书评的判断、引用位置和评价标准，回到新作正文核对分歧。"
+    },
+    {
+      "prerequisite": "chinese.infer-a-literary-ideal-from-organized-social-details",
+      "unlocks": "chinese.liji-datong-distinguish-ideals-and-social-provisions",
+      "strength": "helpful",
+      "reason": "先从作品中的人物相处与社会安排读出理想，再把《礼运》“天下为公”的总则同各项社会安排对应，并保留理想与历史制度之间的证据差别。"
+    },
+    {
+      "prerequisite": "chinese.du-mu-epang-uses-display-to-argue-governance",
+      "unlocks": "chinese.jia-yi-contrast-qin-conquest-with-post-unification-rule",
+      "strength": "helpful",
+      "reason": "先辨认古文怎样由铺陈的情形转向治理判断，再分列《过秦论》的扩张、统一与失守，说明力量对照为何引向守成条件。"
+    },
+    {
+      "prerequisite": "chinese.revise-a-request-after-identifying-a-listeners-concern",
+      "unlocks": "chinese.li-mi-petition-reconcile-specific-duties-with-time",
+      "strength": "helpful",
+      "reason": "先找出听者需要确知的顾虑与条件，再看李密怎样用家庭事实、祖母余年和可尽职时间提出有范围的请求。"
+    },
+    {
+      "prerequisite": "chinese.judge-an-analogy-by-relevant-similarity-and-differences",
+      "unlocks": "chinese.liu-zongyuan-transfer-tree-care-analogy-with-boundaries",
+      "strength": "helpful",
+      "reason": "先逐项检验两个情境相似在哪里、差异在哪里，再将养树的准备和栽后干预与文章中的官吏催督配对，说明类比解释得到的范围。"
+    },
+    {
+      "prerequisite": "chinese.causal-claim-alternative-explanation",
+      "unlocks": "chinese.ouyang-xiu-contrast-prosperity-with-decline-to-test-causation",
+      "strength": "helpful",
+      "reason": "先给前后变化提出不同成因并找能区分它们的材料，再用庄宗盛衰的对照说明作者警醒所指，留出检验史事因果的其他证据。"
+    },
+    {
+      "prerequisite": "chinese.separate-method-observation-and-inference-in-a-research-abstract",
+      "unlocks": "chinese.su-shi-test-competing-explanations-of-stone-bell-sounds",
+      "strength": "helpful",
+      "reason": "先分开材料中的观察办法、听到的现象和提出的解释，再按《石钟山记》的观察位置记下两类声音，比较它们能够支持的声源判断。"
+    },
+    {
+      "prerequisite": "chinese.organize-a-landscape-paragraph-around-one-viewing-route",
+      "unlocks": "chinese.yao-nai-track-mountain-route-and-sunrise-observation",
+      "strength": "helpful",
+      "reason": "先用路线和地标组织顺序，再把《登泰山记》中的行程、观察时间和朝向放到图上，核对各处能看到的山、云和太阳。"
+    },
+    {
+      "prerequisite": "chinese.trace-changing-separation-through-paired-images-in-verse",
+      "unlocks": "chinese.zhang-ruoxu-spring-river-connect-moonlit-time-and-separated-viewpoints",
+      "strength": "helpful",
+      "reason": "先辨认同一物象联系的两个位置和人物，再在《春江花月夜》中追踪月的运行、楼上与扁舟的视点，区分共享月色和想象中的相望。"
+    },
+    {
+      "prerequisite": "chinese.earth-edge-use-verbal-repetition-to-shape-free-verse-force",
+      "unlocks": "chinese.li-bai-shu-road-refrain-expands-from-terrain-to-risk",
+      "strength": "helpful",
+      "reason": "先用反复语句给诗的几个部分定节奏，再把《蜀道难》的叹词逐次放回前后的山路、声响和人物处境，找出险的含义怎样扩展。"
+    },
+    {
+      "prerequisite": "chinese.bao-zhao-road-hardship-test-the-gap-between-words-and-feeling",
+      "unlocks": "chinese.li-bai-qiang-jin-jiu-contrast-urgency-confidence-and-sorrow",
+      "strength": "helpful",
+      "reason": "先从动作、说出的话和语气分辨没有明说的感受，再沿《将进酒》的呼告、自信句和白发、愁绪意象说明昂扬与悲感如何相连。"
+    },
+    {
+      "prerequisite": "chinese.explain-social-concern-through-narrated-details-in-verse",
+      "unlocks": "chinese.gao-shi-yan-ge-xing-read-frontline-and-camp-contrast",
+      "strength": "helpful",
+      "reason": "先从叙事诗的处境对照找社会关切，再把《燕歌行》中不同人物所处的两个场景并排，按原诗描写说明苦乐反差。"
+    },
+    {
+      "prerequisite": "chinese.shift-from-a-present-vantage-to-a-past-figure-in-historical-verse",
+      "unlocks": "chinese.du-fu-shu-xiang-tie-place-memory-to-unfinished-service",
+      "strength": "helpful",
+      "reason": "先分清怀古诗眼前地点和所忆人物，再用祠堂所见与后两联的事业、未竟结局相对照，检验追念由哪一处转入。"
+    },
+    {
+      "prerequisite": "chinese.du-fu-deng-gao-connect-spatial-motion-and-layered-exile",
+      "unlocks": "chinese.du-fu-dongting-scale-the-lake-boat-and-distant-conflict",
+      "strength": "helpful",
+      "reason": "先把《登高》的远景动势和个人处境分开放在同一场景中读，再追踪《登岳阳楼》由湖面收至孤舟、又想到远方的视线变化。"
+    },
+    {
+      "prerequisite": "chinese.recurring-detail-symbol-development",
+      "unlocks": "chinese.bai-juyi-pipa-connect-musical-turns-with-two-life-stories",
+      "strength": "helpful",
+      "reason": "先比较同一细节再次出现时新增的处境，再依《琵琶行》两次演奏前后讲出的经历与听者反应，解释第二次声音为何含义不同。"
+    },
+    {
+      "prerequisite": "chinese.skylark-compare-visible-analogies-for-an-unseen-voice",
+      "unlocks": "chinese.li-he-konghou-distinguish-sound-imagery-and-imagined-listeners",
+      "strength": "helpful",
+      "reason": "先说清一个比拟用哪种可感的形象说明声音，再把《李凭箜篌引》各句分为乐声的质感、想象的听者与反应，逐项解释作用。"
+    },
+    {
+      "prerequisite": "chinese.concrete-detail-show-feeling",
+      "unlocks": "chinese.wen-tingyun-pusaman-infer-quiet-feeling-from-dressing-actions",
+      "strength": "helpful",
+      "reason": "先用动作和物件替代直接评价心情，再从镜前动作、速度和衣上成双纹样对照独处场景，辨认词中能够支持的感受。"
+    },
+    {
+      "prerequisite": "chinese.tao-yuanming-garden-home-near-and-far-images",
+      "unlocks": "chinese.liu-yong-wanghaichao-organize-city-by-river-market-and-lake",
+      "strength": "helpful",
+      "reason": "先按近处、远处和声音重建诗中居处，再把《望海潮》的江潮、市街与湖山画成场面顺序，说明铺陈与数字怎样形成都会印象。"
+    },
+    {
+      "prerequisite": "chinese.xiangtu-differential-association-model-and-limits",
+      "unlocks": "chinese.xiangtu-compare-ritual-and-formal-procedure-through-a-case",
+      "strength": "helpful",
+      "reason": "先用《乡土中国》的关系远近说明不同来往情形，再在同一个案例里逐项比较习俗约束与公布、申诉等正式程序的运行依据。"
+    },
+    {
+      "prerequisite": "chinese.marx-peoples-paper-speech-link-contradictions-to-an-audience",
+      "unlocks": "chinese.cppcc-opening-organize-history-agenda-and-outlook",
+      "strength": "helpful",
+      "reason": "先把演说的例证、评价和听众情境联系起来，再在开幕词中区分回顾会议缘由、说明当前议程和表达展望各自的作用。"
+    },
+    {
+      "prerequisite": "chinese.chronicle-vs-recollection-order",
+      "unlocks": "chinese.yang-chengwu-memoir-connect-local-observation-and-historical-span",
+      "strength": "helpful",
+      "reason": "先按标志分开回忆和叙述当时的时间，再把亲历者现场的所见所闻、事后概括的历史意义和需要复核的时间范围分别记录。"
+    },
+    {
+      "prerequisite": "chinese.select-a-verified-moment-for-a-news-feature",
+      "unlocks": "chinese.hongkong-handover-feature-build-timeplace-counterpoint",
+      "strength": "helpful",
+      "reason": "先从已核现场材料选出一个代表性瞬间，再在多场景特写中串联离港与交接的地点、时段和背景，并区分事件与报道时间。"
+    },
+    {
+      "prerequisite": "chinese.analects-models-and-self-examination",
+      "unlocks": "chinese.analects-ritual-and-reciprocity-apply-different-questions",
+      "strength": "helpful",
+      "reason": "先根据语录所面对的行为区分见贤与内省，再把克己复礼、推己及人分别放到相应问答和行为情境中，说明各自回应的问题。"
+    },
+    {
+      "prerequisite": "chinese.compare-different-literary-effects-of-the-same-first-person-form",
+      "unlocks": "chinese.david-copperfield-adult-narrator-and-child-labour",
+      "strength": "helpful",
+      "reason": "先用叙述者的位置和年龄比较两段第一人称文字的表达效果，再在同一位叙述者身上分清童年所见与成人回望各自提供的认识。"
+    },
+    {
+      "prerequisite": "chinese.let-a-science-fiction-premise-have-consistent-consequences",
+      "unlocks": "chinese.marquez-macondo-link-insomnia-to-collective-memory",
+      "strength": "helpful",
+      "reason": "先沿想象设定检查后续行动是否遵守作品自己的规则，再读马孔多居民怎样从给物件加标签到保留用法，理解遗忘如何改变共同生活。"
+    },
+    {
+      "prerequisite": "chinese.test-two-unqualified-claims-in-the-same-case",
+      "unlocks": "chinese.check-matched-time-and-scope-before-claiming-contradiction",
+      "strength": "helpful",
+      "reason": "先把两项断言放在同一案例核对，再逐项检查对象、时段、方面和量词是否一致，确定表面相反的话是否构成矛盾。"
+    },
+    {
+      "prerequisite": "chinese.reconstruct-a-choice-from-narrative-constraints",
+      "unlocks": "chinese.reason-from-options-only-after-checking-exhaustiveness",
+      "strength": "helpful",
+      "reason": "先根据当时的条件列出人物实际可以选择的做法，再检查一组判断的备选是否覆盖所有可能，判断排除一项能不能推出另一项成立。"
+    },
+    {
+      "prerequisite": "chinese.check-matched-time-and-scope-before-claiming-contradiction",
+      "unlocks": "chinese.distinguish-refuting-a-thesis-and-proving-by-contradiction",
+      "strength": "helpful",
+      "reason": "先在同一对象与范围中核清何处发生冲突，再比较两种间接论证各自采用的初始假设、推出的矛盾与所能成立的结论。"
+    },
+    {
+      "prerequisite": "chinese.plant-and-check-a-fair-detail-in-a-short-short-story",
+      "unlocks": "chinese.microfiction-build-a-small-scene-with-an-earned-turn",
+      "strength": "helpful",
+      "reason": "先请试读者从结尾回找一处预先写入的细节，再把人物、主要行动和伏笔压到同一场面，检查删改后转折是否仍然有据可回读。"
+    },
+    {
+      "prerequisite": "chinese.explain-a-material-to-claim-connection-and-check-exceptions",
+      "unlocks": "chinese.engels-letter-distinguish-an-economic-basis-from-one-way-causation",
+      "strength": "helpful",
+      "reason": "先为论据怎样推出判断写明成立条件，再给信中的基础制约、各因素相互作用和反馈分别画线，核对文字支持哪种关系。"
+    },
+    {
+      "prerequisite": "chinese.sequence-a-scientific-discovery-by-claim-and-check",
+      "unlocks": "chinese.mao-correct-ideas-distinguish-two-movements-between-practice-and-knowledge",
+      "strength": "helpful",
+      "reason": "先按过程图区分记录、判断和核查，再把短文论说的两次转换分开，说明何处由材料形成认识，何处把认识放回具体条件中检验。"
+    },
+    {
+      "prerequisite": "chinese.assign-distinct-subclaims-to-an-argument-outline",
+      "unlocks": "chinese.two-integrations-speech-follow-conditions-outcomes-and-context",
+      "strength": "helpful",
+      "reason": "先让分论点各负责一个确定问题，再按文中两种关系分别标概念、条件及相配例证，回看各层论述怎样支持作者的总判断。"
+    },
+    {
+      "prerequisite": "chinese.hongkong-handover-feature-build-timeplace-counterpoint",
+      "unlocks": "chinese.xia-yan-bonded-workers-link-a-day-to-reported-institutions",
+      "strength": "helpful",
+      "reason": "先给报道场景及其背景分别标时间和出处，再把《包身工》一天中可观察的行动对上调查写出的制度，说明哪些后果有哪类材料支持。"
+    },
+    {
+      "prerequisite": "chinese.check-a-speakers-intention-with-words-and-context",
+      "unlocks": "chinese.sun-li-lotus-marsh-connect-dialogue-and-changing-agency",
+      "strength": "helpful",
+      "reason": "先以话语、场合和实际动作核对说话意图，再比较《荷花淀》中人物前后的对白及行动，找出哪些线索支持对人物成长的解释。"
+    },
+    {
+      "prerequisite": "chinese.sima-qian-hongmen-separate-what-guests-know",
+      "unlocks": "chinese.ban-gu-su-wu-track-missions-and-changing-testimony",
+      "strength": "helpful",
+      "reason": "先给每条消息标出谁说、谁听见和何时得知，再按使节处境比较劝说、传闻和史家叙述，说明它们分别如何影响人物选择。"
+    },
+    {
+      "prerequisite": "chinese.thunderstorm-disclosure-reframes-earlier-dialogue",
+      "unlocks": "chinese.ibsen-doll-house-read-final-sound-through-changing-dialogue",
+      "strength": "helpful",
+      "reason": "先用称呼、问答和舞台动作核对角色关系的转向，再在《玩偶之家》中将读信前后对白和结尾声响连起来，说明最后的动作何以成立。"
+    },
+    {
+      "prerequisite": "chinese.earth-edge-use-verbal-repetition-to-shape-free-verse-force",
+      "unlocks": "chinese.goethe-mignon-refrain-link-landscape-and-address",
+      "strength": "helpful",
+      "reason": "先找反复句式在不同诗段中的节奏作用，再为《迷娘》的每次问句记录所见空间和呼告对象，说明反复如何加强归乡感。"
+    },
+    {
+      "prerequisite": "chinese.anchor-a-personified-travel-narrator-in-verifiable-places",
+      "unlocks": "chinese.transtromer-tree-sky-read-projected-motion-and-pause",
+      "strength": "helpful",
+      "reason": "先把可见场景与拟人视点中的想象分开，再核对《树和天空》里雨、树的动作和停顿各属于怎样的观察或表达。"
+    },
+    {
+      "prerequisite": "chinese.distinguish-a-characters-unspoken-thought-from-an-observers-knowledge",
+      "unlocks": "chinese.shen-congwen-border-town-connect-festival-space-and-unspoken-feeling",
+      "strength": "helpful",
+      "reason": "先区分读者能够推测的心情和角色实际知道的事，再沿节日、渡口与等候场面寻找声音、动作与话语，检验没有直说的感受。"
+    },
+    {
+      "prerequisite": "chinese.show-how-an-ending-returns-to-an-opening-detail",
+      "unlocks": "chinese.xu-zhimo-cambridge-match-refrain-and-rising-falling-sound",
+      "strength": "helpful",
+      "reason": "先比较首尾重现的词句在中间经历之后增加了什么意味，再按《再别康桥》的声音层次写下想象放歌和实际静默，说明回环如何表现告别。"
+    },
+    {
+      "prerequisite": "chinese.gudu-autumn-explain-how-ordinary-details-support-the-keynote",
+      "unlocks": "chinese.mao-dun-landscape-scenes-test-what-human-action-adds",
+      "strength": "helpful",
+      "reason": "先用稀疏声色和日常细节说明散文的总体感受，再把《风景谈》各场面分成自然所见、人物动作和作者判断，找出人的活动怎样改写景象。"
+    },
+    {
+      "prerequisite": "chinese.cite-a-specific-opera-performance-to-explain-one-expressive-choice",
+      "unlocks": "chinese.jia-pingwa-qinqiang-connect-vocal-style-audience-and-local-life",
+      "strength": "helpful",
+      "reason": "先为一处可听可见的戏曲表演写可回查的评论，再对照《秦腔》所写的声腔、观众反应和生活场合，据此解释地域生活怎样进入表演描写。"
+    },
+    {
+      "prerequisite": "chinese.classify-a-dramatic-conflict-by-the-aim-and-the-obstacle",
+      "unlocks": "chinese.lao-she-teahouse-read-social-conflicts-in-one-public-room",
+      "strength": "helpful",
+      "reason": "先用角色意图和所遇阻碍识别一场冲突，再沿同一茶馆里各人物进出的次序并列各组规矩、身份与行动，说明一处场景怎样呈现多组矛盾。"
+    },
+    {
+      "prerequisite": "chinese.explain-an-unfamiliar-scale-with-a-matched-reference",
+      "unlocks": "chinese.sagan-cosmos-narration-keep-scale-and-evidence-visible",
+      "strength": "helpful",
+      "reason": "先为陌生尺度找同一性质的参照并区分设想和已知，再跟随《宇宙的边疆》的叙述顺序核对单位、时空标记和对应的观察证据。"
+    },
+    {
+      "prerequisite": "chinese.test-a-language-rule-with-matched-contexts",
+      "unlocks": "chinese.design-a-language-use-inquiry-with-context-coding",
+      "strength": "helpful",
+      "reason": "先用情境相近的例句核对一个语言判断，再把场合、说话对象、用途和正式规范分栏编码，使同一份语料能够按同一比较规则复查。"
+    },
+    {
+      "prerequisite": "chinese.xunzi-learning-analogies-distinguish-mechanisms",
+      "unlocks": "chinese.laozi-eight-chapters-compare-flexibility-with-self-restraint",
+      "strength": "helpful",
+      "reason": "先逐段核对各个比喻或对照说明的关系，再把《老子》各章关于水、自知和节制的措辞与所说后果分别配对，保留章节间的差异。"
+    },
+    {
+      "prerequisite": "chinese.mencius-four-beginnings-connect-response-and-cultivation",
+      "unlocks": "chinese.mencius-build-haoran-qi-by-repeated-just-action",
+      "strength": "helpful",
+      "reason": "先从具体反应与后续培育读孟子的扩充思路，再把揠苗故事里的目标、做法和后果同积义的时间条件对应，说明寓言限制了怎样的速成期待。"
+    },
+    {
+      "prerequisite": "chinese.jia-yi-contrast-qin-conquest-with-post-unification-rule",
+      "unlocks": "chinese.li-si-remonstrance-test-exclusion-by-historical-examples",
+      "strength": "helpful",
+      "reason": "先辨认议论里的秦国史例分别能解释扩张还是治理，再按任用先例、取物取人的比较和逐客后果三层读李斯的劝谏，核对前例能支持哪一步。"
+    },
+    {
+      "prerequisite": "chinese.changsha-turn-a-river-panorama-into-a-generational-question",
+      "unlocks": "chinese.wang-bo-tengwang-shift-from-panorama-to-personal-turn",
+      "strength": "helpful",
+      "reason": "先从铺景、设问和回忆标出词里的观察与情感转折，再在《滕王阁序》中沿城郭、洲渚与长天辨认铺陈的层次和转入身世的骈偶句。"
+    },
+    {
+      "prerequisite": "chinese.wang-wei-mountain-evening-read-hidden-actions-through-sound",
+      "unlocks": "chinese.wang-yucheng-read-bamboo-tower-through-changing-sound-scenes",
+      "strength": "helpful",
+      "reason": "先从景物中的声响追查哪些活动有文本线索，再按《黄冈竹楼记》里的雨雪与楼上活动组织声景，对照移任和竹楼寿命如何改变它们的意义。"
+    },
+    {
+      "prerequisite": "chinese.xu-zhimo-cambridge-match-refrain-and-rising-falling-sound",
+      "unlocks": "chinese.mao-preface-trace-feeling-across-poetry-song-and-gesture",
+      "strength": "helpful",
+      "reason": "先从一首诗比较语言、可听节奏和静默怎样呈现感受，再按《毛诗序》说明情志为何依次引出言、歌与动作，并用同一感受的几种呈现核对理解。"
+    },
+    {
+      "prerequisite": "chinese.mao-preface-trace-feeling-across-poetry-song-and-gesture",
+      "unlocks": "chinese.bai-juyi-map-feeling-language-sound-and-meaning",
+      "strength": "helpful",
+      "reason": "先把诗歌的情志与说唱方式分开读，再将《与元九书》中的根、苗、花、实逐项对回情、言、声、义，用诗句的具体措辞核对四者的作用。"
+    },
+    {
+      "prerequisite": "chinese.connect-a-landscape-paintings-composition-to-its-evoked-mood",
+      "unlocks": "chinese.zheng-xie-distinguish-observed-conceived-and-drawn-bamboo",
+      "strength": "helpful",
+      "reason": "先在画面上指出构图、视线和笔墨提供的证据，再按《题画》分清竹景观察、心中构思和实际运笔带来的变化，找出依据如何进入作品。"
+    },
+    {
+      "prerequisite": "chinese.use-a-remembered-scene-to-interpret-a-relationship-now",
+      "unlocks": "chinese.li-yu-yumeiren-contrast-recurring-seasons-with-personal-change",
+      "strength": "helpful",
+      "reason": "先把眼前可见的事和回忆里的经历分别注明时点，再在《虞美人》中比较会再来的景物和不可追回的人事，从结句的水势读出情感尺度。"
+    },
+    {
+      "prerequisite": "chinese.du-fu-shu-xiang-tie-place-memory-to-unfinished-service",
+      "unlocks": "chinese.wang-anshi-guizhixiang-use-jinling-view-to-question-the-past",
+      "strength": "helpful",
+      "reason": "先区分眼前地点及由它引发的历史追念，再在《桂枝香》中依次标出演前晚秋、六朝往事和仍可听闻的曲调，说明词怎样回到当下。"
+    },
+    {
+      "prerequisite": "chinese.li-bai-tianmu-dream-track-thresholds-and-waking-stance",
+      "unlocks": "chinese.su-shi-jiangchengzi-separate-waking-thought-dream-and-return",
+      "strength": "helpful",
+      "reason": "先给一首作品标清入梦、梦中和醒后转换，再在《江城子》分别找多年思念、梦里无言相看和醒后想念所据的具体词句。"
+    },
+    {
+      "prerequisite": "chinese.lotus-pond-separate-moonlight-leaves-and-the-walkers-mood",
+      "unlocks": "chinese.zhou-bangyan-sumuzhe-link-observed-lotus-to-dream-home",
+      "strength": "helpful",
+      "reason": "先把作者的实际步行视点、荷景和自己的感受分别记录，再在《苏幕遮》标出眼前风荷、故乡回忆和梦中设想，说明芙蓉浦如何呼应。"
+    },
+    {
+      "prerequisite": "chinese.xu-zhimo-cambridge-match-refrain-and-rising-falling-sound",
+      "unlocks": "chinese.li-qingzhao-shengshengman-compare-repeated-sounds-with-autumn-details",
+      "strength": "helpful",
+      "reason": "先沿诗句的复现和声音变化辨认表达节奏，再把《声声慢》起句叠字和晚景听到的细雨分开读，说明声音与等待怎样延长愁感。"
+    },
+    {
+      "prerequisite": "chinese.du-fu-shu-xiang-tie-place-memory-to-unfinished-service",
+      "unlocks": "chinese.lu-you-shufen-contrast-earlier-resolve-with-present-aging",
+      "strength": "helpful",
+      "reason": "先用地点和事业细节解释诗人为何追念前人，再在《书愤》中对照早年壮怀与衰鬓，把结尾《出师表》的用典接到仍未实现的志向。"
+    },
+    {
+      "prerequisite": "chinese.su-shi-red-cliff-change-of-perspective-in-dialogue",
+      "unlocks": "chinese.zhang-xiaoxiang-dongting-reflection-and-inner-clarity",
+      "strength": "helpful",
+      "reason": "先在水月描写中辨认观察角度与情理阐发的关系，再读《念奴娇》如何借湖天相映和冰雪意象写自况，给每处解释找对应词句。"
+    },
+    {
+      "prerequisite": "chinese.wang-anshi-guizhixiang-use-jinling-view-to-question-the-past",
+      "unlocks": "chinese.xin-qiji-yongyule-order-allusions-by-their-rhetorical-roles",
+      "strength": "helpful",
+      "reason": "先从登临所见、地方往事和返回当下的线索分层阅读，再逐一核对《永遇乐》的不同典故分别支持追怀、警戒或用人之问中的哪一项。"
+    },
+    {
+      "prerequisite": "chinese.bao-zhao-road-hardship-test-the-gap-between-words-and-feeling",
+      "unlocks": "chinese.xin-qiji-zaokou-read-river-direction-and-final-limits",
+      "strength": "helpful",
+      "reason": "先分清流水意象和诗人明说的情绪之间的关系，再沿造口壁词的山水方向与末尾鸟声核对坚持的读法及仍留在结尾的忧思。"
+    },
+    {
+      "prerequisite": "chinese.combine-a-scene-overview-with-representative-detail",
+      "unlocks": "chinese.xin-qiji-yuanxi-focus-from-festival-crowd-to-a-single-figure",
+      "strength": "helpful",
+      "reason": "先找能把全场气氛写具体的一处局部，再在《青玉案》跟踪满城灯火、人群寻找和灯火疏落处的视线变化，解释人物如何进入读者视野。"
+    },
+    {
+      "prerequisite": "chinese.wang-anshi-guizhixiang-use-jinling-view-to-question-the-past",
+      "unlocks": "chinese.jiang-kui-yangzhou-slow-read-ruins-through-earlier-literary-memory",
+      "strength": "helpful",
+      "reason": "先在登临词里分别圈出眼前所见与带入的旧事，再比较《扬州慢》的旧日文学线索与当下声景，并说明桥和红药承接了怎样的追问。"
+    },
+    {
+      "prerequisite": "chinese.cao-cao-duan-ge-xing-turn-longing-into-welcoming-talent",
+      "unlocks": "chinese.liu-kezhuang-he-xinlang-distinguish-critical-warning-from-recruitment-call",
+      "strength": "helpful",
+      "reason": "先按短歌中忧思、希望相逢和求贤的线索解释呼唤对象，再读《贺新郎》如何同时用旧例提出识才理由、用反诘警醒听者。"
+    },
+    {
+      "prerequisite": "chinese.tang-xianzu-garden-song-juxtapose-flower-and-neglect",
+      "unlocks": "chinese.wang-shifu-duanzhenghao-read-stage-farewell-in-autumn-colour",
+      "strength": "helpful",
+      "reason": "先分开唱段中展开的景色与角色说出的怜惜，再在《长亭送别》中用暮秋物象、问句和离人泪说明景物如何写入离别感受。"
     }
   ],
   "questions": [

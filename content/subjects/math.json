@@ -124951,6 +124951,402 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier",
+      "title": "代回矩阵核对非零特征向量与有符号倍率",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 第四讲 变换的不变量与矩阵的特征向量",
+      "section": "特征值与特征向量",
+      "goal": "对一个给定的非零平面列向量计算像，用同一实数倍数核对两个分量，理解零特征值。",
+      "explanation": "对一个给定的非零平面列向量计算像，用同一实数倍数核对两个分量，理解零特征值。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "第四讲 变换的不变量与矩阵的特征向量",
+        "特征值与特征向量"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第四讲 变换的不变量与矩阵的特征向量",
+          "chapter": "特征值与特征向量 · 第64页 · 代回矩阵核对非零特征向量与有符号倍率",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=70",
+          "location": "历史人教A版，印刷第64页（PDF文件第70页）。原页以反射和伸缩为例定义非零特征向量，区分倍率为正、为负和为零时的像。",
+          "diagnostic_questions": [
+            "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier.pep-a42-p64-basic",
+            "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier.pep-a42-p64-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.decide-whether-a-planar-rotation-has-a-real-eigendirection",
+      "title": "用旋转后的共线条件判断实特征方向",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 第四讲 变换的不变量与矩阵的特征向量",
+      "section": "特征值与特征向量",
+      "goal": "用原向量和旋转后的像是否共线判断实平面旋转的特征方向，比较直角与半周转向。",
+      "explanation": "用原向量和旋转后的像是否共线判断实平面旋转的特征方向，比较直角与半周转向。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "第四讲 变换的不变量与矩阵的特征向量",
+        "特征值与特征向量"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第四讲 变换的不变量与矩阵的特征向量",
+          "chapter": "特征值与特征向量 · 第66页 · 用旋转后的共线条件判断实特征方向",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=72",
+          "location": "历史人教A版，印刷第66页（PDF文件第72页）。例3用三十度旋转后非零向量与原向量不共线，说明对应的二阶实矩阵没有实特征方向。",
+          "diagnostic_questions": [
+            "math.decide-whether-a-planar-rotation-has-a-real-eigendirection.pep-a42-p66-basic",
+            "math.decide-whether-a-planar-rotation-has-a-real-eigendirection.pep-a42-p66-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant",
+      "title": "用二阶特征行列式求两个实特征值",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 第四讲 变换的不变量与矩阵的特征向量",
+      "section": "特征值与特征向量的计算",
+      "goal": "将 λI−A 的行列式置零，在两个不同实根的例子中核对和、积及矩阵元素位置。",
+      "explanation": "将 λI−A 的行列式置零，在两个不同实根的例子中核对和、积及矩阵元素位置。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "第四讲 变换的不变量与矩阵的特征向量",
+        "特征值与特征向量的计算"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第四讲 变换的不变量与矩阵的特征向量",
+          "chapter": "特征值与特征向量的计算 · 第69页 · 用二阶特征行列式求两个实特征值",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=75",
+          "location": "历史人教A版，印刷第69页（PDF文件第75页）。原页把 λI−A 的二阶行列式展开为特征多项式，例5分解后得到两个不同的实根。",
+          "diagnostic_questions": [
+            "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant.pep-a42-p69-basic",
+            "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant.pep-a42-p69-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector",
+      "title": "为指定特征值解出非零向量并代回",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 第四讲 变换的不变量与矩阵的特征向量",
+      "section": "特征值与特征向量的计算",
+      "goal": "将特征值代入相应齐次方程，选择非零解并回代，核对向量所对应的特征值。",
+      "explanation": "将特征值代入相应齐次方程，选择非零解并回代，核对向量所对应的特征值。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "第四讲 变换的不变量与矩阵的特征向量",
+        "特征值与特征向量的计算"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第四讲 变换的不变量与矩阵的特征向量",
+          "chapter": "特征值与特征向量的计算 · 第70页 · 为指定特征值解出非零向量并代回",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=76",
+          "location": "历史人教A版，印刷第70页（PDF文件第76页）。例5在求得两个特征值后分别代入齐次方程，取每组的一个非零解。",
+          "diagnostic_questions": [
+            "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector.pep-a42-p70-basic",
+            "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector.pep-a42-p70-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector",
+      "title": "用特征值幂计算固定方向上的反复作用",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 第四讲 变换的不变量与矩阵的特征向量",
+      "section": "Aⁿα 的简单表示",
+      "goal": "已知非零特征向量及倍率，求反复作用后的倍数，检查负倍率的奇偶效应。",
+      "explanation": "已知非零特征向量及倍率，求反复作用后的倍数，检查负倍率的奇偶效应。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "第四讲 变换的不变量与矩阵的特征向量",
+        "Aⁿα 的简单表示"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第四讲 变换的不变量与矩阵的特征向量",
+          "chapter": "Aⁿα 的简单表示 · 第71页 · 用特征值幂计算固定方向上的反复作用",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=77",
+          "location": "历史人教A版，印刷第71页（PDF文件第77页）。原页从轴反射的两条特征方向出发，说明连续作用 n 次等于乘特征值的 n 次幂。",
+          "diagnostic_questions": [
+            "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector.pep-a42-p71-basic",
+            "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector.pep-a42-p71-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.propagate-a-linear-combination-of-two-plane-eigenvectors",
+      "title": "分开计算两条特征方向的矩阵幂",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 第四讲 变换的不变量与矩阵的特征向量",
+      "section": "Aⁿα 的简单表示",
+      "goal": "先按不共线的两个特征向量分解输入，再分别乘对应特征值的幂并合成。",
+      "explanation": "先按不共线的两个特征向量分解输入，再分别乘对应特征值的幂并合成。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "第四讲 变换的不变量与矩阵的特征向量",
+        "Aⁿα 的简单表示"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第四讲 变换的不变量与矩阵的特征向量",
+          "chapter": "Aⁿα 的简单表示 · 第72页 · 分开计算两条特征方向的矩阵幂",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=78",
+          "location": "历史人教A版，印刷第72页（PDF文件第78页）。原页用 α 的两个特征方向分量推导 Aⁿα，性质1明确两个不同特征值及对应向量。",
+          "diagnostic_questions": [
+            "math.propagate-a-linear-combination-of-two-plane-eigenvectors.pep-a42-p72-basic",
+            "math.propagate-a-linear-combination-of-two-plane-eigenvectors.pep-a42-p72-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.build-a-two-state-transfer-matrix-from-origin-based-shares",
+      "title": "按出发组列出两类转移的比例矩阵",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 第四讲 变换的不变量与矩阵的特征向量",
+      "section": "特征向量在实际问题中的应用",
+      "goal": "将按原组计的转移比例放入对应矩阵列，算出一轮状态并检查总量守恒。",
+      "explanation": "将按原组计的转移比例放入对应矩阵列，算出一轮状态并检查总量守恒。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "第四讲 变换的不变量与矩阵的特征向量",
+        "特征向量在实际问题中的应用"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第四讲 变换的不变量与矩阵的特征向量",
+          "chapter": "特征向量在实际问题中的应用 · 第73页 · 按出发组列出两类转移的比例矩阵",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=79",
+          "location": "历史人教A版，印刷第73页（PDF文件第79页）。原页从两类人口各自的留存率和迁出率写出首轮状态，并用列向量表示。",
+          "diagnostic_questions": [
+            "math.build-a-two-state-transfer-matrix-from-origin-based-shares.pep-a42-p73-basic",
+            "math.build-a-two-state-transfer-matrix-from-origin-based-shares.pep-a42-p73-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component",
+      "title": "从两类转移率和衰减分量判断长期平衡",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 第四讲 变换的不变量与矩阵的特征向量",
+      "section": "特征向量在实际问题中的应用",
+      "goal": "以双向转移流量平衡求稳定比例，用绝对值小于一的特征值解释何以失去初始偏差。",
+      "explanation": "以双向转移流量平衡求稳定比例，用绝对值小于一的特征值解释何以失去初始偏差。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "第四讲 变换的不变量与矩阵的特征向量",
+        "特征向量在实际问题中的应用"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第四讲 变换的不变量与矩阵的特征向量",
+          "chapter": "特征向量在实际问题中的应用 · 第75页 · 从两类转移率和衰减分量判断长期平衡",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=81",
+          "location": "历史人教A版，印刷第75页（PDF文件第81页）。原页用等于 1 的特征值与绝对值小于 1 的另一特征值推导长期比例，并用双向迁移相抵解释平衡。",
+          "diagnostic_questions": [
+            "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component.pep-a42-p75-basic",
+            "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component.pep-a42-p75-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column",
+      "title": "把两条方程按行写成一个矩阵方程",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 第三讲 逆变换与逆矩阵",
+      "section": "二元一次方程组的矩阵形式",
+      "goal": "固定未知量顺序，把每条方程的系数向量写成一行并保留对应右端。",
+      "explanation": "固定未知量顺序，把每条方程的系数向量写成一行并保留对应右端。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "第三讲 逆变换与逆矩阵",
+        "二元一次方程组的矩阵形式"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第三讲 逆变换与逆矩阵",
+          "chapter": "二元一次方程组的矩阵形式 · 第56页 · 把两条方程按行写成一个矩阵方程",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=62",
+          "location": "历史人教A版，印刷第56页（PDF文件第62页）。原页从两条方程读出二阶系数矩阵、未知量列和右端列，并将求解视作找给定像的原向量。",
+          "diagnostic_questions": [
+            "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column.pep-a42-p56-basic",
+            "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column.pep-a42-p56-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution",
+      "title": "用二阶行列式判断齐次方程组的非零解",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 第三讲 逆变换与逆矩阵",
+      "section": "逆矩阵与二元一次方程组",
+      "goal": "固定右端全零，利用行列式为零判断何时存在非零解，再选一个非零向量代回。",
+      "explanation": "固定右端全零，利用行列式为零判断何时存在非零解，再选一个非零向量代回。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "第三讲 逆变换与逆矩阵",
+        "逆矩阵与二元一次方程组"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第三讲 逆变换与逆矩阵",
+          "chapter": "逆矩阵与二元一次方程组 · 第59页 · 用二阶行列式判断齐次方程组的非零解",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=65",
+          "location": "历史人教A版，印刷第59页（PDF文件第65页）。原页说明齐次组总有零解，并用可逆条件证明非零解存在的充要条件。",
+          "diagnostic_questions": [
+            "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution.pep-a42-p59-basic",
+            "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution.pep-a42-p59-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse",
+      "title": "先验行列式，再用逆矩阵解二元一次方程组",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 第三讲 逆变换与逆矩阵",
+      "section": "逆矩阵与二元一次方程组",
+      "goal": "判断二阶系数矩阵可逆，左乘逆矩阵求唯一解，并代回原方程检查。",
+      "explanation": "判断二阶系数矩阵可逆，左乘逆矩阵求唯一解，并代回原方程检查。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "第三讲 逆变换与逆矩阵",
+        "逆矩阵与二元一次方程组"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第三讲 逆变换与逆矩阵",
+          "chapter": "逆矩阵与二元一次方程组 · 第60页 · 先验行列式，再用逆矩阵解二元一次方程组",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=66",
+          "location": "历史人教A版，印刷第60页（PDF文件第66页）。原页例题依次写出矩阵式、计算非零行列式、构造逆矩阵并左乘右端列。",
+          "diagnostic_questions": [
+            "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse.pep-a42-p60-basic",
+            "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse.pep-a42-p60-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.expand-a-three-by-three-determinant-along-its-first-row",
+      "title": "用首行带符号小行列式计算三阶行列式",
+      "subject": "数学",
+      "grade": 12,
+      "band": "高中",
+      "unit": "历史选修4-2 · 第三讲 逆变换与逆矩阵",
+      "section": "探究与发现 三阶矩阵与三阶行列式",
+      "goal": "按首行正、负、正的次序取二阶余子式，能用零项简化并保留其他项的符号。",
+      "explanation": "按首行正、负、正的次序取二阶余子式，能用零项简化并保留其他项的符号。",
+      "source": "math-pep-a42-historical-2008",
+      "aliases": [
+        "第三讲 逆变换与逆矩阵",
+        "探究与发现 三阶矩阵与三阶行列式"
+      ],
+      "editions": [
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第三讲 逆变换与逆矩阵",
+          "chapter": "探究与发现 三阶矩阵与三阶行列式 · 第62页 · 用首行带符号小行列式计算三阶行列式",
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/c7953957a897fab909e6274347db0b518686a180/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=68",
+          "location": "历史人教A版，印刷第62页（PDF文件第68页）。原页把三阶行列式定义为首行三项与相应二阶行列式的带符号组合。",
+          "diagnostic_questions": [
+            "math.expand-a-three-by-three-determinant-along-its-first-row.pep-a42-p62-basic",
+            "math.expand-a-three-by-three-determinant-along-its-first-row.pep-a42-p62-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -158463,6 +158859,114 @@
       "unlocks": "math.track-opposite-segment-directions-in-a-four-side-rectangular-rebound",
       "strength": "helpful",
       "reason": "先在一面边界把折线路径展开，读清同一个反弹点的等角关系，再沿矩形各边追踪角度，检验相对两段路径是否平行。"
+    },
+    {
+      "prerequisite": "math.apply-a-two-by-two-matrix-to-a-plane-column-vector-by-rows",
+      "unlocks": "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier",
+      "strength": "helpful",
+      "reason": "先按矩阵的行求出向量的像，再逐分量比较原向量和像是否共用一个有符号倍率。"
+    },
+    {
+      "prerequisite": "math.read-counterclockwise-planar-rotation-from-its-two-by-two-matrix",
+      "unlocks": "math.decide-whether-a-planar-rotation-has-a-real-eigendirection",
+      "strength": "helpful",
+      "reason": "先根据旋转矩阵判断有向角，再用这个角检验每条过原点的实直线是否保持。"
+    },
+    {
+      "prerequisite": "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier",
+      "unlocks": "math.decide-whether-a-planar-rotation-has-a-real-eigendirection",
+      "strength": "helpful",
+      "reason": "把非零向量及其像成比例的判定迁移到旋转角的共线检验。"
+    },
+    {
+      "prerequisite": "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse",
+      "unlocks": "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant",
+      "strength": "helpful",
+      "reason": "用已经学过的二阶行列式判断 λI−A 何时不可逆，从而求出可有非零解的 λ。"
+    },
+    {
+      "prerequisite": "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant",
+      "unlocks": "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector",
+      "strength": "helpful",
+      "reason": "先找出使齐次方程组可有非零解的特征值，再用这个值解足以成立的非零方向。"
+    },
+    {
+      "prerequisite": "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector",
+      "unlocks": "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector",
+      "strength": "helpful",
+      "reason": "先将非零向量及倍率配对核实，再计算同一个变换在这一方向反复作用的结果。"
+    },
+    {
+      "prerequisite": "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector",
+      "unlocks": "math.propagate-a-linear-combination-of-two-plane-eigenvectors",
+      "strength": "helpful",
+      "reason": "先掌握单个特征方向的幂，再对两个不共线方向各自作幂并合成。"
+    },
+    {
+      "prerequisite": "physics.bound-and-solve-a-resultant-from-vector-angle-and-component-information",
+      "unlocks": "math.propagate-a-linear-combination-of-two-plane-eigenvectors",
+      "strength": "helpful",
+      "reason": "把物理中按方向保留分量并重建合向量的方法用于矩阵幂，分别算出两条已知特征方向的贡献。"
+    },
+    {
+      "prerequisite": "geography.population-migration-flow-matrix-and-net-change",
+      "unlocks": "math.build-a-two-state-transfer-matrix-from-origin-based-shares",
+      "strength": "helpful",
+      "reason": "先读清地理迁移表中的来源和目的地，再把同一来源的迁出率和留存率填在状态转移的同一列。"
+    },
+    {
+      "prerequisite": "math.apply-a-two-by-two-matrix-to-a-plane-column-vector-by-rows",
+      "unlocks": "math.build-a-two-state-transfer-matrix-from-origin-based-shares",
+      "strength": "helpful",
+      "reason": "用更新矩阵的一行分别乘两处原数量，得到一个目的地的完整去向计数。"
+    },
+    {
+      "prerequisite": "math.propagate-a-linear-combination-of-two-plane-eigenvectors",
+      "unlocks": "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component",
+      "strength": "helpful",
+      "reason": "将每个特征方向乘自己的幂，再分辨长期保持的分量和随轮数衰减的分量。"
+    },
+    {
+      "prerequisite": "math.build-a-two-state-transfer-matrix-from-origin-based-shares",
+      "unlocks": "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component",
+      "strength": "helpful",
+      "reason": "由单轮迁移的列规则出发，核对两条迁移流同时存在而总量和组内数量均可保持的条件。"
+    },
+    {
+      "prerequisite": "geography.population-change-births-deaths-and-net-migration",
+      "unlocks": "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component",
+      "strength": "helpful",
+      "reason": "先区分自然增减和双向迁移，再检查数学模型限定总量不变时平衡的成立条件。"
+    },
+    {
+      "prerequisite": "math.apply-a-two-by-two-matrix-to-a-plane-column-vector-by-rows",
+      "unlocks": "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column",
+      "strength": "helpful",
+      "reason": "先认清每一行算一个输出，再把两条方程分别放在系数矩阵的一行。"
+    },
+    {
+      "prerequisite": "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse",
+      "unlocks": "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution",
+      "strength": "helpful",
+      "reason": "先用非零行列式判可逆，再看到齐次矩阵可逆意味着右端为零时只能回到零向量。"
+    },
+    {
+      "prerequisite": "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column",
+      "unlocks": "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse",
+      "strength": "helpful",
+      "reason": "将两条方程写成同一个矩阵式后，在证实系数矩阵可逆的条件下乘它的逆求解。"
+    },
+    {
+      "prerequisite": "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution",
+      "unlocks": "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant",
+      "strength": "helpful",
+      "reason": "把行列式为零才可能有非零齐次解的判断，用到含未知特征值的系数矩阵。"
+    },
+    {
+      "prerequisite": "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse",
+      "unlocks": "math.expand-a-three-by-three-determinant-along-its-first-row",
+      "strength": "helpful",
+      "reason": "先熟悉二阶行列式的交叉乘积作差，再分别核算三阶展开中的三个小行列式。"
     }
   ],
   "questions": [
@@ -476021,6 +476525,372 @@
       "correct": 0,
       "hint": "只根据两端能知道总变化和平均变化；想知道某一天还需什么？",
       "feedback": "4天总共提前8分钟，平均每天提前2分钟。中间各日没有记录，逐日变化和具体时刻没有得到验证。"
+    },
+    {
+      "type": "number",
+      "value": -3,
+      "unit": "",
+      "tolerance": 0,
+      "id": "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier.pep-a42-p64-basic",
+      "topic": "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier",
+      "prompt": "A 的两行分别为 (1,2)、(0,−3)，非零列向量 v=(1,−2)。已知 Av 与 v 成比例，倍率是多少？",
+      "hint": "将矩阵的两行分别与 v 配对，再核对两个分量使用的是同一倍率。",
+      "feedback": "Av=(−3,6)=−3v。第一个分量变为 −3 倍，第二个分量也变为 −3 倍。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "v 是特征向量，对应特征值 0。",
+        "v 是特征向量，对应特征值 3。",
+        "Tv 是零向量，所以 v 不可能是特征向量。"
+      ],
+      "correct": 0,
+      "id": "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier.pep-a42-p64-transfer",
+      "topic": "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier",
+      "prompt": "线性变换 T 把 (x,y) 变为 (3x,0)。关于非零向量 v=(0,2) 的判断，哪项正确？",
+      "hint": "核对定义排除的是输入零向量还是输入的像。",
+      "feedback": "v 非零且 Tv=(0,0)=0v，所以特征值为 0。特征向量要求非零，特征值允许为 0。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "只有 x 轴方向有实特征向量。",
+        "不存在实特征向量。",
+        "全部非零向量都是特征值 1 的特征向量。"
+      ],
+      "correct": 1,
+      "id": "math.decide-whether-a-planar-rotation-has-a-real-eigendirection.pep-a42-p66-basic",
+      "topic": "math.decide-whether-a-planar-rotation-has-a-real-eigendirection",
+      "prompt": "把平面绕原点逆时针旋转 90°。对任意非零向量 v，哪项判断成立？",
+      "hint": "比较向量和它的像的夹角。共线时夹角只能为 0° 或 180°。",
+      "feedback": "90° 旋转把每个非零向量变为垂直方向，不存在使 Rv=λv 成立的实数 λ。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "组合仍没有实特征向量。",
+        "只有两个坐标轴提供实特征方向。",
+        "每个非零向量都是特征向量，所对特征值为 −1。"
+      ],
+      "correct": 2,
+      "id": "math.decide-whether-a-planar-rotation-has-a-real-eigendirection.pep-a42-p66-transfer",
+      "topic": "math.decide-whether-a-planar-rotation-has-a-real-eigendirection",
+      "prompt": "一个装置连续做两次相同的 90° 平面旋转。把两次合为一次变换，哪项判断成立？",
+      "hint": "两次直角旋转合成半周，检查每条直线上的像。",
+      "feedback": "旋转 180° 把任意向量变成相反向量，因此对每个非零 v 都有 R²v=−v。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "3 和 4。",
+        "2 和 5。",
+        "−2 和 −5。"
+      ],
+      "correct": 1,
+      "id": "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant.pep-a42-p69-basic",
+      "topic": "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant",
+      "prompt": "A 的两行是 (4,1)、(2,3)。A 的两个实特征值是哪一组？",
+      "hint": "用 (λ−4)(λ−3) 减去两个非对角元的乘积。",
+      "feedback": "行列式等于 λ²−7λ+10=(λ−2)(λ−5)，所以根为 2 和 5。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "非对角元乘积为 0，方程是 (λ−3)(λ−1)=0。",
+        "上方的 −2 应直接加进行列式，方程是 (λ−3)(λ−1)−2=0。",
+        "特征值是非对角位置的 −2 和 0。"
+      ],
+      "correct": 0,
+      "id": "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant.pep-a42-p69-transfer",
+      "topic": "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant",
+      "prompt": "B 的两行是 (3,−2)、(0,1)。哪项正确地把该矩阵的非对角元用于求特征值？",
+      "hint": "二阶行列式用两条对角线的乘积作差。",
+      "feedback": "下方非对角元为 0，故非对角线乘积为 0。特征值为主对角线的 3 和 1。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "(0,0)。",
+        "(1,2)。",
+        "(1,−2)。"
+      ],
+      "correct": 2,
+      "id": "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector.pep-a42-p70-basic",
+      "topic": "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector",
+      "prompt": "A 的两行是 (5,2)、(0,1)。对于特征值 λ=1，哪个列向量可以通过代回验证？",
+      "hint": "求解 Av=v 的第一分量条件，再筛去零向量。",
+      "feedback": "方程给出 4x+2y=0，可取 x=1、y=−2。此时 Av=(1,−2)=v。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "(2,−2) 可用，因为把向量各分量都写为非零即可。",
+        "(−2,−2) 可用，因为 Bv=(−10,−10)=5v。",
+        "(−2,−2) 需要归一化后才可称为特征向量。"
+      ],
+      "correct": 1,
+      "id": "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector.pep-a42-p70-transfer",
+      "topic": "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector",
+      "prompt": "B 的两行是 (3,2)、(1,4)，解得一个特征值 5。选取对应的特征向量时，哪项成立？",
+      "hint": "将 λ=5 代回，查看两个坐标需要相等还是相反。",
+      "feedback": "等式给出 x=y。任何满足该关系的非零向量都可用，不要求长度为 1。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "number",
+      "value": 48,
+      "unit": "",
+      "tolerance": 0,
+      "id": "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector.pep-a42-p71-basic",
+      "topic": "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector",
+      "prompt": "已知 Av=−2v 且 v=(1,3)。A 连续作用四次后，所得向量的第二分量是多少？",
+      "hint": "先求 (−2)⁴，再乘原向量的第二分量。",
+      "feedback": "因每次只乘同一倍率，A⁴v=(−2)⁴v=16v，第二分量为 48。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "(−2,3)。",
+        "(2,−3)。",
+        "(−14,21)。"
+      ],
+      "correct": 0,
+      "id": "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector.pep-a42-p71-transfer",
+      "topic": "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector",
+      "prompt": "已知 Av=−v 且 v=(2,−3)。第七次作用后的向量是什么？",
+      "hint": "计算 (−1)⁷，别把反复作用写成把倍率相加。",
+      "feedback": "七次作用得到 (−1)⁷v=−v=(−2,3)。奇数次反向，偶数次回到原向量。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "(9,7)。",
+        "(6,2)。",
+        "(7,9)。"
+      ],
+      "correct": 0,
+      "id": "math.propagate-a-linear-combination-of-two-plane-eigenvectors.pep-a42-p72-basic",
+      "topic": "math.propagate-a-linear-combination-of-two-plane-eigenvectors",
+      "prompt": "Au=2u、Av=−v，u=(1,1)、v=(1,−1)。若 α=(3,1)，A²α 是什么？",
+      "hint": "先将 α 写为 2u+v，然后给两个方向各乘自己的倍率平方。",
+      "feedback": "α=2u+v。A²α=2×4u+1×v=8u+v=(9,7)。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "54u−8v。",
+        "6u+2v。",
+        "54u+8v。"
+      ],
+      "correct": 2,
+      "id": "math.propagate-a-linear-combination-of-two-plane-eigenvectors.pep-a42-p72-transfer",
+      "topic": "math.propagate-a-linear-combination-of-two-plane-eigenvectors",
+      "prompt": "Au=3u、Av=−2v，u、v 不共线。令 w=2u−v，A³w 的表示是什么？",
+      "hint": "保留 v 的分解系数 −1，并另外计算其倍率的三次幂。",
+      "feedback": "A³w=2×3³u−(−2)³v=54u+8v。分解系数和每个方向的倍率幂相乘。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "(0.8,0.2)、(0.1,0.9)。",
+        "(0.8,0.1)、(0.2,0.9)。",
+        "(0.2,0.1)、(0.8,0.9)。"
+      ],
+      "correct": 1,
+      "id": "math.build-a-two-state-transfer-matrix-from-origin-based-shares.pep-a42-p73-basic",
+      "topic": "math.build-a-two-state-transfer-matrix-from-origin-based-shares",
+      "prompt": "用列向量 (A,B) 记两处的数量。每轮 A 的 20% 转到 B，B 的 10% 转到 A，其余留原处。更新矩阵的两行是什么？",
+      "hint": "第一列对应原来在 A 的数量，分别列它留在 A 和流到 B 的比例。",
+      "feedback": "第一列是 (0.8,0.2)，第二列是 (0.1,0.9)。按行写成 (0.8,0.1)、(0.2,0.9)。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "number",
+      "value": 310,
+      "unit": "",
+      "tolerance": 0,
+      "id": "math.build-a-two-state-transfer-matrix-from-origin-based-shares.pep-a42-p73-transfer",
+      "topic": "math.build-a-two-state-transfer-matrix-from-origin-based-shares",
+      "prompt": "初始 A 有 300 个、B 有 700 个，每轮 A 的 20% 转到 B，B 的 10% 转到 A，过程没有其他增减。第一轮结束时 A 有多少个？",
+      "hint": "用留在 A 的原 A 数量加上从 B 流来的数量。",
+      "feedback": "A 有 0.8×300+0.1×700=310 个。B 有 690 个，合计仍为 1000 个。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "5∶2。",
+        "2∶5。",
+        "1∶1。"
+      ],
+      "correct": 1,
+      "id": "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component.pep-a42-p75-basic",
+      "topic": "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component",
+      "prompt": "两组总量固定，每轮 A 向 B 转出本组的 25%，B 向 A 转出本组的 10%。若已经稳定，A 与 B 数量之比是多少？",
+      "hint": "稳定时两条转移流可以同时存在，比较每轮的实际转出量。",
+      "feedback": "稳定要求 0.25A=0.10B，因此 A∶B=2∶5。比例说的是组内总量和迁移率共同作用。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "仍为 (0.8,0.2)。",
+        "最后只会留在第一类。",
+        "趋近 (0.6,0.4)，因为偏离分量逐轮乘 0.6。"
+      ],
+      "correct": 2,
+      "id": "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component.pep-a42-p75-transfer",
+      "topic": "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component",
+      "prompt": "两类转移的稳定向量 u=(0.6,0.4)，另有方向 v=(1,−1) 的特征值为 0.6。初始为 u+0.2v。若矩阵恒定，长期结果是什么？",
+      "hint": "写出第 n 轮为 u+0.2×0.6ⁿv，再检查第二项。",
+      "feedback": "特征值 1 的稳定分量保持 u。附加分量随 0.6ⁿ 趋近 0，长期比例为 (0.6,0.4)。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "A 的两行是 (1,3)、(2,−1)，b=(7,4)ᵀ。",
+        "A 的两行是 (1,2)、(3,−1)，b=(7,4)ᵀ。",
+        "A 的两行是 (1,3)、(2,−1)，b=(4,7)ᵀ。"
+      ],
+      "correct": 0,
+      "id": "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column.pep-a42-p56-basic",
+      "topic": "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column",
+      "prompt": "把 x+3y=7、2x−y=4 写成 A(x,y)ᵀ=b。哪一项的 A 和 b 都正确？",
+      "hint": "一条方程产生一行，右端列保持这两条方程的顺序。",
+      "feedback": "第一行计算 x+3y 并对应 7，第二行计算 2x−y 并对应 4。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "(1,2)ᵀ。",
+        "(2,1)ᵀ。",
+        "(1,8)ᵀ。"
+      ],
+      "correct": 1,
+      "id": "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column.pep-a42-p56-transfer",
+      "topic": "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column",
+      "prompt": "一个线性变换的两行是 (1,−1)、(3,2)，目标像为 (1,8)ᵀ。哪一个是能产生这个像的原向量？",
+      "hint": "从第一行读出 x−y=1，再以第二行验证是否等于 8。",
+      "feedback": "代入 (2,1) 得到 (2−1,3×2+2×1)=(1,8)，同时满足两条关系。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "只允许零解。",
+        "有非零解，例如 (−2,1)。",
+        "有非零解，例如 (2,1)。"
+      ],
+      "correct": 1,
+      "id": "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution.pep-a42-p59-basic",
+      "topic": "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution",
+      "prompt": "齐次方程组 2x+4y=0、3x+6y=0 的哪个判断正确？",
+      "hint": "先检查两条方程的系数是否成比例，再代入每一个候选。",
+      "feedback": "行列式为 2×6−4×3=0，取 y=1 得 x=−2，两条方程同时满足。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "number",
+      "value": 3,
+      "unit": "",
+      "tolerance": 0,
+      "id": "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution.pep-a42-p59-transfer",
+      "topic": "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution",
+      "prompt": "齐次方程组的系数矩阵两行是 (1,2)、(k,6)。k 取多少时存在非零解？",
+      "hint": "先计算行列式 6−2k，并问什么情形下反解只能得到零向量。",
+      "feedback": "非零解存在恰好要求 6−2k=0，所以 k=3。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "(1,3)ᵀ。",
+        "(11,4)ᵀ。",
+        "(3,1)ᵀ。"
+      ],
+      "correct": 2,
+      "id": "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse.pep-a42-p60-basic",
+      "topic": "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse",
+      "prompt": "A 的两行是 (2,1)、(1,1)，右端列为 (7,4)ᵀ。应用逆矩阵后得到哪一个解？",
+      "hint": "行列式为 1。交换主对角元、变号非对角元后乘右端列。",
+      "feedback": "A⁻¹ 的两行是 (1,−1)、(−1,2)。乘右端列得 (3,1)ᵀ，代回分别是 7 和 4。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "number",
+      "value": -1,
+      "unit": "",
+      "tolerance": 0,
+      "id": "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse.pep-a42-p60-transfer",
+      "topic": "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse",
+      "prompt": "系数矩阵的两行是 (1,2)、(3,7)，右端列为 (3,11)ᵀ。求解向量的 x 分量。",
+      "hint": "先算行列式，再用逆矩阵的第一行与右端列求内积。",
+      "feedback": "行列式是 7−2×3=1，逆矩阵第一行为 (7,−2)，所以 x=21−22=−1。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "number",
+      "value": 11,
+      "unit": "",
+      "tolerance": 0,
+      "id": "math.expand-a-three-by-three-determinant-along-its-first-row.pep-a42-p62-basic",
+      "topic": "math.expand-a-three-by-three-determinant-along-its-first-row",
+      "prompt": "一个三阶方阵的行依次为 (1,2,3)、(0,1,4)、(2,0,1)。它的行列式值是多少？",
+      "hint": "依次去掉首行和对应列，三个二阶行列式分别算出后使用正、负、正。",
+      "feedback": "三个二阶行列式分别为 1、−8、−2。首行展开得 1−2×(−8)+3×(−2)=11。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "−6。",
+        "6。",
+        "12。"
+      ],
+      "correct": 1,
+      "id": "math.expand-a-three-by-three-determinant-along-its-first-row.pep-a42-p62-transfer",
+      "topic": "math.expand-a-three-by-three-determinant-along-its-first-row",
+      "prompt": "三阶方阵的行依次为 (0,−2,1)、(3,1,4)、(0,2,1)。沿首行展开，第二项对总和贡献多少？",
+      "hint": "删去第一行和第二列，再同时核对首行第二格的数值和展开的负号。",
+      "feedback": "对应二阶行列式为 3×1−4×0=3，贡献为 −(−2)×3=6。第三项有自己的贡献。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }
