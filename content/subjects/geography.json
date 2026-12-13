@@ -52257,6 +52257,120 @@
       "unlocks": "geography.distinguish-first-order-changes-from-downstream-branches-in-a-reservoir-diagram",
       "strength": "helpful",
       "reason": "数学沿箭头给出条件允许的结论。读水域图时可沿方向找到有据的传递链，并保留未写明的分支关系。"
+    },
+    {
+      "prerequisite": "biology.compare-total-and-daily-crop-water-use-across-growth-stages",
+      "unlocks": "geography.agricultural-layout-contiguous-fields-and-irrigation-budget",
+      "strength": "helpful",
+      "reason": "用每阶段总需水和天数换算日均用水，再看农业布局的灌排条件能否覆盖作物用水集中的时段。"
+    },
+    {
+      "prerequisite": "biology.organisms-alter-microclimate-evidence",
+      "unlocks": "geography.separate-greenhouse-conditions-from-regional-climate",
+      "strength": "helpful",
+      "reason": "先按同一时刻与相近位置配对温湿记录，再区分设施内的局部变化与设施外的区域气候。"
+    },
+    {
+      "prerequisite": "chinese.keep-an-intermediate-change-in-a-retold-causal-explanation",
+      "unlocks": "geography.monsoon-seasonal-rain",
+      "strength": "helpful",
+      "reason": "复述水从受热到成云降雨时保留关键中间状态，再沿夏季风图补齐来向、携带水汽和降水的因果顺序。"
+    },
+    {
+      "prerequisite": "geography.australia-grazing-water-and-load-regional-fit",
+      "unlocks": "biology.compare-grazing-output-with-next-season-forage-recovery",
+      "strength": "helpful",
+      "reason": "先用水源和草场资料核对放牧规模的地区条件，再在生物题组比较本期牧业产出和下一季牧草恢复，检查短期与长期证据。"
+    },
+    {
+      "prerequisite": "math.data-missing-excluded-valid-denominator",
+      "unlocks": "geography.separate-monitoring-status-from-a-measured-environmental-value",
+      "strength": "helpful",
+      "reason": "把记录中缺测项与留下的有效数据分开，再看监测图例，将停产或未测和实测后未超标区分。"
+    },
+    {
+      "prerequisite": "math.experimental-rate-measure-water-saving-matched-exposure",
+      "unlocks": "geography.compare-water-use-before-and-after-a-plan-on-the-same-billing-basis",
+      "strength": "helpful",
+      "reason": "从相同用水任务下的节水量比较，过渡到检查家庭前后两段的用水量、抄表时长与计费条件。"
+    },
+    {
+      "prerequisite": "math.frequency-and-relative-frequency-with-known-denominators",
+      "unlocks": "geography.interpret-a-reserves-share-of-regional-ecosystem-service-change",
+      "strength": "helpful",
+      "reason": "先从频数与相对频数分清数量和同一总体的比例，再认出保护区的涵养增量与其占全区域增量的分母各指什么。"
+    },
+    {
+      "prerequisite": "math.per-person-water-availability-normalize-place-time",
+      "unlocks": "geography.bound-per-capita-land-comparisons-to-the-countries-actually-shown",
+      "strength": "helpful",
+      "reason": "把总供给量除以相应人口的办法用于人均土地比较，再把排名限定在图里实际列出的国家和统计时点。"
+    },
+    {
+      "prerequisite": "math.pie-chart-share-total",
+      "unlocks": "geography.separate-province-share-shading-from-threshold-city-points",
+      "strength": "helpful",
+      "reason": "先从份额图确认总体和分母，再分开读省域工业增加值占全国的比例和达到绝对值门槛的城市点。"
+    },
+    {
+      "prerequisite": "math.survey-neutral-question-and-specified-reference-window",
+      "unlocks": "geography.choose-open-or-closed-items-to-answer-an-environment-survey-question",
+      "strength": "helpful",
+      "reason": "先让调查题给出明确时段和中性表述，再决定环境调查需要保留自由描述还是设置统一的可计数选项。"
+    },
+    {
+      "prerequisite": "math.survey-response-interval-options-no-overlap-no-gaps",
+      "unlocks": "geography.shade-hypsometric-bands-by-legend-instead-of-assigning-one-height-to-a-color",
+      "strength": "helpful",
+      "reason": "用检查调查区间接界有无重复的办法读等高设色图例，核对临界海拔归入哪档和哪种颜色。"
+    },
+    {
+      "prerequisite": "math.two-time-series-common-axes-comparison",
+      "unlocks": "geography.separate-bilateral-trade-change-from-a-single-policy-effect",
+      "strength": "helpful",
+      "reason": "把年份和数量刻度先对齐，再把协定生效放回贸易序列，区分两时点实际变动与对变动原因的判断。"
+    },
+    {
+      "prerequisite": "math.update-a-truck-load-by-separating-unloaded-and-loaded-box-counts",
+      "unlocks": "geography.reconcile-cropland-gains-losses-and-annual-total",
+      "strength": "helpful",
+      "reason": "把到站量和进出带方向的增减分别入账，再用同一年度边界下的新增、减少与前一年存量核对耕地总量。"
+    },
+    {
+      "prerequisite": "science.earth-material-weathering",
+      "unlocks": "geography.locate-weathering-transport-and-deposition-along-a-transect",
+      "strength": "helpful",
+      "reason": "把原地破碎与碎屑搬走分开，沿坡面和沟道同时核对碎屑来源、流向与停积位置。"
+    },
+    {
+      "prerequisite": "science.junior-biosphere-connections",
+      "unlocks": "geography.locate-a-flyway-stopover-at-route-and-wetland-scales",
+      "strength": "helpful",
+      "reason": "把迁徙动物经过的多个生态系统放在连续路径里，再把迁飞路线上的停点对应到湿地内部的功能分区。"
+    },
+    {
+      "prerequisite": "science.junior-read-landscape-history",
+      "unlocks": "geography.test-an-ancient-process-inference-with-a-modern-analogue",
+      "strength": "helpful",
+      "reason": "从古岩层中的化石等直接证据出发，再把现代地貌现象只作为可检验参照，用独立地层线索筛选古环境解释。"
+    },
+    {
+      "prerequisite": "science.population-community-and-ecosystem-boundaries",
+      "unlocks": "geography.classify-reserves-by-the-main-protection-object",
+      "strength": "helpful",
+      "reason": "先按生态系统范围和相互作用分清一个物种与整个系统，再从保护区表的主要对象识别类别。"
+    },
+    {
+      "prerequisite": "science.read-planisphere-date-time-and-facing-direction",
+      "unlocks": "geography.polaris-direction-and-latitude-with-horizon-correction",
+      "strength": "helpful",
+      "reason": "从对照星图必须核对日期、时刻和朝向，过渡到夜空查北向并用当地地平线改正北极星的高度读数。"
+    },
+    {
+      "prerequisite": "science.water-stores-and-cross-boundary-cycle",
+      "unlocks": "geography.explain-plateau-marsh-water-storage-from-inflow-evaporation-and-infiltration",
+      "strength": "helpful",
+      "reason": "沿水循环示意辨认进入汇水区与通过蒸发、下渗离开地表贮水的路径，核对谷地沼泽水量变化的去向。"
     }
   ],
   "questions": [
