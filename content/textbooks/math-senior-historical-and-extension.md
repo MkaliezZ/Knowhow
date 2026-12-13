@@ -248,3 +248,21 @@
 | MIT 1.151 原讲义 Application Example 18 | [2／2](https://ocw.mit.edu/courses/1-151-probability-and-statistics-in-engineering-spring-2005/851e36e17c7659d90fb0435002ff46b3_app18_est_fin.pdf#page=2) | 先核对候选上界能否覆盖样本，再比较似然大小。 |
 
 旧册保留原定位。人教A版《矩阵与变换》第16页用于二维关于 x 轴的反射，期刊第183–184页处理任意三维平面。 MIT 的题组以另一原讲义补充练习。宾州州立大学的原课网页及已有题组仍按其实际来源登记。
+
+## 机构课程与馆藏词表原节选练
+
+在高中十二年级的教材筛选中，按课程或词表选择以下原节。每个入口有一组基础题和迁移题，数据与场景为新编课堂材料。网页按原节定位，印刷页和文件页统计沿用原口径。
+
+| 机构原节 | 选练任务 |
+| --- | --- |
+| [6.4.4 连续质量分布的质心](https://mathbooks.unl.edu/Calculus/sec-6-4-mass.html#sec-6-4-mass-7-7) | 判断区段越重时质心会向哪边移动 |
+| [STAT 200 8.2–8.3 单样本与配对均值](https://online.stat.psu.edu/stat200/Lesson08#one-sample-mean) | 先保留同对象配对，再对差值做均值检验 |
+| [STAT 200 9.2 两个独立均值](https://online.stat.psu.edu/stat200/Lesson09#two-independent-means) | 分清独立两组与配对样本的标准误 |
+| [STAT 200 11.2–11.3 拟合优度与独立性](https://online.stat.psu.edu/stat200/Lesson11#goodness-of-fit-test) | 用假设比例生成期望数，区分一个变量和两个变量 |
+| [STAT 462 10.5 不相关预测量](https://online.stat.psu.edu/stat462/node/178/#node-178) | 逐列核对正交时单变量与联合模型的斜率 |
+| [Prob 140（2018 秋）25.4 普通最小二乘](https://data140.org/fa18/textbook/chapters/Chapter_25/04_Multiple_Regression#ordinary-least-squares) | 用设计矩阵的交叉和简化正规方程 |
+| [STAT 501 5.3 多元线性回归模型](https://online.stat.psu.edu/stat501/Lesson05#interpretation-of-the-model-parameters) | 把固定另一项的预测增量与残差分开 |
+| [STAT 505 14.3–14.4 凝聚型层次聚类](https://online.stat.psu.edu/stat505/Lesson14#agglomerative-hierarchical-clustering) | 核对单链接、全链接和截断高度的分组 |
+| [STAT 505 14.7 K 均值](https://online.stat.psu.edu/stat505/Lesson14#k-means-procedure) | 用当前点距改派样本并更新两组中心 |
+| [Pew 题目开发与措辞](https://www.pewresearch.org/writing-survey-questions/#question-wording) | 用试填反馈拆开双重问题并补全选项 |
+| [英国国家美术馆词条 Linear perspective](https://www.nationalgallery.org.uk/paintings/glossary/linear-perspective) | 用深度线的画面交点区分投影和实物尺寸 |

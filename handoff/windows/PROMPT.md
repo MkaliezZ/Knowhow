@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,725 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 717 个在库点待配，其中艺术有 234 个，科学有 100 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,738 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 717 个在库点待配，其中艺术有 234 个，科学有 100 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、地理、化学增加 35 个选练入口。八上英语从交流场景辨认说话目的和回应方式。数学从统计资料、调查问题和透视图示练习核对结论。地理结合水资源公报、空气质量记录和地图原文判断证据。化学从流程箭头和进出口记录区分单程与全流程转化率。网页按原文小节核验，单独统计。新增 13 个知识点、70 道诊断题和 24 条图谱关系，其中 7 条跨学科。 [人教英语八上交流表达](../../content/textbooks/english-junior-pep-grade8-upper.md) · [数学专题原文](../../content/textbooks/math-senior-historical-and-extension.md) · [地理专题原文](../../content/textbooks/geography-registered-original-web-sections.md) · [化学流程与转化率](../../content/textbooks/chemistry-measurement-and-reactant-source-practice.md)
 
 英语、数学、物理、科学增加 45 个选练入口。四上英语结合地点图标和社区记录辨认地点、设施与活动。四上数学练读条形统计图的刻度、图例和比较范围。高中物理补齐十个术语的首见页题组，六册索引中的 267 个词条均可按页练习。浙教九上科学从能源记录和化石材料练习判断证据。新增 37 个知识点、90 道诊断题和 54 条图谱关系，其中 14 条跨学科。补齐已登记的 7 处册次题组缺口。 [人教英语四上社区读图](../../content/textbooks/english-primary-pep-grade4-upper.md) · [人教数学四上条形统计图](../../content/textbooks/math-primary-pep-four-upper.md) · [高中物理六册术语索引](../../content/textbooks/physics-senior-pep-index.md) · [浙教科学九上](../../content/textbooks/science-zhejiang-grade9-upper-original-pages.md)
 

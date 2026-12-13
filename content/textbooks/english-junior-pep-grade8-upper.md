@@ -340,3 +340,25 @@ mm 的语气词和计量缩写在书中各有独立条目，练习也分别出�
 
 第52页可听 [人教社1c原声](https://www.pep.com.cn/yyszptzy/8s02Unit6SectionA1c.mp3)，也可读 [第98页原稿](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/107.jpg) 与 [第99页原稿](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/108.jpg)。
 第54页可听 [人教社2a原声](https://www.pep.com.cn/yyszptzy/8s05Unit6SectionA2a.mp3) 或读 [第99页对话](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/108.jpg)。
+
+## Unit 8 Let’s Communicate! · 沟通条件、读者与消息回查
+
+新增 13 组教材原页选练，每组含一道基础题和一道迁移题。本版册在公库底稿有 118 个登记知识点、118 个同版配对；本次新增后分别为 131 和 131。
+
+题目使用所列教材栏目与原创纸面场景，涵盖澄清歧义、阅读建议和邀请函、保留 if 分句的范围，以及检查条件接龙。
+
+| 印刷页 | 教材栏目 | 学习任务 |
+| --- | --- | --- |
+| [第 71 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/80.jpg) | Look and share | 依据对方需要的线索选择英语沟通方式 |
+| [第 72 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/81.jpg) | Section A · 关系与媒介 | 把沟通方式和可证实的说话人关系分别登记 |
+| [第 73 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/82.jpg) | Section A · 对话转录 | 用英语先追问短信的含义，再判断对方语气 |
+| [第 74 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/83.jpg) | Section A · 交流图表 | 按沟通对象核对渠道、频率和话题再更新英语表 |
+| [第 75 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/84.jpg) | Grammar Focus · 条件分句换位 | 移动 if 分句时保留它限制的行动 |
+| [第 75 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/84.jpg) | Grammar Focus · 条件与举措 | 从条件句区分建议对方行动和说话人作出的承诺 |
+| [第 76 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/85.jpg) | Section B · 建议文读者 | 从英文建议文开头写出的困难判断目标读者 |
+| [第 76 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/85.jpg) | Section B · 听取细节再追问 | 用对方已经说过的一个细节提出开放追问 |
+| [第 76 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/85.jpg) | Section B · 话题选择 | 读出个人话题边界并转到双方可参与的英语话题 |
+| [第 77 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/86.jpg) | Section B · 代词回指 | 在建议文里用意义范围核对 it 指话题还是物品 |
+| [第 78 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/87.jpg) | Vocabulary in Use · 搭配在语境中 | 结合是否带宾语和前文分歧判断 make up 的含义 |
+| [第 79 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/88.jpg) | Section B · 邀请函中的条件说明 | 区分邀请函提出的有条件安排与已确认的承诺 |
+| [第 80 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/89.jpg) | Project · 条件接龙 | 核对英语条件接龙的下一环是否有承接或缺了一步 |

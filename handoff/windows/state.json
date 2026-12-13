@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_community_english_and_bar_charts_and_complete_physics_index_with_science_practice",
+  "latest_verified_batch": "extend_english_communication_and_original_math_geography_and_chemistry_readings",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -109004,8 +109004,577 @@
       }
     }
   },
+  "extend_english_communication_and_original_math_geography_and_chemistry_readings": {
+    "baseline_commit": "1e674159f2b73972dcdf8635aa0f5643efa3bc2e",
+    "previous": {
+      "topics": 25790,
+      "diagnostic_questions": 137264,
+      "links": 38370,
+      "cross_subject_links": 6880
+    },
+    "current": {
+      "topics": 25803,
+      "diagnostic_questions": 137334,
+      "links": 38394,
+      "cross_subject_links": 6887
+    },
+    "activities": 35,
+    "scope": "人教英语八上交流表达、数学专题原文、地理专题原文、化学流程与转化率。",
+    "priority_nine": {
+      "topics": 9738,
+      "paired": 9738,
+      "diagnostic_questions": 102119
+    },
+    "other_eight": {
+      "topics": 2497,
+      "paired": 1780,
+      "diagnostic_questions": 8147
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1047,
+    "strict_book_gaps_after": 1047,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 107,
+      "other_eight": 940
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "59a93a2a1c29b2a0d3fdf3be8bdfe077b7cfa0df4cc880f237d9aa3cd4713dc9",
+          "append": "90d7e34541ca5ffb78bb26667447ad4830c4d5decb35701c5fcf0b0baba4c690",
+          "verified": "46f7c7122363108260d8aff69133977855d0cff4759c41a103483fa3acf43839",
+          "activities": 13,
+          "new_questions": 26,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/80.jpg",
+            "printed_page": 71,
+            "file_page": 80,
+            "sha256": "be329bc86db6803b90fb020da47dde40c9e3e4460a1f8c9381b856722f454628"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/81.jpg",
+            "printed_page": 72,
+            "file_page": 81,
+            "sha256": "5ac1308735cda8b99e23428474be501797c4a659386f6c034432ade4c683bfe6"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/82.jpg",
+            "printed_page": 73,
+            "file_page": 82,
+            "sha256": "5fdec732a741888a62a80497d07ebd422789fb01729b611dbe03618fe9510239"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/83.jpg",
+            "printed_page": 74,
+            "file_page": 83,
+            "sha256": "56f1508d6decb04556433218a287beb39c93f29ad5b82c4378aa50714c76500f"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/84.jpg",
+            "printed_page": 75,
+            "file_page": 84,
+            "sha256": "d19ae9b6461d0bc90120f4d4e9acfe663a9d80dc5c4d7600174d66129b5781fc"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/84.jpg",
+            "printed_page": 75,
+            "file_page": 84,
+            "sha256": "d19ae9b6461d0bc90120f4d4e9acfe663a9d80dc5c4d7600174d66129b5781fc"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/85.jpg",
+            "printed_page": 76,
+            "file_page": 85,
+            "sha256": "e383effd406740f96ff4dd82d7ba17f130e1ca97680577ed0323a3e5b91094c7"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/85.jpg",
+            "printed_page": 76,
+            "file_page": 85,
+            "sha256": "e383effd406740f96ff4dd82d7ba17f130e1ca97680577ed0323a3e5b91094c7"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/85.jpg",
+            "printed_page": 76,
+            "file_page": 85,
+            "sha256": "e383effd406740f96ff4dd82d7ba17f130e1ca97680577ed0323a3e5b91094c7"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/86.jpg",
+            "printed_page": 77,
+            "file_page": 86,
+            "sha256": "dbe13c1bba741911994c05daa3252bc0234510c11825905a186f1e64765d46aa"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/87.jpg",
+            "printed_page": 78,
+            "file_page": 87,
+            "sha256": "0bed0905f7ac56ebd0df7d96df386750be6cade9c1e8b9f0b9f4115ff4a01e51"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/88.jpg",
+            "printed_page": 79,
+            "file_page": 88,
+            "sha256": "b4699fee625f7fd01a079167f90614760c965792b8ae49ca678a69fe1e0f3690"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/89.jpg",
+            "printed_page": 80,
+            "file_page": 89,
+            "sha256": "347e0ec728be55eb343b6d30aa6c938a3ce831a3580de9dd90a69add701af817"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "人教版初中英语（新教材）",
+            "volume": "八年级上册",
+            "registered_topics": 131,
+            "observation_only": 0,
+            "with_page_reference": 131,
+            "with_page_anchored_practice": 131,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 18,
+        "cross_subject_links": 5
+      },
+      "math": {
+        "proof": {
+          "freeze": "3320bac737c99f51577a0fb4c13de4e81822ba149c73e55c4e895bbc4521baa8",
+          "append": "a12ac303f4f962e38554b051a8bdb1a1f1c77c640ded52552de1edc3cd4c7fd3",
+          "verified": "3c6d7ff974364d651358569094416663487db5ed8789edede5b40c53deface92",
+          "activities": 11,
+          "new_questions": 22,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [
+          {
+            "url": "https://data140.org/fa18/textbook/chapters/Chapter_25/04_Multiple_Regression#ordinary-least-squares",
+            "sha256": "cb83176c90bebc6a8201c27dd2224ed2213cf3f36fed8a767ef3d4f9bf44db83"
+          },
+          {
+            "url": "https://www.nationalgallery.org.uk/paintings/glossary/linear-perspective",
+            "sha256": "5e2a4db36041b972b9f0d2bcd1110f33685f6da6bf90e3a11d57ad863d76f036"
+          },
+          {
+            "url": "https://www.pewresearch.org/writing-survey-questions/#question-wording",
+            "sha256": "d24836830ee98761734d90da28b5df5e12716513429f93354bb74e7e5b3fb1da"
+          },
+          {
+            "url": "https://online.stat.psu.edu/stat200/Lesson11#goodness-of-fit-test",
+            "sha256": "6f172195c96f0469a4d24db3dd7f958d75ec9b20854edbe7a15be25c52d81863"
+          },
+          {
+            "url": "https://online.stat.psu.edu/stat200/Lesson09#two-independent-means",
+            "sha256": "945c07355ebb43641d006d2865964ebd98b1dc5d2b9c0d508323a18b655a4f15"
+          },
+          {
+            "url": "https://online.stat.psu.edu/stat200/Lesson08#one-sample-mean",
+            "sha256": "358c14fe919c6654e95ed61158226d53c9abb2684eaf049fbc6e28946b28596b"
+          },
+          {
+            "url": "https://online.stat.psu.edu/stat462/node/178/#node-178",
+            "sha256": "8f969f4a0a9a0da13f5b3c01717d69917d0d94a0db8658db0c624a64c045fb1c"
+          },
+          {
+            "url": "https://online.stat.psu.edu/stat501/Lesson05#interpretation-of-the-model-parameters",
+            "sha256": "c7eb1ac675fffa3493ca7644a47f8a36e96fa53d301d2f8191c7ac4ca82edec6"
+          },
+          {
+            "url": "https://online.stat.psu.edu/stat505/Lesson14#agglomerative-hierarchical-clustering",
+            "sha256": "3a22c863e3f0ce9987e7d5e439b609edc12b6ca03cd024acd331ce104d4a0a11"
+          },
+          {
+            "url": "https://online.stat.psu.edu/stat505/Lesson14#k-means-procedure",
+            "sha256": "3a22c863e3f0ce9987e7d5e439b609edc12b6ca03cd024acd331ce104d4a0a11"
+          },
+          {
+            "url": "https://mathbooks.unl.edu/Calculus/sec-6-4-mass.html#sec-6-4-mass-7-7",
+            "sha256": "cab855e694eac5d3c2bd19d019540b0a66b5b1846f506d32695b02ebce713d14"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "内布拉斯加大学微积分（选修拓展）",
+            "volume": "Calculus",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass"
+            ]
+          },
+          {
+            "subject": "数学",
+            "edition": "加州大学伯克利分校公开教材 · 选修拓展",
+            "volume": "Probability for Data Science · Prob 140",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "数学",
+            "edition": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+            "volume": "STAT 200 · Elementary Statistics",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null",
+              "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence"
+            ]
+          },
+          {
+            "subject": "数学",
+            "edition": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+            "volume": "STAT 462 · Applied Regression Analysis",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns"
+            ]
+          },
+          {
+            "subject": "数学",
+            "edition": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+            "volume": "STAT 501 · Regression Methods",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed"
+            ]
+          },
+          {
+            "subject": "数学",
+            "edition": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+            "volume": "STAT 505 · Applied Multivariate Statistical Analysis",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales",
+              "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage"
+            ]
+          },
+          {
+            "subject": "数学",
+            "edition": "皮尤研究中心调查方法指南 · 选修拓展",
+            "volume": "Writing Survey Questions",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias"
+            ]
+          },
+          {
+            "subject": "数学",
+            "edition": "英国国家美术馆藏品阅读资料 · 选修拓展",
+            "volume": "Paintings · Glossary",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "math.elective-locate-a-vanishing-point-from-parallel-depth-lines-and-distinguish-image-geometry-from-world-geometry"
+            ]
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      },
+      "geography": {
+        "proof": {
+          "freeze": "26cda7e273311acab9d02b1af686fc56d488a2a103c927d32b850ccbbf1f59e1",
+          "append": "c2c5a1b68fa756d75cbf08c4cbc5d8975ebed9eceae79b71a05a34e34a7fd043",
+          "verified": "a48def08b5615bd7d9802946631c43b8820c404ddd51b76e28b0c870d7f21fc9",
+          "activities": 9,
+          "new_questions": 18,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [
+          {
+            "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml",
+            "sha256": "ebb1234a62bbaa5dcb8a3b47b99839c13f41d8965bab5793abf21f2241237bb2"
+          },
+          {
+            "url": "https://www.rgs.org/schools/fieldwork-in-schools/fieldwork-planning/fieldwork-planning-toolkit/preparation-checklist#richTextde3",
+            "sha256": "ce979b890136defe25a198a6300a3597a01c836df619548873370105e32cbcfb"
+          },
+          {
+            "url": "https://www.drought.gov/what-is-drought/drought-basics#types-of-drought",
+            "sha256": "a3a693fc788fe629fc6f536697f3204d99e268e8d8ef2e8ba006a38cea921088"
+          },
+          {
+            "url": "https://www.gps.gov/other-global-navigation-satellite-systems-gnss#block-gps-content",
+            "sha256": "e13a2b89e034eb4c4de22dcc94c5e5522ab425ee1e55764180dc855d2445b3a2"
+          },
+          {
+            "url": "https://m.cgs.gov.cn/ddyw/202004/t20200401_560842.html",
+            "sha256": "eaeb772eb68289fba6ead76ad89dec4a4ced9de75be81d1b836d088f35ed2164"
+          },
+          {
+            "url": "https://support.google.com/maps/answer/6291838?hl=en",
+            "sha256": "eac6fcfe981a78c0c6582692cc949c56156e83f1e063ce7d69a5c9be3d7824a9"
+          },
+          {
+            "url": "https://ls.nefu.edu.cn/info/1051/8892.htm",
+            "sha256": "e95c2e32914809635ccd74068cdfce30aa76fb40011de1c1a7c31556b1af3a1e"
+          },
+          {
+            "url": "https://qdio.cas.cn/2019Ver/News/kyjz/201709/t20170926_5478065.html",
+            "sha256": "52c0e3ed105e18e035af2167689a2c6537f742e0e5d11671f7c86e78c5e325fa"
+          },
+          {
+            "url": "https://slj.yantai.gov.cn/col/col1295/art/2026/art_4164464194e844c2a20e06e8e2d01a73.html#content",
+            "sha256": "7480b5d74d2a55edf7470fd6fb6b97e07d7482e0e3ec183c3ea1a6aa9e4dcc00"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "Google 地图（专题原始资料）",
+            "volume": "离线地图使用说明",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.offline-maps-gnss-separation-and-minimal-location-sharing"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "东北林业大学凉水实验林场（大学观测案例）",
+            "volume": "星河绕林海",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.polaris-direction-and-latitude-with-horizon-correction"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "中国地质调查局（试采记录）",
+            "volume": "我国海域天然气水合物试采",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "中国科学院海洋研究所（科考原始报道）",
+            "volume": "卡罗琳海山系统多学科调查",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.deep-sea-observation-platforms-scale-sampling-and-evidence"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "水利部（水行政主管部门转载）（选修配套原始资料）",
+            "volume": "2025年《中国水资源公报》发布",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.china-water-resources-total-overlap-uses-and-seasonal-access"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "生态环境部（选修配套原始资料）",
+            "volume": "2026年1月例行新闻发布会情况通报",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "美国国家天基定位导航授时协调办公室（专题原始资料）",
+            "volume": "Other Global Navigation Satellite Systems",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.gnss-constellations-receiver-and-positioning-timing-services"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "美国国家综合干旱信息系统（专题原始资料）",
+            "volume": "Drought Basics",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.drought-meteorological-agricultural-hydrological-lags"
+            ]
+          },
+          {
+            "subject": "地理",
+            "edition": "英国皇家地理学会（选修配套中学野外实习指导）",
+            "volume": "Fieldwork Planning Toolkit：Preparation checklist",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "geography.field-visit-safety-briefing-stop-criteria-and-backup"
+            ]
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 1
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "e9935118f8bff01b9c32c65640bcba8690947aab4d29bfba152655e6ffc05471",
+          "append": "97060e93bce60f602002295e17c6f776ac71e17f75d354317d2a400463012f5c",
+          "verified": "2fc9157461b6ad8524e1a33dfd900eef60ad2ce638364a08ce67a98ad820b98d",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [
+          {
+            "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+            "sha256": "bb53138c0e23486104bddc29d7f5dd2ab908ba4698a33e6fdc4a3d56de9b2c03"
+          },
+          {
+            "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+            "sha256": "bb53138c0e23486104bddc29d7f5dd2ab908ba4698a33e6fdc4a3d56de9b2c03"
+          }
+        ],
+        "volumes": [
+          {
+            "subject": "化学",
+            "edition": "科罗拉多大学工程课程（选修拓展）",
+            "volume": "LearnChemE",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 0,
+            "with_page_anchored_practice": 0,
+            "missing_practice_topic_ids": [
+              "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation",
+              "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams"
+            ]
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      }
+    },
+    "new_topics": 13,
+    "new_questions": 70,
+    "new_links": 24,
+    "cross_subject_links": 7,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 62,
+      "number": 8
+    },
+    "retained_source_scope": "英语按对应册次原页核验。数学、地理与化学按登记资料的原文分节核验，不将网页作为教材印刷页。",
+    "verification": {
+      "release_sha256": "257bc43369018eada8be5230e6a3b837b2cb33e718381ce596785790968e5a15",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 643,
+        "interrupted": 35,
+        "edges": 24,
+        "activities": 35,
+        "correct_grades": 140,
+        "incorrect_grades_with_feedback": 70,
+        "completed_corrected_retries": 35,
+        "resumed_after_restart": 35,
+        "browser_graded": 70,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 35,
+        "browser_history_resumed": 35,
+        "separate_platform_and_direct_url": 27,
+        "sole_direct_url": 8
+      },
+      "browser_run_totals": {
+        "cases": 54,
+        "grades": 108,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "3bf22202b0e49fc8504d08c8d52de3d78f3817c50adabb10c34f38d43e7a7327"
+      },
+      "sqlite_completed": 216,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r227-qa-run-20261213-154317-701370\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 24,
+      "cross_subject_browser_checks": 7,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 17,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 9,725 个知识点，9,725 个已有同页基础和迁移题。按版本和册次计，九科仍有 107 处待配，其余八科另有 717 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 9,738 个知识点，9,738 个已有同页基础和迁移题。按版本和册次计，九科仍有 107 处待配，其余八科另有 717 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

@@ -22,3 +22,14 @@
 ## 主体与表面两测点的读数
 
 选择高中化学 12 年级及密歇根大学化学工程教材，进入 *Elements of Chemical Reaction Engineering* 第14章，再选择印刷第14-21页的两测点选练。基础题用图 14-7 区分主体与表面两个测点，迁移题按图 14-5 的上升段与趋平段判读原创模拟记录。 [图 14-7（印刷第 14-21 页）](https://web.archive.org/web/20251127115221id_/https://websites.umich.edu/~elements/5e/14chap/Fogler_Web_Ch14.pdf#page=22) · [图 14-5（印刷第 14-19 页）](https://web.archive.org/web/20251127115221id_/https://websites.umich.edu/~elements/5e/14chap/Fogler_Web_Ch14.pdf#page=20) · [两类假设（印刷第 14-15 页）](https://web.archive.org/web/20251127115221id_/https://websites.umich.edu/~elements/5e/14chap/Fogler_Web_Ch14.pdf#page=16)
+
+## 同一份记录中的两种转化率
+
+在高中化学十二年级选「科罗拉多大学工程课程（选修拓展）」的「LearnChemE」，打开 [Recycle Mass Balances 课程原文](https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/)。两组练习各有一题基础题和一题迁移题，数字与流程图注均为自编。课程网页没有印刷页码，两个入口按原节核对。
+
+| 选练入口 | 回看原文 | 自查 |
+| --- | --- | --- |
+| 按箭头给三段流程补图注 | 开头的流程例题 | 沿返回箭头找到汇合点。改动箭头后，入口还剩几股来料？ |
+| 用相同净消耗量核对两种转化率 | Important Equations 下的全流程和单程公式 | 分别圈出单元和全系统的进出口。两个比例用的是哪股入口量？ |
+
+例如，同一时段净消耗 36 份，单元入口有 80 份，其中只有 60 份是新料。以单元入口为分母得到 45%，以新料为分母得到 60%。两张表中的净消耗量相同，分母取决于所画的边界。

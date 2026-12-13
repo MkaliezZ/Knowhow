@@ -21735,6 +21735,21 @@
             "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.q1",
             "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.q4"
           ]
+        },
+        {
+          "name": "科罗拉多大学工程课程（选修拓展）",
+          "volume": "LearnChemE",
+          "grade": 12,
+          "chapter": "Recycle Mass Balances · 按箭头给三段流程补图注",
+          "unit": "单程与全流程转化率",
+          "location": "机构课程网页原节。原题文字说明新料和回流混合、反应后分离以及未转化物料回到入口的路径。",
+          "reference": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+          "band": "高中",
+          "reader": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+          "diagnostic_questions": [
+            "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.learncheme-r227-streams-basic",
+            "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.learncheme-r227-streams-transfer"
+          ]
         }
       ]
     },
@@ -21809,6 +21824,21 @@
           "diagnostic_questions": [
             "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.q2",
             "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.q3"
+          ]
+        },
+        {
+          "name": "科罗拉多大学工程课程（选修拓展）",
+          "volume": "LearnChemE",
+          "grade": 12,
+          "chapter": "Recycle Mass Balances · 用相同净消耗量核对两种转化率",
+          "unit": "单程与全流程转化率",
+          "location": "机构课程网页原节。公式分别说明全流程与单程转化率使用的新料入口、混合入口和相应出口。",
+          "reference": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+          "band": "高中",
+          "reader": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+          "diagnostic_questions": [
+            "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.learncheme-r227-boundaries-basic",
+            "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.learncheme-r227-boundaries-transfer"
           ]
         }
       ]
@@ -38053,6 +38083,18 @@
       "unlocks": "chemistry.compare-equal-sample-masses-by-the-composition-mass-ratio",
       "reason": "先找目标元素和整个化学式的质量账户，再在两个明确等质量的纯样中按各自份额比较。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.calculate-dilution-with-conserved-solute-mass-and-a-changing-total",
+      "unlocks": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation",
+      "strength": "helpful",
+      "reason": "从溶质量和总量分别记账，迁移到同一种物质按两套边界计算比例。"
+    },
+    {
+      "prerequisite": "math.system-mix-by-conserving-component-and-total-mass",
+      "unlocks": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams",
+      "strength": "helpful",
+      "reason": "先明确所追踪的成分和总量，再根据流向判断哪一股返回了入口。"
     }
   ],
   "questions": [
@@ -72376,6 +72418,74 @@
       "correct": 1,
       "hint": "X应除以X和Y的份数之和。",
       "feedback": "甲30×1/3=10克，乙30×2/5=12克。两式的分母都须包括整份样品。"
+    },
+    {
+      "id": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.learncheme-r227-streams-basic",
+      "type": "choice",
+      "topic": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams",
+      "prompt": "虚构图中，甲框标有“A 转为 B”，乙框把混合物分到不同出口，丙箭头从乙框指回甲前的汇合点。丙的图例应写什么？",
+      "options": [
+        "从系统外投入的新料",
+        "送往系统外的产品",
+        "从分离段返回的物料",
+        "在乙框内形成的新物质"
+      ],
+      "correct": 2,
+      "hint": "沿丙箭头找起点和终点。",
+      "feedback": "丙从分离后的出口回到上游汇合点，属于回流。甲框改变物质种类，乙框按组成分流。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.learncheme-r227-streams-transfer",
+      "type": "choice",
+      "topic": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams",
+      "prompt": "一位同学把图中的“回到入口”箭头改成“离开系统”，其余箭头不变。只看图的连接关系，哪处图注也必须改？",
+      "options": [
+        "入口收到新料与返回料两股物料",
+        "甲处标明 A 转为 B",
+        "乙处有分开的出口",
+        "图中用方框表示单元"
+      ],
+      "correct": 0,
+      "hint": "从入口倒着寻找每一股来料的来源。",
+      "feedback": "改图后返回路径已断开，原图入口的两股来料只剩新料。分离出口仍可存在，转化关系和方框图例也没有被改动。",
+      "textbook_only": true,
+      "transfer": true
+    },
+    {
+      "id": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.learncheme-r227-boundaries-basic",
+      "type": "choice",
+      "topic": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation",
+      "prompt": "一份稳态模拟记录只统计 A。同一时段，新料 60 份、回流 20 份、反应单元入口 80 份、该单元出口 44 份。哪一个式子表示单程转化率？",
+      "options": [
+        "（80－44）÷60",
+        "（80－44）÷80",
+        "20÷60",
+        "44÷80"
+      ],
+      "correct": 1,
+      "hint": "单程只看反应单元的一进一出。",
+      "feedback": "单程分母包含回流在内的入口量 80，单程消耗量是 80－44＝36，所以结果为 45%。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.learncheme-r227-boundaries-transfer",
+      "type": "choice",
+      "topic": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation",
+      "prompt": "另一张稳态记录中，A 的新料是 90 份，混合后进入反应单元 120 份，离开该单元 48 份，最终只有 18 份 A 离开全系统，无其他损耗。哪份报告的两个百分数都正确？",
+      "options": [
+        "单程 80%，全流程 60%",
+        "单程 60%，全流程 40%",
+        "单程 40%，全流程 20%",
+        "单程 60%，全流程 80%"
+      ],
+      "correct": 3,
+      "hint": "把单元进出口和全系统进出口各圈成一组。",
+      "feedback": "单程为（120－48）÷120＝60%，全流程为（90－18）÷90＝80%。两个边界的净消耗都是 72 份，分母分别为 120 份和 90 份。",
+      "textbook_only": true,
+      "transfer": true
     }
   ]
 }
