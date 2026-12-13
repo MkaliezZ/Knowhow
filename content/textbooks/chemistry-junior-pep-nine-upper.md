@@ -1,6 +1,6 @@
 # 人教版九年级上册化学逐页选练
 
-本册已登记的 84 个知识点均有同页基础题与迁移题，共 87 个原页活动，分布在 64 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
+本册已登记的 88 个知识点均有同页基础题与迁移题，共 91 个原页活动，分布在 68 个印刷页。在学习页选择化学、初中、九年级及本册教材，按知识点名称可找到下列活动。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 辨认氧化物先看样品是不是一种化合物，再数元素种类。读相对原子质量时，要找出用于比较的质量基准。比较沸点时，先读表头注明的压强。
 
@@ -162,3 +162,12 @@
 | --- | --- | --- |
 | [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/75.jpg) | 第68页 · 表3-2 · 统一粒子质量所用的量和单位 | 表3-2把质子和中子质量用千克表示，电子一栏以质子质量为比较基准；同页正文另给相对原子质量的碳-12基准。 |
 | [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/105.jpg) | 第98页 · 表4-2 · 区分原子个数比、元素质量比与整份质量分数 | 表4-2把化学式和组成元素的固定原子个数比放在一起。练习另给课堂用相对原子质量，检查表中的计数结果能支持哪种比值。 |
+
+## 教材原页中的图示、口径与记录
+
+| 印刷页 | 选练 | 所读资料 |
+| --- | --- | --- |
+| [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/76.jpg) | 按问题选择实物模型、理论模型或符号模型 | 方法导引对比实物、理论和符号模型。任务用虚构展板和表示卡核对信息范围。 |
+| [第 82 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/89.jpg) | 分别核对海洋覆盖率和海水储量份额的分母 | 正文约71%的地表被海洋覆盖，图4-1另以地球总水储量划分海水、陆地咸水和淡水。 |
+| [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/138.jpg) | 从结构图的开口与连通辨认碳笼、碳管和碳片 | 图6-4至图6-6分别给出足球状分子、圆管状结构与单层片状结构的示意。题目只据形状和连接分类。 |
+| [第 173 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/180.jpg) | 用储量和年产量估算静态年限并标明假设 | 表7-3给出同一年各能源的储量和年产量，图7-23要求以年表示估算。迁移题采用虚构记录。 |

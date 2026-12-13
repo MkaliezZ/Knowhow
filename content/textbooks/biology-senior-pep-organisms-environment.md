@@ -1,6 +1,6 @@
 # 人教版《生物与环境》逐页选练
 
-选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 90 个知识点都有本册基础题与迁移题，合计 98 组、195 道不同的题，分布在 66 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
+选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 95 个知识点都有本册基础题与迁移题，合计 103 组、205 道不同的题，分布在 71 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 34 页分辨动物借活动时段调温与通过排泄节水的两条途径。第 107 页把矿区幼苗成活记录与下游水质监测分别用于判断复绿和隔离效果。
 
@@ -116,6 +116,19 @@
 | [第 107 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=116) | 用坡面、下游与建设进度交叉验证生态恢复工程 | 以矿区生态恢复为背景，对照题给施工和坡面、下游记录。 |
 | [第 107 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=116) | 用覆盖层和渗水对照检验矿区复绿与污染隔离 | 分别为植被恢复和隔离效果选择可重复、可比较的观测。 |
 | [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/119.jpg) | 读陆地固碳资料中的森林份额和排放抵消比例 | 仅使用原页“定量评估”栏目所列研究结果。按各百分数的分母解释记录，计算题另给模拟数值。 |
+
+## 相邻群落与河湖恢复的证据
+
+五项纸面活动分别核对相邻群落的历史、金属浓度的分项比较、桑基鱼塘的内部物料路径，以及河湖治理中不同目标的验收依据。
+
+| 教材页 | 学习活动 | 原页证据 |
+| --- | --- | --- |
+| [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/56.jpg) | 用同地连续记录检验相邻群落是否是同一演替的不同阶段 | 章首页以相邻的大兴安岭森林和呼伦贝尔草原提出问题；两个地段空间接近且各可长期存在，现状不能直接排成时间先后。 |
+| [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/76.jpg) | 按不同金属各自的浓度次序限制食物网推断 | 本页练习并列鱼体汞、铅、镉三行且采用同一单位。部分鱼在不同行的高低次序不同，不能用其中一行替代其他指标或完整食谱。 |
+| [第 102 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/111.jpg) | 沿桑基鱼塘的定向关系核对一个环节中断后的直接影响 | 桑基鱼塘图把桑叶、蚕沙和塘泥依次接入不同生产环节，适合沿明确箭头辨认哪条关系立即受影响。 |
+| [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/115.jpg) | 逐阶段核对湖泊治理所针对的问题与改善证据 | 筼筜湖案例先述减排而水质仍较差，再述补水、调水和景观治理等不同时段，可区分多目标和阶段证据。 |
+| [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/118.jpg) | 分别用通行和水质记录验收河流恢复的两个目标 | 莱茵河拓展应用分别指出水质恶化和洄游受阻，要求列举治理需要解决的问题。纸面任务分别为两类结果选验收指标。 |
+
 
 ## 种群调查、食物网与保护资料
 
