@@ -9461,6 +9461,23 @@
             "arts.analyze-input-feedback-and-aesthetic-choice-in-interactive-art.gd-culture-lower-p077-basic",
             "arts.analyze-input-feedback-and-aesthetic-choice-in-interactive-art.gd-culture-lower-p077-transfer"
           ]
+        },
+        {
+          "name": "粤教版高中艺术",
+          "volume": "必修3 艺术与科学",
+          "grade_range": [
+            10,
+            12
+          ],
+          "band": "高中",
+          "unit": "互动新媒体",
+          "chapter": "交互艺术 · 第83页 · 读出交互作品的输入、反馈和可感知变化",
+          "location": "学生用书印刷第83页（PDF第92页）。《动力之源》案例区分观众发声、装置响应和观众可感知的转动及图像。",
+          "reference": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE3%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E7%A7%91%E5%AD%A6.pdf#page=92",
+          "diagnostic_questions": [
+            "arts.analyze-input-feedback-and-aesthetic-choice-in-interactive-art.gd-science-p083-basic",
+            "arts.analyze-input-feedback-and-aesthetic-choice-in-interactive-art.gd-science-p083-transfer"
+          ]
         }
       ]
     },
@@ -26444,6 +26461,40 @@
       "feedback": "同一时点比较能检验播放进度的解释。若动作越快时线条反复更密，才有证据支持速度输入和视觉反馈的对应。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "arts.analyze-input-feedback-and-aesthetic-choice-in-interactive-art.gd-science-p083-basic",
+      "topic": "arts.analyze-input-feedback-and-aesthetic-choice-in-interactive-art",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "观察《动力之源》时，哪一对记录对应观众的输入与装置反馈？",
+      "options": [
+        "馆名、入馆日期",
+        "观众呼喊的变化、球体图像或转速的变化",
+        "作品的大小、作者的籍贯",
+        "参观者服装颜色、天气"
+      ],
+      "correct": 1,
+      "hint": "先写观众能改变的量，再写装置显示的结果。",
+      "feedback": "呼喊是输入，作品的图像或转动变化是容易观察的反馈。"
+    },
+    {
+      "id": "arts.analyze-input-feedback-and-aesthetic-choice-in-interactive-art.gd-science-p083-transfer",
+      "topic": "arts.analyze-input-feedback-and-aesthetic-choice-in-interactive-art",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "模拟交互作品在同一底色下会随声强改变线条速度。怎样比较观众能否读懂反馈？",
+      "options": [
+        "维持观看位置和色彩，比较两次不同声强时线条的变化",
+        "一半时间改色、一半时间换听众，同时改变声强",
+        "只统计展厅进门人数",
+        "直接用声强表推测观众看见同样速度"
+      ],
+      "correct": 0,
+      "hint": "把本次想测试的输入单独改变，并记录可见输出。",
+      "feedback": "固定观看条件后，观众能比较由声强变化引起的可感知反馈。"
     }
   ]
 }

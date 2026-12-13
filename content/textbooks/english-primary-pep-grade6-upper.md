@@ -92,6 +92,24 @@
 | C · Project · Give a presentation about green energy | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/76.jpg) | 按问题、主体信息和结尾排能源展示，让读者知道有什么可做。 |
 | C · Reading time | [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/77.jpg)—[第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/78.jpg) | 联系太阳能故事，解释可观察现象、工作条件和结尾的用途。 |
 
+### 第六单元原页选练
+
+围绕能源图文、调查问句、节约建议与简短叙事练英语。自评选练沿用已有知识点，在本册第71页另配原创题。听说页采用新写的对话文字。
+
+| 原书栏目 | 对应学习任务 | 印刷原页 |
+| --- | --- | --- |
+| 开篇 · Look and think | 把英语用能图里的自然来源和使用设备分开 | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/68.jpg) |
+| A · Let’s talk | 为能源调查区分问来源和问发电过程的英语句子 | [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/69.jpg) |
+| A · Let’s learn · Think, write and talk | 用 use…to… 说明电力给设备带来的用途 | [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/70.jpg) |
+| B · Let’s talk | 听读英语用能讨论时分辨总体建议和可选做法 | [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/71.jpg) |
+| B · Let’s learn · 3R 表 | 从 drive less 一类英语建议读出哪种行动变少 | [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/72.jpg) |
+| B · Read and write · 节水段落 | 按 then 读出节水提示里同一份水的两次用途 | [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/73.jpg) |
+| B · Read and write · 两封信 | 从英文来信的称呼与内容分清征集人和回信人 | [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/74.jpg) |
+| C · Project · 表格提纲 | 把英语资料卡分别编入能源用途和节约办法 | [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/75.jpg) |
+| C · Self-check | 用独立完成的英语任务作为自评依据 | [第 71 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/76.jpg) |
+| C · Reading time · 故事开始 | 从英语故事把场景条件、人物需要和提出的办法分开 | [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/77.jpg) |
+| C · Reading time · 结果与反思 | 用英语叙事结果支持范围合适的太阳能说明 | [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/78.jpg) |
+
 ## Revision Learning in museums
 
 | 栏目 | 印刷页 | 诊断或准备任务 |
@@ -156,7 +174,7 @@
 
 ## 本册知识点补充选练
 
-本册 70 个已登记知识点均可从本版原页进入基础题和迁移题。第 20 页写赛龙舟，学生先从日记里读出开赛顺序，再看新的运动指令，判断什么时候需要等候。第 48 页介绍物物交换，练习给出两个人的供求卡，要求同时核对双方是否愿意交换。 下表列出补齐的 24 组练习，同一页可能对应不同任务。
+本册 81 个已登记知识点均可从本版原页进入基础题和迁移题。第 20 页写赛龙舟，学生先从日记里读出开赛顺序，再看新的运动指令，判断什么时候需要等候。第 48 页介绍物物交换，练习给出两个人的供求卡，要求同时核对双方是否愿意交换。 下表列出补齐的 24 组练习，同一页可能对应不同任务。
 
 | 印刷页 | 知识点 | 学习任务 |
 | --- | --- | --- |
