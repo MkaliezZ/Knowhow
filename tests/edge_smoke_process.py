@@ -19,6 +19,7 @@ from pathlib import Path
 OWNER = ".knowhow-edge-owner"
 EDGE = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
 PROFILE_NAME = re.compile(r"edge-[A-Za-z0-9_-]+\Z")
+PROFILE_CLEANUP_SECONDS = 45
 
 
 class StartupInfo(ct.Structure):
@@ -180,12 +181,8 @@ def wait_for_runner(pid, timeout):
 
 
 def remove_profile(work, profile):
-    if not profile.exists():
-        return
-    if profile.parent != work or not PROFILE_NAME.fullmatch(profile.name) or is_reparse(profile):
+    if profile.parent != work or not PROFILE_NAME.fullmatch(profile.name):
         raise ValueError(f"Unexpected profile path: {profile}")
-    if profile.resolve() != profile:
-        raise ValueError(f"Profile resolves outside its expected name: {profile}")
 
     def remove_readonly(operation, path, error):
         cause = error[1]
@@ -198,11 +195,18 @@ def remove_profile(work, profile):
             return
         raise cause
 
-    # Windows can hold a Chromium database briefly after all Job processes exit.
-    deadline = time.monotonic() + 12
+    # A Dawn cache can remain locked for more than 12s after the Job is empty.
+    # This deadline only covers filesystem cleanup, never the browser lifetime.
+    deadline = time.monotonic() + PROFILE_CLEANUP_SECONDS
     pause = 0.12
     while True:
         try:
+            # A path can change during a retry delay. Never follow a replacement
+            # junction, even if it has the same name as the original profile.
+            if not profile.exists():
+                return
+            if is_reparse(profile) or profile.resolve() != profile:
+                raise ValueError(f"Unexpected profile path: {profile}")
             shutil.rmtree(profile, onerror=remove_readonly)
             return
         except FileNotFoundError:
@@ -214,7 +218,7 @@ def remove_profile(work, profile):
             if (getattr(error, "winerror", None) not in (5, 32, 33, 145)
                     or time.monotonic() >= deadline):
                 raise
-        time.sleep(pause)
+        time.sleep(min(pause, max(0, deadline - time.monotonic())))
         pause = min(pause * 2, 0.9)
 
 

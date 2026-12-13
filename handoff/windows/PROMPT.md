@@ -96,6 +96,8 @@
 
 九门优先学科已登记的 9,537 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 739 个在库点待配，其中艺术有 244 个，科学有 111 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
+道德与法治图谱新增 20 条跨学科先修关系。能直接连接其他学科的道德与法治知识点从 203 增至 223，道德与法治在库点共 393 个。已有原页题组首次接入其他学科的先修知识，涵盖公共合作、协商记录和文化证据。 [道德与法治跨科练习](../../content/standards/civics.md#从公共规则与记录证据连接其他学科)
+
 英语、生物、思想政治、科学增加 41 个选练入口。高中英语对照正文和书后练习，核对保护故事、图文倡议和调查结论。七上生物按体表、附肢、形态和生境资料识读动物类群。高中思想政治读取供给结构、产业衔接、收入来源和社会保障记录。武汉版七下科学补齐 10 处同册题组，并比较塑料用途与废弃记录。新增 29 个知识点、82 道诊断题和 51 条图谱关系，其中 18 条跨学科。补齐已登记的 10 处册次题组缺口。 [人教高中英语野生动物保护](../../content/textbooks/english-senior-pep-required.md) · [人教七上生物动物类群](../../content/textbooks/biology-junior-pep-seven-upper.md) · [高中思想政治经济与社会](../../content/textbooks/politics-senior-economy-records.md) · [武汉版七下科学](../../content/textbooks/science-wuhan-grade7-lower-original-pages.md)
 
 数学、艺术、体育与健康增加 49 个选练入口。九上数学按新版原页练习整理式子、估根、读判别式及筛选实际根。高中艺术补齐 18 处同册题组，核对曲调、音色、唱词和舞台表达。沪教五四体育补齐 19 处同册纸面题组，用虚构记录和图例读运动表现。新增 98 道诊断题和 14 条图谱关系，其中 9 条跨学科。补齐已登记的 37 处册次题组缺口。 [北师大九上一元二次方程](../../content/textbooks/math-junior-bnu-nine-upper-equations.md) · [粤教高中音乐情境表演](../../content/textbooks/arts-senior-guangdong.md) · [沪教五四游泳与滑冰教师用书](../../content/textbooks/physical-education-five-four-teachers.md)

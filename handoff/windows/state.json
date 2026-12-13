@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_wildlife_reading_animal_classification_economy_and_pair_wuhan_science",
+  "latest_verified_batch": "connect_civics_rules_evidence_and_public_records_across_subjects",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -105715,6 +105715,195 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "connect_civics_rules_evidence_and_public_records_across_subjects": {
+    "baseline_commit": "cd16406eaf2b2fce08d105d14bf9a6f3ad232bd4",
+    "previous": {
+      "topics": 25602,
+      "diagnostic_questions": 136734,
+      "links": 38048,
+      "cross_subject_links": 6763
+    },
+    "current": {
+      "topics": 25602,
+      "diagnostic_questions": 136734,
+      "links": 38068,
+      "cross_subject_links": 6783
+    },
+    "activities": 0,
+    "scope": "道德与法治公共规则、文化记录和协商证据的跨学科先修关系。",
+    "priority_nine": {
+      "topics": 9537,
+      "paired": 9537,
+      "diagnostic_questions": 101603
+    },
+    "other_eight": {
+      "topics": 2497,
+      "paired": 1758,
+      "diagnostic_questions": 8063
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1088,
+    "strict_book_gaps_after": 1088,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 107,
+      "other_eight": 981
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 20,
+    "cross_subject_links": 20,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "practice.primary-values",
+        "unlocks": "civics.law-protects-others-in-shared-spaces",
+        "strength": "helpful",
+        "reason": "先从同一个场馆规定找出受影响的使用者及它要解决的问题，再用校园共享空间案例说明一条公共规则怎样保护多人利益。"
+      },
+      {
+        "prerequisite": "practice.service-feedback",
+        "unlocks": "civics.apply-learning-to-a-community-need",
+        "strength": "helpful",
+        "reason": "先区分活动是否完成和服务对象反馈中的实际效果，再用共同生活的反馈判断所学方法是否解决了原来的需要。"
+      },
+      {
+        "prerequisite": "it.assign-and-verify-deliverables-in-a-shared-project",
+        "unlocks": "civics.student-club-charter-roles-and-amendments",
+        "strength": "helpful",
+        "reason": "先在共享任务单中为每项成果核对唯一负责人和交付，再把社团宗旨、成员责任及修改时谁提议谁确认写入不同条款。"
+      },
+      {
+        "prerequisite": "history.compare-tang-silla-exchange-evidence-by-people-goods-and-culture",
+        "unlocks": "civics.heritage-continuity-and-innovation",
+        "strength": "helpful",
+        "reason": "先用使节、音乐和物产等不同材料及传播方向核查文化交流，再解释文化案例中哪些内容显示延续，哪些有改变或吸收的证据。"
+      },
+      {
+        "prerequisite": "it.revise-a-digital-artifact-against-audience-tests",
+        "unlocks": "civics.cultural-adaptation-and-audience",
+        "strength": "helpful",
+        "reason": "先根据同一批试用者的具体反馈核对作品改动能否读懂，再区分文化作品的表达形式调整与哪些文化内容被保留。"
+      },
+      {
+        "prerequisite": "history.faraday-induction-and-electrical-engineering-sequence",
+        "unlocks": "civics.distinguish-invention-introduction-and-adoption",
+        "strength": "helpful",
+        "reason": "先把实验发现与后续设备应用排在不同时间节点，再按发明、投入生产和实际使用的独立档案核验创新的三个阶段。"
+      },
+      {
+        "prerequisite": "history.compare-tang-silla-exchange-evidence-by-people-goods-and-culture",
+        "unlocks": "civics.compare-historical-exchange-with-modern-global-production",
+        "strength": "helpful",
+        "reason": "先用史料分别确认人员往来、物产与文化传播的位置和方向，再区分古代贸易史料能说明的交换和现代分工档案能验证的生产连接。"
+      },
+      {
+        "prerequisite": "practice.career-reflection",
+        "unlocks": "civics.career-planning-evidence-and-adjustment",
+        "strength": "helpful",
+        "reason": "先把岗位体验中的职责、完成记录和反馈分开写，在虚构生涯案例中据同样三类证据判断计划哪一项要修订。"
+      },
+      {
+        "prerequisite": "it.join-two-record-tables-with-an-unchanging-identifier",
+        "unlocks": "civics.representative-channel-to-oversight",
+        "strength": "helpful",
+        "reason": "先按标识把两张不同表的同一事项对应起来，再按同一意见编号连接群众提交、代表反映和后续办理回应。"
+      },
+      {
+        "prerequisite": "it.structure-collected-observations-as-comparable-rows",
+        "unlocks": "civics.grassroots-public-records",
+        "strength": "helpful",
+        "reason": "先为可比较记录固定日期、来源和对象字段，再按发布者、时点和文书用途区分公开、参与与监督记录。"
+      },
+      {
+        "prerequisite": "chinese.formal-notice-required-fields",
+        "unlocks": "civics.distinguish-peoples-congress-plenary-and-standing-committee-documents",
+        "strength": "helpful",
+        "reason": "先用书面通知中的署名、对象和事项辨认发文与接收角色，再按文书标题、制发机关和受报告机关核对会议记录。"
+      },
+      {
+        "prerequisite": "chinese.align-multiple-source-claims-before-drawing-a-conclusion",
+        "unlocks": "civics.verify-administrative-power-list-and-case-action-records",
+        "strength": "helpful",
+        "reason": "先按材料的对象与时间对齐相互印证的证据，再分别查课堂权力清单和办理记录，判断权限依据、已办事项是否各有材料。"
+      },
+      {
+        "prerequisite": "it.flowchart-read-decision-exits",
+        "unlocks": "civics.classify-supervision-inquiry-and-disposition-actions-from-records",
+        "strength": "helpful",
+        "reason": "先按流程框注明动作和下一状态，再将题设监督、针对线索调查和依据结论处置分别定位到各自记录。"
+      },
+      {
+        "prerequisite": "history.regional-development-and-science-strategy-at-century-turn",
+        "unlocks": "civics.ethnic-regional-autonomy-institutions",
+        "strength": "helpful",
+        "reason": "先按图例区分政策范围及纳入方式，随后同时核对课堂自治材料的区域级别和机关名称，避免用同地理地点替代机构身份。"
+      },
+      {
+        "prerequisite": "it.filter-records-by-field-conditions",
+        "unlocks": "civics.match-civic-service-requests-to-official-mandate-descriptions",
+        "strength": "helpful",
+        "reason": "先按记录对象和字段条件筛出范围，再用课堂职责目录中的受理事项和机构级别两项条件核对虚构请求的对应条目。"
+      },
+      {
+        "prerequisite": "history.distinguish-economic-agreement-policies-and-observed-local-uptake",
+        "unlocks": "civics.one-country-two-systems-scope",
+        "strength": "helpful",
+        "reason": "先查经贸材料的发文、适用地区和实际使用记录，再按题给材料的事项范围辨认中央事务与特别行政区自治事项。"
+      },
+      {
+        "prerequisite": "history.first-special-economic-zones-and-place-based-open-policy",
+        "unlocks": "civics.reform-and-legal-basis",
+        "strength": "helpful",
+        "reason": "先以政策建议、批准试办和正式设置材料分别核对经济特区的时间节点，再沿课堂例案确认试点文件与后续立法各自覆盖什么。"
+      },
+      {
+        "prerequisite": "it.recognize-feedback-by-remeasuring-result",
+        "unlocks": "civics.review-a-routine-from-health-records",
+        "strength": "helpful",
+        "reason": "先分清初次读数和按同口径取得的再次测量记录，再用虚构的前后作息记录判断哪项生活调整有可比较结果。"
+      },
+      {
+        "prerequisite": "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total",
+        "unlocks": "civics.classify-relationships-by-how-they-form",
+        "strength": "helpful",
+        "reason": "先在交叉统计表核清分类维度和计数单位，再按亲属、住地或共同职业的形成依据给同一对人标注不同关系，区分关系条数与人数。"
+      },
+      {
+        "prerequisite": "chinese.use-different-accounts-to-make-a-fair-discussion-agreement",
+        "unlocks": "civics.consultation-versus-decision",
+        "strength": "helpful",
+        "reason": "先在不同意见材料中保留提出者和共识范围，再根据虚构协商纪要与正式决定区分建言活动和已作决定。"
+      }
+    ],
+    "civics_graph_coverage": {
+      "civics_topics": 393,
+      "civics_cross_before": 203,
+      "civics_cross_after": 223
+    },
+    "verification": {
+      "release_sha256": "39806521059058c7c2d11d5dffe9e82468f0dd518d67d383df03f9db16993351",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 20,
+      "cross_subject_browser_checks": 20,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 20,
+        "proof_sha256": "1adeb0cb6ddabab884898845807792731f93859c247ba61f0d1ce664e68be510"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "windows_edge_lifecycle_tests": true,
+      "profile_lock_regressions": 3
     }
   },
   "next_focus": {
