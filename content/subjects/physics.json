@@ -41085,6 +41085,266 @@
           ]
         }
       ]
+    },
+    {
+      "id": "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path",
+      "title": "用读数是否持续区分短时电荷转移与闭路电流",
+      "subject": "物理",
+      "grade": 9,
+      "band": "初中",
+      "unit": "电流和电路",
+      "section": "3.4.1 电路与电流 · 电流和电路",
+      "goal": "观察开始和稳定后两个时刻，再检查完整回路及电源能否维持电荷流动。",
+      "explanation": "图 15.2-1 对照带电和未带电的两个验电器。用金属棒连通后，验电器示意电荷发生短时转移，原页接着追问怎样使电荷持续流动。",
+      "source": "moe-physics-2025",
+      "aliases": [
+        "电流和电路"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "电流和电路",
+          "chapter": "电流和电路 · 第44页 · 用读数是否持续区分短时电荷转移与闭路电流",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/51.jpg",
+          "location": "印刷第44页（国家平台文件第51页）。图 15.2-1 对照带电和未带电的两个验电器。用金属棒连通后，验电器示意电荷发生短时转移，原页接着追问怎样使电荷持续流动。",
+          "diagnostic_questions": [
+            "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path.pep-g9all-p44-basic",
+            "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path.pep-g9all-p44-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.recheck-voltmeter-polarity-when-moving-between-adjacent-series-voltage-drops",
+      "title": "测量相邻串联元件时核对公共点在表笔的哪一侧",
+      "subject": "物理",
+      "grade": 9,
+      "band": "初中",
+      "unit": "串、并联电路中电压的规律",
+      "section": "4.1.8 用电压表测量电压 · 串、并联电路中电压的规律",
+      "goal": "在低压示意图中先判每段两端的电势高低，再核对改测后两根表笔的极性。",
+      "explanation": "练习第 1 题给出两灯串联和第一次测量的接线。要把一个端点移到另一侧灯的外端，需要识别共享端点在两个读数中处于不同极性。",
+      "source": "moe-physics-2025",
+      "aliases": [
+        "串、并联电路中电压的规律"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "串、并联电路中电压的规律",
+          "chapter": "串、并联电路中电压的规律 · 第75页 · 测量相邻串联元件时核对公共点在表笔的哪一侧",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/82.jpg",
+          "location": "印刷第75页（国家平台文件第82页）。练习第 1 题给出两灯串联和第一次测量的接线。要把一个端点移到另一侧灯的外端，需要识别共享端点在两个读数中处于不同极性。",
+          "diagnostic_questions": [
+            "physics.recheck-voltmeter-polarity-when-moving-between-adjacent-series-voltage-drops.pep-g9all-p75-basic",
+            "physics.recheck-voltmeter-polarity-when-moving-between-adjacent-series-voltage-drops.pep-g9all-p75-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs",
+      "title": "用同电势点替换表笔端点，核对读数是否相同",
+      "subject": "物理",
+      "grade": 9,
+      "band": "初中",
+      "unit": "串、并联电路中电压的规律",
+      "section": "4.2.11 串并联电路电压的规律 · 串、并联电路中电压的规律",
+      "goal": "先用零压降或理想导线找出每个等电势组，再替换表笔接点。",
+      "explanation": "练习第 7 题给出闭合线路上五对测试点的电压读数。多对测试点之间为零，原题要求判断跨接其他点对的读数及哪些点对也能测到灯的电压。",
+      "source": "moe-physics-2025",
+      "aliases": [
+        "串、并联电路中电压的规律"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "串、并联电路中电压的规律",
+          "chapter": "串、并联电路中电压的规律 · 第76页 · 用同电势点替换表笔端点，核对读数是否相同",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/83.jpg",
+          "location": "印刷第76页（国家平台文件第83页）。练习第 7 题给出闭合线路上五对测试点的电压读数。多对测试点之间为零，原题要求判断跨接其他点对的读数及哪些点对也能测到灯的电压。",
+          "diagnostic_questions": [
+            "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs.pep-g9all-p76-basic",
+            "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs.pep-g9all-p76-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers",
+      "title": "按旋钮倍率读写电阻箱的设定值",
+      "subject": "物理",
+      "grade": 9,
+      "band": "初中",
+      "unit": "变阻器",
+      "section": "3.4.2 导体电阻与电路 · 变阻器",
+      "goal": "将各档指针数字乘本档倍率后加总，再判断能否设出所需的整数阻值。",
+      "explanation": "图 16.4-11 给出四档电阻箱的旋钮位置，原题要求用各档标示倍率读出不同阻值并求其最大值。",
+      "source": "moe-physics-2025",
+      "aliases": [
+        "变阻器"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "变阻器",
+          "chapter": "变阻器 · 第86页 · 按旋钮倍率读写电阻箱的设定值",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/93.jpg",
+          "location": "印刷第86页（国家平台文件第93页）。图 16.4-11 给出四档电阻箱的旋钮位置，原题要求用各档标示倍率读出不同阻值并求其最大值。",
+          "diagnostic_questions": [
+            "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers.pep-g9all-p86-basic",
+            "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers.pep-g9all-p86-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model",
+      "title": "串联两灯同时熄灭时用分段电压找出断点",
+      "subject": "物理",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第十六章 电压 电阻 · 复习与提高",
+      "section": "4.2.11 用电压现象推断串联线路状态 · 复习与提高 第 5 题",
+      "goal": "在已知只有一处断路的理想低压仿真中，比较各段电压与供电电压以定位开断。",
+      "explanation": "图 16-5 给出两只小灯串联、闭合开关后两灯都不亮且电流表无示数的情形。原页限定故障在其中一只灯，并要求用电压表定位。",
+      "source": "moe-physics-2025",
+      "aliases": [
+        "第十六章 电压 电阻 · 复习与提高",
+        "复习与提高 第 5 题"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第十六章 电压 电阻 · 复习与提高",
+          "chapter": "复习与提高 第 5 题 · 第90页 · 串联两灯同时熄灭时用分段电压找出断点",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/97.jpg",
+          "location": "印刷第90页（国家平台文件第97页）。图 16-5 给出两只小灯串联、闭合开关后两灯都不亮且电流表无示数的情形。原页限定故障在其中一只灯，并要求用电压表定位。",
+          "diagnostic_questions": [
+            "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model.pep-g9all-p90-basic",
+            "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model.pep-g9all-p90-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading",
+      "title": "让电流读数按指定方向随温度变化，选择合适材料",
+      "subject": "物理",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第十六章 电压 电阻 · 复习与提高",
+      "section": "3.4.2 电阻与电流 · 复习与提高 第 8 题",
+      "goal": "在导体端电压不变时，从目标电流的变化方向反推相应的电阻温度趋势。",
+      "explanation": "复习第 8 题给出电池、电流表与温敏材料的低压串联示意，要求在表上读出升温和降温方向，并据此选择温度升高时电阻应增还是应减。",
+      "source": "moe-physics-2025",
+      "aliases": [
+        "第十六章 电压 电阻 · 复习与提高",
+        "复习与提高 第 8 题"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第十六章 电压 电阻 · 复习与提高",
+          "chapter": "复习与提高 第 8 题 · 第91页 · 让电流读数按指定方向随温度变化，选择合适材料",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/98.jpg",
+          "location": "印刷第91页（国家平台文件第98页）。复习第 8 题给出电池、电流表与温敏材料的低压串联示意，要求在表上读出升温和降温方向，并据此选择温度升高时电阻应增还是应减。",
+          "diagnostic_questions": [
+            "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading.pep-g9all-p91-basic",
+            "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading.pep-g9all-p91-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products",
+      "title": "逐列配对电流和电阻，反推各组实验的控制电压",
+      "subject": "物理",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第十七章 欧姆定律 · 复习与提高",
+      "section": "4.2.12 电流与电压、电阻的关系 · 复习与提高 第 3 题",
+      "goal": "将同一次实验的 I 与 R 相乘，允许读数末位略有波动，再比较两次实验控制条件。",
+      "explanation": "复习第 3 题给出两位学生各五次记录，电阻列相同而电流列不同。按列配对相乘，可看出组内电压大致稳定、两组控制电压不同。",
+      "source": "moe-physics-2025",
+      "aliases": [
+        "第十七章 欧姆定律 · 复习与提高",
+        "复习与提高 第 3 题"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第十七章 欧姆定律 · 复习与提高",
+          "chapter": "复习与提高 第 3 题 · 第108页 · 逐列配对电流和电阻，反推各组实验的控制电压",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/115.jpg",
+          "location": "印刷第108页（国家平台文件第115页）。复习第 3 题给出两位学生各五次记录，电阻列相同而电流列不同。按列配对相乘，可看出组内电压大致稳定、两组控制电压不同。",
+          "diagnostic_questions": [
+            "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products.pep-g9all-p108-basic",
+            "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products.pep-g9all-p108-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes",
+      "title": "把换挡后一个电阻的功率和全回路功率分开",
+      "subject": "物理",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第十八章 电功率 · 复习与提高",
+      "section": "3.4.5 电功和电功率 · 复习与提高 第 6 题",
+      "goal": "先按挡位标明接入的电阻，再从元件功率或各段电流换算电源的总输出。",
+      "explanation": "图 18-3 给出两挡加热模型。快速挡只接一个发热电阻，低功率挡将第二个电阻串入，原题特意把低挡单个电阻的功率与低挡总功率分开问。",
+      "source": "moe-physics-2025",
+      "aliases": [
+        "第十八章 电功率 · 复习与提高",
+        "复习与提高 第 6 题"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第十八章 电功率 · 复习与提高",
+          "chapter": "复习与提高 第 6 题 · 第126页 · 把换挡后一个电阻的功率和全回路功率分开",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/133.jpg",
+          "location": "印刷第126页（国家平台文件第133页）。图 18-3 给出两挡加热模型。快速挡只接一个发热电阻，低功率挡将第二个电阻串入，原题特意把低挡单个电阻的功率与低挡总功率分开问。",
+          "diagnostic_questions": [
+            "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes.pep-g9all-p126-basic",
+            "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes.pep-g9all-p126-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -48971,6 +49231,120 @@
       "unlocks": "physics.refraction-air-water",
       "strength": "helpful",
       "reason": "先从水面处的光路折线识别折射，再用入射角、折射角和法线定量描述方向。"
+    },
+    {
+      "prerequisite": "physics.follow-conventional-current-and-electron-motion-in-a-metallic-dc-path",
+      "unlocks": "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path",
+      "strength": "helpful",
+      "reason": "把沿路径判断定向移动的办法用于两个时刻，区分已有的瞬时转移和还能持续的电流。"
+    },
+    {
+      "prerequisite": "science.flashlight-parts-and-bulb-battery",
+      "unlocks": "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path",
+      "strength": "helpful",
+      "reason": "从手电筒识别电池和完整回路，再与只有原来存下的电荷、没有持续供电部件的装置比较。"
+    },
+    {
+      "prerequisite": "physics.read-a-voltmeter-and-check-the-same-node-pair-under-load",
+      "unlocks": "physics.recheck-voltmeter-polarity-when-moving-between-adjacent-series-voltage-drops",
+      "strength": "helpful",
+      "reason": "确认电压表的端口后，进一步判断测相邻串联段时共用节点该接哪一极。"
+    },
+    {
+      "prerequisite": "math.use-a-shared-zero-to-distinguish-signed-endpoint-change-from-the-total-distance-of-a-route",
+      "unlocks": "physics.recheck-voltmeter-polarity-when-moving-between-adjacent-series-voltage-drops",
+      "strength": "helpful",
+      "reason": "借用从同一基准比较带符号差的做法，交换端点顺序时同时核对电压的正负。"
+    },
+    {
+      "prerequisite": "physics.identify-voltage-between-a-pair-of-nodes-without-assuming-current",
+      "unlocks": "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs",
+      "strength": "helpful",
+      "reason": "从明确的两个端点出发，以零压降把等势测试点连成组，找等价的测量点对。"
+    },
+    {
+      "prerequisite": "physics.circuit-parallel-voltage",
+      "unlocks": "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs",
+      "strength": "helpful",
+      "reason": "用同一对节点的电压相同解释等势替换，并核对替换后两个表笔仍跨接目标段。"
+    },
+    {
+      "prerequisite": "physics.infer-rheostat-change-from-the-connected-fixed-end-and-slider",
+      "unlocks": "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers",
+      "strength": "helpful",
+      "reason": "先区分滑动变阻器调节后的连续位置，再根据电阻箱有标值的离散档位读出同一种物理量。"
+    },
+    {
+      "prerequisite": "math.positional-numerals-base-and-place-value",
+      "unlocks": "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers",
+      "strength": "helpful",
+      "reason": "把旋钮区分成单位、十、百、千欧的不同数位，检查最高位和步长是否容许给定阻值。"
+    },
+    {
+      "prerequisite": "physics.trace-an-open-path-and-an-unwanted-bypass-in-a-low-voltage-circuit",
+      "unlocks": "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model",
+      "strength": "helpful",
+      "reason": "先用两灯全灭和零电流判断整个串联路径断开，再用各段读数找到唯一的断点。"
+    },
+    {
+      "prerequisite": "science.systematic-circuit-fault-detection",
+      "unlocks": "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model",
+      "strength": "helpful",
+      "reason": "从科学课分段检测和排除无关部件的顺序出发，以低压仿真中的跨段读数代替猜测。"
+    },
+    {
+      "prerequisite": "physics.ohm-test-fixed-resistor",
+      "unlocks": "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading",
+      "strength": "helpful",
+      "reason": "把欧姆定律用于两个温度下的稳态读数，先固定元件电压，再比较电阻趋势。"
+    },
+    {
+      "prerequisite": "physics.compare-conductor-resistance-by-isolating-length-area-and-material",
+      "unlocks": "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading",
+      "strength": "helpful",
+      "reason": "沿用一次只改变一个条件的比较方法，在同一材料和形状下只改变温度。"
+    },
+    {
+      "prerequisite": "physics.build-two-fair-experiments-to-separate-voltage-and-resistance-from-current",
+      "unlocks": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products",
+      "strength": "helpful",
+      "reason": "沿用更换电阻后维持实际端电压的要求，再从一组读数反查这个控制条件是否兑现。"
+    },
+    {
+      "prerequisite": "math.inverse-proportion-invariant-product",
+      "unlocks": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products",
+      "strength": "helpful",
+      "reason": "把同列的电流和电阻相乘查反比例的积，在两组记录中分别估计这个常量。"
+    },
+    {
+      "prerequisite": "science.repeated-trials-unusual-reading",
+      "unlocks": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products",
+      "strength": "helpful",
+      "reason": "先比较重复计算结果，再就读数分辨率解释小波动或为异常较大的一列安排复测。"
+    },
+    {
+      "prerequisite": "physics.series-resistance-equivalent",
+      "unlocks": "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes",
+      "strength": "helpful",
+      "reason": "先按挡位画出接入回路的电阻，再用串联总电阻确定该挡的实际电流。"
+    },
+    {
+      "prerequisite": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+      "unlocks": "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes",
+      "strength": "helpful",
+      "reason": "把每个元件的实际端电压与总电源电压分开，选择与题问范围对应的功率。"
+    },
+    {
+      "prerequisite": "math.principal-square-root",
+      "unlocks": "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes",
+      "strength": "helpful",
+      "reason": "由元件功率和已知电阻求得电流的平方，再取非负的根来求电流大小。"
+    },
+    {
+      "prerequisite": "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs",
+      "unlocks": "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model",
+      "strength": "helpful",
+      "reason": "先通过接近零的压降识别完好段，再从读到几乎全部供电电压的一段定位开断。"
     }
   ],
   "questions": [
@@ -99269,6 +99643,247 @@
       "correct": 1,
       "hint": "图中推动叶轮的是水流。涨退时刻和流动强度需要不同记录。",
       "feedback": "海流实测能为叶轮的输入条件提供证据，涨退时刻说明周期。这里还不能给出两地实际发电功率。"
+    },
+    {
+      "type": "choice",
+      "options": [
+        "连通瞬间有一部分电荷移动，后来接近稳定时不再有持续电流",
+        "电流从始至终恒定，传感器归零只是因为金属箔停止运动",
+        "从未有过电荷移动，金属箔只受导线温度影响"
+      ],
+      "correct": 0,
+      "id": "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path.pep-g9all-p44-basic",
+      "topic": "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path",
+      "prompt": "一张仿真记录显示，连通两个验电器后，导线上电流传感器先有示数，很快归零。两个验电器的金属箔张角发生了改变。哪项解释最符合记录？",
+      "hint": "把连通后最初的示数和稍后稳定的示数分开解释。",
+      "feedback": "最初有电流示数且金属箔角度改变，支持短时电荷转移。稍后示数归零，说明还需要能维持电荷定向移动的条件。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "两者都支持，因为都有金属导线",
+        "甲支持，因为保留了一次充电的电荷",
+        "乙支持，电池与灯组成完整回路"
+      ],
+      "correct": 2,
+      "id": "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path.pep-g9all-p44-transfer",
+      "topic": "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path",
+      "prompt": "比较两个低压教学模型的稳定读数。甲只有两只验电器和连通导线。乙有电池、灯和两根导线，开关闭合并形成完整回路。哪个模型支持持续电流？",
+      "hint": "判断通路是否完整，还要找能维持电势差的部件。",
+      "feedback": "乙的电池维持两端电势差，闭合回路让电荷可以持续定向移动。甲能在一开始转移电荷，稳定后没有维持持续电流的条件。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "红笔接 C，黑笔仍接 B",
+        "红笔接 B，黑笔接 C",
+        "红笔仍接 A，黑笔接 C"
+      ],
+      "correct": 1,
+      "id": "physics.recheck-voltmeter-polarity-when-moving-between-adjacent-series-voltage-drops.pep-g9all-p75-basic",
+      "topic": "physics.recheck-voltmeter-polarity-when-moving-between-adjacent-series-voltage-drops",
+      "prompt": "在低压仿真中，定值电阻 R₁ 接在 A、B 间，R₂ 接在 B、C 间。电流从 A 经 B 流向 C。电压表红笔接 A、黑笔接 B 时能正向读出 R₁ 分压。改测 R₂，应怎样连？",
+      "hint": "找 R₂ 的两端，再找这两端中电势较高的一侧。",
+      "feedback": "沿电流通过定值电阻的方向电势降低。R₂ 的 B 端较高、C 端较低，红笔需接 B，黑笔需接 C。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "红笔接 B，黑笔接 A",
+        "红笔接 A，黑笔接 B",
+        "红笔接 C，黑笔接 B"
+      ],
+      "correct": 0,
+      "id": "physics.recheck-voltmeter-polarity-when-moving-between-adjacent-series-voltage-drops.pep-g9all-p75-transfer",
+      "topic": "physics.recheck-voltmeter-polarity-when-moving-between-adjacent-series-voltage-drops",
+      "prompt": "同一仿真电路现在把电池换向，稳定电流从 C 经 B 流向 A。要正向显示 A、B 间元件的电压大小，两根表笔分别接哪两点？",
+      "hint": "先确认要测的仍是 A、B 两点，再根据改变后的电流方向判断高低。",
+      "feedback": "现在电流在该元件内由 B 流向 A，电势由 B 降至 A。红笔接 B、黑笔接 A 才能正向读出这段电压。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "number",
+      "value": 2,
+      "tolerance": 0,
+      "unit": "",
+      "id": "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs.pep-g9all-p76-basic",
+      "topic": "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs",
+      "prompt": "理想低压线路上，A 与 B 由一段导线直接相连，C 与 D 由另一段导线直接相连。若 B、C 两点间的电压大小是 2 V，A、D 间的电压大小是多少伏？",
+      "hint": "先找与 A 同电势的点和与 D 同电势的点。",
+      "feedback": "A 与 B 同电势，C 与 D 同电势。把这两端分别换成等电势点，读数大小仍为 2 V。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "A、B 和 C、D",
+        "A、C 和 B、D",
+        "A、B 和 B、D"
+      ],
+      "correct": 1,
+      "id": "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs.pep-g9all-p76-transfer",
+      "topic": "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs",
+      "prompt": "某稳定的低压仿真中，测到 A、B 间为 0 V，C、D 间为 0 V，B、C 间为 1.6 V。除了直接测 B、C，哪一组读数也一定为 1.6 V？",
+      "hint": "分别从同电势的两对测试点中各取一个点。",
+      "feedback": "A、B 属于一组等电势点，C、D 属于另一组。A、C 和 B、D 都是一端取自每一组，读数都与 B、C 相同。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "number",
+      "value": 1047,
+      "tolerance": 0,
+      "unit": "",
+      "id": "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers.pep-g9all-p86-basic",
+      "topic": "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers",
+      "prompt": "一个四档电阻箱的 ×1000、×100、×10、×1 旋钮依次指向 1、0、4、7。设定电阻是多少欧姆？",
+      "hint": "每个旋钮数字只乘同一档旁标的倍率。",
+      "feedback": "四档相加得 1×1000＋0×100＋4×10＋7×1＝1047 Ω。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "10000 Ω",
+        "28.5 Ω",
+        "8006 Ω"
+      ],
+      "correct": 2,
+      "id": "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers.pep-g9all-p86-transfer",
+      "topic": "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers",
+      "prompt": "四个旋钮分别是 ×1000、×100、×10、×1，各允许选 0–9 的整数。哪一项能恰好设定？",
+      "hint": "先检查最大阻值和最小步长，再确定哪一项能按档拆开。",
+      "feedback": "最大是 9999 Ω，最小步长是 1 Ω。8006 Ω 可用 8、0、0、6 分别设置四档。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "A 灯",
+        "B 灯",
+        "两只灯都断路"
+      ],
+      "correct": 0,
+      "id": "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model.pep-g9all-p90-basic",
+      "topic": "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model",
+      "prompt": "一张理想 3 V 低压模型记录显示，两只串联灯均不亮，电流为零，已确认只有一只灯内部断路。A 灯两端约为 3 V，B 灯两端约为 0 V。哪只灯断路？",
+      "hint": "没有电流时，完好的灯丝两端几乎没有压降。",
+      "feedback": "B 灯完整，几乎没有压降。A 灯的开断处隔开电池两端，接近全部 3 V 供电电压都落在这一处。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "甲灯",
+        "乙灯",
+        "接点 X"
+      ],
+      "correct": 2,
+      "id": "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model.pep-g9all-p90-transfer",
+      "topic": "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model",
+      "prompt": "另一 3 V 仿真模型中，电池正常，两个串联灯和可拆接点 X 只可能有一处断路。三处电压大小记录为甲灯 0 V、乙灯 0 V、X 两端 3 V。故障在哪？",
+      "hint": "从哪一段读到接近全部供电电压？",
+      "feedback": "两只完整的灯丝在近乎无电流时压降接近零，而 X 的两侧相差 3 V，断路位置是 X。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "升温后电阻变大的材料",
+        "升温后电阻变小的材料",
+        "电阻不随温度变化的材料"
+      ],
+      "correct": 0,
+      "id": "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading.pep-g9all-p91-basic",
+      "topic": "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading",
+      "prompt": "低压温度标示模型保持敏感元件两端电压不变。希望环境升温时电流读数变小。应选哪类材料？",
+      "hint": "电压固定时，电阻变大或变小分别会怎样改变读数？",
+      "feedback": "电压不变时，电阻越大，电流越小。使升温在表上显示为电流变小，需选升温时电阻增大的材料。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "不相符，电阻随升温从 10 Ω 增到 20 Ω",
+        "相符，电阻随升温从 20 Ω 降到 10 Ω",
+        "无法判断，两个温度下端电压不同"
+      ],
+      "correct": 1,
+      "id": "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading.pep-g9all-p91-transfer",
+      "topic": "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading",
+      "prompt": "同一敏感元件在两种温度下，端电压都保持为 2 V。20 ℃ 时电流为 0.10 A，35 ℃ 时为 0.20 A。如果表上电流变大应指向更高温度，该元件是否相符？",
+      "hint": "计算两个温度下各自的 U÷I，核对电流标记和温度是否同向。",
+      "feedback": "两个端电压相同。电阻随温度升高从 2÷0.10＝20 Ω 降到 2÷0.20＝10 Ω，电流随之增大，符合标示。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "number",
+      "value": 2,
+      "tolerance": 0,
+      "unit": "",
+      "id": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products.pep-g9all-p108-basic",
+      "topic": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products",
+      "prompt": "一组低压实验记录依次为 8 Ω 对 0.25 A、10 Ω 对 0.20 A、20 Ω 对 0.10 A。由此能反推出控制电压是多少伏？",
+      "hint": "把同一列的电流和电阻相乘，依次核对三个乘积。",
+      "feedback": "8×0.25、10×0.20 和 20×0.10 都等于 2，各次定值电阻的端电压为 2 V。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "choice",
+      "options": [
+        "两组电压相同，因为两组用了相同电阻",
+        "甲约 2.4 V，乙约 1.6 V",
+        "甲约 2.4 V，乙没有固定电压，因为有一次乘积为 1.56 V"
+      ],
+      "correct": 1,
+      "id": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products.pep-g9all-p108-transfer",
+      "topic": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products",
+      "prompt": "两组都依次用了 4 Ω、8 Ω、12 Ω 的电阻。甲组电流分别为 0.60、0.30、0.20 A，乙组为 0.40、0.20、0.13 A。电流表的记录值取到 0.01 A。怎样判断两组控制电压？",
+      "hint": "分别在每组内算三次乘积，再比较组间差异与组内读数波动。",
+      "feedback": "甲组三次都是 2.4 V。乙组约为 1.6、1.6、1.56 V，符合约 1.6 V 的控制目标。两组控制电压相差明显。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "type": "number",
+      "value": 3,
+      "tolerance": 0,
+      "unit": "",
+      "id": "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes.pep-g9all-p126-basic",
+      "topic": "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes",
+      "prompt": "在理想 6 V 电阻仿真中，高挡只接 6 Ω 的 R₁。低挡在同一电源上让 R₁ 与另一个 6 Ω 的 R₂ 串联。低挡整个回路的功率是多少瓦？",
+      "hint": "先算低挡总电阻和电流，然后用 6 V 乘全回路电流。",
+      "feedback": "低挡总电阻为 12 Ω，电流为 0.5 A，总功率是 6×0.5＝3 W。单个电阻这时只占 1.5 W。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "type": "number",
+      "value": 6,
+      "tolerance": 0,
+      "unit": "",
+      "id": "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes.pep-g9all-p126-transfer",
+      "topic": "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes",
+      "prompt": "另一个电阻仿真中，电源是 12 V。高挡只接 R₁ 时总功率为 24 W。低挡接入与 R₁ 串联的 R₂ 后，R₁ 的功率为 1.5 W。低挡整个回路的功率是多少瓦？",
+      "hint": "先由高挡算 R₁，再从低挡的 R₁ 功率求电流，最后用电源电压计算低挡总功率。",
+      "feedback": "高挡的 R₁ 为 12²÷24＝6 Ω。低挡电流的平方为 1.5÷6＝0.25 A²，电流 0.5 A。整个回路的低挡功率是 12×0.5＝6 W。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

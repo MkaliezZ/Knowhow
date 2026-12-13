@@ -158,3 +158,19 @@
 第148页以完整的虚构采访问答检查删节是否保留否定和说话者。第149页用虚构试讲记录练习在一分钟内讲清事实、评价和理由。
 
 时长题给出的14、28、22、9秒是课堂设定，删去重复段后合计51秒。实际时长由试讲计时。本册有76个原课与栏目、18个页内活动，共94组去重选练。51个在库知识点全部配有同页选练，其中一个已有知识点首次配入本册。
+
+## 演讲、游记与社会生活原页补练
+
+七项练习从具体称呼、引语、所见场景及人物行动入手。每项配一组原创基础题和迁移题，可按原课进入，也可按印刷页选练。
+
+| 印刷页 / 国家平台图号 | 对应原课 | 练习目标 |
+| --- | --- | --- |
+| [85 / 92](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/92.jpg) | 阅读13 · 最后一次讲演 | 用前后称呼找出演讲把话锋转向了谁 |
+| [89 / 96](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/96.jpg) | 阅读14 · 敬业与乐业 | 辨明演讲开头借用古语命题与引用材料论证的区别 |
+| [111 / 118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/118.jpg) | 阅读17 · 壶口瀑布 | 把连续的比喻分别对准水流所在的位置和动作 |
+| [117 / 124](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/124.jpg) | 阅读18 · 在长江源头各拉丹冬 | 用同一处感官细节将游记从脚下写到更大的空间 |
+| [121 / 128](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/128.jpg) | 阅读19 · 登勃朗峰 | 用自夸和实际遭遇的反差解释游记里的人物幽默 |
+| [144 / 151](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/151.jpg) | 唐诗 · 卖炭翁 | 从生计线索解释诗中人物为何作出反常的心愿 |
+| [153 / 160](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/160.jpg) | 以和为贵 · 分析一个真实的调解场景 | 用双方的具体自愿调整说明怎样化解争执 |
+
+本册保留 76 个原课与栏目，现有 25 项页内活动，合计 101 个去重入口。58 个在册知识点均有本版原页诊断。

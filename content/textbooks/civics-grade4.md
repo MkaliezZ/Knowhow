@@ -1,12 +1,12 @@
 # 四年级道德与法治逐课对照
 
-四年级道德与法治上下册各 12 课。上册按 2022 年版课标修订，下册使用国家平台在列过渡册。首次补齐9个原课名时，两册共登记31个原页活动、25个知识点和58道去重题。四年级上册另有4项新选练。
+四年级道德与法治上下册各 12 课。上册按 2022 年版课标修订，下册使用国家平台在列过渡册。首次补齐9个原课名时，两册共登记31个原页活动、25个知识点和58道去重题。四年级上册还通过页内选练、会议记录和购物专题补充具体课内任务。
 
 在学生端依次选择道德与法治、小学、四年级，再按版本和上下册选活动。选具体活动时，先做基础题，再用迁移题检查能否在新情境中作出判断。
 
 ## 四年级上册
 
-统编版道德与法治（按2022年版课标修订）。目录列出 12 课，已接入 17 个活动。印刷页加 5 对应 PDF 页序。 [国家平台在列版本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0b4fc66-7de6-4e81-b965-7cc6f34a48be&catalogType=tchMaterial&subCatalog=dzjc) · [目录](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=4)
+统编版道德与法治（按2022年版课标修订）。目录列出 12 课，逐课主表列 17 个活动。印刷页加 5 对应文件页序。 [国家平台在列版本](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0b4fc66-7de6-4e81-b965-7cc6f34a48be&catalogType=tchMaterial&subCatalog=dzjc) · [目录](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=4)
 
 | 课次 | 活动与印刷原页 |
 | --- | --- |
@@ -22,6 +22,15 @@
 | 第10课 购物有学问 | [从包装查商品的适用条件（第 64 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=69)、[区分交易凭证与商品广告（第 66 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=71) |
 | 第11课 学会合理消费 | [分清实际需要和促销带来的冲动（第 73 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=78)、[在家庭预算里先安排已经明确的支出（第 76 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=81) |
 | 第12课 反对浪费 | [调查哪些资源被浪费并检查改进（第 80 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=85)、[按实际需要准备食物（第 83 页）](https://jks-ai.bdfz.net/pdf/d0b4fc66-7de6-4e81-b965-7cc6f34a48be#page=88) |
+
+### 四上会议记录与购物选练
+
+| 印刷页 | 选练 | 依据 |
+| --- | --- | --- |
+| 19 | [从公开记录找出班级决定中缺少说明的一步](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0b4fc66-7de6-4e81-b965-7cc6f34a48be.t/zh-CN/1787022989082/transcode/image/24.jpg) | 前、中、后公开栏把议题、商议过程和表决结果放在三个不同阶段供全班核对。 |
+| 62 | [读不同购物场所的特点，按商品和服务选择去处](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0b4fc66-7de6-4e81-b965-7cc6f34a48be.t/zh-CN/1787022989082/transcode/image/67.jpg) | 课页并列展示超市、专卖店、综合商场和集市，让学生比较各处的具体特点。 |
+| 65 | [把同类商品标签的同一栏和单位对齐再比较](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0b4fc66-7de6-4e81-b965-7cc6f34a48be.t/zh-CN/1787022989082/transcode/image/70.jpg) | 观察记录表要求归集同类商品共有的信息，并说明哪些栏值得关注及理由。 |
+| 67 | [看懂可试样品的提示，保持货架可供后来者使用](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0b4fc66-7de6-4e81-b965-7cc6f34a48be.t/zh-CN/1787022989082/transcode/image/72.jpg) | 购物图示用轻放、试用后归位与保持原包装比较应怎样对待共用陈列和待售货品。 |
 
 ## 四年级下册
 

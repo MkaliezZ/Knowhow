@@ -1,8 +1,10 @@
 # 人教版九年级全一册物理逐页选练
 
-本册登记的 87 个知识点均有本册原页题组。89 组独立练习分布在 70 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择物理、初中、9 年级、人教版（2022课标）和九年级全一册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 95 个知识点均有本册原页题组。97 组独立练习分布在 78 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择物理、初中、9 年级、人教版（2022课标）和九年级全一册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 106 页先检查开关切换时原支路端电压是否变化，再用干路电流找到新增支路的电流。
+
+第 75–76 页按接点和表笔极性比较电压，第 90 页用分段电压定位串联断路，第 108 页从实验记录反查控制电压。
 
 ## 热量 比热容
 
@@ -67,6 +69,7 @@
 
 | 印刷页 | 知识点 | 练习内容 |
 | --- | --- | --- |
+| [第 44 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/51.jpg) | 用读数是否持续区分短时电荷转移与闭路电流 | 观察开始和稳定后两个时刻，再检查完整回路及电源能否维持电荷流动。 |
 | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/53.jpg) | 分清常规电流方向与金属电子定向移动方向 | 结合本页的电子，在低压直流示意中沿完整外电路追踪约定电流，知道金属导体内电子的定向移动相反，避免把切断路径当反向。 |
 | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/53.jpg) | 跟踪当前能量流向，区分同一装置充电和供电的角色 | 比较电池和用电器在回路中的能量流向，用工作状态给装置定角色。 |
 | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/55.jpg) | 沿电源两端逐段区分断路和旁路短接 | 结合本页的短路、断路，在限流低压教具或图中验证电源到用电器的完整路径，并识别跨接导线如何旁路特定元件。 |
@@ -104,6 +107,8 @@
 | --- | --- | --- |
 | [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/80.jpg) | 沿同一回路累加串联各段电压并定位漏量 | 结合本页的串联、电压之和，明确测点边界并根据同状态的串联电压读数求未知分压，解释遗漏段或换量程造成的不一致。 |
 | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/81.jpg) | 按共同节点判断并联支路电压 | 结合本页的并联电路，由同接的起止电路节点判断各支路电压关系。 |
+| [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/82.jpg) | 测量相邻串联元件时核对公共点在表笔的哪一侧 | 在低压示意图中先判每段两端的电势高低，再核对改测后两根表笔的极性。 |
+| [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/83.jpg) | 用同电势点替换表笔端点，核对读数是否相同 | 先用零压降或理想导线找出每个等电势组，再替换表笔接点。 |
 
 ## 电阻
 
@@ -116,12 +121,20 @@
 | 印刷页 | 知识点 | 练习内容 |
 | --- | --- | --- |
 | [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/90.jpg) | 根据固定端与滑片之间的有效线长判断调阻方向 | 结合本页的滑片、接线柱，从示意图读出接入的电阻丝区段，解释换接固定端后同一移动方向可能产生相反效果。 |
+| [第 86 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/93.jpg) | 按旋钮倍率读写电阻箱的设定值 | 将各档指针数字乘本档倍率后加总，再判断能否设出所需的整数阻值。 |
 
 ## 跨学科实践：制作简易调光台灯
 
 | 印刷页 | 知识点 | 练习内容 |
 | --- | --- | --- |
 | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/94.jpg) | 在低压调光模型中用有效量程和实测亮度检验方案 | 结合本页的亮度、变阻器，从用电器可承受的电压电流、调节范围与热影响判断是否可用，用统一环境的测量比较亮度变化。 |
+
+## 第十六章 电压 电阻 · 复习与提高
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/97.jpg) | 串联两灯同时熄灭时用分段电压找出断点 | 在已知只有一处断路的理想低压仿真中，比较各段电压与供电电压以定位开断。 |
+| [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/98.jpg) | 让电流读数按指定方向随温度变化，选择合适材料 | 在导体端电压不变时，从目标电流的变化方向反推相应的电阻温度趋势。 |
 
 ## 电流与电压、电阻的关系
 
@@ -152,6 +165,12 @@
 | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/113.jpg) | 用电压相同与支路电流和求并联等效电阻 | 根据第 2 个例题核对两支路端电压和干路电流，再用题给的定值电阻求并联等效电阻。 |
 | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/113.jpg) | 由接通前后的干路电流差还原新支路电流 | 核实原支路端电压和电阻在两次读数间保持不变，再用总电流差求新接入支路的电流及电阻。 |
 
+## 第十七章 欧姆定律 · 复习与提高
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 108 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/115.jpg) | 逐列配对电流和电阻，反推各组实验的控制电压 | 将同一次实验的 I 与 R 相乘，允许读数末位略有波动，再比较两次实验控制条件。 |
+
 ## 电能 电功
 
 | 印刷页 | 知识点 | 练习内容 |
@@ -177,6 +196,12 @@
 | 印刷页 | 知识点 | 练习内容 |
 | --- | --- | --- |
 | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/128.jpg) | 用 I²Rt 及相同观察条件比较电热 | 结合本页的焦耳定律、电流，分别固定通过电流、阻值和通电时长，解释为何比较电阻发热前要识别串联或并联控制量。 |
+
+## 第十八章 电功率 · 复习与提高
+
+| 印刷页 | 知识点 | 练习内容 |
+| --- | --- | --- |
+| [第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/133.jpg) | 把换挡后一个电阻的功率和全回路功率分开 | 先按挡位标明接入的电阻，再从元件功率或各段电流换算电源的总输出。 |
 
 ## 安全用电
 
