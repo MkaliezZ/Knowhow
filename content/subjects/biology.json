@@ -3158,6 +3158,21 @@
             "biology.microscope-estimate-size-from-scale-bar.q2",
             "biology.microscope-estimate-size-from-scale-bar.q3"
           ]
+        },
+        {
+          "name": "Exploratorium 科学博物馆课堂教案",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 7,
+          "band": "初中",
+          "unit": "显微图像测量",
+          "chapter": "显微图像测量 · PDF文件第1页 · 用图中标尺估算实际尺寸",
+          "reader": "https://annex.exploratorium.edu/imaging_station/activities/classroom/size/ca_size.html",
+          "reference": "https://msvenn.weebly.com/uploads/1/1/9/3/11932384/whats_the_size--online_link_wkst.pdf#page=1",
+          "location": "原件无印刷页码，PDF文件第1页。第三方固定页保留博物馆显微成像站署名及原课件的红细胞算例、团藻标尺。按图上相对长度和标尺代表的实际长度换算。模拟尺寸由题目给出。",
+          "diagnostic_questions": [
+            "biology.microscope-estimate-size-from-scale-bar.r154-basic",
+            "biology.microscope-estimate-size-from-scale-bar.r154-transfer"
+          ]
         }
       ]
     },
@@ -11322,6 +11337,21 @@
           "diagnostic_questions": [
             "biology.human-evolution-evidence-updates.r141-time-range-overlap-basic",
             "biology.human-evolution-evidence-updates.q3"
+          ]
+        },
+        {
+          "name": "史密森学会人类起源教育资源",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 8,
+          "band": "初中",
+          "unit": "化石证据与人类演化",
+          "chapter": "Human Fossils · PDF文件第3页 · 用新化石修订分支图的证据范围",
+          "reader": "https://humanorigins.si.edu/evidence/human-fossils",
+          "reference": "https://vhs.valhallaschools.org/ourpages/auto/2015/3/24/51603721/1265_humanity_on_the_record.pdf#page=3",
+          "location": "原件无印刷页码，PDF文件第3页。学校公开保存的读物署名引述美国国立自然历史博物馆，保留《Human Fossils》关于从单线改为分支、化石记录年代范围扩展的两句原话。题中的标本和年代均为课堂虚构资料。",
+          "diagnostic_questions": [
+            "biology.human-evolution-evidence-updates.r154-basic",
+            "biology.human-evolution-evidence-updates.r154-transfer"
           ]
         }
       ]
@@ -39943,6 +39973,30 @@
       "unlocks": "biology.ecology-mark-resight-bias-direction-and-closed-assumption",
       "strength": "helpful",
       "reason": "先核对两次调查的观测努力和检出机会，再用纸面标记重见记录推断观察机会或标记保留变化会怎样影响估计。"
+    },
+    {
+      "prerequisite": "biology.microscope-field",
+      "unlocks": "biology.microscope-estimate-size-from-scale-bar",
+      "strength": "helpful",
+      "reason": "先辨认倍率和视野会改变物体在图中的大小，再用与细胞同步变化的图内标尺还原实际尺寸。"
+    },
+    {
+      "prerequisite": "math.direct-proportion-invariant-quotient",
+      "unlocks": "biology.microscope-estimate-size-from-scale-bar",
+      "strength": "helpful",
+      "reason": "按同图比例的比值不变，把图上细胞与标尺的长度比乘以标尺所代表的实际长度。"
+    },
+    {
+      "prerequisite": "biology.separate-fossil-impressions-from-inferred-features-in-a-reconstruction",
+      "unlocks": "biology.human-evolution-evidence-updates",
+      "strength": "helpful",
+      "reason": "先辨认化石材料直接保留的结构和解释中补出的特征，再判断新增结构或年代证据能改变分支图的哪一处。"
+    },
+    {
+      "prerequisite": "geography.marine-fossils-and-changing-land-sea-evidence",
+      "unlocks": "biology.human-evolution-evidence-updates",
+      "strength": "helpful",
+      "reason": "先用化石所在地点、时代与伴随记录核对证据范围，再据同样的范围仅更新有新增依据的人类演化图段。"
     }
   ],
   "questions": [
@@ -84877,6 +84931,74 @@
       "hint": "一条路径经过鲱鱼前是否还有另一位取食者？",
       "feedback": "经磷虾那条多经过一个取食者，鲱鱼处在该路径的第三级。图中箭头只给摄食关系和方向，食谱比重另需数据。",
       "textbook_only": true
+    },
+    {
+      "id": "biology.microscope-estimate-size-from-scale-bar.r154-basic",
+      "topic": "biology.microscope-estimate-size-from-scale-bar",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "博物馆讲义的算例中，图上标尺表示50微米。沿标尺首尾相连约能摆下6.25个同样宽的红细胞。每个细胞的实际宽度约是多少？",
+      "options": [
+        "0.8微米",
+        "8微米",
+        "50微米",
+        "312.5微米"
+      ],
+      "correct": 1,
+      "hint": "这条标尺的实际长度相当于约6.25个宽度。",
+      "feedback": "50除以6.25约为8微米，也就是0.008毫米。图上摆下的个数决定除数。"
+    },
+    {
+      "id": "biology.microscope-estimate-size-from-scale-bar.r154-transfer",
+      "topic": "biology.microscope-estimate-size-from-scale-bar",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "讲义下一幅图的标尺代表150微米。模拟练习把图和标尺整体缩印，纸上标尺长10毫米，某个团藻群体的直径长12毫米。怎样回答？",
+      "options": [
+        "直径约为125微米",
+        "直径约为150微米",
+        "直径约为180微米",
+        "印缩后只能知道图上长度，无法从标尺换算"
+      ],
+      "correct": 2,
+      "hint": "先用这张纸上的直径长度除以同图标尺长度。",
+      "feedback": "纸上比值为12除以10，即1.2。同图标尺代表150微米，所以群体直径约为180微米。整体缩印后，两者的图上长度按同一比例变化。"
+    },
+    {
+      "id": "biology.human-evolution-evidence-updates.r154-basic",
+      "topic": "biology.human-evolution-evidence-updates",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "博物馆引文说新化石发现使人类演化图显示出较多分支。一个简化展板把所有已知化石画在单一直线上。题给新记录中，两组形态不同的化石年代重叠。改图时先采用哪种做法？",
+      "options": [
+        "按哪组的照片最清楚决定祖先顺序",
+        "把两组仍排成先后相继的单线",
+        "并列标出两组记录和各自年代区间，保留尚待验证的亲缘连接",
+        "把年代重叠当作两组一定属于同一物种的证据"
+      ],
+      "correct": 2,
+      "hint": "年代重叠说明时间范围可以重合。图上的连接还需要结构等不同证据。",
+      "feedback": "并列记录能保留年代重叠这一信息，具体支系的连接需要可对照的特征和其他资料。"
+    },
+    {
+      "id": "biology.human-evolution-evidence-updates.r154-transfer",
+      "topic": "biology.human-evolution-evidence-updates",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "博物馆引文也说新化石延伸了演化树所涉年代。校展某支系的虚构资料目前只确认距今200万至140万年的记录。新化石比该范围更早，归入同支系的结构条件已核对。展签先更新什么？",
+      "options": [
+        "在注明化石依据的前提下延伸已知时间范围，并保留亲缘关系的原有说明",
+        "删掉所有较晚的化石记录",
+        "单凭该化石更早，宣称它是所有支系的共同祖先",
+        "把化石的时间范围改成证明该支系出现的精确起始日"
+      ],
+      "correct": 0,
+      "hint": "对照新增材料改变的内容，以及展签里的其他结论各自需要什么依据。",
+      "feedback": "这项材料支持把已知记录向更早延伸。确定共同祖先或真实的物种起点，需要超出这条记录的证据。"
     }
   ]
 }

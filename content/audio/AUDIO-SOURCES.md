@@ -4187,3 +4187,7 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 
 - [english-pep-s4-whale-watch-counts-basic.wav](english-pep-s4-whale-watch-counts-basic.wav)　This is our afternoon survey report. We watched six whales from the shore. The team identified two species in those six sightings. We stayed at the lookout for three hours.
 - [english-pep-s4-whale-watch-counts-transfer.wav](english-pep-s4-whale-watch-counts-transfer.wav)　Here is the final field note. Yesterday we photographed eight whales of three species. Today we added five more photographs of the same eight whales. We have no evidence of a fourth species.
+
+## 英语一年级起点听辨
+
+20 段 `english-starting-line-g1u-*.wav` 使用 Knowhow 原创题干和对白脚本。脚本使用本机 Windows SAPI 内置通用英语语音 Microsoft Zira Desktop 合成，单声道、16,000 Hz、16 位 PCM WAV。每题的文本和文件逐项对应，原书用作课堂活动取证。

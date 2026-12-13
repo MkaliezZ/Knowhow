@@ -136,3 +136,7 @@
 第62页要求学生实测植株，并未给出全班结果。书面题标明了模拟记录；课堂留存样株编号、单位及实际读数。第64页的苔藓状况是空气质量线索，污染物浓度用同期监测资料核对。第131页真实的本地调查还须提交日期、地点、方法、原始材料和带有依据的建议。
 
 义教生物学课标第12–13页对应植物类群和分类，第14页列出本地资源调查活动，第15页说明生态系统成分之间的关系。[分类与类群](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/69450681f4040/1766131329_9994_29441.pdf#page=15) · [分类学业要求](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/69450681f4040/1766131329_9994_29441.pdf#page=16) · [调查活动建议](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/69450681f4040/1766131329_9994_29441.pdf#page=17) · [生态系统](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/69450681f4040/1766131329_9994_29441.pdf#page=18)
+
+## 显微图比例换算的博物馆选练
+
+Exploratorium 显微成像站的练习页给出红细胞标尺算例和团藻图的标尺。先求图上长度比，再用该图的标尺换算实际尺寸。 [练习原稿 PDF文件第1页](https://msvenn.weebly.com/uploads/1/1/9/3/11932384/whats_the_size--online_link_wkst.pdf#page=1) · [原课案入口](https://annex.exploratorium.edu/imaging_station/activities/classroom/size/ca_size.html)

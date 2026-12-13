@@ -15607,6 +15607,114 @@
       "unlocks": "english.separate-recognition-and-later-milestones-in-diplomatic-timelines",
       "strength": "helpful",
       "reason": "先按行为类别和发生日期区分首次航行与后来年龄纪录，再从英语外交年表分别定位承认、大使级关系和后续协议，避免把后一事件的日期写成所有关系的起点。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-greet-and-say-goodbye",
+      "unlocks": "english.pep-starting-line-g1-ask-and-tell-a-name",
+      "strength": "helpful",
+      "reason": "先辨认见面问候，在同一轮对话中接着听出对方是否在问名字。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-greet-and-say-goodbye",
+      "unlocks": "english.pep-starting-line-g1-order-story-scenes-by-good-night-and-morning",
+      "strength": "helpful",
+      "reason": "把早晨问候与时间联系起来，进入故事后可用它区分早晨画面和睡前画面。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-match-a-classroom-speaker-to-an-item",
+      "unlocks": "english.pep-starting-line-g1-recognize-school-supply-and-teacher-words",
+      "strength": "helpful",
+      "reason": "先把一句话里的物品与画中同伴配对，再把同样的听音选图方法用于多种文具和课堂人物。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-recognize-school-supply-and-teacher-words",
+      "unlocks": "english.pep-starting-line-g1-follow-classroom-action-and-show-object",
+      "strength": "helpful",
+      "reason": "先听辨文具名，再听课堂动作和点名的物品，按口令举对文具。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-recognize-school-supply-and-teacher-words",
+      "unlocks": "english.pep-starting-line-g1-say-what-i-have-in-a-school-game",
+      "strength": "helpful",
+      "reason": "先确认手中文具的英语名称，在同伴轮流介绍时用 I have 换入这个名称。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-recognize-school-supply-and-teacher-words",
+      "unlocks": "english.pep-starting-line-g1-notice-the-missing-school-item",
+      "strength": "helpful",
+      "reason": "先能把文具的英语名称与观察到的物品对上，再在听到少了什么的提问时比较两次的物品。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-recognize-school-supply-and-teacher-words",
+      "unlocks": "english.pep-starting-line-g1-review-with-school-supply-sticker-choices",
+      "strength": "helpful",
+      "reason": "先能听词找图，再用老师点名的顺序给复习图格找对应贴纸。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-follow-classroom-action-and-show-object",
+      "unlocks": "english.pep-starting-line-g1-hear-open-it-in-a-picture-sequence",
+      "strength": "helpful",
+      "reason": "先听动作词和物品词做指令，遇到下一句省略物品名时可回到上一句确定打开什么。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-hear-open-it-in-a-picture-sequence",
+      "unlocks": "english.pep-starting-line-g1-order-story-scenes-by-good-night-and-morning",
+      "strength": "helpful",
+      "reason": "先按对白的先后找到指向的东西，再把同一组图的开头和结尾按照对白时间排列。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-ask-and-tell-a-name",
+      "unlocks": "english.name-introduction-turn-taking",
+      "strength": "helpful",
+      "reason": "先能辨认名字问句并作答，三年级练习把问名字与轮流自我介绍连成完整对话。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-follow-classroom-action-and-show-object",
+      "unlocks": "english.read-learning-tool-instruction",
+      "strength": "helpful",
+      "reason": "先从英语声音辨认课堂动作和工具，三年级继续从短课堂指令中提取这两个信息。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-say-what-i-have-in-a-school-game",
+      "unlocks": "english.adapt-model-sentence-to-changed-picture",
+      "strength": "helpful",
+      "reason": "在 I have 句型中按所持物品换一个词以后，三年级继续按变更的整张图调整描述句。"
+    },
+    {
+      "prerequisite": "chinese.read-and-follow-a-kept-order-in-a-spoken-task",
+      "unlocks": "english.pep-starting-line-g1-follow-classroom-action-and-show-object",
+      "strength": "helpful",
+      "reason": "语文里先听齐两步再依次做的方法，可用来执行先起立再出示某样英语点名文具的口令。"
+    },
+    {
+      "prerequisite": "chinese.read-a-classroom-task-verb-and-show-it",
+      "unlocks": "english.pep-starting-line-g1-hear-open-it-in-a-picture-sequence",
+      "strength": "helpful",
+      "reason": "先辨认课堂指令里实际要做的动词，再在英语故事的 Open it 中分开判断动作和物品。"
+    },
+    {
+      "prerequisite": "civics.organize-personal-items-by-category-and-label",
+      "unlocks": "english.pep-starting-line-g1-review-with-school-supply-sticker-choices",
+      "strength": "helpful",
+      "reason": "按物品种类和标签查找物品，在英语复习时也能根据图面特征和口头标签补齐图格。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-notice-the-missing-school-item",
+      "unlocks": "science.small-seasonal-leaf-fall-absence",
+      "strength": "helpful",
+      "reason": "先在睁眼游戏里按同一组物品查找有没有少一件，继续比较同一树枝前后时也应固定观察对象。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-review-with-school-supply-sticker-choices",
+      "unlocks": "math.one-symbol-one-count-pictograph",
+      "strength": "helpful",
+      "reason": "逐格检查一张贴纸和一个指定物品对应，之后可把同一种一一对应关系用于类目统计的记号。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g1-order-story-scenes-by-good-night-and-morning",
+      "unlocks": "chinese.connect-several-picture-panels-through-a-shared-detail",
+      "strength": "helpful",
+      "reason": "先用可听的早晚线索排两格，再在语文看图中用共享细节把更多连续图串起来。"
     }
   ],
   "questions": []

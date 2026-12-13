@@ -76,3 +76,7 @@
 | 印刷页 | 知识点 | 练习定位 |
 | --- | --- | --- |
 | [第 94 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/99.jpg) | 读多年萌发记录时区分尚未萌发和已经死亡 | 对同一批种子固定分母，按观察截止日将已萌发、已确认死亡和状态待定分别记录。 |
+
+## 史密森学会的人类化石证据选练
+
+固定页保留美国国立自然历史博物馆关于分支和年代范围变化的原话。练习用题设记录判断哪些化石年代可调整、哪些亲缘解释仍需结构等其他证据。 [原引 PDF文件第3页](https://vhs.valhallaschools.org/ourpages/auto/2015/3/24/51603721/1265_humanity_on_the_record.pdf#page=3) · [博物馆化石入口](https://humanorigins.si.edu/evidence/human-fossils)

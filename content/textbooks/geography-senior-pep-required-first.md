@@ -1,6 +1,6 @@
 # 人教版高中地理必修第一册逐页选练
 
-本册 63 个在库知识点均有同一原页下的基础题和迁移题，可从 52 个印刷页进入。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c&catalogType=tchMaterial&subCatalog=dzjc)
+本册 68 个在库知识点均有同一原页下的基础题和迁移题，可从 57 个印刷页进入。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 49 页的水体更新周期用来比较周转快慢。第 118 页的预警图标注了水位站和查询时间，两张整点快照之间的峰值仍需连续记录。
 
@@ -51,8 +51,13 @@
 | --- | --- | --- |
 | [第 67 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=72) | 用岩性和过程线索区分喀斯特、风沙与海岸地貌 | 第四章 地貌 · 第一节 常见地貌类型 · 用岩性和过程线索区分喀斯特、风沙与海岸地貌 |
 | [第 69 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=74) | 用横剖面和沉积证据辨认河流侵蚀与沉积地貌 | 第四章 地貌 · 第一节 常见地貌类型 · 用横剖面和沉积证据辨认河流侵蚀与沉积地貌 |
+| [第 70 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=75) | 对照仍连通的河曲和被截离的牛轭湖 | 追踪河道连通关系，用至少两期可比影像区分弯道截离与水位变化造成的暂时断开。 |
+| [第 71 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=76) | 按三期岸线读出两个岸段的进退差别 | 先按图例给岸线配日期，再沿固定剖线比较局部进退；出现等长或不等长时段时保留比较分母。 |
+| [第 73 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=78) | 用沙丘缓陡坡判定风向箭头 | 从沙丘链走向得到两个候选箭头，再用新月形沙丘的迎风缓坡与背风陡坡确定顺风去向。 |
+| [第 74 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=79) | 从图件分辨海蚀拱桥的贯通和崖前平台 | 用海蚀穴贯通与海蚀崖后退的可见特征区分两种岩岸地貌，并识别空间对照和时序证据的差别。 |
 | [第 75 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=80) | 从红柳沙包的交替纹层读季节沉积 | 第一节 常见地貌类型 · 从红柳沙包的交替纹层读季节沉积 |
 | [第 76 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=81) | 按从整体到局部的顺序记录地貌剖面 | 第四章 地貌 · 第二节 地貌的观察 · 按从整体到局部的顺序记录地貌剖面 |
+| [第 77 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=82) | 从坡度图式区分全程平均坡度和最陡路段 | 以高差除以水平距离，分别比较多段地貌剖面的局部坡度和全程平均坡度。 |
 | [第 80 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=85) | 用坡度、地下排水和生计资料分析喀斯特山区发展方案 | 第四章 地貌 · 问题研究 如何提升我国西南喀斯特峰丛山地的经济发展水平 · 用坡度、地下排水和生计资料分析喀斯特山区发展方案 |
 
 ## 第五章 植被与土壤

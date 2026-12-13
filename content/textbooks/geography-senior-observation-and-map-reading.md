@@ -2,6 +2,10 @@
 
 在学习页选择地理、高中、高三，按来源、册次和活动名选题。教材页码与 PDF 文件页码分别标出，链接直接打开该图表。
 
+## 降雨与土壤响应的同日对照
+
+用图2的共同日期轴配对逐小时雨量和土壤饱和度，再比较同深度的上、下坡测点。图中保留计算结果的身份，地表位移另查观测。 [USGS 主题页](https://www.usgs.gov/programs/landslide-hazards/science/real-time-monitoring-potential-landslides) · [USGS 论文目录](https://www.usgs.gov/publications/landsliding-partially-saturated-materials) · [2009 年原刊图2，文件第 3 页](https://www.pc-progress.com/Images/Personal/NLu/Publications/NLJ51200901.pdf#page=3)
+
 ## 自然地理图表
 
 四个知识点各有两种读法。可以先用高中教材识别宇宙组成或氮循环，再到补充资料核对密度分母或流域边界。读海滩和湖水时，先看方向、坐标轴与时间，再判断现有观测能支持多大的结论。
