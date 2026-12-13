@@ -17233,6 +17233,114 @@
       "unlocks": "english.pep4-farm-reading-keep-some-when-reporting-how-farms-differ",
       "strength": "helpful",
       "reason": "把实地记录的两家农场当作例子，与关于所有农场的推测区分开。"
+    },
+    {
+      "prerequisite": "english.procedure-sequence-dependencies",
+      "unlocks": "english.digital-pictures-match-visible-control-labels-to-a-specific-action",
+      "strength": "helpful",
+      "reason": "先根据英文操作提示找要做的一步，再用后续页面的信息复核这一步是否完成。"
+    },
+    {
+      "prerequisite": "civics.choose-a-digital-viewing-function-for-a-specific-task",
+      "unlocks": "english.digital-pictures-match-visible-control-labels-to-a-specific-action",
+      "strength": "helpful",
+      "reason": "把按任务选择数字工具功能的方法用于英语界面标签，检查是否有可核对的完成记录。"
+    },
+    {
+      "prerequisite": "english.discourse-signal-contrast",
+      "unlocks": "english.read-an-exaggerated-duration-without-replacing-the-narrators-date",
+      "strength": "helpful",
+      "reason": "用 but 两侧的不同任务帮助识别实际时间和作者用来表达感觉的夸张时长。"
+    },
+    {
+      "prerequisite": "chinese.read-insect-natural-history-for-condition-and-literary-voice",
+      "unlocks": "english.read-an-exaggerated-duration-without-replacing-the-narrators-date",
+      "strength": "helpful",
+      "reason": "沿用分开可核对描述和文学表达的方法，给同一段经历分别标注时长证据与叙述语气。"
+    },
+    {
+      "prerequisite": "english.trace-a-digital-product-complaint-to-a-checkable-next-step",
+      "unlocks": "english.log-a-temporary-digital-service-failure-and-its-specific-workaround",
+      "strength": "helpful",
+      "reason": "把故障的具体时点和涉及设备写清，并把已经完成的人工办法同尚待核对的系统状态分开。"
+    },
+    {
+      "prerequisite": "chinese.check-a-local-message-by-source-date-and-scope",
+      "unlocks": "english.log-a-temporary-digital-service-failure-and-its-specific-workaround",
+      "strength": "helpful",
+      "reason": "用核查消息时间与适用范围的方法，防止将单次服务中断写成长期的规则或全局限制。"
+    },
+    {
+      "prerequisite": "english.gist-evidence-across-sentences",
+      "unlocks": "english.keep-times-and-outcomes-in-the-correct-branch-of-a-digital-experience-map",
+      "strength": "helpful",
+      "reason": "先按经历的主题找相应段落，再把每条数字具体配到分支和字段。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "english.keep-times-and-outcomes-in-the-correct-branch-of-a-digital-experience-map",
+      "strength": "helpful",
+      "reason": "用表格中先找类别再认字段的办法，核对英语思维图里的单位与数据来源。"
+    },
+    {
+      "prerequisite": "english.comparative-survey-report-preserve-group-base",
+      "unlocks": "english.complete-an-instead-of-comparison-with-the-same-task-and-a-specific-benefit",
+      "strength": "helpful",
+      "reason": "继续按同一对象和适用范围陈述比较，将两种数字做法限制在相同任务。"
+    },
+    {
+      "prerequisite": "math.compare-two-functions-at-matching-inputs",
+      "unlocks": "english.complete-an-instead-of-comparison-with-the-same-task-and-a-specific-benefit",
+      "strength": "helpful",
+      "reason": "使用比较同一输入的规则，让两种记录都针对一份20人名单，再读出相应时长差。"
+    },
+    {
+      "prerequisite": "english.different-subject-opinions-preserve-qualification-and-speaker",
+      "unlocks": "english.follow-up-on-an-omitted-category-without-inventing-an-amount",
+      "strength": "helpful",
+      "reason": "继续保留每一轮是谁补充了什么，将已经确认的类别与尚未回答的数字分开。"
+    },
+    {
+      "prerequisite": "civics.sort-premeeting-feedback-by-agenda-and-verify-its-basis",
+      "unlocks": "english.follow-up-on-an-omitted-category-without-inventing-an-amount",
+      "strength": "helpful",
+      "reason": "先按话题整理同一对话中补充的项目，再标记没有依据的时长字段。"
+    },
+    {
+      "prerequisite": "english.keep-an-exact-book-quotation-separate-from-summary-and-opinion",
+      "unlocks": "english.test-a-fictional-characters-inference-against-what-they-actually-saw",
+      "strength": "helpful",
+      "reason": "在能区分人物原话与读者摘要后，标记原话中未获验证的推测，并说明可以如何核对。"
+    },
+    {
+      "prerequisite": "chinese.distinguish-observation-and-conjecture-in-notes",
+      "unlocks": "english.test-a-fictional-characters-inference-against-what-they-actually-saw",
+      "strength": "helpful",
+      "reason": "从角色看到的实物整理可核对的记录，再给关于旧用途的推测另加证据条件。"
+    },
+    {
+      "prerequisite": "english.weigh-a-digital-choice-with-one-benefit-and-one-limit",
+      "unlocks": "english.quote-the-opposing-claim-fairly-and-answer-it-with-matching-evidence",
+      "strength": "helpful",
+      "reason": "在能复述双方实际观点的基础上，进一步让不同意见针对原来的理由而不是改写后的立场。"
+    },
+    {
+      "prerequisite": "civics.answer-the-reason-in-a-public-issue-debate",
+      "unlocks": "english.quote-the-opposing-claim-fairly-and-answer-it-with-matching-evidence",
+      "strength": "helpful",
+      "reason": "把公共议题辩论中核对对方理由与事实来源的办法用于同一个英语回应回合。"
+    },
+    {
+      "prerequisite": "english.notice-and-repair-your-own-english-meaning-error",
+      "unlocks": "english.score-one-debate-behaviour-from-an-observable-turn-rather-than-side-preference",
+      "strength": "helpful",
+      "reason": "将根据具体反馈修改表达的习惯用于英语辩论评议，只给听众实际观察到的指标下结论。"
+    },
+    {
+      "prerequisite": "chinese.assess-a-live-speech-with-separate-criteria-and-observations",
+      "unlocks": "english.score-one-debate-behaviour-from-an-observable-turn-rather-than-side-preference",
+      "strength": "helpful",
+      "reason": "直接迁移现场发言的分项评议方法，用同一回合的可见行为核对对应指标。"
     }
   ],
   "questions": []

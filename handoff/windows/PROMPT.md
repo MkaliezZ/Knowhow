@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,248 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 109 个缺口。其余八门普通学科有 849 个在库点待配，其中艺术有 290 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,262 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 849 个在库点待配，其中艺术有 290 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、生物、地理增加 16 个选练入口。八上英语从数字生活单元原页读取调查和表达证据。生物配套读本补入按时段分母和分组百分比判断的原页练习。高三地理从河流调查原页核对连续监测、观测深度和表格参照线。新增 14 个知识点、32 道诊断题和 29 条图谱关系，其中 14 条跨学科。补齐已登记的 2 处册次题组缺口。 [外研八上英语数字生活](../../content/textbooks/english-junior-fltrp-grade8-upper.md) · [高中及初中生物统计原页](../../content/textbooks/biology-cdc-population-statistics.md) · [高三地理河流水质调查](../../content/textbooks/geography-senior-observation-and-map-reading.md)
 
 物理、化学、科学、艺术增加 38 个选练入口。八上物理从原页练反射、平面镜、折射和色散的图示证据。高中化学从平衡原页核对浓度记录、图表曲线和条件变化。小学科学对照旧版同册原页，练养护记录、水和空气观察及小船复测。高中艺术从粤教版原页核对声音、动作、材料、表演和展陈证据。新增 19 个知识点、76 道诊断题和 39 条图谱关系，其中 17 条跨学科。补齐已登记的 19 处册次题组缺口。 [八上物理光现象](../../content/textbooks/physics-junior-pep-eight-upper.md) · [高中化学平衡](../../content/textbooks/chemistry-senior-pep-reaction-principles.md) · [人教鄂教旧版二上科学](../../content/textbooks/science-pep-hubei-grade2-upper-legacy.md) · [粤教高中艺术与生活](../../content/textbooks/arts-senior-guangdong.md)
 

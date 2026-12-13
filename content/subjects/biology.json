@@ -7304,6 +7304,21 @@
             "biology.public-health-counts-denominator.q1",
             "biology.public-health-counts-denominator.q3"
           ]
+        },
+        {
+          "name": "美国CDC公共卫生原理读本",
+          "volume": "公开配套资料（课堂应用）",
+          "band": "初中",
+          "grade": 8,
+          "unit": "机构配套案例",
+          "chapter": "第3课第2节 · 原书页标 3-11 · 时段新增人数与期初分母",
+          "location": "原书页脚 Page 3-11（PDF文件第 190 页）。原页用指定观察时段内新发生的人数和期初对应人群计算比例，分别列明分子、分母。练习使用虚构的校内汇总。",
+          "reference": "https://stacks.cdc.gov/view/cdc/13178/cdc_13178_DS1.pdf#page=190",
+          "reader": "https://stacks.cdc.gov/view/cdc/13178",
+          "diagnostic_questions": [
+            "biology.public-health-counts-denominator.cdc-ss1978-3-11-basic",
+            "biology.public-health-counts-denominator.cdc-ss1978-3-11-transfer"
+          ]
         }
       ]
     },
@@ -19881,6 +19896,21 @@
           "diagnostic_questions": [
             "biology.regulation-immunization-endpoint-and-group-denominators.q1",
             "biology.regulation-immunization-endpoint-and-group-denominators.q3"
+          ]
+        },
+        {
+          "name": "美国CDC流行病学原理教学读本",
+          "volume": "公开配套资料（课堂应用）",
+          "band": "高中",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "第3课第5节 · 原书页标 3-42 · 组内比例、百分点差与相对比",
+          "location": "原书页脚 Page 3-42（PDF文件第 221 页）。表3.13按同一个结局分别列出两组人数，用各组总人数求组内比例，再求两比例之比。练习以虚构的观察表计算并检查结局是否可比。",
+          "reference": "https://stacks.cdc.gov/view/cdc/13178/cdc_13178_DS1.pdf#page=221",
+          "reader": "https://stacks.cdc.gov/view/cdc/13178",
+          "diagnostic_questions": [
+            "biology.regulation-immunization-endpoint-and-group-denominators.cdc-ss1978-3-42-basic",
+            "biology.regulation-immunization-endpoint-and-group-denominators.cdc-ss1978-3-42-transfer"
           ]
         }
       ]
@@ -41946,6 +41976,12 @@
       "unlocks": "biology.biotech-assisted-reproduction-ethics-consent-and-welfare",
       "strength": "helpful",
       "reason": "用参与机会和程序来检查一项共同决定，可以迁移到调查中自愿选择和获得公开成果的机会。"
+    },
+    {
+      "prerequisite": "biology.public-health-counts-denominator",
+      "unlocks": "biology.regulation-immunization-endpoint-and-group-denominators",
+      "strength": "helpful",
+      "reason": "从核对有限时段的新发生人数和分母，过渡到把同一结局在两组各自分母内先算成比例，再解释百分点差和风险比。"
     }
   ],
   "questions": [
@@ -88517,6 +88553,74 @@
         "取消摘要公开，保留以问卷换通行。"
       ],
       "correct": 0,
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.public-health-counts-denominator.cdc-ss1978-3-11-basic",
+      "topic": "biology.public-health-counts-denominator",
+      "type": "choice",
+      "prompt": "一份模拟校内记录的口径是只数本周首次出现标记事件的学生。周一开始时符合纳入条件且尚未出现该事件的有180人，随后7天新增9人。哪项是本周新发生比例？",
+      "options": [
+        "180÷9＝20%",
+        "9÷（180−9）≈5.3%",
+        "用周末到校总人数代替180",
+        "9÷180＝5%"
+      ],
+      "correct": 3,
+      "hint": "明确谁在期初进入统计，以及哪几人是本周新发生。",
+      "feedback": "将本周新增9人除以期初180人，得到5%。分母包含本周后来出现事件的这9人。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.public-health-counts-denominator.cdc-ss1978-3-11-transfer",
+      "topic": "biology.public-health-counts-denominator",
+      "type": "choice",
+      "prompt": "模拟记录甲在7天内新发生8人，期初合格160人；记录乙在28天内新发生12人，期初合格240人。两张表都得到5%。哪句比较合适？",
+      "options": [
+        "乙的时期较长，所以每周新发生比例一定是甲的4倍",
+        "甲的新增人数少，所以相同时间内的比例一定更低",
+        "两个各自时段的比例相等。按相同时间范围整理后才能比较",
+        "两个记录的每周新发生比例相等"
+      ],
+      "correct": 2,
+      "hint": "看看两个分子分别覆盖多少天。",
+      "feedback": "8÷160和12÷240同为5%，但覆盖期不同。目前只知道两段各自的累计比例相等。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.regulation-immunization-endpoint-and-group-denominators.cdc-ss1978-3-42-basic",
+      "topic": "biology.regulation-immunization-endpoint-and-group-denominators",
+      "type": "choice",
+      "prompt": "模拟课堂表按同一结局观察同样长时间。甲组240人中18人出现该结局，乙组80人中12人出现。用乙组作比较组。下列哪项同时说对了百分点差和甲乙风险比？",
+      "options": [
+        "甲比乙高7.5个百分点，甲乙风险比为1.5",
+        "甲比乙低7.5个百分点，甲乙风险比为0.5",
+        "甲比乙低7.5个百分点，甲乙风险比为1.5",
+        "甲比乙低50个百分点，甲乙风险比为0.5"
+      ],
+      "correct": 1,
+      "hint": "先分别以两组各自总人数为分母，再分别做减法和除法。",
+      "feedback": "甲为18÷240＝7.5%，乙为12÷80＝15%。两比例相差7.5个百分点，甲的比例是乙的0.5倍。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.regulation-immunization-endpoint-and-group-denominators.cdc-ss1978-3-42-transfer",
+      "topic": "biology.regulation-immunization-endpoint-and-group-denominators",
+      "type": "choice",
+      "prompt": "一份模拟群体表中，甲组记录14天内首次出现结局A的人数，乙组记录14天内首次出现结局B的人数。各组人数已给出。要判断同一结局的组间比例差，还需要什么？",
+      "options": [
+        "用同一个结局定义重新列两组发生人数和组内分母",
+        "把两组现有两列相除就可以",
+        "求两组人数的平均数作共同分母",
+        "用未发生比例较大的组来代表两组"
+      ],
+      "correct": 0,
+      "hint": "观察时间相同以后，再比对两个分子所代表的事件。",
+      "feedback": "目前同样长的窗口记录的是不同事件。用一致的结局及分母重列后，差值或比例之比才对应同类结局。",
       "transfer": true,
       "textbook_only": true
     }

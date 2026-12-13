@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_optics_equilibrium_and_pair_science_and_guangdong_arts",
+  "latest_verified_batch": "extend_digital_english_and_geography_and_pair_biology_statistics",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -97911,8 +97911,302 @@
       }
     }
   },
+  "extend_digital_english_and_geography_and_pair_biology_statistics": {
+    "baseline_commit": "71c285059bc13133acd128917aa6cbccf1c06da4",
+    "previous": {
+      "topics": 25294,
+      "diagnostic_questions": 135654,
+      "links": 37373,
+      "cross_subject_links": 6431
+    },
+    "current": {
+      "topics": 25308,
+      "diagnostic_questions": 135686,
+      "links": 37402,
+      "cross_subject_links": 6445
+    },
+    "activities": 16,
+    "scope": "外研八上英语数字生活、高中及初中生物统计原页、高三地理河流水质调查。",
+    "priority_nine": {
+      "topics": 9262,
+      "paired": 9262,
+      "diagnostic_questions": 100957
+    },
+    "other_eight": {
+      "topics": 2478,
+      "paired": 1629,
+      "diagnostic_questions": 7661
+    },
+    "strict_book_gaps_closed": 2,
+    "strict_book_gaps_before": 1321,
+    "strict_book_gaps_after": 1319,
+    "closures_by_subject": {
+      "生物": 2
+    },
+    "volume_coverage": {
+      "priority_nine": 107,
+      "other_eight": 1212
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "1382ce863c2257924850b8f0030596818b81ad19562968bf610b49df8e57d32a",
+          "append": "f75aff3655a06e84c5a5c526ebe296934181d7ba1fc6c4dbf20f032e28357a72",
+          "verified": "28ddd67364958ca81aa2868110c9048b5e4837ee1be1cbd9fa898cdc66db1e79",
+          "activities": 9,
+          "new_questions": 18,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/56.jpg",
+            "printed_page": 51,
+            "file_page": 56,
+            "sha256": "45ca11ee147c59b23b3ca1a4f5df8fa887e56b9ce2e30cf359aea40c36127a2d"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/57.jpg",
+            "printed_page": 52,
+            "file_page": 57,
+            "sha256": "6665dcef738670e774328a56f3efd1492e660064ca6a3ef39141fa726fd89f22"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/58.jpg",
+            "printed_page": 53,
+            "file_page": 58,
+            "sha256": "e08fff4534b75736758105c1e0e7ae6a146c3883ddaec14c63c1ef35cd3cf18a"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/59.jpg",
+            "printed_page": 54,
+            "file_page": 59,
+            "sha256": "276154e625f7674b4ab324fdd255d9094f20256baa8372787ac9b32a912352e5"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/61.jpg",
+            "printed_page": 56,
+            "file_page": 61,
+            "sha256": "cd6fef19cff71659f05170d921fa6195fa89f73c90672413ce44fa2f7ea9199c"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/63.jpg",
+            "printed_page": 58,
+            "file_page": 63,
+            "sha256": "1ef8263b025def1415f8b18f0989a3176c55117a9d2dfd78d5319d30783bcaa9"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/65.jpg",
+            "printed_page": 60,
+            "file_page": 65,
+            "sha256": "d3d01585b5ae55247000e4f2252a9851feb401befeb745007767f5eb1a0448b6"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/69.jpg",
+            "printed_page": 64,
+            "file_page": 69,
+            "sha256": "fd587364cb2c7792cf2113c16af10fa9f9733c0d9b3a8a67e9198af505b88d56"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/70.jpg",
+            "printed_page": 65,
+            "file_page": 70,
+            "sha256": "6d4304842dac62b29f8dee95fce15a91381575dad129ef521dac3b39649101c4"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "外研版初中英语（新教材）",
+            "volume": "八年级上册",
+            "registered_topics": 110,
+            "observation_only": 0,
+            "with_page_reference": 110,
+            "with_page_anchored_practice": 110,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 18,
+        "cross_subject_links": 9
+      },
+      "biology": {
+        "proof": {
+          "freeze": "f857377ebf4bbc0d12a75220ecbefd177f2ca7382095cf4682132c5ee23aaf68",
+          "append": "f08361ecdceda8607c218155627f0d00d9014b9d896fd3ec3a0368f6e2ec00cc",
+          "verified": "605fe855a716dc6ce21255f8d7d441b0bc3a651068f46c8197b6760165399f52",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [
+          {
+            "url": "https://stacks.cdc.gov/view/cdc/13178/cdc_13178_DS1.pdf#page=221",
+            "folio": "Page 3-42",
+            "file_page": 221,
+            "sha256": "30256d4fa0d56481e6b55ae91eb2b45452ccca0c035ebdecc6ede3b7c7d8ee8b"
+          },
+          {
+            "url": "https://stacks.cdc.gov/view/cdc/13178/cdc_13178_DS1.pdf#page=190",
+            "folio": "Page 3-11",
+            "file_page": 190,
+            "sha256": "30256d4fa0d56481e6b55ae91eb2b45452ccca0c035ebdecc6ede3b7c7d8ee8b"
+          }
+        ],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "美国CDC公共卫生原理读本",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "美国CDC流行病学原理教学读本",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 0
+      },
+      "geography": {
+        "proof": {
+          "freeze": "5d15f9edfff466f1188fa9d90a3d384dfb837a16f25609b0f9c3cda982bd406d",
+          "append": "834534ea36604ae8d76ef9aeaffc55dcf2d177bfc362d1e18243c99507b9cd3e",
+          "verified": "3bab704116fe5500908d970c3b32daec72b37a97ae57ba4d674c92dff241f936",
+          "activities": 5,
+          "new_questions": 10,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=19",
+            "printed_page": 7,
+            "file_page": 19,
+            "sha256": "7bc45cad7f8d5f5b70449db8450129a09fd9beb3ca72f539be496e601770ea0f"
+          },
+          {
+            "url": "https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=20",
+            "printed_page": 8,
+            "file_page": 20,
+            "sha256": "7bc45cad7f8d5f5b70449db8450129a09fd9beb3ca72f539be496e601770ea0f"
+          },
+          {
+            "url": "https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=24",
+            "printed_page": 12,
+            "file_page": 24,
+            "sha256": "7bc45cad7f8d5f5b70449db8450129a09fd9beb3ca72f539be496e601770ea0f"
+          },
+          {
+            "url": "https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=25",
+            "printed_page": 13,
+            "file_page": 25,
+            "sha256": "7bc45cad7f8d5f5b70449db8450129a09fd9beb3ca72f539be496e601770ea0f"
+          },
+          {
+            "url": "https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=68",
+            "printed_page": 56,
+            "file_page": 68,
+            "sha256": "7bc45cad7f8d5f5b70449db8450129a09fd9beb3ca72f539be496e601770ea0f"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "美国地质调查局（科学调查报告）",
+            "volume": "Simulation of Flow and Eutrophication in the Central Salem River, New Jersey",
+            "registered_topics": 6,
+            "observation_only": 0,
+            "with_page_reference": 6,
+            "with_page_anchored_practice": 6,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 10,
+        "cross_subject_links": 5
+      }
+    },
+    "new_topics": 14,
+    "new_questions": 32,
+    "new_links": 29,
+    "cross_subject_links": 14,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 31,
+      "text": 1
+    },
+    "retained_source_scope": "按同版教材、配套读本和出版报告印刷页验收。",
+    "verification": {
+      "release_sha256": "240e9ad0f689dad00ae049d95b58bf472f6b41aa833e4dc49fc585bfd123f9aa",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 311,
+        "interrupted": 16,
+        "edges": 29,
+        "activities": 16,
+        "correct_grades": 64,
+        "incorrect_grades_with_feedback": 32,
+        "completed_corrected_retries": 16,
+        "resumed_after_restart": 16,
+        "browser_graded": 32,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 16,
+        "browser_history_resumed": 16,
+        "separate_platform_and_direct_url": 16,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 19,
+        "grades": 38,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "044a2cd9fcfebd109f7c8bd40df25497b73627db8ab07580d3f26f0c813eb711"
+      },
+      "sqlite_completed": 76,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r198-qa-run-20261213-071602-667230\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 29,
+      "cross_subject_browser_checks": 14,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 15,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 9,248 个知识点，9,248 个已有同页基础和迁移题。按版本和册次计，九科仍有 109 处待配，其余八科另有 849 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 9,262 个知识点，9,262 个已有同页基础和迁移题。按版本和册次计，九科仍有 107 处待配，其余八科另有 849 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

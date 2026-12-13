@@ -205,3 +205,15 @@
 | Geography Fieldwork 14–16：Central Business District | 合读同一街段记录与访谈 | [PDF 文件第 6 页](https://cdn.field-studies-council.org/Education/14-16%20Geography%20-%20Central%20Business%20District.pdf#page=6) |
 | Hubble vs. Webb | 用原图核对望远镜波段重叠 | [PDF 文件第 55 页](https://ntrs.nasa.gov/api/citations/20250004992/downloads/NASA%20Glenn%20Contributions%20to%20HST%202025%20Final.pdf#page=55) |
 | Ground-level Ozone Basics | 区分光化学形成与下风输送 | [PDF 文件第 4 页](https://www.epa.gov/system/files/documents/2023-11/0820am_hameed.pdf#page=4) |
+
+## 从水质报告核对站点、深度和时间
+
+高三选练取美国地质调查局《塞勒姆河中段水流与富营养化模拟》印刷原页。五组题分别核查流量缺测、站点观测方式、连续记录空档、深度配对及三个不同统计量的参照条件。迁移题用课堂模拟资料。
+
+| 原页 | 选练 |
+| --- | --- |
+| [第 7 页](https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=19) | 在水质记录旁保留未取得的流量观测 |
+| [第 8 页](https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=20) | 按栏核对采样站的连续观测覆盖 |
+| [第 12 页](https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=24) | 分开连续曲线缺口与离散点测 |
+| [第 13 页](https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=25) | 对齐站点、日期和深度比较两项剖面 |
+| [第 56 页](https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=68) | 给日均、最低及日变化量分别套用参照线 |

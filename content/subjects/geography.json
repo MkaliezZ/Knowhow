@@ -40674,6 +40674,151 @@
           ]
         }
       ]
+    },
+    {
+      "id": "geography.flag-a-flow-observation-that-the-survey-could-not-take",
+      "title": "在水质记录旁保留未取得的流量观测",
+      "subject": "地理",
+      "grade": 12,
+      "band": "高中",
+      "unit": "选修4 环境保护",
+      "section": "4.1 碳、氮、氧循环",
+      "goal": "把缺测写入本站和时段的观测记录，判断现有水质浓度与流量记录各能支持什么结论。",
+      "explanation": "水质样本和流量测量属于不同记录。此处未取得流量值时，仍可描述同期浓度，但缺少由浓度推断同期物质通量所需的流量证据。",
+      "source": "moe-senior-geography-2025",
+      "editions": [
+        {
+          "name": "美国地质调查局（科学调查报告）",
+          "volume": "Simulation of Flow and Eutrophication in the Central Salem River, New Jersey",
+          "unit": "环境保护专题资料",
+          "chapter": "资料收集 · 第7页 · 在水质记录旁保留未取得的流量观测",
+          "grade": 12,
+          "band": "高中",
+          "reader": "https://pubs.usgs.gov/publication/sir20225047",
+          "reference": "https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=19",
+          "location": "印刷第 7 页（PDF文件第 19 页）。资料收集段区分水质样本与流量实测，并注明部分低流速地点未能完成流量测量。",
+          "diagnostic_questions": [
+            "geography.flag-a-flow-observation-that-the-survey-could-not-take.r198-salem-report-basic",
+            "geography.flag-a-flow-observation-that-the-survey-could-not-take.r198-salem-report-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography.compare-station-data-by-observation-mode-in-the-survey-matrix",
+      "title": "按栏核对采样站的连续观测覆盖",
+      "subject": "地理",
+      "grade": 12,
+      "band": "高中",
+      "unit": "选修4 环境保护",
+      "section": "4.1 碳、氮、氧循环",
+      "goal": "核对站点和采样方式，确定哪些地点够格参加依赖连续记录的比较。",
+      "explanation": "同一站点的现场或实验室样本与连续监测栏提供不同证据。分析经历变化的时序时应先以连续记录栏筛选，再核对参与站点所覆盖的时间。",
+      "source": "moe-senior-geography-2025",
+      "editions": [
+        {
+          "name": "美国地质调查局（科学调查报告）",
+          "volume": "Simulation of Flow and Eutrophication in the Central Salem River, New Jersey",
+          "unit": "环境保护专题资料",
+          "chapter": "表1 采样站和资料类别 · 第8页 · 按栏核对采样站的连续观测覆盖",
+          "grade": 12,
+          "band": "高中",
+          "reader": "https://pubs.usgs.gov/publication/sir20225047",
+          "reference": "https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=20",
+          "location": "印刷第 8 页（PDF文件第 20 页）。表1把站点逐行列出，并把初次采样、补充采样及连续监测分成不同栏。X表示取得该类记录，短线指明不适用。",
+          "diagnostic_questions": [
+            "geography.compare-station-data-by-observation-mode-in-the-survey-matrix.r198-salem-report-basic",
+            "geography.compare-station-data-by-observation-mode-in-the-survey-matrix.r198-salem-report-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography.preserve-continuous-series-breaks-when-comparing-with-spot-readings",
+      "title": "分开连续曲线缺口与离散点测",
+      "subject": "地理",
+      "grade": 12,
+      "band": "高中",
+      "unit": "选修4 环境保护",
+      "section": "4.1 碳、氮、氧循环",
+      "goal": "在同页区分两类观测的分辨率，保留空档并限制低值、峰值和持续时长的推断。",
+      "explanation": "连续曲线的断开表示没有该段的观测，离散点只说明各采样时刻的读数。报告某水平持续多久，需要覆盖该区间的有效时序。",
+      "source": "moe-senior-geography-2025",
+      "editions": [
+        {
+          "name": "美国地质调查局（科学调查报告）",
+          "volume": "Simulation of Flow and Eutrophication in the Central Salem River, New Jersey",
+          "unit": "环境保护专题资料",
+          "chapter": "图5 溶解氧时序 · 第12页 · 分开连续曲线缺口与离散点测",
+          "grade": 12,
+          "band": "高中",
+          "reader": "https://pubs.usgs.gov/publication/sir20225047",
+          "reference": "https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=24",
+          "location": "印刷第 12 页（PDF文件第 24 页）。图5用线表示连续测量、方形点表示离散测量，曲线中的空档原图标为 No data。",
+          "diagnostic_questions": [
+            "geography.preserve-continuous-series-breaks-when-comparing-with-spot-readings.r198-salem-report-basic",
+            "geography.preserve-continuous-series-breaks-when-comparing-with-spot-readings.r198-salem-report-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles",
+      "title": "对齐站点、日期和深度比较两项剖面",
+      "subject": "地理",
+      "grade": 12,
+      "band": "高中",
+      "unit": "选修4 环境保护",
+      "section": "4.1 碳、氮、氧循环",
+      "goal": "寻找同一站点、同一日和同一层的对应点，读出温度与氧读数并写清还需哪类证据。",
+      "explanation": "对应点需要站点、采样日和深度一致。图中两个变量的共同变化可以给出分层线索；单张剖面还不足以识别造成差异的过程。",
+      "source": "moe-senior-geography-2025",
+      "editions": [
+        {
+          "name": "美国地质调查局（科学调查报告）",
+          "volume": "Simulation of Flow and Eutrophication in the Central Salem River, New Jersey",
+          "unit": "环境保护专题资料",
+          "chapter": "图6 温度和溶解氧剖面 · 第13页 · 对齐站点、日期和深度比较两项剖面",
+          "grade": 12,
+          "band": "高中",
+          "reader": "https://pubs.usgs.gov/publication/sir20225047",
+          "reference": "https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=25",
+          "location": "印刷第 13 页（PDF文件第 25 页）。图6用相同的水面以下深度轴并列显示水温和溶解氧，两处站点分列，各曲线按采样日期区分。",
+          "diagnostic_questions": [
+            "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles.r198-salem-report-basic",
+            "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles.r198-salem-report-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography.judge-average-minimum-and-variation-by-their-own-reference-lines",
+      "title": "给日均、最低及日变化量分别套用参照线",
+      "subject": "地理",
+      "grade": 12,
+      "band": "高中",
+      "unit": "选修4 环境保护",
+      "section": "4.1 碳、氮、氧循环",
+      "goal": "核对统计量、时间窗口和情景列，并用各自的参照线逐项判定。",
+      "explanation": "均值、最低和同日变化幅度分别回答不同问题。即使单位一致，阈值和方向也可能不同，还需固定情景及统计时段才能比较。",
+      "source": "moe-senior-geography-2025",
+      "editions": [
+        {
+          "name": "美国地质调查局（科学调查报告）",
+          "volume": "Simulation of Flow and Eutrophication in the Central Salem River, New Jersey",
+          "unit": "环境保护专题资料",
+          "chapter": "表12 三项参照条件 · 第56页 · 给日均、最低及日变化量分别套用参照线",
+          "grade": 12,
+          "band": "高中",
+          "reader": "https://pubs.usgs.gov/publication/sir20225047",
+          "reference": "https://pubs.usgs.gov/sir/2022/5047/sir20225047.pdf#page=68",
+          "location": "印刷第 56 页（PDF文件第 68 页）。表12在溶解氧项下分别列最低值、日平均和最大日变化的判读条件，各情景又分全期与生长季。",
+          "diagnostic_questions": [
+            "geography.judge-average-minimum-and-variation-by-their-own-reference-lines.r198-salem-report-basic",
+            "geography.judge-average-minimum-and-variation-by-their-own-reference-lines.r198-salem-report-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -50624,6 +50769,66 @@
       "unlocks": "geography.read-red-sea-opening-arrows-and-state-projection-conditions",
       "strength": "helpful",
       "reason": "先辨认相对运动和地形证据，再区分海盆扩展的已有记录和需附条件的长期推演。"
+    },
+    {
+      "prerequisite": "geography.separate-monitoring-status-from-a-measured-environmental-value",
+      "unlocks": "geography.flag-a-flow-observation-that-the-survey-could-not-take",
+      "strength": "helpful",
+      "reason": "先分清监测状态与实测值，再判断站点中哪些指标因缺测而不可计算。"
+    },
+    {
+      "prerequisite": "math.stat-select-a-data-source-by-matching-its-unit-scope-and-observation-window",
+      "unlocks": "geography.flag-a-flow-observation-that-the-survey-could-not-take",
+      "strength": "helpful",
+      "reason": "按观测单位和时段选择数据源，为判断浓度和流量能否共同支持通量估计提供依据。"
+    },
+    {
+      "prerequisite": "geography.china-restoration-monitoring-land-use-and-water-quality",
+      "unlocks": "geography.compare-station-data-by-observation-mode-in-the-survey-matrix",
+      "strength": "helpful",
+      "reason": "前后对照训练先确定参与站点；矩阵中还要核对每站是否有同类、可比时段的观测。"
+    },
+    {
+      "prerequisite": "math.group-location-observations-only-with-a-comparable-time-window",
+      "unlocks": "geography.compare-station-data-by-observation-mode-in-the-survey-matrix",
+      "strength": "helpful",
+      "reason": "比较地点前统一观测时间窗和指标，再用原表的连续监测栏完成站点资格筛选。"
+    },
+    {
+      "prerequisite": "geography.precipitation-total-seasonal-concentration-and-missing-months",
+      "unlocks": "geography.preserve-continuous-series-breaks-when-comparing-with-spot-readings",
+      "strength": "helpful",
+      "reason": "由缺测月份限制年度累计的读法，可迁移到时间曲线断点旁，避免把未知区间当成已有观测。"
+    },
+    {
+      "prerequisite": "math.read-threshold-crossings-and-total-time-above-level",
+      "unlocks": "geography.preserve-continuous-series-breaks-when-comparing-with-spot-readings",
+      "strength": "helpful",
+      "reason": "先会从阈值交点算累计时长；遇到断点时将这个算法限制在观测覆盖完整的区间。"
+    },
+    {
+      "prerequisite": "geography.compare-ocean-temperature-depth-gradients-over-unequal-intervals",
+      "unlocks": "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles",
+      "strength": "helpful",
+      "reason": "先会从水温曲线找指定深度，再把同一深度、日期和站点作为另一指标的配对键。"
+    },
+    {
+      "prerequisite": "biology.separate-overlap-in-water-depth-from-overlap-in-fish-diet",
+      "unlocks": "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles",
+      "strength": "helpful",
+      "reason": "同水层对应让两个观测可以并读，并不把不同取样属性混为一项解释，呼应生态位图证的边界。"
+    },
+    {
+      "prerequisite": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "unlocks": "geography.judge-average-minimum-and-variation-by-their-own-reference-lines",
+      "strength": "helpful",
+      "reason": "理解瞬时低值和日内变化对平均值的限制后，分栏读取原报告的三个统计指标。"
+    },
+    {
+      "prerequisite": "math.check-necessity-by-seeking-a-required-condition-with-a-failed-goal",
+      "unlocks": "geography.judge-average-minimum-and-variation-by-their-own-reference-lines",
+      "strength": "helpful",
+      "reason": "用一个条件成立、另一条件失败的反例检验“同时达到两项”的错误推断。"
     }
   ],
   "questions": [
@@ -120272,6 +120477,166 @@
       "correct": 2,
       "hint": "现有轮廓和长期演变假设需要分别检验。",
       "feedback": "海岸形状相似只能提供外观参照。今天的相对运动方向是比较过程的较直接证据，长期预测仍依赖运动趋势是否延续。"
+    },
+    {
+      "id": "geography.flag-a-flow-observation-that-the-survey-could-not-take.r198-salem-report-basic",
+      "topic": "geography.flag-a-flow-observation-that-the-survey-could-not-take",
+      "type": "choice",
+      "prompt": "USGS 印刷第7页记载，一些低流速地点没有完成流量测量。抄录此页观测条件时，哪条记录有直接证据？",
+      "options": [
+        "这些站点都有同一时刻的流量值",
+        "相关站点流量为 0",
+        "有些站点的实测流量缺项",
+        "所有站点的水质样本也都缺项"
+      ],
+      "correct": 2,
+      "hint": "找到低流速地点的流量采样说明，分别检查水质和流量两列。",
+      "feedback": "原页报告部分地点未取得流量值。缺测属于记录状态，不能据此填写一个读数。",
+      "transfer": false
+    },
+    {
+      "id": "geography.flag-a-flow-observation-that-the-survey-could-not-take.r198-salem-report-transfer",
+      "topic": "geography.flag-a-flow-observation-that-the-survey-could-not-take",
+      "type": "choice",
+      "prompt": "课堂模拟：甲站 14 时记录某物质浓度 5 毫克/升，本站流量栏缺测。乙站 14 时有流量记录。要估算甲站 14 时的物质通量，优先补哪项证据？",
+      "options": [
+        "同一站点、同一时段可核对的流量",
+        "乙站同一时段的流量",
+        "甲站当天的天气图",
+        "把甲站的流量栏统一记作零"
+      ],
+      "correct": 0,
+      "hint": "逐项对齐站点和时段，寻找同时估计甲站通量的输入。",
+      "feedback": "甲站的浓度应与甲站同一时段的流量对应。乙站虽同一时刻，观测地点已经改变。",
+      "transfer": true
+    },
+    {
+      "id": "geography.compare-station-data-by-observation-mode-in-the-survey-matrix.r198-salem-report-basic",
+      "topic": "geography.compare-station-data-by-observation-mode-in-the-survey-matrix",
+      "type": "choice",
+      "prompt": "USGS 表1把初次采样、补充采样和连续监测分栏。如果要查某站是否取得了连续记录，该怎样读表？",
+      "options": [
+        "数该站整行的 X，越多越连续",
+        "先定位站点行，再看所需指标位于连续监测栏还是其他栏",
+        "只在实验室指标栏找任何一个 X",
+        "看到任意栏有短线，就把该站所有指标标为零"
+      ],
+      "correct": 1,
+      "hint": "每个 X 的含义取决于列标题和它所在的站点行。",
+      "feedback": "先对齐站点与观测方式。其他分栏的 X 只能说明取得了各自分栏对应的记录。",
+      "transfer": false
+    },
+    {
+      "id": "geography.compare-station-data-by-observation-mode-in-the-survey-matrix.r198-salem-report-transfer",
+      "topic": "geography.compare-station-data-by-observation-mode-in-the-survey-matrix",
+      "type": "choice",
+      "prompt": "模拟监测矩阵：甲站第1–7天每小时有温度；乙站第3–7天每小时有温度；丙站第1–7天每天午间有一次温度。要比较两站的逐小时变化，选择哪个分析窗口？",
+      "options": [
+        "甲与丙第1–7天，统一当作逐小时记录",
+        "乙与丙第3–7天，直接补出逐小时记录",
+        "甲与乙第1–7天，把乙站前两天记作低温",
+        "甲与乙第3–7天，核对小时标签后比较"
+      ],
+      "correct": 3,
+      "hint": "比较要求两地点具有相同采样方式，并取真实覆盖时段的交集。",
+      "feedback": "甲与乙同时具有第3–7天的小时记录。丙是每日定时点测，能用于午间比较等不同问题。",
+      "transfer": true
+    },
+    {
+      "id": "geography.preserve-continuous-series-breaks-when-comparing-with-spot-readings.r198-salem-report-basic",
+      "topic": "geography.preserve-continuous-series-breaks-when-comparing-with-spot-readings",
+      "type": "choice",
+      "prompt": "USGS 图5中，连续曲线空档旁标有 No data，另一图框用方形点表示离散测量。两类符号应怎样读？",
+      "options": [
+        "方形点之间必然保持上次读数",
+        "断开处原始读数一定为零",
+        "每个方形点代表整天的均值",
+        "空档缺连续记录，方形点仅对应各自采样时刻"
+      ],
+      "correct": 3,
+      "hint": "在图例中分别找 Continuous measurement 和 Discrete measurement。",
+      "feedback": "断线是缺数据提示。方形点标出某一时刻取得的读数，不能代替相邻时段的连续序列。",
+      "transfer": false
+    },
+    {
+      "id": "geography.preserve-continuous-series-breaks-when-comparing-with-spot-readings.r198-salem-report-transfer",
+      "topic": "geography.preserve-continuous-series-breaks-when-comparing-with-spot-readings",
+      "type": "choice",
+      "prompt": "模拟连续监测：08:00–10:00 的有效记录持续低于参照线，10:00–12:00 空档。11:00 另一项离散抽查恰好也低于线。应怎样报告08:00–12:00的低值时长？",
+      "options": [
+        "记录完整的前2小时持续低于线；后2小时只有11:00单点可核",
+        "累计4小时均有连续低值证据",
+        "将抽查当成半小时，累计2.5小时",
+        "连续序列后来缺段，因此前2小时也无法确认"
+      ],
+      "correct": 0,
+      "hint": "时长来自连续被覆盖的区间。另记空档中的单点证据。",
+      "feedback": "已观测区间支持2小时的结论。空档中的一个抽查点仍无法补足其所在区间的持续时间。",
+      "transfer": true
+    },
+    {
+      "id": "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles.r198-salem-report-basic",
+      "topic": "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles",
+      "type": "choice",
+      "prompt": "USGS 图6左右并列水温和溶解氧剖面，上下列两处站点。核对 Courses Landing 某一天水面下 1 米的两项读数时，哪种取法对应正确？",
+      "options": [
+        "固定 Courses Landing 的两幅图，在两幅图取相同日期、相同深度",
+        "把左图的一米和右图的一毫克每升配对",
+        "左图取较暖一天，右图取任意一天",
+        "选两处站点各自的最高值"
+      ],
+      "correct": 0,
+      "hint": "先用站名和日期定位同一组曲线，再从共同的深度轴读同一层。",
+      "feedback": "两个变量的横轴不同。站点、日期和水下深度是两份观测能否对应的三个条件。",
+      "transfer": false
+    },
+    {
+      "id": "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles.r198-salem-report-transfer",
+      "topic": "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles",
+      "type": "choice",
+      "prompt": "课堂模拟，目标是比较甲站同一天水下1米和2米的水温、溶解氧。甲站 7 月 1 日两层水温都有，溶解氧只有 1 米；7 月 2 日甲站 2 米有氧读数。如何整理？",
+      "options": [
+        "拿7月2日2米氧值与7月1日两层水温直接拼为同日剖面",
+        "只比较7月1日两层温度，再补齐同日2米氧值或保留缺项",
+        "将7月1日1米氧值顺延到2米",
+        "把7月1日两个深度的温度平均后用7月2日氧值解释"
+      ],
+      "correct": 1,
+      "hint": "分清两天的采样标签，同时保留深度和变量缺项。",
+      "feedback": "已有数据足以同日比较两层水温。要比较同日两层氧读数，还缺当天2米的记录。",
+      "transfer": true
+    },
+    {
+      "id": "geography.judge-average-minimum-and-variation-by-their-own-reference-lines.r198-salem-report-basic",
+      "topic": "geography.judge-average-minimum-and-variation-by-their-own-reference-lines",
+      "type": "choice",
+      "prompt": "USGS 表12的校准情景、全期、Courses Landing 行中，最低 3.70、日均 8.67、最大日变化 12.28，都是毫克/升。参考条件依次为 >4、>5、<3。哪一项满足对应条件？",
+      "options": [
+        "最低值与日均值",
+        "三项都满足",
+        "只有日均值",
+        "只有最大日变化"
+      ],
+      "correct": 2,
+      "hint": "按统计量逐行比较，第三项的比较方向与前两项不同。",
+      "feedback": "3.70未大于4；8.67大于5；12.28未小于3。三项中只有日均达到表中的对应参考条件。",
+      "transfer": false
+    },
+    {
+      "id": "geography.judge-average-minimum-and-variation-by-their-own-reference-lines.r198-salem-report-transfer",
+      "topic": "geography.judge-average-minimum-and-variation-by-their-own-reference-lines",
+      "type": "choice",
+      "prompt": "模拟资料给甲乙两站同一情景、同一时段的（最低、日均、最大日变化）分别为甲（4.4，5.8，3.4），乙（4.2，5.5，2.4）。沿用题设 >4、>5、<3 三条参考条件，哪站同时通过？",
+      "options": [
+        "两站都通过，日均都超过5",
+        "只有甲站，因为甲站最低值更高",
+        "两站都未通过，因为乙站日均低于甲站",
+        "只有乙站，甲站最大日变化没有低于3"
+      ],
+      "correct": 3,
+      "hint": "“同时”要求同一站的三项逐一符合，包括限制波动的第三项。",
+      "feedback": "甲站前两项满足，第三项3.4没有低于3。乙站4.2、5.5、2.4分别符合这三项模拟条件。",
+      "transfer": true
     }
   ]
 }

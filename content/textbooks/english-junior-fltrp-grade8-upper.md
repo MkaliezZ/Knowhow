@@ -2,7 +2,7 @@
 
 国家中小学智慧教育平台在 2026 年 8 月 11 日上线这册六三学制教材，提供方为外语教学与研究出版社，封面标记根据 2022 年版课程标准修订。诊断题按现行义务教育英语课标登记。平台图号为印刷页码加五。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4631365b-5647-850e-5956-ca29c27a1d16&catalogType=tchMaterial&subCatalog=tchMaterial) · [教材封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/1.jpg) · [内容索引上](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/5.jpg) · [内容索引下](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/6.jpg)
 
-筛选英语、八年级、外研版初中英语（新教材）、八年级上册，选择单元或栏目。155 处定位关联 34 个知识点、76 道独立编写的诊断题，其中 24 道可听音频。正文每单元 17 处栏目，附录 53 处。开放表达、真实交流和项目作品通过表中课堂任务取证。书后附录另有 386 处词汇与专名入口和 106 处不规则动词入口。全册关联 101 个知识点和 1,048 道唯一诊断题。
+筛选英语、八年级、外研版初中英语（新教材）、八年级上册，选择单元或栏目。155 处定位关联 34 个知识点、76 道独立编写的诊断题，其中 24 道可听音频。正文每单元 17 处栏目，附录 53 处。开放表达、真实交流和项目作品通过表中课堂任务取证。书后附录另有 386 处词汇与专名入口和 106 处不规则动词入口。以上逐页对照关联 101 个知识点、1,048 道不同的题。第四单元原页选练计入后，全册 110 个登记知识点均已有本册同页题对。
 
 ## Unit 1 This is me
 
@@ -91,6 +91,22 @@
 | Unit 4 · Developing ideas · 写作练习 | 在英语未来讨论里区分设定、预测和建议 | [第 63 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/68.jpg) | 独立写出草稿，从同伴或教师反馈中选一处影响意思的表达，保留修改痕迹。 |
 | Unit 4 · Presenting ideas · 数字生活辩论 | 在初中英语讨论里综合数字工具的好处与使用限制 | [第 64 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/69.jpg) | 两方各引用一个事实，交换立场后共同写出方案适用条件。 |
 | Unit 4 · Reflection · 自评 | 核对自己说写的英语，找出并改正影响意思的一处 | [第 65 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/70.jpg) | 从刚完成的作品举一条证据，再写下一次能检验的目标。 |
+
+### Digital life 原页选练
+
+用原页的印刷材料练数字生活话题中的阅读、表达与讨论。每项含一道基础题和一道迁移题，题面另给的样本与言谈用于迁移练习。
+
+| 栏目 | 印刷页／国家平台图号 | 学习任务 |
+| --- | --- | --- |
+| Starting out · Read the ordering and payment labels | [51／56](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/56.jpg) | 从数字场景的按钮文字辨认可做的事 |
+| Understanding ideas · Digital shock · Time and feeling | [52／57](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/57.jpg) | 给时间线保留实际时长与叙述者的夸张感受 |
+| Understanding ideas · Digital shock · Payment account | [53／58](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/58.jpg) | 分清一次系统故障、备用做法和服务能力 |
+| Understanding ideas · Diagram branches | [54／59](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/59.jpg) | 把时间、费用或结果放回对应的数字经历 |
+| Understanding ideas · Useful expressions · Before and after | [56／61](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/61.jpg) | 说明数字工具的改变时保留同一项任务 |
+| Developing ideas · Printed turns in the phone conversation | [58／63](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/63.jpg) | 从对话接话判断补问的类别和仍待查的用量 |
+| Reading for writing · The fun they had · What Tommy knows | [60／65](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/65.jpg) | 结合人物真正看到的事核对其关于旧媒介的猜测 |
+| Presenting ideas · Several rounds · Respond to a reason | [64／69](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/69.jpg) | 准确复述对方的一项理由，再用对应证据作答 |
+| Presenting ideas · Step 4 · Debate observation | [65／70](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4631365b-5647-850e-5956-ca29c27a1d16.t/zh-CN/1786433781328/transcode/image/70.jpg) | 按可见的辩论行为记录一项评价证据 |
 
 ## Unit 5 Play by the rules?
 
