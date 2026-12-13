@@ -212,3 +212,24 @@
 本次使用既有知识点 `english.polite-invitation-decline`，复用1题、新增1道教材专属选择题。本册严格原页配对由 57/58 变为 58/58；关闭原七上版册缺口1处，不代表新增全库首次配题。原页不直接示范婉拒或替代时间。
 
 [打开原页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/99.jpg) · [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33f98190-ed21-f303-9657-d29d792f27a9&catalogType=tchMaterial&subCatalog=dzjc)
+
+## Unit 5 Fun Clubs · 语法、招募信息与表达
+
+新增 12 组教材原页选练，每组含一道基础题和一道迁移题。本册在公库底稿中有 58 个登记知识点、58 个同版配对。本次新增后分别为 70 和 70。
+
+选练覆盖人物动作与推测、情态动词、采访汇报、招募卡与邮件、项目海报和 Reading Plus 的证据判断。题目使用课本对应栏目与原创纸面情境。实际访谈、口头表达和海报作品按学生完成的任务另行核查。
+
+| 印刷页 | 教材栏目 | 学习任务 |
+| --- | --- | --- |
+| [第 51 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/60.jpg) | Look and share | 区分照片中的动作与对社团身份的推测 |
+| [第 54 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/63.jpg) | Section A · 能力和意愿记录 | 分别登记会做、想参加和尚未回答的信息 |
+| [第 55 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/64.jpg) | Grammar Focus · 动词形式 | 在同一段英语介绍中分清习惯和能力的动词形式 |
+| [第 55 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/64.jpg) | Grammar Focus · 从访谈到汇报 | 将分开采访的短答改写为准确的英语汇报 |
+| [第 55 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/64.jpg) | Grammar Focus · 能力短文 | 读出 even 在英语能力列表突出哪一项 |
+| [第 56 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/65.jpg) | Section B · 阅读招募卡 | 分清社团招募卡列出的活动和宣传里期待的收获 |
+| [第 56 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/65.jpg) | Section B · 阅读招募卡 | 区分英语招募卡里的固定例会与一次临时调整 |
+| [第 57 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/66.jpg) | Section B · 申请邮件 | 在英语入社邮件中只追问已知资料没有回答的一项 |
+| [第 57 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/66.jpg) | Section B · 信息表 | 核对招募卡表格中的地点、联系对象和时刻是否串栏 |
+| [第 58 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/67.jpg) | Project · 修订招募海报 | 从读者角度补足英语招募海报的联系办法 |
+| [第 58 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/67.jpg) | Reflecting · 自评记录 | 用已完成的英语任务核对一条具体自评 |
+| [第 79 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/88.jpg) | Reading Plus · 戏剧社视频稿 | 用视频稿证据区分说反了与没有提到的说法 |

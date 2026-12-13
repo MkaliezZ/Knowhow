@@ -135,6 +135,22 @@
 | [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b6a6c300-e688-4169-af20-c93dd70e3f0e.t/zh-CN/1787291659932/transcode/image/84.jpg) | 区分设备静态加密和交付副本自身的保护 | 印刷第77页把对文档文件的保护与活动7.3的移动存储设备保护分别介绍。题组沿原件到副本的流转换位判断受保护对象。 |
 | [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b6a6c300-e688-4169-af20-c93dd70e3f0e.t/zh-CN/1787291659932/transcode/image/123.jpg) | 分辨近场触发的单次事件和连续更新的服务 | 印刷第116页从短距离通信说明近场交互，并用图4-17的贴近打印机案例展示一次触发。连续更新、时间戳和设备读数是题设。 |
 
+## 粤教版选择性必修 3《数据管理与分析》逐页练习
+
+选择高中、高二、粤教版普通高中信息技术和《选择性必修3 数据管理与分析》。本节补齐 8 处同册原页题组，每组有基础题和迁移题，共 16 道不同题。
+核验版本为2019年12月第1版、2022年12月第7次印刷，ISBN 978-7-5548-3030-7。印刷页比国家平台图序少9。题中数据和表格为自编课堂材料。
+
+| 教材印刷页 | 选练活动 | 书页依据 |
+| --- | --- | --- |
+| [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1db9db10-6807-4f35-a905-34b21ce4e4dc.t/zh-CN/1688378019345/transcode/image/37.jpg) | 把借阅需求写成可以用样例核对的规则 | 本页分别从用户与设计者角度调查对象、角色与所需功能。 |
+| [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1db9db10-6807-4f35-a905-34b21ce4e4dc.t/zh-CN/1688378019345/transcode/image/46.jpg) | 给表格、标记记录和自由文本选择整理方式 | 原页以文档、图片和带编码说明的记录比较不同数据的组织形式。 |
+| [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1db9db10-6807-4f35-a905-34b21ce4e4dc.t/zh-CN/1688378019345/transcode/image/52.jpg) | 用关联表记录一次报名对应的两方 | 原页用两个实体的关键字和联系属性组成新表，表达实体之间的联系。 |
+| [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1db9db10-6807-4f35-a905-34b21ce4e4dc.t/zh-CN/1688378019345/transcode/image/82.jpg) | 先筛选记录，再按组核对统计结果 | 本页列出查询中的目标列、行条件、分组和排序子句。 |
+| [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1db9db10-6807-4f35-a905-34b21ce4e4dc.t/zh-CN/1688378019345/transcode/image/87.jpg) | 按纸面版本日志判断能恢复到哪一天 | 原页比较完全、增量和差异备份的覆盖范围及恢复需要的记录。 |
+| [第 95 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1db9db10-6807-4f35-a905-34b21ce4e4dc.t/zh-CN/1688378019345/transcode/image/104.jpg) | 用原始记录判断偏离值要不要改 | 原页指出异常值可能正是有意义的发现，处理前需检查来源。 |
+| [第 103 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1db9db10-6807-4f35-a905-34b21ce4e4dc.t/zh-CN/1688378019345/transcode/image/112.jpg) | 用相同构成比较两组活动完成率 | 原页按学校与类别列出人数和组内平均值。原创题用两个难度层的完成记录比较不同构成。 |
+| [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1db9db10-6807-4f35-a905-34b21ce4e4dc.t/zh-CN/1688378019345/transcode/image/116.jpg) | 区分从资料中发现特点和检验预先提出的判断 | 原页区别探索性与验证性分析，并比较分组、平均和交叉分析的用途。 |
+
 ## 项目三中的接口数据流
 
 沪科教版《开源硬件项目设计》印刷第 35 页用图 2-10 和串口说明呈现一次测距读数的输入、运算和输出。物理高三跨学科选练先要求从采集盒数据流中认出接口，再给出传输与运算两段耗时，让学生判断应优先比较哪一段。两段耗时是迁移题提供的数据。[印刷第 35 页的国家平台原图](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a7c6605b-4247-4562-9506-7e30022b488e.t/zh-CN/1772437672806/transcode/image/42.jpg)

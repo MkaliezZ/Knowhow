@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 25,718 个知识点和发展目标，以及 137,088 道诊断题。38,265 条关系包含 31,413 条学科内关系和 6,852 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 9,653 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 4,981 个另有直接的跨学科关系。其余八门普通学科另有 723 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,273 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 25,753 个知识点和发展目标，以及 137,174 道诊断题。38,316 条关系包含 31,450 条学科内关系和 6,866 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 9,688 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 4,993 个另有直接的跨学科关系。其余八门普通学科另有 722 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,273 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、语文、生物、信息科技增加 43 个选练入口。七上英语从社团招募材料辨认能力、要求和承诺。一下语文练看图识字、姓氏字形与字谜。八下生物从化石图示与野外记录读多样性和保护证据。高中信息技术补齐粤教《数据管理与分析》八处原页题组。新增 35 个知识点、86 道诊断题和 51 条图谱关系，其中 14 条跨学科。补齐已登记的 8 处册次题组缺口。 [人教英语七上社团活动](content/textbooks/english-junior-pep-grade7-upper.md) · [统编语文一下识字](content/textbooks/chinese-primary-pep-grade1-lower.md) · [人教八下生物多样性](content/textbooks/biology-junior-pep-eight-lower.md) · [粤教高中数据管理与分析](content/textbooks/information-technology-senior.md)
 
 地理、化学、历史、艺术增加 51 个选练入口。七下地理读美洲与极地的地图、统计资料和生态记录。九上化学练水量统计、粒子分类与化学式中的质量比。七上历史对读秦汉时期的史料、图像与地图。高中艺术补齐人教版《戏剧创编与表演》十六课的原页题组。新增 35 个知识点、102 道诊断题和 46 条图谱关系，其中 11 条跨学科。补齐已登记的 16 处册次题组缺口。 [人教七下地理美洲和极地](content/textbooks/geography-junior-pep-seven-lower.md) · [人教九上化学自然界的水](content/textbooks/chemistry-junior-pep-nine-upper.md) · [统编七上历史秦汉](content/textbooks/history-junior.md) · [人教高中戏剧创编与表演](content/textbooks/arts-senior-pep-electives.md)
 

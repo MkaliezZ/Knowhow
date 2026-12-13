@@ -172,3 +172,22 @@
 | 8 静夜思 | [43／48](https://cdn.xschu.com/zixunzhan/1770794036157%E9%83%A8%E7%BC%96%E7%89%881%E5%B9%B4%E7%BA%A7%E8%AF%AD%E6%96%87%E4%B8%8B%E5%86%8C%E3%80%90%E9%AB%98%E6%B8%85%E6%95%99%E6%9D%90%E3%80%91.pdf#page=48) | 从月光和抬头低头的动作读出思乡 |
 
 本页原诗由公开留存的旧版整书PDF核实。课号、总主编与小学主编另见[人教社本册目录](https://www.pep.com.cn/products/jc/jks/201612/t20161226_1748208.shtml)。
+
+## 第一单元识字、看图和童谣原页选练
+
+第一单元新增十二组原页选练，每组有基础题和迁移题。读图看动作和方向、听清在问姓还是姓名、按部件和词句核字，再到教室指令和轮流读童谣。可在一年级下册“第一单元 识字”找到这些活动。
+
+| 印刷页／国家平台图号 | 原栏目 | 选练任务 |
+| --- | --- | --- |
+| [2／7](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/7.jpg) | 识字1 · 春夏秋冬 | 给天气图卡配上贴合的动作词 |
+| [3／8](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/8.jpg) | 识字1 · 春夏秋冬 | 看清小动物的起点和终点，再选出或入 |
+| [4／9](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/9.jpg) | 识字2 · 姓氏歌 | 听清在问姓还是姓名，再选要说的部分 |
+| [5／10](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/10.jpg) | 识字2 · 姓氏歌 | 看两种介绍办法是否指同一个姓 |
+| [6／11](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/11.jpg) | 识字3 · 小青蛙 | 读短句时分清每个动作是对谁做的 |
+| [7／12](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/12.jpg) | 识字3 · 小青蛙 | 同有一个部件，拼音声调也要再核对 |
+| [8／13](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/13.jpg) | 识字4 · 猜字谜 | 一条谜面有多个答案时，等下一条线索再确定 |
+| [9／14](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/14.jpg) | 识字4 · 猜字谜 | 保留共同部件，换义旁给两个词选字 |
+| [10／15](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/15.jpg) | 语文园地一 · 学科活动词 | 读出指令动作，再确认要动的是哪一项 |
+| [11／16](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/16.jpg) | 语文园地一 · 祖国多么广大 | 两处景物同时出现，说清各自在哪里 |
+| [12／17](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/17.jpg) | 语文园地一 · 春晓 | 诗里先写现在、又想起昨夜时，按时间放回去 |
+| [15／20](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b87e153f-a64c-451a-aa6c-6ed9ac7d6821.t/zh-CN/1772437264666/transcode/image/20.jpg) | 读读童谣和儿歌 | 给同伴读童谣时，标清从哪句开始、念到哪句换人 |

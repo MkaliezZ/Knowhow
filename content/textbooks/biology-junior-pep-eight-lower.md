@@ -1,6 +1,6 @@
 # 人教版八年级下册生物学逐页选练
 
-在生物的初中、八年级教材筛选器选择本册。本册 63 个在库知识点均已配齐基础题与迁移题，共有 63 条活动记录，分布在 50 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84&catalogType=tchMaterial&subCatalog=dzjc)
+在生物的初中、八年级教材筛选器选择本册。本册 74 个在库知识点均已配齐基础题与迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 58 页对照胡氏耀龙化石与复原图，分别核查保存的痕迹与推定的外观。第 94 页据珙桐种子可能较晚萌发的材料，分清截至观察日已萌发、确认死亡和尚未确定的个体。
 
@@ -80,3 +80,21 @@
 ## 史密森学会的人类化石证据选练
 
 固定页保留美国国立自然历史博物馆关于分支和年代范围变化的原话。练习用题设记录判断哪些化石年代可调整、哪些亲缘解释仍需结构等其他证据。 [原引 PDF文件第3页](https://vhs.valhallaschools.org/ourpages/auto/2015/3/24/51603721/1265_humanity_on_the_record.pdf#page=3) · [博物馆化石入口](https://humanorigins.si.edu/evidence/human-fossils)
+
+## 进化、多样性与观察证据补充选练
+
+本册增加 11 组练习。按题给材料比较化石年代、野生动物行程与生态服务，并检查图例和知识结构图的适用范围。表中是印刷页，国家平台图序大 5。
+
+| 印刷页 | 知识点 | 练习依据 |
+| --- | --- | --- |
+| [第 56 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/61.jpg) | 区分可能适居的环境线索与生命存在证据 | 第56页以火星环境线索和空间探测为例，分别谈可能支持生命的环境条件及是否存在生命的问题。 |
+| [第 57 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/62.jpg) | 把化石记录的类群年代范围与具体实例分开 | 第57页给出三叶虫类群生活的年代范围，并分别用约1.31亿年前和约1.25亿年前介绍郑氏始孔子鸟与辽宁古果实例。 |
+| [第 62 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/67.jpg) | 按足迹与叶印分开判断痕迹化石能说明什么 | 第62页练习以恐龙足迹和叶的印迹为例，提示生活遗迹可形成化石，并比较化石证据与其他证据。 |
+| [第 63 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/68.jpg) | 把海岛昆虫翅部比例与海岛有风的解释分开 | 第63页用常有大风的海岛与无翅、残翅昆虫图片引导比较现象和解释。 |
+| [第 66 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/71.jpg) | 用降雪前后的背景资料核对雷鸟是否显眼 | 第66页讨论栏用雷鸟已换白色冬羽却晚降雪的情境，要求根据环境背景理解适应的条件。 |
+| [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/75.jpg) | 在达尔文的考察材料中保留发现地点和证据类型 | 第70页的达尔文故事将环球航行的自然观察、南美古代与现代动物材料的比较和后来著作分段叙述。 |
+| [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/81.jpg) | 区分周口店化石的发现年份和生物生活年代 | 第76页列出北京猿人头盖骨化石在1929年和1936年的发掘记录，并另标有化石模型和复原像。 |
+| [第 77 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/82.jpg) | 区分一次象群迁移的时间线和区域种群趋势 | 第77页记录一群亚洲象于2020年出发、2021年归家的行程，正文另提到区域保护背景。 |
+| [第 81 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/86.jpg) | 用雨林与桉树林图先识别生境，再核对服务记录 | 第81页并列热带雨林和桉树林照片，正文从地形气候、生境差异及生态系统服务解释生态系统多样性。 |
+| [第 89 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/94.jpg) | 在细胞图解中按层次核对共享结构 | 第89页思维训练将不同细胞类型排列在不同支路，再汇总各层次的共同点。 |
+| [第 96 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622/transcode/image/101.jpg) | 分清知识分类图的连线与生态过程图的因果箭头 | 第96页给出初中生物学知识结构图，将生物与环境、生态系统和生态安全按主题层次归类。 |
