@@ -1,6 +1,6 @@
 # 统编版八年级下册历史逐页选练
 
-本册已登记的 118 个知识点配有 128 组去重选练，分布在 99 个印刷页。学习页选择历史、初中、八年级、统编版、八年级下册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial)
+本册已登记的 128 个知识点配有 138 组去重选练，分布在 104 个印刷页。学习页选择历史、初中、八年级、统编版、八年级下册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial)
 
 第 91 页的维和记录和第 104 页的护航记录分别配题，编年表时要核对两类任务的机构与出处。第 144、145 页的学史方法，可练习以基期解释指数，以及在同年并列材料时保留实际能确认的日期。
 
@@ -192,3 +192,20 @@
 | 第16课 夺取全面建设小康社会新胜利 | [101／106](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/106.jpg) | 用港澳经贸材料区分文件安排和实际使用。第101页载经济支持措施、签署更紧密经贸关系安排及补充协议，并图示一次赴港个人游活动。题组区分文件、适用范围和个案。 |
 | 第16课 夺取全面建设小康社会新胜利 | [103／108](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/108.jpg) | 区分公共文化场所免费开放和实际使用。第103页在“知识拓展”叙述公共文化设施免费开放，并配乡村书屋照片。题组用乡镇开放表、借阅记录等课堂材料核对实施范围。 |
 | 第17课 推进国防军队建设和外交工作 | [106／111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/111.jpg) | 用中非论坛会场与讲话核对不同层次的外交史实。第106页并列中非合作论坛北京峰会圆桌会议图、发言材料及合作叙述。题组用会场、讲话和题给项目凭据核查不同问题。 |
+
+## 交通图、科技文化史料和校史调查选练
+
+这里收录第 21–24 课及学史方法的 10 组选练。需要继续核查的情况，题面提供模拟材料和对应档案类型。
+
+| 印刷页及电子书文件页 | 学习任务 |
+| --- | --- |
+| [126／131](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=131) | 按历史铁路规划图的图例区分已有通道、规划线和轮渡 |
+| [132／137](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=137) | 用统计字段区分对外自贸协定、试验区及方案印发 |
+| [134／139](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=139) | 区分公共标识的可见元素、发布说明与实际使用效果 |
+| [136／141](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=141) | 用线路图和动车照片说明铁路分布与车辆实例的不同证据 |
+| [137／142](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=142) | 给航天与导航档案中的发射、开通、着陆和返回分别定年 |
+| [138／143](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=143) | 引用遗产名录数量时标明统计日期和名录类别 |
+| [140／145](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=145) | 为教材所引有日期的报告分清引文、编者提问与读者概括 |
+| [141／146](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=146) | 把旧地名的更名日期与同地点照片的拍摄时间分开 |
+| [142／147](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=147) | 按教育调查的具体问题匹配学校档案和亲历材料 |
+| [144／149](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=149) | 比较历史记录时先换算异名单位并核对统计范围 |

@@ -70,3 +70,32 @@
 原册四年级示例编入水平三，表内保留这个册次安排。国家课标中的水平目标仍按原条文登记。实际活动时间、动作完成质量和学生感受由教师随观察记录；题给数据只用于本次判断。
 
 本册仍有6个待核目标，包括多日饮食与活动、按部位辨认柔韧性与代偿、用分段数据分析直线速度、结合健康习惯核对身体成分主张、区分加速与较稳定跑段，以及同口径的运动前后心率。
+
+## 体操类运动原页选练
+
+上海教育出版社《体育与健康教师用书·体操类运动》2024 年 8 月第 1 版。已登记的 30 个待配点中，本轮为 20 个补齐同册原页题组，余下 10 个仍待补。选练检验课堂观察表、录像时点、动作名称、拍点和裁判证据。 [国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=1e9fc44d-ff69-12f8-26d7-9dd92b554ec8&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/3.jpg)
+
+| 年级 | 印刷页／国家平台图号 | 纸面选练 |
+| --- | --- | --- |
+| 4 | [52／59](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/59.jpg) | 把三类参加记录分开登记 |
+| 4 | [53／60](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/60.jpg) | 用小组记录复核场地和轮换 |
+| 4 | [55／62](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/62.jpg) | 分开判动作证据和展示记录 |
+| 4 | [56／63](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/63.jpg) | 按同一垫上展示要求比较独立完成记录 |
+| 4 | [158／165](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/165.jpg) | 给图卡上的方向和结束画面分开标注 |
+| 4 | [170／177](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/177.jpg) | 从图卡分清开始、杠上支撑与结束 |
+| 4 | [171／178](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/178.jpg) | 按握法图注和结束画面分别记证据 |
+| 4 | [171／178](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/178.jpg) | 把杠上控制和结束秩序分别记录 |
+| 4 | [182／189](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/189.jpg) | 在四个八拍上对齐步法和上肢动作 |
+| 4 | [183／190](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/190.jpg) | 按同一节拍约定判断观赛记录 |
+| 6 | [64／71](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/71.jpg) | 用分段证据轮值评技巧组合 |
+| 6 | [64／71](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/71.jpg) | 按相邻动作图卡读出衔接 |
+| 6 | [64／71](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/71.jpg) | 在低杠组合记录中辨别姿势分界 |
+| 6 | [81／88](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/88.jpg) | 保留拍点、器械条件和修订记录 |
+| 6 | [82／89](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/89.jpg) | 复核变换场地后的协作记录 |
+| 6 | [83／90](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/90.jpg) | 按评分栏目回查低杠动作与流程 |
+| 9 | [114／121](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/121.jpg) | 用成套记录复核技巧裁判判断 |
+| 9 | [115／122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/122.jpg) | 把项目文化和比赛片段写进评议记录 |
+| 9 | [115／122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/122.jpg) | 用同一比赛规程核对低单杠判分信息 |
+| 9 | [145／152](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1f0b130-30f2-a3c1-8084-332fa94655e9.t/zh-CN/1725451865588/transcode/image/152.jpg) | 对照参与者条件、分工与展示约定 |
+
+实地展示的完成情况与器械、场地和人员条件由授课教师现场核验。
