@@ -1,6 +1,6 @@
 # 人教版高中化学必修第一册逐页选练
 
-在化学的高中、高一教材筛选器选择本册。本册 72 个在库知识点均已配齐基础题与迁移题，共有 80 条活动记录，分布在 66 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5cd19072-e40d-4a73-8580-7b7ada5d4005&catalogType=tchMaterial&subCatalog=dzjc)
+在化学的高中、高一教材筛选器选择本册。本册 82 个在库知识点均已配齐基础题与迁移题，共有 90 条活动记录，分布在 69 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5cd19072-e40d-4a73-8580-7b7ada5d4005&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 80 页将合金牌号的成分要求逐项与样品检测区间比较。第 127 页由本册图例区分“难”与“—”，再判断现有资料能否确认沉淀组成。
 
@@ -122,6 +122,23 @@
 | 印刷页 | 知识点 | 练习定位 |
 | --- | --- | --- |
 | [第 87 页](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=92) | 用组成和价态证据区分常见的铁氧化物 | 第三章 铁 金属材料 · 整理与提升 · 把铁的平均价态与样品物相分开判断 |
+
+## 金属材料的性质与证据选练
+
+选择化学、高中、高一和本册，再按表中的活动名选练。使用另给的材料卡、组成记录和测量资料核对表中的证据与结论。
+
+| 教材栏目 | 印刷页／国家平台图号 | 选练活动 | 原页依据 |
+| --- | --- | --- | --- |
+| 第一节 铁及其化合物 | [69／74](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/74.jpg) | 用两个相变温度判断物性卡所对应的物态 | 铁的数据栏将熔点、沸点与密度分列。题目以另给的简化物性表确定升温读数落在两种相变记录的哪一侧。 |
+| 第一节 铁及其化合物 | [71／76](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/76.jpg) | 用外观与磁性资料限定铁氧化物的鉴定结论 | 本页分列常见铁氧化物的组成、外观、部分磁性和用途。题目给出完整的虚拟参照表，区分筛去候选和证明一个未知样品的全部组成。 |
+| 第二节 金属材料 | [78／83](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/83.jpg) | 判断合金原子层模型能说明哪一种性质 | 图3-13并排比较较规则的金属原子排列与掺入不同大小原子后的层状模型，正文用相对滑动难度解释某些合金的硬度。练习只解释纸面模型的证据范围。 |
+| 第二节 金属材料 | [79／84](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/84.jpg) | 检查钢材记录能否把性能差异归到单个变量 | 页上碳素钢分类同时列含碳量和特性，正文另说明不同合金元素也会影响钢材性能。练习用匿名记录判读一种成分因素及比较条件。 |
+| 第二节 金属材料 | [80／85](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/85.jpg) | 按报告定量下限解读未列出精确值的成分 | 化学与职业栏分开介绍定性、定量与成分等级的依据。练习明示虚构报告的记号定义，审阅一个没有报出精确数值的成分项。 |
+| 第二节 金属材料 | [81／86](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/86.jpg) | 用强度和延展两列分别核对同时改善的说法 | 科学技术社会栏目将某钢材的强度和延展性并列说明。练习利用匿名指标判读与共同参照的双向对照，用生活材料卡片举例。 |
+| 第二节 金属材料 | [83／88](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/88.jpg) | 结合体积核验轻件是否来自较低密度材料 | 页首把部分铝合金的低密度与其他材料性能并列，解释轻质用途。练习用同为实心的虚构物件记录区分样件轻与材料密度低。 |
+| 第二节 金属材料 | [84／89](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/89.jpg) | 用元素序号清点类别成员并区分样品含量 | 稀土资料卡列出一段连续原子序数及另列的两种元素。练习使用已给类别规则，分别计算清单的元素数和材料含量所需的信息。 |
+| 第二节 金属材料 | [86／91](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/91.jpg) | 依据层面记录区分金属表层和芯材 | 本页练习以金属物件标签中的芯材与镀层说明选材有不同层面。题目使用匿名展品卡和打印记录，阅读标签而不推断制作工序。 |
+| 整理与提升 | [87／92](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/92.jpg) | 分栏记录宏观物质、化合价和电子模型 | 整理由具体物质、化合价变化和电子转移三者建立不同层次的表述。练习用题给抽象等级卡校对证据与模型，保留可核对的对应关系。 |
 
 ## 实验活动 2 铁及其化合物的性质
 

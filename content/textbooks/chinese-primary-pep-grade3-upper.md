@@ -3,7 +3,7 @@
 采用国家中小学智慧教育平台现行在架书影。人民教育出版社出版，封面为 2024 年审定本，本次核对 2026 年 8 月上线版本的印刷第 1–116 页。书影编号等于印刷页加 5。
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=837f368e-fd4e-404a-ae3f-342d75bc0227&catalogType=tchMaterial&subCatalog=dzjc) · [目录一](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/4.jpg) · [目录二](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/5.jpg) · [修订说明](https://www.pep.com.cn/bks/xxyw/jzjd/202510/t20251016_2004018.shtml) · [义教语文 2025 年修订课标第二学段](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603190907004.pdf#page=12)
 
-本册有 97 个选练入口，包含 19 篇精读课文、7 篇略读课文、6 首逐首设入口的课内古诗、8 次习作、4 次口语交际、两篇习作例文、快乐读书吧及三张附表等。入口关联课标第二学段 33 项要求、52 个知识点和 152 道去重诊断题。其中新增 22 个知识点、144 道独立编写的基础题与迁移题。
+本册课程目录列出 97 个栏目入口，包含 19 篇精读课文、7 篇略读课文、6 首逐首设入口的课内古诗、8 次习作、4 次口语交际、两篇习作例文、快乐读书吧及三张附表等。入口关联课标第二学段 33 项要求、52 个知识点和 152 道去重诊断题。其中新增 22 个知识点、144 道独立编写的基础题与迁移题。
 
 48 个入口的两道题用于准备，实际的默读、临写、口语交流、整本书阅读和习作质量结合课堂观察与作品判断。本册另有 777 个附表专项入口和 1,554 道独立编写的诊断题，与上述 97 个栏目入口分开统计。
 
@@ -160,3 +160,20 @@
 | 词语表 | [114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/119.jpg) · [115](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/120.jpg) · [116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/121.jpg) | 250 个词各有一道按释义选词题和一道新语境选词题。 |
 
 接口 `GET /api/practice/chinese-primary-pep-grade3-upper` 返回 `recognition_practice`、`writing_practice`、`word_practice` 和 `writing_observation`。选练时传入 `subject=语文`、`grade=3`、`band=小学`、`edition=统编语文（义教修订教材）`、`volume=三年级上册`，并将条目的 `section` 作为 `scope.unit`，例如「多音 · 臂」「写字 · 笛」和「词语 · 井然有序」。
+
+## 第五单元的观察与写作选练
+
+语文三年级上册第五单元新增 10 组原页选练，每组含基础题和迁移题。练习从一次可回查的观察开始，逐步核对外形、动作、时间和不同感官的记录，再据记录修改一段习作。
+
+| 印刷页／国家平台图号 | 原栏目 | 选练任务 |
+| --- | --- | --- |
+| [59／64](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/64.jpg) | 第五单元 · 观察与习作 | 把观察打算缩成一个对象的一处特征 |
+| [60／65](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/65.jpg) | 阅读14 · 搭船的鸟 | 给外形描写中的颜色和形状找到所属部位 |
+| [61／66](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/66.jpg) | 阅读14 · 搭船的鸟 | 按动作顺序记下亲见的部分并标出看不见的空档 |
+| [62／67](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/67.jpg) | 阅读15 · 金色的草地 | 用与平常印象不同的一次记录提出可回看的问题 |
+| [63／68](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/68.jpg) | 阅读15 · 金色的草地 | 把整体颜色和同一时刻的局部状态配成一行 |
+| [64／69](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/69.jpg) | 第五单元 · 梳理与交流怎样观察 | 分清第一次留意与再看后补出的细节 |
+| [65／70](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/70.jpg) | 习作 · 我们眼中的缤纷世界 | 按观察卡改稿时保留原来能查证的细节 |
+| [66／71](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/71.jpg) | 习作例文 · 我家的小狗 | 读动物例文时分开写过的动作和叙述者的想象 |
+| [67／72](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/72.jpg) | 习作例文 · 我家的小狗 | 用一段具体举动支持习性描写并保留发生条件 |
+| [68／73](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/837f368e-fd4e-404a-ae3f-342d75bc0227.t/zh-CN/1787022983413/transcode/image/73.jpg) | 习作例文 · 我爱故乡的杨梅 | 把观察细节归到对应感官栏并保留比较对象 |

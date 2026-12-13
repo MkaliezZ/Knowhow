@@ -400,6 +400,20 @@
 | Project · 多样文化旅行手册 | 让推荐活动、来访者需求和时间、地点及访问条件相符。 | 给两位意向不同的访客分别制定推荐，并请对方核实地点和条件。 | [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/42.jpg) |
 | Video Time · 多文化城市 | 从具体受访者或现场画面验证对城市生活的叙述。 | 选一条人物口述与一处画面，注明各能说明的范围。 | [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/43.jpg) |
 
+#### 街景、旅行日志与文化调查选练
+
+7 组活动各有基础、迁移题。英语对话及课堂调查数值由题目提供。
+
+| 印刷页／PDF 文件页 | 原书栏目 | 学习任务 |
+| --- | --- | --- |
+| [25／32](https://jks-ai.bdfz.net/pdf/bf54b36f-4c75-4c91-8b9c-53ce15e4f903#page=32) | Look and Discuss | 用英语区分街景中看得见的线索与待核的位置推测 |
+| [27／34](https://jks-ai.bdfz.net/pdf/bf54b36f-4c75-4c91-8b9c-53ce15e4f903#page=34) | Listening and Speaking · Take Notes | 缩写英语访谈笔记时保留约数、单位和对象 |
+| [28／35](https://jks-ai.bdfz.net/pdf/bf54b36f-4c75-4c91-8b9c-53ce15e4f903#page=35) | Reading and Thinking | 把旅行日志写作当天的观察与所记述的历史事件分开 |
+| [29／36](https://jks-ai.bdfz.net/pdf/bf54b36f-4c75-4c91-8b9c-53ce15e4f903#page=36) | Reading and Thinking · Timeline | 读英文旅行日志时将已到访地点与后续计划分别登记 |
+| [31／38](https://jks-ai.bdfz.net/pdf/bf54b36f-4c75-4c91-8b9c-53ce15e4f903#page=38) | Listening and Talking · Showing You Are Listening | 在英语听者回应之后补上能核实具体细节的追问 |
+| [33／40](https://jks-ai.bdfz.net/pdf/bf54b36f-4c75-4c91-8b9c-53ce15e4f903#page=40) | Reading for Writing · Organisation and Checklist | 用英文地点介绍核对栏目覆盖与统计范围 |
+| [36／43](https://jks-ai.bdfz.net/pdf/bf54b36f-4c75-4c91-8b9c-53ce15e4f903#page=43) | Video Time · Printed Vocabulary and Survey Frame | 读英语文化调查短句时核对抽选范围 |
+
 ### Unit 4 Space Exploration
 
 | 栏目 | 诊断对应任务 | 课堂取证 | 来源 |
@@ -458,6 +472,16 @@
 | Using Structures | 补全公共告示或英语对话的省略，保留推得出的完整信息。 | — | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/81.jpg) |
 | Reading and Writing · 文化网页 | 以共同字段核实不同城市介绍中的群体、地点与文化活动。 | 为英语网页写一段新地区介绍，并保留出处。 | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/83.jpg) |
 | Expanding Your World · 新西兰与毛利文化 | 按具体群体、地点与场合理解文化实践，保留资料来源。 | — | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/85.jpg) |
+
+#### 简答、公共告示和主题句选练
+
+3 组活动各有基础、迁移题。英语对话及课堂调查数值由题目提供。
+
+| 印刷页／PDF 文件页 | 原书栏目 | 学习任务 |
+| --- | --- | --- |
+| [74／81](https://jks-ai.bdfz.net/pdf/bf54b36f-4c75-4c91-8b9c-53ce15e4f903#page=81) | Using Structures · Matching Questions and Replies | 从英语简短答语还原所谈事件并保留把握程度 |
+| [75／82](https://jks-ai.bdfz.net/pdf/bf54b36f-4c75-4c91-8b9c-53ce15e4f903#page=82) | Using Structures · Public Signs | 缩写英文公共告示时保留禁止动作、地点及例外 |
+| [77／84](https://jks-ai.bdfz.net/pdf/bf54b36f-4c75-4c91-8b9c-53ce15e4f903#page=84) | Reading and Writing · Symbols Outline | 为英语文化网页匹配象征性主旨与可核支撑细节 |
 
 ### Workbook · Unit 4 Space Exploration
 
