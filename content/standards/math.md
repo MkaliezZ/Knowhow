@@ -16,7 +16,7 @@
 
 北师大版高中数学必修第一册的第六章有 12 项高一统计选练，依次练调查抽样、频率分布与数据的数字特征。 [统计原页选练](../textbooks/math-senior-bnu-first-volume-statistics.md)
 
-人教A版历史选修4-2《矩阵与变换》本册28个已登记点中，27个已有原页双题，涵盖平面变换、复合、逆矩阵和特征向量。三维偏置平面反射仍需其他材料。 [矩阵与变换原页选练](../textbooks/math-senior-pep-a-matrices-and-transformations.md)
+人教A版历史选修4-2《矩阵与变换》本册28个已登记点中，27个已有原页双题，涵盖平面变换、复合、逆矩阵和特征向量。三维偏置平面反射新增[独立期刊原页练习](../textbooks/math-senior-historical-and-extension.md#空间偏置平面反射与均匀分布上界)，旧册待配记录保留。 [矩阵与变换原页选练](../textbooks/math-senior-pep-a-matrices-and-transformations.md)
 
 高中数学在库 979 个知识点均可从至少一条同页记录进入基础题和迁移题。新索引的 43 项活动覆盖原有 32 个跨版缺口，并增加 5 个知识点。沪教版必修第一册可练反函数，人教 A 版历版选修可练参数曲线、球面角和带饰对称，国际拓展另列微积分、线性规划与节奏等资料。 [高中数学教材及专题逐页选练](../textbooks/math-senior-historical-and-extension.md)
 

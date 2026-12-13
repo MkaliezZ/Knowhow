@@ -174,3 +174,21 @@
 | [153 / 160](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/160.jpg) | 以和为贵 · 分析一个真实的调解场景 | 用双方的具体自愿调整说明怎样化解争执 |
 
 本册保留 76 个原课与栏目，现有 25 项页内活动，合计 101 个去重入口。58 个在册知识点均有本版原页诊断。
+
+## 第一单元的民俗阅读与写作补练
+
+新增 11 项原页选练，每项有一题基础题和一题迁移题。另给的乡俗词卡、读书卡、记录和校园写作材料均为课堂虚构素材。
+
+| 原课 | 印刷页／平台图号 | 练习内容 |
+| --- | --- | --- |
+| 阅读1 · 社戏 | [2／9](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/9.jpg) | 用注释限定民俗词的地方用法。 |
+| 阅读1 · 社戏 | [6／13](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/13.jpg) | 用不同人物反应复核叙述者的判断。 |
+| 阅读1 · 社戏 | [9／16](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/16.jpg) | 补读未节选的开头并调整阅读问题。 |
+| 阅读2 · 回延安 | [11／18](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/18.jpg) | 用注释与诗句分辨地点和情感表达。 |
+| 阅读2 · 回延安 | [15／22](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/22.jpg) | 从多节诗句辨认民歌形式。 |
+| 阅读3 · 安塞腰鼓 | [19／26](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/26.jpg) | 用前后声场解释结尾的一声。 |
+| 阅读4 · 灯笼 | [21／28](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/28.jpg) | 区分亲历路程和途中讲述的旧事。 |
+| 阅读4 · 灯笼 | [24／31](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/31.jpg) | 按时代和用场比较同一物件的用途。 |
+| 阅读综合实践 · 比较民俗的具体写法 | [25／32](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/32.jpg) | 用关键词和可回查细节写民俗卡。 |
+| 写作 · 考虑目的和对象：建议与分享 | [26／33](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/33.jpg) | 随写作目的改变正文入口。 |
+| 写作 · 考虑目的和对象：建议与分享 | [28／35](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/35.jpg) | 用相关材料回应读者可能的疑问。 |

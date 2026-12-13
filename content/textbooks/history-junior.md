@@ -2,12 +2,12 @@
 
 在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
 
-六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。按同册、知识点、原页地址和题对去重，共 749 项活动，使用 1,477 道不同的题。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。按同册、知识点、原页地址和题对去重，共 759 项活动，使用 1,497 道不同的题。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
 
 | 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 | 本册在库点 | 已配本册题组 | 待配知识点 |
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
 | [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 114 | 106 | 106 | 0 |
-| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 126 | 115 | 115 | 0 |
+| [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 136 | 125 | 125 | 0 |
 | [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 118 | 116 | 116 | 0 |
 | [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 128 | 118 | 118 | 0 |
 | [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 123 | 117 | 117 | 0 |
@@ -167,6 +167,23 @@
 | 第22课 活动课 我国传统节日的起源与传承 | [区分农历月日、节气和公历记录节日（128）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=133) · [用有年代和地点的风俗画核对节日习俗（128）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=133) |
 | 学史方法 （一）如何读懂文献史料 | [分清史传引语的说话者、编撰者与现代注释者（130）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=135) |
 | 学史方法 （二）如何把握史事要素 | [区分事件先后与因果（131）](https://jks-ai.bdfz.net/pdf/d5b610a4-f7ff-4212-9749-6bebac05ee0f#page=136) |
+
+### 宋元经济、城市生活与书画史料
+
+在七年级下册选择第 12、13 或 14 课下的具体材料。基础题读原页，迁移题用题面另给的图例、货单或展签核对同类证据。
+
+| 课次 | 原页材料 | 印刷页／国家平台图号 | 学习任务 |
+| --- | --- | --- | --- |
+| 第 12 课 | 《耕获图》 | [64／69](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/69.jpg) | 用《耕获图》区分农事阶段和同时发生的活动 |
+| 第 12 课 | 元代的运河与海运路线图 | [65／70](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/70.jpg) | 从漕运地图分清新开河段与既有运输网络 |
+| 第 12 课 | 人物扫描 · 黄道婆 | [66／71](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/71.jpg) | 从黄道婆材料追踪技术学习、改进与传播 |
+| 第 12 课 | 《货郎图》局部 | [67／72](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/72.jpg) | 用《货郎图》辨认流动售卖的线索 |
+| 第 12 课 | 《清明上河图》市区街道局部 | [68／73](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/73.jpg) | 用街市图和正文互证店铺的空间位置 |
+| 第 12 课 | 宋代经济分布图 · 图例 | [69／74](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/74.jpg) | 按图例区分城市点、作物区与产品符号 |
+| 第 13 课 | 繁荣的海外贸易 · 货物的进出 | [73／78](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/78.jpg) | 以中国港口为参照判断货物进出口 |
+| 第 14 课 | 宋词和元曲 · 词牌定义 | [80／85](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/85.jpg) | 从词牌和题目两个字段识读宋词标题 |
+| 第 14 课 | 材料研读 · 怀古词 | [81／86](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/86.jpg) | 读怀古作品时分开作者时代与追忆年代 |
+| 第 14 课 | 知识拓展 · 宋元时期的书法和绘画 | [83／88](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/88.jpg) | 从书画图注辨认局部并核对全卷结论 |
 
 ## 八年级上册
 

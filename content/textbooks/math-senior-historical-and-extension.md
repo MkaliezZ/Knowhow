@@ -238,3 +238,13 @@
 
 - 课程原节先定义理论原点矩和样本原点矩，再说明如何把二者相等来估未知参数。 [3.2 Method of Moments](https://online.stat.psu.edu/stat415/Lesson03#method-of-moments)
 - 课程原节给出独立样本似然的定义，并把同一组实测值分别代入两个候选模型。 [4.1 The Basic Idea](https://online.stat.psu.edu/stat415/Lesson04#the-basic-idea)
+
+## 空间偏置平面反射与均匀分布上界
+
+| 原始资料 | 印刷页／文件页 | 练习 |
+| --- | --- | --- |
+| Kovács 原刊，第 40 卷 | [184／10](https://ami.uni-eszterhazy.hu/uploads/papers/finalpdf/AMI_40_from175to186.pdf#page=10) | 用偏置平面的单位法向读出反射矩阵与平移项。 |
+| MIT 1.151 原讲义 Application Example 18 | [1／1](https://ocw.mit.edu/courses/1-151-probability-and-statistics-in-engineering-spring-2005/851e36e17c7659d90fb0435002ff46b3_app18_est_fin.pdf#page=1) | 比较同均值样本得到的矩估计并核对取值上限。 |
+| MIT 1.151 原讲义 Application Example 18 | [2／2](https://ocw.mit.edu/courses/1-151-probability-and-statistics-in-engineering-spring-2005/851e36e17c7659d90fb0435002ff46b3_app18_est_fin.pdf#page=2) | 先核对候选上界能否覆盖样本，再比较似然大小。 |
+
+旧册保留原定位。人教A版《矩阵与变换》第16页用于二维关于 x 轴的反射，期刊第183–184页处理任意三维平面。 MIT 的题组以另一原讲义补充练习。宾州州立大学的原课网页及已有题组仍按其实际来源登记。

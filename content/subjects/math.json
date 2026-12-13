@@ -109137,6 +109137,21 @@
             "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment.r128-institution-section-basic",
             "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment.q3"
           ]
+        },
+        {
+          "name": "MIT 开放课程 1.151（选修拓展）",
+          "volume": "Probability and Statistics in Engineering · Application Example 18（Spring 2005）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Application Example 18 · 一阶矩估计",
+          "chapter": "Application Example 18 · 一阶矩估计 · 第1页 · 比较同均值样本得到的矩估计并核对取值上限",
+          "location": "印刷第 1 页（PDF第 1 页）。原页将均匀模型的理论均值 b/2 对应样本均值，式(2)给出区间上限的矩估计。下一原页说明某些样本的最大值可能超过这一估计，应另核模型的允许范围。",
+          "reference": "https://ocw.mit.edu/courses/1-151-probability-and-statistics-in-engineering-spring-2005/851e36e17c7659d90fb0435002ff46b3_app18_est_fin.pdf#page=1",
+          "reader": "https://ocw.mit.edu/courses/1-151-probability-and-statistics-in-engineering-spring-2005/resources/app18_est_fin/",
+          "diagnostic_questions": [
+            "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment.r193-mit-1151-18-p1-basic",
+            "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment.r193-mit-1151-18-p1-transfer"
+          ]
         }
       ]
     },
@@ -109193,6 +109208,21 @@
           "diagnostic_questions": [
             "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.r128-institution-section-basic",
             "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.q3"
+          ]
+        },
+        {
+          "name": "MIT 开放课程 1.151（选修拓展）",
+          "volume": "Probability and Statistics in Engineering · Application Example 18（Spring 2005）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Application Example 18 · 最大似然",
+          "chapter": "Application Example 18 · 最大似然 · 第2页 · 先核对候选上界能否覆盖样本，再比较似然大小",
+          "location": "印刷第 2 页（PDF第 2 页）。式(3)对同一组独立均匀样本固定观测结果。有观测超过候选上限时联合密度为零；候选能覆盖所有观测时，才比较这些观测密度的乘积。",
+          "reference": "https://ocw.mit.edu/courses/1-151-probability-and-statistics-in-engineering-spring-2005/851e36e17c7659d90fb0435002ff46b3_app18_est_fin.pdf#page=2",
+          "reader": "https://ocw.mit.edu/courses/1-151-probability-and-statistics-in-engineering-spring-2005/resources/app18_est_fin/",
+          "diagnostic_questions": [
+            "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.r193-mit-1151-18-p2-basic",
+            "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.r193-mit-1151-18-p2-transfer"
           ]
         }
       ]
@@ -109629,6 +109659,21 @@
           "diagnostic_questions": [
             "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.ila-p373-basic",
             "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.q4"
+          ]
+        },
+        {
+          "name": "Annales Mathematicae et Informaticae 原刊（选修拓展）",
+          "volume": "Rotation about an arbitrary axis and reflection through an arbitrary plane（卷40，2012）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第3节 任意平面反射",
+          "chapter": "第3节 任意平面反射 · 第184页 · 用偏置平面的单位法向读出反射矩阵与平移项",
+          "location": "印刷第 184 页（PDF第 10 页）。式(3.2)先平移到以镜面点为原点的坐标系，最后平移回来。式(3.3)含由面上点和单位法向共同确定的偏移项。把矩阵作用重写成三维点的法向分量修正，可对照平面中点与方向核验。",
+          "reference": "https://ami.uni-eszterhazy.hu/uploads/papers/finalpdf/AMI_40_from175to186.pdf#page=10",
+          "reader": "https://publikacio.uni-eszterhazy.hu/2681/",
+          "diagnostic_questions": [
+            "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.r193-kovacs-184-basic",
+            "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.r193-kovacs-184-transfer"
           ]
         }
       ]
@@ -482750,6 +482795,108 @@
       "id": "math.find-the-forward-count-needed-for-a-random-walk-with-unequal-step-lengths.bnu7l-probability-p83-transfer",
       "topic": "math.find-the-forward-count-needed-for-a-random-walk-with-unequal-step-lengths",
       "transfer": true
+    },
+    {
+      "id": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.r193-kovacs-184-basic",
+      "topic": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal",
+      "type": "choice",
+      "prompt": "镜面为 x＋y＝4，法向量取 n＝(1,1,0)，点 P＝(5,2,1)。按题给方法，从 P 减去向量 (P−A) 在 n 上的投影的两倍，A 可取 (4,0,0)。像点是哪一个？",
+      "options": [
+        "(2,−1,1)",
+        "(1,−2,1)",
+        "(5,2,−1)",
+        "(−2,−5,1)"
+      ],
+      "correct": 0,
+      "hint": "只减沿 n 的分量。先计算 (P−A)·n 与 n·n。",
+      "feedback": "点积为3，n·n为2，法向投影为(3/2,3/2,0)。减去其两倍得到(2,−1,1)。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.r193-kovacs-184-transfer",
+      "topic": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal",
+      "type": "choice",
+      "prompt": "仍用平面 x＋y＝4，这次用面上另一点 (0,4,7) 作锚点，把法向量改为 (−2,−2,0)。反射程序仍以 (P−A)·n 除以 n·n 后乘 n 求投影。对任意同一输入 P，变化是什么？",
+      "options": [
+        "只把像点的 z 坐标统一增加 7",
+        "反射变成关于原点的反射",
+        "反射像点保持不变",
+        "像点和 P 的距离变成两倍"
+      ],
+      "correct": 2,
+      "hint": "两个锚点之间的差沿镜面；法向量的倍数同时出现在系数和最后乘的方向上。",
+      "feedback": "换面上点不会改变差向量在法向上的投影。法向乘非零常数时，系数反向缩放，投影向量保持。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment.r193-mit-1151-18-p1-basic",
+      "topic": "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment",
+      "type": "choice",
+      "prompt": "设均匀模型的上限为 b，理论均值是 b/2。纸面样本甲为 2、5、8，乙为 1、3、11。仅按一阶矩匹配时，两个上限估计分别是多少？",
+      "options": [
+        "甲估计8，乙估计11",
+        "甲估计5，乙估计5",
+        "甲估计10，乙估计10",
+        "甲估计10，乙估计11"
+      ],
+      "correct": 2,
+      "hint": "比较两组的平均数，先按公式计算，暂不利用样本最大值。",
+      "feedback": "两组样本均值都是5。令 b/2＝5，得到同一个一阶矩估计 b＝10。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment.r193-mit-1151-18-p1-transfer",
+      "topic": "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment",
+      "type": "choice",
+      "prompt": "另一组课堂样本记录为 1、1、10。有人用 b/2＝4 得到 b＝8，随后说「参数为正，因此均匀模型 [0,8] 可解释所有实测值」。怎样复核？",
+      "options": [
+        "矩估计算错，应该直接写样本和12",
+        "矩估计计算成立，但读数10超过上界8，这个参数下的模型无法覆盖该样本",
+        "可接受，因为所有观测都不小于0",
+        "把上界改成8的一半即可覆盖观测"
+      ],
+      "correct": 1,
+      "hint": "除了参数必须为正，还要用哪条记录核验区间上限？",
+      "feedback": "模型只允许 [0,8] 内的观测。虽然 b＝8 满足一阶矩等式，样本里的10仍超出模型支持范围。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.r193-mit-1151-18-p2-basic",
+      "topic": "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed",
+      "type": "choice",
+      "prompt": "独立均匀模型 X∈[0,b] 给出同一组观测 1、3、4。比较候选 b＝5 与 b＝8。二者均能覆盖样本，哪一个的这组数据似然更大？",
+      "options": [
+        "b＝8，因为区间更长",
+        "两者相同，因为使用同一份数据",
+        "不能比较，因为连续模型无密度",
+        "b＝5，因为三次密度乘积 (1/5)³ 大于 (1/8)³"
+      ],
+      "correct": 3,
+      "hint": "候选范围都合适时，每次观测的密度是 1/b。",
+      "feedback": "固定数据且均处在允许区间内，独立样本联合密度为 (1/b)³。候选5给出较大乘积。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.r193-mit-1151-18-p2-transfer",
+      "topic": "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed",
+      "type": "choice",
+      "prompt": "仍比较同一组独立均匀观测 2、3、7 的候选上界 6 与 8。一份表按 (1/b)³ 直接列出两个数，宣称6更支持该数据。哪一步应先改？",
+      "options": [
+        "把6对应的似然记为0，因为实际记录7不在[0,6]；8对应的密度乘积为正",
+        "把样本里的7删掉，保证两个参数都能比较",
+        "把似然全部解释成候选参数的概率",
+        "保留比较结论，区间越小一定越好"
+      ],
+      "correct": 0,
+      "hint": "先在每个候选下检查全部固定观测是否落在允许区间。",
+      "feedback": "在候选6下观测7的密度为0，使联合似然为0。区间[0,8]覆盖全部样本，联合似然大于0。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }
