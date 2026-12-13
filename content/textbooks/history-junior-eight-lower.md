@@ -1,6 +1,6 @@
 # 统编版八年级下册历史逐页选练
 
-本册已登记的 111 个知识点对应 121 个选练入口，分布在 95 个不同印刷页。学习页选择历史、初中、八年级、统编版、八年级下册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial)
+本册已登记的 118 个知识点配有 128 组去重选练，分布在 99 个印刷页。学习页选择历史、初中、八年级、统编版、八年级下册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial)
 
 第 91 页的维和记录和第 104 页的护航记录分别配题，编年表时要核对两类任务的机构与出处。第 144、145 页的学史方法，可练习以基期解释指数，以及在同年并列材料时保留实际能确认的日期。
 
@@ -178,3 +178,17 @@
 | [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/24.jpg) | 分别读出各国人均数据对应的年份 |
 | [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/25.jpg) | 沿图例辨认铁路建设与工业项目分布 |
 | [第 21 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/26.jpg) | 把车辆下线的记录与全年产量分开 |
+
+## 第五单元的建设项目、民生与外交史料
+
+本组在三课中新增七个学习目标。每组含基础题和迁移题。模拟参保和项目记录由题目另给。
+
+| 原课 | 印刷页／国家平台图号 | 可核对的证据 |
+| --- | --- | --- |
+| 第15课 开始全面建设小康社会 | [94／99](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/99.jpg) | 用图注、通车记录和运营材料解释青藏铁路。页首并列有青藏铁路全线通车的日期，和列车驶出昆仑山隧道的照片。题组区分具体地点、工程里程碑与后来使用情况。 |
+| 第15课 开始全面建设小康社会 | [96／101](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/101.jpg) | 用项目凭据追踪新农村建设中的工农与城乡支持。第96页的“相关史事”交代社会主义新农村建设的总体要求和支持方向。题组用课堂示例核对资金、人员和实际服务。 |
+| 第16课 夺取全面建设小康社会新胜利 | [99／104](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/104.jpg) | 用同一阶段资料区分农村医疗覆盖、参保与实际使用。第99页在民生叙述中提到农村合作医疗范围与全国医保建设。题组用模拟档案比较覆盖县数、参保名单和某次实际利用。 |
+| 第16课 夺取全面建设小康社会新胜利 | [100／105](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/105.jpg) | 把家庭交通照片与同口径用车资料配合读。第100页“相关史事”并列自行车和汽车的生活照片，并介绍交通与消费变化。题组用模拟家庭凭据和同口径统计厘清照片和总体证据。 |
+| 第16课 夺取全面建设小康社会新胜利 | [101／106](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/106.jpg) | 用港澳经贸材料区分文件安排和实际使用。第101页载经济支持措施、签署更紧密经贸关系安排及补充协议，并图示一次赴港个人游活动。题组区分文件、适用范围和个案。 |
+| 第16课 夺取全面建设小康社会新胜利 | [103／108](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/108.jpg) | 区分公共文化场所免费开放和实际使用。第103页在“知识拓展”叙述公共文化设施免费开放，并配乡村书屋照片。题组用乡镇开放表、借阅记录等课堂材料核对实施范围。 |
+| 第17课 推进国防军队建设和外交工作 | [106／111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/111.jpg) | 用中非论坛会场与讲话核对不同层次的外交史实。第106页并列中非合作论坛北京峰会圆桌会议图、发言材料及合作叙述。题组用会场、讲话和题给项目凭据核查不同问题。 |

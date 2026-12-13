@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_primary_math_junior_chemistry_geography_and_biology_graph",
+  "latest_verified_batch": "extend_history_document_reading_primary_science_and_biology_record_evidence",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -93087,8 +93087,350 @@
       }
     }
   },
+  "extend_history_document_reading_primary_science_and_biology_record_evidence": {
+    "baseline_commit": "53c9fe120555746eead5f8db7ead75d649b6383b",
+    "previous": {
+      "topics": 25050,
+      "diagnostic_questions": 134996,
+      "links": 36890,
+      "cross_subject_links": 6218
+    },
+    "current": {
+      "topics": 25057,
+      "diagnostic_questions": 135032,
+      "links": 36906,
+      "cross_subject_links": 6226
+    },
+    "activities": 18,
+    "scope": "新版八下历史第五单元、生物资料原页、人教鄂教旧六上科学。",
+    "priority_nine": {
+      "topics": 9021,
+      "paired": 9021,
+      "diagnostic_questions": 100437
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1595,
+      "diagnostic_questions": 7527
+    },
+    "strict_book_gaps_closed": 11,
+    "strict_book_gaps_before": 1394,
+    "strict_book_gaps_after": 1383,
+    "closures_by_subject": {
+      "科学": 8,
+      "生物": 3
+    },
+    "volume_coverage": {
+      "priority_nine": 114,
+      "other_eight": 1269
+    },
+    "sources": {
+      "history": {
+        "proof": {
+          "freeze": "3baaafd469d7acc81989014ca249f4a9eea6ec014fa1bc8b915000fd01d8663b",
+          "append": "1d0f217dfc3f2f34092fb8e45fbb35959d756f288286541b48d4f7076f202149",
+          "verified": "bc4f6cd34c6a737ca1c366417f44338b47f3449c8b047bfb0c739df90617f71a",
+          "activities": 7,
+          "new_questions": 14,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/99.jpg",
+            "printed_page": 94,
+            "file_page": 99,
+            "sha256": "515f8e2de07848233c9dd8c2e8121d1f7a3cc3290798c33cd169d9561714ab3e"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/101.jpg",
+            "printed_page": 96,
+            "file_page": 101,
+            "sha256": "5cc7b5793d10e94e0eafc2486bf51b39b3eedd1e63f52f498baa1fab15410cb3"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/104.jpg",
+            "printed_page": 99,
+            "file_page": 104,
+            "sha256": "52cd38158ad14994bd20540f7b5d67b6777d7865b5ed6c6c6d4946c70ca36e80"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/105.jpg",
+            "printed_page": 100,
+            "file_page": 105,
+            "sha256": "5fdfabde9e8b1fde44a8db76c54159e347a010128944f8177a3376bf79a983c9"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/106.jpg",
+            "printed_page": 101,
+            "file_page": 106,
+            "sha256": "3050531287a5975f798ee4da96085df4bd0ef37e33b70de2b2463f0233a27df8"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/108.jpg",
+            "printed_page": 103,
+            "file_page": 108,
+            "sha256": "63fb4fbe969d9b5f532aaefd83bc1587c115ca3d1cd893e7101935f4b36e64a7"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/111.jpg",
+            "printed_page": 106,
+            "file_page": 111,
+            "sha256": "303804f294830eff8687c4ebbd91d024c36b75c28f3bb27528491889952fc2d1"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "历史",
+            "edition": "统编版",
+            "volume": "八年级下册",
+            "registered_topics": 118,
+            "observation_only": 0,
+            "with_page_reference": 118,
+            "with_page_anchored_practice": 118,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 12,
+        "cross_subject_links": 5
+      },
+      "biology": {
+        "proof": {
+          "freeze": "d54c697cb1ac6599d4e390ff0cf5da0584a3532cee4b17bb2dc18e63c0962f4c",
+          "append": "c1245018f834daae1f1d6242e45c2128db9e751ee506d4c4e9621a75705f2225",
+          "verified": "431ed2a20755f24887e39a41968b935f2b75342d8d2e48b599e9c6b613e0bafb",
+          "activities": 3,
+          "new_questions": 6,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 3
+        },
+        "printed_originals": [
+          {
+            "url": "https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=58",
+            "printed_page": 52,
+            "file_page": 58,
+            "sha256": "2ff1c4f8732ce0e6b1958bf89f2832d0200dd6d12c3f87da2006c6d08399a94c"
+          },
+          {
+            "url": "https://pdixon.stat.iastate.edu/stat571/readings/Lazic%202018%20Replication.pdf#page=1",
+            "printed_page": 1,
+            "file_page": 1,
+            "sha256": "cc3be1d14dd1059d36d0d3f4c108f76e74b1a9dde41b16307bb6833b1d631b07"
+          }
+        ],
+        "unprinted_file_pages": [
+          {
+            "url": "https://isappscience.org/wp-content/uploads/2019/04/FermentedFoods_outline_rev1029.pdf#page=1",
+            "file_page": 1,
+            "sha256": "f1776a64c32fdcd952a4b517f1577e7fe04f219939eca5c054929c6ce768c663"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "国际益生菌和益生元科学协会公众教育读本",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 5,
+            "observation_only": 0,
+            "with_page_reference": 5,
+            "with_page_anchored_practice": 4,
+            "missing_practice_topic_ids": [
+              "biology.biotech-traditional-fermented-food-source-and-quality-claims"
+            ]
+          },
+          {
+            "subject": "生物",
+            "edition": "研究者关于独立重复的统计教学文献",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 4,
+            "observation_only": 0,
+            "with_page_reference": 4,
+            "with_page_anchored_practice": 3,
+            "missing_practice_topic_ids": [
+              "biology.biotech-readout-normalization-positive-negative-and-replication"
+            ]
+          },
+          {
+            "subject": "生物",
+            "edition": "美国环境保护署数据质量教育读本",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 5,
+            "observation_only": 0,
+            "with_page_reference": 5,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": [
+              "biology.biotech-crop-clean-stock-disease-index-and-retesting",
+              "biology.biotech-dna-identification-evidence-in-finished-records",
+              "biology.biotech-microbial-sample-sterility-claims-and-detection-limit"
+            ]
+          }
+        ],
+        "new_links": 3,
+        "cross_subject_links": 3
+      },
+      "science": {
+        "proof": {
+          "freeze": "c7f46ee1b19ef605975d2ed127cdd223017fc91cec09f9e2e337ba1d9fb44b95",
+          "append": "cb753b6ba637db4e55c4a8d893bf770087a64ae6ed844aeeddc6edebc0c02966",
+          "verified": "575b0775dddc2a7ae482f8f7e7f4cae40d5cfff9b253c73003bc693ad1f1d948",
+          "activities": 8,
+          "new_questions": 16,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 8
+        },
+        "printed_originals": [
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=8",
+            "printed_page": 5,
+            "file_page": 8,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=13",
+            "printed_page": 10,
+            "file_page": 13,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=23",
+            "printed_page": 20,
+            "file_page": 23,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=38",
+            "printed_page": 35,
+            "file_page": 38,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=54",
+            "printed_page": 51,
+            "file_page": 54,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=59",
+            "printed_page": 56,
+            "file_page": 59,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=60",
+            "printed_page": 57,
+            "file_page": 60,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=63",
+            "printed_page": 60,
+            "file_page": 63,
+            "sha256": "8eb7a9c1383cbc5ed5d801b0ce6d264e0f3cfee2235b3569b426a089b58a5c1a"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "科学",
+            "edition": "人教/鄂教版（2017课标）",
+            "volume": "六年级上册",
+            "registered_topics": 21,
+            "observation_only": 0,
+            "with_page_reference": 21,
+            "with_page_anchored_practice": 16,
+            "missing_practice_topic_ids": [
+              "science.connected-water-cycle-route",
+              "science.evaporation-wet-dry-thermometer-comparison",
+              "science.feedback-check-target-level-loop",
+              "science.leak-rate-water-conservation-model",
+              "science.volume-saltwater-freshwater-subsets"
+            ]
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 0
+      }
+    },
+    "new_topics": 7,
+    "new_questions": 36,
+    "new_links": 16,
+    "cross_subject_links": 8,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 36
+    },
+    "retained_source_scope": "按同版教材与教学指南的可核印刷页验收。",
+    "verification": {
+      "release_sha256": "e11299fd79282a14242d9f07b7bf0e34a21010f37024c0e796e30b23560f032d",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 322,
+        "interrupted": 18,
+        "edges": 16,
+        "activities": 18,
+        "correct_grades": 72,
+        "incorrect_grades_with_feedback": 36,
+        "completed_corrected_retries": 18,
+        "resumed_after_restart": 18,
+        "browser_graded": 36,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 18,
+        "browser_history_resumed": 18,
+        "separate_platform_and_direct_url": 18,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 18,
+        "grades": 36,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 0,
+        "proof_sha256": "8aa4c56b9aed1fa6591ae03e2b13aa349599fbf3523e719c53a4c5737296feb8"
+      },
+      "sqlite_completed": 72,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r186-qa-run-20261213-024310-047821\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 16,
+      "cross_subject_browser_checks": 8,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 8,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    },
+    "corrected_existing_sources": [
+      {
+        "topic": "biology.microbes-distribution-detection-limits",
+        "previous_reference": "https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=21",
+        "reference": "https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=58",
+        "selector_kept": "Data Quality Assessment: A Reviewer’s Guide · non-detects",
+        "question_ids": [],
+        "original_sha256": "2ff1c4f8732ce0e6b1958bf89f2832d0200dd6d12c3f87da2006c6d08399a94c",
+        "verified_printed_page": 52,
+        "verified_pdf_page": 58
+      }
+    ]
+  },
   "next_focus": {
-    "subject": "优先九科登记 9,014 个知识点，9,014 个已有同页基础和迁移题。按版本和册次计，九科仍有 117 处待配，其余八科另有 875 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 9,021 个知识点，9,021 个已有同页基础和迁移题。按版本和册次计，九科仍有 114 处待配，其余八科另有 873 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

@@ -37,6 +37,16 @@
 | 机构配套案例 | [资料印刷第 16 页 · 手册第16页提出精密度、可比性、完整性及测量范围。练习另给食品批号、单位和事先约定的判读规则。](https://19january2021snapshot.epa.gov/sites/static/files/2019-03/documents/508_csqapphandbook_3_5_19_mmedits.pdf#page=17) | 用已定质量标准判断食品批次数据的适用性 |
 | 机构配套案例 | [资料印刷第 16 页 · 手册第16页给出数据完整性的判断口径。练习另给校园照片格与计划观察数，区分零记录、缺失与重叠。](https://19january2021snapshot.epa.gov/sites/static/files/2019-03/documents/508_csqapphandbook_3_5_19_mmedits.pdf#page=17) | 用模拟符号汇总辨认可计数、重叠与缺失记录 |
 
+## 从成品说明和观察台账判断证据范围
+
+这些资料用课堂虚构成品卡和记录表练习读证据。每项按原件区分已出现的变化、重复记录或报告范围。
+
+| 学习任务 | 资料原页 |
+| --- | --- |
+| 区分成分转变与外加成分 | [国际益生菌和益生元科学协会公众教育读本 · PDF文件第1页](https://isappscience.org/wp-content/uploads/2019/04/FermentedFoods_outline_rev1029.pdf#page=1) |
+| 从档案编号核对独立来源 | [研究者关于独立重复的统计教学文献 · 印刷第1页](https://pdixon.stat.iastate.edu/stat571/readings/Lazic%202018%20Replication.pdf#page=1) |
+| 区分低于检出界限与没有记录 | [美国环境保护署数据质量教育读本 · 印刷第52页](https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=58) |
+
 ## 成品流程图的物料去向
 
 | 活动所在的栏目 | 来源位置 | 知识点 |

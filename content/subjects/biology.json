@@ -2482,8 +2482,8 @@
           "grade": 7,
           "unit": "机构配套案例",
           "chapter": "Data Quality Assessment: A Reviewer’s Guide · non-detects",
-          "location": "Data Quality Assessment: A Reviewer’s Guide · non-detects · PDF第21页 · 解释已完成检测的检出界限，把低于该界限、未取样和确认不存在分别记录。",
-          "reference": "https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=21"
+          "location": "印刷第52页（PDF文件第58页）。原文附录在化学测量示例中说明，低于检测限的结果只能将未知值限制在对应范围。题面改用虚构展板的甲类标记记录，另区分未留档与已有低于界限的报告。",
+          "reference": "https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=58"
         },
         {
           "name": "人教版（2022课标）",
@@ -2508,6 +2508,21 @@
           "diagnostic_questions": [
             "biology.microbes-distribution-detection-limits.book-page-basic",
             "biology.microbes-distribution-detection-limits.q3"
+          ]
+        },
+        {
+          "name": "美国环境保护署数据质量教育读本",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 7,
+          "unit": "机构配套案例",
+          "chapter": "Data Quality Assessment: A Reviewer’s Guide · non-detects · 印刷第52页（PDF文件第58页） · 区分低于检出界限与没有记录",
+          "location": "印刷第52页（PDF文件第58页）。原文附录在化学测量示例中说明，低于检测限的结果只能将未知值限制在对应范围。题面改用虚构展板的甲类标记记录，另区分未留档与已有低于界限的报告。",
+          "reference": "https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=58",
+          "band": "初中",
+          "reader": "https://www.epa.gov/quality/guidance-data-quality-assessment",
+          "diagnostic_questions": [
+            "biology.microbes-distribution-detection-limits.r187-epa-below-reporting-limit-basic",
+            "biology.microbes-distribution-detection-limits.r187-epa-below-reporting-limit-transfer"
           ]
         }
       ]
@@ -24961,6 +24976,21 @@
             "biology.biotech-fermentation-metabolic-transformation-versus-physical-mixing.q1",
             "biology.biotech-fermentation-metabolic-transformation-versus-physical-mixing.q3"
           ]
+        },
+        {
+          "name": "国际益生菌和益生元科学协会公众教育读本",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "Fermented foods 图解 · 原件无印刷页码（PDF文件第1页） · 区分成分转变与外加成分",
+          "location": "原件无印刷页码（PDF文件第1页）。该图解用乳成分转化说明发酵，并把经发酵的食品与直接用醋浸泡的未发酵例子分列。题中用虚构成品标签和比较数据，不用图解当作成品配方。",
+          "reference": "https://isappscience.org/wp-content/uploads/2019/04/FermentedFoods_outline_rev1029.pdf#page=1",
+          "band": "高中",
+          "reader": "https://isappscience.org/wp-content/uploads/2019/04/FermentedFoods_outline_rev1029.pdf",
+          "diagnostic_questions": [
+            "biology.biotech-fermentation-metabolic-transformation-versus-physical-mixing.r187-isapp-food-contrast-basic",
+            "biology.biotech-fermentation-metabolic-transformation-versus-physical-mixing.r187-isapp-food-contrast-transfer"
+          ]
         }
       ]
     },
@@ -26169,6 +26199,21 @@
           "diagnostic_questions": [
             "biology.biotech-cell-batch-passage-and-comparability-records.certificate-two-order-numbers",
             "biology.biotech-cell-batch-passage-and-comparability-records.certificate-history-missing"
+          ]
+        },
+        {
+          "name": "研究者关于独立重复的统计教学文献",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "What exactly is N? · experimental units and observational units · 印刷第1页（PDF文件第1页） · 从档案编号核对独立来源",
+          "location": "印刷第1页（PDF文件第1页）。原文摘要区分所研究的单位和观察单位，指出对同一单位反复观察不能增加独立样本数。题目只使用虚构的来源编号、读图和台账记录。",
+          "reference": "https://pdixon.stat.iastate.edu/stat571/readings/Lazic%202018%20Replication.pdf#page=1",
+          "band": "高中",
+          "reader": "https://doi.org/10.1371/journal.pbio.2005282",
+          "diagnostic_questions": [
+            "biology.biotech-cell-batch-passage-and-comparability-records.r187-lazic-independent-units-basic",
+            "biology.biotech-cell-batch-passage-and-comparability-records.r187-lazic-independent-units-transfer"
           ]
         }
       ]
@@ -41436,6 +41481,24 @@
       "unlocks": "biology.ecology-population-time-series-replicates-and-sampling-aperture",
       "strength": "helpful",
       "reason": "先看同一口径下的平均值和各次记录的离散程度，再核对生态模拟是否有多条独立的时间序列和一致的观察时间窗。"
+    },
+    {
+      "prerequisite": "chemistry.classify-each-stage-with-verified-composition-or-state-evidence",
+      "unlocks": "biology.biotech-fermentation-metabolic-transformation-versus-physical-mixing",
+      "strength": "helpful",
+      "reason": "先用每一段的成分证据区分添加和物质转变，再比较食品说明中外加成分和代谢生成物各有何证据。"
+    },
+    {
+      "prerequisite": "math.paired-separate-data-by-independent-group-when-evaluating-predictions-for-unseen-objects",
+      "unlocks": "biology.biotech-cell-batch-passage-and-comparability-records",
+      "strength": "helpful",
+      "reason": "先用对象标识归并同一来源的重复测量，再按台账比较读数次数与独立来源数。"
+    },
+    {
+      "prerequisite": "biology.microbes-distribution-detection-limits",
+      "unlocks": "geography.qgis-query-null-zero-and-reproducible-subsets",
+      "strength": "helpful",
+      "reason": "先按观测说明区分有低于报告限的记录、明确为零和未留记录，再在地块属性查询中分别保留这些状态。"
     }
   ],
   "questions": [
@@ -87561,6 +87624,102 @@
       "correct": 0,
       "hint": "先核对人数来自哪个集合，再核对条目和记录时点。",
       "feedback": "两地的分子与分母都应对应同一个年龄组、同一条目和同一时点。这能让覆盖率比较有相同口径。"
+    },
+    {
+      "id": "biology.biotech-fermentation-metabolic-transformation-versus-physical-mixing.r187-isapp-food-contrast-basic",
+      "topic": "biology.biotech-fermentation-metabolic-transformation-versus-physical-mixing",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一张课堂成品卡记录：甲的不发酵食品直接加入含酸配料；乙的记录表称原有成分减少，并出现起初未记录的新成分。依照原图解区分直接酸化与发酵转化，哪项判断更合适？",
+      "options": [
+        "甲更能支持成分在食品自身发生转化，因为口味是酸的",
+        "乙的前后成分记录更能支持有成分转化；外加酸成分的记录说明另一种来源",
+        "两份都能仅凭成品口味确认有相同的代谢过程"
+      ],
+      "correct": 1,
+      "hint": "把外部加进的成分和原有成分发生变化的记录区分开。",
+      "feedback": "外加含酸配料可以改变味道。原有成分减少和此前没有的成分出现，是成分转化的较直接线索。"
+    },
+    {
+      "id": "biology.biotech-fermentation-metabolic-transformation-versus-physical-mixing.r187-isapp-food-contrast-transfer",
+      "topic": "biology.biotech-fermentation-metabolic-transformation-versus-physical-mixing",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "虚构档案A和B成品同样偏酸。A只有成品酸味评价；B有原料清单和前后两期得到的成分记录，且记载期间没有加入新的酸性配料。若要说明产品成分出现过转变，哪种用法合适？",
+      "options": [
+        "优先看B的前后记录，并把结论限定在被记录的成分和样本",
+        "A与B酸味相似，所以已证明过程完全相同",
+        "A缺原料表，所以可以确定它完全没有成分变化"
+      ],
+      "correct": 0,
+      "hint": "比较两份档案各能核对到哪一段变化。",
+      "feedback": "B提供前后记录和配料变动信息，可以为该样本的成分变化提供佐证。A的感官评价只描述成品。"
+    },
+    {
+      "id": "biology.biotech-cell-batch-passage-and-comparability-records.r187-lazic-independent-units-basic",
+      "topic": "biology.biotech-cell-batch-passage-and-comparability-records",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "老师给的是现成的照片台账。档案甲记了6张照片，都来自编号A。档案乙只有3张照片，分别来自3个独立来源编号。要核对能代表多少个独立来源，哪句最准确？",
+      "options": [
+        "甲有6个独立来源，乙有3个",
+        "两档案的独立来源数由照片清晰程度决定",
+        "甲有1个独立来源，乙有3个"
+      ],
+      "correct": 2,
+      "hint": "先数不同来源的编号，再数照片。",
+      "feedback": "同一编号反复拍照能补充对这一来源的观察。乙的三张各对应一个独立来源。"
+    },
+    {
+      "id": "biology.biotech-cell-batch-passage-and-comparability-records.r187-lazic-independent-units-transfer",
+      "topic": "biology.biotech-cell-batch-passage-and-comparability-records",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "虚构资料表有两张来源编号都写A的完整部位照片，另有两张来源栏空白。一份展板要写“共比较了四个独立来源”。先怎样核查？",
+      "options": [
+        "原样写四个，把同一来源的多张照片理解为独立来源",
+        "只确认已能追溯的来源，把两张不明来源的照片单独列出，找到原始编号后再计数",
+        "把两张空白照片都归给A，写成所有照片确定来自同一来源"
+      ],
+      "correct": 1,
+      "hint": "把重复记录和来源未标明的记录分开。",
+      "feedback": "目前可确认的只有编号A。空白照片需要追溯来源，才能决定是否增加独立来源数。"
+    },
+    {
+      "id": "biology.microbes-distribution-detection-limits.r187-epa-below-reporting-limit-basic",
+      "topic": "biology.microbes-distribution-detection-limits",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "模拟展板的甲栏写“已完成判读，结果低于这次的记录界限”；乙栏写“没有取到这格的记录”。哪一项区分正确？",
+      "options": [
+        "甲有一个受界限约束的记录，乙没有这一格的观测结果",
+        "甲、乙都记录到精确的零",
+        "甲低于界限就表示乙也一定低于界限"
+      ],
+      "correct": 0,
+      "hint": "哪一栏已经做过记录，哪一栏还缺观察？",
+      "feedback": "甲的记录限定了这一格已知的范围。乙缺少记录，现有表无法对这一格给出相同判断。"
+    },
+    {
+      "id": "biology.microbes-distribution-detection-limits.r187-epa-below-reporting-limit-transfer",
+      "topic": "biology.microbes-distribution-detection-limits",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "自编审核表含三处结果：A在当前界限下有明确观察记录，B在这一界限下低于报告线，C没有记录。小组拟写“只有A存在甲类标记”。怎样改写更合适？",
+      "options": [
+        "把B和C都填为0后保留原说法",
+        "分别写A已报告、B低于本次报告线、C缺记录，并注明本表范围",
+        "把B当作缺记录，把C当作已观察但低于线"
+      ],
+      "correct": 1,
+      "hint": "已有可判读记录、低于报告线和缺项分别允许说明什么？",
+      "feedback": "报告应分开保留三种证据。B的结果有界限，C的情况未知，只有A有这次显示的正记录。"
     }
   ]
 }

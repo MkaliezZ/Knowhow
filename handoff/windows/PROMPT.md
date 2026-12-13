@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,014 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 117 个缺口。其余八门普通学科有 875 个在库点待配，其中艺术有 307 个，科学有 121 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,021 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 114 个缺口。其余八门普通学科有 873 个在库点待配，其中艺术有 307 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+历史、生物、科学增加 18 个选练入口。八下历史对照教材照片、图文和文件，核查交通、社会生活与公共服务的证据。生物按公开原件核对成品说明、重复观察和低于报告限的记录。小学科学对照同版原页，练观察比较、分类及运行记录。新增 7 个知识点、36 道诊断题和 16 条图谱关系，其中 8 条跨学科。补齐已登记的 11 处册次题组缺口。 [新版八下历史第五单元](../../content/textbooks/history-junior-eight-lower.md) · [生物资料原页](../../content/textbooks/biology-senior-project-records.md) · [人教鄂教旧六上科学](../../content/textbooks/science-pep-hubei-grade6-upper-legacy.md)
 
 数学、地理、化学、生物增加 16 个选练入口。四上数学在原页练平行四边形的分割和梯形的判定。八上地理用教材图表和地图对照矿产、海洋资源及环境。九下化学从原页区分预测与观察，核查回收记录、装置边界及溶质粒子。高中生物从八上跨册读图复核统计口径，同时增加通往数学和地理的关系。新增 15 个知识点、32 道诊断题和 37 条图谱关系，其中 23 条跨学科。补齐已登记的 1 处册次题组缺口。 [人教四上数学图形练习](../../content/textbooks/math-primary-pep-four-upper.md) · [人教八上地理资源](../../content/textbooks/geography-junior-pep-eight-upper.md) · [人教九下化学原页](../../content/textbooks/chemistry-junior-pep-nine-lower.md) · [高中生物跨册与图谱](../../content/textbooks/biology-senior-project-records.md)
 
