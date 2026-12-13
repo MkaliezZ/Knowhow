@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_legacy_science_practice_and_within_subject_graphs",
+  "latest_verified_batch": "extend_legacy_science_grade_five_and_subject_graphs",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -81933,8 +81933,400 @@
       "checked_utc": "2026-12-12T23:59:57.798213+00:00"
     }
   },
+  "extend_legacy_science_grade_five_and_subject_graphs": {
+    "baseline_commit": "402b62f5604195c11f0e8483ca24866804e58db3",
+    "previous": {
+      "topics": 24771,
+      "diagnostic_questions": 134006,
+      "links": 35585,
+      "cross_subject_links": 5817
+    },
+    "current": {
+      "topics": 24771,
+      "diagnostic_questions": 134006,
+      "links": 35694,
+      "cross_subject_links": 5832
+    },
+    "activities": 15,
+    "scope": "科学五上补同版原页题组，语文和英语补同科图谱。",
+    "priority_nine": {
+      "topics": 8735,
+      "paired": 8735,
+      "diagnostic_questions": 99771
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1523,
+      "diagnostic_questions": 7167
+    },
+    "strict_book_gaps_closed": 15,
+    "strict_book_gaps_before": 1635,
+    "strict_book_gaps_after": 1620,
+    "closures_by_subject": {
+      "科学": 15
+    },
+    "volume_coverage": {
+      "priority_nine": 153,
+      "other_eight": 1467
+    },
+    "sources": {
+      "science": {
+        "proof": {
+          "freeze": "bd9de414562f07b280f59a66982de85c63c6b8a306279548dc5990fd4a0fe452",
+          "append": "fc04c7617498fd6a8df809ebc183bba3615b12aec68183cbef473f622fdf9b12",
+          "verified": "538abae00447f958a2b5b5b9f27f923f5a541c353c69db6a7e81e46cc102817e",
+          "activities": 15,
+          "new_questions": 0,
+          "reused_questions": 30,
+          "closed_existing_book_gaps": 15
+        },
+        "printed_originals": [
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=7",
+            "printed_page": 4,
+            "file_page": 7,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=10",
+            "printed_page": 7,
+            "file_page": 10,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=13",
+            "printed_page": 10,
+            "file_page": 13,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=24",
+            "printed_page": 21,
+            "file_page": 24,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=28",
+            "printed_page": 25,
+            "file_page": 28,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=38",
+            "printed_page": 35,
+            "file_page": 38,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=41",
+            "printed_page": 38,
+            "file_page": 41,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=50",
+            "printed_page": 47,
+            "file_page": 50,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=51",
+            "printed_page": 48,
+            "file_page": 51,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=53",
+            "printed_page": 50,
+            "file_page": 53,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=54",
+            "printed_page": 51,
+            "file_page": 54,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=55",
+            "printed_page": 52,
+            "file_page": 55,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=57",
+            "printed_page": 54,
+            "file_page": 57,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=61",
+            "printed_page": 58,
+            "file_page": 61,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          },
+          {
+            "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=67",
+            "printed_page": 64,
+            "file_page": 67,
+            "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "科学",
+            "edition": "人教/鄂教版（2017课标）",
+            "volume": "五年级上册",
+            "registered_topics": 22,
+            "observation_only": 0,
+            "with_page_reference": 22,
+            "with_page_anchored_practice": 15,
+            "missing_practice_topic_ids": [
+              "science.hygiene-classroom-paper-scenario",
+              "science.layer-order-disturbance-check",
+              "science.light-level-falloff-same-sensor",
+              "science.material-thermal-insulation",
+              "science.mirror-image-depth-symmetric-model",
+              "science.prepared-micrograph-current-vs-independent-motion",
+              "science.prototype-before-after-same-test"
+            ]
+          }
+        ],
+        "new_links": 30,
+        "cross_subject_links": 15
+      },
+      "chinese": {
+        "proof": {
+          "freeze": "208c311c56f94c6d6882f052270badbb3a535c8079313093a0b5252b04d21f21",
+          "append": "8f1611e985556947c07ceb2ad7232c4bb297df34b7a1be9f029b5e5ab0a3153d",
+          "verified": "e0a8599b274b60d046be0a739d8470db6e6085ce498bc42b86f2fd52cab30e20",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 51,
+        "cross_subject_links": 0
+      },
+      "english": {
+        "proof": {
+          "freeze": "25289192a64e799f2e160b48de81927bec4cffc640391e41460f0ec7f8226b6f",
+          "append": "ba9e68afd5885f18fd0004aeb3b46ea105bb1680319299e5406a5231c608ad34",
+          "verified": "7a5f19d066dbd11d758c323900ae495008877ef9a61ae8609a7463ef9779cc42",
+          "activities": 0,
+          "new_questions": 0,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [],
+        "new_links": 28,
+        "cross_subject_links": 0
+      }
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 109,
+    "cross_subject_links": 15,
+    "reused_questions": 30,
+    "question_types": {
+      "choice": 30
+    },
+    "retained_source_scope": "科学旧版全册字节与固定存档核对，册次依据独立书目及课程目录确认。图谱两端有对应的教材位置与题组。",
+    "verification": {
+      "release_sha256": "8b7ed0e94feea3d5e71fb8eb890516404ecd77a2c7e00837dc4ca422899c8f4f",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 300,
+        "interrupted": 15,
+        "edges": 30,
+        "activities": 15,
+        "correct_grades": 60,
+        "incorrect_grades_with_feedback": 30,
+        "completed_corrected_retries": 15,
+        "resumed_after_restart": 15,
+        "browser_graded": 30,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 15,
+        "browser_history_resumed": 15,
+        "separate_platform_and_direct_url": 15,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 16,
+        "grades": 32,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "23228307c3b1134d3e163b8efa6e76e56f94b1e13777675f605d2dec3cf8356d"
+      },
+      "sqlite_completed": 64,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r150-qa-run-20261212-161906-273994\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 109,
+      "cross_subject_browser_checks": 15,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 2,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    },
+    "within_subject_graph": {
+      "status": "passed",
+      "baseline": "402b62f5604195c11f0e8483ca24866804e58db3",
+      "existing_topics_questions_sources_preserved": true,
+      "prior_edges_preserved": true,
+      "prerequisite_order_valid": true,
+      "graph_connected": true,
+      "cross_subject_count_unchanged": true,
+      "added_links": 79,
+      "topics_gaining_same_subject_path": 79,
+      "subjects": {
+        "chinese": {
+          "subject": "语文",
+          "source_files_sha256": {
+            "r150_chinese_grade_four_routes.txt": "421c9bb698f0d8a80fb1479c40e2d40f371581966b76c4a2a018ce3f27251777",
+            "r150_chinese_grade_five_routes.txt": "3561ff2105f58bb4f59e371caf08b4999481d00bc5064bf837e0047c77a27c51",
+            "r150_chinese_grade_six_routes.txt": "0db0f67139ed97d2dbf3a0f0f3871bae58aea0ea71652e5d6cc73633dec18bd3"
+          },
+          "newly_linked": [
+            "chinese.check-scenic-description-against-a-supporting-map",
+            "chinese.choose-background-information-that-explains-a-text-detail",
+            "chinese.choose-still-or-moving-details-for-a-place-in-time",
+            "chinese.combine-a-scene-overview-with-representative-detail",
+            "chinese.comfort-someone-by-acknowledging-a-specific-feeling",
+            "chinese.compare-familiar-and-distant-scenes-to-read-attachment",
+            "chinese.compare-literary-and-factual-descriptions-of-the-same-object",
+            "chinese.compare-personal-impressions-across-stargazing-settings",
+            "chinese.compare-reading-methods-by-purpose-and-result",
+            "chinese.compress-an-elapsed-period-without-losing-the-turn",
+            "chinese.curate-a-growth-album-around-readable-sections-and-evidence",
+            "chinese.describe-script-evidence-using-stroke-and-structure",
+            "chinese.expand-a-brief-plot-with-evidence-compatible-details",
+            "chinese.explain-a-customs-good-wish-through-a-sound-or-symbol",
+            "chinese.explain-an-unfamiliar-scale-with-a-matched-reference",
+            "chinese.explain-repeatable-success-by-checking-its-cause",
+            "chinese.explain-steady-progress-through-sequence-and-pauses",
+            "chinese.explain-what-a-written-exaggeration-makes-stand-out",
+            "chinese.explain-why-a-substitute-quantity-solves-a-described-problem",
+            "chinese.follow-changing-reference-in-a-chain-of-comparisons",
+            "chinese.form-reading-questions-from-three-distinct-angles",
+            "chinese.give-a-short-news-brief-with-attribution-and-a-separate-opinion",
+            "chinese.guide-a-visit-from-landmarks-and-listener-questions",
+            "chinese.infer-a-family-value-from-recurring-verifiable-actions",
+            "chinese.infer-a-speakers-ideals-from-an-objects-depiction-in-a-poem",
+            "chinese.keep-an-environmental-conclusion-within-the-evidence",
+            "chinese.mark-emphasis-and-pause-to-deliver-a-reasoned-short-speech",
+            "chinese.outline-imagined-changes-from-one-known-local-feature",
+            "chinese.reconstruct-a-choice-from-narrative-constraints",
+            "chinese.relay-a-notice-with-the-listener-and-all-current-details",
+            "chinese.repeat-a-friends-reason-before-proposing-a-shared-plan",
+            "chinese.report-an-amount-with-its-unit-range-and-referent",
+            "chinese.retell-a-scientific-change-with-its-evidence-and-qualifiers",
+            "chinese.revise-a-request-after-identifying-a-listeners-concern",
+            "chinese.select-relevant-document-parts-by-a-stated-reading-purpose",
+            "chinese.separate-an-observation-from-what-it-cannot-yet-establish",
+            "chinese.separate-folklore-explanation-from-checkable-observation",
+            "chinese.show-a-trait-by-changing-witness-reactions",
+            "chinese.summarize-a-whole-book-through-its-main-turns",
+            "chinese.support-a-pets-mixed-characteristics-with-actions-in-two-settings",
+            "chinese.support-an-opinion-and-respond-to-a-different-view",
+            "chinese.tell-felt-duration-apart-from-clock-duration-in-a-story",
+            "chinese.test-two-unqualified-claims-in-the-same-case",
+            "chinese.trace-one-question-through-a-childrens-science-book",
+            "chinese.track-a-moving-scene-with-distance-and-sound",
+            "chinese.turn-a-textual-intention-into-stageable-action",
+            "chinese.write-a-cartoon-inference-from-visible-evidence",
+            "chinese.write-a-colour-change-with-its-light-and-position",
+            "chinese.write-an-invention-idea-through-a-need-and-labeled-parts",
+            "chinese.write-one-proposal-with-a-checkable-action-and-audience",
+            "chinese.write-reproducible-instructions-with-checkable-results"
+          ],
+          "new_same_subject_links": 51,
+          "by_grade": {
+            "4": 19,
+            "5": 17,
+            "6": 15
+          },
+          "fully_linked_registered_grades": [
+            4,
+            5,
+            6
+          ],
+          "freeze_sha256": "208c311c56f94c6d6882f052270badbb3a535c8079313093a0b5252b04d21f21"
+        },
+        "english": {
+          "subject": "英语",
+          "source_files_sha256": {
+            "r150_english_grade_eight_routes.txt": "7c7848a20d4762045aa588ea7990af75f6f5fc5d0541f5d22c3a6ce51db0055f"
+          },
+          "newly_linked": [
+            "english.ask-how-long-how-soon-or-how-often-for-the-needed-answer",
+            "english.attribute-an-art-opinion-and-its-evidence-in-english",
+            "english.build-an-english-festival-encyclopaedia-entry-from-sourced-fields",
+            "english.compare-money-forms-by-exchange-and-storage-constraint",
+            "english.degree-too-enough-threshold",
+            "english.design-a-neutral-english-questionnaire-with-a-clear-time-window",
+            "english.distinguish-a-force-and-gravity-in-an-english-observation",
+            "english.distinguish-an-english-tradition-account-from-dated-evidence",
+            "english.explain-a-seasonal-practice-from-local-observations",
+            "english.hear-a-nature-guide-separate-measurement-from-opinion",
+            "english.hear-a-volunteer-appeal-and-check-the-requested-role",
+            "english.identify-a-change-to-english-practice-and-check-it-in-a-matched-task",
+            "english.identify-which-detail-an-english-adverbial-adds-and-where-it-applies",
+            "english.infer-next-programme-topic-from-an-english-rhetorical-introduction",
+            "english.interpret-local-sorting-instructions-and-reduction",
+            "english.interpret-online-safety-notice-by-sender-and-sharing-scope",
+            "english.label-celestial-objects-by-english-name-and-class",
+            "english.match-an-english-chart-type-to-its-communicative-purpose",
+            "english.match-an-english-online-rule-to-the-information-at-risk",
+            "english.read-a-chinese-script-exhibit-separate-sign-style-and-attribution",
+            "english.read-an-english-clock-time-and-keep-the-part-of-day",
+            "english.read-an-english-fraction-and-mixed-number",
+            "english.read-an-english-percentage-with-its-reference-group",
+            "english.read-an-english-savings-record-separate-deposit-interest-and-balance",
+            "english.read-celsius-and-minus-sign-in-an-english-weather-record",
+            "english.read-shopping-offers-with-eligibility-and-final-payment",
+            "english.separate-invention-and-discovery-in-an-english-timeline",
+            "english.trace-a-digital-product-complaint-to-a-checkable-next-step"
+          ],
+          "new_same_subject_links": 28,
+          "by_grade": {
+            "8": 28
+          },
+          "fully_linked_registered_grades": [
+            8
+          ],
+          "freeze_sha256": "25289192a64e799f2e160b48de81927bec4cffc640391e41460f0ec7f8226b6f"
+        }
+      },
+      "formally_frozen": true,
+      "checked_utc": "2026-12-13T00:12:00.392810+00:00"
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,735 个知识点，8,735 个已有同页基础和迁移题。按版本和册次计，九科仍有 153 处待配，其余八科另有 948 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,735 个知识点，8,735 个已有同页基础和迁移题。按版本和册次计，九科仍有 153 处待配，其余八科另有 945 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
