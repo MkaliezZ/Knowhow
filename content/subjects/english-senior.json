@@ -61570,6 +61570,21 @@
             "english.money-offer-read-fee-deposit-refund-and-cost-scenarios.r175-basic",
             "english.money-offer-read-fee-deposit-refund-and-cost-scenarios.r175-transfer"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "必修第三册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "Unit 5 The Value of Money",
+          "chapter": "Unit 5 The Value of Money · Reading for Writing · 区分票面金额、返还款与费用 · 第56页",
+          "location": "印刷第 56 页（国家平台第 63 图）。裁缝店的台词分别交代付款时点、给出的钞票和 Henry 要的找零。基础题核对钞票票面额、找零和衣服最终费用所指。票务租用卡中的另收项目、可退押金、退款条件和金额来自原创题设。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/63.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bf54b36f-4c75-4c91-8b9c-53ce15e4f903&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.money-offer-read-fee-deposit-refund-and-cost-scenarios.pep-original-bridge-money-basic",
+            "english.money-offer-read-fee-deposit-refund-and-cost-scenarios.pep-original-bridge-money-transfer"
+          ]
         }
       ]
     },
@@ -348340,6 +348355,40 @@
       "correct": 2,
       "hint": "先收窄到来源实际谈到的人家，再注明谁在讲。",
       "feedback": "改写保留阿姨讲到的购买原因和这一户家庭的范围，没有扩大为其他家庭的共同经历。"
+    },
+    {
+      "id": "english.money-offer-read-fee-deposit-refund-and-cost-scenarios.pep-original-bridge-money-basic",
+      "topic": "english.money-offer-read-fee-deposit-refund-and-cost-scenarios",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "原页裁缝店情节里，Henry递出一张钞票，随后主动询问找零。核对账目时，哪项整理有原页的付款线索支持？",
+      "options": [
+        "The face value of the note is the cost of the coat.",
+        "The change is the portion to be given back from the amount tendered. The scene does not show all the figures needed to work out the final cost.",
+        "The shop is refunding a security deposit specified on the page.",
+        "The coat is free because Henry asked to pay later."
+      ],
+      "correct": 1,
+      "hint": "找零、衣服价款和付款时间是三个字段。找零不说明还了押金。",
+      "feedback": "钞票的票面额是交付金额的面值，找零用于归还多交的部分。原页未写明最后核算的全部数字，因此不能把钞票面值直接当作衣服价款。"
+    },
+    {
+      "id": "english.money-offer-read-fee-deposit-refund-and-cost-scenarios.pep-original-bridge-money-transfer",
+      "topic": "english.money-offer-read-fee-deposit-refund-and-cost-scenarios",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课后原创租用卡写道 “Room fee: $24. Setup fee: $6. Deposit: $18, returned only if the key is back by 6 p.m. Pay all three at collection.” 哪项对付款和最终费用的说明准确？",
+      "options": [
+        "Pay $30 now. The final cost is always $48.",
+        "Pay $48 now. The final cost is always $30.",
+        "Pay $42 now. The final cost is $24 if the key is returned on time.",
+        "Pay $48 now. The final cost is $30 with an on-time return and $48 with a late return."
+      ],
+      "correct": 3,
+      "hint": "领取时把三项相加。最终费用要看钥匙归还时是否满足退款条件。",
+      "feedback": "领取时付 24＋6＋18＝48 美元。按时还钥匙可退回 18 美元，最终 30 美元；逾时不退，最终 48 美元。"
     }
   ]
 }

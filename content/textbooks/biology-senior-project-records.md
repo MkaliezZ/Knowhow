@@ -85,3 +85,9 @@
 ## 公共登记数据中的分组与分母
 
 在「高中 → 12 年级 → 人教版（高中选修跨册阅读）→ 八年级上册」选择「按同一年龄组与条目核对登记覆盖率」。第48页图4-29中的程序表按年龄和条目分列。课堂用虚构登记表核对参与统计的群体、完成数和时点。 [教材原页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29010d-b2f0-4bf0-9e05-e311168cd929.t/zh-CN/1787023040802/transcode/image/53.jpg)
+
+## 作息记录与生命伦理原页选练
+
+高三在「必修1 分子与细胞」的跨册阅读选「按同日型比较作息记录」。原页讲比较条件，题内两班日记为虚构，按日型分层并核对已记录天数。 [印刷第78页／PDF第87页](https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=87)
+
+高二在「联合国教科文组织生命伦理原始资料」选「核查自愿与受益机会」，对照原件检视虚构调查中的个人选择、保护及成果共享。 [印刷第77页](https://bioethics.org.gr/wp-content/uploads/2024/04/universal-declaration-on-bioethics-and-human-rights.pdf#page=4) · [印刷第78页](https://bioethics.org.gr/wp-content/uploads/2024/04/universal-declaration-on-bioethics-and-human-rights.pdf#page=5) · [联合国教科文组织公示原文](https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights)

@@ -27708,6 +27708,21 @@
             "biology.biotech-assisted-reproduction-ethics-consent-and-welfare.evidence-consent-basic",
             "biology.biotech-assisted-reproduction-ethics-consent-and-welfare.evidence-consent-transfer"
           ]
+        },
+        {
+          "name": "联合国教科文组织生命伦理原始资料",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "世界生命伦理与人权宣言第6、8、10及15条 · 印刷第77–78页 · 核查自愿与受益机会",
+          "location": "印刷第77页（所链接影印PDF文件第4页），并读印刷第78页（PDF第5页）。原件第6、8、10、15条提供知情同意、保护、平等和分享成果的原则。配题另给虚构调查供课堂讨论。",
+          "reference": "https://bioethics.org.gr/wp-content/uploads/2024/04/universal-declaration-on-bioethics-and-human-rights.pdf#page=4",
+          "band": "高中",
+          "reader": "https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights",
+          "diagnostic_questions": [
+            "biology.biotech-assisted-reproduction-ethics-consent-and-welfare.r193-unesco-consent-and-benefits-basic",
+            "biology.biotech-assisted-reproduction-ethics-consent-and-welfare.r193-unesco-consent-and-benefits-transfer"
+          ]
         }
       ]
     },
@@ -28686,6 +28701,21 @@
           "diagnostic_questions": [
             "biology.elective-compare-sleep-diaries-by-day-type.elective-01-basic",
             "biology.elective-compare-sleep-diaries-by-day-type.elective-01-transfer"
+          ]
+        },
+        {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "必修1 分子与细胞",
+          "grade": 12,
+          "unit": "选修阅读 · 现实生活应用",
+          "chapter": "健康生活 · 印刷第78页 · 按同日型比较作息记录",
+          "location": "印刷第78页（PDF文件第87页）。「科学方法」说明比较时保持其余影响因素一致。练习另给虚构日记，把同日型、同口径和按实记天数核算用于资料判读。",
+          "reference": "https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=87",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9d522562-b529-446c-9b5b-084812beee6e&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "高中",
+          "diagnostic_questions": [
+            "biology.elective-compare-sleep-diaries-by-day-type.r193-comparable-school-night-basic",
+            "biology.elective-compare-sleep-diaries-by-day-type.r193-comparable-school-night-transfer"
           ]
         }
       ]
@@ -41904,6 +41934,18 @@
       "unlocks": "biology.compare-product-impacts-for-equal-service",
       "strength": "helpful",
       "reason": "比较相同需求下的固定量与每次新增量，可用于此处同等使用次数的纸面核算。"
+    },
+    {
+      "prerequisite": "biology.survey-comparable-campus-count",
+      "unlocks": "biology.elective-compare-sleep-diaries-by-day-type",
+      "strength": "helpful",
+      "reason": "先核对两份校园调查是否用了同一观察边界，再把同样的记录范围检查用到两班的作息日记。"
+    },
+    {
+      "prerequisite": "civics.check-opportunity-and-procedure-for-fairness",
+      "unlocks": "biology.biotech-assisted-reproduction-ethics-consent-and-welfare",
+      "strength": "helpful",
+      "reason": "用参与机会和程序来检查一项共同决定，可以迁移到调查中自愿选择和获得公开成果的机会。"
     }
   ],
   "questions": [
@@ -88413,6 +88455,70 @@
       "correct": 2,
       "hint": "同一指标的新增条目该计到哪一个方案？",
       "feedback": "乙按题设新增10分，因此是22分。看清已计条目与假设，不能把这组数推广到所有用品。"
+    },
+    {
+      "id": "biology.elective-compare-sleep-diaries-by-day-type.r193-comparable-school-night-basic",
+      "topic": "biology.elective-compare-sleep-diaries-by-day-type",
+      "prompt": "教材第78页说明，对照时应尽量保持其他影响因素一致。甲班匿名记录全是上学日，乙班匿名记录全是休息日。要比较两班上学日的记录，哪一种做法合适？",
+      "hint": "先写明要比较哪一类日期，再检查两班表中是否都有这类日期。",
+      "feedback": "选择同一日型、沿用同一记录口径，才能比较两班上学日。只让条数相同，仍保留了日型差异。",
+      "type": "choice",
+      "options": [
+        "各取相同条数，原日期类型照旧。",
+        "按同一口径补取两班上学日记录，再分别计算和比较。",
+        "把两表日期遮住，比较全部原记录。"
+      ],
+      "correct": 1,
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.elective-compare-sleep-diaries-by-day-type.r193-comparable-school-night-transfer",
+      "topic": "biology.elective-compare-sleep-diaries-by-day-type",
+      "prompt": "课堂另给一周虚构日记。5个上学日平均7小时。两个休息日中，一个记了9小时，另一个漏记。按教材的比较条件，怎样汇报七天平均数？",
+      "hint": "先用人数或天数还原已记录时长总量，再核对均值实际覆盖的天数。",
+      "feedback": "五晚共35小时，加上实记的9小时，六晚共44小时。第七晚尚无数据，不能报告完整一周的实测均值。",
+      "type": "choice",
+      "options": [
+        "当前只可报6次记录的均值44÷6小时，并注明一条休息日缺失。",
+        "用(7＋9)÷2得到七天均值8小时。",
+        "把9小时复制给漏记日，报告七天的实测均值为53÷7小时。"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-assisted-reproduction-ethics-consent-and-welfare.r193-unesco-consent-and-benefits-basic",
+      "topic": "biology.biotech-assisted-reproduction-ethics-consent-and-welfare",
+      "prompt": "按《世界生命伦理与人权宣言》第6、8条评价虚构的服务体验调查。负责人说，患者联络小组已同意，所以每位服务使用者的问卷已获许可。学生应怎样核对？",
+      "hint": "区分集体同意与个人能否理解、选择和退出。",
+      "feedback": "集体意见可以提供背景。个体自愿、可理解的说明和退出途径仍需分别核对。",
+      "type": "choice",
+      "options": [
+        "联络小组已作决定，可以跳过个人的选择。",
+        "只向同意参加的人发问卷，参加途径和退出方式不用说明。",
+        "核查每个人能否在信息清楚、可提问的情况下自行决定，并能退出。"
+      ],
+      "correct": 2,
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-assisted-reproduction-ethics-consent-and-welfare.r193-unesco-consent-and-benefits-transfer",
+      "topic": "biology.biotech-assisted-reproduction-ethics-consent-and-welfare",
+      "prompt": "虚构调查提出两条安排。向所有受影响者公开易懂的研究摘要，并向只有填完问卷才能使用公共等候空间的人发通行卡。依据第10、15条应怎样修改？",
+      "hint": "分别判断谁能获得研究结果，谁可能因为取得某项服务而感到被迫。",
+      "feedback": "公开摘要增加结果的可及性。把可使用的公共等候空间和填问卷挂钩，会给一部分人额外压力，应分开处理。",
+      "type": "choice",
+      "options": [
+        "保留摘要公开，让公共等候空间保持开放，并允许独立决定是否参与问卷。",
+        "提高通行卡的价值，促使更多人填写。",
+        "取消摘要公开，保留以问卷换通行。"
+      ],
+      "correct": 0,
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

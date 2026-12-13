@@ -23794,6 +23794,21 @@
             "english.daily-routines-compare-when-local-times-are-different.pep7-upper-hear-a-routine-with-fixed-or-optional-times-basic",
             "english.daily-routines-compare-when-local-times-are-different.pep7-upper-hear-a-routine-with-fixed-or-optional-times-transfer"
           ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "选择性必修第二册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "Unit 4 Journey Across a Vast Land",
+          "chapter": "Unit 4 Journey Across a Vast Land · Reading and Thinking · 到站钟点与两地日程 · 第39页",
+          "location": "印刷第 39 页（国家平台第 46 图）。正文把多伦多到站钟点写为上午 9:30，并把温哥华至多伦多全程写为四天。基础题保留钟点所属地点和计算所需条件。两个地点的时间差、各自可参加时段及同步会议的备选时间均来自原创题设。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/46.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0d537335-d02c-4774-85e2-7554c86fea7e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.daily-routines-compare-when-local-times-are-different.pep-original-bridge-local-times-basic",
+            "english.daily-routines-compare-when-local-times-are-different.pep-original-bridge-local-times-transfer"
+          ]
         }
       ]
     },
@@ -32113,6 +32128,21 @@
           "diagnostic_questions": [
             "english.english-sports-report-distinguish-attempts-hits-and-rate.r175-basic",
             "english.english-sports-report-distinguish-attempts-hits-and-rate.r175-transfer"
+          ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "Unit 3 Keep Fit",
+          "chapter": "Unit 3 Keep Fit · Project · 对照运动频次与训练成功率 · 第24页",
+          "location": "印刷第 24 页（国家平台第 33 图）。教材项目先询问运动选择、喜爱理由和频率，再把同学的回答整理成小组报告。基础题核对每周次数的统计对象。尝试次数、命中次数、命中率均由迁移题的原创训练表提供。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/33.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f12c902-f141-4ae2-9dcb-e2c504a7783b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.english-sports-report-distinguish-attempts-hits-and-rate.pep-original-bridge-sports-basic",
+            "english.english-sports-report-distinguish-attempts-hits-and-rate.pep-original-bridge-sports-transfer"
           ]
         }
       ]
@@ -518176,6 +518206,74 @@
       "correct": 2,
       "hint": "用 five more 确定分母新增多少，用 made four of them 确定分子新增多少。",
       "feedback": "合计尝试10＋5＝15次，命中6＋4＝10次，命中率10÷15约为67%。4÷5只对应后五次。"
+    },
+    {
+      "id": "english.english-sports-report-distinguish-attempts-hits-and-rate.pep-original-bridge-sports-basic",
+      "topic": "english.english-sports-report-distinguish-attempts-hits-and-rate",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "课本的调查示例写 Ai Ling 每周打两次篮球。小组要另加一个训练命中率栏目。下面哪条新记录能直接用来计算命中率？",
+      "options": [
+        "Kai practises twice a week.",
+        "Two classmates like basketball.",
+        "Kai made 6 of 10 shots in one session.",
+        "Kai stayed for 40 minutes."
+      ],
+      "correct": 2,
+      "hint": "课本调查里的 how often 问参加频率。找出同时给出命中数和总尝试数的记录。",
+      "feedback": "Made 6 of 10 shots 说明 10 次尝试有 6 次命中，命中率是 60%。参训次数、人数和时长各有别的统计对象。"
+    },
+    {
+      "id": "english.english-sports-report-distinguish-attempts-hits-and-rate.pep-original-bridge-sports-transfer",
+      "topic": "english.english-sports-report-distinguish-attempts-hits-and-rate",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课后给定同一场训练的原创记录。Ada made 9 of 15 shots. Ben made 8 of 10 shots. Which report is accurate?",
+      "options": [
+        "Ben made more shots and had a higher rate.",
+        "Ada made more shots, but Ben had a higher rate.",
+        "Ada had a higher rate because she took more shots.",
+        "They had the same rate because their totals are close."
+      ],
+      "correct": 1,
+      "hint": "分开比较命中数和命中数除以各自的尝试数。",
+      "feedback": "Ada 命中 9 次、命中率 60%；Ben 命中 8 次、命中率 80%。命中数较多和命中率较高是两件事。"
+    },
+    {
+      "id": "english.daily-routines-compare-when-local-times-are-different.pep-original-bridge-local-times-basic",
+      "topic": "english.daily-routines-compare-when-local-times-are-different",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "读原页铁路行程。上午 9:30 对应多伦多到站，而四天是由温哥华至多伦多的历时。要填写同一到站瞬间在另一地的当地钟点，哪种做法准确？",
+      "options": [
+        "Write 9:30 a.m. for every place on the route.",
+        "Change 9:30 a.m. to 9:30 p.m. in every other place.",
+        "Keep 9:30 a.m. for the Toronto arrival and first obtain the clock difference between the two places.",
+        "Use the four-day travel duration as the clock difference."
+      ],
+      "correct": 2,
+      "hint": "先问钟点属于哪一地，再问两地钟点差。历时另记。",
+      "feedback": "原文把钟点和多伦多到站相连。四天表示旅程长短，不能用于换算同一瞬间的另一地钟点。"
+    },
+    {
+      "id": "english.daily-routines-compare-when-local-times-are-different.pep-original-bridge-local-times-transfer",
+      "topic": "english.daily-routines-compare-when-local-times-are-different",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课后日程卡给定 City B is two hours ahead of City A。周五 A 地学生当地 17:40–18:20 有空，B 地学生当地 19:45–20:10 有空。哪组当地时间是两人都方便的同一时刻？",
+      "options": [
+        "City A 17:55 and City B 19:55.",
+        "City A 18:15 and City B 20:15.",
+        "City A 17:40 and City B 19:40.",
+        "City A 17:55 and City B 17:55."
+      ],
+      "correct": 0,
+      "hint": "把 A 地时刻加两小时，再核对每人自己所在地的空闲时间。",
+      "feedback": "A 地 17:55 对应 B 地 19:55，都在各自空闲时段。其余选项要么超出 B 地时段，要么把两个相同的钟面时间当成同一时刻。"
     }
   ]
 }

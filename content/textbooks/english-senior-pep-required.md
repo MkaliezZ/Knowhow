@@ -536,7 +536,7 @@
 | [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/58.jpg) | 从对白重音判断被更正的对象 |
 | [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/61.jpg) | 区分询问自己能否行动与请求对方行动 |
 
-尚待补齐的条目包括两个寓言的比较、日常记账和可退押金。复核见第 20–21 页的寓言与第 50、56 页的金钱情境。
+两个寓言的比较与日常记账继续按原有条目核对。必修第三册第56页另有一组原页选练，基础题读裁缝店是怎样谈付款和找零的，迁移题使用独立编写的租用卡，比较领取时总付、附加费、押金和满足条件后最终费用。 [印刷第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/63.jpg)
 
 ## 同版原页补练
 

@@ -34,7 +34,7 @@
 | [U8 · Project 3b · 按地点和角色出入改写分场提纲 · 第64页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/73.jpg) | 把英文故事改成写清地点、角色和动作的分场提纲 |
 | [U8 · Reading Plus 1 · 按场次追踪角色的要求如何加码 · 第73页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/82.jpg) | 在英文短剧中追踪一名角色的要求如何随场次变化 |
 
-第24页的运动调查记录项目、理由和频率。比较小组报告时，可用样本人数说明选择人数与比例分别反映什么。比较尝试次数、命中与成功率仍待有完整训练记录的原页。第27、29、32页涵盖点餐、询问和招待，辨选 some 与 any 仍待一页能呈现相应语境的材料。
+第24页的运动调查记录项目、理由和频率。比较小组报告时，可用样本人数说明选择人数与比例分别反映什么。第24页现配简报选练。基础题核对参训频次和命中率各自需要的记录，迁移题用给定的原创训练表比较命中数和比例。 [印刷第 24 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/33.jpg)第27、29、32页涵盖点餐、询问和招待，辨选 some 与 any 仍待一页能呈现相应语境的材料。
 
 ## Unit 1 Animal Friends
 

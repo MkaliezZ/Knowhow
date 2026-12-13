@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,179 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 114 个缺口。其余八门普通学科有 862 个在库点待配，其中艺术有 299 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,198 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 109 个缺口。其余八门普通学科有 862 个在库点待配，其中艺术有 299 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+道德与法治、地理、英语、生物增加 24 个选练入口。八上道法用教材原页练核对岗位职责、参与机会、互助及公益记录。高二地理从原页判读内外力、岩石变化、地层与地貌证据。七下、必修三与选必二英语对照原页，分别练运动调查、交易条件及行程时序。高中生物按教材及会议原刊练同日型记录、知情选择与成果共享。新增 19 个知识点、48 道诊断题和 34 条图谱关系，其中 13 条跨学科。补齐已登记的 5 处册次题组缺口。 [八上道法勇担社会责任](../../content/textbooks/civics-junior.md) · [高中地理地表形态的塑造](../../content/textbooks/geography-senior-pep-physical-foundations.md) · [初高中英语三册原页选练](../../content/standards/english.md) · [高中生物原页与生命伦理](../../content/textbooks/biology-senior-project-records.md)
 
 英语、数学、化学、艺术增加 45 个选练入口。六上英语从能源和自然主题原页练读图、表达理由与自评。七下数学按概率原页区分可能性、频率、等可能结果和样本空间。九下化学按原页读溶解度、条件和质量分数。高中艺术用原页练图例、音符序列、投影和交互作品的证据判读。新增 21 个知识点、78 道诊断题和 40 条图谱关系，其中 16 条跨学科。补齐已登记的 14 处册次题组缺口。 [六上英语能源与自然](../../content/textbooks/english-primary-pep-grade6-upper.md) · [北师大七下概率初步](../../content/standards/math.md) · [人教九下化学溶液](../../content/textbooks/chemistry-junior-pep-nine-lower.md) · [粤教艺术与科学](../../content/textbooks/arts-senior-guangdong.md)
 

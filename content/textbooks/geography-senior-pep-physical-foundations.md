@@ -1,6 +1,6 @@
 # 高中地理选择性必修1《自然地理基础》原页选练
 
-本册 49 个已登记知识点均有本册原页基础题和迁移题。下表列出本轮补上的 9 处选练入口，包括把已有的北极星定位、地转偏向、水量平衡和黄土证据四个知识点接入本册。其余小节和问题研究可在[高中地理逐节选练](geography-senior-pep.md)查看。 在学习页选择「地理 → 高中 → 11 年级 → 人教版（普通高中） → 选择性必修1 自然地理基础」，再按具体页码和知识点练习。 [国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=373d48bd-c1b4-4edd-b148-628713692ba3&catalogType=tchMaterial&subCatalog=dzjc)
+本册 58 个已登记知识点均有本册原页基础题和迁移题。前面的表列出已有的 9 处选练入口，包括把已有的北极星定位、地转偏向、水量平衡和黄土证据四个知识点接入本册。其余小节和问题研究可在[高中地理逐节选练](geography-senior-pep.md)查看。 在学习页选择「地理 → 高中 → 11 年级 → 人教版（普通高中） → 选择性必修1 自然地理基础」，再按具体页码和知识点练习。 [国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=373d48bd-c1b4-4edd-b148-628713692ba3&catalogType=tchMaterial&subCatalog=dzjc)
 
 表内 9 组练习对应 8 个不同印刷页，平台图页比印刷页大 5。题目中的人物、数值和调查记录由题库另给。
 
@@ -50,3 +50,19 @@
 | 用下渗排水条件解释不同样地可溶盐的迁出或留存 | 从洼地盐斑辨认地方性分异 | 先区分随水排出和留存，再解释同一草原低洼处的盐分为何会聚集。 |
 | 把图例、地点和时间用于解释天气预报并区别观测实况 | 用图例区别常年和时令水体，并核对观测日期 | 先区分符号表达的意义和实际观测，再判断底图中水体类别能说明哪种时间尺度。 |
 | 用图例区别常年和时令水体，并核对观测日期 | 用水文过程线区分雨水、积雪和地下水补给线索 | 识别河湖常年或时令类别后，可用过程线检验水源与季节变化。 |
+
+## 第二章第1–2节的岩石与地貌证据练习
+
+在本册依页码和活动标题进入选练。印刷第22页的两项练习分别使用图2.7和图2.6，题中的情境和测量记录另行给出。
+
+| 教材原页 | 学习任务 | 练习目标 |
+| --- | --- | --- |
+| [第19页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/24.jpg) | 在标明起止时刻后比较地貌变化快慢 | 比较同一地貌在不等长观察时段内的平均变化率，区分观测到的增长和无法判定的长期快慢。 |
+| [第20页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/25.jpg) | 沿坡面和沟道定位风化、搬运与堆积 | 沿物质来源、移动路段和停留处标注过程，用地点变化和物质状态区分风化、侵蚀、搬运、堆积。 |
+| [第21页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/26.jpg) | 并看谷形与异地岩块辨认冰川作用 | 分开说明冰体移动侵蚀的地形线索与冰体融化后遗留的堆积线索，并判断今天看到的冰能说明什么。 |
+| [第22页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/27.jpg) | 按原始冷却位置区分侵入岩和喷出岩 | 用岩浆在地下或地表冷却的证据分类，并把原始形成位置与后来出露位置分开。 |
+| [第22页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/27.jpg) | 用带日期的海崖记录核对海蚀柱形成与倒塌 | 把相邻海崖与残留柱体看成演变线索，用可比较的带日期记录检验变细和倒塌的先后。 |
+| [第23页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/28.jpg) | 用碎屑粒度和固结证据判别沉积岩样品 | 在已确定为碎屑沉积岩的样品间比较粒度，用固结信息区分岩样与松散沉积物。 |
+| [第25页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/30.jpg) | 把现代过程作为解释古老岩层的可检验参照 | 依据已知现代过程提出过去可能发生的过程，说明需要比对产状、结构、位置等独立线索。 |
+| [第28页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/33.jpg) | 用切过弯曲岩层的错断关系判断构造先后 | 先辨认岩层弯曲和错移，再用一条构造截断另一条构造的证据确定相对先后。 |
+| [第30页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/35.jpg) | 用红海两侧相对运动解释海盆扩展的条件 | 比较边界两侧箭头的相对方向，辨认大陆裂谷与狭长海域演变的联系，并把已有证据与远期推演分开。 |

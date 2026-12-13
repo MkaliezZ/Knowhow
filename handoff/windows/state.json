@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_primary_english_junior_probability_chemistry_and_guangdong_arts",
+  "latest_verified_batch": "extend_civics_landforms_and_paired_english_and_biology_readings",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -96011,8 +96011,400 @@
       }
     }
   },
+  "extend_civics_landforms_and_paired_english_and_biology_readings": {
+    "baseline_commit": "58269ccc47b40a6d0449c303f815027d06ab68f3",
+    "previous": {
+      "topics": 25225,
+      "diagnostic_questions": 135424,
+      "links": 37216,
+      "cross_subject_links": 6353
+    },
+    "current": {
+      "topics": 25244,
+      "diagnostic_questions": 135472,
+      "links": 37250,
+      "cross_subject_links": 6366
+    },
+    "activities": 24,
+    "scope": "八上道法勇担社会责任、高中地理地表形态的塑造、初高中英语三册原页选练、高中生物原页与生命伦理。",
+    "priority_nine": {
+      "topics": 9198,
+      "paired": 9198,
+      "diagnostic_questions": 100819
+    },
+    "other_eight": {
+      "topics": 2478,
+      "paired": 1616,
+      "diagnostic_questions": 7585
+    },
+    "strict_book_gaps_closed": 5,
+    "strict_book_gaps_before": 1364,
+    "strict_book_gaps_after": 1359,
+    "closures_by_subject": {
+      "生物": 2,
+      "英语": 3
+    },
+    "volume_coverage": {
+      "priority_nine": 109,
+      "other_eight": 1250
+    },
+    "sources": {
+      "civics": {
+        "proof": {
+          "freeze": "96c9b67a224ba3cbd58da5eff3c84f6a1ba7ba593ff6da0a4aaf55e9a98b5400",
+          "append": "a35ac1884c11ff4cc74243555a41e1f0fee91da891c946f0e91c4e174782057a",
+          "verified": "0af7abd1f08f92efbcad0547baf7baaa5a4cf4ee854dec94cc33325f84674bac",
+          "activities": 10,
+          "new_questions": 20,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/69.jpg",
+            "printed_page": 62,
+            "file_page": 69,
+            "sha256": "356eef4cce816b230774f8d7bbf9c61c188d71aa25d97b03a4e7ac6e0cb1a2dc"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/70.jpg",
+            "printed_page": 63,
+            "file_page": 70,
+            "sha256": "58f1c664bcca39ef26a9467e7735a1ecaf4d7c0a21e9f96bb549fb98aa2d0fe7"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/72.jpg",
+            "printed_page": 65,
+            "file_page": 72,
+            "sha256": "b9bce1b53cd1f3b862525256fbe1f8054a49d9fad2028133c182acccd5776ece"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/73.jpg",
+            "printed_page": 66,
+            "file_page": 73,
+            "sha256": "6fcaff1f37486771b37b124c05f8626c2d95f530bf561bd6ba0dcfc729480a2f"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/76.jpg",
+            "printed_page": 69,
+            "file_page": 76,
+            "sha256": "14be58467daa2dd39488bae72f4eb092761db5326d023935928fdf1da173310f"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/82.jpg",
+            "printed_page": 75,
+            "file_page": 82,
+            "sha256": "8819e31206345532c39a532cf4ff4e8ec80cf584bc56cdd7b4ca9671577a0f9a"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/83.jpg",
+            "printed_page": 76,
+            "file_page": 83,
+            "sha256": "617290f367b0d339beb121a176ae9cd26d373a458a814d8c0710ea60fda9d5a4"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/85.jpg",
+            "printed_page": 78,
+            "file_page": 85,
+            "sha256": "678bdcce1b84391ea25c58ce3860c2ce5c126dc89d9b1bf74804563a954b0a9a"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/86.jpg",
+            "printed_page": 79,
+            "file_page": 86,
+            "sha256": "18deabaf277f41d28dab5c8116697bc34823802d9ed11b0a5fb072df5f3bb973"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/88.jpg",
+            "printed_page": 81,
+            "file_page": 88,
+            "sha256": "81f7cc22715f149eb8bd53b5507c43fd4d98424e530bfa702f15140fc589af34"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "道德与法治",
+            "edition": "统编版道德与法治（按2022年版课标修订）",
+            "volume": "八年级上册",
+            "registered_topics": 30,
+            "observation_only": 0,
+            "with_page_reference": 30,
+            "with_page_anchored_practice": 30,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 20,
+        "cross_subject_links": 10
+      },
+      "geography": {
+        "proof": {
+          "freeze": "7b6e444e7d342872bfcf8a73e77a9dfd1f1d9678f2dd511e00f2c7241a5f2354",
+          "append": "d84a6b66d1014fb113eb8cf8d26ca7de615df1383bb3000075bc9debb1c397d7",
+          "verified": "67cadba1a59f010469f0ce371ee2fe2f1cc250be8a71cfe34436fbf83b29fe01",
+          "activities": 9,
+          "new_questions": 18,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/24.jpg",
+            "printed_page": 19,
+            "file_page": 24,
+            "sha256": "5e83f6bfb10dcd7cba810543fe78fb3c79d19e4d121b5e45cccb360ae4f1d161"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/25.jpg",
+            "printed_page": 20,
+            "file_page": 25,
+            "sha256": "c505cdbccea138278b66f2d365847241f021a8de435c8665bc375abf8a5238b2"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/26.jpg",
+            "printed_page": 21,
+            "file_page": 26,
+            "sha256": "eab21d9db1dd1b29d5d555df87c728b8f4168549291b6f2d0c933b78d75f18a8"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/27.jpg",
+            "printed_page": 22,
+            "file_page": 27,
+            "sha256": "7c968db2730e42c316194f317c6c3694e18fea517124916e1d2c18f7cf7dd756"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/27.jpg",
+            "printed_page": 22,
+            "file_page": 27,
+            "sha256": "7c968db2730e42c316194f317c6c3694e18fea517124916e1d2c18f7cf7dd756"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/28.jpg",
+            "printed_page": 23,
+            "file_page": 28,
+            "sha256": "0496e6bf00fe2b892a247012a95a25fe397469f2ec6456f3fcfc0ff735c6fb73"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/30.jpg",
+            "printed_page": 25,
+            "file_page": 30,
+            "sha256": "d04946c1d77dd6db52dd683e19a2e5b73e05afa9953890471af8e12370a1fa41"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/33.jpg",
+            "printed_page": 28,
+            "file_page": 33,
+            "sha256": "f9abcb588eec283b003be09d5bb3db44f7dc695ef6793d7ffeaa850314b15ac5"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/35.jpg",
+            "printed_page": 30,
+            "file_page": 35,
+            "sha256": "5bc9c807512f6592e9f998fdea1e9afd63461339441be388ef3cb51e969982eb"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "人教版（普通高中）",
+            "volume": "选择性必修1 自然地理基础",
+            "registered_topics": 58,
+            "observation_only": 0,
+            "with_page_reference": 58,
+            "with_page_anchored_practice": 58,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 12,
+        "cross_subject_links": 2
+      },
+      "english": {
+        "proof": {
+          "freeze": "425342ec68f9b9ea4e6e780553c7f860d9216bf0a597da441c26f0da36c1c9b2",
+          "append": "d5f2ba122d2b298d5de91e8be0bdfcef989f56bb9d562cf9958d797dc14203c1",
+          "verified": "cb817397002eea52e0ebdbe8acfd6529bbddf5b807e1337d381f1421201a1e74",
+          "activities": 3,
+          "new_questions": 6,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 3
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0d537335-d02c-4774-85e2-7554c86fea7e.t/zh-CN/1787023201475/transcode/image/46.jpg",
+            "printed_page": 39,
+            "file_page": 46,
+            "sha256": "9938aacfea06fe3243f9660fe50a2e72058a994a0e98309f462776409e0888e8"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bf54b36f-4c75-4c91-8b9c-53ce15e4f903.t/zh-CN/1787023200781/transcode/image/63.jpg",
+            "printed_page": 56,
+            "file_page": 63,
+            "sha256": "e2c14ae3eb6cd46eff75e4a80d60e46cc3b0c014d4f9bbd9a29952ec3c5507f7"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/33.jpg",
+            "printed_page": 24,
+            "file_page": 33,
+            "sha256": "0ea169407a6f5fbff4aa3c8d9e157d587d46beb0ac30c61db074a627998c7cd3"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "人教版初中英语（新教材）",
+            "volume": "七年级下册",
+            "registered_topics": 60,
+            "observation_only": 0,
+            "with_page_reference": 60,
+            "with_page_anchored_practice": 60,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版高中英语（2019年版）",
+            "volume": "必修第三册",
+            "registered_topics": 53,
+            "observation_only": 0,
+            "with_page_reference": 53,
+            "with_page_anchored_practice": 53,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "英语",
+            "edition": "人教版高中英语（2019年版）",
+            "volume": "选择性必修第二册",
+            "registered_topics": 75,
+            "observation_only": 0,
+            "with_page_reference": 75,
+            "with_page_anchored_practice": 75,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      },
+      "biology": {
+        "proof": {
+          "freeze": "fc8abba4c215efc0d8fd4bfc74d82949133bdc577663d19cbcd00937e6a6dc7d",
+          "append": "bf7f023be8980f0262db37649dea7c1e9cf5482e19a0ef016fad63213f380671",
+          "verified": "90c25194666f98b229c28c6952334d9b2ec021d04033d50db786f81590b83762",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=87",
+            "printed_page": 78,
+            "file_page": 87,
+            "sha256": "b02fac36b03bce0898410915fb4abecb3f62f287ee9aafb776f7b758b06806c6"
+          },
+          {
+            "url": "https://bioethics.org.gr/wp-content/uploads/2024/04/universal-declaration-on-bioethics-and-human-rights.pdf#page=4",
+            "printed_page": 77,
+            "file_page": 4,
+            "sha256": "351ad83d5d92898cebe63cd1ba8e45d474829d1737e1371d10d8b30622667244"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "人教版（高中选修跨册阅读）",
+            "volume": "必修1 分子与细胞",
+            "registered_topics": 4,
+            "observation_only": 0,
+            "with_page_reference": 4,
+            "with_page_anchored_practice": 4,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "联合国教科文组织生命伦理原始资料",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 2,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      }
+    },
+    "new_topics": 19,
+    "new_questions": 48,
+    "new_links": 34,
+    "cross_subject_links": 13,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 48
+    },
+    "retained_source_scope": "按可核的同版教材及会议原刊验收。",
+    "verification": {
+      "release_sha256": "2c55db8ad9c540bde5e93c870b2b9097d4306efa2fa0aca8d085d4ace439b03b",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 450,
+        "interrupted": 24,
+        "edges": 34,
+        "activities": 24,
+        "correct_grades": 96,
+        "incorrect_grades_with_feedback": 48,
+        "completed_corrected_retries": 24,
+        "resumed_after_restart": 24,
+        "browser_graded": 48,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 24,
+        "browser_history_resumed": 24,
+        "separate_platform_and_direct_url": 24,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 25,
+        "grades": 50,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "e311a399b8f8f04f7a32449209c90dd2baf8c02164ef2d88e8b4956ea0c18d6b"
+      },
+      "sqlite_completed": 100,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r193-qa-run-20261213-053357-473313\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 34,
+      "cross_subject_browser_checks": 13,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 21,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 9,179 个知识点，9,179 个已有同页基础和迁移题。按版本和册次计，九科仍有 114 处待配，其余八科另有 862 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 9,198 个知识点，9,198 个已有同页基础和迁移题。按版本和册次计，九科仍有 109 处待配，其余八科另有 862 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

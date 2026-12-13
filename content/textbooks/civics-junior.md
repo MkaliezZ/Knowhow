@@ -156,6 +156,23 @@
 
 课内练习还用到历史中的记录分期、语文中的通知与调查报告、数学中的经过时间。
 
+## 八年级上册第三单元原页选练
+
+以教材中的图文和实践栏目为依据，比较参与条件、公共服务记录和共同任务的交接。
+
+| 教材课次 | 选练重点 | 印刷原页 |
+| --- | --- | --- |
+| 第七课 追求自由平等 | 本页从同等情况同等对待与人格尊严讲平等。 | [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/69.jpg) |
+| 第七课 追求自由平等 | 本页讨论公共空间中的优先与关照如何帮助有不同需要的人参与。 | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/70.jpg) |
+| 第七课 追求自由平等 | 本页主题板报活动要求搜集、筛选典型材料并组织成不同栏目。 | [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/72.jpg) |
+| 第八课 维护公平正义 | 本页借助各学段的教育资助例子说明保障参与机会要核对受助条件和对象。 | [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/73.jpg) |
+| 第八课 维护公平正义 | 本页以流动图书车等例子讨论公共文化等服务的覆盖与参与条件。 | [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/76.jpg) |
+| 第九课 积极奉献社会 | 本页生活观察表把活动、任务及个人承担的责任分列。 | [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/82.jpg) |
+| 第九课 积极奉献社会 | 本页用合理规划时间、个人事务和班级劳动并举说明不同层次的责任。 | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/83.jpg) |
+| 第九课 积极奉献社会 | 樊锦诗参与莫高窟保护的材料列出到岗、长期工作和多类后续记录。 | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/85.jpg) |
+| 第九课 积极奉献社会 | 本页列举志愿讲解、环境服务等活动，并分别讨论社会贡献与能力成长。 | [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/86.jpg) |
+| 第九课 积极奉献社会 | 本页把增强本领与承担社会服务联系起来，提供先学习再应用的学习目标。 | [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a29b928-d6da-4131-a69e-4c54941f7651.t/zh-CN/1787023083123/transcode/image/88.jpg) |
+
 ## 九年级下册原页补充选练
 
 以下五项选练来自本册正式书影。每项有一道基础题和一道迁移题。实际的访谈、协作和成果检查可依据课内活动记录完成。
