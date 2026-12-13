@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_chinese_english_iot_and_geography_original_pages",
+  "latest_verified_batch": "connect_mathematics_to_five_other_subjects",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -94321,6 +94321,187 @@
           }
         ]
       }
+    }
+  },
+  "connect_mathematics_to_five_other_subjects": {
+    "baseline_commit": "6c4189837136960b71062dd75a0314881b9eb2ea",
+    "previous": {
+      "topics": 25114,
+      "diagnostic_questions": 135164,
+      "links": 36996,
+      "cross_subject_links": 6253
+    },
+    "current": {
+      "topics": 25114,
+      "diagnostic_questions": 135164,
+      "links": 37015,
+      "cross_subject_links": 6272
+    },
+    "activities": 0,
+    "scope": "数学、物理、地理、信息科技、化学和生物之间的先修关系。",
+    "priority_nine": {
+      "topics": 9078,
+      "paired": 9078,
+      "diagnostic_questions": 100559
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1598,
+      "diagnostic_questions": 7537
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1378,
+    "strict_book_gaps_after": 1378,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 114,
+      "other_eight": 1264
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 19,
+    "cross_subject_links": 19,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "math.vector-reconstruct-vector-from-orthogonal-components",
+        "unlocks": "physics.resolve-force-along-chosen-axes-and-check-components-recombine",
+        "strength": "helpful",
+        "reason": "把互相垂直的两个有向分量按轴相加，并核对合成方向与长度。画力的分解图时，用同样的合成检查两个分力能否还原给定的力。"
+      },
+      {
+        "prerequisite": "math.vector-displacement-vector-from-ordered-point-coordinates",
+        "unlocks": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+        "strength": "helpful",
+        "reason": "先约定坐标正方向，用终点坐标减起点坐标。读折返行程时用这个差确定有向位移，再另外累计各段路程。"
+      },
+      {
+        "prerequisite": "math.trig-fit-sinusoid-from-labeled-successive-landmarks",
+        "unlocks": "physics.read-harmonic-state-and-next-event-from-phase-in-a-displacement-time-trace",
+        "strength": "helpful",
+        "reason": "按时间先后标出峰、谷与过中线方向，据此确定周期内的位置。读振动图时用同一套标记判断下一次经过平衡位置的时刻与方向。"
+      },
+      {
+        "prerequisite": "math.recover-current-magnitude-by-taking-the-square-root-of-a-heating-model",
+        "unlocks": "physics.compare-resistive-heating-with-current-squared-and-a-controlled-duration",
+        "strength": "helpful",
+        "reason": "从平方关系恢复电流大小时先固定电阻与通电时间，再取非负平方根。比较电热记录时沿用这两个控制条件，检查电流倍数与热量倍数。"
+      },
+      {
+        "prerequisite": "math.vector-construct-vector-projection-from-component",
+        "unlocks": "physics.calculate-signed-work-from-a-constant-force-component-along-displacement",
+        "strength": "helpful",
+        "reason": "先求一个向量沿指定方向的有向分量。将力投到位移方向后，以这个带正负的分量乘位移大小判断功。"
+      },
+      {
+        "prerequisite": "math.solve-two-elevation-readings-with-different-instrument-heights-on-one-datum",
+        "unlocks": "geography.compare-tidal-flat-accretion-and-rising-water-level-at-a-common-datum",
+        "strength": "helpful",
+        "reason": "先把两个观测点的读数还原到同一高程基准。比较滩面和水面上升时，也须把两期高程对齐到同一基准再求相对高差。"
+      },
+      {
+        "prerequisite": "math.normalize-purpose-weights-for-a-composite-score",
+        "unlocks": "geography.composite-national-strength-normalization-weight-and-sensitivity",
+        "strength": "helpful",
+        "reason": "先将同尺度的分项分数按归一化权重乘后求和。读区域综合指标时，用公布的权重复算，再调整权重检查名次有无变化。"
+      },
+      {
+        "prerequisite": "math.derive-a-minimum-horizontal-run-from-a-maximum-allowed-inclination-in-a-model",
+        "unlocks": "geography.compare-segment-grades-and-route-grade-on-a-switchback-profile",
+        "strength": "helpful",
+        "reason": "用高差除以水平距离刻画坡度。读分段道路剖面时，对每段分别使用其高差和水平距离，再用全线高差和总水平路程计算整体坡度。"
+      },
+      {
+        "prerequisite": "math.track-each-ingredient-through-refilling-and-pouring-a-uniform-mixture",
+        "unlocks": "chemistry.calculate-dilution-with-conserved-solute-mass-and-a-changing-total",
+        "strength": "helpful",
+        "reason": "逐次记录混合物中的组分质量和总质量。向溶液中加水时，沿用同一账目保持原溶质的质量，更新总质量后再求质量分数。"
+      },
+      {
+        "prerequisite": "math.stat-estimate-a-percentile-from-binned-cumulative-frequencies-by-local-interpolation",
+        "unlocks": "chemistry.read-a-water-colorimetry-calibration-with-blank-interpolation-and-validated-range",
+        "strength": "helpful",
+        "reason": "先标定夹住读数的两个端点，按区间内的位置比例插值。用已验证的线性校准段读浓度时也这样内插，并检查读数是否仍在该段内。"
+      },
+      {
+        "prerequisite": "math.use-repeated-simulation-runs-to-check-an-enumerated-probability",
+        "unlocks": "biology.inheritance-random-pairing-model-and-trial-audit",
+        "strength": "helpful",
+        "reason": "先列出等可能结果，再用多轮随机模拟比较观察频率与理论比例。检验性状分离模拟时，用同样方法区分随机波动和抽取规则带来的偏差。"
+      },
+      {
+        "prerequisite": "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row",
+        "unlocks": "it.enumerate-count-pairs-under-a-fixed-total",
+        "strength": "helpful",
+        "reason": "列举时把第一类数量每行增加一，并由固定总数确定第二类数量。将这套规则写成枚举过程，再逐行检查额外条件。"
+      },
+      {
+        "prerequisite": "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points",
+        "unlocks": "it.senior-wrap-a-ring-queue-and-distinguish-its-full-and-empty-states",
+        "strength": "helpful",
+        "reason": "沿闭合编号圈按固定步长移动，越过末位时从起点续数。追踪环形队列指针时先按这个回绕规则定位，再依队列约定判断空或满。"
+      },
+      {
+        "prerequisite": "math.model-a-fixed-trip-after-a-speed-change-at-a-known-time",
+        "unlocks": "physics.compare-a-combined-trip-average-velocity-with-average-speed-using-the-same-window",
+        "strength": "helpful",
+        "reason": "把变速行程分段，逐段由速度和时间求路程并保留总用时。合并各段时用同一时间窗算平均速率，若改变方向则另用有向位移算平均速度。"
+      },
+      {
+        "prerequisite": "math.analytic-compute-a-line-slope-from-consistently-ordered-point-differences-and-check-verticality",
+        "unlocks": "physics.read-a-current-voltage-curve-with-explicit-axes-to-separate-operating-resistance-and-linearity",
+        "strength": "helpful",
+        "reason": "先按同一顺序取两点纵坐标差和横坐标差，再除得斜率。读通过原点的直线伏安图时，辨明 I 为纵轴、U 为横轴，斜率表示 I/U，倒数才是电阻。"
+      },
+      {
+        "prerequisite": "math.stat-compute-stratified-population-mean-with-population-share-weights",
+        "unlocks": "geography.derive-tonnage-weighted-mean-haul-from-freight-turnover-and-tonnes",
+        "strength": "helpful",
+        "reason": "合并各组均值时，用每组在总体中的份额作为权重。求平均运距时以各组货运吨数占比加权，等价于用总周转量除以总吨数。"
+      },
+      {
+        "prerequisite": "math.recover-an-affine-expression-from-two-axis-intercepts",
+        "unlocks": "physics.read-density-from-mass-versus-volume-slope-and-distinguish-an-empty-container-offset",
+        "strength": "helpful",
+        "reason": "从直线的截距和两点确定一次关系。读装有液体的容器总质量图时把纵截距记作空容器质量，用质量增量与体积增量求密度。"
+      },
+      {
+        "prerequisite": "math.maintain-a-sign-changing-bracket-when-updating-a-bisection-step",
+        "unlocks": "it.senior-shrink-an-ordered-search-interval-in-recursion-or-iteration",
+        "strength": "helpful",
+        "reason": "每轮比较中点后只保留仍可能含目标的一侧。把求零点时维护区间的习惯用于有序查找，核对更新后的上下界确实排除了已查中点。"
+      },
+      {
+        "prerequisite": "math.translate-uniform-grid-position-selection-to-cell-count-and-area",
+        "unlocks": "biology.ecology-quadrat-random-placement-boundary-and-strata",
+        "strength": "helpful",
+        "reason": "从等大网格中等可能选择位置时，先将可能的位置列全。布设样方时也要给每个合格位置同样的入选机会，避免总挑生物个体集中的格子。"
+      }
+    ],
+    "math_graph_coverage": {
+      "math_topics": 2644,
+      "math_cross_before": 770,
+      "math_cross_after": 789
+    },
+    "verification": {
+      "release_sha256": "8b3fed08b93d38cdd3e28dbf64d5e37c796e860fb342a44a580bd4be9871e173",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 19,
+      "cross_subject_browser_checks": 19,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 19,
+        "proof_sha256": "9fff36d43fb2d788fceff9194739b573d15a7f4ac486e25b41eb3d8a69db0e51"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {

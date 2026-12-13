@@ -96,6 +96,8 @@
 
 九门优先学科已登记的 9,078 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 114 个缺口。其余八门普通学科有 870 个在库点待配，其中艺术有 307 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
+数学新增 19 条跨学科先修关系。能直接连接其他学科的数学知识点从 770 增至 789，数学在库点共 2,644 个。这些关系把向量、图表、测量和分类的方法接到物理、地理、信息科技、化学和生物练习。 [数学跨科练习](../../content/standards/math.md#从数学表示方法进入跨学科练习)
+
 语文、英语、信息科技、地理增加 31 个选练入口。八上语文第五单元从原页练说明线索、取证、梳理与改写。九上英语第六单元从原页练图片与文本对读、关系表达和采访。八年级信息科技结合原页练采样记录、条件检查和原型评估。高中地理从出版原刊练分布边界、丰度变化和调查覆盖。新增 24 个知识点、62 道诊断题和 37 条图谱关系，其中 10 条跨学科。补齐已登记的 5 处册次题组缺口。 [八上语文说明文](../../content/textbooks/chinese-junior-pep-grade8-upper.md) · [九上英语太空主题](../../content/textbooks/english-junior-pep-grade9-upper.md) · [八年级信息科技物联网](../../content/textbooks/information-technology-grade8-guide.md) · [高中地理分布和调查覆盖](../../content/textbooks/geography-senior-surveys-and-environment.md)
 
 英语、数学、道德与法治、物理增加 43 个选练入口。八下英语结合自然主题原页练图文、时序和采访表达。高一统计从教材原页读样本、抽样办法、分布和数字特征。八下道德与法治从原课查公开文件、岗位职责及课堂记录。高中物理从波和光的原页练两类波图、界面法线、条纹采样和偏振通道。新增 33 个知识点、70 道诊断题和 53 条图谱关系，其中 17 条跨学科。 [八下英语自然主题](../../content/textbooks/english-junior-pep-grade8-lower.md) · [北师大版高中统计](../../content/standards/math.md) · [八下道法国家机构](../../content/textbooks/civics-junior.md) · [高中物理波与光](../../content/textbooks/physics-senior-pep-select-first.md)
