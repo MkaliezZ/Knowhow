@@ -31,6 +31,21 @@
 
 美术第 11 课目录作「民居和宫廷建筑」，正文题头作「民居与宫廷建筑」。课次按目录登记，两种写法均可用于关键词检索。
 
+### 绘画与书法原页选练
+
+本组 7 个教材任务各有一题基础题和一题迁移题。页码为印刷页，文件页多 9。题目用新编课堂情境检验观察和判断，实际创作还可核对学生草稿、试样与布展记录。
+
+| 原课 | 印刷页 | 题组范围 |
+| --- | --- | --- |
+| 素描与速写 | [5](<https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE1%20%E7%BE%8E%E6%9C%AF%E5%88%9B%E6%84%8F%E5%AE%9E%E8%B7%B5.pdf#page=14>) | 第5页的人物速写从观察模特的比例和动态开始，再画身体的基本形体。两题用另设姿势检验同一动作在两个视点的长度和遮挡。 |
+| 色彩画 | [9](<https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE1%20%E7%BE%8E%E6%9C%AF%E5%88%9B%E6%84%8F%E5%AE%9E%E8%B7%B5.pdf#page=18>) | 第9至10页的静物练习用大色块表现体积与明暗，并复核冷暖关系。光照时段和限时色稿是题组另设的课堂条件，用于比较同一景物的综合色调。 |
+| 版画 | [17](<https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE1%20%E7%BE%8E%E6%9C%AF%E5%88%9B%E6%84%8F%E5%AE%9E%E8%B7%B5.pdf#page=26>) | 第16页示范木版转稿、上墨和印制，第17页按凹凸区分留出的墨面与刻去的空白。两题用原创纸样诊断单次压印的方向和有色边线的连续性。 |
+| 中国画 | [24](<https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE1%20%E7%BE%8E%E6%9C%AF%E5%88%9B%E6%84%8F%E5%AE%9E%E8%B7%B5.pdf#page=33>) | 第24页示例从石头的几个转面入手，用勾勒与皴点等表现纹理和阴阳。结合第25页的树石表现，题组检查笔迹方向、墨层和疏密怎样表现转折与远近。 |
+| 书法与篆刻 | [31](<https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE1%20%E7%BE%8E%E6%9C%AF%E5%88%9B%E6%84%8F%E5%AE%9E%E8%B7%B5.pdf#page=40>) | 第29至30页比较书体笔画，第31页用历代印例说明印面布局并安排书法、篆刻的分享。题组分别检查笔形与印文边界、空地和疏密。 |
+| 书画展示 | [35](<https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE1%20%E7%BE%8E%E6%9C%AF%E5%88%9B%E6%84%8F%E5%AE%9E%E8%B7%B5.pdf#page=44>) | 第34至35页比较手卷、立轴和有框展示，第37至38页要求区分书画装裱与外框。题组分别检查观看次序和支持装裱判断的结构证据。 |
+| 书画展示 | [37](<https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE1%20%E7%BE%8E%E6%9C%AF%E5%88%9B%E6%84%8F%E5%AE%9E%E8%B7%B5.pdf#page=46>) | 第37页要求根据观展经验策划班级小型书画展。题组以另设的草稿展为例，检查作品与展签能否核对，并用同行观察复检观看次序。 |
+
+
 ## 选择性必修2 音乐情境表演
 
 [本册目录](<https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE2%20%E9%9F%B3%E4%B9%90%E6%83%85%E5%A2%83%E8%A1%A8%E6%BC%94.pdf#page=8>)

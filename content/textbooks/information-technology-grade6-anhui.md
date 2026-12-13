@@ -38,6 +38,22 @@
 | 第13课 搭建智能垃圾桶 | [40](https://ah.download.ahedu.cn/rrt/rrt/8a4f6e4d6cbd6e46d27146589185a4a8/5992698/%E5%AE%89%E5%BE%BD%E7%9C%81%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E4%BF%A1%E6%81%AF%E7%A7%91%E6%8A%80%E6%95%99%E5%AD%A6%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%AD%E5%B9%B4%E7%BA%A7%EF%BC%89.pdf#page=48) | `it.test-controller-with-recorded-input-sequence` | 按学生图纸搭建课堂套件或仿真模型。逐块写下触发时的观察结果并说明哪一步需要协助。 |
 | 第14课 编程控制倒垃圾 | [42](https://ah.download.ahedu.cn/rrt/rrt/8a4f6e4d6cbd6e46d27146589185a4a8/5992698/%E5%AE%89%E5%BE%BD%E7%9C%81%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E4%BF%A1%E6%81%AF%E7%A7%91%E6%8A%80%E6%95%99%E5%AD%A6%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%AD%E5%B9%B4%E7%BA%A7%EF%BC%89.pdf#page=50) | `it.design-algorithm-and-verify-by-running` | 为模型写出打开与复位规则，先列正常与边界测试，再保存运行记录和一次修订。 |
 
+## 上学期原页诊断
+
+八个原页练习覆盖控制环节、反馈、阈值、输出分档、事件计数、顺序重放、模块接口和算法验算。上学期已为 8 个登记知识点配齐基础题、迁移题。
+
+| 印刷页 | 原课 | 练习 |
+| --- | --- | --- |
+| [16](https://ah.download.ahedu.cn/rrt/rrt/8a4f6e4d6cbd6e46d27146589185a4a8/5992698/%E5%AE%89%E5%BE%BD%E7%9C%81%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E4%BF%A1%E6%81%AF%E7%A7%91%E6%8A%80%E6%95%99%E5%AD%A6%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%AD%E5%B9%B4%E7%BA%A7%EF%BC%89.pdf#page=24) | 第5课 烹饪美食有方法 | 给定时模型的输入、判断和输出分类 |
+| [19](https://ah.download.ahedu.cn/rrt/rrt/8a4f6e4d6cbd6e46d27146589185a4a8/5992698/%E5%AE%89%E5%BE%BD%E7%9C%81%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E4%BF%A1%E6%81%AF%E7%A7%91%E6%8A%80%E6%95%99%E5%AD%A6%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%AD%E5%B9%B4%E7%BA%A7%EF%BC%89.pdf#page=27) | 第6课 控制温度更智能 | 从测温和决定记录找出反馈 |
+| [26](https://ah.download.ahedu.cn/rrt/rrt/8a4f6e4d6cbd6e46d27146589185a4a8/5992698/%E5%AE%89%E5%BE%BD%E7%9C%81%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E4%BF%A1%E6%81%AF%E7%A7%91%E6%8A%80%E6%95%99%E5%AD%A6%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%AD%E5%B9%B4%E7%BA%A7%EF%BC%89.pdf#page=34) | 第8课 检测噪声有方法 | 用噪声读数核对阈值边界 |
+| [28](https://ah.download.ahedu.cn/rrt/rrt/8a4f6e4d6cbd6e46d27146589185a4a8/5992698/%E5%AE%89%E5%BE%BD%E7%9C%81%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E4%BF%A1%E6%81%AF%E7%A7%91%E6%8A%80%E6%95%99%E5%AD%A6%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%AD%E5%B9%B4%E7%BA%A7%EF%BC%89.pdf#page=36) | 第9课 点亮噪声警示灯 | 检查从声音读数到亮度分档的方向 |
+| [31](https://ah.download.ahedu.cn/rrt/rrt/8a4f6e4d6cbd6e46d27146589185a4a8/5992698/%E5%AE%89%E5%BE%BD%E7%9C%81%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E4%BF%A1%E6%81%AF%E7%A7%91%E6%8A%80%E6%95%99%E5%AD%A6%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%AD%E5%B9%B4%E7%BA%A7%EF%BC%89.pdf#page=39) | 第10课 探秘车位计数 | 按变化事件更新模拟车位数量 |
+| [33](https://ah.download.ahedu.cn/rrt/rrt/8a4f6e4d6cbd6e46d27146589185a4a8/5992698/%E5%AE%89%E5%BE%BD%E7%9C%81%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E4%BF%A1%E6%81%AF%E7%A7%91%E6%8A%80%E6%95%99%E5%AD%A6%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%AD%E5%B9%B4%E7%BA%A7%EF%BC%89.pdf#page=41) | 第11课 控制道闸自升降 | 按同一事件顺序重放并定位差异 |
+| [39](https://ah.download.ahedu.cn/rrt/rrt/8a4f6e4d6cbd6e46d27146589185a4a8/5992698/%E5%AE%89%E5%BE%BD%E7%9C%81%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E4%BF%A1%E6%81%AF%E7%A7%91%E6%8A%80%E6%95%99%E5%AD%A6%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%AD%E5%B9%B4%E7%BA%A7%EF%BC%89.pdf#page=47) | 第12课 设计智能垃圾桶 | 为检测、判断和动作模块约定接口 |
+| [43](https://ah.download.ahedu.cn/rrt/rrt/8a4f6e4d6cbd6e46d27146589185a4a8/5992698/%E5%AE%89%E5%BE%BD%E7%9C%81%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E4%BF%A1%E6%81%AF%E7%A7%91%E6%8A%80%E6%95%99%E5%AD%A6%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%AD%E5%B9%B4%E7%BA%A7%EF%BC%89.pdf#page=51) | 第14课 编程控制倒垃圾 | 先算连续输入的预期结果再验算程序 |
+
+
 ## 下学期第1单元　汽车安全我探秘
 
 | 课次及主题 | 印刷起页 | 对应诊断知识点 | 课堂任务和可观察结果 |

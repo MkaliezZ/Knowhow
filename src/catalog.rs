@@ -4323,14 +4323,14 @@ mod tests {
                             .unwrap();
                         let source = place.reference.as_deref().unwrap();
                         let file_page = page + offset;
+                        let location = place.location.replace(' ', "");
+                        let location = location.strip_prefix("学生用书").unwrap_or(&location);
                         assert!(
                             !title.is_empty()
-                                && place
-                                    .location
-                                    .replace(' ', "")
-                                    .starts_with(&format!("印刷第{page}页"))
+                                && location.starts_with(&format!("印刷第{page}页"))
                                 && (source.ends_with(&format!("/{file_page}.jpg"))
-                                    || source.ends_with(&format!("#page={file_page}")))
+                                    || source.ends_with(&format!("#page={file_page}"))),
+                            "{volume} {chapter} 原页定位不一致: {location}, {source}"
                         );
                         let [basic, transfer] = place.diagnostic_questions.as_slice() else {
                             panic!("{volume} {chapter} 缺少原页基础题或迁移题");

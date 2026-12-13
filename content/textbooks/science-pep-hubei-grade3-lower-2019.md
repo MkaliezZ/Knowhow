@@ -32,7 +32,7 @@
 
 教师可另外观察学生怎样为同株植物作定期记录、怎样在同一条件下比较多组数据、怎样说明设计改动前后所用的同一判据。关于伽利略的封瓶称量按原书科学史阅读，配题只比较现成记录。
 
-目前有18个登记点的原页题组待补。第7页给等量土、等量水的渗水比较，但没有沥水后保水量的称重数据；第17页记录已发芽幼苗的养护条件，无法据此辨认种子萌发阶段缺水的效应；第19页图示根和茎与水的关系，缺空白蒸发对照及染色茎的横切面对照；第10页也未记录两种岩样相互刻画后擦去粉末的验证。
+这一轮之前还有18个登记点的原页题组待补。第17页的浇水对照针对已发芽幼苗。第19页的图用于讨论根和茎与水的关系，未展示染色茎横切面。第10页未给相互刻画后擦去粉末的验证记录。
 
 ## 同版原页新增题组
 
@@ -47,3 +47,20 @@
 | 第19课 测试与改进 | 给小车部件更换图标明连接位置 | [61 / 63](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=63) |
 
 本批增加3条科学内部关系和5条跨学科关系，并复核两条已有科学关系。小车的图示和给定记录分别衔接数学中的视图、物理中的计时与弹性势能。土样观察衔接地理中的孔隙、入渗与保水证据。
+
+## 从实验方法到课堂证据
+
+本批为8个登记点补齐同版原页基础与迁移练习，全册40个登记点中30个已有这类题组。课堂观察卡、模型车和泥船的读表数据为配题自编。以下各链接定位到原书的对应页。
+
+| 原课 | 学习任务 | 印刷页 / PDF页 |
+| --- | --- | --- |
+| 第2课 比较不同的土壤 | 从等量渗水对照转向比较土样留下的水 | [7 / 9](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=9) |
+| 第5课 养护凤仙花 | 在浇水方案比较中加入同位置的土壤观察 | [17 / 19](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=19) |
+| 第6课 根 茎 叶 | 从原图的油层辨认吸水试验需要排查的因素 | [19 / 21](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=21) |
+| 第7课 花 果实 种子 | 给同一朵花定位并跟踪谢花后的果实 | [22 / 24](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=24) |
+| 第13课 笔杆上橡胶套的作用 | 把同载荷的接触面对照迁移到模型轮面 | [41 / 43](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=43) |
+| 第14课 橡皮泥在水中的沉浮 | 先对照同量材料的形状，再约定浮船载重标准 | [44 / 46](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=46) |
+| 第16课 玩小球 | 把小球直行和转动图合用为滚动观察线索 | [51 / 53](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=53) |
+| 第17课 赛小车 | 把速度资料里的路程落实为小车实际行经长度 | [54 / 56](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=56) |
+
+仍待补的教学证据包括不同朝向的种子发芽记录、染色茎横切面、玩具在侧向作用前后的点迹和损坏零端后的尺读数。
