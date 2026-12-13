@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_historical_settlements_geometry_civics_and_economy",
+  "latest_verified_batch": "extend_primary_chinese_and_pair_ecnu_physical_education",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -98781,8 +98781,280 @@
       }
     }
   },
+  "extend_primary_chinese_and_pair_ecnu_physical_education": {
+    "baseline_commit": "022c08f223542e13e565f00dfe5723152ea68676",
+    "previous": {
+      "topics": 25335,
+      "diagnostic_questions": 135744,
+      "links": 37468,
+      "cross_subject_links": 6483
+    },
+    "current": {
+      "topics": 25345,
+      "diagnostic_questions": 135778,
+      "links": 37484,
+      "cross_subject_links": 6488
+    },
+    "activities": 17,
+    "scope": "小学六上围绕中心意思写、华东师大版高中体育与健康。",
+    "priority_nine": {
+      "topics": 9299,
+      "paired": 9299,
+      "diagnostic_questions": 101031
+    },
+    "other_eight": {
+      "topics": 2478,
+      "paired": 1630,
+      "diagnostic_questions": 7679
+    },
+    "strict_book_gaps_closed": 7,
+    "strict_book_gaps_before": 1317,
+    "strict_book_gaps_after": 1310,
+    "closures_by_subject": {
+      "体育与健康": 7
+    },
+    "volume_coverage": {
+      "priority_nine": 107,
+      "other_eight": 1203
+    },
+    "sources": {
+      "chinese": {
+        "proof": {
+          "freeze": "e749701238f7bdb09678987bf9d4812e79108616792b6a6485a6fe73dae8a34f",
+          "append": "70055cefeb81ef896e80847b0295b8e3a66418e3d6fcb4c2eb4b049b37c3f147",
+          "verified": "21302a4a22b0cdafef7d1d5fa352d48c36eb2fa0a0572e141fce9023c9bf171a",
+          "activities": 10,
+          "new_questions": 20,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/75.jpg",
+            "printed_page": 70,
+            "file_page": 75,
+            "sha256": "346ae9c646308dc55e93cbdbc88d7762a5360db12f4ed1305baf145dcc09104d"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/76.jpg",
+            "printed_page": 71,
+            "file_page": 76,
+            "sha256": "dc5a34febb56da03af64a07fb4abef58f6dadb404dc1d9b062413747c984d960"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/77.jpg",
+            "printed_page": 72,
+            "file_page": 77,
+            "sha256": "4039b11b1841068f8846ee39c82190042b537a813180069665a594e94e66003b"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/78.jpg",
+            "printed_page": 73,
+            "file_page": 78,
+            "sha256": "3b5bb0ca8bb5ca88dd4f2327ef36f44d323e7f4fe8b025d149aa4d7a63f6388d"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/79.jpg",
+            "printed_page": 74,
+            "file_page": 79,
+            "sha256": "0d67b36b03583be77f774535c2a07888c390bef538ee363cb694931a1bf61432"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/80.jpg",
+            "printed_page": 75,
+            "file_page": 80,
+            "sha256": "fb2e0833c39379b31f4f6c2f8ea24ec6081971cab0b1ea9d76238b3a5b0ed06f"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/81.jpg",
+            "printed_page": 76,
+            "file_page": 81,
+            "sha256": "65c8a8572542baf716f9375373be8fd2dd9f60ceca283abffeef82c41a3ee79b"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/82.jpg",
+            "printed_page": 77,
+            "file_page": 82,
+            "sha256": "f851c1f6c9ad14bc97c497168b0bc7d997826145e9d13ba616066bdaf7da305c"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/84.jpg",
+            "printed_page": 79,
+            "file_page": 84,
+            "sha256": "511d3fb13375beaa1c8ba7c2348dbe19478266ff06b251e8e09c1aa081e92ab2"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/85.jpg",
+            "printed_page": 80,
+            "file_page": 85,
+            "sha256": "c1005a5de9020a214bde82574c9dd8ec25156eda8c57ddb7227ae63dc8c7c65c"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "语文",
+            "edition": "统编语文（义教修订教材）",
+            "volume": "六年级上册",
+            "registered_topics": 66,
+            "observation_only": 0,
+            "with_page_reference": 66,
+            "with_page_anchored_practice": 66,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 13,
+        "cross_subject_links": 3
+      },
+      "pe": {
+        "proof": {
+          "freeze": "bc854a99e5c8f1fbd4cf9aca9029384b310e64c2443e33791d1c662db8a43a8b",
+          "append": "c529c24e45009dfb3bc5b45385b5471bc8f1557e8fb25823bc501b32add1b799",
+          "verified": "96306305b38ca829f9ebad41d89972f3327f6e31f755e6b678aed20e51a12695",
+          "activities": 7,
+          "new_questions": 14,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 7
+        },
+        "printed_originals": [
+          {
+            "url": "https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=15",
+            "printed_page": 8,
+            "file_page": 15,
+            "sha256": "f9393a6a85ddcd882b7d395d64e979730c539a5502df1147f0a05f40728c9db3"
+          },
+          {
+            "url": "https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=17",
+            "printed_page": 10,
+            "file_page": 17,
+            "sha256": "f9393a6a85ddcd882b7d395d64e979730c539a5502df1147f0a05f40728c9db3"
+          },
+          {
+            "url": "https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=26",
+            "printed_page": 19,
+            "file_page": 26,
+            "sha256": "f9393a6a85ddcd882b7d395d64e979730c539a5502df1147f0a05f40728c9db3"
+          },
+          {
+            "url": "https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=46",
+            "printed_page": 39,
+            "file_page": 46,
+            "sha256": "f9393a6a85ddcd882b7d395d64e979730c539a5502df1147f0a05f40728c9db3"
+          },
+          {
+            "url": "https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=177",
+            "printed_page": 170,
+            "file_page": 177,
+            "sha256": "f9393a6a85ddcd882b7d395d64e979730c539a5502df1147f0a05f40728c9db3"
+          },
+          {
+            "url": "https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=191",
+            "printed_page": 184,
+            "file_page": 191,
+            "sha256": "f9393a6a85ddcd882b7d395d64e979730c539a5502df1147f0a05f40728c9db3"
+          },
+          {
+            "url": "https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=216",
+            "printed_page": 209,
+            "file_page": 216,
+            "sha256": "f9393a6a85ddcd882b7d395d64e979730c539a5502df1147f0a05f40728c9db3"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "体育与健康",
+            "edition": "华东师大版高中体育与健康（2019）",
+            "volume": "必修全一册",
+            "registered_topics": 30,
+            "observation_only": 0,
+            "with_page_reference": 18,
+            "with_page_anchored_practice": 18,
+            "missing_practice_topic_ids": [
+              "pe.senior-compare-food-labels-and-storage-for-school-activities",
+              "pe.senior-distinguish-eye-habit-screening-and-injury-response",
+              "pe.senior-follow-hazard-specific-evacuation-and-roll-call",
+              "pe.senior-judge-health-claims-through-habits-and-reliable-evidence",
+              "pe.senior-long-jump-module-2-skills",
+              "pe.senior-match-infectious-disease-prevention-to-transmission-route",
+              "pe.senior-prevent-sport-injury-and-document-recovery",
+              "pe.senior-recognize-common-sport-injury-and-activate-school-help",
+              "pe.senior-seek-professional-support-for-persistent-distress",
+              "pe.senior-select-flexibility-method-by-warmup-task-and-range",
+              "pe.senior-set-an-individual-endurance-goal-by-changing-one-demand",
+              "pe.senior-track-emotions-and-test-a-safe-coping-plan"
+            ]
+          }
+        ],
+        "new_links": 3,
+        "cross_subject_links": 2
+      }
+    },
+    "new_topics": 10,
+    "new_questions": 34,
+    "new_links": 16,
+    "cross_subject_links": 5,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 34
+    },
+    "retained_source_scope": "按同版教材、配套读本和出版报告印刷页验收。",
+    "verification": {
+      "release_sha256": "daf91bf30c40b98ab4a7327dfb7e6d43d995f0543d7abb207bc00f0e56d79eb7",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 297,
+        "interrupted": 17,
+        "edges": 16,
+        "activities": 17,
+        "correct_grades": 68,
+        "incorrect_grades_with_feedback": 34,
+        "completed_corrected_retries": 17,
+        "resumed_after_restart": 17,
+        "browser_graded": 34,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 17,
+        "browser_history_resumed": 17,
+        "separate_platform_and_direct_url": 17,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 17,
+        "grades": 34,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 0,
+        "proof_sha256": "3527649c3897edab9b2f1d43766c6e7c05a9cb25c883d87badad7940da671f39"
+      },
+      "sqlite_completed": 68,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r201-qa-run-20261213-081019-259953\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 16,
+      "cross_subject_browser_checks": 5,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 11,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 9,289 个知识点，9,289 个已有同页基础和迁移题。按版本和册次计，九科仍有 107 处待配，其余八科另有 849 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 9,299 个知识点，9,299 个已有同页基础和迁移题。按版本和册次计，九科仍有 107 处待配，其余八科另有 848 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

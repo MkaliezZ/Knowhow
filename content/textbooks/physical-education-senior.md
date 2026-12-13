@@ -9,6 +9,8 @@
 
 37 个知识点有 59 条章节定位。两册都是高中全一册，筛选中的年级沿用知识库建议年级。学校可结合自己的选课和活动计划安排学期。附录 4 的具体评价表和课堂证据可从课标原页及课堂活动查阅。教材入口用于复习相关概念和专项动作，后续可按正文继续细化定位。[课堂取证](../practice/physical-education.md#普通高中附录-4-教学与评价案例取证)
 
+[华东师大版 2019 年必修全一册课堂记录补充选练](physical-education-senior-ecnu-school-records.md)
+
 ## 粤教版必修全一册逐页选练
 
 本次核对广东教育出版社2019年8月第1版、2026年8月第13次印刷的学生用书，ISBN 978-7-5548-2831-1。目录和版权信息来自国家平台；表中原图编号为印刷页加7。29个原登记点中，25个已有基础题和迁移题，共涉及24页。学习页沿用原有建议年级，24个活动在高一，1个在高三。 [版权页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff95c2f5-7739-4713-ba7a-286a65d5fef8.t/zh-CN/1787023140714/transcode/image/3.jpg) · [目录上页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff95c2f5-7739-4713-ba7a-286a65d5fef8.t/zh-CN/1787023140714/transcode/image/6.jpg) · [目录下页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff95c2f5-7739-4713-ba7a-286a65d5fef8.t/zh-CN/1787023140714/transcode/image/7.jpg)
