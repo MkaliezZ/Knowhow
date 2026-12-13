@@ -1,6 +1,6 @@
 # 人教版八年级下册物理逐页选练
 
-选择物理、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。全册 94 个在库知识点各配一题基础题和一题迁移题，共涉及 86 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc)
+选择物理、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。全册 97 个在库知识点各配一题基础题和一题迁移题，共涉及 87 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 31 页比较滚动支承、油膜与气垫的减摩方式。第 50 页从模型水位比较挡板两侧压强，第 78 页根据最小可辨间距计算密度计标度杆面积上限。第 90 页由牵引输出功率反求力，第 120 页用有用功和总功记录检验负载与效率的关系。
 
@@ -155,3 +155,13 @@
 | [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/14.jpg) | “材料的力学性能”介绍可恢复形变、不能恢复原状的形变及没有明显塑性形变的突然断裂。 | 用加载、卸载和断裂记录区分材料的三种表现 |
 | [第 10 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/15.jpg) | 图 7.2-5 利用细管中水面标记显示肉眼难辨的容器形变。 | 用细管液柱和对照记录判读容器的微小形变 |
 | [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/22.jpg) | 图 7-4 用水面确定共同水平视线，以两边立尺的示数测相对高度。 | 用共同水平视线反算并接续两地高差 |
+
+## 从浮力记录判断密度与载荷
+
+第 72 页用参比液与待测液的配对读数求密度，第 76 页核算模型的载荷余量，第 77 页对照有效读数范围与允差。
+
+| 印刷页 | 原书图文 | 学习活动 |
+| --- | --- | --- |
+| [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/77.jpg) | 练习第3题由两次示数反求浸没物体体积，第4题用已知固体数据判断未知液体密度。 | 用同一浸没物的参比记录反求未知液体密度 |
+| [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/81.jpg) | 第4题由排开空气的质量和充气后本体质量核算所装货物的质量。 | 用排开空气的质量分账判断模型可载质量 |
+| [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/82.jpg) | 跨学科实践提出用密度判读样品是否符合给定要求，图示仪器在容器中的位置。 | 用有效的密度读数区间核对给定允差 |

@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "science_and_high_school_politics_learning_routes",
+  "latest_verified_batch": "extend_junior_physics_buoyancy_measurement_evidence",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -90635,8 +90635,151 @@
       "isolated_topics": 0
     }
   },
+  "extend_junior_physics_buoyancy_measurement_evidence": {
+    "baseline_commit": "c321cf224a58521e8856a4825bec13ae04902d42",
+    "previous": {
+      "topics": 25028,
+      "diagnostic_questions": 134772,
+      "links": 36740,
+      "cross_subject_links": 6171
+    },
+    "current": {
+      "topics": 25031,
+      "diagnostic_questions": 134778,
+      "links": 36746,
+      "cross_subject_links": 6174
+    },
+    "activities": 3,
+    "scope": "人教八年级下册第十章浮力。",
+    "priority_nine": {
+      "topics": 8995,
+      "paired": 8995,
+      "diagnostic_questions": 100371
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1551,
+      "diagnostic_questions": 7339
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1484,
+    "strict_book_gaps_after": 1484,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 121,
+      "other_eight": 1363
+    },
+    "sources": {
+      "physics": {
+        "proof": {
+          "freeze": "d83056ad8681b1c8c698f6a2a634d699d04afaa4ea7574ffbadbd33f796ea44d",
+          "append": "d59ab626729ab871063250ef02b53bf8e5fdf21a7497ee801407e6deaecfd7ad",
+          "verified": "1e66f526b8bc95818b0ee13ec2fe41ee9d4882aa98132a7ea7c41049346dd546",
+          "activities": 3,
+          "new_questions": 6,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/77.jpg",
+            "printed_page": 72,
+            "file_page": 77,
+            "sha256": "91594fc36eee7283b97c8f35c47f6f91c2584682badbd41a932f44ad0725cf9b"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/81.jpg",
+            "printed_page": 76,
+            "file_page": 81,
+            "sha256": "2cbb07637ff1d6ee12b65c0a2bbb77e03abba93c5b4726f1835437037050a8a7"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/82.jpg",
+            "printed_page": 77,
+            "file_page": 82,
+            "sha256": "fe2a1708c53e696cafada970f2c358d6535df2bdb8f4692e003b33d43ce1c80c"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "物理",
+            "edition": "人教版（2022课标）",
+            "volume": "八年级下册",
+            "registered_topics": 97,
+            "observation_only": 0,
+            "with_page_reference": 97,
+            "with_page_anchored_practice": 97,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 6,
+        "cross_subject_links": 3
+      }
+    },
+    "new_topics": 3,
+    "new_questions": 6,
+    "new_links": 6,
+    "cross_subject_links": 3,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 6
+    },
+    "retained_source_scope": "核对国家平台印刷第 72、76、77 页及同版书影。",
+    "verification": {
+      "release_sha256": "5d4679bf9e291780ba846f9d2fe7bf794aa307321633792053a5547f93f6090f",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 63,
+        "interrupted": 3,
+        "edges": 6,
+        "activities": 3,
+        "correct_grades": 12,
+        "incorrect_grades_with_feedback": 6,
+        "completed_corrected_retries": 3,
+        "resumed_after_restart": 3,
+        "browser_graded": 6,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 3,
+        "browser_history_resumed": 3,
+        "separate_platform_and_direct_url": 3,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 3,
+        "grades": 6,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 0,
+        "proof_sha256": "93065b4a36cea01851289610f04b68c68a3d683496d1bdea35c6e654f8bd4b62"
+      },
+      "sqlite_completed": 12,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r179-qa-run-20261213-001622-643142\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 6,
+      "cross_subject_browser_checks": 3,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 3,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,992 个知识点，8,992 个已有同页基础和迁移题。按版本和册次计，九科仍有 121 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,995 个知识点，8,995 个已有同页基础和迁移题。按版本和册次计，九科仍有 121 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
