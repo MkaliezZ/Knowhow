@@ -6,9 +6,9 @@ Knowhow is a curriculum knowledge base for Jenny, covering preschool through upp
 
 ## Current coverage
 
-The catalog has 25,031 knowledge points and developmental goals, 134,778 diagnostic questions, and 36,746 links across 23 domains. Of those links, 6,174 connect different subjects. The nine priority subjects have 121 registered topic and volume placements still awaiting paired questions.
+The catalog has 25,031 knowledge points and developmental goals, 134,778 diagnostic questions, and 36,809 links across 23 domains. Of those links, 6,174 connect different subjects. The nine priority subjects have 121 registered topic and volume placements still awaiting paired questions.
 
-The latest update adds 3 textbook and original-source practice entries in physics. It includes 3 new knowledge points, 6 new diagnostic questions, and 6 graph links, including 3 across subjects.
+The latest update adds 63 within-subject links. 71 existing knowledge points gain their first direct link within the subject. 2,468 of 2,468 points in the eight other general school subjects have a within-subject link. [Graph coverage by subject](content/standards/STATUS.md#其余八门普通学科的图谱关系)
 
 All 8,995 cataloged points in the nine priority subjects have a link within their subject, and 4,331 also have a direct cross-subject link. The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
 

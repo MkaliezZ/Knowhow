@@ -3120,6 +3120,18 @@
       "unlocks": "tech.replan-on-a-teaching-grid-while-checking-motion-tracking-separately",
       "strength": "helpful",
       "reason": "把地面变化造成的循迹误差和网格中的路线限制分开记录，可以分别验证路径计划和实际运动。"
+    },
+    {
+      "prerequisite": "tech.track-sampling-quantization-and-output-in-a-signal-chain",
+      "unlocks": "tech.compare-a-composite-logic-output-with-a-truth-table-and-waveform",
+      "reason": "先把各采样时刻的亮度按同一阈值记为零或一，再把两个输入按相同时间片配对，用真值表核对各段灯光控制输出。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "tech.compare-equivalent-service-over-a-product-lifecycle",
+      "unlocks": "tech.estimate-a-cost-break-even-over-a-shared-service-period",
+      "reason": "先为两种挂袋确定同样的服务容量与使用期，清点各自更换次数。比较制作方案时，用同样的交付数量核对租用次数和总费用。",
+      "strength": "helpful"
     }
   ],
   "questions": [

@@ -18479,6 +18479,36 @@
       "unlocks": "it.take-turns-and-respect-others-in-digital-conversation",
       "strength": "helpful",
       "reason": "一年级第63页关注对方如何理解表情；二年级第38页继续把这一考虑用于不同意见下的用词、图符和礼貌回应。"
+    },
+    {
+      "prerequisite": "it.identify-recorded-data-in-a-familiar-system",
+      "unlocks": "it.compare-multiple-scores-on-radar-axes",
+      "reason": "先从手环记录找回数字对应的项目和单位，再把各项体测成绩按各自评价标准换成同一分制，只沿对应的评分轴比较。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "it.choose-a-part-to-whole-display",
+      "unlocks": "it.senior-audit-the-denominator-and-coverage-of-a-data-report",
+      "reason": "先用各组总人数还原两张构成图里的骑车人数，再根据报告约定清点实际测到的时段，用该组有效记录算超标率。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "it.read-trend-on-a-time-axis",
+      "unlocks": "it.senior-bind-data-fields-and-records-to-visual-marks",
+      "reason": "先沿日期顺序读同一株苗在哪几周升降，再按设备分开两条温度曲线，将点对回采样时刻并在缺读处留空。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "it.trim-a-media-clip-between-checked-endpoints",
+      "unlocks": "it.match-a-sound-generation-method-to-its-source",
+      "reason": "先试听朗读片段的起止，确认原话是否切全，再按原片编号和连接位置判断一段播报是否来自已有录音的拼接。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "it.infer-only-licensed-relations-in-a-knowledge-graph",
+      "unlocks": "it.check-generated-reasoning-against-task-constraints",
+      "reason": "先依据明示规则查出图谱推断缺少的条件，再用满足原条件、却违反模型结论的一组数字检验全称断言。",
+      "strength": "helpful"
     }
   ],
   "questions": [

@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_junior_physics_buoyancy_measurement_evidence",
+  "latest_verified_batch": "connect_remaining_ordinary_subject_learning_paths",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -90776,6 +90776,559 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "connect_remaining_ordinary_subject_learning_paths": {
+    "baseline_commit": "4e6c4e70a9b2d6edb50835ca299f9e35b51c8671",
+    "previous": {
+      "topics": 25031,
+      "diagnostic_questions": 134778,
+      "links": 36746,
+      "cross_subject_links": 6174
+    },
+    "current": {
+      "topics": 25031,
+      "diagnostic_questions": 134778,
+      "links": 36809,
+      "cross_subject_links": 6174
+    },
+    "activities": 0,
+    "scope": "科学、艺术、体育与健康、信息科技和技术与工程的学科内学习关系。",
+    "priority_nine": {
+      "topics": 8995,
+      "paired": 8995,
+      "diagnostic_questions": 100371
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1551,
+      "diagnostic_questions": 7339
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1484,
+    "strict_book_gaps_after": 1484,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 121,
+      "other_eight": 1363
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 63,
+    "cross_subject_links": 0,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "science.infectious-disease-three-links",
+        "unlocks": "science.junior-immune-memory",
+        "strength": "helpful",
+        "reason": "先在教材图中分清传染源、传播途径和易感对象，再用课堂资料卡区分阻隔外界进入的物理屏障与已有的特异性免疫记忆。"
+      },
+      {
+        "prerequisite": "science.observe-animals-without-disturbance",
+        "unlocks": "science.animal-background-matching-paper-model",
+        "strength": "helpful",
+        "reason": "先区分短时间未见和动物不存在，再在纸片模型中只改变背景，查明外观与背景的匹配怎样影响发现数。"
+      },
+      {
+        "prerequisite": "science.earthworm-and-animal-environmental-response",
+        "unlocks": "science.animal-behavior-function-and-acquisition",
+        "strength": "helpful",
+        "reason": "先从两张观察表分开读光照和湿度对动物位置的影响，再用接触经验不同的鸟类记录检验行为变化是否与学习有关。"
+      },
+      {
+        "prerequisite": "science.offspring-similarity-variation-record",
+        "unlocks": "science.animal-cloning-evidence-and-research-responsibility",
+        "strength": "helpful",
+        "reason": "先记录外观性状的相似和差异，再在公开案例中把遗传来源的鉴定证据、出生记录和后续健康观察分开。"
+      },
+      {
+        "prerequisite": "science.insulation-and-heat-dissipation-design",
+        "unlocks": "science.coordinate-body-systems-for-temperature-regulation",
+        "strength": "helpful",
+        "reason": "先沿保温模型追踪热量怎样传出，再从课堂表图中分清肌肉的产热与皮肤的散热。"
+      },
+      {
+        "prerequisite": "science.separate-nuclear-identity-and-electrons",
+        "unlocks": "science.direct-constituents-atom-molecule-or-ion",
+        "strength": "helpful",
+        "reason": "先从原子核与电子的计数识别中性和带电粒子，再用整体结构图判断材料由独立分子、连成网络的原子或离子直接构成。"
+      },
+      {
+        "prerequisite": "science.hazard-map-route-exposure",
+        "unlocks": "science.fire-evacuation-and-emergency-report",
+        "strength": "helpful",
+        "reason": "先读校园演练图上的图例、起点和路段状态，再从消防演练卡准确转述所在位置与原定出口的状态。"
+      },
+      {
+        "prerequisite": "science.identify-common-salts-from-data-and-labels",
+        "unlocks": "science.household-hazards-identify-prevent-and-report",
+        "strength": "helpful",
+        "reason": "先用成分标签区分外观相近的材料，再从家庭演练卡辨认容器外观与实际盛装物不符的情况。"
+      },
+      {
+        "prerequisite": "science.junior-cell-division-inventory",
+        "unlocks": "science.inherited-condition-examples-and-family-risk",
+        "strength": "helpful",
+        "reason": "先用条数读懂细胞模型里的染色体记录，再按教材资料卡区分单基因和染色体数目变化两类例子。"
+      },
+      {
+        "prerequisite": "science.growth-bar-claim-control",
+        "unlocks": "science.junior-chronic-risk-record",
+        "strength": "helpful",
+        "reason": "先从生长柱图找出同时变化的条件，再核对两组汇总调查的年龄分布，写清数据能支持的比较结论。"
+      },
+      {
+        "prerequisite": "science.compare-air-particle-mass-per-sampled-volume",
+        "unlocks": "science.junior-exposure-measure",
+        "strength": "helpful",
+        "reason": "先把测点数据统一为可比较的环境指标，再把环境读数与实际停留地点和时长配成同一条暴露记录。"
+      },
+      {
+        "prerequisite": "science.identify-common-salts-from-data-and-labels",
+        "unlocks": "science.junior-medicine-label-check",
+        "strength": "helpful",
+        "reason": "先用成分栏区分外观相近的材料，再在两份样例说明书中分别标出商品名称和主要有效成分。"
+      },
+      {
+        "prerequisite": "science.adolescent-varied-changes-and-care",
+        "unlocks": "science.recognize-human-development-across-life-stages",
+        "strength": "helpful",
+        "reason": "先比较同龄人的连续身高记录，再把动作、身高和其他阶段线索放进同一成长图表，核对一次测量能说明的范围。"
+      },
+      {
+        "prerequisite": "science.classify-samples-at-two-composition-levels",
+        "unlocks": "science.trace-element-to-oxide-to-acid-or-base",
+        "strength": "helpful",
+        "reason": "先为已知物质卡标出所属类别，再沿给出的转化记录逐段核对单质、氧化物与酸或碱的类别。"
+      },
+      {
+        "prerequisite": "arts.senior-map-garden-path-lines-to-sequential-views",
+        "unlocks": "arts.senior-distinguish-symbolic-layout-and-local-practical-needs",
+        "reason": "先沿园林路线标出转折、遮挡和停留点，再对照聚落平面与地势核对通行、排水及聚会空间，给象征图式另列依据。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-distinguish-supporting-brackets-from-applied-ornament",
+        "unlocks": "arts.senior-choose-an-architectural-study-model-by-the-spatial-question",
+        "reason": "先在木构节点图上标出上部、连接和支点，再为承重问题选结构模型，为外观或室内组织问题另选体量或空间模型。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-compare-glaze-appearance-with-controls",
+        "unlocks": "arts.senior-compare-celadon-profiles-using-shared-measurement-landmarks",
+        "reason": "先在对照样片中用相同观察条件比较釉面，再让两件青瓷朝向一致，按器高和共同测点描器形，分栏记录釉色与轮廓。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-compare-celadon-profiles-using-shared-measurement-landmarks",
+        "unlocks": "arts.senior-test-a-ritual-rank-claim-against-a-vessel-assemblage",
+        "reason": "先用共同测点比较单器的口径、高度和轮廓，再将同一出土背景下的成组礼器按类型、数量和尺度梯度排列，结合当期记录检验身份解释。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-motif-meaning-by-placement-and-user",
+        "unlocks": "arts.senior-support-a-flower-paintings-moral-reading-with-form-and-inscription",
+        "reason": "先找图案的使用场合和表达对象，再用枝叶姿态、笔墨和题识核查这一幅花卉画怎样借植物寄托情志。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.compare-compositions-by-path-weight-and-focal-changes",
+        "unlocks": "arts.senior-distinguish-reflection-from-perceived-visual-balance",
+        "reason": "先画出画面中的视线路径并标记面积和明暗重心，再沿指定轴检查逐点映照，分别写出视觉均衡和镜像关系的判断。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-distinguish-reflection-from-perceived-visual-balance",
+        "unlocks": "arts.senior-recompose-a-silhouette-with-a-fixed-set-of-modules",
+        "reason": "先在样稿上分开判断镜像对应和视觉分量，再用同一组模块旋转和移位，检查重心、外缘和空隙是否共同支持想表现的形象。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-use-proportion-as-a-measurable-design-choice",
+        "unlocks": "arts.senior-show-a-fractal-motif-at-successive-scales",
+        "reason": "先给一个图样定出可复核的缩放比例与连接点，再保留相邻两轮的替换图，比较各尺度子图的方向、尺寸和连接位置。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-distinguish-light-mixing-from-pigment-mixing-in-stage-design",
+        "unlocks": "arts.senior-separate-local-object-colour-from-reflected-surroundings-in-still-life",
+        "reason": "先辨认由光源和由表面材料造成的色差，再固定静物、主光和视点，只换相邻衬布，比较同一暗部的偏色和明暗层次。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-check-a-sculpted-gesture-around-the-whole-volume",
+        "unlocks": "arts.senior-reserve-carving-stock-by-aligning-animal-views",
+        "reason": "先从相邻视点定位雕塑的轮廓与空隙，再把同一鼻端、足部和底边转记到仿刻的正侧底三稿，保留后续还要用的最大体量。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-compose-a-science-visual-with-observed-and-imagined-layers",
+        "unlocks": "arts.senior-mark-convention-and-evidence-in-molecular-art",
+        "reason": "先在科学插图中分层标明观察记录与想象表达，再让分子造型的图例分别说明有依据的连接顺序和为表现目的选择的颜色、线宽。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-turn-a-sketch-discrepancy-into-a-testable-question",
+        "unlocks": "arts.senior-distinguish-aesthetic-response-from-growth-evidence",
+        "reason": "先把速写里看见的差异写成能复查的问题，再将观众的感受另列，设计固定光照、供水和观测时段的重复测量来检验植物变化。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-vary-initial-conditions-in-rule-based-visual-art",
+        "unlocks": "arts.senior-assess-an-ai-art-variation-against-an-expressive-brief",
+        "reason": "先用相同规则记录一个起点变化怎样影响图样，再为生成的备选图写共同表达要求，按可指出的构图、颜色和细节记录筛选及修改理由。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-read-compressed-relief-depth-against-its-ground",
+        "unlocks": "arts.senior-test-fit-and-relief-in-a-printed-art-object",
+        "reason": "先以底面和侧面轮廓核对凸起高度，再在同材料、同打印方向的局部试件上分别调连接间隙和纹饰尺寸，记录装配和观感。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-test-sightlines-through-overlapping-tunnel-book-layers",
+        "unlocks": "arts.senior-prototype-carton-graphics-across-folds-and-glue-tabs",
+        "reason": "先给相连纸面编号并从计划的观看位置检查样机里哪些内容被遮住，再在盒形折样上追踪外面、折线和粘舌处的图文方向。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-test-whether-a-visual-metaphor-communicates-a-product-claim",
+        "unlocks": "arts.senior-design-a-film-promotion-around-audience-and-screening-path",
+        "reason": "先请目标观众复述一张海报传达的具体内容，再让同一类观众从影片宣传中实际找出放映地点、场次和取得入场信息的步骤。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.keep-editable-subject-and-background-on-separate-art-layers",
+        "unlocks": "arts.senior-separate-artwork-master-from-network-renditions",
+        "reason": "先给人物和背景分层并分别试改，再保留可编辑的母稿，按使用场景另存网络展示版本，并用局部修改验证母稿依然可独立编辑。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-use-exposure-time-to-show-intentional-motion",
+        "unlocks": "arts.senior-control-depth-of-field-to-shift-attention-in-a-shot",
+        "reason": "先用快门对照识别由物体运动产生的拖影，再固定快门、机位和主体并试调景深，把注意变化对应到同一构图中清晰范围的改变。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-choose-plucked-or-bowed-articulation-for-a-string-phrase",
+        "unlocks": "arts.senior-bound-a-reconstructed-instrument-sound-by-its-evidence",
+        "reason": "先让同一弦乐句的音高、节奏相同，对照拨与拉的起音和延续。再读古乐器的形制及演奏图，分别记录材料能支持的奏法和当代试奏仍需假定的音色。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-encode-a-sequence-as-sound-and-test-what-can-be-recovered",
+        "unlocks": "arts.senior-check-retrograde-and-inversion-of-a-twelve-tone-row",
+        "reason": "先给音高类别约定一套能逐项还原的号码，保留原来的顺序记录。再写出十二音列的逆行与倒影，分别核对读序与相对音程的方向，并清点各音高类别是否只出现一次。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-use-striking-zones-to-identify-characters-in-a-drum-story",
+        "unlocks": "arts.senior-separate-membrane-and-jingle-colour-in-a-frame-drum-pattern",
+        "reason": "先在同一节奏里比较鼓心和鼓边，并给角色选择一种可辨的音色。再在带响片的手鼓上固定击奏部位和节拍，试听响片参与和受抑时的区别，指出鼓皮和响片各自提供的声音。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-test-classical-dance-expression-through-gaze-and-weight",
+        "unlocks": "arts.senior-carry-a-poetic-verb-and-its-emotional-turn-into-dance",
+        "reason": "先用同一舞句比较视线、移重、收势怎样改变观众读到的情绪。再把诗句里的动词和转折落到明确的拍位，请同伴指出哪一拍、哪个动作改变了人物的意图。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-mirror-a-partners-stage-movement-as-a-spatial-reflection",
+        "unlocks": "arts.senior-read-body-side-column-and-sequence-in-labanotation",
+        "reason": "先让面对面的伙伴完成镜面动作，每个人标出自己所用的左臂或右臂。再按舞者自身的侧别读拉班谱的身体栏位，按符号填充复核动作水平，最后照谱复演。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-retain-earlier-body-layers-in-a-dance-relay",
+        "unlocks": "arts.senior-read-body-side-column-and-sequence-in-labanotation",
+        "reason": "先保留舞蹈接力前一轮的动作和起拍，再叠加新的身体动作。读一小段拉班谱时分栏指认各身体部位的起拍和先后，让另一组按谱合回完整动作。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-assign-stage-handoffs-with-an-observable-done-condition",
+        "unlocks": "arts.senior-compare-two-rehearsal-passes-to-locate-a-missed-stage-cue",
+        "reason": "先给交接表中的灯光、道具或上场任务写明交付人、约定信号和能当场验收的结果。再对照同场复排的提示表和实际发生时点，每次只改一个环节，定位是哪一次交接漏了提示。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-choose-representative-lived-detail-for-a-play",
+        "unlocks": "arts.senior-connect-a-playwrights-documented-experience-to-a-dramatic-choice",
+        "reason": "先记下创编时如何把观察到的多个生活细节取舍并合成一个可演的动作。再对读剧作家的书信、草稿或创作自述与相应场景，指出哪处取舍有材料支持。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-locate-a-spoken-syllable-error-in-onset-nucleus-or-coda",
+        "unlocks": "arts.senior-shape-xiqu-spoken-phrases-with-stage-purpose",
+        "reason": "先根据听者的复述找出出字、立字或归音的问题，用同一句台词复查辨字。再保持字音清楚，分别试读同一段念白的停顿和速度，请听者说出哪个版本听起来是在催问或试探。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.senior-make-a-spoken-soliloquys-addressee-readable",
+        "unlocks": "arts.senior-separate-a-characters-report-from-stage-confirmed-events",
+        "reason": "先排演独白并标记谁在说、向谁说及对方是否在场。再读一段有转述的剧本，分栏登记谁声称发生了什么、舞台何时显示了什么，待后场真正出现新证据才更新事件表。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "it.senior-choose-a-3d-representation-for-a-domain-task",
+        "unlocks": "it.senior-propagate-a-dimension-through-a-modular-3d-design",
+        "reason": "先判断展示架转轴的配合检查需要真实尺寸和部件位置，再用同一中心基准配置两侧卡扣，使背板改宽后仍能核对装配。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "it.senior-rebuild-a-3d-feature-from-constructive-operations",
+        "unlocks": "it.senior-choose-extrusion-or-revolution-from-the-required-solid",
+        "reason": "先用从底座减去圆柱解释贯穿孔所留出的空间，再沿有空隙的截面绕轴旋转，用内侧到轴的距离核算套圈孔径。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "it.senior-implement-a-filtered-accumulator-from-a-data-rule",
+        "unlocks": "it.senior-evaluate-a-polynomial-by-horner-steps",
+        "reason": "先逐轮跟踪累计量，保留记录中的有效零。逐项求多项式时，把缺项的系数记为零，仍执行对应一轮乘加。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "it.senior-support-a-3d-work-critique-with-visible-design-evidence",
+        "unlocks": "it.senior-verify-a-3d-design-against-use-and-viewing-conditions",
+        "reason": "先指出单一渲染视角隐去了哪些把手连接证据，再固定视角和灯光对照两版标记，从可重做的比较判断材质调整效果。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "it.senior-audit-the-denominator-and-coverage-of-a-data-report",
+        "unlocks": "it.senior-validate-a-discovered-association-before-using-it-for-decisions",
+        "reason": "先用相同观测时段核对两处采样范围，再在小稿和大稿各层分别比较成功率，并用共同的稿件构成复核总体排序。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "it.identify-recorded-data-in-a-familiar-system",
+        "unlocks": "it.compare-multiple-scores-on-radar-axes",
+        "reason": "先从手环记录找回数字对应的项目和单位，再把各项体测成绩按各自评价标准换成同一分制，只沿对应的评分轴比较。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "it.choose-a-part-to-whole-display",
+        "unlocks": "it.senior-audit-the-denominator-and-coverage-of-a-data-report",
+        "reason": "先用各组总人数还原两张构成图里的骑车人数，再根据报告约定清点实际测到的时段，用该组有效记录算超标率。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "it.read-trend-on-a-time-axis",
+        "unlocks": "it.senior-bind-data-fields-and-records-to-visual-marks",
+        "reason": "先沿日期顺序读同一株苗在哪几周升降，再按设备分开两条温度曲线，将点对回采样时刻并在缺读处留空。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "it.trim-a-media-clip-between-checked-endpoints",
+        "unlocks": "it.match-a-sound-generation-method-to-its-source",
+        "reason": "先试听朗读片段的起止，确认原话是否切全，再按原片编号和连接位置判断一段播报是否来自已有录音的拼接。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "it.infer-only-licensed-relations-in-a-knowledge-graph",
+        "unlocks": "it.check-generated-reasoning-against-task-constraints",
+        "reason": "先依据明示规则查出图谱推断缺少的条件，再用满足原条件、却违反模型结论的一组数字检验全称断言。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "tech.track-sampling-quantization-and-output-in-a-signal-chain",
+        "unlocks": "tech.compare-a-composite-logic-output-with-a-truth-table-and-waveform",
+        "reason": "先把各采样时刻的亮度按同一阈值记为零或一，再把两个输入按相同时间片配对，用真值表核对各段灯光控制输出。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "tech.compare-equivalent-service-over-a-product-lifecycle",
+        "unlocks": "tech.estimate-a-cost-break-even-over-a-shared-service-period",
+        "reason": "先为两种挂袋确定同样的服务容量与使用期，清点各自更换次数。比较制作方案时，用同样的交付数量核对租用次数和总费用。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.draw-a-name-by-turning-character-strokes-into-recognizable-images",
+        "unlocks": "arts.turn-a-found-natural-shape-into-an-image-by-its-outline",
+        "reason": "先用原有笔画表现物象的一部分，请伙伴认字和认物。再把叶片或石子的原轮廓当作起点，转动后选择最像头、身体或尾巴的部位，让伙伴指出是什么形状帮他认出对象。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.keep-a-turning-paper-toys-hub-centred-and-free",
+        "unlocks": "arts.balance-a-small-art-toy-by-adjusting-one-side",
+        "reason": "先给纸玩具标出转轴，对照轴位改变前后的转动。再给平衡小鸡标出支点，固定支点，每次只移动一边的一件装饰，比较两次是否向同一侧倾斜。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.record-a-family-object-with-a-picture-and-its-story",
+        "unlocks": "arts.keep-a-few-observed-stages-in-an-illustrated-growth-record",
+        "reason": "先用老物件照片圈出看得见的磨痕，把家人的讲述另写在旁。再画同一株植物或昆虫的连续小图，每次保留同一部位供比较，加上观察次序，把漏看的时段留空。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "arts.trace-and-coil-a-continuous-spiral-for-a-snail-shell",
+        "unlocks": "arts.repeat-a-wrapping-sequence-on-a-craft-form",
+        "reason": "先用手指沿蜗牛壳从中心走到外圈，检查走向能否不断开。再顺着底形试绕，标出换色的位置，接头后沿同一走向继续原来的色序。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "pe.carry-return-and-check-classroom-movement-equipment",
+        "unlocks": "pe.use-a-workflow-and-motion-check-to-improve-equipment-turnover",
+        "reason": "先按标识确认器材归位，再把同一批器材的送交、等待和归还分段记录，核对改动后是否少等待、归位是否准确。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "pe.use-a-workflow-and-motion-check-to-improve-equipment-turnover",
+        "unlocks": "pe.redesign-a-movement-task-after-reviewing-worker-and-use-needs",
+        "reason": "先在器材交接记录里分开比较用时和归位正确情况，再用相同口径检查储位改动，并记录不同使用者能否顺利完成。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "pe.observe-effort-and-share-roles-in-a-repeated-task",
+        "unlocks": "pe.adapt-a-seasonal-growing-game-to-local-evidence",
+        "reason": "先用观察记录说清重复任务中谁负责哪一步，再参照本地种植记录为模拟游戏安排工序，并标明各站的分工。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "pe.read-and-exchange-roles-at-a-school-sports-event",
+        "unlocks": "pe.track-real-practice-and-personal-improvement",
+        "reason": "先从解说中区分亲眼看见的赛况与尚未核实的经过，再用比赛中自己确实承担过的一次任务填写角色自评。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "pe.test-which-play-equipment-fits-the-task-with-safe-materials",
+        "unlocks": "pe.ball-level-2-safe-teamwork",
+        "reason": "先用试玩记录核对球的大小和可控性，再把检查扩展到小组球类练习的器材状态、活动范围和停止信号。",
+        "strength": "helpful"
+      }
+    ],
+    "within_subject_coverage": {
+      "科学": {
+        "topics": 710,
+        "before": 696,
+        "after": 710,
+        "newly_connected": [
+          "science.animal-background-matching-paper-model",
+          "science.animal-behavior-function-and-acquisition",
+          "science.animal-cloning-evidence-and-research-responsibility",
+          "science.coordinate-body-systems-for-temperature-regulation",
+          "science.direct-constituents-atom-molecule-or-ion",
+          "science.fire-evacuation-and-emergency-report",
+          "science.household-hazards-identify-prevent-and-report",
+          "science.inherited-condition-examples-and-family-risk",
+          "science.junior-chronic-risk-record",
+          "science.junior-exposure-measure",
+          "science.junior-immune-memory",
+          "science.junior-medicine-label-check",
+          "science.recognize-human-development-across-life-stages",
+          "science.trace-element-to-oxide-to-acid-or-base"
+        ],
+        "remaining": []
+      },
+      "艺术": {
+        "topics": 609,
+        "before": 570,
+        "after": 609,
+        "newly_connected": [
+          "arts.balance-a-small-art-toy-by-adjusting-one-side",
+          "arts.draw-a-name-by-turning-character-strokes-into-recognizable-images",
+          "arts.keep-a-few-observed-stages-in-an-illustrated-growth-record",
+          "arts.keep-editable-subject-and-background-on-separate-art-layers",
+          "arts.record-a-family-object-with-a-picture-and-its-story",
+          "arts.repeat-a-wrapping-sequence-on-a-craft-form",
+          "arts.senior-assess-an-ai-art-variation-against-an-expressive-brief",
+          "arts.senior-assign-stage-handoffs-with-an-observable-done-condition",
+          "arts.senior-bound-a-reconstructed-instrument-sound-by-its-evidence",
+          "arts.senior-carry-a-poetic-verb-and-its-emotional-turn-into-dance",
+          "arts.senior-check-retrograde-and-inversion-of-a-twelve-tone-row",
+          "arts.senior-choose-plucked-or-bowed-articulation-for-a-string-phrase",
+          "arts.senior-compare-celadon-profiles-using-shared-measurement-landmarks",
+          "arts.senior-connect-a-playwrights-documented-experience-to-a-dramatic-choice",
+          "arts.senior-control-depth-of-field-to-shift-attention-in-a-shot",
+          "arts.senior-design-a-film-promotion-around-audience-and-screening-path",
+          "arts.senior-distinguish-aesthetic-response-from-growth-evidence",
+          "arts.senior-distinguish-reflection-from-perceived-visual-balance",
+          "arts.senior-distinguish-supporting-brackets-from-applied-ornament",
+          "arts.senior-distinguish-symbolic-layout-and-local-practical-needs",
+          "arts.senior-encode-a-sequence-as-sound-and-test-what-can-be-recovered",
+          "arts.senior-locate-a-spoken-syllable-error-in-onset-nucleus-or-coda",
+          "arts.senior-make-a-spoken-soliloquys-addressee-readable",
+          "arts.senior-mark-convention-and-evidence-in-molecular-art",
+          "arts.senior-mirror-a-partners-stage-movement-as-a-spatial-reflection",
+          "arts.senior-prototype-carton-graphics-across-folds-and-glue-tabs",
+          "arts.senior-read-body-side-column-and-sequence-in-labanotation",
+          "arts.senior-read-compressed-relief-depth-against-its-ground",
+          "arts.senior-recompose-a-silhouette-with-a-fixed-set-of-modules",
+          "arts.senior-reserve-carving-stock-by-aligning-animal-views",
+          "arts.senior-retain-earlier-body-layers-in-a-dance-relay",
+          "arts.senior-separate-a-characters-report-from-stage-confirmed-events",
+          "arts.senior-separate-local-object-colour-from-reflected-surroundings-in-still-life",
+          "arts.senior-separate-membrane-and-jingle-colour-in-a-frame-drum-pattern",
+          "arts.senior-show-a-fractal-motif-at-successive-scales",
+          "arts.senior-support-a-flower-paintings-moral-reading-with-form-and-inscription",
+          "arts.senior-test-a-ritual-rank-claim-against-a-vessel-assemblage",
+          "arts.senior-test-fit-and-relief-in-a-printed-art-object",
+          "arts.trace-and-coil-a-continuous-spiral-for-a-snail-shell"
+        ],
+        "remaining": []
+      },
+      "信息科技": {
+        "topics": 371,
+        "before": 361,
+        "after": 371,
+        "newly_connected": [
+          "it.check-generated-reasoning-against-task-constraints",
+          "it.choose-a-part-to-whole-display",
+          "it.compare-multiple-scores-on-radar-axes",
+          "it.match-a-sound-generation-method-to-its-source",
+          "it.read-trend-on-a-time-axis",
+          "it.senior-choose-a-3d-representation-for-a-domain-task",
+          "it.senior-choose-extrusion-or-revolution-from-the-required-solid",
+          "it.senior-evaluate-a-polynomial-by-horner-steps",
+          "it.senior-support-a-3d-work-critique-with-visible-design-evidence",
+          "it.senior-validate-a-discovered-association-before-using-it-for-decisions"
+        ],
+        "remaining": []
+      },
+      "技术与工程": {
+        "topics": 61,
+        "before": 59,
+        "after": 61,
+        "newly_connected": [
+          "tech.compare-a-composite-logic-output-with-a-truth-table-and-waveform",
+          "tech.estimate-a-cost-break-even-over-a-shared-service-period"
+        ],
+        "remaining": []
+      },
+      "体育与健康": {
+        "topics": 510,
+        "before": 504,
+        "after": 510,
+        "newly_connected": [
+          "pe.adapt-a-seasonal-growing-game-to-local-evidence",
+          "pe.carry-return-and-check-classroom-movement-equipment",
+          "pe.read-and-exchange-roles-at-a-school-sports-event",
+          "pe.redesign-a-movement-task-after-reviewing-worker-and-use-needs",
+          "pe.test-which-play-equipment-fits-the-task-with-safe-materials",
+          "pe.use-a-workflow-and-motion-check-to-improve-equipment-turnover"
+        ],
+        "remaining": []
+      }
+    },
+    "verification": {
+      "release_sha256": "0c2f61f5908596127ac0ad2818cafef9f47879d185c858f6cb7167579880e1e3",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 63,
+      "cross_subject_browser_checks": 0,
+      "within_subject_graph_browser_checks": 63,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 63,
+        "proof_sha256": "5462713059847b8ae7f48412f8c83db11e2fb1c451c2f8f11b112ee44b023fbf"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {

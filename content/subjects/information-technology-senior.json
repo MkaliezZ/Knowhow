@@ -6572,6 +6572,36 @@
       "unlocks": "it.senior-verify-relational-queries-by-row-filter-and-group",
       "strength": "helpful",
       "reason": "先定结果按事件还是按唯一实体计数，再选择查询的行过滤与分组口径。"
+    },
+    {
+      "prerequisite": "it.senior-choose-a-3d-representation-for-a-domain-task",
+      "unlocks": "it.senior-propagate-a-dimension-through-a-modular-3d-design",
+      "reason": "先判断展示架转轴的配合检查需要真实尺寸和部件位置，再用同一中心基准配置两侧卡扣，使背板改宽后仍能核对装配。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "it.senior-rebuild-a-3d-feature-from-constructive-operations",
+      "unlocks": "it.senior-choose-extrusion-or-revolution-from-the-required-solid",
+      "reason": "先用从底座减去圆柱解释贯穿孔所留出的空间，再沿有空隙的截面绕轴旋转，用内侧到轴的距离核算套圈孔径。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "it.senior-implement-a-filtered-accumulator-from-a-data-rule",
+      "unlocks": "it.senior-evaluate-a-polynomial-by-horner-steps",
+      "reason": "先逐轮跟踪累计量，保留记录中的有效零。逐项求多项式时，把缺项的系数记为零，仍执行对应一轮乘加。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "it.senior-support-a-3d-work-critique-with-visible-design-evidence",
+      "unlocks": "it.senior-verify-a-3d-design-against-use-and-viewing-conditions",
+      "reason": "先指出单一渲染视角隐去了哪些把手连接证据，再固定视角和灯光对照两版标记，从可重做的比较判断材质调整效果。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "it.senior-audit-the-denominator-and-coverage-of-a-data-report",
+      "unlocks": "it.senior-validate-a-discovered-association-before-using-it-for-decisions",
+      "reason": "先用相同观测时段核对两处采样范围，再在小稿和大稿各层分别比较成功率，并用共同的稿件构成复核总体排序。",
+      "strength": "helpful"
     }
   ],
   "questions": [
