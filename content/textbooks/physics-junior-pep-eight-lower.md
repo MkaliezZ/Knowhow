@@ -1,6 +1,6 @@
 # 人教版八年级下册物理逐页选练
 
-选择物理、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。全册 75 个在库知识点各配一题基础题和一题迁移题，共涉及 67 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc)
+选择物理、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。全册 83 个在库知识点各配一题基础题和一题迁移题，共涉及 75 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 31 页比较滚动支承、油膜与气垫的减摩方式。第 50 页从模型水位比较挡板两侧压强，第 78 页根据最小可辨间距计算密度计标度杆面积上限。第 90 页由牵引输出功率反求力，第 120 页用有用功和总功记录检验负载与效率的关系。
 
@@ -115,3 +115,18 @@
 | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/81.jpg) | 用重力和浮力求浸没物体所受的底部支持力 | 第3题以同一固体先下沉，再静止在盛有盐水的容器底部为两段状态，末问底部的支持力。 |
 | [第 100 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/105.jpg) | 用初动能和机械能损失判断球的反弹高度 | 第3题要求解释球在某种向下抛掷方式下反弹高于原抛出位置的条件。 |
 | [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/115.jpg) | 逐级追踪组合杠杆的输入、输出力和对应力臂 | 第4题以指甲剪示意图为例指出同一工具含有省力和费力两种杠杆，要求分别辨认。 |
+
+## 功、机械能与简单机械中的数据判读
+
+八组练习用虚构记录练习按阶段计功、判断能量状态，以及从数据检验力臂、机械效率和模型条件。
+
+| 印刷页 | 原书图文 | 学习活动 |
+| --- | --- | --- |
+| [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/92.jpg) | 图 11.1–6 与第 1 题标出施力结束的位置，并分别询问前后两段。 | 把同一施力者的功按记录分段再合计 |
+| [第 95 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/100.jpg) | 第 2、3 题给出不同运动与高度的组合，要求分别辨认能量类型。 | 把动能与重力势能分列，比较同一模型的不同状态 |
+| [第 101 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/106.jpg) | 第 4 题给出起终层号、每层高度与运行时间，需要先确定层间间隔数。 | 由标号差求竖直高度，再计算指定阶段功率 |
+| [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/113.jpg) | 页首思考题把待测物由重改轻，询问两个力臂该怎样选。 | 按读数下限和量程筛选杠杆的力臂比 |
+| [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/119.jpg) | 图 12.3–4 并列直接拉、定滑轮、动滑轮，并列出方向、力和移动距离的比较要求。 | 用直接拉动当基线，分开核对方向、力和位移 |
+| [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/124.jpg) | 例题把目标物所得机械功作为分子，把输入端做功作为分母。 | 从机械效率目标反推允许的总功 |
+| [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/126.jpg) | 表格第 3 题对照两位同学以各自器材得到的 G、h、F、s 记录。 | 从机械效率表区分已见差异和单因素解释 |
+| [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/128.jpg) | 图 12–8 第 9 题给两帧凸轮示意，圆轮半径不变，弹簧侧力和力臂互相补偿。 | 用力臂变化补偿弹簧拉力变化 |

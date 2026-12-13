@@ -1,6 +1,6 @@
 # 人教版八年级上册地理逐页选练
 
-本册 54 个在库知识点均有指定的基础题和迁移题。按知识点和去重题对计有 57 组练习，分布在 51 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e916d49-8495-4606-9a97-672ba6489eb8&catalogType=tchMaterial&subCatalog=dzjc)
+本册 61 个在库知识点均有指定的基础题和迁移题。按知识点和去重题对计有 64 组练习，分布在 58 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e916d49-8495-4606-9a97-672ba6489eb8&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 51 页沿黄河追踪泥沙来源和淤积，第 68 页从南水北调图例区分工程与方案，实际输水量用题给受水口记录判断。第 83 页用灌溉遗产清单制作分类图，辨认图中空白所能支持的结论。
 
@@ -174,3 +174,17 @@
 第110页的洪水右轴有“11 000”标记；原件照存，本组不据此插值或估算真实损失。数值迁移图是自编等距模拟资料。第116页只要求说明水道排水与堆起种植面的分工，实地流向、通水能力和安全效果均需另行观察，纸面答题不代替现场评价。
 
 两组分别衔接气候图双指标读取与数学纵轴刻度、南方低地利用与科学雨水路径；不要求学生实施工程改造。原四处国内高中教材证据不足的旧专项继续保留。
+
+## 第二章气候图表的水热、干湿与地形证据
+
+同一月份的水热资料可以核查作物的连续时段；城市表、独立地图图层和坡面图适用于不同问题。各项配原创基础与迁移题，数值和站点情境由题给定。
+
+| 印刷页／国家平台图号 | 原书图文 | 精确练习 |
+| --- | --- | --- |
+| [33／38](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/38.jpg) | 图2.9 中国东部三个城市多年平均各月降水量 | 按逐月水热条件核对作物所需的连续月份 |
+| [34／39](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/39.jpg) | 表2.2 中国东部两个城市与世界纬度相近城市的气温 | 用相近纬度的配对各自查冬夏在温差中的作用 |
+| [35／40](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/40.jpg) | 图2.11 中国温度带的划分及“思与学” | 把植物分布记录同物种改变的说法分开 |
+| [36／41](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/41.jpg) | 图2.12 中国干湿地区的划分与东北例外问题 | 用同一时段降水和蒸发核查干湿图上的例外 |
+| [37／42](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/42.jpg) | 图2.13 中国气候类型的分布 | 用温度带与干湿两个图层缩小气候判断范围 |
+| [40／45](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/45.jpg) | 图2.17 神农架山地植被的垂直差异（南坡） | 按坡向和高程读取植被带示意图的适用范围 |
+| [41／46](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4e916d49-8495-4606-9a97-672ba6489eb8.t/zh-CN/1787023057647/transcode/image/46.jpg) | 表2.3 中国四个城市的基本资料 | 按比较目标选城市对并注明仍未配齐的条件 |
