@@ -22134,6 +22134,20 @@
             "biology.ecology-trophic-position-omnivory-and-source-weight.r148-basic",
             "biology.ecology-trophic-position-omnivory-and-source-weight.r148-transfer"
           ]
+        },
+        {
+          "name": "教育部生物学课程标准（地方选修模块建议）",
+          "volume": "职业规划前瞻",
+          "grade": 12,
+          "band": "高中",
+          "unit": "职业规划前瞻",
+          "chapter": "海洋生物学 · 印刷第38页 · 海陆食物路径的对应和差异",
+          "location": "课标印刷第38页建议通过比较海洋与陆地生态系统学习海洋生态系统的结构。下列材料是为此示例自编的海陆食物路径。",
+          "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=41",
+          "diagnostic_questions": [
+            "biology.ecology-trophic-position-omnivory-and-source-weight.r170-moe-p38-basic",
+            "biology.ecology-trophic-position-omnivory-and-source-weight.r170-moe-p38-transfer"
+          ]
         }
       ]
     },
@@ -24626,6 +24640,20 @@
           "diagnostic_questions": [
             "biology.ecology-agroecosystem-nutrient-budget-and-regional-limits.faostat-balance-harvest-only",
             "biology.ecology-agroecosystem-nutrient-budget-and-regional-limits.faostat-surplus-versus-river-load"
+          ]
+        },
+        {
+          "name": "教育部生物学课程标准（地方选修模块建议）",
+          "volume": "职业规划前瞻",
+          "grade": 12,
+          "band": "高中",
+          "unit": "职业规划前瞻",
+          "chapter": "环境友好与经济作物 · 印刷第41页 · 经济作物产出与养分结余",
+          "location": "课标印刷第41页要求在经济作物产出与环境保护之间寻求协调。练习使用虚构的投入、收获移出和环境记录。",
+          "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=44",
+          "diagnostic_questions": [
+            "biology.ecology-agroecosystem-nutrient-budget-and-regional-limits.r170-moe-p41-basic",
+            "biology.ecology-agroecosystem-nutrient-budget-and-regional-limits.r170-moe-p41-transfer"
           ]
         }
       ]
@@ -41170,6 +41198,30 @@
       "unlocks": "biology.biotech-health-data-purpose-limits-and-identification-risk",
       "strength": "helpful",
       "reason": "把收集及改用前的权限检查迁移到生物学习资料，结合授权范围和隐私审查判断资料可否公开。"
+    },
+    {
+      "prerequisite": "biology.ecology-trophic-position-omnivory-and-source-weight",
+      "unlocks": "biology.ecology-consumption-assimilation-production-energy-balance",
+      "strength": "helpful",
+      "reason": "先沿食物路径辨别摄入的来源，再区分摄入后留在消费者体内和散失的部分。"
+    },
+    {
+      "prerequisite": "math.weighted-proportions-pool-parts-and-denominators",
+      "unlocks": "biology.ecology-trophic-position-omnivory-and-source-weight",
+      "strength": "helpful",
+      "reason": "合并观察次数不同的调查批次时，用各类取食次数的总和除以共同分母，再说明统计范围。"
+    },
+    {
+      "prerequisite": "biology.vegetation-water-cycle-runoff-evidence",
+      "unlocks": "biology.ecology-agroecosystem-nutrient-budget-and-regional-limits",
+      "strength": "helpful",
+      "reason": "解释养分记录前先区分收到的田块投入资料和雨后径流观察，避免用差额代替实测流失。"
+    },
+    {
+      "prerequisite": "math.signed-addition-net",
+      "unlocks": "biology.ecology-agroecosystem-nutrient-budget-and-regional-limits",
+      "strength": "helpful",
+      "reason": "用相反方向的投入与收获移出计算当前账面差额，再按统一面积比较农田。"
     }
   ],
   "questions": [
@@ -87005,6 +87057,70 @@
       "correct": 1,
       "hint": "数据呈现范围变化时，重新检查新版本的公开风险。",
       "feedback": "原审核匹配的是合班表。新分组引入了未评估的隐私风险，应先暂停新表发布并复核目的、风险和访问范围。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.ecology-trophic-position-omnivory-and-source-weight.r170-moe-p38-basic",
+      "topic": "biology.ecology-trophic-position-omnivory-and-source-weight",
+      "type": "choice",
+      "prompt": "两个探究小组都按从食物到取食者画箭头。海湾组的记录只证实“藻类→小型甲壳动物”和“小鱼→大鱼”；草地组证实“草→昆虫→小鸟”。想比较两地较小消费者的位置，海湾组还应优先核查什么？",
+      "options": [
+        "核查大鱼和小鸟的体重是否相同。",
+        "核查两组海陆地图上同一比例尺的距离。",
+        "核查小鱼是否取食所记录的小型甲壳动物，或直接依赖别的食物。"
+      ],
+      "correct": 2,
+      "hint": "能把具体取食路径连起来的观察才能支持营养级比较。",
+      "feedback": "草地组已记录到小鸟的连续路径。海湾组缺少通向小鱼的食物关系，需要先补上这段观察。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.ecology-trophic-position-omnivory-and-source-weight.r170-moe-p38-transfer",
+      "topic": "biology.ecology-trophic-position-omnivory-and-source-weight",
+      "type": "choice",
+      "prompt": "两次调查都记录一种小鱼的两类取食行为。第一天观察20次，其中8次直接取食藻类。第二天观察80次，其中16次直接取食藻类。其余记录都指向吃藻的小型动物。怎样合并并注明资料边界？",
+      "options": [
+        "直接取食藻类占本次合计24%，另76%是沿小型动物的路径；这描述的是观察次数。",
+        "先对第一天和第二天的百分比取简单平均，得30%；由此确定全年的食物能量份额。",
+        "选观察最多的一天计算20%，把这一结果当作两天合计。"
+      ],
+      "correct": 0,
+      "hint": "把两天的次数合并，同时说明分母是观察次数。",
+      "feedback": "合计观察100次，直接取食藻类24次。百分比描述观测到的取食行为，资料没有给出各次摄入的质量或能量。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.ecology-agroecosystem-nutrient-budget-and-regional-limits.r170-moe-p41-basic",
+      "topic": "biology.ecology-agroecosystem-nutrient-budget-and-regional-limits",
+      "type": "choice",
+      "prompt": "同一块试验地用两份记录估算经济作物方案。甲的收获量高，报告填了收获量和外来投入。乙的收获量稍低，报告另记录了收获移出的养分和雨后的流失迹象。要完成课标所说的产出与环保比较，应补哪一步？",
+      "options": [
+        "以甲的收获量最高判定其对环境影响更小。",
+        "从乙的记录删掉流失迹象，使两个表格只剩收获量。",
+        "按同一范围补全甲的收获养分移出和环境观察，再逐项比较两份记录。"
+      ],
+      "correct": 2,
+      "hint": "先让两份报告的投入、产出及环境记录可比。",
+      "feedback": "两份记录目前提供的指标不同。统一统计范围、补足收获移出和环境观察，才能同时讨论产出与环境。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.ecology-agroecosystem-nutrient-budget-and-regional-limits.r170-moe-p41-transfer",
+      "topic": "biology.ecology-agroecosystem-nutrient-budget-and-regional-limits",
+      "type": "choice",
+      "prompt": "甲田2公顷，外来投入42千克，收获移出30千克。乙田5公顷，外来投入90千克，收获移出70千克。记录表暂缺其他移出与流失量。对于提高产出又控制环境压力的比较，哪项可以写入报告？",
+      "options": [
+        "暂按现有两项计算，甲每公顷结余6千克，乙4千克；实际流失还需测量。",
+        "乙的总差额20千克比甲12千克大，所以乙每公顷一定更大。",
+        "将两地每公顷差额直接作为已测到的流失量，再比较。"
+      ],
+      "correct": 0,
+      "hint": "先做投入和收获移出的差额，再用各自产生记录的面积作分母。",
+      "feedback": "甲的所列差额12千克，乙20千克。分别除以2和5后，甲的单位面积差额较大。其他移出和流失量尚缺。",
       "transfer": true,
       "textbook_only": true
     }

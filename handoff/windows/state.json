@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_material_evidence_historical_sources_and_privacy",
+  "latest_verified_batch": "extend_river_material_and_ecology_evidence_practice",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -88912,8 +88912,277 @@
       }
     }
   },
+  "extend_river_material_and_ecology_evidence_practice": {
+    "baseline_commit": "862659f650bcb9ccb1d29e75cffb66638ef0c93e",
+    "previous": {
+      "topics": 25016,
+      "diagnostic_questions": 134716,
+      "links": 36641,
+      "cross_subject_links": 6131
+    },
+    "current": {
+      "topics": 25017,
+      "diagnostic_questions": 134728,
+      "links": 36654,
+      "cross_subject_links": 6137
+    },
+    "activities": 6,
+    "scope": "人教七下英语、化学工程拓展原页、高中生物职业规划前瞻、高中地理原始资料。",
+    "priority_nine": {
+      "topics": 8981,
+      "paired": 8981,
+      "diagnostic_questions": 100321
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1551,
+      "diagnostic_questions": 7339
+    },
+    "strict_book_gaps_closed": 5,
+    "strict_book_gaps_before": 1496,
+    "strict_book_gaps_after": 1491,
+    "closures_by_subject": {
+      "生物": 2,
+      "化学": 1,
+      "地理": 2
+    },
+    "volume_coverage": {
+      "priority_nine": 128,
+      "other_eight": 1363
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "bf546d8dd10434d061afe5d402b53b98b6cab5deb4533b4b3d67aa334f35a818",
+          "append": "1a7cec2b40a90ded2e7b4bee09d8d90832214e1f502f2b0cab72a31470ee6c2a",
+          "verified": "746f19cde7d8ff72bbfa1c8e4aa1498e8a4bc5b0c93d8ed1a71b8d7e8f2b01c2",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/61.jpg",
+            "printed_page": 52,
+            "file_page": 61,
+            "sha256": "616d5298ff8663066ea7f9814ed5e6de3b76b2db417fc476ab739bd157655445"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "人教版初中英语（新教材）",
+            "volume": "七年级下册",
+            "registered_topics": 60,
+            "observation_only": 0,
+            "with_page_reference": 59,
+            "with_page_anchored_practice": 59,
+            "missing_practice_topic_ids": [
+              "english.english-sports-report-distinguish-attempts-hits-and-rate"
+            ]
+          }
+        ],
+        "new_links": 3,
+        "cross_subject_links": 1
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "3718456e34ff7eb2d79e5bccae8dc63c2ec8d891d4a54326662db96ab7300f7b",
+          "append": "e7fb55c808370dde18bd4357b193cd571db59363fc54d9a9fa48476126432198",
+          "verified": "538acd8c2dd2c328ed9c1f4388b4c7c8ff8ce8013a4dce3187a7a4d3779d643f",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://web.archive.org/web/20251127115221id_/https://websites.umich.edu/~elements/5e/14chap/Fogler_Web_Ch14.pdf#page=22",
+            "printed_page": 21,
+            "file_page": 22,
+            "sha256": "67a3120223be105f891532001436b71451434ed2f0a23198bd1cd829b7f5ef23"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "化学",
+            "edition": "密歇根大学化学工程教材（选修拓展）",
+            "volume": "Elements of Chemical Reaction Engineering",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 2,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "3b91ee8a03108e195628e32d65d0d976bdf74c4dbaf2abcded0697302817ae81",
+          "append": "66f80b12670267bd4e9acc409f5b68620a66313388c2c049f2e2d51b2347c820",
+          "verified": "5fece3e931fa434b58f243b7c85f74fb8a57c742250360df31d3b85b9a74313a",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=41",
+            "printed_page": 38,
+            "file_page": 41,
+            "sha256": "f5924aedf3b776a8031f159c90893384a876891f261d8eb00a5b8b7840199cbf"
+          },
+          {
+            "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=44",
+            "printed_page": 41,
+            "file_page": 44,
+            "sha256": "f5924aedf3b776a8031f159c90893384a876891f261d8eb00a5b8b7840199cbf"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "教育部生物学课程标准（地方选修模块建议）",
+            "volume": "职业规划前瞻",
+            "registered_topics": 8,
+            "observation_only": 0,
+            "with_page_reference": 8,
+            "with_page_anchored_practice": 7,
+            "missing_practice_topic_ids": [
+              "biology.elective-read-registered-study-endpoint-and-comparator"
+            ]
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 2
+      },
+      "geography": {
+        "proof": {
+          "freeze": "7f28de931d3c38f9047d0ec142582adf5aac6108ed2fefd54c59f30423950909",
+          "append": "c9f16b71d7ea970605e2f4400faabbbf467f39069dd564f0f22805031c7fe17e",
+          "verified": "f87e80b7768b5b610dda4f0d39a103bd5e891752935d435ba5c838dba023cf77",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://www.mrcmekong.org/?document_id=01L6TFZC664RC4V7OUDJDZESDR6AZFVHHS&download_document=1&name=Summary-of-Minutes-of-the-24th-Dialogue-Meeting-of-the-MRC-Joint-Committee.pdf#page=3",
+            "printed_page": 3,
+            "file_page": 3,
+            "sha256": "548c8296f4ef5c126ec84cc456285ec1cf9516a50d7d6e3191415f297c832464"
+          },
+          {
+            "url": "https://response.restoration.noaa.gov/sites/default/files/GNOME_Manual.pdf#page=31",
+            "printed_page": 28,
+            "file_page": 31,
+            "sha256": "a4bd83ce039bb1740e850c473b0400a48a865d834b810479a938c26af23f9b77"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "湄公河委员会（选修配套流域机构资料）",
+            "volume": "Dialogue Partners：China",
+            "registered_topics": 2,
+            "observation_only": 0,
+            "with_page_reference": 2,
+            "with_page_anchored_practice": 2,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "地理",
+            "edition": "美国国家海洋和大气管理局 NOAA（风险图资料）",
+            "volume": "What is an oil spill trajectory?",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 2
+      }
+    },
+    "new_topics": 1,
+    "new_questions": 12,
+    "new_links": 13,
+    "cross_subject_links": 6,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 12
+    },
+    "retained_source_scope": "课内活动对应国家平台同版原页，机构专题按固定原件和登记专题来源验收。",
+    "verification": {
+      "release_sha256": "25058d5e7f2c31984b60a9bab6fdf3defaa90623b67adb6640cbe14629c3bd0d",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 132,
+        "interrupted": 6,
+        "edges": 13,
+        "activities": 6,
+        "correct_grades": 24,
+        "incorrect_grades_with_feedback": 12,
+        "completed_corrected_retries": 6,
+        "resumed_after_restart": 6,
+        "browser_graded": 12,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 6,
+        "browser_history_resumed": 6,
+        "separate_platform_and_direct_url": 4,
+        "sole_direct_url": 2
+      },
+      "browser_run_totals": {
+        "cases": 7,
+        "grades": 14,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "6c515e3b66903887cc2141987b90681b41e2bbc26ac792aa1a3d44cc45730cca"
+      },
+      "sqlite_completed": 28,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r170-qa-run-20261212-220859-348413\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 13,
+      "cross_subject_browser_checks": 6,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 7,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,980 个知识点，8,980 个已有同页基础和迁移题。按版本和册次计，九科仍有 133 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,981 个知识点，8,981 个已有同页基础和迁移题。按版本和册次计，九科仍有 128 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

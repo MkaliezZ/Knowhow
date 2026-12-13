@@ -18,3 +18,7 @@
 | 12 年级 · [美国环境保护署（固体废物统计）印刷第4页](https://www.epa.gov/sites/default/files/2020-11/documents/2018_ff_fact_sheet.pdf#page=4) | 按固废统计表脚注区分缺测值与可忽略量 | EPA 2018 年事实表表1按材料和去向分栏，脚注分别定义破折号与可忽略值。练习另给台账用于纸面核算。 |
 | 12 年级 · [美国地质调查局（矿产统计）印刷第40页](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=44) | 分开读取旧废铝在回收来源和表观消费中的比例 | 只读 USGS 2026 年版报告铝章的 Recycling 段和表观消费栏，数字用于分母核对。 |
 | 10 年级 · [国际计量局（单位定义配套资料）印刷第3页](https://www.bipm.org/documents/20126/41489679/SI-App2-mole.pdf#page=3) | 保留物质的量换算粒子数时的相对不确定度 | 只读国际计量局附件第4节引言关于 N＝nNₐ 及精确常数的说明。题内数据是书面换算示例。 |
+
+## 主体与表面两测点的读数
+
+选择高中化学 12 年级及密歇根大学化学工程教材，进入 *Elements of Chemical Reaction Engineering* 第14章，再选择印刷第14-21页的两测点选练。基础题用图 14-7 区分主体与表面两个测点，迁移题按图 14-5 的上升段与趋平段判读原创模拟记录。 [图 14-7（印刷第 14-21 页）](https://web.archive.org/web/20251127115221id_/https://websites.umich.edu/~elements/5e/14chap/Fogler_Web_Ch14.pdf#page=22) · [图 14-5（印刷第 14-19 页）](https://web.archive.org/web/20251127115221id_/https://websites.umich.edu/~elements/5e/14chap/Fogler_Web_Ch14.pdf#page=20) · [两类假设（印刷第 14-15 页）](https://web.archive.org/web/20251127115221id_/https://websites.umich.edu/~elements/5e/14chap/Fogler_Web_Ch14.pdf#page=16)

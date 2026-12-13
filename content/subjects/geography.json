@@ -20402,6 +20402,21 @@
             "geography.marine-oil-pollution-exposure-path-and-protection-priority.r147-noaa-oil-guide-alt-basic",
             "geography.marine-oil-pollution-exposure-path-and-protection-priority.q3"
           ]
+        },
+        {
+          "name": "美国国家海洋和大气管理局 NOAA（风险图资料）",
+          "volume": "What is an oil spill trajectory?",
+          "grade": 12,
+          "band": "高中",
+          "unit": "漂移预测与受影响海岸",
+          "chapter": "Oil Spill Trajectories · 印刷第28页 · 对照最佳预测和不确定范围判断敏感岸段",
+          "location": "NOAA 海洋服务署登记原文点名 GNOME 轨迹模型。选用同机构 Office of Response and Restoration 正式用户手册中该工具的演练页，原公开说明仍可访问。 印刷第 28 页（文件第 31 页）比较最佳预测和考虑风流输入不确定性的扩展范围，并要求将范围内的敏感地段纳入评估。",
+          "reference": "https://response.restoration.noaa.gov/sites/default/files/GNOME_Manual.pdf#page=31",
+          "reader": "https://response.restoration.noaa.gov/sites/default/files/GNOME_Manual.pdf",
+          "diagnostic_questions": [
+            "geography.marine-oil-pollution-exposure-path-and-protection-priority.noaa-gnome-spill-scenarios-r170-basic",
+            "geography.marine-oil-pollution-exposure-path-and-protection-priority.noaa-gnome-spill-scenarios-r170-transfer"
+          ]
         }
       ]
     },
@@ -28748,6 +28763,21 @@
           "diagnostic_questions": [
             "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting.r146-mrc-final-basin-report-basic",
             "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting.q3"
+          ]
+        },
+        {
+          "name": "湄公河委员会（选修配套流域机构资料）",
+          "volume": "Dialogue Partners：China",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修7 政治地理",
+          "chapter": "China as a dialogue partner · 印刷第3页 · 按纪要和观测台账区分协议、供数和预报评估",
+          "location": "湄公河委员会 2020 年 10 月 22 日第 24 次对话会议的正式纪要，记录原登记网页所述同一中方全年水文信息共享协议。 印刷第 3 页第 9、12 段分别记录下游对枯水季资料的需求和中方全年共享安排。第 2 页记录当日签署，第 7 页总结签署事项。",
+          "reference": "https://www.mrcmekong.org/?document_id=01L6TFZC664RC4V7OUDJDZESDR6AZFVHHS&download_document=1&name=Summary-of-Minutes-of-the-24th-Dialogue-Meeting-of-the-MRC-Joint-Committee.pdf#page=3",
+          "reader": "https://www.mrcmekong.org/?document_id=01L6TFZC664RC4V7OUDJDZESDR6AZFVHHS&download_document=1&name=Summary-of-Minutes-of-the-24th-Dialogue-Meeting-of-the-MRC-Joint-Committee.pdf",
+          "diagnostic_questions": [
+            "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting.mrc-dialogue-yearround-records-r170-basic",
+            "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting.mrc-dialogue-yearround-records-r170-transfer"
           ]
         }
       ]
@@ -49313,6 +49343,30 @@
       "unlocks": "geography.fault-rupture-local-shaking-and-ground-failure-clues",
       "strength": "helpful",
       "reason": "先确定什么算作一次事件、分母是哪一组，再区分网格内至少一处液化的概率和网格内受影响的面积比例。"
+    },
+    {
+      "prerequisite": "geography.basin-allocation-upstream-downstream-seasonal-water-account",
+      "unlocks": "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting",
+      "strength": "helpful",
+      "reason": "先在同一月份对照上下游用水和来水账，再用枯水季的台账字段核查全年水文资料何时、何地到位。"
+    },
+    {
+      "prerequisite": "civics.international-organization-and-common-action",
+      "unlocks": "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting",
+      "strength": "helpful",
+      "reason": "先从国际组织的议事与行动记录看各方承担的具体工作，再区分跨境资料共享中的协议承诺、交付和预报成效。"
+    },
+    {
+      "prerequisite": "geography.select-coast-type-or-bathymetric-map-by-the-claim",
+      "unlocks": "geography.marine-oil-pollution-exposure-path-and-protection-priority",
+      "strength": "helpful",
+      "reason": "先用对应比例尺的海岸底图区分岸段类型，再把岸段与模型的最佳预测范围和较宽的不确定范围叠读。"
+    },
+    {
+      "prerequisite": "math.compare-forecast-probability-with-relative-occurrences-over-many-comparable-cases",
+      "unlocks": "geography.marine-oil-pollution-exposure-path-and-protection-priority",
+      "strength": "helpful",
+      "reason": "先会用多次同类预报与实际发生频率对照，再判断训练示例中容纳轨迹的不确定范围能提供怎样的证据。"
     }
   ],
   "questions": [
@@ -117953,6 +118007,70 @@
       "correct": 1,
       "hint": "先找出两个百分数各自描述的对象，再看图例说的是估计还是实测。",
       "feedback": "一个百分数以事件是否发生为对象，另一个以面积为对象。即使数值相同，也必须保留各自的图例和估计性质。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting.mrc-dialogue-yearround-records-r170-basic",
+      "topic": "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting",
+      "type": "choice",
+      "prompt": "湄委会第 24 次对话会议纪要同时记录了枯水期资料需求与全年水文共享安排。现需核实某一枯水月是否已实际收到上游连续观测，哪份补充材料最直接？",
+      "options": [
+        "会议安排的出席名单及发言顺序。",
+        "下一次雨季合作会议的主题和议程。",
+        "上游各供数站该月的日期、实收记录和缺测标记。"
+      ],
+      "correct": 2,
+      "hint": "会议纪要记录协议与需求。要核对某个月是否有实际记录，应查什么？",
+      "feedback": "按站点和日期的实收台账能核对供数是否覆盖目标月份。会议纪要提供合作安排的依据。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting.mrc-dialogue-yearround-records-r170-transfer",
+      "topic": "geography.mekong-year-round-hydrological-data-and-cooperative-forecasting",
+      "type": "choice",
+      "prompt": "在课堂模拟中，枯水期上游站已连续提供逐日资料。小组还想检验加入这批资料后对下游低水位的预报是否更准。哪种做法能够把这一效果单独检验出来？",
+      "options": [
+        "仅比较有、无上游资料时两份预报彼此有多接近。",
+        "挑一段有下游逐日实测的同一枯水期，固定模型其他输入，分别运行加入和不加入上游资料的预报，再比较误差。",
+        "把加入资料后的枯水期预报与另一年汛期的预报直接比较。"
+      ],
+      "correct": 1,
+      "hint": "保持评价时段和目标一致，用哪一份资料衡量预报误差？",
+      "feedback": "同一目标时段和下游实测提供共同基准。仅改变上游资料这一条件后，可比较两组预报与实测的误差。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.marine-oil-pollution-exposure-path-and-protection-priority.noaa-gnome-spill-scenarios-r170-basic",
+      "topic": "geography.marine-oil-pollution-exposure-path-and-protection-priority",
+      "type": "choice",
+      "prompt": "NOAA 的 GNOME 演练让读者同时查看最佳预测和考虑风、流输入误差的较宽范围。沿岸一处潮滩落在较宽范围内，但在最佳预测范围外。给这处潮滩应使用哪项图例说明？",
+      "options": [
+        "由于位于最佳预测范围外，模型已判定该处一定安全。",
+        "它已被确认出现油污，可以记作现场观测点。",
+        "在部分合理情景下可能受影响，需与敏感岸段资料一起评估。"
+      ],
+      "correct": 2,
+      "hint": "先分别读两种范围，再看哪一类信息能判断实际发生。",
+      "feedback": "较宽范围涵盖风、流输入变化导致的其他可能轨迹。潮滩的实际状况需要实测或现场观测。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.marine-oil-pollution-exposure-path-and-protection-priority.noaa-gnome-spill-scenarios-r170-transfer",
+      "topic": "geography.marine-oil-pollution-exposure-path-and-protection-priority",
+      "type": "choice",
+      "prompt": "两份课堂模拟图的预测有效时刻相同。甲图的最佳预测不接触岸段，扩展范围与处于繁殖期的鸟类潮滩相交。乙图的最佳预测与一段人工护岸相交，扩展范围未涉及同类潮滩。哪条比较说明能保留适当的监测判断？",
+      "options": [
+        "把甲图潮滩和乙图护岸都登记成实际受污染的位置。",
+        "甲图登记潮滩的潜在暴露，乙图登记护岸位于最佳预测，两处均保留各自的预测层级。",
+        "按最佳预测距岸远近给两图排序，取消对甲图潮滩的检查。"
+      ],
+      "correct": 1,
+      "hint": "给每一处分别写出岸段类型、敏感期与所在的预测范围。",
+      "feedback": "叠加不同预测范围与受体图层，可以分别说明潜在生态暴露和最佳预测下的接触。两个地点的实况均须另核。",
       "transfer": true,
       "textbook_only": true
     }

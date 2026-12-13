@@ -189,3 +189,16 @@ NOAA 项目技术网页仍保留，页码来自同项目事实页。ShakeAlert �
 鲁宾天文台巡天节奏优化委员会发布的 LSST 同一项目技术说明 PSTN-057，DOI 10.71929/rubin/3395070，修订于 2026-08-07。原版项目说明仍可访问。 印刷第 2 页（文件第 6 页）给出好视宁度时采集模板、尝试每个滤镜采集五幅图像、同夜图像成对的中位间隔约 25 分钟。
 
 美国地质调查局 Ground Failure 项目团队的开发阶段报告 OFR 2016–1044。原登记网页指向 Allstadt 等（2022）的产品技术论文，技术论文回引这份研讨报告。原登记网页仍可访问。 印刷第 4 页（文件第 7 页）介绍液化易发性指标、地质底图分辨率，以及栅格数值可能对应的不同含义。
+
+## 用机构原页核对水文共享与漂移预测
+
+进入「地理 → 高中 → 十二年级」，选择表中的版本与册次，从指定原页完成基础题和迁移题。原登记网页入口继续提供原有资料。
+
+| 版本与册次 | 学习任务 | 固定页 |
+| --- | --- | --- |
+| 湄公河委员会（选修配套流域机构资料） · Dialogue Partners：China | 按纪要和观测台账区分协议、供数和预报评估 | [印刷第 3 页](https://www.mrcmekong.org/?document_id=01L6TFZC664RC4V7OUDJDZESDR6AZFVHHS&download_document=1&name=Summary-of-Minutes-of-the-24th-Dialogue-Meeting-of-the-MRC-Joint-Committee.pdf#page=3) |
+| 美国国家海洋和大气管理局 NOAA（风险图资料） · What is an oil spill trajectory? | 对照最佳预测和不确定范围判断敏感岸段 | [印刷第 28 页](https://response.restoration.noaa.gov/sites/default/files/GNOME_Manual.pdf#page=31) |
+
+湄公河委员会 2020 年 10 月 22 日第 24 次对话会议的正式纪要，记录原登记网页所述同一中方全年水文信息共享协议。 印刷第 3 页第 9、12 段分别记录下游对枯水季资料的需求和中方全年共享安排。第 2 页记录当日签署，第 7 页总结签署事项。
+
+NOAA 海洋服务署登记原文点名 GNOME 轨迹模型。选用同机构 Office of Response and Restoration 正式用户手册中该工具的演练页，原公开说明仍可访问。 印刷第 28 页（文件第 31 页）比较最佳预测和考虑风流输入不确定性的扩展范围，并要求将范围内的敏感地段纳入评估。

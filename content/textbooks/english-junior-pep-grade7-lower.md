@@ -10,7 +10,7 @@
 
 ## 按原页补练
 
-本册登记 59 个知识点，其中 58 个在本版有同页基础题与迁移题。下表列出 18 项按原页补练。
+本册登记 60 个知识点，其中 59 个在本版有同页基础题与迁移题。下表列出 19 项按原页补练。
 
 | 教材栏目和印刷页 | 学习任务 |
 | --- | --- |
@@ -20,6 +20,7 @@
 | [U3 · Grammar Focus · 物主代词与频率 · 第21页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/30.jpg) | 核对运动问句的主语、助动词和动词 |
 | [U3 · Section B · 读表并写自己的锻炼习惯 · 第23页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/32.jpg) | 按一周记录介绍常做的运动 |
 | [U3 · Project · 运动调查报告 · 比较偏好时说明各组人数 · 第24页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/33.jpg) | 比较小组运动偏好时写清样本人数 |
+| [U7 · Section A 2b–2c · 核对处理环节与作用 · 第52页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/61.jpg) | 从英语参观记核对处理环节、对象和作用 |
 | [U7 · Grammar Focus · 一般过去时和 did 问答 · 第53页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/62.jpg) | 用过去时间提示组织已经发生的活动 |
 | [U7 · Section B · 阅读出游日记 · 第54页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/63.jpg) | 分开游记里的事情先后和作者感受 |
 | [U1 · Reading Plus 1 · 按身体构造与能力填写动物导图 · 第65页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/74.jpg) | 把英文动物介绍中的身体构造与能力放进不同导图分支 |

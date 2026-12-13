@@ -23962,6 +23962,21 @@
             "chemistry.distinguish-transport-limits-from-intrinsic-conversion-with-matched-abstract-reactor-observations.q1",
             "chemistry.distinguish-transport-limits-from-intrinsic-conversion-with-matched-abstract-reactor-observations.q3"
           ]
+        },
+        {
+          "name": "密歇根大学化学工程教材（选修拓展）",
+          "volume": "Elements of Chemical Reaction Engineering",
+          "grade": 12,
+          "band": "高中",
+          "unit": "表面与主体相浓度",
+          "chapter": "第14章 · 第14-21页 · 根据两测点的差值和分段趋势判断控制环节",
+          "location": "印刷第 14-21 页（PDF 文件第 22 页），图14-7 区分主体与表面测点。 同书第 14-19 页图14-5用于分段判读，第 14-15 页供比对两类假设。",
+          "reference": "https://web.archive.org/web/20251127115221id_/https://websites.umich.edu/~elements/5e/14chap/Fogler_Web_Ch14.pdf#page=22",
+          "reader": "https://web.archive.org/web/20251127115221id_/https://websites.umich.edu/~elements/5e/14chap/Fogler_Web_Ch14.pdf",
+          "diagnostic_questions": [
+            "chemistry.distinguish-transport-limits-from-intrinsic-conversion-with-matched-abstract-reactor-observations.r170-fogler-read-two-locations-basic",
+            "chemistry.distinguish-transport-limits-from-intrinsic-conversion-with-matched-abstract-reactor-observations.r170-fogler-read-two-locations-transfer"
+          ]
         }
       ]
     },
@@ -34705,6 +34720,18 @@
       "unlocks": "chemistry.classify-each-stage-with-verified-composition-or-state-evidence",
       "strength": "helpful",
       "reason": "按材料所在阶段辨认形状和物态改变，再查看是否另有阶段记录了新物质形成。"
+    },
+    {
+      "prerequisite": "chemistry.audit-a-reaction-rate-experiment-using-paired-curves-consistent-endpoints-and-repeats",
+      "unlocks": "chemistry.distinguish-transport-limits-from-intrinsic-conversion-with-matched-abstract-reactor-observations",
+      "strength": "helpful",
+      "reason": "先用同一时间窗口和相同的证据口径比较两段变化，再检查表面读数及整体转化指标能否放到同一张分析表。"
+    },
+    {
+      "prerequisite": "math.distinguish-a-zero-level-reading-from-zero-change-over-an-interval",
+      "unlocks": "chemistry.distinguish-transport-limits-from-intrinsic-conversion-with-matched-abstract-reactor-observations",
+      "strength": "helpful",
+      "reason": "对照图线趋平前后的纵坐标和相邻增量，区分转化指标仍有读数与观测区间内指标保持不变。"
     }
   ],
   "questions": [
@@ -66368,6 +66395,40 @@
       "hint": "已证实组成未变、尚未查到组成和已发现新物质，三种证据的力度不同。",
       "feedback": "甲的组成仍是水，属于物态变化。乙的单次外观记录不足以分类。丙已确证有新物质形成。",
       "transfer": true
+    },
+    {
+      "correct": 1,
+      "prompt": "按图 14-7 的位置分开记录“主体”和“表面”两个测点。纸面模型给出同一标尺下的无量纲读数，甲为主体 8、表面 2，乙为主体 8、表面 7。只有这四个数。哪项判断有依据？",
+      "options": [
+        "甲、乙的两处读数差相同，因为主体读数都是 8。",
+        "甲的主体与表面读数差较大。现有记录还不能比较两组的局部转化速度。",
+        "乙的读数差较大，而且表面读数较大便能证明转化较快。",
+        "甲的表面读数比乙低，所以两组的整体转化速度必然相等。"
+      ],
+      "hint": "先分别求两处的读数差。题目共给了几个能直接表示转化速度的读数？",
+      "feedback": "甲的差为 6，乙的差为 1。两个测点的差值反映同一口径下的空间差异。比较局部转化速度还需另有对应记录。",
+      "id": "chemistry.distinguish-transport-limits-from-intrinsic-conversion-with-matched-abstract-reactor-observations.r170-fogler-read-two-locations-basic",
+      "topic": "chemistry.distinguish-transport-limits-from-intrinsic-conversion-with-matched-abstract-reactor-observations",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "correct": 2,
+      "prompt": "一组纸面记录采用图 14-7 的两个测点。给定假设是主体读数相同，各段采用同一标尺，其他影响可忽略。按编号从 1 到 4，“主体减表面”的差依次为 6、3、1、1，另记同期整体转化指标为 2、4、5、5。另有独立记录显示第 3、4 段都有物质到达表面，并且也观测到局部转化。结合图 14-5 的先升后趋平，最合适的报告是什么？",
+      "options": [
+        "第 3、4 段的整体转化停止，因为后两个读数相等。",
+        "只要表面测点与主体还有差值，就足以断定每一段都主要受传递限制。",
+        "这组数据支持前段的空间读数差缩小时整体转化指标上升，后段在两个编号间保持。要判断后段主要受哪一环节限制，还需对照两环节各自的变化。",
+        "把最高的整体指标 5 当作后续任意条件下的固定值，两处读数可以省略。"
+      ],
+      "hint": "并排判断指标的数值、相邻差值，以及现有证据能解释到哪一步。",
+      "feedback": "前段两处读数差缩小且整体指标上升，后两个编号中整体指标保持在 5。指标保持不代表转化为零。两个位置的读数与“有到达、有转化”只能缩小解释范围，需要额外对照才能判断哪个环节在该区间占主导。",
+      "id": "chemistry.distinguish-transport-limits-from-intrinsic-conversion-with-matched-abstract-reactor-observations.r170-fogler-read-two-locations-transfer",
+      "topic": "chemistry.distinguish-transport-limits-from-intrinsic-conversion-with-matched-abstract-reactor-observations",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

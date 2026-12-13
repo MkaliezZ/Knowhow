@@ -288058,6 +288058,36 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.match-process-stages-and-functions-in-a-visit-report",
+      "title": "从英语参观记核对处理环节、对象和作用",
+      "subject": "英语",
+      "grade": 7,
+      "band": "初中",
+      "source": "en-comp-2025",
+      "unit": "Unit 7 A Day to Remember",
+      "section": "语言技能 · 阅读与摘要",
+      "goal": "从描述参观过程的英文段落中找出先后线索，逐项核对装置、被处理的对象及装置的作用。",
+      "explanation": "先用 first、then、next 给每段信息排序，再从本段找出谁在处理什么，以及发生了什么变化。写摘要时用原段落逐项检查配对和先后。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "Unit 7 A Day to Remember",
+          "chapter": "U7 · Section A 2b–2c · 核对处理环节与作用",
+          "location": "印刷第 52 页（国家平台第 61 图）。印刷第52页2b要求把装置写在句首，再匹配分别移除大块杂物和较小物质的作用。2c要求根据对话按 First、Then、Next 补全处理过程摘要。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/61.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f12c902-f141-4ae2-9dcb-e2c504a7783b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.match-process-stages-and-functions-in-a-visit-report.basic",
+            "english.match-process-stages-and-functions-in-a-visit-report.transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -518065,6 +518095,38 @@
       "hint": "逐场标记已同意的事和下一次提出的要求，别把一个愿望当作已获许可。",
       "feedback": "小屋、礼堂试用和每天用礼堂分属三个阶段。最后一场只提出新要求，并未交代答复。",
       "textbook_only": true
+    },
+    {
+      "id": "english.match-process-stages-and-functions-in-a-visit-report.basic",
+      "topic": "english.match-process-stages-and-functions-in-a-visit-report",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "参观记录写道 “At the first station, a wide net catches floating cups. At the next station, a finer screen catches small bits of paper.” 哪一项正确配对了两处装置和它们处理的东西？",
+      "options": [
+        "Wide net — small bits of paper. Finer screen — floating cups.",
+        "Wide net — floating cups. Finer screen — small bits of paper.",
+        "Wide net — floating cups and paper. Finer screen — only floating cups.",
+        "Wide net — paper only. Finer screen — cups and paper."
+      ],
+      "correct": 1,
+      "hint": "先圈出每个环节的装置，再分别找动词 catches 后面的东西。",
+      "feedback": "第一处的 wide net 拦住漂浮的杯子。下一处的 finer screen 拦住小纸片。两处记录的对象不同。"
+    },
+    {
+      "id": "english.match-process-stages-and-functions-in-a-visit-report.transfer",
+      "topic": "english.match-process-stages-and-functions-in-a-visit-report",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "学校参观纸张回收展时读到 “First, a screen lifts out scraps of tape. The next unit separates fine paper fibres from water.” 展板的草稿写 “The first screen takes paper fibres out of water.” 怎样改写才能保留原记录的顺序和对象？",
+      "options": [
+        "First, the screen lifts out paper fibres. Next, a second unit lifts out tape.",
+        "The screen takes out tape and paper fibres in the first step.",
+        "First, the screen takes out scraps of tape. Next, another unit separates paper fibres from water.",
+        "First, the screen separates water from tape. Next, the water takes out paper fibres."
+      ],
+      "correct": 2,
+      "hint": "对照 First 与 The next unit，逐一检查处理对象是否放在了正确的环节。",
+      "feedback": "原记录中筛网先去掉碎胶带，下一台装置才把纸纤维和水分开。改写需同时保留两个对象和先后顺序。"
     }
   ]
 }
