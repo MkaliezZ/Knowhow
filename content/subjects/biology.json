@@ -8686,6 +8686,21 @@
             "biology.human-impact-upstream-downstream-comparison.q1",
             "biology.human-impact-upstream-downstream-comparison.q3"
           ]
+        },
+        {
+          "name": "美国地质调查局流域监测案例",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 8,
+          "band": "初中",
+          "unit": "机构配套案例",
+          "chapter": "Using a BACI design · 第3页 · 比较受影响流域与参照流域的前后记录",
+          "location": "印刷第 3 页（PDF 第 3 页）· 方法段同时比较受火灾影响和未受火灾影响流域的前后记录。题中的观察数据为课堂设例。讨论第 11 页说明河段差异可能在事件前已存在。",
+          "reference": "https://www.freshwater-science.org/public/283/files/FWSv45n1_featured_article.pdf#page=3",
+          "reader": "https://www.freshwater-science.org/Journal/featured-articles/",
+          "diagnostic_questions": [
+            "biology.human-impact-upstream-downstream-comparison.sfs-baci-reading-basic",
+            "biology.human-impact-upstream-downstream-comparison.sfs-baci-reading-transfer"
+          ]
         }
       ]
     },
@@ -29185,6 +29200,21 @@
             "biology.elective-reconcile-campus-species-observations-and-names.r158-gbif-occurrence-basic",
             "biology.elective-reconcile-campus-species-observations-and-names.r158-gbif-occurrence-transfer"
           ]
+        },
+        {
+          "name": "全球生物多样性信息网络（高中选修专题资料）",
+          "volume": "物种出现记录说明",
+          "grade": 12,
+          "band": "高中",
+          "unit": "校园动植物分类",
+          "chapter": "证据、分类对象、地点与日期 · 印刷第 21 页 · 观察卡与物种名录",
+          "location": "GBIF 2009 年版手册印刷第 21 页区分一次物种出现记录和分类名录。本题读取虚构校园记录，先核对日期、地点和照片，再按统一分类名汇总。",
+          "reference": "https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/gbif-providertoolkit/GBIF_IPT_User_Manual_1.0.pdf#page=21",
+          "reader": "https://ipt.gbif.org/manual/en/ipt/latest/colophon",
+          "diagnostic_questions": [
+            "biology.elective-reconcile-campus-species-observations-and-names.r166-gbif-p21-basic",
+            "biology.elective-reconcile-campus-species-observations-and-names.r166-gbif-p21-transfer"
+          ]
         }
       ]
     },
@@ -41089,6 +41119,30 @@
       "unlocks": "biology.distinguish-stored-forest-carbon-from-the-change-during-an-interval",
       "strength": "helpful",
       "reason": "把区域尺度的存量与净变化读法用于两片林地，分别比较期末储量和期间变化。"
+    },
+    {
+      "prerequisite": "biology.keep-unclassifiable-observation-reports-in-the-audit-denominator",
+      "unlocks": "biology.elective-reconcile-campus-species-observations-and-names",
+      "strength": "helpful",
+      "reason": "保留既有调查中仍待核的报告，便能在合并成校园物种清单时区分确证、待复核和已经发现的缺项。"
+    },
+    {
+      "prerequisite": "geography.gis-attribute-schema-stable-id-types-and-null-validation",
+      "unlocks": "biology.elective-reconcile-campus-species-observations-and-names",
+      "strength": "helpful",
+      "reason": "用独立的观察编号以及明确的地点、日期字段核对重复行，再按统一分类名汇总出现记录。"
+    },
+    {
+      "prerequisite": "biology.human-impact-upstream-downstream-comparison",
+      "unlocks": "biology.ecology-land-degradation-surface-cover-runoff-and-recovery",
+      "strength": "helpful",
+      "reason": "从受影响流域与参照流域的前后差异出发，再对读不同时段的地表覆盖和径流记录，区分短时波动与持续恢复。"
+    },
+    {
+      "prerequisite": "biology.human-impact-upstream-downstream-comparison",
+      "unlocks": "geography.choose-a-natural-reference-site-to-assess-human-disturbance",
+      "strength": "helpful",
+      "reason": "比较流域前后变化和参照时段后，再核对降雨、地形等自然条件，解释何种参照地点可以支持地理影响判断。"
     }
   ],
   "questions": [
@@ -86829,6 +86883,71 @@
       "feedback": "同口径期末减期初可以比较各地这一年的净增加。仅有期末储量不足以完成这一判断。",
       "transfer": true,
       "type": "choice"
+    },
+    {
+      "id": "biology.elective-reconcile-campus-species-observations-and-names.r166-gbif-p21-basic",
+      "topic": "biology.elective-reconcile-campus-species-observations-and-names",
+      "type": "choice",
+      "prompt": "学校的观察卡记着“银杏，东门，5 月 4 日，照片 A”和“银杏，操场，5 月 9 日，照片 B”。整理时怎样同时保留观察和物种汇总？",
+      "options": [
+        "把时间地点删去，把银杏的两个地点写成两种。",
+        "只留较晚的照片，把另一地点当成从未记录。",
+        "保留两条有时间地点的记录，在名录中将银杏列为一种。"
+      ],
+      "correct": 2,
+      "hint": "观察记录回答哪次、哪里看见，名录回答有哪些种。",
+      "feedback": "两个地点和日期支持两条出现记录。汇总物种时，已核定的名称相同，所以银杏列为一种。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.elective-reconcile-campus-species-observations-and-names.r166-gbif-p21-transfer",
+      "topic": "biology.elective-reconcile-campus-species-observations-and-names",
+      "type": "choice",
+      "prompt": "两组分别上传 A01 和 A02。A01 抄录了原卡的编号、日期、地点和照片，A02 是另一日期在同地点拍到同种植物的独立记录。另有一张名录写了这个种。哪些资料应当算作校园出现记录？",
+      "options": [
+        "A01、A02 和名录各算一次出现。",
+        "A01 和 A02 对应两次，名录用于核对物种名称。",
+        "只留下名录一行，照片和日期都当作重复。"
+      ],
+      "correct": 1,
+      "hint": "先找实际观察的时间地点，再区分名录提供的名称。",
+      "feedback": "两张卡的日期不同，各有现场证据。名录列出了物种名称，其中没有一次校园观察的地点、时间和证据。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.human-impact-upstream-downstream-comparison.sfs-baci-reading-basic",
+      "topic": "biology.human-impact-upstream-downstream-comparison",
+      "type": "choice",
+      "prompt": "一张虚构野火调查表有四格，用来比较受影响流域与参照流域在火灾前后的底栖小动物类群数。已有受影响流域火前 12 类、火后 7 类，参照流域火前 10 类。需要哪项记录填上第四格？",
+      "options": [
+        "受影响流域火后另一年的记录",
+        "参照流域与受影响流域火后同一调查时段的记录",
+        "参照流域火前另一地点的记录",
+        "两条流域的合计长度"
+      ],
+      "correct": 1,
+      "hint": "分别检查两个流域是否都有前、后两列。",
+      "feedback": "比较需要两个流域各自的前后记录。两处相同的调查时段有助于讨论共同变化。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.human-impact-upstream-downstream-comparison.sfs-baci-reading-transfer",
+      "topic": "biology.human-impact-upstream-downstream-comparison",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "河滨步道改造前后，虚构观察表中的水生植物类群数为：工程附近河段 11→7，参照河段 12→8，两处经历了同一段少雨天气。哪项小结与表中信息相符？",
+      "options": [
+        "工程附近改造后比参照少一类，证明工程使植物减少一类",
+        "两处都减少四类，未见工程附近有更大的降幅，仍需结合其他时段和地点条件判断工程影响",
+        "参照河段也有减少，因此两处的记录都不能用",
+        "工程附近改造后只有七类，据此可把减少的四类全归于工程"
+      ],
+      "correct": 1,
+      "hint": "分别计算两个河段前后的变化，再比较。",
+      "feedback": "两个河段的记录都减少四类。此次比较未显示工程河段有额外下降。共同少雨等因素仍需要证据，表中数据本身也不足以排除其他影响。",
+      "textbook_only": true
     }
   ]
 }

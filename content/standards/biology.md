@@ -380,3 +380,11 @@ hCG 是一种人体激素。两页审评摘要都是课堂补充资料，供学�
 | 从每百克标示比较整份可食材料的成分量 | [官方原件文件第 17 页](https://fdc.nal.usda.gov/docs/Foundation_Foods_Documentation_Apr2024.pdf#page=17) | 美国农业部同名打印版的 Weights 节以可食部分作为份量和每百克成分值的基准，给出从标准质量换算到每份的方法。题给质量与成分值为模拟数据。 |
 | 按日期和地点保留观察，按分类名汇总物种 | [机构原文章节](https://ipt.gbif.org/manual/en/ipt/latest/occurrence-data#introduction) | GBIF 的 Occurrence Data 导言说明记录包含物种出现的证据，并关联地点和通常指定的日期。同一物种可以对应多条观察记录。 |
 | 按展示目的选字段并检查身份推断风险 | [机构原文章节](https://www.genome.gov/about-genomics/policy-issues/Privacy#c-14770e67-2605-46e4-a8db-4221290137d8) | NHGRI 的 Privacy in Research 讨论数据共享的价值，以及对可能关联到个人的信息应实行访问控制。两题为虚构课堂选择，只判断教学目的需要展示哪些字段。 |
+
+## 从观察卡核对校园物种
+
+高中十二年级在「全球生物多样性信息网络（高中选修专题资料）」的「物种出现记录说明」中，可以用 2009 年版 IPT 手册印刷第 21 页练习整理校园观察。先按对象、日期与地点保留出现记录，再用规范名整理物种清单。现行手册的原文章节仍可选练。 [GBIF 手册原页](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/gbif-providertoolkit/GBIF_IPT_User_Manual_1.0.pdf#page=21) · [现行手册章节](https://ipt.gbif.org/manual/en/ipt/latest/occurrence-data#introduction)
+
+## 对照参照流域和受影响流域
+
+初中八年级进入「美国地质调查局流域监测案例」，按原刊方法所在的印刷第 3 页练习核对两处流域的前后记录。第 11 页讨论指出部分流域差异可能已经存在。两道题使用独立编写的示例数据。 [原刊方法](https://www.freshwater-science.org/public/283/files/FWSv45n1_featured_article.pdf#page=3) · [原刊讨论](https://www.freshwater-science.org/public/283/files/FWSv45n1_featured_article.pdf#page=11)

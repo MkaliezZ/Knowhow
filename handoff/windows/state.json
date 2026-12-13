@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_textbook_listening_original_geography_and_archived_first_grade_science",
+  "latest_verified_batch": "original_biology_evidence_practice",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -88032,8 +88032,157 @@
       }
     }
   },
+  "original_biology_evidence_practice": {
+    "baseline_commit": "b9d334a61531025d49a38fe16327c5caa2697b96",
+    "previous": {
+      "topics": 24994,
+      "diagnostic_questions": 134656,
+      "links": 36577,
+      "cross_subject_links": 6098
+    },
+    "current": {
+      "topics": 24994,
+      "diagnostic_questions": 134660,
+      "links": 36581,
+      "cross_subject_links": 6100
+    },
+    "activities": 2,
+    "scope": "生物 · 校园物种观察及流域前后对照。",
+    "priority_nine": {
+      "topics": 8958,
+      "paired": 8958,
+      "diagnostic_questions": 100253
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1551,
+      "diagnostic_questions": 7339
+    },
+    "strict_book_gaps_closed": 2,
+    "strict_book_gaps_before": 1503,
+    "strict_book_gaps_after": 1501,
+    "closures_by_subject": {
+      "生物": 2
+    },
+    "volume_coverage": {
+      "priority_nine": 138,
+      "other_eight": 1363
+    },
+    "sources": {
+      "biology": {
+        "proof": {
+          "freeze": "edc865877f0783f045b38979d36a7efd96e8477c5e0e7909356499502a92ba6f",
+          "append": "620aacf456b28067abb494d6936e28b3dfb7f11da4da0e0a789384046e9a19a0",
+          "verified": "24927982370a3c01555886743027ce75b09ca6507c2b956650109f52926704eb",
+          "activities": 2,
+          "new_questions": 4,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 2
+        },
+        "printed_originals": [
+          {
+            "url": "https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/gbif-providertoolkit/GBIF_IPT_User_Manual_1.0.pdf#page=21",
+            "printed_page": 21,
+            "file_page": 21,
+            "sha256": "9c24fbf74af77afa52a33f60b00e8d7e64ba7f5184a1327acf9f6e34f6f81bab"
+          },
+          {
+            "url": "https://www.freshwater-science.org/public/283/files/FWSv45n1_featured_article.pdf#page=3",
+            "printed_page": 3,
+            "file_page": 3,
+            "sha256": "40a8a88ad6e6a93f45b9f7c61523d2d12f95c9eefc40b300fe58ab7764438e15"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "全球生物多样性信息网络（高中选修专题资料）",
+            "volume": "物种出现记录说明",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          },
+          {
+            "subject": "生物",
+            "edition": "美国地质调查局流域监测案例",
+            "volume": "公开配套资料（课堂应用）",
+            "registered_topics": 1,
+            "observation_only": 0,
+            "with_page_reference": 1,
+            "with_page_anchored_practice": 1,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 4,
+        "cross_subject_links": 2
+      }
+    },
+    "new_topics": 0,
+    "new_questions": 4,
+    "new_links": 4,
+    "cross_subject_links": 2,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 4
+    },
+    "retained_source_scope": "机构手册与原始研究论文已核对原页和独立配题。",
+    "verification": {
+      "release_sha256": "328835c57585824c848cc13861c9d6bf3fa6502827676afb5aa4191d6e546e4c",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 45,
+        "interrupted": 2,
+        "edges": 4,
+        "activities": 2,
+        "correct_grades": 8,
+        "incorrect_grades_with_feedback": 4,
+        "completed_corrected_retries": 2,
+        "resumed_after_restart": 2,
+        "browser_graded": 4,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 2,
+        "browser_history_resumed": 2,
+        "separate_platform_and_direct_url": 2,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 2,
+        "grades": 4,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 0,
+        "proof_sha256": "3db59605cade15b45a9e7a194b447c8745c96f2d2131bbd2902a4d4abdfffef1"
+      },
+      "sqlite_completed": 8,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r166-qa-run-20261212-210158-189275\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 4,
+      "cross_subject_browser_checks": 2,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 2,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,958 个知识点，8,958 个已有同页基础和迁移题。按版本和册次计，九科仍有 140 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,958 个知识点，8,958 个已有同页基础和迁移题。按版本和册次计，九科仍有 138 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
