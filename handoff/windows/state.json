@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_watershed_monitoring_and_load_evidence",
+  "latest_verified_batch": "mathematics_cross_subject_evidence_routes",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -89843,6 +89843,116 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "mathematics_cross_subject_evidence_routes": {
+    "baseline_commit": "6c108cb4488c6014acb441d42ca975bd6b0e17c5",
+    "previous": {
+      "topics": 25025,
+      "diagnostic_questions": 134754,
+      "links": 36684,
+      "cross_subject_links": 6154
+    },
+    "current": {
+      "topics": 25025,
+      "diagnostic_questions": 134754,
+      "links": 36692,
+      "cross_subject_links": 6162
+    },
+    "activities": 0,
+    "scope": "小学至高中数学与地理、物理、科学、生物的跨学科学习关系。",
+    "priority_nine": {
+      "topics": 8989,
+      "paired": 8989,
+      "diagnostic_questions": 100347
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1551,
+      "diagnostic_questions": 7339
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1487,
+    "strict_book_gaps_after": 1487,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 124,
+      "other_eight": 1363
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 8,
+    "cross_subject_links": 8,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "math.recenter-local-coordinates-while-preserving-displacements",
+        "unlocks": "geography.co-register-terrain-geology-and-imagery-for-landscape-check",
+        "strength": "helpful",
+        "reason": "先在简化网格中检验换原点后地点之间的位移，再核对地形图、地质图和遥感图是否使用能对齐的坐标参照。"
+      },
+      {
+        "prerequisite": "math.draw-two-variable-points-while-preserving-each-observed-pair",
+        "unlocks": "physics.read-density-from-mass-versus-volume-slope-and-distinguish-an-empty-container-offset",
+        "strength": "helpful",
+        "reason": "把同一次测得的体积和质量配成一个图点，再用保留了对应关系的点列区分斜率与容器质量形成的截距。"
+      },
+      {
+        "prerequisite": "math.relate-a-litre-to-millilitres-by-counting-equal-pours",
+        "unlocks": "science.match-density-mass-and-displaced-volume",
+        "strength": "helpful",
+        "reason": "先在分度不同的容器间统一升和毫升，再将同一样品的排水体积同质量配对核对密度。"
+      },
+      {
+        "prerequisite": "math.revise-a-mathematical-model-after-its-assumptions-fail",
+        "unlocks": "biology.ecobottle-time-series-and-failure-revision",
+        "strength": "helpful",
+        "reason": "先找模型假设和连续记录不吻合的时点，再为生态瓶选一个可复核的调整，并继续按相同口径记录。"
+      },
+      {
+        "prerequisite": "math.read-a-clock-direction-from-the-observers-current-heading",
+        "unlocks": "geography.map-orientation-arrow",
+        "strength": "helpful",
+        "reason": "先沿观察者当下的正前方读钟点方向，再按地图上标出的北方重排方位，辨认旋转前后同一地点的相对位置。"
+      },
+      {
+        "prerequisite": "math.compare-boxplots-for-center-spread-and-asymmetry-on-a-shared-axis",
+        "unlocks": "biology.variation-distribution-and-environment-comparison",
+        "strength": "helpful",
+        "reason": "先在同一长度刻度上核对两组箱线图的中位数和分布范围，再用个体记录判断组间是否重叠以及测量条件是否相同。"
+      },
+      {
+        "prerequisite": "math.read-threshold-crossings-and-total-time-above-level",
+        "unlocks": "physics.test-a-sensor-control-state-machine-with-hysteresis-and-repeated-threshold-crossings",
+        "strength": "helpful",
+        "reason": "先用水平线找出信号越过阈值的时刻，再分别标出开启和关闭两条阈值，结合信号变化方向与前一状态判断输出。"
+      },
+      {
+        "prerequisite": "math.read-an-idealized-rail-speed-profile-with-a-cruise-part-and-a-dwell",
+        "unlocks": "physics.locate-and-validate-the-change-point-of-a-piecewise-velocity-law",
+        "strength": "helpful",
+        "reason": "先从列车速度图标出巡航、减速和停站段，再用相邻两段共享的分界速度检查切换时刻是否落在有效时段。"
+      }
+    ],
+    "verification": {
+      "release_sha256": "9dc96e2b3260ce63c0a80b8ff6faecdeefc18bf8ca09ccf4ffefd60ad5a99b2a",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 8,
+      "cross_subject_browser_checks": 8,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 8,
+        "proof_sha256": "a4ececd6ee045531b2837675aac939f2a7bad39cd81b120b41f08074eecb5320"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {
