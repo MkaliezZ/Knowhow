@@ -6,11 +6,11 @@ Knowhow is a curriculum knowledge base for Jenny, covering preschool through upp
 
 ## Current coverage
 
-The catalog has 25,265 knowledge points and developmental goals, 135,520 diagnostic questions, and 37,286 links across 23 domains. Of those links, 6,379 connect different subjects. The nine priority subjects have 109 registered topic and volume placements still awaiting paired questions.
+The catalog has 25,265 knowledge points and developmental goals, 135,520 diagnostic questions, and 37,307 links across 23 domains. Of those links, 6,400 connect different subjects. The nine priority subjects have 109 registered topic and volume placements still awaiting paired questions.
 
-The latest update adds 24 textbook and original-source practice entries in Chinese, history, and mathematics. It includes 21 new knowledge points, 48 new diagnostic questions, and 36 graph links, including 13 across subjects.
+The latest update adds 21 cross-subject mathematics prerequisites. Direct cross-subject links now reach 824 of 2,655 mathematics points. [Mathematics routes](content/standards/math.md#从统计和测量连接其他学科学习)
 
-All 9,219 cataloged points in the nine priority subjects have a link within their subject, and 4,519 also have a direct cross-subject link. The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
+All 9,219 cataloged points in the nine priority subjects have a link within their subject, and 4,543 also have a direct cross-subject link. The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
 
 ## Run locally
 

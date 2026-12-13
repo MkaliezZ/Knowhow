@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_folklore_reading_song_yuan_sources_and_math_supplements",
+  "latest_verified_batch": "connect_statistics_measurement_to_four_other_subjects",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -96740,6 +96740,199 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "connect_statistics_measurement_to_four_other_subjects": {
+    "baseline_commit": "308f25cbef67f0d134649a038b7150d1ec163848",
+    "previous": {
+      "topics": 25265,
+      "diagnostic_questions": 135520,
+      "links": 37286,
+      "cross_subject_links": 6379
+    },
+    "current": {
+      "topics": 25265,
+      "diagnostic_questions": 135520,
+      "links": 37307,
+      "cross_subject_links": 6400
+    },
+    "activities": 0,
+    "scope": "数学、物理、地理、信息科技和生物之间的先修关系。",
+    "priority_nine": {
+      "topics": 9219,
+      "paired": 9219,
+      "diagnostic_questions": 100867
+    },
+    "other_eight": {
+      "topics": 2478,
+      "paired": 1616,
+      "diagnostic_questions": 7585
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1359,
+    "strict_book_gaps_after": 1359,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 109,
+      "other_eight": 1250
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 21,
+    "cross_subject_links": 21,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "math.two-distinct-points-determine-one-line-incidence",
+        "unlocks": "physics.test-center-of-gravity-with-two-suspensions",
+        "strength": "helpful",
+        "reason": "用悬点与垂线上的另一个标记定出一条直线。重心须位于每次悬挂所定出的铅垂线上，换一个悬点画出第二条不重合的线，就能在交点定位。"
+      },
+      {
+        "prerequisite": "math.estimate-pi-from-uniform-dots-in-an-inscribed-circle",
+        "unlocks": "physics.distinguish-single-random-outcomes-from-reproducible-ensemble-distributions",
+        "strength": "helpful",
+        "reason": "在均匀撒点模拟中，用指定区域内的落点相对频数估计该区域的概率，并核对抽样规则。读电子云示意图时比较等体积区域的点密度，把所得判断限定在统计分布。"
+      },
+      {
+        "prerequisite": "math.recover-rectangle-dimensions-from-fixed-perimeter-and-area",
+        "unlocks": "physics.select-a-physical-time-root-from-a-quadratic-position-equation",
+        "strength": "helpful",
+        "reason": "从二次方程算出候选根后，按未知量的含义逐个核验。求小车的到达时刻时，把两个候选时刻分别与该段运动的起止时间比较，再选最早的有效时刻。"
+      },
+      {
+        "prerequisite": "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip",
+        "unlocks": "physics.infer-average-foil-thickness-from-mass-density-and-area",
+        "strength": "helpful",
+        "reason": "先由面积等于两边长的乘积，用条带面积除以已知的一边反求另一边。薄片模型多一个维度，把平面面积当作已知因子，用体积除以它得到均匀薄片的平均厚度。"
+      },
+      {
+        "prerequisite": "math.reflect-around-offset-horizontal-or-vertical-line-by-midpoint",
+        "unlocks": "physics.mirror-virtual-image",
+        "strength": "helpful",
+        "reason": "对称点的连线垂直于反射轴，交点平分两点间距离。读平面镜侧视图时沿用这个关系，沿镜面的法线量取相等的物距和像距。"
+      },
+      {
+        "prerequisite": "math.calibrate-a-body-based-length-unit-before-estimating-another-object",
+        "unlocks": "physics.estimate-unmeasured-lengths-and-times-with-a-calibrated-everyday-reference",
+        "strength": "helpful",
+        "reason": "先用有刻度的长度给自选测量单位定值，再用重复次数换算。八上物理改用已校准的步长，并用同一人的相似步幅保证换算可用。"
+      },
+      {
+        "prerequisite": "math.compare-stacked-versus-side-by-side-bars-by-question",
+        "unlocks": "geography.read-stacked-fisheries-bars-with-common-time-averages",
+        "strength": "helpful",
+        "reason": "从堆叠柱上找出同一色段的顶端和底端，用读数差还原该分项。读取海洋资源图时沿用这一步求年均养殖量，再按题意处理统计时段。"
+      },
+      {
+        "prerequisite": "math.read-the-tangent-of-an-acute-angle-as-opposite-leg-over-adjacent-leg",
+        "unlocks": "geography.explain-a-mountain-road-bend-by-rise-and-horizontal-run",
+        "strength": "helpful",
+        "reason": "在直角剖面上用高差除以水平进深解释坡角的正切。比较连接同一对高程的两条山路时，以各自水平路程作分母，判断哪条路线的平均纵坡较缓。"
+      },
+      {
+        "prerequisite": "math.tell-exactly-one-property-apart-from-at-least-one-property",
+        "unlocks": "geography.qgis-expression-and-or-with-boundary-values",
+        "strength": "helpful",
+        "reason": "先列两条件的四种真假组合，认出“至少一项”包含两项同时成立。读模拟土地属性表时用这张表核对 OR 的入选记录，再检查地图高亮和属性表是否一致。"
+      },
+      {
+        "prerequisite": "math.join-different-unit-fractions-across-a-common-whole-fraction-wall",
+        "unlocks": "it.choose-a-part-to-whole-display",
+        "strength": "helpful",
+        "reason": "组合分数前先对齐两个分数的整体，并检查分块能否恰好覆盖一次。制作图书类别组成图时，对全班同一天的图书用同一个分母，各本只归到一个类别。"
+      },
+      {
+        "prerequisite": "math.reduce-fractions",
+        "unlocks": "it.senior-carry-divisor-and-remainder-through-euclidean-steps",
+        "strength": "helpful",
+        "reason": "先用具体分数核验最大公因数为什么能一次把分子和分母约到最简。跟踪辗转相除程序时，拿求出的公因数作独立复核，遇到第二个输入为零则检查退出约定。"
+      },
+      {
+        "prerequisite": "math.normalize-a-place-value-record-with-successive-equal-rate-exchanges",
+        "unlocks": "it.senior-decode-binary-fields-with-a-shared-format",
+        "strength": "helpful",
+        "reason": "先根据基数给各数位确定权重，解释相邻位相差一个基数倍。读二进制混合记录时先按格式截出人数数据段，再按二进制位权求值。"
+      },
+      {
+        "prerequisite": "math.stat-interpret-repeated-identifiers-in-a-valid-with-replacement-sample",
+        "unlocks": "it.senior-distinguish-event-counts-from-entity-counts-for-a-decision",
+        "strength": "helpful",
+        "reason": "给含重复编号的表同时保留记录条数和不同编号数。统计图书修补记录时把同一本书的多次受理分别保留，再按册号去重求涉及的图书数。"
+      },
+      {
+        "prerequisite": "math.solve-tiered-inequality-within-each-rule-range",
+        "unlocks": "it.read-an-irrigation-decision-table-by-its-primary-condition",
+        "strength": "helpful",
+        "reason": "先确定输入落在哪个区间，再检查该区间内的附加条件。核验纸上浇水决策表时，保持两次读数都在适中档，只改变是否预报下雨来测试次级条件。"
+      },
+      {
+        "prerequisite": "math.describe-histogram-location-gaps-and-tail-without-raw-values",
+        "unlocks": "biology.variation-distribution-and-environment-comparison",
+        "strength": "helpful",
+        "reason": "从直方图按组保留集中区、空档和尾部。比较两组叶片长度时，用两组完整分布检查重叠，识别只截取一组最大值和另一组最小值会放大差异。"
+      },
+      {
+        "prerequisite": "math.stat-normalize-frequency-density-when-two-histograms-have-different-sample-sizes",
+        "unlocks": "biology.compare-simpson-diversity-under-proportional-count-rescaling",
+        "strength": "helpful",
+        "reason": "先用各组计数除以本组总数，把样本量换成可比较的相对频率。将同一步用于植物计数，复核等比例放大每类计数后，按同一公式求出的辛普森指数相同。"
+      },
+      {
+        "prerequisite": "math.triangle-altitude-perpendicular-to-full-opposite-support-line",
+        "unlocks": "physics.lever-perpendicular-arm",
+        "strength": "helpful",
+        "reason": "从点向指定直线作垂线时，即使垂足落在线段的延长线上，垂距仍有定义。读杠杆图时从支点向力的作用线作同样的垂线，再用这段长度求力矩。"
+      },
+      {
+        "prerequisite": "math.distinguish-percent-of-baseline-from-an-increase-in-tenths",
+        "unlocks": "biology.distinguish-forest-cover-change-from-stand-species-composition",
+        "strength": "helpful",
+        "reason": "写清旧值、变化量和计量基准。读两期森林覆盖率时，用两个百分数直接相减求百分点，若另求相对增幅再把差除以初期覆盖率。"
+      },
+      {
+        "prerequisite": "math.compare-options-using-unequal-group-sizes-and-an-overall-percentage-target",
+        "unlocks": "it.aggregate-iot-readings-with-comparable-units-and-groups",
+        "strength": "helpful",
+        "reason": "先用每组人数和组内比例还原分子，再用总人数求总体比例。合并可比的传感读数均值时采用同样的权重结构，用各组有效记录数还原读数和，再除以总记录数。"
+      },
+      {
+        "prerequisite": "math.convert-mixed-metric-measures-by-separating-whole-and-part",
+        "unlocks": "it.aggregate-iot-readings-with-comparable-units-and-groups",
+        "strength": "helpful",
+        "reason": "按长度单位的进率把不同单位的读数改写到同一尺度。汇总水深记录时先把毫米化成厘米，再核对记录属于同一探头和时段，最后求平均值。"
+      },
+      {
+        "prerequisite": "math.recover-a-baseline-period-average-from-a-combined-total-and-a-rate-change",
+        "unlocks": "physics.audit-household-electricity-savings-with-matched-service-and-on-time",
+        "strength": "helpful",
+        "reason": "先把分段平均用电量和相应时长绑定，再换成各段总量作比较。估算换灯的节电量时同样先对齐服务和开灯时长，分开记录更换设备与延长开放时间造成的影响。"
+      }
+    ],
+    "math_graph_coverage": {
+      "math_topics": 2655,
+      "math_cross_before": 803,
+      "math_cross_after": 824
+    },
+    "verification": {
+      "release_sha256": "67e80b296244a69e52f021ebe986b90ca5431604959ed915ba487bc5cb518306",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 21,
+      "cross_subject_browser_checks": 21,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 21,
+        "proof_sha256": "c44494e950273e32e2bf9103ee4ee4cbbf5103869d52a84654bf1c5ed5604d90"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {
