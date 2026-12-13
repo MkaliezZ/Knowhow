@@ -96,6 +96,8 @@
 
 九门优先学科已登记的 9,420 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 827 个在库点待配，其中艺术有 273 个，科学有 119 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
+语文图谱新增 12 条跨学科先修关系。能直接连接其他学科的语文知识点从 598 增至 610，语文在库点共 929 个。十二个已有原页选练的语文知识点首次获得跨科关联，涵盖资料出处、时间范围、图文信息、记录字段和证据判断。 [语文跨科练习](../../content/standards/chinese.md#从语文原页活动连接其他学科)
+
 地理、化学、思想政治、艺术增加 43 个选练入口。高中地理从径流记录、湖泊尺度和洋流证据练读图。高中化学新增热量符号、能量图和反应状态选练。高中思想政治新增哲学材料辨析并补齐两处同册已登记原页。一年级上册美术从真实教材原页补齐图形、纸艺和制作记录题组。新增 26 个知识点、65 道诊断题和 45 条图谱关系，其中 16 条跨学科。补齐已登记的 17 处册次题组缺口。 [高中地理水的运动](../../content/textbooks/geography-senior-pep-physical-foundations.md) · [高中化学反应热效应](../../content/textbooks/chemistry-senior-pep-reaction-principles.md) · [高中思想政治哲学与文化](../../content/textbooks/politics-senior-pep.md) · [人教一年级上册美术](../../content/textbooks/arts-primary-pep-visual.md)
 
 英语、物理、数学、科学增加 40 个选练入口。高中英语从展览、访谈和画作资料练定位并判断证据。八上物理新增质量、密度和量筒排水读图。北师大九上数学从树状图、频率记录和分岔路线练概率。二下科学补齐 8 处已登记同册原页练习。新增 22 个知识点、79 道诊断题和 40 条图谱关系，其中 16 条跨学科。补齐已登记的 8 处册次题组缺口。 [高中英语 Unit 1 Art](../../content/textbooks/english-senior-pep-selective.md) · [八上物理质量与密度](../../content/textbooks/physics-junior-pep-eight-upper.md) · [北师大九上概率](../../content/textbooks/math-junior-bnu-nine-upper-probability.md) · [人教鄂教二下科学](../../content/textbooks/science-pep-hubei-grade2-lower-2024.md)

@@ -6,11 +6,11 @@ Knowhow is a curriculum knowledge base for Jenny, covering preschool through upp
 
 ## Current coverage
 
-The catalog has 25,474 knowledge points and developmental goals, 136,133 diagnostic questions, and 37,736 links across 23 domains. Of those links, 6,599 connect different subjects. The nine priority subjects have 107 registered topic and volume placements still awaiting paired questions.
+The catalog has 25,474 knowledge points and developmental goals, 136,133 diagnostic questions, and 37,748 links across 23 domains. Of those links, 6,611 connect different subjects. The nine priority subjects have 107 registered topic and volume placements still awaiting paired questions.
 
-The latest update adds 43 textbook and original-source practice entries in geography, chemistry, politics, and visual arts. It includes 26 new knowledge points, 65 new diagnostic questions, and 45 graph links, including 16 across subjects. It adds paired questions to 17 registered placements with a verified page reference.
+The latest update adds 12 cross-subject Chinese prerequisites. Direct cross-subject links now reach 610 of 929 Chinese points. [Chinese routes](content/standards/chinese.md#从语文原页活动连接其他学科)
 
-All 9,420 cataloged points in the nine priority subjects have a link within their subject, and 4,739 also have a direct cross-subject link. The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
+All 9,420 cataloged points in the nine priority subjects have a link within their subject, and 4,754 also have a direct cross-subject link. The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
 
 ## Run locally
 
