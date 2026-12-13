@@ -17091,6 +17091,21 @@
             "geography.sky-survey-field-of-view-resolution-and-repeated-coverage.r145-rubin-overview-exact-basic",
             "geography.sky-survey-field-of-view-resolution-and-repeated-coverage.q4"
           ]
+        },
+        {
+          "name": "鲁宾天文台（公开观测项目）",
+          "volume": "Legacy Survey of Space and Time",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Survey Cadence",
+          "chapter": "巡天设计 · 印刷第2页 · 登记模板观测的清晰度、滤镜和成对时间",
+          "location": "鲁宾天文台巡天节奏优化委员会发布的 LSST 同一项目技术说明 PSTN-057，DOI 10.71929/rubin/3395070，修订于 2026-08-07。原版项目说明仍可访问。 印刷第 2 页（文件第 6 页）给出好视宁度时采集模板、尝试每个滤镜采集五幅图像、同夜图像成对的中位间隔约 25 分钟。",
+          "reference": "https://pstn-057.lsst.io/PSTN-057.pdf#page=6",
+          "reader": "https://pstn-057.lsst.io/PSTN-057.pdf",
+          "diagnostic_questions": [
+            "geography.sky-survey-field-of-view-resolution-and-repeated-coverage.rubin-survey-template-cadence-r169-basic",
+            "geography.sky-survey-field-of-view-resolution-and-repeated-coverage.rubin-survey-template-cadence-r169-transfer"
+          ]
         }
       ]
     },
@@ -21271,6 +21286,21 @@
           "diagnostic_questions": [
             "geography.fault-rupture-local-shaking-and-ground-failure-clues.q1",
             "geography.fault-rupture-local-shaking-and-ground-failure-clues.q3"
+          ]
+        },
+        {
+          "name": "美国地质调查局（专题原始资料）",
+          "volume": "Ground Failure · 陆地震害评估",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "Liquefaction · 印刷第4页 · 用地层资料与图例解释液化风险图",
+          "location": "美国地质调查局 Ground Failure 项目团队的开发阶段报告 OFR 2016–1044。原登记网页指向 Allstadt 等（2022）的产品技术论文，技术论文回引这份研讨报告。原登记网页仍可访问。 印刷第 4 页（文件第 7 页）介绍液化易发性指标、地质底图分辨率，以及栅格数值可能对应的不同含义。",
+          "reference": "https://pubs.usgs.gov/of/2016/1044/ofr20161044.pdf#page=7",
+          "reader": "https://pubs.usgs.gov/of/2016/1044/ofr20161044.pdf",
+          "diagnostic_questions": [
+            "geography.fault-rupture-local-shaking-and-ground-failure-clues.usgs-ground-failure-map-legend-r169-basic",
+            "geography.fault-rupture-local-shaking-and-ground-failure-clues.usgs-ground-failure-map-legend-r169-transfer"
           ]
         }
       ]
@@ -49259,6 +49289,30 @@
       "unlocks": "geography.china-floating-offshore-wind-supported-use-and-delivered-output",
       "strength": "helpful",
       "reason": "先理解风况会改变输出功率，再把不同供电阶段的实测功率与持续时间对应起来，用实际记录检验油田负荷。"
+    },
+    {
+      "prerequisite": "geography.field-cloud-observation-shape-sequence-and-weather-evidence",
+      "unlocks": "geography.sky-survey-field-of-view-resolution-and-repeated-coverage",
+      "strength": "helpful",
+      "reason": "先在云观测中逐次登记时间和观测条件，再用相同的记录习惯区分星像清晰度变化和真正的光源变化。"
+    },
+    {
+      "prerequisite": "physics.match-sensor-response-time-and-sampling-to-the-event-and-check-missed-peaks",
+      "unlocks": "geography.sky-survey-field-of-view-resolution-and-repeated-coverage",
+      "strength": "helpful",
+      "reason": "先按变化时间选择采样间隔并识别漏峰，再给同一目标安排足够密的同滤镜回访，以检验短时光变。"
+    },
+    {
+      "prerequisite": "geography.river-profile-incision-lateral-erosion-and-floodplain",
+      "unlocks": "geography.fault-rupture-local-shaking-and-ground-failure-clues",
+      "strength": "helpful",
+      "reason": "先辨认河漫滩及其沉积环境，再把地质年代和沉积环境作为液化易发性调查的线索，与震动资料一起核对。"
+    },
+    {
+      "prerequisite": "math.conditional-probability-denominator",
+      "unlocks": "geography.fault-rupture-local-shaking-and-ground-failure-clues",
+      "strength": "helpful",
+      "reason": "先确定什么算作一次事件、分母是哪一组，再区分网格内至少一处液化的概率和网格内受影响的面积比例。"
     }
   ],
   "questions": [
@@ -117835,6 +117889,70 @@
       "correct": 2,
       "hint": "逐段比较电量，并保留题设中电能不能跨段储存的条件。",
       "feedback": "两段总量都为 12 兆瓦时，但第一段多出 2、第二段少 2。无储电条件下两段差额不能相互补偿。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.sky-survey-field-of-view-resolution-and-repeated-coverage.rubin-survey-template-cadence-r169-basic",
+      "topic": "geography.sky-survey-field-of-view-resolution-and-repeated-coverage",
+      "type": "choice",
+      "prompt": "鲁宾巡天为各滤镜制作天空模板，计划趁大气视宁度好时为每个滤镜采集五幅图像。为了分别核对成像清晰度和每个滤镜的图像张数，哪种记录最合适？",
+      "options": [
+        "只按夜晚计总张数，再登记当天的月相。",
+        "逐幅登记视场大小，再用设备编号统计。",
+        "逐幅登记滤镜和恒星点像的宽度，再按滤镜统计。"
+      ],
+      "correct": 2,
+      "hint": "把清晰度和按滤镜计数所需的信息分别列出来。",
+      "feedback": "滤镜字段可以分组计数。同一成像尺度下，恒星点像的宽度可以用于评估清晰度。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.sky-survey-field-of-view-resolution-and-repeated-coverage.rubin-survey-template-cadence-r169-transfer",
+      "topic": "geography.sky-survey-field-of-view-resolution-and-repeated-coverage",
+      "type": "choice",
+      "prompt": "课堂模拟观测对同一目标依次在第 0、25、50 分钟用 g、r、g 滤镜拍摄，得到可比标度下分别为 100、118、101 的测光读数。为了检验第 25 分钟是否发生了短时变化，下一次观察计划哪项更有用？",
+      "options": [
+        "在原有时刻拍摄更大视场，并沿用原来的滤镜轮换顺序。",
+        "在疑似变化前、变化中和变化后用同一滤镜加密取样，再单独比较不同滤镜的读数。",
+        "继续按原来间隔轮换滤镜，并将全部读数放进同一时间序列比较。"
+      ],
+      "correct": 1,
+      "hint": "检查较大的数字是否可能由滤镜不同造成，再考虑短变化会不会夹在两次观测之间。",
+      "feedback": "用同一滤镜在疑似变化附近加密，才能把时间变化与波段差异分开。25 分钟只是报告所述的模板成对策略的中位间隔。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.fault-rupture-local-shaking-and-ground-failure-clues.usgs-ground-failure-map-legend-r169-basic",
+      "topic": "geography.fault-rupture-local-shaking-and-ground-failure-clues",
+      "type": "choice",
+      "prompt": "USGS 的液化模型研讨报告建议改进地质底图。学校的模拟地图上，震动强度等值线穿过两个相邻网格。下列哪组附加资料最适合按报告思路复核两格的液化易发性差异？",
+      "options": [
+        "更细的路网、建筑楼层数和常住人口。",
+        "更细的震中坐标及各网格的行政区边界。",
+        "更细的地表沉积类型与形成时期、距水体远近。"
+      ],
+      "correct": 2,
+      "hint": "本题要补的是场地条件，想一想报告优先关注哪些地质与地形线索。",
+      "feedback": "地表地质单元、新近沉积与距水体远近提供场地易发性线索；还要结合实际震动和现场证据。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.fault-rupture-local-shaking-and-ground-failure-clues.usgs-ground-failure-map-legend-r169-transfer",
+      "topic": "geography.fault-rupture-local-shaking-and-ground-failure-clues",
+      "type": "choice",
+      "prompt": "课堂有两张模拟液化地图。甲图某格标 20%，图例写网格内至少一处出现液化的概率。乙图同一格也标 20%，图例写网格内预计受液化影响的面积比例。应该怎样报告这两个值？",
+      "options": [
+        "两值相等，表明每个网格内恰有五分之一的面积已经液化。",
+        "两值分别说明事件发生的机会和受影响的面积份额，需随图例分别报告。",
+        "可以直接平均两个百分数，作为该网格的统一液化强度。"
+      ],
+      "correct": 1,
+      "hint": "先找出两个百分数各自描述的对象，再看图例说的是估计还是实测。",
+      "feedback": "一个百分数以事件是否发生为对象，另一个以面积为对象。即使数值相同，也必须保留各自的图例和估计性质。",
       "transfer": true,
       "textbook_only": true
     }

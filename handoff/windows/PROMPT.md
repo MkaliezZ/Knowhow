@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 8,968 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 136 个缺口。其余八门普通学科有 917 个在库点待配，其中艺术有 330 个，科学有 128 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 8,980 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 133 个缺口。其余八门普通学科有 917 个在库点待配，其中艺术有 330 个，科学有 128 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+化学、历史、生物、地理增加 15 个选练入口。九下化学从同版书影读材料的用途和混合物的观察证据。八上历史练习对读事件时序、经费口径和文献记录。生物练习按资料授权和隐私审查判断可公开的范围。地理从机构原件读取重复观测和监测结论。新增 12 个知识点、30 道诊断题和 31 条图谱关系，其中 15 条跨学科。补齐已登记的 3 处册次题组缺口。 [人教九下化学](../../content/textbooks/chemistry-junior-pep-nine-lower.md) · [统编八上历史](../../content/textbooks/history-junior.md) · [基因组学中的隐私](../../content/standards/biology.md#按同意范围和隐私风险选择访问方式) · [高中地理原始资料](../../content/textbooks/geography-senior-surveys-and-environment.md#用项目原页核对观测证据)
 
 英语、物理、地理、道德与法治增加 13 个选练入口。高中英语练习分清当地时刻与旅行历时，八下物理从原页图示分析压强、浮力和杠杆，地理对照海上风电安装与并网资料，四上道法练习按提示归还样品。新增 10 个知识点、26 道诊断题和 25 条图谱关系，其中 12 条跨学科。补齐已登记的 2 处册次题组缺口。 [高中英语选必二](../../content/textbooks/english-senior-pep-selective.md) · [人教八下物理](../../content/textbooks/physics-junior-pep-eight-lower.md) · [高中地理海油观澜号](../../content/textbooks/geography-senior-surveys-and-environment.md#海油观澜号安装与并网的两项资料选练) · [四上道法购物选练](../../content/textbooks/civics-grade4.md#试用样品后的归位)
 

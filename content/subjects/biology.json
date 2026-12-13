@@ -27639,6 +27639,21 @@
             "biology.biotech-health-data-purpose-limits-and-identification-risk.r158-nhgri-privacy-basic",
             "biology.biotech-health-data-purpose-limits-and-identification-risk.r158-nhgri-privacy-transfer"
           ]
+        },
+        {
+          "name": "美国国家人类基因组研究所（高中选修专题资料）",
+          "volume": "基因组学中的隐私",
+          "grade": 12,
+          "band": "高中",
+          "unit": "生物信息学与人类基因组",
+          "chapter": "个体识别、数据使用和保护研究参与者 · 讲义第10页 · 按同意范围和隐私风险选择访问方式",
+          "location": "美国国家人类基因组研究所 2023 年工作坊讲义印刷第10页（PDF第12页）说明开放与受控访问的考虑因素。本题用虚构课堂资料核对原同意范围和风险审查，再判断公开范围。",
+          "reference": "https://www.genome.gov/sites/default/files/media/files/2023-07/data_sharing_webinar_slides_and_notes_05232023.pdf#page=12",
+          "reader": "https://www.genome.gov/event-calendar/elsi-research-new-nih-dms-policy-webinar",
+          "diagnostic_questions": [
+            "biology.biotech-health-data-purpose-limits-and-identification-risk.r169-nhgri-slide10-basic",
+            "biology.biotech-health-data-purpose-limits-and-identification-risk.r169-nhgri-slide10-transfer"
+          ]
         }
       ]
     },
@@ -41143,6 +41158,18 @@
       "unlocks": "geography.choose-a-natural-reference-site-to-assess-human-disturbance",
       "strength": "helpful",
       "reason": "比较流域前后变化和参照时段后，再核对降雨、地形等自然条件，解释何种参照地点可以支持地理影响判断。"
+    },
+    {
+      "prerequisite": "biology.biotech-health-data-purpose-limits-and-identification-risk",
+      "unlocks": "biology.biotech-renew-consent-when-participant-relevant-study-content-changes",
+      "strength": "helpful",
+      "reason": "先核对原授权涵盖的用途与访问范围，再在研究变更案例中判断何时应重新取得同意。"
+    },
+    {
+      "prerequisite": "it.check-permission-before-collecting-and-reusing-records",
+      "unlocks": "biology.biotech-health-data-purpose-limits-and-identification-risk",
+      "strength": "helpful",
+      "reason": "把收集及改用前的权限检查迁移到生物学习资料，结合授权范围和隐私审查判断资料可否公开。"
     }
   ],
   "questions": [
@@ -86947,6 +86974,38 @@
       "correct": 1,
       "hint": "分别计算两个河段前后的变化，再比较。",
       "feedback": "两个河段的记录都减少四类。此次比较未显示工程河段有额外下降。共同少雨等因素仍需要证据，表中数据本身也不足以排除其他影响。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-health-data-purpose-limits-and-identification-risk.r169-nhgri-slide10-basic",
+      "topic": "biology.biotech-health-data-purpose-limits-and-identification-risk",
+      "type": "choice",
+      "prompt": "资料甲和乙都已移除姓名。甲的授权只允许经审核的课程团队使用，且直接公开仍可能暴露参与者信息。乙的公开范围已获明确同意，审查也确认公开风险很低。按讲义的访问模型，哪项判断合适？",
+      "options": [
+        "两份资料都可以开放，只需发布时注明已移除姓名。",
+        "乙采用受控访问，甲有课程授权即可开放给所有人。",
+        "甲采用用途审核和受控访问，乙可以考虑开放访问。"
+      ],
+      "correct": 2,
+      "hint": "分别检查同意的范围和审查发现的风险。",
+      "feedback": "甲的授权范围和剩余隐私风险都支持受控访问。乙明确获同意公开，公开风险也经审查确认为低，可考虑开放。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-health-data-purpose-limits-and-identification-risk.r169-nhgri-slide10-transfer",
+      "topic": "biology.biotech-health-data-purpose-limits-and-identification-risk",
+      "type": "choice",
+      "prompt": "课堂已经审核并公开了一张虚构生物教育调查的合班统计表。下次展示改为按学习小组公开，审核老师发现这种细分可能暴露小组成员的个人情况。怎样处理新增内容？",
+      "options": [
+        "沿用合班表的审核结果，给细分表沿用相同的访问设置。",
+        "保留已核准的合班表，暂停发布细分表并重新审查可用范围。",
+        "先发布细分表，再依据收到的反馈判断是否要调整权限。"
+      ],
+      "correct": 1,
+      "hint": "数据呈现范围变化时，重新检查新版本的公开风险。",
+      "feedback": "原审核匹配的是合班表。新分组引入了未评估的隐私风险，应先暂停新表发布并复核目的、风险和访问范围。",
+      "transfer": true,
       "textbook_only": true
     }
   ]

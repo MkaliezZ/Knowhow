@@ -1,6 +1,6 @@
 # 人教版九年级下册化学逐页选练
 
-本册登记的 83 个知识点均有本册原页题组。按题号去重，88 组基础题与迁移题分布在 64 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 89 个知识点均有本册原页题组。按题号去重，94 组基础题与迁移题分布在 70 个印刷页。同页活动也可从对应的原栏目进入。学习页依次选择化学、初中、9 年级、人教版（2022课标）和九年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。
 
@@ -255,3 +255,14 @@
 | 印刷页 | 选练 | 所读资料 |
 | --- | --- | --- |
 | [第 8 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/13.jpg) | 对照同件合金的首末图，判断是否恢复原形 | 图8-9连续显示同一天线的原形、中间形态与最终形态。题组只判断图中各时点的形状和可比性。 |
+
+## 物质分类、溶液变化与生活资源
+
+| 印刷页 | 原书图文 | 学习活动 |
+| --- | --- | --- |
+| [第 24 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/29.jpg) | 第八单元章末图区分化合、分解、置换三类反应，留出归纳各类特点的栏目。 | 逐步核对物质种数和类别，再判断反应类型 |
+| [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/39.jpg) | 原页资料卡片并列乳浊液和悬浊液，以分散物的物态区分二者。 | 根据过程记录和取样位置区分乳浊液与悬浊液 |
+| [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/57.jpg) | 复习与提高第2题给出同温露置后有固体析出的情境，第5题在等量水的条件下比较不同投料记录与溶解上限。 | 按饱和前后两段核算同温蒸发的溶液与晶体 |
+| [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/92.jpg) | 整理栏目要求按物质种数及元素种数补全分类框图。 | 按物质种数和元素种数两层校验分类树 |
+| [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/117.jpg) | 第十一单元整理图从资源连到材料和能源，并以不同例子说明二者的用途。 | 用资源流程图分开核查材料去向和运行能源来源 |
+| [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/118.jpg) | 复习与提高第2题把多种生活与生产情境并列，询问在哪些过程发生化学变化。 | 沿连续过程逐段核对是否形成新物质 |

@@ -2,13 +2,13 @@
 
 在学习端选择「历史」和年级，再选统编版、册次与下表中的栏目。每个活动都有一道基础题和一道迁移题。表中的页码沿用纸书印刷页，点击可直接打开相应书页。
 
-六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。按同册、知识点、原页地址和题对去重，共 725 项活动，使用 1,429 道不同的题。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
+六册共 134 课、13 项学史方法。15 页大事年表和九年级下册两页译名对照表也已分别配题。按同册、知识点、原页地址和题对去重，共 731 项活动，使用 1,441 道不同的题。七上至九上采用按 2022 年版课标修订的版本，九下采用 2018 年审定版。
 
 | 册次与电子教材 | 编号课次 | 学史方法 | 大事年表印刷页 | 活动 | 本册在库点 | 已配本册题组 | 待配知识点 |
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
 | [七年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&contentType=assets_document&subCatalog=tchMaterial) | 21 | 3 | 124–125 | 103 | 95 | 95 | 0 |
 | [七年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 132–133 | 126 | 115 | 115 | 0 |
-| [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 112 | 110 | 110 | 0 |
+| [八年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c1becbb7-300c-4ded-9310-f4444788b998&contentType=assets_document&subCatalog=tchMaterial) | 22 | 3 | 138–140 | 118 | 116 | 116 | 0 |
 | [八年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial) | 24 | 3 | 146–148 | 121 | 111 | 111 | 0 |
 | [九年级上册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial) | 22 | 2 | 126–128 | 123 | 117 | 117 | 0 |
 | [九年级下册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=b21d337a-5bd5-4753-a515-013eb789656c&contentType=assets_document&subCatalog=tchMaterial) | 23 | 0 | 109–110 | 140 | 135 | 135 | 0 |
@@ -201,7 +201,7 @@
 
 ### 八年级上册细分知识点
 
-全册 110 个在库知识点均有本册原页题组，共 112 个入口。这批新增的 76 个入口列在下表。第 51 页用刊文和案件文书分别核对《苏报》案的发表与判决，第 93 页分开标注《长征组歌》所述经历、歌词创作和首演时间，第 134 页的活动练习为历史知识图谱的每条关系注明证据。编年活动可从印刷第 138–140 页的年表进入。
+全册 116 个在库知识点均有本册原页题组，共 118 个入口。这批新增的 76 个入口列在下表。第 51 页用刊文和案件文书分别核对《苏报》案的发表与判决，第 93 页分开标注《长征组歌》所述经历、歌词创作和首演时间，第 134 页的活动练习为历史知识图谱的每条关系注明证据。编年活动可从印刷第 138–140 页的年表进入。
 
 | 教材栏目 | 活动及印刷页 |
 | --- | --- |
@@ -237,6 +237,19 @@
 | 附录 中国近现代史大事年表（上） | [辨认国民革命失败与南京国民政府建立的时序（139）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=144) · [利用局部冲突与全面进攻材料定位全面内战爆发（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) · [把渡江战役、南京解放与新中国成立分别定位（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) |
 | 附录 中国近现代史大事年表（上） | [比较七七事变与九一八事变标志的抗战阶段（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) · [用1947年史事辨认人民解放军转入战略进攻（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) · [用主张与实践解释中国共产党在全民族抗战中的作用（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) |
 | 附录 中国近现代史大事年表（上） | [用区域与时间比较辽沈、淮海和平津战役（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) · [用根据地与战事材料识别敌后战场的形成（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) · [给正面战场的主要会战和抗战阶段定位（140）](https://jks-ai.bdfz.net/pdf/c1becbb7-300c-4ded-9310-f4444788b998#page=145) |
+
+### 八年级上册第3至6课的史料、时间轴和地图练习
+
+| 教材栏目 | 印刷原页 | 学习任务 |
+| --- | --- | --- |
+| 第3课 太平天国运动 · 知识拓展 | [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.t/zh-CN/1787023049610/transcode/image/24.jpg) | 分开晚清当时的判断和后来印证它的史事 |
+| 第二单元 早期现代化的初步探索和民族危机加剧 · 单元导入 · 时间轴 | [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.t/zh-CN/1787023049610/transcode/image/25.jpg) | 按标注年份辨认历史时间轴上的实际间隔 |
+| 第4课 洋务运动和边疆危机 · 相关史事 · 江南机器制造总局 | [第 23 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.t/zh-CN/1787023049610/transcode/image/28.jpg) | 读江南机器制造总局经费中大致比例和最高比例 |
+| 第4课 洋务运动和边疆危机 · 读地图 · 清军收复新疆形势图 | [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.t/zh-CN/1787023049610/transcode/image/31.jpg) | 分开伊犁历史地图的占领范围与后来交涉结果 |
+| 第6课 戊戌变法 · 导入资料 · 第一书抄件与公车上书 | [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.t/zh-CN/1787023049610/transcode/image/39.jpg) | 用署名、年份和图注区分康有为两次上书 |
+| 第6课 戊戌变法 · 知识拓展 · 京师大学堂 | [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.t/zh-CN/1787023049610/transcode/image/42.jpg) | 用制度沿革和匾额区分大学堂复校、扩科与后续分支 |
+
+每处配一道基础题和一道迁移题。学生也可从原课名称选练。
 
 ## 八年级下册
 

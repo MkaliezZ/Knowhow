@@ -1,5 +1,7 @@
 # 化学课程标准、教材和诊断题
 
+人教九下新增六项原页选练。第 52 页用两段假想记录追踪同温蒸发后的溶质，第 87 页检查物质分类树的两层判据，第 112 页分开核对构件用料与运行用能。 [九下教材原页](../textbooks/chemistry-junior-pep-nine-lower.md#物质分类溶液变化与生活资源)
+
 人教九上第五单元新增七组质量守恒与方程式选练。第 116 页追查元素可能来自哪一项输入，第 118 页检验质量账本能否采用同一比例，第 122 页补时间记录后才比较平均快慢。 [九上教材原页](../textbooks/chemistry-junior-pep-nine-upper.md#第五单元的守恒与方程式记录)
 
 高中化学拓展资料的六项原页选练覆盖比色校准、重复测量、回收率、外推、离子半径和限量反应物。各组可在对应资料的册次下练习。 [原页与入口](../textbooks/chemistry-measurement-and-reactant-source-practice.md)
@@ -20,9 +22,9 @@
 
 人教版选择性必修 1《化学反应原理》的 79 个在库点均可在本册原页练习。第 31 页的曲线与第 108 页的阴极反应分别用于速率读图和电量换算的迁移题，新增题分别考查滴定指示剂、沉淀显色阈值和电池质量的两项约束。 [化学反应原理逐页选练](../textbooks/chemistry-senior-pep-reaction-principles.md)
 
-九下化学登记的 83 个知识点已全部配齐本册原页题组。第40–42页的5组练习围绕表9-1和两幅纵轴刻度不同的溶解度曲线，学生可以检查描点、估读未测温度并比较相同温区的增量。第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。 [九下化学逐页选练](../textbooks/chemistry-junior-pep-nine-lower.md)
+九下化学登记的 89 个知识点已全部配齐本册原页题组。第40–42页的5组练习围绕表9-1和两幅纵轴刻度不同的溶解度曲线，学生可以检查描点、估读未测温度并比较相同温区的增量。第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。 [九下化学逐页选练](../textbooks/chemistry-junior-pep-nine-lower.md)
 
-九年级与普通高中现有 507 个知识点、1,910 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
+九年级与普通高中现有 520 个知识点、1,936 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
 
 ## 九年级
 

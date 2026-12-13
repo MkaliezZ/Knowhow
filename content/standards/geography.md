@@ -48,7 +48,7 @@ Webb《海洋学导论》作为高三拓展读物，8 个登记点现均可在�
 
 八下地理登记的 56 个知识点均有本册原页题组。第九章新增七组，学生可从第 78 页判读地形色阶，从第 83 页读坎儿井剖面，从第 85 页核对盆地城镇与绿洲。 [八下地理逐页选练](../textbooks/geography-junior-pep-eight-lower.md)
 
-地理收录 734 个知识点和 3,072 道诊断题。2,643 道题直接关联课标条目，其余 429 道用于专题练习。题目详情列出所用教材、章节、页码和原始案例。
+地理收录 734 个知识点和 3,076 道诊断题。2,643 道题直接关联课标条目，其余 433 道用于专题练习。题目详情列出所用教材、章节、页码和原始案例。
 
 人教版七年级上册的 65 个在库知识点已各自对齐本册书页和具体题组。 [六章逐项入口](../textbooks/geography-junior-pep-seven-upper.md)
 
@@ -191,3 +191,5 @@ Webb《海洋学导论》作为高三拓展读物，8 个登记点现均可在�
 增补 NOAA 海底测绘和 USGS ShakeAlert 两处已登记项目的原页选练。 [高中地理项目原页](../textbooks/geography-senior-surveys-and-environment.md#海底调查与地震预警的两份项目原页)
 
 新增「海油观澜号」安装和并网两个项目原页题组。 [高中地理工程资料选练](../textbooks/geography-senior-surveys-and-environment.md#海油观澜号安装与并网的两项资料选练)
+
+本轮新增 2 项高中地理固定原页题组。 [用项目原页核对观测证据](../textbooks/geography-senior-surveys-and-environment.md#用项目原页核对观测证据)
