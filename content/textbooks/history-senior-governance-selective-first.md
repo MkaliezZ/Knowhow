@@ -1,6 +1,6 @@
 # 统编高中历史选择性必修 1《国家制度与社会治理》逐页选练
 
-在历史的高中、高二教材筛选器选择本册。本册 72 个在库知识点均已配齐基础题与迁移题。原有 66 项活动覆盖 51 个印刷页，另增第六单元的六项史料练习。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=dzjc)
+在历史的高中、高二教材筛选器选择本册。本册 83 个在库知识点均已配齐基础题与迁移题。原有 66 项活动覆盖 51 个印刷页，另增第六单元的六项史料练习。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 18 页可以确认第一届全国人大第一次会议通过宪法。第 81 页可核对新中国初期外交和万隆会议，日内瓦会议的两个议题另查外交部档案。第 87 页比较诗文释义与出土钱币，第 103 页用义田收支与领取记录核实受助范围。 [外交部档案馆会议资料](https://dag.fmprc.gov.cn/chn/bjcp/201303/t20130319_736247.htm)
 
@@ -89,6 +89,24 @@
 | [第 94 页](https://jks-ai.bdfz.net/pdf/7786158e-01d7-4544-a358-5759664c78ea#page=99) | 用一条鞭实施前后的分账和收据辨认合并征收及地方差别 | 区分合并征收规定与地方实际收款，按题给分账与收据核对变化。 |
 | [第 96 页](https://jks-ai.bdfz.net/pdf/7786158e-01d7-4544-a358-5759664c78ea#page=101) | 用近代海关税则、定税权限和征解凭证区分关税制度变化 | 把税率、制定权限和征解权分开，再用题给凭证确认哪一项发生改变。 |
 | [第 97 页](https://jks-ai.bdfz.net/pdf/7786158e-01d7-4544-a358-5759664c78ea#page=102) | 用1980年个人所得税法和历史版征收资料区分设税、税基与实征 | 读历史设税时间，用题给当时的税基、适用条件与实征记录判断实施情况。 |
+
+### 第五单元原页补练
+
+第15课和第16课增补 11 项证据读写练习。教材页可核对图像、图注和史料位置，题面中的模拟档册用于迁移。
+
+| 原课 | 印刷页／国家平台图号 | 学习任务 |
+| --- | --- | --- |
+| 第15课 货币的使用与世界货币体系的形成 | [87／92](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/92.jpg) | 用秦币统一示意图区分形制和流通证据 |
+| 第15课 货币的使用与世界货币体系的形成 | [88／93](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/93.jpg) | 用民国纸币和交易材料区分法定与实用 |
+| 第15课 货币的使用与世界货币体系的形成 | [89／94](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/94.jpg) | 比较不同套人民币的同面额纸币 |
+| 第15课 货币的使用与世界货币体系的形成 | [90／95](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/95.jpg) | 区分钱币开铸和全国标准货币确立 |
+| 第15课 货币的使用与世界货币体系的形成 | [91／96](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/96.jpg) | 用会场照片和协定条文核对国际组织宗旨 |
+| 第15课 货币的使用与世界货币体系的形成 | [92／97](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/97.jpg) | 区分亚投行的成员快照和项目作用证据 |
+| 第16课 中国赋税制度的演变 | [93／98](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/98.jpg) | 用元代纳粮壁画判断征收流程和证据范围 |
+| 第16课 中国赋税制度的演变 | [94／99](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/99.jpg) | 对照唐代赋役规则和地方征收文书 |
+| 第16课 中国赋税制度的演变 | [95／100](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/100.jpg) | 按货物流向区分国内关税与国境关税 |
+| 第16课 中国赋税制度的演变 | [96／101](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/101.jpg) | 用民国所得税史料区分公布和实征 |
+| 第16课 中国赋税制度的演变 | [97／102](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/102.jpg) | 用前后档册检验取消农业税与家庭负担变化 |
 
 ## 第六单元 基层治理与社会保障
 

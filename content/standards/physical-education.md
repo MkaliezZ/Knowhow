@@ -1,5 +1,7 @@
 # 体育与健康课程标准对照
 
+沪教版五四学制八年级全一册已有 9 个登记点可按同册原页练习，覆盖观赛取证、记录条件、团队分工与文化资料。 [沪教八年级全一册](../textbooks/physical-education-shanghai-grade8-original-pages.md)
+
 沪教版五四学制《新兴体育类运动》教师用书有22项纸面练习，涵盖跳绳拍点、接力打卡、飞盘接应及同伴观察记录。[原页与分年级练习](../textbooks/physical-education-shanghai-emerging-sports.md)
 
 沪教版五四学制《田径类运动》教师用书现有27项书面观察，面向二至九年级。课堂可分别选用跑跳图像判读、裁判记录、运动会分工和训练日志。[分册页码与选练](../textbooks/physical-education-shanghai-athletics.md)

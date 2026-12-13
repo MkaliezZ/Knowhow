@@ -208,6 +208,24 @@
 | 物尽其用——废旧物变艺术 | 旧物变新颜 | [第 44 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e20ac40-821c-4d32-b55c-d4ce08713186.t/zh-CN/1787291631337/transcode/image/51.jpg)　印刷第44—47页从旧物已有轮廓联想形象，再用组合方式创作。两题检验原材料的形状怎样保留在新的动物或人物形象中。 |
 | 物尽其用——废旧物变艺术 | 环保小精灵 | [第 48 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e20ac40-821c-4d32-b55c-d4ce08713186.t/zh-CN/1787291631337/transcode/image/55.jpg)　印刷第48—50页以回收材料、小支架和包裹材料制作能陈列的环保人物。两题核查造型连接及支架是否稳固、遮挡。 |
 
+### 四年级上册逐页选练
+
+本册 11 个登记知识点现均有同册原页的基础题和迁移题，共 22 题，其中 17 题为本册新增。原课名入口和原有题目均已保留。第17页可分别练习破墨和笔锋，其笔锋练习也可用于《处处闻啼鸟》。
+
+| 活动 | 教材印刷页 | 练习依据 |
+| --- | --- | --- |
+| 从器物部件说明用途 | [第 3 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e20ac40-821c-4d32-b55c-d4ce08713186.t/zh-CN/1787291631337/transcode/image/10.jpg) | 本页以“司母戊”青铜方鼎的照片、外形观察提示与用途说明联系器物的足、腹部和开口。 |
+| 给看见的部分和想象补画分别作标记 | [第 7 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e20ac40-821c-4d32-b55c-d4ce08713186.t/zh-CN/1787291631337/transcode/image/14.jpg) | 本页展示青铜立人像照片和服饰说明，并把手中原来可能拿什么作为开放问题；手部轮廓可观察，补画物件须保留推测标记。 |
+| 用工艺示意和器物痕迹寻找制作证据 | [第 11 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e20ac40-821c-4d32-b55c-d4ce08713186.t/zh-CN/1787291631337/transcode/image/18.jpg) | 本页把青铜器造型与范铸工艺示意并列，图上能分辨分块外范、内范和器物的不同位置。 |
+| 用中锋线、侧锋面和墨色分开作判断 | [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e20ac40-821c-4d32-b55c-d4ce08713186.t/zh-CN/1787291631337/transcode/image/24.jpg) | 同单元第17页在《群鱼戏清波》中并排明示中锋和侧锋的笔迹，并用干湿各一行展示浓淡墨样，直接支持《处处闻啼鸟》的前置笔墨练习。 |
+| 用第一层墨的干湿判断叠墨的边缘 | [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e20ac40-821c-4d32-b55c-d4ce08713186.t/zh-CN/1787291631337/transcode/image/24.jpg) | 本页知识链接解释破墨法依靠前层未干时两种墨色相互渗化，墨色示例给出干、湿对照。 |
+| 按观察目的选择保留或突出犬的形态 | [第 27 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e20ac40-821c-4d32-b55c-d4ce08713186.t/zh-CN/1787291631337/transcode/image/34.jpg) | 本页以水墨夸张犬像、运动场景和数字范作《凌空一跃》提供不同造型，单元自评明确要求比较概括与夸张。 |
+| 把座位用途和可量的限制标在设计草图上 | [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e20ac40-821c-4d32-b55c-d4ce08713186.t/zh-CN/1787291631337/transcode/image/40.jpg) | 本页列出自行车整体与局部设计图，设计说明把座椅和把手可调整与使用者身高、体型联系起来。 |
+| 按乘客的真实需求复查交通模型改稿 | [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e20ac40-821c-4d32-b55c-d4ce08713186.t/zh-CN/1787291631337/transcode/image/43.jpg) | 本页把未来汽车设计的功能与使用需求联系起来，用设计构思、草图、模型及学生作品提供对照。试用反馈为本题另给的课堂记录。 |
+| 用故事环境解释星际载具的设计功能 | [第 38 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e20ac40-821c-4d32-b55c-d4ce08713186.t/zh-CN/1787291631337/transcode/image/45.jpg) | 星际旅行原页把熟悉交通工具的未来变化与星际环境下可能遇到的问题并列，活动先提出问题再画想象场景。 |
+| 利用树枝原本的外形组合角色 | [第 44 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e20ac40-821c-4d32-b55c-d4ce08713186.t/zh-CN/1787291631337/transcode/image/51.jpg) | 本页给出保留小树枝原有长形和分杈的树枝人示例，并要求学生据材料创作。 |
+| 从骨架到成品核对连接和支撑 | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6e20ac40-821c-4d32-b55c-d4ce08713186.t/zh-CN/1787291631337/transcode/image/56.jpg) | 本页任务单和连图依次给出承托造型的内部骨架、外包形体和完成图，清楚区分底部支撑与表层装饰。 |
+
 ## 五年级上册
 
 人民教育出版社、课程教材研究所编著。国家平台标明按2022年版课程标准修订，官方读本目录在电子第5、6页，正文图号比印刷页大7。本册整件PDF另有一页前置封面，目录在PDF第6、7页，正文PDF页比印刷页大8。 [国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1080a8dd-0db9-4712-9eb2-c93c9a020944&catalogType=tchMaterial&subCatalog=dzjc) · [整册 PDF](https://p.20190723.xyz/file/r2:r2_1789022705764_p43326.pdf)

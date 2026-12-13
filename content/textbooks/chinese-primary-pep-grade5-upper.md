@@ -166,7 +166,7 @@
 
 ## 本册知识点补充选练
 
-五年级上册登记的 52 个知识点均有本册原页和一组基础、迁移题。下表列出此次补齐的 8 个入口。学生可先从海力布的故事练习转述，也可用同一页的荐书任务比较小说片段与科普解释各能支持什么理由。
+下表列出此前补充的 8 个入口，每项均有本册原页和基础、迁移题。学生可先从海力布的故事练习转述，也可用同一页的荐书任务比较小说片段与科普解释各能支持什么理由。
 
 | 印刷页 | 知识点 | 学习任务 |
 | --- | --- | --- |
@@ -191,3 +191,22 @@
 | [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/75.jpg) | 分清两个说明方法各解决什么问题 |
 | [第 73 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/78.jpg) | 分辨形象比喻与支持结论的事实 |
 | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/79.jpg) | 从制作说明核对尺寸对应的部位 |
+
+## 第八单元 · 回查读书经验与证据
+
+五年级上册现有 65 个登记知识点，均有同册原页以及基础、迁移题。选练目录收录 106 个原课及栏目条目和 16 项页内活动，连同识字、写字、词语专项共关联 1,528 道不同题目。
+
+选择语文、五年级、本册和下表中的原页活动。用原创读书随记、短评和书目练习回查依据。完整的口头分享和推荐稿可继续用原栏目开展课堂交流。
+
+| 印刷页／国家平台图号 | 原栏目 | 选练活动 | 原页依据 |
+| --- | --- | --- | --- |
+| [102／107](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/107.jpg) | 阅读23 · 古人谈读书 | 借文言注释确定词义，再检查它在哪一句适用 | 页内第一则选文在正文的特定字后标注释号，侧栏给出不同的音义说明。 |
+| [103／108](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/108.jpg) | 活动 · 名人读书方法主题阅读 | 转述读书建议时保留原出处能支持的范围 | 文言选段旁有作者与注释，课后主题阅读要求搜集并交流更多读书方法。原出处可与后来的整理对照。 |
+| [104／109](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/109.jpg) | 阅读24 · 忆读书 | 在读书回忆中标清听来的情节和自己读到的文字 | 《忆读书》开篇回想先听长辈讲述故事，而后自己拿书阅读，两个信息来源分别出现。 |
+| [105／110](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/110.jpg) | 阅读24 · 忆读书 | 把初读与重读的评价放回各自的时间 | 作者回顾自己在不同年龄读同一部书的感受，后一次读法使她对作品有了不同理解。 |
+| [106／111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/111.jpg) | 阅读24 · 忆读书 | 给评书理由配上能说明该特点的阅读细节 | 《忆读书》结束部分用措辞与情感等例子说明自己怎样评判读过的文章，并请读者谈自己的看法。 |
+| [107／112](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/112.jpg) | 阅读链接 · 比较不同作者的读书经验 | 根据阅读目的判断难读材料是否值得再慢读 | 阅读链接首段同时谈选书兴趣和阅读需要。为解决需要而选的书，遇到难处仍可结合查找与细读继续。 |
+| [108／113](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/113.jpg) | 阅读链接 · 比较不同作者的读书经验 | 从读书经验写结果时说清有哪些人的记录支持 | 链接中几位作者分别用自己的经历说明阅读所得，没有用个人体验代替所有人的体会。 |
+| [110／115](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/115.jpg) | 阅读25 · 走遍天下书为侣 | 在重读笔记里分别标注有线索的推断和自己编的续篇 | 作者公开讲述重读方法，一处追问书里人物与情节安排，另一处思考若由自己执笔会怎样续写。 |
+| [111／116](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/116.jpg) | 习作 · 推荐一本书 | 遇到同名书时为推荐稿核对具体版本与引文页码 | 习作明确要求介绍书名、作者、出版社等基本信息，并建议用对得上所推荐作品的内容说明理由。 |
+| [112／117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aabf2e4a-3ceb-4e86-8804-22c10223cc57.t/zh-CN/1787022984543/transcode/image/117.jpg) | 园地八 · 开一次读书方法分享会 | 在读书分享中用做过的步骤和得到的新发现说明方法 | 园地提供读书方法分享会的口头任务和示例表，表内同列读法与有作品出处的阅读所得。 |
