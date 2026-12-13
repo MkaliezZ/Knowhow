@@ -78,10 +78,27 @@
 | A · Let's spell | [第 54 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/59.jpg) | 用 chair、fair 等熟词的 air 音段试读并核对其他词。 |
 | B · Let's talk | [第 55 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/60.jpg) | 听人介绍同一种菜的不同颜色、形状或大小。 |
 | B · Let's learn | [第 56 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/61.jpg) | 按图用形容词说明是哪一篮或哪一种蔬菜。 |
-| B · Read and write | [第 57 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/62.jpg) | 按日记中农场活动的顺序找作物从采收到使用的环节。 |
+| B · Read and write | [第 57 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/62.jpg) | 读农场四幅场景和配文，圈出图中看见的动物和蔬菜。 |
 | C · Project · 准备与材料 | [第 58 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/63.jpg) | 听几处农场可提供的产物，核对参观或购买对应哪一处。 |
 | C · Project · Make a “farm-to-table” flow chart | [第 59 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/64.jpg) | 按实际食物的来源、生产与供应画英语流程图。 |
 | C · Reading time | [第 60 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/65.jpg)—[第 61 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/66.jpg) | 读不同农场生产的作物和食物，说明周围活动怎样跟餐桌相连。 |
+
+### Unit 5 原页选练
+
+这 10 项练习覆盖单元开篇、A 部分、B 部分、项目和拓展阅读。先从插图、对话气泡和印刷文字取证，再用题面另给的访问、分类表和记录练习。每项含一道基础题和一道迁移题。
+
+| 栏目 | 印刷页／国家平台图号 | 学习任务 |
+| --- | --- | --- |
+| 开篇 · Look and think | [51／56](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/56.jpg) | 分清看见什么与还要查的食物来源 |
+| A · Let's talk / Ask and answer | [52／57](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/57.jpg) | 听到动物名称后追问这一类有多少 |
+| A · Read and guess | [53／58](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/58.jpg) | 把动物自述改成参观者的观察句 |
+| B · Let's talk · Read the speech bubbles | [55／60](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/60.jpg) | 根据菜地对话追问尚未说出的特征 |
+| B · Let's learn · Printed chant groups | [56／61](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/61.jpg) | 按印刷歌谣的形状线索分栏记蔬菜 |
+| B · Read and write · Read and circle | [57／62](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/62.jpg) | 把图中所见与尚未核实的动物分开登记 |
+| C · Project · Compare the two farm pictures | [58／63](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/63.jpg) | 从两幅农场图挑一条能辨认地点的线索 |
+| C · Project · Share your flow chart / Self-check | [59／64](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/64.jpg) | 对照自查目标选择能解释原因的分享句 |
+| C · Reading time · Questions in panels 1–3 | [60／65](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/65.jpg) | 读连续问句时查清 this 和 your food 各指什么 |
+| C · Reading time · Compare short claims | [61／66](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/66.jpg) | 用 some 保留课文比较农场时的范围 |
 
 ## Unit 6 From farm to table
 
@@ -160,7 +177,7 @@
 
 这批练习覆盖 13 个此前仅有本册定位的知识点，共 15 项，每项各有基础题和迁移题。选择下表的目标名进入固定题对，也能从相应原栏目进入。
 
-按整册所有登记点复算，目前 66/67 个知识点有本册同页题对。尚待补的是在作物和天数相同的两条记录间比较单一条件。第 69 页记有每周浇水，没有给出平行比较条件。
+按整册所有登记点复算，目前 77/77 个知识点有本册同页题对。种植条件比较已有第 69 页题组，题面另给可比较的记录。[第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18b54350-f833-4b5c-a1b9-ebbf02cf4545.t/zh-CN/1772441798178/transcode/image/74.jpg)
 
 | 印刷页 | 学习目标 | 原页证据 |
 | --- | --- | --- |

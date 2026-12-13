@@ -17113,6 +17113,126 @@
       "unlocks": "english.solar-story-distinguish-a-single-observation-from-general-claim",
       "strength": "helpful",
       "reason": "知道比较太阳能表现时要保留受光条件，有助于检查英语叙事结论是否超过记录所给的一次条件。"
+    },
+    {
+      "prerequisite": "english.sense-verbs-see-look-hear-listen-for-task",
+      "unlocks": "english.pep4-farm-food-photo-distinguish-seeing-the-item-and-knowing-where-it-grew",
+      "strength": "helpful",
+      "reason": "先按 see 和 look at 找到图片可见的内容，再决定还需为哪个问题查资料。"
+    },
+    {
+      "prerequisite": "chinese.distinguish-observation-and-conjecture-in-notes",
+      "unlocks": "english.pep4-farm-food-photo-distinguish-seeing-the-item-and-knowing-where-it-grew",
+      "strength": "helpful",
+      "reason": "用观察与猜想分开记录的方法，对照英语图片能回答的问题和来源还需要证据的问题。"
+    },
+    {
+      "prerequisite": "english.age-question-versus-count-question",
+      "unlocks": "english.pep4-farm-interview-ask-for-count-of-a-named-animal",
+      "strength": "helpful",
+      "reason": "用原来的数量问句识别方法读取农场访谈，再把问句限定到对方刚提到的某一类动物。"
+    },
+    {
+      "prerequisite": "chinese.ask-a-followup-question-built-on-a-specific-detail-you-heard",
+      "unlocks": "english.pep4-farm-interview-ask-for-count-of-a-named-animal",
+      "strength": "helpful",
+      "reason": "把语文接着上一位说话者的具体细节追问的方法用于书面对话，根据已知动物名补问一个数量。"
+    },
+    {
+      "prerequisite": "english.animal-guess-use-two-clues",
+      "unlocks": "english.pep4-farm-riddle-shift-from-character-voice-to-observers-label",
+      "strength": "helpful",
+      "reason": "在用特征找出谜底后，再把动物的第一人称线索转述成清楚的第三人称观察句。"
+    },
+    {
+      "prerequisite": "chinese.find-an-example-that-shows-why-two-viewpoints-differ",
+      "unlocks": "english.pep4-farm-riddle-shift-from-character-voice-to-observers-label",
+      "strength": "helpful",
+      "reason": "把“谁在说、站在哪个位置看”的意识用于猜谜和观察笔记之间的表达转换。"
+    },
+    {
+      "prerequisite": "english.adjective-links-property-to-the-right-noun",
+      "unlocks": "english.pep4-tomato-conversation-ask-about-an-unanswered-property",
+      "strength": "helpful",
+      "reason": "先把对话中的颜色和大小归给正确一组，再为相同对象增加一项确实缺失的特征信息。"
+    },
+    {
+      "prerequisite": "chinese.annotation-question-with-textual-clue",
+      "unlocks": "english.pep4-tomato-conversation-ask-about-an-unanswered-property",
+      "strength": "helpful",
+      "reason": "像做语文批注一样，一边记录已经有线索的结论，一边把想追加核对的内容写成问题。"
+    },
+    {
+      "prerequisite": "english.adjective-links-property-to-the-right-noun",
+      "unlocks": "english.pep4-vegetable-log-group-by-one-stated-shape-feature",
+      "strength": "helpful",
+      "reason": "确认每个蔬菜与形容词的配对，再用同一个形状字段制作分类记录。"
+    },
+    {
+      "prerequisite": "math.one-symbol-one-count-pictograph",
+      "unlocks": "english.pep4-vegetable-log-group-by-one-stated-shape-feature",
+      "strength": "helpful",
+      "reason": "学习分类计数时先用同一规则决定谁进哪一栏，再借这个步骤检查英语形状表。"
+    },
+    {
+      "prerequisite": "english.read-an-animal-observation-card-with-a-time-limited-claim",
+      "unlocks": "english.pep4-farm-photo-log-record-seen-or-uncertain-separately",
+      "strength": "helpful",
+      "reason": "原观察卡限定了活动的观察时段，此处将相同的证据意识用于照片所拍到的空间。"
+    },
+    {
+      "prerequisite": "science.animal-food-trace-direct-evidence",
+      "unlocks": "english.pep4-farm-photo-log-record-seen-or-uncertain-separately",
+      "strength": "helpful",
+      "reason": "把科学观察中区分现场亲见与间接痕迹的方法用于英语观察表，只给画面能核对的动物写已见。"
+    },
+    {
+      "prerequisite": "english.share-complementary-english-clues-to-finish-a-joint-task",
+      "unlocks": "english.pep4-farm-picture-pair-choose-a-cue-that-distinguishes-two-places",
+      "strength": "helpful",
+      "reason": "在伙伴各拿一张图时，继续检验自己提供的哪条英语线索真能区分两个候选。"
+    },
+    {
+      "prerequisite": "chinese.link-the-shape-words-in-a-description-to-a-picture-angle",
+      "unlocks": "english.pep4-farm-picture-pair-choose-a-cue-that-distinguishes-two-places",
+      "strength": "helpful",
+      "reason": "用图片中可定位的前后、近远及相邻关系验证文字线索，并比较所指事物在两图中的位置。"
+    },
+    {
+      "prerequisite": "english.follow-food-route-from-source-to-table",
+      "unlocks": "english.pep4-farm-project-show-which-explanation-meets-the-self-check",
+      "strength": "helpful",
+      "reason": "用熟悉的食物路线中的供给关系作口头理由，让项目展示对应明确的自查目标。"
+    },
+    {
+      "prerequisite": "chinese.simple-project-record-and-share",
+      "unlocks": "english.pep4-farm-project-show-which-explanation-meets-the-self-check",
+      "strength": "helpful",
+      "reason": "把活动发现整理成可交流的记录，选用真正能回答本次分享目标的发现。"
+    },
+    {
+      "prerequisite": "english.follow-food-route-from-source-to-table",
+      "unlocks": "english.pep4-reading-farm-follow-a-question-back-to-what-this-refers-to",
+      "strength": "helpful",
+      "reason": "用供给链里的不同节点帮助辨认前后两个问题在问哪一个对象及其直接来源。"
+    },
+    {
+      "prerequisite": "chinese.annotation-question-with-textual-clue",
+      "unlocks": "english.pep4-reading-farm-follow-a-question-back-to-what-this-refers-to",
+      "strength": "helpful",
+      "reason": "用前文线索给问句作批注，圈出代指词的对象，再配对直接回答该问题的一格。"
+    },
+    {
+      "prerequisite": "english.read-an-animal-observation-card-with-a-time-limited-claim",
+      "unlocks": "english.pep4-farm-reading-keep-some-when-reporting-how-farms-differ",
+      "strength": "helpful",
+      "reason": "从保留动物观察时间范围，迁移到复述信息文时保留 some 的样本范围。"
+    },
+    {
+      "prerequisite": "chinese.distinguish-observation-and-conjecture-in-notes",
+      "unlocks": "english.pep4-farm-reading-keep-some-when-reporting-how-farms-differ",
+      "strength": "helpful",
+      "reason": "把实地记录的两家农场当作例子，与关于所有农场的推测区分开。"
     }
   ],
   "questions": []

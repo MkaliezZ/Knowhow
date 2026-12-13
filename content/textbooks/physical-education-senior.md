@@ -44,3 +44,23 @@
 练习取证使用课文、图表或题中明确给出的课堂记录。运动动作的完成、身体实际变化和小组合作效果由教师结合现场表现另作记录。
 
 仍待同页取证的四个目标包括活动食品的保质与储存核查、篮球接力的有效交接、防身术专项站位辨认，以及起动、加速与稳定跑段的分段比较。
+
+## 华东师大版必修全一册逐页选练
+
+华东师范大学出版社 2019 年 8 月第 1 版第 1 次印刷，ISBN 978-7-5675-9307-7。已核对的 11 个登记知识点可以按印刷页完成基础题和迁移题。文件页比印刷页大 7。按原有建议年级进入相应活动。 [出版社下载目录](https://s.ecnupress.com.cn/jjfs/06/list.aspx) · [版权页](https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=272)
+
+| 印刷页 | 课堂任务 | 建议年级 |
+| ---: | --- | --- |
+| [第3页](https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=10) | 给日常活动选择能直接观察的体能记录 | 12 |
+| [第6页](https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=13) | 区分抵抗阻力和维持重复动作的记录 | 10 |
+| [第9页](https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=16) | 按固定分段核查总时间掩盖的差异 | 10 |
+| [第12页](https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=19) | 分开记录按图移动与遇到变化后的选择 | 10 |
+| [第12页](https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=19) | 把同一组合中的动作对应到拍点 | 10 |
+| [第14页](https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=21) | 用支撑和动作阶段解释两类平衡记录 | 10 |
+| [第15页](https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=22) | 统一起止事件并区分简单与选择反应 | 10 |
+| [第18页](https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=25) | 从已完成记录区分次数、时长和恢复资料 | 10 |
+| [第47页](https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=54) | 从一轮田径互评中保留可复查的分段证据 | 12 |
+| [第49页](https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=56) | 从既有录像分辨跳远环节和观察范围 | 10 |
+| [第50页](https://myfile-ecnup.oss-cn-hangzhou.aliyuncs.com/smsc/jjfs/06/%E5%8D%8E%E4%B8%9C%E5%B8%88%E5%A4%A7%E7%89%88%E4%BD%93%E8%82%B2%E4%B8%8E%E5%81%A5%E5%BA%B7%E9%AB%98%E4%B8%AD%E5%85%A8%E4%B8%80%E5%86%8C.pdf#page=57) | 用同一试次编号核对裁判和记录员材料 | 10 |
+
+题目所用的活动日志、计时记录和判定表均为课堂模拟材料。选择能回查依据的记录时，确认事件编号、观察条件和缺项。

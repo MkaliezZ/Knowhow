@@ -99,3 +99,18 @@
 | 艺术与科学的融合发展 | 新的艺术表演方式 | [85](https://media.keben.app/1e678200270f9134b6f5fe6047b96d1be49024a7ad2c26cedb0a1e80b5db3cd1.pdf#page=92) | 用可复演的提示对齐舞蹈动作和投影变化 |
 | 艺术与科学的融合发展 | 虚拟技术与艺术 | [91](https://media.keben.app/1e678200270f9134b6f5fe6047b96d1be49024a7ad2c26cedb0a1e80b5db3cd1.pdf#page=98) | 在可自由转头的虚拟场景里引导观众找到关键事件 |
 | 艺术与科学的融合发展 | 人工智能与艺术 | [97](https://media.keben.app/1e678200270f9134b6f5fe6047b96d1be49024a7ad2c26cedb0a1e80b5db3cd1.pdf#page=104) | 按表达目的品评人工智能生成的艺术变体 |
+
+## 《艺术与生活》的原页选练
+
+八组练习补齐本册 8 处已登记的题组位置。课后例图和试用记录由题目另给。保留原有课名以及高一至高三的选择范围。
+
+| 原课 | 印刷页／平台图号 | 练习内容 |
+| --- | --- | --- |
+| 远古岩画 | [2／9](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2600a906-afca-43bc-9070-5d962b92c85c.t/zh-CN/1787023138516/transcode/image/9.jpg) | 把岩画所见与用途推测分开。 |
+| 缤纷彩陶 | [9／16](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2600a906-afca-43bc-9070-5d962b92c85c.t/zh-CN/1787023138516/transcode/image/16.jpg) | 按器身位置复查纹样间距和接缝。 |
+| 华夏礼仪 | [14／21](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2600a906-afca-43bc-9070-5d962b92c85c.t/zh-CN/1787023138516/transcode/image/21.jpg) | 用同组礼器与记载一同检验身份说法。 |
+| 美化环境 | [28／35](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2600a906-afca-43bc-9070-5d962b92c85c.t/zh-CN/1787023138516/transcode/image/35.jpg) | 用两时段的现场记录修改公共装置位置。 |
+| 美化环境 | [29／36](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2600a906-afca-43bc-9070-5d962b92c85c.t/zh-CN/1787023138516/transcode/image/36.jpg) | 用地形、材料和相邻建筑核对场所融入。 |
+| 设计用品 | [41／48](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2600a906-afca-43bc-9070-5d962b92c85c.t/zh-CN/1787023138516/transcode/image/48.jpg) | 通过对照使用记录判断造型能否简化。 |
+| 月下情怀 | [66／73](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2600a906-afca-43bc-9070-5d962b92c85c.t/zh-CN/1787023138516/transcode/image/73.jpg) | 在音乐和诗文之间保留一项表现结构。 |
+| 草原盛会那达慕 | [92／99](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2600a906-afca-43bc-9070-5d962b92c85c.t/zh-CN/1787023138516/transcode/image/99.jpg) | 给当代节庆展示保留能辨认的历史特征。 |
