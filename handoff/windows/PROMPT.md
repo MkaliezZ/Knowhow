@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,568 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 739 个在库点待配，其中艺术有 244 个，科学有 111 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,597 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 739 个在库点待配，其中艺术有 244 个，科学有 111 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+数学、生物、物理、语文增加 42 个选练入口。九上数学对照原页练习性质、判定与正方形内嵌图形。七下生物用给定图示和记录读植物结构、物质变化和环境证据。高中物理读取原子模型、光谱和核素记录，补充七个术语的首见页题组。七下语文核对反复的作用、叙述层次和简明改写。新增 29 个知识点、84 道诊断题和 42 条图谱关系，其中 11 条跨学科。 [北师大九上特殊平行四边形](../../content/textbooks/math-junior-bnu-nine-upper-quadrilaterals.md) · [人教七下生物图示与记录](../../content/textbooks/biology-junior-pep-seven-lower.md) · [高中物理原子结构研究证据](../../content/textbooks/physics-senior-pep-select-third.md) · [统编七下语文读物写法](../../content/textbooks/chinese-junior-pep-grade7-lower.md)
 
 数学、地理、历史、化学增加 43 个选练入口。九上数学在新版原页上读点光源、平行光、正投影和三视图。高中地理按图例、统计口径与时间记录比较自然条件和产业转型。九上历史用地图、议事材料、艺术作品和接待档案区分不同证据。九下化学从材料、表格和示意图读取条件、单位与证据限度。新增 31 个知识点、86 道诊断题和 45 条图谱关系，其中 13 条跨学科。 [北师大九上投影与视图](../../content/textbooks/math-junior-bnu-nine-upper-projections.md) · [高中地理资源和区域发展](../../content/textbooks/geography-senior-pep-regional-development.md) · [统编九上古代希腊和罗马](../../content/textbooks/history-junior-nine-upper.md) · [人教九下化学材料读法](../../content/textbooks/chemistry-junior-pep-nine-lower.md)
 

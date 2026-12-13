@@ -1,6 +1,6 @@
 # 人教版七年级下册生物逐页选练
 
-本册登记的 80 个知识点均有本册原页题组。86 个入口分布在 63 个印刷页，每个入口都有一题基础题和一题迁移题。学习页依次选择生物、初中、7 年级、人教版（2022课标）和七年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=75de4cf4-9cd3-4e70-8844-cb40ad7c318e&catalogType=tchMaterial&subCatalog=dzjc)
+本册登记的 90 个知识点均有本册印刷原页题组，每组含一题基础题和一题迁移题。学习页依次选择生物、初中、7 年级、人教版（2022课标）和七年级下册，再选具体条目。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=75de4cf4-9cd3-4e70-8844-cb40ad7c318e&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 100 页看肺泡与血管中的流动和交换，第 130 页再用人体模型检验哪些过程能呈现。呼吸运动模型还可通过封好接缝后复测，区分漏气和底膜移动的作用。
 
@@ -153,3 +153,20 @@
 | [第 14 页，从根尖局部照片区分可见结构和生长过程](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/19.jpg) | 原题呈现一幅染色、放大25倍的局部根尖照片，以长有根毛的部分和根的伸长为辨析对象。局部照片有助于识别成熟区，单帧图不能给出各区的伸长速度。 |
 
 一张根尖照片能帮助辨认结构，连续的生长变化还需要不同时点的观察。小麦表给的是某地的阶段性数据，用来比较总量和日均量，不能据此单独确定其他地区的灌溉安排。
+
+## 植物的结构、物质变化与观察记录补充练习
+
+同册增加 10 组纸面选练，依据教材图文和虚构记录核对结构、物质与能量变化、观测时段及证据范围。表中页码为印刷页，国家平台图序大 5。
+
+| 印刷页 | 知识点 | 练习依据 |
+| --- | --- | --- |
+| [第 6 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/11.jpg) | 在各物种内部比较有光和无光的发芽率 | 第6页拓展应用表并列蚕豆、烟草和苋菜在有光与无光条件下的发芽率，三个物种的差值方向或幅度不同。 |
+| [第 16 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/21.jpg) | 从水稻花的标注和外形辨认不显眼的花 | 第16页节首呈现水稻花照片，并将它不显眼的色与味同一些花的鲜艳颜色和香味对照。 |
+| [第 31 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/36.jpg) | 把叶片的主要作用与细胞里能捕获光的结构连起来 | 第31页开头从叶片转到叶细胞中的叶绿体，说明色素捕获光以及光能转为有机物中的化学能。 |
+| [第 32 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/37.jpg) | 分开登记叶面出现气泡和气体成分已得到确认 | 第32页“观察·思考”先引导看金鱼藻叶片表面的气泡，后文再说明确认气体成分还需要另一类现象。 |
+| [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/38.jpg) | 检查给定光合记录是否只改变了二氧化碳条件 | 第33页提出检验二氧化碳作为光合作用原料的证据问题，强调两组比较只保留该项差异。 |
+| [第 39 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/44.jpg) | 把萌发记录中的散热与释放的总能量分开 | 第39页开头说明萌发时释放的能量一部分用于种子的生命活动，另一部分以热的形式散失。 |
+| [第 42 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/47.jpg) | 在光合与呼吸对照表中追踪共同的有机物 | 第42页对照表要求分别填写光合作用和呼吸作用的部位、条件、原料、产物、能量转化，再填写两过程的联系。 |
+| [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/53.jpg) | 用植树照片说明活动发生，另用后续记录判断成效 | 第48页图3-24是一张栽植红树树苗的活动照片，正文提出植被保护与绿化目标。 |
+| [第 49 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/54.jpg) | 用校园图和四季记录核对绿化方案的遮阴目标 | 第49页“绿化校园”要求在草图标出既有对象并考虑植株高度、教室采光和不同季节的功能。 |
+| [第 50 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75de4cf4-9cd3-4e70-8844-cb40ad7c318e.t/zh-CN/1772437405934/transcode/image/55.jpg) | 分开判断植物原料变化和整个生物圈的结果 | 第50页概念检测比较“二氧化碳是植物光合作用原料”和“提高大气浓度对生物圈有利”这两层说法。 |

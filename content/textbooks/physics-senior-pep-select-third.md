@@ -160,3 +160,21 @@
 | [印刷89／第94图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/94.jpg) | 电子云 | 用电子云点密度比较等体积区域出现的可能性 |
 | [印刷92／第97图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/97.jpg) | 德布罗意波、物质波 | 用动量反比关系比较实物粒子的物质波波长 |
 | [印刷95／第100图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/100.jpg) | 量子力学 | 区分早期量子模型、量子力学与技术应用实例 |
+
+## 从原子结构研究的图表读证据
+
+十组选练用给定的课堂记录区分观察与模型、核对测量口径并读核素记号。
+第108页的衰变定义与第111页的总体统计例合读。题目使用自编纸面记录。
+
+| 印刷页 | 对应练习 |
+| --- | --- |
+| [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/83.jpg) | 区分荧光位置和射线的性质。 |
+| [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/84.jpg) | 按同一口径比较多种材料的比荷。 |
+| [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/85.jpg) | 分开净电荷与原子内部的分布。 |
+| [第 81 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/86.jpg) | 用同一分母比较偏转角计数。 |
+| [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/88.jpg) | 用同一倍率读原子和原子核的尺寸。 |
+| [第 85 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/90.jpg) | 按谱线位置组核对来源。 |
+| [第 101 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/106.jpg) | 区分观察到的感光效应和信号来源推断。 |
+| [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/109.jpg) | 用核电荷和核质量区分两类核内粒子的作用。 |
+| [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/110.jpg) | 用质子数给同位素归类。 |
+| [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/113.jpg) | 区分单个标记改变和总体减半。 |

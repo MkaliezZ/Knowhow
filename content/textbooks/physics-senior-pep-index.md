@@ -2,7 +2,7 @@
 
 六册人教版高中物理教材（2017 年版课标）各有一页按音序分栏的术语索引，共 267 条。下表“首见页”沿用原书索引标注，点击页码可直接阅读正文。六份 PDF 的文件页序均为印刷页加 5。正文中的括注提供了 265 条英文。另外两条在表中注明原文情况。
 
-251 条词条已核实对应同册学习目标。250 条在首见页已有定向基础题和迁移题，另 1 条可按同册知识点学习，尚待为首见页配题。其余 16 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
+257 条词条已核实对应同册学习目标，均在首见页配有定向基础题和迁移题。其余 10 条仍待确认同册学习目标。同一活动可以承接多个术语，表中按词条计数。[物理知识点、教材位置与定向题号](../subjects/physics.json)
 
 | 册次 | 原书索引印刷页 | 词条 | 已核同册知识目标 | 首见页已有该点题组 | 已有目标待补首见页题组 | 待确认同册目标 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,8 +11,8 @@
 | 必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) | 51 | 51 | 51 | 0 | 0 |
 | 选择性必修第一册 | [第 121 页](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126) | 49 | 49 | 49 | 0 | 0 |
 | 选择性必修第二册 | [第 115 页](https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=120) | 28 | 28 | 28 | 0 | 0 |
-| 选择性必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141) | 60 | 44 | 43 | 1 | 16 |
-| **合计** |  | **267** | **251** | **250** | **1** | **16** |
+| 选择性必修第三册 | [第 136 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=141) | 60 | 50 | 50 | 0 | 10 |
+| **合计** |  | **267** | **257** | **257** | **0** | **10** |
 
 短词按原书单列的词形核对。必修第二册列“功率”。必修第三册把“电势能”“电势”“电势差”分别指向第 28、29、31 页。选择性必修第一册分别列“光导纤维”“偏振光”和“激光”。表中保留各自的完整词形。 [必修第二册索引](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=111) · [必修第三册索引](https://jks-ai.bdfz.net/pdf/dcd8cc6b-5380-4008-a2d0-a061f24d34dd#page=141) · [选择性必修第一册索引](https://jks-ai.bdfz.net/pdf/346c3c04-1663-472c-849e-ff876dcf293f#page=126)
 
@@ -3040,7 +3040,7 @@
 | 电子云 | electron cloud | [第 89 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=94) | 用电子云点密度比较等体积区域出现的可能性 | [基础](#e3-r78-91edd0490225) · [迁移](#e3-r78-b89dc45600a5) |
 | 定态 | stationary state | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 在定态中按能量区分基态和激发态 | [基础](#e3-r78-a5a35cf3910f) · [迁移](#e3-r78-54cecb2b5a33) |
 | 多晶体 | polycrystal | [第 33 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=38) | 由单个晶粒的方向性解释多晶材料的整体测量 | [基础](#e3-q-7fb6721168) · [迁移](#e3-q-b76ee1ff56) |
-| 放射性 | radioactivity | [第 101 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=106) | 待确认同册目标 | — |
+| 放射性 | radioactivity | [第 101 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/106.jpg) | 区分观察到的感光效应和信号来源推断 | [基础](#r221-distinguish-a-recorded-natural-radiation-effect-from-its-inferred-origin-basic) · [迁移](#r221-distinguish-a-recorded-natural-radiation-effect-from-its-inferred-origin-transfer) |
 | 分子动理论 | molecular kinetic theory | [第 6 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=11) | 用分子模型说明可见微粒的折线记录 | [基础](#e3-q-40b5ade0d7) · [迁移](#e3-q-ae48972bbb) |
 | 盖-吕萨克定律 | Gay-Lussac’s law | [第 26 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=31) | 分别按等压或等容条件读温度比例 | 基础＋迁移 |
 | 各向同性 | isotropy | [第 32 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=37) | 结合熔化曲线、材料结构和方向测量区分固体类别 | 基础＋迁移 |
@@ -3049,7 +3049,7 @@
 | 核反应 | nuclear reaction | [第 112 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=117) | 待确认同册目标 | — |
 | 核聚变 | nuclear fusion | [第 123 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=128) | 待确认同册目标 | — |
 | 核裂变 | nuclear fission | [第 119 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=124) | 待确认同册目标 | — |
-| 核子 | nucleon | [第 105 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=110) | 待确认同册目标 | — |
+| 核子 | nucleon | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/110.jpg) | 用质子数给同位素归类 | [基础](#r221-group-isotopes-by-proton-count-and-use-mass-number-for-nucleons-basic) · [迁移](#r221-group-isotopes-by-proton-count-and-use-mass-number-for-nucleons-transfer) |
 | 黑体 | black body | [第 67 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=72) | 用同一光谱坐标比较黑体升温后的峰位置与总辐射 | 基础＋迁移 |
 | 黑体辐射 | black body radiation | [第 67 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=72) | 用同一光谱坐标比较黑体升温后的峰位置与总辐射 | 基础＋迁移 |
 | 基态 | ground state | [第 87 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=92) | 在定态中按能量区分基态和激发态 | [基础](#e3-r78-a5a35cf3910f) · [迁移](#e3-r78-54cecb2b5a33) |
@@ -3075,17 +3075,17 @@
 | 热平衡 | thermal equilibrium | [第 20 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=25) | 按热接触和读数稳定条件判断温度计代表谁的温度 | 基础＋迁移 |
 | 热运动 | thermal motion | [第 4 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=9) | 从温度对照辨认分子热运动的间接证据 | [基础](#e3-q-80b24fd15d) · [迁移](#e3-q-859e199c11) |
 | 弱相互作用 | weak interaction | [第 116 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=121) | 待确认同册目标 | — |
-| 衰变 | decay | [第 108 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=113) | 用连续减半计算未衰变比例，区分总体半衰期与单个核的寿命 | 本页未见该点题组 |
-| 同位素 | isotope | [第 105 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=110) | 待确认同册目标 | — |
+| 衰变 | decay | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/113.jpg) | 区分单个标记改变和总体减半 | [基础](#r221-attach-decay-first-page-practice-basic) · [迁移](#r221-attach-decay-first-page-practice-transfer) |
+| 同位素 | isotope | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/110.jpg) | 用质子数给同位素归类 | [基础](#r221-group-isotopes-by-proton-count-and-use-mass-number-for-nucleons-basic) · [迁移](#r221-group-isotopes-by-proton-count-and-use-mass-number-for-nucleons-transfer) |
 | 统计规律 | statistical regularity | [第 10 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=15) | 用重复分槽记录区分统计规律和单次结果 | [基础](#e3-q-d1f19e0234) · [迁移](#e3-q-5d53c5a344) |
 | 温标 | thermometric scale | [第 21 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=26) | 为热胀液柱选择测温性质和刻度标定 | [基础](#e3-q-8bd063307e) · [迁移](#e3-q-1370c017ee) |
 | 温度 | temperature | [第 20 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=25) | 按热接触和读数稳定条件判断温度计代表谁的温度 | 基础＋迁移 |
 | 物质波 | matter wave | [第 92 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=97) | 用动量反比关系比较实物粒子的物质波波长 | [基础](#e3-r78-6a55b1a209cd) · [迁移](#e3-r78-11dc87110c81) |
 | 逸出功 | work function | [第 73 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=78) | 用表列逸出功比较电子离开金属的最低能量 | [基础](#e3-q-58dc190b5d) · [迁移](#e3-q-6c53c32d4f) |
-| 阴极射线 | cathode ray | [第 78 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=83) | 待确认同册目标 | — |
+| 阴极射线 | cathode ray | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/83.jpg) | 区分荧光位置和射线的性质 | [基础](#r221-read-cathode-ray-evidence-by-separating-glow-and-path-basic) · [迁移](#r221-read-cathode-ray-evidence-by-separating-glow-and-path-transfer) |
 | 质量亏损 | mass deficit | [第 118 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=123) | 待确认同册目标 | — |
-| 质子 | proton | [第 104 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=109) | 待确认同册目标 | — |
-| 中子 | neutron | [第 104 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=109) | 待确认同册目标 | — |
+| 质子 | proton | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/109.jpg) | 用核电荷和核质量区分两类核内粒子的作用 | [基础](#r221-distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger-basic) · [迁移](#r221-distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger-transfer) |
+| 中子 | neutron | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/109.jpg) | 用核电荷和核质量区分两类核内粒子的作用 | [基础](#r221-distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger-basic) · [迁移](#r221-distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger-transfer) |
 | 状态参量 | state parameter | [第 19 页](https://jks-ai.bdfz.net/pdf/2109c25c-2e52-4da3-8ab3-18cbe632ec11#page=24) | 划定气样边界并选取描述状态的量 | [基础](#e3-q-2dcf268965) · [迁移](#e3-q-5be96e6fae) |
 
 ### 选择性必修第三册热学与光学首见页题目
@@ -3461,4 +3461,166 @@
 <summary>第 95 页 · 迁移 · 科学展把原子钟和激光器都列为量子力学的应用，并在年表上把原子钟列在前面。有人据此断言后来的激光器必须装上原子钟才能工作。要检验这个说法，应再找什么证据？</summary>
 <p>A. 激光器的工作原理和实际设计资料，查看它的结构是否需要原子钟　B. 把年表上的两个年份之差算得更精确　C. 只要它们都能用量子力学解释，就可以确定其中一个必须装入另一个</p>
 <p>答案 A。原子钟和激光器都可用量子力学解释。应用同一理论、发明时间有先后，均不能推出一种装置是另一种装置的必需部件。</p>
+</details>
+
+### 第三册原子模型和核素读数题组
+
+#### 第 78 页 · 区分荧光位置和射线的性质
+
+<a id="r221-read-cathode-ray-evidence-by-separating-glow-and-path-basic"></a>
+<details>
+<summary>基础题 · 纸面记录只写有光的斑点落在屏幕右侧。哪句话能由记录直接支持？</summary>
+
+- 射线一定是正电微粒
+- 右侧屏幕有发光点
+- 整个屏幕都收到同样多的粒子
+- 发光点的颜色可以直接给出微粒质量
+
+**答案** 右侧屏幕有发光点
+
+有发光点是直接记录。物质类别、带电情况和质量需要能区分不同解释的另一个观察。
+
+</details>
+
+<a id="r221-read-cathode-ray-evidence-by-separating-glow-and-path-transfer"></a>
+<details>
+<summary>迁移题 · 两种模型都预言屏会有亮斑，只有甲模型预言给定条件改变后位置会系统改变。下列哪项最适合重复核对？</summary>
+
+- 再看一遍亮斑原照片
+- 只统计屏幕编号
+- 在记明同一基准和变化条件的表中，比较斑点位置的重复记录
+- 只记录模型甲的名称
+
+**答案** 在记明同一基准和变化条件的表中，比较斑点位置的重复记录
+
+有无亮斑不能区分两种模型，重复读取在不同条件下相对同一基准的位置可以检验它们。
+
+</details>
+
+#### 第 101 页 · 区分观察到的感光效应和信号来源推断
+
+<a id="r221-distinguish-a-recorded-natural-radiation-effect-from-its-inferred-origin-basic"></a>
+<details>
+<summary>基础题 · 模拟档案记录甲的感光卡出现斑点，乙在相同条件下的空白卡没有斑点。哪项表述最贴合记录？</summary>
+
+- 直接看到产生斑点的源本身
+- 甲与乙有不同记录，可以进一步判断斑点与样品是否有关
+- 凭斑点颜色就确定具体成分
+- 甲只要有斑点便能判断每个信号的发出时间
+
+**答案** 甲与乙有不同记录，可以进一步判断斑点与样品是否有关
+
+对照的差别支持继续检验样品关联。需要其他资料才能判断信号成分和来源。
+
+</details>
+
+<a id="r221-distinguish-a-recorded-natural-radiation-effect-from-its-inferred-origin-transfer"></a>
+<details>
+<summary>迁移题 · 一些旧记录后来发现没有避光，另一些有明确同条件空白。分析时哪项处理更妥当？</summary>
+
+- 把所有有斑点的旧记录当成同一种证据
+- 只选颜色较黑的记录，不保留采集条件
+- 将有明确对照的记录与条件不明的记录分开，结论优先依据能复核的比较
+- 清除空白资料，免得影响结果
+
+**答案** 将有明确对照的记录与条件不明的记录分开，结论优先依据能复核的比较
+
+条件可追溯、有空白对照的记录更适合判断来源。条件不明的记录可以保留，同时注明证据限度。
+
+</details>
+
+#### 第 104 页 · 用核电荷和核质量区分两类核内粒子的作用
+
+<a id="r221-distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger-basic"></a>
+<details>
+<summary>基础题 · 有三张虚构模型卡，每张质子数相同、中子数不同。两张卡均按课本的核子模型记账。哪一栏数值应保持相同？</summary>
+
+- 核电荷数
+- 核子总数
+- 中子数
+- 近似核质量
+
+**答案** 核电荷数
+
+质子数一样时核电荷数不因中子数改变。总核子数和近似核质量可以不同。
+
+</details>
+
+<a id="r221-distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger-transfer"></a>
+<details>
+<summary>迁移题 · 一份新表给出两张核模型的核电荷相同，乙的近似核质量比甲略大。按质子、中子质量近似相同的纸面模型，哪项最合适？</summary>
+
+- 乙一定有更少的质子
+- 因为核电荷相同，两者的核子数一定相同
+- 乙只是多了核外电子，其他无需检查
+- 可以检查乙是否有更多中子；两表质子数仍相同
+
+**答案** 可以检查乙是否有更多中子；两表质子数仍相同
+
+质子数由核电荷决定。在给定近似下，质量差可以从中子数差来检验。
+
+</details>
+
+#### 第 105 页 · 用质子数给同位素归类
+
+<a id="r221-group-isotopes-by-proton-count-and-use-mass-number-for-nucleons-basic"></a>
+<details>
+<summary>基础题 · 虚构标签甲为A=9、Z=4，乙为A=10、Z=4，丙为A=10、Z=5。哪两张表示同一元素的两种同位素？</summary>
+
+- 甲与丙
+- 乙与丙
+- 甲与乙
+- 三张一定都是同一元素
+
+**答案** 甲与乙
+
+甲、乙的质子数相同而核子总数不同，所以是同元素的不同同位素。
+
+</details>
+
+<a id="r221-group-isotopes-by-proton-count-and-use-mass-number-for-nucleons-transfer"></a>
+<details>
+<summary>迁移题 · 模拟标签甲写Z=4、A=9，另写电子数3；乙的Z和A均不变，电子数为4。哪项解读正确？</summary>
+
+- 这两张核标签仍代表同一核，其原子或离子的电性可不同
+- 甲的核子总数是3
+- 因为电子数变化，甲乙必是不同同位素
+- 甲乙的质子数一定不同
+
+**答案** 这两张核标签仍代表同一核，其原子或离子的电性可不同
+
+核的质子数和核子数没有改变，同位素标签不变；核外电子数不同影响的是离子电性。
+
+</details>
+
+#### 第 108 页 · 区分单个标记改变和总体减半
+
+<a id="r221-attach-decay-first-page-practice-basic"></a>
+<details>
+<summary>基础题 · 纸面模型将每个起始标记记为甲，改变后记为乙。一段时间过后，100个标记中有50个仍记为甲。哪句最贴合模型？</summary>
+
+- 每个标记都变成半个甲
+- 每一个还在的标记都在同一秒改变
+- 记录中的所有甲都已改变
+- 总体剩下约一半的起始标记，单个标记何时改变不能由这张表确定
+
+**答案** 总体剩下约一半的起始标记，单个标记何时改变不能由这张表确定
+
+剩余比例是总体统计量，不能从一次计数得到每个对象的准确改变时刻。
+
+</details>
+
+<a id="r221-attach-decay-first-page-practice-transfer"></a>
+<details>
+<summary>迁移题 · 模拟记录按相同时间间隔每段把仍为甲的数量减半。初始160，第一个间隔后80。再经过两个相同间隔，估计还有多少个甲？</summary>
+
+- 40
+- 20
+- 80
+- 0
+
+**答案** 20
+
+80先变40，再变20。每次减半的基数是当时仍为甲的数量。
+
 </details>

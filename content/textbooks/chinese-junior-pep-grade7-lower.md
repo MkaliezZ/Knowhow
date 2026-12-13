@@ -182,3 +182,20 @@
 第115页区分本人经历与从书籍、音视频取得的事件材料。题目特别区分“记录是否原始”与“写作者是否亲历”：原始录像也可以是另一位写作者借用的材料，不能因此改写成本人在场。第117页的多人选材提示支持每人选一事、表现各自特点；同一次共同活动可提供不同人的具体表现。第116页只作前文语境，不另计活动。所有迁移场景在题面给出，选练不需要音视频资源。
 
 两条同科辅助先修分别连接原始记录与转引辨认、以行为支撑人物评价；历史的史传说话者与编撰者区分提供一条跨科辅助关系。实际素材单、多人提纲和完整作文仍由课堂观察核验。
+
+## 第五单元文学阅读与简明表达原页选练
+
+七年级下册第五单元增加十组原页选练，每组有基础题和迁移题。用题内短材料检验细读、整散句和简明表达，原栏目与题号仍可使用。
+
+| 印刷页／国家平台图号 | 原栏目 | 选练任务 |
+| --- | --- | --- |
+| [126／133](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/133.jpg) | 语言运用 · 区别连续反复与间隔反复 | 修改时保留能推进情绪的反复 |
+| [128／135](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/135.jpg) | 阅读19 · 紫藤萝瀑布 | 说明静景中的哪个拟想动作让画面动起来 |
+| [129／136](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/136.jpg) | 阅读19 · 紫藤萝瀑布 | 把跨感官描写中的本来感觉和借用词分开 |
+| [131／138](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/138.jpg) | 外国诗 · 未选择的路 | 转述诗中想象的未来回望时保留不确定性 |
+| [134／141](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/141.jpg) | 古诗 · 登飞来峰 | 给诗中听说的景象与注释的传说分别标出处 |
+| [136／143](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/143.jpg) | 阅读21 · 古代诗歌五首 | 把诗句在原作的场景和现实引用的作用分开 |
+| [137／144](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/144.jpg) | 阅读综合实践五 · 托物言志、整散句与座右铭 | 比较托物言志时给两篇作品分别保留证据链 |
+| [138／145](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/145.jpg) | 语言运用 · 对照整句和散句的语气 | 让分句读起来整齐，同时保留各自的限定 |
+| [140／147](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/147.jpg) | 写作 · 语言要简明 | 删去重复的情绪判断，把能表现情绪的动作留下 |
+| [141／148](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6b3ec445-9f7b-430c-a246-fc1903ca38b2.t/zh-CN/1772437479926/transcode/image/148.jpg) | 写作 · 语言要简明 | 用同一物象写新角度时换取能支撑它的细节 |
