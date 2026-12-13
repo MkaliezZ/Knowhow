@@ -4195,3 +4195,7 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 ## 人教一年级起点英语 Classroom 与 My Family 听辨
 
 30 段 `english-starting-line-g1l-*.wav` 和 `english-starting-line-g2u-*.wav` 采用 Knowhow 原创脚本，用本机 Windows SAPI 通用英语语音 Microsoft Zira Desktop 生成。录音格式为单声道、16,000 Hz、16 位 PCM WAV。每道听辨题有对应的脚本和文件。
+
+## 人教一年级起点英语二年级下册 Playtime 和后续活动听辨
+
+28 段 `english-starting-line-g2l-*.wav` 采用 Knowhow 原创练习脚本，使用 Windows SAPI 通用英语语音 Microsoft Zira Desktop 直接输出为单声道、16,000 Hz、16 位 PCM WAV。每道听辨题附对应的短音频。

@@ -1,6 +1,6 @@
 # 统编高中历史必修《中外历史纲要（下）》逐页选练
 
-在历史中选择「统编版」和「中外历史纲要（下）」。本册 144 个已登记知识点各有基础题和迁移题，可从表中 108 个印刷页选练。印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=dzjc)
+在历史中选择「统编版」和「中外历史纲要（下）」。本册 149 个已登记知识点各有基础题和迁移题，可从表中 112 个印刷页选练。印刷第 1 页对应电子书第 8 页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=dzjc)
 
 九个单元的 23 课、最后的活动课和附录都可选练。第 21 页从城市特许状辨认权利的适用条件，第 37 页用航海协定区分约定分成和实际到账，第 38 页区分复原船的纪念航行与它所纪念的航程。附录第 150–160 页每页都有对应练习，可对齐中外事件，比较年月、时段和约数，并回到其他材料检验因果。 [目录上页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/4.jpg) · [目录中页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/5.jpg) · [目录下页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/6.jpg)
 
@@ -16,6 +16,7 @@
 | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/12.jpg) | 对读尼罗河的水位资料与古埃及仓储铭记解释农业管理 | 从尼罗河定期泛滥与农业的联系入手，把水位证据和题给粮仓记录配对。 |
 | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/12.jpg) | 比较摩亨佐达罗排水与多拉维拉蓄水工程的用途 | 找到印度河流域并核对早期城市出现的背景，再按设施的进出水方向比较两处遗址。 |
 | [第 6 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/13.jpg) | 用资格名录和议事记录比较希腊城邦的参与渠道 | 对照城邦制度与雅典公民资格，区分有资格参会与留下实际参会记录。 |
+| [第 7 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/14.jpg) | 用考古发现前推可证年代，同时保留文字记录的起点 | 把可证的文明活动、较晚的编年起点和真实起源三项分开记录。 |
 | [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/16.jpg) | 比较古代帝国扩展范围、实际治理和跨区联系 | 对照帝国疆域与地方行省，分别提出关于领土范围、行政和往来的问题。 |
 | [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/16.jpg) | 用波斯行省、道路及粮食账册辨认帝国统治的不同层次 | 结合行省与国家管理的叙述，再用地方账册检查政令在何地落实。 |
 | [第 10 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/17.jpg) | 用卡拉卡拉敕令与契约研究罗马公民权扩大 | 从罗马公民及被征服居民在扩张时期的不同处境出发，另读卡拉卡拉授予公民权的敕令残本。 |
@@ -46,6 +47,7 @@
 | [第 30 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/37.jpg) | 用玛雅碑铭的年代和地点重建并立政权 | 核对玛雅城市、文字和纪年，再比较不同地点碑铭能否拼成同一政治年表。 |
 | [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/38.jpg) | 用印加道路节点和结绳记录辨认管理范围 | 从印加道路和地方管理的叙述入手，区分道路所到的地方与有持续管理记录的地方。 |
 | [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/38.jpg) | 用湖区农田、市场和贡赋资料解释阿兹特克都城供给 | 结合浮动园地、堤道和贡赋，区别湖上都城获取物资的几种途径。 |
+| [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/39.jpg) | 用跨撒哈拉商路检验地理阻隔解释的范围 | 把“环境提高通行成本”“仍有交往”和“两类交往何者更频繁”分开取证。 |
 
 ## 第三单元 走向整体的世界
 
@@ -59,6 +61,7 @@
 | [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/45.jpg) | 区分纪念复航的日期与所纪念远航的日期 | 给航行、纪念复航和介绍复原船的照片分别注明年代，并说明各能支持哪类判断。 |
 | [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/46.jpg) | 比较近代中国史学著作怎样改变研究问题和取证 | 阅读梁启超如何比较郑和与欧洲远航，再核对他提出的问题与用作依据的材料。 |
 | [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/47.jpg) | 用居民名册和地方事件记录分析美洲殖民时期的人口变化 | 根据人口迁移、殖民扩张与人口变化，区分一个地方的变动和整个美洲的趋势。 |
+| [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/47.jpg) | 把世界地图所示的绘图范围变化与实际人类活动分开 | 对比两张古地图的覆盖和画法，限定它们对地图作者认识、航路及人口活动的证据范围。 |
 | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/48.jpg) | 从最早记录和地方耕作资料判断美洲作物向其他地区的传播 | 读美洲作物向其他地区传播的叙述，用地方连续耕作记录区分传入与普及。 |
 | [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/49.jpg) | 用出港、抵达及缺失数据研究跨大西洋奴隶贸易 | 先读三角贸易示意图，再用题给出港与抵达资料查同一航段及未登记的人数。 |
 | [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/50.jpg) | 用马尼拉和阿卡普尔科舱单辨认跨太平洋白银与商品流向 | 对照跨太平洋贸易所运的白银、丝绸等商品，按港口和航向核对各段货流。 |
@@ -73,6 +76,7 @@
 | [第 48 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/55.jpg) | 比较路德争论、印刷传播与1555年奥格斯堡和约的制度范围 | 由路德与宗教改革的论争进入题给材料，将主张、传播和后来和约的范围分开。 |
 | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/56.jpg) | 用伽利略的金星相位观测比较早期天文模型 | 阅读近代科学兴起与伽利略的叙述，再用题给金星观测辨认它能排除的模型。 |
 | [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/57.jpg) | 把启蒙文本中的政治原则转为可比较的制度问题 | 比较启蒙思想家对政治权力的解释，把抽象主张转成能对照制度文件的问题。 |
+| [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/58.jpg) | 并读康德和恩格斯，分开当时的思想倡议与后世历史评价 | 按发言年代、文体和所问问题整理启蒙材料，再为实际制度覆盖范围选证据。 |
 | [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/59.jpg) | 用1689年权利法案与征税档案理解议会权力及其限度 | 读英国议会与《权利法案》的背景，再用征税记录检验一次实际决定。 |
 | [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/60.jpg) | 把法国权利宣言与不同阶段制度文件放在同一条年表中比较 | 将法国《人权宣言》的主张置于革命进程中，再区分宣言与后来制度的实际范围。 |
 | [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/61.jpg) | 读《邦联条例》与1787年宪法辨认美国联邦财政权变化 | 对照联邦体制和权力分配，再比较邦联与联邦对财政事项的不同权限。 |
@@ -147,6 +151,7 @@
 | 教材印刷页 | 知识点 | 怎样从原页进入练习 |
 | --- | --- | --- |
 | [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/117.jpg) | 用柏林空运货运账判断封锁期间民用物资供应 | 从分区示意图定位柏林，再用题给货运记录估计民用物资供应。 |
+| [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/118.jpg) | 用波兰边界图和雅尔塔讲话分辨空间变化及公开理由 | 按两期图例记录边界的东西向变化，用当时讲话定位一方陈述的理由，并指出决策和现场落实各需的史料。 |
 | [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/119.jpg) | 从马歇尔计划的援助进口和本币账户核对复兴投资 | 从马歇尔计划与欧洲复兴的背景出发，分开援助承诺、进口物资和实际投资。 |
 | [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/120.jpg) | 对照北约和华约原始条约的集体援助触发条件与行动选择 | 结合两个条约组织的成员图与成立背景，另读条款确定成员的权利和义务。 |
 | [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/121.jpg) | 对读古巴导弹危机的公开声明与沟通记录解释降温 | 从古巴导弹危机与冷战关系的叙述入手，对照公开声明与沟通记录的日期。 |

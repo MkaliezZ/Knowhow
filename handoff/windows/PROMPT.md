@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 8,799 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 144 个缺口。其余八门普通学科有 926 个在库点待配，其中艺术有 330 个，科学有 137 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 8,823 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 144 个缺口。其余八门普通学科有 926 个在库点待配，其中艺术有 330 个，科学有 137 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、历史、地理增加 24 个选练入口。从二年级英语 Playtime 带入天气、季节和时间表达，历史补史料判读，地理补高中必修第一册的水文图表。英语配 28 段原创脚本合成音频。新增 24 个知识点、48 道诊断题和 51 条图谱关系，其中 17 条跨学科。 [人教《新起点》二年级下册](../../content/textbooks/english-primary-pep-starting-line-grade2-lower.md) · [《中外历史纲要》下册](../../content/textbooks/history-senior-outline-lower.md) · [人教高中地理必修第一册](../../content/textbooks/geography-senior-pep-required-first.md)
 
 英语、数学、化学、生物增加 33 个选练入口。英语补人教新起点一下与二上的听辨，数学补三下原页题组，化学和生物增加模型、数据分母与生态图表的练习。新增 33 个知识点、66 道诊断题和 62 条图谱关系，其中 20 条跨学科。 [一年级下册 Classroom 和二年级上册 My Family](../../content/textbooks/english-primary-pep-starting-line-classroom-and-my-family.md) · [人教数学三年级下册](../../content/textbooks/math-primary-pep-three-lower.md) · [化学原页选练](../../content/standards/chemistry.md) · [生物的群落与生态图表](../../content/standards/biology.md)
 

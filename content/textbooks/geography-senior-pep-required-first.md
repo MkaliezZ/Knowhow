@@ -1,6 +1,6 @@
 # 人教版高中地理必修第一册逐页选练
 
-本册 68 个在库知识点均有同一原页下的基础题和迁移题，可从 57 个印刷页进入。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c&catalogType=tchMaterial&subCatalog=dzjc)
+本册 73 个在库知识点均有同一原页下的基础题和迁移题，可从 62 个印刷页进入。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 49 页的水体更新周期用来比较周转快慢。第 118 页的预警图标注了水位站和查询时间，两张整点快照之间的峰值仍需连续记录。
 
@@ -41,8 +41,13 @@
 | --- | --- | --- |
 | [第 47 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=52) | 按流域边界追踪水循环并核对简化水量平衡 | 第三章 地球上的水 · 第一节 水循环 · 按流域边界追踪水循环并核对简化水量平衡 |
 | [第 49 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=54) | 用水体更新周期比较周转快慢并说明估计条件 | 辨认水体、统一天和年，再按给定稳定库容与年交换量解释平均更新时间。 |
+| [第 50 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=55) | 沿水温剖面比较不同厚度水层的降温幅度 | 先辨认深度轴与温度轴，再按单位深度比较上、下水层的平均降温幅度。 |
+| [第 52 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=57) | 从三站月均水温曲线分开峰值、振幅和达标月数 | 按同一年度窗口找最暖、最冷月，用同一模拟阈值逐月计数并区分季节振幅。 |
+| [第 54 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=59) | 用代表站气候、水系和海口连通三类图件解释盐度 | 分开沿岸代表站的降水、流域入海径流与海峡交换的证据；用海域观测补足局部站点外推。 |
 | [第 55 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=60) | 用水温与盐度剖面判断海水密度差及生产条件 | 第三章 地球上的水 · 第二节 海水的性质 · 用水温与盐度剖面判断海水密度差及生产条件 |
+| [第 56 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=61) | 从滨海水库资料区分年供水量与蓄水容量 | 沿图查水库与外海的边界，并区分一年累计供水、自某时点可用蓄量和库容上限。 |
 | [第 57 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=62) | 用时序和空间方向区分海浪、潮汐与海流 | 第三章 地球上的水 · 第三节 海水的运动 · 用时序和空间方向区分海浪、潮汐与海流 |
+| [第 59 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=64) | 用同一潮位记录比较不同高度的浸水时长 | 把同一基准下的潮位和固定地物高程逐时比较，区分高潮发生时刻与累计浸水时长。 |
 | [第 64 页](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=69) | 用盐度与收支数据比较海冰淡化方案 | 第三章 地球上的水 · 问题研究 能否淡化海冰缓解环渤海地区淡水短缺问题 · 用盐度与收支数据比较海冰淡化方案 |
 
 ## 第四章 地貌
