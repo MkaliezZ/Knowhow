@@ -1,6 +1,6 @@
 # 人教版八年级上册物理逐页选练
 
-本册已登记 91 个知识点，均有同页基础题和迁移题。全册共 94 个选练入口。学习页选择物理、初中、八年级、人教版（2022课标）、八年级上册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc)
+本册已登记 100 个知识点，均有同页基础题和迁移题。全册共 103 个选练入口。学习页选择物理、初中、八年级、人教版（2022课标）、八年级上册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 36 页用回声往返时间估算墙距，第 47 页用圜丘的反射解释为什么有时只觉得声音更响。第 128 页的镜片问题要先统一焦距的长度单位，再核对度数的符号。
 
@@ -87,6 +87,22 @@
 | [第 108 页](https://jks-ai.bdfz.net/pdf/e5618f17-c06e-4c4c-944e-0ee8ced25391#page=115) | 用三色光在白屏上的重叠区域判断加色效果 | 用红绿蓝色光的组合解释白屏重叠处的颜色。 |
 | [第 110 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/117.jpg) | 固定两种色光亮度，预测屏幕单通道调节的效果 | 教材的办公软件练习以三路满档构成白色为起点，先把蓝光亮度降为零，再固定红光并改变蓝光亮度，观察屏幕区域。 |
 | [第 111 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/118.jpg) | 根据介质均匀条件区分内部弯曲与边界折射 | 章末图4-1比较盐水内部不均匀和趋于均匀时的光迹。练习比较纸面记录中的内部路径和清晰界面。 |
+
+### 光路图与测量记录
+
+这九项练习从书中的光路图、观察对照和测量表出发。题面的量值与补充记录为练习所用，选择册次后可从第四章进入各页题组。
+
+| 教材栏目 | 印刷页／国家平台图号 | 学习任务 |
+| --- | --- | --- |
+| 光的直线传播 | [90／97](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/97.jpg) | 从小孔光路判断有限屏面接到像的哪一部分 |
+| 光的直线传播 | [91／98](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/98.jpg) | 用同发出时刻与同路径解释光声到达先后 |
+| 光的反射 | [94／101](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/101.jpg) | 逐次配对角度，并按误差限核对反射记录 |
+| 光的反射 | [96／103](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/103.jpg) | 用座位与亮斑的对应证据判断黑板反光 |
+| 平面镜成像 | [99／106](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/106.jpg) | 用两组分开的成像记录隔离物距和物高 |
+| 光的折射 | [103／110](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/110.jpg) | 区分抬高视线和折射造成的两种硬币可见 |
+| 光的折射 | [106／113](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/113.jpg) | 用水面升高后改变的那段光路判断光斑移向 |
+| 光的色散 | [108／115](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/115.jpg) | 把逐个可见的发光单元和整块显示色分开记录 |
+| 光的色散 | [109／116](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/116.jpg) | 用红端外的对照读数辨认不可见辐射的证据 |
 
 ## 第五章　透镜及其应用
 

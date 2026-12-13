@@ -191,3 +191,21 @@
 ## 课堂取证
 
 《艺术与生活》的影偶与折剪，可保存连接部位的试样、展开前的预测和修改后的作品。《艺术与文化》两册的成长档案可共用一组前后作品，标出发生变化的细节以及个人在集体作品中的贡献。《艺术与科学》的全景摄影可保留接缝两侧原片，说明近物和远物是否同时对齐。舞台表演、器物制作和创作交流还需结合现场观察、过程记录与作品评价。
+
+## 粤教《艺术与生活》原页选练
+
+按原册印刷页增加 11 组基础与迁移题。保留原课名及高一至高三的选择范围。音乐、风俗和展演案例以题中给出的记录作答。
+
+| 原课 | 印刷页／PDF文件页 | 练习内容 |
+| --- | --- | --- |
+| 小提琴协奏曲——《梁山伯与祝英台》 | [27／36](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/高中/艺术/粤教版-广东教育出版社/普通高中教科书·艺术必修1 艺术与生活.pdf#page=36) | 按乐句区分独奏对答与全奏再现。 |
+| 节庆歌舞 | [35／44](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/高中/艺术/粤教版-广东教育出版社/普通高中教科书·艺术必修1 艺术与生活.pdf#page=44) | 把动作节拍的证据和流派出处分开。 |
+| 梦幻皮影 | [44／53](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/高中/艺术/粤教版-广东教育出版社/普通高中教科书·艺术必修1 艺术与生活.pdf#page=53) | 只看幕上轮廓检查影偶动作是否可辨。 |
+| 炫彩庙会 | [47／56](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/高中/艺术/粤教版-广东教育出版社/普通高中教科书·艺术必修1 艺术与生活.pdf#page=56) | 用地点、时间与参与方式比较节庆艺术。 |
+| 管弦乐——《春节序曲》 | [52／61](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/高中/艺术/粤教版-广东教育出版社/普通高中教科书·艺术必修1 艺术与生活.pdf#page=61) | 用主题返回提示合舞重新进入。 |
+| 花的艺术 | [69／78](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/高中/艺术/粤教版-广东教育出版社/普通高中教科书·艺术必修1 艺术与生活.pdf#page=78) | 按观看方式检查花艺主形和留空。 |
+| 心灵手巧 | [82／91](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/高中/艺术/粤教版-广东教育出版社/普通高中教科书·艺术必修1 艺术与生活.pdf#page=91) | 从折线处保留的纸桥预判展开图。 |
+| 交响音画——《图画展览会》 | [86／95](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/高中/艺术/粤教版-广东教育出版社/普通高中教科书·艺术必修1 艺术与生活.pdf#page=95) | 从画面事件选择对应的音乐线索。 |
+| 交响音画——《图画展览会》 | [85／94](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/高中/艺术/粤教版-广东教育出版社/普通高中教科书·艺术必修1 艺术与生活.pdf#page=94) | 用返回主题把不同时段的场景连起来。 |
+| 艺术策划 | [95／104](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/高中/艺术/粤教版-广东教育出版社/普通高中教科书·艺术必修1 艺术与生活.pdf#page=104) | 给两个剧组之间的交接设可验收结果。 |
+| 艺术展演 | [100／109](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/高中/艺术/粤教版-广东教育出版社/普通高中教科书·艺术必修1 艺术与生活.pdf#page=109) | 用观众在工作坊的试验观察创作选择。 |

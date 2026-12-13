@@ -1,6 +1,6 @@
 # 人教版高中化学选择性必修 1《化学反应原理》逐页选练
 
-在化学、高中、人教版（2017课标）中选择本册。全册 79 个在库点共有 88 条带原页和指定基础、迁移题的记录。本批补齐原有的 33 个本册缺项，另增 3 个细分点。“按电离数据和可反应羧基数比较有机酸”沿用原登记的高三年级，其余新增入口在高二年级。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3502fe81-b23e-4f68-aa3d-7921e7932ec9&catalogType=tchMaterial&subCatalog=dzjc)
+在化学、高中、人教版（2017课标）中选择本册。全册 89 个在库点均有本册原页题组，共登记 98 条带原页和指定基础、迁移题的记录。此前的逐页核对补齐原有的 33 个本册缺项，另增 3 个细分点。“按电离数据和可反应羧基数比较有机酸”沿用原登记的高三年级，其余新增入口在高二年级。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3502fe81-b23e-4f68-aa3d-7921e7932ec9&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 24 页脚注明确给出的是时间段内的平均速率。第 31 页的练习曲线用来对照温度与比表面积；瞬时速率题另给切线数据。第 108 页提供阴极铜离子得电子析铜的依据，电荷常数与电流效率由迁移题给出。第 68、90、98 页分别新增指示剂变色区间、指示沉淀的析出阈值、同时受比能量和比功率约束的电池质量。
 
@@ -163,3 +163,20 @@
 | [第 133 页](https://jks-ai.bdfz.net/pdf/3502fe81-b23e-4f68-aa3d-7921e7932ec9#page=138) | 由电子层数和常见最外层计数推断周期与主族 | PDF 第 138 页 · 卷末附表 元素周期表 · 从同一主族的表格位置检验外围电子规律 |
 
 核对的 PDF 共 139 页，文件页码比正文印刷页码大 5。重复出现的知识点可以选练不同原页所对应的任务。
+
+## 化学平衡图表与证据选练
+
+在高二的本册入口按活动名选择。练习使用抽象模型和给定记录，覆盖图像判读、计量关系、温度条件与证据边界。
+
+| 印刷页 | 选练入口 | 原页依据 |
+| --- | --- | --- |
+| [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/37.jpg) | 从两条组成曲线判断从哪一侧接近平衡 | 图2-5的(a)(b)示意两种初态，各观察组分随时间变化并趋向稳定。 |
+| [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/38.jpg) | 按给定精度和观察窗口报告组成平台 | “方法导引·图像分析”将图轴、曲线走向和转折等图像信息放在反应条件中分析。 |
+| [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/38.jpg) | 把可逆模型的净变化与双向累计次数分开 | 动态平衡定义同时陈述正逆速率相等与组成保持，纸面日志用来区分净量和总体转换活动。 |
+| [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/39.jpg) | 在改写可逆式后保持浓度商与平衡常数同口径 | 浓度商与平衡常数使用同一个反应式及计量指数，平衡时以相同式子比较二者。 |
+| [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/39.jpg) | 用物料记录核验省略纯相项的存在条件 | 一般反应式旁列出纯固相、纯液相省略的约定。选练另给纯相是否存在与可用量，不沿用书中具体材料。 |
+| [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/40.jpg) | 在同一平衡常数下比较不同初始量的转化比例 | 正文讨论从平衡数据算常数、再由已知常数求各组分含量；相邻页展开放入初始、变化和平衡的资料表。 |
+| [第 36 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/41.jpg) | 比较独立读数反推的反应进度区间 | 例题将同一可逆关系的多个物种变化量按计量数配对，三行之间可逐项核查。 |
+| [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/42.jpg) | 从先后不同的过程记录核对共同终态 | 化学平衡的移动正文用条件改变后的新状态解释过程，选练使用只有一个可逆关系和明示总量的理想模型。 |
+| [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/47.jpg) | 先查气体总量守恒，再判断恒压能否支持平衡 | 练习第3题使用抽象 X、Y、Z，比较总气体物质的量和压强这两项是否能说明已达平衡。 |
+| [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3502fe81-b23e-4f68-aa3d-7921e7932ec9.t/zh-CN/1787023189994/transcode/image/47.jpg) | 用两个已确认的平台反推温度与平衡常数的关系 | 练习第5题并列两条时间曲线，题意用达到稳定的末段读数判断常数关系，初段走势另有含义。 |
