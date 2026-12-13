@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 8,739 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 151 个缺口。其余八门普通学科有 945 个在库点待配，其中艺术有 341 个，科学有 145 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 8,739 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 151 个缺口。其余八门普通学科有 937 个在库点待配，其中艺术有 341 个，科学有 137 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+科学增加 18 个选练入口。浙教版科学七年级上册练分类检索、地球与天体读图、机械运动和证据核对。新增 0 个知识点、6 道诊断题和 85 条图谱关系，其中 18 条跨学科。复用 30 道已有题。补齐已登记的 18 处册次题组缺口。 语文七至八年级和英语九年级补入 49 条学科内先修关系，48 个已有知识点由此接入学科内学习路径。 [浙教版科学七年级上册原页](../../content/textbooks/science-zhejiang-grade7-upper-practice.md)
 
 英语、物理、历史、科学增加 13 个选练入口。英语按九下和高中教材练口语表达及资料判读。物理和历史按可回查的原材料练潮汐发电与历法转换。小学科学核对现象与记录。新增 4 个知识点、20 道诊断题和 24 条图谱关系，其中 13 条跨学科。复用 6 道已有题。补齐已登记的 7 处册次题组缺口。 [英语原页选练](../../content/textbooks/english-junior-pep-grade9-lower.md) · [英语原页选练（2）](../../content/textbooks/english-senior-pep-required.md) · [英语原页选练（3）](../../content/textbooks/english-senior-pep-selective.md) · [物理原页选练](../../content/textbooks/physics-senior-pep.md) · [历史原页选练](../../content/textbooks/history-historical-methods-in-original-texts.md) · [科学原页选练](../../content/textbooks/science-pep-hubei-grade3-lower-2019.md)
 
