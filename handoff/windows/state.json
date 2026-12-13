@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_grade_six_chinese_reading_context_and_story_evidence",
+  "latest_verified_batch": "science_and_high_school_politics_learning_routes",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -90379,6 +90379,260 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "science_and_high_school_politics_learning_routes": {
+    "baseline_commit": "b09acac31eeafb41b27c416289b6f40e9bde2ee5",
+    "previous": {
+      "topics": 25028,
+      "diagnostic_questions": 134772,
+      "links": 36708,
+      "cross_subject_links": 6170
+    },
+    "current": {
+      "topics": 25028,
+      "diagnostic_questions": 134772,
+      "links": 36740,
+      "cross_subject_links": 6171
+    },
+    "activities": 0,
+    "scope": "义教科学、高中思想政治内部的学习关系，以及物理证据到高中思想政治的一条跨科关系。",
+    "priority_nine": {
+      "topics": 8992,
+      "paired": 8992,
+      "diagnostic_questions": 100365
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1551,
+      "diagnostic_questions": 7339
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1484,
+    "strict_book_gaps_after": 1484,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 121,
+      "other_eight": 1363
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 32,
+    "cross_subject_links": 1,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "science.plant-growth-condition-comparison",
+        "unlocks": "science.shared-environment-link-need-to-resource",
+        "reason": "先从养护对照找出植物需要的光和水，再根据树荫下的观察同时标出幼苗、小动物与人的活动所需条件。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.leak-rate-water-conservation-model",
+        "unlocks": "science.observation-count-per-equal-effort",
+        "reason": "先把不同时长收集的漏水量换成每分钟的量，再把同一片花地的访花次数换成相同时长后比较。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.apparent-sky-motion-earth-rotation",
+        "unlocks": "science.local-solar-time-and-beijing-standard-time",
+        "reason": "先用地球自西向东转解释太阳在视野中的移动，再按经度先后判断两地的太阳正午在北京时间上何时出现。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.climate-weather-and-hazard-defense",
+        "unlocks": "science.junior-weather-window",
+        "reason": "先区分短时天气和多年气候，再为两地夏季冷暖的比较选用同季节的多年记录。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.junior-ecosystem-boundary-and-roles",
+        "unlocks": "science.population-community-and-ecosystem-boundaries",
+        "reason": "先划出生态系统范围并把非生物环境列进清单，再在同一片区域里区分一种生物的种群、多个相互关联的种群和完整生态系统。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.identify-solute-and-solvent-through-sampling",
+        "unlocks": "science.close-the-solution-mass-balance-before-labelling",
+        "reason": "先用不同取样量的同杯记录判断均匀溶液的含盐比例，再核对倒出一部分后盐量与溶液总量的变化。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.separate-scale-boundary-from-atom-conservation",
+        "unlocks": "science.balance-equation-by-preserving-formulas",
+        "reason": "先把逸出容器的气体计入反应范围，核对原子没有凭称量差消失，再在保留化学式的条件下用系数保持各类原子数相等。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.seedling-bend-light-direction-control",
+        "unlocks": "science.plant-responses-to-light-gravity-and-touch",
+        "reason": "先从幼苗侧光对照找出摆放倾斜造成的混杂，再用光照一致、根尖初始方向不同的记录判断向下生长的线索。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.weather-time-location-record",
+        "unlocks": "science.ephemeral-tide-repeat-record",
+        "reason": "先用地点和时刻解释为什么两份现场记录会不同，再从同一潮位站的多时刻记录判断持续涨落和一阵波浪的区别。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.air-is-mixture-role-by-example",
+        "unlocks": "science.apply-dry-air-volume-fractions",
+        "reason": "先在空气成分卡上分开记气体名称和体积占比，再以干空气的总体积为基准换算其中一项成分的体积。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.light-level-falloff-same-sensor",
+        "unlocks": "science.solar-beam-angle-area-energy",
+        "reason": "先从照明读数中找出朝向和距离同时改变带来的混杂，再用同一束光改变受光面的朝向，比较光斑面积与每格能量。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.junior-carbon-ledger",
+        "unlocks": "science.trace-carbon-and-oxygen-in-a-school-ecosystem-diagram",
+        "reason": "先在同一范围和时段内对照排放与移除，再在校园碳循环图中分别画出植物吸收和燃料排放的箭头。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.trace-carbon-and-oxygen-in-a-school-ecosystem-diagram",
+        "unlocks": "science.nitrogen-cycle-land-water-air",
+        "reason": "先从碳循环图核对每根箭头的起点和去向，再用同样的画法区分氮在系统内的转化及随径流进入河道的迁移。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.read-element-cells-without-confusing-a-substance",
+        "unlocks": "science.periodic-table-history-order-and-regions",
+        "reason": "先从周期表单格分清原子序数与相对原子质量，再比较现代排序与门捷列夫依据相对原子质量和性质整理元素的方法。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.choose-separation-methods-by-properties",
+        "unlocks": "science.filter-turbidity-no-potability",
+        "reason": "先用颗粒大小等物质性质解释分离时留在哪一侧，再根据滤纸上的沙粒判断哪部分发生了变化，限定清澈外观所能支持的结论。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "science.trace-carbon-and-oxygen-in-a-school-ecosystem-diagram",
+        "unlocks": "science.ozone-depletion-versus-greenhouse-warming",
+        "reason": "先沿碳循环箭头找出燃料燃烧增加空气中二氧化碳的来源，再分别选择能检验温室效应变化和高空臭氧变化的观测指标。",
+        "strength": "helpful"
+      },
+      {
+        "prerequisite": "politics.social-form-production-relations",
+        "unlocks": "politics.distinguish-ideas-and-institutional-history",
+        "strength": "helpful",
+        "reason": "先查土地、工具和劳动产品的归属，再按文献发表、组织行动、权属变动给年表卡片分类。"
+      },
+      {
+        "prerequisite": "politics.revolution-stage-and-social-system",
+        "unlocks": "politics.ownership-transition-versus-output",
+        "strength": "helpful",
+        "reason": "先把新中国成立和随后制度转变放到各自的历史阶段，再查企业权属和经营组织记录能支持哪项转变，把产量另列。"
+      },
+      {
+        "prerequisite": "politics.distinguish-party-charter-purpose-and-paper",
+        "unlocks": "politics.read-policy-leadership-and-legal-authority",
+        "strength": "helpful",
+        "reason": "先从总纲找到宗旨并分开记录某项工作，再沿具体事项查提出建议、审议规范和依法执行分别出自哪个主体及程序。"
+      },
+      {
+        "prerequisite": "politics.distinguish-power-organ-and-department",
+        "unlocks": "politics.identify-resident-self-government",
+        "strength": "helpful",
+        "reason": "先辨认有关国家机关各自的决定、执行和监督职责，再看社区事项由居民会议讨论还是属行政机关的审批权限。"
+      },
+      {
+        "prerequisite": "politics.identify-resident-self-government",
+        "unlocks": "politics.public-deliberation-feedback-cycle",
+        "strength": "helpful",
+        "reason": "先确认社区事项的参与者及负责人，再为试行方案规定怎样记录不同使用者的反馈、何时复核并形成回应。"
+      },
+      {
+        "prerequisite": "politics.price-signal-vs-cost",
+        "unlocks": "politics.inflation-price-basket",
+        "strength": "helpful",
+        "reason": "先用供需材料解释一项商品的价格变化，再以代表性商品和服务构成的固定购物篮比较同期总价格，核对可推广的范围。"
+      },
+      {
+        "prerequisite": "politics.check-development-outcomes-in-comparable-units",
+        "unlocks": "politics.compare-household-budget-shares",
+        "strength": "helpful",
+        "reason": "先在调查中把数字、时期和分母对齐，再给各组食品支出各配同组同期总开支，分开比较金额和占比。"
+      },
+      {
+        "prerequisite": "politics.check-development-outcomes-in-comparable-units",
+        "unlocks": "politics.compare-output-per-labour-hour-and-labour-time-per-unit",
+        "strength": "helpful",
+        "reason": "先用同一统计期的产出与投入计算可比指标，再对齐产品与质量口径，把产量和劳动时间互作分子分母并核对单位。"
+      },
+      {
+        "prerequisite": "politics.distinguish-social-change-and-values",
+        "unlocks": "politics.distinguish-preservation-and-renewal",
+        "strength": "helpful",
+        "reason": "先对照不同时期的生活条件和评价主体，再分别注明传统实践延续的文化含义以及现代传播时变化的形式。"
+      },
+      {
+        "prerequisite": "politics.distinguish-preservation-and-renewal",
+        "unlocks": "politics.compare-cultural-practices-in-context",
+        "strength": "helpful",
+        "reason": "先区分文化内容与承载形式，再比较两地的庆典或标志各自面向谁、用于什么场合，说明相近图形为何会表达不同含义。"
+      },
+      {
+        "prerequisite": "politics.compare-cultural-practices-in-context",
+        "unlocks": "politics.evaluate-cultural-work-and-audience-evidence",
+        "strength": "helpful",
+        "reason": "先确定文化作品所处的发布场合与受众，再用作品细节、接触人数和实际参与者的反应分别核对影响。"
+      },
+      {
+        "prerequisite": "politics.separate-perception-and-inference",
+        "unlocks": "politics.hypothesis-alternative-evidence",
+        "strength": "helpful",
+        "reason": "先按记录把亲见的现象与推测的原因分开，再让两种解释各自给出可观察的预期，并寻找能够区分两者的新记录。"
+      },
+      {
+        "prerequisite": "politics.distinguish-civil-and-administrative-relations",
+        "unlocks": "politics.distinguish-family-support-directions",
+        "strength": "helpful",
+        "reason": "先按当事人的身份和关系识别民事权利义务，再在家庭给付材料中标明提供者、接受者和亲属关系，据此确认义务方向。"
+      },
+      {
+        "prerequisite": "politics.trace-harm-conduct-and-causation",
+        "unlocks": "politics.classify-proceedings-and-evidence",
+        "strength": "helpful",
+        "reason": "先在侵权情境中把行为、损害和因果关系分别配上证据，再按当事人具体主张核对该争议的诉讼类别、待证事实与举证对象。"
+      },
+      {
+        "prerequisite": "politics.analyze-parts-and-interactions",
+        "unlocks": "politics.laozi-form-and-usable-space",
+        "strength": "helpful",
+        "reason": "先按分析与综合的方法分开看器物各部分，再结合陶器的壁和可容纳物品的空处解释成形材料与空处如何共同形成用途。"
+      },
+      {
+        "prerequisite": "physics.design-a-single-variable-evaporation-comparison-and-normalize-loss-by-time",
+        "unlocks": "politics.hypothesis-alternative-evidence",
+        "strength": "helpful",
+        "reason": "先在蒸发实验中固定时段并控制其他条件以比较两种解释，再在论证练习中为两种解释各写一条能由新记录核查的预期。"
+      }
+    ],
+    "verification": {
+      "release_sha256": "6f456576e1b5a79a15b81cbc7ba2b47c925d0f0ce11683d03409b0655ecffa16",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 32,
+      "cross_subject_browser_checks": 1,
+      "within_subject_graph_browser_checks": 31,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 32,
+        "proof_sha256": "66a6d0e14197cee0a8a3d237e174d5cada9e613c403d8aeb99da5974cc186155"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {

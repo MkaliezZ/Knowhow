@@ -45067,6 +45067,102 @@
       "unlocks": "science.tool-choice-hold-mark-cut",
       "strength": "helpful",
       "reason": "知道怎样保持圆形模板的边界，可以具体判断描轮廓时需要标记工具和用来稳住模板的工具。"
+    },
+    {
+      "prerequisite": "science.plant-growth-condition-comparison",
+      "unlocks": "science.shared-environment-link-need-to-resource",
+      "reason": "先从养护对照找出植物需要的光和水，再根据树荫下的观察同时标出幼苗、小动物与人的活动所需条件。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.leak-rate-water-conservation-model",
+      "unlocks": "science.observation-count-per-equal-effort",
+      "reason": "先把不同时长收集的漏水量换成每分钟的量，再把同一片花地的访花次数换成相同时长后比较。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.apparent-sky-motion-earth-rotation",
+      "unlocks": "science.local-solar-time-and-beijing-standard-time",
+      "reason": "先用地球自西向东转解释太阳在视野中的移动，再按经度先后判断两地的太阳正午在北京时间上何时出现。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.climate-weather-and-hazard-defense",
+      "unlocks": "science.junior-weather-window",
+      "reason": "先区分短时天气和多年气候，再为两地夏季冷暖的比较选用同季节的多年记录。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.junior-ecosystem-boundary-and-roles",
+      "unlocks": "science.population-community-and-ecosystem-boundaries",
+      "reason": "先划出生态系统范围并把非生物环境列进清单，再在同一片区域里区分一种生物的种群、多个相互关联的种群和完整生态系统。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.identify-solute-and-solvent-through-sampling",
+      "unlocks": "science.close-the-solution-mass-balance-before-labelling",
+      "reason": "先用不同取样量的同杯记录判断均匀溶液的含盐比例，再核对倒出一部分后盐量与溶液总量的变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.separate-scale-boundary-from-atom-conservation",
+      "unlocks": "science.balance-equation-by-preserving-formulas",
+      "reason": "先把逸出容器的气体计入反应范围，核对原子没有凭称量差消失，再在保留化学式的条件下用系数保持各类原子数相等。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.seedling-bend-light-direction-control",
+      "unlocks": "science.plant-responses-to-light-gravity-and-touch",
+      "reason": "先从幼苗侧光对照找出摆放倾斜造成的混杂，再用光照一致、根尖初始方向不同的记录判断向下生长的线索。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.weather-time-location-record",
+      "unlocks": "science.ephemeral-tide-repeat-record",
+      "reason": "先用地点和时刻解释为什么两份现场记录会不同，再从同一潮位站的多时刻记录判断持续涨落和一阵波浪的区别。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.air-is-mixture-role-by-example",
+      "unlocks": "science.apply-dry-air-volume-fractions",
+      "reason": "先在空气成分卡上分开记气体名称和体积占比，再以干空气的总体积为基准换算其中一项成分的体积。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.light-level-falloff-same-sensor",
+      "unlocks": "science.solar-beam-angle-area-energy",
+      "reason": "先从照明读数中找出朝向和距离同时改变带来的混杂，再用同一束光改变受光面的朝向，比较光斑面积与每格能量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.junior-carbon-ledger",
+      "unlocks": "science.trace-carbon-and-oxygen-in-a-school-ecosystem-diagram",
+      "reason": "先在同一范围和时段内对照排放与移除，再在校园碳循环图中分别画出植物吸收和燃料排放的箭头。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.trace-carbon-and-oxygen-in-a-school-ecosystem-diagram",
+      "unlocks": "science.nitrogen-cycle-land-water-air",
+      "reason": "先从碳循环图核对每根箭头的起点和去向，再用同样的画法区分氮在系统内的转化及随径流进入河道的迁移。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.read-element-cells-without-confusing-a-substance",
+      "unlocks": "science.periodic-table-history-order-and-regions",
+      "reason": "先从周期表单格分清原子序数与相对原子质量，再比较现代排序与门捷列夫依据相对原子质量和性质整理元素的方法。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.choose-separation-methods-by-properties",
+      "unlocks": "science.filter-turbidity-no-potability",
+      "reason": "先用颗粒大小等物质性质解释分离时留在哪一侧，再根据滤纸上的沙粒判断哪部分发生了变化，限定清澈外观所能支持的结论。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "science.trace-carbon-and-oxygen-in-a-school-ecosystem-diagram",
+      "unlocks": "science.ozone-depletion-versus-greenhouse-warming",
+      "reason": "先沿碳循环箭头找出燃料燃烧增加空气中二氧化碳的来源，再分别选择能检验温室效应变化和高空臭氧变化的观测指标。",
+      "strength": "helpful"
     }
   ],
   "questions": [
