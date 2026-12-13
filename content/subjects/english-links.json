@@ -16753,6 +16753,114 @@
       "unlocks": "english.justify-an-english-view-about-a-job-with-a-reading-detail",
       "strength": "helpful",
       "reason": "先从说明文提取可核细节与未定结论，再用相关的事实支持自己的评价。"
+    },
+    {
+      "prerequisite": "english.inferring-pronoun-reference",
+      "unlocks": "english.merge-space-records-that-name-the-same-object-two-ways",
+      "strength": "helpful",
+      "reason": "先在上下文定位所指对象，再用全称、缩写和别名把同一对象的记录归并。"
+    },
+    {
+      "prerequisite": "science.satellite-use-and-space-mission-constraints",
+      "unlocks": "english.merge-space-records-that-name-the-same-object-two-ways",
+      "strength": "helpful",
+      "reason": "先按任务和器材的用途区分对象类别，再从英文档案确认同一类别内哪些标签指向同一对象。"
+    },
+    {
+      "prerequisite": "english.use-will-questions-and-short-replies-to-confirm-a-plan",
+      "unlocks": "english.keep-statement-word-order-in-an-embedded-wh-question",
+      "strength": "helpful",
+      "reason": "先确定直接问句在查哪项信息，再把相同问项嵌进采访引导语，同时调整从句词序。"
+    },
+    {
+      "prerequisite": "english.pair-neighbour-interview-place-duty-view-and-source",
+      "unlocks": "english.choose-a-follow-up-that-asks-for-the-missing-kind-of-support",
+      "strength": "helpful",
+      "reason": "先在采访记录中对齐地点、人物和信息来源，再据缺少的字段决定要补实例还是出处。"
+    },
+    {
+      "prerequisite": "english.passive-focus-and-agent",
+      "unlocks": "english.retain-it-is-thought-as-attribution-when-paraphrasing-a-science-claim",
+      "strength": "helpful",
+      "reason": "先识别无明确动作执行者的被动结构，再理解非人称引述句仍保留了说法来源层级。"
+    },
+    {
+      "prerequisite": "english.state-a-nature-hypothesis-with-a-check-and-uncertainty",
+      "unlocks": "english.retain-it-is-thought-as-attribution-when-paraphrasing-a-science-claim",
+      "strength": "helpful",
+      "reason": "先按证据范围表述可能的解释，再从 it is thought 后的从句保留这种不确定程度。"
+    },
+    {
+      "prerequisite": "english.gist-evidence-across-sentences",
+      "unlocks": "english.classify-an-english-space-text-by-its-purpose-and-structure",
+      "strength": "helpful",
+      "reason": "先把标题与后文多个句子的主旨对齐，再用作者主要目的而非单个主题词判断体裁。"
+    },
+    {
+      "prerequisite": "physics.compare-microscopic-and-astronomical-scales-after-unit-conversion",
+      "unlocks": "english.read-light-years-as-distance-and-keep-each-distance-anchored",
+      "strength": "helpful",
+      "reason": "先辨认距离与耗时，统一长度与参照条件，再把可比的天文数字用英语准确写出来。"
+    },
+    {
+      "prerequisite": "english.write-large-english-measurements-in-thousands-with-placeholders",
+      "unlocks": "english.read-light-years-as-distance-and-keep-each-distance-anchored",
+      "strength": "helpful",
+      "reason": "先从英语数字旁保留单位，再为每项距离补明确的起止对象。"
+    },
+    {
+      "prerequisite": "english.space-brief-separate-mission-goal-measurement-and-interpretation",
+      "unlocks": "english.match-each-science-proposal-to-its-target-obstacle-in-an-english-mind-map",
+      "strength": "helpful",
+      "reason": "先分开目标和已有测量，再把不同设想分别归到它能解决的障碍下。"
+    },
+    {
+      "prerequisite": "english.read-a-fixed-phrase-as-one-vocabulary-entry",
+      "unlocks": "english.read-in-case-as-a-precaution-taken-before-a-possible-event",
+      "strength": "helpful",
+      "reason": "先把 in case 作为整体读取，再用动作时序辨认这组固定词在句中的准备关系。"
+    },
+    {
+      "prerequisite": "chinese.show-how-an-ending-returns-to-an-opening-detail",
+      "unlocks": "english.end-an-english-dream-paragraph-by-returning-to-the-original-aim",
+      "strength": "helpful",
+      "reason": "先在语文阅读中找出结尾回到开篇的线索，再把照应迁移到英文写作，让末句保留设想成立的条件。"
+    },
+    {
+      "prerequisite": "english.merge-space-records-that-name-the-same-object-two-ways",
+      "unlocks": "english.classify-project-poster-items-by-main-mission-rather-than-a-shared-word",
+      "strength": "helpful",
+      "reason": "先辨清项目、载体和别名，再按任务目标分类，不用某个名称词直接替代类别。"
+    },
+    {
+      "prerequisite": "science.space-observation-surface-orbit-method",
+      "unlocks": "english.classify-project-poster-items-by-main-mission-rather-than-a-shared-word",
+      "strength": "helpful",
+      "reason": "先用观测地点和对象辨认不同记录方法，再把对应的英文海报行动归到恰当的任务分栏。"
+    },
+    {
+      "prerequisite": "history.science-milestones-and-first-earth-satellite",
+      "unlocks": "english.distinguish-signal-stopped-from-object-orbit-ended-in-an-english-record",
+      "strength": "helpful",
+      "reason": "先按科技档案拆分发射、入轨等不同状态，再从英文记录分别确定信号和物体状态的时间。"
+    },
+    {
+      "prerequisite": "english.future-passive-keep-scheduled-action-pending",
+      "unlocks": "english.distinguish-signal-stopped-from-object-orbit-ended-in-an-english-record",
+      "strength": "helpful",
+      "reason": "把安排、已发生和未证实的状态分开，再用独立记录核对消息究竟描述哪种状态。"
+    },
+    {
+      "prerequisite": "english.classify-project-poster-items-by-main-mission-rather-than-a-shared-word",
+      "unlocks": "english.mark-which-satellite-uses-are-explicitly-mentioned-before-giving-new-examples",
+      "strength": "helpful",
+      "reason": "归类之后进一步返查每项用途的句子证据，将另找的例子保留在不同来源栏。"
+    },
+    {
+      "prerequisite": "english.complete-a-topic-outline-with-three-kinds-of-exercise-benefits",
+      "unlocks": "english.end-an-english-dream-paragraph-by-returning-to-the-original-aim",
+      "strength": "helpful",
+      "reason": "从英语提纲中辨认开头、分论点和结尾的作用，再据开头提出的设想和主体给出的理由选择能照应全文的结尾。"
     }
   ],
   "questions": []

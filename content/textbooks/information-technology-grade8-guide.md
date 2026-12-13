@@ -4,7 +4,7 @@
 
 各课列出题干实际考到的判断，并给出可在校内课堂留下的操作记录。门锁和健康相关课使用授权教具、模拟状态、指示灯或虚构数据。学生的实际操作能力由任课教师现场观察，练习涉及的先备知识按其原建议年级保留。[题库](../subjects/information-technology.json) · [课标对照](../standards/information-technology.json) · [课标实作记录](../practice/information-technology.md)
 
-学生可在学习页选择八年级、国家平台教学指南和本册，按原课名查看相关知识点，或按表中具体任务直接进入一组基础题和迁移题。30 课共有 33 项原页选练、66 道不同的题。第 3 课分开练声音测量的取样位置与设备记录，第 18 课分开练离线导出与同组统计，第 24 课分开练个体标识与多日比较。原课入口也可复习先前年级的相关内容。
+学生可在学习页选择八年级、国家平台教学指南和本册，按原课名查看相关知识点，或按表中具体任务直接进入一组基础题和迁移题。30 课共有 38 项原页选练、76 道不同的题。第 3 课分开练声音测量的取样位置与设备记录，第 18 课分开练离线导出与同组统计，第 24 课分开练个体标识与多日比较。原课入口也可复习先前年级的相关内容。
 
 ## 第一单元　从感知到物联
 
@@ -77,3 +77,15 @@
 | 第28课 安全防范讲策略 | [第144–146页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/145.jpg)<br>选练 [第146页 · 按服务目的审查应用索取的传感器权限](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/147.jpg) | `it.encrypted-file-and-key-separation`<br>`it.separate-view-and-control-permissions-on-iot-devices`<br>`it.minimize-identifiable-device-traces`<br>拓展问题让学生从用户和开发者角度审查摄像头及位置等权限。 | 给教学平台的角色表和样例资料。为采集端、传输过程和应用访问各选一项有针对性的保护办法，说明保护目标，并留下一次授权角色的复核记录。 |
 | 第29课 自主可控意义大 | [第147–150页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/148.jpg)<br>选练 [第148页 · 从接口标准和许可判断模块能否长期维护](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/149.jpg) | `it.explain-how-an-original-method-supports-long-term-development`<br>`it.validate-interoperable-iot-replacement`<br>`it.assess-maintenance-dependencies-and-permission-to-replace-a-module`<br>正文将协议标准、知识产权和维护依赖列入自主可控讨论。 | 比较两份教学组件说明，用同一组已知数据核对更换前后显示。另列维护文档、许可和依赖来源，说明由谁可以继续维护及依据。 |
 | 第30课 系统安全需升级 | [第151–154页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/152.jpg)<br>选练 [第151页 · 分栏核对在场证据与身份匹配结果](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/152.jpg) | `it.distinguish-independent-login-factors`<br>`it.encrypted-file-and-key-separation`<br>`it.separate-view-and-control-permissions-on-iot-devices`<br>`it.distinguish-current-presence-from-an-identity-match`<br>本页区分采集当前面部动作的反馈和识别身份两类结果。 | 用仿真界面或教师提供的脱敏结果卡，分别记录“有当前在场证据”“身份核验结果”“该角色可执行的动作”。用指示灯检验许可，再讨论采集结果和授权材料分别由谁保管。 |
+
+## 数据记录、复核和模块替换
+
+| 原课 | 选择项 | 印刷原页 |
+| --- | --- | --- |
+| 第9课 互联协议仍沿用 | 把返回时刻和采样时刻分开核对 | [第 45 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/46.jpg) |
+| 第15课 面容钥匙显智能 | 按图像条件比较错例比例并保留复核 | [第 71 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/72.jpg) |
+| 第23课 医疗设施新功能 | 先确认示意输入有效再判断是否告警 | [第 118 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/119.jpg) |
+| 第29课 自主可控意义大 | 替换教具模块时核对共同协议和数据含义 | [第 148 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/149.jpg) |
+| 第29课 自主可控意义大 | 从可复测和持续维护判断新方法的长期作用 | [第 149 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/150.jpg) |
+
+五项题目使用课堂模拟记录。按册次核对，已有 36 个登记点配齐同版原页题组，仍有 3 个待配。

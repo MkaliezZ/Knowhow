@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 25,090 个知识点和发展目标，以及 135,102 道诊断题。36,959 条关系包含 30,716 条学科内关系和 6,243 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 9,054 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 4,381 个另有直接的跨学科关系。其余八门普通学科另有 873 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,198 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 25,114 个知识点和发展目标，以及 135,164 道诊断题。36,996 条关系包含 30,743 条学科内关系和 6,253 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 9,078 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 4,390 个另有直接的跨学科关系。其余八门普通学科另有 870 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,198 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+语文、英语、信息科技、地理增加 31 个选练入口。八上语文第五单元从原页练说明线索、取证、梳理与改写。九上英语第六单元从原页练图片与文本对读、关系表达和采访。八年级信息科技结合原页练采样记录、条件检查和原型评估。高中地理从出版原刊练分布边界、丰度变化和调查覆盖。新增 24 个知识点、62 道诊断题和 37 条图谱关系，其中 10 条跨学科。补齐已登记的 5 处册次题组缺口。 [八上语文说明文](content/textbooks/chinese-junior-pep-grade8-upper.md) · [九上英语太空主题](content/textbooks/english-junior-pep-grade9-upper.md) · [八年级信息科技物联网](content/textbooks/information-technology-grade8-guide.md) · [高中地理分布和调查覆盖](content/textbooks/geography-senior-surveys-and-environment.md)
 
 英语、数学、道德与法治、物理增加 43 个选练入口。八下英语结合自然主题原页练图文、时序和采访表达。高一统计从教材原页读样本、抽样办法、分布和数字特征。八下道德与法治从原课查公开文件、岗位职责及课堂记录。高中物理从波和光的原页练两类波图、界面法线、条纹采样和偏振通道。新增 33 个知识点、70 道诊断题和 53 条图谱关系，其中 17 条跨学科。 [八下英语自然主题](content/textbooks/english-junior-pep-grade8-lower.md) · [北师大版高中统计](content/standards/math.md) · [八下道法国家机构](content/textbooks/civics-junior.md) · [高中物理波与光](content/textbooks/physics-senior-pep-select-first.md)
 

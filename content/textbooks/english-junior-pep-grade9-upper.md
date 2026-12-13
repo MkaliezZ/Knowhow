@@ -2,7 +2,7 @@
 
 已核智慧教育平台新版原页。八个正式单元占印刷第 1–80 页，延伸阅读在第 81–93 页，听力原稿在第 94–103 页。附录从第 104 页起。平台图片号比印刷页码多 9。项目和带星号的延伸阅读为选学任务。
 
-全册现有 1,209 个可筛选栏目，关联 125 个知识点和 1,373 道去重诊断题。题证对应 2025 年修订版义务教育英语课标。
+全册有 1,227 个原页选练栏目，关联 137 个知识点和 1,435 道去重诊断题。题证对应 2025 年修订版义务教育英语课标。
 
 在学习页选择英语、九年级、人教版初中英语（新教材）与九年级上册，再选择下表中的栏目。口语交流、成篇写作和完整演出需要按学生实际作品与表现取证。
 
@@ -137,6 +137,25 @@
 | Unit 6 · Project 与 Reflecting · 查证航天任务并制作海报 | 按性质分组任务，用有日期的资料说明贡献或测量。 | 用本页要求完成项目并展示。互查个人分工、数据出处和可回查的结果。 | [第 60 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/69.jpg) |
 | Unit 6 · Reading Plus · 查阅卫星用途 | 根据用途、测量与已有条件核对解释。 | — | [第 89 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/98.jpg)–[第 90 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/99.jpg) |
 
+### 第六单元的英语采访、科普阅读和证据写作
+
+从英文档案的名称、采访和语气进入科普说明及任务记录，再用材料归类、写作和追溯用途。题干与情境均为独立编写。听力原稿的间接问句活动按文本选练。
+
+| 教材栏目 | 对应学习任务 | 印刷原页 |
+| --- | --- | --- |
+| Section A 1a · 全称与别名 | 按英文全称和别名辨认同一航天对象 | [第 52 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/61.jpg) |
+| Listening Scripts · Unit 6 采访问句 | 把直接 wh 问句放进采访引导语并复核词序 | [第 100 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/109.jpg) |
+| Section A 3b · 采访追问 | 用英语选择能补到所缺证据类型的采访追问 | [第 54 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/63.jpg) |
+| Grammar Focus 4a、4c · 非人称引述 | 转述 it is thought 引出的说法时保留归因语气 | [第 55 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/64.jpg) |
+| Section B 1b · 辨科普体裁 | 用篇章作用和结构辨认英语科普文章 | [第 56 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/65.jpg) |
+| Section B 阅读 · 光年和千米 | 用英语读光年时分清距离、耗时和起止点 | [第 56 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/65.jpg) |
+| Section B 1d · 障碍与提出的办法 | 用英文思维导图对照各个设想想解决的障碍 | [第 57 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/66.jpg) |
+| Vocabulary in Use 2b · in case | 用英语区分 in case 的预先准备和事后行动 | [第 58 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/67.jpg) |
+| Writing 3a、3c · 结尾回扣设想 | 用英语写设想结尾时回扣开头并保留条件 | [第 59 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/68.jpg) |
+| Project 4a–4c · 海报任务分栏 | 用英文任务说明给航天海报分栏并说明归类 | [第 60 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/69.jpg) |
+| Reading Plus 正文 · 信号与任务状态 | 从英文时间记录分清信号中止和物体任务结束 | [第 89 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/98.jpg) |
+| Reading Plus 1–2 · 文中提及范围 | 在英文用途清单中区分文中提及与另找例子 | [第 90 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/99.jpg) |
+
 ## Unit 7 Feel the Rhythm
 
 | 栏目 | 学习任务 | 课堂取证 | 来源 |
@@ -222,7 +241,7 @@
 
 ## 补充原页选练
 
-「人教版初中英语（新教材） → 九年级上册」中登记的 125 个知识点均有本册的原页基础题和迁移题。下表列出本轮新增的 18 个选练入口。 第 34 页有突出关键词的提示，第 65 页通过音乐例句辨认关系从句。第 72 页的体育活动可引出英文训练简报，出手与命中数据由练习提供。 [国家平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&catalogType=tchMaterial&subCatalog=dzjc)
+「人教版初中英语（新教材） → 九年级上册」中登记的 137 个知识点均有本册的原页基础题和迁移题。下表列出本轮新增的 18 个选练入口。 第 34 页有突出关键词的提示，第 65 页通过音乐例句辨认关系从句。第 72 页的体育活动可引出英文训练简报，出手与命中数据由练习提供。 [国家平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&catalogType=tchMaterial&subCatalog=dzjc)
 
 | 印刷页 | 知识点 | 练习内容 |
 | --- | --- | --- |

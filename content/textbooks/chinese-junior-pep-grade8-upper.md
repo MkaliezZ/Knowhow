@@ -158,3 +158,24 @@
 ## 第60页的路线图册
 
 地图上的地点标记、事件和说明页使用同一编号。图注交代事件以及图像自身的时间、出处和视角，读者可据此判断每一件材料能说明什么。配有两道原创选练。 [教材第60页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/67.jpg)
+
+## 第五单元的说明阅读、写作和考察补练
+
+教材逐课表保留 100 个原有栏目，本册现有 20 项页内活动。知识图谱登记 52 个本版知识点，其中 52 个配有原页诊断题。
+
+八上第五单元新增 12 项原页选练，每项含一题基础题和一题迁移题。例句、工程记录和采访情境均由题目另给。
+
+| 原课 | 印刷页／平台图号 | 练习内容 |
+| --- | --- | --- |
+| 阅读19 · 中国石拱桥 | [109／116](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/116.jpg) | 找出说明文中相对时间依托的写作日期。 |
+| 阅读19 · 中国石拱桥 | [111／118](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/118.jpg) | 转述说明事实时保留证据与时间限定。 |
+| 阅读19 · 中国石拱桥 | [112／119](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/119.jpg) | 根据所需回答选择恰当的疑问形式。 |
+| 阅读20 · 苏州园林 | [115／122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/122.jpg) | 用视线证据解释建筑怎样分隔并连通景物。 |
+| 阅读20 · 苏州园林 | [116／123](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/123.jpg) | 用共同观察项目对读虚构园林和实物说明。 |
+| 阅读21 · 人民英雄永垂不朽 | [119／126](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/126.jpg) | 沿碑文的反复句识别纪念时间范围的逐层扩展。 |
+| 阅读21 · 人民英雄永垂不朽 | [124／131](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/131.jpg) | 为建筑介绍的事实选择对应的取证方式。 |
+| 阅读22 · 梦回繁华 | [127／134](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/134.jpg) | 用画面细节与独立文字互证一项生活事实。 |
+| 阅读22 · 梦回繁华 | [128／135](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/135.jpg) | 改写提示语时保留动作并调整祈使语气。 |
+| 写作 · 说明事物要抓住特征 | [133／140](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/140.jpg) | 围绕相连的特征重组说明材料。 |
+| 写作 · 说明事物要抓住特征 | [134／141](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/141.jpg) | 围绕特定读者选择技术说明和配图。 |
+| 遗产任务二 · 实地考察与模拟申请报告 | [136／143](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f64356a-8df7-4579-9400-e32c9a7f6718.t/zh-CN/1787023081439/transcode/image/143.jpg) | 把考察前中后安排成可回查的证据链。 |

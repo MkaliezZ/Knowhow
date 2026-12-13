@@ -251,3 +251,17 @@ NOAA 海洋服务署登记原文点名 GNOME 轨迹模型。选用同机构 Offi
 英国教育部网页由学校保存的同节分页复本。目标节的两段与英国教育部原网页一致，页脚标有原文网址。教育部的原发布载体是网页。 PDF文件第6页。原件无印刷页码，学校复本的页脚显示6/7。读出紧急响应、日常通信及带队人熟悉计划三项要求。
 
 [英国教育部发布的应急段落](https://www.gov.uk/government/publications/health-and-safety-on-educational-visits/health-and-safety-on-educational-visits#knowing-what-to-do-in-an-emergency)
+
+
+## 核对物种分布的边界和调查覆盖
+
+从「地理 → 高中 → 十二年级 → Environmental Evidence（Rubenstein 等原刊）」进入《Climate change and the global redistribution of biodiversity: substantial variation in empirical support for expected range shifts》，在对应活动完成基础题和迁移题。
+
+| 学习任务 | 原刊证据 | 固定页 |
+| --- | --- | --- |
+| 区分分布边界移动与边缘丰度变化 | 图2把分布区占据状况与丰度分列，分别示意前缘、后缘和中心的变化。 | [印刷第9页（PDF第9页）](https://link.springer.com/content/pdf/10.1186/s13750-023-00296-0.pdf#page=9) |
+| 区分南北半球调查覆盖与真实移动比例 | 图3a给出数据库记录按半球、生态系统等类别的构成。先确认饼图统计的是哪些记录，再解释覆盖是否均衡。 | [印刷第12页（PDF第12页）](https://link.springer.com/content/pdf/10.1186/s13750-023-00296-0.pdf#page=12) |
+
+这些题使用 Rubenstein 等人在《Environmental Evidence》2023 年发表的文章，以及明确标注的课堂模拟记录。
+
+[出版者文章页](https://link.springer.com/article/10.1186/s13750-023-00296-0) · [美国地质调查局书目](https://pubs.usgs.gov/publication/70242670)

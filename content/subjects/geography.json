@@ -24056,6 +24056,36 @@
             "geography.climate-warming-ecosystem-phenology-range-and-controls.r91-epa-phenology-p6-basic",
             "geography.climate-warming-ecosystem-phenology-range-and-controls.q4"
           ]
+        },
+        {
+          "name": "Environmental Evidence（Rubenstein 等原刊）",
+          "volume": "Climate change and the global redistribution of biodiversity: substantial variation in empirical support for expected range shifts",
+          "unit": "环境保护专题资料",
+          "chapter": "图2 分布变化类型 · 印刷第9页（PDF文件第9页） · 区分分布边界移动与边缘丰度变化",
+          "grade": 12,
+          "band": "高中",
+          "location": "印刷第9页（PDF文件第9页）。图2把占据状况变化和丰度变化分列，每列分别示意分布前缘、后缘和中心。图例将新增个体与新分布边界分别标记。两题的数值和调查记录为课堂示例。",
+          "reference": "https://link.springer.com/content/pdf/10.1186/s13750-023-00296-0.pdf#page=9",
+          "reader": "https://link.springer.com/article/10.1186/s13750-023-00296-0",
+          "diagnostic_questions": [
+            "geography.climate-warming-ecosystem-phenology-range-and-controls.r189-rubenstein-p9-boundary-abundance-basic",
+            "geography.climate-warming-ecosystem-phenology-range-and-controls.r189-rubenstein-p9-boundary-abundance-transfer"
+          ]
+        },
+        {
+          "name": "Environmental Evidence（Rubenstein 等原刊）",
+          "volume": "Climate change and the global redistribution of biodiversity: substantial variation in empirical support for expected range shifts",
+          "unit": "环境保护专题资料",
+          "chapter": "图3a 估计记录构成 · 印刷第12页（PDF文件第12页） · 区分南北半球调查覆盖与真实移动比例",
+          "grade": 12,
+          "band": "高中",
+          "location": "印刷第12页（PDF文件第12页）。图3a将数据库中分布移动估计记录分别按比较维度、参数、半球、生态系统与类群呈现。半球饼图的北半球占明显大多数，图中没有按半球报告支持移动的比例。迁移题用虚构计数。",
+          "reference": "https://link.springer.com/content/pdf/10.1186/s13750-023-00296-0.pdf#page=12",
+          "reader": "https://link.springer.com/article/10.1186/s13750-023-00296-0",
+          "diagnostic_questions": [
+            "geography.climate-warming-ecosystem-phenology-range-and-controls.r189-rubenstein-p12-hemisphere-coverage-basic",
+            "geography.climate-warming-ecosystem-phenology-range-and-controls.r189-rubenstein-p12-hemisphere-coverage-transfer"
+          ]
         }
       ]
     },
@@ -49841,6 +49871,12 @@
       "unlocks": "geography.read-aquaculture-choices-on-two-qualitative-axes",
       "strength": "helpful",
       "reason": "先读出捕捞与养殖各提供多少产品，再给养殖观点补上消费条件，另核对相应的环境观测。"
+    },
+    {
+      "prerequisite": "biology.species-richness-count-and-sampling-effort",
+      "unlocks": "geography.climate-warming-ecosystem-phenology-range-and-controls",
+      "strength": "helpful",
+      "reason": "把生物调查中统一面积、时段与观察方法的原则带入地理研究。先核对各半球和各样带的估计记录覆盖，再比较分布移动证据。"
     }
   ],
   "questions": [
@@ -118867,6 +118903,70 @@
       "hint": "共同的检测条件先保留，消费立场单独改变。",
       "feedback": "甲乙共有环境约束，差别落在需求方向。评价结果仍需查看水环境与供需观测，位置只表示观点结构。",
       "transfer": true
+    },
+    {
+      "id": "geography.climate-warming-ecosystem-phenology-range-and-controls.r189-rubenstein-p9-boundary-abundance-basic",
+      "topic": "geography.climate-warming-ecosystem-phenology-range-and-controls",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "参照图2，虚构调查在两个时期覆盖同一组样带。同一物种在分布前缘原有的三个样带内记录数增加，但边界以外的样带仍无记录。图2的哪种现象最接近？",
+      "options": [
+        "物种占据的前缘向外移动",
+        "前缘已占据范围内的丰度增加",
+        "分布后缘向前退缩"
+      ],
+      "correct": 1,
+      "hint": "把已有地点记录到更多个体和新地点出现记录分别判断。",
+      "feedback": "记录增加发生在原有分布前缘内部，当前资料支持这些样带的丰度增加。边界以外没有新增占据记录。"
+    },
+    {
+      "id": "geography.climate-warming-ecosystem-phenology-range-and-controls.r189-rubenstein-p9-boundary-abundance-transfer",
+      "topic": "geography.climate-warming-ecosystem-phenology-range-and-controls",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "两次虚构山地调查都覆盖同样的海拔样带，季节和记录方法一致。第一次确认物种分布在900—1500米，第二次在900—1700米，低处三个样带的记录数减少但仍有检出。按图2应怎样填调查摘要？",
+      "options": [
+        "高海拔前缘向上扩展，低处样带丰度减少；尚未记录到低海拔边界退缩",
+        "高、低两处边界都向上移动",
+        "只有高处丰度增加，第二次的最高记录仍是1500米"
+      ],
+      "correct": 0,
+      "hint": "先比较两次最低和最高的检出位置，再看同一地点的记录数。",
+      "feedback": "最高记录提高了200米，最低检出海拔仍是900米。低处记录数减少属于丰度变化，要判断低处边界退缩，需要低处原占据样带消失的可比证据。"
+    },
+    {
+      "id": "geography.climate-warming-ecosystem-phenology-range-and-controls.r189-rubenstein-p12-hemisphere-coverage-basic",
+      "topic": "geography.climate-warming-ecosystem-phenology-range-and-controls",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "图3a的半球饼图显示北半球扇区远大于南半球。只凭这幅饼图，可以怎样概括数据库？",
+      "options": [
+        "北半球物种发生移动的比例一定更高",
+        "数据库纳入的移动估计记录主要来自北半球",
+        "南半球现有物种数低于北半球"
+      ],
+      "correct": 1,
+      "hint": "读图注，确定扇区的分母是数据库中的哪类记录。",
+      "feedback": "这幅图描述纳入的估计记录来自哪里。要比较两半球物种移动比例，需有按半球可比的估计和结果。"
+    },
+    {
+      "id": "geography.climate-warming-ecosystem-phenology-range-and-controls.r189-rubenstein-p12-hemisphere-coverage-transfer",
+      "topic": "geography.climate-warming-ecosystem-phenology-range-and-controls",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "两份课堂模拟汇总使用同一移动判定标准。北半球90条估计中45条符合预期；南半球10条中6条符合预期。依据图3a的记录构成思路，哪项报告适当？",
+      "options": [
+        "北半球符合预期的条数是南半球的7.5倍，因此其物种更易移动",
+        "南半球60%的比率适用于所有南半球物种",
+        "样本内北半球是45/90，南半球是6/10；南半球记录少，应限制比较结论的外推"
+      ],
+      "correct": 2,
+      "hint": "分别用各半球的全部估计作分母，再看两组有多少估计记录。",
+      "feedback": "这个样本在北半球有50%、南半球有60%的估计符合预期。南半球只有10条估计，还要核对地区、类群和观测方式的覆盖，再判断结论能否外推。"
     }
   ]
 }
