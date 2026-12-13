@@ -1,6 +1,6 @@
 # 人教版八年级下册物理逐页选练
 
-选择物理、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。全册 91 个在库知识点各配一题基础题和一题迁移题，共涉及 83 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc)
+选择物理、初中、八年级、人教版（2022课标）、八年级下册，再选具体条目。全册 94 个在库知识点各配一题基础题和一题迁移题，共涉及 86 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 31 页比较滚动支承、油膜与气垫的减摩方式。第 50 页从模型水位比较挡板两侧压强，第 78 页根据最小可辨间距计算密度计标度杆面积上限。第 90 页由牵引输出功率反求力，第 120 页用有用功和总功记录检验负载与效率的关系。
 
@@ -145,3 +145,13 @@
 | [第 58 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/63.jpg) | 图 9.4–6 给出简易活塞式抽水机结构。展示交流要求用制成的模型抽水并比较运行。 | 用完整行程和用时分别评价模型抽水量 |
 | [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/65.jpg) | 图 9.5–3 表示机翼上下两侧相反方向的压力，教材将升力由压强差解释。 | 把模型分区的两侧压差换成有方向的合力 |
 | [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/71.jpg) | 原书实验第1步强调逐次增加浸入部分的体积，观察浮力读数。 | 用浮力读数的上升段和平台定位完全浸没 |
+
+## 从力学记录读形变和高差
+
+第 9 页区分卸载后的恢复、残余形变和断裂，第 10 页读细管液面变化，第 17 页用共同水平线求两处高差。
+
+| 印刷页 | 原书图文 | 学习活动 |
+| --- | --- | --- |
+| [第 9 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/14.jpg) | “材料的力学性能”介绍可恢复形变、不能恢复原状的形变及没有明显塑性形变的突然断裂。 | 用加载、卸载和断裂记录区分材料的三种表现 |
+| [第 10 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/15.jpg) | 图 7.2-5 利用细管中水面标记显示肉眼难辨的容器形变。 | 用细管液柱和对照记录判读容器的微小形变 |
+| [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/22.jpg) | 图 7-4 用水面确定共同水平视线，以两边立尺的示数测相对高度。 | 用共同水平视线反算并接续两地高差 |

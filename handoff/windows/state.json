@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_study_interpretation_mass_and_seismic_evidence",
+  "latest_verified_batch": "extend_fraction_percentage_and_force_measurement_practice",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -89473,8 +89473,211 @@
       }
     }
   },
+  "extend_fraction_percentage_and_force_measurement_practice": {
+    "baseline_commit": "752cfd957dcfcbd92937fce73c3a7c2c0fcfade3",
+    "previous": {
+      "topics": 25017,
+      "diagnostic_questions": 134734,
+      "links": 36664,
+      "cross_subject_links": 6144
+    },
+    "current": {
+      "topics": 25025,
+      "diagnostic_questions": 134750,
+      "links": 36680,
+      "cross_subject_links": 6152
+    },
+    "activities": 8,
+    "scope": "人教六上数学、人教八下物理。",
+    "priority_nine": {
+      "topics": 8989,
+      "paired": 8989,
+      "diagnostic_questions": 100343
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1551,
+      "diagnostic_questions": 7339
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1489,
+    "strict_book_gaps_after": 1489,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 126,
+      "other_eight": 1363
+    },
+    "sources": {
+      "math": {
+        "proof": {
+          "freeze": "fbccc78b7e30f794edddcf75cc05fec227a136a9c413f2fad5600a8f10d46aa3",
+          "append": "95678af2749fd888d8a12760823d32f29f777daacb14cae5742dc093770fce6b",
+          "verified": "8aa93bf5739faea8b606927ab848ea085f6db9ee4f164a658ee524fc01e4503e",
+          "activities": 5,
+          "new_questions": 10,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/34.jpg",
+            "printed_page": 29,
+            "file_page": 34,
+            "sha256": "7d04bf32a00c6a3ece37b0778bdf818c21349a36537de062a2ad7b269fa702fb"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/103.jpg",
+            "printed_page": 98,
+            "file_page": 103,
+            "sha256": "3156dfb9f681a48decacdf0d753f6e1fed60d600a45ad32cc0277d7dd7359029"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/114.jpg",
+            "printed_page": 109,
+            "file_page": 114,
+            "sha256": "2d3ac5ca0161c7695b35852c277e1fd886faeb18674667ce447f99bf2b2a6ac5"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/117.jpg",
+            "printed_page": 112,
+            "file_page": 117,
+            "sha256": "008cd50c6400117823da42d32f6561fe7bbed60dcf00891db2f45b29b3a3350d"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/118.jpg",
+            "printed_page": 113,
+            "file_page": 118,
+            "sha256": "ded4f5c8bf9961b04fec71e61d022b4fc38567caeaa7ec2f9444b8fb05ffb034"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "人教版（2022课标）",
+            "volume": "六年级上册",
+            "registered_topics": 62,
+            "observation_only": 0,
+            "with_page_reference": 62,
+            "with_page_anchored_practice": 62,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 10,
+        "cross_subject_links": 5
+      },
+      "physics": {
+        "proof": {
+          "freeze": "f06c4b459a2945399192200cabac387646338c5ab0a04b50c9a2c19e2355a3b9",
+          "append": "bb754b8fc278774aaefa700a5067c53afb9cdeb5a80c52738f03a48fdcda9eea",
+          "verified": "a11941e067460a53eedc55fd7fc3545cfe413c4981e4d279d6813ac346917717",
+          "activities": 3,
+          "new_questions": 6,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/14.jpg",
+            "printed_page": 9,
+            "file_page": 14,
+            "sha256": "a18692160124cfc8e576a5c37204aa117552a0d38423c2ece8d4bc430d18ac08"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/15.jpg",
+            "printed_page": 10,
+            "file_page": 15,
+            "sha256": "94a4a1adb23416df961bbc04fcef9a6e697527789bf97d6de0a6e0e69afe9876"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/22.jpg",
+            "printed_page": 17,
+            "file_page": 22,
+            "sha256": "92b1ac647ad91a08506d395d11c1fcba323bd737d9221f0d3cad4d7c7f2e592f"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "物理",
+            "edition": "人教版（2022课标）",
+            "volume": "八年级下册",
+            "registered_topics": 94,
+            "observation_only": 0,
+            "with_page_reference": 94,
+            "with_page_anchored_practice": 94,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 6,
+        "cross_subject_links": 3
+      }
+    },
+    "new_topics": 8,
+    "new_questions": 16,
+    "new_links": 16,
+    "cross_subject_links": 8,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 16
+    },
+    "retained_source_scope": "课内活动对应国家平台同版原页。",
+    "verification": {
+      "release_sha256": "248c7287ada6320e61c296f37cb4666f894e9576ffb3177696019f1b49ec8471",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 162,
+        "interrupted": 8,
+        "edges": 16,
+        "activities": 8,
+        "correct_grades": 32,
+        "incorrect_grades_with_feedback": 16,
+        "completed_corrected_retries": 8,
+        "resumed_after_restart": 8,
+        "browser_graded": 16,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 8,
+        "browser_history_resumed": 8,
+        "separate_platform_and_direct_url": 8,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 8,
+        "grades": 16,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 0,
+        "proof_sha256": "4c3927845c3db53a7ffcb3721865ad2bb9e5a98fff92e93d62ddd6c764b30abe"
+      },
+      "sqlite_completed": 32,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r173-qa-run-20261212-224427-970596\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 16,
+      "cross_subject_browser_checks": 8,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 8,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,981 个知识点，8,981 个已有同页基础和迁移题。按版本和册次计，九科仍有 126 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,989 个知识点，8,989 个已有同页基础和迁移题。按版本和册次计，九科仍有 126 处待配，其余八科另有 917 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

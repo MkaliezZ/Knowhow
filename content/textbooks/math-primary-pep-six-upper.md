@@ -1,6 +1,6 @@
 # 人教版数学六年级上册原页选练
 
-本册 57 个已登记知识点有 58 个可按原页选择的题组，定位到 46 个不同印刷页，共使用 114 道不同的基础题与迁移题。
+本册有 62 个可以按原页选练的知识点，共 63 个题组、124 道不同的基础题与迁移题，分布在 51 个印刷页。
 
 在学习页选择「数学 → 小学 → 6 年级 → 人教版（2022课标） → 六年级上册」，再按活动标题选择知识点。下表的印刷页比书影图序小 5。 [国家中小学智慧教育平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc)
 
@@ -110,6 +110,16 @@
 | --- | --- | --- |
 | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/111.jpg) | 把除以非零分数变成乘它的倒数并乘回校验 | 从学期末整理的乘除法关系回查分数除法的结果。 |
 | [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/115.jpg) | 用各组人数算方案的总支持率并核对门槛 | 将各组支持百分比还原成人数，比较方案的全体门槛和分组条件。 |
+
+## 分数与百分数原页补练
+
+| 印刷页 | 原书栏目 | 练习任务 |
+| --- | --- | --- |
+| [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/34.jpg) | 练习五 · 拓展提升第9题 | 逐次乘保留分率并找出首次低于高度门槛的次数。 |
+| [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/103.jpg) | 整理和复习 · 单元收获 | 根据分子是否属于分母所指总体判断百分率能否超过100%。 |
+| [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/114.jpg) | 应用提升第1题 · 刘徽的分数除法 | 把两个分数改写成同一分数单位后用份数相除。 |
+| [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/117.jpg) | 练习十九 · 第8题 | 用同一烘干前质量核算干物和失水比例。 |
+| [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/118.jpg) | 练习十九 · 第13题 | 用可用容量判断文件能否存下，并从进度估计复制余时。 |
 
 ## 课堂实作
 

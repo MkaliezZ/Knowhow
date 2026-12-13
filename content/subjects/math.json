@@ -126600,6 +126600,156 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction",
+      "title": "逐次乘保留分率并找出首次低于高度门槛的次数",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "分数乘法",
+      "section": "分数乘法 · 连续保留",
+      "goal": "在每次相对上一次保留固定分率的模型中逐次求高度，比较门槛两侧的相邻记录。",
+      "explanation": "如果每次下降上一高度的某个分率，每次都把上次高度乘以余下的分率。要找首次低于门槛的一次，可依次记录高度，直到第一次符合给定的不等式。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "分数乘法",
+          "chapter": "练习五 · 拓展提升第9题 · 连续回弹与首次低于门槛",
+          "location": "印刷第 29 页（国家平台第 34 图）。练习第9题给球的释放高度，说明每次弹起的高度都比前一次降低相同分率，要求计算第三次弹起的高度。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/34.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction.r173-basic",
+            "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction.r173-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role",
+      "title": "根据分子是否属于分母所指总体判断百分率能否超过100%",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "百分数",
+      "section": "百分数 · 分母与可行范围",
+      "goal": "先写出百分率所用的分子和分母，区分同一总体中的子集比例与相对旧基准的增长。",
+      "explanation": "若分子在同一个非空总体内且每个对象最多计一次，它不会超过分母。增长率以原量为分母，增长量可能超过原量。给超过100%的记录判错前，先确认其指标和统计口径。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "百分数",
+          "chapter": "整理和复习 · 单元收获 · 按分母关系审查百分率上限",
+          "location": "印刷第 98 页（国家平台第 103 图）。单元回顾将增长率和发芽率并列，指出它们能否超过100%取决于所表示的不同数量关系。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/103.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role.r173-basic",
+            "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role.r173-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit",
+      "title": "把两个分数改写成同一分数单位后用份数相除",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "复习与关联",
+      "section": "分数除法 · 等分单位",
+      "goal": "先将被除数与除数通分，再说明小份同样大时，商等于两者分子之比。",
+      "explanation": "把两量改用同样的小份来数，再求被除数有几个除数那么多。小份大小相同，求比值时可以只比份数。除数必须非零。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "复习与关联",
+          "chapter": "应用提升第1题 · 刘徽的分数除法 · 先通分成同样大小的小份再相除",
+          "location": "印刷第 109 页（国家平台第 114 图）。应用提升第1题用刘徽的方法分别演示两个分数相除、整数除以分数。两个数先改用相同分母，再将分子相除，最后用字母式概括。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/114.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit.r173-basic",
+            "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit.r173-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass",
+      "title": "用同一烘干前质量核算干物和失水比例",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "复习与关联",
+      "section": "百分数 · 部分与整体",
+      "goal": "用烘干前后质量分别求样品干物和失水比例，比较不同样品时区别失水质量与含水率。",
+      "explanation": "题设给定水分全部除去且其他成分质量不变时，烘干前后差值就是原样含有的水量。干物和水都是原样品的一部分，所以两者都除以烘干前质量，互补成100%。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "复习与关联",
+          "chapter": "练习十九 · 第8题 · 用烘干前质量同时核算干物与失水比例",
+          "location": "印刷第 112 页（国家平台第 117 图）。第8题给出一份小麦的烘干前后质量，分别列出烘干率和含水率公式，两式的分母均为烘干前质量。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/117.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass.r173-basic",
+            "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass.r173-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress",
+      "title": "用可用容量判断文件能否存下，并从进度估计复制余时",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "复习与关联",
+      "section": "百分数 · 存储与传输",
+      "goal": "把容量与已用比例换算为可用空间，在题设匀速时用已完成进度和用时反求余时。",
+      "explanation": "用总容量扣掉已经占用的空间，再和文件大小比较。用已用比例时先乘总容量得到已用空间。在复制速度相同的模型中，总时长乘已完成比例等于已用时长。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "复习与关联",
+          "chapter": "练习十九 · 第13题 · 核对存储余量与恒速复制余时",
+          "location": "印刷第 113 页（国家平台第 118 图）。第13题并列两块U盘的总量与已用情况，一块以容量给出，另一块以比例给出。之后根据题给复制进度与已用时间估计剩余时间。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/118.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress.r173-basic",
+            "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress.r173-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -160742,6 +160892,66 @@
       "unlocks": "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass",
       "strength": "helpful",
       "reason": "悬挂观察可以检验载荷分布如何影响重心。对细杆把各处的质量与位置分别计入两个积分，就可算出并检查重心偏向。"
+    },
+    {
+      "prerequisite": "math.multiply-fraction-of",
+      "unlocks": "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction",
+      "strength": "helpful",
+      "reason": "先解释求上一次高度的几分之几，再用同样的乘法更新每一跳并检查首次过线。"
+    },
+    {
+      "prerequisite": "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction",
+      "unlocks": "physics.account-for-initial-kinetic-energy-when-a-ball-rebounds-above-its-release-height",
+      "strength": "helpful",
+      "reason": "连续回弹的比例模型要统一高度基准。真实观测不符合题设留存比例时，可以进一步检查初动能与每次碰撞损失。"
+    },
+    {
+      "prerequisite": "math.percent-original-price",
+      "unlocks": "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role",
+      "strength": "helpful",
+      "reason": "先写明百分数比较的整体，再分别检查整体内子集比例和相对原量增幅的上限。"
+    },
+    {
+      "prerequisite": "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role",
+      "unlocks": "biology.germination-vigor-sample-rate",
+      "strength": "helpful",
+      "reason": "同一批有效试验中的发芽数是试验总数的子集。核查百分率的分母和上限能够发现重复计数或混入另一批样本。"
+    },
+    {
+      "prerequisite": "math.fraction-division-units",
+      "unlocks": "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit",
+      "strength": "helpful",
+      "reason": "先区分有多少份与每份多大，再把两个不同分母的分数改用同一小份计数。"
+    },
+    {
+      "prerequisite": "it.algorithm-make-each-step-executable",
+      "unlocks": "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit",
+      "strength": "helpful",
+      "reason": "把分数相除的同单位算法写成可执行步骤时，要给共同单位、被除数份数、除数份数和停止条件。"
+    },
+    {
+      "prerequisite": "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role",
+      "unlocks": "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass",
+      "strength": "helpful",
+      "reason": "先按组成份额核查百分率，再用原样质量为共同分母检验干物和水所占份额是否加成100%。"
+    },
+    {
+      "prerequisite": "science.soil-water-retention-after-drain",
+      "unlocks": "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass",
+      "strength": "helpful",
+      "reason": "比较土样沥水前后的质量需核对流失的部分。在题设完全除去水分的谷物称量中，质量差可用来估计原样水量，再统一以各自原样为比较基准。"
+    },
+    {
+      "prerequisite": "math.fraction-known-part-recover-referent-whole",
+      "unlocks": "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress",
+      "strength": "helpful",
+      "reason": "由已完成比例和已用时间反推出全程时长，再扣减已用时长检验复制的余时。"
+    },
+    {
+      "prerequisite": "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress",
+      "unlocks": "it.distinguish-cloud-computation-from-file-storage",
+      "strength": "helpful",
+      "reason": "文件任务同时有可用空间和传输进度两种记录。先区分占用空间与完成复制所需时间，有助于追踪本地或远端的存储和处理步骤。"
     }
   ],
   "questions": [
@@ -479799,6 +480009,166 @@
       "correct": 2,
       "hint": "新位置是旧位置减去 2 cm。把这一变化计入每小段的一阶矩，然后再除以不变的总质量。",
       "feedback": "每小段的位置减 2 cm，因此一阶矩减少 2×12＝24 g·cm，得到 21 g·cm。质心新坐标为 21/12＝7/4 cm，与旧坐标相差 2 cm。"
+    },
+    {
+      "id": "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction.r173-basic",
+      "topic": "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一个玩具球从 18 分米高处松手。把释放高度记为第 0 次，此后每次弹起的高度是上一高度的 2/3。第三次弹起有多高？",
+      "options": [
+        "4/3 分米。",
+        "6 分米。",
+        "8 分米。",
+        "16/3 分米。"
+      ],
+      "correct": 3,
+      "hint": "把 18 分米作为释放高度。每进行一次回弹，就在上一次结果上乘一个 2/3。",
+      "feedback": "前三次高度依次为 12、8、16/3 分米。第三次是在 8 分米的基础上再乘 2/3。"
+    },
+    {
+      "id": "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction.r173-transfer",
+      "topic": "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "另一组模型的释放高度为 32 厘米，每次回弹都会达到前一高度的 3/4。只从第一次回弹开始数，第几次回弹高度首次严格低于 10 厘米？",
+      "options": [
+        "第 4 次。",
+        "第 5 次。",
+        "第 6 次。",
+        "第 3 次。"
+      ],
+      "correct": 1,
+      "hint": "依次乘 3/4，核对最后一次仍达到 10 厘米的记录和它下一次的记录。",
+      "feedback": "前三次为 24、18、13.5 厘米。第四次为 10.125 厘米，仍大于 10。第五次为 7.59375 厘米，首次低于门槛。"
+    },
+    {
+      "id": "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role.r173-basic",
+      "topic": "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "实践记录甲写 30 粒种子中有 27 粒发芽。记录乙写某书架的藏书从 24 本增至 54 本。哪组百分数和解释与记录相符？",
+      "options": [
+        "发芽率 90%，藏书增长率 125%。增长量可以大于原量。",
+        "发芽率 111%，藏书增长率 125%。两个指标都可以超过100%。",
+        "发芽率 90%，藏书增长率 225%。增长率就是新数量除以旧数量。",
+        "发芽率 90%，藏书增长率最多 100%。百分数都有100%的上限。"
+      ],
+      "correct": 0,
+      "hint": "发芽率分母是试验种子数，增长率分子是增加的数量，分母是原数量。",
+      "feedback": "27÷30＝90%。增加了54−24＝30本，30÷24＝125%。试验发芽数属于试验种子，增加的书本数则可以超过原有书本数。"
+    },
+    {
+      "id": "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role.r173-transfer",
+      "topic": "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "活动表写着“检查80件校服，其中83件合格，每件最多登记一次”。另一份表写着“社团从原有50人增加到110人，比原来增加120%”。应给出哪条核查意见？",
+      "options": [
+        "两表都正常，两个指标都可超过100%。",
+        "两表都需改，任何以百分数表示的指标都不得超过100%。",
+        "校服表需回查件数。社团增量60人相对于原来50人，120%可以成立。",
+        "只核查社团表，校服的合格率可以把未检查的件数算在分子里。"
+      ],
+      "correct": 2,
+      "hint": "判断分子计入的对象是否都在分母所指的那一组里。",
+      "feedback": "同一批80件校服最多有80件合格，83需要回查。社团以原有50人为基准，增加60人，因此增长率为120%。"
+    },
+    {
+      "id": "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit.r173-basic",
+      "topic": "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "计算 3/4÷5/6。若把两个数都改写成若干个 1/12，应该怎样算？",
+      "options": [
+        "3/4 是 9 个 1/12，5/6 是 10 个 1/12，因此算 10÷9。",
+        "把两数的分子各加 12，再求比值。",
+        "3/4 是 9 个 1/12，5/6 是 10 个 1/12，因此算 9÷10。",
+        "把两个分子相加，再除以 12。"
+      ],
+      "correct": 2,
+      "hint": "通分后，每一小份都是 1/12。将被除数的份数放在除号前。",
+      "feedback": "两数改写为 9/12 和 10/12。共同的分数单位抵消，计算 9÷10，商是 9/10。"
+    },
+    {
+      "id": "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit.r173-transfer",
+      "topic": "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一段彩绳长 7/10 米，每份标准长 3/8 米。只比较长度，彩绳是标准长度的多少倍？小明用 1/40 米作小单位，哪个计算保留了两者的真实长度？",
+      "options": [
+        "28÷15＝28/15 倍。",
+        "15÷28＝15/28 倍。",
+        "7÷3＝7/3 倍。",
+        "28÷40＝7/10 倍。"
+      ],
+      "correct": 0,
+      "hint": "求 7/10 米和 3/8 米各有多少个 1/40 米，再比两者的份数。",
+      "feedback": "彩绳相当于 28 个小单位，标准长度相当于 15 个小单位，因此彩绳是标准长度的 28/15 倍。"
+    },
+    {
+      "id": "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass.r173-basic",
+      "topic": "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一份课堂谷物样品烘干前 600 克，烘干后 510 克。水分已全部除去，其他成分质量不变。干物质量和失水质量各占烘干前质量的百分之几？",
+      "options": [
+        "干物 85%，失水约 17.6%。",
+        "干物 85%，失水 15%。",
+        "干物 15%，失水 85%。",
+        "干物 100%，失水 15%。"
+      ],
+      "correct": 1,
+      "hint": "先求失掉的质量，再把两部分分别和烘干前的 600 克比较。",
+      "feedback": "干物为 510 克，失水为 90 克。510÷600＝85%，90÷600＝15%，两率之和为100%。"
+    },
+    {
+      "id": "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass.r173-transfer",
+      "topic": "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "水分已全部除去，其他成分质量不变。样品甲从 400 克降到 320 克，样品乙从 600 克降到 510 克。哪项同时正确比较了失水质量和原样含水率？",
+      "options": [
+        "甲失水质量和含水率都较高。",
+        "乙失水质量和含水率都较高。",
+        "两份的含水率相同，乙的失水质量较高。",
+        "乙的失水质量较高，甲的含水率较高。"
+      ],
+      "correct": 3,
+      "hint": "用烘干前后的差比较失水质量，再用各自烘干前的质量作分母比较含水率。",
+      "feedback": "甲失水80克，占400克的20%。乙失水90克，占600克的15%。乙失水更多，甲在原样中的水所占比例更高。"
+    },
+    {
+      "id": "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress.r173-basic",
+      "topic": "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "同用 GB 作单位。甲盘总容量 8 GB，已用 6.8 GB。乙盘总容量 12 GB，已用 80%。在空余量足够且无其他限制时，大小为 2 GB 的文件可以存到哪块盘？",
+      "options": [
+        "只有甲，甲盘可用 6.8 GB。",
+        "两块都可以，两块的总容量都超过 2 GB。",
+        "只有乙，甲盘可用 1.2 GB，乙盘可用 2.4 GB。",
+        "两块都不行，乙盘可用 0.8 GB。"
+      ],
+      "correct": 2,
+      "hint": "容量已用值和已用百分比都要换成剩余的 GB，再与 2 GB 比。",
+      "feedback": "甲剩 8−6.8＝1.2 GB。乙剩 12×(1−80%)＝2.4 GB。只有乙的可用量达到 2 GB。"
+    },
+    {
+      "id": "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress.r173-transfer",
+      "topic": "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一个盘容量为 20 GB，复制开始前已用 70%。要复制的文件是 4.5 GB。假设盘只受剩余容量限制，复制速度保持不变，36 秒时进度为 60%。哪项正确？",
+      "options": [
+        "原可用 6 GB，文件放得下，还需 24 秒。",
+        "原可用 6 GB，文件放得下，还需 60 秒。",
+        "原可用 14 GB，文件放得下，还需 24 秒。",
+        "原可用 6 GB，文件放得下，还需 40 秒。"
+      ],
+      "correct": 0,
+      "hint": "先求未用容量。用 36 秒除以 60% 得总时长，再扣除 36 秒。",
+      "feedback": "盘的可用量是 20×30%＝6 GB，足够存 4.5 GB。总时长 36÷60%＝60 秒，余下 24 秒。"
     }
   ]
 }
