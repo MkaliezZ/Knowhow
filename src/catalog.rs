@@ -2744,7 +2744,7 @@ mod tests {
                     else {
                         continue;
                     };
-                    let Some((lesson, _)) = entry
+                    let Some((lesson, activity)) = entry
                         .chapter
                         .as_deref()
                         .and_then(|title| title.split_once(" · "))
@@ -2760,9 +2760,17 @@ mod tests {
                     let number: usize = number.parse().unwrap();
                     let file_page: u16 = source_page.parse().unwrap();
                     let page = file_page.checked_sub(offset).unwrap();
-                    let approved_placement = entry.location.strip_prefix("2024 年审核通过 · ");
-                    let location = approved_placement.unwrap_or(&entry.location);
-                    assert!(page > 0 && location.starts_with(&format!("印刷第 {page} 页")));
+                    let review_label = entry.location.strip_prefix("2024 年审核通过 · ");
+                    let location = review_label.unwrap_or(&entry.location).replace(' ', "");
+                    let folio = format!("印刷第{page}页");
+                    assert!(
+                        page > 0 && location.starts_with(&folio),
+                        "{volume} {lesson} 原页定位不一致: {location}, {source_page}"
+                    );
+                    let has_page_activity = activity
+                        .split_once(" · ")
+                        .is_some_and(|(label, _)| label.replace(' ', "") == folio);
+                    let scoped_placement = review_label.is_some() || has_page_activity;
                     assert!(
                         entry
                             .reader
@@ -2776,7 +2784,7 @@ mod tests {
                         let q = &graph.questions[id];
                         assert_eq!(q.topic, topic.id);
                         assert!(!q.preview && q.transfer == role);
-                        if approved_placement.is_some() {
+                        if scoped_placement {
                             assert!(
                                 q.textbook_only,
                                 "{volume} {lesson} 补配题仅应出现在指定原页入口"
@@ -2791,7 +2799,7 @@ mod tests {
                             {
                                 return false;
                             }
-                            if approved_placement.is_some() {
+                            if scoped_placement {
                                 return old.unit == entry.unit
                                     && old.chapter != entry.chapter
                                     && !old.diagnostic_questions.contains(basic)
