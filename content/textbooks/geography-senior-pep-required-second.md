@@ -1,6 +1,6 @@
 # 人教版地理必修第二册原页选练
 
-本册 51 个已登记知识点有 52 个可按原页选择的题组，定位到 38 个不同印刷页，共使用 104 道不同的基础题与迁移题。
+本册 61 个已登记知识点有 62 个可按原页选择的题组，定位到 46 个不同印刷页，共使用 124 道不同的基础题与迁移题。
 
 在学习页选择「地理 → 高中 → 10 年级 → 人教版（普通高中） → 必修第二册」，再按活动标题选择知识点。下表的印刷页比书影图序小 5。 [国家中小学智慧教育平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8452d2cf-1a23-4656-84b9-26616cbd2eff&catalogType=tchMaterial&subCatalog=dzjc)
 
@@ -17,6 +17,23 @@
 | [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8452d2cf-1a23-4656-84b9-26616cbd2eff.t/zh-CN/1787023154905/transcode/image/22.jpg) | 按限制资源测算条件性承载人口 | 第一章 人口 · 第三节 人口容量 · 按限制资源测算条件性承载人口 |
 | [第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8452d2cf-1a23-4656-84b9-26616cbd2eff.t/zh-CN/1787023154905/transcode/image/23.jpg) | 按生活质量和生态条件区分人口合理容量与承载上限 | 第一章 人口 · 第三节 人口容量 · 按生活质量和生态条件区分人口合理容量与承载上限 |
 | [第 22 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8452d2cf-1a23-4656-84b9-26616cbd2eff.t/zh-CN/1787023154905/transcode/image/27.jpg) | 用常住地与出行时段评价流动就业家庭的服务可达性 | 第一章 人口 · 问题研究 如何看待农民工现象 · 用常住地与出行时段评价流动就业家庭的服务可达性 |
+
+### 人口图表和迁移证据选练
+
+新增 10 组活动。统计情境及样例数字由题目另给。
+
+| 原页印刷页／文件页 | 所在栏目 | 学习任务 |
+| --- | --- | --- |
+| [3／8](https://jks-ai.bdfz.net/pdf/8452d2cf-1a23-4656-84b9-26616cbd2eff#page=8) | 第一节 人口分布 | 从人口密度设色中保留区间与无人区图例 |
+| [6／11](https://jks-ai.bdfz.net/pdf/8452d2cf-1a23-4656-84b9-26616cbd2eff#page=11) | 第一节 人口分布 | 借共同定位点对应芬兰人口、气候和地形三幅图 |
+| [7／12](https://jks-ai.bdfz.net/pdf/8452d2cf-1a23-4656-84b9-26616cbd2eff#page=12) | 第一节 人口分布 | 读县级历史人口点图时查点值与资料覆盖 |
+| [8／13](https://jks-ai.bdfz.net/pdf/8452d2cf-1a23-4656-84b9-26616cbd2eff#page=13) | 第二节 人口迁移 | 从春运客运记录区分出行人次、人数与长期迁居 |
+| [11／16](https://jks-ai.bdfz.net/pdf/8452d2cf-1a23-4656-84b9-26616cbd2eff#page=16) | 第二节 人口迁移 | 用纪念雕像和同期记录分别解释迁移背景与规模 |
+| [12／17](https://jks-ai.bdfz.net/pdf/8452d2cf-1a23-4656-84b9-26616cbd2eff#page=17) | 第二节 人口迁移 | 从多期人口迁移图为箭头补齐时期、起点和终点 |
+| [14／19](https://jks-ai.bdfz.net/pdf/8452d2cf-1a23-4656-84b9-26616cbd2eff#page=19) | 第二节 人口迁移 | 从案例区分外籍居民占比和外籍劳动者数量 |
+| [15／20](https://jks-ai.bdfz.net/pdf/8452d2cf-1a23-4656-84b9-26616cbd2eff#page=20) | 第二节 人口迁移 | 按省外迁入图的统计边界判定哪些流动可读取 |
+| [20／25](https://jks-ai.bdfz.net/pdf/8452d2cf-1a23-4656-84b9-26616cbd2eff#page=25) | 第三节 人口容量 | 用同一年龄界线和总人口计算年龄结构比重 |
+| [22／27](https://jks-ai.bdfz.net/pdf/8452d2cf-1a23-4656-84b9-26616cbd2eff#page=27) | 问题研究 如何看待农民工现象 | 用返乡创业档案区分资源条件、项目计划和已发生的本地就业 |
 
 ## 第二章 乡村和城镇
 

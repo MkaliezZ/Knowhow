@@ -1,6 +1,6 @@
 # 人教版《生物与环境》逐页选练
 
-选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 102 个知识点都有本册基础题与迁移题，合计 110 组、219 道不同的题，分布在 78 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
+选择生物、高中、高二和本册后，可按章节或题组名称进入练习。当前登记的 112 个知识点都有本册基础题与迁移题，合计 120 组、239 道不同的题，分布在 82 个教材页面。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=825baab7-f0ea-4a90-9b4a-513f338e2484&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 34 页分辨动物借活动时段调温与通过排泄节水的两条途径。第 107 页把矿区幼苗成活记录与下游水质监测分别用于判断复绿和隔离效果。
 
@@ -87,6 +87,23 @@
 | [第 76 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=85) | 用干扰梯度和返程数据检验生态恢复的阈值线索 | 对照抵抗与恢复的过程，用题给梯度检验恢复阈值。 |
 | [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/86.jpg) | 区分林下物种丰富度记录与乔木密度的归因 | 对照桉树密度与林下两层的物种记录，区分已有计数和只有变化方向的资料。 |
 | [第 78 页](https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=87) | 用生态缸模型区分边界的物质封闭与能量开放 | 标出生态缸的物质和能量边界。 |
+
+## 生态系统中的流量、存量与变化记录
+
+选择生物、高中、高二和本册，再按表中的活动名选练。题目用虚构纸面资料，练习读结构图、能量和碳收支以及同季观察记录。
+
+| 教材栏目 | 印刷页／国家平台图号 | 选练活动 | 原页依据 |
+| --- | --- | --- | --- |
+| 第1节 生态系统的结构 | [50／59](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/59.jpg) | 按图例检查食物关系图未记录的去向 | 页上把食物链之外的组成纳入结构建模，并给出含多个组分及输入、输出的空框图。用题给图例审阅一张有意简化的结构图。 |
+| 第2节 生态系统的能量流动 | [54／63](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/63.jpg) | 用期初、期末与期间输入核对能量记录 | 页下的研究思路把个体或种群画成整体，在图中分列能量进入、体内储存与散失。练习明确区分指定时点的量和两时点之间的量。 |
+| 第2节 生态系统的能量流动 | [57／66](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/66.jpg) | 从总保留比例反推某一级的传递比例 | 页首将沿多个营养级传递与能量逐级减少联系起来。练习给出虚构前后两级的对应数据，检查整段比例与相邻级比例能否互相核算。 |
+| 第2节 生态系统的能量流动 | [58／67](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/67.jpg) | 分别比较生物量快照和同期新增生物量 | 页上询问生物量金字塔何时可能倒置，图3-8把单位面积干重和单位面积个体数分开。练习另列同期新增干重，保持组别、面积和时段可回查。 |
+| 第2节 生态系统的能量流动 | [60／69](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/69.jpg) | 按来源分别核算就地生产与外部输入 | 页上能量图解提示标出流经种群的环节，练习图将作物、不同取食者与饲料流向分别标记。题给虚构记录独立列出来路。 |
+| 第3节 生态系统的物质循环 | [61／70](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/70.jpg) | 根据同龄自然记录审阅残留外形证据 | 页首荒漠胡杨案例用树木死亡后仍保持可辨外形的现象引入物质循环。题给照片登记只支持所记录的可见外形和历时。 |
+| 第3节 生态系统的物质循环 | [62／71](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/71.jpg) | 区分双向碳流量与带方向的净碳流 | 本页的图3-10与讨论要求用方框和箭头表达生物和环境之间的碳转移。练习给定同一时段的一对相反向箭头，保留毛流量和净流量两个口径。 |
+| 第3节 生态系统的物质循环 | [65／74](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/74.jpg) | 用配对记录检查相同碳转移量对应的能量 | 页首在同一段落说明物质是能量的载体，并分别描述能量流动和物质循环。练习围绕虚构配对数据，要求分单位记账。 |
+| 第5节 生态系统的稳定性 | [74／83](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/83.jpg) | 用同季连续记录区分季节波动与持续漂移 | 正文以一定时间内的有机物生产量说明生态平衡可以有波动。题中用给定同季时序核对周期性变化和持续的同向改变。 |
+| 章末复习与提高 | [80／89](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/825baab7-f0ea-4a90-9b4a-513f338e2484.t/zh-CN/1787023133704/transcode/image/89.jpg) | 用同一河段的参照值定位下降与回升范围 | 章末复习右侧曲线以河流方向为横向线索，设置多个空间标记并用多条相对量曲线解释不同河段。题中使用另一套虚构记录，只读位置和参照。 |
 
 ## 第4章 人与环境
 
