@@ -1,6 +1,6 @@
 # 人教版数学六年级上册原页选练
 
-本册有 62 个可以按原页选练的知识点，共 63 个题组、124 道不同的基础题与迁移题，分布在 51 个印刷页。
+本册有 66 个可以按原页选练的知识点，共 67 个题组、132 道不同的基础题与迁移题，分布在 55 个印刷页。
 
 在学习页选择「数学 → 小学 → 6 年级 → 人教版（2022课标） → 六年级上册」，再按活动标题选择知识点。下表的印刷页比书影图序小 5。 [国家中小学智慧教育平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc)
 
@@ -60,6 +60,7 @@
 | [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/55.jpg) | 从半径到直径 | 对折一个圆，核对同一圆中半径和直径的倍数关系。 |
 | [第 50 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/55.jpg) | 用两次不同方向的对折找出纸圆的圆心 | 让圆边完全重合，利用两条不同直径的交点定位圆心。 |
 | [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/56.jpg) | 从圆心角和边界认识扇形并比较同圆的两段弧 | 指出扇形的两条半径及圆弧，用同圆的圆心角比较相应弧。 |
+| [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/58.jpg) | 按每行和每列的整直径数还原贴边外框 | 从同径圆相切、两端贴边的条件得到整排内长，按行数和列数求紧贴圆的矩形内框尺寸。 |
 | [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/61.jpg) | 圆的周长 | 用几种圆形物品的周长与直径说明周长公式，再换算不同尺寸。 |
 | [第 56 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/61.jpg) | 用几个圆的周长与直径比值检验圆周率近似 | 对同一物件量直径和周长，再比较几个比值及测量误差。 |
 | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/64.jpg) | 分别计算半圆弧和半圆片的一整圈边界 | 描出半圆窗框的边界，分清沿弧的一段和横跨两端的直径。 |
@@ -67,9 +68,12 @@
 | [第 59 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/64.jpg) | 用直径与可用的最短宽度判断一个圆能否放下 | 从正方形纸片剪出尽可能大的圆，再把方法迁移到较短边受限的纸板。 |
 | [第 60 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/65.jpg) | 数整格和边界格给圆面积定上下界 | 以整格计下界，补上边界格计上界，再从两界之间取粗估。 |
 | [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/66.jpg) | 用扇形重排解释圆面积公式 | 把等分扇形交错拼排，分别认出近似长方形的长和高。 |
+| [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/67.jpg) | 用参照场地的面积表示旋转扫过的圆面有多大 | 由叶尖到转轴的距离求扫过的圆面面积，再除以参照场地面积，用相同的面积单位表达倍数。 |
 | [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/68.jpg) | 从外圆面积扣掉内圆面积求同心圆环面积 | 分别计算内圆和外圆的面积，将中间的空心部分扣掉。 |
 | [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/70.jpg) | 用共同直径算圆内方与圆外方的面积关系 | 找出内正方形对角线和外正方形边长的共同长度，再按三角形拼分面积。 |
 | [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/72.jpg) | 平移完全在圆片内的同大圆孔后核对剩余面积 | 检查圆孔是否完全位于外圆内，再用外圆面积扣孔面积比较。 |
+| [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/74.jpg) | 在直角建筑外角按墙长和活动半径确定可达区域 | 将长度限制转为圆盘，再扣去直角建筑占住的方向；先检查活动半径是否会越过相邻墙角。 |
+| [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/77.jpg) | 用外沿的单侧宽度求外半径并区分总面积和环带面积 | 从内圆直径和周围道路的等宽值求外半径，按问题指定的区域选择外圆面积或两圆面积差。 |
 
 ## 体育中的数学
 

@@ -80,3 +80,13 @@
 | [130](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/131.jpg) | 第27课 个人信息防泄露 | 分别检查设置、旧文件和共享副本 |
 | [133](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/134.jpg) | 第28课 数字版权要保护 | 逐件核对作者、出处和展示范围 |
 | [135](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/136.jpg) | 第28课 数字版权要保护 | 把相似提示交给来源和使用条件复核 |
+
+## 访问观察、归档与来源更正
+
+本册 9 个待配对的登记落点经两批取证均已配齐基础题和迁移题。本组只读虚构日志、归档卡和校园通知。转发更正沿用第21课的来源标注主题，另以第30课的核实活动作为练习入口。
+
+| 印刷页 | 原课 | 练习 |
+| --- | --- | --- |
+| [80](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/81.jpg) | 第15课 互联网实验齐发现 | 用模拟观察记录缩小访问异常的范围 |
+| [121](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/122.jpg) | 第25课 网络创新云服务 | 区分公开说明、加密副本和私有凭据 |
+| [143](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/144.jpg) | 第30课 网络生态建设好 | 循来源核实版本并把更正送到原受众 |

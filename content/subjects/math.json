@@ -126750,6 +126750,126 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows",
+      "title": "按每行和每列的整直径数还原贴边外框",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "圆",
+      "section": "圆 · 用一排相切圆还原外框尺寸",
+      "goal": "从同径圆相切、两端贴边的条件得到整排内长，按行数和列数求紧贴圆的矩形内框尺寸。",
+      "explanation": "将圆心连成直线。两端各有一个半径，相邻圆心相距一个直径，所以紧贴一排圆的两边相距这一排的直径总长。紧贴各行各列的矩形须分别数两个方向。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "圆",
+          "chapter": "练习十 · 第9题 · 用一排相切圆还原外框尺寸",
+          "location": "印刷第 53 页（国家平台第 58 图）。第9题画出三个同径圆排成一行、相邻相切并贴住长方形四边，要求由长边倒推直径和长方形周长。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/58.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows.r181-circle-basic",
+            "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows.r181-circle-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing",
+      "title": "用参照场地的面积表示旋转扫过的圆面有多大",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "圆",
+      "section": "圆 · 用参照场地说明扫过圆面的大小",
+      "goal": "由叶尖到转轴的距离求扫过的圆面面积，再除以参照场地面积，用相同的面积单位表达倍数。",
+      "explanation": "设叶尖离转轴的距离为半径，转一整周的扫过面积是π乘半径的平方。将它与参照物的面积换成同一单位，再相除。这个倍数描述面积，摆放还需形状和尺寸。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "圆",
+          "chapter": "圆的面积 · 例1 · 用参照场地说明扫过圆面的大小",
+          "location": "印刷第 62 页（国家平台第 67 图）。例1从风轮半径求扫风圆面积，再用一个足球场的长和宽算参照面积，得到近似的面积倍数。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/67.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing.r181-circle-basic",
+            "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing.r181-circle-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.bound-the-reachable-disk-sector-at-an-exterior-rectangular-corner",
+      "title": "在直角建筑外角按墙长和活动半径确定可达区域",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "圆",
+      "section": "圆 · 从建筑外角确定可达扇形",
+      "goal": "将长度限制转为圆盘，再扣去直角建筑占住的方向；先检查活动半径是否会越过相邻墙角。",
+      "explanation": "从外角的固定点向建筑外延伸半径。两侧墙长均不短于半径时，建筑只挡去整个圆盘的四分之一。半径长过一面墙时，须重新分析相邻墙角外的区域。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "圆",
+          "chapter": "练习十二 · 第17题 · 从建筑外角确定可达扇形",
+          "location": "印刷第 69 页（国家平台第 74 图）。第17题的矩形房屋墙边分别为12米、6米，绳长4米。图中固定点在外角，两侧墙都长于绳长。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/74.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.bound-the-reachable-disk-sector-at-an-exterior-rectangular-corner.r181-circle-basic",
+            "math.bound-the-reachable-disk-sector-at-an-exterior-rectangular-corner.r181-circle-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region",
+      "title": "用外沿的单侧宽度求外半径并区分总面积和环带面积",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "圆",
+      "section": "圆 · 外沿加宽与围内面积",
+      "goal": "从内圆直径和周围道路的等宽值求外半径，按问题指定的区域选择外圆面积或两圆面积差。",
+      "explanation": "从中心量到外围，经过一个内半径和一次路宽。若量整条外直径，就会经过左右两段路宽。围栏内包括中心和道路；只铺道路时须扣去中心。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "圆",
+          "chapter": "练习十三 · 第4题 · 外沿加宽与围内面积",
+          "location": "印刷第 72 页（国家平台第 77 图）。第4题给圆形游乐设施的直径及周边小路的宽度，围栏设在路的外侧，问题明确求围栏内的全部占地。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/77.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region.r181-circle-basic",
+            "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region.r181-circle-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -161000,6 +161120,36 @@
       "unlocks": "physics.locate-and-validate-the-change-point-of-a-piecewise-velocity-law",
       "strength": "helpful",
       "reason": "先从列车速度图标出巡航、减速和停站段，再用相邻两段共享的分界速度检查切换时刻是否落在有效时段。"
+    },
+    {
+      "prerequisite": "math.radius-diameter",
+      "unlocks": "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows",
+      "strength": "helpful",
+      "reason": "先明确同径圆的直径，才能沿着中心线把一排圆占的总长度分成若干个直径。"
+    },
+    {
+      "prerequisite": "math.circle-area-sector-rearrange",
+      "unlocks": "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing",
+      "strength": "helpful",
+      "reason": "先知道圆面面积为何是πr²，再用叶尖到转轴的距离求扫过的面积，与参照场地同单位相除。"
+    },
+    {
+      "prerequisite": "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing",
+      "unlocks": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "strength": "helpful",
+      "reason": "扫风面与球场比较时要把两组面积统一到实地单位。阅读校园图时也要让两条实地边长都完成换算，才可比较绿地与参照场地的面积。"
+    },
+    {
+      "prerequisite": "math.sector-center-angle-fraction-and-arc",
+      "unlocks": "math.bound-the-reachable-disk-sector-at-an-exterior-rectangular-corner",
+      "strength": "helpful",
+      "reason": "把建筑占住的直角与整周比较，才能将可达区域写成给定半径圆盘的四分之三。"
+    },
+    {
+      "prerequisite": "math.ring-area-subtract-inner-circle-radius-squared",
+      "unlocks": "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region",
+      "strength": "helpful",
+      "reason": "先区分内圆、外圆和它们的面积差，再用单侧的路宽重建未知半径，为围内总面积或铺路面积选式。"
     }
   ],
   "questions": [
@@ -480217,6 +480367,134 @@
       "correct": 0,
       "hint": "先求未用容量。用 36 秒除以 60% 得总时长，再扣除 36 秒。",
       "feedback": "盘的可用量是 20×30%＝6 GB，足够存 4.5 GB。总时长 36÷60%＝60 秒，余下 24 秒。"
+    },
+    {
+      "id": "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows.r181-circle-basic",
+      "topic": "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一列四个同样大的圆片装在矩形内框里。圆心在一条直线上，相邻圆片相切，两端贴住左右框，每个圆片也都贴住上下框。内框长32厘米，内框宽多少？",
+      "options": [
+        "4厘米",
+        "6厘米",
+        "8厘米",
+        "16厘米"
+      ],
+      "correct": 2,
+      "hint": "把每个圆片在长边方向占的长度用一个直径表示。",
+      "feedback": "四个直径合起来是32厘米，一个直径是8厘米。内框宽正好是一个直径。"
+    },
+    {
+      "id": "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows.r181-circle-transfer",
+      "topic": "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "把直径均为8厘米的四个圆片改排成对齐的两行两列，邻片相切，用矩形内框贴紧四周。与把这四个圆片排成一行并贴紧四周相比，新内框的周长怎样变化？",
+      "options": [
+        "减少16厘米",
+        "增加16厘米",
+        "减少8厘米",
+        "周长相同"
+      ],
+      "correct": 0,
+      "hint": "分别写出一行四列和两行两列时内框的长与宽。",
+      "feedback": "原内框是32×8厘米，周长80厘米。新内框是16×16厘米，周长64厘米，减少16厘米。"
+    },
+    {
+      "id": "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing.r181-circle-basic",
+      "topic": "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一个展台上的叶轮转动时，叶尖到转轴的距离是10米。它扫过的圆面，面积约相当于多少块面积各为50平方米的展板？圆周率取3.14，结果保留一位小数。",
+      "options": [
+        "0.6块",
+        "3.1块",
+        "12.6块",
+        "6.3块"
+      ],
+      "correct": 3,
+      "hint": "先求扫过的面积，再除以一块展板的面积。",
+      "feedback": "扫过的圆面面积为3.14×10×10＝314平方米。314÷50＝6.28，四舍五入为6.3块展板的面积。"
+    },
+    {
+      "id": "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing.r181-circle-transfer",
+      "topic": "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "示意图给出的扫风面积为7850平方米，一块长方形场地面积为0.25公顷。哪一种说明得到这两条数据的支持？（1公顷＝10000平方米。）",
+      "options": [
+        "扫风面积约是场地的0.31倍",
+        "扫风面积约是场地的3.14倍，能否完整摆下三块同形场地还要看边长和摆法",
+        "场地的长和宽各可乘3.14得到叶轮直径",
+        "扫风面积足以证明三块同形场地总能完整放入圆内"
+      ],
+      "correct": 1,
+      "hint": "统一两种面积的单位，再判断这个商能回答面积还是摆放的问题。",
+      "feedback": "0.25公顷＝2500平方米，7850÷2500＝3.14。面积比给出面积的倍数，形状和摆法还会限制能放入的整块数。"
+    },
+    {
+      "id": "math.bound-the-reachable-disk-sector-at-an-exterior-rectangular-corner.r181-circle-basic",
+      "topic": "math.bound-the-reachable-disk-sector-at-an-exterior-rectangular-corner",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "在平面模型上，矩形展厅一个外角固定了一根长6米的细绳，展厅相邻两边分别长10米和15米。绳端能在展厅外的空地上活动，不能穿墙。忽略绳粗，圆周率取3.14，可达区域的面积是多少？",
+      "options": [
+        "28.26平方米",
+        "113.04平方米",
+        "84.78平方米",
+        "56.52平方米"
+      ],
+      "correct": 2,
+      "hint": "整圆分成四个直角方向，展厅占了其中几个？",
+      "feedback": "绳长短于两条墙边。整圆四分之一被展厅挡住，可达面积是3/4×3.14×6²＝84.78平方米。"
+    },
+    {
+      "id": "math.bound-the-reachable-disk-sector-at-an-exterior-rectangular-corner.r181-circle-transfer",
+      "topic": "math.bound-the-reachable-disk-sector-at-an-exterior-rectangular-corner",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "同样从矩形房屋的外角系绳，可以沿墙转过下一处墙角。哪一组条件下，还不能只用固定点周围四分之三个圆盘得出全部可达面积？",
+      "options": [
+        "墙边9米和11米，绳长7米",
+        "墙边8米和12米，绳长7米",
+        "墙边6米和10米，绳长6米",
+        "墙边5米和15米，绳长8米"
+      ],
+      "correct": 3,
+      "hint": "分别比较绳长与最近的另一个墙角的距离；到达墙角后还需要有剩余长度才能绕过去。",
+      "feedback": "8米绳沿5米墙到下一角后还剩3米，能再绕到另一侧。其余三组都没有超过最短墙边的余长。"
+    },
+    {
+      "id": "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region.r181-circle-basic",
+      "topic": "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "圆形活动台的直径是12米，台周围留出2米宽的环路，在路的外沿设围栏。圆周率取3.14，围栏内的全部占地是多少？",
+      "options": [
+        "200.96平方米",
+        "87.92平方米",
+        "153.86平方米",
+        "803.84平方米"
+      ],
+      "correct": 0,
+      "hint": "从活动台的中心走到围栏，先走一个内半径，再走一段路宽。",
+      "feedback": "外半径＝12÷2＋2＝8米，围栏内总面积＝3.14×8²＝200.96平方米。"
+    },
+    {
+      "id": "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region.r181-circle-transfer",
+      "topic": "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "圆形水景外围有等宽步道。步道外直径为18米，步道宽2米。这次只铺步道，下面哪个算式给出铺装面积（平方米）？",
+      "options": [
+        "π×(18²−16²)",
+        "π×(9²−7²)",
+        "π×7²",
+        "π×(9²−5²)"
+      ],
+      "correct": 1,
+      "hint": "从外边界沿半径向内走2米就到水景边缘。",
+      "feedback": "外半径9米，内半径9−2＝7米。只铺环带，应从外圆面积扣去内圆面积。"
     }
   ]
 }

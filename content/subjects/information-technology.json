@@ -6041,6 +6041,21 @@
           "unit": "第六单元 物联网安全",
           "chapter": "第30课 系统安全需升级",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=167cf7ca-4827-0c39-aa65-e338569f9e46&catalogType=tchMaterial&subCatalog=tchMaterial"
+        },
+        {
+          "name": "义务教育信息科技教学指南（国家平台）",
+          "volume": "七年级全一册 · 互联网应用与创新",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第五单元 互联网创新应用",
+          "chapter": "第25课 网络创新云服务 · 第121页 · 区分公开说明、加密副本和私有凭据",
+          "location": "教学指南印刷第 121 页（平台阅读第 122 页）。图25.4演示给备份文件加密，活动分别提到加密后的文件和用于还原的密码。题组只用三类纸面卡比较它们的范围和角色。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=9f79d7fb-82f2-1c40-371b-60e5b62c13b6&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/122.jpg",
+          "diagnostic_questions": [
+            "it.encrypted-file-and-key-separation.ykt7-p121-basic",
+            "it.encrypted-file-and-key-separation.ykt7-p121-transfer"
+          ]
         }
       ]
     },
@@ -6119,6 +6134,21 @@
           "unit": "第五单元 互联网创新应用",
           "chapter": "第21课 移动互联新发展",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=9f79d7fb-82f2-1c40-371b-60e5b62c13b6&catalogType=tchMaterial&subCatalog=tchMaterial"
+        },
+        {
+          "name": "义务教育信息科技教学指南（国家平台）",
+          "volume": "七年级全一册 · 互联网应用与创新",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第六单元 共同守护互联网",
+          "chapter": "第30课 网络生态建设好 · 第143页 · 循来源核实版本并把更正送到原受众",
+          "location": "教学指南印刷第 143 页（平台阅读第 144 页）。第30课学习活动3要求核实转发内容和配图与原事件的关系，再采取回应。第21课教师提示涉及信息来源和失实标签。题组把这两处方法用于虚构的校园更正通知。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=9f79d7fb-82f2-1c40-371b-60e5b62c13b6&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/144.jpg",
+          "diagnostic_questions": [
+            "it.trace-and-correct-a-redistributed-update.ykt7-p143-basic",
+            "it.trace-and-correct-a-redistributed-update.ykt7-p143-transfer"
+          ]
         }
       ]
     },
@@ -12212,6 +12242,21 @@
           "unit": "第三单元 便捷的互联网服务",
           "chapter": "第15课 互联网实验齐发现",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=9f79d7fb-82f2-1c40-371b-60e5b62c13b6&catalogType=tchMaterial&subCatalog=tchMaterial"
+        },
+        {
+          "name": "义务教育信息科技教学指南（国家平台）",
+          "volume": "七年级全一册 · 互联网应用与创新",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第三单元 便捷的互联网服务",
+          "chapter": "第15课 互联网实验齐发现 · 第80页 · 用模拟观察记录缩小访问异常的范围",
+          "location": "教学指南印刷第 80 页（平台阅读第 81 页）。表15.1把不同实验观察及其能完成的任务分开记录，正文分别安排名称对应、连通与访问记录。题组只读取预先给出的课堂模拟表。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=9f79d7fb-82f2-1c40-371b-60e5b62c13b6&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/81.jpg",
+          "diagnostic_questions": [
+            "it.localize-a-web-failure-from-provided-observations.ykt7-p080-basic",
+            "it.localize-a-web-failure-from-provided-observations.ykt7-p080-transfer"
+          ]
         }
       ]
     },
@@ -19052,6 +19097,24 @@
       "unlocks": "tech.evaluate-a-product-and-trace-permission-for-reuse",
       "strength": "helpful",
       "reason": "先用素材清单记录是谁创作以及在哪里可展示，再复核工程作品的改作来源、使用范围和个人贡献。"
+    },
+    {
+      "prerequisite": "science.independent-groups-replication",
+      "unlocks": "it.localize-a-web-failure-from-provided-observations",
+      "strength": "helpful",
+      "reason": "先用第二组的独立观察核对同一条件下的现象，再比较两行模拟访问记录各完成了哪些环节。"
+    },
+    {
+      "prerequisite": "it.trace-independent-confirmation-before-sharing-a-claim",
+      "unlocks": "it.trace-and-correct-a-redistributed-update",
+      "strength": "helpful",
+      "reason": "先追查转发截图是否来自同一消息源，再找原发布者更正并沿原转发范围补发带出处的新信息。"
+    },
+    {
+      "prerequisite": "it.trace-and-correct-a-redistributed-update",
+      "unlocks": "civics.responsible-digital-citation",
+      "strength": "helpful",
+      "reason": "先核对哪条通知是组织者最新发布，再用原始出处和版本帮助接收者验证更正。"
     }
   ],
   "questions": [
@@ -31034,6 +31097,108 @@
       "correct": 2,
       "hint": "先核对相同的范围，再按新发布渠道查书面使用条件。",
       "feedback": "已确认相同的是片头模板。素材清单仍要记录模板来源，并按公开渠道需要使用符合约定的版本。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "it.localize-a-web-failure-from-provided-observations.ykt7-p080-basic",
+      "topic": "it.localize-a-web-failure-from-provided-observations",
+      "type": "choice",
+      "prompt": "老师提供纸面记录。甲找到教学服务的对应地址并收到欢迎页；乙找到同一地址，随后表中注明“未收到网页服务的响应”，还没有读取页面。就这次乙的记录，哪项判断最有依据？",
+      "options": [
+        "名称查询已经得到预期地址，先把问题限定在它之后的阶段",
+        "整间教室的设备都失去连接",
+        "已经确认欢迎页中的某张图片缺失",
+        "确认乙连名称查询这一步都没有完成"
+      ],
+      "correct": 0,
+      "hint": "找出乙已经成功的最后一个环节，再看下一栏写了什么。",
+      "feedback": "乙已经得到预期地址，响应栏还没有成功。记录只支持把调查范围放在地址确定之后的连通和服务响应等环节。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "it.localize-a-web-failure-from-provided-observations.ykt7-p080-transfer",
+      "topic": "it.localize-a-web-failure-from-provided-observations",
+      "type": "choice",
+      "prompt": "同一教学服务的两次模拟访问都写有“地址匹配”“服务有回应”。甲的回应中带有展板正文，乙收到的是“本版展板暂缺”，同站的其他页仍正常。下一项最有区分力的证据是什么？",
+      "options": [
+        "班级所有设备的地址名单",
+        "其他年级服务的全部运行记录",
+        "乙所选展板版本的编号和对应文件是否在发布清单中",
+        "把乙的整条访问改记为没有收到服务回应"
+      ],
+      "correct": 2,
+      "hint": "乙收到了回复；看回复说明缺的是哪个对象。",
+      "feedback": "现有记录已经表明同一服务能回应。对照展板版本和发布清单，可以判断缺项是否集中在该内容。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "it.encrypted-file-and-key-separation.ykt7-p121-basic",
+      "topic": "it.encrypted-file-and-key-separation",
+      "type": "choice",
+      "prompt": "课堂纸面归档有三张卡：A是已经批准公开的展览日期，B是加密的排练记录副本，C是由负责老师掌握的私有解密凭据。哪一组标签符合各自作用？",
+      "options": [
+        "A为解密凭据，B为公开日期，C为记录副本",
+        "A和C都是公开说明，B是文件副本",
+        "A为记录副本，B为解密凭据，C为公开日期",
+        "A提供公开说明，B承载受保护内容，C用于由获准者还原它"
+      ],
+      "correct": 3,
+      "hint": "分别找能直接读的说明、受保护的内容和用于还原的凭据。",
+      "feedback": "日期可以公开。B存有受保护的记录，C属于可还原该记录的人，两者的权限应分别核对。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "it.encrypted-file-and-key-separation.ykt7-p121-transfer",
+      "topic": "it.encrypted-file-and-key-separation",
+      "type": "choice",
+      "prompt": "纸面归档规定，小组助理可以核对加密副本的编号是否列入备份清单，只有负责老师需要读取内容。哪张交接表符合这个约定？",
+      "options": [
+        "助理记录备份编号；负责老师核对自己可还原该记录，解密凭据的访问单独限定给负责老师",
+        "给所有同学公开加密副本和解密凭据，因为日期说明已获准公开",
+        "助理把普通原文件改名登记为‘已加密’，然后公开给全班",
+        "只要助理能打开日期说明，就记为老师已成功读取受保护内容"
+      ],
+      "correct": 0,
+      "hint": "核查编号是否存在与证明某人能读取内容是两项不同的工作。",
+      "feedback": "助理只需要确认副本的记录。老师读取内容需相应凭据，这一权限由交接表单独核对。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "it.trace-and-correct-a-redistributed-update.ykt7-p143-basic",
+      "topic": "it.trace-and-correct-a-redistributed-update",
+      "type": "choice",
+      "prompt": "展览组给出三个证据卡：周一的组织者通知写东厅；周三同一组织者在原页面贴出更正，写西厅并说明适用本周这场展览；班群周四转发的截图仍写东厅，截图没有版本。要告诉同学本周去哪里，应依据什么？",
+      "options": [
+        "周四截图，因为它在群里出现得最晚",
+        "周三组织者的更正与适用场次，并保留其原始出处",
+        "数一数哪个场馆的截图转发最多",
+        "以图片上门厅的外观代替场次核验"
+      ],
+      "correct": 1,
+      "hint": "区别公告更新时间和截图重新发出的时间，再核对适用对象。",
+      "feedback": "周三由原组织者明确更正了本场展览。周四是旧截图的转发时间，不能代替原公告的版本。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "it.trace-and-correct-a-redistributed-update.ykt7-p143-transfer",
+      "topic": "it.trace-and-correct-a-redistributed-update",
+      "type": "choice",
+      "prompt": "你曾把错误展厅截图发给摄影组和解说组。组织者已更正，摄影组确认收到，解说组还在按旧图准备。怎样让原受众得到所需信息，同时避免旧图继续扩散？",
+      "options": [
+        "只在自己的草稿里改文件名",
+        "把旧图重新发给所有无关班级，请他们比较",
+        "在解说组原交流处补发带出处的更正，并核对摄影组的确认记录",
+        "只看组织者改过原页，就登记两个小组都已收到"
+      ],
+      "correct": 2,
+      "hint": "分开登记原页状态、已经确认的受众、尚未确认的受众。",
+      "feedback": "组织者更正并不说明每次转发的读者都已看到。解说组仍需要收到带出处的更新；摄影组已有确认记录。",
       "transfer": true,
       "textbook_only": true
     }

@@ -25787,6 +25787,21 @@
             "biology.biotech-plant-regeneration-complete-plant-and-continuity.molecules-cells-focus-basic",
             "biology.biotech-plant-regeneration-complete-plant-and-continuity.q3"
           ]
+        },
+        {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "必修1 分子与细胞",
+          "grade": 12,
+          "unit": "选修阅读 · 学业发展基础",
+          "chapter": "植物组织培养 · 印刷第121页 · 核对完整植株和证据范围",
+          "location": "印刷第121页（PDF文件第130页）。第121页把能够形成完整植株作为发育潜能的例证，图6-6展示实际已形成的植株。书中图像没有本题里的连续编号、观察日期或未完成案例，配题另给这些课堂记录以判断完整性与证据范围。",
+          "reference": "https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=130",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9d522562-b529-446c-9b5b-084812beee6e&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "高中",
+          "diagnostic_questions": [
+            "biology.biotech-plant-regeneration-complete-plant-and-continuity.crossread-p121-evidence-scope-basic",
+            "biology.biotech-plant-regeneration-complete-plant-and-continuity.crossread-p121-evidence-scope-transfer"
+          ]
         }
       ]
     },
@@ -41346,6 +41361,12 @@
       "unlocks": "biology.biotech-responsible-science-communication-audience-and-uncertainty",
       "strength": "helpful",
       "reason": "先分清诊断样本和治疗结局的证据来源，再把给公众的结论限定在已核验的对象、时段和作用范围。"
+    },
+    {
+      "prerequisite": "biology.asexual-budding-versus-regeneration",
+      "unlocks": "biology.biotech-plant-regeneration-complete-plant-and-continuity",
+      "strength": "helpful",
+      "reason": "先分辨局部组织修复与新个体出现，再核查同一编号的植株是否形成且继续生长。"
     }
   ],
   "questions": [
@@ -87407,6 +87428,38 @@
       "correct": 2,
       "hint": "分别找资料报告的对象、观察指标和时段。",
       "feedback": "甲记录样本的分类。乙记录两组人的随访结局和不良事件，支持评价这一研究的结局与限制。"
+    },
+    {
+      "id": "biology.biotech-plant-regeneration-complete-plant-and-continuity.crossread-p121-evidence-scope-basic",
+      "topic": "biology.biotech-plant-regeneration-complete-plant-and-continuity",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "第121页用形成完整植株举例说明植物细胞的发育潜能。资料卡甲只标出一个新芽；资料卡乙在同一个编号的植株照片上标出根、茎和叶。哪条审核意见最合适？",
+      "options": [
+        "甲、乙都只给出了同一种器官的证据",
+        "乙对已形成完整植株的支持更直接，甲目前只支持出现了新芽",
+        "乙有齐全的器官，因此已知同批每个编号都能形成完整植株"
+      ],
+      "correct": 1,
+      "hint": "分别核对记录给出的是一个器官、整个个体，还是同批所有个体的结果。",
+      "feedback": "乙同时记录了同一株的根、茎和叶，较能支持形成完整植株。甲只观察到新芽。"
+    },
+    {
+      "id": "biology.biotech-plant-regeneration-complete-plant-and-continuity.crossread-p121-evidence-scope-transfer",
+      "topic": "biology.biotech-plant-regeneration-complete-plant-and-continuity",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "自编展板有三个同来源的编号。甲在第20天已记录到根、茎、叶，第30天再次记录到它继续长高；乙只见到新叶；丙第20天以后漏记。哪一条报告准确限定了证据范围？",
+      "options": [
+        "三个编号有相同来源，所以都已形成完整植株并继续生长",
+        "丙后期漏记足以证明它没有继续生长",
+        "甲在所观察的时段内已形成完整植株并继续生长；乙仅记录了新叶，丙后期结果未知"
+      ],
+      "correct": 2,
+      "hint": "分开报告完整个体、局部观察和漏记，并给生长结论留出观察时段。",
+      "feedback": "编号甲有先后两次记录。乙只支持出现新叶，丙缺后期记录，应保留未知。"
     }
   ]
 }

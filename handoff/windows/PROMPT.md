@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 8,995 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 119 个缺口。其余八门普通学科有 883 个在库点待配，其中艺术有 312 个，科学有 121 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 8,999 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 118 个缺口。其余八门普通学科有 875 个在库点待配，其中艺术有 307 个，科学有 121 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+数学、生物、艺术、信息科技增加 19 个选练入口。六上数学用圆的原页练外框、扫过面积、可达范围和环带。高中生物对读教材图示，辨别原页与课堂记录分别支持哪一层结论。高中艺术核对艺术遗产、媒介和创作实践的原页资料。七年级信息科技核对数字作品的访问记录、保存和更正。新增 4 个知识点、38 道诊断题和 9 条图谱关系，其中 3 条跨学科。补齐已登记的 15 处册次题组缺口。 [人教六上数学圆单元](../../content/textbooks/math-primary-pep-six-upper.md) · [高中生物跨册阅读](../../content/textbooks/biology-senior-project-records.md) · [粤教艺术与文化](../../content/standards/arts.md) · [七年级信息科技原页](../../content/textbooks/information-technology-grade7-guide.md)
 
 生物、艺术、信息科技增加 16 个选练入口。高中生物按课本原页区分自我更新、分化和抗体应用的证据，核准了旧入口的两处页码。高中艺术对读艺术风貌与造型、声音和动作语言。七年级信息科技从教材原页检查数字作品的素材、出处和导出信息。新增 32 道诊断题和 7 条图谱关系，其中 4 条跨学科。补齐已登记的 16 处册次题组缺口。 [高中生物原页](../../content/standards/biology.md) · [粤教艺术与文化](../../content/standards/arts.md) · [七年级信息科技原页](../../content/textbooks/information-technology-grade7-guide.md)
 

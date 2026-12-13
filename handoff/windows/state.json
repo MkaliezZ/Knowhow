@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_arts_culture_and_information_technology_and_correct_biology_folios",
+  "latest_verified_batch": "finish_arts_culture_and_national_grade7_and_extend_mathematics_biology",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -92439,8 +92439,343 @@
       }
     ]
   },
+  "finish_arts_culture_and_national_grade7_and_extend_mathematics_biology": {
+    "baseline_commit": "ee5b228d3c4464a099ae8c687741067d1b8dc77f",
+    "previous": {
+      "topics": 25031,
+      "diagnostic_questions": 134926,
+      "links": 36844,
+      "cross_subject_links": 6192
+    },
+    "current": {
+      "topics": 25035,
+      "diagnostic_questions": 134964,
+      "links": 36853,
+      "cross_subject_links": 6195
+    },
+    "activities": 19,
+    "scope": "人教六上数学圆单元、高中生物跨册阅读、粤教艺术与文化、七年级信息科技原页。",
+    "priority_nine": {
+      "topics": 8999,
+      "paired": 8999,
+      "diagnostic_questions": 100385
+    },
+    "other_eight": {
+      "topics": 2468,
+      "paired": 1593,
+      "diagnostic_questions": 7511
+    },
+    "strict_book_gaps_closed": 15,
+    "strict_book_gaps_before": 1410,
+    "strict_book_gaps_after": 1395,
+    "closures_by_subject": {
+      "艺术": 11,
+      "生物": 1,
+      "信息科技": 3
+    },
+    "volume_coverage": {
+      "priority_nine": 118,
+      "other_eight": 1277
+    },
+    "sources": {
+      "math": {
+        "proof": {
+          "freeze": "b3b1acea166ad613eea9e5dc794b8837cca70539b7cdee3045b87155922e8858",
+          "append": "40082eda57d01ae12e63640566787ddf5978477528af235375f74837bc12a848",
+          "verified": "f9a3714b2b86f28b9cd801e7efa952a202dd0b33366215dfd07f7d81a98fe381",
+          "activities": 4,
+          "new_questions": 8,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/58.jpg",
+            "printed_page": 53,
+            "file_page": 58,
+            "sha256": "22a3bb97068d244ef1a426f5406e68c23273b44fb101e1b3083094ccf89701c3"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/67.jpg",
+            "printed_page": 62,
+            "file_page": 67,
+            "sha256": "5643089fb3dd9c20573d786808cf56e7ecc0fb1725f80799ba5bbf0d3e71897b"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/74.jpg",
+            "printed_page": 69,
+            "file_page": 74,
+            "sha256": "c21b29a990eff212633a0e062ad1bfdd3d30478141794000b51fbd50b6ad09fe"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/77.jpg",
+            "printed_page": 72,
+            "file_page": 77,
+            "sha256": "1fa8b02c4a69e48dbe7b738a54593fa78b5bba31676d422beb8421c8c66c5ca5"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "人教版（2022课标）",
+            "volume": "六年级上册",
+            "registered_topics": 66,
+            "observation_only": 0,
+            "with_page_reference": 66,
+            "with_page_anchored_practice": 66,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 5,
+        "cross_subject_links": 1
+      },
+      "biology": {
+        "proof": {
+          "freeze": "e3b3dceb9728e1d90487ffae4783a27eefe07431cafa2cffb99f6a66f95579c5",
+          "append": "bf3bad5315d27cfb1c3b4280ac3d2919f2732e8406626c341617b2ffdc8d3662",
+          "verified": "08d8de616b1fc6835cf0ce5ff06f4ae42f8149f1413b68c35946f92c81078f47",
+          "activities": 1,
+          "new_questions": 2,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 1
+        },
+        "printed_originals": [
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/9d522562-b529-446c-9b5b-084812beee6e#page=130",
+            "printed_page": 121,
+            "file_page": 130,
+            "sha256": "b02fac36b03bce0898410915fb4abecb3f62f287ee9aafb776f7b758b06806c6"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "人教版（高中选修跨册阅读）",
+            "volume": "必修1 分子与细胞",
+            "registered_topics": 4,
+            "observation_only": 0,
+            "with_page_reference": 4,
+            "with_page_anchored_practice": 3,
+            "missing_practice_topic_ids": [
+              "biology.elective-compare-sleep-diaries-by-day-type"
+            ]
+          }
+        ],
+        "new_links": 1,
+        "cross_subject_links": 0
+      },
+      "arts": {
+        "proof": {
+          "freeze": "da702412f868cfe40087a6ac5144018abbd69c1a80c2194463a0c0f9204be1f9",
+          "append": "392317732387201be8ee8f362f029ec18c83d086e3b20be6db66439862999888",
+          "verified": "9988a356f9cc66d57677898cc33e9ded33228e88697ea6f3553342db58fc99fa",
+          "activities": 11,
+          "new_questions": 22,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 11
+        },
+        "printed_originals": [
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8B%E5%86%8C%EF%BC%89.pdf#page=51",
+            "printed_page": 42,
+            "file_page": 51,
+            "sha256": "28b925db18f1b3fcc8780df68e5330228bfef09075c4a2b1634f9c395094106d"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8B%E5%86%8C%EF%BC%89.pdf#page=58",
+            "printed_page": 49,
+            "file_page": 58,
+            "sha256": "28b925db18f1b3fcc8780df68e5330228bfef09075c4a2b1634f9c395094106d"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8B%E5%86%8C%EF%BC%89.pdf#page=64",
+            "printed_page": 55,
+            "file_page": 64,
+            "sha256": "28b925db18f1b3fcc8780df68e5330228bfef09075c4a2b1634f9c395094106d"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8B%E5%86%8C%EF%BC%89.pdf#page=66",
+            "printed_page": 57,
+            "file_page": 66,
+            "sha256": "28b925db18f1b3fcc8780df68e5330228bfef09075c4a2b1634f9c395094106d"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8B%E5%86%8C%EF%BC%89.pdf#page=74",
+            "printed_page": 65,
+            "file_page": 74,
+            "sha256": "28b925db18f1b3fcc8780df68e5330228bfef09075c4a2b1634f9c395094106d"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8B%E5%86%8C%EF%BC%89.pdf#page=78",
+            "printed_page": 69,
+            "file_page": 78,
+            "sha256": "28b925db18f1b3fcc8780df68e5330228bfef09075c4a2b1634f9c395094106d"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8B%E5%86%8C%EF%BC%89.pdf#page=82",
+            "printed_page": 73,
+            "file_page": 82,
+            "sha256": "28b925db18f1b3fcc8780df68e5330228bfef09075c4a2b1634f9c395094106d"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8B%E5%86%8C%EF%BC%89.pdf#page=86",
+            "printed_page": 77,
+            "file_page": 86,
+            "sha256": "28b925db18f1b3fcc8780df68e5330228bfef09075c4a2b1634f9c395094106d"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8B%E5%86%8C%EF%BC%89.pdf#page=85",
+            "printed_page": 76,
+            "file_page": 85,
+            "sha256": "28b925db18f1b3fcc8780df68e5330228bfef09075c4a2b1634f9c395094106d"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8B%E5%86%8C%EF%BC%89.pdf#page=92",
+            "printed_page": 83,
+            "file_page": 92,
+            "sha256": "28b925db18f1b3fcc8780df68e5330228bfef09075c4a2b1634f9c395094106d"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E7%B2%A4%E6%95%99%E7%89%88-%E5%B9%BF%E4%B8%9C%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8B%E5%86%8C%EF%BC%89.pdf#page=97",
+            "printed_page": 88,
+            "file_page": 97,
+            "sha256": "28b925db18f1b3fcc8780df68e5330228bfef09075c4a2b1634f9c395094106d"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "艺术",
+            "edition": "粤教版高中艺术",
+            "volume": "必修2 艺术与文化（下册）",
+            "registered_topics": 19,
+            "observation_only": 0,
+            "with_page_reference": 19,
+            "with_page_anchored_practice": 19,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 0,
+        "cross_subject_links": 0
+      },
+      "it": {
+        "proof": {
+          "freeze": "66006c3366e28523d12732167866d7b6c55e9d4ab4e8662692ad7d9fc8c981bf",
+          "append": "885151073e4b073b9c0aef40cb84829373ec3c6ba24f3531f43b5abb58b18a39",
+          "verified": "51ab5650475a01b931957dd9ecc847899e74fe474c77d41912eed834aeef10d1",
+          "activities": 3,
+          "new_questions": 6,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 3
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/81.jpg",
+            "printed_page": 80,
+            "file_page": 81,
+            "sha256": "a07a2ada9cf344b594c5421cd3aa1afe3f6dc9e79629fe3a1106bc93b3f0135e"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/122.jpg",
+            "printed_page": 121,
+            "file_page": 122,
+            "sha256": "50c2a7f449abc6bd25388c670d6c9401d051a4825ef60cd6681f252320fcd6a7"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/144.jpg",
+            "printed_page": 143,
+            "file_page": 144,
+            "sha256": "e7826e11ad8315017aa3c93728cb57d29e740995b954f1418a02658f94c146cc"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "信息科技",
+            "edition": "义务教育信息科技教学指南（国家平台）",
+            "volume": "七年级全一册 · 互联网应用与创新",
+            "registered_topics": 46,
+            "observation_only": 0,
+            "with_page_reference": 46,
+            "with_page_anchored_practice": 46,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 3,
+        "cross_subject_links": 2
+      }
+    },
+    "new_topics": 4,
+    "new_questions": 38,
+    "new_links": 9,
+    "cross_subject_links": 3,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 38
+    },
+    "retained_source_scope": "按同版教材与教学指南的可核印刷页验收。",
+    "verification": {
+      "release_sha256": "35a048c6d2348f5d3fb7842ba24d2cf197f3c50cbc4ce53f366e9b1a80ea5347",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 320,
+        "interrupted": 19,
+        "edges": 9,
+        "activities": 19,
+        "correct_grades": 76,
+        "incorrect_grades_with_feedback": 38,
+        "completed_corrected_retries": 19,
+        "resumed_after_restart": 19,
+        "browser_graded": 38,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 19,
+        "browser_history_resumed": 19,
+        "separate_platform_and_direct_url": 8,
+        "sole_direct_url": 11
+      },
+      "browser_run_totals": {
+        "cases": 41,
+        "grades": 82,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 0,
+        "proof_sha256": "728059d641b5452c41fcf6f08555f28429494f2893448518c8999227892ab1d4"
+      },
+      "sqlite_completed": 164,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "owned_work": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\knowhow-history-sources-20261208\\musicmath\\next-nine-volumes\\following\\next-six\\subsequent\\next-books\\r184-qa-run-20261213-021102-534780\\edge-work",
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 9,
+      "cross_subject_browser_checks": 3,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 6,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 8,995 个知识点，8,995 个已有同页基础和迁移题。按版本和册次计，九科仍有 119 处待配，其余八科另有 883 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 8,999 个知识点，8,999 个已有同页基础和迁移题。按版本和册次计，九科仍有 118 处待配，其余八科另有 875 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
