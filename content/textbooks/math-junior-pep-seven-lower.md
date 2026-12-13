@@ -1,6 +1,6 @@
 # 人教版七年级下册数学逐页选练
 
-本册 158 个知识点对应 161 个选练入口，覆盖 106 个不同印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc)
+本册 164 个知识点对应 167 个选练入口，覆盖 111 个不同印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 57 页分别考查怎样否定“最小正实数”、怎样用不断变长的零段排除固定循环节。第 70 页由三角形面积找出两条坐标轴上的所有顶点，第 119 页根据两张账单反求阶梯单价。
 
@@ -13,6 +13,17 @@
 | [第 157 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/164.jpg) | 第十二章 数据的收集、整理与描述 · 第157页练习第3题 · 设计可比较的重复测量 | 为同一对象的典型水平设计可比较的重复测量 |
 | [第 165 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/172.jpg) | 第十二章 数据的收集、整理与描述 · 第165页问题1 · 从原始数值比较达到人数的区间 | 在排序后的原始记录中找出容纳指定人数的最窄区间 |
 | [第 177 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/184.jpg) | 第十二章 数据的收集、整理与描述 · 第177页拓广探索第9题 · 说明绝对量与占比走势 | 分别描述绝对量与占比走势并解释分母的作用 |
+
+## 平移、坐标和图表原页选练
+
+| 教材印刷页 | 原课栏目 | 基础与迁移任务 |
+| --- | --- | --- |
+| [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/38.jpg) | 7.4 平移 · 探究与发现 图3–4 | 用两个方向的固定步长追踪同一块图案的定位点，并检验目标是否属于整块平移形成的网格。 |
+| [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/44.jpg) | 复习题7 · 第10题 | 用反向射线判定两条平行辅助线交于内点后，角的大小保留还是取补角。 |
+| [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/45.jpg) | 复习题7 · 第16题 | 把两次反弹分别写成沿壁方向不变、垂直壁方向反转，再追踪第二次反弹后的方向与落点。 |
+| [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/86.jpg) | 习题9.2 · 第1题 | 在横平竖直的网格路径里逐段核对障碍边界，并利用必经列给最短可行路线定下界。 |
+| [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/87.jpg) | 习题9.2 · 第7题 | 把机械零件图的整尺寸、边缘偏距和圆半径分别转为坐标差，并在指定原点下保留符号。 |
+| [第 174 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/181.jpg) | 习题12.2 · 第2题 | 只沿夹住目标时刻的线段估计数值，或按每段升降方向分别求目标数值的时刻。 |
 
 ## 第七章 相交线与平行线
 

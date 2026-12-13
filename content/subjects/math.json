@@ -126387,6 +126387,204 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.tile-two-direction-periods-by-combining-integer-shifts",
+      "title": "组合两个不平行的固定步长定位重复图案",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第七章 相交线与平行线",
+      "section": "7.4 平移 · 探究与发现 图3–4",
+      "goal": "用两个方向的固定步长追踪同一块图案的定位点，并检验目标是否属于整块平移形成的网格。",
+      "explanation": "以一块原图案为起点。整图可由相邻图案不断向右3格，或向右1格并向上2格复制，也可取反方向。一个定位点同时受两种步长的整数倍限制。",
+      "source": "moe-math-2022",
+      "aliases": [
+        "第七章 相交线与平行线",
+        "7.4 平移 · 探究与发现 图3–4"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第七章 相交线与平行线",
+          "chapter": "7.4 平移 · 探究与发现 图3–4 · 印刷第31页 · 组合两个不平行的固定步长定位重复图案",
+          "location": "印刷第 31 页（国家平台书影 38）。原页先从正方形一边剪形并平移到对边，再把得到的整块按两个不平行的固定方向重复，以使相邻边界吻合。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/38.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.tile-two-direction-periods-by-combining-integer-shifts.pep7l-p31-basic",
+            "math.tile-two-direction-periods-by-combining-integer-shifts.pep7l-p31-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.move-an-angle-to-an-interior-point-with-two-parallel-rays",
+      "title": "用过角内点的两条平行线辨认等角和补角",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第七章 相交线与平行线",
+      "section": "复习题7 · 第10题",
+      "goal": "用反向射线判定两条平行辅助线交于内点后，角的大小保留还是取补角。",
+      "explanation": "在 ∠AOB 的内部取点 P。过 P 作 PC∥OB、PD∥OA，分别交 OA 于 C、交 OB 于 D。两条射线一起反向仍给出原角，只反向一条则给出原角的补角。",
+      "source": "moe-math-2022",
+      "aliases": [
+        "第七章 相交线与平行线",
+        "复习题7 · 第10题"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第七章 相交线与平行线",
+          "chapter": "复习题7 · 第10题 · 印刷第37页 · 用过角内点的两条平行线辨认等角和补角",
+          "location": "印刷第 37 页（国家平台书影 44）。原题让学生从角内一点分别作两边的平行线，并在得到的角图中辨认相等的角和互补的角。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/44.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.move-an-angle-to-an-interior-point-with-two-parallel-rays.pep7l-p37-basic",
+            "math.move-an-angle-to-an-interior-point-with-two-parallel-rays.pep7l-p37-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.restore-ray-direction-after-two-reflections-between-parallel-walls",
+      "title": "用平行边上的两次反弹恢复原来的方向",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第七章 相交线与平行线",
+      "section": "复习题7 · 第16题",
+      "goal": "把两次反弹分别写成沿壁方向不变、垂直壁方向反转，再追踪第二次反弹后的方向与落点。",
+      "explanation": "忽略阻力的平面模型中，若两边界平行，每次镜面式反弹都只反转垂直边界的方向分量。连续两次反弹后，射线方向恢复。",
+      "source": "moe-math-2022",
+      "aliases": [
+        "第七章 相交线与平行线",
+        "复习题7 · 第16题"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第七章 相交线与平行线",
+          "chapter": "复习题7 · 第16题 · 印刷第38页 · 用平行边上的两次反弹恢复原来的方向",
+          "location": "印刷第 38 页（国家平台书影 45）。原题以台球先后碰两条平行边为背景，通过垂直于边界的角平分线判断离开线段是否与起始轨迹平行。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/45.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.restore-ray-direction-after-two-reflections-between-parallel-walls.pep7l-p38-basic",
+            "math.restore-ray-direction-after-two-reflections-between-parallel-walls.pep7l-p38-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.check-every-segment-of-a-grid-route-against-an-obstacle",
+      "title": "逐段检查网格路线能否绕开障碍",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第九章 平面直角坐标系",
+      "section": "习题9.2 · 第1题",
+      "goal": "在横平竖直的网格路径里逐段核对障碍边界，并利用必经列给最短可行路线定下界。",
+      "explanation": "固定坐标和障碍后，应检验相邻两个转折点之间整段的交点。端点本身没有落在障碍上，仍可能有中间路段穿过障碍。",
+      "source": "moe-math-2022",
+      "aliases": [
+        "第九章 平面直角坐标系",
+        "习题9.2 · 第1题"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第九章 平面直角坐标系",
+          "chapter": "习题9.2 · 第1题 · 印刷第79页 · 逐段检查网格路线能否绕开障碍",
+          "location": "印刷第 79 页（国家平台书影 86）。原页用坐标描述机械手移动零件的折线路径，强调图中红色障碍不能碰。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/86.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.check-every-segment-of-a-grid-route-against-an-obstacle.pep7l-p79-basic",
+            "math.check-every-segment-of-a-grid-route-against-an-obstacle.pep7l-p79-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius",
+      "title": "根据零件的尺寸标注还原圆心和边缘的坐标",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第九章 平面直角坐标系",
+      "section": "习题9.2 · 第7题",
+      "goal": "把机械零件图的整尺寸、边缘偏距和圆半径分别转为坐标差，并在指定原点下保留符号。",
+      "explanation": "标注给出的是若干距离，其端点可能位于零件右边或上边。先确定坐标原点和正方向，再用整宽或整高换算圆心的位置，并用半径找圆周极点。",
+      "source": "moe-math-2022",
+      "aliases": [
+        "第九章 平面直角坐标系",
+        "习题9.2 · 第7题"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第九章 平面直角坐标系",
+          "chapter": "习题9.2 · 第7题 · 印刷第80页 · 根据零件的尺寸标注还原圆心和边缘的坐标",
+          "location": "印刷第 80 页（国家平台书影 87）。原页给出矩形零件外形、两条边到圆形局部的尺寸和半径，要求在自选坐标系中标注边角、圆心和边缘位置。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/87.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius.pep7l-p80-basic",
+            "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius.pep7l-p80-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.estimate-between-neighboring-samples-on-a-time-line-chart",
+      "title": "沿相邻观测点之间的线段估计时刻或数值",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第十二章 数据的收集、整理与描述",
+      "section": "习题12.2 · 第2题",
+      "goal": "只沿夹住目标时刻的线段估计数值，或按每段升降方向分别求目标数值的时刻。",
+      "explanation": "折线图连起已有采样点，但连线上的值是按线段估计的。先找相邻的两个样本，再按经过时间占该段总时长的比例分配该段变化量。",
+      "source": "moe-math-2022",
+      "aliases": [
+        "第十二章 数据的收集、整理与描述",
+        "习题12.2 · 第2题"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第十二章 数据的收集、整理与描述",
+          "chapter": "习题12.2 · 第2题 · 印刷第174页 · 沿相邻观测点之间的线段估计时刻或数值",
+          "location": "印刷第 174 页（国家平台书影 181）。原页按整两小时标出一组气温观测值，再要求从连线图估计没有单独读数的中间时刻温度。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/181.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.estimate-between-neighboring-samples-on-a-time-line-chart.pep7l-p174-basic",
+            "math.estimate-between-neighboring-samples-on-a-time-line-chart.pep7l-p174-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -160403,6 +160601,96 @@
       "unlocks": "math.pass-a-midpoint-across-two-intersecting-segments-with-parallel-side-angles",
       "strength": "helpful",
       "reason": "沿用交叉图中从相反射线配对对顶角的办法，将它作为证明中点结论所需的一对角。"
+    },
+    {
+      "prerequisite": "math.translation-vector-grid",
+      "unlocks": "math.tile-two-direction-periods-by-combining-integer-shifts",
+      "strength": "helpful",
+      "reason": "先检验一步平移的所有对应点同向同距，再组合两个方向的整步平移。"
+    },
+    {
+      "prerequisite": "math.compose-and-reverse-coordinate-translations",
+      "unlocks": "math.tile-two-direction-periods-by-combining-integer-shifts",
+      "strength": "helpful",
+      "reason": "将复合平移分到两个给定方向，辨认哪些位移能由这两种整步组合得到。"
+    },
+    {
+      "prerequisite": "math.parallel-properties-line-parallelism-implies-angle-relations",
+      "unlocks": "math.move-an-angle-to-an-interior-point-with-two-parallel-rays",
+      "strength": "helpful",
+      "reason": "由平行线性质搬移边的方向，再分别处理两条射线一起反向和一条反向。"
+    },
+    {
+      "prerequisite": "math.construct-parallel-through-point-preserve-corresponding-angle",
+      "unlocks": "math.move-an-angle-to-an-interior-point-with-two-parallel-rays",
+      "strength": "helpful",
+      "reason": "在角的内部把过给定点的平行线作图分别用于两条边，再追踪新顶点处形成的角。"
+    },
+    {
+      "prerequisite": "math.move-an-angle-to-an-interior-point-with-two-parallel-rays",
+      "unlocks": "math.restore-ray-direction-after-two-reflections-between-parallel-walls",
+      "strength": "helpful",
+      "reason": "两次转向时先配对平行边和相应反向射线，区分恢复原方向和仅仅平行。"
+    },
+    {
+      "prerequisite": "math.restore-ray-direction-after-two-reflections-between-parallel-walls",
+      "unlocks": "math.track-opposite-segment-directions-in-a-four-side-rectangular-rebound",
+      "strength": "helpful",
+      "reason": "先核对两道平行边只会反转同一个分量，再看相邻两边分别反转两个分量时的轨迹。"
+    },
+    {
+      "prerequisite": "math.restore-ray-direction-after-two-reflections-between-parallel-walls",
+      "unlocks": "physics.light-reflection-angle",
+      "strength": "helpful",
+      "reason": "把球路图中相对于边界法线等角的处理迁移到镜面反射光路。"
+    },
+    {
+      "prerequisite": "math.grid-route-length-versus-net-displacement",
+      "unlocks": "math.check-every-segment-of-a-grid-route-against-an-obstacle",
+      "strength": "helpful",
+      "reason": "把网格路径拆成各段长度，再加上每段都不能穿过障碍的约束。"
+    },
+    {
+      "prerequisite": "math.check-every-segment-of-a-grid-route-against-an-obstacle",
+      "unlocks": "it.explain-network-interchange-and-alternative-paths",
+      "strength": "helpful",
+      "reason": "把受阻路段从可行连接中去掉，迁移到网络图中比较允许通过的备用路径。"
+    },
+    {
+      "prerequisite": "math.point-distance-to-axis-by-perpendicular-projection",
+      "unlocks": "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius",
+      "strength": "helpful",
+      "reason": "读有符号坐标前用垂距找分量，再分别核对圆心的偏距和轮廓上极点的半径。"
+    },
+    {
+      "prerequisite": "math.recenter-local-coordinates-while-preserving-displacements",
+      "unlocks": "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius",
+      "strength": "helpful",
+      "reason": "改变图纸原点但保留全局方向后，重新核对零件尺寸的坐标差和符号。"
+    },
+    {
+      "prerequisite": "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius",
+      "unlocks": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "strength": "helpful",
+      "reason": "先从投影视图的边缘尺寸恢复孔心和轮廓，再比较哪个视图明确交代了加工需要的信息。"
+    },
+    {
+      "prerequisite": "math.data-choose-bar-line-pie-by-question",
+      "unlocks": "math.estimate-between-neighboring-samples-on-a-time-line-chart",
+      "strength": "helpful",
+      "reason": "先区分折线图用来描述随时间变化，再从夹住所求时刻的那一段估计数值。"
+    },
+    {
+      "prerequisite": "math.estimate-between-neighboring-samples-on-a-time-line-chart",
+      "unlocks": "geography.draw-climate-dual-axis-from-monthly-series",
+      "strength": "helpful",
+      "reason": "读折线时把给出的样本点和邻点之间的图上估计区分开，再以正确的纵轴尺度读月均气温。"
+    },
+    {
+      "prerequisite": "math.estimate-between-neighboring-samples-on-a-time-line-chart",
+      "unlocks": "math.stat-estimate-a-percentile-from-binned-cumulative-frequencies-by-local-interpolation",
+      "strength": "helpful",
+      "reason": "先在时间折线的局部线段按区间比例估计，再把局部比例的办法迁移到累计频数分组。"
     }
   ],
   "questions": [
@@ -479262,6 +479550,170 @@
       "feedback": "选与第一块对应的长 14 厘米的边，两边的半长都是 7 厘米。配合各自的 12 厘米的边和经核实等长的中线，才能得到一对三边分别相等的小三角形。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "math.tile-two-direction-periods-by-combining-integer-shifts.pep7l-p31-basic",
+      "topic": "math.tile-two-direction-periods-by-combining-integer-shifts",
+      "type": "number",
+      "prompt": "原图案定位点是 (0,0)。横向每步右移3格，另一种步法每步右移1格并上移2格。要到达与 (10,2) 同一位置的图案，先向右上走1步，还要向右横移几步？",
+      "transfer": false,
+      "value": 3,
+      "tolerance": 0,
+      "unit": "",
+      "hint": "先走右上一步，纵坐标便是2。余下只需补横向。",
+      "feedback": "一步右上到 (1,2)。横向还差9格，每横步3格，所以需3步。"
+    },
+    {
+      "id": "math.tile-two-direction-periods-by-combining-integer-shifts.pep7l-p31-transfer",
+      "topic": "math.tile-two-direction-periods-by-combining-integer-shifts",
+      "type": "choice",
+      "prompt": "原图案定位点为 (0,0)。每一步可沿 (3,0) 或 (1,2) 平移，也可取相反方向。下面哪个点能成为另一块同向图案的定位点？",
+      "transfer": true,
+      "options": [
+        "(2,3)",
+        "(8,2)",
+        "(8,4)",
+        "(6,4)"
+      ],
+      "correct": 2,
+      "hint": "纵坐标先确定沿第二方向走了多少步，再看横坐标的剩余差是不是3的整数倍。",
+      "feedback": "(8,4) 由两个 (1,2) 与两个 (3,0) 得到。(6,4) 和 (8,2) 扣除右上步后的横移量分别为4格和7格，都不是3的整数倍。(2,3) 的纵坐标是奇数。"
+    },
+    {
+      "id": "math.move-an-angle-to-an-interior-point-with-two-parallel-rays.pep7l-p37-basic",
+      "topic": "math.move-an-angle-to-an-interior-point-with-two-parallel-rays",
+      "type": "number",
+      "prompt": "在 68° 的 ∠AOB 内取点 P。过 P 作 PC∥OB，交 OA 于 C；作 PD∥OA，交 OB 于 D。求 ∠CPD 的度数。",
+      "transfer": false,
+      "value": 68,
+      "tolerance": 0,
+      "unit": "",
+      "hint": "把 P 指向 C、D 的两条射线分别和 OB、OA 比方向。",
+      "feedback": "PC 与 OB 反向，PD 与 OA 反向。两边都反向，所夹角仍等于 ∠AOB，即68°。"
+    },
+    {
+      "id": "math.move-an-angle-to-an-interior-point-with-two-parallel-rays.pep7l-p37-transfer",
+      "topic": "math.move-an-angle-to-an-interior-point-with-two-parallel-rays",
+      "type": "number",
+      "prompt": "在小于180°的 ∠AOB 内取点 P。过 P 作 PC∥OB 交 OA 于 C，作 PD∥OA 交 OB 于 D，且 ∠OCP 比 ∠CPD 大36°。求 ∠AOB 的度数。",
+      "transfer": true,
+      "value": 72,
+      "tolerance": 0,
+      "unit": "",
+      "hint": "当一条射线的方向取反时，两个角的和是多少？",
+      "feedback": "设 ∠CPD 为 a。则 ∠AOB=a，∠OCP=180°−a。由 180−a=a+36 得 a=72。"
+    },
+    {
+      "id": "math.restore-ray-direction-after-two-reflections-between-parallel-walls.pep7l-p38-basic",
+      "topic": "math.restore-ray-direction-after-two-reflections-between-parallel-walls",
+      "type": "choice",
+      "prompt": "在两条水平平行边之间，球向右上行，依次在上边和下边各反弹一次。每次反弹都遵循相对于边界法线的入射角等于反弹角。第二次反弹后球朝哪里？",
+      "transfer": false,
+      "options": [
+        "左下，与起始方向相反。",
+        "右上，与起始方向平行同向。",
+        "右下，与第一次反弹后相同。",
+        "左上，沿水平方向反向。"
+      ],
+      "correct": 1,
+      "hint": "先记水平方向两次都怎样，再记竖直方向分别怎样。",
+      "feedback": "水平方向始终向右。竖直方向先从向上变向下，再从向下变向上，最后恢复右上。"
+    },
+    {
+      "id": "math.restore-ray-direction-after-two-reflections-between-parallel-walls.pep7l-p38-transfer",
+      "topic": "math.restore-ray-direction-after-two-reflections-between-parallel-walls",
+      "type": "number",
+      "prompt": "平面图的上壁为 y=6，下壁为 y=0。球从 A(0,2) 向右上到 B(6,6)，在上壁反弹后碰下壁，再反弹直到首次到达 y=4。求它此时的横坐标。反弹保持与水平壁的锐角大小。",
+      "transfer": true,
+      "value": 21,
+      "tolerance": 0,
+      "unit": "",
+      "hint": "原段每向右6格，就竖直变化4格。三段用相同的纵横变化绝对值之比。",
+      "feedback": "到 B 时横坐标为6。随后下降6格，向右9格到 x=15；再上升4格，向右6格到 x=21。"
+    },
+    {
+      "id": "math.check-every-segment-of-a-grid-route-against-an-obstacle.pep7l-p79-basic",
+      "topic": "math.check-every-segment-of-a-grid-route-against-an-obstacle",
+      "type": "choice",
+      "prompt": "网格上从 (0,0) 到 (6,0)，只能走水平或竖直线段。障碍是 x=3 上从 y=−1 到 y=2 的闭线段，碰端点也算碰障碍。哪条路可走？每项给出沿途转折点。",
+      "transfer": false,
+      "options": [
+        "(0,2) 后到 (6,2)",
+        "(0,3) 后到 (6,3)",
+        "(0,−1) 后到 (6,−1)",
+        "(0,1) 后到 (6,1)"
+      ],
+      "correct": 1,
+      "hint": "逐项找横向路段和 x=3 相交的点，检查其 y。",
+      "feedback": "第二项的横段经过 (3,3)，在障碍上端以上。其余横段分别经过障碍端点或内部。"
+    },
+    {
+      "id": "math.check-every-segment-of-a-grid-route-against-an-obstacle.pep7l-p79-transfer",
+      "topic": "math.check-every-segment-of-a-grid-route-against-an-obstacle",
+      "type": "number",
+      "prompt": "在整数格点上从 (1,1) 走到 (8,2)，每步沿水平或竖直方向移动1格，活动范围为 0≤y≤5。竖直障碍 x=4 覆盖 0≤y≤3，不能触碰。求最短步数。",
+      "transfer": true,
+      "value": 12,
+      "tolerance": 0,
+      "unit": "",
+      "hint": "所有路线均须经过 x=4，在这一列允许的最低 y 是多少？",
+      "feedback": "横向至少走7格。到 x=4 时需要 y≥4，所以纵向至少上升3格再下降2格，共至少12步。沿 y=4 横跨可实现。"
+    },
+    {
+      "id": "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius.pep7l-p80-basic",
+      "topic": "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius",
+      "type": "number",
+      "prompt": "矩形零件左下角作原点，x向右、y向上。矩形高20 mm。圆孔中心距左边7 mm，距上边6 mm。求圆心的纵坐标，单位为毫米。",
+      "transfer": false,
+      "value": 14,
+      "tolerance": 0,
+      "unit": "",
+      "hint": "上边的纵坐标是20；题目给的是从上边向下的偏距。",
+      "feedback": "纵坐标从最下方向上量，圆心在上边下方6 mm，故为20−6=14 mm。"
+    },
+    {
+      "id": "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius.pep7l-p80-transfer",
+      "topic": "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius",
+      "type": "choice",
+      "prompt": "矩形零件右上角作原点，x仍向右、y仍向上。一个半径4 mm的圆孔中心在原点左方7 mm、下方6 mm。圆孔最左端的坐标是多少？",
+      "transfer": true,
+      "options": [
+        "(−7,−10)",
+        "(11,6)",
+        "(−11,−6)",
+        "(−3,−6)"
+      ],
+      "correct": 2,
+      "hint": "先写出圆心坐标。圆周最左点只需改动横坐标。",
+      "feedback": "圆心为 (−7,−6)，再向左移动4 mm 到圆周，所得坐标为 (−11,−6)。"
+    },
+    {
+      "id": "math.estimate-between-neighboring-samples-on-a-time-line-chart.pep7l-p174-basic",
+      "topic": "math.estimate-between-neighboring-samples-on-a-time-line-chart",
+      "type": "number",
+      "prompt": "观察记录为 8:00 测得14 ℃，10:00 测得20 ℃，13:00 测得17 ℃。按相邻观测点之间的直线估计，9:00 的温度为多少摄氏度？",
+      "transfer": false,
+      "value": 17,
+      "tolerance": 0,
+      "unit": "",
+      "hint": "9:00 位于前两个观测点之间，走过这段时间的一半。",
+      "feedback": "8:00 到10:00 升温6 ℃，9:00 在这一段正中，估计值14+3=17 ℃。"
+    },
+    {
+      "id": "math.estimate-between-neighboring-samples-on-a-time-line-chart.pep7l-p174-transfer",
+      "topic": "math.estimate-between-neighboring-samples-on-a-time-line-chart",
+      "type": "choice",
+      "prompt": "四次读数分别为 8:00 的16 ℃、10:00 的22 ℃、13:00 的16 ℃和16:00 的19 ℃。假定读数间每段按直线相连，图上温度为19 ℃的全部时刻是哪几次？",
+      "transfer": true,
+      "options": [
+        "10:00、13:00、16:00",
+        "9:00、11:30、16:00",
+        "9:00、12:00、16:00",
+        "9:00、11:30"
+      ],
+      "correct": 1,
+      "hint": "分别检查三条线段的两端是否夹着19 ℃，升温和降温都要检查。",
+      "feedback": "第一段和第二段均在各自的时间中点达到19 ℃，即9:00和11:30。最后一段到终点16:00才达到19 ℃。"
     }
   ]
 }

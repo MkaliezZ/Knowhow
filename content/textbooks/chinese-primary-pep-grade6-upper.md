@@ -189,6 +189,22 @@
 | 辨明人物的心里话能证明什么、旁人能否知道 | [55／60](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/60.jpg) | 依据描写心理的句子与进门先后，判断读者和人物分别知道什么。迁移题采用自编的奖章情境。 |
 | 围绕题目从正文补足文章的主要内容 | [107／112](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/112.jpg) | 两道题用自编短文练习寻找正文依据，补足标题提示的主要内容。 |
 
-两项共用 4 道题，3 道新编、1 道复用。本册现有 46 个登记知识点，均有同页题组。图谱分别衔接引语辨认与人物知情范围、概括线索与补足题目信息。
+两项共用 4 道题，3 道新编、1 道复用。本册现有 53 个登记知识点，均有同页题组。图谱分别衔接引语辨认与人物知情范围、概括线索与补足题目信息。
 
 两项均关联「第三学段 · 阅读与鉴赏第4项」。纸面选项可检查辨认和概括步骤，完整心理描写、口头交流和整篇文章概括通过相应课堂任务观察。
+
+## 第三单元 · 制作说明、证据更新与参观材料
+
+七项练习从《竹节人》《宇宙生命之谜》《故宫博物院》的具体印刷页进入。每项课内能力配一组原创基础题和迁移题。
+
+| 印刷页／国家平台图号 | 对应原课 | 练习目标 |
+| --- | --- | --- |
+| [32 / 37](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/37.jpg) | 阅读8 · 竹节人 | 改写制作指南时保留件数、约数和位置 |
+| [33 / 38](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/38.jpg) | 阅读8 · 竹节人 | 用动作效果和卡住的线索写出操作检查 |
+| [35 / 40](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/40.jpg) | 阅读8 · 竹节人 | 复述时把事情结果和感受的转折分别说清 |
+| [37 / 42](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/42.jpg) | 阅读9 · 宇宙生命之谜 | 按必需条件筛选，并保留待查对象 |
+| [38 / 43](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/43.jpg) | 阅读9 · 宇宙生命之谜 | 把每条新解释配回改变它的新观测 |
+| [42 / 47](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/47.jpg) | 阅读10 · 故宫博物院 | 用地点、年代和用途三栏核对建筑讲解 |
+| [44 / 49](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e3dc199-9c42-486b-bbee-7731bd0ee227.t/zh-CN/1787022985331/transcode/image/49.jpg) | 材料选读 · 用开放说明和图例核对路线 | 从分季公告查对入馆截止和闭馆时间 |
+
+本册有 101 个原课与栏目，另有 12 项页内活动。可按原页活动名称独立选练。
