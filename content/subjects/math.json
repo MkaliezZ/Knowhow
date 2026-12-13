@@ -164741,6 +164741,144 @@
       "unlocks": "math.vector-recognize-a-plane-basis-and-uniqueness",
       "strength": "helpful",
       "reason": "共起点合成中的两条方向转作斜基，过待表示向量的终点作平行线，读出唯一的一组分量。"
+    },
+    {
+      "prerequisite": "math.distinguish-simple-interest-from-maturity-value-with-consistent-time-units",
+      "unlocks": "english.read-an-english-savings-record-separate-deposit-interest-and-balance",
+      "strength": "helpful",
+      "reason": "先把单利中的本金、利息、本息分开并对齐期限，再核英文存款记录中余额增加来自计息还是又一笔存入。"
+    },
+    {
+      "prerequisite": "math.compare-a-target-chance-across-different-sized-equal-item-collections-by-using-a-common-total",
+      "unlocks": "english.english-sports-report-distinguish-attempts-hits-and-rate",
+      "strength": "helpful",
+      "reason": "先用同一基准比较总次数不同的两个比值，再用英语赛事简报里的命中与尝试数判断哪一方命中率更高。"
+    },
+    {
+      "prerequisite": "math.check-a-cumulative-rail-distance-graph-against-a-speed-profile",
+      "unlocks": "physics.compare-a-combined-trip-average-velocity-with-average-speed-using-the-same-window",
+      "strength": "helpful",
+      "reason": "先分辨累计路程、速度和停车平段，再对同一全程时间分别用总路程和位移求相应平均量。"
+    },
+    {
+      "prerequisite": "math.construct-a-story-consistent-with-a-staged-function-graph",
+      "unlocks": "physics.plot-paired-velocity-and-time-readings-without-confusing-the-graph-with-the-route",
+      "strength": "helpful",
+      "reason": "先从坐标轴含义解释分段图中的变化，再把速度读数对应到时刻，区分速度图形和物体所在路线。"
+    },
+    {
+      "prerequisite": "math.transfer-a-part-to-part-ratio-to-matching-part-to-whole-fractions",
+      "unlocks": "chemistry.compute-an-element-mass-fraction-from-formula-mass-and-check-label-denominators",
+      "strength": "helpful",
+      "reason": "先把两部分的比改写成某部分在整个量中的份额，再区分化学式中的个数比、元素质量比和整份中的质量分数。"
+    },
+    {
+      "prerequisite": "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors",
+      "unlocks": "chemistry.compare-scrap-metal-collection-value-using-accepted-mass-and-unit-price",
+      "strength": "helpful",
+      "reason": "先按因子的意义和单位解释乘积，再在回收账表中只将实际接收的质量与对应单价相乘。"
+    },
+    {
+      "prerequisite": "math.convert-net-package-area-to-gross-stock-by-checking-the-waste-rate-denominator",
+      "unlocks": "chemistry.use-a-consistent-dry-mass-basis-before-comparing-two-salt-recovery-yields",
+      "strength": "helpful",
+      "reason": "先判断百分数以净用料还是总量为基准，再在给定粗盐回收表中用一致的干物质称量口径计算并比较产率。"
+    },
+    {
+      "prerequisite": "math.infer-which-integer-counts-can-actually-be-reported-by-a-rounded-percentage",
+      "unlocks": "chemistry.check-whether-a-reported-mass-fraction-difference-is-resolved-by-the-record",
+      "strength": "helpful",
+      "reason": "先从百分数显示精度追溯相容的原值区间，再判断给定质量分数的表面差是否超过记录所能分辨的范围。"
+    },
+    {
+      "prerequisite": "math.ratio-total-vs-difference-recover-unit",
+      "unlocks": "geography.map-scale",
+      "strength": "helpful",
+      "reason": "先由比例关系找出一份所代表的实际量，再根据线段比例尺把地图线长换算为现实距离。"
+    },
+    {
+      "prerequisite": "math.build-binned-frequency-table-and-reconcile-row-counts",
+      "unlocks": "biology.count-unique-algal-records-by-sample-id-across-image-views",
+      "strength": "helpful",
+      "reason": "先按记录逐一核对并检查一项有没有重复进入频数，再在藻类照片表中按样本编号清点，避免把同一样本的多个视角计作多个记录。"
+    },
+    {
+      "prerequisite": "math.restore-the-full-frame-between-rounds-and-compare-sample-means-to-a-known-class-mean",
+      "unlocks": "biology.germination-vigor-sample-rate",
+      "strength": "helpful",
+      "reason": "先核对每轮样本来自同一完整取样框架，再在同批种子的纸面记录中检查哪些数能作为发芽率的分子和分母。"
+    },
+    {
+      "prerequisite": "math.pool-compatible-repeat-batches-by-trial-count-rather-than-averaging-rates",
+      "unlocks": "biology.interpret-floating-leaf-disc-counts-as-an-indirect-observation",
+      "strength": "helpful",
+      "reason": "先按次数合并条件相容的批次比例，再比较纸面叶圆片记录中不同批次的浮起比例及其作为间接证据的局限。"
+    },
+    {
+      "prerequisite": "math.large-number-truncated-unit-vs-rounding",
+      "unlocks": "history.preserve-library-count-dates-units-and-approximation",
+      "strength": "helpful",
+      "reason": "先区分按万改写与舍入近似数，再在馆藏统计转述中保留件数单位、记录日期以及原表中的约数性质。"
+    },
+    {
+      "prerequisite": "math.calendar-nine-cell-sum-center-and-edge-conditions",
+      "unlocks": "history.use-labeled-years-to-read-an-unscaled-textbook-timeline",
+      "strength": "helpful",
+      "reason": "先判断由日历布局推出固定间隔所需的规则与边界，再用历史时间轴明确标出的年份求事件间隔，避免用画面距离代替日期差。"
+    },
+    {
+      "prerequisite": "math.derive-equivalent-proportions-by-cross-products-and-test-new-denominators",
+      "unlocks": "history.late-ming-silver-supply-tax-and-conversion-rates",
+      "strength": "helpful",
+      "reason": "先按题定基准等值换算比，并核对分母的实际指代，再使用具体史料中的银、钱、粮换算记录分析折纳额度。"
+    },
+    {
+      "prerequisite": "math.recover-total-and-missing-category-from-linked-charts",
+      "unlocks": "chinese.information-table-summary",
+      "strength": "helpful",
+      "reason": "先识别频数与占比是否来自同一调查、分母和类别能否对齐，再把表格中的趋势转述为带口径的语文结论。"
+    },
+    {
+      "prerequisite": "math.bundle-shared-portions-before-checking-person-and-item-totals",
+      "unlocks": "civics.separate-participant-counts-from-cooperation-document-counts",
+      "strength": "helpful",
+      "reason": "先按人数和人们共同使用的物件分别核对总量，再按参与方与合作文件的计数对象分别读合作数据。"
+    },
+    {
+      "prerequisite": "math.mean-compare-combine-unequal-group-counts",
+      "unlocks": "civics.limit-a-public-chart-claim-to-its-population-and-period",
+      "strength": "helpful",
+      "reason": "先让统计数带上确切组别与组规模，验证什么时候可以合并，再用公共图表注明的人群和年份限定可对外转述的结论。"
+    },
+    {
+      "prerequisite": "math.distinguish-a-fixed-day-of-month-from-a-fixed-number-of-days-between-events",
+      "unlocks": "civics.audit-public-legislative-comment-counts-and-time-windows",
+      "strength": "helpful",
+      "reason": "先把日历上的日期与覆盖的天数分开，再区分公开征求意见统计中的记录起止和评论数量。"
+    },
+    {
+      "prerequisite": "math.rank-round-by-round-decimal-scores-using-running-totals",
+      "unlocks": "english.read-opposite-score-directions-in-an-event-table",
+      "strength": "helpful",
+      "reason": "先看清一轮的成绩、累计数和所用排序规则，再按英语赛表题头要求分别比较时间和距离，避免把高分方向套到所有列。"
+    },
+    {
+      "prerequisite": "math.plot-the-base-parabola-using-symmetric-sample-pairs",
+      "unlocks": "physics.compare-resistive-heating-with-current-squared-and-a-controlled-duration",
+      "strength": "helpful",
+      "reason": "先从二次函数底图认识平方关系，比较同系数且非负的两种输入，再在电阻与时长给定的纸面数据中按电流的平方倍率比较热量。"
+    },
+    {
+      "prerequisite": "math.linear-count-schedule-offset-start",
+      "unlocks": "chinese.match-caption-table-and-scope",
+      "strength": "helpful",
+      "reason": "先区分起始值和每步变化量并检查固定增量是否有依据，再转述说明文图表中的原高与现高，避免从两个端点虚构逐期变化。"
+    },
+    {
+      "prerequisite": "math.pie-chart-rounded-labels-sum-and-precision",
+      "unlocks": "geography.distinguish-mineral-trade-value-and-share-on-a-dual-axis-chart",
+      "strength": "helpful",
+      "reason": "先把图上的份额还原为某一部分占同组总量的关系，再分别核对看似相反的矿产贸易额与份额变化对应的量和分母。"
     }
   ],
   "questions": [

@@ -96,6 +96,8 @@
 
 九门优先学科已登记的 9,618 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 733 个在库点待配，其中艺术有 244 个，科学有 105 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
+数学图谱新增 23 条跨学科先修关系。能直接连接其他学科的数学知识点从 870 增至 893，数学在库点共 2,681 个。学生可从数学的比率、图表和模型出发，在英语、物理、化学、地理、生物、历史、语文和道德与法治的原页题组中应用这些方法。 [数学跨科练习](../../content/standards/math.md#从比率和图表读懂八科材料)
+
 英语、数学、科学、道德与法治增加 41 个选练入口。八下英语从原页练对话追问、故事摘要和第一人称改写。高中数学补入北师大版必修第二册平面向量的十组原页选练。武汉版九上科学补齐十个已登记的同册题组。二上道德与法治练习分辨提议和班级约定、记录值日和交接。新增 21 个知识点、82 道诊断题和 41 条图谱关系，其中 11 条跨学科。补齐已登记的 10 处册次题组缺口。 [人教八下英语对话与叙事](../../content/textbooks/english-junior-pep-grade8-lower.md) · [北师大高中数学平面向量](../../content/textbooks/math-senior-bnu-second-volume-plane-vectors.md) · [武汉版九上科学](../../content/textbooks/science-wuhan-grade9-upper-original-pages.md) · [统编二上道德与法治班级生活](../../content/textbooks/civics-grade2.md)
 
 数学、生物、物理、语文增加 42 个选练入口。九上数学对照原页练习性质、判定与正方形内嵌图形。七下生物用给定图示和记录读植物结构、物质变化和环境证据。高中物理读取原子模型、光谱和核素记录，补充七个术语的首见页题组。七下语文核对反复的作用、叙述层次和简明改写。新增 29 个知识点、84 道诊断题和 42 条图谱关系，其中 11 条跨学科。 [北师大九上特殊平行四边形](../../content/textbooks/math-junior-bnu-nine-upper-quadrilaterals.md) · [人教七下生物图示与记录](../../content/textbooks/biology-junior-pep-seven-lower.md) · [高中物理原子结构研究证据](../../content/textbooks/physics-senior-pep-select-third.md) · [统编七下语文读物写法](../../content/textbooks/chinese-junior-pep-grade7-lower.md)
