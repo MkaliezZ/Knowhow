@@ -305,3 +305,26 @@
 | [第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/27.jpg) | Vocabulary in Use · 构词 | 从英语形容词词尾 -less 读出缺少的事物 |
 | [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/28.jpg) | Writing · 笔记改成对话 | 把第三人称英文记录改写成当事人的回答 |
 | [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/29.jpg) | Project · 资料册展示 | 用英语资料卡回答研究问题并保留证据范围 |
+
+## Unit 7 A Good Read · 小说、书评与阅读日志
+
+新增 14 组教材原页选练，每组含一道基础题和一道迁移题。本册原有 149 个登记知识点，其中 149 个已有同版练习。新增后可按 163 个知识点选练。
+
+练习从小说片段和对白出发，核对人物关系、情节因果、书目信息及阅读日志。用纸面原创新材料分析书评与剧本。
+
+| 印刷页 | 教材栏目 | 学习任务 |
+| --- | --- | --- |
+| [第 61 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/70.jpg) | Look and share | 在英文读图说明中保留可见线索与未证实的书类 |
+| [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/71.jpg) | Section A 1a–1d | 从英文简介选书架时区分故事背景与读者要解决的问题 |
+| [第 63 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/72.jpg) | Section A 2a–2c | 把英文读书报告的人物行动与报告者学到的内容填入不同栏 |
+| [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/73.jpg) | Section A 3a–3b | 用英文复述保留眼下目标和下一步受阻的原因 |
+| [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/74.jpg) | Grammar Focus 4c | 在阅读报告中切换过去日期与截至今天的统计 |
+| [第 66 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/75.jpg) | Section B 1b | 用亲属关系核对英语梗概中的人物指代 |
+| [第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/76.jpg) | Section B 1c–1d | 沿情节图核对因果连接，并识别只有时间先后的句子 |
+| [第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/77.jpg) | Vocabulary in Use 2b | 用 base 和 based on 找出英语改编说明的来源方向 |
+| [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/78.jpg) | Writing 3a | 在英语读书报告中把创作时间和获奖时间对应到不同事实 |
+| [第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/78.jpg) | Writing 3a–3b | 用英语让步句同时保留不利情节和正向读后评价 |
+| [第 70 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/79.jpg) | Project 4a–4c | 核对阅读日志里的读者姓名、原书作者和小组编号 |
+| [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/100.jpg) | Reading Plus · The Boy and the Elf | 把英语剧本中的口头承诺与舞台动作相互核对 |
+| [第 92 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/101.jpg) | Reading Plus · The Boy and the Elf | 用共同参照核对角色说的变大与场景实际显示的变化 |
+| [第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/467816b8-e76c-43fc-afc7-91638f97dba8.t/zh-CN/1772437836988/transcode/image/102.jpg) | Reading Plus · Proverbs | 用情节里的角色互换挑出相符的英语谚语含义 |

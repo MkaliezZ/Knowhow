@@ -38,6 +38,8 @@
 
 北师大版数学七年级下册第一章有 18 组原页选练，从幂的运算到整式乘除和乘法公式。 [七下整式的乘除](../textbooks/math-junior-bnu-seven-lower-polynomial-operations.md)
 
+北师大版数学七年级下册第二章有 14 组原页选练，比较角的位置关系、平行的判定和性质。 [七下相交线与平行线](../textbooks/math-junior-bnu-seven-lower-intersections.md)
+
 北师大版数学七年级下册第三章有 12 项概率选练，覆盖事件判断、频率估计、等可能计数和章末游戏推理。 [概率初步原页选练](../textbooks/math-junior-bnu-seven-lower-probability.md)
 
 四下数学的两个版本名现可选同一套 56 个知识点、64 组原页练习。第 16 页用三个方向的视图还原积木，第 75 页从逐轮小数得分排累计名次，两份无页码附页可分别练对折和平移。 [四下数学逐页选练](../textbooks/math-primary-pep-four-lower-2022-reviewed.md)

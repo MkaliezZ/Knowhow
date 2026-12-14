@@ -83,7 +83,7 @@
 
 ## 选择性必修3 舞蹈创编与表演
 
-本册主编叶笛。全书 106 个电子页，14 个编号课次关联 16 个知识点和 32 道诊断题。[国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=fd98130a-b9e5-4bc3-a212-f0bdf6460179&catalogType=tchMaterial&subCatalog=dzjc) · [印本目录](https://media.keben.app/633f4db82404b9ea8e64e42b4729168e9a915fd022af5547473ced547000f6de.pdf#page=6)
+本册主编叶笛。全书 106 个电子页，14 个编号课次的 16 个已登记知识点均可按本册原页选练，新增 32 道基础题和迁移题。[国家平台原书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=fd98130a-b9e5-4bc3-a212-f0bdf6460179&catalogType=tchMaterial&subCatalog=dzjc) · [印本目录](https://media.keben.app/633f4db82404b9ea8e64e42b4729168e9a915fd022af5547473ced547000f6de.pdf#page=6)
 
 课堂取证可从相同视角记录两轮小组试演，让学生指出动作接续、队形或力度的哪一处变化可以被同伴看见。
 
@@ -103,6 +103,29 @@
 | 异国舞影 | [79 · 古老神秘的南亚舞蹈](https://media.keben.app/633f4db82404b9ea8e64e42b4729168e9a915fd022af5547473ced547000f6de.pdf#page=86) | 印刷第82—84页以本课选取的印度舞手势组成单人或多人手语舞句。两题使用题内约定词义，检验动作指向能否交代谁对谁行动。 |
 | 异国舞影 | [85 · 缤纷多姿的欧洲舞蹈](https://media.keben.app/633f4db82404b9ea8e64e42b4729168e9a915fd022af5547473ced547000f6de.pdf#page=92) | 印刷第86—88页区分脚尖打击、单脚跳与移重的踏步，再以基本步法组织接龙。两题检验击地发声与承担体重的差别及其对下一个步法的限制。 |
 | 异国舞影 | [90 · 热情如火的拉美舞蹈](https://media.keben.app/633f4db82404b9ea8e64e42b4729168e9a915fd022af5547473ced547000f6de.pdf#page=97) | 印刷第90—92页要求观察探戈并学习闭式、外侧和侧行的双人配合。现有两题检验相对位置与起步提示，能诊断换位后同伴能否共同启动。<br>印刷第92至93页要求列出段落、人数、调度、时间和舞美，依据探戈片段设计舞蹈结构表。题组用于检查计划能否排演和修订。 |
+
+### 舞蹈创编与表演的同版原页选练
+
+高中十至十二年级可按下表进入各组练习。题目使用自编拍位表、场记和舞台资料，练习读谱、节拍、位置及创作证据。
+
+| 印刷页／国家平台图号 | 单元与课次 | 选练任务 |
+| --- | --- | --- |
+| [8／15](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/15.jpg) | 第一单元 中国古典舞 · 第1课 训练之章 | 在同一拍位核查接力中已经加入的动作 |
+| [13／20](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/20.jpg) | 第一单元 中国古典舞 · 第2课 身韵之美 | 用同长场记核对视线、重心标记和收势效果 |
+| [18／25](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/25.jpg) | 第一单元 中国古典舞 · 第3课 表演之绚 | 用诗句的动作对象和转折校对舞句场记 |
+| [26／33](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/33.jpg) | 第二单元 中国民族民间舞 · 第1课 大地欢动 | 从固定面具以外的线索辨认情绪转折 |
+| [31／38](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/38.jpg) | 第二单元 中国民族民间舞 · 第2课 农牧风姿 | 分开标注拟兽动机和全组共用的连接段 |
+| [36／43](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/43.jpg) | 第二单元 中国民族民间舞 · 第3课 滨海灵韵 | 把劳动观察的节拍与群舞插入的队形变化分别记录 |
+| [41／48](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/48.jpg) | 第二单元 中国民族民间舞 · 第4课 草原气魄 | 用队形与返回的动机推进舞段主题 |
+| [46／53](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/53.jpg) | 第二单元 中国民族民间舞 · 第5课 绿洲情致 | 按同一次记录对齐地方舞动作和重拍 |
+| [53／60](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/60.jpg) | 第三单元 芭蕾与现代舞 · 第1课 足尖上的艺术 | 沿同一舞台时点对读动作、声音和视觉资料 |
+| [57／64](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/64.jpg) | 第三单元 芭蕾与现代舞 · 第1课 足尖上的艺术 | 把静态画面证据和为它补出的动作路径分开 |
+| [63／70](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/70.jpg) | 第三单元 芭蕾与现代舞 · 第2课 直指心灵的艺术 | 分别读取舞谱栏位、空间标记与拍位 |
+| [77／84](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/84.jpg) | 第四单元 异国舞影 · 第1课 典雅内敛的东亚舞蹈 | 以连续动作的固定拍差核对舞蹈卡农 |
+| [83／90](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/90.jpg) | 第四单元 异国舞影 · 第2课 古老神秘的南亚舞蹈 | 用约定手语识别表演者和指向对象 |
+| [87／94](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/94.jpg) | 第四单元 异国舞影 · 第3课 缤纷多姿的欧洲舞蹈 | 把击地声音与动作后的支撑脚分栏 |
+| [92／99](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/99.jpg) | 第四单元 异国舞影 · 第4课 热情如火的拉美舞蹈 | 用双人位置图和拍位记录核对共同起步 |
+| [93／100](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/100.jpg) | 第四单元 异国舞影 · 第4课 热情如火的拉美舞蹈 | 把段落、时间、出入口和修改写进舞段结构计划 |
 
 ## 选择性必修4 戏剧创编与表演
 

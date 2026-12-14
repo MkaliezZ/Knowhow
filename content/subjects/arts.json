@@ -8892,6 +8892,24 @@
           "chapter": "热情如火的拉美舞蹈",
           "reference": "https://media.keben.app/633f4db82404b9ea8e64e42b4729168e9a915fd022af5547473ced547000f6de.pdf#page=97",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=fd98130a-b9e5-4bc3-a212-f0bdf6460179&catalogType=tchMaterial&subCatalog=dzjc"
+        },
+        {
+          "name": "人教版高中艺术",
+          "volume": "选择性必修3 舞蹈创编与表演",
+          "grade_range": [
+            10,
+            12
+          ],
+          "band": "高中",
+          "unit": "第四单元 异国舞影 · 第4课 热情如火的拉美舞蹈 · 原页选练",
+          "chapter": "第四单元 异国舞影 · 第4课 热情如火的拉美舞蹈 · 第93页 · 把段落、时间、出入口和修改写进舞段结构计划",
+          "location": "印刷第 93 页（国家平台第 100 图）。原页要求编写舞蹈结构计划并以案例分析和互评检验；上一页表逐段登记内容、舞蹈人数、舞蹈处理、音乐、时长与舞美。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fd98130a-b9e5-4bc3-a212-f0bdf6460179.t/zh-CN/1787023136688/transcode/image/100.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=fd98130a-b9e5-4bc3-a212-f0bdf6460179&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "arts.stage-and-revise-a-complete-short-dance-with-a-scene-map.r232-dance-p93-basic",
+            "arts.stage-and-revise-a-complete-short-dance-with-a-scene-map.r232-dance-p93-transfer"
+          ]
         }
       ]
     },
@@ -27971,6 +27989,40 @@
       "correct": 0,
       "hint": "先找这个角色要做的两个动作或用途。",
       "feedback": "抬手指图与展示姓名是实际任务。看袖口和胸前标记能否同时配合，才有设计改动的依据。"
+    },
+    {
+      "id": "arts.stage-and-revise-a-complete-short-dance-with-a-scene-map.r232-dance-p93-basic",
+      "topic": "arts.stage-and-revise-a-complete-short-dance-with-a-scene-map",
+      "transfer": false,
+      "textbook_only": true,
+      "type": "choice",
+      "prompt": "虚构节目计划写“第1段两人从左侧进入，末尾走到中央；第2段标为右侧开始”。要让两个场段衔接，哪条最需要补？",
+      "options": [
+        "两段之间怎么从中央换到右侧，以及这一过渡在哪几拍",
+        "把两段名称改成颜色",
+        "换掉所有舞台坐标",
+        "只在表尾补填写日期"
+      ],
+      "correct": 0,
+      "hint": "对照前一段结束地点和下一段开始地点。",
+      "feedback": "两段的地点对不上，需要明确过渡方向与拍位；这些记录才能用于检查或修改整段结构。"
+    },
+    {
+      "id": "arts.stage-and-revise-a-complete-short-dance-with-a-scene-map.r232-dance-p93-transfer",
+      "topic": "arts.stage-and-revise-a-complete-short-dance-with-a-scene-map",
+      "transfer": true,
+      "textbook_only": true,
+      "type": "choice",
+      "prompt": "两轮虚构场记：甲版过渡第7拍，乙版改为第9拍，两版其他部分相同。小组要写“过渡更容易看懂”。哪个验收记录能帮助核对？",
+      "options": [
+        "只写我们的预期结论",
+        "保留甲乙两份有拍位的表，让同伴分别指出过渡发生的位置，再记录复述",
+        "用同伴喜爱的颜色选定版本",
+        "只汇报最后一次总时长，删除旧表"
+      ],
+      "correct": 1,
+      "hint": "让前后版本、过渡拍位和同伴反馈应该能互相查到。",
+      "feedback": "两版资料和可复查的反馈才能支持比较。保留旧版也能确定改动只影响了这一处。"
     }
   ]
 }

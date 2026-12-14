@@ -4325,6 +4325,8 @@ mod tests {
                 ..Filter::default()
             };
             let mut located = BTreeMap::<_, u8>::new();
+            let pep_dance = edition == "人教版高中艺术" && volume == "选择性必修3 舞蹈创编与表演";
+            let mut dance_pages = BTreeSet::new();
             for topic in graph.search(&filter) {
                 let questions = graph.questions_for(&topic.id);
                 for transfer in [false, true] {
@@ -4344,6 +4346,32 @@ mod tests {
                 {
                     let chapter = place.chapter.as_deref().unwrap();
                     if let Some((lesson, activity)) = chapter.split_once(" · ") {
+                        // Dance activities include the unit and a numbered lesson before the page.
+                        let (lesson, activity) = if pep_dance && lesson.contains("单元 ") {
+                            let (numbered, rest) = activity.split_once(" · ").unwrap();
+                            let unit = format!("{lesson} · {numbered} · 原页选练");
+                            assert_eq!(place.unit.as_deref(), Some(unit.as_str()));
+                            let (number, name) = numbered.split_once(' ').unwrap();
+                            let n = number
+                                .strip_prefix('第')
+                                .and_then(|s| s.strip_suffix('课'))
+                                .unwrap()
+                                .parse::<usize>()
+                                .unwrap();
+                            let (start, count) = match lesson {
+                                "第一单元 中国古典舞" => (0, 3),
+                                "第二单元 中国民族民间舞" => (3, 5),
+                                "第三单元 芭蕾与现代舞" => (8, 2),
+                                "第四单元 异国舞影" => (10, 4),
+                                _ => panic!("未识别的舞蹈单元 {lesson}"),
+                            };
+                            assert!((1..=count).contains(&n));
+                            let entry = contents.split(delimiter).nth(start + n - 1).unwrap();
+                            assert_eq!(entry.split_once('@').unwrap().0, name);
+                            (name, rest)
+                        } else {
+                            (lesson, activity)
+                        };
                         assert!(expected.iter().any(|(name, _)| *name == lesson));
                         let (label, title) = activity.split_once(" · ").unwrap();
                         let page: usize = label
@@ -4354,6 +4382,15 @@ mod tests {
                             .unwrap();
                         let source = place.reference.as_deref().unwrap();
                         let file_page = page + offset;
+                        if pep_dance {
+                            let (page_lesson, _) = expected
+                                .iter()
+                                .filter(|(_, start)| *start <= page)
+                                .max_by_key(|(_, start)| *start)
+                                .unwrap();
+                            assert_eq!(*page_lesson, lesson, "{chapter}");
+                            dance_pages.insert(page);
+                        }
                         let location = place.location.replace(' ', "");
                         let location = location.strip_prefix("学生用书").unwrap_or(&location);
                         assert!(
@@ -4418,6 +4455,13 @@ mod tests {
                 expected,
                 "{volume}"
             );
+            if pep_dance {
+                for page in [
+                    8, 13, 18, 26, 31, 36, 41, 46, 53, 57, 63, 77, 83, 87, 92, 93,
+                ] {
+                    assert!(dance_pages.contains(&page), "{volume} 缺少第{page}页选练");
+                }
+            }
             for ((chapter, _), grade) in located {
                 assert!(grade >= 10, "{volume} {chapter} 最高题组年级为 {grade}");
             }
