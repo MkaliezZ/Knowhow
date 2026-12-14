@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 11,446 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 11,484 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、物理增加 56 个选练入口。英语对照图表找出谁有什么物品，再读懂借文具的对话。数学比较信号灯时间分配和优惠券方案，说明模型的假设。语文围绕一句话选择写景细节，检查段落是否写清了同一个意思。物理按记录的时间段计算电功率，比较串并联电路的读数。新增 38 个知识点、98 道诊断题和 52 条图谱关系，其中 14 条跨学科。 [接力版英语四下第六单元](../../content/textbooks/english-primary-jieli-grade4-lower-unit-6.md) · [沪教数学必修第四册数学建模引论和前两个案例](../../content/textbooks/math-senior-shanghai-required-four-intro-and-models.md) · [五四制语文三上第六单元](../../content/textbooks/chinese-primary-pep-54-three-upper-landscape-paragraphs.md) · [鲁科物理必修第三册电功、电功率与串并联](../../content/textbooks/physics-senior-luke-required-third-work-heat-and-circuit-records.md)
 
 英语、化学、生物增加 29 个选练入口。英语结合复习页和第五单元的图文练习，核对对话中的人物和细节。化学对照材料的物态记录和取向示意图，判断模型能解释哪些性质。生物根据植物特征和生境记录，比较保护资料的统计范围。新增 21 个知识点、58 道诊断题和 31 条图谱关系，其中 10 条跨学科。 [接力版英语四下第一次复习与第五单元](../../content/textbooks/english-primary-jieli-grade4-lower-revision-1-unit-5.md) · [鲁科化学选择性必修二聚集状态](../../content/textbooks/chemistry-senior-luke-selective-two-aggregate-evidence.md) · [冀少版生物七上生物资源及其保护](../../content/textbooks/biology-junior-hebei-seven-upper-conservation-evidence.md)
 

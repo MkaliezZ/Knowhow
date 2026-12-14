@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 27,519 个知识点和发展目标，以及 142,077 道诊断题。41,227 条关系包含 33,304 条学科内关系和 7,923 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 11,446 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 6,116 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,362 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 27,557 个知识点和发展目标，以及 142,175 道诊断题。41,279 条关系包含 33,342 条学科内关系和 7,937 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 11,484 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 6,130 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,362 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、语文、物理增加 56 个选练入口。英语对照图表找出谁有什么物品，再读懂借文具的对话。数学比较信号灯时间分配和优惠券方案，说明模型的假设。语文围绕一句话选择写景细节，检查段落是否写清了同一个意思。物理按记录的时间段计算电功率，比较串并联电路的读数。新增 38 个知识点、98 道诊断题和 52 条图谱关系，其中 14 条跨学科。 [接力版英语四下第六单元](content/textbooks/english-primary-jieli-grade4-lower-unit-6.md) · [沪教数学必修第四册数学建模引论和前两个案例](content/textbooks/math-senior-shanghai-required-four-intro-and-models.md) · [五四制语文三上第六单元](content/textbooks/chinese-primary-pep-54-three-upper-landscape-paragraphs.md) · [鲁科物理必修第三册电功、电功率与串并联](content/textbooks/physics-senior-luke-required-third-work-heat-and-circuit-records.md)
 
 英语、化学、生物增加 29 个选练入口。英语结合复习页和第五单元的图文练习，核对对话中的人物和细节。化学对照材料的物态记录和取向示意图，判断模型能解释哪些性质。生物根据植物特征和生境记录，比较保护资料的统计范围。新增 21 个知识点、58 道诊断题和 31 条图谱关系，其中 10 条跨学科。 [接力版英语四下第一次复习与第五单元](content/textbooks/english-primary-jieli-grade4-lower-revision-1-unit-5.md) · [鲁科化学选择性必修二聚集状态](content/textbooks/chemistry-senior-luke-selective-two-aggregate-evidence.md) · [冀少版生物七上生物资源及其保护](content/textbooks/biology-junior-hebei-seven-upper-conservation-evidence.md)
 

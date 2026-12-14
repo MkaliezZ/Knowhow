@@ -52865,6 +52865,21 @@
             "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain.q1",
             "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain.q3"
           ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "案例1 · 红绿灯管理 · 第8页 · 用允许的取值范围复核二次模型的最小值点",
+          "location": "印刷第 8 页（国家平台第 15 图）。二次模型配方后还要检查自变量范围。若顶点不在范围内，可比较到顶点的距离。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/15.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain.shs-four-models-p8-basic",
+            "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain.shs-four-models-p8-transfer"
+          ]
         }
       ]
     },
@@ -128611,6 +128626,21 @@
             "math.revise-a-mathematical-model-after-its-assumptions-fail.pep7u-feature-p142-basic",
             "math.revise-a-mathematical-model-after-its-assumptions-fail.pep7u-feature-p142-transfer"
           ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "引论 · 第2页 · 从检验失败的现象找出应修改的模型假设",
+          "location": "印刷第 2 页（国家平台第 9 图）。建模过程图把与实际不符的结果引回建模环节。回看具体偏差才能决定需要修改的假设。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/9.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.revise-a-mathematical-model-after-its-assumptions-fail.shs-four-models-p2-basic",
+            "math.revise-a-mathematical-model-after-its-assumptions-fail.shs-four-models-p2-transfer"
+          ]
         }
       ]
     },
@@ -145407,6 +145437,366 @@
           "diagnostic_questions": [
             "math.space-choose-solid-model-detail-to-match-a-building-measurement.shs-three-intro-p57-basic",
             "math.space-choose-solid-model-detail-to-match-a-building-measurement.shs-three-intro-p57-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.select-a-function-or-distribution-model-by-the-question-being-asked",
+      "title": "按问题选择确定关系或分布模型",
+      "subject": "数学",
+      "grade": 10,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "数学建模 · 引论与案例1、2",
+      "section": "引论",
+      "goal": "能按问题选择确定关系或分布模型，并用题中条件说明理由。",
+      "explanation": "引论把函数模型与统计资料并列。已知规则求输出和从重复观测描述差异，需要保留的信息不同。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "引论 · 第1页 · 按问题选择确定关系或分布模型",
+          "location": "印刷第 1 页（国家平台第 8 图）。引论把函数模型与统计资料并列。已知规则求输出和从重复观测描述差异，需要保留的信息不同。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/8.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.select-a-function-or-distribution-model-by-the-question-being-asked.shs-four-models-p1-basic",
+            "math.select-a-function-or-distribution-model-by-the-question-being-asked.shs-four-models-p1-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.compare-competing-models-on-the-same-held-out-task",
+      "title": "用同一评价规则和检验任务比较不同模型",
+      "subject": "数学",
+      "grade": 10,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "数学建模 · 引论与案例1、2",
+      "section": "引论",
+      "goal": "能用同一评价规则和检验任务比较不同模型，并用题中条件说明理由。",
+      "explanation": "引论要求把建模各步连起来考虑。不同方案可以同时成立，比较前要约定相同任务和检验依据。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "引论 · 第3页 · 用同一评价规则和检验任务比较不同模型",
+          "location": "印刷第 3 页（国家平台第 10 图）。引论要求把建模各步连起来考虑。不同方案可以同时成立，比较前要约定相同任务和检验依据。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/10.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.compare-competing-models-on-the-same-held-out-task.shs-four-models-p3-basic",
+            "math.compare-competing-models-on-the-same-held-out-task.shs-four-models-p3-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.record-which-model-inputs-were-given-and-which-were-estimated",
+      "title": "在建模报告中标明给定数据和自行估计的参数",
+      "subject": "数学",
+      "grade": 10,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "数学建模 · 引论与案例1、2",
+      "section": "引论",
+      "goal": "能在建模报告中标明给定数据和自行估计的参数，并用题中条件说明理由。",
+      "explanation": "引论介绍不同层次的建模活动与报告写作。由小组自行补定的条件需要留下理由，便于他人检验。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "引论 · 第4页 · 在建模报告中标明给定数据和自行估计的参数",
+          "location": "印刷第 4 页（国家平台第 11 图）。引论介绍不同层次的建模活动与报告写作。由小组自行补定的条件需要留下理由，便于他人检验。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/11.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.record-which-model-inputs-were-given-and-which-were-estimated.shs-four-models-p4-basic",
+            "math.record-which-model-inputs-were-given-and-which-were-estimated.shs-four-models-p4-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.turn-an-open-case-into-a-comparison-with-a-measurable-outcome",
+      "title": "把开放情境改写成有可测指标的比较问题",
+      "subject": "数学",
+      "grade": 10,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "数学建模 · 引论与案例1、2",
+      "section": "第1部分 · 案例导入",
+      "goal": "能把开放情境改写成有可测指标的比较问题，并用题中条件说明理由。",
+      "explanation": "案例导入邀请读者自行提出问题。明确比较对象、时间范围和可测量结果后才能用记录核对。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "第1部分 · 案例导入 · 第5页 · 把开放情境改写成有可测指标的比较问题",
+          "location": "印刷第 5 页（国家平台第 12 图）。案例导入邀请读者自行提出问题。明确比较对象、时间范围和可测量结果后才能用记录核对。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/12.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.turn-an-open-case-into-a-comparison-with-a-measurable-outcome.shs-four-models-p5-basic",
+            "math.turn-an-open-case-into-a-comparison-with-a-measurable-outcome.shs-four-models-p5-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.separate-steady-arrival-assumptions-from-total-counts",
+      "title": "区分均匀到达假设与只给总量的记录",
+      "subject": "数学",
+      "grade": 10,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "数学建模 · 引论与案例1、2",
+      "section": "案例1 · 红绿灯管理",
+      "goal": "能区分均匀到达假设与只给总量的记录，并用题中条件说明理由。",
+      "explanation": "案例首先简化到达过程。总量相同的两段记录仍可能有不同的时间分布。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "案例1 · 红绿灯管理 · 第6页 · 区分均匀到达假设与只给总量的记录",
+          "location": "印刷第 6 页（国家平台第 13 图）。案例首先简化到达过程。总量相同的两段记录仍可能有不同的时间分布。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/13.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.separate-steady-arrival-assumptions-from-total-counts.shs-four-models-p6-basic",
+            "math.separate-steady-arrival-assumptions-from-total-counts.shs-four-models-p6-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.sum-waiting-and-per-item-restart-costs-without-double-counting",
+      "title": "把逐个等待时间和每次额外延迟分别计入总量",
+      "subject": "数学",
+      "grade": 10,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "数学建模 · 引论与案例1、2",
+      "section": "案例1 · 红绿灯管理",
+      "goal": "能把逐个等待时间和每次额外延迟分别计入总量，并用题中条件说明理由。",
+      "explanation": "总滞留时间由排队等待和附加启动时间组成。每项都要核清是按一个对象还是整批计算。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "案例1 · 红绿灯管理 · 第7页 · 把逐个等待时间和每次额外延迟分别计入总量",
+          "location": "印刷第 7 页（国家平台第 14 图）。总滞留时间由排队等待和附加启动时间组成。每项都要核清是按一个对象还是整批计算。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/14.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.sum-waiting-and-per-item-restart-costs-without-double-counting.shs-four-models-p7-basic",
+            "math.sum-waiting-and-per-item-restart-costs-without-double-counting.shs-four-models-p7-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.challenge-a-uniform-arrival-model-with-a-bursty-record",
+      "title": "用成批到达的记录检查平均等待模型的局限",
+      "subject": "数学",
+      "grade": 10,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "数学建模 · 引论与案例1、2",
+      "section": "案例1 · 红绿灯管理",
+      "goal": "能用成批到达的记录检查平均等待模型的局限，并用题中条件说明理由。",
+      "explanation": "案例回顾讨论了均匀假设和实际随机变化。预测平均水平不能保证每次观测都接近它。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "案例1 · 红绿灯管理 · 第9页 · 用成批到达的记录检查平均等待模型的局限",
+          "location": "印刷第 9 页（国家平台第 16 图）。案例回顾讨论了均匀假设和实际随机变化。预测平均水平不能保证每次观测都接近它。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/16.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.challenge-a-uniform-arrival-model-with-a-bursty-record.shs-four-models-p9-basic",
+            "math.challenge-a-uniform-arrival-model-with-a-bursty-record.shs-four-models-p9-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.distinguish-coupon-savings-from-relative-discount-and-outlay",
+      "title": "把优惠金额、优惠率和实付金额分成三个问题",
+      "subject": "数学",
+      "grade": 10,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "数学建模 · 引论与案例1、2",
+      "section": "案例2 · 优惠券",
+      "goal": "能把优惠金额、优惠率和实付金额分成三个问题，并用题中条件说明理由。",
+      "explanation": "面对多档优惠券，比较结果取决于所问的是减免额、减免额所占比例还是最后要付的钱。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "案例2 · 优惠券 · 第10页 · 把优惠金额、优惠率和实付金额分成三个问题",
+          "location": "印刷第 10 页（国家平台第 17 图）。面对多档优惠券，比较结果取决于所问的是减免额、减免额所占比例还是最后要付的钱。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/17.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.distinguish-coupon-savings-from-relative-discount-and-outlay.shs-four-models-p10-basic",
+            "math.distinguish-coupon-savings-from-relative-discount-and-outlay.shs-four-models-p10-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.assign-the-threshold-order-to-the-correct-coupon-rate-branch",
+      "title": "按含端点的满减规则选取优惠率分段",
+      "subject": "数学",
+      "grade": 10,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "数学建模 · 引论与案例1、2",
+      "section": "案例2 · 优惠券",
+      "goal": "能按含端点的满减规则选取优惠率分段，并用题中条件说明理由。",
+      "explanation": "先判断订单落在哪个金额区间，再把该档可减的金额除以原价，达到门槛的订单归入新的一档。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "案例2 · 优惠券 · 第11页 · 按含端点的满减规则选取优惠率分段",
+          "location": "印刷第 11 页（国家平台第 18 图）。先判断订单落在哪个金额区间，再把该档可减的金额除以原价，达到门槛的订单归入新的一档。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/18.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.assign-the-threshold-order-to-the-correct-coupon-rate-branch.shs-four-models-p11-basic",
+            "math.assign-the-threshold-order-to-the-correct-coupon-rate-branch.shs-four-models-p11-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.interpret-a-jump-in-the-coupon-rate-at-the-next-threshold",
+      "title": "解释优惠率图像在新门槛处的跳变",
+      "subject": "数学",
+      "grade": 10,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "数学建模 · 引论与案例1、2",
+      "section": "案例2 · 优惠券",
+      "goal": "能解释优惠率图像在新门槛处的跳变，并用题中条件说明理由。",
+      "explanation": "优惠率随原价分段变化。跨过门槛时，减免额发生改变，图像在此处可能跳升。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "案例2 · 优惠券 · 第12页 · 解释优惠率图像在新门槛处的跳变",
+          "location": "印刷第 12 页（国家平台第 19 图）。优惠率随原价分段变化。跨过门槛时，减免额发生改变，图像在此处可能跳升。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/19.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.interpret-a-jump-in-the-coupon-rate-at-the-next-threshold.shs-four-models-p12-basic",
+            "math.interpret-a-jump-in-the-coupon-rate-at-the-next-threshold.shs-four-models-p12-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.compare-the-lowest-eligible-order-in-each-fixed-reduction-band",
+      "title": "用各档最低可用金额比较满减优惠率的最大值",
+      "subject": "数学",
+      "grade": 10,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "数学建模 · 引论与案例1、2",
+      "section": "案例2 · 优惠券",
+      "goal": "能用各档最低可用金额比较满减优惠率的最大值，并用题中条件说明理由。",
+      "explanation": "在同一档中，固定减免额占原价的比例随原价增加而减小。跨档比较要分别考察每档起点。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "案例2 · 优惠券 · 第13页 · 用各档最低可用金额比较满减优惠率的最大值",
+          "location": "印刷第 13 页（国家平台第 20 图）。在同一档中，固定减免额占原价的比例随原价增加而减小。跨档比较要分别考察每档起点。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/20.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.compare-the-lowest-eligible-order-in-each-fixed-reduction-band.shs-four-models-p13-basic",
+            "math.compare-the-lowest-eligible-order-in-each-fixed-reduction-band.shs-four-models-p13-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.audit-the-range-of-a-coupon-model-when-rules-change",
+      "title": "核对优惠券模型的适用条件并给出反例",
+      "subject": "数学",
+      "grade": 10,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "数学建模 · 引论与案例1、2",
+      "section": "案例2 · 优惠券",
+      "goal": "能核对优惠券模型的适用条件并给出反例，并用题中条件说明理由。",
+      "explanation": "总结模型时需要写明适用的购物规则。叠加方式或参与商品范围改变后，旧分段函数可能给出错误结论。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "必修 第四册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "数学建模 · 引论与案例1、2",
+          "chapter": "案例2 · 优惠券 · 第14页 · 核对优惠券模型的适用条件并给出反例",
+          "location": "印刷第 14 页（国家平台第 21 图）。总结模型时需要写明适用的购物规则。叠加方式或参与商品范围改变后，旧分段函数可能给出错误结论。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71b9d50c-aa99-4c34-859b-7aea35c0b11a.t/zh-CN/1695884444853/transcode/image/21.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71b9d50c-aa99-4c34-859b-7aea35c0b11a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.audit-the-range-of-a-coupon-model-when-rules-change.shs-four-models-p14-basic",
+            "math.audit-the-range-of-a-coupon-model-when-rules-change.shs-four-models-p14-transfer"
           ]
         }
       ]
@@ -184052,6 +184442,102 @@
       "unlocks": "math.space-choose-solid-model-detail-to-match-a-building-measurement",
       "strength": "helpful",
       "reason": "读建筑图先看各构件的承接位置，再区分接触地面的底部与向外伸出的屋檐。"
+    },
+    {
+      "prerequisite": "math.daylight-compare-date-trend-versus-duration-frequency-distribution",
+      "unlocks": "math.select-a-function-or-distribution-model-by-the-question-being-asked",
+      "strength": "helpful",
+      "reason": "先分辨按日期描述变化和按时长统计频数，再看实际问题需要计算确定的输出，还是描述重复观测的分布。"
+    },
+    {
+      "prerequisite": "math.use-new-measurements-to-validate-a-function-model-outside-its-fit-points",
+      "unlocks": "math.compare-competing-models-on-the-same-held-out-task",
+      "strength": "helpful",
+      "reason": "先把拟合记录和检验记录分开，再用同一组未参与拟合的记录比较两个模型。"
+    },
+    {
+      "prerequisite": "chinese.write-an-experiment-report-with-conditions-and-a-supported-claim",
+      "unlocks": "math.compare-competing-models-on-the-same-held-out-task",
+      "strength": "helpful",
+      "reason": "报告中要把条件和所得结论一起交代。比较两份预测报告时先核对检验日期和评价规则是否相同。"
+    },
+    {
+      "prerequisite": "math.survey-estimate-population-count-with-sample-proportion",
+      "unlocks": "math.record-which-model-inputs-were-given-and-which-were-estimated",
+      "strength": "helpful",
+      "reason": "用样本比例推算总体前要说明样本怎样选取，把这一要求写进报告，就能标出哪些参数是估计值。"
+    },
+    {
+      "prerequisite": "chinese.library-and-web-notes-for-short-report",
+      "unlocks": "math.record-which-model-inputs-were-given-and-which-were-estimated",
+      "strength": "helpful",
+      "reason": "整理摘记时留下能回查的出处，把同样的做法用于建模报告中的给定数据和抽样估计。"
+    },
+    {
+      "prerequisite": "math.stat-select-a-data-source-by-matching-its-unit-scope-and-observation-window",
+      "unlocks": "math.turn-an-open-case-into-a-comparison-with-a-measurable-outcome",
+      "strength": "helpful",
+      "reason": "先明确观测单位、范围和时段，再把笼统的改进建议写成可从记录中回答的比较问题。"
+    },
+    {
+      "prerequisite": "chinese.cultural-interview-question-and-reach",
+      "unlocks": "math.turn-an-open-case-into-a-comparison-with-a-measurable-outcome",
+      "strength": "helpful",
+      "reason": "先让调查提纲里的每个问题都能找到对应材料，再把比较问题落实到记录中确实可测的量。"
+    },
+    {
+      "prerequisite": "math.uniform-speed-distance-time-roles",
+      "unlocks": "math.separate-steady-arrival-assumptions-from-total-counts",
+      "strength": "helpful",
+      "reason": "把总量除以经过时间得到每单位时间的平均量，再检查能否对每个短时段都采用同样的速率。"
+    },
+    {
+      "prerequisite": "math.mean-reconstruct-total-and-missing-entry",
+      "unlocks": "math.sum-waiting-and-per-item-restart-costs-without-double-counting",
+      "strength": "helpful",
+      "reason": "用每项额外延迟乘实际发生的次数，还原这部分总量，再核对它是否已经包含在各项计时中。"
+    },
+    {
+      "prerequisite": "geography.compare-cross-city-commutes-using-access-and-egress-time",
+      "unlocks": "math.sum-waiting-and-per-item-restart-costs-without-double-counting",
+      "strength": "helpful",
+      "reason": "比较通勤全程时要查接驳时间有没有计入。用同样的办法检查总等待时间里是否已经包含额外延迟。"
+    },
+    {
+      "prerequisite": "math.mean-and-outlier",
+      "unlocks": "math.challenge-a-uniform-arrival-model-with-a-bursty-record",
+      "strength": "helpful",
+      "reason": "同样的平均值可能对应不同的极端值。把各项等待时间列出来，再检查最长等待是否被平均数掩盖。"
+    },
+    {
+      "prerequisite": "math.percent-original-price",
+      "unlocks": "math.distinguish-coupon-savings-from-relative-discount-and-outlay",
+      "strength": "helpful",
+      "reason": "先找准百分数所对照的原价，再分开比较减免额、实付额与减免额占原价的比率。"
+    },
+    {
+      "prerequisite": "math.histogram-bin-assign-boundaries-exactly-once",
+      "unlocks": "math.assign-the-threshold-order-to-the-correct-coupon-rate-branch",
+      "strength": "helpful",
+      "reason": "分组时让边界数只归入一组，同样可以依照满减条件把刚好达到门槛的金额归入新档。"
+    },
+    {
+      "prerequisite": "math.derive-an-absolute-value-function-as-two-rules-with-a-shared-breakpoint",
+      "unlocks": "math.interpret-a-jump-in-the-coupon-rate-at-the-next-threshold",
+      "strength": "helpful",
+      "reason": "先按分界点写出左右两段的计算规则，再用门槛两侧的订单比较减免额和优惠率。"
+    },
+    {
+      "prerequisite": "math.use-monotonicity-to-solve-a-function-argument-comparison-on-the-correct-interval",
+      "unlocks": "math.compare-the-lowest-eligible-order-in-each-fixed-reduction-band",
+      "strength": "helpful",
+      "reason": "先在固定减免额的一档内比较原价变化时比率的增减，再用每档的最低原价比较各档的最高优惠率。"
+    },
+    {
+      "prerequisite": "math.revise-a-mathematical-model-after-its-assumptions-fail",
+      "unlocks": "math.audit-the-range-of-a-coupon-model-when-rules-change",
+      "strength": "helpful",
+      "reason": "把预测结果与实际账单逐项对照，从差异中查找已经改变的叠加条件或商品范围。"
     }
   ],
   "questions": [
@@ -530098,6 +530584,426 @@
       "correct": 1,
       "feedback": "条件相同、记录完整时，各批频率才可比较。只挑符合预期的片段或混用不同条件都会妨碍判断。",
       "textbook_only": true
+    },
+    {
+      "id": "math.select-a-function-or-distribution-model-by-the-question-being-asked.shs-four-models-p1-basic",
+      "topic": "math.select-a-function-or-distribution-model-by-the-question-being-asked",
+      "transfer": false,
+      "hint": "把只收一次的费用和随本数变化的费用分开。",
+      "type": "choice",
+      "prompt": "校刊每期收取固定排版费80元，每印一本再收3元。只问印n本的总费用，哪种模型直接回答问题？",
+      "options": [
+        "每本阅读时长的频数表",
+        "总费用C=80+3n",
+        "总费用C=83n",
+        "总费用C=80n+3"
+      ],
+      "correct": 1,
+      "feedback": "排版费按期收一次。3元才需要乘本数，所以总费用是80+3n。"
+    },
+    {
+      "id": "math.select-a-function-or-distribution-model-by-the-question-being-asked.shs-four-models-p1-transfer",
+      "topic": "math.select-a-function-or-distribution-model-by-the-question-being-asked",
+      "transfer": true,
+      "hint": "题目关心每种产量出现的频繁程度。",
+      "type": "choice",
+      "prompt": "同一台装订机每小时完成的本数随纸张而变。要了解过去20小时里哪些产量常见、哪些少见，优先保留什么？",
+      "options": [
+        "一次最高产量",
+        "20小时的总本数",
+        "每小时固定完成一样多的假设",
+        "各产量区间及相应小时数"
+      ],
+      "correct": 3,
+      "feedback": "区间和相应小时数保留了分布。只存总数会丢掉小时之间的差别。"
+    },
+    {
+      "id": "math.revise-a-mathematical-model-after-its-assumptions-fail.shs-four-models-p2-basic",
+      "topic": "math.revise-a-mathematical-model-after-its-assumptions-fail",
+      "transfer": false,
+      "hint": "找出低估只在哪类记录中发生。",
+      "type": "choice",
+      "prompt": "借书模型按每人办理1分钟估计。观察发现，新办借书证的同学另需3分钟，原模型只在有新读者时明显低估。先改哪一处？",
+      "options": [
+        "把每人都当成办新证",
+        "删掉新读者的记录",
+        "区分普通借书和同时办证两类人数",
+        "把分钟改写成秒并保持原算法"
+      ],
+      "correct": 2,
+      "feedback": "普通借书仍按1分钟计，另给每名新办证的读者增加3分钟。这样改动直接对应偏差来源。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.revise-a-mathematical-model-after-its-assumptions-fail.shs-four-models-p2-transfer",
+      "topic": "math.revise-a-mathematical-model-after-its-assumptions-fail",
+      "transfer": true,
+      "hint": "比较同一笔费用分摊给不同个数时的差别。",
+      "type": "choice",
+      "prompt": "纸盒成本模型已按尺寸算纸板用量。试算两批同尺寸订单时，小批次的每盒成本明显偏低。哪条新记录最能解释这一偏差？",
+      "options": [
+        "每批另有相同的开机费，原模型遗漏了这笔费用",
+        "每盒都印有商标",
+        "两批用的是同一种纸板",
+        "两批的测量单位相同"
+      ],
+      "correct": 0,
+      "feedback": "同一开机费分给较少的盒子时，每盒分得更多。遗漏它会让小批次的每盒估价偏低更多。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.compare-competing-models-on-the-same-held-out-task.shs-four-models-p3-basic",
+      "topic": "math.compare-competing-models-on-the-same-held-out-task",
+      "transfer": false,
+      "hint": "日期、输出和评分规则都需要能对应。",
+      "type": "choice",
+      "prompt": "两组预测图书馆下一周每天到馆人数。要按预测误差比较，哪种安排最公平？",
+      "options": [
+        "各组只交预测最准的一天",
+        "甲预测工作日，乙预测周末",
+        "甲交总人数，乙交变化趋势",
+        "两组都提前交同一周的逐日预测，再按相同规则计误差"
+      ],
+      "correct": 3,
+      "feedback": "同一周、同一输出和同一评分规则使两组面对相同的检验任务。"
+    },
+    {
+      "id": "math.compare-competing-models-on-the-same-held-out-task.shs-four-models-p3-transfer",
+      "topic": "math.compare-competing-models-on-the-same-held-out-task",
+      "transfer": true,
+      "hint": "先逐日取绝对值，再相加。",
+      "type": "choice",
+      "prompt": "两模型在同三天的预测值减实际值分别为甲的−4、0、4和乙的1、−2、2。按三天绝对误差之和比较，谁更好？",
+      "options": [
+        "甲，因为相加为0",
+        "乙，因为5小于8",
+        "一样好，因为均有正负误差",
+        "甲，因为有一天完全正确"
+      ],
+      "correct": 1,
+      "feedback": "甲的总绝对误差为4+0+4=8，乙为1+2+2=5。正负误差不能相互抵销。"
+    },
+    {
+      "id": "math.record-which-model-inputs-were-given-and-which-were-estimated.shs-four-models-p4-basic",
+      "topic": "math.record-which-model-inputs-were-given-and-which-were-estimated",
+      "transfer": false,
+      "hint": "分清题目提供的数和观察后选用的数。",
+      "type": "choice",
+      "prompt": "资料写明阅览室有60个座位，没给平均停留时间。小组观察十人后暂取40分钟。报告应怎样记录？",
+      "options": [
+        "60座和40分钟都是资料原值",
+        "只记录结果，不写平均时间",
+        "60座来自资料，40分钟来自小组抽样估计",
+        "40分钟是每位读者必须遵守的规定"
+      ],
+      "correct": 2,
+      "feedback": "座位数可回查资料。40分钟来自十人的观察，报告要说明它的来源和有限范围。"
+    },
+    {
+      "id": "math.record-which-model-inputs-were-given-and-which-were-estimated.shs-four-models-p4-transfer",
+      "topic": "math.record-which-model-inputs-were-given-and-which-were-estimated",
+      "transfer": true,
+      "hint": "找出能让另一组重新代入参数的信息。",
+      "type": "choice",
+      "prompt": "甲组用每人平均用纸3张估计材料量。乙组想检验这一估计是否影响结论，最需要甲组补交哪项？",
+      "options": [
+        "3张的观测依据和换成其他合理数值后的估算结果",
+        "报告的封面颜色",
+        "小组讨论的座位安排",
+        "打印机的购买日期"
+      ],
+      "correct": 0,
+      "feedback": "说明参数依据并展示合理范围内的试算，读者才能判断结论是否依赖某个取值。"
+    },
+    {
+      "id": "math.turn-an-open-case-into-a-comparison-with-a-measurable-outcome.shs-four-models-p5-basic",
+      "topic": "math.turn-an-open-case-into-a-comparison-with-a-measurable-outcome",
+      "transfer": false,
+      "hint": "只用现成记录，想想能算出什么。",
+      "type": "choice",
+      "prompt": "学校有两处还书点。哪一个提问能直接用同一周的排队时长记录回答？",
+      "options": [
+        "哪处最值得喜欢",
+        "同一周午休时，哪处每人平均排队时间更短",
+        "哪处颜色最适合学校",
+        "明年哪处一定没有人等候"
+      ],
+      "correct": 1,
+      "feedback": "按还书点分组，用同一周午休的个人等待记录计算各自平均数即可比较。"
+    },
+    {
+      "id": "math.turn-an-open-case-into-a-comparison-with-a-measurable-outcome.shs-four-models-p5-transfer",
+      "topic": "math.turn-an-open-case-into-a-comparison-with-a-measurable-outcome",
+      "transfer": true,
+      "hint": "先说清怎样从原始记录得到等待时长。",
+      "type": "choice",
+      "prompt": "要研究调整开放时段后借球是否更方便。现有记录只有调整前后各五天的借球总次数。若把方便程度定义为等待时间，还要补什么？",
+      "options": [
+        "球的型号",
+        "器材室的面积",
+        "两段时期中每次开始排队与借到球的时刻",
+        "把总次数换成日均次数"
+      ],
+      "correct": 2,
+      "feedback": "两时刻之差才是每次等待时长，借球次数不能替代它。"
+    },
+    {
+      "id": "math.separate-steady-arrival-assumptions-from-total-counts.shs-four-models-p6-basic",
+      "topic": "math.separate-steady-arrival-assumptions-from-total-counts",
+      "transfer": false,
+      "hint": "15秒占一分钟的几分之几？",
+      "type": "number",
+      "prompt": "纸面模型把一分钟内到达的12个标记近似为均匀分布。按这个假设，任意连续15秒里预计到达多少个？",
+      "value": 3,
+      "unit": "个",
+      "tolerance": 1e-06,
+      "feedback": "15秒占60秒的四分之一，按均匀到达估算为12÷4=3个。"
+    },
+    {
+      "id": "math.separate-steady-arrival-assumptions-from-total-counts.shs-four-models-p6-transfer",
+      "topic": "math.separate-steady-arrival-assumptions-from-total-counts",
+      "transfer": true,
+      "hint": "除了总数，再比较每个时段的集中程度。",
+      "type": "choice",
+      "prompt": "两个模拟周期都收到12个标记。按连续四个等长时段统计，哪组记录更值得重新检查均匀到达假设？",
+      "options": [
+        "3、3、3、3",
+        "3、4、2、3",
+        "2、3、4、3",
+        "0、0、0、12"
+      ],
+      "correct": 3,
+      "feedback": "第四组全部落在最后一段。它与每段约3个的简化假设相差最大。"
+    },
+    {
+      "id": "math.sum-waiting-and-per-item-restart-costs-without-double-counting.shs-four-models-p7-basic",
+      "topic": "math.sum-waiting-and-per-item-restart-costs-without-double-counting",
+      "transfer": false,
+      "hint": "数一数有几条记录各自发生1秒延迟。",
+      "type": "number",
+      "prompt": "纸面模拟中，三条记录的纯等待时长分别为2、5、8秒，每条还另有1秒启动延迟。累计滞留时长是多少秒？",
+      "value": 18,
+      "unit": "秒",
+      "tolerance": 1e-06,
+      "feedback": "纯等待共15秒，三条各加1秒，总计18秒。"
+    },
+    {
+      "id": "math.sum-waiting-and-per-item-restart-costs-without-double-counting.shs-four-models-p7-transfer",
+      "topic": "math.sum-waiting-and-per-item-restart-costs-without-double-counting",
+      "transfer": true,
+      "hint": "先看表头是否已经把初始化算入。",
+      "type": "number",
+      "prompt": "一张表列出四项任务的实测完成延迟为4、5、6、7秒。表头注明每项都已包含2秒初始化时间。四项合计延迟是多少秒？",
+      "value": 22,
+      "unit": "秒",
+      "tolerance": 1e-06,
+      "feedback": "直接相加为22秒。再加四次初始化时间会重复计算。"
+    },
+    {
+      "id": "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain.shs-four-models-p8-basic",
+      "topic": "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain",
+      "transfer": false,
+      "hint": "在允许范围内找离7最近的数。",
+      "type": "number",
+      "prompt": "某纸面评价函数为F(x)=(x−7)²+12，限制0≤x≤5。F最小时x取多少？",
+      "value": 5,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "顶点横坐标7超过上限。区间内5离7最近，所以最小值点是5。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain.shs-four-models-p8-transfer",
+      "topic": "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain",
+      "transfer": true,
+      "hint": "区分使代价最小的参数和代价值。",
+      "type": "number",
+      "prompt": "另一模型的代价为G(t)=2(t−4)²+9，允许2≤t≤8。问最小代价是多少？",
+      "value": 9,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "t=4符合范围，平方项为零，最小代价是9。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.challenge-a-uniform-arrival-model-with-a-bursty-record.shs-four-models-p9-basic",
+      "topic": "math.challenge-a-uniform-arrival-model-with-a-bursty-record",
+      "transfer": false,
+      "hint": "分别求平均数和最大值。",
+      "type": "choice",
+      "prompt": "模拟中，甲组四项等待时长为5、5、5、5秒，乙组为0、0、0、20秒。哪项有数据支持？",
+      "options": [
+        "两组平均都为5秒，但乙组最长等待更久",
+        "两组每项都等了5秒",
+        "乙组平均超过甲组",
+        "甲组最长等待更久"
+      ],
+      "correct": 0,
+      "feedback": "两组总和都是20秒，平均都是5秒。乙组有一次等了20秒，甲组最长只等5秒。"
+    },
+    {
+      "id": "math.challenge-a-uniform-arrival-model-with-a-bursty-record.shs-four-models-p9-transfer",
+      "topic": "math.challenge-a-uniform-arrival-model-with-a-bursty-record",
+      "transfer": true,
+      "hint": "要看短时变化，就保留更细的时间记录。",
+      "type": "choice",
+      "prompt": "某排队模型只保存每小时的平均到达数。若要判断有没有短时集中到达，最值得再保留什么？",
+      "options": [
+        "每小时总数的整数部分",
+        "全天平均到达数",
+        "每分钟的到达数和对应时刻",
+        "各小时平均数从小到大的排名"
+      ],
+      "correct": 2,
+      "feedback": "逐分钟记录保留了先后与峰值。同样的小时均值可能来自完全不同的分钟分布。"
+    },
+    {
+      "id": "math.distinguish-coupon-savings-from-relative-discount-and-outlay.shs-four-models-p10-basic",
+      "topic": "math.distinguish-coupon-savings-from-relative-discount-and-outlay",
+      "transfer": false,
+      "hint": "两个减免额各自占哪个价格的比例？",
+      "type": "choice",
+      "prompt": "甲单原价120元减18元，乙单原价200元减24元。要判断哪单优惠率高，应比较什么？",
+      "options": [
+        "18和24",
+        "102和176",
+        "18÷120和24÷200",
+        "18÷102和24÷176"
+      ],
+      "correct": 2,
+      "feedback": "甲单优惠率15%，乙单12%。比较优惠率时用各自原价作分母。"
+    },
+    {
+      "id": "math.distinguish-coupon-savings-from-relative-discount-and-outlay.shs-four-models-p10-transfer",
+      "topic": "math.distinguish-coupon-savings-from-relative-discount-and-outlay",
+      "transfer": true,
+      "hint": "分别算出两单省了多少钱和省了百分之几。",
+      "type": "choice",
+      "prompt": "甲单原价160元，优惠20元。乙单原价240元，优惠24元。哪句话同时正确区分了优惠金额和优惠率？",
+      "options": [
+        "甲单少付的钱更多，优惠率也高",
+        "乙单少付的钱更多，甲单优惠率更高",
+        "乙单两项都高",
+        "两单优惠率相同"
+      ],
+      "correct": 1,
+      "feedback": "乙单减免24元，多于甲单的20元。甲单优惠率为12.5%，高于乙单的10%。"
+    },
+    {
+      "id": "math.assign-the-threshold-order-to-the-correct-coupon-rate-branch.shs-four-models-p11-basic",
+      "topic": "math.assign-the-threshold-order-to-the-correct-coupon-rate-branch",
+      "transfer": false,
+      "hint": "分别检查刚满100元和刚满180元两单。",
+      "type": "choice",
+      "prompt": "规则为满100元减10元，满180元减27元，只能用一张并选减得多的。哪一段原价x应使用10÷x计算优惠率？",
+      "options": [
+        "100≤x＜180",
+        "100＜x≤180",
+        "100≤x≤180",
+        "0＜x＜100"
+      ],
+      "correct": 0,
+      "feedback": "100元开始可减10元，到180元已能减27元，所以左端取等号，右端不取。"
+    },
+    {
+      "id": "math.assign-the-threshold-order-to-the-correct-coupon-rate-branch.shs-four-models-p11-transfer",
+      "topic": "math.assign-the-threshold-order-to-the-correct-coupon-rate-branch",
+      "transfer": true,
+      "hint": "先决定250元能用的最大减免额。",
+      "type": "number",
+      "prompt": "一家店满150元减15元，满250元减40元。选一张最优惠的券，恰好250元的订单优惠率是多少？用百分数表示，只填百分号前的数。",
+      "value": 16,
+      "unit": "%",
+      "tolerance": 1e-06,
+      "feedback": "恰好达到第二档，减40元。40÷250=16%。"
+    },
+    {
+      "id": "math.interpret-a-jump-in-the-coupon-rate-at-the-next-threshold.shs-four-models-p12-basic",
+      "topic": "math.interpret-a-jump-in-the-coupon-rate-at-the-next-threshold",
+      "transfer": false,
+      "hint": "看清相邻两笔订单分别能用哪个档。",
+      "type": "choice",
+      "prompt": "原价满80元减8元，满120元减18元，不叠加，自动选最省的一档。从119元变成120元时，优惠率为什么跳升？",
+      "options": [
+        "因为分母变成了实付额",
+        "因为120比119小",
+        "因为减免额仍是8元",
+        "因为减免额从8元变成了18元"
+      ],
+      "correct": 3,
+      "feedback": "119元只能减8元，120元可减18元。分母仅增加1元，分子的跳变使比率上升。"
+    },
+    {
+      "id": "math.interpret-a-jump-in-the-coupon-rate-at-the-next-threshold.shs-four-models-p12-transfer",
+      "topic": "math.interpret-a-jump-in-the-coupon-rate-at-the-next-threshold",
+      "transfer": true,
+      "hint": "用100元处的比率还原这一档的固定减免额。",
+      "type": "number",
+      "prompt": "一张优惠率图显示，100元以下为零，恰好100元时为12%，之后至150元之前都减同一金额。125元时优惠率是多少？用百分数表示，只填百分号前的数。",
+      "value": 9.6,
+      "unit": "%",
+      "tolerance": 1e-06,
+      "feedback": "这一档均减12元。12÷125=0.096，即9.6%。"
+    },
+    {
+      "id": "math.compare-the-lowest-eligible-order-in-each-fixed-reduction-band.shs-four-models-p13-basic",
+      "topic": "math.compare-the-lowest-eligible-order-in-each-fixed-reduction-band",
+      "transfer": false,
+      "hint": "分别算两档起点的优惠率，再看档内变化。",
+      "type": "choice",
+      "prompt": "满120元减18元，满200元减26元，只用符合条件的最大一张。原价可取120元到260元间的任意整数元。哪笔订单优惠率最高？",
+      "options": [
+        "260元",
+        "200元",
+        "120元",
+        "199元"
+      ],
+      "correct": 2,
+      "feedback": "120元处为15%，200元处为13%。同档继续增加原价只会降低比率，所以120元处最高。"
+    },
+    {
+      "id": "math.compare-the-lowest-eligible-order-in-each-fixed-reduction-band.shs-four-models-p13-transfer",
+      "topic": "math.compare-the-lowest-eligible-order-in-each-fixed-reduction-band",
+      "transfer": true,
+      "hint": "分别写出加购前后要付的钱。",
+      "type": "number",
+      "prompt": "某档满100元减20元，下一档满160元减24元，两券不叠加。现有订单150元，另加10元刚好达到第二档。与原来相比，实付金额增加多少元？",
+      "value": 6,
+      "unit": "元",
+      "tolerance": 1e-06,
+      "feedback": "原来实付130元，加购后实付136元。虽然多减4元，付款仍增加6元。"
+    },
+    {
+      "id": "math.audit-the-range-of-a-coupon-model-when-rules-change.shs-four-models-p14-basic",
+      "topic": "math.audit-the-range-of-a-coupon-model-when-rules-change",
+      "transfer": false,
+      "hint": "需要找到一笔两张券同时达到门槛的订单。",
+      "type": "choice",
+      "prompt": "原模型规定一单只能用一张券，满100元减10元，满200元减30元。新规则允许两张各用一次并按原价判断门槛。下列哪笔订单能检验旧模型已经失效？",
+      "options": [
+        "原价90元",
+        "原价110元",
+        "原价190元",
+        "原价200元"
+      ],
+      "correct": 3,
+      "feedback": "原价200元时旧规则只减30元，新规则可减40元。其他三笔无法同时用两张券。"
+    },
+    {
+      "id": "math.audit-the-range-of-a-coupon-model-when-rules-change.shs-four-models-p14-transfer",
+      "topic": "math.audit-the-range-of-a-coupon-model-when-rules-change",
+      "transfer": true,
+      "hint": "两单原价一样，却有不同的达标结果。",
+      "type": "choice",
+      "prompt": "小组用整单原价x预测优惠金额。新公告说明部分商品不参与满减。同为180元的两单，参加满减的金额分别是80元和160元。满100元减12元时，报告应怎样改模型？",
+      "options": [
+        "把参与金额单独作为判断门槛的变量",
+        "两笔都按180元确定优惠",
+        "把原价一律乘以二分之一",
+        "删除没有享受优惠的订单"
+      ],
+      "correct": 0,
+      "feedback": "80元没有达标，160元达标。只知道整单原价无法区分两单，需要另记参加满减的金额。"
     }
   ]
 }
