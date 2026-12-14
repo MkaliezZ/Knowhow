@@ -96,6 +96,8 @@
 
 九门优先学科已登记的 10,979 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
+道德与法治跨科选练新增 13 条跨学科先修关系。能直接连接其他学科的道德与法治知识点从 283 增至 296，道德与法治在库点共 546 个。观察一处公共设施时，先写下看见的情况，再提出使用建议。读合作成果图时，先分清统计对象，再比较各项数字。 [道德与法治跨科练习](../../content/standards/civics.md#从观察记录到公共生活建议)
+
 英语、数学、语文、地理增加 88 个选练入口。英语按问题、验证、发现和影响梳理发明故事。数学用复平面解释位移和转动，求实系数二次方程的复根并代回检验。语文比较不同的童年经历，从人物神态和环境描写中找依据。地理结合图例、方向和比例尺读地图，按任务选择合适的资料。新增 56 个知识点、176 道诊断题和 82 条图谱关系，其中 25 条跨学科。 [沪教英语九上第二单元 Great ideas](../../content/textbooks/english-junior-shanghai-grade9-upper-great-ideas.md) · [沪教数学必修第二册复数](../../content/textbooks/math-senior-shanghai-required-two-complex-numbers.md) · [五四语文五下第一单元](../../content/textbooks/chinese-primary-pep-54-five-lower-childhood-and-memory.md) · [湘教地理七上第一章](../../content/textbooks/geography-junior-hunan-seven-upper-maps-and-landscapes.md)
 
 英语、数学、语文、历史增加 75 个选练入口。英语从人物经历中提取具体事例，核对人物介绍的依据。数学用坐标求三角形面积，检查比例尺和面积单位，再用数量积找一段行程中的最近点。语文从课文中找出支持理解的具体语句，练习有依据地表达。历史对照不同时期的产量和失业记录，检查统计口径与因果解释。新增 52 个知识点、150 道诊断题和 80 条图谱关系，其中 26 条跨学科。 [沪教英语九上第一单元 Great people](../../content/textbooks/english-junior-shanghai-grade9-upper-great-people.md) · [沪教数学必修第二册向量的坐标表示与应用](../../content/textbooks/math-senior-shanghai-required-two-vector-coordinates.md) · [五四语文五上第四、五单元](../../content/textbooks/chinese-primary-pep-five-four-grade5-upper-home-and-explanation.md) · [五四世界历史下册经济与社会](../../content/textbooks/history-junior-pep-54-world-second-economic-and-social-evidence.md)
