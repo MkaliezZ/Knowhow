@@ -41,3 +41,26 @@
 | [第 32 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/41.jpg) | Reading & Writing · Draw a chart and draft your essay | 为英语储蓄计划提纲补与分步要点相符的个人行动细节 |
 | [第 33 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/42.jpg) | Project · Making a monthly budget | 更正英文预算的一项开支后，同时更新总支出和结余 |
 | [第 34 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/43.jpg) | Review · Read the text and fill in the blanks | 分开登记英文支持说明的资格、用途和归还时间 |
+
+## 第 7 单元 Be a Better Learner!
+
+本单元有 16 组原页选练，每组包含基础题和迁移题。按同一册次筛选后选择第 7 单元。题面提供文字和表格，可独立完成。 [本单元所在目录页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/5.jpg)
+
+| 印刷页 | 教材栏目 | 纸面练习 |
+| --- | --- | --- |
+| [第 2 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/11.jpg) | Listening & Speaking · Learning activities | 从英文活动记录分出做过的学习动作与实际学到的内容 |
+| [第 4 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/13.jpg) | Function · Some advice on English learning | 给具体的英语词汇障碍选合适的练习并保留适用范围 |
+| [第 5 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/14.jpg) | Function · Difficulties and suggestions | 听懂或读懂建议后，用英语追问它解决什么问题 |
+| [第 6 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/15.jpg) | Thinking Skills · Sequencing | 借助年份和持续时间补英语生平顺序图里的缺项 |
+| [第 7 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/16.jpg) | Reading Strategies · Making connections | 联系个人经验时说清共同障碍和可迁移的解法 |
+| [第 8 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/17.jpg) | Theme Reading · Confucius | 根据英文引语分别支持诚实承认未知和持续向人学习 |
+| [第 9 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/18.jpg) | Theme Reading · Match the words with their meanings | 用句中对照辨别 notice 是注意到还是一份通知 |
+| [第 10 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/19.jpg) | Grammar in Use · The suffix -al | 用 -al 形容词区分学习材料的用途、范围和内容 |
+| [第 11 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/20.jpg) | Grammar in Use · Adverbial clause of time | 沿时间轴区分 not until 的边界和 as soon as 的触发动作 |
+| [第 12 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/21.jpg) | Oral Communication · Talking about learning types | 按课程汇报学习方法调查并保留一个人可选多种方法 |
+| [第 13 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/22.jpg) | Reading & Writing · My Learning Experiences | 从英语学习经历分读起点、实际改变和后续可见进展 |
+| [第 14 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/23.jpg) | Reading & Writing · Draft an experience essay | 按照英语经历图修正段落的学期指代和时间从句 |
+| [第 15 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/24.jpg) | Project · Sharing your learning experiences | 按英文留言板的问题回复，把第一步和核查办法说具体 |
+| [第 16 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/25.jpg) | Review · Tips on Developing Good Learning Habits | 用整句保留新词的搭配和意义线索并能在新语境重用 |
+| [第 17 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/26.jpg) | Review · Read the text and answer the questions | 区分英文故事里有叙述证据的事件和作者得出的个人启示 |
+| [第 18 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff77182f-5acf-4b36-9dbf-6d8bbca2431a.t/zh-CN/1772437833852/transcode/image/27.jpg) | Self-assessment · How are you going to improve? | 把英语自评转成可观察的下一步与核查标准 |

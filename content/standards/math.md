@@ -270,6 +270,10 @@
 
 沪教版数学四上第 78–102 页有 25 组原页练习，从射线命名、圆心判断到尺规作图和路线比较。 [线与角](../textbooks/math-primary-shanghai-four-upper-lines-angles.md)
 
+## 沪教版五四学制四年级上册《数学广场与复习》
+
+沪教版数学四上第 103–116 页有 14 组原页练习，涵盖抽屉原理、列表枚举和五组复习。 [数学广场与复习](../textbooks/math-primary-shanghai-four-upper-square-review.md)
+
 ## 沪教版五四学制四年级上册《运算律》
 
 沪教版数学四上第 40–51 页有 12 组原页练习，从按级读数到判断近似值的范围。 [数级和近似数](../textbooks/math-primary-shanghai-four-upper-large-numbers.md)
