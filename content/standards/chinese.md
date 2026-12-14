@@ -199,3 +199,7 @@
 ## 五四学制语文三年级下册第七单元 发现自然与整合信息
 
 按颜色、形状和时间读写自然景象，再核资料表及其所能回答的问题，写清事物的特点。23项活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-lower-natural-world-and-information.md)
+
+## 五四学制语文三年级下册第八单元 复述趣味故事与写童话
+
+按时间或地点复述趣味故事，分清人物对白的意思，沿一项新设定编写和修改童话。26项活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-lower-retelling-and-tales.md)

@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 12,042 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 12,079 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、生物、语文、化学增加 56 个选练入口。英语对照房间图介绍物品的位置，再读懂场地里的提示语。生物用虚构表格区分初筛和核实结果，再用糖果台账比较回收率与纯度。语文按情节顺序复述故事，用人物的言行解释情节变化。化学核对材料档案里的多项要求，检查结论是否都有对应的记录。新增 37 个知识点、96 道诊断题和 64 条图谱关系，其中 25 条跨学科。补齐已登记的 1 处册次题组缺口。 [接力版英语五下方位与标牌](../../content/textbooks/english-primary-jieli-grade5-lower-2018-lessons-3-4.md) · [生物读表与百分数](../../content/textbooks/biology-reading-counts-and-percentages.md) · [五四学制语文三下第八单元](../../content/textbooks/chinese-primary-pep-54-three-lower-retelling-and-tales.md) · [鲁科版化学选择性必修第三册材料与复习](../../content/textbooks/chemistry-senior-luke-selective-three-material-records-and-chapter-review.md)
 
 英语、数学、语文、化学增加 72 个选练入口。英语根据天气记录选择当季的衣物和活动，再介绍自己的爱好。数学从一个测量点沿滑轨看过去，判断这一次测高能否代表整条滑轨。语文按时段记下火烧云的颜色变化，再按栏目整理大熊猫的资料。化学对照结构图中的端点和键，核对羧基的位置和名称。新增 42 个知识点、126 道诊断题和 67 条图谱关系，其中 25 条跨学科。 [接力版英语五下季节与爱好](../../content/textbooks/english-primary-jieli-grade5-lower-2018-lessons-1-2.md) · [沪教版数学选择性必修第一册空间坐标](../../content/textbooks/math-senior-shanghai-selective-one-space-coordinates.md) · [五四学制语文三下自然观察与资料整理](../../content/textbooks/chinese-primary-pep-54-three-lower-natural-world-and-information.md) · [鲁科版化学选择性必修第三册羧酸与结构图](../../content/textbooks/chemistry-senior-luke-selective-three-carboxyl-and-peptide-structure-evidence.md)
 

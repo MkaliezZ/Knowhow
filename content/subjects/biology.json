@@ -16649,6 +16649,21 @@
             "biology.inheritance-screening-versus-confirmation-and-base-rate.q1",
             "biology.inheritance-screening-versus-confirmation-and-base-rate.q3"
           ]
+        },
+        {
+          "name": "美国国家癌症研究所公众教育读本",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 10,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "Cancer Screening Overview · False-positive test results · 分清初筛记录和后续核实记录",
+          "location": "官方网页原节 · Cancer Screening Overview · False-positive test results。原文解释假阳性。课堂表格使用虚构数据，先核对各组人数，再计算指定组内的占比。",
+          "reference": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq#_53",
+          "reader": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq",
+          "diagnostic_questions": [
+            "biology.inheritance-screening-versus-confirmation-and-base-rate.r294-nci-basic",
+            "biology.inheritance-screening-versus-confirmation-and-base-rate.r294-nci-transfer"
+          ]
         }
       ]
     },
@@ -25652,6 +25667,21 @@
           "diagnostic_questions": [
             "biology.biotech-separation-recovery-versus-product-purity-inventory.q1",
             "biology.biotech-separation-recovery-versus-product-purity-inventory.maple-stream-recovery-transfer"
+          ]
+        },
+        {
+          "name": "OpenStax 化学配套读本",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "Chemistry: Atoms First 2e · 7.4 Percent Yield · 把回收率和成品纯度的分母标出来",
+          "location": "印刷第 327 页 · Chemistry: Atoms First 2e · 7.4 Percent Yield。原节给出实际量与理论量的比值。食品台账是课堂类比，分别以可得的目标量和成品总量为分母。",
+          "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/chemistry-atoms-first-2e_-_WEB.pdf#page=341",
+          "reader": "https://openstax.org/books/chemistry-atoms-first-2e/pages/7-4-reaction-yields",
+          "diagnostic_questions": [
+            "biology.biotech-separation-recovery-versus-product-purity-inventory.r294-yields-basic",
+            "biology.biotech-separation-recovery-versus-product-purity-inventory.r294-yields-transfer"
           ]
         }
       ]
@@ -46792,6 +46822,30 @@
       "unlocks": "biology.separate-a-gap-in-observation-records-from-an-actual-absence-in-a-conservation-timeline",
       "reason": "先检验统计材料的比较单位与时间窗，再判断生态时间图中哪些时间能比较、哪个空格只有缺记录。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "biology.public-health-counts-denominator",
+      "unlocks": "biology.inheritance-screening-versus-confirmation-and-base-rate",
+      "strength": "helpful",
+      "reason": "先标出统计对象和总人数，再区分全表中的占比与初筛阳性组内的占比。"
+    },
+    {
+      "prerequisite": "math.resolve-a-single-response-count-mismatch-before-using-a-sample-share",
+      "unlocks": "biology.inheritance-screening-versus-confirmation-and-base-rate",
+      "strength": "helpful",
+      "reason": "把两类互斥的核实结果相加，确认合计等于初筛阳性组的人数后，再求组内占比。"
+    },
+    {
+      "prerequisite": "biology.cell-wet-dry-mass-common-denominator",
+      "unlocks": "biology.biotech-separation-recovery-versus-product-purity-inventory",
+      "strength": "helpful",
+      "reason": "像比较湿重和干重下的含量一样，保留同一分子，分别标明原有目标量和成品总量。"
+    },
+    {
+      "prerequisite": "chemistry.estimate-soy-protein-recovery-from-product-mass-and-protein-fraction",
+      "unlocks": "biology.biotech-separation-recovery-versus-product-purity-inventory",
+      "strength": "helpful",
+      "reason": "先用成品质量和质量分数核对其中的目标物质量，再把这个量放回原料台账计算回收率。"
     }
   ],
   "questions": [
@@ -97729,6 +97783,70 @@
       "correct": 0,
       "hint": "两份证据可以协同用来说明，但分类的问题仍各有答案。",
       "feedback": "把植物身份卡放进实例支、原有生境说明卡放进保护方式支，并各标来源。两份证据可以协同用来说明，但分类的问题仍各有答案。"
+    },
+    {
+      "id": "biology.inheritance-screening-versus-confirmation-and-base-rate.r294-nci-basic",
+      "topic": "biology.inheritance-screening-versus-confirmation-and-base-rate",
+      "prompt": "课堂模拟表中，12 条初筛阳性记录已全部核实，其中 3 条经核实为真阳性。应怎样填写另外 9 条记录？",
+      "options": [
+        "删去初筛结果，只留下核实结果",
+        "初筛阳性、经核实为假阳性",
+        "初筛阴性、经核实为真阴性"
+      ],
+      "correct": 1,
+      "hint": "保留初筛和核实两列，分别看两次记录。",
+      "feedback": "初筛阳性共 12 条，真阳性为 3 条，余下 9 条是假阳性。倒改初筛结果会丢掉两列的差异。",
+      "textbook_only": true,
+      "transfer": false,
+      "type": "choice"
+    },
+    {
+      "id": "biology.inheritance-screening-versus-confirmation-and-base-rate.r294-nci-transfer",
+      "topic": "biology.inheritance-screening-versus-confirmation-and-base-rate",
+      "prompt": "另一份虚构表有 240 条记录，30 条初筛阳性。核实后，这 30 条中有 6 条是真阳性，24 条是假阳性。小岚说“初筛阳性这组里有 10% 是假阳性”。怎样核对？",
+      "options": [
+        "24 ÷ 240 得到 10%，正好回答她的问题",
+        "6 ÷ 30 得到 20%，这是假阳性所占比例",
+        "24 ÷ 30 得到 80%，10% 用的是全表人数"
+      ],
+      "correct": 2,
+      "hint": "先圈出“这组”指的是哪一组，再检查两类人数之和。",
+      "feedback": "6 加 24 等于 30，核实结果覆盖了这组的全部记录。24 条占初筛阳性组的 80%，占全表的 10%。",
+      "textbook_only": true,
+      "transfer": true,
+      "type": "choice"
+    },
+    {
+      "id": "biology.biotech-separation-recovery-versus-product-purity-inventory.r294-yields-basic",
+      "topic": "biology.biotech-separation-recovery-versus-product-purity-inventory",
+      "prompt": "一份虚构的糖果台账写着，可回收的糖有 60 克，成品共 50 克，其中糖有 45 克。照原节“实际得到量与理论可得量相比”的思路，糖的回收率是多少？",
+      "options": [
+        "45 ÷ 60 = 75%",
+        "45 ÷ 50 = 90%",
+        "50 ÷ 60 ≈ 83.3%"
+      ],
+      "correct": 0,
+      "hint": "分子和分母都只数糖。",
+      "feedback": "实际得到糖 45 克，原有可得的糖 60 克。45 ÷ 50 算出的是成品中糖的质量分数。",
+      "textbook_only": true,
+      "transfer": false,
+      "type": "choice"
+    },
+    {
+      "id": "biology.biotech-separation-recovery-versus-product-purity-inventory.r294-yields-transfer",
+      "topic": "biology.biotech-separation-recovery-versus-product-purity-inventory",
+      "prompt": "甲、乙两份虚构台账中，可得的糖均为 100 克。甲成品 100 克，含糖 80 克。乙成品 80 克，含糖 72 克。哪一句与两份账都相符？",
+      "options": [
+        "甲的回收率和纯度都高",
+        "乙的回收率和纯度都高",
+        "甲的回收率较高，乙的纯度较高"
+      ],
+      "correct": 2,
+      "hint": "横向比较回收率时用相同的 100 克。换成纯度时分别看两份成品总量。",
+      "feedback": "甲回收率 80%，乙为 72%。甲纯度 80%，乙为 72 ÷ 80 = 90%。两列指标的排序相反。",
+      "textbook_only": true,
+      "transfer": true,
+      "type": "choice"
     }
   ]
 }

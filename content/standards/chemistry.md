@@ -109,6 +109,8 @@
 - 普通高中教科书·化学选择性必修2 物质结构与性质。[国家平台书目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b82cefe7-d631-4bde-baf9-352ca033cba4&catalogType=tchMaterial&subCatalog=tchMaterial)
 - 普通高中教科书·化学选择性必修3 有机化学基础。[国家平台书目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c561d8ee-7c06-4cb1-9a4d-e34036f02d53&catalogType=tchMaterial&subCatalog=tchMaterial)
 
+鲁科版选择性必修3第二章微项目与自评有8组原页选练。根据静态档案分开记录性能要求、结构证据和评分结果，并复核官能团与结构类别。 [按原页选练](../textbooks/chemistry-senior-luke-selective-three-material-records-and-chapter-review.md)
+
 普通选修还设置了旧课标教材的相关书页，包括《化学与生活》《化学与技术》和《实验化学》。材料按真实书名、版次和页码列出。涉及原始研究或工业计量的专题另列论文、大学开放教材及机构资料，学生可从题目对应知识点打开原文。
 
 年级表按知识点的建议年级归属。树脂识别码原有知识点建议十二年级，本册第109页另配两道适合九年级的题，学生可从九下教材进入。
