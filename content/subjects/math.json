@@ -165572,6 +165572,144 @@
       "unlocks": "math.find-when-a-series-first-leads-in-the-running-total",
       "reason": "先能从每一类的对应差核对总量，再沿月序合并差值，找到累计领先首次改变的时点。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.linear-system-model-define-and-reuse-two-variables",
+      "unlocks": "english.keep-times-and-outcomes-in-the-correct-branch-of-a-digital-experience-map",
+      "strength": "helpful",
+      "reason": "给不同的量分别命名并保留单位，才能把英文骑行时长和付款金额放回对应的记录栏。"
+    },
+    {
+      "prerequisite": "math.choose-capacity-or-paid-attendance-as-weights-for-occupancy-and-unit-price",
+      "unlocks": "english.fitness-report-separate-comparable-gains-from-raw-counts",
+      "strength": "helpful",
+      "reason": "把每场入场人数与座位总数分开记录，再核对英文图表说的是人数、人次还是参与率。"
+    },
+    {
+      "prerequisite": "math.integer-hops-number-line",
+      "unlocks": "civics.read-public-statistical-bars-with-their-axis-origin-and-unit",
+      "strength": "helpful",
+      "reason": "从起点数跨过的格数，再读纵轴起点不为零的统计图，核实柱高差对应多少实际增量。"
+    },
+    {
+      "prerequisite": "math.detect-missing-count-information-by-comparing-two-possible-stories",
+      "unlocks": "civics.use-online-consultation-records-to-distinguish-input-uptake-and-effect",
+      "strength": "helpful",
+      "reason": "先说清已知数能回答哪个问题，再检查征集意见的条数能否说明有多少意见被采纳。"
+    },
+    {
+      "prerequisite": "math.draw-trend-line-through-overall-pattern-not-every-dot",
+      "unlocks": "civics.read-four-development-graphs-without-ranking-unlike-raw-units",
+      "strength": "helpful",
+      "reason": "先看各图中多数记录怎样变化，分清两项指标同时上升和一项指标导致另一项上升。"
+    },
+    {
+      "prerequisite": "math.convert-historical-length-with-a-specified-shi-to-metric-standard",
+      "unlocks": "history.early-prc-price-recovery-and-comparable-market-records",
+      "strength": "helpful",
+      "reason": "用换算关系把旧制长度写成可比较的数，再查两地粮食账册的计量单位能否按同一标准换算。"
+    },
+    {
+      "prerequisite": "math.linear-profit-model-margin-based-on-cost",
+      "unlocks": "history.ming-qing-crop-commercialization-and-household-markets",
+      "strength": "helpful",
+      "reason": "先从售价中扣除成本来理解收益，再查家庭织造记录里哪些是产量、哪些是农户实际取得的工价。"
+    },
+    {
+      "prerequisite": "math.choose-and-combine-function-representations-for-a-task",
+      "unlocks": "history.world-war-one-chinese-industry-output-imports-and-counterexamples",
+      "strength": "helpful",
+      "reason": "用表格核对同一产品的年份和数量，再用折线比较进口量与本地产量的变化顺序。"
+    },
+    {
+      "prerequisite": "math.fraction-compare-using-a-benchmark",
+      "unlocks": "history.song-birth-status-exams-and-access-after-entry",
+      "strength": "helpful",
+      "reason": "比较分数时先看分母代表谁，再分开考察报考者中的录取比例和录取者中的任职比例。"
+    },
+    {
+      "prerequisite": "math.revise-a-math-comic-so-another-reader-can-recover-the-operation",
+      "unlocks": "chinese.use-a-pair-of-lines-to-describe-a-whole-scene",
+      "strength": "helpful",
+      "reason": "对照每幅图逐一核对物件和数量，给画面配句时再补上每组景物的位置。"
+    },
+    {
+      "prerequisite": "math.repeated-days-counts-interrupted-schedule",
+      "unlocks": "chinese.write-a-comparable-phenology-observation",
+      "strength": "helpful",
+      "reason": "先对齐观察起止日期和计日方式，再核查不同地点的花期记录能否放在一起比较。"
+    },
+    {
+      "prerequisite": "math.histogram-plan-bin-width-count-and-covered-range",
+      "unlocks": "chinese.keep-one-criterion-when-dividing-a-category",
+      "strength": "helpful",
+      "reason": "用边界值检查分组是否有遗漏和重复，再以同一分类标准给每份反馈确定唯一归属。"
+    },
+    {
+      "prerequisite": "math.infer-a-fixed-planting-area-from-increments-in-yield-and-harvest",
+      "unlocks": "geography.china-agricultural-technology-yield-water-input-and-adoption",
+      "strength": "helpful",
+      "reason": "从面积不变时总产量随单产的变化出发，比较两块面积不同的田时先换算每公顷产量。"
+    },
+    {
+      "prerequisite": "math.brackets-negative-factor",
+      "unlocks": "geography.water-cycle-boundary-branches-and-budget",
+      "strength": "helpful",
+      "reason": "把总流出量写在同一个减号后面，去括号时逐项核对蒸散和外流在水量收支中的符号。"
+    },
+    {
+      "prerequisite": "math.area-decomposition",
+      "unlocks": "biology.separate-moss-occupied-plot-frequency-from-moss-surface-cover",
+      "strength": "helpful",
+      "reason": "先把各格实际覆盖的部分合成总面积，再区分苔藓覆盖面积占比与出现苔藓的格数占比。"
+    },
+    {
+      "prerequisite": "math.random-repeated-results-data-tendency-limits",
+      "unlocks": "biology.representation-gamete-random-union-fair",
+      "strength": "helpful",
+      "reason": "把出现次数放回试验总次数中比较，再解释为什么少量抽卡暂未出现某个组合仍不能排除它。"
+    },
+    {
+      "prerequisite": "math.bracket-a-primary-division-result-with-nearby-divisible-tens",
+      "unlocks": "biology.compare-total-and-daily-crop-water-use-across-growth-stages",
+      "strength": "helpful",
+      "reason": "用邻近的整倍数估计商的范围，再核查把小麦某阶段总需水量换成日均需水量的结果。"
+    },
+    {
+      "prerequisite": "math.decimal-place-alignment",
+      "unlocks": "chemistry.recompute-a-volume-difference-only-after-checking-both-reading-offsets",
+      "strength": "helpful",
+      "reason": "对齐小数点和计量单位，再用前后两次体积读数核对净变化量。"
+    },
+    {
+      "prerequisite": "math.report-certified-decimal-precision-from-an-interval-for-pi",
+      "unlocks": "chemistry.check-whether-a-reported-mass-fraction-difference-is-resolved-by-the-record",
+      "strength": "helpful",
+      "reason": "先确定估计值允许的取值范围，再检查两组质量分数区间是否重叠，判断能否排出高低。"
+    },
+    {
+      "prerequisite": "math.find-a-direct-line-and-reciprocal-intersection-with-domain-checks",
+      "unlocks": "chemistry.compare-saturated-mass-fractions-at-a-solubility-intersection-and-check-sample-status",
+      "strength": "helpful",
+      "reason": "用同一横坐标下两函数值相等来读交点，再把横纵坐标分别还原成温度和溶解度。"
+    },
+    {
+      "prerequisite": "math.composite-solid-volume-separate-levels-and-voids",
+      "unlocks": "chemistry.explain-nanomaterial-surface-to-volume-effects-with-fixed-total-material-and-aggregation-limitations",
+      "strength": "helpful",
+      "reason": "比较整块和分开后各小块的外露面，再解释颗粒团聚时哪些表面不再接触外界。"
+    },
+    {
+      "prerequisite": "math.compose-and-reverse-coordinate-translations",
+      "unlocks": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "strength": "helpful",
+      "reason": "将几段方向不同的平移合成起点到终点的一次移动，再比较两条路线的位移和路程。"
+    },
+    {
+      "prerequisite": "math.draw-angle-mark-terminal-ray",
+      "unlocks": "physics.validate-same-trial-reflection-angle-pairs-with-a-declared-tolerance",
+      "strength": "helpful",
+      "reason": "从同一条基准线选准量角器的零刻度，再把每次光路相对法线的两个角配成一组核对。"
     }
   ],
   "questions": [
