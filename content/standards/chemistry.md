@@ -50,6 +50,10 @@
 
 《金属和金属材料》新增第6页及第9–30页的23组纸面选练。练习材料判据、符号模型、成分与质量读数、锈蚀证据和回收台账。 [按原页选练](../textbooks/chemistry-junior-keyue-nine-lower-metals-chapter.md)
 
+## 科粤版九年级下册第七单元
+
+《溶液》第32–66页设35组原页选练，围绕溶解证据、饱和限度、溶解度图、质量分数和海洋资源的分流账。 [按原页选练](../textbooks/chemistry-junior-keyue-nine-lower-solutions-chapter.md)
+
 ## 九年级
 
 人教版九年级上册的 105 个在库点均已配齐本册原页题组，涉及绪论及七个单元。 [九上化学逐页选练](../textbooks/chemistry-junior-pep-nine-upper.md)
