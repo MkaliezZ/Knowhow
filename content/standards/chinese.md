@@ -136,3 +136,7 @@
 ## 五四学制语文三年级上册第三单元 阅读预测与续写
 
 根据故事题目、插图和已读到的情节提出预测，查对后文如何变，再让续写的下一幕有前文依据。22项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-upper-prediction-and-continuation.md)
+
+## 五四学制语文三年级上册第四单元 童话想象、阅读和写作
+
+沿人物对话、选择和行动找可核对的童话细节，借想象构思自己的故事，再用已经写出的事件核对题目。21项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-upper-fairy-tales.md)

@@ -5537,6 +5537,21 @@
             "english.alphabetical-first-difference.q1",
             "english.alphabetical-first-difference.q2"
           ]
+        },
+        {
+          "name": "沪教版初中英语（2022课标修订）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "Appendices · Words, names and glossary",
+          "chapter": "Appendices · Words, names and glossary · Alphabetical index · Opening entries · 印刷第149页 · 读字母索引时找词条的第一个不同字母",
+          "location": "印刷第149页（国家平台第156图）。A、B、C 索引按词条起始字母和后续字母排序，原页示例含 carry on with something 等完整词组。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b1a19b7a-5a7f-4d0e-9f9d-b5e59dafc979.t/zh-CN/1787281694997/transcode/image/156.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b1a19b7a-5a7f-4d0e-9f9d-b5e59dafc979&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.alphabetical-first-difference.shanghai-nine-upper-appendices-lexicon-r271-p149-basic",
+            "english.alphabetical-first-difference.shanghai-nine-upper-appendices-lexicon-r271-p149-transfer"
+          ]
         }
       ]
     },
@@ -53613,6 +53628,21 @@
           "diagnostic_questions": [
             "english.ask-repeat-specific-missing-detail.q1",
             "english.ask-repeat-specific-missing-detail.q4"
+          ]
+        },
+        {
+          "name": "沪教版初中英语（2022课标修订）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "Appendices · Words, names and glossary",
+          "chapter": "Appendices · Words, names and glossary · Unit word lists · Entries for conversation · 印刷第146页 · 用词表中的 pardon 请求重复没有听清的信息",
+          "location": "印刷第146页（国家平台第153图）。原表把 pardon 标为请求别人重复的感叹词，并另列名词 repetition。纸面对话检验如何礼貌补回应。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b1a19b7a-5a7f-4d0e-9f9d-b5e59dafc979.t/zh-CN/1787281694997/transcode/image/153.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b1a19b7a-5a7f-4d0e-9f9d-b5e59dafc979&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.ask-repeat-specific-missing-detail.shanghai-nine-upper-appendices-lexicon-r271-p146-basic",
+            "english.ask-repeat-specific-missing-detail.shanghai-nine-upper-appendices-lexicon-r271-p146-transfer"
           ]
         }
       ]
@@ -495685,6 +495715,74 @@
       "correct": 3,
       "hint": "逐张核对单复数，教材允许 mango 两种复数形式。",
       "feedback": "one 用单数，两枚和三枚芒果的两种复数都成立，three apples 也符合。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "english.ask-repeat-specific-missing-detail.shanghai-nine-upper-appendices-lexicon-r271-p146-basic",
+      "topic": "english.ask-repeat-specific-missing-detail",
+      "type": "choice",
+      "prompt": "模拟对话 “Meet in the reading room at [没听清].” 如果只想请求对方重说，词表的哪项最直接能单独使用？",
+      "options": [
+        "“Pardon?”",
+        "“Repetition?”",
+        "“Welcome!”",
+        "“Never mind.”"
+      ],
+      "correct": 0,
+      "hint": "注意词表把它标为可用于请求重复。",
+      "feedback": "Pardon? 可以单独用作礼貌的重复请求。repetition 只是表示“重复”的名词。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.ask-repeat-specific-missing-detail.shanghai-nine-upper-appendices-lexicon-r271-p146-transfer",
+      "topic": "english.ask-repeat-specific-missing-detail",
+      "type": "choice",
+      "prompt": "模拟排练通知 “Bring your note on Friday, at [没听清].” 你已确定日期，下一句只需补回时间。哪句最准确？",
+      "options": [
+        "“Pardon? Was it Friday or Saturday?”",
+        "“Could you repeat what I need to bring?”",
+        "“What note do you like best?”",
+        "“Pardon? Could you repeat the time, please?”"
+      ],
+      "correct": 3,
+      "hint": "只要补没有收到的那一个字段。",
+      "feedback": "漏听的是时间，星期和要带的东西都已给出，重复请求可直接指明时间。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "english.alphabetical-first-difference.shanghai-nine-upper-appendices-lexicon-r271-p149-basic",
+      "topic": "english.alphabetical-first-difference",
+      "type": "choice",
+      "prompt": "在这个纸面词表片段中找 aim。备选项是 advice column、afterwards、aim，哪种顺序说明正确？",
+      "options": [
+        "aim 排在两条之前，因为 aim 最短。",
+        "advice column、afterwards、aim；首字母都是 a，再按 d、f、i 排。",
+        "afterwards、aim、advice column，因为末尾字母先比。",
+        "advice column、aim、afterwards，因为先放两条短注释。"
+      ],
+      "correct": 1,
+      "hint": "先跳过全部相同的第一个字母。",
+      "feedback": "三个词条的前缀同是 a，第二个字母 d、f、i 决定这个片段的相对顺序。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.alphabetical-first-difference.shanghai-nine-upper-appendices-lexicon-r271-p149-transfer",
+      "topic": "english.alphabetical-first-difference",
+      "type": "choice",
+      "prompt": "要把漏掉的 carry on with something 插回 carrot ___ cash 所在的片段。哪条理由最合适？",
+      "options": [
+        "放 carrot 前，因为 y 在 o 之前。",
+        "放 cash 后，因为应比较 something 的开头。",
+        "放 carrot 后、cash 前，先比前部 carry 的字母；与 carrot 到第五个字母才出现 o 和 y 的差别。",
+        "与 carrot 同条保存，因为两条都以 carr 开头。"
+      ],
+      "correct": 2,
+      "hint": "从词条开头比，遇到相同继续向后。",
+      "feedback": "carro- 与 carry- 到第五个字母才分开，o 在 y 之前；car- 还要排在 cas- 之前。",
       "transfer": true,
       "textbook_only": true
     }

@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 11,320 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 11,364 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、化学增加 81 个选练入口。英语用附录索引查词与核对术语，第 2–156 页每个教学页都有选练，词条按页抽选。数学检查抽样是否漏掉一类人，再看统计图能否支持调查结论。语文从童话人物的言行寻找线索，说明人物为什么这样做。化学结合晶胞模型辨认粒子位置，按边界上各粒子的分摊比例计数。新增 44 个知识点、146 道诊断题和 66 条图谱关系，其中 21 条跨学科。 [沪教九上英语词汇与术语附录](../../content/textbooks/english-junior-shanghai-grade9-upper-appendices-lexicon.md) · [沪教数学必修第三册总体、抽样与统计图表](../../content/textbooks/math-senior-shanghai-required-three-statistics-sampling.md) · [五四语文三上第四单元](../../content/textbooks/chinese-primary-pep-54-three-upper-fairy-tales.md) · [鲁科化学选择性必修第二册晶体与模型](../../content/textbooks/chemistry-senior-luke-selective-two-crystal-structure-evidence.md)
 
 英语、数学、语文、物理增加 61 个选练入口。英语结合附录复习语法，查找不规则动词形式和音标。数学按比分列出比赛可能的结局，算出不同赛制下的胜率。语文根据童话中的线索预测故事走向，读到新消息后修正判断。物理从给定记录比较电荷量与电压的比值，判断电容的变化。新增 31 个知识点、105 道诊断题和 47 条图谱关系，其中 16 条跨学科。 [沪教九上英语学习技能与语法附录](../../content/textbooks/english-junior-shanghai-grade9-upper-appendices-skills-grammar.md) · [沪教数学必修第三册事件独立性](../../content/textbooks/math-senior-shanghai-required-three-independence.md) · [五四语文三上第三单元](../../content/textbooks/chinese-primary-pep-54-three-upper-prediction-and-continuation.md) · [鲁科物理必修第三册电容](../../content/textbooks/physics-senior-luke-required-third-energy-and-capacitance-records.md)
 
