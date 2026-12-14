@@ -17633,6 +17633,21 @@
             "math.random-repeated-results-data-tendency-limits.pep-six-lower-98-basic",
             "math.random-repeated-results-data-tendency-limits.pep-six-lower-98-transfer"
           ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "必修 第三册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第10至12章 · 章首导入",
+          "chapter": "第12章 概率初步 · 章首 · 第95页 · 把单次结果的不确定性和多次观察的规律分开",
+          "location": "印刷第 95 页（国家平台第 102 图）。随机现象的一次结果可能难以预料。汇集条件相同的多次观察后，可以用不同结果出现的频率描述规律，仍要保留下一次的不确定性。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dfa0f514-a260-4d5c-a00f-7e717ac1e63a.t/zh-CN/1787023684904/transcode/image/102.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dfa0f514-a260-4d5c-a00f-7e717ac1e63a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.random-repeated-results-data-tendency-limits.shs-three-intro-p95-basic",
+            "math.random-repeated-results-data-tendency-limits.shs-three-intro-p95-transfer"
+          ]
         }
       ]
     },
@@ -88679,6 +88694,21 @@
             "math.space-classify-two-distinct-space-lines-using-intersection-and-coplanarity.shs-three-planes-p17-basic",
             "math.space-classify-two-distinct-space-lines-using-intersection-and-coplanarity.shs-three-planes-p17-transfer"
           ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "必修 第三册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第10至12章 · 章首导入",
+          "chapter": "第10章 空间直线与平面 · 章首 · 第1页 · 从平面走向空间时补回两条直线共面的条件",
+          "location": "印刷第 1 页（国家平台第 8 图）。在一个平面内，两条不同直线不相交就平行。把这个判断搬到空间之前必须确认共面，异面直线也没有公共点。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dfa0f514-a260-4d5c-a00f-7e717ac1e63a.t/zh-CN/1787023684904/transcode/image/8.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dfa0f514-a260-4d5c-a00f-7e717ac1e63a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.space-classify-two-distinct-space-lines-using-intersection-and-coplanarity.shs-three-intro-p1-basic",
+            "math.space-classify-two-distinct-space-lines-using-intersection-and-coplanarity.shs-three-intro-p1-transfer"
+          ]
         }
       ]
     },
@@ -145350,6 +145380,36 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.space-choose-solid-model-detail-to-match-a-building-measurement",
+      "title": "按所求量决定建筑几何模型需要保留的部件",
+      "subject": "数学",
+      "grade": 10,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第10至12章 · 章首导入",
+      "section": "第11章 简单几何体 · 章首",
+      "goal": "建筑可以抽象为几个简单几何体的组合。",
+      "explanation": "建筑可以抽象为几个简单几何体的组合。建模前先明确要量的是哪一部分，检查屋顶、出檐或底座是否改变所求量。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "必修 第三册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第10至12章 · 章首导入",
+          "chapter": "第11章 简单几何体 · 章首 · 第57页 · 按所求量决定建筑几何模型需要保留的部件",
+          "location": "印刷第 57 页（国家平台第 64 图）。建筑可以抽象为几个简单几何体的组合。建模前先明确要量的是哪一部分，检查屋顶、出檐或底座是否改变所求量。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dfa0f514-a260-4d5c-a00f-7e717ac1e63a.t/zh-CN/1787023684904/transcode/image/64.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dfa0f514-a260-4d5c-a00f-7e717ac1e63a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.space-choose-solid-model-detail-to-match-a-building-measurement.shs-three-intro-p57-basic",
+            "math.space-choose-solid-model-detail-to-match-a-building-measurement.shs-three-intro-p57-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -183980,6 +184040,18 @@
       "unlocks": "math.stats-maintain-random-table-block-width-across-line-wraps",
       "strength": "helpful",
       "reason": "像按固定字段解析位串一样，区分随机数表的排版换行与编号位宽规定的分组边界。"
+    },
+    {
+      "prerequisite": "math.space-decompose-a-composite-solid-at-interfaces-and-voids",
+      "unlocks": "math.space-choose-solid-model-detail-to-match-a-building-measurement",
+      "strength": "helpful",
+      "reason": "先把建筑分成能辨认的基本立体，再按求占地还是屋顶投影决定要保留的尺寸。"
+    },
+    {
+      "prerequisite": "arts.senior-distinguish-supporting-brackets-from-applied-ornament",
+      "unlocks": "math.space-choose-solid-model-detail-to-match-a-building-measurement",
+      "strength": "helpful",
+      "reason": "读建筑图先看各构件的承接位置，再区分接触地面的底部与向外伸出的屋檐。"
     }
   ],
   "questions": [
@@ -529930,6 +530002,102 @@
       ],
       "correct": 1,
       "feedback": "依次读得28、17、28、06、30。第三组重复，第三个入样的是06。"
+    },
+    {
+      "id": "math.space-classify-two-distinct-space-lines-using-intersection-and-coplanarity.shs-three-intro-p1-basic",
+      "topic": "math.space-classify-two-distinct-space-lines-using-intersection-and-coplanarity",
+      "transfer": false,
+      "hint": "回想平面内讨论两条直线的位置关系时默认了什么。",
+      "type": "choice",
+      "prompt": "两条不同的空间直线始终不相交。再知道哪一项便能断定它们平行？",
+      "options": [
+        "两条直线各有一点在同一个球面上",
+        "两条直线画在同一张纸的示意图中",
+        "存在一个平面同时包含这两条直线",
+        "两条直线分别经过两个不同的点"
+      ],
+      "correct": 2,
+      "feedback": "共面且没有公共点的两条不同直线平行。仅凭纸面示意不能确认两条空间直线共面。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.space-classify-two-distinct-space-lines-using-intersection-and-coplanarity.shs-three-intro-p1-transfer",
+      "topic": "math.space-classify-two-distinct-space-lines-using-intersection-and-coplanarity",
+      "transfer": true,
+      "hint": "先比较高度，再比较方向。",
+      "type": "choice",
+      "prompt": "一条水平直线沿地面向东延伸，另一条水平直线在离地3米处沿南北方向延伸。地面视作水平平面，这两条直线是什么关系？",
+      "options": [
+        "异面",
+        "平行",
+        "相交",
+        "重合"
+      ],
+      "correct": 0,
+      "feedback": "高度不同使它们无法相交，方向不同又排除了平行。两条直线不能处在同一平面内。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.space-choose-solid-model-detail-to-match-a-building-measurement.shs-three-intro-p57-basic",
+      "topic": "math.space-choose-solid-model-detail-to-match-a-building-measurement",
+      "transfer": false,
+      "hint": "先指出要求的面在建筑的哪个部位。",
+      "type": "choice",
+      "prompt": "一个展亭由长方体厅身和四棱锥屋顶组成，屋顶向四周伸出。只求厅身底面与地面接触的面积，需要保留哪些尺寸？",
+      "options": [
+        "屋顶斜高与出檐长度",
+        "厅身底面的长和宽",
+        "厅身高度与屋顶高度",
+        "屋顶底边和屋顶高度"
+      ],
+      "correct": 1,
+      "feedback": "厅身底面是长方形，长和宽决定它的面积。出檐没有接触地面。"
+    },
+    {
+      "id": "math.space-choose-solid-model-detail-to-match-a-building-measurement.shs-three-intro-p57-transfer",
+      "topic": "math.space-choose-solid-model-detail-to-match-a-building-measurement",
+      "transfer": true,
+      "hint": "长和宽各有两个方向的出檐。",
+      "type": "number",
+      "prompt": "一间矩形小屋的墙体外轮廓长8米、宽5米，屋顶在四边各向外水平伸出0.5米，俯视外轮廓仍为矩形。要求屋顶的水平投影面积，若只用墙体的底面面积，会少算多少平方米？",
+      "value": 14,
+      "unit": "平方米",
+      "tolerance": 1e-06,
+      "feedback": "屋顶水平投影为9×6＝54平方米，墙体底面为8×5＝40平方米，两者相差14平方米。"
+    },
+    {
+      "id": "math.random-repeated-results-data-tendency-limits.shs-three-intro-p95-basic",
+      "topic": "math.random-repeated-results-data-tendency-limits",
+      "transfer": false,
+      "hint": "区分一批结果中蓝色所占的比例和下一次的具体结果。",
+      "type": "choice",
+      "prompt": "某个转盘在相同条件下独立转动了1000次，其中约三成停在蓝色区域。对下一次转动，哪项表述恰当？",
+      "options": [
+        "刚好每十次都会出现三次蓝色",
+        "前两次没出现蓝色，下一次一定出现",
+        "蓝色出现次数少于一半，说明下次不可能出现",
+        "这些记录提供了蓝色出现机会的线索，不能确定下一次的颜色"
+      ],
+      "correct": 3,
+      "feedback": "多次记录能帮助估计蓝色出现的机会，不能指定某一次必然出现哪种颜色。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.random-repeated-results-data-tendency-limits.shs-three-intro-p95-transfer",
+      "topic": "math.random-repeated-results-data-tendency-limits",
+      "transfer": true,
+      "hint": "检查比较的条件是否一致，记录有没有被挑选。",
+      "type": "choice",
+      "prompt": "想判断一个装置在固定条件下是否常出现某个符号。哪项做法能提供最合适的证据？",
+      "options": [
+        "只保留连续出现该符号的几段记录",
+        "事先约定观察次数，在相同条件下分批记录全部结果并比较频率",
+        "第一次看到该符号就结束，报告它一定出现",
+        "每次改变装置设置，再把全部记录合在一起"
+      ],
+      "correct": 1,
+      "feedback": "条件相同、记录完整时，各批频率才可比较。只挑符合预期的片段或混用不同条件都会妨碍判断。",
+      "textbook_only": true
     }
   ]
 }

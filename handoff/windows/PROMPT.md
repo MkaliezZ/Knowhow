@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 11,400 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 11,425 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、生物、地理增加 45 个选练入口。英语从购物对话里读出价格，看图说出人物正在做什么。数学分清空间中的平行线与异面直线，比较展亭占地与屋顶投影，再从多次观察判断随机结果的规律。生物根据图中可见的形态特征区分不同类群的植物。地理从人口统计图和地图中找出聚落分布的依据。新增 25 个知识点、90 道诊断题和 38 条图谱关系，其中 12 条跨学科。 [接力版英语四下第三、四单元](../../content/textbooks/english-primary-jieli-grade4-lower-units-3-4.md) · [沪教数学必修第三册第十至十二章导入](../../content/textbooks/math-senior-shanghai-required-three-chapter-intros.md) · [冀少版生物七上植物](../../content/textbooks/biology-junior-hebei-seven-upper-plant-evidence.md) · [湘教版地理七上居民与文化](../../content/textbooks/geography-junior-hunan-seven-upper-population-settlements-culture.md)
 
 英语、数学、语文、物理增加 70 个选练入口。英语从校园对话中找地点，结合钟面问答核对活动时间。数学用样本估计总体分布，检查百分位数取整对分档的影响。语文分清观察和猜想，把颜色、外形和动作写到具体部位。物理根据通过截面的电荷量和时间计算电流，读懂电流与电压的关系图。新增 36 个知识点、120 道诊断题和 61 条图谱关系，其中 24 条跨学科。 [接力版英语四下第一、二单元](../../content/textbooks/english-primary-jieli-grade4-lower-units-1-2.md) · [沪教数学必修第三册统计估计与随机数表](../../content/textbooks/math-senior-shanghai-required-three-statistics-estimation.md) · [五四语文三上第五单元](../../content/textbooks/chinese-primary-pep-54-three-upper-observation-and-draft.md) · [鲁科物理必修第三册电流与电阻](../../content/textbooks/physics-senior-luke-required-third-current-and-resistance-records.md)
 
