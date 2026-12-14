@@ -1,6 +1,6 @@
 # 统编版八年级下册历史逐页选练
 
-本册已登记的 128 个知识点配有 138 组去重选练，分布在 104 个印刷页。学习页选择历史、初中、八年级、统编版、八年级下册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial)
+本册已登记的 142 个知识点配有 152 组去重选练，分布在 107 个印刷页。学习页选择历史、初中、八年级、统编版、八年级下册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial)
 
 第 91 页的维和记录和第 104 页的护航记录分别配题，编年表时要核对两类任务的机构与出处。第 144、145 页的学史方法，可练习以基期解释指数，以及在同年并列材料时保留实际能确认的日期。
 
@@ -209,3 +209,24 @@
 | [141／146](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=146) | 把旧地名的更名日期与同地点照片的拍摄时间分开 |
 | [142／147](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=147) | 按教育调查的具体问题匹配学校档案和亲历材料 |
 | [144／149](https://jks-ai.bdfz.net/pdf/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac#page=149) | 比较历史记录时先换算异名单位并核对统计范围 |
+
+## 改革开放中的经济与社会文化史料
+
+在学习页选择「八下 · 改革开放与经济文化史料选练」。凭证、地图和统计表均按各自能回答的问题使用。题中另给档案、图例和数值用作课堂练习。
+
+| 印刷页／国家平台图号 | 教材栏目 | 选练任务 |
+| --- | --- | --- |
+| [57／62](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/62.jpg) | 第9课 改革开放的起步 | 为承包合同发放和实际收成分别选取史料 |
+| [58／63](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/63.jpg) | 第9课 改革开放的起步 | 区分企业能作决定和职工收入已有改变 |
+| [59／64](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/64.jpg) | 第9课 改革开放的起步 | 用营业执照读登记事实，再查是否实际经营 |
+| [63／68](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/68.jpg) | 第10课 改革开放和社会主义现代化建设的全面展开 | 给改革文件中的问题诊断和实施结果各留一栏 |
+| [64／69](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/69.jpg) | 第10课 改革开放和社会主义现代化建设的全面展开 | 在开放示意图上分别登记城市点和区域标签 |
+| [65／70](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/70.jpg) | 第10课 改革开放和社会主义现代化建设的全面展开 | 区分倡议示意图可以支持的内容和实际参与 |
+| [69／74](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/74.jpg) | 第10课 改革开放和社会主义现代化建设的全面展开 | 把教师节、改革文件和地方入学记录分别编目 |
+| [71／76](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/76.jpg) | 第11课 社会主义初级阶段基本路线 | 用生产基地和到货记录分别核查副食品供应 |
+| [72／77](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/77.jpg) | 第11课 社会主义初级阶段基本路线 | 按材料所示功能读浦东建设项目并处理多类记录 |
+| [73／78](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/78.jpg) | 第11课 社会主义初级阶段基本路线 | 为科技教育论述补查行业采用证据 |
+| [77／82](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/82.jpg) | 第12课 加快改革开放和社会主义现代化建设步伐 | 用基期和目标年份读发展文献中的翻番 |
+| [79／84](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/84.jpg) | 第12课 加快改革开放和社会主义现代化建设步伐 | 用发布方和日期区分国际议程、国家响应与地方实践 |
+| [83／88](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/88.jpg) | 第13课 中国特色社会主义事业取得新成就 | 比较不同时期的文化评选数量前先核类别是否相同 |
+| [84／89](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/89.jpg) | 第13课 中国特色社会主义事业取得新成就 | 用公益项目档案分别核查发起、募资与重返校园 |

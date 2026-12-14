@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_english_line_symmetry_chemistry_and_school_life",
+  "latest_verified_batch": "extend_variables_physics_biodiversity_and_modern_chinese_history",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -113180,8 +113180,583 @@
       }
     }
   },
+  "extend_variables_physics_biodiversity_and_modern_chinese_history": {
+    "baseline_commit": "06d7dda6e2ecf8639248020622a5bc423cf1a866",
+    "previous": {
+      "topics": 25962,
+      "diagnostic_questions": 137906,
+      "links": 38713,
+      "cross_subject_links": 7023
+    },
+    "current": {
+      "topics": 26004,
+      "diagnostic_questions": 138026,
+      "links": 38780,
+      "cross_subject_links": 7044
+    },
+    "activities": 60,
+    "scope": "北师大数学七下变量之间的关系、人教物理八上声现象、北师大生物七上生命现象与观察记录、历史八下改革开放史料判读。",
+    "priority_nine": {
+      "topics": 9931,
+      "paired": 9931,
+      "diagnostic_questions": 102725
+    },
+    "other_eight": {
+      "topics": 2505,
+      "paired": 1806,
+      "diagnostic_questions": 8233
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1010,
+    "strict_book_gaps_after": 1010,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 101,
+      "other_eight": 909
+    },
+    "sources": {
+      "math": {
+        "proof": {
+          "freeze": "17983d58da1faadd831934610a862a0dcf4370f2431cd598dce7991edf931f00",
+          "append": "b7781f2e3ad1977410b9962474f07a0f259abfe6534473c877459a4c3c7ea978",
+          "verified": "aa06d5360d1cb217d481a5582685a8e34f75a980bfe2b3a7b2a52f75af7f365c",
+          "activities": 18,
+          "new_questions": 36,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/151.jpg",
+            "printed_page": 145,
+            "file_page": 151,
+            "sha256": "9d2e81809af70a92d71ae1644d4fbff1517c89d4aa98e0fc438cd20ba91db983"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/152.jpg",
+            "printed_page": 146,
+            "file_page": 152,
+            "sha256": "5e7244e158335349caa548cdc802ec356d44b8d5ebcf1d98647ef77dcfa0e23c"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/155.jpg",
+            "printed_page": 149,
+            "file_page": 155,
+            "sha256": "663ee876fc24ddfa1f71943ed54fff0662fb40cc26ae7255aec66a8f3aae4fb8"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/156.jpg",
+            "printed_page": 150,
+            "file_page": 156,
+            "sha256": "bc66bd28b172868ff1c421ff3e5a0535766dea61f50a04ca3c5bf7961bc591ad"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/157.jpg",
+            "printed_page": 151,
+            "file_page": 157,
+            "sha256": "3309537a04c0eec439610bffbbbcf05bf937c69a550e2a43bd0b85c83ce7cbd5"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/158.jpg",
+            "printed_page": 152,
+            "file_page": 158,
+            "sha256": "e772c2c24e403336a53565d83e10fa7729c49b298e3833fd05da1ce7e0bb8733"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/159.jpg",
+            "printed_page": 153,
+            "file_page": 159,
+            "sha256": "83ec3ce37b7dd291091f1b8b27cf6f6d721565238e5a4b2dddb288c99020d917"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/160.jpg",
+            "printed_page": 154,
+            "file_page": 160,
+            "sha256": "c82b14780f8ef2f2da8514c87ec54d8489c1b07445e1ff136481fa660757d76b"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/162.jpg",
+            "printed_page": 156,
+            "file_page": 162,
+            "sha256": "bc555a3982987f4af9213bcb79d425a8105ce8cabde69bc8f4e4d001e2b21727"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/163.jpg",
+            "printed_page": 157,
+            "file_page": 163,
+            "sha256": "3e6063435d85b496424cdefca138d54a6a7349dcf7cfcb2a100ebe78d20f9f5a"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/164.jpg",
+            "printed_page": 158,
+            "file_page": 164,
+            "sha256": "d9ba4d9a1c3c0efb5596455baa896036b983b35c1be9f0c2d010f7b8ad715bed"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/165.jpg",
+            "printed_page": 159,
+            "file_page": 165,
+            "sha256": "026abaf4de4ce79b410ba9c40e055b80eff03f07fe048226a5fe06de9cc2b5b7"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/166.jpg",
+            "printed_page": 160,
+            "file_page": 166,
+            "sha256": "708511c1bbed45d602e243bdebd01fca7082ec333b3e29ca1fc70beb7a1f67e0"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/168.jpg",
+            "printed_page": 162,
+            "file_page": 168,
+            "sha256": "c9cf0028be6b09334e02a2b70a09dc9a2002168ae3966162e7b2b14bdf4cddd6"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/169.jpg",
+            "printed_page": 163,
+            "file_page": 169,
+            "sha256": "88f2c8bc956bc1511a1c2e441200d141aa942fe2e2f35850fb3eee37deff7813"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/170.jpg",
+            "printed_page": 164,
+            "file_page": 170,
+            "sha256": "82dfbacbf735d5a2cb5fb5f5c4d91f2b8059acde138c19823c97eed655836bd7"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/173.jpg",
+            "printed_page": 167,
+            "file_page": 173,
+            "sha256": "cba4fd52a1ba3ad7e58ebff51c63f4f48fa13d30422c34b6db7506a4af3ed1dc"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/175.jpg",
+            "printed_page": 169,
+            "file_page": 175,
+            "sha256": "ade0ac37cdba70fdaaa8d47757f94cc1218919ade7cb4ba47a3e92c640ce1513"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "数学",
+            "edition": "北师大版（2022课标）",
+            "volume": "七年级下册",
+            "registered_topics": 96,
+            "observation_only": 0,
+            "with_page_reference": 96,
+            "with_page_anchored_practice": 96,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 8,
+        "cross_subject_links": 6
+      },
+      "physics": {
+        "proof": {
+          "freeze": "452c131b58cafaf122a2491511b9d342aac78f3640c90f37813086cf58df742a",
+          "append": "edc0c2a8c26f426c5d35f4d4875f98c0f35b7fe50b7a43ba25104fb9791d8ca1",
+          "verified": "9963595a39ba093573856b4193acc0361e402d575ac6ed3a739ff116c2d3bb2b",
+          "activities": 14,
+          "new_questions": 28,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/38.jpg",
+            "printed_page": 31,
+            "file_page": 38,
+            "sha256": "9408ed65b67eef62127d045c25c72ac6d4ce0608e6a68ebb28180e00616059c7"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/39.jpg",
+            "printed_page": 32,
+            "file_page": 39,
+            "sha256": "c6946b4e156ca0eb0f2566a09e625cc7e6e74f175c1ba5d6cf0554a633de34ad"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/40.jpg",
+            "printed_page": 33,
+            "file_page": 40,
+            "sha256": "43e5e7cca72ebc51b20e6dc32e93fe4d4e370a0d25229986987b3a0875b02707"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/41.jpg",
+            "printed_page": 34,
+            "file_page": 41,
+            "sha256": "aa62cc21138a0f5ccad63db13fe5a845ea65a2f476d7e593cb1e157eb8ac4686"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/42.jpg",
+            "printed_page": 35,
+            "file_page": 42,
+            "sha256": "af3dc8aefd2550fdfb275a16040ef97ebb280bc43e4d80ccda126ad5afb76449"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/44.jpg",
+            "printed_page": 37,
+            "file_page": 44,
+            "sha256": "5616b9a8107ea57bb67691c8ad589537f4e5f8fd7b8d389bb53b8f14ee80ee26"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/46.jpg",
+            "printed_page": 39,
+            "file_page": 46,
+            "sha256": "95b29c669df618358b7a3de89c87665176ca288ef643ff707043fb7f283aea4d"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/47.jpg",
+            "printed_page": 40,
+            "file_page": 47,
+            "sha256": "bf264cbd01f3df871f14ac834495b4002b007fb71d7caddc147c8e44ab44f4c6"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/49.jpg",
+            "printed_page": 42,
+            "file_page": 49,
+            "sha256": "b77540a62289f501d3b2eb8982878fe9a6553571688e1f48143f6dd96932d1fa"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/50.jpg",
+            "printed_page": 43,
+            "file_page": 50,
+            "sha256": "89d5e17c14a7fa62273a43ec1c0ef10eebf6d986dd39cf81bd2efdd156904a7c"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/54.jpg",
+            "printed_page": 47,
+            "file_page": 54,
+            "sha256": "6d95341ab5a85ac3f2dc7c473b1c336d9a308df96f7abab09366f7671e5aa985"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/56.jpg",
+            "printed_page": 49,
+            "file_page": 56,
+            "sha256": "32c56655d1cca05afe56b19651c2dde16447761fbf95cf16d8a3064c1247e615"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/59.jpg",
+            "printed_page": 52,
+            "file_page": 59,
+            "sha256": "3c128f9a61a4e241d10993bef84704a8852d51e8d40ef29622c0165bdd5e66dd"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/61.jpg",
+            "printed_page": 54,
+            "file_page": 61,
+            "sha256": "48f39262b29ed377b465c87aa5322009d9de493949a41f669bd5584786d47c2c"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "物理",
+            "edition": "人教版（2022课标）",
+            "volume": "八年级上册",
+            "registered_topics": 124,
+            "observation_only": 0,
+            "with_page_reference": 124,
+            "with_page_anchored_practice": 124,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 21,
+        "cross_subject_links": 7
+      },
+      "biology": {
+        "proof": {
+          "freeze": "b333344fff7f3e202e1d303fbfe41a7cf64a5ce83781bf3294a05ffbd445518d",
+          "append": "c086622046deac3b11010c77b1824b3805c34f4c0c811f984e7945b0f3fc7a1e",
+          "verified": "e59786b76165a3b19e052c2cf04bd0cf86170a7b966f84e4f1b48b17e80854ef",
+          "activities": 14,
+          "new_questions": 28,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/6.jpg",
+            "printed_page": 1,
+            "file_page": 6,
+            "sha256": "cd99282c0c6d1d4ffc9d580e7318eb50f91644d73c3a15f4f07e58af6a225fc3"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/7.jpg",
+            "printed_page": 2,
+            "file_page": 7,
+            "sha256": "085f5603b22237a4ad19d5c7f39a851a87f2e16abcf957cf818be23e100ccd53"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/9.jpg",
+            "printed_page": 4,
+            "file_page": 9,
+            "sha256": "7abedbd8d4500daf47f3c9f05cd5618de7b98ce1d7f2e71f186ead194c7235ee"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/11.jpg",
+            "printed_page": 6,
+            "file_page": 11,
+            "sha256": "0f1d99a08e13ef034d7bb23375875dfbadea56cb97be5b00be4e33333100ff30"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/13.jpg",
+            "printed_page": 8,
+            "file_page": 13,
+            "sha256": "95debac9777a637b884d688920767df2beefe972d90cb1daffbb7c9993324bd7"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/13.jpg",
+            "printed_page": 8,
+            "file_page": 13,
+            "sha256": "95debac9777a637b884d688920767df2beefe972d90cb1daffbb7c9993324bd7"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/14.jpg",
+            "printed_page": 9,
+            "file_page": 14,
+            "sha256": "6b7dfe05dbad7276319538846cbf5deabc946936f0aabdb3d48132f2ee8a4a0e"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/15.jpg",
+            "printed_page": 10,
+            "file_page": 15,
+            "sha256": "e80ed29a4e11500dd8f39094ae9fdf75f1403023c6173509579a3c833b01bccc"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/16.jpg",
+            "printed_page": 11,
+            "file_page": 16,
+            "sha256": "3b9c23f70e0643022505a41e4af2f5d11c24e38b9106f3cd438a4a3ca1fc613c"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/17.jpg",
+            "printed_page": 12,
+            "file_page": 17,
+            "sha256": "b761b0e1fe84ceebe8f7b7021ce6a307afdd45c3386fdba04e13c1f3a0f52c93"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/19.jpg",
+            "printed_page": 14,
+            "file_page": 19,
+            "sha256": "dd7c906cbdb62a330015875b826b0397c84140aed29fb7abf2fd1e781d9ed57c"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/20.jpg",
+            "printed_page": 15,
+            "file_page": 20,
+            "sha256": "b121ba2a2e7be38d44b5bddf943b396a14bc3b2e7aa4edbf523dbc17b2c172a7"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/24.jpg",
+            "printed_page": 19,
+            "file_page": 24,
+            "sha256": "6f4b2db136b505b1b3ff071fe0c6cff3cead3ce7a47d3fedd85c30faf1a16290"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a38c6a2-e024-46b4-add6-e3c05528798e.t/zh-CN/1787023039173/transcode/image/29.jpg",
+            "printed_page": 24,
+            "file_page": 29,
+            "sha256": "2f8d2310b244e9dce3524c940ddf096c2d2ad3af2fb4aaf333a8da5e2bd897ad"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "北师大版（2022课标）",
+            "volume": "七年级上册",
+            "registered_topics": 16,
+            "observation_only": 0,
+            "with_page_reference": 16,
+            "with_page_anchored_practice": 16,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 20,
+        "cross_subject_links": 4
+      },
+      "history": {
+        "proof": {
+          "freeze": "a64f6164355d4029e5df49b4880c8264524f23c24b4ed428dc07858fed4f3224",
+          "append": "4d52d9cd2fcc9aae174b3e01a403a870fb5baef6ecfc6360a77ba19ef6ac24f4",
+          "verified": "3e49debdf2e8daa070eec34c93de0ebb3ffa3e451907f9307f5276c608b4ec99",
+          "activities": 14,
+          "new_questions": 28,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/62.jpg",
+            "printed_page": 57,
+            "file_page": 62,
+            "sha256": "5b56134d79d3c9903dc1b9846593a0ce2aa86013640034b2fdaba35c317451f9"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/63.jpg",
+            "printed_page": 58,
+            "file_page": 63,
+            "sha256": "8f723a2765d0ebc8bae7492e9d440442df5265fb237c2f94ebbec49bd2b1876b"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/64.jpg",
+            "printed_page": 59,
+            "file_page": 64,
+            "sha256": "9e86d0371d9bed4ea01c75b9ae9f1412c43fcb0db528ad1f10c66229c637c713"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/68.jpg",
+            "printed_page": 63,
+            "file_page": 68,
+            "sha256": "db1d8eb35fe4271e9787d8fdd240dbe8a488a5b3740c21e733c190ddb790cbe6"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/69.jpg",
+            "printed_page": 64,
+            "file_page": 69,
+            "sha256": "96e138c0820a9ae11344ed70717a9f4d0e79efd7b2050c12f8c35222ed607761"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/70.jpg",
+            "printed_page": 65,
+            "file_page": 70,
+            "sha256": "2babb6548294db9c076f44fc35be78580133798d66a4bf00793db47f79050e5a"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/74.jpg",
+            "printed_page": 69,
+            "file_page": 74,
+            "sha256": "a1a15898bc3e1b6ade94b1b2e0d9d467baa45f6399a95689bba5d798024cc10e"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/76.jpg",
+            "printed_page": 71,
+            "file_page": 76,
+            "sha256": "9319835de1fa890a97363fa0533ba9213b78ae140f933de2632808e19c5493bd"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/77.jpg",
+            "printed_page": 72,
+            "file_page": 77,
+            "sha256": "6224c5028ea9c16f1d3ac83d0520d914c9b41594bedcfe747fd295184dac386f"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/78.jpg",
+            "printed_page": 73,
+            "file_page": 78,
+            "sha256": "04bda108436a7300051169f46627567ec586be3a10f9516729ff8d05c2a3d567"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/82.jpg",
+            "printed_page": 77,
+            "file_page": 82,
+            "sha256": "70349a0a4de3d308fffdb93eea14e09619a37273d3feb00e3e86036042971d6c"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/84.jpg",
+            "printed_page": 79,
+            "file_page": 84,
+            "sha256": "4085331c63d4b319d53bb593dea6ca40829d31b172d451ea7dc55b94c2c312e1"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/88.jpg",
+            "printed_page": 83,
+            "file_page": 88,
+            "sha256": "c9caf84525c957ea13ccf48a944fb240a41857389a8eab235eeac59ae118b6eb"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c91cf483-b7ca-4ab5-a9c8-7e64a90158ac.t/zh-CN/1772437411937/transcode/image/89.jpg",
+            "printed_page": 84,
+            "file_page": 89,
+            "sha256": "80f50cffc67b0bf19d7e12c88fa291eb8a660831c092432c63def2c65b3505c8"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "历史",
+            "edition": "统编版",
+            "volume": "八年级下册",
+            "registered_topics": 142,
+            "observation_only": 0,
+            "with_page_reference": 142,
+            "with_page_anchored_practice": 142,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 18,
+        "cross_subject_links": 4
+      }
+    },
+    "new_topics": 42,
+    "new_questions": 120,
+    "new_links": 67,
+    "cross_subject_links": 21,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 118,
+      "number": 2
+    },
+    "retained_source_scope": "数学、物理、生物与历史均按对应版本的教材原页核验。",
+    "verification": {
+      "release_sha256": "6a2b40da5bcb178f27ae971b210b936c57a4580bbe4f059c68ccc03eb87446e9",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 1047,
+        "interrupted": 60,
+        "edges": 67,
+        "activities": 60,
+        "correct_grades": 240,
+        "incorrect_grades_with_feedback": 120,
+        "completed_corrected_retries": 60,
+        "resumed_after_restart": 60,
+        "browser_graded": 120,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 60,
+        "browser_history_resumed": 60,
+        "separate_platform_and_direct_url": 60,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 80,
+        "grades": 160,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 0,
+        "proof_sha256": "0c6c60f0c19b087656d4940e9cc0266a98e923dfbb6d9df266b534a11f290b77"
+      },
+      "sqlite_completed": 320,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 67,
+      "cross_subject_browser_checks": 21,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 46,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 9,889 个知识点，9,889 个已有同页基础和迁移题。按版本和册次计，九科仍有 101 处待配，其余八科另有 699 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 9,931 个知识点，9,931 个已有同页基础和迁移题。按版本和册次计，九科仍有 101 处待配，其余八科另有 699 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

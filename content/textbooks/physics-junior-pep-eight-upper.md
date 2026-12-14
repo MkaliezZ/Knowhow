@@ -174,3 +174,26 @@
 | 第4节 密度的应用 | [153／160](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/160.jpg) | 由质量、密度和给定厚度估算能覆盖的面积 | 原页金箔例题由材料质量与表中密度求体积，再用已给定的薄层厚度推算可覆盖面积。 |
 | 第4节 密度的应用 | [156／163](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/163.jpg) | 按质量和空间的较紧上限求最少整批次数 | 练习第1题把总体积、材料密度与每车载质量相连，要求确定需要的整数次数。 |
 | 复习与提高 | [158／165](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/165.jpg) | 用相同液面基准配对两个质量差求固体密度 | 复习第9题给出液面回到同一标线的前后记录，分别取两次容器质量差与两次样品质量差，并询问窄处标线的意义。 |
+
+## 声现象的读图、对照和记录
+
+新增 14 组教材原页选练，每组含一道基础题和一道迁移题。本册原有 110 个登记知识点，其中 110 个已有同版练习。新增后可按 124 个知识点选练。
+
+从波动记录、声速表和乐器示意图判读声音，再用纸面数据比较反射、噪声与隔音模型。每道题都可依据题面图文或读数作答。
+
+| 印刷页 | 教材栏目 | 学习任务 |
+| --- | --- | --- |
+| [第 31 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/38.jpg) | 章前导入 · 编钟 | 用照片辨认乐器，另选记录核对具体的发声证据 |
+| [第 32 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/39.jpg) | 第1节 声音的产生 | 把发声与停声两段记录配对来判断谁在振动 |
+| [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/40.jpg) | 第1节 声音的传播 | 跟踪波动到达的先后，与介质整体搬移分开 |
+| [第 34 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/41.jpg) | 第1节 声音的传播 | 先查还开着哪条传声路径，再解释接收记录 |
+| [第 35 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/42.jpg) | 第1节 小资料 · 声速 | 先用介质、温度选表格行，再比较同程用时 |
+| [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/44.jpg) | 第2节 声音的特性 · 音调 | 从钢尺的成对记录中只改变伸出部分的长度 |
+| [第 39 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/46.jpg) | 第2节 声音的特性 · 听觉范围 | 用两条听觉范围筛出共同或独有的频率 |
+| [第 40 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/47.jpg) | 第2节 声音的特性 · 响度 | 同时查声源振幅和接收距离，解释响度差异 |
+| [第 42 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/49.jpg) | 第2节 科学世界 · 乐音和乐器 | 按实际振动部分区分打击、弦和管乐的发声 |
+| [第 43 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/50.jpg) | 第2节 练习与应用 | 从语境辨认高低指音调还是响度 |
+| [第 47 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/54.jpg) | 第3节 科学世界 · 建筑声学 | 沿反射图辨认哪一个位置得到更强的声音 |
+| [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/56.jpg) | 第4节 噪声的来源 | 分别用波形和使用场景判断噪声的两种意思 |
+| [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/59.jpg) | 第4节 练习与应用 | 把记录噪声的设备和真正改变声音的措施分开 |
+| [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/61.jpg) | 跨学科实践 · 隔音模型评价 | 让隔音测试表同时满足衰减和占用空间两条要求 |
