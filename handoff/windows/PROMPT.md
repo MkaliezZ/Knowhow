@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 12,772 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 12,903 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、物理增加 258 个选练入口。英语把第四至八单元的对话放到复习和实践任务中，核对人物、时间和行动。数学用等腰三角形的中线和铅垂线判断横梁是否水平，再检查悬点选错会带来什么影响。语文联系上下文解释词句，回到原文说明判断依据。物理结合质量和体积判断密度，再根据物体的运动和受力情况检验解释。新增 131 个知识点、516 道诊断题和 240 条图谱关系，其中 109 条跨学科。 [接力版英语六上第四至八单元、复习与实践](../../content/textbooks/english-primary-jieli-grade6-upper-units-4-8.md) · [人教版数学八上章首、习题与实践](../../content/textbooks/math-pep-eight-upper-chapter-review.md) · [五四学制语文七下逐页阅读](../../content/textbooks/chinese-junior-pep-54-seven-lower-continuous-reading.md) · [北师大版物理八下质量和密度、运动和力](../../content/textbooks/physics-bnu-guo-eight-lower-motion-and-force.md)
 
 英语、数学、语文、物理增加 144 个选练入口。英语核对生日会物品、职业体验卡和运动会名次。数学用反比例函数比较两次等量提速各自节省的时间，再从列车时刻表核对平均速度是否计入停站。语文按事情先后复述故事，结合字词表核对读音与用字。物理用光路与等时间记录检验成像位置、像距变化和镜头用途。新增 78 个知识点、288 道诊断题和 136 条图谱关系，其中 58 条跨学科。 [接力版英语六上第一至三单元](../../content/textbooks/english-primary-jieli-grade6-upper-units-1-3.md) · [人教版数学九上章首、习题与实践](../../content/textbooks/math-pep-nine-upper-chapter-review.md) · [五四学制语文二下第七、八单元及附表](../../content/textbooks/chinese-primary-pep-54-two-lower-stories.md) · [北师大版物理八上透镜及其应用与附录](../../content/textbooks/physics-bnu-guo-eight-upper-lenses.md)
 

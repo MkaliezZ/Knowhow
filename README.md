@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 28,845 个知识点和发展目标，以及 146,145 道诊断题。43,456 条关系包含 34,668 条学科内关系和 8,788 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 12,772 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 7,022 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,479 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 28,976 个知识点和发展目标，以及 146,661 道诊断题。43,696 条关系包含 34,799 条学科内关系和 8,897 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 12,903 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 7,145 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,479 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、语文、物理增加 258 个选练入口。英语把第四至八单元的对话放到复习和实践任务中，核对人物、时间和行动。数学用等腰三角形的中线和铅垂线判断横梁是否水平，再检查悬点选错会带来什么影响。语文联系上下文解释词句，回到原文说明判断依据。物理结合质量和体积判断密度，再根据物体的运动和受力情况检验解释。新增 131 个知识点、516 道诊断题和 240 条图谱关系，其中 109 条跨学科。 [接力版英语六上第四至八单元、复习与实践](content/textbooks/english-primary-jieli-grade6-upper-units-4-8.md) · [人教版数学八上章首、习题与实践](content/textbooks/math-pep-eight-upper-chapter-review.md) · [五四学制语文七下逐页阅读](content/textbooks/chinese-junior-pep-54-seven-lower-continuous-reading.md) · [北师大版物理八下质量和密度、运动和力](content/textbooks/physics-bnu-guo-eight-lower-motion-and-force.md)
 
 英语、数学、语文、物理增加 144 个选练入口。英语核对生日会物品、职业体验卡和运动会名次。数学用反比例函数比较两次等量提速各自节省的时间，再从列车时刻表核对平均速度是否计入停站。语文按事情先后复述故事，结合字词表核对读音与用字。物理用光路与等时间记录检验成像位置、像距变化和镜头用途。新增 78 个知识点、288 道诊断题和 136 条图谱关系，其中 58 条跨学科。 [接力版英语六上第一至三单元](content/textbooks/english-primary-jieli-grade6-upper-units-1-3.md) · [人教版数学九上章首、习题与实践](content/textbooks/math-pep-nine-upper-chapter-review.md) · [五四学制语文二下第七、八单元及附表](content/textbooks/chinese-primary-pep-54-two-lower-stories.md) · [北师大版物理八上透镜及其应用与附录](content/textbooks/physics-bnu-guo-eight-upper-lenses.md)
 
