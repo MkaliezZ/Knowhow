@@ -124,6 +124,10 @@
 
 第四章的七个活动使用教材的排放数据、垃圾清运量与成分图、包装材料标记和回收讨论，训练学生按相同范围比指标、按实际产物读账。 [按原页选练](../textbooks/chemistry-senior-pep-chemistry-and-life.md)
 
+## 鲁科版选择性必修3分子模型与图谱
+
+第一章微项目与自评有7组原页选练，按模型、简化图谱和结构证据筛查候选及枚举结果。 [按原页选练](../textbooks/chemistry-senior-luke-selective-three-model-spectrum-and-review-evidence.md)
+
 ## 高中选修资料：实验室安全巡查与环境记录
 
 美国化学会用设备清单和空间要求说明学校实验室的安全条件，EPA 两份报告分别提供产品比较和空气观测记录的读法。本组安排在十二年级做资料判读。

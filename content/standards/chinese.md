@@ -164,3 +164,7 @@
 ## 五四学制语文三年级下册第二单元 寓言与看图写话
 
 按选择和结果读寓言，体会说话人的语气，练习劝告、看图写话和写通知。23项活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-lower-fables-and-picture-writing.md)
+
+## 五四学制语文三年级下册第三单元 关键语句与观察记录
+
+借关键语句概括段落，核对观察笔记的来源和确定程度，再照已有纸面记录写清先后。19项活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-lower-key-sentences-and-observations.md)
