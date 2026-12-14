@@ -45388,6 +45388,48 @@
       "unlocks": "chemistry.trace-each-line-in-a-material-report-to-a-matching-record-and-keep-unsupported-claims-open",
       "reason": "信息科技按稳定编号确认两份数据属于同一对象，化学据此追踪成果图中评分记录和结构图各自的归属。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.track-electron-transfer-and-conserved-charge-across-an-isolated-pair",
+      "unlocks": "chemistry.check-conserved-electron-count-when-two-subshell-occupancies-are-revised",
+      "strength": "helpful",
+      "reason": "物理的起电记录要求给两个对象分别记电子的增减，再核对合计。用同样的记账方法，可以核对两个亚层占据数一增一减时，总电子数是否保持。"
+    },
+    {
+      "prerequisite": "math.analytic-solve-two-general-line-equations-for-their-common-point-and-verify-both-constraints",
+      "unlocks": "chemistry.identify-a-carboxyl-group-when-the-carbonyl-and-hydroxyl-share-one-carbon-center",
+      "strength": "helpful",
+      "reason": "数学要把同一个候选点代入两条直线方程，核对两项条件是否同时满足。化学也要追踪两条局部连线，确认羰基的氧和带氢的氧是否都连到同一碳位。"
+    },
+    {
+      "prerequisite": "chinese.set-a-research-conclusion-beside-a-competing-explanation",
+      "unlocks": "chemistry.route-an-ion-equilibrium-claim-to-the-evidence-column-that-can-test-it",
+      "strength": "helpful",
+      "reason": "语文阅读比较两种月球起源解释时，要找能支持或削弱各个解释的证据。化学读平衡概念图时，同样要把每个说法接到能检验它的资料栏，并保留缺证项。"
+    },
+    {
+      "prerequisite": "physics.reconcile-a-mechanical-energy-drop-with-a-tracked-nonmechanical-receiver",
+      "unlocks": "chemistry.separate-a-gas-phase-ionization-ranking-from-a-paper-total-that-includes-stabilization",
+      "strength": "helpful",
+      "reason": "物理记录机械能变化时还要单列能量去向，才能核对扩展后的总账。化学比较两个候选时也要分列气相电离项和后续稳定项，分别检查单步排序与总账排序。"
+    },
+    {
+      "prerequisite": "math.space-separate-pairwise-parallel-lines-from-a-common-plane",
+      "unlocks": "chemistry.discriminate-a-plane-layout-from-a-spatial-molecule-model-using-two-views",
+      "strength": "helpful",
+      "reason": "几根线朝同一个方向，仍可能分处不同的面。读分子模型也要查点的空间位置，用另一个视向核对图上的点是否真的在同一平面。"
+    },
+    {
+      "prerequisite": "math.space-classify-two-distinct-space-lines-using-intersection-and-coplanarity",
+      "unlocks": "chemistry.check-that-cubic-projection-corners-form-a-tetrahedral-neighbor-set",
+      "strength": "helpful",
+      "reason": "先检验两条没有公共端点的连线能否放进同一个面，可以排除四点全在一个立方体面上的候选。筛出立体的四点后，再按六条棱是否等长核对正四面体。"
+    },
+    {
+      "prerequisite": "math.space-distinguish-skew-line-separation-from-direction-angle",
+      "unlocks": "chemistry.test-whether-a-periodic-crystal-projection-identifies-the-stacking-on-hidden-layers",
+      "strength": "helpful",
+      "reason": "方向和位置是两条不同的信息。就像异面线的夹角相同仍可有不同间距，晶体模型的俯视图相同也可能遮住不同的层距或层数。"
     }
   ],
   "questions": [

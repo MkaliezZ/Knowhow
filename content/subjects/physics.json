@@ -62016,6 +62016,12 @@
       "unlocks": "physics.identify-which-mass-radius-combination-a-surface-reading-can-constrain",
       "strength": "helpful",
       "reason": "若两条方程给出同一约束，消元时会出现恒等式。把半径的平方看作一个未知量，表面引力指标只给出它与质量之间的一条比例关系，还需一条独立信息才能分别求值。"
+    },
+    {
+      "prerequisite": "math.space-classify-a-spatial-midpoint-quadrilateral-from-skew-diagonals",
+      "unlocks": "physics.identify-the-cross-section-normal-to-the-labelled-length-in-a-block-resistance-record",
+      "strength": "helpful",
+      "reason": "由空间图中原对角线的方向和长度，可以确定中点截面的真实边长。读电阻模型时，还要核对这个截面是否垂直于题目指定的长度方向。"
     }
   ],
   "questions": [

@@ -189176,6 +189176,24 @@
       "unlocks": "math.svec-track-the-zero-of-signed-distance-on-a-moving-edge",
       "strength": "helpful",
       "reason": "读高程时先确定统一的零点，并区分零面上下。把一个水平面当作零面，保留两端的正负号，才能判断直棱是否穿面。"
+    },
+    {
+      "prerequisite": "physics.check-concurrent-force-equilibrium-by-two-independent-component-sums",
+      "unlocks": "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse",
+      "strength": "helpful",
+      "reason": "把两个未知拉力在水平和竖直方向的系数分别写成一行。检查这两行能否提供两个独立条件，再决定能否用逆矩阵唯一求出拉力。"
+    },
+    {
+      "prerequisite": "physics.mirror-virtual-image",
+      "unlocks": "math.complex-prove-a-nonreal-root-of-a-real-quadratic-brings-its-conjugate",
+      "strength": "helpful",
+      "reason": "把实轴想成镜面，先用垂直等距找出实部相同、虚部相反的点。再利用方程系数为实数，给等式两边取共轭，验证这个点也是根。"
+    },
+    {
+      "prerequisite": "physics.test-whether-an-energy-derived-plot-offset-is-a-reference-choice-with-two-paired-points",
+      "unlocks": "math.conic-distinguish-hyperbola-vertices-from-conjugate-axis-endpoints",
+      "strength": "helpful",
+      "reason": "先用横坐标为零时的纵坐标检查物理图线是否过原点。再把双曲线的两个坐标轮流置零，检验图上标出的轴端点是否在曲线上。"
     }
   ],
   "questions": [

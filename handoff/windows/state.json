@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_positions_statistics_stories_and_materials",
+  "latest_verified_batch": "connect_evidence_and_models_across_school_subjects",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -143488,6 +143488,211 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "connect_evidence_and_models_across_school_subjects": {
+    "baseline_commit": "cae740ff5f8104a765cbc9038a04e15bb7c056f7",
+    "previous": {
+      "topics": 28152,
+      "diagnostic_questions": 143723,
+      "links": 42230,
+      "cross_subject_links": 8290
+    },
+    "current": {
+      "topics": 28152,
+      "diagnostic_questions": 143723,
+      "links": 42243,
+      "cross_subject_links": 8303
+    },
+    "activities": 0,
+    "scope": "从平面镜像到共轭根，从空间几何到晶体视图，结合故事复述与观测记录练习区分证据和推测。",
+    "priority_nine": {
+      "topics": 12079,
+      "paired": 12079,
+      "diagnostic_questions": 108422
+    },
+    "other_eight": {
+      "topics": 2505,
+      "paired": 1806,
+      "diagnostic_questions": 8233
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1009,
+    "strict_book_gaps_after": 1009,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 100,
+      "other_eight": 909
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 13,
+    "cross_subject_links": 13,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "science.astronomical-models-and-changing-evidence",
+        "unlocks": "biology.separate-habitability-clues-from-direct-evidence-of-life-in-a-planet-report",
+        "strength": "helpful",
+        "reason": "科学课用木星卫星的观测检验一条天文说法。把同样的判断用在火星报道中，可以说清水流痕迹支持怎样的环境推测，以及是否已经有生命证据。"
+      },
+      {
+        "prerequisite": "physics.track-electron-transfer-and-conserved-charge-across-an-isolated-pair",
+        "unlocks": "chemistry.check-conserved-electron-count-when-two-subshell-occupancies-are-revised",
+        "strength": "helpful",
+        "reason": "物理的起电记录要求给两个对象分别记电子的增减，再核对合计。用同样的记账方法，可以核对两个亚层占据数一增一减时，总电子数是否保持。"
+      },
+      {
+        "prerequisite": "math.analytic-solve-two-general-line-equations-for-their-common-point-and-verify-both-constraints",
+        "unlocks": "chemistry.identify-a-carboxyl-group-when-the-carbonyl-and-hydroxyl-share-one-carbon-center",
+        "strength": "helpful",
+        "reason": "数学要把同一个候选点代入两条直线方程，核对两项条件是否同时满足。化学也要追踪两条局部连线，确认羰基的氧和带氢的氧是否都连到同一碳位。"
+      },
+      {
+        "prerequisite": "chinese.set-a-research-conclusion-beside-a-competing-explanation",
+        "unlocks": "chemistry.route-an-ion-equilibrium-claim-to-the-evidence-column-that-can-test-it",
+        "strength": "helpful",
+        "reason": "语文阅读比较两种月球起源解释时，要找能支持或削弱各个解释的证据。化学读平衡概念图时，同样要把每个说法接到能检验它的资料栏，并保留缺证项。"
+      },
+      {
+        "prerequisite": "physics.reconcile-a-mechanical-energy-drop-with-a-tracked-nonmechanical-receiver",
+        "unlocks": "chemistry.separate-a-gas-phase-ionization-ranking-from-a-paper-total-that-includes-stabilization",
+        "strength": "helpful",
+        "reason": "物理记录机械能变化时还要单列能量去向，才能核对扩展后的总账。化学比较两个候选时也要分列气相电离项和后续稳定项，分别检查单步排序与总账排序。"
+      },
+      {
+        "prerequisite": "math.space-separate-pairwise-parallel-lines-from-a-common-plane",
+        "unlocks": "chemistry.discriminate-a-plane-layout-from-a-spatial-molecule-model-using-two-views",
+        "strength": "helpful",
+        "reason": "几根线朝同一个方向，仍可能分处不同的面。读分子模型也要查点的空间位置，用另一个视向核对图上的点是否真的在同一平面。"
+      },
+      {
+        "prerequisite": "math.space-classify-two-distinct-space-lines-using-intersection-and-coplanarity",
+        "unlocks": "chemistry.check-that-cubic-projection-corners-form-a-tetrahedral-neighbor-set",
+        "strength": "helpful",
+        "reason": "先检验两条没有公共端点的连线能否放进同一个面，可以排除四点全在一个立方体面上的候选。筛出立体的四点后，再按六条棱是否等长核对正四面体。"
+      },
+      {
+        "prerequisite": "math.space-distinguish-skew-line-separation-from-direction-angle",
+        "unlocks": "chemistry.test-whether-a-periodic-crystal-projection-identifies-the-stacking-on-hidden-layers",
+        "strength": "helpful",
+        "reason": "方向和位置是两条不同的信息。就像异面线的夹角相同仍可有不同间距，晶体模型的俯视图相同也可能遮住不同的层距或层数。"
+      },
+      {
+        "prerequisite": "chinese.plan-a-fun-story-unit-around-retelling-the-main-events-and-making-one-new-fictional-choice",
+        "unlocks": "english.yilin3-mark-a-farm-story-continuation-as-imagined",
+        "strength": "helpful",
+        "reason": "语文复述先留住原故事的关键情节，另按提示编写一段。讲英语农场故事时，也可以先说原故事发生了什么，再用一句话说明接下来是自己想的。"
+      },
+      {
+        "prerequisite": "physics.check-concurrent-force-equilibrium-by-two-independent-component-sums",
+        "unlocks": "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse",
+        "strength": "helpful",
+        "reason": "把两个未知拉力在水平和竖直方向的系数分别写成一行。检查这两行能否提供两个独立条件，再决定能否用逆矩阵唯一求出拉力。"
+      },
+      {
+        "prerequisite": "physics.mirror-virtual-image",
+        "unlocks": "math.complex-prove-a-nonreal-root-of-a-real-quadratic-brings-its-conjugate",
+        "strength": "helpful",
+        "reason": "把实轴想成镜面，先用垂直等距找出实部相同、虚部相反的点。再利用方程系数为实数，给等式两边取共轭，验证这个点也是根。"
+      },
+      {
+        "prerequisite": "physics.test-whether-an-energy-derived-plot-offset-is-a-reference-choice-with-two-paired-points",
+        "unlocks": "math.conic-distinguish-hyperbola-vertices-from-conjugate-axis-endpoints",
+        "strength": "helpful",
+        "reason": "先用横坐标为零时的纵坐标检查物理图线是否过原点。再把双曲线的两个坐标轮流置零，检验图上标出的轴端点是否在曲线上。"
+      },
+      {
+        "prerequisite": "math.space-classify-a-spatial-midpoint-quadrilateral-from-skew-diagonals",
+        "unlocks": "physics.identify-the-cross-section-normal-to-the-labelled-length-in-a-block-resistance-record",
+        "strength": "helpful",
+        "reason": "由空间图中原对角线的方向和长度，可以确定中点截面的真实边长。读电阻模型时，还要核对这个截面是否垂直于题目指定的长度方向。"
+      }
+    ],
+    "priority_graph_coverage": {
+      "points": 12079,
+      "improved": 47,
+      "direct_before": 6513,
+      "direct_after": 6528,
+      "max_before": 5,
+      "max_after": 4,
+      "five_after": 0,
+      "by_subject": {
+        "英语": {
+          "points": 2085,
+          "shorter": 0,
+          "before": 1412,
+          "after": 1412
+        },
+        "数学": {
+          "points": 3116,
+          "shorter": 34,
+          "before": 1194,
+          "after": 1202
+        },
+        "语文": {
+          "points": 1420,
+          "shorter": 2,
+          "before": 793,
+          "after": 794
+        },
+        "物理": {
+          "points": 1016,
+          "shorter": 0,
+          "before": 609,
+          "after": 609
+        },
+        "化学": {
+          "points": 760,
+          "shorter": 9,
+          "before": 383,
+          "after": 388
+        },
+        "生物": {
+          "points": 784,
+          "shorter": 2,
+          "before": 438,
+          "after": 439
+        },
+        "历史": {
+          "points": 1366,
+          "shorter": 0,
+          "before": 739,
+          "after": 739
+        },
+        "地理": {
+          "points": 973,
+          "shorter": 0,
+          "before": 608,
+          "after": 608
+        },
+        "道德与法治": {
+          "points": 559,
+          "shorter": 0,
+          "before": 337,
+          "after": 337
+        }
+      }
+    },
+    "verification": {
+      "release_sha256": "9f6710be010825fb1ced8bce8232c9ad45ffdb589c0f804da70d3dc7b788f470",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 13,
+      "cross_subject_browser_checks": 13,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 13,
+        "proof_sha256": "ebc2efbb255c594a059771da65018df5c085311f67b934c85d99b8320ab0372a"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {
